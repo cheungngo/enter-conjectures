@@ -1,0 +1,88 @@
+{
+  "n_expressed_genes_mapped_grch38": 22682,
+  "n_invalid_negative_coords_flagged_nan": 0,
+  "obs_diff_1_5Mb_vs_interior_sen_vs_qui": 0.04193396589930924,
+  "chr_stratified_perm_p_1000": 0.02097902097902098,
+  "bins": [
+    {
+      "dist_bin": "0-500kb",
+      "n_genes": 342,
+      "mean_lfc_sen_vs_qui": -0.1455829035027111,
+      "median_lfc_sen_vs_qui": -0.008685852869802103,
+      "frac_up_sen_vs_qui": 0.08187134502923976,
+      "mwu_p_vs_interior_qui": 0.503396913068193,
+      "mean_lfc_sen_vs_pro": -0.21648561338976294,
+      "median_lfc_sen_vs_pro": -0.0013194747845283322,
+      "frac_up_sen_vs_pro": 0.1286549707602339,
+      "mwu_p_vs_interior_pro": 0.24022684984032194
+    },
+    {
+      "dist_bin": "500kb-1Mb",
+      "n_genes": 377,
+      "mean_lfc_sen_vs_qui": -0.09097349137703784,
+      "median_lfc_sen_vs_qui": 0.0,
+      "frac_up_sen_vs_qui": 0.10079575596816977,
+      "mwu_p_vs_interior_qui": 0.07770161546593475,
+      "mean_lfc_sen_vs_pro": -0.12727183758866015,
+      "median_lfc_sen_vs_pro": 0.0,
+      "frac_up_sen_vs_pro": 0.15915119363395225,
+      "mwu_p_vs_interior_pro": 0.5440804786071267
+    },
+    {
+      "dist_bin": "1-5Mb_TPE_OLD",
+      "n_genes": 1935,
+      "mean_lfc_sen_vs_qui": -0.1212654505085027,
+      "median_lfc_sen_vs_qui": 0.002652478093609467,
+      "frac_up_sen_vs_qui": 0.09767441860465116,
+      "mwu_p_vs_interior_qui": 0.0006850978609759473,
+      "mean_lfc_sen_vs_pro": -0.1036307889998212,
+      "median_lfc_sen_vs_pro": 0.007747684094675307,
+      "frac_up_sen_vs_pro": 0.17467700258397933,
+      "mwu_p_vs_interior_pro": 0.05973856861932487
+    },
+    {
+      "dist_bin": "5-10Mb",
+      "n_genes": 1950,
+      "mean_lfc_sen_vs_qui": -0.12763584051800225,
+      "median_lfc_sen_vs_qui": 0.0025633958572040772,
+      "frac_up_sen_vs_qui": 0.08871794871794872,
+      "mwu_p_vs_interior_qui": 0.005986430948876555,
+      "mean_lfc_sen_vs_pro": -0.17298055856153757,
+      "median_lfc_sen_vs_pro": -0.0026266005702140632,
+      "frac_up_sen_vs_pro": 0.14358974358974358,
+      "mwu_p_vs_interior_pro": 0.5166715695033646
+    },
+    {
+      "dist_bin": ">10Mb_Interior",
+      "n_genes": 18078,
+      "mean_lfc_sen_vs_qui": -0.16319941640781194,
+      "median_lfc_sen_vs_qui": 0.0,
+      "frac_up_sen_vs_qui": 0.09558579488881513,
+      "mwu_p_vs_interior_qui": 1.0,
+      "mean_lfc_sen_vs_pro": -0.1489287774494174,
+      "median_lfc_sen_vs_pro": 0.0,
+      "frac_up_sen_vs_pro": 0.14879964597853745,
+      "mwu_p_vs_interior_pro": 1.0
+    }
+  ],
+  "covariate_adjusted_ols": [
+    {
+      "outcome": "lfc_sen_vs_qui",
+      "n_genes": 22682,
+      "beta_log10_dist": -0.024913077748583035,
+      "p_log10_dist": 0.027863169581124454,
+      "beta_1_5Mb_indicator": 0.019136641129813944,
+      "p_1_5Mb_indicator": 0.37981864497376294,
+      "r2": 0.038987778480461976
+    },
+    {
+      "outcome": "lfc_sen_vs_pro",
+      "n_genes": 22682,
+      "beta_log10_dist": -0.002120657182328852,
+      "p_log10_dist": 0.8911436805997164,
+      "beta_1_5Mb_indicator": 0.060511504054110814,
+      "p_1_5Mb_indicator": 0.04235467879875209,
+      "r2": 0.022139150149212417
+    }
+  ]
+}

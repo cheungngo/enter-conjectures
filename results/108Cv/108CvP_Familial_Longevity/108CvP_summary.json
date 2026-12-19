@@ -1,0 +1,105 @@
+{
+  "v2_1_audit_fix": "Excluded immune_proxy when modeling y = A24_Immune_Differentiation (age+sex only) to eliminate self-collinearity",
+  "cohort": "GSE16717 (Leiden Longevity Study)",
+  "group_counts": {
+    "long-lived sib": 50,
+    "control": 50,
+    "offspring": 50
+  },
+  "mean_age_by_group": {
+    "control": 61.95,
+    "long-lived sib": 93.4,
+    "offspring": 60.79
+  },
+  "n_offspring_adj_fdr05": 0,
+  "n_offspring_adj_nom05": 0,
+  "n_longlived_sib_fdr05": 3,
+  "A24_Immune_Differentiation_post_fix": [
+    {
+      "module": "A24_Immune_Differentiation",
+      "model_covariates": "age+sex",
+      "offspring_vs_ctrl_g": -0.20580622209836316,
+      "offspring_vs_ctrl_p": 0.3026376549091656,
+      "offspring_adj_beta": -0.11732243812250437,
+      "offspring_adj_se": 0.13138860061778274,
+      "offspring_adj_p": 0.3741210240634626,
+      "longlived_sib_vs_ctrl_g": -0.8028392961272384,
+      "longlived_sib_vs_ctrl_p": 0.00010850124364028744,
+      "offspring_vs_ctrl_fdr": 0.7768688054569465,
+      "offspring_adj_fdr": 0.9836867640058699,
+      "longlived_sib_vs_ctrl_fdr": 0.0032550373092086232
+    }
+  ],
+  "top5_offspring_adj": [
+    {
+      "module": "A04_Replication_Machinery",
+      "model_covariates": "age+sex+immune_proxy",
+      "offspring_vs_ctrl_g": -0.30631355064006105,
+      "offspring_vs_ctrl_p": 0.1262239865609467,
+      "offspring_adj_beta": -0.09091257895725674,
+      "offspring_adj_se": 0.07521868987615393,
+      "offspring_adj_p": 0.2297996190653823,
+      "longlived_sib_vs_ctrl_g": -0.43243076854701423,
+      "longlived_sib_vs_ctrl_p": 0.03186731578565167,
+      "offspring_vs_ctrl_fdr": 0.7768688054569465,
+      "offspring_adj_fdr": 0.9836867640058699,
+      "longlived_sib_vs_ctrl_fdr": 0.11950243419619376
+    },
+    {
+      "module": "A16_OXPHOS",
+      "model_covariates": "age+sex+immune_proxy",
+      "offspring_vs_ctrl_g": -0.05520429484273291,
+      "offspring_vs_ctrl_p": 0.7815074479257261,
+      "offspring_adj_beta": 0.09540610474217683,
+      "offspring_adj_se": 0.09980159864978602,
+      "offspring_adj_p": 0.34151995749737674,
+      "longlived_sib_vs_ctrl_g": 0.052514883226908525,
+      "longlived_sib_vs_ctrl_p": 0.7918997500682776,
+      "offspring_vs_ctrl_fdr": 0.8373294084918494,
+      "offspring_adj_fdr": 0.9836867640058699,
+      "longlived_sib_vs_ctrl_fdr": 0.8315547452786232
+    },
+    {
+      "module": "A24_Immune_Differentiation",
+      "model_covariates": "age+sex",
+      "offspring_vs_ctrl_g": -0.20580622209836316,
+      "offspring_vs_ctrl_p": 0.3026376549091656,
+      "offspring_adj_beta": -0.11732243812250437,
+      "offspring_adj_se": 0.13138860061778274,
+      "offspring_adj_p": 0.3741210240634626,
+      "longlived_sib_vs_ctrl_g": -0.8028392961272384,
+      "longlived_sib_vs_ctrl_p": 0.00010850124364028744,
+      "offspring_vs_ctrl_fdr": 0.7768688054569465,
+      "offspring_adj_fdr": 0.9836867640058699,
+      "longlived_sib_vs_ctrl_fdr": 0.0032550373092086232
+    },
+    {
+      "module": "A28_Cellular_Senescence",
+      "model_covariates": "age+sex+immune_proxy",
+      "offspring_vs_ctrl_g": -0.2193203038144058,
+      "offspring_vs_ctrl_p": 0.2718342195524529,
+      "offspring_adj_beta": -0.08712143040718712,
+      "offspring_adj_se": 0.09867108422642921,
+      "offspring_adj_p": 0.3794932467120259,
+      "longlived_sib_vs_ctrl_g": 0.2571522656029052,
+      "longlived_sib_vs_ctrl_p": 0.19813759305484085,
+      "offspring_vs_ctrl_fdr": 0.7768688054569465,
+      "offspring_adj_fdr": 0.9836867640058699,
+      "longlived_sib_vs_ctrl_fdr": 0.3128488311392224
+    },
+    {
+      "module": "A21_Ribosome",
+      "model_covariates": "age+sex+immune_proxy",
+      "offspring_vs_ctrl_g": -0.061675440677187734,
+      "offspring_vs_ctrl_p": 0.7566677386723404,
+      "offspring_adj_beta": 0.07695675485447184,
+      "offspring_adj_se": 0.09372325135272393,
+      "offspring_adj_p": 0.4136414831882589,
+      "longlived_sib_vs_ctrl_g": -0.4004282659050614,
+      "longlived_sib_vs_ctrl_p": 0.04646542394101685,
+      "offspring_vs_ctrl_fdr": 0.8373294084918494,
+      "offspring_adj_fdr": 0.9836867640058699,
+      "longlived_sib_vs_ctrl_fdr": 0.13750282851425058
+    }
+  ]
+}

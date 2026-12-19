@@ -1,0 +1,136 @@
+{
+  "n_train_healthy": 133,
+  "n_heldout_hgps": 10,
+  "n_external_gse226189": 82,
+  "delta_R2_coordination_over_mean": -0.06701069613975402,
+  "internal_nested_cv": [
+    {
+      "model": "M0_Baseline_Median",
+      "MAE_mean": 25.624812030075184,
+      "MAE_sd": 0.09703035921804853,
+      "RMSE_mean": 29.155765302241416,
+      "R2_mean": -0.028957342997668212,
+      "R2_sd": 0.007850247913018965,
+      "Pearson_r_mean": -0.15211666829947695
+    },
+    {
+      "model": "M1_12Mod_Mean_Ridge",
+      "MAE_mean": 20.299719126670652,
+      "MAE_sd": 0.6087956652044193,
+      "RMSE_mean": 24.40746143877122,
+      "R2_mean": 0.2787083092397705,
+      "R2_sd": 0.024380216305565985,
+      "Pearson_r_mean": 0.5304092768333879
+    },
+    {
+      "model": "M2_12Mod_Disp_Ridge",
+      "MAE_mean": 24.145681408448166,
+      "MAE_sd": 0.39319666087957117,
+      "RMSE_mean": 27.982540937199893,
+      "R2_mean": 0.05205816660426661,
+      "R2_sd": 0.02313863829812943,
+      "Pearson_r_mean": 0.23922032702966822
+    },
+    {
+      "model": "M3_Combined_Mean_Disp_Ridge",
+      "MAE_mean": 21.477215159563187,
+      "MAE_sd": 0.34815933311629693,
+      "RMSE_mean": 25.51356005184615,
+      "R2_mean": 0.2116976131000165,
+      "R2_sd": 0.03484848973265381,
+      "Pearson_r_mean": 0.46970612874233364
+    },
+    {
+      "model": "M4_RandomModules_NegControl_10perm",
+      "MAE_mean": 21.845164873576504,
+      "MAE_sd": 1.2587561314583937,
+      "RMSE_mean": null,
+      "R2_mean": 0.18023310947699384,
+      "R2_sd": 0.1002807474437111,
+      "Pearson_r_mean": null
+    }
+  ],
+  "external_zero_shot_gse226189": [
+    {
+      "model": "M1_12Mod_Mean_Ridge",
+      "MAE": 116.50210799853484,
+      "RMSE": 121.15648684797367,
+      "R2": -39.787293202272906,
+      "Pearson_r": 0.114216545067575,
+      "HGPS_mean_age_accel_yrs": 53.52171361901438
+    },
+    {
+      "model": "M2_12Mod_Disp_Ridge",
+      "MAE": 92.00498054742862,
+      "RMSE": 94.87410088685776,
+      "R2": -24.01075994201351,
+      "Pearson_r": 0.0753055006921309,
+      "HGPS_mean_age_accel_yrs": 48.636517528449055
+    },
+    {
+      "model": "M3_Combined_Mean_Disp_Ridge",
+      "MAE": 81.89915709414149,
+      "RMSE": 86.273070524791,
+      "R2": -19.68150083488934,
+      "Pearson_r": 0.06293588830967284,
+      "HGPS_mean_age_accel_yrs": 50.01991305666049
+    }
+  ],
+  "v2_1_audit_fix": "Added within-cohort z-standardized GSE226189 transfer check & pediatric-calibrated (age<=10y) HGPS acceleration",
+  "external_validation_GSE226189_and_HGPS": [
+    {
+      "model": "M1_12Mod_Mean_Ridge",
+      "MAE": 62.06562578425505,
+      "RMSE": 65.56409906441122,
+      "R2": -10.944383451303093,
+      "Pearson_r": 0.09458252111201539,
+      "Spearman_rho": 0.09422488696937366,
+      "Zstd_Transfer_MAE": 18.09695403770469,
+      "Zstd_Transfer_R2": -0.3745751059845033,
+      "Zstd_Transfer_Pearson_r": 0.115837249324638,
+      "Zstd_Transfer_Spearman_rho": 0.10400345492251102,
+      "HGPS_mean_age_accel_yrs": 50.31693209824603,
+      "Healthy_Ped_le10y_n": 14,
+      "Healthy_Ped_le10y_mean_accel_yrs": 30.27877941361219,
+      "HGPS_pediatric_calibrated_accel_yrs": 20.038152684633836,
+      "HGPS_vs_PedCtrl_g": 2.2304307838029236,
+      "HGPS_vs_PedCtrl_p": 3.123868663665986e-06
+    },
+    {
+      "model": "M2_12Mod_Disp_Ridge",
+      "MAE": 90.68993427073073,
+      "RMSE": 94.0167633734296,
+      "R2": -23.560778791057583,
+      "Pearson_r": 0.09288069659393919,
+      "Spearman_rho": 0.055883753603007694,
+      "Zstd_Transfer_MAE": 20.56012533645327,
+      "Zstd_Transfer_R2": -0.7293241845090608,
+      "Zstd_Transfer_Pearson_r": 0.05363594293922842,
+      "Zstd_Transfer_Spearman_rho": 0.08807244722157566,
+      "HGPS_mean_age_accel_yrs": 54.687062236253524,
+      "Healthy_Ped_le10y_n": 14,
+      "Healthy_Ped_le10y_mean_accel_yrs": 45.23976612109068,
+      "HGPS_pediatric_calibrated_accel_yrs": 9.447296115162843,
+      "HGPS_vs_PedCtrl_g": 1.475106813964189,
+      "HGPS_vs_PedCtrl_p": 0.2350837516338513
+    },
+    {
+      "model": "M3_Combined_Mean_Disp_Ridge",
+      "MAE": 79.65661907978267,
+      "RMSE": 82.7070995752529,
+      "R2": -18.007155311699304,
+      "Pearson_r": 0.10699522397167206,
+      "Spearman_rho": 0.10891451744685952,
+      "Zstd_Transfer_MAE": 17.242903187289116,
+      "Zstd_Transfer_R2": -0.31692608786461807,
+      "Zstd_Transfer_Pearson_r": 0.11697489045764983,
+      "Zstd_Transfer_Spearman_rho": 0.09594539224397912,
+      "HGPS_mean_age_accel_yrs": 48.576193725778666,
+      "Healthy_Ped_le10y_n": 14,
+      "Healthy_Ped_le10y_mean_accel_yrs": 34.63992580692695,
+      "HGPS_pediatric_calibrated_accel_yrs": 13.93626791885172,
+      "HGPS_vs_PedCtrl_g": 1.5389710510096029,
+      "HGPS_vs_PedCtrl_p": 0.01671996902346441
+    }
+  ]
+}
