@@ -1,0 +1,148 @@
+{
+  "study_id": "083DvF",
+  "study_version": "v4.1-EnterGenomics",
+  "run_id": "20261219_175953",
+  "bar_increment": 0,
+  "falsification_gate": {
+    "Data_Availability": "COMPLETE_GTEX_V8_SAMPLE_LEVEL (50_TISSUES; Complex_V=12)",
+    "Analysis_Validity": "VALID_WITHIN_TISSUE_HUBER_FLUX_AND_SMTSD_TOPOLOGY",
+    "Hypothesis_Result": "SUPPORTED_CNS_ANCHORED_OXPHOS_GSH_COUPLING",
+    "Falsification_Triggered": false,
+    "OXPHOS_GSH_Spearman_Rho": 0.38813925570228086,
+    "OXPHOS_GSH_P": 0.0053485718390610774,
+    "Peripheral_Only_Rho": 0.01872925557136083,
+    "Peripheral_Only_P": 0.9123896159415881,
+    "N_Tissues_Evaluated": 50,
+    "N_True_Late_Inflection_Tissues": 1,
+    "N_Hardy_Artifact_Tissues": 1
+  },
+  "pulsed_senolytic_priority_tissues": [
+    "Muscle - Skeletal"
+  ],
+  "cns_redox_gsh_candidate_tissues": [
+    "Brain - Amygdala",
+    "Brain - Frontal Cortex (BA9)",
+    "Brain - Anterior cingulate cortex (BA24)",
+    "Brain - Cerebellum",
+    "Brain - Hypothalamus",
+    "Brain - Hippocampus",
+    "Brain - Caudate (basal ganglia)",
+    "Brain - Substantia nigra"
+  ],
+  "peripheral_redox_gsh_candidate_tissues": [
+    "Artery - Tibial",
+    "Ovary",
+    "Lung",
+    "Uterus"
+  ],
+  "dual_backfire_caution_tissues": [
+    "Whole Blood",
+    "Spleen",
+    "Skin - Sun Exposed (Lower leg)",
+    "Skin - Not Sun Exposed (Suprapubic)",
+    "Cells - EBV-transformed lymphocytes"
+  ],
+  "faers_083dvg_compound_risk_map": {
+    "cytopenia_heme_watch": [
+      "dasatinib",
+      "quercetin",
+      "fisetin"
+    ],
+    "103c_skin_flare_watch": [
+      "quercetin",
+      "N-acetylcysteine",
+      "nicotinamide_mononucleotide"
+    ],
+    "lower_backfire_redox_anchors_083dve": [
+      "sulforaphane",
+      "L-glutamine"
+    ]
+  },
+  "oxphos_gsh_flux_tiers": [
+    {
+      "Tier": "ALL_TISSUES",
+      "status": "OK",
+      "n_tissues": 50,
+      "spearman_rho": 0.38813925570228086,
+      "spearman_p": 0.0053485718390610774,
+      "pearson_r": 0.5632264072085759,
+      "pearson_p": 2.0605332608058923e-05,
+      "boot_ci_low": 0.07797100532328786,
+      "boot_ci_high": 0.6274593656015997,
+      "partial_r_adj_senmayo": 0.4809026108740884,
+      "partial_p_adj_senmayo": 0.00040768442615012805,
+      "within_tissue_median_r": 0.5794710392615399,
+      "within_tissue_frac_pos": 1.0,
+      "donor_block_boot_ci_low": 0.29204081632653056,
+      "donor_block_boot_ci_high": 0.5887010804321728
+    },
+    {
+      "Tier": "PERIPHERAL_ONLY_NO_CNS",
+      "status": "OK",
+      "n_tissues": 37,
+      "spearman_rho": 0.01872925557136083,
+      "spearman_p": 0.9123896159415881,
+      "pearson_r": 0.23655085455857344,
+      "pearson_p": 0.15865970752115827,
+      "boot_ci_low": -0.36460511217487207,
+      "boot_ci_high": 0.38839543670356896,
+      "partial_r_adj_senmayo": 0.11631477664887793,
+      "partial_p_adj_senmayo": 0.4929880372302518,
+      "within_tissue_median_r": 0.46702171043639307,
+      "within_tissue_frac_pos": 1.0,
+      "donor_block_boot_ci_low": null,
+      "donor_block_boot_ci_high": null
+    },
+    {
+      "Tier": "ORGAN_SYSTEM_COLLAPSED",
+      "status": "OK",
+      "n_tissues": 11,
+      "spearman_rho": 0.2545454545454546,
+      "spearman_p": 0.4500365768888285,
+      "pearson_r": 0.5034314185412924,
+      "pearson_p": 0.11441129801514904,
+      "boot_ci_low": -0.4864485981308411,
+      "boot_ci_high": 0.7767441860465116,
+      "partial_r_adj_senmayo": 0.5450240578624005,
+      "partial_p_adj_senmayo": 0.08294250400360671,
+      "within_tissue_median_r": 0.5431898340786148,
+      "within_tissue_frac_pos": 1.0,
+      "donor_block_boot_ci_low": null,
+      "donor_block_boot_ci_high": null
+    },
+    {
+      "Tier": "CELL_FRACTION_ADJUSTED",
+      "status": "OK",
+      "n_tissues": 50,
+      "spearman_rho": 0.11596638655462185,
+      "spearman_p": 0.4225662733208664,
+      "pearson_r": 0.2350936382244308,
+      "pearson_p": 0.10029162017713018,
+      "boot_ci_low": -0.21676359987048668,
+      "boot_ci_high": 0.39119772081805093,
+      "partial_r_adj_senmayo": 0.2293386492350352,
+      "partial_p_adj_senmayo": 0.10913630474411637,
+      "within_tissue_median_r": 0.5794710392615399,
+      "within_tissue_frac_pos": 1.0,
+      "donor_block_boot_ci_low": null,
+      "donor_block_boot_ci_high": null
+    },
+    {
+      "Tier": "ZERO_OVERLAP_NO_GPX4",
+      "status": "OK",
+      "n_tissues": 50,
+      "spearman_rho": 0.32446578631452583,
+      "spearman_p": 0.021512163380930097,
+      "pearson_r": 0.4675066185589708,
+      "pearson_p": 0.00061910689741695,
+      "boot_ci_low": -0.035013131785696205,
+      "boot_ci_high": 0.5749506235216109,
+      "partial_r_adj_senmayo": 0.3514818624987163,
+      "partial_p_adj_senmayo": 0.012317439221184286,
+      "within_tissue_median_r": 0.5794710392615399,
+      "within_tissue_frac_pos": 1.0,
+      "donor_block_boot_ci_low": null,
+      "donor_block_boot_ci_high": null
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Programme EC-2026 — Suite `083D` (`083DvA`–`083DvH`) Integrated Master Summary (`v7.0.0`)
+
+- **Governance**: `ENTER-SIS 4.2` (`PUBLIC_DATA_ONLY=true`, `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false`, `BAR_INCREMENT=0`, `bot_MISS != 0.0`, strict RFC 8259 JSON)
+- **Studies Integrated**: 8 / 8 (`083DvA`–`083DvH`) — **291/291 deterministic unit tests PASS** (`python3` & `python3 -O`)
+
+## Headline Live Empirical Findings
+- **`083DvE` (`v5.1`)**: BING 12,328-gene LINCS L1000 (`GSE70138`, 250 Level-5 signatures, 6/6 SigCom OK) dual-backfire audit guards 13/18 rows across CGR v2 excitotoxic/pruning & Stratum barrier axes (4/4 DX controls clean).
+- **`083DvF` (`v4.1` + Fix D2)**: Live GTEx v8 (`340 genes x 17,382 samples`, 54 tissues, 7/7 Ledgers PASS) establishes **`SUPPORTED_CNS_ANCHORED_OXPHOS_GSH_COUPLING`** (All-tissue OXPHOS–GSH flux $\rho = +0.388, P = 0.00535, n = 50$ vs Peripheral-only $\rho = +0.019, P = 0.912$) and audits 49-tissue SenMayo trajectories (`29 FLAT_OR_SPARED`, `15 BIMODAL_HETEROGENEITY_NOISE`, `3 MONOTONIC_LINEAR_DRIFT`, `1 TRUE_LATE_LIFE_SASP_INFLECTION`, `1 HARDY_ISCHEMIA_BIMODAL_ARTIFACT`).
+- **`083DvG` (`v5.1` + Fix D3)**: Live OpenFDA FAERS/CAERS/SPL + CT.gov v2 + DDInter establishes **`WITHIN_ARM_DDI_SIGNAL_REQUIRES_PK_GUARD`** (max cross-arm Norén $\Omega_{025} = +0.383$, 1 supra-additive DDI, 1 borderline watch). Baseline v5.0 True-PS audit (10/10 PASS, 6/6 DX clean) collapses 17/41 All-Roles bystander signals; v5.1 CT.gov v2 audit recovers `Arm2_NMN` `NCT04571008` ($N=56$, 6 GI AEs) and excludes off-target `Cotadutide` `NCT04515849` (`unique_numAtRisk`: `22,057` $\to$ `21,865`).
+- **`083DvH` (`v5.1`)**: Live Multivariable LDSC ($1,023,577$ HM3 SNPs across 9 GWAS), 4-trait standardized-$R_g$ CFA (`CFI = 0.985, SRMR = 0.095`), and Cholesky GWAS-by-Subtraction (10/10 Ledgers PASS, 6/6 DX clean) establishes **`SUPPORTED_RESIDUAL_DISEASE_INDEPENDENT_AGING_LOADING`** (Global `Prop_DP = 0.651 ± 0.063`, `Prop_DI = 0.349`, 4-trait CFA `Prop_DP = 0.746`).

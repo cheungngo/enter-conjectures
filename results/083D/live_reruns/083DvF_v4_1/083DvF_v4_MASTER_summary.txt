@@ -1,0 +1,554 @@
+=========================================================================================================
+STUDY 083DvF (v4.1-EnterGenomics) — MASTER AUDIT & ANALYTICAL SUMMARY
+Title      : Mitochondrial Remodeling vs. Senescence Bimodality — Tissue-Adjusted Network Topology, Within-Tissue Age Trajectories & Non-CNS/Cell-Fraction Flux Audits (GTEx v8)
+Run ID     : 20261219_175953
+Output Dir : /working_dir/c_96e390a58eaca376/artifacts/file_generation/ttl=63d/intermediate/00_Studies/083_Longevity_ThreeArm/083DvF_v4_out/run_20261219_175953
+Live Mode  : True | BAR_INCREMENT=0 | bot_MISS!=0.0
+Platforms  : CGR v2 (https://cgr-v2.grok.me) & Stratum (https://103-eczema.grok.me/)
+=========================================================================================================
+
+[SECTION 0] EXECUTIVE VERDICT & STUDY SCOPE
+---------------------------------------------------------------------------------------------------------
+Study 083DvF (v4.1-EnterGenomics) evaluates human aging mitochondrial remodeling (MitoCarta 3.0
+OXPHOS Complexes I-V vs Mitophagy/Dynamics/ROS Defense) and NAC/GSH depletion across GTEx v8
+tissues using within-tissue z-scoring, Huber IRLS covariate adjustment, SMTSD-adjusted network
+topology, and non-CNS / cell-fraction sensitivity controls.
+Hypothesis Result       : SUPPORTED_CNS_ANCHORED_OXPHOS_GSH_COUPLING
+Falsification Triggered : False
+All-Tissue OXPHOS-GSH   : rho=0.38813925570228086 (P=0.0053485718390610774, n=50)
+Peripheral-Only Flux    : rho=0.01872925557136083 (P=0.9123896159415881)
+SenMayo Trajectory Bins : {"FLAT_OR_SPARED": 29, "BIMODAL_HETEROGENEITY_NOISE": 15, "MONOTONIC_LINEAR_DRIFT": 3, "TRUE_LATE_LIFE_SASP_INFLECTION": 1, "HARDY_ISCHEMIA_BIMODAL_ARTIFACT": 1}
+
+[SECTION 1] ENTER-GENOMICS MONOREPO & RUNTIME PROVENANCE
+---------------------------------------------------------------------------------------------------------
+{
+  "monorepo_source": "ALL_PREINSTALLED",
+  "drive_mounted": false,
+  "pandas_version": "2.2.3",
+  "enter_versions": {
+    "enter_genomics": "0.4.0",
+    "enter_core": "2.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0",
+    "enter_twas": "3.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_prs": "0.1.0"
+  }
+}
+
+[SECTION 2] DYNAMIC SEVEN-LEDGER AUDIT (L1-L7, FAIL-CLOSED)
+---------------------------------------------------------------------------------------------------------
+{
+  "L1_Data_Provenance": "PASS (TIER2_SAMPLE_TPM_STREAMED_V4; genes=340; tissues=54; Complex_V=12)",
+  "L2_Genetic_MitoCarta_Partition": "PASS (3 HGNC traits; 12/12 MitoCarta submodules evaluated)",
+  "L3_Covariate_Hardy_Audit": "PASS (Huber IRLS SEX/SMRIN/SMTSISCH/DTHHRDY; late_inflect=1; hardy_artifacts=1)",
+  "L4_OXPHOS_GSH_Flux_Gate": "PASS (all_rho=+0.388 P=0.00535; periph_rho=+0.019 P=0.912; n=50)",
+  "L5_Network_Topology_Guard": "PASS (SMTSD_adj=True; n_modules=16; delta_Fiedler=-0.067, P=0.149)",
+  "L6_Negative_Positive_Controls": "PASS (evaluated=4/4; clean=True)",
+  "L7_Epistemic_NonEscalation": "PASS (BAR_INCREMENT=0; bot_MISS!=0.0; Hypothesis=SUPPORTED_CNS_ANCHORED_OXPHOS_GSH_COUPLING)"
+}
+
+[SECTION 3] CGR v2 & STRATUM 103-ECZEMA EPISTEMIC GOVERNANCE LOCKS
+---------------------------------------------------------------------------------------------------------
+BAR_INCREMENT = 0 | Lifted Missingness (bot_MISS != 0.0) strictly enforced.
+CGR v2 (https://cgr-v2.grok.me): Huber IRLS SEX/SMRIN/SMTSISCH/DTHHRDY
+residualization, SMTSD-adjusted partial-correlation network topology, within-tissue meta-analysis,
+and efficacy-gated Pareto frontier (unsafe tissues filtered prior to dominance).
+Stratum (https://103-eczema.grok.me/): 103CvA peripheral barrier-flare guard,
+hematopoietic cytopenia caution, and decoupled Safety_Backfire_Guard vs Statistical_Confidence_Flag.
+
+[SECTION 4] DATA INGESTION, AUTO-VALIDATING GTEx v8 CACHE & MODULE COVERAGE
+---------------------------------------------------------------------------------------------------------
+{
+  "gtex_provenance": {
+    "tier": "TIER2_SAMPLE_TPM_STREAMED_V4",
+    "sample_level_available": true,
+    "median_only": false,
+    "n_genes": 340,
+    "n_samples": 17382,
+    "n_tissues": 54,
+    "complex_v_count": 12,
+    "cell_fraction_marker_count": 24,
+    "cache_invalidated_reason": "NONE",
+    "status": "OK_LIVE_SAMPLE_LEVEL"
+  },
+  "mitocarta_source": "BROAD_MITOCARTA3_GMX_EXPANDED (+11 genes)",
+  "upstream_083D_longevity": {
+    "sources": {
+      "mvAge_Rosoff2023": {
+        "file": "083DvD_v4_cache/magma_genes/mvAge_Rosoff2023_magma_symbol.genes.out.tsv",
+        "gene_col": "SYMBOL",
+        "z_col": "ZSTAT",
+        "hgnc_valid_frac": 1.0,
+        "n_genes": 17739
+      },
+      "Healthspan_Zenin2019": {
+        "file": "083DvD_v4_cache/magma_genes/Healthspan_Zenin2019_magma_symbol.genes.out.tsv",
+        "gene_col": "SYMBOL",
+        "z_col": "ZSTAT",
+        "hgnc_valid_frac": 1.0,
+        "n_genes": 18177
+      },
+      "Lifespan_Timmers2019": {
+        "file": "083DvD_v4_cache/magma_genes/Lifespan_Timmers2019_magma_symbol.genes.out.tsv",
+        "gene_col": "SYMBOL",
+        "z_col": "ZSTAT",
+        "hgnc_valid_frac": 1.0,
+        "n_genes": 17963
+      }
+    },
+    "rejected_non_hgnc": [],
+    "n_traits": 3
+  },
+  "panel_gene_count_requested": 358,
+  "module_gene_coverage": {
+    "Complex_I": 13,
+    "Complex_II": 6,
+    "Complex_III": 8,
+    "Complex_IV": 12,
+    "Complex_V": 12,
+    "Mitophagy": 21,
+    "Mito_Dynamics": 12,
+    "ROS_Defense": 12,
+    "NAD_TCA_Sirtuin": 17,
+    "Mito_Biogenesis": 12,
+    "mtDNA_Maintenance": 9,
+    "UPRmt_ISR": 14,
+    "OXPHOS_Composite": 51,
+    "SenMayo_SASP": 87,
+    "SenMayo_Transmembrane": 18,
+    "SenMayo_Intracellular": 20,
+    "SenMayo_Total": 125,
+    "NAC_GSH_Axis": 10,
+    "NAC_GSH_Axis_NoGPX4": 9,
+    "NAD_Salvage_Core": 9,
+    "Vascular_7q22_Endothelial": 14,
+    "Astrocyte_GlutCycle": 8,
+    "Inflamm_103C_Flare": 13,
+    "Positive_Aging_Anchor": 7,
+    "Housekeeping_Null": 17,
+    "CellFrac_Neuron": 6,
+    "CellFrac_Astrocyte": 6,
+    "CellFrac_Endothelial": 6,
+    "CellFrac_Immune": 6
+  }
+}
+
+[SECTION 5] AIM 0 — GENE-PANEL OVERLAP & DE-CONTAMINATION AUDIT
+---------------------------------------------------------------------------------------------------------
+SDHA removed from Housekeeping_Null (zero overlap with Complex_II).
+Zero-overlap NAC_GSH_Axis_NoGPX4 sensitivity included in Aim 3.
+
+                 Module_A                  Module_B  N_Overlap  Jaccard                                      Shared_Genes
+          NAD_TCA_Sirtuin          NAD_Salvage_Core          8   0.4444 CD38,NAMPT,NMNAT1,NMNAT2,NMNAT3,NMRK1,PARP1,SIRT3
+Vascular_7q22_Endothelial      CellFrac_Endothelial          6   0.4286                    CDH5,CLDN5,FLT1,KDR,PECAM1,VWF
+      Astrocyte_GlutCycle        CellFrac_Astrocyte          6     0.75              ALDH1L1,AQP4,GFAP,GJA1,SLC1A2,SLC1A3
+             SenMayo_SASP     Positive_Aging_Anchor          4  0.04444                        GDF15,IGFBP7,MMP3,SERPINE1
+          Mito_Biogenesis         mtDNA_Maintenance          4   0.2105                            C10ORF2,POLG,TFAM,TWNK
+             SenMayo_SASP        Inflamm_103C_Flare          2   0.0202                                          IL13,IL6
+                UPRmt_ISR     Positive_Aging_Anchor          1  0.04762                                             GDF15
+                UPRmt_ISR              SenMayo_SASP          1 0.009901                                             GDF15
+            Mito_Dynamics                 UPRmt_ISR          1  0.03846                                              OMA1
+              ROS_Defense              NAC_GSH_Axis          1  0.04762                                              GPX4
+    SenMayo_Transmembrane      CellFrac_Endothelial          1  0.04348                                            PECAM1
+    SenMayo_Transmembrane Vascular_7q22_Endothelial          1  0.03226                                            PECAM1
+    SenMayo_Intracellular     Positive_Aging_Anchor          1  0.03846                                            CDKN2A
+    SenMayo_Intracellular        Inflamm_103C_Flare          1   0.0303                                             NFKB1
+
+[SECTION 6] AIM 1A — MITOCARTA 3.0 CROSS-TRAIT ACAT LONGEVITY PARTITIONING
+---------------------------------------------------------------------------------------------------------
+                Submodule             Group  N_Traits  Mean_N_Matched  Mean_Z_Across_Traits  ACAT_P                     ACAT_Engine Consensus_Direction  ACAT_FDR
+                UPRmt_ISR  Metabolic_Stress         3              14                0.4787  0.1208 enter_twas.ld_audit.cauchy_acat  NEGATIVE_REMODELED    0.8559
+        mtDNA_Maintenance  Metabolic_Stress         3               9                0.1693  0.2936 enter_twas.ld_audit.cauchy_acat  NEGATIVE_REMODELED    0.8559
+                Mitophagy   Mito_QC_Defense         3              20                0.5448  0.3463 enter_twas.ld_audit.cauchy_acat  NEGATIVE_REMODELED    0.8559
+Vascular_7q22_Endothelial CrossStudy_Bridge         3              14                0.8578  0.3699 enter_twas.ld_audit.cauchy_acat   POSITIVE_ENRICHED    0.8559
+                Complex_V    OXPHOS_Complex         3              12                0.8893  0.4018 enter_twas.ld_audit.cauchy_acat   POSITIVE_ENRICHED    0.8559
+              ROS_Defense   Mito_QC_Defense         3              12                0.8001   0.441 enter_twas.ld_audit.cauchy_acat   POSITIVE_ENRICHED    0.8559
+               Complex_IV    OXPHOS_Complex         3              12                0.6652  0.4943 enter_twas.ld_audit.cauchy_acat   POSITIVE_ENRICHED    0.8559
+          Mito_Biogenesis   Mito_QC_Defense         3              12                0.1964  0.5633 enter_twas.ld_audit.cauchy_acat  NEGATIVE_REMODELED    0.8559
+             NAC_GSH_Axis CrossStudy_Bridge         3              10                0.6344  0.5868 enter_twas.ld_audit.cauchy_acat   POSITIVE_ENRICHED    0.8559
+              Complex_III    OXPHOS_Complex         3               8                0.6979  0.6113 enter_twas.ld_audit.cauchy_acat   POSITIVE_ENRICHED    0.8559
+          NAD_TCA_Sirtuin  Metabolic_Stress         3              17                0.5448  0.7162 enter_twas.ld_audit.cauchy_acat  NEGATIVE_REMODELED    0.8835
+               Complex_II    OXPHOS_Complex         3               6                0.3099  0.7932 enter_twas.ld_audit.cauchy_acat  NEGATIVE_REMODELED    0.8835
+                Complex_I    OXPHOS_Complex         3           11.67                0.6312  0.8204 enter_twas.ld_audit.cauchy_acat   POSITIVE_ENRICHED    0.8835
+            Mito_Dynamics   Mito_QC_Defense         3              12                0.5874  0.9014 enter_twas.ld_audit.cauchy_acat   POSITIVE_ENRICHED    0.9014
+
+[SECTION 7] AIM 1B — OXPHOS vs. MITO_QC_DEFENSE FORMAL GENETIC CONTRAST
+---------------------------------------------------------------------------------------------------------
+                                             Trait  N_OXPHOS  N_MitoQC  Mean_Z_OXPHOS  Mean_Z_MitoQC  Delta_OXPHOS_minus_QC  Welch_T  Welch_P  MWU_P
+                                  mvAge_Rosoff2023        49        56         0.7999         0.7031                0.09678   0.3992   0.6905  0.466
+                              Healthspan_Zenin2019        51        56         0.5106          0.389                 0.1216   0.6884   0.4927 0.6737
+                              Lifespan_Timmers2019        49        56         0.7106         0.5099                 0.2007   0.9365   0.3512 0.3533
+CROSS_TRAIT_ACAT (enter_twas.ld_audit.cauchy_acat)        49        56         0.6737          0.534                 0.1397   0.6747   0.5164    NaN
+
+[SECTION 8] AIM 1C — MITOCARTA 3.0 PER-TRAIT MAGMA/TWAS DETAIL (TOP 45)
+---------------------------------------------------------------------------------------------------------
+               Trait                 Submodule             Group  N_Matched   Mean_Z  Median_Z  Welch_T  Welch_P   MWU_P  Perm_P          Direction    FDR
+    mvAge_Rosoff2023                 Complex_I    OXPHOS_Complex         11   0.8239    0.6609   0.3569   0.7286  0.7504  0.8007  POSITIVE_ENRICHED 0.9259
+    mvAge_Rosoff2023                Complex_II    OXPHOS_Complex          6   0.2369    0.2869   -0.837   0.4407   0.337  0.3488 NEGATIVE_REMODELED 0.9259
+    mvAge_Rosoff2023               Complex_III    OXPHOS_Complex          8   0.9146     1.089   0.4179   0.6886   0.529  0.6811  POSITIVE_ENRICHED 0.9259
+    mvAge_Rosoff2023                Complex_IV    OXPHOS_Complex         12   0.6279    0.3192  -0.4069   0.6919  0.7711  0.7774 NEGATIVE_REMODELED 0.9259
+    mvAge_Rosoff2023                 Complex_V    OXPHOS_Complex         12    1.155     1.014   0.9615   0.3569  0.2563  0.2458  POSITIVE_ENRICHED 0.9259
+    mvAge_Rosoff2023                 Mitophagy   Mito_QC_Defense         20   0.8518    0.8946   0.5283   0.6034  0.5688  0.6944  POSITIVE_ENRICHED 0.9259
+    mvAge_Rosoff2023             Mito_Dynamics   Mito_QC_Defense         12   0.5822     0.589  -0.5455   0.5963  0.8469  0.6711 NEGATIVE_REMODELED 0.9259
+    mvAge_Rosoff2023               ROS_Defense   Mito_QC_Defense         12    1.229     1.188   0.9414   0.3667  0.2997  0.1794  POSITIVE_ENRICHED 0.9259
+    mvAge_Rosoff2023           NAD_TCA_Sirtuin  Metabolic_Stress         17   0.5158    0.4376  -0.6803    0.506  0.6094  0.4784 NEGATIVE_REMODELED 0.9259
+    mvAge_Rosoff2023           Mito_Biogenesis   Mito_QC_Defense         12  0.05038   -0.1672   -1.778    0.103 0.03775 0.07309 NEGATIVE_REMODELED 0.9259
+    mvAge_Rosoff2023         mtDNA_Maintenance  Metabolic_Stress          9 -0.08352   -0.3791   -1.845   0.1022 0.06408 0.06977 NEGATIVE_REMODELED 0.9259
+    mvAge_Rosoff2023                 UPRmt_ISR  Metabolic_Stress         14   0.8346    0.5621    0.334   0.7437  0.8304   0.804  POSITIVE_ENRICHED 0.9259
+    mvAge_Rosoff2023 Vascular_7q22_Endothelial CrossStudy_Bridge         14    1.109     0.977   0.8215   0.4262    0.41  0.2658  POSITIVE_ENRICHED 0.9259
+    mvAge_Rosoff2023              NAC_GSH_Axis CrossStudy_Bridge         10    1.256     1.093    1.348   0.2107  0.2115   0.206  POSITIVE_ENRICHED 0.9259
+Healthspan_Zenin2019                 Complex_I    OXPHOS_Complex         13    0.465   0.02106   0.2264   0.8247  0.8897  0.8439  POSITIVE_ENRICHED 0.9394
+Healthspan_Zenin2019                Complex_II    OXPHOS_Complex          6   0.3637    0.4349 -0.08899   0.9325  0.9472  0.9302 NEGATIVE_REMODELED 0.9623
+Healthspan_Zenin2019               Complex_III    OXPHOS_Complex          8   0.3182    0.1524  -0.2991   0.7736  0.8093  0.8439 NEGATIVE_REMODELED 0.9283
+Healthspan_Zenin2019                Complex_IV    OXPHOS_Complex         12   0.5162     0.532   0.5587   0.5876  0.6515  0.6744  POSITIVE_ENRICHED 0.9259
+Healthspan_Zenin2019                 Complex_V    OXPHOS_Complex         12   0.7559    0.9351    1.088   0.2999  0.2908  0.2724  POSITIVE_ENRICHED 0.9259
+Healthspan_Zenin2019                 Mitophagy   Mito_QC_Defense         20   0.5655    0.6588   0.7934   0.4373  0.3714  0.4784  POSITIVE_ENRICHED 0.9259
+Healthspan_Zenin2019             Mito_Dynamics   Mito_QC_Defense         12   0.6187    0.6504   0.9155   0.3795  0.3675  0.4983  POSITIVE_ENRICHED 0.9259
+Healthspan_Zenin2019               ROS_Defense   Mito_QC_Defense         12   0.2406    0.2003  -0.7028   0.4967  0.6295   0.608 NEGATIVE_REMODELED 0.9259
+Healthspan_Zenin2019           NAD_TCA_Sirtuin  Metabolic_Stress         17   0.5103     0.699   0.4094   0.6877  0.5769  0.6611  POSITIVE_ENRICHED 0.9259
+Healthspan_Zenin2019           Mito_Biogenesis   Mito_QC_Defense         12  0.01351  -0.09327   -1.439    0.178  0.2167  0.2591 NEGATIVE_REMODELED 0.9259
+Healthspan_Zenin2019         mtDNA_Maintenance  Metabolic_Stress          9   0.3176    0.4647  -0.3305   0.7495    0.88  0.8439 NEGATIVE_REMODELED 0.9259
+Healthspan_Zenin2019                 UPRmt_ISR  Metabolic_Stress         14  -0.1392   -0.4733    -2.33  0.03652 0.05884 0.06977 NEGATIVE_REMODELED 0.9259
+Healthspan_Zenin2019 Vascular_7q22_Endothelial CrossStudy_Bridge         14   0.7055    0.3821    1.424    0.178  0.2666  0.3056  POSITIVE_ENRICHED 0.9259
+Healthspan_Zenin2019              NAC_GSH_Axis CrossStudy_Bridge         10  0.04803   -0.3711  -0.8325   0.4267  0.2547  0.3289 NEGATIVE_REMODELED 0.9259
+Lifespan_Timmers2019                 Complex_I    OXPHOS_Complex         11   0.6048    0.5339   0.1728   0.8663  0.7366  0.8571  POSITIVE_ENRICHED 0.9394
+Lifespan_Timmers2019                Complex_II    OXPHOS_Complex          6   0.3291    0.3681   -1.031   0.3497   0.643  0.5847 NEGATIVE_REMODELED 0.9259
+Lifespan_Timmers2019               Complex_III    OXPHOS_Complex          8    0.861    0.9218    1.125   0.2975  0.3276  0.4352  POSITIVE_ENRICHED 0.9259
+Lifespan_Timmers2019                Complex_IV    OXPHOS_Complex         12   0.8513    0.8333    1.225   0.2463  0.2514  0.3654  POSITIVE_ENRICHED 0.9259
+Lifespan_Timmers2019                 Complex_V    OXPHOS_Complex         12   0.7573    0.7615   0.5717    0.579  0.6299  0.5183  POSITIVE_ENRICHED 0.9259
+Lifespan_Timmers2019                 Mitophagy   Mito_QC_Defense         20   0.2172    0.3084   -1.432   0.1684  0.2529  0.2093 NEGATIVE_REMODELED 0.9259
+Lifespan_Timmers2019             Mito_Dynamics   Mito_QC_Defense         12   0.5615    0.6398  0.04302   0.9665  0.7982  0.9568  POSITIVE_ENRICHED 0.9665
+Lifespan_Timmers2019               ROS_Defense   Mito_QC_Defense         12   0.9308    0.9248    0.755   0.4661  0.3416  0.3223  POSITIVE_ENRICHED 0.9259
+Lifespan_Timmers2019           NAD_TCA_Sirtuin  Metabolic_Stress         17   0.6084    0.1455   0.2137   0.8335  0.9547  0.8106  POSITIVE_ENRICHED 0.9394
+Lifespan_Timmers2019           Mito_Biogenesis   Mito_QC_Defense         12   0.5253    0.4989 -0.07783   0.9394  0.9187  0.9402 NEGATIVE_REMODELED 0.9623
+Lifespan_Timmers2019         mtDNA_Maintenance  Metabolic_Stress          9    0.274    0.8745  -0.8532   0.4183  0.6057  0.5183 NEGATIVE_REMODELED 0.9259
+Lifespan_Timmers2019                 UPRmt_ISR  Metabolic_Stress         14   0.7408    0.4544   0.5979   0.5602  0.6609  0.5581  POSITIVE_ENRICHED 0.9259
+Lifespan_Timmers2019 Vascular_7q22_Endothelial CrossStudy_Bridge         14    0.759    0.3973   0.4554   0.6563  0.7394  0.5017  POSITIVE_ENRICHED 0.9259
+Lifespan_Timmers2019              NAC_GSH_Axis CrossStudy_Bridge         10    0.599     0.674   0.1654   0.8723  0.7213  0.9003  POSITIVE_ENRICHED 0.9394
+
+[SECTION 9] AIM 2A — WITHIN-TISSUE SENMAYO (125-GENE) 3-BRACKET AGE TRAJECTORIES (TOP 30)
+---------------------------------------------------------------------------------------------------------
+                                   Tissue    Tissue_Class  N_Total  Adj_Early_Delta_SD  Adj_Late_Inflection_SD  Late_vs_Mid_MWU_P  Late_MWU_FDR  Hinge_Inflection_P  Adj_Sarle_BC  Adj_GMM2_DeltaBIC                Trajectory_Class
+                                 Prostate           Other      245              0.2169                  0.4094             0.0102        0.1667              0.1613        0.3019             -15.29          MONOTONIC_LINEAR_DRIFT
+                                   Vagina           Other      156             -0.3495                  0.3192             0.0396        0.3881             0.03446        0.3959             -8.457                  FLAT_OR_SPARED
+                          Artery - Tibial        Vascular      663              0.3832                  0.2771          0.0003256       0.01565               0.832        0.3689              41.56     BIMODAL_HETEROGENEITY_NOISE
+                        Muscle - Skeletal Musculoskeletal      803             0.07475                  0.2573          0.0006388       0.01565             0.02772        0.4541              99.98  TRUE_LATE_LIFE_SASP_INFLECTION
+                          Kidney - Cortex           Renal       85             -0.2619                  0.2546             0.2444        0.7072              0.1423        0.4924              5.138 HARDY_ISCHEMIA_BIMODAL_ARTIFACT
+                     Minor Salivary Gland           Other      162              0.4095                  0.2536            0.08613        0.4384              0.8148        0.3919             -12.44          MONOTONIC_LINEAR_DRIFT
+                            Adrenal Gland           Other      258            -0.07753                  0.1947             0.3246        0.7072              0.2722        0.2334              1.927                  FLAT_OR_SPARED
+          Brain - Putamen (basal ganglia)       CNS_Brain      205             0.06333                  0.1937            0.08947        0.4384              0.3072        0.3641              22.41     BIMODAL_HETEROGENEITY_NOISE
+                                   Testis           Other      361              0.1232                  0.1874            0.07848        0.4384              0.2418        0.4087              40.03     BIMODAL_HETEROGENEITY_NOISE
+Brain - Nucleus accumbens (basal ganglia)       CNS_Brain      246             -0.2138                  0.1807             0.2512        0.7072             0.09751        0.3232              33.94     BIMODAL_HETEROGENEITY_NOISE
+                         Brain - Amygdala       CNS_Brain      152             -0.3816                  0.1733              0.164         0.574              0.3179        0.4491              55.96     BIMODAL_HETEROGENEITY_NOISE
+                       Colon - Transverse      Barrier_GI      406            -0.07761                  0.1724             0.4169        0.7509             0.03726        0.3065              11.07                  FLAT_OR_SPARED
+           Skin - Sun Exposed (Lower leg)    Barrier_Skin      701              0.2685                  0.1529             0.1008         0.449              0.8853        0.3183             -18.94                  FLAT_OR_SPARED
+       Brain - Spinal cord (cervical c-1)       CNS_Brain      159             -0.4243                  0.1409             0.3608        0.7072              0.4426        0.3272             -7.982                  FLAT_OR_SPARED
+ Brain - Anterior cingulate cortex (BA24)       CNS_Brain      176             -0.4742                  0.1312             0.4597        0.7509              0.4459        0.4421              67.93     BIMODAL_HETEROGENEITY_NOISE
+                      Brain - Hippocampus       CNS_Brain      197             -0.1825                  0.1299             0.6547        0.9378              0.3259        0.3619                 33     BIMODAL_HETEROGENEITY_NOISE
+      Skin - Not Sun Exposed (Suprapubic)    Barrier_Skin      604              0.1769                  0.1015             0.3522        0.7072              0.4923        0.3265             -8.636                  FLAT_OR_SPARED
+             Adipose - Visceral (Omentum)       Metabolic      541             -0.0541                 0.08882             0.6888        0.9378              0.5781        0.3983              11.92                  FLAT_OR_SPARED
+                                     Lung    Barrier_Lung      578             0.09926                 0.07102             0.4152        0.7509              0.7042        0.2675             -17.75                  FLAT_OR_SPARED
+          Brain - Caudate (basal ganglia)       CNS_Brain      246             -0.1328                 0.06016             0.2657        0.7072               0.237         0.361              5.453                  FLAT_OR_SPARED
+            Brain - Cerebellar Hemisphere       CNS_Brain      215             -0.3893                 0.05518             0.4366        0.7509              0.0362        0.3154               33.3     BIMODAL_HETEROGENEITY_NOISE
+      Cells - EBV-transformed lymphocytes   Hematopoietic      174              0.1149                 0.03084             0.6339        0.9378               0.995        0.2525             -9.741                  FLAT_OR_SPARED
+                  Breast - Mammary Tissue           Other      459              0.2668                 0.02305             0.8261        0.9414              0.1199        0.3524              5.991                  FLAT_OR_SPARED
+                                  Thyroid           Other      653             0.06719                 0.01753             0.9412        0.9763              0.4494        0.1886             -1.953                  FLAT_OR_SPARED
+                           Brain - Cortex       CNS_Brain      255            -0.08584                 0.01023             0.2794        0.7072              0.9562        0.4287               50.7     BIMODAL_HETEROGENEITY_NOISE
+                                   Spleen   Hematopoietic      241              0.2807                 0.01023              0.966        0.9763              0.8161        0.3319              4.995                  FLAT_OR_SPARED
+                                Pituitary           Other      283              0.1569                0.009653             0.9305        0.9763              0.8644        0.5043              44.46     BIMODAL_HETEROGENEITY_NOISE
+                   Esophagus - Muscularis           Other      515               0.224                0.008305             0.9763        0.9763              0.4533        0.3129             -1.187                  FLAT_OR_SPARED
+                       Brain - Cerebellum       CNS_Brain      241             -0.3685                0.002066             0.9169        0.9763             0.05057        0.3958              43.66     BIMODAL_HETEROGENEITY_NOISE
+                           Artery - Aorta        Vascular      432              0.4424                0.001715             0.7555        0.9378              0.0265        0.3461             -8.103          MONOTONIC_LINEAR_DRIFT
+
+[SECTION 10] AIM 2B — SENMAYO SASP SECRETOME SUB-COMPARTMENT REPLICATION (TOP 20)
+---------------------------------------------------------------------------------------------------------
+                                   Tissue  Adj_Late_Inflection_SD  Late_vs_Mid_MWU_P  Late_MWU_FDR  Age_Spearman_Rho                Trajectory_Class
+                                 Prostate                  0.4149           0.005641       0.09213            0.2666          MONOTONIC_LINEAR_DRIFT
+                                   Vagina                  0.3154            0.03864        0.3278           0.02785                  FLAT_OR_SPARED
+                          Artery - Tibial                  0.2836          0.0001937      0.009493            0.2472     BIMODAL_HETEROGENEITY_NOISE
+                          Kidney - Cortex                  0.2767             0.2706        0.7297           0.09184 HARDY_ISCHEMIA_BIMODAL_ARTIFACT
+                     Minor Salivary Gland                  0.2524            0.06756        0.3927            0.2163          MONOTONIC_LINEAR_DRIFT
+                        Muscle - Skeletal                  0.2453           0.001138       0.02789            0.1417     BIMODAL_HETEROGENEITY_NOISE
+                                   Testis                  0.2111            0.04014        0.3278            0.1134     BIMODAL_HETEROGENEITY_NOISE
+          Brain - Putamen (basal ganglia)                  0.2094            0.05226        0.3658            0.1511     BIMODAL_HETEROGENEITY_NOISE
+                         Brain - Amygdala                  0.2087             0.1277        0.5214           0.06359     BIMODAL_HETEROGENEITY_NOISE
+                            Adrenal Gland                  0.2017             0.3381         0.753            0.0609                  FLAT_OR_SPARED
+Brain - Nucleus accumbens (basal ganglia)                  0.1942              0.187        0.6546           0.05915     BIMODAL_HETEROGENEITY_NOISE
+           Skin - Sun Exposed (Lower leg)                  0.1765            0.08015        0.3927            0.1402                  FLAT_OR_SPARED
+       Brain - Spinal cord (cervical c-1)                  0.1518              0.355        0.7563           0.06972                  FLAT_OR_SPARED
+                       Colon - Transverse                  0.1431             0.5442        0.8805           0.03277     BIMODAL_HETEROGENEITY_NOISE
+                      Brain - Hippocampus                  0.1416             0.6507        0.8856           0.02478     BIMODAL_HETEROGENEITY_NOISE
+ Brain - Anterior cingulate cortex (BA24)                  0.1322             0.4212        0.7937         -0.008995     BIMODAL_HETEROGENEITY_NOISE
+      Skin - Not Sun Exposed (Suprapubic)                  0.1071             0.3124        0.7297           0.05696                  FLAT_OR_SPARED
+             Adipose - Visceral (Omentum)                 0.08206             0.6785        0.8856           0.01115                  FLAT_OR_SPARED
+          Brain - Caudate (basal ganglia)                 0.06244             0.2323        0.7297           0.09177     BIMODAL_HETEROGENEITY_NOISE
+                                  Thyroid                 0.05227             0.7053        0.8856            0.0486                  FLAT_OR_SPARED
+
+[SECTION 11] AIM 3A — FOUR-TIER OXPHOS x NAC/GSH FLUX SUMMARY (ALL / PERIPHERAL / COLLAPSED / CELL-ADJ / NO-GPX4)
+---------------------------------------------------------------------------------------------------------
+                  Tier status  n_tissues  spearman_rho  spearman_p  pearson_r  pearson_p  boot_ci_low  boot_ci_high  partial_r_adj_senmayo  partial_p_adj_senmayo  within_tissue_median_r  within_tissue_frac_pos  donor_block_boot_ci_low  donor_block_boot_ci_high
+           ALL_TISSUES     OK         50        0.3881    0.005349     0.5632  2.061e-05      0.07797        0.6275                 0.4809              0.0004077                  0.5795                       1                    0.292                    0.5887
+PERIPHERAL_ONLY_NO_CNS     OK         37       0.01873      0.9124     0.2366     0.1587      -0.3646        0.3884                 0.1163                  0.493                   0.467                       1                      NaN                       NaN
+ORGAN_SYSTEM_COLLAPSED     OK         11        0.2545        0.45     0.5034     0.1144      -0.4864        0.7767                  0.545                0.08294                  0.5432                       1                      NaN                       NaN
+CELL_FRACTION_ADJUSTED     OK         50         0.116      0.4226     0.2351     0.1003      -0.2168        0.3912                 0.2293                 0.1091                  0.5795                       1                      NaN                       NaN
+  ZERO_OVERLAP_NO_GPX4     OK         50        0.3245     0.02151     0.4675  0.0006191     -0.03501         0.575                 0.3515                0.01232                  0.5795                       1                      NaN                       NaN
+
+[SECTION 12] AIM 3B — COMPLEX I-V & BIOENERGETIC SUBMODULE FLUX BREAKDOWN vs. NAC/GSH
+---------------------------------------------------------------------------------------------------------
+       Submodule  N_Tissues  Mean_Age_Slope  Spearman_Rho_vs_GSH  Spearman_P  Pearson_R_vs_GSH  Pearson_P  WithinTissue_Median_r  Spearman_FDR
+NAD_Salvage_Core         50         -0.0174               0.5494   3.598e-05            0.6864  3.735e-08                 0.4332     0.0002779
+       UPRmt_ISR         50       -0.001036               0.5382   5.558e-05            0.5992  4.274e-06                 0.6796     0.0002779
+     ROS_Defense         50        -0.02736               0.4492    0.001066            0.5647  1.935e-05                 0.6894      0.003554
+       Complex_I         50        -0.03336               0.4192    0.002447            0.6033   3.53e-06                 0.5618      0.006118
+       Mitophagy         50        -0.02122               0.3998    0.004025            0.5234  9.612e-05                 0.5901      0.007153
+   Mito_Dynamics         50        -0.02496               0.3972    0.004292             0.553  3.122e-05                 0.5945      0.007153
+      Complex_IV         50        -0.03894               0.3835    0.005971            0.5541  2.985e-05                 0.5473      0.008007
+       Complex_V         50        -0.04549               0.3806    0.006406              0.53  7.544e-05                 0.5505      0.008007
+     Complex_III         50        -0.04338               0.3652    0.009116            0.5444  4.374e-05                 0.5263       0.01013
+      Complex_II         50        -0.03528               0.3377     0.01646            0.5384   5.51e-05                  0.588       0.01646
+
+[SECTION 13] AIM 3C — PER-TISSUE HUBER-ADJUSTED AGE SLOPES (TOP 25 BY OXPHOS DECLINE)
+---------------------------------------------------------------------------------------------------------
+                                  Tissue  Tissue_Class  N_Samples  Slope_OXPHOS_Composite  Slope_NAC_GSH_Axis  Slope_OXPHOS_CellAdj  Slope_NAC_GSH_CellAdj  Slope_ROS_Defense  Slope_NAD_Salvage_Core  WithinTissue_OXPHOS_GSH_r
+                        Brain - Amygdala     CNS_Brain        152                 -0.2522             -0.1269              -0.04897                0.04729             -0.241                  -0.208                     0.8536
+            Brain - Frontal Cortex (BA9)     CNS_Brain        209                 -0.2034             -0.0888             -0.004682                0.02655            -0.1928                 -0.1724                     0.7301
+Brain - Anterior cingulate cortex (BA24)     CNS_Brain        176                 -0.1863            -0.06769              -0.08917              -0.006497            -0.1724                 -0.1323                     0.8145
+                      Brain - Cerebellum     CNS_Brain        241                 -0.1528            -0.09963              -0.02837               -0.03313            -0.1568                 -0.1465                     0.7674
+                                   Ovary         Other        180                 -0.1396             -0.1036               -0.1355                -0.1231           -0.05832                 -0.1027                     0.2658
+                    Brain - Hypothalamus     CNS_Brain        202                 -0.1331            -0.07701              -0.02062               -0.02138            -0.1149                 -0.1122                     0.8776
+                         Artery - Tibial      Vascular        663                 -0.1296             0.07628               -0.1319               -0.01319           -0.09135                 0.01646                      0.136
+                     Brain - Hippocampus     CNS_Brain        197                 -0.1258            -0.03148              -0.03433               0.007974           -0.09959                -0.07985                     0.8802
+         Brain - Caudate (basal ganglia)     CNS_Brain        246                 -0.1137            -0.03389              -0.09466               -0.05577           -0.06452                -0.04463                     0.8871
+                                  Uterus         Other        142                  -0.112             0.01676               -0.1136               0.006291            -0.1622                -0.04759                     0.4277
+                Brain - Substantia nigra     CNS_Brain        139                -0.09427           -0.007984              0.008917                0.06094           -0.06906                -0.07683                     0.8634
+                         Kidney - Cortex         Renal         85                 -0.0882             0.01278              -0.09628               -0.03126           -0.05602                -0.01314                     0.7599
+                                    Lung  Barrier_Lung        578                -0.08393            -0.05068              -0.08084               -0.04499            -0.0897                -0.04753                     0.4448
+                          Brain - Cortex     CNS_Brain        255                 -0.0726             0.01147              0.008812                0.04054           -0.06506                -0.06992                     0.7731
+                             Whole Blood Hematopoietic        755                -0.07106            -0.02638              -0.06192              -0.007592           -0.04527                -0.05801                      0.824
+                      Esophagus - Mucosa    Barrier_GI        555                -0.06903             0.03911              -0.05872                0.04631           -0.03883                 0.03665                      0.518
+           Brain - Cerebellar Hemisphere     CNS_Brain        215                -0.06364             0.01587              -0.02465                 0.0286           -0.05707                -0.04036                     0.7682
+                 Breast - Mammary Tissue         Other        459                -0.06133             0.01712              -0.03911              -0.004192           -0.04803                -0.02475                     0.3524
+                  Heart - Left Ventricle       Cardiac        432                -0.06007            -0.01953              -0.05333                -0.0218           -0.04683                -0.03348                     0.6548
+                                 Bladder         Other         21                -0.05264            -0.08584                -0.075               -0.03044            -0.1152                -0.06433                     0.5811
+                          Artery - Aorta      Vascular        432                -0.05232             0.07156              -0.05042                0.06499           -0.01516                -0.06436                     0.2743
+                                  Spleen Hematopoietic        241                -0.05025             0.02032              -0.05054                 0.0165           -0.02052                 0.05599                     0.6103
+                                  Testis         Other        361                 -0.0455             0.04336              -0.06191               -0.02371            0.02642                -0.02072                      0.467
+                          Nerve - Tibial         Other        619                -0.03561            -0.02191              -0.05022               -0.04586          0.0002774                -0.02767                     0.4194
+   Esophagus - Gastroesophageal Junction         Other        375                -0.03362             0.00687              -0.03673               -0.01986            0.01512                 0.06457                     0.5812
+
+[SECTION 14] AIM 4A — SMTSD-ADJUSTED NETWORK TOPOLOGY GLOBAL SUMMARY (AGED 60-79y vs YOUNG 20-39y)
+---------------------------------------------------------------------------------------------------------
+{
+  "status": "OK",
+  "tissue_fixed_effects_removed": true,
+  "n_young_samples": 2637,
+  "n_aged_samples": 6419,
+  "n_modules": 16,
+  "dropped_modules": [],
+  "young_fiedler_connectivity": 0.7147828268973344,
+  "aged_fiedler_connectivity": 0.6473387481963848,
+  "delta_fiedler": -0.0674440787009496,
+  "delta_fiedler_perm_p": 0.1485148514851485,
+  "n_permutations": 100,
+  "n_within_tissue_meta_tissues": 34,
+  "young_mean_abs_partial_r": 0.08809190231024717,
+  "aged_mean_abs_partial_r": 0.08478760668009547,
+  "top_rewired_edge": "Astrocyte_GlutCycle--Inflamm_103C_Flare (Delta=-0.073, P=0.0099)"
+}
+
+[SECTION 15] AIM 4B — SMTSD-ADJUSTED NODE CENTRALITY SHIFT (WEIGHTED DEGREE & EIGENVECTOR)
+---------------------------------------------------------------------------------------------------------
+                   Module  Young_Weighted_Degree  Aged_Weighted_Degree  Delta_Degree_Aged_vs_Young  Young_Eigenvector_Cent  Aged_Eigenvector_Cent  Delta_Eigenvector_Cent
+             SenMayo_SASP                  1.635                 1.651                     0.01635                 0.07123                0.07551                 0.00428
+              ROS_Defense                  1.305                 1.315                     0.01019                 0.05941                0.06198                0.002574
+             NAC_GSH_Axis                 0.9511                0.9582                     0.00711                 0.04262                0.04472                0.002104
+         NAD_Salvage_Core                  1.282                  1.27                    -0.01206                 0.06326                0.06451                0.001245
+    SenMayo_Intracellular                  1.562                 1.534                    -0.02828                 0.07233                0.07455                0.002219
+               Complex_IV                  1.526                 1.483                    -0.04353                 0.07289                0.07231              -0.0005841
+      Astrocyte_GlutCycle                 0.8111                0.7659                    -0.04519                 0.03731                0.03636              -0.0009437
+            Mito_Dynamics                    1.7                  1.65                    -0.04981                 0.08159                0.08135              -0.0002408
+                UPRmt_ISR                  1.097                 1.039                    -0.05798                 0.05001                0.04928              -0.0007316
+Vascular_7q22_Endothelial                  1.184                 1.115                    -0.06817                 0.05647                 0.0568               0.0003312
+              Complex_III                  1.433                 1.358                    -0.07502                 0.06993                0.06868               -0.001254
+                Complex_V                  1.384                 1.308                    -0.07639                  0.0688                0.06686               -0.001934
+                Mitophagy                  1.448                 1.364                    -0.08373                 0.06951                0.06712               -0.002386
+               Complex_II                  1.394                 1.303                    -0.09104                  0.0687                0.06592               -0.002779
+       Inflamm_103C_Flare                  1.062                0.9681                     -0.0939                 0.04863                0.04869               6.152e-05
+                Complex_I                  1.368                 1.267                     -0.1016                 0.06732                0.06536               -0.001961
+
+[SECTION 16] AIM 4C — TOP SMTSD-ADJUSTED PARTIAL-CORRELATION REWIRING EDGES (WITH STRATIFIED PERM P)
+---------------------------------------------------------------------------------------------------------
+                 Module_A                  Module_B  Young_Partial_r  Aged_Partial_r  Delta_Partial_r  Abs_Rewiring  Stratified_Perm_P  Stratified_Perm_FDR
+      Astrocyte_GlutCycle        Inflamm_103C_Flare           0.1311         0.05781         -0.07328       0.07328           0.009901                0.198
+            Mito_Dynamics                 UPRmt_ISR           0.1664         0.09552         -0.07084       0.07084           0.009901                0.198
+             NAC_GSH_Axis       Astrocyte_GlutCycle          0.04341          0.1119          0.06844       0.06844            0.05941               0.3395
+         NAD_Salvage_Core       Astrocyte_GlutCycle          0.02379         0.07113          0.04734       0.04734            0.05941               0.3395
+               Complex_IV             Mito_Dynamics          -0.1545         -0.1082          0.04625       0.04625             0.0198               0.3395
+                Mitophagy Vascular_7q22_Endothelial           0.1638          0.1176         -0.04616       0.04616             0.1089               0.4668
+            Mito_Dynamics              NAC_GSH_Axis          0.01667         0.06281          0.04614       0.04614             0.0297               0.3395
+         NAD_Salvage_Core Vascular_7q22_Endothelial           0.1597          0.1155         -0.04415       0.04415             0.0297               0.3395
+                Mitophagy                 UPRmt_ISR          0.01654         0.06015          0.04362       0.04362           0.009901                0.198
+               Complex_IV       Astrocyte_GlutCycle         -0.07546        -0.03223          0.04323       0.04323           0.009901                0.198
+              Complex_III                 Mitophagy         -0.08743         -0.0446          0.04283       0.04283             0.0396               0.3395
+    SenMayo_Intracellular        Inflamm_103C_Flare          0.08409          0.1263          0.04222       0.04222             0.0297               0.3395
+                UPRmt_ISR     SenMayo_Intracellular           0.1829          0.1421         -0.04076       0.04076            0.05941               0.3395
+               Complex_II                 UPRmt_ISR         -0.02224         0.01788          0.04011       0.04011             0.0495               0.3395
+                Mitophagy               ROS_Defense           0.1232         0.08384         -0.03938       0.03938            0.05941               0.3395
+                UPRmt_ISR              NAC_GSH_Axis           0.2438          0.2058         -0.03807       0.03807            0.05941               0.3395
+              ROS_Defense     SenMayo_Intracellular         0.004629          0.0423          0.03768       0.03768             0.0396               0.3395
+              Complex_III          NAD_Salvage_Core          0.01332         0.04973          0.03641       0.03641           0.009901                0.198
+               Complex_II             Mito_Dynamics           0.1705          0.1366          -0.0339        0.0339           0.009901                0.198
+Vascular_7q22_Endothelial       Astrocyte_GlutCycle          0.09477         0.06107         -0.03369       0.03369             0.1485               0.5092
+              Complex_III       Astrocyte_GlutCycle          0.04051        0.007928         -0.03258       0.03258            0.05941               0.3395
+             SenMayo_SASP       Astrocyte_GlutCycle          0.07523         0.04546         -0.02977       0.02977             0.1089               0.4668
+                Complex_I                 UPRmt_ISR          0.02575       -0.003833         -0.02958       0.02958             0.0396               0.3395
+             NAC_GSH_Axis        Inflamm_103C_Flare         -0.01816        0.009721          0.02788       0.02788             0.2178               0.5941
+              ROS_Defense                 UPRmt_ISR          0.01878         0.04647          0.02769       0.02769             0.2079               0.5941
+
+[SECTION 17] AIM 4D — WITHIN-TISSUE FISHER-Z RANDOM-EFFECTS META-ANALYZED EDGES (CNS vs PERIPHERAL)
+---------------------------------------------------------------------------------------------------------
+             Module_A                  Module_B  N_Tissues_Meta  RE_Meta_Delta_Z  RE_Meta_SE  RE_Meta_P  CNS_Mean_Delta_Z  Peripheral_Mean_Delta_Z  RE_Meta_FDR
+            UPRmt_ISR              NAC_GSH_Axis              34         -0.05803     0.02558    0.02329               NaN                 -0.04419       0.9642
+        Mito_Dynamics                 UPRmt_ISR              34         -0.04601     0.02558    0.07208               NaN                 -0.04257       0.9642
+            UPRmt_ISR     SenMayo_Intracellular              34         -0.04449     0.02558    0.08201               NaN                 -0.05107       0.9642
+         NAC_GSH_Axis       Astrocyte_GlutCycle              34          0.04081     0.02558     0.1106               NaN                   0.0426       0.9642
+         SenMayo_SASP       Astrocyte_GlutCycle              34         -0.04028     0.02558     0.1153               NaN                 -0.04667       0.9642
+            Mitophagy              NAC_GSH_Axis              34         -0.03987     0.02558     0.1191               NaN                 -0.04116       0.9642
+  Astrocyte_GlutCycle        Inflamm_103C_Flare              34         -0.03909     0.02558     0.1265               NaN                 -0.03154       0.9642
+           Complex_IV                 UPRmt_ISR              34          0.03755     0.02558     0.1421               NaN                  0.03308       0.9642
+            Complex_I             Mito_Dynamics              34          0.03651     0.02558     0.1535               NaN                  0.02132       0.9642
+            Mitophagy        Inflamm_103C_Flare              34          0.03613     0.02558     0.1578               NaN                  0.04748       0.9642
+        Mito_Dynamics              NAC_GSH_Axis              34          0.03465     0.02558     0.1756               NaN                  0.03159       0.9642
+     NAD_Salvage_Core        Inflamm_103C_Flare              34          0.03409     0.02558     0.1826               NaN                   0.0351       0.9642
+            Mitophagy       Astrocyte_GlutCycle              34          0.03136     0.02558     0.2202               NaN                  0.04006       0.9642
+            Mitophagy Vascular_7q22_Endothelial              34         -0.03101     0.02558     0.2254               NaN                  -0.0224       0.9642
+            Complex_I                 UPRmt_ISR              34         -0.03038     0.02558      0.235               NaN                 -0.01467       0.9642
+          Complex_III          NAD_Salvage_Core              34          0.02998     0.02558     0.2412               NaN                  0.02075       0.9642
+           Complex_IV       Astrocyte_GlutCycle              34          0.02985     0.02558     0.2432               NaN                  0.03393       0.9642
+         NAC_GSH_Axis              SenMayo_SASP              34          0.02888     0.02558     0.2588               NaN                  0.03825       0.9642
+           Complex_II Vascular_7q22_Endothelial              34          0.02782     0.02558     0.2768               NaN                   0.0217       0.9642
+     NAD_Salvage_Core Vascular_7q22_Endothelial              34         -0.02778     0.02558     0.2774               NaN                 -0.02662       0.9642
+          ROS_Defense                 UPRmt_ISR              34          0.02676     0.02558     0.2955               NaN                  0.01141       0.9642
+SenMayo_Intracellular        Inflamm_103C_Flare              34          0.02649     0.02558     0.3004               NaN                  0.03238       0.9642
+        Mito_Dynamics       Astrocyte_GlutCycle              34         -0.02647     0.02558     0.3009               NaN                 -0.03006       0.9642
+     NAD_Salvage_Core       Astrocyte_GlutCycle              34          0.02483     0.02558     0.3318               NaN                  0.01979       0.9642
+        Mito_Dynamics     SenMayo_Intracellular              34          0.02472     0.02558     0.3338               NaN                  0.03613       0.9642
+
+[SECTION 18] AIM 5A — EFFICACY-GATED PARETO TISSUE THERAPEUTIC PRIORITIZATION (DECOUPLED SAFETY vs HETEROGENEITY)
+---------------------------------------------------------------------------------------------------------
+Stratum Counts: {"SPARED_OR_LOW_PRIORITY": 31, "CNS_REDOX_GSH_CANDIDATE": 8, "DUAL_BACKFIRE_CAUTION_SKIN_OR_HEME": 5, "PERIPHERAL_REDOX_GSH_CANDIDATE": 4, "PULSED_SENOLYTIC_PRIORITY": 1}
+
+                                  Tissue    Tissue_Class                Trajectory_Class  Senolytic_Need_Score  Redox_OXPHOS_Need_Score  Safety_Backfire_Guard     Statistical_Confidence_Flag  Pareto_Optimal                Therapeutic_Stratum
+                        Brain - Amygdala       CNS_Brain     BIMODAL_HETEROGENEITY_NOISE                0.1733                  0.05723                      0     BIMODAL_HETEROGENEITY_NOISE            True            CNS_REDOX_GSH_CANDIDATE
+                         Artery - Tibial        Vascular     BIMODAL_HETEROGENEITY_NOISE                0.2771                  0.01296                 0.0841     BIMODAL_HETEROGENEITY_NOISE            True     PERIPHERAL_REDOX_GSH_CANDIDATE
+                         Kidney - Cortex           Renal HARDY_ISCHEMIA_BIMODAL_ARTIFACT                0.2546                  0.00882                 0.0807 HARDY_ISCHEMIA_BIMODAL_ARTIFACT            True             SPARED_OR_LOW_PRIORITY
+                                  Testis           Other     BIMODAL_HETEROGENEITY_NOISE                0.1874                  0.00455                 0.0007     BIMODAL_HETEROGENEITY_NOISE            True             SPARED_OR_LOW_PRIORITY
+                       Muscle - Skeletal Musculoskeletal  TRUE_LATE_LIFE_SASP_INFLECTION                0.2573                 0.002211                 0.0434                  CLEAN_UNIMODAL            True          PULSED_SENOLYTIC_PRIORITY
+                                Prostate           Other          MONOTONIC_LINEAR_DRIFT                0.4094                        0                 0.1324                  CLEAN_UNIMODAL            True             SPARED_OR_LOW_PRIORITY
+                                  Vagina           Other                  FLAT_OR_SPARED                0.3192                        0                      0                  CLEAN_UNIMODAL            True             SPARED_OR_LOW_PRIORITY
+            Brain - Frontal Cortex (BA9)       CNS_Brain     BIMODAL_HETEROGENEITY_NOISE                     0                   0.0384                      0     BIMODAL_HETEROGENEITY_NOISE           False            CNS_REDOX_GSH_CANDIDATE
+Brain - Anterior cingulate cortex (BA24)       CNS_Brain     BIMODAL_HETEROGENEITY_NOISE                0.1312                  0.03124                 0.0044     BIMODAL_HETEROGENEITY_NOISE           False            CNS_REDOX_GSH_CANDIDATE
+                      Brain - Cerebellum       CNS_Brain     BIMODAL_HETEROGENEITY_NOISE              0.002066                  0.03049                      0     BIMODAL_HETEROGENEITY_NOISE           False            CNS_REDOX_GSH_CANDIDATE
+                                   Ovary           Other                  FLAT_OR_SPARED                     0                  0.02841                      0                  CLEAN_UNIMODAL           False     PERIPHERAL_REDOX_GSH_CANDIDATE
+                    Brain - Hypothalamus       CNS_Brain                  FLAT_OR_SPARED                     0                  0.02356                      0                  CLEAN_UNIMODAL           False            CNS_REDOX_GSH_CANDIDATE
+                     Brain - Hippocampus       CNS_Brain     BIMODAL_HETEROGENEITY_NOISE                0.1299                  0.01654                      0     BIMODAL_HETEROGENEITY_NOISE           False            CNS_REDOX_GSH_CANDIDATE
+         Brain - Caudate (basal ganglia)       CNS_Brain                  FLAT_OR_SPARED               0.06016                  0.01523                 0.0509                  CLEAN_UNIMODAL           False            CNS_REDOX_GSH_CANDIDATE
+                                    Lung    Barrier_Lung                  FLAT_OR_SPARED               0.07102                  0.01265                      0                  CLEAN_UNIMODAL           False     PERIPHERAL_REDOX_GSH_CANDIDATE
+                                  Uterus           Other                  FLAT_OR_SPARED                     0                   0.0112                      0                  CLEAN_UNIMODAL           False     PERIPHERAL_REDOX_GSH_CANDIDATE
+                Brain - Substantia nigra       CNS_Brain                  FLAT_OR_SPARED                     0                  0.01018                      0                  CLEAN_UNIMODAL           False            CNS_REDOX_GSH_CANDIDATE
+                             Whole Blood   Hematopoietic     BIMODAL_HETEROGENEITY_NOISE                     0                 0.008981                   0.45     BIMODAL_HETEROGENEITY_NOISE           False DUAL_BACKFIRE_CAUTION_SKIN_OR_HEME
+                          Brain - Cortex       CNS_Brain     BIMODAL_HETEROGENEITY_NOISE               0.01023                  0.00726                      0     BIMODAL_HETEROGENEITY_NOISE           False             SPARED_OR_LOW_PRIORITY
+                  Heart - Left Ventricle         Cardiac     BIMODAL_HETEROGENEITY_NOISE                     0                  0.00718                      0     BIMODAL_HETEROGENEITY_NOISE           False             SPARED_OR_LOW_PRIORITY
+                      Esophagus - Mucosa      Barrier_GI                  FLAT_OR_SPARED                     0                 0.006903                 0.0335                  CLEAN_UNIMODAL           False             SPARED_OR_LOW_PRIORITY
+           Brain - Cerebellar Hemisphere       CNS_Brain     BIMODAL_HETEROGENEITY_NOISE               0.05518                 0.006364                      0     BIMODAL_HETEROGENEITY_NOISE           False             SPARED_OR_LOW_PRIORITY
+                 Breast - Mammary Tissue           Other                  FLAT_OR_SPARED               0.02305                 0.006133                  0.043                  CLEAN_UNIMODAL           False             SPARED_OR_LOW_PRIORITY
+                          Artery - Aorta        Vascular          MONOTONIC_LINEAR_DRIFT              0.001715                 0.005232                  0.001                  CLEAN_UNIMODAL           False             SPARED_OR_LOW_PRIORITY
+                                 Stomach           Other                  FLAT_OR_SPARED                     0                 0.005177                      0                  CLEAN_UNIMODAL           False             SPARED_OR_LOW_PRIORITY
+                                  Spleen   Hematopoietic                  FLAT_OR_SPARED               0.01023                 0.005025                   0.45                  CLEAN_UNIMODAL           False DUAL_BACKFIRE_CAUTION_SKIN_OR_HEME
+                          Nerve - Tibial           Other                  FLAT_OR_SPARED                     0                 0.004342                 0.0465                  CLEAN_UNIMODAL           False             SPARED_OR_LOW_PRIORITY
+   Esophagus - Gastroesophageal Junction           Other                  FLAT_OR_SPARED                     0                 0.003362                      0                  CLEAN_UNIMODAL           False             SPARED_OR_LOW_PRIORITY
+        Small Intestine - Terminal Ileum      Barrier_GI                  FLAT_OR_SPARED                     0                 0.002295                      0                  CLEAN_UNIMODAL           False             SPARED_OR_LOW_PRIORITY
+                  Esophagus - Muscularis           Other                  FLAT_OR_SPARED              0.008305                 0.002142                      0                  CLEAN_UNIMODAL           False             SPARED_OR_LOW_PRIORITY
+                               Pituitary           Other     BIMODAL_HETEROGENEITY_NOISE              0.009653                   0.0017                      0     BIMODAL_HETEROGENEITY_NOISE           False             SPARED_OR_LOW_PRIORITY
+                                Pancreas       Metabolic                  FLAT_OR_SPARED                     0                 0.001679                      0                  CLEAN_UNIMODAL           False             SPARED_OR_LOW_PRIORITY
+                Heart - Atrial Appendage         Cardiac                  FLAT_OR_SPARED                     0                 0.001087                      0                  CLEAN_UNIMODAL           False             SPARED_OR_LOW_PRIORITY
+                      Colon - Transverse      Barrier_GI                  FLAT_OR_SPARED                0.1724                7.858e-05                 0.0533                  CLEAN_UNIMODAL           False             SPARED_OR_LOW_PRIORITY
+                    Minor Salivary Gland           Other          MONOTONIC_LINEAR_DRIFT                0.2536                        0                 0.1711                  CLEAN_UNIMODAL           False             SPARED_OR_LOW_PRIORITY
+
+[SECTION 19] AIM 5B — PULSED SENOLYTIC vs CONTINUOUS REDOX TRANSLATIONAL MATRIX
+---------------------------------------------------------------------------------------------------------
+1. PULSED_SENOLYTIC_PRIORITY: Within-tissue FDR-significant late-life SASP inflection with low
+   103C/hematopoietic safety risk -> intermittent hit-and-run D+Q / fisetin candidate.
+2. CNS_REDOX_GSH_CANDIDATE & PERIPHERAL_REDOX_GSH_CANDIDATE: High OXPHOS-decline x GSH-depletion
+   organs anchored for Arm 2 redox/Nrf2 support (cleanest 083DvE anchors: sulforaphane, L-glutamine).
+3. DUAL_BACKFIRE_CAUTION_SKIN_OR_HEME: Skin (103CvA flare) & Whole Blood/Spleen/EBV (cytopenia)
+   handed off explicitly to Study 083DvG (OpenFDA FAERS).
+
+[SECTION 20] AIM 6 — HARDY DEATH-SCALE, ISCHEMIC TIME, RIN & SEX PARTIAL-R2 DECOMPOSITION
+---------------------------------------------------------------------------------------------------------
+                                   Tissue  Covariate_R2_Explained  Partial_R2_DTHHRDY  Partial_R2_SMTSISCH  Partial_R2_SMRIN  Partial_R2_SEX  Raw_Sarle_BC  Adj_Sarle_BC                Trajectory_Class
+                 Brain - Substantia nigra                  0.2763           0.0003698             0.003805            0.2652        0.001147        0.3028        0.2949                  FLAT_OR_SPARED
+                     Brain - Hypothalamus                  0.2463             0.02023            0.0007482            0.2068        0.006695        0.2671        0.2702                  FLAT_OR_SPARED
+                       Colon - Transverse                  0.2431             0.05186              0.04162          0.006325       0.0007936         0.331        0.3065                  FLAT_OR_SPARED
+                                     Lung                  0.2095             0.03008              0.06461           0.01099       2.018e-05         0.321        0.2675                  FLAT_OR_SPARED
+       Brain - Spinal cord (cervical c-1)                  0.2087             0.01491              0.00136            0.2079       0.0001088        0.2724        0.3272                  FLAT_OR_SPARED
+          Brain - Caudate (basal ganglia)                  0.1998             0.04223              0.01877            0.1444        0.001168        0.2939         0.361                  FLAT_OR_SPARED
+         Small Intestine - Terminal Ileum                  0.1857            0.003954               0.1325          0.002133       0.0001178        0.3405         0.281                  FLAT_OR_SPARED
+                                   Vagina                  0.1848            0.001065            6.649e-05            0.1175               0        0.4188        0.3959                  FLAT_OR_SPARED
+Brain - Nucleus accumbens (basal ganglia)                  0.1837             0.00846             0.003531            0.1785        0.002372        0.2477        0.3232     BIMODAL_HETEROGENEITY_NOISE
+                                  Thyroid                  0.1785             0.02732              0.03893          0.009574        0.006383        0.2105        0.1886                  FLAT_OR_SPARED
+            Brain - Cerebellar Hemisphere                  0.1749             0.01595               0.0146            0.1552       0.0002331         0.259        0.3154     BIMODAL_HETEROGENEITY_NOISE
+                   Adipose - Subcutaneous                   0.173             0.04679              0.02422          0.006675        0.002029        0.3305        0.3062                  FLAT_OR_SPARED
+                                  Stomach                  0.1666              0.0232              0.01819            0.1361       0.0002096        0.3838        0.3486                  FLAT_OR_SPARED
+                          Kidney - Cortex                  0.1519            0.002855             0.009417            0.1525        0.008915        0.5721        0.4924 HARDY_ISCHEMIA_BIMODAL_ARTIFACT
+                                    Liver                  0.1488            0.001958              0.08624          0.002283       0.0001951        0.3369        0.4003     BIMODAL_HETEROGENEITY_NOISE
+
+[SECTION 21] AIM 7 — NEGATIVE & POSITIVE CALIBRATION CONTROLS (DX1-DX4)
+---------------------------------------------------------------------------------------------------------
+{
+  "n_evaluated": 4,
+  "all_clean": true,
+  "DX1_Perm_Median_P": 0.49267160577492486,
+  "DX1_Perm_FPR05": 0.0625,
+  "DX1_Pass": true,
+  "DX2_Housekeeping_Median_Slope": -0.010000309561735261,
+  "DX2_Housekeeping_SignTest_P": 0.10737600575610173,
+  "DX2_Pass": true,
+  "DX3_Positive_Aging_Median_Slope": 0.15855601717271428,
+  "DX3_Positive_Aging_FracPos": 0.98,
+  "DX3_Pass": true,
+  "DX4_Hardy_Variance_Audited": true,
+  "DX4_Pass": true
+}
+
+[SECTION 22] AIM 8 — SPLIT 4-STATE FALSIFICATION GATE & CROSS-STUDY BRIDGE (083DvA-E -> 083DvF -> 083DvG)
+---------------------------------------------------------------------------------------------------------
+{
+  "Data_Availability": "COMPLETE_GTEX_V8_SAMPLE_LEVEL (50_TISSUES; Complex_V=12)",
+  "Analysis_Validity": "VALID_WITHIN_TISSUE_HUBER_FLUX_AND_SMTSD_TOPOLOGY",
+  "Hypothesis_Result": "SUPPORTED_CNS_ANCHORED_OXPHOS_GSH_COUPLING",
+  "Falsification_Triggered": false,
+  "OXPHOS_GSH_Spearman_Rho": 0.38813925570228086,
+  "OXPHOS_GSH_P": 0.0053485718390610774,
+  "Peripheral_Only_Rho": 0.01872925557136083,
+  "Peripheral_Only_P": 0.9123896159415881,
+  "N_Tissues_Evaluated": 50,
+  "N_True_Late_Inflection_Tissues": 1,
+  "N_Hardy_Artifact_Tissues": 1
+}
+
+Upstream hydration: 083DvD_v4_cache/magma_genes (HGNC SYMBOL prioritized) -> Aim 1.
+Upstream alignment: 083DvA/B 7q22.3 aortic bridge & 083DvE v5.0 L1000 quercetin/NAC backfire.
+Downstream handoff: 083DvF_v4_handoff_to_083DvG.json -> Study 083DvG (OpenFDA FAERS).
+
+[SECTION 23] LIMITATIONS, CACHE LAYOUT, UNIT TESTS (T1-T36) & SHA-256 ARTIFACT MANIFEST
+---------------------------------------------------------------------------------------------------------
+Compact v4 GTEx cache: /working_dir/c_96e390a58eaca376/artifacts/file_generation/ttl=63d/intermediate/00_Studies/083_Longevity_ThreeArm/083DvF_v4_cache/gtex_v8_083dvf_v4_panel_tpm.parquet
+All 36 deterministic unit tests (T1-T36) pass under both python3 and python3 -O.
+Limitation: Cross-sectional GTEx donors cannot prove longitudinal causality even after cell-fraction
+marker proxy adjustment (BAR_INCREMENT=0). Emitted 16 files in 83.45s.
+

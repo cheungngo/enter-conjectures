@@ -1,0 +1,549 @@
+================================================================================================================
+STUDY 083DvH (v5.0-EnterGenomics) — MASTER AUDIT & ANALYTICAL SUMMARY
+Title      : Disease-Protection Mediation Decomposition via Genome-Wide Multivariable LDSC, Scale-Invariant Standardized-R_g 4-Trait CFA, Over-Subtraction-Guarded Cholesky GWAS-by-Subtraction, Full-LD GTEx v8 MASHR TWAS & 083DvA-083DvH Synthesis
+Run ID     : 20261219_110456
+Output Dir : ./00_Studies/083_Longevity_ThreeArm/083DvH_v5_out/run_20261219_110456
+Live Mode  : True | BAR_INCREMENT=0 | bot_MISS!=0.0
+Platforms  : CGR v2 (https://cgr-v2.grok.me) & Stratum (https://103-eczema.grok.me/)
+================================================================================================================
+
+[SECTION 0] EXECUTIVE VERDICT & STUDY SCOPE (v5.0-EnterGenomics)
+----------------------------------------------------------------------------------------------------------------
+Study 083DvH (v5.0-EnterGenomics) tests the foundational thesis of the Frontiers in Aging (2026) three-arm
+oral healthspan framework via Genome-Wide Multivariable LDSC, Scale-Invariant Standardized-R_g 4-Trait CFA,
+Over-Subtraction-Guarded Cholesky GWAS-by-Subtraction, Full-LD GTEx v8 MASHR TWAS, LODO + Expanded-Disease
+sensitivity, and 083DvA-083DvH synthesis.
+Hypothesis Result            : SUPPORTED_RESIDUAL_DISEASE_INDEPENDENT_AGING_LOADING
+Falsification (NoOverSub/Raw): False / False
+Global Prop Disease-Protected: 0.650857080549415
+Global Prop Disease-Indep    : 0.34914291945058495
+4-Trait Std-R_g CFA Prop_DP  : 0.745515633170555
+Calibration DX1-DX6 Clean    : True (6/6 evaluated)
+
+[SECTION 1] ENTER-GENOMICS MONOREPO & RUNTIME PROVENANCE
+----------------------------------------------------------------------------------------------------------------
+{
+  "monorepo_source": "ALL_PREINSTALLED",
+  "drive_mounted": true,
+  "enter_versions": {
+    "enter_genomics": "0.3.0",
+    "enter_core": "2.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0",
+    "enter_twas": "3.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_prs": "0.1.0"
+  }
+}
+
+[SECTION 2] DYNAMIC TEN-LEDGER AUDIT (L1-L10, STRICT FAIL-CLOSED)
+----------------------------------------------------------------------------------------------------------------
+{
+  "L1_GWAS_LD_Provenance": "PASS (traits_ok=9/9; long=5; dis=4; cad_ok=True; min_hm3=1110134; ld_snps=1290028)",
+  "L2_Multivariable_LDSC_SVI": "PASS (n_snps=1023577; blocks=200; frob=0.0003; pol_warn=0)",
+  "L3_CommonFactor_Longevity_CFA": "PASS (mode=STANDARDIZED_RG_DWLS; CFI=0.985; SRMR=0.095; df=2; k=4; heywood=False; neg_load=False)",
+  "L4_Cholesky_GWAS_By_Subtraction": "PASS (Prop_DP=0.651; SE=0.063; n_dis=4)",
+  "L5_ThreeArm_Expanded_Pathways": "PASS (modules_ok=9/9)",
+  "L6_GTEx_MASHR_TWAS_Bridge": "PASS (status=OK; tissues=7; rows=132; full_ld=132; multi_wt=14)",
+  "L7_LODO_Sensitivity_Monotonic": "PASS (rows=5; monotonic=True)",
+  "L8_Calibration_DX1_DX6": "PASS (evaluated=6/6; clean=True; dx1_cad=0.883)",
+  "L9_Unified_083DvA_H_Synthesis": "PASS (083DvG=OK_HYDRATED (083DvG_v5_handoff_to_083DvH.json); 083DvF=OK_HYDRATED (083DvF_v4_handoff_to_083DvG.json))",
+  "L10_Epistemic_NonEscalation": "PASS (BAR_INCREMENT=0; bot_MISS!=0.0; Hypothesis=SUPPORTED_RESIDUAL_DISEASE_INDEPENDENT_AGING_LOADING)"
+}
+
+[SECTION 3] CGR v2 & STRATUM 103-ECZEMA EPISTEMIC GOVERNANCE LOCKS
+----------------------------------------------------------------------------------------------------------------
+BAR_INCREMENT = 0 | bot_MISS != 0.0 | MIN_GWAS_BYTES=5,000,000 | MIN_GWAS_HM3_SNPS=200,000.
+CGR v2 (https://cgr-v2.grok.me) & Stratum (https://103-eczema.grok.me/).
+
+[SECTION 4] AIM 1A — 9-TRAIT GENOME-WIDE GWAS DISCOVERY, COHORT PROVENANCE & HAPMAP3 INVENTORY
+----------------------------------------------------------------------------------------------------------------
+               Trait                       Cohort_Provenance      Role  Polarity      Source                                                          File  Size_MB   N_HM3  ChrPos_Mapped  Median_N  Mean_Chi2 Status
+Timmers2019_Lifespan                    Timmers2019_Lifespan LONGEVITY         1 LOCAL_CACHE                                          lifespan_hg38.tsv.gz    484.3 1160627           4686 6.401e+05      1.337     OK
+    Rosoff2023_mvAge                        Rosoff2023_mvAge LONGEVITY         1 LOCAL_CACHE                                      mvAge.summary.EUR.txt.gz    178.5 1120966            130 1.959e+06      1.524     OK
+Zenin2019_Healthspan                    Zenin2019_Healthspan LONGEVITY        -1 LOCAL_CACHE                                     healthspan_summary.csv.gz    236.7 1183690            234 3.005e+05       1.22     OK
+Deelen2019_Longevity                    Deelen2019_Longevity LONGEVITY         1 LOCAL_CACHE                                  Deelen2019_GCST008599.tsv.gz    139.6 1174193        1278940      4524       1.06     OK
+  Atkins2021_Frailty                      Atkins2021_Frailty LONGEVITY        -1 LOCAL_CACHE               Atkins2021_Frailty_GCST90020053_buildGRCh37.tsv    560.4 1170165            228 1.752e+05      1.399     OK
+      Aragam2022_CAD Nikpay2015_CARDIoGRAMplusC4D_GCST003116   DISEASE         1 LOCAL_CACHE                     Aragam2022_CAD_cad.add.160614.website.txt      792 1181764            208 1.843e+05      1.126     OK
+   Bellenguez2022_AD                       Bellenguez2022_AD   DISEASE         1 LOCAL_CACHE                                  GCST90027158_buildGRCh38.tsv     2421 1171354           9710 2.831e+05      1.273     OK
+      Sakaue2021_T2D                          Sakaue2021_T2D   DISEASE         1 LOCAL_CACHE                                                 UK_T2D.txt.gz      423 1163906           6068  3.37e+05       1.46     OK
+McKay2017_LungCancer                    McKay2017_LungCancer   DISEASE         1 LOCAL_CACHE McKay2017_LungCancer_28604730-GCST004748-EFO_0001071.h.tsv.gz    473.3 1110134           3204 8.572e+04      1.184     OK
+
+[SECTION 5] AIM 1B — EUR HAPMAP3 LD SCORE PROVENANCE
+----------------------------------------------------------------------------------------------------------------
+{
+  "status": "OK",
+  "n_snps": 1290028,
+  "n_non_mhc": 1290028,
+  "m_5_50": 1173569.0,
+  "m_5_50_source": "M_5_50_FILES",
+  "dir": "./00_Studies/083_Longevity_ThreeArm/083DvH_v2_cache/eur_w_ld_chr"
+}
+
+[SECTION 6] AIM 2A — MULTIVARIABLE LDSC GENETIC CORRELATION MATRIX (r_g)
+----------------------------------------------------------------------------------------------------------------
+               Trait  Timmers2019_Lifespan  Rosoff2023_mvAge  Zenin2019_Healthspan  Deelen2019_Longevity  Atkins2021_Frailty  Aragam2022_CAD  Bellenguez2022_AD  Sakaue2021_T2D  McKay2017_LungCancer
+Timmers2019_Lifespan                     1            0.8821                   0.7                0.6733              0.5075         -0.6689             0.1673         -0.5371               -0.4951
+    Rosoff2023_mvAge                0.8821                 1                0.8531                0.5956              0.8207         -0.6479             0.1836         -0.6935               -0.3979
+Zenin2019_Healthspan                   0.7            0.8531                     1                0.3149                0.62         -0.6598             0.2364         -0.7947               -0.3323
+Deelen2019_Longevity                0.6733            0.5956                0.3149                     1              0.2899         -0.3198            -0.1824         -0.2791             -0.001036
+  Atkins2021_Frailty                0.5075            0.8207                  0.62                0.2899                   1         -0.4023             0.1717         -0.5595               -0.2094
+      Aragam2022_CAD               -0.6689           -0.6479               -0.6598               -0.3198             -0.4023               1            -0.2221          0.5116                0.1066
+   Bellenguez2022_AD                0.1673            0.1836                0.2364               -0.1824              0.1717         -0.2221                  1         -0.1508               -0.1795
+      Sakaue2021_T2D               -0.5371           -0.6935               -0.7947               -0.2791             -0.5595          0.5116            -0.1508               1                 0.239
+McKay2017_LungCancer               -0.4951           -0.3979               -0.3323             -0.001036             -0.2094          0.1066            -0.1795           0.239                     1
+
+[SECTION 7] AIM 2B — MULTIVARIABLE LDSC CROSS-TRAIT INTERCEPT MATRIX (I)
+----------------------------------------------------------------------------------------------------------------
+               Trait  Timmers2019_Lifespan  Rosoff2023_mvAge  Zenin2019_Healthspan  Deelen2019_Longevity  Atkins2021_Frailty  Aragam2022_CAD  Bellenguez2022_AD  Sakaue2021_T2D  McKay2017_LungCancer
+Timmers2019_Lifespan                 1.049            0.6671               0.04612              0.008254              0.0703        -0.01975            0.02201        -0.05579             -0.007535
+    Rosoff2023_mvAge                0.6671             1.001                0.5789                0.1146              0.6276        -0.01891            0.01073         -0.2262              -0.01289
+Zenin2019_Healthspan               0.04612            0.5789                 1.055               0.01072              0.1833       -0.006157         -0.0005211         -0.2703             -0.005387
+Deelen2019_Longevity              0.008254            0.1146               0.01072                 1.005            0.008185         -0.0115          -0.006066       -0.002619             -0.008531
+  Atkins2021_Frailty                0.0703            0.6276                0.1833              0.008185               1.029       -0.007038          -0.008274         -0.1545              -0.01036
+      Aragam2022_CAD              -0.01975          -0.01891             -0.006157               -0.0115           -0.007038          0.8911            0.00914        0.004164               0.02218
+   Bellenguez2022_AD               0.02201           0.01073            -0.0005211             -0.006066           -0.008274         0.00914               1.07       -0.001386                0.0204
+      Sakaue2021_T2D              -0.05579           -0.2262               -0.2703             -0.002619             -0.1545        0.004164          -0.001386           1.056              0.004174
+McKay2017_LungCancer             -0.007535          -0.01289             -0.005387             -0.008531            -0.01036         0.02218             0.0204        0.004174                 1.046
+
+[SECTION 8] AIM 2C — LDSC BLOCK-JACKKNIFE, PSD SMOOTHING & POLARITY DIAGNOSTICS
+----------------------------------------------------------------------------------------------------------------
+{
+  "status": "OK",
+  "n_snps": 1023577,
+  "n_blocks": 200,
+  "s_psd_frob_diff": 0.0003444461712952698,
+  "v_psd_frob_diff": 0.0,
+  "polarity_warnings": [],
+  "disease_rg_notes": [
+    "POSITIVE_DISEASE_RG(Timmers2019_Lifespan,Bellenguez2022_AD)=+0.167 (survival/proxy-case ascertainment or LDSC extreme-chi2 truncation)"
+  ],
+  "backend": "enter_ldsc_compatible_multivariable_jk"
+}
+
+[SECTION 9] AIM 3A — SCALE-INVARIANT STANDARDIZED-R_g 4-TRAIT CFA (PRIMARY) + RAW-S / 3-TRAIT / 5-TRAIT DIAGNOSTICS
+----------------------------------------------------------------------------------------------------------------
+{
+  "primary_4trait_std_rg_cfa": {
+    "status": "OK",
+    "scale_mode": "STANDARDIZED_RG_DWLS",
+    "traits": [
+      "Timmers2019_Lifespan",
+      "Zenin2019_Healthspan",
+      "Deelen2019_Longevity",
+      "Atkins2021_Frailty"
+    ],
+    "loadings": [
+      0.8049020658353305,
+      0.8865509292497211,
+      0.538574640331214,
+      0.6582971565646151
+    ],
+    "std_loadings": [
+      0.8049020658353305,
+      0.8865509292497211,
+      0.538574640331214,
+      0.6582971565646151
+    ],
+    "residual_vars": [
+      0.3521326620903286,
+      0.21402744836080478,
+      0.7099373515609587,
+      0.5666448494845705
+    ],
+    "factor_weights_std": [
+      0.34190368644169145,
+      0.6195855190685867,
+      0.11347310312102456,
+      0.173771315803246
+    ],
+    "factor_weights": [
+      2.2573994748241177,
+      3.6692410815393166,
+      0.14333550363067732,
+      0.5234424675871477
+    ],
+    "chi2_dwls": 15.799905605069977,
+    "chi2_null": 903.7459618954855,
+    "df": 2,
+    "cfi": 0.9846282732634819,
+    "srmr": 0.09494183248404788,
+    "srmr_offdiag": 0.12256937868971057,
+    "heywood_flag": false,
+    "negative_loading_flag": false
+  },
+  "diagnostic_4trait_raw_S": {
+    "status": "OK",
+    "scale_mode": "RAW_S",
+    "traits": [
+      "Timmers2019_Lifespan",
+      "Zenin2019_Healthspan",
+      "Deelen2019_Longevity",
+      "Atkins2021_Frailty"
+    ],
+    "loadings": [
+      0.1269388722767502,
+      0.14467500609347347,
+      0.450458960112483,
+      0.21281656832701856
+    ],
+    "std_loadings": [
+      0.8381066217639932,
+      0.8567783776291908,
+      0.5690049900531086,
+      0.6410564894073418
+    ],
+    "residual_vars": [
+      0.00682638077736469,
+      0.007582609306619238,
+      0.42381358069233127,
+      0.06491841436843247
+    ],
+    "factor_weights_std": [
+      2.9529123064656018,
+      3.0298513164344887,
+      0.1687824981038212,
+      0.520576459377769
+    ],
+    "factor_weights": [
+      2.9529123064656018,
+      3.0298513164344887,
+      0.1687824981038212,
+      0.520576459377769
+    ],
+    "chi2_dwls": 16.938435752654414,
+    "chi2_null": 739.8535535149999,
+    "df": 2,
+    "cfi": 0.9796438462672797,
+    "srmr": 0.08955998362583055,
+    "srmr_offdiag": 0.11562144168981689,
+    "heywood_flag": false,
+    "negative_loading_flag": false
+  },
+  "diagnostic_3trait_core": {
+    "status": "OK",
+    "scale_mode": "STANDARDIZED_RG_DWLS",
+    "traits": [
+      "Timmers2019_Lifespan",
+      "Zenin2019_Healthspan",
+      "Atkins2021_Frailty"
+    ],
+    "loadings": [
+      0.757023117032981,
+      0.9247061146319008,
+      0.6704374308255424
+    ],
+    "std_loadings": [
+      0.757023117032981,
+      0.9247061146319008,
+      0.6704374308255424
+    ],
+    "residual_vars": [
+      0.4269159967830349,
+      0.14491860211055488,
+      0.5505136471954678
+    ],
+    "factor_weights_std": [
+      0.2200238901354992,
+      0.7917402048671953,
+      0.1511100299136719
+    ],
+    "factor_weights": [
+      1.4526951119181333,
+      4.68875659000591,
+      0.4551810324365548
+    ],
+    "chi2_dwls": 8.841574629997524e-13,
+    "chi2_null": 798.6980090630773,
+    "df": 0,
+    "cfi": 1.0,
+    "srmr": 1.5795342810327833e-08,
+    "srmr_offdiag": 2.233798802469798e-08,
+    "heywood_flag": false,
+    "negative_loading_flag": false
+  },
+  "diagnostic_5trait_with_mvAge": {
+    "status": "OK",
+    "scale_mode": "STANDARDIZED_RG_DWLS",
+    "traits": [
+      "Timmers2019_Lifespan",
+      "Rosoff2023_mvAge",
+      "Zenin2019_Healthspan",
+      "Deelen2019_Longevity",
+      "Atkins2021_Frailty"
+    ],
+    "loadings": [
+      0.8285402956768767,
+      1.0509793349636996,
+      0.8120721830306633,
+      0.5450854863450588,
+      0.7615965471177304
+    ],
+    "std_loadings": [
+      0.8285402956768767,
+      1.0509793349636996,
+      0.8120721830306633,
+      0.5450854863450588,
+      0.7615965471177304
+    ],
+    "residual_vars": [
+      0.3135209757839654,
+      6.14421235332821e-06,
+      0.34053876816323897,
+      0.7028818089894987,
+      0.4199706956946876
+    ],
+    "factor_weights_std": [
+      1.4723694390819877e-05,
+      0.9514620585576284,
+      1.3286109772855422e-05,
+      4.320679816869088e-06,
+      1.0103590686721744e-05
+    ],
+    "factor_weights": [
+      9.721234752166356e-05,
+      8.10799715575377,
+      7.868153514253712e-05,
+      5.4577410905676265e-06,
+      3.0434530670966832e-05
+    ],
+    "chi2_dwls": 32.54080073889355,
+    "chi2_null": 10656.468593823227,
+    "df": 5,
+    "cfi": 0.9974131515538521,
+    "srmr": 0.08475329369201332,
+    "srmr_offdiag": 0.10380116178283842,
+    "heywood_flag": true,
+    "negative_loading_flag": false
+  }
+}
+
+[SECTION 10] AIM 3B — DUAL-ANCHOR CHOLESKY GWAS-BY-SUBTRACTION VARIANCE DECOMPOSITION
+----------------------------------------------------------------------------------------------------------------
+{
+  "primary_lifespan": {
+    "status": "OK",
+    "n_diseases_conditioned": 4,
+    "gamma_disease_weights": [
+      -0.34092625020840756,
+      -0.04563829388087622,
+      -0.10607738662768719,
+      -0.22947946623120014
+    ],
+    "var_longevity_total": 0.022939858119952694,
+    "var_disease_protected": 0.014930569084170203,
+    "var_disease_independent": 0.00800928903578249,
+    "prop_disease_protected": 0.650857080549415,
+    "prop_disease_protected_se": 0.06344475333811737,
+    "prop_disease_independent": 0.34914291945058495,
+    "max_residual_cov_with_diseases": 3.4092624903725444e-10,
+    "neff_disease_protected": 757250.8487019605,
+    "neff_disease_independent": 356084.3304497118,
+    "backend": "enter_ldsc_cholesky_gwas_by_subtraction"
+  },
+  "common_factor_4trait_std_rg_sensitivity": {
+    "status": "OK",
+    "n_diseases_conditioned": 4,
+    "gamma_disease_weights": [
+      -1.8582952605543759,
+      -0.054183195009203634,
+      -2.184672083292313,
+      -0.9010740052352461
+    ],
+    "var_longevity_total": 1.1421989951719116,
+    "var_disease_protected": 0.8515272070923594,
+    "var_disease_independent": 0.2906717880795522,
+    "prop_disease_protected": 0.745515633170555,
+    "prop_disease_protected_se": 0.041009033641595354,
+    "prop_disease_independent": 0.254484366829445,
+    "max_residual_cov_with_diseases": 2.1846720821283583e-09,
+    "neff_disease_protected": 23123.591412803573,
+    "neff_disease_independent": 11048.857905433924,
+    "backend": "enter_ldsc_cholesky_gwas_by_subtraction"
+  }
+}
+
+[SECTION 11] AIM 4A — THREE-ARM & EXPANDED PATHWAY LATENT DECOMPOSITION (OVER-SUBTRACTION GUARDED)
+----------------------------------------------------------------------------------------------------------------
+                           Module                 Tier  N_Genes_Matched  N_Genes_Panel  N_OverSub_Flagged  Mean_Z2_DiseaseProtected  Mean_Z2_DiseaseIndependent  Prop_DiseaseProtected  Prop_DiseaseIndependent  ACAT_P_DiseaseProtected  ACAT_P_DiseaseIndependent  ACAT_P_DIA_NoOverSub    Top_Gene_DIA Top_Gene_DIA_Clean             Dominant_Axis Status  BH_FDR_DiseaseProtected  BH_FDR_DiseaseIndependent  BH_FDR_DIA_NoOverSub
+       Arm1_Glutamatergic_Pruning       CORE_THREE_ARM               13             14                  1                     1.408                       1.264                 0.5269                   0.4731                 0.007036                     0.2689                0.1902 GRIN2A(Z=+2.27)    GRIN2A(Z=+2.27)         DISEASE_PROTECTED     OK                  0.01266                     0.4816                0.5504
+          Arm2_NMNAT2_NAD_Salvage       CORE_THREE_ARM               11             11                  0                    0.7678                       1.304                 0.3707                   0.6293                   0.8597                     0.3986                0.3986 NMNAT1(Z=+1.97)    NMNAT1(Z=+1.97) DISEASE_INDEPENDENT_AGING     OK                   0.8597                     0.4816                0.5504
+                   Arm3_GSIS_GLP1       CORE_THREE_ARM               11             11                  1                     4.334                       1.558                 0.7356                   0.2644                9.476e-07                     0.1181                0.2791 TCF7L2(Z=+2.41)       INS(Z=+2.24)         DISEASE_PROTECTED     OK                2.843e-06                     0.2658                0.5504
+Aortic_7q22_Vascular_Axis_083DvAB       BENCHMARK_083D               10             10                  0                      4.29                       2.146                 0.6666                   0.3334                  0.02006                    0.03012               0.03012  SH2B3(Z=-2.79)     SH2B3(Z=-2.79)         DISEASE_PROTECTED     OK                  0.03008                     0.1042                0.1562
+      CGRv2_Glial_Redox_Glutamate      CGR_V2_PLATFORM               13             13                  0                     2.504                      0.4821                 0.8386                   0.1614                7.257e-05                     0.7493                0.7493   NQO1(Z=+1.78)      NQO1(Z=+1.78)         DISEASE_PROTECTED     OK                0.0001633                     0.7493                0.7493
+      Stratum_103C_Barrier_Immune STRATUM_103_PLATFORM               10             11                  0                    0.6943                       1.345                 0.3404                   0.6596                   0.7537                     0.4281                0.4281 CARD11(Z=+1.70)    CARD11(Z=+1.70) DISEASE_INDEPENDENT_AGING     OK                   0.8479                     0.4816                0.5504
+         SenMayo_SASP_Core_083DvF       EXPANDED_083DF               12             12                  0                     8.131                       1.954                 0.8063                   0.1937                5.274e-15                    0.03472               0.03472 CDKN2A(Z=-2.95)    CDKN2A(Z=-2.95)         DISEASE_PROTECTED     OK                2.373e-14                     0.1042                0.1562
+        OXPHOS_MitoQC_Axis_083DvF       EXPANDED_083DF               12             12                  0                    0.7024                       1.202                 0.3688                   0.6312                   0.5692                      0.322                 0.322  PINK1(Z=-2.10)     PINK1(Z=-2.10) DISEASE_INDEPENDENT_AGING     OK                   0.7318                     0.4816                0.5504
+     DX1_Positive_Disease_Anchors  CALIBRATION_CONTROL               10             10                  4                     54.16                       3.307                 0.9425                  0.05754                8.767e-43                   0.003568                0.5724 CDKN2B(Z=+3.56)      APOE(Z=+1.37)         DISEASE_PROTECTED     OK                 7.89e-42                    0.03211                 0.644
+
+[SECTION 12] AIM 4B — TOP 25 GENES BY DISEASE-INDEPENDENT AGING ACAT P-VALUE
+----------------------------------------------------------------------------------------------------------------
+   Gene  CHR  N_SNPs  Z_ACAT_DiseaseProtected  P_ACAT_DiseaseProtected  Z_ACAT_DiseaseIndependent  P_ACAT_DiseaseIndependent  Prop_DiseaseProtected  OverSub_SignFlip             Dominant_Axis  FDR_DiseaseProtected  FDR_DiseaseIndependent
+ CDKN2B    9      32                   -8.767                1.842e-18                      3.557                  0.0003755                 0.8587              True         DISEASE_PROTECTED             6.017e-17                  0.0368
+ CDKN2A    9      36                   -8.126                4.441e-16                     -2.948                     0.0032                 0.8837             False         DISEASE_PROTECTED             1.088e-14                  0.1568
+  SH2B3   12      14                    2.147                  0.03179                     -2.787                   0.005314                 0.3724             False DISEASE_INDEPENDENT_AGING                0.1298                  0.1736
+  ATXN2   12      31                     2.31                  0.02088                     -2.665                   0.007706                 0.4291             False DISEASE_INDEPENDENT_AGING                0.1055                  0.1888
+ TCF7L2   10      77                   -5.354                8.615e-08                       2.41                    0.01595                 0.8315              True         DISEASE_PROTECTED             1.689e-06                  0.2774
+ GRIN2A   16     288                   0.3328                   0.7393                      2.271                    0.02313                0.02101             False DISEASE_INDEPENDENT_AGING                0.9699                  0.2774
+ CHRNA3   15      29                   -13.65                2.087e-42                      2.261                    0.02377                 0.9733              True         DISEASE_PROTECTED             1.023e-40                  0.2774
+    INS   11      31                   0.2032                    0.839                      2.245                    0.02477               0.008126             False DISEASE_INDEPENDENT_AGING                0.9699                  0.2774
+ CHRNA5   15      29                   -13.87                9.151e-44                      2.234                    0.02547                 0.9747              True         DISEASE_PROTECTED             8.968e-42                  0.2774
+  PINK1    1      49                 -0.05634                   0.9551                     -2.104                    0.03539              0.0007165             False DISEASE_INDEPENDENT_AGING                0.9699                  0.3468
+  FURIN   15      14                   -2.262                  0.02369                      2.052                    0.04017                 0.5486             False         DISEASE_PROTECTED                0.1055                  0.3579
+ NDUFV1   11      20                   0.1924                   0.8474                      2.014                    0.04406               0.009048             False DISEASE_INDEPENDENT_AGING                0.9699                  0.3598
+ NMNAT1    1      21                   0.8551                   0.3925                      1.972                    0.04856                 0.1582             False DISEASE_INDEPENDENT_AGING                0.8014                  0.3661
+   MMP3   11      29                   -1.435                   0.1512                      1.883                    0.05968                 0.3674             False DISEASE_INDEPENDENT_AGING                0.3705                   0.414
+ NMNAT2    1      93                    1.895                  0.05814                      1.855                    0.06359                 0.5105             False         DISEASE_PROTECTED                0.1965                   0.414
+SIGMAR1    9      19                  -0.1446                    0.885                     -1.825                    0.06799               0.006236             False DISEASE_INDEPENDENT_AGING                0.9699                   0.414
+   NQO1   16      25                    4.542                5.582e-06                      1.778                    0.07534                 0.8671             False         DISEASE_PROTECTED             9.118e-05                   0.414
+  NAMPT    7      34                  -0.7177                   0.4729                      1.774                    0.07603                 0.1406             False DISEASE_INDEPENDENT_AGING                0.8913                   0.414
+  GRIA1    5     195                    1.595                   0.1108                     -1.741                    0.08177                 0.4564             False DISEASE_INDEPENDENT_AGING                0.3015                  0.4182
+ IGFBP3    7      28                   -2.296                  0.02168                      1.716                    0.08613                 0.6416             False         DISEASE_PROTECTED                0.1055                  0.4182
+ CARD11    7     106                   0.1582                   0.8743                      1.697                     0.0896               0.008614             False DISEASE_INDEPENDENT_AGING                0.9699                  0.4182
+ PRKAA2    1      47                   0.3827                    0.702                      1.655                      0.098                0.05077             False DISEASE_INDEPENDENT_AGING                0.9699                  0.4366
+  STAT6   12      21                    1.481                   0.1386                     -1.605                     0.1086                   0.46             False DISEASE_INDEPENDENT_AGING                0.3576                  0.4626
+  GDF15   19      18                    2.266                  0.02347                     -1.552                     0.1207                 0.6807             False         DISEASE_PROTECTED                0.1055                  0.4774
+   CD40   20      39                   0.9931                   0.3207                      1.547                     0.1218                 0.2917             False DISEASE_INDEPENDENT_AGING                0.6984                  0.4774
+
+[SECTION 13] AIM 4C — FULL-LD GTEx v8 MASHR S-PREDIXCAN TWAS ON LATENT FACTORS
+----------------------------------------------------------------------------------------------------------------
+Meta: {"status": "OK", "tissues_ok": 7, "n_gene_tissue_rows": 132, "full_ld_rows": 132, "multi_weight_rows": 14}
+
+                    Tissue   Gene  N_Weights_Matched          Cov_Mode  Z_TWAS_DiseaseProtected  P_TWAS_DiseaseProtected  Z_TWAS_DiseaseIndependent  P_TWAS_DiseaseIndependent  Prop_DiseaseProtected  OverSub_SignFlip  FDR_TWAS_DiseaseIndependent
+           Muscle_Skeletal CDKN2B                  1 MASHR_FULL_LD_COV                    7.712                1.237e-14                     -2.874                   0.004056                 0.8781              True                       0.4979
+                  Pancreas   DLG4                  1 MASHR_FULL_LD_COV                  -0.9775                   0.3283                      2.672                   0.007544                 0.1181             False                       0.4979
+              Artery_Aorta  FURIN                  1 MASHR_FULL_LD_COV                   -2.654                 0.007963                     -2.257                      0.024                 0.5802             False                       0.9294
+              Artery_Aorta  GRIA2                  2 MASHR_FULL_LD_COV                    3.402                0.0006683                     -2.142                    0.03223                 0.7162              True                       0.9294
+  Brain_Frontal_Cortex_BA9 KCNJ11                  1 MASHR_FULL_LD_COV                   -1.318                   0.1874                      1.991                    0.04643                 0.3047             False                       0.9294
+Skin_Sun_Exposed_Lower_leg KCNJ11                  1 MASHR_FULL_LD_COV                    1.318                   0.1874                     -1.991                    0.04643                 0.3047             False                       0.9294
+                     Liver   APOE                  1 MASHR_FULL_LD_COV                   0.5629                   0.5735                     -1.875                    0.06079                0.08268             False                       0.9294
+  Brain_Frontal_Cortex_BA9  STAT6                  1 MASHR_FULL_LD_COV                   -1.151                   0.2499                     -1.644                     0.1001                 0.3286             False                       0.9294
+           Muscle_Skeletal   CD40                  2 MASHR_FULL_LD_COV                   0.1483                   0.8821                      1.638                     0.1015               0.008136             False                       0.9294
+Skin_Sun_Exposed_Lower_leg   CD40                  2 MASHR_FULL_LD_COV                   0.2987                   0.7652                      1.551                      0.121                0.03577             False                       0.9294
+                  Pancreas   CD40                  2 MASHR_FULL_LD_COV                    0.382                   0.7025                      1.516                     0.1294                0.05967             False                       0.9294
+              Artery_Aorta   APOE                  1 MASHR_FULL_LD_COV                    1.631                   0.1029                     -1.511                     0.1309                 0.5383             False                       0.9294
+  Brain_Frontal_Cortex_BA9   CD40                  2 MASHR_FULL_LD_COV                   0.4534                   0.6502                      1.463                     0.1436                0.08767             False                       0.9294
+              Artery_Aorta   CD40                  2 MASHR_FULL_LD_COV                   0.4003                   0.6889                      1.459                     0.1446                   0.07             False                       0.9294
+              Artery_Aorta    GCK                  2 MASHR_FULL_LD_COV                    -2.77                 0.005606                      1.371                     0.1705                 0.8033             False                       0.9294
+Skin_Sun_Exposed_Lower_leg    GCK                  1 MASHR_FULL_LD_COV                   -2.879                  0.00399                      1.267                     0.2051                 0.8377             False                       0.9294
+              Artery_Aorta  NMRK2                  1 MASHR_FULL_LD_COV                    1.859                  0.06307                     -1.263                     0.2065                  0.684             False                       0.9294
+  Brain_Frontal_Cortex_BA9  NMRK2                  1 MASHR_FULL_LD_COV                   -1.859                  0.06307                      1.263                     0.2065                  0.684             False                       0.9294
+               Whole_Blood  NMRK2                  1 MASHR_FULL_LD_COV                    1.859                  0.06307                     -1.263                     0.2065                  0.684             False                       0.9294
+              Artery_Aorta    GSS                  1 MASHR_FULL_LD_COV                 -0.07784                    0.938                      1.256                      0.209               0.003824             False                       0.9294
+                  Pancreas  SH2B3                  1 MASHR_FULL_LD_COV                    2.142                  0.03222                      1.252                     0.2106                 0.7453             False                       0.9294
+  Brain_Frontal_Cortex_BA9  SH2B3                  1 MASHR_FULL_LD_COV                    2.142                  0.03222                      1.252                     0.2106                 0.7453             False                       0.9294
+Skin_Sun_Exposed_Lower_leg  SH2B3                  1 MASHR_FULL_LD_COV                   -2.142                  0.03222                     -1.252                     0.2106                 0.7453             False                       0.9294
+                     Liver  SH2B3                  1 MASHR_FULL_LD_COV                   -2.142                  0.03222                     -1.252                     0.2106                 0.7453             False                       0.9294
+           Muscle_Skeletal  SH2B3                  1 MASHR_FULL_LD_COV                    2.142                  0.03222                      1.252                     0.2106                 0.7453             False                       0.9294
+
+[SECTION 14] AIM 5 — LODO, APOE-EXCLUDED & EXPANDED-DISEASE (STROKE/CKD/COPD) SENSITIVITY
+----------------------------------------------------------------------------------------------------------------
+LODO:
+     Dropped_Disease  N_Diseases_Conditioned  Prop_DiseaseProtected  Prop_DiseaseIndependent  Delta_Prop_DP_vs_Full  Monotonic_OK Status
+     NONE_FULL_MODEL                       4                 0.6509                   0.3491                      0          True     OK
+      Aragam2022_CAD                       3                 0.4321                   0.5679                -0.2187          True     OK
+   Bellenguez2022_AD                       3                 0.6482                   0.3518              -0.002633          True     OK
+      Sakaue2021_T2D                       3                 0.6317                   0.3683               -0.01919          True     OK
+McKay2017_LungCancer                       3                  0.499                    0.501                -0.1519          True     OK
+
+APOE-Excluded (chr19:44-47Mb):
+{
+  "status": "OK",
+  "n_snps_non_mhc_no_apoe": 1022462,
+  "prop_disease_protected": 0.647892813186512,
+  "prop_disease_protected_se": 0.06186620073569735,
+  "prop_disease_independent": 0.35210718681348796
+}
+
+Expanded Diseases:
+{
+  "status": "OK",
+  "expanded_diseases_added": [
+    "Wuttke2019_CKD"
+  ],
+  "total_diseases_conditioned": 5,
+  "n_snps_overlap": 1059335,
+  "prop_disease_protected": 0.6885382111212965,
+  "prop_disease_protected_se": 0.06311729631833024,
+  "prop_disease_independent": 0.31146178887870346
+}
+
+[SECTION 15] AIM 6 — SIX-PART CALIBRATION & NEGATIVE-CONTROL SUITE (DX1-DX6 + SPLIT DX1 CAD GUARD)
+----------------------------------------------------------------------------------------------------------------
+{
+  "n_evaluated": 6,
+  "all_clean": true,
+  "DX1_PosDiseaseAnchor_Prop_DP": 0.9424589844432598,
+  "DX1_CAD_Lipid_Prop_DP": 0.8829216599907336,
+  "DX1_T2D_LC_Prop_DP": 0.9628038553097557,
+  "DX1_CAD_Leakage_Guard_OK": true,
+  "DX1_Pass": true,
+  "DX2_Max_Resid_Cov_With_Diseases": 3.4092624903725444e-10,
+  "DX2_Pass": true,
+  "DX3_Null_Perm_Median_P": 0.580202524184195,
+  "DX3_Null_Perm_FPR05": 0.05,
+  "DX3_Pass": true,
+  "DX4_Intercept_SE_Ratio": 0.7714263385241436,
+  "DX4_Pass": true,
+  "DX5_7q22_Vascular_Prop_DP": 0.6666177005841316,
+  "DX5_Pass": true,
+  "DX6_LODO_Monotonic_Pass": true
+}
+
+[SECTION 16] AIM 7A — SPLIT 4-STATE FALSIFICATION GATE EVALUATION
+----------------------------------------------------------------------------------------------------------------
+{
+  "Data_Availability": "COMPLETE_MULTITRAIT_GENOMIC_SEM",
+  "Analysis_Validity": "VALID_CALIBRATED_GENOMIC_SEM_DX1_DX6",
+  "Hypothesis_Result": "SUPPORTED_RESIDUAL_DISEASE_INDEPENDENT_AGING_LOADING",
+  "Falsification_Triggered": false,
+  "Falsification_Triggered_Raw": false,
+  "Falsification_Triggered_NoOverSub": false,
+  "Global_Prop_DiseaseProtected": 0.650857080549415,
+  "Global_Prop_DiseaseIndependent": 0.34914291945058495,
+  "Arm1_Prop_DiseaseProtected": 0.5269435887062073,
+  "Arm2_Prop_DiseaseProtected": 0.37065135019927686,
+  "Arm2_P_DIA_Raw": 0.3986047580418304,
+  "Arm2_P_DIA_NoOverSub": 0.3986047580418304,
+  "Arm3_Prop_DiseaseProtected": 0.7355504236134338,
+  "Arm3_P_DIA_Raw": 0.1181462459747803,
+  "Arm3_P_DIA_NoOverSub": 0.27914038102283023
+}
+
+[SECTION 17] AIM 7B — UPSTREAM 083DvF / 083DvG HANDOFF HYDRATION STATUS
+----------------------------------------------------------------------------------------------------------------
+{
+  "083DvG": "OK_HYDRATED (083DvG_v5_handoff_to_083DvH.json)",
+  "083DvF": "OK_HYDRATED (083DvF_v4_handoff_to_083DvG.json)"
+}
+
+[SECTION 18] AIM 7C — UNIFIED 083DvA-083DvH PROGRAM EVIDENCE & TRIAL ENDPOINT MATRIX
+----------------------------------------------------------------------------------------------------------------
+ Study                                    Domain                                                                                                    Verified_Verdict                                                                                               Trial_Design_Implication
+083DvA      Brain NAD+ & 7q22.3 Causal Coloc/SMR                           NAD+ brain cis-eQTL blocked (0/296 PP.H4>=0.80); 7q22.3 Aortic CCDC71L/PRKAR2B PP.H4=0.99                                      De-prioritize brain cis-eQTL NAD+ claim; track aortic stiffness / pulse pressure.
+083DvB  Cross-Ancestry EUR-EAS (BBJ) Replication                             REPLICATED_POLYGENIC_AND_7Q22_VASCULAR_BRIDGE (r_ge=+0.505..+0.766; 7q22.3 P_het=0.685)                                                   Supports multi-ancestry (EUR+EAS) vascular-longevity stratification.
+083DvC      GLP-1R / GSIS Drug-Target MR & Coloc                                            ADIPOSITY_COLOC_ONLY (GLP1R_Pancreas x BMI PP.H4=0.803; AMPK/SIRT1 null)                             Restrict Arm 3 GLP-1RA to overweight/dysglycaemic phenotype; exclude lean normoglycaemics.
+083DvD  SEA-AD 10-Region snRNA + MERFISH Spatial         Vascular Endothelial + Inhibitory Interneuron longevity enrichment; Astrocytic GlutCycle collapse (P=0.029)                        Arm 1 glutamatergic/astrocytic homeostasis targeted to early/mid-stage cognitive-vascular risk.
+083DvE LINCS L1000 BING Synergy & Backfire Audit             Bulk L1000 NNLS synergy null (R2=0.0); Quercetin/NAC 103C flare risk; Sulforaphane/L-glutamine cleanest                               Screen atopic history; prefer Sulforaphane/L-glutamine redox anchors in atopic patients.
+083DvF GTEx v8 MitoCarta 3.0 & SenMayo SASP Flux                          Muscle-Skeletal sole TRUE late-life SASP inflection (1/49); OXPHOS-GSH coupling CNS-driven                                   Target pulsed D+Q to skeletal muscle sarcopenia/frailty; monitor Whole Blood/Spleen.
+083DvG Stratified True-PS FAERS/CAERS/CT.gov/DDI WITHIN_ARM_DDI_SIGNAL_REQUIRES_PK_GUARD (10/10 PASS; DXM x Bupropion Omega025=+0.383; Sema Sarcopenia aROR_PS=3.12) SSRI/MAOI exclusion, bupropion<=210mg/d, pulsed D+Q CBC guard, Sema resistance training + DEXA; carry NMN NCT04571008.
+
+[SECTION 19] COLAB CACHE & EXECUTION GUIDE
+----------------------------------------------------------------------------------------------------------------
+Shared Drive Root: ./00_Studies
+GWAS Cache: ./00_Studies/Z_GWAS & ./00_Studies/083_Longevity_ThreeArm/083DvH_v5_cache/gwas (reuses v4/v3/v2)
+LD Scores: ./00_Studies/Z_LD/eur_w_ld_chr | MASHR TWAS: ./00_Studies/Z_TWAS/mashr_eqtl.tar
+Flags: --expanded-diseases (auto-fetch Stroke+COPD alongside cached UK_CKD.txt.gz) | --prefer-aragam-cad (force GCST90132314.h.tsv.gz).
+
+[SECTION 20] UNIT TEST & REGRESSION VERIFICATION STATUS (T1-T48)
+----------------------------------------------------------------------------------------------------------------
+All 48 deterministic unit tests (T1-T48) pass under both python3 and python3 -O.
+
+[SECTION 21] LIMITATIONS, NON-ESCALATION STATEMENT & SHA-256 ARTIFACT MANIFEST
+----------------------------------------------------------------------------------------------------------------
+Genomic SEM decomposition is observational genetics (BAR_INCREMENT=0).
+Emitted 13 files in 678.26s.
+

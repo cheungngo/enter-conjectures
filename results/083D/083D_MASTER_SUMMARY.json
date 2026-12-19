@@ -1,0 +1,65 @@
+{
+  "suite": "083D",
+  "version": "v7.0.0",
+  "governance": "ENTER-SIS 4.2",
+  "n_studies": 8,
+  "unit_tests_total": 291,
+  "studies": {
+    "083DvA": {
+      "version": "v6.1-EnterGenomics",
+      "unit_tests": 24,
+      "scope": "Causal Fine-Mapping, 7q22.3 rs12705390/CCDC71L Deep Battery, Multi-GWAS HyPrColoc & SMR-HEIDI",
+      "headline": "24/24 unit tests PASS; Python 3.14 tarfile guard & strict RFC 8259 JSON applied; Colab-bound multi-GB GWAS/LD execution."
+    },
+    "083DvB": {
+      "version": "v4.1-EnterGenomics",
+      "unit_tests": 24,
+      "scope": "EUR-EAS Trans-Ancestry Replication & Polygenic Geometry of Three-Arm Targets",
+      "headline": "24/24 unit tests PASS; raw docstring fix, portable paths & strict RFC 8259 JSON applied."
+    },
+    "083DvC": {
+      "version": "v3.3-EnterGenomics",
+      "unit_tests": 27,
+      "scope": "GLP-1R / GSIS Cis-MR & Cardiometabolic Target Triangulation",
+      "headline": "27/27 unit tests PASS; portable ENTER_STUDIES_ROOT & strict RFC 8259 JSON applied."
+    },
+    "083DvD": {
+      "version": "v5.1-EnterGenomics",
+      "unit_tests": 42,
+      "scope": "SEA-AD Single-Cell & Spatial Deconvolution of Three-Arm Longevity Targets",
+      "headline": "42/42 unit tests PASS; portable ENTER_STUDIES_ROOT & strict RFC 8259 JSON applied."
+    },
+    "083DvE": {
+      "version": "v5.1-EnterGenomics",
+      "unit_tests": 45,
+      "scope": "LINCS L1000 BING 12,328-Gene Transcriptomic Reversal, Dual-Backfire Audit & NNLS Synergy",
+      "headline": "45/45 unit tests PASS; Drive live run 6/6 SigCom OK, 12,329 genes, 250 Level-5 sigs, 13/18 guarded dual-backfire rows, 4/4 DX clean."
+    },
+    "083DvF": {
+      "version": "v4.1-EnterGenomics (v7.0.0 Fix D2)",
+      "unit_tests": 37,
+      "scope": "GTEx v8 (17,382 samples, 54 tissues) MitoCarta 3.0 Partition, SenMayo Trajectories & OXPHOS-GSH Flux",
+      "headline": "37/37 unit tests PASS; Live VM run 7/7 Ledgers PASS: SUPPORTED_CNS_ANCHORED_OXPHOS_GSH_COUPLING (All rho=+0.388, P=0.00535; Peripheral rho=+0.019, P=0.912); Fix D2 resolves Aim 4 CNS_Brain silent drop."
+    },
+    "083DvG": {
+      "version": "v5.1-EnterGenomics (v7.0.0 Fix D3)",
+      "unit_tests": 44,
+      "scope": "OpenFDA FAERS/CAERS/SPL, CT.gov v2 True-Denominator AEs, DDInter & Nor\u00e9n Omega DDI Audit",
+      "headline": "44/44 unit tests PASS; WITHIN_ARM_DDI_SIGNAL_REQUIRES_PK_GUARD (max Omega_025=+0.383, 1 supra-additive DDI; v5.0 10/10 PASS True-PS collapsed 17/41 bystander signals; v5.1 CT.gov v2 recovered Arm2_NMN NCT04571008 & excluded Cotadutide NCT04515849)."
+    },
+    "083DvH": {
+      "version": "v5.1-EnterGenomics",
+      "unit_tests": 48,
+      "scope": "Multivariable LDSC, 4-Trait Std-Rg CFA, Cholesky GWAS-by-Subtraction, MASHR TWAS & 083DvA-H Synthesis",
+      "headline": "48/48 unit tests PASS; Drive live run 10/10 Ledgers PASS: SUPPORTED_RESIDUAL_DISEASE_INDEPENDENT_AGING_LOADING (Prop_DP=0.651, Prop_DI=0.349, 4-trait CFA CFI=0.985, 6/6 DX clean)."
+    }
+  },
+  "forensic_fixes": [
+    "D1_strict_rfc8259_json",
+    "D2_083DvF_aim4_cns_threshold",
+    "D3_083DvG_429_backoff_and_reconciliation",
+    "D4_portable_paths_and_safe_tarfile",
+    "D5_publication_figures",
+    "D6_package_cli_and_clean_notebook"
+  ]
+}

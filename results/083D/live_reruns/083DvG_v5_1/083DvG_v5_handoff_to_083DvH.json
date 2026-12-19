@@ -1,0 +1,272 @@
+{
+  "study_id": "083DvG",
+  "study_version": "v5.1-EnterGenomics",
+  "run_id": "20261219_175004",
+  "bar_increment": 0,
+  "falsification_gate": {
+    "Data_Availability": "COMPLETE_FAERS_TRUEPS_CAERS_CTGOV_SPL",
+    "Analysis_Validity": "VALID_WITH_CONTROL_CAVEAT",
+    "Hypothesis_Result": "WITHIN_ARM_DDI_SIGNAL_REQUIRES_PK_GUARD",
+    "Falsification_Triggered": false,
+    "Max_CrossArm_Omega_025": 0.3826927685832062,
+    "N_SupraAdditive_CrossArm_DDIs": 1,
+    "N_Borderline_Watch_DDIs": 1,
+    "N_Unpowered_DDIs": 1,
+    "N_Core_Monotherapy_Signals_AllRoles": 41,
+    "N_Core_Monotherapy_Signals_TruePS": 0,
+    "N_Bystander_Collapsed_TruePS": 7
+  },
+  "ledgers": {
+    "L1_OpenFDA_Query_Provenance": "PARTIAL_OR_OFFLINE (errors=25)",
+    "L2_Stratified_TruePS_EB_Floored": "PASS (AllRoles_sig=41; TruePS_sig=0; collapsed=7)",
+    "L3_Active_Comparator_Broad_Strict": "PASS (All-Roles + Bystander-Guarded True-PS active comparators evaluated)",
+    "L4_Noren_Omega_DDI_DualScale_Gate": "PASS (max_Omega025=+0.383; supra=1; watch=1; unpowered=1)",
+    "L5_CAERS_Supplement_Surveillance": "PASS (evaluated=21/21 pairs; Haldane_guarded)",
+    "L6_ClinicalTrials_v2_Strict_Dedup": "PASS (unique_trials=24; unique_numAtRisk=21865; offtarget_filtered=1)",
+    "L7_OpenFDA_SPL_RxFirst_Anchor": "PASS (labels_ok=8/8)",
+    "L8_Calibration_Controls_DX1_DX6": "PARTIAL_OR_FLAGGED (evaluated=3/6; clean=False)",
+    "L9_Translational_Safety_Matrix": "PASS (rows=5 cross-arm guardrails synthesized for 083DvH)",
+    "L10_Epistemic_NonEscalation": "PASS (BAR_INCREMENT=0; bot_MISS!=0.0; Hypothesis=WITHIN_ARM_DDI_SIGNAL_REQUIRES_PK_GUARD)"
+  },
+  "calibration_dx1_dx6": {
+    "n_evaluated": 3,
+    "all_clean": false,
+    "DX1_Pos_Fluoxetine_StrictSS_IC025_TruePS": null,
+    "DX1_Pos_Dasatinib_Cyto_IC025_TruePS": null,
+    "DX1_Pass": null,
+    "DX2_Neg_Endpoint_Median_IC025_AllRoles": -0.024405075926114243,
+    "DX2_Neg_Endpoint_Median_IC025_TruePS": null,
+    "DX2_Pass": null,
+    "DX3_Levothyroxine_StrictMax_IC025_AllRoles": 0.5484321173900674,
+    "DX3_Levothyroxine_StrictMax_IC025_TruePS": -0.32451757570664347,
+    "DX3_Levothyroxine_Mean_PS_Frac": 0.10500000000000001,
+    "DX3_Levothyroxine_Any_TruePS_Signal": false,
+    "DX3_Pass": true,
+    "DX4_Simva_Clari_Omega025": 2.1009083675484925,
+    "DX4_Warfarin_SMX_Omega025": -2.1697020531580984,
+    "DX4_NonFDC_Pos_DDI_Max_Omega025": 2.1009083675484925,
+    "DX4_FDC_Diagnostic_Max_Omega025": -0.5402393873808056,
+    "DX4_Neg_DDI_Omega025": -0.2721767701563835,
+    "DX4_Pass": true,
+    "DX5_Levothyroxine_Drug_PS_Frac": null,
+    "DX5_CoreCulprit_Mean_Drug_PS_Frac": null,
+    "DX5_TruePS_Bystander_Delta_Median": null,
+    "DX5_Pass": null,
+    "DX6_SPL_Labels_OK": 8,
+    "DX6_CTgov_Unique_Trials_Parsed": 24,
+    "DX6_Pass": true
+  },
+  "true_ps_meta": {
+    "method": "INTRA_ARRAY_PS_EB_FLOORED",
+    "denom_floor": 0.25,
+    "prior_strength": 10.0,
+    "min_cell_ps_frac": 0.2,
+    "min_drug_ps_frac": 0.1,
+    "sample_limit_per_query": 100,
+    "n_drugs_profiled": 3,
+    "n_cells_sampled": 7,
+    "n_bystander_collapsed": 7,
+    "status": "OK"
+  },
+  "upstream_083dvf_status": "NOT_FOUND_USING_DEFAULT_WATCHLIST",
+  "prior_083dvg_status": "NOT_FOUND",
+  "supra_additive_ddis": [
+    {
+      "Pair_ID": "CTRL_POS_SIMVASTATIN_x_CLARITHROMYCIN_Rhabdo",
+      "Pair_Class": "CONTROL_POSITIVE_DDI_NON_FDC",
+      "Omega": 2.2706541985013557,
+      "Omega_025": 2.1009083675484925,
+      "INT_ROR": 1.4475076442049317,
+      "Scale_Concordance": "ADDITIVE_AND_MULTIPLICATIVE",
+      "Observed_n111": 277
+    },
+    {
+      "Pair_ID": "ARM1_DXM_x_BUPROPION_SS_Strict",
+      "Pair_Class": "ARM1_INTERNAL_CYP2D6",
+      "Omega": 0.6341043892049376,
+      "Omega_025": 0.3826927685832062,
+      "INT_ROR": 0.3356611646257224,
+      "Scale_Concordance": "ADDITIVE_ONLY_HIGH_BASELINE",
+      "Observed_n111": 126
+    }
+  ],
+  "borderline_watch_ddis": [
+    {
+      "Pair_ID": "GLP1RA_x_DXM_GI",
+      "Pair_Class": "GLP1RA_x_CYP2D6i_DXM",
+      "Omega": 0.4400504143223358,
+      "Omega_025": -0.041366187254060216,
+      "INT_ROR": 1.7987378008713724,
+      "Scale_Concordance": "MULTIPLICATIVE_ONLY",
+      "Observed_n111": 34,
+      "N_CoExposed": 291
+    }
+  ],
+  "unpowered_ddis": [
+    {
+      "Pair_ID": "ARM2_DASATINIB_x_QUERCETIN_Cytopenia",
+      "Pair_Class": "ARM2_SENOLYTIC_DQ",
+      "N_CoExposed": 4,
+      "Observed_n111": 0
+    }
+  ],
+  "true_ps_confirmed_core_signals": [],
+  "true_ps_bystander_collapsed": [
+    {
+      "Drug": "LEVOTHYROXINE",
+      "Role": "NEGATIVE_CONTROL",
+      "Endpoint": "Negative_Control_Mechanical",
+      "PS_Frac_Cell": 0.13,
+      "IC_025_AllRoles": 0.8258381488522887,
+      "IC_025_TruePS": -0.32256724038958773
+    },
+    {
+      "Drug": "LEVOTHYROXINE",
+      "Role": "NEGATIVE_CONTROL",
+      "Endpoint": "Sarcopenia_Strict",
+      "PS_Frac_Cell": 0.17,
+      "IC_025_AllRoles": 0.5484321173900674,
+      "IC_025_TruePS": -0.32451757570664347
+    },
+    {
+      "Drug": "LEVOTHYROXINE",
+      "Role": "NEGATIVE_CONTROL",
+      "Endpoint": "Skin_Eczema_Barrier_Flare_103C",
+      "PS_Frac_Cell": 0.09,
+      "IC_025_AllRoles": 0.49625953813047174,
+      "IC_025_TruePS": -1.1070299621663515
+    },
+    {
+      "Drug": "QUERCETIN",
+      "Role": "CORE_STACK",
+      "Endpoint": "Skin_Eczema_Barrier_Flare_103C",
+      "PS_Frac_Cell": 0.07,
+      "IC_025_AllRoles": 1.1909758084107944,
+      "IC_025_TruePS": -1.730934522358486
+    },
+    {
+      "Drug": "LEVOTHYROXINE",
+      "Role": "NEGATIVE_CONTROL",
+      "Endpoint": "Cytopenias_Pulmonary",
+      "PS_Frac_Cell": 0.04,
+      "IC_025_AllRoles": 0.2043582187383517,
+      "IC_025_TruePS": -2.561719884303953
+    },
+    {
+      "Drug": "NIACINAMIDE",
+      "Role": "CORE_STACK",
+      "Endpoint": "Negative_Control_Mechanical",
+      "PS_Frac_Cell": 0.02,
+      "IC_025_AllRoles": 1.425662374182218,
+      "IC_025_TruePS": -3.1886868602264573
+    },
+    {
+      "Drug": "NIACINAMIDE",
+      "Role": "CORE_STACK",
+      "Endpoint": "Sarcopenia_Strict",
+      "PS_Frac_Cell": 0.0,
+      "IC_025_AllRoles": 0.8111799146623395,
+      "IC_025_TruePS": -14.058926710806332
+    }
+  ],
+  "clinicaltrials_v2_summary": {
+    "n_cohort_trial_rows": 25,
+    "n_unique_trials_parsed": 24,
+    "total_human_numAtRisk_unique": 21865,
+    "shared_multicohort_ncts": [
+      "NCT04313634"
+    ],
+    "offtarget_studies_filtered": 1,
+    "cohort_status": {
+      "Arm2_DQ_Senolytic": "CACHE_OK",
+      "Arm2_Fisetin": "CACHE_OK",
+      "Arm2_NMN": "CACHE_OK",
+      "Arm1_DXM_Bupropion": "CACHE_OK",
+      "Arm3_Semaglutide_Muscle_GI": "CACHE_OK"
+    }
+  },
+  "translational_safety_matrix": [
+    {
+      "Arm_or_Pair": "Arm1_DXM_Bupropion",
+      "Primary_Risk_Domain": "Serotonin_Syndrome_Strict & Seizure",
+      "TruePS_FAERS": "IC025_PS=NaN (PS%=NaN, sig=False) | IC025_PS=NaN (PS%=NaN, sig=False)",
+      "Active_Comparator": "aROR_PS=1.43 vs MEMANTINE; aROR_PS=1.32 vs MEMANTINE",
+      "Age60_Shift": "Delta=+0.39 (Amp=True)",
+      "DDI_Tier_Status": "SUPRA_ADDITIVE_SIGNAL (Omega025=+0.383, N=5524, ADDITIVE_ONLY_HIGH_BASELINE)",
+      "CTgov_v2_TrueDenom": "8 trials, N=2102",
+      "Clinical_Trial_Guardrail_083DvH": "Exclude concomitant SSRIs/MAOIs/CYP2D6i; cap bupropion <=210mg/d; enhanced >=60y serotonergic & seizure screening."
+    },
+    {
+      "Arm_or_Pair": "Arm1_x_Arm3_Sema_DXM",
+      "Primary_Risk_Domain": "GI_Obstruction_Gastroparesis (Cumulative Motility Slowing)",
+      "TruePS_FAERS": "IC025_PS=NaN (PS%=NaN, sig=False)",
+      "Active_Comparator": "aROR_PS=4.20 vs METFORMIN",
+      "Age60_Shift": "Delta=-0.22 (Amp=False)",
+      "DDI_Tier_Status": "BORDERLINE_WATCH (Omega025=-0.041, N=291, MULTIPLICATIVE_ONLY)",
+      "CTgov_v2_TrueDenom": "7 trials, N=19232",
+      "Clinical_Trial_Guardrail_083DvH": "BORDERLINE_WATCH: stagger oral Arm 1 titration from GLP-1RA escalation; monitor nausea/constipation/gastroparesis."
+    },
+    {
+      "Arm_or_Pair": "Arm2_DQ_Senolytic",
+      "Primary_Risk_Domain": "Cytopenias_Pulmonary (083DvF Whole Blood/Spleen Guard)",
+      "TruePS_FAERS": "IC025_PS=NaN (PS%=NaN, sig=False)",
+      "Active_Comparator": "aROR_PS=6.55 vs LEVOTHYROXINE",
+      "Age60_Shift": "Delta=-0.25 (Amp=False)",
+      "DDI_Tier_Status": "UNPOWERED_FAERS_N_LT10 (Omega025=-5.025, N=4, MULTIPLICATIVE_ONLY)",
+      "CTgov_v2_TrueDenom": "3 trials, N=94",
+      "Clinical_Trial_Guardrail_083DvH": "Intermittent pulsed hit-and-run dosing ONLY (2-3 d/month); baseline & post-cycle CBC + dyspnea/pleural screening."
+    },
+    {
+      "Arm_or_Pair": "Arm2_Quercetin_Fisetin_NAC_NMN",
+      "Primary_Risk_Domain": "Skin_Eczema_Barrier_Flare_103C (Stratum 103CvA Guard)",
+      "TruePS_FAERS": "IC025_PS=-1.73 (PS%=7%, sig=False) | IC025_PS=NaN (PS%=NaN, sig=False)",
+      "Active_Comparator": "SUPPRESSED_BYSTANDER vs LEVOTHYROXINE",
+      "Age60_Shift": "Delta=+0.09 (Amp=False)",
+      "DDI_Tier_Status": "LOW_POWER_N_LT100 (Omega025=-0.910, N=72, MULTIPLICATIVE_ONLY)",
+      "CTgov_v2_TrueDenom": "6 trials, N=455; 1 trials, N=56",
+      "Clinical_Trial_Guardrail_083DvH": "Screen atopic dermatitis/eczema history; prefer lower-backfire 083DvE redox anchors (Sulforaphane, L-glutamine) if atopic."
+    },
+    {
+      "Arm_or_Pair": "Arm3_Semaglutide_Muscle",
+      "Primary_Risk_Domain": "Sarcopenia_Strict (083DvF Muscle - Skeletal Late SASP)",
+      "TruePS_FAERS": "IC025_PS=NaN (PS%=NaN, sig=False)",
+      "Active_Comparator": "aROR_PS=2.82 vs METFORMIN",
+      "Age60_Shift": "Delta=-0.15 (Amp=False)",
+      "DDI_Tier_Status": "LOW_POWER_N_LT100 (Omega025=-2.761, N=34, MULTIPLICATIVE_ONLY)",
+      "CTgov_v2_TrueDenom": "7 trials, N=19232",
+      "Clinical_Trial_Guardrail_083DvH": "Restrict to overweight/dysglycaemic phenotype (083DvC); mandatory resistance training + protein target + DEXA lean-mass tracking."
+    }
+  ],
+  "external_datasets_staged": {
+    "DDInter_2_0": {
+      "status": "STAGED_OK",
+      "n_files": 5,
+      "sample": "ddinter_downloads_code_N.csv"
+    },
+    "OnSIDES": {
+      "status": "NOT_STAGED_OPTIONAL",
+      "n_files": 0,
+      "url": "https://github.com/tatonetti-lab/onsides"
+    },
+    "NSIDES_TWOSIDES": {
+      "status": "NOT_STAGED_OPTIONAL",
+      "n_files": 0,
+      "url": ""
+    },
+    "SUPP_AI": {
+      "status": "NOT_STAGED_OPTIONAL",
+      "n_files": 0,
+      "url": "https://github.com/allenai/sdi-detection"
+    },
+    "Canada_Vigilance": {
+      "status": "NOT_STAGED_OPTIONAL",
+      "n_files": 0,
+      "url": "https://open.canada.ca/data/en/dataset/9cbaef00-b52c-4a70-9fed-d9aa8263ab74"
+    },
+    "NCATS_NaPDI_HTS": {
+      "status": "NOT_STAGED_OPTIONAL",
+      "n_files": 0,
+      "url": "https://acs.figshare.com/articles/dataset/Quantitative_Bioactivity_Signatures_of_Dietary_Supplements_and_Natural_Products/22634330"
+    }
+  }
+}
