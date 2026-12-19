@@ -335,5 +335,91 @@ class TestSuite108Fv32HardeningAndSync(unittest.TestCase):
             self.assertTrue((self.ROOT / fig).exists(), f"Missing figure: {fig}")
 
 
+
+
+class TestSuite108EvV4(unittest.TestCase):
+    """Verification suite for v4.0.0 (Suite 108Ev, Molecular Resilience Atlas 4.0, 92 studies)."""
+
+    ROOT = Path(__file__).resolve().parents[1]
+    RES_108EV = ROOT / "results" / "108Ev"
+    SRC_108EV = ROOT / "src" / "enter_conjectures" / "suite_108ev"
+
+    def test_v4_01_version_and_suites_registry(self):
+        import enter_conjectures
+        self.assertEqual(enter_conjectures.__version__, "4.0.0")
+        self.assertEqual(enter_conjectures.__suites__, ("108B", "108Cv", "108Dv", "108F", "108Ev"))
+
+    def test_v4_02_cli_summary_runs_cleanly(self):
+        import subprocess
+        out = subprocess.check_output(
+            [sys.executable, str(self.ROOT / "studies" / "108Ev_run_suite.py"), "--summary"],
+            text=True,
+        )
+        self.assertIn("Suite 108Ev v4.0.0", out)
+        self.assertIn("Total Programme: 92", out)
+        for sid in ("108EvA", "108EvI", "108EvK", "108EvM", "108EvN", "108EvP", "108EvS", "108EvT"):
+            self.assertIn(sid, out)
+
+    def test_v4_03_all_20_studies_and_atlas_matrix(self):
+        master = json.loads((self.RES_108EV / "MASTER_SUMMARY_108Ev.json").read_text())
+        self.assertEqual(master["n_studies_108Ev"], 20)
+        self.assertEqual(master["n_total_programme_studies"], 92)
+        self.assertEqual(len(master["studies"]), 20)
+        # Key empirical adjudications
+        self.assertEqual(master["studies"]["108EvM"]["grade"], "D")
+        self.assertEqual(master["studies"]["108EvN"]["grade"], "A")
+        self.assertEqual(master["studies"]["108EvL"]["grade"], "A")
+        self.assertEqual(master["studies"]["108EvI"]["grade"], "U")
+        self.assertEqual(master["studies"]["108EvP"]["grade"], "B")
+        # Atlas 4.0 evidence matrix (12 targets x 16 dimensions)
+        df_atlas = pd.read_csv(self.RES_108EV / "evidence_matrix.csv")
+        self.assertEqual(len(df_atlas), 12)
+        for dim in ("E01_cross_age", "E08_spatial", "E13_chromatin_3d", "E15_ext_pred", "E16_negctrl_equiv"):
+            self.assertIn(dim, df_atlas.columns)
+
+    def test_v4_04_tpe_old_falsification_and_prediction_transportability(self):
+        df_m = pd.read_csv(self.RES_108EV / "studies" / "108EvM" / "108EvM_tpe_old_models.csv")
+        s_row = df_m[df_m["contrast"] == "S_vs_G_EarlySen"].iloc[0]
+        self.assertLess(float(s_row["beta_1_5Mb"]), 0.0)
+        self.assertLess(float(s_row["p_block_perm_1_5Mb"]), 0.05)
+        df_s = pd.read_csv(self.RES_108EV / "studies" / "108EvS" / "108EvS_model_ranking.csv")
+        best = df_s.iloc[0]
+        self.assertEqual(best["model"], "E2_OXPHOS")
+        self.assertGreater(float(best["mean_ext_auroc"]), 0.70)
+
+    def test_v4_05_zero_hardcoded_paths_and_notebook_compiles(self):
+        for py in self.SRC_108EV.glob("*.py"):
+            code = py.read_text()
+            self.assertNotIn("/working_dir/", code, f"Hardcoded /working_dir/ in {py}")
+            self.assertNotIn("/tmp/suite_108Ev", code, f"Hardcoded /tmp/suite_108Ev in {py}")
+            compile(code, py.name, "exec")
+        nb = json.loads((self.ROOT / "notebooks" / "Programme_108Ev_20Studies.ipynb").read_text())
+        self.assertGreaterEqual(len(nb["cells"]), 10)
+        for i, cell in enumerate(nb["cells"]):
+            if cell["cell_type"] == "code":
+                src = "".join(cell["source"])
+                compile(src, f"108ev_cell_{i}.py", "exec")
+                self.assertNotIn("/working_dir/", src)
+
+    def test_v4_06_readme_figures_and_sha256_manifest(self):
+        readme = (self.ROOT / "README.md").read_text()
+        self.assertIn("Molecular Resilience Atlas 4.0", readme)
+        self.assertIn("92 studies across 5 suites", readme)
+        for fig in (
+            "results/108Ev/figures/Fig1_Nuclear_Envelope_Bulk_Cellular_Spatial.png",
+            "results/108Ev/figures/Fig2_Ageing_Disuse_Exercise_Triangulation.png",
+            "results/108Ev/figures/Fig3_Calcium_Methylation_Epigenetic_Memory.png",
+            "results/108Ev/figures/Fig4_Senescence_Heterogeneity_3D_Chromatin.png",
+            "results/108Ev/figures/Fig5_Longitudinal_Composition_Proteostasis.png",
+            "results/108Ev/figures/Fig6_Resilience_Prediction_Atlas_v4.png",
+        ):
+            self.assertIn(fig, readme)
+            self.assertTrue((self.ROOT / fig).exists(), f"Missing 108Ev figure: {fig}")
+        sha = json.loads((self.RES_108EV / "SHA256_MANIFEST_108Ev.json").read_text())
+        self.assertGreaterEqual(sha["n_files"], 70)
+        bm = json.loads((self.RES_108EV / "bot_MISS_ledger.json").read_text())
+        self.assertGreaterEqual(bm["n_entries"], 10)
+
+
 if __name__ == "__main__":
     unittest.main()
