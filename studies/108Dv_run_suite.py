@@ -22,15 +22,19 @@ def main() -> None:
         data = json.loads(summary_path.read_text())
         for sid, info in data.items():
             status = info.get("status", "UNKNOWN") if isinstance(info, dict) else str(info)
-            print(f"{sid}: {status}")
+            hl = info.get("headline", "") if isinstance(info, dict) else ""
+            print(f"{sid}: {status} | {hl}")
         return
 
     if args.phase == "part1":
-        import run_part1_108dv  # noqa: F401
+        import run_part1_108dv
+        run_part1_108dv.main()
     elif args.phase == "part2":
-        import run_part2_108dv  # noqa: F401
+        import run_part2_108dv
+        run_part2_108dv.main()
     elif args.phase == "finalize":
-        import finalize_108dv  # noqa: F401
+        import finalize_108dv
+        finalize_108dv.main()
 
 
 if __name__ == "__main__":

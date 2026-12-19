@@ -1,5 +1,3 @@
-RUN_FINALIZE = False
-
 #!/usr/bin/env python3
 """
 Finalize Programme EC-2026-108Dv:
@@ -8,6 +6,8 @@ Finalize Programme EC-2026-108Dv:
 - Generate EC2026_108Dv_MASTER_REPORT.md
 - Generate SHA256_MANIFEST.json
 """
+from __future__ import annotations
+import os
 import json
 import hashlib
 from pathlib import Path
@@ -18,7 +18,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-BASE = BASE_DIR
+BASE = Path(os.environ.get("EC108DV_BASE", str(Path.cwd() / "EC2026_108Dv"))).resolve()
 REG = BASE / "00_registry"
 STUDIES = BASE / "studies"
 FIGS = BASE / "figures"
@@ -318,8 +318,12 @@ def build_sha256_manifest():
     print(f"SHA-256 manifest written covering {len(manifest['files'])} files.")
 
 
-if RUN_FINALIZE:
+def main() -> None:
     master, bdf = build_master_registry()
     make_figures()
     build_master_report(master, bdf)
     build_sha256_manifest()
+
+
+if __name__ == "__main__":
+    main()

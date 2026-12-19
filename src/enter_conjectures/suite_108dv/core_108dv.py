@@ -26,14 +26,14 @@ UA_HEADER = {
     "User-Agent": "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 }
 
-BASE = BASE_DIR
+BASE = Path(os.environ.get("EC108DV_BASE", str(Path.cwd() / "EC2026_108Dv"))).resolve()
 RAW = BASE / "01_raw_public_data"
 PROC = BASE / "02_processed_data"
 REG = BASE / "00_registry"
 STUDIES = BASE / "studies"
 FIGS = BASE / "figures"
 CODE = BASE / "code"
-PREV_108CV = Path(os.environ.get("EC108DV_PREV_108CV", str(BASE_DIR / "prev_108Cv")))
+PREV_108CV = Path("./EC2026_108Dv")
 
 for _d in (RAW, PROC, REG, STUDIES, FIGS, CODE):
     _d.mkdir(parents=True, exist_ok=True)

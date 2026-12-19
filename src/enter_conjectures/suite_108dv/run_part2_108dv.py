@@ -1,12 +1,10 @@
-from __future__ import annotations
-# Set RUN_PART2 = True after staging public datasets to re-execute 108DvK-108DvT live.
-RUN_PART2 = False
-
 #!/usr/bin/env python3
 """
 Programme EC-2026-108Dv — Execution Engine Part 2: Studies 108DvK through 108DvT
 Governance: ENTER-SIS 4.0 | PUBLIC_DATA_ONLY=true | BAR_INCREMENT=0 | bot_MISS != 0.0
 """
+from __future__ import annotations
+import os
 
 import gzip
 import json
@@ -22,7 +20,7 @@ import pandas as pd
 from scipy import stats
 
 import sys
-sys.path.insert(0, str(CODE_DIR))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from core_108dv import (
     ALIAS_TO_CANONICAL, BASE, MODULES_12, MODULES_30, PROC, PROLIF_NONOVERLAP,
     PROTEIN_COMPLEXES_15, RAW, REG, STUDIES, bh_fdr, dersimonian_laird,
@@ -586,7 +584,7 @@ def run_108DvQ():
     # Phase 1: Mandatory metadata remediation!
     meta_q = pd.read_csv(PROC / "GSE276957_metadata.csv")
     betas = pd.read_csv(PROC / "GSE276957_target_290cpgs.csv", index_col=0)
-    annot = pd.read_csv(PROC / "EPIC_target_S11_annotation.csv")
+    annot = pd.read_csv(PROC / "GSE276957_290cpg_gene_map.csv") if (PROC / "GSE276957_290cpg_gene_map.csv").exists() else pd.read_csv(PROC / "EPIC_target_S11_annotation.csv")
     cpg_gene = dict(zip(annot.iloc[:, 0].astype(str), annot.iloc[:, 1].astype(str)))
 
     # Reconstruct exact verified age_num >= 100 Centenarian vs Offspring/Younger split!
@@ -1094,7 +1092,7 @@ def run_108DvT():
     })
 
 
-if RUN_PART2:
+def main() -> None:
     run_108DvK()
     run_108DvL()
     run_108DvM()
@@ -1109,3 +1107,7 @@ if RUN_PART2:
         json.dump(PART2_SUMMARY, f, indent=2, default=str)
     pd.DataFrame(BOUNDARY_ROWS).to_csv(REG / "part2_boundaries.csv", index=False)
     print("\n=== PART 2 COMPLETE (10/10 STUDIES 108DvK-108DvT) ===", flush=True)
+
+
+if __name__ == "__main__":
+    main()

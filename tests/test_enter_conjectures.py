@@ -207,5 +207,67 @@ class TestSuite108DvAnd108Fv3Audit(unittest.TestCase):
             self.assertEqual(hashlib.sha256(fp.read_bytes()).hexdigest(), meta["sha256"], f"Hash mismatch: {rel}")
 
 
+
+
+class TestSuite108DvV31FullIncorporationAndFixes(unittest.TestCase):
+    """Regression & SHA-256 verification for v3.1.0 Suite 108Dv full incorporation (D3-D7)."""
+
+    ROOT = Path(__file__).resolve().parents[1]
+    RES_108DV = ROOT / "results" / "108Dv"
+    SRC_108DV = ROOT / "src" / "enter_conjectures" / "suite_108dv"
+
+    def test_d3_108dvQ_all_290_cpgs_gene_annotated_and_nfkb1_resolved(self):
+        df = pd.read_csv(self.RES_108DV / "studies/108DvQ_centennial_methylation_validation/108DvQ_corrected_290cpg_results.csv")
+        self.assertEqual(len(df), 290)
+        self.assertEqual(int((df["gene"] == "Unknown").sum()), 0)
+        fdr_hits = df[df["q_welch"] < 0.05]
+        self.assertEqual(len(fdr_hits), 5)
+        self.assertTrue({"PDCD1", "NFKB1", "TCF7", "CD28", "LAG3"}.issubset(set(fdr_hits["gene"])))
+
+    def test_d4_108dvI_balanced_young_old_strata_and_stim1_fdr(self):
+        st = pd.read_csv(self.RES_108DV / "studies/108DvI_calcium_epigenetic_trajectory/108DvI_strata_audit.csv")
+        self.assertIn("Young", st.columns)
+        self.assertIn("Old", st.columns)
+        self.assertEqual(int(st["Young"].sum()), 22)
+        self.assertEqual(int(st["Old"].sum()), 20)
+        df = pd.read_csv(self.RES_108DV / "studies/108DvI_calcium_epigenetic_trajectory/108DvI_cpg_age_x_time_interaction.csv")
+        self.assertEqual(len(df), 660)
+        self.assertEqual(int((df["gene"] == "Unknown").sum()), 0)
+        top = df.sort_values("p_age_x_time").iloc[0]
+        self.assertEqual(top["gene"], "STIM1")
+        self.assertLess(float(top["q_age_x_time"]), 0.01)
+
+    def test_d5_108dv_sha256_manifest_and_figures_integrity(self):
+        mp = self.RES_108DV / "SHA256_MANIFEST_108Dv.json"
+        data = json.loads(mp.read_text())
+        files = data["files"]
+        self.assertGreaterEqual(len(files), 60)
+        for rel, meta in files.items():
+            fp = self.RES_108DV / rel
+            self.assertTrue(fp.exists(), f"Missing 108Dv file: {rel}")
+            self.assertEqual(hashlib.sha256(fp.read_bytes()).hexdigest(), meta["sha256"], f"Hash mismatch: {rel}")
+        figs = list((self.RES_108DV / "figures").glob("Fig*.png"))
+        self.assertEqual(len(figs), 4)
+
+    def test_d6_suite_108dv_main_entrypoints_and_zero_hardcoded_paths(self):
+        for fname in ["core_108dv.py", "run_part1_108dv.py", "run_part2_108dv.py", "finalize_108dv.py"]:
+            code = (self.SRC_108DV / fname).read_text()
+            self.assertNotIn("/working_dir/", code)
+            if fname != "core_108dv.py":
+                self.assertIn("def main(", code)
+        cli = (self.ROOT / "studies/108Dv_run_suite.py").read_text()
+        self.assertIn("run_part1_108dv.main()", cli)
+        self.assertIn("run_part2_108dv.main()", cli)
+        self.assertIn("finalize_108dv.main()", cli)
+
+    def test_d7_readme_relative_links_exist(self):
+        import re
+        readme = (self.ROOT / "README.md").read_text()
+        for target in re.findall(r"\]\(([^)#]+)\)", readme):
+            if target.startswith(("http://", "https://")):
+                continue
+            self.assertTrue((self.ROOT / target).exists(), f"Broken README link: {target}")
+
+
 if __name__ == "__main__":
     unittest.main()

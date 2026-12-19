@@ -1,8 +1,3 @@
-from __future__ import annotations
-# Note: Part 1 functions read from RAW/PROC under BASE_DIR.
-# Set RUN_PART1 = True after staging public datasets to re-execute all 10 studies live.
-RUN_PART1 = False
-
 #!/usr/bin/env python3
 """
 Programme EC-2026-108Dv — Execution Engine Part 1: Studies 108DvA through 108DvJ
@@ -10,6 +5,7 @@ Governance: ENTER-SIS 4.0 | PUBLIC_DATA_ONLY=true | BAR_INCREMENT=0 | bot_MISS !
 Zero fabricated observations; donor-level inference; paired tests where applicable;
 TOST equivalence testing for stable mean abundance; explicit mechanistic ceilings & bot_MISS.
 """
+from __future__ import annotations
 
 import gzip
 import json
@@ -25,7 +21,7 @@ import pandas as pd
 from scipy import stats
 
 import sys
-sys.path.insert(0, str(CODE_DIR))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from core_108dv import (
     ALIAS_TO_CANONICAL, BASE, MODULES_12, MODULES_30, PROC, PROLIF_NONOVERLAP,
     PROTEIN_COMPLEXES_15, RAW, REG, STUDIES, bh_fdr, complex_imbalance_shared_ref,
@@ -1025,7 +1021,7 @@ def run_108DvI():
     print("\n=== Running 108DvI: Calcium-Handling Epigenetic Trajectories (GSE268218) ===", flush=True)
     m268 = parse_series_meta(RAW / "GSE268218_series_matrix.txt.gz")
     meth = pd.read_csv(PROC / "GSE268218_target_660cpgs.tsv", sep="\t", index_col=0)
-    annot = pd.read_csv(PROC / "EPIC_target_S04_annotation.csv")
+    annot = pd.read_csv(PROC / "EPIC_target_S11_annotation.csv")
     cpg_to_gene = dict(zip(annot["IlmnID"].astype(str), annot["TargetGene"].astype(str))) if "IlmnID" in annot.columns else dict(zip(annot.iloc[:, 0].astype(str), annot.iloc[:, 1].astype(str)))
 
     # Parse ALL timepoints (0h, 72h, 7d, 10d) and tissue from GSE268218 metadata!
@@ -1033,7 +1029,7 @@ def run_108DvI():
     for _, r in m268.iterrows():
         title = str(r.get("Sample_title", ""))
         txt = " | ".join(str(v) for v in r.values)
-        is_old = "old" in title.lower() or "aged" in txt.lower()
+        is_old = ("old" in title.lower() or "aged" in title.lower()) and ("young" not in title.lower())
         is_tissue = "tissue" in title.lower()
         tp_hr = np.nan
         tp_lbl = "Tissue"
@@ -1179,7 +1175,7 @@ def run_108DvJ():
     })
 
 
-if RUN_PART1:
+def main() -> None:
     run_108DvA()
     run_108DvB()
     run_108DvC()
@@ -1194,3 +1190,7 @@ if RUN_PART1:
         json.dump(PART1_SUMMARY, f, indent=2, default=str)
     pd.DataFrame(BOUNDARY_ROWS).to_csv(REG / "part1_boundaries.csv", index=False)
     print("\n=== PART 1 COMPLETE (10/10 STUDIES 108DvA-108DvJ) ===", flush=True)
+
+
+if __name__ == "__main__":
+    main()

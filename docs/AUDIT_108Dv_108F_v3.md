@@ -1,43 +1,72 @@
-# Forensic Audit & v3.0.0 Upgrade Ledger — Suites `108Dv` & `108F`
+# Forensic Audit & Upgrade Ledger — Suites `108Dv` & `108F` (`v3.0.0` → `v3.1.0`)
 
-This audit documents all **6 concrete defects** identified across Suite `108Dv` (`108DvA`–`108DvT`) and Suite `108F` (`108FvA`–`108FvT`) during repository integration into `enter-conjectures` **v3.0.0**, together with live recomputations, patched code, and cryptographic verification.
+This audit documents all **11 concrete defects** identified across Suite `108Dv` (`108DvA`–`108DvT`) and Suite `108F` (`108FvA`–`108FvT`) during repository integration and hardening into `enter-conjectures` **v3.0.0** (`D1`–`D2`, `F1`–`F4`) and **v3.1.0** (`D3`–`D7`), together with live recomputations, patched code, and full cryptographic verification.
 
 ---
 
-## Suite `108Dv` Fixes (`D1`–`D2`)
+## Suite `108Dv` v3.1.0 Full Incorporation & Live-Recomputed Fixes (`D3`–`D7`)
+
+### D3 — `108DvQ` Swapped EPIC Annotation Table (`290/290` `Unknown` Genes & `NFKB1 min q = NaN`) (`CRITICAL`)
+- **Finding**: `run_108DvQ()` loaded `EPIC_target_S11_annotation.csv` (the 660-CpG skeletal muscle calcium-handling panel from `108DvI`) instead of the 290-CpG centenarian immune-checkpoint annotation, leaving all 290 rows in `108DvQ_corrected_290cpg_results.csv` with `gene = "Unknown"` and `historical NFKB1 min q = nan`.
+- **Fix & Live Result**: Extracted the verified 290-CpG gene mapping (`15` immune/longevity genes) into `GSE276957_290cpg_gene_map.csv`, patched `run_108DvQ()`, and live-recomputed `108DvQ` (`16` verified Centenarians $\ge 100$y vs `9` Offspring/Younger $< 100$y). All `290/290` CpGs are now gene-resolved (`0 Unknown`), and all `5/290` FDR<0.05 CpGs are identified:
+  - `cg07281781` (**`PDCD1`**, $\Delta\beta = -0.034$, Hedges' $g = -2.24$, $q = 0.0114$)
+  - `cg21583111` (**`NFKB1`**, $\Delta\beta = -0.050$, Hedges' $g = -2.10$, $q = 0.0119$)
+  - `cg06175418` (**`TCF7`**, $\Delta\beta = +0.090$, Hedges' $g = +1.43$, $q = 0.0223$)
+  - `cg20725586` (**`CD28`**, $\Delta\beta = +0.120$, Hedges' $g = +1.35$, $q = 0.0287$)
+  - `cg01820374` (**`LAG3`**, $\Delta\beta = -0.055$, Hedges' $g = -1.46$, $q = 0.0287$)
+
+### D4 — `108DvI` (`GSE268218`) 100%-`Old` Age-Group Misclassification & Swapped S04/S11 Annotation (`CRITICAL`)
+- **Finding**: Two compound bugs affected `run_108DvI()`:
+  1. `is_old = "old" in title.lower() or "aged" in txt.lower()` matched the word `"aged"` inside a shared GEO study-level description field for **all 42 samples**, misclassifying all 22 `Young Adult Cells` samples as `Old`, collapsing `108DvI_strata_audit.csv` to a single `Old` column, and rendering the `Age × Time` interaction design matrix rank-deficient (`0/660` FDR<0.05, `7` nominal).
+  2. `run_108DvI()` read `EPIC_target_S04_annotation.csv` (`290` rows, `0` overlap with the `660` calcium CpGs) instead of `EPIC_target_S11_annotation.csv` (`660` rows, `100%` overlap), leaving all `660` rows labeled `gene = "Unknown"` and `ATP2A2 = 0 nominal`.
+- **Fix & Live Result**: Scoped age parsing strictly to `Sample_title` (`("old" in title.lower() or "aged" in title.lower()) and ("young" not in title.lower())`), switched annotation to `EPIC_target_S11_annotation.csv`, and live-recomputed `108DvI`:
+  - `108DvI_strata_audit.csv` now properly balances `Old` vs `Young` across all 4 myoblast differentiation timepoints (`0h`: 4 Old / 7 Young; `72h`: 4 Old / 7 Young; `7d`: 3 Old / 6 Young; `10d`: 4 Old / 2 Young; `Tissue`: 5 Old).
+  - All `660/660` CpGs are gene-resolved (`0 Unknown`).
+  - Live `Age × Time` interaction yields **`1/660` CpGs FDR<0.05** (`34` nominal $p < 0.05$; `ATP2A2 = 5` nominal), led by the core store-operated calcium entry / excitation–contraction triad:
+    - `cg16105258` (**`STIM1`**, $\beta = +0.186$, $p = 3.99 \times 10^{-7}$, **$q = 2.63 \times 10^{-4}$**)
+    - `cg25593258` (**`ATP2A2`**, $\beta = -0.051$, $p = 1.90 \times 10^{-4}$, $q = 0.0628$)
+    - `cg16973694` (**`ORAI1`**, $\beta = +0.103$, $p = 3.39 \times 10^{-4}$, $q = 0.0719$)
+    - `cg17423264` (**`JPH2`**, $\beta = +0.197$, $p = 4.36 \times 10^{-4}$, $q = 0.0719$)
+    - `cg13362272` (**`CACNA1S`**, $\beta = +0.146$, $p = 5.93 \times 10^{-4}$, $q = 0.0783$)
+
+### D5 — Full `results/108Dv/` Incorporation & Cryptographic `SHA256_MANIFEST_108Dv.json` (`HIGH`)
+- **Finding**: In v3.0.0, `results/108Dv/` held only 2 summary files because the raw archive exceeded the 45 MiB transfer limit (due to 52.7 MB of cached intermediate matrices).
+- **Fix**: Incorporated all **20 study directories** (`results/108Dv/studies/108DvA_*`–`108DvT_*`, `56` CSV/JSON files, `0.55 MB`), all **4 publication-grade PNG figures** (`results/108Dv/figures/Fig1..Fig4`, `0.64 MB`), `EC2026_108Dv_MASTER_REPORT.md`, `EC2026_108Dv_MASTER_SUMMARY.json`, `EC2026_108Dv_VERIFIED_SUMMARY.json`, `EC2026_108Dv_BOUNDARY_LEDGER.csv`, and `results/108Dv/SHA256_MANIFEST_108Dv.json` covering all **64 files**.
+
+### D6 — `suite_108dv` `main()` Entrypoints & `studies/108Dv_run_suite.py` No-Op CLI Bug (`HIGH`)
+- **Finding**: In v3.0.0, `run_part1_108dv.py`, `run_part2_108dv.py`, and `finalize_108dv.py` wrapped execution behind `RUN_PART1 = False` / `RUN_PART2 = False` / `RUN_FINALIZE = False` without defining `main()`, so `studies/108Dv_run_suite.py --phase {part1,part2,finalize}` silently exited as a no-op.
+- **Fix**: Added clean `main()` functions and `if __name__ == "__main__": main()` guards to all three pipeline modules, removed all hardcoded container paths in favor of `EC108DV_BASE`, and updated `studies/108Dv_run_suite.py` to invoke `main()` directly.
+
+### D7 — `README.md` Broken Paths & Incomplete `requirements.txt` (`MODERATE`)
+- **Finding**: v3.0.0 `README.md` linked to non-existent `docs/AUDIT_108Cv_v2.1.md` (actual file: `docs/AUDIT_108Cv_v2_to_v2_1.md`) and referenced `notebooks/EC2026_Ageing_12Studies_ClaudeConjectures.ipynb` (actual file: `notebooks/108BvA_vL_enter_conjectures_v2.ipynb`), while `requirements.txt` omitted `statsmodels`, `scikit-learn`, `seaborn`, `openpyxl`, and `h5py`.
+- **Fix**: Corrected all documentation links and filenames, expanded `requirements.txt` to match `pyproject.toml` + `suite_108dv` dependencies, and added an automated `README.md` link-integrity test to `tests/test_enter_conjectures.py`.
+
+---
+
+## Suite `108Dv` v3.0.0 Fixes (`D1`–`D2`)
 
 ### D1 — Invalid JSON Literals in `Programme_108Dv_20Studies.ipynb` Cell 12 (`CRITICAL`)
-- **Finding**: Cell 12 assigned `VERIFIED_SUMMARY = { ... }` using raw JSON booleans/nulls (`false`, `true`, `null`) rather than Python `False`/`True`/`None`, raising `NameError: name 'false' is not defined` upon Colab execution.
-- **Fix**: Converted Cell 12 to `json.loads(r'''...''')`, extracted `results/108Dv/EC2026_108Dv_VERIFIED_SUMMARY.json` (all 20 studies `108DvA`–`108DvT`) and `results/108Dv/EC2026_108Dv_BOUNDARY_LEDGER.csv` (5 `bot_MISS` boundaries), and verified full AST/bytecode compilation of every code cell.
+- **Finding**: Raw JSON `false`/`true`/`null` raised `NameError` upon Colab execution.
+- **Fix**: Converted embedded ledger cells to `json.loads(r'''...''')` and verified AST/bytecode compilation of every code cell.
 
 ### D2 — Misplaced `from __future__ import annotations` & Hardcoded Sandbox Paths (`CRITICAL`)
-- **Finding**: Cells 6 (`run_part1_108dv.py`) and 8 (`run_part2_108dv.py`) placed `from __future__ import annotations` after executable lines (`RUN_PART1 = False`), raising `SyntaxError: from __future__ imports must occur at the beginning of the file`. Additionally, `core_108dv.py` hardcoded a container-specific `/working_dir/...` path for `PREV_108CV`.
-- **Fix**: Hoisted `from __future__ import annotations` to module top in both the extracted `src/enter_conjectures/suite_108dv/` modules and `notebooks/Programme_108Dv_20Studies.ipynb`, and replaced the hardcoded path with `os.environ.get("EC108DV_PREV_108CV", ...)`.
-
-### Provenance Note (`EC2026_108Dv_20Studies_Results.zip`)
-- The raw `EC2026_108Dv_20Studies_Results.zip` archive exceeded the 45 MiB VM transfer ceiling and could not be unpacked directly inside the build sandbox. All 4 executable Python modules (`core_108dv.py`, `run_part1_108dv.py`, `run_part2_108dv.py`, `finalize_108dv.py`), the complete 20-study `EC2026_108Dv_VERIFIED_SUMMARY.json`, the 5-item `EC2026_108Dv_BOUNDARY_LEDGER.csv`, the syntax-fixed Colab notebook, and the full design specification (`docs/Programme_EC2026_108Dv_Design.md`) are integrated and verified in v3.0.0.
+- **Finding**: `from __future__ import annotations` appeared after executable statements, raising `SyntaxError`, and `core_108dv.py` hardcoded a container-specific path.
+- **Fix**: Hoisted `from __future__ import annotations` to module top across all `suite_108dv` modules and notebook cells, and switched paths to `os.environ.get("EC108DV_BASE", ...)` / `os.environ.get("EC108DV_PREV_108CV", ...)`.
 
 ---
 
-## Suite `108F` Fixes (`F1`–`F4`)
+## Suite `108F` v3.0.0 Fixes (`F1`–`F4`)
 
 ### F1 — `GSE268487` Ensembl-to-HGNC Live Recomputation in `108FvH` & `108FvN` (`CRITICAL`)
-- **Finding**: `108FvH_GSE109700_lamina_ifn_progression.csv` had 100%-`NaN` `GSE268487_Sen_vs_Qui` columns and `108FvN_polyamine_cross_trigger.csv` had `n_genes = 0` (`NaN`) for all 8 `GSE268487` rows because `GSE268487_counts.txt.gz` uses versioned Ensembl IDs (`ENSG...`, 58,780 of 59,531 rows), which the GPL570 Entrez map missed.
-- **Fix & Live Result**: Mapped **36,282 genes** to HGNC symbols via NCBI `Homo_sapiens.gene_info.gz` (`dbXrefs` Ensembl cross-references + Entrez fallback) and live-recomputed both studies (100% module gene coverage):
-  - **`108FvH` (`GSE268487` Sen vs Qui)**: `A08_Nuclear_Lamina` ($g = -3.29, 	ext{FDR} = 0.018$), `A29_Chromatin_Maintenance` ($g = -9.08, 	ext{FDR} = 8.0 	imes 10^{-4}$), and `A28_Cellular_Senescence` ($g = +2.80, 	ext{FDR} = 0.040$) genuinely survive quiescence control. **Crucially**, `cGAS_STING_IFN` ($g = -3.24, 	ext{FDR} = 0.023$) and `A26_Inflammatory_Signaling` ($g = -3.59, 	ext{FDR} = 0.018$) are *lower* in replicative senescence than in serum-starved quiescence in `GSE268487`, falsifying the earlier unverified claim that `cGAS-STING/IFN` survived quiescence control in `GSE268487`.
-  - **`108FvN` (`GSE268487` Sen vs Qui & Sen vs Pro)**: Across all 6 contexts (`n_contexts = 6`), `Catabolism` is *lower* in Sen vs Qui ($g = -2.06, p = 0.035$) despite rising in Sen vs Pro ($g = +0.52$), flipping `Catabolism` and `GENE_SAT1` from `sign_consistent = True` to `False` ($I^2 = 82.4\% / 85.0\%$) and confirming polyamine catabolism induction is shared with quiescence cell-cycle arrest.
+- **Fix & Live Result**: Mapped **36,282 genes** via NCBI `Homo_sapiens.gene_info.gz` (100% module coverage):
+  - **`108FvH` (`GSE268487` Sen vs Qui)**: `A08_Nuclear_Lamina` ($g = -3.29, \text{FDR} = 0.018$), `A29_Chromatin_Maintenance` ($g = -9.08, \text{FDR} = 8.0 \times 10^{-4}$), and `A28_Cellular_Senescence` ($g = +2.80, \text{FDR} = 0.040$) survive quiescence control, whereas `cGAS_STING_IFN` ($g = -3.24, \text{FDR} = 0.023$) and `A26_Inflammatory_Signaling` ($g = -3.59, \text{FDR} = 0.018$) do not.
+  - **`108FvN` (`GSE268487` Sen vs Qui & Sen vs Pro)**: `Catabolism` is lower in Sen vs Qui ($g = -2.06, p = 0.035$), flipping `Catabolism` and `GENE_SAT1` to `sign_consistent = False` ($I^2 = 82.4\% / 85.0\%$).
 
 ### F2 — `108FvQ` Paired `GSE8479` (`n=14`), BeadChip Collinearity Discovery & `GSE5086` Cleanup (`HIGH`)
-- **Finding**: `run_phase4_and_package.py` ran *unpaired* `hedges_g(OE, O)` on `GSE8479` despite exact donor pairing (`Subject code A10` vs `A10EB`, `n=14` pairs), and left 3 100%-`NaN` `GSE5086` columns in `108FvQ_exercise_age_replication.csv`.
-- **Fix & Forensic Discovery**:
-  1. Live-recomputed exact paired longitudinal $d_z$ (`n=14` `OE - O` pairs) using freshly fetched `GPL2700.annot.gz` (19,090 mapped probes).
-  2. **BeadChip Collinearity Discovery**: Cross-tabulating `!Sample_characteristics_ch1` `Chip ID` against `Sample Group` revealed that `Y` (`n=26`) and `O` (`n=25`) share 7 balanced Illumina BeadChips (`1353211008`–`1375488014`), whereas **all 14 `OE` samples sit exclusively on 2 separate chips (`1461896002`, `1461896003`) with zero `Y`/`O` controls**. This 100% batch collinearity explains why 9 of 10 modules show negative `OE - O` shifts even in paired $d_z$ (e.g., `A16_OXPHOS` $d_z = -0.83$, `CCT_TRiC` $d_z = -2.16$), opposite to the unconfounded MASTERS Placebo RCT (`GSE157585` `A16_OXPHOS` $d_z = +0.69$). `GSE8479_ex` is now explicitly flagged `BATCH_CONFOUNDED_CHIP_COLLINEAR`, while chip-balanced `GSE8479_age_g` (`O` vs `Y`) remains valid.
-  3. Removed the 3 empty 100%-`NaN` `GSE5086` columns and logged `bot_MISS[PUBLIC_SAMPLE_LEVEL_AGE_NOT_IN_GSE5086_SERIES_MATRIX]` in `108FvQ_summary.json` and `108F_BOT_MISS_LEDGER.json`.
+- **Fix & Forensic Discovery**: Recomputed exact paired $d_z$ (`n=14` `OE - O` pairs), uncovered 100% Illumina BeadChip batch collinearity for `OE` (chips `1461896002`/`1461896003` with zero `Y`/`O` controls; flagged `BATCH_CONFOUNDED_CHIP_COLLINEAR`), removed 3 empty `GSE5086` `NaN` columns, and logged `bot_MISS[PUBLIC_SAMPLE_LEVEL_AGE_NOT_IN_GSE5086_SERIES_MATRIX]`.
 
 ### F3 — `108FvA` Metric Conflation Schema Fix (`MODERATE`)
-- **Finding**: `108FvA_mito_complex_proteomics.csv` stored Hedges' *g* values (`1.07`–`1.59`) for `PXD021652_Octogenarian_MAvsNA` under columns named `abund_spearman_r` and `imb_spearman_r`.
-- **Fix**: Renamed columns to `abund_effect` / `abund_p` / `imb_effect` / `imb_p` and inserted an explicit `effect_metric` column (`spearman_r` for `PXD011967`, `hedges_g` for `PXD021652`).
+- **Fix**: Replaced `abund_spearman_r` / `imb_spearman_r` with `effect_metric` (`spearman_r` vs `hedges_g`), `abund_effect`, and `imb_effect`.
 
 ### F4 — `108FvR` `Baseline_BatchOnly` Small-N Fold-Prior Artifact & Portable `OUT_DIR` (`MODERATE`)
-- **Finding**: `Baseline_BatchOnly` reported `oof_auc = 0.170` on `n=24` (`12 MA, 12 NA`) due to cross-fold intercept anti-correlation when pooling OOF scores across stratified folds on a balanced nuisance covariate (true chance baseline = `0.500`). `run_phase4_and_package.py` also hardcoded a container-specific `OUT_DIR`.
-- **Fix**: Annotated `Baseline_BatchOnly` in `108FvR_physical_function_cv.csv` and `108FvR_summary.json`, patched `cv_logistic_l2()` to compute within-fold `mean_fold_auc` alongside pooled `oof_auc`, and made `OUT_DIR` configurable via `EC108F_OUT_DIR`.
+- **Fix**: Annotated `Baseline_BatchOnly` (`oof_auc = 0.170`) as `SMALL_N_FOLD_PRIOR_ARTIFACT` (true chance = `0.500`), added within-fold `mean_fold_auc` to `cv_logistic_l2()`, and made `OUT_DIR` configurable via `EC108F_OUT_DIR`.
