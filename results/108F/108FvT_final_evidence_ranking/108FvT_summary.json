@@ -72,5 +72,70 @@
       "evidence_summary": "Metformin+exercise significantly boosts NAD_Balance in MASTERS (dz=+0.78, p=0.0011), but direct NAD+/NADH metabolomics remains bot_MISS.",
       "adjudication": "Secondary Adjunct Only (M)"
     }
+  ],
+  "adjudication": [
+    {
+      "hypothesis": "Nuclear lamina & nuclear pore ageing (A08)",
+      "final_grade": "A+",
+      "therapeutic_direction": "SUPPORTED",
+      "evidence_summary": "Strongest cross-modal survivor: surges with age at protein level in PXD011967 (Lamina r=+0.67, p=1.1e-8; Pore r=+0.60, p=7.1e-7), strongly reversed in octogenarian masters athletes (Pore g=-2.06, p=3.0e-5; Lamina g=-0.99, p=0.020), and reversed by resistance training in MASTERS Placebo (dz=-0.72, p=0.0018).",
+      "adjudication": "Retain as #1 Priority Axis"
+    },
+    {
+      "hypothesis": "ATP synthase / OXPHOS abundance & preservation (A16)",
+      "final_grade": "A",
+      "therapeutic_direction": "SUPPORTED",
+      "evidence_summary": "Replicated protein preservation in octogenarian masters athletes (OXPHOS g=+1.39, ATP Synthase g=+1.29, FDR=0.018) and MASTERS Placebo exercise (dz=+0.69/+0.67, p<=0.003), PLUS age-adjusted ATP synthase abundance decline in PXD011967 (p=0.021). HOWEVER, protein-level residual stoichiometric imbalance is NULL (p=0.711) \u2014 refine hypothesis from 'stoichiometric imbalance' to 'abundance/content preservation'.",
+      "adjudication": "Retain Abundance Axis; Downgrade Stoichiometric Imbalance Sub-claim"
+    },
+    {
+      "hypothesis": "Metformin as an exercise mimetic for ageing modules",
+      "final_grade": "D",
+      "therapeutic_direction": "CONFLICTING",
+      "evidence_summary": "Falsified in two human RCTs: in MASTERS (GSE157585), metformin attenuated exercise adaptations for OXPHOS, Nuclear Lamina, SR Calcium, and TFEB, with opposite-direction interactions for Spliceosome (p=0.023) and CCT (p=0.042); in MILES (GSE107894), metformin reduced OXPHOS in adipose (dz=-0.70, p=0.022) and SR_Calcium in muscle (dz=-0.85, p=0.0096; tissue interaction p=0.0084).",
+      "adjudication": "Downgrade / Falsified as Exercise Mimetic"
+    },
+    {
+      "hypothesis": "CCT/TRiC chaperonin collapse in muscle ageing",
+      "final_grade": "D",
+      "therapeutic_direction": "NOT_APPLICABLE",
+      "evidence_summary": "Previous 108CvA null replicated at the protein level in octogenarian masters athletes (PXD021652 null) and ageing muscle proteomics.",
+      "adjudication": "Deprioritized (Confirmed Null)"
+    },
+    {
+      "hypothesis": "SRL / SR calcium-handling axis",
+      "final_grade": "B",
+      "therapeutic_direction": "UNRESOLVED",
+      "evidence_summary": "Fiber-type-adjusted SRL protein declines with age in PXD011967 (p=0.020) and SR_Calcium strongly responds to resistance training (MASTERS Pla dz=-0.97, p=9.1e-5) and metformin (MILES Mus dz=-0.85, p=0.0096). However, GSE164471 ENST isoform ratio R_SRL (95.2% long) shows no age shift (p=0.423) and exercise junction SRA is bot_MISS.",
+      "adjudication": "Retain as Tier-2 Muscle Axis; Isoform Claim Unresolved"
+    },
+    {
+      "hypothesis": "Centenarian immune checkpoint calibration (PDCD1/LAG3/NFKB1)",
+      "final_grade": "B",
+      "therapeutic_direction": "UNRESOLVED",
+      "evidence_summary": "108CvO v2.1 discovery (6 FDR<0.05 CpGs) remains intact, and GSE65515 CD4 ordinary-ageing anchor completed, but independent Japanese Mendeley EWAS (HTTP 403) and OUKA/RIKEN single-cell matrices (HTTP 404/timeout) are bot_MISS.",
+      "adjudication": "Hold at Grade B Pending Browser-Staged Replication"
+    },
+    {
+      "hypothesis": "eIF5A\u2013TFEB selective lysosomal translation",
+      "final_grade": "C",
+      "therapeutic_direction": "UNRESOLVED",
+      "evidence_summary": "Live Ribo-seq (GSE132007/8) shows negative TFEB_Network dTE trend under EIF5A KD (-0.47, p=0.33) and DOHH KD (-0.82, p=0.16) but null global Lysosomal_Machinery (+0.16, p=0.58) and Autophagosome (-0.007, p=0.80); polyamine synthesis shows high cross-trigger heterogeneity (108FvN).",
+      "adjudication": "Downgrade Selective-Lysosomal Translation Claim to Context-Specific"
+    },
+    {
+      "hypothesis": "Repetitive-element / LINE-1 derepression & 3D chromatin",
+      "final_grade": "M",
+      "therapeutic_direction": "UNRESOLVED",
+      "evidence_summary": "Host lamina (A08, g=-3.29, FDR=0.018) and chromatin maintenance (A29, g=-9.08, FDR=8.0e-4) erosion survive quiescence control in GSE268487, whereas cGAS-STING/IFN (g=-3.24, FDR=0.023) does not; direct autonomous LINE-1 BAM counts and Hi-C contact matrices are bot_MISS.",
+      "adjudication": "Remains Mechanistically Gated (M)"
+    },
+    {
+      "hypothesis": "NAD+ salvage transcriptional axis",
+      "final_grade": "M",
+      "therapeutic_direction": "UNRESOLVED",
+      "evidence_summary": "Metformin+exercise significantly boosts NAD_Balance in MASTERS (dz=+0.78, p=0.0011), but direct NAD+/NADH metabolomics remains bot_MISS.",
+      "adjudication": "Secondary Adjunct Only (M)"
+    }
   ]
 }
