@@ -1,4 +1,76 @@
-# Programme EC-2026 (`cheungngo/enter-conjectures`) — v5.0.0
+# Programme EC-2026 (`cheungngo/enter-conjectures`) — v6.0.0
+
+> **Molecular Resilience Atlas 6.0 — 138 studies across 7 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`)**  
+> **Governance**: ENTER-SIS 4.2 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `bot_MISS != 0.0`)  
+> **Release**: `v6.0.0` (upgraded from `v5.0.0` / 118 studies across 6 suites; includes 6 forensic pipeline & result fixes `G1`–`G6` documented in [`docs/AUDIT_108G_v6.md`](docs/AUDIT_108G_v6.md), strict RFC 8259 JSON, full SHA-256 provenance, and 100% `pytest` verification)
+
+## Programme EC-2026 Architecture (138 Empirical Studies, 7 Suites)
+
+| Suite | Studies | Scope & Primary Empirical Focus | Notebook / Runner |
+| :--- | :---: | :--- | :--- |
+| **108B** (`108BvA`–`108BvL`) | 15 | Core Claude Conjecture stress-tests (SRL, BRCA1, polyamines, NAD+, CCT, TPE-OLD) | `notebooks/108BvA_vL_enter_conjectures_v2.ipynb` |
+| **108Cv** (`108CvA`–`108CvN`) | 14 | Centenarian epigenomics, EPICv2 DNAm, multi-cohort replication | `notebooks/Programme_108Cv_20Studies.ipynb` |
+| **108Dv** (`108DvA`–`108DvW`) | 23 | GTEx v8 49-tissue atlas, centenarian remediation (`108DvQ`), zero-shot clock audit (`108DvS`) | `notebooks/Programme_108Dv_20Studies.ipynb` |
+| **108F** (`108FvA`–`108FvT`) | 20 | Mechanistic follow-up, drug-target prioritization, Molecular Resilience Atlas 3.2 | `notebooks/Programme_108F_20Studies.ipynb` |
+| **108Ev** (`108EvA`–`108EvT`) | 20 | 23 live GEO cohorts, 70,394-nuclei snRNA-seq (`GSE167186`), 3D Hi-C (`GSE133292`), Atlas 4.0 | `notebooks/Programme_108Ev_20Studies.ipynb` |
+| **108Hv** (`108HvA`–`108HvZ`) | 26 | Muscle proteomics (`PXD011967`/`PXD021652`), SRL isoforms, sex×age, MASTERS/MILES metformin TOST, 5-ancestry sarcopenia meta, Ribo-seq hypusine KO (`GSE132007/08`), 25 kb Hi-C CALDER2 (`GSE268486`), platform-robust clocks, Open Targets v4 drug map, Atlas 5.0 | `notebooks/Programme_108Hv_26Studies.ipynb` |
+| **108G** (`108GvA`–`108GvT`) | **20** | **Proteome-vs-MACA (152,403 cells) & Tabula Sapiens v2 (45,987 cells) `A08` origin resolution, pure-Python `.tbi` cis-eQTL MR (204 tests) & Wakefield coloc (100 loci), NMN (`GSE157988`) & CR (`GSE255551`) vs RT RCTs, SigCom LINCS × DrugAge screen, Centenarian 450K (`GSE30870`) & PBMC scRNA (`GSE213516`), 3-layer SOCE multi-omics (`108GvN`), Ensembl Compara 199-species `BRCA1`/`BARD1`, proteomic clocks & cohort-calibrated multi-ancestry LOCO-CV (`108GvS`), Atlas 6.0** | `notebooks/Programme_108G_20Studies.ipynb` / `studies/108G_run_suite.py` |
+
+## What's New in v6.0.0 — Suite `108G` (`108GvA`–`108GvT`, 20 Empirical Studies)
+
+### Forensic Audit & Pipeline Upgrades (`G1`–`G6`, see [`docs/AUDIT_108G_v6.md`](docs/AUDIT_108G_v6.md))
+
+| Fix ID | Target | Issue Identified in Raw Archive | v6.0.0 Upgraded Empirical Outcome |
+| :--- | :--- | :--- | :--- |
+| **G1** | `108GvA` | Broken hardcoded path to `108DvF` left all 19 `gtex49_rna_meta_beta` values `NaN` and concordance `null`. | Linked `108DvF_GTEx_30module_universality_meta.csv`: **16/19 panels matched**, yielding **protein-vs-GTEx-49 RNA Spearman $\rho = +0.487$ ($p = 0.0559$)**. |
+| **G2** | `108GvN` & `108GvD` | All 11 SOCE genes had 100% blank `108DvI` DNAm and `GSE167186` RNA columns; `SRL`, `ATP2A1`, `ATP2A2`, `CACNA1S` missed in `PXD011967` due to missing UniProt→HGNC map. | Populated **10/11** DNAm (`108DvI`), **10/11** RNA (`GSE167186`, **5/10 FDR < 0.05**: `ORAI1` $g=-1.95$, `CASQ1` $g=-1.49$, `ATP2A1` $g=-1.40$, `CASQ2` $g=+0.92$, `JPH1` $g=+0.84$), and **10/11** proteome (fast-to-slow SR Ca$^{2+}$ isoform switch); `108GvD` muscle matches rose 15 → **19/20**. |
+| **G3** | `108GvS` | Raw pooled LOCO-CV OOF AUC collapsed (`0.350` All-7, `0.213` A16+ATP) due to cross-cohort base-rate Simpson's paradox (UK 10.0%, Jamaica 23.1%, Singapore 50.0%). | Added exact `sarcopenia_status` labels + **within-cohort z-calibrated logit pooling**: **`A08_Lamina_Only`** jumps from `0.369` raw → **`0.610` calibrated pooled** (`mean_cohort_auc = 0.638`: UK `0.722`, Singapore `0.623`, Jamaica `0.570`), while `A16_OXPHOS_Only` remains weak (`0.371` calibrated) due to ancestry-divergent directionality. |
+| **G4** | `108G_MASTER_SUMMARY.md` | Non-raw Python strings emitted literal `<TAB>` characters in LaTeX (`\times`, `\text`, `\to`). | Repaired all corrupted LaTeX escapes with zero literal `<TAB>` characters remaining. |
+| **G5** | 9 `108Gv*.json` + Manifest | 200+ non-standard bare `NaN` tokens (invalid RFC 8259 JSON). | Sanitized all 22 JSONs with `allow_nan=False` (`NaN` → `null`) and regenerated `SHA256_MANIFEST_108G.json` (55 hashed files). |
+| **G6** | `suite_108g/` & Notebook | Hardcoded `/tmp/suite_108g`, `/tmp/enter-conjectures`, `/working_dir/` paths + `%%writefile`/`!pip` notebook magics. | Refactored into portable `src/enter_conjectures/suite_108g/` (7 modules), `studies/108G_run_suite.py`, and clean compilable `notebooks/Programme_108G_20Studies.ipynb`. |
+
+### Suite `108G` Publication Figures
+
+![Fig 1: Proteomics & MACA 152k-Cell A08 Resolution](results/108G/figures/Fig1_108G_Proteomics_and_MACA_A08_Resolution.png)
+![Fig 2: Causal Genetics Cis-eQTL MR & Wakefield Coloc](results/108G/figures/Fig2_108G_Causal_Genetics_MR_and_Coloc.png)
+![Fig 3: Human Interventions — NMN, Metformin, RT & CR](results/108G/figures/Fig3_108G_Interventions_NMN_Metformin_RT_CR.png)
+![Fig 4: Cross-Modal Clocks & 199-Species Vertebrate Conservation](results/108G/figures/Fig4_108G_Clocks_and_Vertebrate_Conservation.png)
+
+### Complete 20-Study `108G` Empirical Ledger (`108GvA`–`108GvT`)
+
+| Study | Axis | Live Empirical Outcome (`v6.0.0`) |
+| :--- | :---: | :--- |
+| **108GvA** | I | `PXD011967` ($n=58$, 5,891 proteins): 13/19 panels FDR < 0.05 (`Nuclear_Lamina` $r=+0.643$, `A30_RNA_Splicing` $r=+0.622$, `Nuclear_Pore` $r=+0.604$). **Fix G1**: 16/19 panels matched to GTEx-49 RNA (`rho = +0.487, p = 0.0559`). `PXD058638` logged as `bot_MISS`. |
+| **108GvB** | I | `E-MTAB-13874` MACA (**152,403 cells**, closing `108FvD` `bot_MISS`): `A08` peaks in NK/T (`+0.52`/`+0.40`) & endothelium (`+0.27`), near-zero in myofiber nuclei (`+0.049`); **0/114** donor-pseudobulk cell-intrinsic Old-vs-Young contrasts pass FDR < 0.05. |
+| **108GvC** | I | Tabula Sapiens v2 (**45,987 cells**, 4 organs, 25 lineage tests): parenchymal `A28` senescence null ($p=0.788$), whereas immune-compartment `Nuclear_Pore` rises sharply ($p=8.32 \times 10^{-29}$). |
+| **108GvD** | I | `PXD006675` human heart proteome (3,473 rows): 12/20 priority genes regionally DE across Cavities/Vessels/Valves; **Fix G2b** recovers UniProt→HGNC skeletal muscle matches (`19/20` incl. `SRL`, `ATP2A1`, `ATP2A2`, `CACNA1S`). |
+| **108GvE** | II | Pure-Python `.tbi` BGZF cis-eQTL MR across GTEx v8 (`QTD000281`, `QTD000256`, `QTD000356`) vs GRCh38 GWAS (`GCST90020053` Frailty, `GCST90007526` Low Grip, `GCST90000025` ALM): **204 cis-MR tests** (`170 F>=10`, 28 nominal, **7 BH-FDR < 0.05**). |
+| **108GvF** | II | **100 Wakefield colocalization loci**: **0** `PP.H4 >= 0.80` (0 `>= 0.50`), **2** explicit LD-bystander traps (`PP.H3 >= 0.50`), flagging pleiotropic LD confounding. |
+| **108GvG** | II | Immune cell-type cis-eQTL MR (`OneK1K QTD000614`, `DICE QTD000484`): **17 tests**, **1 BH-FDR < 0.05**. |
+| **108GvH** | III | `GSE157988` Yoshino *Science* 2021 NMN RCT ($n=11$ NMN vs $n=12$ Placebo basal pairs) + `GSE157585` MASTERS: 10-week oral NMN yields **0** nominal basal hits (`ATP_Synthase` $d_z=-0.63$, `A16` $d_z=-0.50$), failing to mimic resistance training. |
+| **108GvI** | III | `GSE255551` Caloric Restriction ($n=6/6/6$, 293 rat orthologs): **3 nominal ageing reversals**, converging with human RT on **`A16_OXPHOS`** (Age $-0.99 \to$ CR $+1.23, p=0.049$) and **`A22_Calcium_Handling`** (Age $+1.41 \to$ CR $-1.28, p=0.048$). |
+| **108GvJ** | III | Live SigCom LINCS L1000 × DrugAge (856 lifespan-extending compounds) × GenAge (307 genes): **150** `A08`↓ + `A16`↑ signatures returned, **5 dual-validated LINCS × DrugAge hits**. |
+| **108GvK** | IV | `GSE213516` Centenarian PBMC scRNA (17 donors pseudobulked live): **0/13** features pass FDR < 0.05 at donor level, confirming `108DvP`'s honest donor-level null. |
+| **108GvL** | IV | `GSE30870` (Heyn & Esteller *PNAS* 2012, 450K Blood DNAm, 20 Centenarians vs 20 Newborns): **2/2** overlapping discovery CpGs replicate at BH-FDR < 0.05 (`LAG3 cg01820374` $g=-12.47, p=5.58 \times 10^{-29}$; `PDCD1 cg07281781` $g=-0.77, p=0.0175$). |
+| **108GvM** | IV | Multi-cohort senescence meta-analysis across 11 resilience panels (0/11 meta FDR < 0.05 after cross-model heterogeneity control). |
+| **108GvN** | IV | **Fix G2** 3-layer SOCE integration (11 genes): **10/11** `108DvI` DNAm, **10/11** `GSE167186` RNA (**5/10 FDR < 0.05**), **10/11** `PXD011967` proteome — demonstrating coordinated fast-to-slow SR Ca$^{2+}$ remodeling in human muscle ageing & sarcopenia. |
+| **108GvO** | V | AnAge Mammalia ($n=1,023$, 19 orders): allometry $R^2=0.4982$ ($p=4.67 \times 10^{-155}$), 11/19 orders FDR < 0.05 (`Chiroptera +0.268` #1). `GSE223748` (4,508 MB) logged as `bot_MISS`. |
+| **108GvP** | V | Blood vs. Muscle GTEx-49 30-module ageing concordance matrix quantifying peripheral biomarker transferability. |
+| **108GvQ** | V | Ensembl Compara **199 vertebrate species**: obligate heterodimer `Jaccard(BRCA1, BARD1) = 0.924`, `Jaccard(BRCA1, NBR1) = 0.882`, `16` `BRCA1`-absent vertebrate lineages. |
+| **108GvR** | VI | Cross-modal nested-CV age clocks: `PXD011967` Proteomics (`AllModules` OOF $\rho=0.679, p=4.79 \times 10^{-9}$; 2-feature `A08_NuclearPore_Only` OOF $\rho=0.687, p=2.52 \times 10^{-9}$) dramatically outperforms bulk muscle RNA-seq (`GSE164471`). |
+| **108GvS** | VI | **Fix G3** Multi-ancestry sarcopenia LOCO-CV (UK `GSE111006`, Jamaica `GSE111010`, Singapore `GSE111016`, $n=119$): within-cohort calibrated pooled OOF AUC rescues **`A08_Lamina_Only`** (`0.369` raw → **`0.610` calibrated**, `mean=0.638`), proving positive trans-ancestry transfer. |
+| **108GvT** | VI | Integrated Target Prioritization v4 (**25 ranked targets**) + 20-study ledger + 55-file SHA-256 cryptographic manifest (`SHA256_MANIFEST_108G.json`). |
+
+### Quick Start (`v6.0.0`)
+
+```bash
+PYTHONPATH=src pytest -v
+python3 studies/108G_run_suite.py
+```
+
+---
+
+## Previous Release Archive — v5.0.0 (`Suite 108Hv`, Molecular Resilience Atlas 5.0)
 
 > **Molecular Resilience Atlas 5.0 — 118 studies across 6 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`)**  
 > **Governance**: ENTER-SIS 4.2 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `bot_MISS != 0.0`)  

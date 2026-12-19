@@ -346,8 +346,8 @@ class TestSuite108EvV4(unittest.TestCase):
 
     def test_v4_01_version_and_suites_registry(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "5.0.0")
-        self.assertEqual(enter_conjectures.__suites__, ("108B", "108Cv", "108Dv", "108F", "108Ev"))
+        self.assertEqual(enter_conjectures.__version__, "6.0.0")
+        self.assertEqual(enter_conjectures.__suites__, ("108B", "108Cv", "108Dv", "108F", "108Ev", "108Hv", "108G"))
 
     def test_v4_02_cli_summary_runs_cleanly(self):
         import subprocess
@@ -431,9 +431,9 @@ class TestSuite108HvV5(unittest.TestCase):
 
     def test_v5_01_version_and_26_study_artifacts(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "5.0.0")
+        self.assertEqual(enter_conjectures.__version__, "6.0.0")
         pp = (self.ROOT / "pyproject.toml").read_text()
-        self.assertIn('version = "5.0.0"', pp)
+        self.assertIn('version = "6.0.0"', pp)
         summary = json.loads((self.RES_108HV / "MASTER_SUMMARY_108Hv.json").read_text())
         self.assertEqual(summary["n_studies_executed"], 26)
         self.assertEqual(summary["governance"], "ENTER-SIS 4.2")
@@ -488,6 +488,89 @@ class TestSuite108HvV5(unittest.TestCase):
         bm = json.loads((self.RES_108HV / "bot_MISS_ledger.json").read_text())
         self.assertGreaterEqual(bm["count"], 8)
 
+
+
+class TestSuite108Gv6(unittest.TestCase):
+    """v6.0.0 verification suite for Suite 108G (20 studies, 138 total studies, Fixes G1-G6, ENTER-SIS 4.2)."""
+
+    ROOT = Path(__file__).resolve().parents[1]
+    RES_108G = ROOT / "results" / "108G"
+    SRC_108G = ROOT / "src" / "enter_conjectures" / "suite_108g"
+
+    def test_v6_01_version_strict_json_and_20_study_artifacts(self):
+        import enter_conjectures
+        self.assertEqual(enter_conjectures.__version__, "6.0.0")
+        self.assertIn("108G", enter_conjectures.__suites__)
+        pp = (self.ROOT / "pyproject.toml").read_text()
+        self.assertIn('version = "6.0.0"', pp)
+        for c in range(ord("A"), ord("T") + 1):
+            sid = f"108Gv{chr(c)}"
+            jp = self.RES_108G / f"{sid}_summary.json"
+            self.assertTrue(jp.exists(), f"Missing {jp}")
+            raw = jp.read_text()
+            self.assertNotIn(": NaN", raw, f"Fix G5 violation: bare NaN in {jp.name}")
+            d = json.loads(raw)
+            self.assertEqual(d["study"], sid)
+        sha = json.loads((self.RES_108G / "SHA256_MANIFEST_108G.json").read_text())
+        self.assertGreaterEqual(sha["n_files"], 50)
+
+    def test_v6_02_forensic_fixes_g1_g2_g3_g4(self):
+        # Fix G1: 108GvA GTEx-49 RNA concordance populated
+        gva = json.loads((self.RES_108G / "108GvA_summary.json").read_text())
+        self.assertIsNotNone(gva["protein_vs_gtex49_rna_spearman_rho"])
+        self.assertGreater(gva["protein_vs_gtex49_rna_spearman_rho"], 0.4)
+        self.assertGreaterEqual(gva["n_panels_matched_gtex49"], 15)
+
+        # Fix G2: 108GvN 3-layer SOCE populated & 108GvD UniProt->HGNC muscle proteome
+        gvn = json.loads((self.RES_108G / "108GvN_summary.json").read_text())
+        self.assertGreaterEqual(gvn["genes_with_108DvI_dnam"], 10)
+        self.assertGreaterEqual(gvn["genes_with_GSE167186_rna"], 10)
+        self.assertGreaterEqual(gvn["genes_with_PXD011967_prot"], 10)
+        self.assertGreaterEqual(gvn["rna_sarc_vs_young_fdr_lt_005"], 4)
+        gvd = json.loads((self.RES_108G / "108GvD_summary.json").read_text())
+        self.assertGreaterEqual(gvd["key_genes_in_skel_muscle"], 18)
+
+        # Fix G3: 108GvS cohort-calibrated pooled LOCO-CV OOF AUC
+        gvs = json.loads((self.RES_108G / "108GvS_summary.json").read_text())
+        a08_row = next(r for r in gvs["loco_results"] if r["feature_set"] == "A08_Lamina_Only")
+        self.assertGreater(a08_row["cohort_calibrated_pooled_loco_oof_auc"], 0.58)
+        self.assertGreater(a08_row["mean_cohort_auc"], 0.60)
+
+        # Fix G4: 108G_MASTER_SUMMARY.md has zero literal tab corruptions
+        ms = (self.RES_108G / "108G_MASTER_SUMMARY.md").read_text()
+        self.assertNotIn("\t", ms)
+        self.assertIn("\\times", ms)
+
+    def test_v6_03_fix_g6_portability_and_notebook_validity(self):
+        py_files = list(self.SRC_108G.glob("*.py"))
+        self.assertGreaterEqual(len(py_files), 7)
+        for py in py_files:
+            code = py.read_text()
+            self.assertNotIn("/working_dir/", code, f"Hardcoded /working_dir/ in {py}")
+            self.assertNotIn("/tmp/suite_108g", code, f"Hardcoded /tmp/suite_108g in {py}")
+            compile(code, py.name, "exec")
+        nb = json.loads((self.ROOT / "notebooks" / "Programme_108G_20Studies.ipynb").read_text())
+        self.assertGreaterEqual(len(nb["cells"]), 6)
+        for i, cell in enumerate(nb["cells"]):
+            if cell["cell_type"] == "code":
+                src = "".join(cell["source"])
+                compile(src, f"108g_cell_{i}.py", "exec")
+                self.assertNotIn("%%writefile", src)
+                self.assertNotIn("/working_dir/", src)
+
+    def test_v6_04_readme_figures_and_audit_doc(self):
+        readme = (self.ROOT / "README.md").read_text()
+        self.assertIn("Molecular Resilience Atlas 6.0", readme)
+        self.assertIn("138 studies across 7 suites", readme)
+        for fig in (
+            "results/108G/figures/Fig1_108G_Proteomics_and_MACA_A08_Resolution.png",
+            "results/108G/figures/Fig2_108G_Causal_Genetics_MR_and_Coloc.png",
+            "results/108G/figures/Fig3_108G_Interventions_NMN_Metformin_RT_CR.png",
+            "results/108G/figures/Fig4_108G_Clocks_and_Vertebrate_Conservation.png",
+        ):
+            self.assertIn(fig, readme)
+            self.assertTrue((self.ROOT / fig).exists(), f"Missing 108G figure: {fig}")
+        self.assertTrue((self.ROOT / "docs" / "AUDIT_108G_v6.md").exists())
 
 if __name__ == "__main__":
     unittest.main()
