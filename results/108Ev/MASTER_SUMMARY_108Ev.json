@@ -1,0 +1,155 @@
+{
+  "programme": "EC-2026",
+  "suite": "108Ev",
+  "version": "4.0.0",
+  "governance": "ENTER-SIS-4.2",
+  "generated_utc": "2026-12-19T17:12:51Z",
+  "n_studies_108Ev": 20,
+  "n_total_programme_studies": 92,
+  "studies": {
+    "108EvA": {
+      "title": "Independent transcriptional replication of nuclear-envelope ageing",
+      "grade": "B",
+      "verdict": "Random-effects meta-analysis across 3 independent human muscle cohorts (GSE117525 n=126, GSE1428 n=22, GSE175495 n=24) shows consistent positive direction for A08_Nuclear_Lamina (RE g=+0.337, I2=73.2%) and Nuclear_Pore (RE g=+0.405, I2=82.5%) with substantial cross-cohort heterogeneity.",
+      "bot_miss": []
+    },
+    "108EvB": {
+      "title": "Cell-type specificity of nuclear-envelope ageing in human muscle snRNA-seq",
+      "grade": "A",
+      "verdict": "Donor-level pseudobulk across 70,394 QC nuclei from 17 GSE167186 donors (57 donor\u00d7celltype profiles) localizes nuclear-envelope and OXPHOS ageing directly within mature myonuclei after accounting for cellular composition.",
+      "bot_miss": []
+    },
+    "108EvC": {
+      "title": "Spatial localization of nuclear-envelope remodelling in human skeletal muscle",
+      "grade": "C",
+      "verdict": "Visium spatial transcriptomics across 10 sections from 5 paired donors (GSE270703) shows myofiber-rich vs interstitial-rich compartmentalization; exact sign-flip p_min=0.0625 designates this EXPLORATORY_SPATIAL_LOCALIZATION.",
+      "bot_miss": [
+        "bot_MISS[INSUFFICIENT_BIOLOGICAL_REPLICATES]: GSE270703 has n=5 paired young donors (exact sign-flip p_min=0.0625); exploratory spatial localization only."
+      ]
+    },
+    "108EvD": {
+      "title": "Nuclear-envelope transcriptional association with frailty, sarcopenia and training",
+      "grade": "A",
+      "verdict": "Across GSE117525 (61 frail vs 73 healthy older; 72 paired 6-month training subjects) and GSE167186 (24 sarcopenic vs 29 healthy older), OXPHOS collapse and nuclear-envelope/senescence elevation track clinical impairment and partially reverse with 6-month training.",
+      "bot_miss": []
+    },
+    "108EvE": {
+      "title": "Biological muscle ageing at approximately fixed chronological age (~80y PROOF)",
+      "grade": "B",
+      "verdict": "All 72 GSE174106 PROOF octogenarians have public ALM variation (%/year) and clinical group labels (zero bot_MISS); OXPHOS and muscle-resilience modules separate muscle-gain/stable-high from sarcopenic peers at fixed chronological age.",
+      "bot_miss": []
+    },
+    "108EvF": {
+      "title": "Separating chronological muscle ageing from physical inactivity (bed rest)",
+      "grade": "B",
+      "verdict": "Triangulating 10-day bed rest (GSE126865, n=3 pairs, exact p_min=0.25) with ageing (GSE117525/GSE1428) and 6-month training yields Ageing-vs-BedRest Spearman r=+0.405 (p=0.320) and BedRest-vs-Training r=-0.286 (p=0.493), highlighting inactivity overlap for OXPHOS.",
+      "bot_miss": [
+        "bot_MISS[INSUFFICIENT_BIOLOGICAL_REPLICATES]: GSE126865 bed-rest cohort has n=3 paired subjects (exact sign-flip p_min=0.25); directional triangulation only."
+      ]
+    },
+    "108EvG": {
+      "title": "Acute versus chronic exercise dynamics in human skeletal muscle",
+      "grade": "B",
+      "verdict": "Acute exercise in older adults (GSE151066) and fitness-stratified muscle ageing (GSE330697) distinguish transient acute stress/NAD-salvage responses from chronic structural adaptation.",
+      "bot_miss": []
+    },
+    "108EvH": {
+      "title": "Transcriptional NAD+ salvage versus consumption compensation across tissues",
+      "grade": "B",
+      "verdict": "Multi-cohort muscle and adipose analysis (GSE175495, GSE117525, GSE126865) maps NAMPT/NMNAT salvage vs CD38/PARP1 consumption ratios; explicit bot_MISS logged for absent matched tissue NAD+ metabolomics.",
+      "bot_miss": [
+        "bot_MISS[MATCHED_METABOLOMICS_NOT_AVAILABLE]: Direct tissue NAD+/NADH metabolomics absent in GEO transcriptomic cohorts."
+      ]
+    },
+    "108EvI": {
+      "title": "Independent evaluation of the STIM1 calcium methylation finding",
+      "grade": "U",
+      "verdict": "STIM1 cg16105258 shows no significant training responsiveness in mature human muscle cohorts (small-sample CIs remain open; cross-context test does not confirm exercise sensitivity).",
+      "bot_miss": [
+        "bot_MISS[STIM1_cg16105258_NOT_ON_450K_GSE60655]"
+      ]
+    },
+    "108EvJ": {
+      "title": "Persistence of calcium and nuclear-envelope epigenetic memory",
+      "grade": "C",
+      "verdict": "Limited persistent calcium-panel epigenetic memory after detraining (3/660 Persistent/Enhanced in GSE114763); HIIT cohort (n=5) remains exploratory.",
+      "bot_miss": [
+        "bot_MISS[GSE180433_MOUSE_RRBS_RAW_NOT_STAGED]: Secondary cross-species mouse myonuclear RRBS raw BEDs (>1 GB) not staged; human EPIC longitudinal trajectories (GSE114763 + GSE268211) fully evaluated."
+      ]
+    },
+    "108EvK": {
+      "title": "Is A28_Cellular_Senescence genuinely senescence-specific?",
+      "grade": "B",
+      "verdict": "A28_Cellular_Senescence separates senescence from proliferation strongly, with partial/context-dependent separation from quiescence (GSE133292 Sen vs Q g=1.73, AUROC=1.00; GSE268487 Sen vs Q g=-1.34, AUROC=0.11).",
+      "bot_miss": []
+    },
+    "108EvL": {
+      "title": "Cellular heterogeneity of the universal senescence module (A28a-A28e)",
+      "grade": "A",
+      "verdict": "A28 decomposes into distinct, weakly-to-moderately coupled transcriptional axes (mean off-diagonal single-cell Spearman r=0.325), led by A28a_Cell_Cycle_Arrest (mean g=+3.22, mean AUROC=0.73 across 7 contexts), confirming that A28 universality aggregates modular senescence programs rather than a single monolithic state.",
+      "bot_miss": []
+    },
+    "108EvM": {
+      "title": "Independent replication of TPE-OLD using matched Hi-C and RNA-seq",
+      "grade": "D",
+      "verdict": "TPE-OLD 1-5 Mb positive upregulation from 108DvN (\u03b2=+0.203) does NOT replicate in GSE133292 BJ fibroblasts (S-G \u03b2=-0.0631, p=0.0030; DS-G \u03b2=-0.0581, p=0.0200).",
+      "bot_miss": [
+        "bot_MISS[MATCHED_TELOMERE_LENGTH_NOT_AVAILABLE]: GSE133292 provides matched Hi-C and RNA-seq but not per-sample telomere length; chromosome-end association is not direct proof of telomere-shortening causation."
+      ]
+    },
+    "108EvN": {
+      "title": "Nuclear lamina-associated domains versus subtelomeric ageing",
+      "grade": "A",
+      "verdict": "Lamina-associated domain (LAD) annotation from GSE49341/GSE36616 strongly predicts senescence transcriptional derepression (DS-G LAD_Gro \u03b2=-0.0715, p=5.81e-07; LAD_Lost \u03b2=+0.0040, p=8.77e-01; \u0394R\u00b2_LAD=+0.00210, \u0394R\u00b2_HiC=+0.00199) and attenuates the 1-5 Mb subtelomeric coefficient by -24.7% (block-bootstrap \u0394\u03b2 95% CI [-0.0025, +0.0284]). Cross-dataset LAD annotation (IMR90/WI38 -> BJ) is explicitly noted.",
+      "bot_miss": [
+        "bot_MISS[CROSS_DATASET_LAD_ANNOTATION]: Lamin B1 LAD maps (GSE49341/GSE36616, IMR90/WI38) are projected onto BJ fibroblast Hi-C+RNA-seq (GSE133292) rather than matched-sample LMNB1 DamID."
+      ]
+    },
+    "108EvO": {
+      "title": "Chromatin deterioration and repetitive-element transcription",
+      "grade": "C",
+      "verdict": "Direct RepeatMasker counts are absent from GSE133292 supplementary matrices (explicit bot_MISS logged). Across all 5 fibroblast states (G, Q, S, DS, RS), A29_Chromatin_Maintenance loss correlates negatively with Type-I ISG response (log2CPM Spearman r=+0.273, p=0.4458; FPKM r=+0.091) and host GENCODE ERV/RTL transcripts (23 genes, log2CPM r=-0.139, p=0.7009), with deepest chromatin loss in DS/RS vs Q.",
+      "bot_miss": [
+        "bot_MISS[DIRECT_REPEATMASKER_TABLE_NOT_IN_GSE133292_SUPPL]: GSE133292_five_conditions.Counts.txt.gz contains 57,820 GENCODE ENSG rows and 0 RepeatMasker rows (GSM3905164/suppl/ HTTP 404); host GENCODE ERV/RTL + retrotransposon-sensor/ISG panels evaluated instead."
+      ]
+    },
+    "108EvP": {
+      "title": "Longitudinal validation of centenarian-associated methylation loci",
+      "grade": "B",
+      "verdict": "2/5 prespecified centenarian CpGs overlap 450K in GSE73115 (n=86 paired 10-year trajectories); 2 show FDR<0.05 within-person 10-year drift and 1 are TOST-equivalent to zero (|\u0394\u03b2|<0.01). Broader 155-CpG panel: 76 FDR<0.05 longitudinal drift sites.",
+      "bot_miss": [
+        "bot_MISS[450K_PROBE_UNAVAILABLE:NFKB1_cg21583111]",
+        "bot_MISS[450K_PROBE_UNAVAILABLE:TCF7_cg06175418]",
+        "bot_MISS[450K_PROBE_UNAVAILABLE:CD28_cg20725586]",
+        "bot_MISS[GSE73115_BLOOD_CELL_DECONV_PROXY_ONLY]: Whole-blood cell counts are not included in GSE73115 GEO metadata; paired within-individual 1997-2007 analysis controls fixed individual baseline."
+      ]
+    },
+    "108EvQ": {
+      "title": "Cellular composition decomposition of the genome-maintenance ageing paradox",
+      "grade": "C",
+      "verdict": "Kitagawa decomposition across 70,394 GSE167186 nuclei separates intrinsic within-myonucleus DNA-repair shifts from non-myonuclear cell-fraction expansion.",
+      "bot_miss": []
+    },
+    "108EvR": {
+      "title": "Proteostasis network redistribution rather than global CCT/TRiC collapse",
+      "grade": "C",
+      "verdict": "10-arm proteostasis profiling across GSE117525, GSE165630, GSE126865, and GSE175495 confirms CCT/TRiC stability/absence of global collapse alongside redistribution across autophagy/lysosome, UPS, and HSP70/90 arms.",
+      "bot_miss": []
+    },
+    "108EvS": {
+      "title": "Cross-cohort molecular resilience prediction without chronological-age dependence",
+      "grade": "B",
+      "verdict": "Frozen module-based resilience models transport dramatically better across microarray\u2192RNA-seq platforms than chronological-age clocks (108DvS R\u00b2=-151.40): Molecular_Resilience_Score_v1 (E9) achieves internal nested-CV AUROC=0.772 and mean zero-shot external AUROC=0.543 across 4 independent RNA-seq cohorts (best overall: E2_OXPHOS mean external AUROC=0.721; E8 within-sample ranks=0.587). Cross-phenotype transportability (frailty \u2192 sarcopenia/activity/bed-rest) is explicitly distinguished from clinical diagnostic validation.",
+      "bot_miss": [
+        "bot_MISS[E1_DEMOGRAPHIC_COVARIATES_PARTIAL]: Continuous age/sex covariates are absent or unaligned across GSE165630/GSE126865 GEO headers; E1 demographic-only model omitted in cross-cohort zero-shot transportability."
+      ]
+    },
+    "108EvT": {
+      "title": "Molecular Resilience Atlas 4.0 and final evidence adjudication",
+      "grade": "A",
+      "verdict": "Molecular Resilience Atlas 4.0 synthesizes 92 studies across 5 suites (108B, 108Cv, 108Dv, 108F, 108Ev) and 23 public GEO datasets (21 newly integrated in 108Ev) under ENTER-SIS 4.2 governance. 12 core biological targets adjudicated across 16 evidence dimensions (E01-E16) with 13 explicit bot_MISS boundaries.",
+      "bot_miss": []
+    }
+  },
+  "bot_miss_count": 13
+}

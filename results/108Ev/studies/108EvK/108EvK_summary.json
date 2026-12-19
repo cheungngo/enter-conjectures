@@ -1,0 +1,63 @@
+{
+  "study_id": "108EvK",
+  "title": "Is A28_Cellular_Senescence genuinely senescence-specific?",
+  "grade": "B",
+  "verdict": "A28_Cellular_Senescence separates senescence from proliferation strongly, with partial/context-dependent separation from quiescence (GSE133292 Sen vs Q g=1.73, AUROC=1.00; GSE268487 Sen vs Q g=-1.34, AUROC=0.11).",
+  "key_metrics": {
+    "GSE133292_Sen_vs_Q": {
+      "dataset": "GSE133292_BJ_Bulk",
+      "module": "A28_Cellular_Senescence",
+      "contrast": "Sen_all_vs_Quiescent_Q",
+      "n_case": 6,
+      "n_ctrl": 2,
+      "mean_case": 0.316,
+      "mean_ctrl": -0.2543,
+      "diff_z": 0.5702,
+      "hedges_g": 1.7346,
+      "p_val": 0.006299943185185872,
+      "auroc": 1.0
+    },
+    "GSE268487_Sen_vs_Q": {
+      "dataset": "GSE268487_Fibro_Bulk",
+      "module": "A28_Cellular_Senescence",
+      "contrast": "Sen_vs_Quiescent",
+      "n_case": 3,
+      "n_ctrl": 3,
+      "mean_case": 0.2567,
+      "mean_ctrl": 0.3896,
+      "diff_z": -0.1328,
+      "hedges_g": -1.345,
+      "p_val": 0.15442736760112785,
+      "auroc": 0.1111
+    },
+    "GSE133292_Sen_vs_G": {
+      "dataset": "GSE133292_BJ_Bulk",
+      "module": "A28_Cellular_Senescence",
+      "contrast": "Sen_all_vs_Prolif_G",
+      "n_case": 6,
+      "n_ctrl": 2,
+      "mean_case": 0.316,
+      "mean_ctrl": -0.6937,
+      "diff_z": 1.0097,
+      "hedges_g": 3.0702,
+      "p_val": 0.0004333540076351942,
+      "auroc": 1.0
+    },
+    "GSE268487_Sen_vs_Pro": {
+      "dataset": "GSE268487_Fibro_Bulk",
+      "module": "A28_Cellular_Senescence",
+      "contrast": "Sen_vs_Prolif",
+      "n_case": 3,
+      "n_ctrl": 3,
+      "mean_case": 0.2567,
+      "mean_ctrl": -0.6463,
+      "diff_z": 0.903,
+      "hedges_g": 26.3612,
+      "p_val": 1.8623773997208906e-05,
+      "auroc": 1.0
+    }
+  },
+  "n_cells_GSE173879": 5947,
+  "n_cells_GSE282425": 3091,
+  "bot_miss": []
+}

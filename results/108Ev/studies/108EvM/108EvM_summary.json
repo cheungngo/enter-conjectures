@@ -1,0 +1,62 @@
+{
+  "study_id": "108EvM",
+  "title": "Independent replication of TPE-OLD using matched Hi-C and RNA-seq",
+  "grade": "D",
+  "verdict": "TPE-OLD 1-5 Mb positive upregulation from 108DvN (\u03b2=+0.203) does NOT replicate in GSE133292 BJ fibroblasts (S-G \u03b2=-0.0631, p=0.0030; DS-G \u03b2=-0.0581, p=0.0200).",
+  "contrasts": {
+    "S_vs_G_EarlySen": {
+      "n_genes": 13359,
+      "n_genes_0_1Mb": 461,
+      "n_genes_1_5Mb": 1219,
+      "n_genes_5_10Mb": 1092,
+      "beta_0_1Mb": -0.04556,
+      "p_0_1Mb": 0.044693394701063746,
+      "beta_1_5Mb": -0.06307,
+      "se_1_5Mb": 0.01455,
+      "p_ols_1_5Mb": 1.4601298362375313e-05,
+      "p_block_perm_1_5Mb": 0.003,
+      "beta_5_10Mb": -0.01066,
+      "p_5_10Mb": 0.4831002445404673,
+      "beta_dPC1": -0.11175,
+      "p_dPC1": 0.3963341326216675,
+      "r2": 0.02049
+    },
+    "DS_vs_G_DeepSen": {
+      "n_genes": 13359,
+      "n_genes_0_1Mb": 461,
+      "n_genes_1_5Mb": 1219,
+      "n_genes_5_10Mb": 1092,
+      "beta_0_1Mb": -0.01371,
+      "p_0_1Mb": 0.6756161740117288,
+      "beta_1_5Mb": -0.05808,
+      "se_1_5Mb": 0.02103,
+      "p_ols_1_5Mb": 0.005744280906337631,
+      "p_block_perm_1_5Mb": 0.01998,
+      "beta_5_10Mb": -0.01005,
+      "p_5_10Mb": 0.6480128013557643,
+      "beta_dPC1": 0.7477,
+      "p_dPC1": 2.4569042677123387e-06,
+      "r2": 0.04285
+    },
+    "Q_vs_G_QuiescenceCtrl": {
+      "n_genes": 13359,
+      "n_genes_0_1Mb": 461,
+      "n_genes_1_5Mb": 1219,
+      "n_genes_5_10Mb": 1092,
+      "beta_0_1Mb": 0.04664,
+      "p_0_1Mb": 0.02035068791886448,
+      "beta_1_5Mb": 0.03448,
+      "se_1_5Mb": 0.01289,
+      "p_ols_1_5Mb": 0.007476654501275333,
+      "p_block_perm_1_5Mb": 0.06993,
+      "beta_5_10Mb": 0.02191,
+      "p_5_10Mb": 0.10376904895032286,
+      "beta_dPC1": 0.30059,
+      "p_dPC1": 0.010027387006400653,
+      "r2": 0.02172
+    }
+  },
+  "bot_miss": [
+    "bot_MISS[MATCHED_TELOMERE_LENGTH_NOT_AVAILABLE]: GSE133292 provides matched Hi-C and RNA-seq but not per-sample telomere length; chromosome-end association is not direct proof of telomere-shortening causation."
+  ]
+}

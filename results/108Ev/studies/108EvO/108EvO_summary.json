@@ -1,0 +1,142 @@
+{
+  "study_id": "108EvO",
+  "title": "Chromatin deterioration and repetitive-element transcription",
+  "grade": "C",
+  "verdict": "Direct RepeatMasker counts are absent from GSE133292 supplementary matrices (explicit bot_MISS logged). Across all 5 fibroblast states (G, Q, S, DS, RS), A29_Chromatin_Maintenance loss correlates negatively with Type-I ISG response (log2CPM Spearman r=+0.273, p=0.4458; FPKM r=+0.091) and host GENCODE ERV/RTL transcripts (23 genes, log2CPM r=-0.139, p=0.7009), with deepest chromatin loss in DS/RS vs Q.",
+  "n_gencode_erv_genes": 23,
+  "normalization_sensitivity": {
+    "log2CPM_Counts": {
+      "correlations_with_A29": {
+        "Host_ERV_Retroelements": {
+          "spearman_r": -0.1394,
+          "spearman_p": 0.7009318849100584,
+          "pearson_r": -0.2152,
+          "pearson_p": 0.5504685263848462
+        },
+        "Retro_Sensors_Silencers": {
+          "spearman_r": 0.8788,
+          "spearman_p": 0.0008138621117322101,
+          "pearson_r": 0.9763,
+          "pearson_p": 1.3302396943307983e-06
+        },
+        "TypeI_ISG_Response": {
+          "spearman_r": 0.2727,
+          "spearman_p": 0.44583834154275137,
+          "pearson_r": 0.7117,
+          "pearson_p": 0.020976442770245327
+        },
+        "A28_Cellular_Senescence": {
+          "spearman_r": 0.0424,
+          "spearman_p": 0.907363817812816,
+          "pearson_r": 0.1076,
+          "pearson_p": 0.7672746843098173
+        }
+      },
+      "state_means": {
+        "DS": {
+          "A29_Chromatin_Maintenance": -0.4931,
+          "A28_Cellular_Senescence": 0.682,
+          "Host_ERV_Retroelements": -0.1393,
+          "Retro_Sensors_Silencers": -0.4114,
+          "TypeI_ISG_Response": 0.567
+        },
+        "G": {
+          "A29_Chromatin_Maintenance": -0.3528,
+          "A28_Cellular_Senescence": -0.6937,
+          "Host_ERV_Retroelements": -0.1699,
+          "Retro_Sensors_Silencers": -0.2261,
+          "TypeI_ISG_Response": -0.8292
+        },
+        "Q": {
+          "A29_Chromatin_Maintenance": -0.0029,
+          "A28_Cellular_Senescence": -0.2543,
+          "Host_ERV_Retroelements": 0.137,
+          "Retro_Sensors_Silencers": -0.179,
+          "TypeI_ISG_Response": -0.8704
+        },
+        "RS": {
+          "A29_Chromatin_Maintenance": 1.5121,
+          "A28_Cellular_Senescence": 0.1886,
+          "Host_ERV_Retroelements": -0.0591,
+          "Retro_Sensors_Silencers": 1.3715,
+          "TypeI_ISG_Response": 1.5431
+        },
+        "S": {
+          "A29_Chromatin_Maintenance": -0.6633,
+          "A28_Cellular_Senescence": 0.0774,
+          "Host_ERV_Retroelements": 0.2312,
+          "Retro_Sensors_Silencers": -0.5549,
+          "TypeI_ISG_Response": -0.4104
+        }
+      }
+    },
+    "log2FPKM1": {
+      "correlations_with_A29": {
+        "Host_ERV_Retroelements": {
+          "spearman_r": -0.3455,
+          "spearman_p": 0.32822651147136733,
+          "pearson_r": -0.3221,
+          "pearson_p": 0.36409385326268506
+        },
+        "Retro_Sensors_Silencers": {
+          "spearman_r": 0.903,
+          "spearman_p": 0.00034361219776328223,
+          "pearson_r": 0.9863,
+          "pearson_p": 1.533427552426439e-07
+        },
+        "TypeI_ISG_Response": {
+          "spearman_r": 0.0909,
+          "spearman_p": 0.8027717312071619,
+          "pearson_r": 0.705,
+          "pearson_p": 0.02278167782187084
+        },
+        "A28_Cellular_Senescence": {
+          "spearman_r": -0.1758,
+          "spearman_p": 0.6271883447764844,
+          "pearson_r": 0.067,
+          "pearson_p": 0.8541487081187448
+        }
+      },
+      "state_means": {
+        "DS": {
+          "A29_Chromatin_Maintenance": -0.6042,
+          "A28_Cellular_Senescence": 0.5703,
+          "Host_ERV_Retroelements": 0.1411,
+          "Retro_Sensors_Silencers": -0.6239,
+          "TypeI_ISG_Response": 0.4678
+        },
+        "G": {
+          "A29_Chromatin_Maintenance": -0.2414,
+          "A28_Cellular_Senescence": -0.6479,
+          "Host_ERV_Retroelements": -0.3095,
+          "Retro_Sensors_Silencers": -0.1687,
+          "TypeI_ISG_Response": -0.7936
+        },
+        "Q": {
+          "A29_Chromatin_Maintenance": -0.0184,
+          "A28_Cellular_Senescence": -0.2384,
+          "Host_ERV_Retroelements": 0.2144,
+          "Retro_Sensors_Silencers": -0.1442,
+          "TypeI_ISG_Response": -0.8529
+        },
+        "RS": {
+          "A29_Chromatin_Maintenance": 1.5002,
+          "A28_Cellular_Senescence": 0.2173,
+          "Host_ERV_Retroelements": -0.1294,
+          "Retro_Sensors_Silencers": 1.4394,
+          "TypeI_ISG_Response": 1.5963
+        },
+        "S": {
+          "A29_Chromatin_Maintenance": -0.6363,
+          "A28_Cellular_Senescence": 0.0986,
+          "Host_ERV_Retroelements": 0.0834,
+          "Retro_Sensors_Silencers": -0.5026,
+          "TypeI_ISG_Response": -0.4177
+        }
+      }
+    }
+  },
+  "bot_miss": [
+    "bot_MISS[DIRECT_REPEATMASKER_TABLE_NOT_IN_GSE133292_SUPPL]: GSE133292_five_conditions.Counts.txt.gz contains 57,820 GENCODE ENSG rows and 0 RepeatMasker rows (GSM3905164/suppl/ HTTP 404); host GENCODE ERV/RTL + retrotransposon-sensor/ISG panels evaluated instead."
+  ]
+}

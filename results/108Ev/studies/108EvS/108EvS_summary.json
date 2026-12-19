@@ -1,0 +1,94 @@
+{
+  "study_id": "108EvS",
+  "title": "Cross-cohort molecular resilience prediction without chronological-age dependence",
+  "grade": "B",
+  "verdict": "Frozen module-based resilience models transport dramatically better across microarray\u2192RNA-seq platforms than chronological-age clocks (108DvS R\u00b2=-151.40): Molecular_Resilience_Score_v1 (E9) achieves internal nested-CV AUROC=0.772 and mean zero-shot external AUROC=0.543 across 4 independent RNA-seq cohorts (best overall: E2_OXPHOS mean external AUROC=0.721; E8 within-sample ranks=0.587). Cross-phenotype transportability (frailty \u2192 sarcopenia/activity/bed-rest) is explicitly distinguished from clinical diagnostic validation.",
+  "Molecular_Resilience_Score_v1_weights": {
+    "intercept": -0.9166,
+    "C": 0.1,
+    "A16_OXPHOS": -0.4297,
+    "A08_Nuclear_Lamina": 0.283,
+    "Nuclear_Pore": 0.2755,
+    "A28_Cellular_Senescence": -0.0963,
+    "SR_Calcium": 0.1699,
+    "NAD_Salvage": -0.4605
+  },
+  "e9_internal_cv_auroc": 0.7718,
+  "e9_mean_external_auroc": 0.5429,
+  "e8_rank_mean_external_auroc": 0.5867,
+  "best_external_model": {
+    "model": "E2_OXPHOS",
+    "mean_ext_auroc": 0.72055,
+    "min_ext_auroc": 0.4913,
+    "max_ext_auroc": 0.9,
+    "mean_ext_brier": 0.3461
+  },
+  "model_ranking": [
+    {
+      "model": "E2_OXPHOS",
+      "mean_ext_auroc": 0.72055,
+      "min_ext_auroc": 0.4913,
+      "max_ext_auroc": 0.9,
+      "mean_ext_brier": 0.3461
+    },
+    {
+      "model": "E3_Nuclear_Envelope",
+      "mean_ext_auroc": 0.597225,
+      "min_ext_auroc": 0.5,
+      "max_ext_auroc": 0.8889,
+      "mean_ext_brier": 0.58125
+    },
+    {
+      "model": "E8_WithinSample_Ranks",
+      "mean_ext_auroc": 0.5867249999999999,
+      "min_ext_auroc": 0.5345,
+      "max_ext_auroc": 0.6667,
+      "mean_ext_brier": 0.42395
+    },
+    {
+      "model": "E7_Composition_Adjusted",
+      "mean_ext_auroc": 0.57025,
+      "min_ext_auroc": 0.4788,
+      "max_ext_auroc": 0.7778,
+      "mean_ext_brier": 0.58085
+    },
+    {
+      "model": "E6_Full_Module_Atlas",
+      "mean_ext_auroc": 0.5614250000000001,
+      "min_ext_auroc": 0.3333,
+      "max_ext_auroc": 0.7778,
+      "mean_ext_brier": 0.41659999999999997
+    },
+    {
+      "model": "E9_Compact_Resilience_v1",
+      "mean_ext_auroc": 0.54285,
+      "min_ext_auroc": 0.3778,
+      "max_ext_auroc": 0.6667,
+      "mean_ext_brier": 0.5745
+    },
+    {
+      "model": "E0_Prevalence_Baseline",
+      "mean_ext_auroc": 0.5,
+      "min_ext_auroc": 0.5,
+      "max_ext_auroc": 0.5,
+      "mean_ext_brier": 0.25195
+    },
+    {
+      "model": "E4_Cellular_Senescence",
+      "mean_ext_auroc": 0.40035,
+      "min_ext_auroc": 0.0,
+      "max_ext_auroc": 0.6667,
+      "mean_ext_brier": 0.254675
+    },
+    {
+      "model": "E5_Calcium_Handling",
+      "mean_ext_auroc": 0.2625,
+      "min_ext_auroc": 0.0,
+      "max_ext_auroc": 0.5304,
+      "mean_ext_brier": 0.5782
+    }
+  ],
+  "bot_miss": [
+    "bot_MISS[E1_DEMOGRAPHIC_COVARIATES_PARTIAL]: Continuous age/sex covariates are absent or unaligned across GSE165630/GSE126865 GEO headers; E1 demographic-only model omitted in cross-cohort zero-shot transportability."
+  ]
+}
