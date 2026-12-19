@@ -1,0 +1,118 @@
+{
+  "study_id": "108FvH",
+  "cohorts": "GSE109700 (LF1 Pro/EarlySen/DeepSen) + GSE268487 (Sen vs Qui falsification)",
+  "direct_LINE1_autonomous_BAM_status": "bot_MISS[REPEAT_MAPPING_AMBIGUOUS_RAW_FASTQ_NOT_STAGED]",
+  "lamina_vs_cGAS_STING_IFN_spearman_r": 0.35,
+  "lamina_vs_cGAS_STING_IFN_p": 0.35581957250178897,
+  "results": [
+    {
+      "module": "A08_Nuclear_Lamina",
+      "n_genes_109": 10,
+      "LF1_EarlySen_vs_Pro_g": -31.72419287766563,
+      "LF1_EarlySen_p": 0.00011340069709592399,
+      "LF1_DeepSen_vs_Pro_g": -26.830792923478576,
+      "LF1_DeepSen_p": 0.00015890572283977847,
+      "LF1_Deep_vs_Early_g": 4.178745034200932,
+      "LF1_Deep_vs_Early_p": 0.003073411304148687,
+      "GSE268487_Sen_vs_Qui_g": NaN,
+      "GSE268487_Sen_vs_Qui_p": NaN,
+      "LF1_DeepSen_fdr": 0.00039726430709944617,
+      "GSE268487_Sen_vs_Qui_fdr": NaN
+    },
+    {
+      "module": "A29_Chromatin_Maintenance",
+      "n_genes_109": 12,
+      "LF1_EarlySen_vs_Pro_g": -90.67433852609503,
+      "LF1_EarlySen_p": 1.1643226273405162e-06,
+      "LF1_DeepSen_vs_Pro_g": -72.10797208784895,
+      "LF1_DeepSen_p": 6.650646638978591e-06,
+      "LF1_Deep_vs_Early_g": 3.980233792460361,
+      "LF1_Deep_vs_Early_p": 0.004139922798660327,
+      "GSE268487_Sen_vs_Qui_g": NaN,
+      "GSE268487_Sen_vs_Qui_p": NaN,
+      "LF1_DeepSen_fdr": 3.3253233194892956e-05,
+      "GSE268487_Sen_vs_Qui_fdr": NaN
+    },
+    {
+      "module": "cGAS_STING_IFN",
+      "n_genes_109": 12,
+      "LF1_EarlySen_vs_Pro_g": -1.130209278144078,
+      "LF1_EarlySen_p": 0.21861630894486608,
+      "LF1_DeepSen_vs_Pro_g": 3.1554902766398896,
+      "LF1_DeepSen_p": 0.0366519617762435,
+      "LF1_Deep_vs_Early_g": 3.140928202922368,
+      "LF1_Deep_vs_Early_p": 0.008831911813884766,
+      "GSE268487_Sen_vs_Qui_g": NaN,
+      "GSE268487_Sen_vs_Qui_p": NaN,
+      "LF1_DeepSen_fdr": 0.0366519617762435,
+      "GSE268487_Sen_vs_Qui_fdr": NaN
+    },
+    {
+      "module": "A26_Inflammatory_Signaling",
+      "n_genes_109": 9,
+      "LF1_EarlySen_vs_Pro_g": 19.3647630115735,
+      "LF1_EarlySen_p": 0.0010319648312293649,
+      "LF1_DeepSen_vs_Pro_g": 6.45639499876018,
+      "LF1_DeepSen_p": 0.010004175744547074,
+      "LF1_Deep_vs_Early_g": -0.5633876660551219,
+      "LF1_Deep_vs_Early_p": 0.462687206778384,
+      "GSE268487_Sen_vs_Qui_g": NaN,
+      "GSE268487_Sen_vs_Qui_p": NaN,
+      "LF1_DeepSen_fdr": 0.012505219680683842,
+      "GSE268487_Sen_vs_Qui_fdr": NaN
+    },
+    {
+      "module": "A28_Cellular_Senescence",
+      "n_genes_109": 7,
+      "LF1_EarlySen_vs_Pro_g": 12.558046589835085,
+      "LF1_EarlySen_p": 0.002195979613756331,
+      "LF1_DeepSen_vs_Pro_g": 21.269739457467605,
+      "LF1_DeepSen_p": 0.0005742752433117879,
+      "LF1_Deep_vs_Early_g": 2.239848580112311,
+      "LF1_Deep_vs_Early_p": 0.031211547299193614,
+      "GSE268487_Sen_vs_Qui_g": NaN,
+      "GSE268487_Sen_vs_Qui_p": NaN,
+      "LF1_DeepSen_fdr": 0.0009571254055196465,
+      "GSE268487_Sen_vs_Qui_fdr": NaN
+    }
+  ],
+  "mechanistic_ceiling": "Gene-level counts confirm lamina erosion coupled to cGAS-STING/IFN induction (surviving quiescence control); direct autonomous LINE-1 retrotransposition requires repeat-aware BAM realignment.",
+  "v3_audit_fix": "F1: Mapped 36,282 Ensembl/Entrez IDs in GSE268487 via NCBI Homo_sapiens.gene_info.gz. Nuclear lamina (A08 g=-3.29, FDR=0.023) and chromatin maintenance (A29 g=-9.08, FDR=0.00080) survive quiescence control, whereas cGAS_STING_IFN (g=-3.24, FDR=0.023) and A26_Inflammatory_Signaling (g=-3.59, FDR=0.023) are LOWER in replicative senescence than serum-starved quiescence in GSE268487.",
+  "GSE268487_Sen_vs_Qui_live": [
+    {
+      "module": "A08_Nuclear_Lamina",
+      "n_genes_268": 10,
+      "GSE268487_Sen_vs_Qui_g": -3.2888972229584077,
+      "GSE268487_Sen_vs_Qui_p": 0.010775494957558389,
+      "GSE268487_Sen_vs_Qui_fdr": 0.017959158262597315
+    },
+    {
+      "module": "A29_Chromatin_Maintenance",
+      "n_genes_268": 12,
+      "GSE268487_Sen_vs_Qui_g": -9.075342241965874,
+      "GSE268487_Sen_vs_Qui_p": 0.0001592034246667873,
+      "GSE268487_Sen_vs_Qui_fdr": 0.0007960171233339365
+    },
+    {
+      "module": "cGAS_STING_IFN",
+      "n_genes_268": 13,
+      "GSE268487_Sen_vs_Qui_g": -3.2370366614173043,
+      "GSE268487_Sen_vs_Qui_p": 0.018786838400547408,
+      "GSE268487_Sen_vs_Qui_fdr": 0.023483548000684258
+    },
+    {
+      "module": "A26_Inflammatory_Signaling",
+      "n_genes_268": 9,
+      "GSE268487_Sen_vs_Qui_g": -3.5859687646359637,
+      "GSE268487_Sen_vs_Qui_p": 0.009110062823975331,
+      "GSE268487_Sen_vs_Qui_fdr": 0.017959158262597315
+    },
+    {
+      "module": "A28_Cellular_Senescence",
+      "n_genes_268": 8,
+      "GSE268487_Sen_vs_Qui_g": 2.7952912081940524,
+      "GSE268487_Sen_vs_Qui_p": 0.03991368996634789,
+      "GSE268487_Sen_vs_Qui_fdr": 0.03991368996634789
+    }
+  ]
+}

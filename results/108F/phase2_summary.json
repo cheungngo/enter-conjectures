@@ -1,0 +1,477 @@
+{
+  "108FvD": {
+    "study_id": "108FvD",
+    "cohort": "GSE143704 (DeMicheli Human Muscle scRNA-seq Atlas)",
+    "n_cells_parsed": 22058,
+    "n_donors": 10,
+    "n_cell_types": 16,
+    "n_donor_celltype_pseudobulks": 112,
+    "n_target_genes_recovered": 152,
+    "age_stratified_E_MTAB_13874_status": "bot_MISS[PUBLIC_DOWNLOAD_UNAVAILABLE_LARGE_H5AD_NOT_STAGED]",
+    "top_localized_modules": [
+      {
+        "module": "A16_OXPHOS",
+        "top_cell_type": "ACTA1+ Mature skeletal muscle",
+        "bottom_cell_type": "APOD+ CFD+ PLAC9+ Adipocytes",
+        "kruskal_p_across_celltypes": 1.9248289685682026e-08
+      },
+      {
+        "module": "A08_Nuclear_Lamina",
+        "top_cell_type": "RGS5+ MYL9+ Pericytes",
+        "bottom_cell_type": "HBA1+ Erythroblasts",
+        "kruskal_p_across_celltypes": 1.6082529963155153e-11
+      },
+      {
+        "module": "SR_Calcium",
+        "top_cell_type": "IL7R+ PTPRC+ NKG7+ B/T/NK cells",
+        "bottom_cell_type": "PAX7+ DLK1+ MuSCs and progenitors",
+        "kruskal_p_across_celltypes": 5.070317426501947e-09
+      },
+      {
+        "module": "Lysosomal_TFEB",
+        "top_cell_type": "RGS5+ MYL9+ Pericytes",
+        "bottom_cell_type": "IL7R+ PTPRC+ NKG7+ B/T/NK cells",
+        "kruskal_p_across_celltypes": 0.00012810253450095172
+      },
+      {
+        "module": "NAD_Balance",
+        "top_cell_type": "RGS5+ MYL9+ Pericytes",
+        "bottom_cell_type": "HBA1+ Erythroblasts",
+        "kruskal_p_across_celltypes": 1.6609208668544747e-10
+      },
+      {
+        "module": "MitoRNA_Maintenance",
+        "top_cell_type": "PAX7low MYF5+ MuSCs and progenitors",
+        "bottom_cell_type": "HBA1+ Erythroblasts",
+        "kruskal_p_across_celltypes": 4.5229271259441776e-09
+      },
+      {
+        "module": "Spliceosome_Core",
+        "top_cell_type": "RGS5+ MYL9+ Pericytes",
+        "bottom_cell_type": "HBA1+ Erythroblasts",
+        "kruskal_p_across_celltypes": 1.9329945183638674e-10
+      },
+      {
+        "module": "CCT_TRiC",
+        "top_cell_type": "ICAM1+ SELE+ VCAM1+ Endothelial",
+        "bottom_cell_type": "HBA1+ Erythroblasts",
+        "kruskal_p_across_celltypes": 4.835746476054759e-07
+      },
+      {
+        "module": "Complex_I",
+        "top_cell_type": "ACTA1+ Mature skeletal muscle",
+        "bottom_cell_type": "IL7R+ PTPRC+ NKG7+ B/T/NK cells",
+        "kruskal_p_across_celltypes": 3.2371456165977324e-07
+      }
+    ]
+  },
+  "108FvH": {
+    "study_id": "108FvH",
+    "cohorts": "GSE109700 (LF1 Pro/EarlySen/DeepSen) + GSE268487 (Sen vs Qui falsification)",
+    "direct_LINE1_autonomous_BAM_status": "bot_MISS[REPEAT_MAPPING_AMBIGUOUS_RAW_FASTQ_NOT_STAGED]",
+    "lamina_vs_cGAS_STING_IFN_spearman_r": 0.35,
+    "lamina_vs_cGAS_STING_IFN_p": 0.35581957250178897,
+    "results": [
+      {
+        "module": "A08_Nuclear_Lamina",
+        "n_genes_109": 10,
+        "LF1_EarlySen_vs_Pro_g": -31.72419287766563,
+        "LF1_EarlySen_p": 0.00011340069709592399,
+        "LF1_DeepSen_vs_Pro_g": -26.830792923478576,
+        "LF1_DeepSen_p": 0.00015890572283977847,
+        "LF1_Deep_vs_Early_g": 4.178745034200932,
+        "LF1_Deep_vs_Early_p": 0.003073411304148687,
+        "GSE268487_Sen_vs_Qui_g": NaN,
+        "GSE268487_Sen_vs_Qui_p": NaN,
+        "LF1_DeepSen_fdr": 0.00039726430709944617,
+        "GSE268487_Sen_vs_Qui_fdr": NaN
+      },
+      {
+        "module": "A29_Chromatin_Maintenance",
+        "n_genes_109": 12,
+        "LF1_EarlySen_vs_Pro_g": -90.67433852609503,
+        "LF1_EarlySen_p": 1.1643226273405162e-06,
+        "LF1_DeepSen_vs_Pro_g": -72.10797208784895,
+        "LF1_DeepSen_p": 6.650646638978591e-06,
+        "LF1_Deep_vs_Early_g": 3.980233792460361,
+        "LF1_Deep_vs_Early_p": 0.004139922798660327,
+        "GSE268487_Sen_vs_Qui_g": NaN,
+        "GSE268487_Sen_vs_Qui_p": NaN,
+        "LF1_DeepSen_fdr": 3.3253233194892956e-05,
+        "GSE268487_Sen_vs_Qui_fdr": NaN
+      },
+      {
+        "module": "cGAS_STING_IFN",
+        "n_genes_109": 12,
+        "LF1_EarlySen_vs_Pro_g": -1.130209278144078,
+        "LF1_EarlySen_p": 0.21861630894486608,
+        "LF1_DeepSen_vs_Pro_g": 3.1554902766398896,
+        "LF1_DeepSen_p": 0.0366519617762435,
+        "LF1_Deep_vs_Early_g": 3.140928202922368,
+        "LF1_Deep_vs_Early_p": 0.008831911813884766,
+        "GSE268487_Sen_vs_Qui_g": NaN,
+        "GSE268487_Sen_vs_Qui_p": NaN,
+        "LF1_DeepSen_fdr": 0.0366519617762435,
+        "GSE268487_Sen_vs_Qui_fdr": NaN
+      },
+      {
+        "module": "A26_Inflammatory_Signaling",
+        "n_genes_109": 9,
+        "LF1_EarlySen_vs_Pro_g": 19.3647630115735,
+        "LF1_EarlySen_p": 0.0010319648312293649,
+        "LF1_DeepSen_vs_Pro_g": 6.45639499876018,
+        "LF1_DeepSen_p": 0.010004175744547074,
+        "LF1_Deep_vs_Early_g": -0.5633876660551219,
+        "LF1_Deep_vs_Early_p": 0.462687206778384,
+        "GSE268487_Sen_vs_Qui_g": NaN,
+        "GSE268487_Sen_vs_Qui_p": NaN,
+        "LF1_DeepSen_fdr": 0.012505219680683842,
+        "GSE268487_Sen_vs_Qui_fdr": NaN
+      },
+      {
+        "module": "A28_Cellular_Senescence",
+        "n_genes_109": 7,
+        "LF1_EarlySen_vs_Pro_g": 12.558046589835085,
+        "LF1_EarlySen_p": 0.002195979613756331,
+        "LF1_DeepSen_vs_Pro_g": 21.269739457467605,
+        "LF1_DeepSen_p": 0.0005742752433117879,
+        "LF1_Deep_vs_Early_g": 2.239848580112311,
+        "LF1_Deep_vs_Early_p": 0.031211547299193614,
+        "GSE268487_Sen_vs_Qui_g": NaN,
+        "GSE268487_Sen_vs_Qui_p": NaN,
+        "LF1_DeepSen_fdr": 0.0009571254055196465,
+        "GSE268487_Sen_vs_Qui_fdr": NaN
+      }
+    ],
+    "mechanistic_ceiling": "Gene-level counts confirm lamina erosion coupled to cGAS-STING/IFN induction (surviving quiescence control); direct autonomous LINE-1 retrotransposition requires repeat-aware BAM realignment."
+  },
+  "108FvI": {
+    "study_id": "108FvI",
+    "hic_contact_matrix_status": "bot_MISS[PUBLIC_DOWNLOAD_UNAVAILABLE_HIC_MATRICES_NOT_DIRECTLY_STAGED]",
+    "lamina_chromatin_module_n_genes": 22,
+    "lamina_chromatin_mean_lfc_DeepSen": -2.034976717737141,
+    "background_mean_lfc_DeepSen": -0.11050644951004804,
+    "mannwhitney_p_vs_background": 2.4522701550128885e-11
+  },
+  "108FvJ": {
+    "study_id": "108FvJ",
+    "GSE65515_CD4_completed": true,
+    "OUKA104062_scRNA_status": "bot_MISS[PUBLIC_DOWNLOAD_UNAVAILABLE_OUKA_DATASET1_HTTP404]",
+    "RIKEN_SC2018_status": "bot_MISS[PUBLIC_DOWNLOAD_UNAVAILABLE_RIKEN_TIMEOUT]",
+    "n_panel_genes_quantified_CD4": 15,
+    "therapeutic_direction": "UNRESOLVED",
+    "top_CD4_90v40": [
+      {
+        "category": "Naive_Identity",
+        "gene": "LEF1",
+        "CD4_90v40_g": -3.1546734795734075,
+        "CD4_90v40_p": 0.01558382420257457,
+        "CD4_90v0_g": -6.3977427501475095,
+        "CD4_90v0_p": 0.0007809949775938051,
+        "CD4_90v40_fdr": 0.18321268747224098
+      },
+      {
+        "category": "Checkpoint",
+        "gene": "PDCD1",
+        "CD4_90v40_g": 2.0531854817425996,
+        "CD4_90v40_p": 0.04142988495423365,
+        "CD4_90v0_g": 6.051102762818796,
+        "CD4_90v0_p": 0.0019407262134358482,
+        "CD4_90v40_fdr": 0.18321268747224098
+      },
+      {
+        "category": "Checkpoint",
+        "gene": "TIGIT",
+        "CD4_90v40_g": 2.549809666631891,
+        "CD4_90v40_p": 0.05068765447817968,
+        "CD4_90v0_g": 15.867414044335984,
+        "CD4_90v0_p": 0.0006380696993247076,
+        "CD4_90v40_fdr": 0.18321268747224098
+      },
+      {
+        "category": "Checkpoint",
+        "gene": "CTLA4",
+        "CD4_90v40_g": 1.7455277946656436,
+        "CD4_90v40_p": 0.05924551822533808,
+        "CD4_90v0_g": 11.280777387866472,
+        "CD4_90v0_p": 0.00011419670610908292,
+        "CD4_90v40_fdr": 0.18321268747224098
+      },
+      {
+        "category": "Naive_Identity",
+        "gene": "IL7R",
+        "CD4_90v40_g": -1.8334868913373077,
+        "CD4_90v40_p": 0.061070895824080325,
+        "CD4_90v0_g": -4.842840574332021,
+        "CD4_90v0_p": 0.011142410970725585,
+        "CD4_90v40_fdr": 0.18321268747224098
+      }
+    ]
+  },
+  "108FvK": {
+    "study_id": "108FvK",
+    "discovery_cohort": "GSE276957 (108CvO v2.1 verified n=16 EL vs n=9 Ctrl)",
+    "n_discovery_fdr05_cpgs": 6,
+    "discovery_genes": [
+      "PDCD1",
+      "TCF7",
+      "NFKB1",
+      "CD28",
+      "LAG3",
+      "IL7R"
+    ],
+    "Mendeley_cg475bbzmf_status": "bot_MISS[PUBLIC_DOWNLOAD_UNAVAILABLE_MENDELEY_HTTP403_BOT_GATE]",
+    "interpretation": "Discovery panel frozen (6 FDR<0.05 CpGs: PDCD1, TCF7, NFKB1, CD28, LAG3, IL7R); Japanese Mendeley TSV requires browser download due to HTTP 403 automated-client block."
+  },
+  "108FvL": {
+    "study_id": "108FvL",
+    "ordinary_ageing_anchor": "GSE65515_CD4 (0y, 40y, 90y)",
+    "single_cell_supercentenarian_meta_status": "bot_MISS[INSUFFICIENT_DONOR_LEVEL_COVERAGE_OUKA_RIKEN_UNAVAILABLE]",
+    "results": [
+      {
+        "module": "A24_Immune_Differentiation",
+        "n_genes": 11,
+        "CD4_90v40_g": 2.2656816805969666,
+        "CD4_90v40_p": 0.04788906103363831,
+        "CD4_90v0_g": 4.162624195631659,
+        "CD4_90v0_p": 0.01053821616081334
+      },
+      {
+        "module": "A25_Immune_Checkpoints",
+        "n_genes": 10,
+        "CD4_90v40_g": -0.21525721434323147,
+        "CD4_90v40_p": 0.7707140266735905,
+        "CD4_90v0_g": 3.0016390630542134,
+        "CD4_90v0_p": 0.037782209291462525
+      },
+      {
+        "module": "A26_Inflammatory_Signaling",
+        "n_genes": 8,
+        "CD4_90v40_g": 0.271725355712739,
+        "CD4_90v40_p": 0.7158748214884108,
+        "CD4_90v0_g": 0.9193584241298344,
+        "CD4_90v0_p": 0.26804521080323906
+      },
+      {
+        "module": "A08_Nuclear_Lamina",
+        "n_genes": 10,
+        "CD4_90v40_g": -1.5208328903760333,
+        "CD4_90v40_p": 0.08410502178853078,
+        "CD4_90v0_g": 2.345416463805147,
+        "CD4_90v0_p": 0.04240618493187174
+      },
+      {
+        "module": "A16_OXPHOS",
+        "n_genes": 10,
+        "CD4_90v40_g": -0.13034865276143057,
+        "CD4_90v40_p": 0.8601741226451699,
+        "CD4_90v0_g": -1.2409169224659202,
+        "CD4_90v0_p": 0.19310190631898036
+      }
+    ]
+  },
+  "108FvM": {
+    "study_id": "108FvM",
+    "cohorts": "GSE132007 (RPF) + GSE132008 (Matched RNA-seq)",
+    "n_expressed_genes_matched": 8800,
+    "samples": [
+      "EIF5A_g1",
+      "EIF5A_g2",
+      "DOHH_g1",
+      "DOHH_g2",
+      "NT_g1",
+      "NT_g2"
+    ],
+    "results": [
+      {
+        "module": "TFEB_Network",
+        "n_genes": 2,
+        "genes": "TFE3,MITF",
+        "EIF5A_KD_mean_dRNA": 0.023954444212455073,
+        "EIF5A_KD_mean_dRPF": -0.44818133328248644,
+        "EIF5A_KD_mean_dTE": -0.4721357774949414,
+        "EIF5A_KD_bg_dTE": 0.0867632917758999,
+        "EIF5A_KD_mwu_p": 0.32675329841200973,
+        "DOHH_KD_mean_dTE": -0.814505549426155,
+        "DOHH_KD_mwu_p": 0.1602000743886186,
+        "EIF5A_KD_fdr": 0.7250022527393865,
+        "DOHH_KD_fdr": 0.3891626098625636
+      },
+      {
+        "module": "Lysosomal_Machinery",
+        "n_genes": 8,
+        "genes": "LAMP1,LAMP2,CTSB,CTSD,MCOLN1,ATP6V1A,ATP6V1B2,PSAP",
+        "EIF5A_KD_mean_dRNA": 0.8018799049233055,
+        "EIF5A_KD_mean_dRPF": 0.9596946673508063,
+        "EIF5A_KD_mean_dTE": 0.15781476242750014,
+        "EIF5A_KD_bg_dTE": 0.08657150266036823,
+        "EIF5A_KD_mwu_p": 0.5800018021915092,
+        "DOHH_KD_mean_dTE": -0.007685331786009275,
+        "DOHH_KD_mwu_p": 0.9658417013401698,
+        "EIF5A_KD_fdr": 0.7250022527393865,
+        "DOHH_KD_fdr": 0.9658417013401698
+      },
+      {
+        "module": "Autophagosome",
+        "n_genes": 5,
+        "genes": "ATG7,MAP1LC3B,ULK1,ATG13,ATG12",
+        "EIF5A_KD_mean_dRNA": 0.3592330148933078,
+        "EIF5A_KD_mean_dRPF": 0.35223884546729956,
+        "EIF5A_KD_mean_dTE": -0.006994169426008745,
+        "EIF5A_KD_bg_dTE": 0.08668949861699915,
+        "EIF5A_KD_mwu_p": 0.8029688006407342,
+        "DOHH_KD_mean_dTE": -0.04593625930956484,
+        "DOHH_KD_mwu_p": 0.917624352387152,
+        "EIF5A_KD_fdr": 0.8029688006407343,
+        "DOHH_KD_fdr": 0.9658417013401698
+      },
+      {
+        "module": "Selective_Autophagy",
+        "n_genes": 3,
+        "genes": "OPTN,NBR1,CALCOCO2",
+        "EIF5A_KD_mean_dRNA": 0.7269389744385419,
+        "EIF5A_KD_mean_dRPF": 1.0495006982609443,
+        "EIF5A_KD_mean_dTE": 0.32256172382240217,
+        "EIF5A_KD_bg_dTE": 0.08655581269954647,
+        "EIF5A_KD_mwu_p": 0.5474034506881609,
+        "DOHH_KD_mean_dTE": 0.5539286544429448,
+        "DOHH_KD_mwu_p": 0.1357753787130444,
+        "EIF5A_KD_fdr": 0.7250022527393865,
+        "DOHH_KD_fdr": 0.3891626098625636
+      },
+      {
+        "module": "Hypusination",
+        "n_genes": 3,
+        "genes": "EIF5A,DHPS,DOHH",
+        "EIF5A_KD_mean_dRNA": -0.21318848519354372,
+        "EIF5A_KD_mean_dRPF": -0.5206839853843549,
+        "EIF5A_KD_mean_dTE": -0.30749550019081145,
+        "EIF5A_KD_bg_dTE": 0.0867706781846027,
+        "EIF5A_KD_mwu_p": 0.27151755358890833,
+        "DOHH_KD_mean_dTE": -0.44549280847651956,
+        "DOHH_KD_mwu_p": 0.23349756591753817,
+        "EIF5A_KD_fdr": 0.7250022527393865,
+        "DOHH_KD_fdr": 0.3891626098625636
+      }
+    ],
+    "mechanistic_ceiling": "Cancer-derived cell line perturbation; ribosome occupancy can reflect pausing rather than net protein synthesis."
+  },
+  "108FvN": {
+    "study_id": "108FvN",
+    "n_contexts": 6,
+    "heterogeneity": [
+      {
+        "module": "Biosynthesis",
+        "n_contexts": 4,
+        "fe_g": -0.7519037752045652,
+        "I2_pct": 91.25684516270725,
+        "sign_consistent": false
+      },
+      {
+        "module": "Catabolism",
+        "n_contexts": 4,
+        "fe_g": 2.448951424617431,
+        "I2_pct": 78.06458672594421,
+        "sign_consistent": true
+      },
+      {
+        "module": "GENE_DHPS",
+        "n_contexts": 4,
+        "fe_g": -1.1967141145845976,
+        "I2_pct": 85.45992334639857,
+        "sign_consistent": false
+      },
+      {
+        "module": "GENE_DOHH",
+        "n_contexts": 4,
+        "fe_g": -0.8954394802233165,
+        "I2_pct": 25.554394243120075,
+        "sign_consistent": false
+      },
+      {
+        "module": "GENE_EIF5A",
+        "n_contexts": 4,
+        "fe_g": -1.5307532457082298,
+        "I2_pct": 89.84614481759894,
+        "sign_consistent": false
+      },
+      {
+        "module": "GENE_ODC1",
+        "n_contexts": 4,
+        "fe_g": -0.3489004441580608,
+        "I2_pct": 87.291660729737,
+        "sign_consistent": false
+      },
+      {
+        "module": "GENE_SAT1",
+        "n_contexts": 4,
+        "fe_g": 1.6274958478252661,
+        "I2_pct": 85.49609561844993,
+        "sign_consistent": true
+      },
+      {
+        "module": "GENE_SRM",
+        "n_contexts": 4,
+        "fe_g": -1.0756091715976,
+        "I2_pct": 73.70700221055378,
+        "sign_consistent": false
+      },
+      {
+        "module": "Hypusination",
+        "n_contexts": 4,
+        "fe_g": -1.8107858464145195,
+        "I2_pct": 86.63735378500652,
+        "sign_consistent": false
+      },
+      {
+        "module": "Regulation",
+        "n_contexts": 4,
+        "fe_g": -1.8037200602886527,
+        "I2_pct": 84.96609040303254,
+        "sign_consistent": false
+      }
+    ]
+  },
+  "108FvO": {
+    "study_id": "108FvO",
+    "cohort_isoforms": "GSE164471 (GESTALT Healthy Muscle ENST TPM, n=53 donors ages 22-83)",
+    "n_SRL_transcripts_quantified": 3,
+    "n_long_protein_coding": 2,
+    "n_short_or_other": 1,
+    "R_SRL_mean_long_fraction": 0.9522985506820338,
+    "R_SRL_age_spearman_r": 0.11247660172465994,
+    "R_SRL_age_p": 0.42263062850261623,
+    "total_SRL_TPM_age_r": -0.1314850263433592,
+    "total_SRL_TPM_age_p": 0.3479961836488058,
+    "exercise_junction_SRA_status": "bot_MISS[NO_PUBLIC_GENOTYPE_LINKAGE_AND_SRA_FASTQ_NOT_STAGED_FOR_GSE97084]",
+    "isoforms": [
+      {
+        "transcript_id": "ENST00000399609",
+        "biotype": "protein_coding",
+        "length_bp": 4214,
+        "mean_TPM": 9.893138679245284,
+        "age_spearman_r": -0.13673151296847788,
+        "age_p": 0.32892598681290763,
+        "age_fdr": 0.49338898021936145
+      },
+      {
+        "transcript_id": "ENST00000537996",
+        "biotype": "protein_coding",
+        "length_bp": 4255,
+        "mean_TPM": 0.7699867379245283,
+        "age_spearman_r": 0.008640008151614652,
+        "age_p": 0.9510395005842087,
+        "age_fdr": 0.9510395005842088
+      },
+      {
+        "transcript_id": "ENST00000572111",
+        "biotype": "nonsense_mediated_decay",
+        "length_bp": 5587,
+        "mean_TPM": 0.4900358094339623,
+        "age_spearman_r": -0.18903494886196884,
+        "age_p": 0.17521432751124777,
+        "age_fdr": 0.49338898021936145
+      }
+    ]
+  }
+}

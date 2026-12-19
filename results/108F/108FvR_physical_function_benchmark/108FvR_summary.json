@@ -1,0 +1,48 @@
+{
+  "study_id": "108FvR",
+  "primary_cohort": "PXD021652 (Age/Sex-Matched Octogenarian Masters Athletes vs Non-Athletes, n=24)",
+  "GSE330697_phenotype_status": "bot_MISS[PUBLIC_PHENOTYPE_LINKAGE_UNAVAILABLE]",
+  "cv_results": [
+    {
+      "cohort": "PXD021652_Octogenarian_MAvsNA",
+      "model": "Baseline_BatchOnly",
+      "oof_auc": 0.1701388888888889,
+      "ci95_lo": 0.0346875,
+      "ci95_hi": 0.35772569444444435,
+      "n": 24
+    },
+    {
+      "cohort": "PXD021652_Octogenarian_MAvsNA",
+      "model": "Mitochondrial_OXPHOS_ATP",
+      "oof_auc": 0.7083333333333334,
+      "ci95_lo": 0.49621031746031746,
+      "ci95_hi": 0.9357589285714285,
+      "n": 24
+    },
+    {
+      "cohort": "PXD021652_Octogenarian_MAvsNA",
+      "model": "Nuclear_Lamina_Pore",
+      "oof_auc": 0.8263888888888888,
+      "ci95_lo": 0.6220959595959596,
+      "ci95_hi": 0.9765625,
+      "n": 24
+    },
+    {
+      "cohort": "PXD021652_Octogenarian_MAvsNA",
+      "model": "Calcium_SR",
+      "oof_auc": 0.4791666666666667,
+      "ci95_lo": 0.22852120535714285,
+      "ci95_hi": 0.7143105158730159,
+      "n": 24
+    },
+    {
+      "cohort": "PXD021652_Octogenarian_MAvsNA",
+      "model": "Integrated_Mito_Nuclear_Ca",
+      "oof_auc": 0.7986111111111112,
+      "ci95_lo": 0.5943668831168831,
+      "ci95_hi": 0.960988136574074,
+      "n": 24
+    }
+  ],
+  "v3_audit_fix": "F4: Annotated Baseline_BatchOnly pooled_oof_auc=0.170 as a small-N (n=24) stratified fold-intercept anti-correlation artifact on a balanced nuisance covariate (true null chance=0.500), and patched cv_logistic_l2() in run_phase4_and_package.py to report within-fold mean_fold_auc alongside pooled oof_auc."
+}
