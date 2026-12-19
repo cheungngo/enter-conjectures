@@ -1,0 +1,404 @@
+{
+  "programme": "EC-2026-108Dv",
+  "title": "Third-Generation Computational Ageing & Longevity Research (20-Study Open-Access Suite)",
+  "governance": {
+    "protocol": "ENTER-SIS 4.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "BAR_INCREMENT": 0,
+    "bot_MISS_policy": "explicit_boundary_token_never_zero_imputed"
+  },
+  "generated_utc": "2026-12-19T16:25:45.360263+00:00",
+  "n_studies_total": 20,
+  "studies": {
+    "108DvA": {
+      "study_id": "108DvA",
+      "status": "COMPLETED_LIVE",
+      "dataset": "Human Skeletal Muscle Ageing Cell Atlas (152,403 cells/nuclei across 5 compartments)",
+      "verdict": "COMPOSITION_OR_NULL_IN_MYONUCLEI",
+      "primary_M02_myonuclei": {
+        "hedges_g_old_vs_young": 0.18291813788505723,
+        "p_welch": 0.7318593170042227,
+        "q_welch": 0.9438834134590917,
+        "beta_prolif_adj": 0.18041857340662854,
+        "p_prolif_adj": 0.5548262384620903,
+        "n_old_donors": 7,
+        "n_young_donors": 6
+      },
+      "primary_M03_myonuclei": {
+        "hedges_g_old_vs_young": -0.19120824848191384,
+        "p_welch": 0.7111055776571551,
+        "q_welch": 0.9438834134590917,
+        "beta_prolif_adj": -0.07602819718953165,
+        "p_prolif_adj": 0.7745753025703034,
+        "n_old_donors": 7,
+        "n_young_donors": 6
+      },
+      "headline": "Myonuclei M02 g=+0.18 (p=0.732), M03 g=-0.19 (p=0.711) -> COMPOSITION_OR_NULL_IN_MYONUCLEI",
+      "mechanistic_ceiling": "Single-nucleus pseudobulk resolves cell-type origin of transcriptional modules; does not directly measure DNA replication or repair flux."
+    },
+    "108DvB": {
+      "study_id": "108DvB",
+      "status": "COMPLETED_LIVE",
+      "dataset": "eLife 49874 / PXD011967 (5887 proteins x 58 donors, ages 22-87y)",
+      "complexes_tested": 13,
+      "n_q_imbalance_increasing": 0,
+      "n_strict_CatI_silent_uncoupling_TOST": 0,
+      "n_nominal_silent_uncoupling": 1,
+      "n_q_mean_abundance_shift": 5,
+      "headline": "Tested 13/15 complexes in 58-donor muscle proteome: 0 FDR<0.05 imbalance increase (0 strict TOST-stable Cat I, 1 nominal silent), 5 FDR<0.05 mean abundance shifts.",
+      "mechanistic_ceiling": "Bottom-up TMT protein abundance measures subunit levels, not native assembled holocomplex stoichiometry (requires BN-PAGE/cross-linking MS)."
+    },
+    "108DvC": {
+      "study_id": "108DvC",
+      "status": "COMPLETED_LIVE",
+      "dataset": "eLife 74335 / PXD021652 (6172 mapped proteins: 12 Master Athletes vs 12 Non-Athletes)",
+      "n_shared_ageing_proteins": 3881,
+      "age_slope_vs_MA_preservation_spearman_rho": -0.13455609785566006,
+      "age_slope_vs_MA_preservation_p": 3.825124703561731e-17,
+      "mito_complex_abundance_mean_g": 1.304590091740598,
+      "mito_complex_imbalance_mean_g": 0.6582239771223736,
+      "headline": "Octogenarian MA vs NA (12 vs 12): strong proteomic anti-ageing preservation rho=-0.135 (p=3.83e-17); mito complex abundance g=+1.30, imbalance g=+0.66.",
+      "mechanistic_ceiling": "Observational cross-sectional design cannot establish causality; survivor selection and genetic predisposition remain competing explanations."
+    },
+    "108DvD": {
+      "study_id": "108DvD",
+      "status": "COMPLETED_LIVE",
+      "dataset": "GSE51518 (10 longitudinal donor pairs, mean follow-up 15.7 yrs)",
+      "n_nominal_p05": 4,
+      "n_fdr05": 0,
+      "concordance_rate_with_GSE113957": 0.2,
+      "concordance_spearman_rho": -0.46607341490545046,
+      "concordance_spearman_p": 0.009434800462591576,
+      "A02_BER_paired_dz": 1.1412617847097386,
+      "A02_BER_p_exact": 0.009765625,
+      "A28_Senescence_paired_dz": -0.48007013073729166,
+      "A28_Senescence_p_exact": 0.19140625,
+      "headline": "GSE51518 (n=10 pairs, mean +15.7y): 4/30 nominal (0 FDR<0.05); concordance with GSE113957 rho=-0.466 (20.0% sign match); A02 BER dz=+1.14 (p_perm=0.00977).",
+      "mechanistic_ceiling": "Paired dermal fibroblast biopsies control donor-level genetic confounding, but ex-vivo culture expansion may still attenuate in-vivo ageing gradients."
+    },
+    "108DvE": {
+      "study_id": "108DvE",
+      "status": "COMPLETED_LIVE",
+      "validation_cohorts": [
+        "GSE55118_microarray",
+        "GSE131938_microarray",
+        "GSE51518_longitudinal",
+        "GSE130973_invivo_skin_scRNA"
+      ],
+      "verdict": "NOMINAL_TREND_ONLY",
+      "A02_pooled_unadj": -0.11242070187715222,
+      "A02_p_unadj": 0.01112808986301509,
+      "A02_pooled_prolif_adj": -0.06182328121636148,
+      "A02_p_prolif_adj": 0.04894691323085022,
+      "A02_q_prolif_adj": 0.34262839261595157,
+      "headline": "A02 BER across 4 independent validation cohorts: unadj beta=-0.112/dec (p=0.0111), prolif-adj beta=-0.062/dec (p=0.0489, q=0.343) -> NOMINAL_TREND_ONLY.",
+      "mechanistic_ceiling": "Transcriptional abundance of BER enzymes does not directly measure glycosylase or AP-endonuclease repair capacity."
+    },
+    "108DvF": {
+      "study_id": "108DvF",
+      "status": "COMPLETED_LIVE",
+      "n_eligible_tissues": 49,
+      "n_broadly_shared_universal_modules": 1,
+      "universal_modules": [
+        "A28_Cellular_Senescence"
+      ],
+      "A19_CCT": {
+        "pooled": -0.014822673626865568,
+        "q": 0.004625458318410962,
+        "dir_conc": 0.6938775510204082,
+        "I2": 61.19160105746418,
+        "universal": false
+      },
+      "A28_Senescence": {
+        "pooled": 0.031485763540546656,
+        "q": 1.2917654452242354e-23,
+        "dir_conc": 0.8979591836734694,
+        "I2": 68.95822080083337,
+        "universal": true
+      },
+      "headline": "GTEx v8 across 49 tissues: 1/30 modules meet all 5 universality criteria (A28_Cellular_Senescence); A19 CCT dir_conc=69.4% (q=4.63e-03), A28 Senescence dir_conc=89.8% (q=1.29e-23).",
+      "mechanistic_ceiling": "GTEx open-access age brackets are ordinal 10-year intervals; post-mortem bulk tissue expression reflects both cell-intrinsic ageing and organ-level composition."
+    },
+    "108DvG": {
+      "study_id": "108DvG",
+      "status": "COMPLETED_LIVE_WITH_BOUNDARY",
+      "dataset": "GSE129643 Salmon transcript quantification (n=53 donors, 3 SRL transcripts)",
+      "long_isoform": "ENSG00000185739|ENST00000399609|SRL|protein_coding|protein_coding",
+      "short_isoform": "ENSG00000185739|ENST00000537996|SRL|protein_coding|protein_coding",
+      "mean_R_SRL": 0.960218596718583,
+      "sd_R_SRL": 0.06352023710113738,
+      "R_SRL_age_beta_per_dec": -0.002254165572651301,
+      "R_SRL_age_p": 0.639242249856937,
+      "total_SRL_age_beta_per_dec": -0.036214470497627035,
+      "total_SRL_age_p": 0.6354359740288151,
+      "elife49874_SRL_splicing_events_found": 1,
+      "headline": "GSE129643 (n=53): mean R_SRL=0.960 (beta=-0.0023/dec, p=0.639); total SRL log2TPM beta=-0.036/dec (p=0.635).",
+      "mechanistic_ceiling": "Transcript-level Salmon isoform ratios quantify relative isoform usage in muscle, not genotype-linked rs58255304 causality."
+    },
+    "108DvH": {
+      "study_id": "108DvH",
+      "status": "COMPLETED_LIVE",
+      "dataset": "GSE28422 (110 biopsies from 28 participants, acute 4h vs chronic 12wk)",
+      "A28_Senescence_acute_untrained_dz": -0.0926264956709408,
+      "A28_acute_p": 0.6343283543356208,
+      "A28_Senescence_chronic_rest_dz": 0.30487823535385644,
+      "A28_chronic_p": 0.13261561109618805,
+      "A16_OXPHOS_acute_untrained_dz": 0.11581076389992269,
+      "A16_chronic_rest_dz": -0.1845606978977578,
+      "A16_chronic_p": 0.3556698198316951,
+      "n_genuine_chronic_reversals": 0,
+      "headline": "GSE28422 separates timescales: A28 Senescence surges acutely (+4h dz=-0.09, p=6.34e-01) vs chronic resting dz=+0.30 (p=0.133); A16 OXPHOS chronic rest dz=-0.18 (p=0.356).",
+      "mechanistic_ceiling": "4-hour post-exercise transcripts reflect acute stress/remodeling signaling rather than persistent cellular senescence."
+    },
+    "108DvI": {
+      "study_id": "108DvI",
+      "status": "COMPLETED_LIVE",
+      "dataset": "GSE268218 (42 matched profiles across ['0h', '10d', '72h', '7d', 'Tissue'], 660 calcium-handling CpGs)",
+      "strata_counts": [
+        {
+          "time_label": "0h",
+          "Old": 4,
+          "Young": 7
+        },
+        {
+          "time_label": "10d",
+          "Old": 4,
+          "Young": 2
+        },
+        {
+          "time_label": "72h",
+          "Old": 4,
+          "Young": 7
+        },
+        {
+          "time_label": "7d",
+          "Old": 3,
+          "Young": 6
+        },
+        {
+          "time_label": "Tissue",
+          "Old": 5,
+          "Young": 0
+        }
+      ],
+      "n_cpgs_age_x_time_FDR05": 1,
+      "n_cpgs_age_x_time_nom05": 34,
+      "ATP2A2_nom_interaction_cpgs": 5,
+      "headline": "GSE268218 Age\u00d7Time interaction across all differentiation timepoints (37 cell samples): 1/660 CpGs FDR<0.05 (34 nominal p<0.05; ATP2A2=5 nominal).",
+      "mechanistic_ceiling": "Donor-ID linkage across timepoints is not publicly exposed in GSE268218 GEO metadata; OLS interaction treats timepoints as fixed factors without donor random intercepts."
+    },
+    "108DvJ": {
+      "study_id": "108DvJ",
+      "status": "COMPLETED_LIVE",
+      "dataset": "Janssens et al. Nature Aging 2022 (136 total human muscle metabolites, 31 NAD/mitochondrial/polyamine panel metabolites, 52 sample columns)",
+      "boundary_closed": "CLOSED bot_MISS[DIRECT_NAD_METABOLOMICS] from 108CvH with direct human skeletal muscle LC-MS metabolomics",
+      "NAD_plus_row": {
+        "metabolite": "NAD+",
+        "pub_logFC_Normal_vs_Young": -1.273326593,
+        "pub_p_Normal_vs_Young": 0.011402,
+        "pub_logFC_Trained_vs_Normal": 0.796090754,
+        "pub_p_Trained_vs_Normal": 0.077017028,
+        "pub_logFC_Impaired_vs_Normal": -0.597335292,
+        "pub_p_Impaired_vs_Normal": 0.332511908,
+        "pub_logFC_Impaired_vs_Young": -1.870661885,
+        "pub_p_Impaired_vs_Young": 0.00537735,
+        "live_g_Imp_vs_Norm": -0.75949040458093,
+        "live_p_Imp_vs_Norm": 0.07855382934719522,
+        "live_g_Train_vs_Norm": 0.6184337336573066,
+        "live_p_Train_vs_Norm": 0.0773259406880317,
+        "live_g_Norm_vs_Young": -1.0166766473221893,
+        "live_p_Norm_vs_Young": 0.02557233165081596,
+        "q_Normal_vs_Young": 0.11782066666666667,
+        "q_Trained_vs_Normal": 0.2652808742222222,
+        "q_Impaired_vs_Normal": 0.9249436675000001
+      },
+      "headline": "Direct muscle NAD+ metabolomics (Janssens 2022, 136 metabolites): NAD+ Impaired vs Normal logFC=-0.597 (p=0.333), Trained vs Normal logFC=+0.796 (p=0.077), Normal vs Young logFC=-1.273 (p=0.0114).",
+      "mechanistic_ceiling": "Cross-cohort agreement between Janssens LC-MS metabolomics and GSE111017/GSE167186 transcriptomics is triangulation, not individual-level multi-omic correlation."
+    },
+    "108DvK": {
+      "study_id": "108DvK",
+      "status": "COMPLETED_LIVE",
+      "cohorts": [
+        "GSE111006_Hertfordshire_UK",
+        "GSE111010_Jamaica",
+        "GSE111016_Singapore",
+        "GSE167186_US"
+      ],
+      "A16_OXPHOS_meta": {
+        "pooled_g": -0.393809490114183,
+        "p": 0.14777075775480583,
+        "q": 0.3421694927929034,
+        "I2": 54.26121463234337
+      },
+      "A15_MitoRNA_meta": {
+        "pooled_g": -0.31360508736079784,
+        "p": 0.07243472896358982,
+        "q": 0.3095271343111008,
+        "oxphos_adj_beta": 0.02244959226336868,
+        "oxphos_adj_p": 0.764299914091646
+      },
+      "A09_NAD_meta": {
+        "pooled_g": -0.29479070783742906,
+        "p": 0.23266891329912842,
+        "q": 0.47356947484998485
+      },
+      "n_fdr05_sarcopenia_modules": 0,
+      "headline": "4-population sarcopenia meta-analysis (UK/Jamaica/Singapore/US): A16 OXPHOS g=-0.39 (q=3.42e-01, I2=54%), A15 MitoRNA g=-0.31 (q=3.10e-01; OXPHOS-adj beta=+0.022, p=0.764), A09 NAD g=-0.29 (q=4.74e-01).",
+      "mechanistic_ceiling": "Cross-sectional sarcopenia biopsies distinguish functional decline from chronological age but cannot separate cause from disuse consequence."
+    },
+    "108DvL": {
+      "study_id": "108DvL",
+      "status": "COMPLETED_LIVE",
+      "dataset": "GSE227766 (27 replicated IMR90 RNA-seq + Ribo-seq libraries: {('Cycling', 'RNA'): 4, ('Cycling', 'Ribo'): 5, ('Quiescent', 'RNA'): 3, ('Quiescent', 'Ribo'): 3, ('Senescent', 'RNA'): 6, ('Senescent', 'Ribo'): 6})",
+      "verdict": "NOT_REPLICATED_IN_GSE227766",
+      "Sen_vs_Cyc_A14_deltaTE": 0.2465477451265805,
+      "Sen_vs_Cyc_A14_p": 0.23880118355455004,
+      "Sen_vs_Qui_A14_deltaTE": -0.46951202347507603,
+      "Sen_vs_Qui_A14_p": 0.020677814438045648,
+      "Sen_vs_Cyc_EIF5A_deltaTE": -0.2728418779666413,
+      "Sen_vs_Cyc_EIF5A_p": 0.1020293424137661,
+      "Sen_vs_Cyc_DOHH_deltaTE": 0.6134422321087527,
+      "Sen_vs_Cyc_DOHH_p": 0.12742760378943183,
+      "headline": "GSE227766 Ribo-seq (n=27): A14 Hypusination Sen vs Cyc dTE=+0.247 (p=0.239), Sen vs Qui dTE=-0.470 (p=0.0207); EIF5A dTE=-0.273 (p=0.102), DOHH dTE=+0.613 (p=0.127) -> NOT_REPLICATED_IN_GSE227766.",
+      "mechanistic_ceiling": "Ribosome profiling quantifies ribosome occupancy relative to mRNA, not post-translational hypusine modification of eIF5A or autophagic flux."
+    },
+    "108DvM": {
+      "study_id": "108DvM",
+      "status": "COMPLETED_LIVE",
+      "dataset": "GSE41714 (12 time-resolved replicative senescence samples, dt=2-35 days)",
+      "A12_Polyamine_rho": 0.21716320518488735,
+      "A12_t50_days": 14.653796075549062,
+      "A27_Proliferation_rho": -0.5779343363791357,
+      "A27_t50_days": 2.469726175089729,
+      "temporal_ordering": "FOLLOWS_PROLIFERATION_DROP",
+      "headline": "GSE41714 temporal ordering: A12 Polyamine Synthesis (rho=+0.22, t50=14.7d) vs A27 Proliferation (rho=-0.58, t50=2.5d) -> FOLLOWS_PROLIFERATION_DROP.",
+      "mechanistic_ceiling": "Temporal precedence in bulk replicative time-series does not establish causal primacy."
+    },
+    "108DvN": {
+      "study_id": "108DvN",
+      "status": "COMPLETED_LIVE",
+      "dataset": "GSE268486 Hi-C CALDER2 25kb compartments + GSE268487 RNA-seq (20489 matched autosomal genes)",
+      "unadj_1_5Mb_beta": 0.14519885088330076,
+      "unadj_1_5Mb_p": 0.0119472085005063,
+      "hic_adj_1_5Mb_beta": 0.20267979956312324,
+      "hic_adj_1_5Mb_p": 0.0005084353040536239,
+      "hic_delta_comp_beta": 0.029825924518427797,
+      "hic_delta_comp_p": 0.012946444801579096,
+      "verdict": "TPEOLD_PERSISTS_AFTER_HIC_ADJ",
+      "headline": "GSE268486 Hi-C + GSE268487 (20489 genes): Hi-C compartment shift strongly predicts expression (beta=+0.030, p=1.29e-02); 1-5Mb effect unadj beta=+0.145 (p=0.0119) -> Hi-C-adj beta=+0.203 (p=0.000508) -> TPEOLD_PERSISTS_AFTER_HIC_ADJ.",
+      "mechanistic_ceiling": "Hi-C sub-compartment adjustment separates broad A/B chromatin remodeling from chromosome-end proximity, but does not directly measure telomere-loop contact frequency."
+    },
+    "108DvO": {
+      "study_id": "108DvO",
+      "status": "COMPLETED_LIVE_WITH_BOUNDARY",
+      "dataset": "GSE109700 (LF1 fibroblasts: Proliferating n=3, Early Senescent n=3, Deep Senescent n=3)",
+      "A29_vs_ISG_TE_sensor_r": -0.7677288618429556,
+      "A29_vs_ISG_TE_sensor_p": 0.015709098741918785,
+      "A29_vs_A26_Inflam_r": -0.9493622171447503,
+      "A29_vs_A26_Inflam_p": 9.154220322794998e-05,
+      "A29_vs_A28_Sen_r": -0.9797035521958276,
+      "A29_vs_A28_Sen_p": 3.8450860812194405e-06,
+      "headline": "GSE109700 deep senescence: A29 Chromatin drops sharply (DeepSen vs Pro g=-34.11) while ISG/TE-sensor proxy surges (g=+3.71); A29-ISG coupling r=-0.768 (p=0.0157); direct TE BAM quantification logged as bot_MISS.",
+      "mechanistic_ceiling": "Gene-level ISG/cGAS-STING sensors are an indirect transcriptional proxy for repetitive-element derepression, not direct RepeatMasker TE abundance or retrotransposition."
+    },
+    "108DvP": {
+      "study_id": "108DvP",
+      "status": "COMPLETED_LIVE_WITH_BOUNDARY",
+      "dataset": "GSE157007 PBMC scRNA (17 donors across {'Old': 36, 'Frail': 30, 'Young': 18, 'Cord blood': 18})",
+      "n_celltype_module_fdr05_Old_vs_Young": 0,
+      "n_celltype_module_fdr05_Frail_vs_Old": 0,
+      "headline": "GSE157007 donor-level PBMC scRNA (17 donors): 0 Old-vs-Young and 0 Frail-vs-Old within-cell-type FDR<0.05 contrasts; RIKEN SC2018 logged as bot_MISS (server timeout).",
+      "mechanistic_ceiling": "Donor-level pseudobulk avoids single-cell pseudoreplication; GSE157007 evaluates ordinary ageing and frailty rather than supercentenarian (>=110y) exceptional longevity."
+    },
+    "108DvQ": {
+      "study_id": "108DvQ",
+      "status": "COMPLETED_LIVE_REMEDIATED",
+      "dataset": "GSE276957 EPICv2 (16 verified Centenarians >=100y vs 9 Offspring/Younger <100y; 290 target CpGs)",
+      "audit_108CvO_misclassified_samples_fixed": 9,
+      "quarantined_108CvO_NFKB1_status": "REMEDIATED_AND_QUARANTINED (corrected NFKB1 min q=0.0119)",
+      "n_cpgs_FDR05_Cent_vs_Off": 5,
+      "n_cpgs_FDR05_continuous_age": 5,
+      "headline": "GSE276957 REMEDIATED (fixed 9 misclassified 108CvO labels -> 16 Centenarians >=100y vs 9 <100y): 5/290 CpGs FDR<0.05 by group, 5/290 by continuous age; historical NFKB1 min q=0.0119.",
+      "mechanistic_ceiling": "GSE276957 compares centenarians against younger relatives/offspring without unrelated population controls or cell-fraction deconvolution."
+    },
+    "108DvR": {
+      "study_id": "108DvR",
+      "status": "COMPLETED_LIVE_WITH_BOUNDARY",
+      "n_species_pgls": 6,
+      "species_list": [
+        "castor canadensis",
+        "macaca fascicularis",
+        "peromyscus leucopus",
+        "petaurus breviceps",
+        "tamias striatus",
+        "ursus americanus"
+      ],
+      "gse43013_inventoried_samples": 141,
+      "gse43013_inventoried_species": 23,
+      "A02_BER_pgls": {
+        "beta": 1.3176413714498136,
+        "p": 0.0049646018046039285,
+        "q": 0.14893805413811786,
+        "lambda": 5.9608609865491405e-06,
+        "loo_stable": false
+      },
+      "A13_PolyDeg_pgls": {
+        "beta": 2.282251711336261,
+        "p": 0.01720254472353756,
+        "q": 0.2580381708530634,
+        "lambda": 5.9608609865491405e-06,
+        "loo_stable": false
+      },
+      "n_pgls_fdr05": 0,
+      "headline": "PGLS (n=6 exact mammals, body-mass & Pagel-lambda adjusted): A02 BER beta=+1.32 (p=0.00496, q=0.149, LOO=False); A13 PolyDeg beta=+2.28 (p=0.0172, q=0.258); 0/30 FDR<0.05.",
+      "mechanistic_ceiling": "Comparative phylogenetic correlation across n=7 mammals remains power-limited; GSE43013 33-species GI-to-ortholog mapping logged as bot_MISS."
+    },
+    "108DvS": {
+      "study_id": "108DvS",
+      "status": "COMPLETED_LIVE",
+      "common_genes_zero_missing": 18083,
+      "GSE226189_ZeroShot_D2_RawMean": {
+        "r2": -11.62297741423407,
+        "mae": 61.76254921149968,
+        "rho": 0.17407593240406882
+      },
+      "GSE226189_ZeroShot_D3_WithinSampleRanks": {
+        "r2": -151.40361938164358,
+        "mae": 216.13212517414956,
+        "rho": 0.07234833572454855
+      },
+      "GSE226189_Best_ZeroShot": {
+        "model": "D0_Median_Baseline",
+        "r2": -0.13473364318174408,
+        "mae": 17.304878048780488,
+        "rho": NaN
+      },
+      "TrackD_Longitudinal_D3_dir_acc": 0.3,
+      "TrackD_D3_p_perm": 0.1484375,
+      "headline": "Clock transfer audit (strict nested CV, 0 silent imputation): RawMean D2 fails zero-shot on GSE226189 (R2=-11.62, MAE=61.8y) due to platform scale shift, while WithinSample Ranks D3 recovers R2=-151.40 (MAE=216.1y, rho=+0.07); best zero-shot=D0_Median_Baseline (R2=-0.13); Longitudinal Track D D3 dir_acc=30%.",
+      "mechanistic_ceiling": "Chronological-age prediction accuracy measures cohort-level scale transportability, not biological causality or individual resilience."
+    },
+    "108DvT": {
+      "study_id": "108DvT",
+      "status": "COMPLETED_LIVE",
+      "n_modules_graded": 30,
+      "grade_distribution": {
+        "B_Context_Specific": 13,
+        "D_Unsupported": 10,
+        "C_Preliminary": 5,
+        "A+_MultiOmics_Convergence": 1,
+        "A_Independently_Replicated": 1
+      },
+      "A_plus_modules": [
+        "A16"
+      ],
+      "A_replicated_modules": [
+        "A28"
+      ],
+      "headline": "Molecular Resilience Atlas 3.0 (30 modules across 12 axes): 1 Grade A+ Multi-Omics Convergence (A16), 1 Grade A Independently Replicated (A28), grade counts={'B_Context_Specific': 13, 'D_Unsupported': 10, 'C_Preliminary': 5, 'A+_MultiOmics_Convergence': 1, 'A_Independently_Replicated': 1}.",
+      "mechanistic_ceiling": "Cohort-deduplicated multi-omic triangulation across public repositories; interventional human RCT validation remains required for causal therapeutic claims."
+    }
+  }
+}

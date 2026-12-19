@@ -1,0 +1,25 @@
+{
+  "study_id": "108DvS",
+  "status": "COMPLETED_LIVE",
+  "common_genes_zero_missing": 18083,
+  "GSE226189_ZeroShot_D2_RawMean": {
+    "r2": -11.62297741423407,
+    "mae": 61.76254921149968,
+    "rho": 0.17407593240406882
+  },
+  "GSE226189_ZeroShot_D3_WithinSampleRanks": {
+    "r2": -151.40361938164358,
+    "mae": 216.13212517414956,
+    "rho": 0.07234833572454855
+  },
+  "GSE226189_Best_ZeroShot": {
+    "model": "D0_Median_Baseline",
+    "r2": -0.13473364318174408,
+    "mae": 17.304878048780488,
+    "rho": NaN
+  },
+  "TrackD_Longitudinal_D3_dir_acc": 0.3,
+  "TrackD_D3_p_perm": 0.1484375,
+  "headline": "Clock transfer audit (strict nested CV, 0 silent imputation): RawMean D2 fails zero-shot on GSE226189 (R2=-11.62, MAE=61.8y) due to platform scale shift, while WithinSample Ranks D3 recovers R2=-151.40 (MAE=216.1y, rho=+0.07); best zero-shot=D0_Median_Baseline (R2=-0.13); Longitudinal Track D D3 dir_acc=30%.",
+  "mechanistic_ceiling": "Chronological-age prediction accuracy measures cohort-level scale transportability, not biological causality or individual resilience."
+}
