@@ -1,6 +1,4 @@
-"""enter-conjectures: Programme EC-2026 (Suite 108BvA-108BvL, v2.0)."""
+"""Programme EC-2026 (ENTER-CONJECTURES): Open-Access Ageing & Longevity Genomics."""
 
-from .pipeline_108B import GOVERNANCE, MODULES, run_all_108B
-
-__version__ = "2.0.0"
-__all__ = ["GOVERNANCE", "MODULES", "run_all_108B", "__version__"]
+__version__ = "2.1.0"
+__suites__ = ("108B", "108Cv")

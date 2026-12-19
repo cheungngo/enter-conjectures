@@ -1,12 +1,15 @@
-import re, sys, unittest
+import hashlib, json, re, sys, unittest
 from pathlib import Path
 import numpy as np
 import pandas as pd
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+REPO_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO_ROOT / "src"))
 from enter_conjectures.pipeline_108B import (
     GOVERNANCE, bh_fdr, hedges_g, hedges_g_to_r, paired_cohens_dz, score_module_z, ols_coef_p
 )
+from enter_conjectures.suite_108cv import core_108cv as C108
+
 
 class TestEnterConjecturesV2(unittest.TestCase):
     def test_governance_locks(self):
@@ -54,6 +57,72 @@ class TestEnterConjecturesV2(unittest.TestCase):
         X = np.column_stack([np.ones(20), age, tp])
         beta, se, p = ols_coef_p(X, y, coef_idx=1)
         self.assertGreater(p, 0.05)
+
+
+class TestSuite108CvV21AuditFixes(unittest.TestCase):
+    RES_108CV = REPO_ROOT / "results" / "108Cv"
+
+    def test_fix1_108cvO_verified_centenarian_split(self):
+        meta = pd.read_csv(self.RES_108CV / "108CvO_Exceptional_Longevity_Immune/108CvO_GSE276957_metadata.csv")
+        self.assertIn("verified_el_100plus", meta.columns)
+        self.assertEqual(int(meta["verified_el_100plus"].sum()), 16)
+        self.assertEqual(int((~meta["verified_el_100plus"]).sum()), 9)
+        df = pd.read_csv(self.RES_108CV / "108CvO_Exceptional_Longevity_Immune/108CvO_GSE276957_290cpg_diffmeth.csv")
+        self.assertIn("fdr_sex_adj", df.columns)
+        nfkb_old = df[df["Probe_ID"] == "cg13727808"]
+        self.assertGreater(float(nfkb_old["p_val"].iloc[0]), 0.5)
+        self.assertEqual(df.iloc[0]["Probe_ID"], "cg07281781")
+        self.assertEqual(df.iloc[0]["gene"], "PDCD1")
+
+    def test_fix2_108cvS_pediatric_calibration_and_zstd_transfer(self):
+        df = pd.read_csv(self.RES_108CV / "108CvS_LeakageFree_BioAge_Clock/108CvS_external_validation_GSE226189_and_HGPS.csv")
+        for col in ("Zstd_Transfer_MAE", "Zstd_Transfer_Pearson_r", "HGPS_pediatric_calibrated_accel_yrs", "HGPS_vs_PedCtrl_p"):
+            self.assertIn(col, df.columns)
+        m3 = df[df["model"] == "M3_Combined_Mean_Disp_Ridge"].iloc[0]
+        self.assertLess(float(m3["Zstd_Transfer_MAE"]), 25.0)
+        self.assertLess(float(m3["HGPS_pediatric_calibrated_accel_yrs"]), float(m3["HGPS_mean_age_accel_yrs"]))
+
+    def test_fix3_108cvB_atp_synthase_alias_recovery(self):
+        legacy_idx = pd.Index(["ATP5A1", "ATP5B", "ATP5C1", "ATP5D", "ATP5E", "ATP5F1", "ATP5G1", "ATP5H", "ATP5J", "ATP5O"])
+        resolved = C108.resolve_genes(legacy_idx, C108.PROTEIN_COMPLEXES_15["ATP_Synthase"])
+        self.assertEqual(len(resolved), 10)
+        df = pd.read_csv(self.RES_108CV / "108CvB_Complex_Ageing/108CvB_15complex_coordination_atlas.csv")
+        atp = df[df["complex"] == "ATP_Synthase"]
+        self.assertTrue((atp["n_subunits"] == 10).all())
+        self.assertTrue(atp["imbalance_p"].notna().all())
+
+    def test_fix4_108cvP_a24_no_self_collinearity(self):
+        df = pd.read_csv(self.RES_108CV / "108CvP_Familial_Longevity/108CvP_leiden_familial_longevity_30modules.csv")
+        a24 = df[df["module"] == "A24_Immune_Differentiation"].iloc[0]
+        self.assertEqual(a24["model_covariates"], "age+sex")
+        self.assertGreater(abs(float(a24["offspring_adj_beta"])), 1e-4)
+        self.assertGreater(float(a24["offspring_adj_se"]), 1e-3)
+
+    def test_fix5_108cvT_true_exercise_reversal_gate(self):
+        df = pd.read_csv(self.RES_108CV / "108CvT_30Module_Resilience_Atlas/108CvT_30Module_Resilience_Atlas.csv")
+        self.assertIn("is_true_exercise_reversal", df.columns)
+        a28 = df[df["module"] == "A28_Cellular_Senescence"].iloc[0]
+        self.assertFalse(bool(a28["is_true_exercise_reversal"]))
+        true_mods = set(df.loc[df["is_true_exercise_reversal"], "module"])
+        self.assertTrue({"A16_OXPHOS", "A27_Cellular_Proliferation", "A08_Nuclear_Lamina"}.issubset(true_mods))
+
+    def test_fix6_108cvE_clean_strata_schema(self):
+        df = pd.read_csv(self.RES_108CV / "108CvE_Calcium_Epigenetics/108CvE_epigenetic_memory_classification.csv")
+        self.assertNotIn("db_Tissue", df.columns)
+        self.assertNotIn("db_10d", df.columns)
+        for col in ("db_0h", "q_0h", "db_72h", "q_72h", "db_7d", "q_7d"):
+            self.assertIn(col, df.columns)
+            self.assertFalse(df[col].isna().all())
+
+    def test_108cv_sha256_manifest_integrity(self):
+        mp = self.RES_108CV / "SHA256_MANIFEST.json"
+        manifest = json.loads(mp.read_text())
+        self.assertGreaterEqual(len(manifest), 70)
+        for rel, meta in manifest.items():
+            fp = self.RES_108CV / rel
+            self.assertTrue(fp.exists(), f"Missing {rel}")
+            self.assertEqual(hashlib.sha256(fp.read_bytes()).hexdigest(), meta["sha256"], f"Hash mismatch: {rel}")
+
 
 if __name__ == "__main__":
     unittest.main()

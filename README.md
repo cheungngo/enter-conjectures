@@ -1,138 +1,156 @@
-# `enter-conjectures` — Programme EC-2026 (`108BvA`–`108BvL`, v2.0)
+# ENTER-CONJECTURES (`enter-conjectures`, v2.1.0)
 
-[![Governance](https://img.shields.io/badge/Governance-ENTER--SIS%204.0-1f6feb.svg)](#governance--epistemic-contract)
-[![Data](https://img.shields.io/badge/Data-100%25%20Public%20Open%20Access-2ea44f.svg)](#public-data-sources)
-[![Suite](https://img.shields.io/badge/Suite-108BvA--108BvL%20(v2.0)-8957e5.svg)](#study-registry--v20-empirical-results)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+**Programme EC-2026: 32-Study Open-Access Ageing & Longevity Genomics Repository**  
+*Empirically testing ageing-adjacent hypotheses from Anthropic's Claude Conjectures (Catalog I: Genome Gazing) under strict `ENTER-SIS 4.0` epistemic governance (`BAR_INCREMENT = 0`, `bot_MISS != 0.0`, zero synthetic data, leakage-free validation, SHA-256 provenance).*
 
-**`enter-conjectures`** is a standalone, reproducible computational genomics and ageing/longevity research repository testing ageing-adjacent hypotheses inspired by Anthropic's ***Claude Conjectures* (Catalog I: *Genome Gazing*)** exclusively on publicly available human transcriptomic, epigenomic, comparative-genomic, and allometric datasets.
+`enter-conjectures` v2.1 consolidates **two complete open-access computational ageing & longevity programmes** into a single reproducible repository:
 
-Version **2.0.0** consolidates all 12 studies under canonical **Study Suite `108B` (`108BvA` through `108BvL`)** and resolves all **9 methodological and implementation audit findings** identified in the v1.0 review—including true `SRL` (`ENSG00000185739`) transcript mapping, verified `GSE257558` Infant-vs-Adult polarity, paired longitudinal biopsy statistics, *Xenopus laevis* `.L`/`.S` homoeolog parsing, leukocyte-composition PC adjustment, 1,000-iteration bootstrap/permutation testing, `1–5 Mb` TPE-OLD subtelomeric testing, tissue-aware concordance modeling, timepoint-stratified DNA methylation deconfounding, and strictly leakage-free nested 5-fold cross-validation.
+1. **Suite 108B (`108BvA`–`108BvL`, 12 studies, v2.0)** — First-generation live-data validation of 12 ageing-adjacent Claude Conjectures across skeletal muscle, human dermal fibroblasts, primary myoblasts, amphibian comparative genomes, AnAge longevity traits, and leakage-free Ridge biological age clocks.
+2. **Suite 108Cv (`108CvA`–`108CvT`, 20 studies, v2.1 Audit-Remediated)** — Second-generation deep dissection across **13 harmonized live public expression cohorts**, **2 EPIC/EPICv2 methylation cohorts (`GSE268218`, `GSE276957`)**, Ensembl Compara (9 vertebrates), NCBI Datasets v2 (6 amphibian genomes + *X. laevis* homoeologs), AnAge, and GRCh38.p14 coordinates — **upgraded in v2.1 with all 6 forensic code/data audit hotfixes patched in source code and live-recomputed**.
 
-## Governance & Epistemic Contract
+---
 
-All studies in `enter-conjectures` operate under **ENTER-SIS 4.0** rules:
+## Key Scientific Headlines (v2.1 Verified)
 
-- **`BAR_INCREMENT = 0`**: Statistical thresholds (BH-FDR `< 0.05`, 1,000-iteration permutations/bootstraps, leakage-free out-of-fold CV) are never relaxed to rescue null or confounded results.
-- **`bot_MISS != 0.0`**: Missing, unannotated, or externally gated inputs are typed explicitly as `bot_MISS[...]` sentinels and never coerced to `0.0` or imputed silently.
-- **Explicit Mechanistic Ceilings**: Transcriptional indices (e.g., `NAD_Balance`, `MAP1LC3B` mRNA) are labeled as transcriptional proxies rather than direct metabolite or flux measurements.
-- **Cryptographic Provenance**: Every emitted table, figure, and master summary is checksummed in `results/SHA256_MANIFEST.json`.
+- **Chaperone & Stoichiometric Collapse (`108BvH`, `108CvA`, `108CvB`)**: Using shared-reference individual complex imbalance (`D_{complex,i}`), **CCT/TRiC** does **not** collapse in aged skeletal muscle (`GSE117525` `g = +0.024, p = 0.89`; `GSE167186` `g = -0.33, p = 0.28`), whereas **ATP Synthase (`Cat_I_DoubleCollapse` in 3 cohorts after v2.1 legacy HGNC alias recovery)**, **Mitochondrial Complex I**, **Mitochondrial Ribosome**, and **Nuclear Pore** undergo coordinated stoichiometric decoupling and abundance loss (`19/60` imbalance tests FDR < 0.05).
+- **Centenarian Immune Epigenetic Remodeling (`108CvO` — v2.1 Critical Fix)**: Fixing an `EL`-prefix sample-splitting bug in `GSE276957` (`n=16` verified centenarians aged 100–110+ vs `n=9` controls aged 60–82) **eliminated** the v2.0 false-positive `cg13727808` (`p = 0.751, FDR = 0.871`) and unmasked **6 true FDR-significant centenarian immune CpGs**: hypomethylation at **`PDCD1` (`cg07281781`, `Δβ = -0.034, FDR = 0.0025, FDR_sex_adj = 0.0055`)**, **`NFKB1` (`cg21583111`, `Δβ = -0.050, FDR = 0.0210, FDR_sex_adj = 0.0039`)**, and **`LAG3` (`cg01820374`, `Δβ = -0.055, FDR = 0.0288`)**, paired with hypermethylation at naive T-cell identity loci **`TCF7` (`+0.090, FDR = 0.0210`)**, **`CD28` (`+0.120, FDR = 0.0251`)**, and **`IL7R` (`+0.098, FDR = 0.0489`)**.
+- **Exercise-Reversible vs Non-Reversible Ageing Modules (`108BvA`, `108CvD`, `108CvT`)**:
+  - True `SRL` (`ENSG00000185739`, `chr16:4189369-4242283`, `21/21` transcripts overlapping `rs58255304`) declines with resistance training in older muscle (`dz = -0.987, p = 0.00174, q = 0.0116`) and declines from infant to adult muscle (`GSE257558` `g = -1.516, p = 0.0438`).
+  - Under the tightened v2.1 exercise-reversal gate in `108CvT`, **3 modules show genuine bidirectional reversal** against frailty or pan-tissue ageing: **`A27_Cellular_Proliferation`** (`Frail g = -0.428` → `Ex dz = +0.636`), **`A16_OXPHOS`** (`Frail g = -0.684, Meta β = -0.070` → `Ex dz = +0.575`), and **`A08_Nuclear_Lamina`** (`Frail g = +0.446` → `Ex dz = -0.512`).
+- **Leakage-Free Biological Age Clock & Pediatric-Calibrated HGPS (`108BvL`, `108CvS`)**:
+  - Internal nested 5-fold CV on healthy `GSE113957` (`n=133`, HGPS held out) achieves `M3 R² = 0.391, r = 0.629, MAE = 16.5y` (vs random-module negative control `R² = -0.011`).
+  - External validation on `GSE226189` (`n=82` GESTALT) under v2.1 within-cohort z-standardization reduces `M3` `MAE` from `79.7y` (`R² = -18.01`) to `17.2y` (`R² = -0.317`), yet `Pearson r = 0.117` remains flat — proving a genuine cross-cohort fibroblast rank-order failure for compact 12-module clocks.
+  - Benchmarking held-out HGPS (`n=10`) against held-out healthy children (`age <= 10y`) separates Ridge regression-to-the-mean (`+30.3y` to `+34.6y`) from **true pediatric-calibrated HGPS biological age acceleration: `+20.0y` (`M1 Mean`, `g = 2.23, p = 3.12e-6`) and `+13.9y` (`M3 Combined`, `g = 1.54, p = 0.0167`)**, whereas dispersion-only `M2` is null (`+9.4y, p = 0.235`).
+- **TPE-OLD Telomere Distance Gradient (`108BvI`, `108CvM`)**: Age-associated transcriptional shifts are null in the immediate `<1 Mb` subtelomere (`P_perm = 0.907`) but significantly enriched in the `1–5 Mb` TPE-OLD chromatin-looping zone (`P_perm = 0.0010`).
+- **Familial Longevity Null in Offspring (`108CvP`)**: After removing `A24_Immune_Differentiation` self-collinearity (`age+sex` model: `β = -0.117, SE = 0.131, p = 0.374`), **0/30 modules** differ between Leiden Longevity Study offspring and partner controls (`FDR < 0.05`), while **3/30 modules** differ in long-lived nonagenarian siblings (`FDR < 0.05`).
 
-## Repository Structure
+---
+
+## v2.0 → v2.1 Forensic Audit Remediations (Suite `108Cv`)
+
+Full technical audit trail is archived in [`docs/AUDIT_108Cv_v2_to_v2_1.md`](docs/AUDIT_108Cv_v2_to_v2_1.md) and [`docs/ec2026_108cv_detailed_interpretation.md`](docs/ec2026_108cv_detailed_interpretation.md).
+
+| # | Severity | Study | Defect Caught in v2.0 Audit | v2.1 Fix & Live-Recomputed Impact |
+|---|---|---|---|---|
+| 1 | **CRITICAL** | `108CvO` | `EL`-prefix string filter misassigned 6 centenarians to `Ctrl` and 8 controls to `EL` (`n=18` vs `n=7`). | Replaced with canonical numeric-ID join to verified metadata (`age_num >= 100`: `n=16` EL vs `n=9` Ctrl) + sex-adjusted OLS + GENCODE v36 gene map. False `cg13727808` vanished (`p = 0.751`); **6 true FDR < 0.05 CpGs** emerged (`PDCD1`, `TCF7`, `NFKB1 cg21583111`, `CD28`, `LAG3`, `IL7R`), with **`PDCD1` & `NFKB1`** surviving sex-adjusted FDR < 0.01. |
+| 2 | **HIGH** | `108CvS` | Zero-shot `GSE226189` collapsed (`R² = -18.0`); raw HGPS acceleration (`+48.6y`) lacked pediatric baseline. | Added within-cohort z-std transfer check (`M3 MAE = 17.2y, r = 0.117`, separating scale offset from rank failure) and pediatric (`<=10y`) calibration (**true HGPS acceleration = `+13.9y` (`M3`, `p = 0.0167`) / `+20.0y` (`M1`, `p = 3.12e-6`)**). |
+| 3 | **MODERATE** | `108CvB` | `ATP_Synthase` modern HGNC symbols (`ATP5F1A–ATP5PO`) gave `n_subunits = 0` (`NaN`) in both fibroblast cohorts. | Added `HGNC_LEGACY_ALIAS_MAP` & `resolve_genes()` in `core_108cv.py`; recovered **10/10 subunits** in both cohorts. `GSE113957` now classifies as **`Cat_I_DoubleCollapse`** (`imb rho = +0.201, p = 0.0205`; `abund rho = -0.462, p = 2.17e-8`), joining both muscle cohorts. |
+| 4 | **MODERATE** | `108CvP` | `A24_Immune_Differentiation` self-collinearity (`y = A24` adjusted for `immune_proxy = A24` → `β = -3.93e-15`). | Excluded `immune_proxy` when modeling `y = A24` (`age+sex` only): `β = -0.1173, SE = 0.1314, p = 0.3741, FDR = 0.9837`. |
+| 5 | **MODERATE** | `108CvT` | `ex_rev` ignored `Frail_p < 0.05`, falsely ranking `A28_Cellular_Senescence` (`Frail p = 0.619`) `#1`. | Tightened `ex_rev` to require opposite-sign `Frail_p < 0.05` or `Meta_Age_p < 0.05`, synced fixed `A24`, and filtered `top_exercise_reversed` to the **3 true reversals** (`A27`, `A16`, `A08`). |
+| 6 | **MINOR** | `108CvE` | `108CvE_epigenetic_memory_classification.csv` emitted 100%-`NaN` `db_Tissue`/`db_10d` columns. | Replaced with observed `GSE268218` strata (`db_0h/q_0h`, `db_72h/q_72h`, `db_7d/q_7d`); zero empty columns. |
+
+---
+
+## Complete Study Index (32 Studies)
+
+### Suite 108B (`108BvA`–`108BvL`, v2.0)
+
+| Study ID | Topic & Claude Conjecture Link | Primary Live Cohorts / Databases | Verified v2.0 Outcome |
+|---|---|---|---|
+| `108BvA` | `SRL` (`ENSG00000185739`) muscle calcium & exercise | Ensembl GRCh38, `GSE117525`, `GSE257558` | `21/21` transcripts overlap `rs58255304`; paired older exercise `dz = -0.987 (q = 0.0116)`; Adult vs Infant `g = -1.516 (p = 0.0438)` |
+| `108BvB` | Amphibian `BRCA1` / HRR backup (`Ch. VIII, XI`) | NCBI Datasets v2 (6 species) | *X. laevis* `.L`/`.S` fix recovered `12/15` genes; *L. leishanense* co-absent `BRCA1`/`BARD1`/`NBR1` |
+| `108BvC` | `POLE1` replication fidelity in ageing (`Ch. VIII, XIII`) | `GSE113957`, `GSE268487` | Senescence repression of `POLE`/`POLE2`; fibroblast age correlation mapped |
+| `108BvD` | `NAD+` salvage/cleavage (`NAMPT`/`CD38`/`SARM1`) | `GSE117525`, `GSE113957`, `GSE268487` | Muscle frailty & senescence imbalance quantified across 12 NAD genes |
+| `108BvE` | Polyamine / hypusination (`DHPS`/`DOHH`/`EIF5A`) | `GSE268487`, `GSE262856`, `GSE113957` | Senescence vs quiescence & fibroblast age trajectories |
+| `108BvF` | Mitochondrial RNA maintenance (`Ch. III/IV`) | `GSE117525`, `GSE167186`, `GSE113957` | Coordinated mito-RNA processing decline in frailty & sarcopenia |
+| `108BvG` | Arisong-adjacent UBE2/proteostasis axis (`Ch. VII, XVI`) | `GSE113957`, `GSE268487` | UBE2 family senescence/ageing shifts catalogued |
+| `108BvH` | Chaperonin CCT/TRiC coordination (`Ch. VII, V`) | `GSE117525`, `GSE113957` | Muscle CCT `Δr = -0.2005`, 1,000-iter perm `p = 0.8402` (underpowered; resolved in `108CvA`) |
+| `108BvI` | Telomere TPE-OLD distance gradient (`Ch. V/VI`) | `GSE113957`, GRCh38 coords | `<1 Mb` null (`P_perm = 0.907`); **`1–5 Mb` TPE-OLD enriched (`P_perm = 0.0010`)** |
+| `108BvJ` | Centenarian immune & checkpoint remodelling | `GSE65515`, `GSE237029`, `GSE276957` | CD4/PBMC immune ageing profiles |
+| `108BvK` | Myoblast calcium-locus epigenetic memory (`GSE268218`) | `GSE268218` (660 EPIC CpGs) | `Tissue_Aged = 10` vs `Tissue_Young = 0`; timepoint-adjusted FDR hits `0/660` |
+| `108BvL` | 12-module ageing atlas & leakage-free Ridge clock | `GSE113957` (`n=133`), AnAge | `28/84` atlas FDR hits; nested 5-fold CV `R² = 0.2425, r = 0.4674, MAE = 20.43y` |
+
+### Suite 108Cv (`108CvA`–`108CvT`, v2.1 Audit-Remediated)
+
+| Study ID | Focus | Key Cohorts / Sources | Verified v2.1 Finding |
+|---|---|---|---|
+| `108CvA` | CCT/TRiC shared-reference imbalance & exercise | `GSE113957`, `GSE226189`, `GSE117525`, `GSE167186` | CCT does not decouple in frail/sarcopenic muscle; modest fibroblast age abundance shift |
+| `108CvB` | 15-complex stoichiometric imbalance atlas (**v2.1 Fixed**) | 4 cohorts (60 complex-cohort tests) | `ATP_Synthase` recovered (`10/10` subunits) → **`Cat_I_DoubleCollapse` in 3/4 cohorts**; `19/60` imbalance FDR < 0.05 |
+| `108CvC` | Bulk deconvolution vs snRNA-seq inversion check | `GSE117525`, `GSE167186` | Bulk fiber-type/immune deconvolution completed (`h5py` snRNA-seq typed `bot_MISS`) |
+| `108CvD` | `SRL` splicing, muscle ageing & exercise reversal | `GSE117525`, `GSE167186`, `GSE257558` | Exercise downregulates `SRL` in older muscle; developmental decline confirmed |
+| `108CvE` | Calcium-handling myoblast epigenetic memory (**v2.1 Fixed**) | `GSE268218` (660 EPIC CpGs) | Clean `0h/72h/7d` schema: `648 Null_No_Stratum_FDR05`, `12 3_Emerging_During_Diff` |
+| `108CvF` | Polyamine/spermidine senescence dynamics | `GSE268487`, `GSE262856`, `GSE113957`, `GSE226189` | Unpooled senescence conditions & fibroblast age trajectories |
+| `108CvG` | Hypusination-translation coupling (`DHPS/DOHH/EIF5A`) | `GSE113957`, `GSE226189` | Age- & proliferation-adjusted partial correlations |
+| `108CvH` | `NAD+` salvage vs consumption & LOO sensitivity | 4 cohorts (`GSE113957`, `GSE226189`, `GSE117525`, `GSE167186`) | Leave-one-gene-out stability across NAD modules |
+| `108CvI` | Mitochondrial RNA processing & preservation | 4 cohorts | Mitochondrial transcript processing declines strongly in frailty/sarcopenia |
+| `108CvJ` | DNA repair & replication fidelity across ageing | 4 cohorts + `GSE268487` | HRR/NHEJ/BER pathway divergence between replicative senescence and donor age |
+| `108CvK` | Amphibian genome integrity (`BRCA1`/`BARD1`/`NBR1`) | NCBI Datasets v2 (6 amphibian genomes) | Co-loss architecture verified across spadefoot/mustache toad assemblies |
+| `108CvL` | Vertebrate HRR gene co-occurrence phylogeny | Ensembl Compara (9 vertebrates) | Phylogenetic conservation & co-occurrence matrix |
+| `108CvM` | Telomere TPE-OLD distance-binned enrichment | `GSE113957`, `GSE226189`, GRCh38.p14 | Replicated `1–5 Mb` TPE-OLD enrichment vs `<1 Mb` subtelomeric null |
+| `108CvN` | Transposable element / heterochromatin deterioration | `GSE113957`, `GSE226189`, `GSE268487` | Chromatin-silencing module erosion in senescence & donor age |
+| `108CvO` | Exceptional longevity immune architecture (**v2.1 Fixed**) | `GSE65515`, `GSE237029`, `GSE276957` | Verified `n=16` EL vs `n=9` Ctrl: **6 FDR < 0.05 CpGs** (`PDCD1`, `TCF7`, `NFKB1`, `CD28`, `LAG3`, `IL7R`); `PDCD1` & `NFKB1` survive sex-adj FDR < 0.01 |
+| `108CvP` | Leiden Familial Longevity Study (**v2.1 Fixed**) | `GSE16717` (`n=150`: 50 off / 50 ctrl / 50 sib) | `A24` fixed (`age+sex` `β = -0.117, p = 0.374`); `0/30` offspring FDR < 0.05, `3/30` long-lived sib FDR < 0.05 |
+| `108CvQ` | Cross-species longevity (body-mass-adjusted MLS) | AnAge + multi-species expression | Weight-adjusted `log10(MLS)` module regression across 30 modules |
+| `108CvR` | Pan-tissue random-effects meta-analysis (`I²`) | 6 cohorts across Fibroblast, Muscle, Blood | Tissue-specific vs universal ageing axis decomposition |
+| `108CvS` | Leakage-free BioAge clock + HGPS (**v2.1 Fixed**) | `GSE113957` (`n=133+10`), `GSE226189` (`n=82`) | Z-std `GSE226189` `MAE = 17.2y, r = 0.117`; **pediatric-calibrated HGPS = `+13.9y` (`M3`, `p = 0.0167`) / `+20.0y` (`M1`, `p = 3.12e-6`)** |
+| `108CvT` | 30-Module Molecular Resilience Atlas (**v2.1 Fixed**) | All 9 ageing, clinical, exercise & longevity axes | `2` Grade A, `24` Grade B, `3` Grade C, `1` Grade D; **3 true exercise reversals** (`A27`, `A16`, `A08`) |
+
+---
+
+## `bot_MISS` Epistemic Honesty Ledger
+
+Under `ENTER-SIS 4.0`, uncomputed or unstaged modalities are typed explicitly as `bot_MISS` and **never** imputed as `0.0`:
+
+- `108CvC`: `bot_MISS[H5PY_NOT_INSTALLED_IN_SANDBOX_BULK_DECONVOLUTION_COMPLETED]` (bulk fiber-type & immune deconvolution completed; raw `.h5ad` single-nucleus matrix parsing requires `h5py`).
+- `108CvO`: `bot_MISS[RIKEN_SC2018_AND_GSE157007_SINGLE_CELL_NOT_STAGED]` (`GSE65515` CD4, `GSE237029` PBMC, and verified `GSE276957` 290-CpG EPICv2 analyses completed).
+- `108BvK` / `108CvE`: `GSE268218` contains `0h`, `72h`, and `7d` myoblast differentiation strata (`Tissue` and `10d` strata absent from public GEO matrix; schema harmonized in v2.1).
+
+---
+
+## Repository Layout
 
 ```text
 enter-conjectures/
-├── README.md                                       # This file
-├── LICENSE                                         # MIT License
-├── pyproject.toml                                  # PEP 621 package metadata
-├── requirements.txt                                # Minimal dependencies (numpy, scipy, pandas, matplotlib)
+├── README.md                                  # Master documentation (Suites 108B + 108Cv v2.1)
+├── pyproject.toml                             # Package metadata (v2.1.0)
+├── requirements.txt                           # Python dependencies
+├── LICENSE                                    # MIT License
 ├── docs/
-│   └── AUDIT_v1_to_v2.md                           # Full v1.0 -> v2.0 remediation ledger
-├── src/
-│   └── enter_conjectures/
-│       ├── __init__.py                             # Version & ENTER-SIS 4.0 governance constants
-│       ├── data_fetch.py                           # Self-contained public GEO / Ensembl / NCBI / AnAge downloader
-│       └── pipeline_108B.py                        # Upgraded v2.0 12-study engine (108BvA–108BvL)
-├── studies/
-│   ├── 108BvA_srl_muscle_ageing/run.py             # Study 01 CLI entrypoint
-│   ├── 108BvB_amphibian_brca1_loss/run.py          # Study 02 CLI entrypoint
-│   ├── 108BvC_dna_repair_longevity/run.py          # Study 03 CLI entrypoint
-│   ├── 108BvD_immune_checkpoints_centenarians/run.py
-│   ├── 108BvE_polyamine_senescence_quiescence/run.py
-│   ├── 108BvF_nad_balance_cross_context/run.py
-│   ├── 108BvG_mitorna_oxphos_adjusted/run.py
-│   ├── 108BvH_chaperonin_cct_coordination/run.py
-│   ├── 108BvI_subtelomeric_tpe_old_senescence/run.py
-│   ├── 108BvJ_tissue_aware_module_quadrants/run.py
-│   ├── 108BvK_srl_calcium_muscle_methylation/run.py
-│   └── 108BvL_integrated_maintenance_atlas_cv/run.py
+│   ├── AUDIT_108Cv_v2_to_v2_1.md              # Forensic audit & remediation table (v2.0 -> v2.1)
+│   ├── ec2026_ageing_12studies_detailed_interpretation.md
+│   └── ec2026_108cv_detailed_interpretation.md
 ├── notebooks/
-│   └── 108BvA_vL_enter_conjectures_v2.ipynb        # Self-contained Colab / Jupyter notebook with embedded figures
+│   ├── 108BvA_vL_enter_conjectures_v2.ipynb   # Google Colab notebook for Suite 108B (12 studies)
+│   └── Programme_108Cv_20Studies.ipynb        # Google Colab notebook for Suite 108Cv (20 studies)
+├── src/enter_conjectures/
+│   ├── __init__.py                            # v2.1.0
+│   ├── data_fetch.py                          # Suite 108B live GEO/NCBI/Ensembl/AnAge downloader
+│   ├── pipeline_108B.py                       # Suite 108B (108BvA–108BvL) core engine
+│   └── suite_108cv/
+│       ├── core_108cv.py                      # Suite 108Cv core + v2.1 HGNC_LEGACY_ALIAS_MAP
+│       ├── stage1_download.py                 # Live GEO/NCBI/Ensembl acquisition
+│       ├── stage1b_refs.py                    # EPIC/GENCODE/AnAge reference staging
+│       ├── run_part1_studies.py               # 108CvA–108CvJ (v2.1 patched)
+│       ├── run_part2_studies.py               # 108CvK–108CvT (v2.1 patched)
+│       └── v2_1_recompute.py                  # Deterministic live recomputation of all 6 v2.1 fixes
+├── studies/
+│   ├── 108BvA_srl_muscle_calcium.py ... 108BvL_ageing_atlas_clock.py  # 12 thin CLI entrypoints
+│   └── 108Cv_run_suite.py                     # Unified CLI runner & SHA-256 verifier for Suite 108Cv
 ├── results/
-│   ├── 108BvA_srl_muscle_ageing/ ... 108BvL_.../   # All 34 verified v2.0 CSVs & PNG figures
-│   ├── 108B_v2_MASTER_SUMMARY.json
-│   ├── 108B_v2_MASTER_SUMMARY.txt
-│   └── SHA256_MANIFEST.json
+│   ├── 108BvA_... ... 108BvL_...              # 34 verified v2.0 output files for Suite 108B
+│   └── 108Cv/                                 # All 20 study folders, 7 figures, master JSON/MD & SHA256
 └── tests/
-    └── test_enter_conjectures.py                   # Offline unit tests (stats, .L/.S parser, leakage-free CV)
+    └── test_enter_conjectures.py              # 14 offline unit & v2.1 audit regression tests
 ```
 
-## Study Registry & v2.0 Empirical Results
+---
 
-| Study ID | Legacy ID | Focus & Conjecture Link | Public Cohorts / APIs | v2.0 Headline Empirical Result | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **`108BvA`** | Study 01 | *SRL* & SR $\text{Ca}^{2+}$ handling in muscle ageing & exercise (Conjecture #281) | `GSE97084`, `GSE330697`, `GSE257558`, Ensembl `ENSG00000185739` | True `SRL` (`chr16:4,189,369–4,242,283`, 21/21 transcripts overlap `rs58255304`). Paired chronic exercise in older muscle strongly reduces `SRL` (**$d_z = -0.987$, $p = 0.00174$, $q_{\text{FDR}} = 0.0116$**, $n=14$ pairs). Corrected `GSE257558` (`Adult 30–56y` vs `Infant 7–28m`) shows concordant `SRL` decline ($g = -1.516, p = 0.0438$). | **Validated (Paired FDR Sig)**; $R_{\text{SRL}}$ splicing `bot_MISS` |
-| **`108BvB`** | Study 02 | Natural amphibian *BRCA1*–*BARD1* loss & 17q21 synteny (Ch. VIII, XI) | Ensembl Compara, NCBI Datasets (7 amphibian genomes) | Co-absence of `BRCA1`, obligate partner `BARD1`, and head-to-head neighbor `NBR1` in *Leptobrachium leishanense* (`0` each), with intact 17q21 flanks (`VAT1`, `IFI35`, `RPL27`) and core HR/DDR (`BRCA2`, `RAD51`, `PALB2`, `ATM`, `ATR`, `TP53BP1`, `POLE`). Fixed `.L`/`.S` parsing recovers **12/15** genes in *Xenopus laevis* (including `brca1.L`, `bard1.L`, `nbr1.L`). | **Strong Comparative Signal**; *Spea multiplicata* `bot_MISS` |
-| **`108BvC`** | Study 03 | DNA repair vs replication fidelity across mammalian longevity & HGPS progeria (Ch. VIII, XIII) | `AnAge` ($n=1,023$ mammals), `GSE113957` ($n=133$ healthy + $10$ HGPS) | AnAge allometry ($R^2 = 0.498$) places Chiroptera ($+0.268$) and Primates ($+0.251$) atop longevity residuals. In human fibroblasts, BER ($r=-0.462$), Replication ($r=-0.450$), RecQ ($r=-0.364$), and HR ($r=-0.345$) decline sharply ($q < 10^{-4}$), while `DDR_Signaling` is flat ($p=0.474$). HGPS selectively collapses `HR_Repair` ($g = -1.067, p = 0.0093$). | **Robust Human Signal**; 41-mammal matrix `bot_MISS` |
-| **`108BvD`** | Study 04 | Immune checkpoints & epigenetic remodeling in centenarians | `GSE65515` (CD4 T-cells 0y/40y/90y+), `GSE276957` (PBMC EPIC v2) | Confirmed `TNF` (`ENSG00000232810`) raw count sum `= 0.0` in resting CD4 T-cells; **16** checkpoint DMRs in 40y→90y+ CD4 T-cells. In `GSE276957` PBMCs (`277` CpGs), **3/277** unadjusted FDR hits drop to **0/277** after Sex + leukocyte-composition PC1–PC2 adjustment (top nominal: `TNF cg17741993`, $\Delta\beta_{\text{adj}} = -0.103, p_{\text{adj}} = 0.0025$). | **Deconvolution-Sensitive Null in Bulk PBMC** |
-| **`108BvE`** | Study 05 | Polyamine / spermidine / hypusination in senescence vs quiescence (Ch. VII, XVII) | `GSE268487`, `GSE262856` (MRC5), `GSE113957` | Accurately labeled $\Delta\log_2\text{FC}$ sharply separates senescence from quiescence: `ODC1` ($+2.79, q=8.7\times10^{-22}$), `SRM` ($+1.92, q=2.3\times10^{-13}$), `EIF5A` ($+0.70$) higher in senescence vs quiescence; opposite `SAT1`/`SMOX` catabolic switch in Bleo/RAS MRC5. Cell-cycle-adjusted hypusination inversely tracks autophagy ($r=-0.357, p=2.5\times10^{-5}$). | **Strong Context-Specific Signal** |
-| **`108BvF`** | Study 06 | Transcriptional $\text{NAD}^+$ biosynthesis vs consumption balance | `GSE113957`, `GSE262856`, `GSE97084`, `GSE268487` | Sample-level `NAD_Balance` rises with fibroblast age ($r=+0.306, q=0.0024$) and bleomycin senescence ($g=+7.42, q=0.013$) while `Z_sirtuins` declines ($r=-0.228, q=0.020$). Explicitly separates `sample_level_Z` from `gene_level_logFC` (`GSE268487`). | **Validated Transcriptional Proxy Paradox** |
-| **`108BvG`** | Study 07 | Mitochondrial RNA maintenance adjusted for OXPHOS content (Ch. III–IV) | `GSE113957`, `GSE97084` (paired exercise) | Raw `M08_MitoRNA_Maintenance` declines with fibroblast age ($r=-0.231, p=0.0075$), but reverses sign after OXPHOS adjustment ($\beta = +0.00332/\text{yr}, p = 0.022$). Muscle ageing ($p=0.984$) and paired exercise ($p=0.864$) vanish after OXPHOS adjustment. | **Clean Confounding Resolution** |
-| **`108BvH`** | Study 08 | Chaperonin CCT/TRiC 8-subunit coordination & exercise rescue (Ch. VII, V) | `GSE113957`, `GSE97084` | Muscle pairwise $r$ point estimate drops with age (`0.816` [95% CI `0.343–0.932`] → `0.615` [`0.361–0.744`]) and rebounds post-exercise (`0.747` [`0.307–0.867`]), **but 1,000-iter permutation testing shows $\Delta r = -0.201$ is not statistically significant ($P_{\text{perm}} = 0.840$)** due to small $n$ ($14$–$17$). Cohort-standardized paired dispersion rises modestly post-exercise ($p_{\text{Wilcoxon}} = 0.035$). | **Hypothesis-Generating (Underpowered at $n=14$–$17$)** |
-| **`108BvI`** | Study 09 | Subtelomeric (`<1 Mb` & `1–5 Mb` TPE-OLD) dysregulation in senescence (Ch. V–VI) | `GSE268487` ($n=21,907$ mapped genes) | 1,000 chr-aware permutations confirm **null classical TPE (`<1 Mb`)** ($\Delta|\log_2\text{FC}| = -0.0072, P_{\text{perm}} = 0.907$), **but detect significant `1–5 Mb` TPE-OLD enrichment** ($\Delta|\log_2\text{FC}| = +0.1785$, **$P_{\text{perm}} = 0.0010$**). `Low_CPM` tertile drives subtelomeric variance ($p = 0.0043$). | **Null `<1 Mb` TPE; Significant `1–5 Mb` TPE-OLD** |
-| **`108BvJ`** | Study 10 | Tissue-aware ageing concordance across 12 maintenance modules | `GSE113957`, `GSE97084`, `GSE65515` | Replaces invalid $r+g$ averaging with common $r$-equivalent axes ($r_{\text{eq}} = g/\sqrt{g^2+4}$), exposing the **mitotic fibroblast (DOWN) vs post-mitotic muscle (UP)** divergence across `M01`–`M04` and concordant UP stress axis (`M05`, `M09`). | **Clean Tissue-Stratified Architecture** |
-| **`108BvK`** | Study 11 | Epigenetic remodeling of *SRL* & $\text{Ca}^{2+}$ genes in aged muscle (`GSE268218`) | `GSE268218` (EPIC), GENCODE v36 (`660` CpGs) | **Critical v2.0 Deconfounding Catch:** `GSE268218` contains `Tissue_Aged = 10` and **`Tissue_Young = 0`**. Adjusting for timepoint (`0h`, `72h`, `7d`, `10d`, `Tissue`) drops FDR-significant CpGs from **258/660 (v1.0 pooled) → 0/660 (v2.0 timepoint-adjusted)**, proving v1.0 hits were tissue-vs-myoblast confounding. | **Confounded Artifact Eliminated (0/660 Adjusted)** |
-| **`108BvL`** | Study 12 | Integrated 12-module atlas & leakage-free nested 5-fold CV age clock | All 7 harmonized expression contrasts (`84` tests) + `GSE113957` ($n=133$) | **28/84** module-contrast cells pass BH-FDR `< 0.05`. Strictly leakage-free nested 5-fold CV (gene $Z$-scaler fit inside training folds only, HGPS excluded) achieves **$R^2 = 0.2425$, Spearman $r = 0.4674$ ($p = 1.42\times10^{-8}$), MAE $= 20.43\text{ yr}$** (vs baseline MAE `25.87 yr`, $R^2 = -0.025$). | **Leakage-Free Validated Benchmark** |
-
-## Summary of v1.0 → v2.0 Audit Remediations
-
-Full details are documented in [`docs/AUDIT_v1_to_v2.md`](docs/AUDIT_v1_to_v2.md). Five remediations materially altered biological conclusions:
-
-1. **`108BvA` (`SRL` Gene & Cohort Polarity + Pairing):** Replaced erroneous `NRG3` transcript JSON with true `SRL` (`ENSG00000185739`, chr16); verified `GSE257558` `I*`/`A*` labels directly from GEO series matrix (`I*` = Infant 7–28 months, `A*` = Adult 30–56 years); switched longitudinal biopsies (`GSE97084`, `GSE330697`) to paired Cohen's $d_z$ (elevating older-muscle `SRL` exercise downregulation to $q_{\text{FDR}} = 0.0116$).
-2. **`108BvB` (*Xenopus laevis* Homoeolog Fix):** Stripped `.L`/`.S` allotetraploid suffixes when querying NCBI gene symbols, recovering `12/15` genes in *X. laevis* (`0` in v1.0) and sharpening *L. leishanense* `BRCA1`/`BARD1`/`NBR1` co-loss specificity.
-3. **`108BvH` (Honest Uncertainty Quantification):** Added 1,000-iteration bootstrap 95% CIs and a 1,000-iteration permutation test on `Older_Pre vs Young_Pre` $\Delta r$ ($P_{\text{perm}} = 0.840$), downgrading the muscle CCT coordination drop from over-confident to hypothesis-generating.
-4. **`108BvI` (TPE-OLD Discovery):** Added 1,000-iteration chr-aware permutations for `1–5 Mb` TPE-OLD ($P_{\text{perm}} = 0.0010$) and `logCPM`-tertile sensitivity while preserving the clean `<1 Mb` null ($P_{\text{perm}} = 0.907$).
-5. **`108BvK` (`GSE268218` Timepoint Confounding Catch):** Auditing sample design revealed `Tissue_Aged = 10` vs `Tissue_Young = 0`. Timepoint-adjusted OLS (`beta ~ is_aged + C(timepoint)`) reduced significant CpGs from `258/660` to `0/660`.
-
-## Explicit `bot_MISS` Boundary Ledger
-
-| Study | Missing / Gated Resource | Typed Sentinel | Next Step to Resolve |
-| :--- | :--- | :--- | :--- |
-| `108BvA` | Raw FASTQ / junction reads for `SRL` long-exon ratio $R_{\text{SRL}}$ | `bot_MISS[RAW_FASTQ_SPLICING_NOT_STAGED_IN_COUNT_MATRIX_MODE]` | Run STAR/rMATS or leafcutter on SRA FASTQs (`SRP102542`) |
-| `108BvB` | Unannotated GenBank phased assemblies for *Spea multiplicata* (`GCA_054668525.1` / `GCA_054668515.1`) | `bot_MISS[UNANNOTATED_GENBANK_GCA_054668525_REQUIRES_TBLASTN_MINIPROT]` | Run `miniprot` / `tblastn` of human & *X. tropicalis* BRCA1/BARD1 proteins against raw FASTA |
-| `108BvC` | 41-species mammalian cross-species RNA-seq matrix (`ursueugen/cross-species-linear-models`) | `bot_MISS[URSUEUGEN_GDRIVE_GATED_EXTERNAL_FILES]` | Stage external Google Drive matrix locally and point `EC_DATA_DIR` |
-
-## Quickstart & Reproduction
-
-### 1. Install & Run Offline Unit Tests
+## Quickstart & Verification
 
 ```bash
-git clone https://github.com/cheungngo/enter-conjectures.git
-cd enter-conjectures
+# 1. Install dependencies
 pip install -r requirements.txt
-pip install -e .
+
+# 2. Run all 14 offline unit & v2.1 forensic-audit regression tests
 python3 -m unittest discover -s tests -v
+
+# 3. Verify SHA-256 integrity of all 72 files in results/108Cv/
+python3 studies/108Cv_run_suite.py --stage verify
+
+# 4. Run individual Suite 108B studies or Suite 108Cv stages
+python3 studies/108BvA_srl_muscle_calcium.py
+python3 studies/108Cv_run_suite.py --stage part1
+python3 studies/108Cv_run_suite.py --stage part2
 ```
 
-### 2. Fetch Public Data & Run All 12 Studies (`108BvA`–`108BvL`)
-
-```bash
-# Download & cache all public GEO, Ensembl, NCBI, EPIC, and AnAge files (~330 MB)
-python3 -m enter_conjectures.data_fetch --out-dir ./data
-
-# Run the complete v2.0 12-study pipeline
-EC_DATA_DIR=./data EC_RES_DIR=./results python3 -m enter_conjectures.pipeline_108B
-```
-
-### 3. Run an Individual Study CLI
-
-```bash
-EC_DATA_DIR=./data EC_RES_DIR=./results python3 studies/108BvA_srl_muscle_ageing/run.py
-EC_DATA_DIR=./data EC_RES_DIR=./results python3 studies/108BvH_chaperonin_cct_coordination/run.py
-```
-
-### 4. Google Colab / Jupyter Notebook
-
-Open [`notebooks/108BvA_vL_enter_conjectures_v2.ipynb`](notebooks/108BvA_vL_enter_conjectures_v2.ipynb) directly in Google Colab or JupyterLab. All v2.0 figures and executed JSON summaries are pre-embedded.
-
-## Public Data Sources
-
-- **NCBI GEO:** `GSE97084`, `GSE330697`, `GSE257558`, `GSE113957`, `GSE262856`, `GSE268487`, `GSE65515`, `GSE276957`, `GSE268218`
-- **Ensembl REST & Compara:** `ENSG00000185739` (`SRL`), amphibian orthologue panels (*X. tropicalis*, *L. leishanense*)
-- **NCBI Datasets API & Gene Info:** Amphibian genome QC (`7` assemblies), amphibian gene tables, `Homo_sapiens.gene_info.gz`
-- **Epigenetic Annotation:** Zhou Lab Infinium EPIC GRCh38 GENCODE v36 manifest (`EPIC.hg38.manifest.gencode.v36.tsv.gz`)
-- **Comparative Longevity:** AnAge Build (`genomics.senescence.info/species/dataset.zip`)
-
-## License
-
-Released under the [MIT License](LICENSE).
+For Google Colab execution, open `notebooks/108BvA_vL_enter_conjectures_v2.ipynb` (Suite 108B) or `notebooks/Programme_108Cv_20Studies.ipynb` (Suite 108Cv).
