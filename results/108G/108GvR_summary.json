@@ -1,0 +1,85 @@
+{
+  "study": "108GvR",
+  "status": "LIVE_COMPLETE",
+  "benchmarks": [
+    {
+      "modality": "Proteomics",
+      "cohort": "PXD011967_Muscle",
+      "feature_set": "Proteomics_PXD011967_AllModules",
+      "n_features": 15,
+      "task": "Chronological_Age_CV",
+      "n": 58,
+      "oof_r2": 0.3935461704953268,
+      "oof_mae": 12.779852487864424,
+      "oof_rho": 0.6786431510812521,
+      "oof_p": 4.790402792069382e-09
+    },
+    {
+      "modality": "Proteomics",
+      "cohort": "PXD011967_Muscle",
+      "feature_set": "Proteomics_PXD011967_A08_NuclearPore_Only",
+      "n_features": 2,
+      "task": "Chronological_Age_CV",
+      "n": 58,
+      "oof_r2": 0.38282852730992545,
+      "oof_mae": 13.323091922379106,
+      "oof_rho": 0.6874483019776472,
+      "oof_p": 2.5172813070420944e-09
+    },
+    {
+      "modality": "Proteomics",
+      "cohort": "PXD011967_Muscle",
+      "feature_set": "Proteomics_PXD011967_A16_OXPHOS_Only",
+      "n_features": 1,
+      "task": "Chronological_Age_CV",
+      "n": 58,
+      "oof_r2": -0.010416330822315523,
+      "oof_mae": 17.696863277968887,
+      "oof_rho": -0.12952192245151872,
+      "oof_p": 0.33253199864195293
+    },
+    {
+      "modality": "Proteomics",
+      "cohort": "PXD011967_Muscle",
+      "feature_set": "Proteomics_PXD011967_A08_plus_A16",
+      "n_features": 3,
+      "task": "Chronological_Age_CV",
+      "n": 58,
+      "oof_r2": 0.34460513078856125,
+      "oof_mae": 13.684467895059749,
+      "oof_rho": 0.6821836837843479,
+      "oof_p": 3.7082481885181997e-09
+    },
+    {
+      "modality": "Blood_DNAm_450K",
+      "cohort": "GSE30870_Cen_vs_NB",
+      "feature_set": "DNAm_200_Bg_CpGs",
+      "n_features": 200,
+      "task": "Centenarian_vs_Newborn_CV",
+      "n": 40,
+      "oof_auc": 1.0,
+      "mean_fold_auc": 1.0
+    },
+    {
+      "modality": "Proteomics",
+      "cohort": "PXD021652_MasterAthletes_108FvR",
+      "feature_set": "Nuclear_Lamina_Pore",
+      "n_features": 2,
+      "task": "MasterAthlete_vs_NonAthlete_CV",
+      "n": 24,
+      "oof_auc": 0.826,
+      "mean_fold_auc": 0.822
+    },
+    {
+      "modality": "Bulk_RNAseq",
+      "cohort": "GSE113957_to_GSE226189_108DvS",
+      "feature_set": "D2_RawMean_ZeroShot",
+      "n_features": 30,
+      "task": "ZeroShot_External_Age",
+      "n": 80,
+      "oof_r2": -11.62,
+      "oof_mae": 61.8,
+      "oof_rho": 0.117
+    }
+  ]
+}
