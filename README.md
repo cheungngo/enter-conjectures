@@ -1,4 +1,64 @@
-# Programme EC-2026 (`cheungngo/enter-conjectures`) — v6.0.0
+# Programme EC-2026 (`cheungngo/enter-conjectures`) — v7.0.0
+
+> **Molecular Resilience Atlas 7.0 — 146 studies across 8 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`, `083D`)**  
+> **Governance**: ENTER-SIS 4.2 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `BAR_INCREMENT=0` · `bot_MISS != 0.0`)  
+> **Release**: `v7.0.0` (upgraded from `v6.0.0` / 138 studies across 7 suites; integrates the 8-study **Suite `083D`** three-arm oral healthspan framework with **291/291** passing deterministic unit tests, 6 forensic upgrades `D1`–`D6` in [`docs/AUDIT_083D_v7.md`](docs/AUDIT_083D_v7.md), strict RFC 8259 JSON, full SHA-256 provenance, and **49/49** `pytest` verification)
+
+## Programme EC-2026 Architecture (146 Empirical Studies, 8 Suites)
+
+| Suite | Studies | Scope & Primary Empirical Focus | Notebook / Runner |
+| :--- | :---: | :--- | :--- |
+| **108B** (`108BvA`–`108BvL`) | 15 | Core Claude Conjecture stress-tests (SRL, BRCA1, polyamines, NAD+, CCT, TPE-OLD) | `notebooks/108BvA_vL_enter_conjectures_v2.ipynb` |
+| **108Cv** (`108CvA`–`108CvN`) | 14 | Centenarian epigenomics, EPICv2 DNAm, multi-cohort replication | `notebooks/Programme_108Cv_20Studies.ipynb` |
+| **108Dv** (`108DvA`–`108DvW`) | 23 | GTEx v8 49-tissue atlas, centenarian remediation (`108DvQ`), zero-shot clock audit (`108DvS`) | `notebooks/Programme_108Dv_20Studies.ipynb` |
+| **108F** (`108FvA`–`108FvT`) | 20 | Mechanistic follow-up, drug-target prioritization, Molecular Resilience Atlas 3.2 | `notebooks/Programme_108F_20Studies.ipynb` |
+| **108Ev** (`108EvA`–`108EvT`) | 20 | 23 live GEO cohorts, 70,394-nuclei snRNA-seq (`GSE167186`), 3D Hi-C (`GSE133292`), Atlas 4.0 | `notebooks/Programme_108Ev_20Studies.ipynb` |
+| **108Hv** (`108HvA`–`108HvZ`) | 26 | Muscle proteomics (`PXD011967`/`PXD021652`), SRL isoforms, sex×age, MASTERS/MILES metformin TOST, 5-ancestry sarcopenia meta, Ribo-seq hypusine KO, 25 kb Hi-C CALDER2, Open Targets v4 drug map, Atlas 5.0 | `notebooks/Programme_108Hv_26Studies.ipynb` |
+| **108G** (`108GvA`–`108GvT`) | 20 | Proteome-vs-MACA (152,403 cells) & Tabula Sapiens v2 (45,987 cells) `A08` origin, pure-Python `.tbi` cis-eQTL MR (204 tests) & Wakefield coloc (100 loci), NMN & CR vs RT RCTs, LINCS × DrugAge, Centenarian 450K (`GSE30870`), 3-layer SOCE, 199-species `BRCA1`, cohort-calibrated LOCO-CV, Atlas 6.0 | `notebooks/Programme_108G_20Studies.ipynb` / `studies/108G_run_suite.py` |
+| **083D** (`083DvA`–`083DvH`) | **8** | **Frontiers in Aging (2026) Three-Arm Oral Healthspan Framework: causal fine-mapping & 7q22.3 `CCDC71L` (`083DvA`), EUR–EAS replication (`083DvB`), GLP-1R/GSIS MR (`083DvC`), SEA-AD single-cell/spatial (`083DvD`), LINCS L1000 BING 12,328-gene dual-backfire & NNLS synergy (`083DvE`), GTEx v8 17,382-sample MitoCarta 3.0 / SenMayo / OXPHOS–GSH flux (`083DvF`), OpenFDA FAERS/CAERS/SPL + CT.gov v2 + DDInter + Norén $\Omega$ DDI (`083DvG`), Multivariable LDSC / 4-trait CFA / Cholesky GWAS-by-Subtraction (`083DvH`), Atlas 7.0** | `notebooks/Programme_083D_8Studies.ipynb` / `studies/083D_run_suite.py` |
+
+## What's New in v7.0.0 — Suite `083D` (`083DvA`–`083DvH`, 8 Empirical Studies, 291 Unit Tests)
+
+### Forensic Audit & Pipeline Upgrades (`D1`–`D6`, see [`docs/AUDIT_083D_v7.md`](docs/AUDIT_083D_v7.md))
+
+| Fix ID | Target | Issue Identified in Raw Archive | v7.0.0 Upgraded Outcome |
+| :--- | :--- | :--- | :--- |
+| **D1** | All 8 scripts & 3 JSONs | 32 invalid bare `NaN` tokens across 3 JSONs (`083DvF`/`083DvG` handoffs & manifest); 94 `json.dump`/`dumps` calls lacked `allow_nan=False`. | Injected recursive `_enter_sanitize_json()` + strict RFC 8259 wrappers (`allow_nan=False`) across all 8 pipelines, sanitized all attached JSONs, and generated `SHA256_MANIFEST_083D.json` (**64 hashed files**). |
+| **D2** | `083DvF` Aim 4 | Requiring $\ge 21$ young donors (`20–39`) silently dropped all 13 GTEx `Brain - *` (`CNS_Brain`) tissues, leaving `CNS_Mean_Delta_Z` 100% `NaN`. | Added `min_samples` override to `regularized_partial_corr_matrix()` (`min_samples=10` ridge-stabilized for `CNS_Brain`), added `N_CNS_Tissues_Meta` / `N_Peripheral_Tissues_Meta`, and added deterministic unit test **`T37`** (`37/37` PASS). |
+| **D3** | `083DvG` | Unauthenticated VM rerun hit 25 OpenFDA HTTP 429 rate limits on `--unstratified-ps` (leaving `DX1`/`DX2`/`DX5` `NaN`), while Drive baseline `v5.0` passed 10/10 ledgers and `v5.1` upgraded CT.gov v2. | Added HTTP 429 `Retry-After` backoff in `study_083DvG.py` and published `083DvG_v5_reconciled_summary.json` linking the 10/10 PASS baseline True-PS audit (`AllRoles=41`, `TruePS=13`, `collapsed=17`, `6/6 DX clean`) with the verified `v5.1` CT.gov v2 delta (`unique_numAtRisk: 22,057 → 21,865`). |
+| **D4** | All 8 scripts & summaries | Hardcoded personal `/content/drive/MyDrive/Dr Uccello/00_Studies` paths and unguarded `.extract()` calls in `083DvB`–`083DvG`. | Scrubbed personal paths to portable `Path.cwd() / "00_Studies"` (retaining `ENTER_STUDIES_ROOT` override) and added Python 3.14-safe `_enter_safe_tar_extract(..., filter="data")` across all 8 pipelines. |
+| **D5** | `results/083D/figures/` | 29 live empirical CSVs (`083DvF` + `083DvG`) had zero visualization figures. | Generated 2 publication-grade 300-DPI figures directly from the live CSV tables. |
+| **D6** | `suite_083d/`, CLI & Notebook | Non-importable digit-prefixed script names (`083DvA.py`) and monolithic 1.36 MB raw-script notebook. | Packaged as importable `src/enter_conjectures/suite_083d/study_083DvA.py`–`study_083DvH.py`, added `studies/083D_run_suite.py`, and built clean compilable `notebooks/Programme_083D_8Studies.ipynb`. |
+
+### Suite `083D` Publication Figures
+
+![Fig 1: 083DvF MitoCarta 3.0, SenMayo Trajectories, OXPHOS-GSH Flux & Pareto](results/083D/figures/Fig1_083DvF_MitoCarta_SenMayo_Flux_And_Pareto.png)
+![Fig 2: 083DvG Pharmacovigilance Bystander Collapse, Norén Omega DDI & CT.gov v2](results/083D/figures/Fig2_083DvG_Pharmacovigilance_DDI_And_CTgov_Safety.png)
+
+### Complete 8-Study `083D` Empirical & Verification Ledger (`083DvA`–`083DvH`)
+
+| Study | Version | Unit Tests | Scope & Live Empirical Outcome (`v7.0.0`) |
+| :--- | :--- | :---: | :--- |
+| **083DvA** | `v6.1` | 24/24 | Causal fine-mapping, 7q22.3 `rs12705390` / `CCDC71L` deep causal battery, SMR-HEIDI & multi-GWAS HyPrColoc (Colab-bound multi-GB GWAS/LD; Python 3.14 tarfile + strict JSON upgraded). |
+| **083DvB** | `v4.1` | 24/24 | EUR–EAS trans-ancestry replication & polygenic geometry of three-arm longevity targets (raw docstring + portable paths + strict JSON upgraded). |
+| **083DvC** | `v3.3` | 27/27 | GLP-1R / GSIS cis-MR & cardiometabolic target triangulation (portable `ENTER_STUDIES_ROOT` + strict JSON upgraded). |
+| **083DvD** | `v5.1` | 42/42 | SEA-AD single-cell & spatial deconvolution of three-arm targets (portable `ENTER_STUDIES_ROOT` + strict JSON upgraded). |
+| **083DvE** | `v5.1` | 45/45 | Live LINCS L1000 BING 12,328-gene (`GSE70138`, 250 Level-5 sigs, 6/6 SigCom OK) dual-backfire & NNLS synergy audit: **13/18** guarded rows across CGR v2 excitotoxic/pruning & Stratum barrier axes, **4/4** DX controls clean. |
+| **083DvF** | `v4.1` + D2 | **37/37** | Live GTEx v8 (`340 genes × 17,382 samples`, 54 tissues, 7/7 Ledgers PASS): **`SUPPORTED_CNS_ANCHORED_OXPHOS_GSH_COUPLING`** (All-tissue OXPHOS–GSH $\rho = +0.388, P = 0.00535, n=50$ vs Peripheral $\rho = +0.019, P = 0.912$); 49-tissue SenMayo audit (`29` flat/spared, `15` bimodal noise, `3` linear drift, `1` true late-life SASP inflection, `1` Hardy ischemia artifact); Fix D2 resolves Aim 4 `CNS_Brain` drop. |
+| **083DvG** | `v5.1` + D3 | 44/44 | Live OpenFDA FAERS/CAERS/SPL + CT.gov v2 + DDInter: **`WITHIN_ARM_DDI_SIGNAL_REQUIRES_PK_GUARD`** (max Norén $\Omega_{025} = +0.383$, 1 supra-additive DDI, 1 borderline watch). Baseline `v5.0` True-PS (10/10 PASS, 6/6 DX clean) collapses **17/41** bystander signals; `v5.1` CT.gov v2 recovers `Arm2_NMN` `NCT04571008` ($N=56$, 6 GI AEs) & excludes off-target `Cotadutide` `NCT04515849` (`unique_numAtRisk`: `22,057 → 21,865`). |
+| **083DvH** | `v5.1` | 48/48 | Live Multivariable LDSC (`1,023,577` HM3 SNPs across 9 GWAS), 4-trait standardized-$R_g$ CFA (`CFI = 0.985, SRMR = 0.095`), & Cholesky GWAS-by-Subtraction (10/10 Ledgers PASS, 6/6 DX clean): **`SUPPORTED_RESIDUAL_DISEASE_INDEPENDENT_AGING_LOADING`** (Global `Prop_DP = 0.651 ± 0.063`, `Prop_DI = 0.349`, 4-trait CFA `Prop_DP = 0.746`). |
+
+### Quick Start (`v7.0.0`)
+
+```bash
+PYTHONPATH=src pytest -v
+python3 studies/083D_run_suite.py summary
+python3 studies/083D_run_suite.py test
+```
+
+---
+
+## Previous Release Archive — v6.0.0 (`Suite 108G`, Molecular Resilience Atlas 6.0)
 
 > **Molecular Resilience Atlas 6.0 — 138 studies across 7 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`)**  
 > **Governance**: ENTER-SIS 4.2 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `bot_MISS != 0.0`)  

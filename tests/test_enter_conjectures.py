@@ -346,8 +346,8 @@ class TestSuite108EvV4(unittest.TestCase):
 
     def test_v4_01_version_and_suites_registry(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "6.0.0")
-        self.assertEqual(enter_conjectures.__suites__, ("108B", "108Cv", "108Dv", "108F", "108Ev", "108Hv", "108G"))
+        self.assertEqual(enter_conjectures.__version__, "7.0.0")
+        self.assertEqual(enter_conjectures.__suites__, ("108B", "108Cv", "108Dv", "108F", "108Ev", "108Hv", "108G", "083D"))
 
     def test_v4_02_cli_summary_runs_cleanly(self):
         import subprocess
@@ -431,9 +431,9 @@ class TestSuite108HvV5(unittest.TestCase):
 
     def test_v5_01_version_and_26_study_artifacts(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "6.0.0")
+        self.assertEqual(enter_conjectures.__version__, "7.0.0")
         pp = (self.ROOT / "pyproject.toml").read_text()
-        self.assertIn('version = "6.0.0"', pp)
+        self.assertIn('version = "7.0.0"', pp)
         summary = json.loads((self.RES_108HV / "MASTER_SUMMARY_108Hv.json").read_text())
         self.assertEqual(summary["n_studies_executed"], 26)
         self.assertEqual(summary["governance"], "ENTER-SIS 4.2")
@@ -499,10 +499,10 @@ class TestSuite108Gv6(unittest.TestCase):
 
     def test_v6_01_version_strict_json_and_20_study_artifacts(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "6.0.0")
+        self.assertEqual(enter_conjectures.__version__, "7.0.0")
         self.assertIn("108G", enter_conjectures.__suites__)
         pp = (self.ROOT / "pyproject.toml").read_text()
-        self.assertIn('version = "6.0.0"', pp)
+        self.assertIn('version = "7.0.0"', pp)
         for c in range(ord("A"), ord("T") + 1):
             sid = f"108Gv{chr(c)}"
             jp = self.RES_108G / f"{sid}_summary.json"
@@ -571,6 +571,82 @@ class TestSuite108Gv6(unittest.TestCase):
             self.assertIn(fig, readme)
             self.assertTrue((self.ROOT / fig).exists(), f"Missing 108G figure: {fig}")
         self.assertTrue((self.ROOT / "docs" / "AUDIT_108G_v6.md").exists())
+
+
+class TestSuite083Dv7(unittest.TestCase):
+    """v7.0.0 verification suite for Suite 083D (8 studies, 146 total studies, Fixes D1-D6, ENTER-SIS 4.2)."""
+
+    ROOT = Path(__file__).resolve().parents[1]
+    RES_083D = ROOT / "results" / "083D"
+    SRC_083D = ROOT / "src" / "enter_conjectures" / "suite_083d"
+
+    def test_v7_01_version_strict_json_and_manifest(self):
+        import enter_conjectures
+        self.assertEqual(enter_conjectures.__version__, "7.0.0")
+        self.assertIn("083D", enter_conjectures.__suites__)
+        pp = (self.ROOT / "pyproject.toml").read_text()
+        self.assertIn('version = "7.0.0"', pp)
+        # Fix D1: Every JSON in results/083D is strict RFC 8259 (no bare NaN/Infinity)
+        jfiles = list(self.RES_083D.rglob("*.json"))
+        self.assertGreaterEqual(len(jfiles), 6)
+        for jp in jfiles:
+            raw = jp.read_text()
+            self.assertNotIn(": NaN", raw, f"Fix D1 violation: bare NaN in {jp}")
+            json.loads(raw, parse_constant=lambda x: (_ for _ in ()).throw(ValueError(x)))
+        sha = json.loads((self.RES_083D / "SHA256_MANIFEST_083D.json").read_text())
+        self.assertGreaterEqual(sha["n_files"], 60)
+
+    def test_v7_02_forensic_fixes_d2_d3_d4(self):
+        # Fix D2: 083DvF ridge-stabilized CNS_Brain min_samples & T37 present
+        f_code = (self.SRC_083D / "study_083DvF.py").read_text()
+        self.assertIn("min_samples: Optional[int] = None", f_code)
+        self.assertIn("N_CNS_Tissues_Meta", f_code)
+        self.assertIn("T37 (v7.0.0 Fix D2)", f_code)
+
+        # Fix D3: 083DvG reconciled summary & 429 Retry-After backoff
+        rec_g = json.loads((self.RES_083D / "083DvG_v5_reconciled_summary.json").read_text())
+        self.assertEqual(rec_g["drive_baseline_v5_0_true_ps_audit"]["ledgers_passed"], "10/10")
+        self.assertEqual(rec_g["live_vm_rerun_v5_1_ctgov_upgrade"]["arm2_nmn_recovered_nct"], "NCT04571008")
+        self.assertEqual(rec_g["live_vm_rerun_v5_1_ctgov_upgrade"]["unique_num_at_risk_after"], 21865)
+
+        # Fix D4: Zero personal Dr Uccello paths & strict JSON helper in all 8 pipelines
+        for c in "ABCDEFGH":
+            py = self.SRC_083D / f"study_083Dv{c}.py"
+            self.assertTrue(py.exists(), f"Missing {py}")
+            code = py.read_text()
+            self.assertNotIn("Dr Uccello", code, f"Personal path leaked in {py.name}")
+            self.assertIn("_enter_json_dump_strict", code)
+            self.assertIn("_enter_safe_tar_extract", code)
+            compile(code, py.name, "exec")
+
+    def test_v7_03_fix_d6_notebook_and_cli_runner(self):
+        import subprocess
+        nb = json.loads((self.ROOT / "notebooks" / "Programme_083D_8Studies.ipynb").read_text())
+        self.assertGreaterEqual(len(nb["cells"]), 6)
+        for i, cell in enumerate(nb["cells"]):
+            if cell["cell_type"] == "code":
+                src = "".join(cell["source"])
+                compile(src, f"083d_cell_{i}.py", "exec")
+                self.assertNotIn("Dr Uccello", src)
+                self.assertNotIn("/working_dir/", src)
+        proc = subprocess.run(
+            [sys.executable, str(self.ROOT / "studies" / "083D_run_suite.py"), "summary"],
+            capture_output=True, text=True, check=True,
+        )
+        self.assertIn("Suite 083D v7.0.0", proc.stdout)
+        self.assertIn("291 unit tests", proc.stdout)
+
+    def test_v7_04_readme_figures_and_audit_doc(self):
+        readme = (self.ROOT / "README.md").read_text()
+        self.assertIn("Molecular Resilience Atlas 7.0", readme)
+        self.assertIn("146 studies across 8 suites", readme)
+        for fig in (
+            "results/083D/figures/Fig1_083DvF_MitoCarta_SenMayo_Flux_And_Pareto.png",
+            "results/083D/figures/Fig2_083DvG_Pharmacovigilance_DDI_And_CTgov_Safety.png",
+        ):
+            self.assertIn(fig, readme)
+            self.assertTrue((self.ROOT / fig).exists(), f"Missing 083D figure: {fig}")
+        self.assertTrue((self.ROOT / "docs" / "AUDIT_083D_v7.md").exists())
 
 if __name__ == "__main__":
     unittest.main()
