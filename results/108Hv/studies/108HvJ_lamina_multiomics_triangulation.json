@@ -1,0 +1,132 @@
+{
+  "study_id": "108HvJ",
+  "title": "Nuclear Lamina (A08) Multi-Omics Triangulation: Proteome vs Transcriptome",
+  "governance": "ENTER-SIS 4.2",
+  "proteome_PXD011967_age": {
+    "n": 58,
+    "modules": {
+      "A08_Nuclear_Lamina_NPC": {
+        "n_genes": 19,
+        "spearman_r": 0.6428375899186382,
+        "spearman_p": 5.3043052116830365e-08,
+        "beta_per_dec": {
+          "beta": 0.18038715831364202,
+          "se": 0.030984848735653214,
+          "t": 5.821785991360243,
+          "p": 2.9580739598291797e-07
+        }
+      },
+      "A16_OXPHOS_Mito": {
+        "n_genes": 18,
+        "spearman_r": -0.010775534313770277,
+        "spearman_p": 0.9360146559231485,
+        "beta_per_dec": {
+          "beta": -0.017312826471809442,
+          "se": 0.06274159849454287,
+          "t": -0.27593856208995493,
+          "p": 0.7836110161130952
+        }
+      },
+      "CCT_Chaperonin_NegCtrl": {
+        "n_genes": 8,
+        "spearman_r": 0.101505533235716,
+        "spearman_p": 0.4483454375308792,
+        "beta_per_dec": {
+          "beta": 0.049821653820181444,
+          "se": 0.06810222888215184,
+          "t": 0.7315715599616542,
+          "p": 0.46748054227312186
+        }
+      }
+    }
+  },
+  "transcriptome_GSE164471_age": {
+    "n": 53,
+    "modules": {
+      "A08_Nuclear_Lamina_NPC": {
+        "n_genes": 19,
+        "spearman_r": 0.1820530858916186,
+        "spearman_p": 0.19199610004691914,
+        "beta_per_dec": {
+          "beta": 0.06877276252071443,
+          "se": 0.04210485244826176,
+          "t": 1.633369042326465,
+          "p": 0.10855071118904318
+        }
+      },
+      "A16_OXPHOS_Mito": {
+        "n_genes": 17,
+        "spearman_r": -0.18164950999737867,
+        "spearman_p": 0.19300002492029933,
+        "beta_per_dec": {
+          "beta": -0.03961294635246985,
+          "se": 0.048011554475656214,
+          "t": -0.8250711060096003,
+          "p": 0.4131738465173881
+        }
+      },
+      "CCT_Chaperonin_NegCtrl": {
+        "n_genes": 8,
+        "spearman_r": -0.1703090273692375,
+        "spearman_p": 0.2227552447724237,
+        "beta_per_dec": {
+          "beta": -0.044316976939910845,
+          "se": 0.06187215978104022,
+          "t": -0.7162668492055955,
+          "p": 0.47709374002676164
+        }
+      }
+    }
+  },
+  "transcriptome_GSE97084_age": {
+    "n": 0,
+    "modules": {}
+  },
+  "gene_level_concordance": {
+    "A08_Nuclear_Lamina_NPC": {
+      "n_shared_genes": 19,
+      "mean_prot_r": 0.35881065725536015,
+      "mean_rna_r": 0.10807125222648334,
+      "prot_rna_spearman_r": 0.30701754385964913,
+      "prot_rna_p": 0.20105403233018002,
+      "sign_concordance_frac": 0.9473684210526315
+    },
+    "A16_OXPHOS_Mito": {
+      "n_shared_genes": 15,
+      "mean_prot_r": 0.0034150369337262445,
+      "mean_rna_r": -0.0853563016317387,
+      "prot_rna_spearman_r": -0.014285714285714282,
+      "prot_rna_p": 0.9596997645989476,
+      "sign_concordance_frac": 0.5333333333333333
+    },
+    "CCT_Chaperonin_NegCtrl": {
+      "n_shared_genes": 8,
+      "mean_prot_r": 0.10403031675689842,
+      "mean_rna_r": -0.1166182993392969,
+      "prot_rna_spearman_r": 0.2380952380952381,
+      "prot_rna_p": 0.5701563208157683,
+      "sign_concordance_frac": 0.0
+    }
+  },
+  "proteome_PXD021652_MasterAthletes": {
+    "A08_Nuclear_Lamina_NPC": {
+      "n_proteins": 19,
+      "mean_log2FC_MA_vs_NA": -0.056674152105263165,
+      "t": -5.3421013377230215,
+      "p": 4.45458374223439e-05
+    },
+    "A16_OXPHOS_Mito": {
+      "n_proteins": 15,
+      "mean_log2FC_MA_vs_NA": 0.20535329286666668,
+      "t": 9.991348441404957,
+      "p": 9.442072184636434e-08
+    },
+    "CCT_Chaperonin_NegCtrl": {
+      "n_proteins": 8,
+      "mean_log2FC_MA_vs_NA": -0.008361909125,
+      "t": -1.264283377177393,
+      "p": 0.2465962491478258
+    }
+  },
+  "verdict": "PXD011967 proteome (n=58): A08 r=0.643 (p=5.3e-08), A16 OXPHOS positive control r=-0.011 (p=0.936), CCT negative control r=0.102 (p=0.448)."
+}

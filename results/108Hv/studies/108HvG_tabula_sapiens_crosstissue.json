@@ -1,0 +1,52 @@
+{
+  "study_id": "108HvG",
+  "title": "Tabula Sapiens Cross-Tissue Ageing Audit & Staged Multi-Tissue ENTER Synthesis",
+  "governance": "ENTER-SIS 4.2",
+  "tabula_sapiens_api_audit": {
+    "collection_name": "Tabula Sapiens",
+    "n_datasets": 35,
+    "total_cells": 3408625,
+    "n_tissues": 75,
+    "sample_tissues": [
+      "abdominal aorta",
+      "adipose tissue",
+      "anterior part of tongue",
+      "anterior segment of eyeball",
+      "aorta",
+      "ascending colon",
+      "bladder organ",
+      "blood",
+      "bone marrow",
+      "brown adipose tissue",
+      "buccal mucosa",
+      "cardiac atrium",
+      "cardiac ventricle",
+      "chorioretinal region",
+      "conjunctiva"
+    ],
+    "n_h5ad_assets": 35,
+    "total_h5ad_gb": 126.44,
+    "max_single_h5ad_gb": 41.92
+  },
+  "staged_multi_tissue_anchor_synthesis": {
+    "Muscle_RNA_GSE164471": {
+      "A08_Nuclear_Lamina_NPC": 0.05696833429689105,
+      "A16_OXPHOS_Mito": 0.0043715800323200354,
+      "CCT_Chaperonin_NegCtrl": -0.014054070267117334
+    },
+    "Fibroblast_RNA_GSE113957": {
+      "A08_Nuclear_Lamina_NPC": -0.26090518583712735,
+      "A16_OXPHOS_Mito": -0.42024329238266117,
+      "CCT_Chaperonin_NegCtrl": -0.32841191758274896
+    },
+    "CD4_Tcell_RNA_GSE65515": {
+      "A08_Nuclear_Lamina_NPC": -0.15811388300841894,
+      "A16_OXPHOS_Mito": -0.26352313834736496,
+      "CCT_Chaperonin_NegCtrl": -0.5797509043642028
+    }
+  },
+  "bot_miss": [
+    "bot_MISS[TABULA_SAPIENS_MULTI_GB_H5AD]: Tabula Sapiens CELLxGENE collection (35 datasets, 3,408,625 cells, total H5AD assets = 126.4 GB, max single H5AD = 41.9 GB) exceeds sandbox 3 GB disk limit; live CELLxGENE API inventory and staged multi-tissue cohort synthesis (muscle, fibroblasts, CD4+ T cells) are reported."
+  ],
+  "verdict": "Tabula Sapiens CELLxGENE live API confirms 35 datasets (3,408,625 cells across 75 tissues; 126.4 GB total H5AD -> logged as bot_MISS for full donor-pseudobulk download); staged multi-tissue anchor synthesis cross-checks A08, A16, and CCT across muscle, dermal fibroblasts, and purified CD4+ T cells."
+}

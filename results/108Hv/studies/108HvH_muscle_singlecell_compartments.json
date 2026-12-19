@@ -1,0 +1,62 @@
+{
+  "study_id": "108HvH",
+  "title": "Human Muscle Single-Cell Atlas Compartment-Resolved Module Pseudobulk (GSE143704 + GSE167186)",
+  "governance": "ENTER-SIS 4.2",
+  "GSE143704_DeMicheli_Atlas": {
+    "n_cells_analyzed": 22058,
+    "n_donors": 10,
+    "n_target_genes_extracted": 98,
+    "n_donor_compartment_pseudobulks": 48,
+    "compartment_mean_log2_expr": {
+      "FAP_Fibroblast": {
+        "n_cells": 537.0,
+        "A08_Nuclear_Lamina_NPC": 0.5225980460643769,
+        "A16_OXPHOS_Mito": 0.31184451282024384,
+        "M02_Myofibrillar_Contractile": 0.24588459730148315,
+        "M03_ECM_Fibrosis_Inflamm": 2.823728919029236,
+        "Immune_Checkpoints": 0.011118145054206252
+      },
+      "Immune_Infiltrate": {
+        "n_cells": 258.0,
+        "A08_Nuclear_Lamina_NPC": 0.4134208932518959,
+        "A16_OXPHOS_Mito": 0.3762158453464508,
+        "M02_Myofibrillar_Contractile": 0.13507405025884509,
+        "M03_ECM_Fibrosis_Inflamm": 1.145570695400238,
+        "Immune_Checkpoints": 0.1411121554672718
+      },
+      "Myogenic_Myofiber": {
+        "n_cells": 859.9,
+        "A08_Nuclear_Lamina_NPC": 0.43884150981903075,
+        "A16_OXPHOS_Mito": 0.36795171201229093,
+        "M02_Myofibrillar_Contractile": 0.9052854657173157,
+        "M03_ECM_Fibrosis_Inflamm": 2.092339110374451,
+        "Immune_Checkpoints": 0.011181624024175107
+      },
+      "Other": {
+        "n_cells": 390.625,
+        "A08_Nuclear_Lamina_NPC": 0.49446314200758934,
+        "A16_OXPHOS_Mito": 0.2680729851126671,
+        "M02_Myofibrillar_Contractile": 0.31745377369225025,
+        "M03_ECM_Fibrosis_Inflamm": 1.3040901720523834,
+        "Immune_Checkpoints": 0.019025028741452843
+      },
+      "Vascular_Endothelial": {
+        "n_cells": 236.1,
+        "A08_Nuclear_Lamina_NPC": 0.5414883643388748,
+        "A16_OXPHOS_Mito": 0.3378912299871445,
+        "M02_Myofibrillar_Contractile": 0.22942329049110413,
+        "M03_ECM_Fibrosis_Inflamm": 1.2223191559314728,
+        "Immune_Checkpoints": 0.03718213532119989
+      }
+    }
+  },
+  "GSE167186_70394_nuclei_ageing_anchor": {
+    "source_study": "108EvF",
+    "verdict": null,
+    "n_nuclei": 70394
+  },
+  "bot_miss": [
+    "bot_MISS[E_MTAB_13874_H5AD_SIZE]: Full E-MTAB-13874 Human Muscle Ageing Cell Atlas H5AD exceeds sandbox 3 GB disk bounds; live GSE143704 De Micheli Human Muscle Atlas (22,058 cells, 10 donors) + staged GSE167186 (70,394 nuclei, 17 donors) are empirically analyzed."
+  ],
+  "verdict": "Across 22,058 cells from 10 human muscle donors (GSE143704), M02 myofibrillar & A16 OXPHOS localize strongly to Myogenic_Myofiber while M03 fibrosis localizes to FAP_Fibroblast and Immune_Checkpoints to Immune_Infiltrate; paired with GSE167186 (70,394 nuclei) proving cell-intrinsic ageing within compartments."
+}

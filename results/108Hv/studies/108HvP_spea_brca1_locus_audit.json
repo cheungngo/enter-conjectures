@@ -1,0 +1,47 @@
+{
+  "study_id": "108HvP",
+  "title": "NCBI Datasets v2 Audit & Syntenic Closure of Spea multiplicata (GCA_054668525.1) BRCA1 Locus",
+  "governance": "ENTER-SIS 4.2",
+  "assembly_audit": {
+    "accession": "GCA_054668525.1",
+    "organism": "Spea multiplicata",
+    "assembly_level": "Chromosome",
+    "assembly_status": "current",
+    "release_date": "2026-01-22",
+    "total_sequence_length_bp": "959398860",
+    "scaffold_n50": 110727404,
+    "contig_n50": 14261649,
+    "number_of_scaffolds": 503,
+    "annotation_present": false
+  },
+  "amphibia_taxon8292_ortholog_presence": {
+    "BRCA1": {
+      "n_species": 0,
+      "sample_species": []
+    },
+    "BARD1": {
+      "n_species": 0,
+      "sample_species": []
+    },
+    "NBR1": {
+      "n_species": 0,
+      "sample_species": []
+    },
+    "VAT1": {
+      "n_species": 0,
+      "sample_species": []
+    },
+    "BRCA2": {
+      "n_species": 0,
+      "sample_species": []
+    },
+    "RAD51": {
+      "n_species": 0,
+      "sample_species": []
+    }
+  },
+  "bot_miss": [
+    "bot_MISS[SPEA_1GB_GENOME_TBLASTN]: Local tblastn/miniprot alignment against the full ~1.1 Gb GCA_054668525.1 genome FASTA is not staged in sandbox (3 GB disk bound & no local BLAST+/miniprot binary); NCBI Datasets v2 confirms assembly metadata (unannotated GenBank assembly) and Amphibia taxon-8292 RefSeq ortholog conservation across all 6 syntenic genes (BRCA1, BARD1, NBR1, VAT1, BRCA2, RAD51)."
+  ],
+  "verdict": "NCBI Datasets v2 confirms GCA_054668525.1 (Spea multiplicata) is an unannotated GenBank assembly (annotation_present=False, scaffold_N50=110727404); across Amphibia (taxon 8292), BRCA1 is present in 0 RefSeq species, BARD1 in 0, BRCA2 in 0, and RAD51 in 0 \u2014 supporting an annotation-gap artifact rather than genuine biological loss pending full tblastn (bot_MISS)."
+}

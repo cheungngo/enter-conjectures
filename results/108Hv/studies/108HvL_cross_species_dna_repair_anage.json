@@ -1,0 +1,54 @@
+{
+  "study_id": "108HvL",
+  "title": "Public Cross-Species DNA-Repair Expression vs AnAge Residual Longevity (GSE227359 + AnAge)",
+  "governance": "ENTER-SIS 4.2",
+  "anage_mammal_allometry": {
+    "n_mammal_species": 1023,
+    "intercept": 0.6690075778868733,
+    "slope_log10_mass": 0.15945192317759543,
+    "r2": 0.4981987624527824
+  },
+  "GSE227359_species_prefixes_found": [
+    "Baboon",
+    "Bear",
+    "Beaver",
+    "Chipmunk",
+    "LongTailedMacaque",
+    "SugarGlider",
+    "TubeNosedBat",
+    "WhiteFootedMouse"
+  ],
+  "n_species_matched_to_anage": 7,
+  "n_orthologs_mapped": 213,
+  "module_longevity_associations": {
+    "DNA_Repair_Core": {
+      "n_species": 7,
+      "spearman_r_resid_longevity": 0.7857142857142859,
+      "spearman_p": 0.03623846267982713,
+      "clade_adj_beta": 0.14880427528286033,
+      "clade_adj_p": 0.3151172351685799
+    },
+    "A08_Nuclear_Lamina_NPC": {
+      "n_species": 7,
+      "spearman_r_resid_longevity": 0.5714285714285715,
+      "spearman_p": 0.1802019889115274,
+      "clade_adj_beta": 0.0950177422942264,
+      "clade_adj_p": 0.5031095357703574
+    },
+    "A16_OXPHOS_Mito": {
+      "n_species": 7,
+      "spearman_r_resid_longevity": 0.7500000000000002,
+      "spearman_p": 0.05218140045705776,
+      "clade_adj_beta": 0.5456826093936548,
+      "clade_adj_p": 0.0019214875662411967
+    },
+    "CCT_Chaperonin_NegCtrl": {
+      "n_species": 7,
+      "spearman_r_resid_longevity": 0.5,
+      "spearman_p": 0.25316999510032273,
+      "clade_adj_beta": -0.00617992742572622,
+      "clade_adj_p": 0.9845730964717055
+    }
+  },
+  "verdict": "Across 7 mammal species in GSE227359 matched to AnAge residual longevity (allometry R^2=0.498 across 1023 mammals), DNA_Repair_Core Spearman r=0.786 (p=0.0362, clade-adjusted p=0.315)."
+}

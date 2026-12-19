@@ -1,0 +1,135 @@
+{
+  "study_id": "108HvD",
+  "title": "Independent Multi-Cohort TPE-OLD (1\u20135 Mb Subtelomeric) Replication & Meta-Analysis",
+  "governance": "ENTER-SIS 4.2",
+  "cohorts": {
+    "GSE109700_LF1": {
+      "n_pro": 3,
+      "n_sen": 6,
+      "n_genes_1_5Mb": 1110,
+      "n_genes_interior_gt10Mb": 9826,
+      "mean_lfc_1_5Mb": -0.3135489813975533,
+      "mean_lfc_interior": -0.3484370368936737,
+      "delta_lfc_1_5Mb_vs_interior": 0.03488805549612045,
+      "hedges_g_1_5Mb_vs_interior": {
+        "g": 0.027673180731527504,
+        "se": 0.03166554477755312,
+        "p": 0.33158700085216175,
+        "n1": 1110,
+        "n0": 9826,
+        "mean1": -0.3135489813975533,
+        "mean0": -0.3484370368936737
+      },
+      "hedges_g_0_1Mb_vs_interior": {
+        "g": 0.002141932294333135,
+        "se": 0.04905016311032483,
+        "p": 0.9543500241599454,
+        "n1": 434,
+        "n0": 9826,
+        "mean1": -0.3457301615922455,
+        "mean0": -0.3484370368936737
+      }
+    },
+    "GSE262856_MRC5": {
+      "n_pro": 3,
+      "n_sen": 18,
+      "n_genes_1_5Mb": 1125,
+      "n_genes_interior_gt10Mb": 9700,
+      "mean_lfc_1_5Mb": 0.07381336007753708,
+      "mean_lfc_interior": -0.019993881723889037,
+      "delta_lfc_1_5Mb_vs_interior": 0.09380724180142612,
+      "hedges_g_1_5Mb_vs_interior": {
+        "g": 0.12210273628892089,
+        "se": 0.031506670935214254,
+        "p": 6.019265590311827e-05,
+        "n1": 1125,
+        "n0": 9700,
+        "mean1": 0.07381336007753708,
+        "mean0": -0.019993881723889037
+      },
+      "hedges_g_0_1Mb_vs_interior": {
+        "g": 0.1984591027835394,
+        "se": 0.048762302729150046,
+        "p": 1.7905705401316752e-06,
+        "n1": 440,
+        "n0": 9700,
+        "mean1": 0.13214801665629672,
+        "mean0": -0.019993881723889037
+      }
+    },
+    "GSE133292_BJ": {
+      "n_pro": 2,
+      "n_sen": 4,
+      "n_genes_1_5Mb": 1025,
+      "n_genes_interior_gt10Mb": 8749,
+      "mean_lfc_1_5Mb": -0.058656360199070195,
+      "mean_lfc_interior": -0.005372567703953877,
+      "delta_lfc_1_5Mb_vs_interior": -0.05328379249511632,
+      "hedges_g_1_5Mb_vs_interior": {
+        "g": -0.1000768058854666,
+        "se": 0.03302152147472638,
+        "p": 0.0005689296810069127,
+        "n1": 1025,
+        "n0": 8749,
+        "mean1": -0.058656360199070195,
+        "mean0": -0.005372567703953877
+      },
+      "hedges_g_0_1Mb_vs_interior": {
+        "g": -0.03167604241659124,
+        "se": 0.05041366884327677,
+        "p": 0.36895980590833366,
+        "n1": 412,
+        "n0": 8749,
+        "mean1": -0.022280791530443655,
+        "mean0": -0.005372567703953877
+      }
+    },
+    "GSE268487_WI38": {
+      "n_pro": 3,
+      "n_sen": 3,
+      "n_genes_1_5Mb": 0,
+      "n_genes_interior_gt10Mb": 0,
+      "mean_lfc_1_5Mb": NaN,
+      "mean_lfc_interior": NaN,
+      "delta_lfc_1_5Mb_vs_interior": NaN,
+      "hedges_g_1_5Mb_vs_interior": {
+        "g": NaN,
+        "se": NaN,
+        "p": NaN,
+        "n1": 0,
+        "n0": 0,
+        "mean1": NaN,
+        "mean0": NaN
+      },
+      "hedges_g_0_1Mb_vs_interior": {
+        "g": NaN,
+        "se": NaN,
+        "p": NaN,
+        "n1": 0,
+        "n0": 0,
+        "mean1": NaN,
+        "mean0": NaN
+      }
+    }
+  },
+  "meta_1_5Mb_vs_interior": {
+    "k": 3,
+    "mu": 0.01687363546066822,
+    "se": 0.06382644982092925,
+    "ci_low": -0.1082262061883531,
+    "ci_high": 0.14197347710968955,
+    "z": 0.26436744497005077,
+    "p": 0.7914967945460888,
+    "Q": 23.78343184480711,
+    "I2": 91.59078465609798,
+    "tau2": 0.011193005131844673
+  },
+  "tost_null_bound_010": {
+    "bound": 0.1,
+    "p_lower": 0.033541613129787574,
+    "p_upper": 0.0963930631106592,
+    "p_tost": 0.0963930631106592,
+    "equivalent": false
+  },
+  "verdict": "Across k=3 independent human fibroblast senescence cohorts (GSE109700_LF1, GSE262856_MRC5, GSE133292_BJ), 1\u20135 Mb subtelomeric vs >10 Mb interior expression shift has pooled Hedges' g=0.0169 (95% CI [-0.1082, 0.1420], p=0.791, I2=91.6%, TOST |g|<0.10 p=0.0964)."
+}

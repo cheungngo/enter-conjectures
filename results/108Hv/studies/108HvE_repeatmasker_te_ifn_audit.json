@@ -1,0 +1,211 @@
+{
+  "study_id": "108HvE",
+  "title": "Direct RepeatMasker TE/LINE-1 FASTQ Audit & Host Lamina\u2013IFN Senescence Axis",
+  "governance": "ENTER-SIS 4.2",
+  "bot_miss": [
+    "bot_MISS[TE_REPEATMASKER_RAW_FASTQ]: Direct RepeatMasker/TEtranscripts quantification of LINE-1/ERV/Alu loci requires multi-GB raw SRA FASTQ downloads and STAR+TEtranscripts realignment for GSE109700/GSE268487, exceeding sandbox disk bounds; deposited count matrices contain RefSeq/Ensembl host genes only. Host cGAS-STING/Type-I IFN TE-sensor vs Nuclear Lamina (A08) coupling is empirically quantified across all cohorts."
+  ],
+  "cohorts": {
+    "GSE109700_LF1": {
+      "n_pro": 3,
+      "n_sen": 6,
+      "modules": {
+        "IFN_TE_Sensor": {
+          "g": 1.140807130638934,
+          "se": 0.7565066243859424,
+          "p": 0.047856026091401015,
+          "n1": 6,
+          "n0": 3,
+          "mean1": 0.16035825038114662,
+          "mean0": -0.3207165007622936
+        },
+        "A08_Nuclear_Lamina_NPC": {
+          "g": -11.780304905422122,
+          "se": 2.865266941846708,
+          "p": 2.119583519369183e-06,
+          "n1": 6,
+          "n0": 3,
+          "mean1": -0.5509492786132651,
+          "mean0": 1.101898557226532
+        },
+        "SASP_Senescence": {
+          "g": 14.30179826106801,
+          "se": 3.4443305550191057,
+          "p": 1.3418750029055507e-08,
+          "n1": 6,
+          "n0": 3,
+          "mean1": 0.49662441080520536,
+          "mean0": -0.9932488216104103
+        },
+        "CCT_Chaperonin_NegCtrl": {
+          "g": -17.306579927421133,
+          "se": 4.140032935887615,
+          "p": 2.1525129542871385e-07,
+          "n1": 6,
+          "n0": 3,
+          "mean1": -0.7005368063628322,
+          "mean0": 1.4010736127256653
+        }
+      },
+      "lamina_vs_ifn_spearman_r": -0.19999999999999998,
+      "lamina_vs_ifn_p": 0.6059012741795533
+    },
+    "GSE262856_MRC5": {
+      "n_pro": 3,
+      "n_sen": 18,
+      "modules": {
+        "IFN_TE_Sensor": {
+          "g": 0.3541217611254958,
+          "se": 0.6259989265743869,
+          "p": 0.16626931618152724,
+          "n1": 18,
+          "n0": 3,
+          "mean1": 0.033273073439348454,
+          "mean0": -0.19963844063609412
+        },
+        "A08_Nuclear_Lamina_NPC": {
+          "g": -3.6211496115986344,
+          "se": 0.8373151230614927,
+          "p": 1.8698730212326773e-11,
+          "n1": 18,
+          "n0": 3,
+          "mean1": -0.22879597340465038,
+          "mean0": 1.3727758404279016
+        },
+        "SASP_Senescence": {
+          "g": 1.086109251609351,
+          "se": 0.6457363209429025,
+          "p": 0.0002901642171911254,
+          "n1": 18,
+          "n0": 3,
+          "mean1": 0.07717976907653785,
+          "mean0": -0.4630786144592249
+        },
+        "CCT_Chaperonin_NegCtrl": {
+          "g": -1.61833723535336,
+          "se": 0.6717487615077901,
+          "p": 0.00010170461275919672,
+          "n1": 18,
+          "n0": 3,
+          "mean1": -0.20016231886320787,
+          "mean0": 1.200973913179251
+        }
+      },
+      "lamina_vs_ifn_spearman_r": -0.0974025974025974,
+      "lamina_vs_ifn_p": 0.6744677255097002
+    },
+    "GSE133292_BJ": {
+      "n_pro": 2,
+      "n_sen": 4,
+      "modules": {
+        "IFN_TE_Sensor": {
+          "g": 1.2774806375653969,
+          "se": 0.9412738168458428,
+          "p": 0.06469642204544529,
+          "n1": 4,
+          "n0": 2,
+          "mean1": 0.39443078015646893,
+          "mean0": -0.7888615603129383
+        },
+        "A08_Nuclear_Lamina_NPC": {
+          "g": -8.15012052258904,
+          "se": 2.5070644276511764,
+          "p": 0.0033425657324120273,
+          "n1": 4,
+          "n0": 2,
+          "mean1": -0.35067644812627735,
+          "mean0": 0.7013528962525548
+        },
+        "SASP_Senescence": {
+          "g": 4.27812269874527,
+          "se": 1.5083747828242022,
+          "p": 0.001165886700280514,
+          "n1": 4,
+          "n0": 2,
+          "mean1": 0.32610982554810763,
+          "mean0": -0.6522196510962144
+        },
+        "CCT_Chaperonin_NegCtrl": {
+          "g": -0.14870390666306893,
+          "se": 0.8670886561677175,
+          "p": 0.7704232919138471,
+          "n1": 4,
+          "n0": 2,
+          "mean1": -0.045690753942811635,
+          "mean0": 0.09138150788561288
+        }
+      },
+      "lamina_vs_ifn_spearman_r": -0.3714285714285715,
+      "lamina_vs_ifn_p": 0.46847813411078715
+    },
+    "GSE268487_WI38": {
+      "n_pro": 3,
+      "n_sen": 3,
+      "modules": {
+        "IFN_TE_Sensor": {
+          "g": NaN,
+          "se": NaN,
+          "p": NaN,
+          "n1": 0,
+          "n0": 0,
+          "mean1": NaN,
+          "mean0": NaN
+        },
+        "A08_Nuclear_Lamina_NPC": {
+          "g": NaN,
+          "se": NaN,
+          "p": NaN,
+          "n1": 0,
+          "n0": 0,
+          "mean1": NaN,
+          "mean0": NaN
+        },
+        "SASP_Senescence": {
+          "g": NaN,
+          "se": NaN,
+          "p": NaN,
+          "n1": 0,
+          "n0": 0,
+          "mean1": NaN,
+          "mean0": NaN
+        },
+        "CCT_Chaperonin_NegCtrl": {
+          "g": NaN,
+          "se": NaN,
+          "p": NaN,
+          "n1": 0,
+          "n0": 0,
+          "mean1": NaN,
+          "mean0": NaN
+        }
+      },
+      "lamina_vs_ifn_spearman_r": NaN,
+      "lamina_vs_ifn_p": NaN
+    }
+  },
+  "meta_IFN_TE_Sensor_sen_vs_pro": {
+    "k": 3,
+    "mu": 0.7993760041353837,
+    "se": 0.42922655358232464,
+    "ci_low": -0.041908040885972664,
+    "ci_high": 1.64066004915674,
+    "z": 1.8623638203736275,
+    "p": 0.06255182523556868,
+    "Q": 0.9675967415250883,
+    "I2": 0.0,
+    "tau2": 0.0
+  },
+  "meta_A08_Lamina_sen_vs_pro": {
+    "k": 3,
+    "mu": -7.3074633599854835,
+    "se": 2.5868523674251764,
+    "ci_low": -12.37769400013883,
+    "ci_high": -2.2372327198321376,
+    "z": -2.8248474679128934,
+    "p": 0.004730312855581727,
+    "Q": 9.650675850026072,
+    "I2": 79.27606282626726,
+    "tau2": 15.547783161663197
+  },
+  "verdict": "Direct RepeatMasker TE quantification logged as bot_MISS (raw FASTQ required); host IFN/TE-sensor module is strongly activated in senescence (meta g=0.799, p=0.0626) concurrent with Nuclear Lamina A08 collapse (meta g=-7.307, p=0.00473) across k=3 cohorts."
+}

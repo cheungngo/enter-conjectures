@@ -1,0 +1,176 @@
+{
+  "study_id": "108HvO",
+  "title": "Platform-Robust Biological Age Representations Responding to 108DvS Zero-Shot Failure",
+  "governance": "ENTER-SIS 4.2",
+  "n_shared_genes": 7724,
+  "n_features_gene_models": 1349,
+  "benchmarks": {
+    "1_Raw_log2": {
+      "alpha_selected": 100.0,
+      "train_GSE113957_5foldCV": {
+        "n": 59,
+        "mae": 12.305555798415982,
+        "pearson_r": 0.6348884108579419,
+        "pearson_p": 6.647111830424901e-08,
+        "spearman_rho": 0.6511812196492983,
+        "spearman_p": 2.3450153201430103e-08
+      },
+      "ext_GSE226189_zeroshot": {
+        "n": 82,
+        "mae": 86.25806732506236,
+        "pearson_r": 0.1231540428753288,
+        "pearson_p": 0.27033602014378033,
+        "spearman_rho": 0.1152085177552263,
+        "spearman_p": 0.3026917401075836
+      },
+      "ext_GSE51518_zeroshot": {
+        "n": 20,
+        "mae": 19.688232345561524,
+        "pearson_r": -0.3623761227544764,
+        "pearson_p": 0.11637700527957605,
+        "spearman_rho": -0.32493420876300527,
+        "spearman_p": 0.1621560388175463
+      },
+      "ext_GSE51518_longitudinal_LateMinusEarly": {
+        "n_pairs": 10,
+        "mean_pred_delta_yr": -8.430447702376897,
+        "frac_late_gt_early": 0.2,
+        "p_exact_signflip": 0.189453125
+      }
+    },
+    "2_WithinSample_Rank": {
+      "alpha_selected": 100.0,
+      "train_GSE113957_5foldCV": {
+        "n": 59,
+        "mae": 12.097004099334084,
+        "pearson_r": 0.6447040157637305,
+        "pearson_p": 3.57477841874467e-08,
+        "spearman_rho": 0.6621740871834488,
+        "spearman_p": 1.1198947703488144e-08
+      },
+      "ext_GSE226189_zeroshot": {
+        "n": 82,
+        "mae": 85.98757019439957,
+        "pearson_r": 0.15222902024832224,
+        "pearson_p": 0.17215821008465618,
+        "spearman_rho": 0.21364755371999436,
+        "spearman_p": 0.05394525359622559
+      },
+      "ext_GSE51518_zeroshot": {
+        "n": 20,
+        "mae": 83.45744059852025,
+        "pearson_r": 0.1888266335203672,
+        "pearson_p": 0.42527925341865935,
+        "spearman_rho": 0.10379842779929335,
+        "spearman_p": 0.6632062684236695
+      },
+      "ext_GSE51518_longitudinal_LateMinusEarly": {
+        "n_pairs": 10,
+        "mean_pred_delta_yr": 16.769810428494168,
+        "frac_late_gt_early": 0.5,
+        "p_exact_signflip": 0.501953125
+      }
+    },
+    "3_QuantileNorm_to_Train": {
+      "alpha_selected": 100.0,
+      "train_GSE113957_5foldCV": {
+        "n": 59,
+        "mae": 12.521264875845924,
+        "pearson_r": 0.6227438469308878,
+        "pearson_p": 1.3902611457301094e-07,
+        "spearman_rho": 0.6376155533305592,
+        "spearman_p": 5.6071582524223814e-08
+      },
+      "ext_GSE226189_zeroshot": {
+        "n": 82,
+        "mae": 64.54610843424639,
+        "pearson_r": 0.13091106195095498,
+        "pearson_p": 0.2410749693142301,
+        "spearman_rho": 0.1302139371755195,
+        "spearman_p": 0.24361140281191435
+      },
+      "ext_GSE51518_zeroshot": {
+        "n": 20,
+        "mae": 20.86575741952415,
+        "pearson_r": -0.38469827848173255,
+        "pearson_p": 0.093970084008028,
+        "spearman_rho": -0.34599475933097784,
+        "spearman_p": 0.13509567109237142
+      },
+      "ext_GSE51518_longitudinal_LateMinusEarly": {
+        "n_pairs": 10,
+        "mean_pred_delta_yr": -6.038915617253345,
+        "frac_late_gt_early": 0.4,
+        "p_exact_signflip": 0.123046875
+      }
+    },
+    "4_WithinCohort_ZAlign": {
+      "alpha_selected": 100.0,
+      "train_GSE113957_5foldCV": {
+        "n": 59,
+        "mae": 12.30555579841598,
+        "pearson_r": 0.6348884108579419,
+        "pearson_p": 6.647111830424901e-08,
+        "spearman_rho": 0.6511812196492983,
+        "spearman_p": 2.3450153201430103e-08
+      },
+      "ext_GSE226189_zeroshot": {
+        "n": 82,
+        "mae": 23.166486316926033,
+        "pearson_r": 0.1742881114919796,
+        "pearson_p": 0.11734189317945957,
+        "spearman_rho": 0.16664944761115155,
+        "spearman_p": 0.13455120980181803
+      },
+      "ext_GSE51518_zeroshot": {
+        "n": 20,
+        "mae": 19.85235947254046,
+        "pearson_r": -0.425571693807208,
+        "pearson_p": 0.06137966516378733,
+        "spearman_rho": -0.4212110113594513,
+        "spearman_p": 0.06437716796113879
+      },
+      "ext_GSE51518_longitudinal_LateMinusEarly": {
+        "n_pairs": 10,
+        "mean_pred_delta_yr": -3.853412126395676,
+        "frac_late_gt_early": 0.3,
+        "p_exact_signflip": 0.08203125
+      }
+    },
+    "5_ENTER_Module_Features": {
+      "alpha_selected": 1.0,
+      "train_GSE113957_5foldCV": {
+        "n": 59,
+        "mae": 17.785706039439958,
+        "pearson_r": 0.23709935241759342,
+        "pearson_p": 0.07058997843964196,
+        "spearman_rho": 0.208250519802539,
+        "spearman_p": 0.11347046692834732
+      },
+      "ext_GSE226189_zeroshot": {
+        "n": 82,
+        "mae": 22.422957600940713,
+        "pearson_r": 0.15118882701417924,
+        "pearson_p": 0.17514263571619404,
+        "spearman_rho": 0.17225742366445415,
+        "spearman_p": 0.12174204163570748
+      },
+      "ext_GSE51518_zeroshot": {
+        "n": 20,
+        "mae": 19.994188563516794,
+        "pearson_r": -0.11013750608372144,
+        "pearson_p": 0.6439052369854921,
+        "spearman_rho": -0.13839790373239114,
+        "spearman_p": 0.5606385368545207
+      },
+      "ext_GSE51518_longitudinal_LateMinusEarly": {
+        "n_pairs": 10,
+        "mean_pred_delta_yr": -1.8077427692936414,
+        "frac_late_gt_early": 0.5,
+        "p_exact_signflip": 0.60546875
+      }
+    }
+  },
+  "best_external_representation": "2_WithinSample_Rank",
+  "verdict": "Best external zero-shot transfer (GSE113957 -> GSE226189 skin n=82): 2_WithinSample_Rank achieves Spearman rho=0.214 (p=0.0539, MAE=86.0y) vs Raw log2 rho=0.115 (MAE=86.3y)."
+}

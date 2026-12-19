@@ -1,0 +1,74 @@
+{
+  "study_id": "108HvA",
+  "title": "SRL Isoform- and Junction-Resolved Quantification in Ageing Human Skeletal Muscle",
+  "governance": "ENTER-SIS 4.2",
+  "bot_miss": [
+    "bot_MISS[SRL_RAW_SPLICE_JUNCTION_FASTQ]: Raw SRA FASTQ/BAM splice-junction reads for GSE97084/GSE164471/GSE257558 exceed sandbox disk bounds (>14 GB for GSE164471_RAW.tar); isoform-level ENST TPM from GSE164471 (GESTALT) and total SRL gene counts from GSE97084 & GSE257558 are empirically analyzed."
+  ],
+  "GSE164471_total_SRL": {
+    "n_donors": 53,
+    "n_isoforms_detected": 3,
+    "spearman_r_age": -0.06880968996790283,
+    "spearman_p_age": 0.6244325666489329,
+    "adjusted_ols_age_per_decade": {
+      "beta": -0.07883947397377447,
+      "se": 0.05551224297716111,
+      "t": -1.4202177708115786,
+      "p": 0.1620073749437153
+    }
+  },
+  "GSE164471_isoforms": [
+    {
+      "transcript_id": "ENST00000332908",
+      "mean_tpm": 1.547,
+      "mean_fraction": 0.6833070061541515,
+      "spearman_r_logtpm_age": 0.06021352342059298,
+      "spearman_p_logtpm_age": 0.6684347327225513,
+      "spearman_r_fraction_age": 0.2771262427695466,
+      "spearman_p_fraction_age": 0.04454374914438801,
+      "beta_age_adj_totalSRL_comp": 0.0165537311445281,
+      "p_age_adj_totalSRL_comp": 0.41414502539835973,
+      "q_age_adj": 0.4450623783865872
+    },
+    {
+      "transcript_id": "ENST00000563386",
+      "mean_tpm": 0.463,
+      "mean_fraction": 0.23614515849198225,
+      "spearman_r_logtpm_age": -0.15394626200400036,
+      "spearman_p_logtpm_age": 0.27107169317278446,
+      "spearman_r_fraction_age": -0.25112420563948534,
+      "spearman_p_fraction_age": 0.06970773144378659,
+      "beta_age_adj_totalSRL_comp": -0.026098799236006776,
+      "p_age_adj_totalSRL_comp": 0.35669530626848966,
+      "q_age_adj": 0.4450623783865872
+    },
+    {
+      "transcript_id": "ENST00000568989",
+      "mean_tpm": 0.14,
+      "mean_fraction": 0.08054783535386617,
+      "spearman_r_logtpm_age": 0.007145763693510581,
+      "spearman_p_logtpm_age": 0.9594991660634851,
+      "spearman_r_fraction_age": 0.015056364479598744,
+      "spearman_p_fraction_age": 0.914785592870379,
+      "beta_age_adj_totalSRL_comp": 0.017724232227604907,
+      "p_age_adj_totalSRL_comp": 0.44506237838658713,
+      "q_age_adj": 0.4450623783865872
+    }
+  ],
+  "GSE97084_total_SRL_old_vs_young": {
+    "g": NaN,
+    "se": NaN,
+    "p": NaN,
+    "n1": 0,
+    "n0": 0,
+    "mean1": NaN,
+    "mean0": NaN
+  },
+  "GSE257558_SRL_summary": {
+    "n_samples": 11,
+    "SRL_present": true,
+    "SRL_mean_log2cpm": 9.647422228702025,
+    "SRL_sd_log2cpm": 0.18217379745519446
+  },
+  "verdict": "NULL isoform-switch beyond total SRL (0/3 expressed ENST isoforms survive FDR<0.05 after total-SRL & M02/M03 adjustment in GESTALT n=53; raw junction FASTQ logged as bot_MISS)"
+}

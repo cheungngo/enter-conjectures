@@ -1,0 +1,71 @@
+{
+  "study_id": "108HvN",
+  "title": "Hypusination (EIF5A/DOHH CRISPR KO) Translation-Efficiency Selectivity in Human Ribo-seq",
+  "governance": "ENTER-SIS 4.2",
+  "datasets": [
+    "GSE132007 (RPF)",
+    "GSE132008 (matched RNA-seq)"
+  ],
+  "n_genes_analyzed": 8685,
+  "samples": {
+    "EIF5A_KO": [
+      "EIF5A_g1",
+      "EIF5A_g2"
+    ],
+    "DOHH_KO": [
+      "DOHH_g1",
+      "DOHH_g2"
+    ],
+    "NT_ctrl": [
+      "NT_g1",
+      "NT_g2"
+    ]
+  },
+  "EIF5A_vs_DOHH_dTE_spearman_r": 0.8083601746729213,
+  "EIF5A_vs_DOHH_dTE_p": 0.0,
+  "module_dTE": {
+    "A08_Nuclear_Lamina_NPC": {
+      "n_genes": 18,
+      "EIF5A_KO_mean_dTE": 0.19059965702927237,
+      "EIF5A_KO_p_vs_bg": 0.302899547931612,
+      "DOHH_KO_mean_dTE": 0.05857236846935154,
+      "DOHH_KO_p_vs_bg": 0.5967127228925073
+    },
+    "A16_OXPHOS_Mito": {
+      "n_genes": 14,
+      "EIF5A_KO_mean_dTE": -0.05627563413203106,
+      "EIF5A_KO_p_vs_bg": 0.4496211632903183,
+      "DOHH_KO_mean_dTE": 0.009239419292415103,
+      "DOHH_KO_p_vs_bg": 0.9412886823723837
+    },
+    "M03_ECM_Fibrosis_Inflamm": {
+      "n_genes": 3,
+      "EIF5A_KO_mean_dTE": 0.5320977904391957,
+      "EIF5A_KO_p_vs_bg": 0.1413402070371768,
+      "DOHH_KO_mean_dTE": 0.3327013891809825,
+      "DOHH_KO_p_vs_bg": 0.26747402137376264
+    },
+    "A28_Polyamine_Hypusine": {
+      "n_genes": 9,
+      "EIF5A_KO_mean_dTE": -0.19163761901479445,
+      "EIF5A_KO_p_vs_bg": 0.18743475732025827,
+      "DOHH_KO_mean_dTE": -0.40753709028113444,
+      "DOHH_KO_p_vs_bg": 0.03259851124094084
+    },
+    "CCT_Chaperonin_NegCtrl": {
+      "n_genes": 7,
+      "EIF5A_KO_mean_dTE": 0.366472421972797,
+      "EIF5A_KO_p_vs_bg": 0.11689061421050465,
+      "DOHH_KO_mean_dTE": 0.48953804024725633,
+      "DOHH_KO_p_vs_bg": 0.0292541690054519
+    },
+    "DNA_Repair_Core": {
+      "n_genes": 16,
+      "EIF5A_KO_mean_dTE": 0.29664820018093985,
+      "EIF5A_KO_p_vs_bg": 0.21917170852940093,
+      "DOHH_KO_mean_dTE": 0.29575236983995,
+      "DOHH_KO_p_vs_bg": 0.11288350036750885
+    }
+  },
+  "verdict": "Across 8685 expressed human genes in matched Ribo-seq/RNA-seq (GSE132007/GSE132008), EIF5A KO and DOHH KO produce highly concordant translation-efficiency shifts (r=0.808, p=0); M03 ECM/collagen dTE=0.532, A16 OXPHOS dTE=-0.056, CCT neg ctrl dTE=0.366."
+}

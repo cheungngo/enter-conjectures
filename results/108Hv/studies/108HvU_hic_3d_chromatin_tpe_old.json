@@ -1,0 +1,57 @@
+{
+  "study_id": "108HvU",
+  "title": "Public 3D Hi-C Sub-Compartment Switching & Chromatin Loop Staging for TPE-OLD (GSE268486)",
+  "governance": "ENTER-SIS 4.2",
+  "bot_miss": [
+    "bot_MISS[HIC_RAW_2.4GB_MATRICES]: Raw .hic files (GSE268486_pro_inter.hic = 2.4 GB each) exceed sandbox disk bounds; full 25 kb CALDER2 A/B sub-compartment switch maps and Juicer merged chromatin loop calls (Pro, Qui, Sen) from GSE268486 are empirically analyzed."
+  ],
+  "calder2_pro_to_sen": {
+    "n_bins_1_5Mb": 6342,
+    "n_bins_interior": 97772,
+    "switch_rate_1_5Mb": 0.08167770419426049,
+    "switch_rate_interior": 0.126314282207585,
+    "OR_switch_1_5Mb_vs_interior": 0.6151926969791343,
+    "p_switch": 3.855948145907104e-28,
+    "A_to_B_rate_1_5Mb": 0.01671397035635446,
+    "A_to_B_rate_interior": 0.02004663911958434,
+    "OR_A_to_B": 0.8309283816156353,
+    "p_A_to_B": 0.06977780061610386,
+    "B_to_A_rate_1_5Mb": 0.06496373383790602,
+    "B_to_A_rate_interior": 0.10626764308800066
+  },
+  "calder2_pro_to_qui": {
+    "n_bins_1_5Mb": 6341,
+    "n_bins_interior": 97793,
+    "switch_rate_1_5Mb": 0.08579088471849866,
+    "switch_rate_interior": 0.10264538361641426,
+    "OR_switch_1_5Mb_vs_interior": 0.8203898499484948,
+    "p_switch": 1.2022641136826986e-05,
+    "A_to_B_rate_1_5Mb": 0.04715344582873364,
+    "A_to_B_rate_interior": 0.052662255989692514,
+    "OR_A_to_B": 0.8902169281052054,
+    "p_A_to_B": 0.05850700672430624,
+    "B_to_A_rate_1_5Mb": 0.03863743888976502,
+    "B_to_A_rate_interior": 0.049983127626721746
+  },
+  "juicer_loops": {
+    "pro": {
+      "total_loops": 9438,
+      "subtel_1_5Mb_loops": 592,
+      "subtel_1_5Mb_frac": 0.06272515363424454,
+      "median_loop_span_kb": 290.0
+    },
+    "qui": {
+      "total_loops": 7060,
+      "subtel_1_5Mb_loops": 488,
+      "subtel_1_5Mb_frac": 0.06912181303116147,
+      "median_loop_span_kb": 275.0
+    },
+    "sen": {
+      "total_loops": 17018,
+      "subtel_1_5Mb_loops": 997,
+      "subtel_1_5Mb_frac": 0.05858502761781643,
+      "median_loop_span_kb": 315.0
+    }
+  },
+  "verdict": "In GSE268486 25 kb Hi-C CALDER2 maps, 1\u20135 Mb subtelomeric bins show OR=0.615 (p=3.86e-28) for A/B compartment switching in Sen vs Pro (A->B OR=0.831, p=0.0698), compared to OR=0.820 in Qui vs Pro; total Juicer loops: Pro=9438, Qui=7060, Sen=17018."
+}

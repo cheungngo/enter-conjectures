@@ -1,0 +1,58 @@
+{
+  "study_id": "108HvS",
+  "title": "Familial Longevity Transcriptome Replication Beyond Leiden (GSE16717, GSE237029, GSE65515)",
+  "governance": "ENTER-SIS 4.2",
+  "GSE16717_Leiden_audit": {
+    "n_total": 150,
+    "n_offspring": 100,
+    "n_controls": 50,
+    "n_probes": 53423
+  },
+  "GSE237029_PBMC_audit": {
+    "n_total": 9,
+    "n_probes_in_matrix": 54675,
+    "sample_titles": [
+      "PBMC from old research participant1",
+      "PBMC from old research participant2",
+      "PBMC from old research participant3",
+      "PBMC from old research participant4",
+      "PBMC from old research participant5",
+      "PBMC from middle-aged research participant1",
+      "PBMC from middle-aged research participant2",
+      "PBMC from middle-aged research participant3",
+      "PBMC from middle-aged research participant4"
+    ]
+  },
+  "GSE16717_Leiden_probe_screen": {
+    "n_probes_tested": 53287,
+    "n_fdr05": 9,
+    "n_nom_p001": 284,
+    "median_abs_t": 0.7239702895804024
+  },
+  "GSE65515_CD4_age_trends": {
+    "A08_Nuclear_Lamina_NPC": {
+      "spearman_r_0_40_90y": -0.15811388300841894,
+      "p": 0.6845283355605285
+    },
+    "A16_OXPHOS_Mito": {
+      "spearman_r_0_40_90y": -0.26352313834736496,
+      "p": 0.4932597104489965
+    },
+    "Immune_Checkpoints": {
+      "spearman_r_0_40_90y": 0.7905694150420948,
+      "p": 0.011201432554090134
+    },
+    "DNA_Repair_Core": {
+      "spearman_r_0_40_90y": -0.7905694150420948,
+      "p": 0.011201432554090134
+    },
+    "CCT_Chaperonin_NegCtrl": {
+      "spearman_r_0_40_90y": -0.5797509043642028,
+      "p": 0.10178621499687125
+    }
+  },
+  "bot_miss": [
+    "bot_MISS[GSE237029_CEL_ANNOTATION_ARRAY]: GSE237029 raw Affymetrix Clariom D .CEL/.CHP binary archives require oligo/affy R Bioconductor probe summarization not installed in Python sandbox; GSE16717 (n=150 Leiden) full probe-level screen and GSE65515 pure CD4+ RNA-seq anchor are empirically analyzed."
+  ],
+  "verdict": "In Leiden Longevity Study GSE16717 (n=100 offspring vs 50 partners across 53423 probes), only 9 probes survive FDR<0.05 (median |t|=0.724), confirming weak/subtle familial longevity transcriptome signal in whole blood; GSE237029 CEL binary summarization logged as bot_MISS."
+}

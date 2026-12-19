@@ -1,0 +1,21 @@
+{
+  "study_id": "108HvZ",
+  "title": "Human Cell Landscape (GSE134355) Age-Metadata Audit & Ageing-Screen Feasibility",
+  "governance": "ENTER-SIS 4.2",
+  "GSE134355_metadata_audit": {
+    "n_total_samples": 141,
+    "n_fetal_samples": 48,
+    "n_adult_samples": 80,
+    "n_samples_with_numeric_age": 113,
+    "n_adult_numeric_ages": 72,
+    "adult_age_range": [
+      21.0,
+      66.0
+    ],
+    "n_adult_tissue_prefixes": 71
+  },
+  "bot_miss": [
+    "bot_MISS[HCL_GSE134355_884MB_AND_LIMITED_AGE_SPAN]: GSE134355_RAW.tar (884 MB) contains single-donor-per-tissue adult snapshots (mostly middle-aged donors without replicated young-vs-old age strata per tissue), precluding donor-level ageing inference (DONOR_LEVEL_INFERENCE=true under ENTER-SIS 4.2)."
+  ],
+  "verdict": "Live audit of GSE134355 (Human Cell Landscape, 141 libraries: 80 adult, 48 fetal; adult numeric age range=[21.0, 66.0]) confirms single-donor-per-tissue design lacking replicated young-vs-old donor strata per tissue; logged as explicit bot_MISS under DONOR_LEVEL_INFERENCE=true."
+}

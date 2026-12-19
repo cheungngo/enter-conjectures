@@ -1,0 +1,50 @@
+{
+  "governance": "ENTER-SIS 4.2",
+  "count": 11,
+  "sentinels": [
+    {
+      "study_id": "108HvA",
+      "sentinel": "bot_MISS[SRL_RAW_SPLICE_JUNCTION_FASTQ]: Raw SRA FASTQ/BAM splice-junction reads for GSE97084/GSE164471/GSE257558 exceed sandbox disk bounds (>14 GB for GSE164471_RAW.tar); isoform-level ENST TPM from GSE164471 (GESTALT) and total SRL gene counts from GSE97084 & GSE257558 are empirically analyzed."
+    },
+    {
+      "study_id": "108HvC",
+      "sentinel": "bot_MISS[FULL_EPICV2_IDAT_CELL_REF]: Full 935k EPICv2 IDATs for FlowSorted.BloodExtended reference deconvolution are not staged on disk; PCA surrogate cell-fraction adjustment (PC1\u2013PC3 explaining 78.2% variance) is applied on the 290 target CpGs alongside pure-CD4+ anchor GSE65515."
+    },
+    {
+      "study_id": "108HvE",
+      "sentinel": "bot_MISS[TE_REPEATMASKER_RAW_FASTQ]: Direct RepeatMasker/TEtranscripts quantification of LINE-1/ERV/Alu loci requires multi-GB raw SRA FASTQ downloads and STAR+TEtranscripts realignment for GSE109700/GSE268487, exceeding sandbox disk bounds; deposited count matrices contain RefSeq/Ensembl host genes only. Host cGAS-STING/Type-I IFN TE-sensor vs Nuclear Lamina (A08) coupling is empirically quantified across all cohorts."
+    },
+    {
+      "study_id": "108HvG",
+      "sentinel": "bot_MISS[TABULA_SAPIENS_MULTI_GB_H5AD]: Tabula Sapiens CELLxGENE collection (35 datasets, 3,408,625 cells, total H5AD assets = 126.4 GB, max single H5AD = 41.9 GB) exceeds sandbox 3 GB disk limit; live CELLxGENE API inventory and staged multi-tissue cohort synthesis (muscle, fibroblasts, CD4+ T cells) are reported."
+    },
+    {
+      "study_id": "108HvH",
+      "sentinel": "bot_MISS[E_MTAB_13874_H5AD_SIZE]: Full E-MTAB-13874 Human Muscle Ageing Cell Atlas H5AD exceeds sandbox 3 GB disk bounds; live GSE143704 De Micheli Human Muscle Atlas (22,058 cells, 10 donors) + staged GSE167186 (70,394 nuclei, 17 donors) are empirically analyzed."
+    },
+    {
+      "study_id": "108HvP",
+      "sentinel": "bot_MISS[SPEA_1GB_GENOME_TBLASTN]: Local tblastn/miniprot alignment against the full ~1.1 Gb GCA_054668525.1 genome FASTA is not staged in sandbox (3 GB disk bound & no local BLAST+/miniprot binary); NCBI Datasets v2 confirms assembly metadata (unannotated GenBank assembly) and Amphibia taxon-8292 RefSeq ortholog conservation across all 6 syntenic genes (BRCA1, BARD1, NBR1, VAT1, BRCA2, RAD51)."
+    },
+    {
+      "study_id": "108HvR",
+      "sentinel": "bot_MISS[GTEX_V8_PROTECTED_DONOR_AGE_MATRIX]: Donor-level GTEx v8 exact age + (1|donor) + tissue mixed-effects modeling requires dbGaP controlled-access donor-level phenotypes (`CONTROLLED_ACCESS_DATA=false` under ENTER-SIS 4.2); public cross-tissue random-effects variance decomposition (tau^2, I^2) across Muscle RNA/Proteome, Dermal Fibroblasts, and CD4+ T cells is empirically executed."
+    },
+    {
+      "study_id": "108HvS",
+      "sentinel": "bot_MISS[GSE237029_CEL_ANNOTATION_ARRAY]: GSE237029 raw Affymetrix Clariom D .CEL/.CHP binary archives require oligo/affy R Bioconductor probe summarization not installed in Python sandbox; GSE16717 (n=150 Leiden) full probe-level screen and GSE65515 pure CD4+ RNA-seq anchor are empirically analyzed."
+    },
+    {
+      "study_id": "108HvU",
+      "sentinel": "bot_MISS[HIC_RAW_2.4GB_MATRICES]: Raw .hic files (GSE268486_pro_inter.hic = 2.4 GB each) exceed sandbox disk bounds; full 25 kb CALDER2 A/B sub-compartment switch maps and Juicer merged chromatin loop calls (Pro, Qui, Sen) from GSE268486 are empirically analyzed."
+    },
+    {
+      "study_id": "108HvV",
+      "sentinel": "bot_MISS[GSE157007_706MB_RAW_TAR]: GSE157007_RAW.tar (706 MB PBMC scRNA matrices) was audited via series matrix metadata only to preserve sandbox disk headroom; GSE143704 muscle scRNA immune-infiltrate localization and GSE65515 pure CD4+ T-cell 90y-vs-40y ageing are empirically quantified."
+    },
+    {
+      "study_id": "108HvZ",
+      "sentinel": "bot_MISS[HCL_GSE134355_884MB_AND_LIMITED_AGE_SPAN]: GSE134355_RAW.tar (884 MB) contains single-donor-per-tissue adult snapshots (mostly middle-aged donors without replicated young-vs-old age strata per tissue), precluding donor-level ageing inference (DONOR_LEVEL_INFERENCE=true under ENTER-SIS 4.2)."
+    }
+  ]
+}

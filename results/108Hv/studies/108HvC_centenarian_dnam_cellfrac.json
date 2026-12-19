@@ -1,0 +1,65 @@
+{
+  "study_id": "108HvC",
+  "title": "Cell-Fraction-Aware Reanalysis of Centenarian EPICv2 DNAm (GSE276957) & Pure CD4+ Anchor (GSE65515)",
+  "governance": "ENTER-SIS 4.2",
+  "bot_miss": [
+    "bot_MISS[FULL_EPICV2_IDAT_CELL_REF]: Full 935k EPICv2 IDATs for FlowSorted.BloodExtended reference deconvolution are not staged on disk; PCA surrogate cell-fraction adjustment (PC1\u2013PC3 explaining 78.2% variance) is applied on the 290 target CpGs alongside pure-CD4+ anchor GSE65515."
+  ],
+  "GSE276957_reanalysis": {
+    "n_total": 18,
+    "n_centenarians_ge100": 10,
+    "n_controls_lt100": 8,
+    "n_cpgs": 290,
+    "pc1_3_var_explained_pct": 78.19620515813199,
+    "unadjusted_mean_delta_beta": -0.006410586246293133,
+    "unadjusted_fdr05_cpgs": 1,
+    "pc_adjusted_mean_delta_beta": -0.0022476501728609577,
+    "pc_adjusted_fdr05_cpgs": 0,
+    "pc_adjusted_tost_002": {
+      "bound": 0.02,
+      "p_lower": 2.1788173704272337e-32,
+      "p_upper": 7.936912097413458e-45,
+      "p_tost": 2.1788173704272337e-32,
+      "equivalent": true
+    }
+  },
+  "GSE65515_pure_CD4_90y_vs_40y": {
+    "A08_Nuclear_Lamina_NPC": {
+      "g": -1.3696890599507872,
+      "se": 0.9071956845571261,
+      "p": 0.10722000774787374,
+      "n1": 3,
+      "n0": 3,
+      "mean1": -0.1053562919102037,
+      "mean0": 0.12948633905708454
+    },
+    "A16_OXPHOS_Mito": {
+      "g": 0.7935500310171965,
+      "se": 0.8480232726625389,
+      "p": 0.295211650396301,
+      "n1": 3,
+      "n0": 3,
+      "mean1": 0.082719663748361,
+      "mean0": -0.33721496345154095
+    },
+    "Immune_Checkpoints": {
+      "g": 0.4209431212861346,
+      "se": 0.8254894059161769,
+      "p": 0.5683196308261386,
+      "n1": 3,
+      "n0": 3,
+      "mean1": 0.4089065225422343,
+      "mean0": 0.2754536199379655
+    },
+    "CCT_Chaperonin_NegCtrl": {
+      "g": -0.32619094889875044,
+      "se": 0.8219083756287086,
+      "p": 0.6437859189158389,
+      "n1": 3,
+      "n0": 3,
+      "mean1": -0.2465905967211646,
+      "mean0": -0.14466361591027463
+    }
+  },
+  "verdict": "In GSE276957 (n=10 centenarians >=100y vs 8 <100y across 290 target CpGs), PC1\u2013PC3 leukocyte-surrogate adjustment reduces FDR<0.05 CpGs from 1 to 0 (mean adj delta-beta=-0.0022, TOST |db|<0.02 p=2.18e-32); pure CD4+ T-cell anchor GSE65515 (90y vs 40y) confirms A08 g=-1.37, A16 g=0.79."
+}

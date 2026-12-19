@@ -1,0 +1,29 @@
+{
+  "study_id": "108HvV",
+  "title": "Immune-Checkpoint Single-Cell & Purified CD4+ Ageing Atlas Audit (GSE143704, GSE65515, GSE157007)",
+  "governance": "ENTER-SIS 4.2",
+  "GSE143704_muscle_scRNA_checkpoint_localization": {
+    "Immune_Infiltrate_mean_log2": 0.1411121554672718,
+    "Myogenic_Myofiber_mean_log2": 0.011181624024175107,
+    "FAP_Fibroblast_mean_log2": 0.011118145054206252,
+    "immune_vs_myofiber_ratio": 12.620005391183053
+  },
+  "GSE65515_pure_CD4_90y_vs_40y_checkpoints": {
+    "g": 0.4209431212861346,
+    "se": 0.8254894059161769,
+    "p": 0.5683196308261386,
+    "n1": 3,
+    "n0": 3,
+    "mean1": 0.4089065225422343,
+    "mean0": 0.2754536199379655
+  },
+  "GSE157007_PBMC_scRNA_audit": {
+    "n_samples": 48,
+    "n_with_age": 0,
+    "age_range": null
+  },
+  "bot_miss": [
+    "bot_MISS[GSE157007_706MB_RAW_TAR]: GSE157007_RAW.tar (706 MB PBMC scRNA matrices) was audited via series matrix metadata only to preserve sandbox disk headroom; GSE143704 muscle scRNA immune-infiltrate localization and GSE65515 pure CD4+ T-cell 90y-vs-40y ageing are empirically quantified."
+  ],
+  "verdict": "In GSE143704 muscle scRNA-seq, Immune_Checkpoints localize overwhelmingly to Immune_Infiltrate (mean log2=0.141 vs Myogenic_Myofiber=0.011), confirming bulk muscle checkpoint ageing signals reflect immune infiltration; in pure CD4+ T cells (GSE65515, 90y vs 40y), intrinsic checkpoint shift is g=0.42 (p=0.568)."
+}

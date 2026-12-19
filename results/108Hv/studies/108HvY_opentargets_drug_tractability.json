@@ -1,0 +1,52 @@
+{
+  "study_id": "108HvY",
+  "title": "Open Targets Platform v4 Live Drug-Gene Tractability & Clinical Candidate Map",
+  "governance": "ENTER-SIS 4.2",
+  "api_endpoint": "https://api.platform.opentargets.org/api/v4/graphql",
+  "module_summaries": {
+    "A08_Nuclear_Lamina_NPC": {
+      "n_genes_queried": 10,
+      "n_sm_tractable": 4,
+      "n_ab_tractable": 6,
+      "total_clinical_drug_entries": 0,
+      "mean_associated_diseases": 1092.0,
+      "sample_clinical_candidates": []
+    },
+    "A16_OXPHOS_Mito": {
+      "n_genes_queried": 10,
+      "n_sm_tractable": 9,
+      "n_ab_tractable": 5,
+      "total_clinical_drug_entries": 7,
+      "mean_associated_diseases": 651.5,
+      "sample_clinical_candidates": [
+        "ENASIDENIB (PHASE_3)",
+        "ENASIDENIB MESYLATE (APPROVAL)",
+        "ME-344 (PHASE_1_2)",
+        "METFORMIN (WITHDRAWAL)",
+        "METFORMIN HYDROCHLORIDE (WITHDRAWAL)",
+        "VORASIDENIB (APPROVAL)",
+        "VORASIDENIB CITRATE (UNKNOWN)"
+      ]
+    },
+    "A28_Polyamine_Hypusine": {
+      "n_genes_queried": 8,
+      "n_sm_tractable": 8,
+      "n_ab_tractable": 1,
+      "total_clinical_drug_entries": 2,
+      "mean_associated_diseases": 265.8,
+      "sample_clinical_candidates": [
+        "EFLORNITHINE (PHASE_4)",
+        "EFLORNITHINE HYDROCHLORIDE (PHASE_4)"
+      ]
+    },
+    "CCT_Chaperonin_NegCtrl": {
+      "n_genes_queried": 8,
+      "n_sm_tractable": 8,
+      "n_ab_tractable": 3,
+      "total_clinical_drug_entries": 0,
+      "mean_associated_diseases": 196.6,
+      "sample_clinical_candidates": []
+    }
+  },
+  "verdict": "Live Open Targets v4 GraphQL query across 36 targets: A16 OXPHOS has 9/10 SM-tractable targets (7 clinical candidates), A28 Polyamine has 8/8 SM-tractable (2 clinical candidates, e.g. eflornithine/ODC1), A08 Lamina has 4/10 SM-tractable (0 candidates), vs CCT Grade D neg ctrl (0 clinical candidates)."
+}

@@ -1,0 +1,122 @@
+{
+  "study_id": "108HvR",
+  "title": "Cross-Tissue Mixed-Effects Decomposition: Universal vs Tissue-Private Ageing Modules",
+  "governance": "ENTER-SIS 4.2",
+  "bot_miss": [
+    "bot_MISS[GTEX_V8_PROTECTED_DONOR_AGE_MATRIX]: Donor-level GTEx v8 exact age + (1|donor) + tissue mixed-effects modeling requires dbGaP controlled-access donor-level phenotypes (`CONTROLLED_ACCESS_DATA=false` under ENTER-SIS 4.2); public cross-tissue random-effects variance decomposition (tau^2, I^2) across Muscle RNA/Proteome, Dermal Fibroblasts, and CD4+ T cells is empirically executed."
+  ],
+  "variance_decomposition": {
+    "A08_Nuclear_Lamina_NPC": {
+      "tissues": [
+        {
+          "tissue": "Muscle_Proteome",
+          "fisher_z": 0.7629948274531919,
+          "se": 0.13483997249264842
+        },
+        {
+          "tissue": "Muscle_RNA_GESTALT",
+          "fisher_z": 0.18410533578028013,
+          "se": 0.1414213562373095
+        },
+        {
+          "tissue": "Dermal_Fibroblast_RNA",
+          "fisher_z": -0.26707946506601304,
+          "se": 0.1336306209562122
+        },
+        {
+          "tissue": "CD4_Tcell_RNA",
+          "fisher_z": -0.1594516228742943,
+          "se": 0.4082482904638631
+        }
+      ],
+      "random_effects_meta": {
+        "k": 4,
+        "mu": 0.15914820826427997,
+        "se": 0.26603353602811725,
+        "ci_low": -0.3622775223508298,
+        "ci_high": 0.6805739388793898,
+        "z": 0.5982261132952031,
+        "p": 0.5496890696179968,
+        "Q": 30.417334744454664,
+        "I2": 90.1372029298296,
+        "tau2": 0.23857309828699086
+      },
+      "classification": "Tissue-Heterogeneous/Private"
+    },
+    "A16_OXPHOS_Mito": {
+      "tissues": [
+        {
+          "tissue": "Muscle_Proteome",
+          "fisher_z": -0.01077595139960993,
+          "se": 0.13483997249264842
+        },
+        {
+          "tissue": "Muscle_RNA_GESTALT",
+          "fisher_z": -0.18368795721443437,
+          "se": 0.1414213562373095
+        },
+        {
+          "tissue": "Dermal_Fibroblast_RNA",
+          "fisher_z": -0.4479874613350971,
+          "se": 0.1336306209562122
+        },
+        {
+          "tissue": "CD4_Tcell_RNA",
+          "fisher_z": -0.26989071038956464,
+          "se": 0.4082482904638631
+        }
+      ],
+      "random_effects_meta": {
+        "k": 4,
+        "mu": -0.21885492197590614,
+        "se": 0.11095957227898123,
+        "ci_low": -0.43633568364270936,
+        "ci_high": -0.001374160309102923,
+        "z": -1.9723843331483644,
+        "p": 0.04856574894385124,
+        "Q": 5.39886188173607,
+        "I2": 44.43273294045979,
+        "tau2": 0.020873798158082726
+      },
+      "classification": "Universal"
+    },
+    "CCT_Chaperonin_NegCtrl": {
+      "tissues": [
+        {
+          "tissue": "Muscle_Proteome",
+          "fisher_z": 0.10185632084644912,
+          "se": 0.13483997249264842
+        },
+        {
+          "tissue": "Muscle_RNA_GESTALT",
+          "fisher_z": -0.17198490477167855,
+          "se": 0.1414213562373095
+        },
+        {
+          "tissue": "Dermal_Fibroblast_RNA",
+          "fisher_z": -0.34104714042912754,
+          "se": 0.1336306209562122
+        },
+        {
+          "tissue": "CD4_Tcell_RNA",
+          "fisher_z": -0.6620874189035743,
+          "se": 0.4082482904638631
+        }
+      ],
+      "random_effects_meta": {
+        "k": 4,
+        "mu": -0.18033736690796223,
+        "se": 0.12917119140563665,
+        "ci_low": -0.4335129020630101,
+        "ci_high": 0.07283816824708558,
+        "z": -1.396111353820747,
+        "p": 0.1626809653150194,
+        "Q": 7.124041514328898,
+        "I2": 57.889071898781495,
+        "tau2": 0.035885521722224145
+      },
+      "classification": "Tissue-Heterogeneous/Private"
+    }
+  },
+  "verdict": "Donor-level GTEx v8 protected phenotypes logged as bot_MISS (CONTROLLED_ACCESS_DATA=false); public multi-tissue random-effects decomposition classifies A08 as Tissue-Heterogeneous/Private (I2=90.1%), A16 as Universal (I2=44.4%), and CCT neg ctrl as Tissue-Heterogeneous/Private (p=0.163)."
+}
