@@ -346,7 +346,7 @@ class TestSuite108EvV4(unittest.TestCase):
 
     def test_v4_01_version_and_suites_registry(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "4.0.0")
+        self.assertEqual(enter_conjectures.__version__, "5.0.0")
         self.assertEqual(enter_conjectures.__suites__, ("108B", "108Cv", "108Dv", "108F", "108Ev"))
 
     def test_v4_02_cli_summary_runs_cleanly(self):
@@ -419,6 +419,74 @@ class TestSuite108EvV4(unittest.TestCase):
         self.assertGreaterEqual(sha["n_files"], 70)
         bm = json.loads((self.RES_108EV / "bot_MISS_ledger.json").read_text())
         self.assertGreaterEqual(bm["n_entries"], 10)
+
+
+
+class TestSuite108HvV5(unittest.TestCase):
+    """v5.0.0 verification suite for Suite 108Hv (26 studies, 118 total studies, ENTER-SIS 4.2)."""
+
+    ROOT = Path(__file__).resolve().parents[1]
+    RES_108HV = ROOT / "results" / "108Hv"
+    SRC_108HV = ROOT / "src" / "enter_conjectures" / "suite_108hv"
+
+    def test_v5_01_version_and_26_study_artifacts(self):
+        import enter_conjectures
+        self.assertEqual(enter_conjectures.__version__, "5.0.0")
+        pp = (self.ROOT / "pyproject.toml").read_text()
+        self.assertIn('version = "5.0.0"', pp)
+        summary = json.loads((self.RES_108HV / "MASTER_SUMMARY_108Hv.json").read_text())
+        self.assertEqual(summary["n_studies_executed"], 26)
+        self.assertEqual(summary["governance"], "ENTER-SIS 4.2")
+        self.assertTrue(summary["public_data_only"])
+        self.assertFalse(summary["synthetic_biological_observations"])
+        expected_ids = [f"108Hv{chr(c)}" for c in range(ord("A"), ord("Z") + 1)]
+        for sid in expected_ids:
+            self.assertIn(sid, summary["study_verdicts"], f"Missing verdict for {sid}")
+            matches = list((self.RES_108HV / "studies").glob(f"{sid}_*.json"))
+            self.assertGreaterEqual(len(matches), 1, f"Missing JSON artifact for {sid}")
+
+    def test_v5_02_key_empirical_anchors(self):
+        hvj = json.loads((self.RES_108HV / "studies" / "108HvJ_lamina_multiomics_triangulation.json").read_text())
+        self.assertGreater(hvj["proteome_PXD011967_age"]["modules"]["A08_Nuclear_Lamina_NPC"]["spearman_r"], 0.5)
+        hvm = json.loads((self.RES_108HV / "studies" / "108HvM_physical_function_endpoints.json").read_text())
+        self.assertGreater(hvm["PXD021652_MasterAthletes_vs_Sedentary"]["A16_OXPHOS_Mito"]["mean_log2FC"], 0.1)
+        hvn = json.loads((self.RES_108HV / "studies" / "108HvN_hypusine_riboseq_te.json").read_text())
+        self.assertGreater(hvn["n_genes_analyzed"], 5000)
+        hvy = json.loads((self.RES_108HV / "studies" / "108HvY_opentargets_drug_tractability.json").read_text())
+        self.assertGreaterEqual(hvy["module_summaries"]["A16_OXPHOS_Mito"]["n_sm_tractable"], 5)
+
+    def test_v5_03_portability_and_notebook_validity(self):
+        for py in self.SRC_108HV.glob("*.py"):
+            code = py.read_text()
+            self.assertNotIn("/working_dir/", code, f"Hardcoded /working_dir/ in {py}")
+            self.assertNotIn("/tmp/suite_108Hv", code, f"Hardcoded /tmp/suite_108Hv in {py}")
+            compile(code, py.name, "exec")
+        nb = json.loads((self.ROOT / "notebooks" / "Programme_108Hv_26Studies.ipynb").read_text())
+        self.assertGreaterEqual(len(nb["cells"]), 10)
+        for i, cell in enumerate(nb["cells"]):
+            if cell["cell_type"] == "code":
+                src = "".join(cell["source"])
+                compile(src, f"108hv_cell_{i}.py", "exec")
+                self.assertNotIn("/working_dir/", src)
+
+    def test_v5_04_readme_figures_manifest_and_bot_miss(self):
+        readme = (self.ROOT / "README.md").read_text()
+        self.assertIn("Molecular Resilience Atlas 5.0", readme)
+        self.assertIn("118 studies across 6 suites", readme)
+        for fig in (
+            "results/108Hv/figures/Fig1_108Hv_Muscle_Proteome_RNA_Concordance.png",
+            "results/108Hv/figures/Fig2_108Hv_Sarcopenia_5Cohort_And_MasterAthletes.png",
+            "results/108Hv/figures/Fig3_108Hv_Senescence_TPEOLD_HiC_And_RiboSeq.png",
+            "results/108Hv/figures/Fig4_108Hv_Clocks_Longitudinal_And_MetforminTOST.png",
+            "results/108Hv/figures/Fig5_108Hv_SingleCell_CrossSpecies_And_OpenTargets.png",
+            "results/108Hv/figures/Fig6_108Hv_Programme_EC2026_118Study_Atlas.png",
+        ):
+            self.assertIn(fig, readme)
+            self.assertTrue((self.ROOT / fig).exists(), f"Missing 108Hv figure: {fig}")
+        sha = json.loads((self.RES_108HV / "SHA256_MANIFEST_108Hv.json").read_text())
+        self.assertGreaterEqual(sha["n_files"], 35)
+        bm = json.loads((self.RES_108HV / "bot_MISS_ledger.json").read_text())
+        self.assertGreaterEqual(bm["count"], 8)
 
 
 if __name__ == "__main__":
