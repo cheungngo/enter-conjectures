@@ -70,3 +70,30 @@ This audit documents all **11 concrete defects** identified across Suite `108Dv`
 
 ### F4 — `108FvR` `Baseline_BatchOnly` Small-N Fold-Prior Artifact & Portable `OUT_DIR` (`MODERATE`)
 - **Fix**: Annotated `Baseline_BatchOnly` (`oof_auc = 0.170`) as `SMALL_N_FOLD_PRIOR_ARTIFACT` (true chance = `0.500`), added within-fold `mean_fold_auc` to `cv_logistic_l2()`, and made `OUT_DIR` configurable via `EC108F_OUT_DIR`.
+
+---
+
+## Suite `108F` v3.2.0 Pipeline Hardening, Result Synchronization & README Upgrade (`F5`–`F10`)
+
+### F5 — Broken `studies/108F_run_suite.py` CLI (`CRITICAL`)
+- **Finding**: `studies/108F_run_suite.py --summary` crashed with `KeyError: "['axis', 'verdict'] not in index"` against `108FvT_final_adjudication.csv`; `--phase phase3` imported a non-existent `run_phase3` module (`ModuleNotFoundError`); and `--phase phase1/phase2/phase4` imported modules without invoking `main()`, exiting as silent no-ops.
+- **Fix**: Fixed `--summary` to display `["hypothesis", "final_grade", "therapeutic_direction", "adjudication"]`, wired `--phase {download,phase1,phase2,phase2_3,phase4,all}` directly to callable `main()` entrypoints, and verified CLI execution in `pytest`.
+
+### F6 — Stale Pre-F1 Quiescence-Control Prose in `108FvH` / `108FvT` / `108F_MASTER_SUMMARY` (`HIGH`)
+- **Finding**: After v3.0.0 `F1` live recomputation on `GSE268487`, `A08_Nuclear_Lamina` ($g = -3.29, \text{FDR} = 0.018$) and `A29_Chromatin_Maintenance` ($g = -9.08, \text{FDR} = 8.0 \times 10^{-4}$) survived quiescence control, whereas `cGAS_STING_IFN` ($g = -3.24, \text{FDR} = 0.023$) and `A26_Inflammatory_Signaling` ($g = -3.59, \text{FDR} = 0.018$) did **not**. However, `108FvH_summary.json` (`mechanistic_ceiling`), `108FvT_final_adjudication.csv`, `108FvT_summary.json`, and `108F_MASTER_SUMMARY.json` still contained stale pre-F1 prose claiming `cGAS-STING/IFN` survived quiescence control.
+- **Fix**: Synchronized all four summary/adjudication artifacts with the verified F1 numbers and re-hashed `SHA256_MANIFEST_108F.json`.
+
+### F7 — Pipeline Source Desynchronization, Import Side Effects & Live `mean_fold_auc` (`CRITICAL`)
+- **Finding**: `run_phase4_and_package.py` executed `build_entrez_map()` at import time (crashing on import without staged `GPL570.annot.gz`), lacked `EC108F_BASE` portability across `core_108f.py`/`download_108F_public.py`/`probe_manifest.py`, did not strip the leading space in `GSE268487` column `" qui1"`, and had not yet populated `mean_fold_auc` into `108FvR_physical_function_cv.csv`. Separately, `suite_108cv/v2_1_recompute.py` retained a `/working_dir/` fallback path.
+- **Fix**: Made `get_entrez_map()` lazy with `Homo_sapiens.gene_info.gz` priority, standardized `EC108F_BASE` across all `suite_108f` modules, removed the last `/working_dir/` fallback in `src/`, synced native F1–F4 schemas into `run_phase1.py`/`run_phase4_and_package.py`, and live-computed within-fold `mean_fold_auc` on `PXD021652` (`Nuclear_Lamina_Pore = 0.822`, `Mitochondrial_OXPHOS_ATP = 0.767`, `Integrated_Mito_Nuclear_Ca = 0.750`, `Calcium_SR = 0.567`, `Baseline_BatchOnly = 0.219`).
+
+### F8 — Portable `notebooks/Programme_108F_20Studies.ipynb` Rebuild (`HIGH`)
+- **Finding**: Cell 10 of `Programme_108F_20Studies.ipynb` retained hardcoded `/working_dir/` paths and pre-F1/F4 source code.
+- **Fix**: Rebuilt the 11-cell notebook directly from the upgraded portable `suite_108f` modules with 100% AST-passing cells and zero `/working_dir/` references.
+
+### F9 — `README.md` MILES Accession Correction (`GSE104815` → `GSE107894`) & Full `108F` Documentation (`HIGH`)
+- **Finding**: `README.md` cited `GSE104815` instead of `GSE107894` for MILES (`108FvF`) and omitted the 20-study `108F` results table and 3 publication figures (`Fig01`–`Fig03`).
+- **Fix**: Corrected the accession to `GSE107894`, added the full 20-study `108F` results table, embedded `Fig01`–`Fig03`, and updated Quickstart CLI commands for `v3.2.0`.
+
+### F10 — Expanded Automated Regression & Cryptographic Integrity Tests (`MODERATE`)
+- **Fix**: Added `TestSuite108Fv32HardeningAndSync` in `tests/test_enter_conjectures.py` validating `108F_run_suite.py --summary`, side-effect-free imports, `108FvH`/`108FvT` F1 prose sync, `108FvR` `mean_fold_auc`, `Programme_108F_20Studies.ipynb` AST/portability, `README.md` `GSE107894` accuracy, and all 4 suite SHA-256 manifests.

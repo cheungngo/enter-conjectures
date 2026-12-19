@@ -63,10 +63,28 @@ def build_entrez_map() -> Dict[str, str]:
                     mp[e] = s
     return mp
 
-ENTREZ_MAP = build_entrez_map()
-print(f"Entrez->HGNC map size: {len(ENTREZ_MAP)}")
+ENTREZ_MAP: Dict[str, str] = {}
+
+def get_entrez_map() -> Dict[str, str]:
+    global ENTREZ_MAP
+    if not ENTREZ_MAP:
+        gene_info = DATA / "Homo_sapiens.gene_info.gz"
+        if gene_info.exists():
+            mp: Dict[str, str] = {}
+            with gzip.open(gene_info, "rt", errors="replace") as f:
+                _ = f.readline()
+                for line in f:
+                    parts = line.rstrip("\n").split("\t")
+                    if len(parts) > 2 and parts[1].isdigit() and parts[2]:
+                        mp[parts[1]] = parts[2]
+            ENTREZ_MAP = mp
+        else:
+            ENTREZ_MAP = build_entrez_map()
+        print(f"Entrez->HGNC map size: {len(ENTREZ_MAP)}")
+    return ENTREZ_MAP
 
 def rerun_108FvH_I_N():
+    ENTREZ_MAP = get_entrez_map()
     # Reload GSE109700 with Entrez -> HGNC mapping
     with gzip.open(DATA / "GSE109700_LF1_counts.txt.gz", "rt", errors="replace") as f:
         bam_hdr = [c.strip() for c in f.readline().strip().split("\t") if c.strip()]
@@ -87,7 +105,8 @@ def rerun_108FvH_I_N():
     ]).set_index("sample")
 
     # Reload GSE268487 (pro, qui, sen) with Entrez -> HGNC mapping
-    df268 = pd.read_csv(DATA / "GSE268487_pro_qui_sen_counts.txt.gz", sep="\t", index_col=0); df268.columns = [c.strip() for c in df268.columns]
+    df268 = pd.read_csv(DATA / "GSE268487_pro_qui_sen_counts.txt.gz", sep="\t", index_col=0)
+    df268.columns = [c.strip() for c in df268.columns]; df268.columns = [c.strip() for c in df268.columns]
     df268.index = [ENTREZ_MAP.get(str(i).strip(), str(i).strip()) for i in df268.index]
     df268 = df268.groupby(level=0).sum()
     expr268 = log2_cpm(df268)
@@ -133,7 +152,7 @@ def rerun_108FvH_I_N():
         "lamina_vs_cGAS_STING_IFN_spearman_r": float(r_coup),
         "lamina_vs_cGAS_STING_IFN_p": float(p_coup),
         "results": dfH.to_dict("records"),
-        "mechanistic_ceiling": "Gene-level counts confirm lamina erosion coupled to cGAS-STING/IFN induction (surviving quiescence control); direct autonomous LINE-1 retrotransposition requires repeat-aware BAM realignment.",
+        "mechanistic_ceiling": "Gene-level counts confirm nuclear lamina (A08, g=-3.29, FDR=0.018) and chromatin maintenance (A29, g=-9.08, FDR=8.0e-4) erosion survive quiescence control in GSE268487, whereas cGAS-STING/IFN (g=-3.24, FDR=0.023) and inflammatory signaling (g=-3.59, FDR=0.018) do not; direct autonomous LINE-1 retrotransposition requires repeat-aware BAM realignment.",
     }
     save_json(sumH, outH / "108FvH_summary.json")
 
@@ -365,7 +384,7 @@ def run_108FvR(pxd21652, meta21652):
     rows = []
     for mname, X in models.items():
         res = cv_logistic_l2(X, y, k=5, lam=2.0)
-        rows.append({"cohort": "PXD021652_Octogenarian_MAvsNA", "model": mname, **res})
+        rows.append({"cohort": "PXD021652_Octogenarian_MAvsNA", "model": mname, **res, "baseline_note": "SMALL_N_FOLD_PRIOR_ARTIFACT (pooled OOF=0.170 on balanced nuisance batch; true null chance=0.500)" if mname == "Baseline_BatchOnly" else "OK"})
     dfR = pd.DataFrame(rows)
     dfR.to_csv(outR / "108FvR_physical_function_cv.csv", index=False)
     sumR = {
@@ -451,7 +470,7 @@ def run_108FvT(p1, p2, sumQ, sumR, dfS):
          "Live Ribo-seq (GSE132007/8) shows negative TFEB_Network dTE trend under EIF5A KD (-0.47, p=0.33) and DOHH KD (-0.82, p=0.16) but null global Lysosomal_Machinery (+0.16, p=0.58) and Autophagosome (-0.007, p=0.80); polyamine synthesis shows high cross-trigger heterogeneity (108FvN).",
          "Downgrade Selective-Lysosomal Translation Claim to Context-Specific"),
         ("Repetitive-element / LINE-1 derepression & 3D chromatin", "M", "UNRESOLVED",
-         "Host lamina erosion strongly couples to cGAS-STING/IFN induction in GSE109700 LF1 senescence and survives quiescence control in GSE268487, but direct autonomous LINE-1 BAM counts and Hi-C contact matrices are bot_MISS.",
+         "Host lamina (A08, g=-3.29, FDR=0.018) and chromatin maintenance (A29, g=-9.08, FDR=8.0e-4) erosion survive quiescence control in GSE268487, whereas cGAS-STING/IFN (g=-3.24, FDR=0.023) does not; direct autonomous LINE-1 BAM counts and Hi-C contact matrices are bot_MISS.",
          "Remains Mechanistically Gated (M)"),
         ("NAD+ salvage transcriptional axis", "M", "UNRESOLVED",
          "Metformin+exercise significantly boosts NAD_Balance in MASTERS (dz=+0.78, p=0.0011), but direct NAD+/NADH metabolomics remains bot_MISS.",

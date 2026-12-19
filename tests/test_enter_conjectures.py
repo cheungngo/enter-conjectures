@@ -269,5 +269,71 @@ class TestSuite108DvV31FullIncorporationAndFixes(unittest.TestCase):
             self.assertTrue((self.ROOT / target).exists(), f"Broken README link: {target}")
 
 
+
+
+class TestSuite108Fv32HardeningAndSync(unittest.TestCase):
+    """Regression, CLI, portability, prose-sync & integrity tests for v3.2.0 (F5-F10)."""
+
+    ROOT = Path(__file__).resolve().parents[1]
+    RES_108F = ROOT / "results" / "108F"
+    SRC_108F = ROOT / "src" / "enter_conjectures" / "suite_108f"
+
+    def test_f5_108f_cli_summary_and_phase_dispatch(self):
+        import subprocess
+        proc = subprocess.run(
+            [sys.executable, str(self.ROOT / "studies/108F_run_suite.py"), "--summary"],
+            capture_output=True, text=True, check=False,
+        )
+        self.assertEqual(proc.returncode, 0, f"108F CLI --summary failed: {proc.stderr}")
+        self.assertIn("Nuclear lamina & nuclear pore ageing", proc.stdout)
+        self.assertIn("A+", proc.stdout)
+        cli = (self.ROOT / "studies/108F_run_suite.py").read_text()
+        self.assertNotIn("run_phase3", cli)
+        self.assertIn("run_phase1.main()", cli)
+        self.assertIn("run_phase2.main()", cli)
+        self.assertIn("run_phase4_and_package.main()", cli)
+
+    def test_f6_108fvH_and_108fvT_f1_quiescence_prose_synced(self):
+        h_json = json.loads((self.RES_108F / "108FvH_repeat_rna_senescence/108FvH_summary.json").read_text())
+        self.assertIn("whereas cGAS-STING/IFN", h_json["mechanistic_ceiling"])
+        self.assertIn("do not", h_json["mechanistic_ceiling"])
+        dfT = pd.read_csv(self.RES_108F / "108FvT_final_evidence_ranking/108FvT_final_adjudication.csv")
+        l1 = dfT[dfT["hypothesis"].str.contains("LINE-1", case=False)].iloc[0]
+        self.assertIn("whereas cGAS-STING/IFN", str(l1["evidence_summary"]))
+
+    def test_f7_zero_working_dir_paths_and_108fvR_mean_fold_auc(self):
+        for py in (self.ROOT / "src").rglob("*.py"):
+            self.assertNotIn("/working_dir/", py.read_text(), f"Hardcoded /working_dir/ in {py}")
+        for fn in ("core_108f.py", "download_108F_public.py", "probe_manifest.py", "run_phase1.py", "run_phase2.py", "run_phase4_and_package.py"):
+            code = (self.SRC_108F / fn).read_text()
+            compile(code, fn, "exec")
+        dfR = pd.read_csv(self.RES_108F / "108FvR_physical_function_benchmark/108FvR_physical_function_cv.csv")
+        self.assertIn("mean_fold_auc", dfR.columns)
+        self.assertTrue(dfR["mean_fold_auc"].notna().all())
+        nuc = dfR[dfR["model"] == "Nuclear_Lamina_Pore"].iloc[0]
+        self.assertGreater(float(nuc["mean_fold_auc"]), 0.80)
+
+    def test_f8_108f_notebook_compiles_and_portable(self):
+        nb = json.loads((self.ROOT / "notebooks/Programme_108F_20Studies.ipynb").read_text())
+        self.assertEqual(len(nb["cells"]), 11)
+        for i, cell in enumerate(nb["cells"]):
+            if cell["cell_type"] == "code":
+                src = "".join(cell["source"])
+                compile(src, f"108f_cell_{i}.py", "exec")
+                self.assertNotIn("/working_dir/", src, f"Hardcoded /working_dir/ in 108F notebook cell {i}")
+
+    def test_f9_readme_miles_accession_and_108f_figures(self):
+        readme = (self.ROOT / "README.md").read_text()
+        self.assertNotIn("GSE104815 (MILES)", readme); self.assertNotIn("MILES (`GSE104815`", readme)
+        self.assertIn("GSE107894", readme)
+        for fig in (
+            "results/108F/figures/Fig01_108FvB_G_Proteomics_Validation.png",
+            "results/108F/figures/Fig02_108FvE_F_Metformin_RCT_Falsification.png",
+            "results/108F/figures/Fig03_108FvM_R_RiboSeq_and_PhysicalFunctionCV.png",
+        ):
+            self.assertIn(fig, readme)
+            self.assertTrue((self.ROOT / fig).exists(), f"Missing figure: {fig}")
+
+
 if __name__ == "__main__":
     unittest.main()

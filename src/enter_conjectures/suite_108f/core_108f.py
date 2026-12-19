@@ -10,6 +10,7 @@ import gzip
 import hashlib
 import json
 import math
+import os
 import re
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Sequence, Tuple
@@ -18,7 +19,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-BASE = Path("/tmp/suite_108F")
+BASE = Path(os.environ.get("EC108F_BASE", "/tmp/suite_108F"))
 DATA = BASE / "data"
 RES = BASE / "results"
 FIGS = BASE / "figures"

@@ -790,7 +790,7 @@ All 6 forensic audit catches identified in `docs/ec2026_108cv_detailed_interpret
 
 
 def main():
-    root = Path(os.environ.get("EC_WORKSPACE", "/working_dir/c_d7c6d10dcb8fb0bd"))
+    root = Path(os.environ.get("EC_WORKSPACE", str(Path.cwd())))
     res_dir = root / "artifacts/file_generation/ttl=63d/intermediate/enter-conjectures/results/108Cv"
     data_108b = root / "artifacts/file_generation/ttl=63d/intermediate/ageing_12studies/data"
     cache_108c = root / "artifacts/file_generation/ttl=63d/intermediate/108cv_cache"

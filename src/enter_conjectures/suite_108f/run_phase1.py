@@ -327,8 +327,8 @@ def run_108FvA(pxd1967, meta1967, pxd21652, meta21652, pxd006182, meta006182):
         fit_ab = ols_fit(abund.values, X, ["intercept", "age_10y", "sex_M", "mito_total"])
         rows.append({
             "cohort": "PXD011967_AgeingMuscle", "complex": cname, "n_subunits": len(found),
-            "abund_spearman_r": float(r_ab), "abund_spearman_p": float(p_ab),
-            "imb_spearman_r": float(r_im), "imb_spearman_p": float(p_im),
+            "effect_metric": "spearman_r", "abund_effect": float(r_ab), "abund_spearman_p": float(p_ab),
+            "imb_effect": float(r_im), "imb_spearman_p": float(p_im),
             "imb_adj_beta_10y": fit_im["params"]["age_10y"]["beta"],
             "imb_adj_p": fit_im["params"]["age_10y"]["p"],
             "abund_adj_beta_10y": fit_ab["params"]["age_10y"]["beta"],
@@ -350,8 +350,8 @@ def run_108FvA(pxd1967, meta1967, pxd21652, meta21652, pxd006182, meta006182):
         fit_im = ols_fit(imb.values, X, ["intercept", "is_MA", "mito_total"])
         rows.append({
             "cohort": "PXD021652_Octogenarian_MAvsNA", "complex": cname, "n_subunits": len(found),
-            "abund_spearman_r": g_ab["g"], "abund_spearman_p": g_ab["p"],
-            "imb_spearman_r": g_im["g"], "imb_spearman_p": g_im["p"],
+            "effect_metric": "hedges_g", "abund_effect": g_ab["g"], "abund_spearman_p": g_ab["p"],
+            "imb_effect": g_im["g"], "imb_spearman_p": g_im["p"],
             "imb_adj_beta_10y": fit_im["params"]["is_MA"]["beta"],
             "imb_adj_p": fit_im["params"]["is_MA"]["p"],
             "abund_adj_beta_10y": np.nan, "abund_adj_p": np.nan,

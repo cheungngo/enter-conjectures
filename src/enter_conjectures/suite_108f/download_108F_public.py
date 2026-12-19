@@ -4,7 +4,8 @@ from concurrent.futures import ThreadPoolExecutor
 
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 H = {"User-Agent": UA}
-DATA = Path("/tmp/suite_108F/data")
+BASE = Path(os.environ.get("EC108F_BASE", "/tmp/suite_108F"))
+DATA = BASE / "data"
 DATA.mkdir(parents=True, exist_ok=True)
 
 def dl(url, dest, max_mb=120):
@@ -95,18 +96,23 @@ for u in elife_74335_urls[:6]:
     fn = "PXD021652_" + u.split("/")[-1]
     JOBS.append((u, DATA / fn))
 
-with ThreadPoolExecutor(max_workers=8) as ex:
-    results = list(ex.map(lambda j: dl(j[0], j[1]), JOBS))
+def main() -> None:
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        results = list(ex.map(lambda j: dl(j[0], j[1]), JOBS))
 
-with open("/tmp/suite_108F/download_log.json", "w") as f:
-    json.dump(results, f, indent=2)
+    with open(BASE / "download_log.json", "w") as f:
+        json.dump(results, f, indent=2)
 
-ok = [r for r in results if r["status"] in ("OK", "CACHED")]
-fail = [r for r in results if r["status"] not in ("OK", "CACHED")]
-print(f"\nDownloaded OK: {len(ok)} / {len(results)}")
-for r in ok:
-    print(f"  OK   {Path(r['path']).name:48s} {r['bytes']/1e6:7.2f} MB")
-if fail:
-    print(f"\nFailed / Skipped: {len(fail)}")
-    for r in fail:
-        print(f"  FAIL {Path(r['path']).name:48s} {r['status']}")
+    ok = [r for r in results if r["status"] in ("OK", "CACHED")]
+    fail = [r for r in results if r["status"] not in ("OK", "CACHED")]
+    print(f"\nDownloaded OK: {len(ok)} / {len(results)}")
+    for r in ok:
+        print(f"  OK   {Path(r['path']).name:48s} {r['bytes']/1e6:7.2f} MB")
+    if fail:
+        print(f"\nFailed / Skipped: {len(fail)}")
+        for r in fail:
+            print(f"  FAIL {Path(r['path']).name:48s} {r['status']}")
+
+
+if __name__ == "__main__":
+    main()

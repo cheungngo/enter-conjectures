@@ -51,7 +51,9 @@ with ThreadPoolExecutor(max_workers=8) as ex:
     geo_res = list(ex.map(probe_geo, GEO_LIST))
 
 other_res = probe_other()
-with open("/tmp/suite_108F/probe_manifest.json", "w") as f:
+BASE = Path(os.environ.get("EC108F_BASE", "/tmp/suite_108F"))
+BASE.mkdir(parents=True, exist_ok=True)
+with open(BASE / "probe_manifest.json", "w") as f:
     json.dump({"geo": geo_res, "other": other_res}, f, indent=2)
 
 print("=== GEO ACCESSIBILITY ===")
