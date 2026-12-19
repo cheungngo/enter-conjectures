@@ -1,4 +1,4 @@
-"""Programme EC-2026 (ENTER-CONJECTURES): Open-Access Ageing & Longevity Genomics."""
+"""Programme EC-2026 (ENTER-CONJECTURES): 72-Study Open-Access Ageing & Longevity Genomics."""
 
-__version__ = "2.1.0"
-__suites__ = ("108B", "108Cv")
+__version__ = "3.0.0"
+__suites__ = ("108B", "108Cv", "108Dv", "108F")

@@ -124,5 +124,88 @@ class TestSuite108CvV21AuditFixes(unittest.TestCase):
             self.assertEqual(hashlib.sha256(fp.read_bytes()).hexdigest(), meta["sha256"], f"Hash mismatch: {rel}")
 
 
+
+class TestSuite108DvAnd108Fv3Audit(unittest.TestCase):
+    ROOT = Path(__file__).resolve().parents[1]
+    RES_108DV = ROOT / "results" / "108Dv"
+    RES_108F = ROOT / "results" / "108F"
+    SRC_108DV = ROOT / "src" / "enter_conjectures" / "suite_108dv"
+    SRC_108F = ROOT / "src" / "enter_conjectures" / "suite_108f"
+
+    def test_fix_d1_d2_108dv_notebook_and_modules_compile(self):
+        nb = json.loads((self.ROOT / "notebooks" / "Programme_108Dv_20Studies.ipynb").read_text())
+        for i, cell in enumerate(nb["cells"]):
+            if cell["cell_type"] == "code":
+                src = "".join(cell["source"])
+                clean = "\n".join(l for l in src.splitlines() if not l.lstrip().startswith(("!", "%")))
+                compile(clean, f"108dv_cell_{i}.py", "exec")
+        for fn in ("core_108dv.py", "run_part1_108dv.py", "run_part2_108dv.py", "finalize_108dv.py"):
+            code = (self.SRC_108DV / fn).read_text()
+            compile(code, fn, "exec")
+            self.assertNotIn("/working_dir/", code, f"Hardcoded container path in {fn}")
+
+    def test_108dv_verified_ledger_and_boundaries(self):
+        summary = json.loads((self.RES_108DV / "EC2026_108Dv_VERIFIED_SUMMARY.json").read_text())
+        expected_ids = [f"108Dv{chr(ord('A') + i)}" for i in range(20)]
+        for sid in expected_ids:
+            self.assertIn(sid, summary)
+        bounds = pd.read_csv(self.RES_108DV / "EC2026_108Dv_BOUNDARY_LEDGER.csv")
+        self.assertEqual(len(bounds), 5)
+
+    def test_fix_f1_108fvH_and_108fvN_gse268487_live_populated(self):
+        dfH = pd.read_csv(self.RES_108F / "108FvH_repeat_rna_senescence/108FvH_GSE109700_lamina_ifn_progression.csv")
+        self.assertTrue(dfH["GSE268487_Sen_vs_Qui_g"].notna().all())
+        self.assertTrue(dfH["GSE268487_Sen_vs_Qui_fdr"].notna().all())
+        lam = dfH[dfH["module"] == "A08_Nuclear_Lamina"].iloc[0]
+        self.assertLess(float(lam["GSE268487_Sen_vs_Qui_g"]), -2.0)
+
+        dfN = pd.read_csv(self.RES_108F / "108FvN_polyamine_trigger_heterogeneity/108FvN_polyamine_cross_trigger.csv")
+        g268 = dfN[dfN["context"].str.startswith("GSE268487")]
+        self.assertEqual(len(g268), 20)
+        self.assertTrue((g268["n_genes"] >= 1).all())
+        self.assertTrue(g268["g"].notna().all())
+
+        het = pd.read_csv(self.RES_108F / "108FvN_polyamine_trigger_heterogeneity/108FvN_polyamine_heterogeneity.csv")
+        self.assertTrue((het["n_contexts"] == 6).all())
+        cat = het[het["module"] == "Catabolism"].iloc[0]
+        self.assertFalse(bool(cat["sign_consistent"]))
+
+    def test_fix_f2_108fvQ_paired_gse8479_batch_flag_and_gse5086_clean(self):
+        dfQ = pd.read_csv(self.RES_108F / "108FvQ_exercise_module_replication/108FvQ_exercise_age_replication.csv")
+        self.assertNotIn("GSE5086_age_r", dfQ.columns)
+        self.assertIn("GSE8479_ex_paired_dz_n14", dfQ.columns)
+        self.assertTrue((dfQ["GSE8479_ex_batch_flag"] == "BATCH_CONFOUNDED_CHIP_COLLINEAR").all())
+        self.assertTrue(dfQ["GSE8479_ex_paired_dz_n14"].notna().all())
+
+    def test_fix_f3_108fvA_effect_metric_schema(self):
+        dfA = pd.read_csv(self.RES_108F / "108FvA_atp_synthase_proteomics/108FvA_mito_complex_proteomics.csv")
+        self.assertIn("effect_metric", dfA.columns)
+        self.assertIn("abund_effect", dfA.columns)
+        self.assertNotIn("abund_spearman_r", dfA.columns)
+        sp = dfA[dfA["effect_metric"] == "spearman_r"]
+        self.assertTrue((sp["abund_effect"].abs() <= 1.0).all())
+        hg = dfA[dfA["effect_metric"] == "hedges_g"]
+        self.assertGreater(len(hg), 0)
+
+    def test_fix_f4_108fvR_baseline_note_and_portable_code(self):
+        dfR = pd.read_csv(self.RES_108F / "108FvR_physical_function_benchmark/108FvR_physical_function_cv.csv")
+        self.assertIn("baseline_note", dfR.columns)
+        base = dfR[dfR["model"] == "Baseline_BatchOnly"].iloc[0]
+        self.assertIn("SMALL_N_FOLD_PRIOR_ARTIFACT", str(base["baseline_note"]))
+        p4_code = (self.SRC_108F / "run_phase4_and_package.py").read_text()
+        self.assertIn("mean_fold_auc", p4_code)
+        self.assertNotIn("/working_dir/", p4_code)
+
+    def test_108f_sha256_manifest_integrity(self):
+        mp = self.RES_108F / "SHA256_MANIFEST_108F.json"
+        data = json.loads(mp.read_text())
+        files = data["files"]
+        self.assertGreaterEqual(len(files), 50)
+        for rel, meta in files.items():
+            fp = self.RES_108F / rel
+            self.assertTrue(fp.exists(), f"Missing {rel}")
+            self.assertEqual(hashlib.sha256(fp.read_bytes()).hexdigest(), meta["sha256"], f"Hash mismatch: {rel}")
+
+
 if __name__ == "__main__":
     unittest.main()
