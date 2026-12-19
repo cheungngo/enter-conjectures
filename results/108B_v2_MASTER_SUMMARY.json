@@ -1,0 +1,696 @@
+{
+  "generated_utc": "2026-12-19T14:13:24.370916+00:00",
+  "governance": {
+    "framework": "ENTER-SIS 4.0",
+    "bar_increment": 0,
+    "bot_miss_policy": "bot_MISS != 0.0 (explicit typed sentinel; never coerce to 0.0)",
+    "pipeline_version": "2.0.0",
+    "suite_id": "108B (108BvA-108BvL)"
+  },
+  "108BvA": {
+    "study_id": "108BvA",
+    "srl_true_ensembl_id": "ENSG00000185739",
+    "srl_locus_grch38": "chr16:4189369-4242283",
+    "n_srl_transcripts": 21,
+    "n_tx_overlapping_rs58255304": 21,
+    "n_pairs_gse97084_older": 14,
+    "n_pairs_gse97084_young": 16,
+    "n_pairs_gse330697_acute": 46,
+    "srl_age_gse97084": {
+      "cohort": "GSE97084",
+      "contrast": "Older_vs_Young_PreTraining",
+      "test_type": "unpaired_hedges_g",
+      "gene": "SRL",
+      "effect": -0.7247966281626872,
+      "se": 0.3724582766045606,
+      "p": 0.04725506496641012,
+      "n_pairs_or_total": 31,
+      "q_fdr": 0.09451012993282024
+    },
+    "srl_exercise_older_paired_gse97084": {
+      "cohort": "GSE97084",
+      "contrast": "Post_vs_Pre_Older_PAIRED",
+      "test_type": "paired_cohens_dz",
+      "gene": "SRL",
+      "effect": -0.9874293965327572,
+      "se": 0.3259610413365072,
+      "p": 0.0017401009262124135,
+      "n_pairs_or_total": 14,
+      "q_fdr": 0.011600672841416089
+    },
+    "srl_developmental_adult_vs_infant_gse257558": {
+      "cohort": "GSE257558",
+      "contrast": "Adult_30_56y_vs_Infant_7_28m",
+      "test_type": "unpaired_hedges_g",
+      "gene": "SRL",
+      "effect": -1.5156073216600623,
+      "se": 0.7051731797717472,
+      "p": 0.04381257562763586,
+      "n_pairs_or_total": 11,
+      "q_fdr": 0.2190628781381793
+    },
+    "n_fdr05_older_exercise_paired": 7,
+    "isoform_ratio_R_SRL": "bot_MISS[RAW_FASTQ_SPLICING_NOT_STAGED_IN_COUNT_MATRIX_MODE]"
+  },
+  "108BvB": {
+    "study_id": "108BvB",
+    "n_assemblies_audited": 7,
+    "xenopus_laevis_genes_detected_v2": 12,
+    "leptobrachium_co_absent": [
+      "BRCA1",
+      "BARD1",
+      "NBR1"
+    ],
+    "leptobrachium_retained_flanks_and_hr": [
+      "VAT1",
+      "IFI35",
+      "RPL27",
+      "BRCA2",
+      "RAD51",
+      "PALB2",
+      "ATM",
+      "ATR",
+      "TP53BP1",
+      "POLE"
+    ],
+    "spea_multiplicata_status": "bot_MISS[UNANNOTATED_GENBANK_GCA_054668525_REQUIRES_TBLASTN_MINIPROT]"
+  },
+  "108BvC": {
+    "study_id": "108BvC",
+    "n_mammals_anage": 1023,
+    "allometry_r2": 0.4982,
+    "top_orders_n5": [
+      {
+        "Order": "Chiroptera",
+        "n_species": 102,
+        "mean_mls_yr": 16.361764705882354,
+        "mean_residual": 0.2675450510472804
+      },
+      {
+        "Order": "Primates",
+        "n_species": 153,
+        "mean_mls_yr": 31.394771241830064,
+        "mean_residual": 0.25063031549041587
+      },
+      {
+        "Order": "Pilosa",
+        "n_species": 5,
+        "mean_mls_yr": 28.76,
+        "mean_residual": 0.14439024459720334
+      },
+      {
+        "Order": "Cingulata",
+        "n_species": 8,
+        "mean_mls_yr": 20.8625,
+        "mean_residual": 0.07153309288687912
+      }
+    ],
+    "human_repair_age_results": [
+      {
+        "pathway": "HR_Repair",
+        "gse113957_age_spearman_r": -0.3450514798110865,
+        "gse113957_age_p": 4.753916181143627e-05,
+        "hgps_vs_young_hedges_g": -1.0673535620725936,
+        "hgps_vs_young_p": 0.009254306851275809,
+        "q_fdr_age": 9.507832362287255e-05
+      },
+      {
+        "pathway": "Replication_Fidelity",
+        "gse113957_age_spearman_r": -0.44990753632060754,
+        "gse113957_age_p": 5.5416494310182847e-08,
+        "hgps_vs_young_hedges_g": -0.8082210484053703,
+        "hgps_vs_young_p": 0.08279580345422963,
+        "q_fdr_age": 2.2166597724073139e-07
+      },
+      {
+        "pathway": "DDR_Signaling",
+        "gse113957_age_spearman_r": -0.06609181684570492,
+        "gse113957_age_p": 0.44974502554397944,
+        "hgps_vs_young_hedges_g": -0.08968461678226722,
+        "hgps_vs_young_p": 0.7492498634685967,
+        "q_fdr_age": 0.44974502554397944
+      },
+      {
+        "pathway": "Base_Excision_Repair",
+        "gse113957_age_spearman_r": -0.4615125725977185,
+        "gse113957_age_p": 2.2569630102744204e-08,
+        "hgps_vs_young_hedges_g": -0.08393453116531283,
+        "hgps_vs_young_p": 0.8094468812967982,
+        "q_fdr_age": 1.8055704082195363e-07
+      },
+      {
+        "pathway": "Mismatch_Repair",
+        "gse113957_age_spearman_r": -0.26639795739745586,
+        "gse113957_age_p": 0.0019387329380908525,
+        "hgps_vs_young_hedges_g": -0.22760089530205138,
+        "hgps_vs_young_p": 0.5271089153932067,
+        "q_fdr_age": 0.0025849772507878033
+      },
+      {
+        "pathway": "RecQ_Helicases",
+        "gse113957_age_spearman_r": -0.3645522266350556,
+        "gse113957_age_p": 1.6036377767300284e-05,
+        "hgps_vs_young_hedges_g": -0.5878280600849617,
+        "hgps_vs_young_p": 0.06538498956509212,
+        "q_fdr_age": 4.276367404613409e-05
+      },
+      {
+        "pathway": "SMC_Maintenance",
+        "gse113957_age_spearman_r": -0.21130911295517577,
+        "gse113957_age_p": 0.01462361385495587,
+        "hgps_vs_young_hedges_g": 0.03712284168564796,
+        "hgps_vs_young_p": 0.9030648431586119,
+        "q_fdr_age": 0.016712701548520996
+      },
+      {
+        "pathway": "Repair_minus_Replication",
+        "gse113957_age_spearman_r": 0.32699466583672054,
+        "gse113957_age_p": 0.00012221024945329847,
+        "hgps_vs_young_hedges_g": -0.623465783330075,
+        "hgps_vs_young_p": 0.07210985821345005,
+        "q_fdr_age": 0.00019553639912527754
+      }
+    ],
+    "cross_species_41mammal_expr": "bot_MISS[URSUEUGEN_GDRIVE_GATED_EXTERNAL_FILES]"
+  },
+  "108BvD": {
+    "study_id": "108BvD",
+    "gse65515_tnf_raw_count_sum_verified": 0.0,
+    "n_cd4_genes": 18,
+    "n_cd4_dmr_hits_40v90": 16,
+    "n_centenarian_cpgs_tested": 277,
+    "n_cpgs_fdr05_unadj": 3,
+    "n_cpgs_fdr05_PC_Sex_adj": 0,
+    "top_cpgs_PC_Sex_adj": [
+      {
+        "probeID": "cg17741993",
+        "genesUniq": "TNF",
+        "beta_cent_PC_Sex_adj": -0.1029479459021054,
+        "p_adj": 0.0025005066338248776,
+        "q_adj": 0.3755109193473311
+      },
+      {
+        "probeID": "cg27368828",
+        "genesUniq": "PRF1",
+        "beta_cent_PC_Sex_adj": -0.06344873566672143,
+        "p_adj": 0.0027112701757930043,
+        "q_adj": 0.3755109193473311
+      },
+      {
+        "probeID": "cg21542303",
+        "genesUniq": "NFKB1",
+        "beta_cent_PC_Sex_adj": -0.09311377048489283,
+        "p_adj": 0.0061641628796910595,
+        "q_adj": 0.4664782108442293
+      },
+      {
+        "probeID": "cg14217420",
+        "genesUniq": "IL7R",
+        "beta_cent_PC_Sex_adj": -0.022620689098258262,
+        "p_adj": 0.01080854617685507,
+        "q_adj": 0.4664782108442293
+      },
+      {
+        "probeID": "cg12433559",
+        "genesUniq": "PRF1",
+        "beta_cent_PC_Sex_adj": -0.041726027070112554,
+        "p_adj": 0.010868983211894945,
+        "q_adj": 0.4664782108442293
+      }
+    ]
+  },
+  "108BvE": {
+    "study_id": "108BvE",
+    "top_sen_vs_qui_delta_log2FC": [
+      {
+        "gene": "ODC1",
+        "delta_log2FC_sen_vs_qui": 2.788641,
+        "p_sen_vs_qui": 4.341207958200962e-23,
+        "q_sen_vs_qui": 8.682415916401924e-22
+      },
+      {
+        "gene": "CDKN2A",
+        "delta_log2FC_sen_vs_qui": 2.470733,
+        "p_sen_vs_qui": 5.388035610924132e-17,
+        "q_sen_vs_qui": 5.388035610924132e-16
+      },
+      {
+        "gene": "SRM",
+        "delta_log2FC_sen_vs_qui": 1.9155030000000002,
+        "p_sen_vs_qui": 3.419098089363122e-14,
+        "q_sen_vs_qui": 2.279398726242081e-13
+      },
+      {
+        "gene": "MAP1LC3B",
+        "delta_log2FC_sen_vs_qui": 1.696527,
+        "p_sen_vs_qui": 6.173812190210396e-11,
+        "q_sen_vs_qui": 3.0869060951051983e-10
+      },
+      {
+        "gene": "LMNB1",
+        "delta_log2FC_sen_vs_qui": -1.450358,
+        "p_sen_vs_qui": 1.1623941252753663e-07,
+        "q_sen_vs_qui": 4.6495765011014647e-07
+      }
+    ],
+    "cc_adjusted_polyamine_autophagy": {
+      "r": -0.0574,
+      "p": 0.5115021971150329
+    },
+    "cc_adjusted_hypusination_autophagy": {
+      "r": -0.3568,
+      "p": 2.4978561909306842e-05
+    }
+  },
+  "108BvF": {
+    "study_id": "108BvF",
+    "results": [
+      {
+        "cohort": "GSE113957",
+        "context": "Chronological_Age_Spearman",
+        "metric": "NAD_Balance",
+        "test_level": "sample_level_Z",
+        "effect": 0.3056469095019516,
+        "p": 0.0003467272710734712,
+        "q_fdr": 0.0024270908975142984
+      },
+      {
+        "cohort": "GSE113957",
+        "context": "Chronological_Age_Spearman",
+        "metric": "Z_sirtuins",
+        "test_level": "sample_level_Z",
+        "effect": -0.22759800208011594,
+        "p": 0.008421570518078302,
+        "q_fdr": 0.019650331208849372
+      },
+      {
+        "cohort": "GSE113957",
+        "context": "HGPS_vs_Young",
+        "metric": "NAD_Balance",
+        "test_level": "sample_level_Z",
+        "effect": -0.25439286706340114,
+        "p": 0.5724302971241565,
+        "q_fdr": 0.6678353466448493
+      },
+      {
+        "cohort": "GSE262856",
+        "context": "Bleo_vs_PDL30",
+        "metric": "NAD_Balance",
+        "test_level": "sample_level_Z",
+        "effect": 7.424207222895515,
+        "p": 0.00371380434344215,
+        "q_fdr": 0.012998315202047524
+      },
+      {
+        "cohort": "GSE97084",
+        "context": "Older_vs_Young_Muscle",
+        "metric": "NAD_Balance",
+        "test_level": "sample_level_Z_unpaired",
+        "effect": 0.4656684088334346,
+        "p": 0.17891568217108705,
+        "q_fdr": 0.25048195503952186
+      },
+      {
+        "cohort": "GSE97084",
+        "context": "Post_vs_Pre_Exercise_Older_PAIRED",
+        "metric": "NAD_Balance",
+        "test_level": "sample_level_Z_paired_dz",
+        "effect": -0.49931738055288666,
+        "p": 0.06865291885593593,
+        "q_fdr": 0.12014260799788787
+      },
+      {
+        "cohort": "GSE268487",
+        "context": "Sen_vs_Qui_GeneLevel",
+        "metric": "NAD_Balance",
+        "test_level": "gene_level_logFC_not_sample_Z",
+        "effect": 0.11343079823108235,
+        "p": 0.7977490400985642,
+        "q_fdr": 0.7977490400985642
+      }
+    ]
+  },
+  "108BvG": {
+    "study_id": "108BvG",
+    "results": [
+      {
+        "cohort": "GSE113957",
+        "contrast": "Age_Continuous",
+        "raw_effect": -0.23088639332241007,
+        "raw_p": 0.007499606298291746,
+        "oxphos_adj_effect": 0.0033201662778660625,
+        "oxphos_adj_p": 0.022150465266687024
+      },
+      {
+        "cohort": "GSE97084",
+        "contrast": "Older_vs_Young_Pre",
+        "raw_effect": -0.3944790082059596,
+        "raw_p": 0.28283746551970373,
+        "oxphos_adj_effect": -0.007266680178797372,
+        "oxphos_adj_p": 0.9841256478351934
+      },
+      {
+        "cohort": "GSE97084",
+        "contrast": "Post_vs_Pre_Older_PAIRED",
+        "raw_effect": 0.36571602663726815,
+        "raw_p": 0.16968547055483263,
+        "oxphos_adj_effect": 0.04405254890407972,
+        "oxphos_adj_p": 0.8636746732886499
+      }
+    ]
+  },
+  "108BvH": {
+    "study_id": "108BvH",
+    "coordination_summary": [
+      {
+        "n_samples": 43,
+        "mean_pairwise_r": 0.8481272582801663,
+        "boot_ci95_lo": 0.767979093512066,
+        "boot_ci95_hi": 0.9039283429751154,
+        "median_pairwise_r": 0.8653822745302487,
+        "mean_within_sample_dispersion": 0.3531948880374206,
+        "mean_cct_expr": 6.156695101352435,
+        "group": "GSE113957_Young_<30y"
+      },
+      {
+        "n_samples": 40,
+        "mean_pairwise_r": 0.9228138095155318,
+        "boot_ci95_lo": 0.8887428691001509,
+        "boot_ci95_hi": 0.9480095633570458,
+        "median_pairwise_r": 0.9290893706091357,
+        "mean_within_sample_dispersion": 0.2650731478605349,
+        "mean_cct_expr": 6.061429310979605,
+        "group": "GSE113957_Mid_30-64y"
+      },
+      {
+        "n_samples": 50,
+        "mean_pairwise_r": 0.8692626549235912,
+        "boot_ci95_lo": 0.8083778031627264,
+        "boot_ci95_hi": 0.9114774335344099,
+        "median_pairwise_r": 0.8682085340101111,
+        "mean_within_sample_dispersion": 0.33074188298595336,
+        "mean_cct_expr": 5.871377074924495,
+        "group": "GSE113957_Old_>=65y"
+      },
+      {
+        "n_samples": 10,
+        "mean_pairwise_r": 0.8388193043971167,
+        "boot_ci95_lo": 0.40681710058800036,
+        "boot_ci95_hi": 0.9438903202847989,
+        "median_pairwise_r": 0.8531094712187169,
+        "mean_within_sample_dispersion": 0.372565061791365,
+        "mean_cct_expr": 6.182133659887655,
+        "group": "GSE113957_HGPS"
+      },
+      {
+        "n_samples": 17,
+        "mean_pairwise_r": 0.8156290037068855,
+        "boot_ci95_lo": 0.34311734275102157,
+        "boot_ci95_hi": 0.9321711596373699,
+        "median_pairwise_r": 0.8065521643118578,
+        "mean_within_sample_dispersion": 0.4019924302661429,
+        "mean_cct_expr": 6.210619909916797,
+        "group": "GSE97084_Young_Pre"
+      },
+      {
+        "n_samples": 14,
+        "mean_pairwise_r": 0.6150820720669651,
+        "boot_ci95_lo": 0.36052794523403425,
+        "boot_ci95_hi": 0.7442992342610618,
+        "median_pairwise_r": 0.6229407964342971,
+        "mean_within_sample_dispersion": 0.5809790162995802,
+        "mean_cct_expr": 6.195441783805025,
+        "group": "GSE97084_Older_Pre"
+      },
+      {
+        "n_samples": 14,
+        "mean_pairwise_r": 0.7471237154756256,
+        "boot_ci95_lo": 0.3065168924101246,
+        "boot_ci95_hi": 0.8668463889331206,
+        "median_pairwise_r": 0.7612536125388099,
+        "mean_within_sample_dispersion": 0.47356496673740966,
+        "mean_cct_expr": 6.276625112362254,
+        "group": "GSE97084_Older_Post"
+      }
+    ],
+    "muscle_older_vs_young_delta_r": -0.2005,
+    "muscle_older_vs_young_perm_p_1000": 0.8402,
+    "muscle_exercise_paired_dispersion_n": 14,
+    "muscle_exercise_paired_dispersion_mean_pre": 0.4323,
+    "muscle_exercise_paired_dispersion_mean_post": 0.5573,
+    "muscle_exercise_paired_t_p": 0.042,
+    "muscle_exercise_paired_wilcoxon_p": 0.0353
+  },
+  "108BvI": {
+    "study_id": "108BvI",
+    "n_genes_mapped": 21907,
+    "classical_tpe_1mb": {
+      "n": 737,
+      "delta_abs_lfc": -0.0072,
+      "perm_p_1000": 0.9071,
+      "delta_frac_up": 0.0016,
+      "perm_p_up_1000": 0.9251
+    },
+    "tpe_old_1_5mb": {
+      "n": 2137,
+      "delta_abs_lfc": 0.1785,
+      "perm_p_1000": 0.001,
+      "delta_frac_up": 0.0019,
+      "perm_p_up_1000": 0.8591
+    },
+    "logcpm_tertile_sensitivity": [
+      {
+        "cpm_tertile": "Low_CPM",
+        "n_1mb": 203,
+        "delta_abs_lfc_1mb": 0.3942,
+        "mannwhitney_p": 0.004321906196473842
+      },
+      {
+        "cpm_tertile": "Mid_CPM",
+        "n_1mb": 295,
+        "delta_abs_lfc_1mb": -0.1241,
+        "mannwhitney_p": 0.7455888987266401
+      },
+      {
+        "cpm_tertile": "High_CPM",
+        "n_1mb": 239,
+        "delta_abs_lfc_1mb": -0.1444,
+        "mannwhitney_p": 0.030074917935624623
+      }
+    ]
+  },
+  "108BvJ": {
+    "study_id": "108BvJ",
+    "tissue_aware_quadrants": [
+      {
+        "module": "M01_DNA_Repair",
+        "fibroblast_age_r": -0.352,
+        "muscle_age_hedges_g": 1.0641,
+        "muscle_age_r_equiv": 0.4697,
+        "muscle_exercise_paired_dz": 0.7993,
+        "centenarian_cd4_g": -2.3728,
+        "tissue_ageing_class": "Divergent_FibroblastDown_MuscleUp"
+      },
+      {
+        "module": "M02_Replication_Fidelity",
+        "fibroblast_age_r": -0.4634,
+        "muscle_age_hedges_g": 1.7358,
+        "muscle_age_r_equiv": 0.6555,
+        "muscle_exercise_paired_dz": -0.0425,
+        "centenarian_cd4_g": 0.4303,
+        "tissue_ageing_class": "Divergent_FibroblastDown_MuscleUp"
+      },
+      {
+        "module": "M03_Chromosome_Structure",
+        "fibroblast_age_r": -0.2803,
+        "muscle_age_hedges_g": 1.3554,
+        "muscle_age_r_equiv": 0.561,
+        "muscle_exercise_paired_dz": 0.3713,
+        "centenarian_cd4_g": -1.0712,
+        "tissue_ageing_class": "Divergent_FibroblastDown_MuscleUp"
+      },
+      {
+        "module": "M04_Telomere_Maintenance",
+        "fibroblast_age_r": -0.4088,
+        "muscle_age_hedges_g": 1.3048,
+        "muscle_age_r_equiv": 0.5464,
+        "muscle_exercise_paired_dz": -0.0315,
+        "centenarian_cd4_g": -0.8486,
+        "tissue_ageing_class": "Divergent_FibroblastDown_MuscleUp"
+      },
+      {
+        "module": "M05_NAD_Biosynthesis",
+        "fibroblast_age_r": 0.2536,
+        "muscle_age_hedges_g": 0.7717,
+        "muscle_age_r_equiv": 0.36,
+        "muscle_exercise_paired_dz": 0.16,
+        "centenarian_cd4_g": -1.4029,
+        "tissue_ageing_class": "Concordant_Up_BothTissues"
+      },
+      {
+        "module": "M06_NAD_Consumption",
+        "fibroblast_age_r": -0.1786,
+        "muscle_age_hedges_g": 0.2652,
+        "muscle_age_r_equiv": 0.1314,
+        "muscle_exercise_paired_dz": 0.5976,
+        "centenarian_cd4_g": 1.2887,
+        "tissue_ageing_class": "Divergent_FibroblastDown_MuscleUp"
+      },
+      {
+        "module": "M07_Polyamine_Hypusination",
+        "fibroblast_age_r": -0.5022,
+        "muscle_age_hedges_g": 0.3958,
+        "muscle_age_r_equiv": 0.1941,
+        "muscle_exercise_paired_dz": -0.1332,
+        "centenarian_cd4_g": 0.7776,
+        "tissue_ageing_class": "Divergent_FibroblastDown_MuscleUp"
+      },
+      {
+        "module": "M08_MitoRNA_Maintenance",
+        "fibroblast_age_r": -0.2309,
+        "muscle_age_hedges_g": -0.3945,
+        "muscle_age_r_equiv": -0.1935,
+        "muscle_exercise_paired_dz": 0.3657,
+        "centenarian_cd4_g": -2.5932,
+        "tissue_ageing_class": "Concordant_Down_BothTissues"
+      },
+      {
+        "module": "M09_Mitophagy_Autophagy",
+        "fibroblast_age_r": 0.4223,
+        "muscle_age_hedges_g": 0.7705,
+        "muscle_age_r_equiv": 0.3595,
+        "muscle_exercise_paired_dz": 0.0089,
+        "centenarian_cd4_g": -0.613,
+        "tissue_ageing_class": "Concordant_Up_BothTissues"
+      },
+      {
+        "module": "M10_Chaperonin_Proteostasis",
+        "fibroblast_age_r": -0.4164,
+        "muscle_age_hedges_g": -0.1577,
+        "muscle_age_r_equiv": -0.0786,
+        "muscle_exercise_paired_dz": 0.2328,
+        "centenarian_cd4_g": -0.2512,
+        "tissue_ageing_class": "Concordant_Down_BothTissues"
+      },
+      {
+        "module": "M11_Calcium_Handling",
+        "fibroblast_age_r": -0.097,
+        "muscle_age_hedges_g": 0.3397,
+        "muscle_age_r_equiv": 0.1675,
+        "muscle_exercise_paired_dz": -1.3377,
+        "centenarian_cd4_g": 0.0771,
+        "tissue_ageing_class": "Divergent_FibroblastDown_MuscleUp"
+      },
+      {
+        "module": "M12_Immune_Checkpoints",
+        "fibroblast_age_r": -0.0336,
+        "muscle_age_hedges_g": 1.1224,
+        "muscle_age_r_equiv": 0.4894,
+        "muscle_exercise_paired_dz": -0.1818,
+        "centenarian_cd4_g": 0.1822,
+        "tissue_ageing_class": "Divergent_FibroblastDown_MuscleUp"
+      }
+    ]
+  },
+  "108BvK": {
+    "study_id": "108BvK",
+    "timepoint_counts": {
+      "0h_Young": 14,
+      "0h_Aged": 8,
+      "10d_Young": 4,
+      "10d_Aged": 8,
+      "72h_Young": 14,
+      "72h_Aged": 8,
+      "7d_Young": 12,
+      "7d_Aged": 6,
+      "Tissue_Aged": 10
+    },
+    "n_total_cpgs": 660,
+    "n_fdr05_tp_adj": 0,
+    "n_fdr05_Tissue_only": 0,
+    "n_fdr05_0h_only": 0,
+    "n_srl_fdr05_tp_adj": 0,
+    "n_srl_fdr05_Tissue_only": 0,
+    "top_genes_tp_adj": [
+      {
+        "genesUniq": "ATP2A2",
+        "n_cpgs": 47,
+        "n_fdr05_tp_adj": 0,
+        "n_fdr05_Tissue_only": 0,
+        "n_fdr05_0h_only": 0,
+        "mean_beta_tp_adj": 0.01474975009886242,
+        "mean_db_Tissue": NaN
+      },
+      {
+        "genesUniq": "ATP2A3",
+        "n_cpgs": 64,
+        "n_fdr05_tp_adj": 0,
+        "n_fdr05_Tissue_only": 0,
+        "n_fdr05_0h_only": 0,
+        "mean_beta_tp_adj": 0.0052283734627924456,
+        "mean_db_Tissue": NaN
+      },
+      {
+        "genesUniq": "CACNA1S",
+        "n_cpgs": 31,
+        "n_fdr05_tp_adj": 0,
+        "n_fdr05_Tissue_only": 0,
+        "n_fdr05_0h_only": 0,
+        "mean_beta_tp_adj": 0.01939345316198673,
+        "mean_db_Tissue": NaN
+      },
+      {
+        "genesUniq": "CASQ1",
+        "n_cpgs": 15,
+        "n_fdr05_tp_adj": 0,
+        "n_fdr05_Tissue_only": 0,
+        "n_fdr05_0h_only": 0,
+        "mean_beta_tp_adj": 0.00738648436450857,
+        "mean_db_Tissue": NaN
+      },
+      {
+        "genesUniq": "CASQ2",
+        "n_cpgs": 26,
+        "n_fdr05_tp_adj": 0,
+        "n_fdr05_Tissue_only": 0,
+        "n_fdr05_0h_only": 0,
+        "mean_beta_tp_adj": 0.032229335409246544,
+        "mean_db_Tissue": NaN
+      }
+    ]
+  },
+  "108BvL": {
+    "study_id": "108BvL",
+    "n_atlas_tests": 84,
+    "n_fdr05": 28,
+    "cv_benchmark_leakage_free": [
+      {
+        "model": "Baseline_TrainMean",
+        "n_donors": 133,
+        "MAE_years": 25.87,
+        "RMSE_years": 29.09,
+        "Spearman_r": NaN,
+        "Spearman_p": NaN,
+        "R2": -0.0245
+      },
+      {
+        "model": "Module_OLS_LeakageFree",
+        "n_donors": 133,
+        "MAE_years": 20.27,
+        "RMSE_years": 25.12,
+        "Spearman_r": 0.4713,
+        "Spearman_p": 1.032957705516494e-08,
+        "R2": 0.2362
+      },
+      {
+        "model": "NestedCV_Ridge_12Modules_LeakageFree",
+        "n_donors": 133,
+        "MAE_years": 20.43,
+        "RMSE_years": 25.02,
+        "Spearman_r": 0.4674,
+        "Spearman_p": 1.4159416844885254e-08,
+        "R2": 0.2425
+      }
+    ]
+  }
+}
