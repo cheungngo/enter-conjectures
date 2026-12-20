@@ -1,0 +1,103 @@
+{
+  "study_id": "083FvH",
+  "title": "Subtelomeric Transcriptional Enrichment & 1Mb Hi-C Contact Remodeling (GSE133292 & GSE268487)",
+  "status": "LIVE_COMPLETED",
+  "governance": {
+    "PROGRAM_ID": "083F",
+    "PROGRAM_TITLE": "083F v2.0 \u2014 Integrative Genomics of Longevity, Cellular Maintenance and Human Healthspan",
+    "PROGRAM_VERSION": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_PUBLISHED_AGGREGATE_GWAS_SUMSTATS": true,
+    "ALLOW_MANUAL_APPROVAL_REQUIRED": false,
+    "ALLOW_PROPRIETARY_DATA": false,
+    "BAR_INCREMENT": 0,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "ALLOW_SILENT_STATISTICAL_FALLBACK": false,
+    "ALLOW_HARDCODED_EMPIRICAL_VERDICTS": false,
+    "PRIMARY_FDR_ALPHA": 0.05,
+    "RNG_SEED": 83062026,
+    "STRICT_RFC8259_JSON": true,
+    "GOVERNANCE_LEDGERS_COUNT": 20,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "phase0_correction": "Removed erroneous comparative-longevity accession from Hi-C queue; executed genuine GSE133292 1Mb ICE-normalized Hi-C contact maps live and enforced subtelomeric transcriptional enrichment claim ceiling (definitive TPE-OLD requires direct telomere-length/Capture Hi-C loop verification).",
+  "claim_ceiling": "SUBTELOMERIC_TRANSCRIPTIONAL_AND_1MB_HIC_REMODELING_NOT_DEFINITIVE_TPE_OLD",
+  "datasets": [
+    "GSE133292_RNA",
+    "GSE133292_HiC_1Mb_ICED",
+    "GSE268487",
+    "GSE164471_HG19en82_Coords"
+  ],
+  "n_mapped_genes": 31170,
+  "distance_band_summary": {
+    "0_1Mb": {
+      "n_genes_rs": 943,
+      "mean_abs_lfc_rs": 0.22336333584024848,
+      "mean_signed_lfc_rs": 0.10494904203171355,
+      "mwu_p_vs_gt10Mb_rs": 0.3606259162710387,
+      "n_genes_268": 0,
+      "mean_abs_lfc_268": null,
+      "mwu_p_vs_gt10Mb_268": 1.0
+    },
+    "1_5Mb_Subtelomeric": {
+      "n_genes_rs": 2489,
+      "mean_abs_lfc_rs": 0.24981815423636403,
+      "mean_signed_lfc_rs": 0.0852007082605513,
+      "mwu_p_vs_gt10Mb_rs": 0.00016640228171476798,
+      "n_genes_268": 4,
+      "mean_abs_lfc_268": 3.0509374372349036,
+      "mwu_p_vs_gt10Mb_268": 1.0
+    },
+    "5_10Mb": {
+      "n_genes_rs": 2603,
+      "mean_abs_lfc_rs": 0.22922014782960326,
+      "mean_signed_lfc_rs": 0.08535673404004791,
+      "mwu_p_vs_gt10Mb_rs": 0.03274341374224731,
+      "n_genes_268": 4,
+      "mean_abs_lfc_268": 7.506535056161105,
+      "mwu_p_vs_gt10Mb_268": 1.0
+    },
+    "gt_10Mb": {
+      "n_genes_rs": 25135,
+      "mean_abs_lfc_rs": 0.26582458630457306,
+      "mean_signed_lfc_rs": 0.11297955766288445,
+      "mwu_p_vs_gt10Mb_rs": 1.0,
+      "n_genes_268": 23,
+      "mean_abs_lfc_268": 3.1601697340992057,
+      "mwu_p_vs_gt10Mb_268": 1.0
+    }
+  },
+  "subtelomeric_1_5Mb_acat_p": 0.0003992383849229938,
+  "gse133292_hic_1mb_remodeling": {
+    "n_1Mb_bins": 3114,
+    "G_subtelomeric_median_iced": 954.238613,
+    "RS_subtelomeric_median_iced": 792.787626,
+    "G_interior_median_iced": 936.2243355,
+    "RS_interior_median_iced": 785.0168105,
+    "RS_vs_G_subtelomeric_mwu_p": 4.253878979596521e-09,
+    "RS_vs_G_interior_mwu_p": 1.371953518681373e-83,
+    "subtelomeric_ratio_RS_over_G": 0.8308064829902246,
+    "interior_ratio_RS_over_G": 0.8384922082598439,
+    "Q_subtelomeric_median_iced": 887.631973,
+    "RS_vs_Q_subtelomeric_mwu_p": 0.012877957373430487
+  },
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083FvH",
+      "status": "bot_MISS",
+      "code": "GSE135090_CAPTURE_HIC_HIGHRES_LOOPS",
+      "reason": "High-resolution 40kb / Capture Hi-C telomere-loop datasets (GSE135090 / SuperSeries GSE135093) staged for Colab Stage 2; 1Mb ICE-normalized Hi-C contact remodeling (GSE133292) and subtelomeric expression executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135090",
+      "colab_stage": "Colab_Stage2_Capture_HiC"
+    }
+  ]
+}

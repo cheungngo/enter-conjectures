@@ -1,0 +1,130 @@
+{
+  "study_id": "083HvP",
+  "title": "Splicing-Mediated Molecular Resilience (Isoform Usage vs Gene Expression)",
+  "status": "COMPLETED_EMPIRICAL",
+  "enter_genomics_algorithms_used": [
+    "Isoform_Usage_Fraction_Bootstrap_OLS",
+    "GTEx_v8_Live_sQTL_Audit",
+    "BH_FDR"
+  ],
+  "dataset": "GSE164471 GESTALT Human Skeletal Muscle ENST Isoform TPMs (n=53, ages 22-83 yr) + GTEx v8 Live sQTL API",
+  "n_expressed_isoforms_tested": 103,
+  "classification_counts": {
+    "NULL_NO_AGE_ASSOCIATION": 101,
+    "ISOFORM_USAGE_SPECIFIC": 2
+  },
+  "n_isoform_specific_p_lt_0_05": 2,
+  "top_isoform_switches": [
+    {
+      "system": "Mitochondrial_OXPHOS",
+      "gene": "TFAM",
+      "transcript_id": "ENST00000373895",
+      "n_donors": 53,
+      "mean_isoform_fraction": 0.2148331,
+      "gene_beta_log2tpm_per_decade": -0.02657353,
+      "gene_p": 0.70146892,
+      "isoform_frac_beta_per_decade": -0.02475457,
+      "isoform_frac_ci95_lo": -0.04547332,
+      "isoform_frac_ci95_hi": -0.00211645,
+      "isoform_frac_p": 0.04022766,
+      "splicing_classification": "ISOFORM_USAGE_SPECIFIC",
+      "bh_fdr_isoform": 0.95393693
+    },
+    {
+      "system": "Mitochondrial_OXPHOS",
+      "gene": "TFAM",
+      "transcript_id": "ENST00000487519",
+      "n_donors": 53,
+      "mean_isoform_fraction": 0.53275038,
+      "gene_beta_log2tpm_per_decade": -0.02657353,
+      "gene_p": 0.70146892,
+      "isoform_frac_beta_per_decade": 0.03036391,
+      "isoform_frac_ci95_lo": 0.00043893,
+      "isoform_frac_ci95_hi": 0.05752227,
+      "isoform_frac_p": 0.04787055,
+      "splicing_classification": "ISOFORM_USAGE_SPECIFIC",
+      "bh_fdr_isoform": 0.95393693
+    },
+    {
+      "system": "RNA_Processing",
+      "gene": "RBFOX2",
+      "transcript_id": "ENST00000414461",
+      "n_donors": 53,
+      "mean_isoform_fraction": 0.07356142,
+      "gene_beta_log2tpm_per_decade": 0.04793654,
+      "gene_p": 0.53955475,
+      "isoform_frac_beta_per_decade": 0.00836934,
+      "isoform_frac_ci95_lo": 0.00045581,
+      "isoform_frac_ci95_hi": 0.01707109,
+      "isoform_frac_p": 0.0720655,
+      "splicing_classification": "NULL_NO_AGE_ASSOCIATION",
+      "bh_fdr_isoform": 0.95393693
+    },
+    {
+      "system": "Nuclear_Transport",
+      "gene": "EMD",
+      "transcript_id": "ENST00000468294",
+      "n_donors": 50,
+      "mean_isoform_fraction": 0.40878526,
+      "gene_beta_log2tpm_per_decade": -0.00662905,
+      "gene_p": 0.90727228,
+      "isoform_frac_beta_per_decade": -0.03431271,
+      "isoform_frac_ci95_lo": -0.0708599,
+      "isoform_frac_ci95_hi": 0.00610524,
+      "isoform_frac_p": 0.08027775,
+      "splicing_classification": "NULL_NO_AGE_ASSOCIATION",
+      "bh_fdr_isoform": 0.95393693
+    },
+    {
+      "system": "SRL_Calcium_SOCE",
+      "gene": "RYR1",
+      "transcript_id": "ENST00000600337",
+      "n_donors": 53,
+      "mean_isoform_fraction": 0.12884183,
+      "gene_beta_log2tpm_per_decade": 0.1018352,
+      "gene_p": 0.3058182,
+      "isoform_frac_beta_per_decade": 0.01230958,
+      "isoform_frac_ci95_lo": -0.0033882,
+      "isoform_frac_ci95_hi": 0.02754737,
+      "isoform_frac_p": 0.08040825,
+      "splicing_classification": "NULL_NO_AGE_ASSOCIATION",
+      "bh_fdr_isoform": 0.95393693
+    },
+    {
+      "system": "SRL_Calcium_SOCE",
+      "gene": "RYR1",
+      "transcript_id": "ENST00000594111",
+      "n_donors": 53,
+      "mean_isoform_fraction": 0.06291098,
+      "gene_beta_log2tpm_per_decade": 0.1018352,
+      "gene_p": 0.3058182,
+      "isoform_frac_beta_per_decade": 0.00545667,
+      "isoform_frac_ci95_lo": -0.00169234,
+      "isoform_frac_ci95_hi": 0.01143675,
+      "isoform_frac_p": 0.08403858,
+      "splicing_classification": "NULL_NO_AGE_ASSOCIATION",
+      "bh_fdr_isoform": 0.95393693
+    }
+  ],
+  "gtex_v8_live_sqtl_hits": [
+    {
+      "gene": "SRL",
+      "gencodeId": "ENSG00000185739.13",
+      "n_eqtl_muscle": 1,
+      "n_sqtl_muscle": 105,
+      "status": "OK",
+      "top_eqtl_p": 5e-08,
+      "top_sqtl_p": 9.264249999999999e-186
+    },
+    {
+      "gene": "STIM1",
+      "gencodeId": "ENSG00000167323.11",
+      "n_eqtl_muscle": 5,
+      "n_sqtl_muscle": 230,
+      "status": "OK",
+      "top_eqtl_p": 2.376e-05,
+      "top_sqtl_p": 1.26425e-38
+    }
+  ],
+  "bot_miss": []
+}

@@ -1,0 +1,172 @@
+{
+  "study_id": "083FvO",
+  "title": "7q22.3 (CCDC71L / PRKAR2B) Arterial cis-eQTL/sQTL & eQTL Catalogue Release 8 Audit",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "governance": {
+    "PROGRAM_ID": "083F",
+    "PROGRAM_TITLE": "083F v2.0 \u2014 Integrative Genomics of Longevity, Cellular Maintenance and Human Healthspan",
+    "PROGRAM_VERSION": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_PUBLISHED_AGGREGATE_GWAS_SUMSTATS": true,
+    "ALLOW_MANUAL_APPROVAL_REQUIRED": false,
+    "ALLOW_PROPRIETARY_DATA": false,
+    "BAR_INCREMENT": 0,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "ALLOW_SILENT_STATISTICAL_FALLBACK": false,
+    "ALLOW_HARDCODED_EMPIRICAL_VERDICTS": false,
+    "PRIMARY_FDR_ALPHA": 0.05,
+    "RNG_SEED": 83062026,
+    "STRICT_RFC8259_JSON": true,
+    "GOVERNANCE_LEDGERS_COUNT": 20,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "ukb_aggregate_gwas_policy": "PUBLIC_DATA_ONLY=True permits publicly released aggregate GWAS summary statistics (Timmers 2019/2020, Zenin 2019) while strictly prohibiting controlled-access participant records (ALLOW_CONTROLLED_ACCESS=False).",
+  "datasets": [
+    "eQTL_Catalogue_release8.tsv",
+    "eQTL_Catalogue_REST_QTD000131"
+  ],
+  "eqtl_catalogue_total_datasets": 758,
+  "gtex_arterial_qtd_registry": [
+    {
+      "dataset_id": "QTD000131",
+      "tissue_label": "artery (aorta)",
+      "quant_method": "ge",
+      "sample_size": 387
+    },
+    {
+      "dataset_id": "QTD000132",
+      "tissue_label": "artery (aorta)",
+      "quant_method": "exon",
+      "sample_size": 387
+    },
+    {
+      "dataset_id": "QTD000133",
+      "tissue_label": "artery (aorta)",
+      "quant_method": "tx",
+      "sample_size": 387
+    },
+    {
+      "dataset_id": "QTD000134",
+      "tissue_label": "artery (aorta)",
+      "quant_method": "txrev",
+      "sample_size": 387
+    },
+    {
+      "dataset_id": "QTD000135",
+      "tissue_label": "artery (aorta)",
+      "quant_method": "leafcutter",
+      "sample_size": 387
+    },
+    {
+      "dataset_id": "QTD000136",
+      "tissue_label": "artery (coronary)",
+      "quant_method": "ge",
+      "sample_size": 213
+    },
+    {
+      "dataset_id": "QTD000137",
+      "tissue_label": "artery (coronary)",
+      "quant_method": "exon",
+      "sample_size": 213
+    },
+    {
+      "dataset_id": "QTD000138",
+      "tissue_label": "artery (coronary)",
+      "quant_method": "tx",
+      "sample_size": 213
+    },
+    {
+      "dataset_id": "QTD000139",
+      "tissue_label": "artery (coronary)",
+      "quant_method": "txrev",
+      "sample_size": 213
+    },
+    {
+      "dataset_id": "QTD000140",
+      "tissue_label": "artery (coronary)",
+      "quant_method": "leafcutter",
+      "sample_size": 213
+    },
+    {
+      "dataset_id": "QTD000141",
+      "tissue_label": "artery (tibial)",
+      "quant_method": "ge",
+      "sample_size": 584
+    },
+    {
+      "dataset_id": "QTD000142",
+      "tissue_label": "artery (tibial)",
+      "quant_method": "exon",
+      "sample_size": 584
+    },
+    {
+      "dataset_id": "QTD000143",
+      "tissue_label": "artery (tibial)",
+      "quant_method": "tx",
+      "sample_size": 584
+    },
+    {
+      "dataset_id": "QTD000144",
+      "tissue_label": "artery (tibial)",
+      "quant_method": "txrev",
+      "sample_size": 584
+    },
+    {
+      "dataset_id": "QTD000145",
+      "tissue_label": "artery (tibial)",
+      "quant_method": "leafcutter",
+      "sample_size": 584
+    },
+    {
+      "dataset_id": "QTD000286",
+      "tissue_label": "tibial nerve",
+      "quant_method": "ge",
+      "sample_size": 532
+    },
+    {
+      "dataset_id": "QTD000287",
+      "tissue_label": "tibial nerve",
+      "quant_method": "exon",
+      "sample_size": 532
+    },
+    {
+      "dataset_id": "QTD000288",
+      "tissue_label": "tibial nerve",
+      "quant_method": "tx",
+      "sample_size": 532
+    },
+    {
+      "dataset_id": "QTD000289",
+      "tissue_label": "tibial nerve",
+      "quant_method": "txrev",
+      "sample_size": 532
+    },
+    {
+      "dataset_id": "QTD000290",
+      "tissue_label": "tibial nerve",
+      "quant_method": "leafcutter",
+      "sample_size": 532
+    }
+  ],
+  "live_ccdc71l_aorta_top_eqtl": null,
+  "eqtl_rest_error": "HTTP_410",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083FvO",
+      "status": "bot_MISS",
+      "code": "TIMMERS_ZENIN_GWAS_SUMSTATS",
+      "reason": "Full Timmers 2019/2020 & Zenin 2019 healthspan GWAS summary statistics (237-461 MB) staged in Colab Pro Stage 2 for full 7q22.3 regional colocalization & prior sensitivity; eQTL Catalogue Release 8 & live CCDC71L aorta cis-eQTL executed.",
+      "zero_imputed": false,
+      "upstream_url": "https://zenodo.org/records/1302861",
+      "colab_stage": "Colab_Stage2_Longevity_GWAS_Coloc"
+    }
+  ]
+}

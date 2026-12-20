@@ -1,0 +1,70 @@
+{
+  "study_id": "083HvG",
+  "title": "Regulatory Compensation Between Translation and Phosphorylation",
+  "status": "COMPLETED_LEVEL3_TRIANGULATION",
+  "enter_genomics_algorithms_used": [
+    "ALG-H05_multimodal_concordance"
+  ],
+  "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+  "datasets": [
+    "GSE139204 (Mouse Aging + Rapamycin Muscle)",
+    "GSE171322 (Mouse CR Muscle)",
+    "GSE123981 (Liver/Kidney Ribo-seq)"
+  ],
+  "n_modules_triangulated": 8,
+  "rapamycin_vs_aging_rows": [
+    {
+      "module": "A19_Chaperonin_CCT",
+      "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+      "mouse_muscle_aging_30m_vs_10m_sd": 0.35270914,
+      "p_muscle_aging": 0.03678031,
+      "mouse_muscle_rapamycin_vs_30m_sd": 0.53016069,
+      "p_rapamycin": 0.02316788,
+      "liver_translation_age_x_ribo": -0.04847746,
+      "cr_muscle_mean_sd": 1.313763912473102e-15
+    },
+    {
+      "module": "A20_Proteasome",
+      "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+      "mouse_muscle_aging_30m_vs_10m_sd": 0.34796121,
+      "p_muscle_aging": 0.05631142,
+      "mouse_muscle_rapamycin_vs_30m_sd": -0.22225578,
+      "p_rapamycin": 0.3649255,
+      "liver_translation_age_x_ribo": 0.00699173,
+      "cr_muscle_mean_sd": 4.533410683886056e-16
+    },
+    {
+      "module": "H11_Synaptic_Maintenance",
+      "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+      "mouse_muscle_aging_30m_vs_10m_sd": -0.04142955,
+      "p_muscle_aging": 0.63078587,
+      "mouse_muscle_rapamycin_vs_30m_sd": -0.07315221,
+      "p_rapamycin": 0.39914802,
+      "liver_translation_age_x_ribo": -0.02737853,
+      "cr_muscle_mean_sd": -2.0816681711721685e-16
+    },
+    {
+      "module": "H07_Nuclear_Pore",
+      "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+      "mouse_muscle_aging_30m_vs_10m_sd": 0.297896,
+      "p_muscle_aging": 0.12601266,
+      "mouse_muscle_rapamycin_vs_30m_sd": -0.14045011,
+      "p_rapamycin": 0.47159359,
+      "liver_translation_age_x_ribo": -0.02171471,
+      "cr_muscle_mean_sd": -9.390636416621116e-16
+    },
+    {
+      "module": "A16_OXPHOS",
+      "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+      "mouse_muscle_aging_30m_vs_10m_sd": -0.1393151,
+      "p_muscle_aging": 0.62447856,
+      "mouse_muscle_rapamycin_vs_30m_sd": -0.21581846,
+      "p_rapamycin": 0.39172164,
+      "liver_translation_age_x_ribo": 0.09080033,
+      "cr_muscle_mean_sd": 2.1834386150961413e-15
+    }
+  ],
+  "bot_miss": [
+    "bot_MISS[NO_MATCHED_RNA_RIBO_SAMPLE]"
+  ]
+}

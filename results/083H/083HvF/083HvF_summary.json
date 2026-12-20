@@ -1,0 +1,95 @@
+{
+  "study_id": "083HvF",
+  "title": "Translational Stoichiometry Failure in Multiprotein Complexes",
+  "status": "COMPLETED_EMPIRICAL",
+  "enter_genomics_algorithms_used": [
+    "ALG-H04_complex_relative_dispersion",
+    "Expression_Matched_Null_Complexes",
+    "BH_FDR"
+  ],
+  "datasets": [
+    "GSE123981 (Mouse Liver & Kidney RNA + Ribo)",
+    "GSE164471 (Human Skeletal Muscle RNA, n=53)"
+  ],
+  "n_complex_tests": 30,
+  "n_increasing_dispersion_p_lt_0_05": 1,
+  "top_stoichiometry_shifts": [
+    {
+      "cohort": "GSE123981_kidney",
+      "modality": "RNA",
+      "complex": "CCT_TRiC",
+      "n_samples": 10,
+      "n_subunits": 8,
+      "mean_dispersion_young": 0.13880984,
+      "mean_dispersion_aged": 0.29243486,
+      "beta_dispersion_per_year": 0.08744937,
+      "ci95_lo": 0.0428604,
+      "ci95_hi": 0.12045809,
+      "p_ols": 0.00182092,
+      "p_vs_null_complexes": 0.08,
+      "bh_fdr": 0.05462755
+    },
+    {
+      "cohort": "GSE123981_liver",
+      "modality": "RIBO",
+      "complex": "Proteasome",
+      "n_samples": 18,
+      "n_subunits": 12,
+      "mean_dispersion_young": 0.55999421,
+      "mean_dispersion_aged": 0.51008574,
+      "beta_dispersion_per_year": -0.07080075,
+      "ci95_lo": -0.16500704,
+      "ci95_hi": 0.02076611,
+      "p_ols": 0.15212814,
+      "p_vs_null_complexes": 0.53,
+      "bh_fdr": 0.98212695
+    },
+    {
+      "cohort": "GSE164471_Human_Muscle",
+      "modality": "RNA",
+      "complex": "Proteasome",
+      "n_samples": 53,
+      "n_subunits": 12,
+      "mean_dispersion_young": 0.72016619,
+      "mean_dispersion_aged": 0.61154635,
+      "beta_dispersion_per_year": -0.00243554,
+      "ci95_lo": -0.00529177,
+      "ci95_hi": 0.0006072,
+      "p_ols": 0.18280875,
+      "p_vs_null_complexes": null,
+      "bh_fdr": 0.98212695
+    },
+    {
+      "cohort": "GSE164471_Human_Muscle",
+      "modality": "RNA",
+      "complex": "Nuclear_Pore",
+      "n_samples": 53,
+      "n_subunits": 15,
+      "mean_dispersion_young": 0.70174942,
+      "mean_dispersion_aged": 0.75856727,
+      "beta_dispersion_per_year": 0.00263022,
+      "ci95_lo": -0.00212737,
+      "ci95_hi": 0.00732594,
+      "p_ols": 0.24898263,
+      "p_vs_null_complexes": null,
+      "bh_fdr": 0.98212695
+    },
+    {
+      "cohort": "GSE123981_liver",
+      "modality": "RIBO",
+      "complex": "OXPHOS_I_V",
+      "n_samples": 18,
+      "n_subunits": 10,
+      "mean_dispersion_young": 0.46933474,
+      "mean_dispersion_aged": 0.42784697,
+      "beta_dispersion_per_year": -0.06760285,
+      "ci95_lo": -0.18299466,
+      "ci95_hi": 0.03509917,
+      "p_ols": 0.26055086,
+      "p_vs_null_complexes": 0.46,
+      "bh_fdr": 0.98212695
+    }
+  ],
+  "interpretation_ceiling": "MAD dispersion is a proxy for relative subunit imbalance, not direct evidence of complex assembly failure.",
+  "bot_miss": []
+}

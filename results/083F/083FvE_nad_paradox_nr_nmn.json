@@ -1,0 +1,632 @@
+{
+  "study_id": "083FvE",
+  "title": "Flagship NAD+ Paradox Reconciliation: Human NR (GSE133261) vs NMN (GSE157988) with Prespecified Equivalence Hierarchy & BH-FDR TOST",
+  "status": "LIVE_COMPLETED",
+  "governance": {
+    "PROGRAM_ID": "083F",
+    "PROGRAM_TITLE": "083F v2.0 \u2014 Integrative Genomics of Longevity, Cellular Maintenance and Human Healthspan",
+    "PROGRAM_VERSION": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_PUBLISHED_AGGREGATE_GWAS_SUMSTATS": true,
+    "ALLOW_MANUAL_APPROVAL_REQUIRED": false,
+    "ALLOW_PROPRIETARY_DATA": false,
+    "BAR_INCREMENT": 0,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "ALLOW_SILENT_STATISTICAL_FALLBACK": false,
+    "ALLOW_HARDCODED_EMPIRICAL_VERDICTS": false,
+    "PRIMARY_FDR_ALPHA": 0.05,
+    "RNG_SEED": 83062026,
+    "STRICT_RFC8259_JSON": true,
+    "GOVERNANCE_LEDGERS_COUNT": 20,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "phase0_correction": "Reclassified M13 OXPHOS (diff p=0.8984, TOST p=0.1013) as INCONCLUSIVE (not equivalent); enforced primary/secondary/exploratory hierarchy, 8-module BH-FDR TOST family, multi-margin sensitivity (+-0.20/0.25/0.35/0.50 SD), and separation of NAD+ metabolome target engagement from transcriptional remodeling.",
+  "datasets": [
+    "GSE133261",
+    "GSE157988 (083EvF cache)",
+    "GTEx_v8_Muscle_EvE"
+  ],
+  "n_nr_donors": 12,
+  "module_coverage_gse133261": {
+    "M05_NAD_Biosynthesis": 10,
+    "M06_NAD_Consumption": 7,
+    "M08_MitoRNA_Maintenance": 11,
+    "M09_Mitophagy_Autophagy": 12,
+    "M13_OXPHOS_Complexes_I_V": 12,
+    "M18_Sirtuins": 7,
+    "M19_SenMayo_Core": 18,
+    "M12_Immune_Checkpoints": 11
+  },
+  "equivalence_hierarchy": {
+    "M05_NAD_Biosynthesis": "PRIMARY",
+    "M13_OXPHOS_Complexes_I_V": "KEY_SECONDARY",
+    "M06_NAD_Consumption": "SECONDARY",
+    "M08_MitoRNA_Maintenance": "EXPLORATORY",
+    "M09_Mitophagy_Autophagy": "EXPLORATORY",
+    "M18_Sirtuins": "EXPLORATORY",
+    "M19_SenMayo_Core": "EXPLORATORY",
+    "M12_Immune_Checkpoints": "EXPLORATORY"
+  },
+  "gse133261_nr_paired_modules": {
+    "M05_NAD_Biosynthesis": {
+      "NR_vs_Placebo": {
+        "n_pairs": 12,
+        "mean_diff": -0.07443371193466543,
+        "sd": 0.45752766685224205,
+        "se": 0.1320768608094217,
+        "ci_95_low": -0.3651329225665438,
+        "ci_95_high": 0.21626549869721295,
+        "cohens_d": -0.16268679978800865,
+        "p_t": 0.5843567833070343,
+        "p_signflip": 0.58203125,
+        "tost_p": 0.03050923277788943,
+        "equivalent_at_delta": true,
+        "delta_tost": 0.35,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)",
+        "endpoint_tier": "PRIMARY",
+        "multi_margin_tost_sensitivity": {
+          "delta_0.20_SD": {
+            "tost_p": 0.18108761465734924,
+            "equivalent": false
+          },
+          "delta_0.25_SD": {
+            "tost_p": 0.10533418306317055,
+            "equivalent": false
+          },
+          "delta_0.35_SD": {
+            "tost_p": 0.03050923277788943,
+            "equivalent": true
+          },
+          "delta_0.50_SD": {
+            "tost_p": 0.004064244050397225,
+            "equivalent": true
+          }
+        },
+        "classification": "NOMINAL_EQUIVALENCE_AT_0.35SD",
+        "q_bh_signflip": 0.8984375,
+        "q_bh_tost_8module_family": 0.10153358302816717,
+        "fdr05_equivalent_8module_family": false
+      },
+      "NR_vs_CTL": {
+        "n_pairs": 12,
+        "mean_diff": -0.06702857550665353,
+        "sd": 0.5008495522909239,
+        "se": 0.14458281191933423,
+        "ci_95_low": -0.38525319894417226,
+        "ci_95_high": 0.2511960479308652,
+        "cohens_d": -0.1338297602544711,
+        "p_t": 0.651972936407778,
+        "p_signflip": 0.6669921875,
+        "tost_p": 0.03809133811502835,
+        "equivalent_at_delta": true,
+        "delta_tost": 0.35,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)"
+      }
+    },
+    "M06_NAD_Consumption": {
+      "NR_vs_Placebo": {
+        "n_pairs": 12,
+        "mean_diff": -0.07094326584599003,
+        "sd": 0.7282176350570747,
+        "se": 0.21021832381441738,
+        "ci_95_low": -0.5336306769390347,
+        "ci_95_high": 0.3917441452470546,
+        "cohens_d": -0.09742041723616017,
+        "p_t": 0.7421113801356978,
+        "p_signflip": 0.8212890625,
+        "tost_p": 0.10562362416746994,
+        "equivalent_at_delta": false,
+        "delta_tost": 0.35,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)",
+        "endpoint_tier": "SECONDARY",
+        "multi_margin_tost_sensitivity": {
+          "delta_0.20_SD": {
+            "tost_p": 0.27587726393836454,
+            "equivalent": false
+          },
+          "delta_0.25_SD": {
+            "tost_p": 0.2062520120789001,
+            "equivalent": false
+          },
+          "delta_0.35_SD": {
+            "tost_p": 0.10562362416746994,
+            "equivalent": false
+          },
+          "delta_0.50_SD": {
+            "tost_p": 0.0329949016675053,
+            "equivalent": true
+          }
+        },
+        "classification": "INCONCLUSIVE",
+        "q_bh_signflip": 0.8984375,
+        "q_bh_tost_8module_family": 0.12071271333425138,
+        "fdr05_equivalent_8module_family": false
+      },
+      "NR_vs_CTL": {
+        "n_pairs": 12,
+        "mean_diff": 0.0026186162457323644,
+        "sd": 0.6488948723772704,
+        "se": 0.18731981462139247,
+        "ci_95_low": -0.4096695159254415,
+        "ci_95_high": 0.41490674841690617,
+        "cohens_d": 0.004035501522979964,
+        "p_t": 0.9890967516602212,
+        "p_signflip": 0.98974609375,
+        "tost_p": 0.0453259129173254,
+        "equivalent_at_delta": true,
+        "delta_tost": 0.35,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)"
+      }
+    },
+    "M08_MitoRNA_Maintenance": {
+      "NR_vs_Placebo": {
+        "n_pairs": 12,
+        "mean_diff": 0.19463978591339928,
+        "sd": 0.3858441261543468,
+        "se": 0.11138360505022404,
+        "ci_95_low": -0.05051387587868403,
+        "ci_95_high": 0.43979344770548257,
+        "cohens_d": 0.5044518569022838,
+        "p_t": 0.10837505139822598,
+        "p_signflip": 0.111328125,
+        "tost_p": 0.09529791202046863,
+        "equivalent_at_delta": false,
+        "delta_tost": 0.35,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)",
+        "endpoint_tier": "EXPLORATORY",
+        "multi_margin_tost_sensitivity": {
+          "delta_0.20_SD": {
+            "tost_p": 0.481240068939191,
+            "equivalent": false
+          },
+          "delta_0.25_SD": {
+            "tost_p": 0.3144784611719695,
+            "equivalent": false
+          },
+          "delta_0.35_SD": {
+            "tost_p": 0.09529791202046863,
+            "equivalent": false
+          },
+          "delta_0.50_SD": {
+            "tost_p": 0.00958965258281354,
+            "equivalent": true
+          }
+        },
+        "classification": "INCONCLUSIVE",
+        "q_bh_signflip": 0.890625,
+        "q_bh_tost_8module_family": 0.12071271333425138,
+        "fdr05_equivalent_8module_family": false
+      },
+      "NR_vs_CTL": {
+        "n_pairs": 12,
+        "mean_diff": -0.07548182001942881,
+        "sd": 0.33066889324239046,
+        "se": 0.09545588726306488,
+        "ci_95_low": -0.28557881132798557,
+        "ci_95_high": 0.13461517128912798,
+        "cohens_d": -0.2282700960446809,
+        "p_t": 0.4458036364343837,
+        "p_signflip": 0.44140625,
+        "tost_p": 0.007541230282799106,
+        "equivalent_at_delta": true,
+        "delta_tost": 0.35,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)"
+      }
+    },
+    "M09_Mitophagy_Autophagy": {
+      "NR_vs_Placebo": {
+        "n_pairs": 12,
+        "mean_diff": -0.07613588391522919,
+        "sd": 0.48466797137840845,
+        "se": 0.139911591871457,
+        "ci_95_low": -0.38407922134788813,
+        "ci_95_high": 0.23180745351742976,
+        "cohens_d": -0.15708874613417662,
+        "p_t": 0.5971810146780869,
+        "p_signflip": 0.59765625,
+        "tost_p": 0.03807509363556269,
+        "equivalent_at_delta": true,
+        "delta_tost": 0.35,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)",
+        "endpoint_tier": "EXPLORATORY",
+        "multi_margin_tost_sensitivity": {
+          "delta_0.20_SD": {
+            "tost_p": 0.19746702027658775,
+            "equivalent": false
+          },
+          "delta_0.25_SD": {
+            "tost_p": 0.11991343837565648,
+            "equivalent": false
+          },
+          "delta_0.35_SD": {
+            "tost_p": 0.03807509363556269,
+            "equivalent": true
+          },
+          "delta_0.50_SD": {
+            "tost_p": 0.005729629717401261,
+            "equivalent": true
+          }
+        },
+        "classification": "NOMINAL_EQUIVALENCE_AT_0.35SD",
+        "q_bh_signflip": 0.8984375,
+        "q_bh_tost_8module_family": 0.10153358302816717,
+        "fdr05_equivalent_8module_family": false
+      },
+      "NR_vs_CTL": {
+        "n_pairs": 12,
+        "mean_diff": -0.2090311802170879,
+        "sd": 0.5629620363783799,
+        "se": 0.16251314162329877,
+        "ci_95_low": -0.5667201932484272,
+        "ci_95_high": 0.14865783281425132,
+        "cohens_d": -0.3713059970470072,
+        "p_t": 0.22477221202781839,
+        "p_signflip": 0.2451171875,
+        "tost_p": 0.20211616681651418,
+        "equivalent_at_delta": false,
+        "delta_tost": 0.35,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)"
+      }
+    },
+    "M13_OXPHOS_Complexes_I_V": {
+      "NR_vs_Placebo": {
+        "n_pairs": 12,
+        "mean_diff": -0.034491018328522666,
+        "sd": 0.8065395390738368,
+        "se": 0.2328279099981782,
+        "ci_95_low": -0.5469417930876413,
+        "ci_95_high": 0.47795975643059607,
+        "cohens_d": -0.0427642002128368,
+        "p_t": 0.8849133077438054,
+        "p_signflip": 0.8984375,
+        "tost_p": 0.1012772185733224,
+        "equivalent_at_delta": false,
+        "delta_tost": 0.35,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)",
+        "endpoint_tier": "KEY_SECONDARY",
+        "multi_margin_tost_sensitivity": {
+          "delta_0.20_SD": {
+            "tost_p": 0.24598324843239888,
+            "equivalent": false
+          },
+          "delta_0.25_SD": {
+            "tost_p": 0.1872535954864074,
+            "equivalent": false
+          },
+          "delta_0.35_SD": {
+            "tost_p": 0.1012772185733224,
+            "equivalent": false
+          },
+          "delta_0.50_SD": {
+            "tost_p": 0.03544024989594542,
+            "equivalent": true
+          }
+        },
+        "classification": "INCONCLUSIVE",
+        "q_bh_signflip": 0.8984375,
+        "q_bh_tost_8module_family": 0.12071271333425138,
+        "fdr05_equivalent_8module_family": false
+      },
+      "NR_vs_CTL": {
+        "n_pairs": 12,
+        "mean_diff": -0.40448318277951517,
+        "sd": 0.4899471279319083,
+        "se": 0.14143555310008565,
+        "ci_95_low": -0.7157807362609276,
+        "ci_95_high": -0.09318562929810276,
+        "cohens_d": -0.8255649634826092,
+        "p_t": 0.015521059208952014,
+        "p_signflip": 0.01123046875,
+        "tost_p": 0.64628884627271,
+        "equivalent_at_delta": false,
+        "delta_tost": 0.35,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)"
+      }
+    },
+    "M18_Sirtuins": {
+      "NR_vs_Placebo": {
+        "n_pairs": 12,
+        "mean_diff": -0.21802096319115383,
+        "sd": 0.9303304020819139,
+        "se": 0.2685632540386429,
+        "ci_95_low": -0.8091246998737939,
+        "ci_95_high": 0.3730827734914862,
+        "cohens_d": -0.2343478861953363,
+        "p_t": 0.43411946721692685,
+        "p_signflip": 0.4189453125,
+        "tost_p": 0.31639165610677,
+        "equivalent_at_delta": false,
+        "delta_tost": 0.35,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)",
+        "endpoint_tier": "EXPLORATORY",
+        "multi_margin_tost_sensitivity": {
+          "delta_0.20_SD": {
+            "tost_p": 0.526147443492198,
+            "equivalent": false
+          },
+          "delta_0.25_SD": {
+            "tost_p": 0.45368155360474327,
+            "equivalent": false
+          },
+          "delta_0.35_SD": {
+            "tost_p": 0.31639165610677,
+            "equivalent": false
+          },
+          "delta_0.50_SD": {
+            "tost_p": 0.15812989347638043,
+            "equivalent": false
+          }
+        },
+        "classification": "INCONCLUSIVE",
+        "q_bh_signflip": 0.8984375,
+        "q_bh_tost_8module_family": 0.31639165610677,
+        "fdr05_equivalent_8module_family": false
+      },
+      "NR_vs_CTL": {
+        "n_pairs": 12,
+        "mean_diff": -0.283314081279038,
+        "sd": 0.6135715983876544,
+        "se": 0.17712286374811062,
+        "ci_95_low": -0.6731588759000235,
+        "ci_95_high": 0.10653071334194758,
+        "cohens_d": -0.4617457555459408,
+        "p_t": 0.13800716276689962,
+        "p_signflip": 0.1279296875,
+        "tost_p": 0.35685491554287563,
+        "equivalent_at_delta": false,
+        "delta_tost": 0.35,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)"
+      }
+    },
+    "M19_SenMayo_Core": {
+      "NR_vs_Placebo": {
+        "n_pairs": 12,
+        "mean_diff": 0.14171932139672092,
+        "sd": 0.5282903636995883,
+        "se": 0.1525042918461213,
+        "ci_95_low": -0.1939403618055511,
+        "ci_95_high": 0.47737900459899296,
+        "cohens_d": 0.268260280964181,
+        "p_t": 0.37268713051481084,
+        "p_signflip": 0.37353515625,
+        "tost_p": 0.09964808712465427,
+        "equivalent_at_delta": false,
+        "delta_tost": 0.35,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)",
+        "endpoint_tier": "EXPLORATORY",
+        "multi_margin_tost_sensitivity": {
+          "delta_0.20_SD": {
+            "tost_p": 0.35481230118366897,
+            "equivalent": false
+          },
+          "delta_0.25_SD": {
+            "tost_p": 0.24623554392987185,
+            "equivalent": false
+          },
+          "delta_0.35_SD": {
+            "tost_p": 0.09964808712465427,
+            "equivalent": false
+          },
+          "delta_0.50_SD": {
+            "tost_p": 0.019266905718708167,
+            "equivalent": true
+          }
+        },
+        "classification": "INCONCLUSIVE",
+        "q_bh_signflip": 0.8984375,
+        "q_bh_tost_8module_family": 0.12071271333425138,
+        "fdr05_equivalent_8module_family": false
+      },
+      "NR_vs_CTL": {
+        "n_pairs": 12,
+        "mean_diff": 0.18889343244610615,
+        "sd": 0.5423417505295911,
+        "se": 0.15656057783051616,
+        "ci_95_low": -0.1556940760128714,
+        "ci_95_high": 0.5334809409050837,
+        "cohens_d": 0.3482922571637785,
+        "p_t": 0.2529246442100192,
+        "p_signflip": 0.25,
+        "tost_p": 0.16277928669975633,
+        "equivalent_at_delta": false,
+        "delta_tost": 0.35,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)"
+      }
+    },
+    "M12_Immune_Checkpoints": {
+      "NR_vs_Placebo": {
+        "n_pairs": 12,
+        "mean_diff": -0.03534881536823836,
+        "sd": 0.43538926933846317,
+        "se": 0.1256860559274181,
+        "ci_95_low": -0.31198195929384115,
+        "ci_95_high": 0.24128432855736442,
+        "cohens_d": -0.08118899076669453,
+        "p_t": 0.783741058476959,
+        "p_signflip": 0.78662109375,
+        "tost_p": 0.014662486674329648,
+        "equivalent_at_delta": true,
+        "delta_tost": 0.35,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)",
+        "endpoint_tier": "EXPLORATORY",
+        "multi_margin_tost_sensitivity": {
+          "delta_0.20_SD": {
+            "tost_p": 0.10844319404241672,
+            "equivalent": false
+          },
+          "delta_0.25_SD": {
+            "tost_p": 0.05784866496194868,
+            "equivalent": false
+          },
+          "delta_0.35_SD": {
+            "tost_p": 0.014662486674329648,
+            "equivalent": true
+          },
+          "delta_0.50_SD": {
+            "tost_p": 0.0017602257011861877,
+            "equivalent": true
+          }
+        },
+        "classification": "NOMINAL_EQUIVALENCE_AT_0.35SD",
+        "q_bh_signflip": 0.8984375,
+        "q_bh_tost_8module_family": 0.10153358302816717,
+        "fdr05_equivalent_8module_family": false
+      },
+      "NR_vs_CTL": {
+        "n_pairs": 12,
+        "mean_diff": 0.08242762340756378,
+        "sd": 0.37317584528234304,
+        "se": 0.10772658736441346,
+        "ci_95_low": -0.15467699672788954,
+        "ci_95_high": 0.3195322435430171,
+        "cohens_d": 0.22088145427847677,
+        "p_t": 0.46028044757470543,
+        "p_signflip": 0.46044921875,
+        "tost_p": 0.015183759182890234,
+        "equivalent_at_delta": true,
+        "delta_tost": 0.35,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)"
+      }
+    }
+  },
+  "gse133261_nr_deseq2_key_genes": {
+    "NAMPT": {
+      "log2FC": -0.317886666121005,
+      "pvalue": 0.214994029768739,
+      "padj": 0.999964818859651
+    },
+    "NMNAT1": {
+      "log2FC": -0.0911108505522447,
+      "pvalue": 0.698815714319547,
+      "padj": 0.999964818859651
+    },
+    "NMNAT2": {
+      "log2FC": 1.26475963451064,
+      "pvalue": 0.139010217174451,
+      "padj": 0.999964818859651
+    },
+    "NMNAT3": {
+      "log2FC": -0.0029854415271064,
+      "pvalue": 0.990199381358171,
+      "padj": 0.999964818859651
+    },
+    "NMRK1": {
+      "log2FC": -0.204558934155879,
+      "pvalue": 0.387434228493873,
+      "padj": 0.999964818859651
+    },
+    "NMRK2": {
+      "log2FC": -0.165777024024171,
+      "pvalue": 0.413484788762248,
+      "padj": 0.999964818859651
+    },
+    "CD38": {
+      "log2FC": -0.127257437491498,
+      "pvalue": 0.34386820211279,
+      "padj": 0.999964818859651
+    },
+    "PARP1": {
+      "log2FC": -0.0887785939414532,
+      "pvalue": 0.611981389453065,
+      "padj": 0.999964818859651
+    },
+    "NNMT": {
+      "log2FC": 0.333255035155329,
+      "pvalue": 0.348443075612783,
+      "padj": 0.999964818859651
+    },
+    "SIRT1": {
+      "log2FC": 0.0460520432108344,
+      "pvalue": 0.89406321135191,
+      "padj": 0.999964818859651
+    },
+    "SIRT3": {
+      "log2FC": -0.298424907909006,
+      "pvalue": 0.0842291430184437,
+      "padj": 0.999964818859651
+    },
+    "CDKN1A": {
+      "log2FC": 0.0888842132601574,
+      "pvalue": 0.747770372293053,
+      "padj": 0.999964818859651
+    }
+  },
+  "gse157988_nmn_did_summary": {
+    "Basal": {
+      "pathway": "Housekeeping_NegativeControl",
+      "aging_dir": 0.0,
+      "n_genes_present": 13.0,
+      "n_genes_total": 13.0,
+      "mean_delta_nmn": -0.212923821805827,
+      "mean_delta_placebo": -0.2158332579789887,
+      "did_sd_tmm": 0.0029094361731616,
+      "did_sd_naive_cpm": -0.2708487850293956,
+      "tmm_minus_naive_shift": 0.2737582212025573,
+      "se_sd": 0.1806197315404173,
+      "ci95_lo": -0.3511052376460562,
+      "ci95_hi": 0.3569241099923796,
+      "welch_t": 0.0161080749503309,
+      "welch_p": 0.9873033867251226,
+      "perm_p": 0.9875062468765616,
+      "mwu_p": 0.7818140034887688,
+      "ancova_beta": 0.1485176035142739,
+      "ancova_p": 0.1217420004102812,
+      "comp_adj_did": 0.0603025004752675,
+      "comp_adj_p": 0.7522152281734414,
+      "tost_p_pm50": 0.0060430616973611,
+      "tost_p_pm80": 0.0001262987872235,
+      "mde_80_sd": 1.227938416481638,
+      "mde_90_sd": 1.4218903953440956,
+      "equivalence_verdict": "EQUIVALENT_WITHIN_0.50SD",
+      "loso_min_did": -0.0614010129463022,
+      "loso_max_did": 0.0939939314278126,
+      "bh_fdr_welch": "nan",
+      "bh_fdr_perm": "nan",
+      "bh_fdr_ancova": "nan"
+    },
+    "Insulin": {
+      "pathway": "GSH_Degradation",
+      "aging_dir": 1.0,
+      "n_genes_present": 3.0,
+      "n_genes_total": 3.0,
+      "mean_delta_nmn": 0.0742413662911705,
+      "mean_delta_placebo": 0.0523834779984723,
+      "did_sd_tmm": 0.0218578882926981,
+      "did_sd_naive_cpm": -0.0219533600568958,
+      "tmm_minus_naive_shift": 0.0438112483495939,
+      "se_sd": 0.3398293420966105,
+      "ci95_lo": -0.6442076222166584,
+      "ci95_hi": 0.6879233988020546,
+      "welch_t": 0.0643201912990906,
+      "welch_p": 0.9494119950350544,
+      "perm_p": 0.942528735632184,
+      "mwu_p": 0.6443731499599503,
+      "ancova_beta": 0.1557391303236744,
+      "ancova_p": 0.5583935866883882,
+      "comp_adj_did": -0.2055563474820474,
+      "comp_adj_p": 0.5163815240302034,
+      "tost_p_pm50": 0.0880830601382448,
+      "tost_p_pm80": 0.0170518679119003,
+      "mde_80_sd": 1.2355716175715843,
+      "mde_90_sd": 1.430852781797294,
+      "equivalence_verdict": "EQUIVALENT_WITHIN_0.80SD",
+      "loso_min_did": -0.090308711516648,
+      "loso_max_did": 0.2345249300119244,
+      "bh_fdr_welch": 0.9494119950350544,
+      "bh_fdr_perm": 0.942528735632184,
+      "bh_fdr_ancova": 0.5583935866883882
+    }
+  },
+  "gtex_v8_muscle_nad_age_slopes": {},
+  "biochemical_vs_transcriptional_separation": "Elhassan et al. (GSE133261) documented biochemical skeletal-muscle NAD+ metabolome engagement after oral NR; near-null bulk transcriptional modules therefore do not imply absence of biochemical target engagement.",
+  "paradox_verdict": "Short-term NR supplementation (GSE133261, n=12 paired men) produced limited detectable changes in selected skeletal-muscle transcriptional maintenance modules despite published biochemical evidence of NAD+ metabolome engagement. M05 met the nominal prespecified equivalence criterion at +-0.35 SD (no module survived 8-module BH-FDR TOST), whereas M13 OXPHOS remained inconclusive/uncertain.",
+  "bot_miss_witnesses": []
+}

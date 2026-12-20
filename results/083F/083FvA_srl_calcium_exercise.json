@@ -1,0 +1,260 @@
+{
+  "study_id": "083FvA",
+  "title": "SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance Training",
+  "status": "LIVE_COMPLETED",
+  "governance": {
+    "PROGRAM_ID": "083F",
+    "PROGRAM_TITLE": "083F v2.0 \u2014 Integrative Genomics of Longevity, Cellular Maintenance and Human Healthspan",
+    "PROGRAM_VERSION": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_PUBLISHED_AGGREGATE_GWAS_SUMSTATS": true,
+    "ALLOW_MANUAL_APPROVAL_REQUIRED": false,
+    "ALLOW_PROPRIETARY_DATA": false,
+    "BAR_INCREMENT": 0,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "ALLOW_SILENT_STATISTICAL_FALLBACK": false,
+    "ALLOW_HARDCODED_EMPIRICAL_VERDICTS": false,
+    "PRIMARY_FDR_ALPHA": 0.05,
+    "RNG_SEED": 83062026,
+    "STRICT_RFC8259_JSON": true,
+    "GOVERNANCE_LEDGERS_COUNT": 20,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "GSE164471_ENSG_counts",
+    "GSE164471_ENST_TPM",
+    "GSE157585",
+    "GSE167186_OlderOnly_n53"
+  ],
+  "gene_coverage": {
+    "M11_in_GSE164471": 15
+  },
+  "gse164471_aging": {
+    "SRL_per_decade": {
+      "n": 53,
+      "beta": -0.0488169218933461,
+      "se": 0.0769765770931482,
+      "ci_low": -0.19969101299591657,
+      "ci_high": 0.10205716920922436,
+      "p_value": 0.5288549939526649,
+      "engine": "scipy_ols"
+    },
+    "SRL_per_decade_fibre_immune_adj": {
+      "n": 53,
+      "beta": 0.07555850640517542,
+      "se": 0.04004522134748795,
+      "ci_low": -0.002930127435900959,
+      "ci_high": 0.1540471402462518,
+      "p_value": 0.06523940951700641,
+      "engine": "scipy_ols"
+    },
+    "M11_per_decade": {
+      "n": 53,
+      "beta": 0.004481709861935395,
+      "se": 0.04164938086417541,
+      "ci_low": -0.0771510766318484,
+      "ci_high": 0.0861144963557192,
+      "p_value": 0.9147391266853983,
+      "engine": "scipy_ols"
+    },
+    "M11_per_decade_fibre_immune_adj": {
+      "n": 53,
+      "beta": 0.0694296008239185,
+      "se": 0.024659455476381497,
+      "ci_low": 0.021097068090210766,
+      "ci_high": 0.11776213355762623,
+      "p_value": 0.007043737258019509,
+      "engine": "scipy_ols"
+    }
+  },
+  "gse164471_srl_isoform_tpm_and_usage": {
+    "SRL_201_ENST00000399609": {
+      "mean_tpm": 9.893138679245284,
+      "mean_isoform_fraction": 0.8798336554660271,
+      "log2_tpm_age_per_decade_adj": {
+        "n": 53,
+        "beta": 0.04037136307481497,
+        "se": 0.04660351633342242,
+        "ci_low": -0.05097152893869297,
+        "ci_high": 0.1317142550883229,
+        "p_value": 0.39065012643496444,
+        "engine": "scipy_ols"
+      },
+      "isoform_usage_fraction_age_per_decade_adj": {
+        "n": 53,
+        "beta": 0.00021984588635081087,
+        "se": 0.004306946797110046,
+        "ci_low": -0.00822176983598488,
+        "ci_high": 0.008661461608686501,
+        "p_value": 0.9595019022552678,
+        "engine": "scipy_ols"
+      }
+    },
+    "SRL_202_ENST00000537996": {
+      "mean_tpm": 0.7699867379245283,
+      "mean_isoform_fraction": 0.07246489521600667,
+      "log2_tpm_age_per_decade_adj": {
+        "n": 53,
+        "beta": -0.004178096882412646,
+        "se": 0.04302285734071609,
+        "ci_low": -0.0885028972702162,
+        "ci_high": 0.0801467035053909,
+        "p_value": 0.9230406914424694,
+        "engine": "scipy_ols"
+      },
+      "isoform_usage_fraction_age_per_decade_adj": {
+        "n": 53,
+        "beta": -0.0015186799065302144,
+        "se": 0.004634457410351511,
+        "ci_low": -0.010602216430819177,
+        "ci_high": 0.007564856617758749,
+        "p_value": 0.7445687300211886,
+        "engine": "scipy_ols"
+      }
+    },
+    "SRL_203_ENST00000572111": {
+      "mean_tpm": 0.4900358094339623,
+      "mean_isoform_fraction": 0.04770144931796609,
+      "log2_tpm_age_per_decade_adj": {
+        "n": 53,
+        "beta": -0.001762834184439314,
+        "se": 0.020633689796022557,
+        "ci_low": -0.04220486618464353,
+        "ci_high": 0.0386791978157649,
+        "p_value": 0.9322711345767509,
+        "engine": "scipy_ols"
+      },
+      "isoform_usage_fraction_age_per_decade_adj": {
+        "n": 53,
+        "beta": 0.0012988340201793166,
+        "se": 0.0019968152550335076,
+        "ci_low": -0.002614923879686358,
+        "ci_high": 0.005212591920044991,
+        "p_value": 0.5185012440586989,
+        "engine": "scipy_ols"
+      }
+    }
+  },
+  "gse157585_exercise": {
+    "Placebo": {
+      "n_paired_donors": 24,
+      "SRL_post_vs_pre": {
+        "n_pairs": 24,
+        "mean_diff": -0.0925386446292753,
+        "sd": 0.1220136871551841,
+        "se": 0.024905939597148256,
+        "ci_95_low": -0.14406050612155297,
+        "ci_95_high": -0.04101678313699763,
+        "cohens_d": -0.7584283926407311,
+        "p_t": 0.001137010321412796,
+        "p_signflip": 0.0011998800119988001,
+        "tost_p": 9.425038306094235e-07,
+        "equivalent_at_delta": true,
+        "delta_tost": 0.25,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)"
+      },
+      "M11_post_vs_pre": {
+        "n_pairs": 24,
+        "mean_diff": -0.27679491722280697,
+        "sd": 0.29836274179073735,
+        "se": 0.060903039637089755,
+        "ci_95_low": -0.4027824536657252,
+        "ci_95_high": -0.15080738077988876,
+        "cohens_d": -0.9277127417502504,
+        "p_t": 0.00014474073622707014,
+        "p_signflip": 0.00019998000199980003,
+        "tost_p": 0.6679637273808803,
+        "equivalent_at_delta": false,
+        "delta_tost": 0.25,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)"
+      }
+    },
+    "Metformin": {
+      "n_paired_donors": 23,
+      "SRL_post_vs_pre": {
+        "n_pairs": 23,
+        "mean_diff": -0.060254800212426726,
+        "sd": 0.15033560970477977,
+        "se": 0.03134714156950524,
+        "ci_95_low": -0.125264792869198,
+        "ci_95_high": 0.0047551924443445664,
+        "cohens_d": -0.40080191466779935,
+        "p_t": 0.06762808910227225,
+        "p_signflip": 0.0674932506749325,
+        "tost_p": 2.1535963162469865e-06,
+        "equivalent_at_delta": true,
+        "delta_tost": 0.25,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)"
+      },
+      "M11_post_vs_pre": {
+        "n_pairs": 23,
+        "mean_diff": -0.15730693499007148,
+        "sd": 0.3194144671500091,
+        "se": 0.06660252045913691,
+        "ci_95_low": -0.2954321084248016,
+        "ci_95_high": -0.01918176155534132,
+        "cohens_d": -0.4924853166284237,
+        "p_t": 0.027450077446481154,
+        "p_signflip": 0.027597240275972403,
+        "tost_p": 0.08895759173852005,
+        "equivalent_at_delta": false,
+        "delta_tost": 0.25,
+        "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)"
+      }
+    }
+  },
+  "gse167186_older_sarcopenia_vs_old_healthy": {
+    "n_older": 53,
+    "SRL_sarcopenia": {
+      "n": 53,
+      "beta": 0.0044888691041646,
+      "se": 0.09636961053036455,
+      "ci_low": -0.1843955675353499,
+      "ci_high": 0.1933733057436791,
+      "p_value": 0.9630337488059723,
+      "engine": "scipy_ols"
+    },
+    "M11_sarcopenia": {
+      "n": 53,
+      "beta": -0.21225850626995765,
+      "se": 0.10498143296639897,
+      "ci_low": -0.4180221148840996,
+      "ci_high": -0.006494897655815679,
+      "p_value": 0.04855767069969041,
+      "engine": "scipy_ols"
+    }
+  },
+  "pooled_M11_re_pm_hksj": {
+    "k": 2,
+    "estimate": -0.08246544655470046,
+    "se": 0.10623152764060315,
+    "ci_low": -1.4322649862201493,
+    "ci_high": 1.2673340931107482,
+    "pi_95_low": null,
+    "pi_95_high": null,
+    "p_value": 0.5797612571997774,
+    "i2": 0.728463791032062,
+    "tau2": 0.01711027454742603,
+    "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+  },
+  "table_csv": "tables/srl_isoform_age_exercise_validation.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083FvA",
+      "status": "bot_MISS",
+      "code": "SRL_JUNCTION_PSI_GTEX_FULL",
+      "reason": "Exon-level splice-junction PSI in GTEx v8 + PXD011967 muscle proteomics staged for Colab Stage 2; transcript-level SRL-201/202/203 isoform usage executed live in GSE164471.",
+      "zero_imputed": false,
+      "upstream_url": "https://gtexportal.org/home/downloads/adult-gtex",
+      "colab_stage": "Colab_Stage2_GTEx_Junction_PSI"
+    }
+  ]
+}

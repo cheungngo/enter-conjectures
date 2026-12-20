@@ -1,0 +1,73 @@
+{
+  "study_id": "083HvM",
+  "title": "Evolutionary Opposition Between Aging and Longevity",
+  "status": "COMPLETED_EMPIRICAL",
+  "enter_genomics_algorithms_used": [
+    "ALG-H09_cross_species_trajectory_comparison"
+  ],
+  "datasets": [
+    "GSE123981 (Mouse Liver Aging 3m-32m)",
+    "GSE227359 + AnAge (Mammalian Liver Longevity)"
+  ],
+  "n_expressed_orthologs": 9786,
+  "genome_wide_spearman_rho_A_vs_L": 0.06186369,
+  "genome_wide_spearman_p": 0.0,
+  "genome_wide_pearson_r_A_vs_L": 0.01724106,
+  "quadrant_counts": {
+    "EVOLUTIONARILY_PRESERVED_AGING_SENSITIVE": 3788,
+    "SHARED_POSITIVE": 2516,
+    "SHARED_NEGATIVE": 2324,
+    "AGING_UP_LONGEVITY_DOWN": 1158
+  },
+  "top_opposing_modules": [
+    {
+      "module": "A05_DNA_Damage_Signaling",
+      "n_orthologs": 6,
+      "mean_A_aging": -0.01530187,
+      "mean_L_longevity": 0.747245,
+      "opposition_product_neg_AL": 0.01143425,
+      "dominant_quadrant": "SHARED_POSITIVE"
+    },
+    {
+      "module": "A08_Nuclear_Lamina",
+      "n_orthologs": 9,
+      "mean_A_aging": -0.01359064,
+      "mean_L_longevity": 0.73902803,
+      "opposition_product_neg_AL": 0.01004386,
+      "dominant_quadrant": "SHARED_POSITIVE"
+    },
+    {
+      "module": "A30_RNA_Splicing",
+      "n_orthologs": 7,
+      "mean_A_aging": -0.01892922,
+      "mean_L_longevity": 0.49223176,
+      "opposition_product_neg_AL": 0.00931756,
+      "dominant_quadrant": "EVOLUTIONARILY_PRESERVED_AGING_SENSITIVE"
+    },
+    {
+      "module": "A01_Homologous_Recombination",
+      "n_orthologs": 5,
+      "mean_A_aging": -0.02525959,
+      "mean_L_longevity": 0.36604673,
+      "opposition_product_neg_AL": 0.00924619,
+      "dominant_quadrant": "EVOLUTIONARILY_PRESERVED_AGING_SENSITIVE"
+    },
+    {
+      "module": "A03_Mismatch_Repair",
+      "n_orthologs": 7,
+      "mean_A_aging": -0.03532518,
+      "mean_L_longevity": 0.21789503,
+      "opposition_product_neg_AL": 0.00769718,
+      "dominant_quadrant": "EVOLUTIONARILY_PRESERVED_AGING_SENSITIVE"
+    },
+    {
+      "module": "A07_Telomere_Maintenance",
+      "n_orthologs": 11,
+      "mean_A_aging": -0.04317635,
+      "mean_L_longevity": 0.09579438,
+      "opposition_product_neg_AL": 0.00413605,
+      "dominant_quadrant": "SHARED_NEGATIVE"
+    }
+  ],
+  "bot_miss": []
+}

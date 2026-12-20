@@ -1,0 +1,57 @@
+{
+  "study_id": "083FvR",
+  "title": "Preclinical Mouse Dasatinib+Quercetin (GSE315257) LOOM/TAR Format Audit & Non-Extrapolation Guard",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "governance": {
+    "PROGRAM_ID": "083F",
+    "PROGRAM_TITLE": "083F v2.0 \u2014 Integrative Genomics of Longevity, Cellular Maintenance and Human Healthspan",
+    "PROGRAM_VERSION": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_PUBLISHED_AGGREGATE_GWAS_SUMSTATS": true,
+    "ALLOW_MANUAL_APPROVAL_REQUIRED": false,
+    "ALLOW_PROPRIETARY_DATA": false,
+    "BAR_INCREMENT": 0,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "ALLOW_SILENT_STATISTICAL_FALLBACK": false,
+    "ALLOW_HARDCODED_EMPIRICAL_VERDICTS": false,
+    "PRIMARY_FDR_ALPHA": 0.05,
+    "RNG_SEED": 83062026,
+    "STRICT_RFC8259_JSON": true,
+    "GOVERNANCE_LEDGERS_COUNT": 20,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "GSE315257 (4.5 GB LOOM/TAR format & preflight audit)"
+  ],
+  "non_extrapolation_guard": "Preclinical aged-mouse D+Q single-cell study only; do NOT infer human clinical senolytic efficacy from this mouse intervention.",
+  "disk_preflight_guard": {
+    "required_free_gb": 6.0,
+    "available_free_gb": 3.56,
+    "vm_feasible": false
+  },
+  "senmayo_registry_audit": {
+    "M19_SenMayo_Core_n": 18,
+    "SenMayo_CDKN_Excluded_n": 16,
+    "M20_Senescence_Arrest_Indep_n": 9,
+    "overlap_M19_M20": []
+  },
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083FvR",
+      "status": "bot_MISS",
+      "code": "GSE315257_LOOM_TAR_4_5GB",
+      "reason": "GSE315257_RAW.tar (4.5 GB LOOM archive) blocked by disk-space preflight guard (available 3.56 GB < 6.0 GB required) and staged for Colab Pro Stage 2.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE315257",
+      "colab_stage": "Colab_Stage2_DQ_LOOM"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "study_id": "083HvI",
+  "title": "Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability",
+  "status": "COMPLETED_EMPIRICAL",
+  "enter_genomics_algorithms_used": [
+    "ALG-H06_genomic_region_matched_enrichment"
+  ],
+  "dataset": "GSE113957 (n=133 human fibroblast donors, expressed genes with genomic coordinates)",
+  "n_genes_evaluated": 13190,
+  "region_bin_summary": [
+    {
+      "region_bin": "Internal_>5Mb",
+      "n_genes": 11446,
+      "mean_abs_age_slope": 0.03221977,
+      "mean_signed_age_slope": -0.00209078,
+      "mean_log2_var_ratio": -0.8849787,
+      "mean_log2_fpkm": 3.05836867
+    },
+    {
+      "region_bin": "Subtelomeric_1_5Mb",
+      "n_genes": 1171,
+      "mean_abs_age_slope": 0.03066411,
+      "mean_signed_age_slope": -0.01108434,
+      "mean_log2_var_ratio": -0.94954247,
+      "mean_log2_fpkm": 3.09373037
+    },
+    {
+      "region_bin": "Subtelomeric_<1Mb",
+      "n_genes": 573,
+      "mean_abs_age_slope": 0.02801191,
+      "mean_signed_age_slope": -0.011064,
+      "mean_log2_var_ratio": -1.01273878,
+      "mean_log2_fpkm": 2.93139788
+    }
+  ],
+  "adjusted_abs_age_slope_model": {
+    "beta_lt1Mb_vs_internal": -0.00468192,
+    "se_lt1Mb": 0.00131611,
+    "p_lt1Mb": 0.00037587,
+    "beta_1_5Mb_vs_internal": -0.00217116,
+    "se_1_5Mb": 0.00094347,
+    "p_1_5Mb": 0.0213926,
+    "covariates": [
+      "baseline_mean_log2_fpkm",
+      "log10_gene_length"
+    ]
+  },
+  "adjusted_variance_instability_model": {
+    "beta_lt1Mb_vs_internal": -0.13732523,
+    "se_lt1Mb": 0.04451358,
+    "p_lt1Mb": 0.00203961,
+    "beta_1_5Mb_vs_internal": -0.06606512,
+    "se_1_5Mb": 0.03190997,
+    "p_1_5Mb": 0.03843806
+  },
+  "interpretation_ceiling": "Positional genomic enrichment does not directly prove physical nuclear-lamina detachment or telomere shortening.",
+  "bot_miss": []
+}

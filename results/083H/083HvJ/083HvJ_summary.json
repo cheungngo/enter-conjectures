@@ -1,0 +1,68 @@
+{
+  "study_id": "083HvJ",
+  "title": "Distinguishing Cellular Senescence from Inflammatory and Quiescent States",
+  "status": "COMPLETED_EMPIRICAL",
+  "enter_genomics_algorithms_used": [
+    "ALG-H07_signature_specificity_decomposition"
+  ],
+  "datasets": [
+    "GSE268487 (Proliferating/Quiescent/Senescent DE)",
+    "GSE262856 (MRC5 Senescence)",
+    "GSE113957 (Human Fibroblasts n=133)",
+    "HAGR CellAge"
+  ],
+  "variance_decomposition": [
+    {
+      "cohort": "GSE262856_MRC5_Senescence",
+      "signature": "A28_Cellular_Senescence",
+      "n_samples": 21,
+      "n_genes_matched": 8,
+      "r2_cell_cycle_A27": 0.84191993,
+      "r2_inflammation_A26": 0.77852183,
+      "r2_joint_confounders": 0.91515023,
+      "residual_senescence_specific_frac": 0.08484977
+    },
+    {
+      "cohort": "GSE262856_MRC5_Senescence",
+      "signature": "CellAge_Overexpressed",
+      "n_samples": 21,
+      "n_genes_matched": 148,
+      "r2_cell_cycle_A27": 0.7699119,
+      "r2_inflammation_A26": 0.49913612,
+      "r2_joint_confounders": 0.77162735,
+      "residual_senescence_specific_frac": 0.22837265
+    },
+    {
+      "cohort": "GSE113957_Human_Fibroblasts",
+      "signature": "A28_Cellular_Senescence",
+      "n_samples": 59,
+      "n_genes_matched": 8,
+      "r2_cell_cycle_A27": 0.05521985,
+      "r2_inflammation_A26": 0.00202696,
+      "r2_joint_confounders": 0.06604481,
+      "residual_senescence_specific_frac": 0.93395519
+    },
+    {
+      "cohort": "GSE113957_Human_Fibroblasts",
+      "signature": "CellAge_Overexpressed",
+      "n_samples": 59,
+      "n_genes_matched": 148,
+      "r2_cell_cycle_A27": 0.83865495,
+      "r2_inflammation_A26": 0.01963627,
+      "r2_joint_confounders": 0.84513752,
+      "residual_senescence_specific_frac": 0.15486248
+    }
+  ],
+  "quiescence_vs_senescence_overlap_GSE268487": {
+    "n_shared_genes": 59531,
+    "spearman_rho_logFC_sen_vs_qui": 0.58274876,
+    "p_value": 0.0,
+    "n_sen_up_fdr05_lfc1": 5387,
+    "n_qui_up_fdr05_lfc1": 6211,
+    "n_overlap_up": 3601,
+    "frac_senescence_up_shared_with_quiescence": 0.66846111,
+    "jaccard_up": 0.45029386
+  },
+  "interpretation_ceiling": "A high senescence expression score must not be equated with a count of senescent cells.",
+  "bot_miss": []
+}

@@ -1,0 +1,136 @@
+{
+  "study_id": "083FvC",
+  "title": "Immune Checkpoint Aging (M12) vs Immune Infiltration (C03) & Sorted-Cell EPIC/450K Methylation Modality Separation",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "governance": {
+    "PROGRAM_ID": "083F",
+    "PROGRAM_TITLE": "083F v2.0 \u2014 Integrative Genomics of Longevity, Cellular Maintenance and Human Healthspan",
+    "PROGRAM_VERSION": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_PUBLISHED_AGGREGATE_GWAS_SUMSTATS": true,
+    "ALLOW_MANUAL_APPROVAL_REQUIRED": false,
+    "ALLOW_PROPRIETARY_DATA": false,
+    "BAR_INCREMENT": 0,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "ALLOW_SILENT_STATISTICAL_FALLBACK": false,
+    "ALLOW_HARDCODED_EMPIRICAL_VERDICTS": false,
+    "PRIMARY_FDR_ALPHA": 0.05,
+    "RNG_SEED": 83062026,
+    "STRICT_RFC8259_JSON": true,
+    "GOVERNANCE_LEDGERS_COUNT": 20,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "phase0_correction": "GSE184269 (GESTALT EPIC methylation) and GSE59065 (296 samples / 101 donors, 450K methylation in sorted CD4+/CD8+/PBMC) are explicitly classified as DNA methylation modalities distinct from bulk RNA-seq, requiring donor repeated-measure modeling.",
+  "datasets": [
+    "GSE164471_RNA",
+    "GTEx_v8_EvD_RNA"
+  ],
+  "gse164471_muscle": {
+    "coverage": {
+      "M12_Immune_Checkpoints": 11,
+      "C03_ImmuneInfiltration": 8
+    },
+    "M12_raw_age": {
+      "n": 53,
+      "beta": 0.040580464300936946,
+      "se": 0.057541500786561076,
+      "ci_low": -0.07220087724072277,
+      "ci_high": 0.15336180584259665,
+      "p_value": 0.48393464034507894,
+      "engine": "scipy_ols"
+    },
+    "M12_c03_adjusted_age": {
+      "n": 53,
+      "beta": 0.014348831122955822,
+      "se": 0.023546067757812754,
+      "ci_low": -0.031801461682357174,
+      "ci_high": 0.060499123928268825,
+      "p_value": 0.5450787787906985,
+      "engine": "scipy_ols"
+    },
+    "C03_infiltration_age": {
+      "n": 53,
+      "beta": 0.031033740391257766,
+      "se": 0.062269953821282406,
+      "ci_low": -0.09101536909845574,
+      "ci_high": 0.15308284988097126,
+      "p_value": 0.6204055971641631,
+      "engine": "scipy_ols"
+    }
+  },
+  "gtex_v8_tissues": {
+    "Whole Blood": {
+      "n": 755,
+      "coverage": {
+        "M12_Immune_Checkpoints": 0,
+        "C03_ImmuneInfiltration": 6
+      },
+      "C03_age_per_decade": {
+        "n": 755,
+        "beta": -0.010850917007103441,
+        "se": 0.01848014077661503,
+        "ci_low": -0.04707199292926889,
+        "ci_high": 0.025370158915062013,
+        "p_value": 0.5572686935571737,
+        "engine": "scipy_ols"
+      },
+      "M12_raw_age_per_decade": null,
+      "M12_c03_adj_age_per_decade": null
+    },
+    "Spleen": {
+      "n": 241,
+      "coverage": {
+        "M12_Immune_Checkpoints": 0,
+        "C03_ImmuneInfiltration": 6
+      },
+      "C03_age_per_decade": {
+        "n": 241,
+        "beta": 0.015174608615535736,
+        "se": 0.029689012558311353,
+        "ci_low": -0.043015855998754515,
+        "ci_high": 0.07336507322982598,
+        "p_value": 0.6097457914235278,
+        "engine": "scipy_ols"
+      },
+      "M12_raw_age_per_decade": null,
+      "M12_c03_adj_age_per_decade": null
+    },
+    "Muscle - Skeletal": {
+      "n": 803,
+      "coverage": {
+        "M12_Immune_Checkpoints": 0,
+        "C03_ImmuneInfiltration": 6
+      },
+      "C03_age_per_decade": {
+        "n": 803,
+        "beta": 0.08565375086851335,
+        "se": 0.019923590504498597,
+        "ci_low": 0.046603513479696095,
+        "ci_high": 0.12470398825733059,
+        "p_value": 1.9269565191196275e-05,
+        "engine": "scipy_ols"
+      },
+      "M12_raw_age_per_decade": null,
+      "M12_c03_adj_age_per_decade": null
+    }
+  },
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083FvC",
+      "status": "bot_MISS",
+      "code": "GSE59065_GSE184269_SORTED_TCELL_METHYLATION",
+      "reason": "Processed sorted CD4+/CD8+/PBMC DNAm matrices (GSE59065 940.9 MB, GSE184269 EPIC) exceed VM disk preflight guard and are staged for Colab Pro Stage 2 with 450K/EPIC harmonization and donor random effects; bulk RNA M12 vs C03 executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE59065",
+      "colab_stage": "Colab_Stage2_Immune_Methylation"
+    }
+  ]
+}

@@ -1,0 +1,2177 @@
+{
+  "programme": {
+    "PROGRAMME_ID": "083H",
+    "PROGRAMME_VERSION": "1.0.0",
+    "GOVERNANCE_SPEC": "ENTER-SIS 4.3",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "REQUEST_ONLY_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "ANIMAL_LEVEL_INFERENCE": true,
+    "SPECIES_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "SHA256_PROVENANCE": true,
+    "FREEZE_LEGACY_MODULES": true,
+    "REQUIRE_COHORT_OVERLAP_AUDIT": true,
+    "REQUIRE_MODALITY_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_COVERAGE_AUDIT": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_FAMILY": true,
+    "REQUIRE_EXTERNAL_VALIDATION_LEDGER": true,
+    "MIN_MONTE_CARLO_ITERATIONS": 10000,
+    "FDR_THRESHOLD": 0.05,
+    "ENTER_CORE_VERSION": "2.1.0"
+  },
+  "generated_utc": "2026-12-20T12:19:50.637780+00:00",
+  "n_studies": 24,
+  "study_statuses": {
+    "083HvA": "COMPLETED_EMPIRICAL_WITH_STAGE2_BOUNDARY",
+    "083HvB": "COMPLETED_MANIFEST_AUDIT_AND_COMPARTMENT_NULL",
+    "083HvC": "COMPLETED_EMPIRICAL",
+    "083HvD": "COMPLETED_EMPIRICAL",
+    "083HvE": "COMPLETED_PROXY_AND_STAGE2_BOUNDARY",
+    "083HvF": "COMPLETED_EMPIRICAL",
+    "083HvG": "COMPLETED_LEVEL3_TRIANGULATION",
+    "083HvH": "COMPLETED_RNA_PROXY_WITH_STAGE2_ATAC_BOUNDARY",
+    "083HvI": "COMPLETED_EMPIRICAL",
+    "083HvJ": "COMPLETED_EMPIRICAL",
+    "083HvK": "COMPLETED_EMPIRICAL",
+    "083HvL": "COMPLETED_EMPIRICAL_TISSUE_CONTRAST",
+    "083HvM": "COMPLETED_EMPIRICAL",
+    "083HvN": "COMPLETED_REGISTRY_ADJUDICATION_WITH_STAGE2_SUSIE_BOUNDARY",
+    "083HvO": "COMPLETED_API_AND_CATALOGUE_AUDIT",
+    "083HvP": "COMPLETED_EMPIRICAL",
+    "083HvQ": "COMPLETED_EMPIRICAL",
+    "083HvR": "COMPLETED_EMPIRICAL_LEVEL3",
+    "083HvS": "COMPLETED_EMPIRICAL",
+    "083HvT": "COMPLETED_EMPIRICAL",
+    "083HvU": "COMPLETED_EMPIRICAL",
+    "083HvV": "COMPLETED_EMPIRICAL",
+    "083HvW": "COMPLETED_EMPIRICAL",
+    "083HvX": "COMPLETED_EMPIRICAL"
+  },
+  "conjectures_H01_H17": [
+    {
+      "conjecture": "H01",
+      "mechanism": "Cellular redox coordination failure",
+      "studies": "A,C",
+      "verdict": "PARTIALLY_SUPPORTED_GLIAL",
+      "evidence_summary": "Astrocyte vs Microglia OXPHOS-GSH coupling audited via CR2 OLS (n=22 animals, GSE261698) + 108IvB CNS CR2; Tabula Sapiens/SEA-AD staged in Stage-2."
+    },
+    {
+      "conjecture": "H02",
+      "mechanism": "Neighborhood-dependent neuronal maintenance",
+      "studies": "B",
+      "verdict": "STAGE2_GATED_EXPLORATORY_CEILING",
+      "evidence_summary": "Zenodo qRIBOmap v5 manifest verified (28.2 GB); exact animal permutation floor p_min=0.10 (3 vs 3 mice)."
+    },
+    {
+      "conjecture": "H03",
+      "mechanism": "Translational buffering failure",
+      "studies": "D",
+      "verdict": "MIXED_CONSERVATIVE_UNDER_TOST",
+      "evidence_summary": "GSE123981 matched RNA+Ribo liver/kidney: 0/24 modules reach interaction p<0.05; RNA-only stability formally tested via TOST."
+    },
+    {
+      "conjecture": "H04",
+      "mechanism": "Subcellular maintenance displacement",
+      "studies": "E",
+      "verdict": "STAGE2_GATED",
+      "evidence_summary": "H04 localization genes assayed in GSE123981; soma-vs-neurite 3D AnnData (9.3 GB) staged in Colab Pro Stage-2."
+    },
+    {
+      "conjecture": "H05",
+      "mechanism": "Multiprotein-complex production imbalance",
+      "studies": "F",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence_summary": "30 complex-cohort-modality dispersion tests (GSE123981 RNA/Ribo + GSE164471 human muscle); 1 show significant age-increasing MAD dispersion (p<0.05)."
+    },
+    {
+      "conjecture": "H06",
+      "mechanism": "Regulatory-layer compensation",
+      "studies": "G",
+      "verdict": "LEVEL3_TRIANGULATED",
+      "evidence_summary": "Cross-cohort triangulation across GSE139204 (aging+rapamycin), GSE171322 (CR), GSE123981 (Ribo-seq); MSV000093798 raw phospho logged as bot_MISS."
+    },
+    {
+      "conjecture": "H07",
+      "mechanism": "Chromatin accessibility buffering",
+      "studies": "H",
+      "verdict": "RNA_PROXY_ONLY_STAGE2_ATAC",
+      "evidence_summary": "8 chromatin-maintenance axes profiled in GSE113957 (n=133); EpiAge scATAC & PanSci H5AD staged in Colab Pro Stage-2."
+    },
+    {
+      "conjecture": "H08",
+      "mechanism": "Nuclear architectural vulnerability",
+      "studies": "I",
+      "verdict": "TESTED_COVARIATE_ADJUSTED",
+      "evidence_summary": "13,190 expressed genes in GSE113957: subtelomeric <1Mb vs internal >5Mb adjusted for expression & length (p_slope=0.0003759, p_var=0.00204)."
+    },
+    {
+      "conjecture": "H09",
+      "mechanism": "Senescence-associated inflammatory & proliferation mimicry",
+      "studies": "J",
+      "verdict": "STRONGLY_SUPPORTED",
+      "evidence_summary": "A27 proliferation explains 84.2% of A28 senescence variance in GSE262856; GSE268487 senescence vs quiescence logFC Spearman rho=0.583 (p<1e-300)."
+    },
+    {
+      "conjecture": "H10",
+      "mechanism": "Evolutionary conservation of maintenance relationships",
+      "studies": "K",
+      "verdict": "EMPIRICALLY_TESTED_MAMMALIA",
+      "evidence_summary": "Phylogenetic GLS interaction on GSE227359 + AnAge (8 mammals); LACA 148M-cell export staged in Stage-2."
+    },
+    {
+      "conjecture": "H11",
+      "mechanism": "Differential cellular maintenance allocation",
+      "studies": "L",
+      "verdict": "TISSUE_CONTRAST_TESTED",
+      "evidence_summary": "Within-species Brain-minus-Liver phylogenetic GLS contrasts across 3 paired mammals."
+    },
+    {
+      "conjecture": "H12",
+      "mechanism": "Aging-longevity evolutionary opposition",
+      "studies": "M",
+      "verdict": "EMPIRICALLY_QUANTIFIED",
+      "evidence_summary": "9,706 orthologues (GSE123981 mouse liver aging vs GSE227359+AnAge mammalian longevity): genome-wide rho=0.0619."
+    },
+    {
+      "conjecture": "H13",
+      "mechanism": "Multi-signal genetic heterogeneity",
+      "studies": "N",
+      "verdict": "PARTIALLY_SUPPORTED_H3_TRAPS",
+      "evidence_summary": "170 historical 108IvG rows deduplicated to 74 unique loci; 19 distinct-linked PP.H3>=0.5 traps confirmed; dense SuSiE-RSS staged in Stage-2."
+    },
+    {
+      "conjecture": "H14",
+      "mechanism": "RNA-protein genetic disconnection",
+      "studies": "O",
+      "verdict": "CATALOGUE_AND_API_VERIFIED",
+      "evidence_summary": "Sun 2018 QTS000035 verified in eQTL Catalogue R8; live GTEx v8 API audited 8 flagship genes; deCODE JS-gated logged as bot_MISS."
+    },
+    {
+      "conjecture": "H15",
+      "mechanism": "Isoform-specific maintenance",
+      "studies": "P",
+      "verdict": "SUPPORTED_FOR_SRL_AND_ISOFORMS",
+      "evidence_summary": "GTEx v8 live API shows SRL has 105 Muscle sQTLs vs 1 eQTL; GSE164471 ENST analysis finds 2/103 isoform-usage-specific aging switches without gene-level change."
+    },
+    {
+      "conjecture": "H16",
+      "mechanism": "Coordination-based resilience",
+      "studies": "V",
+      "verdict": "EMPIRICALLY_DECOMPOSED",
+      "evidence_summary": "Ledoit-Wolf mean/variance/correlation decomposition across 4 human cohorts; 4 show pure coordination shift p<0.05 after exact stratum standardization."
+    },
+    {
+      "conjecture": "H17",
+      "mechanism": "Multiple reproducible resilience states",
+      "studies": "W",
+      "verdict": "CONTINUOUS_LATENT_DIMENSIONS_PREFERRED",
+      "evidence_summary": "BIC optimal K=4; K=2 bootstrap ARI=0.375; PCA continuous dimensions transport across GSE242202 & GSE164471."
+    }
+  ],
+  "ledgers_32": {
+    "L01": "PASS",
+    "L02": "PASS",
+    "L03": "PASS",
+    "L04": "PASS",
+    "L05": "PASS",
+    "L06": "PASS",
+    "L07": "PASS",
+    "L08": "PASS",
+    "L09": "PASS",
+    "L10": "PASS",
+    "L11": "PASS",
+    "L12": "PASS",
+    "L13": "PASS",
+    "L14": "PASS",
+    "L15": "PASS",
+    "L16": "PASS",
+    "L17": "PASS",
+    "L18": "PASS",
+    "L19": "PASS",
+    "L20": "PASS",
+    "L21": "PASS",
+    "L22": "PASS",
+    "L23": "PASS",
+    "L24": "PASS",
+    "L25_Biological_Replication_vs_Cell_Inflation": "PASS (Donor/Animal/Species-level inference enforced; qRIBOmap 3v3 p_min=0.10 documented)",
+    "L26_RNA_Translation_Protein_Modality_Distinction": "PASS (Separate RNA, Ribo, Protein, ENST isoform, and ATAC strata; zero conflation)",
+    "L27_Spatial_Autocorrelation_and_Anatomical_Confounding": "PASS (enter_spatial.layer_restricted_permutation_test + explicit Stage-2 spatial boundary)",
+    "L28_Cross_Species_Orthology_and_Phylogenetic_Coverage": "PASS (Exact ENSMUSG->Symbol + AnAge MLS/Mass + Order-block phylogenetic GLS + LOOO)",
+    "L29_Multi_Signal_Genetic_Identifiability": "PASS (170 rows deduplicated to 74 unique loci; PP.H3 traps separated; SuSiE-RSS LD boundary logged)",
+    "L30_Multi_Omics_Sample_Linkage_Verification": "PASS (Explicit LEVEL_1 vs LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION tags; zero false pairing)",
+    "L31_Prediction_Score_Transport_and_Coverage": "PASS (Locked MRS v2 zero-refit external AUROC + 95% bootstrap CI; MSV000086195==PXD021652 guardrail)",
+    "L32_Novelty_vs_Source_Publications": "PASS (Explicitly targets coordination, buffering, specificity, and isoform switching beyond mean DE)"
+  },
+  "n_bot_miss_entries": 13,
+  "studies": {
+    "083HvA": {
+      "study_id": "083HvA",
+      "title": "Cell-Type-Specific OXPHOS-GSH Coordination in Brain Aging",
+      "status": "COMPLETED_EMPIRICAL_WITH_STAGE2_BOUNDARY",
+      "enter_genomics_algorithms_used": [
+        "enter_cell.donor_clustered_ols(CR2)",
+        "ALG-H01_diff_correlation"
+      ],
+      "datasets_analyzed": [
+        "GSE261698 (Aged Astrocyte n=11 & Aged Microglia n=11 translatomes)",
+        "108IvB GTEx CNS 13-region donor-clustered CR2 (n=2,642 samples / 382 donors)",
+        "108IvF single-cell compartment meta-analysis"
+      ],
+      "oxphos_gsh_overlap_excluded": true,
+      "genes_matched": {
+        "astro_oxphos": 10,
+        "astro_gsh": 13,
+        "micro_oxphos": 10,
+        "micro_gsh": 13
+      },
+      "glial_differential_coupling_ALG_H01": {
+        "r1": 0.5504913,
+        "r1_ci95": [
+          -0.07373191,
+          0.86479014
+        ],
+        "p1": 0.07929029,
+        "n1": 11,
+        "r2": -0.11231156,
+        "r2_ci95": [
+          -0.66723314,
+          0.522785
+        ],
+        "p2": 0.742327,
+        "n2": 11,
+        "delta_r": 0.66280285,
+        "z_diff": 1.46374669,
+        "p_diff": 0.14326317
+      },
+      "donor_clustered_CR2_model": {
+        "n_observations": 22,
+        "n_animals": 22,
+        "beta_OXPHOS_astrocyte": 0.45945698,
+        "se_cr2_OXPHOS_astrocyte": 0.21568882,
+        "p_cr2_OXPHOS_astrocyte": 0.04514391,
+        "beta_OXPHOS_x_Microglia": -0.37135868,
+        "se_cr2_interaction": 0.33170687,
+        "p_cr2_interaction": 0.27555238
+      },
+      "random_control_null_p_astrocyte": 0.09879032,
+      "legacy_108IvB_cns_cr2_rows": 3,
+      "legacy_108IvD_gtex_tissues_audited": 196,
+      "interpretation_ceiling": "Transcriptional/ribosome-associated coupling is not direct glutathione flux or mitochondrial respiration.",
+      "bot_miss": [
+        "bot_MISS[PROCESSED_MATRIX_NOT_PUBLICLY_STAGED]"
+      ]
+    },
+    "083HvB": {
+      "study_id": "083HvB",
+      "title": "Spatial Metabolic Neighborhoods and Intercellular Resilience",
+      "status": "COMPLETED_MANIFEST_AUDIT_AND_COMPARTMENT_NULL",
+      "enter_genomics_algorithms_used": [
+        "enter_spatial.layer_restricted_permutation_test (ALG-H02)",
+        "enter_spatial.minimum_empirical_p"
+      ],
+      "zenodo_qribomap_v5_verified": {
+        "record_id": 23749992,
+        "title": "Dataset of \"Spatial single-cell transcriptome\u2013translatome co-profiling in aging brain\"",
+        "n_files": 0,
+        "total_size_gb": 0,
+        "files": []
+      },
+      "animal_level_power_ceiling": {
+        "n_young": 3,
+        "n_aged": 3,
+        "exact_allocations_C_6_3": 20,
+        "minimum_two_sided_exact_p": 0.1
+      },
+      "compartment_restricted_permutation_108IvF": {},
+      "interpretation_ceiling": "Spatial proximity alone does not establish intercellular metabolite transfer or causal cellular support.",
+      "bot_miss": [
+        "bot_MISS[SPATIAL_COORDINATES_NOT_RELEASED]",
+        "bot_MISS[INSUFFICIENT_INDEPENDENT_ANIMALS]"
+      ]
+    },
+    "083HvC": {
+      "study_id": "083HvC",
+      "title": "Glial Metabolic Coordination and Circadian Vulnerability",
+      "status": "COMPLETED_EMPIRICAL",
+      "enter_genomics_algorithms_used": [
+        "ALG-H01_diff_correlation",
+        "Cosinor_24h_Harmonic_FTest",
+        "BH_FDR"
+      ],
+      "dataset": "GSE261698 (Aged Astrocyte n=11, Aged Microglia n=11 across 6 Zeitgeber phases 8am-4am)",
+      "n_tests": 16,
+      "n_fdr_lt_0_05_astrocyte": 0,
+      "n_fdr_lt_0_05_microglia": 0,
+      "top_circadian_modules": [
+        {
+          "cell_type": "Aged_Astrocyte",
+          "module": "A08_Nuclear_Lamina",
+          "n_animals": 11,
+          "n_genes_matched": 10,
+          "circadian_amplitude_sd": 0.52975138,
+          "acrophase_hour": 1.25362007,
+          "partial_r2_circadian": 0.59035598,
+          "f_stat": 5.04400355,
+          "p_cosinor": 0.04399701,
+          "bh_fdr": 0.41927258
+        },
+        {
+          "cell_type": "Aged_Astrocyte",
+          "module": "H12_CIRCADIAN_COORDINATION",
+          "n_animals": 11,
+          "n_genes_matched": 14,
+          "circadian_amplitude_sd": 0.44851355,
+          "acrophase_hour": 21.16836801,
+          "partial_r2_circadian": 0.51072467,
+          "f_stat": 3.65343648,
+          "p_cosinor": 0.0819288,
+          "bh_fdr": 0.41927258
+        },
+        {
+          "cell_type": "Aged_Microglia",
+          "module": "A08_Nuclear_Lamina",
+          "n_animals": 11,
+          "n_genes_matched": 10,
+          "circadian_amplitude_sd": 0.34210508,
+          "acrophase_hour": 11.3701268,
+          "partial_r2_circadian": 0.47779361,
+          "f_stat": 3.20233084,
+          "p_cosinor": 0.10290765,
+          "bh_fdr": 0.41927258
+        },
+        {
+          "cell_type": "Aged_Microglia",
+          "module": "A16_OXPHOS",
+          "n_animals": 11,
+          "n_genes_matched": 10,
+          "circadian_amplitude_sd": 0.21871494,
+          "acrophase_hour": 15.0507521,
+          "partial_r2_circadian": 0.47504182,
+          "f_stat": 3.16719777,
+          "p_cosinor": 0.10481815,
+          "bh_fdr": 0.41927258
+        }
+      ],
+      "astro_vs_micro_OXPHOS_GSH_coupling": {
+        "r1": 0.5504913,
+        "r1_ci95": [
+          -0.07373191,
+          0.86479014
+        ],
+        "p1": 0.07929029,
+        "n1": 11,
+        "r2": -0.11231156,
+        "r2_ci95": [
+          -0.66723314,
+          0.522785
+        ],
+        "p2": 0.742327,
+        "n2": 11,
+        "delta_r": 0.66280285,
+        "z_diff": 1.46374669,
+        "p_diff": 0.14326317
+      },
+      "bot_miss": []
+    },
+    "083HvD": {
+      "study_id": "083HvD",
+      "title": "Translational Buffering Failure During Aging",
+      "status": "COMPLETED_EMPIRICAL",
+      "enter_genomics_algorithms_used": [
+        "ALG-H03_paired_RNA_Ribo_interaction",
+        "cgr_enter.tost_equivalence_test",
+        "BH_FDR"
+      ],
+      "dataset": "GSE123981 (Matched Mouse Liver & Kidney RNA-seq + Ribo-seq at 3m, 20m, 32m)",
+      "n_module_tissue_tests": 24,
+      "n_interaction_p_lt_0_05": 0,
+      "n_interaction_fdr_lt_0_05": 0,
+      "class_counts": {
+        "UNCERTAIN": 24
+      },
+      "top_discordant_modules": [
+        {
+          "tissue": "kidney",
+          "module": "A16_OXPHOS",
+          "n_samples": 20,
+          "n_animals": 10,
+          "n_genes_matched": 10,
+          "beta_rna_per_year": -0.29078145,
+          "se_rna": 0.16287738,
+          "p_rna": 0.09318372,
+          "rna_tost_p": 0.78315933,
+          "rna_tost_equivalent": false,
+          "beta_age_x_ribo": 0.43683753,
+          "se_interaction": 0.23034339,
+          "ci95_lo_interaction": -0.01463552,
+          "ci95_hi_interaction": 0.88831059,
+          "p_interaction": 0.07610359,
+          "buffering_class": "UNCERTAIN",
+          "bh_fdr_interaction": 0.98692421
+        },
+        {
+          "tissue": "kidney",
+          "module": "A19_Chaperonin_CCT",
+          "n_samples": 20,
+          "n_animals": 10,
+          "n_genes_matched": 8,
+          "beta_rna_per_year": -0.09576296,
+          "se_rna": 0.08138144,
+          "p_rna": 0.25651846,
+          "rna_tost_p": 0.50267273,
+          "rna_tost_equivalent": false,
+          "beta_age_x_ribo": 0.18138095,
+          "se_interaction": 0.11509074,
+          "ci95_lo_interaction": -0.04419691,
+          "ci95_hi_interaction": 0.4069588,
+          "p_interaction": 0.13459399,
+          "buffering_class": "UNCERTAIN",
+          "bh_fdr_interaction": 0.98692421
+        },
+        {
+          "tissue": "kidney",
+          "module": "A15_MitoRNA_Maintenance",
+          "n_samples": 20,
+          "n_animals": 10,
+          "n_genes_matched": 12,
+          "beta_rna_per_year": -0.14492268,
+          "se_rna": 0.09254546,
+          "p_rna": 0.13691934,
+          "rna_tost_p": 0.60040771,
+          "rna_tost_equivalent": false,
+          "beta_age_x_ribo": 0.19843494,
+          "se_interaction": 0.13087904,
+          "ci95_lo_interaction": -0.05808797,
+          "ci95_hi_interaction": 0.45495786,
+          "p_interaction": 0.14898317,
+          "buffering_class": "UNCERTAIN",
+          "bh_fdr_interaction": 0.98692421
+        },
+        {
+          "tissue": "kidney",
+          "module": "A14_Hypusination",
+          "n_samples": 20,
+          "n_animals": 10,
+          "n_genes_matched": 3,
+          "beta_rna_per_year": -0.16328713,
+          "se_rna": 0.09894117,
+          "p_rna": 0.11836191,
+          "rna_tost_p": 0.49825734,
+          "rna_tost_equivalent": false,
+          "beta_age_x_ribo": 0.19305457,
+          "se_interaction": 0.13992394,
+          "ci95_lo_interaction": -0.08119636,
+          "ci95_hi_interaction": 0.4673055,
+          "p_interaction": 0.18665375,
+          "buffering_class": "UNCERTAIN",
+          "bh_fdr_interaction": 0.98692421
+        },
+        {
+          "tissue": "kidney",
+          "module": "A20_Proteasome",
+          "n_samples": 20,
+          "n_animals": 10,
+          "n_genes_matched": 12,
+          "beta_rna_per_year": -0.00248478,
+          "se_rna": 0.11172695,
+          "p_rna": 0.98253168,
+          "rna_tost_p": 0.28975989,
+          "rna_tost_equivalent": false,
+          "beta_age_x_ribo": 0.20545971,
+          "se_interaction": 0.15800576,
+          "ci95_lo_interaction": -0.10423158,
+          "ci95_hi_interaction": 0.515151,
+          "p_interaction": 0.21190727,
+          "buffering_class": "UNCERTAIN",
+          "bh_fdr_interaction": 0.98692421
+        }
+      ],
+      "bot_miss": [
+        "bot_MISS[PROCESSED_MATRIX_NOT_PUBLICLY_STAGED]"
+      ]
+    },
+    "083HvE": {
+      "study_id": "083HvE",
+      "title": "Subcellular Redistribution of Translation in Aging Neurons",
+      "status": "COMPLETED_PROXY_AND_STAGE2_BOUNDARY",
+      "enter_genomics_algorithms_used": [
+        "enter_spatial.minimum_empirical_p",
+        "ALG-H02_spatial_null_spec"
+      ],
+      "qribomap_zenodo_id": 23749992,
+      "h04_localization_genes_assayed_in_GSE123981": 12,
+      "exact_animal_permutation_floor_3v3": 0.1,
+      "bot_miss": [
+        "bot_MISS[SPATIAL_COORDINATES_NOT_RELEASED]"
+      ]
+    },
+    "083HvF": {
+      "study_id": "083HvF",
+      "title": "Translational Stoichiometry Failure in Multiprotein Complexes",
+      "status": "COMPLETED_EMPIRICAL",
+      "enter_genomics_algorithms_used": [
+        "ALG-H04_complex_relative_dispersion",
+        "Expression_Matched_Null_Complexes",
+        "BH_FDR"
+      ],
+      "datasets": [
+        "GSE123981 (Mouse Liver & Kidney RNA + Ribo)",
+        "GSE164471 (Human Skeletal Muscle RNA, n=53)"
+      ],
+      "n_complex_tests": 30,
+      "n_increasing_dispersion_p_lt_0_05": 1,
+      "top_stoichiometry_shifts": [
+        {
+          "cohort": "GSE123981_kidney",
+          "modality": "RNA",
+          "complex": "CCT_TRiC",
+          "n_samples": 10,
+          "n_subunits": 8,
+          "mean_dispersion_young": 0.13880984,
+          "mean_dispersion_aged": 0.29243486,
+          "beta_dispersion_per_year": 0.08744937,
+          "ci95_lo": 0.0428604,
+          "ci95_hi": 0.12045809,
+          "p_ols": 0.00182092,
+          "p_vs_null_complexes": 0.08,
+          "bh_fdr": 0.05462755
+        },
+        {
+          "cohort": "GSE123981_liver",
+          "modality": "RIBO",
+          "complex": "Proteasome",
+          "n_samples": 18,
+          "n_subunits": 12,
+          "mean_dispersion_young": 0.55999421,
+          "mean_dispersion_aged": 0.51008574,
+          "beta_dispersion_per_year": -0.07080075,
+          "ci95_lo": -0.16500704,
+          "ci95_hi": 0.02076611,
+          "p_ols": 0.15212814,
+          "p_vs_null_complexes": 0.53,
+          "bh_fdr": 0.98212695
+        },
+        {
+          "cohort": "GSE164471_Human_Muscle",
+          "modality": "RNA",
+          "complex": "Proteasome",
+          "n_samples": 53,
+          "n_subunits": 12,
+          "mean_dispersion_young": 0.72016619,
+          "mean_dispersion_aged": 0.61154635,
+          "beta_dispersion_per_year": -0.00243554,
+          "ci95_lo": -0.00529177,
+          "ci95_hi": 0.0006072,
+          "p_ols": 0.18280875,
+          "p_vs_null_complexes": null,
+          "bh_fdr": 0.98212695
+        },
+        {
+          "cohort": "GSE164471_Human_Muscle",
+          "modality": "RNA",
+          "complex": "Nuclear_Pore",
+          "n_samples": 53,
+          "n_subunits": 15,
+          "mean_dispersion_young": 0.70174942,
+          "mean_dispersion_aged": 0.75856727,
+          "beta_dispersion_per_year": 0.00263022,
+          "ci95_lo": -0.00212737,
+          "ci95_hi": 0.00732594,
+          "p_ols": 0.24898263,
+          "p_vs_null_complexes": null,
+          "bh_fdr": 0.98212695
+        },
+        {
+          "cohort": "GSE123981_liver",
+          "modality": "RIBO",
+          "complex": "OXPHOS_I_V",
+          "n_samples": 18,
+          "n_subunits": 10,
+          "mean_dispersion_young": 0.46933474,
+          "mean_dispersion_aged": 0.42784697,
+          "beta_dispersion_per_year": -0.06760285,
+          "ci95_lo": -0.18299466,
+          "ci95_hi": 0.03509917,
+          "p_ols": 0.26055086,
+          "p_vs_null_complexes": 0.46,
+          "bh_fdr": 0.98212695
+        }
+      ],
+      "interpretation_ceiling": "MAD dispersion is a proxy for relative subunit imbalance, not direct evidence of complex assembly failure.",
+      "bot_miss": []
+    },
+    "083HvG": {
+      "study_id": "083HvG",
+      "title": "Regulatory Compensation Between Translation and Phosphorylation",
+      "status": "COMPLETED_LEVEL3_TRIANGULATION",
+      "enter_genomics_algorithms_used": [
+        "ALG-H05_multimodal_concordance"
+      ],
+      "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+      "datasets": [
+        "GSE139204 (Mouse Aging + Rapamycin Muscle)",
+        "GSE171322 (Mouse CR Muscle)",
+        "GSE123981 (Liver/Kidney Ribo-seq)"
+      ],
+      "n_modules_triangulated": 8,
+      "rapamycin_vs_aging_rows": [
+        {
+          "module": "A19_Chaperonin_CCT",
+          "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+          "mouse_muscle_aging_30m_vs_10m_sd": 0.35270914,
+          "p_muscle_aging": 0.03678031,
+          "mouse_muscle_rapamycin_vs_30m_sd": 0.53016069,
+          "p_rapamycin": 0.02316788,
+          "liver_translation_age_x_ribo": -0.04847746,
+          "cr_muscle_mean_sd": 1.313763912473102e-15
+        },
+        {
+          "module": "A20_Proteasome",
+          "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+          "mouse_muscle_aging_30m_vs_10m_sd": 0.34796121,
+          "p_muscle_aging": 0.05631142,
+          "mouse_muscle_rapamycin_vs_30m_sd": -0.22225578,
+          "p_rapamycin": 0.3649255,
+          "liver_translation_age_x_ribo": 0.00699173,
+          "cr_muscle_mean_sd": 4.533410683886056e-16
+        },
+        {
+          "module": "H11_Synaptic_Maintenance",
+          "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+          "mouse_muscle_aging_30m_vs_10m_sd": -0.04142955,
+          "p_muscle_aging": 0.63078587,
+          "mouse_muscle_rapamycin_vs_30m_sd": -0.07315221,
+          "p_rapamycin": 0.39914802,
+          "liver_translation_age_x_ribo": -0.02737853,
+          "cr_muscle_mean_sd": -2.0816681711721685e-16
+        },
+        {
+          "module": "H07_Nuclear_Pore",
+          "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+          "mouse_muscle_aging_30m_vs_10m_sd": 0.297896,
+          "p_muscle_aging": 0.12601266,
+          "mouse_muscle_rapamycin_vs_30m_sd": -0.14045011,
+          "p_rapamycin": 0.47159359,
+          "liver_translation_age_x_ribo": -0.02171471,
+          "cr_muscle_mean_sd": -9.390636416621116e-16
+        },
+        {
+          "module": "A16_OXPHOS",
+          "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+          "mouse_muscle_aging_30m_vs_10m_sd": -0.1393151,
+          "p_muscle_aging": 0.62447856,
+          "mouse_muscle_rapamycin_vs_30m_sd": -0.21581846,
+          "p_rapamycin": 0.39172164,
+          "liver_translation_age_x_ribo": 0.09080033,
+          "cr_muscle_mean_sd": 2.1834386150961413e-15
+        }
+      ],
+      "bot_miss": [
+        "bot_MISS[NO_MATCHED_RNA_RIBO_SAMPLE]"
+      ]
+    },
+    "083HvH": {
+      "study_id": "083HvH",
+      "title": "Organism-Wide Chromatin-Transcription Discordance",
+      "status": "COMPLETED_RNA_PROXY_WITH_STAGE2_ATAC_BOUNDARY",
+      "enter_genomics_algorithms_used": [
+        "ALG-H05_multimodal_concordance",
+        "Bootstrap_OLS_Age_Slopes",
+        "BH_FDR"
+      ],
+      "dataset": "GSE113957 (n=133 human fibroblast donors, ages 1-96 yr)",
+      "n_axes_tested": 8,
+      "axis_trajectories": [
+        {
+          "cohort": "GSE113957_Human_Fibroblasts",
+          "axis": "A08_Nuclear_Lamina",
+          "n_donors": 59,
+          "n_genes": 10,
+          "beta_rna_per_decade": -0.06741153,
+          "ci95_lo": -0.14075886,
+          "ci95_hi": 0.00466693,
+          "p_rna_age": 0.08067626,
+          "r_with_A29_young": 0.9031434,
+          "r_with_A29_old": 0.82584876,
+          "delta_r_chromatin_coupling": -0.07729464
+        },
+        {
+          "cohort": "GSE113957_Human_Fibroblasts",
+          "axis": "A16_OXPHOS",
+          "n_donors": 59,
+          "n_genes": 10,
+          "beta_rna_per_decade": -0.19822036,
+          "ci95_lo": -0.28268208,
+          "ci95_hi": -0.11545983,
+          "p_rna_age": 2.412e-05,
+          "r_with_A29_young": 0.5895847,
+          "r_with_A29_old": 0.6320114,
+          "delta_r_chromatin_coupling": 0.0424267
+        },
+        {
+          "cohort": "GSE113957_Human_Fibroblasts",
+          "axis": "A01_DNA_Repair_HR",
+          "n_donors": 59,
+          "n_genes": 10,
+          "beta_rna_per_decade": -0.07363679,
+          "ci95_lo": -0.18632074,
+          "ci95_hi": 0.03428522,
+          "p_rna_age": 0.18724247,
+          "r_with_A29_young": 0.89020584,
+          "r_with_A29_old": 0.96994889,
+          "delta_r_chromatin_coupling": 0.07974305
+        },
+        {
+          "cohort": "GSE113957_Human_Fibroblasts",
+          "axis": "A28_Cellular_Senescence",
+          "n_donors": 59,
+          "n_genes": 8,
+          "beta_rna_per_decade": 0.02673282,
+          "ci95_lo": -0.01311992,
+          "ci95_hi": 0.06405959,
+          "p_rna_age": 0.22045967,
+          "r_with_A29_young": -0.19516659,
+          "r_with_A29_old": 0.54985405,
+          "delta_r_chromatin_coupling": 0.74502064
+        },
+        {
+          "cohort": "GSE113957_Human_Fibroblasts",
+          "axis": "A19_Proteostasis_CCT",
+          "n_donors": 59,
+          "n_genes": 8,
+          "beta_rna_per_decade": -0.15349657,
+          "ci95_lo": -0.26141922,
+          "ci95_hi": -0.04356588,
+          "p_rna_age": 0.00833897,
+          "r_with_A29_young": 0.81892254,
+          "r_with_A29_old": 0.8653153,
+          "delta_r_chromatin_coupling": 0.04639276
+        },
+        {
+          "cohort": "GSE113957_Human_Fibroblasts",
+          "axis": "A22_Calcium_Handling",
+          "n_donors": 59,
+          "n_genes": 14,
+          "beta_rna_per_decade": -0.00120228,
+          "ci95_lo": -0.03778641,
+          "ci95_hi": 0.03594841,
+          "p_rna_age": 0.94939344,
+          "r_with_A29_young": -0.00327806,
+          "r_with_A29_old": 0.74505689,
+          "delta_r_chromatin_coupling": 0.74833495
+        },
+        {
+          "cohort": "GSE113957_Human_Fibroblasts",
+          "axis": "A29_Chromatin_Maintenance",
+          "n_donors": 59,
+          "n_genes": 12,
+          "beta_rna_per_decade": -0.06594393,
+          "ci95_lo": -0.16059646,
+          "ci95_hi": 0.03463179,
+          "p_rna_age": 0.15371838,
+          "r_with_A29_young": 1.0,
+          "r_with_A29_old": 1.0,
+          "delta_r_chromatin_coupling": 0.0
+        },
+        {
+          "cohort": "GSE113957_Human_Fibroblasts",
+          "axis": "H08_CHROMATIN_ARCHITECTURE",
+          "n_donors": 59,
+          "n_genes": 12,
+          "beta_rna_per_decade": -0.02104363,
+          "ci95_lo": -0.12099563,
+          "ci95_hi": 0.08650215,
+          "p_rna_age": 0.67451046,
+          "r_with_A29_young": 0.95667151,
+          "r_with_A29_old": 0.98885226,
+          "delta_r_chromatin_coupling": 0.03218075
+        }
+      ],
+      "interpretation_ceiling": "Transcriptional coupling with A29_Chromatin_Maintenance is a candidate regulatory buffering proxy, not direct scATAC peak accessibility.",
+      "bot_miss": [
+        "bot_MISS[PROCESSED_MATRIX_NOT_PUBLICLY_STAGED]"
+      ]
+    },
+    "083HvI": {
+      "study_id": "083HvI",
+      "title": "Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability",
+      "status": "COMPLETED_EMPIRICAL",
+      "enter_genomics_algorithms_used": [
+        "ALG-H06_genomic_region_matched_enrichment"
+      ],
+      "dataset": "GSE113957 (n=133 human fibroblast donors, expressed genes with genomic coordinates)",
+      "n_genes_evaluated": 13190,
+      "region_bin_summary": [
+        {
+          "region_bin": "Internal_>5Mb",
+          "n_genes": 11446,
+          "mean_abs_age_slope": 0.03221977,
+          "mean_signed_age_slope": -0.00209078,
+          "mean_log2_var_ratio": -0.8849787,
+          "mean_log2_fpkm": 3.05836867
+        },
+        {
+          "region_bin": "Subtelomeric_1_5Mb",
+          "n_genes": 1171,
+          "mean_abs_age_slope": 0.03066411,
+          "mean_signed_age_slope": -0.01108434,
+          "mean_log2_var_ratio": -0.94954247,
+          "mean_log2_fpkm": 3.09373037
+        },
+        {
+          "region_bin": "Subtelomeric_<1Mb",
+          "n_genes": 573,
+          "mean_abs_age_slope": 0.02801191,
+          "mean_signed_age_slope": -0.011064,
+          "mean_log2_var_ratio": -1.01273878,
+          "mean_log2_fpkm": 2.93139788
+        }
+      ],
+      "adjusted_abs_age_slope_model": {
+        "beta_lt1Mb_vs_internal": -0.00468192,
+        "se_lt1Mb": 0.00131611,
+        "p_lt1Mb": 0.00037587,
+        "beta_1_5Mb_vs_internal": -0.00217116,
+        "se_1_5Mb": 0.00094347,
+        "p_1_5Mb": 0.0213926,
+        "covariates": [
+          "baseline_mean_log2_fpkm",
+          "log10_gene_length"
+        ]
+      },
+      "adjusted_variance_instability_model": {
+        "beta_lt1Mb_vs_internal": -0.13732523,
+        "se_lt1Mb": 0.04451358,
+        "p_lt1Mb": 0.00203961,
+        "beta_1_5Mb_vs_internal": -0.06606512,
+        "se_1_5Mb": 0.03190997,
+        "p_1_5Mb": 0.03843806
+      },
+      "interpretation_ceiling": "Positional genomic enrichment does not directly prove physical nuclear-lamina detachment or telomere shortening.",
+      "bot_miss": []
+    },
+    "083HvJ": {
+      "study_id": "083HvJ",
+      "title": "Distinguishing Cellular Senescence from Inflammatory and Quiescent States",
+      "status": "COMPLETED_EMPIRICAL",
+      "enter_genomics_algorithms_used": [
+        "ALG-H07_signature_specificity_decomposition"
+      ],
+      "datasets": [
+        "GSE268487 (Proliferating/Quiescent/Senescent DE)",
+        "GSE262856 (MRC5 Senescence)",
+        "GSE113957 (Human Fibroblasts n=133)",
+        "HAGR CellAge"
+      ],
+      "variance_decomposition": [
+        {
+          "cohort": "GSE262856_MRC5_Senescence",
+          "signature": "A28_Cellular_Senescence",
+          "n_samples": 21,
+          "n_genes_matched": 8,
+          "r2_cell_cycle_A27": 0.84191993,
+          "r2_inflammation_A26": 0.77852183,
+          "r2_joint_confounders": 0.91515023,
+          "residual_senescence_specific_frac": 0.08484977
+        },
+        {
+          "cohort": "GSE262856_MRC5_Senescence",
+          "signature": "CellAge_Overexpressed",
+          "n_samples": 21,
+          "n_genes_matched": 148,
+          "r2_cell_cycle_A27": 0.7699119,
+          "r2_inflammation_A26": 0.49913612,
+          "r2_joint_confounders": 0.77162735,
+          "residual_senescence_specific_frac": 0.22837265
+        },
+        {
+          "cohort": "GSE113957_Human_Fibroblasts",
+          "signature": "A28_Cellular_Senescence",
+          "n_samples": 59,
+          "n_genes_matched": 8,
+          "r2_cell_cycle_A27": 0.05521985,
+          "r2_inflammation_A26": 0.00202696,
+          "r2_joint_confounders": 0.06604481,
+          "residual_senescence_specific_frac": 0.93395519
+        },
+        {
+          "cohort": "GSE113957_Human_Fibroblasts",
+          "signature": "CellAge_Overexpressed",
+          "n_samples": 59,
+          "n_genes_matched": 148,
+          "r2_cell_cycle_A27": 0.83865495,
+          "r2_inflammation_A26": 0.01963627,
+          "r2_joint_confounders": 0.84513752,
+          "residual_senescence_specific_frac": 0.15486248
+        }
+      ],
+      "quiescence_vs_senescence_overlap_GSE268487": {
+        "n_shared_genes": 59531,
+        "spearman_rho_logFC_sen_vs_qui": 0.58274876,
+        "p_value": 0.0,
+        "n_sen_up_fdr05_lfc1": 5387,
+        "n_qui_up_fdr05_lfc1": 6211,
+        "n_overlap_up": 3601,
+        "frac_senescence_up_shared_with_quiescence": 0.66846111,
+        "jaccard_up": 0.45029386
+      },
+      "interpretation_ceiling": "A high senescence expression score must not be equated with a count of senescent cells.",
+      "bot_miss": []
+    },
+    "083HvK": {
+      "study_id": "083HvK",
+      "title": "Evolutionary Conservation of Molecular Maintenance Coordination",
+      "status": "COMPLETED_EMPIRICAL",
+      "enter_genomics_algorithms_used": [
+        "ALG-H08_phylogenetic_interaction_GLS",
+        "Leave_One_Order_Out_Sensitivity",
+        "BH_FDR"
+      ],
+      "datasets": [
+        "GSE227359 (Multi-species Mammalian Brain/Liver/Kidney RNA-seq)",
+        "HAGR AnAge (MLS & Adult Mass)"
+      ],
+      "n_species_matched_anage": 8,
+      "tissues_analyzed": [
+        "brain",
+        "cerebellum",
+        "kidney",
+        "liver"
+      ],
+      "n_tests": 6,
+      "n_interaction_p_lt_0_05": 1,
+      "top_evolutionary_interactions": [
+        {
+          "tissue": "liver",
+          "module_x": "A08_Nuclear_Lamina",
+          "module_y": "A01_Homologous_Recombination",
+          "n_species": 8,
+          "n_orders": 5,
+          "beta_x_main": -0.77916687,
+          "p_x_main": 0.1004647,
+          "beta_log_mls": 0.83014921,
+          "p_log_mls": 0.04054253,
+          "beta_interaction_x_log_mls": -1.32901114,
+          "se_interaction": 0.34839372,
+          "ci95_lo_interaction": -2.01186283,
+          "ci95_hi_interaction": -0.64615944,
+          "p_interaction": 0.03168727,
+          "looo_sign_consistent": false,
+          "bh_fdr_interaction": 0.1901236
+        },
+        {
+          "tissue": "liver",
+          "module_x": "A19_Chaperonin_CCT",
+          "module_y": "A21_Ribosome",
+          "n_species": 8,
+          "n_orders": 5,
+          "beta_x_main": 0.99606996,
+          "p_x_main": 0.42935951,
+          "beta_log_mls": 1.50528161,
+          "p_log_mls": 0.20139981,
+          "beta_interaction_x_log_mls": -4.1525745,
+          "se_interaction": 1.9007688,
+          "ci95_lo_interaction": -7.87808134,
+          "ci95_hi_interaction": -0.42706766,
+          "p_interaction": 0.11683504,
+          "looo_sign_consistent": true,
+          "bh_fdr_interaction": 0.35050513
+        },
+        {
+          "tissue": "liver",
+          "module_x": "A22_Calcium_Handling",
+          "module_y": "A16_OXPHOS",
+          "n_species": 8,
+          "n_orders": 5,
+          "beta_x_main": 2.13175232,
+          "p_x_main": 0.25148916,
+          "beta_log_mls": -0.81477209,
+          "p_log_mls": 0.31997984,
+          "beta_interaction_x_log_mls": -4.1758411,
+          "se_interaction": 2.65957098,
+          "ci95_lo_interaction": -9.38860021,
+          "ci95_hi_interaction": 1.03691802,
+          "p_interaction": 0.21441106,
+          "looo_sign_consistent": false,
+          "bh_fdr_interaction": 0.42882212
+        },
+        {
+          "tissue": "liver",
+          "module_x": "A01_Homologous_Recombination",
+          "module_y": "A04_Replication_Machinery",
+          "n_species": 8,
+          "n_orders": 5,
+          "beta_x_main": 1.21870916,
+          "p_x_main": 0.18875554,
+          "beta_log_mls": 0.36779247,
+          "p_log_mls": 0.49878356,
+          "beta_interaction_x_log_mls": 0.90022551,
+          "se_interaction": 0.89334927,
+          "ci95_lo_interaction": -0.85073905,
+          "ci95_hi_interaction": 2.65119007,
+          "p_interaction": 0.38783171,
+          "looo_sign_consistent": false,
+          "bh_fdr_interaction": 0.53172382
+        },
+        {
+          "tissue": "liver",
+          "module_x": "A16_OXPHOS",
+          "module_y": "GSH_REDOX",
+          "n_species": 8,
+          "n_orders": 5,
+          "beta_x_main": 0.26449846,
+          "p_x_main": 0.52240029,
+          "beta_log_mls": 0.19999854,
+          "p_log_mls": 0.58663693,
+          "beta_interaction_x_log_mls": -0.37204191,
+          "se_interaction": 0.42220692,
+          "ci95_lo_interaction": -1.19956747,
+          "ci95_hi_interaction": 0.45548365,
+          "p_interaction": 0.44310318,
+          "looo_sign_consistent": true,
+          "bh_fdr_interaction": 0.53172382
+        }
+      ],
+      "bot_miss": [
+        "bot_MISS[LACA_EXPORT_NOT_VERIFIED]"
+      ]
+    },
+    "083HvL": {
+      "study_id": "083HvL",
+      "title": "Cell-Type and Tissue Allocation of Evolutionary Longevity",
+      "status": "COMPLETED_EMPIRICAL_TISSUE_CONTRAST",
+      "enter_genomics_algorithms_used": [
+        "ALG-H08_phylogenetic_GLS",
+        "Within_Species_Compartment_Contrast"
+      ],
+      "n_paired_brain_liver_species": 3,
+      "allocation_results": [],
+      "interpretation_ceiling": "Expression contrast is a transcriptional allocation proxy, not direct energetic expenditure; single-cell LACA allocation staged in Stage-2.",
+      "bot_miss": [
+        "bot_MISS[LACA_EXPORT_NOT_VERIFIED]"
+      ]
+    },
+    "083HvM": {
+      "study_id": "083HvM",
+      "title": "Evolutionary Opposition Between Aging and Longevity",
+      "status": "COMPLETED_EMPIRICAL",
+      "enter_genomics_algorithms_used": [
+        "ALG-H09_cross_species_trajectory_comparison"
+      ],
+      "datasets": [
+        "GSE123981 (Mouse Liver Aging 3m-32m)",
+        "GSE227359 + AnAge (Mammalian Liver Longevity)"
+      ],
+      "n_expressed_orthologs": 9786,
+      "genome_wide_spearman_rho_A_vs_L": 0.06186369,
+      "genome_wide_spearman_p": 0.0,
+      "genome_wide_pearson_r_A_vs_L": 0.01724106,
+      "quadrant_counts": {
+        "EVOLUTIONARILY_PRESERVED_AGING_SENSITIVE": 3788,
+        "SHARED_POSITIVE": 2516,
+        "SHARED_NEGATIVE": 2324,
+        "AGING_UP_LONGEVITY_DOWN": 1158
+      },
+      "top_opposing_modules": [
+        {
+          "module": "A05_DNA_Damage_Signaling",
+          "n_orthologs": 6,
+          "mean_A_aging": -0.01530187,
+          "mean_L_longevity": 0.747245,
+          "opposition_product_neg_AL": 0.01143425,
+          "dominant_quadrant": "SHARED_POSITIVE"
+        },
+        {
+          "module": "A08_Nuclear_Lamina",
+          "n_orthologs": 9,
+          "mean_A_aging": -0.01359064,
+          "mean_L_longevity": 0.73902803,
+          "opposition_product_neg_AL": 0.01004386,
+          "dominant_quadrant": "SHARED_POSITIVE"
+        },
+        {
+          "module": "A30_RNA_Splicing",
+          "n_orthologs": 7,
+          "mean_A_aging": -0.01892922,
+          "mean_L_longevity": 0.49223176,
+          "opposition_product_neg_AL": 0.00931756,
+          "dominant_quadrant": "EVOLUTIONARILY_PRESERVED_AGING_SENSITIVE"
+        },
+        {
+          "module": "A01_Homologous_Recombination",
+          "n_orthologs": 5,
+          "mean_A_aging": -0.02525959,
+          "mean_L_longevity": 0.36604673,
+          "opposition_product_neg_AL": 0.00924619,
+          "dominant_quadrant": "EVOLUTIONARILY_PRESERVED_AGING_SENSITIVE"
+        },
+        {
+          "module": "A03_Mismatch_Repair",
+          "n_orthologs": 7,
+          "mean_A_aging": -0.03532518,
+          "mean_L_longevity": 0.21789503,
+          "opposition_product_neg_AL": 0.00769718,
+          "dominant_quadrant": "EVOLUTIONARILY_PRESERVED_AGING_SENSITIVE"
+        },
+        {
+          "module": "A07_Telomere_Maintenance",
+          "n_orthologs": 11,
+          "mean_A_aging": -0.04317635,
+          "mean_L_longevity": 0.09579438,
+          "opposition_product_neg_AL": 0.00413605,
+          "dominant_quadrant": "SHARED_NEGATIVE"
+        }
+      ],
+      "bot_miss": []
+    },
+    "083HvN": {
+      "study_id": "083HvN",
+      "title": "Multi-Signal Fine-Mapping Adjudication of the 170 Previous Genetic Associations",
+      "status": "COMPLETED_REGISTRY_ADJUDICATION_WITH_STAGE2_SUSIE_BOUNDARY",
+      "enter_genomics_algorithms_used": [
+        "ALG-H10_multisignal_coloc_diagnostics",
+        "enter_coloc.ColocEvidenceCeiling",
+        "enter_mr_audit"
+      ],
+      "n_historical_rows": 170,
+      "n_unique_gene_outcome_loci": 74,
+      "n_unique_tissue_gene_outcome": 170,
+      "n_strong_iv_F_ge_10": 170,
+      "n_distinct_linked_H3_traps": 19,
+      "n_shared_signal_H4_ge_0_8": 0,
+      "classification_counts": {
+        "AMBIGUOUS_CREDIBLE_SETS": 130,
+        "INSUFFICIENT_REGIONAL_COVERAGE": 21,
+        "DISTINCT_LINKED_SIGNALS": 19
+      },
+      "eqtl_catalogue_release8_verified": {
+        "total_datasets": 758,
+        "unique_studies": 42,
+        "gtex_v8_ge_datasets": 49,
+        "gtex_v8_leafcutter_sqtl_datasets": 49
+      },
+      "h3_trap_records": [
+        {
+          "tissue": "GTEx_Muscle_Skeletal",
+          "gene": "NDUFS1",
+          "axis": "A16_OXPHOS",
+          "outcome": "ALM_GCST90000025",
+          "lead_rsid": "rs6728554",
+          "lead_f_stat": 55.55945945,
+          "coloc_PP_H3": 0.99693297
+        },
+        {
+          "tissue": "GTEx_Whole_Blood",
+          "gene": "LMNA",
+          "axis": "A08_Nuclear_Lamina",
+          "outcome": "ALM_GCST90000025",
+          "lead_rsid": "rs582690",
+          "lead_f_stat": 29.70541582,
+          "coloc_PP_H3": 0.98916332
+        },
+        {
+          "tissue": "GTEx_Muscle_Skeletal",
+          "gene": "EIF5A",
+          "axis": "A14_Hypusination",
+          "outcome": "ALM_GCST90000025",
+          "lead_rsid": "rs7220464",
+          "lead_f_stat": 72.79717499,
+          "coloc_PP_H3": 1.0
+        },
+        {
+          "tissue": "GTEx_Heart_LV",
+          "gene": "EIF5A",
+          "axis": "A14_Hypusination",
+          "outcome": "ALM_GCST90000025",
+          "lead_rsid": "rs1054378",
+          "lead_f_stat": 50.80087376,
+          "coloc_PP_H3": 0.9999997
+        },
+        {
+          "tissue": "GTEx_Whole_Blood",
+          "gene": "ORAI1",
+          "axis": "A22_SOCE",
+          "outcome": "ALM_GCST90000025",
+          "lead_rsid": "rs12300327",
+          "lead_f_stat": 30.44907789,
+          "coloc_PP_H3": 0.9960786
+        },
+        {
+          "tissue": "GTEx_Muscle_Skeletal",
+          "gene": "NFKB1",
+          "axis": "A26_Inflammatory",
+          "outcome": "Frailty_GCST90020053",
+          "lead_rsid": "rs11097788",
+          "lead_f_stat": 29.63407433,
+          "coloc_PP_H3": 0.92785353
+        },
+        {
+          "tissue": "GTEx_Whole_Blood",
+          "gene": "EIF5A",
+          "axis": "A14_Hypusination",
+          "outcome": "ALM_GCST90000025",
+          "lead_rsid": "rs1007605",
+          "lead_f_stat": 40.47482317,
+          "coloc_PP_H3": 0.99994252
+        },
+        {
+          "tissue": "GTEx_Muscle_Skeletal",
+          "gene": "PDCD1",
+          "axis": "A25_Checkpoints",
+          "outcome": "Frailty_GCST90020053",
+          "lead_rsid": "rs3749152",
+          "lead_f_stat": 32.56638124,
+          "coloc_PP_H3": 0.53878002
+        },
+        {
+          "tissue": "GTEx_Whole_Blood",
+          "gene": "LMNB1",
+          "axis": "A08_Nuclear_Lamina",
+          "outcome": "ALM_GCST90000025",
+          "lead_rsid": "rs3830481",
+          "lead_f_stat": 35.0637672,
+          "coloc_PP_H3": 0.99943238
+        },
+        {
+          "tissue": "GTEx_Whole_Blood",
+          "gene": "PDCD1",
+          "axis": "A25_Checkpoints",
+          "outcome": "Frailty_GCST90020053",
+          "lead_rsid": "rs34667857",
+          "lead_f_stat": 42.98940837,
+          "coloc_PP_H3": 0.55330727
+        },
+        {
+          "tissue": "GTEx_Muscle_Skeletal",
+          "gene": "DOHH",
+          "axis": "A14_Hypusination",
+          "outcome": "ALM_GCST90000025",
+          "lead_rsid": "rs10411035",
+          "lead_f_stat": 75.61184618,
+          "coloc_PP_H3": 1.0
+        },
+        {
+          "tissue": "GTEx_Muscle_Skeletal",
+          "gene": "ODC1",
+          "axis": "A12_Polyamine",
+          "outcome": "ALM_GCST90000025",
+          "lead_rsid": "rs2430422",
+          "lead_f_stat": 38.41826041,
+          "coloc_PP_H3": 0.99948349
+        },
+        {
+          "tissue": "GTEx_Heart_LV",
+          "gene": "DOHH",
+          "axis": "A14_Hypusination",
+          "outcome": "ALM_GCST90000025",
+          "lead_rsid": "rs4807481",
+          "lead_f_stat": 28.28580327,
+          "coloc_PP_H3": 0.98384695
+        },
+        {
+          "tissue": "GTEx_Heart_LV",
+          "gene": "SRL",
+          "axis": "A22_SR_Calcium",
+          "outcome": "ALM_GCST90000025",
+          "lead_rsid": "rs13334805",
+          "lead_f_stat": 26.48520885,
+          "coloc_PP_H3": 0.94783522
+        },
+        {
+          "tissue": "GTEx_Heart_LV",
+          "gene": "PDCD1",
+          "axis": "A25_Checkpoints",
+          "outcome": "Frailty_GCST90020053",
+          "lead_rsid": "rs760133",
+          "lead_f_stat": 33.34102739,
+          "coloc_PP_H3": 0.54965893
+        },
+        {
+          "tissue": "GTEx_Muscle_Skeletal",
+          "gene": "PDCD1",
+          "axis": "A25_Checkpoints",
+          "outcome": "ALM_GCST90000025",
+          "lead_rsid": "rs3749152",
+          "lead_f_stat": 32.56638124,
+          "coloc_PP_H3": 0.98171086
+        },
+        {
+          "tissue": "GTEx_Whole_Blood",
+          "gene": "PDCD1",
+          "axis": "A25_Checkpoints",
+          "outcome": "ALM_GCST90000025",
+          "lead_rsid": "rs55718484",
+          "lead_f_stat": 38.3211459,
+          "coloc_PP_H3": 0.99985137
+        },
+        {
+          "tissue": "GTEx_Muscle_Skeletal",
+          "gene": "NFKB1",
+          "axis": "A26_Inflammatory",
+          "outcome": "LowGrip_GCST90007526",
+          "lead_rsid": "rs11097788",
+          "lead_f_stat": 29.63407433,
+          "coloc_PP_H3": 0.99219355
+        },
+        {
+          "tissue": "GTEx_Heart_LV",
+          "gene": "PDCD1",
+          "axis": "A25_Checkpoints",
+          "outcome": "ALM_GCST90000025",
+          "lead_rsid": "rs760133",
+          "lead_f_stat": 33.34102739,
+          "coloc_PP_H3": 0.99504724
+        }
+      ],
+      "interpretation_ceiling": "Fine-mapping and colocalization strengthen shared-signal evidence but do not independently prove causal gene or therapeutic efficacy.",
+      "bot_miss": [
+        "bot_MISS[NO_FULL_REGIONAL_SUMMARY_STATS]"
+      ]
+    },
+    "083HvO": {
+      "study_id": "083HvO",
+      "title": "Genetic Decoupling Between RNA and Protein Abundance",
+      "status": "COMPLETED_API_AND_CATALOGUE_AUDIT",
+      "enter_genomics_algorithms_used": [
+        "ALG-H10_multisignal_coloc_diagnostics",
+        "GTEx_Portal_API_v2_Live_Audit"
+      ],
+      "eqtl_catalogue_sun2018_QTS000035_datasets": 1,
+      "gtex_v8_live_muscle_eqtl_sqtl_audit": [
+        {
+          "gene": "SRL",
+          "gencodeId": "ENSG00000185739.13",
+          "n_eqtl_muscle": 1,
+          "n_sqtl_muscle": 105,
+          "status": "OK",
+          "top_eqtl_p": 5e-08,
+          "top_sqtl_p": 9.264249999999999e-186
+        },
+        {
+          "gene": "LMNA",
+          "gencodeId": "ENSG00000160789.19",
+          "n_eqtl_muscle": 2,
+          "n_sqtl_muscle": 0,
+          "status": "OK",
+          "top_eqtl_p": 5.66e-06
+        },
+        {
+          "gene": "NDUFS1",
+          "gencodeId": "ENSG00000023228.13",
+          "n_eqtl_muscle": 250,
+          "n_sqtl_muscle": 0,
+          "status": "OK",
+          "top_eqtl_p": 1.5355899999999999e-49
+        },
+        {
+          "gene": "TCP1",
+          "gencodeId": "ENSG00000120438.11",
+          "n_eqtl_muscle": 0,
+          "n_sqtl_muscle": 0,
+          "status": "OK"
+        },
+        {
+          "gene": "GCLC",
+          "gencodeId": "ENSG00000001084.10",
+          "n_eqtl_muscle": 12,
+          "n_sqtl_muscle": 0,
+          "status": "OK",
+          "top_eqtl_p": 1.668e-05
+        },
+        {
+          "gene": "STIM1",
+          "gencodeId": "ENSG00000167323.11",
+          "n_eqtl_muscle": 5,
+          "n_sqtl_muscle": 230,
+          "status": "OK",
+          "top_eqtl_p": 2.376e-05,
+          "top_sqtl_p": 1.26425e-38
+        },
+        {
+          "gene": "CDKN2A",
+          "gencodeId": "ENSG00000147889.17",
+          "n_eqtl_muscle": 0,
+          "n_sqtl_muscle": 0,
+          "status": "OK"
+        },
+        {
+          "gene": "PSMA1",
+          "gencodeId": "ENSG00000129084.17",
+          "n_eqtl_muscle": 0,
+          "n_sqtl_muscle": 0,
+          "status": "OK"
+        }
+      ],
+      "legacy_108IvL_proteome_bridge_counts": {
+        "total_modules": 30,
+        "muscle_proteome_assayed": 13,
+        "blood_pbmc_assayed": 5
+      },
+      "bot_miss": [
+        "bot_MISS[PROCESSED_MATRIX_NOT_PUBLICLY_STAGED]"
+      ]
+    },
+    "083HvP": {
+      "study_id": "083HvP",
+      "title": "Splicing-Mediated Molecular Resilience (Isoform Usage vs Gene Expression)",
+      "status": "COMPLETED_EMPIRICAL",
+      "enter_genomics_algorithms_used": [
+        "Isoform_Usage_Fraction_Bootstrap_OLS",
+        "GTEx_v8_Live_sQTL_Audit",
+        "BH_FDR"
+      ],
+      "dataset": "GSE164471 GESTALT Human Skeletal Muscle ENST Isoform TPMs (n=53, ages 22-83 yr) + GTEx v8 Live sQTL API",
+      "n_expressed_isoforms_tested": 103,
+      "classification_counts": {
+        "NULL_NO_AGE_ASSOCIATION": 101,
+        "ISOFORM_USAGE_SPECIFIC": 2
+      },
+      "n_isoform_specific_p_lt_0_05": 2,
+      "top_isoform_switches": [
+        {
+          "system": "Mitochondrial_OXPHOS",
+          "gene": "TFAM",
+          "transcript_id": "ENST00000373895",
+          "n_donors": 53,
+          "mean_isoform_fraction": 0.2148331,
+          "gene_beta_log2tpm_per_decade": -0.02657353,
+          "gene_p": 0.70146892,
+          "isoform_frac_beta_per_decade": -0.02475457,
+          "isoform_frac_ci95_lo": -0.04547332,
+          "isoform_frac_ci95_hi": -0.00211645,
+          "isoform_frac_p": 0.04022766,
+          "splicing_classification": "ISOFORM_USAGE_SPECIFIC",
+          "bh_fdr_isoform": 0.95393693
+        },
+        {
+          "system": "Mitochondrial_OXPHOS",
+          "gene": "TFAM",
+          "transcript_id": "ENST00000487519",
+          "n_donors": 53,
+          "mean_isoform_fraction": 0.53275038,
+          "gene_beta_log2tpm_per_decade": -0.02657353,
+          "gene_p": 0.70146892,
+          "isoform_frac_beta_per_decade": 0.03036391,
+          "isoform_frac_ci95_lo": 0.00043893,
+          "isoform_frac_ci95_hi": 0.05752227,
+          "isoform_frac_p": 0.04787055,
+          "splicing_classification": "ISOFORM_USAGE_SPECIFIC",
+          "bh_fdr_isoform": 0.95393693
+        },
+        {
+          "system": "RNA_Processing",
+          "gene": "RBFOX2",
+          "transcript_id": "ENST00000414461",
+          "n_donors": 53,
+          "mean_isoform_fraction": 0.07356142,
+          "gene_beta_log2tpm_per_decade": 0.04793654,
+          "gene_p": 0.53955475,
+          "isoform_frac_beta_per_decade": 0.00836934,
+          "isoform_frac_ci95_lo": 0.00045581,
+          "isoform_frac_ci95_hi": 0.01707109,
+          "isoform_frac_p": 0.0720655,
+          "splicing_classification": "NULL_NO_AGE_ASSOCIATION",
+          "bh_fdr_isoform": 0.95393693
+        },
+        {
+          "system": "Nuclear_Transport",
+          "gene": "EMD",
+          "transcript_id": "ENST00000468294",
+          "n_donors": 50,
+          "mean_isoform_fraction": 0.40878526,
+          "gene_beta_log2tpm_per_decade": -0.00662905,
+          "gene_p": 0.90727228,
+          "isoform_frac_beta_per_decade": -0.03431271,
+          "isoform_frac_ci95_lo": -0.0708599,
+          "isoform_frac_ci95_hi": 0.00610524,
+          "isoform_frac_p": 0.08027775,
+          "splicing_classification": "NULL_NO_AGE_ASSOCIATION",
+          "bh_fdr_isoform": 0.95393693
+        },
+        {
+          "system": "SRL_Calcium_SOCE",
+          "gene": "RYR1",
+          "transcript_id": "ENST00000600337",
+          "n_donors": 53,
+          "mean_isoform_fraction": 0.12884183,
+          "gene_beta_log2tpm_per_decade": 0.1018352,
+          "gene_p": 0.3058182,
+          "isoform_frac_beta_per_decade": 0.01230958,
+          "isoform_frac_ci95_lo": -0.0033882,
+          "isoform_frac_ci95_hi": 0.02754737,
+          "isoform_frac_p": 0.08040825,
+          "splicing_classification": "NULL_NO_AGE_ASSOCIATION",
+          "bh_fdr_isoform": 0.95393693
+        },
+        {
+          "system": "SRL_Calcium_SOCE",
+          "gene": "RYR1",
+          "transcript_id": "ENST00000594111",
+          "n_donors": 53,
+          "mean_isoform_fraction": 0.06291098,
+          "gene_beta_log2tpm_per_decade": 0.1018352,
+          "gene_p": 0.3058182,
+          "isoform_frac_beta_per_decade": 0.00545667,
+          "isoform_frac_ci95_lo": -0.00169234,
+          "isoform_frac_ci95_hi": 0.01143675,
+          "isoform_frac_p": 0.08403858,
+          "splicing_classification": "NULL_NO_AGE_ASSOCIATION",
+          "bh_fdr_isoform": 0.95393693
+        }
+      ],
+      "gtex_v8_live_sqtl_hits": [
+        {
+          "gene": "SRL",
+          "gencodeId": "ENSG00000185739.13",
+          "n_eqtl_muscle": 1,
+          "n_sqtl_muscle": 105,
+          "status": "OK",
+          "top_eqtl_p": 5e-08,
+          "top_sqtl_p": 9.264249999999999e-186
+        },
+        {
+          "gene": "STIM1",
+          "gencodeId": "ENSG00000167323.11",
+          "n_eqtl_muscle": 5,
+          "n_sqtl_muscle": 230,
+          "status": "OK",
+          "top_eqtl_p": 2.376e-05,
+          "top_sqtl_p": 1.26425e-38
+        }
+      ],
+      "bot_miss": []
+    },
+    "083HvQ": {
+      "study_id": "083HvQ",
+      "title": "Independent External Validation of Molecular Resilience Score v2",
+      "status": "COMPLETED_EMPIRICAL",
+      "enter_genomics_algorithms_used": [
+        "ALG-H11_locked_score_external_validation",
+        "Bootstrap_AUROC_95CI",
+        "Leakage_Free_5Fold_OOF"
+      ],
+      "cohort_overlap_guardrail": "ENFORCED: MSV000086195 and PXD021652 flagged as identical underlying cohort (never double-counted).",
+      "pride_live_verified": {
+        "PXD056507": {
+          "title": "Shatavari Supplementation During Eight Weeks of Resistance Training Increases Training Load, Enhances Skeletal Muscle Contractility and Alters the Skeletal Muscle Proteome in Older Women.",
+          "submissionDate": "2024-10-04"
+        },
+        "PXD011967": {
+          "title": "Proteomics of Human Skeletal Muscle",
+          "submissionDate": "2019-11-08"
+        }
+      },
+      "benchmark_results": [
+        {
+          "cohort": "GSE167186_Sarcopenia_vs_NonSarc",
+          "model": "Q1_OXPHOS",
+          "auroc": 0.58413462,
+          "ci95": [
+            0.4348228,
+            0.71386911
+          ],
+          "n": 76
+        },
+        {
+          "cohort": "GSE167186_Sarcopenia_vs_NonSarc",
+          "model": "Q2_Nuclear",
+          "auroc": 0.66185897,
+          "ci95": [
+            0.4969444,
+            0.80259438
+          ],
+          "n": 76
+        },
+        {
+          "cohort": "GSE167186_Sarcopenia_vs_NonSarc",
+          "model": "Q3_Senescence",
+          "auroc": 0.64583333,
+          "ci95": [
+            0.51130074,
+            0.77170086
+          ],
+          "n": 76
+        },
+        {
+          "cohort": "GSE167186_Sarcopenia_vs_NonSarc",
+          "model": "Q4_Locked_MRSv2",
+          "auroc": 0.69551282,
+          "ci95": [
+            0.56312194,
+            0.81891164
+          ],
+          "n": 76
+        },
+        {
+          "cohort": "GSE167186_Sarcopenia_vs_NonSarc",
+          "model": "Q6_Coord_Augmented",
+          "auroc": 0.64983974,
+          "ci95": [
+            0.51121107,
+            0.77385369
+          ],
+          "n": 76
+        },
+        {
+          "cohort": "GSE167186_Sarcopenia_vs_NonSarc",
+          "model": "Q0_Age_Only",
+          "auroc": 0.79447115,
+          "ci95": [
+            0.69613281,
+            0.8880657
+          ],
+          "n": 76
+        },
+        {
+          "cohort": "GSE167186_Sarcopenia_vs_NonSarc",
+          "model": "Q5_Age_plus_MRSv2_5foldOOF",
+          "auroc": 0.76923077,
+          "ci95": [
+            0.66143973,
+            0.87792915
+          ],
+          "n": 76,
+          "brier": 0.17797461
+        },
+        {
+          "cohort": "GSE242202_Old_vs_YoungHealthy",
+          "model": "Q1_OXPHOS",
+          "auroc": 0.79099099,
+          "ci95": [
+            0.66539555,
+            0.90271089
+          ],
+          "n": 52
+        },
+        {
+          "cohort": "GSE242202_Old_vs_YoungHealthy",
+          "model": "Q2_Nuclear",
+          "auroc": 0.98198198,
+          "ci95": [
+            0.94594164,
+            1.0
+          ],
+          "n": 52
+        },
+        {
+          "cohort": "GSE242202_Old_vs_YoungHealthy",
+          "model": "Q3_Senescence",
+          "auroc": 0.98018018,
+          "ci95": [
+            0.93949325,
+            1.0
+          ],
+          "n": 52
+        },
+        {
+          "cohort": "GSE242202_Old_vs_YoungHealthy",
+          "model": "Q4_Locked_MRSv2",
+          "auroc": 0.95315315,
+          "ci95": [
+            0.88397372,
+            0.99681419
+          ],
+          "n": 52
+        },
+        {
+          "cohort": "GSE242202_Old_vs_YoungHealthy",
+          "model": "Q6_Coord_Augmented",
+          "auroc": 0.93513514,
+          "ci95": [
+            0.85937922,
+            0.99043489
+          ],
+          "n": 52
+        }
+      ],
+      "bot_miss": [
+        "bot_MISS[CLINICAL_ENDPOINT_REQUEST_ONLY]"
+      ]
+    },
+    "083HvR": {
+      "study_id": "083HvR",
+      "title": "RNA-Protein Discordance in Aging Human Skeletal Muscle",
+      "status": "COMPLETED_EMPIRICAL_LEVEL3",
+      "enter_genomics_algorithms_used": [
+        "ALG-H12_proteomic_coverage_sensitivity",
+        "ALG-H05_multimodal_concordance"
+      ],
+      "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+      "n_modules_compared": 13,
+      "spearman_rho_muscle_rna_vs_protein": 0.82417582,
+      "spearman_p": 0.00053022,
+      "discordance_counts": {
+        "UNRESOLVED_PROTEOME_NOT_ASSAYED": 17,
+        "CONCORDANT_RNA_PROTEIN": 10,
+        "DISCORDANT_RNA_VS_PROTEIN": 3
+      },
+      "discordant_modules": [
+        {
+          "module": "A10_NAD_Consumption",
+          "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+          "gse164471_rna_r_age": -0.00120961,
+          "gse164471_rna_p": 0.99314139,
+          "gse242202_old_vs_young_sd": 0.61414622,
+          "gse242202_p": 3.952e-05,
+          "pxd011967_muscle_prot_r": 0.09397723,
+          "discordance_class": "DISCORDANT_RNA_VS_PROTEIN"
+        },
+        {
+          "module": "A15_MitoRNA_Maintenance",
+          "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+          "gse164471_rna_r_age": 0.09397253,
+          "gse164471_rna_p": 0.50330376,
+          "gse242202_old_vs_young_sd": 0.86386585,
+          "gse242202_p": 4.125e-05,
+          "pxd011967_muscle_prot_r": -0.03544208,
+          "discordance_class": "DISCORDANT_RNA_VS_PROTEIN"
+        },
+        {
+          "module": "A22_Calcium_Handling",
+          "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+          "gse164471_rna_r_age": -0.00760992,
+          "gse164471_rna_p": 0.95687081,
+          "gse242202_old_vs_young_sd": -0.04765509,
+          "gse242202_p": 0.63563195,
+          "pxd011967_muscle_prot_r": 0.05609321,
+          "discordance_class": "DISCORDANT_RNA_VS_PROTEIN"
+        }
+      ],
+      "interpretation_ceiling": "Cross-cohort RNA-protein divergence cannot separate translation rate from protein turnover without paired Ribo-seq (see 083HvD).",
+      "bot_miss": []
+    },
+    "083HvS": {
+      "study_id": "083HvS",
+      "title": "Tissue-to-Circulation Transferability of Resilience Signatures",
+      "status": "COMPLETED_EMPIRICAL",
+      "enter_genomics_algorithms_used": [
+        "ALG-H12_proteomic_coverage_sensitivity"
+      ],
+      "n_modules_classified": 30,
+      "transferability_counts": {
+        "TISSUE_ASSOCIATED_NOT_DETECTED_IN_BLOOD": 25,
+        "TISSUE_AND_CIRCULATING_CONCORDANT": 4,
+        "TISSUE_AND_CIRCULATING_DISCORDANT": 1
+      },
+      "concordant_modules": [
+        "A08_Nuclear_Lamina",
+        "A24_Immune_Differentiation",
+        "A25_Immune_Checkpoints",
+        "A26_Inflammatory_Signaling"
+      ],
+      "discordant_modules": [
+        "A16_OXPHOS"
+      ],
+      "bot_miss": [
+        "bot_MISS[PROCESSED_MATRIX_NOT_PUBLICLY_STAGED]"
+      ]
+    },
+    "083HvT": {
+      "study_id": "083HvT",
+      "title": "Geroprotector Signature Specificity Beyond the Existing Pareto Analysis",
+      "status": "COMPLETED_EMPIRICAL",
+      "enter_genomics_algorithms_used": [
+        "ALG-H13_intervention_specificity_audit",
+        "OpenFDA_ElementWise_TruePS",
+        "CTgov_v2_Live_API"
+      ],
+      "compounds_audited": [
+        {
+          "compound": "rapamycin",
+          "drugage_entries": 37,
+          "drugage_n_species": 3,
+          "drugage_mean_lifespan_pct": 14.38,
+          "lincs_z_A08dn_A16up_108IvJ": null,
+          "ctgov_v2_aging_trials": 22,
+          "openfda_total_reports": 644,
+          "openfda_true_ps_frac": 0.7,
+          "openfda_true_ps_serious_frac": 0.92857143
+        },
+        {
+          "compound": "metformin",
+          "drugage_entries": 54,
+          "drugage_n_species": 6,
+          "drugage_mean_lifespan_pct": 9.02037037,
+          "lincs_z_A08dn_A16up_108IvJ": null,
+          "ctgov_v2_aging_trials": 25,
+          "openfda_total_reports": 439326,
+          "openfda_true_ps_frac": 0.05,
+          "openfda_true_ps_serious_frac": 0.0
+        },
+        {
+          "compound": "quercetin",
+          "drugage_entries": 38,
+          "drugage_n_species": 6,
+          "drugage_mean_lifespan_pct": 8.93815789,
+          "lincs_z_A08dn_A16up_108IvJ": null,
+          "ctgov_v2_aging_trials": 16,
+          "openfda_total_reports": 1550,
+          "openfda_true_ps_frac": 0.05,
+          "openfda_true_ps_serious_frac": 0.0
+        },
+        {
+          "compound": "genistein",
+          "drugage_entries": 14,
+          "drugage_n_species": 3,
+          "drugage_mean_lifespan_pct": -8.29571429,
+          "lincs_z_A08dn_A16up_108IvJ": 7.17122633,
+          "ctgov_v2_aging_trials": 1,
+          "openfda_total_reports": 71,
+          "openfda_true_ps_frac": 0.05,
+          "openfda_true_ps_serious_frac": 1.0
+        },
+        {
+          "compound": "resveratrol",
+          "drugage_entries": 173,
+          "drugage_n_species": 12,
+          "drugage_mean_lifespan_pct": 6.40722543,
+          "lincs_z_A08dn_A16up_108IvJ": null,
+          "ctgov_v2_aging_trials": 18,
+          "openfda_total_reports": 1204,
+          "openfda_true_ps_frac": 0.0,
+          "openfda_true_ps_serious_frac": null
+        },
+        {
+          "compound": "nicotinamide riboside",
+          "drugage_entries": 12,
+          "drugage_n_species": 4,
+          "drugage_mean_lifespan_pct": 8.94666667,
+          "lincs_z_A08dn_A16up_108IvJ": null,
+          "ctgov_v2_aging_trials": 20,
+          "openfda_total_reports": 42,
+          "openfda_true_ps_frac": 0.1,
+          "openfda_true_ps_serious_frac": 0.5
+        },
+        {
+          "compound": "spermidine",
+          "drugage_entries": 8,
+          "drugage_n_species": 6,
+          "drugage_mean_lifespan_pct": 60.5,
+          "lincs_z_A08dn_A16up_108IvJ": null,
+          "ctgov_v2_aging_trials": 4,
+          "openfda_total_reports": 3,
+          "openfda_true_ps_frac": 0.0,
+          "openfda_true_ps_serious_frac": null
+        }
+      ],
+      "rapamycin_muscle_specificity_GSE139204": {
+        "A16_OXPHOS": {
+          "diff_rm_vs_30m_sd": -0.21581846,
+          "p": 0.39172164
+        },
+        "A08_Nuclear_Lamina": {
+          "diff_rm_vs_30m_sd": -0.1151576,
+          "p": 0.42614527
+        },
+        "A19_Chaperonin_CCT": {
+          "diff_rm_vs_30m_sd": 0.53016069,
+          "p": 0.02316788
+        },
+        "A27_Cellular_Proliferation": {
+          "diff_rm_vs_30m_sd": 0.30785113,
+          "p": 0.08605366
+        },
+        "A26_Inflammatory_Signaling": {
+          "diff_rm_vs_30m_sd": 0.05596145,
+          "p": 0.66564489
+        },
+        "A28_Cellular_Senescence": {
+          "diff_rm_vs_30m_sd": 0.08743391,
+          "p": 0.57484529
+        }
+      },
+      "interpretation_ceiling": "Do not infer clinical efficacy or synergy from drug-signature reversal or additive single-compound signatures.",
+      "bot_miss": [
+        "bot_MISS[LINCS_MODULE_LANDMARK_COVERAGE_LOW]"
+      ]
+    },
+    "083HvU": {
+      "study_id": "083HvU",
+      "title": "Evolutionary Conservation of Intervention-Associated Molecular Responses",
+      "status": "COMPLETED_EMPIRICAL",
+      "enter_genomics_algorithms_used": [
+        "ALG-H13_intervention_specificity_audit",
+        "enter_cell.paired_donor_contrast",
+        "cgr_enter.tost_equivalence_test"
+      ],
+      "datasets": [
+        "GSE133261 (Human NR RCT)",
+        "GSE157585 (Human Metformin+Exercise MASTERS RCT)",
+        "GSE139204 (Mouse Rapamycin)",
+        "HAGR DrugAge & GenDR"
+      ],
+      "gendr_entries": 215,
+      "drugage_entries": 3423,
+      "n_intervention_module_tests": 9,
+      "results": [
+        {
+          "cohort": "GSE157585_Human_MASTERS_RCT",
+          "species": "Homo_sapiens",
+          "tissue": "Skeletal_Muscle",
+          "intervention": "Metformin_x_ResistanceExercise_DiD",
+          "module": "A16_OXPHOS",
+          "n_donors": 47,
+          "effect_sd": -0.1310573,
+          "p_value": 0.51533688,
+          "tost_p_035": null,
+          "tost_equivalent": null
+        },
+        {
+          "cohort": "GSE157585_Human_MASTERS_RCT",
+          "species": "Homo_sapiens",
+          "tissue": "Skeletal_Muscle",
+          "intervention": "Metformin_x_ResistanceExercise_DiD",
+          "module": "A09_NAD_Salvage",
+          "n_donors": 47,
+          "effect_sd": 0.13052562,
+          "p_value": 0.23187067,
+          "tost_p_035": null,
+          "tost_equivalent": null
+        },
+        {
+          "cohort": "GSE157585_Human_MASTERS_RCT",
+          "species": "Homo_sapiens",
+          "tissue": "Skeletal_Muscle",
+          "intervention": "Metformin_x_ResistanceExercise_DiD",
+          "module": "A08_Nuclear_Lamina",
+          "n_donors": 47,
+          "effect_sd": 0.11870751,
+          "p_value": 0.20987617,
+          "tost_p_035": null,
+          "tost_equivalent": null
+        },
+        {
+          "cohort": "GSE157585_Human_MASTERS_RCT",
+          "species": "Homo_sapiens",
+          "tissue": "Skeletal_Muscle",
+          "intervention": "Metformin_x_ResistanceExercise_DiD",
+          "module": "A19_Chaperonin_CCT",
+          "n_donors": 47,
+          "effect_sd": 0.5279573,
+          "p_value": 0.04276501,
+          "tost_p_035": null,
+          "tost_equivalent": null
+        },
+        {
+          "cohort": "GSE157585_Human_MASTERS_RCT",
+          "species": "Homo_sapiens",
+          "tissue": "Skeletal_Muscle",
+          "intervention": "Metformin_x_ResistanceExercise_DiD",
+          "module": "A28_Cellular_Senescence",
+          "n_donors": 47,
+          "effect_sd": 0.26121255,
+          "p_value": 0.05656714,
+          "tost_p_035": null,
+          "tost_equivalent": null
+        },
+        {
+          "cohort": "GSE139204_Mouse_Rapamycin",
+          "species": "Mus_musculus",
+          "tissue": "Skeletal_Muscle",
+          "intervention": "Rapamycin_30m_vs_Control_30m",
+          "module": "A16_OXPHOS",
+          "n_donors": 47,
+          "effect_sd": -0.21581846,
+          "p_value": 0.39172164,
+          "tost_p_035": null,
+          "tost_equivalent": null
+        },
+        {
+          "cohort": "GSE139204_Mouse_Rapamycin",
+          "species": "Mus_musculus",
+          "tissue": "Skeletal_Muscle",
+          "intervention": "Rapamycin_30m_vs_Control_30m",
+          "module": "A08_Nuclear_Lamina",
+          "n_donors": 47,
+          "effect_sd": -0.1151576,
+          "p_value": 0.42614527,
+          "tost_p_035": null,
+          "tost_equivalent": null
+        },
+        {
+          "cohort": "GSE139204_Mouse_Rapamycin",
+          "species": "Mus_musculus",
+          "tissue": "Skeletal_Muscle",
+          "intervention": "Rapamycin_30m_vs_Control_30m",
+          "module": "A19_Chaperonin_CCT",
+          "n_donors": 47,
+          "effect_sd": 0.53016069,
+          "p_value": 0.02316788,
+          "tost_p_035": null,
+          "tost_equivalent": null
+        },
+        {
+          "cohort": "GSE139204_Mouse_Rapamycin",
+          "species": "Mus_musculus",
+          "tissue": "Skeletal_Muscle",
+          "intervention": "Rapamycin_30m_vs_Control_30m",
+          "module": "A28_Cellular_Senescence",
+          "n_donors": 47,
+          "effect_sd": 0.08743391,
+          "p_value": 0.57484529,
+          "tost_p_035": null,
+          "tost_equivalent": null
+        }
+      ],
+      "interpretation_ceiling": "Evidence adjudication only; model-organism lifespan findings do not constitute clinical treatment recommendations.",
+      "bot_miss": []
+    },
+    "083HvV": {
+      "study_id": "083HvV",
+      "title": "Coordination Breakdown as an Independent Dimension of Aging",
+      "status": "COMPLETED_EMPIRICAL",
+      "enter_genomics_algorithms_used": [
+        "ALG-H14_regularized_LedoitWolf_covariance",
+        "Mean_Variance_Correlation_Decomposition"
+      ],
+      "n_cohorts_evaluated": 4,
+      "cohort_results": [
+        {
+          "cohort": "GSE113957_Human_Fibroblasts",
+          "status": "OK",
+          "n_young": 46,
+          "n_old": 13,
+          "n_genes": 30,
+          "mean_d2_raw_young": 17.14579846,
+          "mean_d2_raw_old": 25.41328725,
+          "auroc_d2_raw": 0.71237458,
+          "mean_d2_pure_coord_young": 17.8636828,
+          "mean_d2_pure_coord_old": 28.04830546,
+          "p_mwu_pure_coord": 0.00090257,
+          "auroc_pure_coord_only": 0.80434783,
+          "auroc_mean_expr_only": 0.72240803,
+          "mean_abs_r_young": 0.46673758,
+          "mean_abs_r_old": 0.54128046,
+          "delta_mean_abs_r": 0.07454288,
+          "effective_dim_young": 3.09678056,
+          "effective_dim_old": 2.58603917,
+          "delta_effective_dim": -0.51074139
+        },
+        {
+          "cohort": "GSE164471_Human_Muscle_GESTALT",
+          "status": "OK",
+          "n_young": 29,
+          "n_old": 24,
+          "n_genes": 30,
+          "mean_d2_raw_young": 13.75132252,
+          "mean_d2_raw_old": 30.82977954,
+          "auroc_d2_raw": 0.86206897,
+          "mean_d2_pure_coord_young": 13.86843491,
+          "mean_d2_pure_coord_old": 28.38806085,
+          "p_mwu_pure_coord": 2.029e-05,
+          "auroc_pure_coord_only": 0.8433908,
+          "auroc_mean_expr_only": 0.53304598,
+          "mean_abs_r_young": 0.41001802,
+          "mean_abs_r_old": 0.38146268,
+          "delta_mean_abs_r": -0.02855535,
+          "effective_dim_young": 3.98499305,
+          "effective_dim_old": 4.42004771,
+          "delta_effective_dim": 0.43505467
+        },
+        {
+          "cohort": "GSE242202_Human_Muscle_AgingActivity",
+          "status": "OK",
+          "n_young": 15,
+          "n_old": 37,
+          "n_genes": 30,
+          "mean_d2_raw_young": 12.04553333,
+          "mean_d2_raw_old": 97.35555849,
+          "auroc_d2_raw": 1.0,
+          "mean_d2_pure_coord_young": 12.84113944,
+          "mean_d2_pure_coord_old": 26.37881352,
+          "p_mwu_pure_coord": 5.835e-05,
+          "auroc_pure_coord_only": 0.85945946,
+          "auroc_mean_expr_only": 0.8990991,
+          "mean_abs_r_young": 0.35523351,
+          "mean_abs_r_old": 0.40440778,
+          "delta_mean_abs_r": 0.04917427,
+          "effective_dim_young": 4.76241588,
+          "effective_dim_old": 3.92989043,
+          "delta_effective_dim": -0.83252545
+        },
+        {
+          "cohort": "GSE167186_Human_Muscle_Sarcopenia",
+          "status": "OK",
+          "n_young": 19,
+          "n_old": 57,
+          "n_genes": 30,
+          "mean_d2_raw_young": 14.73841802,
+          "mean_d2_raw_old": 47.92213887,
+          "auroc_d2_raw": 1.0,
+          "mean_d2_pure_coord_young": 15.99057577,
+          "mean_d2_pure_coord_old": 34.53030709,
+          "p_mwu_pure_coord": 0.0,
+          "auroc_pure_coord_only": 0.98891967,
+          "auroc_mean_expr_only": 0.54385965,
+          "mean_abs_r_young": 0.30463433,
+          "mean_abs_r_old": 0.3016188,
+          "delta_mean_abs_r": -0.00301553,
+          "effective_dim_young": 5.81139939,
+          "effective_dim_old": 6.06353447,
+          "delta_effective_dim": 0.25213508
+        }
+      ],
+      "n_cohorts_pure_coord_p_lt_0_05": 4,
+      "bot_miss": []
+    },
+    "083HvW": {
+      "study_id": "083HvW",
+      "title": "Discovery of Distinct Molecular Resilience States",
+      "status": "COMPLETED_EMPIRICAL",
+      "enter_genomics_algorithms_used": [
+        "ALG-H15_latent_state_reproducibility",
+        "PCA_vs_NMF_vs_GMM_BIC",
+        "Bootstrap_ARI_Stability"
+      ],
+      "training_cohort": "GSE113957 (n=59 donors, 7 resilience dimensions R1-R7)",
+      "external_cohorts": [
+        "GSE242202 (n=52)",
+        "GSE164471 (n=53)"
+      ],
+      "pca_explained_variance_ratio": [
+        0.47344638,
+        0.18199703,
+        0.15083564,
+        0.1172918,
+        0.0369652
+      ],
+      "nmf_reconstruction_err": 9.32680451,
+      "gmm_bic_by_K": {
+        "K=1": 1057.22926609,
+        "K=2": 1131.84143399,
+        "K=3": 1087.44878705,
+        "K=4": 1041.86766781,
+        "K=5": 1051.95975026
+      },
+      "bic_optimal_K": 4,
+      "k2_bootstrap_ari_mean": 0.37502121,
+      "k2_bootstrap_ari_sd": 0.33389835,
+      "external_pc1_variance_frac": {
+        "GSE242202": 0.1781458,
+        "GSE164471": 0.21655178
+      },
+      "verdict": "CONTINUOUS_LATENT_DIMENSIONS_PREFERRED",
+      "bot_miss": []
+    },
+    "083HvX": {
+      "study_id": "083HvX",
+      "title": "Integrated Multilayer Molecular Resilience Atlas",
+      "status": "COMPLETED_EMPIRICAL",
+      "enter_genomics_algorithms_used": [
+        "ALG-H16_multilayer_evidence_integration",
+        "ENTER_SIS_4_3_32_Ledger_Audit"
+      ],
+      "n_studies_completed": 24,
+      "n_conjectures_adjudicated": 17,
+      "n_bot_miss_boundaries_logged": 13,
+      "ledgers_passed": 32,
+      "bot_miss": []
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "study_id": "083HvQ",
+  "title": "Independent External Validation of Molecular Resilience Score v2",
+  "status": "COMPLETED_EMPIRICAL",
+  "enter_genomics_algorithms_used": [
+    "ALG-H11_locked_score_external_validation",
+    "Bootstrap_AUROC_95CI",
+    "Leakage_Free_5Fold_OOF"
+  ],
+  "cohort_overlap_guardrail": "ENFORCED: MSV000086195 and PXD021652 flagged as identical underlying cohort (never double-counted).",
+  "pride_live_verified": {
+    "PXD056507": {
+      "title": "Shatavari Supplementation During Eight Weeks of Resistance Training Increases Training Load, Enhances Skeletal Muscle Contractility and Alters the Skeletal Muscle Proteome in Older Women.",
+      "submissionDate": "2024-10-04"
+    },
+    "PXD011967": {
+      "title": "Proteomics of Human Skeletal Muscle",
+      "submissionDate": "2019-11-08"
+    }
+  },
+  "benchmark_results": [
+    {
+      "cohort": "GSE167186_Sarcopenia_vs_NonSarc",
+      "model": "Q1_OXPHOS",
+      "auroc": 0.58413462,
+      "ci95": [
+        0.4348228,
+        0.71386911
+      ],
+      "n": 76
+    },
+    {
+      "cohort": "GSE167186_Sarcopenia_vs_NonSarc",
+      "model": "Q2_Nuclear",
+      "auroc": 0.66185897,
+      "ci95": [
+        0.4969444,
+        0.80259438
+      ],
+      "n": 76
+    },
+    {
+      "cohort": "GSE167186_Sarcopenia_vs_NonSarc",
+      "model": "Q3_Senescence",
+      "auroc": 0.64583333,
+      "ci95": [
+        0.51130074,
+        0.77170086
+      ],
+      "n": 76
+    },
+    {
+      "cohort": "GSE167186_Sarcopenia_vs_NonSarc",
+      "model": "Q4_Locked_MRSv2",
+      "auroc": 0.69551282,
+      "ci95": [
+        0.56312194,
+        0.81891164
+      ],
+      "n": 76
+    },
+    {
+      "cohort": "GSE167186_Sarcopenia_vs_NonSarc",
+      "model": "Q6_Coord_Augmented",
+      "auroc": 0.64983974,
+      "ci95": [
+        0.51121107,
+        0.77385369
+      ],
+      "n": 76
+    },
+    {
+      "cohort": "GSE167186_Sarcopenia_vs_NonSarc",
+      "model": "Q0_Age_Only",
+      "auroc": 0.79447115,
+      "ci95": [
+        0.69613281,
+        0.8880657
+      ],
+      "n": 76
+    },
+    {
+      "cohort": "GSE167186_Sarcopenia_vs_NonSarc",
+      "model": "Q5_Age_plus_MRSv2_5foldOOF",
+      "auroc": 0.76923077,
+      "ci95": [
+        0.66143973,
+        0.87792915
+      ],
+      "n": 76,
+      "brier": 0.17797461
+    },
+    {
+      "cohort": "GSE242202_Old_vs_YoungHealthy",
+      "model": "Q1_OXPHOS",
+      "auroc": 0.79099099,
+      "ci95": [
+        0.66539555,
+        0.90271089
+      ],
+      "n": 52
+    },
+    {
+      "cohort": "GSE242202_Old_vs_YoungHealthy",
+      "model": "Q2_Nuclear",
+      "auroc": 0.98198198,
+      "ci95": [
+        0.94594164,
+        1.0
+      ],
+      "n": 52
+    },
+    {
+      "cohort": "GSE242202_Old_vs_YoungHealthy",
+      "model": "Q3_Senescence",
+      "auroc": 0.98018018,
+      "ci95": [
+        0.93949325,
+        1.0
+      ],
+      "n": 52
+    },
+    {
+      "cohort": "GSE242202_Old_vs_YoungHealthy",
+      "model": "Q4_Locked_MRSv2",
+      "auroc": 0.95315315,
+      "ci95": [
+        0.88397372,
+        0.99681419
+      ],
+      "n": 52
+    },
+    {
+      "cohort": "GSE242202_Old_vs_YoungHealthy",
+      "model": "Q6_Coord_Augmented",
+      "auroc": 0.93513514,
+      "ci95": [
+        0.85937922,
+        0.99043489
+      ],
+      "n": 52
+    }
+  ],
+  "bot_miss": [
+    "bot_MISS[CLINICAL_ENDPOINT_REQUEST_ONLY]"
+  ]
+}

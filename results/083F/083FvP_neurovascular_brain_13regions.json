@@ -1,0 +1,138 @@
+{
+  "study_id": "083FvP",
+  "title": "Neurovascular, Synaptic & Astrocytic Cortical Aging Across 13 GTEx v8 Brain Regions (n=2,642)",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "governance": {
+    "PROGRAM_ID": "083F",
+    "PROGRAM_TITLE": "083F v2.0 \u2014 Integrative Genomics of Longevity, Cellular Maintenance and Human Healthspan",
+    "PROGRAM_VERSION": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_PUBLISHED_AGGREGATE_GWAS_SUMSTATS": true,
+    "ALLOW_MANUAL_APPROVAL_REQUIRED": false,
+    "ALLOW_PROPRIETARY_DATA": false,
+    "BAR_INCREMENT": 0,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "ALLOW_SILENT_STATISTICAL_FALLBACK": false,
+    "ALLOW_HARDCODED_EMPIRICAL_VERDICTS": false,
+    "PRIMARY_FDR_ALPHA": 0.05,
+    "RNG_SEED": 83062026,
+    "STRICT_RFC8259_JSON": true,
+    "GOVERNANCE_LEDGERS_COUNT": 20,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "phase0_correction": "GSE243292 (15 donors) spans normal aging, pathological aging, and Alzheimer's disease with APOE/TREM2 variation; explicitly designated for cell-type localization & pathology sensitivity, NOT uncomplicated healthy-aging replication.",
+  "datasets": [
+    "GTEx_v8_Brain_13Regions_EvD"
+  ],
+  "n_brain_samples": 2642,
+  "n_brain_regions": 13,
+  "module_coverage": {
+    "M22_Synaptic_Interneuron": 7,
+    "M23_Astrocytic_Homeostasis": 5,
+    "M13_OXPHOS_Complexes_I_V": 8,
+    "M16_Glutathione_Redox": 7,
+    "M19_SenMayo_Core": 5,
+    "C03_ImmuneInfiltration": 6
+  },
+  "pooled_13region_re_pm_hksj": {
+    "M22_Synaptic_Interneuron": {
+      "k": 13,
+      "estimate": -0.07194863301023871,
+      "se": 0.018968862336977876,
+      "ci_low": -0.11327823363416531,
+      "ci_high": -0.03061903238631211,
+      "pi_95_low": -0.20562760212966688,
+      "pi_95_high": 0.06173033610918946,
+      "p_value": 0.002562295843352099,
+      "i2": 0.7199027120496253,
+      "tau2": 0.0033290403392103414,
+      "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+    },
+    "M23_Astrocytic_Homeostasis": {
+      "k": 13,
+      "estimate": 0.04277966301297129,
+      "se": 0.01907384262813657,
+      "ci_low": 0.0012213299838063282,
+      "ci_high": 0.08433799604213627,
+      "pi_95_low": -0.083184207985121,
+      "pi_95_high": 0.16874353401106357,
+      "p_value": 0.04456815353459309,
+      "i2": 0.5524369866136333,
+      "tau2": 0.0029115389286951906,
+      "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+    },
+    "M13_OXPHOS_Complexes_I_V": {
+      "k": 13,
+      "estimate": -0.08744487168355518,
+      "se": 0.02363250645521235,
+      "ci_low": -0.1389356799452754,
+      "ci_high": -0.03595406342183497,
+      "pi_95_low": -0.24706933381026153,
+      "pi_95_high": 0.07217959044315118,
+      "p_value": 0.003034691830937585,
+      "i2": 0.606773857884069,
+      "tau2": 0.00470124934238808,
+      "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+    },
+    "M16_Glutathione_Redox": {
+      "k": 13,
+      "estimate": -0.03337909454550926,
+      "se": 0.018021496328051733,
+      "ci_low": -0.07264456195480054,
+      "ci_high": 0.005886372863782026,
+      "pi_95_low": -0.14390318224789223,
+      "pi_95_high": 0.07714499315687369,
+      "p_value": 0.08874705852270544,
+      "i2": 0.48305716811429344,
+      "tau2": 0.0021968457192046843,
+      "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+    },
+    "M19_SenMayo_Core": {
+      "k": 13,
+      "estimate": 0.09702360113517829,
+      "se": 0.01345654654769326,
+      "ci_low": 0.06770430487410124,
+      "ci_high": 0.12634289739625534,
+      "pi_95_low": 0.04812182848067504,
+      "pi_95_high": 0.14592537378968154,
+      "p_value": 1.0716657213767522e-05,
+      "i2": 0.18894439164851312,
+      "tau2": 0.00031256662016770356,
+      "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+    },
+    "C03_ImmuneInfiltration": {
+      "k": 13,
+      "estimate": 0.06545744791799495,
+      "se": 0.012264764349675631,
+      "ci_low": 0.03873482200012318,
+      "ci_high": 0.09218007383586671,
+      "pi_95_low": 0.01568040993113877,
+      "pi_95_high": 0.11523448590485112,
+      "p_value": 0.00017730894253496052,
+      "i2": 0.22497019986814837,
+      "tau2": 0.0003610499199465176,
+      "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+    }
+  },
+  "enter_spatial_min_empirical_p_1000perm": 0.000999000999000999,
+  "table_csv": "tables/083FvP_gtex_13brain_regions_aging.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083FvP",
+      "status": "bot_MISS",
+      "code": "GSE243292_CORTICAL_SNRNA_PATHOLOGY_STRATIFIED",
+      "reason": "Human prefrontal cortex snRNA-seq (GSE243292: 281.3 MB + 951.4 MB H5ADs across 15 normal/pathological/AD donors) exceeds VM disk preflight guard and is staged in Colab Pro Stage 2; 13-region GTEx v8 Brain aging (n=2,642) executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243292",
+      "colab_stage": "Colab_Stage2_Brain_snRNA"
+    }
+  ]
+}

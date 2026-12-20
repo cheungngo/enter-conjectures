@@ -1,0 +1,39 @@
+{
+  "study_id": "083HvW",
+  "title": "Discovery of Distinct Molecular Resilience States",
+  "status": "COMPLETED_EMPIRICAL",
+  "enter_genomics_algorithms_used": [
+    "ALG-H15_latent_state_reproducibility",
+    "PCA_vs_NMF_vs_GMM_BIC",
+    "Bootstrap_ARI_Stability"
+  ],
+  "training_cohort": "GSE113957 (n=59 donors, 7 resilience dimensions R1-R7)",
+  "external_cohorts": [
+    "GSE242202 (n=52)",
+    "GSE164471 (n=53)"
+  ],
+  "pca_explained_variance_ratio": [
+    0.47344638,
+    0.18199703,
+    0.15083564,
+    0.1172918,
+    0.0369652
+  ],
+  "nmf_reconstruction_err": 9.32680451,
+  "gmm_bic_by_K": {
+    "K=1": 1057.22926609,
+    "K=2": 1131.84143399,
+    "K=3": 1087.44878705,
+    "K=4": 1041.86766781,
+    "K=5": 1051.95975026
+  },
+  "bic_optimal_K": 4,
+  "k2_bootstrap_ari_mean": 0.37502121,
+  "k2_bootstrap_ari_sd": 0.33389835,
+  "external_pc1_variance_frac": {
+    "GSE242202": 0.1781458,
+    "GSE164471": 0.21655178
+  },
+  "verdict": "CONTINUOUS_LATENT_DIMENSIONS_PREFERRED",
+  "bot_miss": []
+}

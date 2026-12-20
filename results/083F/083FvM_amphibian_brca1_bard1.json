@@ -1,0 +1,151 @@
+{
+  "study_id": "083FvM",
+  "title": "Amphibian BRCA1-BARD1 Comparative Genomic & Annotation Completeness Audit (Explicit Evidence Categories)",
+  "status": "LIVE_COMPLETED",
+  "governance": {
+    "PROGRAM_ID": "083F",
+    "PROGRAM_TITLE": "083F v2.0 \u2014 Integrative Genomics of Longevity, Cellular Maintenance and Human Healthspan",
+    "PROGRAM_VERSION": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_PUBLISHED_AGGREGATE_GWAS_SUMSTATS": true,
+    "ALLOW_MANUAL_APPROVAL_REQUIRED": false,
+    "ALLOW_PROPRIETARY_DATA": false,
+    "BAR_INCREMENT": 0,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "ALLOW_SILENT_STATISTICAL_FALLBACK": false,
+    "ALLOW_HARDCODED_EMPIRICAL_VERDICTS": false,
+    "PRIMARY_FDR_ALPHA": 0.05,
+    "RNG_SEED": 83062026,
+    "STRICT_RFC8259_JSON": true,
+    "GOVERNANCE_LEDGERS_COUNT": 20,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "NCBI_Datasets_v2_Genome_Reports",
+    "NCBI_Datasets_v2_Gene_Reports"
+  ],
+  "evidence_category_taxonomy": [
+    "PRESENT_ANNOTATED",
+    "PRESENT_SEQUENCE_SUPPORTED",
+    "PARTIAL_OR_FRAGMENTED",
+    "UNANNOTATED_UNRESOLVED",
+    "ASSEMBLY_GAP",
+    "LOSS_SUPPORTED"
+  ],
+  "assembly_audit": [
+    {
+      "species": "Leptobrachium leishanense",
+      "accession": "GCA_009667805.1",
+      "http_error": null,
+      "assembly_name": "ASM966780v1",
+      "assembly_level": "Chromosome",
+      "total_sequence_length": "3549060464",
+      "contig_n50": 1946319,
+      "scaffold_n50": 394693044,
+      "annotation_provider": null,
+      "gene_count_total": null,
+      "evidence_category": "UNANNOTATED_UNRESOLVED"
+    },
+    {
+      "species": "Xenopus tropicalis",
+      "accession": "GCF_000004195.4",
+      "http_error": null,
+      "assembly_name": "UCB_Xtro_10.0",
+      "assembly_level": "Chromosome",
+      "total_sequence_length": "1451283599",
+      "contig_n50": 14634335,
+      "scaffold_n50": 153961319,
+      "annotation_provider": "NCBI RefSeq",
+      "gene_count_total": 28932,
+      "evidence_category": "PRESENT_ANNOTATED"
+    },
+    {
+      "species": "Xenopus laevis",
+      "accession": "GCF_017654675.1",
+      "http_error": null,
+      "assembly_name": "Xenopus_laevis_v10.1",
+      "assembly_level": "Chromosome",
+      "total_sequence_length": "2742451793",
+      "contig_n50": 22451507,
+      "scaffold_n50": 155250555,
+      "annotation_provider": "NCBI RefSeq",
+      "gene_count_total": 44456,
+      "evidence_category": "PRESENT_ANNOTATED"
+    },
+    {
+      "species": "Spea multiplicata",
+      "accession": "GCA_054668525.1",
+      "http_error": null,
+      "assembly_name": "aSpeMul1.hap1",
+      "assembly_level": "Chromosome",
+      "total_sequence_length": "959398860",
+      "contig_n50": 14261649,
+      "scaffold_n50": 110727404,
+      "annotation_provider": null,
+      "gene_count_total": null,
+      "evidence_category": "UNANNOTATED_UNRESOLVED"
+    }
+  ],
+  "refseq_brca1_bard1_checks": [
+    {
+      "species": "Xenopus tropicalis",
+      "taxon_id": 8364,
+      "symbol": "BRCA1",
+      "annotated_in_ncbi": true,
+      "evidence_category": "PRESENT_ANNOTATED",
+      "gene_id": "733513",
+      "description": "breast cancer 1",
+      "http_error": null
+    },
+    {
+      "species": "Xenopus tropicalis",
+      "taxon_id": 8364,
+      "symbol": "BARD1",
+      "annotated_in_ncbi": true,
+      "evidence_category": "PRESENT_ANNOTATED",
+      "gene_id": "100498289",
+      "description": "BRCA1 associated RING domain 1",
+      "http_error": null
+    },
+    {
+      "species": "Xenopus laevis",
+      "taxon_id": 8355,
+      "symbol": "BRCA1",
+      "annotated_in_ncbi": true,
+      "evidence_category": "PRESENT_ANNOTATED",
+      "gene_id": "399391",
+      "description": "breast cancer 1 L homeolog",
+      "http_error": null
+    },
+    {
+      "species": "Xenopus laevis",
+      "taxon_id": 8355,
+      "symbol": "BARD1",
+      "annotated_in_ncbi": true,
+      "evidence_category": "PRESENT_ANNOTATED",
+      "gene_id": "398242",
+      "description": "BRCA1 associated RING domain 1 L homeolog",
+      "http_error": null
+    }
+  ],
+  "interpretation": "RefSeq-annotated Xenopus genomes (GCF_000004195.4, GCF_017654675.1) are classified PRESENT_ANNOTATED; GenBank-only assemblies (GCA_009667805.1, GCA_054668525.1) are classified UNANNOTATED_UNRESOLVED \u2014 missing annotation is never equated with LOSS_SUPPORTED without tblastn/miniprot synteny confirmation.",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083FvM",
+      "status": "bot_MISS",
+      "code": "WHOLE_GENOME_TBLASTN_FASTA",
+      "reason": "Multi-GB amphibian genomic FASTAs for tblastn/miniprot exon scanning staged in Colab Pro Stage 2; live NCBI Datasets v2 assembly & RefSeq gene audit completed.",
+      "zero_imputed": false,
+      "upstream_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/",
+      "colab_stage": "Colab_Stage2_Amphibian_Synteny"
+    }
+  ]
+}

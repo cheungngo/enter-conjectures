@@ -1,0 +1,119 @@
+{
+  "study_id": "083HvT",
+  "title": "Geroprotector Signature Specificity Beyond the Existing Pareto Analysis",
+  "status": "COMPLETED_EMPIRICAL",
+  "enter_genomics_algorithms_used": [
+    "ALG-H13_intervention_specificity_audit",
+    "OpenFDA_ElementWise_TruePS",
+    "CTgov_v2_Live_API"
+  ],
+  "compounds_audited": [
+    {
+      "compound": "rapamycin",
+      "drugage_entries": 37,
+      "drugage_n_species": 3,
+      "drugage_mean_lifespan_pct": 14.38,
+      "lincs_z_A08dn_A16up_108IvJ": null,
+      "ctgov_v2_aging_trials": 22,
+      "openfda_total_reports": 644,
+      "openfda_true_ps_frac": 0.7,
+      "openfda_true_ps_serious_frac": 0.92857143
+    },
+    {
+      "compound": "metformin",
+      "drugage_entries": 54,
+      "drugage_n_species": 6,
+      "drugage_mean_lifespan_pct": 9.02037037,
+      "lincs_z_A08dn_A16up_108IvJ": null,
+      "ctgov_v2_aging_trials": 25,
+      "openfda_total_reports": 439326,
+      "openfda_true_ps_frac": 0.05,
+      "openfda_true_ps_serious_frac": 0.0
+    },
+    {
+      "compound": "quercetin",
+      "drugage_entries": 38,
+      "drugage_n_species": 6,
+      "drugage_mean_lifespan_pct": 8.93815789,
+      "lincs_z_A08dn_A16up_108IvJ": null,
+      "ctgov_v2_aging_trials": 16,
+      "openfda_total_reports": 1550,
+      "openfda_true_ps_frac": 0.05,
+      "openfda_true_ps_serious_frac": 0.0
+    },
+    {
+      "compound": "genistein",
+      "drugage_entries": 14,
+      "drugage_n_species": 3,
+      "drugage_mean_lifespan_pct": -8.29571429,
+      "lincs_z_A08dn_A16up_108IvJ": 7.17122633,
+      "ctgov_v2_aging_trials": 1,
+      "openfda_total_reports": 71,
+      "openfda_true_ps_frac": 0.05,
+      "openfda_true_ps_serious_frac": 1.0
+    },
+    {
+      "compound": "resveratrol",
+      "drugage_entries": 173,
+      "drugage_n_species": 12,
+      "drugage_mean_lifespan_pct": 6.40722543,
+      "lincs_z_A08dn_A16up_108IvJ": null,
+      "ctgov_v2_aging_trials": 18,
+      "openfda_total_reports": 1204,
+      "openfda_true_ps_frac": 0.0,
+      "openfda_true_ps_serious_frac": null
+    },
+    {
+      "compound": "nicotinamide riboside",
+      "drugage_entries": 12,
+      "drugage_n_species": 4,
+      "drugage_mean_lifespan_pct": 8.94666667,
+      "lincs_z_A08dn_A16up_108IvJ": null,
+      "ctgov_v2_aging_trials": 20,
+      "openfda_total_reports": 42,
+      "openfda_true_ps_frac": 0.1,
+      "openfda_true_ps_serious_frac": 0.5
+    },
+    {
+      "compound": "spermidine",
+      "drugage_entries": 8,
+      "drugage_n_species": 6,
+      "drugage_mean_lifespan_pct": 60.5,
+      "lincs_z_A08dn_A16up_108IvJ": null,
+      "ctgov_v2_aging_trials": 4,
+      "openfda_total_reports": 3,
+      "openfda_true_ps_frac": 0.0,
+      "openfda_true_ps_serious_frac": null
+    }
+  ],
+  "rapamycin_muscle_specificity_GSE139204": {
+    "A16_OXPHOS": {
+      "diff_rm_vs_30m_sd": -0.21581846,
+      "p": 0.39172164
+    },
+    "A08_Nuclear_Lamina": {
+      "diff_rm_vs_30m_sd": -0.1151576,
+      "p": 0.42614527
+    },
+    "A19_Chaperonin_CCT": {
+      "diff_rm_vs_30m_sd": 0.53016069,
+      "p": 0.02316788
+    },
+    "A27_Cellular_Proliferation": {
+      "diff_rm_vs_30m_sd": 0.30785113,
+      "p": 0.08605366
+    },
+    "A26_Inflammatory_Signaling": {
+      "diff_rm_vs_30m_sd": 0.05596145,
+      "p": 0.66564489
+    },
+    "A28_Cellular_Senescence": {
+      "diff_rm_vs_30m_sd": 0.08743391,
+      "p": 0.57484529
+    }
+  },
+  "interpretation_ceiling": "Do not infer clinical efficacy or synergy from drug-signature reversal or additive single-compound signatures.",
+  "bot_miss": [
+    "bot_MISS[LINCS_MODULE_LANDMARK_COVERAGE_LOW]"
+  ]
+}

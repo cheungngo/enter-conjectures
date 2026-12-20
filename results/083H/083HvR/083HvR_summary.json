@@ -1,0 +1,52 @@
+{
+  "study_id": "083HvR",
+  "title": "RNA-Protein Discordance in Aging Human Skeletal Muscle",
+  "status": "COMPLETED_EMPIRICAL_LEVEL3",
+  "enter_genomics_algorithms_used": [
+    "ALG-H12_proteomic_coverage_sensitivity",
+    "ALG-H05_multimodal_concordance"
+  ],
+  "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+  "n_modules_compared": 13,
+  "spearman_rho_muscle_rna_vs_protein": 0.82417582,
+  "spearman_p": 0.00053022,
+  "discordance_counts": {
+    "UNRESOLVED_PROTEOME_NOT_ASSAYED": 17,
+    "CONCORDANT_RNA_PROTEIN": 10,
+    "DISCORDANT_RNA_VS_PROTEIN": 3
+  },
+  "discordant_modules": [
+    {
+      "module": "A10_NAD_Consumption",
+      "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+      "gse164471_rna_r_age": -0.00120961,
+      "gse164471_rna_p": 0.99314139,
+      "gse242202_old_vs_young_sd": 0.61414622,
+      "gse242202_p": 3.952e-05,
+      "pxd011967_muscle_prot_r": 0.09397723,
+      "discordance_class": "DISCORDANT_RNA_VS_PROTEIN"
+    },
+    {
+      "module": "A15_MitoRNA_Maintenance",
+      "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+      "gse164471_rna_r_age": 0.09397253,
+      "gse164471_rna_p": 0.50330376,
+      "gse242202_old_vs_young_sd": 0.86386585,
+      "gse242202_p": 4.125e-05,
+      "pxd011967_muscle_prot_r": -0.03544208,
+      "discordance_class": "DISCORDANT_RNA_VS_PROTEIN"
+    },
+    {
+      "module": "A22_Calcium_Handling",
+      "evidence_level": "LEVEL_3_INDEPENDENT_COHORT_TRIANGULATION",
+      "gse164471_rna_r_age": -0.00760992,
+      "gse164471_rna_p": 0.95687081,
+      "gse242202_old_vs_young_sd": -0.04765509,
+      "gse242202_p": 0.63563195,
+      "pxd011967_muscle_prot_r": 0.05609321,
+      "discordance_class": "DISCORDANT_RNA_VS_PROTEIN"
+    }
+  ],
+  "interpretation_ceiling": "Cross-cohort RNA-protein divergence cannot separate translation rate from protein turnover without paired Ribo-seq (see 083HvD).",
+  "bot_miss": []
+}

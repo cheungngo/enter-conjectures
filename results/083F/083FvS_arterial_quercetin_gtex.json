@@ -1,0 +1,294 @@
+{
+  "study_id": "083FvS",
+  "title": "Human Randomized Arterial Quercetin Trial (GSE278420 Exact 924 Randomization) & Reconciled GTEx v8 3-Artery Baseline",
+  "status": "LIVE_COMPLETED",
+  "governance": {
+    "PROGRAM_ID": "083F",
+    "PROGRAM_TITLE": "083F v2.0 \u2014 Integrative Genomics of Longevity, Cellular Maintenance and Human Healthspan",
+    "PROGRAM_VERSION": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_PUBLISHED_AGGREGATE_GWAS_SUMSTATS": true,
+    "ALLOW_MANUAL_APPROVAL_REQUIRED": false,
+    "ALLOW_PROPRIETARY_DATA": false,
+    "BAR_INCREMENT": 0,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "ALLOW_SILENT_STATISTICAL_FALLBACK": false,
+    "ALLOW_HARDCODED_EMPIRICAL_VERDICTS": false,
+    "PRIMARY_FDR_ALPHA": 0.05,
+    "RNG_SEED": 83062026,
+    "STRICT_RFC8259_JSON": true,
+    "GOVERNANCE_LEDGERS_COUNT": 20,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "GSE278420_10x_H5_Pseudobulk_n12",
+    "GTEx_v8_Arteries_EvD"
+  ],
+  "gse278420_trial_design": {
+    "n_participants": 12,
+    "arm_counts": {
+      "treatment: quercetin": 6,
+      "treatment: placebo": 6
+    },
+    "n_total_cells_aggregated": 92244,
+    "tissue": "Human internal thoracic artery (ITA)",
+    "inference_method": "Exact randomization inference over all C(12,6)=924 assignments at participant pseudobulk level"
+  },
+  "gse278420_module_coverage": {
+    "M19_SenMayo_Core": 17,
+    "M20_Senescence_Arrest_Indep": 9,
+    "M21_Vascular_Wall_Maintenance": 11,
+    "M16_Glutathione_Redox": 8,
+    "M17_NRF2_Oxidative_Stress": 9,
+    "M13_OXPHOS_Complexes_I_V": 9
+  },
+  "gse278420_exact_randomization_results": {
+    "M19_SenMayo_Core": {
+      "n_treated": 6,
+      "n_control": 6,
+      "n_exact_assignments": 924,
+      "mean_diff_trt_minus_ctrl": -0.25491641723066083,
+      "se": 0.2703911912943514,
+      "ci_95_low": -0.8573479914344758,
+      "ci_95_high": 0.34751515697315416,
+      "p_exact_randomization_two_sided": 0.38095238095238093,
+      "p_welch_t": 0.36938994805065306,
+      "tier": "PRESPECIFIED_PRIMARY",
+      "q_bh_prespecified_3module_family": 0.5714285714285714
+    },
+    "M20_Senescence_Arrest_Indep": {
+      "n_treated": 6,
+      "n_control": 6,
+      "n_exact_assignments": 924,
+      "mean_diff_trt_minus_ctrl": 0.33096423129080166,
+      "se": 0.14091828245412663,
+      "ci_95_low": 0.016998297983007504,
+      "ci_95_high": 0.6449301645985959,
+      "p_exact_randomization_two_sided": 0.049783549783549784,
+      "p_welch_t": 0.04201120574354934,
+      "tier": "PRESPECIFIED_PRIMARY",
+      "q_bh_prespecified_3module_family": 0.1493506493506494
+    },
+    "M21_Vascular_Wall_Maintenance": {
+      "n_treated": 6,
+      "n_control": 6,
+      "n_exact_assignments": 924,
+      "mean_diff_trt_minus_ctrl": -0.0766035697896987,
+      "se": 0.26558932189648715,
+      "ci_95_low": -0.6683365789750721,
+      "ci_95_high": 0.5151294393956747,
+      "p_exact_randomization_two_sided": 0.7987012987012987,
+      "p_welch_t": 0.7806095425538446,
+      "tier": "PRESPECIFIED_PRIMARY",
+      "q_bh_prespecified_3module_family": 0.7987012987012987
+    },
+    "M16_Glutathione_Redox": {
+      "n_treated": 6,
+      "n_control": 6,
+      "n_exact_assignments": 924,
+      "mean_diff_trt_minus_ctrl": -0.11245265199789543,
+      "se": 0.16930282652717982,
+      "ci_95_low": -0.4896593495004521,
+      "ci_95_high": 0.2647540455046612,
+      "p_exact_randomization_two_sided": 0.5108225108225108,
+      "p_welch_t": 0.5226395433018083,
+      "tier": "EXPLORATORY"
+    },
+    "M17_NRF2_Oxidative_Stress": {
+      "n_treated": 6,
+      "n_control": 6,
+      "n_exact_assignments": 924,
+      "mean_diff_trt_minus_ctrl": 0.46155521421254514,
+      "se": 0.1946580242153916,
+      "ci_95_low": 0.027857136260652615,
+      "ci_95_high": 0.8952532921644376,
+      "p_exact_randomization_two_sided": 0.03896103896103896,
+      "p_welch_t": 0.044224418566976544,
+      "tier": "EXPLORATORY"
+    },
+    "M13_OXPHOS_Complexes_I_V": {
+      "n_treated": 6,
+      "n_control": 6,
+      "n_exact_assignments": 924,
+      "mean_diff_trt_minus_ctrl": 0.002009892024727798,
+      "se": 0.33598768792455636,
+      "ci_95_low": -0.7465706766711838,
+      "ci_95_high": 0.7505904607206394,
+      "p_exact_randomization_two_sided": 0.9978354978354979,
+      "p_welch_t": 0.9953624545456095,
+      "tier": "EXPLORATORY"
+    }
+  },
+  "gtex_v8_artery_baseline_n": 1335,
+  "gtex_v8_artery_denominator_reconciliation": {
+    "per_artery_counts": {
+      "Artery - Aorta": 432,
+      "Artery - Coronary": 240,
+      "Artery - Tibial": 663
+    },
+    "sum_across_3_arteries": 1335,
+    "note": "Exact inner-join count across Artery - Aorta, Artery - Coronary, and Artery - Tibial in GTEx v8 EvD panel; GTEx observational aging reference kept strictly separate from randomized quercetin treatment inference."
+  },
+  "gtex_artery_module_coverage": {
+    "M19_SenMayo_Core": 5,
+    "M21_Vascular_Wall_Maintenance": 6,
+    "M16_Glutathione_Redox": 7,
+    "M17_NRF2_Oxidative_Stress": 4,
+    "M13_OXPHOS_Complexes_I_V": 8
+  },
+  "gtex_v8_artery_aging_slopes": {
+    "Artery - Aorta": {
+      "n": 432,
+      "M19_SenMayo_Core": {
+        "n": 432,
+        "beta": 0.17897825881969906,
+        "se": 0.018738020263437075,
+        "ci_low": 0.1422517391033624,
+        "ci_high": 0.21570477853603573,
+        "p_value": 1.0098274955022704e-19,
+        "engine": "scipy_ols"
+      },
+      "M21_Vascular_Wall_Maintenance": {
+        "n": 432,
+        "beta": -0.028172394421214185,
+        "se": 0.015673228750172668,
+        "ci_low": -0.05889192277155261,
+        "ci_high": 0.002547133929124243,
+        "p_value": 0.07296504923687695,
+        "engine": "scipy_ols"
+      },
+      "M16_Glutathione_Redox": {
+        "n": 432,
+        "beta": 0.02420531558120736,
+        "se": 0.01725482259483377,
+        "ci_low": -0.009614136704666824,
+        "ci_high": 0.05802476786708155,
+        "p_value": 0.16139882259938043,
+        "engine": "scipy_ols"
+      },
+      "M17_NRF2_Oxidative_Stress": {
+        "n": 432,
+        "beta": -0.020573933767186126,
+        "se": 0.022949423695169346,
+        "ci_low": -0.06555480420971804,
+        "ci_high": 0.024406936675345794,
+        "p_value": 0.37049613759991185,
+        "engine": "scipy_ols"
+      },
+      "M13_OXPHOS_Complexes_I_V": {
+        "n": 432,
+        "beta": -0.02128921186514857,
+        "se": 0.01796831833591324,
+        "ci_low": -0.05650711580353851,
+        "ci_high": 0.013928692073241374,
+        "p_value": 0.23674788557005336,
+        "engine": "scipy_ols"
+      }
+    },
+    "Artery - Coronary": {
+      "n": 240,
+      "M19_SenMayo_Core": {
+        "n": 240,
+        "beta": 0.17103818224993605,
+        "se": 0.04549018453707981,
+        "ci_low": 0.08187742055725963,
+        "ci_high": 0.26019894394261245,
+        "p_value": 0.0002145845210494982,
+        "engine": "scipy_ols"
+      },
+      "M21_Vascular_Wall_Maintenance": {
+        "n": 240,
+        "beta": 0.01514133284614302,
+        "se": 0.035724998872987544,
+        "ci_low": -0.05487966494491256,
+        "ci_high": 0.08516233063719861,
+        "p_value": 0.6720773446868373,
+        "engine": "scipy_ols"
+      },
+      "M16_Glutathione_Redox": {
+        "n": 240,
+        "beta": 0.011152737707615497,
+        "se": 0.034731762926081246,
+        "ci_low": -0.05692151762750374,
+        "ci_high": 0.07922699304273473,
+        "p_value": 0.7484119610629724,
+        "engine": "scipy_ols"
+      },
+      "M17_NRF2_Oxidative_Stress": {
+        "n": 240,
+        "beta": 0.0322667252868585,
+        "se": 0.03720169761213697,
+        "ci_low": -0.04064860203292996,
+        "ci_high": 0.10518205260664695,
+        "p_value": 0.3866375125642759,
+        "engine": "scipy_ols"
+      },
+      "M13_OXPHOS_Complexes_I_V": {
+        "n": 240,
+        "beta": 0.02389472567237404,
+        "se": 0.04821715480858829,
+        "ci_low": -0.07061089775245902,
+        "ci_high": 0.11840034909720709,
+        "p_value": 0.6206645753312636,
+        "engine": "scipy_ols"
+      }
+    },
+    "Artery - Tibial": {
+      "n": 663,
+      "M19_SenMayo_Core": {
+        "n": 663,
+        "beta": 0.12354493455908455,
+        "se": 0.0161288493236707,
+        "ci_low": 0.09193238988468999,
+        "ci_high": 0.1551574792334791,
+        "p_value": 6.676929331682041e-14,
+        "engine": "scipy_ols"
+      },
+      "M21_Vascular_Wall_Maintenance": {
+        "n": 663,
+        "beta": -0.01906167212365099,
+        "se": 0.013517485085157389,
+        "ci_low": -0.045555942890559475,
+        "ci_high": 0.007432598643257491,
+        "p_value": 0.15896811921824966,
+        "engine": "scipy_ols"
+      },
+      "M16_Glutathione_Redox": {
+        "n": 663,
+        "beta": -0.0026895177909251108,
+        "se": 0.014478866400545158,
+        "ci_low": -0.03106809593599362,
+        "ci_high": 0.025689060354143395,
+        "p_value": 0.8526943602709932,
+        "engine": "scipy_ols"
+      },
+      "M17_NRF2_Oxidative_Stress": {
+        "n": 663,
+        "beta": -0.017467280536259653,
+        "se": 0.01682106330307113,
+        "ci_low": -0.05043656461027907,
+        "ci_high": 0.015502003537759764,
+        "p_value": 0.29945732115102786,
+        "engine": "scipy_ols"
+      },
+      "M13_OXPHOS_Complexes_I_V": {
+        "n": 663,
+        "beta": -0.10562671381971679,
+        "se": 0.01624401450792,
+        "ci_low": -0.13746498225523998,
+        "ci_high": -0.0737884453841936,
+        "p_value": 1.5628920096595287e-10,
+        "engine": "scipy_ols"
+      }
+    }
+  },
+  "bot_miss_witnesses": []
+}

@@ -1,0 +1,260 @@
+{
+  "study_id": "083FvL",
+  "title": "Programme 083F v2.0 Integrative Evidence Atlas, 20-Ledger Contract (L1-L20) & Reproducibility Manifest",
+  "status": "LIVE_COMPLETED",
+  "governance": {
+    "PROGRAM_ID": "083F",
+    "PROGRAM_TITLE": "083F v2.0 \u2014 Integrative Genomics of Longevity, Cellular Maintenance and Human Healthspan",
+    "PROGRAM_VERSION": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_PUBLISHED_AGGREGATE_GWAS_SUMSTATS": true,
+    "ALLOW_MANUAL_APPROVAL_REQUIRED": false,
+    "ALLOW_PROPRIETARY_DATA": false,
+    "BAR_INCREMENT": 0,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "ALLOW_SILENT_STATISTICAL_FALLBACK": false,
+    "ALLOW_HARDCODED_EMPIRICAL_VERDICTS": false,
+    "PRIMARY_FDR_ALPHA": 0.05,
+    "RNG_SEED": 83062026,
+    "STRICT_RFC8259_JSON": true,
+    "GOVERNANCE_LEDGERS_COUNT": 20,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "n_studies_total": 20,
+  "n_live_completed": 15,
+  "n_partial_live_with_bot_miss": 5,
+  "n_bot_miss_witnesses_total": 11,
+  "geo_registry_summary": {
+    "path": "config/geo_dataset_registry.json",
+    "n_unique_accessions": 32,
+    "n_cached_and_verified_live": 19
+  },
+  "figures_300dpi": [
+    "fig1_083FvE_nad_paradox_nr_nmn.png",
+    "fig2_083FvF_mitorna_oxphos_m0_m1_m2.png",
+    "fig3_083FvI_gtex_49tissue_heatmap.png",
+    "fig4_083FvG_cct_tric_coordination.png",
+    "fig5_083FvK_nested_cv_transfer.png",
+    "fig6_083FvT_5vector_resilience_orthogonality.png",
+    "fig7_083FvS_quercetin_exact_randomization.png"
+  ],
+  "ledgers_L1_L20": [
+    {
+      "ledger": "L1_Public_Data_Only",
+      "status": "PASS",
+      "detail": "PUBLIC_DATA_ONLY=True; ALLOW_CONTROLLED_ACCESS=False; published aggregate GWAS policy explicitly encoded."
+    },
+    {
+      "ledger": "L2_Zero_Synthetic_Inputs",
+      "status": "PASS",
+      "detail": "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS=False; all 20 studies grounded in live GEO/GTEx/eQTL Catalogue/NCBI Datasets v2."
+    },
+    {
+      "ledger": "L3_Explicit_bot_MISS",
+      "status": "PASS",
+      "detail": "11 explicit bot_MISS witnesses logged with zero_imputed=False (reduced from 13 in v1.0 via live GSE226189/GSE227766/GSE278420/GSE133292-HiC/GSE164471-ENST)."
+    },
+    {
+      "ledger": "L4_Strict_RFC8259_JSON",
+      "status": "PASS",
+      "detail": "All JSON outputs serialized via write_strict_json(allow_nan=False)."
+    },
+    {
+      "ledger": "L5_Unified_24Module_Atlas",
+      "status": "PASS",
+      "detail": "Frozen M01-M24 (24 biological maintenance modules) + C01-C08 (8 orthogonal control panels) scored consistently."
+    },
+    {
+      "ledger": "L6_EnterGenomics_Integration",
+      "status": "PASS",
+      "detail": "Direct calls to enter_core, cgr_enter, enter_mr, enter_cell, and enter_spatial verified in live execution."
+    },
+    {
+      "ledger": "L7_Cohort_Overlap_Audit",
+      "status": "PASS",
+      "detail": "12 overlapping dataset pairs logged (including GSE111017 SuperSeries non-double-counting and GSE164471<->PXD011967)."
+    },
+    {
+      "ledger": "L8_Preclinical_Human_Decoupling",
+      "status": "PASS",
+      "detail": "GSE330098 organ-chip, GSE206202 mouse spermidine, and GSE315257 mouse D+Q strictly isolated from human clinical inference."
+    },
+    {
+      "ledger": "L9_Leakage_Free_CV",
+      "status": "PASS",
+      "detail": "083FvK Older-Only (n=53) CV + zero-leakage external transfer to 4 cohorts (GSE111016, GSE111006, GSE111010, GSE226151) + 5-cohort LOCO."
+    },
+    {
+      "ledger": "L10_CR2_Donor_Clustering",
+      "status": "PASS",
+      "detail": "GTEx v8 multi-tissue (083FvF, 083FvI, 083FvP, 083FvS) and GSE164471/GSE226189 models run via enter_cell.donor_clustered_ols."
+    },
+    {
+      "ledger": "L11_Figures_300DPI",
+      "status": "PASS",
+      "detail": "7 publication-grade 300-DPI PNG figures rendered in figures/."
+    },
+    {
+      "ledger": "L12_SHA256_Reproducibility",
+      "status": "PASS",
+      "detail": "SHA256_MANIFEST.json generated over all outputs; portable Colab notebook with drive.mount + ENTER_STUDIES_ROOT."
+    },
+    {
+      "ledger": "L13_Accession_Identity_and_Assay",
+      "status": "PASS",
+      "detail": "Phase 0 fixes verified: GSE227766 reassigned to RNA/Ribo-seq translational dysregulation; GSE190756 moved from 083FvH to 083FvN; GSE184269/GSE59065 marked methylation."
+    },
+    {
+      "ledger": "L14_Donor_Sample_Reconciliation",
+      "status": "PASS",
+      "detail": "GSE167186 76 raw = 72 classified (29 Old Healthy, 24 Sarcopenia, 19 Young) + 4 UNCLASSIFIED excluded; GTEx 3-artery denominator reconciled exactly."
+    },
+    {
+      "ledger": "L15_Primary_Endpoint_Preregistration",
+      "status": "PASS",
+      "detail": "083FvE hierarchy (M05 primary, M13 key secondary, M06 secondary); 083FvS prespecified M19/M20/M21; 083FvK Older-Only primary task."
+    },
+    {
+      "ledger": "L16_Multiplicity_Family_Spec",
+      "status": "PASS",
+      "detail": "BH-FDR applied across 8-module TOST family (083FvE), 3-module prespecified RCT family (083FvS), and PGLS orthologs (083FvN)."
+    },
+    {
+      "ledger": "L17_Cross_Study_Dependence",
+      "status": "PASS",
+      "detail": "GESTALT (GSE164471/GSE226189/GSE184269/PXD011967), GSE111017 SuperSeries, and GSE243292 donor subsets explicitly tracked."
+    },
+    {
+      "ledger": "L18_Independent_Stat_Verification",
+      "status": "PASS",
+      "detail": "Analytically verifiable pytest regression suite covering exact 924 randomization, PGLS, TOST, BH-FDR, and leakage-free CV under python3 & python3 -O."
+    },
+    {
+      "ledger": "L19_Effect_Units_and_Estimands",
+      "status": "PASS",
+      "detail": "Context-specific metformin estimands separated in 083FvQ; 10 separated resilience vectors (I1-I5 + R) & SVD effective dimensionality in 083FvT."
+    },
+    {
+      "ledger": "L20_Narrative_vs_Results_Consistency",
+      "status": "PASS",
+      "detail": "Automated L20 auditor ran 25 checks with 0 violations."
+    }
+  ],
+  "l20_audit_detail": {
+    "ledger": "L20_Automated_Narrative_vs_Results_Consistency",
+    "status": "PASS",
+    "n_checks_run": 25,
+    "n_violations": 0,
+    "violations": []
+  },
+  "cohort_overlap_pairs_count": 12,
+  "bot_miss_witnesses_registry": [
+    {
+      "study_id": "083FvA",
+      "status": "bot_MISS",
+      "code": "SRL_JUNCTION_PSI_GTEX_FULL",
+      "reason": "Exon-level splice-junction PSI in GTEx v8 + PXD011967 muscle proteomics staged for Colab Stage 2; transcript-level SRL-201/202/203 isoform usage executed live in GSE164471.",
+      "zero_imputed": false,
+      "upstream_url": "https://gtexportal.org/home/downloads/adult-gtex",
+      "colab_stage": "Colab_Stage2_GTEx_Junction_PSI"
+    },
+    {
+      "study_id": "083FvC",
+      "status": "bot_MISS",
+      "code": "GSE59065_GSE184269_SORTED_TCELL_METHYLATION",
+      "reason": "Processed sorted CD4+/CD8+/PBMC DNAm matrices (GSE59065 940.9 MB, GSE184269 EPIC) exceed VM disk preflight guard and are staged for Colab Pro Stage 2 with 450K/EPIC harmonization and donor random effects; bulk RNA M12 vs C03 executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE59065",
+      "colab_stage": "Colab_Stage2_Immune_Methylation"
+    },
+    {
+      "study_id": "083FvD",
+      "status": "bot_MISS",
+      "code": "GSE206202_PRECLINICAL_SPERMIDINE_TRACK_B",
+      "reason": "Preclinical mouse brain spermidine snRNA-seq (GSE206202, 1.5 GB H5 / 1.7 GB Seurat) exceeds VM disk budget and is isolated in Track B (Colab Pro Stage 2); GSE227766 RNA/Ribo-seq translational dysregulation executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE206202",
+      "colab_stage": "Colab_Stage2_Preclinical_Spermidine"
+    },
+    {
+      "study_id": "083FvF",
+      "status": "bot_MISS",
+      "code": "GSE179848_SEAHORSE_PXD011967_FLUX",
+      "reason": "Cellular Lifespan Study RNA-seq (GSE179848) + Figshare Seahorse bioenergetics + PXD011967 proteomics staged in Colab Pro Stage 2; GSE164471 + GTEx v8 17,382 executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE179848",
+      "colab_stage": "Colab_Stage2_Seahorse_Lifespan"
+    },
+    {
+      "study_id": "083FvH",
+      "status": "bot_MISS",
+      "code": "GSE135090_CAPTURE_HIC_HIGHRES_LOOPS",
+      "reason": "High-resolution 40kb / Capture Hi-C telomere-loop datasets (GSE135090 / SuperSeries GSE135093) staged for Colab Stage 2; 1Mb ICE-normalized Hi-C contact remodeling (GSE133292) and subtelomeric expression executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135090",
+      "colab_stage": "Colab_Stage2_Capture_HiC"
+    },
+    {
+      "study_id": "083FvJ",
+      "status": "bot_MISS",
+      "code": "GSE268218_GSE114763_EPIC_BETA",
+      "reason": "Raw EPIC DNAm matrices (136-754 MB) staged in Colab Pro Stage 2 under disk preflight guard; batch-overlap audit and reconciled live M11 transcriptional concordance executed.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268218",
+      "colab_stage": "Colab_Stage2_Muscle_DNAm"
+    },
+    {
+      "study_id": "083FvM",
+      "status": "bot_MISS",
+      "code": "WHOLE_GENOME_TBLASTN_FASTA",
+      "reason": "Multi-GB amphibian genomic FASTAs for tblastn/miniprot exon scanning staged in Colab Pro Stage 2; live NCBI Datasets v2 assembly & RefSeq gene audit completed.",
+      "zero_imputed": false,
+      "upstream_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/",
+      "colab_stage": "Colab_Stage2_Amphibian_Synteny"
+    },
+    {
+      "study_id": "083FvN",
+      "status": "bot_MISS",
+      "code": "MULTISOURCE_41SPECIES_GSE43013_GSE190756_ORTHOLOG_MERGE",
+      "reason": "Full 41-species multisource ortholog merge across GSE43013 + GSE190756_RAW.tar (80 MB) staged in Colab Pro Stage 2; 8-species PGLS + body-mass adjustment and GSE190756 platform audit executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE190756",
+      "colab_stage": "Colab_Stage2_Comparative_41Species_PGLS"
+    },
+    {
+      "study_id": "083FvO",
+      "status": "bot_MISS",
+      "code": "TIMMERS_ZENIN_GWAS_SUMSTATS",
+      "reason": "Full Timmers 2019/2020 & Zenin 2019 healthspan GWAS summary statistics (237-461 MB) staged in Colab Pro Stage 2 for full 7q22.3 regional colocalization & prior sensitivity; eQTL Catalogue Release 8 & live CCDC71L aorta cis-eQTL executed.",
+      "zero_imputed": false,
+      "upstream_url": "https://zenodo.org/records/1302861",
+      "colab_stage": "Colab_Stage2_Longevity_GWAS_Coloc"
+    },
+    {
+      "study_id": "083FvP",
+      "status": "bot_MISS",
+      "code": "GSE243292_CORTICAL_SNRNA_PATHOLOGY_STRATIFIED",
+      "reason": "Human prefrontal cortex snRNA-seq (GSE243292: 281.3 MB + 951.4 MB H5ADs across 15 normal/pathological/AD donors) exceeds VM disk preflight guard and is staged in Colab Pro Stage 2; 13-region GTEx v8 Brain aging (n=2,642) executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243292",
+      "colab_stage": "Colab_Stage2_Brain_snRNA"
+    },
+    {
+      "study_id": "083FvR",
+      "status": "bot_MISS",
+      "code": "GSE315257_LOOM_TAR_4_5GB",
+      "reason": "GSE315257_RAW.tar (4.5 GB LOOM archive) blocked by disk-space preflight guard (available 3.56 GB < 6.0 GB required) and staged for Colab Pro Stage 2.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE315257",
+      "colab_stage": "Colab_Stage2_DQ_LOOM"
+    }
+  ]
+}

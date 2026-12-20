@@ -1,0 +1,57 @@
+{
+  "study_id": "083HvA",
+  "title": "Cell-Type-Specific OXPHOS-GSH Coordination in Brain Aging",
+  "status": "COMPLETED_EMPIRICAL_WITH_STAGE2_BOUNDARY",
+  "enter_genomics_algorithms_used": [
+    "enter_cell.donor_clustered_ols(CR2)",
+    "ALG-H01_diff_correlation"
+  ],
+  "datasets_analyzed": [
+    "GSE261698 (Aged Astrocyte n=11 & Aged Microglia n=11 translatomes)",
+    "108IvB GTEx CNS 13-region donor-clustered CR2 (n=2,642 samples / 382 donors)",
+    "108IvF single-cell compartment meta-analysis"
+  ],
+  "oxphos_gsh_overlap_excluded": true,
+  "genes_matched": {
+    "astro_oxphos": 10,
+    "astro_gsh": 13,
+    "micro_oxphos": 10,
+    "micro_gsh": 13
+  },
+  "glial_differential_coupling_ALG_H01": {
+    "r1": 0.5504913,
+    "r1_ci95": [
+      -0.07373191,
+      0.86479014
+    ],
+    "p1": 0.07929029,
+    "n1": 11,
+    "r2": -0.11231156,
+    "r2_ci95": [
+      -0.66723314,
+      0.522785
+    ],
+    "p2": 0.742327,
+    "n2": 11,
+    "delta_r": 0.66280285,
+    "z_diff": 1.46374669,
+    "p_diff": 0.14326317
+  },
+  "donor_clustered_CR2_model": {
+    "n_observations": 22,
+    "n_animals": 22,
+    "beta_OXPHOS_astrocyte": 0.45945698,
+    "se_cr2_OXPHOS_astrocyte": 0.21568882,
+    "p_cr2_OXPHOS_astrocyte": 0.04514391,
+    "beta_OXPHOS_x_Microglia": -0.37135868,
+    "se_cr2_interaction": 0.33170687,
+    "p_cr2_interaction": 0.27555238
+  },
+  "random_control_null_p_astrocyte": 0.09879032,
+  "legacy_108IvB_cns_cr2_rows": 3,
+  "legacy_108IvD_gtex_tissues_audited": 196,
+  "interpretation_ceiling": "Transcriptional/ribosome-associated coupling is not direct glutathione flux or mitochondrial respiration.",
+  "bot_miss": [
+    "bot_MISS[PROCESSED_MATRIX_NOT_PUBLICLY_STAGED]"
+  ]
+}

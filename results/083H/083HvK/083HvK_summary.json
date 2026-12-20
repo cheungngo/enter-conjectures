@@ -1,0 +1,118 @@
+{
+  "study_id": "083HvK",
+  "title": "Evolutionary Conservation of Molecular Maintenance Coordination",
+  "status": "COMPLETED_EMPIRICAL",
+  "enter_genomics_algorithms_used": [
+    "ALG-H08_phylogenetic_interaction_GLS",
+    "Leave_One_Order_Out_Sensitivity",
+    "BH_FDR"
+  ],
+  "datasets": [
+    "GSE227359 (Multi-species Mammalian Brain/Liver/Kidney RNA-seq)",
+    "HAGR AnAge (MLS & Adult Mass)"
+  ],
+  "n_species_matched_anage": 8,
+  "tissues_analyzed": [
+    "brain",
+    "cerebellum",
+    "kidney",
+    "liver"
+  ],
+  "n_tests": 6,
+  "n_interaction_p_lt_0_05": 1,
+  "top_evolutionary_interactions": [
+    {
+      "tissue": "liver",
+      "module_x": "A08_Nuclear_Lamina",
+      "module_y": "A01_Homologous_Recombination",
+      "n_species": 8,
+      "n_orders": 5,
+      "beta_x_main": -0.77916687,
+      "p_x_main": 0.1004647,
+      "beta_log_mls": 0.83014921,
+      "p_log_mls": 0.04054253,
+      "beta_interaction_x_log_mls": -1.32901114,
+      "se_interaction": 0.34839372,
+      "ci95_lo_interaction": -2.01186283,
+      "ci95_hi_interaction": -0.64615944,
+      "p_interaction": 0.03168727,
+      "looo_sign_consistent": false,
+      "bh_fdr_interaction": 0.1901236
+    },
+    {
+      "tissue": "liver",
+      "module_x": "A19_Chaperonin_CCT",
+      "module_y": "A21_Ribosome",
+      "n_species": 8,
+      "n_orders": 5,
+      "beta_x_main": 0.99606996,
+      "p_x_main": 0.42935951,
+      "beta_log_mls": 1.50528161,
+      "p_log_mls": 0.20139981,
+      "beta_interaction_x_log_mls": -4.1525745,
+      "se_interaction": 1.9007688,
+      "ci95_lo_interaction": -7.87808134,
+      "ci95_hi_interaction": -0.42706766,
+      "p_interaction": 0.11683504,
+      "looo_sign_consistent": true,
+      "bh_fdr_interaction": 0.35050513
+    },
+    {
+      "tissue": "liver",
+      "module_x": "A22_Calcium_Handling",
+      "module_y": "A16_OXPHOS",
+      "n_species": 8,
+      "n_orders": 5,
+      "beta_x_main": 2.13175232,
+      "p_x_main": 0.25148916,
+      "beta_log_mls": -0.81477209,
+      "p_log_mls": 0.31997984,
+      "beta_interaction_x_log_mls": -4.1758411,
+      "se_interaction": 2.65957098,
+      "ci95_lo_interaction": -9.38860021,
+      "ci95_hi_interaction": 1.03691802,
+      "p_interaction": 0.21441106,
+      "looo_sign_consistent": false,
+      "bh_fdr_interaction": 0.42882212
+    },
+    {
+      "tissue": "liver",
+      "module_x": "A01_Homologous_Recombination",
+      "module_y": "A04_Replication_Machinery",
+      "n_species": 8,
+      "n_orders": 5,
+      "beta_x_main": 1.21870916,
+      "p_x_main": 0.18875554,
+      "beta_log_mls": 0.36779247,
+      "p_log_mls": 0.49878356,
+      "beta_interaction_x_log_mls": 0.90022551,
+      "se_interaction": 0.89334927,
+      "ci95_lo_interaction": -0.85073905,
+      "ci95_hi_interaction": 2.65119007,
+      "p_interaction": 0.38783171,
+      "looo_sign_consistent": false,
+      "bh_fdr_interaction": 0.53172382
+    },
+    {
+      "tissue": "liver",
+      "module_x": "A16_OXPHOS",
+      "module_y": "GSH_REDOX",
+      "n_species": 8,
+      "n_orders": 5,
+      "beta_x_main": 0.26449846,
+      "p_x_main": 0.52240029,
+      "beta_log_mls": 0.19999854,
+      "p_log_mls": 0.58663693,
+      "beta_interaction_x_log_mls": -0.37204191,
+      "se_interaction": 0.42220692,
+      "ci95_lo_interaction": -1.19956747,
+      "ci95_hi_interaction": 0.45548365,
+      "p_interaction": 0.44310318,
+      "looo_sign_consistent": true,
+      "bh_fdr_interaction": 0.53172382
+    }
+  ],
+  "bot_miss": [
+    "bot_MISS[LACA_EXPORT_NOT_VERIFIED]"
+  ]
+}

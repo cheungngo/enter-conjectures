@@ -1,0 +1,21 @@
+ledger,status,detail
+L1_Public_Data_Only,PASS,PUBLIC_DATA_ONLY=True; ALLOW_CONTROLLED_ACCESS=False; published aggregate GWAS policy explicitly encoded.
+L2_Zero_Synthetic_Inputs,PASS,ALLOW_SYNTHETIC_EMPIRICAL_INPUTS=False; all 20 studies grounded in live GEO/GTEx/eQTL Catalogue/NCBI Datasets v2.
+L3_Explicit_bot_MISS,PASS,11 explicit bot_MISS witnesses logged with zero_imputed=False (reduced from 13 in v1.0 via live GSE226189/GSE227766/GSE278420/GSE133292-HiC/GSE164471-ENST).
+L4_Strict_RFC8259_JSON,PASS,All JSON outputs serialized via write_strict_json(allow_nan=False).
+L5_Unified_24Module_Atlas,PASS,Frozen M01-M24 (24 biological maintenance modules) + C01-C08 (8 orthogonal control panels) scored consistently.
+L6_EnterGenomics_Integration,PASS,"Direct calls to enter_core, cgr_enter, enter_mr, enter_cell, and enter_spatial verified in live execution."
+L7_Cohort_Overlap_Audit,PASS,12 overlapping dataset pairs logged (including GSE111017 SuperSeries non-double-counting and GSE164471<->PXD011967).
+L8_Preclinical_Human_Decoupling,PASS,"GSE330098 organ-chip, GSE206202 mouse spermidine, and GSE315257 mouse D+Q strictly isolated from human clinical inference."
+L9_Leakage_Free_CV,PASS,"083FvK Older-Only (n=53) CV + zero-leakage external transfer to 4 cohorts (GSE111016, GSE111006, GSE111010, GSE226151) + 5-cohort LOCO."
+L10_CR2_Donor_Clustering,PASS,"GTEx v8 multi-tissue (083FvF, 083FvI, 083FvP, 083FvS) and GSE164471/GSE226189 models run via enter_cell.donor_clustered_ols."
+L11_Figures_300DPI,PASS,7 publication-grade 300-DPI PNG figures rendered in figures/.
+L12_SHA256_Reproducibility,PASS,SHA256_MANIFEST.json generated over all outputs; portable Colab notebook with drive.mount + ENTER_STUDIES_ROOT.
+L13_Accession_Identity_and_Assay,PASS,Phase 0 fixes verified: GSE227766 reassigned to RNA/Ribo-seq translational dysregulation; GSE190756 moved from 083FvH to 083FvN; GSE184269/GSE59065 marked methylation.
+L14_Donor_Sample_Reconciliation,PASS,"GSE167186 76 raw = 72 classified (29 Old Healthy, 24 Sarcopenia, 19 Young) + 4 UNCLASSIFIED excluded; GTEx 3-artery denominator reconciled exactly."
+L15_Primary_Endpoint_Preregistration,PASS,"083FvE hierarchy (M05 primary, M13 key secondary, M06 secondary); 083FvS prespecified M19/M20/M21; 083FvK Older-Only primary task."
+L16_Multiplicity_Family_Spec,PASS,"BH-FDR applied across 8-module TOST family (083FvE), 3-module prespecified RCT family (083FvS), and PGLS orthologs (083FvN)."
+L17_Cross_Study_Dependence,PASS,"GESTALT (GSE164471/GSE226189/GSE184269/PXD011967), GSE111017 SuperSeries, and GSE243292 donor subsets explicitly tracked."
+L18_Independent_Stat_Verification,PASS,"Analytically verifiable pytest regression suite covering exact 924 randomization, PGLS, TOST, BH-FDR, and leakage-free CV under python3 & python3 -O."
+L19_Effect_Units_and_Estimands,PASS,Context-specific metformin estimands separated in 083FvQ; 10 separated resilience vectors (I1-I5 + R) & SVD effective dimensionality in 083FvT.
+L20_Narrative_vs_Results_Consistency,PASS,Automated L20 auditor ran 25 checks with 0 violations.

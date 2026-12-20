@@ -1,0 +1,347 @@
+{
+  "study_id": "083FvJ",
+  "title": "Muscle Calcium-Handling DNAm Reconstruction & Accession-Batch Confounding Audit",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "governance": {
+    "PROGRAM_ID": "083F",
+    "PROGRAM_TITLE": "083F v2.0 \u2014 Integrative Genomics of Longevity, Cellular Maintenance and Human Healthspan",
+    "PROGRAM_VERSION": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_PUBLISHED_AGGREGATE_GWAS_SUMSTATS": true,
+    "ALLOW_MANUAL_APPROVAL_REQUIRED": false,
+    "ALLOW_PROPRIETARY_DATA": false,
+    "BAR_INCREMENT": 0,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "ALLOW_SILENT_STATISTICAL_FALLBACK": false,
+    "ALLOW_HARDCODED_EMPIRICAL_VERDICTS": false,
+    "PRIMARY_FDR_ALPHA": 0.05,
+    "RNG_SEED": 83062026,
+    "STRICT_RFC8259_JSON": true,
+    "GOVERNANCE_LEDGERS_COUNT": 20,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "GSE164471",
+    "GSE167186_OlderOnly_n53",
+    "GSE268218 (audit)",
+    "GSE114763 (audit)",
+    "GSE162288 (audit)"
+  ],
+  "cohort_overlap_audit": {
+    "GSE268218_sample_geometry": "42 newly profiled older muscle biopsies paired with 42 reused young muscle baselines from GSE114763/GSE162288 (total 84); naive case-control DNAm contrasts are confounded by accession/array batch.",
+    "mandatory_remediation": "Re-normalize raw IDATs jointly with ComBat/SWAN and restrict primary inference to within-accession age regression + transcriptional M11 concordance."
+  },
+  "live_transcriptional_M11_concordance": {
+    "SRL": {
+      "gse164471_age_dec": {
+        "n": 53,
+        "beta": -0.0488169218933461,
+        "se": 0.0769765770931482,
+        "ci_low": -0.19969101299591657,
+        "ci_high": 0.10205716920922436,
+        "p_value": 0.5288549939526649,
+        "engine": "scipy_ols"
+      },
+      "gse167186_older_sarcopenia": {
+        "n": 53,
+        "beta": 0.0044888691041646,
+        "se": 0.09636961053036455,
+        "ci_low": -0.1843955675353499,
+        "ci_high": 0.1933733057436791,
+        "p_value": 0.9630337488059723,
+        "engine": "scipy_ols"
+      }
+    },
+    "CASQ1": {
+      "gse164471_age_dec": {
+        "n": 53,
+        "beta": -0.16491891208438436,
+        "se": 0.062151974424808826,
+        "ci_low": -0.2867367819570097,
+        "ci_high": -0.04310104221175906,
+        "p_value": 0.0106518121901532,
+        "engine": "scipy_ols"
+      },
+      "gse167186_older_sarcopenia": {
+        "n": 53,
+        "beta": -0.30644444156399736,
+        "se": 0.09191998225457855,
+        "ci_low": -0.4866076067829713,
+        "ci_high": -0.1262812763450234,
+        "p_value": 0.0016190152788635517,
+        "engine": "scipy_ols"
+      }
+    },
+    "CASQ2": {
+      "gse164471_age_dec": {
+        "n": 53,
+        "beta": 0.02410625853594013,
+        "se": 0.05480821825693826,
+        "ci_low": -0.08331784924765887,
+        "ci_high": 0.13153036631953913,
+        "p_value": 0.6619561219767238,
+        "engine": "scipy_ols"
+      },
+      "gse167186_older_sarcopenia": {
+        "n": 53,
+        "beta": 0.05195538085504477,
+        "se": 0.15720192313645967,
+        "ci_low": -0.2561603884924162,
+        "ci_high": 0.3600711502025057,
+        "p_value": 0.7424024387432375,
+        "engine": "scipy_ols"
+      }
+    },
+    "ATP2A1": {
+      "gse164471_age_dec": {
+        "n": 53,
+        "beta": -0.16736399112846723,
+        "se": 0.1172724828286986,
+        "ci_low": -0.39721805747271643,
+        "ci_high": 0.06249007521578201,
+        "p_value": 0.15975570981781942,
+        "engine": "scipy_ols"
+      },
+      "gse167186_older_sarcopenia": {
+        "n": 53,
+        "beta": -0.23452703500823202,
+        "se": 0.13486868776261346,
+        "ci_low": -0.4988696630229544,
+        "ci_high": 0.029815593006490337,
+        "p_value": 0.08820156862862485,
+        "engine": "scipy_ols"
+      }
+    },
+    "ATP2A2": {
+      "gse164471_age_dec": {
+        "n": 53,
+        "beta": 0.12814159727269595,
+        "se": 0.059300863687686535,
+        "ci_low": 0.01191190444483034,
+        "ci_high": 0.24437129010056155,
+        "p_value": 0.03552116619624324,
+        "engine": "scipy_ols"
+      },
+      "gse167186_older_sarcopenia": {
+        "n": 53,
+        "beta": -0.11974702101453666,
+        "se": 0.17263274486306424,
+        "ci_low": -0.45810720094614255,
+        "ci_high": 0.21861315891706923,
+        "p_value": 0.49111064982957486,
+        "engine": "scipy_ols"
+      }
+    },
+    "ATP2A3": {
+      "gse164471_age_dec": {
+        "n": 53,
+        "beta": -0.0013007069545039798,
+        "se": 0.03462447122406061,
+        "ci_low": -0.06916467055366277,
+        "ci_high": 0.06656325664465482,
+        "p_value": 0.9701832113243635,
+        "engine": "scipy_ols"
+      },
+      "gse167186_older_sarcopenia": {
+        "n": 53,
+        "beta": 0.1622700615536339,
+        "se": 0.10659156790277714,
+        "ci_low": -0.04664941153580929,
+        "ci_high": 0.37118953464307713,
+        "p_value": 0.13422042008498553,
+        "engine": "scipy_ols"
+      }
+    },
+    "RYR1": {
+      "gse164471_age_dec": {
+        "n": 53,
+        "beta": 0.09933685878698056,
+        "se": 0.10340938770385967,
+        "ci_low": -0.1033455411125844,
+        "ci_high": 0.30201925868654556,
+        "p_value": 0.34136716647594634,
+        "engine": "scipy_ols"
+      },
+      "gse167186_older_sarcopenia": {
+        "n": 53,
+        "beta": -0.1049593110278816,
+        "se": 0.08344859926384958,
+        "ci_low": -0.2685185655850268,
+        "ci_high": 0.05859994352926358,
+        "p_value": 0.21431687686505294,
+        "engine": "scipy_ols"
+      }
+    },
+    "RYR2": {
+      "gse164471_age_dec": {
+        "n": 53,
+        "beta": 0.0896479764525221,
+        "se": 0.09240882771141971,
+        "ci_low": -0.09147332586186055,
+        "ci_high": 0.2707692787669047,
+        "p_value": 0.33665462291033066,
+        "engine": "scipy_ols"
+      },
+      "gse167186_older_sarcopenia": {
+        "n": 53,
+        "beta": -0.06800781010945775,
+        "se": 0.12317715836696015,
+        "ci_low": -0.30943504050869963,
+        "ci_high": 0.17341942028978413,
+        "p_value": 0.5833299831891863,
+        "engine": "scipy_ols"
+      }
+    },
+    "PLN": {
+      "gse164471_age_dec": {
+        "n": 53,
+        "beta": 0.08217298678724219,
+        "se": 0.07156573703620353,
+        "ci_low": -0.05809585780371673,
+        "ci_high": 0.22244183137820112,
+        "p_value": 0.25634292571723133,
+        "engine": "scipy_ols"
+      },
+      "gse167186_older_sarcopenia": {
+        "n": 53,
+        "beta": -0.18492385131685882,
+        "se": 0.12237467338490954,
+        "ci_low": -0.4247782111512815,
+        "ci_high": 0.05493050851756387,
+        "p_value": 0.13705051269436616,
+        "engine": "scipy_ols"
+      }
+    },
+    "SLN": {
+      "gse164471_age_dec": {
+        "n": 53,
+        "beta": -0.15561975454794946,
+        "se": 0.046958057922728974,
+        "ci_low": -0.24765754807649826,
+        "ci_high": -0.06358196101940068,
+        "p_value": 0.001715743661258536,
+        "engine": "scipy_ols"
+      },
+      "gse167186_older_sarcopenia": {
+        "n": 53,
+        "beta": -0.011323713796341409,
+        "se": 0.09090285440938403,
+        "ci_low": -0.18949330843873413,
+        "ci_high": 0.1668458808460513,
+        "p_value": 0.901363931980931,
+        "engine": "scipy_ols"
+      }
+    },
+    "STIM1": {
+      "gse164471_age_dec": {
+        "n": 53,
+        "beta": 0.038847132570946755,
+        "se": 0.06775352005102567,
+        "ci_low": -0.09394976672906356,
+        "ci_high": 0.17164403187095706,
+        "p_value": 0.5689711929920405,
+        "engine": "scipy_ols"
+      },
+      "gse167186_older_sarcopenia": {
+        "n": 53,
+        "beta": -0.10543713956407044,
+        "se": 0.09151517824034341,
+        "ci_low": -0.2848068889151435,
+        "ci_high": 0.07393260978700264,
+        "p_value": 0.25474778498547324,
+        "engine": "scipy_ols"
+      }
+    },
+    "ORAI1": {
+      "gse164471_age_dec": {
+        "n": 53,
+        "beta": 0.021383708396024596,
+        "se": 0.0525499449108114,
+        "ci_low": -0.08161418362916575,
+        "ci_high": 0.12438160042121493,
+        "p_value": 0.6858023180550482,
+        "engine": "scipy_ols"
+      },
+      "gse167186_older_sarcopenia": {
+        "n": 53,
+        "beta": -0.1995347203600571,
+        "se": 0.10896137328459436,
+        "ci_low": -0.41309901199786203,
+        "ci_high": 0.014029571277747843,
+        "p_value": 0.07302581232970652,
+        "engine": "scipy_ols"
+      }
+    },
+    "CACNA1S": {
+      "gse164471_age_dec": {
+        "n": 53,
+        "beta": -0.014504837834332691,
+        "se": 0.08534762312432957,
+        "ci_low": -0.18178617915801865,
+        "ci_high": 0.1527765034893533,
+        "p_value": 0.8657351608978471,
+        "engine": "scipy_ols"
+      },
+      "gse167186_older_sarcopenia": null
+    },
+    "JPH1": {
+      "gse164471_age_dec": {
+        "n": 53,
+        "beta": 0.035474089871236326,
+        "se": 0.044495427793237334,
+        "ci_low": -0.05173694860350885,
+        "ci_high": 0.1226851283459815,
+        "p_value": 0.4290742726056209,
+        "engine": "scipy_ols"
+      },
+      "gse167186_older_sarcopenia": {
+        "n": 53,
+        "beta": 0.0018576461963425023,
+        "se": 0.08722354627416776,
+        "ci_low": -0.16910050450102632,
+        "ci_high": 0.1728157968937113,
+        "p_value": 0.9830930795428112,
+        "engine": "scipy_ols"
+      }
+    },
+    "JPH2": {
+      "gse164471_age_dec": {
+        "n": 53,
+        "beta": 0.09132795631682915,
+        "se": 0.08186619121449115,
+        "ci_low": -0.0691297784635735,
+        "ci_high": 0.2517856910972318,
+        "p_value": 0.2699367236299525,
+        "engine": "scipy_ols"
+      },
+      "gse167186_older_sarcopenia": {
+        "n": 53,
+        "beta": -0.030359185688079354,
+        "se": 0.09499820656768697,
+        "ci_low": -0.21655567056074582,
+        "ci_high": 0.1558372991845871,
+        "p_value": 0.7506209504722893,
+        "engine": "scipy_ols"
+      }
+    }
+  },
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083FvJ",
+      "status": "bot_MISS",
+      "code": "GSE268218_GSE114763_EPIC_BETA",
+      "reason": "Raw EPIC DNAm matrices (136-754 MB) staged in Colab Pro Stage 2 under disk preflight guard; batch-overlap audit and reconciled live M11 transcriptional concordance executed.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268218",
+      "colab_stage": "Colab_Stage2_Muscle_DNAm"
+    }
+  ]
+}

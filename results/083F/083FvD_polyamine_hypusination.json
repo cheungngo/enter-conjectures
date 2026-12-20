@@ -1,0 +1,490 @@
+{
+  "study_id": "083FvD",
+  "title": "Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq)",
+  "status": "LIVE_COMPLETED",
+  "governance": {
+    "PROGRAM_ID": "083F",
+    "PROGRAM_TITLE": "083F v2.0 \u2014 Integrative Genomics of Longevity, Cellular Maintenance and Human Healthspan",
+    "PROGRAM_VERSION": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_PUBLISHED_AGGREGATE_GWAS_SUMSTATS": true,
+    "ALLOW_MANUAL_APPROVAL_REQUIRED": false,
+    "ALLOW_PROPRIETARY_DATA": false,
+    "BAR_INCREMENT": 0,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "ALLOW_SILENT_STATISTICAL_FALLBACK": false,
+    "ALLOW_HARDCODED_EMPIRICAL_VERDICTS": false,
+    "PRIMARY_FDR_ALPHA": 0.05,
+    "RNG_SEED": 83062026,
+    "STRICT_RFC8259_JSON": true,
+    "GOVERNANCE_LEDGERS_COUNT": 20,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "phase0_correction": "Reclassified GSE227766 as live senescence RNA-seq + Ribo-seq translational efficiency (GSE227766_SENESCENCE_TRANSLATIONAL_DYSREGULATION) and isolated preclinical mouse brain spermidine snRNA-seq into Track B (GSE206202).",
+  "datasets": [
+    "GSE227766_RNA_RiboSeq",
+    "GSE268487",
+    "GSE133292",
+    "GSE164471"
+  ],
+  "gene_coverage": {
+    "GSE268487": 0,
+    "GSE164471": 12
+  },
+  "m07_module_gse164471_age_per_decade": {
+    "n": 53,
+    "beta": 0.010493441125791267,
+    "se": 0.03825671751878282,
+    "ci_low": -0.06448972521102304,
+    "ci_high": 0.08547660746260559,
+    "p_value": 0.7849917297119182,
+    "engine": "scipy_ols"
+  },
+  "m07_module_gse268487_sen": {
+    "n": 0,
+    "beta": null,
+    "se": null,
+    "p_value": null
+  },
+  "m07_module_gse133292_sen": {
+    "n": 10,
+    "beta": 1.1201124527945694,
+    "se": 0.43173678219296063,
+    "ci_low": 0.2739083596963665,
+    "ci_high": 1.9663165458927723,
+    "p_value": 0.031892540469234114,
+    "engine": "scipy_ols"
+  },
+  "gene_level_gse164471_age": {
+    "ODC1": {
+      "n": 53,
+      "beta": -0.03685663741835292,
+      "se": 0.04090834713375308,
+      "ci_low": -0.11703699780050895,
+      "ci_high": 0.043323722963803116,
+      "p_value": 0.3719308277787712,
+      "engine": "scipy_ols",
+      "q_bh": 0.7185126085129594
+    },
+    "AMD1": {
+      "n": 53,
+      "beta": 0.0028781348502038046,
+      "se": 0.03189916116947433,
+      "ci_low": -0.05964422104196588,
+      "ci_high": 0.06540049074237349,
+      "p_value": 0.9284680704897398,
+      "engine": "scipy_ols",
+      "q_bh": 0.9284680704897399
+    },
+    "SRM": {
+      "n": 53,
+      "beta": 0.07709208595729522,
+      "se": 0.08616873817883647,
+      "ci_low": -0.09179864087322426,
+      "ci_high": 0.2459828127878147,
+      "p_value": 0.3752532870857952,
+      "engine": "scipy_ols",
+      "q_bh": 0.7185126085129594
+    },
+    "SMS": {
+      "n": 53,
+      "beta": 0.03297837459057003,
+      "se": 0.04101537180752506,
+      "ci_low": -0.04741175415217909,
+      "ci_high": 0.11336850333331915,
+      "p_value": 0.42517500816516907,
+      "engine": "scipy_ols",
+      "q_bh": 0.7185126085129594
+    },
+    "SAT1": {
+      "n": 53,
+      "beta": 0.04406549797640289,
+      "se": 0.06298611499371352,
+      "ci_low": -0.07938728741127563,
+      "ci_high": 0.1675182833640814,
+      "p_value": 0.48741526939414725,
+      "engine": "scipy_ols",
+      "q_bh": 0.7185126085129594
+    },
+    "SMOX": {
+      "n": 53,
+      "beta": 0.003895769730130621,
+      "se": 0.034076400615252155,
+      "ci_low": -0.0628939754757636,
+      "ci_high": 0.07068551493602483,
+      "p_value": 0.9094383632142591,
+      "engine": "scipy_ols",
+      "q_bh": 0.9284680704897399
+    },
+    "PAOX": {
+      "n": 53,
+      "beta": 0.012165052033937999,
+      "se": 0.01731610705290156,
+      "ci_low": -0.02177451778974905,
+      "ci_high": 0.04610462185762505,
+      "p_value": 0.48560786325723215,
+      "engine": "scipy_ols",
+      "q_bh": 0.7185126085129594
+    },
+    "OAZ1": {
+      "n": 53,
+      "beta": -0.06814466720938883,
+      "se": 0.05306185162118246,
+      "ci_low": -0.17214589638690647,
+      "ci_high": 0.035856561968128794,
+      "p_value": 0.20497345986865895,
+      "engine": "scipy_ols",
+      "q_bh": 0.7185126085129594
+    },
+    "AZIN1": {
+      "n": 53,
+      "beta": -0.02958503367443116,
+      "se": 0.04451545646739628,
+      "ci_low": -0.11683532835052787,
+      "ci_high": 0.05766526100166555,
+      "p_value": 0.5093591825813197,
+      "engine": "scipy_ols",
+      "q_bh": 0.7185126085129594
+    },
+    "DHPS": {
+      "n": 53,
+      "beta": -0.011966579380241595,
+      "se": 0.037466444245749256,
+      "ci_low": -0.08540081010191013,
+      "ci_high": 0.06146765134142694,
+      "p_value": 0.7507579870593496,
+      "engine": "scipy_ols",
+      "q_bh": 0.9009095844712195
+    },
+    "DOHH": {
+      "n": 53,
+      "beta": 0.01098175513619458,
+      "se": 0.017748050195504825,
+      "ci_low": -0.02380442324699488,
+      "ci_high": 0.04576793351938404,
+      "p_value": 0.5388844563847197,
+      "engine": "scipy_ols",
+      "q_bh": 0.7185126085129594
+    },
+    "EIF5A": {
+      "n": 53,
+      "beta": 0.046936186396093246,
+      "se": 0.052559834923960914,
+      "ci_low": -0.05608109005487015,
+      "ci_high": 0.14995346284705663,
+      "p_value": 0.37613262542732395,
+      "engine": "scipy_ols",
+      "q_bh": 0.7185126085129594
+    }
+  },
+  "gse227766_senescence_translational_efficiency": {
+    "ODC1": {
+      "Cycling": {
+        "mean_log2cpm_rna": 8.14696371001211,
+        "mean_log2cpm_ribo": 7.861137521263873,
+        "log2_te_ribo_minus_rna": -0.2858261887482376
+      },
+      "Quiescent": {
+        "mean_log2cpm_rna": 7.794474682038751,
+        "mean_log2cpm_ribo": 7.506499492741142,
+        "log2_te_ribo_minus_rna": -0.287975189297609
+      },
+      "Sen_IR": {
+        "mean_log2cpm_rna": 7.38659133977616,
+        "mean_log2cpm_ribo": 7.575836841391097,
+        "log2_te_ribo_minus_rna": 0.1892455016149368
+      },
+      "Sen_Etop": {
+        "mean_log2cpm_rna": 7.691716519423504,
+        "mean_log2cpm_ribo": 7.7611825914303765,
+        "log2_te_ribo_minus_rna": 0.06946607200687271
+      },
+      "delta_te_SenIR_minus_Quiescent": 0.4772206909125458,
+      "delta_te_SenEtop_minus_Quiescent": 0.3574412613044817
+    },
+    "AMD1": {
+      "Cycling": {
+        "mean_log2cpm_rna": 7.682545775070671,
+        "mean_log2cpm_ribo": 5.3936842596351555,
+        "log2_te_ribo_minus_rna": -2.2888615154355154
+      },
+      "Quiescent": {
+        "mean_log2cpm_rna": 7.339556264422359,
+        "mean_log2cpm_ribo": 4.848179780581025,
+        "log2_te_ribo_minus_rna": -2.491376483841334
+      },
+      "Sen_IR": {
+        "mean_log2cpm_rna": 7.0493964685047175,
+        "mean_log2cpm_ribo": 4.722643008141907,
+        "log2_te_ribo_minus_rna": -2.32675346036281
+      },
+      "Sen_Etop": {
+        "mean_log2cpm_rna": 7.321649652844017,
+        "mean_log2cpm_ribo": 5.148804784127319,
+        "log2_te_ribo_minus_rna": -2.172844868716698
+      },
+      "delta_te_SenIR_minus_Quiescent": 0.16462302347852376,
+      "delta_te_SenEtop_minus_Quiescent": 0.3185316151246358
+    },
+    "SRM": {
+      "Cycling": {
+        "mean_log2cpm_rna": 6.545944930297358,
+        "mean_log2cpm_ribo": 7.883038661940421,
+        "log2_te_ribo_minus_rna": 1.3370937316430629
+      },
+      "Quiescent": {
+        "mean_log2cpm_rna": 6.840673891303427,
+        "mean_log2cpm_ribo": 7.944942011892549,
+        "log2_te_ribo_minus_rna": 1.104268120589122
+      },
+      "Sen_IR": {
+        "mean_log2cpm_rna": 6.587459078765314,
+        "mean_log2cpm_ribo": 7.887710393591401,
+        "log2_te_ribo_minus_rna": 1.3002513148260864
+      },
+      "Sen_Etop": {
+        "mean_log2cpm_rna": 6.524283401713497,
+        "mean_log2cpm_ribo": 7.80146906707846,
+        "log2_te_ribo_minus_rna": 1.2771856653649634
+      },
+      "delta_te_SenIR_minus_Quiescent": 0.1959831942369643,
+      "delta_te_SenEtop_minus_Quiescent": 0.17291754477584131
+    },
+    "SMS": {
+      "Cycling": {
+        "mean_log2cpm_rna": 9.221442548587383,
+        "mean_log2cpm_ribo": 7.378419763439631,
+        "log2_te_ribo_minus_rna": -1.8430227851477525
+      },
+      "Quiescent": {
+        "mean_log2cpm_rna": 8.931196452957023,
+        "mean_log2cpm_ribo": 7.099146383149461,
+        "log2_te_ribo_minus_rna": -1.8320500698075621
+      },
+      "Sen_IR": {
+        "mean_log2cpm_rna": 8.792895402886538,
+        "mean_log2cpm_ribo": 7.001609641199565,
+        "log2_te_ribo_minus_rna": -1.7912857616869733
+      },
+      "Sen_Etop": {
+        "mean_log2cpm_rna": 8.672321609868371,
+        "mean_log2cpm_ribo": 7.036603330397135,
+        "log2_te_ribo_minus_rna": -1.6357182794712362
+      },
+      "delta_te_SenIR_minus_Quiescent": 0.040764308120588844,
+      "delta_te_SenEtop_minus_Quiescent": 0.19633179033632597
+    },
+    "SAT1": {
+      "Cycling": {
+        "mean_log2cpm_rna": 4.897987555277485,
+        "mean_log2cpm_ribo": 3.999948903727667,
+        "log2_te_ribo_minus_rna": -0.8980386515498178
+      },
+      "Quiescent": {
+        "mean_log2cpm_rna": 5.91585035428506,
+        "mean_log2cpm_ribo": 5.428860990432921,
+        "log2_te_ribo_minus_rna": -0.486989363852139
+      },
+      "Sen_IR": {
+        "mean_log2cpm_rna": 6.8697026539265815,
+        "mean_log2cpm_ribo": 6.5991858246910065,
+        "log2_te_ribo_minus_rna": -0.2705168292355751
+      },
+      "Sen_Etop": {
+        "mean_log2cpm_rna": 6.982783273444006,
+        "mean_log2cpm_ribo": 6.217791256415399,
+        "log2_te_ribo_minus_rna": -0.7649920170286064
+      },
+      "delta_te_SenIR_minus_Quiescent": 0.2164725346165639,
+      "delta_te_SenEtop_minus_Quiescent": -0.27800265317646744
+    },
+    "SMOX": {
+      "Cycling": {
+        "mean_log2cpm_rna": 4.557946434696049,
+        "mean_log2cpm_ribo": 4.71263877838449,
+        "log2_te_ribo_minus_rna": 0.1546923436884411
+      },
+      "Quiescent": {
+        "mean_log2cpm_rna": 4.653577435927797,
+        "mean_log2cpm_ribo": 4.697888052178481,
+        "log2_te_ribo_minus_rna": 0.044310616250683665
+      },
+      "Sen_IR": {
+        "mean_log2cpm_rna": 4.924807841576518,
+        "mean_log2cpm_ribo": 5.034882018001688,
+        "log2_te_ribo_minus_rna": 0.11007417642516959
+      },
+      "Sen_Etop": {
+        "mean_log2cpm_rna": 5.268402933170588,
+        "mean_log2cpm_ribo": 5.102813738927,
+        "log2_te_ribo_minus_rna": -0.1655891942435881
+      },
+      "delta_te_SenIR_minus_Quiescent": 0.06576356017448592,
+      "delta_te_SenEtop_minus_Quiescent": -0.20989981049427175
+    },
+    "PAOX": {
+      "Cycling": {
+        "mean_log2cpm_rna": 0.423322913749689,
+        "mean_log2cpm_ribo": 0.047561419820324295,
+        "log2_te_ribo_minus_rna": -0.3757614939293647
+      },
+      "Quiescent": {
+        "mean_log2cpm_rna": 0.30784174830140326,
+        "mean_log2cpm_ribo": 0.10112864183206684,
+        "log2_te_ribo_minus_rna": -0.20671310646933644
+      },
+      "Sen_IR": {
+        "mean_log2cpm_rna": 0.4095553794935576,
+        "mean_log2cpm_ribo": 0.0,
+        "log2_te_ribo_minus_rna": -0.4095553794935576
+      },
+      "Sen_Etop": {
+        "mean_log2cpm_rna": 0.19537880557798673,
+        "mean_log2cpm_ribo": 0.21643566837301423,
+        "log2_te_ribo_minus_rna": 0.021056862795027498
+      },
+      "delta_te_SenIR_minus_Quiescent": -0.20284227302422114,
+      "delta_te_SenEtop_minus_Quiescent": 0.22776996926436394
+    },
+    "OAZ1": {
+      "Cycling": {
+        "mean_log2cpm_rna": 9.273173456991184,
+        "mean_log2cpm_ribo": 5.939006758905318,
+        "log2_te_ribo_minus_rna": -3.334166698085866
+      },
+      "Quiescent": {
+        "mean_log2cpm_rna": 9.152533597650931,
+        "mean_log2cpm_ribo": 6.195399500455138,
+        "log2_te_ribo_minus_rna": -2.9571340971957936
+      },
+      "Sen_IR": {
+        "mean_log2cpm_rna": 9.653892457360719,
+        "mean_log2cpm_ribo": 6.955378588089879,
+        "log2_te_ribo_minus_rna": -2.6985138692708404
+      },
+      "Sen_Etop": {
+        "mean_log2cpm_rna": 9.576411321352374,
+        "mean_log2cpm_ribo": 6.453344242062301,
+        "log2_te_ribo_minus_rna": -3.123067079290073
+      },
+      "delta_te_SenIR_minus_Quiescent": 0.2586202279249532,
+      "delta_te_SenEtop_minus_Quiescent": -0.16593298209427942
+    },
+    "AZIN1": {
+      "Cycling": {
+        "mean_log2cpm_rna": 8.443266220287548,
+        "mean_log2cpm_ribo": 7.742560343617843,
+        "log2_te_ribo_minus_rna": -0.700705876669705
+      },
+      "Quiescent": {
+        "mean_log2cpm_rna": 8.519459813946524,
+        "mean_log2cpm_ribo": 7.878628771755871,
+        "log2_te_ribo_minus_rna": -0.6408310421906531
+      },
+      "Sen_IR": {
+        "mean_log2cpm_rna": 8.523239406225633,
+        "mean_log2cpm_ribo": 7.735787594448187,
+        "log2_te_ribo_minus_rna": -0.787451811777446
+      },
+      "Sen_Etop": {
+        "mean_log2cpm_rna": 8.388046913491516,
+        "mean_log2cpm_ribo": 7.415717189771116,
+        "log2_te_ribo_minus_rna": -0.9723297237204003
+      },
+      "delta_te_SenIR_minus_Quiescent": -0.14662076958679293,
+      "delta_te_SenEtop_minus_Quiescent": -0.33149868152974715
+    },
+    "DHPS": {
+      "Cycling": {
+        "mean_log2cpm_rna": 0.5972700966738543,
+        "mean_log2cpm_ribo": 1.3143852611074454,
+        "log2_te_ribo_minus_rna": 0.717115164433591
+      },
+      "Quiescent": {
+        "mean_log2cpm_rna": 0.30141770693615233,
+        "mean_log2cpm_ribo": 1.1947684987661462,
+        "log2_te_ribo_minus_rna": 0.8933507918299939
+      },
+      "Sen_IR": {
+        "mean_log2cpm_rna": 0.2645986489161643,
+        "mean_log2cpm_ribo": 0.906724671228179,
+        "log2_te_ribo_minus_rna": 0.6421260223120147
+      },
+      "Sen_Etop": {
+        "mean_log2cpm_rna": 0.15450536844150425,
+        "mean_log2cpm_ribo": 0.8068175585967158,
+        "log2_te_ribo_minus_rna": 0.6523121901552116
+      },
+      "delta_te_SenIR_minus_Quiescent": -0.25122476951797923,
+      "delta_te_SenEtop_minus_Quiescent": -0.2410386016747823
+    },
+    "DOHH": {
+      "Cycling": {
+        "mean_log2cpm_rna": 3.345314620338387,
+        "mean_log2cpm_ribo": 3.724712820062827,
+        "log2_te_ribo_minus_rna": 0.3793981997244398
+      },
+      "Quiescent": {
+        "mean_log2cpm_rna": 2.781266969150313,
+        "mean_log2cpm_ribo": 3.7102460556096464,
+        "log2_te_ribo_minus_rna": 0.9289790864593335
+      },
+      "Sen_IR": {
+        "mean_log2cpm_rna": 3.3669924077752165,
+        "mean_log2cpm_ribo": 3.6836725909408514,
+        "log2_te_ribo_minus_rna": 0.31668018316563495
+      },
+      "Sen_Etop": {
+        "mean_log2cpm_rna": 3.56849657092952,
+        "mean_log2cpm_ribo": 4.068465668969808,
+        "log2_te_ribo_minus_rna": 0.499969098040288
+      },
+      "delta_te_SenIR_minus_Quiescent": -0.6122989032936985,
+      "delta_te_SenEtop_minus_Quiescent": -0.4290099884190455
+    },
+    "EIF5A": {
+      "Cycling": {
+        "mean_log2cpm_rna": 8.567546710472406,
+        "mean_log2cpm_ribo": 9.787610885685021,
+        "log2_te_ribo_minus_rna": 1.220064175212615
+      },
+      "Quiescent": {
+        "mean_log2cpm_rna": 8.292924082660805,
+        "mean_log2cpm_ribo": 9.725471422217474,
+        "log2_te_ribo_minus_rna": 1.4325473395566686
+      },
+      "Sen_IR": {
+        "mean_log2cpm_rna": 8.478524769077323,
+        "mean_log2cpm_ribo": 9.545009067493691,
+        "log2_te_ribo_minus_rna": 1.066484298416368
+      },
+      "Sen_Etop": {
+        "mean_log2cpm_rna": 8.618370371761953,
+        "mean_log2cpm_ribo": 9.337009304167804,
+        "log2_te_ribo_minus_rna": 0.7186389324058506
+      },
+      "delta_te_SenIR_minus_Quiescent": -0.3660630411403005,
+      "delta_te_SenEtop_minus_Quiescent": -0.7139084071508179
+    }
+  },
+  "acat_m07_genes_p": 0.6485559581229022,
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083FvD",
+      "status": "bot_MISS",
+      "code": "GSE206202_PRECLINICAL_SPERMIDINE_TRACK_B",
+      "reason": "Preclinical mouse brain spermidine snRNA-seq (GSE206202, 1.5 GB H5 / 1.7 GB Seurat) exceeds VM disk budget and is isolated in Track B (Colab Pro Stage 2); GSE227766 RNA/Ribo-seq translational dysregulation executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE206202",
+      "colab_stage": "Colab_Stage2_Preclinical_Spermidine"
+    }
+  ]
+}

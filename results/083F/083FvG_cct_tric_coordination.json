@@ -1,0 +1,220 @@
+{
+  "study_id": "083FvG",
+  "title": "CCT/TRiC Chaperonin 28-Pair Fisher-z Coordination (Donor Bootstrap CIs, Permutation Test & LOSO)",
+  "status": "LIVE_COMPLETED",
+  "governance": {
+    "PROGRAM_ID": "083F",
+    "PROGRAM_TITLE": "083F v2.0 \u2014 Integrative Genomics of Longevity, Cellular Maintenance and Human Healthspan",
+    "PROGRAM_VERSION": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_PUBLISHED_AGGREGATE_GWAS_SUMSTATS": true,
+    "ALLOW_MANUAL_APPROVAL_REQUIRED": false,
+    "ALLOW_PROPRIETARY_DATA": false,
+    "BAR_INCREMENT": 0,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "ALLOW_SILENT_STATISTICAL_FALLBACK": false,
+    "ALLOW_HARDCODED_EMPIRICAL_VERDICTS": false,
+    "PRIMARY_FDR_ALPHA": 0.05,
+    "RNG_SEED": 83062026,
+    "STRICT_RFC8259_JSON": true,
+    "GOVERNANCE_LEDGERS_COUNT": 20,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "independence_guard": "28 pairwise subunit correlations share 8 subunits and are NOT treated as 28 independent observations; all uncertainty uses donor-level bootstrap CIs and donor-label permutation tests.",
+  "datasets": [
+    "GSE164471",
+    "GSE167186_Reconciled_n72",
+    "GSE157585"
+  ],
+  "gse164471_aging": {
+    "young_lt45_28pair": {
+      "n_genes": 8,
+      "n_pairs": 28,
+      "n_samples": 19,
+      "mean_r": 0.6728974405524323,
+      "mean_fisher_z": 0.9314476968956079,
+      "donor_bootstrap_95ci_low": 0.6138185605734678,
+      "donor_bootstrap_95ci_high": 1.238084489827463,
+      "leave_one_subunit_out_z": {
+        "drop_TCP1": 0.8915379081222322,
+        "drop_CCT2": 0.8919529620908447,
+        "drop_CCT3": 0.9704894299225059,
+        "drop_CCT4": 0.8698266077973972,
+        "drop_CCT5": 0.9426711873507445,
+        "drop_CCT6A": 0.927589006345627,
+        "drop_CCT7": 1.094803123093983,
+        "drop_CCT8": 0.8627113504415281
+      }
+    },
+    "old_ge65_28pair": {
+      "n_genes": 8,
+      "n_pairs": 28,
+      "n_samples": 18,
+      "mean_r": 0.5552741472798067,
+      "mean_fisher_z": 0.7156716420092566,
+      "donor_bootstrap_95ci_low": 0.35373553988314993,
+      "donor_bootstrap_95ci_high": 1.11583599575957,
+      "leave_one_subunit_out_z": {
+        "drop_TCP1": 0.7028152256067188,
+        "drop_CCT2": 0.6819021666501274,
+        "drop_CCT3": 0.7358663131149373,
+        "drop_CCT4": 0.6722899383874037,
+        "drop_CCT5": 0.6879613291455878,
+        "drop_CCT6A": 0.6864686228539502,
+        "drop_CCT7": 0.886008944016783,
+        "drop_CCT8": 0.6720605962985444
+      }
+    },
+    "delta_fisher_z_old_minus_young_perm": {
+      "delta_z": -0.21577605488635132,
+      "n_perm": 500,
+      "perm_p_two_sided": 0.35728542914171657
+    },
+    "mean_expression_age_per_decade": {
+      "n": 53,
+      "beta": -0.04505160989757691,
+      "se": 0.06267008791772688,
+      "ci_low": -0.1678849822163216,
+      "ci_high": 0.07778176242116777,
+      "p_value": 0.475567684172969,
+      "engine": "scipy_ols"
+    }
+  },
+  "gse167186_sarcopenia": {
+    "young_healthy_28pair": {
+      "n_genes": 8,
+      "n_pairs": 28,
+      "n_samples": 19,
+      "mean_r": 0.4146970493218958,
+      "mean_fisher_z": 0.46673056935506146,
+      "donor_bootstrap_95ci_low": 0.2220144584242179,
+      "donor_bootstrap_95ci_high": 0.6847137373237099,
+      "leave_one_subunit_out_z": {
+        "drop_TCP1": 0.4621540710530915,
+        "drop_CCT2": 0.45707622845832285,
+        "drop_CCT3": 0.5546576847364364,
+        "drop_CCT4": 0.4408970997023711,
+        "drop_CCT5": 0.4579687735543099,
+        "drop_CCT6A": 0.4496336630752519,
+        "drop_CCT7": 0.5131337800226253,
+        "drop_CCT8": 0.3983232542380832
+      }
+    },
+    "old_healthy_28pair": {
+      "n_genes": 8,
+      "n_pairs": 28,
+      "n_samples": 29,
+      "mean_r": 0.43095728627602964,
+      "mean_fisher_z": 0.4864816101406797,
+      "donor_bootstrap_95ci_low": 0.3539571943838622,
+      "donor_bootstrap_95ci_high": 0.703311979826041,
+      "leave_one_subunit_out_z": {
+        "drop_TCP1": 0.4810494625477115,
+        "drop_CCT2": 0.4307041182304607,
+        "drop_CCT3": 0.5672267338145678,
+        "drop_CCT4": 0.4721713872955017,
+        "drop_CCT5": 0.45820075111474673,
+        "drop_CCT6A": 0.5176033416983608,
+        "drop_CCT7": 0.5055700819097995,
+        "drop_CCT8": 0.45932700451428954
+      }
+    },
+    "sarcopenia_28pair": {
+      "n_genes": 8,
+      "n_pairs": 28,
+      "n_samples": 24,
+      "mean_r": 0.6145406567104204,
+      "mean_fisher_z": 0.769022171317596,
+      "donor_bootstrap_95ci_low": 0.5050139416926774,
+      "donor_bootstrap_95ci_high": 1.068123771665939,
+      "leave_one_subunit_out_z": {
+        "drop_TCP1": 0.740297517193324,
+        "drop_CCT2": 0.7176345750916011,
+        "drop_CCT3": 0.8712003536482755,
+        "drop_CCT4": 0.7375140431716527,
+        "drop_CCT5": 0.7652677904864611,
+        "drop_CCT6A": 0.7646778668039056,
+        "drop_CCT7": 0.819940313823866,
+        "drop_CCT8": 0.7356449103216829
+      }
+    },
+    "delta_fisher_z_sarc_minus_old_healthy_perm": {
+      "delta_z": 0.2825405611769163,
+      "n_perm": 500,
+      "perm_p_two_sided": 0.10379241516966067
+    },
+    "mean_expression_older_sarcopenia": {
+      "n": 53,
+      "beta": 0.333899319468026,
+      "se": 0.22246397330776055,
+      "ci_low": -0.10213006821518467,
+      "ci_high": 0.7699287071512366,
+      "p_value": 0.13966676753994936,
+      "engine": "scipy_ols"
+    }
+  },
+  "gse157585_exercise": {
+    "pre_training_28pair": {
+      "n_genes": 8,
+      "n_pairs": 28,
+      "n_samples": 66,
+      "mean_r": 0.592921806657937,
+      "mean_fisher_z": 0.7662327140196957,
+      "donor_bootstrap_95ci_low": 0.6416437964087766,
+      "donor_bootstrap_95ci_high": 0.8832817122548766,
+      "leave_one_subunit_out_z": {
+        "drop_TCP1": 0.7559044441689671,
+        "drop_CCT2": 0.7656257188318008,
+        "drop_CCT3": 0.8443217322181915,
+        "drop_CCT4": 0.7394120044057347,
+        "drop_CCT5": 0.7214761028457947,
+        "drop_CCT6A": 0.7415844940856792,
+        "drop_CCT7": 0.8565965060862121,
+        "drop_CCT8": 0.7049407095151844
+      }
+    },
+    "post_training_28pair": {
+      "n_genes": 8,
+      "n_pairs": 28,
+      "n_samples": 50,
+      "mean_r": 0.5392470422871717,
+      "mean_fisher_z": 0.6679859243587888,
+      "donor_bootstrap_95ci_low": 0.4256963887970201,
+      "donor_bootstrap_95ci_high": 0.8774410054545967,
+      "leave_one_subunit_out_z": {
+        "drop_TCP1": 0.6561463305831572,
+        "drop_CCT2": 0.6726052897070657,
+        "drop_CCT3": 0.7183821374877076,
+        "drop_CCT4": 0.6500227782503928,
+        "drop_CCT5": 0.6247010191607318,
+        "drop_CCT6A": 0.6592936188424253,
+        "drop_CCT7": 0.7574447285658592,
+        "drop_CCT8": 0.605291492272971
+      }
+    },
+    "paired_post_vs_pre_mean_expression": {
+      "n_pairs": 47,
+      "mean_diff": -0.22455226154379812,
+      "sd": 0.884144928926275,
+      "se": 0.1289657925407377,
+      "ci_95_low": -0.4841469377602051,
+      "ci_95_high": 0.03504241467260885,
+      "cohens_d": -0.25397675674790027,
+      "p_t": 0.08833765608908714,
+      "p_signflip": 0.08499150084991501,
+      "tost_p": 0.4222225976807886,
+      "equivalent_at_delta": false,
+      "delta_tost": 0.25,
+      "engine": "cgr_enter(exact_donor_signflip_test + tost_equivalence_test)"
+    }
+  },
+  "bot_miss_witnesses": []
+}

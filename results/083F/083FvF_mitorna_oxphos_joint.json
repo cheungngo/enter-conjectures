@@ -1,0 +1,304 @@
+{
+  "study_id": "083FvF",
+  "title": "Flagship MitoRNA Maintenance + OXPHOS Joint M0/M1/M2 Modeling (GSE164471 & GTEx v8 17,382)",
+  "status": "LIVE_COMPLETED",
+  "governance": {
+    "PROGRAM_ID": "083F",
+    "PROGRAM_TITLE": "083F v2.0 \u2014 Integrative Genomics of Longevity, Cellular Maintenance and Human Healthspan",
+    "PROGRAM_VERSION": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_PUBLISHED_AGGREGATE_GWAS_SUMSTATS": true,
+    "ALLOW_MANUAL_APPROVAL_REQUIRED": false,
+    "ALLOW_PROPRIETARY_DATA": false,
+    "BAR_INCREMENT": 0,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "ALLOW_SILENT_STATISTICAL_FALLBACK": false,
+    "ALLOW_HARDCODED_EMPIRICAL_VERDICTS": false,
+    "PRIMARY_FDR_ALPHA": 0.05,
+    "RNG_SEED": 83062026,
+    "STRICT_RFC8259_JSON": true,
+    "GOVERNANCE_LEDGERS_COUNT": 20,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "molecular_layer_claim_ceiling": "Transcriptional-layer validation live across GSE164471 & GTEx v8; protein abundance (PXD011967, same GESTALT programme) and Seahorse bioenergetic flux (GSE179848/Figshare) staged separately.",
+  "datasets": [
+    "GSE164471",
+    "GTEx_v8_EvD_17382"
+  ],
+  "coverage_gse164471": {
+    "M08_MitoRNA_Maintenance": 11,
+    "M13_OXPHOS_Complexes_I_V": 9,
+    "M14_Mito_Ribosomal_Translation": 10,
+    "M15_Mito_Dynamics_Biogenesis": 9,
+    "M09_Mitophagy_Autophagy": 11,
+    "C02_CellCycle": 7,
+    "C03_ImmuneInfiltration": 8,
+    "C06_MuscleFibreComposition": 7
+  },
+  "coverage_gtex_evd": {
+    "M08_MitoRNA_Maintenance": 0,
+    "M13_OXPHOS_Complexes_I_V": 8,
+    "M15_Mito_Dynamics_Biogenesis": 4,
+    "M09_Mitophagy_Autophagy": 3
+  },
+  "gse164471_joint_models": {
+    "M08_MitoRNA_Maintenance": {
+      "M0_unadjusted": {
+        "n": 53,
+        "beta": 0.009569089218468019,
+        "se": 0.041431778454346195,
+        "ci_low": -0.07163719655205052,
+        "ci_high": 0.09077537498898657,
+        "p_value": 0.8182698308836538,
+        "engine": "scipy_ols"
+      },
+      "M1_sex_fibre_adj": {
+        "n": 53,
+        "beta": 0.01337536109352208,
+        "se": 0.04379864161424188,
+        "ci_low": -0.072469976470392,
+        "ci_high": 0.09922069865743616,
+        "p_value": 0.7613680067395419,
+        "engine": "scipy_ols"
+      },
+      "M2_joint_mito_immune_adj": {
+        "n": 53,
+        "beta": 0.00296760463909104,
+        "se": 0.033371202128624475,
+        "ci_low": -0.06243995153301293,
+        "ci_high": 0.06837516081119502,
+        "p_value": 0.9295176928968976,
+        "engine": "scipy_ols"
+      }
+    },
+    "M13_OXPHOS_Complexes_I_V": {
+      "M0_unadjusted": {
+        "n": 53,
+        "beta": -0.044941178833206155,
+        "se": 0.05664606964044238,
+        "ci_low": -0.15596747532847322,
+        "ci_high": 0.0660851176620609,
+        "p_value": 0.4312391902616104,
+        "engine": "scipy_ols"
+      },
+      "M1_sex_fibre_adj": {
+        "n": 53,
+        "beta": 0.01862870867652323,
+        "se": 0.04526649088437198,
+        "ci_low": -0.07009361345684584,
+        "ci_high": 0.1073510308098923,
+        "p_value": 0.682475453014962,
+        "engine": "scipy_ols"
+      },
+      "M2_joint_mito_immune_adj": {
+        "n": 53,
+        "beta": 0.008249829526875791,
+        "se": 0.034776404119513826,
+        "ci_low": -0.05991192254737131,
+        "ci_high": 0.0764115816011229,
+        "p_value": 0.8135133227357195,
+        "engine": "scipy_ols"
+      }
+    },
+    "M14_Mito_Ribosomal_Translation": {
+      "M0_unadjusted": {
+        "n": 53,
+        "beta": -0.04494527573753907,
+        "se": 0.04503613567837794,
+        "ci_low": -0.13321610166715983,
+        "ci_high": 0.043325550192081695,
+        "p_value": 0.3229995267873573,
+        "engine": "scipy_ols"
+      },
+      "M1_sex_fibre_adj": {
+        "n": 53,
+        "beta": 0.008259638578938258,
+        "se": 0.035240914911041955,
+        "ci_low": -0.06081255464670397,
+        "ci_high": 0.07733183180458049,
+        "p_value": 0.8156693720703971,
+        "engine": "scipy_ols"
+      },
+      "M2_joint_mito_immune_adj": {
+        "n": 53,
+        "beta": 0.0018534320935869862,
+        "se": 0.025237221749777182,
+        "ci_low": -0.04761152253597629,
+        "ci_high": 0.05131838672315026,
+        "p_value": 0.9417673232578759,
+        "engine": "scipy_ols"
+      }
+    },
+    "M15_Mito_Dynamics_Biogenesis": {
+      "M0_unadjusted": {
+        "n": 53,
+        "beta": -0.03736540447437178,
+        "se": 0.04087021302257837,
+        "ci_low": -0.11747102199862539,
+        "ci_high": 0.04274021304988182,
+        "p_value": 0.3648901934690303,
+        "engine": "scipy_ols"
+      },
+      "M1_sex_fibre_adj": {
+        "n": 53,
+        "beta": -0.011102561513110005,
+        "se": 0.039741266824585016,
+        "ci_low": -0.08899544448929664,
+        "ci_high": 0.06679032146307662,
+        "p_value": 0.78113589634548,
+        "engine": "scipy_ols"
+      },
+      "M2_joint_mito_immune_adj": {
+        "n": 53,
+        "beta": -0.02355337843865199,
+        "se": 0.01817866857270503,
+        "ci_low": -0.05918356884115385,
+        "ci_high": 0.012076811963849868,
+        "p_value": 0.20141991470866188,
+        "engine": "scipy_ols"
+      }
+    },
+    "M09_Mitophagy_Autophagy": {
+      "M0_unadjusted": {
+        "n": 53,
+        "beta": 0.07106836076410343,
+        "se": 0.033693662874817946,
+        "ci_low": 0.005028781529460263,
+        "ci_high": 0.1371079399987466,
+        "p_value": 0.039852310723530744,
+        "engine": "scipy_ols"
+      },
+      "M1_sex_fibre_adj": {
+        "n": 53,
+        "beta": 0.10999165870869929,
+        "se": 0.02856731206742251,
+        "ci_low": 0.05399972705655117,
+        "ci_high": 0.1659835903608474,
+        "p_value": 0.0003423892193009287,
+        "engine": "scipy_ols"
+      },
+      "M2_joint_mito_immune_adj": {
+        "n": 53,
+        "beta": 0.10383520251836469,
+        "se": 0.019210167322579626,
+        "ci_low": 0.06618327456610862,
+        "ci_high": 0.14148713047062075,
+        "p_value": 2.111886396904515e-06,
+        "engine": "scipy_ols"
+      }
+    }
+  },
+  "gse164471_logo_jackknife": {
+    "M08_MitoRNA_Maintenance": {
+      "n_genes": 11,
+      "mean_gene_slope_per_decade": 0.003643191683173186,
+      "jackknife_full": 0.003643191683173186,
+      "jackknife_se": 0.012019444942455907,
+      "logo_engine": "enter_core.leave_one_gene_out_jackknife",
+      "logo_repr": "LogoJackknifeOut(n_genes=11, full_stat=Lifted(_value=0.012083099852428805, reasons=frozenset()), worst_logo_stat=Lifted(_value=0.0008930711539771137, reasons=frozenset()), top_driv"
+    },
+    "M13_OXPHOS_Complexes_I_V": {
+      "n_genes": 9,
+      "mean_gene_slope_per_decade": -0.03027962875988332,
+      "jackknife_full": -0.03027962875988332,
+      "jackknife_se": 0.009169248896671327,
+      "logo_engine": "enter_core.leave_one_gene_out_jackknife",
+      "logo_repr": "LogoJackknifeOut(n_genes=9, full_stat=Lifted(_value=-0.09083888627964996, reasons=frozenset()), worst_logo_stat=Lifted(_value=-0.068767396351558, reasons=frozenset()), top_driver_g"
+    }
+  },
+  "gtex_v8_muscle_models": {
+    "M13_OXPHOS_Complexes_I_V": {
+      "M0_unadjusted": {
+        "n": 803,
+        "beta": 0.014212593045483215,
+        "se": 0.011267888816025239,
+        "ci_low": -0.007872469033926252,
+        "ci_high": 0.036297655124892685,
+        "p_value": 0.2075550561911016,
+        "engine": "scipy_ols"
+      },
+      "M1_rin_isch_sex_adj": {
+        "n": 803,
+        "beta": -0.010901815573389904,
+        "se": 0.010877163135906634,
+        "ci_low": -0.032221055319766906,
+        "ci_high": 0.010417424172987098,
+        "p_value": 0.31651873909233436,
+        "engine": "scipy_ols"
+      }
+    },
+    "M15_Mito_Dynamics_Biogenesis": {
+      "M0_unadjusted": {
+        "n": 803,
+        "beta": -0.01506935072162923,
+        "se": 0.009936108229275152,
+        "ci_low": -0.034544122851008524,
+        "ci_high": 0.004405421407750066,
+        "p_value": 0.12975590965378322,
+        "engine": "scipy_ols"
+      },
+      "M1_rin_isch_sex_adj": {
+        "n": 803,
+        "beta": -0.0056706860713982305,
+        "se": 0.00995046234801451,
+        "ci_low": -0.02517359227350667,
+        "ci_high": 0.013832220130710208,
+        "p_value": 0.5689115407694851,
+        "engine": "scipy_ols"
+      }
+    },
+    "M09_Mitophagy_Autophagy": {
+      "M0_unadjusted": {
+        "n": 803,
+        "beta": 0.009511196124031887,
+        "se": 0.012696797949281859,
+        "ci_low": -0.015374527856560556,
+        "ci_high": 0.03439692010462433,
+        "p_value": 0.45401568290985284,
+        "engine": "scipy_ols"
+      },
+      "M1_rin_isch_sex_adj": {
+        "n": 803,
+        "beta": 0.027602084658502293,
+        "se": 0.012795784991756796,
+        "ci_low": 0.002522346074658975,
+        "ci_high": 0.05268182324234561,
+        "p_value": 0.03129399809768119,
+        "engine": "scipy_ols"
+      }
+    }
+  },
+  "gtex_v8_cross_tissue_oxphos_pooled": {
+    "k": 49,
+    "estimate": -0.019475514069154758,
+    "se": 0.007207140239454916,
+    "ci_low": -0.03396644073767504,
+    "ci_high": -0.004984587400634474,
+    "pi_95_low": -0.10745162496297259,
+    "pi_95_high": 0.06850059682466306,
+    "p_value": 0.009492499037699937,
+    "i2": 0.7486167664339277,
+    "tau2": 0.0018604873362863489,
+    "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+  },
+  "n_gtex_tissues_pooled": 49,
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083FvF",
+      "status": "bot_MISS",
+      "code": "GSE179848_SEAHORSE_PXD011967_FLUX",
+      "reason": "Cellular Lifespan Study RNA-seq (GSE179848) + Figshare Seahorse bioenergetics + PXD011967 proteomics staged in Colab Pro Stage 2; GSE164471 + GTEx v8 17,382 executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE179848",
+      "colab_stage": "Colab_Stage2_Seahorse_Lifespan"
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "study_id": "083FvN",
+  "title": "Mammalian Comparative Longevity Transcriptomics: PGLS + Body-Mass Adjustment (GSE227359) & Reassigned GSE190756 Integration",
+  "status": "LIVE_COMPLETED",
+  "governance": {
+    "PROGRAM_ID": "083F",
+    "PROGRAM_TITLE": "083F v2.0 \u2014 Integrative Genomics of Longevity, Cellular Maintenance and Human Healthspan",
+    "PROGRAM_VERSION": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_PUBLISHED_AGGREGATE_GWAS_SUMSTATS": true,
+    "ALLOW_MANUAL_APPROVAL_REQUIRED": false,
+    "ALLOW_PROPRIETARY_DATA": false,
+    "BAR_INCREMENT": 0,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "ALLOW_SILENT_STATISTICAL_FALLBACK": false,
+    "ALLOW_HARDCODED_EMPIRICAL_VERDICTS": false,
+    "PRIMARY_FDR_ALPHA": 0.05,
+    "RNG_SEED": 83062026,
+    "STRICT_RFC8259_JSON": true,
+    "GOVERNANCE_LEDGERS_COUNT": 20,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "phase0_correction": "Moved GSE190756 comparative mammalian longevity transcriptomics from 083FvH to 083FvN; implemented TimeTree-based PGLS with log10(BodyMass) adjustment and BH-FDR multiplicity control.",
+  "datasets": [
+    "GSE227359",
+    "AnAge_MLS_BodyMass",
+    "TimeTree_8Species_V",
+    "GSE190756_metadata_platforms_25"
+  ],
+  "species_anage_traits": {
+    "WhiteFootedMouse": {
+      "mls_yr": 7.9,
+      "mass_g": 22.0,
+      "clade": "Rodentia"
+    },
+    "Chipmunk": {
+      "mls_yr": 9.5,
+      "mass_g": 95.0,
+      "clade": "Rodentia"
+    },
+    "TubeNosedBat": {
+      "mls_yr": 16.0,
+      "mass_g": 12.0,
+      "clade": "Laurasiatheria"
+    },
+    "SugarGlider": {
+      "mls_yr": 17.8,
+      "mass_g": 128.0,
+      "clade": "Marsupialia"
+    },
+    "Beaver": {
+      "mls_yr": 24.0,
+      "mass_g": 20000.0,
+      "clade": "Rodentia"
+    },
+    "Bear": {
+      "mls_yr": 34.0,
+      "mass_g": 110000.0,
+      "clade": "Laurasiatheria"
+    },
+    "Baboon": {
+      "mls_yr": 37.5,
+      "mass_g": 18500.0,
+      "clade": "Primates"
+    },
+    "LongTailedMacaque": {
+      "mls_yr": 39.0,
+      "mass_g": 4800.0,
+      "clade": "Primates"
+    }
+  },
+  "n_samples_gse227359": 48,
+  "gse190756_reassigned_platforms_audited": 25,
+  "tissue_longevity_pgls_and_spearman": {
+    "Liver": {
+      "n_species": 8,
+      "species": [
+        "Baboon",
+        "Bear",
+        "Beaver",
+        "Chipmunk",
+        "LongTailedMacaque",
+        "SugarGlider",
+        "TubeNosedBat",
+        "WhiteFootedMouse"
+      ],
+      "n_expressed_orthologs": 11096,
+      "spearman_unadjusted": {
+        "n_nominal_p05_pos": 487,
+        "n_nominal_p05_neg": 449,
+        "n_fdr05": 0,
+        "median_rho": 0.047619047619047616
+      },
+      "pgls_body_mass_adjusted": {
+        "n_nominal_p05_pos": 341,
+        "n_nominal_p05_neg": 53,
+        "n_fdr05": 0,
+        "top_pos_pgls": [
+          {
+            "gene": "ENSMUSG00000064360",
+            "beta_pgls": 22.20300536419663,
+            "p_pgls": 0.34609433670272916
+          },
+          {
+            "gene": "ENSMUSG00000064246",
+            "beta_pgls": 21.414546109466098,
+            "p_pgls": 0.12464855534227211
+          },
+          {
+            "gene": "ENSMUSG00000026354",
+            "beta_pgls": 20.26083262586333,
+            "p_pgls": 0.2766198580256669
+          },
+          {
+            "gene": "ENSMUSG00000003271",
+            "beta_pgls": 18.470426562105267,
+            "p_pgls": 0.08873172625309445
+          },
+          {
+            "gene": "ENSMUSG00000030235",
+            "beta_pgls": 17.67807392506591,
+            "p_pgls": 0.1752937853337359
+          },
+          {
+            "gene": "ENSMUSG00000028655",
+            "beta_pgls": 15.643361437174788,
+            "p_pgls": 0.009969540448132105
+          },
+          {
+            "gene": "ENSMUSG00000058290",
+            "beta_pgls": 15.322062895480096,
+            "p_pgls": 0.09142305450804553
+          },
+          {
+            "gene": "ENSMUSG00000054932",
+            "beta_pgls": 15.280236546868712,
+            "p_pgls": 0.1968663755460582
+          },
+          {
+            "gene": "ENSMUSG00000031445",
+            "beta_pgls": 15.09951496639584,
+            "p_pgls": 0.16031089212206037
+          },
+          {
+            "gene": "ENSMUSG00000054428",
+            "beta_pgls": 15.008839408698378,
+            "p_pgls": 0.22718905430837674
+          }
+        ],
+        "top_neg_pgls": [
+          {
+            "gene": "ENSMUSG00000064351",
+            "beta_pgls": -39.60212168741642,
+            "p_pgls": 0.2093649507732631
+          },
+          {
+            "gene": "ENSMUSG00000058260",
+            "beta_pgls": -33.361159856833915,
+            "p_pgls": 0.2562625383505627
+          },
+          {
+            "gene": "ENSMUSG00000032081",
+            "beta_pgls": -30.33908401782784,
+            "p_pgls": 0.16069932827848593
+          },
+          {
+            "gene": "ENSMUSG00000060802",
+            "beta_pgls": -28.389551067397075,
+            "p_pgls": 0.19554248237652566
+          },
+          {
+            "gene": "ENSMUSG00000064358",
+            "beta_pgls": -25.448478076379995,
+            "p_pgls": 0.1144118775082256
+          },
+          {
+            "gene": "ENSMUSG00000027447",
+            "beta_pgls": -25.12667879168714,
+            "p_pgls": 0.25354042939217136
+          },
+          {
+            "gene": "ENSMUSG00000064354",
+            "beta_pgls": -24.337419045508863,
+            "p_pgls": 0.1419365217781414
+          },
+          {
+            "gene": "ENSMUSG00000061099",
+            "beta_pgls": -22.264038537236846,
+            "p_pgls": 0.15979632573252808
+          },
+          {
+            "gene": "ENSMUSG00000051716",
+            "beta_pgls": -21.072463431566675,
+            "p_pgls": 0.026557712884669633
+          },
+          {
+            "gene": "ENSMUSG00000034450",
+            "beta_pgls": -19.038600304406902,
+            "p_pgls": 0.037696739514776124
+          }
+        ]
+      }
+    }
+  },
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083FvN",
+      "status": "bot_MISS",
+      "code": "MULTISOURCE_41SPECIES_GSE43013_GSE190756_ORTHOLOG_MERGE",
+      "reason": "Full 41-species multisource ortholog merge across GSE43013 + GSE190756_RAW.tar (80 MB) staged in Colab Pro Stage 2; 8-species PGLS + body-mass adjustment and GSE190756 platform audit executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE190756",
+      "colab_stage": "Colab_Stage2_Comparative_41Species_PGLS"
+    }
+  ]
+}

@@ -1,0 +1,1071 @@
+{
+  "study_id": "083FvK",
+  "title": "Leakage-Free Sarcopenia Prediction (P0-P10), Reconciled GSE167186 Older-Only (n=53) & 4-Cohort External Validation",
+  "status": "LIVE_COMPLETED",
+  "governance": {
+    "PROGRAM_ID": "083F",
+    "PROGRAM_TITLE": "083F v2.0 \u2014 Integrative Genomics of Longevity, Cellular Maintenance and Human Healthspan",
+    "PROGRAM_VERSION": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_PUBLISHED_AGGREGATE_GWAS_SUMSTATS": true,
+    "ALLOW_MANUAL_APPROVAL_REQUIRED": false,
+    "ALLOW_PROPRIETARY_DATA": false,
+    "BAR_INCREMENT": 0,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "ALLOW_SILENT_STATISTICAL_FALLBACK": false,
+    "ALLOW_HARDCODED_EMPIRICAL_VERDICTS": false,
+    "PRIMARY_FDR_ALPHA": 0.05,
+    "RNG_SEED": 83062026,
+    "STRICT_RFC8259_JSON": true,
+    "GOVERNANCE_LEDGERS_COUNT": 20,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "GSE164471 (n=53 age CV)",
+    "GSE167186_OlderOnly (n=53: 24 sarcopenia vs 29 old healthy; 4 UNCLASSIFIED + 19 young excluded)",
+    "GSE111016_Singapore (n=40, previously inspected)",
+    "GSE111006_Hertfordshire (n=40, untouched external)",
+    "GSE111010_Jamaica (n=39, untouched external)",
+    "GSE226151 (n=40 strict sarcopenia vs healthy aged, untouched external)"
+  ],
+  "gse167186_sample_reconciliation": {
+    "n_raw_matrix_samples": 76,
+    "n_unclassified_excluded": 4,
+    "n_classified_total": 72,
+    "n_old_healthy": 29,
+    "n_sarcopenia": 24,
+    "n_young_healthy_excluded_from_primary": 19,
+    "primary_task_n": 53,
+    "primary_task_definition": "Older Sarcopenia (n=24) vs Old Healthy (n=29); Young Healthy and UNCLASSIFIED excluded from primary negative controls."
+  },
+  "gse164471_age_nested_cv": {
+    "P0_Controls": {
+      "n_features": 8,
+      "oof_r2": 0.0870059415089679,
+      "oof_mae_years": 14.422503614253495,
+      "oof_pearson_r": 0.3241956563678017,
+      "oof_p_value": 0.017872186616716378,
+      "calibrated_deattenuated_r": 0.3241956563678017
+    },
+    "P1_Nuclear_Genomic": {
+      "n_features": 4,
+      "oof_r2": -0.02727448781253705,
+      "oof_mae_years": 16.639307357058332,
+      "oof_pearson_r": -0.13726044486175437,
+      "oof_p_value": 0.32704058488172416,
+      "calibrated_deattenuated_r": -0.13726044486175437
+    },
+    "P2_NAD_Mito": {
+      "n_features": 8,
+      "oof_r2": 0.17744695535865995,
+      "oof_mae_years": 14.308460904143626,
+      "oof_pearson_r": 0.42718164701082806,
+      "oof_p_value": 0.0014218937829922895,
+      "calibrated_deattenuated_r": 0.42718164701082806
+    },
+    "P3_Proteostasis_Ca_NMJ": {
+      "n_features": 3,
+      "oof_r2": -0.1460926706528909,
+      "oof_mae_years": 16.80121398835061,
+      "oof_pearson_r": -0.023403504010912367,
+      "oof_p_value": 0.8678893593989639,
+      "calibrated_deattenuated_r": -0.023403504010912367
+    },
+    "P4_Redox_Sen_Immune": {
+      "n_features": 5,
+      "oof_r2": 0.08118515769239065,
+      "oof_mae_years": 15.191315198949743,
+      "oof_pearson_r": 0.2977808297956349,
+      "oof_p_value": 0.03034369638370559,
+      "calibrated_deattenuated_r": 0.2977808297956349
+    },
+    "P5_Full_24Modules": {
+      "n_features": 24,
+      "oof_r2": 0.10196396975802469,
+      "oof_mae_years": 14.44982331871567,
+      "oof_pearson_r": 0.3757693033069433,
+      "oof_p_value": 0.005557185747992872,
+      "calibrated_deattenuated_r": 0.3757693033069433
+    },
+    "P6_Full_24Modules_Plus_Controls": {
+      "n_features": 32,
+      "oof_r2": 0.12265567124975052,
+      "oof_mae_years": 14.029134623287618,
+      "oof_pearson_r": 0.3995796661831772,
+      "oof_p_value": 0.00303495347550437,
+      "calibrated_deattenuated_r": 0.3995796661831772
+    },
+    "P8_Fibre_Immune_Baseline": {
+      "n_features": 2,
+      "oof_r2": -0.05686675118012219,
+      "oof_mae_years": 16.56495495653681,
+      "oof_pearson_r": -0.19084712792217706,
+      "oof_p_value": 0.171037653359425,
+      "calibrated_deattenuated_r": -0.19084712792217706
+    },
+    "P9_Mito_Ablation_No_P2": {
+      "n_features": 16,
+      "oof_r2": 0.14494990630381932,
+      "oof_mae_years": 14.618523300804918,
+      "oof_pearson_r": 0.3878981074643149,
+      "oof_p_value": 0.004105968047455307,
+      "calibrated_deattenuated_r": 0.3878981074643149
+    },
+    "P10_Full_No_Composition_Sensitive": {
+      "n_features": 21,
+      "oof_r2": 0.23405760358236793,
+      "oof_mae_years": 13.78629812650563,
+      "oof_pearson_r": 0.48525161382289284,
+      "oof_p_value": 0.00023074278979332878,
+      "calibrated_deattenuated_r": 0.48525161382289284
+    }
+  },
+  "sarcopenia_cv_and_4cohort_external_transfer": {
+    "P0_Controls": {
+      "n_features": 8,
+      "gse167186_older_only_oof": {
+        "n": 53,
+        "n_pos": 24,
+        "auroc": 0.6795977011494253,
+        "auroc_95ci_low": 0.547780303030303,
+        "auroc_95ci_high": 0.8031015742128935,
+        "pr_auc": 0.6534389528727396,
+        "balanced_accuracy": 0.5775862068965517,
+        "sensitivity": 0.5,
+        "specificity": 0.6551724137931034,
+        "brier_score": 0.230536748703959,
+        "calibration_intercept": -0.07631085753257709,
+        "calibration_slope": 0.5841645741555664
+      },
+      "external_cohorts": {
+        "GSE111016_Singapore": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.5700000000000001,
+          "auroc_95ci_low": 0.3957875457875458,
+          "auroc_95ci_high": 0.7446964285714286,
+          "pr_auc": 0.6568086014253225,
+          "balanced_accuracy": 0.55,
+          "sensitivity": 0.35,
+          "specificity": 0.75,
+          "brier_score": 0.2526687611253894,
+          "calibration_intercept": 0.11203764225877512,
+          "calibration_slope": 0.4478915692329343
+        },
+        "GSE111006_Hertfordshire": {
+          "n": 40,
+          "n_pos": 4,
+          "auroc": 0.75,
+          "auroc_95ci_low": 0.2331983805668016,
+          "auroc_95ci_high": 1.0,
+          "pr_auc": 0.5994318181818181,
+          "balanced_accuracy": 0.7222222222222222,
+          "sensitivity": 0.75,
+          "specificity": 0.6944444444444444,
+          "brier_score": 0.19965400552670262,
+          "calibration_intercept": -2.5543807220760426,
+          "calibration_slope": 1.2941056658904238
+        },
+        "GSE111010_Jamaica": {
+          "n": 39,
+          "n_pos": 9,
+          "auroc": 0.5111111111111111,
+          "auroc_95ci_low": 0.2943518518518518,
+          "auroc_95ci_high": 0.7425494868035188,
+          "pr_auc": 0.24707599940996525,
+          "balanced_accuracy": 0.5555555555555556,
+          "sensitivity": 0.4444444444444444,
+          "specificity": 0.6666666666666666,
+          "brier_score": 0.28419656995186604,
+          "calibration_intercept": -1.2027238467426842,
+          "calibration_slope": 0.004692267256137686
+        },
+        "GSE226151_StrictSarc_vs_HA": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.5125,
+          "auroc_95ci_low": 0.3506016042780749,
+          "auroc_95ci_high": 0.6750353812853811,
+          "pr_auc": 0.550321363267606,
+          "balanced_accuracy": 0.45,
+          "sensitivity": 0.35,
+          "specificity": 0.55,
+          "brier_score": 0.325166237300459,
+          "calibration_intercept": 0.0177848200228715,
+          "calibration_slope": 0.0736927680158885
+        }
+      },
+      "mean_untouched_3cohort_auroc": 0.5912037037037037
+    },
+    "P1_Nuclear_Genomic": {
+      "n_features": 4,
+      "gse167186_older_only_oof": {
+        "n": 53,
+        "n_pos": 24,
+        "auroc": 0.46120689655172414,
+        "auroc_95ci_low": 0.3145429208472687,
+        "auroc_95ci_high": 0.6277941595441595,
+        "pr_auc": 0.47104427364816365,
+        "balanced_accuracy": 0.4525862068965517,
+        "sensitivity": 0.25,
+        "specificity": 0.6551724137931034,
+        "brier_score": 0.26411545600947894,
+        "calibration_intercept": -0.19924065587984027,
+        "calibration_slope": -0.03868571134000735
+      },
+      "external_cohorts": {
+        "GSE111016_Singapore": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.6275,
+          "auroc_95ci_low": 0.4685727156475238,
+          "auroc_95ci_high": 0.8025432900432901,
+          "pr_auc": 0.586502700074121,
+          "balanced_accuracy": 0.575,
+          "sensitivity": 0.45,
+          "specificity": 0.7,
+          "brier_score": 0.2439743457262847,
+          "calibration_intercept": 0.13341642394057088,
+          "calibration_slope": 0.6705955677619274
+        },
+        "GSE111006_Hertfordshire": {
+          "n": 40,
+          "n_pos": 4,
+          "auroc": 0.75,
+          "auroc_95ci_low": 0.5237647058823529,
+          "auroc_95ci_high": 0.9725714285714281,
+          "pr_auc": 0.41185897435897434,
+          "balanced_accuracy": 0.6805555555555556,
+          "sensitivity": 0.75,
+          "specificity": 0.6111111111111112,
+          "brier_score": 0.22053351261105575,
+          "calibration_intercept": -2.3313013665381614,
+          "calibration_slope": 1.2060604275926003
+        },
+        "GSE111010_Jamaica": {
+          "n": 39,
+          "n_pos": 9,
+          "auroc": 0.5185185185185185,
+          "auroc_95ci_low": 0.34868951612903226,
+          "auroc_95ci_high": 0.6931451612903224,
+          "pr_auc": 0.2382849310194848,
+          "balanced_accuracy": 0.44999999999999996,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.5666666666666667,
+          "brier_score": 0.25507933513898506,
+          "calibration_intercept": -1.1815097808135469,
+          "calibration_slope": 0.1273289023334422
+        },
+        "GSE226151_StrictSarc_vs_HA": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.6075,
+          "auroc_95ci_low": 0.4210164835164835,
+          "auroc_95ci_high": 0.7682330827067668,
+          "pr_auc": 0.6182811012958072,
+          "balanced_accuracy": 0.625,
+          "sensitivity": 0.4,
+          "specificity": 0.85,
+          "brier_score": 0.24630292934656692,
+          "calibration_intercept": 0.1338365328038082,
+          "calibration_slope": 0.6692248254741676
+        }
+      },
+      "mean_untouched_3cohort_auroc": 0.6253395061728395
+    },
+    "P2_NAD_Mito": {
+      "n_features": 8,
+      "gse167186_older_only_oof": {
+        "n": 53,
+        "n_pos": 24,
+        "auroc": 0.6005747126436781,
+        "auroc_95ci_low": 0.4598793103448276,
+        "auroc_95ci_high": 0.7618085488505746,
+        "pr_auc": 0.5518512596876919,
+        "balanced_accuracy": 0.5323275862068966,
+        "sensitivity": 0.375,
+        "specificity": 0.6896551724137931,
+        "brier_score": 0.2529677816591673,
+        "calibration_intercept": -0.08438228290035674,
+        "calibration_slope": 0.39610260511887135
+      },
+      "external_cohorts": {
+        "GSE111016_Singapore": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.7250000000000001,
+          "auroc_95ci_low": 0.5423749999999999,
+          "auroc_95ci_high": 0.8748511904761904,
+          "pr_auc": 0.7633599351095329,
+          "balanced_accuracy": 0.7,
+          "sensitivity": 0.65,
+          "specificity": 0.75,
+          "brier_score": 0.22003261692551943,
+          "calibration_intercept": 0.14214672814905976,
+          "calibration_slope": 0.6955714470695336
+        },
+        "GSE111006_Hertfordshire": {
+          "n": 40,
+          "n_pos": 4,
+          "auroc": 0.4583333333333333,
+          "auroc_95ci_low": 0.1578947368421053,
+          "auroc_95ci_high": 0.8503968253968248,
+          "pr_auc": 0.326150895140665,
+          "balanced_accuracy": 0.4027777777777778,
+          "sensitivity": 0.25,
+          "specificity": 0.5555555555555556,
+          "brier_score": 0.25090677693240143,
+          "calibration_intercept": -2.1823542762693546,
+          "calibration_slope": 0.07846901089633891
+        },
+        "GSE111010_Jamaica": {
+          "n": 39,
+          "n_pos": 9,
+          "auroc": 0.4888888888888889,
+          "auroc_95ci_low": 0.2980846042120552,
+          "auroc_95ci_high": 0.6972808441558441,
+          "pr_auc": 0.317907691752534,
+          "balanced_accuracy": 0.44999999999999996,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.5666666666666667,
+          "brier_score": 0.24924359562466236,
+          "calibration_intercept": -1.1807405114251686,
+          "calibration_slope": 0.11623803282914971
+        },
+        "GSE226151_StrictSarc_vs_HA": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.7475,
+          "auroc_95ci_low": 0.5779290668836705,
+          "auroc_95ci_high": 0.8792663476874003,
+          "pr_auc": 0.7954527126099706,
+          "balanced_accuracy": 0.65,
+          "sensitivity": 0.65,
+          "specificity": 0.65,
+          "brier_score": 0.20833477137825626,
+          "calibration_intercept": 0.14259175327904136,
+          "calibration_slope": 0.9280049559760685
+        }
+      },
+      "mean_untouched_3cohort_auroc": 0.5649074074074074
+    },
+    "P3_Proteostasis_Ca_NMJ": {
+      "n_features": 3,
+      "gse167186_older_only_oof": {
+        "n": 53,
+        "n_pos": 24,
+        "auroc": 0.5919540229885059,
+        "auroc_95ci_low": 0.44545203588681853,
+        "auroc_95ci_high": 0.7478885467980295,
+        "pr_auc": 0.5637905477770284,
+        "balanced_accuracy": 0.55316091954023,
+        "sensitivity": 0.4166666666666667,
+        "specificity": 0.6896551724137931,
+        "brier_score": 0.2483057260243931,
+        "calibration_intercept": -0.09698437432714514,
+        "calibration_slope": 0.4328498329425197
+      },
+      "external_cohorts": {
+        "GSE111016_Singapore": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.38250000000000006,
+          "auroc_95ci_low": 0.2176875,
+          "auroc_95ci_high": 0.5655342487373736,
+          "pr_auc": 0.4426740309673576,
+          "balanced_accuracy": 0.375,
+          "sensitivity": 0.25,
+          "specificity": 0.5,
+          "brier_score": 0.31823633240254984,
+          "calibration_intercept": -0.10791567504474943,
+          "calibration_slope": -0.5093285554595902
+        },
+        "GSE111006_Hertfordshire": {
+          "n": 40,
+          "n_pos": 4,
+          "auroc": 0.8402777777777778,
+          "auroc_95ci_low": 0.5592342342342342,
+          "auroc_95ci_high": 1.0,
+          "pr_auc": 0.5851449275362318,
+          "balanced_accuracy": 0.6944444444444444,
+          "sensitivity": 0.75,
+          "specificity": 0.6388888888888888,
+          "brier_score": 0.20639944661380616,
+          "calibration_intercept": -2.6362159343761356,
+          "calibration_slope": 3.12029086372284
+        },
+        "GSE111010_Jamaica": {
+          "n": 39,
+          "n_pos": 9,
+          "auroc": 0.5222222222222221,
+          "auroc_95ci_low": 0.34576388888888887,
+          "auroc_95ci_high": 0.7136834319526626,
+          "pr_auc": 0.2588775178687459,
+          "balanced_accuracy": 0.5777777777777777,
+          "sensitivity": 0.5555555555555556,
+          "specificity": 0.6,
+          "brier_score": 0.25199722358728144,
+          "calibration_intercept": -1.197965536670518,
+          "calibration_slope": 0.03059831304248913
+        },
+        "GSE226151_StrictSarc_vs_HA": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.4275,
+          "auroc_95ci_low": 0.2591454221491228,
+          "auroc_95ci_high": 0.5900836074561403,
+          "pr_auc": 0.4899137953549718,
+          "balanced_accuracy": 0.44999999999999996,
+          "sensitivity": 0.3,
+          "specificity": 0.6,
+          "brier_score": 0.3086599375523136,
+          "calibration_intercept": -0.019489814854600728,
+          "calibration_slope": -0.09472519603419063
+        }
+      },
+      "mean_untouched_3cohort_auroc": 0.5966666666666666
+    },
+    "P4_Redox_Sen_Immune": {
+      "n_features": 5,
+      "gse167186_older_only_oof": {
+        "n": 53,
+        "n_pos": 24,
+        "auroc": 0.646551724137931,
+        "auroc_95ci_low": 0.5044416996047432,
+        "auroc_95ci_high": 0.8019291087594032,
+        "pr_auc": 0.6496061974569817,
+        "balanced_accuracy": 0.6293103448275862,
+        "sensitivity": 0.5,
+        "specificity": 0.7586206896551724,
+        "brier_score": 0.23311252046409792,
+        "calibration_intercept": -0.021893428201401926,
+        "calibration_slope": 0.8106515347691176
+      },
+      "external_cohorts": {
+        "GSE111016_Singapore": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.485,
+          "auroc_95ci_low": 0.3145299145299146,
+          "auroc_95ci_high": 0.6596669102423577,
+          "pr_auc": 0.5260076076514419,
+          "balanced_accuracy": 0.525,
+          "sensitivity": 0.45,
+          "specificity": 0.6,
+          "brier_score": 0.28207401498647255,
+          "calibration_intercept": -0.012320926058905887,
+          "calibration_slope": -0.06126792843356204
+        },
+        "GSE111006_Hertfordshire": {
+          "n": 40,
+          "n_pos": 4,
+          "auroc": 0.8263888888888888,
+          "auroc_95ci_low": 0.6259803921568627,
+          "auroc_95ci_high": 0.972781954887218,
+          "pr_auc": 0.3385854341736695,
+          "balanced_accuracy": 0.8194444444444444,
+          "sensitivity": 1.0,
+          "specificity": 0.6388888888888888,
+          "brier_score": 0.214202083396633,
+          "calibration_intercept": -2.4351357932887443,
+          "calibration_slope": 1.960320553485518
+        },
+        "GSE111010_Jamaica": {
+          "n": 39,
+          "n_pos": 9,
+          "auroc": 0.6740740740740742,
+          "auroc_95ci_low": 0.4508928571428571,
+          "auroc_95ci_high": 0.8617406204906204,
+          "pr_auc": 0.3695631025486995,
+          "balanced_accuracy": 0.6499999999999999,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 0.6333333333333333,
+          "brier_score": 0.22773002166904005,
+          "calibration_intercept": -1.1306959413184914,
+          "calibration_slope": 0.7641016445794775
+        },
+        "GSE226151_StrictSarc_vs_HA": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.415,
+          "auroc_95ci_low": 0.24803568750937172,
+          "auroc_95ci_high": 0.6405598958333332,
+          "pr_auc": 0.4609410262210437,
+          "balanced_accuracy": 0.375,
+          "sensitivity": 0.2,
+          "specificity": 0.55,
+          "brier_score": 0.30355097318081975,
+          "calibration_intercept": -0.09026143373817322,
+          "calibration_slope": -0.43533714028118314
+        }
+      },
+      "mean_untouched_3cohort_auroc": 0.6384876543209876
+    },
+    "P5_Full_24Modules": {
+      "n_features": 24,
+      "gse167186_older_only_oof": {
+        "n": 53,
+        "n_pos": 24,
+        "auroc": 0.824712643678161,
+        "auroc_95ci_low": 0.7171904883335458,
+        "auroc_95ci_high": 0.9343115942028984,
+        "pr_auc": 0.8236601396416507,
+        "balanced_accuracy": 0.7435344827586207,
+        "sensitivity": 0.625,
+        "specificity": 0.8620689655172413,
+        "brier_score": 0.1767995612220794,
+        "calibration_intercept": 0.07310769266095399,
+        "calibration_slope": 0.9618528368386534
+      },
+      "external_cohorts": {
+        "GSE111016_Singapore": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.6575,
+          "auroc_95ci_low": 0.49040041560102304,
+          "auroc_95ci_high": 0.7934296875,
+          "pr_auc": 0.7287390708227823,
+          "balanced_accuracy": 0.625,
+          "sensitivity": 0.55,
+          "specificity": 0.7,
+          "brier_score": 0.2525573962382113,
+          "calibration_intercept": 0.10918518215762417,
+          "calibration_slope": 0.3563207887960391
+        },
+        "GSE111006_Hertfordshire": {
+          "n": 40,
+          "n_pos": 4,
+          "auroc": 0.6666666666666666,
+          "auroc_95ci_low": 0.3808731808731809,
+          "auroc_95ci_high": 0.9583759398496234,
+          "pr_auc": 0.3741758241758242,
+          "balanced_accuracy": 0.5416666666666667,
+          "sensitivity": 0.5,
+          "specificity": 0.5833333333333334,
+          "brier_score": 0.25517778946277286,
+          "calibration_intercept": -2.3448772262034323,
+          "calibration_slope": 0.43413183262641714
+        },
+        "GSE111010_Jamaica": {
+          "n": 39,
+          "n_pos": 9,
+          "auroc": 0.42222222222222217,
+          "auroc_95ci_low": 0.1922390572390572,
+          "auroc_95ci_high": 0.6389968652037618,
+          "pr_auc": 0.29382160245767025,
+          "balanced_accuracy": 0.43333333333333335,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.5333333333333333,
+          "brier_score": 0.34823734569123355,
+          "calibration_intercept": -1.2060973566695554,
+          "calibration_slope": -0.007905508246021235
+        },
+        "GSE226151_StrictSarc_vs_HA": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.7075,
+          "auroc_95ci_low": 0.5609848484848484,
+          "auroc_95ci_high": 0.8615119047619043,
+          "pr_auc": 0.7562156728046459,
+          "balanced_accuracy": 0.625,
+          "sensitivity": 0.6,
+          "specificity": 0.65,
+          "brier_score": 0.23218805322412064,
+          "calibration_intercept": 0.1294714456909105,
+          "calibration_slope": 0.46898388951971226
+        }
+      },
+      "mean_untouched_3cohort_auroc": 0.5987962962962963
+    },
+    "P6_Full_24Modules_Plus_Controls": {
+      "n_features": 32,
+      "gse167186_older_only_oof": {
+        "n": 53,
+        "n_pos": 24,
+        "auroc": 0.7600574712643677,
+        "auroc_95ci_low": 0.6251673998044966,
+        "auroc_95ci_high": 0.8856124913733608,
+        "pr_auc": 0.7702962567891198,
+        "balanced_accuracy": 0.6745689655172413,
+        "sensitivity": 0.625,
+        "specificity": 0.7241379310344828,
+        "brier_score": 0.1996237243120856,
+        "calibration_intercept": -0.049780027464614206,
+        "calibration_slope": 0.6403799746049089
+      },
+      "external_cohorts": {
+        "GSE111016_Singapore": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.7000000000000001,
+          "auroc_95ci_low": 0.5268652400231348,
+          "auroc_95ci_high": 0.8247916666666667,
+          "pr_auc": 0.7385656909882916,
+          "balanced_accuracy": 0.625,
+          "sensitivity": 0.55,
+          "specificity": 0.7,
+          "brier_score": 0.23889829088596343,
+          "calibration_intercept": 0.1128031979433292,
+          "calibration_slope": 0.37761925021863796
+        },
+        "GSE111006_Hertfordshire": {
+          "n": 40,
+          "n_pos": 4,
+          "auroc": 0.763888888888889,
+          "auroc_95ci_low": 0.5789473684210527,
+          "auroc_95ci_high": 0.9434210526315786,
+          "pr_auc": 0.2861111111111111,
+          "balanced_accuracy": 0.6944444444444444,
+          "sensitivity": 0.75,
+          "specificity": 0.6388888888888888,
+          "brier_score": 0.24711725551014005,
+          "calibration_intercept": -2.38194606132248,
+          "calibration_slope": 0.3965769798126089
+        },
+        "GSE111010_Jamaica": {
+          "n": 39,
+          "n_pos": 9,
+          "auroc": 0.37037037037037035,
+          "auroc_95ci_low": 0.13697804659498208,
+          "auroc_95ci_high": 0.6137626262626261,
+          "pr_auc": 0.3079372853362835,
+          "balanced_accuracy": 0.41666666666666663,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.5,
+          "brier_score": 0.3835421437292744,
+          "calibration_intercept": -1.237171489098395,
+          "calibration_slope": -0.09306969107153792
+        },
+        "GSE226151_StrictSarc_vs_HA": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.71,
+          "auroc_95ci_low": 0.5399350071225071,
+          "auroc_95ci_high": 0.856125,
+          "pr_auc": 0.7803521936947966,
+          "balanced_accuracy": 0.65,
+          "sensitivity": 0.65,
+          "specificity": 0.65,
+          "brier_score": 0.23242351058479702,
+          "calibration_intercept": 0.0943570682061342,
+          "calibration_slope": 0.4288524819021566
+        }
+      },
+      "mean_untouched_3cohort_auroc": 0.6147530864197531
+    },
+    "P7_Age_Baseline": {
+      "n_features": 1,
+      "gse167186_older_only_oof": {
+        "n": 53,
+        "n_pos": 24,
+        "auroc": 0.6537356321839081,
+        "auroc_95ci_low": 0.5077440395861449,
+        "auroc_95ci_high": 0.7974391495601172,
+        "pr_auc": 0.585162492507593,
+        "balanced_accuracy": 0.55316091954023,
+        "sensitivity": 0.4166666666666667,
+        "specificity": 0.6896551724137931,
+        "brier_score": 0.23380349538430373,
+        "calibration_intercept": -0.036004490452797876,
+        "calibration_slope": 0.8768586460696962
+      },
+      "external_cohorts": {
+        "GSE111016_Singapore": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.66625,
+          "auroc_95ci_low": 0.5076333386615517,
+          "auroc_95ci_high": 0.8327227461636827,
+          "pr_auc": 0.660877375024671,
+          "balanced_accuracy": 0.575,
+          "sensitivity": 0.2,
+          "specificity": 0.95,
+          "brier_score": 0.24314141494143496,
+          "calibration_intercept": 0.8532271574702972,
+          "calibration_slope": 2.069813070026677
+        },
+        "GSE111006_Hertfordshire": {
+          "n": 40,
+          "n_pos": 4,
+          "auroc": 0.6840277777777779,
+          "auroc_95ci_low": 0.23611111111111113,
+          "auroc_95ci_high": 1.0,
+          "pr_auc": 0.4278309409888357,
+          "balanced_accuracy": 0.5,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "brier_score": 0.19251946112653884,
+          "calibration_intercept": -1.2123999684207012,
+          "calibration_slope": 3.789805047042745
+        },
+        "GSE111010_Jamaica": {
+          "n": 39,
+          "n_pos": 9,
+          "auroc": 0.5722222222222222,
+          "auroc_95ci_low": 0.37825754181600957,
+          "auroc_95ci_high": 0.7946296296296295,
+          "pr_auc": 0.30990326545882096,
+          "balanced_accuracy": 0.5222222222222221,
+          "sensitivity": 0.4444444444444444,
+          "specificity": 0.6,
+          "brier_score": 0.24379266801281155,
+          "calibration_intercept": -1.1720658875844594,
+          "calibration_slope": 0.38985935002725947
+        },
+        "GSE226151_StrictSarc_vs_HA": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.63875,
+          "auroc_95ci_low": 0.4562358908780904,
+          "auroc_95ci_high": 0.828436147186147,
+          "pr_auc": 0.6907345880240617,
+          "balanced_accuracy": 0.575,
+          "sensitivity": 0.25,
+          "specificity": 0.9,
+          "brier_score": 0.24821775236818788,
+          "calibration_intercept": 0.5345943187359589,
+          "calibration_slope": 0.9774558198691815
+        }
+      },
+      "mean_untouched_3cohort_auroc": 0.6316666666666667
+    },
+    "P8_Fibre_Immune_Baseline": {
+      "n_features": 2,
+      "gse167186_older_only_oof": {
+        "n": 53,
+        "n_pos": 24,
+        "auroc": 0.6422413793103449,
+        "auroc_95ci_low": 0.5035299145299146,
+        "auroc_95ci_high": 0.7889986824769432,
+        "pr_auc": 0.5638116471633213,
+        "balanced_accuracy": 0.5876436781609196,
+        "sensitivity": 0.4166666666666667,
+        "specificity": 0.7586206896551724,
+        "brier_score": 0.23654681185995732,
+        "calibration_intercept": -0.05061247380379129,
+        "calibration_slope": 0.7968944734283778
+      },
+      "external_cohorts": {
+        "GSE111016_Singapore": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.5275000000000001,
+          "auroc_95ci_low": 0.3378663003663004,
+          "auroc_95ci_high": 0.7043859649122806,
+          "pr_auc": 0.5580088580961993,
+          "balanced_accuracy": 0.55,
+          "sensitivity": 0.4,
+          "specificity": 0.7,
+          "brier_score": 0.2698445146910039,
+          "calibration_intercept": -0.014693593752450756,
+          "calibration_slope": -0.07436680725694454
+        },
+        "GSE111006_Hertfordshire": {
+          "n": 40,
+          "n_pos": 4,
+          "auroc": 0.5486111111111112,
+          "auroc_95ci_low": 0.06673881673881675,
+          "auroc_95ci_high": 1.0,
+          "pr_auc": 0.42475429975429974,
+          "balanced_accuracy": 0.625,
+          "sensitivity": 0.5,
+          "specificity": 0.75,
+          "brier_score": 0.2216781861406445,
+          "calibration_intercept": -2.1120044104111786,
+          "calibration_slope": 0.6916689224227182
+        },
+        "GSE111010_Jamaica": {
+          "n": 39,
+          "n_pos": 9,
+          "auroc": 0.6,
+          "auroc_95ci_low": 0.40279411764705886,
+          "auroc_95ci_high": 0.8084415584415585,
+          "pr_auc": 0.2894634272955529,
+          "balanced_accuracy": 0.6277777777777778,
+          "sensitivity": 0.5555555555555556,
+          "specificity": 0.7,
+          "brier_score": 0.23440667647845556,
+          "calibration_intercept": -1.1360050955349144,
+          "calibration_slope": 0.47799102532277793
+        },
+        "GSE226151_StrictSarc_vs_HA": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.47750000000000004,
+          "auroc_95ci_low": 0.28439849624060154,
+          "auroc_95ci_high": 0.6576249999999998,
+          "pr_auc": 0.5071430728056902,
+          "balanced_accuracy": 0.44999999999999996,
+          "sensitivity": 0.2,
+          "specificity": 0.7,
+          "brier_score": 0.3090963423811361,
+          "calibration_intercept": -0.016846081720107917,
+          "calibration_slope": -0.08488742797404751
+        }
+      },
+      "mean_untouched_3cohort_auroc": 0.5420370370370371
+    },
+    "P9_Mito_Ablation_No_P2": {
+      "n_features": 16,
+      "gse167186_older_only_oof": {
+        "n": 53,
+        "n_pos": 24,
+        "auroc": 0.7528735632183908,
+        "auroc_95ci_low": 0.6077027629233511,
+        "auroc_95ci_high": 0.8703260869565218,
+        "pr_auc": 0.7194089758246692,
+        "balanced_accuracy": 0.6673850574712643,
+        "sensitivity": 0.5416666666666666,
+        "specificity": 0.7931034482758621,
+        "brier_score": 0.20896200367736173,
+        "calibration_intercept": 0.014520530123283215,
+        "calibration_slope": 0.7677054130725636
+      },
+      "external_cohorts": {
+        "GSE111016_Singapore": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.4975,
+          "auroc_95ci_low": 0.3098095238095238,
+          "auroc_95ci_high": 0.6671142369991474,
+          "pr_auc": 0.5155792558654816,
+          "balanced_accuracy": 0.5,
+          "sensitivity": 0.45,
+          "specificity": 0.55,
+          "brier_score": 0.34573149230623007,
+          "calibration_intercept": 0.007171402320678057,
+          "calibration_slope": 0.02968579234361143
+        },
+        "GSE111006_Hertfordshire": {
+          "n": 40,
+          "n_pos": 4,
+          "auroc": 0.7013888888888888,
+          "auroc_95ci_low": 0.42200094831673773,
+          "auroc_95ci_high": 0.9743589743589745,
+          "pr_auc": 0.26916666666666667,
+          "balanced_accuracy": 0.6388888888888888,
+          "sensitivity": 0.75,
+          "specificity": 0.5277777777777778,
+          "brier_score": 0.28615733399230125,
+          "calibration_intercept": -2.331875689901889,
+          "calibration_slope": 0.4502056642157114
+        },
+        "GSE111010_Jamaica": {
+          "n": 39,
+          "n_pos": 9,
+          "auroc": 0.4962962962962963,
+          "auroc_95ci_low": 0.25472670250896057,
+          "auroc_95ci_high": 0.7234386973180075,
+          "pr_auc": 0.3528686346382761,
+          "balanced_accuracy": 0.43333333333333335,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.5333333333333333,
+          "brier_score": 0.3298084339243653,
+          "calibration_intercept": -1.2043398115413326,
+          "calibration_slope": -0.0015175335805678344
+        },
+        "GSE226151_StrictSarc_vs_HA": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.45749999999999996,
+          "auroc_95ci_low": 0.2911226275407188,
+          "auroc_95ci_high": 0.650576923076923,
+          "pr_auc": 0.5070352764184285,
+          "balanced_accuracy": 0.4,
+          "sensitivity": 0.35,
+          "specificity": 0.45,
+          "brier_score": 0.3485443331607744,
+          "calibration_intercept": -0.014107354749761769,
+          "calibration_slope": -0.05830495323100114
+        }
+      },
+      "mean_untouched_3cohort_auroc": 0.5517283950617283
+    },
+    "P10_Full_No_Composition_Sensitive": {
+      "n_features": 21,
+      "gse167186_older_only_oof": {
+        "n": 53,
+        "n_pos": 24,
+        "auroc": 0.8419540229885057,
+        "auroc_95ci_low": 0.7373611288197544,
+        "auroc_95ci_high": 0.9293343653250774,
+        "pr_auc": 0.8183327967374971,
+        "balanced_accuracy": 0.646551724137931,
+        "sensitivity": 0.5,
+        "specificity": 0.7931034482758621,
+        "brier_score": 0.1643537865699496,
+        "calibration_intercept": 0.2179328148232263,
+        "calibration_slope": 1.261704909350389
+      },
+      "external_cohorts": {
+        "GSE111016_Singapore": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.6625,
+          "auroc_95ci_low": 0.5057105654761904,
+          "auroc_95ci_high": 0.7975471880328218,
+          "pr_auc": 0.7187889332637517,
+          "balanced_accuracy": 0.575,
+          "sensitivity": 0.5,
+          "specificity": 0.65,
+          "brier_score": 0.27179471679833356,
+          "calibration_intercept": 0.10359723197140458,
+          "calibration_slope": 0.3322017130156983
+        },
+        "GSE111006_Hertfordshire": {
+          "n": 40,
+          "n_pos": 4,
+          "auroc": 0.5972222222222222,
+          "auroc_95ci_low": 0.29943100995732574,
+          "auroc_95ci_high": 0.9316974869606446,
+          "pr_auc": 0.3549955791335102,
+          "balanced_accuracy": 0.5555555555555556,
+          "sensitivity": 0.5,
+          "specificity": 0.6111111111111112,
+          "brier_score": 0.2573034573435273,
+          "calibration_intercept": -2.290635385379456,
+          "calibration_slope": 0.36371525667857263
+        },
+        "GSE111010_Jamaica": {
+          "n": 39,
+          "n_pos": 9,
+          "auroc": 0.4074074074074074,
+          "auroc_95ci_low": 0.19818965517241383,
+          "auroc_95ci_high": 0.6354629629629627,
+          "pr_auc": 0.2919416225867839,
+          "balanced_accuracy": 0.4,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.4666666666666667,
+          "brier_score": 0.36102629398094843,
+          "calibration_intercept": -1.2211201201718378,
+          "calibration_slope": -0.05247262990206384
+        },
+        "GSE226151_StrictSarc_vs_HA": {
+          "n": 40,
+          "n_pos": 20,
+          "auroc": 0.7474999999999999,
+          "auroc_95ci_low": 0.6125745950554135,
+          "auroc_95ci_high": 0.8848630952380953,
+          "pr_auc": 0.8047141547141548,
+          "balanced_accuracy": 0.7,
+          "sensitivity": 0.65,
+          "specificity": 0.75,
+          "brier_score": 0.20573553441494746,
+          "calibration_intercept": 0.18277044592868819,
+          "calibration_slope": 0.6051015602791707
+        }
+      },
+      "mean_untouched_3cohort_auroc": 0.5840432098765431
+    }
+  },
+  "paired_P2_vs_P5_P6_external": {
+    "GSE111016_Singapore": {
+      "P2_vs_P5": {
+        "delta_auroc_a_minus_b": 0.06750000000000012,
+        "ci_95_low": -0.13190476190476183,
+        "ci_95_high": 0.26647403108400536,
+        "p_boot_two_sided": 0.5
+      },
+      "P2_vs_P6": {
+        "delta_auroc_a_minus_b": 0.025000000000000022,
+        "ci_95_low": -0.17200520833333338,
+        "ci_95_high": 0.226235087719298,
+        "p_boot_two_sided": 0.788
+      }
+    },
+    "GSE111006_Hertfordshire": {
+      "P2_vs_P5": {
+        "delta_auroc_a_minus_b": -0.20833333333333331,
+        "ci_95_low": -0.47368421052631576,
+        "ci_95_high": 0.0,
+        "p_boot_two_sided": 0.06896551724137931
+      },
+      "P2_vs_P6": {
+        "delta_auroc_a_minus_b": -0.30555555555555564,
+        "ci_95_low": -0.5781798245614035,
+        "ci_95_high": -0.04439586645469,
+        "p_boot_two_sided": 0.04462474645030426
+      }
+    },
+    "GSE111010_Jamaica": {
+      "P2_vs_P5": {
+        "delta_auroc_a_minus_b": 0.06666666666666671,
+        "ci_95_low": -0.18386363636363634,
+        "ci_95_high": 0.3466056034482758,
+        "p_boot_two_sided": 0.72
+      },
+      "P2_vs_P6": {
+        "delta_auroc_a_minus_b": 0.11851851851851852,
+        "ci_95_low": -0.125,
+        "ci_95_high": 0.38865327380952386,
+        "p_boot_two_sided": 0.432
+      }
+    },
+    "GSE226151_StrictSarc_vs_HA": {
+      "P2_vs_P5": {
+        "delta_auroc_a_minus_b": 0.040000000000000036,
+        "ci_95_low": -0.1541979949874687,
+        "ci_95_high": 0.2249523809523809,
+        "p_boot_two_sided": 0.644
+      },
+      "P2_vs_P6": {
+        "delta_auroc_a_minus_b": 0.03750000000000009,
+        "ci_95_low": -0.14978131677350412,
+        "ci_95_high": 0.22807017543859648,
+        "p_boot_two_sided": 0.68
+      }
+    }
+  },
+  "leave_one_cohort_out_5cohorts": {
+    "P2_NAD_Mito": {
+      "per_holdout_auroc": {
+        "GSE167186_Older": 0.6120689655172413,
+        "GSE111016_Singapore": 0.6925,
+        "GSE111006_Hertfordshire": 0.4722222222222222,
+        "GSE111010_Jamaica": 0.45185185185185184,
+        "GSE226151_StrictSarc_vs_HA": 0.6825
+      },
+      "mean_loco_auroc": 0.5822286079182631
+    },
+    "P5_Full_24Modules": {
+      "per_holdout_auroc": {
+        "GSE167186_Older": 0.7600574712643678,
+        "GSE111016_Singapore": 0.6599999999999999,
+        "GSE111006_Hertfordshire": 0.6736111111111112,
+        "GSE111010_Jamaica": 0.3925925925925926,
+        "GSE226151_StrictSarc_vs_HA": 0.6174999999999999
+      },
+      "mean_loco_auroc": 0.6207522349936143
+    },
+    "P6_Full_24Modules_Plus_Controls": {
+      "per_holdout_auroc": {
+        "GSE167186_Older": 0.7198275862068965,
+        "GSE111016_Singapore": 0.655,
+        "GSE111006_Hertfordshire": 0.6527777777777778,
+        "GSE111010_Jamaica": 0.3851851851851852,
+        "GSE226151_StrictSarc_vs_HA": 0.615
+      },
+      "mean_loco_auroc": 0.6055581098339718
+    },
+    "P8_Fibre_Immune_Baseline": {
+      "per_holdout_auroc": {
+        "GSE167186_Older": 0.6724137931034483,
+        "GSE111016_Singapore": 0.4675,
+        "GSE111006_Hertfordshire": 0.5416666666666666,
+        "GSE111010_Jamaica": 0.5666666666666667,
+        "GSE226151_StrictSarc_vs_HA": 0.4525
+      },
+      "mean_loco_auroc": 0.5401494252873562
+    }
+  },
+  "table_csv": "tables/083FvK_P0_P10_4cohort_transfer.csv",
+  "bot_miss_witnesses": []
+}

@@ -1,0 +1,84 @@
+{
+  "study_id": "083HvC",
+  "title": "Glial Metabolic Coordination and Circadian Vulnerability",
+  "status": "COMPLETED_EMPIRICAL",
+  "enter_genomics_algorithms_used": [
+    "ALG-H01_diff_correlation",
+    "Cosinor_24h_Harmonic_FTest",
+    "BH_FDR"
+  ],
+  "dataset": "GSE261698 (Aged Astrocyte n=11, Aged Microglia n=11 across 6 Zeitgeber phases 8am-4am)",
+  "n_tests": 16,
+  "n_fdr_lt_0_05_astrocyte": 0,
+  "n_fdr_lt_0_05_microglia": 0,
+  "top_circadian_modules": [
+    {
+      "cell_type": "Aged_Astrocyte",
+      "module": "A08_Nuclear_Lamina",
+      "n_animals": 11,
+      "n_genes_matched": 10,
+      "circadian_amplitude_sd": 0.52975138,
+      "acrophase_hour": 1.25362007,
+      "partial_r2_circadian": 0.59035598,
+      "f_stat": 5.04400355,
+      "p_cosinor": 0.04399701,
+      "bh_fdr": 0.41927258
+    },
+    {
+      "cell_type": "Aged_Astrocyte",
+      "module": "H12_CIRCADIAN_COORDINATION",
+      "n_animals": 11,
+      "n_genes_matched": 14,
+      "circadian_amplitude_sd": 0.44851355,
+      "acrophase_hour": 21.16836801,
+      "partial_r2_circadian": 0.51072467,
+      "f_stat": 3.65343648,
+      "p_cosinor": 0.0819288,
+      "bh_fdr": 0.41927258
+    },
+    {
+      "cell_type": "Aged_Microglia",
+      "module": "A08_Nuclear_Lamina",
+      "n_animals": 11,
+      "n_genes_matched": 10,
+      "circadian_amplitude_sd": 0.34210508,
+      "acrophase_hour": 11.3701268,
+      "partial_r2_circadian": 0.47779361,
+      "f_stat": 3.20233084,
+      "p_cosinor": 0.10290765,
+      "bh_fdr": 0.41927258
+    },
+    {
+      "cell_type": "Aged_Microglia",
+      "module": "A16_OXPHOS",
+      "n_animals": 11,
+      "n_genes_matched": 10,
+      "circadian_amplitude_sd": 0.21871494,
+      "acrophase_hour": 15.0507521,
+      "partial_r2_circadian": 0.47504182,
+      "f_stat": 3.16719777,
+      "p_cosinor": 0.10481815,
+      "bh_fdr": 0.41927258
+    }
+  ],
+  "astro_vs_micro_OXPHOS_GSH_coupling": {
+    "r1": 0.5504913,
+    "r1_ci95": [
+      -0.07373191,
+      0.86479014
+    ],
+    "p1": 0.07929029,
+    "n1": 11,
+    "r2": -0.11231156,
+    "r2_ci95": [
+      -0.66723314,
+      0.522785
+    ],
+    "p2": 0.742327,
+    "n2": 11,
+    "delta_r": 0.66280285,
+    "z_diff": 1.46374669,
+    "p_diff": 0.14326317
+  },
+  "bot_miss": []
+}

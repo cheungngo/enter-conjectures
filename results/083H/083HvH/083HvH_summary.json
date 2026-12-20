@@ -1,0 +1,122 @@
+{
+  "study_id": "083HvH",
+  "title": "Organism-Wide Chromatin-Transcription Discordance",
+  "status": "COMPLETED_RNA_PROXY_WITH_STAGE2_ATAC_BOUNDARY",
+  "enter_genomics_algorithms_used": [
+    "ALG-H05_multimodal_concordance",
+    "Bootstrap_OLS_Age_Slopes",
+    "BH_FDR"
+  ],
+  "dataset": "GSE113957 (n=133 human fibroblast donors, ages 1-96 yr)",
+  "n_axes_tested": 8,
+  "axis_trajectories": [
+    {
+      "cohort": "GSE113957_Human_Fibroblasts",
+      "axis": "A08_Nuclear_Lamina",
+      "n_donors": 59,
+      "n_genes": 10,
+      "beta_rna_per_decade": -0.06741153,
+      "ci95_lo": -0.14075886,
+      "ci95_hi": 0.00466693,
+      "p_rna_age": 0.08067626,
+      "r_with_A29_young": 0.9031434,
+      "r_with_A29_old": 0.82584876,
+      "delta_r_chromatin_coupling": -0.07729464
+    },
+    {
+      "cohort": "GSE113957_Human_Fibroblasts",
+      "axis": "A16_OXPHOS",
+      "n_donors": 59,
+      "n_genes": 10,
+      "beta_rna_per_decade": -0.19822036,
+      "ci95_lo": -0.28268208,
+      "ci95_hi": -0.11545983,
+      "p_rna_age": 2.412e-05,
+      "r_with_A29_young": 0.5895847,
+      "r_with_A29_old": 0.6320114,
+      "delta_r_chromatin_coupling": 0.0424267
+    },
+    {
+      "cohort": "GSE113957_Human_Fibroblasts",
+      "axis": "A01_DNA_Repair_HR",
+      "n_donors": 59,
+      "n_genes": 10,
+      "beta_rna_per_decade": -0.07363679,
+      "ci95_lo": -0.18632074,
+      "ci95_hi": 0.03428522,
+      "p_rna_age": 0.18724247,
+      "r_with_A29_young": 0.89020584,
+      "r_with_A29_old": 0.96994889,
+      "delta_r_chromatin_coupling": 0.07974305
+    },
+    {
+      "cohort": "GSE113957_Human_Fibroblasts",
+      "axis": "A28_Cellular_Senescence",
+      "n_donors": 59,
+      "n_genes": 8,
+      "beta_rna_per_decade": 0.02673282,
+      "ci95_lo": -0.01311992,
+      "ci95_hi": 0.06405959,
+      "p_rna_age": 0.22045967,
+      "r_with_A29_young": -0.19516659,
+      "r_with_A29_old": 0.54985405,
+      "delta_r_chromatin_coupling": 0.74502064
+    },
+    {
+      "cohort": "GSE113957_Human_Fibroblasts",
+      "axis": "A19_Proteostasis_CCT",
+      "n_donors": 59,
+      "n_genes": 8,
+      "beta_rna_per_decade": -0.15349657,
+      "ci95_lo": -0.26141922,
+      "ci95_hi": -0.04356588,
+      "p_rna_age": 0.00833897,
+      "r_with_A29_young": 0.81892254,
+      "r_with_A29_old": 0.8653153,
+      "delta_r_chromatin_coupling": 0.04639276
+    },
+    {
+      "cohort": "GSE113957_Human_Fibroblasts",
+      "axis": "A22_Calcium_Handling",
+      "n_donors": 59,
+      "n_genes": 14,
+      "beta_rna_per_decade": -0.00120228,
+      "ci95_lo": -0.03778641,
+      "ci95_hi": 0.03594841,
+      "p_rna_age": 0.94939344,
+      "r_with_A29_young": -0.00327806,
+      "r_with_A29_old": 0.74505689,
+      "delta_r_chromatin_coupling": 0.74833495
+    },
+    {
+      "cohort": "GSE113957_Human_Fibroblasts",
+      "axis": "A29_Chromatin_Maintenance",
+      "n_donors": 59,
+      "n_genes": 12,
+      "beta_rna_per_decade": -0.06594393,
+      "ci95_lo": -0.16059646,
+      "ci95_hi": 0.03463179,
+      "p_rna_age": 0.15371838,
+      "r_with_A29_young": 1.0,
+      "r_with_A29_old": 1.0,
+      "delta_r_chromatin_coupling": 0.0
+    },
+    {
+      "cohort": "GSE113957_Human_Fibroblasts",
+      "axis": "H08_CHROMATIN_ARCHITECTURE",
+      "n_donors": 59,
+      "n_genes": 12,
+      "beta_rna_per_decade": -0.02104363,
+      "ci95_lo": -0.12099563,
+      "ci95_hi": 0.08650215,
+      "p_rna_age": 0.67451046,
+      "r_with_A29_young": 0.95667151,
+      "r_with_A29_old": 0.98885226,
+      "delta_r_chromatin_coupling": 0.03218075
+    }
+  ],
+  "interpretation_ceiling": "Transcriptional coupling with A29_Chromatin_Maintenance is a candidate regulatory buffering proxy, not direct scATAC peak accessibility.",
+  "bot_miss": [
+    "bot_MISS[PROCESSED_MATRIX_NOT_PUBLICLY_STAGED]"
+  ]
+}
