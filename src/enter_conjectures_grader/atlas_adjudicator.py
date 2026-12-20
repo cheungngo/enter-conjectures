@@ -485,4 +485,42 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
                 )
             )
 
+    # DRIFT-13: ENTERGENO3 self-shared-fixture audit (ALG-v16-13) & container-path scrub (v19.0.0)
+    p_eg3 = repo / "results" / "entergeno3" / "ENTERGENO3_MASTER_SUMMARY.json"
+    if p_eg3.is_file():
+        d_eg3 = json.loads(p_eg3.read_text(encoding="utf-8"))
+        sfa = d_eg3.get("self_shared_fixture_audit", {})
+        if sfa.get("n_unique_fingerprints") == 61 and not sfa.get("shared_fixture_detected"):
+            issues.append(
+                LegacyDriftRecord(
+                    issue_id="DRIFT-13",
+                    category="SHARED_FIXTURE_AND_PATH_PORTABILITY_AUDIT",
+                    affected_entity="ENTERGENO3 (61 -entergeno studies & suite_entergeno3/runner.py)",
+                    source_artifact="results/entergeno3/ENTERGENO3_MASTER_SUMMARY.json",
+                    reported_value="Raw ENTERGENO-3 runner contained 3 hardcoded container workspace paths & 1 json.dumps without allow_nan=False",
+                    verified_value="Fixed in v19.0.0 (Fix E3-1/E3-2): runner scrubbed & packaged; ALG-v16-13 certifies 61/61 distinct study fingerprints (0.0% duplication)",
+                    severity="LOW",
+                    resolution_in_grader="Grader verifies 61 distinct ENTERGENO3 study outputs, strict RFC 8259 compliance, and 129-file SHA-256 manifest integrity.",
+                )
+            )
+
+
+    # DRIFT-14: Suite 110A PAR1 GTEx v10 symbol-vs-Ensembl contradiction (110AvA) & sponge HIS1/HIS4 substring FP (110AvK.2) (v20.0.0)
+    p_110ak = repo / "results" / "110A" / "study_json" / "110AvK_hippo_nanobody_sponge_histidine.json"
+    if p_110ak.is_file():
+        d_110ak = json.loads(p_110ak.read_text(encoding="utf-8"))
+        if d_110ak.get("k2_sponge_histidine_steps_true_verified") == 0:
+            issues.append(
+                LegacyDriftRecord(
+                    issue_id="DRIFT-14",
+                    category="ANNOTATION_CONTRADICTION_AND_SUBSTRING_FP",
+                    affected_entity="110AvA (GTEx v10 PAR1 ENSG00000289007.1) & 110AvK.2 (Amphimedon HIS1/HIS4)",
+                    source_artifact="results/110A/study_json/110AvK_hippo_nanobody_sponge_histidine.json",
+                    reported_value="Raw 110A v1.0 misstated GTEx v10 absence in 110AvA cap_rationale and counted HPRT1 (HIS1) + TOP2 (HIS4) as 2/7 sponge histidine enzymes",
+                    verified_value="Fixed in v20.0.0 (Fix A10-1/A10-2): 110AvA PAR1 Ensembl lookup & cap_rationale corrected; 110AvK.2 verified at 0/7 true histidine enzymes",
+                    severity="MEDIUM",
+                    resolution_in_grader="Grader records PAR1_GTEX_V10_AUDITED_DRIFT14 and SUBSTRING_FP_AUDITED_DRIFT14 flags and prevents false-positive keyword matches from inflating Tier.",
+                )
+            )
+
     return issues

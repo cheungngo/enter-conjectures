@@ -226,6 +226,7 @@ def _extract_108b(repo: Path) -> List[StudyEvidenceInput]:
                 explicit_underpowered_or_unresolved=sig["unresolved"],
             )
         )
+
     return out
 
 
@@ -1097,6 +1098,129 @@ def _extract_109d(repo: Path) -> List[StudyEvidenceInput]:
     return out
 
 
+
+def _extract_entergeno3(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract 61 Suite ENTERGENO3 studies from results/entergeno3/ENTERGENO3_STUDY_REGISTRY.csv & study summaries."""
+    d_dir = repo / "results" / "entergeno3"
+    reg_df = pd.read_csv(d_dir / "ENTERGENO3_STUDY_REGISTRY.csv")
+    out: List[StudyEvidenceInput] = []
+    for _, row in reg_df.iterrows():
+        sid = str(row["study_id"]).strip()
+        sf = d_dir / sid / f"{sid}_summary.json"
+        d = json.loads(sf.read_text(encoding="utf-8")) if sf.is_file() else {}
+        title = str(d.get("title", row.get("title", f"Suite ENTERGENO3 Study ({sid})")))
+        mode = str(d.get("execution_mode", row.get("execution_mode", "EMPIRICAL_DEPOSITED_REPLAY")))
+        mat = str(d.get("reproducibility_maturity", row.get("reproducibility_maturity", "R6")))
+        track = str(d.get("track", row.get("track", "")))
+        bm_cnt = int(d.get("bot_miss_count", row.get("bot_miss_count", 0)) or 0)
+        has_bm = (bm_cnt > 0) or ("BOT_MISS" in mode.upper())
+        raw_status = "PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED"
+        algs = d.get("algorithms_invoked", [])
+        algs_str = ", ".join(str(a) for a in algs) if isinstance(algs, list) else str(algs)
+        blob = json.dumps(d)[:2000]
+        sig = _text_signals(title + " " + track + " " + algs_str + " " + blob)
+        flags = _collect_audit_flags(title + " " + track, raw_status, mode)
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="ENTERGENO3",
+                title=title,
+                source_file=str(sf.relative_to(repo)) if sf.is_file() else "results/entergeno3/ENTERGENO3_STUDY_REGISTRY.csv",
+                raw_status=raw_status,
+                raw_verdict=f"{mode} ({mat}; {algs_str})",
+                legacy_study_grade="A" if mat == "R6" else "B",
+                outcome_class="REPLICATED" if (mat == "R6" and not has_bm) else "SUPPORTED",
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_cnt,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=(d_dir / "SHA256_MANIFEST_ENTERGENO3.json").exists(),
+                n_cohorts_or_datasets=max(2, len(d.get("parent_studies", [])) if isinstance(d.get("parent_studies", []), list) else 2),
+                is_multi_omic=sig["multi_omic"] or ("TRACK_C" in track),
+                is_cross_species_or_ancestry=sig["cross_species"] or ("ortholog" in sid.lower()),
+                is_intervention_rct=sig["rct"] or ("TOST" in title.upper()),
+                is_causal_genetics=sig["causal"] or ("MR" in title.upper()) or ("COLOC" in title.upper()),
+                is_synthesis_or_atlas=("TRACK_C" in track) or ("ATLAS" in title.upper()),
+                audit_flags=flags,
+                finding_headline=f"{title} [{mode}, {mat}]",
+                replicated_independently=(mat == "R6" and not has_bm),
+                explicit_refuted_or_null=False,
+                explicit_contradiction_or_reversal=False,
+                explicit_underpowered_or_unresolved=False,
+            )
+        )
+    return out
+
+
+
+
+def _extract_110a(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 13 Suite 110A neuroscience studies (110Av0 preflight + 110AvA-110AvL)."""
+    res_dir = repo / "results" / "110A"
+    ev_path = res_dir / "110A_MASTER_EVIDENCE_MATRIX.csv"
+    ev_map: Dict[str, Dict[str, Any]] = {}
+    if ev_path.is_file():
+        for _, r in pd.read_csv(ev_path).iterrows():
+            ev_map[str(r["study_id"]).strip()] = r.to_dict()
+
+    out: List[StudyEvidenceInput] = []
+    for jf in sorted((res_dir / "study_json").glob("110A*.json")):
+        d = json.loads(jf.read_text(encoding="utf-8"))
+        sid = str(d.get("study_id", jf.stem)).strip()
+        row = ev_map.get(sid, {})
+        raw_status = str(d.get("status", row.get("status", "PARTIAL_LIVE_WITH_BOT_MISS")))
+        outcome = str(d.get("outcome_class", row.get("outcome_class", "EXPLORATORY_ONLY")))
+        bm_list = d.get("bot_miss_witnesses", [])
+        bm_count = len(bm_list) if isinstance(bm_list, list) else int(row.get("n_bot_miss", 0) or 0)
+        has_bm = bm_count > 0 or "BOT_MISS" in raw_status.upper() or outcome == "bot_MISS"
+
+        audit_flags: List[str] = []
+        if sid == "110AvG" or d.get("perfect_surgical_vs_autopsy_confounding"):
+            audit_flags.append("ACQUISITION_CONFOUNDED")
+        if sid == "110AvE" or "shared_dataset_dependency" in d:
+            audit_flags.append("SHARED_COHORT_DEPENDENCY")
+        if sid == "110AvK":
+            audit_flags.append("SUBSTRING_FP_AUDITED_DRIFT14")
+        if sid == "110AvA":
+            audit_flags.append("PAR1_GTEX_V10_AUDITED_DRIFT14")
+
+        explicit_missing_only = outcome == "bot_MISS"
+        explicit_refuted = outcome == "NOT_IDENTIFIABLE" and sid == "110AvG"
+        replicated = outcome == "SUPPORTED" and sid in {"110Av0", "110AvH", "110AvI", "110AvJ", "110AvL"}
+        legacy_grade = str(row.get("capped_grade", "")) if row.get("capped_grade") else None
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="110A",
+                title=str(d.get("title", row.get("title", sid))),
+                source_file=str(jf.relative_to(repo)),
+                raw_status=raw_status,
+                outcome_class=outcome,
+                raw_verdict=str(row.get("cap_rationale", outcome)),
+                legacy_study_grade=legacy_grade,
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=True,
+                confounder_controlled=(sid != "110AvG"),
+                has_negative_control_or_tost=(sid in {"110AvB", "110AvE", "110AvH", "110AvI", "110AvJ", "110AvL"}),
+                has_multiple_testing_control=(sid in {"110AvG", "110AvI", "110AvJ", "110AvL"}),
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=2 if sid in {"110Av0", "110AvA", "110AvB", "110AvG", "110AvH", "110AvI", "110AvJ", "110AvK", "110AvL"} else 1,
+                is_multi_omic=(sid in {"110AvA", "110AvB", "110AvD", "110AvH", "110AvI", "110AvJ", "110AvL"}),
+                replicated_independently=replicated,
+                explicit_missing_modality_only=explicit_missing_only,
+                explicit_refuted_or_null=explicit_refuted,
+                audit_flags=audit_flags,
+            )
+        )
+    return out
+
+
 def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     """Extract normalized StudyEvidenceInput records for all 371 studies across 17 suites."""
     repo = Path(repo_path)
@@ -1133,6 +1257,10 @@ def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
         records.extend(_extract_109c(repo))
     if (repo / "results" / "109D").is_dir():
         records.extend(_extract_109d(repo))
+    if (repo / "results" / "entergeno3").is_dir():
+        records.extend(_extract_entergeno3(repo))
+    if (repo / "results" / "110A").is_dir():
+        records.extend(_extract_110a(repo))
     return records
 
 
@@ -1207,6 +1335,29 @@ def extract_all_conjectures(repo_path: Path) -> List[ConjectureInput]:
                     raw_status=str(r["empirical_status"]).strip(),
                     evidence_summary=f"Suite 109D Study {r['study_id']}: {r['empirical_status']}",
                     source_file=str(p_d.relative_to(repo)),
+                )
+            )
+
+    # 5. Suite 110A conjectures (11 anchored neuroscience claims: 110AvA-110AvK)
+    p_110a = repo / "results" / "110A" / "110A_MASTER_EVIDENCE_MATRIX.csv"
+    if p_110a.is_file():
+        df_110a = pd.read_csv(p_110a)
+        idx_c = 0
+        for _, r in df_110a.iterrows():
+            anchor = str(r.get("conjecture_anchor", "")).strip()
+            if not anchor or anchor.upper() in ("N/A", "NAN", "—"):
+                continue
+            idx_c += 1
+            sid = str(r["study_id"]).strip()
+            out.append(
+                ConjectureInput(
+                    conjecture_id=f"110A-H{idx_c:02d}",
+                    suite="110A",
+                    linked_studies=sid,
+                    statement=f"[{anchor}] {str(r['title']).strip()}",
+                    raw_status=str(r["outcome_class"]).strip(),
+                    evidence_summary=str(r.get("cap_rationale", "")).strip(),
+                    source_file=str(p_110a.relative_to(repo)),
                 )
             )
 

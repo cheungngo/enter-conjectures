@@ -1,6 +1,6 @@
 """enter-conjectures-grader v2.0.0: Deterministic Study, Finding & Conjecture Grading Engine for Programme EC-2026 v16.0.0."""
 
-__version__ = "2.2.0"
+__version__ = "2.4.0"
 
 from .schemas import (
     AuditStatus,
