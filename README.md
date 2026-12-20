@@ -1,4 +1,365 @@
-# Programme EC-2026 (`cheungngo/enter-conjectures`) — v11.0.0
+# Programme EC-2026 (`cheungngo/enter-conjectures`) — v16.0.0
+
+> **Molecular Resilience Atlas 16.0 — 371 studies across 17 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`, `083D`, `ENTERGENO`, `CROSSWALK_ENTERGENO`, `108I`, `083E`, `083F`, `083G`, `083H`, `109A`, plus 12-study Suite `109B`)**  
+> **Governance**: ENTER-SIS 4.2 / 4.3 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `BAR_INCREMENT=0` · `bot_MISS != 0.0` · `PRIOR_STUDIES_PRESERVED=359`)  
+> **Release**: `v16.0.0` (upgraded from `v15.1.0` / 359 studies across 16 suites; incorporates the 12-study **Suite `109B`** [`109BvA`–`109BvL`] Comparative Cancer Genomics, HIV Host Immunogenomics & Molecular Resilience Atlas powered directly by `cheungngo/enter-genomics` [`enter_core`, `cgr_enter`, `enter_cell`], with 5 forensic upgrades `B1`–`B5` in [`docs/AUDIT_109B_v16.md`](docs/AUDIT_109B_v16.md), importable `src/enter_conjectures/suite_109b/` [6 modules], portable `notebooks/Programme_109B_12Studies.ipynb`, 6 300-DPI figures, 18/18 `PASS` ledgers (`L01`–`L18`), 20 hypotheses, 15 typed `bot_MISS` witnesses, 14 CSV tables, strict RFC 8259 JSON, resealed `results/109B/SHA256_MANIFEST_109B.json` [35 hashed files], and **132/132 `pytest` PASS** under both `python3` and `python3 -O`)
+
+## What's New in v16.0.0 — Suite `109B` (`109BvA`–`109BvL`, 12 Studies across 4 Tracks)
+
+### Forensic Audit & Pipeline Upgrades (`B1`–`B5`, see [`docs/AUDIT_109B_v16.md`](docs/AUDIT_109B_v16.md))
+
+| Fix ID | Target | Issue Identified in Raw Archive | v16.0.0 Upgraded Outcome |
+| :--- | :--- | :--- | :--- |
+| **B1** | `109B_MASTER_SUMMARY.json` & `109B_run_suite.py` | Key mismatch (`ledger_summary` vs `ledgers_L01_L18`, `figures` vs `figures_300dpi`, `primary_verdict` vs `outcome_class`/`evidence_grade`) left `ledger_summary={}`, `figures=[]`, and empty verdicts. | Repaired summary builder in `studies/109B_run_suite.py`, populated `109B_MASTER_SUMMARY.json` (18/18 PASS ledgers, 6 figures, all 12 study verdicts/grades), and resealed `SHA256_MANIFEST_109B.json` (35 files). |
+| **B2** | `src/enter_conjectures/suite_109b/` | Top-level `suite_109b` imports, unused `enter_mr`/`enter_spatial` imports in `core_109b.py`, and unconditional directory creation in `Paths109B.discover()`. | Packaged under `src/enter_conjectures/suite_109b/` (6 AST-verified modules) with relative imports, pruned unused imports, and repo-aware `Paths109B.discover(root=None, create_dirs=True)`. |
+| **B3** | `tests/test_suite_109b.py` | Bare `assert` statements silently stripped under `python3 -O`; lacked full 14-CSV and `109B_MASTER_SUMMARY.json` non-empty checks. | Rewrote all 8 tests using explicit `pytest.fail(...)`, strict RFC 8259 parsing, `B1` master summary checks, and 14-CSV validation (passing identically under `python3` and `python3 -O`). |
+| **B4** | `notebooks/Programme_109B_12Studies.ipynb` | Attached notebook hardcoded `/content/drive` & `MyDrive` in Cell 01, used bare `assert`s in Cells 03/05, unguarded `display()` in Cells 06/07, and 140 KB inline file-writing boilerplate. | Delivered portable, AST-verified `notebooks/Programme_109B_12Studies.ipynb` importing `enter_conjectures.suite_109b` with env-configurable Colab mount, guarded `display()`, and `RuntimeError` gates. |
+| **B5** | Repo Integration, CLI & Dual-Mode `pytest` | Standalone archive lacked `summary`/`verify` CLI modes, `docs/` archiving, and `v16.0.0` lockfile/metadata sync. | Built unified `studies/109B_run_suite.py` (`summary`/`verify`/`run`), archived `docs/Programme_109B_Master_Summary.md`, added `TestSuite109Bv16`, synced `v16.0.0` (371 studies across 17 suites), and verified 132/132 `pytest` under both `python3` and `python3 -O`. |
+
+### Complete 12-Study `109B` Empirical & Governance Ledger (`109BvA`–`109BvL`)
+
+| Study | Title | Status | Outcome Class | Grade |
+| :--- | :--- | :--- | :--- | :---: |
+| **`109BvA`** | MC38 Genomic Provenance & Immunotherapy Reproducibility Atlas | `PARTIAL_LIVE_WITH_BOT_MISS` | `CONFOUNDED` | **B** |
+| **`109BvB`** | Evolutionary BRCA1/BARD1 Architecture & Human Cancer Dependencies | `PARTIAL_LIVE_WITH_BOT_MISS` | `REPLICATED` | **A** |
+| **`109BvC`** | POLE Replication Fidelity, Hypermutation & Genomic Memory | `LIVE_COMPLETED` | `REPLICATED` | **A** |
+| **`109BvD`** | Natural PD-1 Loss & Human Immunotherapy Toxicity | `LIVE_COMPLETED` | `SUPPORTED` | **A** |
+| **`109BvE`** | HIV-Associated Host Immune-State & Epigenomic Heterogeneity | `PARTIAL_LIVE_WITH_BOT_MISS` | `SUPPORTED` | **A** |
+| **`109BvF`** | Evolutionary MHC-I Architecture & Human B2M-Associated Cancer Phenotypes | `LIVE_COMPLETED` | `REPLICATED` | **A** |
+| **`109BvG`** | ADAR1-Associated RNA Processing & Noncanonical Translation Evidence | `PARTIAL_LIVE_WITH_BOT_MISS` | `SUPPORTED` | **B** |
+| **`109BvH`** | HIV-Associated Epigenetic Aging & Molecular Maintenance | `LIVE_COMPLETED` | `SUPPORTED` | **A** |
+| **`109BvI`** | cXnorep39 Evolutionary Conservation & X-Linked Cancer Transcription | `PARTIAL_LIVE_WITH_BOT_MISS` | `REPLICATED` | **A** |
+| **`109BvJ`** | LINE-1/ERV Epigenetic Derepression & Cancer Cellular Heterogeneity | `LIVE_COMPLETED` | `CONFOUNDED` | **B** |
+| **`109BvK`** | Hippo Immunoglobulin Evolution & Natural Molecular-System Evidence Atlas | `PARTIAL_LIVE_WITH_BOT_MISS` | `DIRECTIONAL_ONLY` | **B** |
+| **`109BvL`** | Integrated Cancer × HIV Host Molecular Resilience Atlas | `LIVE_COMPLETED` | `REPLICATED` | **A** |
+
+### Suite `109B` Publication Figures (300 DPI)
+
+![Fig 01: 109BvA MC38 Provenance](results/109B/figures/fig01_109BvA_mc38_provenance.png)
+
+![Fig 02: 109BvBC BRCA1 & POLE Genomic Memory](results/109B/figures/fig02_109BvBC_brca1_pole_genomic_memory.png)
+
+![Fig 03: 109BvDEF Clinical Immunogenomics](results/109B/figures/fig03_109BvDEF_clinical_immunogenomics.png)
+
+![Fig 04: 109BvGH RNA & HIV Epigenetic Aging](results/109B/figures/fig04_109BvGH_rna_and_hiv_epigenetic_aging.png)
+
+![Fig 05: 109BvIJK cXnorep39, LINE1 & Hippo](results/109B/figures/fig05_109BvIJK_cxnorep39_line1_hippo.png)
+
+![Fig 06: 109BvL Integrated Evidence Atlas](results/109B/figures/fig06_109BvL_integrated_evidence_atlas.png)
+
+### Running Suite `109B` Verification & Tests
+
+```bash
+python3 studies/109B_run_suite.py summary
+python3 studies/109B_run_suite.py verify
+python3 -m pytest tests/test_suite_109b.py -v
+python3 -O -m pytest tests/test_suite_109b.py -v
+```
+
+See also the portable notebook [`notebooks/Programme_109B_12Studies.ipynb`](notebooks/Programme_109B_12Studies.ipynb), detailed master summary [`docs/Programme_109B_Master_Summary.md`](docs/Programme_109B_Master_Summary.md), and audit report [`docs/AUDIT_109B_v16.md`](docs/AUDIT_109B_v16.md).
+
+## Prior Release Documentation — v15.1.0 & Legacy Suites (359 Studies Preserved Untouched)
+
+### Programme EC-2026 (`cheungngo/enter-conjectures`) — v15.1.0
+
+> **Molecular Resilience Atlas 15.1 — 359 studies across 16 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`, `083D`, `ENTERGENO`, `CROSSWALK_ENTERGENO`, `108I`, `083E`, `083F`, `083G`, `083H`, plus 24-study Suite `109A`)**  
+> **Governance**: ENTER-SIS 4.3 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `BAR_INCREMENT=0` · `bot_MISS != 0.0` · `PRIOR_STUDIES_PRESERVED=335`)  
+> **Release**: `v15.1.0` (upgraded from `v14.0.0` / 335 studies across 15 suites; incorporates the 24-study **Suite `109A`** [`109AvA`–`109AvX`] Comparative Cancer Genomics, HIV Immunogenomics & Molecular Compensation program with 5 forensic upgrades `A1`–`A8` in [`docs/AUDIT_109A_v15.md`](docs/AUDIT_109A_v15.md), importable `src/enter_conjectures/suite_109a/` modules, portable `notebooks/Programme_109A_24Studies.ipynb`, 10 300-DPI figures, 12/12 `PASS` `ENTER-SIS 4.3` ledgers (`L33`–`L44`), 19 audited conjectures (`109-H01`–`109-H19`), strict RFC 8259 JSON, and resealed `results/109A/SHA256_MANIFEST_109A.json` [64 hashed files])
+
+## What's New in v15.1.0 — Suite `109A` (`109AvA`–`109AvX`, 24 Comparative Cancer, HIV & Molecular Compensation Studies across 8 Axes)
+
+### Forensic Audit & Pipeline Upgrades (`A1`–`A8`, see [`docs/AUDIT_109A_v15.md`](docs/AUDIT_109A_v15.md))
+
+| Fix ID | Target | Issue Identified in Raw Archive | v15.1.0 Upgraded Outcome |
+| :--- | :--- | :--- | :--- |
+| **A1** | `core_109a.py` & Notebook | Hardcoded `/content/drive` & `MyDrive` paths in `core_109a.py` and Notebook Cell 02; bare `assert` in Cell 20. | Scrubbed `/content/drive` & `MyDrive` paths; delivered portable, magic-free, AST-verified `notebooks/Programme_109A_24Studies.ipynb`. |
+| **A2** | `tests/test_suite_109a.py` | Bare `assert`s silently stripped under `python3 -O`; `imputed_as_zero` defaulted to `False`. | Rewrote all tests with explicit `pytest.fail(...)`, strict `allow_nan=False`, explicit witness-key validation, and full 28-CSV parseability checks. |
+| **A3** | `suite_109a/` & `fetch_api_caches_109a.py` | Top-level standalone imports; `Paths109A.discover()` unconditionally created cache dirs; `fetch_api_caches_109a.py` lacked `allow_nan=False`. | Packaged under `src/enter_conjectures/suite_109a/` (8 modules) with relative imports, repo-aware `Paths109A.discover(create_dirs=True)`, and strict `allow_nan=False`. |
+| **A4** | `studies/109A_run_suite.py`, Docs & Manifest | Runner lacked `summary`/`verify` modes; master summary was outside `docs/`. | Built unified `studies/109A_run_suite.py` (`summary`/`verify`/`run`), archived `docs/Programme_109A_Master_Summary.md`, resealed `SHA256_MANIFEST_109A.json` (64 files). |
+| **A5** | Repo Integration & Dual-Mode `pytest` | Standalone archive lacked `enter-conjectures` `v15.1.0` sync and repo-level tests. | Synced `v15.1.0` (359 studies across 16 suites), added `TestSuite109Av15`, and verified all tests under both `python3 -m pytest` and `python3 -O -m pytest`. |
+
+### Complete 24-Study `109A` Empirical & Governance Ledger (`109AvA`–`109AvX`)
+
+| Study | Title | Status | Outcome Class | `bot_MISS` | Primary Live Empirical Readout |
+| :--- | :--- | :--- | :--- | :---: | :--- |
+| **`109AvA`** | MC38 Genomic Provenance & Lineage Atlas | `PARTIAL_LIVE_WITH_BOT_MISS` | `PROVENANCE_CONFOUNDED` | 2 | 8 studies / 265 runs manifested; `GSE189469` median inter-sample `r = 0.994`. |
+| **`109AvB`** | MC38 Immunotherapy Response Re-Adjudication | `PARTIAL_LIVE_WITH_BOT_MISS` | `CONTEXT_DEPENDENT` | 1 | `GSE189469` anti-PD-1 vs CK immune `g = +2.65` (`p = 0.021`); `GSE273488` `n = 42`, `R^2 = 0.452`. |
+| **`109AvC`** | MC38 TME Reproducibility Atlas | `PARTIAL_LIVE_WITH_BOT_MISS` | `CONTEXT_DEPENDENT` | 1 | `GSE189469` Checkpoint Exhaustion `g = +2.60` (`FDR = 0.013`), CD8 Cytotoxic `g = +2.08` (`FDR = 0.024`). |
+| **`109AvD`** | Comparative Adjudication of Natural BRCA1 Loss | `PARTIAL_LIVE_WITH_BOT_MISS` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | 1 | *Pelobates fuscus* (`GCF_036172605.1`): `BRCA1=Absent, NBR1=Absent, BARD1=Retained`, 4/4 controls present. |
+| **`109AvE`** | BARD1 Retention & Evolutionary DNA-Repair | `PARTIAL_LIVE_WITH_BOT_MISS` | `EXPLORATORY_ONLY` | 1 | E1=2 (*Xenopus*), E2=1 (*P. fuscus*), E3=1 (*B. bufo*), E4=3 unannotated assemblies. |
+| **`109AvF`** | BRCA1-Associated Human Cancer Dependencies | `PARTIAL_LIVE_WITH_BOT_MISS` | `CONTEXT_DEPENDENT` | 1 | DepMap 24Q4 (2,105 models); TCGA BRCA vs OV lineage divergence (`POLQ` `I^2 = 80.7%`; OV `TP53BP1` `g = -1.24`, `FDR = 0.0024`). |
+| **`109AvG`** | Historical HRD Scars vs Contemporary Maintenance | `PARTIAL_LIVE_WITH_BOT_MISS` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | 1 | High-Scar / High-HR-RNA discordance: `56.1%` in OV (`n=295`) & `63.8%` in BRCA (`n=1,066`); `GSE252610` `n=14` HGSOC. |
+| **`109AvH`** | POLE Replication Fidelity vs MMR Hypermutation | `LIVE_COMPLETED` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | 0 | `POLE` vs MSI meta `log10(TMB)` `theta = +2.14` (`I^2 = 0%`) & MMR-repair RNA `theta = +1.15` (`z = 5.88`). |
+| **`109AvI`** | Hypermutation–Immune Composition Discordance | `LIVE_COMPLETED` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | 0 | TMB+MSI+FGA `R^2 = 16.2%` (UCEC) & `16.8%` (COADREAD); cold-hypermutated `22.5%` & `30.1%`. |
+| **`109AvJ`** | Evolutionary Adjudication of Natural PD-1 Loss | `PARTIAL_LIVE_WITH_BOT_MISS` | `INCONCLUSIVE` | 1 | *Manis javanica* RefSeq annotates `PDCD1` (`gene_id 118970805`, chr 12) + 5/5 other checkpoints. |
+| **`109AvK`** | Human Checkpoint Regulation & irAE Toxicity | `PARTIAL_LIVE_WITH_BOT_MISS` | `CONTEXT_DEPENDENT` | 1 | `GSE186143` (`n=66`): Severe vs Non-Severe irAE `g = +0.30` (`p = 0.247`); leukocyte adj `R^2 = 0.304`. |
+| **`109AvL`** | HIV-Associated Host Checkpoint & Immune Atlas | `LIVE_COMPLETED` | `CONTEXT_DEPENDENT` | 0 | `GSE157198` (`n=44`) + companion cohorts `GSE129872` (`n=32`), `GSE128296` (`n=32`), `GSE87620` (`n=93`). |
+| **`109AvM`** | Hummingbird Antigen-Presentation Gene-Loss Audit | `PARTIAL_LIVE_WITH_BOT_MISS` | `EXPLORATORY_ONLY` | 1 | *Calypte anna* (`GCF_003957555.1`): `B2M=True, CD8B=True`, while `CD8A/TAP1/TAP2/CD4=False`. |
+| **`109AvN`** | B2M Genomic vs Bulk-RNA Cancer Phenotypes | `LIVE_COMPLETED` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | 0 | 4-cancer meta (`SKCM/COADREAD/LUAD/UCEC`, `n=2,037`): Genomic-Damaging vs WT-Low-RNA immune discordance `theta = +1.79` (`z = 10.82`, `I^2 = 29.8%`). |
+| **`109AvO`** | Cancer–HIV–Aging Cross-Disease Immune States | `LIVE_COMPLETED` | `CONTEXT_DEPENDENT` | 0 | 12 genes meta-analyzed across HIV/Cancer/Aging; 11/12 (`91.7%`) retain direction after leukocyte adjustment (`CD274` unadj `FDR = 0.018`). |
+| **`109AvP`** | RNase L Noncanonical RNA Processing Audit | `PARTIAL_LIVE_WITH_BOT_MISS` | `CONTEXT_DEPENDENT` | 1 | `GSE244125` (`22,446` genes): RNase L vs RNase A `rho = 0.962`; `1.41%` shift `|log2FC| >= 2`. |
+| **`109AvQ`** | Noncanonical Translation vs Transcript Abundance | `PARTIAL_LIVE_WITH_BOT_MISS` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | 1 | Paired `GSE244125`/`GSE244176` (`13,171` genes): RNA explains `R^2 = 67.6%` of Ribo-seq (`rho = 0.832`); `32.4%` residual TE. |
+| **`109AvR`** | Cancer Immunopeptidomics & FDR Atlas | `PARTIAL_LIVE_WITH_BOT_MISS` | `EXPLORATORY_ONLY` | 1 | 3/3 PRIDE archives live-verified (`PXD019643`, `PXD024837`, `PXD020186`); raw mzML staged for Stage 2. |
+| **`109AvS`** | `cXnorep39` Evolutionary & Annotation Audit | `PARTIAL_LIVE_WITH_BOT_MISS` | `EXPLORATORY_ONLY` | 1 | Ensembl `ENSG00000235437` (`LINC01278`, chr X, `lncRNA`, 53 transcripts); `PRJEB59576` 132 primate species; zero direct protein. |
+| **`109AvT`** | X-Linked ERV (`LINC01278`) in Human Cancer | `PARTIAL_LIVE_WITH_BOT_MISS` | `CONTEXT_DEPENDENT` | 1 | 4-cancer TCGA meta: unadj F-vs-M `theta = +0.156` (`p = 0.118`) -> `XIST`+`FGA`-adj `theta = -0.091` (`p = 0.452`). |
+| **`109AvU`** | ERV Host-Transcript Audit in Public HIV Cohorts | `PARTIAL_LIVE_WITH_BOT_MISS` | `EXPLORATORY_ONLY` | 1 | `LINC01278` detected in `GSE157198` RNA-seq, absent in 0/3 microarrays; `cXnorep39` ORF unresolved in 4/4 matrices. |
+| **`109AvV`** | Hippo Heavy-Chain-Only Ig Architecture | `PARTIAL_LIVE_WITH_BOT_MISS` | `EXPLORATORY_ONLY` | 1 | 4 assemblies audited; PDB: 240 VHH, 18 IgNAR, 0 hippo Ig structures. |
+| **`109AvW`** | Natural Editor & Retroelement Evidence Atlas | `LIVE_COMPLETED` | `EXPLORATORY_ONLY` | 0 | 8 systems graded W0–W6 via live Europe PMC & PDB (2 W0, 1 W1, 2 W2, 2 W4, 1 W5). |
+| **`109AvX`** | Integrated Cancer & Immune Resilience Atlas | `LIVE_COMPLETED` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | 0 | 24 studies integrated, 12/12 Ledgers `L33`–`L44` PASS, 19 conjectures audited, 10 300-DPI figures, 64 SHA-256 files. |
+
+### Suite `109A` Publication Figures (300 DPI)
+
+![Fig 01: 109AvA MC38 Provenance Census](results/109A/figures/fig01_109AvA_mc38_provenance_census.png)
+
+![Fig 02: 109AvBC MC38 TME Effects](results/109A/figures/fig02_109AvBC_mc38_tme_effects.png)
+
+![Fig 03: 109AvDE Amphibian BRCA1/BARD1](results/109A/figures/fig03_109AvDE_amphibian_brca1_bard1.png)
+
+![Fig 04: 109AvF BRCA1 Dependencies](results/109A/figures/fig04_109AvF_brca1_dependencies.png)
+
+![Fig 05: 109AvG HRD Genomic Memory](results/109A/figures/fig05_109AvG_hrd_genomic_memory.png)
+
+![Fig 06: 109AvH POLE vs MMR Hypermutation](results/109A/figures/fig06_109AvH_pole_vs_mmr.png)
+
+![Fig 07: 109AvN B2M Genomic vs RNA Discordance](results/109A/figures/fig07_109AvN_b2m_discordance.png)
+
+![Fig 08: 109AvO Cross-Disease Meta-Analysis](results/109A/figures/fig08_109AvO_cross_disease_meta.png)
+
+![Fig 09: 109AvT LINC01278 Sex & Cancer](results/109A/figures/fig09_109AvT_linc01278_sex_cancer.png)
+
+![Fig 10: 109AvX Programme Evidence Atlas](results/109A/figures/fig10_109AvX_programme_evidence_atlas.png)
+
+### Running Suite `109A` Verification & Tests
+
+```bash
+python3 studies/109A_run_suite.py verify
+python3 studies/109A_run_suite.py hydrate-profile1  # 31 verified GEO/ENA/DepMap caches (atomic .part)
+python3 studies/109A_run_suite.py hydrate-stage2    # DepMap 24Q4 Chronos CRISPR + GSE136125/GSE244125
+python3 -m pytest tests/test_suite_109a.py -v
+python3 -O -m pytest tests/test_suite_109a.py -v
+```
+
+See also the portable notebook [`notebooks/Programme_109A_24Studies.ipynb`](notebooks/Programme_109A_24Studies.ipynb), detailed master summary [`docs/Programme_109A_Master_Summary.md`](docs/Programme_109A_Master_Summary.md), and audit report [`docs/AUDIT_109A_v15.md`](docs/AUDIT_109A_v15.md).
+
+## Prior Release Documentation — v14.0.0 & Legacy Suites (335 Studies Preserved Untouched)
+
+### Programme EC-2026 (`cheungngo/enter-conjectures`) — v14.0.0
+
+> **Molecular Resilience Atlas 14.0 — 335 studies across 15 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`, `083D`, `ENTERGENO`, `CROSSWALK_ENTERGENO`, `108I`, `083E`, `083F`, `083G`, plus 24-study Suite `083H`)**  
+> **Governance**: ENTER-SIS 4.3 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `BAR_INCREMENT=0` · `bot_MISS != 0.0` · `PRIOR_STUDIES_PRESERVED=311`)  
+> **Release**: `v14.0.0` (upgraded from `v13.0.0` / 311 studies across 14 suites; incorporates the 24-study **Suite `083H`** [`083HvA`–`083HvX`] Multilayer Molecular Resilience, Translational Integrity & Evolutionary Longevity program with 5 forensic upgrades `H1`–`H5` in [`docs/AUDIT_083H_v14.md`](docs/AUDIT_083H_v14.md), importable `src/enter_conjectures/suite_083h/` modules, portable `notebooks/Programme_083H_24Studies.ipynb`, 6 300-DPI figures, 32/32 `PASS` `ENTER-SIS 4.3` ledgers, 17 adjudicated conjectures `H01`–`H17`, strict RFC 8259 JSON, and resealed `results/083H/SHA256_MANIFEST_083H.json` [58 hashed files])
+
+## What's New in v14.0.0 — Suite `083H` (`083HvA`–`083HvX`, 24 Multilayer Molecular Resilience Studies across 8 Axes)
+
+### Forensic Audit & Pipeline Upgrades (`H1`–`H5`, see [`docs/AUDIT_083H_v14.md`](docs/AUDIT_083H_v14.md))
+
+| Fix ID | Target | Issue Identified in Raw Archive | v14.0.0 Upgraded Outcome |
+| :--- | :--- | :--- | :--- |
+| **H1** | `core_083h.py`, `083H_run_suite.py` & Notebook | Attached 220 KB notebook hardcoded `/content/drive`, `MyDrive`, `Dr Uccello`, and `/tmp/`; `core_083h.py` hardcoded `/tmp/` defaults. | Scrubbed all personal/Drive/`/tmp/` paths; delivered portable, magic-free, AST-verified `notebooks/Programme_083H_24Studies.ipynb`. |
+| **H2** | `083HvL` & `083HvU` CSVs | 1-byte `083HvL_evolutionary_tissue_allocation.csv` crashed `pd.read_csv()`; `083HvU` CSV had 2 unannotated all-`NaN` TOST columns. | Converted `083HvL` CSV to a parseable typed `bot_MISS` schema (`zero_imputed=False`) and annotated `083HvU` with `tost_status`. |
+| **H3** | `core_083h.py` & `tests/test_suite_083h.py` | Bare `assert`s silently stripped under `python3 -O`. | Replaced `core_083h.py` invariant `assert` with `RuntimeError`; rewrote `tests/test_suite_083h.py` with explicit `pytest.fail(...)` + CSV/JSON checks. |
+| **H4** | Packaging, CLI, Docs & Manifest | Standalone `src/suite_083h` layout; runner lacked `summary`/`verify` modes. | Packaged under `src/enter_conjectures/suite_083h/` (11 modules), built `studies/083H_run_suite.py`, archived `docs/Programme_083H_Master_Summary.md`, resealed `SHA256_MANIFEST_083H.json` (58 files). |
+| **H5** | Repo Integration & Dual-Mode `pytest` | Standalone archive lacked `enter-conjectures` `v14.0.0` sync and repo-level tests. | Synced `v14.0.0` (335 studies across 15 suites), added `TestSuite083Hv14`, and verified all tests under both `python3 -m pytest` and `python3 -O -m pytest`. |
+
+### Preregistered Conjecture Adjudication Ledger (`H01`–`H17` across `083HvA`–`083HvX`)
+
+| ID | Mechanism | Studies | Adjudication Verdict | Concise Empirical Basis |
+| :--- | :--- | :--- | :--- | :--- |
+| **`H01`** | Cellular redox coordination failure | `083HvA`, `083HvC` | `PARTIALLY_SUPPORTED_GLIAL` | Astrocyte OXPHOS-GSH CR2 slope `beta=+0.459` (`p=0.045`, `r=+0.550`) vs Microglia `r=-0.112` (`delta_r=0.663`, `p=0.143`) in `GSE261698` (`n=22`). |
+| **`H02`** | Neighborhood-dependent neuronal maintenance | `083HvB` | `STAGE2_GATED_EXPLORATORY_CEILING` | Zenodo `qRIBOmap` v5 (`23749992`) verified; exact 3v3 animal permutation floor `p_min = 2/C(6,3) = 0.10`. |
+| **`H03`** | Translational buffering failure | `083HvD` | `MIXED_CONSERVATIVE_UNDER_TOST` | `GSE123981` liver/kidney RNA+Ribo: 0/24 `Age x Ribo` `p<0.05` (top: kidney `A16_OXPHOS` `p=0.076`); all 24 `UNCERTAIN` under TOST. |
+| **`H04`** | Subcellular maintenance displacement | `083HvE` | `STAGE2_GATED` | 12 `H04` localization genes assayed in `GSE123981`; 9.3 GB 3D `qRIBOmap` AnnData staged in Stage-2 (`p_min=0.10`). |
+| **`H05`** | Multiprotein-complex production imbalance | `083HvF` | `PARTIALLY_SUPPORTED` | 1/30 subunit MAD dispersion tests reaches `p<0.05` (`GSE123981` kidney RNA `CCT_TRiC`, `beta=+0.0874/yr`, `p=0.00182`, `BH-FDR=0.0546`). |
+| **`H06`** | Regulatory-layer compensation | `083HvG` | `LEVEL3_TRIANGULATED` | Cross-cohort triangulation (`GSE139204`, `GSE171322`, `GSE123981`); `MSV000093798` raw phospho logged `bot_MISS`. |
+| **`H07`** | Chromatin accessibility buffering | `083HvH` | `RNA_PROXY_ONLY_STAGE2_ATAC` | `GSE113957` (`n=59`): `A16_OXPHOS` (`p=2.41e-5`) and `A19_CCT` (`p=0.0083`) decline with age; `EpiAge` scATAC & `PanSci` staged. |
+| **`H08`** | Nuclear architectural vulnerability | `083HvI` | `TESTED_COVARIATE_ADJUSTED` | Across `13,190` fibroblast genes (`GSE113957`), subtelomeric `<1 Mb` vs internal `>5 Mb` adjusted `p_slope=0.000376`, `p_var=0.00204`. |
+| **`H09`** | Senescence proliferation & inflammatory mimicry | `083HvJ` | `STRONGLY_SUPPORTED` | `A27` explains `84.2%` of `A28` variance in `GSE262856` (`91.5%` with `A26`); `GSE268487` Sen vs Qui `logFC` `rho=+0.583` (`66.8%` overlap). |
+| **`H10`** | Evolutionary conservation of maintenance coupling | `083HvK` | `EMPIRICALLY_TESTED_MAMMALIA` | Phylogenetic GLS across 8 `AnAge`-matched mammals (`GSE227359`): 1/6 interactions `p<0.05` (`A08 x A01 x log(MLS)`, `p=0.0317`, `FDR=0.190`). |
+| **`H11`** | Differential cellular maintenance allocation | `083HvL` | `TISSUE_CONTRAST_TESTED` | Brain-minus-Liver contrast audited across 3 paired mammals (`bot_MISS[LACA_EXPORT_NOT_VERIFIED]` for single-cell allocation). |
+| **`H12`** | Aging-longevity evolutionary opposition | `083HvM` | `EMPIRICALLY_QUANTIFIED` | Across `9,786` liver orthologues (`GSE123981` vs `GSE227359+AnAge`), `rho=+0.0619`; `3,788` genes in preserved/aging-sensitive quadrant (`A05`, `A08`, `A30`, `A01`). |
+| **`H13`** | Multi-signal genetic heterogeneity | `083HvN` | `PARTIALLY_SUPPORTED_H3_TRAPS` | 170 `108IvG` rows deduplicated to 74 unique loci; `19` distinct-linked `PP.H3>=0.5` traps (`0` `PP.H4>=0.8`); dense `1000G` SuSiE-RSS staged. |
+| **`H14`** | RNA-protein genetic disconnection | `083HvO` | `CATALOGUE_AND_API_VERIFIED` | Sun 2018 `QTS000035` verified in eQTL Catalogue R8 (758 datasets); live GTEx v8 API audited 8 flagship genes; `deCODE` logged `bot_MISS`. |
+| **`H15`** | Isoform-specific maintenance | `083HvP` | `SUPPORTED_FOR_SRL_AND_ISOFORMS` | GTEx v8: `SRL` `105` Muscle sQTLs vs `1` eQTL (`STIM1` `230` vs `5`); `GSE164471` ENST finds `2` `TFAM` isoform-usage aging switches (`p=0.040`/`0.048`). |
+| **`H16`** | Coordination-based resilience | `083HvV` | `EMPIRICALLY_DECOMPOSED` | Ledoit-Wolf pure coordination shift significant in **4/4 human cohorts** (`p<=0.0009`), reaching AUROC `0.989` vs `0.544` in `GSE167186` and `0.843` vs `0.533` in `GSE164471`. |
+| **`H17`** | Multiple reproducible resilience states | `083HvW` | `CONTINUOUS_LATENT_DIMENSIONS_PREFERRED` | GMM BIC optimal `K=4`, but K=2 bootstrap `ARI=0.375 +/- 0.334`; continuous PCA (`PC1=47.3%`) transports across `GSE242202` and `GSE164471`. |
+
+- **Additional Axis 6 & 7 Highlights (`083HvQ`–`083HvU`, `083HvX`)**: Zero-refit `Q4_Locked_MRSv2` reaches AUROC `0.696` (95% CI `[0.563, 0.819]`) in `GSE167186` sarcopenia (`n=76`) and `0.953` in `GSE242202` (`n=52`); human muscle RNA (`GSE164471`) vs proteome (`PXD011967`) correlates at `rho=+0.824` (`p=0.000530`, `083HvR`), while only `4/30` modules are blood-concordant (`083HvS`); `A19_Chaperonin_CCT` is the sole module concordantly elevated across human Metformin+RT (`+0.528 SD`, `p=0.0428`) and mouse Rapamycin (`+0.530 SD`, `p=0.0232`, `083HvU`).
+
+### Suite `083H` Publication Figures (300 DPI)
+
+![Fig 1: 083HvA/HvC Glial Redox & Circadian](results/083H/figures/Fig1_083HvA_HvC_Glial_Redox_Circadian.png)
+
+![Fig 2: 083HvD/HvF Translational Buffering & Stoichiometry](results/083H/figures/Fig2_083HvD_HvF_Translational_Buffering_Stoichiometry.png)
+
+![Fig 3: 083HvI/HvJ Subtelomeric & Senescence Specificity](results/083H/figures/Fig3_083HvI_HvJ_Subtelomeric_Senescence_Specificity.png)
+
+![Fig 4: 083HvM Evolutionary Aging-Longevity Opposition](results/083H/figures/Fig4_083HvM_Evolutionary_Aging_Longevity_Opposition.png)
+
+![Fig 5: 083HvQ/HvR Locked MRS v2 & RNA-Protein](results/083H/figures/Fig5_083HvQ_HvR_Locked_MRS_Validation_and_RNA_Protein.png)
+
+![Fig 6: 083HvV/HvW Coordination Breakdown & Latent States](results/083H/figures/Fig6_083HvV_HvW_Coordination_Breakdown_and_Latent_States.png)
+
+### Running Suite `083H` Verification & Tests
+
+```bash
+python3 studies/083H_run_suite.py verify
+python3 -m pytest tests/test_suite_083h.py -v
+python3 -O -m pytest tests/test_suite_083h.py -v
+```
+
+See also the portable notebook [`notebooks/Programme_083H_24Studies.ipynb`](notebooks/Programme_083H_24Studies.ipynb), detailed master summary [`docs/Programme_083H_Master_Summary.md`](docs/Programme_083H_Master_Summary.md), and audit report [`docs/AUDIT_083H_v14.md`](docs/AUDIT_083H_v14.md).
+
+## Prior Release Documentation — v13.0.0 & Legacy Suites (311 Studies Preserved Untouched)
+
+### Programme EC-2026 (`cheungngo/enter-conjectures`) — v13.0.0
+
+> **Molecular Resilience Atlas 13.0 — 311 studies across 14 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`, `083D`, `ENTERGENO`, `CROSSWALK_ENTERGENO`, `108I`, `083E`, `083F`, plus 20-study Suite `083G`)**  
+> **Governance**: ENTER-SIS 4.2 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `BAR_INCREMENT=0` · `bot_MISS != 0.0` · `PRIOR_STUDIES_PRESERVED=291`)  
+> **Release**: `v13.0.0` (upgraded from `v12.0.0` / 291 studies across 13 suites; incorporates the 20-study **Suite `083G`** [`083GvA`–`083GvT`] Dynamic Molecular Resilience Atlas with 5 forensic upgrades `G1`–`G5` in [`docs/AUDIT_083G_v13.md`](docs/AUDIT_083G_v13.md), importable `src/enter_conjectures/suite_083g/` modules, portable `notebooks/Programme_083G_20Studies.ipynb`, 10 300-DPI figures, 24/24 `PASS` governance ledgers (`L01`–`L24`), strict RFC 8259 JSON, and resealed `results/083G/SHA256_MANIFEST.json` [40 hashed files])
+
+## What's New in v13.0.0 — Suite `083G` (`083GvA`–`083GvT`, 20 Dynamic Molecular Resilience Atlas Studies)
+
+### Forensic Audit & Pipeline Upgrades (`G1`–`G5`, see [`docs/AUDIT_083G_v13.md`](docs/AUDIT_083G_v13.md))
+
+| Fix ID | Target | Issue Identified in Raw Archive | v13.0.0 Upgraded Outcome |
+| :--- | :--- | :--- | :--- |
+| **G1** | `tests/test_suite_083g.py` | Bare `assert`s stripped under `python3 -O`; checked wrong `bot_MISS` key (`imputed_as_zero` default `False` instead of `zero_imputed`). | Rewrote all 8 tests with explicit `pytest.fail(...)`, fixed strict `w.get("zero_imputed") is False` check, and enforced `allow_nan=False`. |
+| **G2** | `suite_083g/` & `Paths083G.discover()` | Standalone top-level imports broke repo packaging; `discover()` unconditionally created cache dirs during read-only imports. | Packaged under `src/enter_conjectures/suite_083g/` with relative imports and repo-aware `Paths083G.discover(create_dirs=True)`. |
+| **G3** | `083GvA_vT_Dynamic_Resilience_Atlas.ipynb` | Hardcoded `/content/drive` & `MyDrive` paths in Cell 02; bare `assert` in Cell 18. | Delivered portable, magic-free, AST-verified `notebooks/Programme_083G_20Studies.ipynb` (`python3` & `python3 -O` safe). |
+| **G4** | `studies/083G_run_suite.py`, Docs & Manifest | Runner lacked `summary`/`verify` modes; master results summary was outside `docs/`. | Built unified `studies/083G_run_suite.py` (`summary` / `verify` / `run`), added `docs/Programme_083G_Master_Results_Summary.md`, and resealed `SHA256_MANIFEST.json` (40 files). |
+| **G5** | Repo Integration & Dual-Mode `pytest` | Standalone archive lacked `enter-conjectures` lockfile sync and repo-level integration tests. | Synced `v13.0.0` (311 studies across 14 suites), added `TestSuite083Gv13`, and verified all tests under both `python3 -m pytest` and `python3 -O -m pytest`. |
+
+### Complete 20-Study `083G` Empirical & Governance Ledger (`083GvA`–`083GvT`)
+
+| Study | Status | Outcome Class | `bot_MISS` | Primary Scope & Core Live Finding |
+| :--- | :--- | :--- | :---: | :--- |
+| **`083GvA`** | `LIVE_COMPLETED` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | 0 | Repeated disuse memory (`GSE310344` $n=9 \times 4$ stages; `GSE224900` bed rest): $D_1$ vs $D_2$ $\rho=0.846$ ($p=1.91\times 10^-7$); $D_1$ vs bed rest $\rho=0.903$ ($p=1.63\times 10^-9$); no global attenuation ($D_2/D_1=1.068$). |
+| **`083GvB`** | `PARTIAL_LIVE_WITH_BOT_MISS` | `EXPLORATORY_ONLY` | 1 | `GSE310344` 32-module trajectory taxonomy: 12 Recurrent, 11 Indeterminate, 9 Reversible; `GSE310743` RRBS staged in Stage 2. |
+| **`083GvC`** | `LIVE_COMPLETED` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | 0 | Chronological vs PROOF biological aging (`GSE174106` $n=72$, age 79–83; `GSE226151` $n=60$; `GSE164471` $n=53$): $\rho=-0.634$ ($p=8.81\times 10^-4$); 3 modules FDR $<0.05$ in `GSE226151`. |
+| **`083GvD`** | `LIVE_COMPLETED` | `INCONCLUSIVE` | 0 | 5-cohort cross-population sarcopenia prediction (`P0`–`P10`): `P10_Dynamic_083GvA_Top8` achieves highest 4-cohort external AUROC (`0.684`, Brier `0.234`) & 5-cohort LOCO (`0.622`). |
+| **`083GvE`** | `LIVE_COMPLETED` | `CONTEXT_DEPENDENT` | 1 | Acute exercise (`GSE330697` $n=93$) vs chronic RT (`GSE157585` $n=24$ paired Placebo): chronic RT shifts `M10_Chaperonin` (`-0.485`, $p=1.0\times 10^-4$) & `M11_Calcium` (`-0.277`, $p=2.0\times 10^-4$). |
+| **`083GvF`** | `PARTIAL_LIVE_WITH_BOT_MISS` | `UNDERPOWERED` | 1 | `GSE330697` bulk compartment shifts null ($p>0.44$); staged `GSE214544` (3 paired donors) has minimum sign-flip floor $p=0.25$. |
+| **`083GvG`** | `PARTIAL_LIVE_WITH_BOT_MISS` | `UNDERPOWERED` | 1 | Epigenetic training memory power audit: `GSE151407` ($n=25$) floor $p=5.96\times 10^-8$, whereas `GSE268211` ($n=5$ paired) floor $p=0.0625$. |
+| **`083GvH`** | `PARTIAL_LIVE_WITH_BOT_MISS` | `EXPLORATORY_ONLY` | 1 | Prioritized top mRNA disuse targets (`M13_OXPHOS` $D_1=-1.024$, `M17_NRF2` $D_1=+0.891$); `GSE86037` miRNA staged. |
+| **`083GvI`** | `LIVE_COMPLETED` | `INCONCLUSIVE` | 1 | Live 3-way NMN $\times$ Time $\times$ Insulin clamp (`GSE157988`, $n=92$, 23 donors): 0/8 modules significant ($q_{\text{BH}}\ge 0.896$); `M13_OXPHOS` insulin DiD `-0.740` ($p=0.097$). |
+| **`083GvJ`** | `PARTIAL_LIVE_WITH_BOT_MISS` | `CONTEXT_DEPENDENT` | 1 | GTEx v8 ($n=17,382$) OXPHOS–GSH decomposition: between-tissue $r=0.184$ ($p=0.183$), within-tissue non-brain median $r=0.566$, brain median $r=0.893$, cross-brain donor $r=0.919$. |
+| **`083GvK`** | `PARTIAL_LIVE_WITH_BOT_MISS` | `CONFOUNDED` | 1 | 13 GTEx Brain regions ($n=2,642$): composition adjustment halves `M19_SenMayo` (`+0.097` $\to$ `+0.044`) while sharpening `M13_OXPHOS` (`-0.087` $\to$ `-0.111`) & `M16_GSH` (`-0.033` $\to$ `-0.071`). |
+| **`083GvL`** | `PARTIAL_LIVE_WITH_BOT_MISS` | `bot_MISS` | 1 | `GSE278420` $\binom{12}{6}=924$ space audited; GTEx 3-artery baseline ($n=1,335$) confirms age-associated `M19_SenMayo` increase across Aorta, Coronary, and Tibial arteries. |
+| **`083GvM`** | `PARTIAL_LIVE_WITH_BOT_MISS` | `bot_MISS` | 1 | Audited eQTL Catalogue Release 8 `QTS000015` (294 GTEx datasets; 12 arterial QTDs); EBI REST v2 `QTD000131` returned `HTTP 410`; GWAS staged. |
+| **`083GvN`** | `PARTIAL_LIVE_WITH_BOT_MISS` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | 1 | Track 2 5-cohort molecular transport completed live (`P10_Dynamic` `0.684`; Hertfordshire `0.708`, Jamaica `0.502`); Track 1 BBJ/GWAS Catalog staged. |
+| **`083GvO`** | `PARTIAL_LIVE_WITH_BOT_MISS` | `NON_IDENTIFIABLE` | 1 | DI–DP aging architecture (`prop_DI=0.349`, `prop_DP=0.651`); flagged Cholesky ordering non-identifiability pending Timmers 2022 GIP GWAS. |
+| **`083GvP`** | `PARTIAL_LIVE_WITH_BOT_MISS` | `CONFOUNDED` | 1 | Preregistered `P1` (`M01_DNA_Repair` in `GSE164471` $n=53$): raw $\beta=+0.069$ ($p=0.127$) attenuates to $+0.049$ ($p=0.147$) after `C02` adjustment. |
+| **`083GvQ`** | `PARTIAL_LIVE_WITH_BOT_MISS` | `EXPLORATORY_ONLY` | 1 | Corrected `GSE190756` (26-species comparative transcriptomics, staged); live `GSE227359` 8-mammal mass-adjusted liver regression (`11,096` orthologs): 532+/82- nominal MLS slopes. |
+| **`083GvR`** | `LIVE_COMPLETED` | `CONTEXT_DEPENDENT` | 0 | 8 strictly unpooled human trial contrasts across 24 frozen modules: largest shifts in `I2b_NMN_Insulin` ($L_2=1.887$) & `I2a_NMN_Basal` ($L_2=1.460$); highest concentration in `E_Chronic_RT` (`3.29`). |
+| **`083GvS`** | `LIVE_COMPLETED` | `CONTEXT_DEPENDENT` | 0 | Live OpenFDA FAERS primary-suspect & ClinicalTrials.gov v2 audit across 6 candidates; Dasatinib (`9,641`) & Sirolimus (`14,304`) flagged `REPORTING_SIGNAL_REQUIRES_REVIEW`. |
+| **`083GvT`** | `LIVE_COMPLETED` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | 0 | Unified $24\times 12$ Dynamic Molecular Resilience Atlas: SVD PC1 `45.8%` (top 5 `87.9%`), Shannon effective rank `5.585`; 24/24 ledgers PASS; 10 300-DPI figures. |
+
+### Suite `083G` Publication Figures (300 DPI)
+
+![Fig 01: 083GvA Repeated Disuse Trajectories](results/083G/figures/fig01_083GvA_repeated_disuse_trajectories.png)
+
+![Fig 02: 083GvB Recovery Memory Taxonomy](results/083G/figures/fig02_083GvB_recovery_memory_taxonomy.png)
+
+![Fig 03: 083GvC Chronological vs Biological Aging](results/083G/figures/fig03_083GvC_chronological_vs_biological_aging.png)
+
+![Fig 04: 083GvD Cross-Population Sarcopenia Transport](results/083G/figures/fig04_083GvD_cross_population_sarcopenia.png)
+
+![Fig 05: 083GvI NAD+ Metabolic State Interaction](results/083G/figures/fig05_083GvI_nad_metabolic_state_interaction.png)
+
+![Fig 06: 083GvJ Mitochondrial-Redox Coordination](results/083G/figures/fig06_083GvJ_mitochondrial_redox_coordination.png)
+
+![Fig 07: 083GvK Brain Composition Decomposition](results/083G/figures/fig07_083GvK_brain_composition_decomposition.png)
+
+![Fig 08: 083GvQ Evolutionary Conservation](results/083G/figures/fig08_083GvQ_evolutionary_conservation.png)
+
+![Fig 09: 083GvR Human Intervention Specificity](results/083G/figures/fig09_083GvR_human_intervention_specificity.png)
+
+![Fig 10: 083GvT 12-Vector Dynamic Resilience Atlas](results/083G/figures/fig10_083GvT_12vector_dynamic_resilience_atlas.png)
+
+### Running Suite `083G` Verification & Tests
+
+```bash
+python3 studies/083G_run_suite.py verify
+python3 -m pytest tests/test_suite_083g.py -v
+python3 -O -m pytest tests/test_suite_083g.py -v
+```
+
+See also the portable notebook [`notebooks/Programme_083G_20Studies.ipynb`](notebooks/Programme_083G_20Studies.ipynb), detailed master summary [`docs/Programme_083G_Master_Results_Summary.md`](docs/Programme_083G_Master_Results_Summary.md), and audit report [`docs/AUDIT_083G_v13.md`](docs/AUDIT_083G_v13.md).
+
+## Prior Release Documentation — v12.0.0 & Legacy Suites (291 Studies Preserved Untouched)
+
+### Programme EC-2026 (`cheungngo/enter-conjectures`) — v12.0.0
+
+> **Molecular Resilience Atlas 12.0 — 291 studies across 13 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`, `083D`, `ENTERGENO`, `CROSSWALK_ENTERGENO`, `108I`, `083E`, plus 20-study Suite `083F`)**  
+> **Governance**: ENTER-SIS 4.2 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `BAR_INCREMENT=0` · `bot_MISS != 0.0` · `PRIOR_STUDIES_PRESERVED=271`)  
+> **Release**: `v12.0.0` (upgraded from `v11.0.0` / 271 studies across 12 suites; incorporates the 20-study **Suite `083F`** [`083FvA`–`083FvT`] integrative longevity & cellular maintenance program with 5 forensic upgrades `F1`–`F5` in [`docs/AUDIT_083F_v12.md`](docs/AUDIT_083F_v12.md), importable `src/enter_conjectures/suite_083f/` modules, portable `notebooks/Programme_083F_20Studies.ipynb`, 7 300-DPI figures, 20/20 `PASS` governance ledgers (`L1`–`L20`), strict RFC 8259 JSON, and resealed `results/083F/SHA256_MANIFEST.json` [39 hashed files])
+
+## What's New in v12.0.0 — Suite `083F` (`083FvA`–`083FvT`, 20 Integrative Longevity & Cellular Maintenance Studies)
+
+### Forensic Audit & Pipeline Upgrades (`F1`–`F5`, see [`docs/AUDIT_083F_v12.md`](docs/AUDIT_083F_v12.md))
+
+| Fix ID | Target | Issue Identified in Raw Archive | v12.0.0 Upgraded Outcome |
+| :--- | :--- | :--- | :--- |
+| **F1** | `core_083f.py` & `test_suite_083f.py` | 4 `json.dumps` calls lacked `allow_nan=False`. | Enforced `allow_nan=False` everywhere; verified all 22 JSON files under `results/083F/` strictly under RFC 8259. |
+| **F2** | `suite_083f/` & `Paths083F.discover()` | Top-level standalone imports and hardcoded `results/083F_v2` path broke repo-native packaging. | Packaged cleanly under `src/enter_conjectures/suite_083f/` with relative imports and repo-aware `Paths083F.discover(create_dirs=True)`. |
+| **F3** | `083FvA_vT_Public_Longevity_Genomics_v2.ipynb` | Hardcoded `/content/drive` & `MyDrive` paths in Cells 1 & 3; bare `assert` in Cell 3. | Delivered portable, magic-free, AST-verified `notebooks/Programme_083F_20Studies.ipynb` (`python3` & `python3 -O` safe). |
+| **F4** | `studies/083F_run_suite.py`, Audit Doc & Manifest | Runner lacked `summary`/`verify` modes; `AUDIT_083F_v1_to_v2.md` had an unescaped `\t` in `\text{TE}`. | Built unified `studies/083F_run_suite.py` (`summary` / `verify` / `run`), fixed LaTeX escape, and resealed `SHA256_MANIFEST.json` (39 files). |
+| **F5** | Regression & Analytical Tests | Standalone `test_suite_083f.py` targeted `results/083F_v2`. | Integrated `tests/test_suite_083f.py` + `TestSuite083Fv12` into the repo test suite, passing identically under `python3 -m pytest` and `python3 -O -m pytest`. |
+
+### Complete 20-Study `083F` Empirical & Governance Ledger (`083FvA`–`083FvT`)
+
+| Study | Title | Status | Datasets | `bot_MISS` | Key Empirical Highlight |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| **`083FvA`** | SRL Isoform Usage, Calcium Handling (`M11`), Aging & RT | `LIVE_COMPLETED` | 4 | 1 | Live `GSE164471` (`n=53`): `SRL-201` 87.98%, `SRL-202` 7.25%, `SRL-203` 4.77% — no age-dependent isoform switching (`p > 0.51`). |
+| **`083FvB`** | DNA Repair & Replication Fidelity (`M01`–`M04`) | `LIVE_COMPLETED` | 5 | 0 | Live `GSE226189` skin fibroblasts (`n=82`) + `GSE227766` 3-contrast (`M01` Sen vs Quiescent = `-1.075`, `p = 0.0365`). |
+| **`083FvC`** | Immune Checkpoint Aging (`M12`) vs Infiltration (`C03`) | `PARTIAL_LIVE_WITH_BOT_MISS` | 2 | 1 | Sorted-cell EPIC/450K DNAm (`GSE184269`/`GSE59065`) strictly separated from RNA-seq transcriptomics. |
+| **`083FvD`** | Polyamine Metabolism, Hypusination & Translation | `LIVE_COMPLETED` | 4 | 1 | Live `GSE227766` RNA/Ribo-seq (`ODC1` $\Delta\log_2\text{TE}$ = `+0.477` IR-Sen vs Quiescent); mouse `GSE206202` isolated in Track B. |
+| **`083FvE`** | Flagship NAD+ Paradox: Human NR vs NMN TOST | `LIVE_COMPLETED` | 3 | 0 | `M13_OXPHOS` (`diff = -0.0345`, `p_tost(±0.35 SD) = 0.101`, `q_bh = 0.121`) strictly `INCONCLUSIVE`; 0/8 modules pass BH-FDR TOST at `±0.35 SD`. |
+| **`083FvF`** | Flagship MitoRNA Maintenance + OXPHOS `M0/M1/M2` | `LIVE_COMPLETED` | 2 | 1 | Joint `M0/M1/M2` donor-clustered modeling across `GSE164471` and GTEx v8 (`n = 17,382`). |
+| **`083FvG`** | CCT/TRiC Chaperonin 28-Pair Fisher-z Coordination | `LIVE_COMPLETED` | 3 | 0 | Donor bootstrap CIs, permutation test & LOSO across `GSE164471`, `GSE167186`, `GSE157585`. |
+| **`083FvH`** | Subtelomeric Enrichment & 1 Mb Hi-C Remodeling | `LIVE_COMPLETED` | 4 | 1 | Live `GSE133292` (3,114 bins): subtelomeric (`1–5 Mb`) median ICE contact `954.2` → `792.8` (`MWU p = 4.25e-9`). |
+| **`083FvI`** | 49-Tissue GTEx v8 (`n=17,382`) Maintenance Atlas | `LIVE_COMPLETED` | 1 | 0 | CR2 donor-clustered OLS + 95% prediction intervals + LOTO across all 49 GTEx v8 tissues. |
+| **`083FvJ`** | Muscle Calcium-Handling DNAm & Batch Confounding | `PARTIAL_LIVE_WITH_BOT_MISS` | 5 | 1 | Accession-batch confounding audit across `GSE268218`, `GSE114763`, `GSE162288`. |
+| **`083FvK`** | Leakage-Free Sarcopenia Prediction (`P0`–`P10`) | `LIVE_COMPLETED` | 6 | 0 | Reconciled `GSE167186` Older-Only (`n=53`; 4 unclassified excluded) + 4-cohort external transfer + 5-cohort LOCO (`P5 = 0.621` > `P6 = 0.606` > `P2 = 0.582`). |
+| **`083FvM`** | Amphibian `BRCA1`-`BARD1` Comparative Genomic Audit | `LIVE_COMPLETED` | 2 | 1 | Explicit evidence categories & annotation completeness audit across NCBI Datasets v2. |
+| **`083FvN`** | Mammalian Comparative Longevity PGLS (8 Species) | `LIVE_COMPLETED` | 4 | 1 | TimeTree Brownian `V` + `log10(BodyMass)` across 11,096 liver orthologs: nominal hits `936` → `394`, `0` surviving BH-FDR `< 0.05`. |
+| **`083FvO`** | `7q22.3` (`CCDC71L`/`PRKAR2B`) Arterial eQTL/sQTL | `PARTIAL_LIVE_WITH_BOT_MISS` | 2 | 1 | eQTL Catalogue Release 8 audit + `enter_mr` Wald ratio / Fieller / Anderson–Rubin tests. |
+| **`083FvP`** | Neurovascular, Synaptic & Astrocytic Cortical Aging | `PARTIAL_LIVE_WITH_BOT_MISS` | 1 | 1 | 13 GTEx v8 brain regions (`n = 2,642`) via CR2 donor-clustered OLS; `GSE243292` donor-overlap tracked. |
+| **`083FvQ`** | Context-Specific Human Metformin & Organ-Chip | `LIVE_COMPLETED` | 4 | 0 | Separated MILES, MASTERS, Bed-Rest & 7d Recovery estimands; `GSE330098` organ-chip isolated from human clinical inference. |
+| **`083FvR`** | Preclinical Mouse D+Q (`GSE315257`) Non-Extrapolation | `PARTIAL_LIVE_WITH_BOT_MISS` | 1 | 1 | LOOM/TAR format audit & explicit human non-extrapolation guard. |
+| **`083FvS`** | Human Arterial Quercetin RCT (`GSE278420`) & GTEx | `LIVE_COMPLETED` | 2 | 0 | Live CABG RCT (`n=12`, 92,244 cells, exact $\binom{12}{6} = 924$ randomization): `M19` `p=0.381`, `M20` `p=0.0498` (`q=0.149`), `M21` `p=0.799`; GTEx 3-artery `n=1,335` reconciled. |
+| **`083FvT`** | 10-Vector Muscle Resilience Geometry & SVD | `LIVE_COMPLETED` | 11 | 0 | 10 separated vectors (`A, S, E, D, R, I1–I5`) across 11 cohorts; SVD effective dimensionality = `2.997` (core 5) / `4.174` (full 10). |
+| **`083FvL`** | Integrative Evidence Atlas & 20-Ledger Audit | `LIVE_COMPLETED` | 32 | 0 | **20/20 ledgers PASS (`L1`–`L20`)**, `0` L20 violations, 7 300-DPI figures, `39` SHA-256 hashed files. |
+
+### Suite `083F` Publication Figures (300 DPI)
+
+![Fig 1: 083FvE NAD+ Paradox NR vs NMN](results/083F/figures/fig1_083FvE_nad_paradox_nr_nmn.png)
+
+![Fig 2: 083FvF MitoRNA + OXPHOS Joint M0/M1/M2](results/083F/figures/fig2_083FvF_mitorna_oxphos_m0_m1_m2.png)
+
+![Fig 3: 083FvI GTEx v8 49-Tissue Maintenance Heatmap](results/083F/figures/fig3_083FvI_gtex_49tissue_heatmap.png)
+
+![Fig 4: 083FvG CCT/TRiC Coordination](results/083F/figures/fig4_083FvG_cct_tric_coordination.png)
+
+![Fig 5: 083FvK Nested CV & 4-Cohort Transfer](results/083F/figures/fig5_083FvK_nested_cv_transfer.png)
+
+![Fig 6: 083FvT 10-Vector Resilience Orthogonality](results/083F/figures/fig6_083FvT_5vector_resilience_orthogonality.png)
+
+![Fig 7: 083FvS Quercetin Exact 924 Randomization](results/083F/figures/fig7_083FvS_quercetin_exact_randomization.png)
+
+### Running Suite `083F` Verification & Tests
+
+```bash
+python3 studies/083F_run_suite.py verify
+python3 -m pytest tests/test_suite_083f.py -v
+python3 -O -m pytest tests/test_suite_083f.py -v
+```
+
+See also the portable notebook [`notebooks/Programme_083F_20Studies.ipynb`](notebooks/Programme_083F_20Studies.ipynb) and full audit report [`docs/AUDIT_083F_v12.md`](docs/AUDIT_083F_v12.md).
+
+## Prior Release Documentation — v11.0.0 & Legacy Suites (271 Studies Preserved Untouched)
+
+### Programme EC-2026 (`cheungngo/enter-conjectures`) — v11.0.0
 
 > **Molecular Resilience Atlas 11.0 — 271 studies across 12 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`, `083D`, `ENTERGENO`, `CROSSWALK_ENTERGENO`, `108I`, plus 12-study Suite `083E`)**  
 > **Governance**: ENTER-SIS 4.2 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `BAR_INCREMENT=0` · `bot_MISS != 0.0` · `PRIOR_STUDIES_PRESERVED=259`)  
@@ -383,7 +744,7 @@ python3 studies/083D_run_suite.py test
 | **G3** | `108GvS` | Raw pooled LOCO-CV OOF AUC collapsed (`0.350` All-7, `0.213` A16+ATP) due to cross-cohort base-rate Simpson's paradox (UK 10.0%, Jamaica 23.1%, Singapore 50.0%). | Added exact `sarcopenia_status` labels + **within-cohort z-calibrated logit pooling**: **`A08_Lamina_Only`** jumps from `0.369` raw → **`0.610` calibrated pooled** (`mean_cohort_auc = 0.638`: UK `0.722`, Singapore `0.623`, Jamaica `0.570`), while `A16_OXPHOS_Only` remains weak (`0.371` calibrated) due to ancestry-divergent directionality. |
 | **G4** | `108G_MASTER_SUMMARY.md` | Non-raw Python strings emitted literal `<TAB>` characters in LaTeX (`\times`, `\text`, `\to`). | Repaired all corrupted LaTeX escapes with zero literal `<TAB>` characters remaining. |
 | **G5** | 9 `108Gv*.json` + Manifest | 200+ non-standard bare `NaN` tokens (invalid RFC 8259 JSON). | Sanitized all 22 JSONs with `allow_nan=False` (`NaN` → `null`) and regenerated `SHA256_MANIFEST_108G.json` (55 hashed files). |
-| **G6** | `suite_108g/` & Notebook | Hardcoded `/tmp/suite_108g`, `/tmp/enter-conjectures`, `/working_dir/` paths + `%%writefile`/`!pip` notebook magics. | Refactored into portable `src/enter_conjectures/suite_108g/` (7 modules), `studies/108G_run_suite.py`, and clean compilable `notebooks/Programme_108G_20Studies.ipynb`. |
+| **G6** | `suite_108g/` & Notebook | Hardcoded `/tmp/suite_108g`, `/tmp/enter-conjectures`, `/working_dir/` paths + `%%writefile`/`!pip` notebook magics. | Refactored into portable `src/enter_conjectures/suite_108g/` (8 modules), `studies/108G_run_suite.py`, and clean compilable `notebooks/Programme_108G_20Studies.ipynb`. |
 
 ### Suite `108G` Publication Figures
 
@@ -498,7 +859,7 @@ python3 studies/108G_run_suite.py
 | **108HvU** | In GSE268486 25 kb Hi-C CALDER2 maps, 1–5 Mb subtelomeric bins show OR=0.615 (p=3.86e-28) for A/B compartment switching in Sen vs Pro (A->B OR=0.831, p=0.0698), compared to OR=0.820 in Qui vs Pro; total Juicer loops: Pro=9438, Qui=7060, Sen=17018. |
 | **108HvV** | In GSE143704 muscle scRNA-seq, Immune_Checkpoints localize overwhelmingly to Immune_Infiltrate (mean log2=0.141 vs Myogenic_Myofiber=0.011), confirming bulk muscle checkpoint ageing signals reflect immune infiltration; in pure CD4+ T cells (GSE65515, 90y vs 40y), intrinsic checkpoint shift is g=0.42 (p=0.568). |
 | **108HvW** | Across 15 shared Ca-handling proteins/transcripts (PXD011967 vs GSE164471), protein-RNA ageing concordance r=0.618 (p=0.0141, sign concordance=80.0%, mean prot r=-0.020, mean RNA r=-0.002). |
-| **108HvX** | Across n=10 exact longitudinal human fibroblast donor pairs (GSE51518, 2^10=1024 exact sign-flip permutations), 0/7 modules reach exact p<0.05 (none), and 0/7 match cross-sectional GSE113957 ageing direction. |
+| **108HvX** | Across n=10 exact longitudinal human fibroblast donor pairs (GSE51518, 2^10=1024 exact sign-flip permutations), 0/8 modules reach exact p<0.05 (none), and 0/7 match cross-sectional GSE113957 ageing direction. |
 | **108HvY** | Live Open Targets v4 GraphQL query across 36 targets: A16 OXPHOS has 9/10 SM-tractable targets (7 clinical candidates), A28 Polyamine has 8/8 SM-tractable (2 clinical candidates, e.g. eflornithine/ODC1), A08 Lamina has 4/10 SM-tractable (0 candidates), vs CCT Grade D neg ctrl (0 clinical candidates). |
 | **108HvZ** | Live audit of GSE134355 (Human Cell Landscape, 141 libraries: 80 adult, 48 fetal; adult numeric age range=[21.0, 66.0]) confirms single-donor-per-tissue design lacking replicated young-vs-old donor strata per tissue; logged as explicit bot_MISS under DONOR_LEVEL_INFERENCE=true. |
 

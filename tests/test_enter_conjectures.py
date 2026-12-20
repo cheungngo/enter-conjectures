@@ -346,8 +346,8 @@ class TestSuite108EvV4(unittest.TestCase):
 
     def test_v4_01_version_and_suites_registry(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "11.0.0")
-        self.assertEqual(enter_conjectures.__suites__, ("108B", "108Cv", "108Dv", "108F", "108Ev", "108Hv", "108G", "083D", "ENTERGENO", "CROSSWALK_ENTERGENO", "108I", "083E"))
+        self.assertEqual(enter_conjectures.__version__, "16.0.0")
+        self.assertEqual(enter_conjectures.__suites__, ("108B", "108Cv", "108Dv", "108F", "108Ev", "108Hv", "108G", "083D", "ENTERGENO", "CROSSWALK_ENTERGENO", "108I", "083E", "083F", "083G", "083H", "109A", "109B"))
 
     def test_v4_02_cli_summary_runs_cleanly(self):
         import subprocess
@@ -431,9 +431,9 @@ class TestSuite108HvV5(unittest.TestCase):
 
     def test_v5_01_version_and_26_study_artifacts(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "11.0.0")
+        self.assertEqual(enter_conjectures.__version__, "16.0.0")
         pp = (self.ROOT / "pyproject.toml").read_text()
-        self.assertIn('version = "11.0.0"', pp)
+        self.assertIn('version = "16.0.0"', pp)
         summary = json.loads((self.RES_108HV / "MASTER_SUMMARY_108Hv.json").read_text())
         self.assertEqual(summary["n_studies_executed"], 26)
         self.assertEqual(summary["governance"], "ENTER-SIS 4.2")
@@ -499,10 +499,10 @@ class TestSuite108Gv6(unittest.TestCase):
 
     def test_v6_01_version_strict_json_and_20_study_artifacts(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "11.0.0")
+        self.assertEqual(enter_conjectures.__version__, "16.0.0")
         self.assertIn("108G", enter_conjectures.__suites__)
         pp = (self.ROOT / "pyproject.toml").read_text()
-        self.assertIn('version = "11.0.0"', pp)
+        self.assertIn('version = "16.0.0"', pp)
         for c in range(ord("A"), ord("T") + 1):
             sid = f"108Gv{chr(c)}"
             jp = self.RES_108G / f"{sid}_summary.json"
@@ -582,10 +582,10 @@ class TestSuite083Dv7(unittest.TestCase):
 
     def test_v7_01_version_strict_json_and_manifest(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "11.0.0")
+        self.assertEqual(enter_conjectures.__version__, "16.0.0")
         self.assertIn("083D", enter_conjectures.__suites__)
         pp = (self.ROOT / "pyproject.toml").read_text()
-        self.assertIn('version = "11.0.0"', pp)
+        self.assertIn('version = "16.0.0"', pp)
         # Fix D1: Every JSON in results/083D is strict RFC 8259 (no bare NaN/Infinity)
         jfiles = list(self.RES_083D.rglob("*.json"))
         self.assertGreaterEqual(len(jfiles), 6)
@@ -679,7 +679,7 @@ class TestEnterGenoV8(unittest.TestCase):
         self.assertGreaterEqual(manifest["n_files"], 40)
         lock = json.loads((self.ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
         self.assertIn(lock["enter_genomics_version"], ("0.5.0", "0.6.0"))
-        self.assertIn(lock["enter_conjectures_version"], ("8.0.0", "9.0.0", "10.0.0", "11.0.0"))
+        self.assertIn(lock["enter_conjectures_version"], ("8.0.0", "9.0.0", "10.0.0", "11.0.0", "12.0.0", "13.0.0", "14.0.0", "16.0.0"))
         readme = (self.ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn("Molecular Resilience Atlas 8.0", readme)
         self.assertIn("180 studies across 9 suites", readme)
@@ -741,7 +741,7 @@ class TestCrosswalkEnterGenoV9(unittest.TestCase):
 
         lock = json.loads((self.ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
         self.assertEqual(lock["enter_genomics_version"], "0.6.0")
-        self.assertIn(lock["enter_conjectures_version"], ("9.0.0", "10.0.0", "11.0.0"))
+        self.assertIn(lock["enter_conjectures_version"], ("9.0.0", "10.0.0", "11.0.0", "12.0.0", "13.0.0", "14.0.0", "16.0.0"))
 
         readme = (self.ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn("Molecular Resilience Atlas 9.0", readme)
@@ -881,5 +881,300 @@ class TestSuite083Ev11(unittest.TestCase):
         self.assertTrue((self.ROOT / "docs" / "AUDIT_083E_v11.md").exists())
 
 
+
+
+class TestSuite083Fv12(unittest.TestCase):
+    """v12.0.0 Suite 083F incorporation and forensic upgrades (F1-F5) verification."""
+
+    ROOT = Path(__file__).resolve().parents[1]
+    RES_083F = ROOT / "results" / "083F"
+
+    def test_v12_01_fix_f1_f2_package_compiles_and_paths_discover(self):
+        pkg = self.ROOT / "src" / "enter_conjectures" / "suite_083f"
+        scripts = sorted(pkg.glob("*.py"))
+        self.assertEqual(len(scripts), 5)
+        for py in scripts:
+            code = py.read_text(encoding="utf-8")
+            compile(code, py.name, "exec")
+            self.assertNotIn("/content/drive", code)
+            self.assertNotIn("Dr Uccello", code)
+        from enter_conjectures.suite_083f.core_083f import Paths083F
+        p = Paths083F.discover(create_dirs=False)
+        self.assertEqual(p.out_dir.resolve(), self.RES_083F.resolve())
+
+    def test_v12_02_fix_f3_portable_notebook_ast_and_zero_hardcoded_paths(self):
+        nb = json.loads((self.ROOT / "notebooks" / "Programme_083F_20Studies.ipynb").read_text(encoding="utf-8"))
+        for i, c in enumerate(nb["cells"]):
+            if c["cell_type"] == "code":
+                src = "".join(c["source"])
+                compile(src, f"083f_cell_{i}.py", "exec")
+                self.assertNotIn("/content/drive", src)
+                self.assertNotIn("MyDrive", src)
+                self.assertNotIn("/working_dir/", src)
+                self.assertNotIn("assert ", src)
+
+    def test_v12_03_fix_f4_f5_cli_lock_readme_figures_and_audit_doc(self):
+        import subprocess
+        proc = subprocess.run(
+            [sys.executable, str(self.ROOT / "studies" / "083F_run_suite.py"), "verify"],
+            capture_output=True, text=True, check=True,
+        )
+        self.assertIn("Suite 083F v12.0.0", proc.stdout)
+        self.assertIn("verified cleanly", proc.stdout)
+
+        lock = json.loads((self.ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
+        self.assertIn(lock["enter_conjectures_version"], ("12.0.0", "13.0.0", "14.0.0", "16.0.0"))
+        self.assertGreaterEqual(lock["total_studies"], 291)
+        self.assertEqual(lock["suite_083F_studies_added"], 20)
+
+        readme = (self.ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("Molecular Resilience Atlas 12.0", readme)
+        self.assertIn("291 studies across 13 suites", readme)
+        for fig in (
+            "results/083F/figures/fig1_083FvE_nad_paradox_nr_nmn.png",
+            "results/083F/figures/fig2_083FvF_mitorna_oxphos_m0_m1_m2.png",
+            "results/083F/figures/fig3_083FvI_gtex_49tissue_heatmap.png",
+            "results/083F/figures/fig4_083FvG_cct_tric_coordination.png",
+            "results/083F/figures/fig5_083FvK_nested_cv_transfer.png",
+            "results/083F/figures/fig6_083FvT_5vector_resilience_orthogonality.png",
+            "results/083F/figures/fig7_083FvS_quercetin_exact_randomization.png",
+        ):
+            self.assertIn(fig, readme)
+            self.assertTrue((self.ROOT / fig).exists())
+        self.assertTrue((self.ROOT / "docs" / "AUDIT_083F_v12.md").exists())
+
+
+
+
+class TestSuite083Gv13(unittest.TestCase):
+    """v13.0.0 Suite 083G incorporation and forensic upgrades (G1-G5) verification."""
+
+    ROOT = Path(__file__).resolve().parents[1]
+    RES_083G = ROOT / "results" / "083G"
+
+    def test_v13_01_fix_g1_g2_package_compiles_and_paths_discover(self):
+        pkg = self.ROOT / "src" / "enter_conjectures" / "suite_083g"
+        scripts = sorted(pkg.glob("*.py"))
+        self.assertEqual(len(scripts), 5)
+        for py in scripts:
+            code = py.read_text(encoding="utf-8")
+            compile(code, py.name, "exec")
+            self.assertNotIn("/content/drive", code)
+            self.assertNotIn("Dr Uccello", code)
+        from enter_conjectures.suite_083g.core_083g import Paths083G
+        p = Paths083G.discover(create_dirs=False)
+        self.assertEqual(p.out_dir.resolve(), self.RES_083G.resolve())
+
+    def test_v13_02_fix_g3_portable_notebook_ast_and_zero_hardcoded_paths(self):
+        nb = json.loads((self.ROOT / "notebooks" / "Programme_083G_20Studies.ipynb").read_text(encoding="utf-8"))
+        for i, c in enumerate(nb["cells"]):
+            if c["cell_type"] == "code":
+                src = "".join(c["source"])
+                compile(src, f"083g_cell_{i}.py", "exec")
+                self.assertNotIn("/content/drive", src)
+                self.assertNotIn("MyDrive", src)
+                self.assertNotIn("/working_dir/", src)
+                self.assertNotIn("assert ", src)
+
+    def test_v13_03_fix_g4_g5_cli_lock_readme_figures_and_audit_doc(self):
+        import subprocess
+        proc = subprocess.run(
+            [sys.executable, str(self.ROOT / "studies" / "083G_run_suite.py"), "verify"],
+            capture_output=True, text=True, check=True,
+        )
+        self.assertIn("Suite 083G v13.0.0", proc.stdout)
+        self.assertIn("verified cleanly", proc.stdout)
+
+        lock = json.loads((self.ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
+        self.assertIn(lock["enter_conjectures_version"], ("13.0.0", "14.0.0", "16.0.0"))
+        self.assertGreaterEqual(lock["total_studies"], 311)
+        self.assertEqual(lock["suite_083G_studies_added"], 20)
+
+        readme = (self.ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("Molecular Resilience Atlas 13.0", readme)
+        self.assertIn("311 studies across 14 suites", readme)
+        for fig in (
+            "results/083G/figures/fig01_083GvA_repeated_disuse_trajectories.png",
+            "results/083G/figures/fig02_083GvB_recovery_memory_taxonomy.png",
+            "results/083G/figures/fig03_083GvC_chronological_vs_biological_aging.png",
+            "results/083G/figures/fig04_083GvD_cross_population_sarcopenia.png",
+            "results/083G/figures/fig05_083GvI_nad_metabolic_state_interaction.png",
+            "results/083G/figures/fig06_083GvJ_mitochondrial_redox_coordination.png",
+            "results/083G/figures/fig07_083GvK_brain_composition_decomposition.png",
+            "results/083G/figures/fig08_083GvQ_evolutionary_conservation.png",
+            "results/083G/figures/fig09_083GvR_human_intervention_specificity.png",
+            "results/083G/figures/fig10_083GvT_12vector_dynamic_resilience_atlas.png",
+        ):
+            self.assertIn(fig, readme)
+            self.assertTrue((self.ROOT / fig).exists())
+        self.assertTrue((self.ROOT / "docs" / "AUDIT_083G_v13.md").exists())
+        self.assertTrue((self.ROOT / "docs" / "Programme_083G_Master_Results_Summary.md").exists())
+
+
+
+
+class TestSuite083Hv14(unittest.TestCase):
+    """v14.0.0 Suite 083H incorporation and forensic upgrades (H1-H5) verification."""
+
+    ROOT = Path(__file__).resolve().parents[1]
+    RES_083H = ROOT / "results" / "083H"
+
+    def test_v14_01_fix_h1_h3_h4_package_compiles_and_no_tmp_or_bare_assert(self):
+        pkg = self.ROOT / "src" / "enter_conjectures" / "suite_083h"
+        scripts = sorted(pkg.glob("*.py"))
+        self.assertEqual(len(scripts), 11)
+        for py in scripts:
+            code = py.read_text(encoding="utf-8")
+            compile(code, py.name, "exec")
+            self.assertNotIn("/content/drive", code)
+            self.assertNotIn("Dr Uccello", code)
+            self.assertNotIn("/tmp/", code)
+        core_code = (pkg / "core_083h.py").read_text(encoding="utf-8")
+        self.assertNotIn("assert ", core_code)
+
+    def test_v14_02_fix_h1_portable_notebook_ast_and_zero_hardcoded_paths(self):
+        nb = json.loads((self.ROOT / "notebooks" / "Programme_083H_24Studies.ipynb").read_text(encoding="utf-8"))
+        for i, c in enumerate(nb["cells"]):
+            if c["cell_type"] == "code":
+                src = "".join(c["source"])
+                compile(src, f"083h_cell_{i}.py", "exec")
+                self.assertNotIn("Dr Uccello", src)
+                self.assertNotIn("/content/drive", src)
+                self.assertNotIn("MyDrive", src)
+                self.assertNotIn("/working_dir/", src)
+                self.assertNotIn("/tmp/", src)
+                self.assertNotIn("assert ", src)
+
+    def test_v14_03_fix_h2_h4_h5_cli_lock_readme_figures_and_docs(self):
+        import subprocess
+        proc = subprocess.run(
+            [sys.executable, str(self.ROOT / "studies" / "083H_run_suite.py"), "verify"],
+            capture_output=True, text=True, check=True,
+        )
+        self.assertIn("Suite 083H v14.0.0", proc.stdout)
+        self.assertIn("verified cleanly", proc.stdout)
+
+        lock = json.loads((self.ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
+        self.assertIn(lock["enter_conjectures_version"], ("14.0.0", "16.0.0"))
+        self.assertGreaterEqual(lock["total_studies"], 335)
+        self.assertEqual(lock["suite_083H_studies_added"], 24)
+
+        readme = (self.ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("Molecular Resilience Atlas 14.0", readme)
+        self.assertIn("335 studies across 15 suites", readme)
+        for fig in (
+            "results/083H/figures/Fig1_083HvA_HvC_Glial_Redox_Circadian.png",
+            "results/083H/figures/Fig2_083HvD_HvF_Translational_Buffering_Stoichiometry.png",
+            "results/083H/figures/Fig3_083HvI_HvJ_Subtelomeric_Senescence_Specificity.png",
+            "results/083H/figures/Fig4_083HvM_Evolutionary_Aging_Longevity_Opposition.png",
+            "results/083H/figures/Fig5_083HvQ_HvR_Locked_MRS_Validation_and_RNA_Protein.png",
+            "results/083H/figures/Fig6_083HvV_HvW_Coordination_Breakdown_and_Latent_States.png",
+        ):
+            self.assertIn(fig, readme)
+            self.assertTrue((self.ROOT / fig).exists())
+        self.assertTrue((self.ROOT / "docs" / "AUDIT_083H_v14.md").exists())
+        self.assertTrue((self.ROOT / "docs" / "Programme_083H_Master_Summary.md").exists())
+
+
+
+
+class TestSuite109Av15(unittest.TestCase):
+    """v15.1.0 Suite 109A incorporation and forensic upgrades (A1-A5) verification."""
+
+    ROOT = Path(__file__).resolve().parents[1]
+    RES_109A = ROOT / "results" / "109A"
+
+    def test_v15_01_fix_a1_a3_package_compiles_and_paths_discover(self):
+        pkg = self.ROOT / "src" / "enter_conjectures" / "suite_109a"
+        scripts = sorted(pkg.glob("*.py"))
+        self.assertEqual(len(scripts), 8)
+        for py in scripts:
+            code = py.read_text(encoding="utf-8")
+            compile(code, py.name, "exec")
+            self.assertNotIn("/content/drive", code)
+            self.assertNotIn("MyDrive", code)
+            self.assertNotIn("Dr Uccello", code)
+        from enter_conjectures.suite_109a.core_109a import Paths109A
+        p = Paths109A.discover(create_dirs=False)
+        self.assertEqual(p.out_dir.resolve(), self.RES_109A.resolve())
+
+    def test_v15_02_fix_a1_portable_notebook_ast_and_zero_hardcoded_paths(self):
+        nb = json.loads((self.ROOT / "notebooks" / "Programme_109A_24Studies.ipynb").read_text(encoding="utf-8"))
+        for i, c in enumerate(nb["cells"]):
+            if c["cell_type"] == "code":
+                src = "".join(c["source"])
+                compile(src, f"109a_cell_{i}.py", "exec")
+                self.assertNotIn("/content/drive", src)
+                self.assertNotIn("MyDrive", src)
+                self.assertNotIn("/working_dir/", src)
+                self.assertNotIn("/tmp/", src)
+                self.assertNotIn("assert ", src)
+
+    def test_v15_03_fix_a4_a5_cli_lock_readme_figures_and_docs(self):
+        import subprocess
+        proc = subprocess.run(
+            [sys.executable, str(self.ROOT / "studies" / "109A_run_suite.py"), "verify"],
+            capture_output=True, text=True, check=True,
+        )
+        self.assertIn("Suite 109A v15.1.0", proc.stdout)
+        self.assertIn("verified cleanly", proc.stdout)
+
+        lock = json.loads((self.ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
+        self.assertEqual(lock["enter_conjectures_version"], "16.0.0")
+        self.assertEqual(lock["total_studies"], 371)
+        self.assertEqual(lock["suite_109A_studies_added"], 24)
+
+        readme = (self.ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("Molecular Resilience Atlas 15.1", readme)
+        self.assertIn("359 studies across 16 suites", readme)
+        for fig in (
+            "results/109A/figures/fig01_109AvA_mc38_provenance_census.png",
+            "results/109A/figures/fig02_109AvBC_mc38_tme_effects.png",
+            "results/109A/figures/fig03_109AvDE_amphibian_brca1_bard1.png",
+            "results/109A/figures/fig04_109AvF_brca1_dependencies.png",
+            "results/109A/figures/fig05_109AvG_hrd_genomic_memory.png",
+            "results/109A/figures/fig06_109AvH_pole_vs_mmr.png",
+            "results/109A/figures/fig07_109AvN_b2m_discordance.png",
+            "results/109A/figures/fig08_109AvO_cross_disease_meta.png",
+            "results/109A/figures/fig09_109AvT_linc01278_sex_cancer.png",
+            "results/109A/figures/fig10_109AvX_programme_evidence_atlas.png",
+        ):
+            self.assertIn(fig, readme)
+            self.assertTrue((self.ROOT / fig).exists())
+        self.assertTrue((self.ROOT / "docs" / "AUDIT_109A_v15.md").exists())
+        self.assertTrue((self.ROOT / "docs" / "Programme_109A_Master_Summary.md").exists())
+
+
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestSuite109Bv16(unittest.TestCase):
+    ROOT = Path(__file__).resolve().parents[1]
+
+    def test_v16_01_package_and_paths_discover(self):
+        import ast
+        pkg = self.ROOT / "src" / "enter_conjectures" / "suite_109b"
+        scripts = sorted(pkg.glob("*.py"))
+        self.assertEqual(len(scripts), 6)
+        for sp in scripts:
+            ast.parse(sp.read_text(encoding="utf-8"))
+        from enter_conjectures.suite_109b.core_109b import Paths109B
+        p = Paths109B.discover(create_dirs=False)
+        self.assertTrue((p.results / "SHA256_MANIFEST_109B.json").exists())
+
+    def test_v16_02_version_and_cli_verify(self):
+        import subprocess
+        import enter_conjectures
+        self.assertEqual(enter_conjectures.__version__, "16.0.0")
+        self.assertIn("109B", enter_conjectures.__suites__)
+        self.assertTrue((self.ROOT / "docs" / "AUDIT_109B_v16.md").exists())
+        self.assertTrue((self.ROOT / "docs" / "Programme_109B_Master_Summary.md").exists())
+        r = subprocess.run(
+            [sys.executable, str(self.ROOT / "studies" / "109B_run_suite.py"), "verify"],
+            cwd=str(self.ROOT),
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        self.assertEqual(r.returncode, 0, r.stderr)
