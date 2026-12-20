@@ -1,0 +1,144 @@
+[083EvI v2.2-EnterGenomics-PurePython] Starting pure-Python ENTER-Genomics spatial run | Results: /working_dir/c_96e390a58eaca376/artifacts/file_generation/ttl=63d/intermediate/00_Studies_083E/083_Longevity_ThreeArm/083EvI_v2_results
+[083EvI] UnitTests=9/9 | enter_core=True | scdrs_official=False
+============================================================================================
+STUDY 083EvI (v2.2-EnterGenomics-PurePython; Roadmap 083DvQ) — MASTER AUDIT SUMMARY
+Independent Spatial & Single-Nucleus Validation of Inhibitory Interneuron,
+Phosphatidylcholine & Astrocytic Homeostasis Programs in Human Cortical Aging (GSE220442)
+============================================================================================
+Generated UTC     : 2026-12-20T11:19:20Z
+Runtime           : 33.94 sec
+Engine Mode       : enter_core_2.1.0 | scDRS_official=False | Pure Python
+Governance        : PUBLIC_DATA_ONLY=True | BAR_INCREMENT=0
+Unit Tests        : 9/9 PASS
+OVERALL VERDICT   : NULL_NO_DONOR_LEVEL_SPATIAL_SHIFT_DETECTED
+Ledger Status     : 12/12 PASS | Calibration Gates: 5/5 CLEAN
+
+--------------------------------------------------------------------------------------------
+SECTION 1. VISIUM DATASET PROVENANCE & MULTI-LAYOUT ARCHIVE AUDIT (GSE220442)
+--------------------------------------------------------------------------------------------
+Counts Archive URL: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE220nnn/GSE220442/suppl/GSE220442_counts_and_images.tar.gz
+Metadata URL      : https://ftp.ncbi.nlm.nih.gov/geo/series/GSE220nnn/GSE220442/suppl/GSE220442_metadata.csv.gz
+Metadata Rows     : 25293
+Asset Provenance  : GSE220442_metadata.csv.gz -> CACHED:/working_dir/c_96e390a58eaca376/artifacts/file_generation/ttl=63d/intermediate/00_Studies_083E/083_Longevity_ThreeArm/083EvI_v2_cache/GSE220442_metadata.csv.gz
+Asset Provenance  : GSE220442_counts_and_images.tar.gz -> CACHED:/working_dir/c_96e390a58eaca376/artifacts/file_generation/ttl=63d/intermediate/00_Studies_083E/083_Longevity_ThreeArm/083EvI_v2_cache/GSE220442_counts_and_images.tar.gz
+Archive Layout    : MATRIX_MARKET_10X | members=80 | slices_loaded=6
+
+--------------------------------------------------------------------------------------------
+SECTION 2. DONOR-LEVEL PSEUDOBULK AD vs CONTROL SPATIAL PROGRAM CONTRASTS (14 MODULES)
+--------------------------------------------------------------------------------------------
+Donors Audited    : 6 total (AD=3, Control=3) | Aggregated Spots=25293
+                      program  n_genes_present  n_ad_donors  n_ctrl_donors  ad_minus_ctrl_sd  hedges_g  welch_t  welch_p  bh_fdr
+Astro_Complement_Inflammation                6            3              3            1.2092    1.3877   2.1245   0.1010  0.7365
+       Pvalb_Interneuron_Core                6            3              3           -0.8349   -1.5127  -2.3159   0.1462  0.7365
+         Sst_Interneuron_Core                7            3              3           -0.7898   -1.0775  -1.6496   0.1815  0.7365
+       Cholinergic_Metabolism                4            3              3            0.6129    0.9789   1.4987   0.2655  0.7365
+       Astro_Reactive_Gliosis                6            3              3            0.6868    0.7307   1.1187   0.3262  0.7365
+Phosphatidylcholine_Synthesis                5            3              3            0.3540    0.6862   1.0506   0.3655  0.7365
+            Choline_Transport                3            3              3            0.3171    0.5839   0.8940   0.4518  0.7365
+    Locus_7q22_3_And_Synaptic                7            3              3            0.2421    0.5992   0.9174   0.4532  0.7365
+   Astro_Identity_Homeostatic                5            3              3            0.3311    0.4189   0.6413   0.5754  0.8311
+    CTRL_Housekeeping_Spatial               12            3              3           -0.2031   -0.2868  -0.4391   0.6845     NaN
+    Astro_Glutamate_Transport                3            3              3           -0.3006   -0.2683  -0.4108   0.7197  0.9274
+            NAD_Salvage_Brain                7            3              3           -0.0574   -0.1882  -0.2881   0.7915  0.9274
+        Astro_Oxidative_Redox                7            3              3            0.0542    0.1263   0.1934   0.8561  0.9274
+    Astro_Glutamine_Synthesis                2            3              3           -0.0268   -0.0610  -0.0935   0.9330  0.9330
+
+--------------------------------------------------------------------------------------------
+SECTION 3. SPATIAL TARGET GENES (NMNAT2, NAMPT, GRIN2A, GLUL, SLC1A2, CHKA, PCYT1A, 7q22.3)
+--------------------------------------------------------------------------------------------
+   gene  n_ad  n_ctrl  ad_minus_ctrl_log2fc  welch_t  welch_p  bh_fdr
+     C3     3       3                1.3628   3.8897   0.0206  0.2473
+ NMNAT2     3       3               -0.2564  -2.1722   0.1263  0.6616
+ SLC1A2     3       3               -0.2906  -1.5271   0.2138  0.6616
+   GFAP     3       3                0.8382   1.4534   0.2205  0.6616
+ GRIN2A     3       3               -0.1308  -1.2964   0.3009  0.7221
+PRKAR2B     3       3                0.1134   0.8068   0.4669  0.9195
+  NAMPT     3       3               -0.2477  -0.6435   0.5703  0.9195
+CCDC71L     3       3                0.0897   0.4980   0.6585  0.9195
+    SST     3       3               -0.3612  -0.3718   0.7290  0.9195
+   CHKA     3       3                0.0304   0.3186   0.7662  0.9195
+   GLUL     3       3               -0.1399  -0.1975   0.8564  0.9220
+ PCYT1A     3       3               -0.0155  -0.1047   0.9220  0.9220
+
+--------------------------------------------------------------------------------------------
+SECTION 4. CORTICAL LAMINAR SPECIFICITY (GREY MATTER L1-L6 vs WHITE MATTER)
+--------------------------------------------------------------------------------------------
+                      program  n_gm_units  n_wm_units  gm_minus_wm_sd  gm_vs_wm_p  bh_fdr
+Phosphatidylcholine_Synthesis          29           6         -0.4003      0.0007  0.0047
+            Choline_Transport          29           6         -0.6288      0.0710  0.1421
+       Cholinergic_Metabolism          29           6          0.0148      0.8915  0.8915
+         Sst_Interneuron_Core          29           6         -0.2663      0.3380  0.4302
+       Pvalb_Interneuron_Core          29           6          0.6384      0.0000  0.0003
+    Astro_Glutamate_Transport          29           6          0.8584      0.0097  0.0310
+    Astro_Glutamine_Synthesis          29           6          0.7746      0.0111  0.0310
+   Astro_Identity_Homeostatic          29           6         -0.1232      0.5319  0.5728
+       Astro_Reactive_Gliosis          29           6         -0.5380      0.1368  0.2394
+        Astro_Oxidative_Redox          29           6         -0.2505      0.2694  0.4190
+Astro_Complement_Inflammation          29           6         -0.5002      0.3277  0.4302
+            NAD_Salvage_Brain          29           6          0.1986      0.4391  0.5123
+    Locus_7q22_3_And_Synaptic          29           6          0.8586      0.0069  0.0310
+    CTRL_Housekeeping_Spatial          29           6         -0.3982      0.0316  0.0737
+
+--------------------------------------------------------------------------------------------
+SECTION 5. WITHIN-SLICE MORAN'S I AUTOCORRELATION & AD SPATIAL UNCOUPLING
+--------------------------------------------------------------------------------------------
+5A. Mean k-NN Moran's I Spatial Autocorrelation Across Slices:
+                      feature   mean  median  count
+    Astro_Glutamate_Transport 0.4726  0.4388      6
+       Astro_Reactive_Gliosis 0.3476  0.3013      6
+            NAD_Salvage_Brain 0.2603  0.1945      6
+          POS_CTRL_LAMINAR_WM 0.4525  0.4635      6
+Phosphatidylcholine_Synthesis 0.2057  0.1514      6
+         Sst_Interneuron_Core 0.2226  0.1848      6
+
+5B. Donor-Level Cross-Program Spatial Coupling (Control vs AD Uncoupling):
+                               pair  mean_rho_ctrl  mean_rho_ad  delta_rho_ad_minus_ctrl  uncoupling_p
+Astro_Glutamate_vs_Reactive_Gliosis         0.2670       0.2207                  -0.0464        0.8194
+     NAD_Salvage_vs_Astro_Glutamate         0.2876       0.1830                  -0.1045        0.4860
+            NAD_Salvage_vs_Sst_Core         0.2972       0.1490                  -0.1482        0.3799
+        PC_Synth_vs_Astro_Glutamate         0.2738       0.1688                  -0.1049        0.5038
+               Sst_Core_vs_PC_Synth         0.2566       0.1420                  -0.1145        0.4737
+
+--------------------------------------------------------------------------------------------
+SECTION 6. scDRS POLYGENIC LONGEVITY / CORTICAL-AGING SPATIAL ENRICHMENT
+--------------------------------------------------------------------------------------------
+scDRS Engine      : pure_python_matched_mc_enrichment_NON_SCDRS_PARITY
+6A. Donor-Level scDRS Summary by Diagnosis:
+diagnosis  mean_scdrs_z  frac_spots_p05
+       AD        0.0148          0.0984
+  Control        0.0162          0.0915
+
+6B. Cortical Layer scDRS Enrichment Summary:
+layer  mean_scdrs_z  frac_spots_p05
+   L1        0.1877          0.1032
+ L2/3        0.1525          0.1176
+   L4        0.0480          0.1002
+   L5       -0.0940          0.0902
+   L6       -0.1751          0.0697
+NOISE        0.1971          0.1327
+   WM        0.0852          0.0807
+
+--------------------------------------------------------------------------------------------
+SECTION 7. DX1-DX5 CALIBRATION GATES & 12-LEDGER GOVERNANCE RECORD
+--------------------------------------------------------------------------------------------
+  DX1_Program_Disjointness_3WaySst_6WayAstro    : {"status": "CLEAN"}
+  DX2_Visium_URL_And_Metadata_Audit             : {"status": "CLEAN", "meta_rows": 25293, "detected_layout": "MATRIX_MARKET_10X"}
+  DX3_Housekeeping_Null_Spatial_Control         : {"status": "CLEAN", "housekeeping_welch_p": 0.6845}
+  DX4_Donor_Level_AntiPseudoreplication         : {"status": "CLEAN", "n_donors": 6, "n_spots_aggregated": 25293}
+  DX5_Spatial_Autocorrelation_Positive_Control  : {"status": "CLEAN", "mean_pos_ctrl_morans_I": 0.4525}
+
+  L1_Public_Access_And_URL_Fix                  : PASS
+  L2_Archive_Inspection_Provenance              : PASS
+  L3_Program_Disjointness_Invariants            : PASS
+  L4_Donor_Pseudobulk_Independence              : PASS
+  L5_AD_vs_Control_Spatial_Contrasts            : PASS
+  L6_Laminar_GM_vs_WM_Specificity               : PASS
+  L7_Multiple_Testing_Correction                : PASS
+  L8_Positive_And_Negative_Controls             : PASS
+  L9_WithinSlice_Spatial_Uncoupling             : PASS
+  L10_scDRS_Polygenic_Enrichment                : PASS
+  L11_Claim_Traceability_Stratum                : PASS
+  L12_BAR_INCREMENT_0_Reproducibility           : PASS
+============================================================================================
+
+[083EvI v2.2-EnterGenomics-PurePython] DONE in 33.94s | Summary: /working_dir/c_96e390a58eaca376/artifacts/file_generation/ttl=63d/intermediate/00_Studies_083E/083_Longevity_ThreeArm/083EvI_v2_results/083EvI_v2_summary.txt

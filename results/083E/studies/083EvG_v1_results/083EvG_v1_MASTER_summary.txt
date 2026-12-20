@@ -1,0 +1,41 @@
+=== STUDY 083EvG (083DvO) MASTER SUMMARY ===
+Dataset: GSE330098 (Human MOTIVE-6 Six-Tissue Organ-Chip: Semaglutide 130 ng/mL & Metformin 1 ug/mL)
+Samples: 108 across 6 human tissues | Expressed genes: 18382
+
+--- AIM 2: NUTRIENT-OVERLOAD (HIGH vs LOW) REVERSAL SCORE (+ = REVERSAL) ---
+           tissue        drug  reversal_spearman_all  reversal_spearman_top500  reversal_cosine_top500  opposite_dir_frac_top500
+        Adipocyte Semaglutide               0.295746                  0.417849                0.529306                     0.644
+        Adipocyte   Metformin               0.253203                  0.441180                0.507430                     0.738
+   Gut_Epithelium Semaglutide               0.350116                  0.490970                0.482584                     0.746
+   Gut_Epithelium   Metformin               0.304789                  0.484176                0.512967                     0.742
+ Liver_Hepatocyte Semaglutide               0.414968                  0.565705                0.585766                     0.762
+ Liver_Hepatocyte   Metformin               0.408791                  0.396492                0.510420                     0.708
+  Midbrain_Neuron Semaglutide               0.121959                 -0.423651               -0.357808                     0.404
+  Midbrain_Neuron   Metformin               0.438907                  0.349195                0.108899                     0.556
+ Pancreatic_Islet Semaglutide               0.140076                  0.206676                0.282973                     0.556
+ Pancreatic_Islet   Metformin               0.110861                 -0.003487                0.009395                     0.502
+Skeletal_Myoblast Semaglutide               0.326093                  0.328404                0.424836                     0.696
+Skeletal_Myoblast   Metformin               0.216277                  0.061872                0.203686                     0.542
+
+--- AIM 3: SEMAGLUTIDE vs HIGH-WESTERN TOP PATHWAY SHIFTS (BY GENE-SET P) ---
+           tissue                      pathway  n_genes  mean_z_shift  mean_gene_log2fc  batch_p  bh_fdr_batch_level
+ Liver_Hepatocyte                   OXPHOS_I_V       20      0.519159          0.056729 0.016012            0.775864
+Skeletal_Myoblast Housekeeping_NegativeControl       10     -0.371527         -0.042687 0.047585            0.775864
+ Pancreatic_Islet          GSH_Synthesis_Redox       13      0.147240          0.091808 0.049741            0.775864
+        Adipocyte   Senescence_Validation_CDKN        5     -0.187663          0.012489 0.062621            0.775864
+Skeletal_Myoblast          GSH_Synthesis_Redox       13     -0.338601         -0.032674 0.063205            0.775864
+        Adipocyte          GSH_Synthesis_Redox       13      0.313868          0.093319 0.079230            0.775864
+        Adipocyte                   OXPHOS_I_V       20     -0.107452         -0.020272 0.096168            0.775864
+Skeletal_Myoblast   Senescence_Validation_CDKN        5     -0.240051         -0.046403 0.106243            0.775864
+        Adipocyte            SenMayo_Authentic       75      0.075759          0.051265 0.123506            0.775864
+ Liver_Hepatocyte     Lipid_DeNovo_Lipogenesis       10      0.534245          0.118589 0.126455            0.775864
+        Adipocyte     Lipid_DeNovo_Lipogenesis       10      0.159529          0.063762 0.130277            0.775864
+ Liver_Hepatocyte          GSH_Synthesis_Redox       13      0.439063          0.061009 0.149203            0.775864
+ Liver_Hepatocyte                  NAD_Salvage       10      0.109921          0.029971 0.151187            0.775864
+ Liver_Hepatocyte Housekeeping_NegativeControl       10     -0.182260         -0.038268 0.188815            0.775864
+ Pancreatic_Islet      GLP1R_Insulin_Signaling       13     -0.061308          0.013516 0.190048            0.775864
+   Gut_Epithelium   Senescence_Validation_CDKN        5      0.235742          0.038805 0.205089            0.775864
+        Adipocyte             AMPK_SIRT1_PGC1A       13      0.257793          0.050364 0.209951            0.775864
+ Liver_Hepatocyte   Senescence_Validation_CDKN        5     -0.675951         -0.142466 0.238063            0.775864
+ Liver_Hepatocyte      GLP1R_Insulin_Signaling       13     -0.085257         -0.010185 0.238118            0.775864
+ Pancreatic_Islet            SenMayo_Authentic       75     -0.200989         -0.116977 0.243926            0.775864

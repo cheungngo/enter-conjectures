@@ -1,0 +1,140 @@
+{
+  "study_id": "083EvL",
+  "roadmap_origin": "083DvT",
+  "program_release": "083E_v3.0_ENTER_SIS_4.0",
+  "timestamp_utc": "2026-12-20T11:13:25.966360Z",
+  "verdict": "NOT_EVALUABLE",
+  "BAR_INCREMENT": 0,
+  "PUBLIC_DATA_ONLY": true,
+  "senmayo_registry_sha256": "12c47ea77e0c5c88864703ebd537d82acf050cc8e9eed8807f6f19d8e457b2b8",
+  "ledgers": {
+    "L1": "PASS",
+    "L2": "NOT_EVALUABLE",
+    "L3": "PASS",
+    "L4": "PASS",
+    "L5": "NOT_EVALUABLE",
+    "L6": "PASS",
+    "L7": "NOT_EVALUABLE",
+    "L8": "NOT_EVALUABLE",
+    "L9": "PARTIAL",
+    "L10": "PARTIAL",
+    "L11": "PASS",
+    "L12": "PASS"
+  },
+  "input_sha256_count": 0,
+  "study_version": "v2.1-EnterGenomics-PurePython",
+  "evidence_tier": "HUMAN_MULTIVARIATE_GENOMIC_SEM_RESIDUAL_LONGEVITY",
+  "ldsc_tier": "NO_OVERLAPPING_GWAS_STAGED",
+  "has_genomicsem_r": false,
+  "parity_tier": "INTERNAL_ANALYTICAL_EXACT_PURE_PYTHON",
+  "n_gwas_staged": 0,
+  "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6"
+  ],
+  "sensitivities": [
+    "Exclude_APOE_chr19_44_46Mb",
+    "Exclude_MHC_chr6_25_35Mb",
+    "Exclude_7q22_3_chr7_104_109Mb",
+    "Exclude_Major_Smoking_Loci",
+    "Leave_One_Disease_Out",
+    "Alt_CAD_GWAS",
+    "Alt_T2D_GWAS",
+    "Alt_Longevity_Anchor"
+  ],
+  "five_gate_audit": {
+    "G1_Reference_And_Analytical_Parity": {
+      "status": "CLEAN",
+      "detail": "tier=INTERNAL_ANALYTICAL_EXACT_PURE_PYTHON | max_err_dwls=0.0 | max_err_schur=3.8e-07"
+    },
+    "G2_No_mvAge_Overlap_In_M1": {
+      "status": "CLEAN",
+      "detail": "mvAge_Rosoff2023 strictly quarantined from M1 common factor indicators"
+    },
+    "G3_Gamma_Uncertainty_Propagation": {
+      "status": "PARTIAL",
+      "detail": "Delta-Method + B=5000 Monte Carlo propagation active"
+    },
+    "G4_Affirmative_5State_Falsification_Gate": {
+      "status": "CLEAN",
+      "detail": "Uninformative/underpowered nulls strictly blocked from SUPPORTED classification"
+    },
+    "G5_Robustness_And_Calibration_Control": {
+      "status": "PARTIAL",
+      "detail": "8 pre-registered robustness branches registered | calibration_pass=False"
+    }
+  },
+  "ledgers_detailed": {
+    "L1": {
+      "name": "Preregistration_And_5State_Falsification_Contract",
+      "state": "PASS"
+    },
+    "L2": {
+      "name": "Public_GWAS_Discovery_And_Polarity_Locking",
+      "state": "NOT_EVALUABLE"
+    },
+    "L3": {
+      "name": "No_mvAge_Constituent_Overlap_Guard_In_M1",
+      "state": "PASS"
+    },
+    "L4": {
+      "name": "Public_Data_Only_And_No_Zero_Imputation",
+      "state": "PASS"
+    },
+    "L5": {
+      "name": "Multivariate_LDSC_S_Rg_V_Matrix_Estimation",
+      "state": "NOT_EVALUABLE"
+    },
+    "L6": {
+      "name": "Reference_Software_And_Analytical_Parity_Audit",
+      "state": "PASS"
+    },
+    "L7": {
+      "name": "Nested_Models_M0_to_M6_Execution",
+      "state": "NOT_EVALUABLE"
+    },
+    "L8": {
+      "name": "Gamma_Projection_Uncertainty_Propagation_Delta_MC",
+      "state": "NOT_EVALUABLE"
+    },
+    "L9": {
+      "name": "Eight_Branch_Robustness_Sensitivity_Suite",
+      "state": "PARTIAL"
+    },
+    "L10": {
+      "name": "Calibration_Controls_And_Registered_BH_FDR",
+      "state": "PARTIAL"
+    },
+    "L11": {
+      "name": "Unit_Test_Suite_10_Deterministic_Checks",
+      "state": "PASS"
+    },
+    "L12": {
+      "name": "Reproducibility_SHA256_Manifests_And_Summary",
+      "state": "PASS"
+    }
+  },
+  "unit_tests": {
+    "passed": 10,
+    "total": 10,
+    "status": "PASS",
+    "details": {
+      "T1_Falsification_Gate_Null_Not_Supported": "PASS",
+      "T2_Falsification_Gate_Equivalence_Exclusion": "PASS",
+      "T3_Falsification_Gate_Affirmative_Support_And_Parity_Fail": "PASS",
+      "T4_No_mvAge_Overlap_In_M1_Contract": "PASS",
+      "T5_Schur_Complement_Exact_Residual_Recovery": "PASS",
+      "T6_Delta_Method_vs_MonteCarlo_Gamma_Uncertainty_Parity": "PASS",
+      "T7_DWLS_Common_Factor_M1_Exact_Recovery": "PASS",
+      "T8_TwoFactor_M6_DWLS_Recovery": "PASS",
+      "T9_Near_PSD_Smoothing_And_BH_FDR_No_Zero_Imputation": "PASS",
+      "T10_Ledger_L1_L12_And_JSON_Safe_Contract": "PASS"
+    }
+  },
+  "runtime_sec": 0.33
+}

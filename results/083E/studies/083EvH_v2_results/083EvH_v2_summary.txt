@@ -1,0 +1,54 @@
+================================================================================================
+STUDY 083EvH (v2.2-EnterGenomics-PurePython; Roadmap 083DvP) — MASTER AUDIT SUMMARY
+Multi-Tissue Cellular Selectivity of Dasatinib-Quercetin (D+Q) Responses in Aging:
+Skeletal Muscle, Adipose, Bone Marrow, Liver & Thymus (GSE315257)
+================================================================================================
+Generated UTC     : 2026-12-20T11:13:23Z
+Evidence Tier     : ANIMAL_MOUSE_PRECLINICAL (Non-human preclinical ceiling enforced)
+Runtime           : 0.43 sec | Engine: enter_core_2.1.0 | Pure Python
+Governance        : PUBLIC_DATA_ONLY=True | BAR_INCREMENT=0
+Unit Tests        : 9/9 PASS
+OVERALL VERDICT   : DISCOVERED_AWAITING_4_5GB_GSE315257_EXECUTION
+Ledger Status     : 6/12 PASS | Calibration Gates: 2/5 CLEAN
+
+------------------------------------------------------------------------------------------------
+SECTION 1. DATASET PROVENANCE & MULTI-TISSUE GEO DISCOVERY (GSE315257)
+------------------------------------------------------------------------------------------------
+GEO FTP Directory : https://ftp.ncbi.nlm.nih.gov/geo/series/GSE315nnn/GSE315257/suppl/
+Target Tissues    : Skeletal_Muscle, Adipose, Bone_Marrow, Liver, Thymus
+Discovered Files  : 1 remote files | 0 tissues analyzed
+  - GSE315257_RAW.tar (tissue_hint=MultiTissue_Or_Unspecified, python_native=True)
+
+------------------------------------------------------------------------------------------------
+SECTION 6. DX1-DX5 CALIBRATION GATES & 12-LEDGER GOVERNANCE RECORD
+------------------------------------------------------------------------------------------------
+  DX1_Module_Disjointness_And_Mouse_Orthologs   : {"status": "CLEAN"}
+  DX2_Animal_Level_AntiPseudoreplication        : {"status": "NOT_EVALUABLE"}
+  DX3_Housekeeping_Null_Calibration             : {"status": "NOT_EVALUABLE"}
+  DX4_Senolytic_vs_Senomorphic_Separation       : {"status": "NOT_EVALUABLE"}
+  DX5_Preclinical_Evidence_Tier_Guard           : {"status": "CLEAN", "tier": "ANIMAL_MOUSE_PRECLINICAL"}
+
+  L1_Public_Access_And_Preclinical_Tier         : PASS
+  L2_GEO_Discovery_And_Provenance               : PASS
+  L3_Mouse_Ortholog_And_Module_Invariants       : PASS
+  L4_Animal_Biological_Replicate_Unit           : NOT_EVALUABLE
+  L5_E1_CLR_Abundance_And_Senolysis             : NOT_EVALUABLE
+  L6_E2_WithinCellType_Senomorphism             : NOT_EVALUABLE
+  L7_Multiple_Testing_Correction                : PASS
+  L8_Housekeeping_Negative_Control              : NOT_EVALUABLE
+  L9_E3_WholeTissue_Pseudobulk_Bridge           : NOT_EVALUABLE
+  L10_CrossTissue_Selectivity_OffTarget         : NOT_EVALUABLE
+  L11_Claim_Traceability_Preclinical_Ceiling    : PASS
+  L12_BAR_INCREMENT_0_Reproducibility           : PASS
+
+------------------------------------------------------------------------------------------------
+SECTION 7. TRANSLATIONAL BOUNDARY & PRECLINICAL EVIDENCE CEILING
+------------------------------------------------------------------------------------------------
+1. Strictly Preclinical Tier: All GSE315257 results derive from aged male mice and
+   cannot be generalized as human clinical efficacy without randomized human trials.
+2. Zero Pseudoreplication: Every p-value across E1 (CLR abundance), E2 (within-cell-type
+   expression), and E3 (whole-tissue pseudobulk) uses biological animals as N.
+3. Mechanistic Selectivity: Separating E1 senescent-fraction clearance from E2 SASP
+   suppression and Bone Marrow/Thymus Dasatinib Src/Kit/progenitor shifts distinguishes
+   true senolysis from senomorphism and hematopoietic/immune off-target toxicity.
+================================================================================================

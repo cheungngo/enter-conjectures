@@ -1,0 +1,70 @@
+{
+  "study_id": "083EvD",
+  "roadmap_origin": "083DvL",
+  "program_release": "083E_v3.0_ENTER_SIS_4.0",
+  "timestamp_utc": "2026-12-20T11:22:04.158513Z",
+  "verdict": "COMPOSITION_ADJUSTED_BULK_ASSOCIATION",
+  "BAR_INCREMENT": 0,
+  "PUBLIC_DATA_ONLY": true,
+  "senmayo_registry_sha256": "12c47ea77e0c5c88864703ebd537d82acf050cc8e9eed8807f6f19d8e457b2b8",
+  "ledgers": {
+    "L1": "PASS",
+    "L2": "PASS",
+    "L3": "PASS",
+    "L4": "PASS",
+    "L5": "PASS",
+    "L6": "PASS",
+    "L7": "PASS",
+    "L8": "PASS",
+    "L9": "PARTIAL",
+    "L10": "PASS",
+    "L11": "PASS",
+    "L12": "PASS"
+  },
+  "input_sha256_count": 3,
+  "study_version": "v2.1-EnterGenomics-PurePython",
+  "gtex_source": "PANEL_CACHE",
+  "n_samples": 17382,
+  "n_donors": 948,
+  "n_tissues": 54,
+  "dx_controls": {
+    "DX1_Signed_Module_Disjointness": {
+      "status": "CLEAN",
+      "gsh_disjoint": true,
+      "nad_disjoint": true
+    },
+    "DX2_Joint_Composition_Confounding": {
+      "status": "CLEAN",
+      "unadj_p": 0.0,
+      "adj_p": 0.8058
+    },
+    "DX3_Housekeeping_Null_Slope": {
+      "status": "CLEAN",
+      "brain_adj8_beta_dec": -0.0232,
+      "brain_adj8_p": 0.0577
+    },
+    "DX4_Positive_Aging_Anchor": {
+      "status": "CLEAN",
+      "n_tissues": 49,
+      "frac_positive": 1.0,
+      "median_beta_decade": 0.0581
+    },
+    "DX5_Technical_Hardy_Covariates": {
+      "status": "CLEAN",
+      "covariates": [
+        "SMRIN",
+        "SMTSISCH",
+        "SEX",
+        "DTHHRDY"
+      ],
+      "joint_no_preresidualization": true
+    }
+  },
+  "unit_tests": {
+    "passed": 8,
+    "total": 8,
+    "status": "PASS"
+  },
+  "summary_txt": "/working_dir/c_96e390a58eaca376/artifacts/file_generation/ttl=63d/intermediate/00_Studies_083E/083_Longevity_ThreeArm/083EvD_v2_results/083EvD_v2_summary.txt",
+  "runtime_sec": 29.4
+}

@@ -1,0 +1,125 @@
+{
+  "study_id": "083EvK",
+  "roadmap_origin": "083DvS",
+  "program_release": "083E_v3.0_ENTER_SIS_4.0",
+  "timestamp_utc": "2026-12-20T11:17:43.854339Z",
+  "verdict": "EVALUATED_OPENFDA_ELEMENTWISE_PS_AND_CTGOV_V2_COMPLETE",
+  "BAR_INCREMENT": 0,
+  "PUBLIC_DATA_ONLY": true,
+  "senmayo_registry_sha256": "12c47ea77e0c5c88864703ebd537d82acf050cc8e9eed8807f6f19d8e457b2b8",
+  "ledgers": {
+    "L1": "PASS",
+    "L2": "PARTIAL",
+    "L3": "PASS",
+    "L4": "PASS",
+    "L5": "NOT_EVALUABLE",
+    "L6": "NOT_EVALUABLE",
+    "L7": "NOT_EVALUABLE",
+    "L8": "PASS",
+    "L9": "PASS",
+    "L10": "PARTIAL",
+    "L11": "PASS",
+    "L12": "PASS"
+  },
+  "input_sha256_count": 0,
+  "study_version": "v2.1-EnterGenomics-PurePython",
+  "evidence_tier": "HUMAN_PHARMACOVIGILANCE_MULTI_MODAL_REPORT_LEVEL",
+  "has_faers_ascii": false,
+  "has_openfda_live": true,
+  "n_disprop_rows": 0,
+  "n_comparator_rows": 0,
+  "n_ddi_rows": 0,
+  "n_caers_rows": 4,
+  "n_ctgov_summary_rows": 123,
+  "n_spl_rows": 6,
+  "five_gate_audit": {
+    "G1_Exact_Deduplication_And_Role_Purity": {
+      "status": "CLEAN",
+      "detail": "OpenFDA report deduplication + element-wise True-PS bystander audit"
+    },
+    "G2_Endpoint_Separation_And_No_Pooling": {
+      "status": "CLEAN",
+      "detail": "6 clinical endpoint families; 26 distinct MedDRA PTs strictly separated"
+    },
+    "G3_Indication_Matched_Comparator_Control": {
+      "status": "PARTIAL",
+      "detail": "0 active-comparator 2x2 tests evaluated"
+    },
+    "G4_Within_vs_Cross_Arm_DDI_Separation": {
+      "status": "PARTIAL",
+      "detail": "0 DDI drug-pair x endpoint evaluations (WITHIN_ARM vs CROSS_ARM separated)"
+    },
+    "G5_MultiModal_Triangulation_And_No_Zero_Imputation": {
+      "status": "CLEAN",
+      "detail": "CT.gov v2 rows=123 | FDA SPL rows=6 | bot_MISS != 0.0 enforced"
+    }
+  },
+  "ledgers_detailed": {
+    "L1": {
+      "name": "Preregistration_And_Separated_Endpoint_Contract",
+      "state": "PASS"
+    },
+    "L2": {
+      "name": "FAERS_Deduplication_And_Exact_Role_Attribution",
+      "state": "PARTIAL"
+    },
+    "L3": {
+      "name": "No_OpenFDA_Array_Flattening_Bystander_Guard",
+      "state": "PASS"
+    },
+    "L4": {
+      "name": "Public_Data_Only_And_No_Zero_Imputation",
+      "state": "PASS"
+    },
+    "L5": {
+      "name": "Dual_Estimator_Disproportionality_ROR_PRR_IC025_EBGM",
+      "state": "NOT_EVALUABLE"
+    },
+    "L6": {
+      "name": "Indication_Matched_Active_Comparator_Control",
+      "state": "NOT_EVALUABLE"
+    },
+    "L7": {
+      "name": "Within_Arm_vs_Cross_Arm_DDI_Separation_Omega025",
+      "state": "NOT_EVALUABLE"
+    },
+    "L8": {
+      "name": "FDA_CAERS_Dietary_Supplement_Safety_Audit",
+      "state": "PASS"
+    },
+    "L9": {
+      "name": "CTGov_v2_Exact_Arm_Denominator_RCT_Triangulation",
+      "state": "PASS"
+    },
+    "L10": {
+      "name": "FDA_SPL_Label_Audit_And_Calibration_Controls",
+      "state": "PARTIAL"
+    },
+    "L11": {
+      "name": "Unit_Test_Suite_10_Deterministic_Checks",
+      "state": "PASS"
+    },
+    "L12": {
+      "name": "Reproducibility_SHA256_Manifests_And_Summary",
+      "state": "PASS"
+    }
+  },
+  "unit_tests": {
+    "passed": 10,
+    "total": 10,
+    "status": "PASS",
+    "details": {
+      "T1_FAERS_Deduplication_Contract": "PASS",
+      "T2_Separated_Endpoints_No_Pooling": "PASS",
+      "T3_OpenFDA_Array_Flattening_Guard": "PASS",
+      "T4_Disproportionality_ROR_PRR_IC025_EBGM": "PASS",
+      "T5_Indication_Matched_Comparator_Shift": "PASS",
+      "T6_Noren_Omega_DDI_Shrinkage": "PASS",
+      "T7_Within_vs_Cross_Arm_DDI_Strict_Separation": "PASS",
+      "T8_CTGov_v2_Arm_Denominator_And_ClopperPearson_CI": "PASS",
+      "T9_Registered_BH_FDR_And_No_Zero_Imputation": "PASS",
+      "T10_Ledger_L1_L12_And_JSON_Safe_Contract": "PASS"
+    }
+  },
+  "runtime_sec": 7.41
+}

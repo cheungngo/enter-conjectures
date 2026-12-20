@@ -1,0 +1,132 @@
+{
+  "study_id": "083EvI",
+  "roadmap_origin": "083DvQ",
+  "program_release": "083E_v3.0_ENTER_SIS_4.0",
+  "timestamp_utc": "2026-12-20T11:19:21.143808Z",
+  "verdict": "NULL_NO_DONOR_LEVEL_SPATIAL_SHIFT_DETECTED",
+  "BAR_INCREMENT": 0,
+  "PUBLIC_DATA_ONLY": true,
+  "senmayo_registry_sha256": "12c47ea77e0c5c88864703ebd537d82acf050cc8e9eed8807f6f19d8e457b2b8",
+  "ledgers": {
+    "L1": "PASS",
+    "L2": "PASS",
+    "L3": "PASS",
+    "L4": "PASS",
+    "L5": "PASS",
+    "L6": "PASS",
+    "L7": "PASS",
+    "L8": "PASS",
+    "L9": "PASS",
+    "L10": "PASS",
+    "L11": "PASS",
+    "L12": "PASS"
+  },
+  "input_sha256_count": 2,
+  "study_version": "v2.2-EnterGenomics-PurePython",
+  "env_info": {
+    "enter_core": true,
+    "enter_core_version": "2.1.0",
+    "scdrs_official": false,
+    "anndata": false,
+    "h5py": true,
+    "mode": "enter_core_2.1.0"
+  },
+  "provenance": {
+    "GSE220442_metadata.csv.gz": "CACHED:/working_dir/c_96e390a58eaca376/artifacts/file_generation/ttl=63d/intermediate/00_Studies_083E/083_Longevity_ThreeArm/083EvI_v2_cache/GSE220442_metadata.csv.gz",
+    "GSE220442_counts_and_images.tar.gz": "CACHED:/working_dir/c_96e390a58eaca376/artifacts/file_generation/ttl=63d/intermediate/00_Studies_083E/083_Longevity_ThreeArm/083EvI_v2_cache/GSE220442_counts_and_images.tar.gz"
+  },
+  "archive_audit": {
+    "n_members": 80,
+    "detected_layout": "MATRIX_MARKET_10X",
+    "mtx_files": [
+      "counts_and_images/1-1/filtered_feature_bc_matrix/matrix.mtx.gz",
+      "counts_and_images/18-64/filtered_feature_bc_matrix/matrix.mtx.gz",
+      "counts_and_images/2-3/filtered_feature_bc_matrix/matrix.mtx.gz",
+      "counts_and_images/2-5/filtered_feature_bc_matrix/matrix.mtx.gz",
+      "counts_and_images/2-8/filtered_feature_bc_matrix/matrix.mtx.gz",
+      "counts_and_images/T4857/filtered_feature_bc_matrix/matrix.mtx.gz"
+    ],
+    "tsv_csv_files": [
+      "counts_and_images/1-1/filtered_feature_bc_matrix/barcodes.tsv.gz",
+      "counts_and_images/1-1/filtered_feature_bc_matrix/features.tsv.gz",
+      "counts_and_images/1-1/metrics_summary.csv",
+      "counts_and_images/1-1/spatial/tissue_positions_list.csv",
+      "counts_and_images/18-64/filtered_feature_bc_matrix/barcodes.tsv.gz",
+      "counts_and_images/18-64/filtered_feature_bc_matrix/features.tsv.gz",
+      "counts_and_images/18-64/spatial/tissue_positions_list.csv.gz",
+      "counts_and_images/2-3/filtered_feature_bc_matrix/barcodes.tsv.gz",
+      "counts_and_images/2-3/filtered_feature_bc_matrix/features.tsv.gz",
+      "counts_and_images/2-3/spatial/tissue_positions_list.csv",
+      "counts_and_images/2-5/filtered_feature_bc_matrix/barcodes.tsv.gz",
+      "counts_and_images/2-5/filtered_feature_bc_matrix/features.tsv.gz",
+      "counts_and_images/2-5/spatial/tissue_positions_list.csv.gz",
+      "counts_and_images/2-8/filtered_feature_bc_matrix/barcodes.tsv.gz",
+      "counts_and_images/2-8/filtered_feature_bc_matrix/features.tsv.gz",
+      "counts_and_images/2-8/spatial/tissue_positions_list.csv.gz",
+      "counts_and_images/T4857/filtered_feature_bc_matrix/barcodes.tsv.gz",
+      "counts_and_images/T4857/filtered_feature_bc_matrix/features.tsv.gz",
+      "counts_and_images/T4857/spatial/tissue_positions_list.csv.gz"
+    ],
+    "h5_files": [
+      "counts_and_images/1-1/filtered_feature_bc_matrix.h5",
+      "counts_and_images/2-3/filtered_feature_bc_matrix.h5"
+    ],
+    "n_slices_loaded": 6
+  },
+  "meta_rows": 25293,
+  "calibration_panel": {
+    "DX1_Program_Disjointness_3WaySst_6WayAstro": {
+      "status": "CLEAN"
+    },
+    "DX2_Visium_URL_And_Metadata_Audit": {
+      "status": "CLEAN",
+      "meta_rows": 25293,
+      "detected_layout": "MATRIX_MARKET_10X"
+    },
+    "DX3_Housekeeping_Null_Spatial_Control": {
+      "status": "CLEAN",
+      "housekeeping_welch_p": 0.6845
+    },
+    "DX4_Donor_Level_AntiPseudoreplication": {
+      "status": "CLEAN",
+      "n_donors": 6,
+      "n_spots_aggregated": 25293
+    },
+    "DX5_Spatial_Autocorrelation_Positive_Control": {
+      "status": "CLEAN",
+      "mean_pos_ctrl_morans_I": 0.4525
+    }
+  },
+  "ledgers_detailed": {
+    "L1_Public_Access_And_URL_Fix": "PASS",
+    "L2_Archive_Inspection_Provenance": "PASS",
+    "L3_Program_Disjointness_Invariants": "PASS",
+    "L4_Donor_Pseudobulk_Independence": "PASS",
+    "L5_AD_vs_Control_Spatial_Contrasts": "PASS",
+    "L6_Laminar_GM_vs_WM_Specificity": "PASS",
+    "L7_Multiple_Testing_Correction": "PASS",
+    "L8_Positive_And_Negative_Controls": "PASS",
+    "L9_WithinSlice_Spatial_Uncoupling": "PASS",
+    "L10_scDRS_Polygenic_Enrichment": "PASS",
+    "L11_Claim_Traceability_Stratum": "PASS",
+    "L12_BAR_INCREMENT_0_Reproducibility": "PASS"
+  },
+  "unit_tests": {
+    "passed": 9,
+    "total": 9,
+    "status": "PASS",
+    "details": {
+      "T1_Corrected_GSE220442_URLs": "PASS",
+      "T2_Program_Disjointness": "PASS",
+      "T3_BH_FDR_Monotonicity": "PASS",
+      "T4_Metadata_Normalization": "PASS",
+      "T5_Morans_I_Spatial_Autocorrelation": "PASS",
+      "T6_scDRS_Matched_Control_Recovery": "PASS",
+      "T7_Sparse_Log2CPM": "PASS",
+      "T8_JSON_Safety": "PASS",
+      "T9_Core_Ledger_Contract_L1_L12": "PASS"
+    }
+  },
+  "summary_txt": "/working_dir/c_96e390a58eaca376/artifacts/file_generation/ttl=63d/intermediate/00_Studies_083E/083_Longevity_ThreeArm/083EvI_v2_results/083EvI_v2_summary.txt",
+  "runtime_sec": 33.94
+}

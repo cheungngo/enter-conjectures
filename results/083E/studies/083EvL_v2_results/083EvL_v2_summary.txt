@@ -1,0 +1,109 @@
+================================================================================================
+STUDY 083EvL (v2.1-EnterGenomics-PurePython; Roadmap 083DvT)
+Genetic Architecture of Human Longevity Beyond Major Cardiometabolic,
+Oncological and Neurodegenerative Diseases: Reference-Validated Multivariate GenomicSEM
+================================================================================================
+Timestamp (UTC)      : 2026-12-20T11:13:25.961810+00:00Z
+Formal 5-State Verdict: NOT_EVALUABLE
+Evidence Tier        : HUMAN_MULTIVARIATE_GENOMIC_SEM_RESIDUAL_LONGEVITY
+LDSC Estimation Tier : NO_OVERLAPPING_GWAS_STAGED
+Governance           : PUBLIC_DATA_ONLY=True | BAR_INCREMENT=0 | bot_MISS != 0.0
+Runtime Environment  : Colab=False | enter_core=True | enter_ldsc=True | R_GenomicSEM=False
+Unit Tests           : 10/10 (PASS)
+Total Runtime        : 0.33 seconds
+
+------------------------------------------------------------------------------------------------
+SECTION 1. PUBLIC GWAS INVENTORY, POLARITY LOCKING & ANTI-mvAge-OVERLAP GUARD
+------------------------------------------------------------------------------------------------
+Matched Staged GWAS Files: 0/15
+  - Lifespan_Timmers2019       | role=LONGEVITY_PRIMARY            | polarity=+1.0 | NOT_STAGED
+  - Healthspan_Zenin2019       | role=LONGEVITY_INDICATOR          | polarity=-1.0 | NOT_STAGED
+  - Longevity99_Deelen2019     | role=LONGEVITY_INDICATOR          | polarity=+1.0 | NOT_STAGED
+  - Frailty_Atkins2021         | role=LONGEVITY_INDICATOR          | polarity=-1.0 | NOT_STAGED
+  - mvAge_Rosoff2023           | role=LONGEVITY_QUARANTINED_COMPOSITE | polarity=+1.0 | NOT_STAGED [QUARANTINED_FROM_M1]
+  - CAD                        | role=DISEASE_M2_CV                | polarity=+1.0 | NOT_STAGED
+  - Stroke                     | role=DISEASE_M2_CV                | polarity=+1.0 | NOT_STAGED
+  - T2D                        | role=DISEASE_M3_METABOLIC         | polarity=+1.0 | NOT_STAGED
+  - AD                         | role=DISEASE_M4_NEURO             | polarity=+1.0 | NOT_STAGED
+  - LungCancer                 | role=DISEASE_M5_ONCO              | polarity=+1.0 | NOT_STAGED
+  - CKD                        | role=DISEASE_M5_RENAL             | polarity=+1.0 | NOT_STAGED
+  - COPD                       | role=DISEASE_M5_PULM              | polarity=+1.0 | NOT_STAGED
+  - Alt_CAD_CAC                | role=SENSITIVITY_ALT_CAD          | polarity=+1.0 | NOT_STAGED
+  - Alt_Metabolic_LDL          | role=SENSITIVITY_ALT_T2D          | polarity=+1.0 | NOT_STAGED
+  - Calib_AtopicDermatitis     | role=CALIBRATION_NEGATIVE_ORTHOGONAL | polarity=+1.0 | NOT_STAGED
+
+------------------------------------------------------------------------------------------------
+SECTION 2. MULTIVARIATE LDSC GENETIC COVARIANCE (S), Rg & JACKKNIFE SAMPLING (V)
+------------------------------------------------------------------------------------------------
+Multivariate LDSC matrix not estimated (insufficient staged overlapping GWAS in Z_GWAS/083E_cache).
+
+------------------------------------------------------------------------------------------------
+SECTION 3. NESTED LONGEVITY MODELS (M0-M6) & GAMMA PROJECTION-UNCERTAINTY PROPAGATION
+------------------------------------------------------------------------------------------------
+No nested M0-M5 conditioning models evaluated (awaiting staged longevity + disease GWAS).
+
+------------------------------------------------------------------------------------------------
+SECTION 4. PRE-REGISTERED 8-BRANCH ROBUSTNESS SENSITIVITY SUITE
+------------------------------------------------------------------------------------------------
+  - Exclude_APOE_chr19_44_46Mb       | status=NOT_EVALUABLE_MISSING_GWAS   | pi_resid=NA | CI/Range=NA
+  - Exclude_MHC_chr6_25_35Mb         | status=NOT_EVALUABLE_MISSING_GWAS   | pi_resid=NA | CI/Range=NA
+  - Exclude_7q22_3_chr7_104_109Mb    | status=NOT_EVALUABLE_MISSING_GWAS   | pi_resid=NA | CI/Range=NA
+  - Exclude_Major_Smoking_Loci       | status=NOT_EVALUABLE_MISSING_GWAS   | pi_resid=NA | CI/Range=NA
+  - Leave_One_Disease_Out            | status=NOT_EVALUABLE_MISSING_GWAS   | pi_resid=NA | CI/Range=NA
+  - Alt_CAD_GWAS                     | status=NOT_EVALUABLE_MISSING_GWAS   | pi_resid=NA | CI/Range=NA
+  - Alt_T2D_GWAS                     | status=NOT_EVALUABLE_MISSING_GWAS   | pi_resid=NA | CI/Range=NA
+  - Alt_Longevity_Anchor             | status=NOT_EVALUABLE_MISSING_GWAS   | pi_resid=NA | CI/Range=NA
+
+------------------------------------------------------------------------------------------------
+SECTION 5. REFERENCE-SOFTWARE PARITY AUDIT (ENTER-GENOMICS vs R GenomicSEM)
+------------------------------------------------------------------------------------------------
+  - Parity Tier                 : INTERNAL_ANALYTICAL_EXACT_PURE_PYTHON
+  - Internal Analytical DWLS err: 0.00e+00
+  - Internal Schur Cond err     : 3.80e-07
+  - External R GenomicSEM       : R_GENOMICSEM_NOT_INSTALLED (max_diff=None)
+
+------------------------------------------------------------------------------------------------
+SECTION 6. POSITIVE & NEGATIVE CALIBRATION CONTROLS
+------------------------------------------------------------------------------------------------
+  - No live overlapping longevity + disease GWAS staged; calibration evaluated on analytical unit tests only.
+
+------------------------------------------------------------------------------------------------
+SECTION 7. CGR v2 / ENTER-SIS 4.0 5-GATE AUDIT & SYNAPSE L1-L12 LEDGERS
+------------------------------------------------------------------------------------------------
+  - G1_Reference_And_Analytical_Parity: [CLEAN] tier=INTERNAL_ANALYTICAL_EXACT_PURE_PYTHON | max_err_dwls=0.0 | max_err_schur=3.8e-07
+  - G2_No_mvAge_Overlap_In_M1: [CLEAN] mvAge_Rosoff2023 strictly quarantined from M1 common factor indicators
+  - G3_Gamma_Uncertainty_Propagation: [PARTIAL] Delta-Method + B=5000 Monte Carlo propagation active
+  - G4_Affirmative_5State_Falsification_Gate: [CLEAN] Uninformative/underpowered nulls strictly blocked from SUPPORTED classification
+  - G5_Robustness_And_Calibration_Control: [PARTIAL] 8 pre-registered robustness branches registered | calibration_pass=False
+
+  - L1 (Preregistration_And_5State_Falsification_Contract): PASS
+  - L2 (Public_GWAS_Discovery_And_Polarity_Locking): NOT_EVALUABLE
+  - L3 (No_mvAge_Constituent_Overlap_Guard_In_M1): PASS
+  - L4 (Public_Data_Only_And_No_Zero_Imputation): PASS
+  - L5 (Multivariate_LDSC_S_Rg_V_Matrix_Estimation): NOT_EVALUABLE
+  - L6 (Reference_Software_And_Analytical_Parity_Audit): PASS
+  - L7 (Nested_Models_M0_to_M6_Execution): NOT_EVALUABLE
+  - L8 (Gamma_Projection_Uncertainty_Propagation_Delta_MC): NOT_EVALUABLE
+  - L9 (Eight_Branch_Robustness_Sensitivity_Suite): PARTIAL
+  - L10 (Calibration_Controls_And_Registered_BH_FDR): PARTIAL
+  - L11 (Unit_Test_Suite_10_Deterministic_Checks): PASS
+  - L12 (Reproducibility_SHA256_Manifests_And_Summary): PASS
+
+------------------------------------------------------------------------------------------------
+SECTION 8. DETERMINISTIC UNIT TEST SUITE (10/10) & OUTPUT MANIFEST
+------------------------------------------------------------------------------------------------
+  - T1_Falsification_Gate_Null_Not_Supported: PASS
+  - T2_Falsification_Gate_Equivalence_Exclusion: PASS
+  - T3_Falsification_Gate_Affirmative_Support_And_Parity_Fail: PASS
+  - T4_No_mvAge_Overlap_In_M1_Contract: PASS
+  - T5_Schur_Complement_Exact_Residual_Recovery: PASS
+  - T6_Delta_Method_vs_MonteCarlo_Gamma_Uncertainty_Parity: PASS
+  - T7_DWLS_Common_Factor_M1_Exact_Recovery: PASS
+  - T8_TwoFactor_M6_DWLS_Recovery: PASS
+  - T9_Near_PSD_Smoothing_And_BH_FDR_No_Zero_Imputation: PASS
+  - T10_Ledger_L1_L12_And_JSON_Safe_Contract: PASS
+
+  - 083EvL_v2_nested_models_M0_M5.csv (1 bytes | sha256=01ba4719c80b6fe9...)
+  - 083EvL_v2_robustness_sensitivities_8branch.csv (533 bytes | sha256=ab317519ae813f58...)
+  - 083EvL_v2_sem_models_and_parity.json (458 bytes | sha256=31f657436e09a53b...)
+================================================================================================

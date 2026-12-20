@@ -1,0 +1,69 @@
+======================================================================================================
+STUDY 083EvE (v2.1-EnterGenomics-PurePython; Roadmap 083DvM)
+Cellular Origin and Temporal Specificity of Senescence-Associated Transcription
+in Human Skeletal Muscle Aging and Frailty
+======================================================================================================
+Timestamp (UTC)      : 2026-12-20T11:21:13.406768Z
+Epistemic Verdict    : MONOTONIC_OR_NULL_MUSCLE_SENESCENCE_NO_INFLECTION
+Cohorts Evaluated    : GTEx_Muscle=MUSCLE_PANEL_CACHE | GSE167186=GSE167186_NOT_CACHED | GSE113165=GSE113165_NO_SYMBOL_OVERLAP
+Packages Verified    : enter_genomics=True | enter_core=True
+Governance Invariants: BAR_INCREMENT=0 | PUBLIC_DATA_ONLY=True | CDKN1A/2A_Excluded_From_SenMayo=True
+Unit Tests           : 8/8 (PASS) | Runtime: 1.38 s
+
+1. FAIL-CLOSED 12-LEDGER AUDIT TRUTH TABLE
+------------------------------------------------------------------------------------------------------
+Summary: 11/12 PASS
+  L1   | PASS
+  L2   | PASS
+  L3   | PASS
+  L4   | PASS
+  L5   | PASS
+  L6   | PASS
+  L7   | PASS
+  L8   | PASS
+  L9   | PARTIAL
+  L10  | PASS
+  L11  | PASS
+  L12  | PASS
+
+2. CALIBRATION & NEGATIVE-CONTROL SUITE (DX1-DX5)
+------------------------------------------------------------------------------------------------------
+  DX1_No_CDKN_In_SenMayo               | CLEAN                | n_senmayo_genes=121
+  DX2_Hinge_And_RCS_Calibration        | CLEAN                | syn_hinge60_p=0.0, syn_linear_null_p=0.8077
+  DX3_Housekeeping_Null_Nonlin         | WARNING_HK_NONLIN    | hinge_60_p_nonlin=0.001
+  DX4_Donor_Deduplication_Audit        | CLEAN                | n_cross_cohort_duplicates=0
+  DX5_Hardy_Ischemia_Covariates        | CLEAN                | covariates=['SEX', 'SMRIN', 'SMTSISCH', 'DTHHRDY']
+
+3. AIMS 1 & 2: NONLINEAR AGING MODELS IN GTEx MUSCLE - SKELETAL (COVARIATE-ADJUSTED)
+------------------------------------------------------------------------------------------------------
+  Program                      Genes  Lin/Dec  H55_dSlp     H55_P  H60_dSlp     H60_P  H60_FDR     RCS_P  Late60_d
+  SenMayo_Authentic           121/121    0.061    0.0062     0.168    0.0101     0.145    0.242     0.196     0.219
+  CDKN_Independent_Validation    6/6    0.110    0.0170     0.007    0.0253     0.009    0.067     0.023     0.242
+  CellAge_DNA_Damage             9/9    0.053    0.0157     0.011    0.0238     0.013    0.067     0.034     0.199
+  SASP_Core                    10/10    0.064    0.0076     0.169    0.0117     0.170    0.243     0.333     0.273
+  Inflammatory_Infiltration      9/9    0.036    0.0085     0.124    0.0151     0.079    0.158     0.234     0.146
+  Fibrosis                       8/9    0.109    0.0079     0.310    0.0121     0.316    0.351     0.271     0.402
+  Denervation                    7/7    0.052    0.0123     0.053    0.0219     0.026    0.086 3.657e-04     0.063
+  Proteolysis_Atrophy            8/8   -0.008    0.0139     0.041    0.0219     0.038    0.095     0.100    -0.077
+  Mito_Dysfunction               5/6   -0.005 2.627e-04     0.968 2.615e-04     0.980    0.980     0.507     0.095
+  Muscle_Regeneration            6/6    0.058    0.0084     0.153    0.0115     0.205    0.256     0.250     0.218
+  CTRL_Housekeeping_Null       15/15    0.059    0.0183     0.003    0.0316     0.001       NA     0.001     0.192
+
+4. AIM 3: 7-COMPARTMENT SKELETAL MUSCLE CELLULAR ORIGIN OF SENMAYO & CDKN
+------------------------------------------------------------------------------------------------------
+  Compartment             MeanFrac   Age_Dec      Age_P  r_SenMayo    r_CDKN
+  Type_I_Myonuclei           0.172   -0.0025  4.264e-05     -0.774    -0.645
+  Type_II_Myonuclei          0.159   -0.0026      0.001     -0.585    -0.519
+  Satellite_MuSC             0.113    0.0010  4.704e-06      0.499     0.330
+  FAP_FibroAdipogenic        0.136    0.0029  2.910e-14      0.566     0.194
+  Endothelial                0.152 7.644e-05      0.670     -0.014     0.123
+  Pericyte_SMC               0.151 3.273e-04      0.099     -0.025    -0.122
+  Macrophage_Myeloid         0.117 7.807e-04      0.302      0.453     0.563
+  SenMayo Hinge-60 AFTER 7-Compartment Adjustment: delta_slope=-0.0017 | P_nonlin=0.6426
+  SenMayo Hinge-60 AFTER Competing-Program Adjustment (Fibrosis+Inflam+Denerv+Proteol+Mito): delta_slope=-0.0042 | P_nonlin=0.1073
+
+5. AIM 4: EXTERNAL HUMAN COHORTS — SARCOPENIA (GSE167186) & DISUSE ATROPHY (GSE113165)
+------------------------------------------------------------------------------------------------------
+  GSE167186 (Aging/Sarcopenia): status=NOT_EVALUABLE_NO_GSE167186 | counts=None
+  GSE113165 (Disuse Atrophy)  : status=NOT_EVALUABLE_NO_GSE113165 | counts=None
+======================================================================================================

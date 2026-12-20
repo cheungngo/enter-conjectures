@@ -1,0 +1,104 @@
+{
+  "deconv_parity": {
+    "Excitatory_Neuron_vs_Proxy_Neuron": 0.9113,
+    "Astrocyte_vs_Proxy_Astrocyte": 0.7493,
+    "Oligodendrocyte_vs_Proxy_Oligo": 0.9504,
+    "Microglia_vs_Proxy_Microglia": 0.9606,
+    "Endothelial_vs_Proxy_Endothelial": 0.9206,
+    "Pericyte_VSMC_vs_Proxy_Mural": 0.8414
+  },
+  "e1_within_tissue_median_rho": {
+    "GSH_Synthesis": 0.5664,
+    "GSH_Regeneration": 0.6284,
+    "GSH_Utilization": 0.4862,
+    "GSH_Utilization_NoGPX4": 0.4544,
+    "GSH_Degradation": 0.1658,
+    "Cystine_Transport": 0.1145,
+    "NRF2_Response": 0.3789,
+    "NAD_Synthesis_Salvage": 0.3814,
+    "NAD_Consumption": 0.4896,
+    "Mitophagy": 0.4799,
+    "Mito_Dynamics": 0.6983
+  },
+  "e2_across_tissue_oxphos_gsh": {
+    "ALL_TISSUES_UNADJ": {
+      "n_tissues": 49,
+      "rho": 0.7234,
+      "p": 4.3260194998223156e-09
+    },
+    "PERIPHERAL_ONLY_UNADJ": {
+      "n_tissues": 36,
+      "rho": 0.4116,
+      "p": 0.01263163847981397
+    },
+    "ALL_TISSUES_COMP_ADJ": {
+      "n_tissues": 49,
+      "rho": 0.5069,
+      "p": 0.00020151481884511264
+    },
+    "PERIPHERAL_ONLY_COMP_ADJ": {
+      "n_tissues": 36,
+      "rho": 0.1699,
+      "p": 0.32190219620141053
+    }
+  },
+  "e4_brain_compositional_shifts": [
+    {
+      "compartment": "Excitatory_Neuron",
+      "mean_frac": 0.1178,
+      "beta_age_decade": -0.0015662798180216607,
+      "se_age_decade": 0.0005067031651098456,
+      "p_age": 0.0021406831567038205
+    },
+    {
+      "compartment": "Inhibitory_Neuron",
+      "mean_frac": 0.105,
+      "beta_age_decade": -0.0027063638847890413,
+      "se_age_decade": 0.0008989319780879391,
+      "p_age": 0.002780603676812611
+    },
+    {
+      "compartment": "Astrocyte",
+      "mean_frac": 0.1508,
+      "beta_age_decade": 0.0011798078979408442,
+      "se_age_decade": 0.0007114383039947476,
+      "p_age": 0.09807149471445814
+    },
+    {
+      "compartment": "Oligodendrocyte",
+      "mean_frac": 0.1291,
+      "beta_age_decade": -0.0009650415184566366,
+      "se_age_decade": 0.0005340384674984908,
+      "p_age": 0.07154106711979343
+    },
+    {
+      "compartment": "OPC",
+      "mean_frac": 0.1312,
+      "beta_age_decade": -0.0005919374442215737,
+      "se_age_decade": 0.0005193794453955172,
+      "p_age": 0.255126746019628
+    },
+    {
+      "compartment": "Microglia",
+      "mean_frac": 0.11,
+      "beta_age_decade": 0.002652704295744839,
+      "se_age_decade": 0.0015235856614544978,
+      "p_age": 0.08247448584406043
+    },
+    {
+      "compartment": "Endothelial",
+      "mean_frac": 0.1268,
+      "beta_age_decade": 0.0013791015909508772,
+      "se_age_decade": 0.0010156556366471689,
+      "p_age": 0.17531689780828305
+    },
+    {
+      "compartment": "Pericyte_VSMC",
+      "mean_frac": 0.1292,
+      "beta_age_decade": 0.0006180088802690966,
+      "se_age_decade": 0.0006205336973325705,
+      "p_age": 0.31991565689581186
+    }
+  ],
+  "e3_e5_seaad_status": "NOT_EVALUABLE_NO_SEAAD_CACHE"
+}
