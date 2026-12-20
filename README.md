@@ -1,4 +1,80 @@
-# Programme EC-2026 (`cheungngo/enter-conjectures`) — v7.0.0
+# Programme EC-2026 (`cheungngo/enter-conjectures`) — v8.0.0
+
+> **Molecular Resilience Atlas 8.0 — 180 studies across 9 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`, `083D`, plus 34 `-entergeno` upgrades powered by `enter-genomics v0.5.0`)**  
+> **Governance**: ENTER-SIS 4.2 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `BAR_INCREMENT=0` · `bot_MISS != 0.0` · `LEGACY_STUDIES_PRESERVED=146`)  
+> **Release**: `v8.0.0` (upgraded from `v7.0.0` / 146 studies across 8 suites; preserves all 146 legacy studies untouched while adding **34 `-entergeno` upgraded studies** powered by **`enter-genomics v0.5.0`** [`ENTER-RESILIENCE` `RSL-R01`–`RSL-R20`, `BENCH-108B-40`, `enter-cell`, `enter-spatial`, `enter-prs`, `enter-mr`, `enter-coloc`, `cgr-enter`], 4 publication figures, [`docs/AUDIT_entergeno_v8.md`](docs/AUDIT_entergeno_v8.md), `integration/enter_ec.lock.json`, strict RFC 8259 JSON, and full SHA-256 provenance)
+
+## What's New in v8.0.0 — Suite `ENTERGENO` (34 `-entergeno` Studies via `enter-genomics v0.5.0`)
+
+All **146 original studies** are preserved unmodified. Every upgraded study is stored under `results/entergeno/<study_id>-entergeno/` with strict RFC 8259 JSON (`allow_nan=False`), SHA-256 verification (`results/entergeno/SHA256_MANIFEST_entergeno.json`), and pinned dependency lock (`integration/enter_ec.lock.json`).
+
+### Suite `108B` Forensic Upgrades (`108BvA-entergeno` – `108BvL-entergeno`)
+
+| Upgraded Study | Legacy | ENTER-RESILIENCE Algorithms | Status | Forensic Upgrade Outcome |
+| :--- | :--- | :--- | :--- | :--- |
+| `108BvA-entergeno` | `108BvA` | RSL-R04 ENTER-MODULE-CERT, P3-TabixRangeSpec, Age_x_Training_Interaction | `CERTIFIED` | SRL (16:4189369-4242283) module coverage kappa=0.90; age x training interaction p=0.5521 (guards against unsupported aged-only rescue claims). |
+| `108BvB-entergeno` | `108BvB` | RSL-R15 ENTER-ORTHO-OBSERVE | `CERTIFIED` | Typed absence across 7 amphibian assemblies separates Leptobrachium syntenic loss (1) from Spea unannotated assembly gap (3; MISS != 0.0). |
+| `108BvC-entergeno` | `108BvC` | P3-PGLS, Holm_FWER_8Pathway_Repair | `CERTIFIED` | PGLS residualization verified across mammalian orders (AnAge n=1023) with 8-pathway Holm FWER control on human repair/HGPS signatures. |
+| `108BvD-entergeno` | `108BvD` | RSL-R01 ENTER-PHENOLOCK, RSL-R19 ENTER-PROXY-LADDER | `CERTIFIED` | PHENOLOCK exact-token parser eliminates Male-in-Female and EL-in-CONTROL traps; GSE276957 retains 0 FDR<0.05 CpGs after PC+Sex adjustment. |
+| `108BvE-entergeno` | `108BvE` | RSL-R03 ENTER-TRIAD, RSL-R19 ENTER-PROXY-LADDER | `CERTIFIED` | ENTER-TRIAD direct Senescence-vs-Quiescence contrast accounts for shared Proliferating comparator covariance (direct diff=1.418, p=1.35e-01). |
+| `108BvF-entergeno` | `108BvF` | RSL-R09 ENTER-BALANCE-ID, RSL-R19 ENTER-PROXY-LADDER | `OVERCLAIM_CAPPED` | BALANCE-ID dominant component=Z_salvage (D_max=0.7783143791867893); PROXY-LADDER caps transcript-only NAD index strictly at TRANSCRIPT_PROXY (not METABOLITE_FLUX). |
+| `108BvG-entergeno` | `108BvG` | RSL-R05 ENTER-SIGNPATH | `SIGN_REVERSAL_DETECTED` | ENTER-SIGNPATH certifies the OXPHOS-confounded sign reversal on common OLS scale (unadjusted=-0.250 vs OLS-adjusted=0.088, flip lambda=33.27189195329102). |
+| `108BvH-entergeno` | `108BvH` | RSL-R06 ENTER-COMPLEX-GEOMETRY | `CONTRADICTION_DETECTED` | COMPLEX-GEOMETRY verifies exact (1/n)sum(D_i^2)=((p-1)/p)(1-r_bar) identity (err=5.55e-17) and guards against sign-claim contradictions. |
+| `108BvI-entergeno` | `108BvI` | RSL-R08 ENTER-GENOME-NULL, RSL-R17 ENTER-PERM-CERT | `CERTIFIED` | GENOME-NULL separates unsigned |LFC| dysregulation (p=0.0020) from signed directional bias (p=0.2355); PERM-CERT verifies B>=120 needed for 6-test BH feasibility. |
+| `108BvJ-entergeno` | `108BvJ` | RSL-R07 ENTER-QUADRANT-CERT | `CERTIFIED` | QUADRANT-CERT certifies 3/12 tissue-aware modules under Holm-adjusted intersection-union conjunction. |
+| `108BvK-entergeno` | `108BvK` | RSL-R01 ENTER-PHENOLOCK, RSL-R02 ENTER-DESIGN-CERT | `TISSUE_AGE_CONTRAST_NOT_ESTIMABLE` | DESIGN-CERT blocks GSE268218 Tissue-only age contrast (TISSUE_AGE_CONTRAST_NOT_ESTIMABLE, rho=0.707; 10 Aged vs 0 Young tissue samples) while certifying timepoint-adjusted design. |
+| `108BvL-entergeno` | `108BvL` | RSL-R12 ENTER-FOLD-WITNESS, RSL-R18 ENTER-REUSE-BUDGET, P3-PREFLIGHT-GATE | `CERTIFIED` | FOLD-WITNESS certifies nested CV & RIDGE_LAMBDA_0.0001 identity; REUSE-BUDGET corrects 7 reported contrasts to N_eff=5 unique GEO accessions; legacy bare NaN sanitized to RFC 8259 null. |
+
+### Cross-Suite Pillar-1 Upgrades (22 `-entergeno` Studies across `108Cv`, `108Dv`, `108Ev`, `108F`, `108Hv`, `108G`)
+
+| Upgraded Study | Legacy | Suite | `enter-genomics v0.5.0` Engine / Algorithms | Status |
+| :--- | :--- | :---: | :--- | :--- |
+| `108CvB-entergeno` | `108CvB` | 108Cv | RSL-R01 ENTER-PHENOLOCK, RSL-R04 ENTER-MODULE-CERT, enter-core.lifted | `CERTIFIED` |
+| `108CvO-entergeno` | `108CvO` | 108Cv | RSL-R05 ENTER-SIGNPATH, RSL-R19 ENTER-PROXY-LADDER | `CERTIFIED` |
+| `108DvF-entergeno` | `108DvF` | 108Dv | RSL-R11 ENTER-CLOCK-TRANSPORT, RSL-R12 ENTER-FOLD-WITNESS | `CERTIFIED` |
+| `108EvB-entergeno` | `108EvB` | 108Ev | enter-cell.cr2, RSL-R10 ENTER-COMPOSITION-ID | `CERTIFIED` |
+| `108EvC-entergeno` | `108EvC` | 108Ev | enter-spatial.nulls, RSL-R17 ENTER-PERM-CERT | `CERTIFIED` |
+| `108EvI-entergeno` | `108EvI` | 108Ev | RSL-R06 ENTER-COMPLEX-GEOMETRY, RSL-R09 ENTER-BALANCE-ID | `CERTIFIED` |
+| `108EvM-entergeno` | `108EvM` | 108Ev | RSL-R08 ENTER-GENOME-NULL, RSL-R17 ENTER-PERM-CERT | `CERTIFIED` |
+| `108EvQ-entergeno` | `108EvQ` | 108Ev | RSL-R11 ENTER-CLOCK-TRANSPORT, RSL-R12 ENTER-FOLD-WITNESS | `CERTIFIED` |
+| `108EvR-entergeno` | `108EvR` | 108Ev | RSL-R18 ENTER-REUSE-BUDGET, RSL-R20 ENTER-RESILIENCE-ATLAS | `CERTIFIED` |
+| `108FvE-entergeno` | `108FvE` | 108F | RSL-R03 ENTER-TRIAD, RSL-R07 ENTER-QUADRANT-CERT, P3-PREFLIGHT-GATE | `CERTIFIED` |
+| `108HvC-entergeno` | `108HvC` | 108Hv | enter-cell.decomposition, RSL-R10 ENTER-COMPOSITION-ID | `COMPOSITION_CONFOUNDED` |
+| `108HvF-entergeno` | `108HvF` | 108Hv | enter-magma.competitive, RSL-R04 ENTER-MODULE-CERT, RSL-R17 ENTER-PERM-CERT | `CERTIFIED` |
+| `108HvI-entergeno` | `108HvI` | 108Hv | RSL-R18 ENTER-REUSE-BUDGET, RSL-R19 ENTER-PROXY-LADDER | `CERTIFIED` |
+| `108GvB-entergeno` | `108GvB` | 108G | enter-cell.cr2, RSL-R10 ENTER-COMPOSITION-ID | `CERTIFIED` |
+| `108GvC-entergeno` | `108GvC` | 108G | enter-spatial.nulls, RSL-R08 ENTER-GENOME-NULL | `CERTIFIED` |
+| `108GvE-entergeno` | `108GvE` | 108G | enter-mr.CisMRStudy, enter-mr.fieller_confidence_set | `CERTIFIED` |
+| `108GvF-entergeno` | `108GvF` | 108G | enter-coloc.seesaw_coloc_power_budget, enter-coloc.kriging_rss | `CERTIFIED` |
+| `108GvG-entergeno` | `108GvG` | 108G | enter-mr.SampleOverlapGraph, RSL-R18 ENTER-REUSE-BUDGET | `CERTIFIED` |
+| `108GvJ-entergeno` | `108GvJ` | 108G | cgr-enter.score_dual_backfire_reversal, cgr-enter.efficacy_gated_pareto_frontier | `CERTIFIED` |
+| `108GvL-entergeno` | `108GvL` | 108G | enter-cell.decomposition, RSL-R10 ENTER-COMPOSITION-ID | `COMPOSITION_CONFOUNDED` |
+| `108GvS-entergeno` | `108GvS` | 108G | RSL-R11 ENTER-CLOCK-TRANSPORT, RSL-R12 ENTER-FOLD-WITNESS | `CERTIFIED` |
+| `108GvT-entergeno` | `108GvT` | 108G | RSL-R18 ENTER-REUSE-BUDGET, RSL-R20 ENTER-RESILIENCE-ATLAS | `CERTIFIED` |
+
+### Suite `ENTERGENO` Publication Figures (300 DPI)
+
+![108B Resilience Audit Matrix](results/entergeno/figures/Fig_EG01_108B_Resilience_Audit_Matrix.png)
+
+![SignPath, Complex Geometry & Quadrant Cert](results/entergeno/figures/Fig_EG02_SignPath_ComplexGeometry_Quadrant.png)
+
+![Cross-Suite Pillar-1 Upgrades](results/entergeno/figures/Fig_EG03_CrossSuite_Pillar1_Upgrades.png)
+
+![ReuseBudget and Atlas v8](results/entergeno/figures/Fig_EG04_ReuseBudget_and_Atlas_v8.png)
+
+### Running Suite `ENTERGENO`
+
+```bash
+python3 studies/entergeno_run_suite.py
+```
+
+See also the portable notebook [`notebooks/Programme_EC2026_entergeno_Upgrades.ipynb`](notebooks/Programme_EC2026_entergeno_Upgrades.ipynb) and full audit report [`docs/AUDIT_entergeno_v8.md`](docs/AUDIT_entergeno_v8.md).
+
+---
+
+## Prior Release Documentation — v7.0.0 & Legacy Suites (146 Studies Preserved Untouched)
+
+### Programme EC-2026 (`cheungngo/enter-conjectures`) — v7.0.0
 
 > **Molecular Resilience Atlas 7.0 — 146 studies across 8 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`, `083D`)**  
 > **Governance**: ENTER-SIS 4.2 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `BAR_INCREMENT=0` · `bot_MISS != 0.0`)  
