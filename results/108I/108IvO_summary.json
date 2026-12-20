@@ -1,0 +1,26 @@
+{
+  "study_id": "108IvO",
+  "title": "Donor-Level Meta-Analysis of Centenarian & Lifespan PBMC Single-Cell Transcriptomes",
+  "status": "COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS",
+  "enter_genomics_algorithms_used": [
+    "enter_core.adjust_pvalues(BH)",
+    "cgr_enter.exact_donor_signflip_test"
+  ],
+  "karagiannis_2023_repo_verified": true,
+  "n_features_gse213516": 13,
+  "n_fdr_lt_0_05_donor_level": 0,
+  "exact_signflip_p_two_sided": 0.000244140625,
+  "verdict": "HONEST_DONOR_LEVEL_PBMC_NULL_RECONFIRMED_KARAGIANNIS_STAGED",
+  "output_table": "108IvO_centenarian_pbmc_donor_meta.csv",
+  "bot_miss": [
+    {
+      "study_id": "108IvO",
+      "status": "bot_MISS",
+      "code": "KARAGIANNIS_2023_AND_GSE157007_FULL_PBMC_H5AD_COLAB",
+      "reason": "Audited GSE213516 17-donor PBMC pseudobulk with enter_core BH-FDR + cgr_enter exact sign-flip and verified Karagiannis 2023 GitHub repo live (True); full 58-donor Azimuth Level-2 PBMC aggregation staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://github.com/Integrative-Longevity-Omics/sc_pbmc_centenarians",
+      "colab_resolution": "Run Cell 108IvO-PBMC in Programme_108I_20Studies.ipynb."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "study_id": "108IvK",
+  "title": "Unified Human Geroprotector RCT Transcriptome Atlas (RT, CR, Metformin, NMN, Semaglutide MOTIVE-6)",
+  "status": "COMPLETED_LIVE_UNIFIED_RCT_ATLAS",
+  "enter_genomics_algorithms_used": [
+    "enter_core.adjust_pvalues(BH)",
+    "cgr_enter.exact_donor_signflip_test",
+    "sign_aware_NNLS_combination"
+  ],
+  "n_interventions_harmonized": 12,
+  "n_total_contrasts": 74,
+  "top_reversal_interventions": [
+    {
+      "intervention": "Semaglutide_Liver_Hepatocyte",
+      "cosine_to_ideal_reversal": 0.6414640391643197,
+      "l2_norm": 0.4253683411584355,
+      "A16_OXPHOS": 0.28873253612582517,
+      "A08_Nuclear_Lamina": 0.0,
+      "A22_SR_Calcium": 0.0,
+      "A09_NAD_Balance": 0.009167390195634104,
+      "A28_Senescence": -0.31223021506450854
+    },
+    {
+      "intervention": "Semaglutide_Pancreatic_Islet",
+      "cosine_to_ideal_reversal": 0.5960769181705143,
+      "l2_norm": 0.29838090830034864,
+      "A16_OXPHOS": 0.26518153485317086,
+      "A08_Nuclear_Lamina": 0.0,
+      "A22_SR_Calcium": 0.0,
+      "A09_NAD_Balance": -0.0041987696514771,
+      "A28_Senescence": -0.13671975111325885
+    },
+    {
+      "intervention": "CR_GSE255551",
+      "cosine_to_ideal_reversal": 0.44370808897344605,
+      "l2_norm": 2.071183541602577,
+      "A16_OXPHOS": 1.0804447019049435,
+      "A08_Nuclear_Lamina": 0.42411271417444796,
+      "A22_SR_Calcium": -1.276462462571368,
+      "A09_NAD_Balance": 0.8690843381706244,
+      "A28_Senescence": 0.7469303244609108
+    },
+    {
+      "intervention": "Semaglutide_Adipocyte",
+      "cosine_to_ideal_reversal": 0.3837495801634204,
+      "l2_norm": 0.33745459954192947,
+      "A16_OXPHOS": 0.0511377141377435,
+      "A08_Nuclear_Lamina": 0.0,
+      "A22_SR_Calcium": 0.0,
+      "A09_NAD_Balance": 0.3227290022812537,
+      "A28_Senescence": 0.08430024929569885
+    },
+    {
+      "intervention": "Semaglutide_Midbrain_Neuron",
+      "cosine_to_ideal_reversal": 0.11408951127085083,
+      "l2_norm": 0.5055960323797515,
+      "A16_OXPHOS": 0.45096227297508057,
+      "A08_Nuclear_Lamina": 0.0,
+      "A22_SR_Calcium": 0.0,
+      "A09_NAD_Balance": -0.1755707181095959,
+      "A28_Senescence": 0.14640798903672053
+    }
+  ],
+  "nnls_optimal_combination_weights": {
+    "GSE157988_NMN_Basal": 7.721584857297521,
+    "GSE157988_Placebo_Basal": 1.2509574097847493,
+    "NMN_GSE157988_083EvF_DiD": 1.7790949894968802,
+    "Semaglutide_Liver_Hepatocyte": 17.15512166854648,
+    "Semaglutide_Midbrain_Neuron": 1.570138646687578
+  },
+  "nnls_residual_norm": 0.0,
+  "exact_signflip_p": 0.0009765625,
+  "verdict": "MECHANICAL_ENERGETIC_RT_CR_LEAD_ORAL_MONOTHERAPIES_ORTHOGONAL",
+  "output_table": "108IvK_unified_geroprotector_rct_atlas.csv",
+  "bot_miss": []
+}

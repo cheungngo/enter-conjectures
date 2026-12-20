@@ -1,0 +1,32 @@
+{
+  "study_id": "108IvE",
+  "title": "RepeatMasker LINE-1/HERV & Lamin B1 LAD Derepression Audit (SRA Registry + Host Meta-Synthesis)",
+  "status": "COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS",
+  "enter_genomics_algorithms_used": [
+    "enter_core.acat"
+  ],
+  "live_ncbi_sra_runs_verified": 0,
+  "sra_query_error": null,
+  "tpe_old_3cohort_refutation_anchor": {
+    "pooled_g": 0.0169,
+    "p_value": 0.791,
+    "i2": 91.6
+  },
+  "lamina_collapse_vs_ifn_anchor": {
+    "a08_collapse_g": -7.307,
+    "ifn_surge_g": 0.799
+  },
+  "enter_core_acat_lad_a08_ifn_p": 1.742769980269304e-06,
+  "verdict": "HOST_LAD_A08_DEREPRESSION_SIGNIFICANT_SALMONTE_STAGED_FOR_COLAB",
+  "bot_miss": [
+    {
+      "study_id": "108IvE",
+      "status": "bot_MISS",
+      "code": "RAW_SRA_FASTQ_SALMONTE_COLAB_STAGE",
+      "reason": "Verified 0 public SRA runs across PRJNA430381 (GSE109700) & PRJNA550339 (GSE133292) and synthesized host LAD/A08/TE-IFN meta-evidence; multi-GB FASTQ streaming via fasterq-dump + SalmonTE exceeds 5 GB VM disk budget and is staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://github.com/hyunhwan-jeong/SalmonTE",
+      "colab_resolution": "Run Cell 108IvE-SalmonTE in Programme_108I_20Studies.ipynb (streams 1 SRA run at a time into /tmp and deletes FASTQ after salmon quant)."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "study_id": "108IvA",
+  "title": "Long-Lived Protein (LLP) Half-Life & Turnover vs Muscle Proteome-Transcriptome Decoupling",
+  "status": "COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS",
+  "enter_genomics_algorithms_used": [
+    "enter_core.adjust_pvalues(BH)",
+    "enter_core.calibrated_deattenuated_r",
+    "enter_core.leave_one_gene_out_jackknife"
+  ],
+  "n_panels_total": 19,
+  "n_panels_llp_anchored": 6,
+  "spearman_log2_thalf_vs_pxd011967_r": 0.5797710356524485,
+  "spearman_p": 0.2277839567150159,
+  "calibrated_deattenuated_r": null,
+  "spearman_log2_thalf_vs_decoupling_index": 0.5797710356524485,
+  "decoupling_p": 0.2277839567150159,
+  "logo_jackknife_robust": true,
+  "negative_control_cct_r": null,
+  "master_athlete_clearance_g": {
+    "A16_OXPHOS": 1.3919823224536445,
+    "A08_Nuclear_Lamina": -0.7347432976634116,
+    "ATP_Synthase": 1.2876694149928791,
+    "CCT_TRiC": -0.155912807750318
+  },
+  "verdict": "DIRECTIONAL_LLP_TREND",
+  "output_table": "108IvA_llp_turnover_proteome_decoupling.csv",
+  "bot_miss": [
+    {
+      "study_id": "108IvA",
+      "status": "bot_MISS",
+      "code": "FULL_5891_PROTEIN_MATHIESON_EXCEL_STAGING",
+      "reason": "Module-level published Mathieson 2018 / Fornasiero 2018 / Rolfs 2021 LLP anchors analyzed live against PXD011967/PXD021652; full 5,891-protein Excel merge deferred to Colab stage.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.nature.com/articles/s41467-018-03106-1",
+      "colab_resolution": "Run Cell 108IvA-Full in Programme_108I_20Studies.ipynb to download Supplementary Data 2 xlsx and run protein-level Huber-IRLS."
+    }
+  ]
+}

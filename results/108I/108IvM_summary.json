@@ -1,0 +1,40 @@
+{
+  "study_id": "108IvM",
+  "title": "Skeletal Muscle EPIC DNAm Meta-Analysis of STIM1 cg16105258 & 3-Layer SOCE Switch",
+  "status": "COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS",
+  "enter_genomics_algorithms_used": [
+    "enter_core.pool_effects(RE_PM_HKSJ)",
+    "enter_core.adjust_pvalues(BH)",
+    "cgr_enter.tost_equivalence_test"
+  ],
+  "gse171140_geo_verified": true,
+  "stim1_re_pool_existing_epic": {
+    "k": 2,
+    "estimate": 0.010282026843026648,
+    "se": 0.0070571072054021675,
+    "ci_low": -0.07938702215576345,
+    "ci_high": 0.09995107584181674,
+    "p_value": 0.3829322315021862,
+    "i2": 0.0,
+    "tau2": 0.0,
+    "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+  },
+  "stim1_tost_margin_0_015": {
+    "equivalent": true,
+    "tost_p": 0.007017080148884797
+  },
+  "soce_3layer_genes_audited": 11,
+  "verdict": "SOCE_FAST_TO_SLOW_SWITCH_CONFIRMED_STIM1_GRADE_U_PENDING_GSE171140_COLAB",
+  "output_table": "108IvM_soce_stim1_epic_meta.csv",
+  "bot_miss": [
+    {
+      "study_id": "108IvM",
+      "status": "bot_MISS",
+      "code": "GSE171140_RAW_EPIC_BETA_MATRIX_COLAB",
+      "reason": "Verified GSE171140 on NCBI GEO (True) and re-pooled 108EvI/108GvN SOCE 3-layer & STIM1 cg16105258 via enter_core.pool_effects + cgr_enter.tost_equivalence_test; full 850K EPIC beta matrix download (~600 MB) staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE171140",
+      "colab_resolution": "Run Cell 108IvM-EPIC in Programme_108I_20Studies.ipynb."
+    }
+  ]
+}

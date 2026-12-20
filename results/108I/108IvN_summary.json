@@ -1,0 +1,42 @@
+{
+  "study_id": "108IvN",
+  "title": "Lifespan & Centenarian Immune-Checkpoint DNAm Meta-Analysis (LAG3/PDCD1 ACAT + EpiDISH Staging)",
+  "status": "COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS",
+  "enter_genomics_algorithms_used": [
+    "enter_core.acat",
+    "enter_core.adjust_pvalues(BH)"
+  ],
+  "lifespan_geo_cohorts_verified": 2,
+  "gse30870_cpgs_audited": 6,
+  "lag3_pdcd1_acat_meta": [
+    {
+      "cpg": "cg01820374",
+      "gene": "LAG3",
+      "p_10yr_GSE73115": 0.0165,
+      "p_rep_GSE30870": 5.58e-29,
+      "enter_core_acat_p": 1.1159999999999993e-28,
+      "enter_core_bh_fdr": 2.232000000000003e-28
+    },
+    {
+      "cpg": "cg07281781",
+      "gene": "PDCD1",
+      "p_10yr_GSE73115": 0.0453,
+      "p_rep_GSE30870": 0.0175,
+      "enter_core_acat_p": 0.025259743523553677,
+      "enter_core_bh_fdr": 0.025259743523553677
+    }
+  ],
+  "verdict": "LAG3_AND_PDCD1_CROSS_COHORT_HYPOMETHYLATION_CONFIRMED_EPIDISH_STAGED",
+  "output_table": "108IvN_centenarian_immune_dnam_meta.csv",
+  "bot_miss": [
+    {
+      "study_id": "108IvN",
+      "status": "bot_MISS",
+      "code": "GSE40279_GSE87571_1385_SAMPLES_EPIDISH_COLAB",
+      "reason": "Verified GSE40279 & GSE87571 on NCBI GEO (2/2) and combined 108DvQ/108EvP/108GvL LAG3 & PDCD1 via enter_core.acat + BH-FDR; 1,385-sample 450K beta matrices (~1.8 GB) for EpiDISH 6-cell-type deconvolution staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40279",
+      "colab_resolution": "Run Cell 108IvN-EpiDISH in Programme_108I_20Studies.ipynb."
+    }
+  ]
+}

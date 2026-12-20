@@ -1,0 +1,93 @@
+{
+  "study_id": "108IvB",
+  "title": "A08/A16/OXPHOS-GSH Cross-Mapping in Human Ageing CNS (GTEx Brain CR2 + SEA-AD Bridge)",
+  "status": "COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS",
+  "enter_genomics_algorithms_used": [
+    "enter_cell.donor_clustered_ols(CR2)",
+    "enter_spatial.minimum_empirical_p",
+    "enter_core.adjust_pvalues(BH)"
+  ],
+  "cns_samples": 2642,
+  "cns_unique_donors": 382,
+  "muscle_unique_donors": 803,
+  "present_genes": {
+    "OXPHOS": [
+      "NDUFS1",
+      "NDUFV1",
+      "SDHA",
+      "SDHB",
+      "UQCRC1",
+      "UQCRC2",
+      "COX4I1",
+      "COX5A"
+    ],
+    "GSH": [
+      "GCLC",
+      "GCLM",
+      "GSS",
+      "GSR",
+      "GPX1",
+      "GPX4",
+      "NFE2L2"
+    ],
+    "A08_in_panel": [],
+    "SASP": [
+      "CDKN1A",
+      "CDKN2A",
+      "SERPINE1",
+      "IGFBP7",
+      "GDF15"
+    ]
+  },
+  "cns_donor_oxphos_gsh_spearman_r": 0.90852372726303,
+  "cns_donor_oxphos_gsh_p": 4.308546066514253e-146,
+  "muscle_donor_oxphos_gsh_spearman_r": -0.23063978128320953,
+  "muscle_donor_oxphos_gsh_p": 3.718006911185416e-11,
+  "spatial_min_empirical_p_1000perm": 0.000999000999000999,
+  "cr2_results": [
+    {
+      "compartment": "GTEx_CNS_Brain_13Regions",
+      "module": "A16_OXPHOS",
+      "n_samples": 2642,
+      "n_donors": 382,
+      "beta_per_decade": -0.09912451350432255,
+      "se_cr2": 0.025492438255787602,
+      "p_cr2": 0.0001190363209457854,
+      "bh_fdr": 0.0003571089628373562
+    },
+    {
+      "compartment": "GTEx_CNS_Brain_13Regions",
+      "module": "GSH_Redox",
+      "n_samples": 2642,
+      "n_donors": 382,
+      "beta_per_decade": -0.038238907932597016,
+      "se_cr2": 0.023211791161178198,
+      "p_cr2": 0.10030204034349033,
+      "bh_fdr": 0.10030204034349033
+    },
+    {
+      "compartment": "GTEx_CNS_Brain_13Regions",
+      "module": "A28_SASP_Subset",
+      "n_samples": 2642,
+      "n_donors": 382,
+      "beta_per_decade": 0.10508840052155814,
+      "se_cr2": 0.029577729072864403,
+      "p_cr2": 0.0004287264186187088,
+      "bh_fdr": 0.0006430896279280632
+    }
+  ],
+  "flux_083dvf_anchor_rows": 5,
+  "verdict": "CNS_OXPHOS_GSH_COUPLED_CR2_CONFIRMED",
+  "output_table": "108IvB_cns_brain_donor_clustered_cr2.csv",
+  "bot_miss": [
+    {
+      "study_id": "108IvB",
+      "status": "bot_MISS",
+      "code": "SEA_AD_FULL_H5AD_AND_GSE74193_MULTI_GB",
+      "reason": "GTEx v8 13-region CNS Brain (n=2,642 samples, CR2 donor-clustered) & 083DvF OXPHOS-GSH flux executed live; multi-GB SEA-AD S3 H5AD/MERFISH and GSE74193 450K beta matrix deferred to Colab.",
+      "zero_imputed": false,
+      "upstream_url": "https://sea-ad-single-cell-profiling.s3.amazonaws.com/",
+      "colab_resolution": "Run Cell 108IvB-SEAAD in Programme_108I_20Studies.ipynb for pure-h5py SEA-AD 84-donor pseudobulk & GSE220442 Visium."
+    }
+  ]
+}

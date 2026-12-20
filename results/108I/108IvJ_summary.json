@@ -1,0 +1,128 @@
+{
+  "study_id": "108IvJ",
+  "title": "Live Efficacy x Dual-Backfire x OpenFDA FAERS/CAERS/CT.gov v2 Pareto Audit of 108GvJ Hits",
+  "status": "COMPLETED_LIVE_OPENFDA_CTGOV_PARETO",
+  "enter_genomics_algorithms_used": [
+    "enter_core.efficacy_gated_pareto_frontier"
+  ],
+  "n_candidates_audited": 5,
+  "pareto_survivors": [
+    "genistein"
+  ],
+  "eliminated_by_safety_guard": [
+    "floxuridine",
+    "trametinib",
+    "wortmannin",
+    "itraconazole"
+  ],
+  "pareto_table": [
+    {
+      "compound": "genistein",
+      "drug_class": "Isoflavone_Nutraceutical",
+      "lincs_z_sum_A08dn_A16up": 7.171226332214797,
+      "lincs_z_up_A16": 3.366197614685434,
+      "lincs_z_down_A08": 3.805028717529363,
+      "drugage_mean_lifespan_pct": 27.35,
+      "drugage_n_species": 2,
+      "openfda_faers_total": 71,
+      "openfda_faers_serious": 48,
+      "faers_serious_frac": 0.676056338028169,
+      "openfda_caers_total": 3,
+      "ctgov_v2_trials": 86,
+      "composite_efficacy": 9.906226332214796,
+      "safety_ddi_penalty": 1.5567281192442506,
+      "net_score": 8.349498212970545,
+      "safety_backfire_guard": false,
+      "enter_core_pareto_frontier": true
+    },
+    {
+      "compound": "floxuridine",
+      "drug_class": "Antimetabolite_Oncology",
+      "lincs_z_sum_A08dn_A16up": 7.587135629405832,
+      "lincs_z_up_A16": 2.9614111340792,
+      "lincs_z_down_A08": 4.625724495326633,
+      "drugage_mean_lifespan_pct": 22.76,
+      "drugage_n_species": 1,
+      "openfda_faers_total": 176,
+      "openfda_faers_serious": 160,
+      "faers_serious_frac": 0.9090909090909091,
+      "openfda_caers_total": 0,
+      "ctgov_v2_trials": 71,
+      "composite_efficacy": 9.863135629405832,
+      "safety_ddi_penalty": 5.032561745993785,
+      "net_score": 4.830573883412047,
+      "safety_backfire_guard": true,
+      "enter_core_pareto_frontier": false
+    },
+    {
+      "compound": "trametinib",
+      "drug_class": "MEK_Inhibitor_Oncology",
+      "lincs_z_sum_A08dn_A16up": 7.050741288798269,
+      "lincs_z_up_A16": 1.6040397242780815,
+      "lincs_z_down_A08": 5.446701564520187,
+      "drugage_mean_lifespan_pct": 12.0,
+      "drugage_n_species": 1,
+      "openfda_faers_total": 6921,
+      "openfda_faers_serious": 6604,
+      "faers_serious_frac": 0.9541973703222077,
+      "openfda_caers_total": 0,
+      "ctgov_v2_trials": 313,
+      "composite_efficacy": 8.25074128879827,
+      "safety_ddi_penalty": 6.51823288678257,
+      "net_score": 1.7325084020157,
+      "safety_backfire_guard": true,
+      "enter_core_pareto_frontier": false
+    },
+    {
+      "compound": "wortmannin",
+      "drug_class": "PI3K_Inhibitor_Preclinical",
+      "lincs_z_sum_A08dn_A16up": 7.146245741430983,
+      "lincs_z_up_A16": 2.510113464441853,
+      "lincs_z_down_A08": 4.636132276989129,
+      "drugage_mean_lifespan_pct": 8.89,
+      "drugage_n_species": 2,
+      "openfda_faers_total": 0,
+      "openfda_faers_serious": 0,
+      "faers_serious_frac": 0.0,
+      "openfda_caers_total": 0,
+      "ctgov_v2_trials": 1,
+      "composite_efficacy": 8.035245741430982,
+      "safety_ddi_penalty": 3.0,
+      "net_score": 5.035245741430982,
+      "safety_backfire_guard": true,
+      "enter_core_pareto_frontier": false
+    },
+    {
+      "compound": "itraconazole",
+      "drug_class": "Azole_Antifungal_CYP3A4",
+      "lincs_z_sum_A08dn_A16up": 7.042160377297689,
+      "lincs_z_up_A16": 3.94778624333942,
+      "lincs_z_down_A08": 3.094374133958269,
+      "drugage_mean_lifespan_pct": 1.4,
+      "drugage_n_species": 2,
+      "openfda_faers_total": 9568,
+      "openfda_faers_serious": 8579,
+      "faers_serious_frac": 0.8966346153846154,
+      "openfda_caers_total": 0,
+      "ctgov_v2_trials": 528,
+      "composite_efficacy": 7.182160377297689,
+      "safety_ddi_penalty": 6.122875676992804,
+      "net_score": 1.059284700304885,
+      "safety_backfire_guard": true,
+      "enter_core_pareto_frontier": false
+    }
+  ],
+  "verdict": "PARETO_FRONTIER_ISOLATES_GENISTEIN",
+  "output_table": "108IvJ_geroprotector_efficacy_safety_pareto.csv",
+  "bot_miss": [
+    {
+      "study_id": "108IvJ",
+      "status": "bot_MISS",
+      "code": "GSE70138_BING_12328_GCTX_FULL_MATRIX_COLAB",
+      "reason": "Live OpenFDA FAERS/CAERS, ClinicalTrials.gov v2, LINCS 108GvJ & DrugAge Pareto audit completed; full 1.2 GB GSE70138 BING 12,328-gene GCTX CGR v2/Stratum scoring staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70138",
+      "colab_resolution": "Run Cell 108IvJ-BING in Programme_108I_20Studies.ipynb."
+    }
+  ]
+}

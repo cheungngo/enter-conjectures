@@ -1,0 +1,170 @@
+{
+  "governance": {
+    "suite": "108I",
+    "target_release": "Molecular Resilience Atlas 8.0 (v8.0.0)",
+    "governance_contract": "ENTER-SIS 4.2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "DONOR_LEVEL_INFERENCE": true,
+    "BAR_INCREMENT": 0,
+    "BOT_MISS_NONZERO_RULE": true,
+    "STRICT_RFC8259_JSON": true,
+    "NEGATIVE_CONTROL_ANCHOR": "CCT/TRiC (A19)",
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0",
+      "enter_prs": "0.1.0"
+    }
+  },
+  "n_bot_miss_boundaries": 16,
+  "boundaries": [
+    {
+      "study_id": "108IvA",
+      "status": "bot_MISS",
+      "code": "FULL_5891_PROTEIN_MATHIESON_EXCEL_STAGING",
+      "reason": "Module-level published Mathieson 2018 / Fornasiero 2018 / Rolfs 2021 LLP anchors analyzed live against PXD011967/PXD021652; full 5,891-protein Excel merge deferred to Colab stage.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.nature.com/articles/s41467-018-03106-1",
+      "colab_resolution": "Run Cell 108IvA-Full in Programme_108I_20Studies.ipynb to download Supplementary Data 2 xlsx and run protein-level Huber-IRLS."
+    },
+    {
+      "study_id": "108IvB",
+      "status": "bot_MISS",
+      "code": "SEA_AD_FULL_H5AD_AND_GSE74193_MULTI_GB",
+      "reason": "GTEx v8 13-region CNS Brain (n=2,642 samples, CR2 donor-clustered) & 083DvF OXPHOS-GSH flux executed live; multi-GB SEA-AD S3 H5AD/MERFISH and GSE74193 450K beta matrix deferred to Colab.",
+      "zero_imputed": false,
+      "upstream_url": "https://sea-ad-single-cell-profiling.s3.amazonaws.com/",
+      "colab_resolution": "Run Cell 108IvB-SEAAD in Programme_108I_20Studies.ipynb for pure-h5py SEA-AD 84-donor pseudobulk & GSE220442 Visium."
+    },
+    {
+      "study_id": "108IvC",
+      "status": "bot_MISS",
+      "code": "GTEX_V8_LEAFCUTTER_SQTL_TBI_STREAMING_COLAB",
+      "reason": "Verified live GTEx v8 leafcutter sQTL dataset IDs & FTP paths from eQTL Catalogue and audited eQTL PP.H3/H4 traps + SRL TOST; full multi-GB GWAS + leafcutter .cc.tsv.gz tabix coloc deferred to Colab.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/",
+      "colab_resolution": "Run Cell 108IvC-sQTL in Programme_108I_20Studies.ipynb using the verified QTD leafcutter URLs."
+    },
+    {
+      "study_id": "108IvE",
+      "status": "bot_MISS",
+      "code": "RAW_SRA_FASTQ_SALMONTE_COLAB_STAGE",
+      "reason": "Verified 0 public SRA runs across PRJNA430381 (GSE109700) & PRJNA550339 (GSE133292) and synthesized host LAD/A08/TE-IFN meta-evidence; multi-GB FASTQ streaming via fasterq-dump + SalmonTE exceeds 5 GB VM disk budget and is staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://github.com/hyunhwan-jeong/SalmonTE",
+      "colab_resolution": "Run Cell 108IvE-SalmonTE in Programme_108I_20Studies.ipynb (streams 1 SRA run at a time into /tmp and deletes FASTQ after salmon quant)."
+    },
+    {
+      "study_id": "108IvF",
+      "status": "bot_MISS",
+      "code": "GSE130973_SKIN_SCRNA_FULL_MATRIX",
+      "reason": "MACA 152k muscle + Tabula Sapiens 4-organ donor-pseudobulk completed live; raw GSE130973 skin scRNA-seq matrix staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130973",
+      "colab_resolution": "Run Cell 108IvF-Skin in Programme_108I_20Studies.ipynb."
+    },
+    {
+      "study_id": "108IvG",
+      "status": "bot_MISS",
+      "code": "MULTI_SIGNAL_SUSIE_1KG_LD_AND_UKB_PPP_COLAB",
+      "reason": "Re-audited 170 strong-IV cis-MR loci with enter_mr (wald_ratio, fieller_confidence_set, anderson_rubin_test) and verified HCM GCST90435254 metadata live (False); 1.57 GB 1000G PLINK LD panel + UKB-PPP/Fenland pQTL SuSiE-RSS fine-mapping staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "http://fileserve.mrcieu.ac.uk/ld/1kg.v3.tgz",
+      "colab_resolution": "Run Cell 108IvG-SuSiE in Programme_108I_20Studies.ipynb."
+    },
+    {
+      "study_id": "108IvH",
+      "status": "bot_MISS",
+      "code": "GENOMEWIDE_1M_HM3_CHOLESKY_MAGMA_MASHR_COLAB",
+      "reason": "Mapped all 25 EC-2026 priority targets onto 083DvH Cholesky DI (Prop_DI=0.349) vs DP (Prop_DP=0.651) architecture using 108GvT + 108HvF triangulation; full 1,023,577-SNP HM3 MAGMA v1.10 + PredictDB MASHR TWAS across 9 longevity/disease GWAS staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://zenodo.org/records/3518299",
+      "colab_resolution": "Run Cell 108IvH-Cholesky-MAGMA in Programme_108I_20Studies.ipynb."
+    },
+    {
+      "study_id": "108IvI",
+      "status": "bot_MISS",
+      "code": "BBJ_EAS_GWAS_AND_RAW_3COHORT_NNLS_DECONV_COLAB",
+      "reason": "Quantified live GTEx Muscle (n=748) OXPHOS vs fiber/atrophy coupling (rho=0.064, p=8.21e-02) and audited 108GvS UK/Jamaica/Singapore LOCO-CV; full BBJ EAS PheWeb GWAS + 1000G EUR/EAS F_ST comparison staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://pheweb.jp/downloads",
+      "colab_resolution": "Run Cell 108IvI-BBJ-NNLS in Programme_108I_20Studies.ipynb."
+    },
+    {
+      "study_id": "108IvJ",
+      "status": "bot_MISS",
+      "code": "GSE70138_BING_12328_GCTX_FULL_MATRIX_COLAB",
+      "reason": "Live OpenFDA FAERS/CAERS, ClinicalTrials.gov v2, LINCS 108GvJ & DrugAge Pareto audit completed; full 1.2 GB GSE70138 BING 12,328-gene GCTX CGR v2/Stratum scoring staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70138",
+      "colab_resolution": "Run Cell 108IvJ-BING in Programme_108I_20Studies.ipynb."
+    },
+    {
+      "study_id": "108IvL",
+      "status": "bot_MISS",
+      "code": "LEHALLIER_2019_PMC_SOMASCA_AND_UKB_PPP_AGE_TABLES",
+      "reason": "Tissue-to-blood proteome/RNA bridge (108GvP/108GvD/108GvR) audited live; Lehallier 2019 PMC7062043 SomaScan supplementary Excel & UKB-PPP Olink age-wave tables staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7062043/",
+      "colab_resolution": "Run Cell 108IvL-PlasmaWaves in Programme_108I_20Studies.ipynb."
+    },
+    {
+      "study_id": "108IvM",
+      "status": "bot_MISS",
+      "code": "GSE171140_RAW_EPIC_BETA_MATRIX_COLAB",
+      "reason": "Verified GSE171140 on NCBI GEO (True) and re-pooled 108EvI/108GvN SOCE 3-layer & STIM1 cg16105258 via enter_core.pool_effects + cgr_enter.tost_equivalence_test; full 850K EPIC beta matrix download (~600 MB) staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE171140",
+      "colab_resolution": "Run Cell 108IvM-EPIC in Programme_108I_20Studies.ipynb."
+    },
+    {
+      "study_id": "108IvN",
+      "status": "bot_MISS",
+      "code": "GSE40279_GSE87571_1385_SAMPLES_EPIDISH_COLAB",
+      "reason": "Verified GSE40279 & GSE87571 on NCBI GEO (2/2) and combined 108DvQ/108EvP/108GvL LAG3 & PDCD1 via enter_core.acat + BH-FDR; 1,385-sample 450K beta matrices (~1.8 GB) for EpiDISH 6-cell-type deconvolution staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40279",
+      "colab_resolution": "Run Cell 108IvN-EpiDISH in Programme_108I_20Studies.ipynb."
+    },
+    {
+      "study_id": "108IvO",
+      "status": "bot_MISS",
+      "code": "KARAGIANNIS_2023_AND_GSE157007_FULL_PBMC_H5AD_COLAB",
+      "reason": "Audited GSE213516 17-donor PBMC pseudobulk with enter_core BH-FDR + cgr_enter exact sign-flip and verified Karagiannis 2023 GitHub repo live (True); full 58-donor Azimuth Level-2 PBMC aggregation staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://github.com/Integrative-Longevity-Omics/sc_pbmc_centenarians",
+      "colab_resolution": "Run Cell 108IvO-PBMC in Programme_108I_20Studies.ipynb."
+    },
+    {
+      "study_id": "108IvP",
+      "status": "bot_MISS",
+      "code": "SPEA_MULTIPLICATA_1GB_GENOME_MINIPROT_COLAB",
+      "reason": "Verified Spea multiplicata GCA_054668525.1 via live NCBI Datasets v2 (annotation_present=False) and Ensembl Compara BRCA1 orthologs (n=199); 1.1 GB genome download & targeted VAT1-RPL27 miniprot/tblastn staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_054668525.1/download",
+      "colab_resolution": "Run Cell 108IvP-Miniprot in Programme_108I_20Studies.ipynb."
+    },
+    {
+      "study_id": "108IvQ",
+      "status": "bot_MISS",
+      "code": "GSE43013_GENE2ACCESSION_40SPECIES_PGLS_COLAB",
+      "reason": "Audited AnAge 1,023-mammal order residuals & combined 108DvR/108HvL DNA-repair PGLS via enter_core.acat (p=0.0087); streaming NCBI gene2accession.gz (>2 GB) to rescue GSE43013 33-species GIs + Lu 2022 staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2accession.gz",
+      "colab_resolution": "Run Cell 108IvQ-PGLS in Programme_108I_20Studies.ipynb."
+    },
+    {
+      "study_id": "108IvR",
+      "status": "bot_MISS",
+      "code": "HORVATH_MAMMAL40_37492_CPG_EWAS_SUMMARY_COLAB",
+      "reason": "Verified live MammalianMethylationConsortium & EnsembleAge GitHub repositories and cross-mapped 199-vertebrate conservation priors; full 37,492-CpG HorvathMammalMethylChip40 EWAS enrichment staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://github.com/shorvath/MammalianMethylationConsortium/releases",
+      "colab_resolution": "Run Cell 108IvR-Mammal40 in Programme_108I_20Studies.ipynb."
+    }
+  ]
+}

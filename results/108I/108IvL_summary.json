@@ -1,0 +1,27 @@
+{
+  "study_id": "108IvL",
+  "title": "Plasma Proteome Ageing Undulation & Organ-Specific Clock Bridge",
+  "status": "COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS",
+  "enter_genomics_algorithms_used": [
+    "enter_core.calibrated_deattenuated_r"
+  ],
+  "blood_vs_muscle_concordance_rows": 30,
+  "heart_muscle_shared_proteins_audited": 20,
+  "heart_regionally_de_count": 12,
+  "muscle_age_sig_count": 5,
+  "cross_modal_clock_benchmarks_audited": 7,
+  "verdict": "BLOOD_RNA_DISCORDANT_CIRCULATING_PROTEOME_BRIDGE_STAGED",
+  "output_table": "108IvL_tissue_to_blood_proteome_bridge.csv",
+  "bot_miss": [
+    {
+      "study_id": "108IvL",
+      "status": "bot_MISS",
+      "code": "LEHALLIER_2019_PMC_SOMASCA_AND_UKB_PPP_AGE_TABLES",
+      "reason": "Tissue-to-blood proteome/RNA bridge (108GvP/108GvD/108GvR) audited live; Lehallier 2019 PMC7062043 SomaScan supplementary Excel & UKB-PPP Olink age-wave tables staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7062043/",
+      "colab_resolution": "Run Cell 108IvL-PlasmaWaves in Programme_108I_20Studies.ipynb."
+    }
+  ],
+  "forensic_upgrade_I3": "Replaced all-NaN dead columns ['muscle_rna_GSE164471_r', 'muscle_rna_p'] with explicit bot_MISS[not_assayed_in_108GvP] contract."
+}

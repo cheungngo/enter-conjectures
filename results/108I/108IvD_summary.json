@@ -1,0 +1,307 @@
+{
+  "study_id": "108IvD",
+  "title": "Reconciling A28 vs SenMayo vs Hardy Ischemia (DTHHRDY) & Immune Infiltration Across 17,382 GTEx v8 Samples",
+  "status": "COMPLETED_LIVE_FULL_17382_GTEX",
+  "enter_genomics_algorithms_used": [
+    "enter_core.pool_effects(RE_PM_HKSJ)",
+    "enter_core.adjust_pvalues(BH)"
+  ],
+  "n_gtex_samples_analyzed": 17382,
+  "n_tissues_ge80_donors": 49,
+  "panel_genes_available": {
+    "A28a_Cell_Cycle_Arrest": [
+      "CDKN1A",
+      "CDKN2A"
+    ],
+    "A28b_SASP_Inflam": [
+      "GDF15",
+      "IGFBP7",
+      "SERPINE1"
+    ],
+    "A16_OXPHOS": [
+      "COX4I1",
+      "COX5A",
+      "NDUFS1",
+      "NDUFV1",
+      "SDHA",
+      "SDHB",
+      "UQCRC1",
+      "UQCRC2"
+    ],
+    "GSH_Redox": [
+      "GCLC",
+      "GCLM",
+      "GPX1",
+      "GPX4",
+      "GSR",
+      "GSS",
+      "NFE2L2"
+    ],
+    "Immune_Macrophage_Proxy": [
+      "AIF1",
+      "C1QA",
+      "C1QB",
+      "CD68",
+      "CSF1R",
+      "PTPRC"
+    ]
+  },
+  "meta_summary_by_module": {
+    "A16_OXPHOS": {
+      "n_tissues": 49,
+      "m0_re_pool": {
+        "k": 49,
+        "estimate": -0.02156567149353957,
+        "se": 0.007476533308566474,
+        "ci_low": -0.036598249230278615,
+        "ci_high": -0.00653309375680052,
+        "p_value": 0.005855209296275647,
+        "i2": 0.8021064249603214,
+        "tau2": 0.002037716289062565,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      },
+      "m1_dth_isch_re_pool": {
+        "k": 49,
+        "estimate": -0.015351864691353254,
+        "se": 0.00665123398216458,
+        "ci_low": -0.028725066916984787,
+        "ci_high": -0.001978662465721719,
+        "p_value": 0.025345773385001387,
+        "i2": 0.7125444107357767,
+        "tau2": 0.0015090222057008867,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      },
+      "m2_immune_adj_re_pool": {
+        "k": 49,
+        "estimate": -0.027418520731986664,
+        "se": 0.008256927475500752,
+        "ci_low": -0.044020186105410974,
+        "ci_high": -0.01081685535856235,
+        "p_value": 0.0017216421035463382,
+        "i2": 0.7509165695168595,
+        "tau2": 0.0026381360577015026,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      },
+      "dir_conc_pos_m0": 0.3469387755102041,
+      "dir_conc_pos_m2": 0.24489795918367346,
+      "dthhrdy_nom_sig_tissue_frac": 0.14285714285714285,
+      "m0_to_m2_attenuation_pct": -27.13965683934505
+    },
+    "A28a_Cell_Cycle_Arrest": {
+      "n_tissues": 49,
+      "m0_re_pool": {
+        "k": 49,
+        "estimate": 0.07485518890715591,
+        "se": 0.005456510790706671,
+        "ci_low": 0.06388413865600939,
+        "ci_high": 0.08582623915830243,
+        "p_value": 3.1432810375084483e-18,
+        "i2": 0.8226189574078439,
+        "tau2": 0.0010294297160859936,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      },
+      "m1_dth_isch_re_pool": {
+        "k": 49,
+        "estimate": 0.0633724570839267,
+        "se": 0.005177622342497888,
+        "ci_low": 0.05296214964024866,
+        "ci_high": 0.07378276452760475,
+        "p_value": 2.2725310669546544e-16,
+        "i2": 0.7861423542144292,
+        "tau2": 0.0008829953737525557,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      },
+      "m2_immune_adj_re_pool": {
+        "k": 49,
+        "estimate": 0.05681063217367787,
+        "se": 0.004853666175095964,
+        "ci_low": 0.047051682260124864,
+        "ci_high": 0.06656958208723088,
+        "p_value": 1.1454542245615913e-15,
+        "i2": 0.7740168208557776,
+        "tau2": 0.0007795380831995654,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      },
+      "dir_conc_pos_m0": 1.0,
+      "dir_conc_pos_m2": 0.9591836734693877,
+      "dthhrdy_nom_sig_tissue_frac": 0.5306122448979592,
+      "m0_to_m2_attenuation_pct": 24.105953103476885
+    },
+    "A28b_SASP_Inflam": {
+      "n_tissues": 49,
+      "m0_re_pool": {
+        "k": 49,
+        "estimate": 0.044079615403238584,
+        "se": 0.004961562744907748,
+        "ci_low": 0.03410372489619357,
+        "ci_high": 0.054055505910283595,
+        "p_value": 1.0504648538200363e-11,
+        "i2": 0.8192992500512389,
+        "tau2": 0.0008970238397202241,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      },
+      "m1_dth_isch_re_pool": {
+        "k": 49,
+        "estimate": 0.03249556208356864,
+        "se": 0.003919941457310766,
+        "ci_low": 0.024613991541647427,
+        "ci_high": 0.04037713262548985,
+        "p_value": 8.061801448490982e-11,
+        "i2": 0.6973658368290572,
+        "tau2": 0.0004592129824315877,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      },
+      "m2_immune_adj_re_pool": {
+        "k": 49,
+        "estimate": 0.02557453679205836,
+        "se": 0.0033086805857136395,
+        "ci_low": 0.01892198860454601,
+        "ci_high": 0.032227084979570705,
+        "p_value": 5.656884410844373e-10,
+        "i2": 0.6486197913126721,
+        "tau2": 0.00029438546693555574,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      },
+      "dir_conc_pos_m0": 0.8979591836734694,
+      "dir_conc_pos_m2": 0.8775510204081632,
+      "dthhrdy_nom_sig_tissue_frac": 0.6326530612244898,
+      "m0_to_m2_attenuation_pct": 41.98103463901964
+    },
+    "GSH_Redox": {
+      "n_tissues": 49,
+      "m0_re_pool": {
+        "k": 49,
+        "estimate": -0.009553258015384324,
+        "se": 0.003985501583859393,
+        "ci_low": -0.017566646026458445,
+        "ci_high": -0.001539870004310202,
+        "p_value": 0.020471456765393546,
+        "i2": 0.7144097007923496,
+        "tau2": 0.0004601492155916135,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      },
+      "m1_dth_isch_re_pool": {
+        "k": 49,
+        "estimate": -0.0027909497949054145,
+        "se": 0.0035242205841100457,
+        "ci_low": -0.009876870194851844,
+        "ci_high": 0.004294970605041016,
+        "p_value": 0.4322956211001831,
+        "i2": 0.5213755869809052,
+        "tau2": 0.00030967027748583504,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      },
+      "m2_immune_adj_re_pool": {
+        "k": 49,
+        "estimate": -0.013284622004774864,
+        "se": 0.00434276354702018,
+        "ci_low": -0.022016333336557135,
+        "ci_high": -0.004552910672992594,
+        "p_value": 0.0036268803279082104,
+        "i2": 0.6459219695896612,
+        "tau2": 0.00062912878136815,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      },
+      "dir_conc_pos_m0": 0.32653061224489793,
+      "dir_conc_pos_m2": 0.2653061224489796,
+      "dthhrdy_nom_sig_tissue_frac": 0.24489795918367346,
+      "m0_to_m2_attenuation_pct": -39.05854927587684
+    }
+  },
+  "senmayo_083dvf_trajectory_classes": {
+    "Other": 15,
+    "CNS_Brain": 13,
+    "Barrier_GI": 4,
+    "Metabolic": 4,
+    "Vascular": 3,
+    "Hematopoietic": 3,
+    "Cardiac": 2,
+    "Barrier_Skin": 2,
+    "Musculoskeletal": 1,
+    "Renal": 1,
+    "Barrier_Lung": 1
+  },
+  "tabula_sapiens_108gvc_anchor": [
+    {
+      "k": 1,
+      "beta": -0.1197371697209897,
+      "se": 0.1475401032546307,
+      "z": -0.8115567705299922,
+      "p": 0.4170460051302986,
+      "I2": 0.0,
+      "tau2": 0.0,
+      "dir_conc": 1.0,
+      "lineage": "Endothelial_Vascular",
+      "panel": "A08_Nuclear_Lamina",
+      "fdr": 0.6950766752171645
+    },
+    {
+      "k": 1,
+      "beta": 0.1131156017014172,
+      "se": 0.1146014576301272,
+      "z": 0.987034580890711,
+      "p": 0.323625686216661,
+      "I2": 0.0,
+      "tau2": 0.0,
+      "dir_conc": 1.0,
+      "lineage": "Endothelial_Vascular",
+      "panel": "A16_OXPHOS",
+      "fdr": 0.5884103385757473
+    },
+    {
+      "k": 1,
+      "beta": -0.009824801073708,
+      "se": 0.051305211621348,
+      "z": -0.1914971357338664,
+      "p": 0.8481361243703475,
+      "I2": 0.0,
+      "tau2": 0.0,
+      "dir_conc": 1.0,
+      "lineage": "Endothelial_Vascular",
+      "panel": "A26_Inflammatory",
+      "fdr": 0.9215392019275974
+    },
+    {
+      "k": 1,
+      "beta": -0.0473725336744437,
+      "se": 0.0472092978010997,
+      "z": -1.0034577060229048,
+      "p": 0.3156400735309584,
+      "I2": 0.0,
+      "tau2": 0.0,
+      "dir_conc": 1.0,
+      "lineage": "Endothelial_Vascular",
+      "panel": "A28_Cellular_Senescence",
+      "fdr": 0.5884103385757473
+    },
+    {
+      "k": 1,
+      "beta": -0.070645651839224,
+      "se": 0.0440475322152998,
+      "z": -1.6038503926602568,
+      "p": 0.1087470337048429,
+      "I2": 0.0,
+      "tau2": 0.0,
+      "dir_conc": 1.0,
+      "lineage": "Endothelial_Vascular",
+      "panel": "Nuclear_Pore",
+      "fdr": 0.3163605738155358
+    },
+    {
+      "k": 1,
+      "beta": -0.0667200165182829,
+      "se": 0.1142157090419661,
+      "z": -0.5841579680932335,
+      "p": 0.55911403730293,
+      "I2": 0.0,
+      "tau2": 0.0,
+      "dir_conc": 1.0,
+      "lineage": "Immune",
+      "panel": "A08_Nuclear_Lamina",
+      "fdr": 0.8601754420045076
+    }
+  ],
+  "verdict": "DTHHRDY_AND_IMMUNE_CONFOUNDING_QUANTIFIED_LIVE_17382_GTEX",
+  "output_table": "108IvD_gtex_v8_17382_a28_dthhrdy_immune_reconciliation.csv",
+  "bot_miss": []
+}

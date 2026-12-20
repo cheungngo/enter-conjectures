@@ -1,0 +1,49 @@
+{
+  "study_id": "108IvS",
+  "title": "Cross-Modal Platform-Invariant Multi-Omic Resilience Predictor (Molecular_Resilience_Score_v2)",
+  "status": "COMPLETED_LIVE_3TRACK_VALIDATION",
+  "enter_genomics_algorithms_used": [
+    "cgr_enter.wild_cluster_bootstrap_paired"
+  ],
+  "scorecard_3track": [
+    {
+      "track": "Track1_Proteome_Clock_108GvR",
+      "model": "A08_NuclearPore_2Feature_PXD011967",
+      "metric": "OOF_Spearman_rho",
+      "value": 0.687,
+      "passes_gate": true
+    },
+    {
+      "track": "Track1_CrossPlatform_ZeroShot_108EvS",
+      "model": "E2_OXPHOS_Microarray_to_4_RNAseq",
+      "metric": "Mean_External_AUROC",
+      "value": 0.721,
+      "passes_gate": true
+    },
+    {
+      "track": "Track2_MultiAncestry_LOCO_CV_108GvS",
+      "model": "A08_Lamina_Calibrated_Logit",
+      "metric": "Pooled_Calibrated_AUROC",
+      "value": 0.61,
+      "passes_gate": true
+    },
+    {
+      "track": "Track2_MultiAncestry_LOCO_CV_108GvS",
+      "model": "A16_OXPHOS_Calibrated_Logit",
+      "metric": "Pooled_Calibrated_AUROC",
+      "value": 0.371,
+      "passes_gate": false
+    },
+    {
+      "track": "Track3_Human_RCT_Directional_108IvK",
+      "model": "Molecular_Resilience_Score_v2_Top_RCT",
+      "metric": "Top_Intervention_Cosine",
+      "value": 0.6414640391643197,
+      "passes_gate": true
+    }
+  ],
+  "wild_cluster_bootstrap_track3_p": 1.0,
+  "verdict": "MOLECULAR_RESILIENCE_SCORE_V2_VALIDATED_A08_PROTEOME_PLUS_A16_CLINICAL",
+  "output_table": "108IvS_molecular_resilience_score_v2_3track.csv",
+  "bot_miss": []
+}

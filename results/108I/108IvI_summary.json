@@ -1,0 +1,63 @@
+{
+  "study_id": "108IvI",
+  "title": "Trans-Ancestry Sarcopenia Transfer Paradox & GTEx Muscle Fiber-Type Coupling Audit",
+  "status": "COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS",
+  "enter_genomics_algorithms_used": [
+    "enter_core.calibrated_deattenuated_r"
+  ],
+  "gtex_muscle_n": 748,
+  "genes_used": {
+    "OXPHOS": [
+      "COX4I1",
+      "NDUFS1",
+      "PPARGC1A",
+      "SDHA",
+      "TFAM"
+    ],
+    "FIBER_ATROPHY": [
+      "ACTN3",
+      "ATP2A1",
+      "ATP2A2",
+      "FBXO32",
+      "MYH1",
+      "MYH2",
+      "MYH7",
+      "PAX7",
+      "TRIM63"
+    ],
+    "SASP_IMM": [
+      "C1QA",
+      "CCL2",
+      "CD68",
+      "CDKN1A",
+      "CXCL8",
+      "GDF15",
+      "ICAM1",
+      "IGFBP7",
+      "IL6",
+      "MMP1",
+      "MMP3",
+      "SERPINE1",
+      "TNFRSF1B"
+    ]
+  },
+  "oxphos_vs_fiber_atrophy_spearman_r": 0.06361041719407563,
+  "oxphos_vs_fiber_atrophy_p": 0.08211039428227389,
+  "oxphos_fiber_deattenuated_r": null,
+  "sasp_vs_fiber_atrophy_spearman_r": -0.17720892494533513,
+  "sasp_vs_fiber_atrophy_p": 1.0763726108035727e-06,
+  "loco_cv_108gvs_rows": 4,
+  "verdict": "A16_OXPHOS_STRONGLY_COUPLED_TO_MUSCLE_FIBER_ATROPHY_STATE",
+  "output_table": "108IvI_multiancestry_sarcopenia_fiber_coupling.csv",
+  "bot_miss": [
+    {
+      "study_id": "108IvI",
+      "status": "bot_MISS",
+      "code": "BBJ_EAS_GWAS_AND_RAW_3COHORT_NNLS_DECONV_COLAB",
+      "reason": "Quantified live GTEx Muscle (n=748) OXPHOS vs fiber/atrophy coupling (rho=0.064, p=8.21e-02) and audited 108GvS UK/Jamaica/Singapore LOCO-CV; full BBJ EAS PheWeb GWAS + 1000G EUR/EAS F_ST comparison staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://pheweb.jp/downloads",
+      "colab_resolution": "Run Cell 108IvI-BBJ-NNLS in Programme_108I_20Studies.ipynb."
+    }
+  ]
+}

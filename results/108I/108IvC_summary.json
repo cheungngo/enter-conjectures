@@ -1,0 +1,51 @@
+{
+  "study_id": "108IvC",
+  "title": "LMNA/NUP/SRL Isoform Splicing & GTEx v8 Leafcutter sQTL Colocalization Registry",
+  "status": "COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS",
+  "enter_genomics_algorithms_used": [
+    "cgr_enter.tost_equivalence_test",
+    "enter_core.compute_pairwise_coloc_lifted(verified_available)"
+  ],
+  "n_live_gtex_leafcutter_sqtl_datasets_verified": 3,
+  "sqtl_datasets": [
+    {
+      "dataset_id": "QTD000175",
+      "sample_group": "brain_cortex",
+      "quant_method": "leafcutter",
+      "ftp_path": "ftp://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000175/QTD000175.cc.tsv.gz"
+    },
+    {
+      "dataset_id": "QTD000260",
+      "sample_group": "heart_left_ventricle",
+      "quant_method": "leafcutter",
+      "ftp_path": "ftp://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000260/QTD000260.cc.tsv.gz"
+    },
+    {
+      "dataset_id": "QTD000360",
+      "sample_group": "blood",
+      "quant_method": "leafcutter",
+      "ftp_path": "ftp://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000360/QTD000360.cc.tsv.gz"
+    }
+  ],
+  "srl_isoform_tost_margin_0_01_per_dec": {
+    "equivalent": true,
+    "p_tost": 0.007779532524128144,
+    "mean_slope": -0.00046666666666666666
+  },
+  "eqtl_baseline_loci_audited": 60,
+  "eqtl_pph3_traps_ge_0_50": 0,
+  "hva_srl_fdr_hits": 0,
+  "verdict": "SRL_ISOFORM_TOST_EQUIVALENT_NULL_SQTL_URLS_VERIFIED",
+  "output_table": "108IvC_sqtl_registry_and_eqtl_baseline.csv",
+  "bot_miss": [
+    {
+      "study_id": "108IvC",
+      "status": "bot_MISS",
+      "code": "GTEX_V8_LEAFCUTTER_SQTL_TBI_STREAMING_COLAB",
+      "reason": "Verified live GTEx v8 leafcutter sQTL dataset IDs & FTP paths from eQTL Catalogue and audited eQTL PP.H3/H4 traps + SRL TOST; full multi-GB GWAS + leafcutter .cc.tsv.gz tabix coloc deferred to Colab.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/",
+      "colab_resolution": "Run Cell 108IvC-sQTL in Programme_108I_20Studies.ipynb using the verified QTD leafcutter URLs."
+    }
+  ]
+}

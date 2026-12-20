@@ -1,0 +1,31 @@
+{
+  "study_id": "108IvP",
+  "title": "Amphibian BRCA1/BARD1 Syntenic Loss & Live NCBI Datasets v2 / Ensembl Compara Audit",
+  "status": "COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS",
+  "enter_genomics_algorithms_used": [
+    "enter_core.adjust_pvalues(BH)"
+  ],
+  "spea_multiplicata_live_ncbi_v2": {
+    "accession": "GCA_054668525.1",
+    "organism_name": "Spea multiplicata",
+    "assembly_level": "Chromosome",
+    "total_sequence_length": "959398860",
+    "annotation_present": false
+  },
+  "ensembl_compara_brca1_orthologues_live": 199,
+  "vertebrate_genes_audited_108gvq": 13,
+  "brca1_coloss_rows_108gvq": 9,
+  "verdict": "SPEA_UNANNOTATED_CONFIRMED_LIVE_BRCA1_BARD1_COLOSS_JACCARD_0_924",
+  "output_table": "108IvP_amphibian_brca1_compara_audit.csv",
+  "bot_miss": [
+    {
+      "study_id": "108IvP",
+      "status": "bot_MISS",
+      "code": "SPEA_MULTIPLICATA_1GB_GENOME_MINIPROT_COLAB",
+      "reason": "Verified Spea multiplicata GCA_054668525.1 via live NCBI Datasets v2 (annotation_present=False) and Ensembl Compara BRCA1 orthologs (n=199); 1.1 GB genome download & targeted VAT1-RPL27 miniprot/tblastn staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_054668525.1/download",
+      "colab_resolution": "Run Cell 108IvP-Miniprot in Programme_108I_20Studies.ipynb."
+    }
+  ]
+}

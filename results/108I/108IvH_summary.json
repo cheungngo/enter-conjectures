@@ -1,0 +1,34 @@
+{
+  "study_id": "108IvH",
+  "title": "Mapping EC-2026 Resilience Modules & 25 Targets onto 083DvH Cholesky DI (0.349) vs DP (0.651) Architecture",
+  "status": "COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS",
+  "enter_genomics_algorithms_used": [
+    "enter_core.acat",
+    "083DvH_Cholesky_GWAS_by_Subtraction_Anchor"
+  ],
+  "anchor_083dvh_prop_di": 0.349,
+  "anchor_083dvh_prop_dp": 0.651,
+  "anchor_083dvh_cfa_prop_dp": 0.746,
+  "n_targets_mapped": 25,
+  "architecture_class_counts": {
+    "DP_DISEASE_PROTECTED_CANDIDATE": 13,
+    "DI_INTRINSIC_MAINTENANCE_CANDIDATE": 9,
+    "SHARED_DI_DP_CANDIDATE": 2,
+    "NEGATIVE_CONTROL_NULL": 1
+  },
+  "verdict": "DI_VS_DP_TARGET_MAP_ESTABLISHED_GENOMEWIDE_MAGMA_STAGED_FOR_COLAB",
+  "output_table": "108IvH_ec2026_targets_di_dp_architecture_map.csv",
+  "bot_miss": [
+    {
+      "study_id": "108IvH",
+      "status": "bot_MISS",
+      "code": "GENOMEWIDE_1M_HM3_CHOLESKY_MAGMA_MASHR_COLAB",
+      "reason": "Mapped all 25 EC-2026 priority targets onto 083DvH Cholesky DI (Prop_DI=0.349) vs DP (Prop_DP=0.651) architecture using 108GvT + 108HvF triangulation; full 1,023,577-SNP HM3 MAGMA v1.10 + PredictDB MASHR TWAS across 9 longevity/disease GWAS staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://zenodo.org/records/3518299",
+      "colab_resolution": "Run Cell 108IvH-Cholesky-MAGMA in Programme_108I_20Studies.ipynb."
+    }
+  ],
+  "n_grades_populated": 25,
+  "forensic_upgrade_I2": "Populated all 25 atlas_v6_grade and priority_score_v6 values from 108GvT grade_108G/grade_108F."
+}

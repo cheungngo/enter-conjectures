@@ -1,0 +1,117 @@
+{
+  "study_id": "108IvF",
+  "title": "Single-Cell & Multi-Organ Dissection of A28/A08/Nuclear-Pore Compartment Modularity",
+  "status": "COMPLETED_LIVE_DONOR_PSEUDOBULK",
+  "enter_genomics_algorithms_used": [
+    "enter_core.pool_effects(RE_PM_HKSJ)",
+    "enter_core.adjust_pvalues(BH)"
+  ],
+  "n_maca_contrasts_pooled": 114,
+  "n_tabula_sapiens_organ_lineage_rows": 25,
+  "n_fdr_sig_compartment_meta": 2,
+  "immune_compartment_top_hits": [
+    {
+      "organ": "Tabula_Sapiens_4Organs",
+      "compartment": "Immune",
+      "panel": "Nuclear_Pore",
+      "k_celltypes": 1,
+      "re_hedges_g": 0.1665334011169848,
+      "re_se": 0.014953639909471,
+      "re_p": 8.319327298666555e-29,
+      "i2": 0.0,
+      "enter_core_bh_fdr": 4.1596636493332595e-27
+    },
+    {
+      "organ": "Tabula_Sapiens_4Organs",
+      "compartment": "Immune",
+      "panel": "A26_Inflammatory",
+      "k_celltypes": 1,
+      "re_hedges_g": -0.1155259708864338,
+      "re_se": 0.0312158047749544,
+      "re_p": 0.00021485243720992071,
+      "i2": 0.0,
+      "enter_core_bh_fdr": 0.00537131093024802
+    },
+    {
+      "organ": "Tabula_Sapiens_4Organs",
+      "compartment": "Immune",
+      "panel": "A16_OXPHOS",
+      "k_celltypes": 1,
+      "re_hedges_g": 0.3210791411272433,
+      "re_se": 0.1314028999646702,
+      "re_p": 0.014546749158892173,
+      "i2": 0.0,
+      "enter_core_bh_fdr": 0.24244581931486942
+    },
+    {
+      "organ": "Skeletal_Muscle_MACA",
+      "compartment": "Immune Cells",
+      "panel": "A08_Nuclear_Lamina",
+      "k_celltypes": 7,
+      "re_hedges_g": -0.8289235096514878,
+      "re_se": 0.27356106626924337,
+      "re_p": 0.023094281693354642,
+      "i2": 0.0,
+      "enter_core_bh_fdr": 0.28867852116693304
+    }
+  ],
+  "parenchymal_compartment_top_hits": [
+    {
+      "organ": "Skeletal_Muscle_MACA",
+      "compartment": "Myofiber (nuclei)",
+      "panel": "A08_Nuclear_Lamina",
+      "k_celltypes": 4,
+      "re_hedges_g": 0.43126246554648107,
+      "re_se": 0.31131038658587995,
+      "re_p": 0.2599897883615313,
+      "i2": 0.0,
+      "enter_core_bh_fdr": 0.7699054654167603
+    },
+    {
+      "organ": "Skeletal_Muscle_MACA",
+      "compartment": "Myofiber (nuclei)",
+      "panel": "A28_Cellular_Senescence",
+      "k_celltypes": 4,
+      "re_hedges_g": 0.37341888560462383,
+      "re_se": 0.31240145899089256,
+      "re_p": 0.31783760791906335,
+      "i2": 0.0,
+      "enter_core_bh_fdr": 0.7699054654167603
+    },
+    {
+      "organ": "Skeletal_Muscle_MACA",
+      "compartment": "Myofiber (nuclei)",
+      "panel": "A16_OXPHOS",
+      "k_celltypes": 4,
+      "re_hedges_g": -0.3553146839511485,
+      "re_se": 0.30806049438711886,
+      "re_p": 0.3323025635461025,
+      "i2": 0.0,
+      "enter_core_bh_fdr": 0.7699054654167603
+    },
+    {
+      "organ": "Skeletal_Muscle_MACA",
+      "compartment": "Myofiber (nuclei)",
+      "panel": "SR_Calcium",
+      "k_celltypes": 4,
+      "re_hedges_g": -0.3422200860936933,
+      "re_se": 0.307977946862558,
+      "re_p": 0.3475329329877837,
+      "i2": 0.0,
+      "enter_core_bh_fdr": 0.7699054654167603
+    }
+  ],
+  "verdict": "COMPARTMENT_SEGREGATED_IMMUNE_VASCULAR_DOMINANCE_CONFIRMED",
+  "output_table": "108IvF_singlecell_compartment_meta.csv",
+  "bot_miss": [
+    {
+      "study_id": "108IvF",
+      "status": "bot_MISS",
+      "code": "GSE130973_SKIN_SCRNA_FULL_MATRIX",
+      "reason": "MACA 152k muscle + Tabula Sapiens 4-organ donor-pseudobulk completed live; raw GSE130973 skin scRNA-seq matrix staged in Programme_108I_20Studies.ipynb.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130973",
+      "colab_resolution": "Run Cell 108IvF-Skin in Programme_108I_20Studies.ipynb."
+    }
+  ]
+}
