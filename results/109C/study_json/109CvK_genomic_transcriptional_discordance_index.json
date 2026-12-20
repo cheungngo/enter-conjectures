@@ -1,0 +1,25 @@
+{
+  "study_id": "109CvK",
+  "title": "Genomic Instability-Transcriptome Discordance Index",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "CONTEXT_DEPENDENT",
+  "n_cohorts": 7,
+  "total_tumors": 3903,
+  "mean_c_index_D_HR": 0.572226,
+  "mean_c_index_D_cond": 0.551708,
+  "mean_c_index_quadrant": 0.536136,
+  "n_cohorts_continuous_beats_quadrant": 6,
+  "table_csv": "tables/109CvK_genomic_transcriptional_discordance_index.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109CvK",
+      "status": "bot_MISS",
+      "code": "bot_MISS[FUNCTIONAL_REPAIR_NOT_MEASURED]",
+      "reason": "TCGA FGA measures broad chromosomal instability rather than functional homologous recombination repair flux (e.g., RAD51 foci assay).",
+      "stage2_source": "Functional HRD assay cohorts",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ]
+}

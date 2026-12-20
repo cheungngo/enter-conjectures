@@ -1,0 +1,56 @@
+{
+  "study_id": "109CvP",
+  "title": "Longitudinal Host Epigenetic Recovery",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "gse217633_total_samples": 413,
+  "gse217633_preART_samples": 185,
+  "gse217633_postART_samples": 184,
+  "gse217633_paired_individuals": 184,
+  "gse217633_hiv_negative_controls": 44,
+  "gse53840_n_samples": 120,
+  "gse53840_eaa_hiv_pos_vs_neg": {
+    "n1": 111,
+    "n0": 0,
+    "g": null,
+    "se": null,
+    "ci_lo": null,
+    "ci_hi": null,
+    "p_welch": null,
+    "p_mwu": null
+  },
+  "gse53840_eaa_tost_delta025": {
+    "delta": 0.25,
+    "p_tost": null,
+    "equivalent": false
+  },
+  "gse53840_cpgs_tested": 4061,
+  "gse53840_cpgs_fdr05_hiv": 0,
+  "gse53840_cpgs_fdr05_age": 33,
+  "table_csv": "tables/109CvP_longitudinal_host_epigenetic_recovery.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109CvP",
+      "status": "bot_MISS",
+      "code": "bot_MISS[PUBLIC_FILE_UNAVAILABLE]",
+      "reason": "GSE217633_preprocessSheet.tsv.gz (728 MB) and signalSheet (3.1 GB) staged for Colab Pro Stage 2; Profile-1 resolves exact GSE217633 longitudinal participant pairing (n=413 samples) and executes live GSE53840 DNAmAge + 4,062-CpG age-adjusted HIV analysis.",
+      "stage2_source": "GSE217633_preprocessSheet.tsv.gz (728 MB)",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    },
+    {
+      "study_id": "109CvP",
+      "status": "bot_MISS",
+      "code": "bot_MISS[SINGLE_ARM_COLLINEAR_NO_HIV_NEGATIVE_CONTROLS]",
+      "reason": "Fix C3a: GSE53840 Profile-1 slice contains n1=111 HIV+ and n0=0 HIV- samples; the HIV_pos regressor was strictly collinear with the OLS intercept (producing spurious p_hiv~1e-200). HIV contrast fields nulled (zero_imputed=False) while preserving 33/4,061 FDR<0.05 within-HIV+ age CpGs and GSE217633 184-pair longitudinal pairing.",
+      "stage2_source": "GSE217633 (n=44 HIV- controls) + matched two-arm HIV+/HIV- 450K/EPIC cohort",
+      "imputed_as_zero": false,
+      "zero_imputed": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ],
+  "gse53840_hiv_contrast_identifiable": false,
+  "collinearity_audit_c3a": "Remediated single-arm HIV_pos collinearity (n1=111, n0=0) in GSE53840 Profile-1 slice; within-HIV+ age effects (33/4,061 FDR<0.05) and GSE217633 184-pair pairing preserved."
+}

@@ -1,0 +1,123 @@
+{
+  "study_id": "109CvL",
+  "title": "Mismatch Repair Transcription and Independent Prognosis",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "CONTEXT_DEPENDENT",
+  "tcga_coadread_n": 592,
+  "gse39582_total_n": 585,
+  "gse39582_dmmr_vs_pmmr_C04_hedges_g": {
+    "n1": 77,
+    "n0": 459,
+    "mean1": -0.415359,
+    "mean0": 0.082444,
+    "g": -0.779687,
+    "se": 0.12543,
+    "ci_lo": -1.02553,
+    "ci_hi": -0.533844,
+    "p_welch": 0.0,
+    "p_mwu": 0.0
+  },
+  "external_results_summary": [
+    {
+      "cohort": "TCGA_COADREAD_Train",
+      "subset": "All",
+      "endpoint": "OS",
+      "n": 588,
+      "events": 119,
+      "c_index_low_MMR_risk": 0.50992,
+      "logrank_z_high_vs_low_MMR": -0.397701,
+      "logrank_p": 0.690851,
+      "fdr": 0.938784
+    },
+    {
+      "cohort": "GSE39582_External",
+      "subset": "All",
+      "endpoint": "OS",
+      "n": 573,
+      "events": 190,
+      "c_index_low_MMR_risk": 0.532226,
+      "logrank_z_high_vs_low_MMR": -0.448264,
+      "logrank_p": 0.653963,
+      "fdr": 0.938784
+    },
+    {
+      "cohort": "GSE39582_External",
+      "subset": "All",
+      "endpoint": "RFS",
+      "n": 539,
+      "events": 147,
+      "c_index_low_MMR_risk": 0.526964,
+      "logrank_z_high_vs_low_MMR": -0.415846,
+      "logrank_p": 0.677523,
+      "fdr": 0.938784
+    },
+    {
+      "cohort": "GSE39582_External",
+      "subset": "Discovery",
+      "endpoint": "OS",
+      "n": 439,
+      "events": 147,
+      "c_index_low_MMR_risk": 0.562683,
+      "logrank_z_high_vs_low_MMR": -1.65947,
+      "logrank_p": 0.097021,
+      "fdr": 0.630637
+    },
+    {
+      "cohort": "GSE39582_External",
+      "subset": "Discovery",
+      "endpoint": "RFS",
+      "n": 413,
+      "events": 115,
+      "c_index_low_MMR_risk": 0.538318,
+      "logrank_z_high_vs_low_MMR": -1.003816,
+      "logrank_p": 0.315467,
+      "fdr": 0.860254
+    },
+    {
+      "cohort": "GSE39582_External",
+      "subset": "Validation",
+      "endpoint": "OS",
+      "n": 117,
+      "events": 40,
+      "c_index_low_MMR_risk": 0.476458,
+      "logrank_z_high_vs_low_MMR": 1.244355,
+      "logrank_p": 0.213369,
+      "fdr": 0.860254
+    },
+    {
+      "cohort": "GSE39582_External",
+      "subset": "Validation",
+      "endpoint": "RFS",
+      "n": 109,
+      "events": 30,
+      "c_index_low_MMR_risk": 0.547092,
+      "logrank_z_high_vs_low_MMR": -0.076798,
+      "logrank_p": 0.938784,
+      "fdr": 0.938784
+    },
+    {
+      "cohort": "GSE39582_External",
+      "subset": "Stage_II_III",
+      "endpoint": "OS",
+      "n": 473,
+      "events": 145,
+      "c_index_low_MMR_risk": 0.550616,
+      "logrank_z_high_vs_low_MMR": -0.759816,
+      "logrank_p": 0.447365,
+      "fdr": 0.938784
+    },
+    {
+      "cohort": "GSE39582_External",
+      "subset": "Stage_II_III",
+      "endpoint": "RFS",
+      "n": 468,
+      "events": 138,
+      "c_index_low_MMR_risk": 0.519089,
+      "logrank_z_high_vs_low_MMR": -0.13506,
+      "logrank_p": 0.892564,
+      "fdr": 0.938784
+    }
+  ],
+  "table_csv": "tables/109CvL_external_colorectal_prognostic_validation.csv",
+  "bot_miss_witnesses": []
+}

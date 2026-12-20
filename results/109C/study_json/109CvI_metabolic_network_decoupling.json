@@ -1,0 +1,87 @@
+{
+  "study_id": "109CvI",
+  "title": "Metabolic Maintenance Network Decoupling",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "CONTEXT_DEPENDENT",
+  "n_early_samples": 37,
+  "n_late_samples": 34,
+  "n_module_pairs_tested": 45,
+  "n_fdr05_decoupled_pairs": 3,
+  "mean_abs_rho_early": 0.323392,
+  "mean_abs_rho_late": 0.291564,
+  "top_decoupled_pairs": [
+    {
+      "module_1": "C10",
+      "name_1": "OXPHOS",
+      "module_2": "C13",
+      "name_2": "Sirtuins",
+      "rho_early_prolif_adj": 0.394974,
+      "rho_late_prolif_adj": -0.461574,
+      "delta_rho_late_minus_early": -0.856548,
+      "z_fisher_diff": -3.692561,
+      "p_diff": 0.000222,
+      "fdr_diff": 0.00999
+    },
+    {
+      "module_1": "C09",
+      "name_1": "Mito_RNA_Maintenance",
+      "module_2": "C16",
+      "name_2": "Hypusination",
+      "rho_early_prolif_adj": 0.652679,
+      "rho_late_prolif_adj": -0.071047,
+      "delta_rho_late_minus_early": -0.723726,
+      "z_fisher_diff": -3.427311,
+      "p_diff": 0.00061,
+      "fdr_diff": 0.013716
+    },
+    {
+      "module_1": "C13",
+      "name_1": "Sirtuins",
+      "module_2": "C17",
+      "name_2": "Autophagy_Transcription",
+      "rho_early_prolif_adj": 0.201517,
+      "rho_late_prolif_adj": -0.519022,
+      "delta_rho_late_minus_early": -0.720539,
+      "z_fisher_diff": -3.138167,
+      "p_diff": 0.0017,
+      "fdr_diff": 0.025501
+    },
+    {
+      "module_1": "C16",
+      "name_1": "Hypusination",
+      "module_2": "C23",
+      "name_2": "Glutathione_Metabolism",
+      "rho_early_prolif_adj": 0.519915,
+      "rho_late_prolif_adj": -0.12605,
+      "delta_rho_late_minus_early": -0.645965,
+      "z_fisher_diff": -2.830651,
+      "p_diff": 0.004645,
+      "fdr_diff": 0.05226
+    },
+    {
+      "module_1": "C10",
+      "name_1": "OXPHOS",
+      "module_2": "C16",
+      "name_2": "Hypusination",
+      "rho_early_prolif_adj": 0.615458,
+      "rho_late_prolif_adj": 0.038961,
+      "delta_rho_late_minus_early": -0.576497,
+      "z_fisher_diff": -2.732927,
+      "p_diff": 0.006277,
+      "fdr_diff": 0.056497
+    }
+  ],
+  "table_csv": "tables/109CvI_metabolic_network_decoupling.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109CvI",
+      "status": "bot_MISS",
+      "code": "bot_MISS[METABOLIC_FLUX_NOT_MEASURED]",
+      "reason": "Transcriptional module co-expression in GSE179848/GSE262856/GSE268487 does not directly measure NAD+, polyamine concentrations, autophagic flux, or OCR.",
+      "stage2_source": "Paired metabolomics / Seahorse OCR assays",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ]
+}

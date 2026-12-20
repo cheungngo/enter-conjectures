@@ -1,0 +1,59 @@
+{
+  "study_id": "109CvC",
+  "title": "Mitochondrial Disease and Accelerated Cellular Ageing",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "EXPLORATORY_ONLY",
+  "n_samples_compared": 97,
+  "n_surf1_donors": 3,
+  "n_normal_donors": 4,
+  "top_divergent_modules": [
+    {
+      "module_id": "C21",
+      "module_name": "Cellular_Senescence",
+      "donor_hedges_g": 1.458159,
+      "time_adj_beta_surf1": 0.664945,
+      "fdr_time_adj": 0.0
+    },
+    {
+      "module_id": "C17",
+      "module_name": "Autophagy_Transcription",
+      "donor_hedges_g": -2.056363,
+      "time_adj_beta_surf1": -0.847422,
+      "fdr_time_adj": 0.0
+    },
+    {
+      "module_id": "C22",
+      "module_name": "Proliferation_Control",
+      "donor_hedges_g": -1.69945,
+      "time_adj_beta_surf1": -1.084766,
+      "fdr_time_adj": 0.0
+    },
+    {
+      "module_id": "C14",
+      "module_name": "Polyamine_Synthesis",
+      "donor_hedges_g": 2.035121,
+      "time_adj_beta_surf1": 0.767337,
+      "fdr_time_adj": 1e-06
+    },
+    {
+      "module_id": "C15",
+      "module_name": "Polyamine_Catabolism",
+      "donor_hedges_g": 1.698049,
+      "time_adj_beta_surf1": 1.006032,
+      "fdr_time_adj": 4e-06
+    }
+  ],
+  "table_csv": "tables/109CvC_mitochondrial_ageing_trajectory_atlas.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109CvC",
+      "status": "bot_MISS",
+      "code": "bot_MISS[INSUFFICIENT_INDEPENDENT_DONORS]",
+      "reason": "Only 3 independent SURF1 donors vs 4 healthy donors in untreated 21% O2; donor-level comparisons remain exploratory.",
+      "stage2_source": "Additional independent SURF1/mitochondrial fibroblast donor cohorts",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ]
+}

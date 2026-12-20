@@ -1,0 +1,60 @@
+{
+  "study_id": "109CvV",
+  "title": "Molecular Resilience Score 3.0",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "train_cohort": "GSE117525",
+  "train_n": 259,
+  "external_cohorts": [
+    "GSE28422_Affy",
+    "GSE25941_Affy",
+    "GSE97084_RNAseq",
+    "GSE167186_RNAseq"
+  ],
+  "model_ranking": [
+    {
+      "model": "V8_Compact_MRS3_Consensus",
+      "train_auroc": 0.670819,
+      "external_auroc": 0.688268,
+      "auroc_degradation": -0.01745
+    },
+    {
+      "model": "V1_OXPHOS_Only",
+      "train_auroc": 0.623237,
+      "external_auroc": 0.61434,
+      "auroc_degradation": 0.008897
+    },
+    {
+      "model": "V4_Calcium_Plus_OXPHOS",
+      "train_auroc": 0.620398,
+      "external_auroc": 0.607438,
+      "auroc_degradation": 0.012959
+    },
+    {
+      "model": "V6_Full_Maintenance",
+      "train_auroc": 0.864078,
+      "external_auroc": 0.606194,
+      "auroc_degradation": 0.257884
+    },
+    {
+      "model": "V5_Repair_Modules",
+      "train_auroc": 0.826342,
+      "external_auroc": 0.603381,
+      "auroc_degradation": 0.22296
+    },
+    {
+      "model": "V3_OXPHOS_Plus_Lamina",
+      "train_auroc": 0.66482,
+      "external_auroc": 0.582847,
+      "auroc_degradation": 0.081972
+    },
+    {
+      "model": "V2_Nuclear_Lamina_Only",
+      "train_auroc": 0.652592,
+      "external_auroc": 0.498121,
+      "auroc_degradation": 0.154471
+    }
+  ],
+  "table_csv": "tables/109CvV_molecular_resilience_score_v3.csv",
+  "bot_miss_witnesses": []
+}

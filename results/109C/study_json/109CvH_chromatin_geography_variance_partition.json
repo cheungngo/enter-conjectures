@@ -1,0 +1,66 @@
+{
+  "study_id": "109CvH",
+  "title": "Chromatin Geography versus Telomere Distance",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "CONTEXT_DEPENDENT",
+  "n_gene_model_observations": 352,
+  "variance_partition": [
+    {
+      "nested_model": "H0_BaselineExpr_GeneLen",
+      "n_obs": 352,
+      "r2": 0.031571,
+      "delta_r2": 0.031571
+    },
+    {
+      "nested_model": "H1_Plus_TelomereDistance_10Mb",
+      "n_obs": 352,
+      "r2": 0.07604,
+      "delta_r2": 0.044469
+    },
+    {
+      "nested_model": "H2_Plus_ShortArm_Context",
+      "n_obs": 352,
+      "r2": 0.079341,
+      "delta_r2": 0.003301
+    },
+    {
+      "nested_model": "H4_Plus_FibroblastModel_Interaction",
+      "n_obs": 352,
+      "r2": 0.332282,
+      "delta_r2": 0.252942
+    }
+  ],
+  "per_model_subtelomeric_test": [
+    {
+      "model": "MRC5_GSE262856",
+      "n_genes": 248,
+      "n_subtelomeric_10mb": 147,
+      "subtelo_vs_interior_g": 0.223982,
+      "subtelo_p_welch": 0.11232,
+      "spearman_dist_vs_lfc": -0.303193,
+      "spearman_p": 1e-06
+    },
+    {
+      "model": "BJ_GSE133292",
+      "n_genes": 104,
+      "n_subtelomeric_10mb": 17,
+      "subtelo_vs_interior_g": -0.296873,
+      "subtelo_p_welch": 0.059948,
+      "spearman_dist_vs_lfc": -0.076166,
+      "spearman_p": 0.442209
+    }
+  ],
+  "table_csv": "tables/109CvH_chromatin_geography_variance_partition.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109CvH",
+      "status": "bot_MISS",
+      "code": "bot_MISS[CHROMATIN_CONTEXT_UNAVAILABLE]",
+      "reason": "Raw Hi-C A/B compartment eigenvectors (GSE268486) and Lamin B1 DamID LAD tracks (GSE49341) require genome-wide bigWig/hic processing in Colab Pro Stage 2; Profile-1 completes nested H0/H1/H2/H4 variance partition on Ensembl GRCh38 coordinates across LF1 & BJ.",
+      "stage2_source": "GSE268486 Hi-C & GSE49341 Lamin-B1 LAD tracks",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ]
+}

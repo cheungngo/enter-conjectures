@@ -1,0 +1,132 @@
+{
+  "study_id": "109CvO",
+  "title": "Multicellular Transcriptomic Heterogeneity and Prognosis",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "single_cell_diversity": [
+    {
+      "dataset": "GSE132465",
+      "metric": "Shannon_Diversity_Tumor_vs_Normal",
+      "n_tumor": 14,
+      "n_normal": 0,
+      "mean_tumor": 0.0,
+      "mean_normal": null,
+      "hedges_g": null,
+      "p_welch": null
+    },
+    {
+      "dataset": "GSE132465",
+      "metric": "Simpson_Diversity_Tumor_vs_Normal",
+      "n_tumor": 14,
+      "n_normal": 0,
+      "mean_tumor": 0.0,
+      "mean_normal": null,
+      "hedges_g": null,
+      "p_welch": null
+    },
+    {
+      "dataset": "GSE144735",
+      "metric": "Shannon_Diversity_Tumor_vs_Normal",
+      "n_tumor": 6,
+      "n_normal": 0,
+      "mean_tumor": 0.0,
+      "mean_normal": null,
+      "hedges_g": null,
+      "p_welch": null
+    },
+    {
+      "dataset": "GSE144735",
+      "metric": "Simpson_Diversity_Tumor_vs_Normal",
+      "n_tumor": 6,
+      "n_normal": 0,
+      "mean_tumor": 0.0,
+      "mean_normal": null,
+      "hedges_g": null,
+      "p_welch": null
+    }
+  ],
+  "gse39582_prognosis": [
+    {
+      "cohort": "GSE39582",
+      "endpoint": "RFS",
+      "predictor": "TNM_Stage_Only",
+      "n": 539,
+      "events": 147,
+      "c_index": 0.620336,
+      "logrank_z": 4.964623,
+      "logrank_p": 1e-06
+    },
+    {
+      "cohort": "GSE39582",
+      "endpoint": "RFS",
+      "predictor": "Stromal_to_Epithelial_Ratio",
+      "n": 539,
+      "events": 147,
+      "c_index": 0.544962,
+      "logrank_z": 2.145373,
+      "logrank_p": 0.031923
+    },
+    {
+      "cohort": "GSE39582",
+      "endpoint": "RFS",
+      "predictor": "Within_Patient_Module_Dispersion",
+      "n": 539,
+      "events": 147,
+      "c_index": 0.505609,
+      "logrank_z": 0.354951,
+      "logrank_p": 0.722626
+    },
+    {
+      "cohort": "GSE39582",
+      "endpoint": "RFS",
+      "predictor": "Stage_Plus_StromalEpi_Combined",
+      "n": 539,
+      "events": 147,
+      "c_index": 0.631014,
+      "logrank_z": 5.699673,
+      "logrank_p": 0.0
+    },
+    {
+      "cohort": "GSE39582",
+      "endpoint": "OS",
+      "predictor": "TNM_Stage_Only",
+      "n": 573,
+      "events": 190,
+      "c_index": 0.630346,
+      "logrank_z": 4.184577,
+      "logrank_p": 2.9e-05
+    },
+    {
+      "cohort": "GSE39582",
+      "endpoint": "OS",
+      "predictor": "Stromal_to_Epithelial_Ratio",
+      "n": 573,
+      "events": 190,
+      "c_index": 0.523235,
+      "logrank_z": 0.68016,
+      "logrank_p": 0.496403
+    },
+    {
+      "cohort": "GSE39582",
+      "endpoint": "OS",
+      "predictor": "Within_Patient_Module_Dispersion",
+      "n": 573,
+      "events": 190,
+      "c_index": 0.580243,
+      "logrank_z": 2.340307,
+      "logrank_p": 0.019268
+    },
+    {
+      "cohort": "GSE39582",
+      "endpoint": "OS",
+      "predictor": "Stage_Plus_StromalEpi_Combined",
+      "n": 573,
+      "events": 190,
+      "c_index": 0.630871,
+      "logrank_z": 4.072929,
+      "logrank_p": 4.6e-05
+    }
+  ],
+  "table_csv": "tables/109CvO_multicellular_heterogeneity_prognosis.csv",
+  "bot_miss_witnesses": []
+}

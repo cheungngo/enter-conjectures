@@ -1,0 +1,40 @@
+{
+  "study_id": "109CvG",
+  "title": "Senescence Transition and State Specificity",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "models_integrated": [
+    "GSE133292_BJ",
+    "GSE262856_MRC5"
+  ],
+  "class_distribution": {
+    "S6_Directionally_Inconsistent": 12,
+    "S1_Senescence_Specific_CrossModel": 6,
+    "S4_Model_Or_Context_Specific": 5,
+    "S2_General_Proliferation_Arrest": 1
+  },
+  "s1_senescence_specific_modules": [
+    "C10",
+    "C11",
+    "C15",
+    "C17",
+    "C21",
+    "C24"
+  ],
+  "s2_proliferation_arrest_modules": [
+    "C13"
+  ],
+  "table_csv": "tables/109CvG_senescence_state_specificity_atlas.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109CvG",
+      "status": "bot_MISS",
+      "code": "bot_MISS[GENE_MAPPING_AMBIGUOUS]",
+      "reason": "GSE268487_pro_qui_sen_ft_counts.txt.gz uses custom numeric HTSeq IDs (0 overlap with NCBI Entrez/Ensembl); live S1-S7 classification completed on mapped GSE133292 (BJ) & GSE262856 (MRC5).",
+      "stage2_source": "GSE268487 GTF/gene-annotation key",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ]
+}

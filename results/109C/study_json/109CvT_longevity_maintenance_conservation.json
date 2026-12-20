@@ -1,0 +1,37 @@
+{
+  "study_id": "109CvT",
+  "title": "Longevity and Conservation of Maintenance Systems",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "EXPLORATORY_ONLY",
+  "anage_mammals_allometric_n": 1023,
+  "anage_allometric_r2": 0.498199,
+  "anage_allometric_mass_slope": 0.159452,
+  "n_mammals_joined_ncbi": 11,
+  "spearman_longevity_resid_vs_retention": {
+    "n": 11,
+    "rho": -0.598563,
+    "ci_lo": -0.881815,
+    "ci_hi": 0.00206,
+    "p": 0.051708
+  },
+  "spearman_contig_n50_vs_retention": {
+    "n": 11,
+    "rho": 0.46084,
+    "ci_lo": -0.192168,
+    "ci_hi": 0.830995,
+    "p": 0.153708
+  },
+  "table_csv": "tables/109CvT_longevity_maintenance_conservation.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109CvT",
+      "status": "bot_MISS",
+      "code": "bot_MISS[ORTHOLOG_STATUS_UNRESOLVED]",
+      "reason": "Profile-1 audits 11 reference mammalian species via live NCBI Datasets v2 + AnAge allometry (n=1,000+ mammals); full 200-species VertLife PGLS over NCBI gene_orthologs.gz staged for Colab Pro Stage 2.",
+      "stage2_source": "NCBI gene_orthologs.gz + VertLife mammalian phylogeny",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ]
+}

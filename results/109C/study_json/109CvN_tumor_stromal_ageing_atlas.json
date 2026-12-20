@@ -1,0 +1,42 @@
+{
+  "study_id": "109CvN",
+  "title": "Tumor and Stromal Molecular Ageing",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "CONTEXT_DEPENDENT",
+  "cohorts": [
+    "TCGA_COADREAD",
+    "GSE39582"
+  ],
+  "senescence_C21_stromal_vs_epi": [
+    {
+      "cohort": "TCGA_COADREAD",
+      "module_id": "C21",
+      "module_name": "Cellular_Senescence",
+      "n": 590,
+      "beta_age_unadj": 0.035549,
+      "p_age_unadj": 0.136775,
+      "beta_age_comp_adj": 0.035676,
+      "p_age_comp_adj": 0.13772,
+      "beta_stromal": 0.015666,
+      "beta_epithelial": -0.018119,
+      "r2_comp_adj": 0.006238,
+      "fdr_age_comp_adj": 0.459067
+    },
+    {
+      "cohort": "GSE39582",
+      "module_id": "C21",
+      "module_name": "Cellular_Senescence",
+      "n": 584,
+      "beta_age_unadj": 0.011258,
+      "p_age_unadj": 0.551565,
+      "beta_age_comp_adj": 0.021634,
+      "p_age_comp_adj": 0.220391,
+      "beta_stromal": 0.16432,
+      "beta_epithelial": -0.092824,
+      "r2_comp_adj": 0.195841,
+      "fdr_age_comp_adj": 0.501431
+    }
+  ],
+  "table_csv": "tables/109CvN_tumor_stromal_ageing_atlas.csv",
+  "bot_miss_witnesses": []
+}
