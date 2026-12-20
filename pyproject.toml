@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "enter-conjectures"
-version = "16.0.0"
-description = "Programme EC-2026 (ENTER-CONJECTURES): 371-Study Open-Access Ageing, Cancer, HIV & Longevity Genomics Repository — Molecular Resilience Atlas 16.0 (146 Legacy + 34 v8 -entergeno + 59 v9 Crosswalk -entergeno + 20 108I + 12 083E + 20 083F + 20 083G + 24 083H + 24 109A + 12 109B Studies powered by enter-genomics)"
+version = "17.0.0"
+description = "Programme EC-2026 (ENTER-CONJECTURES): 395-Study Open-Access Ageing, Cancer, HIV & Longevity Genomics Repository + Integrated Two-Axis Grader (enter-conjectures-grader v2.1.0) — Molecular Resilience Atlas 17.0"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
@@ -18,6 +18,14 @@ dependencies = [
     "matplotlib>=3.7",
     "seaborn>=0.12",
 ]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+]
+
+[project.scripts]
+enter-grade = "enter_conjectures_grader.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
