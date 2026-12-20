@@ -346,8 +346,8 @@ class TestSuite108EvV4(unittest.TestCase):
 
     def test_v4_01_version_and_suites_registry(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "10.0.0")
-        self.assertEqual(enter_conjectures.__suites__, ("108B", "108Cv", "108Dv", "108F", "108Ev", "108Hv", "108G", "083D", "ENTERGENO", "CROSSWALK_ENTERGENO", "108I"))
+        self.assertEqual(enter_conjectures.__version__, "11.0.0")
+        self.assertEqual(enter_conjectures.__suites__, ("108B", "108Cv", "108Dv", "108F", "108Ev", "108Hv", "108G", "083D", "ENTERGENO", "CROSSWALK_ENTERGENO", "108I", "083E"))
 
     def test_v4_02_cli_summary_runs_cleanly(self):
         import subprocess
@@ -431,9 +431,9 @@ class TestSuite108HvV5(unittest.TestCase):
 
     def test_v5_01_version_and_26_study_artifacts(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "10.0.0")
+        self.assertEqual(enter_conjectures.__version__, "11.0.0")
         pp = (self.ROOT / "pyproject.toml").read_text()
-        self.assertIn('version = "10.0.0"', pp)
+        self.assertIn('version = "11.0.0"', pp)
         summary = json.loads((self.RES_108HV / "MASTER_SUMMARY_108Hv.json").read_text())
         self.assertEqual(summary["n_studies_executed"], 26)
         self.assertEqual(summary["governance"], "ENTER-SIS 4.2")
@@ -499,10 +499,10 @@ class TestSuite108Gv6(unittest.TestCase):
 
     def test_v6_01_version_strict_json_and_20_study_artifacts(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "10.0.0")
+        self.assertEqual(enter_conjectures.__version__, "11.0.0")
         self.assertIn("108G", enter_conjectures.__suites__)
         pp = (self.ROOT / "pyproject.toml").read_text()
-        self.assertIn('version = "10.0.0"', pp)
+        self.assertIn('version = "11.0.0"', pp)
         for c in range(ord("A"), ord("T") + 1):
             sid = f"108Gv{chr(c)}"
             jp = self.RES_108G / f"{sid}_summary.json"
@@ -582,10 +582,10 @@ class TestSuite083Dv7(unittest.TestCase):
 
     def test_v7_01_version_strict_json_and_manifest(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "10.0.0")
+        self.assertEqual(enter_conjectures.__version__, "11.0.0")
         self.assertIn("083D", enter_conjectures.__suites__)
         pp = (self.ROOT / "pyproject.toml").read_text()
-        self.assertIn('version = "10.0.0"', pp)
+        self.assertIn('version = "11.0.0"', pp)
         # Fix D1: Every JSON in results/083D is strict RFC 8259 (no bare NaN/Infinity)
         jfiles = list(self.RES_083D.rglob("*.json"))
         self.assertGreaterEqual(len(jfiles), 6)
@@ -679,7 +679,7 @@ class TestEnterGenoV8(unittest.TestCase):
         self.assertGreaterEqual(manifest["n_files"], 40)
         lock = json.loads((self.ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
         self.assertIn(lock["enter_genomics_version"], ("0.5.0", "0.6.0"))
-        self.assertIn(lock["enter_conjectures_version"], ("8.0.0", "9.0.0", "10.0.0"))
+        self.assertIn(lock["enter_conjectures_version"], ("8.0.0", "9.0.0", "10.0.0", "11.0.0"))
         readme = (self.ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn("Molecular Resilience Atlas 8.0", readme)
         self.assertIn("180 studies across 9 suites", readme)
@@ -741,7 +741,7 @@ class TestCrosswalkEnterGenoV9(unittest.TestCase):
 
         lock = json.loads((self.ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
         self.assertEqual(lock["enter_genomics_version"], "0.6.0")
-        self.assertIn(lock["enter_conjectures_version"], ("9.0.0", "10.0.0"))
+        self.assertIn(lock["enter_conjectures_version"], ("9.0.0", "10.0.0", "11.0.0"))
 
         readme = (self.ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn("Molecular Resilience Atlas 9.0", readme)
@@ -818,6 +818,67 @@ class TestSuite108Iv10(unittest.TestCase):
             fp = self.RES_108I / entry["rel_path"]
             self.assertTrue(fp.exists(), f"Missing {entry['rel_path']}")
             self.assertEqual(hashlib.sha256(fp.read_bytes()).hexdigest(), entry["sha256"])
+
+
+
+
+class TestSuite083Ev11(unittest.TestCase):
+    """v11.0.0 Suite 083E incorporation and forensic upgrades (E1-E4) verification."""
+
+    ROOT = Path(__file__).resolve().parents[1]
+    RES_083E = ROOT / "results" / "083E"
+
+    def test_v11_01_fix_e1_e2_scripts_compile_and_zero_personal_paths(self):
+        pkg = self.ROOT / "src" / "enter_conjectures" / "suite_083e"
+        scripts = sorted(pkg.glob("study_083Ev*.py"))
+        self.assertEqual(len(scripts), 12)
+        for py in scripts:
+            code = py.read_text(encoding="utf-8")
+            compile(code, py.name, "exec")
+            self.assertNotIn("Dr Uccello", code)
+            self.assertNotIn("/content/drive", code)
+            self.assertIn("_enter_sanitize_json", code)
+
+    def test_v11_02_fix_e3_all_083e_csvs_parseable_and_jsons_strict_rfc8259(self):
+        for csv_p in sorted(self.RES_083E.rglob("*.csv")):
+            df = pd.read_csv(csv_p)
+            self.assertGreaterEqual(len(df.columns), 2, f"Malformed CSV: {csv_p.name}")
+        for jp in sorted(self.RES_083E.rglob("*.json")):
+            raw = jp.read_text(encoding="utf-8")
+            self.assertNotIn("Dr Uccello", raw)
+            data = json.loads(raw)
+            json.dumps(data, allow_nan=False)
+
+    def test_v11_03_fix_e4_cli_notebook_readme_figures_and_manifest(self):
+        import subprocess
+        proc = subprocess.run(
+            [sys.executable, str(self.ROOT / "studies" / "083E_run_suite.py"), "verify"],
+            capture_output=True, text=True, check=True,
+        )
+        self.assertIn("Suite 083E v11.0.0", proc.stdout)
+        self.assertIn("verified cleanly", proc.stdout)
+
+        nb = json.loads((self.ROOT / "notebooks" / "Programme_083E_12Studies.ipynb").read_text(encoding="utf-8"))
+        for i, c in enumerate(nb["cells"]):
+            if c["cell_type"] == "code":
+                src = "".join(c["source"])
+                compile(src, f"083e_cell_{i}.py", "exec")
+                self.assertNotIn("Dr Uccello", src)
+                self.assertNotIn("/content/drive", src)
+                self.assertNotIn("/working_dir/", src)
+
+        readme = (self.ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("Molecular Resilience Atlas 11.0", readme)
+        self.assertIn("271 studies across 12 suites", readme)
+        for fig in (
+            "results/083E/figures/Fig_083EvD_Confounding_Attenuation_Atlas.png",
+            "results/083E/figures/Fig_083EvF_Calibrated_HedgesG_TOST.png",
+            "results/083E/figures/Fig_083EvG_CrossBatch_SharedRef_Audit.png",
+            "results/083E/figures/Fig_083EvI_Visium_AD_vs_Control_Laminar.png",
+        ):
+            self.assertIn(fig, readme)
+            self.assertTrue((self.ROOT / fig).exists())
+        self.assertTrue((self.ROOT / "docs" / "AUDIT_083E_v11.md").exists())
 
 
 if __name__ == "__main__":

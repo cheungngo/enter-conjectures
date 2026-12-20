@@ -1,4 +1,58 @@
-# Programme EC-2026 (`cheungngo/enter-conjectures`) — v10.0.0
+# Programme EC-2026 (`cheungngo/enter-conjectures`) — v11.0.0
+
+> **Molecular Resilience Atlas 11.0 — 271 studies across 12 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`, `083D`, `ENTERGENO`, `CROSSWALK_ENTERGENO`, `108I`, plus 12-study Suite `083E`)**  
+> **Governance**: ENTER-SIS 4.2 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `BAR_INCREMENT=0` · `bot_MISS != 0.0` · `PRIOR_STUDIES_PRESERVED=259`)  
+> **Release**: `v11.0.0` (upgraded from `v10.0.0` / 259 studies across 11 suites; incorporates the 12-study **Suite `083E`** [`083EvA`–`083EvL`] evidence-resolved longevity program with 4 forensic upgrades `E1`–`E4` in [`docs/AUDIT_083E_v11.md`](docs/AUDIT_083E_v11.md), importable `src/enter_conjectures/suite_083e/` modules, portable `notebooks/Programme_083E_12Studies.ipynb`, 4 300-DPI figures, strict RFC 8259 JSON, and recomputed `results/083E/SHA256_MANIFEST_083E.json` [98 hashed files])
+
+## What's New in v11.0.0 — Suite `083E` (`083EvA`–`083EvL`, 12 Evidence-Resolved Longevity Studies)
+
+### Forensic Audit & Pipeline Upgrades (`E1`–`E4`, see [`docs/AUDIT_083E_v11.md`](docs/AUDIT_083E_v11.md))
+
+| Fix ID | Target | Issue Identified in Raw Archive | v11.0.0 Upgraded Outcome |
+| :--- | :--- | :--- | :--- |
+| **E1** | 12 scripts, 0 JSONs & Notebook | Hardcoded `/content/drive/MyDrive/Dr Uccello/00_Studies` & `/tmp/` paths; 1.1 MB raw-script notebook. | Scrubbed all personal/container paths; delivered portable AST-verified `notebooks/Programme_083E_12Studies.ipynb`. |
+| **E2** | All 12 `083EvA`–`083EvL` scripts | 54/60 `json.dump`/`dumps` calls lacked `allow_nan=False`. | Injected strict RFC 8259 `_enter_sanitize_json` + `allow_nan=False` across all 12 packaged modules. |
+| **E3** | `083EvK` & `083EvL` CSVs | 4 0-byte empty CSVs crashed `pd.read_csv()`; 2 tables had unannotated all-`NaN` columns. | Converted 4 empty CSVs to parseable typed `bot_MISS` schemas (`zero_imputed=False`) and annotated all-`NaN` tables. |
+| **E4** | Packaging, CLI & Provenance | Non-importable digit-prefixed scripts (`083EvA.py`). | Packaged as `src/enter_conjectures/suite_083e/study_083EvA.py`–`study_083EvL.py`, added `studies/083E_run_suite.py`, and resealed `SHA256_MANIFEST_083E.json` (98 files). |
+
+### Complete 12-Study `083E` Empirical & Verdict Ledger (`083EvA`–`083EvL`)
+
+| Study | Version | Execution Mode | v3 Evidence-Resolved Verdict | Key v2 → v3 Scientific & Methodological Delta |
+| :--- | :---: | :--- | :--- | :--- |
+| **`083EvA`** | `v5.0` | `GWAS_Colab_UT_14/14_PASS` | `SUPPORTED_SHARED_VASCULAR_LOCUS_EFFECTOR_UNRESOLVED` | A01/A02 fixed: rs12705390 GRCh37=106,410,777; CCDC71L=ENSG00000253276 |
+| **`083EvB`** | `v3.0` | `GWAS_Colab_UT_9/9_PASS` | `SUPPORTED_7Q22_VASCULAR_ASSOCIATION_MEDIATION_UNRESOLVED` | A03/A04/A05: 0/12 MVMR blocks dominance claim; no NNLS zero-imputation; Z2 share renamed |
+| **`083EvC`** | `v3.0` | `GWAS_Colab_UT_8/8_PASS` | `NO_ROBUST_CIS_MEDIATION_EVIDENCE` | A06: HTTP 410 -> BOT_MISS_QTL_API_RETIRED; matched tissue+GWAS required for reproduction |
+| **`083EvD`** | `v3.0` | `LIVE_VM_GTEx_v8_29s` | `COMPOSITION_ADJUSTED_BULK_ASSOCIATION` | A07: Claim ceiling enforced; 200-rep bootstrap; Confounding Atlas identifies 2 sign reversals (Cystine_Transport, NRF2_Response) |
+| **`083EvE`** | `v3.0` | `LIVE_VM_GTEx_Muscle_4s` | `MONOTONIC_OR_NULL_MUSCLE_SENESCENCE_NO_INFLECTION` | A22/A23: Canonical SenMayo SHA-256; exported 11 empirical GTEx muscle slopes to 083EvF v3.0 |
+| **`083EvF`** | `v3.0` | `LIVE_VM_GSE157988_19s` | `NULL_NO_LARGE_NMN_SENESCENCE_OR_REDOX_REVERSAL_SMALL_FX_UNEXCLUDED` | A08/A09: Calibrated Hedges-g 90% CI TOST (23/28 INCONCLUSIVE_UNDERPOWERED_FOR_0.80_G); live EvE empirical bridge (Basal cos=-0.6411, Insulin cos=+0.0763) |
+| **`083EvG`** | `v3.0` | `LIVE_VM_GSE330098_5s` | `EXPLORATORY_BATCH_CONCORDANT_RESPONSE_INSUFFICIENT_INDEPENDENT_REPLICATES` | A10/A11 CONCLUSION-CHANGING: Islet SenMayo FDR 0.0203->0.7759 (batch_p=0.2439, n=2); Cross-batch indep reversal collapsed Liver +0.566->+0.147, Adipocyte +0.418->+0.002, Myoblast +0.328->-0.041 |
+| **`083EvH`** | `v3.0` | `LIVE_VM_Preflight_0.4s` | `DISCOVERED_AWAITING_4_5GB_GSE315257_EXECUTION` | A12: Enabled .tar/.tar.gz ingestion + Sec 6.8B 6GB disk-space preflight guard |
+| **`083EvI`** | `v3.0` | `LIVE_VM_GSE220442_37s_UNBLOCKED` | `NULL_NO_DONOR_LEVEL_SPATIAL_SHIFT_DETECTED` | A13/A14 MAJOR UNBLOCK: 12/12 PASS (5/5 calib clean), 6/6 Visium slices & 25,293 spots loaded (3 AD vs 3 Ctrl); laminar GM-WM Pvalb FDR=2.63e-4, Astro_Glu FDR=0.031; circular NMNAT2:8.03 removed |
+| **`083EvJ`** | `v3.0` | `GWAS_Colab_UT_9/9_PASS` | `RETRIEVAL_FAILED_BOT_MISS_QTL_API_RETIRED` | A02/A06/A15: HTTP 410 mapped to RETRIEVAL_FAILED (never NOT_ASSAYED); HPA expected vs observed separated |
+| **`083EvK`** | `v3.0` | `LIVE_VM_OpenFDA_CTGov_7.4s` | `EVALUATED_OPENFDA_ELEMENTWISE_SUSPECT_AND_CTGOV_V2` | A16/A17: Fixed OpenFDA drugcharacterization (1=Suspect, 2=Concomitant, 3=Interacting); T3 updated; 10/10 UT PASS |
+| **`083EvL`** | `v3.0` | `LIVE_VM_Parity_0.3s` | `NOT_EVALUABLE` | A18/A19/A20: Unit-LD fallback removed (BOT_MISS_EMPIRICAL_LD_SCORES_REQUIRED); column-major vech() fixed; honest INTERNAL_ANALYTICAL_TEST_ONLY; 10/10 UT PASS |
+
+### Suite `083E` Publication Figures (300 DPI)
+
+![Fig 1: 083EvD Confounding Attenuation Atlas](results/083E/figures/Fig_083EvD_Confounding_Attenuation_Atlas.png)
+
+![Fig 2: 083EvF Calibrated Hedges g TOST](results/083E/figures/Fig_083EvF_Calibrated_HedgesG_TOST.png)
+
+![Fig 3: 083EvG Cross-Batch Shared-Reference Audit](results/083E/figures/Fig_083EvG_CrossBatch_SharedRef_Audit.png)
+
+![Fig 4: 083EvI Visium AD vs Control Laminar](results/083E/figures/Fig_083EvI_Visium_AD_vs_Control_Laminar.png)
+
+### Running Suite `083E` Verification
+
+```bash
+python3 studies/083E_run_suite.py verify
+```
+
+See also the portable notebook [`notebooks/Programme_083E_12Studies.ipynb`](notebooks/Programme_083E_12Studies.ipynb) and full audit report [`docs/AUDIT_083E_v11.md`](docs/AUDIT_083E_v11.md).
+
+## Prior Release Documentation — v10.0.0 & Legacy Suites (259 Studies Preserved Untouched)
+
+### Programme EC-2026 (`cheungngo/enter-conjectures`) — v10.0.0
 
 > **Molecular Resilience Atlas 10.0 — 259 studies across 11 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`, `083D`, `ENTERGENO`, `CROSSWALK_ENTERGENO`, plus 20-study Suite `108I`)**  
 > **Governance**: ENTER-SIS 4.2 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `BAR_INCREMENT=0` · `bot_MISS != 0.0` · `PRIOR_STUDIES_PRESERVED=239`)  
