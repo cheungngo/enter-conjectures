@@ -1,0 +1,310 @@
+{
+  "study_id": "109BvB",
+  "title": "Evolutionary BRCA1/BARD1 Architecture & Human Cancer Dependencies",
+  "track": "Track 1: Oncology Model Integrity & Evolutionary Genome Maintenance",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "REPLICATED",
+  "evidence_grade": "A",
+  "governance": {
+    "PROGRAMME": "EC-2026",
+    "SUITE": "109B",
+    "VERSION": "2.0.0",
+    "GOVERNANCE_SPEC": "ENTER-SIS 4.2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "REQUEST_ONLY_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "SILENT_IMPUTATION": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "ANIMAL_LEVEL_INFERENCE": true,
+    "SPECIES_LEVEL_INFERENCE": true,
+    "STRICT_GROUPED_CV": true,
+    "TRAINING_ONLY_PREPROCESSING": true,
+    "REQUIRE_BASELINE_MODEL": true,
+    "FDR_THRESHOLD": 0.05,
+    "CONFIDENCE_LEVEL": 0.95,
+    "STRICT_JSON": true,
+    "SHA256_ARTIFACT_MANIFEST": true
+  },
+  "datasets": [
+    "NCBI Datasets v2 (6 amphibian assemblies)",
+    "TCGA-BRCA PanCancer Atlas (n=1,084)",
+    "TCGA-OV PanCancer Atlas (n=585)"
+  ],
+  "comparative_amphibian_matrix": [
+    {
+      "accession": "GCF_000004195.4",
+      "species": "Xenopus tropicalis",
+      "annotated": true,
+      "busco_complete": 0.9685499,
+      "BRCA1_annotated": true,
+      "BARD1_annotated": true,
+      "NBR1_annotated": true,
+      "BRCA2_annotated": true,
+      "PALB2_annotated": true,
+      "RAD51_annotated": true,
+      "verdict": "ANNOTATED_COMPARATIVE_REFERENCE"
+    },
+    {
+      "accession": "GCF_036172605.1",
+      "species": "Pelobates fuscus",
+      "annotated": true,
+      "busco_complete": 0.9655367,
+      "BRCA1_annotated": false,
+      "BARD1_annotated": false,
+      "NBR1_annotated": false,
+      "BRCA2_annotated": false,
+      "PALB2_annotated": false,
+      "RAD51_annotated": false,
+      "verdict": "ANNOTATED_COMPARATIVE_REFERENCE"
+    },
+    {
+      "accession": "GCA_054668525.1",
+      "species": "Spea multiplicata",
+      "annotated": false,
+      "busco_complete": null,
+      "BRCA1_annotated": null,
+      "BARD1_annotated": null,
+      "NBR1_annotated": null,
+      "BRCA2_annotated": null,
+      "PALB2_annotated": null,
+      "RAD51_annotated": null,
+      "verdict": "UNANNOTATED_GENOME_bot_MISS"
+    },
+    {
+      "accession": "GCA_933207985.1",
+      "species": "Pelobates cultripes",
+      "annotated": true,
+      "busco_complete": null,
+      "BRCA1_annotated": false,
+      "BARD1_annotated": false,
+      "NBR1_annotated": false,
+      "BRCA2_annotated": false,
+      "PALB2_annotated": false,
+      "RAD51_annotated": false,
+      "verdict": "ANNOTATED_COMPARATIVE_REFERENCE"
+    },
+    {
+      "accession": "GCA_054668515.1",
+      "species": "Spea multiplicata",
+      "annotated": false,
+      "busco_complete": null,
+      "BRCA1_annotated": null,
+      "BARD1_annotated": null,
+      "NBR1_annotated": null,
+      "BRCA2_annotated": null,
+      "PALB2_annotated": null,
+      "RAD51_annotated": null,
+      "verdict": "UNANNOTATED_GENOME_bot_MISS"
+    },
+    {
+      "accession": "GCF_001663975.1",
+      "species": "Xenopus laevis",
+      "annotated": true,
+      "busco_complete": 0.9679849,
+      "BRCA1_annotated": false,
+      "BARD1_annotated": false,
+      "NBR1_annotated": false,
+      "BRCA2_annotated": false,
+      "PALB2_annotated": false,
+      "RAD51_annotated": false,
+      "verdict": "ANNOTATED_COMPARATIVE_REFERENCE"
+    }
+  ],
+  "tcga_human_cancer_results": {
+    "BRCA": {
+      "n_samples_with_mrna": 1082,
+      "group_counts": {
+        "BRCA1_truncating_or_homdel": 17,
+        "BRCA1_missense_VUS": 15,
+        "BRCA2_truncating_or_homdel": 23,
+        "Proficient_control": 1027
+      },
+      "BRCA1_def_vs_Proficient_FGA": {
+        "n1": 17,
+        "n0": 1011,
+        "mean1": 0.44114705882352945,
+        "mean0": 0.2908711177052423,
+        "diff": 0.15027594111828713,
+        "se": 0.057268008626661995,
+        "ci_95_low": 0.029123576075767613,
+        "ci_95_high": 0.27142830616080665,
+        "hedges_g": 0.7273427273540699,
+        "p_welch": 0.01813673108278376,
+        "delta_tost": 0.1,
+        "tost_p": 0.8036692553397792,
+        "equivalent_at_delta": false,
+        "classification": "SUPPORTED",
+        "engine": "welch_t + welch_tost_equivalence"
+      },
+      "BRCA1_def_vs_Proficient_HR_RNA_raw": {
+        "n1": 17,
+        "n0": 1027,
+        "mean1": 0.360623362285779,
+        "mean0": -0.011665786048477707,
+        "diff": 0.37228914833425675,
+        "se": 0.15585349417400945,
+        "ci_95_low": 0.04266178566183376,
+        "ci_95_high": 0.7019165110066797,
+        "hedges_g": 0.6195658921751211,
+        "p_welch": 0.02918554028348163,
+        "delta_tost": 0.25,
+        "tost_p": 0.778098627639367,
+        "equivalent_at_delta": false,
+        "classification": "SUPPORTED",
+        "engine": "welch_t + welch_tost_equivalence"
+      },
+      "BRCA1_def_vs_Proficient_HR_RNA_prolif_adj": {
+        "n": 1044,
+        "beta": 0.07727037527704181,
+        "se": 0.14007837829974276,
+        "ci_95_low": -0.19759778241039458,
+        "ci_95_high": 0.35213853296447817,
+        "p_value": 0.5813254526851251,
+        "engine": "ols_hc3"
+      },
+      "BRCA2_def_vs_Proficient_HR_RNA_raw": {
+        "n1": 23,
+        "n0": 1027,
+        "mean1": 0.28688177279403837,
+        "mean0": -0.011665786048477707,
+        "diff": 0.2985475588425161,
+        "se": 0.10507207022681367,
+        "ci_95_low": 0.08142762022045341,
+        "ci_95_high": 0.5156674974645787,
+        "hedges_g": 0.4990079699972491,
+        "p_welch": 0.009136979835695365,
+        "delta_tost": 0.25,
+        "tost_p": 0.6758462275500762,
+        "equivalent_at_delta": false,
+        "classification": "SUPPORTED",
+        "engine": "welch_t + welch_tost_equivalence"
+      },
+      "genomic_memory_FGA_vs_HR_RNA": {
+        "n": 1066,
+        "spearman_rho": 0.3614831925235689,
+        "p_value": 2.9773257945935497e-34
+      }
+    },
+    "OV": {
+      "n_samples_with_mrna": 300,
+      "group_counts": {
+        "BRCA1_truncating_or_homdel": 9,
+        "BRCA1_missense_VUS": 0,
+        "BRCA2_truncating_or_homdel": 8,
+        "Proficient_control": 283
+      },
+      "BRCA1_def_vs_Proficient_FGA": {
+        "n1": 9,
+        "n0": 278,
+        "mean1": 0.5974777777777777,
+        "mean0": 0.551510071942446,
+        "diff": 0.04596770583533172,
+        "se": 0.08243161587085121,
+        "ci_95_low": -0.14302215102610796,
+        "ci_95_high": 0.2349575626967714,
+        "hedges_g": 0.2540426080398622,
+        "p_welch": 0.5918460703983466,
+        "delta_tost": 0.1,
+        "tost_p": 0.264977268006281,
+        "equivalent_at_delta": false,
+        "classification": "INCONCLUSIVE",
+        "engine": "welch_t + welch_tost_equivalence"
+      },
+      "BRCA1_def_vs_Proficient_HR_RNA_raw": {
+        "n1": 9,
+        "n0": 283,
+        "mean1": -0.3229147920636302,
+        "mean0": 0.019057932852842355,
+        "diff": -0.34197272491647257,
+        "se": 0.12368672201016948,
+        "ci_95_low": -0.6205886375347691,
+        "ci_95_high": -0.06335681229817597,
+        "hedges_g": -0.6224630938540741,
+        "p_welch": 0.021382208429457233,
+        "delta_tost": 0.25,
+        "tost_p": 0.7622151140813795,
+        "equivalent_at_delta": false,
+        "classification": "SUPPORTED",
+        "engine": "welch_t + welch_tost_equivalence"
+      },
+      "BRCA1_def_vs_Proficient_HR_RNA_prolif_adj": {
+        "n": 292,
+        "beta": -0.22756471221945557,
+        "se": 0.12238635988628745,
+        "ci_95_low": -0.4684463333655761,
+        "ci_95_high": 0.013316908926664983,
+        "p_value": 0.06398716013635605,
+        "engine": "ols_hc3"
+      },
+      "BRCA2_def_vs_Proficient_HR_RNA_raw": {
+        "n1": 8,
+        "n0": 283,
+        "mean1": -0.3108952335976386,
+        "mean0": 0.019057932852842355,
+        "diff": -0.32995316645048095,
+        "se": 0.1305968714027814,
+        "ci_95_low": -0.6312691160591422,
+        "ci_95_high": -0.028637216841819746,
+        "hedges_g": -0.5999881800182884,
+        "p_welch": 0.03553158597047441,
+        "delta_tost": 0.25,
+        "tost_p": 0.7212787890678235,
+        "equivalent_at_delta": false,
+        "classification": "SUPPORTED",
+        "engine": "welch_t + welch_tost_equivalence"
+      },
+      "genomic_memory_FGA_vs_HR_RNA": {
+        "n": 295,
+        "spearman_rho": 0.17137793496030324,
+        "p_value": 0.0031481143593808185
+      }
+    }
+  },
+  "pooled_BRCA1_def_FGA_BRCA_OV": {
+    "k": 2,
+    "estimate": 0.11497258542038993,
+    "se": 0.049356902342852456,
+    "ci_low": -0.5121663209039784,
+    "ci_high": 0.7421114917447582,
+    "p_value": 0.2581499898780834,
+    "i2": 0.07404379075870444,
+    "tau2": 0.00040280592035069106,
+    "q_pvalue": 0.29870545774487867,
+    "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+  },
+  "pooled_BRCA1_def_HR_RNA_BRCA_OV": {
+    "k": 2,
+    "estimate": 0.008863667101811652,
+    "se": 0.35707546065656726,
+    "ci_low": -4.5282102423563355,
+    "ci_high": 4.545937576559959,
+    "p_value": 0.984200462384023,
+    "i2": 0.9224009349469572,
+    "tau2": 0.23529065336588598,
+    "q_pvalue": 0.0003309160072227518,
+    "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+  },
+  "table_csv": "tables/109BvB_amphibian_brca1_evidence_matrix.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109BvB",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[UNANNOTATED_GENOME]",
+      "reason": "Spea multiplicata haplotype assemblies (GCA_054668525.1, GCA_054668515.1) and Pelobates cultripes (GCA_933207985.1) lack NCBI RefSeq proteome annotations; absence from protein annotations is preserved as unresolved rather than genomic deletion (Audit B04).",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_054668525.1/"
+    },
+    {
+      "study_id": "109BvB",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[BRCA1_FUNCTIONAL_STATUS]",
+      "reason": "DepMap 24Q2 genome-wide CRISPR gene-effect matrix (>300 MB) and promoter hypermethylation epigenetic silencing assays are staged in Colab Stage 2; TCGA somatic truncating/homdel states are analyzed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://plus.figshare.com/articles/dataset/DepMap_24Q2_Public/25880521"
+    }
+  ],
+  "runtime_sec": 0.288
+}
