@@ -1,0 +1,93 @@
+{
+  "study_id": "EGC-S11-entergeno",
+  "legacy_id": "EGC-S11",
+  "suite": "CROSSWALK",
+  "category": "new_crosswalk_study",
+  "description": "Multivariable LDSC 4-trait standardized-Rg CFA & over-subtraction-guarded Cholesky",
+  "enter_conjectures_version": "9.0.0",
+  "enter_genomics_version": "0.6.0",
+  "governance": {
+    "framework": "ENTER-SIS 4.2",
+    "bar_increment": 0,
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "public_data_only": true,
+    "controlled_access_data": false,
+    "miss_not_equal_zero": true
+  },
+  "algorithms": [
+    "ALG-11"
+  ],
+  "status": "CERTIFIED",
+  "outcome_note": "ALG-11 CFA/Cholesky: Prop_DP=0.586, Prop_DI=0.414, CFI=1.000, SRMR=0.005 (BAR_INCREMENT=0).",
+  "source_files_verified": {
+    "108CvT_atlas": {
+      "relpath": "results/108Cv/108CvT_30Module_Resilience_Atlas/108CvT_30Module_Resilience_Atlas.csv",
+      "sha256": "c977234c96166577a5541e01dd028f343e06688198a8b959237d0d59484950a9"
+    },
+    "108CvS_clock": {
+      "relpath": "results/108Cv/108CvS_LeakageFree_BioAge_Clock/108CvS_external_validation_GSE226189_and_HGPS.csv",
+      "sha256": "ef6b7ef4db14e11c105e8ddb2bba43061c428844f98859cb5ebb99f40fddba3d"
+    },
+    "108DvQ_cpg": {
+      "relpath": "results/108Dv/studies/108DvQ_centennial_methylation_validation/108DvQ_corrected_290cpg_results.csv",
+      "sha256": "9bcc0cd44876bc22aec09e4653ed2c233990f8e99e555d2ab6ec4ea4f5dbca09"
+    },
+    "108FvQ_ex": {
+      "relpath": "results/108F/108FvQ_exercise_module_replication/108FvQ_exercise_age_replication.csv",
+      "sha256": "15307ef5f336db291fc7ae93ac775dca77587533491d73456d9fce4ddf3a7fd7"
+    },
+    "083DvG_summary": {
+      "relpath": "results/083D/083DvG_v5_reconciled_summary.json",
+      "sha256": "49ac25cdfba0cf53dca3d0178f4eafe7108dacfb9f370836cfa51d661a8cbde7"
+    },
+    "083DvF_csv": {
+      "relpath": "results/083D/live_reruns/083DvF_v4_1/tables/083DvF_v4_aim0_module_overlap_audit.csv",
+      "sha256": "da241ac9b132ecb191b371749175d805fcccd581506672b531ab94136ee1295c"
+    },
+    "v8_entergeno_master": {
+      "relpath": "results/entergeno/MASTER_SUMMARY_entergeno.json",
+      "sha256": "0e55e3e0a9f0ad13dc8830ac6394b5b63762e4a0a2b83af4f098d68b5f37b404"
+    }
+  },
+  "algorithm_outputs": {
+    "ALG-11": {
+      "algorithm_id": "ALG-11",
+      "algorithm_name": "MvLDSCCholeskyCFADecomposer",
+      "status": "EXPERIMENTAL_ADR_005",
+      "experimental": true,
+      "adr_005_quarantined": true,
+      "bar_increment": 0,
+      "scientific_interface_target": "ENTER-SIS-4.2",
+      "claim_ceiling": "NON_CAUSAL_ARCHITECTURE",
+      "miss_not_equal_zero": true,
+      "alias_id": "ALG-mvldsc-cfa-residual",
+      "target_trait": "Healthspan_Longevity",
+      "trait_names": [
+        "Healthspan_Longevity",
+        "CAD",
+        "T2D",
+        "Stroke"
+      ],
+      "cfa_loadings": {
+        "Healthspan_Longevity": 0.878948,
+        "CAD": -0.768665,
+        "T2D": -0.700797,
+        "Stroke": -0.647077
+      },
+      "cfa_residual_variances": {
+        "Healthspan_Longevity": 0.22745,
+        "CAD": 0.409154,
+        "T2D": 0.508883,
+        "Stroke": 0.581291
+      },
+      "cfa_cfi": 0.999918,
+      "cfa_srmr": 0.005087,
+      "prop_dp": 0.58647,
+      "prop_di": 0.41353,
+      "prop_dp_se": 0.063,
+      "over_subtraction_guarded": false,
+      "cholesky_positive_definite": true
+    }
+  }
+}

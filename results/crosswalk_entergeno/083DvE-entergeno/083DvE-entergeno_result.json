@@ -1,0 +1,148 @@
+{
+  "study_id": "083DvE-entergeno",
+  "legacy_id": "083DvE",
+  "suite": "083D",
+  "category": "upgraded_existing",
+  "description": "LincsDualBackfireNNLS (ALG-lincs-dual-backfire) on LINCS L1000 BING 12,328-gene matrix",
+  "enter_conjectures_version": "9.0.0",
+  "enter_genomics_version": "0.6.0",
+  "governance": {
+    "framework": "ENTER-SIS 4.2",
+    "bar_increment": 0,
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "public_data_only": true,
+    "controlled_access_data": false,
+    "miss_not_equal_zero": true
+  },
+  "algorithms": [
+    "ALG-12",
+    "ALG-02"
+  ],
+  "status": "DUAL_BACKFIRE_GUARDED",
+  "outcome_note": "ALG-12 LINCS NNLS: 13/17 guarded dual-backfire rows, 1 lifted missing, claim_ceiling=COMPUTATIONAL_SIGNATURE_ONLY.",
+  "source_files_verified": {
+    "108CvT_atlas": {
+      "relpath": "results/108Cv/108CvT_30Module_Resilience_Atlas/108CvT_30Module_Resilience_Atlas.csv",
+      "sha256": "c977234c96166577a5541e01dd028f343e06688198a8b959237d0d59484950a9"
+    },
+    "108CvS_clock": {
+      "relpath": "results/108Cv/108CvS_LeakageFree_BioAge_Clock/108CvS_external_validation_GSE226189_and_HGPS.csv",
+      "sha256": "ef6b7ef4db14e11c105e8ddb2bba43061c428844f98859cb5ebb99f40fddba3d"
+    },
+    "108DvQ_cpg": {
+      "relpath": "results/108Dv/studies/108DvQ_centennial_methylation_validation/108DvQ_corrected_290cpg_results.csv",
+      "sha256": "9bcc0cd44876bc22aec09e4653ed2c233990f8e99e555d2ab6ec4ea4f5dbca09"
+    },
+    "108FvQ_ex": {
+      "relpath": "results/108F/108FvQ_exercise_module_replication/108FvQ_exercise_age_replication.csv",
+      "sha256": "15307ef5f336db291fc7ae93ac775dca77587533491d73456d9fce4ddf3a7fd7"
+    },
+    "083DvG_summary": {
+      "relpath": "results/083D/083DvG_v5_reconciled_summary.json",
+      "sha256": "49ac25cdfba0cf53dca3d0178f4eafe7108dacfb9f370836cfa51d661a8cbde7"
+    },
+    "083DvF_csv": {
+      "relpath": "results/083D/live_reruns/083DvF_v4_1/tables/083DvF_v4_aim0_module_overlap_audit.csv",
+      "sha256": "da241ac9b132ecb191b371749175d805fcccd581506672b531ab94136ee1295c"
+    },
+    "v8_entergeno_master": {
+      "relpath": "results/entergeno/MASTER_SUMMARY_entergeno.json",
+      "sha256": "0e55e3e0a9f0ad13dc8830ac6394b5b63762e4a0a2b83af4f098d68b5f37b404"
+    }
+  },
+  "algorithm_outputs": {
+    "ALG-12": {
+      "algorithm_id": "ALG-12",
+      "algorithm_name": "LincsDualBackfireNNLS",
+      "status": "EXPERIMENTAL_ADR_005",
+      "experimental": true,
+      "adr_005_quarantined": true,
+      "bar_increment": 0,
+      "scientific_interface_target": "ENTER-SIS-4.2",
+      "claim_ceiling": "COMPUTATIONAL_SIGNATURE_ONLY",
+      "miss_not_equal_zero": true,
+      "alias_id": "ALG-lincs-dual-backfire",
+      "status_code": "OK",
+      "n_genes_total": 18,
+      "n_genes_observed": 17,
+      "n_genes_missing_lifted": 1,
+      "compound_names": [
+        "arm_metabolic",
+        "arm_mitochondrial"
+      ],
+      "nnls_weights": {
+        "arm_metabolic": 0.0,
+        "arm_mitochondrial": 0.0
+      },
+      "nnls_residual_norm": 6.200806,
+      "reversal_cosine": 0.0,
+      "dual_backfire_count": 13,
+      "dual_backfire_fraction": 0.764706,
+      "dual_backfire_guarded": true
+    },
+    "ALG-02": {
+      "to_lifted": {
+        "algorithm_id": "ALG-02",
+        "algorithm_name": "BotMissLiftedBridge",
+        "status": "EXPERIMENTAL_ADR_005",
+        "experimental": true,
+        "adr_005_quarantined": true,
+        "bar_increment": 0,
+        "scientific_interface_target": "ENTER-SIS-4.2",
+        "claim_ceiling": "CONTRACTUAL",
+        "miss_not_equal_zero": true,
+        "direction": "ec_to_lifted",
+        "zero_imputation_forbidden": true,
+        "rfc8259_valid": true,
+        "n_observed": 4,
+        "n_missing": 1,
+        "missing_fields": [
+          "unassayed_axis"
+        ],
+        "converted_record": {
+          "study_id": "083DvE-entergeno",
+          "legacy_id": "083DvE",
+          "n_cpgs_108DvQ": 290,
+          "unassayed_axis": {
+            "kind": "LiftedMissing",
+            "code": "LIFTED_BOT_MISS",
+            "reason": "unassayed_in_public_cohort",
+            "source_token": "bot_MISS[unassayed_in_public_cohort]",
+            "bot_miss": "bot_MISS[unassayed_in_public_cohort]",
+            "zero_imputed": false
+          },
+          "bar_increment": 0
+        },
+        "manifest_sha256": "ce309514cb5de86a7e7716243cdbf6b57c2658c4caf18fae1f4ca6ca1e9393e4"
+      },
+      "roundtrip_ec": {
+        "algorithm_id": "ALG-02",
+        "algorithm_name": "BotMissLiftedBridge",
+        "status": "EXPERIMENTAL_ADR_005",
+        "experimental": true,
+        "adr_005_quarantined": true,
+        "bar_increment": 0,
+        "scientific_interface_target": "ENTER-SIS-4.2",
+        "claim_ceiling": "CONTRACTUAL",
+        "miss_not_equal_zero": true,
+        "direction": "lifted_to_ec",
+        "zero_imputation_forbidden": true,
+        "rfc8259_valid": true,
+        "n_observed": 4,
+        "n_missing": 1,
+        "missing_fields": [
+          "unassayed_axis"
+        ],
+        "converted_record": {
+          "study_id": "083DvE-entergeno",
+          "legacy_id": "083DvE",
+          "n_cpgs_108DvQ": 290,
+          "unassayed_axis": "bot_MISS[unassayed_in_public_cohort]",
+          "bar_increment": 0
+        },
+        "manifest_sha256": "ab5f44517e6cb56ecaa02f697b75fa84ced43e8db98bcef2bb934a62f9250872"
+      }
+    }
+  }
+}

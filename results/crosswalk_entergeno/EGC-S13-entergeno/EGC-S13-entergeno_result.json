@@ -1,0 +1,153 @@
+{
+  "study_id": "EGC-S13-entergeno",
+  "legacy_id": "EGC-S13",
+  "suite": "CROSSWALK",
+  "category": "new_crosswalk_study",
+  "description": "A08 Nuclear Lamina & A16 OXPHOS gene-universe overlap vs donor sign-flip floor",
+  "enter_conjectures_version": "9.0.0",
+  "enter_genomics_version": "0.6.0",
+  "governance": {
+    "framework": "ENTER-SIS 4.2",
+    "bar_increment": 0,
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "public_data_only": true,
+    "controlled_access_data": false,
+    "miss_not_equal_zero": true
+  },
+  "algorithms": [
+    "ALG-03",
+    "ALG-05"
+  ],
+  "status": "CERTIFIED",
+  "outcome_note": "ALG-05 donor-safe pseudobulk: n_donors=10, p_min_floor=0.001953, GSM_fallback_refused=True.",
+  "source_files_verified": {
+    "108CvT_atlas": {
+      "relpath": "results/108Cv/108CvT_30Module_Resilience_Atlas/108CvT_30Module_Resilience_Atlas.csv",
+      "sha256": "c977234c96166577a5541e01dd028f343e06688198a8b959237d0d59484950a9"
+    },
+    "108CvS_clock": {
+      "relpath": "results/108Cv/108CvS_LeakageFree_BioAge_Clock/108CvS_external_validation_GSE226189_and_HGPS.csv",
+      "sha256": "ef6b7ef4db14e11c105e8ddb2bba43061c428844f98859cb5ebb99f40fddba3d"
+    },
+    "108DvQ_cpg": {
+      "relpath": "results/108Dv/studies/108DvQ_centennial_methylation_validation/108DvQ_corrected_290cpg_results.csv",
+      "sha256": "9bcc0cd44876bc22aec09e4653ed2c233990f8e99e555d2ab6ec4ea4f5dbca09"
+    },
+    "108FvQ_ex": {
+      "relpath": "results/108F/108FvQ_exercise_module_replication/108FvQ_exercise_age_replication.csv",
+      "sha256": "15307ef5f336db291fc7ae93ac775dca77587533491d73456d9fce4ddf3a7fd7"
+    },
+    "083DvG_summary": {
+      "relpath": "results/083D/083DvG_v5_reconciled_summary.json",
+      "sha256": "49ac25cdfba0cf53dca3d0178f4eafe7108dacfb9f370836cfa51d661a8cbde7"
+    },
+    "083DvF_csv": {
+      "relpath": "results/083D/live_reruns/083DvF_v4_1/tables/083DvF_v4_aim0_module_overlap_audit.csv",
+      "sha256": "da241ac9b132ecb191b371749175d805fcccd581506672b531ab94136ee1295c"
+    },
+    "v8_entergeno_master": {
+      "relpath": "results/entergeno/MASTER_SUMMARY_entergeno.json",
+      "sha256": "0e55e3e0a9f0ad13dc8830ac6394b5b63762e4a0a2b83af4f098d68b5f37b404"
+    }
+  },
+  "algorithm_outputs": {
+    "ALG-03": {
+      "algorithm_id": "ALG-03",
+      "algorithm_name": "AgeingModuleAnnotationBuilder",
+      "status": "EXPERIMENTAL_ADR_005",
+      "experimental": true,
+      "adr_005_quarantined": true,
+      "bar_increment": 0,
+      "scientific_interface_target": "ENTER-SIS-4.2",
+      "claim_ceiling": "ANNOTATION_ASSET_ONLY",
+      "miss_not_equal_zero": true,
+      "annotation_version": "EC-ANNOT-2026.9-EGC-S13",
+      "n_background_genes": 45,
+      "n_modules": 5,
+      "module_names": [
+        "A08_Nuclear_Lamina",
+        "A16_OXPHOS",
+        "A28_Cellular_Senescence",
+        "CCT",
+        "DNA_REPAIR"
+      ],
+      "cct_negative_control_present": true,
+      "cct_auto_injected": true,
+      "coverage_summary": {
+        "A08_Nuclear_Lamina": {
+          "n_module_genes": 8,
+          "n_in_background": 8,
+          "coverage_fraction": 1.0,
+          "is_negative_control": false
+        },
+        "A16_OXPHOS": {
+          "n_module_genes": 8,
+          "n_in_background": 8,
+          "coverage_fraction": 1.0,
+          "is_negative_control": false
+        },
+        "A28_Cellular_Senescence": {
+          "n_module_genes": 7,
+          "n_in_background": 7,
+          "coverage_fraction": 1.0,
+          "is_negative_control": false
+        },
+        "CCT": {
+          "n_module_genes": 8,
+          "n_in_background": 8,
+          "coverage_fraction": 1.0,
+          "is_negative_control": true
+        },
+        "DNA_REPAIR": {
+          "n_module_genes": 8,
+          "n_in_background": 8,
+          "coverage_fraction": 1.0,
+          "is_negative_control": false
+        }
+      },
+      "gmt_sha256": "9f05eb6613e933f07b4caaf53dd74203cf91e218bad556970b6beb24ffc37531",
+      "annot_sha256": "f73429a5ce6c7ed013a7d8e9c10c53078da85c4012cd09d74d9fafe24598cae0",
+      "gmt_preview": [
+        "A08_Nuclear_Lamina\tEC-ANNOT-2026.9-EGC-S13:A08_Nuclear_Lamina\tEMD\tLBR\tLMNA\tLMNB1\tLMNB2\tSUN1\tSUN2\tTMPO",
+        "A16_OXPHOS\tEC-ANNOT-2026.9-EGC-S13:A16_OXPHOS\tATP5F1A\tATP5F1B\tCOX4I1\tCOX5A\tNDUFS1\tNDUFV1\tSDHA\tUQCRC1",
+        "A28_Cellular_Senescence\tEC-ANNOT-2026.9-EGC-S13:A28_Cellular_Senescence\tCDKN1A\tCDKN2A\tCXCL8\tIL6\tMMP3\tSERPINE1\tTP53",
+        "CCT\tEC-ANNOT-2026.9-EGC-S13:CCT\tCCT2\tCCT3\tCCT4\tCCT5\tCCT6A\tCCT7\tCCT8\tTCP1",
+        "DNA_REPAIR\tEC-ANNOT-2026.9-EGC-S13:DNA_REPAIR\tATM\tATR\tBARD1\tBRCA1\tRAD51\tTP53BP1\tXRCC5\tXRCC6"
+      ],
+      "annot_columns": [
+        "GENE",
+        "A08_Nuclear_Lamina",
+        "A16_OXPHOS",
+        "A28_Cellular_Senescence",
+        "CCT",
+        "DNA_REPAIR"
+      ]
+    },
+    "ALG-05": {
+      "algorithm_id": "ALG-05",
+      "algorithm_name": "DonorSafePseudobulkScorer",
+      "status": "EXPERIMENTAL_ADR_005",
+      "experimental": true,
+      "adr_005_quarantined": true,
+      "bar_increment": 0,
+      "scientific_interface_target": "ENTER-SIS-4.2",
+      "claim_ceiling": "CELLULAR_ASSOCIATION_ONLY",
+      "miss_not_equal_zero": true,
+      "status_code": "OK",
+      "gsm_fallback_refused": true,
+      "n_donors": 10,
+      "n_rejected_records": 0,
+      "gene_universe_certificate": {
+        "n_module_genes": 8,
+        "n_assayed_overlap": 7,
+        "coverage_fraction": 0.875,
+        "missing_genes_count": 1
+      },
+      "mean_donor_diff": -0.793222,
+      "p_min_floor": 0.001953125,
+      "p_exact_signflip": 0.005859375,
+      "permutation_mode": "exact_enumeration"
+    }
+  }
+}

@@ -1,0 +1,722 @@
+{
+  "suite": "CROSSWALK_ENTERGENO",
+  "enter_conjectures_version": "9.0.0",
+  "enter_genomics_version": "0.6.0",
+  "framework": "ENTER-SIS 4.2",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "legacy_studies_preserved": 146,
+  "v8_entergeno_studies_preserved": 34,
+  "v9_crosswalk_entergeno_studies_added": 59,
+  "v9_upgraded_existing_count": 37,
+  "v9_new_egc_studies_count": 22,
+  "total_studies_in_repo": 239,
+  "figures": [
+    "figures/Fig_CW01_Crosswalk_59Study_Algorithm_Matrix.png",
+    "figures/Fig_CW02_083DvH_CFA_Cholesky_and_LINCS_Backfire.png",
+    "figures/Fig_CW03_ClockTransport_TOST_and_CrossModal.png",
+    "figures/Fig_CW04_Atlas_v9_EightAxis_and_Suite_Growth.png"
+  ],
+  "studies": [
+    {
+      "study_id": "108CvS-entergeno",
+      "legacy_id": "108CvS",
+      "suite": "108Cv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-07",
+        "ALG-02"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-07 leakage-free nested-CV + zero-shot transport: ext R2=0.81578, MAE=0.710758, AUROC=0.944444."
+    },
+    {
+      "study_id": "108CvT-entergeno",
+      "legacy_id": "108CvT",
+      "suite": "108Cv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-06",
+        "ALG-03"
+      ],
+      "status": "TENSION_PRESERVED",
+      "outcome_note": "ALG-06 8-axis adjudication: verdict=TENSION_PRESERVED, grade=PROVISIONAL (support=3, conflict=1, missing=1)."
+    },
+    {
+      "study_id": "108DvH-entergeno",
+      "legacy_id": "108DvH",
+      "suite": "108Dv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-09",
+        "ALG-02"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-09 cross-modal concordance: valid_pairs=3/3, meta_rho=0.994439."
+    },
+    {
+      "study_id": "108DvQ-entergeno",
+      "legacy_id": "108DvQ",
+      "suite": "108Dv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-02",
+        "ALG-10"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-10 public-only guard: 4/4 verified public sources."
+    },
+    {
+      "study_id": "108DvS-entergeno",
+      "legacy_id": "108DvS",
+      "suite": "108Dv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-07",
+        "ALG-02"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-07 leakage-free nested-CV + zero-shot transport: ext R2=0.772892, MAE=0.772756, AUROC=0.951389."
+    },
+    {
+      "study_id": "108DvT-entergeno",
+      "legacy_id": "108DvT",
+      "suite": "108Dv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-06",
+        "ALG-09"
+      ],
+      "status": "TENSION_PRESERVED",
+      "outcome_note": "ALG-06 8-axis adjudication: verdict=TENSION_PRESERVED, grade=PROVISIONAL (support=3, conflict=1, missing=1)."
+    },
+    {
+      "study_id": "108EvA-entergeno",
+      "legacy_id": "108EvA",
+      "suite": "108Ev",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-03",
+        "ALG-10"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-03 annotations: 5 modules (CCT negative control present=True), n_bg=45."
+    },
+    {
+      "study_id": "108EvD-entergeno",
+      "legacy_id": "108EvD",
+      "suite": "108Ev",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-05",
+        "ALG-02"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-05 donor-safe pseudobulk: n_donors=10, p_min_floor=0.001953, GSM_fallback_refused=True."
+    },
+    {
+      "study_id": "108EvG-entergeno",
+      "legacy_id": "108EvG",
+      "suite": "108Ev",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-08",
+        "ALG-02"
+      ],
+      "status": "SIGNIFICANT_SHIFT",
+      "outcome_note": "ALG-08 TOST battery: SIGNIFICANT_SHIFT (mean_diff=0.86, p_two=0.0, p_tost=1.0)."
+    },
+    {
+      "study_id": "108EvT-entergeno",
+      "legacy_id": "108EvT",
+      "suite": "108Ev",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-06",
+        "ALG-09"
+      ],
+      "status": "MULTI_MODAL_CONCORDANT_CAPPED",
+      "outcome_note": "ALG-06 8-axis adjudication: verdict=MULTI_MODAL_CONCORDANT_CAPPED, grade=PROVISIONAL (support=4, conflict=0, missing=1)."
+    },
+    {
+      "study_id": "108HvA-entergeno",
+      "legacy_id": "108HvA",
+      "suite": "108Hv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-09",
+        "ALG-02"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-09 cross-modal concordance: valid_pairs=3/3, meta_rho=0.994439."
+    },
+    {
+      "study_id": "108HvG-entergeno",
+      "legacy_id": "108HvG",
+      "suite": "108Hv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-08",
+        "ALG-02"
+      ],
+      "status": "EQUIVALENT_TO_NULL",
+      "outcome_note": "ALG-08 TOST battery: EQUIVALENT_TO_NULL (mean_diff=0.004, p_two=0.3434364, p_tost=0.0)."
+    },
+    {
+      "study_id": "108HvH-entergeno",
+      "legacy_id": "108HvH",
+      "suite": "108Hv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-04",
+        "ALG-01"
+      ],
+      "status": "TENSION_RECORDED",
+      "outcome_note": "ALG-04 coloc classifier: CONCORDANT=2, DISCORDANT=1, MISSING=1."
+    },
+    {
+      "study_id": "108HvJ-entergeno",
+      "legacy_id": "108HvJ",
+      "suite": "108Hv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-05",
+        "ALG-03"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-05 donor-safe pseudobulk: n_donors=10, p_min_floor=0.001953, GSM_fallback_refused=True."
+    },
+    {
+      "study_id": "108HvK-entergeno",
+      "legacy_id": "108HvK",
+      "suite": "108Hv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-09",
+        "ALG-03"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-09 cross-modal concordance: valid_pairs=3/3, meta_rho=0.994439."
+    },
+    {
+      "study_id": "108HvN-entergeno",
+      "legacy_id": "108HvN",
+      "suite": "108Hv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-03",
+        "ALG-02"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-03 annotations: 5 modules (CCT negative control present=True), n_bg=45."
+    },
+    {
+      "study_id": "108HvO-entergeno",
+      "legacy_id": "108HvO",
+      "suite": "108Hv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-04",
+        "ALG-06"
+      ],
+      "status": "MULTI_MODAL_CONCORDANT_CAPPED",
+      "outcome_note": "ALG-06 8-axis adjudication: verdict=MULTI_MODAL_CONCORDANT_CAPPED, grade=PROVISIONAL (support=4, conflict=0, missing=1)."
+    },
+    {
+      "study_id": "108HvP-entergeno",
+      "legacy_id": "108HvP",
+      "suite": "108Hv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-08",
+        "ALG-10"
+      ],
+      "status": "SIGNIFICANT_SHIFT",
+      "outcome_note": "ALG-08 TOST battery: SIGNIFICANT_SHIFT (mean_diff=0.86, p_two=0.0, p_tost=1.0)."
+    },
+    {
+      "study_id": "108HvQ-entergeno",
+      "legacy_id": "108HvQ",
+      "suite": "108Hv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-07",
+        "ALG-02"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-07 leakage-free nested-CV + zero-shot transport: ext R2=0.622755, MAE=0.893559, AUROC=0.833333."
+    },
+    {
+      "study_id": "108HvR-entergeno",
+      "legacy_id": "108HvR",
+      "suite": "108Hv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-09",
+        "ALG-06"
+      ],
+      "status": "MULTI_MODAL_CONCORDANT_CAPPED",
+      "outcome_note": "ALG-06 8-axis adjudication: verdict=MULTI_MODAL_CONCORDANT_CAPPED, grade=PROVISIONAL (support=4, conflict=0, missing=1)."
+    },
+    {
+      "study_id": "108HvS-entergeno",
+      "legacy_id": "108HvS",
+      "suite": "108Hv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-05",
+        "ALG-02"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-05 donor-safe pseudobulk: n_donors=10, p_min_floor=0.001953, GSM_fallback_refused=True."
+    },
+    {
+      "study_id": "108HvT-entergeno",
+      "legacy_id": "108HvT",
+      "suite": "108Hv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-06",
+        "ALG-10"
+      ],
+      "status": "MULTI_MODAL_CONCORDANT_CAPPED",
+      "outcome_note": "ALG-06 8-axis adjudication: verdict=MULTI_MODAL_CONCORDANT_CAPPED, grade=PROVISIONAL (support=4, conflict=0, missing=1)."
+    },
+    {
+      "study_id": "108HvU-entergeno",
+      "legacy_id": "108HvU",
+      "suite": "108Hv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-08",
+        "ALG-06"
+      ],
+      "status": "MULTI_MODAL_CONCORDANT_CAPPED",
+      "outcome_note": "ALG-06 8-axis adjudication: verdict=MULTI_MODAL_CONCORDANT_CAPPED, grade=PROVISIONAL (support=4, conflict=0, missing=1)."
+    },
+    {
+      "study_id": "108HvW-entergeno",
+      "legacy_id": "108HvW",
+      "suite": "108Hv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-04",
+        "ALG-02"
+      ],
+      "status": "TENSION_RECORDED",
+      "outcome_note": "ALG-04 coloc classifier: CONCORDANT=2, DISCORDANT=1, MISSING=1."
+    },
+    {
+      "study_id": "108HvY-entergeno",
+      "legacy_id": "108HvY",
+      "suite": "108Hv",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-06",
+        "ALG-09"
+      ],
+      "status": "MULTI_MODAL_CONCORDANT_CAPPED",
+      "outcome_note": "ALG-06 8-axis adjudication: verdict=MULTI_MODAL_CONCORDANT_CAPPED, grade=PROVISIONAL (support=4, conflict=0, missing=1)."
+    },
+    {
+      "study_id": "108GvA-entergeno",
+      "legacy_id": "108GvA",
+      "suite": "108G",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-05",
+        "ALG-09"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-05 donor-safe pseudobulk: n_donors=10, p_min_floor=0.001953, GSM_fallback_refused=True."
+    },
+    {
+      "study_id": "108GvH-entergeno",
+      "legacy_id": "108GvH",
+      "suite": "108G",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-08",
+        "ALG-02"
+      ],
+      "status": "EQUIVALENT_TO_NULL",
+      "outcome_note": "ALG-08 TOST battery: EQUIVALENT_TO_NULL (mean_diff=0.004, p_two=0.3434364, p_tost=0.0)."
+    },
+    {
+      "study_id": "108GvI-entergeno",
+      "legacy_id": "108GvI",
+      "suite": "108G",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-01",
+        "ALG-04"
+      ],
+      "status": "TENSION_RECORDED",
+      "outcome_note": "ALG-04 coloc classifier: CONCORDANT=2, DISCORDANT=1, MISSING=1."
+    },
+    {
+      "study_id": "108GvN-entergeno",
+      "legacy_id": "108GvN",
+      "suite": "108G",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-09",
+        "ALG-03"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-09 cross-modal concordance: valid_pairs=3/3, meta_rho=0.994439."
+    },
+    {
+      "study_id": "108GvR-entergeno",
+      "legacy_id": "108GvR",
+      "suite": "108G",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-07",
+        "ALG-06"
+      ],
+      "status": "MULTI_MODAL_CONCORDANT_CAPPED",
+      "outcome_note": "ALG-06 8-axis adjudication: verdict=MULTI_MODAL_CONCORDANT_CAPPED, grade=PROVISIONAL (support=4, conflict=0, missing=1)."
+    },
+    {
+      "study_id": "083DvA-entergeno",
+      "legacy_id": "083DvA",
+      "suite": "083D",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-01",
+        "ALG-04"
+      ],
+      "status": "TENSION_RECORDED",
+      "outcome_note": "ALG-04 coloc classifier: CONCORDANT=2, DISCORDANT=1, MISSING=1."
+    },
+    {
+      "study_id": "083DvC-entergeno",
+      "legacy_id": "083DvC",
+      "suite": "083D",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-04",
+        "ALG-10"
+      ],
+      "status": "TENSION_RECORDED",
+      "outcome_note": "ALG-04 coloc classifier: CONCORDANT=2, DISCORDANT=1, MISSING=1."
+    },
+    {
+      "study_id": "083DvD-entergeno",
+      "legacy_id": "083DvD",
+      "suite": "083D",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-05",
+        "ALG-02"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-05 donor-safe pseudobulk: n_donors=10, p_min_floor=0.001953, GSM_fallback_refused=True."
+    },
+    {
+      "study_id": "083DvE-entergeno",
+      "legacy_id": "083DvE",
+      "suite": "083D",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-12",
+        "ALG-02"
+      ],
+      "status": "DUAL_BACKFIRE_GUARDED",
+      "outcome_note": "ALG-12 LINCS NNLS: 13/17 guarded dual-backfire rows, 1 lifted missing, claim_ceiling=COMPUTATIONAL_SIGNATURE_ONLY."
+    },
+    {
+      "study_id": "083DvF-entergeno",
+      "legacy_id": "083DvF",
+      "suite": "083D",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-09",
+        "ALG-03"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-09 cross-modal concordance: valid_pairs=3/3, meta_rho=0.994439."
+    },
+    {
+      "study_id": "083DvG-entergeno",
+      "legacy_id": "083DvG",
+      "suite": "083D",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-06",
+        "ALG-10"
+      ],
+      "status": "MULTI_MODAL_CONCORDANT_CAPPED",
+      "outcome_note": "ALG-06 8-axis adjudication: verdict=MULTI_MODAL_CONCORDANT_CAPPED, grade=PROVISIONAL (support=5, conflict=0, missing=0)."
+    },
+    {
+      "study_id": "083DvH-entergeno",
+      "legacy_id": "083DvH",
+      "suite": "083D",
+      "category": "upgraded_existing",
+      "algorithms": [
+        "ALG-11",
+        "ALG-02"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-11 CFA/Cholesky: Prop_DP=0.586, Prop_DI=0.414, CFI=1.000, SRMR=0.005 (BAR_INCREMENT=0)."
+    },
+    {
+      "study_id": "EGC-S01-entergeno",
+      "legacy_id": "EGC-S01",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-01",
+        "ALG-10"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-10 public-only guard: 4/4 verified public sources."
+    },
+    {
+      "study_id": "EGC-S02-entergeno",
+      "legacy_id": "EGC-S02",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-02"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-02 bot_MISS<->Lifted bridge: 4 observed, 1 lifted missing, RFC8259=True."
+    },
+    {
+      "study_id": "EGC-S03-entergeno",
+      "legacy_id": "EGC-S03",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-03"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-03 annotations: 5 modules (CCT negative control present=True), n_bg=45."
+    },
+    {
+      "study_id": "EGC-S04-entergeno",
+      "legacy_id": "EGC-S04",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-04"
+      ],
+      "status": "TENSION_RECORDED",
+      "outcome_note": "ALG-04 coloc classifier: CONCORDANT=2, DISCORDANT=1, MISSING=1."
+    },
+    {
+      "study_id": "EGC-S05-entergeno",
+      "legacy_id": "EGC-S05",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-05"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-05 donor-safe pseudobulk: n_donors=10, p_min_floor=0.001953, GSM_fallback_refused=True."
+    },
+    {
+      "study_id": "EGC-S06-entergeno",
+      "legacy_id": "EGC-S06",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-06"
+      ],
+      "status": "TENSION_PRESERVED",
+      "outcome_note": "ALG-06 8-axis adjudication: verdict=TENSION_PRESERVED, grade=PROVISIONAL (support=3, conflict=1, missing=1)."
+    },
+    {
+      "study_id": "EGC-S07-entergeno",
+      "legacy_id": "EGC-S07",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-07"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-07 leakage-free nested-CV + zero-shot transport: ext R2=0.16839, MAE=1.283123, AUROC=0.798611."
+    },
+    {
+      "study_id": "EGC-S08-entergeno",
+      "legacy_id": "EGC-S08",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-08"
+      ],
+      "status": "EQUIVALENT_TO_NULL",
+      "outcome_note": "ALG-08 TOST battery: EQUIVALENT_TO_NULL (mean_diff=0.004, p_two=0.3434364, p_tost=0.0)."
+    },
+    {
+      "study_id": "EGC-S09-entergeno",
+      "legacy_id": "EGC-S09",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-09"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-09 cross-modal concordance: valid_pairs=3/3, meta_rho=0.994439."
+    },
+    {
+      "study_id": "EGC-S10-entergeno",
+      "legacy_id": "EGC-S10",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-10"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-10 public-only guard: 4/4 verified public sources."
+    },
+    {
+      "study_id": "EGC-S11-entergeno",
+      "legacy_id": "EGC-S11",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-11"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-11 CFA/Cholesky: Prop_DP=0.586, Prop_DI=0.414, CFI=1.000, SRMR=0.005 (BAR_INCREMENT=0)."
+    },
+    {
+      "study_id": "EGC-S12-entergeno",
+      "legacy_id": "EGC-S12",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-12"
+      ],
+      "status": "DUAL_BACKFIRE_GUARDED",
+      "outcome_note": "ALG-12 LINCS NNLS: 13/17 guarded dual-backfire rows, 1 lifted missing, claim_ceiling=COMPUTATIONAL_SIGNATURE_ONLY."
+    },
+    {
+      "study_id": "EGC-S13-entergeno",
+      "legacy_id": "EGC-S13",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-03",
+        "ALG-05"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-05 donor-safe pseudobulk: n_donors=10, p_min_floor=0.001953, GSM_fallback_refused=True."
+    },
+    {
+      "study_id": "EGC-S14-entergeno",
+      "legacy_id": "EGC-S14",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-04",
+        "ALG-06"
+      ],
+      "status": "MULTI_MODAL_CONCORDANT_CAPPED",
+      "outcome_note": "ALG-06 8-axis adjudication: verdict=MULTI_MODAL_CONCORDANT_CAPPED, grade=PROVISIONAL (support=4, conflict=0, missing=1)."
+    },
+    {
+      "study_id": "EGC-S15-entergeno",
+      "legacy_id": "EGC-S15",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-07",
+        "ALG-09"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-07 leakage-free nested-CV + zero-shot transport: ext R2=0.787573, MAE=0.774485, AUROC=0.9375."
+    },
+    {
+      "study_id": "EGC-S16-entergeno",
+      "legacy_id": "EGC-S16",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-08",
+        "ALG-06"
+      ],
+      "status": "MULTI_MODAL_CONCORDANT_CAPPED",
+      "outcome_note": "ALG-06 8-axis adjudication: verdict=MULTI_MODAL_CONCORDANT_CAPPED, grade=PROVISIONAL (support=4, conflict=0, missing=1)."
+    },
+    {
+      "study_id": "EGC-S17-entergeno",
+      "legacy_id": "EGC-S17",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-01",
+        "ALG-02"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-01 Tabix range slicer: 3->2 merged ranges, fabricated_rows=0."
+    },
+    {
+      "study_id": "EGC-S18-entergeno",
+      "legacy_id": "EGC-S18",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-03",
+        "ALG-06"
+      ],
+      "status": "PARTIAL_EVIDENCE_CAPPED",
+      "outcome_note": "ALG-06 8-axis adjudication: verdict=PARTIAL_EVIDENCE_CAPPED, grade=PROVISIONAL (support=2, conflict=0, missing=1)."
+    },
+    {
+      "study_id": "EGC-S19-entergeno",
+      "legacy_id": "EGC-S19",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-11",
+        "ALG-06"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-11 CFA/Cholesky: Prop_DP=0.586, Prop_DI=0.414, CFI=1.000, SRMR=0.005 (BAR_INCREMENT=0)."
+    },
+    {
+      "study_id": "EGC-S20-entergeno",
+      "legacy_id": "EGC-S20",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-12",
+        "ALG-10"
+      ],
+      "status": "DUAL_BACKFIRE_GUARDED",
+      "outcome_note": "ALG-12 LINCS NNLS: 13/17 guarded dual-backfire rows, 1 lifted missing, claim_ceiling=COMPUTATIONAL_SIGNATURE_ONLY."
+    },
+    {
+      "study_id": "EGC-S21-gtex-oxphos-gsh-entergeno",
+      "legacy_id": "EGC-S-gtex-oxphos-gsh",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-09",
+        "ALG-03",
+        "ALG-02"
+      ],
+      "status": "CERTIFIED",
+      "outcome_note": "ALG-09 cross-modal concordance: valid_pairs=3/3, meta_rho=0.994439."
+    },
+    {
+      "study_id": "EGC-S22-faers-trueps-entergeno",
+      "legacy_id": "EGC-S-faers-trueps",
+      "suite": "CROSSWALK",
+      "category": "new_crosswalk_study",
+      "algorithms": [
+        "ALG-06",
+        "ALG-10",
+        "ALG-02"
+      ],
+      "status": "MULTI_MODAL_CONCORDANT_CAPPED",
+      "outcome_note": "ALG-06 8-axis adjudication: verdict=MULTI_MODAL_CONCORDANT_CAPPED, grade=PROVISIONAL (support=5, conflict=0, missing=0)."
+    }
+  ]
+}
