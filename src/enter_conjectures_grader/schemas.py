@@ -22,7 +22,7 @@ from typing import Any, Dict, List, Optional
 
 
 GOVERNANCE_CONTRACT: Dict[str, Any] = {
-    "standard": "ENTER-SIS 4.3",
+    "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": True,
     "CONTROLLED_ACCESS_DATA": False,
     "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": False,
@@ -30,10 +30,11 @@ GOVERNANCE_CONTRACT: Dict[str, Any] = {
     "BAR_INCREMENT": 0,
     "BOT_MISS_NOT_ZERO": True,
     "TWO_AXIS_DECOUPLING": True,
-    "TARGET_EC2026_RELEASE": "v16.0.0",
+    "TARGET_EC2026_RELEASE": "v18.0.0",
 }
 
-NEW_SUITES_V11_TO_V17 = frozenset({"083E", "083F", "083G", "083H", "109A", "109B", "109C"})
+NEW_SUITES_V11_TO_V18 = frozenset({"083E", "083F", "083G", "083H", "109A", "109B", "109C", "109D"})
+NEW_SUITES_V11_TO_V17 = NEW_SUITES_V11_TO_V18
 NEW_SUITES_V11_TO_V16 = NEW_SUITES_V11_TO_V17
 
 

@@ -467,4 +467,22 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
                 )
             )
 
+    # DRIFT-12: 109DvF bot_MISS status normalization & 109DvC KICH n_genomic=1 explicit bot_MISS guard (v18.0.0)
+    p_109df = repo / "results" / "109D" / "study_json" / "109DvF.json"
+    if p_109df.is_file():
+        d_f = json.loads(p_109df.read_text(encoding="utf-8"))
+        if len(d_f.get("bot_miss", [])) > 0:
+            issues.append(
+                LegacyDriftRecord(
+                    issue_id="DRIFT-12",
+                    category="BOT_MISS_STATUS_AND_CONTRAST_GUARD",
+                    affected_entity="109DvF (Gygi CCLE MS_DETECTION_LIMIT_NOT_QUANTIFIED) & 109DvC (TCGA-KICH n_genomic=1)",
+                    source_artifact="results/109D/study_json/109DvF.json",
+                    reported_value="Raw 109D v2.0 tagged 109DvF as LIVE_COMPLETED despite 1 bot_MISS witness and left 4 KICH contrast cells unannotated",
+                    verified_value="Fixed in v18.0.0 (Fix D3): 109DvF normalized to PARTIAL_LIVE_WITH_BOT_MISS; KICH rows annotated bot_MISS[SINGLE_GENOMIC_SAMPLE_N1]",
+                    severity="LOW",
+                    resolution_in_grader="Grader enforces PARTIAL_BOT_MISS execution status whenever bot_miss_count > 0 and preserves zero_imputed=False.",
+                )
+            )
+
     return issues

@@ -557,7 +557,7 @@ def grade_conjecture_hypothesis(c: ConjectureInput) -> ConjectureFindingRecord:
         tier = FindingTier.C
         rationale = f"Default conservative exploratory tier for status '{c.raw_status}'."
 
-    novelty = 78.0 if c.suite == "109C" else (76.0 if c.suite == "109B" else 74.0)
+    novelty = 79.0 if c.suite == "109D" else (78.0 if c.suite == "109C" else (76.0 if c.suite == "109B" else 74.0))
     impact = {
         FindingTier.A: 82.0,
         FindingTier.B: 68.0,

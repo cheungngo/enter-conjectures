@@ -1039,6 +1039,64 @@ def _extract_109c(repo: Path) -> List[StudyEvidenceInput]:
     return out
 
 
+
+def _extract_109d(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract 12 Suite 109D studies (109DvA-109DvL) from ledgers/109D_MASTER_EVIDENCE_MATRIX.csv & study_json/."""
+    d_dir = repo / "results" / "109D"
+    ev_df = pd.read_csv(d_dir / "ledgers" / "109D_MASTER_EVIDENCE_MATRIX.csv")
+    j_dir = d_dir / "study_json"
+    out: List[StudyEvidenceInput] = []
+    for _, row in ev_df.iterrows():
+        sid = str(row["study_id"]).strip()
+        sf = j_dir / f"{sid}.json"
+        d = json.loads(sf.read_text(encoding="utf-8")) if sf.is_file() else {}
+        title = str(d.get("title", row.get("title", f"Suite 109D Study ({sid})")))
+        status = str(d.get("status", row.get("status", "LIVE_COMPLETED")))
+        oc = str(d.get("outcome_class", row.get("outcome_class", ""))).strip()
+        legacy_g = str(d.get("evidence_grade", row.get("evidence_grade", "A"))).strip() or None
+        bm_list = d.get("bot_miss", []) or []
+        blob = json.dumps(d)[:2000]
+        sig = _text_signals(title + " " + oc + " " + blob)
+        has_bm = (len(bm_list) > 0) or ("BOT_MISS" in status.upper())
+        flags = _collect_audit_flags(title + " " + oc, status, oc)
+        if sid == "109DvF" and d.get("v18_governance_note"):
+            if "BOT_MISS_STATUS_NORMALIZED" not in flags:
+                flags.append("BOT_MISS_STATUS_NORMALIZED")
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="109D",
+                title=title,
+                source_file=str(sf.relative_to(repo)) if sf.is_file() else "results/109D/ledgers/109D_MASTER_EVIDENCE_MATRIX.csv",
+                raw_status=status,
+                raw_verdict=oc,
+                legacy_study_grade=legacy_g,
+                outcome_class=oc,
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=max(len(bm_list), 1 if has_bm else 0),
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=(d_dir / "SHA256_MANIFEST_109D.json").exists(),
+                n_cohorts_or_datasets=max(2, int(d.get("tcga_cohorts_n", d.get("renal_cohorts_n", d.get("n_cohorts_evaluated", 2))) or 2)),
+                is_multi_omic=sig["multi_omic"] or sid in ("109DvA", "109DvC", "109DvD", "109DvF", "109DvG", "109DvK", "109DvL"),
+                is_cross_species_or_ancestry=sig["cross_species"] or sid in ("109DvA", "109DvL"),
+                is_intervention_rct=sig["rct"] or sid in ("109DvG", "109DvK"),
+                is_causal_genetics=sig["causal"] or sid in ("109DvD", "109DvK"),
+                is_synthesis_or_atlas=(sid == "109DvL"),
+                audit_flags=flags,
+                finding_headline=f"{title} [{oc}, Legacy Grade {legacy_g}]",
+                replicated_independently=(oc.upper() == "REPLICATED"),
+                explicit_refuted_or_null=False,
+                explicit_contradiction_or_reversal=False,
+                explicit_underpowered_or_unresolved=(oc.upper() in ("INCONCLUSIVE", "UNDERPOWERED", "NON_IDENTIFIABLE")),
+            )
+        )
+    return out
+
+
 def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     """Extract normalized StudyEvidenceInput records for all 371 studies across 17 suites."""
     repo = Path(repo_path)
@@ -1073,6 +1131,8 @@ def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
         records.extend(_extract_109b(repo))
     if (repo / "results" / "109C").is_dir():
         records.extend(_extract_109c(repo))
+    if (repo / "results" / "109D").is_dir():
+        records.extend(_extract_109d(repo))
     return records
 
 
@@ -1130,6 +1190,23 @@ def extract_all_conjectures(repo_path: Path) -> List[ConjectureInput]:
                     raw_status=str(r["empirical_outcome_class"]).strip(),
                     evidence_summary=f"Suite 109C Study {r['study_id']}: {r['empirical_outcome_class']}",
                     source_file=str(p_c.relative_to(repo)),
+                )
+            )
+
+    # 4. Suite 109D conjectures (36 claims)
+    p_d = repo / "results" / "109D" / "ledgers" / "109D_CONJECTURE_LEDGER.csv"
+    if p_d.is_file():
+        df_d = pd.read_csv(p_d)
+        for _, r in df_d.iterrows():
+            out.append(
+                ConjectureInput(
+                    conjecture_id=str(r["conjecture_id"]).strip(),
+                    suite="109D",
+                    linked_studies=str(r["study_id"]).strip(),
+                    statement=str(r["statement"]).strip(),
+                    raw_status=str(r["empirical_status"]).strip(),
+                    evidence_summary=f"Suite 109D Study {r['study_id']}: {r['empirical_status']}",
+                    source_file=str(p_d.relative_to(repo)),
                 )
             )
 
