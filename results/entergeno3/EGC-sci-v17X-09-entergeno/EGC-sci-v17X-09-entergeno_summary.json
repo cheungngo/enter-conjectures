@@ -1,0 +1,48 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-v17X-20",
+    "ALG-v17X-24"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 0,
+  "bot_miss_ledger": [],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "EMPIRICAL_DEPOSITED_REPLAY",
+  "input_sources": [
+    "results/crosswalk_entergeno",
+    "results/entergeno",
+    "results/083H",
+    "results/109C"
+  ],
+  "metrics": {
+    "residual_sensitivity": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-20",
+      "bar_increment": 0,
+      "effect_range": 0.07,
+      "model_dependence_ratio": 0.35,
+      "n_specifications": 4,
+      "sign_consistent_across_specs": true,
+      "spec_effects": {
+        "disease_adjusted_ols": 0.17,
+        "natural_spline_df4": 0.19,
+        "ols_linear_age": 0.24,
+        "rank_inverse_normal": 0.21
+      },
+      "status": "MODEL_ROBUST"
+    }
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "083DvH",
+    "083GvO"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R6",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-sci-v17X-09-entergeno",
+  "title": "Disease-Independent Ageing Model Sensitivity Audit (083DvH/083GvO)",
+  "track": "TRACK_C_VERIFICATION_SYNTHESIS",
+  "zero_imputed": false
+}

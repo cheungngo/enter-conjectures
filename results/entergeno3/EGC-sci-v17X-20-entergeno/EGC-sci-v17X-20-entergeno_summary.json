@@ -1,0 +1,41 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-v17X-24",
+    "ALG-v17X-25"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 0,
+  "bot_miss_ledger": [],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "EMPIRICAL_DEPOSITED_REPLAY",
+  "input_sources": [
+    "results/crosswalk_entergeno",
+    "results/entergeno",
+    "results/083H",
+    "results/109C"
+  ],
+  "metrics": {
+    "calibration_benchmark": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-25",
+      "bar_increment": 0,
+      "brier_score": 0.1002,
+      "expected_calibration_error": 0.216,
+      "n_evaluated": 10,
+      "spearman_grade_vs_outcome": 0.852803,
+      "status": "CALIBRATION_DRIFT_CAUTION"
+    }
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "enter-conjectures-grader-v2.2.0"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R6",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-sci-v17X-20-entergeno",
+  "title": "Independent Assessment of Grader Predictive Validity & Calibration Benchmark",
+  "track": "TRACK_C_VERIFICATION_SYNTHESIS",
+  "zero_imputed": false
+}

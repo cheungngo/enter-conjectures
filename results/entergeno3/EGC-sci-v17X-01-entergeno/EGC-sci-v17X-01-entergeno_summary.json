@@ -1,0 +1,45 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-v17X-04",
+    "ALG-v17X-24"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 0,
+  "bot_miss_ledger": [],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "EMPIRICAL_DEPOSITED_REPLAY",
+  "input_sources": [
+    "results/crosswalk_entergeno",
+    "results/entergeno",
+    "results/083H",
+    "results/109C"
+  ],
+  "metrics": {
+    "n_083HvV_rows": 4,
+    "outcome_blind_coordination": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-04",
+      "bar_increment": 0,
+      "leakage_flagged": true,
+      "leakage_inflation_delta": 0.70392,
+      "n_features": 6,
+      "n_samples": 48,
+      "n_strata": 2,
+      "pooled_mean_abs_r": 0.867073,
+      "status": "CAUTION_STRATUM_CONFOUNDING_INFLATION",
+      "within_stratum_mean_abs_r": 0.163153
+    }
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "083HvV"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R6",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-sci-v17X-01-entergeno",
+  "title": "Leakage-Resistant Pure Coordination Ageing Audit (083HvV)",
+  "track": "TRACK_C_VERIFICATION_SYNTHESIS",
+  "zero_imputed": false
+}

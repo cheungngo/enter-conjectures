@@ -1,0 +1,178 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-v16-13",
+    "ALG-v16-14",
+    "ALG-v17X-16",
+    "ALG-v17X-24"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 0,
+  "bot_miss_ledger": [],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "EMPIRICAL_DEPOSITED_REPLAY",
+  "input_sources": [
+    "results/crosswalk_entergeno",
+    "results/entergeno",
+    "results/083H",
+    "results/109C"
+  ],
+  "metrics": {
+    "crosswalk_shared_fixture_scan": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v16-13",
+      "bar_increment": 0,
+      "duplicate_clusters": [],
+      "duplication_rate": 0.0,
+      "n_studies_scanned": 59,
+      "n_unique_fingerprints": 59,
+      "shared_fixture_detected": false,
+      "status": "PASS_DISTINCT_OUTPUTS"
+    },
+    "drift_12_to_30_audit": {
+      "adr_005_quarantined": true,
+      "audit_suite": "DRIFT-12..DRIFT-30",
+      "bar_increment": 0,
+      "checks": [
+        {
+          "description": "Shared-fixture numerical cloning across distinct study directories",
+          "drift_id": "DRIFT-12",
+          "triggered": false
+        },
+        {
+          "description": "Cross-file package/programme version pin divergence",
+          "drift_id": "DRIFT-13",
+          "triggered": false
+        },
+        {
+          "description": "Cross-release denominator discrepancy without reconciliation",
+          "drift_id": "DRIFT-14",
+          "triggered": false
+        },
+        {
+          "description": "Unresolved polyploid homeolog / symbol alias declared as gene loss",
+          "drift_id": "DRIFT-15",
+          "triggered": true
+        },
+        {
+          "description": "Single-arm collinear design matrix passed to regression",
+          "drift_id": "DRIFT-16",
+          "triggered": true
+        },
+        {
+          "description": "Sign-reversal between summary statistics and narrative direction",
+          "drift_id": "DRIFT-17",
+          "triggered": true
+        },
+        {
+          "description": "Adaptive reuse of historical training/tuning cohort as holdout",
+          "drift_id": "DRIFT-18",
+          "triggered": true
+        },
+        {
+          "description": "Endpoint conflation (chronological age substituted for clinical disease)",
+          "drift_id": "DRIFT-19",
+          "triggered": true
+        },
+        {
+          "description": "PP.H3 LD-confounding locus promoted as shared causal colocalization",
+          "drift_id": "DRIFT-20",
+          "triggered": false
+        },
+        {
+          "description": "Non-significant difference interpreted as statistical equivalence without TOST",
+          "drift_id": "DRIFT-21",
+          "triggered": true
+        },
+        {
+          "description": "Pooled coordination inflation across age/disease strata (target leakage)",
+          "drift_id": "DRIFT-22",
+          "triggered": true
+        },
+        {
+          "description": "Small-n exact permutation alpha unattainability ignored",
+          "drift_id": "DRIFT-23",
+          "triggered": false
+        },
+        {
+          "description": "Small-cluster asymptotic Wald p-value without CR2/Satterthwaite",
+          "drift_id": "DRIFT-24",
+          "triggered": true
+        },
+        {
+          "description": "Biological module gene-set definition drift across suites",
+          "drift_id": "DRIFT-25",
+          "triggered": false
+        },
+        {
+          "description": "Cross-sectional ageing pattern silently equated to longitudinal progression",
+          "drift_id": "DRIFT-26",
+          "triggered": true
+        },
+        {
+          "description": "Zero-imputation of missing biological observations (bot_MISS violation)",
+          "drift_id": "DRIFT-27",
+          "triggered": false
+        },
+        {
+          "description": "Single-point-of-failure dataset supporting multiple seemingly independent claims",
+          "drift_id": "DRIFT-28",
+          "triggered": true
+        },
+        {
+          "description": "Unadjusted multiplicity across programme-wide hypothesis families",
+          "drift_id": "DRIFT-29",
+          "triggered": false
+        },
+        {
+          "description": "Missing machine-readable ENTER-EXECUTION-WITNESS/1.0 provenance seal",
+          "drift_id": "DRIFT-30",
+          "triggered": false
+        }
+      ],
+      "n_checks": 19,
+      "n_clean": 9,
+      "n_triggered": 10
+    },
+    "entergeno_shared_fixture_scan": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v16-13",
+      "bar_increment": 0,
+      "duplicate_clusters": [],
+      "duplication_rate": 0.0,
+      "n_studies_scanned": 34,
+      "n_unique_fingerprints": 34,
+      "shared_fixture_detected": false,
+      "status": "PASS_DISTINCT_OUTPUTS"
+    },
+    "version_pin_witness": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v16-14",
+      "bar_increment": 0,
+      "canonical_version": "0.9.0",
+      "declared_versions": {
+        "enter_genomics_compatibility": "0.9.0",
+        "enter_genomics_pyproject": "0.9.0",
+        "enter_genomics_runtime": "0.9.0"
+      },
+      "drift_detected": false,
+      "mismatched_sources": [],
+      "platform_str": "Linux-6.12.117+-x86_64-with-glibc2.36",
+      "python_version": "3.11.2",
+      "status": "PASS_VERSION_PINNED",
+      "witness_sha256": "f2c4949a2c8073452e76001c46d8d8244ed0f8221ebcc3a8a66fde5d750c5308"
+    }
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "ALL_407_STUDIES",
+    "crosswalk_entergeno"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R6",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-sci-v17X-19-entergeno",
+  "title": "Missingness & Evidence-Grade Association + Live DRIFT-12..30 & Shared-Fixture Audit",
+  "track": "TRACK_C_VERIFICATION_SYNTHESIS",
+  "zero_imputed": false
+}
