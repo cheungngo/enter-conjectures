@@ -1,0 +1,71 @@
+{
+  "study_id": "083GvC",
+  "title": "Biological Aging Independent of Chronological Age (PROOF GSE174106 n=72 & GSE226151 n=60 vs GSE164471)",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "GSE174106 (PROOF n=72, age 80-81)",
+    "GSE226151 (HA/PS/SA n=60)",
+    "GSE164471 (chronological n=53)"
+  ],
+  "proof_cohort_summary": {
+    "n_samples": 72,
+    "age_min": 79.0,
+    "age_max": 83.0,
+    "alm_categories": {
+      "sarcopenic": 22,
+      "gain": 20,
+      "stable high": 20,
+      "stable low": 9,
+      "lyposynthesis sarcopenic": 1
+    }
+  },
+  "gse226151_summary": {
+    "n_samples": 60,
+    "ordinal_counts": {
+      "0.0": 20,
+      "1.0": 20,
+      "2.0": 20
+    }
+  },
+  "signature_correlations_24modules": {
+    "A_chron_vs_B1_PROOF_rho": -0.6339130434782608,
+    "A_chron_vs_B1_PROOF_p": 0.000880708122708698,
+    "A_chron_vs_B2_GSE226151_rho": 0.3756521739130434,
+    "A_chron_vs_B2_GSE226151_p": 0.07045361689375702,
+    "B1_PROOF_vs_B2_GSE226151_rho": -0.4278260869565217,
+    "B1_PROOF_vs_B2_GSE226151_p": 0.03702422793856046
+  },
+  "n_fdr05_PROOF": 0,
+  "n_fdr05_GSE226151": 3,
+  "table_csv": "tables/083GvC_biological_vs_chronological_aging.csv",
+  "bot_miss_witnesses": []
+}

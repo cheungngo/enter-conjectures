@@ -1,0 +1,69 @@
+{
+  "study_id": "083GvJ",
+  "title": "Mitochondrial-Redox (OXPHOS-GSH) Coordination: Within-Tissue vs Between-Tissue vs Donor-Level Decomposition (GTEx v8 n=17,382)",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "CONTEXT_DEPENDENT",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "GTEx_v8_EvD_17382"
+  ],
+  "disjoint_gene_coverage": {
+    "M13_OXPHOS_Disjoint": 8,
+    "M16_GSH_Disjoint": 7
+  },
+  "between_tissue_correlation": {
+    "n_tissues": 54,
+    "spearman_r": 0.1839908519153802,
+    "p": 0.18292033374243188
+  },
+  "donor_level_cerebral_correlation": {
+    "n_brain_donors": 382,
+    "spearman_r": 0.9186179844616467,
+    "p": 2.6099878793265223e-155
+  },
+  "within_tissue_adjusted_medians": {
+    "brain_13regions_median_r": 0.8929344886551003,
+    "non_brain_tissues_median_r": 0.5660236720025952,
+    "n_tissues_ge50": 49
+  },
+  "estimand_distinction": "Between-tissue correlation, within-tissue RIN/ischemia-adjusted correlation, and donor-level cross-brain correlation are reported separately as non-interchangeable estimands.",
+  "table_csv": "tables/083GvJ_oxphos_gsh_within_vs_between_tissues.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083GvJ",
+      "status": "bot_MISS",
+      "code": "GSE179848_SEAHORSE_PXD011967",
+      "reason": "Cellular bioenergetic flux (Figshare 18441998) and muscle proteomics (PXD011967/PXD021652) staged in Colab Pro Stage 2; 17,382-sample GTEx estimand decomposition executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://figshare.com/articles/dataset/Lifespan_Study_Data/18441998",
+      "colab_stage": "Colab_Stage2_Mito_Proteomics"
+    }
+  ]
+}

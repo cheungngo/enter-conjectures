@@ -1,0 +1,25 @@
+ledger,name,status,detail
+L01,Public_Data_Only,PASS,PUBLIC_DATA_ONLY=True; zero controlled-access participant records.
+L02,Zero_Synthetic_Inputs,PASS,ALLOW_SYNTHETIC_EMPIRICAL_INPUTS=False across all 20 studies.
+L03,Explicit_bot_MISS,PASS,14 explicit bot_MISS witnesses logged with zero_imputed=False.
+L04,Strict_RFC8259_JSON,PASS,All JSON artifacts serialized with allow_nan=False.
+L05,Frozen_24Modules_Plus_8,PASS,M01-M24 frozen identically to 083F; M25-M32 added as exploratory.
+L06,EnterGenomics_Integration,PASS,"Direct calls to enter_core, cgr_enter, enter_mr, enter_cell, enter_spatial."
+L07,Cohort_Overlap_Guardrails,PASS,"GSE167186 bulk/snRNA, GSE243292, and GESTALT overlaps explicitly tracked."
+L08,Preclinical_Human_Decoupling,PASS,Human trials strictly unpooled in 083GvR; preclinical isolated.
+L09,Leakage_Free_CV,PASS,083GvD fits scalers & models inside CV folds + locked 4-cohort external transfer + 5-cohort LOCO.
+L10,CR2_Donor_Clustering,PASS,enter_cell.donor_clustered_ols applied across GTEx & repeated-measures studies.
+L11,Figures_300DPI,PASS,10 publication-grade 300-DPI figures rendered.
+L12,SHA256_Reproducibility,PASS,SHA256_MANIFEST.json generated over all outputs.
+L13,Accession_Identity_Verification,PASS,Corrected GSE190756 to 26-species comparative transcriptomics (not Hi-C).
+L14,Assay_Unit_Verification,PASS,GSE310344 normalized CPM handled via log2(CPM+1) without double library-size scaling.
+L15,Participant_Denominator_Reconciliation,PASS,GSE167186 reconciled (76 bulk libraries -> old-only primary subset).
+L16,Primary_Endpoint_Preregistration,PASS,"Primary endpoints preregistered in 083GvI (M05/M25), 083GvD (Old-only Sarcopenia), 083GvP (P1 M01)."
+L17,Multiplicity_Family_Declaration,PASS,BH FDR applied within explicit hypothesis families via enter_core.adjust_pvalues.
+L18,Effect_Size_Compatibility,PASS,Separate standardized SD contrasts with 95% CIs reported; non-interchangeable contrasts unpooled.
+L19,Min_Attainable_Empirical_P,PASS,"Exact sign-flip p-floors logged (e.g., GSE268211 n=5 -> 0.0625; GSE278420 6v6 -> 2/924=0.00216)."
+L20,Cross_Tissue_Donor_Covariance,PASS,"083GvJ separates within-tissue, between-tissue, and donor-level cross-brain correlations."
+L21,External_Validation_Independence,PASS,"083GvD evaluates 4 locked external cohorts (Hertfordshire, Jamaica, Singapore, GSE226151)."
+L22,Mechanistic_Interpretation_Ceiling,PASS,"Explicit ceilings recorded in 083GvB, 083GvF, 083GvH, 083GvL, 083GvO, 083GvS."
+L23,Narrative_Numerical_Consistency,PASS,083FvE M13 inconclusive status explicitly corrected in 083GvI.
+L24,Independent_Computational_Reproduction,PASS,Portable Colab notebook + pytest verification suite packaged.

@@ -1,0 +1,180 @@
+{
+  "study_id": "083GvD",
+  "title": "5-Cohort Cross-Population Sarcopenia Prediction & Locked External Transport (P0-P10)",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "INCONCLUSIVE",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "denominator_reconciliation": {
+    "GSE167186_total_bulk_libraries": 76,
+    "GSE167186_old_healthy_plus_sarcopenia_primary": 53,
+    "external_cohorts_n": {
+      "GSE111006_Hertfordshire": 40,
+      "GSE111010_Jamaica": 39,
+      "GSE111016_Singapore": 40,
+      "GSE226151_SA_vs_HA": 40
+    }
+  },
+  "best_loco_model": {
+    "model": "P10_Dynamic_083GvA_Top8",
+    "n_features": 8,
+    "disc_GSE167186_OldOnly_OOF_AUROC": 0.5761494252873564,
+    "ext_GSE111006_Hertfordshire_AUROC": 0.8055555555555556,
+    "ext_GSE111010_Jamaica_AUROC": 0.5518518518518518,
+    "ext_GSE111016_Singapore_AUROC": 0.7025,
+    "ext_GSE226151_SA_vs_HA_AUROC": 0.675,
+    "mean_4cohort_external_AUROC": 0.6837268518518518,
+    "mean_4cohort_external_Brier": 0.23366969841824572,
+    "mean_5cohort_LOCO_AUROC": 0.6223939974457215
+  },
+  "benchmark_records": [
+    {
+      "model": "P0_Controls",
+      "n_features": 8,
+      "disc_GSE167186_OldOnly_OOF_AUROC": 0.728448275862069,
+      "ext_GSE111006_Hertfordshire_AUROC": 0.75,
+      "ext_GSE111010_Jamaica_AUROC": 0.5111111111111111,
+      "ext_GSE111016_Singapore_AUROC": 0.5700000000000001,
+      "ext_GSE226151_SA_vs_HA_AUROC": 0.5125,
+      "mean_4cohort_external_AUROC": 0.5859027777777778,
+      "mean_4cohort_external_Brier": 0.2654213934761043,
+      "mean_5cohort_LOCO_AUROC": 0.6132701149425287
+    },
+    {
+      "model": "P1_Nuclear",
+      "n_features": 4,
+      "disc_GSE167186_OldOnly_OOF_AUROC": 0.5229885057471264,
+      "ext_GSE111006_Hertfordshire_AUROC": 0.75,
+      "ext_GSE111010_Jamaica_AUROC": 0.5185185185185185,
+      "ext_GSE111016_Singapore_AUROC": 0.6275,
+      "ext_GSE226151_SA_vs_HA_AUROC": 0.6075,
+      "mean_4cohort_external_AUROC": 0.6258796296296296,
+      "mean_4cohort_external_Brier": 0.2414725307057231,
+      "mean_5cohort_LOCO_AUROC": 0.612734993614304
+    },
+    {
+      "model": "P2_NAD_Mito",
+      "n_features": 8,
+      "disc_GSE167186_OldOnly_OOF_AUROC": 0.5416666666666667,
+      "ext_GSE111006_Hertfordshire_AUROC": 0.4583333333333333,
+      "ext_GSE111010_Jamaica_AUROC": 0.4888888888888889,
+      "ext_GSE111016_Singapore_AUROC": 0.7250000000000001,
+      "ext_GSE226151_SA_vs_HA_AUROC": 0.7475,
+      "mean_4cohort_external_AUROC": 0.6049305555555555,
+      "mean_4cohort_external_Brier": 0.23212944021520987,
+      "mean_5cohort_LOCO_AUROC": 0.582228607918263
+    },
+    {
+      "model": "P3_Proteostasis_Ca",
+      "n_features": 3,
+      "disc_GSE167186_OldOnly_OOF_AUROC": 0.6494252873563219,
+      "ext_GSE111006_Hertfordshire_AUROC": 0.8402777777777778,
+      "ext_GSE111010_Jamaica_AUROC": 0.5222222222222221,
+      "ext_GSE111016_Singapore_AUROC": 0.38250000000000006,
+      "ext_GSE226151_SA_vs_HA_AUROC": 0.4275,
+      "mean_4cohort_external_AUROC": 0.543125,
+      "mean_4cohort_external_Brier": 0.27132323503898775,
+      "mean_5cohort_LOCO_AUROC": 0.5200121328224776
+    },
+    {
+      "model": "P4_Redox_Sen_Immune",
+      "n_features": 5,
+      "disc_GSE167186_OldOnly_OOF_AUROC": 0.5617816091954023,
+      "ext_GSE111006_Hertfordshire_AUROC": 0.8263888888888888,
+      "ext_GSE111010_Jamaica_AUROC": 0.6740740740740742,
+      "ext_GSE111016_Singapore_AUROC": 0.485,
+      "ext_GSE226151_SA_vs_HA_AUROC": 0.415,
+      "mean_4cohort_external_AUROC": 0.6001157407407407,
+      "mean_4cohort_external_Brier": 0.25688927330824135,
+      "mean_5cohort_LOCO_AUROC": 0.6008920817369093
+    },
+    {
+      "model": "P5_Full_24Modules",
+      "n_features": 24,
+      "disc_GSE167186_OldOnly_OOF_AUROC": 0.7442528735632183,
+      "ext_GSE111006_Hertfordshire_AUROC": 0.6666666666666666,
+      "ext_GSE111010_Jamaica_AUROC": 0.42222222222222217,
+      "ext_GSE111016_Singapore_AUROC": 0.6575,
+      "ext_GSE226151_SA_vs_HA_AUROC": 0.7075,
+      "mean_4cohort_external_AUROC": 0.6134722222222222,
+      "mean_4cohort_external_Brier": 0.2720401461540846,
+      "mean_5cohort_LOCO_AUROC": 0.6207522349936143
+    },
+    {
+      "model": "P6_Full_24PlusControls",
+      "n_features": 28,
+      "disc_GSE167186_OldOnly_OOF_AUROC": 0.7241379310344828,
+      "ext_GSE111006_Hertfordshire_AUROC": 0.6388888888888888,
+      "ext_GSE111010_Jamaica_AUROC": 0.4407407407407407,
+      "ext_GSE111016_Singapore_AUROC": 0.67,
+      "ext_GSE226151_SA_vs_HA_AUROC": 0.72,
+      "mean_4cohort_external_AUROC": 0.6174074074074074,
+      "mean_4cohort_external_Brier": 0.27801500105180477,
+      "mean_5cohort_LOCO_AUROC": 0.608772030651341
+    },
+    {
+      "model": "P8_Fibre_Immune_Comp",
+      "n_features": 4,
+      "disc_GSE167186_OldOnly_OOF_AUROC": 0.6580459770114943,
+      "ext_GSE111006_Hertfordshire_AUROC": 0.7430555555555555,
+      "ext_GSE111010_Jamaica_AUROC": 0.4814814814814815,
+      "ext_GSE111016_Singapore_AUROC": 0.4575,
+      "ext_GSE226151_SA_vs_HA_AUROC": 0.43499999999999994,
+      "mean_4cohort_external_AUROC": 0.5292592592592592,
+      "mean_4cohort_external_Brier": 0.27550013462558226,
+      "mean_5cohort_LOCO_AUROC": 0.46607854406130267
+    },
+    {
+      "model": "P9_Comp_Filtered_Atlas",
+      "n_features": 21,
+      "disc_GSE167186_OldOnly_OOF_AUROC": 0.7916666666666666,
+      "ext_GSE111006_Hertfordshire_AUROC": 0.5972222222222222,
+      "ext_GSE111010_Jamaica_AUROC": 0.4074074074074074,
+      "ext_GSE111016_Singapore_AUROC": 0.6625,
+      "ext_GSE226151_SA_vs_HA_AUROC": 0.7474999999999999,
+      "mean_4cohort_external_AUROC": 0.6036574074074074,
+      "mean_4cohort_external_Brier": 0.2739650006344392,
+      "mean_5cohort_LOCO_AUROC": 0.6114227330779055
+    },
+    {
+      "model": "P10_Dynamic_083GvA_Top8",
+      "n_features": 8,
+      "disc_GSE167186_OldOnly_OOF_AUROC": 0.5761494252873564,
+      "ext_GSE111006_Hertfordshire_AUROC": 0.8055555555555556,
+      "ext_GSE111010_Jamaica_AUROC": 0.5518518518518518,
+      "ext_GSE111016_Singapore_AUROC": 0.7025,
+      "ext_GSE226151_SA_vs_HA_AUROC": 0.675,
+      "mean_4cohort_external_AUROC": 0.6837268518518518,
+      "mean_4cohort_external_Brier": 0.23366969841824572,
+      "mean_5cohort_LOCO_AUROC": 0.6223939974457215
+    }
+  ],
+  "table_csv": "tables/083GvD_external_transport_benchmark.csv",
+  "bot_miss_witnesses": []
+}

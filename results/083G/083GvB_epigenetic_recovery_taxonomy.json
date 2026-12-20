@@ -1,0 +1,249 @@
+{
+  "study_id": "083GvB",
+  "title": "Epigenetic Encoding of Muscle Recovery (GSE310344 Trajectory Taxonomy & GSE310743 RRBS Audit)",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "EXPLORATORY_ONLY",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "GSE310344 (RNA-seq trajectory taxonomy)",
+    "GSE310743 (RRBS staged)"
+  ],
+  "trajectory_class_counts": {
+    "Recurrent": 12,
+    "Indeterminate": 11,
+    "Reversible": 9
+  },
+  "module_trajectory_classification": {
+    "M01_DNA_Repair": {
+      "class": "Indeterminate",
+      "D1": 0.1396014555144863,
+      "R": 0.2480989203812688,
+      "D2": 0.3347813298071745
+    },
+    "M02_Replication_Fidelity": {
+      "class": "Reversible",
+      "D1": 0.7212243514567471,
+      "R": 0.0310309972798603,
+      "D2": 0.792786076959776
+    },
+    "M03_Chromosome_Structure": {
+      "class": "Reversible",
+      "D1": 0.7476980259967179,
+      "R": 0.3684350674992113,
+      "D2": 0.3888041419552976
+    },
+    "M04_Telomere_Maintenance": {
+      "class": "Recurrent",
+      "D1": 0.4052640167922487,
+      "R": -0.047980777207641,
+      "D2": 0.7046050498813172
+    },
+    "M05_NAD_Biosynthesis": {
+      "class": "Indeterminate",
+      "D1": -0.2382143934834227,
+      "R": 0.1057457040887495,
+      "D2": -0.1301590530003021
+    },
+    "M06_NAD_Consumption": {
+      "class": "Recurrent",
+      "D1": 0.267465058496319,
+      "R": 0.0587658063384313,
+      "D2": 0.5630653768226114
+    },
+    "M07_Polyamine_Hypusination": {
+      "class": "Recurrent",
+      "D1": 0.3847204650774639,
+      "R": -0.0283352566996706,
+      "D2": 0.4608708635913084
+    },
+    "M08_MitoRNA_Maintenance": {
+      "class": "Indeterminate",
+      "D1": 0.1310950752787733,
+      "R": 0.3269382923990019,
+      "D2": -0.069811473341911
+    },
+    "M09_Mitophagy_Autophagy": {
+      "class": "Reversible",
+      "D1": 0.7551924097590403,
+      "R": 0.0864889559183441,
+      "D2": 0.6208894042296352
+    },
+    "M10_Chaperonin_Proteostasis": {
+      "class": "Recurrent",
+      "D1": 0.2421549776076296,
+      "R": 0.0282518389730286,
+      "D2": 0.3486013720441847
+    },
+    "M11_Calcium_Handling": {
+      "class": "Indeterminate",
+      "D1": -0.0449210542309714,
+      "R": -0.0770325833305952,
+      "D2": 0.2103447096931974
+    },
+    "M12_Immune_Checkpoints": {
+      "class": "Reversible",
+      "D1": 0.287459040504855,
+      "R": 0.0465078006421258,
+      "D2": 0.4040279622396835
+    },
+    "M13_OXPHOS_Complexes_I_V": {
+      "class": "Reversible",
+      "D1": -1.0243893380326528,
+      "R": 0.2757701543965619,
+      "D2": -1.0363173302909694
+    },
+    "M14_Mito_Ribosomal_Translation": {
+      "class": "Reversible",
+      "D1": -0.6935567205136326,
+      "R": -0.1226912547105873,
+      "D2": -0.3564972156166938
+    },
+    "M15_Mito_Dynamics_Biogenesis": {
+      "class": "Recurrent",
+      "D1": -0.250114980974287,
+      "R": 0.2258087036059997,
+      "D2": -0.373939985260797
+    },
+    "M16_Glutathione_Redox": {
+      "class": "Recurrent",
+      "D1": 0.3962013311482361,
+      "R": 0.2652541350348507,
+      "D2": 0.243287722019088
+    },
+    "M17_NRF2_Oxidative_Stress": {
+      "class": "Reversible",
+      "D1": 0.8906541480428992,
+      "R": 0.2053247784479527,
+      "D2": 0.5327190884030449
+    },
+    "M18_Sirtuins": {
+      "class": "Indeterminate",
+      "D1": 0.1658109109154559,
+      "R": 0.183589439615516,
+      "D2": 0.0867099549073222
+    },
+    "M19_SenMayo_Core": {
+      "class": "Indeterminate",
+      "D1": 0.0586321926222565,
+      "R": -0.1728748000880902,
+      "D2": 0.2641803153659173
+    },
+    "M20_Senescence_Arrest_Indep": {
+      "class": "Recurrent",
+      "D1": 0.4208388159831502,
+      "R": 0.1650133825860455,
+      "D2": 0.4075702582842809
+    },
+    "M21_Vascular_Wall_Maintenance": {
+      "class": "Indeterminate",
+      "D1": 0.1136128292310416,
+      "R": -0.0733840675638232,
+      "D2": 0.3743844088707569
+    },
+    "M22_Synaptic_Interneuron": {
+      "class": "Indeterminate",
+      "D1": -0.0225971569895611,
+      "R": -0.0214895514517281,
+      "D2": 0.0935604096206548
+    },
+    "M23_Astrocytic_Homeostasis": {
+      "class": "Indeterminate",
+      "D1": -0.1705528666249774,
+      "R": -0.011706623872529,
+      "D2": -0.01018890352346
+    },
+    "M24_Muscle_Regen_NMJ": {
+      "class": "Recurrent",
+      "D1": 0.3482869785546019,
+      "R": 0.042082175723992,
+      "D2": 0.7205483008131829
+    },
+    "M25_Insulin_Response": {
+      "class": "Indeterminate",
+      "D1": 0.1797338131401743,
+      "R": 0.0213819618187004,
+      "D2": 0.2809494592552912
+    },
+    "M26_Muscle_Denervation_Reinnervation": {
+      "class": "Recurrent",
+      "D1": 0.4596436678529638,
+      "R": 0.2483353201736249,
+      "D2": 0.6208415741281468
+    },
+    "M27_Extracellular_Matrix_Fibrosis": {
+      "class": "Indeterminate",
+      "D1": -0.3084569131460639,
+      "R": 0.2082953413467701,
+      "D2": 0.0678276546531718
+    },
+    "M28_Circadian_Maintenance": {
+      "class": "Recurrent",
+      "D1": 0.2533481378709082,
+      "R": 0.0739849051697605,
+      "D2": 0.4645434080035346
+    },
+    "M29_RNA_Processing_Splicing": {
+      "class": "Reversible",
+      "D1": 0.829024463171641,
+      "R": 0.3757085747867038,
+      "D2": 0.5685863744454634
+    },
+    "M30_Endothelial_Homeostasis": {
+      "class": "Recurrent",
+      "D1": 0.4411675942444936,
+      "R": -0.0433403464360244,
+      "D2": 0.3991260538981134
+    },
+    "M31_Cellular_Energy_Stress": {
+      "class": "Reversible",
+      "D1": 0.4201353448136934,
+      "R": -0.011149708775192,
+      "D2": 0.3469231026777611
+    },
+    "M32_Epigenetic_Maintenance": {
+      "class": "Recurrent",
+      "D1": 0.3432161139585685,
+      "R": 0.2755158591641469,
+      "D2": 0.2901843694598435
+    }
+  },
+  "research_ceiling": "Transcriptional persistence/attenuation alone cannot prove causal DNAm epigenetic memory without paired RRBS methylation coverage.",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083GvB",
+      "status": "bot_MISS",
+      "code": "GSE310743_RRBS_METHYLATION",
+      "reason": "GSE310743 human repeated-disuse RRBS methylation directory staged in Colab Pro Stage 2; GSE310344 transcriptional persistence/attenuation taxonomy executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE310743",
+      "colab_stage": "Colab_Stage2_RRBS_Disuse"
+    }
+  ]
+}

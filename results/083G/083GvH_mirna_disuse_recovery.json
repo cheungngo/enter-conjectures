@@ -1,0 +1,88 @@
+{
+  "study_id": "083GvH",
+  "title": "MicroRNA Regulation of Disuse & Recovery (GSE86037 Compatibility Audit & GSE310344 Targets)",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "EXPLORATORY_ONLY",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "GSE310344 (mRNA disuse targets)",
+    "GSE86037 (94.2 MB miRNA staged)"
+  ],
+  "top_mrna_disuse_modules_for_mirna_targeting": [
+    {
+      "module": "M13_OXPHOS_Complexes_I_V",
+      "D1_mean": -1.0243893380326528,
+      "R_mean": 0.2757701543965619,
+      "D2_mean": -1.0363173302909694
+    },
+    {
+      "module": "M17_NRF2_Oxidative_Stress",
+      "D1_mean": 0.8906541480428992,
+      "R_mean": 0.2053247784479527,
+      "D2_mean": 0.5327190884030449
+    },
+    {
+      "module": "M09_Mitophagy_Autophagy",
+      "D1_mean": 0.7551924097590403,
+      "R_mean": 0.0864889559183441,
+      "D2_mean": 0.6208894042296352
+    },
+    {
+      "module": "M03_Chromosome_Structure",
+      "D1_mean": 0.7476980259967179,
+      "R_mean": 0.3684350674992113,
+      "D2_mean": 0.3888041419552976
+    },
+    {
+      "module": "M02_Replication_Fidelity",
+      "D1_mean": 0.7212243514567471,
+      "R_mean": 0.0310309972798603,
+      "D2_mean": 0.792786076959776
+    },
+    {
+      "module": "M14_Mito_Ribosomal_Translation",
+      "D1_mean": -0.6935567205136326,
+      "R_mean": -0.1226912547105873,
+      "D2_mean": -0.3564972156166938
+    }
+  ],
+  "cross_cohort_ceiling": "GSE86037 (56 young men, 9d bed rest + 4wk endurance) and GSE310344/GSE224900 represent distinct participants; cross-study overlap establishes regulatory compatibility, not individual-level mediation.",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083GvH",
+      "status": "bot_MISS",
+      "code": "GSE86037_MIRNA_94MB",
+      "reason": "GSE86037_RAW.tar (94.2 MB human bed-rest miRNA archive) staged in Colab Pro Stage 2; mRNA disuse target prioritization completed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE86nnn/GSE86037/suppl/GSE86037_RAW.tar",
+      "colab_stage": "Colab_Stage2_miRNA_Disuse"
+    }
+  ]
+}

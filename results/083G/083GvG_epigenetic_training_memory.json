@@ -1,0 +1,54 @@
+{
+  "study_id": "083GvG",
+  "title": "Epigenetic Memory of Training, Detraining & Retraining (GSE151407 & GSE268211 Audit)",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "UNDERPOWERED",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "GSE151407 (HIIT DNAm n=25)",
+    "GSE268211 (Retraining DNAm n=5)"
+  ],
+  "attainable_permutation_resolution": {
+    "GSE151407_n25_min_two_sided_signflip_p": 5.960464477539063e-08,
+    "GSE268211_n5_min_two_sided_signflip_p": 0.0625,
+    "interpretation": "GSE268211 (n=5 paired donors) has a two-sided exact sign-flip floor of p=0.0625 and cannot achieve p<0.05 without parametric assumptions; must be classified as exploratory."
+  },
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083GvG",
+      "status": "bot_MISS",
+      "code": "GSE151407_GSE268211_METHYLATION",
+      "reason": "Full EPIC methylation matrices for GSE151407 & GSE268211 staged in Colab Pro Stage 2; exact permutation power floor and study design audit completed.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE151407",
+      "colab_stage": "Colab_Stage2_Training_DNAm"
+    }
+  ]
+}

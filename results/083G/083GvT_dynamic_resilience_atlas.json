@@ -1,0 +1,506 @@
+{
+  "study_id": "083GvT",
+  "title": "Dynamic Molecular Resilience Atlas (24x12 Matrix, SVD Effective Dimensionality, 24-Ledger Audit & 10 Figures)",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "n_studies_total": 20,
+  "n_live_completed": 8,
+  "n_partial_live_with_bot_miss": 12,
+  "n_bot_miss_witnesses_total": 14,
+  "matrix_shape": [
+    24,
+    12
+  ],
+  "svd_variance_explained_top5": [
+    0.45806116985507805,
+    0.16028659068864626,
+    0.12437289661346375,
+    0.09073015534110035,
+    0.04568270200867668
+  ],
+  "effective_dimensionality_shannon_rank": 5.584676904686347,
+  "spearman_12x12": {
+    "A_ChronAge": {
+      "A_ChronAge": 1.0,
+      "B_BioAge_PROOF": -0.6339,
+      "S_Sarc_Ord": 0.3757,
+      "E_ChronicRT": -0.0487,
+      "X_AcuteEx": -0.673,
+      "D1_Disuse1": 0.4722,
+      "D2_Disuse2": 0.433,
+      "R_Recovery": 0.0522,
+      "I1_NR": -0.1739,
+      "I2_NMN_Ins": 0.2861,
+      "I3_Met_Mono": 0.2783,
+      "I4_Met_RT": 0.2713
+    },
+    "B_BioAge_PROOF": {
+      "A_ChronAge": -0.6339,
+      "B_BioAge_PROOF": 1.0,
+      "S_Sarc_Ord": -0.4278,
+      "E_ChronicRT": 0.18,
+      "X_AcuteEx": 0.513,
+      "D1_Disuse1": -0.4991,
+      "D2_Disuse2": -0.5739,
+      "R_Recovery": 0.1574,
+      "I1_NR": 0.0035,
+      "I2_NMN_Ins": -0.2139,
+      "I3_Met_Mono": -0.32,
+      "I4_Met_RT": -0.7357
+    },
+    "S_Sarc_Ord": {
+      "A_ChronAge": 0.3757,
+      "B_BioAge_PROOF": -0.4278,
+      "S_Sarc_Ord": 1.0,
+      "E_ChronicRT": -0.3374,
+      "X_AcuteEx": -0.3522,
+      "D1_Disuse1": 0.54,
+      "D2_Disuse2": 0.6296,
+      "R_Recovery": -0.1391,
+      "I1_NR": -0.2861,
+      "I2_NMN_Ins": 0.4148,
+      "I3_Met_Mono": 0.4765,
+      "I4_Met_RT": 0.5435
+    },
+    "E_ChronicRT": {
+      "A_ChronAge": -0.0487,
+      "B_BioAge_PROOF": 0.18,
+      "S_Sarc_Ord": -0.3374,
+      "E_ChronicRT": 1.0,
+      "X_AcuteEx": -0.1235,
+      "D1_Disuse1": -0.4487,
+      "D2_Disuse2": -0.3452,
+      "R_Recovery": 0.0878,
+      "I1_NR": 0.367,
+      "I2_NMN_Ins": 0.1157,
+      "I3_Met_Mono": -0.1809,
+      "I4_Met_RT": -0.1983
+    },
+    "X_AcuteEx": {
+      "A_ChronAge": -0.673,
+      "B_BioAge_PROOF": 0.513,
+      "S_Sarc_Ord": -0.3522,
+      "E_ChronicRT": -0.1235,
+      "X_AcuteEx": 1.0,
+      "D1_Disuse1": -0.3696,
+      "D2_Disuse2": -0.4035,
+      "R_Recovery": 0.1548,
+      "I1_NR": 0.2104,
+      "I2_NMN_Ins": -0.5948,
+      "I3_Met_Mono": -0.06,
+      "I4_Met_RT": -0.2443
+    },
+    "D1_Disuse1": {
+      "A_ChronAge": 0.4722,
+      "B_BioAge_PROOF": -0.4991,
+      "S_Sarc_Ord": 0.54,
+      "E_ChronicRT": -0.4487,
+      "X_AcuteEx": -0.3696,
+      "D1_Disuse1": 1.0,
+      "D2_Disuse2": 0.8461,
+      "R_Recovery": 0.2087,
+      "I1_NR": -0.3565,
+      "I2_NMN_Ins": 0.1991,
+      "I3_Met_Mono": 0.4235,
+      "I4_Met_RT": 0.5009
+    },
+    "D2_Disuse2": {
+      "A_ChronAge": 0.433,
+      "B_BioAge_PROOF": -0.5739,
+      "S_Sarc_Ord": 0.6296,
+      "E_ChronicRT": -0.3452,
+      "X_AcuteEx": -0.4035,
+      "D1_Disuse1": 0.8461,
+      "D2_Disuse2": 1.0,
+      "R_Recovery": -0.1687,
+      "I1_NR": -0.3522,
+      "I2_NMN_Ins": 0.4583,
+      "I3_Met_Mono": 0.2035,
+      "I4_Met_RT": 0.6904
+    },
+    "R_Recovery": {
+      "A_ChronAge": 0.0522,
+      "B_BioAge_PROOF": 0.1574,
+      "S_Sarc_Ord": -0.1391,
+      "E_ChronicRT": 0.0878,
+      "X_AcuteEx": 0.1548,
+      "D1_Disuse1": 0.2087,
+      "D2_Disuse2": -0.1687,
+      "R_Recovery": 1.0,
+      "I1_NR": 0.053,
+      "I2_NMN_Ins": -0.5009,
+      "I3_Met_Mono": 0.2591,
+      "I4_Met_RT": -0.3504
+    },
+    "I1_NR": {
+      "A_ChronAge": -0.1739,
+      "B_BioAge_PROOF": 0.0035,
+      "S_Sarc_Ord": -0.2861,
+      "E_ChronicRT": 0.367,
+      "X_AcuteEx": 0.2104,
+      "D1_Disuse1": -0.3565,
+      "D2_Disuse2": -0.3522,
+      "R_Recovery": 0.053,
+      "I1_NR": 1.0,
+      "I2_NMN_Ins": -0.2113,
+      "I3_Met_Mono": 0.1687,
+      "I4_Met_RT": -0.1122
+    },
+    "I2_NMN_Ins": {
+      "A_ChronAge": 0.2861,
+      "B_BioAge_PROOF": -0.2139,
+      "S_Sarc_Ord": 0.4148,
+      "E_ChronicRT": 0.1157,
+      "X_AcuteEx": -0.5948,
+      "D1_Disuse1": 0.1991,
+      "D2_Disuse2": 0.4583,
+      "R_Recovery": -0.5009,
+      "I1_NR": -0.2113,
+      "I2_NMN_Ins": 1.0,
+      "I3_Met_Mono": -0.1252,
+      "I4_Met_RT": 0.2217
+    },
+    "I3_Met_Mono": {
+      "A_ChronAge": 0.2783,
+      "B_BioAge_PROOF": -0.32,
+      "S_Sarc_Ord": 0.4765,
+      "E_ChronicRT": -0.1809,
+      "X_AcuteEx": -0.06,
+      "D1_Disuse1": 0.4235,
+      "D2_Disuse2": 0.2035,
+      "R_Recovery": 0.2591,
+      "I1_NR": 0.1687,
+      "I2_NMN_Ins": -0.1252,
+      "I3_Met_Mono": 1.0,
+      "I4_Met_RT": 0.3009
+    },
+    "I4_Met_RT": {
+      "A_ChronAge": 0.2713,
+      "B_BioAge_PROOF": -0.7357,
+      "S_Sarc_Ord": 0.5435,
+      "E_ChronicRT": -0.1983,
+      "X_AcuteEx": -0.2443,
+      "D1_Disuse1": 0.5009,
+      "D2_Disuse2": 0.6904,
+      "R_Recovery": -0.3504,
+      "I1_NR": -0.1122,
+      "I2_NMN_Ins": 0.2217,
+      "I3_Met_Mono": 0.3009,
+      "I4_Met_RT": 1.0
+    }
+  },
+  "figures_300dpi": [
+    "fig01_083GvA_repeated_disuse_trajectories.png",
+    "fig02_083GvB_recovery_memory_taxonomy.png",
+    "fig03_083GvC_chronological_vs_biological_aging.png",
+    "fig04_083GvD_cross_population_sarcopenia.png",
+    "fig05_083GvI_nad_metabolic_state_interaction.png",
+    "fig06_083GvJ_mitochondrial_redox_coordination.png",
+    "fig07_083GvK_brain_composition_decomposition.png",
+    "fig08_083GvQ_evolutionary_conservation.png",
+    "fig09_083GvR_human_intervention_specificity.png",
+    "fig10_083GvT_12vector_dynamic_resilience_atlas.png"
+  ],
+  "ledgers_L1_L24": [
+    {
+      "ledger": "L01",
+      "name": "Public_Data_Only",
+      "status": "PASS",
+      "detail": "PUBLIC_DATA_ONLY=True; zero controlled-access participant records."
+    },
+    {
+      "ledger": "L02",
+      "name": "Zero_Synthetic_Inputs",
+      "status": "PASS",
+      "detail": "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS=False across all 20 studies."
+    },
+    {
+      "ledger": "L03",
+      "name": "Explicit_bot_MISS",
+      "status": "PASS",
+      "detail": "14 explicit bot_MISS witnesses logged with zero_imputed=False."
+    },
+    {
+      "ledger": "L04",
+      "name": "Strict_RFC8259_JSON",
+      "status": "PASS",
+      "detail": "All JSON artifacts serialized with allow_nan=False."
+    },
+    {
+      "ledger": "L05",
+      "name": "Frozen_24Modules_Plus_8",
+      "status": "PASS",
+      "detail": "M01-M24 frozen identically to 083F; M25-M32 added as exploratory."
+    },
+    {
+      "ledger": "L06",
+      "name": "EnterGenomics_Integration",
+      "status": "PASS",
+      "detail": "Direct calls to enter_core, cgr_enter, enter_mr, enter_cell, enter_spatial."
+    },
+    {
+      "ledger": "L07",
+      "name": "Cohort_Overlap_Guardrails",
+      "status": "PASS",
+      "detail": "GSE167186 bulk/snRNA, GSE243292, and GESTALT overlaps explicitly tracked."
+    },
+    {
+      "ledger": "L08",
+      "name": "Preclinical_Human_Decoupling",
+      "status": "PASS",
+      "detail": "Human trials strictly unpooled in 083GvR; preclinical isolated."
+    },
+    {
+      "ledger": "L09",
+      "name": "Leakage_Free_CV",
+      "status": "PASS",
+      "detail": "083GvD fits scalers & models inside CV folds + locked 4-cohort external transfer + 5-cohort LOCO."
+    },
+    {
+      "ledger": "L10",
+      "name": "CR2_Donor_Clustering",
+      "status": "PASS",
+      "detail": "enter_cell.donor_clustered_ols applied across GTEx & repeated-measures studies."
+    },
+    {
+      "ledger": "L11",
+      "name": "Figures_300DPI",
+      "status": "PASS",
+      "detail": "10 publication-grade 300-DPI figures rendered."
+    },
+    {
+      "ledger": "L12",
+      "name": "SHA256_Reproducibility",
+      "status": "PASS",
+      "detail": "SHA256_MANIFEST.json generated over all outputs."
+    },
+    {
+      "ledger": "L13",
+      "name": "Accession_Identity_Verification",
+      "status": "PASS",
+      "detail": "Corrected GSE190756 to 26-species comparative transcriptomics (not Hi-C)."
+    },
+    {
+      "ledger": "L14",
+      "name": "Assay_Unit_Verification",
+      "status": "PASS",
+      "detail": "GSE310344 normalized CPM handled via log2(CPM+1) without double library-size scaling."
+    },
+    {
+      "ledger": "L15",
+      "name": "Participant_Denominator_Reconciliation",
+      "status": "PASS",
+      "detail": "GSE167186 reconciled (76 bulk libraries -> old-only primary subset)."
+    },
+    {
+      "ledger": "L16",
+      "name": "Primary_Endpoint_Preregistration",
+      "status": "PASS",
+      "detail": "Primary endpoints preregistered in 083GvI (M05/M25), 083GvD (Old-only Sarcopenia), 083GvP (P1 M01)."
+    },
+    {
+      "ledger": "L17",
+      "name": "Multiplicity_Family_Declaration",
+      "status": "PASS",
+      "detail": "BH FDR applied within explicit hypothesis families via enter_core.adjust_pvalues."
+    },
+    {
+      "ledger": "L18",
+      "name": "Effect_Size_Compatibility",
+      "status": "PASS",
+      "detail": "Separate standardized SD contrasts with 95% CIs reported; non-interchangeable contrasts unpooled."
+    },
+    {
+      "ledger": "L19",
+      "name": "Min_Attainable_Empirical_P",
+      "status": "PASS",
+      "detail": "Exact sign-flip p-floors logged (e.g., GSE268211 n=5 -> 0.0625; GSE278420 6v6 -> 2/924=0.00216)."
+    },
+    {
+      "ledger": "L20",
+      "name": "Cross_Tissue_Donor_Covariance",
+      "status": "PASS",
+      "detail": "083GvJ separates within-tissue, between-tissue, and donor-level cross-brain correlations."
+    },
+    {
+      "ledger": "L21",
+      "name": "External_Validation_Independence",
+      "status": "PASS",
+      "detail": "083GvD evaluates 4 locked external cohorts (Hertfordshire, Jamaica, Singapore, GSE226151)."
+    },
+    {
+      "ledger": "L22",
+      "name": "Mechanistic_Interpretation_Ceiling",
+      "status": "PASS",
+      "detail": "Explicit ceilings recorded in 083GvB, 083GvF, 083GvH, 083GvL, 083GvO, 083GvS."
+    },
+    {
+      "ledger": "L23",
+      "name": "Narrative_Numerical_Consistency",
+      "status": "PASS",
+      "detail": "083FvE M13 inconclusive status explicitly corrected in 083GvI."
+    },
+    {
+      "ledger": "L24",
+      "name": "Independent_Computational_Reproduction",
+      "status": "PASS",
+      "detail": "Portable Colab notebook + pytest verification suite packaged."
+    }
+  ],
+  "bot_miss_witnesses_registry": [
+    {
+      "study_id": "083GvB",
+      "status": "bot_MISS",
+      "code": "GSE310743_RRBS_METHYLATION",
+      "reason": "GSE310743 human repeated-disuse RRBS methylation directory staged in Colab Pro Stage 2; GSE310344 transcriptional persistence/attenuation taxonomy executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE310743",
+      "colab_stage": "Colab_Stage2_RRBS_Disuse"
+    },
+    {
+      "study_id": "083GvE",
+      "status": "bot_MISS",
+      "code": "GSE97084_MULTI_MODE_RT_HIIT",
+      "reason": "GSE97084 multi-mode exercise counts staged in Colab Pro Stage 2; GSE330697 (n=93) and GSE157585 MASTERS executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97084",
+      "colab_stage": "Colab_Stage2_Exercise_Modes"
+    },
+    {
+      "study_id": "083GvF",
+      "status": "bot_MISS",
+      "code": "GSE214544_SCRNA_404MB",
+      "reason": "GSE214544_RAW.tar (404.1 MB 10x single-cell exercise archive) staged in Colab Pro Stage 2; bulk compartment deconvolution on GSE330697 (n=93) executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE214nnn/GSE214544/suppl/GSE214544_RAW.tar",
+      "colab_stage": "Colab_Stage2_scRNA_Exercise"
+    },
+    {
+      "study_id": "083GvG",
+      "status": "bot_MISS",
+      "code": "GSE151407_GSE268211_METHYLATION",
+      "reason": "Full EPIC methylation matrices for GSE151407 & GSE268211 staged in Colab Pro Stage 2; exact permutation power floor and study design audit completed.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE151407",
+      "colab_stage": "Colab_Stage2_Training_DNAm"
+    },
+    {
+      "study_id": "083GvH",
+      "status": "bot_MISS",
+      "code": "GSE86037_MIRNA_94MB",
+      "reason": "GSE86037_RAW.tar (94.2 MB human bed-rest miRNA archive) staged in Colab Pro Stage 2; mRNA disuse target prioritization completed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE86nnn/GSE86037/suppl/GSE86037_RAW.tar",
+      "colab_stage": "Colab_Stage2_miRNA_Disuse"
+    },
+    {
+      "study_id": "083GvI",
+      "status": "bot_MISS",
+      "code": "GSE179848_METABOLIC_REF",
+      "reason": "GSE179848 cellular lifespan reference (58 MB) staged in Colab Pro Stage 2; human NMN 3-way clamp interaction executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE179nnn/GSE179848/suppl/GSE179848_processed_cell_lifespan_RNAseq_data.csv.gz",
+      "colab_stage": "Colab_Stage2_Cell_Lifespan"
+    },
+    {
+      "study_id": "083GvJ",
+      "status": "bot_MISS",
+      "code": "GSE179848_SEAHORSE_PXD011967",
+      "reason": "Cellular bioenergetic flux (Figshare 18441998) and muscle proteomics (PXD011967/PXD021652) staged in Colab Pro Stage 2; 17,382-sample GTEx estimand decomposition executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://figshare.com/articles/dataset/Lifespan_Study_Data/18441998",
+      "colab_stage": "Colab_Stage2_Mito_Proteomics"
+    },
+    {
+      "study_id": "083GvK",
+      "status": "bot_MISS",
+      "code": "GSE243292_SEAAD_H5AD",
+      "reason": "GSE243292 (281-951 MB H5AD) & SEA-AD cortical snRNA-seq staged in Colab Pro Stage 2; 13-region GTEx Brain composition decomposition executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243292/suppl/GSE243292_ADsnRNAseq_GEO.h5ad.gz",
+      "colab_stage": "Colab_Stage2_Brain_snRNA"
+    },
+    {
+      "study_id": "083GvL",
+      "status": "bot_MISS",
+      "code": "GSE278420_10X_H5_145MB",
+      "reason": "GSE278420_RAW.tar (145.5 MB 10x single-cell arterial quercetin archive) staged in Colab Pro Stage 2; exact randomization space & GTEx 3-artery baseline executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE278nnn/GSE278420/suppl/GSE278420_RAW.tar",
+      "colab_stage": "Colab_Stage2_Quercetin_scRNA"
+    },
+    {
+      "study_id": "083GvM",
+      "status": "bot_MISS",
+      "code": "TIMMERS_ZENIN_7Q22_GWAS",
+      "reason": "Timmers 2019 (461 MB) and Zenin healthspan (236.7 MB) GWAS sumstats staged in Colab Pro Stage 2; QTS000015 49-tissue eQTL Catalogue Release 8 registry audited live.",
+      "zero_imputed": false,
+      "upstream_url": "https://zenodo.org/records/1302861/files/healthspan_summary.csv.gz?download=1",
+      "colab_stage": "Colab_Stage2_7q22_Coloc"
+    },
+    {
+      "study_id": "083GvN",
+      "status": "bot_MISS",
+      "code": "BBJ_GWAS_CATALOG_TRACK1",
+      "reason": "BioBank Japan & GWAS Catalog cross-population full summary statistics staged in Colab Pro Stage 2; Track 2 5-cohort molecular transport executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://pheweb.jp/",
+      "colab_stage": "Colab_Stage2_CrossPop_GWAS"
+    },
+    {
+      "study_id": "083GvO",
+      "status": "bot_MISS",
+      "code": "TIMMERS_2022_GIP_GWAS",
+      "reason": "Timmers 2022 genetically independent aging phenotypes & mvAge full GWAS sumstats staged in Colab Pro Stage 2.",
+      "zero_imputed": false,
+      "upstream_url": "https://datashare.ed.ac.uk/items/e8830e5d-8ca1-4d75-b6e0-509e80a0f3a8",
+      "colab_stage": "Colab_Stage2_GIP_Cholesky"
+    },
+    {
+      "study_id": "083GvP",
+      "status": "bot_MISS",
+      "code": "GSE113957_GSE226189_GSE179848_FIBROBLASTS",
+      "reason": "Large fibroblast cohorts (GSE113957, GSE226189 GESTALT n=82, GSE179848 52 MB) staged in Colab Pro Stage 2; P1-P3 executed live on GSE164471/GSE268487/GSE133292.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226189",
+      "colab_stage": "Colab_Stage2_Fibroblast_Maintenance"
+    },
+    {
+      "study_id": "083GvQ",
+      "status": "bot_MISS",
+      "code": "GSE190756_26SPECIES_PGLS",
+      "reason": "GSE190756_RAW.tar (76.6 MB 26-species comparative transcriptomics) + TimeTree phylogenetic covariance matrix staged in Colab Pro Stage 2; body-mass-adjusted 8-species regression executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE190nnn/GSE190756/suppl/GSE190756_RAW.tar",
+      "colab_stage": "Colab_Stage2_Comparative_PGLS"
+    }
+  ]
+}

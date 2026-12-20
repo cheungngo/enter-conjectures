@@ -1,0 +1,87 @@
+{
+  "study_id": "083GvF",
+  "title": "Cellular Origins of Exercise Resilience (GSE330697 Bulk Compartment Deconvolution & GSE214544 Audit)",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "UNDERPOWERED",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "GSE330697 (n=93 compartment markers)",
+    "GSE214544 (3-donor scRNA audit)"
+  ],
+  "gse214544_power_audit": "8 deposited libraries represent only 3 paired participants (plus deeper re-sequencing of 1 donor); minimum two-sided sign-flip p = 0.25 (severely underpowered for population-level inference).",
+  "gse330697_bulk_compartment_shifts": {
+    "C03_ImmuneInfiltration": {
+      "n": 93,
+      "beta": -0.02408831728343295,
+      "se": 0.12808779043042587,
+      "p_value": 0.8512522105829827,
+      "engine": "ols"
+    },
+    "M30_Endothelial_Homeostasis": {
+      "n": 93,
+      "beta": 0.11985420805289079,
+      "se": 0.15749531693540225,
+      "p_value": 0.44864534911131637,
+      "engine": "ols"
+    },
+    "M27_Extracellular_Matrix_Fibrosis": {
+      "n": 93,
+      "beta": 0.04877905672885009,
+      "se": 0.1510258071767714,
+      "p_value": 0.7474558727099538,
+      "engine": "ols"
+    },
+    "C06_MuscleFibreComposition": {
+      "n": 93,
+      "beta": 0.030142522431627183,
+      "se": 0.10878385387522926,
+      "p_value": 0.7823492098151736,
+      "engine": "ols"
+    },
+    "C13_Acute_Stress": {
+      "n": 93,
+      "beta": -0.06019446466697337,
+      "se": 0.18811496794237975,
+      "p_value": 0.749719370870866,
+      "engine": "ols"
+    }
+  },
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083GvF",
+      "status": "bot_MISS",
+      "code": "GSE214544_SCRNA_404MB",
+      "reason": "GSE214544_RAW.tar (404.1 MB 10x single-cell exercise archive) staged in Colab Pro Stage 2; bulk compartment deconvolution on GSE330697 (n=93) executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE214nnn/GSE214544/suppl/GSE214544_RAW.tar",
+      "colab_stage": "Colab_Stage2_scRNA_Exercise"
+    }
+  ]
+}

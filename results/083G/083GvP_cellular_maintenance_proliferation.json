@@ -1,0 +1,86 @@
+{
+  "study_id": "083GvP",
+  "title": "Cellular Maintenance, Proliferation & Replicative Aging (Preregistered P1 Primary + P2-P5 Secondary)",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "CONFOUNDED",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "GSE164471",
+    "GSE268487",
+    "GSE133292"
+  ],
+  "preregistered_primary_P1_M01_dna_repair": {
+    "raw": {
+      "n": 53,
+      "beta": 0.0691760207616526,
+      "se": 0.044570343877416777,
+      "p_value": 0.12695427515608781,
+      "engine": "ols"
+    },
+    "c02_proliferation_adjusted": {
+      "n": 53,
+      "beta": 0.04898578465570286,
+      "se": 0.03322607477391309,
+      "p_value": 0.14679238713353776,
+      "engine": "ols"
+    }
+  },
+  "secondary_P2_M07_sen_vs_qui_gse268487": {
+    "diff_sen_minus_qui": null,
+    "p": null
+  },
+  "secondary_P3_M08_oxphos_adjustment": {
+    "raw": {
+      "n": 53,
+      "beta": 0.009116457611756078,
+      "se": 0.041967515680174476,
+      "p_value": 0.8289158084117864,
+      "engine": "ols"
+    },
+    "oxphos_adjusted": {
+      "n": 53,
+      "beta": 0.028308103079522796,
+      "se": 0.036535084212278,
+      "p_value": 0.4421692534866759,
+      "engine": "ols"
+    }
+  },
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083GvP",
+      "status": "bot_MISS",
+      "code": "GSE113957_GSE226189_GSE179848_FIBROBLASTS",
+      "reason": "Large fibroblast cohorts (GSE113957, GSE226189 GESTALT n=82, GSE179848 52 MB) staged in Colab Pro Stage 2; P1-P3 executed live on GSE164471/GSE268487/GSE133292.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226189",
+      "colab_stage": "Colab_Stage2_Fibroblast_Maintenance"
+    }
+  ]
+}

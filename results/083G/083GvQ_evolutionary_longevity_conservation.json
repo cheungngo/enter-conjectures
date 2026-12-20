@@ -1,0 +1,60 @@
+{
+  "study_id": "083GvQ",
+  "title": "Evolutionary Conservation of Longevity Maintenance (Body-Mass-Adjusted GSE227359 & Corrected GSE190756 Identity)",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "EXPLORATORY_ONLY",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "GSE227359 (8 mammals)",
+    "AnAge MLS + BodyMass",
+    "GSE190756 (26-species transcriptomics staged)"
+  ],
+  "accession_identity_correction": "Corrected 083F mislabeling: GSE190756 is a 26-species comparative mammalian transcriptomics archive (76.6 MB TXT tar), NOT a Hi-C dataset.",
+  "mass_adjusted_mls_regression_gse227359": {
+    "Liver": {
+      "n_species": 8,
+      "n_expressed_orthologs": 11096,
+      "n_mass_adj_mls_p05_pos": 532,
+      "n_mass_adj_mls_p05_neg": 82,
+      "median_beta_mls_mass_adj": 1.7969501690129897
+    }
+  },
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083GvQ",
+      "status": "bot_MISS",
+      "code": "GSE190756_26SPECIES_PGLS",
+      "reason": "GSE190756_RAW.tar (76.6 MB 26-species comparative transcriptomics) + TimeTree phylogenetic covariance matrix staged in Colab Pro Stage 2; body-mass-adjusted 8-species regression executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE190nnn/GSE190756/suppl/GSE190756_RAW.tar",
+      "colab_stage": "Colab_Stage2_Comparative_PGLS"
+    }
+  ]
+}

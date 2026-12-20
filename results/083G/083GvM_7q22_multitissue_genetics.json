@@ -1,0 +1,139 @@
+{
+  "study_id": "083GvM",
+  "title": "7q22.3 Multitissue Longevity Genetics & eQTL Catalogue Release 8 (QTS000015) Audit",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "bot_MISS",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "eQTL_Catalogue_release8.tsv (QTS000015 49 tissues)",
+    "EBI eQTL REST v2"
+  ],
+  "qts000015_gtex_datasets_count": 294,
+  "qts000015_arterial_qtds": [
+    {
+      "dataset_id": "QTD000131",
+      "tissue_label": "artery (aorta)",
+      "quant_method": "ge",
+      "sample_size": 472
+    },
+    {
+      "dataset_id": "QTD000132",
+      "tissue_label": "artery (aorta)",
+      "quant_method": "exon",
+      "sample_size": 472
+    },
+    {
+      "dataset_id": "QTD000133",
+      "tissue_label": "artery (aorta)",
+      "quant_method": "tx",
+      "sample_size": 472
+    },
+    {
+      "dataset_id": "QTD000134",
+      "tissue_label": "artery (aorta)",
+      "quant_method": "txrev",
+      "sample_size": 472
+    },
+    {
+      "dataset_id": "QTD000135",
+      "tissue_label": "artery (aorta)",
+      "quant_method": "leafcutter",
+      "sample_size": 472
+    },
+    {
+      "dataset_id": "QTD000136",
+      "tissue_label": "artery (coronary)",
+      "quant_method": "ge",
+      "sample_size": 268
+    },
+    {
+      "dataset_id": "QTD000137",
+      "tissue_label": "artery (coronary)",
+      "quant_method": "exon",
+      "sample_size": 268
+    },
+    {
+      "dataset_id": "QTD000138",
+      "tissue_label": "artery (coronary)",
+      "quant_method": "tx",
+      "sample_size": 268
+    },
+    {
+      "dataset_id": "QTD000139",
+      "tissue_label": "artery (coronary)",
+      "quant_method": "txrev",
+      "sample_size": 268
+    },
+    {
+      "dataset_id": "QTD000140",
+      "tissue_label": "artery (coronary)",
+      "quant_method": "leafcutter",
+      "sample_size": 268
+    },
+    {
+      "dataset_id": "QTD000141",
+      "tissue_label": "artery (tibial)",
+      "quant_method": "ge",
+      "sample_size": 689
+    },
+    {
+      "dataset_id": "QTD000142",
+      "tissue_label": "artery (tibial)",
+      "quant_method": "exon",
+      "sample_size": 689
+    }
+  ],
+  "live_rest_7q22_checks": {
+    "CCDC71L": {
+      "gene_id": "ENSG00000253276",
+      "qtd": "QTD000131",
+      "http_error": "HTTP_410",
+      "n_returned": 0
+    },
+    "PRKAR2B": {
+      "gene_id": "ENSG00000005249",
+      "qtd": "QTD000131",
+      "http_error": "HTTP_410",
+      "n_returned": 0
+    }
+  },
+  "corrected_108IvG_baseline_note": "Starts from corrected enter-conjectures v10.0.0 adjudication (3 linkage-bystander traps) rather than the earlier zero-trap interpretation.",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083GvM",
+      "status": "bot_MISS",
+      "code": "TIMMERS_ZENIN_7Q22_GWAS",
+      "reason": "Timmers 2019 (461 MB) and Zenin healthspan (236.7 MB) GWAS sumstats staged in Colab Pro Stage 2; QTS000015 49-tissue eQTL Catalogue Release 8 registry audited live.",
+      "zero_imputed": false,
+      "upstream_url": "https://zenodo.org/records/1302861/files/healthspan_summary.csv.gz?download=1",
+      "colab_stage": "Colab_Stage2_7q22_Coloc"
+    }
+  ]
+}

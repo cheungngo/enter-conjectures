@@ -1,0 +1,265 @@
+{
+  "study_id": "083GvI",
+  "title": "NAD+ Precursor Response & Metabolic State: Live 3-Way Treatment x Time x Insulin Interaction (GSE157988, n=92)",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "INCONCLUSIVE",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "GSE157988 (n=92 samples, 23 donors, Basal vs Insulin clamp)",
+    "GSE133261 (NR basal reference)"
+  ],
+  "coverage": {
+    "M05_NAD_Biosynthesis": 10,
+    "M13_OXPHOS_Complexes_I_V": 12,
+    "M06_NAD_Consumption": 7,
+    "M08_MitoRNA_Maintenance": 11,
+    "M09_Mitophagy_Autophagy": 12,
+    "M18_Sirtuins": 7,
+    "M25_Insulin_Response": 10
+  },
+  "endpoints": {
+    "M05_NAD_Biosynthesis": {
+      "three_way_interaction": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": 0.06682923786788625,
+        "se": 0.22384856297569966,
+        "ci_low": -0.3719139455644851,
+        "ci_high": 0.5055724213002576,
+        "p": 0.7682644905366266
+      },
+      "basal_DiD": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": -0.3043222702811224,
+        "se": 0.20372583838456235,
+        "ci_low": -0.7036249135148647,
+        "ci_high": 0.0949803729526198,
+        "p": 0.15034310729247438
+      },
+      "insulin_DiD": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": -0.23749303241323608,
+        "se": 0.2063681924475832,
+        "ci_low": -0.6419746896104992,
+        "ci_high": 0.166988624784027,
+        "p": 0.2639559212423144
+      }
+    },
+    "M13_OXPHOS_Complexes_I_V": {
+      "three_way_interaction": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": -0.20089233866048045,
+        "se": 0.5705096458976903,
+        "ci_low": -1.3190912446199532,
+        "ci_high": 0.9173065672989924,
+        "p": 0.7298452405138622
+      },
+      "basal_DiD": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": -0.5391167307739023,
+        "se": 0.3864968525614481,
+        "ci_low": -1.2966505617943405,
+        "ci_high": 0.21841710024653593,
+        "p": 0.17767260260549886
+      },
+      "insulin_DiD": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": -0.7400090694343827,
+        "se": 0.420864684840266,
+        "ci_low": -1.564903851721304,
+        "ci_high": 0.08488571285253865,
+        "p": 0.09724149742574006
+      }
+    },
+    "M06_NAD_Consumption": {
+      "three_way_interaction": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": 0.13323891851939712,
+        "se": 0.3362782298170995,
+        "ci_low": -0.5258664119221179,
+        "ci_high": 0.792344248960912,
+        "p": 0.6972327866092363
+      },
+      "basal_DiD": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": -0.14605178283450462,
+        "se": 0.2480002123717912,
+        "ci_low": -0.6321321990832154,
+        "ci_high": 0.3400286334142061,
+        "p": 0.5622341781794828
+      },
+      "insulin_DiD": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": -0.012812864315107475,
+        "se": 0.31603248514962806,
+        "ci_low": -0.6322365352083785,
+        "ci_high": 0.6066108065781635,
+        "p": 0.9681190674816821
+      }
+    },
+    "M08_MitoRNA_Maintenance": {
+      "three_way_interaction": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": -0.3182898777662915,
+        "se": 0.34519941890766453,
+        "ci_low": -0.9948807388253139,
+        "ci_high": 0.35830098329273097,
+        "p": 0.3670848523055842
+      },
+      "basal_DiD": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": -0.41437928857488343,
+        "se": 0.2885842009161968,
+        "ci_low": -0.9800043223706292,
+        "ci_high": 0.15124574522086226,
+        "p": 0.1661579997953703
+      },
+      "insulin_DiD": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": -0.732669166341175,
+        "se": 0.3632475376643007,
+        "ci_low": -1.4446343401632042,
+        "ci_high": -0.020703992519145675,
+        "p": 0.057510871180544314
+      }
+    },
+    "M09_Mitophagy_Autophagy": {
+      "three_way_interaction": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": 0.1169871538151355,
+        "se": 0.22238086323264855,
+        "ci_low": -0.31887933812085567,
+        "ci_high": 0.5528536457511266,
+        "p": 0.6045818008701438
+      },
+      "basal_DiD": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": -0.23906342200897257,
+        "se": 0.224619829630573,
+        "ci_low": -0.6793182880848956,
+        "ci_high": 0.2011914440669505,
+        "p": 0.29949595023200265
+      },
+      "insulin_DiD": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": -0.12207626819383703,
+        "se": 0.28414166543226343,
+        "ci_low": -0.6789939324410733,
+        "ci_high": 0.4348413960533993,
+        "p": 0.6719469168417389
+      }
+    },
+    "M18_Sirtuins": {
+      "three_way_interaction": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": 0.42103150157366115,
+        "se": 0.3200226950982166,
+        "ci_low": -0.20621298081884337,
+        "ci_high": 1.0482759839661657,
+        "p": 0.2026166153982141
+      },
+      "basal_DiD": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": -0.33490123870215605,
+        "se": 0.25349031490556084,
+        "ci_low": -0.8317422559170553,
+        "ci_high": 0.16193977851274322,
+        "p": 0.20070235412522208
+      },
+      "insulin_DiD": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": 0.08613026287150508,
+        "se": 0.3180418356100267,
+        "ci_low": -0.5372317349241472,
+        "ci_high": 0.7094922606671573,
+        "p": 0.789181209348554
+      }
+    },
+    "M25_Insulin_Response": {
+      "three_way_interaction": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": 0.007794821184404485,
+        "se": 0.15490192855218954,
+        "ci_low": -0.295812958777887,
+        "ci_high": 0.311402601146696,
+        "p": 0.9603422028375699
+      },
+      "basal_DiD": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": -0.1298551020135617,
+        "se": 0.1744752801256282,
+        "ci_low": -0.471826651059793,
+        "ci_high": 0.21211644703266958,
+        "p": 0.4650556297396994
+      },
+      "insulin_DiD": {
+        "n_nmn": 11,
+        "n_pla": 12,
+        "diff": -0.12206028082915724,
+        "se": 0.13836767212247955,
+        "ci_low": -0.39326091818921716,
+        "ci_high": 0.14914035653090266,
+        "p": 0.3879970477127245
+      }
+    }
+  },
+  "mandatory_083FvE_correction": "In 083FvE, M05_NAD_Biosynthesis satisfied TOST equivalence (p=0.0305) while M13_OXPHOS did not (p=0.1013) and remains INCONCLUSIVE; 083GvI extends this to insulin-stimulated muscle in GSE157988.",
+  "table_csv": "tables/083GvI_NMN_metabolic_state_interaction.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083GvI",
+      "status": "bot_MISS",
+      "code": "GSE179848_METABOLIC_REF",
+      "reason": "GSE179848 cellular lifespan reference (58 MB) staged in Colab Pro Stage 2; human NMN 3-way clamp interaction executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE179nnn/GSE179848/suppl/GSE179848_processed_cell_lifespan_RNAseq_data.csv.gz",
+      "colab_stage": "Colab_Stage2_Cell_Lifespan"
+    }
+  ]
+}

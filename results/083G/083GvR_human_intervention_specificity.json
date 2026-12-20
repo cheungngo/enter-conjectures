@@ -1,0 +1,103 @@
+{
+  "study_id": "083GvR",
+  "title": "Human Intervention Molecular Specificity Atlas (8 Unpooled Human Trial Contrasts across 24 Frozen Modules)",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "CONTEXT_DEPENDENT",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "decoupling_rule": "NR, NMN Basal, NMN Insulin, Metformin monotherapy, Metformin x RT, and Metformin x BedRest are strictly unpooled as distinct biological estimands.",
+  "datasets": [
+    "GSE133261",
+    "GSE157988",
+    "GSE107894",
+    "GSE157585",
+    "GSE224900",
+    "GSE330697"
+  ],
+  "intervention_specificity_summary": {
+    "I1_NR_Basal": {
+      "l2_magnitude": 0.6427595338130605,
+      "mean_abs_shift": 0.10558729047638866,
+      "specificity_concentration_ratio": 2.7410510964933725,
+      "top_module": "M22_Synaptic_Interneuron",
+      "top_module_shift": -0.2894201583360694
+    },
+    "I2a_NMN_Basal": {
+      "l2_magnitude": 1.460473377819626,
+      "mean_abs_shift": 0.2626167461140149,
+      "specificity_concentration_ratio": 2.0528650162310864,
+      "top_module": "M13_OXPHOS_Complexes_I_V",
+      "top_module_shift": -0.5391167307739023
+    },
+    "I2b_NMN_Insulin": {
+      "l2_magnitude": 1.8868122218803252,
+      "mean_abs_shift": 0.2929383311358684,
+      "specificity_concentration_ratio": 2.969760009369144,
+      "top_module": "M10_Chaperonin_Proteostasis",
+      "top_module_shift": -0.8699565410186381
+    },
+    "I3_Metformin_Mono": {
+      "l2_magnitude": 0.803443252325859,
+      "mean_abs_shift": 0.13215882149731953,
+      "specificity_concentration_ratio": 2.5443556910912806,
+      "top_module": "M24_Muscle_Regen_NMJ",
+      "top_module_shift": -0.3362590496046216
+    },
+    "I4a_Metformin_x_RT": {
+      "l2_magnitude": 0.8901892903493148,
+      "mean_abs_shift": 0.15277940623901973,
+      "specificity_concentration_ratio": 3.06130807183331,
+      "top_module": "M10_Chaperonin_Proteostasis",
+      "top_module_shift": 0.46770482952941145
+    },
+    "I4b_Metformin_x_BedRest": {
+      "l2_magnitude": 1.2184738904221728,
+      "mean_abs_shift": 0.2051446811726089,
+      "specificity_concentration_ratio": 2.5430182143853926,
+      "top_module": "M07_Polyamine_Hypusination",
+      "top_module_shift": -0.5216866608062285
+    },
+    "E_Chronic_RT": {
+      "l2_magnitude": 0.9733689771948575,
+      "mean_abs_shift": 0.14754275699088226,
+      "specificity_concentration_ratio": 3.2896533785810433,
+      "top_module": "M10_Chaperonin_Proteostasis",
+      "top_module_shift": -0.4853645290202177
+    },
+    "X_Acute_Exercise": {
+      "l2_magnitude": 0.708479766131588,
+      "mean_abs_shift": 0.12138071351561446,
+      "specificity_concentration_ratio": 2.360855683970631,
+      "top_module": "M15_Mito_Dynamics_Biogenesis",
+      "top_module_shift": 0.2865623474277492
+    }
+  },
+  "table_csv": "tables/083GvR_human_intervention_specificity_24x8.csv",
+  "bot_miss_witnesses": []
+}

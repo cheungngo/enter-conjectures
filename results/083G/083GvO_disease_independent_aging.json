@@ -1,0 +1,60 @@
+{
+  "study_id": "083GvO",
+  "title": "Disease-Independent Aging vs Cardiometabolic Aging Architecture",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "NON_IDENTIFIABLE",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "108IvH / 083DvH DI-DP architecture anchor",
+    "Timmers 2022 GIP GWAS (staged)"
+  ],
+  "anchor_di_dp_architecture": {
+    "anchor_083dvh_prop_di": 0.349,
+    "anchor_083dvh_prop_dp": 0.651,
+    "architecture_class_counts": {
+      "DP_DISEASE_PROTECTED_CANDIDATE": 13,
+      "DI_INTRINSIC_MAINTENANCE_CANDIDATE": 9,
+      "SHARED_DI_DP_CANDIDATE": 2,
+      "NEGATIVE_CONTROL_NULL": 1
+    }
+  },
+  "cholesky_identifiability_note": "A Cholesky residual depends on trait ordering, included diseases, measurement error, and sample overlap; ordering-invariant factor sensitivity is mandatory before interpreting a residual as biological disease-independent aging.",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083GvO",
+      "status": "bot_MISS",
+      "code": "TIMMERS_2022_GIP_GWAS",
+      "reason": "Timmers 2022 genetically independent aging phenotypes & mvAge full GWAS sumstats staged in Colab Pro Stage 2.",
+      "zero_imputed": false,
+      "upstream_url": "https://datashare.ed.ac.uk/items/e8830e5d-8ca1-4d75-b6e0-509e80a0f3a8",
+      "colab_stage": "Colab_Stage2_GIP_Cholesky"
+    }
+  ]
+}

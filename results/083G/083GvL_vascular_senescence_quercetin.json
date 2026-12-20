@@ -1,0 +1,131 @@
+{
+  "study_id": "083GvL",
+  "title": "Human Vascular Senescence & Quercetin Response (GSE278420 6v6 Exact Randomization Audit & GTEx 3-Artery Baseline)",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "bot_MISS",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "GSE278420_series_matrix (n=12, 6v6 ITA)",
+    "GTEx_v8_3Arteries (n=1,340)"
+  ],
+  "gse278420_randomization_space": {
+    "n_total": 12,
+    "n_quercetin": 6,
+    "n_placebo": 6,
+    "unrestricted_comb_12_6": 924,
+    "min_attainable_two_sided_p": 0.0021645021645021645
+  },
+  "gtex_3artery_aging_reference": {
+    "Artery - Aorta": {
+      "n": 432,
+      "M19_SenMayo_Core": {
+        "n": 432,
+        "beta": 0.17897825881969906,
+        "se": 0.018738020263437075,
+        "p_value": 1.0098274955022704e-19,
+        "engine": "ols"
+      },
+      "M21_Vascular_Wall_Maintenance": {
+        "n": 432,
+        "beta": -0.028172394421214185,
+        "se": 0.015673228750172668,
+        "p_value": 0.07296504923687695,
+        "engine": "ols"
+      },
+      "M30_Endothelial_Homeostasis": {
+        "n": 432,
+        "beta": -0.009789500053654213,
+        "se": 0.029797738161540382,
+        "p_value": 0.7426707708589222,
+        "engine": "ols"
+      }
+    },
+    "Artery - Coronary": {
+      "n": 240,
+      "M19_SenMayo_Core": {
+        "n": 240,
+        "beta": 0.17103818224993605,
+        "se": 0.04549018453707981,
+        "p_value": 0.0002145845210494982,
+        "engine": "ols"
+      },
+      "M21_Vascular_Wall_Maintenance": {
+        "n": 240,
+        "beta": 0.01514133284614302,
+        "se": 0.035724998872987544,
+        "p_value": 0.6720773446868373,
+        "engine": "ols"
+      },
+      "M30_Endothelial_Homeostasis": {
+        "n": 240,
+        "beta": -0.03239954012431105,
+        "se": 0.05397905651712143,
+        "p_value": 0.5489351430619431,
+        "engine": "ols"
+      }
+    },
+    "Artery - Tibial": {
+      "n": 663,
+      "M19_SenMayo_Core": {
+        "n": 663,
+        "beta": 0.12354493455908455,
+        "se": 0.0161288493236707,
+        "p_value": 6.676929331682041e-14,
+        "engine": "ols"
+      },
+      "M21_Vascular_Wall_Maintenance": {
+        "n": 663,
+        "beta": -0.01906167212365099,
+        "se": 0.013517485085157389,
+        "p_value": 0.15896811921824966,
+        "engine": "ols"
+      },
+      "M30_Endothelial_Homeostasis": {
+        "n": 663,
+        "beta": 0.041620260227312106,
+        "se": 0.028868261904479837,
+        "p_value": 0.14985410419718626,
+        "engine": "ols"
+      }
+    }
+  },
+  "research_ceiling": "Transcriptional shifts in senescence markers do not independently establish senolytic cell clearance or clinical geroprotection.",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083GvL",
+      "status": "bot_MISS",
+      "code": "GSE278420_10X_H5_145MB",
+      "reason": "GSE278420_RAW.tar (145.5 MB 10x single-cell arterial quercetin archive) staged in Colab Pro Stage 2; exact randomization space & GTEx 3-artery baseline executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE278nnn/GSE278420/suppl/GSE278420_RAW.tar",
+      "colab_stage": "Colab_Stage2_Quercetin_scRNA"
+    }
+  ]
+}

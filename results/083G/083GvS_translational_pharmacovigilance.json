@@ -1,0 +1,91 @@
+{
+  "study_id": "083GvS",
+  "title": "Translational Evidence & Pharmacovigilance Consistency (Live OpenFDA FAERS Primary-Suspect & ClinicalTrials.gov v2)",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "CONTEXT_DEPENDENT",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "OpenFDA FAERS API (drugcharacterization:1)",
+    "ClinicalTrials.gov v2 API"
+  ],
+  "spontaneous_report_disclaimer": "Spontaneous FAERS counts reflect reporting volume and indication bias (e.g., oncology for Dasatinib, transplant for Sirolimus, T2D for Metformin) and cannot estimate clinical incidence.",
+  "candidates": [
+    {
+      "intervention": "Metformin",
+      "faers_primary_suspect_reports": 437453,
+      "faers_api_status": "OK",
+      "ctgov_v2_aging_trials": 3589,
+      "ctgov_api_status": "OK",
+      "evidence_grade": "HUMAN_BIOMARKER_ONLY"
+    },
+    {
+      "intervention": "Nicotinamide Riboside",
+      "faers_primary_suspect_reports": 42,
+      "faers_api_status": "OK",
+      "ctgov_v2_aging_trials": 52593,
+      "ctgov_api_status": "OK",
+      "evidence_grade": "HUMAN_TRANSCRIPTOMIC_ONLY"
+    },
+    {
+      "intervention": "NMN",
+      "faers_primary_suspect_reports": 4,
+      "faers_api_status": "OK",
+      "ctgov_v2_aging_trials": 51,
+      "ctgov_api_status": "OK",
+      "evidence_grade": "HUMAN_BIOMARKER_ONLY"
+    },
+    {
+      "intervention": "Quercetin",
+      "faers_primary_suspect_reports": 1549,
+      "faers_api_status": "OK",
+      "ctgov_v2_aging_trials": 9961,
+      "ctgov_api_status": "OK",
+      "evidence_grade": "HUMAN_TRANSCRIPTOMIC_ONLY"
+    },
+    {
+      "intervention": "Dasatinib",
+      "faers_primary_suspect_reports": 9641,
+      "faers_api_status": "OK",
+      "ctgov_v2_aging_trials": 16,
+      "ctgov_api_status": "OK",
+      "evidence_grade": "REPORTING_SIGNAL_REQUIRES_REVIEW"
+    },
+    {
+      "intervention": "Sirolimus (Rapamycin)",
+      "faers_primary_suspect_reports": 14304,
+      "faers_api_status": "OK",
+      "ctgov_v2_aging_trials": 2650,
+      "ctgov_api_status": "OK",
+      "evidence_grade": "REPORTING_SIGNAL_REQUIRES_REVIEW"
+    }
+  ],
+  "table_csv": "tables/083GvS_pharmacovigilance_evidence_consistency.csv",
+  "bot_miss_witnesses": []
+}

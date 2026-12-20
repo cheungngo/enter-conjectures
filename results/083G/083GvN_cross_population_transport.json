@@ -1,0 +1,68 @@
+{
+  "study_id": "083GvN",
+  "title": "Cross-Population Genetic (Track 1) & 5-Cohort Molecular Transport (Track 2)",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "083GvD 5-cohort molecular transport (live)",
+    "BBJ / GWAS Catalog Track 1 (staged)"
+  ],
+  "track2_molecular_transport_live": {
+    "best_mean_external_model": {
+      "model": "P10_Dynamic_083GvA_Top8",
+      "mean_4cohort_external_AUROC": 0.6837268518518518,
+      "mean_5cohort_LOCO_AUROC": 0.6223939974457215
+    },
+    "per_cohort_mean_auroc_across_models": {
+      "ext_GSE111006_Hertfordshire_AUROC": 0.7076388888888888,
+      "ext_GSE111010_Jamaica_AUROC": 0.5018518518518519,
+      "ext_GSE111016_Singapore_AUROC": 0.594,
+      "ext_GSE226151_SA_vs_HA_AUROC": 0.5994999999999999
+    },
+    "per_cohort_max_auroc_across_models": {
+      "ext_GSE111006_Hertfordshire_AUROC": 0.8402777777777778,
+      "ext_GSE111010_Jamaica_AUROC": 0.6740740740740742,
+      "ext_GSE111016_Singapore_AUROC": 0.7250000000000001,
+      "ext_GSE226151_SA_vs_HA_AUROC": 0.7475
+    }
+  },
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083GvN",
+      "status": "bot_MISS",
+      "code": "BBJ_GWAS_CATALOG_TRACK1",
+      "reason": "BioBank Japan & GWAS Catalog cross-population full summary statistics staged in Colab Pro Stage 2; Track 2 5-cohort molecular transport executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://pheweb.jp/",
+      "colab_stage": "Colab_Stage2_CrossPop_GWAS"
+    }
+  ]
+}

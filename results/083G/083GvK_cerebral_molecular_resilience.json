@@ -1,0 +1,157 @@
+{
+  "study_id": "083GvK",
+  "title": "Cell-Specific Cerebral Molecular Resilience: Composition vs Within-Tissue Aging Across 13 GTEx Brain Regions (n=2,642)",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "CONFOUNDED",
+  "governance": {
+    "PROGRAMME_ID": "083G",
+    "PROGRAMME_VERSION": "1.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ALLOW_CONTROLLED_ACCESS": false,
+    "ALLOW_SYNTHETIC_EMPIRICAL_INPUTS": false,
+    "ALLOW_MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_ACCESSION_IDENTITY_CHECK": true,
+    "REQUIRE_ASSAY_UNIT_CHECK": true,
+    "REQUIRE_EXTERNAL_VALIDATION": true,
+    "REQUIRE_EFFECT_SIZE_CI": true,
+    "REQUIRE_MULTIPLICITY_DECLARATION": true,
+    "REQUIRE_NARRATIVE_CONSISTENCY": true,
+    "FREEZE_ORIGINAL_24_MODULES": true,
+    "EXPLORATORY_MODULES": 8,
+    "RNG_SEED": 83072026,
+    "SHA256_PROVENANCE": true,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0"
+    }
+  },
+  "datasets": [
+    "GTEx_v8_Brain_13Regions_EvD (n=2,642)",
+    "GSE243292 (staged)"
+  ],
+  "n_brain_samples": 2642,
+  "module_coverage": {
+    "M22_Synaptic_Interneuron": 7,
+    "M23_Astrocytic_Homeostasis": 5,
+    "M13_OXPHOS_Complexes_I_V": 8,
+    "M16_Glutathione_Redox": 7,
+    "M19_SenMayo_Core": 5,
+    "C03_ImmuneInfiltration": 6
+  },
+  "composition_decomposition": {
+    "M22_Synaptic_Interneuron": {
+      "pooled_raw_13regions": {
+        "k": 13,
+        "estimate": -0.07194863301023871,
+        "se": 0.018968862336977876,
+        "ci_low": -0.11327823363416531,
+        "ci_high": -0.03061903238631211,
+        "p_value": 0.002562295843352099,
+        "i2": 0.7199027120496253,
+        "tau2": 0.0033290403392103414,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      },
+      "pooled_comp_adjusted_13regions": {
+        "k": 13,
+        "estimate": -0.07055107679500972,
+        "se": 0.013627301147698322,
+        "ci_low": -0.10024241536930184,
+        "ci_high": -0.04085973822071759,
+        "p_value": 0.00023040323252557828,
+        "i2": 0.523123516928418,
+        "tau2": 0.0012169638813848414,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      }
+    },
+    "M13_OXPHOS_Complexes_I_V": {
+      "pooled_raw_13regions": {
+        "k": 13,
+        "estimate": -0.08744487168355518,
+        "se": 0.02363250645521235,
+        "ci_low": -0.1389356799452754,
+        "ci_high": -0.03595406342183497,
+        "p_value": 0.003034691830937585,
+        "i2": 0.606773857884069,
+        "tau2": 0.00470124934238808,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      },
+      "pooled_comp_adjusted_13regions": {
+        "k": 13,
+        "estimate": -0.11073836804482864,
+        "se": 0.017744619619093852,
+        "ci_low": -0.14940057292840753,
+        "ci_high": -0.07207616316124976,
+        "p_value": 4.314379231493282e-05,
+        "i2": 0.5201221624674545,
+        "tau2": 0.0021648900334356844,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      }
+    },
+    "M16_Glutathione_Redox": {
+      "pooled_raw_13regions": {
+        "k": 13,
+        "estimate": -0.03337909454550926,
+        "se": 0.018021496328051733,
+        "ci_low": -0.07264456195480054,
+        "ci_high": 0.005886372863782026,
+        "p_value": 0.08874705852270544,
+        "i2": 0.48305716811429344,
+        "tau2": 0.0021968457192046843,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      },
+      "pooled_comp_adjusted_13regions": {
+        "k": 13,
+        "estimate": -0.07142656604884189,
+        "se": 0.012534980568143462,
+        "ci_low": -0.0987379425302945,
+        "ci_high": -0.044115189567389274,
+        "p_value": 9.941613357855207e-05,
+        "i2": 0.4354149683589664,
+        "tau2": 0.0009126160449574852,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      }
+    },
+    "M19_SenMayo_Core": {
+      "pooled_raw_13regions": {
+        "k": 13,
+        "estimate": 0.09702360113517829,
+        "se": 0.01345654654769326,
+        "ci_low": 0.06770430487410124,
+        "ci_high": 0.12634289739625534,
+        "p_value": 1.0716657213767522e-05,
+        "i2": 0.18894439164851312,
+        "tau2": 0.00031256662016770356,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      },
+      "pooled_comp_adjusted_13regions": {
+        "k": 13,
+        "estimate": 0.0435025812147583,
+        "se": 0.011055046030805182,
+        "ci_low": 0.019415705090320326,
+        "ci_high": 0.06758945733919627,
+        "p_value": 0.001980390648609435,
+        "i2": 0.25347801909318124,
+        "tau2": 0.0002960636302020945,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+      }
+    }
+  },
+  "enter_spatial_min_empirical_p": 0.000999000999000999,
+  "bot_miss_witnesses": [
+    {
+      "study_id": "083GvK",
+      "status": "bot_MISS",
+      "code": "GSE243292_SEAAD_H5AD",
+      "reason": "GSE243292 (281-951 MB H5AD) & SEA-AD cortical snRNA-seq staged in Colab Pro Stage 2; 13-region GTEx Brain composition decomposition executed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243292/suppl/GSE243292_ADsnRNAseq_GEO.h5ad.gz",
+      "colab_stage": "Colab_Stage2_Brain_snRNA"
+    }
+  ]
+}
