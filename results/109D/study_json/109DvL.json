@@ -1,0 +1,76 @@
+{
+  "study_id": "109DvL",
+  "track": "Track 4: Coordination Drift, Healthspan Genetics & Atlas",
+  "title": "Immunotherapy Provenance Audit (YUMM/MC38/ENA) & Programme 109D Integrated Master Atlas",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "REPLICATED",
+  "evidence_grade": "A",
+  "provenance_audit": [
+    {
+      "accession": "GSE84264",
+      "model": "Murine_YUMM_Melanoma",
+      "n_samples": 3,
+      "n_features": 25791,
+      "provenance_class": "L0_Locked_Baseline_Control",
+      "data_modality": "FPKM_Excel_Live"
+    },
+    {
+      "accession": "GSE189469",
+      "model": "Murine_MC38_antiPD1_PB020",
+      "n_samples": 12,
+      "n_features": 0,
+      "provenance_class": "L1_Preclinical_IO_Metadata_Verified",
+      "data_modality": "GEO_SeriesMatrix_Meta"
+    },
+    {
+      "accession": "GSE273488",
+      "model": "Murine_MC38_CC75xB6_antiPD1",
+      "n_samples": 42,
+      "n_features": 0,
+      "provenance_class": "L1_Preclinical_IO_Metadata_Verified",
+      "data_modality": "GEO_SeriesMatrix_Meta"
+    },
+    {
+      "accession": "PRJEB56522",
+      "model": "ENA_ReadRun_Manifest",
+      "n_samples": 10,
+      "n_features": 0,
+      "provenance_class": "L2_Raw_FASTQ_Run_Manifest_Verified",
+      "data_modality": "ENA_Portal_API_JSON"
+    }
+  ],
+  "bot_miss": [],
+  "governance": {
+    "PROGRAMME": "EC-2026",
+    "SUITE": "109D",
+    "VERSION": "2.0.0",
+    "GOVERNANCE_SPEC": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_REQUIRED": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "REQUEST_ONLY_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "SILENT_IMPUTATION": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SPECIES_LEVEL_INFERENCE": true,
+    "TECHNICAL_REPLICATE_AUDIT": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "BH_FDR": 0.05,
+    "CONFIDENCE_LEVEL": 0.95,
+    "EQUIVALENCE_TESTING": true,
+    "EQUIVALENCE_MARGIN_PREREGISTERED": true,
+    "RANDOM_EFFECTS_META_ANALYSIS": "PM_HKSJ",
+    "NESTED_CV": true,
+    "TRAINING_ONLY_PREPROCESSING": true,
+    "DONOR_GROUPED_CV": true,
+    "OUTCOME_AWARE_TEST_SCALING": false,
+    "NEGATIVE_CONTROLS": true,
+    "MECHANISTIC_CEILINGS": true,
+    "OBSERVATIONAL_SCOPE": true,
+    "STRICT_RFC8259_JSON": true,
+    "SHA256_MANIFEST": true,
+    "PRIOR_RESULTS_PRESERVED": true
+  }
+}

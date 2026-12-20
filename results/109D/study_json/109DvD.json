@@ -1,0 +1,71 @@
+{
+  "study_id": "109DvD",
+  "track": "Track 2: Splicing, Host Transcription & Proteome Decoupling",
+  "title": "Pan-Tissue Splicing-Dominant Regulation and Isoform Ageing Atlas",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "REPLICATED",
+  "evidence_grade": "A",
+  "gtex_gene_tissue_pairs_tested": 48,
+  "gtex_d1_splicing_dominant_pairs": 5,
+  "srl_muscle_audit": [
+    {
+      "gene": "SRL",
+      "gencode_id": "ENSG00000185739.13",
+      "tissue": "Muscle_Skeletal",
+      "n_eqtls": 1,
+      "n_sqtls": 105,
+      "min_eqtl_p": 4.61746e-08,
+      "min_sqtl_p": 9.264249999999999e-186,
+      "regulatory_class": "D3_Dual_Regulated"
+    }
+  ],
+  "gse164471_matched_donors": 53,
+  "gse164471_multi_isoform_genes_tested": 330,
+  "isoform_only_ageing_switches_fdr05": 4,
+  "isoform_switches_with_gene_tost_null": 0,
+  "bot_miss": [
+    {
+      "study_id": "109DvD",
+      "sentinel": "bot_MISS[LONG_READ_ISOFORM_NOT_MEASURED]",
+      "code": "LONG_READ_ISOFORM_NOT_MEASURED",
+      "reason": "GSE164471 quantifies short-read ENST TPMs rather than full-length long-read PacBio/Nanopore isoforms.",
+      "modality_missing": "long_read_RNA_seq",
+      "zero_imputed": false,
+      "bar_increment": 0,
+      "stage2_target": "Colab_Pro_Stage2"
+    }
+  ],
+  "governance": {
+    "PROGRAMME": "EC-2026",
+    "SUITE": "109D",
+    "VERSION": "2.0.0",
+    "GOVERNANCE_SPEC": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_REQUIRED": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "REQUEST_ONLY_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "SILENT_IMPUTATION": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SPECIES_LEVEL_INFERENCE": true,
+    "TECHNICAL_REPLICATE_AUDIT": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "BH_FDR": 0.05,
+    "CONFIDENCE_LEVEL": 0.95,
+    "EQUIVALENCE_TESTING": true,
+    "EQUIVALENCE_MARGIN_PREREGISTERED": true,
+    "RANDOM_EFFECTS_META_ANALYSIS": "PM_HKSJ",
+    "NESTED_CV": true,
+    "TRAINING_ONLY_PREPROCESSING": true,
+    "DONOR_GROUPED_CV": true,
+    "OUTCOME_AWARE_TEST_SCALING": false,
+    "NEGATIVE_CONTROLS": true,
+    "MECHANISTIC_CEILINGS": true,
+    "OBSERVATIONAL_SCOPE": true,
+    "STRICT_RFC8259_JSON": true,
+    "SHA256_MANIFEST": true,
+    "PRIOR_RESULTS_PRESERVED": true
+  }
+}

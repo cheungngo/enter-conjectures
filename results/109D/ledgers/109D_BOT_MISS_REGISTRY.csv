@@ -1,0 +1,12 @@
+study_id,code,modality_missing,reason,stage2_target
+109DvA,RETROGENE_FUNCTION_NOT_ASSAYED,functional_protein_assay,RefSeq gene/pseudogene counts do not measure retrogene protein expression or apoptosis kinetics.,Colab_Pro_Stage2
+109DvA,INSUFFICIENT_INDEPENDENT_LINEAGES,phylogenetic_replicates,Independent mammalian TP53-expansion lineages (Proboscidea) represent 1 clade; phylogenetic PGLS requires >=3 independent events.,Colab_Pro_Stage2
+109DvB,ALT_C_CIRCLE_ASSAY_NOT_MEASURED,C_circle_assay,TCGA WES/RNA proxies ATRX/DAXX alterations but does not directly assay ALT C-circles or telomere length.,Colab_Pro_Stage2
+109DvB,TERT_PROMOTER_STATUS_UNAVAILABLE,noncoding_promoter_WGS,Non-coding TERT promoter mutations (C228T/C250T) are not uniformly captured in TCGA PanCancer Atlas WES.,Colab_Pro_Stage2
+109DvC,VHL_PROMOTER_METHYLATION_UNASSAYED,methylation_450k_promoter,cBioPortal PanCancer Atlas VHL somatic profile does not separate promoter hypermethylation from WT-low-RNA tumors.,Colab_Pro_Stage2
+109DvD,LONG_READ_ISOFORM_NOT_MEASURED,long_read_RNA_seq,GSE164471 quantifies short-read ENST TPMs rather than full-length long-read PacBio/Nanopore isoforms.,Colab_Pro_Stage2
+109DvE,RNA_EDITING_NOT_DIRECTLY_MEASURED,RNA_editing_BAM,"Bulk gene count matrices in GSE112087/GSE72509 measure steady-state mRNA only, not A-to-I editing indices or RNase L cleavage.",Colab_Pro_Stage2
+109DvF,MS_DETECTION_LIMIT_NOT_QUANTIFIED,low_abundance_MS_peptides,Missing TMT peptide intensities in Gygi CCLE are preserved as NaN (zero_imputed=False) rather than imputed as zero.,Colab_Pro_Stage2
+109DvG,bot_MISS[GSE53840_HIV_NEGATIVE_CONTROLS_ABSENT],HIV_negative_450K_controls,"GSE53840 series_matrix contains 120 HIV+ men only (0 HIV- controls); evaluated baseline DNAmAge-Age acceleration, viremic-vs-suppressed contrast, and within-HIV+ leukocyte/CD38 attenuation directly.",Colab_Pro_Stage2
+109DvG,bot_MISS[GSE217633_EPIC_CLOCK_BETAS_EXTERNAL],GSE217633_EPIC_850K_betas,GSE217633 series_matrix contains metadata only (727.6 MB raw preprocessSheet.tsv.gz excluded from fast cache); donor-paired pre-/post-ART clinical & viral suppression manifest verified across all longitudinal pairs.,Colab_Pro_Stage2
+109DvH,bot_MISS[REPEAT_SUBFAMILY_QUANTIFICATION_UNAVAILABLE_IN_GENE_MATRIX],TE_subfamily_counts,"All 3 public fibroblast matrices (GSE268487, GSE262856, GSE63577) quantify RefSeq/Ensembl genes only (0 dedicated TEtools/SQuIRE LINE-1/HERV subfamily rows); raw FASTQ realignment required for TE-subfamily inference.",Colab_Pro_Stage2

@@ -1,0 +1,90 @@
+{
+  "study_id": "109DvE",
+  "track": "Track 2: Splicing, Host Transcription & Proteome Decoupling",
+  "title": "Host RNA-Processing Transcription and Autoimmune Composition Atlas",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "REPLICATED",
+  "evidence_grade": "A",
+  "gse112087_geo_records_vs_matrix_cols": {
+    "geo_records": 120,
+    "matrix_columns": 120,
+    "sle": 31,
+    "healthy": 29
+  },
+  "gse72509_counts": {
+    "sle": 99,
+    "healthy": 18
+  },
+  "pooled_d13_raw": {
+    "k": 2,
+    "estimate": 1.4753516132069926,
+    "se": 0.1992691446061356,
+    "ci_low": -1.0566029358122595,
+    "ci_high": 4.007306162226245,
+    "pvalue": 0.08546816682683797,
+    "i2": 0.0,
+    "tau2": 0.0,
+    "q_pvalue": 0.8302710619582249,
+    "engine": "enter_core.pool_effects(RE_PM_HKSJ)",
+    "status": "OK"
+  },
+  "pooled_d13_composition_adj": {
+    "k": 2,
+    "estimate": 0.9369489002900083,
+    "se": 0.09943400708582284,
+    "ci_low": -0.3264799515062963,
+    "ci_high": 2.200377752086313,
+    "pvalue": 0.06730954194977022,
+    "i2": 0.0,
+    "tau2": 0.0,
+    "q_pvalue": 0.7065122993398321,
+    "engine": "enter_core.pool_effects(RE_PM_HKSJ)",
+    "status": "OK"
+  },
+  "gene_concordance_same_sign_frac": 1.0,
+  "bot_miss": [
+    {
+      "study_id": "109DvE",
+      "sentinel": "bot_MISS[RNA_EDITING_NOT_DIRECTLY_MEASURED]",
+      "code": "RNA_EDITING_NOT_DIRECTLY_MEASURED",
+      "reason": "Bulk gene count matrices in GSE112087/GSE72509 measure steady-state mRNA only, not A-to-I editing indices or RNase L cleavage.",
+      "modality_missing": "RNA_editing_BAM",
+      "zero_imputed": false,
+      "bar_increment": 0,
+      "stage2_target": "Colab_Pro_Stage2"
+    }
+  ],
+  "governance": {
+    "PROGRAMME": "EC-2026",
+    "SUITE": "109D",
+    "VERSION": "2.0.0",
+    "GOVERNANCE_SPEC": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_REQUIRED": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "REQUEST_ONLY_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "SILENT_IMPUTATION": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SPECIES_LEVEL_INFERENCE": true,
+    "TECHNICAL_REPLICATE_AUDIT": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "BH_FDR": 0.05,
+    "CONFIDENCE_LEVEL": 0.95,
+    "EQUIVALENCE_TESTING": true,
+    "EQUIVALENCE_MARGIN_PREREGISTERED": true,
+    "RANDOM_EFFECTS_META_ANALYSIS": "PM_HKSJ",
+    "NESTED_CV": true,
+    "TRAINING_ONLY_PREPROCESSING": true,
+    "DONOR_GROUPED_CV": true,
+    "OUTCOME_AWARE_TEST_SCALING": false,
+    "NEGATIVE_CONTROLS": true,
+    "MECHANISTIC_CEILINGS": true,
+    "OBSERVATIONAL_SCOPE": true,
+    "STRICT_RFC8259_JSON": true,
+    "SHA256_MANIFEST": true,
+    "PRIOR_RESULTS_PRESERVED": true
+  }
+}

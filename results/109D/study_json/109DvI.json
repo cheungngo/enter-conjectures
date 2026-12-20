@@ -1,0 +1,90 @@
+{
+  "study_id": "109DvI",
+  "track": "Track 3: Epigenetics, Senescence & XCI",
+  "title": "X-Chromosome Inactivation Escape Specification Curve & XIST-Sex Collinearity Audit",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "SUPPORTED",
+  "evidence_grade": "A",
+  "n_pan_tumors": 2692,
+  "cohorts_included": [
+    "TCGA-BRCA",
+    "TCGA-COADREAD",
+    "TCGA-KIRC",
+    "TCGA-LUAD"
+  ],
+  "xist_sex_pointbiserial_r": 0.9218963488935876,
+  "xist_sex_pointbiserial_p": 0.0,
+  "i3_collinearity_vifs": {
+    "XCI_escape_z": 1.198201104407697,
+    "female": 6.727479183346883,
+    "XIST_z": 7.11090262797641
+  },
+  "spec_curve_beta_min": 0.09382520198446129,
+  "spec_curve_beta_max": 0.14412154143653244,
+  "spec_curve_beta_median": 0.12722941485634728,
+  "n_specs_significant_p005": 9,
+  "n_specs_tost_equivalent_010": 0,
+  "sex_stratified_summary": [
+    {
+      "cohort": "TCGA-KIRC",
+      "n_female": 185,
+      "n_male": 325,
+      "xci_escape_female_vs_male_g": 1.3844062509536363,
+      "xci_escape_p": 1.832739765213666e-40,
+      "d13_female_vs_male_g": -0.017082666486482576,
+      "d13_p": 0.8493415019919306
+    },
+    {
+      "cohort": "TCGA-LUAD",
+      "n_female": 274,
+      "n_male": 236,
+      "xci_escape_female_vs_male_g": 1.089419096336913,
+      "xci_escape_p": 1.638611291386273e-30,
+      "d13_female_vs_male_g": 0.18559991299647396,
+      "d13_p": 0.037397594170020095
+    },
+    {
+      "cohort": "TCGA-COADREAD",
+      "n_female": 279,
+      "n_male": 311,
+      "xci_escape_female_vs_male_g": 0.9633153927584992,
+      "xci_escape_p": 1.6213079987193196e-28,
+      "d13_female_vs_male_g": -0.1759678317410443,
+      "d13_p": 0.03321594496445312
+    }
+  ],
+  "bot_miss": [],
+  "governance": {
+    "PROGRAMME": "EC-2026",
+    "SUITE": "109D",
+    "VERSION": "2.0.0",
+    "GOVERNANCE_SPEC": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_REQUIRED": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "REQUEST_ONLY_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "SILENT_IMPUTATION": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SPECIES_LEVEL_INFERENCE": true,
+    "TECHNICAL_REPLICATE_AUDIT": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "BH_FDR": 0.05,
+    "CONFIDENCE_LEVEL": 0.95,
+    "EQUIVALENCE_TESTING": true,
+    "EQUIVALENCE_MARGIN_PREREGISTERED": true,
+    "RANDOM_EFFECTS_META_ANALYSIS": "PM_HKSJ",
+    "NESTED_CV": true,
+    "TRAINING_ONLY_PREPROCESSING": true,
+    "DONOR_GROUPED_CV": true,
+    "OUTCOME_AWARE_TEST_SCALING": false,
+    "NEGATIVE_CONTROLS": true,
+    "MECHANISTIC_CEILINGS": true,
+    "OBSERVATIONAL_SCOPE": true,
+    "STRICT_RFC8259_JSON": true,
+    "SHA256_MANIFEST": true,
+    "PRIOR_RESULTS_PRESERVED": true
+  }
+}

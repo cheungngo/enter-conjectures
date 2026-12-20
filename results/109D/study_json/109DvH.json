@@ -1,0 +1,178 @@
+{
+  "study_id": "109DvH",
+  "track": "Track 3: Epigenetics, Senescence & XCI",
+  "title": "Senescence vs. Quiescence 3-Contrast Algebra & Retrotransposon Feature-Coverage Audit",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "SUPPORTED",
+  "evidence_grade": "A",
+  "gse268487_3contrast_algebra": {
+    "n_common_genes": 59486,
+    "spearman_SP_vs_QP_logFC": 0.5827923207531034,
+    "spearman_SP_vs_QP_p": 0.0,
+    "H_class_counts": {
+      "H7_Null_or_Subthreshold": 49831,
+      "H6_Shared_Arrest_Up": 2495,
+      "H3_Quiescence_Specific_Up": 2421,
+      "H2_Shared_Arrest_Down": 2253,
+      "H1_Senescence_Specific_Up": 1323,
+      "H4_Senescence_Specific_Down": 1163
+    }
+  },
+  "gse262856_mrc5_summary": {
+    "n_genes": 19514,
+    "n_samples": 21,
+    "n_contrasts": 18
+  },
+  "gse63577_5strain_pooled": {
+    "strains_detected": [
+      "BJ",
+      "IMR90",
+      "WI_38"
+    ],
+    "pooled_modules_pm_hksj": {
+      "D21": {
+        "k": 3,
+        "estimate": -19.98041229963508,
+        "se": 15.797227351094131,
+        "ci_low": -87.9503956834508,
+        "ci_high": 47.98957108418064,
+        "pvalue": 0.3333643880353294,
+        "i2": 0.8988760362774163,
+        "tau2": 673.1303709774807,
+        "q_pvalue": 5.073711413069396e-05,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)",
+        "status": "OK"
+      },
+      "D05": {
+        "k": 3,
+        "estimate": -8.2991691847211,
+        "se": 4.1509746472074855,
+        "ci_low": -26.15937158142787,
+        "ci_high": 9.561033211985668,
+        "pvalue": 0.1835945908491322,
+        "i2": 0.8811571427699338,
+        "tau2": 42.413655715265016,
+        "q_pvalue": 0.0002216362824109755,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)",
+        "status": "OK"
+      },
+      "D03": {
+        "k": 3,
+        "estimate": -6.239314998391266,
+        "se": 3.065033604561146,
+        "ci_low": -19.427090203666687,
+        "ci_high": 6.948460206884154,
+        "pvalue": 0.17873824282154793,
+        "i2": 0.8678819755662577,
+        "tau2": 22.70680018765658,
+        "q_pvalue": 0.0005162135836037019,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)",
+        "status": "OK"
+      },
+      "D09": {
+        "k": 3,
+        "estimate": -3.643635371330034,
+        "se": 1.5200001265897243,
+        "ci_low": -10.183668065139791,
+        "ci_high": 2.896397322479724,
+        "pvalue": 0.13871625161627693,
+        "i2": 0.748108263136177,
+        "tau2": 4.773127863758924,
+        "q_pvalue": 0.018874197055164705,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)",
+        "status": "OK"
+      },
+      "D13": {
+        "k": 3,
+        "estimate": 2.125898749287163,
+        "se": 1.46361252640199,
+        "ci_low": -4.171517682653825,
+        "ci_high": 8.423315181228151,
+        "pvalue": 0.28351308513595946,
+        "i2": 0.6788157308667448,
+        "tau2": 5.026170820063918,
+        "q_pvalue": 0.04444612423521316,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)",
+        "status": "OK"
+      },
+      "D17": {
+        "k": 3,
+        "estimate": -4.7885260027200705,
+        "se": 5.364012666937752,
+        "ci_low": -27.868009746244468,
+        "ci_high": 18.29095774080433,
+        "pvalue": 0.46620967715130246,
+        "i2": 0.8517216796499214,
+        "tau2": 78.94495858480066,
+        "q_pvalue": 0.001177838575534826,
+        "engine": "enter_core.pool_effects(RE_PM_HKSJ)",
+        "status": "OK"
+      }
+    }
+  },
+  "repeat_feature_audit": [
+    {
+      "cohort": "GSE268487",
+      "n_features": 59486,
+      "n_repeat_subfamily_features": 0,
+      "status": "GENE_MATRIX_ONLY"
+    },
+    {
+      "cohort": "GSE262856",
+      "n_features": 19514,
+      "n_repeat_subfamily_features": 9,
+      "status": "GENE_MATRIX_ONLY"
+    },
+    {
+      "cohort": "GSE63577",
+      "n_features": 47966,
+      "n_repeat_subfamily_features": 9,
+      "status": "GENE_MATRIX_ONLY"
+    }
+  ],
+  "bot_miss": [
+    {
+      "study_id": "109DvH",
+      "sentinel": "bot_MISS[bot_MISS[REPEAT_SUBFAMILY_QUANTIFICATION_UNAVAILABLE_IN_GENE_MATRIX]]",
+      "code": "bot_MISS[REPEAT_SUBFAMILY_QUANTIFICATION_UNAVAILABLE_IN_GENE_MATRIX]",
+      "reason": "All 3 public fibroblast matrices (GSE268487, GSE262856, GSE63577) quantify RefSeq/Ensembl genes only (0 dedicated TEtools/SQuIRE LINE-1/HERV subfamily rows); raw FASTQ realignment required for TE-subfamily inference.",
+      "modality_missing": "TE_subfamily_counts",
+      "zero_imputed": false,
+      "bar_increment": 0,
+      "stage2_target": "Colab_Pro_Stage2"
+    }
+  ],
+  "governance": {
+    "PROGRAMME": "EC-2026",
+    "SUITE": "109D",
+    "VERSION": "2.0.0",
+    "GOVERNANCE_SPEC": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_REQUIRED": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "REQUEST_ONLY_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "SILENT_IMPUTATION": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SPECIES_LEVEL_INFERENCE": true,
+    "TECHNICAL_REPLICATE_AUDIT": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "BH_FDR": 0.05,
+    "CONFIDENCE_LEVEL": 0.95,
+    "EQUIVALENCE_TESTING": true,
+    "EQUIVALENCE_MARGIN_PREREGISTERED": true,
+    "RANDOM_EFFECTS_META_ANALYSIS": "PM_HKSJ",
+    "NESTED_CV": true,
+    "TRAINING_ONLY_PREPROCESSING": true,
+    "DONOR_GROUPED_CV": true,
+    "OUTCOME_AWARE_TEST_SCALING": false,
+    "NEGATIVE_CONTROLS": true,
+    "MECHANISTIC_CEILINGS": true,
+    "OBSERVATIONAL_SCOPE": true,
+    "STRICT_RFC8259_JSON": true,
+    "SHA256_MANIFEST": true,
+    "PRIOR_RESULTS_PRESERVED": true
+  }
+}

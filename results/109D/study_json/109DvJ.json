@@ -1,0 +1,164 @@
+{
+  "study_id": "109DvJ",
+  "track": "Track 4: Coordination Drift, Healthspan Genetics & Atlas",
+  "title": "Age-Associated Transcriptomic Coordination Drift (Arm J1) & Leakage-Free Nested CV (Arm J2)",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "SUPPORTED",
+  "evidence_grade": "A",
+  "n_cohorts_evaluated": 3,
+  "arm_j1_coordination_summary": [
+    {
+      "cohort": "GSE164471_SkeletalMuscle",
+      "age_cutoff": 52.0,
+      "n_old": 29,
+      "n_young": 24,
+      "old_lambda1_frac": 0.5330522892445019,
+      "young_lambda1_frac": 0.5687403603261603,
+      "delta_lambda1_frac": -0.03568807108165839,
+      "old_mean_abs_r": 0.44641358285508115,
+      "young_mean_abs_r": 0.5056156118265865,
+      "delta_mean_abs_r": -0.059202028971505394,
+      "frob_drift": 1.3132862294875525,
+      "n_perm": 500,
+      "perm_p_frob": 1.0
+    },
+    {
+      "cohort": "GSE113957_DermalFibroblasts",
+      "age_cutoff": 43.5,
+      "n_old": 22,
+      "n_young": 22,
+      "old_lambda1_frac": 0.49553217841972413,
+      "young_lambda1_frac": 0.4859113710425097,
+      "delta_lambda1_frac": 0.009620807377214435,
+      "old_mean_abs_r": 0.37603115519116315,
+      "young_mean_abs_r": 0.39174318225544447,
+      "delta_mean_abs_r": -0.01571202706428132,
+      "frob_drift": 2.0769925471110193,
+      "n_perm": 500,
+      "perm_p_frob": 0.281437125748503
+    },
+    {
+      "cohort": "GSE167186_MuscleSarcopenia",
+      "age_cutoff": 65.0,
+      "n_old": 53,
+      "n_young": 19,
+      "old_lambda1_frac": 0.4776656995762231,
+      "young_lambda1_frac": 0.3675513988673363,
+      "delta_lambda1_frac": 0.11011430070888684,
+      "old_mean_abs_r": 0.3958901170818357,
+      "young_mean_abs_r": 0.28484607000811357,
+      "delta_mean_abs_r": 0.11104404707372212,
+      "frob_drift": 2.916289714996389,
+      "n_perm": 500,
+      "perm_p_frob": 0.013972055888223553
+    }
+  ],
+  "arm_j2_cv_summary": [
+    {
+      "cohort": "GSE164471_SkeletalMuscle",
+      "model": "J_means_only",
+      "n": 53,
+      "auroc": 0.7298850574712643,
+      "auprc": 0.7440966711833714,
+      "brier": 0.2201762745075103
+    },
+    {
+      "cohort": "GSE164471_SkeletalMuscle",
+      "model": "J_frozen_cov_deviation_only",
+      "n": 53,
+      "auroc": 0.6882183908045977,
+      "auprc": 0.691078251871382,
+      "brier": 0.23054396523153434
+    },
+    {
+      "cohort": "GSE164471_SkeletalMuscle",
+      "model": "J_combined_means_plus_covdev",
+      "n": 53,
+      "auroc": 0.721264367816092,
+      "auprc": 0.7239663786484426,
+      "brier": 0.21031582408012386
+    },
+    {
+      "cohort": "GSE113957_DermalFibroblasts",
+      "model": "J_means_only",
+      "n": 44,
+      "auroc": 0.4607438016528925,
+      "auprc": 0.49417290644344436,
+      "brier": 0.31662361639388065
+    },
+    {
+      "cohort": "GSE113957_DermalFibroblasts",
+      "model": "J_frozen_cov_deviation_only",
+      "n": 44,
+      "auroc": 0.4834710743801653,
+      "auprc": 0.5056930118446568,
+      "brier": 0.2830526332184102
+    },
+    {
+      "cohort": "GSE113957_DermalFibroblasts",
+      "model": "J_combined_means_plus_covdev",
+      "n": 44,
+      "auroc": 0.4524793388429752,
+      "auprc": 0.49431413724281253,
+      "brier": 0.3227724121401072
+    },
+    {
+      "cohort": "GSE167186_MuscleSarcopenia",
+      "model": "J_means_only",
+      "n": 72,
+      "auroc": 0.8003972194637536,
+      "auprc": 0.9202339408791547,
+      "brier": 0.15305816417795226
+    },
+    {
+      "cohort": "GSE167186_MuscleSarcopenia",
+      "model": "J_frozen_cov_deviation_only",
+      "n": 72,
+      "auroc": 0.7209533267130088,
+      "auprc": 0.8642191372036226,
+      "brier": 0.17891286391220734
+    },
+    {
+      "cohort": "GSE167186_MuscleSarcopenia",
+      "model": "J_combined_means_plus_covdev",
+      "n": 72,
+      "auroc": 0.7735849056603773,
+      "auprc": 0.8976154669661429,
+      "brier": 0.17110045784873718
+    }
+  ],
+  "bot_miss": [],
+  "governance": {
+    "PROGRAMME": "EC-2026",
+    "SUITE": "109D",
+    "VERSION": "2.0.0",
+    "GOVERNANCE_SPEC": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_REQUIRED": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "REQUEST_ONLY_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "SILENT_IMPUTATION": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SPECIES_LEVEL_INFERENCE": true,
+    "TECHNICAL_REPLICATE_AUDIT": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "BH_FDR": 0.05,
+    "CONFIDENCE_LEVEL": 0.95,
+    "EQUIVALENCE_TESTING": true,
+    "EQUIVALENCE_MARGIN_PREREGISTERED": true,
+    "RANDOM_EFFECTS_META_ANALYSIS": "PM_HKSJ",
+    "NESTED_CV": true,
+    "TRAINING_ONLY_PREPROCESSING": true,
+    "DONOR_GROUPED_CV": true,
+    "OUTCOME_AWARE_TEST_SCALING": false,
+    "NEGATIVE_CONTROLS": true,
+    "MECHANISTIC_CEILINGS": true,
+    "OBSERVATIONAL_SCOPE": true,
+    "STRICT_RFC8259_JSON": true,
+    "SHA256_MANIFEST": true,
+    "PRIOR_RESULTS_PRESERVED": true
+  }
+}
