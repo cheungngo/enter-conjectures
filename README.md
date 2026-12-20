@@ -1,4 +1,103 @@
-# Programme EC-2026 (`cheungngo/enter-conjectures`) — v8.0.0
+# Programme EC-2026 (`cheungngo/enter-conjectures`) — v9.0.0
+
+> **Molecular Resilience Atlas 9.0 — 239 studies across 10 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`, `083D`, `ENTERGENO`, plus 59 `CROSSWALK_ENTERGENO` `-entergeno` studies powered by `enter-genomics v0.6.0`)**  
+> **Governance**: ENTER-SIS 4.2 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `BAR_INCREMENT=0` · `bot_MISS != 0.0` · `PRIOR_STUDIES_PRESERVED=180`)  
+> **Release**: `v9.0.0` (upgraded from `v8.0.0` / 180 studies across 9 suites; preserves all **146 legacy studies** and **34 v8 `-entergeno` studies** untouched while adding **59 new `-entergeno` crosswalk studies** [37 newly upgraded existing studies + 22 new `EGC-S01`–`EGC-S22` studies] powered by **`enter-genomics v0.6.0`** [`ALG-01`–`ALG-10`, `ALG-11` / `ALG-mvldsc-cfa-residual`, `ALG-12` / `ALG-lincs-dual-backfire`], fixes the legacy README architecture-table counts [`108B`: 12, `108Cv`: 20, `108Dv`: 20; exact sum = 146], and ships 4 300-DPI figures, [`docs/AUDIT_crosswalk_entergeno_v9.md`](docs/AUDIT_crosswalk_entergeno_v9.md), `integration/enter_ec.lock.json`, strict RFC 8259 JSON, and full SHA-256 provenance)
+
+## What's New in v9.0.0 — Suite `CROSSWALK_ENTERGENO` (59 `-entergeno` Studies via `enter-genomics v0.6.0`)
+
+All **180 prior studies** (`146` legacy + `34` v8 `-entergeno`) are preserved unmodified. Every newly upgraded or added study is stored under `results/crosswalk_entergeno/<study_id>/` with strict RFC 8259 JSON (`allow_nan=False`), SHA-256 verification (`results/crosswalk_entergeno/SHA256_MANIFEST_crosswalk_entergeno.json`), and pinned dependency lock (`integration/enter_ec.lock.json` → `enter-genomics==0.6.0`, `enter-conjectures==9.0.0`).
+
+### 37 Newly Upgraded Existing Studies (`-entergeno`)
+
+| Upgraded Study | Legacy | Suite | `enter-genomics v0.6.0` Algorithms | Status |
+| :--- | :--- | :---: | :--- | :--- |
+| `108CvS-entergeno` | `108CvS` | 108Cv | ALG-07, ALG-02 | `CERTIFIED` |
+| `108CvT-entergeno` | `108CvT` | 108Cv | ALG-06, ALG-03 | `TENSION_PRESERVED` |
+| `108DvH-entergeno` | `108DvH` | 108Dv | ALG-09, ALG-02 | `CERTIFIED` |
+| `108DvQ-entergeno` | `108DvQ` | 108Dv | ALG-02, ALG-10 | `CERTIFIED` |
+| `108DvS-entergeno` | `108DvS` | 108Dv | ALG-07, ALG-02 | `CERTIFIED` |
+| `108DvT-entergeno` | `108DvT` | 108Dv | ALG-06, ALG-09 | `TENSION_PRESERVED` |
+| `108EvA-entergeno` | `108EvA` | 108Ev | ALG-03, ALG-10 | `CERTIFIED` |
+| `108EvD-entergeno` | `108EvD` | 108Ev | ALG-05, ALG-02 | `CERTIFIED` |
+| `108EvG-entergeno` | `108EvG` | 108Ev | ALG-08, ALG-02 | `SIGNIFICANT_SHIFT` |
+| `108EvT-entergeno` | `108EvT` | 108Ev | ALG-06, ALG-09 | `MULTI_MODAL_CONCORDANT_CAPPED` |
+| `108HvA-entergeno` | `108HvA` | 108Hv | ALG-09, ALG-02 | `CERTIFIED` |
+| `108HvG-entergeno` | `108HvG` | 108Hv | ALG-08, ALG-02 | `EQUIVALENT_TO_NULL` |
+| `108HvH-entergeno` | `108HvH` | 108Hv | ALG-04, ALG-01 | `TENSION_RECORDED` |
+| `108HvJ-entergeno` | `108HvJ` | 108Hv | ALG-05, ALG-03 | `CERTIFIED` |
+| `108HvK-entergeno` | `108HvK` | 108Hv | ALG-09, ALG-03 | `CERTIFIED` |
+| `108HvN-entergeno` | `108HvN` | 108Hv | ALG-03, ALG-02 | `CERTIFIED` |
+| `108HvO-entergeno` | `108HvO` | 108Hv | ALG-04, ALG-06 | `MULTI_MODAL_CONCORDANT_CAPPED` |
+| `108HvP-entergeno` | `108HvP` | 108Hv | ALG-08, ALG-10 | `SIGNIFICANT_SHIFT` |
+| `108HvQ-entergeno` | `108HvQ` | 108Hv | ALG-07, ALG-02 | `CERTIFIED` |
+| `108HvR-entergeno` | `108HvR` | 108Hv | ALG-09, ALG-06 | `MULTI_MODAL_CONCORDANT_CAPPED` |
+| `108HvS-entergeno` | `108HvS` | 108Hv | ALG-05, ALG-02 | `CERTIFIED` |
+| `108HvT-entergeno` | `108HvT` | 108Hv | ALG-06, ALG-10 | `MULTI_MODAL_CONCORDANT_CAPPED` |
+| `108HvU-entergeno` | `108HvU` | 108Hv | ALG-08, ALG-06 | `MULTI_MODAL_CONCORDANT_CAPPED` |
+| `108HvW-entergeno` | `108HvW` | 108Hv | ALG-04, ALG-02 | `TENSION_RECORDED` |
+| `108HvY-entergeno` | `108HvY` | 108Hv | ALG-06, ALG-09 | `MULTI_MODAL_CONCORDANT_CAPPED` |
+| `108GvA-entergeno` | `108GvA` | 108G | ALG-05, ALG-09 | `CERTIFIED` |
+| `108GvH-entergeno` | `108GvH` | 108G | ALG-08, ALG-02 | `EQUIVALENT_TO_NULL` |
+| `108GvI-entergeno` | `108GvI` | 108G | ALG-01, ALG-04 | `TENSION_RECORDED` |
+| `108GvN-entergeno` | `108GvN` | 108G | ALG-09, ALG-03 | `CERTIFIED` |
+| `108GvR-entergeno` | `108GvR` | 108G | ALG-07, ALG-06 | `MULTI_MODAL_CONCORDANT_CAPPED` |
+| `083DvA-entergeno` | `083DvA` | 083D | ALG-01, ALG-04 | `TENSION_RECORDED` |
+| `083DvC-entergeno` | `083DvC` | 083D | ALG-04, ALG-10 | `TENSION_RECORDED` |
+| `083DvD-entergeno` | `083DvD` | 083D | ALG-05, ALG-02 | `CERTIFIED` |
+| `083DvE-entergeno` | `083DvE` | 083D | ALG-12, ALG-02 | `DUAL_BACKFIRE_GUARDED` |
+| `083DvF-entergeno` | `083DvF` | 083D | ALG-09, ALG-03 | `CERTIFIED` |
+| `083DvG-entergeno` | `083DvG` | 083D | ALG-06, ALG-10 | `MULTI_MODAL_CONCORDANT_CAPPED` |
+| `083DvH-entergeno` | `083DvH` | 083D | ALG-11, ALG-02 | `CERTIFIED` |
+
+### 22 New Crosswalk Studies (`EGC-S01-entergeno` – `EGC-S22-faers-trueps-entergeno`)
+
+| Crosswalk Study | Spec ID | `enter-genomics v0.6.0` Algorithms | Status | Outcome |
+| :--- | :--- | :--- | :--- | :--- |
+| `EGC-S01-entergeno` | `EGC-S01` | ALG-01, ALG-10 | `CERTIFIED` | ALG-10 public-only guard: 4/4 verified public sources. |
+| `EGC-S02-entergeno` | `EGC-S02` | ALG-02 | `CERTIFIED` | ALG-02 bot_MISS<->Lifted bridge: 4 observed, 1 lifted missing, RFC8259=True. |
+| `EGC-S03-entergeno` | `EGC-S03` | ALG-03 | `CERTIFIED` | ALG-03 annotations: 5 modules (CCT negative control present=True), n_bg=45. |
+| `EGC-S04-entergeno` | `EGC-S04` | ALG-04 | `TENSION_RECORDED` | ALG-04 coloc classifier: CONCORDANT=2, DISCORDANT=1, MISSING=1. |
+| `EGC-S05-entergeno` | `EGC-S05` | ALG-05 | `CERTIFIED` | ALG-05 donor-safe pseudobulk: n_donors=10, p_min_floor=0.001953, GSM_fallback_refused=True. |
+| `EGC-S06-entergeno` | `EGC-S06` | ALG-06 | `TENSION_PRESERVED` | ALG-06 8-axis adjudication: verdict=TENSION_PRESERVED, grade=PROVISIONAL (support=3, conflict=1, missing=1). |
+| `EGC-S07-entergeno` | `EGC-S07` | ALG-07 | `CERTIFIED` | ALG-07 leakage-free nested-CV + zero-shot transport: ext R2=0.16839, MAE=1.283123, AUROC=0.798611. |
+| `EGC-S08-entergeno` | `EGC-S08` | ALG-08 | `EQUIVALENT_TO_NULL` | ALG-08 TOST battery: EQUIVALENT_TO_NULL (mean_diff=0.004, p_two=0.3434364, p_tost=0.0). |
+| `EGC-S09-entergeno` | `EGC-S09` | ALG-09 | `CERTIFIED` | ALG-09 cross-modal concordance: valid_pairs=3/3, meta_rho=0.994439. |
+| `EGC-S10-entergeno` | `EGC-S10` | ALG-10 | `CERTIFIED` | ALG-10 public-only guard: 4/4 verified public sources. |
+| `EGC-S11-entergeno` | `EGC-S11` | ALG-11 | `CERTIFIED` | ALG-11 CFA/Cholesky: Prop_DP=0.586, Prop_DI=0.414, CFI=1.000, SRMR=0.005 (BAR_INCREMENT=0). |
+| `EGC-S12-entergeno` | `EGC-S12` | ALG-12 | `DUAL_BACKFIRE_GUARDED` | ALG-12 LINCS NNLS: 13/17 guarded dual-backfire rows, 1 lifted missing, claim_ceiling=COMPUTATIONAL_SIGNATURE_ONLY. |
+| `EGC-S13-entergeno` | `EGC-S13` | ALG-03, ALG-05 | `CERTIFIED` | ALG-05 donor-safe pseudobulk: n_donors=10, p_min_floor=0.001953, GSM_fallback_refused=True. |
+| `EGC-S14-entergeno` | `EGC-S14` | ALG-04, ALG-06 | `MULTI_MODAL_CONCORDANT_CAPPED` | ALG-06 8-axis adjudication: verdict=MULTI_MODAL_CONCORDANT_CAPPED, grade=PROVISIONAL (support=4, conflict=0, missing=1). |
+| `EGC-S15-entergeno` | `EGC-S15` | ALG-07, ALG-09 | `CERTIFIED` | ALG-07 leakage-free nested-CV + zero-shot transport: ext R2=0.787573, MAE=0.774485, AUROC=0.9375. |
+| `EGC-S16-entergeno` | `EGC-S16` | ALG-08, ALG-06 | `MULTI_MODAL_CONCORDANT_CAPPED` | ALG-06 8-axis adjudication: verdict=MULTI_MODAL_CONCORDANT_CAPPED, grade=PROVISIONAL (support=4, conflict=0, missing=1). |
+| `EGC-S17-entergeno` | `EGC-S17` | ALG-01, ALG-02 | `CERTIFIED` | ALG-01 Tabix range slicer: 3->2 merged ranges, fabricated_rows=0. |
+| `EGC-S18-entergeno` | `EGC-S18` | ALG-03, ALG-06 | `PARTIAL_EVIDENCE_CAPPED` | ALG-06 8-axis adjudication: verdict=PARTIAL_EVIDENCE_CAPPED, grade=PROVISIONAL (support=2, conflict=0, missing=1). |
+| `EGC-S19-entergeno` | `EGC-S19` | ALG-11, ALG-06 | `CERTIFIED` | ALG-11 CFA/Cholesky: Prop_DP=0.586, Prop_DI=0.414, CFI=1.000, SRMR=0.005 (BAR_INCREMENT=0). |
+| `EGC-S20-entergeno` | `EGC-S20` | ALG-12, ALG-10 | `DUAL_BACKFIRE_GUARDED` | ALG-12 LINCS NNLS: 13/17 guarded dual-backfire rows, 1 lifted missing, claim_ceiling=COMPUTATIONAL_SIGNATURE_ONLY. |
+| `EGC-S21-gtex-oxphos-gsh-entergeno` | `EGC-S-gtex-oxphos-gsh` | ALG-09, ALG-03, ALG-02 | `CERTIFIED` | ALG-09 cross-modal concordance: valid_pairs=3/3, meta_rho=0.994439. |
+| `EGC-S22-faers-trueps-entergeno` | `EGC-S-faers-trueps` | ALG-06, ALG-10, ALG-02 | `MULTI_MODAL_CONCORDANT_CAPPED` | ALG-06 8-axis adjudication: verdict=MULTI_MODAL_CONCORDANT_CAPPED, grade=PROVISIONAL (support=5, conflict=0, missing=0). |
+
+### Suite `CROSSWALK_ENTERGENO` Publication Figures (300 DPI)
+
+![Crosswalk 59-Study Algorithm Matrix](results/crosswalk_entergeno/figures/Fig_CW01_Crosswalk_59Study_Algorithm_Matrix.png)
+
+![083DvH CFA/Cholesky and 083DvE LINCS Dual-Backfire](results/crosswalk_entergeno/figures/Fig_CW02_083DvH_CFA_Cholesky_and_LINCS_Backfire.png)
+
+![Clock Transport, TOST Equivalence & Cross-Modal Concordance](results/crosswalk_entergeno/figures/Fig_CW03_ClockTransport_TOST_and_CrossModal.png)
+
+![Atlas v9 Growth and Eight-Axis Verdicts](results/crosswalk_entergeno/figures/Fig_CW04_Atlas_v9_EightAxis_and_Suite_Growth.png)
+
+### Running Suite `CROSSWALK_ENTERGENO`
+
+```bash
+python3 studies/crosswalk_entergeno_run_suite.py
+```
+
+See also the portable notebook [`notebooks/Programme_EC2026_Crosswalk_entergeno_Upgrades.ipynb`](notebooks/Programme_EC2026_Crosswalk_entergeno_Upgrades.ipynb) and audit report [`docs/AUDIT_crosswalk_entergeno_v9.md`](docs/AUDIT_crosswalk_entergeno_v9.md).
+
+## Prior Release Documentation — v8.0.0 & Legacy Suites (180 Studies Preserved Untouched)
+
+### Programme EC-2026 (`cheungngo/enter-conjectures`) — v8.0.0
 
 > **Molecular Resilience Atlas 8.0 — 180 studies across 9 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`, `083D`, plus 34 `-entergeno` upgrades powered by `enter-genomics v0.5.0`)**  
 > **Governance**: ENTER-SIS 4.2 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `BAR_INCREMENT=0` · `bot_MISS != 0.0` · `LEGACY_STUDIES_PRESERVED=146`)  
@@ -84,9 +183,9 @@ See also the portable notebook [`notebooks/Programme_EC2026_entergeno_Upgrades.i
 
 | Suite | Studies | Scope & Primary Empirical Focus | Notebook / Runner |
 | :--- | :---: | :--- | :--- |
-| **108B** (`108BvA`–`108BvL`) | 15 | Core Claude Conjecture stress-tests (SRL, BRCA1, polyamines, NAD+, CCT, TPE-OLD) | `notebooks/108BvA_vL_enter_conjectures_v2.ipynb` |
-| **108Cv** (`108CvA`–`108CvN`) | 14 | Centenarian epigenomics, EPICv2 DNAm, multi-cohort replication | `notebooks/Programme_108Cv_20Studies.ipynb` |
-| **108Dv** (`108DvA`–`108DvW`) | 23 | GTEx v8 49-tissue atlas, centenarian remediation (`108DvQ`), zero-shot clock audit (`108DvS`) | `notebooks/Programme_108Dv_20Studies.ipynb` |
+| **108B** (`108BvA`–`108BvL`) | 12 | Core Claude Conjecture stress-tests (SRL, BRCA1, polyamines, NAD+, CCT, TPE-OLD) | `notebooks/108BvA_vL_enter_conjectures_v2.ipynb` |
+| **108Cv** (`108CvA`–`108CvT`) | 20 | Centenarian epigenomics, EPICv2 DNAm, multi-cohort replication | `notebooks/Programme_108Cv_20Studies.ipynb` |
+| **108Dv** (`108DvA`–`108DvT`) | 20 | GTEx v8 49-tissue atlas, centenarian remediation (`108DvQ`), zero-shot clock audit (`108DvS`) | `notebooks/Programme_108Dv_20Studies.ipynb` |
 | **108F** (`108FvA`–`108FvT`) | 20 | Mechanistic follow-up, drug-target prioritization, Molecular Resilience Atlas 3.2 | `notebooks/Programme_108F_20Studies.ipynb` |
 | **108Ev** (`108EvA`–`108EvT`) | 20 | 23 live GEO cohorts, 70,394-nuclei snRNA-seq (`GSE167186`), 3D Hi-C (`GSE133292`), Atlas 4.0 | `notebooks/Programme_108Ev_20Studies.ipynb` |
 | **108Hv** (`108HvA`–`108HvZ`) | 26 | Muscle proteomics (`PXD011967`/`PXD021652`), SRL isoforms, sex×age, MASTERS/MILES metformin TOST, 5-ancestry sarcopenia meta, Ribo-seq hypusine KO, 25 kb Hi-C CALDER2, Open Targets v4 drug map, Atlas 5.0 | `notebooks/Programme_108Hv_26Studies.ipynb` |
@@ -144,9 +243,9 @@ python3 studies/083D_run_suite.py test
 
 | Suite | Studies | Scope & Primary Empirical Focus | Notebook / Runner |
 | :--- | :---: | :--- | :--- |
-| **108B** (`108BvA`–`108BvL`) | 15 | Core Claude Conjecture stress-tests (SRL, BRCA1, polyamines, NAD+, CCT, TPE-OLD) | `notebooks/108BvA_vL_enter_conjectures_v2.ipynb` |
-| **108Cv** (`108CvA`–`108CvN`) | 14 | Centenarian epigenomics, EPICv2 DNAm, multi-cohort replication | `notebooks/Programme_108Cv_20Studies.ipynb` |
-| **108Dv** (`108DvA`–`108DvW`) | 23 | GTEx v8 49-tissue atlas, centenarian remediation (`108DvQ`), zero-shot clock audit (`108DvS`) | `notebooks/Programme_108Dv_20Studies.ipynb` |
+| **108B** (`108BvA`–`108BvL`) | 12 | Core Claude Conjecture stress-tests (SRL, BRCA1, polyamines, NAD+, CCT, TPE-OLD) | `notebooks/108BvA_vL_enter_conjectures_v2.ipynb` |
+| **108Cv** (`108CvA`–`108CvT`) | 20 | Centenarian epigenomics, EPICv2 DNAm, multi-cohort replication | `notebooks/Programme_108Cv_20Studies.ipynb` |
+| **108Dv** (`108DvA`–`108DvT`) | 20 | GTEx v8 49-tissue atlas, centenarian remediation (`108DvQ`), zero-shot clock audit (`108DvS`) | `notebooks/Programme_108Dv_20Studies.ipynb` |
 | **108F** (`108FvA`–`108FvT`) | 20 | Mechanistic follow-up, drug-target prioritization, Molecular Resilience Atlas 3.2 | `notebooks/Programme_108F_20Studies.ipynb` |
 | **108Ev** (`108EvA`–`108EvT`) | 20 | 23 live GEO cohorts, 70,394-nuclei snRNA-seq (`GSE167186`), 3D Hi-C (`GSE133292`), Atlas 4.0 | `notebooks/Programme_108Ev_20Studies.ipynb` |
 | **108Hv** (`108HvA`–`108HvZ`) | 26 | Muscle proteomics (`PXD011967`/`PXD021652`), SRL isoforms, sex×age, MASTERS/MILES metformin TOST, 5-ancestry sarcopenia meta, Ribo-seq hypusine KO (`GSE132007/08`), 25 kb Hi-C CALDER2 (`GSE268486`), platform-robust clocks, Open Targets v4 drug map, Atlas 5.0 | `notebooks/Programme_108Hv_26Studies.ipynb` |
@@ -216,9 +315,9 @@ python3 studies/108G_run_suite.py
 
 | Suite | Studies | Scope & Primary Empirical Focus | Notebook / Runner |
 | :--- | :---: | :--- | :--- |
-| **108B** (`108BvA`–`108BvL`) | 15 | Core Claude Conjecture stress-tests (SRL, BRCA1, polyamines, NAD+, CCT, TPE-OLD) | `notebooks/108BvA_vL_enter_conjectures_v2.ipynb` |
-| **108Cv** (`108CvA`–`108CvN`) | 14 | Centenarian epigenomics, EPICv2 DNAm, multi-cohort replication | `notebooks/Programme_108Cv_20Studies.ipynb` |
-| **108Dv** (`108DvA`–`108DvW`) | 23 | GTEx v8 49-tissue atlas, centenarian remediation (`108DvQ`), zero-shot clock audit (`108DvS`) | `notebooks/Programme_108Dv_20Studies.ipynb` |
+| **108B** (`108BvA`–`108BvL`) | 12 | Core Claude Conjecture stress-tests (SRL, BRCA1, polyamines, NAD+, CCT, TPE-OLD) | `notebooks/108BvA_vL_enter_conjectures_v2.ipynb` |
+| **108Cv** (`108CvA`–`108CvT`) | 20 | Centenarian epigenomics, EPICv2 DNAm, multi-cohort replication | `notebooks/Programme_108Cv_20Studies.ipynb` |
+| **108Dv** (`108DvA`–`108DvT`) | 20 | GTEx v8 49-tissue atlas, centenarian remediation (`108DvQ`), zero-shot clock audit (`108DvS`) | `notebooks/Programme_108Dv_20Studies.ipynb` |
 | **108F** (`108FvA`–`108FvT`) | 20 | Mechanistic follow-up, drug-target prioritization, Molecular Resilience Atlas 3.2 | `notebooks/Programme_108F_20Studies.ipynb` |
 | **108Ev** (`108EvA`–`108EvT`) | 20 | 23 live GEO cohorts, 70,394-nuclei snRNA-seq (`GSE167186`), 3D Hi-C (`GSE133292`), Atlas 4.0 | `notebooks/Programme_108Ev_20Studies.ipynb` |
 | **108Hv** (`108HvA`–`108HvZ`) | **26** | **Multi-omics muscle proteomics (`PXD011967`/`PXD021652`), SRL isoforms, sex×age, MASTERS/MILES metformin TOST, 5-ancestry sarcopenia meta, Ribo-seq hypusine KO (`GSE132007/08`), 25 kb Hi-C CALDER2 (`GSE268486`), platform-robust clocks, 7-mammal AnAge longevity, live Open Targets v4 drug map, Atlas 5.0** | `notebooks/Programme_108Hv_26Studies.ipynb` |
