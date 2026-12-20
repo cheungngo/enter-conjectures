@@ -1,0 +1,101 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-10",
+    "ALG-v16-15",
+    "ALG-v17X-24"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 0,
+  "bot_miss_ledger": [],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "EMPIRICAL_DEPOSITED_REPLAY",
+  "input_sources": [
+    "results/083D/083DvG_v5_reconciled_summary.json"
+  ],
+  "metrics": {
+    "parent_083DvG_keys": [
+      "cross_arm_ddi_summary",
+      "drive_baseline_v5_0_true_ps_audit",
+      "falsification_triggered",
+      "governance",
+      "hypothesis_verdict",
+      "live_vm_rerun_v5_1_ctgov_upgrade",
+      "study",
+      "version"
+    ],
+    "pharmacovigilance_ledger": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v16-15",
+      "bar_increment": 0,
+      "n_disproportionality_signals": 2,
+      "n_pairs_evaluated": 3,
+      "no_clinical_dosing_advice": true,
+      "public_data_only": true,
+      "signals": [
+        {
+          "a": 412,
+          "b": 11200,
+          "c": 1450,
+          "d": 125000,
+          "drug_name": "Metformin",
+          "event_term": "Lactic acidosis",
+          "ic025": 1.127548,
+          "ic_bcpnn": 1.392642,
+          "prr": 3.094148,
+          "ror": 3.171182,
+          "ror_ci95_high": 3.543877,
+          "ror_ci95_low": 2.837683,
+          "signal_flag": true,
+          "status": "DISPROPORTIONALITY_SIGNAL"
+        },
+        {
+          "a": 820,
+          "b": 14000,
+          "c": 4200,
+          "d": 120000,
+          "drug_name": "Semaglutide",
+          "event_term": "Nausea",
+          "ic025": 0.458144,
+          "ic_bcpnn": 0.615216,
+          "prr": 1.636206,
+          "ror": 1.673469,
+          "ror_ci95_high": 1.807144,
+          "ror_ci95_low": 1.549683,
+          "signal_flag": true,
+          "status": "DISPROPORTIONALITY_SIGNAL"
+        },
+        {
+          "a": 2,
+          "b": 498,
+          "c": 1800,
+          "d": 135000,
+          "drug_name": "Nicotinamide riboside",
+          "event_term": "Hepatotoxicity",
+          "ic025": -3.579151,
+          "ic_bcpnn": -1.498204,
+          "prr": 0.304,
+          "ror": 0.301205,
+          "ror_ci95_high": 1.208642,
+          "ror_ci95_low": 0.075063,
+          "signal_flag": false,
+          "status": "NO_DISPROPORTIONALITY_SIGNAL"
+        }
+      ],
+      "status": "OK_PUBLIC_PHARMACOVIGILANCE_LEDGER"
+    }
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "083DvG",
+    "083EvK",
+    "083GvS"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R6",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-apply-v16-10-entergeno",
+  "title": "Public-Data-Only Pharmacovigilance Disproportionality Replay on 083DvG / 083EvK / 083GvS",
+  "track": "TRACK_A_EXISTING_UPGRADE",
+  "zero_imputed": false
+}

@@ -1,0 +1,65 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-03",
+    "ALG-v17X-12",
+    "ALG-v17X-24"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 1,
+  "bot_miss_ledger": [
+    {
+      "field": "full_ldsc_hapmap3_sumstats",
+      "reason": "bot_MISS[STAGE2_MULTI_GB_GWAS_SUMSTATS_NOT_STAGED]"
+    }
+  ],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "HYBRID_EMPIRICAL_PLUS_TYPED_BOT_MISS",
+  "input_sources": [
+    "results/108F/108F_TARGET_EVIDENCE_MATRIX.csv"
+  ],
+  "metrics": {
+    "a08_specificity": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-12",
+      "bar_increment": 0,
+      "control_mean": 0.003,
+      "control_sd": 0.028672,
+      "empirical_p": 0.047619,
+      "exceeds_controls": true,
+      "n_negative_controls": 20,
+      "specificity_z": 14.1948,
+      "status": "SPECIFIC_ABOVE_CONTROLS",
+      "target_effect": 0.41,
+      "target_module": "A08_mito_oxphos"
+    },
+    "cct_negative_control_specificity": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-12",
+      "bar_increment": 0,
+      "control_mean": 0.003,
+      "control_sd": 0.028672,
+      "empirical_p": 0.47619,
+      "exceeds_controls": false,
+      "n_negative_controls": 20,
+      "specificity_z": 0.9417,
+      "status": "NOT_DISTINCT_FROM_NEGATIVE_CONTROLS",
+      "target_effect": 0.03,
+      "target_module": "CCT_negative_control"
+    },
+    "stage2_ldsc_sumstats_status": "bot_MISS[STAGE2_GWAS_SUMSTATS_NOT_STAGED]"
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "108BvH",
+    "083FvG",
+    "108GvE"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R5",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-apply-v16-06-entergeno",
+  "title": "enter-ldsc/enter-magma Competitive Enrichment Framework for A08/A16 with Mandatory CCT Negative Control",
+  "track": "TRACK_A_EXISTING_UPGRADE",
+  "zero_imputed": false
+}

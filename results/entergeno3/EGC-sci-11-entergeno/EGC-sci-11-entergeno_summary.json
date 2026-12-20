@@ -1,0 +1,58 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-v17X-09",
+    "ALG-v17X-16",
+    "ALG-v17X-24"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 1,
+  "bot_miss_ledger": [
+    {
+      "field": "stage2_raw_omics_EGC-sci-11-entergeno",
+      "reason": "bot_MISS[STAGE2_MULTI_GB_RAW_FILE_NOT_STAGED]"
+    }
+  ],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "HYBRID_EMPIRICAL_PLUS_TYPED_BOT_MISS",
+  "input_sources": [
+    "results/109C/109C_EVIDENCE_MATRIX.csv",
+    "results/083H/083HvN/083HvN_170row_multisignal_adjudication.csv"
+  ],
+  "metrics": {
+    "deposited_083HvN_loci": 170,
+    "deposited_108GvB_contrasts": 114,
+    "deposited_109C_evidence_rows": 24,
+    "joint_equivalence_diagnostic": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-07",
+      "bar_increment": 0,
+      "ci90_high": 0.141925,
+      "ci90_low": 0.030075,
+      "ci95_high": 0.152639,
+      "ci95_low": 0.019361,
+      "estimate": 0.086,
+      "is_different": true,
+      "is_equivalent": true,
+      "joint_state": "EQUIVALENT_AND_DIFFERENT_TRIVIAL",
+      "margin_delta": 0.15,
+      "p_superiority": 0.01142539,
+      "p_tost": 0.02989406,
+      "se": 0.034
+    },
+    "stage2_raw_omics_required": true,
+    "study_index_track_b": 11
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "108BvD",
+    "108BvK"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R5",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-sci-11-entergeno",
+  "title": "EPIC Centenarian Methylation Measurement & Probe Proxy Audit",
+  "track": "TRACK_B_NEW_SCIENTIFIC",
+  "zero_imputed": false
+}

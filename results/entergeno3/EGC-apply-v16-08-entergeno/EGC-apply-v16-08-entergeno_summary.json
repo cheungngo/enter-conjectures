@@ -1,0 +1,77 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-06",
+    "ALG-v17X-11",
+    "ALG-v17X-24"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 0,
+  "bot_miss_ledger": [],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "EMPIRICAL_DEPOSITED_REPLAY",
+  "input_sources": [
+    "results/083F/083FvL_integrative_evidence_atlas.json",
+    "results/083H/083HvX/083HvX_summary.json"
+  ],
+  "metrics": {
+    "atlas_083FvL_keys": [
+      "bot_miss_witnesses_registry",
+      "cohort_overlap_pairs_count",
+      "figures_300dpi",
+      "geo_registry_summary",
+      "governance",
+      "l20_audit_detail",
+      "ledgers_L1_L20",
+      "n_bot_miss_witnesses_total",
+      "n_live_completed",
+      "n_partial_live_with_bot_miss",
+      "n_studies_total",
+      "status"
+    ],
+    "atlas_083HvX_keys": [
+      "bot_miss",
+      "enter_genomics_algorithms_used",
+      "ledgers_passed",
+      "n_bot_miss_boundaries_logged",
+      "n_conjectures_adjudicated",
+      "n_studies_completed",
+      "status",
+      "study_id",
+      "title"
+    ],
+    "grade_sensitivity": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-11",
+      "bar_increment": 0,
+      "baseline_grade": "STRONG",
+      "n_grade_changes": 3,
+      "n_perturbations": 4,
+      "perturbed_grades": {
+        "drop_genetic": "MODERATE",
+        "drop_single_cell": "MODERATE",
+        "strict_tost": "STRONG",
+        "tight_fdr": "MODERATE"
+      },
+      "stability_rate": 0.25,
+      "status": "GRADE_SENSITIVE_TO_SPECIFICATION"
+    }
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "108EvT",
+    "108HvT",
+    "108GvT",
+    "108IvT",
+    "083FvL",
+    "083GvT",
+    "083HvX"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R6",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-apply-v16-08-entergeno",
+  "title": "Fail-Closed 8-Axis Atlas Adjudication Across Synthesis Nodes (083FvL, 083HvX, 108*T)",
+  "track": "TRACK_A_EXISTING_UPGRADE",
+  "zero_imputed": false
+}

@@ -1,0 +1,60 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-05",
+    "ALG-v17X-18",
+    "ALG-v17X-24"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 0,
+  "bot_miss_ledger": [],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "EMPIRICAL_DEPOSITED_REPLAY",
+  "input_sources": [
+    "results/108G/108GvB_MACA_donor_pseudobulk_age_contrasts.csv",
+    "results/108G/108GvC_TabulaSapiens_organ_lineage_age.csv"
+  ],
+  "metrics": {
+    "cns_small_cluster_audit": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-18",
+      "asymptotic_wald_reliable": false,
+      "bar_increment": 0,
+      "effective_clusters_g_eff": 2.9469,
+      "max_cluster_size": 15,
+      "min_cluster_size": 11,
+      "n_clusters": 3,
+      "recommended_inference": "EXACT_OR_DESCRIPTIVE_ONLY",
+      "status": "UNRELIABLE_TOO_FEW_CLUSTERS"
+    },
+    "maca_cluster_audit": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-18",
+      "asymptotic_wald_reliable": true,
+      "bar_increment": 0,
+      "effective_clusters_g_eff": 7.8731,
+      "max_cluster_size": 25,
+      "min_cluster_size": 17,
+      "n_clusters": 8,
+      "recommended_inference": "CR2_SATTERTHWAITE_OK",
+      "status": "PASS_CLUSTER_RELIABILITY"
+    },
+    "maca_donor_rows": 114,
+    "tabula_sapiens_rows": 25
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "108EvB",
+    "108EvC",
+    "108GvB",
+    "108GvC",
+    "108IvB"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R6",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-apply-v16-03-entergeno",
+  "title": "enter-cell CR2 & Small-Cluster Reliability Audit on snRNA/Visium Parents",
+  "track": "TRACK_A_EXISTING_UPGRADE",
+  "zero_imputed": false
+}

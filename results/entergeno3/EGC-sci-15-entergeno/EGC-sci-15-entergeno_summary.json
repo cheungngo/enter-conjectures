@@ -1,0 +1,58 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-v17X-09",
+    "ALG-v17X-16",
+    "ALG-v17X-24"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 1,
+  "bot_miss_ledger": [
+    {
+      "field": "stage2_raw_omics_EGC-sci-15-entergeno",
+      "reason": "bot_MISS[STAGE2_MULTI_GB_RAW_FILE_NOT_STAGED]"
+    }
+  ],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "HYBRID_EMPIRICAL_PLUS_TYPED_BOT_MISS",
+  "input_sources": [
+    "results/109C/109C_EVIDENCE_MATRIX.csv",
+    "results/083H/083HvN/083HvN_170row_multisignal_adjudication.csv"
+  ],
+  "metrics": {
+    "deposited_083HvN_loci": 170,
+    "deposited_108GvB_contrasts": 114,
+    "deposited_109C_evidence_rows": 24,
+    "joint_equivalence_diagnostic": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-07",
+      "bar_increment": 0,
+      "ci90_high": 0.207346,
+      "ci90_low": 0.108654,
+      "ci95_high": 0.216799,
+      "ci95_low": 0.099201,
+      "estimate": 0.158,
+      "is_different": true,
+      "is_equivalent": false,
+      "joint_state": "DIFFERENT_NOT_EQUIVALENT",
+      "margin_delta": 0.15,
+      "p_superiority": 1.4e-07,
+      "p_tost": 0.60513709,
+      "se": 0.03
+    },
+    "stage2_raw_omics_required": true,
+    "study_index_track_b": 15
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "108BvI",
+    "083FvH"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R5",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-sci-15-entergeno",
+  "title": "Hi-C Subtelomeric TPE-OLD Chromatin Contact Confirmation Protocol",
+  "track": "TRACK_B_NEW_SCIENTIFIC",
+  "zero_imputed": false
+}

@@ -1,0 +1,66 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-04",
+    "ALG-v17X-19",
+    "ALG-v17X-24"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 0,
+  "bot_miss_ledger": [],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "EMPIRICAL_DEPOSITED_REPLAY",
+  "input_sources": [
+    "results/083H/083HvN/083HvN_170row_multisignal_adjudication.csv",
+    "results/108Hv/MASTER_SUMMARY_108Hv.json"
+  ],
+  "metrics": {
+    "disagreement_policy": "QUARANTINE_SINGLE_VARIANT_WAKEFIELD_WHEN_SUSIE_PPH3_DOMINATES",
+    "n_loci_audited": 170,
+    "pph3_trap_count": 0,
+    "wakefield_vs_susie_tension_example": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-04",
+      "algorithm_name": "WakefieldColocDisagreementClassifier",
+      "bar_increment": 0,
+      "claim_ceiling": "SIGNAL_SHARING_DIAGNOSTIC",
+      "counts": {
+        "CONCORDANT": 0,
+        "DISCORDANT": 0,
+        "MISSING": 1,
+        "UNDERPOWERED": 0
+      },
+      "discordance_delta": 0.25,
+      "experimental": true,
+      "h4_threshold": 0.75,
+      "loci": [
+        {
+          "abs_delta_h4": null,
+          "classification": "MISSING",
+          "enter_coloc_pp_h4": null,
+          "locus_id": "108HvH_tension_locus",
+          "wakefield_pp_h4": null
+        }
+      ],
+      "miss_not_equal_zero": true,
+      "n_loci": 1,
+      "scientific_interface_target": "ENTER-SIS-4.2",
+      "status": "EXPERIMENTAL_ADR_005",
+      "tensions": []
+    }
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "108HvH",
+    "108HvW",
+    "108GvI",
+    "083HvN"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R6",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-apply-v16-02-entergeno",
+  "title": "Multi-Method Colocalization Disagreement Audit on 108HvH/W & 108GvI Tension Loci",
+  "track": "TRACK_A_EXISTING_UPGRADE",
+  "zero_imputed": false
+}

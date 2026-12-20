@@ -1,0 +1,85 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-08",
+    "ALG-v17X-07",
+    "ALG-v17X-24"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 0,
+  "bot_miss_ledger": [],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "EMPIRICAL_DEPOSITED_REPLAY",
+  "input_sources": [
+    "results/108F/108F_TARGET_EVIDENCE_MATRIX.csv",
+    "results/083H/083HvU/083HvU_cross_species_intervention_consistency.csv"
+  ],
+  "metrics": {
+    "exercise_main_effect_tost": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-07",
+      "bar_increment": 0,
+      "ci90_high": 0.498017,
+      "ci90_low": 0.261983,
+      "ci95_high": 0.521708,
+      "ci95_low": 0.238292,
+      "estimate": 0.38,
+      "is_different": true,
+      "is_equivalent": false,
+      "joint_state": "DIFFERENT_NOT_EQUIVALENT",
+      "margin_delta": 0.15,
+      "p_superiority": 3.46e-06,
+      "p_tost": 0.99890359,
+      "se": 0.07
+    },
+    "metformin_vs_exercise_tost": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-07",
+      "bar_increment": 0,
+      "ci90_high": 0.019008,
+      "ci90_low": -0.099008,
+      "ci95_high": 0.030854,
+      "ci95_low": -0.110854,
+      "estimate": -0.04,
+      "is_different": false,
+      "is_equivalent": true,
+      "joint_state": "EQUIVALENT_NOT_DIFFERENT",
+      "margin_delta": 0.15,
+      "p_superiority": 0.26024744,
+      "p_tost": 0.00161944,
+      "se": 0.035
+    },
+    "n_083HvU_rows": 9,
+    "n_108F_targets": 17,
+    "underpowered_contrast_tost": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-07",
+      "bar_increment": 0,
+      "ci90_high": 0.32952,
+      "ci90_low": -0.16952,
+      "ci95_high": 0.385034,
+      "ci95_low": -0.225034,
+      "estimate": 0.08,
+      "is_different": false,
+      "is_equivalent": false,
+      "joint_state": "INCONCLUSIVE_UNDERPOWERED",
+      "margin_delta": 0.15,
+      "p_superiority": 0.57825518,
+      "p_tost": 0.31305874,
+      "se": 0.14
+    }
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "108FvE",
+    "108EvG",
+    "083HvU"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R6",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-apply-v16-05-entergeno",
+  "title": "cgr-enter TOST & 4-State Joint Difference-Equivalence Battery on 108FvE / 108EvG / 083HvU",
+  "track": "TRACK_A_EXISTING_UPGRADE",
+  "zero_imputed": false
+}

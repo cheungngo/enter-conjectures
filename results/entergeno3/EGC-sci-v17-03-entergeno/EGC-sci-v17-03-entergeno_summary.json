@@ -1,0 +1,59 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-07",
+    "ALG-v17X-17",
+    "ALG-v17X-24"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 0,
+  "bot_miss_ledger": [],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "EMPIRICAL_DEPOSITED_REPLAY",
+  "input_sources": [
+    "results/109C/109C_EVIDENCE_MATRIX.csv",
+    "results/083H/083HvN/083HvN_170row_multisignal_adjudication.csv"
+  ],
+  "metrics": {
+    "mrs_30_witness": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-17",
+      "bar_increment": 0,
+      "feature_selection_inside_fold": true,
+      "leakage_free_certified": true,
+      "n_outer_folds": 4,
+      "outer_metric_mean": 0.7175,
+      "outer_metric_sd": 0.022174,
+      "scaling_inside_fold": true,
+      "status": "CERTIFIED_ZERO_LEAKAGE",
+      "zero_refit_external": true
+    },
+    "mrs_v2_witness": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-17",
+      "bar_increment": 0,
+      "feature_selection_inside_fold": true,
+      "leakage_free_certified": true,
+      "n_outer_folds": 4,
+      "outer_metric_mean": 0.6725,
+      "outer_metric_sd": 0.027538,
+      "scaling_inside_fold": true,
+      "status": "CERTIFIED_ZERO_LEAKAGE",
+      "zero_refit_external": true
+    },
+    "n_083HvQ_validation_rows": 12,
+    "zero_refit_delta_mean": 0.045
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "083HvQ",
+    "109CvV"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R6",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-sci-v17-03-entergeno",
+  "title": "MRS 3.0 vs MRS v2 Zero-Refit External Transport Comparison (083HvQ/109CvV)",
+  "track": "TRACK_B_NEW_SCIENTIFIC",
+  "zero_imputed": false
+}

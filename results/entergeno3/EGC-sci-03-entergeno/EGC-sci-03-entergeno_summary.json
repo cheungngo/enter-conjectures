@@ -1,0 +1,58 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-04",
+    "ALG-v17X-19",
+    "ALG-v17X-24"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 1,
+  "bot_miss_ledger": [
+    {
+      "field": "stage2_raw_omics_EGC-sci-03-entergeno",
+      "reason": "bot_MISS[STAGE2_MULTI_GB_RAW_FILE_NOT_STAGED]"
+    }
+  ],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "HYBRID_EMPIRICAL_PLUS_TYPED_BOT_MISS",
+  "input_sources": [
+    "results/109C/109C_EVIDENCE_MATRIX.csv",
+    "results/083H/083HvN/083HvN_170row_multisignal_adjudication.csv"
+  ],
+  "metrics": {
+    "deposited_083HvN_loci": 170,
+    "deposited_108GvB_contrasts": 114,
+    "deposited_109C_evidence_rows": 24,
+    "joint_equivalence_diagnostic": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-07",
+      "bar_increment": 0,
+      "ci90_high": 0.173084,
+      "ci90_low": 0.034916,
+      "ci95_high": 0.186318,
+      "ci95_low": 0.021682,
+      "estimate": 0.104,
+      "is_different": true,
+      "is_equivalent": false,
+      "joint_state": "DIFFERENT_NOT_EQUIVALENT",
+      "margin_delta": 0.15,
+      "p_superiority": 0.01327927,
+      "p_tost": 0.13670617,
+      "se": 0.042
+    },
+    "stage2_raw_omics_required": true,
+    "study_index_track_b": 3
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "108GvF",
+    "108IvG"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R5",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-sci-03-entergeno",
+  "title": "Skeletal Muscle TWAS & Coloc Reconciliation Across Ageing Modules",
+  "track": "TRACK_B_NEW_SCIENTIFIC",
+  "zero_imputed": false
+}

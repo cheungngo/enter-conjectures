@@ -1,0 +1,55 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-v17X-02",
+    "ALG-v17X-21",
+    "ALG-v17X-24"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 0,
+  "bot_miss_ledger": [],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "EMPIRICAL_DEPOSITED_REPLAY",
+  "input_sources": [
+    "results/109C/109C_EVIDENCE_MATRIX.csv",
+    "results/083H/083HvN/083HvN_170row_multisignal_adjudication.csv"
+  ],
+  "metrics": {
+    "estimand_compatibility": {
+      "adjustment_jaccard": 0.0,
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-02",
+      "bar_increment": 0,
+      "compatible_for_pooling": false,
+      "mismatched_axes": [
+        "exposure",
+        "outcome",
+        "time_horizon"
+      ],
+      "status": "INCOMPATIBLE_ESTIMAND_DO_NOT_POOL",
+      "study_a": "109CvA",
+      "study_b": "GSE113957"
+    },
+    "temporal_ontology": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-21",
+      "bar_increment": 0,
+      "causal_upgrade_blocked": true,
+      "same_temporal_scale": false,
+      "status": "CROSS_SCALE_CAUTION",
+      "study_a_design": "CROSS_SECTIONAL",
+      "study_b_design": "LONGITUDINAL_PAIRED"
+    }
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "109CvA"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R6",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-sci-v17-04-entergeno",
+  "title": "Longitudinal vs Cross-Sectional Fibroblast Failure-Order Check (109CvA vs GSE113957)",
+  "track": "TRACK_B_NEW_SCIENTIFIC",
+  "zero_imputed": false
+}

@@ -1,0 +1,59 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-v17-03",
+    "ALG-v17X-15",
+    "ALG-v17X-24"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 0,
+  "bot_miss_ledger": [],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "EMPIRICAL_DEPOSITED_REPLAY",
+  "input_sources": [
+    "results/109C/109C_EVIDENCE_MATRIX.csv",
+    "results/083H/083HvN/083HvN_170row_multisignal_adjudication.csv"
+  ],
+  "metrics": {
+    "parent_109CvE_keys": [
+      "all_cohort_couplings",
+      "bot_miss_witnesses",
+      "cohorts_analyzed",
+      "outcome_class",
+      "status",
+      "study_id",
+      "table_csv",
+      "title"
+    ],
+    "sign_consistency_audit": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17-03",
+      "all_consistent": false,
+      "bar_increment": 0,
+      "n_consistent": 2,
+      "n_indeterminate": 0,
+      "n_items": 3,
+      "n_sign_reversals": 1,
+      "reversals": [
+        {
+          "expected_sign": "+",
+          "label": "GSE97084_stratum_old_ca_oxphos",
+          "observed_sign": "-",
+          "observed_value": -0.7957
+        }
+      ],
+      "status": "FAIL_SIGN_REVERSAL_DETECTED"
+    }
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "109CvE"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R6",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-sci-v17-02-entergeno",
+  "title": "GSE97084 Calcium-OXPHOS Sign-Reversal Reanalysis (109CvE)",
+  "track": "TRACK_B_NEW_SCIENTIFIC",
+  "zero_imputed": false
+}

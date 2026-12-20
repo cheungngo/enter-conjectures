@@ -1,0 +1,50 @@
+{
+  "adr_005_quarantined": true,
+  "algorithms_invoked": [
+    "ALG-02",
+    "ALG-v17X-16",
+    "ALG-v17X-24"
+  ],
+  "bar_increment": 0,
+  "bot_miss_count": 0,
+  "bot_miss_ledger": [],
+  "enter_genomics_version": "0.9.0",
+  "execution_mode": "EMPIRICAL_DEPOSITED_REPLAY",
+  "input_sources": [
+    "results/**/*.json",
+    "results/109C/109C_BOT_MISS_REGISTRY.csv"
+  ],
+  "metrics": {
+    "files_with_bot_miss_markers": 252,
+    "invalid_json_count": 0,
+    "missingness_ledger": {
+      "adr_005_quarantined": true,
+      "algorithm_id": "ALG-v17X-16",
+      "bar_increment": 0,
+      "counts_by_level": {
+        "study": 12
+      },
+      "grade_missingness_rho": -1.0,
+      "missingness_rate": 0.333333,
+      "n_bot_miss": 12,
+      "n_entries": 36,
+      "status": "PASS_TYPED_BOT_MISS_LEDGER",
+      "zero_imputed_count": 0
+    },
+    "non_strict_nan_json_count": 25,
+    "total_jsons_scanned": 438,
+    "valid_json_count": 438
+  },
+  "no_clinical_dosing_advice": true,
+  "parent_studies": [
+    "ALL_LEGACY_PRE_V8_JSONS",
+    "109C"
+  ],
+  "public_data_only": true,
+  "reproducibility_maturity": "R6",
+  "series": "ENTERGENO-3",
+  "study_id": "EGC-apply-v16-04-entergeno",
+  "title": "enter-core Lifted/bot_MISS Migration & Strict RFC 8259 JSON Audit Across All 438 Deposited JSONs",
+  "track": "TRACK_A_EXISTING_UPGRADE",
+  "zero_imputed": false
+}
