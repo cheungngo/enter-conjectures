@@ -1,0 +1,102 @@
+{
+  "study_id": "109BvK",
+  "title": "Hippo Immunoglobulin Evolution & Natural Molecular-System Evidence Atlas",
+  "track": "Track 4: Endogenous Retroviral Biology, Molecular Evolution & Evidence Integration",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "DIRECTIONAL_ONLY",
+  "evidence_grade": "B",
+  "governance": {
+    "PROGRAMME": "EC-2026",
+    "SUITE": "109B",
+    "VERSION": "2.0.0",
+    "GOVERNANCE_SPEC": "ENTER-SIS 4.2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "REQUEST_ONLY_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "SILENT_IMPUTATION": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "ANIMAL_LEVEL_INFERENCE": true,
+    "SPECIES_LEVEL_INFERENCE": true,
+    "STRICT_GROUPED_CV": true,
+    "TRAINING_ONLY_PREPROCESSING": true,
+    "REQUIRE_BASELINE_MODEL": true,
+    "FDR_THRESHOLD": 0.05,
+    "CONFIDENCE_LEVEL": 0.95,
+    "STRICT_JSON": true,
+    "SHA256_ARTIFACT_MANIFEST": true
+  },
+  "datasets": [
+    "GCF_030028045.1",
+    "GCA_030028035.1",
+    "PRJNA1142151 (ENA)",
+    "PRJNA293689 (ENA)",
+    "Europe PMC REST API"
+  ],
+  "hippo_genome_assemblies": [
+    {
+      "accession": "GCF_030028045.1",
+      "organism": "Hippopotamus amphibius kiboko",
+      "assembly_level": "Chromosome",
+      "annotated": true,
+      "busco_complete": 0.983877
+    },
+    {
+      "accession": "GCA_030028035.1",
+      "organism": "Hippopotamus amphibius kiboko",
+      "assembly_level": "Scaffold",
+      "annotated": false,
+      "busco_complete": null
+    }
+  ],
+  "ena_independent_sample_audit": {
+    "PRJNA1142151_n_runs": 21,
+    "PRJNA1142151_n_unique_samples": 1,
+    "PRJNA293689_n_runs": 2,
+    "PRJNA293689_n_unique_samples": 2
+  },
+  "natural_system_evidence_registry": [
+    {
+      "system": "Hippopotamus_amphibius_IgG_CH1_architecture",
+      "conjecture": "#111",
+      "europepmc_hits": 24,
+      "genomic_support": "GCF_030028045.1 (BUSCO 98.4%) + PRJNA1142151",
+      "transcriptomic_support": "PRJNA293689 (2 BioSamples, pooled tissues)",
+      "protein_validation": "NOT_MEASURED",
+      "evidence_grade_K": "K2_COMPARATIVE_EVOLUTIONARY_ONLY"
+    },
+    {
+      "system": "FRIDGE_natural_RNA_system",
+      "conjecture": "#31",
+      "europepmc_hits": 3057,
+      "genomic_support": "Computational conjecture only",
+      "transcriptomic_support": "Unverified",
+      "protein_validation": "NOT_MEASURED",
+      "evidence_grade_K": "K0_COMPUTATIONAL_CONJECTURE"
+    },
+    {
+      "system": "Wolbachia_associated_recombinase_system",
+      "conjecture": "#37",
+      "europepmc_hits": 950,
+      "genomic_support": "Comparative bacterial annotations",
+      "transcriptomic_support": "Literature-only",
+      "protein_validation": "Independent biochemical validation unestablished for conjecture target",
+      "evidence_grade_K": "K1_ANNOTATION_LITERATURE_ONLY"
+    }
+  ],
+  "scope_guardrail": "Strictly observational comparative annotation and literature evidence grading; excludes viral targeting, editor design, or antibody optimization.",
+  "table_csv": "tables/109BvK_natural_system_evidence_registry.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109BvK",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[ANTIBODY_PROTEIN_NOT_MEASURED]",
+      "reason": "Circulating hippopotamus immunoglobulin protein proteomics and functional binding assays are absent from public repositories; sequence/assembly evidence is separated from protein-level claims.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030028045.1/"
+    }
+  ],
+  "runtime_sec": 0.004
+}

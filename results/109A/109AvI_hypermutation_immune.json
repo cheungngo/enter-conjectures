@@ -1,0 +1,116 @@
+{
+  "study_id": "109AvI",
+  "title": "Hypermutation-Immune Composition Discordance",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "tcga_models": {
+    "UCEC": {
+      "n_ols": 503,
+      "r2_explained_by_TMB_MSI_FGA": 0.162403,
+      "unexplained_immune_variance_frac": 0.837597,
+      "spearman_tmb_vs_cytolytic": {
+        "n": 515,
+        "rho": 0.327875,
+        "ci_lo": 0.24851,
+        "ci_hi": 0.402866,
+        "p": 0.0
+      },
+      "cold_hypermutated_fraction": 0.224806,
+      "ols_coefs": {
+        "intercept": {
+          "beta": -0.25553,
+          "se_hc3": 0.092354,
+          "ci_lo": -0.436544,
+          "ci_hi": -0.074516,
+          "t": -2.766849,
+          "p": 0.00587
+        },
+        "log10_TMB": {
+          "beta": 0.485652,
+          "se_hc3": 0.072203,
+          "ci_lo": 0.344135,
+          "ci_hi": 0.627169,
+          "t": 6.726248,
+          "p": 0.0
+        },
+        "MSI_MANTIS": {
+          "beta": -0.170152,
+          "se_hc3": 0.178364,
+          "ci_lo": -0.519744,
+          "ci_hi": 0.179441,
+          "t": -0.953959,
+          "p": 0.340566
+        },
+        "FGA": {
+          "beta": -0.562,
+          "se_hc3": 0.177068,
+          "ci_lo": -0.909052,
+          "ci_hi": -0.214947,
+          "t": -3.173927,
+          "p": 0.001597
+        }
+      }
+    },
+    "COADREAD": {
+      "n_ols": 516,
+      "r2_explained_by_TMB_MSI_FGA": 0.168431,
+      "unexplained_immune_variance_frac": 0.831569,
+      "spearman_tmb_vs_cytolytic": {
+        "n": 532,
+        "rho": 0.273802,
+        "ci_lo": 0.193289,
+        "ci_hi": 0.350652,
+        "p": 0.0
+      },
+      "cold_hypermutated_fraction": 0.300752,
+      "ols_coefs": {
+        "intercept": {
+          "beta": -0.321703,
+          "se_hc3": 0.110786,
+          "ci_lo": -0.538843,
+          "ci_hi": -0.104562,
+          "t": -2.903817,
+          "p": 0.003846
+        },
+        "log10_TMB": {
+          "beta": 0.303604,
+          "se_hc3": 0.116082,
+          "ci_lo": 0.076084,
+          "ci_hi": 0.531125,
+          "t": 2.615431,
+          "p": 0.009174
+        },
+        "MSI_MANTIS": {
+          "beta": 0.635283,
+          "se_hc3": 0.240294,
+          "ci_lo": 0.164306,
+          "ci_hi": 1.106259,
+          "t": 2.643772,
+          "p": 0.00845
+        },
+        "FGA": {
+          "beta": -0.80971,
+          "se_hc3": 0.21804,
+          "ci_lo": -1.237068,
+          "ci_hi": -0.382352,
+          "t": -3.713588,
+          "p": 0.000227
+        }
+      }
+    }
+  },
+  "gse78220_melanoma_responder_vs_nonresponder_cytolytic": {
+    "n1": 13,
+    "n0": 13,
+    "mean1": 2.09981,
+    "mean0": 2.315871,
+    "g": -0.176894,
+    "se": 0.392999,
+    "ci_lo": -0.947171,
+    "ci_hi": 0.593383,
+    "p_welch": 0.645754,
+    "p_mwu": 0.837472
+  },
+  "table_csv": "tables/109AvI_hypermutation_immune_discordance.csv",
+  "bot_miss_witnesses": []
+}

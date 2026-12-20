@@ -1,0 +1,95 @@
+{
+  "study_id": "109AvV",
+  "title": "Independent Evolution of Heavy-Chain-Only Immunoglobulin Architecture in Hippopotamuses",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "EXPLORATORY_ONLY",
+  "assembly_comparison": [
+    {
+      "accession": "GCF_030028045.1",
+      "organism": "Hippopotamus amphibius kiboko",
+      "assembly_level": "Chromosome",
+      "contig_n50_mb": 50.34826,
+      "scaffold_n50_mb": 149.218186,
+      "has_ncbi_annotation": true,
+      "protein_coding_genes": 22139
+    },
+    {
+      "accession": "GCA_030028035.1",
+      "organism": "Hippopotamus amphibius kiboko",
+      "assembly_level": "Scaffold",
+      "contig_n50_mb": 46.144666,
+      "scaffold_n50_mb": 129.786975,
+      "has_ncbi_annotation": false,
+      "protein_coding_genes": 0
+    },
+    {
+      "accession": "GCF_002263795.3",
+      "organism": "Bos taurus",
+      "assembly_level": "Chromosome",
+      "contig_n50_mb": 26.402946,
+      "scaffold_n50_mb": 103.308737,
+      "has_ncbi_annotation": true,
+      "protein_coding_genes": 21667
+    },
+    {
+      "accession": "GCF_000803125.2",
+      "organism": "Camelus dromedarius",
+      "assembly_level": "Chromosome",
+      "contig_n50_mb": 0.236391,
+      "scaffold_n50_mb": 70.369702,
+      "has_ncbi_annotation": true,
+      "protein_coding_genes": 20062
+    }
+  ],
+  "ig_gene_presence": {
+    "Hippopotamus_amphibius": {
+      "IGHM": false,
+      "IGHG1": false,
+      "IGHA": false,
+      "IGKC": false,
+      "IGLC1": false,
+      "JCHAIN": false
+    },
+    "Bos_taurus": {
+      "IGHM": true,
+      "IGHG1": true,
+      "IGHA": true,
+      "IGKC": false,
+      "IGLC1": false,
+      "JCHAIN": true
+    },
+    "Camelus_dromedarius": {
+      "IGHM": false,
+      "IGHG1": false,
+      "IGHA": false,
+      "IGKC": false,
+      "IGLC1": false,
+      "JCHAIN": true
+    }
+  },
+  "ena_prjna1142151_runs": 21,
+  "ena_prjna293689_transcriptome_runs": 2,
+  "rcsb_pdb_structural_reference": {
+    "camelid_VHH_nanobody": {
+      "total_count": 240
+    },
+    "shark_IgNAR": {
+      "total_count": 18
+    },
+    "hippopotamus_Ig": {
+      "total_count": 0,
+      "note": "Expecting value: line 1 column 1 (char 0)"
+    }
+  },
+  "table_csv": "tables/109AvV_hippo_ig_assembly_audit.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109AvV",
+      "status": "bot_MISS",
+      "code": "bot_MISS[INCOMPLETE_GENOME_ASSEMBLY]",
+      "reason": "Alternate hippo assembly GCA_030028035.1 lacks RefSeq Ig annotation and historical RNA-seq PRJNA293689 relies on a single pooled tissue run; constant-domain CH1 deletion confirmation requires raw haplotype alignment.",
+      "stage2_source": "GCF_030028045.1 vs GCA_030028035.1 IGH locus",
+      "imputed_as_zero": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "study_id": "109AvU",
+  "title": "Endogenous Retroviral Host-Transcript Measurement in Public HIV Cohorts",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "EXPLORATORY_ONLY",
+  "gse157198_linc01278_present": true,
+  "gse157198_sample_erv_features": [],
+  "cohort_feature_audit": [
+    {
+      "cohort": "GSE157198",
+      "platform": "RNA-seq_counts",
+      "n_features": 48162,
+      "n_samples": 44,
+      "linc01278_direct_feature": true,
+      "cxnorep39_orf_resolved": false
+    },
+    {
+      "cohort": "GSE129872",
+      "platform": "Microarray",
+      "n_features": 74227,
+      "n_samples": 32,
+      "linc01278_direct_feature": false,
+      "cxnorep39_orf_resolved": false
+    },
+    {
+      "cohort": "GSE128296",
+      "platform": "Microarray",
+      "n_features": 74227,
+      "n_samples": 32,
+      "linc01278_direct_feature": false,
+      "cxnorep39_orf_resolved": false
+    },
+    {
+      "cohort": "GSE87620",
+      "platform": "Microarray",
+      "n_features": 47259,
+      "n_samples": 93,
+      "linc01278_direct_feature": false,
+      "cxnorep39_orf_resolved": false
+    }
+  ],
+  "table_csv": "tables/109AvU_hiv_erv_feature_coverage.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109AvU",
+      "status": "bot_MISS",
+      "code": "bot_MISS[CXNOREP39_NOT_RESOLVED_BY_PUBLIC_MATRIX]",
+      "reason": "None of the 4 public HIV processed matrices resolve ORF-specific cXnorep39 (LINC01278 direct feature in GSE157198=True; 0/3 microarrays contain direct LINC01278 symbols).",
+      "stage2_source": "Raw HIV RNA-seq FASTQ re-quantification against GENCODE v46",
+      "imputed_as_zero": false
+    }
+  ]
+}

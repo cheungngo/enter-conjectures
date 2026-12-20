@@ -1,0 +1,48 @@
+{
+  "study_id": "109AvK",
+  "title": "Human Checkpoint Regulation and Immune-Related Adverse Events (GSE186143)",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "CONTEXT_DEPENDENT",
+  "n_matched_samples": 66,
+  "cohort_counts": {
+    "Discovery": 34,
+    "Validation": 27,
+    "Healthy": 5
+  },
+  "severe_irae_unadj": {
+    "n1": 21,
+    "n0": 39,
+    "mean1": 2.430037,
+    "mean0": 2.25882,
+    "g": 0.296264,
+    "se": 0.272014,
+    "ci_lo": -0.236883,
+    "ci_hi": 0.829411,
+    "p_welch": 0.246625,
+    "p_mwu": 0.149488
+  },
+  "severe_irae_leukocyte_adj_r2": 0.304095,
+  "melanoma_vs_healthy_ckpt": {
+    "n1": 61,
+    "n0": 5,
+    "mean1": 2.332555,
+    "mean0": 2.239912,
+    "g": 0.162065,
+    "se": 0.465395,
+    "ci_lo": -0.750109,
+    "ci_hi": 1.07424,
+    "p_welch": 0.600502,
+    "p_mwu": 0.83255
+  },
+  "table_csv": "tables/109AvK_irae_checkpoint_toxicity.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109AvK",
+      "status": "bot_MISS",
+      "code": "bot_MISS[CHECKPOINT_TOXICITY_METADATA_INCOMPLETE]",
+      "reason": "External single-cell irAE cohorts (GSE278119/GSE287541/GSE285888) staged for Colab Pro Stage 2; Profile-1 completes live GSE186143 bulk PBMC leukocyte-adjusted audit.",
+      "stage2_source": "GSE278119 / GSE287540 / GSE287541",
+      "imputed_as_zero": false
+    }
+  ]
+}

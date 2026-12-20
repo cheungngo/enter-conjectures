@@ -1,0 +1,39 @@
+{
+  "study_id": "109AvF",
+  "title": "BRCA1-Associated Human Cancer Dependency Atlas",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "CONTEXT_DEPENDENT",
+  "depmap_total_models": 2105,
+  "depmap_breast_models": 96,
+  "depmap_ovary_models": 75,
+  "repair_genes_in_depmap_common_essentials": [
+    "ATR",
+    "BARD1",
+    "CHEK1",
+    "RAD51"
+  ],
+  "polq_tcga_brca_ov_meta": {
+    "k": 2,
+    "theta": 0.16103,
+    "se": 0.474486,
+    "ci_lo": -0.768962,
+    "ci_hi": 1.091023,
+    "z": 0.339378,
+    "p": 0.734325,
+    "Q": 5.170193,
+    "I2": 80.658363,
+    "tau2": 0.364527
+  },
+  "n_fdr05_associations": 4,
+  "table_csv": "tables/109AvF_brca1_dependency_proxies.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109AvF",
+      "status": "bot_MISS",
+      "code": "bot_MISS[BRCA1_FUNCTIONAL_STATUS_UNKNOWN]",
+      "reason": "DepMap 24Q4 CRISPRGeneEffect.csv (428.7 MB) & OmicsSomaticMutations.csv (339.0 MB) staged for Colab Pro Stage 2; Profile-1 executes DepMap Model/CommonEssentials + live TCGA BRCA/OV transcriptional dependency proxies.",
+      "stage2_source": "DepMap 24Q4 Figshare 27993248",
+      "imputed_as_zero": false
+    }
+  ]
+}

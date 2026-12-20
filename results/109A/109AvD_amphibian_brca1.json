@@ -1,0 +1,64 @@
+{
+  "study_id": "109AvD",
+  "title": "Comparative Adjudication of Natural BRCA1 Loss in Amphibians",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "n_assemblies_audited": 7,
+  "n_refseq_annotated_assemblies": 4,
+  "pelobates_fuscus_brca1_present": false,
+  "pelobates_fuscus_bard1_present": true,
+  "pelobates_fuscus_control_genes_present_of_4": 4,
+  "gene_presence_summary": [
+    {
+      "species": "Pelobates_fuscus",
+      "BRCA1": false,
+      "BARD1": true,
+      "NBR1": false,
+      "BRCA2": true,
+      "PALB2": true,
+      "RAD51": true,
+      "ATM": true
+    },
+    {
+      "species": "Xenopus_tropicalis",
+      "BRCA1": true,
+      "BARD1": true,
+      "NBR1": true,
+      "BRCA2": true,
+      "PALB2": true,
+      "RAD51": true,
+      "ATM": true
+    },
+    {
+      "species": "Xenopus_laevis",
+      "BRCA1": false,
+      "BARD1": false,
+      "NBR1": false,
+      "BRCA2": false,
+      "PALB2": false,
+      "RAD51": false,
+      "ATM": false
+    },
+    {
+      "species": "Bufo_bufo",
+      "BRCA1": true,
+      "BARD1": true,
+      "NBR1": true,
+      "BRCA2": true,
+      "PALB2": true,
+      "RAD51": true,
+      "ATM": true
+    }
+  ],
+  "table_csv": "tables/109AvD_brca1_gene_presence_matrix.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109AvD",
+      "status": "bot_MISS",
+      "code": "bot_MISS[INCOMPLETE_GENOME_ASSEMBLY]",
+      "reason": "GCA_933207985.1 (P. cultripes), GCA_054668525.1/515.1 (S. multiplicata), and GCA_009667805.1 (L. leishanense) lack RefSeq gene annotations; direct synteny tBLASTn staged in Colab Pro Stage 2.",
+      "stage2_source": "NCBI Datasets FASTA+GFF ZIPs",
+      "imputed_as_zero": false
+    }
+  ]
+}

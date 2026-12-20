@@ -1,0 +1,105 @@
+{
+  "study_id": "109AvT",
+  "title": "X-Linked Endogenous Retroviral Host Transcription (LINC01278) in Human Cancer",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "CONTEXT_DEPENDENT",
+  "modality_measured": "HOST_TRANSCRIPT_EXPRESSION",
+  "unresolved_modalities": [
+    "LOCUS_SPECIFIC_TRANSCRIPTION",
+    "ORF_SPECIFIC_TRANSLATION",
+    "DIRECT_PROTEIN_EVIDENCE"
+  ],
+  "meta_female_vs_male_unadj": {
+    "k": 4,
+    "theta": 0.156214,
+    "se": 0.099971,
+    "ci_lo": -0.03973,
+    "ci_hi": 0.352157,
+    "z": 1.562589,
+    "p": 0.118149,
+    "Q": 9.93444,
+    "I2": 69.802022,
+    "tau2": 0.025254
+  },
+  "meta_female_vs_male_xist_fga_adj": {
+    "k": 4,
+    "theta": -0.090627,
+    "se": 0.120596,
+    "ci_lo": -0.326994,
+    "ci_hi": 0.14574,
+    "z": -0.751496,
+    "p": 0.452354,
+    "Q": 6.322511,
+    "I2": 52.550495,
+    "tau2": 0.029824
+  },
+  "cancer_results": [
+    {
+      "cancer": "KIRC",
+      "n_female": 185,
+      "n_male": 325,
+      "hedges_g_female_vs_male_unadj": 0.221868,
+      "se_unadj": 0.092361,
+      "ci_lo": 0.04084,
+      "ci_hi": 0.402896,
+      "p_unadj": 0.015412,
+      "beta_female_xist_fga_adj": 0.036109,
+      "se_adj": 0.091826,
+      "p_adj": 0.694318,
+      "r2_model": 0.014641
+    },
+    {
+      "cancer": "LUAD",
+      "n_female": 274,
+      "n_male": 236,
+      "hedges_g_female_vs_male_unadj": 0.156375,
+      "se_unadj": 0.088943,
+      "ci_lo": -0.017954,
+      "ci_hi": 0.330704,
+      "p_unadj": 0.076996,
+      "beta_female_xist_fga_adj": 0.044206,
+      "se_adj": 0.191064,
+      "p_adj": 0.817124,
+      "r2_model": 0.007824
+    },
+    {
+      "cancer": "COADREAD",
+      "n_female": 279,
+      "n_male": 311,
+      "hedges_g_female_vs_male_unadj": -0.060704,
+      "se_unadj": 0.082479,
+      "ci_lo": -0.222363,
+      "ci_hi": 0.100955,
+      "p_unadj": 0.4615,
+      "beta_female_xist_fga_adj": -0.463955,
+      "se_adj": 0.181552,
+      "p_adj": 0.01086,
+      "r2_model": 0.036051
+    },
+    {
+      "cancer": "BRCA",
+      "n_female": 1070,
+      "n_male": 12,
+      "hedges_g_female_vs_male_unadj": 0.684984,
+      "se_unadj": 0.290663,
+      "ci_lo": 0.115285,
+      "ci_hi": 1.254683,
+      "p_unadj": 0.012539,
+      "beta_female_xist_fga_adj": -0.038933,
+      "se_adj": 0.237193,
+      "p_adj": 0.869651,
+      "r2_model": 0.026763
+    }
+  ],
+  "table_csv": "tables/109AvT_linc01278_sex_cancer_expression.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109AvT",
+      "status": "bot_MISS",
+      "code": "bot_MISS[NO_ORF_SPECIFIC_TRANSLATION_EVIDENCE]",
+      "reason": "TCGA RSEM quantifies HOST_TRANSCRIPT_EXPRESSION (LINC01278) only; ORF-specific cXnorep39 translation and direct protein abundance remain unresolved.",
+      "stage2_source": "Tumor Ribo-seq / Proteomics",
+      "imputed_as_zero": false
+    }
+  ]
+}

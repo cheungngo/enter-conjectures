@@ -1,0 +1,125 @@
+{
+  "n_total_witnesses": 15,
+  "witnesses": [
+    {
+      "study_id": "109BvA",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[MC38_GENOMIC_IDENTITY]",
+      "reason": "Only 10/73 audited MC38-associated records (PRJEB56522 MC38-K/L) have paired public WXS genomic provenance; GEO expression cohorts lack public somatic variant confirmation.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB56522"
+    },
+    {
+      "study_id": "109BvA",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[ANIMAL_OUTCOMES_NOT_PUBLIC]",
+      "reason": "Individual animal-level tumor growth curves and survival endpoints across MC38-K vs MC38-L laboratories are not deposited in harmonized public GEO matrices.",
+      "zero_imputed": false,
+      "upstream_url": ""
+    },
+    {
+      "study_id": "109BvB",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[UNANNOTATED_GENOME]",
+      "reason": "Spea multiplicata haplotype assemblies (GCA_054668525.1, GCA_054668515.1) and Pelobates cultripes (GCA_933207985.1) lack NCBI RefSeq proteome annotations; absence from protein annotations is preserved as unresolved rather than genomic deletion (Audit B04).",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_054668525.1/"
+    },
+    {
+      "study_id": "109BvB",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[BRCA1_FUNCTIONAL_STATUS]",
+      "reason": "DepMap 24Q2 genome-wide CRISPR gene-effect matrix (>300 MB) and promoter hypermethylation epigenetic silencing assays are staged in Colab Stage 2; TCGA somatic truncating/homdel states are analyzed live.",
+      "zero_imputed": false,
+      "upstream_url": "https://plus.figshare.com/articles/dataset/DepMap_24Q2_Public/25880521"
+    },
+    {
+      "study_id": "109BvC",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[POLE_VARIANT_UNCERTAIN]",
+      "reason": "Non-exonuclease POLE missense variants (C6 VUS) lack functional proofreading assays and are isolated from C1 pathogenic POLE-exo tumors (Audit B06: natural mite POLE1 loss is treated as a distinct biological perturbation from human POLE proofreading mutations).",
+      "zero_imputed": false,
+      "upstream_url": ""
+    },
+    {
+      "study_id": "109BvE",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[ATAC_DONOR_COUNTS]",
+      "reason": "GSE144329 deposits a single merged peak-summit BED file (3,048,494 summits) rather than donor-resolved accessibility count matrices; donor-level differential chromatin accessibility is marked bot_MISS.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE144nnn/GSE144329/suppl/GSE144329_summits.bed.gz"
+    },
+    {
+      "study_id": "109BvF",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[B2M_PROTEIN_NOT_ASSAYED]",
+      "reason": "Surface MHC-I / B2M protein abundance (IHC/flow/proteomics) is not uniformly available across TCGA cohorts; genomic disruption and bulk mRNA states are evaluated without extrapolating to surface protein loss.",
+      "zero_imputed": false,
+      "upstream_url": ""
+    },
+    {
+      "study_id": "109BvH",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[HIV_NEG_CONTROLS_NOT_IN_GSE53840]",
+      "reason": "GSE53840 profiles 120 HIV-positive whole-blood participants (111 with chronological age, 97 with complete flow cytometry) and zero HIV-negative controls; cross-sectional HIV+ vs HIV- case-control models require Stage-2 multi-cohort integration (GSE67705/GSE217633).",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53840"
+    },
+    {
+      "study_id": "109BvG",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[RNA_PROCESSING_NOT_MEASURED]",
+      "reason": "Bulk HTSeq gene counts in GSE122168 quantify steady-state mRNA abundance only; direct RNase L cleavage/religation and RTCB ligation kinetics are not measured (Audit B09).",
+      "zero_imputed": false,
+      "upstream_url": ""
+    },
+    {
+      "study_id": "109BvG",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[PROTEIN_EVIDENCE_UNAVAILABLE]",
+      "reason": "PRIDE immunopeptidomics (PXD019643, PXD020186) and Ribo-seq (GSE244176) raw archives are staged in Colab Stage 2; transcriptional shifts do not establish noncanonical peptide presentation.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ebi.ac.uk/pride/archive/projects/PXD019643"
+    },
+    {
+      "study_id": "109BvH",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[LONGITUDINAL_ART_REPLICATION_STAGED]",
+      "reason": "Longitudinal ART initiation methylation (GSE217633) and older PLWH cohort (GSE283506) full 850K archives are staged in Colab Stage 2; primary cross-sectional leukocyte-composition decomposition is executed live on GSE53840 (n=120) with measured flow-cytometry cell percentages.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE217nnn/GSE217633/suppl/"
+    },
+    {
+      "study_id": "109BvI",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[CXNOREP39_NOT_RESOLVED]",
+      "reason": "GTEx v8 and TCGA PanCancer gene matrices quantify the host lncRNA LINC01278 (ENSG00000235437) only; ORF-specific cXnorep39 (89 codons, LTR46_Xq11.1) transcription and translation are not resolved by gene-level counts (Audit B10).",
+      "zero_imputed": false,
+      "upstream_url": ""
+    },
+    {
+      "study_id": "109BvI",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[NO_DIRECT_MICROPROTEIN_EVIDENCE]",
+      "reason": "No direct mass-spectrometry microprotein confirmation for cXnorep39 is available in the audited public bulk expression matrices.",
+      "zero_imputed": false,
+      "upstream_url": ""
+    },
+    {
+      "study_id": "109BvJ",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[MULTI_DONOR_REPEAT_POPULATION]",
+      "reason": "GSE197769 profiles pooled MCF7 and HEK293-ZRT cell lines (cell-model dataset, not a multi-donor human cohort); cell-level correlations do not establish multi-donor population variance.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/bioproject/812019"
+    },
+    {
+      "study_id": "109BvK",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[ANTIBODY_PROTEIN_NOT_MEASURED]",
+      "reason": "Circulating hippopotamus immunoglobulin protein proteomics and functional binding assays are absent from public repositories; sequence/assembly evidence is separated from protein-level claims.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030028045.1/"
+    }
+  ]
+}

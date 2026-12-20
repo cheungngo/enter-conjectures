@@ -1,0 +1,71 @@
+{
+  "study_id": "109AvJ",
+  "title": "Evolutionary Adjudication of Natural PD-1 Loss across Mammals",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "INCONCLUSIVE",
+  "pangolin_both_species_pdcd1_absent": false,
+  "manis_javanica_other_checkpoints_present_of_5": 5,
+  "gene_presence_matrix": [
+    {
+      "species": "Manis_javanica",
+      "PDCD1": true,
+      "CD274": true,
+      "PDCD1LG2": true,
+      "CTLA4": true,
+      "LAG3": true,
+      "HAVCR2": true,
+      "TIGIT": true
+    },
+    {
+      "species": "Manis_pentadactyla",
+      "PDCD1": true,
+      "CD274": true,
+      "PDCD1LG2": true,
+      "CTLA4": true,
+      "LAG3": true,
+      "HAVCR2": true,
+      "TIGIT": true
+    },
+    {
+      "species": "Homo_sapiens",
+      "PDCD1": true,
+      "CD274": true,
+      "PDCD1LG2": true,
+      "CTLA4": true,
+      "LAG3": true,
+      "HAVCR2": true,
+      "TIGIT": true
+    },
+    {
+      "species": "Mus_musculus",
+      "PDCD1": true,
+      "CD274": true,
+      "PDCD1LG2": true,
+      "CTLA4": true,
+      "LAG3": true,
+      "HAVCR2": true,
+      "TIGIT": true
+    },
+    {
+      "species": "Canis_lupus",
+      "PDCD1": true,
+      "CD274": true,
+      "PDCD1LG2": true,
+      "CTLA4": true,
+      "LAG3": true,
+      "HAVCR2": true,
+      "TIGIT": true
+    }
+  ],
+  "table_csv": "tables/109AvJ_mammalian_pd1_loss_audit.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109AvJ",
+      "status": "bot_MISS",
+      "code": "bot_MISS[INSUFFICIENT_INDEPENDENT_EVOLUTIONARY_EVENTS]",
+      "reason": "Both Manis species belong to a single Pholidota clade (1 independent evolutionary event); synteny-level exon pseudogene inspection staged for Colab Pro Stage 2.",
+      "stage2_source": "Sunda pangolin GCF_040802235.1 genomic region",
+      "imputed_as_zero": false
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "study_id": "109AvC",
+  "title": "MC38 Tumor Microenvironment Reproducibility Atlas",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "CONTEXT_DEPENDENT",
+  "gse189469_tme_modules": [
+    {
+      "tme_module": "CD8_Cytotoxic",
+      "n_genes_present": 5,
+      "cv_across_samples": 0.206664,
+      "hedges_g_pd1_vs_ck": 2.083133,
+      "ci_lo": 0.395847,
+      "ci_hi": 3.770419,
+      "p_welch": 0.012048
+    },
+    {
+      "tme_module": "Myeloid_Macrophage",
+      "n_genes_present": 5,
+      "cv_across_samples": 0.044714,
+      "hedges_g_pd1_vs_ck": -0.133956,
+      "ci_lo": -1.521267,
+      "ci_hi": 1.253354,
+      "p_welch": 0.798122
+    },
+    {
+      "tme_module": "Checkpoint_Exhaustion",
+      "n_genes_present": 6,
+      "cv_across_samples": 0.231797,
+      "hedges_g_pd1_vs_ck": 2.599969,
+      "ci_lo": 0.765984,
+      "ci_hi": 4.433954,
+      "p_welch": 0.00332
+    },
+    {
+      "tme_module": "CAF_Stroma",
+      "n_genes_present": 5,
+      "cv_across_samples": 0.055578,
+      "hedges_g_pd1_vs_ck": 0.810869,
+      "ci_lo": -0.624793,
+      "ci_hi": 2.246532,
+      "p_welch": 0.148434
+    }
+  ],
+  "gse136125_pooled_libraries": 2,
+  "table_csv": "tables/109AvC_mc38_tme_reproducibility.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109AvC",
+      "status": "bot_MISS",
+      "code": "bot_MISS[NO_INDEPENDENT_ANIMAL_IDENTIFIERS]",
+      "reason": "GSE136125 scRNA-seq deposits only 2 pooled immune-cell libraries without individual animal donor IDs.",
+      "stage2_source": "GSE136125_RAW.tar (51.8 MB) / GSE242839",
+      "imputed_as_zero": false
+    }
+  ]
+}

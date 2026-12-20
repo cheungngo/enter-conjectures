@@ -1,0 +1,422 @@
+{
+  "study_id": "109BvD",
+  "title": "Natural PD-1 Loss & Human Immunotherapy Toxicity",
+  "track": "Track 2: Comparative Immune Regulation & Human Clinical Immunogenomics",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "SUPPORTED",
+  "evidence_grade": "A",
+  "governance": {
+    "PROGRAMME": "EC-2026",
+    "SUITE": "109B",
+    "VERSION": "2.0.0",
+    "GOVERNANCE_SPEC": "ENTER-SIS 4.2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "REQUEST_ONLY_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "SILENT_IMPUTATION": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "ANIMAL_LEVEL_INFERENCE": true,
+    "SPECIES_LEVEL_INFERENCE": true,
+    "STRICT_GROUPED_CV": true,
+    "TRAINING_ONLY_PREPROCESSING": true,
+    "REQUIRE_BASELINE_MODEL": true,
+    "FDR_THRESHOLD": 0.05,
+    "CONFIDENCE_LEVEL": 0.95,
+    "STRICT_JSON": true,
+    "SHA256_ARTIFACT_MANIFEST": true
+  },
+  "datasets": [
+    "Manis javanica / Jaculus jaculus (NCBI v2)",
+    "GSE186143 (Melanoma PBMC irAE, n=53)",
+    "GSE78220 (Anti-PD-1 Response, n=28)"
+  ],
+  "comparative_pd1_orthology": {
+    "Homo_sapiens": {
+      "PDCD1": true,
+      "CD274": true,
+      "CTLA4": true
+    },
+    "Manis_javanica": {
+      "PDCD1": true,
+      "CD274": true,
+      "CTLA4": true
+    },
+    "Jaculus_jaculus": {
+      "PDCD1": false,
+      "CD274": false,
+      "CTLA4": true
+    }
+  },
+  "gse186143_toxicity_cohort": {
+    "n_clinical_patients": 60,
+    "n_severe_irae_ge3": 21,
+    "n_mild_or_none_lt3": 39,
+    "cohort_counts": {
+      "Bulk cohort 2": 27,
+      "Bulk cohort 1": 26,
+      "Single-cell discovery": 7
+    },
+    "module_associations": {
+      "M06_Checkpoints": {
+        "unadjusted_severe_vs_mild": {
+          "n1": 21,
+          "n0": 39,
+          "mean1": 0.10636190756601555,
+          "mean0": -0.05727179638170043,
+          "diff": 0.16363370394771598,
+          "se": 0.1621861120478801,
+          "ci_95_low": -0.16264268795813724,
+          "ci_95_high": 0.4899100958535692,
+          "hedges_g": 0.25688582700201423,
+          "p_welch": 0.3181765500539772,
+          "delta_tost": 0.25,
+          "tost_p": 0.2984395670403859,
+          "equivalent_at_delta": false,
+          "classification": "INCONCLUSIVE",
+          "engine": "welch_t + welch_tost_equivalence",
+          "q_bh": 0.3181765500539772
+        },
+        "clinical_and_leukocyte_adjusted": {
+          "n": 60,
+          "beta": 0.294989547876246,
+          "se": 0.29061687180875645,
+          "ci_95_low": -0.28766219921113345,
+          "ci_95_high": 0.8776412949636254,
+          "p_value": 0.31461033208589156,
+          "engine": "ols_hc3",
+          "q_bh": 0.4289418553412617
+        }
+      },
+      "CD4_Memory_Act": {
+        "unadjusted_severe_vs_mild": {
+          "n1": 21,
+          "n0": 39,
+          "mean1": 0.4340768287725485,
+          "mean0": -0.23373367703137207,
+          "diff": 0.6678105058039205,
+          "se": 0.1864981452402377,
+          "ci_95_low": 0.2941545500692601,
+          "ci_95_high": 1.041466461538581,
+          "hedges_g": 0.8463006988117392,
+          "p_welch": 0.0007200525648952564,
+          "delta_tost": 0.25,
+          "tost_p": 0.9854574825070977,
+          "equivalent_at_delta": false,
+          "classification": "SUPPORTED",
+          "engine": "welch_t + welch_tost_equivalence",
+          "q_bh": 0.003600262824476282
+        },
+        "clinical_and_leukocyte_adjusted": {
+          "n": 60,
+          "beta": 0.8537846397771156,
+          "se": 0.2680536853968543,
+          "ci_95_low": 0.316369357802485,
+          "ci_95_high": 1.3911999217517463,
+          "p_value": 0.0024039063076628842,
+          "engine": "ols_hc3",
+          "q_bh": 0.012019531538314419
+        }
+      },
+      "M10_ISG_RNA": {
+        "unadjusted_severe_vs_mild": {
+          "n1": 21,
+          "n0": 39,
+          "mean1": 0.16342408353913437,
+          "mean0": -0.08799758344414933,
+          "diff": 0.2514216669832837,
+          "se": 0.1607122476081749,
+          "ci_95_low": -0.07062206832979379,
+          "ci_95_high": 0.5734654022963612,
+          "hedges_g": 0.37133969721657806,
+          "p_welch": 0.12343043352569175,
+          "delta_tost": 0.25,
+          "tost_p": 0.5035130768039389,
+          "equivalent_at_delta": false,
+          "classification": "INCONCLUSIVE",
+          "engine": "welch_t + welch_tost_equivalence",
+          "q_bh": 0.15428804190711468
+        },
+        "clinical_and_leukocyte_adjusted": {
+          "n": 60,
+          "beta": 0.14155180246370375,
+          "se": 0.17760591789251454,
+          "ci_95_low": -0.21452662377862725,
+          "ci_95_high": 0.49763022870603474,
+          "p_value": 0.4289418553412617,
+          "engine": "ols_hc3",
+          "q_bh": 0.4289418553412617
+        }
+      },
+      "M09_ImmuneComp": {
+        "unadjusted_severe_vs_mild": {
+          "n1": 21,
+          "n0": 39,
+          "mean1": 0.31375990225521155,
+          "mean0": -0.16894763967588283,
+          "diff": 0.4827075419310944,
+          "se": 0.17620872883204908,
+          "ci_95_low": 0.12806611957725267,
+          "ci_95_high": 0.8373489642849361,
+          "hedges_g": 0.7017077698820886,
+          "p_welch": 0.00871524644742624,
+          "delta_tost": 0.25,
+          "tost_p": 0.9034384886589382,
+          "equivalent_at_delta": false,
+          "classification": "SUPPORTED",
+          "engine": "welch_t + welch_tost_equivalence",
+          "q_bh": 0.021788116118565605
+        },
+        "clinical_and_leukocyte_adjusted": {
+          "n": 60,
+          "beta": 0.5607960344831648,
+          "se": 0.3080018392965151,
+          "ci_95_low": -0.05671047384624461,
+          "ci_95_high": 1.1783025428125744,
+          "p_value": 0.07418671581026812,
+          "engine": "ols_hc3",
+          "q_bh": 0.18546678952567028
+        }
+      },
+      "Myeloid_Comp": {
+        "unadjusted_severe_vs_mild": {
+          "n1": 21,
+          "n0": 39,
+          "mean1": 0.2290167811678629,
+          "mean0": -0.12331672832115614,
+          "diff": 0.35233350948901904,
+          "se": 0.1723324857808796,
+          "ci_95_low": 0.006527067735769165,
+          "ci_95_high": 0.6981399512422689,
+          "hedges_g": 0.4999998726208638,
+          "p_welch": 0.04597978783741066,
+          "delta_tost": 0.25,
+          "tost_p": 0.7223952296489711,
+          "equivalent_at_delta": false,
+          "classification": "SUPPORTED",
+          "engine": "welch_t + welch_tost_equivalence",
+          "q_bh": 0.07663297972901777
+        },
+        "clinical_and_leukocyte_adjusted": {
+          "n": 60,
+          "beta": 0.21563281520268557,
+          "se": 0.26706509313386984,
+          "ci_95_low": -0.3195775914908762,
+          "ci_95_high": 0.7508432218962473,
+          "p_value": 0.4229046419784137,
+          "engine": "ols_hc3",
+          "q_bh": 0.4289418553412617
+        }
+      }
+    },
+    "cohort_split_replication": {
+      "Bulk cohort 1": {
+        "n": 26,
+        "n_severe_irae": 5,
+        "M06_Checkpoints_diff": {
+          "n1": 5,
+          "n0": 21,
+          "mean1": 0.38995644071137203,
+          "mean0": -0.11268019559130818,
+          "diff": 0.5026366363026802,
+          "se": 0.4742587325490036,
+          "ci_95_low": -0.6999523457259038,
+          "ci_95_high": 1.7052256183312642,
+          "hedges_g": 0.5957557174766772,
+          "p_welch": 0.33561698040202176,
+          "delta_tost": 0.25,
+          "tost_p": 0.6919709744453157,
+          "equivalent_at_delta": false,
+          "classification": "INCONCLUSIVE",
+          "engine": "welch_t + welch_tost_equivalence"
+        },
+        "CD4_Memory_Act_diff": {
+          "n1": 5,
+          "n0": 21,
+          "mean1": 0.24057589114242628,
+          "mean0": -0.4387171625716186,
+          "diff": 0.6792930537140449,
+          "se": 0.28674713637761995,
+          "ci_95_low": 0.05770597076935713,
+          "ci_95_high": 1.3008801366587326,
+          "hedges_g": 0.773167437349494,
+          "p_welch": 0.03458718291362471,
+          "delta_tost": 0.25,
+          "tost_p": 0.9204864253398858,
+          "equivalent_at_delta": false,
+          "classification": "SUPPORTED",
+          "engine": "welch_t + welch_tost_equivalence"
+        }
+      },
+      "Bulk cohort 2": {
+        "n": 27,
+        "n_severe_irae": 12,
+        "M06_Checkpoints_diff": {
+          "n1": 12,
+          "n0": 15,
+          "mean1": 0.0047315328390010345,
+          "mean0": 0.04715454956435659,
+          "diff": -0.04242301672535556,
+          "se": 0.17646581199434103,
+          "ci_95_low": -0.4062229666331002,
+          "ci_95_high": 0.32137693318238914,
+          "hedges_g": -0.08661332540285156,
+          "p_welch": 0.8120160727994425,
+          "delta_tost": 0.25,
+          "tost_p": 0.12538459298774945,
+          "equivalent_at_delta": false,
+          "classification": "INCONCLUSIVE",
+          "engine": "welch_t + welch_tost_equivalence"
+        },
+        "CD4_Memory_Act_diff": {
+          "n1": 12,
+          "n0": 15,
+          "mean1": 0.538866678775751,
+          "mean0": -0.11333271493678647,
+          "diff": 0.6521993937125374,
+          "se": 0.2602181159146674,
+          "ci_95_low": 0.11620185225149637,
+          "ci_95_high": 1.1881969351735786,
+          "hedges_g": 0.9118046502988049,
+          "p_welch": 0.01908748124656011,
+          "delta_tost": 0.25,
+          "tost_p": 0.9326036114628685,
+          "equivalent_at_delta": false,
+          "classification": "SUPPORTED",
+          "engine": "welch_t + welch_tost_equivalence"
+        }
+      },
+      "Single-cell discovery": {
+        "n": 7,
+        "n_severe_irae": 4,
+        "M06_Checkpoints_diff": {
+          "n1": 4,
+          "n0": 3,
+          "mean1": 0.05675986531536359,
+          "mean0": -0.19154473164473074,
+          "diff": 0.24830459696009433,
+          "se": 0.2092248716060106,
+          "ci_95_low": -0.29667259571436233,
+          "ci_95_high": 0.793281789634551,
+          "hedges_g": 0.6992206409021277,
+          "p_welch": 0.29081033422561003,
+          "delta_tost": 0.25,
+          "tost_p": 0.4969305743962408,
+          "equivalent_at_delta": false,
+          "classification": "INCONCLUSIVE",
+          "engine": "welch_t + welch_tost_equivalence"
+        },
+        "CD4_Memory_Act_diff": {
+          "n1": 4,
+          "n0": 3,
+          "mean1": 0.36158345080059356,
+          "mean0": 0.5991459112774261,
+          "diff": -0.23756246047683255,
+          "se": 0.4964539525201438,
+          "ci_95_low": -1.5219616058875312,
+          "ci_95_high": 1.0468366849338662,
+          "hedges_g": -0.2975392318960025,
+          "p_welch": 0.6528854185573998,
+          "delta_tost": 0.25,
+          "tost_p": 0.49050093893529456,
+          "equivalent_at_delta": false,
+          "classification": "INCONCLUSIVE",
+          "engine": "welch_t + welch_tost_equivalence"
+        }
+      }
+    },
+    "nested_cv_prediction": {
+      "clinical_only": {
+        "n": 60,
+        "n_pos": 21,
+        "n_neg": 39,
+        "k_folds": 5,
+        "oof_auc": 0.7435897435897436,
+        "oof_auc_ci_95": [
+          0.5957160725453409,
+          0.863392122583299
+        ],
+        "mean_fold_auc": 0.8141071428571429,
+        "brier_score": 0.18695437320434627,
+        "calibration_slope": 0.9310830993028796,
+        "calibration_intercept": -0.07418480334502868
+      },
+      "molecular_only": {
+        "n": 60,
+        "n_pos": 21,
+        "n_neg": 39,
+        "k_folds": 5,
+        "oof_auc": 0.7326007326007326,
+        "oof_auc_ci_95": [
+          0.5920808407221452,
+          0.8611840277777778
+        ],
+        "mean_fold_auc": 0.7458928571428571,
+        "brier_score": 0.2086108594087824,
+        "calibration_slope": 0.5093372595364438,
+        "calibration_intercept": -0.27916620051348073
+      },
+      "combined_clinical_plus_molecular": {
+        "n": 60,
+        "n_pos": 21,
+        "n_neg": 39,
+        "k_folds": 5,
+        "oof_auc": 0.8559218559218559,
+        "oof_auc_ci_95": [
+          0.743240730997229,
+          0.9536805419842355
+        ],
+        "mean_fold_auc": 0.8625,
+        "brier_score": 0.1424230346433221,
+        "calibration_slope": 0.9330812263361562,
+        "calibration_intercept": -0.04691074351513175
+      },
+      "delta_auc_combined_minus_clinical": 0.11233211233211227
+    }
+  },
+  "gse78220_antipd1_response_isolated": {
+    "n_patients": 28,
+    "n_responders": 15,
+    "n_nonresponders": 13,
+    "M06_Checkpoints_resp_vs_nonresp": {
+      "n1": 15,
+      "n0": 13,
+      "mean1": -0.05898442970930368,
+      "mean0": 0.06805895735688884,
+      "diff": -0.12704338706619253,
+      "se": 0.26701390048724377,
+      "ci_95_low": -0.6795404485128343,
+      "ci_95_high": 0.42545367438044923,
+      "hedges_g": -0.1779673517553852,
+      "p_welch": 0.6387297913849288,
+      "delta_tost": 0.25,
+      "tost_p": 0.32475481373414183,
+      "equivalent_at_delta": false,
+      "classification": "INCONCLUSIVE",
+      "engine": "welch_t + welch_tost_equivalence"
+    },
+    "M09_Immune_resp_vs_nonresp": {
+      "n1": 15,
+      "n0": 13,
+      "mean1": -0.021276381779011498,
+      "mean0": 0.024549671283474815,
+      "diff": -0.04582605306248631,
+      "se": 0.3200710421496923,
+      "ci_95_low": -0.708742187034718,
+      "ci_95_high": 0.6170900809097454,
+      "hedges_g": -0.05365951378176777,
+      "p_welch": 0.8874262131244532,
+      "delta_tost": 0.25,
+      "tost_p": 0.264986934517459,
+      "equivalent_at_delta": false,
+      "classification": "INCONCLUSIVE",
+      "engine": "welch_t + welch_tost_equivalence"
+    },
+    "audit_b07_separation_note": "GSE78220 tumor response is strictly isolated from GSE186143 pretreatment PBMC irAE toxicity."
+  },
+  "table_csv": "tables/109BvD_irae_toxicity_models.csv",
+  "bot_miss_witnesses": [],
+  "runtime_sec": 6.057
+}

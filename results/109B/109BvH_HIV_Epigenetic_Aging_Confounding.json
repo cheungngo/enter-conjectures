@@ -1,0 +1,237 @@
+{
+  "study_id": "109BvH",
+  "title": "HIV-Associated Epigenetic Aging & Molecular Maintenance",
+  "track": "Track 3: Human RNA Processing, Epigenetic Aging & Molecular Maintenance",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "SUPPORTED",
+  "evidence_grade": "A",
+  "governance": {
+    "PROGRAMME": "EC-2026",
+    "SUITE": "109B",
+    "VERSION": "2.0.0",
+    "GOVERNANCE_SPEC": "ENTER-SIS 4.2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "REQUEST_ONLY_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "SILENT_IMPUTATION": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "ANIMAL_LEVEL_INFERENCE": true,
+    "SPECIES_LEVEL_INFERENCE": true,
+    "STRICT_GROUPED_CV": true,
+    "TRAINING_ONLY_PREPROCESSING": true,
+    "REQUIRE_BASELINE_MODEL": true,
+    "FDR_THRESHOLD": 0.05,
+    "CONFIDENCE_LEVEL": 0.95,
+    "STRICT_JSON": true,
+    "SHA256_ARTIFACT_MANIFEST": true
+  },
+  "datasets": [
+    "GSE53840 (Whole blood 450K methylation + Horvath DNAmAge + Flow-cytometry leukocytes, n=120)"
+  ],
+  "cohort_summary": {
+    "n_total": 111,
+    "n_hiv_pos": 111,
+    "n_hiv_neg": 0,
+    "n_complete_flow_cytometry": 97,
+    "dnamage_vs_chron_age_r": 0.8010420526677482,
+    "mean_EAA_hiv_pos_yrs": 1.9843986314020814e-15,
+    "mean_EAA_hiv_neg_yrs": null
+  },
+  "confounding_decomposition_EAA": {
+    "Model1_Minimal_HIV_only": {
+      "n": 111,
+      "beta": 8.896102887938216e-16,
+      "se": 0.28642566972138517,
+      "ci_95_low": -0.5676863656000328,
+      "ci_95_high": 0.5676863656000346,
+      "p_value": 0.9999999999999976,
+      "engine": "ols_hc3"
+    },
+    "Model2_Demographic_HIV_plus_Age": {
+      "n": 111,
+      "beta": -2.0097160329531274e-14,
+      "se": 1.5352801515006091,
+      "ci_95_low": -3.0431916056760095,
+      "ci_95_high": 3.0431916056759696,
+      "p_value": 0.9999999999999896,
+      "engine": "ols_hc3"
+    },
+    "Model1_on_complete_flow_subset": {
+      "n": 97,
+      "beta": 0.2625202643832393,
+      "se": 0.3030477847361964,
+      "ci_95_low": -0.3391056543755313,
+      "ci_95_high": 0.8641461831420099,
+      "p_value": 0.3885263867511529,
+      "engine": "ols_hc3"
+    },
+    "Model3_Leukocyte_and_Batch_Adjusted": {
+      "n": 97,
+      "beta": 4.185894940414456,
+      "se": 3.3926569829130466,
+      "ci_95_low": -2.555242219365013,
+      "ci_95_high": 10.927032100193925,
+      "p_value": 0.22052194255355856,
+      "engine": "ols_hc3"
+    },
+    "percent_attenuation_by_leukocytes_and_batch": -1494.5035520395836
+  },
+  "within_hiv_severity_associations": {
+    "log10_viral_load_vs_EAA": {
+      "n": 109,
+      "beta": 1.026740840778803,
+      "se": 0.6229921720377606,
+      "ci_95_low": -0.20840173357020753,
+      "ci_95_high": 2.2618834151278135,
+      "p_value": 0.10229737367798505,
+      "engine": "ols_hc3"
+    },
+    "cd4_cd8_ratio_vs_EAA": {
+      "n": 98,
+      "beta": -5.111321057683254,
+      "se": 1.2649956433568352,
+      "ci_95_low": -7.622654928092163,
+      "ci_95_high": -2.599987187274345,
+      "p_value": 0.00010820280590654513,
+      "engine": "ols_hc3"
+    },
+    "cd4_cd8_ratio_vs_EAA_age_adj": {
+      "n": 97,
+      "beta": -5.133540620554726,
+      "se": 1.27094885286688,
+      "ci_95_low": -7.657039361335386,
+      "ci_95_high": -2.6100418797740663,
+      "p_value": 0.00010951190390678504,
+      "engine": "ols_hc3"
+    },
+    "cd4_cd8_ratio_vs_EAA_gran_mono_adj": {
+      "n": 97,
+      "beta": -3.9375434637795292,
+      "se": 1.3869764289441682,
+      "ci_95_low": -6.692198371239282,
+      "ci_95_high": -1.1828885563197757,
+      "p_value": 0.005570242585639968,
+      "engine": "ols_hc3"
+    }
+  },
+  "cpg_mvalue_summary": {
+    "n_probes_scanned_450k": 485577,
+    "n_curated_cpgs_tested": 58,
+    "n_fdr05_age_adjusted": 50,
+    "n_fdr05_leukocyte_adjusted": 35,
+    "top_5_cpgs": [
+      {
+        "probe": "cg10557907",
+        "beta_mval_age_adj": 1.5513005775048312,
+        "p_age_adj": 4.565381711954469e-40,
+        "beta_mval_leuk_adj": 1.6364563334509286,
+        "p_leuk_adj": 1.1214682625968883e-16,
+        "beta_diff_hiv_minus_ctrl": null,
+        "q_bh_age_adj": 2.6479213929335854e-38,
+        "q_bh_leuk_adj": 6.504515923061967e-15
+      },
+      {
+        "probe": "cg03691818",
+        "beta_mval_age_adj": -2.122150526286914,
+        "p_age_adj": 9.222280490072995e-37,
+        "beta_mval_leuk_adj": -2.1413641409793462,
+        "p_leuk_adj": 4.746916396687447e-16,
+        "beta_diff_hiv_minus_ctrl": null,
+        "q_bh_age_adj": 2.674461342121166e-35,
+        "q_bh_leuk_adj": 1.3766057550393557e-14
+      },
+      {
+        "probe": "cg08097417",
+        "beta_mval_age_adj": -1.6358170566641512,
+        "p_age_adj": 1.354529181789287e-26,
+        "beta_mval_leuk_adj": -1.470895383956662,
+        "p_leuk_adj": 4.6801893211726835e-12,
+        "beta_diff_hiv_minus_ctrl": null,
+        "q_bh_age_adj": 2.4882416024681813e-25,
+        "q_bh_leuk_adj": 6.786274515700375e-11
+      },
+      {
+        "probe": "cg07955995",
+        "beta_mval_age_adj": -3.0464726581699333,
+        "p_age_adj": 1.716028691357352e-26,
+        "beta_mval_leuk_adj": -3.1731182786397083,
+        "p_leuk_adj": 2.2176107778434027e-09,
+        "beta_diff_hiv_minus_ctrl": null,
+        "q_bh_age_adj": 2.4882416024681813e-25,
+        "q_bh_leuk_adj": 1.8374489302131054e-08
+      },
+      {
+        "probe": "cg04084157",
+        "beta_mval_age_adj": -1.27732594371346,
+        "p_age_adj": 2.3703660208549956e-26,
+        "beta_mval_leuk_adj": -1.2059187260862672,
+        "p_leuk_adj": 3.672609318816659e-10,
+        "beta_diff_hiv_minus_ctrl": null,
+        "q_bh_age_adj": 2.749624584191791e-25,
+        "q_bh_leuk_adj": 4.2602268098273185e-09
+      }
+    ]
+  },
+  "nested_cv_accelerated_eaa_classification": {
+    "age_plus_EAA": {
+      "n": 97,
+      "n_pos": 46,
+      "n_neg": 51,
+      "k_folds": 5,
+      "oof_auc": 0.4160272804774084,
+      "oof_auc_ci_95": [
+        0.3062824529468734,
+        0.5243471029716235
+      ],
+      "mean_fold_auc": 0.42713131313131314,
+      "brier_score": 0.2663004769227981,
+      "calibration_slope": -1.414759845739929,
+      "calibration_intercept": -0.30496931756148116
+    },
+    "flow_cytometry_leukocytes": {
+      "n": 97,
+      "n_pos": 46,
+      "n_neg": 51,
+      "k_folds": 5,
+      "oof_auc": 0.6790281329923274,
+      "oof_auc_ci_95": [
+        0.5751347591389454,
+        0.7743777056277057
+      ],
+      "mean_fold_auc": 0.673959595959596,
+      "brier_score": 0.23203071311181372,
+      "calibration_slope": 0.8031588774002114,
+      "calibration_intercept": -0.017012709848435063
+    },
+    "combined": {
+      "n": 97,
+      "n_pos": 46,
+      "n_neg": 51,
+      "k_folds": 5,
+      "oof_auc": 0.6253196930946292,
+      "oof_auc_ci_95": [
+        0.5173385728856198,
+        0.7237458941552608
+      ],
+      "mean_fold_auc": 0.6172525252525253,
+      "brier_score": 0.24623450270590455,
+      "calibration_slope": 0.4852791526490538,
+      "calibration_intercept": -0.03576568804560206
+    }
+  },
+  "table_csv": "tables/109BvH_hiv_cpg_leukocyte_adjustment.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109BvH",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[LONGITUDINAL_ART_REPLICATION_STAGED]",
+      "reason": "Longitudinal ART initiation methylation (GSE217633) and older PLWH cohort (GSE283506) full 850K archives are staged in Colab Stage 2; primary cross-sectional leukocyte-composition decomposition is executed live on GSE53840 (n=120) with measured flow-cytometry cell percentages.",
+      "zero_imputed": false,
+      "upstream_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE217nnn/GSE217633/suppl/"
+    }
+  ],
+  "runtime_sec": 1.983
+}

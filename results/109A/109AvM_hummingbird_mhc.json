@@ -1,0 +1,79 @@
+{
+  "study_id": "109AvM",
+  "title": "Hummingbird Antigen-Presentation Gene-Loss Audit",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "EXPLORATORY_ONLY",
+  "calypte_anna_gene_presence": {
+    "B2M": true,
+    "CD8A": false,
+    "CD8B": true,
+    "TAP1": false,
+    "TAP2": false,
+    "CD4": false
+  },
+  "avian_matrix": [
+    {
+      "species": "Calypte_anna",
+      "accession": "GCF_003957555.1",
+      "assembly_level": "Chromosome",
+      "scaffold_n50_mb": 74.081004,
+      "protein_coding_genes": 14711,
+      "B2M": true,
+      "CD8A": false,
+      "CD8B": true,
+      "TAP1": false,
+      "TAP2": false,
+      "CD4": false
+    },
+    {
+      "species": "Chaetura_pelagica",
+      "accession": "GCF_000747805.1",
+      "assembly_level": "",
+      "scaffold_n50_mb": 0.0,
+      "protein_coding_genes": 0,
+      "B2M": true,
+      "CD8A": true,
+      "CD8B": true,
+      "TAP1": true,
+      "TAP2": true,
+      "CD4": true
+    },
+    {
+      "species": "Gallus_gallus",
+      "accession": "GCF_016699485.2",
+      "assembly_level": "Chromosome",
+      "scaffold_n50_mb": 90.861225,
+      "protein_coding_genes": 18023,
+      "B2M": true,
+      "CD8A": true,
+      "CD8B": true,
+      "TAP1": true,
+      "TAP2": true,
+      "CD4": true
+    },
+    {
+      "species": "Taeniopygia_guttata",
+      "accession": "GCF_003957565.2",
+      "assembly_level": "Chromosome",
+      "scaffold_n50_mb": 70.982421,
+      "protein_coding_genes": 16520,
+      "B2M": true,
+      "CD8A": true,
+      "CD8B": true,
+      "TAP1": false,
+      "TAP2": false,
+      "CD4": true
+    }
+  ],
+  "table_csv": "tables/109AvM_avian_antigen_presentation_audit.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109AvM",
+      "status": "bot_MISS",
+      "code": "bot_MISS[ORTHOLOG_STATUS_UNRESOLVED]",
+      "reason": "Rapidly evolving avian MHC-I/CD8 loci require direct syntenic microchromosome alignment across B10K assemblies; Profile-1 audits RefSeq chromosome-level assemblies.",
+      "stage2_source": "B10K & multi-hummingbird FASTA synteny",
+      "imputed_as_zero": false
+    }
+  ]
+}

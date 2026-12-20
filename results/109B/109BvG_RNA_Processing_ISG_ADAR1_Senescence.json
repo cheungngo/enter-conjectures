@@ -1,0 +1,264 @@
+{
+  "study_id": "109BvG",
+  "title": "ADAR1-Associated RNA Processing & Noncanonical Translation Evidence",
+  "track": "Track 3: Human RNA Processing, Epigenetic Aging & Molecular Maintenance",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "SUPPORTED",
+  "evidence_grade": "B",
+  "governance": {
+    "PROGRAMME": "EC-2026",
+    "SUITE": "109B",
+    "VERSION": "2.0.0",
+    "GOVERNANCE_SPEC": "ENTER-SIS 4.2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "REQUEST_ONLY_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "SILENT_IMPUTATION": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "ANIMAL_LEVEL_INFERENCE": true,
+    "SPECIES_LEVEL_INFERENCE": true,
+    "STRICT_GROUPED_CV": true,
+    "TRAINING_ONLY_PREPROCESSING": true,
+    "REQUIRE_BASELINE_MODEL": true,
+    "FDR_THRESHOLD": 0.05,
+    "CONFIDENCE_LEVEL": 0.95,
+    "STRICT_JSON": true,
+    "SHA256_ARTIFACT_MANIFEST": true
+  },
+  "datasets": [
+    "GSE122168 (20 lung cancer RNA-seq samples)",
+    "PXD019643 / PXD020186 (staged)"
+  ],
+  "audit_design_verification": {
+    "n_samples": 20,
+    "design_cells": [
+      {
+        "cell_line": "A549",
+        "perturbation": "ADAR1_KO",
+        "treatment": "IFNB",
+        "n_samples": 2
+      },
+      {
+        "cell_line": "A549",
+        "perturbation": "ADAR1_KO",
+        "treatment": "Vehicle",
+        "n_samples": 2
+      },
+      {
+        "cell_line": "A549",
+        "perturbation": "Control_sg",
+        "treatment": "IFNB",
+        "n_samples": 2
+      },
+      {
+        "cell_line": "A549",
+        "perturbation": "Control_sg",
+        "treatment": "Vehicle",
+        "n_samples": 2
+      },
+      {
+        "cell_line": "H1650",
+        "perturbation": "ADAR1_KO",
+        "treatment": "Vehicle",
+        "n_samples": 2
+      },
+      {
+        "cell_line": "H1650",
+        "perturbation": "Control_sg",
+        "treatment": "Vehicle",
+        "n_samples": 2
+      },
+      {
+        "cell_line": "HCC366",
+        "perturbation": "ADAR1_KO",
+        "treatment": "Vehicle",
+        "n_samples": 2
+      },
+      {
+        "cell_line": "HCC366",
+        "perturbation": "Control_sg",
+        "treatment": "Vehicle",
+        "n_samples": 2
+      },
+      {
+        "cell_line": "OTHER",
+        "perturbation": "ADAR1_KO",
+        "treatment": "Vehicle",
+        "n_samples": 2
+      },
+      {
+        "cell_line": "OTHER",
+        "perturbation": "Control_sg",
+        "treatment": "Vehicle",
+        "n_samples": 2
+      }
+    ],
+    "note": "Verified Section 2.1 audit: IFN-beta treatment is represented specifically in A549, not a complete 4-cell-line factorial design."
+  },
+  "a549_ISG_IFNB_vs_Vehicle": {
+    "n1": 4,
+    "n0": 4,
+    "mean1": 1.163402782474858,
+    "mean0": -1.5407985673423223,
+    "diff": 2.7042013498171804,
+    "se": 0.029873088107727246,
+    "ci_95_low": 2.6244880835784157,
+    "ci_95_high": 2.783914616055945,
+    "hedges_g": 55.660367219048226,
+    "p_welch": 1.9180771772319147e-08,
+    "delta_tost": 0.25,
+    "tost_p": 0.9999999852304746,
+    "equivalent_at_delta": false,
+    "classification": "SUPPORTED",
+    "engine": "welch_t + welch_tost_equivalence"
+  },
+  "a549_ISG_ADAR1KO_vs_Control": {
+    "n1": 4,
+    "n0": 4,
+    "mean1": -0.1782415677666251,
+    "mean0": -0.19915421710083941,
+    "diff": 0.020912649334214328,
+    "se": 1.1043566762154213,
+    "ci_95_low": -2.6828706524982997,
+    "ci_95_high": 2.7246959511667286,
+    "hedges_g": 0.011643588702720557,
+    "p_welch": 0.9855071552802136,
+    "delta_tost": 0.25,
+    "tost_p": 0.4212717036730348,
+    "equivalent_at_delta": false,
+    "classification": "INCONCLUSIVE",
+    "engine": "welch_t + welch_tost_equivalence"
+  },
+  "non_a549_ISG_ADAR1KO_vs_Control": {
+    "n1": 6,
+    "n0": 6,
+    "mean1": 0.16243818235307883,
+    "mean0": 0.08915900755856408,
+    "diff": 0.07327917479451475,
+    "se": 0.15530262387846003,
+    "ci_95_low": -0.30399716646856817,
+    "ci_95_high": 0.45055551605759764,
+    "hedges_g": 0.25146586651986874,
+    "p_welch": 0.6532234682759223,
+    "delta_tost": 0.25,
+    "tost_p": 0.14865487011616643,
+    "equivalent_at_delta": false,
+    "classification": "INCONCLUSIVE",
+    "engine": "welch_t + welch_tost_equivalence"
+  },
+  "gene_level_transcriptional_summary": [
+    {
+      "gene": "ADAR",
+      "a549_ADAR1KO_vs_Ctrl_diff": -0.8852974309321606,
+      "a549_ADAR1KO_vs_Ctrl_p": 0.25868288386581506,
+      "a549_IFNB_vs_Veh_diff": 1.6524452210306304,
+      "a549_IFNB_vs_Veh_p": 0.011448049575421006,
+      "evidence_tier": "G1_REPRODUCIBLE_TRANSCRIPTION_ONLY",
+      "a549_ADAR1KO_vs_Ctrl_q_bh": 0.9991377671128524
+    },
+    {
+      "gene": "RNASEL",
+      "a549_ADAR1KO_vs_Ctrl_diff": -0.4292261113344189,
+      "a549_ADAR1KO_vs_Ctrl_p": 0.3490300470776294,
+      "a549_IFNB_vs_Veh_diff": 1.0221797432434134,
+      "a549_IFNB_vs_Veh_p": 0.0025046716617169273,
+      "evidence_tier": "G1_REPRODUCIBLE_TRANSCRIPTION_ONLY",
+      "a549_ADAR1KO_vs_Ctrl_q_bh": 0.9991377671128524
+    },
+    {
+      "gene": "RTCB",
+      "a549_ADAR1KO_vs_Ctrl_diff": 0.011102956140180531,
+      "a549_ADAR1KO_vs_Ctrl_p": 0.8999480095360417,
+      "a549_IFNB_vs_Veh_diff": -0.053936219006971875,
+      "a549_IFNB_vs_Veh_p": 0.5367200748521768,
+      "evidence_tier": "G1_REPRODUCIBLE_TRANSCRIPTION_ONLY",
+      "a549_ADAR1KO_vs_Ctrl_q_bh": 0.9991377671128524
+    },
+    {
+      "gene": "OAS1",
+      "a549_ADAR1KO_vs_Ctrl_diff": 0.13180521098968878,
+      "a549_ADAR1KO_vs_Ctrl_p": 0.9478576382926094,
+      "a549_IFNB_vs_Veh_diff": 4.718463484131575,
+      "a549_IFNB_vs_Veh_p": 1.3145055995625122e-05,
+      "evidence_tier": "G1_REPRODUCIBLE_TRANSCRIPTION_ONLY",
+      "a549_ADAR1KO_vs_Ctrl_q_bh": 0.9991377671128524
+    },
+    {
+      "gene": "OAS2",
+      "a549_ADAR1KO_vs_Ctrl_diff": -0.004102596771934586,
+      "a549_ADAR1KO_vs_Ctrl_p": 0.9991377671128525,
+      "a549_IFNB_vs_Veh_diff": 8.91868870475429,
+      "a549_IFNB_vs_Veh_p": 8.982450230292293e-10,
+      "evidence_tier": "G1_REPRODUCIBLE_TRANSCRIPTION_ONLY",
+      "a549_ADAR1KO_vs_Ctrl_q_bh": 0.9991377671128524
+    },
+    {
+      "gene": "OAS3",
+      "a549_ADAR1KO_vs_Ctrl_diff": -0.004725997419418704,
+      "a549_ADAR1KO_vs_Ctrl_p": 0.9974462439277088,
+      "a549_IFNB_vs_Veh_diff": 3.4685710763298703,
+      "a549_IFNB_vs_Veh_p": 8.44083386316455e-09,
+      "evidence_tier": "G1_REPRODUCIBLE_TRANSCRIPTION_ONLY",
+      "a549_ADAR1KO_vs_Ctrl_q_bh": 0.9991377671128524
+    },
+    {
+      "gene": "ISG15",
+      "a549_ADAR1KO_vs_Ctrl_diff": 0.21765934863982217,
+      "a549_ADAR1KO_vs_Ctrl_p": 0.9364978530441507,
+      "a549_IFNB_vs_Veh_diff": 6.389977219088518,
+      "a549_IFNB_vs_Veh_p": 5.307441294522009e-07,
+      "evidence_tier": "G1_REPRODUCIBLE_TRANSCRIPTION_ONLY",
+      "a549_ADAR1KO_vs_Ctrl_q_bh": 0.9991377671128524
+    },
+    {
+      "gene": "MX1",
+      "a549_ADAR1KO_vs_Ctrl_diff": -0.03460562099617981,
+      "a549_ADAR1KO_vs_Ctrl_p": 0.992896770665638,
+      "a549_IFNB_vs_Veh_diff": 9.132630482997865,
+      "a549_IFNB_vs_Veh_p": 6.174178326298084e-10,
+      "evidence_tier": "G1_REPRODUCIBLE_TRANSCRIPTION_ONLY",
+      "a549_ADAR1KO_vs_Ctrl_q_bh": 0.9991377671128524
+    },
+    {
+      "gene": "IFIT1",
+      "a549_ADAR1KO_vs_Ctrl_diff": 0.020611708823251362,
+      "a549_ADAR1KO_vs_Ctrl_p": 0.995473043898502,
+      "a549_IFNB_vs_Veh_diff": 8.53179565327089,
+      "a549_IFNB_vs_Veh_p": 2.9916826580184385e-10,
+      "evidence_tier": "G1_REPRODUCIBLE_TRANSCRIPTION_ONLY",
+      "a549_ADAR1KO_vs_Ctrl_q_bh": 0.9991377671128524
+    }
+  ],
+  "mechanistic_ceiling": "Gene expression in GSE122168 establishes transcriptional ISG/ADAR1 perturbation (Tier G1) only, NOT RNase L enzymatic activity, RTCB religation, or immunogenic peptide presentation (Tier G4-G5).",
+  "table_csv": "tables/109BvG_adar1_rna_stress_genes.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109BvH",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[HIV_NEG_CONTROLS_NOT_IN_GSE53840]",
+      "reason": "GSE53840 profiles 120 HIV-positive whole-blood participants (111 with chronological age, 97 with complete flow cytometry) and zero HIV-negative controls; cross-sectional HIV+ vs HIV- case-control models require Stage-2 multi-cohort integration (GSE67705/GSE217633).",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53840"
+    },
+    {
+      "study_id": "109BvG",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[RNA_PROCESSING_NOT_MEASURED]",
+      "reason": "Bulk HTSeq gene counts in GSE122168 quantify steady-state mRNA abundance only; direct RNase L cleavage/religation and RTCB ligation kinetics are not measured (Audit B09).",
+      "zero_imputed": false,
+      "upstream_url": ""
+    },
+    {
+      "study_id": "109BvG",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[PROTEIN_EVIDENCE_UNAVAILABLE]",
+      "reason": "PRIDE immunopeptidomics (PXD019643, PXD020186) and Ribo-seq (GSE244176) raw archives are staged in Colab Stage 2; transcriptional shifts do not establish noncanonical peptide presentation.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ebi.ac.uk/pride/archive/projects/PXD019643"
+    }
+  ],
+  "runtime_sec": 1.611
+}

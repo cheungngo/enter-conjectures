@@ -1,0 +1,50 @@
+{
+  "study_id": "109AvR",
+  "title": "Cancer Immunopeptidomic Annotation and False-Discovery Atlas",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "EXPLORATORY_ONLY",
+  "n_pride_projects_verified": 3,
+  "pride_registry": [
+    {
+      "project_id": "PXD019643",
+      "role": "Benign_HLA_Ligand_Atlas_DDA",
+      "title": "The HLA-Ligand-Atlas. A resource of natural HLA ligands presented on benign tissues",
+      "publication_date": "2021-04-16",
+      "n_organisms": 1,
+      "n_diseases": 0,
+      "n_instruments": 1,
+      "api_verified": true
+    },
+    {
+      "project_id": "PXD024837",
+      "role": "Benign_HLA_Ligand_Atlas_DIA",
+      "title": "The HLA-Ligand-Atlas. DIA-SWATH Data",
+      "publication_date": "2025-09-04",
+      "n_organisms": 1,
+      "n_diseases": 0,
+      "n_instruments": 1,
+      "api_verified": true
+    },
+    {
+      "project_id": "PXD020186",
+      "role": "Glioblastoma_Cancer_Immunopeptidomics",
+      "title": "The HLA-Ligand-Atlas. A resource of natural HLA ligands presented on benign tissues",
+      "publication_date": "2021-04-16",
+      "n_organisms": 1,
+      "n_diseases": 1,
+      "n_instruments": 1,
+      "api_verified": true
+    }
+  ],
+  "table_csv": "tables/109AvR_immunopeptidomics_pride_registry.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109AvR",
+      "status": "bot_MISS",
+      "code": "bot_MISS[IMMUNOPEPTIDE_ASSIGNMENT_AMBIGUOUS]",
+      "reason": "Raw MS/MS spectral re-search against GENCODE v46 noncanonical ORFs (multi-GB PRIDE RAW/mzML archives) staged for Colab Pro Stage 2; Profile-1 verifies live PRIDE archive provenance.",
+      "stage2_source": "PRIDE PXD019643 / PXD020186 / PXD024837 mzML",
+      "imputed_as_zero": false
+    }
+  ]
+}

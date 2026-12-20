@@ -1,0 +1,63 @@
+{
+  "study_id": "109AvG",
+  "title": "Historical HRD Genomic Scars vs Contemporary Tumor Maintenance",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "tcga_hrd_vs_rna": {
+    "OV": {
+      "n_complete": 295,
+      "spearman_scar_vs_hr_rna": {
+        "n": 295,
+        "rho": 0.152528,
+        "ci_lo": 0.039007,
+        "ci_hi": 0.262161,
+        "p": 0.00869
+      },
+      "quadrants": {
+        "HighScar_LowRNA_Concordant": 65,
+        "HighScar_HighRNA_Discordant": 83,
+        "LowScar_LowRNA": 82,
+        "LowScar_HighRNA_Preserved": 65
+      },
+      "discordant_fraction_within_high_scar": 0.560811
+    },
+    "BRCA": {
+      "n_complete": 1066,
+      "spearman_scar_vs_hr_rna": {
+        "n": 1066,
+        "rho": 0.363464,
+        "ci_lo": 0.31019,
+        "ci_hi": 0.414462,
+        "p": 0.0
+      },
+      "quadrants": {
+        "HighScar_LowRNA_Concordant": 193,
+        "HighScar_HighRNA_Discordant": 340,
+        "LowScar_LowRNA": 340,
+        "LowScar_HighRNA_Preserved": 193
+      },
+      "discordant_fraction_within_high_scar": 0.637899
+    }
+  },
+  "gse252610_n_resistant_biopsies": 14,
+  "gse252610_repair_gene_mean_norm": {
+    "BRCA1": 4.888352,
+    "BARD1": 4.681226,
+    "RAD51": 2.664944,
+    "PALB2": 4.547236,
+    "PARP1": 7.593355,
+    "POLQ": 4.669643,
+    "TP53BP1": 6.452647
+  },
+  "table_csv": "tables/109AvG_hrd_genomic_memory.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109AvG",
+      "status": "bot_MISS",
+      "code": "bot_MISS[NO_PUBLIC_PARPI_SENSITIVE_COMPARATOR]",
+      "reason": "GSE252610 provides n=14 BRCA-mutant PARPi-resistant HGSOC biopsies without a matched public PARPi-sensitive comparator arm.",
+      "stage2_source": "Balanced PARPi-sensitive vs resistant public RNA-seq",
+      "imputed_as_zero": false
+    }
+  ]
+}

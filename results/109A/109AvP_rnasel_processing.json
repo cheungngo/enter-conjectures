@@ -1,0 +1,26 @@
+{
+  "study_id": "109AvP",
+  "title": "RNase L-Associated Noncanonical RNA Processing Audit (GSE244125)",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "CONTEXT_DEPENDENT",
+  "n_common_genes": 22446,
+  "spearman_rnasel_vs_rnasea": {
+    "n": 22446,
+    "rho": 0.961735,
+    "ci_lo": 0.96074,
+    "ci_hi": 0.962705,
+    "p": 0.0
+  },
+  "fraction_genes_abs_log2fc_ge2": 0.014078,
+  "table_csv": "tables/109AvP_rnasel_processing_audit.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109AvP",
+      "status": "bot_MISS",
+      "code": "bot_MISS[NO_ORF_SPECIFIC_TRANSLATION_EVIDENCE]",
+      "reason": "De novo noncanonical splice/religation junction re-calling requires raw FASTQ/BAM alignment from GSE244125_RAW.tar; Profile-1 quantifies gene-level RNase L vs RNase A fragmentation & shift.",
+      "stage2_source": "GSE244125_RAW.tar",
+      "imputed_as_zero": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "study_id": "109AvQ",
+  "title": "Noncanonical Translation Evidence vs Transcript Abundance (GSE244125 & GSE244176)",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "n_expressed_genes_paired": 13171,
+  "spearman_rna_vs_ribo": {
+    "n": 13171,
+    "rho": 0.832011,
+    "ci_lo": 0.826679,
+    "ci_hi": 0.837193,
+    "p": 0.0
+  },
+  "r2_ribo_explained_by_rna_abundance": 0.676053,
+  "residual_te_variance_fraction": 0.323947,
+  "n_high_te_outliers_gt2sd": 182,
+  "n_low_te_outliers_lt_minus2sd": 447,
+  "table_csv": "tables/109AvQ_top50_te_decoupled_genes.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109AvQ",
+      "status": "bot_MISS",
+      "code": "bot_MISS[NO_INDEPENDENT_PROTEIN_EVIDENCE]",
+      "reason": "Paired Ribo-seq (GSE244176) establishes Q2 ribosome occupancy but does not by itself verify stable protein accumulation (Q4) without MS/MS validation.",
+      "stage2_source": "PeptideAtlas / PRIDE MS/MS",
+      "imputed_as_zero": false
+    }
+  ]
+}

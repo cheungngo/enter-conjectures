@@ -1,0 +1,329 @@
+{
+  "study_id": "109BvI",
+  "title": "cXnorep39 Evolutionary Conservation & X-Linked Cancer Transcription",
+  "track": "Track 4: Endogenous Retroviral Biology, Molecular Evolution & Evidence Integration",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "REPLICATED",
+  "evidence_grade": "A",
+  "governance": {
+    "PROGRAMME": "EC-2026",
+    "SUITE": "109B",
+    "VERSION": "2.0.0",
+    "GOVERNANCE_SPEC": "ENTER-SIS 4.2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "REQUEST_ONLY_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "SILENT_IMPUTATION": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "ANIMAL_LEVEL_INFERENCE": true,
+    "SPECIES_LEVEL_INFERENCE": true,
+    "STRICT_GROUPED_CV": true,
+    "TRAINING_ONLY_PREPROCESSING": true,
+    "REQUIRE_BASELINE_MODEL": true,
+    "FDR_THRESHOLD": 0.05,
+    "CONFIDENCE_LEVEL": 0.95,
+    "STRICT_JSON": true,
+    "SHA256_ARTIFACT_MANIFEST": true
+  },
+  "datasets": [
+    "GTEx v8 Median TPM (54 tissues)",
+    "TCGA-BRCA/KIRC/LUAD/COADREAD (n=2,756)"
+  ],
+  "conjecture_metadata": {
+    "conjecture_id": "#220",
+    "orf": "cXnorep39",
+    "codons": 89,
+    "host_gene": "LINC01278",
+    "ensembl_id": "ENSG00000235437",
+    "chromosome": "X"
+  },
+  "gtex_v8_linc01278_summary": {
+    "n_tissues": 54,
+    "n_tissues_tpm_ge_1": 54,
+    "top_10_tissues": [
+      {
+        "tissue": "Artery - Tibial",
+        "median_tpm": 63.4221
+      },
+      {
+        "tissue": "Uterus",
+        "median_tpm": 45.9574
+      },
+      {
+        "tissue": "Prostate",
+        "median_tpm": 45.798
+      },
+      {
+        "tissue": "Colon - Sigmoid",
+        "median_tpm": 45.7964
+      },
+      {
+        "tissue": "Thyroid",
+        "median_tpm": 44.6648
+      },
+      {
+        "tissue": "Artery - Aorta",
+        "median_tpm": 42.9436
+      },
+      {
+        "tissue": "Pituitary",
+        "median_tpm": 42.4166
+      },
+      {
+        "tissue": "Esophagus - Muscularis",
+        "median_tpm": 41.8555
+      },
+      {
+        "tissue": "Fallopian Tube",
+        "median_tpm": 41.4635
+      },
+      {
+        "tissue": "Esophagus - Gastroesophageal Junction",
+        "median_tpm": 40.8379
+      }
+    ],
+    "bottom_5_tissues": [
+      {
+        "tissue": "Heart - Left Ventricle",
+        "median_tpm": 8.39189
+      },
+      {
+        "tissue": "Testis",
+        "median_tpm": 8.09626
+      },
+      {
+        "tissue": "Muscle - Skeletal",
+        "median_tpm": 6.64042
+      },
+      {
+        "tissue": "Liver",
+        "median_tpm": 6.5795
+      },
+      {
+        "tissue": "Whole Blood",
+        "median_tpm": 4.21618
+      }
+    ]
+  },
+  "tcga_xlinked_linc01278": {
+    "BRCA": {
+      "present_in_matrix": true,
+      "n_samples": 1082,
+      "n_female": 1070,
+      "n_male": 12,
+      "mean_log2_LINC01278": 9.047027271531173,
+      "female_vs_male_raw": {
+        "n1": 1070,
+        "n0": 12,
+        "mean1": 9.051851383637402,
+        "mean0": 8.616877275392225,
+        "diff": 0.4349741082451768,
+        "se": 0.1469651197219551,
+        "ci_95_low": 0.11286910518126253,
+        "ci_95_high": 0.7570791113090911,
+        "hedges_g": 0.6849840216760587,
+        "p_welch": 0.012538674061243064,
+        "delta_tost": 0.25,
+        "tost_p": 0.8833294576948021,
+        "equivalent_at_delta": false,
+        "classification": "SUPPORTED",
+        "engine": "welch_t + welch_tost_equivalence"
+      },
+      "multivariate_sex_cnx_prolif": {
+        "n": 1068,
+        "beta": 0.389929451892094,
+        "se": 0.14785327376046636,
+        "ci_95_low": 0.09981234094966884,
+        "ci_95_high": 0.6800465628345191,
+        "p_value": 0.00847939315385412,
+        "engine": "ols_hc3"
+      },
+      "cnx_dosage_effect_adj": {
+        "n": 1068,
+        "beta": 0.05469876808580715,
+        "se": 0.044912595399224486,
+        "ci_95_low": -0.03342854956330031,
+        "ci_95_high": 0.14282608573491462,
+        "p_value": 0.22353436779580887,
+        "engine": "ols_hc3"
+      },
+      "reporting_category": "HOST_GENE_EXPRESSION"
+    },
+    "KIRC": {
+      "present_in_matrix": true,
+      "n_samples": 510,
+      "n_female": 185,
+      "n_male": 325,
+      "mean_log2_LINC01278": 9.004753432256088,
+      "female_vs_male_raw": {
+        "n1": 185,
+        "n0": 325,
+        "mean1": 9.065805046579868,
+        "mean0": 8.97000097487178,
+        "diff": 0.09580407170808769,
+        "se": 0.039373972443353875,
+        "ci_95_low": 0.018393846923961385,
+        "ci_95_high": 0.17321429649221398,
+        "hedges_g": 0.22186829511657183,
+        "p_welch": 0.015412348238165346,
+        "delta_tost": 0.25,
+        "tost_p": 5.303540476657948e-05,
+        "equivalent_at_delta": true,
+        "classification": "SUPPORTED",
+        "engine": "welch_t + welch_tost_equivalence"
+      },
+      "multivariate_sex_cnx_prolif": {
+        "n": 507,
+        "beta": 0.08850632886135237,
+        "se": 0.040816838138747306,
+        "ci_95_low": 0.008313837776069644,
+        "ci_95_high": 0.1686988199466351,
+        "p_value": 0.03059799035095259,
+        "engine": "ols_hc3"
+      },
+      "cnx_dosage_effect_adj": {
+        "n": 507,
+        "beta": -0.02962266402690479,
+        "se": 0.061916089985205494,
+        "ci_95_low": -0.15126867387450982,
+        "ci_95_high": 0.09202334582070022,
+        "p_value": 0.6325503518836904,
+        "engine": "ols_hc3"
+      },
+      "reporting_category": "HOST_GENE_EXPRESSION"
+    },
+    "LUAD": {
+      "present_in_matrix": true,
+      "n_samples": 510,
+      "n_female": 274,
+      "n_male": 236,
+      "mean_log2_LINC01278": 8.639238701451905,
+      "female_vs_male_raw": {
+        "n1": 274,
+        "n0": 236,
+        "mean1": 8.685818033294092,
+        "mean0": 8.585159307702927,
+        "diff": 0.10065872559116507,
+        "se": 0.05680463818630434,
+        "ci_95_low": -0.01094411103848944,
+        "ci_95_high": 0.21226156222081957,
+        "hedges_g": 0.15637517323891958,
+        "p_welch": 0.07699553425440528,
+        "delta_tost": 0.25,
+        "tost_p": 0.004412033529848845,
+        "equivalent_at_delta": true,
+        "classification": "EQUIVALENT_WITHIN_MARGIN",
+        "engine": "welch_t + welch_tost_equivalence"
+      },
+      "multivariate_sex_cnx_prolif": {
+        "n": 507,
+        "beta": 0.05466347883117003,
+        "se": 0.05557287025373966,
+        "ci_95_low": -0.05452006172769611,
+        "ci_95_high": 0.16384701939003618,
+        "p_value": 0.3257673786421791,
+        "engine": "ols_hc3"
+      },
+      "cnx_dosage_effect_adj": {
+        "n": 507,
+        "beta": 0.2115211554705168,
+        "se": 0.05828655172960065,
+        "ci_95_low": 0.09700606823913424,
+        "ci_95_high": 0.32603624270189935,
+        "p_value": 0.0003136260761010582,
+        "engine": "ols_hc3"
+      },
+      "reporting_category": "HOST_GENE_EXPRESSION"
+    },
+    "COADREAD": {
+      "present_in_matrix": true,
+      "n_samples": 592,
+      "n_female": 279,
+      "n_male": 313,
+      "mean_log2_LINC01278": 8.201520873739712,
+      "female_vs_male_raw": {
+        "n1": 279,
+        "n0": 313,
+        "mean1": 8.176616776357795,
+        "mean0": 8.22371973370634,
+        "diff": -0.047102957348544194,
+        "se": 0.06656597358204162,
+        "ci_95_low": -0.17784212333738159,
+        "ci_95_high": 0.0836362086402932,
+        "hedges_g": -0.05821353969151208,
+        "p_welch": 0.4794691760887566,
+        "delta_tost": 0.25,
+        "tost_p": 0.0012039592944170098,
+        "equivalent_at_delta": true,
+        "classification": "EQUIVALENT_WITHIN_MARGIN",
+        "engine": "welch_t + welch_tost_equivalence"
+      },
+      "multivariate_sex_cnx_prolif": {
+        "n": 590,
+        "beta": -0.07660155737421984,
+        "se": 0.06501700619853656,
+        "ci_95_low": -0.20429628786400217,
+        "ci_95_high": 0.051093173115562496,
+        "p_value": 0.239204167469262,
+        "engine": "ols_hc3"
+      },
+      "cnx_dosage_effect_adj": {
+        "n": 590,
+        "beta": 0.07713760171423763,
+        "se": 0.06351948745794712,
+        "ci_95_low": -0.04761597132822945,
+        "ci_95_high": 0.2018911747567047,
+        "p_value": 0.2250869454336981,
+        "engine": "ols_hc3"
+      },
+      "reporting_category": "HOST_GENE_EXPRESSION"
+    }
+  },
+  "pooled_female_vs_male_mixed_cancers": {
+    "k": 4,
+    "estimate": 0.11698012037044563,
+    "se": 0.09033896001210658,
+    "ci_low": -0.17051876914330572,
+    "ci_high": 0.404479009884197,
+    "p_value": 0.2860051477912886,
+    "i2": 0.6925558012022509,
+    "tau2": 0.026468696654018034,
+    "q_pvalue": 0.020740549612154158,
+    "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+  },
+  "pooled_cnx_dosage_effect_4cancers": {
+    "k": 4,
+    "estimate": 0.07862933727937776,
+    "se": 0.049256806436415196,
+    "ci_low": -0.07812780437429387,
+    "ci_high": 0.2353864789330494,
+    "p_value": 0.20869526219464565,
+    "i2": 0.6486340870157774,
+    "tau2": 0.0064526056758859585,
+    "q_pvalue": 0.036106162870448044,
+    "engine": "enter_core.pool_effects(RE_PM_HKSJ)"
+  },
+  "table_csv": "tables/109BvI_gtex_linc01278_54tissues.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109BvI",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[CXNOREP39_NOT_RESOLVED]",
+      "reason": "GTEx v8 and TCGA PanCancer gene matrices quantify the host lncRNA LINC01278 (ENSG00000235437) only; ORF-specific cXnorep39 (89 codons, LTR46_Xq11.1) transcription and translation are not resolved by gene-level counts (Audit B10).",
+      "zero_imputed": false,
+      "upstream_url": ""
+    },
+    {
+      "study_id": "109BvI",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[NO_DIRECT_MICROPROTEIN_EVIDENCE]",
+      "reason": "No direct mass-spectrometry microprotein confirmation for cXnorep39 is available in the audited public bulk expression matrices.",
+      "zero_imputed": false,
+      "upstream_url": ""
+    }
+  ],
+  "runtime_sec": 0.617
+}

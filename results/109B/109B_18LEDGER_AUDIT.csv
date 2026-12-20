@@ -1,0 +1,19 @@
+ledger,name,status,detail
+L01,Public_Data_Only,PASS,PUBLIC_DATA_ONLY=True; zero controlled-access or request-only records.
+L02,Zero_Synthetic_Inputs,PASS,SYNTHETIC_BIOLOGICAL_OBSERVATIONS=False across all 12 studies.
+L03,Explicit_Typed_bot_MISS,PASS,15 typed bot_MISS witnesses logged with zero_imputed=False.
+L04,Strict_RFC8259_JSON,PASS,All JSON artifacts serialized via write_strict_json(allow_nan=False).
+L05,EnterGenomics_Integration,PASS,"Direct calls to enter_core (BH-FDR, PM-HKSJ RE), cgr_enter (TOST), and enter_cell (CR2 OLS)."
+L06,Audit_B01_GSE84264_Excluded,PASS,GSE84264 empirically confirmed as YUMM1.1/2.1/1.7 melanoma and isolated from MC38 discovery.
+L07,Audit_B04_Unannotated_Spea,PASS,Unannotated Spea multiplicata assemblies preserved as bot_MISS[UNANNOTATED_GENOME].
+L08,Audit_B05_BRCA1_Stratified,PASS,TCGA BRCA1 truncating/homdel separated from missense VUS and BRCA2-deficient tumors.
+L09,Audit_B06_POLE_Distinct,PASS,Natural mite POLE1 loss decoupled from human somatic POLE-exonuclease proofreading mutations.
+L10,Audit_B07_Toxicity_vs_Response,PASS,GSE186143 pretreatment PBMC irAE toxicity strictly isolated from GSE78220 tumor response.
+L11,Audit_B08_GSE144332_CD4,PASS,"GSE144332 empirically confirmed as CD4 T-cell subsets, not CD8 replication."
+L12,Audit_B09_RNA_Ceiling,PASS,GSE122168 transcriptional ISG/ADAR1-KO capped at Tier G1 (not RNase L enzymatic activity).
+L13,Audit_B10_cXnorep39_Host,PASS,LINC01278 host transcription strictly separated from unresolved cXnorep39 ORF/microprotein.
+L14,Audit_B11_Equivalence_TOST,PASS,cgr_enter.tost_equivalence_test applied so p>0.05 is classified INCONCLUSIVE unless TOST passes.
+L15,Leakage_Free_Nested_CV,PASS,Training-only StandardScaler + StratifiedKFold + Brier + Calibration + Bootstrap CI in 109BvD & 109BvH.
+L16,Biosecurity_Observational_Scope,PASS,"HIV & natural-system studies restricted strictly to host epigenomics, observational expression, and literature grading."
+L17,Six_Figures_300DPI,PASS,6 publication-grade 300-DPI figures rendered in results/109B/figures/.
+L18,SHA256_Manifest_Integrity,PASS,SHA256_MANIFEST_109B.json hashed over all emitted artifacts.

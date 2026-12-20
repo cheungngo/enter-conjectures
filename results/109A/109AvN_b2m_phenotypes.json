@@ -1,0 +1,222 @@
+{
+  "study_id": "109AvN",
+  "title": "B2M-Associated Cancer Genomic vs Bulk RNA Phenotypes",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "meta_genomic_dmg_vs_N4_immune": {
+    "k": 4,
+    "theta": 0.16049,
+    "se": 0.357885,
+    "ci_lo": -0.540965,
+    "ci_hi": 0.861945,
+    "z": 0.448439,
+    "p": 0.653836,
+    "Q": 25.599527,
+    "I2": 88.281033,
+    "tau2": 0.449328
+  },
+  "meta_wt_low_rna_vs_N4_immune": {
+    "k": 4,
+    "theta": -1.470066,
+    "se": 0.121476,
+    "ci_lo": -1.708159,
+    "ci_hi": -1.231974,
+    "z": -12.101727,
+    "p": 0.0,
+    "Q": 13.452168,
+    "I2": 77.698763,
+    "tau2": 0.04577
+  },
+  "meta_genomic_vs_wt_low_rna_discordance": {
+    "k": 4,
+    "theta": 1.79377,
+    "se": 0.165733,
+    "ci_lo": 1.468933,
+    "ci_hi": 2.118608,
+    "z": 10.823234,
+    "p": 0.0,
+    "Q": 4.275457,
+    "I2": 29.832062,
+    "tau2": 0.032844
+  },
+  "cohort_details": {
+    "SKCM": {
+      "class_counts": {
+        "N4_Wildtype_PreservedRNA": 330,
+        "N3_Wildtype_LowRNA": 104,
+        "N1_Damaging_LowRNA": 7,
+        "N2_Damaging_PreservedRNA": 7
+      },
+      "genomic_dmg_vs_N4_immune": {
+        "n1": 14,
+        "n0": 325,
+        "mean1": -0.09541,
+        "mean0": 0.305048,
+        "g": -0.52704,
+        "se": 0.273706,
+        "ci_lo": -1.063504,
+        "ci_hi": 0.009425,
+        "p_welch": 0.139185,
+        "p_mwu": 0.156706
+      },
+      "wildtype_lowRNA_vs_N4_immune": {
+        "n1": 104,
+        "n0": 325,
+        "mean1": -0.940431,
+        "mean0": 0.305048,
+        "g": -1.768182,
+        "se": 0.127813,
+        "ci_lo": -2.018696,
+        "ci_hi": -1.517668,
+        "p_welch": 0.0,
+        "p_mwu": 0.0
+      },
+      "genomic_dmg_vs_wildtype_lowRNA_discordance": {
+        "n1": 14,
+        "n0": 104,
+        "mean1": -0.09541,
+        "mean0": -0.940431,
+        "g": 1.421354,
+        "se": 0.29934,
+        "ci_lo": 0.834648,
+        "ci_hi": 2.00806,
+        "p_welch": 0.005327,
+        "p_mwu": 0.000172
+      }
+    },
+    "COADREAD": {
+      "class_counts": {
+        "N4_Wildtype_PreservedRNA": 429,
+        "N3_Wildtype_LowRNA": 134,
+        "N2_Damaging_PreservedRNA": 17,
+        "N1_Damaging_LowRNA": 14
+      },
+      "genomic_dmg_vs_N4_immune": {
+        "n1": 31,
+        "n0": 427,
+        "mean1": 0.848929,
+        "mean0": 0.145199,
+        "g": 1.022338,
+        "se": 0.189053,
+        "ci_lo": 0.651794,
+        "ci_hi": 1.392882,
+        "p_welch": 3.4e-05,
+        "p_mwu": 3e-06
+      },
+      "wildtype_lowRNA_vs_N4_immune": {
+        "n1": 134,
+        "n0": 427,
+        "mean1": -0.659081,
+        "mean0": 0.145199,
+        "g": -1.187845,
+        "se": 0.105177,
+        "ci_lo": -1.393992,
+        "ci_hi": -0.981699,
+        "p_welch": 0.0,
+        "p_mwu": 0.0
+      },
+      "genomic_dmg_vs_wildtype_lowRNA_discordance": {
+        "n1": 31,
+        "n0": 134,
+        "mean1": 0.848929,
+        "mean0": -0.659081,
+        "g": 2.163331,
+        "se": 0.232169,
+        "ci_lo": 1.708279,
+        "ci_hi": 2.618383,
+        "p_welch": 0.0,
+        "p_mwu": 0.0
+      }
+    },
+    "LUAD": {
+      "class_counts": {
+        "N4_Wildtype_PreservedRNA": 426,
+        "N3_Wildtype_LowRNA": 121,
+        "N2_Damaging_PreservedRNA": 12,
+        "N1_Damaging_LowRNA": 7
+      },
+      "genomic_dmg_vs_N4_immune": {
+        "n1": 18,
+        "n0": 371,
+        "mean1": 0.33361,
+        "mean0": 0.251829,
+        "g": 0.10969,
+        "se": 0.241384,
+        "ci_lo": -0.363423,
+        "ci_hi": 0.582804,
+        "p_welch": 0.750453,
+        "p_mwu": 0.534325
+      },
+      "wildtype_lowRNA_vs_N4_immune": {
+        "n1": 121,
+        "n0": 371,
+        "mean1": -0.821763,
+        "mean0": 0.251829,
+        "g": -1.554562,
+        "se": 0.115827,
+        "ci_lo": -1.781583,
+        "ci_hi": -1.327542,
+        "p_welch": 0.0,
+        "p_mwu": 0.0
+      },
+      "genomic_dmg_vs_wildtype_lowRNA_discordance": {
+        "n1": 18,
+        "n0": 121,
+        "mean1": 0.33361,
+        "mean0": -0.821763,
+        "g": 1.78048,
+        "se": 0.274269,
+        "ci_lo": 1.242914,
+        "ci_hi": 2.318047,
+        "p_welch": 0.00025,
+        "p_mwu": 8e-06
+      }
+    },
+    "UCEC": {
+      "class_counts": {
+        "N4_Wildtype_PreservedRNA": 392,
+        "N3_Wildtype_LowRNA": 125,
+        "N1_Damaging_LowRNA": 7,
+        "N2_Damaging_PreservedRNA": 5
+      },
+      "genomic_dmg_vs_N4_immune": {
+        "n1": 12,
+        "n0": 390,
+        "mean1": 0.19927,
+        "mean0": 0.224712,
+        "g": -0.034977,
+        "se": 0.293085,
+        "ci_lo": -0.609424,
+        "ci_hi": 0.53947,
+        "p_welch": 0.925393,
+        "p_mwu": 0.706099
+      },
+      "wildtype_lowRNA_vs_N4_immune": {
+        "n1": 125,
+        "n0": 390,
+        "mean1": -0.720233,
+        "mean0": 0.224712,
+        "g": -1.396591,
+        "se": 0.111614,
+        "ci_lo": -1.615355,
+        "ci_hi": -1.177827,
+        "p_welch": 0.0,
+        "p_mwu": 0.0
+      },
+      "genomic_dmg_vs_wildtype_lowRNA_discordance": {
+        "n1": 12,
+        "n0": 125,
+        "mean1": 0.19927,
+        "mean0": -0.720233,
+        "g": 1.646846,
+        "se": 0.318169,
+        "ci_lo": 1.023234,
+        "ci_hi": 2.270457,
+        "p_welch": 0.005073,
+        "p_mwu": 0.000277
+      }
+    }
+  },
+  "table_csv": "tables/109AvN_b2m_genomic_vs_rna_phenotypes.csv",
+  "bot_miss_witnesses": []
+}

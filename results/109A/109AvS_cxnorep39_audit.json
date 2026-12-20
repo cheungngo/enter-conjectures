@@ -1,0 +1,36 @@
+{
+  "study_id": "109AvS",
+  "title": "cXnorep39 Evolutionary Conservation and Annotation Adjudication",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "EXPLORATORY_ONLY",
+  "ensembl_linc01278": {
+    "id": "ENSG00000235437",
+    "seq_region_name": "X",
+    "start": 63222993,
+    "end": 63561095,
+    "strand": -1,
+    "biotype": "lncRNA",
+    "n_transcripts": 53,
+    "version": 11
+  },
+  "prjeb59576_primate_runs_sampled": 500,
+  "prjeb59576_unique_primate_species": 132,
+  "europe_pmc_linc01278_publications": 132,
+  "modality_evidence_separation": {
+    "HOST_TRANSCRIPT_EXPRESSION": "VERIFIED_GENCODE_LNCRNA",
+    "LOCUS_SPECIFIC_TRANSCRIPTION": "PARTIAL_SHORT_READ",
+    "ORF_SPECIFIC_TRANSLATION": "UNRESOLVED_IN_PROFILE1",
+    "DIRECT_PROTEIN_EVIDENCE": "UNDETECTED"
+  },
+  "table_csv": "tables/109AvS_ORF_ANNOTATION_CROSSWALK.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109AvS",
+      "status": "bot_MISS",
+      "code": "bot_MISS[NO_INDEPENDENT_PROTEIN_EVIDENCE]",
+      "reason": "Ensembl classifies LINC01278 as lncRNA with zero RefSeq/UniProt protein product; cXnorep39 microprotein remains undetected in public proteomics.",
+      "stage2_source": "PRIDE / PeptideAtlas deep MS/MS",
+      "imputed_as_zero": false
+    }
+  ]
+}

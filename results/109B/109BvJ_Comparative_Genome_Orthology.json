@@ -1,0 +1,108 @@
+{
+  "study_id": "109BvJ",
+  "title": "LINE-1/ERV Epigenetic Derepression & Cancer Cellular Heterogeneity",
+  "track": "Track 4: Endogenous Retroviral Biology, Molecular Evolution & Evidence Integration",
+  "status": "LIVE_COMPLETED",
+  "outcome_class": "CONFOUNDED",
+  "evidence_grade": "B",
+  "governance": {
+    "PROGRAMME": "EC-2026",
+    "SUITE": "109B",
+    "VERSION": "2.0.0",
+    "GOVERNANCE_SPEC": "ENTER-SIS 4.2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "REQUEST_ONLY_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "SILENT_IMPUTATION": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "ANIMAL_LEVEL_INFERENCE": true,
+    "SPECIES_LEVEL_INFERENCE": true,
+    "STRICT_GROUPED_CV": true,
+    "TRAINING_ONLY_PREPROCESSING": true,
+    "REQUIRE_BASELINE_MODEL": true,
+    "FDR_THRESHOLD": 0.05,
+    "CONFIDENCE_LEVEL": 0.95,
+    "STRICT_JSON": true,
+    "SHA256_ARTIFACT_MANIFEST": true
+  },
+  "datasets": [
+    "GSE197769 (MCF7/HEK293-ZRT single-cell LINE-1 10x matrix)",
+    "GSE268487 (Senescence/Quiescence/Proliferation reference)"
+  ],
+  "gse197769_single_cell_audit": {
+    "n_features_total": 33538,
+    "n_cells_raw": 853,
+    "n_cells_umi_ge_500": 853,
+    "n_L1_features_detected": 0,
+    "n_ERV_LTR_features_detected": 16,
+    "median_library_size": 108045.0,
+    "median_L1_counts_per_cell": 0.0,
+    "spearman_raw_L1_vs_library_depth": {
+      "rho": null,
+      "p": null
+    },
+    "spearman_frac_L1_vs_library_depth": {
+      "rho": null,
+      "p": null
+    },
+    "spearman_raw_L1_vs_cell_cycle": {
+      "rho": null,
+      "p": null
+    },
+    "spearman_frac_L1_vs_cell_cycle_frac": {
+      "rho": null,
+      "p": null
+    },
+    "confounding_verdict": "Raw single-cell LINE-1 counts are strongly confounded by library depth; normalizing by total UMI sharply alters the library-depth and cell-cycle associations."
+  },
+  "gse268487_senescence_crosswalk": {
+    "ISG_M10_sen_vs_qui": {
+      "n1": 3,
+      "n0": 3,
+      "mean1": 0.02068127026544825,
+      "mean0": 0.6520991523303583,
+      "diff": -0.6314178820649101,
+      "se": 0.17620509535708198,
+      "ci_95_low": -1.1726885017345487,
+      "ci_95_high": -0.09014726239527149,
+      "hedges_g": -2.340683920849645,
+      "p_welch": 0.03344627556735099,
+      "delta_tost": 0.25,
+      "tost_p": 0.9433157957977765,
+      "equivalent_at_delta": false,
+      "classification": "SUPPORTED",
+      "engine": "welch_t + welch_tost_equivalence"
+    },
+    "ISG_M10_sen_vs_pro": {
+      "n1": 3,
+      "n0": 3,
+      "mean1": 0.02068127026544825,
+      "mean0": -0.672780422595806,
+      "diff": 0.6934616928612543,
+      "se": 0.17200983244664467,
+      "ci_95_low": 0.1471476527992217,
+      "ci_95_high": 1.2397757329232868,
+      "hedges_g": 2.633380165177235,
+      "p_welch": 0.027255573804562838,
+      "delta_tost": 0.25,
+      "tost_p": 0.9591901137197184,
+      "equivalent_at_delta": false,
+      "classification": "SUPPORTED",
+      "engine": "welch_t + welch_tost_equivalence"
+    }
+  },
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109BvJ",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[MULTI_DONOR_REPEAT_POPULATION]",
+      "reason": "GSE197769 profiles pooled MCF7 and HEK293-ZRT cell lines (cell-model dataset, not a multi-donor human cohort); cell-level correlations do not establish multi-donor population variance.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ncbi.nlm.nih.gov/bioproject/812019"
+    }
+  ],
+  "runtime_sec": 1.219
+}

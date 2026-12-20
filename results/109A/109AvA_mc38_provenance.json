@@ -1,0 +1,30 @@
+{
+  "study_id": "109AvA",
+  "title": "MC38 Genomic Provenance and Lineage Atlas",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "PROVENANCE_CONFOUNDED",
+  "n_studies_audited": 8,
+  "total_runs_manifested": 265,
+  "gse189469_samples": 12,
+  "gse189469_median_intersample_r": 0.994277,
+  "gse189469_min_intersample_r": 0.982595,
+  "table_csv": "tables/109AvA_MC38_STUDY_MANIFEST.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109AvA",
+      "status": "bot_MISS",
+      "code": "bot_MISS[MC38_PROVENANCE_UNRESOLVED]",
+      "reason": "Raw WES/RNA FASTQ variant calling (PRJEB56522/PRJNA698537) exceeds Profile-1 VM disk; provenance genotyping staged for Colab Pro Stage 2.",
+      "stage2_source": "ENA PRJEB56522/PRJNA698537 FASTQ",
+      "imputed_as_zero": false
+    },
+    {
+      "study_id": "109AvA",
+      "status": "bot_MISS",
+      "code": "bot_MISS[TUMOR_AND_HOST_GENOTYPE_NOT_SEPARABLE]",
+      "reason": "Bulk GEO expression matrices (GSE189469/GSE273488) lack somatic allele counts to separate host C57BL/6J from tumor somatic lineage.",
+      "stage2_source": "Raw BAM/VCF",
+      "imputed_as_zero": false
+    }
+  ]
+}

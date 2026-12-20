@@ -1,0 +1,147 @@
+{
+  "study_id": "109BvA",
+  "title": "MC38 Genomic Provenance & Immunotherapy Reproducibility Atlas",
+  "track": "Track 1: Oncology Model Integrity & Evolutionary Genome Maintenance",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "CONFOUNDED",
+  "evidence_grade": "B",
+  "governance": {
+    "PROGRAMME": "EC-2026",
+    "SUITE": "109B",
+    "VERSION": "2.0.0",
+    "GOVERNANCE_SPEC": "ENTER-SIS 4.2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "REQUEST_ONLY_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "SILENT_IMPUTATION": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "ANIMAL_LEVEL_INFERENCE": true,
+    "SPECIES_LEVEL_INFERENCE": true,
+    "STRICT_GROUPED_CV": true,
+    "TRAINING_ONLY_PREPROCESSING": true,
+    "REQUIRE_BASELINE_MODEL": true,
+    "FDR_THRESHOLD": 0.05,
+    "CONFIDENCE_LEVEL": 0.95,
+    "STRICT_JSON": true,
+    "SHA256_ARTIFACT_MANIFEST": true
+  },
+  "datasets": [
+    "PRJEB56522 (ENA)",
+    "GSE84264 (YUMM control)",
+    "GSE136121",
+    "GSE136125",
+    "GSE189469",
+    "GSE273488"
+  ],
+  "audit_b01_gse84264_verification": {
+    "sample_titles": [
+      "YUMM1.1",
+      "YUMM2.1",
+      "YUMM1.7"
+    ],
+    "melanoma_vs_colon_markers_fpkm": {
+      "MITF": {
+        "mean_fpkm": 0.6779540000000001,
+        "max_fpkm": 1.22895
+      },
+      "TYR": {
+        "mean_fpkm": 0.22206533333333334,
+        "max_fpkm": 0.278854
+      },
+      "DCT": {
+        "mean_fpkm": 0.012858263333333335,
+        "max_fpkm": 0.0318097
+      },
+      "MLANA": {
+        "mean_fpkm": 2.1129029999999998,
+        "max_fpkm": 6.17943
+      },
+      "CDX2": {
+        "mean_fpkm": 0.007064866666666667,
+        "max_fpkm": 0.0211946
+      },
+      "EPCAM": {
+        "mean_fpkm": 0.007383033333333334,
+        "max_fpkm": 0.0221491
+      },
+      "KRT20": {
+        "mean_fpkm": 0.01847573333333333,
+        "max_fpkm": 0.0316051
+      }
+    },
+    "verdict": "Excluded from MC38 discovery: GSE84264 deposits YUMM1.1/2.1/1.7 melanoma lines (high Mitf/Tyr/Dct/Pmel, absent Cdx2/Epcam), confirming Audit B01."
+  },
+  "provenance_summary": {
+    "n_total_audited_records": 73,
+    "n_genomically_supported": 10,
+    "proportion_genomically_supported": 0.136986301369863,
+    "class_counts": {
+      "PROVENANCE_REPORTED_ONLY": 42,
+      "EXPRESSION_SUPPORTED_ONLY": 16,
+      "GENOMICALLY_SUPPORTED": 6,
+      "EXPRESSION_SUPPORTED_WITH_PAIRED_WXS": 4,
+      "NON_MC38_CONTROL_AUDIT_B01": 3,
+      "HOST_CELL_COMPARTMENT": 2
+    }
+  },
+  "geo_cohort_audits": {
+    "GSE136121": {
+      "n_samples": 4,
+      "provenance_class": "EXPRESSION_SUPPORTED_ONLY",
+      "example_titles": [
+        "Non Responder Rep1",
+        "Non Responder Rep2",
+        "Responder Rep1"
+      ]
+    },
+    "GSE136125": {
+      "n_samples": 2,
+      "provenance_class": "HOST_CELL_COMPARTMENT",
+      "example_titles": [
+        "scRNA-Seq Non-Responder",
+        "scRNA-Seq Responder"
+      ]
+    },
+    "GSE189469": {
+      "n_samples": 12,
+      "provenance_class": "EXPRESSION_SUPPORTED_ONLY",
+      "example_titles": [
+        "MC38 tumor, CK_1",
+        "MC38 tumor, CK_2",
+        "MC38 tumor, CK_3"
+      ]
+    },
+    "GSE273488": {
+      "n_samples": 42,
+      "provenance_class": "PROVENANCE_REPORTED_ONLY",
+      "example_titles": [
+        "CC75xB6 MC38, aPD1 biol rep 1",
+        "CC75xB6 MC38, aPD1 biol rep 2",
+        "CC75xB6 MC38, aPD1 + aIL2RB biol rep 1"
+      ]
+    }
+  },
+  "table_csv": "tables/109BvA_mc38_provenance_registry.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109BvA",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[MC38_GENOMIC_IDENTITY]",
+      "reason": "Only 10/73 audited MC38-associated records (PRJEB56522 MC38-K/L) have paired public WXS genomic provenance; GEO expression cohorts lack public somatic variant confirmation.",
+      "zero_imputed": false,
+      "upstream_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB56522"
+    },
+    {
+      "study_id": "109BvA",
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[ANIMAL_OUTCOMES_NOT_PUBLIC]",
+      "reason": "Individual animal-level tumor growth curves and survival endpoints across MC38-K vs MC38-L laboratories are not deposited in harmonized public GEO matrices.",
+      "zero_imputed": false,
+      "upstream_url": ""
+    }
+  ],
+  "runtime_sec": 1.015
+}
