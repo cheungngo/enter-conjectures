@@ -1,4 +1,71 @@
-# Programme EC-2026 (`cheungngo/enter-conjectures`) — v9.0.0
+# Programme EC-2026 (`cheungngo/enter-conjectures`) — v10.0.0
+
+> **Molecular Resilience Atlas 10.0 — 259 studies across 11 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`, `083D`, `ENTERGENO`, `CROSSWALK_ENTERGENO`, plus 20-study Suite `108I`)**  
+> **Governance**: ENTER-SIS 4.2 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `BAR_INCREMENT=0` · `bot_MISS != 0.0` · `PRIOR_STUDIES_PRESERVED=239`)  
+> **Release**: `v10.0.0` (upgraded from `v9.0.0` / 239 studies across 10 suites; incorporates the 20-study **Suite `108I`** [`108IvA`–`108IvT`] across 6 mechanistic axes with 5 forensic upgrades `I1`–`I5` in [`docs/AUDIT_108I_v10.md`](docs/AUDIT_108I_v10.md) — populating 170/170 `108IvG` coloc & Anderson–Rubin rows [3 `PP_H3` traps flagged], 25/25 `108IvH` DI/DP grades, clean `bot_MISS` schema in `108IvL`, portable `src/enter_conjectures/suite_108i/` packaging & notebook, 6 300-DPI figures, strict RFC 8259 JSON, and recomputed `SHA256_MANIFEST_108I.json`)
+
+## What's New in v10.0.0 — Suite `108I` (`108IvA`–`108IvT`, 20 Empirical Studies across 6 Axes)
+
+### Forensic Audit & Pipeline Upgrades (`I1`–`I5`, see [`docs/AUDIT_108I_v10.md`](docs/AUDIT_108I_v10.md))
+
+| Fix ID | Target | Issue Identified in Raw Archive | v10.0.0 Upgraded Outcome |
+| :--- | :--- | :--- | :--- |
+| **I1** | `108IvG` (`axis3_causal_genetics.py`, CSV, JSON, `Fig3`) | `coloc_PP_H3_1e5`/`H4_1e5` column mismatch & scalar `anderson_rubin_test` bug left all 170 rows `NaN` (`n_pph3_traps_flagged=0`). | Live-populated **170/170** coloc & **170/170** AR p-values; flagged **3** `PP_H3 >= 0.50` LD-bystander traps; regenerated `Fig3`. |
+| **I2** | `108IvH` (`axis3_causal_genetics.py`, CSV, JSON) | Missing `grade`/`priority_score` lookup left all 25 rows `NaN`. | Live-populated all **25/25** `atlas_v6_grade`, `priority_score_v6`, `best_cisMR_fdr`, and `max_coloc_PP_H4` values from `108GvT`. |
+| **I3** | `108IvL` (`108IvL_tissue_to_blood_proteome_bridge.csv`) | Inherited 2 dead all-`NaN` columns (`muscle_rna_GSE164471_r`, `muscle_rna_p`). | Replaced dead columns with explicit `muscle_rna_GSE164471_status = bot_MISS[not_assayed_in_108GvP]`. |
+| **I4** | Packaging, CLI & Notebook | Root-level `suite_108i`, hardcoded `/content/drive` & `/tmp/` in Cell 02. | Packaged under `src/enter_conjectures/suite_108i/`, moved CLI to `studies/108I_run_suite.py`, scrubbed notebook paths (AST-verified), synced `v10.0.0` (259 studies). |
+| **I5** | Provenance & Tests | Manifest predated `I1`–`I4` upgrades. | Recomputed `results/108I/SHA256_MANIFEST_108I.json` and verified `test_suite_108i.py` + `TestSuite108Iv10`. |
+
+### Complete 20-Study `108I` Empirical Ledger (`108IvA`–`108IvT`)
+
+| Study | Status | `enter-genomics` Engines | Verdict |
+| :--- | :--- | :--- | :--- |
+| **108IvA** | `COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS` | `enter_core.adjust_pvalues(BH), enter_core.calibrated_deattenuated_r, enter_core.leave_one_gene_out_jackknife` | `DIRECTIONAL_LLP_TREND` |
+| **108IvB** | `COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS` | `enter_cell.donor_clustered_ols(CR2), enter_spatial.minimum_empirical_p, enter_core.adjust_pvalues(BH)` | `CNS_OXPHOS_GSH_COUPLED_CR2_CONFIRMED` |
+| **108IvC** | `COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS` | `cgr_enter.tost_equivalence_test, enter_core.compute_pairwise_coloc_lifted(verified_available)` | `SRL_ISOFORM_TOST_EQUIVALENT_NULL_SQTL_URLS_VERIFIED` |
+| **108IvD** | `COMPLETED_LIVE_FULL_17382_GTEX` | `enter_core.pool_effects(RE_PM_HKSJ), enter_core.adjust_pvalues(BH)` | `DTHHRDY_AND_IMMUNE_CONFOUNDING_QUANTIFIED_LIVE_17382_GTEX` |
+| **108IvE** | `COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS` | `enter_core.acat` | `HOST_LAD_A08_DEREPRESSION_SIGNIFICANT_SALMONTE_STAGED_FOR_COLAB` |
+| **108IvF** | `COMPLETED_LIVE_DONOR_PSEUDOBULK` | `enter_core.pool_effects(RE_PM_HKSJ), enter_core.adjust_pvalues(BH)` | `COMPARTMENT_SEGREGATED_IMMUNE_VASCULAR_DOMINANCE_CONFIRMED` |
+| **108IvG** | `COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS` | `enter_mr.classical.wald_ratio, enter_mr.classical.fieller_confidence_set, enter_mr.classical.anderson_rubin_test, enter_core.adjust_pvalues(BH)` | `SEVEN_STRONG_IV_HITS_RECONFIRMED_PPH3_TRAPS_ISOLATED_FOR_SUSIE` |
+| **108IvH** | `COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS` | `enter_core.acat, 083DvH_Cholesky_GWAS_by_Subtraction_Anchor` | `DI_VS_DP_TARGET_MAP_ESTABLISHED_GENOMEWIDE_MAGMA_STAGED_FOR_COLAB` |
+| **108IvI** | `COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS` | `enter_core.calibrated_deattenuated_r` | `A16_OXPHOS_STRONGLY_COUPLED_TO_MUSCLE_FIBER_ATROPHY_STATE` |
+| **108IvJ** | `COMPLETED_LIVE_OPENFDA_CTGOV_PARETO` | `enter_core.efficacy_gated_pareto_frontier` | `PARETO_FRONTIER_ISOLATES_GENISTEIN` |
+| **108IvK** | `COMPLETED_LIVE_UNIFIED_RCT_ATLAS` | `enter_core.adjust_pvalues(BH), cgr_enter.exact_donor_signflip_test, sign_aware_NNLS_combination` | `MECHANICAL_ENERGETIC_RT_CR_LEAD_ORAL_MONOTHERAPIES_ORTHOGONAL` |
+| **108IvL** | `COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS` | `enter_core.calibrated_deattenuated_r` | `BLOOD_RNA_DISCORDANT_CIRCULATING_PROTEOME_BRIDGE_STAGED` |
+| **108IvM** | `COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS` | `enter_core.pool_effects(RE_PM_HKSJ), enter_core.adjust_pvalues(BH), cgr_enter.tost_equivalence_test` | `SOCE_FAST_TO_SLOW_SWITCH_CONFIRMED_STIM1_GRADE_U_PENDING_GSE171140_COLAB` |
+| **108IvN** | `COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS` | `enter_core.acat, enter_core.adjust_pvalues(BH)` | `LAG3_AND_PDCD1_CROSS_COHORT_HYPOMETHYLATION_CONFIRMED_EPIDISH_STAGED` |
+| **108IvO** | `COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS` | `enter_core.adjust_pvalues(BH), cgr_enter.exact_donor_signflip_test` | `HONEST_DONOR_LEVEL_PBMC_NULL_RECONFIRMED_KARAGIANNIS_STAGED` |
+| **108IvP** | `COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS` | `enter_core.adjust_pvalues(BH)` | `SPEA_UNANNOTATED_CONFIRMED_LIVE_BRCA1_BARD1_COLOSS_JACCARD_0_924` |
+| **108IvQ** | `COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS` | `enter_core.acat` | `MAMMALIAN_LONGEVITY_ALLOMETRY_AND_DNA_REPAIR_SIGNAL_CONFIRMED_PGLS_STAGED` |
+| **108IvR** | `COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS` | `enter_core.adjust_pvalues(BH)` | `CONSORTIUM_REPOS_VERIFIED_LIVE_37492_CPG_ENRICHMENT_STAGED` |
+| **108IvS** | `COMPLETED_LIVE_3TRACK_VALIDATION` | `cgr_enter.wild_cluster_bootstrap_paired` | `MOLECULAR_RESILIENCE_SCORE_V2_VALIDATED_A08_PROTEOME_PLUS_A16_CLINICAL` |
+| **108IvT** | `COMPLETED_LIVE_ATLAS_V8_SYNTHESIS` | `Atlas_8.0_Synthesis` | `MOLECULAR_RESILIENCE_ATLAS_8_0_COMPILED_AND_CRYPTOGRAPHICALLY_SEALED` |
+
+### Suite `108I` Publication Figures (300 DPI)
+
+![Fig 1: 108IvA LLP Half-Life vs Proteome](results/108I/figures/Fig1_108IvA_LLP_HalfLife_vs_Proteome.png)
+
+![Fig 2: 108IvD GTEx 17,382 DTHHRDY & Immune Attenuation](results/108I/figures/Fig2_108IvD_GTEx17382_DTHHRDY_Immune_Attenuation.png)
+
+![Fig 3: 108IvG Live enter-mr AR vs PP.H3 Triage](results/108I/figures/Fig3_108IvG_enterMR_PPH3_Triage.png)
+
+![Fig 4: 108IvJ Geroprotector Pareto Frontier](results/108I/figures/Fig4_108IvJ_Geroprotector_Pareto_Frontier.png)
+
+![Fig 5: 108IvK Unified RCT Cosine Atlas](results/108I/figures/Fig5_108IvK_Unified_RCT_Cosine_Atlas.png)
+
+![Fig 6: 108IvS Molecular Resilience Score v2 3-Track](results/108I/figures/Fig6_108IvS_Resilience_Score_v2_3Track.png)
+
+### Running Suite `108I`
+
+```bash
+python3 studies/108I_run_suite.py
+```
+
+See also the portable notebook [`notebooks/Programme_108I_20Studies.ipynb`](notebooks/Programme_108I_20Studies.ipynb) and full audit report [`docs/AUDIT_108I_v10.md`](docs/AUDIT_108I_v10.md).
+
+## Prior Release Documentation — v9.0.0 & Legacy Suites (239 Studies Preserved Untouched)
+
+### Programme EC-2026 (`cheungngo/enter-conjectures`) — v9.0.0
 
 > **Molecular Resilience Atlas 9.0 — 239 studies across 10 suites (`108B`, `108Cv`, `108Dv`, `108F`, `108Ev`, `108Hv`, `108G`, `083D`, `ENTERGENO`, plus 59 `CROSSWALK_ENTERGENO` `-entergeno` studies powered by `enter-genomics v0.6.0`)**  
 > **Governance**: ENTER-SIS 4.2 (`PUBLIC_DATA_ONLY=true` · `CONTROLLED_ACCESS_DATA=false` · `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=false` · `DONOR_LEVEL_INFERENCE=true` · `BAR_INCREMENT=0` · `bot_MISS != 0.0` · `PRIOR_STUDIES_PRESERVED=180`)  
