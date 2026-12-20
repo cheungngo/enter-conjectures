@@ -1,0 +1,67 @@
+{
+  "study_id": "108BvG-entergeno",
+  "legacy_study_id": "108BvG",
+  "suite": "108B",
+  "algorithms_applied": [
+    "RSL-R05 ENTER-SIGNPATH"
+  ],
+  "accessions": [
+    "GSE113957",
+    "GSE97084",
+    "GSE268487"
+  ],
+  "empirical_gse113957_raw_vs_adj": {
+    "cohort": "GSE113957",
+    "contrast": "Age_Continuous",
+    "raw_effect": -0.23088639332241007,
+    "raw_p": 0.007499606298291746,
+    "oxphos_adj_effect": 0.0033201662778660625,
+    "oxphos_adj_p": 0.022150465266687024
+  },
+  "signpath": {
+    "algorithm_id": "RSL-R05",
+    "algorithm_name": "ENTER-SIGNPATH",
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "bar_increment": 0,
+    "n_obs": 133,
+    "ols_theta": 0.08807207420058563,
+    "unadjusted_theta": -0.2502256052309969,
+    "lambda_grid": [
+      0.0,
+      0.0001,
+      0.001,
+      0.01,
+      0.1,
+      0.5,
+      1.0,
+      5.0,
+      10.0,
+      50.0,
+      100.0
+    ],
+    "theta_path": [
+      0.08807207420058563,
+      0.08807167429767167,
+      0.08806807521399128,
+      0.0880320885886398,
+      0.08767264298358556,
+      0.08608430602110487,
+      0.08411976082904907,
+      0.06919277083648177,
+      0.052309274104283314,
+      -0.03760051786153224,
+      -0.09519288424554469
+    ],
+    "sign_reversal_detected": true,
+    "sign_flip_lambda": 33.27189195329102,
+    "ols_vs_unadjusted_flip": true,
+    "status": "SIGN_REVERSAL_DETECTED",
+    "flags": [
+      "SIGN_REVERSAL_DETECTED",
+      "OLS_VS_UNADJUSTED_SIGN_FLIP"
+    ]
+  },
+  "status": "SIGN_REVERSAL_DETECTED",
+  "headline": "ENTER-SIGNPATH certifies the OXPHOS-confounded sign reversal on common OLS scale (unadjusted=-0.250 vs OLS-adjusted=0.088, flip lambda=33.27189195329102)."
+}

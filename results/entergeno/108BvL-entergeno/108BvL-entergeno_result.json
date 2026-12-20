@@ -1,0 +1,81 @@
+{
+  "study_id": "108BvL-entergeno",
+  "legacy_study_id": "108BvL",
+  "suite": "108B",
+  "algorithms_applied": [
+    "RSL-R12 ENTER-FOLD-WITNESS",
+    "RSL-R18 ENTER-REUSE-BUDGET",
+    "P3-PREFLIGHT-GATE"
+  ],
+  "accessions": [
+    "GSE113957",
+    "GSE97084",
+    "GSE268487",
+    "GSE65515",
+    "GSE276957"
+  ],
+  "fold_witness": {
+    "algorithm_id": "RSL-R12",
+    "algorithm_name": "ENTER-FOLD-WITNESS",
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "bar_increment": 0,
+    "n_steps": 3,
+    "leaking_steps": [],
+    "regularization_identity_ok": true,
+    "leakage_free": true,
+    "status": "CERTIFIED_LEAKAGE_FREE",
+    "flags": []
+  },
+  "reuse_budget": {
+    "algorithm_id": "RSL-R18",
+    "algorithm_name": "ENTER-REUSE-BUDGET",
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "bar_increment": 0,
+    "n_reported_contrasts": 7,
+    "n_unique_accessions": 5,
+    "effective_independent_n": 5.0,
+    "reuse_inflation_ratio": 1.4,
+    "reused_accessions": {
+      "GSE113957": 2,
+      "GSE97084": 2
+    },
+    "overclaiming_independence": true,
+    "status": "REUSE_INFLATION_DETECTED",
+    "flags": [
+      "COHORT_REUSE_INFLATION"
+    ]
+  },
+  "cv_benchmark_rfc8259_sanitized": [
+    {
+      "model": "Baseline_TrainMean",
+      "n_donors": 133,
+      "MAE_years": 25.87,
+      "RMSE_years": 29.09,
+      "Spearman_r": null,
+      "Spearman_p": null,
+      "R2": -0.0245
+    },
+    {
+      "model": "Module_OLS_LeakageFree",
+      "n_donors": 133,
+      "MAE_years": 20.27,
+      "RMSE_years": 25.12,
+      "Spearman_r": 0.4713,
+      "Spearman_p": 1.032957705516494e-08,
+      "R2": 0.2362
+    },
+    {
+      "model": "NestedCV_Ridge_12Modules_LeakageFree",
+      "n_donors": 133,
+      "MAE_years": 20.43,
+      "RMSE_years": 25.02,
+      "Spearman_r": 0.4674,
+      "Spearman_p": 1.4159416844885254e-08,
+      "R2": 0.2425
+    }
+  ],
+  "status": "CERTIFIED",
+  "headline": "FOLD-WITNESS certifies nested CV & RIDGE_LAMBDA_0.0001 identity; REUSE-BUDGET corrects 7 reported contrasts to N_eff=5 unique GEO accessions; legacy bare NaN sanitized to RFC 8259 null."
+}

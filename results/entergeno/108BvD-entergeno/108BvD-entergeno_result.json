@@ -1,0 +1,51 @@
+{
+  "study_id": "108BvD-entergeno",
+  "legacy_study_id": "108BvD",
+  "suite": "108B",
+  "algorithms_applied": [
+    "RSL-R01 ENTER-PHENOLOCK",
+    "RSL-R19 ENTER-PROXY-LADDER"
+  ],
+  "accessions": [
+    "GSE276957",
+    "GSE65515"
+  ],
+  "phenolock": {
+    "algorithm_id": "RSL-R01",
+    "algorithm_name": "ENTER-PHENOLOCK",
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "bar_increment": 0,
+    "n_matrix_samples": 8,
+    "n_phenotype_samples": 8,
+    "n_matched": 8,
+    "duplicate_matrix_ids": [],
+    "duplicate_phenotype_ids": [],
+    "unmatched_matrix_ids": [],
+    "unmatched_phenotype_ids": [],
+    "bijection_valid": true,
+    "substring_collision_warnings": [
+      "SUBSTRING_SEX_TRAP_AVOIDED:CENT_1",
+      "SUBSTRING_SEX_TRAP_AVOIDED:CENT_3",
+      "SUBSTRING_SEX_TRAP_AVOIDED:CENT_4",
+      "SUBSTRING_SEX_TRAP_AVOIDED:CTRL_1",
+      "SUBSTRING_SEX_TRAP_AVOIDED:CTRL_3"
+    ],
+    "parsed_sex_counts": {
+      "male": 3,
+      "female": 5,
+      "missing": 0
+    },
+    "parsed_group_counts": {
+      "EL": 4,
+      "CONTROL": 4
+    },
+    "missing_phenotype_count": 0,
+    "status": "CERTIFIED",
+    "flags": []
+  },
+  "gse276957_cpgs_fdr05_PC_Sex_adj": 0,
+  "gse65515_tnf_raw_count_sum": 0.0,
+  "status": "CERTIFIED",
+  "headline": "PHENOLOCK exact-token parser eliminates Male-in-Female and EL-in-CONTROL traps; GSE276957 retains 0 FDR<0.05 CpGs after PC+Sex adjustment."
+}

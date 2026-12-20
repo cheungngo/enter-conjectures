@@ -1,0 +1,70 @@
+{
+  "study_id": "108BvI-entergeno",
+  "legacy_study_id": "108BvI",
+  "suite": "108B",
+  "algorithms_applied": [
+    "RSL-R08 ENTER-GENOME-NULL",
+    "RSL-R17 ENTER-PERM-CERT"
+  ],
+  "accessions": [
+    "GSE268487"
+  ],
+  "legacy_tpe_old_1_5mb": {
+    "n": 2137,
+    "delta_abs_lfc": 0.1785,
+    "perm_p_1000": 0.001,
+    "delta_frac_up": 0.0019,
+    "perm_p_up_1000": 0.8591
+  },
+  "perm_cert_1000": {
+    "algorithm_id": "RSL-R17",
+    "algorithm_name": "ENTER-PERM-CERT",
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "bar_increment": 0,
+    "n_permutations": 1000,
+    "n_hypotheses": 6,
+    "fdr_alpha": 0.05,
+    "p_min_achievable": 0.000999000999000999,
+    "bh_single_hit_threshold": 0.008333333333333333,
+    "bh_feasible": true,
+    "recommended_min_permutations": 120,
+    "status": "CERTIFIED",
+    "flags": []
+  },
+  "perm_cert_5000": {
+    "algorithm_id": "RSL-R17",
+    "algorithm_name": "ENTER-PERM-CERT",
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "bar_increment": 0,
+    "n_permutations": 5000,
+    "n_hypotheses": 6,
+    "fdr_alpha": 0.05,
+    "p_min_achievable": 0.0001999600079984003,
+    "bh_single_hit_threshold": 0.008333333333333333,
+    "bh_feasible": true,
+    "recommended_min_permutations": 120,
+    "status": "CERTIFIED",
+    "flags": []
+  },
+  "genome_null": {
+    "algorithm_id": "RSL-R08",
+    "algorithm_name": "ENTER-GENOME-NULL",
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "bar_increment": 0,
+    "n_features": 240,
+    "n_arms": 12,
+    "n_permutations": 500,
+    "signed_obs_stat": 0.08607124464237453,
+    "signed_emp_p": 0.23552894211576847,
+    "abs_obs_stat": 0.5430458130393347,
+    "abs_emp_p": 0.001996007984031936,
+    "p_min_floor": 0.001996007984031936,
+    "status": "CERTIFIED",
+    "flags": []
+  },
+  "status": "CERTIFIED",
+  "headline": "GENOME-NULL separates unsigned |LFC| dysregulation (p=0.0020) from signed directional bias (p=0.2355); PERM-CERT verifies B>=120 needed for 6-test BH feasibility."
+}

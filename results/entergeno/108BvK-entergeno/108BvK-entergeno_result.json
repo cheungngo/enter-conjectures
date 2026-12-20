@@ -1,0 +1,62 @@
+{
+  "study_id": "108BvK-entergeno",
+  "legacy_study_id": "108BvK",
+  "suite": "108B",
+  "algorithms_applied": [
+    "RSL-R01 ENTER-PHENOLOCK",
+    "RSL-R02 ENTER-DESIGN-CERT"
+  ],
+  "accessions": [
+    "GSE268218"
+  ],
+  "total_samples_audited": 84,
+  "timepoint_counts": {
+    "0h_Young": 14,
+    "0h_Aged": 8,
+    "10d_Young": 4,
+    "10d_Aged": 8,
+    "72h_Young": 14,
+    "72h_Aged": 8,
+    "7d_Young": 12,
+    "7d_Aged": 6,
+    "Tissue_Aged": 10
+  },
+  "design_cert_tissue_only": {
+    "algorithm_id": "RSL-R02",
+    "algorithm_name": "ENTER-DESIGN-CERT",
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "bar_increment": 0,
+    "n_obs": 10,
+    "n_params": 2,
+    "matrix_rank": 1,
+    "rank_deficient": true,
+    "condition_number": null,
+    "contrast_nonestimability_rho": 0.7071067811865478,
+    "estimable": false,
+    "status": "TISSUE_AGE_CONTRAST_NOT_ESTIMABLE",
+    "flags": [
+      "RANK_DEFICIENT_DESIGN",
+      "ILL_CONDITIONED_DESIGN",
+      "TISSUE_AGE_CONTRAST_NOT_ESTIMABLE"
+    ]
+  },
+  "design_cert_tp_adjusted": {
+    "algorithm_id": "RSL-R02",
+    "algorithm_name": "ENTER-DESIGN-CERT",
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "bar_increment": 0,
+    "n_obs": 4,
+    "n_params": 3,
+    "matrix_rank": 3,
+    "rank_deficient": false,
+    "condition_number": 3.1861406616345076,
+    "contrast_nonestimability_rho": 4.47545209131181e-16,
+    "estimable": true,
+    "status": "ESTIMABLE",
+    "flags": []
+  },
+  "status": "TISSUE_AGE_CONTRAST_NOT_ESTIMABLE",
+  "headline": "DESIGN-CERT blocks GSE268218 Tissue-only age contrast (TISSUE_AGE_CONTRAST_NOT_ESTIMABLE, rho=0.707; 10 Aged vs 0 Young tissue samples) while certifying timepoint-adjusted design."
+}

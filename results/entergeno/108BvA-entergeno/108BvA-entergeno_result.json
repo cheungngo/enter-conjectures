@@ -1,0 +1,56 @@
+{
+  "study_id": "108BvA-entergeno",
+  "legacy_study_id": "108BvA",
+  "suite": "108B",
+  "algorithms_applied": [
+    "RSL-R04 ENTER-MODULE-CERT",
+    "P3-TabixRangeSpec",
+    "Age_x_Training_Interaction"
+  ],
+  "accessions": [
+    "GSE97084",
+    "GSE330697"
+  ],
+  "srl_locus": "16:4189369-4242283",
+  "module_cert": {
+    "algorithm_id": "RSL-R04",
+    "algorithm_name": "ENTER-MODULE-CERT",
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "bar_increment": 0,
+    "module_size": 10,
+    "observed_count": 9,
+    "missing_count": 1,
+    "weighted_coverage_kappa": 0.9,
+    "cross_cohort_jaccard_jw": null,
+    "missing_members": [
+      "TRDN"
+    ],
+    "certified": true,
+    "status": "CERTIFIED",
+    "flags": []
+  },
+  "age_x_training_interaction": {
+    "delta_effect_old_minus_young": 0.22999999999999998,
+    "se": 0.38209946349085605,
+    "df": 28,
+    "p_interaction": 0.5520591907525858
+  },
+  "proxy_ladder": {
+    "algorithm_id": "RSL-R19",
+    "algorithm_name": "ENTER-PROXY-LADDER",
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "bar_increment": 0,
+    "observed_modality": "TRANSCRIPT_PROXY",
+    "claimed_level": "TRANSCRIPT_PROXY",
+    "observed_rank": 1,
+    "claimed_rank": 1,
+    "overclaimed": false,
+    "permitted_ceiling": "TRANSCRIPT_PROXY",
+    "status": "COMPLIANT",
+    "flags": []
+  },
+  "status": "CERTIFIED",
+  "headline": "SRL (16:4189369-4242283) module coverage kappa=0.90; age x training interaction p=0.5521 (guards against unsupported aged-only rescue claims)."
+}

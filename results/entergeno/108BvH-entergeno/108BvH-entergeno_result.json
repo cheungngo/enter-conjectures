@@ -1,0 +1,62 @@
+{
+  "study_id": "108BvH-entergeno",
+  "legacy_study_id": "108BvH",
+  "suite": "108B",
+  "algorithms_applied": [
+    "RSL-R06 ENTER-COMPLEX-GEOMETRY"
+  ],
+  "accessions": [
+    "GSE113957",
+    "GSE97084",
+    "GSE268487"
+  ],
+  "complex_geometry": {
+    "algorithm_id": "RSL-R06",
+    "algorithm_name": "ENTER-COMPLEX-GEOMETRY",
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "bar_increment": 0,
+    "n_samples": 43,
+    "n_subunits": 8,
+    "mean_abundance_a": -0.02747979054863439,
+    "mean_dispersion_d2": 0.18545686677680706,
+    "mean_pairwise_corr_rbar": 0.7880492951122205,
+    "exact_identity_lhs": 0.18545686677680706,
+    "exact_identity_rhs": 0.185456866776807,
+    "identity_abs_error": 5.551115123125783e-17,
+    "identity_verified": true,
+    "sign_claim_contradiction": true,
+    "status": "CONTRADICTION_DETECTED",
+    "flags": [
+      "SIGN_CLAIM_CONTRADICTION"
+    ]
+  },
+  "empirical_cct_identities": [
+    {
+      "group": "GSE113957_Young_<30y",
+      "empirical_r_bar": 0.8481272582801663,
+      "theoretical_std_dispersion_d2": 0.13288864900485448,
+      "reported_raw_dispersion": 0.3531948880374206
+    },
+    {
+      "group": "GSE113957_Mid_30-64y",
+      "empirical_r_bar": 0.9228138095155318,
+      "theoretical_std_dispersion_d2": 0.06753791667390965,
+      "reported_raw_dispersion": 0.2650731478605349
+    },
+    {
+      "group": "GSE113957_Old_>=65y",
+      "empirical_r_bar": 0.8692626549235912,
+      "theoretical_std_dispersion_d2": 0.11439517694185768,
+      "reported_raw_dispersion": 0.33074188298595336
+    },
+    {
+      "group": "GSE113957_HGPS",
+      "empirical_r_bar": 0.8388193043971167,
+      "theoretical_std_dispersion_d2": 0.1410331086525229,
+      "reported_raw_dispersion": 0.372565061791365
+    }
+  ],
+  "status": "CONTRADICTION_DETECTED",
+  "headline": "COMPLEX-GEOMETRY verifies exact (1/n)sum(D_i^2)=((p-1)/p)(1-r_bar) identity (err=5.55e-17) and guards against sign-claim contradictions."
+}
