@@ -1,6 +1,6 @@
 {
   "schema": "ENTER-EC-LOCK/1.0",
-  "enter_conjectures_version": "18.0.0",
+  "enter_conjectures_version": "20.0.0",
   "enter_genomics_version": "0.6.0",
   "scientific_interface_target": "ENTER-SIS 4.3",
   "bar_increment": 0,
@@ -9,7 +9,7 @@
   "legacy_studies_preserved": 146,
   "v8_entergeno_studies_preserved": 34,
   "v9_crosswalk_entergeno_studies_added": 59,
-  "total_studies": 407,
+  "total_studies": 481,
   "crosswalk_algorithms": [
     "ALG-01",
     "ALG-02",
@@ -50,19 +50,25 @@
     ]
   },
   "integrated_grader": {
+    "version": "2.4.0",
+    "graded_studies": 481,
+    "graded_suites": 21,
+    "graded_new_v11_v20_studies": 222,
+    "graded_conjectures": 108,
+    "graded_atlas_v9_targets": 29,
+    "drift_audits_logged": 14,
+    "suite_110A_tier_counts": {
+      "A+": 4,
+      "C": 3,
+      "M": 3,
+      "A": 1,
+      "U": 1,
+      "D": 1
+    },
+    "suite_110A_mean_priority": 67.0,
     "package": "enter_conjectures_grader",
-    "version": "2.2.0",
-    "upstream_repo": "https://github.com/cheungngo/enter-conjectures-grader",
     "results_dir": "results/grader",
-    "cli_wrapper": "studies/run_grader.py",
-    "console_script": "enter-grade",
-    "docs": "docs/GRADER_v2.md",
-    "outputs_files": 14,
-    "graded_studies": 407,
-    "graded_conjectures": 97,
-    "graded_atlas_targets": 29,
-    "drift_audits": 12,
-    "graded_suites": 19
+    "outputs_files": 14
   },
   "suite_109c": {
     "studies": 24,
@@ -82,6 +88,15 @@
       "C6"
     ]
   },
-  "version": "18.0.0",
-  "total_suites": 19
+  "version": "19.0.0",
+  "total_suites": 21,
+  "suite_entergeno3": {
+    "series": "ENTERGENO-3",
+    "enter_genomics_version": "0.9.0",
+    "studies": 61,
+    "manifest": "results/entergeno3/SHA256_MANIFEST_ENTERGENO3.json"
+  },
+  "suite_110A_studies_added": 13,
+  "suite_110A_revision": "110A-R2",
+  "suite_110A_governance": "ENTER-SIS 4.4"
 }
