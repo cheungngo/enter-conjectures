@@ -1,0 +1,15 @@
+# Forensic Audit & Upgrade Report — Suite `109D` (`v18.0.0`)
+
+- **Target Release:** `cheungngo/enter-conjectures v18.0.0` (407 studies across 19 suites; all 395 prior studies across 18 suites preserved untouched)
+- **Protocol:** `ENTER-SIS 4.4` (`PUBLIC_DATA_ONLY=True`, `BAR_INCREMENT=0`, `bot_MISS != 0.0`, strict RFC 8259 JSON, full SHA-256 provenance)
+
+## Summary of Remediations (`D1`–`D6`)
+
+| ID | Category | Finding in Attached `109D` v2.0 | Remediation Applied in `v18.0.0` |
+| :--- | :--- | :--- | :--- |
+| **D1** | Packaging, Portability & Strict JSON | `suite_109d` modules used top-level `from suite_109d.*` imports, `core_109d.py` hardcoded `/tmp/enter-genomics` & `/tmp/cache_109d`, and `track4_coordination_genetics_atlas.py` line 404 omitted `allow_nan=False`. | Packaged all 8 modules under `src/enter_conjectures/suite_109d/`, rewrote imports to `enter_conjectures.suite_109d.*`, replaced `/tmp/` with `tempfile.gettempdir()` + env overrides, and enforced `allow_nan=False`. |
+| **D2** | Notebook Portability | `Programme_109D_12Studies_v2.ipynb` contained hardcoded `/content/drive`, `MyDrive`, `/tmp/`, and `google.colab` paths in cells 0, 1, and 4. | Rebuilt `notebooks/Programme_109D_12Studies_v2.ipynb` as a valid, portable 5-cell AST-verified notebook anchored to `ENTER_CONJECTURES_ROOT` / `Path.cwd()`. |
+| **D3** | Governance & Schema Normalization | (a) `109DvF.json` reported `status="LIVE_COMPLETED"` despite logging `1` `bot_MISS` witness (`MS_DETECTION_LIMIT_NOT_QUANTIFIED`); (b) Track 3 & Track 4 used snake_case labels (`Track_3_...`, `Track_4_...`) vs. human-readable Track 1 & Track 2; (c) `109DvC_renal_oxphos_discordance.csv` had 4 empty contrast cells for `KICH` (`n_genomic=1`) without explicit `contrast_status`. | Normalized `109DvF` status to `PARTIAL_LIVE_WITH_BOT_MISS`, unified Track 3/4 labels across `study_json/`, `109D_MASTER_EVIDENCE_MATRIX.csv`, and `109D_MASTER_SUMMARY.json`, annotated `KICH` rows with `contrast_status="bot_MISS[SINGLE_GENOMIC_SAMPLE_N1]"` and `zero_imputed=False`, and resealed `SHA256_MANIFEST_109D.json` (56 files). |
+| **D4** | CLI, Docs & Dual-Mode Tests | Suite lacked a unified repository CLI and dual-mode repository integration tests. | Added `studies/109D_run_suite.py` (`summary`/`verify`/`run`), archived `docs/Programme_109D_Master_Summary.md`, and added dual-mode `tests/test_suite_109d.py` (8 tests, zero bare `assert`s). |
+| **D5** | Integrated Grader `v2.2.0` | `enter-conjectures-grader v2.1.0` covered 395 studies / 18 suites / 61 conjectures / 11 drift audits. | Upgraded `src/enter_conjectures_grader/` to `v2.2.0` covering **407 studies / 19 suites / 97 conjectures (`083H`+`109B`+`109C`+`109D`) / 29 Atlas v9 targets / 12 drift audits (`DRIFT-12`)**, and ran `studies/run_grader.py run` live into `results/grader/`. |
+| **D6** | Release Lock, README & Dual-Mode Verification | Package metadata, lockfile, legacy tests, and `README.md` referenced `v17.0.0` (395 studies). | Bumped `pyproject.toml`, `__init__.py`, `integration/enter_ec.lock.json`, `README.md`, and test suites to `v18.0.0`, passing 100% of `pytest` under both `python3` and `python3 -O`. |

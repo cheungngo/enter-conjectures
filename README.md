@@ -2,12 +2,12 @@
 schema: ENTER-AGENT-README/1.1
 repository: cheungngo/enter-conjectures
 programme: EC-2026
-version: 17.0.0
-atlas_edition: "Molecular Resilience Atlas 17.0"
+version: 18.0.0
+atlas_edition: "Molecular Resilience Atlas 18.0"
 governance_spec: "ENTER-SIS 4.2 / 4.3 / 4.4"
-total_studies: 395
-total_suites: 18
-pytest_count: 156
+total_studies: 407
+total_suites: 19
+pytest_count: 164
 pytest_modes: ["python3 -m pytest", "python3 -O -m pytest"]
 public_data_only: true
 controlled_access_data: false
@@ -17,12 +17,12 @@ bar_increment: 0
 strict_rfc8259_json: true
 companion_repos:
 grader: "https://github.com/cheungngo/enter-conjectures-grader"
-grader_version: "2.1.0"
+grader_version: "2.2.0"
 methods_engine: "https://github.com/cheungngo/enter-genomics"
 lockfile: "integration/enter_ec.lock.json"
 integrated_grader:
   package: "enter_conjectures_grader"
-  version: "2.1.0"
+  version: "2.2.0"
   source_dir: "src/enter_conjectures_grader/"
   results_dir: "results/grader/"
   cli_wrapper: "studies/run_grader.py"
@@ -30,13 +30,29 @@ integrated_grader:
   docs: "docs/GRADER_v2.md"
 ```
 
-# `cheungngo/enter-conjectures` (`v17.0.0`) — LLM & Autonomous Agent Specification
+# `cheungngo/enter-conjectures` (`v18.0.0`) — LLM & Autonomous Agent Specification
 
-> **Programme EC-2026 · Molecular Resilience Atlas 17.0**
+> **Programme EC-2026 · Molecular Resilience Atlas 18.0**
 >
-> **Scope:** **395 empirical studies** across **18 suites** (`108B` → `109C`) testing ageing, longevity, proteostasis, comparative cancer genomics, HIV host immunogenomics, and molecular resilience conjectures strictly on **100% open-access public data** under **`ENTER-SIS 4.2 / 4.3`** governance.
+> **Scope:** **407 empirical studies** across **19 suites** (`108B` → `109D`) testing ageing, longevity, proteostasis, comparative cancer genomics, HIV host immunogenomics, and molecular resilience conjectures strictly on **100% open-access public data** under **`ENTER-SIS 4.2 / 4.3`** governance.
 >
-> **Integrated Automated Grader:** `src/enter_conjectures_grader/` ([cheungngo/enter-conjectures-grader](https://github.com/cheungngo/enter-conjectures-grader) `v2.1.0`, full spec in [`docs/GRADER_v2.md`](docs/GRADER_v2.md)) — natively integrated deterministic Two-Axis Study Rigor & Finding Evidence Grading Engine with live verified outputs in `results/grader/` covering all **395/395 studies**, **61 sub-study conjectures**, **29 Atlas v9.0 targets**, and **11 cross-suite drift audits (`DRIFT-01`–`DRIFT-11`)**.
+> **Integrated Automated Grader:** `src/enter_conjectures_grader/` ([cheungngo/enter-conjectures-grader](https://github.com/cheungngo/enter-conjectures-grader) `v2.2.0`, full spec in [`docs/GRADER_v2.md`](docs/GRADER_v2.md)) — natively integrated deterministic Two-Axis Study Rigor & Finding Evidence Grading Engine with live verified outputs in `results/grader/` covering all **407/407 studies**, **97 sub-study conjectures**, **29 Atlas v9.0 targets**, and **12 cross-suite drift audits (`DRIFT-01`–`DRIFT-12`)**.
+
+
+## Suite `109D` (`v18.0.0`, `109DvA`–`109DvL`, 12 Studies, `ENTER-SIS 4.4`)
+
+- **Scope & Governance**: 12 live studies across 4 tracks (`109DvA`–`109DvL`) using `cheungngo/enter-genomics` on live public GEO, TCGA PanCancer Atlas, GTEx v8, Gygi CCLE / DepMap 24Q4, Broad MitoCarta 3.0, Zenin (2019) Healthspan GWAS (`effect_polarity = -1.0`), OpenFDA FAERS (element-wise True-PS), ClinicalTrials.gov v2, NCBI Datasets v2, HAGR AnAge, and ENA (`30/30` governance ledgers PASS, `36` conjectures, `11` typed `bot_MISS` boundaries, `8` 300-DPI figures, `56` SHA-256 sealed files).
+- **Forensic Upgrades Applied (`D1`–`D6`, see [`docs/AUDIT_109D_v18.md`](docs/AUDIT_109D_v18.md))**: Packaged 8 modules into [`src/enter_conjectures/suite_109d/`](src/enter_conjectures/suite_109d/) with zero hardcoded `/tmp/` paths and strict `allow_nan=False`; rebuilt portable [`notebooks/Programme_109D_12Studies_v2.ipynb`](notebooks/Programme_109D_12Studies_v2.ipynb); normalized `109DvF` status to `PARTIAL_LIVE_WITH_BOT_MISS`, unified Track 3/4 labels, and annotated `109DvC` `KICH` (`n_genomic=1`) rows with `bot_MISS[SINGLE_GENOMIC_SAMPLE_N1]`; added [`studies/109D_run_suite.py`](studies/109D_run_suite.py) and dual-mode [`tests/test_suite_109d.py`](tests/test_suite_109d.py).
+- **Live Grader `v2.2.0` Results (`results/grader/`)**: All **407 studies** (19 suites), **97 conjectures** (`083H`+`109B`+`109C`+`109D`), **29 Atlas v9.0 targets**, and **12 drift audits** (`DRIFT-12` audits `109DvF`/`109DvC`) graded live. Suite `109D` tiers: `A+=5`, `A=5`, `B=2` (mean composite priority score **`84.2`**).
+- **Key Empirical Highlights**:
+  - `109DvA` (`REPLICATED`): Unadjusted TCGA `TP53` truncating vs. WT `D03` DDR elevation (`est=0.5136, p=0.0355`) collapses to null (`est=0.0148, p=0.8103`) after proliferation (`D21`) + FGA adjustment.
+  - `109DvC` (`SUPPORTED`): In TCGA-KIRC, `VHL` WT-low elevates MitoCarta 3.0 OXPHOS (`g=0.5829`) while genomic `VHL` loss stays flat (`g=-0.0115`), yielding direct OXPHOS discordance `g=-0.6252` (`q_BH=1.59e-04`).
+  - `109DvD` (`REPLICATED`): Replicates `SRL` splicing dominance in `Muscle_Skeletal` (`105` sQTLs `p_min=9.26e-186` vs `1` eQTL) and detects 4 isoform-only aging switches in `GSE164471`.
+  - `109DvE` (`REPLICATED`): Donor-collapsed `GSE112087` (`60` unique donors) + `GSE72509` (`117` donors) replicate SLE `D13` ISG elevation after composition adjustment (`pooled β=0.9369, I²=0.000`).
+  - `109DvF` (`REPLICATED`): Across `370` matched CCLE/DepMap lines (`10,982` non-imputed genes), multi-subunit complexes show strong post-transcriptional buffering (`Hedges' g=-1.6646, p=1.45e-14`).
+  - `109DvG`–`109DvI`: `GSE53840` HIV+ EAA (`+1.29 yr`) attenuates `67.7%` under 4-cell flow-cytometry adjustment; `GSE268487` 3-contrast algebra partitions senescence vs. quiescence (`ρ=0.5828`); `XCI_escape` predicts `D13` ISG across all `9/9` specifications despite `XIST`–sex collinearity (`r=0.9219, VIF=7.11`).
+  - `109DvJ`–`109DvL`: Leakage-free 5-fold CV benchmarks aging coordination drift across 3 cohorts; Zenin Healthspan GWAS + GTEx v8 + OpenFDA True-PS (`Metformin 16%`, `Dasatinib 88%`) + CT.gov v2 + YUMM/MC38/ENA provenance audit sealed in [`docs/Programme_109D_Master_Summary.md`](docs/Programme_109D_Master_Summary.md).
+
 
 ## 1. Quick Orientation for LLM Bots & Autonomous Agents
 
@@ -58,13 +74,13 @@ Any bot or agent reading, summarizing, or extending this repository **MUST** obe
 
 ### 1.2 Fast-Path Decision Tree for Agents
 
-* **Want pre-graded, normalized tables across all 395 studies without writing custom parsers?**
+* **Want pre-graded, normalized tables across all 407 studies without writing custom parsers?**
 
-  → Read the natively integrated grader artifacts directly in `results/grader/` (`results/grader/study_grades_395.json`, `results/grader/finding_grades_all_395_studies.json`, `results/grader/conjecture_hypothesis_grades_61.json`, `results/grader/atlas_v9_target_grades_29.json`, `results/grader/GRADING_MASTER_REPORT.md`).
+  → Read the natively integrated grader artifacts directly in `results/grader/` (`results/grader/study_grades_407.json`, `results/grader/finding_grades_all_407_studies.json`, `results/grader/conjecture_hypothesis_grades_97.json`, `results/grader/atlas_v9_target_grades_29.json`, `results/grader/GRADING_MASTER_REPORT.md`).
 
 * **Want to verify cryptographic integrity of this repo offline?**
 
-  → Run `python3 -m pytest -q && python3 -O -m pytest -q` (expects **`156 passed`** in both modes — 140 core/suite tests + 7 Suite `109C` tests + 9 integrated grader tests).
+  → Run `python3 -m pytest -q && python3 -O -m pytest -q` (expects **`164 passed`** in both modes — 140 core/suite tests + 7 Suite `109C` tests + 8 Suite `109D` tests + 9 integrated grader tests).
 
 * **Want raw empirical JSON/CSV outputs for a specific study ID (e.g., `109AvN`, `109BvD`, `083HvP`)?**
 
@@ -74,14 +90,14 @@ Any bot or agent reading, summarizing, or extending this repository **MUST** obe
 
   → Read **Section 5.3 (`DRIFT-01`–`DRIFT-10`)** first.
 
-## 2. Master 18-Suite Machine-Indexable Registry (`395` Studies)
+## 2. Master 19-Suite Machine-Indexable Registry (`407` Studies)
 
-Every suite in `enter-conjectures v17.0.0` maps deterministically to a Python package under `src/enter_conjectures/`, a CLI runner under `studies/`, a results directory under `results/`, a cryptographic SHA-256 manifest, an audit document under `docs/`, and a portable Jupyter notebook under `notebooks/`.
+Every suite in `enter-conjectures v18.0.0` maps deterministically to a Python package under `src/enter_conjectures/`, a CLI runner under `studies/`, a results directory under `results/`, a cryptographic SHA-256 manifest, an audit document under `docs/`, and a portable Jupyter notebook under `notebooks/`.
 
 | \# | Suite ID | Wave | Studies | Release | Governance | Package (`src/enter_conjectures/`) | CLI Runner (`studies/`) | Results Dir & Manifest | Audit Doc (`docs/`) | 
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | 
 | 1 | **`108B`** | `CORE_V1_V10` | 12 | `v2.0.0` | `ENTER-SIS 4.0` | `pipeline_108B.py` | `studies/108Bv*/` | `results/108Bv*/` · `results/SHA256_MANIFEST.json` | `AUDIT_v1_to_v2.md` | 
-| 2 | **`108Cv`** | `CORE_V1_V10` | 20 | `v2.1.0` | `ENTER-SIS 4.1` | `suite_108cv/` (7 mods) | `108Cv_run_suite.py` | `results/108Cv/` · `SHA256_MANIFEST.json` | `AUDIT_108Cv_v2_to_v2_1.md` | 
+| 2 | **`108Cv`** | `CORE_V1_V10` | 20 | `v2.2.0` | `ENTER-SIS 4.1` | `suite_108cv/` (7 mods) | `108Cv_run_suite.py` | `results/108Cv/` · `SHA256_MANIFEST.json` | `AUDIT_108Cv_v2_to_v2_1.md` | 
 | 3 | **`108Dv`** | `CORE_V1_V10` | 20 | `v3.1.0` | `ENTER-SIS 4.1` | `suite_108dv/` (5 mods) | `108Dv_run_suite.py` | `results/108Dv/` · `SHA256_MANIFEST_108Dv.json` | `AUDIT_108Dv_108F_v3.md` | 
 | 4 | **`108F`** | `CORE_V1_V10` | 20 | `v3.2.0` | `ENTER-SIS 4.1` | `suite_108f/` (7 mods) | `108F_run_suite.py` | `results/108F/` · `SHA256_MANIFEST_108F.json` | `AUDIT_108Dv_108F_v3.md` | 
 | 5 | **`108Ev`** | `CORE_V1_V10` | 20 | `v4.0.0` | `ENTER-SIS 4.2` | `suite_108ev/` (7 mods) | `108Ev_run_suite.py` | `results/108Ev/` · `SHA256_MANIFEST_108Ev.json` | `AUDIT_108Ev_v4.md` | 
@@ -97,38 +113,38 @@ Every suite in `enter-conjectures v17.0.0` maps deterministically to a Python pa
 | 15 | **`083H`** | `NEW_V11_V16` | 24 | `v14.0.0` | `ENTER-SIS 4.3` | `suite_083h/` (11 mods) | `083H_run_suite.py` | `results/083H/` · `SHA256_MANIFEST_083H.json` | `AUDIT_083H_v14.md` | 
 | 16 | **`109A`** | `NEW_V11_V16` | 24 | `v15.1.0` | `ENTER-SIS 4.3` | `suite_109a/` (8 mods) | `109A_run_suite.py` | `results/109A/` · `SHA256_MANIFEST_109A.json` | `AUDIT_109A_v15.md` | 
 | 17 | **`109B`** | `NEW_V11_V17` | 12 | `v16.0.0` | `ENTER-SIS 4.2` | `suite_109b/` (6 mods) | `109B_run_suite.py` | `results/109B/` · `SHA256_MANIFEST_109B.json` | `AUDIT_109B_v16.md` |
-| 18 | **`109C`** | `NEW_V11_V17` | 24 | `v17.0.0` | `ENTER-SIS 4.4` | `suite_109c/` (8 mods) | `109C_run_suite.py` | `results/109C/` · `SHA256_MANIFEST_109C.json` | `AUDIT_109C_v17.md` |
-| **Total** | **18 Suites** | **2 Waves** | **395** | **`v17.0.0`** | **ENTER-SIS 4.4** | **127 Python files** | **18 unified CLIs** | **1,050 result files · 19 manifests** | **28 docs** |
+| 18 | **`109C`** | `NEW_V11_V17` | 24 | `v18.0.0` | `ENTER-SIS 4.4` | `suite_109c/` (8 mods) | `109C_run_suite.py` | `results/109C/` · `SHA256_MANIFEST_109C.json` | `AUDIT_109C_v17.md` |
+| **Total** | **19 Suites** | **2 Waves** | **395** | **`v18.0.0`** | **ENTER-SIS 4.4** | **127 Python files** | **18 unified CLIs** | **1,050 result files · 19 manifests** | **28 docs** |
 
-> **Arithmetic Check:** `12 + 20 + 20 + 20 + 20 + 26 + 20 + 8 + 34 + 59 + 20` (`259` Core) `+ 12 + 20 + 20 + 24 + 24 + 12 + 24` (`136` New) `= 395` studies.
+> **Arithmetic Check:** `12 + 20 + 20 + 20 + 20 + 26 + 20 + 8 + 34 + 59 + 20` (`259` Core) `+ 12 + 20 + 20 + 24 + 24 + 12 + 24 + 12` (`148` New) `= 407` studies.
 
 ## 3. Repository Layout & Deterministic File Discovery
 
 ```
 enter-conjectures/
-├── README.md                                  # This agent-first specification (v17.0.0) + historical archive
-├── pyproject.toml                             # PEP 621 metadata (version = "17.0.0", script `enter-grade`)
+├── README.md                                  # This agent-first specification (v18.0.0) + historical archive
+├── pyproject.toml                             # PEP 621 metadata (version = "18.0.0", script `enter-grade`)
 ├── requirements.txt                           # Core scientific stack (numpy, pandas, scipy, etc.)
 ├── LICENSE                                    # MIT License
 ├── integration/
 │   └── enter_ec.lock.json                     # Pinned schema ENTER-EC-LOCK/1.0 (version, study counts, algorithms)
 ├── src/enter_conjectures/
-│   ├── __init__.py                            # __version__ = "17.0.0", __grader_version__ = "2.1.0", __suites__ (18-tuple)
+│   ├── __init__.py                            # __version__ = "18.0.0", __grader_version__ = "2.2.0", __suites__ (19-tuple)
 │   ├── data_fetch.py                          # Shared public GEO/NCBI/Ensembl HTTP caching helpers
 │   ├── pipeline_108B.py                       # Suite 108B pipeline
-│   └── suite_{108cv,108dv,108f,108ev,108hv,108g,083d,entergeno,crosswalk_entergeno,108i,083e,083f,083g,083h,109a,109b,109c}/
-├── src/enter_conjectures_grader/              # Integrated two-axis grader v2.0.0 (6 modules; console script `enter-grade`)
+│   └── suite_{108cv,108dv,108f,108ev,108hv,108g,083d,entergeno,crosswalk_entergeno,108i,083e,083f,083g,083h,109a,109b,109c,109d}/
+├── src/enter_conjectures_grader/              # Integrated two-axis grader v2.2.0 (6 modules; console script `enter-grade`)
 ├── studies/
 │   ├── 108BvA_*/ ... 108BvL_*/                # Suite 108B per-study folders
 │   ├── run_grader.py                          # Integrated grader CLI wrapper (`run` / `audit` -> `results/grader/`)
-│   └── {108Cv,108Dv,108F,108Ev,108Hv,108G,083D,entergeno,crosswalk_entergeno,108I,083E,083F,083G,083H,109A,109B,109C}_run_suite.py
+│   └── {108Cv,108Dv,108F,108Ev,108Hv,108G,083D,entergeno,crosswalk_entergeno,108I,083E,083F,083G,083H,109A,109B,109C,109D}_run_suite.py
 ├── notebooks/                                 # 17 portable, AST-verified Jupyter/Colab notebooks (1 per suite)
 ├── results/                                   # 978 verified JSON, CSV, 300-DPI PNG & SHA-256 files (incl. `results/grader/`)
 ├── docs/                                      # 16 forensic AUDIT_*.md + 4 master summaries + 5 specs + `GRADER_v2.md`
-└── tests/                                     # 8 pytest modules (156/156 PASS under python3 & python3 -O)
+└── tests/                                     # 8 pytest modules (164/164 PASS under python3 & python3 -O)
     ├── test_enter_conjectures.py              # Cross-repo regression, lockfile, CLI & manifest suite
     ├── test_grader.py                         # Integrated two-axis grader invariants & results/grader/ integrity
-    └── test_suite_{083f,083g,083h,108i,109a,109b,109c}.py
+    └── test_suite_{083f,083g,083h,108i,109a,109b,109c,109d}.py
 
 ```
 
@@ -233,19 +249,19 @@ def verify_manifest(manifest_path: Path) -> int:
 
 ## 5. Companion Grading & Methods Ecosystem
 
-### 5.1 Integrated Two-Axis Grading Engine (`src/enter_conjectures_grader/` · `v2.1.0`)
+### 5.1 Integrated Two-Axis Grading Engine (`src/enter_conjectures_grader/` · `v2.2.0`)
 
-LLM bots and downstream synthesis pipelines **should not invent ad-hoc grades** from raw study prose. As of **`v16.1.0`**, [cheungngo/enter-conjectures-grader](https://github.com/cheungngo/enter-conjectures-grader) (`v2.0.0`) is **natively integrated** into `enter-conjectures` under `src/enter_conjectures_grader/`, with live cryptographically verified outputs in `results/grader/` (14 files + `SHA256_MANIFEST.json`) and full rubric documentation in [`docs/GRADER_v2.md`](docs/GRADER_v2.md). It parses all **18 suites / 395 studies**, **61 explicit sub-study conjectures (`083H` `H01`–`H17` + `109B` `H01`–`H20` + `109C` `H01`–`H24`)**, and **29 Atlas v9.0 targets** deterministically under `ENTER-SIS 4.3`.
+LLM bots and downstream synthesis pipelines **should not invent ad-hoc grades** from raw study prose. As of **`v16.1.0`**, [cheungngo/enter-conjectures-grader](https://github.com/cheungngo/enter-conjectures-grader) (`v2.0.0`) is **natively integrated** into `enter-conjectures` under `src/enter_conjectures_grader/`, with live cryptographically verified outputs in `results/grader/` (14 files + `SHA256_MANIFEST.json`) and full rubric documentation in [`docs/GRADER_v2.md`](docs/GRADER_v2.md). It parses all **19 suites / 407 studies**, **97 explicit sub-study conjectures (`083H` `H01`–`H17` + `109B` `H01`–`H20` + `109C` `H01`–`H24` + `109D` `C01`–`C36`)**, and **29 Atlas v9.0 targets** deterministically under `ENTER-SIS 4.3`.
 
 #### Two-Axis Grading Contract
 
 * **Axis 1 — Study Rigor (`StudyGradeRecord`):**
 
-  * `execution_status`: `LIVE_COMPLETE` (`224`) · `PARTIAL_BOT_MISS` (`168`) · `STAGED_COLAB` (`3`)
+  * `execution_status`: `LIVE_COMPLETE` (`228`) · `PARTIAL_BOT_MISS` (`176`) · `STAGED_COLAB` (`3`)
 
-  * `audit_status`: `CERTIFIED` (`347`) · `GUARDED` (`21`) · `CAPPED` (`15`) · `CONFOUNDED` (`9`) · `UNAUDITED` (`3`)
+  * `audit_status`: `CERTIFIED` (`359`) · `GUARDED` (`21`) · `CAPPED` (`15`) · `CONFOUNDED` (`9`) · `UNAUDITED` (`3`)
 
-  * `rigor_score` (`0–100`) → `rigor_tier`: **`S1_GOLD`** ($\ge 88$, `325`) · **`S2_HIGH`** ($76\text{–}87.9$, `43`) · **`S3_STANDARD`** ($62\text{–}75.9$) · **`S4_EXPLORATORY`** ($< 62$) · **`S5_STAGED_ONLY`** (`3`)
+  * `rigor_score` (`0–100`) → `rigor_tier`: **`S1_GOLD`** ($\ge 88$, `361`) · **`S2_HIGH`** ($76\text{–}87.9$, `43`) · **`S3_STANDARD`** ($62\text{–}75.9$) · **`S4_EXPLORATORY`** ($< 62$) · **`S5_STAGED_ONLY`** (`3`)
 
 * **Axis 2 — Finding, Conjecture & Target Evidence (`finding_tier`, strict 9-level enum):**
 
@@ -269,7 +285,7 @@ LLM bots and downstream synthesis pipelines **should not invent ad-hoc grades** 
   
   Penalties: `LD_BYSTANDER_H3` (`-12.0`), `COMPOSITION_CONFOUNDED` / `PROLIFERATION_CONFOUNDED` / `PROVENANCE_CONFOUNDED` (`-10.0`), `DUAL_BACKFIRE_GUARDED` (`-8.0`), `DTHHRDY_ATTENUATED` (`-6.0` to `-8.0`), `HIGH_HETEROGENEITY_I2` (`-5.0`), `METFORMIN_ANTAGONIZED` (`-4.0`).
 
-#### Live `enter-conjectures-grader v2.1.0` Suite Matrix (All 18 Suites, `395` Studies)
+#### Live `enter-conjectures-grader v2.2.0` Suite Matrix (All 19 Suites, `407` Studies)
 
 | Suite | Wave | N | A++ | A+ | A | B | C | D | X | U | M | Mean Priority | 
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | 
@@ -291,7 +307,8 @@ LLM bots and downstream synthesis pipelines **should not invent ad-hoc grades** 
 | `109A` | NEW | 24 | 0 | 2 | 5 | 9 | 7 | 0 | 0 | 1 | 0 | 72.1 | 
 | `109B` | NEW | 12 | 0 | 5 | 4 | 2 | 1 | 0 | 0 | 0 | 0 | 80.6 | 
 | `109C` | NEW | 24 | 0 | 6 | 8 | 7 | 3 | 0 | 0 | 0 | 0 | 78.4 |
-| **TOTAL** | **18 Suites** | **395** | **0** | **84** | **100** | **57** | **87** | **26** | **20** | **15** | **6** | — |
+| `109D` | NEW | 12 | 0 | 5 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 84.2 |
+| **TOTAL** | **19 Suites** | **407** | **0** | **89** | **105** | **59** | **87** | **26** | **20** | **15** | **6** | — |
 
 #### Running the Grader Against This Repository
 
@@ -361,7 +378,7 @@ LLM bots writing parsers across all 17 suites should account for the 10 programm
 ```
 pip install -e .
 
-# Dual-mode test verification (MUST pass identically in both modes: 156/156 PASS)
+# Dual-mode test verification (MUST pass identically in both modes: 164/164 PASS)
 python3 -m pytest -q
 python3 -O -m pytest -q
 
@@ -371,6 +388,7 @@ python3 -O -m pytest -q
 
 | Suite | Read-Only Summary / Integrity Verify | Live Re-Execution / Stage-2 Hydration | 
 | ----- | ----- | ----- | 
+| **`109D`** | `python3 studies/109D_run_suite.py summary` · `verify` | `python3 studies/109D_run_suite.py run` |
 | **`109C`** | `python3 studies/109C_run_suite.py summary` · `verify` | `python3 studies/109C_run_suite.py run` |
 | **`109B`** | `python3 studies/109B_run_suite.py summary` · `verify` | `python3 studies/109B_run_suite.py run` |
 | **`109A`** | `python3 studies/109A_run_suite.py summary` · `verify` | `python3 studies/109A_run_suite.py hydrate-profile1` · `hydrate-stage2` · `run` | 
@@ -387,9 +405,9 @@ python3 -O -m pytest -q
 
 ## 7. Scientific Knowledge Index (Structured for Agent Retrieval)
 
-### 7.1 Wave 2 — New Suites (`v11.0.0`–`v17.0.0`, `136` Studies)
+### 7.1 Wave 2 — New Suites (`v11.0.0`–`v18.0.0`, `148` Studies)
 
-* **Suite `109C` (`109CvA`–`109CvX`, 24 studies across 8 axes, `v17.0.0`, `ENTER-SIS 4.4`) — Longitudinal Molecular Maintenance, Exercise Remodeling, Senescence Specificity, Cancer DNA Repair, Epigenetic Ageing, Comparative Orthology & Molecular Resilience Score 3.0:**
+* **Suite `109C` (`109CvA`–`109CvX`, 24 studies across 8 axes, `v18.0.0`, `ENTER-SIS 4.4`) — Longitudinal Molecular Maintenance, Exercise Remodeling, Senescence Specificity, Cancer DNA Repair, Epigenetic Ageing, Comparative Orthology & Molecular Resilience Score 3.0:**
 
   **20/20 ledgers (`L45`–`L64`) PASS**, **24 conjectures (`109C-H01`–`109C-H24`)**, **12 `bot_MISS` witnesses** (incl. Fix `C3a` single-arm collinearity guard in `109CvP`), **15 300-DPI figures**, **71 SHA-256 files**, forensic upgrades `C1`–`C6` ([`docs/AUDIT_109C_v17.md`](docs/AUDIT_109C_v17.md)), and master summary ([`docs/Programme_109C_Master_Summary.md`](docs/Programme_109C_Master_Summary.md)). Headline live findings: proliferation adjustment collapses bulk HR–FGA across 2,956 TCGA tumors ($\theta = +0.1095 \to -0.0085, p = 0.668$, `109CvJ`); *Xenopus laevis* homeolog suffixes rescue **53/53** genes from `0/53` exact matches (`109CvS`); zero-refit **`MRS 3.0`** generalizes across 4 external Affymetrix/RNA-seq cohorts (`V8` external AUROC `0.6883`, `M4_ZScore_Pathway_Unweighted` `0.7508`, `109CvV`–`109CvW`); continuous $D_{\text{HR}}$ beats binary quadrants in **6/7** TCGA cancers (`109CvK`); OXPHOS–Sirtuin coupling inverts across lifespan ($\Delta\rho = -0.857, \text{FDR} = 0.010$, `109CvI`); and multisubunit complexes retain `98.1%` vs `95.5%` orthologs across 16 vertebrates (`109CvU`).
 
@@ -427,12 +445,12 @@ python3 -O -m pytest -q
 
 * **`108B`–`108G` (138 studies, `v1.0.0`–`v6.0.0`):** Foundational human muscle proteomics (`PXD011967`, `PXD021652`, `PXD006182`), 152,403-cell MACA & 45,987-cell Tabula Sapiens v2 deconvolution, MASTERS/MILES metformin RCT falsification, 49-tissue GTEx v8 universality (`A28` sole universal module), 25 kb Hi-C TPE-OLD falsification, centenarian DNAm remediation, Ribo-seq hypusination, and cohort-calibrated multi-ancestry LOCO-CV.
 
-## 8. Forensic Audit & Release Provenance Ledger (`v1.0.0` → `v16.0.0`)
+## 8. Forensic Audit & Release Provenance Ledger (`v1.0.0` → `v18.0.0`)
 
 | Release | Suite Added | Studies Added | Cumulative Studies | Forensic Upgrade IDs | Audit Report | 
 | ----- | ----- | ----- | ----- | ----- | ----- | 
 | `v2.0.0` | `108B` | 12 | 12 | Donor-level hardening | `docs/AUDIT_v1_to_v2.md` | 
-| `v2.1.0` | `108Cv` | 20 | 32 | 6 live recomputation fixes | `docs/AUDIT_108Cv_v2_to_v2_1.md` | 
+| `v2.2.0` | `108Cv` | 20 | 32 | 6 live recomputation fixes | `docs/AUDIT_108Cv_v2_to_v2_1.md` | 
 | `v3.1.0` | `108Dv` | 20 | 52 | `D1`–`D7` | `docs/AUDIT_108Dv_108F_v3.md` | 
 | `v3.2.0` | `108F` | 20 | 72 | `F1`–`F10` | `docs/AUDIT_108Dv_108F_v3.md` | 
 | `v4.0.0` | `108Ev` | 20 | 92 | `E1`–`E6` | `docs/AUDIT_108Ev_v4.md` | 
@@ -449,7 +467,8 @@ python3 -O -m pytest -q
 | `v15.1.0` | `109A` | 24 | 359 | `A1`–`A8` (incl. Stage-2 hydration) | `docs/AUDIT_109A_v15.md` | 
 | `v16.0.0` | `109B` | 12 | **371** | `B1`–`B5` | `docs/AUDIT_109B_v16.md` |
 | `v16.1.0` | Integrated Grader | 0 (grades 371) | 371 | Native `enter-conjectures-grader v2.0.0` | `docs/GRADER_v2.md` |
-| `v17.0.0` | `109C` + Grader `v2.1.0` | 24 | **395** | `C1`–`C6` (notebook JSON, `109CvP` collinearity, grader `v2.1.0`) | `docs/AUDIT_109C_v17.md` | 
+| `v17.0.0` | `109C` + Grader `v2.1.0` | 24 | **395** | `C1`–`C6` (notebook JSON, `109CvP` collinearity, grader `v2.1.0`) | `docs/AUDIT_109C_v17.md` |
+| `v18.0.0` | `109D` + Grader `v2.2.0` | 12 | **407** | `D1`–`D6` (portable pkg/notebook, `109DvF`/`109DvC` normalization, grader `v2.2.0`) | `docs/AUDIT_109D_v18.md` | 
 
 ## 9. License & Attribution
 
@@ -1570,7 +1589,7 @@ pytest -v                                      # Run full v4.0.0 verification te
 Every suite integrated into `enter-conjectures` undergoes an independent forensic audit before release:
 
 - **v2.0.0 (`Suite 108B`, [`docs/AUDIT_v1_to_v2.md`](docs/AUDIT_v1_to_v2.md))**: Donor-level pseudobulk and statistical hardening across `108BvA`–`108BvL`.
-- **v2.1.0 (`Suite 108Cv` — 6 Fixes, [`docs/AUDIT_108Cv_v2_to_v2_1.md`](docs/AUDIT_108Cv_v2_to_v2_1.md))**: Fixed `108CvO` verified centenarian split, `108CvS` pediatric calibration & Z-std transfer, `108CvB` `ATP_Synthase` HGNC alias recovery (`ATP5A1`→`ATP5F1A`, 10/10 subunits), `108CvP` `A24_Immune_Differentiation` self-collinearity, `108CvT` true exercise-reversal gate, and `108CvE` strata schema cleanup.
+- **v2.2.0 (`Suite 108Cv` — 6 Fixes, [`docs/AUDIT_108Cv_v2_to_v2_1.md`](docs/AUDIT_108Cv_v2_to_v2_1.md))**: Fixed `108CvO` verified centenarian split, `108CvS` pediatric calibration & Z-std transfer, `108CvB` `ATP_Synthase` HGNC alias recovery (`ATP5A1`→`ATP5F1A`, 10/10 subunits), `108CvP` `A24_Immune_Differentiation` self-collinearity, `108CvT` true exercise-reversal gate, and `108CvE` strata schema cleanup.
 - **v3.0.0 (`Suites 108Dv` & `108F` — `D1`–`D2`, `F1`–`F4`, [`docs/AUDIT_108Dv_108F_v3.md`](docs/AUDIT_108Dv_108F_v3.md))**: Fixed `108Dv` notebook JSON literals & `from __future__` hoisting (`D1`–`D2`); live-recomputed `GSE268487` via NCBI `Homo_sapiens.gene_info.gz` (`F1`), paired `GSE8479` ($n=14$) + BeadChip collinearity discovery (`F2`), `108FvA` `effect_metric` schema (`F3`), and `108FvR` `SMALL_N_FOLD_PRIOR_ARTIFACT` annotation (`F4`).
 - **v3.1.0 (`Suite 108Dv` — `D3`–`D7`, [`docs/AUDIT_108Dv_108F_v3.md`](docs/AUDIT_108Dv_108F_v3.md))**: Fixed `108DvQ` swapped annotation (`290/290` mapped; `PDCD1`/`NFKB1`/`TCF7`/`CD28`/`LAG3` FDR<0.05) (`D3`), `108DvI` `GSE268218` Young/Old parser + S11 mapping (`STIM1` $q = 2.63 \times 10^{-4}$) (`D4`), full 20-study `108Dv` results + `SHA256_MANIFEST_108Dv.json` (`D5`), `suite_108dv` `main()` CLI dispatch (`D6`), and doc/requirement fixes (`D7`).
 - **v3.2.0 (`Suite 108F` Pipeline Hardening & Sync — `F5`–`F10`, [`docs/AUDIT_108Dv_108F_v3.md`](docs/AUDIT_108Dv_108F_v3.md))**:
@@ -1593,7 +1612,7 @@ enter-conjectures/
 ├── LICENSE
 ├── docs/
 │   ├── AUDIT_v1_to_v2.md                             # Suite 108B audit (v2.0.0)
-│   ├── AUDIT_108Cv_v2_to_v2_1.md                     # Suite 108Cv audit (v2.1.0)
+│   ├── AUDIT_108Cv_v2_to_v2_1.md                     # Suite 108Cv audit (v2.2.0)
 │   ├── AUDIT_108Dv_108F_v3.md                        # Suites 108Dv & 108F audit (v3.0.0 → v3.2.0)
 │   ├── Programme_EC2026_108Dv_Design.md              # Full 108Dv architectural specification
 │   ├── Programme_EC2026_108F_Design.md               # Full 108F architectural specification
