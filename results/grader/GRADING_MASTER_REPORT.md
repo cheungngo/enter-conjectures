@@ -1,0 +1,213 @@
+# Programme EC-2026 (`v20.0.0`) Unified Grading Master Report (`grader v2.4.0`)
+
+- **Generated (UTC)**: `2026-12-20T16:01:44Z`
+- **Governance**: `ENTER-SIS 4.4` (`TWO_AXIS_DECOUPLING=true`, `BAR_INCREMENT=0`, `bot_MISS != 0.0`)
+- **Total Coverage**: **481 studies** across **21 suites** (**259** Core v1–v10 + **222** New v11–v20), **108 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11), and **29 Atlas v9.0 targets/modules**
+- **Legacy & Cross-Suite Drift Issues Flagged**: **14** (Study/Finding Conflations Fixed: `108EvI, 108EvM`)
+
+## 1. Suite-by-Suite Finding Tier Matrix (All 21 Suites, 481 Studies)
+
+| Suite | Wave | N | A++ | A+ | A | B | C | D | X | U | M | Mean Priority |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **108B** | CORE (v1-v10) | 12 | 0 | 2 | 0 | 2 | 8 | 0 | 0 | 0 | 0 | 66.4 |
+| **108Cv** | CORE (v1-v10) | 20 | 0 | 1 | 11 | 0 | 7 | 0 | 1 | 0 | 0 | 72.7 |
+| **108Dv** | CORE (v1-v10) | 20 | 0 | 3 | 2 | 4 | 11 | 0 | 0 | 0 | 0 | 69.5 |
+| **108F** | CORE (v1-v10) | 20 | 0 | 6 | 2 | 0 | 8 | 2 | 0 | 2 | 0 | 72.8 |
+| **108Ev** | CORE (v1-v10) | 20 | 0 | 0 | 4 | 7 | 6 | 2 | 0 | 1 | 0 | 70.4 |
+| **108Hv** | CORE (v1-v10) | 26 | 0 | 0 | 1 | 10 | 10 | 5 | 0 | 0 | 0 | 66.8 |
+| **108G** | CORE (v1-v10) | 20 | 0 | 6 | 5 | 2 | 5 | 2 | 0 | 0 | 0 | 77.6 |
+| **083D** | CORE (v1-v10) | 8 | 0 | 4 | 3 | 0 | 0 | 0 | 0 | 0 | 1 | 81.7 |
+| **ENTERGENO** | CORE (v1-v10) | 34 | 0 | 1 | 23 | 3 | 3 | 0 | 3 | 1 | 0 | 76.9 |
+| **CROSSWALK_ENTERGENO** | CORE (v1-v10) | 59 | 0 | 23 | 17 | 0 | 0 | 6 | 12 | 1 | 0 | 82.1 |
+| **108I** | CORE (v1-v10) | 20 | 0 | 4 | 5 | 3 | 5 | 1 | 1 | 1 | 0 | 75.3 |
+| **083E** | NEW (v11-v20) | 12 | 0 | 2 | 2 | 0 | 0 | 4 | 0 | 1 | 3 | 72.2 |
+| **083F** | NEW (v11-v20) | 20 | 0 | 10 | 0 | 1 | 4 | 3 | 0 | 2 | 0 | 82.4 |
+| **083G** | NEW (v11-v20) | 20 | 0 | 4 | 0 | 6 | 3 | 0 | 0 | 5 | 2 | 70.9 |
+| **083H** | NEW (v11-v20) | 24 | 0 | 5 | 8 | 1 | 6 | 1 | 3 | 0 | 0 | 77.3 |
+| **109A** | NEW (v11-v20) | 24 | 0 | 2 | 5 | 9 | 7 | 0 | 0 | 1 | 0 | 72.1 |
+| **109B** | NEW (v11-v20) | 12 | 0 | 5 | 4 | 2 | 1 | 0 | 0 | 0 | 0 | 80.6 |
+| **109C** | NEW (v11-v20) | 24 | 0 | 6 | 8 | 7 | 3 | 0 | 0 | 0 | 0 | 78.4 |
+| **109D** | NEW (v11-v20) | 12 | 0 | 5 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 84.2 |
+| **ENTERGENO3** | NEW (v11-v20) | 61 | 0 | 28 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 83.5 |
+| **110A** | NEW (v11-v20) | 13 | 0 | 4 | 1 | 0 | 3 | 1 | 0 | 1 | 3 | 67.0 |
+
+## 2. Study-Level Distributions (Axis 1 — All 481 Studies)
+
+| Execution Status | Count | | Audit Status | Count | | Rigor Tier | Count |
+| :--- | ---: | :---: | :--- | ---: | :---: | :--- | ---: |
+| `LIVE_COMPLETE` | 282 | | `CERTIFIED` | 430 | | `S1_GOLD` | 425 |
+| `PARTIAL_BOT_MISS` | 196 | | `GUARDED` | 22 | | `S2_HIGH` | 48 |
+| `STAGED_COLAB` | 3 | | `CAPPED` | 16 | | `S3_STANDARD` | 5 |
+| | | | `CONFOUNDED` | 10 | | `S5_STAGED_ONLY` | 3 |
+| | | | `UNAUDITED` | 3 | | | |
+
+## 3. Finding-Level Tier Totals (All 481 Studies vs. 222 New v11–v20 Studies vs. 108 Conjectures)
+
+| Finding Tier | All 481 Studies | New 222 Studies (`083E`–`110A`) | 108 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`) |
+| :---: | ---: | ---: | ---: |
+| **A++** | 0 | 0 | 0 |
+| **A+** | 121 | 71 | 0 |
+| **A** | 139 | 66 | 61 |
+| **B** | 59 | 28 | 18 |
+| **C** | 90 | 27 | 20 |
+| **D** | 27 | 9 | 0 |
+| **X** | 20 | 3 | 0 |
+| **U** | 16 | 10 | 3 |
+| **M** | 9 | 8 | 6 |
+
+## 4. Spotlight: Top Findings from the 10 New Suites (`083E`–`110A`, 222 Studies)
+
+| Study | Suite | Tier | Confounder Flag | Novelty | Impact | Robustness | Priority | Claim Summary |
+| :--- | :--- | :---: | :--- | ---: | ---: | ---: | ---: | :--- |
+| `083FvQ` | 083F | **A+** | `PASS` | 92.0 | 92.0 | 98.0 | **94.4** | Context-Specific Human Metformin Atlas (MILES, MASTERS, Bed-Rest, 7d Recovery) & Decoupled Orga |
+| `083FvS` | 083F | **A+** | `PASS` | 92.0 | 92.0 | 98.0 | **94.4** | Human Randomized Arterial Quercetin Trial (GSE278420 Exact 924 Randomization) & Reconciled GTEx |
+| `083FvA` | 083F | **A+** | `PASS` | 92.0 | 92.0 | 97.2 | **94.1** | SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance T |
+| `083FvT` | 083F | **A+** | `PASS` | 84.0 | 92.0 | 98.0 | **92.4** | 10-Vector Skeletal Muscle Resilience Geometry Across 11 Human Cohorts (A, S, E, D, R, I1-I5) &  |
+| `083FvN` | 083F | **A+** | `PASS` | 92.0 | 86.0 | 97.2 | **92.0** | Mammalian Comparative Longevity Transcriptomics: PGLS + Body-Mass Adjustment (GSE227359) & Reas |
+| `083GvN` | 083G | **A+** | `PASS` | 92.0 | 86.0 | 97.2 | **92.0** | Cross-Population Genetic (Track 1) & 5-Cohort Molecular Transport (Track 2) [REPLICATED_DIRECTI |
+| `083GvA` | 083G | **A+** | `PASS` | 82.0 | 92.0 | 98.0 | **91.9** | Repeated Disuse Molecular Memory (GSE310344 B -> A1 -> R -> A2 & GSE224900 Bed Rest) [REPLICATE |
+| `109DvL` | 109D | **A+** | `PASS` | 82.0 | 92.0 | 98.0 | **91.9** | Immunotherapy Provenance Audit (YUMM/MC38/ENA) & Programme 109D Integrated Master Atlas [REPLIC |
+| `EGC-sci-v17X-18-entergeno` | ENTERGENO3 | **A+** | `PASS` | 82.0 | 92.0 | 98.0 | **91.9** | Evidence-Grade Stability Under Cohort Removal & Claim Lineage SPOF Audit [EMPIRICAL_DEPOSITED_R |
+| `109CvP` | 109C | **A+** | `PASS` | 82.0 | 92.0 | 97.2 | **91.6** | Longitudinal Host Epigenetic Recovery [REPLICATED_DIRECTIONAL_ASSOCIATION, Legacy Grade A] |
+| `083HvU` | 083H | **A+** | `PASS` | 78.0 | 92.0 | 98.0 | **90.9** | Evolutionary Conservation of Intervention-Associated Molecular Responses — COMPLETED_EMPIRICAL |
+| `109BvD` | 109B | **A+** | `PASS` | 78.0 | 92.0 | 98.0 | **90.9** | Natural PD-1 Loss & Human Immunotherapy Toxicity [SUPPORTED, Legacy Grade A] |
+| `083HvQ` | 083H | **A+** | `PASS` | 82.0 | 92.0 | 95.0 | **90.7** | Independent External Validation of Molecular Resilience Score v2 — COMPLETED_EMPIRICAL |
+| `083FvB` | 083F | **A+** | `PASS` | 84.0 | 86.0 | 98.0 | **90.3** | DNA Repair & Replication Fidelity (M01-M04): Senescence vs Quiescence vs Proliferation & GESTAL |
+| `083FvD` | 083F | **A+** | `PASS` | 84.0 | 86.0 | 97.2 | **90.0** | Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation ( |
+| `083FvF` | 083F | **A+** | `PASS` | 84.0 | 86.0 | 97.2 | **90.0** | Flagship MitoRNA Maintenance + OXPHOS Joint M0/M1/M2 Modeling (GSE164471 & GTEx v8 17,382) — Li |
+| `083FvJ` | 083F | **A+** | `PASS` | 84.0 | 86.0 | 97.2 | **90.0** | Muscle Calcium-Handling DNAm Reconstruction & Accession-Batch Confounding Audit — Live 083F v2. |
+| `083FvO` | 083F | **A+** | `PASS` | 84.0 | 86.0 | 97.2 | **90.0** | 7q22.3 (CCDC71L / PRKAR2B) Arterial cis-eQTL/sQTL & eQTL Catalogue Release 8 Audit — Live 083F  |
+| `109DvD` | 109D | **A+** | `PASS` | 84.0 | 86.0 | 97.2 | **90.0** | Pan-Tissue Splicing-Dominant Regulation and Isoform Ageing Atlas [REPLICATED, Legacy Grade A] |
+| `083GvT` | 083G | **A+** | `PASS` | 74.0 | 92.0 | 98.0 | **89.9** | Dynamic Molecular Resilience Atlas (24x12 Matrix, SVD Effective Dimensionality, 24-Ledger Audit |
+
+## 5. Sub-Study Conjecture & Hypothesis Ledger (`083H` H01–H17, `109B` H01–H20, `109C` H01–H24 & `109D` C01–C36, 108 Claims)
+
+| Conjecture ID | Suite | Linked Studies | Raw Status | Tier | Confounder | Priority | Statement |
+| :--- | :--- | :--- | :--- | :---: | :--- | ---: | :--- |
+| `083H-H01` | 083H | `A,C` | `PARTIALLY_SUPPORTED_GLIAL` | **B** | `PASS` | 67.9 | Cellular redox coordination failure |
+| `083H-H02` | 083H | `B` | `STAGE2_GATED_EXPLORATORY_CEILING` | **C** | `PASS` | 55.8 | Neighborhood-dependent neuronal maintenance |
+| `083H-H03` | 083H | `D` | `MIXED_CONSERVATIVE_UNDER_TOST` | **C** | `PASS` | 55.8 | Translational buffering failure |
+| `083H-H04` | 083H | `E` | `STAGE2_GATED` | **C** | `PASS` | 55.8 | Subcellular maintenance displacement |
+| `083H-H05` | 083H | `F` | `PARTIALLY_SUPPORTED` | **B** | `PASS` | 67.9 | Multiprotein-complex production imbalance |
+| `083H-H06` | 083H | `G` | `LEVEL3_TRIANGULATED` | **C** | `PASS` | 55.8 | Regulatory-layer compensation |
+| `083H-H07` | 083H | `H` | `RNA_PROXY_ONLY_STAGE2_ATAC` | **C** | `PASS` | 55.8 | Chromatin accessibility buffering |
+| `083H-H08` | 083H | `I` | `TESTED_COVARIATE_ADJUSTED` | **C** | `PASS` | 55.8 | Nuclear architectural vulnerability |
+| `083H-H09` | 083H | `J` | `STRONGLY_SUPPORTED` | **A** | `PASS` | 78.4 | Senescence-associated inflammatory & proliferation mimicry |
+| `083H-H10` | 083H | `K` | `EMPIRICALLY_TESTED_MAMMALIA` | **C** | `PASS` | 55.8 | Evolutionary conservation of maintenance relationships |
+| `083H-H11` | 083H | `L` | `TISSUE_CONTRAST_TESTED` | **C** | `PASS` | 55.8 | Differential cellular maintenance allocation |
+| `083H-H12` | 083H | `M` | `EMPIRICALLY_QUANTIFIED` | **C** | `PASS` | 55.8 | Aging-longevity evolutionary opposition |
+| `083H-H13` | 083H | `N` | `PARTIALLY_SUPPORTED_H3_TRAPS` | **B** | `PASS` | 67.9 | Multi-signal genetic heterogeneity |
+| `083H-H14` | 083H | `O` | `CATALOGUE_AND_API_VERIFIED` | **C** | `PASS` | 55.8 | RNA-protein genetic disconnection |
+| `083H-H15` | 083H | `P` | `SUPPORTED_FOR_SRL_AND_ISOFORMS` | **A** | `PASS` | 78.4 | Isoform-specific maintenance |
+| `083H-H16` | 083H | `V` | `EMPIRICALLY_DECOMPOSED` | **C** | `COMPOSITION_CONFOUNDED` | 51.8 | Coordination-based resilience |
+| `083H-H17` | 083H | `W` | `CONTINUOUS_LATENT_DIMENSIONS_PREFERRED` | **C** | `PASS` | 55.8 | Multiple reproducible resilience states |
+| `109B-H01` | 109B | `109BvA` | `PARTIALLY_SUPPORTED_PROVENANCE_GAP` | **B** | `PROVENANCE_CONFOUNDED` | 64.4 | MC38 genomic provenance contributes to interlaboratory heterogeneity |
+| `109B-H02` | 109B | `109BvA` | `SUPPORTED` | **A** | `PASS` | 78.9 | Tumor identity cannot be recovered reliably from host-cell expression alone |
+| `109B-H03` | 109B | `109BvB` | `NOT_IDENTIFIABLE` | **U** | `PASS` | 49.1 | Apparent amphibian BRCA1 absence persists after annotation-quality adjustment |
+| `109B-H04` | 109B | `109BvB` | `DIRECTIONAL_ONLY` | **C** | `PASS` | 56.3 | BARD1 retention distinguishes evolutionary repair architectures |
+| `109B-H05` | 109B | `109BvB` | `SUPPORTED` | **A** | `PASS` | 78.9 | Historical HRD and contemporary repair transcription can diverge |
+| `109B-H06` | 109B | `109BvC` | `REPLICATED` | **A** | `PASS` | 78.9 | Replication- and repair-associated hypermutation differ beyond mutation burden |
+| `109B-H07` | 109B | `109BvC` | `SUPPORTED` | **A** | `PASS` | 78.9 | POLE-associated molecular effects differ between cancer lineages |
+| `109B-H08` | 109B | `109BvD` | `EVALUATED_LIVE` | **A** | `PASS` | 78.9 | Baseline immune organization contributes to clinical toxicity associations |
+| `109B-H09` | 109B | `109BvD` | `SUPPORTED` | **B** | `COMPOSITION_CONFOUNDED` | 64.4 | Leukocyte composition explains part of checkpoint-associated clinical variation |
+| `109B-H10` | 109B | `109BvE` | `SUPPORTED` | **A** | `PASS` | 78.9 | Human HIV-associated immune signatures vary by cellular compartment |
+| `109B-H11` | 109B | `109BvE` | `SUPPORTED` | **A** | `PASS` | 78.9 | Cross-cohort immune associations weaken after age and treatment adjustment |
+| `109B-H12` | 109B | `109BvF` | `REPLICATED` | **A** | `COMPOSITION_CONFOUNDED` | 74.9 | B2M genomic disruption and low RNA expression are distinct tumor states |
+| `109B-H13` | 109B | `109BvG` | `SUPPORTED` | **A** | `PASS` | 78.9 | RNA stress-associated transcription does not establish RNA-processing activity |
+| `109B-H14` | 109B | `109BvG` | `NOT_MEASURED` | **M** | `PASS` | 39.6 | Noncanonical translation evidence frequently lacks independent protein confirmat |
+| `109B-H15` | 109B | `109BvH` | `SUPPORTED` | **B** | `COMPOSITION_CONFOUNDED` | 64.4 | Blood-based HIV-associated epigenetic aging is partially composition-dependent |
+| `109B-H16` | 109B | `109BvH` | `NOT_MEASURED` | **M** | `PASS` | 39.6 | Longitudinal methylation changes differ before and after cellular adjustment |
+| `109B-H17` | 109B | `109BvI` | `NOT_MEASURED` | **M** | `PASS` | 39.6 | cXnorep39 evolutionary preservation exceeds matched noncanonical ORF expectation |
+| `109B-H18` | 109B | `109BvI` | `REPLICATED` | **A** | `PASS` | 78.9 | X-linked tumor transcription exhibits tissue-dependent sex associations |
+| `109B-H19` | 109B | `109BvJ` | `SUPPORTED` | **B** | `COMPOSITION_CONFOUNDED` | 64.4 | Repeat-associated expression varies with genomic neighborhood and cellular state |
+| `109B-H20` | 109B | `109BvK` | `DIRECTIONAL_ONLY` | **C** | `PASS` | 56.3 | Hippo immunoglobulin domain architecture represents independent evolutionary rem |
+| `109C-H01` | 109C | `109CvA` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | **A** | `PASS` | 79.4 | DNA replication/repair modules change earlier than mito/inflammatory modules |
+| `109C-H02` | 109C | `109CvB` | `EXPLORATORY_ONLY` | **C** | `PASS` | 56.8 | Methylation and transcriptional timing differ across maintenance pathways |
+| `109C-H03` | 109C | `109CvC` | `EXPLORATORY_ONLY` | **C** | `PASS` | 56.8 | SURF1 fibroblasts combine ordinary ageing with disease-specific alterations |
+| `109C-H04` | 109C | `109CvD` | `CONTEXT_DEPENDENT` | **B** | `PASS` | 68.9 | Age-dependent muscle differences are larger in acute exercise than basal trainin |
+| `109C-H05` | 109C | `109CvE` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | **A** | `PASS` | 79.4 | Muscle calcium-handling shifts alter coordination with OXPHOS |
+| `109C-H06` | 109C | `109CvF` | `CONTEXT_DEPENDENT` | **B** | `PASS` | 68.9 | Multi-subunit proteostasis balance captures exercise effects beyond mean express |
+| `109C-H07` | 109C | `109CvG` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | **A** | `PASS` | 79.4 | A subset of signatures distinguishes senescence from quiescence across models |
+| `109C-H08` | 109C | `109CvH` | `CONTEXT_DEPENDENT` | **B** | `PASS` | 68.9 | Subtelomeric senescence changes depend on chromatin/baseline context beyond dist |
+| `109C-H09` | 109C | `109CvI` | `CONTEXT_DEPENDENT` | **B** | `PASS` | 68.9 | NAD, polyamine, autophagy and mitochondrial coupling changes across lifespan |
+| `109C-H10` | 109C | `109CvJ` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | **A** | `PASS` | 79.4 | Apparent DNA repair elevation in unstable tumors attenuates after proliferation  |
+| `109C-H11` | 109C | `109CvK` | `CONTEXT_DEPENDENT` | **B** | `PASS` | 68.9 | Continuous genomic-transcriptional discordance outperforms binary quadrants |
+| `109C-H12` | 109C | `109CvL` | `CONTEXT_DEPENDENT` | **B** | `PASS` | 68.9 | MMR transcription provides subtype-dependent prognostic info in external CRC |
+| `109C-H13` | 109C | `109CvM` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | **A** | `COMPOSITION_CONFOUNDED` | 75.4 | Substantial bulk cancer expression variance reflects cellular composition |
+| `109C-H14` | 109C | `109CvN` | `CONTEXT_DEPENDENT` | **B** | `PASS` | 68.9 | Ageing maintenance signatures distribute differently across tumor and stroma |
+| `109C-H15` | 109C | `109CvO` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | **A** | `PASS` | 79.4 | Multicellular heterogeneity adds prognostic information beyond stage |
+| `109C-H16` | 109C | `109CvP` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | **A** | `PASS` | 79.4 | Host methylation and epigenetic age show differential recovery under ART |
+| `109C-H17` | 109C | `109CvQ` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | **A** | `COMPOSITION_CONFOUNDED` | 75.4 | Whole-blood epigenetic ageing splits into composition-robust vs sensitive CpGs |
+| `109C-H18` | 109C | `109CvR` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | **A** | `PASS` | 79.4 | Inter-individual methylation variability captures age information beyond mean sh |
+| `109C-H19` | 109C | `109CvS` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | **A** | `PASS` | 79.4 | Apparent vertebrate gene absences reflect nomenclature and annotation gaps |
+| `109C-H20` | 109C | `109CvT` | `EXPLORATORY_ONLY` | **C** | `PASS` | 56.8 | Maintenance conservation associates with mammalian longevity residuals |
+| `109C-H21` | 109C | `109CvU` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | **A** | `PASS` | 79.4 | Multisubunit maintenance complexes show higher evolutionary retention than singl |
+| `109C-H22` | 109C | `109CvV` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | **A** | `PASS` | 79.4 | Compact Molecular Resilience Score 3.0 generalizes better than high-dimensional  |
+| `109C-H23` | 109C | `109CvW` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | **A** | `PASS` | 79.4 | Relative-rank pathway representations generalize better across platforms |
+| `109C-H24` | 109C | `109CvX` | `REPLICATED_DIRECTIONAL_ASSOCIATION` | **A** | `COMPOSITION_CONFOUNDED` | 75.4 | Confounding-penalized evidence grading yields more reproducible rankings |
+| `C01` | 109D | `109DvA` | `REPLICATED` | **A** | `COMPOSITION_CONFOUNDED` | 75.7 | Peto-paradox mammalian tumor-suppressor expansion vs TCGA TP53 DDR confounding |
+| `C02` | 109D | `109DvA` | `REPLICATED` | **A** | `PASS` | 79.7 | Proliferation + FGA adjustment collapses apparent TP53-DDR elevation to null |
+| `C03` | 109D | `109DvA` | `SUPPORTED` | **A** | `PASS` | 79.7 | AnAge mammalian longevity residual scaling across 1,023 species |
+| `C04` | 109D | `109DvB` | `CONTEXT_DEPENDENT` | **B** | `PASS` | 69.2 | ALT-proxy ATRX/DAXX mutational status decouples from bulk DDR after proliferatio |
+| `C05` | 109D | `109DvB` | `CONTEXT_DEPENDENT` | **B** | `PASS` | 69.2 | TERT vs ATRX/DAXX transcriptional-genomic discordance across 4 TCGA cohorts |
+| `C06` | 109D | `109DvB` | `SUPPORTED` | **A** | `PASS` | 79.7 | Pan-cancer telomere maintenance heterogeneity (PM-HKSJ I2 > 30%) |
+| `C07` | 109D | `109DvC` | `SUPPORTED` | **A** | `PASS` | 79.7 | Genomic VHL loss vs WT-low VHL share Hypoxia (D08) elevation in TCGA-KIRC |
+| `C08` | 109D | `109DvC` | `SUPPORTED` | **A** | `PASS` | 79.7 | Genomic VHL loss vs WT-low VHL diverge sharply on MitoCarta 3.0 OXPHOS (g=-0.625 |
+| `C09` | 109D | `109DvC` | `SUPPORTED` | **A** | `PASS` | 79.7 | Renal subtype specificity of VHL-OXPHOS coupling across KIRC/KIRP/KICH |
+| `C10` | 109D | `109DvD` | `REPLICATED` | **A** | `PASS` | 79.7 | GTEx v8 SRL Muscle_Skeletal splicing dominance (105 sQTLs vs 1 eQTL, p=9.26e-186 |
+| `C11` | 109D | `109DvD` | `REPLICATED` | **A** | `PASS` | 79.7 | Pan-tissue regulatory class separation (D1 Splicing-Dominant across 48 pairs) |
+| `C12` | 109D | `109DvD` | `REPLICATED` | **A** | `PASS` | 79.7 | Isoform-only aging switches in GSE164471 GESTALT skeletal muscle (FDR<0.05) |
+| `C13` | 109D | `109DvE` | `SUPPORTED` | **A** | `PASS` | 79.7 | GSE112087 forensic lane-collapse (120 libraries -> 60 unique donors) |
+| `C14` | 109D | `109DvE` | `REPLICATED` | **A** | `PASS` | 79.7 | Cross-cohort SLE D13 ISG replication across GSE112087 & GSE72509 (g=+1.43 & +1.5 |
+| `C15` | 109D | `109DvE` | `REPLICATED` | **A** | `COMPOSITION_CONFOUNDED` | 75.7 | Composition-adjusted SLE D13 persistence after Myeloid+T-cell control |
+| `C16` | 109D | `109DvF` | `REPLICATED` | **A** | `PASS` | 79.7 | CCLE proteome x DepMap 24Q4 RNA-seq within-gene coupling (n=370 lines, 10,982 ge |
+| `C17` | 109D | `109DvF` | `REPLICATED` | **A** | `PASS` | 79.7 | Stoichiometric buffering of multi-subunit protein complexes (g=-1.665, p=1.45e-1 |
+| `C18` | 109D | `109DvF` | `REPLICATED` | **A** | `PASS` | 79.7 | Detection-fraction bias is minimal across non-imputed protein abundances (rho=+0 |
+| `C19` | 109D | `109DvG` | `CONTEXT_DEPENDENT` | **B** | `PASS` | 69.2 | HIV+ whole blood exhibits positive Horvath DNAmAge-Age acceleration in GSE53840 |
+| `C20` | 109D | `109DvG` | `CONTEXT_DEPENDENT` | **B** | `PASS` | 69.2 | Flow-cytometry leukocyte & CD38/CD8 activation markers attenuate viral-load EAA  |
+| `C21` | 109D | `109DvG` | `REPLICATED` | **A** | `PASS` | 79.7 | GSE217633 96-week ART achieves 85.2% viral suppression (<50 copies/mL) across 18 |
+| `C22` | 109D | `109DvH` | `SUPPORTED` | **A** | `PASS` | 79.7 | GSE268487 3-contrast algebra separates H1 senescence-specific up from H2/H6 shar |
+| `C23` | 109D | `109DvH` | `SUPPORTED` | **A** | `PASS` | 79.7 | Multi-modality senescence concordance in GSE262856 MRC5 and GSE63577 fibroblast  |
+| `C24` | 109D | `109DvH` | `REPLICATED` | **A** | `PASS` | 79.7 | Standard gene-level public RNA-seq matrices lack dedicated TE/LINE-1 subfamily q |
+| `C25` | 109D | `109DvI` | `SUPPORTED` | **A** | `PASS` | 79.7 | Structural XIST-Sex collinearity (r=0.922, VIF>6.7) distorts naive joint models |
+| `C26` | 109D | `109DvI` | `SUPPORTED` | **A** | `PASS` | 79.7 | XCI-escape 7-gene score robustly couples with D13 ISG across all 9/9 specificati |
+| `C27` | 109D | `109DvI` | `REPLICATED` | **A** | `PASS` | 79.7 | Female-vs-male XCI-escape elevation replicates across non-BRCA TCGA cohorts (KIR |
+| `C28` | 109D | `109DvJ` | `SUPPORTED` | **A** | `PASS` | 79.7 | Arm J1 permutation test quantifies age-associated inter-module covariance drift |
+| `C29` | 109D | `109DvJ` | `SUPPORTED` | **A** | `PASS` | 79.7 | Arm J2 strictly leakage-free nested CV isolates frozen-reference covariance devi |
+| `C30` | 109D | `109DvJ` | `SUPPORTED` | **A** | `PASS` | 79.7 | Multi-tissue human aging generalization across muscle (GSE164471/167186) & fibro |
+| `C31` | 109D | `109DvK` | `REPLICATED` | **A** | `PASS` | 79.7 | Zenin healthspan GWAS polarity-aligned replication of canonical aging loci (p<5e |
+| `C32` | 109D | `109DvK` | `SUPPORTED` | **A** | `PASS` | 79.7 | GTEx v8 Whole_Blood cis-eQTL anchoring of healthspan loci with Wakefield ABF PIP |
+| `C33` | 109D | `109DvK` | `REPLICATED` | **A** | `PASS` | 79.7 | OpenFDA FAERS element-wise True-PS filtering separates primary suspect from co-m |
+| `C34` | 109D | `109DvL` | `REPLICATED` | **A** | `PROVENANCE_CONFOUNDED` | 75.7 | GSE84264 YUMM melanoma locked baseline vs MC38 IO cohorts (GSE189469/GSE273488)  |
+| `C35` | 109D | `109DvL` | `REPLICATED` | **A** | `PASS` | 79.7 | ENA PRJEB56522 live API run manifest verification |
+| `C36` | 109D | `109DvL` | `REPLICATED` | **A** | `PASS` | 79.7 | End-to-end ENTER-SIS 4.4 governance (zero synthetic data, zero silent imputation |
+| `110A-H01` | 110A | `110AvA` | `EXPLORATORY_ONLY` | **C** | `PASS` | 55.8 | [Conjecture #25] LINC03112 PAR1 X/Y Locus Audit, Cross-Release GTEx v8/v10 Brain |
+| `110A-H02` | 110A | `110AvB` | `bot_MISS` | **M** | `PASS` | 39.1 | [Conjecture #25] Human Neuronal & Organoid Ribo-seq Translation Efficiency Audit |
+| `110A-H03` | 110A | `110AvC` | `NOT_IDENTIFIABLE` | **U** | `PASS` | 48.6 | [Conjecture #25] LINC03112 Neurogenetic Identifiability, eQTL Catalogue R8 & PAR |
+| `110A-H04` | 110A | `110AvD` | `bot_MISS` | **M** | `PASS` | 39.1 | [Conjecture #233] OpenNeuro ds003768 Simultaneous EEG-fMRI Sleep Modality & Sync |
+| `110A-H05` | 110A | `110AvE` | `bot_MISS` | **M** | `PASS` | 39.1 | [Conjecture #233] Slow-Wave Frequency Specificity & Physiological-Artifact Contr |
+| `110A-H06` | 110A | `110AvF` | `EXPLORATORY_ONLY` | **C** | `PASS` | 55.8 | [Ch. VIII, XVII] Cnidarian Glutamate-Gated Potassium Channel (iGluR-K+) Comparat |
+| `110A-H07` | 110A | `110AvG` | `NOT_IDENTIFIABLE` | **U** | `COMPOSITION_CONFOUNDED` | 44.6 | [Ch. VIII, XVII] Human Epilepsy Glutamate-Excitation vs K+-Repolarization Transc |
+| `110A-H08` | 110A | `110AvH` | `SUPPORTED` | **A** | `PASS` | 78.4 | [Ch. VIII, I] Shark GPR139 Comparative Axis, GTEx v8/v10 Brain Specificity & Hab |
+| `110A-H09` | 110A | `110AvI` | `SUPPORTED` | **A** | `PASS` | 78.4 | [Conjecture #26] OAS-RNase L-RTCB & Microglial Interferonopathy Axis in Human Ne |
+| `110A-H10` | 110A | `110AvJ` | `SUPPORTED` | **A** | `PASS` | 78.4 | [Ch. VII] Orai Ca2+ Entry & NAD+-Cleaving TIR/SARM1 Transcriptional Axis in Micr |
+| `110A-H11` | 110A | `110AvK` | `EXPLORATORY_ONLY` | **C** | `PASS` | 55.8 | [Conjecture #111 / Ch. VIII, V] Hippo Ig Heavy-Chain Biophysical Audit (110AvK.1 |
+
+## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-14`)
+
+| Issue ID | Category | Affected Entity | Severity | Resolution |
+| :--- | :--- | :--- | :---: | :--- |
+| `DRIFT-01` | `CROSS_VERSION_PRIOR_MISQUOTE` | A16_OXPHOS_Mitochondrial_Muscle_Resilience | **HIGH** | All grade deltas are computed programmatically against serialized CSV ledgers, never hand-typed. |
+| `DRIFT-02` | `CROSS_VERSION_PRIOR_MISQUOTE` | A08_Nuclear_Lamina_NPC_Ageing_Remodeling | **HIGH** | All grade deltas are computed programmatically against serialized CSV ledgers, never hand-typed. |
+| `DRIFT-03` | `CROSS_VERSION_PRIOR_MISQUOTE` | TPE_OLD_Subtelomeric_1_5Mb_Senescence_Program | **HIGH** | All grade deltas are computed programmatically against serialized CSV ledgers, never hand-typed. |
+| `DRIFT-04` | `UNGRADED_ATLAS_ROWS` | CCDC71L, GLP1R, SenMayo_125, L1HS_TE | **HIGH** | Atlas v9 adjudicator deterministically grades all 29/29 entities with zero NaN tiers. |
+| `DRIFT-05` | `SUBSTRING_SCORING_BUG` | NDUFS1, SRL | **HIGH** | Numeric threshold (best_cis_mr_fdr < 0.05) decoupled from orthogonal LD_BYSTANDER_H3 flag and -12.0 penalty. |
+| `DRIFT-06` | `STUDY_FINDING_CONFLATION` | 108EvM (TPE-OLD Hi-C + Block-Permutation Falsification) | **MEDIUM** | Two-axis decoupling separates Study Rigor Tier (S1-S5) from Finding Evidence Tier (A++-M). |
+| `DRIFT-07` | `HARDCODED_GRADE_OVERRIDE` | A09 (NAD+ Salvage/Consumption) | **MEDIUM** | Zero hardcoded module-ID promotions; NAMPT/A09 retains typed M when metabolomics are unassayed. |
+| `DRIFT-08` | `STATUS_VOCABULARY_PROLIFERATION` | Suites 083E-109B (10 distinct status strings in 083H alone) | **MEDIUM** | All 371 studies normalized into strict 3-value ExecutionStatus enum while preserving raw_status_original. |
+| `DRIFT-09` | `LIVE_STATUS_WITH_BOT_MISS_WITNESS` | 083FvA, 083FvD, 083FvF, 083FvH, 083FvM, 083FvN | **MEDIUM** | classify_execution_status() enforces bot_miss_count > 0 -> PARTIAL_BOT_MISS across all 17 suites. |
+| `DRIFT-10` | `STUDY_VS_HYPOTHESIS_GRANULARITY` | 109B-H03, 109B-H14, 109B-H16, 109B-H17 | **MEDIUM** | Added dedicated conjecture_hypothesis_grades_37 ledger grading all 083H (H01-H17) & 109B (H01-H20) sub-claims individually. |
+| `DRIFT-11` | `SINGLE_ARM_COLLINEARITY_GUARD` | 109CvP (GSE53840 n1=111 HIV+, n0=0 HIV-) & 109CvM_sc_compartment_shifts.csv | **HIGH** | Grader enforces SINGLE_ARM_COLLINEARITY_GUARDED flag and verifies n0=0 contrasts are never promoted as two-arm HIV findings. |
+| `DRIFT-12` | `BOT_MISS_STATUS_AND_CONTRAST_GUARD` | 109DvF (Gygi CCLE MS_DETECTION_LIMIT_NOT_QUANTIFIED) & 109DvC (TCGA-KICH n_genomic=1) | **LOW** | Grader enforces PARTIAL_BOT_MISS execution status whenever bot_miss_count > 0 and preserves zero_imputed=False. |
+| `DRIFT-13` | `SHARED_FIXTURE_AND_PATH_PORTABILITY_AUDIT` | ENTERGENO3 (61 -entergeno studies & suite_entergeno3/runner.py) | **LOW** | Grader verifies 61 distinct ENTERGENO3 study outputs, strict RFC 8259 compliance, and 129-file SHA-256 manifest integrity. |
+| `DRIFT-14` | `ANNOTATION_CONTRADICTION_AND_SUBSTRING_FP` | 110AvA (GTEx v10 PAR1 ENSG00000289007.1) & 110AvK.2 (Amphimedon HIS1/HIS4) | **MEDIUM** | Grader records PAR1_GTEX_V10_AUDITED_DRIFT14 and SUBSTRING_FP_AUDITED_DRIFT14 flags and prevents false-positive keyword matches from inflating Tier. |

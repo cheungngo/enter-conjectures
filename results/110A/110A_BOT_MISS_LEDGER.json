@@ -1,0 +1,125 @@
+{
+  "n_witnesses": 12,
+  "witnesses": [
+    {
+      "study_id": "110AvA",
+      "status": "bot_MISS",
+      "code": "bot_MISS[PSEUDOAUTOSOMAL_MAPPING_AMBIGUOUS]",
+      "reason": "LINC03112 maps identically to GRCh38 chrX:2566029-2609167 and chrY:2566029-2609167 (PAR1; ENSG00000289007 & ENSG00000292360); historical processed matrices (GTEx v8, GSE138002) omit this locus and cannot be imputed as zero.",
+      "stage2_source": "GRCh38 PAR-masked alignment of GSE226108_RAW.tar (4.9 GB) & GTEx v10 sample-level TPM",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    },
+    {
+      "study_id": "110AvA",
+      "status": "bot_MISS",
+      "code": "bot_MISS[GENE_NOT_IN_PROCESSED_MATRIX]",
+      "reason": "LINC03112 is absent from GTEx v8 median TPM (present=False) and GSE138002 gene list (present=False); GTEx v10 present=True.",
+      "stage2_source": "GTEx v10 sample-level TPM + GSE226108_RAW.tar (4.9 GB) re-quantification",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    },
+    {
+      "study_id": "110AvB",
+      "status": "bot_MISS",
+      "code": "bot_MISS[RAW_RIBOSEQ_BAM_3NT_PERIODICITY_REQUIRED]",
+      "reason": "Processed gene-level count matrices (GSE232669 organoids, GSE247456, GSE308359) cannot establish 3-nt P-site triplet periodicity (Tier T3) for the 42-aa LINC03112 sORF; additionally LINC03112 is absent from GSE232669/GSE247456/GSE308359 processed matrices.",
+      "stage2_source": "GSE180240_RAW.tar (human cultured neurons Ribo-seq BAM/FASTQ) + RiboTaper/PRICE 3-nt periodicity",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    },
+    {
+      "study_id": "110AvC",
+      "status": "bot_MISS",
+      "code": "bot_MISS[SEX_CHROMOSOME_EXCLUDED]",
+      "reason": "LINC03112 resides in PAR1 (chrX/Y:2.56-2.61 Mb); GWAS Catalog records only 0 SNPs in chrX:2.5-2.7 Mb and standard CNS GWAS/eQTL tracks exclude or mask PAR1, preventing valid PP.H4 colocalization or TWAS.",
+      "stage2_source": "eQTL Catalogue R8 DuckDB/Parquet chrX/PAR1 queries + X-chromosome-inclusive AD/SCZ/MDD/AMD GWAS",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    },
+    {
+      "study_id": "110AvD",
+      "status": "bot_MISS",
+      "code": "bot_MISS[COMPLEX_PHASE_NIFTI_NOT_IN_DS003768]",
+      "reason": "Live S3 inventory of OpenNeuro ds003768 (1718 objects, 312.924 GB) confirms part-phase=0 and _bold.nii=255 (magnitude-only BOLD). Direct 3T neuronal-current MRI phase hypothesis (D1) is not testable in ds003768; D2 magnitude EEG-BOLD analysis is staged for Colab Pro Stage-2.",
+      "stage2_source": "OpenNeuro ds003768 full S3 BOLD/EEG download (312.9 GB) for D2; external complex-phase 3T MRI sleep dataset for D1",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    },
+    {
+      "study_id": "110AvE",
+      "status": "bot_MISS",
+      "code": "bot_MISS[RESPIRATORY_PHYSIO_FILES_ABSENT_IN_DS003768]",
+      "reason": "Live S3 + BrainVision header audit of ds003768 confirms standalone BIDS _physio/_resp/_ecg = 0; embedded ECG channel present=True, embedded respiratory channel present=False. Full 312.9 GB EEG-BOLD waveform lag & CSF/WM ROI regression is staged for Colab Pro Stage-2.",
+      "stage2_source": "OpenNeuro ds003768 full S3 BOLD/EEG download (312.9 GB) + external respiratory-belt EEG-fMRI sleep cohort",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    },
+    {
+      "study_id": "110AvF",
+      "status": "bot_MISS",
+      "code": "bot_MISS[FUNCTIONAL_ELECTROPHYSIOLOGY_NOT_MEASURED]",
+      "reason": "Comparative sequence conservation of PF00060/iGluR domains and K+ selectivity filter motifs (TVGYG/TIGYG) provides comparative evolutionary annotation only; it does not establish experimental K+ ion selectivity, glutamate gating, or therapeutic silencing.",
+      "stage2_source": "Whole-cell patch-clamp electrophysiology + full RefSeq HMMER PF00060 proteome scan in Colab Pro Stage-2",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    },
+    {
+      "study_id": "110AvG",
+      "status": "bot_MISS",
+      "code": "bot_MISS[DISEASE_ACQUISITION_EFFECT_NOT_IDENTIFIABLE]",
+      "reason": "In GSE272142, all 6 mTLE cases are surgical resections and all 2 controls are postmortem autopsy samples (perfect 100% condition-acquisition collinearity). Transcriptional imbalance S_i is reported descriptively and cannot isolate disease effect from surgical-vs-autopsy acquisition or predict therapeutic efficacy.",
+      "stage2_source": "Surgical-only non-epileptogenic vs epileptogenic paired cortical cohorts (e.g. GSE140393/GSE216877 snRNA-seq)",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    },
+    {
+      "study_id": "110AvH",
+      "status": "bot_MISS",
+      "code": "bot_MISS[MODALITY_MISMATCH_SMALL_RNA_NOT_MRNA]",
+      "reason": "Live inspection of GSE244651_snoRNA_exceRpt_rawcounts.csv.gz confirms 593/593 features are snoRNAs/small RNAs and GPR139 mRNA is absent (present=False). GSE244651 cannot evaluate GPR139 mRNA expression; Human Habenula Atlas (LIBD spatialLIBD / nemo:col-av55so6, 13 donors) is staged for Stage-2 anatomical replication.",
+      "stage2_source": "Human Habenula Atlas (spatialLIBD / nemo:col-av55so6) + GSE199536 probe-level HuGene 2.0 ST GPL annotation",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    },
+    {
+      "study_id": "110AvI",
+      "status": "bot_MISS",
+      "code": "bot_MISS[DIRECT_RNA_RELIGATION_EVIDENCE_UNAVAILABLE]",
+      "reason": "Transcript abundance changes in OAS1-3, RNASEL, RTCB, and ISGs across GSE296769 (SPI1 knockdown) and GSE254205 (APOE4/4 & Abeta-treated iMG) do not directly measure RNase L enzymatic cleavage, RTCB RNA religation, or chimeric mRNA products.",
+      "stage2_source": "Direct 2',3'-cyclic-phosphate RNA-seq (cP-RNA-seq) / chimeric junction sequencing + GSE254205_ad_raw.h5ad.gz human AD postmortem snRNA-seq",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    },
+    {
+      "study_id": "110AvJ",
+      "status": "bot_MISS",
+      "code": "bot_MISS[BIOCHEMICAL_FLUX_NOT_MEASURED]",
+      "reason": "Microglial transcript measurements in GSE254205 and GSE296769 (shared cohorts with 110AvI) cannot directly establish Ca2+ channel conductance, intracellular NAD+ depletion, SARM1 enzymatic cleavage, or axonal degeneration.",
+      "stage2_source": "Live Ca2+ imaging / NAD+ metabolomics + eQTL Catalogue R8 DuckDB Parquet myeloid colocalization against AD GWAS",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    },
+    {
+      "study_id": "110AvK",
+      "status": "bot_MISS",
+      "code": "bot_MISS[IN_VIVO_BBB_PERMEABILITY_NOT_MEASURED]",
+      "reason": "Comparative sequence biophysics (MW, pI, GRAVY) of hippo Ig heavy chains (GCF_030028045.1) and sponge histidine enzyme annotation (GCF_000090795.2) provide comparative evolutionary evidence only; they do not establish expressed VHH repertoires, in vivo BBB transcytosis, CNS safety, or ancestral neurotransmission.",
+      "stage2_source": "Targeted hippo B-cell repertoire RNA-seq + experimental BBB transcytosis assays; microbial vs host phylogenomics for Amphimedon",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "study_id": "110AvF",
+  "title": "Cnidarian Glutamate-Gated Potassium Channel (iGluR-K+) Comparative Evolutionary Blueprint",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "EXPLORATORY_ONLY",
+  "assemblies_verified": {
+    "GCA_932526225.2": {
+      "organism": "Nematostella vectensis",
+      "assembly_name": "jaNemVect1.2",
+      "contig_n50": 4034881
+    },
+    "GCF_037890685.1": {
+      "organism": "Hydra vulgaris",
+      "assembly_name": "HydraT2T_105",
+      "contig_n50": 56075473
+    },
+    "GCF_013753865.1": {
+      "organism": "Acropora millepora",
+      "assembly_name": "Amil_v2.1",
+      "contig_n50": 1091365
+    }
+  },
+  "total_cnidarian_iglur_scanned": 210,
+  "n_strict_k_filter_TVGYG_TIGYG": 0,
+  "n_relaxed_k_filter": 1,
+  "n_aav_compact_candidates": 46,
+  "rcsb_pdb_references": {
+    "GRIA2_AMPA": {
+      "title": "AMPA subtype ionotropic glutamate receptor in complex with competitive antagonist ZK 200775",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 3.6,
+      "release_date": "2009-12-08T00:00:00.000+00:00"
+    },
+    "KcsA_K_channel": {
+      "title": "POTASSIUM CHANNEL (KCSA) FROM STREPTOMYCES LIVIDANS",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 3.2,
+      "release_date": "1998-07-29T00:00:00.000+00:00"
+    }
+  },
+  "table_csv": "tables/110AvF_cnidarian_iglur_k_candidates.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "110AvF",
+      "status": "bot_MISS",
+      "code": "bot_MISS[FUNCTIONAL_ELECTROPHYSIOLOGY_NOT_MEASURED]",
+      "reason": "Comparative sequence conservation of PF00060/iGluR domains and K+ selectivity filter motifs (TVGYG/TIGYG) provides comparative evolutionary annotation only; it does not establish experimental K+ ion selectivity, glutamate gating, or therapeutic silencing.",
+      "stage2_source": "Whole-cell patch-clamp electrophysiology + full RefSeq HMMER PF00060 proteome scan in Colab Pro Stage-2",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ]
+}

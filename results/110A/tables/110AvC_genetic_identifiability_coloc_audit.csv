@@ -1,0 +1,9 @@
+check_id,check,status,detail
+1,Chromosome X included in eQTL Catalogue R8,PARTIAL_COHORT_DEPENDENT,200 brain/myeloid datasets indexed in R8 Parquet/Tabix registry
+2,Pseudoautosomal region (PAR1 X/Y) retained in standard cis-eQTLs,EXCLUDED_OR_AMBIGUOUS,PAR1 diploid X/Y reads routinely masked or excluded in autosome-only QTL pipelines
+3,LINC03112 present in GTEx v2 reference API,ABSENT,GTEx v2 API matches: 0
+4,GWAS Catalog SNPs in PAR1 window chrX:2.5-2.7 Mb,SPARSE_OR_ABSENT,"n=0 GWAS Catalog SNPs in chrX:2,500,000-2,700,000"
+5,Genome build compatibility (GRCh38),PASS,eQTL Catalogue R8 & GWAS Catalog harmonized to GRCh38
+6,Sufficient shared variants for ABF colocalization,NOT_IDENTIFIABLE,Insufficient overlapping PAR1 cis-eQTL + CNS GWAS variants
+7,TWAS expression-prediction weights available for LINC03112,ABSENT,Colocalization alone is not TWAS; PAR1 TWAS weights unavailable
+8,Wakefield ABF solver verified on reference locus,PASS,Pure-Python enter-coloc Wakefield ABF verified across p12 prior grid

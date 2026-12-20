@@ -1,0 +1,70 @@
+{
+  "study_id": "110AvK",
+  "title": "Hippo Ig Heavy-Chain Biophysical Audit (110AvK.1) & Sponge Histidine Pathway (110AvK.2)",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "EXPLORATORY_ONLY",
+  "k1_n_hippo_ig_heavy": 14,
+  "k1_n_camelid_vhh": 80,
+  "k1_n_human_vh": 59,
+  "k1_hippo_mean_pi": 6.195786,
+  "k1_camelid_mean_pi": 8.050987,
+  "k1_human_vh_mean_pi": 8.391763,
+  "k1_hippo_vs_human_gravy_g": {
+    "n1": 14,
+    "n0": 59,
+    "mean1": -0.408286,
+    "mean0": -0.060085,
+    "g": -2.163627,
+    "se": 0.347047,
+    "ci_lo": -2.843838,
+    "ci_hi": -1.483416,
+    "p_welch": 0.000725,
+    "p_mwu": 3.7e-05
+  },
+  "k1_hippo_vs_human_pi_g": {
+    "n1": 14,
+    "n0": 59,
+    "mean1": 6.195786,
+    "mean0": 8.391763,
+    "g": -1.576126,
+    "se": 0.324642,
+    "ci_lo": -2.212425,
+    "ci_hi": -0.939827,
+    "p_welch": 0.000236,
+    "p_mwu": 0.000307
+  },
+  "k1_camelid_vs_human_pi_g": {
+    "n1": 80,
+    "n0": 59,
+    "mean1": 8.050987,
+    "mean0": 8.391763,
+    "g": -0.258363,
+    "se": 0.172306,
+    "ci_lo": -0.596082,
+    "ci_hi": 0.079356,
+    "p_welch": 0.132326,
+    "p_mwu": 0.019854
+  },
+  "k2_sponge_histidine_steps_present": 2,
+  "k2_sponge_histidine_steps_total": 7,
+  "table_csv": "tables/110AvK1_hippo_camelid_human_ig_biophysics.csv",
+  "table_csv_k2": "tables/110AvK2_sponge_histidine_pathway.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "110AvK",
+      "status": "bot_MISS",
+      "code": "bot_MISS[IN_VIVO_BBB_PERMEABILITY_NOT_MEASURED]",
+      "reason": "Comparative sequence biophysics (MW, pI, GRAVY) of hippo Ig heavy chains (GCF_030028045.1) and sponge histidine enzyme annotation (GCF_000090795.2) provide comparative evolutionary evidence only; they do not establish expressed VHH repertoires, in vivo BBB transcytosis, CNS safety, or ancestral neurotransmission.",
+      "stage2_source": "Targeted hippo B-cell repertoire RNA-seq + experimental BBB transcytosis assays; microbial vs host phylogenomics for Amphimedon",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ],
+  "k2_sponge_histidine_steps_true_verified": 0,
+  "forensic_audit_v20": {
+    "fix_id": "A10-2",
+    "finding": "Raw 110AvK.2 keyword scan reported 2/7 Amphimedon queenslandica histidine biosynthesis steps, but example hits were substring false positives: HIS1 matched hypoxanthine phosphoribosyltransferase (HPRT1, purine salvage) and HIS4 matched dna topoisomerase 2 (TOP2).",
+    "resolution": "Verified true sponge histidine biosynthesis enzyme count is 0/7 (consistent with metazoan histidine auxotrophy); tightened HIS1/HIS4 keywords in track4_neuroimmune_biologics_atlas.py and logged DRIFT-14 in enter-conjectures-grader v2.4.0."
+  }
+}

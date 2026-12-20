@@ -1,0 +1,24 @@
+{
+  "study_id": "110AvC",
+  "title": "LINC03112 Neurogenetic Identifiability, eQTL Catalogue R8 & PAR1 Colocalization Audit",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "NOT_IDENTIFIABLE",
+  "eqtl_catalogue_total_datasets": 758,
+  "eqtl_catalogue_brain_myeloid_datasets": 200,
+  "gwas_catalog_par1_snps": 0,
+  "gtex_v2_api_linc03112_records": 0,
+  "wakefield_abf_solver_check_pph4": 0.998972,
+  "table_csv": "tables/110AvC_genetic_identifiability_coloc_audit.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "110AvC",
+      "status": "bot_MISS",
+      "code": "bot_MISS[SEX_CHROMOSOME_EXCLUDED]",
+      "reason": "LINC03112 resides in PAR1 (chrX/Y:2.56-2.61 Mb); GWAS Catalog records only 0 SNPs in chrX:2.5-2.7 Mb and standard CNS GWAS/eQTL tracks exclude or mask PAR1, preventing valid PP.H4 colocalization or TWAS.",
+      "stage2_source": "eQTL Catalogue R8 DuckDB/Parquet chrX/PAR1 queries + X-chromosome-inclusive AD/SCZ/MDD/AMD GWAS",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ]
+}

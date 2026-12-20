@@ -1,0 +1,35 @@
+{
+  "study_id": "110AvD",
+  "title": "OpenNeuro ds003768 Simultaneous EEG-fMRI Sleep Modality & Synchronization Audit (D1 vs D2)",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "bot_MISS",
+  "d1_direct_phase_status": "bot_MISS[COMPLEX_PHASE_NIFTI_NOT_IN_DS003768]",
+  "d2_eeg_bold_status": "STAGED_FOR_STAGE2_COLAB_PRO",
+  "n_participants_tsv": 0,
+  "total_s3_objects": 1718,
+  "total_s3_size_gb": 312.924,
+  "s3_bold_nifti_count": 255,
+  "s3_eeg_file_count": 766,
+  "s3_part_phase_count": 0,
+  "runs_header_audited": 85,
+  "subjects_header_audited": 12,
+  "sleep_runs_audited": 61,
+  "rest_runs_audited": 24,
+  "median_r128_triggers_per_sleep_run": 429.0,
+  "bold_tr_seconds_median": 2.1,
+  "bold_te_seconds_median": 0.025,
+  "eeg_sampling_hz_median": 5000.0,
+  "table_csv": "tables/110AvD_ds003768_bids_run_audit.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "110AvD",
+      "status": "bot_MISS",
+      "code": "bot_MISS[COMPLEX_PHASE_NIFTI_NOT_IN_DS003768]",
+      "reason": "Live S3 inventory of OpenNeuro ds003768 (1718 objects, 312.924 GB) confirms part-phase=0 and _bold.nii=255 (magnitude-only BOLD). Direct 3T neuronal-current MRI phase hypothesis (D1) is not testable in ds003768; D2 magnitude EEG-BOLD analysis is staged for Colab Pro Stage-2.",
+      "stage2_source": "OpenNeuro ds003768 full S3 BOLD/EEG download (312.9 GB) for D2; external complex-phase 3T MRI sleep dataset for D1",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ]
+}

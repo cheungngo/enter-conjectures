@@ -1,0 +1,59 @@
+{
+  "study_id": "110AvI",
+  "title": "OAS-RNase L-RTCB & Microglial Interferonopathy Axis in Human Neurodegeneration",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "SUPPORTED",
+  "gse296769_design_correction": "SPI1/PU.1 knockdown (siSPI1 vs siSCR, 3 experiments x 2 replicates), NOT direct plaque exposure",
+  "gse296769_n_genes_fdr05": 0,
+  "gse254205_APOE44_n_genes_fdr05": 0,
+  "gse254205_AB_vs_NT_n_genes_fdr05": 5,
+  "rnasel_summary": {
+    "gene": "RNASEL",
+    "gse296769_siSPI1_vs_siSCR_g": 0.035375,
+    "gse296769_p": 0.948662,
+    "gse254205_APOE44_vs_33_g": -1.407567,
+    "gse254205_APOE_p": 0.081764,
+    "gse254205_AB_vs_NT_g": 1.877249,
+    "gse254205_AB_p": 0.074076,
+    "gse296769_fdr": 0.993051,
+    "gse254205_APOE_fdr": 0.212586,
+    "gse254205_AB_fdr": 0.13757
+  },
+  "rtcb_summary": {
+    "gene": "RTCB",
+    "gse296769_siSPI1_vs_siSCR_g": 0.114566,
+    "gse296769_p": 0.835132,
+    "gse254205_APOE44_vs_33_g": -0.362105,
+    "gse254205_APOE_p": 0.578084,
+    "gse254205_AB_vs_NT_g": -0.818871,
+    "gse254205_AB_p": 0.293989,
+    "gse296769_fdr": 0.993051,
+    "gse254205_APOE_fdr": 0.626258,
+    "gse254205_AB_fdr": 0.382185
+  },
+  "oas1_summary": {
+    "gene": "OAS1",
+    "gse296769_siSPI1_vs_siSCR_g": 0.492322,
+    "gse296769_p": 0.37856,
+    "gse254205_APOE44_vs_33_g": -0.554553,
+    "gse254205_APOE_p": 0.417814,
+    "gse254205_AB_vs_NT_g": 12.24064,
+    "gse254205_AB_p": 0.002825,
+    "gse296769_fdr": 0.993051,
+    "gse254205_APOE_fdr": 0.49378,
+    "gse254205_AB_fdr": 0.018363
+  },
+  "table_csv": "tables/110AvI_oas_rnasel_rtcb_microglia.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "110AvI",
+      "status": "bot_MISS",
+      "code": "bot_MISS[DIRECT_RNA_RELIGATION_EVIDENCE_UNAVAILABLE]",
+      "reason": "Transcript abundance changes in OAS1-3, RNASEL, RTCB, and ISGs across GSE296769 (SPI1 knockdown) and GSE254205 (APOE4/4 & Abeta-treated iMG) do not directly measure RNase L enzymatic cleavage, RTCB RNA religation, or chimeric mRNA products.",
+      "stage2_source": "Direct 2',3'-cyclic-phosphate RNA-seq (cP-RNA-seq) / chimeric junction sequencing + GSE254205_ad_raw.h5ad.gz human AD postmortem snRNA-seq",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ]
+}

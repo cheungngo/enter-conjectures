@@ -1,0 +1,11 @@
+control_id,control_name,modality_available_in_ds003768,stage,purpose
+E01,White-matter ROI,True,Stage2_BOLD_NIfTI,Noncortical negative-control comparison
+E02,Ventricular CSF ROI (4th ventricle),True,Stage2_BOLD_NIfTI,CSF inflow coupling separation
+E03,6-DOF Head motion regressors,True,Stage2_BOLD_NIfTI,Motion-related zero-lag artifact removal
+E04,Global BOLD signal,True,Stage2_BOLD_NIfTI,Systemic vascular variance control
+E05,Wake vs N2 vs N3 sleep-stage contrast,True,Stage2_EEG_BOLD,Sleep-stage specificity
+E06,Delta (0.5-4 Hz) vs Spindle (11-16 Hz) envelope,True,Stage2_EEG_BOLD,Frequency-band specificity
+E07,Circular temporal shift surrogate,True,Stage2_EEG_BOLD,Autocorrelation-preserving null
+E08,Phase-randomized EEG envelope surrogate,True,Stage2_EEG_BOLD,Spectral-power-preserving null
+E09,Subject-mismatched EEG-fMRI pairing,True,Stage2_EEG_BOLD,Cross-subject false-positive control
+E10,Cardiac ECG & Respiratory belt regressors,True,Embedded_ECG_Only,B0 chest-wall & cardiac pulsation falsification

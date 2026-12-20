@@ -1,0 +1,125 @@
+{
+  "programme": "EC-2026 Suite 110A (110A-R2)",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "summary": {
+    "study_id": "110AvL",
+    "title": "Integrated 5-Dimension Neuroscience Evidence Adjudication & Dependency Atlas",
+    "status": "LIVE_COMPLETED",
+    "outcome_class": "SUPPORTED",
+    "governance": {
+      "PROGRAMME": "EC-2026",
+      "SUITE": "110A",
+      "REVISION": "110A-R2",
+      "VERSION": "1.0.0",
+      "GOVERNANCE_SPEC": "ENTER-SIS 4.4",
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "SILENT_IMPUTATION": false,
+      "MISSING_AS_ZERO": false,
+      "BAR_INCREMENT": 0,
+      "DONOR_LEVEL_INFERENCE": true,
+      "BH_FDR": 0.05,
+      "FIVE_DIM_ADJUDICATION": true,
+      "EVIDENCE_DEPENDENCY_GRAPH": true,
+      "STRICT_RFC8259_JSON": true,
+      "SHA256_MANIFEST": true
+    },
+    "n_studies_total": 12,
+    "n_preflight_studies": 1,
+    "n_live_completed": 2,
+    "n_partial_live_with_bot_miss": 11,
+    "n_bot_miss_witnesses_total": 12,
+    "grade_distribution": {
+      "M": 6,
+      "C": 4,
+      "A": 1,
+      "B": 1
+    },
+    "mean_5dim_score_E": 44.270833,
+    "figures_300dpi": [
+      "figures/fig01_110AvA_par1_brain_expression.png",
+      "figures/fig02_110AvB_riboseq_te_controls.png",
+      "figures/fig03_110AvDE_ds003768_modality_audit.png",
+      "figures/fig04_110AvG_epilepsy_imbalance.png",
+      "figures/fig05_110AvH_gpr139_brain_atlas.png",
+      "figures/fig06_110AvIJ_microglia_axes.png",
+      "figures/fig07_110AvK_ig_biophysics.png",
+      "figures/fig08_110AvL_5dim_evidence_adjudication.png"
+    ],
+    "dependency_graph": "110A_DATASET_DEPENDENCY_GRAPH.graphml",
+    "table_csv": "110A_MASTER_EVIDENCE_MATRIX.csv",
+    "bot_miss_witnesses": []
+  },
+  "studies": {
+    "110Av0": {
+      "status": "LIVE_COMPLETED",
+      "outcome_class": "SUPPORTED",
+      "n_bot_miss": 0
+    },
+    "110AvA": {
+      "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+      "outcome_class": "EXPLORATORY_ONLY",
+      "n_bot_miss": 2
+    },
+    "110AvB": {
+      "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+      "outcome_class": "bot_MISS",
+      "n_bot_miss": 1
+    },
+    "110AvC": {
+      "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+      "outcome_class": "NOT_IDENTIFIABLE",
+      "n_bot_miss": 1
+    },
+    "110AvD": {
+      "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+      "outcome_class": "bot_MISS",
+      "n_bot_miss": 1
+    },
+    "110AvE": {
+      "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+      "outcome_class": "bot_MISS",
+      "n_bot_miss": 1
+    },
+    "110AvF": {
+      "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+      "outcome_class": "EXPLORATORY_ONLY",
+      "n_bot_miss": 1
+    },
+    "110AvG": {
+      "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+      "outcome_class": "NOT_IDENTIFIABLE",
+      "n_bot_miss": 1
+    },
+    "110AvH": {
+      "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+      "outcome_class": "SUPPORTED",
+      "n_bot_miss": 1
+    },
+    "110AvI": {
+      "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+      "outcome_class": "SUPPORTED",
+      "n_bot_miss": 1
+    },
+    "110AvJ": {
+      "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+      "outcome_class": "SUPPORTED",
+      "n_bot_miss": 1
+    },
+    "110AvK": {
+      "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+      "outcome_class": "EXPLORATORY_ONLY",
+      "n_bot_miss": 1
+    }
+  },
+  "forensic_upgrades_v20": [
+    "A10-1: Fixed 110AvA GTEx v10 PAR1 Ensembl-ID lookup & cap_rationale contradiction",
+    "A10-2: Flagged 110AvK.2 HIS1 (HPRT1) & HIS4 (TOP2) substring false positives -> 0/7 true histidine enzymes",
+    "A10-3: Enforced allow_nan=False on all 7 json.dump/dumps calls in fetch_data.py",
+    "A10-4: Scrubbed Colab MyDrive paths from notebook & upgraded SHA256_MANIFEST_110A.json to dual schema",
+    "A10-5: Upgraded tests/test_suite_110a.py to zero bare asserts (dual-mode python3 / python3 -O)",
+    "A10-6: Graded all 13 Suite 110A studies & 11 conjectures via enter-conjectures-grader v2.4.0 (DRIFT-14)"
+  ]
+}

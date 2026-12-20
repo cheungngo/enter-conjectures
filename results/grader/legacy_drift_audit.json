@@ -1,0 +1,163 @@
+{
+  "grader_version": "2.4.0",
+  "governance": {
+    "standard": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "DONOR_LEVEL_INFERENCE": true,
+    "BAR_INCREMENT": 0,
+    "BOT_MISS_NOT_ZERO": true,
+    "TWO_AXIS_DECOUPLING": true,
+    "TARGET_EC2026_RELEASE": "v19.0.0"
+  },
+  "generated_utc": "2026-12-20T16:01:44Z",
+  "n_studies": 481,
+  "n_new_v11_v16_studies": 222,
+  "n_findings": 481,
+  "n_conjecture_hypotheses": 108,
+  "n_atlas_targets": 29,
+  "n_legacy_drift_issues": 14,
+  "issues": [
+    {
+      "issue_id": "DRIFT-01",
+      "category": "CROSS_VERSION_PRIOR_MISQUOTE",
+      "affected_entity": "A16_OXPHOS_Mitochondrial_Muscle_Resilience",
+      "source_artifact": "results/108Hv/studies/108HvT_grade_delta_table.csv",
+      "reported_value": "Grade A (Strong Replicated)",
+      "verified_value": "108EvT atlas_v4_grade = 'A+'",
+      "severity": "HIGH",
+      "resolution_in_grader": "All grade deltas are computed programmatically against serialized CSV ledgers, never hand-typed."
+    },
+    {
+      "issue_id": "DRIFT-02",
+      "category": "CROSS_VERSION_PRIOR_MISQUOTE",
+      "affected_entity": "A08_Nuclear_Lamina_NPC_Ageing_Remodeling",
+      "source_artifact": "results/108Hv/studies/108HvT_grade_delta_table.csv",
+      "reported_value": "Grade B+ (Transcriptomic)",
+      "verified_value": "108EvT atlas_v4_grade = 'A'",
+      "severity": "HIGH",
+      "resolution_in_grader": "All grade deltas are computed programmatically against serialized CSV ledgers, never hand-typed."
+    },
+    {
+      "issue_id": "DRIFT-03",
+      "category": "CROSS_VERSION_PRIOR_MISQUOTE",
+      "affected_entity": "TPE_OLD_Subtelomeric_1_5Mb_Senescence_Program",
+      "source_artifact": "results/108Hv/studies/108HvT_grade_delta_table.csv",
+      "reported_value": "Grade C (Single-Cohort / Mixed)",
+      "verified_value": "108EvT atlas_v4_grade = 'D'",
+      "severity": "HIGH",
+      "resolution_in_grader": "All grade deltas are computed programmatically against serialized CSV ledgers, never hand-typed."
+    },
+    {
+      "issue_id": "DRIFT-04",
+      "category": "UNGRADED_ATLAS_ROWS",
+      "affected_entity": "CCDC71L, GLP1R, SenMayo_125, L1HS_TE",
+      "source_artifact": "results/108I/108IvT_MOLECULAR_RESILIENCE_ATLAS_V8.csv",
+      "reported_value": "4 rows with NaN grade_108F/grade_108G",
+      "verified_value": "All 4 entities have live empirical anchors in 083D/083E/108I/109B",
+      "severity": "HIGH",
+      "resolution_in_grader": "Atlas v9 adjudicator deterministically grades all 29/29 entities with zero NaN tiers."
+    },
+    {
+      "issue_id": "DRIFT-05",
+      "category": "SUBSTRING_SCORING_BUG",
+      "affected_entity": "NDUFS1, SRL",
+      "source_artifact": "results/108I/tables/108IvH_ec2026_targets_di_dp_architecture_map.csv",
+      "reported_value": "mr_fdr_sig=False despite best_cisMR_fdr < 0.05 (due to '(LD_Bystander_Flag)' string)",
+      "verified_value": "NDUFS1 FDR=1.12e-6, SRL FDR=4.11e-6 (both < 0.05 AND PP.H3 >= 0.50)",
+      "severity": "HIGH",
+      "resolution_in_grader": "Numeric threshold (best_cis_mr_fdr < 0.05) decoupled from orthogonal LD_BYSTANDER_H3 flag and -12.0 penalty."
+    },
+    {
+      "issue_id": "DRIFT-06",
+      "category": "STUDY_FINDING_CONFLATION",
+      "affected_entity": "108EvM (TPE-OLD Hi-C + Block-Permutation Falsification)",
+      "source_artifact": "results/108Ev/MASTER_SUMMARY_108Ev.json",
+      "reported_value": "Study grade = 'D'",
+      "verified_value": "Rigorous matched Hi-C + arm-block permutation study -> Study Rigor S1_GOLD + Finding Tier D (Refuted)",
+      "severity": "MEDIUM",
+      "resolution_in_grader": "Two-axis decoupling separates Study Rigor Tier (S1-S5) from Finding Evidence Tier (A++-M)."
+    },
+    {
+      "issue_id": "DRIFT-07",
+      "category": "HARDCODED_GRADE_OVERRIDE",
+      "affected_entity": "A09 (NAD+ Salvage/Consumption)",
+      "source_artifact": "src/enter_conjectures/suite_108dv/run_part2_108dv.py",
+      "reported_value": "(prot_sig or m_id == \"A09\") grants A+_MultiOmics_Convergence",
+      "verified_value": "Direct tissue NAD+ metabolomics logged as bot_MISS (M) in 108F/108G",
+      "severity": "MEDIUM",
+      "resolution_in_grader": "Zero hardcoded module-ID promotions; NAMPT/A09 retains typed M when metabolomics are unassayed."
+    },
+    {
+      "issue_id": "DRIFT-08",
+      "category": "STATUS_VOCABULARY_PROLIFERATION",
+      "affected_entity": "Suites 083E-109B (10 distinct status strings in 083H alone)",
+      "source_artifact": "results/083H/MASTER_SUMMARY_083H.json",
+      "reported_value": "COMPLETED_API_AND_CATALOGUE_AUDIT, COMPLETED_EMPIRICAL, COMPLETED_EMPIRICAL_LEVEL3, COMPLETED_EMPIRICAL_TISSUE_CONTRAST, ...",
+      "verified_value": "Non-standardized execution status strings hinder cross-suite aggregation",
+      "severity": "MEDIUM",
+      "resolution_in_grader": "All 371 studies normalized into strict 3-value ExecutionStatus enum while preserving raw_status_original."
+    },
+    {
+      "issue_id": "DRIFT-09",
+      "category": "LIVE_STATUS_WITH_BOT_MISS_WITNESS",
+      "affected_entity": "083FvA, 083FvD, 083FvF, 083FvH, 083FvM, 083FvN",
+      "source_artifact": "results/083F/083Fv*.json",
+      "reported_value": "6 studies labeled LIVE_COMPLETED despite non-empty bot_miss_witnesses",
+      "verified_value": "Studies with active bot_MISS witnesses belong in PARTIAL_BOT_MISS under ENTER-SIS 4.3",
+      "severity": "MEDIUM",
+      "resolution_in_grader": "classify_execution_status() enforces bot_miss_count > 0 -> PARTIAL_BOT_MISS across all 17 suites."
+    },
+    {
+      "issue_id": "DRIFT-10",
+      "category": "STUDY_VS_HYPOTHESIS_GRANULARITY",
+      "affected_entity": "109B-H03, 109B-H14, 109B-H16, 109B-H17",
+      "source_artifact": "results/109B/109B_HYPOTHESIS_LEDGER.csv",
+      "reported_value": "4 hypotheses are NOT_MEASURED / NOT_IDENTIFIABLE inside Grade A/B parent studies",
+      "verified_value": "Parent study grade (A/B) masks unassayed (M) and non-identifiable (U) sub-hypotheses",
+      "severity": "MEDIUM",
+      "resolution_in_grader": "Added dedicated conjecture_hypothesis_grades_37 ledger grading all 083H (H01-H17) & 109B (H01-H20) sub-claims individually."
+    },
+    {
+      "issue_id": "DRIFT-11",
+      "category": "SINGLE_ARM_COLLINEARITY_GUARD",
+      "affected_entity": "109CvP (GSE53840 n1=111 HIV+, n0=0 HIV-) & 109CvM_sc_compartment_shifts.csv",
+      "source_artifact": "results/109C/study_json/109CvP_longitudinal_host_epigenetic_recovery.json",
+      "reported_value": "Raw 109C v1.0 reported 4,061/4,061 FDR<0.05 HIV CpGs despite n0=0 controls",
+      "verified_value": "Fixed in v17.0.0 (Fix C3a/C3b): collinear HIV_pos regressor nulled (0 HIV hits), 33 age CpGs preserved, bot_MISS logged",
+      "severity": "HIGH",
+      "resolution_in_grader": "Grader enforces SINGLE_ARM_COLLINEARITY_GUARDED flag and verifies n0=0 contrasts are never promoted as two-arm HIV findings."
+    },
+    {
+      "issue_id": "DRIFT-12",
+      "category": "BOT_MISS_STATUS_AND_CONTRAST_GUARD",
+      "affected_entity": "109DvF (Gygi CCLE MS_DETECTION_LIMIT_NOT_QUANTIFIED) & 109DvC (TCGA-KICH n_genomic=1)",
+      "source_artifact": "results/109D/study_json/109DvF.json",
+      "reported_value": "Raw 109D v2.0 tagged 109DvF as LIVE_COMPLETED despite 1 bot_MISS witness and left 4 KICH contrast cells unannotated",
+      "verified_value": "Fixed in v18.0.0 (Fix D3): 109DvF normalized to PARTIAL_LIVE_WITH_BOT_MISS; KICH rows annotated bot_MISS[SINGLE_GENOMIC_SAMPLE_N1]",
+      "severity": "LOW",
+      "resolution_in_grader": "Grader enforces PARTIAL_BOT_MISS execution status whenever bot_miss_count > 0 and preserves zero_imputed=False."
+    },
+    {
+      "issue_id": "DRIFT-13",
+      "category": "SHARED_FIXTURE_AND_PATH_PORTABILITY_AUDIT",
+      "affected_entity": "ENTERGENO3 (61 -entergeno studies & suite_entergeno3/runner.py)",
+      "source_artifact": "results/entergeno3/ENTERGENO3_MASTER_SUMMARY.json",
+      "reported_value": "Raw ENTERGENO-3 runner contained 3 hardcoded container workspace paths & 1 json.dumps without allow_nan=False",
+      "verified_value": "Fixed in v19.0.0 (Fix E3-1/E3-2): runner scrubbed & packaged; ALG-v16-13 certifies 61/61 distinct study fingerprints (0.0% duplication)",
+      "severity": "LOW",
+      "resolution_in_grader": "Grader verifies 61 distinct ENTERGENO3 study outputs, strict RFC 8259 compliance, and 129-file SHA-256 manifest integrity."
+    },
+    {
+      "issue_id": "DRIFT-14",
+      "category": "ANNOTATION_CONTRADICTION_AND_SUBSTRING_FP",
+      "affected_entity": "110AvA (GTEx v10 PAR1 ENSG00000289007.1) & 110AvK.2 (Amphimedon HIS1/HIS4)",
+      "source_artifact": "results/110A/study_json/110AvK_hippo_nanobody_sponge_histidine.json",
+      "reported_value": "Raw 110A v1.0 misstated GTEx v10 absence in 110AvA cap_rationale and counted HPRT1 (HIS1) + TOP2 (HIS4) as 2/7 sponge histidine enzymes",
+      "verified_value": "Fixed in v20.0.0 (Fix A10-1/A10-2): 110AvA PAR1 Ensembl lookup & cap_rationale corrected; 110AvK.2 verified at 0/7 true histidine enzymes",
+      "severity": "MEDIUM",
+      "resolution_in_grader": "Grader records PAR1_GTEX_V10_AUDITED_DRIFT14 and SUBSTRING_FP_AUDITED_DRIFT14 flags and prevents false-positive keyword matches from inflating Tier."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "study_id": "110AvH",
+  "title": "Shark GPR139 Comparative Axis, GTEx v8/v10 Brain Specificity & Habenula Modality Audit",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "SUPPORTED",
+  "gtex_v8_top_region": "Brain - Caudate (basal ganglia)",
+  "gtex_v8_top_tpm": 0.270479,
+  "gtex_v8_tau_specificity": 0.944682,
+  "gtex_v10_top_region": "Brain_Caudate_basal_ganglia",
+  "gtex_v10_top_tpm": 2.5377,
+  "gtex_v10_tau_specificity": 0.963383,
+  "gse244651_total_features": 593,
+  "gse244651_snorna_features": 593,
+  "gse244651_gpr139_present": false,
+  "gse199536_habenula_samples": 20,
+  "human_gpr139_length_aa": 353,
+  "shark_gpr139_uniprot_hits": 4,
+  "shark_gpr139_ncbi_hits": 4,
+  "shark_assemblies_verified": {
+    "GCF_037043375.1": {
+      "organism": "Chiloscyllium plagiosum",
+      "assembly_name": "Cpla_swu_hap1",
+      "contig_n50": 4938100
+    },
+    "GCF_902713615.2": {
+      "organism": "Scyliorhinus canicula",
+      "assembly_name": "sScyCan1.2",
+      "contig_n50": 1862211
+    },
+    "GCF_017639515.1": {
+      "organism": "Carcharodon carcharias",
+      "assembly_name": "sCarCar2.pri",
+      "contig_n50": 6544962
+    }
+  },
+  "rcsb_pdb_9M42_gpr139": {
+    "title": "Structure-based discovery of potent agonists of the orphan receptor GPR139",
+    "method": "ELECTRON MICROSCOPY",
+    "resolution": 3.2,
+    "release_date": "2026-01-21T00:00:00.000+00:00"
+  },
+  "human_habenula_atlas_stage2": "nemo:col-av55so6 / spatialLIBD::fetch_data('habenula_atlas_snMultiome_seurat_cell')",
+  "table_csv": "tables/110AvH_gpr139_brain_regional_atlas.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "110AvH",
+      "status": "bot_MISS",
+      "code": "bot_MISS[MODALITY_MISMATCH_SMALL_RNA_NOT_MRNA]",
+      "reason": "Live inspection of GSE244651_snoRNA_exceRpt_rawcounts.csv.gz confirms 593/593 features are snoRNAs/small RNAs and GPR139 mRNA is absent (present=False). GSE244651 cannot evaluate GPR139 mRNA expression; Human Habenula Atlas (LIBD spatialLIBD / nemo:col-av55so6, 13 donors) is staged for Stage-2 anatomical replication.",
+      "stage2_source": "Human Habenula Atlas (spatialLIBD / nemo:col-av55so6) + GSE199536 probe-level HuGene 2.0 ST GPL annotation",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ]
+}

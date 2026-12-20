@@ -1,0 +1,43 @@
+{
+  "study_id": "110AvB",
+  "title": "Human Neuronal & Organoid Ribo-seq Translation Efficiency Audit of LINC03112",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "bot_MISS",
+  "gse232669_common_genes": 58639,
+  "gse232669_conditions": [
+    "D60_DMSO",
+    "D60_DEAB",
+    "D60_MTK"
+  ],
+  "coding_vs_autosomal_lncrna_te_hedges_g": {
+    "n1": 8,
+    "n0": 7,
+    "mean1": -4.92709,
+    "mean0": -3.389741,
+    "g": -0.524669,
+    "se": 0.526339,
+    "ci_lo": -1.556294,
+    "ci_hi": 0.506956,
+    "p_welch": 0.30368,
+    "p_mwu": 0.463403
+  },
+  "linc03112_present_gse232669_rna": false,
+  "linc03112_present_gse232669_ribo": false,
+  "linc03112_present_gse247456": false,
+  "linc03112_present_gse308359": false,
+  "linc03112_evidence_tier": "T0_Feature_Absent",
+  "xist_excluded_as_universal_control": true,
+  "table_csv": "tables/110AvB_neuronal_riboseq_te_audit.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "110AvB",
+      "status": "bot_MISS",
+      "code": "bot_MISS[RAW_RIBOSEQ_BAM_3NT_PERIODICITY_REQUIRED]",
+      "reason": "Processed gene-level count matrices (GSE232669 organoids, GSE247456, GSE308359) cannot establish 3-nt P-site triplet periodicity (Tier T3) for the 42-aa LINC03112 sORF; additionally LINC03112 is absent from GSE232669/GSE247456/GSE308359 processed matrices.",
+      "stage2_source": "GSE180240_RAW.tar (human cultured neurons Ribo-seq BAM/FASTQ) + RiboTaper/PRICE 3-nt periodicity",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ]
+}

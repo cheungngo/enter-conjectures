@@ -1,0 +1,63 @@
+{
+  "study_id": "110AvG",
+  "title": "Human Epilepsy Glutamate-Excitation vs K+-Repolarization Transcriptional Imbalance Map",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "NOT_IDENTIFIABLE",
+  "gse272142_n_tle_surgical": 6,
+  "gse272142_n_ctrl_autopsy": 2,
+  "perfect_surgical_vs_autopsy_confounding": true,
+  "standardized_contrast_S_i_hedges_g": {
+    "n1": 6,
+    "n0": 2,
+    "mean1": 0.034573,
+    "mean0": -0.103718,
+    "g": 0.287675,
+    "se": 0.819658,
+    "ci_lo": -1.318854,
+    "ci_hi": 1.894204,
+    "p_welch": 0.808787,
+    "p_mwu": 0.857143
+  },
+  "excitatory_component_Z_exc_hedges_g": {
+    "n1": 6,
+    "n0": 2,
+    "mean1": -0.220438,
+    "mean0": 0.661313,
+    "g": -1.721845,
+    "se": 0.923019,
+    "ci_lo": -3.530962,
+    "ci_hi": 0.087271,
+    "p_welch": 0.006348,
+    "p_mwu": 0.071429
+  },
+  "potassium_component_Z_K_hedges_g": {
+    "n1": 6,
+    "n0": 2,
+    "mean1": -0.25501,
+    "mean0": 0.765031,
+    "g": -1.208308,
+    "se": 0.870584,
+    "ci_lo": -2.914654,
+    "ci_hi": 0.498037,
+    "p_welch": 0.253447,
+    "p_mwu": 0.142857
+  },
+  "n_genes_fdr05": 0,
+  "gse186334_sig_genes_w0": 155,
+  "gse186334_sig_genes_w4": 416,
+  "gtex_v8_cortex_mean_tpm": 55.134204,
+  "gtex_v8_hippocampus_mean_tpm": 29.891883,
+  "table_csv": "tables/110AvG_epilepsy_glutamate_k_imbalance.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "110AvG",
+      "status": "bot_MISS",
+      "code": "bot_MISS[DISEASE_ACQUISITION_EFFECT_NOT_IDENTIFIABLE]",
+      "reason": "In GSE272142, all 6 mTLE cases are surgical resections and all 2 controls are postmortem autopsy samples (perfect 100% condition-acquisition collinearity). Transcriptional imbalance S_i is reported descriptively and cannot isolate disease effect from surgical-vs-autopsy acquisition or predict therapeutic efficacy.",
+      "stage2_source": "Surgical-only non-epileptogenic vs epileptogenic paired cortical cohorts (e.g. GSE140393/GSE216877 snRNA-seq)",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ]
+}

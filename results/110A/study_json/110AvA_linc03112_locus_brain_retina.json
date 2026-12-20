@@ -1,0 +1,67 @@
+{
+  "study_id": "110AvA",
+  "title": "LINC03112 PAR1 X/Y Locus Audit, Cross-Release GTEx v8/v10 Brain Atlas & Retina Feature Audit",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome_class": "EXPLORATORY_ONLY",
+  "linc03112_par1_coords": "GRCh38 chrX & chrY: 2566029-2609167 (-)",
+  "ensembl_ids": [
+    "ENSG00000289007",
+    "ENSG00000292360"
+  ],
+  "gtex_v8_check": {
+    "dataset": "GTEx_v8_median_TPM",
+    "present": false,
+    "matched_ids": "",
+    "max_brain_tpm": null,
+    "tau_all_tissues": null,
+    "n_brain_regions": 13
+  },
+  "gtex_v10_check": {
+    "dataset": "GTEx_v10_median_TPM",
+    "present": true,
+    "matched_ids": "ENSG00000289007.1,ENSG00000289007.1_PAR_Y",
+    "max_brain_tpm": 11.7328,
+    "tau_all_tissues": 0.416125,
+    "n_brain_regions": 13
+  },
+  "gse138002_n_genes": 33694,
+  "gse138002_linc03112_present": false,
+  "gse138002_barcodes_sampled": 50000,
+  "gse226108_series_samples": 40,
+  "gse226108_neun_mentions": 14,
+  "gse130636_series_samples": 6,
+  "danio_rerio_assembly": {
+    "accession": "GCF_052040795.2",
+    "name": "GRCz13ab",
+    "contig_n50": 59431669
+  },
+  "n_par1_neighbors_profiled_gtex_v10": 10,
+  "table_csv": "tables/110AvA_par1_brain_expression_atlas.csv",
+  "bot_miss_witnesses": [
+    {
+      "study_id": "110AvA",
+      "status": "bot_MISS",
+      "code": "bot_MISS[PSEUDOAUTOSOMAL_MAPPING_AMBIGUOUS]",
+      "reason": "LINC03112 maps identically to GRCh38 chrX:2566029-2609167 and chrY:2566029-2609167 (PAR1; ENSG00000289007 & ENSG00000292360); historical processed matrices (GTEx v8, GSE138002) omit this locus and cannot be imputed as zero.",
+      "stage2_source": "GRCh38 PAR-masked alignment of GSE226108_RAW.tar (4.9 GB) & GTEx v10 sample-level TPM",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    },
+    {
+      "study_id": "110AvA",
+      "status": "bot_MISS",
+      "code": "bot_MISS[GENE_NOT_IN_PROCESSED_MATRIX]",
+      "reason": "LINC03112 is absent from GTEx v8 median TPM (present=False) and GSE138002 gene list (present=False); GTEx v10 present=True.",
+      "stage2_source": "GTEx v10 sample-level TPM + GSE226108_RAW.tar (4.9 GB) re-quantification",
+      "imputed_as_zero": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ],
+  "forensic_audit_v20": {
+    "fix_id": "A10-1",
+    "finding": "gtex_v10_check confirmed LINC03112 present in GTEx v10 (ENSG00000289007.1 & _PAR_Y, max_brain_tpm=11.7328, tau=0.4161), whereas raw 110AvA_par1_brain_expression_atlas.csv symbol-matched LINC03112 as False and raw cap_rationale misstated GTEx v8/v10 absence.",
+    "resolution": "Upgraded track1_linc03112.py to match LINC03112 by Ensembl ID ENSG00000289007, corrected cap_rationale in adjudication CSVs, and preserved raw empirical GTEx v10 values."
+  }
+}
