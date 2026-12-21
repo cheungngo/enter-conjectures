@@ -1,0 +1,46 @@
+{
+  "schema": "ENTER-MANIFEST/4.4",
+  "arm_id": "103EvC",
+  "arm_version": "v7.0",
+  "enter_sis_version": "4.4",
+  "enter_genomics_version": "0.10.0",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "timestamp_utc": "2026-12-21T11:46:02.979791+00:00",
+  "input_sha256": {
+    "103EvC_v6_hypothesis_ledger.csv": "df8b7b94e674673911dbc526fdae627f4e0205853c257be079830a61dd2517d4",
+    "103EvC_v6_visium_gse197023_slides.csv": "daf1858473ab8f226ca03c2b6fd4ee435636677a489b1d13e3a0f6a3b5b6411d",
+    "103EvC_v6_visium_gse197023_layer_null.csv": "1a3a05e0fbe4a365b77810a1023999e0f221f72da150b286111332b4ad135094",
+    "103EvC_v6_cis_chi2_gene_detail.csv": "d08f1c19ebcdf7d2e9abc6c46f0aa827a312c874e7b14418fafd3061ea3d1c56",
+    "103EvC_v6_cis_chi2_compartment_enrichment.csv": "156cfa4e400a1005a4dfd317c115e424aef1de6ddb10af724fcee68453b69e1d",
+    "103EvC_v6_ilc2_paired_sign_test.csv": "80997f02712a23846d6196f5e7987e985b708811ab5f61c5f32843108586e560",
+    "103EvC_v6_trm_cyslt_audit.csv": "89fa93b402e9d4fea9b3ac38c685e54f6ba4effeb0a694a78bf86a2c2f6eb905"
+  },
+  "output_sha256": {
+    "103EvC_v7_visium_dl_meta.csv": "5a6f14e31ec22682b89c1d5a9be604bf46f6eeb8a2ceba42297a840de302f78d",
+    "103EvC_v7_visium_immune_attenuation.csv": "51c90ba45af261bedd669ad0d3e34c1531148c345e2b901675192640c6735a68",
+    "103EvC_v7_cis_chi2_perm10k_lolo.csv": "ab37c5eb785d9c90fa0c9573b16fe45fee79a25a173e11a7de865f6e5180ecd1",
+    "103EvC_v7_crlf2_par1_resolution.json": "a39415be1feb9e97f3730f36782b43816dd6f7174b7a1fcb157f18af55ee4c25",
+    "103EvC_v7_hypothesis_ledger.csv": "df8b7b94e674673911dbc526fdae627f4e0205853c257be079830a61dd2517d4",
+    "103EvC_v7_summary.json": "990c86d14181b150fe33d0802d3ec2a8d914250b5136e1cc997c22e6998e4581",
+    "103EvC_v7.0_execution_witness.json": "0a8a95c74018d19febf5df7fbde3754bb48493c42f73ce59a4bd7947adb1d590"
+  },
+  "parameters": {
+    "n_perm": 10000,
+    "seed": 20261221,
+    "skip_live_api": false
+  },
+  "summary_metrics": {
+    "arm": "103EvC_v7.0",
+    "crlf2_ensembl_status": "OK",
+    "crlf2_grch38_coords": "chrY:1190490-1212723",
+    "n_visium_slide_rows": 475,
+    "n_visium_meta_strata": 75,
+    "n_compartments_perm10k": 6,
+    "top_germline_compartment": "ILC2_NonCircular_Axis",
+    "top_germline_mean_chi2": 7.03361111111111,
+    "n_ilc2_strata": 10,
+    "n_trm_strata": 7,
+    "bar_increment": 0
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "grader_version": "2.18.0",
+  "grader_version": "2.19.0",
   "governance": {
     "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": true,
@@ -11,13 +11,13 @@
     "TWO_AXIS_DECOUPLING": true,
     "TARGET_EC2026_RELEASE": "v19.0.0"
   },
-  "generated_utc": "2026-12-21T11:57:33Z",
-  "n_studies": 659,
-  "n_new_v11_v16_studies": 400,
-  "n_findings": 659,
+  "generated_utc": "2026-12-21T12:16:03Z",
+  "n_studies": 666,
+  "n_new_v11_v16_studies": 407,
+  "n_findings": 666,
   "n_conjecture_hypotheses": 342,
   "n_atlas_targets": 29,
-  "n_legacy_drift_issues": 28,
+  "n_legacy_drift_issues": 29,
   "issues": [
     {
       "issue_id": "DRIFT-01",
@@ -298,6 +298,16 @@
       "verified_value": "Fixed in v33.0.0 (Fixes B103-1..B103-6): packaged 10 AST-valid modules in src/enter_conjectures/suite_103b/ (including preflight specification wrapper study_103BvH_upgraded.py), scrubbed all /content/drive paths, enforced allow_nan=False on all json.dump calls, scrubbed bare asserts in Programme_103B_7Studies.ipynb, built dual-schema ENTER-SHA256-MANIFEST/2.0 sealing all 9 artifacts, added studies/103B_run_suite.py CLI and 10 dual-mode tests.",
       "severity": "MODERATE",
       "resolution_in_grader": "Grader v2.18.0 extracts all 7 Suite 103B studies across 659 total studies (34 suites) and grades all 7 honestly as STAGED_COLAB / S5_STAGED_ONLY / Finding Tier M (zero grade inflation) until empirical Colab CSV/TXT tables are serialized into results/103B/."
+    },
+    {
+      "issue_id": "DRIFT-29",
+      "category": "PORTABILITY_STRICT_JSON_IMPORT_GUARD_AND_MANIFEST_HARDENING",
+      "affected_entity": "Suite 103E (103EvA v9.0 - 103EvG v4.0, Programme_103E_7Studies.ipynb, test_suite_103e.py)",
+      "source_artifact": "results/103E/SHA256_MANIFEST_103E.json",
+      "reported_value": "Raw Study_103E_vNext scripts, notebook cells, and tests hardcoded /tmp/103E_work and /content/drive paths, used digit-prefixed non-importable filenames, called FIG.mkdir() at module import time in generate_103E_vNext_figures.py, omitted allow_nan=False on 2 json.dumps calls (enter_103e_common.py, build_103E_vNext_notebook.py), shipped 39 bare asserts and .pytest_cache junk in test_103E_vNext.py, and lacked a unified suite-level SHA-256 manifest.",
+      "verified_value": "Fixed in v34.0.0 (Fixes E103-1..E103-6): packaged 11 AST-valid importable modules in src/enter_conjectures/suite_103e/ with env-configurable defaults and zero hardcoded /tmp or /content/drive paths, deferred FIG.mkdir() into ensure_fig_dir(), enforced allow_nan=False on all json.dumps calls, sealed all 58 files (50 results + 8 300-DPI figures) in dual-schema ENTER-SHA256-MANIFEST/2.0, rebuilt portable Programme_103E_7Studies.ipynb (18 cells), added studies/103E_run_suite.py CLI and 15 zero-bare-assert dual-mode tests.",
+      "severity": "MODERATE",
+      "resolution_in_grader": "Grader v2.19.0 ingests all 7 live-rerun Suite 103E vNext arms (103EvA v9.0 - 103EvG v4.0) across 666 total studies (35 suites) with ENTER-EXECUTION-WITNESS/1.0 verification, explicit typed bot_MISS boundary tracking (CRLF2 PAR1, GWAS Catalog audit, BrainSpan raw zip HTML error), and dual-schema 58-file SHA-256 manifest enforcement."
     }
   ]
 }

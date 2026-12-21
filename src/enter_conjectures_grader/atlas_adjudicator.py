@@ -769,4 +769,21 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+    # DRIFT-29: Suite 103E vNext (103EvA v9.0 - 103EvG v4.0, ENTER-SIS 4.4) portability, allow_nan, import-time mkdir & dual-schema manifest hardening (v34.0.0)
+    p_103e_man = repo / "results" / "103E" / "SHA256_MANIFEST_103E.json"
+    if p_103e_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-29",
+                severity="MODERATE",
+                category="PORTABILITY_STRICT_JSON_IMPORT_GUARD_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 103E (103EvA v9.0 - 103EvG v4.0, Programme_103E_7Studies.ipynb, test_suite_103e.py)",
+                source_artifact="results/103E/SHA256_MANIFEST_103E.json",
+                reported_value="Raw Study_103E_vNext scripts, notebook cells, and tests hardcoded /tmp/103E_work and /content/drive paths, used digit-prefixed non-importable filenames, called FIG.mkdir() at module import time in generate_103E_vNext_figures.py, omitted allow_nan=False on 2 json.dumps calls (enter_103e_common.py, build_103E_vNext_notebook.py), shipped 39 bare asserts and .pytest_cache junk in test_103E_vNext.py, and lacked a unified suite-level SHA-256 manifest.",
+                verified_value="Fixed in v34.0.0 (Fixes E103-1..E103-6): packaged 11 AST-valid importable modules in src/enter_conjectures/suite_103e/ with env-configurable defaults and zero hardcoded /tmp or /content/drive paths, deferred FIG.mkdir() into ensure_fig_dir(), enforced allow_nan=False on all json.dumps calls, sealed all 58 files (50 results + 8 300-DPI figures) in dual-schema ENTER-SHA256-MANIFEST/2.0, rebuilt portable Programme_103E_7Studies.ipynb (18 cells), added studies/103E_run_suite.py CLI and 15 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.19.0 ingests all 7 live-rerun Suite 103E vNext arms (103EvA v9.0 - 103EvG v4.0) across 666 total studies (35 suites) with ENTER-EXECUTION-WITNESS/1.0 verification, explicit typed bot_MISS boundary tracking (CRLF2 PAR1, GWAS Catalog audit, BrainSpan raw zip HTML error), and dual-schema 58-file SHA-256 manifest enforcement.",
+            )
+        )
+
     return issues

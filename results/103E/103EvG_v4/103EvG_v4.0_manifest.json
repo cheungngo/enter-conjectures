@@ -1,0 +1,56 @@
+{
+  "schema": "ENTER-MANIFEST/4.4",
+  "arm_id": "103EvG",
+  "arm_version": "v4.0",
+  "enter_sis_version": "4.4",
+  "enter_genomics_version": "0.10.0",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "timestamp_utc": "2026-12-21T11:46:40.073009+00:00",
+  "input_sha256": {
+    "103EvG_v3_hypothesis_ledger_H1_H14_v3.csv": "5cde4326a8cea68b871694029e6216fc79a305137002b01680e570b943b6c45f",
+    "103EvG_v3_faers_montelukast_pt_age_era_v3.csv": "16bf05e256c0d94f7b948596582663215c35d63b7fa3487a41c83b3995175fb2",
+    "103EvG_v3_faers_active_comparator_v3.csv": "985d2d1f52060188e09f2e2b2ae2feae9a825a2b56bb7ef962b19d29d923b17d",
+    "103EvG_v3_faers_drug_benchmark_v3.csv": "e46291af36f5108febfb77bf273cbda643d4a41385f2f4202b91c982c984588c",
+    "103EvG_v3_brain_developmental_epochs_v3.csv": "22589ff4bb49395192a8ced3b02a119445584b6e43a021a459a6173b7253cdc3",
+    "103EvG_v3_brain_developmental_genes_v3.csv": "03931f6426bb86a5ad39be98a6fb5e502c32a770633ce9da56058cee012cad2c",
+    "103EvG_v3_brainspan_circuit_stratification_v3.csv": "62a60f7ee4c2173898b8c16aa6fe394bf42aedbc2580af62824b660fbaf4ab3c",
+    "103EvG_v3_brain_ciseqtl_mr_coloc_v3.csv": "6e9c5141321de94f3f2e32fb5446f2c3665a293dd56f54642552b675ec64d04b",
+    "103EvG_v3_brain_ciseqtl_meta_mr_v3.csv": "111c806ecb7fb99fd01f3598f9e09f91f54f62867c4b6890636b40df29b4176c"
+  },
+  "output_sha256": {
+    "103EvG_v4_openfda_true_ps_element_audit.csv": "5684287c7e719f69d13007d58c63a0f39e7ff56ce1d5cb5b42f81c2761c9df35",
+    "103EvG_v4_brainspan_deff_donor_sensitivity.csv": "e85ee3bb6b9d877236527c4db871f3e670e05fcecde7b6404ae0497ec2430a6a",
+    "103EvG_v4_brain_ciseqtl_meta_mr_audit.csv": "d27370a38e85348c57312e3defc15181c58c51c5c64f60108236f98220c6688c",
+    "103EvG_v4_hypothesis_ledger.csv": "5cde4326a8cea68b871694029e6216fc79a305137002b01680e570b943b6c45f",
+    "103EvG_v4_summary.json": "cc197e6c37d496ad30fd32a7cd40cafa4a81228fa0c9160a44bee52afc81d89c",
+    "103EvG_v4.0_execution_witness.json": "d629dc5a2b5d5b0aa5ba4f9ae503030c0ec894738033d351a4f92731933b7604"
+  },
+  "parameters": {
+    "icc_grid": [
+      0.0,
+      0.1,
+      0.3,
+      0.5,
+      0.7
+    ],
+    "faers_sample_limit": 100,
+    "skip_live_api": false
+  },
+  "summary_metrics": {
+    "arm": "103EvG_v4.0",
+    "openfda_live_strata_ok": 8,
+    "montelukast_ped_true_ps_purity_pct": 53.0,
+    "montelukast_ped_true_ps_np_share_pct": 60.38,
+    "montelukast_adult_true_ps_np_share_pct": 6.38,
+    "brainspan_raw_zip_live_status": "bot_MISS",
+    "brainspan_raw_zip_failure_code": "HTML_ERROR_DOCUMENT",
+    "brainspan_gpr17_dl_icc05_diff": 1.393536650307181,
+    "brainspan_gpr17_dl_icc05_p": 9.718089137101082e-11,
+    "brainspan_opc_dl_icc05_diff": 1.2072405487259288,
+    "brainspan_opc_dl_icc05_p": 2.1090888277182903e-13,
+    "cns_meta_mr_max_pp_h4_targets": 0.1478420705943014,
+    "n_cns_meta_mr_rows": 45,
+    "bar_increment": 0
+  }
+}

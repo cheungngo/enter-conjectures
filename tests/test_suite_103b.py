@@ -175,9 +175,9 @@ def test_103b_cli_verify_and_summary_subprocess() -> None:
 
 
 def test_103b_grader_v218_honest_staged_colab_and_drift28() -> None:
-    _check(GRADER_VERSION == "2.18.0", f"Expected grader 2.18.0, got {GRADER_VERSION}")
+    _check(GRADER_VERSION == "2.19.0", f"Expected grader 2.18.0, got {GRADER_VERSION}")
     all_studies = extract_all_studies(REPO_ROOT)
-    _check(len(all_studies) == 659, f"Expected 659 total studies, got {len(all_studies)}")
+    _check(len(all_studies) == 666, f"Expected 659 total studies, got {len(all_studies)}")
     s103b = [s for s in all_studies if s.suite == "103B"]
     _check(len(s103b) == 7, f"Expected 7 Suite 103B studies, got {len(s103b)}")
     for s in s103b:

@@ -1,0 +1,5 @@
+hypothesis_id,mechanism,key_metric,empirical_tier,bar_increment
+H_A_GPL570_X_AT_CROSS_HYB,206792_x_at cross-hybridizes (CIST1///PDE4C) & diverges from sibling 206791_s_at,MyGene=CIST1///PDE4C; GSE130588_206791_s_at=FLOOR_CLAMPED(std=0); GSE32924_r=0.043; DupW16_gap=+1.61,H1_CONFIRMED_MECHANISM,0
+H_B_GENCODE_ID_SPLIT_10X_DROP,PDE4C Ensembl/GENCODE stable-ID split (ENSG00000105650 vs ENSG00000285188) causes 10x CellRanger read discard,IDs=ENSG00000105650;ENSG00000285188; Overlaps=NONE,H1_CONFIRMED_MECHANISM,0
+H_C_THREE_PRIME_EXON_DROPOUT,3'-terminal exon collapse relative to internal catalytic exons blinds 10x 3' chemistry,min_skin_log2(3p/internal)=5.36,H3_REFUTED_OR_UNSUPPORTED,0
+H_D_LOW_ABUNDANCE_10X_FLOOR,"PDE4C is genuinely expressed at low TPM/CPM in bulk skin RNA-seq, falling below 10x 3' UMI capture floor","GSE121212_AD_LS_CPM=0.06 (max=0.65, 67% det); GTEx_Skin_TPM=0.31",H2_SUPPORTED_MECHANISM,0

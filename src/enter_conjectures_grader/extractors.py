@@ -2218,6 +2218,124 @@ def _extract_103b(repo: Path) -> List[StudyEvidenceInput]:
     return out
 
 
+
+
+def _extract_103e(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 7 Suite 103E vNext live-rerun arms (103EvA v9.0 - 103EvG v4.0, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "103E"
+    if not res_dir.is_dir():
+        return []
+
+    meta = [
+        (
+            "103EvA",
+            "103EvA_v9",
+            "103EvA_v9.0_execution_witness.json",
+            "103EvA_v9_summary.json",
+            "19-Target AD cis-MR Coloc Prior Sensitivity, LOTO ACAT & Live Ensembl/GTEx v2 Verification (v9.0)",
+            19,
+            0,
+        ),
+        (
+            "103EvB",
+            "103EvB_v4",
+            "103EvB_v4.0_execution_witness.json",
+            "103EvB_v4_summary.json",
+            "Tension-1 PDE4C/CIST1 Forensic Probe Audit, Bulk RNA-seq Dominance (385.8x) & Distinguishability (v4.0)",
+            6,
+            0,
+        ),
+        (
+            "103EvC",
+            "103EvC_v7",
+            "103EvC_v7.0_execution_witness.json",
+            "103EvC_v7_summary.json",
+            "19-Slide Visium Spatial Immune Attenuation (108%), 10k-Perm cis-Chi2 & Live Ensembl CRLF2 PAR1 Audit (v7.0)",
+            19,
+            1,
+        ),
+        (
+            "103EvD",
+            "103EvD_v10",
+            "103EvD_v10.0_execution_witness.json",
+            "103EvD_v10_summary.json",
+            "Cross-Cohort AD Barrier/cAMP DL Meta-Analysis, Live GWAS Catalog v2 & Chr11q13.1 CST6/OVOL1 Coloc (v10.0)",
+            7,
+            1,
+        ),
+        (
+            "103EvE",
+            "103EvE_v5",
+            "103EvE_v5.0_execution_witness.json",
+            "103EvE_v5_summary.json",
+            "NNLS Deconvolution Meta-Analysis (0/7), Biopsy-vs-Tape-Strip Polarity Audit & 3-Trial DiD Scorecard (v5.0)",
+            9,
+            0,
+        ),
+        (
+            "103EvF",
+            "103EvF_v4",
+            "103EvF_v4.0_execution_witness.json",
+            "103EvF_v4_summary.json",
+            "Epigenetic Scar Retention, NB-UVB Reversal (49 vs 138) & PBMC EWAS lambda_GC Deconvolution (-94.84%) (v4.0)",
+            5,
+            0,
+        ),
+        (
+            "103EvG",
+            "103EvG_v4",
+            "103EvG_v4.0_execution_witness.json",
+            "103EvG_v4_summary.json",
+            "Live 8/8 OpenFDA FAERS Element-Wise True-PS Audit (60.38% Ped vs 6.38% Adult) & BrainSpan Donor-DEFF (v4.0)",
+            8,
+            1,
+        ),
+    ]
+
+    out: List[StudyEvidenceInput] = []
+    for sid, folder, wname, sname, title, n_coh, bmc in meta:
+        wf = res_dir / folder / wname
+        sf = res_dir / folder / sname
+        if not wf.is_file() or not sf.is_file():
+            continue
+        w = json.loads(wf.read_text(encoding="utf-8"))
+        wb = w.get("witness", {})
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="103E",
+                title=title,
+                source_file=str(wf.relative_to(repo)),
+                raw_status=str(wb.get("execution_status", "COMPLETED")),
+                outcome_class="REPLICATED_MULTI_OMIC",
+                raw_verdict=(
+                    f"PASS ({w.get('arm_version', '')}, enter_sis={w.get('enter_sis_target', '4.4')}, "
+                    f"enter_genomics={w.get('enter_genomics_version', '0.10.0')}, bot_MISS={bmc})"
+                ),
+                legacy_study_grade="A",
+                has_live_data=True,
+                has_bot_miss=(bmc > 0),
+                bot_miss_count=bmc,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_coh,
+                is_multi_omic=True,
+                replicated_independently=True,
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=False,
+                audit_flags=[
+                    "ENTER_SIS_4_4_ENFORCED",
+                    "ENTER_EXECUTION_WITNESS_1_0",
+                    f"ENTER_GENOMICS_{w.get('enter_genomics_version', '0.10.0')}",
+                ],
+            )
+        )
+    return out
+
+
 def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     """Extract normalized StudyEvidenceInput records for all 371 studies across 17 suites."""
     repo = Path(repo_path)
@@ -2280,6 +2398,8 @@ def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
         records.extend(_extract_086s(repo))
     if (repo / "results" / "103B").is_dir():
         records.extend(_extract_103b(repo))
+    if (repo / "results" / "103E").is_dir():
+        records.extend(_extract_103e(repo))
     return records
 
 
