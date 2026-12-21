@@ -1,15 +1,15 @@
 {
   "schema": "ENTER-EC-LOCK/1.0",
-  "enter_conjectures_version": "28.0.0",
+  "enter_conjectures_version": "30.0.0",
   "enter_genomics_version": "0.6.0",
-  "scientific_interface_target": "ENTER-SIS 4.3",
+  "scientific_interface_target": "ENTER-SIS 4.4",
   "bar_increment": 0,
   "public_data_only": true,
   "controlled_access_data": false,
   "legacy_studies_preserved": 146,
   "v8_entergeno_studies_preserved": 34,
   "v9_crosswalk_entergeno_studies_added": 59,
-  "total_studies": 592,
+  "total_studies": 622,
   "crosswalk_algorithms": [
     "ALG-01",
     "ALG-02",
@@ -51,13 +51,13 @@
   },
   "integrated_grader": {
     "package": "enter_conjectures_grader",
-    "version": "2.13.0",
+    "version": "2.15.0",
     "results_dir": "results/grader",
     "outputs_files": 14,
-    "graded_studies": 592,
-    "graded_suites": 29,
+    "graded_studies": 622,
+    "graded_suites": 31,
     "graded_new_v11_v21_studies": 235,
-    "graded_conjectures": 198,
+    "graded_conjectures": 294,
     "graded_atlas_v9_targets": 29,
     "drift_audits_logged": 20,
     "suite_110C_tier_counts": {
@@ -106,7 +106,11 @@
       "D": 2,
       "M": 2
     },
-    "suite_111C_mean_priority": 73.6
+    "suite_111C_mean_priority": 73.6,
+    "graded_new_v11_v29_studies": 338,
+    "legacy_drift_issues": 24,
+    "graded_new_v11_v30_studies": 363,
+    "drift_audits": 25
   },
   "suite_109c": {
     "studies": 24,
@@ -127,7 +131,7 @@
     ]
   },
   "version": "19.0.0",
-  "total_suites": 29,
+  "total_suites": 30,
   "suite_entergeno3": {
     "series": "ENTERGENO-3",
     "enter_genomics_version": "0.9.0",
@@ -139,5 +143,43 @@
   "suite_110A_governance": "ENTER-SIS 4.4",
   "suite_110C_studies_added": 13,
   "suite_110C_revision": "110C-R2",
-  "suite_110C_governance": "ENTER-SIS 4.4"
+  "suite_110C_governance": "ENTER-SIS 4.4",
+  "suite_105a": {
+    "studies": 5,
+    "arms": [
+      "105AvA",
+      "105AvB",
+      "105AvC",
+      "105AvD",
+      "105AvE"
+    ],
+    "version": "vNext (105AvA v7.0, 105AvB v5.0, 105AvC v6.0, 105AvD v7.0, 105AvE v7.0)",
+    "enter_sis_version": "4.4",
+    "sealed_files": 38,
+    "figures": 6,
+    "manifest": "results/105A/SHA256_MANIFEST_105A.json"
+  },
+  "suite_105b": {
+    "studies": 25,
+    "revision": "105B-R2",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS 4.4",
+    "biological_axes": 24,
+    "frozen_modules": 96,
+    "prespecified_hypotheses": 48,
+    "mandatory_audits_passed": "24/24",
+    "negative_control_panels": 500,
+    "bot_miss_sentinels": 9,
+    "figures_300dpi": 48,
+    "manifest_files": 113,
+    "upgrades": [
+      "B105-1",
+      "B105-2",
+      "B105-3",
+      "B105-4",
+      "B105-5",
+      "B105-6",
+      "DRIFT-25"
+    ]
+  }
 }

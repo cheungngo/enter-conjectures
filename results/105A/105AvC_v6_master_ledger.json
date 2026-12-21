@@ -1,0 +1,110 @@
+{
+  "study_id": "105AvC_v6.0",
+  "upgraded_from": "105AvC_v5",
+  "enter_sis_version": "4.4",
+  "enter_core_version": "2.1.0",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "ld_coverage_log": {
+    "ABCB1": {
+      "matched": 2125,
+      "total": 2134,
+      "pct": 99.6,
+      "src": "1000G_EUR_HG38_VCF"
+    },
+    "CHPT1": {
+      "matched": 3183,
+      "total": 3213,
+      "pct": 99.1,
+      "src": "1000G_EUR_HG38_VCF"
+    },
+    "DLG4": {
+      "matched": 3231,
+      "total": 3259,
+      "pct": 99.1,
+      "src": "1000G_EUR_HG38_VCF"
+    },
+    "HOMER1": {
+      "matched": 3352,
+      "total": 3389,
+      "pct": 98.9,
+      "src": "1000G_EUR_HG38_VCF"
+    },
+    "MFSD2A": {
+      "matched": 2847,
+      "total": 2862,
+      "pct": 99.5,
+      "src": "1000G_EUR_HG38_VCF"
+    },
+    "OCLN": {
+      "matched": 1416,
+      "total": 1425,
+      "pct": 99.4,
+      "src": "1000G_EUR_HG38_VCF"
+    },
+    "SLC38A3": {
+      "matched": 1797,
+      "total": 1815,
+      "pct": 99.0,
+      "src": "1000G_EUR_HG38_VCF"
+    },
+    "SLC7A11": {
+      "matched": 1858,
+      "total": 1861,
+      "pct": 99.8,
+      "src": "1000G_EUR_HG38_VCF"
+    },
+    "SPI1": {
+      "matched": 1955,
+      "total": 1970,
+      "pct": 99.2,
+      "src": "1000G_EUR_HG38_VCF"
+    },
+    "VEGFA": {
+      "matched": 2650,
+      "total": 2672,
+      "pct": 99.2,
+      "src": "1000G_EUR_HG38_VCF"
+    }
+  },
+  "headline_causal_anchors": {
+    "HOMER1_Excitatory_SCZ": {
+      "PP_H4": 0.7869308076201524,
+      "b_SMR": 0.1206775065326169,
+      "p_SMR": 0.0028884906778863,
+      "p_HEIDI": 0.9115233240154266,
+      "heidi_status": "PASS_PLEIOTROPY_UNLIKELY"
+    },
+    "HOMER1_SCZ_vs_MDD_antagonistic_pleiotropy": {
+      "b_SMR_SCZ": 0.1206775065326169,
+      "b_SMR_MDD": -0.0343386333666847,
+      "Z_diff": 3.629265215412459,
+      "p_diff": 0.0002842291091329489
+    },
+    "ABCB1_GLS_meta_SCZ": {
+      "cells": "Exci,Endo",
+      "b_meta_GLS": -0.1673037302074925,
+      "z_meta_GLS": -3.4103565552864343,
+      "p_meta_GLS": 0.0006487800188061,
+      "FDR_meta_GLS": 0.057741421673742896
+    },
+    "SLC38A3_Astrocyte_SCZ_rejected": {
+      "PP_H4": 0.5472927301444624,
+      "p_HEIDI": 0.012888130821258,
+      "heidi_status": "FAIL_LD_LINKAGE"
+    }
+  },
+  "gls_vs_naive_median_p_ratio": 1.0329064201954337,
+  "n_susie_priority_loci": 19,
+  "n_ld_aware_cis_mr_tests": 72,
+  "typed_missingness": [
+    {
+      "sentinel": "bot_MISS[UNTESTABLE_WEAK_EQTL_OR_LOW_SNPS]",
+      "reason": "UNTESTABLE_WEAK_EQTL_OR_LOW_SNPS",
+      "detail": "421/477 Bryois cell-type x trait x gene pairs are untestable for LD-HEIDI (including 17 OCLN pairs); retained as typed NA, never zero-imputed.",
+      "stage": "105AvC_SMR_LD_HEIDI",
+      "zero_imputed": false,
+      "value": null
+    }
+  ]
+}

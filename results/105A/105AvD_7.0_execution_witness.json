@@ -1,0 +1,68 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "study_id": "105AvD",
+  "version": "7.0",
+  "timestamp_utc": "2026-12-21T07:24:10.942921+00:00",
+  "execution_mode": "ENTER_SIS_4_4_LIVE_AUDIT",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "zero_imputed_missingness": false,
+  "enter_core_available": true,
+  "enter_core_version": "2.1.0",
+  "python_version": "3.11.2",
+  "platform": "Linux-6.12.117+-x86_64-with-glibc2.36",
+  "elapsed_sec": 0.019,
+  "operation_id": "105AvD_7.0",
+  "requested_backend": "enter_core.study_stats",
+  "implementation": "enter_core",
+  "stage": "VALIDATED",
+  "fallback_used": false,
+  "input_digest": "139716008d6ec8d10a916cec38eeabe39efa104e708a50ee5bdb97fcb493a412",
+  "output_digest": "838daadb8a280a33e25448a15c8914b40930cb0b0deba1c9827763ec8aca08d6",
+  "validation": "PASSED",
+  "n_inputs_hashed": 8,
+  "n_outputs_hashed": 4,
+  "inputs_sha256": {
+    "105AvD_v6_L5IT_CGR_mediation.csv": "7a01cb3c9be842f61a7140e0bfef5bed2a890262c65cd3a132c757accd6b7789",
+    "105AvD_v6_L5IT_CGR_sensitivity_battery.csv": "aa4c4f3ba83d1dc5f78b7f688f570186ad078062d5a0800a39917ac8ac6b8c81",
+    "105AvD_v6_apoe4_x_stain_interactions.csv": "3c07877852cdbb110721b10a97cef14301997cea051be951db5c2071c7c872e4",
+    "105AvD_v6_head_to_head_pathology_vs_iba1.csv": "335398326dbb3ce429913a4b80ad7b69ec6e974969cfa89fbefc3f1ee34d3888",
+    "105AvD_v6_headline_robustness_and_tiers.csv": "cd672de65eba36b5e3e16d3c88cef274d37678dcf9916662b50fb21731659fd6",
+    "105AvD_v6_leverage_donor_profiles.csv": "6a91a742f9d69f51a8ae05ab9114446c56f361ca57e1ce8ff81a85016d49ed3e",
+    "105AvD_v6_snatac_27donor_pseudobulk.csv": "766dc95b1a3a699947ed9858cfa7bfb6e4bef44ab23fa0519b94f294cb3bf68e",
+    "105AvD_v6_snatac_spatial_epigenomic_bridge.csv": "dac4377456bf62fd020b7b53bdacf9ca8c16c68fa393d742c1646ad9dc42b3cf"
+  },
+  "outputs_sha256": {
+    "105AvD_v7_headline_robustness_and_tiers.csv": "dd2905cd44474ff0b05156c742ded263092340bbc210a252e8df8abc6ed8b041",
+    "105AvD_v7_master_ledger.json": "976fe36fc8785bf117e82a7cacdb25e98475accf9b2e32dc92e0f35afbfe54f4",
+    "105AvD_v7_snatac_27donor_subclass_summary.csv": "1f8fbbe91e07e07d8b75c8e823f9187e597dd7be8bb79738b92595e4819f7e24",
+    "105AvD_v7_snatac_spatial_epigenomic_bridge.csv": "a5662338bb88b92492ab18c8c03aca4eca6b1aeacccb207916b3f6c35103ea8f"
+  },
+  "missingness_ledger": [
+    {
+      "sentinel": "bot_MISS[APOE4_X_CPS_LEVERAGE_DEMOTED]",
+      "reason": "APOE4_X_CPS_LEVERAGE_DEMOTED",
+      "detail": "APOE4 x CPS interaction is leverage-driven (top Cook's D=4.26, H21.33.012) and fails LOO/WLS; demoted to EXPLORATORY_LEVERAGE_DRIVEN.",
+      "stage": "105AvD_headline_audit",
+      "zero_imputed": false,
+      "value": null
+    },
+    {
+      "sentinel": "bot_MISS[DLPFC_MERFISH_NOT_STAGED]",
+      "reason": "DLPFC_MERFISH_NOT_STAGED",
+      "detail": "Paired dlPFC MERFISH donor cohort not publicly released alongside SEA-AD MTG; epigenomic bridge anchored in 27-donor MTG snATAC+MERFISH+QNP.",
+      "stage": "105AvD_spatial_bridge",
+      "zero_imputed": false,
+      "value": null
+    }
+  ],
+  "key_metrics": {
+    "n_donors": 27,
+    "M3_Astro1_CPS_p_ols": 0.000906503030421,
+    "L1L23_L4_CPS_p_ols": 0.0009817839652584,
+    "L5IT_CGR_L5L4_p": 0.0067800768883154,
+    "L5IT_CGR_IBA1_prop_mediated": 0.5674963340084571
+  },
+  "enter_core_witness_verified": true
+}

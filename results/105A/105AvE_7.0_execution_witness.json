@@ -1,0 +1,65 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "study_id": "105AvE",
+  "version": "7.0",
+  "timestamp_utc": "2026-12-21T07:25:49.101230+00:00",
+  "execution_mode": "ENTER_SIS_4_4_LIVE_AUDIT_PLUS_OPENFDA_FAERS",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "zero_imputed_missingness": false,
+  "enter_core_available": true,
+  "enter_core_version": "2.1.0",
+  "python_version": "3.11.2",
+  "platform": "Linux-6.12.117+-x86_64-with-glibc2.36",
+  "elapsed_sec": 6.447,
+  "operation_id": "105AvE_7.0",
+  "requested_backend": "enter_core.study_stats",
+  "implementation": "enter_core",
+  "stage": "VALIDATED",
+  "fallback_used": false,
+  "input_digest": "d3b24b16b4e368984f2ea1d717720fa1549642025d11926e8e173174fc19f2b4",
+  "output_digest": "1c1be7942585365e2c064b34ad447c337c0adebd45d40947093966ca7e0c4267",
+  "validation": "PASSED",
+  "n_inputs_hashed": 7,
+  "n_outputs_hashed": 3,
+  "inputs_sha256": {
+    "105AvE_v6_LODO_alpha_cv.csv": "2e2ba49cf934e610ed4e9da18e13ad1808d946595b4fc0e4a819434129f922dc",
+    "105AvE_v6_LOGO_jackknife_summary.csv": "0defa1632bce6eab9c4299044b1eefef111108f08169a94b027f42e736ca790c",
+    "105AvE_v6_disorder_submodule_stability.csv": "9686fa3b0832919f7684b813b843c366ea840a8ea1b91bc5ca9504959849f63b",
+    "105AvE_v6_signature_inventory.csv": "9b53019f28335dfd8779c54ae766916c173e89bf1318b63cb86deca1c2541614",
+    "105AvE_v6_track1_pan_monotherapy.csv": "5abc313a8092bf5e98fd152a702a0807138fe86f30b940fe56c52e24b225db59",
+    "105AvE_v6_transdiagnostic_stability_matrix.csv": "89d4c0dcbf2e3baa25bf9860fd2386390237f181d7202c53a06393984a72f53e",
+    "105AvE_v6_weight_perturbation_sensitivity.csv": "6c0e032e3a74644eca0ce572b29db1d8bb465b8c79397352c712a811ab4419aa"
+  },
+  "outputs_sha256": {
+    "105AvE_v7_capstone_synapse_ledger.json": "41106278453ef900e536e864a3d3e27ee5d42362c3642b76c22d7337839ea358",
+    "105AvE_v7_openfda_faers_true_ps_audit.csv": "d026f180e06a5d7cb42d550bdea673a2c4aee7103cb2582e71747311b3f51e34",
+    "105AvE_v7_transdiagnostic_stability_matrix.csv": "6ab67a5c990775735ea54f05674777fc366bb473a6a19282646d72c774b93e49"
+  },
+  "missingness_ledger": [
+    {
+      "sentinel": "bot_MISS[LINCS_L1000_ZERO_SIGNATURES]",
+      "reason": "LINCS_L1000_ZERO_SIGNATURES",
+      "detail": "3 candidate agents have 0 pan-cell LINCS L1000 signatures (NAC_Acetylcysteine, Ceftriaxone, Lithium); excluded from reversal scoring without zero-imputation.",
+      "stage": "105AvE_LINCS_inventory",
+      "zero_imputed": false,
+      "value": null
+    },
+    {
+      "sentinel": "bot_MISS[SULFORAPHANE_NOT_FDA_APPROVED_DRUG]",
+      "reason": "SULFORAPHANE_NOT_FDA_APPROVED_DRUG",
+      "detail": "Sulforaphane is an OTC phytochemical/nutraceutical not indexed as an FDA-approved medicinal product in OpenFDA FAERS; audited as typed NA rather than zero AE count.",
+      "stage": "105AvE_FAERS_TruePS",
+      "zero_imputed": false,
+      "value": null
+    }
+  ],
+  "key_metrics": {
+    "cross_cohort_spearman_rho": 0.960441794512591,
+    "kendalls_W": 0.9878513152849436,
+    "n_cross_cohort_replicated": 8,
+    "n_faers_drugs_live_ok": 8
+  },
+  "enter_core_witness_verified": true
+}

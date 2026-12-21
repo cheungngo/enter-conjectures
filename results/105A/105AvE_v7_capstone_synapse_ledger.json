@@ -1,0 +1,502 @@
+{
+  "program_id": "Study_105A_vNext_ENTER_SIS_4_4",
+  "enter_sis_version": "4.4",
+  "enter_core_version": "2.1.0",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "arms_upgraded": {
+    "105AvA": "v7.0 (from v6)",
+    "105AvB": "v5.0 (from v4)",
+    "105AvC": "v6.0 (from v5)",
+    "105AvD": "v7.0 (from v6)",
+    "105AvE": "v7.0 (from v6)"
+  },
+  "arm_e_summary": {
+    "n_candidates_evaluated": 112,
+    "n_pan_monotherapies": 31,
+    "n_neural_agents": 23,
+    "cross_cohort_spearman_rho": 0.960441794512591,
+    "cross_cohort_spearman_p": 6.682510629886637e-63,
+    "kendalls_W_3disorders": 0.9878513152849436,
+    "n_cross_cohort_replicated": 8,
+    "n_replicated_with_Memantine_Sulforaphane": 8,
+    "top_triplet": {
+      "candidate": "Triplet_Mem_Sulf_Roflumilast(Memantine+Sulforaphane+Roflumilast)",
+      "TransDiag_Minimax_Microarray": 2.2249359669581508,
+      "RNAseq_TransDiag_Minimax": 1.9324935062941504,
+      "p_IUT_TransDiag": 0.0122987701229877,
+      "FDR_PreSpec": 0.0441955804419558,
+      "LOGO_Min_TransDiag": 1.8444269766552392
+    },
+    "zero_signature_lincs_agents": [
+      "NAC_Acetylcysteine",
+      "Ceftriaxone",
+      "Lithium"
+    ]
+  },
+  "faers_true_ps_live_audit": [
+    {
+      "agent": "Memantine",
+      "query_term": "MEMANTINE",
+      "role": "Lead_105A_AxisB",
+      "api_status": "LIVE_OK",
+      "total_reports_index": 17440,
+      "n_sampled": 50,
+      "n_true_ps": 16,
+      "true_ps_rate": 0.32,
+      "n_serious_true_ps": 16,
+      "delirium_confusion_pct": 12.5,
+      "sedation_somnolence_pct": 18.75,
+      "suicidal_ideation_pct": 0.0,
+      "metabolic_weight_pct": 18.75
+    },
+    {
+      "agent": "Roflumilast",
+      "query_term": "ROFLUMILAST",
+      "role": "Lead_105A_Triplet",
+      "api_status": "LIVE_OK",
+      "total_reports_index": 2557,
+      "n_sampled": 50,
+      "n_true_ps": 47,
+      "true_ps_rate": 0.94,
+      "n_serious_true_ps": 31,
+      "delirium_confusion_pct": 0.0,
+      "sedation_somnolence_pct": 2.13,
+      "suicidal_ideation_pct": 6.38,
+      "metabolic_weight_pct": 0.0
+    },
+    {
+      "agent": "Valproate",
+      "query_term": "VALPROIC ACID",
+      "role": "Mood_Stabilizer_Comparator",
+      "api_status": "LIVE_OK",
+      "total_reports_index": 33337,
+      "n_sampled": 50,
+      "n_true_ps": 41,
+      "true_ps_rate": 0.82,
+      "n_serious_true_ps": 41,
+      "delirium_confusion_pct": 4.88,
+      "sedation_somnolence_pct": 2.44,
+      "suicidal_ideation_pct": 2.44,
+      "metabolic_weight_pct": 0.0
+    },
+    {
+      "agent": "Lithium",
+      "query_term": "LITHIUM",
+      "role": "Mood_Stabilizer_Comparator",
+      "api_status": "LIVE_OK",
+      "total_reports_index": 44405,
+      "n_sampled": 50,
+      "n_true_ps": 13,
+      "true_ps_rate": 0.26,
+      "n_serious_true_ps": 5,
+      "delirium_confusion_pct": 7.69,
+      "sedation_somnolence_pct": 23.08,
+      "suicidal_ideation_pct": 15.38,
+      "metabolic_weight_pct": 15.38
+    },
+    {
+      "agent": "Fluoxetine",
+      "query_term": "FLUOXETINE",
+      "role": "SSRI_Comparator",
+      "api_status": "LIVE_OK",
+      "total_reports_index": 88814,
+      "n_sampled": 50,
+      "n_true_ps": 24,
+      "true_ps_rate": 0.48,
+      "n_serious_true_ps": 23,
+      "delirium_confusion_pct": 8.33,
+      "sedation_somnolence_pct": 8.33,
+      "suicidal_ideation_pct": 8.33,
+      "metabolic_weight_pct": 8.33
+    },
+    {
+      "agent": "Clozapine",
+      "query_term": "CLOZAPINE",
+      "role": "Antipsychotic_Comparator",
+      "api_status": "LIVE_OK",
+      "total_reports_index": 82470,
+      "n_sampled": 50,
+      "n_true_ps": 41,
+      "true_ps_rate": 0.82,
+      "n_serious_true_ps": 39,
+      "delirium_confusion_pct": 9.76,
+      "sedation_somnolence_pct": 17.07,
+      "suicidal_ideation_pct": 4.88,
+      "metabolic_weight_pct": 9.76
+    },
+    {
+      "agent": "Olanzapine",
+      "query_term": "OLANZAPINE",
+      "role": "Antipsychotic_Comparator",
+      "api_status": "LIVE_OK",
+      "total_reports_index": 73012,
+      "n_sampled": 50,
+      "n_true_ps": 26,
+      "true_ps_rate": 0.52,
+      "n_serious_true_ps": 26,
+      "delirium_confusion_pct": 11.54,
+      "sedation_somnolence_pct": 11.54,
+      "suicidal_ideation_pct": 7.69,
+      "metabolic_weight_pct": 7.69
+    },
+    {
+      "agent": "Metformin",
+      "query_term": "METFORMIN",
+      "role": "Metabolic_Comparator",
+      "api_status": "LIVE_OK",
+      "total_reports_index": 439326,
+      "n_sampled": 50,
+      "n_true_ps": 7,
+      "true_ps_rate": 0.14,
+      "n_serious_true_ps": 6,
+      "delirium_confusion_pct": 0.0,
+      "sedation_somnolence_pct": 0.0,
+      "suicidal_ideation_pct": 0.0,
+      "metabolic_weight_pct": 0.0
+    }
+  ],
+  "typed_missingness": [
+    {
+      "sentinel": "bot_MISS[LINCS_L1000_ZERO_SIGNATURES]",
+      "reason": "LINCS_L1000_ZERO_SIGNATURES",
+      "detail": "3 candidate agents have 0 pan-cell LINCS L1000 signatures (NAC_Acetylcysteine, Ceftriaxone, Lithium); excluded from reversal scoring without zero-imputation.",
+      "stage": "105AvE_LINCS_inventory",
+      "zero_imputed": false,
+      "value": null
+    },
+    {
+      "sentinel": "bot_MISS[SULFORAPHANE_NOT_FDA_APPROVED_DRUG]",
+      "reason": "SULFORAPHANE_NOT_FDA_APPROVED_DRUG",
+      "detail": "Sulforaphane is an OTC phytochemical/nutraceutical not indexed as an FDA-approved medicinal product in OpenFDA FAERS; audited as typed NA rather than zero AE count.",
+      "stage": "105AvE_FAERS_TruePS",
+      "zero_imputed": false,
+      "value": null
+    }
+  ],
+  "105AvA_v7": {
+    "study_id": "105AvA_v7.0",
+    "upgraded_from": "105AvA_v6",
+    "enter_sis_version": "4.4",
+    "enter_core_version": "2.1.0",
+    "bar_increment": 0,
+    "public_data_only": true,
+    "headline_bifurcation": {
+      "AD_Microglial_Chemotaxis_Barrier": {
+        "OR_fisher": 25.594405594405597,
+        "t_competitive": 7.340659700113384,
+        "p_competitive": 1.2923236021899286e-13,
+        "q_global": 5.815456209854679e-12,
+        "t_LOGO1": 6.087262444440594,
+        "dropped_top1": "TREM2",
+        "tier": "Tier1_Polygenic"
+      },
+      "BIP_CGR_LTP_TrkB_mTOR_Core": {
+        "OR_fisher": 17.239596469104665,
+        "t_competitive": 6.436652343830751,
+        "p_competitive": 6.725832555187985e-11,
+        "q_global": 1.5133123249172968e-09,
+        "t_LOGO1": 3.913742096247374,
+        "dropped_top1": "GRIN2A",
+        "tier": "Tier1_Polygenic"
+      },
+      "SCZ_CGR_LTP_TrkB_mTOR_Core": {
+        "OR_fisher": 7.069077875529488,
+        "t_competitive": 4.483856470649672,
+        "p_competitive": 3.7539199475868128e-06,
+        "q_global": 5.630879921380219e-05,
+        "t_LOGO1": 2.915852691431818,
+        "dropped_top1": "CACNA1C",
+        "tier": "Tier1_Polygenic"
+      },
+      "Astrocytic_Glu_Redox_Coupling_min_q_global": 0.8115692378774522
+    },
+    "spatial_orthogonality_audit": {
+      "AD_vs_Psych_mean_rho": -0.32623835634571485,
+      "Psych_vs_Psych_mean_rho": 0.46167206233130736,
+      "welch_t_contrast": -15.382986495730115,
+      "welch_p_contrast": 0.00013674534346715136,
+      "AD_vs_SCZ_rho": -0.3824508522127742,
+      "AD_vs_SCZ_Z_torus": -10.113400212437408
+    },
+    "merfish_k0_vs_k18": [
+      {
+        "trait": "AD_Bellenguez",
+        "R2_cell_intrinsic_k0": 0.2431180640785378,
+        "R2_cell_intrinsic_k18": 0.025132515112496,
+        "intrinsic_retention_ratio_k18_vs_k0": 0.10337576192765789,
+        "intrinsic_share_of_full_k0": 0.9785511962631929
+      },
+      {
+        "trait": "CDG_2025",
+        "R2_cell_intrinsic_k0": 0.3242930711005541,
+        "R2_cell_intrinsic_k18": 0.046367721955737,
+        "intrinsic_retention_ratio_k18_vs_k0": 0.14298092092556514,
+        "intrinsic_share_of_full_k0": 0.9874123559197753
+      },
+      {
+        "trait": "SCZ_PGC3",
+        "R2_cell_intrinsic_k0": 0.3897298362674464,
+        "R2_cell_intrinsic_k18": 0.1436482919515771,
+        "intrinsic_retention_ratio_k18_vs_k0": 0.36858428219747735,
+        "intrinsic_share_of_full_k0": 0.9762104696038592
+      }
+    ],
+    "matched_sparsity_rows": 45,
+    "typed_missingness": [
+      {
+        "sentinel": "bot_MISS[SPATIALLIBD_DLPFC_NOT_STAGED]",
+        "reason": "SPATIALLIBD_DLPFC_NOT_STAGED",
+        "detail": "spatialLIBD 12-section dlPFC Visium failed remote fetch in v6 (20/20 contrasts missing dlPFC_delta_Z); MTG-only laminar contrasts retained without zero-imputation.",
+        "stage": "105AvA_meta_laminar",
+        "zero_imputed": false,
+        "value": null
+      }
+    ]
+  },
+  "105AvB_v5": {
+    "study_id": "105AvB_v5.0",
+    "upgraded_from": "105AvB_v4",
+    "enter_sis_version": "4.4",
+    "enter_core_version": "2.1.0",
+    "bar_increment": 0,
+    "public_data_only": true,
+    "cohort_summary": {
+      "total_visium_sections": 171,
+      "total_unique_psych_donors": 157,
+      "n_psych_cases": 92,
+      "n_unique_ctrls": 62,
+      "n_ad_mtg_donors": 10,
+      "n_pairs_tested": 11
+    },
+    "headline_k18_uncoupling": {
+      "SLC7A11_vs_Astro_Glutamate_Cycle": {
+        "beta": -0.0033869113866660644,
+        "t_ols": -2.65280916747411,
+        "p_ols": 0.00884770799227903,
+        "p_hc3": 0.008130385970757294,
+        "p_huber": 0.005184259520831949,
+        "boot_ci": [
+          -0.005791151518918469,
+          -0.0008025545784315427
+        ],
+        "boot_excl_zero": true
+      },
+      "SLC7A11_vs_GLUL": {
+        "beta": -0.002644520718223905,
+        "t_ols": -2.462482021050543,
+        "p_ols": 0.014937434895984836,
+        "p_huber": 0.021753959653956677,
+        "boot_excl_zero": true
+      },
+      "SLC7A11_vs_SLC1A2": {
+        "beta": -0.003323470001319256,
+        "t_ols": -2.334371750692311,
+        "p_ols": 0.020911731994488605,
+        "p_huber": 0.006626532738678974,
+        "boot_excl_zero": true
+      },
+      "NAC_Redox_Core_null_check": {
+        "pair": "NAC_Redox_Core__vs__Astro_Glutamate_Cycle",
+        "t_ols": -0.7081726253126356,
+        "p_ols": 0.479922624175005
+      }
+    },
+    "kost_strube_shared_ctrl_audit": {
+      "mean_naive_vs_corrected_Z_inflation_ratio": 1.1143378578629084,
+      "top_delta_scale_pair": "TrkB_mTOR_Core__vs__Astro_Glutamate_Cycle",
+      "top_delta_scale_Z_corr": -2.095999449927318,
+      "top_delta_scale_p_corr": 0.0360822397408978
+    },
+    "typed_missingness": [
+      {
+        "sentinel": "bot_MISS[INSUFFICIENT_DONOR_COVERAGE]",
+        "reason": "INSUFFICIENT_DONOR_COVERAGE",
+        "detail": "Pair GENE_C3__vs__GENE_C3AR1 has only 4/157 non-null donors in pooled psychiatric dlPFC Visium; omitted from 5-parameter OLS without zero-imputation.",
+        "stage": "105AvB_pooled_omnibus",
+        "zero_imputed": false,
+        "value": null
+      },
+      {
+        "sentinel": "bot_MISS[COVARIATE_NOT_REPORTED_IN_PUBLIC_META]",
+        "reason": "COVARIATE_NOT_REPORTED_IN_PUBLIC_META",
+        "detail": "Age and PMI unavailable in GSE220442 public metadata for 10/10 AD_MTG donors; PMI unavailable for 94/157 mood dlPFC donors; fitted without zero-imputation.",
+        "stage": "105AvB_covariate_audit",
+        "zero_imputed": false,
+        "value": null
+      }
+    ]
+  },
+  "105AvC_v6": {
+    "study_id": "105AvC_v6.0",
+    "upgraded_from": "105AvC_v5",
+    "enter_sis_version": "4.4",
+    "enter_core_version": "2.1.0",
+    "bar_increment": 0,
+    "public_data_only": true,
+    "ld_coverage_log": {
+      "ABCB1": {
+        "matched": 2125,
+        "total": 2134,
+        "pct": 99.6,
+        "src": "1000G_EUR_HG38_VCF"
+      },
+      "CHPT1": {
+        "matched": 3183,
+        "total": 3213,
+        "pct": 99.1,
+        "src": "1000G_EUR_HG38_VCF"
+      },
+      "DLG4": {
+        "matched": 3231,
+        "total": 3259,
+        "pct": 99.1,
+        "src": "1000G_EUR_HG38_VCF"
+      },
+      "HOMER1": {
+        "matched": 3352,
+        "total": 3389,
+        "pct": 98.9,
+        "src": "1000G_EUR_HG38_VCF"
+      },
+      "MFSD2A": {
+        "matched": 2847,
+        "total": 2862,
+        "pct": 99.5,
+        "src": "1000G_EUR_HG38_VCF"
+      },
+      "OCLN": {
+        "matched": 1416,
+        "total": 1425,
+        "pct": 99.4,
+        "src": "1000G_EUR_HG38_VCF"
+      },
+      "SLC38A3": {
+        "matched": 1797,
+        "total": 1815,
+        "pct": 99.0,
+        "src": "1000G_EUR_HG38_VCF"
+      },
+      "SLC7A11": {
+        "matched": 1858,
+        "total": 1861,
+        "pct": 99.8,
+        "src": "1000G_EUR_HG38_VCF"
+      },
+      "SPI1": {
+        "matched": 1955,
+        "total": 1970,
+        "pct": 99.2,
+        "src": "1000G_EUR_HG38_VCF"
+      },
+      "VEGFA": {
+        "matched": 2650,
+        "total": 2672,
+        "pct": 99.2,
+        "src": "1000G_EUR_HG38_VCF"
+      }
+    },
+    "headline_causal_anchors": {
+      "HOMER1_Excitatory_SCZ": {
+        "PP_H4": 0.7869308076201524,
+        "b_SMR": 0.1206775065326169,
+        "p_SMR": 0.0028884906778863,
+        "p_HEIDI": 0.9115233240154266,
+        "heidi_status": "PASS_PLEIOTROPY_UNLIKELY"
+      },
+      "HOMER1_SCZ_vs_MDD_antagonistic_pleiotropy": {
+        "b_SMR_SCZ": 0.1206775065326169,
+        "b_SMR_MDD": -0.0343386333666847,
+        "Z_diff": 3.629265215412459,
+        "p_diff": 0.0002842291091329489
+      },
+      "ABCB1_GLS_meta_SCZ": {
+        "cells": "Exci,Endo",
+        "b_meta_GLS": -0.1673037302074925,
+        "z_meta_GLS": -3.4103565552864343,
+        "p_meta_GLS": 0.0006487800188061,
+        "FDR_meta_GLS": 0.057741421673742896
+      },
+      "SLC38A3_Astrocyte_SCZ_rejected": {
+        "PP_H4": 0.5472927301444624,
+        "p_HEIDI": 0.012888130821258,
+        "heidi_status": "FAIL_LD_LINKAGE"
+      }
+    },
+    "gls_vs_naive_median_p_ratio": 1.0329064201954337,
+    "n_susie_priority_loci": 19,
+    "n_ld_aware_cis_mr_tests": 72,
+    "typed_missingness": [
+      {
+        "sentinel": "bot_MISS[UNTESTABLE_WEAK_EQTL_OR_LOW_SNPS]",
+        "reason": "UNTESTABLE_WEAK_EQTL_OR_LOW_SNPS",
+        "detail": "421/477 Bryois cell-type x trait x gene pairs are untestable for LD-HEIDI (including 17 OCLN pairs); retained as typed NA, never zero-imputed.",
+        "stage": "105AvC_SMR_LD_HEIDI",
+        "zero_imputed": false,
+        "value": null
+      }
+    ]
+  },
+  "105AvD_v7": {
+    "study_id": "105AvD_v7.0",
+    "upgraded_from": "105AvD_v6",
+    "enter_sis_version": "4.4",
+    "enter_core_version": "2.1.0",
+    "bar_increment": 0,
+    "public_data_only": true,
+    "n_donors": 27,
+    "primary_robust_headlines": {
+      "M3_to_Astro1_vs_CPS": {
+        "n": 26,
+        "beta_ols": -0.0495538755088939,
+        "p_ols": 0.000906503030421,
+        "p_WLS_ribbon": 0.0074637342849614,
+        "max_p_LOO": 0.0075847626037458,
+        "acat_robust_p": 0.001143651285528624,
+        "claim_tier": "PRIMARY_ROBUST"
+      },
+      "L1_L23_minus_L4_vs_CPS": {
+        "n": 27,
+        "beta_ols": -0.1345273199025527,
+        "p_ols": 0.0009817839652584,
+        "p_WLS_ribbon": 0.0010648007179099,
+        "max_p_LOO": 0.0051974029094021,
+        "acat_robust_p": 0.0008673582464228669,
+        "claim_tier": "PRIMARY_ROBUST"
+      }
+    },
+    "double_dissociation_pathology": {
+      "AT8_pTau_to_M3_Astro1_p_WLS": 0.0409647686412926,
+      "IBA1_to_M3_Astro1_p_WLS": 0.4718361579513409,
+      "AT8_pTau_to_L1_Micro_Astro_p_WLS": 0.7734187825008183,
+      "IBA1_to_L1_Micro_Astro_p_WLS": 0.006635114413651
+    },
+    "L5IT_CGR_epigenomic_bridge": {
+      "t_L5L4_vs_ATAC": 2.974750853240509,
+      "p_L5L4_vs_ATAC": 0.0067800768883154,
+      "max_p_LOO_L5L4": 0.0438878806798876,
+      "prop_mediated_by_IBA1": 0.5674963340084571,
+      "n_sensitivity_models": 14
+    },
+    "n_primary_robust_models": 2,
+    "n_leverage_donor_features": 14,
+    "typed_missingness": [
+      {
+        "sentinel": "bot_MISS[APOE4_X_CPS_LEVERAGE_DEMOTED]",
+        "reason": "APOE4_X_CPS_LEVERAGE_DEMOTED",
+        "detail": "APOE4 x CPS interaction is leverage-driven (top Cook's D=4.26, H21.33.012) and fails LOO/WLS; demoted to EXPLORATORY_LEVERAGE_DRIVEN.",
+        "stage": "105AvD_headline_audit",
+        "zero_imputed": false,
+        "value": null
+      },
+      {
+        "sentinel": "bot_MISS[DLPFC_MERFISH_NOT_STAGED]",
+        "reason": "DLPFC_MERFISH_NOT_STAGED",
+        "detail": "Paired dlPFC MERFISH donor cohort not publicly released alongside SEA-AD MTG; epigenomic bridge anchored in 27-donor MTG snATAC+MERFISH+QNP.",
+        "stage": "105AvD_spatial_bridge",
+        "zero_imputed": false,
+        "value": null
+      }
+    ]
+  }
+}

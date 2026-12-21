@@ -1,0 +1,61 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "study_id": "105AvA",
+  "version": "7.0",
+  "timestamp_utc": "2026-12-21T07:25:41.623539+00:00",
+  "execution_mode": "ENTER_SIS_4_4_LIVE_AUDIT",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "zero_imputed_missingness": false,
+  "enter_core_available": true,
+  "enter_core_version": "2.1.0",
+  "python_version": "3.11.2",
+  "platform": "Linux-6.12.117+-x86_64-with-glibc2.36",
+  "elapsed_sec": 0.033,
+  "operation_id": "105AvA_7.0",
+  "requested_backend": "enter_core.study_stats",
+  "implementation": "enter_core",
+  "stage": "VALIDATED",
+  "fallback_used": false,
+  "input_digest": "9c8c54695b0af13b8dd72a064fa937371058313ee19ddfed3dda82d6100ed8f9",
+  "output_digest": "bee09c034689832cdd4694d826ada4c87465144893cbc9d0abb34f9f507a5551",
+  "validation": "PASSED",
+  "n_inputs_hashed": 8,
+  "n_outputs_hashed": 5,
+  "inputs_sha256": {
+    "105AvA_v6_LOGO_and_conditional_enrichment.csv": "b2bca25cf2e8f69f1e97054c60d465d67a19ad7c368fca469d4cd801f427469b",
+    "105AvA_v6_MERFISH_intrinsic_vs_niche_R2.csv": "71961fee3dc8edf8c41d359b114ac0917899a59db42e38348d0895c276b8643c",
+    "105AvA_v6_MERFISH_supertype_heritability.csv": "cdb5cc7fda89c6cf82693dfc0d56feedc6242034c7f627a324fbdfeae9f5d6dc",
+    "105AvA_v6_cross_trait_spatial_orthogonality.csv": "e44628f2ce56ff8c2ae82d253c9bc0007d7b5f04cf52668569832e5552f3c921",
+    "105AvA_v6_disease_state_twohit_test.csv": "890da868a2c998d07072b337633152718101a30239fc1a9e88ef495ee5f9af86",
+    "105AvA_v6_gsMap_donor_laminar_raw.csv": "7196efac7f7348c5818db2acd81146de3b664a2148699c50075a78d9d17c789c",
+    "105AvA_v6_matched_sparsity_sensitivity.csv": "ac530c59927375bd3880c4b21a61c8ea5db062c5c3c358d9c3cf3ee6569cb538",
+    "105AvA_v6_meta_laminar_contrasts.csv": "31fc91fb5166624cde6d766708a36ae8c3711cd3c4fcf59bcd88ea9ac07a3196"
+  },
+  "outputs_sha256": {
+    "105AvA_v7_LOGO_and_conditional_enrichment.csv": "e2058668f12da1464705dbeb3163418dd96f56d30a9fa80fb3a5dcdb6979d800",
+    "105AvA_v7_MERFISH_intrinsic_vs_niche_R2.csv": "8104f3a0c9f8fcb8674840139c49cde7179de3de364cec1e0f60d9a7a5c5dc55",
+    "105AvA_v7_cross_trait_spatial_orthogonality.csv": "e9ef81d01d0afb654e9db5803e945da0f7470e1b7a8f13a14fb12bdb38f06c18",
+    "105AvA_v7_master_ledger.json": "684adca1b21ab8fdb8ebcfd7857462eef2ec23d036f5d6b81a9719222626ea56",
+    "105AvA_v7_trait_ACAT_omnibus.csv": "5c9ef2045674b9aa557d933721e724d2c27e62fd4a6432c6530342761a3008f0"
+  },
+  "missingness_ledger": [
+    {
+      "sentinel": "bot_MISS[SPATIALLIBD_DLPFC_NOT_STAGED]",
+      "reason": "SPATIALLIBD_DLPFC_NOT_STAGED",
+      "detail": "spatialLIBD 12-section dlPFC Visium failed remote fetch in v6 (20/20 contrasts missing dlPFC_delta_Z); MTG-only laminar contrasts retained without zero-imputation.",
+      "stage": "105AvA_meta_laminar",
+      "zero_imputed": false,
+      "value": null
+    }
+  ],
+  "key_metrics": {
+    "AD_Microglia_OR": 25.594405594405597,
+    "BIP_CGR_OR": 17.239596469104665,
+    "SCZ_CGR_OR": 7.069077875529488,
+    "AD_vs_Psych_mean_rho": -0.32623835634571485,
+    "Psych_vs_Psych_mean_rho": 0.46167206233130736
+  },
+  "enter_core_witness_verified": true
+}

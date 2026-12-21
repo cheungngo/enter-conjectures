@@ -1,0 +1,73 @@
+{
+  "study_id": "105AvB_v5.0",
+  "upgraded_from": "105AvB_v4",
+  "enter_sis_version": "4.4",
+  "enter_core_version": "2.1.0",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "cohort_summary": {
+    "total_visium_sections": 171,
+    "total_unique_psych_donors": 157,
+    "n_psych_cases": 92,
+    "n_unique_ctrls": 62,
+    "n_ad_mtg_donors": 10,
+    "n_pairs_tested": 11
+  },
+  "headline_k18_uncoupling": {
+    "SLC7A11_vs_Astro_Glutamate_Cycle": {
+      "beta": -0.0033869113866660644,
+      "t_ols": -2.65280916747411,
+      "p_ols": 0.00884770799227903,
+      "p_hc3": 0.008130385970757294,
+      "p_huber": 0.005184259520831949,
+      "boot_ci": [
+        -0.005791151518918469,
+        -0.0008025545784315427
+      ],
+      "boot_excl_zero": true
+    },
+    "SLC7A11_vs_GLUL": {
+      "beta": -0.002644520718223905,
+      "t_ols": -2.462482021050543,
+      "p_ols": 0.014937434895984836,
+      "p_huber": 0.021753959653956677,
+      "boot_excl_zero": true
+    },
+    "SLC7A11_vs_SLC1A2": {
+      "beta": -0.003323470001319256,
+      "t_ols": -2.334371750692311,
+      "p_ols": 0.020911731994488605,
+      "p_huber": 0.006626532738678974,
+      "boot_excl_zero": true
+    },
+    "NAC_Redox_Core_null_check": {
+      "pair": "NAC_Redox_Core__vs__Astro_Glutamate_Cycle",
+      "t_ols": -0.7081726253126356,
+      "p_ols": 0.479922624175005
+    }
+  },
+  "kost_strube_shared_ctrl_audit": {
+    "mean_naive_vs_corrected_Z_inflation_ratio": 1.1143378578629084,
+    "top_delta_scale_pair": "TrkB_mTOR_Core__vs__Astro_Glutamate_Cycle",
+    "top_delta_scale_Z_corr": -2.095999449927318,
+    "top_delta_scale_p_corr": 0.0360822397408978
+  },
+  "typed_missingness": [
+    {
+      "sentinel": "bot_MISS[INSUFFICIENT_DONOR_COVERAGE]",
+      "reason": "INSUFFICIENT_DONOR_COVERAGE",
+      "detail": "Pair GENE_C3__vs__GENE_C3AR1 has only 4/157 non-null donors in pooled psychiatric dlPFC Visium; omitted from 5-parameter OLS without zero-imputation.",
+      "stage": "105AvB_pooled_omnibus",
+      "zero_imputed": false,
+      "value": null
+    },
+    {
+      "sentinel": "bot_MISS[COVARIATE_NOT_REPORTED_IN_PUBLIC_META]",
+      "reason": "COVARIATE_NOT_REPORTED_IN_PUBLIC_META",
+      "detail": "Age and PMI unavailable in GSE220442 public metadata for 10/10 AD_MTG donors; PMI unavailable for 94/157 mood dlPFC donors; fitted without zero-imputation.",
+      "stage": "105AvB_covariate_audit",
+      "zero_imputed": false,
+      "value": null
+    }
+  ]
+}

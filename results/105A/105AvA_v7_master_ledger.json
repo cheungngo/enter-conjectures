@@ -1,0 +1,80 @@
+{
+  "study_id": "105AvA_v7.0",
+  "upgraded_from": "105AvA_v6",
+  "enter_sis_version": "4.4",
+  "enter_core_version": "2.1.0",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "headline_bifurcation": {
+    "AD_Microglial_Chemotaxis_Barrier": {
+      "OR_fisher": 25.594405594405597,
+      "t_competitive": 7.340659700113384,
+      "p_competitive": 1.2923236021899286e-13,
+      "q_global": 5.815456209854679e-12,
+      "t_LOGO1": 6.087262444440594,
+      "dropped_top1": "TREM2",
+      "tier": "Tier1_Polygenic"
+    },
+    "BIP_CGR_LTP_TrkB_mTOR_Core": {
+      "OR_fisher": 17.239596469104665,
+      "t_competitive": 6.436652343830751,
+      "p_competitive": 6.725832555187985e-11,
+      "q_global": 1.5133123249172968e-09,
+      "t_LOGO1": 3.913742096247374,
+      "dropped_top1": "GRIN2A",
+      "tier": "Tier1_Polygenic"
+    },
+    "SCZ_CGR_LTP_TrkB_mTOR_Core": {
+      "OR_fisher": 7.069077875529488,
+      "t_competitive": 4.483856470649672,
+      "p_competitive": 3.7539199475868128e-06,
+      "q_global": 5.630879921380219e-05,
+      "t_LOGO1": 2.915852691431818,
+      "dropped_top1": "CACNA1C",
+      "tier": "Tier1_Polygenic"
+    },
+    "Astrocytic_Glu_Redox_Coupling_min_q_global": 0.8115692378774522
+  },
+  "spatial_orthogonality_audit": {
+    "AD_vs_Psych_mean_rho": -0.32623835634571485,
+    "Psych_vs_Psych_mean_rho": 0.46167206233130736,
+    "welch_t_contrast": -15.382986495730115,
+    "welch_p_contrast": 0.00013674534346715136,
+    "AD_vs_SCZ_rho": -0.3824508522127742,
+    "AD_vs_SCZ_Z_torus": -10.113400212437408
+  },
+  "merfish_k0_vs_k18": [
+    {
+      "trait": "AD_Bellenguez",
+      "R2_cell_intrinsic_k0": 0.2431180640785378,
+      "R2_cell_intrinsic_k18": 0.025132515112496,
+      "intrinsic_retention_ratio_k18_vs_k0": 0.10337576192765789,
+      "intrinsic_share_of_full_k0": 0.9785511962631929
+    },
+    {
+      "trait": "CDG_2025",
+      "R2_cell_intrinsic_k0": 0.3242930711005541,
+      "R2_cell_intrinsic_k18": 0.046367721955737,
+      "intrinsic_retention_ratio_k18_vs_k0": 0.14298092092556514,
+      "intrinsic_share_of_full_k0": 0.9874123559197753
+    },
+    {
+      "trait": "SCZ_PGC3",
+      "R2_cell_intrinsic_k0": 0.3897298362674464,
+      "R2_cell_intrinsic_k18": 0.1436482919515771,
+      "intrinsic_retention_ratio_k18_vs_k0": 0.36858428219747735,
+      "intrinsic_share_of_full_k0": 0.9762104696038592
+    }
+  ],
+  "matched_sparsity_rows": 45,
+  "typed_missingness": [
+    {
+      "sentinel": "bot_MISS[SPATIALLIBD_DLPFC_NOT_STAGED]",
+      "reason": "SPATIALLIBD_DLPFC_NOT_STAGED",
+      "detail": "spatialLIBD 12-section dlPFC Visium failed remote fetch in v6 (20/20 contrasts missing dlPFC_delta_Z); MTG-only laminar contrasts retained without zero-imputation.",
+      "stage": "105AvA_meta_laminar",
+      "zero_imputed": false,
+      "value": null
+    }
+  ]
+}

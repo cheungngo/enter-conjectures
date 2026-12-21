@@ -1,0 +1,59 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "study_id": "105AvC",
+  "version": "6.0",
+  "timestamp_utc": "2026-12-21T07:24:10.159077+00:00",
+  "execution_mode": "ENTER_SIS_4_4_LIVE_AUDIT",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "zero_imputed_missingness": false,
+  "enter_core_available": true,
+  "enter_core_version": "2.1.0",
+  "python_version": "3.11.2",
+  "platform": "Linux-6.12.117+-x86_64-with-glibc2.36",
+  "elapsed_sec": 0.043,
+  "operation_id": "105AvC_6.0",
+  "requested_backend": "enter_core.study_stats",
+  "implementation": "enter_core",
+  "stage": "VALIDATED",
+  "fallback_used": false,
+  "input_digest": "b7a56c44ec2c9bc20f7329d394b4e3382f1b9135cd56061bdc34ea33ba9d9eb8",
+  "output_digest": "46db245fcc0e800ef74a215c87e137b33c9d4c4f803376eec626fde90280b959",
+  "validation": "PASSED",
+  "n_inputs_hashed": 5,
+  "n_outputs_hashed": 6,
+  "inputs_sha256": {
+    "105AvC_v5_GLS_cross_compartment_meta_SMR.csv": "e5d81210651cebc16fdee68cf04732670e854fa500462bd93dfdd09b6132aee2",
+    "105AvC_v5_LD_aware_cis_MR.csv": "3de0c688d2394fa65ef91bdbb5bdfd30422ee76a8e3a13e6928f5b5fb8b745e0",
+    "105AvC_v5_causal_anchoring_ledger.json": "87dd3e914996989f2c6b650a383760e98edeea8bd9ce6355cab2a2547e00b958",
+    "105AvC_v5_celltype_coloc_SMR_LD_HEIDI.csv": "f46c39f960af2aea685c5b93c0046ef9a2d75032d2d8ada6da55a83a10e29193",
+    "105AvC_v5_priority_SuSiE_RSS_coloc.csv": "3c3f4b133f43934b2a180afa17dd83ace953f6fd561c22aeeb41d705aafa47c4"
+  },
+  "outputs_sha256": {
+    "105AvC_v6_GLS_cross_compartment_meta_SMR.csv": "fcff83e142c8363ce4ad643fae6bb655c22b4eafc28c09483b6aa4988491a86d",
+    "105AvC_v6_HOMER1_antagonistic_pleiotropy.csv": "5113e83c2cfb7fa3c0ae617dd1c8316e7da63a53ce74cc83011671a924f63805",
+    "105AvC_v6_axis_summary.csv": "9d58893de0902203aff4a9bc5fcae79ff767050b23783e057ada33aae3984c69",
+    "105AvC_v6_celltype_coloc_SMR_LD_HEIDI.csv": "2d637524b3a7f4042b9e33fe49e220914162928e55f25ccd7b314bb91cea7cc0",
+    "105AvC_v6_gene_level_ACAT_summary.csv": "d8e6596e9d238d31a7539e872af6da4d4475b9641191699a8c366565ef282521",
+    "105AvC_v6_master_ledger.json": "e20a8f35067edb786aa62817672a3946107aafe343e5416d6e664785814460fa"
+  },
+  "missingness_ledger": [
+    {
+      "sentinel": "bot_MISS[UNTESTABLE_WEAK_EQTL_OR_LOW_SNPS]",
+      "reason": "UNTESTABLE_WEAK_EQTL_OR_LOW_SNPS",
+      "detail": "421/477 Bryois cell-type x trait x gene pairs are untestable for LD-HEIDI (including 17 OCLN pairs); retained as typed NA, never zero-imputed.",
+      "stage": "105AvC_SMR_LD_HEIDI",
+      "zero_imputed": false,
+      "value": null
+    }
+  ],
+  "key_metrics": {
+    "HOMER1_SCZ_PP_H4": 0.7869308076201524,
+    "HOMER1_SCZ_p_HEIDI": 0.9115233240154266,
+    "HOMER1_SCZ_vs_MDD_Z_diff": 3.629265215412459,
+    "ABCB1_GLS_SCZ_p": 0.0006487800188061,
+    "SLC38A3_p_HEIDI": 0.012888130821258
+  },
+  "enter_core_witness_verified": true
+}

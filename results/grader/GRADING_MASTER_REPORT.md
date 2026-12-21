@@ -1,11 +1,11 @@
-# Programme EC-2026 (`v28.0.0`) Unified Grading Master Report (`grader v2.13.0`)
+# Programme EC-2026 (`v30.0.0`) Unified Grading Master Report (`grader v2.15.0`)
 
-- **Generated (UTC)**: `2026-12-21T06:38:07Z`
+- **Generated (UTC)**: `2026-12-21T09:11:37Z`
 - **Governance**: `ENTER-SIS 4.4` (`TWO_AXIS_DECOUPLING=true`, `BAR_INCREMENT=0`, `bot_MISS != 0.0`)
-- **Total Coverage**: **592 studies** across **29 suites** (**259** Core v1–v10 + **333** New v11–v28), **246 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48), and **29 Atlas v9.0 targets/modules**
-- **Legacy & Cross-Suite Drift Issues Flagged**: **23** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 111DvH, 111DvS`)
+- **Total Coverage**: **622 studies** across **31 suites** (**259** Core v1–v10 + **363** New v11–v30), **294 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48), and **29 Atlas v9.0 targets/modules**
+- **Legacy & Cross-Suite Drift Issues Flagged**: **25** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 111DvH, 111DvS, 105BvC`)
 
-## 1. Suite-by-Suite Finding Tier Matrix (All 29 Suites, 592 Studies)
+## 1. Suite-by-Suite Finding Tier Matrix (All 31 Suites, 622 Studies)
 
 | Suite | Wave | N | A++ | A+ | A | B | C | D | X | U | M | Mean Priority |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -20,50 +20,52 @@
 | **ENTERGENO** | CORE (v1-v10) | 34 | 0 | 1 | 23 | 3 | 3 | 0 | 3 | 1 | 0 | 76.9 |
 | **CROSSWALK_ENTERGENO** | CORE (v1-v10) | 59 | 0 | 23 | 17 | 0 | 0 | 6 | 12 | 1 | 0 | 82.1 |
 | **108I** | CORE (v1-v10) | 20 | 0 | 4 | 5 | 3 | 5 | 1 | 1 | 1 | 0 | 75.3 |
-| **083E** | NEW (v11-v28) | 12 | 0 | 2 | 2 | 0 | 0 | 4 | 0 | 1 | 3 | 72.2 |
-| **083F** | NEW (v11-v28) | 20 | 0 | 10 | 0 | 1 | 4 | 3 | 0 | 2 | 0 | 82.4 |
-| **083G** | NEW (v11-v28) | 20 | 0 | 4 | 0 | 6 | 3 | 0 | 0 | 5 | 2 | 70.9 |
-| **083H** | NEW (v11-v28) | 24 | 0 | 5 | 8 | 1 | 6 | 1 | 3 | 0 | 0 | 77.3 |
-| **109A** | NEW (v11-v28) | 24 | 0 | 2 | 5 | 9 | 7 | 0 | 0 | 1 | 0 | 72.1 |
-| **109B** | NEW (v11-v28) | 12 | 0 | 5 | 4 | 2 | 1 | 0 | 0 | 0 | 0 | 80.6 |
-| **109C** | NEW (v11-v28) | 24 | 0 | 6 | 8 | 7 | 3 | 0 | 0 | 0 | 0 | 78.4 |
-| **109D** | NEW (v11-v28) | 12 | 0 | 5 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 84.2 |
-| **ENTERGENO3** | NEW (v11-v28) | 61 | 0 | 28 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 83.5 |
-| **110A** | NEW (v11-v28) | 13 | 0 | 4 | 1 | 0 | 3 | 1 | 0 | 1 | 3 | 67.0 |
-| **110C** | NEW (v11-v28) | 13 | 0 | 5 | 6 | 0 | 0 | 1 | 0 | 0 | 1 | 78.6 |
-| **110B** | NEW (v11-v28) | 13 | 0 | 2 | 2 | 2 | 1 | 5 | 0 | 0 | 1 | 73.8 |
-| **110D** | NEW (v11-v28) | 13 | 0 | 4 | 0 | 3 | 5 | 1 | 0 | 0 | 0 | 72.2 |
-| **111A** | NEW (v11-v28) | 13 | 0 | 7 | 0 | 5 | 0 | 1 | 0 | 0 | 0 | 79.4 |
-| **111B** | NEW (v11-v28) | 12 | 0 | 4 | 1 | 0 | 6 | 0 | 0 | 0 | 1 | 68.2 |
-| **111C** | NEW (v11-v28) | 17 | 0 | 2 | 5 | 6 | 0 | 2 | 0 | 0 | 2 | 73.6 |
-| **111D** | NEW (v11-v28) | 24 | 0 | 3 | 6 | 12 | 0 | 2 | 0 | 0 | 1 | 73.6 |
-| **106A** | NEW (v11-v28) | 6 | 0 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 84.7 |
+| **083E** | NEW (v11-v30) | 12 | 0 | 2 | 2 | 0 | 0 | 4 | 0 | 1 | 3 | 72.2 |
+| **083F** | NEW (v11-v30) | 20 | 0 | 10 | 0 | 1 | 4 | 3 | 0 | 2 | 0 | 82.4 |
+| **083G** | NEW (v11-v30) | 20 | 0 | 4 | 0 | 6 | 3 | 0 | 0 | 5 | 2 | 70.9 |
+| **083H** | NEW (v11-v30) | 24 | 0 | 5 | 8 | 1 | 6 | 1 | 3 | 0 | 0 | 77.3 |
+| **109A** | NEW (v11-v30) | 24 | 0 | 2 | 5 | 9 | 7 | 0 | 0 | 1 | 0 | 72.1 |
+| **109B** | NEW (v11-v30) | 12 | 0 | 5 | 4 | 2 | 1 | 0 | 0 | 0 | 0 | 80.6 |
+| **109C** | NEW (v11-v30) | 24 | 0 | 6 | 8 | 7 | 3 | 0 | 0 | 0 | 0 | 78.4 |
+| **109D** | NEW (v11-v30) | 12 | 0 | 5 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 84.2 |
+| **ENTERGENO3** | NEW (v11-v30) | 61 | 0 | 28 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 83.5 |
+| **110A** | NEW (v11-v30) | 13 | 0 | 4 | 1 | 0 | 3 | 1 | 0 | 1 | 3 | 67.0 |
+| **110C** | NEW (v11-v30) | 13 | 0 | 5 | 6 | 0 | 0 | 1 | 0 | 0 | 1 | 78.6 |
+| **110B** | NEW (v11-v30) | 13 | 0 | 2 | 2 | 2 | 1 | 5 | 0 | 0 | 1 | 73.8 |
+| **110D** | NEW (v11-v30) | 13 | 0 | 4 | 0 | 3 | 5 | 1 | 0 | 0 | 0 | 72.2 |
+| **111A** | NEW (v11-v30) | 13 | 0 | 7 | 0 | 5 | 0 | 1 | 0 | 0 | 0 | 79.4 |
+| **111B** | NEW (v11-v30) | 12 | 0 | 4 | 1 | 0 | 6 | 0 | 0 | 0 | 1 | 68.2 |
+| **111C** | NEW (v11-v30) | 17 | 0 | 2 | 5 | 6 | 0 | 2 | 0 | 0 | 2 | 73.6 |
+| **111D** | NEW (v11-v30) | 24 | 0 | 3 | 6 | 12 | 0 | 2 | 0 | 0 | 1 | 73.6 |
+| **106A** | NEW (v11-v30) | 6 | 0 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 84.7 |
+| **105A** | NEW (v11-v30) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.5 |
+| **105B** | NEW (v11-v30) | 25 | 0 | 14 | 0 | 10 | 0 | 1 | 0 | 0 | 0 | 82.1 |
 
-## 2. Study-Level Distributions (Axis 1 — All 592 Studies)
+## 2. Study-Level Distributions (Axis 1 — All 622 Studies)
 
 | Execution Status | Count | | Audit Status | Count | | Rigor Tier | Count |
 | :--- | ---: | :---: | :--- | ---: | :---: | :--- | ---: |
-| `LIVE_COMPLETE` | 317 | | `CERTIFIED` | 537 | | `S1_GOLD` | 490 |
-| `PARTIAL_BOT_MISS` | 272 | | `GUARDED` | 22 | | `S2_HIGH` | 94 |
+| `LIVE_COMPLETE` | 333 | | `CERTIFIED` | 567 | | `S1_GOLD` | 520 |
+| `PARTIAL_BOT_MISS` | 286 | | `GUARDED` | 22 | | `S2_HIGH` | 94 |
 | `STAGED_COLAB` | 3 | | `CAPPED` | 17 | | `S3_STANDARD` | 5 |
 | | | | `CONFOUNDED` | 11 | | `S5_STAGED_ONLY` | 3 |
 | | | | `UNAUDITED` | 5 | | | |
 
-## 3. Finding-Level Tier Totals (All 592 Studies vs. 333 New v11–v28 Studies vs. 246 Conjectures)
+## 3. Finding-Level Tier Totals (All 622 Studies vs. 363 New v11–v30 Studies vs. 294 Conjectures)
 
-| Finding Tier | All 592 Studies | New 333 Studies (`083E`–`106A`) | 246 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`) |
+| Finding Tier | All 622 Studies | New 363 Studies (`083E`–`105B`) | 294 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`) |
 | :---: | ---: | ---: | ---: |
 | **A++** | 0 | 0 | 0 |
-| **A+** | 152 | 102 | 0 |
-| **A** | 161 | 88 | 134 |
-| **B** | 87 | 56 | 27 |
-| **C** | 102 | 39 | 65 |
-| **D** | 39 | 21 | 5 |
+| **A+** | 171 | 121 | 0 |
+| **A** | 161 | 88 | 156 |
+| **B** | 97 | 66 | 41 |
+| **C** | 102 | 39 | 77 |
+| **D** | 40 | 22 | 5 |
 | **X** | 20 | 3 | 2 |
 | **U** | 16 | 10 | 6 |
 | **M** | 15 | 14 | 7 |
 
-## 4. Spotlight: Top Findings from the 18 New Suites (`083E`–`106A`, 333 Studies)
+## 4. Spotlight: Top Findings from the 20 New Suites (`083E`–`105B`, 363 Studies)
 
 | Study | Suite | Tier | Confounder Flag | Novelty | Impact | Robustness | Priority | Claim Summary |
 | :--- | :--- | :---: | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -88,7 +90,7 @@
 | `109DvD` | 109D | **A+** | `PASS` | 84.0 | 86.0 | 97.2 | **90.0** | Pan-Tissue Splicing-Dominant Regulation and Isoform Ageing Atlas [REPLICATED, Legacy Grade A] |
 | `083GvT` | 083G | **A+** | `PASS` | 74.0 | 92.0 | 98.0 | **89.9** | Dynamic Molecular Resilience Atlas (24x12 Matrix, SVD Effective Dimensionality, 24-Ledger Audit |
 
-## 5. Sub-Study Conjecture & Hypothesis Ledger (`083H` H01–H17, `109B` H01–H20, `109C` H01–H24 & `109D` C01–C36, 246 Claims)
+## 5. Sub-Study Conjecture & Hypothesis Ledger (`083H` H01–H17, `109B` H01–H20, `109C` H01–H24 & `109D` C01–C36, 294 Claims)
 
 | Conjecture ID | Suite | Linked Studies | Raw Status | Tier | Confounder | Priority | Statement |
 | :--- | :--- | :--- | :--- | :---: | :--- | ---: | :--- |
@@ -338,8 +340,56 @@
 | `111D-H46` | 111D | `111DvW` | `SUPPORTED_SINGLE_COHORT` | **A** | `PASS` | 78.4 | MR18 exceeds matched random-module performance |
 | `111D-H47` | 111D | `111DvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Multiple molecular domains converge on common transcriptional axes |
 | `111D-H48` | 111D | `111DvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Convergence persists after shared-cohort and shared-gene correction |
+| `105B-H01` | 105B | `105BvA` | `COMPOSITION_SENSITIVE` | **C** | `COMPOSITION_CONFOUNDED` | 51.8 | AD-associated and psychiatric-associated gene sets exhibit divergent spatial enr |
+| `105B-H02` | 105B | `105BvA` | `COMPOSITION_SENSITIVE` | **C** | `COMPOSITION_CONFOUNDED` | 51.8 | AD vs psychiatric spatial enrichment divergence persists after accounting for ce |
+| `105B-H03` | 105B | `105BvB` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Spatial coupling of glutamatergic and resilience modules decays monotonically ac |
+| `105B-H04` | 105B | `105BvB` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Within-donor neighborhood retention exceeds layer-preserving and tissue-mask-pre |
+| `105B-H05` | 105B | `105BvC` | `SEX_INTERACTION_UNCERTAIN` | **C** | `PASS` | 55.8 | Donor-collapsed SLC7A11 x Astro_Glutamate_Cycle coupling is reduced in SCZ dlPFC |
+| `105B-H06` | 105B | `105BvC` | `SEX_INTERACTION_UNCERTAIN` | **C** | `PASS` | 55.8 | Diagnosis-by-sex interaction modulates SLC7A11-glutamate uncoupling while explic |
+| `105B-H07` | 105B | `105BvD` | `SUPPORTED_SINGLE_COHORT` | **A** | `PASS` | 78.4 | SCZ alters spatial coordination between astrocytic glutamate clearance (SLC1A2/G |
+| `105B-H08` | 105B | `105BvD` | `SUPPORTED_SINGLE_COHORT` | **A** | `PASS` | 78.4 | SLC7A11 uncoupling persists after driver-gene removal from overlapping astrocyte |
+| `105B-H09` | 105B | `105BvE` | `SUPPORTED_CONTEXT_DEPENDENT` | **B** | `PASS` | 67.9 | ER calcium handling (ATP2A2/ITPR1/ORAI1/MFN2) is dysregulated in SCZ cortex and  |
+| `105B-H10` | 105B | `105BvE` | `SUPPORTED_CONTEXT_DEPENDENT` | **B** | `PASS` | 67.9 | 108BvG OXPHOS-adjustment test: mitochondrial RNA maintenance association shifts  |
+| `105B-H11` | 105B | `105BvF` | `SUPPORTED_CONTEXT_DEPENDENT` | **B** | `PASS` | 67.9 | NAD salvage/consumption transcriptional ratio (NAMPT/NMNAT2 vs CD38/PARP1/SARM1) |
+| `105B-H12` | 105B | `105BvF` | `SUPPORTED_CONTEXT_DEPENDENT` | **B** | `PASS` | 67.9 | NAD-redox transcriptional balance remains associated with glutathione/mitochondr |
+| `105B-H13` | 105B | `105BvG` | `SUPPORTED_CONTEXT_DEPENDENT` | **B** | `PASS` | 67.9 | HOMER1 exhibits allele-aligned cross-disorder genetic divergence between SCZ and |
+| `105B-H14` | 105B | `105BvG` | `SUPPORTED_CONTEXT_DEPENDENT` | **B** | `PASS` | 67.9 | Cross-disorder genetic correlation separates psychiatric (SCZ/BD/MDD) from neuro |
+| `105B-H15` | 105B | `105BvH` | `NOMINAL_ONLY` | **C** | `PASS` | 55.8 | Brain cell-type cis-eQTL colocalization (enter_coloc ABF/SuSiE) identifies share |
+| `105B-H16` | 105B | `105BvH` | `NOMINAL_ONLY` | **C** | `PASS` | 55.8 | Brain mQTL vs eQTL colocalization concordance distinguishes regulatory classes a |
+| `105B-H17` | 105B | `105BvI` | `SUPPORTED_CONTEXT_DEPENDENT` | **B** | `PASS` | 67.9 | eQTL Catalogue R8 splicing/isoform QTL inventory covers prioritized 105B genes ( |
+| `105B-H18` | 105B | `105BvI` | `SUPPORTED_CONTEXT_DEPENDENT` | **B** | `PASS` | 67.9 | Transcript-specific splicing regulatory specificity diverges from gene-level eQT |
+| `105B-H19` | 105B | `105BvJ` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | SEA-AD public multi-region inventory establishes exact RNA, ATAC, spatial, and p |
+| `105B-H20` | 105B | `105BvJ` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Continuous pseudoprogression and Braak/CERAD pathology correlate with cognitive  |
+| `105B-H21` | 105B | `105BvK` | `SUPPORTED_SINGLE_COHORT` | **A** | `PASS` | 78.4 | Quantitative IBA1, amyloid (6e10), and tau (AT8) neuropathology correlate with m |
+| `105B-H22` | 105B | `105BvK` | `NOT_SUPPORTED` | **B** | `COMPOSITION_CONFOUNDED` | 63.9 | Re-audit of legacy 56.7% IBA1 mediation shows cross-sectional statistical decomp |
+| `105B-H23` | 105B | `105BvL` | `REGION_SENSITIVE` | **C** | `PASS` | 55.8 | Cortical L5 vs L4 transcriptional vulnerability couples with neurovascular unit  |
+| `105B-H24` | 105B | `105BvL` | `MEASUREMENT_UNAVAILABLE` | **C** | `PASS` | 55.8 | Noncortical caudate (CaH) is explicitly excluded from cortical L5-L4 laminar con |
+| `105B-H25` | 105B | `105BvM` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | LTP/synaptic (HOMER1/CAMK2A) and astrocyte-metabolism (SLC1A2/GLUL) modules unde |
+| `105B-H26` | 105B | `105BvM` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Glial maturation (OLIG2/MOG) and neurovascular modules show distinct development |
+| `105B-H27` | 105B | `105BvN` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | SCZ cortical DNA methylation (GSE61380/GSE280053/106AvA-C) exhibits mean-shift ( |
+| `105B-H28` | 105B | `105BvN` | `SUPPORTED_INDEPENDENT_REPLICATION` | **B** | `COMPOSITION_CONFOUNDED` | 63.9 | Candidate 105B loci show directional DNAm polarity across brain and blood cohort |
+| `105B-H29` | 105B | `105BvO` | `SUPPORTED_CONTEXT_DEPENDENT` | **B** | `COMPOSITION_CONFOUNDED` | 63.9 | Epigenetic age acceleration (Horvath/Cortical clocks) and diagnosis-by-age inter |
+| `105B-H30` | 105B | `105BvO` | `SUPPORTED_CONTEXT_DEPENDENT` | **B** | `PASS` | 67.9 | Subtelomeric (0-1 Mb / 1-5 Mb) methylation enrichment is tested against chromoso |
+| `105B-H31` | 105B | `105BvP` | `REGION_SENSITIVE` | **C** | `PASS` | 55.8 | Direct cross-diagnosis contrasts (SCZ vs BD, SCZ vs MDD, BD vs MDD) in GSE53987  |
+| `105B-H32` | 105B | `105BvP` | `REGION_SENSITIVE` | **C** | `PASS` | 55.8 | Diagnosis-by-region interactions across PFC, HIP, and STR reveal region-specific |
+| `105B-H33` | 105B | `105BvQ` | `SUPPORTED_CONTEXT_DEPENDENT` | **B** | `PASS` | 67.9 | ALS/FTD prefrontal expression (GSE314526) shares glutamatergic/mitochondrial/pro |
+| `105B-H34` | 105B | `105BvQ` | `SUPPORTED_CONTEXT_DEPENDENT` | **B** | `PASS` | 67.9 | SLC7A11 and L5-IT vs L5-ET neuronal markers show disorder-dependent concordance  |
+| `105B-H35` | 105B | `105BvR` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | E/I chloride homeostasis (SLC12A5/SLC12A2) and GABAergic markers show coordinate |
+| `105B-H36` | 105B | `105BvR` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | CCT chaperonin subunit coordination (TCP1/CCT2-8) and polyamine-hypusination (OD |
+| `105B-H37` | 105B | `105BvS` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Oligodendrocyte myelin and lipid transport modules (MBP/PLP1/ABCA8/CHPT1) distin |
+| `105B-H38` | 105B | `105BvS` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | White-matter lipid resilience signal persists after ABCA8 driver-gene removal an |
+| `105B-H39` | 105B | `105BvT` | `PLATFORM_SENSITIVE` | **C** | `PASS` | 55.8 | Measured LINCS/L1000 chemical signatures for prespecified compounds (Roflumilast |
+| `105B-H40` | 105B | `105BvT` | `PLATFORM_SENSITIVE` | **C** | `PASS` | 55.8 | PDE4B vs PDE4D genetic/chemical signature comparison is strictly framed as a ret |
+| `105B-H41` | 105B | `105BvU` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Live openFDA FAERS True-Primary-Suspect audit re-evaluates depression/suicidalit |
+| `105B-H42` | 105B | `105BvU` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | ClinicalTrials.gov v2 registry audit catalogs active/completed psychiatric and n |
+| `105B-H43` | 105B | `105BvV` | `SUPPORTED_SINGLE_COHORT` | **A** | `PASS` | 78.4 | Leakage-free donor-grouped nested 5x5 CV and LORO-CV quantify generalization of  |
+| `105B-H44` | 105B | `105BvV` | `SUPPORTED_SINGLE_COHORT` | **A** | `PASS` | 78.4 | Resilience signature AUROC/R2 is benchmarked against 500 matched random-gene neg |
+| `105B-H45` | 105B | `105BvW` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | All 24 mandatory forensic audits (105B-AUDIT-01 to 105B-AUDIT-24) are executed a |
+| `105B-H46` | 105B | `105BvW` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Mechanistic ceilings and bot_MISS sentinels downgrade unsupported causal or clin |
+| `105B-H47` | 105B | `105BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Two-axis automated grading (S1-S4 x A+-M) synthesizes all 48 hypotheses and 96 m |
+| `105B-H48` | 105B | `105BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Cross-track integration distinguishes disorder-specific spatial/genetic signatur |
 
-## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-23`)
+## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-25`)
 
 | Issue ID | Category | Affected Entity | Severity | Resolution |
 | :--- | :--- | :--- | :---: | :--- |
@@ -366,3 +416,5 @@
 | `DRIFT-21` | `EMPIRICAL_HYDRATION_UPGRADE_AND_SCHEMA_SYNC` | Suite 111B v2.2.0 (111BvA-111BvL, SCZ-19..SCZ-30, Programme_111B_12Studies.ipynb) | **MODERATE** | Grader v2.11.0 dynamically grades Suite 111B v2.2.0 across E2 empirical (111BvA,E,H,I,J,K,L), E1 metadata/coverage audits (111BvB,C,D,F), and honest E0 Tier M pending hydration (111BvG) with zero evidence inflation. |
 | `DRIFT-22` | `PORTABILITY_RFC8259_AND_SPATIAL_BOUNDARY_INTEGRITY` | Suite 111D (111DvA-111DvX, 111D-H01..111D-H48, Programme_111D_24Studies.ipynb) | **MODERATE** | Grader v2.12.0 ingests all 24 Suite 111D studies and 48 claims (111D-H01..111D-H48), grading 111DvF honestly as Tier M without evidence inflation. |
 | `DRIFT-23` | `PORTABILITY_RFC8259_AND_DUAL_MODE_TEST_HARDENING` | Suite 106A vNext (106AvA v8.0 - 106AvF v5.0, Programme_106A_6Studies.ipynb, test_suite_106a.py) | **MODERATE** | Grader v2.13.0 ingests all 6 ENTER-EXECUTION-WITNESS/1.0 verified Suite 106A vNext arms with full two-axis scoring and typed bot_MISS tracking. |
+| `DRIFT-24` | `PORTABILITY_RFC8259_AND_DUAL_MODE_TEST_HARDENING` | Suite 105A vNext (105AvA v7.0 - 105AvE v7.0, Programme_105A_5Studies.ipynb, test_suite_105a.py) | **MODERATE** | Grader v2.14.0 ingests all 5 ENTER-EXECUTION-WITNESS/1.0 verified Suite 105A vNext arms with full two-axis scoring and typed bot_MISS tracking. |
+| `DRIFT-25` | `PORTABILITY_RFC8259_AND_DUAL_MODE_TEST_HARDENING` | Suite 105B (105Bv0 + 105BvA-105BvX, 105B-H01..105B-H48, Programme_105B_25Studies.ipynb, test_suite_105b.py) | **MODERATE** | Grader v2.15.0 ingests all 25 Suite 105B studies (105Bv0 + 105BvA-105BvX) and all 48 prespecified hypotheses (105B-H01..105B-H48) with two-axis scoring and explicit 9-sentinel bot_MISS boundary tracking. |

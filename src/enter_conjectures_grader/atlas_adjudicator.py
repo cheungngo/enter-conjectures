@@ -684,4 +684,38 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+    # DRIFT-24: Suite 105A vNext (105AvA v7.0 - 105AvE v7.0) portability, RFC 8259 & zero-bare-assert hardening (v29.0.0)
+    p_105a_w = repo / "results" / "105A" / "105AvA_7.0_execution_witness.json"
+    if p_105a_w.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-24",
+                severity="MODERATE",
+                category="PORTABILITY_RFC8259_AND_DUAL_MODE_TEST_HARDENING",
+                affected_entity="Suite 105A vNext (105AvA v7.0 - 105AvE v7.0, Programme_105A_5Studies.ipynb, test_suite_105a.py)",
+                source_artifact="results/105A/SHA256_MANIFEST_105A.json",
+                reported_value="Suite 105A vNext scripts and notebook contained hardcoded /content/drive/MyDrive and /tmp/ paths, omitted allow_nan=False on JSON dumps across enter_sis44_runtime.py and all 5 arm scripts, used bare assert p.exists() in 5 arm scripts, and hardcoded /tmp/ paths in test_study_105a_vnext.py.",
+                verified_value="Fixed in v29.0.0 (Fix A105-1..A105-6): scrubbed all hardcoded Drive and /tmp/ paths across 8 suite_105a modules and 16-cell notebook, replaced bare asserts with explicit FileNotFoundError checks, enforced allow_nan=False, converted all 7 tests + 5 regression tests to zero-bare-assert repo-relative tests/test_suite_105a.py, and sealed all 38 files (6 figures) in dual-schema SHA256_MANIFEST_105A.json.",
+                resolution_in_grader="Grader v2.14.0 ingests all 5 ENTER-EXECUTION-WITNESS/1.0 verified Suite 105A vNext arms with full two-axis scoring and typed bot_MISS tracking.",
+            )
+        )
+
+
+    # DRIFT-25: Suite 105B (105Bv0 + 105BvA-105BvX, Revision 105B-R2, v2.0.0) portability, bare-assert & manifest hardening (v30.0.0)
+    p_105b_ms = repo / "results" / "105B" / "105B_MASTER_SUMMARY.json"
+    if p_105b_ms.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-25",
+                severity="MODERATE",
+                category="PORTABILITY_RFC8259_AND_DUAL_MODE_TEST_HARDENING",
+                affected_entity="Suite 105B (105Bv0 + 105BvA-105BvX, 105B-H01..105B-H48, Programme_105B_25Studies.ipynb, test_suite_105b.py)",
+                source_artifact="results/105B/SHA256_MANIFEST_105B.json",
+                reported_value="Suite 105B-R2 common.py hardcoded /tmp and /working_dir paths, unconditionally called mkdir on import, and contained 3 bare asserts; package_105b_deliverables.py omitted allow_nan=False; runner scripts used top-level common imports; SHA256_MANIFEST_105B.json used flat schema; test_suite_105b.py hardcoded /tmp paths and only checked hex length instead of real file SHA-256 digests.",
+                verified_value="Fixed in v30.0.0 (Fix B105-1..B105-6): scrubbed all hardcoded /tmp and /working_dir paths across 7 suite_105b modules and notebook, guarded mkdir in ensure_workspace_dirs(), replaced 3 bare asserts with RuntimeError, enforced allow_nan=False, normalized imports, built dual-schema SHA256_MANIFEST_105B.json sealing all 113 files (48 300-DPI figures), and upgraded tests/test_suite_105b.py to 10 repo-relative zero-bare-assert dual-mode tests with real on-disk SHA-256 verification.",
+                resolution_in_grader="Grader v2.15.0 ingests all 25 Suite 105B studies (105Bv0 + 105BvA-105BvX) and all 48 prespecified hypotheses (105B-H01..105B-H48) with two-axis scoring and explicit 9-sentinel bot_MISS boundary tracking.",
+            )
+        )
+
     return issues

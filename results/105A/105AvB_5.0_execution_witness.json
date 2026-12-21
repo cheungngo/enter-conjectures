@@ -1,0 +1,64 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "study_id": "105AvB",
+  "version": "5.0",
+  "timestamp_utc": "2026-12-21T07:24:09.266578+00:00",
+  "execution_mode": "ENTER_SIS_4_4_LIVE_RECOMPUTATION",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "zero_imputed_missingness": false,
+  "enter_core_available": true,
+  "enter_core_version": "2.1.0",
+  "python_version": "3.11.2",
+  "platform": "Linux-6.12.117+-x86_64-with-glibc2.36",
+  "elapsed_sec": 2.349,
+  "operation_id": "105AvB_5.0",
+  "requested_backend": "enter_core.study_stats",
+  "implementation": "enter_core",
+  "stage": "VALIDATED",
+  "fallback_used": false,
+  "input_digest": "33d7442a8d0bf6cb3ca399dd1aafe3890b35ab00c8fa6ba776d2e08aefd84155",
+  "output_digest": "4f1a6b0e0a98d096bbe862eb1a08b920e3b32d7d25bac79f94ebeebf66ce2040",
+  "validation": "PASSED",
+  "n_inputs_hashed": 4,
+  "n_outputs_hashed": 4,
+  "inputs_sha256": {
+    "105AvB_v4_all_sections_multiscale.csv": "a0d56710b8fb1416313b84883ae1881052b254d5ed2f1d11c5d648505159c33e",
+    "105AvB_v4_donor_collapsed_multiscale.csv": "88b2657245b633affad64c3d2297d0b419b3cacf7a4c8324e2594e20f26ac271",
+    "105AvB_v4_pooled_157donor_psychiatric_omnibus.csv": "b7608051f970c3a2bd6d0beb9858e6243ab5d947a3fd59ea18d8e69e8b0644e6",
+    "105AvB_v4_shared_ctrl_corrected_meta.csv": "d5190bff0efc0082c010bfc90d54b18b482be8358a19cdbb81c4344e7576bc42"
+  },
+  "outputs_sha256": {
+    "105AvB_v5_master_ledger.json": "11797b9ebf3afd3358a72250780caa1ed06149b33d92dbc9b847976035b7b530",
+    "105AvB_v5_pair_ACAT_omnibus.csv": "da94fa58bf6baa466d15e5bb043ec31762cfcf9138e582e8d97bcfd0cd4ce425",
+    "105AvB_v5_pooled_157donor_psychiatric_omnibus.csv": "882257c3179b90d29b99850955a541526986943dfe996051298a2d6745387a6b",
+    "105AvB_v5_shared_ctrl_corrected_meta.csv": "c4758f83f3354ac7c2e04b3fcf4c2374131bca40ed63295cc78effc956a105c6"
+  },
+  "missingness_ledger": [
+    {
+      "sentinel": "bot_MISS[INSUFFICIENT_DONOR_COVERAGE]",
+      "reason": "INSUFFICIENT_DONOR_COVERAGE",
+      "detail": "Pair GENE_C3__vs__GENE_C3AR1 has only 4/157 non-null donors in pooled psychiatric dlPFC Visium; omitted from 5-parameter OLS without zero-imputation.",
+      "stage": "105AvB_pooled_omnibus",
+      "zero_imputed": false,
+      "value": null
+    },
+    {
+      "sentinel": "bot_MISS[COVARIATE_NOT_REPORTED_IN_PUBLIC_META]",
+      "reason": "COVARIATE_NOT_REPORTED_IN_PUBLIC_META",
+      "detail": "Age and PMI unavailable in GSE220442 public metadata for 10/10 AD_MTG donors; PMI unavailable for 94/157 mood dlPFC donors; fitted without zero-imputation.",
+      "stage": "105AvB_covariate_audit",
+      "zero_imputed": false,
+      "value": null
+    }
+  ],
+  "key_metrics": {
+    "total_visium_sections": 171,
+    "SLC7A11_Astro_k18_t_ols": -2.65280916747411,
+    "SLC7A11_Astro_k18_p_ols": 0.00884770799227903,
+    "SLC7A11_Astro_k18_p_huber": 0.005184259520831949,
+    "shared_ctrl_Z_inflation_ratio": 1.1143378578629084
+  },
+  "enter_core_witness_verified": true
+}
