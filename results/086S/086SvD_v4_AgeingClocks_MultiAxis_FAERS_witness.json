@@ -1,0 +1,108 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "enter_core_version": "2.1.0",
+  "arm_id": "086SvD_v4_AgeingClocks_MultiAxis_FAERS",
+  "version": "4.0-EnterGenomics",
+  "run_utc": "2026-12-21T11:35:26Z",
+  "python_version": "3.11.2",
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT": 0,
+    "bot_MISS_neq_zero": true
+  },
+  "elapsed_sec": 5.5892,
+  "inputs": [
+    {
+      "file": "086SvD_v3_psych_vs_ageing_triangulation.csv",
+      "bytes": 21944,
+      "sha256": "35a0c96417a323b45e4252c8d84a26cebc51ed93cb14ac049288d776604c348e"
+    },
+    {
+      "file": "086SvD_v3_CGR_v2_subaxis_decomposition.csv",
+      "bytes": 3230,
+      "sha256": "3041cc80628afbe352c7fc8e9e89539118c883eedde2376fb12638108ca65560"
+    },
+    {
+      "file": "086SvD_v3_dual_ledger.json",
+      "bytes": 1274,
+      "sha256": "eac507497ff0e9002c9e160ba00f6bf985e95ead53bf90fd4d5ff352be065ad1"
+    },
+    {
+      "file": "086SvDp2_v3_Aim1_scree_effective_rank.csv",
+      "bytes": 865,
+      "sha256": "42a677b5ec4d582c8f21c4796907ad8ad63f48d03892c62e4355418c4561f869"
+    },
+    {
+      "file": "086SvDp2_v3_Aim4_geroprotector_backfire_pareto.csv",
+      "bytes": 2798,
+      "sha256": "789f35e52955f76f93e44d694f29670b0cf624a044ce5d34024446b6b2b782a5"
+    },
+    {
+      "file": "086SvDp2_v3_Aim4_cgr_synergy_combinations.csv",
+      "bytes": 780,
+      "sha256": "4c92fd2681d0ad76c76faad5f9553b9be28b8d39816c3847914907b9a7ded7fa"
+    },
+    {
+      "file": "086SvDp3_v3_six_track_gates.csv",
+      "bytes": 1066,
+      "sha256": "b0e8f079a53505ac380441976a5f3e722d3597c0f356bfebf1851a4bbc5f4923"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "086SvD_v4_psych_vs_ageing_audited.csv",
+      "bytes": 25755,
+      "sha256": "02e80e1021e04f08ee7a68d29c25d92a54443c8cafdebfd52275876d1c481886"
+    },
+    {
+      "file": "086SvD_v4_geroprotector_pareto_audited.csv",
+      "bytes": 3188,
+      "sha256": "e6b82bb401f78323fe254435bea7b4312fe31ceda69e71bd60078cec73f99de7"
+    },
+    {
+      "file": "086SvD_v4_openfda_true_ps_audit.csv",
+      "bytes": 1346,
+      "sha256": "2c679e9b09976cb1660a04650c673cc4d28f0223eb7b9826384f9189d6350fdc"
+    },
+    {
+      "file": "086SvD_v4_cgr_synergy_audited.csv",
+      "bytes": 780,
+      "sha256": "4c92fd2681d0ad76c76faad5f9553b9be28b8d39816c3847914907b9a7ded7fa"
+    },
+    {
+      "file": "086SvD_v4_six_track_gates_audited.csv",
+      "bytes": 1097,
+      "sha256": "984c017eea16cdc4ba4ebf242b79312bab341af0bb39ff1600b6569ee12cb227"
+    }
+  ],
+  "gates": {
+    "Gate_086SvD_Rank1_Rejection": "PASS (var_frac=0.3142/0.269, p=0.00332)",
+    "Gate_086SvDp2_Pareto_Frontier": "PASS (non_dominated=['lithium', 'memantine', 'minocycline', 'parthenolide'])",
+    "Gate_086SvDp3_SixTrack_Validation": "AUDITED (PASS_or_PROXY=5/6)",
+    "Gate_086SvD_Live_OpenFDA_TruePS": "LIVE_VERIFIED (8/8 drugs, True_PS=207)"
+  },
+  "summary_metrics": {
+    "n_triangulation_pairs": 130,
+    "n_pairs_pearson_p05": 10,
+    "n_pairs_pearson_fdr05_v4": 0,
+    "rank1_var_frac_psy": 0.3142,
+    "rank1_var_frac_combined": 0.269,
+    "rank1_p_excess": 0.00332,
+    "n_pareto_compounds": 18,
+    "pareto_nondominated_compounds": [
+      "lithium",
+      "memantine",
+      "minocycline",
+      "parthenolide"
+    ],
+    "mtor_high_backfire_compounds": [
+      "sirolimus",
+      "everolimus",
+      "torin-1"
+    ],
+    "n_synergy_regimens": 6,
+    "live_faers_ok_count": 8,
+    "live_faers_total_true_ps": 207
+  }
+}

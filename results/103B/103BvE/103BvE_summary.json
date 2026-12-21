@@ -1,0 +1,20 @@
+{
+  "study_id": "103BvE",
+  "legacy_name": "Study 5 v2 -> v3",
+  "title": "FDA FAERS Neuropsychiatric Disproportionality, Full-DB Contrasts & Fluticasone Active Control",
+  "upgrades_v5": [
+    "Removed hardcoded OpenFDA API key (reads os.environ.get('OPENFDA_API_KEY', ''))",
+    "Dynamic UTC DATE_END instead of frozen 20261126",
+    "Strict RFC-8259 JSON export + SHA-256 manifest"
+  ],
+  "bot_miss_codes": [
+    "bot_MISS[FAERS_SPONTANEOUS_REPORTING_NOT_CAUSAL_INCIDENCE]",
+    "bot_MISS[MISSING_DOSE_IN_GENERAL_SAMPLE_MITIGATED_BY_FULLDB_CONTRASTS]"
+  ],
+  "expected_outputs": [
+    "results_phase1_cross_drug_disproportionality.csv",
+    "study5_faers_montelukast_master_summary.txt"
+  ],
+  "status": "PREFLIGHT_READY_FOR_COLAB_EXECUTION",
+  "outputs_present": []
+}

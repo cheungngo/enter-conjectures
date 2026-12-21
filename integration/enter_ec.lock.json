@@ -1,6 +1,6 @@
 {
   "schema": "ENTER-EC-LOCK/1.0",
-  "enter_conjectures_version": "31.0.0",
+  "enter_conjectures_version": "33.0.0",
   "enter_genomics_version": "0.6.0",
   "scientific_interface_target": "ENTER-SIS 4.4",
   "bar_increment": 0,
@@ -9,7 +9,7 @@
   "legacy_studies_preserved": 146,
   "v8_entergeno_studies_preserved": 34,
   "v9_crosswalk_entergeno_studies_added": 59,
-  "total_studies": 647,
+  "total_studies": 659,
   "crosswalk_algorithms": [
     "ALG-01",
     "ALG-02",
@@ -51,11 +51,11 @@
   },
   "integrated_grader": {
     "package": "enter_conjectures_grader",
-    "version": "2.16.0",
+    "version": "2.18.0",
     "results_dir": "results/grader",
     "outputs_files": 14,
-    "graded_studies": 647,
-    "graded_suites": 32,
+    "graded_studies": 659,
+    "graded_suites": 34,
     "graded_new_v11_v21_studies": 235,
     "graded_conjectures": 342,
     "graded_atlas_v9_targets": 29,
@@ -111,7 +111,9 @@
     "legacy_drift_issues": 24,
     "graded_new_v11_v30_studies": 363,
     "drift_audits": 26,
-    "graded_new_v11_v31_studies": 388
+    "graded_new_v11_v31_studies": 388,
+    "graded_new_v11_v32_studies": 393,
+    "drift_audit_issues": 27
   },
   "suite_109c": {
     "studies": 24,
@@ -205,5 +207,30 @@
       "B106-6",
       "DRIFT-26"
     ]
-  }
+  },
+  "suite_086s": {
+    "studies": 5,
+    "arms": [
+      "086S",
+      "086SvB",
+      "086SvC",
+      "086SvD",
+      "086SvE"
+    ],
+    "version": "vNext",
+    "governance": "ENTER-SIS 4.4",
+    "enter_genomics_version": "0.10.0",
+    "figures_300dpi": 6,
+    "manifest_files": 32,
+    "upgrades": [
+      "S086-1",
+      "S086-2",
+      "S086-3",
+      "S086-4",
+      "S086-5",
+      "S086-6"
+    ],
+    "drift_audit": "DRIFT-27"
+  },
+  "suite_103B_studies_added": 7
 }

@@ -1,0 +1,94 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "enter_core_version": "2.1.0",
+  "arm_id": "086SvB_v6_xQTL_SMR_Coloc",
+  "version": "6.0-EnterGenomics",
+  "run_utc": "2026-12-21T11:35:18Z",
+  "python_version": "3.11.2",
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT": 0,
+    "bot_MISS_neq_zero": true
+  },
+  "elapsed_sec": 0.042,
+  "inputs": [
+    {
+      "file": "086SvB_v5_SMR_HEIDI_Coloc_all_pairs.csv",
+      "bytes": 465532,
+      "sha256": "6ab9b943a3fb12736850171c479a9f0f52c3526f9f3d311e6c638616c9186948"
+    },
+    {
+      "file": "086SvB_v5_per_gene_best_evidence.csv",
+      "bytes": 2412,
+      "sha256": "ae40f2daac07cafc04da95f8a7ed4a10c40d88755caf7a1bf89194140c1dc559"
+    },
+    {
+      "file": "086SvB_v5_brain_cone_consistency.csv",
+      "bytes": 6054,
+      "sha256": "e7a526f23fa140b0c586040fb6a18731e4ce615cc5ddee6eaf3bceb7f2149e12"
+    },
+    {
+      "file": "086SvBp2_v4_CD40_celltype_isoform_coloc.csv",
+      "bytes": 8110,
+      "sha256": "098271eb2fa87173ba58c53da957ab5442548b53e52c069eea9a8211dc107095"
+    },
+    {
+      "file": "086SvBp2_v4_HyPrColoc_results.json",
+      "bytes": 881,
+      "sha256": "ec6898b3a8cc377a1dfe5258a5c54527186b14d858aa66be0438efb08048ff2c"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "086SvB_v6_SMR_HEIDI_Coloc_audited.csv",
+      "bytes": 518162,
+      "sha256": "b062f3b58bd8989316d2fc09d3c67802851d6deddaed1d850f332a45de2ad1f6"
+    },
+    {
+      "file": "086SvB_v6_per_gene_summary.csv",
+      "bytes": 2430,
+      "sha256": "6f1a1c80dcfff8efbc1ead048e0a8dee9f6ede4cc699ac967703cbd26a123f0f"
+    },
+    {
+      "file": "086SvB_v6_brain_cone_audited.csv",
+      "bytes": 8038,
+      "sha256": "332d6edfa5b3269fb342618d0022f2d11fb667feb8509724db8388f1abfb00c7"
+    },
+    {
+      "file": "086SvBp2_v5_CD40_deepdive_audited.csv",
+      "bytes": 8053,
+      "sha256": "92d0ec00adbf1e185deb337c78c640594f4ad5f6a6dd6bd68dfede8c5b8e9b24"
+    }
+  ],
+  "gates": {
+    "Gate_086SvB_1140_Pairs_Recompute": "PASS",
+    "Gate_086SvB_CD40_H2_FINEMAPPED": "PASS (sole H2 locus, BAR_INCREMENT=0)",
+    "Gate_086SvBp2_HyPrColoc_3Trait": "PASS (PPFC=0.83018, SNP=rs4239702)",
+    "Gate_086SvB_H2_FINEMAP_COLOC_Ceiling": "LOCKED_AT_0 (max_PIP<=0.185 at CD40; zero inflation)"
+  },
+  "summary_metrics": {
+    "n_pairs_evaluated": 1140,
+    "n_anchors": 19,
+    "n_core_coloc_pass_v6": 2,
+    "h2_promoted_genes": [
+      "CD40"
+    ],
+    "ld_blocked_h1_candidates_pph4_ge_075": [
+      "SLC25A17",
+      "NOS2"
+    ],
+    "cd40_max_pph4": 0.986,
+    "cd40_max_f": 71.35,
+    "cd40_hyprcoloc_ppfc": 0.83018,
+    "cd40_hyprcoloc_traits": [
+      "CD40_ROSMAP_eQTL",
+      "SCZ2026_EUR",
+      "ANX_STROM"
+    ],
+    "cd40_hyprcoloc_snp": "rs4239702",
+    "cd40_isoform_celltype_rows": 30,
+    "cd40_isoform_celltype_pph4_ge_080": 9,
+    "n_cone_pairs_acat_fdr05": 4
+  }
+}

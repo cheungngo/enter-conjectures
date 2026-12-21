@@ -1,0 +1,95 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "enter_core_version": "2.1.0",
+  "arm_id": "086S_v4_EnterTWAS",
+  "version": "4.0-EnterGenomics",
+  "run_utc": "2026-12-21T11:35:17Z",
+  "python_version": "3.11.2",
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT": 0,
+    "bot_MISS_neq_zero": true
+  },
+  "elapsed_sec": 0.05,
+  "inputs": [
+    {
+      "file": "086S_v3_S0_trait_inventory.csv",
+      "bytes": 2853,
+      "sha256": "d52e9b236501685f5b0b45cb17da0b88d7e2180ebba89175dd9139bb89653f61"
+    },
+    {
+      "file": "086S_v3_S1_enrichment_51pathways_all.csv",
+      "bytes": 925780,
+      "sha256": "f0c74460095d99a8bb6bedec8a4d270b278b37d8c13b58a3f3da4c4f7d197a90"
+    },
+    {
+      "file": "086S_v3_S2_tier1_pathway_priority.csv",
+      "bytes": 8206,
+      "sha256": "1a7f8d0b5ee27007048d3bd398fef3da16ef2ec84ffb42777d7d48d87972b39f"
+    },
+    {
+      "file": "086S_v3_ledger_genes.csv",
+      "bytes": 7902,
+      "sha256": "66252d5b02d1ae6c6b7a3309b6a59b629ded74d1d186f8085e8f4d3042ea9d00"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "086S_v4_trait_qc_audit.csv",
+      "bytes": 3357,
+      "sha256": "6070dd8d1fa9384b3b879ed2c3388bd478f6c3f0100fae4b19227afde5b620ba"
+    },
+    {
+      "file": "086S_v4_pathway_priority_recompute.csv",
+      "bytes": 13501,
+      "sha256": "240fa7e03a4dee1fc3138bd7ce9962ee598330080ffc3fc2ad2ae4782715784f"
+    },
+    {
+      "file": "086S_v4_ledger_genes_audit.csv",
+      "bytes": 7883,
+      "sha256": "bc7f670919fa388dcdc0cf08452b1a6abc5bcfc6fd323ddf046c45a0f9a0cd10"
+    }
+  ],
+  "gates": {
+    "Gate_086S_TraitQC": "PASS",
+    "Gate_086S_Quarantine_Lock": "PASS (quarantined=['FTD'], missing=4)",
+    "Gate_086S_51Pathway_Recompute": "PASS",
+    "Gate_086S_BAR_INCREMENT_0": "PASS"
+  },
+  "summary_metrics": {
+    "n_traits_total": 37,
+    "qc_counts": {
+      "PASS": 32,
+      "MISSING": 4,
+      "QUARANTINED": 1
+    },
+    "tier_counts": {
+      "Tier1_CorePsy": 16,
+      "Tier3_Subtype": 14,
+      "Tier2_Benchmark": 6,
+      "Tier3_DuplicateAudit": 1
+    },
+    "n_tier1_pass": 12,
+    "quarantined_traits": [
+      "FTD"
+    ],
+    "missing_traits_bot_MISS": [
+      "ADHD",
+      "AUD",
+      "CUD",
+      "OUD"
+    ],
+    "n_pathways_evaluated": 51,
+    "n_pathways_acat_fdr05": 3,
+    "n_pathways_mean_PIP_ge_080": 4,
+    "n_ledger_genes": 31,
+    "top3_pathways_by_PIP": [
+      "REACTOME_TELOMERE_ALL",
+      "KEGG_LTP_ALL",
+      "GOBP_NAD_TRANSPORT_ALL"
+    ],
+    "z_col_used": "lifted_mean_Z",
+    "p_col_used": "p_two_sided"
+  }
+}

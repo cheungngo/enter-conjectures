@@ -735,4 +735,38 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+    # DRIFT-27: Suite 086S vNext (086S v4.0 - 086SvE v8.0, ENTER-SIS 4.4) portability, RFC-8259 JSON & SHA-256 manifest hardening (v32.0.0)
+    p_086s_man = repo / "results" / "086S" / "SHA256_MANIFEST_086S.json"
+    if p_086s_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-27",
+                severity="MODERATE",
+                category="PORTABILITY_STRICT_JSON_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 086S (086S v4.0, 086SvB v6.0, 086SvC v7.0, 086SvD v4.0, 086SvE v8.0, Programme_086S_5Studies.ipynb, test_suite_086s.py)",
+                source_artifact="results/086S/SHA256_MANIFEST_086S.json",
+                reported_value="Raw Study_086S_vNext scripts, notebook cells, and tests hardcoded /tmp/086s_drive_cache and /tmp/086s_upgrade paths, executed OUT_DIR.mkdir() at module import time, omitted allow_nan=False in enter_sis44_runtime.py and build_086s_notebook.py, used digit-prefixed non-importable filenames, and shipped without a unified SHA-256 manifest.",
+                verified_value="Fixed in v32.0.0 (Fixes S086-1..S086-6): packaged 9 clean modules under src/enter_conjectures/suite_086s/ with env-configurable defaults and zero /tmp/ paths, removed import-time mkdir side effects, enforced strict RFC-8259 allow_nan=False with NaN/Inf sanitization, generated dual-schema SHA256_MANIFEST_086S.json (32 files, 6 figures), scrubbed Programme_086S_5Studies.ipynb (7 AST-valid code cells), added studies/086S_run_suite.py CLI and 12 dual-mode tests.",
+                resolution_in_grader="Grader v2.17.0 extracts and scores all 5 Suite 086S vNext arms (086S v4.0 - 086SvE v8.0) across 652 total studies (33 suites) with two-axis scoring, strict RFC-8259 JSON enforcement, and dual-schema SHA-256 manifest verification (32 files, 6 figures).",
+            )
+        )
+
+
+    # DRIFT-28: Suite 103B (v5.0, 103BvA, 103BvD-103BvI, ENTER-SIS 4.4) portability, missing 103BvH script, allow_nan, manifest & honest STAGED_COLAB grading (v33.0.0)
+    p_103b_man = repo / "results" / "103B" / "SHA256_MANIFEST_103B.json"
+    if p_103b_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-28",
+                severity="MODERATE",
+                category="STAGED_PREFLIGHT_HONESTY_PORTABILITY_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 103B (103BvA, 103BvD-103BvI, Programme_103B_7Studies.ipynb, test_suite_103b.py)",
+                source_artifact="results/103B/SHA256_MANIFEST_103B.json",
+                reported_value="Raw Programme_103B_Upgraded_Results_v5.0.zip shipped 7 preflight study summaries with status=PREFLIGHT_READY_FOR_COLAB_EXECUTION and outputs_present=[], omitted study_103BvH_upgraded.py from suite_103b/, omitted allow_nan=False on 3 json.dump calls in study_103BvF_upgraded.py, retained hardcoded /content/drive paths across 5 scripts and 6 notebook cells, had bare asserts in notebook Cell 21, and used a single-schema list-only SHA-256 manifest.",
+                verified_value="Fixed in v33.0.0 (Fixes B103-1..B103-6): packaged 10 AST-valid modules in src/enter_conjectures/suite_103b/ (including preflight specification wrapper study_103BvH_upgraded.py), scrubbed all /content/drive paths, enforced allow_nan=False on all json.dump calls, scrubbed bare asserts in Programme_103B_7Studies.ipynb, built dual-schema ENTER-SHA256-MANIFEST/2.0 sealing all 9 artifacts, added studies/103B_run_suite.py CLI and 10 dual-mode tests.",
+                resolution_in_grader="Grader v2.18.0 extracts all 7 Suite 103B studies across 659 total studies (34 suites) and grades all 7 honestly as STAGED_COLAB / S5_STAGED_ONLY / Finding Tier M (zero grade inflation) until empirical Colab CSV/TXT tables are serialized into results/103B/.",
+            )
+        )
+
     return issues

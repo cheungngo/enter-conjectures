@@ -1,0 +1,100 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "enter_core_version": "2.1.0",
+  "arm_id": "086SvC_v7_Unified_NVU_Spatial_CGR",
+  "version": "7.0-EnterGenomics",
+  "run_utc": "2026-12-21T11:35:20Z",
+  "python_version": "3.11.2",
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT": 0,
+    "bot_MISS_neq_zero": true
+  },
+  "elapsed_sec": 0.0397,
+  "inputs": [
+    {
+      "file": "086SvC_v6_anchor_dual_ledger.csv",
+      "bytes": 5017,
+      "sha256": "e477c90b487ea61dfeb5da63412577b7e12de40abdf051f9cee17a5fe883ff27"
+    },
+    {
+      "file": "086SvC_v6_bryois_celltype_eqtls.csv",
+      "bytes": 14454,
+      "sha256": "242290ab1b84ba0258b73630b844a66158b7fc5b88332327ca507ed7051bbbd5"
+    },
+    {
+      "file": "086SvC_v6_bryois_specificity_summary.csv",
+      "bytes": 2287,
+      "sha256": "29494aa31e38827784a56dac6bcd876ad3c6f4aadccbe539c3d70651fb9ea6ab"
+    },
+    {
+      "file": "086SvC_v6_anchor_de.csv",
+      "bytes": 26153,
+      "sha256": "c90b75e973d00d785605571cf2c964d95c0681fe93882d8403b1f56e72615a84"
+    },
+    {
+      "file": "086SvC_v6_pathway_enrichment_vif_families.csv",
+      "bytes": 66984,
+      "sha256": "331b288489de517cda322ac75acfc3ba143803dacdd1f4ed2f823690be073c85"
+    },
+    {
+      "file": "086SvC_v6_split_gates.csv",
+      "bytes": 675,
+      "sha256": "b2e91e5d7fe9bb72d59c511c8d4e78c315e58b523a152bb7da0267c391200b82"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "086SvC_v7_pathway_vif_audited.csv",
+      "bytes": 73329,
+      "sha256": "69af4659dc69f18ea322a8b5aa0ca080b2204fbacc20ecabb5324ce1fead10a4"
+    },
+    {
+      "file": "086SvC_v7_bryois_celltype_audited.csv",
+      "bytes": 14915,
+      "sha256": "78547542c62c3f69e45e8082e082db9a39c87f618dbb1de510e45f13c78a9a02"
+    },
+    {
+      "file": "086SvC_v7_anchor_de_meta.csv",
+      "bytes": 1262,
+      "sha256": "e75c1a5587c87ea1fda05f62dfb0f254189e2daab86b455f3640fcaa9ab46a7d"
+    },
+    {
+      "file": "086SvC_v7_split_gates_audited.csv",
+      "bytes": 704,
+      "sha256": "ab98385052860443ff4bc5c60d2648c60db65891717263019dd1d7e2f2a1e8a7"
+    }
+  ],
+  "gates": {
+    "Gate_1_TrackA_CD40_NVU": "VALID_EMPIRICAL | SUPPORTED",
+    "Gate_2A_TrackB_Laminar_Baseline": "VALID_EMPIRICAL | SUPPORTED",
+    "Gate_2B_TrackB_Disease_Spatial": "VALID_EMPIRICAL | NOT_SUPPORTED",
+    "Gate_3_TrackC_CGRv2_Perturb": "EXPLORATORY_ONLY | INCONCLUSIVE",
+    "Gate_4_TrackD_MAPK3_AP": "VALID_EMPIRICAL | SUPPORTED"
+  },
+  "summary_metrics": {
+    "n_anchors_dual_ledger": 19,
+    "n_bryois_eqtl_rows": 85,
+    "n_bryois_anchors_detected": 17,
+    "n_bryois_strong_iv_f10": 54,
+    "n_anchor_de_rows": 203,
+    "n_anchors_de_acat_fdr05": 3,
+    "n_vif_pathway_rows": 176,
+    "n_vif_fdr05_v7": 2,
+    "mapk3_celltype_z": {
+      "Endothelial.cells": -2.747,
+      "Excitatory.neurons": -4.225,
+      "Inhibitory.neurons": 4.429
+    },
+    "cd40_bryois_celltypes": [
+      "Pericytes",
+      "Astrocytes",
+      "Microglia",
+      "Endothelial.cells"
+    ],
+    "n_gates_supported": 3,
+    "n_gates_not_supported": 1,
+    "n_gates_inconclusive": 1
+  }
+}

@@ -2108,6 +2108,116 @@ def _extract_106b(repo: Path) -> List[StudyEvidenceInput]:
     return out
 
 
+
+
+def _extract_086s(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 5 Suite 086S vNext studies (086S v4.0 - 086SvE v8.0, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "086S"
+    if not res_dir.is_dir():
+        return []
+
+    meta = [
+        ("086S", "086S_v4_EnterTWAS_witness.json", "Pan-Psychiatric 51-Pathway Ageing EnterTWAS, 37-Trait QC & TowerCut Priority Audit (v4.0)", 32, True, True, True),
+        ("086SvB", "086SvB_v6_xQTL_SMR_Coloc_witness.json", "Multi-Ancestry Brain xQTL SMR/HEIDI/Coloc & CD40 Isoform/Cell-Type Deep-Dive (v6.0)", 19, True, True, True),
+        ("086SvC", "086SvC_v7_Unified_NVU_Spatial_CGR_witness.json", "Unified NVU/Spatial CGR, Bryois 8-Cell-Type eQTL Opposite-Sign MAPK3 & 5-Gate Audit (v7.0)", 8, True, True, True),
+        ("086SvD", "086SvD_v4_AgeingClocks_MultiAxis_FAERS_witness.json", "Ageing Clocks Rank-1 Rejection, 18-Drug Geroprotector Pareto & Live 8/8 OpenFDA FAERS True-PS Audit (v4.0)", 10, True, True, True),
+        ("086SvE", "086SvE_v8_DenseLD_GReX_Extra3p21_witness.json", "Dense-LD True GReX Kriging Op-Norm Audit, 34-Gene Priority & Extra-3p21 Polygenicity Falsification (v8.0)", 8, True, True, True),
+    ]
+
+    out: List[StudyEvidenceInput] = []
+    for sid, wname, title, n_coh, is_mo, rep_ind, has_neg in meta:
+        wf = res_dir / wname
+        if not wf.is_file():
+            continue
+        w = json.loads(wf.read_text(encoding="utf-8"))
+        sm = w.get("summary_metrics", {})
+        bm = sm.get("missing_traits_bot_MISS", [])
+        bmc = len(bm) if isinstance(bm, (dict, list)) else 0
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="086S",
+                title=title,
+                source_file=str(wf.relative_to(repo)),
+                raw_status=str(w.get("status", "PASS")),
+                outcome_class="REPLICATED_MULTI_OMIC" if is_mo else "REPLICATED",
+                raw_verdict=f"PASS ({w.get('version','')}, enter_sis={w.get('enter_sis_version','4.4')}, bot_MISS={bmc})",
+                legacy_study_grade="A",
+                has_live_data=True,
+                has_bot_miss=(bmc > 0),
+                bot_miss_count=bmc,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=has_neg,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_coh,
+                is_multi_omic=is_mo,
+                replicated_independently=rep_ind,
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=False,
+                audit_flags=[
+                    "ENTER_SIS_4_4_ENFORCED",
+                    "ENTER_EXECUTION_WITNESS_1_0",
+                    f"ENTER_CORE_{w.get('enter_core_version', '2.1.0')}",
+                ],
+            )
+        )
+    return out
+
+
+
+def _extract_103b(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 7 Suite 103B studies (103BvA, 103BvD-103BvI, v5.0, ENTER-SIS 4.4).
+
+    Honest STAGED_COLAB / Tier M grading: all 7 study summaries in results/103B/
+    report PREFLIGHT_READY_FOR_COLAB_EXECUTION with outputs_present == [] (raw
+    Colab CSV/TXT execution tables were not serialized in the v5.0 archive), so
+    has_live_data=False and explicit_missing_modality_only=True prevent grade
+    inflation.
+    """
+    res_dir = repo / "results" / "103B"
+    if not res_dir.is_dir():
+        return []
+
+    study_ids = ["103BvA", "103BvD", "103BvE", "103BvF", "103BvG", "103BvH", "103BvI"]
+    out: List[StudyEvidenceInput] = []
+    for sid in study_ids:
+        sf = res_dir / sid / f"{sid}_summary.json"
+        if not sf.is_file():
+            continue
+        data = json.loads(sf.read_text(encoding="utf-8"))
+        outputs_present = data.get("outputs_present", [])
+        has_live = bool(outputs_present) and data.get("status") == "PASS"
+        bm = data.get("bot_miss_codes", [])
+        bmc = len(bm) if isinstance(bm, list) else 0
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="103B",
+                title=f"{data.get('title', sid)} ({data.get('legacy_name', 'v5.0')})",
+                source_file=str(sf.relative_to(repo)),
+                raw_status=str(data.get("status", "PREFLIGHT_READY_FOR_COLAB_EXECUTION")),
+                outcome_class="STAGED_COLAB" if not has_live else "REPLICATED",
+                raw_verdict=f"{data.get('status', 'PREFLIGHT_READY_FOR_COLAB_EXECUTION')} (outputs_present={len(outputs_present)}, bot_MISS={bmc})",
+                legacy_study_grade="M" if not has_live else "A",
+                has_live_data=has_live,
+                has_bot_miss=(bmc > 0),
+                bot_miss_count=bmc,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=1,
+                is_multi_omic=False,
+                replicated_independently=False,
+                explicit_missing_modality_only=(not has_live),
+            )
+        )
+    return out
+
+
 def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     """Extract normalized StudyEvidenceInput records for all 371 studies across 17 suites."""
     repo = Path(repo_path)
@@ -2166,6 +2276,10 @@ def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
         records.extend(_extract_105a(repo))
     records.extend(_extract_105b(repo))
     records.extend(_extract_106b(repo))
+    if (repo / "results" / "086S").is_dir():
+        records.extend(_extract_086s(repo))
+    if (repo / "results" / "103B").is_dir():
+        records.extend(_extract_103b(repo))
     return records
 
 

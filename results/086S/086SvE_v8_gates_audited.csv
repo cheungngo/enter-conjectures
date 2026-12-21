@@ -1,0 +1,7 @@
+Gate,Criterion,Observed,Status
+Gate_1A_TagSNP_1000G_LD,v4 1000G Phase 3 Tag-SNP LD & eps_op_coupled <= 0.25,"audits=8, max_eps_coupled=1.0445, 1000G=True",PASS_1000G_HIGH_EPS
+Gate_1B_GReX_WtCov_LD,v5 True GReX W^T R_1000G W LD & adaptive-lambda eps_op <= 0.25,"audits=8, max_eps_coupled=0.4474, grex_ready=True",PASS_GREX_HIGH_EPS
+Gate_2_MultiAnc_SuSiE_Dual,v4 Tag-SNP + v5 Calibrated GReX Multi-Ancestry EB SuSiE (L=1 & L=3),"v4_runs=4, v5_grex_runs=4",PASS
+Gate_3_Conditional_LOGO,Conditional leave-block-out + dual-block split + LOGO jackknife,"pathways=6, LOGO_polygenic_pass=9",PASS
+Gate_4_DenseLD_CisColoc_v7,8-gene REST v2 cis-eQTL SMR + HEIDI + ABF/CLPP Coloc (H2_DENSE_LD_COLOC),"pairs=0, H2_COLOC=0, H1_LD_BLOCKED=0, diag=EQTL_FETCH_EMPTY",PENDING_EQTL_FETCH_EMPTY
+Gate_5_Unified_MultiOmic_CGRv2,>=3 dense-LD genes functionally prioritized + CGR v2 axis lock (BAR_INCREMENT=0),"Tier1=4, Tier1B=3, Tier2=12, total=34",PASS

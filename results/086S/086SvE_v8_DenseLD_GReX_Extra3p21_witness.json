@@ -1,0 +1,120 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "enter_core_version": "2.1.0",
+  "arm_id": "086SvE_v8_DenseLD_GReX_Extra3p21",
+  "version": "8.0-EnterGenomics",
+  "run_utc": "2026-12-21T11:35:27Z",
+  "python_version": "3.11.2",
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT": 0,
+    "bot_MISS_neq_zero": true
+  },
+  "elapsed_sec": 0.0157,
+  "inputs": [
+    {
+      "file": "086SvE_v7_M1_v4_vs_v7_kriging_delta.csv",
+      "bytes": 645,
+      "sha256": "9297fbb9ece6e2a338ec8cc2003487801e91f0025d4968ecf7e74253a58f6c71"
+    },
+    {
+      "file": "086SvE_v7_M5_unified_multiomic_priority_34genes.csv",
+      "bytes": 8205,
+      "sha256": "1fbd789daa69006e29ffde17cd2c41295f21d1c57e31e24fcfd9351db6800f05"
+    },
+    {
+      "file": "086SvE_v7_falsification_gates.csv",
+      "bytes": 932,
+      "sha256": "f20fb7fd3b66ba55707fbb0790c447a26df8866457f34567c4998b55429f9b61"
+    },
+    {
+      "file": "086SvEp2_v2_P1_matched_null_and_L2LO.csv",
+      "bytes": 3371,
+      "sha256": "64ed79879c29d1aef07eb85602818085453455fa6a91e56d0d87d3ee5a0a4833"
+    },
+    {
+      "file": "086SvEp2_v2_P3_cis_locus_all_genes_coloc.csv",
+      "bytes": 7420,
+      "sha256": "ab9745348482b5006d37ca4fa436d1ba4c8967e48aa5b3b87592ade849d92954"
+    },
+    {
+      "file": "086SvEp2_v2_P6_trs_direct_contrast_gate.csv",
+      "bytes": 403,
+      "sha256": "8238fb48403d6bd0ea34765a0047ab5c62512223c2be8f8a2768db07332d4ad2"
+    },
+    {
+      "file": "086SvEp2_v2_governance_ledger.json",
+      "bytes": 1061,
+      "sha256": "31ddf841bfcd1328a6e2a70af865361d9370010e247bfac2e6e1630a9ebaa6ed"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "086SvE_v8_kriging_reduction_audited.csv",
+      "bytes": 780,
+      "sha256": "b8d070bbb9a30a519082916a9c4f60b44130b6fe0e8c3e858563e2fa6d19b6e6"
+    },
+    {
+      "file": "086SvE_v8_34genes_priority_audited.csv",
+      "bytes": 8393,
+      "sha256": "85ae6f7267f9cafda8d33a57ba2eafa76960975c86003a6e31dde4e029c105d8"
+    },
+    {
+      "file": "086SvEp2_v3_P1_matched_null_audited.csv",
+      "bytes": 3563,
+      "sha256": "60fb9dc0295b0a8af25fdb0ab8b673a63fc34d73b11013716c11c16608f2d34c"
+    },
+    {
+      "file": "086SvEp2_v3_P3_cis_77genes_audited.csv",
+      "bytes": 7420,
+      "sha256": "ab9745348482b5006d37ca4fa436d1ba4c8967e48aa5b3b87592ade849d92954"
+    },
+    {
+      "file": "086SvE_v8_gates_audited.csv",
+      "bytes": 932,
+      "sha256": "f20fb7fd3b66ba55707fbb0790c447a26df8866457f34567c4998b55429f9b61"
+    }
+  ],
+  "gates": {
+    "Gate_086SvE_GReX_Kriging_Reduction": "PASS (max_eps 1.0445 -> 0.4474, -57.2%)",
+    "Gate_086SvE_34Gene_MultiOmic": "PASS (Tier1=['NEK4', 'SEMA3F', 'SPCS1', 'BAG6'], Tier1B=['GLYCTK', 'HLA-DMB', 'C4A'])",
+    "Gate_086SvE_CisColoc_RESTv2": "PENDING_EQTL_FETCH_EMPTY (preserved; zero fabrication)",
+    "Gate_086SvEp2_Extra3p21_Target": "NULL_AT_FDR05 (broad polygenicity falsified; EP300/GPX4/SOD2 locus-specific)",
+    "Gate_086SvEp2_P6_Direct_TRS": "Only case-control CLOZUK/TRS-vs-HC GWAS detected (sensitivity only; neutropenia excluded). Severity enrichment remains UNRESOLVED under BAR_INCREMENT=0."
+  },
+  "summary_metrics": {
+    "n_kriging_audits": 8,
+    "max_eps_coupled_v4_TagSNP": 1.0445,
+    "max_eps_coupled_v7_GReX": 0.4474,
+    "max_eps_reduction_pct": 57.16,
+    "mean_eps_reduction_pct": 24.71,
+    "n_dense_ld_genes": 34,
+    "priority_tier_counts": {
+      "TIER2_BRAIN_DE_SUPPORTED": 12,
+      "TIER4_LD_PASSENGER_OR_NULL": 9,
+      "TIER3_GENETIC_PLEIOTROPIC": 6,
+      "TIER1_MULTIEVIDENCE_CAUSAL": 4,
+      "TIER1B_NEAR_THRESHOLD_CAUSAL": 3
+    },
+    "tier1_causal_genes": [
+      "NEK4",
+      "SEMA3F",
+      "SPCS1",
+      "BAG6"
+    ],
+    "tier1b_near_threshold_genes": [
+      "GLYCTK",
+      "HLA-DMB",
+      "C4A"
+    ],
+    "n_extra3p21_p1_tests": 12,
+    "n_extra3p21_p1_fdr05": 3,
+    "n_extra3p21_p3_cis_genes": 77,
+    "extra3p21_anchors": [
+      "EP300",
+      "GPX4",
+      "SOD2"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "study_id": "103BvD",
+  "legacy_name": "Study 4 v3 -> v4",
+  "title": "4-Cohort AD Endotyping, LT/PDE4 Dissection, Cluster-Robust MixedLM & Leakage-Free 6-Gene LOCO",
+  "upgrades_v5": [
+    "Resolves MixedLM SingularMatrixWarning via boundary check + cluster-robust OLS fallback",
+    "Training-only within-fold gene scaling inside 6-gene LOCO classifier (zero transductive leakage)",
+    "Shared Drive cache for GPL570 & 4 GEO cohorts"
+  ],
+  "bot_miss_codes": [
+    "bot_MISS[MICROARRAY_BULK_NOT_SINGLE_CELL_RESOLUTION]"
+  ],
+  "expected_outputs": [
+    "results_h1_compact_6gene_loco_classifier.csv",
+    "study4_v3_ad_lt_endotype_master_summary.txt"
+  ],
+  "status": "PREFLIGHT_READY_FOR_COLAB_EXECUTION",
+  "outputs_present": []
+}

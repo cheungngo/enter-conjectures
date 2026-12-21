@@ -1,0 +1,24 @@
+# Programme EC-2026 v32.0.0 — Suite `086S` vNext Forensic Audit & Upgrade Ledger (`S086-1`–`S086-6`, `DRIFT-27`)
+
+- **Release**: `enter-conjectures v32.0.0` | **Grader**: `enter-conjectures-grader v2.17.0`
+- **Coverage**: **652 studies** across **33 suites** (**259** Core v1–v10 + **393** New v11–v32), **342** sub-study conjectures, **29** Atlas v9.0 targets, **27** drift audits (`DRIFT-01`–`DRIFT-27`)
+- **Governance**: `ENTER-SIS 4.4` (`PUBLIC_DATA_ONLY=true`, `BAR_INCREMENT=0`, `MISSING_AS_ZERO=false`, `allow_nan=False`, dual-mode zero-bare-assert `pytest`)
+
+## 1. Forensic Findings & Upgrades (`S086-1`–`S086-6`)
+
+| ID | Scope | Finding in Raw Archive | Remediation in `v32.0.0` |
+|---|---|---|---|
+| **S086-1** | `src/enter_conjectures/suite_086s/` | Hardcoded `/tmp/086s_drive_cache` & `/tmp/086s_upgrade/results` paths, import-time `OUT_DIR.mkdir()`, digit-prefixed module names, missing `allow_nan=False` in `enter_sis44_runtime.py` and `build_086s_notebook.py` | Packaged 9 clean importable modules (`arm_086s_v4.py`–`arm_086sve_v8.py`, `enter_sis44_runtime.py`, `generate_086s_figures.py`, `build_086s_notebook.py`, `__init__.py`), env-configurable paths, deferred `mkdir()`, strict RFC-8259 `allow_nan=False` with `_sanitize_json_rfc8259()` |
+| **S086-2** | `results/086S/` | Raw archive shipped 26 result files + 6 figures without a unified SHA-256 manifest | Installed all 26 result files (21 CSVs + 5 `ENTER-EXECUTION-WITNESS/1.0` JSONs) and 6 300-DPI PNG figures under `results/086S/` + generated dual-schema `SHA256_MANIFEST_086S.json` (`ENTER-SHA256-MANIFEST/2.0`, 32 files hashed) |
+| **S086-3** | `notebooks/Programme_086S_5Studies.ipynb`, `studies/086S_run_suite.py` | Notebook cells 4, 6, 8, 10, 12, 14 hardcoded `/tmp/086s_*` paths; no unified suite CLI | Scrubbed all `/tmp/` paths to env-configurable repo-relative defaults, AST-verified all 7 code cells, added `studies/086S_run_suite.py` (`verify`, `summary`, `run`) |
+| **S086-4** | `tests/test_suite_086s.py` | Original 10 tests targeted `/tmp/086s_upgrade` and lacked real SHA-256 manifest, CLI, notebook, and grader checks | Upgraded to 12 repo-relative zero-bare-assert dual-mode tests verifying all 5 arms, real on-disk SHA-256 of all 32 files, AST/portability, notebook, CLI, grader `v2.17.0`/`DRIFT-27`, and docs |
+| **S086-5** | `src/enter_conjectures_grader/` (`v2.17.0`) | Suite `086S` ungraded; `DRIFT-27` unrecorded | Added `_extract_086s()` (5 studies), `DRIFT-27` in `atlas_adjudicator.py`, updated `cli.py`, `__init__.py`, `pyproject.toml`, `integration/enter_ec.lock.json`, and ran live grading across 652 studies |
+| **S086-6** | `docs/`, `README.md` | Master summary and repository README needed `v32.0.0` / Suite `086S` integration | Installed `docs/Programme_086S_Master_Summary.md`, `docs/AUDIT_086S_v32.md`, and updated `README.md` with 0 broken relative links |
+
+## 2. Verified Live Empirical Highlights (`Suite 086S` — 5 Unified Arms)
+
+- **`086S` (`086S_v4_EnterTWAS`, v4.0)**: 37 traits (`32 PASS`, `4 MISSING` [`ADHD`, `AUD`, `CUD`, `OUD`] typed `bot_MISS_UNAVAILABLE`, `1 QUARANTINED` [`FTD`]), 51 ageing pathways (`3` ACAT FDR<0.05, `4` mean TowerCut PIP>=0.80: `REACTOME_TELOMERE_ALL` `0.9888`, `KEGG_LTP_ALL` `0.9882`, `GOBP_NAD_TRANSPORT_ALL` `0.9076`, `REACTOME_GLP1_ALL` `0.9036`), 31 ledger genes.
+- **`086SvB` (`086SvB_v6_xQTL_SMR_Coloc`, v6.0)**: 1,140 SMR/HEIDI/Coloc pairs (19 anchors), sole H2-promoted locus **`CD40`** (`H2_FINEMAPPED`, `PP.H4=0.9860` `ROSMAP:brain_naive`, `F=71.35`; `HyPrColoc` 3-trait `PPFC=0.83018` at `rs4239702`; `H2_FINEMAP_COLOC=0` locked), 30 `CD40` cell-type/isoform rows (`9` `PP.H4>=0.80`), 4 brain-cone ACAT FDR<0.05.
+- **`086SvC` (`086SvC_v7_Unified_NVU_Spatial_CGR`, v7.0)**: 85 Bryois 8-cell-type eQTL rows (17/19 anchors, 54 strong IVs $F\ge 10$), opposite-sign `MAPK3` (`Inh` +4.429 vs `ExN` -4.225, `Endo` -2.747), 203 anchor DE rows (3 ACAT FDR<0.05), 176 VIF pathways (2 FDR<0.05), honest 5-gate split (`3 SUPPORTED`, `1 NOT_SUPPORTED`, `1 EXPLORATORY`).
+- **`086SvD` (`086SvD_v4_AgeingClocks_MultiAxis_FAERS`, v4.0)**: 130 psychiatric × ageing pairs (`10` $p<0.05$, `0` BH-FDR<0.05), Rank-1 rejected (`var_frac=0.3142` psy / `0.2690` combined, $p=0.00332$), 18 geroprotectors → 4 Pareto-optimal (`lithium`, `memantine`, `minocycline`, `parthenolide`), 3 mTOR high-backfire (`sirolimus`, `everolimus`, `torin-1`), **8/8 live OpenFDA FAERS True-PS `LIVE_OK` (`n=207` True-PS reports)**.
+- **`086SvE` (`086SvE_v8_DenseLD_GReX_Extra3p21`, v8.0)**: 8 Kriging audits — true GReX $W^T R_{1000G} W$ cuts max coupled $\varepsilon_{\text{op}}$ `1.0445 -> 0.4474` (`-57.16%`, mean `-24.71%`); 34 dense-LD genes (`4 TIER1_MULTIEVIDENCE_CAUSAL`: `NEK4`, `SEMA3F`, `SPCS1`, `BAG6`; `3 TIER1B`: `GLYCTK`, `HLA-DMB`, `C4A`); 77 extra-`3p21` cis-genes, broad extra-`3p21` polygenicity falsified (`NULL_AT_FDR05`), `Gate_4` & `Gate_P6` locked.
