@@ -1,0 +1,75 @@
+{
+  "study_id": "111DvW",
+  "title": "Leakage-free nested cross-validation and locked external validation",
+  "execution_status": "RESULT_VALIDATED",
+  "audit03_leakage_guard": "ALL gene means/SDs, module scoring, StandardScaler, and C-grid tuning strictly fit inside training folds",
+  "nested_5x5_cv": {
+    "GSE53987_PFC": {
+      "n_samples": 34,
+      "n_donors": 34,
+      "COV_only_auroc": 0.49122807,
+      "MR18_auroc": 0.80350877,
+      "MR18_plus_COV_auroc": 0.78245614,
+      "delta_auroc_over_COV": 0.29122807,
+      "random_module_mean_auroc": 0.7251462,
+      "delta_auroc_over_random": 0.07836257,
+      "zero_presplit_leakage_certified": true
+    },
+    "GSE17612_BA10": {
+      "n_samples": 51,
+      "n_donors": 51,
+      "COV_only_auroc": 0.61801242,
+      "MR18_auroc": 0.72515528,
+      "MR18_plus_COV_auroc": 0.67080745,
+      "delta_auroc_over_COV": 0.05279503,
+      "random_module_mean_auroc": 0.48913043,
+      "delta_auroc_over_random": 0.23602484,
+      "zero_presplit_leakage_certified": true
+    },
+    "GSE21138_BA46": {
+      "n_samples": 59,
+      "n_donors": 59,
+      "COV_only_auroc": 0.44367816,
+      "MR18_auroc": 0.51724138,
+      "MR18_plus_COV_auroc": 0.55402299,
+      "delta_auroc_over_COV": 0.11034483,
+      "random_module_mean_auroc": 0.57624521,
+      "delta_auroc_over_random": -0.05900383,
+      "zero_presplit_leakage_certified": true
+    }
+  },
+  "locked_external_validation": {
+    "GSE53987_to_GSE17612": {
+      "MR18_rank_auroc": 0.44565217,
+      "MR18_train_zscore_auroc": 0.54503106,
+      "random_module_rank_mean_auroc": 0.51863354,
+      "delta_over_random_rank": -0.07298137,
+      "n_train": 34,
+      "n_test": 51
+    },
+    "GSE21138_to_GSE87194": {
+      "MR18_rank_auroc": 0.45706371,
+      "MR18_train_zscore_auroc": 0.39612188,
+      "random_module_rank_mean_auroc": 0.54293629,
+      "delta_over_random_rank": -0.08587258,
+      "n_train": 59,
+      "n_test": 38
+    },
+    "GSE17612_to_GSE21138": {
+      "MR18_rank_auroc": 0.49770115,
+      "MR18_train_zscore_auroc": 0.52298851,
+      "random_module_rank_mean_auroc": 0.56398467,
+      "delta_over_random_rank": -0.06628352,
+      "n_train": 51,
+      "n_test": 59
+    },
+    "GSE243841_to_GSE165604_Blood": {
+      "MR18_rank_auroc": 0.47953216,
+      "MR18_train_zscore_auroc": 0.51461988,
+      "random_module_rank_mean_auroc": 0.43762183,
+      "delta_over_random_rank": 0.04191033,
+      "n_train": 181,
+      "n_test": 37
+    }
+  }
+}

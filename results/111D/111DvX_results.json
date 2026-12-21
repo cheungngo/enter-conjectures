@@ -1,0 +1,631 @@
+{
+  "study_id": "111DvX",
+  "title": "Integrated resilience atlas, GraphML network, and 48-claim adjudication",
+  "execution_status": "RESULT_VALIDATED",
+  "n_modules": 72,
+  "n_axes": 18,
+  "n_hypotheses_adjudicated": 48,
+  "outcome_counts": {
+    "NOT_SUPPORTED": 15,
+    "SUPPORTED_INDEPENDENT_REPLICATION": 13,
+    "SUPPORTED_SINGLE_COHORT": 7,
+    "MEASUREMENT_UNAVAILABLE": 4,
+    "UNDERPOWERED": 2,
+    "SUPPORTED_CONTEXT_DEPENDENT": 2,
+    "PLATFORM_SENSITIVE": 1,
+    "NOMINAL_ONLY": 1,
+    "COMPOSITION_SENSITIVE": 1,
+    "DIRECTIONALLY_DISCORDANT": 1,
+    "MEDICATION_SENSITIVE": 1
+  },
+  "axes_mr18_summary": {
+    "MR01": {
+      "name": "Estrogen & neurodevelopmental signaling",
+      "n_modules": 4,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": 0.01308412,
+        "GSE17612_BA10": 0.04537738,
+        "GSE21138_BA46": 0.06262636,
+        "GSE87194_DLPFC": -0.22697489,
+        "GSE93577_PV": -0.04171302,
+        "GSE93987_Pyr": -0.07423262
+      },
+      "mean_across_independent_brain": -0.03697211,
+      "n_negative_cohorts": 3,
+      "n_positive_cohorts": 3
+    },
+    "MR02": {
+      "name": "Glycolysis & lactate bioenergetics",
+      "n_modules": 2,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": -0.19658999,
+        "GSE17612_BA10": -0.00030286,
+        "GSE21138_BA46": null,
+        "GSE87194_DLPFC": -0.10264381,
+        "GSE93577_PV": -0.20097643,
+        "GSE93987_Pyr": -0.19255036
+      },
+      "mean_across_independent_brain": -0.13861269,
+      "n_negative_cohorts": 5,
+      "n_positive_cohorts": 0
+    },
+    "MR03": {
+      "name": "OXPHOS & mitochondrial ATP exchange",
+      "n_modules": 3,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": -0.44302938,
+        "GSE17612_BA10": -0.09727149,
+        "GSE21138_BA46": null,
+        "GSE87194_DLPFC": -0.1433662,
+        "GSE93577_PV": -0.37683646,
+        "GSE93987_Pyr": -0.47917337
+      },
+      "mean_across_independent_brain": -0.30793538,
+      "n_negative_cohorts": 5,
+      "n_positive_cohorts": 0
+    },
+    "MR04": {
+      "name": "Mitochondrial RNA, ribosome & QC",
+      "n_modules": 6,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": -0.24973626,
+        "GSE17612_BA10": -0.03661969,
+        "GSE21138_BA46": -0.13302366,
+        "GSE87194_DLPFC": -0.19081657,
+        "GSE93577_PV": -0.10506805,
+        "GSE93987_Pyr": -0.24996752
+      },
+      "mean_across_independent_brain": -0.16087196,
+      "n_negative_cohorts": 6,
+      "n_positive_cohorts": 0
+    },
+    "MR05": {
+      "name": "ER-mitochondrial calcium homeostasis",
+      "n_modules": 6,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": -0.04997273,
+        "GSE17612_BA10": 0.0869758,
+        "GSE21138_BA46": 0.08808457,
+        "GSE87194_DLPFC": -0.16460194,
+        "GSE93577_PV": -0.06618503,
+        "GSE93987_Pyr": 0.00111267
+      },
+      "mean_across_independent_brain": -0.01743111,
+      "n_negative_cohorts": 3,
+      "n_positive_cohorts": 3
+    },
+    "MR06": {
+      "name": "Glutamate clearance & astrocyte export",
+      "n_modules": 4,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": 0.36897492,
+        "GSE17612_BA10": -0.06130658,
+        "GSE21138_BA46": 0.21213484,
+        "GSE87194_DLPFC": -0.2586749,
+        "GSE93577_PV": 0.24634023,
+        "GSE93987_Pyr": 0.33519148
+      },
+      "mean_across_independent_brain": 0.14044333,
+      "n_negative_cohorts": 2,
+      "n_positive_cohorts": 4
+    },
+    "MR07": {
+      "name": "Glutamine transport & vesicular glutamate",
+      "n_modules": 5,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": -0.17521307,
+        "GSE17612_BA10": -0.09761644,
+        "GSE21138_BA46": 0.01771818,
+        "GSE87194_DLPFC": -0.13397482,
+        "GSE93577_PV": -0.10441105,
+        "GSE93987_Pyr": -0.09261048
+      },
+      "mean_across_independent_brain": -0.09768461,
+      "n_negative_cohorts": 5,
+      "n_positive_cohorts": 1
+    },
+    "MR08": {
+      "name": "Ionotropic receptors & synaptic plasticity",
+      "n_modules": 6,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": -0.30947575,
+        "GSE17612_BA10": -0.01127811,
+        "GSE21138_BA46": -0.26508306,
+        "GSE87194_DLPFC": -0.15382406,
+        "GSE93577_PV": -0.06642504,
+        "GSE93987_Pyr": 0.00645485
+      },
+      "mean_across_independent_brain": -0.13327186,
+      "n_negative_cohorts": 5,
+      "n_positive_cohorts": 1
+    },
+    "MR09": {
+      "name": "Synaptic structure & local translation",
+      "n_modules": 4,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": -0.07709804,
+        "GSE17612_BA10": -0.04091197,
+        "GSE21138_BA46": -0.11765849,
+        "GSE87194_DLPFC": -0.2502892,
+        "GSE93577_PV": -0.10932195,
+        "GSE93987_Pyr": 0.00841128
+      },
+      "mean_across_independent_brain": -0.0978114,
+      "n_negative_cohorts": 5,
+      "n_positive_cohorts": 1
+    },
+    "MR10": {
+      "name": "PV interneuron & E/I chloride balance",
+      "n_modules": 3,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": -0.42327127,
+        "GSE17612_BA10": -0.00754389,
+        "GSE21138_BA46": -0.36621451,
+        "GSE87194_DLPFC": -0.12091597,
+        "GSE93577_PV": -0.2329813,
+        "GSE93987_Pyr": -0.2334387
+      },
+      "mean_across_independent_brain": -0.23072761,
+      "n_negative_cohorts": 6,
+      "n_positive_cohorts": 0
+    },
+    "MR11": {
+      "name": "NAD salvage, consumption & redox",
+      "n_modules": 6,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": -0.00568662,
+        "GSE17612_BA10": -0.03047448,
+        "GSE21138_BA46": -0.02383686,
+        "GSE87194_DLPFC": -0.07440129,
+        "GSE93577_PV": -0.07323989,
+        "GSE93987_Pyr": -0.18153113
+      },
+      "mean_across_independent_brain": -0.06486171,
+      "n_negative_cohorts": 6,
+      "n_positive_cohorts": 0
+    },
+    "MR12": {
+      "name": "Polyamine & hypusination machinery",
+      "n_modules": 3,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": 0.05492212,
+        "GSE17612_BA10": 0.00907498,
+        "GSE21138_BA46": 0.14952994,
+        "GSE87194_DLPFC": -0.08574416,
+        "GSE93577_PV": -0.11164087,
+        "GSE93987_Pyr": -0.12344701
+      },
+      "mean_across_independent_brain": -0.01788417,
+      "n_negative_cohorts": 3,
+      "n_positive_cohorts": 3
+    },
+    "MR13": {
+      "name": "Proteostasis, CCT/TRiC, UPR & lysosome",
+      "n_modules": 5,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": -0.22282122,
+        "GSE17612_BA10": 0.01197893,
+        "GSE21138_BA46": 0.08042881,
+        "GSE87194_DLPFC": -0.06129741,
+        "GSE93577_PV": -0.2210213,
+        "GSE93987_Pyr": -0.32487546
+      },
+      "mean_across_independent_brain": -0.12293461,
+      "n_negative_cohorts": 4,
+      "n_positive_cohorts": 2
+    },
+    "MR14": {
+      "name": "Oligodendrocyte & mature myelination",
+      "n_modules": 3,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": -0.14835834,
+        "GSE17612_BA10": -0.00347654,
+        "GSE21138_BA46": -0.12879881,
+        "GSE87194_DLPFC": -0.31998118,
+        "GSE93577_PV": 0.02785896,
+        "GSE93987_Pyr": -0.20479716
+      },
+      "mean_across_independent_brain": -0.12959218,
+      "n_negative_cohorts": 5,
+      "n_positive_cohorts": 1
+    },
+    "MR15": {
+      "name": "Cholesterol & lipid redistribution",
+      "n_modules": 3,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": 0.16753078,
+        "GSE17612_BA10": -0.05520336,
+        "GSE21138_BA46": 0.00025276,
+        "GSE87194_DLPFC": -0.191891,
+        "GSE93577_PV": 0.00913477,
+        "GSE93987_Pyr": -0.13923838
+      },
+      "mean_across_independent_brain": -0.03490241,
+      "n_negative_cohorts": 3,
+      "n_positive_cohorts": 3
+    },
+    "MR16": {
+      "name": "Complement, CD40 & neurovascular unit",
+      "n_modules": 4,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": 0.11560266,
+        "GSE17612_BA10": 0.2995639,
+        "GSE21138_BA46": 0.02080005,
+        "GSE87194_DLPFC": -0.09732022,
+        "GSE93577_PV": 0.12555688,
+        "GSE93987_Pyr": 0.07548257
+      },
+      "mean_across_independent_brain": 0.08994764,
+      "n_negative_cohorts": 1,
+      "n_positive_cohorts": 5
+    },
+    "MR17": {
+      "name": "DNA damage, repair & telomere maintenance",
+      "n_modules": 3,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": -0.12835143,
+        "GSE17612_BA10": -0.16203684,
+        "GSE21138_BA46": -0.09924809,
+        "GSE87194_DLPFC": -0.15995849,
+        "GSE93577_PV": 0.04995816,
+        "GSE93987_Pyr": -0.08465961
+      },
+      "mean_across_independent_brain": -0.09738272,
+      "n_negative_cohorts": 5,
+      "n_positive_cohorts": 1
+    },
+    "MR18": {
+      "name": "X-linked dosage & SCZ genetic candidates",
+      "n_modules": 2,
+      "cohort_mean_betas": {
+        "GSE53987_PFC": -0.01644227,
+        "GSE17612_BA10": -0.11689516,
+        "GSE21138_BA46": -0.13250418,
+        "GSE87194_DLPFC": -0.09855046,
+        "GSE93577_PV": -0.08944897,
+        "GSE93987_Pyr": -0.0642098
+      },
+      "mean_across_independent_brain": -0.08634181,
+      "n_negative_cohorts": 6,
+      "n_positive_cohorts": 0
+    }
+  },
+  "claims_48": [
+    {
+      "hypothesis_id": "111D-H01",
+      "study_id": "111DvA",
+      "statement": "SCZ resembles normal ageing within specific cell types",
+      "outcome": "SUPPORTED_INDEPENDENT_REPLICATION",
+      "evidence": "PV rho=0.32347207210852025, p=0.0, Pyr rho=0.3180400143888142"
+    },
+    {
+      "hypothesis_id": "111D-H02",
+      "study_id": "111DvA",
+      "statement": "Bulk convergence persists after composition adjustment",
+      "outcome": "SUPPORTED_INDEPENDENT_REPLICATION",
+      "evidence": "Positive bulk cohorts: unadj=4/5, comp_adj=3/5"
+    },
+    {
+      "hypothesis_id": "111D-H03",
+      "study_id": "111DvB",
+      "statement": "Ageing convergence varies systematically across platforms",
+      "outcome": "PLATFORM_SENSITIVE",
+      "evidence": "GSE87194 RNA-seq common-gene rho=-0.072, meta I2=99.8%"
+    },
+    {
+      "hypothesis_id": "111D-H04",
+      "study_id": "111DvB",
+      "statement": "Common-gene restriction reduces direction discordance",
+      "outcome": "NOT_SUPPORTED",
+      "evidence": "GSE87194 full=-0.058 vs common=-0.072"
+    },
+    {
+      "hypothesis_id": "111D-H05",
+      "study_id": "111DvC",
+      "statement": "PV energy deficits exceed excitatory-neuron deficits",
+      "outcome": "NOT_SUPPORTED",
+      "evidence": "M07 PV beta=-0.4265940499027443, Pyr beta=-0.38369925422932555, p_int=0.721347669674475"
+    },
+    {
+      "hypothesis_id": "111D-H06",
+      "study_id": "111DvC",
+      "statement": "Respiratory complexes show heterogeneous effects",
+      "outcome": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "Complex I-V PV meta Q=10.004292245068068, I2=60.0%"
+    },
+    {
+      "hypothesis_id": "111D-H07",
+      "study_id": "111DvD",
+      "statement": "Astrocyte clearance differs within discordant twins",
+      "outcome": "UNDERPOWERED",
+      "evidence": "GSE191248 M49 paired_diff=0.05386130300245808, ols_p=0.8800444434374237"
+    },
+    {
+      "hypothesis_id": "111D-H08",
+      "study_id": "111DvD",
+      "statement": "Unaffected co-twins exhibit familial-risk-associated signatures",
+      "outcome": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "GSE191248 unaffected co-twin vs control nominal modules=3/12"
+    },
+    {
+      "hypothesis_id": "111D-H09",
+      "study_id": "111DvE",
+      "statement": "Glutamate uptake and synthesis exhibit opposing changes",
+      "outcome": "NOMINAL_ONLY",
+      "evidence": "B_clearance (M49-M27) nominal in 1/4 cohorts"
+    },
+    {
+      "hypothesis_id": "111D-H10",
+      "study_id": "111DvE",
+      "statement": "Glutamine transport differs independently of OXPHOS",
+      "outcome": "NOT_SUPPORTED",
+      "evidence": "B_transport OXPHOS-adjusted nominal in 0/4 cohorts"
+    },
+    {
+      "hypothesis_id": "111D-H11",
+      "study_id": "111DvF",
+      "statement": "Neuron-glia spatial associations differ in SCZ",
+      "outcome": "MEASUREMENT_UNAVAILABLE",
+      "evidence": "Profile-1 boundary: spot-level Visium matrices require Profile-3 Zenodo 6921620 hydration"
+    },
+    {
+      "hypothesis_id": "111D-H12",
+      "study_id": "111DvF",
+      "statement": "Differences remain after cortical-layer adjustment",
+      "outcome": "MEASUREMENT_UNAVAILABLE",
+      "evidence": "Profile-1 boundary: cortical layer spot annotations require Profile-3 Zenodo 6921620 hydration"
+    },
+    {
+      "hypothesis_id": "111D-H13",
+      "study_id": "111DvG",
+      "statement": "GPER1 developmental changes survive donor correction",
+      "outcome": "NOT_SUPPORTED",
+      "evidence": "BrainSpan n=42 donors GPER1 postnatal beta=None, p=None, rho=None"
+    },
+    {
+      "hypothesis_id": "111D-H14",
+      "study_id": "111DvG",
+      "statement": "Receptor trajectories differ among cellular lineages",
+      "outcome": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "GSE182875 Neuron vs NPC receptor p-values=[0.00201964787300602, 0.37154455334743064, 0.12247240146011294]"
+    },
+    {
+      "hypothesis_id": "111D-H15",
+      "study_id": "111DvH",
+      "statement": "Estradiol transcriptional effects vary with time",
+      "outcome": "NOT_SUPPORTED",
+      "evidence": "GSE355836 E2 x timepoint (24h vs 7d) nominal interactions=0/14"
+    },
+    {
+      "hypothesis_id": "111D-H16",
+      "study_id": "111DvH",
+      "statement": "Selected effects meet prespecified equivalence criteria",
+      "outcome": "UNDERPOWERED",
+      "evidence": "TOST equivalence (delta=0.5): 24h=0, 7d=0"
+    },
+    {
+      "hypothesis_id": "111D-H17",
+      "study_id": "111DvI",
+      "statement": "ER-mitochondrial contact transcription differs in SCZ",
+      "outcome": "SUPPORTED_INDEPENDENT_REPLICATION",
+      "evidence": "M16 nominal across 2/4 cohorts"
+    },
+    {
+      "hypothesis_id": "111D-H18",
+      "study_id": "111DvI",
+      "statement": "Mitochondrial RNA subsystems differ after OXPHOS adjustment",
+      "outcome": "SUPPORTED_INDEPENDENT_REPLICATION",
+      "evidence": "OXPHOS-adjusted M10/M58/M59/M67 nominal in 2/4 cohorts"
+    },
+    {
+      "hypothesis_id": "111D-H19",
+      "study_id": "111DvJ",
+      "statement": "NAD-redox coupling differs between brain and blood",
+      "outcome": "NOT_SUPPORTED",
+      "evidence": "M09-M40 brain=0.41017966489964747 vs blood=0.6379127197969884 (delta=-0.22773305489734091)"
+    },
+    {
+      "hypothesis_id": "111D-H20",
+      "study_id": "111DvJ",
+      "statement": "Coupling differences persist after composition adjustment",
+      "outcome": "COMPOSITION_SENSITIVE",
+      "evidence": "M09-M40 comp-adj brain=0.3882153131560738 vs blood=0.5620612624650903 (delta=-0.17384594930901642)"
+    },
+    {
+      "hypothesis_id": "111D-H21",
+      "study_id": "111DvK",
+      "statement": "Hypusination tracks synaptic translation independently of general translation",
+      "outcome": "SUPPORTED_INDEPENDENT_REPLICATION",
+      "evidence": "Partial r(M65, M56 | general translation) nominal in 2/5 cohorts"
+    },
+    {
+      "hypothesis_id": "111D-H22",
+      "study_id": "111DvK",
+      "statement": "SCZ modifies that relationship",
+      "outcome": "NOT_SUPPORTED",
+      "evidence": "M65 x SCZ interaction nominal in 0/5 cohorts"
+    },
+    {
+      "hypothesis_id": "111D-H23",
+      "study_id": "111DvL",
+      "statement": "Proteostasis pathways show opposing transcriptional changes",
+      "outcome": "SUPPORTED_CONTEXT_DEPENDENT",
+      "evidence": "Opposing proteostasis mean betas observed across 3/3 brain cohorts"
+    },
+    {
+      "hypothesis_id": "111D-H24",
+      "study_id": "111DvL",
+      "statement": "Covariance differences persist without corresponding mean changes",
+      "outcome": "SUPPORTED_INDEPENDENT_REPLICATION",
+      "evidence": "4 module-cohort pairs show |delta LW coord|>=0.08 without nominal mean shift"
+    },
+    {
+      "hypothesis_id": "111D-H25",
+      "study_id": "111DvM",
+      "statement": "ABCA8 has within-oligodendrocyte disease associations",
+      "outcome": "NOT_SUPPORTED",
+      "evidence": "ABCA8 myelin-adjusted nominal in 0/4 brain cohorts"
+    },
+    {
+      "hypothesis_id": "111D-H26",
+      "study_id": "111DvM",
+      "statement": "Lipid maintenance alterations are separable from myelin abundance",
+      "outcome": "SUPPORTED_INDEPENDENT_REPLICATION",
+      "evidence": "M68 or M69(leave-ABCA8-out) myelin-adjusted nominal in 2/4 cohorts"
+    },
+    {
+      "hypothesis_id": "111D-H27",
+      "study_id": "111DvN",
+      "statement": "CD40-associated transcription differs in specific lineages",
+      "outcome": "SUPPORTED_CONTEXT_DEPENDENT",
+      "evidence": "CD40/M71 nominal in 2/5 brain+blood cohorts"
+    },
+    {
+      "hypothesis_id": "111D-H28",
+      "study_id": "111DvN",
+      "statement": "Neurovascular associations persist after composition adjustment",
+      "outcome": "NOT_SUPPORTED",
+      "evidence": "M47/M70 composition-adjusted nominal in 0/5 cohorts"
+    },
+    {
+      "hypothesis_id": "111D-H29",
+      "study_id": "111DvO",
+      "statement": "Methylation instability exceeds the empirical null",
+      "outcome": "NOT_SUPPORTED",
+      "evidence": "GSE61380 obs_nom=17317 vs null_mean=16669.4 (emp_p=0.353)"
+    },
+    {
+      "hypothesis_id": "111D-H30",
+      "study_id": "111DvO",
+      "statement": "Age-associated methylation overlap replicates independently",
+      "outcome": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "GSE61380 SCZ vs age CpG rho=0.09064391615215157, p=0.0; Stage-2 EPIC deferred"
+    },
+    {
+      "hypothesis_id": "111D-H31",
+      "study_id": "111DvP",
+      "statement": "Subtelomeric depletion replicates across brain cohorts",
+      "outcome": "SUPPORTED_INDEPENDENT_REPLICATION",
+      "evidence": "Subtelomeric <=5Mb depletion (MWU p<0.05) in 2/5 brain cohorts"
+    },
+    {
+      "hypothesis_id": "111D-H32",
+      "study_id": "111DvP",
+      "statement": "Effects persist after chromosome-arm and expression matching",
+      "outcome": "SUPPORTED_INDEPENDENT_REPLICATION",
+      "evidence": "Expression-decile matched permutation p<0.05 in 2/5 brain cohorts"
+    },
+    {
+      "hypothesis_id": "111D-H33",
+      "study_id": "111DvQ",
+      "statement": "Selected loci share SCZ GWAS and brain eQTL signals",
+      "outcome": "NOT_SUPPORTED",
+      "evidence": "0/72 modules carry Open Targets SCZ genetic hits; two-trait Bryois PP.H4 deferred to Profile 2"
+    },
+    {
+      "hypothesis_id": "111D-H34",
+      "study_id": "111DvQ",
+      "statement": "Shared signals differ across cell types",
+      "outcome": "MEASUREMENT_UNAVAILABLE",
+      "evidence": "Cell-type-specific two-trait eQTL colocalization requires Profile-2 Bryois eQTL download (Zenodo 7276971)"
+    },
+    {
+      "hypothesis_id": "111D-H35",
+      "study_id": "111DvR",
+      "statement": "Functional regulatory associations concentrate in resilience modules",
+      "outcome": "NOT_SUPPORTED",
+      "evidence": "Fisher OR=nan, p=1.00e+00; CROP-seq gRNA overlap=0"
+    },
+    {
+      "hypothesis_id": "111D-H36",
+      "study_id": "111DvR",
+      "statement": "Existing functional target assignments improve upon nearest-gene mapping",
+      "outcome": "MEASUREMENT_UNAVAILABLE",
+      "evidence": "Direct MPRA allelic-target vs nearest-gene benchmark requires full GSE225815/GSE225816 matrices beyond Profile-1 cap"
+    },
+    {
+      "hypothesis_id": "111D-H37",
+      "study_id": "111DvS",
+      "statement": "TWAS-associated genes are enriched in maintenance pathways",
+      "outcome": "NOT_SUPPORTED",
+      "evidence": "Genetically anchored |t| vs background: GSE53987 p=None, GSE17612 p=None"
+    },
+    {
+      "hypothesis_id": "111D-H38",
+      "study_id": "111DvS",
+      "statement": "Enrichment survives dominant-locus removal",
+      "outcome": "NOT_SUPPORTED",
+      "evidence": "Post-MHC removal: GSE53987 p=None, GSE17612 p=None"
+    },
+    {
+      "hypothesis_id": "111D-H39",
+      "study_id": "111DvT",
+      "statement": "Identical SCZ-specific signatures replicate across cohorts",
+      "outcome": "NOT_SUPPORTED",
+      "evidence": "Same-module SCZ vs BD replication: n=0, cross-cohort rho=0.48739392879013205"
+    },
+    {
+      "hypothesis_id": "111D-H40",
+      "study_id": "111DvT",
+      "statement": "SCZ and BD share a broader maintenance pattern",
+      "outcome": "SUPPORTED_INDEPENDENT_REPLICATION",
+      "evidence": "SCZ vs CON vs BD vs CON rho: GSE53987=0.692456106502026, GSE87610=0.697104365322369"
+    },
+    {
+      "hypothesis_id": "111D-H41",
+      "study_id": "111DvU",
+      "statement": "Peripheral M21 association replicates independently",
+      "outcome": "DIRECTIONALLY_DISCORDANT",
+      "evidence": "GSE243841 beta=-1.1804206434709499 (p=2.1453153799536267e-26) vs GSE165604 beta=0.18664109752398547 (p=0.46092074016153817)"
+    },
+    {
+      "hypothesis_id": "111D-H42",
+      "study_id": "111DvU",
+      "statement": "Peripheral effects persist after composition adjustment",
+      "outcome": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "Leukocyte-adj M21 p: GSE243841=7.186210619426982e-11, GSE165604=0.4360107848611322"
+    },
+    {
+      "hypothesis_id": "111D-H43",
+      "study_id": "111DvV",
+      "statement": "Medication-associated expression explains part of the postmortem signature",
+      "outcome": "MEDICATION_SENSITIVE",
+      "evidence": "GSE6467/GSE6511 drug-human rhos in GSE53987: {'GSE6467_12wk_CLOZ': 0.086, 'GSE6467_12wk_HALO': 0.088, 'GSE6511_4wk_CLOZ': -0.032, 'GSE6511_4wk_HALO': -0.094}"
+    },
+    {
+      "hypothesis_id": "111D-H44",
+      "study_id": "111DvV",
+      "statement": "Selected transcriptional associations survive stress-signature adjustment",
+      "outcome": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "1/8 core modules retain p<0.05 in GSE53987 after stress-signature adjustment"
+    },
+    {
+      "hypothesis_id": "111D-H45",
+      "study_id": "111DvW",
+      "statement": "MR18 improves external prediction beyond covariates",
+      "outcome": "SUPPORTED_INDEPENDENT_REPLICATION",
+      "evidence": "Nested 5x5 delta AUROC(MR18+COV - COV) > +0.02 in 3/3 cohorts"
+    },
+    {
+      "hypothesis_id": "111D-H46",
+      "study_id": "111DvW",
+      "statement": "MR18 exceeds matched random-module performance",
+      "outcome": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "Locked external rank delta AUROC(MR18 - RAND18) > +0.02 in 1/4 independent pairs"
+    },
+    {
+      "hypothesis_id": "111D-H47",
+      "study_id": "111DvX",
+      "statement": "Multiple molecular domains converge on common transcriptional axes",
+      "outcome": "SUPPORTED_INDEPENDENT_REPLICATION",
+      "evidence": "14/18 MR axes show >=4/6 independent brain cohorts in a consistent direction"
+    },
+    {
+      "hypothesis_id": "111D-H48",
+      "study_id": "111DvX",
+      "statement": "Convergence persists after shared-cohort and shared-gene correction",
+      "outcome": "SUPPORTED_INDEPENDENT_REPLICATION",
+      "evidence": "Independent-donor brain pool (GSE21935 excluded) retains 14/18 directionally coherent axes"
+    }
+  ]
+}

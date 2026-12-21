@@ -1,30 +1,22 @@
 {
   "study_id": "111BvJ",
   "title": "Proteostasis, DNA Repair and Chromosomal Architecture",
-  "status": "PREFLIGHT_PENDING_HYDRATION",
-  "cct_subunits": [
-    "TCP1",
-    "CCT2",
-    "CCT3",
-    "CCT4",
-    "CCT5",
-    "CCT6A",
-    "CCT7",
-    "CCT8"
+  "status": "COMPLETED_EMPIRICAL",
+  "hg38_chrom_sizes_present": true,
+  "cct_coordination": [
+    {
+      "cohort": "GSE243841_PBMC_DrugNaive",
+      "n_subunits": 8,
+      "r_scz": 0.624,
+      "r_ctrl": 0.5969,
+      "delta_C": 0.027
+    }
   ],
-  "subtelomeric_windows_mb": [
-    "<1",
-    "1-5",
-    "5-10",
-    ">10"
-  ],
-  "hg38_chrom_sizes_present": false,
   "bot_miss_codes": [
     "bot_MISS[COEXPRESSION_NOT_COMPLEX_ASSEMBLY]",
     "bot_MISS[DNA_REPAIR_RNA_NOT_REPAIR_CAPACITY]",
     "bot_MISS[SUBTELOMERIC_ENRICHMENT_NOT_TELOMERE_LENGTH]",
-    "bot_MISS[POSITIONAL_ASSOCIATION_NOT_TPE_OLD_PROOF]",
-    "bot_MISS[PUBLIC_FILE_NOT_FOUND:hg38.chrom.sizes]"
+    "bot_MISS[POSITIONAL_ASSOCIATION_NOT_TPE_OLD_PROOF]"
   ],
-  "evidence_grade": "E0"
+  "evidence_grade": "E2"
 }

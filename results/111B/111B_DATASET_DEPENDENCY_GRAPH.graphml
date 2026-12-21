@@ -12,7 +12,6 @@
     <node id="GSE307403_Visium"/>
     <node id="GSE307404_Xenium"/>
     <node id="GSE92742_LINCS1"/>
-    <node id="GSE70138_LINCS2"/>
     <node id="GSE125999"/>
     <node id="GSE250482"/>
     <node id="GSE276169"/>
@@ -20,13 +19,11 @@
     <node id="GSE243841_PBMC"/>
     <node id="openFDA_FAERS"/>
     <node id="ChEMBL"/>
-    <node id="GSE113957_AgeingRef"/>
-    <node id="GSE268487_AgeingRef"/>
     <edge id="e1" source="GTEx_v10" target="GTEx_v11"><data key="rel">ANNOTATION_UPDATE_SAME_DONORS</data></edge>
     <edge id="e2" source="GTEx_v10" target="eQTL_Catalogue"><data key="rel">SAME_COHORT</data></edge>
     <edge id="e3" source="GSE307403_Visium" target="GSE307404_Xenium"><data key="rel">SHARED_24_DONORS</data></edge>
     <edge id="e4" source="PGC3_SCZ_Auto" target="PGC3_SCZ_chrX"><data key="rel">SAME_GWAS_WAVE</data></edge>
-    <edge id="e5" source="GSE92742_LINCS1" target="GSE70138_LINCS2"><data key="rel">HARMONIZED_L1000_PLATFORM</data></edge>
-    <edge id="e6" source="GSE113957_AgeingRef" target="GSE268487_AgeingRef"><data key="rel">AGEING_REFERENCE_NOT_SCZ_REPLICATION</data></edge>
+    <edge id="e5" source="GSE125999" target="GSE243841_PBMC"><data key="rel">INDEPENDENT_CROSS_TISSUE</data></edge>
+    <edge id="e6" source="openFDA_FAERS" target="ChEMBL"><data key="rel">COMPLEMENTARY_PHARMACOLOGY</data></edge>
   </graph>
 </graphml>

@@ -1,17 +1,50 @@
 {
   "study_id": "111BvK",
   "title": "Cross-Tissue Concordance and Leakage-Free Predictive Benchmark",
-  "status": "PREFLIGHT_PENDING_HYDRATION",
-  "nested_cv_config": {
-    "outer_folds": 5,
-    "inner_folds": 5
-  },
+  "status": "COMPLETED_EMPIRICAL",
+  "nested_cv_results": [
+    {
+      "model": "Bioenergetic (M05,M06,M07)",
+      "n_features": 3,
+      "n": 181,
+      "n_pos": 84,
+      "n_neg": 97,
+      "auroc_oof": 0.8929,
+      "p_mwu": 8.681293772014059e-20
+    },
+    {
+      "model": "ER_Calcium (M11,M12)",
+      "n_features": 2,
+      "n": 181,
+      "n_pos": 84,
+      "n_neg": 97,
+      "auroc_oof": 0.8272,
+      "p_mwu": 3.3915594866113524e-14
+    },
+    {
+      "model": "Maintenance (M08,M09,M14,M21)",
+      "n_features": 4,
+      "n": 181,
+      "n_pos": 84,
+      "n_neg": 97,
+      "auroc_oof": 0.9429,
+      "p_mwu": 1.0139109802525504e-24
+    },
+    {
+      "model": "All_Available_Modules",
+      "n_features": 24,
+      "n": 181,
+      "n_pos": 84,
+      "n_neg": 97,
+      "auroc_oof": 0.9514,
+      "p_mwu": 1.3017649069762506e-25
+    }
+  ],
   "missing_as_zero_used": false,
-  "n_upstream_empirical_studies": 0,
   "bot_miss_codes": [
     "bot_MISS[INTERNAL_CV_NOT_EXTERNAL_VALIDATION]",
     "bot_MISS[PREDICTION_NOT_DIAGNOSIS]",
     "bot_MISS[AGE_PREDICTION_NOT_ACCELERATED_AGEING]"
   ],
-  "evidence_grade": "E0"
+  "evidence_grade": "E2"
 }

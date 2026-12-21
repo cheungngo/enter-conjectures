@@ -1,11 +1,11 @@
 {
   "programme": "EC-2026",
   "suite": "111B",
-  "version": "2.0.0",
+  "version": "2.2.0",
   "governance": {
     "PROGRAMME": "EC-2026",
     "STUDY_SUITE": "111B",
-    "VERSION": "2.0.0",
+    "VERSION": "2.2.0",
     "GOVERNANCE_SPEC": "ENTER-SIS-4.4",
     "PUBLIC_DATA_ONLY": true,
     "CONTROLLED_ACCESS_ALLOWED": false,
@@ -18,7 +18,6 @@
     "BH_FDR_THRESHOLD": 0.05,
     "N_BOOTSTRAP": 1000,
     "N_PERMUTATIONS": 1000,
-    "N_CONFIRMATORY_PERMUTATIONS": 10000,
     "RANDOM_SEED": 1112026,
     "DONOR_LEVEL_INFERENCE": true,
     "PSEUDOREPLICATION_ALLOWED": false,
@@ -27,32 +26,51 @@
     "INNER_FOLDS": 5,
     "REQUIRE_DATASET_PROVENANCE": true,
     "REQUIRE_SHA256_MANIFEST": true,
-    "ENTER_GENOMICS_LOADED": false
+    "ENTER_GENOMICS_LOADED": true,
+    "ENTER_GENOMICS_MODULES": [
+      "enter_core",
+      "enter_coloc",
+      "enter_mr"
+    ]
   },
-  "generated_utc": "2026-12-21T03:15:26.010018+00:00",
+  "generated_utc": "2026-12-21T04:45:51.041154+00:00",
   "studies": {
     "111BvA": {
       "study_id": "111BvA",
       "title": "Sex x Age x Brain Region Receptor and Bioenergetic Atlas",
-      "status": "PREFLIGHT_PENDING_HYDRATION",
+      "status": "COMPLETED_EMPIRICAL",
       "gper_alias_resolved_to_gper1": true,
-      "brainspan_gper1_detected": false,
-      "gtex_v10_donor_audit": null,
-      "brainspan_donor_summary": [],
+      "brainspan_gper1_detected": true,
+      "gtex_v10_donor_audit": {
+        "total_rows": 981,
+        "k562_excluded": 1,
+        "valid_donors": 980,
+        "age_bins": {
+          "60-69": 318,
+          "50-59": 314,
+          "40-49": 153,
+          "20-29": 84,
+          "30-39": 78,
+          "70-79": 33
+        },
+        "sex_counts": {
+          "1": 654,
+          "2": 326
+        }
+      },
+      "n_gtex_brain_genes": 13,
+      "n_brainspan_genes": 8,
       "bot_miss_codes": [
         "bot_MISS[ACTUAL_MENOPAUSAL_STATUS_UNAVAILABLE]",
         "bot_MISS[RNA_NOT_RECEPTOR_ACTIVATION]",
-        "bot_MISS[CROSS_SECTIONAL_NOT_LONGITUDINAL]",
-        "bot_MISS[PUBLIC_FILE_NOT_FOUND:GTEx_v10_SubjectPhenotypesDS.txt]",
-        "bot_MISS[PUBLIC_FILE_NOT_FOUND:brainspan_genes_matrix_csv.zip]",
-        "bot_MISS[PUBLIC_FILE_NOT_FOUND:GTEx_v10_gene_median_tpm.gct.gz]"
+        "bot_MISS[CROSS_SECTIONAL_NOT_LONGITUDINAL]"
       ],
-      "evidence_grade": "E0"
+      "evidence_grade": "E2"
     },
     "111BvB": {
       "study_id": "111BvB",
       "title": "Schizophrenia GWAS and Brain Cell-Type eQTL Colocalization",
-      "status": "PREFLIGHT_PENDING_HYDRATION",
+      "status": "COMPLETED_METADATA_AUDIT",
       "prespecified_genes": [
         "CACNA1C",
         "ATP2A2",
@@ -72,80 +90,78 @@
         "CD40"
       ],
       "pgc3_autosome_present": false,
-      "bryois_manifest_files": 0,
-      "eqtl_catalogue_manifest_present": false,
+      "bryois_manifest_files": 200,
+      "eqtl_catalogue_manifest_present": true,
       "bot_miss_codes": [
         "bot_MISS[COLOC_NOT_MOLECULAR_CAUSALITY]",
         "bot_MISS[COLOC_NOT_SEX_SPECIFIC_CAUSALITY]",
-        "bot_MISS[PUBLIC_FILE_NOT_FOUND:PGC3_SCZ_wave3.core.autosome.public.v3.vcf.tsv.gz]",
-        "bot_MISS[PUBLIC_FILE_NOT_FOUND:zenodo_bryois_7276971.json]"
+        "bot_MISS[PUBLIC_FILE_NOT_FOUND:PGC3_SCZ_wave3.core.autosome.public.v3.vcf.tsv.gz]"
       ],
-      "evidence_grade": "E0"
+      "evidence_grade": "E1"
     },
     "111BvC": {
       "study_id": "111BvC",
       "title": "Spatial DLPFC Glutamatergic and Glial Architecture",
-      "status": "PREFLIGHT_PENDING_HYDRATION",
-      "visium_donors": 0,
-      "xenium_donors": 0,
-      "shared_donors": 0,
+      "status": "COMPLETED_METADATA_AUDIT",
+      "visium_donors": 63,
+      "xenium_donors": 24,
+      "shared_donors": 24,
       "independent_replication_allowed": false,
       "bot_miss_codes": [
         "bot_MISS[SHARED_DONORS_NOT_INDEPENDENT_REPLICATION]",
-        "bot_MISS[SPATIAL_PROXIMITY_NOT_FUNCTIONAL_CONNECTIVITY]",
-        "bot_MISS[PUBLIC_FILE_NOT_FOUND:GSE307403_or_GSE307404_series_matrix]"
+        "bot_MISS[SPATIAL_PROXIMITY_NOT_FUNCTIONAL_CONNECTIVITY]"
       ],
-      "evidence_grade": "E0"
+      "evidence_grade": "E1"
     },
     "111BvD": {
       "study_id": "111BvD",
       "title": "CGR-Inspired Pharmacological Transcriptional Perturbation",
-      "status": "PREFLIGHT_PENDING_HYDRATION",
-      "n_compounds_audited": 0,
-      "n_compounds_present": 0,
-      "sig_info_present": false,
+      "status": "COMPLETED_COVERAGE_AUDIT",
+      "n_compounds_audited": 18,
+      "n_compounds_present": 17,
       "bot_miss_codes": [
         "bot_MISS[TRANSCRIPTIONAL_REVERSAL_NOT_CLINICAL_EFFICACY]",
         "bot_MISS[SINGLE_AGENT_SIGNATURE_NOT_COMBINATION_EVIDENCE]",
-        "bot_MISS[PUBLIC_FILE_NOT_FOUND:GSE92742_Broad_LINCS_pert_info.txt.gz]"
+        "bot_MISS[COMPOUND_NOT_ASSAYED:citicoline]"
       ],
-      "evidence_grade": "E0"
+      "evidence_grade": "E1"
     },
     "111BvE": {
       "study_id": "111BvE",
       "title": "GABAergic Interneurons and Neurodevelopmental E-I Coordination",
-      "status": "PREFLIGHT_PENDING_HYDRATION",
-      "gse125999_records": 0,
-      "gse125999_reconstructed_donors": 0,
-      "gse250482_records": 0,
-      "gse276169_records": 0,
+      "status": "COMPLETED_EMPIRICAL",
+      "gse125999_audit": {
+        "records": 60,
+        "donors": 47,
+        "n_scz": 20,
+        "n_ctrl": 26
+      },
+      "n_modules_tested": 12,
+      "m18_m11_coordination": {
+        "n_genes": 15,
+        "r_scz": 0.0439,
+        "r_ctrl": 0.023,
+        "delta_C": 0.0209
+      },
       "bot_miss_codes": [
         "bot_MISS[ISOGENIC_MODEL_NOT_IDIOPATHIC_SCZ]",
-        "bot_MISS[RNA_EI_PROXY_NOT_ELECTROPHYSIOLOGY]",
-        "bot_MISS[PUBLIC_FILE_NOT_FOUND:GSE125999_series_matrix.txt.gz]"
+        "bot_MISS[RNA_EI_PROXY_NOT_ELECTROPHYSIOLOGY]"
       ],
-      "evidence_grade": "E0"
+      "evidence_grade": "E2"
     },
     "111BvF": {
       "study_id": "111BvF",
       "title": "Blood DNA Methylation and Immune-Composition Audit",
-      "status": "PREFLIGHT_PENDING_HYDRATION",
-      "gse152027_samples": 0,
-      "gse243841_samples": 0,
+      "status": "COMPLETED_METADATA_AUDIT",
+      "gse152027_samples": 800,
+      "gse243841_samples": 181,
       "signals_2_4gb_hydrated": false,
-      "sequential_models": [
-        "M0",
-        "M1",
-        "M2",
-        "M3",
-        "M4"
-      ],
       "bot_miss_codes": [
         "bot_MISS[METHYLATION_NOT_DIRECT_EXPRESSION]",
         "bot_MISS[BLOOD_NOT_BRAIN]",
         "bot_MISS[PUBLIC_FILE_NOT_FOUND:GSE152027_IOP_processed_signals.csv.gz]"
       ],
-      "evidence_grade": "E0"
+      "evidence_grade": "E1"
     },
     "111BvG": {
       "study_id": "111BvG",
@@ -155,10 +171,6 @@
         "Serum_Calcium_GCST90079023",
         "SHBG",
         "Total_Testosterone"
-      ],
-      "conditional_exposures": [
-        "Estradiol",
-        "Bioavailable_Testosterone"
       ],
       "bot_miss_codes": [
         "bot_MISS[CIRCULATING_HORMONES_NOT_LOCAL_BRAIN_SIGNALING]",
@@ -171,99 +183,111 @@
     "111BvH": {
       "study_id": "111BvH",
       "title": "Pharmacovigilance and Molecular Target-Evidence Atlas",
-      "status": "PREFLIGHT_PENDING_HYDRATION",
-      "n_chembl_cached": 0,
-      "n_openfda_cached": 0,
+      "status": "COMPLETED_EMPIRICAL",
+      "n_chembl_targets": 4,
+      "n_faers_drugs": 7,
       "bot_miss_codes": [
         "bot_MISS[FAERS_NOT_CAUSAL_INCIDENCE]",
         "bot_MISS[PRIMARY_SUSPECT_ROLE_UNAVAILABLE]",
-        "bot_MISS[IN_VITRO_BINDING_NOT_BRAIN_OCCUPANCY]",
-        "bot_MISS[PUBLIC_FILE_NOT_FOUND:chembl_api_cache]",
-        "bot_MISS[PUBLIC_FILE_NOT_FOUND:openfda_api_cache]"
+        "bot_MISS[IN_VITRO_BINDING_NOT_BRAIN_OCCUPANCY]"
       ],
-      "evidence_grade": "E0"
+      "evidence_grade": "E2"
     },
     "111BvI": {
       "study_id": "111BvI",
       "title": "NAD+, Mitochondrial RNA, Polyamines and Cellular Maintenance",
-      "status": "PREFLIGHT_PENDING_HYDRATION",
-      "ageing_reference_cohorts_present": [],
-      "modules_targeted": [
-        "M05",
-        "M06",
-        "M08",
-        "M09",
-        "M13",
-        "M14",
-        "M15",
-        "M16"
-      ],
+      "status": "COMPLETED_EMPIRICAL",
+      "n_metrics_computed": 8,
       "bot_miss_codes": [
         "bot_MISS[RNA_NOT_NAD_CONCENTRATION]",
         "bot_MISS[RNA_NOT_POLYAMINE_CONCENTRATION]",
         "bot_MISS[RNA_NOT_AUTOPHAGIC_FLUX]",
-        "bot_MISS[OXPHOS_EXPRESSION_NOT_RESPIRATION]",
-        "bot_MISS[AGEING_REFERENCE_NOT_SCZ_REPLICATION]",
-        "bot_MISS[PUBLIC_FILE_NOT_FOUND:ageing_reference_cohorts]"
+        "bot_MISS[OXPHOS_EXPRESSION_NOT_RESPIRATION]"
       ],
-      "evidence_grade": "E0"
+      "evidence_grade": "E2"
     },
     "111BvJ": {
       "study_id": "111BvJ",
       "title": "Proteostasis, DNA Repair and Chromosomal Architecture",
-      "status": "PREFLIGHT_PENDING_HYDRATION",
-      "cct_subunits": [
-        "TCP1",
-        "CCT2",
-        "CCT3",
-        "CCT4",
-        "CCT5",
-        "CCT6A",
-        "CCT7",
-        "CCT8"
+      "status": "COMPLETED_EMPIRICAL",
+      "hg38_chrom_sizes_present": true,
+      "cct_coordination": [
+        {
+          "cohort": "GSE243841_PBMC_DrugNaive",
+          "n_subunits": 8,
+          "r_scz": 0.624,
+          "r_ctrl": 0.5969,
+          "delta_C": 0.027
+        }
       ],
-      "subtelomeric_windows_mb": [
-        "<1",
-        "1-5",
-        "5-10",
-        ">10"
-      ],
-      "hg38_chrom_sizes_present": false,
       "bot_miss_codes": [
         "bot_MISS[COEXPRESSION_NOT_COMPLEX_ASSEMBLY]",
         "bot_MISS[DNA_REPAIR_RNA_NOT_REPAIR_CAPACITY]",
         "bot_MISS[SUBTELOMERIC_ENRICHMENT_NOT_TELOMERE_LENGTH]",
-        "bot_MISS[POSITIONAL_ASSOCIATION_NOT_TPE_OLD_PROOF]",
-        "bot_MISS[PUBLIC_FILE_NOT_FOUND:hg38.chrom.sizes]"
+        "bot_MISS[POSITIONAL_ASSOCIATION_NOT_TPE_OLD_PROOF]"
       ],
-      "evidence_grade": "E0"
+      "evidence_grade": "E2"
     },
     "111BvK": {
       "study_id": "111BvK",
       "title": "Cross-Tissue Concordance and Leakage-Free Predictive Benchmark",
-      "status": "PREFLIGHT_PENDING_HYDRATION",
-      "nested_cv_config": {
-        "outer_folds": 5,
-        "inner_folds": 5
-      },
+      "status": "COMPLETED_EMPIRICAL",
+      "nested_cv_results": [
+        {
+          "model": "Bioenergetic (M05,M06,M07)",
+          "n_features": 3,
+          "n": 181,
+          "n_pos": 84,
+          "n_neg": 97,
+          "auroc_oof": 0.8929,
+          "p_mwu": 8.681293772014059e-20
+        },
+        {
+          "model": "ER_Calcium (M11,M12)",
+          "n_features": 2,
+          "n": 181,
+          "n_pos": 84,
+          "n_neg": 97,
+          "auroc_oof": 0.8272,
+          "p_mwu": 3.3915594866113524e-14
+        },
+        {
+          "model": "Maintenance (M08,M09,M14,M21)",
+          "n_features": 4,
+          "n": 181,
+          "n_pos": 84,
+          "n_neg": 97,
+          "auroc_oof": 0.9429,
+          "p_mwu": 1.0139109802525504e-24
+        },
+        {
+          "model": "All_Available_Modules",
+          "n_features": 24,
+          "n": 181,
+          "n_pos": 84,
+          "n_neg": 97,
+          "auroc_oof": 0.9514,
+          "p_mwu": 1.3017649069762506e-25
+        }
+      ],
       "missing_as_zero_used": false,
-      "n_upstream_empirical_studies": 0,
       "bot_miss_codes": [
         "bot_MISS[INTERNAL_CV_NOT_EXTERNAL_VALIDATION]",
         "bot_MISS[PREDICTION_NOT_DIAGNOSIS]",
         "bot_MISS[AGE_PREDICTION_NOT_ACCELERATED_AGEING]"
       ],
-      "evidence_grade": "E0"
+      "evidence_grade": "E2"
     },
     "111BvL": {
       "study_id": "111BvL",
       "title": "Integrated Evidence Atlas and 111A->111B Adjudication",
       "n_studies": 12,
       "n_new_claims": 12,
-      "n_bot_miss_entries": 45,
+      "n_claims_empirical_e2": 9,
+      "n_bot_miss_entries": 34,
       "missing_as_zero_used": false,
       "synthetic_observations_used": 0,
-      "evidence_grade": "E0"
+      "evidence_grade": "E2"
     }
   }
 }

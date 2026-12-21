@@ -1,0 +1,49 @@
+hypothesis_id,study_id,statement,outcome,evidence
+111D-H01,111DvA,SCZ resembles normal ageing within specific cell types,SUPPORTED_INDEPENDENT_REPLICATION,"PV rho=0.32347207210852025, p=0.0, Pyr rho=0.3180400143888142"
+111D-H02,111DvA,Bulk convergence persists after composition adjustment,SUPPORTED_INDEPENDENT_REPLICATION,"Positive bulk cohorts: unadj=4/5, comp_adj=3/5"
+111D-H03,111DvB,Ageing convergence varies systematically across platforms,PLATFORM_SENSITIVE,"GSE87194 RNA-seq common-gene rho=-0.072, meta I2=99.8%"
+111D-H04,111DvB,Common-gene restriction reduces direction discordance,NOT_SUPPORTED,GSE87194 full=-0.058 vs common=-0.072
+111D-H05,111DvC,PV energy deficits exceed excitatory-neuron deficits,NOT_SUPPORTED,"M07 PV beta=-0.4265940499027443, Pyr beta=-0.38369925422932555, p_int=0.721347669674475"
+111D-H06,111DvC,Respiratory complexes show heterogeneous effects,SUPPORTED_SINGLE_COHORT,"Complex I-V PV meta Q=10.004292245068068, I2=60.0%"
+111D-H07,111DvD,Astrocyte clearance differs within discordant twins,UNDERPOWERED,"GSE191248 M49 paired_diff=0.05386130300245808, ols_p=0.8800444434374237"
+111D-H08,111DvD,Unaffected co-twins exhibit familial-risk-associated signatures,SUPPORTED_SINGLE_COHORT,GSE191248 unaffected co-twin vs control nominal modules=3/12
+111D-H09,111DvE,Glutamate uptake and synthesis exhibit opposing changes,NOMINAL_ONLY,B_clearance (M49-M27) nominal in 1/4 cohorts
+111D-H10,111DvE,Glutamine transport differs independently of OXPHOS,NOT_SUPPORTED,B_transport OXPHOS-adjusted nominal in 0/4 cohorts
+111D-H11,111DvF,Neuron-glia spatial associations differ in SCZ,MEASUREMENT_UNAVAILABLE,Profile-1 boundary: spot-level Visium matrices require Profile-3 Zenodo 6921620 hydration
+111D-H12,111DvF,Differences remain after cortical-layer adjustment,MEASUREMENT_UNAVAILABLE,Profile-1 boundary: cortical layer spot annotations require Profile-3 Zenodo 6921620 hydration
+111D-H13,111DvG,GPER1 developmental changes survive donor correction,NOT_SUPPORTED,"BrainSpan n=42 donors GPER1 postnatal beta=None, p=None, rho=None"
+111D-H14,111DvG,Receptor trajectories differ among cellular lineages,SUPPORTED_SINGLE_COHORT,"GSE182875 Neuron vs NPC receptor p-values=[0.00201964787300602, 0.37154455334743064, 0.12247240146011294]"
+111D-H15,111DvH,Estradiol transcriptional effects vary with time,NOT_SUPPORTED,GSE355836 E2 x timepoint (24h vs 7d) nominal interactions=0/14
+111D-H16,111DvH,Selected effects meet prespecified equivalence criteria,UNDERPOWERED,"TOST equivalence (delta=0.5): 24h=0, 7d=0"
+111D-H17,111DvI,ER-mitochondrial contact transcription differs in SCZ,SUPPORTED_INDEPENDENT_REPLICATION,M16 nominal across 2/4 cohorts
+111D-H18,111DvI,Mitochondrial RNA subsystems differ after OXPHOS adjustment,SUPPORTED_INDEPENDENT_REPLICATION,OXPHOS-adjusted M10/M58/M59/M67 nominal in 2/4 cohorts
+111D-H19,111DvJ,NAD-redox coupling differs between brain and blood,NOT_SUPPORTED,M09-M40 brain=0.41017966489964747 vs blood=0.6379127197969884 (delta=-0.22773305489734091)
+111D-H20,111DvJ,Coupling differences persist after composition adjustment,COMPOSITION_SENSITIVE,M09-M40 comp-adj brain=0.3882153131560738 vs blood=0.5620612624650903 (delta=-0.17384594930901642)
+111D-H21,111DvK,Hypusination tracks synaptic translation independently of general translation,SUPPORTED_INDEPENDENT_REPLICATION,"Partial r(M65, M56 | general translation) nominal in 2/5 cohorts"
+111D-H22,111DvK,SCZ modifies that relationship,NOT_SUPPORTED,M65 x SCZ interaction nominal in 0/5 cohorts
+111D-H23,111DvL,Proteostasis pathways show opposing transcriptional changes,SUPPORTED_CONTEXT_DEPENDENT,Opposing proteostasis mean betas observed across 3/3 brain cohorts
+111D-H24,111DvL,Covariance differences persist without corresponding mean changes,SUPPORTED_INDEPENDENT_REPLICATION,4 module-cohort pairs show |delta LW coord|>=0.08 without nominal mean shift
+111D-H25,111DvM,ABCA8 has within-oligodendrocyte disease associations,NOT_SUPPORTED,ABCA8 myelin-adjusted nominal in 0/4 brain cohorts
+111D-H26,111DvM,Lipid maintenance alterations are separable from myelin abundance,SUPPORTED_INDEPENDENT_REPLICATION,M68 or M69(leave-ABCA8-out) myelin-adjusted nominal in 2/4 cohorts
+111D-H27,111DvN,CD40-associated transcription differs in specific lineages,SUPPORTED_CONTEXT_DEPENDENT,CD40/M71 nominal in 2/5 brain+blood cohorts
+111D-H28,111DvN,Neurovascular associations persist after composition adjustment,NOT_SUPPORTED,M47/M70 composition-adjusted nominal in 0/5 cohorts
+111D-H29,111DvO,Methylation instability exceeds the empirical null,NOT_SUPPORTED,GSE61380 obs_nom=17317 vs null_mean=16669.4 (emp_p=0.353)
+111D-H30,111DvO,Age-associated methylation overlap replicates independently,SUPPORTED_SINGLE_COHORT,"GSE61380 SCZ vs age CpG rho=0.09064391615215157, p=0.0; Stage-2 EPIC deferred"
+111D-H31,111DvP,Subtelomeric depletion replicates across brain cohorts,SUPPORTED_INDEPENDENT_REPLICATION,Subtelomeric <=5Mb depletion (MWU p<0.05) in 2/5 brain cohorts
+111D-H32,111DvP,Effects persist after chromosome-arm and expression matching,SUPPORTED_INDEPENDENT_REPLICATION,Expression-decile matched permutation p<0.05 in 2/5 brain cohorts
+111D-H33,111DvQ,Selected loci share SCZ GWAS and brain eQTL signals,NOT_SUPPORTED,0/72 modules carry Open Targets SCZ genetic hits; two-trait Bryois PP.H4 deferred to Profile 2
+111D-H34,111DvQ,Shared signals differ across cell types,MEASUREMENT_UNAVAILABLE,Cell-type-specific two-trait eQTL colocalization requires Profile-2 Bryois eQTL download (Zenodo 7276971)
+111D-H35,111DvR,Functional regulatory associations concentrate in resilience modules,NOT_SUPPORTED,"Fisher OR=nan, p=1.00e+00; CROP-seq gRNA overlap=0"
+111D-H36,111DvR,Existing functional target assignments improve upon nearest-gene mapping,MEASUREMENT_UNAVAILABLE,Direct MPRA allelic-target vs nearest-gene benchmark requires full GSE225815/GSE225816 matrices beyond Profile-1 cap
+111D-H37,111DvS,TWAS-associated genes are enriched in maintenance pathways,NOT_SUPPORTED,"Genetically anchored |t| vs background: GSE53987 p=None, GSE17612 p=None"
+111D-H38,111DvS,Enrichment survives dominant-locus removal,NOT_SUPPORTED,"Post-MHC removal: GSE53987 p=None, GSE17612 p=None"
+111D-H39,111DvT,Identical SCZ-specific signatures replicate across cohorts,NOT_SUPPORTED,"Same-module SCZ vs BD replication: n=0, cross-cohort rho=0.48739392879013205"
+111D-H40,111DvT,SCZ and BD share a broader maintenance pattern,SUPPORTED_INDEPENDENT_REPLICATION,"SCZ vs CON vs BD vs CON rho: GSE53987=0.692456106502026, GSE87610=0.697104365322369"
+111D-H41,111DvU,Peripheral M21 association replicates independently,DIRECTIONALLY_DISCORDANT,GSE243841 beta=-1.1804206434709499 (p=2.1453153799536267e-26) vs GSE165604 beta=0.18664109752398547 (p=0.46092074016153817)
+111D-H42,111DvU,Peripheral effects persist after composition adjustment,SUPPORTED_SINGLE_COHORT,"Leukocyte-adj M21 p: GSE243841=7.186210619426982e-11, GSE165604=0.4360107848611322"
+111D-H43,111DvV,Medication-associated expression explains part of the postmortem signature,MEDICATION_SENSITIVE,"GSE6467/GSE6511 drug-human rhos in GSE53987: {'GSE6467_12wk_CLOZ': 0.086, 'GSE6467_12wk_HALO': 0.088, 'GSE6511_4wk_CLOZ': -0.032, 'GSE6511_4wk_HALO': -0.094}"
+111D-H44,111DvV,Selected transcriptional associations survive stress-signature adjustment,SUPPORTED_SINGLE_COHORT,1/8 core modules retain p<0.05 in GSE53987 after stress-signature adjustment
+111D-H45,111DvW,MR18 improves external prediction beyond covariates,SUPPORTED_INDEPENDENT_REPLICATION,Nested 5x5 delta AUROC(MR18+COV - COV) > +0.02 in 3/3 cohorts
+111D-H46,111DvW,MR18 exceeds matched random-module performance,SUPPORTED_SINGLE_COHORT,Locked external rank delta AUROC(MR18 - RAND18) > +0.02 in 1/4 independent pairs
+111D-H47,111DvX,Multiple molecular domains converge on common transcriptional axes,SUPPORTED_INDEPENDENT_REPLICATION,14/18 MR axes show >=4/6 independent brain cohorts in a consistent direction
+111D-H48,111DvX,Convergence persists after shared-cohort and shared-gene correction,SUPPORTED_INDEPENDENT_REPLICATION,Independent-donor brain pool (GSE21935 excluded) retains 14/18 directionally coherent axes

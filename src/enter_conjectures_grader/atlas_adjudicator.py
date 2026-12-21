@@ -633,4 +633,38 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
                 )
             )
 
+
+    # DRIFT-21: Suite 111B v2.0.0 -> v2.2.0 empirical hydration upgrade & 111BvL status normalization (v26.1.0)
+    p_111b_v22 = repo / "results" / "111B" / "111B_MASTER_SUMMARY.json"
+    if p_111b_v22.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-21",
+                severity="MODERATE",
+                category="EMPIRICAL_HYDRATION_UPGRADE_AND_SCHEMA_SYNC",
+                affected_entity="Suite 111B v2.2.0 (111BvA-111BvL, SCZ-19..SCZ-30, Programme_111B_12Studies.ipynb)",
+                source_artifact="results/111B/111B_MASTER_SUMMARY.json",
+                reported_value="Suite 111B v2.2.0 hydrated 6 studies to COMPLETED_EMPIRICAL (E2: 111BvA,E,H,I,J,K), 4 to E1 metadata/coverage audit (111BvB,C,D,F), kept 111BvG at E0 pending hydration, and omitted explicit status key in 111BvL_summary.json while Cell 1 hardcoded Colab Drive mount paths.",
+                verified_value="Fixed in v26.1.0 (Fix B11-7..B11-12): added explicit status='COMPLETED' to 111BvL_summary.json, packaged 4-module suite_111b with relative imports, scrubbed Colab Drive paths in notebook Cell 1, and sealed all 39 result/figure/config files in dual-schema SHA256_MANIFEST.json.",
+                resolution_in_grader="Grader v2.11.0 dynamically grades Suite 111B v2.2.0 across E2 empirical (111BvA,E,H,I,J,K,L), E1 metadata/coverage audits (111BvB,C,D,F), and honest E0 Tier M pending hydration (111BvG) with zero evidence inflation.",
+            )
+        )
+
+
+    # DRIFT-22: Suite 111D-R1 (24 studies, 48 claims, 48 figures) RFC 8259 & portability hardening (v27.0.0)
+    p_111d_ms = repo / "results" / "111D" / "111D_master_summary.json"
+    if p_111d_ms.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-22",
+                severity="MODERATE",
+                category="PORTABILITY_RFC8259_AND_SPATIAL_BOUNDARY_INTEGRITY",
+                affected_entity="Suite 111D (111DvA-111DvX, 111D-H01..111D-H48, Programme_111D_24Studies.ipynb)",
+                source_artifact="results/111D/111D_master_summary.json",
+                reported_value="Suite 111D-R1 fetch_111d_data.py omitted allow_nan=False on two json.dump calls, 5 suite_111d modules used top-level imports, and notebook Cells 0-1 hardcoded Colab Drive mount paths while 111DvF remained METADATA_VERIFIED pending Profile-3 Zenodo 6921620 hydration.",
+                verified_value="Fixed in v27.0.0 (Fix D11-1..D11-6): enforced allow_nan=False in fetch_111d_data.py, namespaced all 8 suite_111d modules with relative imports, scrubbed Colab Drive paths in notebook Cells 0-1, built dual-schema SHA256_MANIFEST_111D.json sealing all 83 files (48 figures), and preserved honest Tier M spatial boundary on 111DvF.",
+                resolution_in_grader="Grader v2.12.0 ingests all 24 Suite 111D studies and 48 claims (111D-H01..111D-H48), grading 111DvF honestly as Tier M without evidence inflation.",
+            )
+        )
+
     return issues

@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0",
+  "version": "2.2.0",
   "governance": {
     "PROGRAMME": "EC-2026",
     "STUDY_SUITE": "111B",
-    "VERSION": "2.0.0",
+    "VERSION": "2.2.0",
     "GOVERNANCE_SPEC": "ENTER-SIS-4.4",
     "PUBLIC_DATA_ONLY": true,
     "CONTROLLED_ACCESS_ALLOWED": false,
@@ -16,7 +16,6 @@
     "BH_FDR_THRESHOLD": 0.05,
     "N_BOOTSTRAP": 1000,
     "N_PERMUTATIONS": 1000,
-    "N_CONFIRMATORY_PERMUTATIONS": 10000,
     "RANDOM_SEED": 1112026,
     "DONOR_LEVEL_INFERENCE": true,
     "PSEUDOREPLICATION_ALLOWED": false,
@@ -25,7 +24,12 @@
     "INNER_FOLDS": 5,
     "REQUIRE_DATASET_PROVENANCE": true,
     "REQUIRE_SHA256_MANIFEST": true,
-    "ENTER_GENOMICS_LOADED": false
+    "ENTER_GENOMICS_LOADED": true,
+    "ENTER_GENOMICS_MODULES": [
+      "enter_core",
+      "enter_coloc",
+      "enter_mr"
+    ]
   },
   "gene_aliases": {
     "GPER": "GPER1",
