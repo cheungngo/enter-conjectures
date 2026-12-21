@@ -667,4 +667,21 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+    # DRIFT-23: Suite 106A vNext (106AvA v8.0 - 106AvF v5.0) portability, RFC 8259 & zero-bare-assert hardening (v28.0.0)
+    p_106a_w = repo / "results" / "106A" / "106AvA_v8" / "106AvA_v8.0_execution_witness.json"
+    if p_106a_w.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-23",
+                severity="MODERATE",
+                category="PORTABILITY_RFC8259_AND_DUAL_MODE_TEST_HARDENING",
+                affected_entity="Suite 106A vNext (106AvA v8.0 - 106AvF v5.0, Programme_106A_6Studies.ipynb, test_suite_106a.py)",
+                source_artifact="results/106A/SHA256_MANIFEST_106A.json",
+                reported_value="Suite 106A vNext scripts and notebook contained hardcoded /content/drive/MyDrive and /tmp/ paths, omitted allow_nan=False on JSON dumps in enter_sis44_runtime.py and 106AvF_v5.py, and used hardcoded /tmp/ + bare assert statements in test_study_106a_vnext.py.",
+                verified_value="Fixed in v28.0.0 (Fix A106-1..A106-6): scrubbed all hardcoded Drive and /tmp/ paths across 8 suite_106a modules and 16-cell notebook, enforced allow_nan=False, converted all 20 tests + 3 regression tests to zero-bare-assert repo-relative tests/test_suite_106a.py, and sealed all 64 files (7 figures) in dual-schema SHA256_MANIFEST_106A.json.",
+                resolution_in_grader="Grader v2.13.0 ingests all 6 ENTER-EXECUTION-WITNESS/1.0 verified Suite 106A vNext arms with full two-axis scoring and typed bot_MISS tracking.",
+            )
+        )
+
     return issues

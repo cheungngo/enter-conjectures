@@ -1,0 +1,74 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "study_id": "106AvC",
+  "version": "v4.0",
+  "timestamp_utc": "2026-12-21T06:19:01.939105+00:00",
+  "execution_mode": "drive_cache_plus_live_geo_clr_ilr",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "zero_imputed_missingness": false,
+  "enter_core_available": true,
+  "enter_core_version": "2.1.0",
+  "python_version": "3.11.2",
+  "platform": "Linux-6.12.117+-x86_64-with-glibc2.36",
+  "elapsed_sec": 0.066,
+  "operation_id": "106AvC_v4.0",
+  "requested_backend": "enter_core.study_stats",
+  "implementation": "enter_core",
+  "stage": "VALIDATED",
+  "fallback_used": false,
+  "input_digest": "104654419e3a024b3b4d8ddb5b43bd43f8c8e558c5beabc657db576c82eaef46",
+  "output_digest": "295ea493e359ed536f956becd362f6ecc3e11c2f6ec8319bc7ceff023c40558c",
+  "validation": "PASSED",
+  "n_inputs_hashed": 7,
+  "n_outputs_hashed": 8,
+  "inputs_sha256": {
+    "106AvC_v3_GSE191200_donor_audit.csv": "b68eeb80b44937af341ea558a1ea624fbb738e44a24d641de5d395138605ef53",
+    "106AvC_v3_GSE74193_cell_proportions.csv": "bfb2832fcd058c34f21bc71eba0d6fafb5b6f917bf592ddaa4ba4b1f715a0bd8",
+    "106AvC_v3_anchor_compartments.csv": "467b58b813ed4ee3464b4394ca91f25906d0f1c6690c9ec51e951265c0da8933",
+    "106AvC_v3_calibration_audit.csv": "c33dd7b82a499422ff377c2db6fc58d6c33c9bf3cad02ecd0729cd8977c6a8fe",
+    "106AvC_v3_microglia_stepin_audit.csv": "fe330da73cca1a830c46fa0ac445a3dedae68ec2892b8d88cf239b40de6ef590",
+    "106AvC_v3_module_enrichment.csv": "eae215023635d476ffc62c9512a410b71595177b319eaa735afa1e0908380888",
+    "106AvC_v3_proportion_shifts_SCZ.csv": "fa48a831cfe6e5e02b4d0faaadc49949e3925ea96f5446cf85b21b8b97b1729a"
+  },
+  "outputs_sha256": {
+    "106AvC_v4_GSE191200_donor_audit.csv": "b68eeb80b44937af341ea558a1ea624fbb738e44a24d641de5d395138605ef53",
+    "106AvC_v4_MASTER_summary.txt": "93999ccc35f36864d244e5e203926475defc063c2e9657db0a1a1ae6f2278dfd",
+    "106AvC_v4_anchor_compartments.csv": "18da65848bbf2b15574c8a07e49f2b3a6a0a71f270738c5ac5d3a497b4950ef8",
+    "106AvC_v4_calibration_audit.csv": "c33dd7b82a499422ff377c2db6fc58d6c33c9bf3cad02ecd0729cd8977c6a8fe",
+    "106AvC_v4_compositional_CLR_ILR_HC3_audit.csv": "06d259e728c9c280058d20658bf289361537253c8354967413c36495501b7505",
+    "106AvC_v4_joint_vs_marginal_audit.csv": "a945b15f1853f5a5ab4881cb59cb08fe454d8966a17996dd87d1e42def470f70",
+    "106AvC_v4_microglia_stepin_audit.csv": "bd28196c3707968ba377a5ebabe4f37f89bb5ab5524ea83390d49eb2e01f5423",
+    "106AvC_v4_module_acat_omnibus.csv": "b5022dd530e91ca489df134fb8dcdb0a0c66279700b4ab3f1e95c1026188565b"
+  },
+  "missingness_ledger": [
+    {
+      "sentinel": "bot_MISS[STAGE2_MULTI_GB_RAW_FILE_NOT_STAGED]",
+      "reason": "STAGE2_MULTI_GB_RAW_FILE_NOT_STAGED",
+      "detail": "Raw GSE74193 (2.71 GB) and GSE191200 probe matrices not staged in local 3.8 GB /tmp VM; BACON-calibrated compartment summary tables verified from Drive 106AvC_v3_output.",
+      "stage": "INPUT_STAGING",
+      "zero_imputed": false,
+      "value": null
+    },
+    {
+      "sentinel": "bot_MISS[INSUFFICIENT_BIOLOGICAL_REPLICATES_N1]",
+      "reason": "INSUFFICIENT_BIOLOGICAL_REPLICATES_N1",
+      "detail": "GSE191200 Micro_SCZ has N_case=1 donor (16-062); excluded from DE without zero-imputation.",
+      "stage": "DONOR_QC",
+      "zero_imputed": false,
+      "value": null
+    }
+  ],
+  "key_metrics": {
+    "n_donors_clr_audit": 431,
+    "clr_microglia_unadj_beta": 0.015175642258662695,
+    "clr_microglia_unadj_p": 0.90277030775253,
+    "clr_microglia_full_beta": 0.25039777271190244,
+    "clr_microglia_full_p": 0.047159693050029,
+    "ilr_microglia_full_beta": 0.30667338793677934,
+    "ilr_microglia_full_p": 0.04715969305002892,
+    "micro_scz_status": "bot_MISS[INSUFFICIENT_BIOLOGICAL_REPLICATES_N1]"
+  },
+  "enter_core_witness_verified": true
+}

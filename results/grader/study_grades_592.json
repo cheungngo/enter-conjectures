@@ -1,5 +1,5 @@
 {
-  "grader_version": "2.12.0",
+  "grader_version": "2.13.0",
   "governance": {
     "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": true,
@@ -11,13 +11,13 @@
     "TWO_AXIS_DECOUPLING": true,
     "TARGET_EC2026_RELEASE": "v19.0.0"
   },
-  "generated_utc": "2026-12-21T05:21:46Z",
-  "n_studies": 586,
-  "n_new_v11_v16_studies": 327,
-  "n_findings": 586,
+  "generated_utc": "2026-12-21T06:38:07Z",
+  "n_studies": 592,
+  "n_new_v11_v16_studies": 333,
+  "n_findings": 592,
   "n_conjecture_hypotheses": 246,
   "n_atlas_targets": 29,
-  "n_legacy_drift_issues": 22,
+  "n_legacy_drift_issues": 23,
   "studies": [
     {
       "study_id": "108BvA",
@@ -15088,6 +15088,180 @@
       "raw_status_original": "RESULT_VALIDATED",
       "conflation_fixed": false,
       "source_file": "results/111D/111DvX_results.json"
+    },
+    {
+      "study_id": "106AvA",
+      "suite": "106A",
+      "cohort_wave": "NEW_V11_TO_V16",
+      "title": "Blood DNAm Calibration, EAA Stage Meta-Analysis & Blood-to-Brain Polarity Flip (v8.0)",
+      "execution_status": "PARTIAL_BOT_MISS",
+      "audit_status": "CERTIFIED",
+      "rigor_tier": "S1_GOLD",
+      "rigor_score": 93.0,
+      "rigor_breakdown": {
+        "live_execution": 18.0,
+        "donor_level_inference": 20.0,
+        "confounder_control": 15.0,
+        "cohort_and_modal_breadth": 15.0,
+        "multiple_testing_control": 10.0,
+        "negative_control_or_tost": 10.0,
+        "sha256_provenance": 5.0
+      },
+      "bot_miss_count": 2,
+      "audit_flags": [
+        "ENTER_CORE_2.1.0",
+        "ENTER_EXECUTION_WITNESS_1_0",
+        "ENTER_SIS_4_4_ENFORCED"
+      ],
+      "legacy_study_grade": "A",
+      "raw_status_original": "VALIDATED",
+      "conflation_fixed": false,
+      "source_file": "results/106A/106AvA_v8/106AvA_v8.0_execution_witness.json"
+    },
+    {
+      "study_id": "106AvB",
+      "suite": "106A",
+      "cohort_wave": "NEW_V11_TO_V16",
+      "title": "Epigenetic Variance (VMP) Chronicity Escalation & IEAA-Redox Meta-Analysis (v4.0)",
+      "execution_status": "PARTIAL_BOT_MISS",
+      "audit_status": "CERTIFIED",
+      "rigor_tier": "S1_GOLD",
+      "rigor_score": 89.0,
+      "rigor_breakdown": {
+        "live_execution": 18.0,
+        "donor_level_inference": 20.0,
+        "confounder_control": 15.0,
+        "cohort_and_modal_breadth": 11.0,
+        "multiple_testing_control": 10.0,
+        "negative_control_or_tost": 10.0,
+        "sha256_provenance": 5.0
+      },
+      "bot_miss_count": 1,
+      "audit_flags": [
+        "ENTER_CORE_2.1.0",
+        "ENTER_EXECUTION_WITNESS_1_0",
+        "ENTER_SIS_4_4_ENFORCED"
+      ],
+      "legacy_study_grade": "A",
+      "raw_status_original": "VALIDATED",
+      "conflation_fixed": false,
+      "source_file": "results/106A/106AvB_v4/106AvB_v4.0_execution_witness.json"
+    },
+    {
+      "study_id": "106AvC",
+      "suite": "106A",
+      "cohort_wave": "NEW_V11_TO_V16",
+      "title": "Live Aitchison CLR/ILR HC3 Compositional Audit & dlPFC Deconvolution (v4.0)",
+      "execution_status": "PARTIAL_BOT_MISS",
+      "audit_status": "CERTIFIED",
+      "rigor_tier": "S1_GOLD",
+      "rigor_score": 89.0,
+      "rigor_breakdown": {
+        "live_execution": 18.0,
+        "donor_level_inference": 20.0,
+        "confounder_control": 15.0,
+        "cohort_and_modal_breadth": 11.0,
+        "multiple_testing_control": 10.0,
+        "negative_control_or_tost": 10.0,
+        "sha256_provenance": 5.0
+      },
+      "bot_miss_count": 2,
+      "audit_flags": [
+        "ENTER_CORE_2.1.0",
+        "ENTER_EXECUTION_WITNESS_1_0",
+        "ENTER_SIS_4_4_ENFORCED"
+      ],
+      "legacy_study_grade": "A",
+      "raw_status_original": "VALIDATED",
+      "conflation_fixed": false,
+      "source_file": "results/106A/106AvC_v4/106AvC_v4.0_execution_witness.json"
+    },
+    {
+      "study_id": "106AvD",
+      "suite": "106A",
+      "cohort_wave": "NEW_V11_TO_V16",
+      "title": "Live 6-Estimator Bidirectional MR, MVMR Triangle, MC10k Mediation & Coloc Prior Sweep (v4.0)",
+      "execution_status": "LIVE_COMPLETE",
+      "audit_status": "CERTIFIED",
+      "rigor_tier": "S1_GOLD",
+      "rigor_score": 100.0,
+      "rigor_breakdown": {
+        "live_execution": 25.0,
+        "donor_level_inference": 20.0,
+        "confounder_control": 15.0,
+        "cohort_and_modal_breadth": 15.0,
+        "multiple_testing_control": 10.0,
+        "negative_control_or_tost": 10.0,
+        "sha256_provenance": 5.0
+      },
+      "bot_miss_count": 0,
+      "audit_flags": [
+        "ENTER_CORE_2.1.0",
+        "ENTER_EXECUTION_WITNESS_1_0",
+        "ENTER_SIS_4_4_ENFORCED"
+      ],
+      "legacy_study_grade": "A",
+      "raw_status_original": "VALIDATED",
+      "conflation_fixed": false,
+      "source_file": "results/106A/106AvD_v4/106AvD_v4.0_execution_witness.json"
+    },
+    {
+      "study_id": "106AvE",
+      "suite": "106A",
+      "cohort_wave": "NEW_V11_TO_V16",
+      "title": "Live 182-Section Visium Spatial Coupling & State-vs-Trait Orthogonalization (v4.0)",
+      "execution_status": "LIVE_COMPLETE",
+      "audit_status": "CERTIFIED",
+      "rigor_tier": "S1_GOLD",
+      "rigor_score": 100.0,
+      "rigor_breakdown": {
+        "live_execution": 25.0,
+        "donor_level_inference": 20.0,
+        "confounder_control": 15.0,
+        "cohort_and_modal_breadth": 15.0,
+        "multiple_testing_control": 10.0,
+        "negative_control_or_tost": 10.0,
+        "sha256_provenance": 5.0
+      },
+      "bot_miss_count": 0,
+      "audit_flags": [
+        "ENTER_CORE_2.1.0",
+        "ENTER_EXECUTION_WITNESS_1_0",
+        "ENTER_SIS_4_4_ENFORCED"
+      ],
+      "legacy_study_grade": "A",
+      "raw_status_original": "VALIDATED",
+      "conflation_fixed": false,
+      "source_file": "results/106A/106AvE_v4/106AvE_v4.0_execution_witness.json"
+    },
+    {
+      "study_id": "106AvF",
+      "suite": "106A",
+      "cohort_wave": "NEW_V11_TO_V16",
+      "title": "Live 350k SigCom LINCS 5-State Repurposing & Live OpenFDA FAERS True-PS Audit (v5.0)",
+      "execution_status": "PARTIAL_BOT_MISS",
+      "audit_status": "CERTIFIED",
+      "rigor_tier": "S1_GOLD",
+      "rigor_score": 93.0,
+      "rigor_breakdown": {
+        "live_execution": 18.0,
+        "donor_level_inference": 20.0,
+        "confounder_control": 15.0,
+        "cohort_and_modal_breadth": 15.0,
+        "multiple_testing_control": 10.0,
+        "negative_control_or_tost": 10.0,
+        "sha256_provenance": 5.0
+      },
+      "bot_miss_count": 3,
+      "audit_flags": [
+        "ENTER_CORE_2.1.0",
+        "ENTER_EXECUTION_WITNESS_1_0",
+        "ENTER_SIS_4_4_ENFORCED"
+      ],
+      "legacy_study_grade": "A",
+      "raw_status_original": "VALIDATED",
+      "conflation_fixed": false,
+      "source_file": "results/106A/106AvF_v5/106AvF_v5.0_execution_witness.json"
     }
   ]
 }

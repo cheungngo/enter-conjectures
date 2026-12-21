@@ -1,0 +1,88 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "study_id": "106AvF",
+  "version": "v5.0",
+  "timestamp_utc": "2026-12-21T06:26:13.659404+00:00",
+  "execution_mode": "full_live_lincs_350k_plus_live_openfda_true_ps",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "zero_imputed_missingness": false,
+  "enter_core_available": true,
+  "enter_core_version": "2.1.0",
+  "python_version": "3.11.2",
+  "platform": "Linux-6.12.117+-x86_64-with-glibc2.36",
+  "elapsed_sec": 13.146,
+  "operation_id": "106AvF_v5.0",
+  "requested_backend": "enter_core.study_stats",
+  "implementation": "enter_core",
+  "stage": "VALIDATED",
+  "fallback_used": false,
+  "input_digest": "f7e54cebad5dce0d498ea2b26b849a98fab5667fff23ff97960a267300603e76",
+  "output_digest": "ca22dc9a4899b5ad76a840819c670d15ec304f3cc086d41d9ea826752133d361",
+  "validation": "PASSED",
+  "n_inputs_hashed": 9,
+  "n_outputs_hashed": 8,
+  "inputs_sha256": {
+    "sigcom_drug_audit_v4_inq.json": "68124b50215635f97f03b1060eb20ea953d2a5d791d6210292c4a3d4948e55a9",
+    "sigcom_enrich_Clozapine_OCD_Hazard_v3.json.gz": "470a8cae09e91b51acf12451147d6863914d19a3ed1fc8411ea1dcb35c09bc49",
+    "sigcom_enrich_PPD_Bioenergetic_Hazard_v4.json.gz": "4b23cc6f5b9657b81b8642a95529e8433b1ba4105cdca3456fe85dd5392f2896",
+    "sigcom_enrich_State1_FEP_Synaptic_Redox_v3.json.gz": "f21beae6052d6ea10a65b9113e135e2e264bbc81c450f6ace42b613ef127a93b",
+    "sigcom_enrich_State2_PostSCZ_OCD_Anxiety_097AvC_v3.json.gz": "09477ff470efea7710de7e8cd2608a4e10cbdd173783bfa115ab1444a6d73c5a",
+    "sigcom_enrich_State3_PostSCZ_Depression_MDD_v3.json.gz": "42ff1e0235403633c5216c9c3609f48ba534465cf17b1b4d38fcedc8729c03b0",
+    "sigcom_enrich_State4_106AvE_Empirical_Cortical_DE_v3.json.gz": "d3850ac90259d831d52af169b1add09bb82e94322680ae1d2ee496ab98a3a655",
+    "sigcom_enrich_State5_106AvAC_Epigenetic_Drift_v3.json.gz": "170b0f2fe8a740ec37a7a9bf8e2d13dda748fa1283aadfe938e15533401000ad",
+    "sigcom_sig_meta_v4.json.gz": "4a7d0f2e325cc4634ad59668a805ee41a9903cb82c29f24a3db803e6936ba966"
+  },
+  "outputs_sha256": {
+    "106AvF_v5_CGR_stacks_5state_IUT.csv": "a4062919e702f0546fbb83ac8abcaa66186f30d89cb314e286eb63837d306a83",
+    "106AvF_v5_LOPO_pillar_ablation.csv": "f34cdbcb32271b26040137b0eec06f0644536db1c967f199e374b2b8973d950e",
+    "106AvF_v5_MASTER_summary.txt": "836eee2c674f882feac2a777ad5d0878d53a43d48234ccd138e033792ffe112c",
+    "106AvF_v5_clozapine_cotherapy_simulation.csv": "c972ffbd9d4168d50873265a7dd0b98f88938f29c0428a2b591742b451f2bf75",
+    "106AvF_v5_hexa_study_capstone.csv": "3b28b098958acf70612a7a626fd0d232a007908080e04ddd6889df708a99d6cd",
+    "106AvF_v5_monotherapy_5state_IUT.csv": "97afe67442685d9542d076ca71f1c712dbdd727585ff1d47c63fce6b62a44266",
+    "106AvF_v5_openfda_faers_true_ps_audit.csv": "0ceff158b4f3ebbf473e360cc6bf11da07876c5f64d332ffdb20b4a3458f1fd5",
+    "106AvF_v5_synapse_ledger_export.json": "4818c3f74e9fa8026ed0d8ff63bf23315eb57683db76e87ddd04b191a1ee7063"
+  },
+  "missingness_ledger": [
+    {
+      "sentinel": "bot_MISS[DRUG_ABSENT_IN_LINCS_L1000_CP]",
+      "reason": "DRUG_ABSENT_IN_LINCS_L1000_CP",
+      "detail": "N-Acetylcysteine",
+      "stage": "NOT_RUN",
+      "zero_imputed": false,
+      "value": null
+    },
+    {
+      "sentinel": "bot_MISS[DRUG_ABSENT_IN_LINCS_L1000_CP]",
+      "reason": "DRUG_ABSENT_IN_LINCS_L1000_CP",
+      "detail": "Dextromethorphan",
+      "stage": "NOT_RUN",
+      "zero_imputed": false,
+      "value": null
+    },
+    {
+      "sentinel": "bot_MISS[NO_TAIL_SIGNATURES_OBSERVED]",
+      "reason": "NO_TAIL_SIGNATURES_OBSERVED",
+      "detail": "Fisetin",
+      "stage": "NOT_RUN",
+      "zero_imputed": false,
+      "value": null
+    }
+  ],
+  "key_metrics": {
+    "n_lincs_signatures_audited": 350000,
+    "n_drugs_audited": 28,
+    "n_drugs_bot_miss": 3,
+    "top_monotherapy": "Memantine",
+    "top_monotherapy_mean_Z_5State": -1.025,
+    "top_monotherapy_p_IUT_norm": 0.19568596894908064,
+    "top_stack": "Pair_Memantine_Metformin",
+    "top_stack_mean_Z_5State": -0.961,
+    "top_stack_FDR_IUT_5State": 0.6692653673163419,
+    "n_stacks_5of5_fdr05": 0,
+    "n_openfda_drugs_live_true_ps_ok": 8,
+    "n_capstone_genes": 43
+  },
+  "enter_core_witness_verified": true
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "study_id": "106AvA",
+  "version": "v8.0",
+  "timestamp_utc": "2026-12-21T06:18:21.587396+00:00",
+  "execution_mode": "drive_cache_live_upgrade",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "zero_imputed_missingness": false,
+  "enter_core_available": true,
+  "enter_core_version": "2.1.0",
+  "python_version": "3.11.2",
+  "platform": "Linux-6.12.117+-x86_64-with-glibc2.36",
+  "elapsed_sec": 0.083,
+  "operation_id": "106AvA_v8.0",
+  "requested_backend": "enter_core.study_stats",
+  "implementation": "enter_core",
+  "stage": "VALIDATED",
+  "fallback_used": false,
+  "input_digest": "83eea2b98dd64ba401e32f1a054504ee67cb717d3f634ba7e3e0eed27e05d41a",
+  "output_digest": "641a287d77f0334f05682565001573117dfcf76b3e60aa7f0c946d5e6dc8c53c",
+  "validation": "PASSED",
+  "n_inputs_hashed": 7,
+  "n_outputs_hashed": 9,
+  "inputs_sha256": {
+    "106AvA_v7_097AvC_CGR_anchor_trajectories.csv": "59576651cda90a9224c52ffe75dbe1bc102c432bc24f9550a9f0fd075c7b3d16",
+    "106AvA_v7_LOO_sensitivity.csv": "096dc1dc55a0372da7fbd00f808de7f262c6106920d951f99236dd60b0f8e341",
+    "106AvA_v7_blood_brain_concordance.csv": "7b7afd811a8fa22bdc63f831e3801b4893b1b7a897b2590da71d4e3ef19fafbf",
+    "106AvA_v7_cohort_audit.csv": "9370cc7c360bb22ca96962b142173aed95622b2812cae84681e49ecf3924afe1",
+    "106AvA_v7_eaa_summary.csv": "14150500ed361cd2d7737dd83245a20a7e1cde158fd24351e1da1ee06cc1f71d",
+    "106AvA_v7_module_enrichment.csv": "22e15843ef7629dc04c43b174edba70862678616010f53b9669ef98225f799e8",
+    "106AvA_v7_replication_tiers.csv": "756787ec975001232879e3825c6f20d628f30a8c888430af08be10831ffede82"
+  },
+  "outputs_sha256": {
+    "106AvA_v8_LOO_audit.csv": "afade10c10424c60c0c2c651d09a4d0a3ac015abc428fe2759b5fe1439fa0d9b",
+    "106AvA_v8_MASTER_summary.txt": "0d6983cd2901f219d4eebe0dd4518cdb9cddd33ca94adfe2b58d1e628fa09c5c",
+    "106AvA_v8_anchor_trajectories_acat.csv": "03802301991cfbbe614b3b682cad28c55e293f776fb06c3b4c55a59aba1a1835",
+    "106AvA_v8_blood_brain_flip_audit.csv": "b8bcebf32c48a26354d17e991a1a94d18d1cfefb556349c7d7eef1fa8893e572",
+    "106AvA_v8_calibration_audit.csv": "025e3146988f58c8f30d2892903263958cd3bd9e536b505b5abe7a985fc8f5ec",
+    "106AvA_v8_eaa_case_control_meta.csv": "20fd933482d73af4609d9d88abd8d696b0852bb07216decef9f1b90872322349",
+    "106AvA_v8_eaa_stage_RE_meta.csv": "3a49614a711521383471a26f771d20017ed7a16ec7cb43e3f01eb7f65e1400dd",
+    "106AvA_v8_module_acat_omnibus.csv": "c8c0bf7aac0c17aacc82442cd6232d332ddf79303eb335122c1c2a00861f04b5",
+    "106AvA_v8_replication_tier_summary.csv": "7eb0165c8802e5d5318adaee3b9f6754f0bf4f56f1e59f782b61d0b9cf33af47"
+  },
+  "missingness_ledger": [
+    {
+      "sentinel": "bot_MISS[STAGE2_MULTI_GB_RAW_FILE_NOT_STAGED]",
+      "reason": "STAGE2_MULTI_GB_RAW_FILE_NOT_STAGED",
+      "detail": "Raw 450K/EPIC GEO beta matrices (~21.4 GB total across GSE84727/GSE80417/GSE147221/GSE152026/GSE152027/GSE74193) exceed local 3.8 GB /tmp VM ceiling; upstream BACON-calibrated cohort summary tables verified from Google Drive 106AvA_v7_output.",
+      "stage": "INPUT_STAGING",
+      "zero_imputed": false,
+      "value": null
+    },
+    {
+      "sentinel": "bot_MISS[UNMEASURED_CHRONOLOGICAL_AGE]",
+      "reason": "UNMEASURED_CHRONOLOGICAL_AGE",
+      "detail": "GSE152027 SCZ_NON_TRS (n=290) lacks chronological age in GEO metadata; DNAm-age rescue (44.055 yrs) applied without zero-imputation of EAA.",
+      "stage": "COHORT_QC",
+      "zero_imputed": false,
+      "value": null
+    }
+  ],
+  "key_metrics": {
+    "n_cohorts_calibrated": 8,
+    "mean_excess_lambda_reduction_pct": 88.19902060810918,
+    "fep_eaa_re_yrs": -1.867934129125916,
+    "fep_eaa_re_p": 0.39052769262727416,
+    "chronic_eaa_re_yrs": 0.013816898392701196,
+    "chronic_eaa_re_p": 0.9907572984527211,
+    "chronic_vs_fep_eaa_diff_yrs": 1.8817510275186171,
+    "chronic_vs_fep_eaa_p": 0.4481590035484213,
+    "n_tier_genes": 2508,
+    "n_anchors_acat_fdr05": 33,
+    "top_blood_brain_flip_stratum": "All_Probes",
+    "top_blood_brain_flip_Z": -7.860112790221826,
+    "top_blood_brain_flip_p": 3.8378772032163244e-15
+  },
+  "enter_core_witness_verified": true
+}

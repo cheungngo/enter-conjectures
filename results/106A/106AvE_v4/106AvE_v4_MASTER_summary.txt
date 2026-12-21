@@ -1,0 +1,56 @@
+======================================================================================
+STUDY 106AvE (v4.0 — ENTER-SIS 4.4) MASTER SUMMARY (100% LIVE 182-SECTION RERUN)
+Elapsed: 2.68s | GSE307403=63 sections | GSE333974=119 sections | BAR_INCREMENT=0
+======================================================================================
+
+1. TOP 15 MULTI-SCALE SPATIAL COUPLING SHIFTS (HC3-ROBUST SE + PMI/RIN SENSITIVITY)
+   cohort disorder compartment           pair  delta_I_k6   beta_k6  se_k6_HC3  p_k6_HC3  FDR_k6_HC3  pmi_rin_shift_pct
+GSE333974      MDD          WM    GFAP-P2RY12   -0.017192 -0.017570   0.005314  0.000946    0.024595              0.000
+GSE307403      SCZ      Sup_GM  PPP1CB-PRKACA    0.011673  0.011612   0.003842  0.002507    0.065187              0.458
+GSE307403      SCZ          GM  PPP1CB-PRKACA    0.006541  0.006410   0.002255  0.004481    0.116513              1.685
+GSE307403      SCZ      Sup_GM PPP1CB-PPP1R1B    0.009350  0.009376   0.003520  0.007721    0.100372              0.769
+GSE333974      MDD          WM  AGPAT3-PCYT1A   -0.007545 -0.007620   0.002912  0.008888    0.115547              0.000
+GSE333974       BD       Whole C10ORF26-NRXN2    0.003491  0.003512   0.001366  0.010146    0.263807              0.000
+GSE333974      MDD      Sup_GM    SHANK1-DLG4    0.007663  0.007539   0.003048  0.013372    0.223457              0.000
+GSE333974      MDD       Whole    GFAP-P2RY12   -0.006768 -0.006766   0.002764  0.014372    0.373685              0.000
+GSE333974      MDD      Sup_GM   CDO1-SLC7A11   -0.006194 -0.006428   0.002698  0.017189    0.223457              0.000
+GSE307403      SCZ      Sup_GM    CBX6-JARID2   -0.007446 -0.007266   0.003088  0.018628    0.161445              0.846
+GSE307403      SCZ          GM     MTOR-NRXN2   -0.004497 -0.004472   0.001932  0.020647    0.268405              0.997
+GSE333974       BD          WM  ACOX1-SLC7A11    0.006518  0.006548   0.002888  0.023362    0.286511              0.000
+GSE307403      SCZ          WM    PPP1CB-DLG4    0.007920  0.007771   0.003497  0.026283    0.571717              1.190
+GSE307403      SCZ       Whole     MTOR-NRXN2   -0.003319 -0.003331   0.001534  0.029878    0.392103              0.388
+GSE333974       BD          WM    GFAP-P2RY12   -0.012273 -0.012120   0.005694  0.033290    0.286511              0.000
+
+2. TOP 15 TRANS-DIAGNOSTIC & PSYCHOSIS RE META-ANALYSIS COUPLING HITS (HC3 WEIGHTED)
+          meta_set compartment           pair  k   beta_re    se_re     p_re   FDR_re  I2
+TransDx_SCZ_BD_MDD       Whole      ACOX1-MBP  3 -0.004592 0.001643 0.005187 0.134852 0.0
+TransDx_SCZ_BD_MDD          WM  AGPAT3-SLC1A2  3  0.006936 0.002654 0.008973 0.137652 0.0
+TransDx_SCZ_BD_MDD     Deep_GM    PPP1CB-DLG4  3  0.004341 0.001741 0.012650 0.328898 0.0
+TransDx_SCZ_BD_MDD          WM      ACOX1-MBP  3 -0.008958 0.003631 0.013628 0.137652 0.0
+TransDx_SCZ_BD_MDD          WM  ACOX1-SLC7A11  3  0.004095 0.001698 0.015883 0.137652 0.0
+  Psychosis_SCZ_BD          WM      ACOX1-MBP  2 -0.010391 0.004495 0.020782 0.295964 0.0
+  Psychosis_SCZ_BD       Whole      MAG-TREM2  2 -0.004399 0.001930 0.022631 0.328996 0.0
+  Psychosis_SCZ_BD          WM  ACOX1-SLC7A11  2  0.004911 0.002156 0.022766 0.295964 0.0
+  Psychosis_SCZ_BD       Whole      ACOX1-MBP  2 -0.004321 0.001932 0.025307 0.328996 0.0
+TransDx_SCZ_BD_MDD       Whole   SHANK1-GRIK3  3 -0.001811 0.000858 0.034765 0.360248 0.0
+  Psychosis_SCZ_BD          WM  AGPAT3-SLC1A2  2  0.006513 0.003139 0.038003 0.329356 0.0
+  Psychosis_SCZ_BD          GM PPP1CB-PPP1R1B  2  0.004093 0.002000 0.040764 0.991783 0.0
+TransDx_SCZ_BD_MDD       Whole      MAG-TREM2  3 -0.002995 0.001470 0.041567 0.360248 0.0
+  Psychosis_SCZ_BD       Whole   SHANK1-GRIK3  2 -0.002020 0.001061 0.056868 0.365499 0.0
+  Psychosis_SCZ_BD          WM   BCL11B-NRXN2  2 -0.003930 0.002116 0.063212 0.410881 0.0
+
+3. TOP 10 LIVE SCZ PRS SPATIAL DOSAGE HITS (GSE307403, HC3 SE, ADJ Dx+Age+Sex+PMI+5PCs)
+compartment          pair  n_donors  beta_PRS_k6  t_PRS_HC3  p_PRS_HC3  FDR_PRS_HC3
+         WM   GSK3B-GRIA2        63   -14.141148  -2.258834   0.023894     0.998945
+         GM ACOX1-SLC7A11        63     9.250546   2.199528   0.027840     0.998945
+         WM ACOX1-SLC7A11        63   -14.311385  -1.822621   0.068361     0.998945
+         WM    MTOR-NRXN2        63   -13.602577  -1.579932   0.114122     0.998945
+    Deep_GM   GFAP-P2RY12        61    20.018935   1.557498   0.119352     0.998945
+      Whole  CDO1-SLC7A11        63    -4.436830  -1.550266   0.121078     0.998945
+    Deep_GM ACOX1-SLC7A11        63     8.936942   1.525720   0.127080     0.998945
+      Whole   GSK3B-GRIA2        63    -8.937972  -1.408641   0.158941     0.998945
+         WM     ACOX1-MBP        63    12.374802   1.385027   0.166044     0.998945
+         GM  CDO1-SLC7A11        63    -5.694794  -1.371092   0.170346     0.998945
+
+4. STATE-vs-TRAIT DISCORDANCE AUDIT (SCZ Case-Control vs SCZ PRS across 130 comp x pair cells):
+   Spearman rho = -0.0756 (p = 3.9272e-01) | Sign concordance = 50.8%

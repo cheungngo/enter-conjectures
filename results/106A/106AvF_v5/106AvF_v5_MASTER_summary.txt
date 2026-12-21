@@ -1,0 +1,56 @@
+==============================================================================================
+STUDY 106AvF (v5.0 — ENTER-SIS 4.4) MASTER SUMMARY (100% LIVE LINCS + OPENFDA TRUE-PS)
+Elapsed: 13.15s | Signatures: 350,000 | Meta: 261,482 | BAR_INCREMENT=0
+==============================================================================================
+
+1. TOP 15 MONOTHERAPIES (5-STATE IUT, BOOTSTRAP 95% CI, DUAL-HAZARD & TYPED bot_MISS)
+            drug                     class confidence_tier  n_sig_total  n_cell_lines  mean_Z_5State  mean_Z_5State_CI_lo  mean_Z_5State_CI_hi  n_states_reversed  p_IUT_5State_norm  cloz_OCD_hazard_Z  ppd_bioenerg_hazard_Z  net_therapeutic_idx  dual_hazard_net_idx missing_tag
+       Memantine             Clinical_NMDA High_Conf_N>=10           11             6         -1.025               -1.222               -0.874                  5           0.195686             -0.048                  0.836                1.025                0.607            
+       Metformin              Adjunct_AMPK High_Conf_N>=10           69            19         -0.897               -0.929               -0.873                  5           0.193354             -0.834                  0.829                0.897                0.482            
+    Sulforaphane            CGR_Redox_Nrf2 High_Conf_N>=10          206            28         -0.507               -0.855                0.179                  4           0.804942             -0.891                 -0.853                0.507                0.507            
+        Riluzole          Adjunct_GluClear High_Conf_N>=10          104            42         -0.344               -0.882                0.360                  3           0.814411             -0.984                 -0.902                0.344                0.344            
+       Clozapine         Antipsychotic_TRS High_Conf_N>=10          111            29         -0.009               -0.706                0.676                  2           0.812846             -0.868                 -0.851                0.009                0.009            
+       Forskolin              CGR_cAMP_PKA High_Conf_N>=10          126            44          0.153               -0.532                0.836                  2           0.799980              0.005                 -0.856               -0.158               -0.155            
+     Roflumilast             Clinical_PDE4 High_Conf_N>=10          235            61          0.160               -0.517                0.837                  2           0.802761             -0.850                 -0.872               -0.160               -0.160            
+       Bupropion     Clinical_NDRI_CYP2D6i High_Conf_N>=10           77            16          0.160               -0.547                0.866                  2           0.823207             -0.854                 -0.010               -0.160               -0.160            
+         Lithium            Clinical_GSK3B High_Conf_N>=10            9             2          0.170               -0.355                0.695                  2           0.816529             -0.882                 -0.049               -0.170               -0.170            
+       Valproate        Clinical_HDAC_Mood High_Conf_N>=10          178            61          0.184               -0.523                0.884                  2           0.829884             -0.849                 -0.914               -0.184               -0.184            
+    Pioglitazone             Adjunct_PPARg High_Conf_N>=10           75            21          0.186               -0.518                0.890                  2           0.828204             -0.875                 -0.891               -0.186               -0.186            
+NMN_Nicotinamide              CGR_NAD_Mito High_Conf_N>=10           77            18          0.205               -0.500                0.911                  2           0.841315             -0.881                  0.863               -0.205               -0.637            
+     Minocycline         Adjunct_Microglia High_Conf_N>=10            7             4          0.282               -0.308                0.891                  1           0.869921              0.000                  0.849               -0.282               -0.706            
+      Quetiapine         Antipsychotic_SGA High_Conf_N>=10          115            28         -0.533               -0.889                0.151                  4           0.794399              0.852                  0.858               -0.320               -0.323            
+      Lurasidone Antipsychotic_SGA_Neutral High_Conf_N>=10           86            16          0.335               -0.190                0.841                  1           0.805478             -0.829                  0.909               -0.335               -0.790            
+
+2. TOP 12 CGR & ADJUNCT STACKS (FULL-UNIVERSE N=2,000 PERMUTATION IUT)
+                                stack  k_drugs  mean_Z_5State  worst_state_Z weakest_state  p_perm_IUT_5State  FDR_IUT_5State  stack_cloz_haz_Z  stack_ppd_haz_Z  stack_net_idx  concordant_5of5
+             Pair_Memantine_Metformin        2         -0.961         -0.880        State1           0.199900        0.669265            -0.441            0.833          0.961             True
+     Triplet_Memantine_Metformin_Sulf        3         -0.810         -0.308        State4           0.359320        0.669265            -0.591            0.271          0.810             True
+          Pair_Memantine_Sulforaphane        2         -0.766         -0.010        State4           0.481259        0.669265            -0.470           -0.009          0.766             True
+          Pair_Metformin_Sulforaphane        2         -0.702         -0.022        State4           0.433783        0.669265            -0.863           -0.012          0.702             True
+  Quad_Memantine_Metformin_Sulf_Riluz        4         -0.693         -0.444        State5           0.258871        0.669265            -0.689           -0.023          0.693             True
+              Pair_Memantine_Riluzole        2         -0.685          0.019        State5           0.542729        0.669265            -0.516           -0.033          0.685            False
+Triplet_Clozapine_Memantine_Metformin        3         -0.643         -0.329        State5           0.298851        0.669265            -0.583            0.272          0.643             True
+              Pair_Metformin_Riluzole        2         -0.620         -0.032        State5           0.433283        0.669265            -0.909           -0.037          0.620             True
+             Pair_Clozapine_Memantine        2         -0.517         -0.014        State5           0.461269        0.669265            -0.458           -0.007          0.517             True
+     Triplet_Clozapine_Sulf_Metformin        3         -0.471         -0.012        State4           0.522739        0.669265            -0.864           -0.292          0.471             True
+             Pair_Clozapine_Metformin        2         -0.453          0.005        State2           0.516742        0.669265            -0.851           -0.011          0.453            False
+               Pair_Memantine_Lithium        2         -0.428          0.023        State5           0.557721        0.669265            -0.465            0.394          0.428            False
+
+3. LIVE OPENFDA FAERS TRUE-PS ELEMENT-WISE PHARMACOVIGILANCE AUDIT
+        drug  faers_total_reports  n_sampled  n_true_ps  true_ps_frac  ps_psych_ocd_pct  ps_metabolic_pct  ps_eps_sedation_pct  psych_OR_vs_Clozapine  psych_p_vs_Clozapine          status
+   Memantine                17440        100         44          0.44              6.82              9.09                15.91                  0.258              0.028494 LIVE_TRUE_PS_OK
+   Metformin               439326        100         16          0.16              0.00             37.50                 0.00                  0.000              0.037786 LIVE_TRUE_PS_OK
+    Riluzole                 1901        100         68          0.68              4.41              0.00                 8.82                  0.163              0.002062 LIVE_TRUE_PS_OK
+   Clozapine                82470        100         86          0.86             22.09             11.63                18.60                  1.000              1.000000 LIVE_TRUE_PS_OK
+  Quetiapine               114031        100         67          0.67             29.85              4.48                23.88                  1.501              0.350100 LIVE_TRUE_PS_OK
+     Lithium                44405        100         36          0.36             38.89             11.11                41.67                  2.244              0.074054 LIVE_TRUE_PS_OK
+   Valproate                33337        100         79          0.79             12.66              1.27                 7.59                  0.511              0.151512 LIVE_TRUE_PS_OK
+Aripiprazole                43964        100         64          0.64             12.50             12.50                18.75                  0.504              0.140241 LIVE_TRUE_PS_OK
+
+4. TOP 5 CLOZAPINE CO-THERAPY RESCUE CANDIDATES
+adjunct_drug             class  cloz_alone_mean_Z  cotherapy_mean_Z_5State  delta_5State_gain  cotherapy_worst_state_Z  delta_worst_state_gain  cotherapy_cloz_haz_Z  cotherapy_ppd_haz_Z  cotherapy_n_states_rev  cotherapy_net_idx
+   Memantine     Clinical_NMDA             -0.009                   -0.517              0.508                   -0.014                   0.903                -0.458               -0.007                       5              0.517
+   Metformin      Adjunct_AMPK             -0.009                   -0.453              0.444                    0.005                   0.883                -0.851               -0.011                       4              0.453
+  Quetiapine Antipsychotic_SGA             -0.009                   -0.271              0.262                    0.005                   0.884                -0.008                0.004                       4              0.271
+Sulforaphane    CGR_Redox_Nrf2             -0.009                   -0.258              0.249                    0.434                   0.455                -0.879               -0.852                       3              0.258
+    Riluzole  Adjunct_GluClear             -0.009                   -0.176              0.168                    0.861                   0.027                -0.926               -0.876                       3              0.176

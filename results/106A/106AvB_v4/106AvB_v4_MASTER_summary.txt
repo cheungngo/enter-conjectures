@@ -1,0 +1,54 @@
+==============================================================================
+STUDY 106AvB (v4.0 — ENTER-SIS 4.4) MASTER SUMMARY
+Elapsed: 0.03s | BAR_INCREMENT=0 | PUBLIC_DATA_ONLY=True
+==============================================================================
+
+1. VMP CHRONICITY ESCALATION & ORTHOGONALITY TO DMPs
+                             comparison  n_features  n_VMP_FDR05  n_DMP_FDR05  n_overlap  pct_VMP_in_DMP  vmp_rate_per_100k
+       Within_106AvB_CpG:Stage1_FEP_VMP      437329            1            0          0            0.00           0.228661
+     Within_106AvB_CpG:Chronic_All4_VMP      469804          928           15          1            0.11         197.529182
+Within_106AvB_CpG:Drift_2B_Direct_IoPPN      469492          885           27          0            0.00         188.501615
+     Within_106AvB_CpG:Drift_2_Combined      437003         2733           26          0            0.00         625.396164
+   Within_106AvB_CpG:Brain_GSE74193_VMP      470870            5            0          0            0.00           1.061864
+Fisher Exact Escalation (Chronic_All4 vs Stage1_FEP): OR=865.6, p=2.180e-263
+Fisher Exact Escalation (Drift_2_Combined vs Stage1_FEP): OR=2752.2, p=0.000e+00
+
+2. CLOCK IEAA-REDOX/KENNEDY/MITO RANDOM-EFFECTS META-ANALYSIS (FISHER Z)
+            scope           axis  k  N_total    rho_re     p_re   FDR_re        I2
+      All_Cohorts          ACOX1 12     4096 -0.027922 0.075141 0.375813  0.000000
+      All_Cohorts SLC7A11_SLC1A2 12     4096 -0.011712 0.628778 0.968211 57.060279
+      All_Cohorts    CGR_Kennedy 12     4096  0.047915 0.093953 0.375813 69.292229
+      All_Cohorts   CGR_Mito_NAD 12     4096  0.013203 0.632768 0.968211 67.019804
+   SCZ_Cases_Only          ACOX1  5     1835 -0.012144 0.604392 0.968211  0.000000
+   SCZ_Cases_Only SLC7A11_SLC1A2  5     1835  0.001664 0.968211 0.968211 68.310194
+   SCZ_Cases_Only    CGR_Kennedy  5     1835  0.027855 0.606109 0.968211 81.095009
+   SCZ_Cases_Only   CGR_Mito_NAD  5     1835  0.004094 0.911217 0.968211 59.043719
+        CTRL_Only          ACOX1  6     2070 -0.042015 0.071004 0.375813  9.229441
+        CTRL_Only SLC7A11_SLC1A2  6     2070 -0.009095 0.774106 0.968211 49.821876
+        CTRL_Only    CGR_Kennedy  6     2070  0.049420 0.141587 0.453079 55.458359
+        CTRL_Only   CGR_Mito_NAD  6     2070  0.003690 0.934860 0.968211 75.301531
+Chronic_SCZ_Blood          ACOX1  3     1115 -0.002409 0.948801 0.968211 35.607575
+Chronic_SCZ_Blood SLC7A11_SLC1A2  3     1115 -0.049381 0.210862 0.562299 41.875323
+Chronic_SCZ_Blood    CGR_Kennedy  3     1115 -0.014866 0.827344 0.968211 80.467598
+Chronic_SCZ_Blood   CGR_Mito_NAD  3     1115 -0.051554 0.086154 0.375813  0.000000
+
+3. MODULE ENRICHMENT ACAT OMNIBUS (TOP 10)
+                         module  n_stages  mean_frac_hypervar  acat_p_MWU  acat_p_Perm             top_stage  min_MWU_p  acat_FDR_Perm
+         CGR_LTP_TrkB_mTOR_Core         6            0.511560    0.127337     0.146425    Brain_GSE74193_VMP   0.050024       0.962745
+   CGR_PRC1_Senescence_MHC_074D         6            0.464362    0.377067     0.486176    Brain_GSE74193_VMP   0.089695       0.962745
+              CGR_Mito_NAD_082A         6            0.456302    0.743935     0.512226    Brain_GSE74193_VMP   0.297072       0.962745
+    CGR_RHOA_ERBB4_Cytoskeletal         6            0.483525    0.316622     0.513404      Drift_2_Combined   0.125847       0.962745
+            097AvC_Preferential         6            0.503136    0.653047     0.648628    Brain_GSE74193_VMP   0.247501       0.962745
+         097AvC_Concordant_Core         6            0.497545    0.717152     0.762792        Drift_2A_Indep   0.484163       0.962745
+            CGR_Astro_Glu_Redox         6            0.513648    0.824224     0.831251      Chronic_All4_VMP   0.163477       0.962745
+    097AvC_Discordant_Modifiers         6            0.461613    0.659030     0.859070 Drift_2B_Direct_IoPPN   0.066982       0.962745
+CGR_Glycerophospholipid_Kennedy         6            0.528033    0.940869     0.962745      Chronic_All4_VMP   0.108812       0.962745
+
+4. 097AvC DISCORDANT vs CONCORDANT HEAD-TO-HEAD (ACAT omnibus p=2.4993e-01)
+                stage  disc_mean_neglogp  conc_mean_neglogp  disc_frac_hypervar  conc_frac_hypervar  MWU_p_Disc_gt_Conc
+       Stage1_FEP_VMP              0.142              0.464               0.546               0.529            0.722222
+     Chronic_All4_VMP              0.424              0.323               0.428               0.447            0.452381
+       Drift_2A_Indep              0.168              0.630               0.472               0.532            0.634921
+Drift_2B_Direct_IoPPN              1.005              0.322               0.445               0.442            0.055556
+     Drift_2_Combined              0.682              0.406               0.417               0.474            0.206349
+   Brain_GSE74193_VMP              0.348              0.367               0.461               0.562            0.452381

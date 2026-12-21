@@ -1,0 +1,57 @@
+==============================================================================
+STUDY 106AvC (v4.0 — ENTER-SIS 4.4) MASTER SUMMARY
+Elapsed: 0.07s | BAR_INCREMENT=0 | PUBLIC_DATA_ONLY=True
+==============================================================================
+
+1. CALIBRATION & SKIP AUDIT (Micro_SCZ = bot_MISS[INSUFFICIENT_BIOLOGICAL_REPLICATES_N1])
+             contrast  n_samples  lambda_raw  lambda_bacon                         status
+       SCZ_x_NeuN_pos        451      1.1633        1.1272                             OK
+SCZ_x_Glia_OligoAstro        451      0.9354        1.0598                             OK
+      SCZ_x_Microglia        451      2.4994        1.0952                             OK
+     SCZ_x_NeuN_Joint        451      1.2189        1.1223                             OK
+SCZ_x_Microglia_Joint        451      1.7436        1.0956                             OK
+            Micro_SCZ          9         NaN           NaN SKIPPED_N_CASE_1_DONOR(16-062)
+             Micro_BD         18      2.2507        1.4651                             OK
+            Micro_MDD         11      1.5878        1.2192                             OK
+  Micro_CrossDisorder         22      1.3691        1.0767                             OK
+
+2. LIVE COMPOSITIONAL AITCHISON CLR & ILR SIMPLEX AUDIT (GSE74193 ADULT dlPFC, HC3 SE)
+        model          scale                target  n_donors  n_scz  n_ctrl  beta_SCZ   se_HC3     t_HC3    p_HC3
+   Unadjusted Raw_Proportion        frac_Microglia       431    191     240  0.000215 0.002715  0.079257 0.936828
+   Unadjusted  Aitchison_CLR          CLR_NeuN_pos       431    191     240  0.053366 0.058872  0.906466 0.364689
+   Unadjusted  Aitchison_CLR   CLR_Glia_OligoAstro       431    191     240 -0.068541 0.077422 -0.885297 0.375996
+   Unadjusted  Aitchison_CLR         CLR_Microglia       431    191     240  0.015176 0.124225  0.122163 0.902770
+   Unadjusted  Aitchison_ILR ILR_Microglia_vs_Rest       431    191     240  0.018586 0.152144  0.122163 0.902770
+ Age_Adjusted Raw_Proportion        frac_Microglia       431    191     240  0.007075 0.002383  2.969469 0.002983
+ Age_Adjusted  Aitchison_CLR          CLR_NeuN_pos       431    191     240 -0.111540 0.051655 -2.159305 0.030826
+ Age_Adjusted  Aitchison_CLR   CLR_Glia_OligoAstro       431    191     240 -0.226576 0.072889 -3.108486 0.001880
+ Age_Adjusted  Aitchison_CLR         CLR_Microglia       431    191     240  0.338115 0.114240  2.959680 0.003080
+ Age_Adjusted  Aitchison_ILR ILR_Microglia_vs_Rest       431    191     240  0.414105 0.139915  2.959680 0.003080
+Full_Adjusted Raw_Proportion        frac_Microglia       431    191     240  0.007715 0.002725  2.830743 0.004644
+Full_Adjusted  Aitchison_CLR          CLR_NeuN_pos       431    191     240 -0.064854 0.056778 -1.142232 0.253358
+Full_Adjusted  Aitchison_CLR   CLR_Glia_OligoAstro       431    191     240 -0.185544 0.079649 -2.329515 0.019832
+Full_Adjusted  Aitchison_CLR         CLR_Microglia       431    191     240  0.250398 0.126154  1.984863 0.047160
+Full_Adjusted  Aitchison_ILR ILR_Microglia_vs_Rest       431    191     240  0.306673 0.154506  1.984863 0.047160
+
+3. JOINT-2df vs MARGINAL COMPARTMENT AUDIT (85 ANCHORS)
+ n_anchors  spearman_r_NeuN_Marg_vs_Joint_Z  spearman_r_Micro_Marg_vs_Joint_Z  n_NeuN_Marg_p05  n_NeuN_Joint_p05  n_Micro_Marg_p05  n_Micro_Joint_p05
+        85                         0.445105                          0.269103               10                13                14                  7
+
+4. DOMINANT COMPARTMENT DISTRIBUTION (85 ANCHORS)
+dominant_compartment  n_anchors
+           Microglia         30
+            NeuN_pos         30
+     Glia_OligoAstro         25
+
+5. MODULE ENRICHMENT ACAT OMNIBUS (TOP 10)
+                         module  n_stages  acat_p_MWU  acat_p_Perm             top_stage  min_MWU_p  acat_FDR_Perm
+        Oligo_Myelin_Peroxisome         8    0.534295     0.039300       SCZ_x_Microglia   0.057505       0.263448
+  105AvD_Microglia_Reactive_DAM         8    0.022066     0.058203              Micro_BD   0.003425       0.263448
+            097AvC_Preferential         8    0.033525     0.079853       SCZ_x_Microglia   0.010002       0.263448
+   105AvD_Microglia_Homeostatic         8    0.063482     0.115248   Micro_CrossDisorder   0.012875       0.263448
+         CGR_LTP_TrkB_mTOR_Core         8    0.080403     0.131724 SCZ_x_Glia_OligoAstro   0.022386       0.263448
+   CGR_PRC1_Senescence_MHC_074D         8    0.148683     0.254447        SCZ_x_NeuN_pos   0.063228       0.424079
+CGR_Glycerophospholipid_Kennedy         8    0.107417     0.377824        SCZ_x_NeuN_pos   0.021843       0.475186
+         105AvD_Astro_Glu_Redox         8    0.402627     0.380148        SCZ_x_NeuN_pos   0.202746       0.475186
+    097AvC_Discordant_Modifiers         8    0.566626     0.506930 SCZ_x_Glia_OligoAstro   0.202875       0.563255
+         097AvC_Concordant_Core         8    0.876184     0.891720 SCZ_x_Glia_OligoAstro   0.381662       0.891720

@@ -1,0 +1,64 @@
+==============================================================================
+STUDY 106AvA (v8.0 — ENTER-SIS 4.4) MASTER SUMMARY
+Elapsed: 0.08s | BAR_INCREMENT=0 | PUBLIC_DATA_ONLY=True
+==============================================================================
+
+1. CALIBRATION INFLATION REDUCTION (RAW -> NEG-CTRL RUV -> BACON)
+   cohort                       contrast  n_cpgs  lambda_raw  lambda_ruv  lambda_bacon  excess_lambda_reduction_pct
+ GSE84727                  Chron_vs_CTRL  419233      1.8623      2.0349        1.1762                    79.566276
+ GSE80417                  Chron_vs_CTRL  469334      2.0543      2.0503        1.1411                    86.616713
+GSE147221                  Chron_vs_CTRL  469758      2.5194      2.7100        1.1090                    92.826116
+GSE152026                    FEP_vs_CTRL  847885      0.9808      1.1916        1.0598                          NaN
+GSE152027                    FEP_vs_CTRL  469492      2.4566      2.4414        1.1228                    91.569408
+GSE152027 Direct_Chron_vs_FEP_AgeRescued  469492      3.9823      4.2778        1.2168                    92.730443
+GSE152027       Chron_vs_CTRL_AgeRescued  469492      1.8594      2.2130        1.1749                    79.648592
+ GSE74193             Brain_v7_RUV_BACON  470870      3.0721      3.4872        1.1153                    94.435597
+
+2. EPIGENETIC AGE ACCELERATION (EAA) RANDOM-EFFECTS META-ANALYSIS
+        group  k   beta_re    se_re     p_re        I2     tau2
+  Chronic_SCZ  3  0.013817 1.192730 0.990757 89.608136 3.747722
+          FEP  2 -1.867934 2.175404 0.390528 96.284231 9.113881
+All_Blood_SCZ  5 -0.741975 1.023507 0.468493 92.687272 4.784094
+Formal Contrast (Chronic_SCZ - FEP): delta=+1.882 yrs (SE=2.481, Z=+0.76, p=4.482e-01)
+
+3. BLOOD-TO-BRAIN CONCORDANCE FLIP AUDIT (FISHER r-to-z: CHRONIC vs FEP)
+   stratum  rho_FEP_vs_Brain  n_FEP  rho_Chronic_vs_Brain  n_Chronic  delta_rho_Chron_minus_FEP  Z_fisher_flip  p_fisher_flip  FDR_fisher_flip
+All_Probes            0.0444  19719               -0.0347      19741                    -0.0791      -7.860113   3.837877e-15     1.151363e-14
+ Gene_Body            0.0927  17892                0.0286      18049                    -0.0641      -6.100068   1.060231e-09     1.590346e-09
+  Promoter            0.0334  19113               -0.0253      19158                    -0.0587      -5.743023   9.300114e-09     9.300114e-09
+
+4. MODULE ENRICHMENT ACAT OMNIBUS (TOP 10)
+                         module  n_stages  acat_p_MWU  acat_p_Perm  max_abs_mean_Z            top_stage  min_MWU_p  acat_FDR_Perm
+CGR_Glycerophospholipid_Kennedy         6    0.023305     0.006043        0.463752           Stage1_FEP   0.004268       0.054389
+         CGR_LTP_TrkB_mTOR_Core         6    0.017905     0.209592        0.457905 Stage2B_Direct_IoPPN   0.002980       0.679254
+          097AvC_Discordant_Mod         6    0.125976     0.226418        0.380897      Stage2_Combined   0.056278       0.679254
+    CGR_RHOA_ERBB4_Cytoskeletal         6    0.080351     0.483573        0.286831       Brain_v7_BACON   0.038013       0.995572
+            097AvC_Preferential         6    0.271667     0.678726        0.175988       Brain_v7_BACON   0.022111       0.995572
+   CGR_PRC1_Senescence_MHC_074D         6    0.549983     0.740747        0.073225       Brain_v7_BACON   0.315754       0.995572
+              CGR_Mito_NAD_082A         6    0.943777     0.905293        0.232652           Stage1_FEP   0.507640       0.995572
+            CGR_Astro_Glu_Redox         6    0.735237     0.951642        0.326505       Brain_v7_BACON   0.485779       0.995572
+         097AvC_Concordant_Core         6    0.996740     0.995572        0.432037 Stage2B_Direct_IoPPN   0.103057       0.995572
+
+5. REPLICATION TIER BREAKDOWN (2,508 TIER-ASSIGNED GENES)
+             replication_tier  n_genes
+Tier2_IndepChronic_Replicated     1883
+     Tier3_FEP_Onset_Specific      571
+    Tier1_PanCohort_Unanimous       54
+
+6. TOP 15 097AvC/CGR ANCHORS BY 4-STAGE ACAT OMNIBUS
+  gene             trajectory_class          replication_tier brain_alignment_class  acat_p_4stage  acat_FDR_4stage
+  DLG4             Early_Persistent Tier1_PanCohort_Unanimous            Brain_Null   2.594663e-11     1.113400e-09
+CAMK2A             Late_Progressive Tier1_PanCohort_Unanimous  Peripheral_Divergent   2.619766e-11     1.113400e-09
+GRIN2A             Late_Progressive Tier1_PanCohort_Unanimous            Brain_Null   3.031234e-09     8.588495e-08
+ KALRN             Late_Progressive Tier1_PanCohort_Unanimous            Brain_Null   1.457753e-08     3.097726e-07
+ ERBB4             Early_Persistent Tier1_PanCohort_Unanimous  Peripheral_Divergent   3.264712e-08     5.550011e-07
+  NT5E         Null_or_Subthreshold                  Unranked            Brain_Null   4.879830e-08     6.913093e-07
+TXNRD1         Null_or_Subthreshold                  Unranked  Peripheral_Divergent   1.741337e-07     2.114481e-06
+  CPA1             Late_Progressive Tier1_PanCohort_Unanimous  Peripheral_Divergent   2.098388e-07     2.229537e-06
+ RING1             Late_Progressive Tier1_PanCohort_Unanimous  Peripheral_Divergent   5.141403e-07     4.855770e-06
+  PLD1         Null_or_Subthreshold                  Unranked  Peripheral_Divergent   6.194682e-07     5.265480e-06
+  PLD2             Late_Progressive                  Unranked            Brain_Null   1.710013e-06     1.321374e-05
+  AKT3         Null_or_Subthreshold                  Unranked      Brain_Concordant   3.703051e-06     2.622995e-05
+  CBX6             Late_Progressive Tier1_PanCohort_Unanimous            Brain_Null   4.184724e-06     2.736166e-05
+  RAC1             Late_Progressive Tier1_PanCohort_Unanimous  Peripheral_Divergent   5.009285e-06     3.041352e-05
+  NRG1 Early_Transient_Compensatory  Tier3_FEP_Onset_Specific            Brain_Null   7.848739e-06     4.258512e-05
