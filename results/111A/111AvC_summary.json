@@ -1,0 +1,211 @@
+{
+  "study_id": "111AvC",
+  "title": "X-Chromosome Inactivation Erosion and Female hiPSC Confounding Atlas",
+  "gse322198_donor_hierarchy": {
+    "total_geo_records": 228,
+    "unique_donor_cell_lines": 6,
+    "cell_line_counts": {
+      "GHI26": 46,
+      "GHI49": 46,
+      "CD19": 45,
+      "CW20107": 44,
+      "CD14": 24,
+      "KOLF2.2J": 23
+    },
+    "unique_batches": 12,
+    "unique_lof_targets": 67,
+    "gene_row_labels_present_in_tsv": false,
+    "audit_note": "GSE322198_iPSC_B4-B13_rawCounts.tsv.gz (56,125 x 228) omits gene-ID row labels on GEO FTP; cannot assign XIST without unlabeled-row guessing (prohibited by ENTER-SIS 4.4)."
+  },
+  "female_brain_xci_cohort": {
+    "accession": "GSE53987_PFC_Female",
+    "n_female_donors": 17,
+    "n_scz": 8,
+    "n_ctrl": 9
+  },
+  "xci_proxy_metrics": {
+    "n_x_escape": 6,
+    "n_x_reactivation": 10,
+    "xist_present": true
+  },
+  "autosomal_confounding": [
+    {
+      "module_id": "M05",
+      "module_name": "Glycolysis",
+      "n_female_donors": 17,
+      "rho_xist": -0.4338,
+      "p_xist": 0.08189345203365929,
+      "rho_xci_erosion": 0.1618,
+      "p_xci_erosion": 0.5350755062766513,
+      "rho_x_autosome": -0.0735,
+      "p_x_autosome": 0.779127287251723,
+      "q_bh_f03": 0.611514864316173
+    },
+    {
+      "module_id": "M07",
+      "module_name": "OXPHOS complexes I-V",
+      "n_female_donors": 17,
+      "rho_xist": -0.4755,
+      "p_xist": 0.05372273084018872,
+      "rho_xci_erosion": 0.2279,
+      "p_xci_erosion": 0.37891058826948365,
+      "rho_x_autosome": -0.0588,
+      "p_x_autosome": 0.8225588681711514,
+      "q_bh_f03": 0.6062569412311738
+    },
+    {
+      "module_id": "M11",
+      "module_name": "ER calcium uptake",
+      "n_female_donors": 17,
+      "rho_xist": 0.1863,
+      "p_xist": 0.4740951399440866,
+      "rho_xci_erosion": -0.3799,
+      "p_xci_erosion": 0.13254890262758873,
+      "rho_x_autosome": -0.2034,
+      "p_x_autosome": 0.4335552308263205,
+      "q_bh_f03": 0.3534637403402366
+    },
+    {
+      "module_id": "M03",
+      "module_name": "MAPK-associated signaling",
+      "n_female_donors": 17,
+      "rho_xist": 0.2819,
+      "p_xist": 0.27305989737995473,
+      "rho_xci_erosion": 0.174,
+      "p_xci_erosion": 0.5041495460552974,
+      "rho_x_autosome": 0.2623,
+      "p_x_autosome": 0.309208659898238,
+      "q_bh_f03": 0.611514864316173
+    },
+    {
+      "module_id": "M04",
+      "module_name": "AKT-mTOR-associated signaling",
+      "n_female_donors": 17,
+      "rho_xist": 0.1642,
+      "p_xist": 0.5288225629141268,
+      "rho_xci_erosion": 0.5098,
+      "p_xci_erosion": 0.036568145531216414,
+      "rho_x_autosome": 0.5613,
+      "p_x_autosome": 0.019063465403200246,
+      "q_bh_f03": 0.14627258212486566
+    },
+    {
+      "module_id": "M17",
+      "module_name": "Synaptic maintenance",
+      "n_female_donors": 17,
+      "rho_xist": 0.0368,
+      "p_xist": 0.8885928675683452,
+      "rho_xci_erosion": 0.0907,
+      "p_xci_erosion": 0.7292353374489888,
+      "rho_x_autosome": 0.3701,
+      "p_x_autosome": 0.1436754727309515,
+      "q_bh_f03": 0.7292353374489888
+    },
+    {
+      "module_id": "M21",
+      "module_name": "Proteostasis and chaperonin coordination",
+      "n_female_donors": 17,
+      "rho_xist": 0.0588,
+      "p_xist": 0.8225588681711514,
+      "rho_xci_erosion": 0.5196,
+      "p_xci_erosion": 0.03253716699175945,
+      "rho_x_autosome": 0.1078,
+      "p_x_autosome": 0.6803504180481621,
+      "q_bh_f03": 0.14627258212486566
+    },
+    {
+      "module_id": "M23",
+      "module_name": "DNA repair and genome maintenance",
+      "n_female_donors": 17,
+      "rho_xist": 0.2328,
+      "p_xist": 0.36845965485437604,
+      "rho_xci_erosion": 0.2892,
+      "p_xci_erosion": 0.2602032490665047,
+      "rho_x_autosome": 0.1912,
+      "p_x_autosome": 0.46232612062451384,
+      "q_bh_f03": 0.5204064981330094
+    }
+  ],
+  "female_9_candidate_xci_enrichment": {
+    "n_tested": 9,
+    "median_abs_rho_candidates": 0.1887,
+    "median_abs_rho_background": 0.2279,
+    "mwu_p_greater": 0.24398254305824718,
+    "per_gene": {
+      "ABCA8": {
+        "rho": 0.5392,
+        "p": 0.025503680315881926
+      },
+      "NR4A2": {
+        "rho": 0.1078,
+        "p": 0.6803504180481621
+      },
+      "PRPH2": {
+        "rho": -0.5098,
+        "p": 0.036568145531216414
+      },
+      "EMCN": {
+        "rho": -0.1887,
+        "p": 0.4681922842798525
+      },
+      "FAM20A": {
+        "rho": -0.4093,
+        "p": 0.10278434681514409
+      },
+      "PLN": {
+        "rho": -0.0858,
+        "p": 0.7433950261372769
+      },
+      "OSR2": {
+        "rho": 0.1495,
+        "p": 0.5668307307163287
+      },
+      "CST1": {
+        "rho": -0.1803,
+        "p": 0.48873997369207633
+      },
+      "SULT1B1": {
+        "rho": -0.4828,
+        "p": 0.049621589642258206
+      }
+    }
+  },
+  "xci_attenuation": [
+    {
+      "module_id": "M05",
+      "module_name": "Glycolysis",
+      "beta_diag_raw": -0.3697,
+      "beta_diag_xci_adj": -0.3629,
+      "attenuation_pct": 1.83
+    },
+    {
+      "module_id": "M07",
+      "module_name": "OXPHOS complexes I-V",
+      "beta_diag_raw": -0.611,
+      "beta_diag_xci_adj": -0.6187,
+      "attenuation_pct": -1.26
+    },
+    {
+      "module_id": "M11",
+      "module_name": "ER calcium uptake",
+      "beta_diag_raw": -0.0274,
+      "beta_diag_xci_adj": -0.0242,
+      "attenuation_pct": 11.68
+    },
+    {
+      "module_id": "M24",
+      "module_name": "Original schizophrenia candidate signatures",
+      "beta_diag_raw": 0.0764,
+      "beta_diag_xci_adj": 0.077,
+      "attenuation_pct": -0.89
+    }
+  ],
+  "bot_miss_codes": [
+    "bot_MISS[ORIGINAL_TOP_XCI_STATUS_UNMEASURED]",
+    "bot_MISS[XIST_EXPRESSION_NOT_DEFINITIVE_XCI_STATUS]",
+    "bot_MISS[GSE322198_GENE_ROW_LABELS_OMITTED_ON_GEO]",
+    "bot_MISS[GSE262239_BISMARK_AMPLICON_NOT_RNA_MATRIX]"
+  ],
+  "rigor_grade": "S4",
+  "evidence_tier": "B"
+}

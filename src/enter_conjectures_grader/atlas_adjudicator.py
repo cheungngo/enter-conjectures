@@ -523,4 +523,78 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
                 )
             )
 
+
+    # DRIFT-15: Suite 110C-R2 C-AUDIT-01..18 cross-suite enforcement & fetch_data portability/RFC8259 fix (v21.0.0)
+    p_110c_ms = repo / "results" / "110C" / "110C_MASTER_SUMMARY.json"
+    if p_110c_ms.is_file():
+        d_110c = json.loads(p_110c_ms.read_text(encoding="utf-8"))
+        if d_110c.get("n_studies") == 13:
+            issues.append(
+                LegacyDriftRecord(
+                    issue_id="DRIFT-15",
+                    category="CROSS_SUITE_AUDIT_AND_PORTABILITY_HARDENING",
+                    affected_entity="Suite 110C (110Cv0-110CvL, fetch_data.py, 110CvB/D/I/J)",
+                    source_artifact="results/110C/110C_MASTER_SUMMARY.json",
+                    reported_value="Raw 110C fetch_110c_data.py had 1 hardcoded container workspace path & 1 json.dumps without allow_nan=False; notebook Cell 2 had multi-line !pip indent issue",
+                    verified_value="Fixed in v21.0.0 (Fix C10-1..C10-6): scrubbed paths & enforced allow_nan=False; 18/18 C-AUDIT corrections verified (80.0% Porifera substring FP quantified, GSE180240 KCl & GCST006702 reclassified)",
+                    severity="LOW",
+                    resolution_in_grader="Grader verifies 13 Suite 110C-R2 studies, 27 zero_imputed=False bot_MISS witnesses, and 73-file dual-schema SHA-256 manifest.",
+                )
+            )
+
+
+    # DRIFT-16: Suite 110B-R1 portability, LINC03112 crosswalk note, Phipson-Smyth permutation floor & ATP_Synthase aliases (v22.0.0)
+    p_110b_ms = repo / "results" / "110B" / "110B_MASTER_SUMMARY.json"
+    if p_110b_ms.is_file():
+        d_110b = json.loads(p_110b_ms.read_text(encoding="utf-8"))
+        if d_110b.get("n_studies_completed") == 13:
+            issues.append(
+                LegacyDriftRecord(
+                    issue_id="DRIFT-16",
+                    category="PORTABILITY_ANNOTATION_AND_PERMUTATION_HARDENING",
+                    affected_entity="Suite 110B (110Bv0-110BvL, 110BvA crosswalk, 110BvK Spliceosome/ATP_Synthase)",
+                    source_artifact="results/110B/110B_MASTER_SUMMARY.json",
+                    reported_value="Raw Suite 110B scripts had container-specific paths, LINC03112 crosswalk note stated absent in v39 despite in_gencode_v39=True, 110BvK reported exact perm_p=0.0000 for GSE117525 Spliceosome (missing Phipson-Smyth +1 pseudocount), and ATP_Synthase had 0 subunits on GPL570/GPL2700 due to legacy HGNC symbols.",
+                    verified_value="Fixed in v22.0.0 (Fix B10-1..B10-6): hardened 10 suite_110b modules with portable repo-relative/env paths and allow_nan=False, corrected LINC03112 crosswalk note, upgraded permutation p-values to (k+1)/(B+1) (floor 0.000999 at B=1000), added legacy ATP5A1..ATP5O aliases, and sealed 53 result files in dual-schema SHA256_MANIFEST_110B.json.",
+                    severity="MODERATE",
+                    resolution_in_grader="Grader verifies 13 Suite 110B-R1 studies, 16 imputed_as_zero=False bot_MISS witnesses, forensic_audit_v22 on 110BvA/110BvK, and 53-file dual-schema SHA-256 manifest.",
+                )
+            )
+
+
+    # DRIFT-17: Suite 110D-R2 portability, strict RFC 8259 JSON, and dual-schema SHA-256 manifest hardening (v23.0.0)
+    p_110d_ms = repo / "results" / "110D" / "110D_MASTER_SUMMARY.json"
+    if p_110d_ms.is_file():
+        d_110d = json.loads(p_110d_ms.read_text(encoding="utf-8"))
+        if len(d_110d.get("studies", {})) == 13:
+            issues.append(
+                LegacyDriftRecord(
+                    issue_id="DRIFT-17",
+                    category="PORTABILITY_AND_STRICT_JSON_HARDENING",
+                    affected_entity="Suite 110D (110Dv0-110DvL, fetch_data.py, governance.py, stats_engine.py, study_110dv_trans.py)",
+                    source_artifact="results/110D/110D_MASTER_SUMMARY.json",
+                    reported_value="Raw Suite 110D scripts contained container-specific fallback path in fetch_data.py, hardcoded temp path for enter-genomics in governance.py/stats_engine.py and notebook Cell 2, and json.dumps without allow_nan=False in study_110dv_trans.py.",
+                    verified_value="Fixed in v23.0.0 (Fix D10-1..D10-6): scrubbed all hardcoded paths to portable repo-relative/env/tempfile defaults, enforced allow_nan=False, sealed 66 files in dual-schema SHA256_MANIFEST_110D.json, and verified 14 Study-075 claim closures & 25 imputed_as_zero=False bot_MISS witnesses.",
+                    severity="LOW",
+                    resolution_in_grader="Grader verifies 13 Suite 110D-R2 ALS/FTD/MND studies, 14 Study-075 claim closures, 25 bot_MISS witnesses, and 66-file dual-schema SHA-256 manifest.",
+                )
+            )
+
+
+    # DRIFT-18: Suite 111A-R2 portability, strict RFC 8259 JSON, and dual-schema SHA-256 manifest hardening (v24.0.0)
+    p_111a_ms = repo / "results" / "111A" / "111A_MASTER_SUMMARY.json"
+    if p_111a_ms.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-18",
+                category="PORTABILITY_AND_STRICT_JSON_HARDENING",
+                affected_entity="Suite 111A (111Av0-111AvL, core_111a.py, fetch_data.py, Programme_111A_13Studies.ipynb)",
+                source_artifact="results/111A/111A_MASTER_SUMMARY.json",
+                reported_value="Raw Suite 111A core_111a.py and fetch_111a_data.py contained container-specific paths, fetch_111a_data.py omitted allow_nan=False, and notebook Cells 0-1 hardcoded Colab Drive mount paths.",
+                verified_value="Fixed in v24.0.0 (Fix A11-1..A11-6): scrubbed all container/Drive paths to portable env/repo-relative/tempfile defaults, enforced allow_nan=False, sealed 77 files (20 PNGs) in dual-schema SHA256_MANIFEST_111A.json, and verified 18 SCZ-01..SCZ-18 claim closures & 40 bot_MISS witnesses.",
+                severity="LOW",
+                resolution_in_grader="Grader verifies 13 Suite 111A-R2 schizophrenia studies, 18 SCZ claim closures, 40 bot_MISS witnesses, and 77-file dual-schema SHA-256 manifest.",
+            )
+        )
+
     return issues

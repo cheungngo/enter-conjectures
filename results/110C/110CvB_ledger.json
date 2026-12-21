@@ -1,0 +1,113 @@
+{
+  "study_id": "110CvB",
+  "title": "Within-Patient Epileptic Cortical Excitability and Cell-Type Localization",
+  "status": "PASS",
+  "classification": "EQUIVALENT_TO_NULL",
+  "replication_code": "R0",
+  "verified_utc": "2026-12-20T19:13:20Z",
+  "primary_dataset": "GSE25453",
+  "n_paired_patients": 10,
+  "exc_genes_mapped": [
+    "GRIA1",
+    "GRIA2",
+    "GRIA3",
+    "GRIA4",
+    "GRIN1",
+    "GRIN2A",
+    "GRIN2B",
+    "SLC17A6",
+    "SLC17A7"
+  ],
+  "k_genes_mapped": [
+    "KCNQ2",
+    "KCNQ3",
+    "KCNQ5",
+    "KCNJ2",
+    "KCNJ3",
+    "KCNJ6",
+    "KCNJ10"
+  ],
+  "paired_sign_flip": {
+    "n": 10,
+    "mean": 0.0348285037963169,
+    "sd": 0.7407401846794092,
+    "se": 0.2342426138000695,
+    "ci_95": [
+      -0.4950651028571768,
+      0.5647221104498106
+    ],
+    "t_stat": 0.14868560093016928,
+    "t_p": 0.8850799167998524,
+    "p_exact": 0.88671875,
+    "method": "exact_2^10=1024"
+  },
+  "paired_tost_delta_0p5": {
+    "n": 10,
+    "delta": 0.5,
+    "tost_p": 0.03915897994571239,
+    "equivalent": true,
+    "status": "EQUIVALENT_WITHIN_MARGIN"
+  },
+  "negative_control_200_sets_p": 0.8955223880597015,
+  "loo_mean_range": [
+    -0.10494181020808684,
+    0.1859214779750058
+  ],
+  "gse140393_descriptive_localization_only": {
+    "Neuron_NeuN": {
+      "n_sorted_samples": 6,
+      "exc_mean_rld": null,
+      "k_mean_rld": null
+    },
+    "Oligodendrocyte_Olig2": {
+      "n_sorted_samples": 6,
+      "exc_mean_rld": null,
+      "k_mean_rld": null
+    },
+    "Microglia_PU1": {
+      "n_sorted_samples": 6,
+      "exc_mean_rld": null,
+      "k_mean_rld": null
+    }
+  },
+  "gse216877_descriptive_cell_counts": {
+    "Nuclei_FACS-NeuN": 15675,
+    "Human_Nuclei_FACS-NeuN": 13537
+  },
+  "bot_miss": [
+    {
+      "code": "bot_MISS[DISEASE_ACQUISITION_CONFOUNDED]",
+      "study": "110CvB",
+      "reason": "GSE140393 mixes autopsy controls and surgical epilepsy (C-AUDIT-03); restricted strictly to descriptive sorted-nuclei localization.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Primary contrast run on within-patient paired surgical GSE25453.",
+      "recorded_utc": "2026-12-20T19:13:20Z"
+    },
+    {
+      "code": "bot_MISS[NO_WITHIN_PATIENT_CONTROL]",
+      "study": "110CvB",
+      "reason": "GSE216877 has 4 hippocampal dentate-gyrus samples without non-epileptogenic controls (C-AUDIT-04).",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Restricted to cell-type composition inventory.",
+      "recorded_utc": "2026-12-20T19:13:20Z"
+    },
+    {
+      "code": "bot_MISS[INTERVENTIONAL_SEIZURE_SUPPRESSION_NOT_MEASURED]",
+      "study": "110CvB",
+      "reason": "Transcriptional ratios do not establish electrophysiological conductance or seizure suppression.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Mechanistic ceiling.",
+      "recorded_utc": "2026-12-20T19:13:20Z"
+    }
+  ],
+  "scores": {
+    "D": 3.5,
+    "R": 3.8,
+    "Q": 3.8,
+    "C": 3.2,
+    "S": 3.8
+  }
+}

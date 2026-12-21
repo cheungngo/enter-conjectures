@@ -1,0 +1,61 @@
+{
+  "study_id": "110BvL",
+  "title": "Integrated Molecular Resilience Atlas and Externally Validated Age-Prediction Benchmark",
+  "track": "Track IV (Flagship)",
+  "status": "LIVE_PASS",
+  "best_brain_gse11882_to_gse53890": {
+    "experiment": "Brain_GSE11882_to_GSE53890",
+    "model": "Module_Only_Ridge",
+    "n_train": 56,
+    "n_test": 41,
+    "r2": 0.20563673,
+    "mae": 21.33539769,
+    "rmse": 24.73645513,
+    "spearman_rho": 0.46118325,
+    "cal_slope": 1.12958348
+  },
+  "best_brain_gse53890_to_gse11882": {
+    "experiment": "Brain_GSE53890_to_GSE11882",
+    "model": "Module_Only_Ridge",
+    "n_train": 41,
+    "n_test": 56,
+    "r2": 0.21468054,
+    "mae": 18.27136898,
+    "rmse": 21.97086663,
+    "spearman_rho": 0.47514982,
+    "cal_slope": 1.05227293
+  },
+  "muscle_external_classification_gse117525_to_gse8479": {
+    "roc_auc": 0.6338,
+    "accuracy": 0.549,
+    "n_train": 187,
+    "n_test": 51
+  },
+  "ad_age_gap_gse104704": {
+    "ad_mean_gap_yrs": -1.09,
+    "old_mean_gap_yrs": -8.77,
+    "hedges_g_ad_vs_old": 0.70701988,
+    "welch_p": 0.11686725
+  },
+  "bot_misses": [
+    {
+      "study_id": "110BvL",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "Externally validated 16-module age prediction is a research benchmark and not a clinically validated biological-age diagnostic test.",
+      "stage2_source": "Prospective clinical longevity cohort validation",
+      "affected_claim": "Clinical biological-age diagnostic deployment",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    }
+  ],
+  "evidence": {
+    "D": 4,
+    "R": 4,
+    "Q": 4,
+    "C": 4,
+    "S": 4,
+    "score": 100.0,
+    "grade": "A",
+    "verdict": "FLAGSHIP_EXTERNAL_BENCHMARK_VERIFIED"
+  }
+}

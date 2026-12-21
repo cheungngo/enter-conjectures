@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <key id="rel" for="edge" attr.name="relationship" attr.type="string"/>
+  <graph id="EC2026_111A_Dependencies" edgedefault="undirected">
+    <node id="GTEx_v8"/>
+    <node id="GTEx_v10"/>
+    <node id="eQTL_Catalogue_GTEx_v10"/>
+    <node id="BrainSpan"/>
+    <node id="HPA_Brain"/>
+    <node id="GSE355836"/>
+    <node id="KORDS_35112646"/>
+    <node id="GSE322198"/>
+    <node id="GSE262442"/>
+    <node id="Zenodo_18776733"/>
+    <node id="GSE262239"/>
+    <node id="GSE92874"/>
+    <node id="GSE125999"/>
+    <node id="GSE133534"/>
+    <node id="GSE53987_PFC"/>
+    <node id="GSE53987_HPC"/>
+    <node id="GSE53987_STR"/>
+    <node id="GSE21138"/>
+    <node id="GSE307403"/>
+    <node id="GSE307404"/>
+    <node id="Zenodo_18663825"/>
+    <node id="Zenodo_19135970"/>
+    <node id="GSE282551"/>
+    <node id="GSE282552"/>
+    <node id="PGC3_CORE"/>
+    <node id="PGC3_EUR"/>
+    <node id="Bryois_2022_Zenodo"/>
+    <node id="GSE243841"/>
+    <node id="GSE152027"/>
+    <node id="ChEMBL"/>
+    <node id="ClinicalTrials_v2"/>
+    <node id="openFDA_FAERS"/>
+    <edge id="e1" source="GTEx_v8" target="GTEx_v10"><data key="rel">REPROCESSED_RELEASE</data></edge>
+    <edge id="e2" source="GTEx_v10" target="eQTL_Catalogue_GTEx_v10"><data key="rel">SAME_COHORT</data></edge>
+    <edge id="e3" source="GSE355836" target="KORDS_35112646"><data key="rel">SAME_PUBLICATION</data></edge>
+    <edge id="e4" source="GSE322198" target="GSE262442"><data key="rel">SAME_PUBLICATION</data></edge>
+    <edge id="e5" source="GSE322198" target="Zenodo_18776733"><data key="rel">SAME_EXPERIMENT</data></edge>
+    <edge id="e6" source="GSE307403" target="GSE307404"><data key="rel">SAME_DONOR</data></edge>
+    <edge id="e7" source="GSE307403" target="Zenodo_18663825"><data key="rel">SAME_EXPERIMENT</data></edge>
+    <edge id="e8" source="GSE307404" target="Zenodo_19135970"><data key="rel">SAME_EXPERIMENT</data></edge>
+    <edge id="e9" source="GSE282551" target="GSE282552"><data key="rel">SAME_COHORT</data></edge>
+    <edge id="e10" source="PGC3_CORE" target="PGC3_EUR"><data key="rel">SUBSET_OF</data></edge>
+    <edge id="e11" source="GSE53987_PFC" target="GSE53987_HPC"><data key="rel">SAME_DONOR</data></edge>
+    <edge id="e12" source="GSE53987_PFC" target="GSE53987_STR"><data key="rel">SAME_DONOR</data></edge>
+    <edge id="e13" source="GSE53987_HPC" target="GSE53987_STR"><data key="rel">SAME_DONOR</data></edge>
+  </graph>
+</graphml>

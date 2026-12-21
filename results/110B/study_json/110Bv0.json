@@ -1,0 +1,33 @@
+{
+  "study_id": "110Bv0",
+  "title": "Public-Data Discovery, Modality, Annotation and Cohort-Independence Audit",
+  "track": "Preflight",
+  "status": "LIVE_PASS",
+  "n_geo_audited": 17,
+  "n_hydrated_geo": 21,
+  "n_hashed_files": 32,
+  "cohort_overlap_flags": [
+    "GSE11882 subset of GSE48350"
+  ],
+  "bot_misses": [
+    {
+      "study_id": "110Bv0",
+      "sentinel": "bot_MISS[PUBLIC_FILE_NOT_AVAILABLE]",
+      "reason": "GSE253864 (85 MB bed-rest matrix) deferred to Colab Pro Profile-2 stage to preserve sandbox disk quota; primary sleep deprivation tests run live on GSE56931 (N=249) and GSE98566 (N=163).",
+      "stage2_source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE253nnn/GSE253864/matrix/GSE253864_series_matrix.txt.gz",
+      "affected_claim": "Secondary bed-rest comparison in 110BvD",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    }
+  ],
+  "evidence": {
+    "D": 4,
+    "R": 4,
+    "Q": 4,
+    "C": 4,
+    "S": 4,
+    "score": 100.0,
+    "grade": "AUDIT_PASS",
+    "verdict": "PREFLIGHT_VERIFIED"
+  }
+}

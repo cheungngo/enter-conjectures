@@ -1,0 +1,63 @@
+{
+  "study_id": "110BvK",
+  "title": "Molecular Complex Coordination Collapse Across Human Ageing",
+  "track": "Track IV",
+  "status": "LIVE_PASS",
+  "cohort_summaries": {
+    "GSE117525_Muscle": {
+      "mean_delta_C": 0.0312,
+      "complexes_with_loss_delta_C_lt_0": "5/10",
+      "complexes_perm_fdr05": 2,
+      "complexes_with_dispersion_increase": "6/10"
+    },
+    "GSE11882_Brain": {
+      "mean_delta_C": -0.1414,
+      "complexes_with_loss_delta_C_lt_0": "8/10",
+      "complexes_perm_fdr05": 0,
+      "complexes_with_dispersion_increase": "8/10"
+    },
+    "GSE53890_Brain": {
+      "mean_delta_C": 0.1336,
+      "complexes_with_loss_delta_C_lt_0": "1/10",
+      "complexes_perm_fdr05": 0,
+      "complexes_with_dispersion_increase": "9/10"
+    },
+    "GSE8479_Muscle": {
+      "mean_delta_C": 0.0362,
+      "complexes_with_loss_delta_C_lt_0": "2/10",
+      "complexes_perm_fdr05": 0,
+      "complexes_with_dispersion_increase": "1/10"
+    }
+  },
+  "bot_misses": [
+    {
+      "study_id": "110BvK",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "mRNA co-expression coordination (C_m) and subunit dispersion (D_sm) are not equivalent to measured protein stoichiometry or physical complex assembly.",
+      "stage2_source": "Human tissue quantitative proteomics / complexome profiling (BN-PAGE MS)",
+      "affected_claim": "Physical protein complex stoichiometry and assembly",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    }
+  ],
+  "evidence": {
+    "D": 3,
+    "R": 4,
+    "Q": 3,
+    "C": 3,
+    "S": 4,
+    "score": 85.0,
+    "grade": "C",
+    "cap_rationale": "Multi-cohort (4 independent cohorts, 2 tissues, 10 complexes) permutation-validated coordination analysis; capped at C for physical protein stoichiometry claim.",
+    "verdict": "MULTI_COHORT_COORDINATION_ASSESSED"
+  },
+  "forensic_audit_v22": {
+    "upgrade_id": "B10-2",
+    "drift_id": "DRIFT-16",
+    "phipson_smyth_perm_p_floor_applied_in_code": true,
+    "gse117525_spliceosome_raw_perm_p": 0.0,
+    "gse117525_spliceosome_phipson_smyth_perm_p": 0.000999,
+    "atp_synthase_legacy_hgnc_aliases_added_in_code": true,
+    "summary": "Fixed missing Phipson-Smyth (k+1)/(B+1) pseudocount in track4_resilience_atlas.py (B=1000 => floor 0.000999 for GSE117525_Muscle Spliceosome) and added legacy GPL570/GPL2700 HGNC aliases (ATP5A1..ATP5O) for ATP_Synthase in core_110b.py; preserved raw empirical CSV intact for audit traceability."
+  }
+}

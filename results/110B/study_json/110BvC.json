@@ -1,0 +1,74 @@
+{
+  "study_id": "110BvC",
+  "title": "Within-Patient Epileptic Excitability and Potassium-Repolarization Atlas",
+  "track": "Track I",
+  "status": "LIVE_PASS",
+  "gse25453_channel_polarity": "ch1='Adjacent non-spiking tissue' | ch2='Intractible medial temporal lobe epilepsy (spiking) tissue'",
+  "gse25453_primary_delta_S": {
+    "n_patients": 10,
+    "paired_dz": 0.01690072,
+    "ci95": [
+      -0.60294996,
+      0.6367514
+    ],
+    "paired_t_p": 0.95854506,
+    "exact_sign_flip_p": 0.96679688,
+    "lopo_dz_range": [
+      -0.37770712,
+      0.15841575
+    ],
+    "neuronal_adj_intercept": -0.02563488,
+    "neuronal_adj_p": 0.93016777,
+    "gene_coverage": {
+      "Glutamatergic_Excitation": 6,
+      "Potassium_Repolarization": 3,
+      "Inhibitory_Signalling": 4,
+      "Astrocytic_Homeostasis": 3,
+      "Neuronal_Abundance": 2
+    }
+  },
+  "gse31718_replication_delta_S": {
+    "n_patients": 10,
+    "paired_dz": -0.23906568,
+    "ci95": [
+      -0.86766558,
+      0.38953422
+    ],
+    "paired_t_p": 0.46897827,
+    "exact_sign_flip_p": 0.46289062,
+    "lopo_dz_range": [
+      -0.39762838,
+      -0.05053528
+    ],
+    "gene_coverage": {
+      "Glutamatergic_Excitation": 6,
+      "Potassium_Repolarization": 4,
+      "Inhibitory_Signalling": 3,
+      "Astrocytic_Homeostasis": 1,
+      "Neuronal_Abundance": 2
+    }
+  },
+  "cross_cohort_directional_agreement": false,
+  "bot_misses": [
+    {
+      "study_id": "110BvC",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "Within-patient surgical cortical transcriptomics resolves the 110AvG acquisition confound, but cannot establish ion-channel conductance, membrane firing rate, or healthy-brain comparison.",
+      "stage2_source": "Matched human patch-seq / ex vivo cortical slice electrophysiology",
+      "affected_claim": "Direct ion-channel conductance and neuronal excitability",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    }
+  ],
+  "evidence": {
+    "D": 3,
+    "R": 3,
+    "Q": 3,
+    "C": 4,
+    "S": 3,
+    "score": 78.75,
+    "grade": "C",
+    "cap_rationale": "Transcript-only evidence for excitability/repolarization conductance capped at Grade C for mechanistic claim (high within-patient methodological rigor).",
+    "verdict": "DIVERGENT_OR_NULL_WITHIN_PATIENT"
+  }
+}

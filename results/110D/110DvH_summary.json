@@ -1,0 +1,232 @@
+{
+  "study_id": "110DvH",
+  "title": "ALS Skeletal Muscle, Nuclear-Pore, Calcium Handling and Neuromuscular Resilience",
+  "generated_utc": "2026-12-20T19:36:59Z",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "110D",
+    "revision": "110D-R2",
+    "governance_spec": "ENTER-SIS-4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "PRIVATE_GOOGLE_DRIVE_REQUIRED": false,
+    "LOGIN_REQUIRED_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "DONOR_LEVEL_INFERENCE": true,
+    "PSEUDOREPLICATION_ALLOWED": false,
+    "BH_FDR_THRESHOLD": 0.05,
+    "CONFIDENCE_INTERVAL": 0.95,
+    "BAR_INCREMENT": 0,
+    "RANDOM_SEED": 2026110,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "datasets": [
+    "GSE41414 (7 ALS vs 7 ctrl muscle)",
+    "GSE167186 (bulk ageing muscle)",
+    "GTEx v10",
+    "GSE190442"
+  ],
+  "gse41414_labels": {
+    "CON": 7,
+    "ALS": 7
+  },
+  "gse41414_modules": [
+    {
+      "module_id": "M07",
+      "module_name": "Nuclear envelope",
+      "n_genes": 4,
+      "hedges_g_ALS_muscle": 0.2483,
+      "ci95_low": -0.8034,
+      "ci95_high": 1.3,
+      "welch_p": 0.6295239699964653,
+      "bh_q": 0.7194559657102461
+    },
+    {
+      "module_id": "M08",
+      "module_name": "Nuclear-pore transport",
+      "n_genes": 8,
+      "hedges_g_ALS_muscle": 1.4813,
+      "ci95_low": 0.2986,
+      "ci95_high": 2.6639,
+      "welch_p": 0.021327682715547584,
+      "bh_q": 0.0733504692089092
+    },
+    {
+      "module_id": "M09",
+      "module_name": "Calcium handling and SOCE",
+      "n_genes": 7,
+      "hedges_g_ALS_muscle": -0.1242,
+      "ci95_low": -1.1729,
+      "ci95_high": 0.9245,
+      "welch_p": 0.8082949640378337,
+      "bh_q": 0.8082949640378337
+    },
+    {
+      "module_id": "M19",
+      "module_name": "Axonal and NMJ maintenance",
+      "n_genes": 8,
+      "hedges_g_ALS_muscle": 2.5796,
+      "ci95_low": 1.1616,
+      "ci95_high": 3.9975,
+      "welch_p": 0.0008106836228356111,
+      "bh_q": 0.006485468982684889
+    },
+    {
+      "module_id": "M02",
+      "module_name": "Mitochondrial respiration (OXPHOS)",
+      "n_genes": 7,
+      "hedges_g_ALS_muscle": -1.1775,
+      "ci95_low": -2.3123,
+      "ci95_high": -0.0426,
+      "welch_p": 0.0366752346044546,
+      "bh_q": 0.0733504692089092
+    },
+    {
+      "module_id": "M06",
+      "module_name": "Proteostasis and CCT/TRiC chaperonins",
+      "n_genes": 8,
+      "hedges_g_ALS_muscle": 1.3711,
+      "ci95_low": 0.2068,
+      "ci95_high": 2.5353,
+      "welch_p": 0.02974553590582267,
+      "bh_q": 0.0733504692089092
+    },
+    {
+      "module_id": "M20",
+      "module_name": "Cellular senescence and stress",
+      "n_genes": 8,
+      "hedges_g_ALS_muscle": 0.2726,
+      "ci95_low": -0.7799,
+      "ci95_high": 1.3251,
+      "welch_p": 0.5978607283745891,
+      "bh_q": 0.7194559657102461
+    },
+    {
+      "module_id": "M04",
+      "module_name": "Mitochondrial RNA maintenance",
+      "n_genes": 5,
+      "hedges_g_ALS_muscle": -0.4737,
+      "ci95_low": -1.536,
+      "ci95_high": 0.5885,
+      "welch_p": 0.3700661338763721,
+      "bh_q": 0.5921058142021953
+    }
+  ],
+  "gse167186_ageing_modules": [
+    {
+      "module_id": "M07",
+      "module_name": "Nuclear envelope",
+      "n_old": 53,
+      "n_young": 19,
+      "hedges_g_Old_vs_Young": 0.3037,
+      "welch_p": 0.19139132910515103,
+      "bh_q": 0.22683688706129973
+    },
+    {
+      "module_id": "M08",
+      "module_name": "Nuclear-pore transport",
+      "n_old": 53,
+      "n_young": 19,
+      "hedges_g_Old_vs_Young": 0.5522,
+      "welch_p": 0.04076547231515235,
+      "bh_q": 0.06522475570424377
+    },
+    {
+      "module_id": "M09",
+      "module_name": "Calcium handling and SOCE",
+      "n_old": 53,
+      "n_young": 19,
+      "hedges_g_Old_vs_Young": -0.6315,
+      "welch_p": 0.010658013092350578,
+      "bh_q": 0.03092259236690016
+    },
+    {
+      "module_id": "M19",
+      "module_name": "Axonal and NMJ maintenance",
+      "n_old": 53,
+      "n_young": 19,
+      "hedges_g_Old_vs_Young": 0.9824,
+      "welch_p": 4.054108791116226e-05,
+      "bh_q": 0.0003243287032892981
+    },
+    {
+      "module_id": "M02",
+      "module_name": "Mitochondrial respiration (OXPHOS)",
+      "n_old": 53,
+      "n_young": 19,
+      "hedges_g_Old_vs_Young": -0.6482,
+      "welch_p": 0.03488057065023114,
+      "bh_q": 0.06522475570424377
+    },
+    {
+      "module_id": "M06",
+      "module_name": "Proteostasis and CCT/TRiC chaperonins",
+      "n_old": 53,
+      "n_young": 19,
+      "hedges_g_Old_vs_Young": -0.0895,
+      "welch_p": 0.7149458306385594,
+      "bh_q": 0.7149458306385594
+    },
+    {
+      "module_id": "M20",
+      "module_name": "Cellular senescence and stress",
+      "n_old": 53,
+      "n_young": 19,
+      "hedges_g_Old_vs_Young": 0.6238,
+      "welch_p": 0.011595972137587559,
+      "bh_q": 0.03092259236690016
+    },
+    {
+      "module_id": "M04",
+      "module_name": "Mitochondrial RNA maintenance",
+      "n_old": 53,
+      "n_young": 19,
+      "hedges_g_Old_vs_Young": -0.3694,
+      "welch_p": 0.19848227617863726,
+      "bh_q": 0.22683688706129973
+    }
+  ],
+  "als_vs_ageing_muscle_concordance": {
+    "n_genes": 55,
+    "spearman_rho": 0.2966810966810967,
+    "p_value": 0.02784306959243795
+  },
+  "evidence_ceiling": "EXPLORATORY_SMALL_ALS_MUSCLE_COHORT_N7v7",
+  "bot_misses": [
+    {
+      "study_id": "110DvH",
+      "feature": "ATP5F1A,ATP5F1B,CCT3,CCT5,DDIT3,DOK7,HSPA1A,HSPA5,LMNB2,LRP4",
+      "estimate": null,
+      "p_value": null,
+      "q_value": null,
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[GENE_NOT_ON_MICROARRAY_PLATFORM]",
+      "imputed_as_zero": false,
+      "evidence_eligible": false,
+      "missing_policy": "STRICT",
+      "missing_reason": "source_unavailable",
+      "detail": "30 panel genes absent or ambiguous on GPL201; never imputed as zero.",
+      "recorded_at_utc": "2026-12-20T19:36:58Z"
+    }
+  ],
+  "evidence_axes": {
+    "entity_id": "110DvH",
+    "a1_data_availability": "PUBLIC_READY_VERIFIED",
+    "a2_measurement_validity": "DIRECT_ALS_MUSCLE_SEPARATED_FROM_AGEING",
+    "a3_genetic_association": "NOT_EVALUATED",
+    "a4_genetic_architecture": "NOT_EVALUATED",
+    "a5_gene_pathway_association": "NOT_EVALUATED",
+    "a6_molecular_association": "ALS_MUSCLE_AND_AGEING_CONTRASTED",
+    "a7_fine_mapping": "NOT_EVALUATED",
+    "a8_colocalization": "NOT_EVALUATED",
+    "a9_causal_identification": "UNRESOLVED",
+    "a10_biological_context": "HUMAN_ALS_AND_AGEING_SKELETAL_MUSCLE",
+    "a11_independent_replication": "NOT_ESTABLISHED",
+    "a12_clinical_evidence": "NOT_EVALUATED",
+    "bar_increment": 0
+  },
+  "study_rigor_grade": "A",
+  "finding_evidence_grade": "B_EXPLORATORY_DISEASE_MUSCLE"
+}

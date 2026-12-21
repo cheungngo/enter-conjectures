@@ -1,0 +1,99 @@
+{
+  "study_id": "110BvE",
+  "title": "DNA Repair, Replication Independence and Regional Human Brain Ageing",
+  "track": "Track II",
+  "status": "LIVE_PASS",
+  "cohorts_n_donors": {
+    "GSE11882": 56,
+    "GSE53890": 41,
+    "GSE1572": 30
+  },
+  "primary_endpoint_ber_m4": [
+    {
+      "cohort": "GSE11882",
+      "n_donors": 56,
+      "m1_beta_per_dec": -0.00282401,
+      "m4_beta_per_dec": -0.01689015,
+      "m4_p": 0.31797017,
+      "m4_fdr": 0.7419304
+    },
+    {
+      "cohort": "GSE53890",
+      "n_donors": 41,
+      "m1_beta_per_dec": 0.01232665,
+      "m4_beta_per_dec": -0.02482366,
+      "m4_p": 0.42963544,
+      "m4_fdr": 0.77241976
+    },
+    {
+      "cohort": "GSE1572",
+      "n_donors": 30,
+      "m1_beta_per_dec": -0.00758433,
+      "m4_beta_per_dec": -0.00985825,
+      "m4_p": 0.76165325,
+      "m4_fdr": 0.9973884
+    }
+  ],
+  "ber_negative_cohorts_after_m4": "3/3",
+  "ber_p05_cohorts_after_m4": "0/3",
+  "regional_ber": [
+    {
+      "cohort": "GSE11882",
+      "region": "entorhinal cortex",
+      "n_donors": 39,
+      "ber_m1_beta_per_dec": -0.02246739,
+      "ber_m1_p": 0.35065226,
+      "ber_m4_beta_per_dec": -0.01261392,
+      "ber_m4_p": 0.57687776
+    },
+    {
+      "cohort": "GSE11882",
+      "region": "hippocampus",
+      "n_donors": 43,
+      "ber_m1_beta_per_dec": -0.03113024,
+      "ber_m1_p": 0.11320614,
+      "ber_m4_beta_per_dec": -0.05827165,
+      "ber_m4_p": 0.01484542
+    },
+    {
+      "cohort": "GSE11882",
+      "region": "postcentral gyrus",
+      "n_donors": 43,
+      "ber_m1_beta_per_dec": -0.00935016,
+      "ber_m1_p": 0.6689434,
+      "ber_m4_beta_per_dec": -0.01172317,
+      "ber_m4_p": 0.59448466
+    },
+    {
+      "cohort": "GSE11882",
+      "region": "superior frontal gyrus",
+      "n_donors": 48,
+      "ber_m1_beta_per_dec": 0.00536534,
+      "ber_m1_p": 0.75488191,
+      "ber_m4_beta_per_dec": 0.00793068,
+      "ber_m4_p": 0.728432
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "110BvE",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "Bulk brain DNA-repair mRNA levels cannot directly measure enzymatic BER/DSB repair kinetics or somatic DNA lesion accumulation.",
+      "stage2_source": "Single-neuron somatic WGS / comet-assay repair kinetics",
+      "affected_claim": "Enzymatic DNA repair activity in post-mitotic neurons",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    }
+  ],
+  "evidence": {
+    "D": 3,
+    "R": 4,
+    "Q": 3,
+    "C": 4,
+    "S": 4,
+    "score": 88.75,
+    "grade": "B",
+    "cap_rationale": "3 independent human brain cohorts with sequential proliferation and cell-composition adjustment; transcriptional modality capped at B for biochemical repair rate.",
+    "verdict": "ATTENUATED_OR_NULL_AFTER_CELL_ADJ"
+  }
+}

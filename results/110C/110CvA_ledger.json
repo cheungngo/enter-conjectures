@@ -1,0 +1,154 @@
+{
+  "study_id": "110CvA",
+  "title": "Human Habenula and Basal-Ganglia GPR139 Spatial Transcriptomic Atlas",
+  "status": "PASS",
+  "classification": "SUPPORTED",
+  "replication_code": "R4",
+  "verified_utc": "2026-12-20T19:13:19Z",
+  "gpr139_gtex_v10": {
+    "gene": "GPR139",
+    "ensembl_id": "ENSG00000180269.8",
+    "tau_all_54_tissues": 0.972279314504437,
+    "tau_brain_13_regions": 0.8579906345641066,
+    "top_tissue_all": "Brain_Caudate_basal_ganglia",
+    "top_tpm_all": 2.5377,
+    "top_brain_region": "Brain_Caudate_basal_ganglia",
+    "top_brain_tpm": 2.5377
+  },
+  "gpr139_hpa_brain": {
+    "gene": "GPR139",
+    "n_hpa_regions": 11,
+    "tau_hpa_brain": 0.6432692307692307,
+    "top_hpa_region": "hypothalamus",
+    "top_hpa_ntpm": 10.4
+  },
+  "gpr139_brain_tpm_by_region": {
+    "Amygdala": 0.016789,
+    "Anterior_cingulate_cortex_BA24": 0.011076,
+    "Caudate_basal_ganglia": 2.5377,
+    "Cerebellar_Hemisphere": 0.0,
+    "Cerebellum": 0.0,
+    "Cortex": 0.010612,
+    "Frontal_Cortex_BA9": 0.009601,
+    "Hippocampus": 0.011196,
+    "Hypothalamus": 0.832315,
+    "Nucleus_accumbens_basal_ganglia": 1.59645,
+    "Putamen_basal_ganglia": 1.70329,
+    "Spinal_cord_cervical_c-1": 0.056856,
+    "Substantia_nigra": 0.076341
+  },
+  "gpr139_hpa_by_region": {
+    "amygdala": 0.5,
+    "basal ganglia": 6.8,
+    "cerebellum": 1.2,
+    "cerebral cortex": 0.8,
+    "hippocampal formation": 0.5,
+    "hypothalamus": 10.4,
+    "medulla oblongata": 8.7,
+    "midbrain": 7.4,
+    "pons": 5.9,
+    "spinal cord": 1.8,
+    "thalamus": 3.5
+  },
+  "gse199536_n_donors": 20,
+  "gse199536_n_genes_mapped": 5209,
+  "gse199536_de": [
+    {
+      "gene": "GPR139",
+      "n_mdd": 10,
+      "n_ctl": 10,
+      "mean_mdd_log2": 6.823647699947732,
+      "mean_ctl_log2": 6.941644899918603,
+      "hedges_g": -0.13098093284248485,
+      "p_welch": 0.7633291802522592,
+      "q_bh": 0.9504316928707717
+    },
+    {
+      "gene": "DRD2",
+      "n_mdd": 10,
+      "n_ctl": 10,
+      "mean_mdd_log2": 6.807301500070345,
+      "mean_ctl_log2": 6.790019699958904,
+      "hedges_g": 0.027109688748572187,
+      "p_welch": 0.9504316928707717,
+      "q_bh": 0.9504316928707717
+    },
+    {
+      "gene": "POU4F1",
+      "n_mdd": 10,
+      "n_ctl": 10,
+      "mean_mdd_log2": 8.185245500035604,
+      "mean_ctl_log2": 8.225216299970999,
+      "hedges_g": -0.035623487453810554,
+      "p_welch": 0.9346336914890474,
+      "q_bh": 0.9504316928707717
+    },
+    {
+      "gene": "ADORA2A",
+      "n_mdd": 10,
+      "n_ctl": 10,
+      "mean_mdd_log2": 6.578651999888079,
+      "mean_ctl_log2": 6.4831284999625,
+      "hedges_g": 0.46824056421088317,
+      "p_welch": 0.29153476624469854,
+      "q_bh": 0.9504316928707717
+    }
+  ],
+  "gse199536_gpr139_coexpr": [
+    {
+      "partner": "DRD2",
+      "n_donors": 20,
+      "spearman_rho": -0.2796992481203007,
+      "p": 0.23234786067734586,
+      "q_bh": 0.23234786067734584
+    },
+    {
+      "partner": "POU4F1",
+      "n_donors": 20,
+      "spearman_rho": 0.8436090225563909,
+      "p": 2.969127186415905e-06,
+      "q_bh": 8.907381559247717e-06
+    },
+    {
+      "partner": "ADORA2A",
+      "n_donors": 20,
+      "spearman_rho": -0.35488721804511275,
+      "p": 0.12468812756013875,
+      "q_bh": 0.18703219134020818
+    }
+  ],
+  "pdb_9m42": {
+    "pdb_id": "9M42",
+    "title": "Structure-based discovery of potent agonists of the orphan receptor GPR139",
+    "method": "ELECTRON MICROSCOPY",
+    "resolution_A": 3.2,
+    "release_date": "2026-01-21T00:00:00.000+00:00"
+  },
+  "bot_miss": [
+    {
+      "code": "bot_MISS[RECEPTOR_ACTIVITY_AND_OCCUPANCY_NOT_MEASURED]",
+      "study": "110CvA",
+      "reason": "Transcriptomic/spatial atlases and cryo-EM PDB 9M42 do not measure human CNS GPR139 receptor occupancy or Gq/11 signaling.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "None (mechanistic ceiling of open transcriptomics).",
+      "recorded_utc": "2026-12-20T19:13:19Z"
+    },
+    {
+      "code": "bot_MISS[LIBD_HABENULA_SPATIAL_STAGE2]",
+      "study": "110CvA",
+      "reason": "LIBD Human Habenula spatial/snMultiome R/SingleCellExperiment objects staged for Colab Pro Stage 2.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Run spatialLIBD / LieberInstitute/Hb_multiome pseudobulk in Colab Pro.",
+      "recorded_utc": "2026-12-20T19:13:19Z"
+    }
+  ],
+  "scores": {
+    "D": 3.5,
+    "R": 3.5,
+    "Q": 3.8,
+    "C": 3.5,
+    "S": 3.8
+  }
+}

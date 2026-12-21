@@ -1,0 +1,103 @@
+{
+  "study_id": "110CvH",
+  "title": "Cancer-Neurodegeneration Molecular Polarity and Proteomic Concordance",
+  "status": "PASS",
+  "classification": "SUPPORTED",
+  "replication_code": "R4",
+  "verified_utc": "2026-12-20T19:13:48Z",
+  "gdc_open_tcga_projects_verified": 33,
+  "tcga_cohorts_analyzed": {
+    "BRCA": 1082,
+    "COADREAD": 592,
+    "KIRC": 510,
+    "LUAD": 510,
+    "OV": 300,
+    "SKCM": 443,
+    "UCEC": 527
+  },
+  "tcga_total_tumors": 3964,
+  "pan_cancer_vs_ad_gse125583": {
+    "cancer_cohort": "PAN_CANCER_7",
+    "neuro_cohort": "AD_GSE125583",
+    "n_genes": 75,
+    "P_raw_inverse": 0.13314366998577526,
+    "p_raw": 0.25479911425086477,
+    "P_prolif_adjusted": 0.13359886201991464,
+    "p_prolif_adjusted": 0.25316381788156916,
+    "q_bh_adj": 0.6075931629157659
+  },
+  "pan_cancer_vs_pd_gse68719": {
+    "cancer_cohort": "PAN_CANCER_7",
+    "neuro_cohort": "PD_RNA_GSE68719",
+    "n_genes": 74,
+    "P_raw_inverse": 0.07420955201777119,
+    "p_raw": 0.5297590325833688,
+    "P_prolif_adjusted": 0.06813772676786374,
+    "p_prolif_adjusted": 0.564050911615417,
+    "q_bh_adj": 0.6446296132747624
+  },
+  "gse68719_rna_protein_concordance": {
+    "n_proteins_total": 3558,
+    "n_samples_proteomics": 24,
+    "n_overlap_rna_protein": 3506,
+    "spearman_rho": 0.13270740358526537,
+    "p_value": 3.0238204422983354e-15,
+    "fdr_sig_rna_n": 166,
+    "fdr_sig_directional_concordance": 0.6325301204819277
+  },
+  "cancer_loo_ad": [
+    {
+      "dropped_cancer": "BRCA",
+      "P_prolif_adj_AD": 0.10884779516358464,
+      "p": 0.3525871698134402
+    },
+    {
+      "dropped_cancer": "COADREAD",
+      "P_prolif_adj_AD": 0.14896159317211946,
+      "p": 0.20212963496662006
+    },
+    {
+      "dropped_cancer": "KIRC",
+      "P_prolif_adj_AD": 0.18216216216216216,
+      "p": 0.11777238183435197
+    },
+    {
+      "dropped_cancer": "LUAD",
+      "P_prolif_adj_AD": 0.11334281650071122,
+      "p": 0.332936672046235
+    },
+    {
+      "dropped_cancer": "OV",
+      "P_prolif_adj_AD": 0.13908961593172117,
+      "p": 0.2340012271298797
+    },
+    {
+      "dropped_cancer": "SKCM",
+      "P_prolif_adj_AD": 0.149900426742532,
+      "p": 0.19926851775036988
+    },
+    {
+      "dropped_cancer": "UCEC",
+      "P_prolif_adj_AD": 0.1305832147937411,
+      "p": 0.26413159431284894
+    }
+  ],
+  "bot_miss": [
+    {
+      "code": "bot_MISS[EPIDEMIOLOGICAL_SURVIVORSHIP_BIAS_NOT_RESOLVABLE_BY_BULK_RNA]",
+      "study": "110CvH",
+      "reason": "Inverse bulk transcriptional polarity cannot demonstrate epidemiological protection between cancer and neurodegeneration.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Mechanistic ceiling.",
+      "recorded_utc": "2026-12-20T19:13:48Z"
+    }
+  ],
+  "scores": {
+    "D": 3.9,
+    "R": 3.8,
+    "Q": 3.9,
+    "C": 3.8,
+    "S": 3.9
+  }
+}

@@ -1,11 +1,11 @@
-# Programme EC-2026 (`v20.0.0`) Unified Grading Master Report (`grader v2.4.0`)
+# Programme EC-2026 (`v24.0.0`) Unified Grading Master Report (`grader v2.8.0`)
 
-- **Generated (UTC)**: `2026-12-20T16:01:44Z`
+- **Generated (UTC)**: `2026-12-21T00:30:09Z`
 - **Governance**: `ENTER-SIS 4.4` (`TWO_AXIS_DECOUPLING=true`, `BAR_INCREMENT=0`, `bot_MISS != 0.0`)
-- **Total Coverage**: **481 studies** across **21 suites** (**259** Core v1–v10 + **222** New v11–v20), **108 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11), and **29 Atlas v9.0 targets/modules**
-- **Legacy & Cross-Suite Drift Issues Flagged**: **14** (Study/Finding Conflations Fixed: `108EvI, 108EvM`)
+- **Total Coverage**: **533 studies** across **25 suites** (**259** Core v1–v10 + **274** New v11–v24), **156 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12), and **29 Atlas v9.0 targets/modules**
+- **Legacy & Cross-Suite Drift Issues Flagged**: **18** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH`)
 
-## 1. Suite-by-Suite Finding Tier Matrix (All 21 Suites, 481 Studies)
+## 1. Suite-by-Suite Finding Tier Matrix (All 25 Suites, 533 Studies)
 
 | Suite | Wave | N | A++ | A+ | A | B | C | D | X | U | M | Mean Priority |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -20,42 +20,46 @@
 | **ENTERGENO** | CORE (v1-v10) | 34 | 0 | 1 | 23 | 3 | 3 | 0 | 3 | 1 | 0 | 76.9 |
 | **CROSSWALK_ENTERGENO** | CORE (v1-v10) | 59 | 0 | 23 | 17 | 0 | 0 | 6 | 12 | 1 | 0 | 82.1 |
 | **108I** | CORE (v1-v10) | 20 | 0 | 4 | 5 | 3 | 5 | 1 | 1 | 1 | 0 | 75.3 |
-| **083E** | NEW (v11-v20) | 12 | 0 | 2 | 2 | 0 | 0 | 4 | 0 | 1 | 3 | 72.2 |
-| **083F** | NEW (v11-v20) | 20 | 0 | 10 | 0 | 1 | 4 | 3 | 0 | 2 | 0 | 82.4 |
-| **083G** | NEW (v11-v20) | 20 | 0 | 4 | 0 | 6 | 3 | 0 | 0 | 5 | 2 | 70.9 |
-| **083H** | NEW (v11-v20) | 24 | 0 | 5 | 8 | 1 | 6 | 1 | 3 | 0 | 0 | 77.3 |
-| **109A** | NEW (v11-v20) | 24 | 0 | 2 | 5 | 9 | 7 | 0 | 0 | 1 | 0 | 72.1 |
-| **109B** | NEW (v11-v20) | 12 | 0 | 5 | 4 | 2 | 1 | 0 | 0 | 0 | 0 | 80.6 |
-| **109C** | NEW (v11-v20) | 24 | 0 | 6 | 8 | 7 | 3 | 0 | 0 | 0 | 0 | 78.4 |
-| **109D** | NEW (v11-v20) | 12 | 0 | 5 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 84.2 |
-| **ENTERGENO3** | NEW (v11-v20) | 61 | 0 | 28 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 83.5 |
-| **110A** | NEW (v11-v20) | 13 | 0 | 4 | 1 | 0 | 3 | 1 | 0 | 1 | 3 | 67.0 |
+| **083E** | NEW (v11-v24) | 12 | 0 | 2 | 2 | 0 | 0 | 4 | 0 | 1 | 3 | 72.2 |
+| **083F** | NEW (v11-v24) | 20 | 0 | 10 | 0 | 1 | 4 | 3 | 0 | 2 | 0 | 82.4 |
+| **083G** | NEW (v11-v24) | 20 | 0 | 4 | 0 | 6 | 3 | 0 | 0 | 5 | 2 | 70.9 |
+| **083H** | NEW (v11-v24) | 24 | 0 | 5 | 8 | 1 | 6 | 1 | 3 | 0 | 0 | 77.3 |
+| **109A** | NEW (v11-v24) | 24 | 0 | 2 | 5 | 9 | 7 | 0 | 0 | 1 | 0 | 72.1 |
+| **109B** | NEW (v11-v24) | 12 | 0 | 5 | 4 | 2 | 1 | 0 | 0 | 0 | 0 | 80.6 |
+| **109C** | NEW (v11-v24) | 24 | 0 | 6 | 8 | 7 | 3 | 0 | 0 | 0 | 0 | 78.4 |
+| **109D** | NEW (v11-v24) | 12 | 0 | 5 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 84.2 |
+| **ENTERGENO3** | NEW (v11-v24) | 61 | 0 | 28 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 83.5 |
+| **110A** | NEW (v11-v24) | 13 | 0 | 4 | 1 | 0 | 3 | 1 | 0 | 1 | 3 | 67.0 |
+| **110C** | NEW (v11-v24) | 13 | 0 | 5 | 6 | 0 | 0 | 1 | 0 | 0 | 1 | 78.6 |
+| **110B** | NEW (v11-v24) | 13 | 0 | 2 | 2 | 2 | 1 | 5 | 0 | 0 | 1 | 73.8 |
+| **110D** | NEW (v11-v24) | 13 | 0 | 4 | 0 | 3 | 5 | 1 | 0 | 0 | 0 | 72.2 |
+| **111A** | NEW (v11-v24) | 13 | 0 | 7 | 0 | 5 | 0 | 1 | 0 | 0 | 0 | 79.4 |
 
-## 2. Study-Level Distributions (Axis 1 — All 481 Studies)
+## 2. Study-Level Distributions (Axis 1 — All 533 Studies)
 
 | Execution Status | Count | | Audit Status | Count | | Rigor Tier | Count |
 | :--- | ---: | :---: | :--- | ---: | :---: | :--- | ---: |
-| `LIVE_COMPLETE` | 282 | | `CERTIFIED` | 430 | | `S1_GOLD` | 425 |
-| `PARTIAL_BOT_MISS` | 196 | | `GUARDED` | 22 | | `S2_HIGH` | 48 |
+| `LIVE_COMPLETE` | 284 | | `CERTIFIED` | 481 | | `S1_GOLD` | 450 |
+| `PARTIAL_BOT_MISS` | 246 | | `GUARDED` | 22 | | `S2_HIGH` | 75 |
 | `STAGED_COLAB` | 3 | | `CAPPED` | 16 | | `S3_STANDARD` | 5 |
-| | | | `CONFOUNDED` | 10 | | `S5_STAGED_ONLY` | 3 |
+| | | | `CONFOUNDED` | 11 | | `S5_STAGED_ONLY` | 3 |
 | | | | `UNAUDITED` | 3 | | | |
 
-## 3. Finding-Level Tier Totals (All 481 Studies vs. 222 New v11–v20 Studies vs. 108 Conjectures)
+## 3. Finding-Level Tier Totals (All 533 Studies vs. 274 New v11–v24 Studies vs. 156 Conjectures)
 
-| Finding Tier | All 481 Studies | New 222 Studies (`083E`–`110A`) | 108 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`) |
+| Finding Tier | All 533 Studies | New 274 Studies (`083E`–`111A`) | 156 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`) |
 | :---: | ---: | ---: | ---: |
 | **A++** | 0 | 0 | 0 |
-| **A+** | 121 | 71 | 0 |
-| **A** | 139 | 66 | 61 |
-| **B** | 59 | 28 | 18 |
-| **C** | 90 | 27 | 20 |
-| **D** | 27 | 9 | 0 |
-| **X** | 20 | 3 | 0 |
+| **A+** | 139 | 89 | 0 |
+| **A** | 147 | 74 | 80 |
+| **B** | 69 | 38 | 20 |
+| **C** | 96 | 33 | 40 |
+| **D** | 35 | 17 | 5 |
+| **X** | 20 | 3 | 1 |
 | **U** | 16 | 10 | 3 |
-| **M** | 9 | 8 | 6 |
+| **M** | 11 | 10 | 7 |
 
-## 4. Spotlight: Top Findings from the 10 New Suites (`083E`–`110A`, 222 Studies)
+## 4. Spotlight: Top Findings from the 14 New Suites (`083E`–`111A`, 274 Studies)
 
 | Study | Suite | Tier | Confounder Flag | Novelty | Impact | Robustness | Priority | Claim Summary |
 | :--- | :--- | :---: | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -80,7 +84,7 @@
 | `109DvD` | 109D | **A+** | `PASS` | 84.0 | 86.0 | 97.2 | **90.0** | Pan-Tissue Splicing-Dominant Regulation and Isoform Ageing Atlas [REPLICATED, Legacy Grade A] |
 | `083GvT` | 083G | **A+** | `PASS` | 74.0 | 92.0 | 98.0 | **89.9** | Dynamic Molecular Resilience Atlas (24x12 Matrix, SVD Effective Dimensionality, 24-Ledger Audit |
 
-## 5. Sub-Study Conjecture & Hypothesis Ledger (`083H` H01–H17, `109B` H01–H20, `109C` H01–H24 & `109D` C01–C36, 108 Claims)
+## 5. Sub-Study Conjecture & Hypothesis Ledger (`083H` H01–H17, `109B` H01–H20, `109C` H01–H24 & `109D` C01–C36, 156 Claims)
 
 | Conjecture ID | Suite | Linked Studies | Raw Status | Tier | Confounder | Priority | Statement |
 | :--- | :--- | :--- | :--- | :---: | :--- | ---: | :--- |
@@ -192,8 +196,56 @@
 | `110A-H09` | 110A | `110AvI` | `SUPPORTED` | **A** | `PASS` | 78.4 | [Conjecture #26] OAS-RNase L-RTCB & Microglial Interferonopathy Axis in Human Ne |
 | `110A-H10` | 110A | `110AvJ` | `SUPPORTED` | **A** | `PASS` | 78.4 | [Ch. VII] Orai Ca2+ Entry & NAD+-Cleaving TIR/SARM1 Transcriptional Axis in Micr |
 | `110A-H11` | 110A | `110AvK` | `EXPLORATORY_ONLY` | **C** | `PASS` | 55.8 | [Conjecture #111 / Ch. VIII, V] Hippo Ig Heavy-Chain Biophysical Audit (110AvK.1 |
+| `110C-H01` | 110C | `110CvA` | `SUPPORTED` | **A** | `PASS` | 78.4 | Human Habenula and Basal-Ganglia GPR139 Spatial Transcriptomic Atlas |
+| `110C-H02` | 110C | `110CvB` | `EQUIVALENT_TO_NULL` | **D** | `PASS` | 76.5 | Within-Patient Epileptic Cortical Excitability and Cell-Type Localization |
+| `110C-H03` | 110C | `110CvC` | `REPLICATED` | **A** | `PASS` | 78.4 | Nuclear-Envelope and Nuclear-Pore Maintenance Across Human Brain and Skeletal Mu |
+| `110C-H04` | 110C | `110CvD` | `bot_MISS` | **M** | `PASS` | 39.1 | Neuroimmune and Molecular Maintenance Genetic Colocalization Atlas |
+| `110C-H05` | 110C | `110CvE` | `REPLICATED` | **A** | `PASS` | 78.4 | Human Neurodegenerative and Systemic Myeloid Transcriptional Concordance |
+| `110C-H06` | 110C | `110CvF` | `REPLICATED` | **A** | `PASS` | 78.4 | Longitudinal OXPHOS-Redox-Calcium Transcriptional Coordination |
+| `110C-H07` | 110C | `110CvG` | `SUPPORTED` | **A** | `PASS` | 78.4 | Pan-Mammalian Longevity and Molecular Maintenance Evolution |
+| `110C-H08` | 110C | `110CvH` | `SUPPORTED` | **A** | `PASS` | 78.4 | Cancer-Neurodegeneration Molecular Polarity and Proteomic Concordance |
+| `110C-H09` | 110C | `110CvI` | `SUPPORTED` | **A** | `PASS` | 78.4 | Comparative Protein Annotation Reliability and Evolutionary Conservation Atlas |
+| `110C-H10` | 110C | `110CvJ` | `SUPPORTED` | **A** | `PASS` | 78.4 | PAR1 Annotation, Tissue-Specific Isoform Usage and Neuronal Translation Evidence |
+| `110C-H11` | 110C | `110CvK` | `SUPPORTED` | **A** | `PASS` | 78.4 | Public Pharmacogenomic, Transcriptomic and Drug-Safety Evidence Atlas |
+| `110C-H12` | 110C | `110CvL` | `SUPPORTED` | **A** | `PASS` | 78.4 | Integrated Molecular Resilience Atlas and Cross-Suite Evidence Adjudication |
+| `110B-H01` | 110B | `110BvA` | `SUPPORTED_METHODOLOGICAL` | **A** | `PASS` | 78.4 | LINC03112 and Pseudoautosomal Annotation Evolution Atlas |
+| `110B-H02` | 110B | `110BvB` | `PRELIMINARY_BULK_STAGE2_SPATIAL_PENDING` | **C** | `PASS` | 55.8 | Human Habenula GPR139 Spatial and Cell-Type-Specific Expression Atlas |
+| `110B-H03` | 110B | `110BvC` | `DIVERGENT_OR_NULL_WITHIN_PATIENT` | **D** | `PASS` | 76.5 | Within-Patient Epileptic Excitability and Potassium-Repolarization Atlas |
+| `110B-H04` | 110B | `110BvD` | `PARTIAL_OR_COHORT_SPECIFIC` | **C** | `PASS` | 55.8 | Sleep Deprivation, Circadian Disruption and Molecular Maintenance Failure |
+| `110B-H05` | 110B | `110BvE` | `ATTENUATED_OR_NULL_AFTER_CELL_ADJ` | **D** | `PASS` | 76.5 | DNA Repair, Replication Independence and Regional Human Brain Ageing |
+| `110B-H06` | 110B | `110BvF` | `REPLICATED_TRANSCRIPTIONAL_COUPLING` | **A** | `PASS` | 78.4 | Polyamine–Hypusination–Autophagy Coupling in Brain Ageing |
+| `110B-H07` | 110B | `110BvG` | `OXPHOS_ADJUSTED_DECONFOUNDING_COMPLETE` | **C** | `COMPOSITION_CONFOUNDED` | 51.8 | Mitochondrial RNA Maintenance and NAD+ Resilience in Human Neurodegeneration |
+| `110B-H08` | 110B | `110BvH` | `UNSUPPORTED_GENERALIZATION` | **A** | `PASS` | 78.4 | Human Alzheimer's Microglial Response: From Cell Models to Postmortem Tissue |
+| `110B-H09` | 110B | `110BvI` | `NO_SUBTELOMERIC_EXCESS_OR_DEPLETED` | **C** | `PASS` | 55.8 | Alzheimer's Epigenetic Remodelling and Subtelomeric Vulnerability |
+| `110B-H10` | 110B | `110BvJ` | `INDEPENDENTLY_REPLICATED_MUSCLE_REVERSAL` | **X** | `PASS` | 71.6 | Exercise-Responsive Molecular Maintenance and Cross-Tissue Ageing |
+| `110B-H11` | 110B | `110BvK` | `MULTI_COHORT_COORDINATION_ASSESSED` | **C** | `PASS` | 55.8 | Molecular Complex Coordination Collapse Across Human Ageing |
+| `110B-H12` | 110B | `110BvL` | `FLAGSHIP_EXTERNAL_BENCHMARK_VERIFIED` | **C** | `PASS` | 55.8 | Integrated Molecular Resilience Atlas and Externally Validated Age-Prediction Be |
+| `110D-H01` | 110D | `110DvA` | `C_STAGE1_BASELINE_ONLY` | **C** | `PASS` | 55.8 | Cell-Type-Specific ALS-FTLD Motor Cortex Molecular Resilience Atlas |
+| `110D-H02` | 110D | `110DvB` | `B_TRANSCRIPTIONAL_IMBALANCE_SUPPORTED_STAGE1` | **A** | `PASS` | 78.4 | C9orf72 Neuron-Glia Divergence and Stress-Reserve Imbalance |
+| `110D-H03` | 110D | `110DvC` | `A-` | **C** | `PASS` | 55.8 | Multi-Region STMN2, TDP-43, Mitochondrial and Proteostasis Vulnerability Atlas |
+| `110D-H04` | 110D | `110DvD` | `B_LOCUS_SPECIFIC_NULL_AND_DISTINCT_SIGNALS` | **D** | `PASS` | 76.5 | ALS-Depression Shared Genetic Architecture and Locus-Level Colocalization |
+| `110D-H05` | 110D | `110DvE` | `B_TARGETED_GENETIC_TRIANGULATION` | **C** | `PASS` | 55.8 | Genetic Evidence for Bioenergetic, Autophagy and Vesicle-Trafficking Drivers |
+| `110D-H06` | 110D | `110DvF` | `A` | **C** | `PASS` | 55.8 | TDP-43 Loss, RNA Processing, Retrotransposon-Associated and Innate Immune Signat |
+| `110D-H07` | 110D | `110DvG` | `A-` | **C** | `PASS` | 55.8 | Cross-Platform Blood Transcriptomics and Peripheral Epigenetic Triad Validation |
+| `110D-H08` | 110D | `110DvH` | `B_EXPLORATORY_DISEASE_MUSCLE` | **C** | `PASS` | 55.8 | ALS Skeletal Muscle, Nuclear-Pore, Calcium Handling and Neuromuscular Resilience |
+| `110D-H09` | 110D | `110DvI` | `B_CONSERVATION_BASELINE` | **C** | `PASS` | 55.8 | Mammalian Conservation and Lifespan Scaling of MND-Associated Genes |
+| `110D-H10` | 110D | `110DvJ` | `C_MOLECULAR_PERTURBATION_ONLY` | **C** | `PASS` | 55.8 | Human NMN and Semaglutide Perturbation Signatures versus ALS Molecular Dysregula |
+| `110D-H11` | 110D | `110DvK` | `B_TRANSLATIONAL_EVIDENCE_LANDSCAPE` | **C** | `PASS` | 55.8 | ALS Target Tractability, Pharmacovigilance and Clinical-Trial Evidence Atlas |
+| `110D-H12` | 110D | `110DvL` | `A_INTEGRATED_ADJUDICATION` | **C** | `PASS` | 55.8 | Integrated Molecular Resilience Atlas, Claim Closure and Evidence Adjudication |
+| `111A-H01` | 111A | `111AvA` | `SUPPORTED_QUALIFIED` | **A** | `PASS` | 78.4 | Developmental, Regional and Sex-Dependent Estrogen Receptor Atlas |
+| `111A-H02` | 111A | `111AvB` | `REFUTED_OR_QUALIFIED_TIME_DEPENDENT` | **D** | `PASS` | 76.5 | Time-Dependent Estradiol Transcriptional Response and Equivalence in Human Cereb |
+| `111A-H03` | 111A | `111AvC` | `CHALLENGED_CONFOUNDING_SUSCEPTIBLE` | **C** | `COMPOSITION_CONFOUNDED` | 51.8 | X-Chromosome Inactivation Erosion and Female hiPSC Confounding Atlas |
+| `111A-H04` | 111A | `111AvD` | `CONTEXT_DEPENDENT_HETEROGENEOUS` | **B** | `PASS` | 67.9 | Cross-Model Schizophrenia Neurodevelopmental Signature Replication |
+| `111A-H05` | 111A | `111AvE` | `SUPPORTED_TRANSCRIPTIONAL_COORDINATION` | **A** | `PASS` | 78.4 | Glycolysis-OXPHOS-ER Calcium Coordination and Cellular Maintenance |
+| `111A-H06` | 111A | `111AvF` | `SUPPORTED_STRONG_CELL_TYPE_ANCHOR` | **B** | `COMPOSITION_CONFOUNDED` | 63.9 | Spatial Cortical-Layer and Cell-Composition Dissection of Schizophrenia |
+| `111A-H07` | 111A | `111AvG` | `EXPLORATORY_PARTIAL_DTU` | **C** | `PASS` | 55.8 | Synaptic and Calcium-Pump Isoform Usage in Schizophrenia |
+| `111A-H08` | 111A | `111AvH` | `SELECTIVE_SUBSET_ONLY` | **C** | `PASS` | 55.8 | Brain Cell-Type eQTL/sQTL Colocalization and Genetic Evidence for Schizophrenia |
+| `111A-H09` | 111A | `111AvI` | `MODERATE_OR_LIMITED_CROSS_TISSUE_TRANSPORT` | **C** | `PASS` | 55.8 | Drug-Naive First-Episode Schizophrenia Blood Validation and Epigenetic Generaliz |
+| `111A-H10` | 111A | `111AvJ` | `SUPPORTED_TARGET_PHARMACOLOGY_AND_TRIALS` | **A** | `PASS` | 78.4 | Estrogenic and Bioenergetic Pharmacology, Clinical Trials and Pharmacovigilance |
+| `111A-H11` | 111A | `111AvK` | `SUPPORTED_TRANSCRIPTIONAL_COORDINATION` | **A** | `PASS` | 78.4 | Cross-Modal Sex-Bioenergetics-Calcium Evidence Atlas |
+| `111A-H12` | 111A | `111AvL` | `SUPPORTED_QUALIFIED` | **A** | `PASS` | 78.4 | Master Adjudication, Claim Closure, Dependency Graph and SHA-256 Certification |
 
-## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-14`)
+## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-18`)
 
 | Issue ID | Category | Affected Entity | Severity | Resolution |
 | :--- | :--- | :--- | :---: | :--- |
@@ -211,3 +263,7 @@
 | `DRIFT-12` | `BOT_MISS_STATUS_AND_CONTRAST_GUARD` | 109DvF (Gygi CCLE MS_DETECTION_LIMIT_NOT_QUANTIFIED) & 109DvC (TCGA-KICH n_genomic=1) | **LOW** | Grader enforces PARTIAL_BOT_MISS execution status whenever bot_miss_count > 0 and preserves zero_imputed=False. |
 | `DRIFT-13` | `SHARED_FIXTURE_AND_PATH_PORTABILITY_AUDIT` | ENTERGENO3 (61 -entergeno studies & suite_entergeno3/runner.py) | **LOW** | Grader verifies 61 distinct ENTERGENO3 study outputs, strict RFC 8259 compliance, and 129-file SHA-256 manifest integrity. |
 | `DRIFT-14` | `ANNOTATION_CONTRADICTION_AND_SUBSTRING_FP` | 110AvA (GTEx v10 PAR1 ENSG00000289007.1) & 110AvK.2 (Amphimedon HIS1/HIS4) | **MEDIUM** | Grader records PAR1_GTEX_V10_AUDITED_DRIFT14 and SUBSTRING_FP_AUDITED_DRIFT14 flags and prevents false-positive keyword matches from inflating Tier. |
+| `DRIFT-15` | `CROSS_SUITE_AUDIT_AND_PORTABILITY_HARDENING` | Suite 110C (110Cv0-110CvL, fetch_data.py, 110CvB/D/I/J) | **LOW** | Grader verifies 13 Suite 110C-R2 studies, 27 zero_imputed=False bot_MISS witnesses, and 73-file dual-schema SHA-256 manifest. |
+| `DRIFT-16` | `PORTABILITY_ANNOTATION_AND_PERMUTATION_HARDENING` | Suite 110B (110Bv0-110BvL, 110BvA crosswalk, 110BvK Spliceosome/ATP_Synthase) | **MODERATE** | Grader verifies 13 Suite 110B-R1 studies, 16 imputed_as_zero=False bot_MISS witnesses, forensic_audit_v22 on 110BvA/110BvK, and 53-file dual-schema SHA-256 manifest. |
+| `DRIFT-17` | `PORTABILITY_AND_STRICT_JSON_HARDENING` | Suite 110D (110Dv0-110DvL, fetch_data.py, governance.py, stats_engine.py, study_110dv_trans.py) | **LOW** | Grader verifies 13 Suite 110D-R2 ALS/FTD/MND studies, 14 Study-075 claim closures, 25 bot_MISS witnesses, and 66-file dual-schema SHA-256 manifest. |
+| `DRIFT-18` | `PORTABILITY_AND_STRICT_JSON_HARDENING` | Suite 111A (111Av0-111AvL, core_111a.py, fetch_data.py, Programme_111A_13Studies.ipynb) | **LOW** | Grader verifies 13 Suite 111A-R2 schizophrenia studies, 18 SCZ claim closures, 40 bot_MISS witnesses, and 77-file dual-schema SHA-256 manifest. |

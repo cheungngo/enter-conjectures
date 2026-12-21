@@ -1,0 +1,108 @@
+{
+  "study_id": "110BvF",
+  "title": "Polyamine\u2013Hypusination\u2013Autophagy Coupling in Brain Ageing",
+  "track": "Track II",
+  "status": "LIVE_PASS",
+  "primary_hypusination_autophagy": [
+    {
+      "cohort": "GSE11882",
+      "x_module": "Hypusination",
+      "y_module": "Autophagy",
+      "n_donors": 56,
+      "r_raw": 0.59396951,
+      "p_raw": 1.4e-06,
+      "r_partial_adj": 0.35063169,
+      "p_partial_adj": 0.01005135,
+      "logo_r_min": 0.21485493,
+      "logo_r_max": 0.37332901,
+      "fdr_partial_adj": 0.01206162
+    },
+    {
+      "cohort": "GSE53890",
+      "x_module": "Hypusination",
+      "y_module": "Autophagy",
+      "n_donors": 41,
+      "r_raw": 0.64248288,
+      "p_raw": 5.93e-06,
+      "r_partial_adj": 0.33739979,
+      "p_partial_adj": 0.03830497,
+      "logo_r_min": 0.05586387,
+      "logo_r_max": 0.37312988,
+      "fdr_partial_adj": 0.03830497
+    },
+    {
+      "cohort": "GSE104704",
+      "x_module": "Hypusination",
+      "y_module": "Autophagy",
+      "n_donors": 30,
+      "r_raw": 0.64718945,
+      "p_raw": 0.00011096,
+      "r_partial_adj": 0.53283955,
+      "p_partial_adj": 0.00421597,
+      "logo_r_min": 0.4377982,
+      "logo_r_max": 0.55337706,
+      "fdr_partial_adj": 0.00632396
+    }
+  ],
+  "cohorts_positive_after_adj": "3/3",
+  "cohorts_fdr05_after_adj": "3/3",
+  "gse104704_age_vs_ad": [
+    {
+      "module": "Polyamine_Synthesis",
+      "g_old_vs_young": -0.65609259,
+      "p_old_vs_young": 0.16490328,
+      "g_ad_vs_old": -1.0122798,
+      "p_ad_vs_old": 0.03660961
+    },
+    {
+      "module": "Polyamine_Catabolism",
+      "g_old_vs_young": -0.03765626,
+      "p_old_vs_young": 0.93626857,
+      "g_ad_vs_old": 0.3855991,
+      "p_ad_vs_old": 0.35742034
+    },
+    {
+      "module": "Hypusination",
+      "g_old_vs_young": -1.58748347,
+      "p_old_vs_young": 0.00269501,
+      "g_ad_vs_old": -0.2981827,
+      "p_ad_vs_old": 0.47892291
+    },
+    {
+      "module": "Autophagy",
+      "g_old_vs_young": -1.12644329,
+      "p_old_vs_young": 0.02252227,
+      "g_ad_vs_old": -0.42435515,
+      "p_ad_vs_old": 0.3436568
+    },
+    {
+      "module": "Lysosomal",
+      "g_old_vs_young": -1.02464728,
+      "p_old_vs_young": 0.07389035,
+      "g_ad_vs_old": 0.4270498,
+      "p_ad_vs_old": 0.29125221
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "110BvF",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "Brain transcriptomic coupling between DHPS/DOHH/EIF5A and autophagy genes cannot establish spermidine concentration, EIF5A hypusination post-translational modification, or autophagic flux.",
+      "stage2_source": "Brain LC-MS polyamine metabolomics & hypusinated-EIF5A proteomics",
+      "affected_claim": "Spermidine concentration, EIF5A hypusination, and autophagic flux",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    }
+  ],
+  "evidence": {
+    "D": 2,
+    "R": 3,
+    "Q": 3,
+    "C": 4,
+    "S": 3,
+    "score": 71.25,
+    "grade": "C",
+    "cap_rationale": "Transcript-only evidence for biochemical polyamine/hypusination/autophagic flux capped at Grade C.",
+    "verdict": "REPLICATED_TRANSCRIPTIONAL_COUPLING"
+  }
+}

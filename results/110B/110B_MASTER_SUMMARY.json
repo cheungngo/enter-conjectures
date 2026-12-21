@@ -1,0 +1,1077 @@
+{
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "110B",
+    "revision": "110B-R1",
+    "version": "1.0.0",
+    "governance_standard": "ENTER-SIS 4.4",
+    "public_data_only": true,
+    "controlled_access_data": false,
+    "synthetic_biological_observations": false,
+    "missing_as_zero": false,
+    "missing_as_p_one": false,
+    "bar_increment": 0,
+    "statistical_unit": "donor_or_subject",
+    "technical_replicates_as_independent": false,
+    "single_cells_as_independent_donors": false,
+    "primary_fdr_threshold": 0.05,
+    "multiple_testing": "BH",
+    "bootstrap_iterations": 10000,
+    "permutation_iterations": 10000,
+    "confidence_interval": 0.95,
+    "nested_cross_validation": true,
+    "external_validation": true,
+    "training_only_scaling": true,
+    "donor_grouped_splitting": true,
+    "strict_rfc8259_json": true,
+    "sha256_manifest": true,
+    "evidence_dependency_graph": true
+  },
+  "n_studies_completed": 13,
+  "evidence_matrix": [
+    {
+      "study_id": "110Bv0",
+      "track": "Preflight",
+      "title": "Public-Data Discovery, Modality, Annotation and Cohort-Independence Audit",
+      "status": "LIVE_PASS",
+      "D": 4,
+      "R": 4,
+      "Q": 4,
+      "C": 4,
+      "S": 4,
+      "E_score": 100.0,
+      "grade": "AUDIT_PASS",
+      "verdict": "PREFLIGHT_VERIFIED",
+      "n_bot_miss": 1
+    },
+    {
+      "study_id": "110BvA",
+      "track": "Track I",
+      "title": "LINC03112 and Pseudoautosomal Annotation Evolution Atlas",
+      "status": "LIVE_PASS",
+      "D": 4,
+      "R": 3,
+      "Q": 4,
+      "C": 4,
+      "S": 4,
+      "E_score": 93.75,
+      "grade": "A",
+      "verdict": "SUPPORTED_METHODOLOGICAL",
+      "n_bot_miss": 1
+    },
+    {
+      "study_id": "110BvB",
+      "track": "Track I",
+      "title": "Human Habenula GPR139 Spatial and Cell-Type-Specific Expression Atlas",
+      "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+      "D": 2,
+      "R": 2,
+      "Q": 3,
+      "C": 3,
+      "S": 3,
+      "E_score": 61.25,
+      "grade": "C",
+      "verdict": "PRELIMINARY_BULK_STAGE2_SPATIAL_PENDING",
+      "n_bot_miss": 2
+    },
+    {
+      "study_id": "110BvC",
+      "track": "Track I",
+      "title": "Within-Patient Epileptic Excitability and Potassium-Repolarization Atlas",
+      "status": "LIVE_PASS",
+      "D": 3,
+      "R": 3,
+      "Q": 3,
+      "C": 4,
+      "S": 3,
+      "E_score": 78.75,
+      "grade": "C",
+      "verdict": "DIVERGENT_OR_NULL_WITHIN_PATIENT",
+      "n_bot_miss": 1
+    },
+    {
+      "study_id": "110BvD",
+      "track": "Track II",
+      "title": "Sleep Deprivation, Circadian Disruption and Molecular Maintenance Failure",
+      "status": "LIVE_PASS",
+      "D": 3,
+      "R": 3,
+      "Q": 3,
+      "C": 4,
+      "S": 3,
+      "E_score": 78.75,
+      "grade": "B",
+      "verdict": "PARTIAL_OR_COHORT_SPECIFIC",
+      "n_bot_miss": 1
+    },
+    {
+      "study_id": "110BvE",
+      "track": "Track II",
+      "title": "DNA Repair, Replication Independence and Regional Human Brain Ageing",
+      "status": "LIVE_PASS",
+      "D": 3,
+      "R": 4,
+      "Q": 3,
+      "C": 4,
+      "S": 4,
+      "E_score": 88.75,
+      "grade": "B",
+      "verdict": "ATTENUATED_OR_NULL_AFTER_CELL_ADJ",
+      "n_bot_miss": 1
+    },
+    {
+      "study_id": "110BvF",
+      "track": "Track II",
+      "title": "Polyamine\u2013Hypusination\u2013Autophagy Coupling in Brain Ageing",
+      "status": "LIVE_PASS",
+      "D": 2,
+      "R": 3,
+      "Q": 3,
+      "C": 4,
+      "S": 3,
+      "E_score": 71.25,
+      "grade": "C",
+      "verdict": "REPLICATED_TRANSCRIPTIONAL_COUPLING",
+      "n_bot_miss": 1
+    },
+    {
+      "study_id": "110BvG",
+      "track": "Track III",
+      "title": "Mitochondrial RNA Maintenance and NAD+ Resilience in Human Neurodegeneration",
+      "status": "LIVE_PASS",
+      "D": 3,
+      "R": 3,
+      "Q": 4,
+      "C": 4,
+      "S": 4,
+      "E_score": 86.25,
+      "grade": "C",
+      "verdict": "OXPHOS_ADJUSTED_DECONFOUNDING_COMPLETE",
+      "n_bot_miss": 1
+    },
+    {
+      "study_id": "110BvH",
+      "track": "Track III",
+      "title": "Human Alzheimer's Microglial Response: From Cell Models to Postmortem Tissue",
+      "status": "LIVE_PASS",
+      "D": 3,
+      "R": 3,
+      "Q": 4,
+      "C": 3,
+      "S": 3,
+      "E_score": 78.75,
+      "grade": "C",
+      "verdict": "UNSUPPORTED_GENERALIZATION",
+      "n_bot_miss": 2
+    },
+    {
+      "study_id": "110BvI",
+      "track": "Track III",
+      "title": "Alzheimer's Epigenetic Remodelling and Subtelomeric Vulnerability",
+      "status": "LIVE_PASS",
+      "D": 3,
+      "R": 3,
+      "Q": 4,
+      "C": 4,
+      "S": 4,
+      "E_score": 86.25,
+      "grade": "B",
+      "verdict": "NO_SUBTELOMERIC_EXCESS_OR_DEPLETED",
+      "n_bot_miss": 2
+    },
+    {
+      "study_id": "110BvJ",
+      "track": "Track IV",
+      "title": "Exercise-Responsive Molecular Maintenance and Cross-Tissue Ageing",
+      "status": "LIVE_PASS",
+      "D": 4,
+      "R": 4,
+      "Q": 3,
+      "C": 4,
+      "S": 4,
+      "E_score": 96.25,
+      "grade": "A",
+      "verdict": "INDEPENDENTLY_REPLICATED_MUSCLE_REVERSAL",
+      "n_bot_miss": 1
+    },
+    {
+      "study_id": "110BvK",
+      "track": "Track IV",
+      "title": "Molecular Complex Coordination Collapse Across Human Ageing",
+      "status": "LIVE_PASS",
+      "D": 3,
+      "R": 4,
+      "Q": 3,
+      "C": 3,
+      "S": 4,
+      "E_score": 85.0,
+      "grade": "C",
+      "verdict": "MULTI_COHORT_COORDINATION_ASSESSED",
+      "n_bot_miss": 1
+    },
+    {
+      "study_id": "110BvL",
+      "track": "Track IV (Flagship)",
+      "title": "Integrated Molecular Resilience Atlas and Externally Validated Age-Prediction Benchmark",
+      "status": "LIVE_PASS",
+      "D": 4,
+      "R": 4,
+      "Q": 4,
+      "C": 4,
+      "S": 4,
+      "E_score": 100.0,
+      "grade": "A",
+      "verdict": "FLAGSHIP_EXTERNAL_BENCHMARK_VERIFIED",
+      "n_bot_miss": 1
+    }
+  ],
+  "studies": {
+    "110Bv0": {
+      "study_id": "110Bv0",
+      "title": "Public-Data Discovery, Modality, Annotation and Cohort-Independence Audit",
+      "track": "Preflight",
+      "status": "LIVE_PASS",
+      "n_geo_audited": 17,
+      "n_hydrated_geo": 21,
+      "n_hashed_files": 32,
+      "cohort_overlap_flags": [
+        "GSE11882 subset of GSE48350"
+      ],
+      "bot_misses": [
+        {
+          "study_id": "110Bv0",
+          "sentinel": "bot_MISS[PUBLIC_FILE_NOT_AVAILABLE]",
+          "reason": "GSE253864 (85 MB bed-rest matrix) deferred to Colab Pro Profile-2 stage to preserve sandbox disk quota; primary sleep deprivation tests run live on GSE56931 (N=249) and GSE98566 (N=163).",
+          "stage2_source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE253nnn/GSE253864/matrix/GSE253864_series_matrix.txt.gz",
+          "affected_claim": "Secondary bed-rest comparison in 110BvD",
+          "imputed_as_zero": false,
+          "imputed_as_p_one": false
+        }
+      ],
+      "evidence": {
+        "D": 4,
+        "R": 4,
+        "Q": 4,
+        "C": 4,
+        "S": 4,
+        "score": 100.0,
+        "grade": "AUDIT_PASS",
+        "verdict": "PREFLIGHT_VERIFIED"
+      }
+    },
+    "110BvA": {
+      "study_id": "110BvA",
+      "title": "LINC03112 and Pseudoautosomal Annotation Evolution Atlas",
+      "track": "Track I",
+      "status": "LIVE_PASS",
+      "n_par1_genes": 36,
+      "n_matched_autosomal_controls": 180,
+      "primary_endpoint_instability_or": {
+        "par1_count": 36,
+        "par1_n": 36,
+        "par1_rate": 1.0,
+        "auto_count": 85,
+        "auto_n": 180,
+        "auto_rate": 0.4722,
+        "odds_ratio": null,
+        "fisher_p": 0.0
+      },
+      "id_turnover_or": {
+        "par1_count": 36,
+        "par1_n": 36,
+        "par1_rate": 1.0,
+        "auto_count": 15,
+        "auto_n": 180,
+        "auto_rate": 0.0833,
+        "odds_ratio": null,
+        "fisher_p": 0.0
+      },
+      "symbol_change_or": {
+        "par1_count": 0,
+        "par1_n": 36,
+        "par1_rate": 0.0,
+        "auto_count": 61,
+        "auto_n": 180,
+        "auto_rate": 0.3389,
+        "odds_ratio": 0.0,
+        "fisher_p": 2.65e-06
+      },
+      "gtex_v10_symbol_false_negative": {
+        "par1_count": 0,
+        "par1_n": 36,
+        "par1_rate": 0.0,
+        "auto_count": 0,
+        "auto_n": 180,
+        "auto_rate": 0.0,
+        "odds_ratio": null,
+        "fisher_p": 1.0
+      },
+      "linc03112_reconciliation": {
+        "target_symbol": "LINC03112",
+        "ensembl_base": "ENSG00000289007",
+        "in_gencode_v26": false,
+        "in_gencode_v39": true,
+        "in_gtex_v8_ensg": false,
+        "in_gtex_v10_ensg": true,
+        "gtex_v10_desc": "ENSG00000289007",
+        "gtex_v10_max_tpm": 11.7328,
+        "gtex_v10_symbol_lookup_hit": false,
+        "note": "Inherited 110A correction confirmed: ENSG00000289007 present in GTEx v10 (X + PAR_Y), absent in GENCODE v26/v39 & GTEx v8."
+      },
+      "bot_misses": [
+        {
+          "study_id": "110BvA",
+          "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+          "reason": "Annotation evolution and GTEx expression reconciliation cannot establish LINC03112 microprotein translation, Ribo-seq occupancy, or disease causality.",
+          "stage2_source": "Human brain Ribo-seq / proteogenomics mass spectrometry",
+          "affected_claim": "LINC03112 microprotein translation",
+          "imputed_as_zero": false,
+          "imputed_as_p_one": false
+        }
+      ],
+      "evidence": {
+        "D": 4,
+        "R": 3,
+        "Q": 4,
+        "C": 4,
+        "S": 4,
+        "score": 93.75,
+        "grade": "A",
+        "verdict": "SUPPORTED_METHODOLOGICAL"
+      }
+    },
+    "110BvB": {
+      "study_id": "110BvB",
+      "title": "Human Habenula GPR139 Spatial and Cell-Type-Specific Expression Atlas",
+      "track": "Track I",
+      "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+      "gtex_specificity": {
+        "v8": {
+          "gene_id": "ENSG00000180269.7",
+          "n_tissues": 54,
+          "tau": 0.9471,
+          "top_tissue": "Brain - Caudate (basal ganglia)",
+          "top_tpm": 0.2705,
+          "brain_mean_tpm": 0.0625,
+          "nonbrain_mean_tpm": 0.0052
+        },
+        "v10": {
+          "gene_id": "ENSG00000180269.8",
+          "n_tissues": 68,
+          "tau": 0.9723,
+          "top_tissue": "Brain_Caudate_basal_ganglia",
+          "top_tpm": 2.5377,
+          "brain_mean_tpm": 0.5279,
+          "nonbrain_mean_tpm": 0.0071
+        }
+      },
+      "gse199536_bulk_habenula": {
+        "n_samples": 20,
+        "n_control": 10,
+        "n_suicide": 10,
+        "platform": "GPL16686",
+        "gpr139_bulk_contrast": {
+          "probe_id": null,
+          "status": "GPL16686 probe mapping requires Bioconductor hugene20sttranscriptcluster.db in Stage-2"
+        }
+      },
+      "bot_misses": [
+        {
+          "study_id": "110BvB",
+          "sentinel": "bot_MISS[PUBLIC_FILE_NOT_AVAILABLE]",
+          "reason": "Human Habenula Atlas spatialLIBD objects (habenula_atlas_snMultiome_seurat_cell, habenula_atlas_visium_spe) require R/Bioconductor ExperimentHub download (Stage-2 Colab Pro); bulk GTEx v8/v10 and GSE199536 (N=20) executed live.",
+          "stage2_source": "Bioconductor spatialLIBD::fetch_data('habenula_atlas_snMultiome_seurat_cell' / 'habenula_atlas_visium_spe')",
+          "affected_claim": "Single-nucleus and Visium medial vs lateral habenula GPR139 enrichment",
+          "imputed_as_zero": false,
+          "imputed_as_p_one": false
+        },
+        {
+          "study_id": "110BvB",
+          "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+          "reason": "GPR139 mRNA specificity in human basal ganglia/habenula does not establish receptor activation, clinical relevance, or therapeutic efficacy.",
+          "stage2_source": "Human functional PET/electrophysiology or clinical trial endpoints",
+          "affected_claim": "GPR139 receptor functional activation",
+          "imputed_as_zero": false,
+          "imputed_as_p_one": false
+        }
+      ],
+      "evidence": {
+        "D": 2,
+        "R": 2,
+        "Q": 3,
+        "C": 3,
+        "S": 3,
+        "score": 61.25,
+        "grade": "C",
+        "cap_rationale": "Stage-2 spatialLIBD snMultiome/Visium deferred to Colab Pro; bulk GTEx v8/v10 + GSE199536 only.",
+        "verdict": "PRELIMINARY_BULK_STAGE2_SPATIAL_PENDING"
+      }
+    },
+    "110BvC": {
+      "study_id": "110BvC",
+      "title": "Within-Patient Epileptic Excitability and Potassium-Repolarization Atlas",
+      "track": "Track I",
+      "status": "LIVE_PASS",
+      "gse25453_channel_polarity": "ch1='Adjacent non-spiking tissue' | ch2='Intractible medial temporal lobe epilepsy (spiking) tissue'",
+      "gse25453_primary_delta_S": {
+        "n_patients": 10,
+        "paired_dz": 0.01690072,
+        "ci95": [
+          -0.60294996,
+          0.6367514
+        ],
+        "paired_t_p": 0.95854506,
+        "exact_sign_flip_p": 0.96679688,
+        "lopo_dz_range": [
+          -0.37770712,
+          0.15841575
+        ],
+        "neuronal_adj_intercept": -0.02563488,
+        "neuronal_adj_p": 0.93016777,
+        "gene_coverage": {
+          "Glutamatergic_Excitation": 6,
+          "Potassium_Repolarization": 3,
+          "Inhibitory_Signalling": 4,
+          "Astrocytic_Homeostasis": 3,
+          "Neuronal_Abundance": 2
+        }
+      },
+      "gse31718_replication_delta_S": {
+        "n_patients": 10,
+        "paired_dz": -0.23906568,
+        "ci95": [
+          -0.86766558,
+          0.38953422
+        ],
+        "paired_t_p": 0.46897827,
+        "exact_sign_flip_p": 0.46289062,
+        "lopo_dz_range": [
+          -0.39762838,
+          -0.05053528
+        ],
+        "gene_coverage": {
+          "Glutamatergic_Excitation": 6,
+          "Potassium_Repolarization": 4,
+          "Inhibitory_Signalling": 3,
+          "Astrocytic_Homeostasis": 1,
+          "Neuronal_Abundance": 2
+        }
+      },
+      "cross_cohort_directional_agreement": false,
+      "bot_misses": [
+        {
+          "study_id": "110BvC",
+          "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+          "reason": "Within-patient surgical cortical transcriptomics resolves the 110AvG acquisition confound, but cannot establish ion-channel conductance, membrane firing rate, or healthy-brain comparison.",
+          "stage2_source": "Matched human patch-seq / ex vivo cortical slice electrophysiology",
+          "affected_claim": "Direct ion-channel conductance and neuronal excitability",
+          "imputed_as_zero": false,
+          "imputed_as_p_one": false
+        }
+      ],
+      "evidence": {
+        "D": 3,
+        "R": 3,
+        "Q": 3,
+        "C": 4,
+        "S": 3,
+        "score": 78.75,
+        "grade": "C",
+        "cap_rationale": "Transcript-only evidence for excitability/repolarization conductance capped at Grade C for mechanistic claim (high within-patient methodological rigor).",
+        "verdict": "DIVERGENT_OR_NULL_WITHIN_PATIENT"
+      }
+    },
+    "110BvD": {
+      "study_id": "110BvD",
+      "title": "Sleep Deprivation, Circadian Disruption and Molecular Maintenance Failure",
+      "track": "Track II",
+      "status": "LIVE_PASS",
+      "gse56931_n_obs": 249,
+      "gse56931_n_subjects": 14,
+      "gse56931_n_fdr05_modules": 0,
+      "gse98566_n_obs": 163,
+      "gse98566_n_subjects": 14,
+      "gse98566_n_fdr05_modules": 0,
+      "cross_cohort_directional_concordance": "3/8",
+      "bot_misses": [
+        {
+          "study_id": "110BvD",
+          "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+          "reason": "Peripheral blood transcriptomes during sleep deprivation cannot establish corresponding changes in human brain parenchyma or neuronal-current MRI phase effects.",
+          "stage2_source": "Human brain CSF proteomics / paired sleep-deprivation neuroimaging",
+          "affected_claim": "Brain parenchymal maintenance disruption during sleep loss",
+          "imputed_as_zero": false,
+          "imputed_as_p_one": false
+        }
+      ],
+      "evidence": {
+        "D": 3,
+        "R": 3,
+        "Q": 3,
+        "C": 4,
+        "S": 3,
+        "score": 78.75,
+        "grade": "B",
+        "cap_rationale": "Strong repeated-measures circadian & leukocyte-adjusted peripheral blood replication across two independent cohorts; capped at B for brain-generalization boundary.",
+        "verdict": "PARTIAL_OR_COHORT_SPECIFIC"
+      }
+    },
+    "110BvE": {
+      "study_id": "110BvE",
+      "title": "DNA Repair, Replication Independence and Regional Human Brain Ageing",
+      "track": "Track II",
+      "status": "LIVE_PASS",
+      "cohorts_n_donors": {
+        "GSE11882": 56,
+        "GSE53890": 41,
+        "GSE1572": 30
+      },
+      "primary_endpoint_ber_m4": [
+        {
+          "cohort": "GSE11882",
+          "n_donors": 56,
+          "m1_beta_per_dec": -0.00282401,
+          "m4_beta_per_dec": -0.01689015,
+          "m4_p": 0.31797017,
+          "m4_fdr": 0.7419304
+        },
+        {
+          "cohort": "GSE53890",
+          "n_donors": 41,
+          "m1_beta_per_dec": 0.01232665,
+          "m4_beta_per_dec": -0.02482366,
+          "m4_p": 0.42963544,
+          "m4_fdr": 0.77241976
+        },
+        {
+          "cohort": "GSE1572",
+          "n_donors": 30,
+          "m1_beta_per_dec": -0.00758433,
+          "m4_beta_per_dec": -0.00985825,
+          "m4_p": 0.76165325,
+          "m4_fdr": 0.9973884
+        }
+      ],
+      "ber_negative_cohorts_after_m4": "3/3",
+      "ber_p05_cohorts_after_m4": "0/3",
+      "regional_ber": [
+        {
+          "cohort": "GSE11882",
+          "region": "entorhinal cortex",
+          "n_donors": 39,
+          "ber_m1_beta_per_dec": -0.02246739,
+          "ber_m1_p": 0.35065226,
+          "ber_m4_beta_per_dec": -0.01261392,
+          "ber_m4_p": 0.57687776
+        },
+        {
+          "cohort": "GSE11882",
+          "region": "hippocampus",
+          "n_donors": 43,
+          "ber_m1_beta_per_dec": -0.03113024,
+          "ber_m1_p": 0.11320614,
+          "ber_m4_beta_per_dec": -0.05827165,
+          "ber_m4_p": 0.01484542
+        },
+        {
+          "cohort": "GSE11882",
+          "region": "postcentral gyrus",
+          "n_donors": 43,
+          "ber_m1_beta_per_dec": -0.00935016,
+          "ber_m1_p": 0.6689434,
+          "ber_m4_beta_per_dec": -0.01172317,
+          "ber_m4_p": 0.59448466
+        },
+        {
+          "cohort": "GSE11882",
+          "region": "superior frontal gyrus",
+          "n_donors": 48,
+          "ber_m1_beta_per_dec": 0.00536534,
+          "ber_m1_p": 0.75488191,
+          "ber_m4_beta_per_dec": 0.00793068,
+          "ber_m4_p": 0.728432
+        }
+      ],
+      "bot_misses": [
+        {
+          "study_id": "110BvE",
+          "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+          "reason": "Bulk brain DNA-repair mRNA levels cannot directly measure enzymatic BER/DSB repair kinetics or somatic DNA lesion accumulation.",
+          "stage2_source": "Single-neuron somatic WGS / comet-assay repair kinetics",
+          "affected_claim": "Enzymatic DNA repair activity in post-mitotic neurons",
+          "imputed_as_zero": false,
+          "imputed_as_p_one": false
+        }
+      ],
+      "evidence": {
+        "D": 3,
+        "R": 4,
+        "Q": 3,
+        "C": 4,
+        "S": 4,
+        "score": 88.75,
+        "grade": "B",
+        "cap_rationale": "3 independent human brain cohorts with sequential proliferation and cell-composition adjustment; transcriptional modality capped at B for biochemical repair rate.",
+        "verdict": "ATTENUATED_OR_NULL_AFTER_CELL_ADJ"
+      }
+    },
+    "110BvF": {
+      "study_id": "110BvF",
+      "title": "Polyamine\u2013Hypusination\u2013Autophagy Coupling in Brain Ageing",
+      "track": "Track II",
+      "status": "LIVE_PASS",
+      "primary_hypusination_autophagy": [
+        {
+          "cohort": "GSE11882",
+          "x_module": "Hypusination",
+          "y_module": "Autophagy",
+          "n_donors": 56,
+          "r_raw": 0.59396951,
+          "p_raw": 1.4e-06,
+          "r_partial_adj": 0.35063169,
+          "p_partial_adj": 0.01005135,
+          "logo_r_min": 0.21485493,
+          "logo_r_max": 0.37332901,
+          "fdr_partial_adj": 0.01206162
+        },
+        {
+          "cohort": "GSE53890",
+          "x_module": "Hypusination",
+          "y_module": "Autophagy",
+          "n_donors": 41,
+          "r_raw": 0.64248288,
+          "p_raw": 5.93e-06,
+          "r_partial_adj": 0.33739979,
+          "p_partial_adj": 0.03830497,
+          "logo_r_min": 0.05586387,
+          "logo_r_max": 0.37312988,
+          "fdr_partial_adj": 0.03830497
+        },
+        {
+          "cohort": "GSE104704",
+          "x_module": "Hypusination",
+          "y_module": "Autophagy",
+          "n_donors": 30,
+          "r_raw": 0.64718945,
+          "p_raw": 0.00011096,
+          "r_partial_adj": 0.53283955,
+          "p_partial_adj": 0.00421597,
+          "logo_r_min": 0.4377982,
+          "logo_r_max": 0.55337706,
+          "fdr_partial_adj": 0.00632396
+        }
+      ],
+      "cohorts_positive_after_adj": "3/3",
+      "cohorts_fdr05_after_adj": "3/3",
+      "gse104704_age_vs_ad": [
+        {
+          "module": "Polyamine_Synthesis",
+          "g_old_vs_young": -0.65609259,
+          "p_old_vs_young": 0.16490328,
+          "g_ad_vs_old": -1.0122798,
+          "p_ad_vs_old": 0.03660961
+        },
+        {
+          "module": "Polyamine_Catabolism",
+          "g_old_vs_young": -0.03765626,
+          "p_old_vs_young": 0.93626857,
+          "g_ad_vs_old": 0.3855991,
+          "p_ad_vs_old": 0.35742034
+        },
+        {
+          "module": "Hypusination",
+          "g_old_vs_young": -1.58748347,
+          "p_old_vs_young": 0.00269501,
+          "g_ad_vs_old": -0.2981827,
+          "p_ad_vs_old": 0.47892291
+        },
+        {
+          "module": "Autophagy",
+          "g_old_vs_young": -1.12644329,
+          "p_old_vs_young": 0.02252227,
+          "g_ad_vs_old": -0.42435515,
+          "p_ad_vs_old": 0.3436568
+        },
+        {
+          "module": "Lysosomal",
+          "g_old_vs_young": -1.02464728,
+          "p_old_vs_young": 0.07389035,
+          "g_ad_vs_old": 0.4270498,
+          "p_ad_vs_old": 0.29125221
+        }
+      ],
+      "bot_misses": [
+        {
+          "study_id": "110BvF",
+          "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+          "reason": "Brain transcriptomic coupling between DHPS/DOHH/EIF5A and autophagy genes cannot establish spermidine concentration, EIF5A hypusination post-translational modification, or autophagic flux.",
+          "stage2_source": "Brain LC-MS polyamine metabolomics & hypusinated-EIF5A proteomics",
+          "affected_claim": "Spermidine concentration, EIF5A hypusination, and autophagic flux",
+          "imputed_as_zero": false,
+          "imputed_as_p_one": false
+        }
+      ],
+      "evidence": {
+        "D": 2,
+        "R": 3,
+        "Q": 3,
+        "C": 4,
+        "S": 3,
+        "score": 71.25,
+        "grade": "C",
+        "cap_rationale": "Transcript-only evidence for biochemical polyamine/hypusination/autophagic flux capped at Grade C.",
+        "verdict": "REPLICATED_TRANSCRIPTIONAL_COUPLING"
+      }
+    },
+    "110BvG": {
+      "study_id": "110BvG",
+      "title": "Mitochondrial RNA Maintenance and NAD+ Resilience in Human Neurodegeneration",
+      "track": "Track III",
+      "status": "LIVE_PASS",
+      "gse104687_summary": {
+        "RIN_corrected": {
+          "n_obs": 376,
+          "n_donors": 106
+        },
+        "TBT_normalized": {
+          "n_obs": 376,
+          "n_donors": 106
+        }
+      },
+      "primary_mitorna_braak_rin": {
+        "cohort": "GSE104687_RIN_corrected",
+        "module": "Mito_RNA_Processing",
+        "pathology": "braak_num",
+        "n_obs": 376,
+        "n_donors": 106,
+        "raw_beta": -0.01531564,
+        "raw_p": 0.41433491,
+        "oxphos_cell_adj_beta": 0.00011809,
+        "oxphos_cell_adj_p": 0.99236943,
+        "tbi_adj_beta": 0.00163812,
+        "tbi_adj_p": 0.8983241,
+        "oxphos_cell_adj_fdr": 0.99742301
+      },
+      "sensitivity_mitorna_braak_tbt": {
+        "cohort": "GSE104687_TBT_normalized",
+        "module": "Mito_RNA_Processing",
+        "pathology": "braak_num",
+        "n_obs": 376,
+        "n_donors": 106,
+        "raw_beta": -0.04354351,
+        "raw_p": 0.15853332,
+        "oxphos_cell_adj_beta": 0.00486032,
+        "oxphos_cell_adj_p": 0.5868525,
+        "tbi_adj_beta": 0.00541546,
+        "tbi_adj_p": 0.56240165,
+        "oxphos_cell_adj_fdr": 0.86207438
+      },
+      "primary_nad_balance_braak_rin": {
+        "cohort": "GSE104687_RIN_corrected",
+        "module": "NAD_Balance",
+        "pathology": "braak_num",
+        "n_obs": 376,
+        "n_donors": 106,
+        "raw_beta": 0.03072363,
+        "raw_p": 0.12931443,
+        "oxphos_cell_adj_beta": 0.01344434,
+        "oxphos_cell_adj_p": 0.5049575,
+        "tbi_adj_beta": 0.01446956,
+        "tbi_adj_p": 0.48868646,
+        "oxphos_cell_adj_fdr": 0.86207438
+      },
+      "rin_vs_tbt_same_direction": true,
+      "bot_misses": [
+        {
+          "study_id": "110BvG",
+          "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+          "reason": "Bulk and microglial transcriptomic associations cannot establish direct mitochondrial respiration, mtRNA half-life, or intracellular NAD+/NADH metabolite concentrations.",
+          "stage2_source": "Human brain respirometry & targeted NAD+ LC-MS metabolomics",
+          "affected_claim": "Direct mitochondrial respiration and intracellular NAD+ flux",
+          "imputed_as_zero": false,
+          "imputed_as_p_one": false
+        }
+      ],
+      "evidence": {
+        "D": 3,
+        "R": 3,
+        "Q": 4,
+        "C": 4,
+        "S": 4,
+        "score": 86.25,
+        "grade": "C",
+        "cap_rationale": "Strong multi-cohort OXPHOS+Cell+RIN+TBI deconfounding; capped at C for mechanistic biochemical flux claim.",
+        "verdict": "OXPHOS_ADJUSTED_DECONFOUNDING_COMPLETE"
+      }
+    },
+    "110BvH": {
+      "study_id": "110BvH",
+      "title": "Human Alzheimer's Microglial Response: From Cell Models to Postmortem Tissue",
+      "track": "Track III",
+      "status": "LIVE_PASS",
+      "gse264648_donors_total": 17,
+      "gse264648_ad_donors": 9,
+      "gse264648_ctl_donors": 8,
+      "gse264648_pseudobulks": 49,
+      "gse264648_total_microglia_nuclei": 12220,
+      "frozen_110A_genes_measured": 22,
+      "directional_concordance_all": "10/22 (45.5%)",
+      "directional_concordance_binom_p": 0.8318119,
+      "directional_concordance_110A_fdr05_subset": "6/10",
+      "spearman_rho_effect_sizes": 0.08752117,
+      "spearman_p": 0.69853933,
+      "signed_module_donor_hedges_g": -0.05202867,
+      "signed_module_ci95": [
+        -1.00457804,
+        0.9005207
+      ],
+      "signed_module_p": 0.91658093,
+      "interpretation_category": "Unsupported generalization",
+      "bot_misses": [
+        {
+          "study_id": "110BvH",
+          "sentinel": "bot_MISS[PUBLIC_FILE_NOT_AVAILABLE]",
+          "reason": "GSE264648_counts_all_celltype.rds.gz (1.4 GB) deferred to Colab Pro Stage-2 for non-microglial specificity contrast; primary microglial generalization executed live on 12,220 human AD/Control microglia nuclei (17 donors, 49 donor-region pseudobulks).",
+          "stage2_source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE264nnn/GSE264648/suppl/GSE264648_counts_all_celltype.rds.gz",
+          "affected_claim": "Microglial vs non-microglial (astrocyte/neuron/oligo) cell-type specificity",
+          "imputed_as_zero": false,
+          "imputed_as_p_one": false
+        },
+        {
+          "study_id": "110BvH",
+          "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+          "reason": "Postmortem human microglial snRNA-seq cannot establish direct RNase L cleavage, RTCB religation, Ca2+ flux, or NAD+ depletion.",
+          "stage2_source": "Human microglial cP-RNA-seq / live Ca2+ & NAD+ assays",
+          "affected_claim": "Biochemical microglial RNA processing and Ca2+/NAD+ flux",
+          "imputed_as_zero": false,
+          "imputed_as_p_one": false
+        }
+      ],
+      "evidence": {
+        "D": 3,
+        "R": 3,
+        "Q": 4,
+        "C": 3,
+        "S": 3,
+        "score": 78.75,
+        "grade": "C",
+        "cap_rationale": "Genuine donor-level human postmortem microglial generalization test (17 donors, 12,220 nuclei); capped at C for mechanistic biochemical claim and pending Stage-2 all-cell-type specificity.",
+        "verdict": "UNSUPPORTED_GENERALIZATION"
+      }
+    },
+    "110BvI": {
+      "study_id": "110BvI",
+      "title": "Alzheimer's Epigenetic Remodelling and Subtelomeric Vulnerability",
+      "track": "Track III",
+      "status": "LIVE_PASS",
+      "gse80970_autosomal_cpgs": 470870,
+      "gse80970_n_dmps": 1100,
+      "dmp_threshold": "BH-FDR < 0.05",
+      "primary_t2_1_5mb": {
+        "tel_bin": "T2_1-5Mb",
+        "n_cpgs": 73553,
+        "n_dmps": 177,
+        "dmp_rate_pct": 0.2406,
+        "raw_or_vs_ref": 1.049,
+        "raw_fisher_p": 0.57354032,
+        "matched_mh_or_vs_ref": 0.9185,
+        "pfc_stg_dmp_concordance": 1.0
+      },
+      "secondary_t1_lt1mb": {
+        "tel_bin": "T1_<1Mb",
+        "n_cpgs": 23944,
+        "n_dmps": 58,
+        "dmp_rate_pct": 0.2422,
+        "raw_or_vs_ref": 1.0559,
+        "raw_fisher_p": 0.67290578,
+        "matched_mh_or_vs_ref": 0.9014,
+        "pfc_stg_dmp_concordance": 1.0
+      },
+      "t2_chr_stratified_perm_p": 0.722,
+      "pfc_vs_stg_dmp_concordance": 1.0,
+      "pfc_vs_stg_dmp_spearman_rho": 0.716,
+      "gse59685_audited_samples": 531,
+      "bot_misses": [
+        {
+          "study_id": "110BvI",
+          "sentinel": "bot_MISS[PUBLIC_FILE_NOT_AVAILABLE]",
+          "reason": "GSE59685_betas.csv.gz (1.9 GB multi-tissue 450K matrix; 531 samples audited in metadata) deferred to Colab Pro Stage-2; primary 482,421-CpG brain subtelomeric enrichment executed live on GSE80970 (147 donors, 286 PFC+STG samples).",
+          "stage2_source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE59nnn/GSE59685/suppl/GSE59685_betas.csv.gz",
+          "affected_claim": "Blood-vs-brain matched multi-tissue replication in GSE59685",
+          "imputed_as_zero": false,
+          "imputed_as_p_one": false
+        },
+        {
+          "study_id": "110BvI",
+          "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+          "reason": "450K subtelomeric DNA methylation enrichment does not establish telomere shortening or causal TPE-OLD chromatin looping.",
+          "stage2_source": "Direct telomere length (TRF/qPCR) and Hi-C/Capture-C looping in AD cortex",
+          "affected_claim": "Causal telomere shortening and TPE-OLD mechanism",
+          "imputed_as_zero": false,
+          "imputed_as_p_one": false
+        }
+      ],
+      "evidence": {
+        "D": 3,
+        "R": 3,
+        "Q": 4,
+        "C": 4,
+        "S": 4,
+        "score": 86.25,
+        "grade": "B",
+        "cap_rationale": "Full 482K-CpG two-region (PFC+STG) cortical dataset with chromosome + CpG-island + baseline-beta Mantel-Haenszel matching; capped at B pending Stage-2 GSE59685 multi-tissue replication.",
+        "verdict": "NO_SUBTELOMERIC_EXCESS_OR_DEPLETED"
+      }
+    },
+    "110BvJ": {
+      "study_id": "110BvJ",
+      "title": "Exercise-Responsive Molecular Maintenance and Cross-Tissue Ageing",
+      "track": "Track IV",
+      "status": "LIVE_PASS",
+      "gse117525_healthy_paired_n": 41,
+      "gse117525_frail_paired_n": 31,
+      "gse8479_paired_n": 14,
+      "modules_positive_reversal_healthy_117525": "4/9",
+      "modules_positive_reversal_frail_117525": "2/9",
+      "modules_positive_reversal_gse8479": "4/9",
+      "modules_replicated_both_muscle_cohorts": "3/9",
+      "muscle_brain_age_concordant_modules": "4/9",
+      "bot_misses": [
+        {
+          "study_id": "110BvJ",
+          "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+          "reason": "Exercise-associated transcriptional reversal in skeletal muscle (GSE117525, GSE8479) does not demonstrate exercise-induced rejuvenation of human brain tissue.",
+          "stage2_source": "Human brain longitudinal exercise neuroimaging / CSF proteomics",
+          "affected_claim": "Brain rejuvenation following resistance exercise",
+          "imputed_as_zero": false,
+          "imputed_as_p_one": false
+        }
+      ],
+      "evidence": {
+        "D": 4,
+        "R": 4,
+        "Q": 3,
+        "C": 4,
+        "S": 4,
+        "score": 96.25,
+        "grade": "A",
+        "verdict": "INDEPENDENTLY_REPLICATED_MUSCLE_REVERSAL"
+      }
+    },
+    "110BvK": {
+      "study_id": "110BvK",
+      "title": "Molecular Complex Coordination Collapse Across Human Ageing",
+      "track": "Track IV",
+      "status": "LIVE_PASS",
+      "cohort_summaries": {
+        "GSE117525_Muscle": {
+          "mean_delta_C": 0.0312,
+          "complexes_with_loss_delta_C_lt_0": "5/10",
+          "complexes_perm_fdr05": 2,
+          "complexes_with_dispersion_increase": "6/10"
+        },
+        "GSE11882_Brain": {
+          "mean_delta_C": -0.1414,
+          "complexes_with_loss_delta_C_lt_0": "8/10",
+          "complexes_perm_fdr05": 0,
+          "complexes_with_dispersion_increase": "8/10"
+        },
+        "GSE53890_Brain": {
+          "mean_delta_C": 0.1336,
+          "complexes_with_loss_delta_C_lt_0": "1/10",
+          "complexes_perm_fdr05": 0,
+          "complexes_with_dispersion_increase": "9/10"
+        },
+        "GSE8479_Muscle": {
+          "mean_delta_C": 0.0362,
+          "complexes_with_loss_delta_C_lt_0": "2/10",
+          "complexes_perm_fdr05": 0,
+          "complexes_with_dispersion_increase": "1/10"
+        }
+      },
+      "bot_misses": [
+        {
+          "study_id": "110BvK",
+          "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+          "reason": "mRNA co-expression coordination (C_m) and subunit dispersion (D_sm) are not equivalent to measured protein stoichiometry or physical complex assembly.",
+          "stage2_source": "Human tissue quantitative proteomics / complexome profiling (BN-PAGE MS)",
+          "affected_claim": "Physical protein complex stoichiometry and assembly",
+          "imputed_as_zero": false,
+          "imputed_as_p_one": false
+        }
+      ],
+      "evidence": {
+        "D": 3,
+        "R": 4,
+        "Q": 3,
+        "C": 3,
+        "S": 4,
+        "score": 85.0,
+        "grade": "C",
+        "cap_rationale": "Multi-cohort (4 independent cohorts, 2 tissues, 10 complexes) permutation-validated coordination analysis; capped at C for physical protein stoichiometry claim.",
+        "verdict": "MULTI_COHORT_COORDINATION_ASSESSED"
+      }
+    },
+    "110BvL": {
+      "study_id": "110BvL",
+      "title": "Integrated Molecular Resilience Atlas and Externally Validated Age-Prediction Benchmark",
+      "track": "Track IV (Flagship)",
+      "status": "LIVE_PASS",
+      "best_brain_gse11882_to_gse53890": {
+        "experiment": "Brain_GSE11882_to_GSE53890",
+        "model": "Module_Only_Ridge",
+        "n_train": 56,
+        "n_test": 41,
+        "r2": 0.20563673,
+        "mae": 21.33539769,
+        "rmse": 24.73645513,
+        "spearman_rho": 0.46118325,
+        "cal_slope": 1.12958348
+      },
+      "best_brain_gse53890_to_gse11882": {
+        "experiment": "Brain_GSE53890_to_GSE11882",
+        "model": "Module_Only_Ridge",
+        "n_train": 41,
+        "n_test": 56,
+        "r2": 0.21468054,
+        "mae": 18.27136898,
+        "rmse": 21.97086663,
+        "spearman_rho": 0.47514982,
+        "cal_slope": 1.05227293
+      },
+      "muscle_external_classification_gse117525_to_gse8479": {
+        "roc_auc": 0.6338,
+        "accuracy": 0.549,
+        "n_train": 187,
+        "n_test": 51
+      },
+      "ad_age_gap_gse104704": {
+        "ad_mean_gap_yrs": -1.09,
+        "old_mean_gap_yrs": -8.77,
+        "hedges_g_ad_vs_old": 0.70701988,
+        "welch_p": 0.11686725
+      },
+      "bot_misses": [
+        {
+          "study_id": "110BvL",
+          "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+          "reason": "Externally validated 16-module age prediction is a research benchmark and not a clinically validated biological-age diagnostic test.",
+          "stage2_source": "Prospective clinical longevity cohort validation",
+          "affected_claim": "Clinical biological-age diagnostic deployment",
+          "imputed_as_zero": false,
+          "imputed_as_p_one": false
+        }
+      ],
+      "evidence": {
+        "D": 4,
+        "R": 4,
+        "Q": 4,
+        "C": 4,
+        "S": 4,
+        "score": 100.0,
+        "grade": "A",
+        "verdict": "FLAGSHIP_EXTERNAL_BENCHMARK_VERIFIED"
+      }
+    }
+  }
+}

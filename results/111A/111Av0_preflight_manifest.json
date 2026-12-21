@@ -1,0 +1,56 @@
+{
+  "study_id": "111Av0",
+  "title": "Public-Data Preflight, Phenotype Lock and Biological-Unit Audit",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "111A",
+    "revision": "111A-R2",
+    "governance_spec": "ENTER-SIS-4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "DONOR_LEVEL_INFERENCE": true,
+    "PSEUDOREPLICATION_ALLOWED": false,
+    "SEX_INTERACTION_REQUIRED_FOR_SEX_SPECIFIC_CLAIMS": true,
+    "XIST_ONLY_SEX_CLASSIFICATION": false,
+    "BH_FDR_THRESHOLD": 0.05,
+    "TOST_ALPHA": 0.05,
+    "TOST_CONFIDENCE_INTERVAL": 0.9,
+    "PRIMARY_EQUIVALENCE_MARGIN_SD": 0.35,
+    "SENSITIVITY_EQUIVALENCE_MARGIN_SD": 0.5,
+    "RANDOM_SEED": 2026111
+  },
+  "gtex_release_overlap": {
+    "v8_valid_donors": 979,
+    "v10_valid_donors": 980,
+    "shared_donors": 979,
+    "v8_only_donors": 0,
+    "v10_only_donors": 1,
+    "jaccard_overlap": 0.999,
+    "v8_k562_excluded": 1,
+    "v10_k562_excluded": 1,
+    "v8_dthhrdy_blank_preserved": 18,
+    "v8_dthhrdy_zero_preserved": 511,
+    "v10_dthhrdy_blank_preserved": 18,
+    "v10_dthhrdy_zero_preserved": 511,
+    "independent_replication_allowed": false
+  },
+  "visium_xenium_donor_overlap": {
+    "gse307403_visium_donors": 63,
+    "gse307404_xenium_donors": 24,
+    "shared_donors": 24
+  },
+  "n_local_verified_files": 59,
+  "n_geo_core_audited": 13,
+  "controlled_access_datasets_used": 0,
+  "synthetic_observations_used": 0,
+  "bot_miss_codes": [
+    "bot_MISS[CONTROLLED_ACCESS_NORWEGIAN_TOP_COHORT]",
+    "bot_MISS[GSE322198_GENE_ROW_LABELS_OMITTED_ON_GEO]",
+    "bot_MISS[GSE262239_BISMARK_AMPLICON_NOT_RNA_MATRIX]",
+    "bot_MISS[STAGE2_HEAVY_ARCHIVES_DEFERRED_TO_COLAB_PRO]"
+  ],
+  "rigor_grade": "S5",
+  "evidence_tier": "A+"
+}

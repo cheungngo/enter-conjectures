@@ -165,14 +165,14 @@ class TestLiveV16GradedOutputsIntegrity:
 
     def test_all_expected_v2_output_files_exist(self):
         expected = [
-            "study_grades_481.csv",
-            "study_grades_481.json",
-            "finding_grades_all_481_studies.csv",
-            "finding_grades_all_481_studies.json",
-            "new_suites_222_findings.csv",
-            "new_suites_222_findings.json",
-            "conjecture_hypothesis_grades_108.csv",
-            "conjecture_hypothesis_grades_108.json",
+            "study_grades_533.csv",
+            "study_grades_533.json",
+            "finding_grades_all_533_studies.csv",
+            "finding_grades_all_533_studies.json",
+            "new_suites_274_findings.csv",
+            "new_suites_274_findings.json",
+            "conjecture_hypothesis_grades_156.csv",
+            "conjecture_hypothesis_grades_156.json",
             "atlas_v9_target_grades_29.csv",
             "atlas_v9_target_grades_29.json",
             "legacy_drift_audit.csv",
@@ -184,15 +184,15 @@ class TestLiveV16GradedOutputsIntegrity:
             _check((OUTPUTS_DIR / fn).is_file(), f"Missing output artifact: {fn}")
 
     def test_exact_371_studies_17_suites_and_112_new_studies(self):
-        df_s = pd.read_csv(OUTPUTS_DIR / "study_grades_481.csv")
-        df_f = pd.read_csv(OUTPUTS_DIR / "finding_grades_all_481_studies.csv")
-        df_n = pd.read_csv(OUTPUTS_DIR / "new_suites_222_findings.csv")
-        _check(len(df_s) == 481, f"Expected 371 studies, got {len(df_s)}")
-        _check(len(df_f) == 481, f"Expected 371 study findings, got {len(df_f)}")
-        _check(len(df_n) == 222, f"Expected 112 new v11-v16 studies, got {len(df_n)}")
-        _check(df_s["study_id"].nunique() == 481, "Duplicate study_id found")
-        _check(df_s["suite"].nunique() == 21, f"Expected 17 suites, got {df_s['suite'].nunique()}")
-        _check(set(df_n["suite"]) == {"083E", "083F", "083G", "083H", "109A", "109B", "109C", "109D", "ENTERGENO3", "110A"}, "Unexpected new suites set")
+        df_s = pd.read_csv(OUTPUTS_DIR / "study_grades_533.csv")
+        df_f = pd.read_csv(OUTPUTS_DIR / "finding_grades_all_533_studies.csv")
+        df_n = pd.read_csv(OUTPUTS_DIR / "new_suites_274_findings.csv")
+        _check(len(df_s) == 533, f"Expected 371 studies, got {len(df_s)}")
+        _check(len(df_f) == 533, f"Expected 371 study findings, got {len(df_f)}")
+        _check(len(df_n) == 274, f"Expected 112 new v11-v16 studies, got {len(df_n)}")
+        _check(df_s["study_id"].nunique() == 533, "Duplicate study_id found")
+        _check(df_s["suite"].nunique() == 25, f"Expected 17 suites, got {df_s['suite'].nunique()}")
+        _check(set(df_n["suite"]) == {"083E", "083F", "083G", "083H", "109A", "109B", "109C", "109D", "ENTERGENO3", "110A", "110C", "110B", "110D", "111A"}, "Unexpected new suites set")
 
         valid_exec = {e.value for e in ExecutionStatus}
         valid_audit = {e.value for e in AuditStatus}
@@ -208,15 +208,19 @@ class TestLiveV16GradedOutputsIntegrity:
         _check(fva["execution_status"] == ExecutionStatus.PARTIAL_BOT_MISS.value, "083FvA must be PARTIAL_BOT_MISS")
 
     def test_37_conjectures_and_10_drift_issues_verified(self):
-        df_c = pd.read_csv(OUTPUTS_DIR / "conjecture_hypothesis_grades_108.csv")
+        df_c = pd.read_csv(OUTPUTS_DIR / "conjecture_hypothesis_grades_156.csv")
         df_d = pd.read_csv(OUTPUTS_DIR / "legacy_drift_audit.csv")
-        _check(len(df_c) == 108, f"Expected 37 conjectures/hypotheses, got {len(df_c)}")
+        _check(len(df_c) == 156, f"Expected 37 conjectures/hypotheses, got {len(df_c)}")
         _check((df_c["suite"] == "083H").sum() == 17, "Expected 17 083H conjectures")
         _check((df_c["suite"] == "109B").sum() == 20, "Expected 20 109B hypotheses")
         _check((df_c["suite"] == "109C").sum() == 24, "Expected 24 109C conjectures")
         _check((df_c["suite"] == "109D").sum() == 36, "Expected 36 109D conjectures")
         _check((df_c["suite"] == "110A").sum() == 11, "Expected 11 110A conjectures")
-        _check(len(df_d) == 14, f"Expected 10 drift audit records, got {len(df_d)}")
+        _check((df_c["suite"] == "110C").sum() == 12, "Expected 12 110C conjectures")
+        _check((df_c["suite"] == "110B").sum() == 12, "Expected 12 110B conjectures")
+        _check((df_c["suite"] == "110D").sum() == 12, "Expected 12 110D conjectures")
+        _check((df_c["suite"] == "111A").sum() == 12, "Expected 12 111A conjectures")
+        _check(len(df_d) == 18, f"Expected 10 drift audit records, got {len(df_d)}")
 
     def test_atlas_v9_has_29_targets_zero_nans_and_fixes_ndufs1_srl(self):
         df_a = pd.read_csv(OUTPUTS_DIR / "atlas_v9_target_grades_29.csv")

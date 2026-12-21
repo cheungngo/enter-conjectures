@@ -1,0 +1,155 @@
+{
+  "study_id": "110DvA",
+  "title": "Cell-Type-Specific ALS-FTLD Motor Cortex Molecular Resilience Atlas",
+  "generated_utc": "2026-12-20T19:27:53Z",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "110D",
+    "revision": "110D-R2",
+    "governance_spec": "ENTER-SIS-4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "PRIVATE_GOOGLE_DRIVE_REQUIRED": false,
+    "LOGIN_REQUIRED_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "DONOR_LEVEL_INFERENCE": true,
+    "PSEUDOREPLICATION_ALLOWED": false,
+    "BH_FDR_THRESHOLD": 0.05,
+    "CONFIDENCE_INTERVAL": 0.95,
+    "BAR_INCREMENT": 0,
+    "RANDOM_SEED": 2026110,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "dataset": "GSE174332 + GTEx v10",
+  "n_geo_records": 66,
+  "n_unique_donors_reconciled": 64,
+  "donors_with_multiple_records": 2,
+  "disease_group_counts_by_donor": {
+    "sALS": 17,
+    "c9ALS": 6,
+    "sFTLD": 13,
+    "c9FTLD": 11,
+    "PN": 17
+  },
+  "sex_counts_by_donor": {
+    "unknown": 64
+  },
+  "gtex_v10_module_baseline": [
+    {
+      "module_id": "M12",
+      "module_name": "Growth and PI3K-AKT-mTOR nutrient signaling",
+      "n_genes_present": 10,
+      "n_genes_total": 10
+    },
+    {
+      "module_id": "M13",
+      "module_name": "PGC-1a mitochondrial biogenesis",
+      "n_genes_present": 7,
+      "n_genes_total": 7
+    },
+    {
+      "module_id": "M02",
+      "module_name": "Mitochondrial respiration (OXPHOS)",
+      "n_genes_present": 10,
+      "n_genes_total": 10
+    },
+    {
+      "module_id": "M03",
+      "module_name": "NAD+ maintenance and sirtuins",
+      "n_genes_present": 10,
+      "n_genes_total": 11
+    },
+    {
+      "module_id": "M05",
+      "module_name": "Autophagy and lysosomal maintenance",
+      "n_genes_present": 14,
+      "n_genes_total": 14
+    },
+    {
+      "module_id": "M11",
+      "module_name": "Complement and microglial reactivity",
+      "n_genes_present": 12,
+      "n_genes_total": 12
+    },
+    {
+      "module_id": "M14",
+      "module_name": "TDP-43-associated RNA processing",
+      "n_genes_present": 11,
+      "n_genes_total": 11
+    },
+    {
+      "module_id": "M08",
+      "module_name": "Nuclear-pore transport",
+      "n_genes_present": 11,
+      "n_genes_total": 11
+    }
+  ],
+  "evidence_ceiling": "ANATOMICAL_PLAUSIBILITY_AND_METADATA_AUDIT_STAGE1",
+  "bot_misses": [
+    {
+      "study_id": "110DvA",
+      "feature": "GSE174332_pseudobulk_matrix",
+      "estimate": null,
+      "p_value": null,
+      "q_value": null,
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[GSE174332_SNRNASEQ_MATRIX_NOT_IN_GEO_SERIES_SUPPL]",
+      "imputed_as_zero": false,
+      "evidence_eligible": false,
+      "missing_policy": "STRICT",
+      "missing_reason": "source_unavailable",
+      "detail": "Live 110Dv0 FTP audit confirmed GSE174332/suppl/ returns HTTP 404 (no series-level snRNA-seq count matrix on GEO FTP; per-GSM/external archives require Stage-2). Donor reconciliation (66 GEO records) and GTEx v10 CNS baseline executed live.",
+      "recorded_at_utc": "2026-12-20T19:27:53Z"
+    },
+    {
+      "study_id": "110DvA",
+      "feature": "longitudinal_progression",
+      "estimate": null,
+      "p_value": null,
+      "q_value": null,
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[POSTMORTEM_DATA_NOT_LONGITUDINAL]",
+      "imputed_as_zero": false,
+      "evidence_eligible": false,
+      "missing_policy": "STRICT",
+      "missing_reason": "source_unavailable",
+      "detail": "Postmortem motor cortex cannot establish longitudinal progression.",
+      "recorded_at_utc": "2026-12-20T19:27:53Z"
+    },
+    {
+      "study_id": "110DvA",
+      "feature": "kinase_activity",
+      "estimate": null,
+      "p_value": null,
+      "q_value": null,
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[PHOSPHORYLATION_AND_PATHWAY_ACTIVITY_UNMEASURED]",
+      "imputed_as_zero": false,
+      "evidence_eligible": false,
+      "missing_policy": "STRICT",
+      "missing_reason": "source_unavailable",
+      "detail": "Transcript abundance cannot establish PI3K-AKT-mTOR kinase phosphorylation or active synaptic pruning.",
+      "recorded_at_utc": "2026-12-20T19:27:53Z"
+    }
+  ],
+  "evidence_axes": {
+    "entity_id": "110DvA",
+    "a1_data_availability": "METADATA_VERIFIED_SNRNA_STAGE2_DEFERRED",
+    "a2_measurement_validity": "DONOR_RECONCILED_66_RECORDS",
+    "a3_genetic_association": "NOT_EVALUATED",
+    "a4_genetic_architecture": "NOT_EVALUATED",
+    "a5_gene_pathway_association": "NOT_EVALUATED",
+    "a6_molecular_association": "NOT_EVALUATED",
+    "a7_fine_mapping": "NOT_EVALUATED",
+    "a8_colocalization": "NOT_EVALUATED",
+    "a9_causal_identification": "UNRESOLVED",
+    "a10_biological_context": "GTEX_V10_MOTOR_FRONTAL_BASELINE",
+    "a11_independent_replication": "NOT_ESTABLISHED",
+    "a12_clinical_evidence": "NOT_EVALUATED",
+    "bar_increment": 0
+  },
+  "study_rigor_grade": "A-",
+  "finding_evidence_grade": "C_STAGE1_BASELINE_ONLY"
+}

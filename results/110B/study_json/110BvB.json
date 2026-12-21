@@ -1,0 +1,67 @@
+{
+  "study_id": "110BvB",
+  "title": "Human Habenula GPR139 Spatial and Cell-Type-Specific Expression Atlas",
+  "track": "Track I",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "gtex_specificity": {
+    "v8": {
+      "gene_id": "ENSG00000180269.7",
+      "n_tissues": 54,
+      "tau": 0.9471,
+      "top_tissue": "Brain - Caudate (basal ganglia)",
+      "top_tpm": 0.2705,
+      "brain_mean_tpm": 0.0625,
+      "nonbrain_mean_tpm": 0.0052
+    },
+    "v10": {
+      "gene_id": "ENSG00000180269.8",
+      "n_tissues": 68,
+      "tau": 0.9723,
+      "top_tissue": "Brain_Caudate_basal_ganglia",
+      "top_tpm": 2.5377,
+      "brain_mean_tpm": 0.5279,
+      "nonbrain_mean_tpm": 0.0071
+    }
+  },
+  "gse199536_bulk_habenula": {
+    "n_samples": 20,
+    "n_control": 10,
+    "n_suicide": 10,
+    "platform": "GPL16686",
+    "gpr139_bulk_contrast": {
+      "probe_id": null,
+      "status": "GPL16686 probe mapping requires Bioconductor hugene20sttranscriptcluster.db in Stage-2"
+    }
+  },
+  "bot_misses": [
+    {
+      "study_id": "110BvB",
+      "sentinel": "bot_MISS[PUBLIC_FILE_NOT_AVAILABLE]",
+      "reason": "Human Habenula Atlas spatialLIBD objects (habenula_atlas_snMultiome_seurat_cell, habenula_atlas_visium_spe) require R/Bioconductor ExperimentHub download (Stage-2 Colab Pro); bulk GTEx v8/v10 and GSE199536 (N=20) executed live.",
+      "stage2_source": "Bioconductor spatialLIBD::fetch_data('habenula_atlas_snMultiome_seurat_cell' / 'habenula_atlas_visium_spe')",
+      "affected_claim": "Single-nucleus and Visium medial vs lateral habenula GPR139 enrichment",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvB",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "GPR139 mRNA specificity in human basal ganglia/habenula does not establish receptor activation, clinical relevance, or therapeutic efficacy.",
+      "stage2_source": "Human functional PET/electrophysiology or clinical trial endpoints",
+      "affected_claim": "GPR139 receptor functional activation",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    }
+  ],
+  "evidence": {
+    "D": 2,
+    "R": 2,
+    "Q": 3,
+    "C": 3,
+    "S": 3,
+    "score": 61.25,
+    "grade": "C",
+    "cap_rationale": "Stage-2 spatialLIBD snMultiome/Visium deferred to Colab Pro; bulk GTEx v8/v10 + GSE199536 only.",
+    "verdict": "PRELIMINARY_BULK_STAGE2_SPATIAL_PENDING"
+  }
+}

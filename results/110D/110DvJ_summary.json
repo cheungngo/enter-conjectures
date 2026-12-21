@@ -1,0 +1,167 @@
+{
+  "study_id": "110DvJ",
+  "title": "Human NMN and Semaglutide Perturbation Signatures versus ALS Molecular Dysregulation",
+  "generated_utc": "2026-12-20T19:40:37Z",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "110D",
+    "revision": "110D-R2",
+    "governance_spec": "ENTER-SIS-4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "PRIVATE_GOOGLE_DRIVE_REQUIRED": false,
+    "LOGIN_REQUIRED_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "DONOR_LEVEL_INFERENCE": true,
+    "PSEUDOREPLICATION_ALLOWED": false,
+    "BH_FDR_THRESHOLD": 0.05,
+    "CONFIDENCE_INTERVAL": 0.95,
+    "BAR_INCREMENT": 0,
+    "RANDOM_SEED": 2026110,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "datasets": [
+    "GSE157988 (human NMN RCT)",
+    "GSE330098 (raw counts, DRIFT-16 compliant)"
+  ],
+  "drift_16_raw_counts_used_not_vst": true,
+  "nmn_paired_basal_subjects": {
+    "NMN": 11,
+    "Placebo": 12
+  },
+  "nmn_reversal_vs_ALS_CNS": {
+    "n_genes": 245,
+    "R_reversal": 0.21522411443585832,
+    "spearman_p": 0.0006953820446970571,
+    "perm_p": 0.002997002997002997,
+    "n_perm": 1000,
+    "ci95_low": 0.09059795510490476,
+    "ci95_high": 0.3292046692725817,
+    "opposite_direction_fraction": 0.6448979591836734
+  },
+  "nmn_reversal_vs_ALS_Muscle": {
+    "n_genes": 55,
+    "R_reversal": -0.04841269841269842,
+    "spearman_p": 0.7255902900332124,
+    "perm_p": 0.7352647352647352,
+    "n_perm": 1000,
+    "ci95_low": -0.347710789793457,
+    "ci95_high": 0.23493730722036613,
+    "opposite_direction_fraction": 0.509090909090909
+  },
+  "semaglutide_tissue_reversals": [
+    {
+      "tissue": "adipocyte",
+      "n_sema": 2,
+      "n_ctrl": 8,
+      "n_genes_overlap_ALS_CNS": 227,
+      "R_reversal_vs_ALS_CNS": 0.0485,
+      "ci95_low": -0.0854,
+      "ci95_high": 0.1612,
+      "perm_p": 0.48451548451548454
+    },
+    {
+      "tissue": "gut_epithelium",
+      "n_sema": 2,
+      "n_ctrl": 8,
+      "n_genes_overlap_ALS_CNS": 227,
+      "R_reversal_vs_ALS_CNS": -0.2875,
+      "ci95_low": -0.4042,
+      "ci95_high": -0.1673,
+      "perm_p": 0.000999000999000999
+    },
+    {
+      "tissue": "neuron",
+      "n_sema": 2,
+      "n_ctrl": 8,
+      "n_genes_overlap_ALS_CNS": 227,
+      "R_reversal_vs_ALS_CNS": -0.2322,
+      "ci95_low": -0.3574,
+      "ci95_high": -0.1136,
+      "perm_p": 0.001998001998001998
+    },
+    {
+      "tissue": "pancreatic islet",
+      "n_sema": 2,
+      "n_ctrl": 8,
+      "n_genes_overlap_ALS_CNS": 227,
+      "R_reversal_vs_ALS_CNS": 0.2265,
+      "ci95_low": 0.0991,
+      "ci95_high": 0.3454,
+      "perm_p": 0.000999000999000999
+    },
+    {
+      "tissue": "primary hepatocyte",
+      "n_sema": 2,
+      "n_ctrl": 8,
+      "n_genes_overlap_ALS_CNS": 227,
+      "R_reversal_vs_ALS_CNS": -0.2751,
+      "ci95_low": -0.3908,
+      "ci95_high": -0.1574,
+      "perm_p": 0.000999000999000999
+    },
+    {
+      "tissue": "skeletal myoblast",
+      "n_sema": 2,
+      "n_ctrl": 8,
+      "n_genes_overlap_ALS_CNS": 227,
+      "R_reversal_vs_ALS_CNS": -0.2579,
+      "ci95_low": -0.3823,
+      "ci95_high": -0.1242,
+      "perm_p": 0.001998001998001998
+    }
+  ],
+  "evidence_ceiling": "MOLECULAR_PERTURBATION_ONLY_NOT_CLINICAL_EFFICACY",
+  "bot_misses": [
+    {
+      "study_id": "110DvJ",
+      "feature": "clinical_efficacy",
+      "estimate": null,
+      "p_value": null,
+      "q_value": null,
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[NO_ALS_CLINICAL_EFFICACY_ENDPOINT]",
+      "imputed_as_zero": false,
+      "evidence_eligible": false,
+      "missing_policy": "STRICT",
+      "missing_reason": "source_unavailable",
+      "detail": "Molecular signature reversal concordance cannot establish clinical efficacy in ALS patients.",
+      "recorded_at_utc": "2026-12-20T19:40:37Z"
+    },
+    {
+      "study_id": "110DvJ",
+      "feature": "non_als_cohorts",
+      "estimate": null,
+      "p_value": null,
+      "q_value": null,
+      "status": "bot_MISS",
+      "sentinel": "bot_MISS[NON_ALS_INTERVENTION_CONTEXT]",
+      "imputed_as_zero": false,
+      "evidence_eligible": false,
+      "missing_policy": "STRICT",
+      "missing_reason": "source_unavailable",
+      "detail": "GSE157988 (postmenopausal women with prediabetes) and GSE330098 (multi-tissue organ-chips) are non-ALS contexts.",
+      "recorded_at_utc": "2026-12-20T19:40:37Z"
+    }
+  ],
+  "evidence_axes": {
+    "entity_id": "110DvJ",
+    "a1_data_availability": "PUBLIC_RAW_COUNTS_VERIFIED",
+    "a2_measurement_validity": "PARTICIPANT_BLOCKED_AND_RAW_COUNTS_ONLY",
+    "a3_genetic_association": "NOT_EVALUATED",
+    "a4_genetic_architecture": "NOT_EVALUATED",
+    "a5_gene_pathway_association": "NOT_EVALUATED",
+    "a6_molecular_association": "PERMUTATION_REVERSAL_CONCORDANCE_COMPUTED",
+    "a7_fine_mapping": "NOT_EVALUATED",
+    "a8_colocalization": "NOT_EVALUATED",
+    "a9_causal_identification": "UNRESOLVED",
+    "a10_biological_context": "NOT_EVALUATED",
+    "a11_independent_replication": "NOT_ESTABLISHED",
+    "a12_clinical_evidence": "NOT_EVALUATED",
+    "bar_increment": 0
+  },
+  "study_rigor_grade": "A",
+  "finding_evidence_grade": "C_MOLECULAR_PERTURBATION_ONLY"
+}

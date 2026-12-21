@@ -1,0 +1,81 @@
+{
+  "study_id": "110BvG",
+  "title": "Mitochondrial RNA Maintenance and NAD+ Resilience in Human Neurodegeneration",
+  "track": "Track III",
+  "status": "LIVE_PASS",
+  "gse104687_summary": {
+    "RIN_corrected": {
+      "n_obs": 376,
+      "n_donors": 106
+    },
+    "TBT_normalized": {
+      "n_obs": 376,
+      "n_donors": 106
+    }
+  },
+  "primary_mitorna_braak_rin": {
+    "cohort": "GSE104687_RIN_corrected",
+    "module": "Mito_RNA_Processing",
+    "pathology": "braak_num",
+    "n_obs": 376,
+    "n_donors": 106,
+    "raw_beta": -0.01531564,
+    "raw_p": 0.41433491,
+    "oxphos_cell_adj_beta": 0.00011809,
+    "oxphos_cell_adj_p": 0.99236943,
+    "tbi_adj_beta": 0.00163812,
+    "tbi_adj_p": 0.8983241,
+    "oxphos_cell_adj_fdr": 0.99742301
+  },
+  "sensitivity_mitorna_braak_tbt": {
+    "cohort": "GSE104687_TBT_normalized",
+    "module": "Mito_RNA_Processing",
+    "pathology": "braak_num",
+    "n_obs": 376,
+    "n_donors": 106,
+    "raw_beta": -0.04354351,
+    "raw_p": 0.15853332,
+    "oxphos_cell_adj_beta": 0.00486032,
+    "oxphos_cell_adj_p": 0.5868525,
+    "tbi_adj_beta": 0.00541546,
+    "tbi_adj_p": 0.56240165,
+    "oxphos_cell_adj_fdr": 0.86207438
+  },
+  "primary_nad_balance_braak_rin": {
+    "cohort": "GSE104687_RIN_corrected",
+    "module": "NAD_Balance",
+    "pathology": "braak_num",
+    "n_obs": 376,
+    "n_donors": 106,
+    "raw_beta": 0.03072363,
+    "raw_p": 0.12931443,
+    "oxphos_cell_adj_beta": 0.01344434,
+    "oxphos_cell_adj_p": 0.5049575,
+    "tbi_adj_beta": 0.01446956,
+    "tbi_adj_p": 0.48868646,
+    "oxphos_cell_adj_fdr": 0.86207438
+  },
+  "rin_vs_tbt_same_direction": true,
+  "bot_misses": [
+    {
+      "study_id": "110BvG",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "Bulk and microglial transcriptomic associations cannot establish direct mitochondrial respiration, mtRNA half-life, or intracellular NAD+/NADH metabolite concentrations.",
+      "stage2_source": "Human brain respirometry & targeted NAD+ LC-MS metabolomics",
+      "affected_claim": "Direct mitochondrial respiration and intracellular NAD+ flux",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    }
+  ],
+  "evidence": {
+    "D": 3,
+    "R": 3,
+    "Q": 4,
+    "C": 4,
+    "S": 4,
+    "score": 86.25,
+    "grade": "C",
+    "cap_rationale": "Strong multi-cohort OXPHOS+Cell+RIN+TBI deconfounding; capped at C for mechanistic biochemical flux claim.",
+    "verdict": "OXPHOS_ADJUSTED_DECONFOUNDING_COMPLETE"
+  }
+}

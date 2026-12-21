@@ -1,6 +1,6 @@
 {
   "schema": "ENTER-EC-LOCK/1.0",
-  "enter_conjectures_version": "20.0.0",
+  "enter_conjectures_version": "24.0.0",
   "enter_genomics_version": "0.6.0",
   "scientific_interface_target": "ENTER-SIS 4.3",
   "bar_increment": 0,
@@ -9,7 +9,7 @@
   "legacy_studies_preserved": 146,
   "v8_entergeno_studies_preserved": 34,
   "v9_crosswalk_entergeno_studies_added": 59,
-  "total_studies": 481,
+  "total_studies": 533,
   "crosswalk_algorithms": [
     "ALG-01",
     "ALG-02",
@@ -50,25 +50,48 @@
     ]
   },
   "integrated_grader": {
-    "version": "2.4.0",
-    "graded_studies": 481,
-    "graded_suites": 21,
-    "graded_new_v11_v20_studies": 222,
-    "graded_conjectures": 108,
+    "package": "enter_conjectures_grader",
+    "version": "2.8.0",
+    "results_dir": "results/grader",
+    "outputs_files": 14,
+    "graded_studies": 533,
+    "graded_suites": 25,
+    "graded_new_v11_v21_studies": 235,
+    "graded_conjectures": 156,
     "graded_atlas_v9_targets": 29,
-    "drift_audits_logged": 14,
-    "suite_110A_tier_counts": {
+    "drift_audits_logged": 18,
+    "suite_110C_tier_counts": {
+      "A": 6,
+      "A+": 5,
+      "D": 1,
+      "M": 1
+    },
+    "suite_110C_mean_priority": 78.6,
+    "graded_new_v11_v22_studies": 248,
+    "suite_110B_tier_counts": {
+      "A": 2,
+      "A+": 2,
+      "B": 2,
+      "C": 1,
+      "D": 5,
+      "M": 1
+    },
+    "suite_110B_mean_priority": 73.8,
+    "graded_new_v11_v23_studies": 261,
+    "suite_110D_tier_counts": {
       "A+": 4,
-      "C": 3,
-      "M": 3,
-      "A": 1,
-      "U": 1,
+      "B": 3,
+      "C": 5,
       "D": 1
     },
-    "suite_110A_mean_priority": 67.0,
-    "package": "enter_conjectures_grader",
-    "results_dir": "results/grader",
-    "outputs_files": 14
+    "suite_110D_mean_priority": 72.2,
+    "graded_new_v11_v24_studies": 274,
+    "suite_111A_tier_counts": {
+      "A+": 7,
+      "B": 5,
+      "D": 1
+    },
+    "suite_111A_mean_priority": 79.4
   },
   "suite_109c": {
     "studies": 24,
@@ -89,7 +112,7 @@
     ]
   },
   "version": "19.0.0",
-  "total_suites": 21,
+  "total_suites": 25,
   "suite_entergeno3": {
     "series": "ENTERGENO-3",
     "enter_genomics_version": "0.9.0",
@@ -98,5 +121,8 @@
   },
   "suite_110A_studies_added": 13,
   "suite_110A_revision": "110A-R2",
-  "suite_110A_governance": "ENTER-SIS 4.4"
+  "suite_110A_governance": "ENTER-SIS 4.4",
+  "suite_110C_studies_added": 13,
+  "suite_110C_revision": "110C-R2",
+  "suite_110C_governance": "ENTER-SIS 4.4"
 }

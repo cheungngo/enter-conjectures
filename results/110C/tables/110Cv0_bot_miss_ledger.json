@@ -1,0 +1,56 @@
+[
+  {
+    "code": "bot_MISS[DISEASE_ACQUISITION_CONFOUNDED]",
+    "study": "110CvB",
+    "reason": "GSE140393 mixes postmortem autopsy controls with surgical epilepsy tissue (C-AUDIT-03); demoted to descriptive localization.",
+    "zero_imputed": false,
+    "p_one_imputed": false,
+    "stage2_action": "Primary surgical contrast executed on within-patient paired GSE25453.",
+    "recorded_utc": "2026-12-20T19:13:18Z"
+  },
+  {
+    "code": "bot_MISS[NO_WITHIN_PATIENT_CONTROL]",
+    "study": "110CvB",
+    "reason": "GSE216877 contains 4 hippocampal dentate-gyrus samples without matched non-epileptogenic controls (C-AUDIT-04).",
+    "zero_imputed": false,
+    "p_one_imputed": false,
+    "stage2_action": "Restricted to descriptive cell-type annotation audit.",
+    "recorded_utc": "2026-12-20T19:13:18Z"
+  },
+  {
+    "code": "bot_MISS[GWAS_TRAIT_ACCESSION_MISMATCH]",
+    "study": "110CvD",
+    "reason": "GCST006702 is combined parental longevity, not Zenin healthspan (C-AUDIT-07); corrected to Zenodo 1302861 (GRCh37).",
+    "zero_imputed": false,
+    "p_one_imputed": false,
+    "stage2_action": "Stage-2 Colab downloads full 236.7 MB Zenin CSV.GZ + 755 MB Bellenguez GRCh38 TSV.GZ.",
+    "recorded_utc": "2026-12-20T19:13:18Z"
+  },
+  {
+    "code": "bot_MISS[CONTROLLED_RAW_DATA_EXCLUDED]",
+    "study": "110CvE",
+    "reason": "GSE135779 raw sequencing is controlled-access (C-AUDIT-09); excluded under PUBLIC_DATA_ONLY=True.",
+    "zero_imputed": false,
+    "p_one_imputed": false,
+    "stage2_action": "Public processed 1.2 GB MTX/TSV archive staged for Colab Pro Stage 2.",
+    "recorded_utc": "2026-12-20T19:13:18Z"
+  },
+  {
+    "code": "bot_MISS[SAMPLE_COUNT_NOT_DONOR_COUNT]",
+    "study": "110CvC,110CvF,110CvK",
+    "reason": "GSE167186 (72 bulk + 17 snRNA), GSE310344 (9x4=36), GSE157988 (23x4=92), GSE330098 (108 MPS wells) require donor/unit-level modeling.",
+    "zero_imputed": false,
+    "p_one_imputed": false,
+    "stage2_action": "Enforced via exact paired sign-flip and enter_cell CR2 donor-clustered OLS.",
+    "recorded_utc": "2026-12-20T19:13:18Z"
+  },
+  {
+    "code": "bot_MISS[HTTP_SUCCESS_BUT_WRONG_CONTENT]",
+    "study": "110CvJ",
+    "reason": "GSE180240 deposited RAW.tar (5.6 MB) contains cultured-neuron KCl HTSeq counts, not 24 developmental human brain donors (C-AUDIT-14).",
+    "zero_imputed": false,
+    "p_one_imputed": false,
+    "stage2_action": "Reclassified as cultured-neuron translation audit (110CvJ.3).",
+    "recorded_utc": "2026-12-20T19:13:18Z"
+  }
+]

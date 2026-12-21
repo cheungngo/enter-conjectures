@@ -1,0 +1,64 @@
+{
+  "study_id": "110BvI",
+  "title": "Alzheimer's Epigenetic Remodelling and Subtelomeric Vulnerability",
+  "track": "Track III",
+  "status": "LIVE_PASS",
+  "gse80970_autosomal_cpgs": 470870,
+  "gse80970_n_dmps": 1100,
+  "dmp_threshold": "BH-FDR < 0.05",
+  "primary_t2_1_5mb": {
+    "tel_bin": "T2_1-5Mb",
+    "n_cpgs": 73553,
+    "n_dmps": 177,
+    "dmp_rate_pct": 0.2406,
+    "raw_or_vs_ref": 1.049,
+    "raw_fisher_p": 0.57354032,
+    "matched_mh_or_vs_ref": 0.9185,
+    "pfc_stg_dmp_concordance": 1.0
+  },
+  "secondary_t1_lt1mb": {
+    "tel_bin": "T1_<1Mb",
+    "n_cpgs": 23944,
+    "n_dmps": 58,
+    "dmp_rate_pct": 0.2422,
+    "raw_or_vs_ref": 1.0559,
+    "raw_fisher_p": 0.67290578,
+    "matched_mh_or_vs_ref": 0.9014,
+    "pfc_stg_dmp_concordance": 1.0
+  },
+  "t2_chr_stratified_perm_p": 0.722,
+  "pfc_vs_stg_dmp_concordance": 1.0,
+  "pfc_vs_stg_dmp_spearman_rho": 0.716,
+  "gse59685_audited_samples": 531,
+  "bot_misses": [
+    {
+      "study_id": "110BvI",
+      "sentinel": "bot_MISS[PUBLIC_FILE_NOT_AVAILABLE]",
+      "reason": "GSE59685_betas.csv.gz (1.9 GB multi-tissue 450K matrix; 531 samples audited in metadata) deferred to Colab Pro Stage-2; primary 482,421-CpG brain subtelomeric enrichment executed live on GSE80970 (147 donors, 286 PFC+STG samples).",
+      "stage2_source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE59nnn/GSE59685/suppl/GSE59685_betas.csv.gz",
+      "affected_claim": "Blood-vs-brain matched multi-tissue replication in GSE59685",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvI",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "450K subtelomeric DNA methylation enrichment does not establish telomere shortening or causal TPE-OLD chromatin looping.",
+      "stage2_source": "Direct telomere length (TRF/qPCR) and Hi-C/Capture-C looping in AD cortex",
+      "affected_claim": "Causal telomere shortening and TPE-OLD mechanism",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    }
+  ],
+  "evidence": {
+    "D": 3,
+    "R": 3,
+    "Q": 4,
+    "C": 4,
+    "S": 4,
+    "score": 86.25,
+    "grade": "B",
+    "cap_rationale": "Full 482K-CpG two-region (PFC+STG) cortical dataset with chromosome + CpG-island + baseline-beta Mantel-Haenszel matching; capped at B pending Stage-2 GSE59685 multi-tissue replication.",
+    "verdict": "NO_SUBTELOMERIC_EXCESS_OR_DEPLETED"
+  }
+}

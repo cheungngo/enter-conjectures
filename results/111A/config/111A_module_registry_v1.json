@@ -1,0 +1,588 @@
+{
+  "version": "111A-R2-v1",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "111A",
+    "revision": "111A-R2",
+    "governance_spec": "ENTER-SIS-4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "DONOR_LEVEL_INFERENCE": true,
+    "PSEUDOREPLICATION_ALLOWED": false,
+    "SEX_INTERACTION_REQUIRED_FOR_SEX_SPECIFIC_CLAIMS": true,
+    "XIST_ONLY_SEX_CLASSIFICATION": false,
+    "BH_FDR_THRESHOLD": 0.05,
+    "TOST_ALPHA": 0.05,
+    "TOST_CONFIDENCE_INTERVAL": 0.9,
+    "PRIMARY_EQUIVALENCE_MARGIN_SD": 0.35,
+    "SENSITIVITY_EQUIVALENCE_MARGIN_SD": 0.5,
+    "RANDOM_SEED": 2026111
+  },
+  "gene_aliases": {
+    "ATP5G3": "ATP5MC3",
+    "ATP5A1": "ATP5F1A",
+    "ATP5B": "ATP5F1B",
+    "GPR30": "GPER1",
+    "ER-ALPHA": "ESR1",
+    "ER-BETA": "ESR2",
+    "SERCA2": "ATP2A2",
+    "SERCA3": "ATP2A3",
+    "PMCA1": "ATP2B1",
+    "PMCA2": "ATP2B2",
+    "PMCA3": "ATP2B3",
+    "PMCA4": "ATP2B4",
+    "EMRE": "SMDT1",
+    "PTPIP51": "RMDN3",
+    "PSD95": "DLG4",
+    "NURR1": "NR4A2",
+    "MCT1": "SLC16A1",
+    "MCT4": "SLC16A3"
+  },
+  "modules": {
+    "M01": {
+      "name": "Estrogen receptor expression",
+      "studies": [
+        "A",
+        "B",
+        "D",
+        "F"
+      ],
+      "min_cov": 0.5,
+      "genes": [
+        "GPER1",
+        "ESR1",
+        "ESR2",
+        "CYP19A1"
+      ]
+    },
+    "M02": {
+      "name": "Estrogen-associated transcription",
+      "studies": [
+        "B",
+        "D",
+        "I"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "GREB1",
+        "PGR",
+        "TFF1",
+        "XBP1",
+        "CCND1",
+        "MYC",
+        "FOS",
+        "IGFBP4",
+        "CA12",
+        "NRIP1",
+        "PDZK1",
+        "SLC9A3R1"
+      ]
+    },
+    "M03": {
+      "name": "MAPK-associated signaling",
+      "studies": [
+        "B",
+        "C",
+        "D"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "MAPK1",
+        "MAPK3",
+        "MAP2K1",
+        "MAP2K2",
+        "RAF1",
+        "BRAF",
+        "EGFR",
+        "SRC",
+        "DUSP1",
+        "DUSP6",
+        "FOS",
+        "JUN"
+      ]
+    },
+    "M04": {
+      "name": "AKT-mTOR-associated signaling",
+      "studies": [
+        "B",
+        "C",
+        "D"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "AKT1",
+        "AKT2",
+        "PIK3CA",
+        "PIK3R1",
+        "MTOR",
+        "RPTOR",
+        "RPS6KB1",
+        "EIF4EBP1",
+        "TSC1",
+        "TSC2",
+        "PTEN",
+        "GSK3B"
+      ]
+    },
+    "M05": {
+      "name": "Glycolysis",
+      "studies": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "I"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "HK1",
+        "HK2",
+        "GPI",
+        "PFKM",
+        "PFKP",
+        "ALDOA",
+        "ALDOC",
+        "TPI1",
+        "GAPDH",
+        "PGK1",
+        "PGAM1",
+        "ENO1",
+        "ENO2",
+        "PKM"
+      ]
+    },
+    "M06": {
+      "name": "Lactate metabolism",
+      "studies": [
+        "D",
+        "E",
+        "I"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "LDHA",
+        "LDHB",
+        "SLC16A1",
+        "SLC16A3",
+        "BSG",
+        "PDHA1",
+        "PDK1",
+        "PDK3"
+      ]
+    },
+    "M07": {
+      "name": "OXPHOS complexes I-V",
+      "studies": [
+        "D",
+        "E",
+        "F",
+        "I"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "NDUFS1",
+        "NDUFS2",
+        "NDUFV1",
+        "NDUFA9",
+        "SDHA",
+        "SDHB",
+        "UQCRC1",
+        "UQCRC2",
+        "CYC1",
+        "COX4I1",
+        "COX5A",
+        "COX6C",
+        "ATP5F1A",
+        "ATP5F1B",
+        "ATP5MC3",
+        "ATP5PO"
+      ]
+    },
+    "M08": {
+      "name": "ATP synthesis",
+      "studies": [
+        "B",
+        "D",
+        "E"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "ATP5MC1",
+        "ATP5MC2",
+        "ATP5MC3",
+        "ATP5F1A",
+        "ATP5F1B",
+        "ATP5F1C",
+        "ATP5PB",
+        "ATP5PD",
+        "ATP5PO",
+        "SLC25A4",
+        "SLC25A5",
+        "SLC25A6"
+      ]
+    },
+    "M09": {
+      "name": "NAD+ maintenance",
+      "studies": [
+        "C",
+        "D",
+        "E"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "NAMPT",
+        "NMNAT1",
+        "NMNAT2",
+        "NMNAT3",
+        "NAPRT",
+        "QPRT",
+        "SIRT1",
+        "SIRT3",
+        "SIRT5",
+        "PARP1",
+        "CD38"
+      ]
+    },
+    "M10": {
+      "name": "Mitochondrial RNA maintenance",
+      "studies": [
+        "D",
+        "E"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "POLRMT",
+        "TFAM",
+        "TFB2M",
+        "TEFM",
+        "LRPPRC",
+        "SLIRP",
+        "PNPT1",
+        "SUPV3L1",
+        "FASTKD2",
+        "MRPL12",
+        "MRPS12",
+        "TWNK"
+      ]
+    },
+    "M11": {
+      "name": "ER calcium uptake",
+      "studies": [
+        "B",
+        "D",
+        "E",
+        "G"
+      ],
+      "min_cov": 0.6,
+      "genes": [
+        "ATP2A1",
+        "ATP2A2",
+        "ATP2A3",
+        "PLN",
+        "SLN",
+        "CALR",
+        "CANX",
+        "HSPA5"
+      ]
+    },
+    "M12": {
+      "name": "ER calcium release",
+      "studies": [
+        "B",
+        "D",
+        "E",
+        "G"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "ITPR1",
+        "ITPR2",
+        "ITPR3",
+        "RYR1",
+        "RYR2",
+        "RYR3",
+        "TMCO1"
+      ]
+    },
+    "M13": {
+      "name": "Plasma-membrane calcium extrusion",
+      "studies": [
+        "D",
+        "E",
+        "G"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "ATP2B1",
+        "ATP2B2",
+        "ATP2B3",
+        "ATP2B4",
+        "SLC8A1",
+        "SLC8A2",
+        "SLC8A3"
+      ]
+    },
+    "M14": {
+      "name": "Store-operated calcium entry",
+      "studies": [
+        "B",
+        "D",
+        "E"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "STIM1",
+        "STIM2",
+        "ORAI1",
+        "ORAI2",
+        "ORAI3",
+        "TRPC1",
+        "SARAF"
+      ]
+    },
+    "M15": {
+      "name": "Mitochondrial calcium handling",
+      "studies": [
+        "D",
+        "E"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "MCU",
+        "MCUB",
+        "MICU1",
+        "MICU2",
+        "MICU3",
+        "SMDT1",
+        "SLC8B1",
+        "VDAC1",
+        "VDAC2"
+      ]
+    },
+    "M16": {
+      "name": "ER-mitochondrial contact",
+      "studies": [
+        "D",
+        "E"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "MFN1",
+        "MFN2",
+        "VAPB",
+        "RMDN3",
+        "PACS2",
+        "SIGMAR1",
+        "HSPA9",
+        "FIS1",
+        "BCAP31"
+      ]
+    },
+    "M17": {
+      "name": "Synaptic maintenance",
+      "studies": [
+        "B",
+        "D",
+        "F",
+        "G"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "GRIN1",
+        "GRIN2A",
+        "GRIN2B",
+        "CACNA1C",
+        "CACNA1D",
+        "SNAP25",
+        "SYP",
+        "DLG4",
+        "SHANK2",
+        "SHANK3",
+        "SYN1",
+        "SYT1",
+        "NRXN1"
+      ]
+    },
+    "M18": {
+      "name": "GABAergic interneuron maturation",
+      "studies": [
+        "D",
+        "F"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "GAD1",
+        "GAD2",
+        "SLC32A1",
+        "PVALB",
+        "SST",
+        "VIP",
+        "LHX6",
+        "DLX1",
+        "DLX2",
+        "ERBB4",
+        "NKX2-1"
+      ]
+    },
+    "M19": {
+      "name": "Oligodendrocyte and myelination",
+      "studies": [
+        "D",
+        "F"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "MBP",
+        "PLP1",
+        "MOG",
+        "MAG",
+        "MOBP",
+        "CNP",
+        "OLIG1",
+        "OLIG2",
+        "SOX10",
+        "ABCA8",
+        "CLDN11"
+      ]
+    },
+    "M20": {
+      "name": "XCI erosion and X-linked dosage",
+      "studies": [
+        "A",
+        "C",
+        "D"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "XIST",
+        "TSIX",
+        "JPX",
+        "FTX",
+        "KDM6A",
+        "KDM5C",
+        "DDX3X",
+        "EIF1AX",
+        "RPS4X",
+        "ZFX",
+        "ATRX",
+        "MECP2",
+        "HUWE1",
+        "OGT",
+        "PGK1",
+        "HPRT1"
+      ]
+    },
+    "M21": {
+      "name": "Proteostasis and chaperonin coordination",
+      "studies": [
+        "C",
+        "D",
+        "E"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "TCP1",
+        "CCT2",
+        "CCT3",
+        "CCT4",
+        "CCT5",
+        "CCT6A",
+        "CCT7",
+        "CCT8",
+        "PSMB5",
+        "PSMB6",
+        "PSMD1",
+        "HSPA8",
+        "HSP90AA1",
+        "BECN1",
+        "MAP1LC3B",
+        "SQSTM1"
+      ]
+    },
+    "M22": {
+      "name": "Polyamine and hypusination",
+      "studies": [
+        "C",
+        "D",
+        "E"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "ODC1",
+        "AMD1",
+        "SRM",
+        "SMS",
+        "SAT1",
+        "SMOX",
+        "PAOX",
+        "DHPS",
+        "DOHH",
+        "EIF5A",
+        "EIF5A2",
+        "AZIN1"
+      ]
+    },
+    "M23": {
+      "name": "DNA repair and genome maintenance",
+      "studies": [
+        "C",
+        "D",
+        "E"
+      ],
+      "min_cov": 0.7,
+      "genes": [
+        "OGG1",
+        "APEX1",
+        "XRCC1",
+        "POLB",
+        "PARP1",
+        "ATM",
+        "ATR",
+        "BRCA1",
+        "RAD51",
+        "TP53",
+        "MDM2",
+        "CDKN1A",
+        "KPNA2",
+        "XPO1",
+        "RAN"
+      ]
+    },
+    "M24": {
+      "name": "Original schizophrenia candidate signatures",
+      "studies": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ],
+      "min_cov": 0.5,
+      "genes": [
+        "ENO1",
+        "LDHA",
+        "LDHB",
+        "ATP5MC3",
+        "ATP2A2",
+        "PLN",
+        "GPER1",
+        "ABCA8",
+        "IL13RA2",
+        "NR4A2",
+        "FAM20A",
+        "EMCN",
+        "PRPH2",
+        "OSR2",
+        "CST1",
+        "SULT1B1"
+      ]
+    }
+  }
+}

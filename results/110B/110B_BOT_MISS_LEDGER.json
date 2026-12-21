@@ -1,0 +1,177 @@
+{
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "110B",
+    "revision": "110B-R1",
+    "version": "1.0.0",
+    "governance_standard": "ENTER-SIS 4.4",
+    "public_data_only": true,
+    "controlled_access_data": false,
+    "synthetic_biological_observations": false,
+    "missing_as_zero": false,
+    "missing_as_p_one": false,
+    "bar_increment": 0,
+    "statistical_unit": "donor_or_subject",
+    "technical_replicates_as_independent": false,
+    "single_cells_as_independent_donors": false,
+    "primary_fdr_threshold": 0.05,
+    "multiple_testing": "BH",
+    "bootstrap_iterations": 10000,
+    "permutation_iterations": 10000,
+    "confidence_interval": 0.95,
+    "nested_cross_validation": true,
+    "external_validation": true,
+    "training_only_scaling": true,
+    "donor_grouped_splitting": true,
+    "strict_rfc8259_json": true,
+    "sha256_manifest": true,
+    "evidence_dependency_graph": true
+  },
+  "total_bot_miss_entries": 16,
+  "entries": [
+    {
+      "study_id": "110Bv0",
+      "sentinel": "bot_MISS[PUBLIC_FILE_NOT_AVAILABLE]",
+      "reason": "GSE253864 (85 MB bed-rest matrix) deferred to Colab Pro Profile-2 stage to preserve sandbox disk quota; primary sleep deprivation tests run live on GSE56931 (N=249) and GSE98566 (N=163).",
+      "stage2_source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE253nnn/GSE253864/matrix/GSE253864_series_matrix.txt.gz",
+      "affected_claim": "Secondary bed-rest comparison in 110BvD",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvA",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "Annotation evolution and GTEx expression reconciliation cannot establish LINC03112 microprotein translation, Ribo-seq occupancy, or disease causality.",
+      "stage2_source": "Human brain Ribo-seq / proteogenomics mass spectrometry",
+      "affected_claim": "LINC03112 microprotein translation",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvB",
+      "sentinel": "bot_MISS[PUBLIC_FILE_NOT_AVAILABLE]",
+      "reason": "Human Habenula Atlas spatialLIBD objects (habenula_atlas_snMultiome_seurat_cell, habenula_atlas_visium_spe) require R/Bioconductor ExperimentHub download (Stage-2 Colab Pro); bulk GTEx v8/v10 and GSE199536 (N=20) executed live.",
+      "stage2_source": "Bioconductor spatialLIBD::fetch_data('habenula_atlas_snMultiome_seurat_cell' / 'habenula_atlas_visium_spe')",
+      "affected_claim": "Single-nucleus and Visium medial vs lateral habenula GPR139 enrichment",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvB",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "GPR139 mRNA specificity in human basal ganglia/habenula does not establish receptor activation, clinical relevance, or therapeutic efficacy.",
+      "stage2_source": "Human functional PET/electrophysiology or clinical trial endpoints",
+      "affected_claim": "GPR139 receptor functional activation",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvC",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "Within-patient surgical cortical transcriptomics resolves the 110AvG acquisition confound, but cannot establish ion-channel conductance, membrane firing rate, or healthy-brain comparison.",
+      "stage2_source": "Matched human patch-seq / ex vivo cortical slice electrophysiology",
+      "affected_claim": "Direct ion-channel conductance and neuronal excitability",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvD",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "Peripheral blood transcriptomes during sleep deprivation cannot establish corresponding changes in human brain parenchyma or neuronal-current MRI phase effects.",
+      "stage2_source": "Human brain CSF proteomics / paired sleep-deprivation neuroimaging",
+      "affected_claim": "Brain parenchymal maintenance disruption during sleep loss",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvE",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "Bulk brain DNA-repair mRNA levels cannot directly measure enzymatic BER/DSB repair kinetics or somatic DNA lesion accumulation.",
+      "stage2_source": "Single-neuron somatic WGS / comet-assay repair kinetics",
+      "affected_claim": "Enzymatic DNA repair activity in post-mitotic neurons",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvF",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "Brain transcriptomic coupling between DHPS/DOHH/EIF5A and autophagy genes cannot establish spermidine concentration, EIF5A hypusination post-translational modification, or autophagic flux.",
+      "stage2_source": "Brain LC-MS polyamine metabolomics & hypusinated-EIF5A proteomics",
+      "affected_claim": "Spermidine concentration, EIF5A hypusination, and autophagic flux",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvG",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "Bulk and microglial transcriptomic associations cannot establish direct mitochondrial respiration, mtRNA half-life, or intracellular NAD+/NADH metabolite concentrations.",
+      "stage2_source": "Human brain respirometry & targeted NAD+ LC-MS metabolomics",
+      "affected_claim": "Direct mitochondrial respiration and intracellular NAD+ flux",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvH",
+      "sentinel": "bot_MISS[PUBLIC_FILE_NOT_AVAILABLE]",
+      "reason": "GSE264648_counts_all_celltype.rds.gz (1.4 GB) deferred to Colab Pro Stage-2 for non-microglial specificity contrast; primary microglial generalization executed live on 12,220 human AD/Control microglia nuclei (17 donors, 49 donor-region pseudobulks).",
+      "stage2_source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE264nnn/GSE264648/suppl/GSE264648_counts_all_celltype.rds.gz",
+      "affected_claim": "Microglial vs non-microglial (astrocyte/neuron/oligo) cell-type specificity",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvH",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "Postmortem human microglial snRNA-seq cannot establish direct RNase L cleavage, RTCB religation, Ca2+ flux, or NAD+ depletion.",
+      "stage2_source": "Human microglial cP-RNA-seq / live Ca2+ & NAD+ assays",
+      "affected_claim": "Biochemical microglial RNA processing and Ca2+/NAD+ flux",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvI",
+      "sentinel": "bot_MISS[PUBLIC_FILE_NOT_AVAILABLE]",
+      "reason": "GSE59685_betas.csv.gz (1.9 GB multi-tissue 450K matrix; 531 samples audited in metadata) deferred to Colab Pro Stage-2; primary 482,421-CpG brain subtelomeric enrichment executed live on GSE80970 (147 donors, 286 PFC+STG samples).",
+      "stage2_source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE59nnn/GSE59685/suppl/GSE59685_betas.csv.gz",
+      "affected_claim": "Blood-vs-brain matched multi-tissue replication in GSE59685",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvI",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "450K subtelomeric DNA methylation enrichment does not establish telomere shortening or causal TPE-OLD chromatin looping.",
+      "stage2_source": "Direct telomere length (TRF/qPCR) and Hi-C/Capture-C looping in AD cortex",
+      "affected_claim": "Causal telomere shortening and TPE-OLD mechanism",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvJ",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "Exercise-associated transcriptional reversal in skeletal muscle (GSE117525, GSE8479) does not demonstrate exercise-induced rejuvenation of human brain tissue.",
+      "stage2_source": "Human brain longitudinal exercise neuroimaging / CSF proteomics",
+      "affected_claim": "Brain rejuvenation following resistance exercise",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvK",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "mRNA co-expression coordination (C_m) and subunit dispersion (D_sm) are not equivalent to measured protein stoichiometry or physical complex assembly.",
+      "stage2_source": "Human tissue quantitative proteomics / complexome profiling (BN-PAGE MS)",
+      "affected_claim": "Physical protein complex stoichiometry and assembly",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvL",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "Externally validated 16-module age prediction is a research benchmark and not a clinically validated biological-age diagnostic test.",
+      "stage2_source": "Prospective clinical longevity cohort validation",
+      "affected_claim": "Clinical biological-age diagnostic deployment",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "study_id": "110BvA",
+  "title": "LINC03112 and Pseudoautosomal Annotation Evolution Atlas",
+  "track": "Track I",
+  "status": "LIVE_PASS",
+  "n_par1_genes": 36,
+  "n_matched_autosomal_controls": 180,
+  "primary_endpoint_instability_or": {
+    "par1_count": 36,
+    "par1_n": 36,
+    "par1_rate": 1.0,
+    "auto_count": 85,
+    "auto_n": 180,
+    "auto_rate": 0.4722,
+    "odds_ratio": null,
+    "fisher_p": 0.0
+  },
+  "id_turnover_or": {
+    "par1_count": 36,
+    "par1_n": 36,
+    "par1_rate": 1.0,
+    "auto_count": 15,
+    "auto_n": 180,
+    "auto_rate": 0.0833,
+    "odds_ratio": null,
+    "fisher_p": 0.0
+  },
+  "symbol_change_or": {
+    "par1_count": 0,
+    "par1_n": 36,
+    "par1_rate": 0.0,
+    "auto_count": 61,
+    "auto_n": 180,
+    "auto_rate": 0.3389,
+    "odds_ratio": 0.0,
+    "fisher_p": 2.65e-06
+  },
+  "gtex_v10_symbol_false_negative": {
+    "par1_count": 0,
+    "par1_n": 36,
+    "par1_rate": 0.0,
+    "auto_count": 0,
+    "auto_n": 180,
+    "auto_rate": 0.0,
+    "odds_ratio": null,
+    "fisher_p": 1.0
+  },
+  "linc03112_reconciliation": {
+    "target_symbol": "LINC03112",
+    "ensembl_base": "ENSG00000289007",
+    "in_gencode_v26": false,
+    "in_gencode_v39": true,
+    "in_gtex_v8_ensg": false,
+    "in_gtex_v10_ensg": true,
+    "gtex_v10_desc": "ENSG00000289007",
+    "gtex_v10_max_tpm": 11.7328,
+    "gtex_v10_symbol_lookup_hit": false,
+    "note": "Inherited 110A correction confirmed: ENSG00000289007 present in GTEx v10 (X + PAR_Y), absent in GENCODE v26/v39 & GTEx v8."
+  },
+  "bot_misses": [
+    {
+      "study_id": "110BvA",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "Annotation evolution and GTEx expression reconciliation cannot establish LINC03112 microprotein translation, Ribo-seq occupancy, or disease causality.",
+      "stage2_source": "Human brain Ribo-seq / proteogenomics mass spectrometry",
+      "affected_claim": "LINC03112 microprotein translation",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    }
+  ],
+  "evidence": {
+    "D": 4,
+    "R": 3,
+    "Q": 4,
+    "C": 4,
+    "S": 4,
+    "score": 93.75,
+    "grade": "A",
+    "verdict": "SUPPORTED_METHODOLOGICAL"
+  },
+  "forensic_audit_v22": {
+    "upgrade_id": "B10-2",
+    "drift_id": "DRIFT-16",
+    "linc03112_crosswalk_note_fixed": true,
+    "summary": "Corrected 110BvA_par1_identifier_crosswalk.tsv note for LINC03112 (ENSG00000289007) to match its verified boolean flags (in_gencode_v26=False, in_gencode_v39=True, in_gtex_v8=False, in_gtex_v10=True)."
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "study_id": "111AvA",
+  "title": "Developmental, Regional and Sex-Dependent Estrogen Receptor Atlas",
+  "brainspan_donors": 42,
+  "brainspan_samples": 524,
+  "prenatal_vs_adult_receptors": {
+    "GPER1": {
+      "prenatal_mean_log2_rpkm": null,
+      "adult_mean_log2_rpkm": null
+    },
+    "ESR1": {
+      "prenatal_mean_log2_rpkm": 0.0603,
+      "adult_mean_log2_rpkm": 0.1247
+    },
+    "ESR2": {
+      "prenatal_mean_log2_rpkm": 0.1027,
+      "adult_mean_log2_rpkm": 0.0776
+    },
+    "CYP19A1": {
+      "prenatal_mean_log2_rpkm": 0.0293,
+      "adult_mean_log2_rpkm": 0.0889
+    }
+  },
+  "brainspan_donor_sex_tests": {
+    "ESR1": {
+      "n1": 19,
+      "n0": 23,
+      "mean1": 0.10082575452279736,
+      "mean0": 0.0860457709675886,
+      "diff": 0.014779983555208764,
+      "g": 0.18732242384585907,
+      "se": 0.3106888704594294,
+      "ci_lo": -0.4216277622546225,
+      "ci_hi": 0.7962726099463406,
+      "p": 0.548094049805388
+    },
+    "ESR2": {
+      "n1": 19,
+      "n0": 23,
+      "mean1": 0.09309104343779509,
+      "mean0": 0.09011792782784309,
+      "diff": 0.002973115609952004,
+      "g": 0.06939805694299124,
+      "se": 0.31010832659790966,
+      "ci_lo": -0.5384142631889116,
+      "ci_hi": 0.6772103770748942,
+      "p": 0.8301239032923315
+    },
+    "CYP19A1": {
+      "n1": 19,
+      "n0": 23,
+      "mean1": 0.05206167390861752,
+      "mean0": 0.07475281350929498,
+      "diff": -0.022691139600677465,
+      "g": -0.341207334177842,
+      "se": 0.3122432085791454,
+      "ci_lo": -0.9532040229929669,
+      "ci_hi": 0.27078935463728293,
+      "p": 0.25087103781895154
+    }
+  },
+  "gtex_v8_v10_median_r": 0.99913,
+  "atp5g3_to_atp5mc3_audit": {
+    "gene": "ATP5MC3",
+    "v8_raw_symbol": "ATP5G3",
+    "v10_raw_symbol": "ATP5MC3",
+    "symbol_transition": true,
+    "v10_brain_median_tpm": 83.4092,
+    "v10_brain_max_tpm": 129.411,
+    "v10_top_brain_region": "Brain_Cerebellar_Hemisphere",
+    "v10_yanai_tau_all": 0.6440034681822869,
+    "v10_yanai_tau_brain": 0.38265841646640025,
+    "detectability_tier": "REPRODUCIBLY_DETECTED",
+    "v8_v10_log2_r": 0.99745
+  },
+  "hpa_receptor_summary": [
+    {
+      "gene": "GPER1",
+      "n_regions": 11,
+      "hpa_median_ntpm": 10.8,
+      "hpa_max_ntpm": 17.1,
+      "hpa_top_region": "cerebral cortex",
+      "hpa_tau": 0.3432748538011697
+    },
+    {
+      "gene": "ESR1",
+      "n_regions": 11,
+      "hpa_median_ntpm": 4.0,
+      "hpa_max_ntpm": 17.5,
+      "hpa_top_region": "hypothalamus",
+      "hpa_tau": 0.7045714285714286
+    },
+    {
+      "gene": "ESR2",
+      "n_regions": 11,
+      "hpa_median_ntpm": 5.3,
+      "hpa_max_ntpm": 9.8,
+      "hpa_top_region": "cerebellum",
+      "hpa_tau": 0.4326530612244898
+    },
+    {
+      "gene": "CYP19A1",
+      "n_regions": 11,
+      "hpa_median_ntpm": 2.5,
+      "hpa_max_ntpm": 10.8,
+      "hpa_top_region": "basal ganglia",
+      "hpa_tau": 0.6796296296296298
+    }
+  ],
+  "bot_miss_codes": [
+    "bot_MISS[RECEPTOR_ACTIVITY_NOT_MEASURED_BY_RNA]",
+    "bot_MISS[GTEX_MEDIANS_INSUFFICIENT_FOR_SEX_INFERENCE]"
+  ],
+  "rigor_grade": "S4",
+  "evidence_tier": "A"
+}

@@ -1,0 +1,264 @@
+{
+  "generated_utc": "2026-12-20T19:14:06Z",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "110C",
+    "revision": "110C-R2",
+    "governance_standard": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "MISSING_AS_P_ONE": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "n_witnesses": 27,
+  "zero_imputed_count": 0,
+  "witnesses": [
+    {
+      "code": "bot_MISS[DISEASE_ACQUISITION_CONFOUNDED]",
+      "study": "110CvB",
+      "reason": "GSE140393 mixes postmortem autopsy controls with surgical epilepsy tissue (C-AUDIT-03); demoted to descriptive localization.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Primary surgical contrast executed on within-patient paired GSE25453.",
+      "recorded_utc": "2026-12-20T19:13:18Z"
+    },
+    {
+      "code": "bot_MISS[NO_WITHIN_PATIENT_CONTROL]",
+      "study": "110CvB",
+      "reason": "GSE216877 contains 4 hippocampal dentate-gyrus samples without matched non-epileptogenic controls (C-AUDIT-04).",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Restricted to descriptive cell-type annotation audit.",
+      "recorded_utc": "2026-12-20T19:13:18Z"
+    },
+    {
+      "code": "bot_MISS[GWAS_TRAIT_ACCESSION_MISMATCH]",
+      "study": "110CvD",
+      "reason": "GCST006702 is combined parental longevity, not Zenin healthspan (C-AUDIT-07); corrected to Zenodo 1302861 (GRCh37).",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Stage-2 Colab downloads full 236.7 MB Zenin CSV.GZ + 755 MB Bellenguez GRCh38 TSV.GZ.",
+      "recorded_utc": "2026-12-20T19:13:18Z"
+    },
+    {
+      "code": "bot_MISS[CONTROLLED_RAW_DATA_EXCLUDED]",
+      "study": "110CvE",
+      "reason": "GSE135779 raw sequencing is controlled-access (C-AUDIT-09); excluded under PUBLIC_DATA_ONLY=True.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Public processed 1.2 GB MTX/TSV archive staged for Colab Pro Stage 2.",
+      "recorded_utc": "2026-12-20T19:13:18Z"
+    },
+    {
+      "code": "bot_MISS[SAMPLE_COUNT_NOT_DONOR_COUNT]",
+      "study": "110CvC,110CvF,110CvK",
+      "reason": "GSE167186 (72 bulk + 17 snRNA), GSE310344 (9x4=36), GSE157988 (23x4=92), GSE330098 (108 MPS wells) require donor/unit-level modeling.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Enforced via exact paired sign-flip and enter_cell CR2 donor-clustered OLS.",
+      "recorded_utc": "2026-12-20T19:13:18Z"
+    },
+    {
+      "code": "bot_MISS[HTTP_SUCCESS_BUT_WRONG_CONTENT]",
+      "study": "110CvJ",
+      "reason": "GSE180240 deposited RAW.tar (5.6 MB) contains cultured-neuron KCl HTSeq counts, not 24 developmental human brain donors (C-AUDIT-14).",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Reclassified as cultured-neuron translation audit (110CvJ.3).",
+      "recorded_utc": "2026-12-20T19:13:18Z"
+    },
+    {
+      "code": "bot_MISS[RECEPTOR_ACTIVITY_AND_OCCUPANCY_NOT_MEASURED]",
+      "study": "110CvA",
+      "reason": "Transcriptomic/spatial atlases and cryo-EM PDB 9M42 do not measure human CNS GPR139 receptor occupancy or Gq/11 signaling.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "None (mechanistic ceiling of open transcriptomics).",
+      "recorded_utc": "2026-12-20T19:13:19Z"
+    },
+    {
+      "code": "bot_MISS[LIBD_HABENULA_SPATIAL_STAGE2]",
+      "study": "110CvA",
+      "reason": "LIBD Human Habenula spatial/snMultiome R/SingleCellExperiment objects staged for Colab Pro Stage 2.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Run spatialLIBD / LieberInstitute/Hb_multiome pseudobulk in Colab Pro.",
+      "recorded_utc": "2026-12-20T19:13:19Z"
+    },
+    {
+      "code": "bot_MISS[DISEASE_ACQUISITION_CONFOUNDED]",
+      "study": "110CvB",
+      "reason": "GSE140393 mixes autopsy controls and surgical epilepsy (C-AUDIT-03); restricted strictly to descriptive sorted-nuclei localization.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Primary contrast run on within-patient paired surgical GSE25453.",
+      "recorded_utc": "2026-12-20T19:13:20Z"
+    },
+    {
+      "code": "bot_MISS[NO_WITHIN_PATIENT_CONTROL]",
+      "study": "110CvB",
+      "reason": "GSE216877 has 4 hippocampal dentate-gyrus samples without non-epileptogenic controls (C-AUDIT-04).",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Restricted to cell-type composition inventory.",
+      "recorded_utc": "2026-12-20T19:13:20Z"
+    },
+    {
+      "code": "bot_MISS[INTERVENTIONAL_SEIZURE_SUPPRESSION_NOT_MEASURED]",
+      "study": "110CvB",
+      "reason": "Transcriptional ratios do not establish electrophysiological conductance or seizure suppression.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Mechanistic ceiling.",
+      "recorded_utc": "2026-12-20T19:13:20Z"
+    },
+    {
+      "code": "bot_MISS[DIRECT_PROTEIN_TURNOVER_NOT_MEASURED]",
+      "study": "110CvC",
+      "reason": "RNA-seq measures mRNA abundance, not direct long-lived protein half-life or mass-spectrometry turnover.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Mechanistic ceiling.",
+      "recorded_utc": "2026-12-20T19:13:29Z"
+    },
+    {
+      "code": "bot_MISS[GSE174367_H5_STAGE2_COLAB]",
+      "study": "110CvC",
+      "reason": "GSE174367 snRNA (261 MB) and snATAC (344 MB) .h5 matrices staged for Colab Pro Stage 2; metadata audited locally.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Run promoter accessibility concordance in Colab Pro.",
+      "recorded_utc": "2026-12-20T19:13:29Z"
+    },
+    {
+      "code": "bot_MISS[GWAS_TRAIT_ACCESSION_MISMATCH]",
+      "study": "110CvD",
+      "reason": "GCST006702 is combined parental longevity, not Zenin healthspan (C-AUDIT-07); corrected to Zenodo 1302861 (GRCh37).",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Harmonize Zenin GRCh37 -> GRCh38 before colocalization in Colab Stage 2.",
+      "recorded_utc": "2026-12-20T19:13:29Z"
+    },
+    {
+      "code": "bot_MISS[STAGE2_GWAS_EQTL_PARQUET_STAGED]",
+      "study": "110CvD",
+      "reason": "Full Bellenguez AD GWAS (755 MB), Zenin healthspan (237 MB), and eQTL Catalogue R8 Parquet files exceed VM disk cap (1.6 GB free); zero synthetic SNP stats imputed.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Execute wakefield_coloc_abf() over live R8 Parquet + GWAS summary stats in Colab Pro Stage 2.",
+      "recorded_utc": "2026-12-20T19:13:29Z"
+    },
+    {
+      "code": "bot_MISS[DIRECT_BIOCHEMICAL_ACTIVITY_NOT_MEASURED]",
+      "study": "110CvE",
+      "reason": "Transcriptomic concordance does not measure direct RNA religation (RTCB), Ca2+ flux (ORAI/STIM), or NAD+ cleavage (SARM1).",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Mechanistic ceiling.",
+      "recorded_utc": "2026-12-20T19:13:34Z"
+    },
+    {
+      "code": "bot_MISS[CONTROLLED_RAW_DATA_EXCLUDED]",
+      "study": "110CvE",
+      "reason": "GSE135779 raw sequencing is controlled-access (C-AUDIT-09); public 1.2 GB processed MTX archive staged for Colab Stage 2.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Run childhood vs adult SLE PBMC pseudobulk in Colab Pro Stage 2.",
+      "recorded_utc": "2026-12-20T19:13:34Z"
+    },
+    {
+      "code": "bot_MISS[DIRECT_MITOCHONDRIAL_RESPIROMETRY_UNMEASURED]",
+      "study": "110CvF",
+      "reason": "Transcriptional module coupling does not directly measure O2 consumption, GSH/GSSG ratio, or Ca2+ transients.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Mechanistic ceiling.",
+      "recorded_utc": "2026-12-20T19:13:39Z"
+    },
+    {
+      "code": "bot_MISS[CODON_DN_DS_SELECTION_NOT_RUN]",
+      "study": "110CvG",
+      "reason": "C-AUDIT-11: Copy number and genome conservation do not establish positive selection; evolutionary selection claims removed.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Run HyPhy/PAML codon dN/dS on Ensembl Compara orthologous CDS alignments in Stage 2.",
+      "recorded_utc": "2026-12-20T19:13:39Z"
+    },
+    {
+      "code": "bot_MISS[FUNCTIONAL_TUMOR_RESISTANCE_IN_VIVO_NOT_MEASURED]",
+      "study": "110CvG",
+      "reason": "Comparative assembly metrics do not measure in vivo tumor resistance or cellular senescence rates.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Mechanistic ceiling.",
+      "recorded_utc": "2026-12-20T19:13:39Z"
+    },
+    {
+      "code": "bot_MISS[EPIDEMIOLOGICAL_SURVIVORSHIP_BIAS_NOT_RESOLVABLE_BY_BULK_RNA]",
+      "study": "110CvH",
+      "reason": "Inverse bulk transcriptional polarity cannot demonstrate epidemiological protection between cancer and neurodegeneration.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Mechanistic ceiling.",
+      "recorded_utc": "2026-12-20T19:13:48Z"
+    },
+    {
+      "code": "bot_MISS[FUNCTIONAL_PROPERTIES_NOT_ESTABLISHED_BY_ANNOTATION]",
+      "study": "110CvI",
+      "reason": "Domain annotations, biophysical indices, and AlphaFold pLDDT do not establish experimental physiological function or BBB transcytosis.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Mechanistic ceiling.",
+      "recorded_utc": "2026-12-20T19:13:48Z"
+    },
+    {
+      "code": "bot_MISS[HTTP_SUCCESS_BUT_WRONG_CONTENT]",
+      "study": "110CvJ",
+      "reason": "GSE180240 RAW.tar contains cultured-neuron KCl HTSeq gene counts (RNA+Ribo), NOT 24 developmental human brain donors (C-AUDIT-14).",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Reclassified as cultured-neuron translational efficiency audit.",
+      "recorded_utc": "2026-12-20T19:13:49Z"
+    },
+    {
+      "code": "bot_MISS[RAW_FASTQ_PSITE_PERIODICITY_REQUIRES_STAGE2_BAM_ALIGNMENT]",
+      "study": "110CvJ",
+      "reason": "HTSeq gene counts cannot establish 3-nt P-site reading-frame periodicity or sORF translation.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Mechanistic ceiling of processed gene-count tables.",
+      "recorded_utc": "2026-12-20T19:13:49Z"
+    },
+    {
+      "code": "bot_MISS[GTEX_V10_TRANSCRIPT_TPM_4p34GB_STAGE2]",
+      "study": "110CvJ",
+      "reason": "GTEx v10 RSEM transcript-level TPM (4.34 GB) staged for Colab Pro Stage 2; Ensembl GRCh38 isoforms & GTEx v8/v10 gene PAR1 verified locally.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Stream transcript proportions Usage_{t,s} in Colab Pro Stage 2.",
+      "recorded_utc": "2026-12-20T19:13:49Z"
+    },
+    {
+      "code": "bot_MISS[CLINICAL_EFFICACY_NOT_ESTABLISHED]",
+      "study": "110CvK",
+      "reason": "C-AUDIT-16: ChEMBL bioactivity, trial registration, and perturbation RNA-seq do not establish clinical efficacy or de-risked repurposing.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Mechanistic ceiling.",
+      "recorded_utc": "2026-12-20T19:14:06Z"
+    },
+    {
+      "code": "bot_MISS[FAERS_REPORTING_NOT_CAUSAL_INCIDENCE]",
+      "study": "110CvK",
+      "reason": "C-AUDIT-16: Spontaneous FDA FAERS reports cannot establish causality or population adverse-event incidence.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Mechanistic ceiling.",
+      "recorded_utc": "2026-12-20T19:14:06Z"
+    }
+  ]
+}

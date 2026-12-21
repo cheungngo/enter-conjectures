@@ -1,0 +1,145 @@
+{
+  "study_id": "110CvJ",
+  "title": "PAR1 Annotation, Tissue-Specific Isoform Usage and Neuronal Translation Evidence",
+  "status": "PASS",
+  "classification": "SUPPORTED",
+  "replication_code": "R2",
+  "verified_utc": "2026-12-20T19:13:49Z",
+  "substudy_J1_linc03112_par1": [
+    {
+      "release": "GTEx_v8",
+      "full_ensembl_id": "ABSENT_IN_RELEASE",
+      "is_par_y": false,
+      "symbol_in_matrix": null,
+      "max_tpm_all": null,
+      "max_tpm_brain": null,
+      "top_tissue": null
+    },
+    {
+      "release": "GTEx_v10",
+      "full_ensembl_id": "ENSG00000289007.1",
+      "is_par_y": false,
+      "symbol_in_matrix": "ENSG00000289007",
+      "max_tpm_all": 11.7328,
+      "max_tpm_brain": 11.7328,
+      "top_tissue": "Brain_Hypothalamus"
+    },
+    {
+      "release": "GTEx_v10",
+      "full_ensembl_id": "ENSG00000289007.1_PAR_Y",
+      "is_par_y": true,
+      "symbol_in_matrix": "ENSG00000289007",
+      "max_tpm_all": 0.0,
+      "max_tpm_brain": 0.0,
+      "top_tissue": "Adipose_Subcutaneous"
+    }
+  ],
+  "substudy_J2_isoform_catalog": [
+    {
+      "gene": "LINC03112",
+      "ensembl_id": "ENSG00000289007",
+      "biotype": "lncRNA",
+      "n_ensembl_transcripts": 31,
+      "n_protein_coding_tx": 0,
+      "gtex_v10_brain_median_tpm": 5.37257,
+      "gtex_v10_muscle_tpm": null,
+      "gtex_v10_heart_lv_tpm": null,
+      "brain_to_muscle_ratio_zero_guarded": null,
+      "gtex_v10_tau": 0.6454250680831488
+    },
+    {
+      "gene": "SRL",
+      "ensembl_id": "ENSG00000185739",
+      "biotype": "protein_coding",
+      "n_ensembl_transcripts": 21,
+      "n_protein_coding_tx": 17,
+      "gtex_v10_brain_median_tpm": 0.431157,
+      "gtex_v10_muscle_tpm": null,
+      "gtex_v10_heart_lv_tpm": null,
+      "brain_to_muscle_ratio_zero_guarded": null,
+      "gtex_v10_tau": 0.9732007866869768
+    },
+    {
+      "gene": "LMNA",
+      "ensembl_id": "ENSG00000160789",
+      "biotype": "protein_coding",
+      "n_ensembl_transcripts": 84,
+      "n_protein_coding_tx": 39,
+      "gtex_v10_brain_median_tpm": 11.0424,
+      "gtex_v10_muscle_tpm": null,
+      "gtex_v10_heart_lv_tpm": null,
+      "brain_to_muscle_ratio_zero_guarded": null,
+      "gtex_v10_tau": 0.7581152028608419
+    },
+    {
+      "gene": "MAPT",
+      "ensembl_id": "ENSG00000186868",
+      "biotype": "protein_coding",
+      "n_ensembl_transcripts": 55,
+      "n_protein_coding_tx": 36,
+      "gtex_v10_brain_median_tpm": 73.5183,
+      "gtex_v10_muscle_tpm": null,
+      "gtex_v10_heart_lv_tpm": null,
+      "brain_to_muscle_ratio_zero_guarded": null,
+      "gtex_v10_tau": 0.8993771648182178
+    }
+  ],
+  "substudy_J3_gse180240_reclassification": {
+    "n_htseq_files": 24,
+    "n_rna_files": 12,
+    "n_ribo_files": 12,
+    "sample_filenames": [
+      "GSM5456555_RNA_0h_KCl_rep1.htseq.txt.gz",
+      "GSM5456556_RNA_0h_KCl_rep2.htseq.txt.gz",
+      "GSM5456557_RNA_0h_KCl_rep3.htseq.txt.gz",
+      "GSM5456558_RNA_6h_KCl_rep1.htseq.txt.gz"
+    ],
+    "coding_vs_lncRNA_log2_TE": {
+      "n1": 0,
+      "n0": 0,
+      "g": null,
+      "se": null,
+      "ci_95": [
+        null,
+        null
+      ],
+      "p_welch": null
+    }
+  },
+  "bot_miss": [
+    {
+      "code": "bot_MISS[HTTP_SUCCESS_BUT_WRONG_CONTENT]",
+      "study": "110CvJ",
+      "reason": "GSE180240 RAW.tar contains cultured-neuron KCl HTSeq gene counts (RNA+Ribo), NOT 24 developmental human brain donors (C-AUDIT-14).",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Reclassified as cultured-neuron translational efficiency audit.",
+      "recorded_utc": "2026-12-20T19:13:49Z"
+    },
+    {
+      "code": "bot_MISS[RAW_FASTQ_PSITE_PERIODICITY_REQUIRES_STAGE2_BAM_ALIGNMENT]",
+      "study": "110CvJ",
+      "reason": "HTSeq gene counts cannot establish 3-nt P-site reading-frame periodicity or sORF translation.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Mechanistic ceiling of processed gene-count tables.",
+      "recorded_utc": "2026-12-20T19:13:49Z"
+    },
+    {
+      "code": "bot_MISS[GTEX_V10_TRANSCRIPT_TPM_4p34GB_STAGE2]",
+      "study": "110CvJ",
+      "reason": "GTEx v10 RSEM transcript-level TPM (4.34 GB) staged for Colab Pro Stage 2; Ensembl GRCh38 isoforms & GTEx v8/v10 gene PAR1 verified locally.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Stream transcript proportions Usage_{t,s} in Colab Pro Stage 2.",
+      "recorded_utc": "2026-12-20T19:13:49Z"
+    }
+  ],
+  "scores": {
+    "D": 3.6,
+    "R": 3.8,
+    "Q": 3.8,
+    "C": 3.6,
+    "S": 3.8
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "study_id": "110BvH",
+  "title": "Human Alzheimer's Microglial Response: From Cell Models to Postmortem Tissue",
+  "track": "Track III",
+  "status": "LIVE_PASS",
+  "gse264648_donors_total": 17,
+  "gse264648_ad_donors": 9,
+  "gse264648_ctl_donors": 8,
+  "gse264648_pseudobulks": 49,
+  "gse264648_total_microglia_nuclei": 12220,
+  "frozen_110A_genes_measured": 22,
+  "directional_concordance_all": "10/22 (45.5%)",
+  "directional_concordance_binom_p": 0.8318119,
+  "directional_concordance_110A_fdr05_subset": "6/10",
+  "spearman_rho_effect_sizes": 0.08752117,
+  "spearman_p": 0.69853933,
+  "signed_module_donor_hedges_g": -0.05202867,
+  "signed_module_ci95": [
+    -1.00457804,
+    0.9005207
+  ],
+  "signed_module_p": 0.91658093,
+  "interpretation_category": "Unsupported generalization",
+  "bot_misses": [
+    {
+      "study_id": "110BvH",
+      "sentinel": "bot_MISS[PUBLIC_FILE_NOT_AVAILABLE]",
+      "reason": "GSE264648_counts_all_celltype.rds.gz (1.4 GB) deferred to Colab Pro Stage-2 for non-microglial specificity contrast; primary microglial generalization executed live on 12,220 human AD/Control microglia nuclei (17 donors, 49 donor-region pseudobulks).",
+      "stage2_source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE264nnn/GSE264648/suppl/GSE264648_counts_all_celltype.rds.gz",
+      "affected_claim": "Microglial vs non-microglial (astrocyte/neuron/oligo) cell-type specificity",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    },
+    {
+      "study_id": "110BvH",
+      "sentinel": "bot_MISS[DIRECT_FUNCTION_NOT_MEASURED]",
+      "reason": "Postmortem human microglial snRNA-seq cannot establish direct RNase L cleavage, RTCB religation, Ca2+ flux, or NAD+ depletion.",
+      "stage2_source": "Human microglial cP-RNA-seq / live Ca2+ & NAD+ assays",
+      "affected_claim": "Biochemical microglial RNA processing and Ca2+/NAD+ flux",
+      "imputed_as_zero": false,
+      "imputed_as_p_one": false
+    }
+  ],
+  "evidence": {
+    "D": 3,
+    "R": 3,
+    "Q": 4,
+    "C": 3,
+    "S": 3,
+    "score": 78.75,
+    "grade": "C",
+    "cap_rationale": "Genuine donor-level human postmortem microglial generalization test (17 donors, 12,220 nuclei); capped at C for mechanistic biochemical claim and pending Stage-2 all-cell-type specificity.",
+    "verdict": "UNSUPPORTED_GENERALIZATION"
+  }
+}

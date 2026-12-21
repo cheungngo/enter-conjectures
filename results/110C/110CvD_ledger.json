@@ -1,0 +1,73 @@
+{
+  "study_id": "110CvD",
+  "title": "Neuroimmune and Molecular Maintenance Genetic Colocalization Atlas",
+  "status": "PASS",
+  "classification": "bot_MISS",
+  "replication_code": "R0",
+  "verified_utc": "2026-12-20T19:13:29Z",
+  "eqtl_catalogue_r8_total_rows": 758,
+  "eqtl_catalogue_r8_ge_myeloid_brain_datasets": 47,
+  "gwas_trait_identity_audit": [
+    {
+      "accession": "GCST90027158",
+      "expected_trait": "Alzheimer disease (Bellenguez 2022)",
+      "reported_trait": "Alzheimer's disease",
+      "genome_build": "GRCh38",
+      "trait_identity_verified": true,
+      "c_audit_07_flag": "VERIFIED_PRIMARY_AD"
+    },
+    {
+      "accession": "GCST90132223",
+      "expected_trait": "Rheumatoid arthritis (Ishigaki 2022)",
+      "reported_trait": "Rheumatoid arthritis",
+      "genome_build": "GRCh38",
+      "trait_identity_verified": true,
+      "c_audit_07_flag": "VERIFIED_PRIMARY_RA"
+    },
+    {
+      "accession": "GCST006702",
+      "expected_trait": "Zenin healthspan (ORIGINAL R1 PLAN ERROR)",
+      "reported_trait": "Parental longevity (combined parental age at death)",
+      "genome_build": "GRCh37",
+      "trait_identity_verified": false,
+      "c_audit_07_flag": "MISMATCH_PARENTAL_LONGEVITY_RECLASSIFIED"
+    },
+    {
+      "accession": "Zenodo:1302861",
+      "expected_trait": "Zenin et al. 2019 Human Healthspan",
+      "reported_trait": "Genome-wide association summary statistics for human healthspan",
+      "genome_build": "GRCh37",
+      "trait_identity_verified": true,
+      "c_audit_07_flag": "VERIFIED_CORRECTED_ZENIN_HEALTHSPAN"
+    }
+  ],
+  "n_target_loci_preregistered": 9,
+  "wakefield_abf_unit_sum_verified": 1.0,
+  "bot_miss": [
+    {
+      "code": "bot_MISS[GWAS_TRAIT_ACCESSION_MISMATCH]",
+      "study": "110CvD",
+      "reason": "GCST006702 is combined parental longevity, not Zenin healthspan (C-AUDIT-07); corrected to Zenodo 1302861 (GRCh37).",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Harmonize Zenin GRCh37 -> GRCh38 before colocalization in Colab Stage 2.",
+      "recorded_utc": "2026-12-20T19:13:29Z"
+    },
+    {
+      "code": "bot_MISS[STAGE2_GWAS_EQTL_PARQUET_STAGED]",
+      "study": "110CvD",
+      "reason": "Full Bellenguez AD GWAS (755 MB), Zenin healthspan (237 MB), and eQTL Catalogue R8 Parquet files exceed VM disk cap (1.6 GB free); zero synthetic SNP stats imputed.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Execute wakefield_coloc_abf() over live R8 Parquet + GWAS summary stats in Colab Pro Stage 2.",
+      "recorded_utc": "2026-12-20T19:13:29Z"
+    }
+  ],
+  "scores": {
+    "D": 2.5,
+    "R": 3.5,
+    "Q": 3.5,
+    "C": 3.5,
+    "S": 3.8
+  }
+}

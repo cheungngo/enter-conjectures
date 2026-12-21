@@ -1,0 +1,89 @@
+{
+  "study_id": "110CvI",
+  "title": "Comparative Protein Annotation Reliability and Evolutionary Conservation Atlas",
+  "status": "PASS",
+  "classification": "SUPPORTED",
+  "replication_code": "R4",
+  "verified_utc": "2026-12-20T19:13:48Z",
+  "substudy_I1_sponge_text_hits": 50,
+  "substudy_I1_sponge_pfam_verified_biosynth": 10,
+  "substudy_I1_free_text_false_positive_rate": 0.8,
+  "substudy_I2_cnidaria_pf00060_n": 50,
+  "substudy_I3_cnidaria_fragment_or_short_n": 10,
+  "substudy_I4_ig_total_records": 152,
+  "substudy_I4_domain_class_counts": {
+    "Full_heavy_chain_350_650aa": {
+      "Camelid": 21,
+      "Hippo": 0,
+      "Human": 5,
+      "Shark": 18
+    },
+    "Intermediate_partial_181_349aa": {
+      "Camelid": 13,
+      "Hippo": 2,
+      "Human": 1,
+      "Shark": 14
+    },
+    "Other_length": {
+      "Camelid": 16,
+      "Hippo": 0,
+      "Human": 1,
+      "Shark": 10
+    },
+    "V_domain_isolated_90_180aa": {
+      "Camelid": 0,
+      "Hippo": 0,
+      "Human": 43,
+      "Shark": 8
+    }
+  },
+  "substudy_I4_camelid_vs_human_Vdomain_gravy": {
+    "n1": 0,
+    "n0": 43,
+    "g": null,
+    "se": null,
+    "ci_95": [
+      null,
+      null
+    ],
+    "p_welch": null
+  },
+  "substudy_I4_shark_vs_human_Vdomain_gravy": {
+    "n1": 8,
+    "n0": 43,
+    "mean1": -0.13902288675838864,
+    "mean0": -0.10152634462593423,
+    "g": -0.26969548371273244,
+    "se": 0.3859649059175075,
+    "ci_95": [
+      -1.0261866993110471,
+      0.48679573188558223
+    ],
+    "p_welch": 0.5866157694919125
+  },
+  "alphafold_gpr139": {
+    "uniprot_id": "Q6DWJ6",
+    "entry_id": "AF-Q6DWJ6-F1",
+    "global_plddt": 77.75,
+    "fraction_very_high_plddt": 0.394,
+    "latest_version": 6
+  },
+  "bot_miss": [
+    {
+      "code": "bot_MISS[FUNCTIONAL_PROPERTIES_NOT_ESTABLISHED_BY_ANNOTATION]",
+      "study": "110CvI",
+      "reason": "Domain annotations, biophysical indices, and AlphaFold pLDDT do not establish experimental physiological function or BBB transcytosis.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Mechanistic ceiling.",
+      "recorded_utc": "2026-12-20T19:13:48Z"
+    }
+  ],
+  "scores": {
+    "D": 3.8,
+    "R": 3.8,
+    "Q": 3.8,
+    "C": 3.6,
+    "S": 3.8
+  }
+}

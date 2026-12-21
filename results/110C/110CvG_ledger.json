@@ -1,0 +1,134 @@
+{
+  "study_id": "110CvG",
+  "title": "Pan-Mammalian Longevity and Molecular Maintenance Evolution",
+  "status": "PASS",
+  "classification": "SUPPORTED",
+  "replication_code": "R3",
+  "verified_utc": "2026-12-20T19:13:39Z",
+  "n_anage_mammals_valid": 1023,
+  "n_refseq_mammals_fetched": 199,
+  "n_species_merged": 154,
+  "n_orders_represented": 20,
+  "top_orders": {
+    "Carnivora": 31,
+    "Rodentia": 28,
+    "Artiodactyla": 19,
+    "Cetacea": 18,
+    "Primates": 17,
+    "Chiroptera": 13,
+    "Perissodactyla": 5,
+    "Lagomorpha": 3
+  },
+  "allometric_mass_lifespan_slope": 0.15103499858197922,
+  "clade_adjusted_regressions": [
+    {
+      "metric": "protein_coding_genes",
+      "n_species": 154,
+      "n_orders": 20,
+      "beta_per_sd": -0.01664116780359371,
+      "se": 0.019275927170613213,
+      "t_stat": -0.86331348195607,
+      "p_clade_adj": 0.3894312512402994,
+      "beta_log10_mass": 0.18753810380360467,
+      "q_bh": 0.9252299224271044
+    },
+    {
+      "metric": "non_coding_genes",
+      "n_species": 154,
+      "n_orders": 20,
+      "beta_per_sd": 0.003768345427906994,
+      "se": 0.014715036493580597,
+      "t_stat": 0.25608807898987723,
+      "p_clade_adj": 0.7982560668441419,
+      "beta_log10_mass": 0.18454783145997472,
+      "q_bh": 0.9252299224271044
+    },
+    {
+      "metric": "log10_genome_mb",
+      "n_species": 154,
+      "n_orders": 20,
+      "beta_per_sd": -0.008171031851209274,
+      "se": 0.018034631970840043,
+      "t_stat": -0.45307449935329464,
+      "p_clade_adj": 0.6511915336238795,
+      "beta_log10_mass": 0.1859668535356304,
+      "q_bh": 0.9252299224271044
+    },
+    {
+      "metric": "gc_percent",
+      "n_species": 154,
+      "n_orders": 20,
+      "beta_per_sd": -0.001718956421527504,
+      "se": 0.018283660395211843,
+      "t_stat": -0.09401598937911074,
+      "p_clade_adj": 0.9252299224271043,
+      "beta_log10_mass": 0.18462405237930896,
+      "q_bh": 0.9252299224271044
+    }
+  ],
+  "leave_one_clade_out": [
+    {
+      "dropped_order": "Carnivora",
+      "n_species": 123,
+      "beta_per_sd": -0.011333400543621084,
+      "p": 0.6376895613857825
+    },
+    {
+      "dropped_order": "Rodentia",
+      "n_species": 126,
+      "beta_per_sd": -0.010136089176077022,
+      "p": 0.5820389067405113
+    },
+    {
+      "dropped_order": "Artiodactyla",
+      "n_species": 135,
+      "beta_per_sd": -0.02552033858262444,
+      "p": 0.2521537857706124
+    },
+    {
+      "dropped_order": "Cetacea",
+      "n_species": 136,
+      "beta_per_sd": -0.016344827045790204,
+      "p": 0.36417528134053656
+    },
+    {
+      "dropped_order": "Primates",
+      "n_species": 137,
+      "beta_per_sd": -0.012924385743613683,
+      "p": 0.5481000979373603
+    },
+    {
+      "dropped_order": "Chiroptera",
+      "n_species": 141,
+      "beta_per_sd": -0.024248706616243166,
+      "p": 0.1961562794290154
+    }
+  ],
+  "bot_miss": [
+    {
+      "code": "bot_MISS[CODON_DN_DS_SELECTION_NOT_RUN]",
+      "study": "110CvG",
+      "reason": "C-AUDIT-11: Copy number and genome conservation do not establish positive selection; evolutionary selection claims removed.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Run HyPhy/PAML codon dN/dS on Ensembl Compara orthologous CDS alignments in Stage 2.",
+      "recorded_utc": "2026-12-20T19:13:39Z"
+    },
+    {
+      "code": "bot_MISS[FUNCTIONAL_TUMOR_RESISTANCE_IN_VIVO_NOT_MEASURED]",
+      "study": "110CvG",
+      "reason": "Comparative assembly metrics do not measure in vivo tumor resistance or cellular senescence rates.",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "stage2_action": "Mechanistic ceiling.",
+      "recorded_utc": "2026-12-20T19:13:39Z"
+    }
+  ],
+  "scores": {
+    "D": 3.8,
+    "R": 3.7,
+    "Q": 3.8,
+    "C": 3.6,
+    "S": 3.8
+  }
+}
