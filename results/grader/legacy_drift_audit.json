@@ -1,5 +1,5 @@
 {
-  "grader_version": "2.15.0",
+  "grader_version": "2.16.0",
   "governance": {
     "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": true,
@@ -11,13 +11,13 @@
     "TWO_AXIS_DECOUPLING": true,
     "TARGET_EC2026_RELEASE": "v19.0.0"
   },
-  "generated_utc": "2026-12-21T09:11:37Z",
-  "n_studies": 622,
-  "n_new_v11_v16_studies": 363,
-  "n_findings": 622,
-  "n_conjecture_hypotheses": 294,
+  "generated_utc": "2026-12-21T10:54:00Z",
+  "n_studies": 647,
+  "n_new_v11_v16_studies": 388,
+  "n_findings": 647,
+  "n_conjecture_hypotheses": 342,
   "n_atlas_targets": 29,
-  "n_legacy_drift_issues": 25,
+  "n_legacy_drift_issues": 26,
   "issues": [
     {
       "issue_id": "DRIFT-01",
@@ -268,6 +268,16 @@
       "verified_value": "Fixed in v30.0.0 (Fix B105-1..B105-6): scrubbed all hardcoded /tmp and /working_dir paths across 7 suite_105b modules and notebook, guarded mkdir in ensure_workspace_dirs(), replaced 3 bare asserts with RuntimeError, enforced allow_nan=False, normalized imports, built dual-schema SHA256_MANIFEST_105B.json sealing all 113 files (48 300-DPI figures), and upgraded tests/test_suite_105b.py to 10 repo-relative zero-bare-assert dual-mode tests with real on-disk SHA-256 verification.",
       "severity": "MODERATE",
       "resolution_in_grader": "Grader v2.15.0 ingests all 25 Suite 105B studies (105Bv0 + 105BvA-105BvX) and all 48 prespecified hypotheses (105B-H01..105B-H48) with two-axis scoring and explicit 9-sentinel bot_MISS boundary tracking."
+    },
+    {
+      "issue_id": "DRIFT-26",
+      "category": "PORTABILITY_IMPORT_GUARD_AND_DUAL_MODE_TEST_HARDENING",
+      "affected_entity": "Suite 106B (106Bv0 + 106BvA-106BvX, 106B-H01..106B-H48, Programme_106B_25Studies.ipynb, test_suite_106b.py)",
+      "source_artifact": "results/106B/SHA256_MANIFEST_106B.json",
+      "reported_value": "Suite 106B-R2 scripts/common.py hardcoded /tmp and /working_dir paths, unconditionally called mkdir on import, and performed unguarded top-level enter_core/enter_coloc imports; 4 runner scripts injected /tmp/106b_work/suite_106b into sys.path; 10 notebook cells and test_suite_106b.py hardcoded /tmp/106b_work paths; SHA256_MANIFEST_106B.json lacked canonical entries array.",
+      "verified_value": "Fixed in v31.0.0 (Fix B106-1..B106-6): scrubbed all hardcoded /tmp and /working_dir paths across 6 suite_106b modules and all 22 notebook cells, guarded mkdir in ensure_workspace_dirs() and enter_core/enter_coloc imports, built dual-schema SHA256_MANIFEST_106B.json sealing all 124 files (48 300-DPI figures), added studies/106B_run_suite.py, and upgraded tests/test_suite_106b.py to 10 repo-relative zero-bare-assert dual-mode tests.",
+      "severity": "MODERATE",
+      "resolution_in_grader": "Grader v2.16.0 ingests all 25 Suite 106B studies (106Bv0 + 106BvA-106BvX) and all 48 prespecified hypotheses (106B-H01..106B-H48) with two-axis scoring and explicit 10-sentinel bot_MISS boundary tracking."
     }
   ]
 }

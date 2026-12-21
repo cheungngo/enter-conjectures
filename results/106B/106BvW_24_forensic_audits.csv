@@ -1,0 +1,25 @@
+audit_id,requirement,status,verification_evidence
+106B-AUDIT-01,Gene symbol & stable identifier verification,PASS,"GPL570, GSE107638, GSE112523, GSE191248, GSE182875 verified against HGNC/Ensembl"
+106B-AUDIT-02,Sample-versus-donor distinction,PASS,"GSE237561 (126 samples -> 38 donors), GSE53987 (205 arrays -> donor-blocked), GSE307403 (63 donors)"
+106B-AUDIT-03,Cross-validation leakage audit,PASS,StandardScaler & LogisticRegression C tuned strictly inside inner GroupKFold in 106BvV
+106B-AUDIT-04,Technical replicate resolution,PASS,Repeated visits/regions blocked at donor level; GSE144910 replicate flags audited
+106B-AUDIT-05,Direct cross-diagnosis contrasts,PASS,"SCZ vs BD, SCZ vs MDD, BD vs MDD computed directly in 106BvT & 106BvF"
+106B-AUDIT-06,Smoking confounding,PASS,AHRR (cg05575921) & GFI1 explicitly tracked & classified in 106BvA/B/U
+106B-AUDIT-07,Cell-composition confounding,PASS,GSE74193 Simpson paradox & collinearity (cond=23.91) audited in 106BvE
+106B-AUDIT-08,Donor-label permutation calibration,PASS,"1,000 donor-label permutations executed on GSE61380 VMPs in 106BvB"
+106B-AUDIT-09,Medication sensitivity,PASS,GSE237561 longitudinal pre/post clozapine explicitly tested in 106BvA
+106B-AUDIT-10,Mechanistic ceiling,PASS,"All observational, transcriptional proxy, and unmeasured combination ceilings enforced"
+106B-AUDIT-11,Genome-build harmonization,PASS,UCSC hg38 cytoBand/chrom.sizes verified; GRCh37/38 noted in GWAS/coloc
+106B-AUDIT-12,QTL allele alignment,PASS,enter_coloc v3.1.0 & 106BvH PP.H4 vs PP.H3 LD-bystander classification enforced
+106B-AUDIT-13,Cohort overlap and reuse,PASS,106Bv0 sample_overlap_graph.graphml documents paired Visium-Xenium & NeuN cohorts
+106B-AUDIT-14,Spatial pseudoreplication,PASS,"Donor-level pseudobulk enforced (N=63 Visium, N=24 Xenium; never spot-level p-values)"
+106B-AUDIT-15,Gene-set driver removal,PASS,GFAP/AQP4 LODO in 106BvK and ABCA8 driver removal in 106BvR executed
+106B-AUDIT-16,Platform and measured-gene universe,PASS,"450K/EPIC, GPL570, and Visium/Xenium panel universes explicitly separated"
+106B-AUDIT-17,Negative-control panels,PASS,500 matched random gene panels executed in 106BvV
+106B-AUDIT-18,Missing-data integrity,PASS,MISSING_AS_ZERO=False; typed bot_MISS[...] sentinels emitted across all studies
+106B-AUDIT-19,Pharmacological proxy substitution,PASS,N-Acetylcysteine/Dextromethorphan marked bot_MISS[COMPOUND_NOT_MEASURED]; Quad marked COMBINATION_NOT_MEASURED
+106B-AUDIT-20,Public download reproducibility,PASS,100% open-access public downloads with SHA-256 manifest in 106Bv0
+106B-AUDIT-21,Multiple-testing family integrity,PASS,BH-FDR applied per study family; nominal findings separated from FDR<0.05
+106B-AUDIT-22,Statistical power and equivalence,PASS,TOST equivalence & 80% power MDE computed in 106BvD
+106B-AUDIT-23,Independent replication status,PASS,Cross-region (PFC/BA8/dlPFC) & LORO external validation explicitly graded
+106B-AUDIT-24,Figure-to-result consistency,PASS,All 48 300-DPI figures generated directly from verified result tables

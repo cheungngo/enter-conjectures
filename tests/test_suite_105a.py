@@ -174,7 +174,7 @@ def test_11_cli_verify_and_summary():
 
 
 def test_12_grader_includes_105a_five_arms_and_drift_24():
-    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_622.csv")
+    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_647.csv")
     sub = df_s[df_s["suite"] == "105A"]
     _chk(len(sub) == 5, f"Expected 5 105A studies in grader, got {len(sub)}")
     _chk(set(sub["study_id"]) == {"105AvA", "105AvB", "105AvC", "105AvD", "105AvE"}, "Unexpected 105A study IDs")

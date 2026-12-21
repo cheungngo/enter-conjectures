@@ -1,0 +1,946 @@
+{
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "106B",
+    "revision": "106B-R2",
+    "version": "2.0.0",
+    "specification": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_ALLOWED": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "DONOR_LEVEL_INFERENCE": true,
+    "BAR_INCREMENT": 0,
+    "enter_core_version": "2.1.0",
+    "enter_coloc_version": "3.1.0",
+    "cgr_enter_version": "8.1.0"
+  },
+  "n_axes": 24,
+  "n_modules": 96,
+  "priority_genes": [
+    "GRIN1",
+    "GRIN2A",
+    "GRIN2B",
+    "GRIN2D",
+    "GRIA1",
+    "GRIA2",
+    "GRIK3",
+    "SLC1A2",
+    "SLC1A3",
+    "GLUL",
+    "SLC38A1",
+    "SLC38A3",
+    "GLS",
+    "SHANK1",
+    "NRXN2",
+    "DLG4",
+    "SYN2",
+    "BDNF",
+    "NTRK2",
+    "MAPK3",
+    "CREB1",
+    "ERBB4",
+    "PVALB",
+    "GAD1",
+    "GAD2",
+    "SLC12A5",
+    "SCN8A",
+    "CACNA1G",
+    "OLIG2",
+    "ABCA8",
+    "MAG",
+    "MOG",
+    "TREM2",
+    "CD40",
+    "P2RY12",
+    "NAMPT",
+    "SIRT3",
+    "NMNAT2",
+    "IDH2",
+    "NDUFA6",
+    "COX5A",
+    "SLC25A3",
+    "ODC1",
+    "SRM",
+    "EIF5A",
+    "DHPS",
+    "JARID2",
+    "DNMT1",
+    "TET2",
+    "GFI1",
+    "AHRR",
+    "WBP1L",
+    "C10ORF26",
+    "CAMK2A",
+    "BCL11B",
+    "PPP1R1B",
+    "GFAP",
+    "AQP4",
+    "CX3CR1"
+  ],
+  "axes": {
+    "MR01": {
+      "theme": "Synaptic plasticity",
+      "modules": {
+        "MR01_LTP": [
+          "CAMK2A",
+          "CAMK2B",
+          "GRIN2A",
+          "GRIN2B",
+          "PRKCA",
+          "ARC"
+        ],
+        "MR01_LTD": [
+          "PPP1CB",
+          "PPP3CA",
+          "GRM5",
+          "PICK1",
+          "GRIA2",
+          "MAPK1"
+        ],
+        "MR01_CREB": [
+          "CREB1",
+          "CREBBP",
+          "EP300",
+          "ATF4",
+          "MAPK3",
+          "RPS6KA3"
+        ],
+        "MR01_BDNF": [
+          "BDNF",
+          "NTRK2",
+          "NGFR",
+          "SORT1",
+          "FOS",
+          "EGR1"
+        ]
+      }
+    },
+    "MR02": {
+      "theme": "Glutamate receptors",
+      "modules": {
+        "MR02_NMDA": [
+          "GRIN1",
+          "GRIN2A",
+          "GRIN2B",
+          "GRIN2C",
+          "GRIN2D",
+          "GRIN3A"
+        ],
+        "MR02_AMPA": [
+          "GRIA1",
+          "GRIA2",
+          "GRIA3",
+          "GRIA4",
+          "CACNG2",
+          "CACNG8"
+        ],
+        "MR02_Kainate": [
+          "GRIK1",
+          "GRIK2",
+          "GRIK3",
+          "GRIK4",
+          "GRIK5",
+          "NETO1"
+        ],
+        "MR02_mGluR": [
+          "GRM1",
+          "GRM2",
+          "GRM3",
+          "GRM5",
+          "GRM7",
+          "GRM8"
+        ]
+      }
+    },
+    "MR03": {
+      "theme": "Glutamate cycling",
+      "modules": {
+        "MR03_Uptake": [
+          "SLC1A2",
+          "SLC1A3",
+          "SLC1A1",
+          "SLC1A6",
+          "SLC1A7"
+        ],
+        "MR03_Glutamine": [
+          "GLUL",
+          "SLC38A1",
+          "SLC38A2",
+          "SLC38A3",
+          "SLC38A5"
+        ],
+        "MR03_Synthesis": [
+          "GLS",
+          "GLS2",
+          "GLUD1",
+          "GOT1",
+          "GOT2"
+        ],
+        "MR03_Vesicles": [
+          "SLC17A7",
+          "SLC17A6",
+          "SLC17A8",
+          "SYN1",
+          "SYN2",
+          "SYNGR1"
+        ]
+      }
+    },
+    "MR04": {
+      "theme": "Synaptic structure",
+      "modules": {
+        "MR04_Spines": [
+          "SHANK1",
+          "SHANK2",
+          "SHANK3",
+          "HOMER1",
+          "HOMER2",
+          "CFL1"
+        ],
+        "MR04_PSD": [
+          "DLG4",
+          "DLG2",
+          "DLGAP1",
+          "SYNGAP1",
+          "GRIP1",
+          "GRIP2"
+        ],
+        "MR04_Adhesion": [
+          "NRXN1",
+          "NRXN2",
+          "NRXN3",
+          "NLGN1",
+          "NLGN2",
+          "CNTNAP2"
+        ],
+        "MR04_Scaffolds": [
+          "ANK3",
+          "SPTBN1",
+          "CASK",
+          "LIN7A",
+          "BSN",
+          "PCLO"
+        ]
+      }
+    },
+    "MR05": {
+      "theme": "Inhibitory circuitry",
+      "modules": {
+        "MR05_GABA": [
+          "GAD1",
+          "GAD2",
+          "SLC32A1",
+          "SLC6A1",
+          "GABRA1",
+          "GABRB2"
+        ],
+        "MR05_PV": [
+          "PVALB",
+          "KCNC1",
+          "KCNC2",
+          "ERBB4",
+          "SYT2",
+          "TAC1"
+        ],
+        "MR05_SST": [
+          "SST",
+          "NPY",
+          "CORT",
+          "RELN",
+          "LHX6",
+          "SOX6"
+        ],
+        "MR05_InterneuronDev": [
+          "DLX1",
+          "DLX2",
+          "ARX",
+          "NKX2-1",
+          "MAF",
+          "BCL11B"
+        ]
+      }
+    },
+    "MR06": {
+      "theme": "Ion homeostasis",
+      "modules": {
+        "MR06_Sodium": [
+          "SCN1A",
+          "SCN2A",
+          "SCN8A",
+          "ATP1A1",
+          "ATP1A2",
+          "ATP1A3"
+        ],
+        "MR06_Calcium": [
+          "CACNA1C",
+          "CACNA1G",
+          "CACNA1I",
+          "ATP2B2",
+          "SLC8A1",
+          "ITPR1"
+        ],
+        "MR06_Chloride": [
+          "SLC12A5",
+          "SLC12A2",
+          "SLC12A7",
+          "CLCN2",
+          "CLCN3"
+        ],
+        "MR06_Potassium": [
+          "KCNJ10",
+          "KCNQ2",
+          "KCNQ3",
+          "KCNB1",
+          "KCND2",
+          "HCN1"
+        ]
+      }
+    },
+    "MR07": {
+      "theme": "Astrocyte resilience",
+      "modules": {
+        "MR07_Transport": [
+          "SLC1A2",
+          "SLC1A3",
+          "AQP4",
+          "KCNJ10",
+          "SLC4A4"
+        ],
+        "MR07_Metabolism": [
+          "GLUL",
+          "ALDH1L1",
+          "ALDOC",
+          "PFKFB3",
+          "LDHA",
+          "PYGB"
+        ],
+        "MR07_Redox": [
+          "SLC7A11",
+          "GCLC",
+          "GCLM",
+          "GSS",
+          "NFE2L2",
+          "HMOX1"
+        ],
+        "MR07_Structural": [
+          "GFAP",
+          "VIM",
+          "S100B",
+          "GJA1",
+          "GJB6",
+          "SOX9"
+        ]
+      }
+    },
+    "MR08": {
+      "theme": "Oligodendrocytes",
+      "modules": {
+        "MR08_OPC": [
+          "PDGFRA",
+          "CSPG4",
+          "PCDH15",
+          "PTPRZ1",
+          "GPR17",
+          "VCAN"
+        ],
+        "MR08_Diff": [
+          "OLIG1",
+          "OLIG2",
+          "SOX10",
+          "NKX2-2",
+          "MYRF",
+          "TCF7L2"
+        ],
+        "MR08_Myelin": [
+          "MBP",
+          "PLP1",
+          "MAG",
+          "MOG",
+          "CNP",
+          "CLDN11"
+        ],
+        "MR08_Maint": [
+          "ERMN",
+          "OPALIN",
+          "MOBP",
+          "TF",
+          "UGT8",
+          "FA2H"
+        ]
+      }
+    },
+    "MR09": {
+      "theme": "Lipid metabolism",
+      "modules": {
+        "MR09_Cholesterol": [
+          "HMGCR",
+          "HMGCS1",
+          "SREBF2",
+          "SQLE",
+          "DHCR24",
+          "FDFT1"
+        ],
+        "MR09_Phospholipid": [
+          "CHKA",
+          "PCYT1A",
+          "PEMT",
+          "CEPT1",
+          "AGPAT3",
+          "LPCAT1"
+        ],
+        "MR09_FattyAcid": [
+          "FASN",
+          "ACACA",
+          "SCD",
+          "ELOVL1",
+          "ACOX1",
+          "CPT1A"
+        ],
+        "MR09_Transport": [
+          "ABCA8",
+          "APOE",
+          "ABCA1",
+          "ABCG1",
+          "LDLR",
+          "LRP1"
+        ]
+      }
+    },
+    "MR10": {
+      "theme": "Mitochondrial respiration",
+      "modules": {
+        "MR10_ComplexI": [
+          "NDUFA6",
+          "NDUFS1",
+          "NDUFV1",
+          "NDUFB8",
+          "NDUFA9",
+          "NDUFS2"
+        ],
+        "MR10_ComplexII": [
+          "SDHA",
+          "SDHB",
+          "SDHC",
+          "SDHD"
+        ],
+        "MR10_ComplexIII": [
+          "UQCRC1",
+          "UQCRC2",
+          "UQCRFS1",
+          "CYC1",
+          "UQCRB"
+        ],
+        "MR10_ComplexIV_V": [
+          "COX5A",
+          "COX6A1",
+          "COX4I1",
+          "ATP5F1A",
+          "ATP5F1B",
+          "ATP5MC1",
+          "ATP5A1",
+          "ATP5B"
+        ]
+      }
+    },
+    "MR11": {
+      "theme": "Mitochondrial maintenance",
+      "modules": {
+        "MR11_mtRNA": [
+          "LRPPRC",
+          "POLRMT",
+          "TFAM",
+          "TFB2M",
+          "TEFM",
+          "PNPT1"
+        ],
+        "MR11_Mitophagy": [
+          "PINK1",
+          "PRKN",
+          "BNIP3",
+          "BNIP3L",
+          "FUNDC1",
+          "OPTN"
+        ],
+        "MR11_Dynamics": [
+          "MFN1",
+          "MFN2",
+          "OPA1",
+          "DNM1L",
+          "FIS1",
+          "MFF"
+        ],
+        "MR11_ERContacts": [
+          "VDAC1",
+          "ITPR3",
+          "HSPA9",
+          "SIGMAR1",
+          "VAPB",
+          "SLC25A3"
+        ]
+      }
+    },
+    "MR12": {
+      "theme": "NAD biology",
+      "modules": {
+        "MR12_Salvage": [
+          "NAMPT",
+          "NMNAT1",
+          "NMNAT2",
+          "NMNAT3",
+          "NAPRT"
+        ],
+        "MR12_Synthesis": [
+          "IDO1",
+          "TDO2",
+          "KMO",
+          "KYNU",
+          "QPRT",
+          "NADSYN1"
+        ],
+        "MR12_Consumption": [
+          "CD38",
+          "BST1",
+          "PARP1",
+          "PARP2",
+          "SARM1"
+        ],
+        "MR12_Sirtuins": [
+          "SIRT1",
+          "SIRT2",
+          "SIRT3",
+          "SIRT4",
+          "SIRT5",
+          "SIRT6"
+        ]
+      }
+    },
+    "MR13": {
+      "theme": "Oxidative resilience",
+      "modules": {
+        "MR13_GSH": [
+          "GCLC",
+          "GCLM",
+          "GSS",
+          "GSR",
+          "GPX1",
+          "GPX4"
+        ],
+        "MR13_TXN": [
+          "TXN",
+          "TXN2",
+          "TXNRD1",
+          "TXNRD2",
+          "PRDX1",
+          "PRDX3"
+        ],
+        "MR13_Peroxide": [
+          "SOD1",
+          "SOD2",
+          "CAT",
+          "PRDX2",
+          "PRDX6"
+        ],
+        "MR13_Redox": [
+          "IDH1",
+          "IDH2",
+          "G6PD",
+          "NQO1",
+          "KEAP1",
+          "NFE2L2"
+        ]
+      }
+    },
+    "MR14": {
+      "theme": "Protein maintenance",
+      "modules": {
+        "MR14_CCT": [
+          "TCP1",
+          "CCT2",
+          "CCT3",
+          "CCT4",
+          "CCT5",
+          "CCT6A",
+          "CCT7",
+          "CCT8"
+        ],
+        "MR14_HSP": [
+          "HSPA1A",
+          "HSPA5",
+          "HSPA8",
+          "HSP90AA1",
+          "HSP90AB1",
+          "DNAJB1"
+        ],
+        "MR14_Proteasome": [
+          "PSMA1",
+          "PSMA2",
+          "PSMB5",
+          "PSMB6",
+          "PSMC1",
+          "PSMD1"
+        ],
+        "MR14_Autophagy": [
+          "ATG5",
+          "ATG7",
+          "BECN1",
+          "MAP1LC3B",
+          "SQSTM1",
+          "ULK1"
+        ]
+      }
+    },
+    "MR15": {
+      "theme": "Translation",
+      "modules": {
+        "MR15_mTOR": [
+          "MTOR",
+          "RPTOR",
+          "RICTOR",
+          "TSC1",
+          "TSC2",
+          "RPS6KB1"
+        ],
+        "MR15_EIF": [
+          "EIF4E",
+          "EIF4G1",
+          "EIF2S1",
+          "EIF2AK3",
+          "EIF4EBP1"
+        ],
+        "MR15_Polyamine": [
+          "ODC1",
+          "SRM",
+          "SMS",
+          "SAT1",
+          "SMOX",
+          "AMD1"
+        ],
+        "MR15_Hypusination": [
+          "EIF5A",
+          "EIF5A2",
+          "DHPS",
+          "DOHH"
+        ]
+      }
+    },
+    "MR16": {
+      "theme": "DNA maintenance",
+      "modules": {
+        "MR16_BER": [
+          "OGG1",
+          "APEX1",
+          "XRCC1",
+          "POLB",
+          "LIG3",
+          "UNG"
+        ],
+        "MR16_NER": [
+          "XPA",
+          "XPC",
+          "ERCC1",
+          "ERCC2",
+          "ERCC4",
+          "DDB2"
+        ],
+        "MR16_HR": [
+          "BRCA1",
+          "BRCA2",
+          "RAD51",
+          "PALB2",
+          "MRE11",
+          "NBN"
+        ],
+        "MR16_DDR": [
+          "ATM",
+          "ATR",
+          "CHEK1",
+          "CHEK2",
+          "TP53",
+          "TP53BP1"
+        ]
+      }
+    },
+    "MR17": {
+      "theme": "Epigenetic regulation",
+      "modules": {
+        "MR17_DNMT": [
+          "DNMT1",
+          "DNMT3A",
+          "DNMT3B",
+          "UHRF1",
+          "MECP2"
+        ],
+        "MR17_TET": [
+          "TET1",
+          "TET2",
+          "TET3",
+          "TDG",
+          "GADD45B"
+        ],
+        "MR17_Polycomb": [
+          "JARID2",
+          "EZH2",
+          "SUZ12",
+          "EED",
+          "BMI1",
+          "RING1"
+        ],
+        "MR17_Chromatin": [
+          "SETD1A",
+          "KMT2A",
+          "KMT2D",
+          "CHD8",
+          "SMARCA2",
+          "HDAC2"
+        ]
+      }
+    },
+    "MR18": {
+      "theme": "Epigenetic instability",
+      "modules": {
+        "MR18_DMPAnchor": [
+          "JARID2",
+          "KSR1",
+          "SEPT4",
+          "NRXN2",
+          "ITGA6",
+          "ADCY5"
+        ],
+        "MR18_VMPAnchor": [
+          "SHANK1",
+          "GRIK3",
+          "PDCD1",
+          "ZFPM1",
+          "SLC12A7"
+        ],
+        "MR18_SmokingCtrl": [
+          "GFI1",
+          "AHRR",
+          "F2RL3",
+          "GPR15",
+          "MYO1G"
+        ],
+        "MR18_Positional": [
+          "WBP1L",
+          "C10ORF26",
+          "DLG4",
+          "CAMK2A",
+          "BCL11B"
+        ]
+      }
+    },
+    "MR19": {
+      "theme": "Biological ageing",
+      "modules": {
+        "MR19_ClockCore": [
+          "ELOVL2",
+          "FHL2",
+          "KLF14",
+          "TRIM59",
+          "EDARADD",
+          "PENK"
+        ],
+        "MR19_AgeInter": [
+          "IGF2",
+          "IGF1R",
+          "FOXO3",
+          "KL",
+          "GDF15"
+        ],
+        "MR19_Senescence": [
+          "CDKN1A",
+          "CDKN2A",
+          "TP53",
+          "SERPINE1",
+          "LMNB1"
+        ],
+        "MR19_Maint": [
+          "TERT",
+          "TERF1",
+          "TERF2",
+          "WRN",
+          "BLM"
+        ]
+      }
+    },
+    "MR20": {
+      "theme": "Immune regulation",
+      "modules": {
+        "MR20_CD40": [
+          "CD40",
+          "CD40LG",
+          "TRAF2",
+          "TRAF6",
+          "NFKB1",
+          "RELA"
+        ],
+        "MR20_Cytokines": [
+          "TNF",
+          "IL6",
+          "IL6R",
+          "IL1B",
+          "IL9",
+          "IFNG"
+        ],
+        "MR20_Complement": [
+          "C1QA",
+          "C1QB",
+          "C1QC",
+          "C3",
+          "C4A",
+          "C4B"
+        ],
+        "MR20_Checkpoints": [
+          "PDCD1",
+          "CD274",
+          "CTLA4",
+          "TREM2",
+          "CX3CR1",
+          "P2RY12"
+        ]
+      }
+    },
+    "MR21": {
+      "theme": "Neurovascular unit",
+      "modules": {
+        "MR21_Endothelium": [
+          "CLDN5",
+          "PECAM1",
+          "CDH5",
+          "VWF",
+          "FLT1",
+          "KDR"
+        ],
+        "MR21_Pericytes": [
+          "PDGFRB",
+          "RGS5",
+          "ABCC9",
+          "KCNJ8",
+          "NOTCH3"
+        ],
+        "MR21_BBB": [
+          "OCLN",
+          "TJP1",
+          "ABCB1",
+          "SLC2A1",
+          "MFSD2A"
+        ],
+        "MR21_VascSig": [
+          "VEGFA",
+          "ANGPT1",
+          "ANGPT2",
+          "TEK",
+          "NOS3",
+          "EDN1"
+        ]
+      }
+    },
+    "MR22": {
+      "theme": "Psychiatric genetics",
+      "modules": {
+        "MR22_SCZCore": [
+          "C4A",
+          "SETD1A",
+          "GRIN2A",
+          "SP4",
+          "WBP1L",
+          "NRXN2"
+        ],
+        "MR22_BDShared": [
+          "CACNA1C",
+          "ANK3",
+          "ODZ4",
+          "TRANK1",
+          "NCAN",
+          "FADS1"
+        ],
+        "MR22_MDDShared": [
+          "NEGR1",
+          "RBFOX1",
+          "SORCS3",
+          "DRD2",
+          "BCL11B",
+          "MEF2C"
+        ],
+        "MR22_ANXShared": [
+          "MAD1L1",
+          "SATB1",
+          "ESR1",
+          "CRHR1",
+          "MAPK3",
+          "SYNGR1"
+        ]
+      }
+    },
+    "MR23": {
+      "theme": "Pharmacological evidence",
+      "modules": {
+        "MR23_GlutTargets": [
+          "GRIN1",
+          "GRIN2A",
+          "GRIN2B",
+          "SLC1A2",
+          "SCN1A"
+        ],
+        "MR23_MetabTargets": [
+          "PRKAA1",
+          "PRKAA2",
+          "NDUFS1",
+          "NFE2L2",
+          "KEAP1"
+        ],
+        "MR23_ClozTargets": [
+          "DRD2",
+          "DRD4",
+          "HTR2A",
+          "HTR2C",
+          "CHRM1",
+          "HRH1"
+        ],
+        "MR23_Safety": [
+          "CYP1A2",
+          "CYP2D6",
+          "CYP3A4",
+          "HLA-DQB1",
+          "HLA-B"
+        ]
+      }
+    },
+    "MR24": {
+      "theme": "Molecular resilience",
+      "modules": {
+        "MR24_Compens": [
+          "NFE2L2",
+          "BDNF",
+          "NAMPT",
+          "SIRT3",
+          "SLC1A2",
+          "GLUL"
+        ],
+        "MR24_Persist": [
+          "JARID2",
+          "NRXN2",
+          "WBP1L",
+          "DLG4",
+          "CAMK2A"
+        ],
+        "MR24_Specific": [
+          "PPP1R1B",
+          "GRIN2A",
+          "ERBB4",
+          "PVALB",
+          "SHANK1"
+        ],
+        "MR24_Replic": [
+          "AQP4",
+          "GFAP",
+          "CX3CR1",
+          "OLIG2",
+          "ABCA8",
+          "CD40"
+        ]
+      }
+    }
+  }
+}

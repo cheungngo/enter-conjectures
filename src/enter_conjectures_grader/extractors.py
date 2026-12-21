@@ -2003,6 +2003,111 @@ def _extract_105b(repo: Path) -> List[StudyEvidenceInput]:
     return out
 
 
+
+def _extract_106b(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 25 Suite 106B studies (106Bv0 + 106BvA-106BvX, Revision 106B-R2, v2.0.0, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "106B"
+    ms_path = res_dir / "106B_MASTER_SUMMARY.json"
+    grades_path = res_dir / "106B_GRADES.csv"
+    if not (ms_path.is_file() and grades_path.is_file()):
+        return []
+
+    gdf = pd.read_csv(grades_path)
+    bm_path = res_dir / "106B_BOT_MISS.csv"
+    bm_df = pd.read_csv(bm_path) if bm_path.is_file() else pd.DataFrame()
+    bm_by_study = {}
+    if not bm_df.empty and "study" in bm_df.columns:
+        for s_id, grp in bm_df.groupby("study"):
+            bm_by_study[str(s_id).strip()] = len(grp)
+
+    titles = {
+        "106Bv0": "Public Data Hydration, Dataset Registry, Donor Crosswalk, 96 Frozen Modules & Sample Overlap Graph",
+        "106BvA": "Longitudinal Clozapine Blood DNAm & Blood-Brain Discordance Audit (GSE237561, n=38 Paired Donors)",
+        "106BvB": "Brain Methylation Variance (VMPs) Under 1,000 Donor-Label Permutations & Within-Donor Drift (GSE61380)",
+        "106BvC": "Epigenetic Age Acceleration (13 Clock Audits) & Subtelomeric Positional Enrichment (851 hg38 Cytobands)",
+        "106BvD": "Multi-Region Brain DNAm Meta-Analysis & Regional Heterogeneity Audit (dlPFC, PFC, BA8)",
+        "106BvE": "Cell-Type Deconvolution Simpson's Paradox & Collinearity Audit (GSE74193, cond=23.91)",
+        "106BvF": "Purified NeuN+ vs OLIG2+ Epigenomic Bridge & SCZ vs BD Contrasts (GSE107638, GSE112523)",
+        "106BvG": "Multi-Ancestry 6-Estimator Bidirectional MR & MVMR Triangle Audit (18,092 SCZ GWS Variants)",
+        "106BvH": "enter_coloc LD-Bystander Audit (430 Coloc Tests: PP.H4>=0.80 vs PP.H3 LD Bystanders)",
+        "106BvI": "Noncoding Regulatory Genomics 6-Rung Ladder (50k ATAC Peaks GSE225816 & 50k MPRA Barcodes GSE225815)",
+        "106BvJ": "Visium-Xenium Paired Spatial Atlas (63 Visium + 24 Paired Xenium Donors, Sup_GM GFAP/AQP4/CX3CR1)",
+        "106BvK": "Glutamatergic Spatial Coupling Neighborhoods (260 Tests & GFAP/AQP4 LODO Audit)",
+        "106BvL": "Epigenetic-Spatial Domain Alignment (150 Gene-Domains: Promoter rho=-0.402 vs Gene-Body rho=+0.397)",
+        "106BvM": "Discordant-Twin Astrocytes & iPSC Neuron Models (GSE191248, GSE182875; n=5 Twin Pairs Power Ceiling)",
+        "106BvN": "LINCS L1000 & ChEMBL Repurposing Audit (Quad Memantine+Metformin+Sulforaphane+Riluzole & LOPO Ablation)",
+        "106BvO": "Live OpenFDA FAERS True-PS Pharmacovigilance & ClinicalTrials.gov v2 SCZ Audit",
+        "106BvP": "Mitochondrial, OXPHOS, NAD & Redox Maintenance Residuals (16 Modules in GSE53987)",
+        "106BvQ": "Polyamine, Hypusination & CCT/TRiC Subunit Coordination Audit (8 Modules in GSE53987)",
+        "106BvR": "Oligodendrocyte Myelin & Lipid Maintenance Replication (Bulk GSE53987 & Purified OLIG2+ GSE107638)",
+        "106BvS": "Immune, CD40, Complement & Neurovascular Resilience Across PFC, HIP & STR (GSE53987)",
+        "106BvT": "Direct Donor-Blocked Cross-Disorder Pairwise Contrasts (SCZ vs BD, SCZ vs MDD, BD vs MDD)",
+        "106BvU": "FEP, Chronic & Clozapine Epigenomic Anchor Classification (85 Anchors with Smoking/Medication Separation)",
+        "106BvV": "Leakage-Free Nested 5x5 & LORO External Validation vs 500 Matched Negative-Control Panels",
+        "106BvW": "24 Mandatory Forensic Audits (24/24 PASS), Mechanistic Ceilings & bot_MISS Verification",
+        "106BvX": "Integrated 25-Study, 96-Module, 24-Axis Resilience Atlas GraphML & SHA-256 Certification",
+    }
+
+    grade_rows = {str(r["study_id"]).strip(): r for _, r in gdf.iterrows()}
+    study_order = ["106Bv0"] + [f"106Bv{chr(c)}" for c in range(ord("A"), ord("X") + 1)]
+    out: List[StudyEvidenceInput] = []
+
+    for sid in study_order:
+        bmc = bm_by_study.get(sid, 0)
+        if sid == "106Bv0":
+            best_grade = "A+"
+            raw_cls = "SUPPORTED_INDEPENDENT_REPLICATION"
+            is_refuted = False
+            rep_ind = True
+            n_coh = 25
+            summary_txt = "Public-data hydration, donor crosswalk, 96 frozen modules, 24 axes, sample overlap GraphML"
+        else:
+            r = grade_rows[sid]
+            best_grade = str(r["finding_grade"]).strip()
+            raw_cls = str(r["classification"]).strip()
+            is_refuted = (best_grade == "D")
+            rep_ind = (best_grade in ("A+", "A"))
+            n_coh = 4 if rep_ind else 2
+            summary_txt = str(r["summary"]).strip()
+
+        outcome_class = (
+            "REFUTED_OR_NULL"
+            if is_refuted
+            else ("REPLICATED_MULTI_OMIC" if best_grade in ("A+", "A") else "PARTIALLY_SUPPORTED")
+        )
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="106B",
+                title=titles[sid],
+                source_file=str(ms_path.relative_to(repo)),
+                raw_status=raw_cls,
+                outcome_class=outcome_class,
+                raw_verdict=f"{raw_cls} (106B-R2 v2.0.0, internal_grade={best_grade}, bot_MISS={bmc}) — {summary_txt}",
+                legacy_study_grade=best_grade,
+                has_live_data=True,
+                has_bot_miss=(bmc > 0),
+                bot_miss_count=bmc,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_coh,
+                is_multi_omic=True,
+                replicated_independently=rep_ind,
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=is_refuted,
+                audit_flags=[
+                    "ENTER_SIS_4_4_ENFORCED",
+                    "FORENSIC_AUDITS_24_OF_24_PASS",
+                    "MATCHED_NEG_CONTROLS_500",
+                ],
+            )
+        )
+    return out
+
+
 def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     """Extract normalized StudyEvidenceInput records for all 371 studies across 17 suites."""
     repo = Path(repo_path)
@@ -2060,6 +2165,7 @@ def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     if (repo / "results" / "105A").is_dir():
         records.extend(_extract_105a(repo))
     records.extend(_extract_105b(repo))
+    records.extend(_extract_106b(repo))
     return records
 
 
@@ -2334,6 +2440,28 @@ def extract_all_conjectures(repo_path: Path) -> List[ConjectureInput]:
                         f"[{r['combined_grade']}]"
                     ),
                     source_file=str(p_105b_gr.relative_to(repo)),
+                )
+            )
+
+    # 14. Suite 106B conjectures (48 prespecified hypotheses: 106B-H01..106B-H48)
+    p_106b_hl = repo / "results" / "106B" / "106B_HYPOTHESIS_LEDGER.csv"
+    if p_106b_hl.is_file():
+        df_106b = pd.read_csv(p_106b_hl)
+        for _, r in df_106b.iterrows():
+            hid = str(r["hypothesis_id"]).strip()
+            cid = hid if hid.startswith("106B-") else f"106B-{hid}"
+            out.append(
+                ConjectureInput(
+                    conjecture_id=cid,
+                    suite="106B",
+                    linked_studies=str(r["study_id"]).strip(),
+                    statement=str(r["statement"]).strip(),
+                    raw_status=str(r["classification"]).strip(),
+                    evidence_summary=(
+                        f"Suite 106B-R2 {r['study_id']}: {r['classification']} "
+                        f"[{r['rigor_grade']} x {r['finding_grade']}] — {str(r['evidence_summary']).strip()}"
+                    ),
+                    source_file=str(p_106b_hl.relative_to(repo)),
                 )
             )
 

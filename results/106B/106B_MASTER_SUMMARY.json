@@ -1,0 +1,523 @@
+{
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "106B",
+    "revision": "106B-R2",
+    "version": "2.0.0",
+    "specification": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_ALLOWED": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "DONOR_LEVEL_INFERENCE": true,
+    "BAR_INCREMENT": 0,
+    "enter_core_version": "2.1.0",
+    "enter_coloc_version": "3.1.0",
+    "cgr_enter_version": "8.1.0"
+  },
+  "studies_completed": 25,
+  "foundation_studies": 1,
+  "empirical_and_audit_studies": 24,
+  "research_tracks": 8,
+  "frozen_modules": 96,
+  "integrated_axes": 24,
+  "prespecified_hypotheses": 48,
+  "forensic_audits_passed": 24,
+  "negative_control_panels": 500,
+  "figures_generated": 48,
+  "rigor_distribution": {
+    "S2_HIGH": 14,
+    "S1_GOLD": 9,
+    "S3_MODERATE": 1
+  },
+  "finding_distribution": {
+    "B": 12,
+    "A": 5,
+    "C": 4,
+    "A+": 2,
+    "D": 1
+  },
+  "study_summaries": {
+    "106BvA": {
+      "study": "106BvA",
+      "dataset": "GSE237561",
+      "n_samples": 126,
+      "n_unique_donors": 38,
+      "n_paired_longitudinal_donors": 38,
+      "n_cpgs_tested": 1912,
+      "n_fdr_lt_005": 2,
+      "n_nominal_lt_005": 406,
+      "anchor_median_abs_t": 1.4624750710569447,
+      "bg_median_abs_t": 0.7672415683163069,
+      "anchor_vs_bg_mwu_p": 2.238665212848877e-48,
+      "spearman_clozapine_vs_106AvA_blood": 0.7223399803645564,
+      "p_cloz_vs_blood": 1.3867149840045212e-203,
+      "spearman_clozapine_vs_106AvA_brain": -0.007201795343644617,
+      "p_cloz_vs_brain": 0.7985019068609669,
+      "bot_miss": [
+        "bot_MISS[CLOZAPINE_DOSE_UNAVAILABLE]"
+      ]
+    },
+    "106BvB": {
+      "study": "106BvB",
+      "n_cpgs_audited": 2123,
+      "n_perm": 1000,
+      "pfc_vmp_p_perm_lt_005": 115,
+      "pfc_vmp_fdr_lt_005": 0,
+      "pfc_dmp_vmp_spearman_abs": 0.03302675486193788,
+      "pfc_dmp_vmp_orth_p": 0.12819452631730383,
+      "gse237561_median_within_donor_drift_sd": 0.0178295332387998,
+      "blood_106AvB_cohorts_referenced": 9,
+      "ceiling": "Between-person variance != within-person stochastic drift"
+    },
+    "106BvC": {
+      "study": "106BvC",
+      "hg38_chroms_loaded": 23,
+      "cytobands_loaded": 851,
+      "subtelomeric_bands": [
+        {
+          "band": "0-1 Mb (Subtelomeric)",
+          "n_sig_in_band": 0,
+          "n_total_sig": 0,
+          "obs_prop": 0.0,
+          "bg_prop": 0.0,
+          "fold_enrichment": null,
+          "p_perm_2000": null
+        }
+      ],
+      "eaa_cohorts_audited": 13,
+      "ceiling": "Positional enrichment does not prove telomere shortening or TPE mechanism"
+    },
+    "106BvD": {
+      "study": "106BvD",
+      "verified_brain_cohorts": [
+        "GSE61380_PFC (n=33)",
+        "GSE280053_BA8 (n=52)",
+        "GSE74193_dlPFC (106AvA ref, n=451)"
+      ],
+      "n_shared_cpgs_meta": 2123,
+      "pfc_vs_ba8_spearman_r": -0.17942370680665348,
+      "pfc_vs_ba8_spearman_p": 8.087884296133474e-17,
+      "sign_concordance_rate": 0.442769665567593,
+      "n_meta_fdr_lt_005": 1,
+      "n_meta_nom_lt_005": 116,
+      "pct_tost_equiv_delta002": 56.71219971738106,
+      "median_mde_80": 0.0220792207339055,
+      "note": "Honest 3-region verified scope (dlPFC, PFC, BA8); GSE144910 STG & GSE254293 OFC metadata audited in 106Bv0"
+    },
+    "106BvE": {
+      "study": "106BvE",
+      "gse234520_fans_samples": 112,
+      "gse234520_cell_classes": {
+        "NeuN+": 28,
+        "Sox10+": 24,
+        "Double-": 21,
+        "IRF8+": 17,
+        "SATB2+": 9,
+        "Triple-": 7,
+        "SATB2-": 6
+      },
+      "gse74193_donors_audited": 675,
+      "compositional_condition_number": 23.91165002523227,
+      "compartments": [],
+      "bot_miss": [
+        "bot_MISS[PUBLIC_ARCHIVE_NOT_STAGED]: GSE234520_normMeth.csv.gz (1.05 GB) exceeds sandbox cap; GSE74193 NNLS + GSE107638 sorted OLIG2/NeuN RNA-seq used for Oligo-Astro resolution"
+      ]
+    },
+    "106BvF": {
+      "study": "106BvF",
+      "hierarchy_level": "Level_2_Matched_Tissue_CellType",
+      "gse107638_neun_genes": 18279,
+      "gse107638_neun_fdr05": 0,
+      "gse107638_olig2_genes": 18179,
+      "gse107638_olig2_fdr05": 0,
+      "neun_vs_olig2_rho": 0.3917309377977848,
+      "neun_vs_olig2_p": 0.0,
+      "gse112523_genes": 45807,
+      "gse112523_n_scz": 7,
+      "gse112523_n_bd": 10,
+      "gse112523_n_ctrl": 17,
+      "gse112523_scz_vs_bd_nom05": 2658,
+      "neun_rna_vs_brain_dnam_rho": 0.042158420085193445,
+      "neun_rna_vs_brain_dnam_p": 0.06097418660905649,
+      "bot_miss": [
+        "bot_MISS[DONOR_CROSSWALK_UNAVAILABLE]: Public GSE112179/GSE112523 lack verified individual-level donor pairing for Level-1 cis-eQTM"
+      ]
+    },
+    "106BvG": {
+      "study": "106BvG",
+      "gws_instruments_scz": 18092,
+      "gws_instruments_anx": 2729,
+      "gws_instruments_mdd": 332,
+      "mr_rows": 6,
+      "mvmr_rows": 4,
+      "competing_models": [
+        {
+          "model": "Model_A_SCZ_to_ANX_to_MDD_Mediation",
+          "status": "PARTIALLY_SUPPORTED_SENSITIVE_TO_PLEIOTROPY",
+          "evidence": "Two-step indirect effect b_ind=0.0933 (p=5.47e-15); MVMR direct SCZ->MDD retains b=0.0443 (p=0.0208)"
+        },
+        {
+          "model": "Model_B_Shared_Genetic_Liability",
+          "status": "COMPETING_EXPLANATION_NOT_EXCLUDED",
+          "evidence": "Bidirectional MR non-zero across SCZ-ANX-MDD indicates substantial shared polygenic architecture"
+        },
+        {
+          "model": "Model_C_Horizontal_Pleiotropy",
+          "status": "TESTED_VIA_EGGER_AND_WEIGHTED_MEDIAN",
+          "evidence": "6-estimator MR concordance audited; pleiotropy cannot be fully ruled out without individual-level GxE"
+        },
+        {
+          "model": "Model_D_Partially_Distinct_Architectures",
+          "status": "SUPPORTED_BY_MVMR_RESIDUAL_DIRECT_EFFECT",
+          "evidence": "Direct SCZ->MDD and SCZ-specific loci (C10ORF26/WBP1L, NRXN2) persist independently of ANX"
+        }
+      ],
+      "bot_miss": [
+        "bot_MISS[ANCESTRY_MATCHED_STATISTICS_UNAVAILABLE]: Full 216 MB EAS GWAS staged on demand in Profile-2; EUR 6-estimator MR + MVMR audited live"
+      ]
+    },
+    "106BvH": {
+      "study": "106BvH",
+      "enter_coloc_version": "3.1.0",
+      "n_coloc_tests_audited": 430,
+      "evidence_class_counts": {
+        "UNDERPOWERED_OR_NULL": 264,
+        "NOT_ESTIMABLE": 163,
+        "MODERATE_SHARED_EVIDENCE": 1,
+        "CANDIDATE_SHARED_SIGNAL_PPH4_GE_080": 1,
+        "DISTINCT_LD_BYSTANDER_PPH3_GE_080": 1
+      },
+      "enter_coloc_direct_loci_verified": 0,
+      "ceiling": "Colocalization supports shared association architecture, not causal molecular proof"
+    },
+    "106BvI": {
+      "study": "106BvI",
+      "gse225816_atac_peaks_sampled": 50000,
+      "gse225816_open_peaks_gt10": 50000,
+      "gse225815_mpra_barcodes_sampled": 50000,
+      "gse225815_active_barcodes_log2gt1": 50000,
+      "loci_scored_on_ladder": 253,
+      "bot_miss": [
+        "bot_MISS[PUBLIC_ARCHIVE_NOT_STAGED]: Zenodo 14027849 erna-grex.zip (25.3 GB) exceeds sandbox disk"
+      ]
+    },
+    "106BvJ": {
+      "study": "106BvJ",
+      "visium_sections_gse307403": 63,
+      "visium_unique_brnum_donors": 63,
+      "xenium_samples_gse307404": 24,
+      "xenium_unique_brnum_donors": 24,
+      "paired_visium_xenium_donors": 24,
+      "donor_level_de_rows": 430,
+      "modality_correction_enforced": "GSE307404 verified as Xenium spatial transcriptomics (not snRNA-seq)",
+      "ceiling": "63 biological donors != thousands of independent spatial spots"
+    },
+    "106BvK": {
+      "study": "106BvK",
+      "n_spatial_coupling_tests": 260,
+      "n_sig_p_lt_005_all": 0,
+      "n_sig_p_lt_005_without_GFAP_AQP4": 0,
+      "ceiling": "Spatial expression proximity does not directly measure glutamate clearance or synaptic flux"
+    },
+    "106BvL": {
+      "study": "106BvL",
+      "n_gene_domain_aligned": 150,
+      "promoter_dnam_vs_spatial_rho": -0.40153146877749957,
+      "p_prom": 8.791572099077277e-07,
+      "genebody_dnam_vs_spatial_rho": 0.3970164888395145,
+      "p_body": 4.903181147234482e-07,
+      "alignment_categories": {
+        "NO_DETECTABLE_ALIGNMENT": 93,
+        "METHYLATION_DOWN_EXPRESSION_UP": 20,
+        "METHYLATION_UP_EXPRESSION_DOWN": 16,
+        "CONCORDANT_UP": 12,
+        "CONCORDANT_DOWN": 9
+      }
+    },
+    "106BvM": {
+      "study": "106BvM",
+      "gse191248_counts": {
+        "aff_twin": 5,
+        "unaff_twin": 5,
+        "ctrl": 6
+      },
+      "gse191248_genes_tested": 42107,
+      "gse191248_nom_p05_aff_vs_unaff": 876,
+      "gse182875_counts": {
+        "scz": 17,
+        "ctrl": 15
+      },
+      "gse182875_genes_tested": 47450,
+      "twin_astro_vs_ipsc_neuron_rho": -0.04565704116583708,
+      "twin_astro_vs_ipsc_neuron_p": 1.827525364405541e-18,
+      "ceiling": "Underpowered for small effects (n=5 twin pairs); disease-model concordance != four-drug efficacy"
+    },
+    "106BvN": {
+      "study": "106BvN",
+      "monotherapy_compounds_scored": 28,
+      "combination_stacks_scored": 19,
+      "lopo_ablations": 20,
+      "chembl_verified": [
+        {
+          "drug": "MEMANTINE",
+          "chembl_id": "CHEMBL807",
+          "max_phase": "4.0",
+          "status": "VERIFIED_LIVE"
+        },
+        {
+          "drug": "METFORMIN",
+          "chembl_id": "CHEMBL1431",
+          "max_phase": "4.0",
+          "status": "VERIFIED_LIVE"
+        },
+        {
+          "drug": "SULFORAPHANE",
+          "chembl_id": "CHEMBL48802",
+          "max_phase": "3.0",
+          "status": "VERIFIED_LIVE"
+        },
+        {
+          "drug": "RILUZOLE",
+          "chembl_id": "CHEMBL744",
+          "max_phase": "4.0",
+          "status": "VERIFIED_LIVE"
+        },
+        {
+          "drug": "CLOZAPINE",
+          "chembl_id": "CHEMBL42",
+          "max_phase": "4.0",
+          "status": "VERIFIED_LIVE"
+        }
+      ],
+      "quad_candidate": "Quad_Memantine_Metformin_Sulf_Riluz",
+      "quad_present": true,
+      "bot_miss": [
+        "bot_MISS[COMBINATION_NOT_MEASURED]: Four-drug combination is computational IUT synthesis, not measured wet-lab combination",
+        "bot_MISS[COMPOUND_NOT_MEASURED]: N-Acetylcysteine & Dextromethorphan absent in LINCS L1000"
+      ],
+      "ceiling": "Transcriptomic reversal in non-neural LINCS cell lines != clinical efficacy; no dosing recommendations"
+    },
+    "106BvO": {
+      "study": "106BvO",
+      "faers_audit": [
+        {
+          "drug": "MEMANTINE",
+          "faers_total_reports": 0,
+          "sampled_n": 0,
+          "true_ps_in_sample": 0,
+          "true_ps_pct": null,
+          "true_ps_psych_events": 0,
+          "true_ps_seizure_events": 0,
+          "true_ps_serious_organ_events": 0
+        },
+        {
+          "drug": "METFORMIN",
+          "faers_total_reports": 0,
+          "sampled_n": 0,
+          "true_ps_in_sample": 0,
+          "true_ps_pct": null,
+          "true_ps_psych_events": 0,
+          "true_ps_seizure_events": 0,
+          "true_ps_serious_organ_events": 0
+        },
+        {
+          "drug": "RILUZOLE",
+          "faers_total_reports": 0,
+          "sampled_n": 0,
+          "true_ps_in_sample": 0,
+          "true_ps_pct": null,
+          "true_ps_psych_events": 0,
+          "true_ps_seizure_events": 0,
+          "true_ps_serious_organ_events": 0
+        },
+        {
+          "drug": "CLOZAPINE",
+          "faers_total_reports": 82470,
+          "sampled_n": 100,
+          "true_ps_in_sample": 80,
+          "true_ps_pct": 80.0,
+          "true_ps_psych_events": 10,
+          "true_ps_seizure_events": 2,
+          "true_ps_serious_organ_events": 6
+        },
+        {
+          "drug": "SULFORAPHANE",
+          "faers_total_reports": 0,
+          "sampled_n": 0,
+          "true_ps_in_sample": 0,
+          "true_ps_pct": null,
+          "true_ps_psych_events": 0,
+          "true_ps_seizure_events": 0,
+          "true_ps_serious_organ_events": 0
+        }
+      ],
+      "clinicaltrials_v2_scz": [
+        {
+          "drug": "MEMANTINE",
+          "scz_trials_total": 13,
+          "scz_trials_completed_in_page": 6
+        },
+        {
+          "drug": "METFORMIN",
+          "scz_trials_total": 30,
+          "scz_trials_completed_in_page": 14
+        },
+        {
+          "drug": "RILUZOLE",
+          "scz_trials_total": 2,
+          "scz_trials_completed_in_page": 1
+        },
+        {
+          "drug": "CLOZAPINE",
+          "scz_trials_total": 151,
+          "scz_trials_completed_in_page": 66
+        },
+        {
+          "drug": "SULFORAPHANE",
+          "scz_trials_total": 6,
+          "scz_trials_completed_in_page": 5
+        }
+      ],
+      "true_ps_method": "Element-wise patient.drug[] inspection (avoids openFDA array-flattening trap)",
+      "bot_miss": [
+        "bot_MISS[EXPOSURE_DENOMINATOR_UNAVAILABLE]"
+      ],
+      "ceiling": "Spontaneous FAERS reports cannot establish incidence, comparative safety, or causal DDI"
+    },
+    "106BvP": {
+      "study": "106BvP",
+      "n_modules": 16,
+      "n_nom_p05": 2,
+      "oxphos_adjusted": [
+        {
+          "module": "MR11_mtRNA",
+          "oxphos_adj_beta": 0.18384410093301473,
+          "oxphos_adj_t": 2.678850738528397,
+          "oxphos_adj_p": 0.011178713707609759
+        },
+        {
+          "module": "MR12_Salvage",
+          "oxphos_adj_beta": 0.22528445214343765,
+          "oxphos_adj_t": 2.9581141102313033,
+          "oxphos_adj_p": 0.00551694704457645
+        },
+        {
+          "module": "MR12_Consumption",
+          "oxphos_adj_beta": 0.24025135189798494,
+          "oxphos_adj_t": 2.698513007860093,
+          "oxphos_adj_p": 0.010648155047739027
+        },
+        {
+          "module": "MR13_GSH",
+          "oxphos_adj_beta": 0.2093869947626884,
+          "oxphos_adj_t": 3.1528882530335345,
+          "oxphos_adj_p": 0.0033096870849981352
+        }
+      ],
+      "bot_miss": [
+        "bot_MISS[DIRECT_NAD_MEASUREMENT_UNAVAILABLE]"
+      ]
+    },
+    "106BvQ": {
+      "study": "106BvQ",
+      "n_modules": 8,
+      "coordination": [
+        {
+          "module": "MR14_CCT",
+          "n_genes": 6,
+          "mean_r_scz": 0.820432216585037,
+          "mean_r_ctrl": 0.8087996035769561,
+          "delta_r": 0.011632613008080828
+        },
+        {
+          "module": "MR15_Polyamine",
+          "n_genes": 6,
+          "mean_r_scz": 0.7936049407877744,
+          "mean_r_ctrl": 0.8423347893109093,
+          "delta_r": -0.04872984852313489
+        },
+        {
+          "module": "MR15_Hypusination",
+          "n_genes": 4,
+          "mean_r_scz": 0.7309855825146024,
+          "mean_r_ctrl": 0.7170934450847936,
+          "delta_r": 0.013892137429808882
+        },
+        {
+          "module": "MR14_Autophagy",
+          "n_genes": 6,
+          "mean_r_scz": 0.7987022146602653,
+          "mean_r_ctrl": 0.8262296954830551,
+          "delta_r": -0.027527480822789885
+        }
+      ],
+      "ceiling": "RNA abundance/coordination != direct protein folding or autophagic flux"
+    },
+    "106BvR": {
+      "study": "106BvR",
+      "n_modules": 8,
+      "abca8_removed_MR09_Transport_t": 3.116776647817017,
+      "abca8_removed_p": 0.004203628938331839,
+      "gse107638_olig2_genes_checked": 48
+    },
+    "106BvS": {
+      "study": "106BvS",
+      "n_modules": 8,
+      "n_nom_p05": 4,
+      "regional_tests": 15
+    },
+    "106BvT": {
+      "study": "106BvT",
+      "dataset": "GSE53987 (donor-blocked across PFC, HIP, STR)",
+      "n_unique_donors": 75,
+      "donor_counts_by_dx": {
+        "BD": 19,
+        "CTRL": 19,
+        "SCZ": 19,
+        "MDD": 18
+      },
+      "scz_vs_ctrl_p05_modules": 21,
+      "direct_scz_vs_bd_p05_modules": 15,
+      "direct_scz_vs_mdd_p05_modules": 26,
+      "audit_rule": "106B-AUDIT-05 enforced: SCZ_vs_CTRL sig + BD_vs_CTRL NS != SCZ_vs_BD sig"
+    },
+    "106BvU": {
+      "study": "106BvU",
+      "n_anchors_classified": 85,
+      "classification_counts": {
+        "CONTEXT_DEPENDENT_OPPOSITE": 23,
+        "EARLY_AND_PERSISTENT_CONCORDANT": 22,
+        "ESTABLISHED_COHORT_ASSOCIATED": 16,
+        "NOT_SIGNIFICANT_OR_MIXED": 8,
+        "EARLY_STAGE_ASSOCIATED": 8,
+        "MEDICATION_SENSITIVE_CANDIDATE": 8
+      },
+      "fep_vs_chronic_spearman_r": 0.03746335743599766,
+      "fep_vs_chronic_spearman_p": 0.7335548860649523,
+      "ceiling": "Cross-sectional FEP vs chronic SCZ comparison does not establish longitudinal disease progression"
+    },
+    "106BvV": {
+      "study": "106BvV",
+      "n_samples": 103,
+      "n_unique_donors": 38,
+      "n_features": 96,
+      "nested_5x5_auroc": 0.7590909090909091,
+      "nested_5x5_auprc": 0.7541220505098635,
+      "nested_5x5_brier": 0.2196907882671098,
+      "covariate_only_auroc": 0.3856060606060606,
+      "neg_ctrl_500_median_auroc": 0.7471590909090908,
+      "neg_ctrl_500_p95_auroc": 0.8182007575757576,
+      "p_emp_vs_500_neg_controls": 0.405189620758483,
+      "loro_mean_auroc": 0.8855858782759368,
+      "ceiling": "Research benchmark only; not a clinical diagnostic classifier"
+    },
+    "106BvW": {
+      "study": "106BvW",
+      "n_audits_total": 24,
+      "n_audits_pass": 24,
+      "n_ceilings_registered": 13,
+      "n_bot_miss_sentinels": 10
+    }
+  }
+}
