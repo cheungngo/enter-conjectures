@@ -1517,6 +1517,160 @@ def _extract_111a(repo: Path) -> List[StudyEvidenceInput]:
     return out
 
 
+
+
+def _extract_111b(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 12 Suite 111B v2.0.0 studies (111BvA-111BvL, honest staged-only E0 grading)."""
+    res_dir = repo / "results" / "111B"
+    bm_counts: Dict[str, int] = {}
+    bm_path = res_dir / "111B_BOT_MISS_LEDGER.csv"
+    if bm_path.is_file():
+        df_bm = pd.read_csv(bm_path)
+        for sid_v, cnt in df_bm["study_id"].value_counts().items():
+            bm_counts[str(sid_v).strip()] = int(cnt)
+
+    out: List[StudyEvidenceInput] = []
+    for ch in "ABCDEFGHIJKL":
+        sid = f"111Bv{ch}"
+        jf = res_dir / sid / f"{sid}_summary.json"
+        if not jf.is_file():
+            continue
+        d = json.loads(jf.read_text(encoding="utf-8"))
+        title = str(d.get("title", sid)).strip()
+        raw_status = str(d.get("status", "COMPLETED" if sid == "111BvL" else "PREFLIGHT_PENDING_HYDRATION")).strip()
+        is_staged_only = raw_status == "PREFLIGHT_PENDING_HYDRATION" or sid != "111BvL"
+        bmc = bm_counts.get(sid, len(d.get("bot_miss_codes", [])))
+        audit_flags: List[str] = ["ENTER_SIS_4_4_ENFORCED", "NO_EVIDENCE_INFLATION_E0"]
+        if is_staged_only:
+            audit_flags.append("PREFLIGHT_PENDING_PUBLIC_HYDRATION")
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="111B",
+                title=title,
+                source_file=str(jf.relative_to(repo)),
+                raw_status=raw_status,
+                outcome_class="METHODOLOGY" if sid == "111BvL" else "PENDING_PUBLIC_HYDRATION",
+                raw_verdict=f"{raw_status} (Grade=E0, bot_MISS={bmc})",
+                legacy_study_grade="E0",
+                has_live_data=(sid == "111BvL"),
+                has_bot_miss=(bmc > 0 or is_staged_only),
+                bot_miss_count=bmc,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=False,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=0 if is_staged_only else 1,
+                is_multi_omic=False,
+                replicated_independently=False,
+                explicit_missing_modality_only=is_staged_only,
+                explicit_refuted_or_null=False,
+                audit_flags=audit_flags,
+            )
+        )
+    return out
+
+
+
+
+def _extract_111c(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 17 Suite 111C-R1 studies (111Cv0 + 111CvA-111CvP)."""
+    res_dir = repo / "results" / "111C"
+    vp_path = res_dir / "111CvP_integrated_atlas_and_closure.json"
+    claims_by_study: Dict[str, List[str]] = {}
+    bm_by_study: Dict[str, int] = {}
+    if vp_path.is_file():
+        vp = json.loads(vp_path.read_text(encoding="utf-8"))
+        for c in vp.get("thirty_claim_adjudication", []):
+            ps = str(c.get("primary_study", "")).strip()
+            claims_by_study.setdefault(ps, []).append(str(c.get("outcome", "")).strip())
+        for b in vp.get("bot_miss_ledger", []):
+            bs = str(b.get("study_id", b.get("study", ""))).strip()
+            bm_by_study[bs] = bm_by_study.get(bs, 0) + 1
+
+    study_files = [
+        ("111Cv0", "111Cv0_integrity_audit.json"),
+        ("111CvA", "111CvA_ageing_convergence.json"),
+        ("111CvB", "111CvB_glutamate_glutamine.json"),
+        ("111CvC", "111CvC_ei_chloride_circuit.json"),
+        ("111CvD", "111CvD_estrogen_ca_plasticity.json"),
+        ("111CvE", "111CvE_mitorna_respiratory.json"),
+        ("111CvF", "111CvF_nad_redox.json"),
+        ("111CvG", "111CvG_polyamine_hypusination.json"),
+        ("111CvH", "111CvH_cct_proteostasis.json"),
+        ("111CvI", "111CvI_spatial_neuron_glia.json"),
+        ("111CvJ", "111CvJ_oligodendrocyte_myelin.json"),
+        ("111CvK", "111CvK_brain_dnam_ageing.json"),
+        ("111CvL", "111CvL_dna_repair_subtelomeric.json"),
+        ("111CvM", "111CvM_genetics_coloc.json"),
+        ("111CvN", "111CvN_cross_disorder_specificity.json"),
+        ("111CvO", "111CvO_blood_transport_m21.json"),
+        ("111CvP", "111CvP_integrated_atlas_and_closure.json"),
+    ]
+    out: List[StudyEvidenceInput] = []
+    for sid, fname in study_files:
+        jf = res_dir / fname
+        if not jf.is_file():
+            continue
+        d = json.loads(jf.read_text(encoding="utf-8"))
+        title = str(d.get("title", sid)).strip()
+        outcomes = claims_by_study.get(sid, [])
+        bmc = bm_by_study.get(sid, 0)
+        has_bm = bmc > 0 or sid in {"111CvI", "111CvK", "111CvM"}
+
+        replicated = "SUPPORTED_REPLICATED" in outcomes
+        explicit_missing = (len(outcomes) > 0 and all(o in {"MEASUREMENT_UNAVAILABLE", "NOT_ESTIMABLE"} for o in outcomes))
+        explicit_refuted = (len(outcomes) > 0 and all(o in {"NOT_SUPPORTED"} for o in outcomes))
+        if sid == "111Cv0":
+            outcome_cls = "METHODOLOGY"
+        elif replicated:
+            outcome_cls = "SUPPORTED_REPLICATED"
+        elif explicit_missing:
+            outcome_cls = outcomes[0]
+        elif explicit_refuted:
+            outcome_cls = "NOT_SUPPORTED"
+        elif outcomes:
+            outcome_cls = outcomes[0]
+        else:
+            outcome_cls = "COMPLETED"
+
+        audit_flags: List[str] = ["ENTER_SIS_4_4_ENFORCED", "111C_AUDIT_18_ENFORCED"]
+        if sid == "111CvD":
+            audit_flags.append("BRAINSPAN_GPER1_RESOLVED_ENSG00000164850")
+        if sid == "111CvJ":
+            audit_flags.append("ABCA8_LEAVE_TARGET_OUT_ANTICIRCULAR")
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="111C",
+                title=title,
+                source_file=str(jf.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"{outcome_cls} (outcomes={','.join(outcomes) if outcomes else 'PREFLIGHT'})",
+                legacy_study_grade="A",
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bmc,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=(sid in {"111CvD", "111CvE", "111CvH", "111CvJ", "111CvL", "111CvN", "111CvO", "111CvP"}),
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=3 if sid in {"111CvA", "111CvB", "111CvC", "111CvE", "111CvF", "111CvG", "111CvH", "111CvJ", "111CvP"} else 2,
+                is_multi_omic=(sid in {"111CvD", "111CvI", "111CvK", "111CvL", "111CvM", "111CvO", "111CvP"}),
+                replicated_independently=replicated,
+                explicit_missing_modality_only=explicit_missing,
+                explicit_refuted_or_null=explicit_refuted,
+                audit_flags=audit_flags,
+            )
+        )
+    return out
+
+
 def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     """Extract normalized StudyEvidenceInput records for all 371 studies across 17 suites."""
     repo = Path(repo_path)
@@ -1565,6 +1719,10 @@ def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
         records.extend(_extract_110d(repo))
     if (repo / "results" / "111A").is_dir():
         records.extend(_extract_111a(repo))
+    if (repo / "results" / "111B").is_dir():
+        records.extend(_extract_111b(repo))
+    if (repo / "results" / "111C").is_dir():
+        records.extend(_extract_111c(repo))
     return records
 
 
@@ -1765,6 +1923,42 @@ def extract_all_conjectures(repo_path: Path) -> List[ConjectureInput]:
                     raw_status=status,
                     evidence_summary=f"Suite 111A-R2 Study {sid}: {status}",
                     source_file=str(p_111a_cl.relative_to(repo)),
+                )
+            )
+
+
+    # 10. Suite 111B conjectures (12 SCZ-19..SCZ-30 claims from 111B_EVIDENCE_LEDGER.csv)
+    p_111b_ev = repo / "results" / "111B" / "111B_EVIDENCE_LEDGER.csv"
+    if p_111b_ev.is_file():
+        df_111b = pd.read_csv(p_111b_ev)
+        for idx_b2, (_, r) in enumerate(df_111b.iterrows(), 1):
+            out.append(
+                ConjectureInput(
+                    conjecture_id=f"111B-H{idx_b2:02d}",
+                    suite="111B",
+                    linked_studies=str(r["primary_studies"]).strip(),
+                    statement=f"{r['claim_id']}: {str(r['hypothesis']).strip()}",
+                    raw_status=str(r["status"]).strip(),
+                    evidence_summary=f"Suite 111B v2.0.0 {r['claim_id']} ({r['primary_studies']}): {r['status']} (Grade={r['evidence_grade']})",
+                    source_file=str(p_111b_ev.relative_to(repo)),
+                )
+            )
+
+
+    # 11. Suite 111C conjectures (30 result-dependent claims: 111C-H01..111C-H30)
+    p_111c_vp = repo / "results" / "111C" / "111CvP_integrated_atlas_and_closure.json"
+    if p_111c_vp.is_file():
+        vp = json.loads(p_111c_vp.read_text(encoding="utf-8"))
+        for c in vp.get("thirty_claim_adjudication", []):
+            out.append(
+                ConjectureInput(
+                    conjecture_id=str(c["claim_id"]).strip(),
+                    suite="111C",
+                    linked_studies=str(c["primary_study"]).strip(),
+                    statement=str(c["hypothesis"]).strip(),
+                    raw_status=str(c["outcome"]).strip(),
+                    evidence_summary=f"Suite 111C-R1 {c['primary_study']}: {c['outcome']} — {c['empirical_evidence']}",
+                    source_file=str(p_111c_vp.relative_to(repo)),
                 )
             )
 

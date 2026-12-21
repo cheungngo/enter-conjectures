@@ -346,8 +346,8 @@ class TestSuite108EvV4(unittest.TestCase):
 
     def test_v4_01_version_and_suites_registry(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "24.0.0")
-        self.assertEqual(enter_conjectures.__suites__, ("108B", "108Cv", "108Dv", "108F", "108Ev", "108Hv", "108G", "083D", "ENTERGENO", "CROSSWALK_ENTERGENO", "108I", "083E", "083F", "083G", "083H", "109A", "109B", "109C", "109D", "ENTERGENO3", "110A", "110C", "110B", "110D", "111A"))
+        self.assertEqual(enter_conjectures.__version__, "26.0.0")
+        self.assertEqual(enter_conjectures.__suites__, ("108B", "108Cv", "108Dv", "108F", "108Ev", "108Hv", "108G", "083D", "ENTERGENO", "CROSSWALK_ENTERGENO", "108I", "083E", "083F", "083G", "083H", "109A", "109B", "109C", "109D", "ENTERGENO3", "110A", "110C", "110B", "110D", "111A", "111B", "111C"))
 
     def test_v4_02_cli_summary_runs_cleanly(self):
         import subprocess
@@ -431,9 +431,9 @@ class TestSuite108HvV5(unittest.TestCase):
 
     def test_v5_01_version_and_26_study_artifacts(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "24.0.0")
+        self.assertEqual(enter_conjectures.__version__, "26.0.0")
         pp = (self.ROOT / "pyproject.toml").read_text()
-        self.assertIn('version = "24.0.0"', pp)
+        self.assertIn('version = "26.0.0"', pp)
         summary = json.loads((self.RES_108HV / "MASTER_SUMMARY_108Hv.json").read_text())
         self.assertEqual(summary["n_studies_executed"], 26)
         self.assertEqual(summary["governance"], "ENTER-SIS 4.2")
@@ -499,10 +499,10 @@ class TestSuite108Gv6(unittest.TestCase):
 
     def test_v6_01_version_strict_json_and_20_study_artifacts(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "24.0.0")
+        self.assertEqual(enter_conjectures.__version__, "26.0.0")
         self.assertIn("108G", enter_conjectures.__suites__)
         pp = (self.ROOT / "pyproject.toml").read_text()
-        self.assertIn('version = "24.0.0"', pp)
+        self.assertIn('version = "26.0.0"', pp)
         for c in range(ord("A"), ord("T") + 1):
             sid = f"108Gv{chr(c)}"
             jp = self.RES_108G / f"{sid}_summary.json"
@@ -582,10 +582,10 @@ class TestSuite083Dv7(unittest.TestCase):
 
     def test_v7_01_version_strict_json_and_manifest(self):
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "24.0.0")
+        self.assertEqual(enter_conjectures.__version__, "26.0.0")
         self.assertIn("083D", enter_conjectures.__suites__)
         pp = (self.ROOT / "pyproject.toml").read_text()
-        self.assertIn('version = "24.0.0"', pp)
+        self.assertIn('version = "26.0.0"', pp)
         # Fix D1: Every JSON in results/083D is strict RFC 8259 (no bare NaN/Infinity)
         jfiles = list(self.RES_083D.rglob("*.json"))
         self.assertGreaterEqual(len(jfiles), 6)
@@ -679,7 +679,7 @@ class TestEnterGenoV8(unittest.TestCase):
         self.assertGreaterEqual(manifest["n_files"], 40)
         lock = json.loads((self.ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
         self.assertIn(lock["enter_genomics_version"], ("0.5.0", "0.6.0"))
-        self.assertIn(lock["enter_conjectures_version"], ("8.0.0", "9.0.0", "10.0.0", "11.0.0", "12.0.0", "13.0.0", "14.0.0", "16.0.0", "16.1.0", "17.0.0", "18.0.0", "24.0.0"))
+        self.assertIn(lock["enter_conjectures_version"], ("8.0.0", "9.0.0", "10.0.0", "11.0.0", "12.0.0", "13.0.0", "14.0.0", "16.0.0", "16.1.0", "17.0.0", "18.0.0", "26.0.0"))
         readme = (self.ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn("Molecular Resilience Atlas 8.0", readme)
         self.assertIn("180 studies across 9 suites", readme)
@@ -741,7 +741,7 @@ class TestCrosswalkEnterGenoV9(unittest.TestCase):
 
         lock = json.loads((self.ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
         self.assertEqual(lock["enter_genomics_version"], "0.6.0")
-        self.assertIn(lock["enter_conjectures_version"], ("9.0.0", "10.0.0", "11.0.0", "12.0.0", "13.0.0", "14.0.0", "16.0.0", "16.1.0", "17.0.0", "18.0.0", "24.0.0"))
+        self.assertIn(lock["enter_conjectures_version"], ("9.0.0", "10.0.0", "11.0.0", "12.0.0", "13.0.0", "14.0.0", "16.0.0", "16.1.0", "17.0.0", "18.0.0", "26.0.0"))
 
         readme = (self.ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn("Molecular Resilience Atlas 9.0", readme)
@@ -923,7 +923,7 @@ class TestSuite083Fv12(unittest.TestCase):
         self.assertIn("verified cleanly", proc.stdout)
 
         lock = json.loads((self.ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
-        self.assertIn(lock["enter_conjectures_version"], ("12.0.0", "13.0.0", "14.0.0", "16.0.0", "16.1.0", "17.0.0", "18.0.0", "24.0.0"))
+        self.assertIn(lock["enter_conjectures_version"], ("12.0.0", "13.0.0", "14.0.0", "16.0.0", "16.1.0", "17.0.0", "18.0.0", "26.0.0"))
         self.assertGreaterEqual(lock["total_studies"], 291)
         self.assertEqual(lock["suite_083F_studies_added"], 20)
 
@@ -986,7 +986,7 @@ class TestSuite083Gv13(unittest.TestCase):
         self.assertIn("verified cleanly", proc.stdout)
 
         lock = json.loads((self.ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
-        self.assertIn(lock["enter_conjectures_version"], ("13.0.0", "14.0.0", "16.0.0", "16.1.0", "17.0.0", "18.0.0", "24.0.0"))
+        self.assertIn(lock["enter_conjectures_version"], ("13.0.0", "14.0.0", "16.0.0", "16.1.0", "17.0.0", "18.0.0", "26.0.0"))
         self.assertGreaterEqual(lock["total_studies"], 311)
         self.assertEqual(lock["suite_083G_studies_added"], 20)
 
@@ -1055,7 +1055,7 @@ class TestSuite083Hv14(unittest.TestCase):
         self.assertIn("verified cleanly", proc.stdout)
 
         lock = json.loads((self.ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
-        self.assertIn(lock["enter_conjectures_version"], ("14.0.0", "16.0.0", "16.1.0", "17.0.0", "18.0.0", "24.0.0"))
+        self.assertIn(lock["enter_conjectures_version"], ("14.0.0", "16.0.0", "16.1.0", "17.0.0", "18.0.0", "26.0.0"))
         self.assertGreaterEqual(lock["total_studies"], 335)
         self.assertEqual(lock["suite_083H_studies_added"], 24)
 
@@ -1120,8 +1120,8 @@ class TestSuite109Av15(unittest.TestCase):
         self.assertIn("verified cleanly", proc.stdout)
 
         lock = json.loads((self.ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
-        self.assertEqual(lock["enter_conjectures_version"], "24.0.0")
-        self.assertEqual(lock["total_studies"], 533)
+        self.assertEqual(lock["enter_conjectures_version"], "26.0.0")
+        self.assertEqual(lock["total_studies"], 562)
         self.assertEqual(lock["suite_109A_studies_added"], 24)
 
         readme = (self.ROOT / "README.md").read_text(encoding="utf-8")
@@ -1166,7 +1166,7 @@ class TestSuite109Bv16(unittest.TestCase):
     def test_v16_02_version_and_cli_verify(self):
         import subprocess
         import enter_conjectures
-        self.assertEqual(enter_conjectures.__version__, "24.0.0")
+        self.assertEqual(enter_conjectures.__version__, "26.0.0")
         self.assertIn("109B", enter_conjectures.__suites__)
         self.assertTrue((self.ROOT / "docs" / "AUDIT_109B_v16.md").exists())
         self.assertTrue((self.ROOT / "docs" / "Programme_109B_Master_Summary.md").exists())
@@ -1187,15 +1187,15 @@ class TestIntegratedGraderV161(unittest.TestCase):
         import enter_conjectures
         import enter_conjectures_grader
 
-        self.assertEqual(enter_conjectures.__version__, "24.0.0")
-        self.assertEqual(enter_conjectures.__grader_version__, "2.8.0")
-        self.assertEqual(enter_conjectures_grader.__version__, "2.8.0")
+        self.assertEqual(enter_conjectures.__version__, "26.0.0")
+        self.assertEqual(enter_conjectures.__grader_version__, "2.10.0")
+        self.assertEqual(enter_conjectures_grader.__version__, "2.10.0")
 
         lock = json.loads((REPO_ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
-        self.assertEqual(lock["enter_conjectures_version"], "24.0.0")
+        self.assertEqual(lock["enter_conjectures_version"], "26.0.0")
         ig = lock.get("integrated_grader", {})
         self.assertEqual(ig.get("package"), "enter_conjectures_grader")
-        self.assertEqual(ig.get("version"), "2.8.0")
+        self.assertEqual(ig.get("version"), "2.10.0")
         self.assertEqual(ig.get("results_dir"), "results/grader")
         self.assertEqual(ig.get("outputs_files"), 14)
 
@@ -1227,7 +1227,7 @@ class TestIntegratedGraderV161(unittest.TestCase):
         readme = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn("LLM & Autonomous Agent Specification", readme)
         self.assertIn("src/enter_conjectures_grader/", readme)
-        self.assertIn("results/grader/study_grades_533.json", readme)
+        self.assertIn("results/grader/study_grades_562.json", readme)
         self.assertIn("studies/run_grader.py", readme)
         self.assertNotIn("www.google.com/search?q=", readme)
 
@@ -1239,18 +1239,18 @@ class TestSuite109Cv17(unittest.TestCase):
         import enter_conjectures
         import enter_conjectures_grader
 
-        self.assertEqual(enter_conjectures.__version__, "24.0.0")
-        self.assertEqual(enter_conjectures.__grader_version__, "2.8.0")
-        self.assertEqual(enter_conjectures_grader.__version__, "2.8.0")
-        self.assertEqual(len(enter_conjectures.__suites__), 25)
+        self.assertEqual(enter_conjectures.__version__, "26.0.0")
+        self.assertEqual(enter_conjectures.__grader_version__, "2.10.0")
+        self.assertEqual(enter_conjectures_grader.__version__, "2.10.0")
+        self.assertEqual(len(enter_conjectures.__suites__), 27)
         self.assertIn("109C", enter_conjectures.__suites__)
 
         lock = json.loads((REPO_ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
-        self.assertEqual(lock["enter_conjectures_version"], "24.0.0")
-        self.assertEqual(lock["total_studies"], 533)
+        self.assertEqual(lock["enter_conjectures_version"], "26.0.0")
+        self.assertEqual(lock["total_studies"], 562)
         self.assertEqual(lock["suite_109c"]["studies"], 24)
-        self.assertEqual(lock["integrated_grader"]["graded_studies"], 533)
-        self.assertEqual(lock["integrated_grader"]["graded_conjectures"], 156)
+        self.assertEqual(lock["integrated_grader"]["graded_studies"], 562)
+        self.assertEqual(lock["integrated_grader"]["graded_conjectures"], 198)
 
     def test_v17_02_notebook_valid_json_and_portable(self):
         import ast

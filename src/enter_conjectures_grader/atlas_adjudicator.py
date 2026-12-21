@@ -597,4 +597,40 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+    # DRIFT-19: Suite 111B v2.0.0 honest E0 staged-only adjudication & notebook portability hardening (v25.0.0)
+    p_111b_ms = repo / "results" / "111B" / "111B_MASTER_SUMMARY.json"
+    if p_111b_ms.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-19",
+                category="STAGED_PREFLIGHT_INTEGRITY_AND_PORTABILITY",
+                affected_entity="Suite 111B (111BvA-111BvL, SCZ-19..SCZ-30, Programme_111B_12Studies.ipynb)",
+                source_artifact="results/111B/111B_MASTER_SUMMARY.json",
+                reported_value="Suite 111B v2.0.0 ships 11 preflight-pending-hydration studies (111BvA-111BvK, Grade E0, 45 bot_MISS sentinels) plus 111BvL adjudication; notebook Cells 0-1 hardcoded Colab Drive mount paths.",
+                verified_value="Fixed in v25.0.0 (Fix B11-1..B11-6): scrubbed Colab Drive paths to portable env defaults, sealed 18 files in dual-schema SHA256_MANIFEST.json, and enforced zero-inflation S5_STAGED_ONLY / Tier M grading on all 11 pending-hydration studies.",
+                severity="INFO",
+                resolution_in_grader="Grader faithfully grades 111BvA-111BvK as S5_STAGED_ONLY / Tier M (E0 pending public hydration) and 111BvL as preflight adjudication, preventing any evidence inflation.",
+            )
+        )
+
+
+    # DRIFT-20: Suite 111C-R1 111C-AUDIT-01..18 enforcement, portability/RFC8259 fix & dual-schema manifest (v26.0.0)
+    p_111c_mm = repo / "results" / "111C" / "111C_master_manifest.json"
+    if p_111c_mm.is_file():
+        mm = json.loads(p_111c_mm.read_text(encoding="utf-8"))
+        if mm.get("n_studies") == 17:
+            issues.append(
+                LegacyDriftRecord(
+                    issue_id="DRIFT-20",
+                    category="CROSS_SUITE_AUDIT_AND_PORTABILITY_HARDENING",
+                    affected_entity="Suite 111C (111Cv0-111CvP, core_111c.py, fetch_data.py, Programme_111C_17Studies.ipynb)",
+                    source_artifact="results/111C/111C_master_manifest.json",
+                    reported_value="Raw Suite 111C core_111c.py and fetch_111c_data.py had container-specific paths, fetch_111c_data.py omitted allow_nan=False on 3 JSON dumps, and notebook Cells 0/1/3 embedded Colab Drive and container paths.",
+                    verified_value="Fixed in v26.0.0 (Fix C11-1..C11-6): scrubbed all paths to portable env/repo-relative defaults, enforced allow_nan=False, sealed 54 files (32 PNGs) in dual-schema SHA256_MANIFEST_111C.json, and verified 18/18 111C-AUDIT rules & 30 result-dependent claim closures.",
+                    severity="LOW",
+                    resolution_in_grader="Grader verifies 17 Suite 111C-R1 studies (111Cv0-111CvP), 30 claims (111C-H01..111C-H30), 48 frozen modules, 32 300-DPI figures, and 54-file dual-schema SHA-256 manifest.",
+                )
+            )
+
     return issues

@@ -1,0 +1,269 @@
+{
+  "study_id": "111Cv0",
+  "title": "Public-Data Integrity, Biological-Unit and Dependency Audit",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "111C",
+    "revision": "111C-R1",
+    "governance_profile": "ENTER-SIS 4.4",
+    "seed": 2026111,
+    "n_perm_coordination": 2000,
+    "n_boot_ci": 1000,
+    "min_module_coverage": 0.5,
+    "fdr_alpha": 0.05,
+    "tost_delta_log2fc": 0.5,
+    "allowed_claim_outcomes": [
+      "SUPPORTED_REPLICATED",
+      "SUPPORTED_SINGLE_COHORT",
+      "SUPPORTED_CONTEXT_DEPENDENT",
+      "SUPPORTED_EQUIVALENCE",
+      "NOMINAL_ONLY",
+      "COMPOSITION_SENSITIVE",
+      "DIRECTIONALLY_DISCORDANT",
+      "NOT_SUPPORTED",
+      "UNDERPOWERED",
+      "NOT_ESTIMABLE",
+      "MEASUREMENT_UNAVAILABLE"
+    ]
+  },
+  "n_raw_files_verified": 24,
+  "n_modules_frozen": 48,
+  "reconciliation_table": [
+    {
+      "dataset": "GSE53890",
+      "role": "Healthy frontal cortex ageing",
+      "records": 41,
+      "unique_donors": 41,
+      "unit_note": "1 record = 1 adult donor (24-106 yrs)"
+    },
+    {
+      "dataset": "GSE53987",
+      "role": "SCZ/BD/MDD/CON PFC+HPC+STR",
+      "records": 205,
+      "unique_donors": 72,
+      "unit_note": "Repeated donors across PFC/HPC/STR; cluster-robust SEs enforced (111C-AUDIT-05)"
+    },
+    {
+      "dataset": "GSE21138",
+      "role": "BA46 SCZ vs CON",
+      "records": 59,
+      "unique_donors": 59,
+      "unit_note": "1 record = 1 BA46 donor"
+    },
+    {
+      "dataset": "GSE93577",
+      "role": "Layer 3 PV neurons (SCZ vs CON)",
+      "records": 141,
+      "unique_donors": 72,
+      "unit_note": "141 technical replicates collapsed to donor units across matched SCZ-CON pairs"
+    },
+    {
+      "dataset": "GSE93987",
+      "role": "Layer 3 & 5 pyramidal neurons",
+      "records": 208,
+      "unique_donors": 72,
+      "unit_note": "208 records collapsed to donor x layer units (L3/L5 repeated per donor)"
+    },
+    {
+      "dataset": "GSE87610",
+      "role": "Layer 3 & 5 pyramidal tetrads (SCZ/BD/MDD/CON)",
+      "records": 286,
+      "unique_donors": 74,
+      "unit_note": "286 records across 19 matched diagnostic tetrads x L3/L5"
+    },
+    {
+      "dataset": "GSE87194",
+      "role": "Male DLPFC RNA-seq (SCZ vs CON)",
+      "records": 38,
+      "unique_donors": 38,
+      "unit_note": "Male-only cohort (19 SCZ, 19 CON); sex interaction not estimable"
+    },
+    {
+      "dataset": "GSE61380",
+      "role": "BA9 frontal cortex DNAm (450K)",
+      "records": 33,
+      "unique_donors": 33,
+      "unit_note": "33 Montreal PFC donors (18 SCZ, 15 CON)"
+    },
+    {
+      "dataset": "GSE74193",
+      "role": "Developing DLPFC DNAm (metadata; 2.5GB Stage-2)",
+      "records": 675,
+      "unique_donors": 534,
+      "bestqc_records": 534,
+      "unit_note": "Reconciled via BrNum and bestQC flags; 2.5GB beta matrix staged for Colab Pro Stage-2"
+    },
+    {
+      "dataset": "GSE254569",
+      "role": "OFC snRNA-seq (metadata; 10.7GB Stage-2)",
+      "records": 92,
+      "unique_donors": 92,
+      "unit_note": "92 donor metadata hydrated; 10.7GB H5AD staged for Colab Pro Stage-2"
+    },
+    {
+      "dataset": "GSE243841",
+      "role": "Drug-naive FES SCZ blood RNA-seq",
+      "records": 181,
+      "unique_donors": 181,
+      "unit_note": "181 donors (84 SCZ, 97 CON)"
+    },
+    {
+      "dataset": "GSE152027",
+      "role": "Blood DNAm (metadata; 2.6GB Stage-2)",
+      "records": 800,
+      "unique_donors": 800,
+      "unit_note": "Donor-level GSM count (800), NOT diagnosis-category count (111C-AUDIT-04)"
+    },
+    {
+      "dataset": "GSE125999",
+      "role": "DLPFC microglia reference (metadata)",
+      "records": 60,
+      "unique_donors": 2,
+      "unit_note": "Authoritative GSM-to-donor reconciliation (111C-AUDIT-03)"
+    }
+  ],
+  "audit_upgrades_enforced": [
+    "111C-AUDIT-01",
+    "111C-AUDIT-02",
+    "111C-AUDIT-03",
+    "111C-AUDIT-04",
+    "111C-AUDIT-05",
+    "111C-AUDIT-06",
+    "111C-AUDIT-07",
+    "111C-AUDIT-08",
+    "111C-AUDIT-09",
+    "111C-AUDIT-10",
+    "111C-AUDIT-11",
+    "111C-AUDIT-12",
+    "111C-AUDIT-13",
+    "111C-AUDIT-14",
+    "111C-AUDIT-15",
+    "111C-AUDIT-16",
+    "111C-AUDIT-17",
+    "111C-AUDIT-18"
+  ],
+  "graphml_nodes": 38,
+  "graphml_edges": 61,
+  "file_manifest_sample": [
+    {
+      "rel_path": "BrainSpan/brainspan_genes_matrix_csv.zip",
+      "bytes": 62218535,
+      "sha256": "c0e7293bcffde300272b56643ac17706268f4d4617eb5975f3fe8e2dd38b3b66"
+    },
+    {
+      "rel_path": "GENCODE/gencode_v39_genes.tsv.gz",
+      "bytes": 1466912,
+      "sha256": "4dff78511c990a13b2dc33105387faf0333668072589ac2a956307cf095b78eb"
+    },
+    {
+      "rel_path": "GEO/GPL13158/GPL13158_compact.tsv.gz",
+      "bytes": 304883,
+      "sha256": "86bc6a2ad930a0e40f76afbaea12a0e471e0a9faae41f0a56e7b6d30ca214d16"
+    },
+    {
+      "rel_path": "GEO/GPL13534/GPL13534_compact.tsv.gz",
+      "bytes": 5410486,
+      "sha256": "dfa2f99c817867ca35bedb815d2f9257586bb9741b27cf18c8d06650892f099a"
+    },
+    {
+      "rel_path": "GEO/GPL13667/GPL13667_compact.tsv.gz",
+      "bytes": 280877,
+      "sha256": "1490203a0ea672f09c0ed41a786bd535d1ff521d959d6b4a10dbc41dc2eecfbe"
+    },
+    {
+      "rel_path": "GEO/GSE254569/GSE254569_series_matrix.txt.gz",
+      "bytes": 8174,
+      "sha256": "203f337f455c8f61934a768c33afbc21885ae9bb9a4b19717fd2f011c174c3b2"
+    },
+    {
+      "rel_path": "GEO/GSE53890/GSE53890_series_matrix.txt.gz",
+      "bytes": 12420383,
+      "sha256": "51ffb25fe501dcfdbf8783cf15051aa4df51a4e5eb6a85766c92b244882c620d"
+    },
+    {
+      "rel_path": "GEO/GSE61380/GSE61380_series_matrix.txt.gz",
+      "bytes": 77143267,
+      "sha256": "612507a622edb82de2d2f555633a54429fda1437a6e69b19603417efb692b5f1"
+    },
+    {
+      "rel_path": "GEO/GSE74193/GSE74193_series_matrix.txt.gz",
+      "bytes": 93927,
+      "sha256": "2c83a92fb310f0bdae71c88aa819138a689f0f7e2444f8a10490af64283e59a2"
+    },
+    {
+      "rel_path": "GEO/GSE87194/GSE87194_raw_counts.txt.gz",
+      "bytes": 1948588,
+      "sha256": "cf12db7d70de4876a6a6a606afea9db04f31b06ca4e4c8179a7580b13729a177"
+    },
+    {
+      "rel_path": "GEO/GSE87194/GSE87194_series_matrix.txt.gz",
+      "bytes": 4141,
+      "sha256": "1a883515e0cfa5f9e887cfeec82632a53a9838d19ccc0bf996de0681830593f1"
+    },
+    {
+      "rel_path": "GEO/GSE87610/GSE87610_series_matrix.txt.gz",
+      "bytes": 55173313,
+      "sha256": "1fdf80652f95b2436691140920bac383ac56d4a923318f95ae543792b1bb1c1f"
+    },
+    {
+      "rel_path": "GEO/GSE93577/GSE93577_series_matrix.txt.gz",
+      "bytes": 11043168,
+      "sha256": "ef7decb80597b332a3db4b6d27534d42d5fa083a2d656341c691692cdc80ab65"
+    },
+    {
+      "rel_path": "GEO/GSE93987/GSE93987_series_matrix.txt.gz",
+      "bytes": 17624372,
+      "sha256": "3c65a373b3b1f9f18c886f6d08e7e0a22347e15f540e63ef23a30fc27d71c2ab"
+    },
+    {
+      "rel_path": "GTEx/GTEx_v10_SampleAttributesDS.txt",
+      "bytes": 38497961,
+      "sha256": "98c246b3855edf62cb050982a7ca50f3069d010624baea47ef84a9465900ca4b"
+    },
+    {
+      "rel_path": "GTEx/GTEx_v10_SubjectPhenotypesDS.txt",
+      "bytes": 20292,
+      "sha256": "2313caeaaf3718ac8aead8c6b9eab92b3f613509cfe1a6f7b6286310a7200e73"
+    },
+    {
+      "rel_path": "GTEx/GTEx_v10_gene_median_tpm.gct.gz",
+      "bytes": 8846936,
+      "sha256": "b951fd32aae5cad48435026e07225860596a411a75efd0519e00f330b7a98294"
+    },
+    {
+      "rel_path": "GTEx/GTEx_v8_SubjectPhenotypesDS.txt",
+      "bytes": 20271,
+      "sha256": "821bdaff39e7a9a1d166919b3c786724c2b79c2861aeb936a2537a0f59b066f7"
+    },
+    {
+      "rel_path": "GTEx/GTEx_v8_gene_median_tpm.gct.gz",
+      "bytes": 6952331,
+      "sha256": "ee7201ff2f280b0de5657d4b08e9a240362d9757efed7f7bd5dba35a5f8617b8"
+    },
+    {
+      "rel_path": "HPA/rna_brain_region_hpa.tsv.zip",
+      "bytes": 2096025,
+      "sha256": "a6cd5e1423085c56f673ee4771f5dbca9a0ef4ecb257d7efa3f06b7887b4340d"
+    },
+    {
+      "rel_path": "MitoCarta/Human.MitoPathways3.0.gmx",
+      "bytes": 100153,
+      "sha256": "fef0f6e4bc9231ec4a33fa02f6f1ae998e438735e5ece94e3efbdc7728b92dff"
+    },
+    {
+      "rel_path": "PGC3/PGC3_SCZ_wave3.core.chrX.public.v3.vcf.tsv.gz",
+      "bytes": 7646193,
+      "sha256": "17631a0b1cd8e7e521dd5aad62c38374ea9445170e9d5d376bc612ac0f5e2575"
+    },
+    {
+      "rel_path": "PGC3/scz2022-Extended-Data-Table1.xlsx",
+      "bytes": 110845,
+      "sha256": "7aa88b5944210540d63f6297803e4abfebc6b012bc265b1260cf618fa55394de"
+    },
+    {
+      "rel_path": "eQTL_Catalogue/tabix_ftp_paths.tsv",
+      "bytes": 287387,
+      "sha256": "20912adbeb700bb0224e73f1acba79921cb7afd4323955b00e4e9a73da49b7f4"
+    }
+  ]
+}

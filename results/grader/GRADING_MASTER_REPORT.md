@@ -1,11 +1,11 @@
-# Programme EC-2026 (`v24.0.0`) Unified Grading Master Report (`grader v2.8.0`)
+# Programme EC-2026 (`v26.0.0`) Unified Grading Master Report (`grader v2.10.0`)
 
-- **Generated (UTC)**: `2026-12-21T00:30:09Z`
+- **Generated (UTC)**: `2026-12-21T03:44:44Z`
 - **Governance**: `ENTER-SIS 4.4` (`TWO_AXIS_DECOUPLING=true`, `BAR_INCREMENT=0`, `bot_MISS != 0.0`)
-- **Total Coverage**: **533 studies** across **25 suites** (**259** Core v1–v10 + **274** New v11–v24), **156 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12), and **29 Atlas v9.0 targets/modules**
-- **Legacy & Cross-Suite Drift Issues Flagged**: **18** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH`)
+- **Total Coverage**: **562 studies** across **27 suites** (**259** Core v1–v10 + **303** New v11–v26), **198 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30), and **29 Atlas v9.0 targets/modules**
+- **Legacy & Cross-Suite Drift Issues Flagged**: **20** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH`)
 
-## 1. Suite-by-Suite Finding Tier Matrix (All 25 Suites, 533 Studies)
+## 1. Suite-by-Suite Finding Tier Matrix (All 27 Suites, 562 Studies)
 
 | Suite | Wave | N | A++ | A+ | A | B | C | D | X | U | M | Mean Priority |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -20,46 +20,48 @@
 | **ENTERGENO** | CORE (v1-v10) | 34 | 0 | 1 | 23 | 3 | 3 | 0 | 3 | 1 | 0 | 76.9 |
 | **CROSSWALK_ENTERGENO** | CORE (v1-v10) | 59 | 0 | 23 | 17 | 0 | 0 | 6 | 12 | 1 | 0 | 82.1 |
 | **108I** | CORE (v1-v10) | 20 | 0 | 4 | 5 | 3 | 5 | 1 | 1 | 1 | 0 | 75.3 |
-| **083E** | NEW (v11-v24) | 12 | 0 | 2 | 2 | 0 | 0 | 4 | 0 | 1 | 3 | 72.2 |
-| **083F** | NEW (v11-v24) | 20 | 0 | 10 | 0 | 1 | 4 | 3 | 0 | 2 | 0 | 82.4 |
-| **083G** | NEW (v11-v24) | 20 | 0 | 4 | 0 | 6 | 3 | 0 | 0 | 5 | 2 | 70.9 |
-| **083H** | NEW (v11-v24) | 24 | 0 | 5 | 8 | 1 | 6 | 1 | 3 | 0 | 0 | 77.3 |
-| **109A** | NEW (v11-v24) | 24 | 0 | 2 | 5 | 9 | 7 | 0 | 0 | 1 | 0 | 72.1 |
-| **109B** | NEW (v11-v24) | 12 | 0 | 5 | 4 | 2 | 1 | 0 | 0 | 0 | 0 | 80.6 |
-| **109C** | NEW (v11-v24) | 24 | 0 | 6 | 8 | 7 | 3 | 0 | 0 | 0 | 0 | 78.4 |
-| **109D** | NEW (v11-v24) | 12 | 0 | 5 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 84.2 |
-| **ENTERGENO3** | NEW (v11-v24) | 61 | 0 | 28 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 83.5 |
-| **110A** | NEW (v11-v24) | 13 | 0 | 4 | 1 | 0 | 3 | 1 | 0 | 1 | 3 | 67.0 |
-| **110C** | NEW (v11-v24) | 13 | 0 | 5 | 6 | 0 | 0 | 1 | 0 | 0 | 1 | 78.6 |
-| **110B** | NEW (v11-v24) | 13 | 0 | 2 | 2 | 2 | 1 | 5 | 0 | 0 | 1 | 73.8 |
-| **110D** | NEW (v11-v24) | 13 | 0 | 4 | 0 | 3 | 5 | 1 | 0 | 0 | 0 | 72.2 |
-| **111A** | NEW (v11-v24) | 13 | 0 | 7 | 0 | 5 | 0 | 1 | 0 | 0 | 0 | 79.4 |
+| **083E** | NEW (v11-v26) | 12 | 0 | 2 | 2 | 0 | 0 | 4 | 0 | 1 | 3 | 72.2 |
+| **083F** | NEW (v11-v26) | 20 | 0 | 10 | 0 | 1 | 4 | 3 | 0 | 2 | 0 | 82.4 |
+| **083G** | NEW (v11-v26) | 20 | 0 | 4 | 0 | 6 | 3 | 0 | 0 | 5 | 2 | 70.9 |
+| **083H** | NEW (v11-v26) | 24 | 0 | 5 | 8 | 1 | 6 | 1 | 3 | 0 | 0 | 77.3 |
+| **109A** | NEW (v11-v26) | 24 | 0 | 2 | 5 | 9 | 7 | 0 | 0 | 1 | 0 | 72.1 |
+| **109B** | NEW (v11-v26) | 12 | 0 | 5 | 4 | 2 | 1 | 0 | 0 | 0 | 0 | 80.6 |
+| **109C** | NEW (v11-v26) | 24 | 0 | 6 | 8 | 7 | 3 | 0 | 0 | 0 | 0 | 78.4 |
+| **109D** | NEW (v11-v26) | 12 | 0 | 5 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 84.2 |
+| **ENTERGENO3** | NEW (v11-v26) | 61 | 0 | 28 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 83.5 |
+| **110A** | NEW (v11-v26) | 13 | 0 | 4 | 1 | 0 | 3 | 1 | 0 | 1 | 3 | 67.0 |
+| **110C** | NEW (v11-v26) | 13 | 0 | 5 | 6 | 0 | 0 | 1 | 0 | 0 | 1 | 78.6 |
+| **110B** | NEW (v11-v26) | 13 | 0 | 2 | 2 | 2 | 1 | 5 | 0 | 0 | 1 | 73.8 |
+| **110D** | NEW (v11-v26) | 13 | 0 | 4 | 0 | 3 | 5 | 1 | 0 | 0 | 0 | 72.2 |
+| **111A** | NEW (v11-v26) | 13 | 0 | 7 | 0 | 5 | 0 | 1 | 0 | 0 | 0 | 79.4 |
+| **111B** | NEW (v11-v26) | 12 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 11 | 47.1 |
+| **111C** | NEW (v11-v26) | 17 | 0 | 2 | 5 | 6 | 0 | 2 | 0 | 0 | 2 | 73.6 |
 
-## 2. Study-Level Distributions (Axis 1 — All 533 Studies)
+## 2. Study-Level Distributions (Axis 1 — All 562 Studies)
 
 | Execution Status | Count | | Audit Status | Count | | Rigor Tier | Count |
 | :--- | ---: | :---: | :--- | ---: | :---: | :--- | ---: |
-| `LIVE_COMPLETE` | 284 | | `CERTIFIED` | 481 | | `S1_GOLD` | 450 |
-| `PARTIAL_BOT_MISS` | 246 | | `GUARDED` | 22 | | `S2_HIGH` | 75 |
-| `STAGED_COLAB` | 3 | | `CAPPED` | 16 | | `S3_STANDARD` | 5 |
+| `LIVE_COMPLETE` | 298 | | `CERTIFIED` | 498 | | `S1_GOLD` | 464 |
+| `PARTIAL_BOT_MISS` | 261 | | `GUARDED` | 22 | | `S2_HIGH` | 90 |
+| `STAGED_COLAB` | 3 | | `CAPPED` | 17 | | `S3_STANDARD` | 5 |
 | | | | `CONFOUNDED` | 11 | | `S5_STAGED_ONLY` | 3 |
-| | | | `UNAUDITED` | 3 | | | |
+| | | | `UNAUDITED` | 14 | | | |
 
-## 3. Finding-Level Tier Totals (All 533 Studies vs. 274 New v11–v24 Studies vs. 156 Conjectures)
+## 3. Finding-Level Tier Totals (All 562 Studies vs. 303 New v11–v26 Studies vs. 198 Conjectures)
 
-| Finding Tier | All 533 Studies | New 274 Studies (`083E`–`111A`) | 156 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`) |
+| Finding Tier | All 562 Studies | New 303 Studies (`083E`–`111C`) | 198 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`) |
 | :---: | ---: | ---: | ---: |
 | **A++** | 0 | 0 | 0 |
-| **A+** | 139 | 89 | 0 |
-| **A** | 147 | 74 | 80 |
-| **B** | 69 | 38 | 20 |
-| **C** | 96 | 33 | 40 |
-| **D** | 35 | 17 | 5 |
+| **A+** | 141 | 91 | 0 |
+| **A** | 152 | 79 | 102 |
+| **B** | 75 | 44 | 22 |
+| **C** | 97 | 34 | 57 |
+| **D** | 37 | 19 | 5 |
 | **X** | 20 | 3 | 1 |
-| **U** | 16 | 10 | 3 |
-| **M** | 11 | 10 | 7 |
+| **U** | 16 | 10 | 4 |
+| **M** | 24 | 23 | 7 |
 
-## 4. Spotlight: Top Findings from the 14 New Suites (`083E`–`111A`, 274 Studies)
+## 4. Spotlight: Top Findings from the 16 New Suites (`083E`–`111C`, 303 Studies)
 
 | Study | Suite | Tier | Confounder Flag | Novelty | Impact | Robustness | Priority | Claim Summary |
 | :--- | :--- | :---: | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -84,7 +86,7 @@
 | `109DvD` | 109D | **A+** | `PASS` | 84.0 | 86.0 | 97.2 | **90.0** | Pan-Tissue Splicing-Dominant Regulation and Isoform Ageing Atlas [REPLICATED, Legacy Grade A] |
 | `083GvT` | 083G | **A+** | `PASS` | 74.0 | 92.0 | 98.0 | **89.9** | Dynamic Molecular Resilience Atlas (24x12 Matrix, SVD Effective Dimensionality, 24-Ledger Audit |
 
-## 5. Sub-Study Conjecture & Hypothesis Ledger (`083H` H01–H17, `109B` H01–H20, `109C` H01–H24 & `109D` C01–C36, 156 Claims)
+## 5. Sub-Study Conjecture & Hypothesis Ledger (`083H` H01–H17, `109B` H01–H20, `109C` H01–H24 & `109D` C01–C36, 198 Claims)
 
 | Conjecture ID | Suite | Linked Studies | Raw Status | Tier | Confounder | Priority | Statement |
 | :--- | :--- | :--- | :--- | :---: | :--- | ---: | :--- |
@@ -244,8 +246,50 @@
 | `111A-H10` | 111A | `111AvJ` | `SUPPORTED_TARGET_PHARMACOLOGY_AND_TRIALS` | **A** | `PASS` | 78.4 | Estrogenic and Bioenergetic Pharmacology, Clinical Trials and Pharmacovigilance |
 | `111A-H11` | 111A | `111AvK` | `SUPPORTED_TRANSCRIPTIONAL_COORDINATION` | **A** | `PASS` | 78.4 | Cross-Modal Sex-Bioenergetics-Calcium Evidence Atlas |
 | `111A-H12` | 111A | `111AvL` | `SUPPORTED_QUALIFIED` | **A** | `PASS` | 78.4 | Master Adjudication, Claim Closure, Dependency Graph and SHA-256 Certification |
+| `111B-H01` | 111B | `111BvA, 111BvC, 111BvE` | `PENDING_PUBLIC_HYDRATION` | **C** | `PASS` | 55.8 | SCZ-19: Sigma-1 and ER-calcium transcripts show coordinated variation |
+| `111B-H02` | 111B | `111BvB` | `PENDING_PUBLIC_HYDRATION` | **C** | `PASS` | 55.8 | SCZ-20: Glutamatergic receptor loci share cell-type-specific genetic signals |
+| `111B-H03` | 111B | `111BvE` | `PENDING_PUBLIC_HYDRATION` | **C** | `PASS` | 55.8 | SCZ-21: GABAergic and ER-calcium transcriptional coordination differs in SCZ mod |
+| `111B-H04` | 111B | `111BvA` | `PENDING_PUBLIC_HYDRATION` | **C** | `PASS` | 55.8 | SCZ-22: Estrogen-associated transcription differs by age and sex |
+| `111B-H05` | 111B | `111BvD` | `PENDING_PUBLIC_HYDRATION` | **C** | `PASS` | 55.8 | SCZ-23: Selected perturbation signatures oppose SCZ-associated transcription |
+| `111B-H06` | 111B | `111BvC` | `PENDING_PUBLIC_HYDRATION` | **C** | `PASS` | 55.8 | SCZ-24: Glial and neuronal maintenance signatures have different spatial distrib |
+| `111B-H07` | 111B | `111BvI` | `PENDING_PUBLIC_HYDRATION` | **C** | `PASS` | 55.8 | SCZ-25: Mitochondrial maintenance differences persist after OXPHOS adjustment |
+| `111B-H08` | 111B | `111BvI` | `PENDING_PUBLIC_HYDRATION` | **C** | `PASS` | 55.8 | SCZ-26: NAD+ transcriptional balance differs across SCZ-associated contexts |
+| `111B-H09` | 111B | `111BvI` | `PENDING_PUBLIC_HYDRATION` | **C** | `PASS` | 55.8 | SCZ-27: Polyamine and hypusination signatures covary with synaptic maintenance |
+| `111B-H10` | 111B | `111BvJ` | `PENDING_PUBLIC_HYDRATION` | **C** | `PASS` | 55.8 | SCZ-28: CCT/TRiC coordination differs independently of mean expression |
+| `111B-H11` | 111B | `111BvJ` | `PENDING_PUBLIC_HYDRATION` | **C** | `PASS` | 55.8 | SCZ-29: DNA-maintenance and subtelomeric signals show reproducible enrichment |
+| `111B-H12` | 111B | `111BvK` | `PENDING_PUBLIC_HYDRATION` | **C** | `PASS` | 55.8 | SCZ-30: Molecular modules add out-of-sample information beyond covariates |
+| `111C-H01` | 111C | `111CvA` | `SUPPORTED_REPLICATED` | **A** | `PASS` | 78.4 | SCZ transcriptional effects resemble healthy cortical ageing |
+| `111C-H02` | 111C | `111CvA` | `SUPPORTED_CONTEXT_DEPENDENT` | **B** | `PASS` | 67.9 | Ageing convergence differs between neurons and glia/bulk |
+| `111C-H03` | 111C | `111CvA` | `NOMINAL_ONLY` | **C** | `PASS` | 55.8 | SCZ-associated molecular changes interact with chronological age |
+| `111C-H04` | 111C | `111CvB` | `SUPPORTED_SINGLE_COHORT` | **A** | `PASS` | 78.4 | Astrocytic glutamate-clearance transcription (M25) is altered |
+| `111C-H05` | 111C | `111CvB` | `NOT_SUPPORTED` | **A** | `PASS` | 78.4 | Astrocyte-neuron glutamine-associated coordination is disrupted |
+| `111C-H06` | 111C | `111CvC` | `SUPPORTED_SINGLE_COHORT` | **A** | `PASS` | 78.4 | PV neurons show distinct energy-maintenance vulnerability |
+| `111C-H07` | 111C | `111CvC` | `NOT_SUPPORTED` | **A** | `PASS` | 78.4 | Chloride-transporter expression balance differs in SCZ |
+| `111C-H08` | 111C | `111CvC` | `NOT_SUPPORTED` | **A** | `PASS` | 78.4 | LTP-associated transcription differs by cortical layer |
+| `111C-H09` | 111C | `111CvD` | `SUPPORTED_REPLICATED` | **A** | `PASS` | 78.4 | GPER1 predominance is developmentally and cell-type restricted |
+| `111C-H10` | 111C | `111CvD` | `UNDERPOWERED` | **U** | `PASS` | 48.6 | Estradiol response differs across eligible organoid cell types |
+| `111C-H11` | 111C | `111CvD` | `SUPPORTED_SINGLE_COHORT` | **A** | `PASS` | 78.4 | ER calcium and synaptic transcriptional coordination is altered |
+| `111C-H12` | 111C | `111CvE` | `NOT_SUPPORTED` | **A** | `PASS` | 78.4 | MitoRNA maintenance differs independently of OXPHOS |
+| `111C-H13` | 111C | `111CvE` | `NOT_SUPPORTED` | **A** | `PASS` | 78.4 | Respiratory-chain coordination differs between diagnostic groups |
+| `111C-H14` | 111C | `111CvF` | `SUPPORTED_SINGLE_COHORT` | **A** | `PASS` | 78.4 | NAD-associated transcription exhibits a compensatory imbalance |
+| `111C-H15` | 111C | `111CvF` | `SUPPORTED_REPLICATED` | **A** | `PASS` | 78.4 | NAD-associated changes correlate with redox maintenance |
+| `111C-H16` | 111C | `111CvG` | `NOMINAL_ONLY` | **C** | `PASS` | 55.8 | Polyamine-associated transcription differs in SCZ neurons |
+| `111C-H17` | 111C | `111CvG` | `SUPPORTED_REPLICATED` | **A** | `PASS` | 78.4 | Hypusination-associated transcription tracks synaptic translation |
+| `111C-H18` | 111C | `111CvH` | `NOT_SUPPORTED` | **A** | `PASS` | 78.4 | CCT/TRiC coordination is reduced in SCZ |
+| `111C-H19` | 111C | `111CvH` | `NOT_SUPPORTED` | **A** | `PASS` | 78.4 | Proteostasis coordination changes without a comparable mean shift |
+| `111C-H20` | 111C | `111CvI` | `MEASUREMENT_UNAVAILABLE` | **C** | `PASS` | 55.8 | Spatial neuron-glia metabolic associations differ in SCZ |
+| `111C-H21` | 111C | `111CvJ` | `SUPPORTED_REPLICATED` | **A** | `PASS` | 78.4 | ABCA8 localization persists without marker self-inclusion |
+| `111C-H22` | 111C | `111CvJ` | `NOT_SUPPORTED` | **A** | `PASS` | 78.4 | Oligodendrocyte maturation-associated signatures differ in SCZ |
+| `111C-H23` | 111C | `111CvK` | `SUPPORTED_SINGLE_COHORT` | **A** | `PASS` | 78.4 | SCZ-associated CpGs are enriched for developmental/ageing remodeling |
+| `111C-H24` | 111C | `111CvK` | `SUPPORTED_SINGLE_COHORT` | **A** | `PASS` | 78.4 | SCZ-associated methylation variability is distinguishable from mean effects |
+| `111C-H25` | 111C | `111CvL` | `NOMINAL_ONLY` | **C** | `PASS` | 55.8 | DNA-repair transcription overlaps with normal cortical ageing |
+| `111C-H26` | 111C | `111CvL` | `NOT_SUPPORTED` | **A** | `PASS` | 78.4 | SCZ-associated expression changes are subtelomerically enriched |
+| `111C-H27` | 111C | `111CvM` | `NOT_ESTIMABLE` | **C** | `PASS` | 55.8 | Selected molecular maintenance loci share genetic and regulatory signals |
+| `111C-H28` | 111C | `111CvN` | `SUPPORTED_REPLICATED` | **A** | `PASS` | 78.4 | Specific molecular maintenance signatures distinguish SCZ from BD and MDD |
+| `111C-H29` | 111C | `111CvO` | `SUPPORTED_SINGLE_COHORT` | **B** | `COMPOSITION_CONFOUNDED` | 63.9 | Frozen CNS modules retain peripheral associations after composition adjustment |
+| `111C-H30` | 111C | `111CvP` | `SUPPORTED_REPLICATED` | **A** | `PASS` | 78.4 | Integrated maintenance modules improve external prediction over baseline |
 
-## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-18`)
+## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-20`)
 
 | Issue ID | Category | Affected Entity | Severity | Resolution |
 | :--- | :--- | :--- | :---: | :--- |
@@ -267,3 +311,5 @@
 | `DRIFT-16` | `PORTABILITY_ANNOTATION_AND_PERMUTATION_HARDENING` | Suite 110B (110Bv0-110BvL, 110BvA crosswalk, 110BvK Spliceosome/ATP_Synthase) | **MODERATE** | Grader verifies 13 Suite 110B-R1 studies, 16 imputed_as_zero=False bot_MISS witnesses, forensic_audit_v22 on 110BvA/110BvK, and 53-file dual-schema SHA-256 manifest. |
 | `DRIFT-17` | `PORTABILITY_AND_STRICT_JSON_HARDENING` | Suite 110D (110Dv0-110DvL, fetch_data.py, governance.py, stats_engine.py, study_110dv_trans.py) | **LOW** | Grader verifies 13 Suite 110D-R2 ALS/FTD/MND studies, 14 Study-075 claim closures, 25 bot_MISS witnesses, and 66-file dual-schema SHA-256 manifest. |
 | `DRIFT-18` | `PORTABILITY_AND_STRICT_JSON_HARDENING` | Suite 111A (111Av0-111AvL, core_111a.py, fetch_data.py, Programme_111A_13Studies.ipynb) | **LOW** | Grader verifies 13 Suite 111A-R2 schizophrenia studies, 18 SCZ claim closures, 40 bot_MISS witnesses, and 77-file dual-schema SHA-256 manifest. |
+| `DRIFT-19` | `STAGED_PREFLIGHT_INTEGRITY_AND_PORTABILITY` | Suite 111B (111BvA-111BvL, SCZ-19..SCZ-30, Programme_111B_12Studies.ipynb) | **INFO** | Grader faithfully grades 111BvA-111BvK as S5_STAGED_ONLY / Tier M (E0 pending public hydration) and 111BvL as preflight adjudication, preventing any evidence inflation. |
+| `DRIFT-20` | `CROSS_SUITE_AUDIT_AND_PORTABILITY_HARDENING` | Suite 111C (111Cv0-111CvP, core_111c.py, fetch_data.py, Programme_111C_17Studies.ipynb) | **LOW** | Grader verifies 17 Suite 111C-R1 studies (111Cv0-111CvP), 30 claims (111C-H01..111C-H30), 48 frozen modules, 32 300-DPI figures, and 54-file dual-schema SHA-256 manifest. |
