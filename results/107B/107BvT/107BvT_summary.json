@@ -1,0 +1,178 @@
+{
+  "suite_id": "107B",
+  "suite_revision": "107B-R2",
+  "arm_id": "107BvT",
+  "enter_sis": "4.4",
+  "enter_core_version": "2.1.0",
+  "enter_coloc_version": "3.1.0",
+  "enter_cell_version": "0.1.0",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "generated_utc": "2026-12-22T04:11:29Z",
+  "status": "PASS",
+  "execution_grade": "A+",
+  "finding_grade": "A",
+  "dataset": "GSE241903",
+  "model": "Human_Spinal_Cord_Organoid",
+  "genes_in_vpa_deg_table": 157,
+  "n_padj_lt_005_VPA_vs_FGF": 61,
+  "rapamycin_reversal_spearman_rho": -0.5148690019657762,
+  "rapamycin_reversal_spearman_p": 7.188611943313289e-12,
+  "spinal_vs_brain_organoid_rho": 0.39142326429669994,
+  "spinal_vs_brain_organoid_p": 3.9977331337732987e-07,
+  "safety_module_enrichment": {
+    "SA1_Neural_Tube": {
+      "n_genes": 5,
+      "mean_effect": -0.11643917699867139,
+      "mean_abs_effect": 0.560755396223015,
+      "mwu_p_abs_greater": 0.7078645680552567
+    },
+    "SA2_Dev_Patterning": {
+      "n_genes": 5,
+      "mean_effect": -0.2870130225685091,
+      "mean_abs_effect": 0.7117273748513069,
+      "mwu_p_abs_greater": 0.8173923674862422
+    },
+    "SA3_Folate_OneCarbon": {
+      "n_genes": 4,
+      "mean_effect": 0.09972592916928097,
+      "mean_abs_effect": 0.20109163429523147,
+      "mwu_p_abs_greater": 0.9702389616668546
+    },
+    "SA4_Neural_Crest": {
+      "n_genes": 4,
+      "mean_effect": -2.169529704951563,
+      "mean_abs_effect": 2.4325012655552167,
+      "mwu_p_abs_greater": 0.02694251042104694
+    },
+    "SA5_Senescence_Arrest": {
+      "n_genes": 6,
+      "mean_effect": 0.9636271821042941,
+      "mean_abs_effect": 1.306440718006387,
+      "mwu_p_abs_greater": 0.1808343007318558
+    },
+    "SB1_Ovarian_Steroidogenesis": {
+      "n_genes": 3,
+      "mean_effect": 0.5170572289684147,
+      "mean_abs_effect": 1.0046757432879707,
+      "mwu_p_abs_greater": 0.15863557822476654
+    },
+    "SB2_Gonadotropin_Reg": {
+      "n_genes": 4,
+      "mean_effect": 0.29250738411604327,
+      "mean_abs_effect": 1.4183246378785983,
+      "mwu_p_abs_greater": 0.08474130330069396
+    },
+    "SB3_Androgen_Metabolic": {
+      "n_genes": 5,
+      "mean_effect": 0.4284673199851893,
+      "mean_abs_effect": 0.5510861114432749,
+      "mwu_p_abs_greater": 0.880328328904207
+    },
+    "SC1_Mito_Toxicity": {
+      "n_genes": 4,
+      "mean_effect": -0.23676175656087725,
+      "mean_abs_effect": 0.5351846952470347,
+      "mwu_p_abs_greater": 0.6215398958216103
+    },
+    "SC2_Hepatic_Ammonia": {
+      "n_genes": 3,
+      "mean_effect": 1.3621352782346048,
+      "mean_abs_effect": 1.3621352782346048,
+      "mwu_p_abs_greater": 0.08036363443375905
+    }
+  },
+  "key_senescence_and_crest_genes": [
+    {
+      "gene": "CDKN1A",
+      "log2fc_VPA_vs_FGF": -0.749176273852136,
+      "padj_VPA_vs_FGF": 9.99304111097503e-06,
+      "log2fc_Rapa_vs_VPA": -0.618232907858722,
+      "padj_Rapa_vs_VPA": 0.0011730354216957
+    },
+    {
+      "gene": "CDKN2A",
+      "log2fc_VPA_vs_FGF": 2.19795629514491,
+      "padj_VPA_vs_FGF": 0.0470195325139431,
+      "log2fc_Rapa_vs_VPA": -0.224896564516499,
+      "padj_Rapa_vs_VPA": 1.0
+    },
+    {
+      "gene": "FOS",
+      "log2fc_VPA_vs_FGF": 3.42939261793299,
+      "padj_VPA_vs_FGF": 3.1702847427397503e-109,
+      "log2fc_Rapa_vs_VPA": -3.70226769159473,
+      "padj_Rapa_vs_VPA": 2.0525061692530699e-69
+    },
+    {
+      "gene": "FOXD3",
+      "log2fc_VPA_vs_FGF": -1.37547726153098,
+      "padj_VPA_vs_FGF": 0.0004691293515497,
+      "log2fc_Rapa_vs_VPA": 1.12640072478853,
+      "padj_Rapa_vs_VPA": 0.0048195014357257
+    },
+    {
+      "gene": "GADD45A",
+      "log2fc_VPA_vs_FGF": 0.20644189819401,
+      "padj_VPA_vs_FGF": 0.477132384764136,
+      "log2fc_Rapa_vs_VPA": -0.660379445046046,
+      "padj_Rapa_vs_VPA": 0.0048270856050781
+    },
+    {
+      "gene": "HOXA1",
+      "log2fc_VPA_vs_FGF": 0.336836659935545,
+      "padj_VPA_vs_FGF": 0.513737424485833,
+      "log2fc_Rapa_vs_VPA": 0.0612942058284204,
+      "padj_Rapa_vs_VPA": 0.943051867715664
+    },
+    {
+      "gene": "HOXB1",
+      "log2fc_VPA_vs_FGF": 0.703671771847114,
+      "padj_VPA_vs_FGF": 0.0140678994391648,
+      "log2fc_Rapa_vs_VPA": -0.205811030226769,
+      "padj_Rapa_vs_VPA": 0.546321289811509
+    },
+    {
+      "gene": "JUN",
+      "log2fc_VPA_vs_FGF": 0.976412889060133,
+      "padj_VPA_vs_FGF": 1.47965773996683e-10,
+      "log2fc_Rapa_vs_VPA": -1.41248357553433,
+      "padj_Rapa_vs_VPA": 4.06108775107868e-11
+    },
+    {
+      "gene": "PAX3",
+      "log2fc_VPA_vs_FGF": -1.25608137431396,
+      "padj_VPA_vs_FGF": 0.483419699620559,
+      "log2fc_Rapa_vs_VPA": -1.01292814878994,
+      "padj_Rapa_vs_VPA": 0.646755438842162
+    },
+    {
+      "gene": "SHROOM3",
+      "log2fc_VPA_vs_FGF": 0.188516253383705,
+      "padj_VPA_vs_FGF": 0.269578908121978,
+      "log2fc_Rapa_vs_VPA": -0.0749923074627478,
+      "padj_Rapa_vs_VPA": 0.726689960612016
+    },
+    {
+      "gene": "SNAI2",
+      "log2fc_VPA_vs_FGF": 0.525943121207307,
+      "padj_VPA_vs_FGF": 0.269678697109567,
+      "log2fc_Rapa_vs_VPA": -0.556607747734338,
+      "padj_Rapa_vs_VPA": 0.289048314786391
+    },
+    {
+      "gene": "SOX10",
+      "log2fc_VPA_vs_FGF": -5.17309410658553,
+      "padj_VPA_vs_FGF": 3.59330418407536e-39,
+      "log2fc_Rapa_vs_VPA": 2.2065945703211,
+      "padj_Rapa_vs_VPA": 0.0207688286720262
+    },
+    {
+      "gene": "TP53",
+      "log2fc_VPA_vs_FGF": -0.279264333854143,
+      "padj_VPA_vs_FGF": 0.17638255990285,
+      "log2fc_Rapa_vs_VPA": 0.0547344241167685,
+      "padj_Rapa_vs_VPA": 0.825814916239459
+    }
+  ]
+}

@@ -5,6 +5,7 @@ from __future__ import annotations
 import gzip
 import json
 import os
+import shutil
 import re
 import subprocess
 import time
@@ -27,10 +28,13 @@ WORK_DIR = Path(
         str(Path(__file__).resolve().parents[3] / "results" / "110D"),
     )
 )
-CACHE_DIR = Path(os.environ.get("EC2026_110D_CACHE_DIR", str(WORK_DIR / "cache")))
-RESULTS_DIR = Path(os.environ.get("EC2026_110D_RESULTS_DIR", str(WORK_DIR / "results")))
-CACHE_DIR.mkdir(parents=True, exist_ok=True)
-RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+CACHE_DIR = Path(os.environ.get("EC2026_110D_CACHE_DIR", str(WORK_DIR.parent.parent / "data_cache")))
+DRIVE_CACHE_DIR = Path(os.environ["EC2026_110D_DRIVE_CACHE_DIR"]) if os.environ.get("EC2026_110D_DRIVE_CACHE_DIR") else None
+RESULTS_DIR = Path(os.environ.get("EC2026_110D_RESULTS_DIR", str(WORK_DIR)))
+def ensure_dirs() -> None:
+    """Create cache and results directories lazily on first I/O."""
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 
 _INPUT_MANIFEST: dict[str, dict[str, Any]] = {}
 
@@ -54,6 +58,7 @@ def record_input_file(
     accession: str = "",
     status: str = "PUBLIC_READY",
 ) -> dict[str, Any]:
+    ensure_dirs()
     _load_manifest_if_exists()
     rec = {
         "filename": filename,
@@ -80,7 +85,7 @@ def http_get_bytes(
     accept: str | None = None,
 ) -> tuple[int, bytes, dict[str, str]]:
     cmd = [
-        "curl", "-sSL", "--retry", str(retries), "--retry-delay", "1",
+        "curl", "-4", "-sSL", "--retry", str(retries), "--retry-delay", "1",
         "--max-time", str(timeout),
         "-A", USER_AGENT,
         "-w", "\n__HTTP_CODE__:%{http_code}",
@@ -118,14 +123,19 @@ def download_file(
 ) -> tuple[Path | None, dict[str, Any]]:
     """Download public file to CACHE_DIR via curl with HTML-masquerade check and SHA-256 recording."""
     dest = CACHE_DIR / dest_name
+    ensure_dirs()
     dest.parent.mkdir(parents=True, exist_ok=True)
+    if not dest.exists() and DRIVE_CACHE_DIR is not None:
+        mirror = DRIVE_CACHE_DIR / dest_name
+        if mirror.exists() and mirror.stat().st_size > 0:
+            shutil.copy2(mirror, dest)
     if dest.exists() and dest.stat().st_size > 0:
         rec = record_input_file(dest_name, dest, url, accession=accession, status="PUBLIC_READY")
         return dest, rec
 
     tmp = dest.with_suffix(dest.suffix + ".part")
     cmd = [
-        "curl", "-fsSL", "--retry", str(retries), "--retry-delay", "2",
+        "curl", "-4", "-fsSL", "--retry", str(retries), "--retry-delay", "2",
         "--max-time", str(timeout),
         "-A", USER_AGENT,
         "-o", str(tmp),
@@ -155,6 +165,14 @@ def download_file(
             "status": "HTML_MASQUERADE_REJECTED",
         }
     tmp.replace(dest)
+    if DRIVE_CACHE_DIR is not None:
+        try:
+            mirror = DRIVE_CACHE_DIR / dest_name
+            mirror.parent.mkdir(parents=True, exist_ok=True)
+            if not mirror.exists():
+                shutil.copy2(dest, mirror)
+        except Exception:
+            pass
     rec = record_input_file(dest_name, dest, url, accession=accession, status="PUBLIC_READY")
     return dest, rec
 

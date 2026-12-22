@@ -1,0 +1,202 @@
+{
+  "registry_version": "1.0.0",
+  "programme": "EC-2026",
+  "suite": "110D",
+  "revision": "110D-R2",
+  "governance_spec": "ENTER-SIS-4.4",
+  "frozen_date": "2026-12-20",
+  "modules": {
+    "M01": {
+      "name": "DNA damage and repair",
+      "primary_studies": ["110DvC", "110DvF"],
+      "genes": ["OGG1", "APEX1", "PARP1", "XRCC1", "BRCA1", "BRCA2", "RAD51", "ATM", "ATR", "TP53BP1", "NEIL1", "UNG"],
+      "expected_direction_als": "altered",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "frontal_cortex", "skeletal_muscle"]
+    },
+    "M02": {
+      "name": "Mitochondrial respiration (OXPHOS)",
+      "primary_studies": ["110DvA", "110DvB", "110DvC", "110DvH", "110DvJ"],
+      "genes": ["NDUFA2", "NDUFS1", "NDUFB8", "SDHA", "SDHB", "UQCRC2", "COX4I1", "COX5A", "ATP5F1A", "ATP5F1B"],
+      "expected_direction_als": "down",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "skeletal_muscle", "whole_blood"]
+    },
+    "M03": {
+      "name": "NAD+ maintenance and sirtuins",
+      "primary_studies": ["110DvA", "110DvB", "110DvC", "110DvE", "110DvJ"],
+      "genes": ["NAMPT", "NMNAT1", "NMNAT2", "NMNAT3", "SIRT1", "SIRT3", "SIRT5", "NAPRT", "NRK1", "NMRK1", "CD38"],
+      "expected_direction_als": "compensatory_up_or_context_dependent",
+      "min_coverage": 0.4,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "skeletal_muscle", "whole_blood"]
+    },
+    "M04": {
+      "name": "Mitochondrial RNA maintenance",
+      "primary_studies": ["110DvC", "110DvH"],
+      "genes": ["POLRMT", "TFAM", "TFB2M", "PNPT1", "SUPV3L1", "LRPPRC", "SLIRP", "MRPL12", "MRPS22", "TACO1"],
+      "expected_direction_als": "down",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "skeletal_muscle"]
+    },
+    "M05": {
+      "name": "Autophagy and lysosomal maintenance",
+      "primary_studies": ["110DvA", "110DvB", "110DvE", "110DvJ"],
+      "genes": ["TBK1", "OPTN", "SQSTM1", "ATG7", "VCP", "UBQLN2", "NBR1", "MAP1LC3B", "BECN1", "ULK1", "LAMP1", "LAMP2", "CTSD", "TFEB"],
+      "expected_direction_als": "dysregulated",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "skeletal_muscle", "whole_blood"]
+    },
+    "M06": {
+      "name": "Proteostasis and CCT/TRiC chaperonins",
+      "primary_studies": ["110DvC", "110DvH"],
+      "genes": ["TCP1", "CCT2", "CCT3", "CCT4", "CCT5", "CCT6A", "CCT7", "CCT8", "HSPA1A", "HSP90AA1", "HSPB1", "BAG3"],
+      "expected_direction_als": "altered",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "skeletal_muscle"]
+    },
+    "M07": {
+      "name": "Nuclear envelope",
+      "primary_studies": ["110DvC", "110DvH"],
+      "genes": ["LMNA", "LMNB1", "LMNB2", "EMD", "SUN1", "SUN2", "SYNE1", "SYNE2", "BANF1"],
+      "expected_direction_als": "altered",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "skeletal_muscle"]
+    },
+    "M08": {
+      "name": "Nuclear-pore transport",
+      "primary_studies": ["110DvC", "110DvF", "110DvH"],
+      "genes": ["NUP93", "NUP153", "NUP98", "NUP205", "NUP107", "NUP160", "RAN", "RANBP1", "RANGAP1", "XPO1", "KPNB1"],
+      "expected_direction_als": "down",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "skeletal_muscle"]
+    },
+    "M09": {
+      "name": "Calcium handling and SOCE",
+      "primary_studies": ["110DvH"],
+      "genes": ["SRL", "ATP2A1", "ATP2A2", "RYR1", "RYR2", "ORAI1", "STIM1", "STIM2", "CASQ1", "CASQ2", "TRDN"],
+      "expected_direction_als": "down",
+      "min_coverage": 0.4,
+      "valid_tissues": ["skeletal_muscle", "spinal_cord", "motor_cortex"]
+    },
+    "M10": {
+      "name": "Glutamatergic signaling",
+      "primary_studies": ["110DvA", "110DvB", "110DvG"],
+      "genes": ["SLC1A2", "SLC1A3", "GRIN1", "GRIN2A", "GRIN2B", "GRIN3B", "GRIA2", "GRM1", "GRM5", "GLUL"],
+      "expected_direction_als": "altered",
+      "min_coverage": 0.4,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "whole_blood"]
+    },
+    "M11": {
+      "name": "Complement and microglial reactivity",
+      "primary_studies": ["110DvA", "110DvB", "110DvD"],
+      "genes": ["C1QA", "C1QB", "C1QC", "C3", "C4A", "CX3CR1", "TYROBP", "TREM2", "AIF1", "HLA-B", "PROS1", "CD68"],
+      "expected_direction_als": "up",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "whole_blood"]
+    },
+    "M12": {
+      "name": "Growth and PI3K-AKT-mTOR nutrient signaling",
+      "primary_studies": ["110DvA", "110DvE", "110DvJ"],
+      "genes": ["PIK3CA", "AKT1", "AKT2", "MTOR", "RPTOR", "RICTOR", "RPS6KB1", "EIF4EBP1", "TSC1", "TSC2"],
+      "expected_direction_als": "up_or_opposing_ftd",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "skeletal_muscle", "whole_blood"]
+    },
+    "M13": {
+      "name": "PGC-1a mitochondrial biogenesis",
+      "primary_studies": ["110DvA", "110DvC", "110DvJ"],
+      "genes": ["PPARGC1A", "PPARGC1B", "NRF1", "NFE2L2", "TFAM", "ESRRA", "GABPA"],
+      "expected_direction_als": "down",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "skeletal_muscle"]
+    },
+    "M14": {
+      "name": "TDP-43-associated RNA processing",
+      "primary_studies": ["110DvC", "110DvF"],
+      "genes": ["TARDBP", "FUS", "STMN2", "UNC13A", "POLDIP3", "SORT1", "ELAVL3", "HNRNPA1", "HNRNPA2B1", "MATR3", "ATXN2"],
+      "expected_direction_als": "down",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "motor_neurons"]
+    },
+    "M15": {
+      "name": "Innate immune and dsRNA sensing",
+      "primary_studies": ["110DvF", "110DvG"],
+      "genes": ["OAS1", "OAS2", "OAS3", "RNASEL", "RTCB", "ADAR", "IFIH1", "DDX58", "ISG15", "MX1", "IFIT1", "STAT1", "IRF7"],
+      "expected_direction_als": "up",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "motor_neurons", "whole_blood"]
+    },
+    "M16": {
+      "name": "Vesicle trafficking and endocytosis",
+      "primary_studies": ["110DvA", "110DvC", "110DvE", "110DvG"],
+      "genes": ["ARF1", "ARF5", "ASAP1", "AP1G1", "AP2A1", "VAMP2", "SNAP25", "GOSR2", "VTI1A", "RAPGEF3", "PTPRN", "SYT1"],
+      "expected_direction_als": "altered",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "whole_blood"]
+    },
+    "M17": {
+      "name": "Protocadherins and cellular adhesion",
+      "primary_studies": ["110DvG", "110DvI"],
+      "genes": ["PCDHGA1", "PCDHGA2", "PCDHGA3", "PCDHGA4", "PCDHGA5", "PCDHGA6", "PCDHGA7", "PCDHGA8", "PCDHGA9", "PCDHGB1", "PCDHGC3"],
+      "expected_direction_als": "altered",
+      "min_coverage": 0.25,
+      "valid_tissues": ["whole_blood", "motor_cortex", "spinal_cord"]
+    },
+    "M18": {
+      "name": "Sarcosine and one-carbon metabolism",
+      "primary_studies": ["110DvG"],
+      "genes": ["GNMT", "SARDH", "SHMT1", "SHMT2", "DMGDH", "MTHFR", "MTR", "CBS", "BHMT"],
+      "expected_direction_als": "altered",
+      "min_coverage": 0.4,
+      "valid_tissues": ["whole_blood", "motor_cortex", "skeletal_muscle"]
+    },
+    "M19": {
+      "name": "Axonal and NMJ maintenance",
+      "primary_studies": ["110DvC", "110DvH"],
+      "genes": ["MUSK", "LRP4", "DOK7", "COLQ", "CHRNA1", "CHRNG", "SARM1", "NMNAT2", "STMN2", "NEFL", "NEFM", "NEFH"],
+      "expected_direction_als": "altered",
+      "min_coverage": 0.4,
+      "valid_tissues": ["skeletal_muscle", "spinal_cord", "motor_cortex"]
+    },
+    "M20": {
+      "name": "Cellular senescence and stress",
+      "primary_studies": ["110DvB", "110DvC", "110DvH"],
+      "genes": ["CDKN1A", "CDKN2A", "TP53", "GDF15", "ATF3", "ATF4", "DDIT3", "HSPA5", "XBP1", "ERN1"],
+      "expected_direction_als": "up",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "skeletal_muscle", "whole_blood"]
+    },
+    "M21": {
+      "name": "Polyamine and hypusination",
+      "primary_studies": ["110DvC", "110DvH"],
+      "genes": ["ODC1", "SRM", "SMS", "SAT1", "DHPS", "DOHH", "EIF5A", "EIF5A2", "AMD1"],
+      "expected_direction_als": "altered",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord", "skeletal_muscle"]
+    },
+    "M22": {
+      "name": "Synaptic maintenance",
+      "primary_studies": ["110DvA", "110DvC"],
+      "genes": ["SYP", "DLG4", "SYN1", "SNAP25", "VAMP2", "NRXN1", "NLGN1", "HOMER1", "SHANK3"],
+      "expected_direction_als": "down",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord"]
+    },
+    "M23": {
+      "name": "Myelin and oligodendrocyte maintenance",
+      "primary_studies": ["110DvA", "110DvB", "110DvC"],
+      "genes": ["MBP", "PLP1", "MOG", "MAG", "CNP", "OLIG1", "OLIG2", "SOX10", "MOBP"],
+      "expected_direction_als": "altered",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord"]
+    },
+    "M24": {
+      "name": "Astrocyte metabolic support",
+      "primary_studies": ["110DvA", "110DvB", "110DvC"],
+      "genes": ["AQP4", "GFAP", "ALDH1L1", "SLC1A2", "SLC1A3", "GLUL", "GJA1", "S100B", "VIM"],
+      "expected_direction_als": "up_reactivity_down_transport",
+      "min_coverage": 0.5,
+      "valid_tissues": ["motor_cortex", "spinal_cord"]
+    }
+  }
+}

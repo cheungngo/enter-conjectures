@@ -1,11 +1,11 @@
 {
   "study_id": "110DvG",
   "title": "Cross-Platform Blood Transcriptomics and Peripheral Epigenetic Triad Validation",
-  "generated_utc": "2026-12-20T19:36:58Z",
+  "generated_utc": "2026-12-22T06:58:13Z",
   "governance": {
     "programme": "EC-2026",
     "suite": "110D",
-    "revision": "110D-R2",
+    "revision": "110D-R3",
     "governance_spec": "ENTER-SIS-4.4",
     "PUBLIC_DATA_ONLY": true,
     "CONTROLLED_ACCESS_DATA": false,
@@ -25,7 +25,7 @@
   "datasets": [
     "GSE112676 (HT12_V3)",
     "GSE112680 (HT12_V4 + Mimics)",
-    "GSE239901 (450K metadata)"
+    "GSE239901 (Live Stage-2 450K DNAm)"
   ],
   "gse112676_counts": {
     "CON": 508,
@@ -37,6 +37,168 @@
     "MIM": 75
   },
   "gse239901_n_samples_verified": 122,
+  "gse239901_450k_dnam": {
+    "executed": true,
+    "n_samples_verified": 122,
+    "n_als_beta_cols": 61,
+    "n_ctrl_beta_cols": 61,
+    "n_cpgs_scanned_total": 410093,
+    "n_target_cpgs_tested": 1881,
+    "n_target_cpgs_bh_q_lt_005": 149,
+    "genome_wide_sample_lambda_gc": 1.4194,
+    "module_dnam_summary": [
+      {
+        "module_id": "M17",
+        "module_name": "Protocadherins and cellular adhesion",
+        "n_genes_mapped": 1,
+        "n_cpgs_tested": 8,
+        "mean_delta_beta": 0.00531,
+        "mean_hedges_g": 0.1005,
+        "n_cpgs_p_lt_005": 1,
+        "n_cpgs_bh_q_lt_005": 0,
+        "top_cpg": "cg22056102",
+        "top_gene": "PCDHGA1",
+        "top_delta_beta": 0.01667,
+        "top_p": 0.03972941581298123,
+        "top_bh_q": 0.2541871807626452
+      },
+      {
+        "module_id": "M18",
+        "module_name": "Sarcosine and one-carbon metabolism",
+        "n_genes_mapped": 9,
+        "n_cpgs_tested": 203,
+        "mean_delta_beta": -0.00355,
+        "mean_hedges_g": -0.0649,
+        "n_cpgs_p_lt_005": 29,
+        "n_cpgs_bh_q_lt_005": 7,
+        "top_cpg": "cg17514528",
+        "top_gene": "MTHFR",
+        "top_delta_beta": -0.05165,
+        "top_p": 5.06873043159547e-06,
+        "top_bh_q": 0.00043803655033583907
+      },
+      {
+        "module_id": "M10",
+        "module_name": "Glutamatergic signaling",
+        "n_genes_mapped": 10,
+        "n_cpgs_tested": 276,
+        "mean_delta_beta": -0.00278,
+        "mean_hedges_g": -0.0755,
+        "n_cpgs_p_lt_005": 28,
+        "n_cpgs_bh_q_lt_005": 9,
+        "top_cpg": "cg14851700",
+        "top_gene": "GLUL",
+        "top_delta_beta": -0.0494,
+        "top_p": 8.917666564748141e-06,
+        "top_bh_q": 0.000553570559639363
+      },
+      {
+        "module_id": "M16",
+        "module_name": "Vesicle trafficking and endocytosis",
+        "n_genes_mapped": 12,
+        "n_cpgs_tested": 287,
+        "mean_delta_beta": -0.00404,
+        "mean_hedges_g": -0.0849,
+        "n_cpgs_p_lt_005": 57,
+        "n_cpgs_bh_q_lt_005": 28,
+        "top_cpg": "cg27627524",
+        "top_gene": "ASAP1",
+        "top_delta_beta": -0.06687,
+        "top_p": 1.2599665236652447e-06,
+        "top_bh_q": 0.000281094686830282
+      },
+      {
+        "module_id": "M02",
+        "module_name": "Mitochondrial respiration (OXPHOS)",
+        "n_genes_mapped": 8,
+        "n_cpgs_tested": 99,
+        "mean_delta_beta": -0.00011,
+        "mean_hedges_g": -0.0028,
+        "n_cpgs_p_lt_005": 8,
+        "n_cpgs_bh_q_lt_005": 1,
+        "top_cpg": "cg03303025",
+        "top_gene": "COX4I1",
+        "top_delta_beta": 0.00505,
+        "top_p": 0.0006313028431135477,
+        "top_bh_q": 0.013194229421073147
+      },
+      {
+        "module_id": "M03",
+        "module_name": "NAD+ maintenance and sirtuins",
+        "n_genes_mapped": 8,
+        "n_cpgs_tested": 147,
+        "mean_delta_beta": -0.00024,
+        "mean_hedges_g": 0.006,
+        "n_cpgs_p_lt_005": 30,
+        "n_cpgs_bh_q_lt_005": 11,
+        "top_cpg": "cg21010566",
+        "top_gene": "NAMPT",
+        "top_delta_beta": 0.0087,
+        "top_p": 2.3319292662320066e-05,
+        "top_bh_q": 0.0010200834766935824
+      },
+      {
+        "module_id": "M05",
+        "module_name": "Autophagy and lysosomal maintenance",
+        "n_genes_mapped": 12,
+        "n_cpgs_tested": 288,
+        "mean_delta_beta": -0.0031,
+        "mean_hedges_g": -0.0558,
+        "n_cpgs_p_lt_005": 55,
+        "n_cpgs_bh_q_lt_005": 29,
+        "top_cpg": "cg23910787",
+        "top_gene": "SQSTM1",
+        "top_delta_beta": 0.00972,
+        "top_p": 2.726872147770298e-07,
+        "top_bh_q": 0.00010647787102527203
+      },
+      {
+        "module_id": "M11",
+        "module_name": "Complement and microglial reactivity",
+        "n_genes_mapped": 12,
+        "n_cpgs_tested": 123,
+        "mean_delta_beta": -0.00557,
+        "mean_hedges_g": -0.1332,
+        "n_cpgs_p_lt_005": 41,
+        "n_cpgs_bh_q_lt_005": 29,
+        "top_cpg": "cg24310395",
+        "top_gene": "CX3CR1",
+        "top_delta_beta": 0.05782,
+        "top_p": 1.9083192212327602e-07,
+        "top_bh_q": 0.00010647787102527203
+      },
+      {
+        "module_id": "M15",
+        "module_name": "Innate immune and dsRNA sensing",
+        "n_genes_mapped": 12,
+        "n_cpgs_tested": 152,
+        "mean_delta_beta": -0.00183,
+        "mean_hedges_g": -0.0602,
+        "n_cpgs_p_lt_005": 29,
+        "n_cpgs_bh_q_lt_005": 15,
+        "top_cpg": "cg05552874",
+        "top_gene": "IFIT1",
+        "top_delta_beta": -0.04419,
+        "top_p": 1.7004700113888902e-06,
+        "top_bh_q": 0.000281094686830282
+      },
+      {
+        "module_id": "M20",
+        "module_name": "Cellular senescence and stress",
+        "n_genes_mapped": 10,
+        "n_cpgs_tested": 181,
+        "mean_delta_beta": -0.00251,
+        "mean_hedges_g": -0.0446,
+        "n_cpgs_p_lt_005": 30,
+        "n_cpgs_bh_q_lt_005": 17,
+        "top_cpg": "cg21160472",
+        "top_gene": "ATF3",
+        "top_delta_beta": 0.03089,
+        "top_p": 2.1504120862375358e-08,
+        "top_bh_q": 4.0449251342128044e-05
+      }
+    ]
+  },
   "cross_platform_meta_results": [
     {
       "module_id": "M17",
@@ -357,21 +519,6 @@
   "bot_misses": [
     {
       "study_id": "110DvG",
-      "feature": "GSE239901_450K_CpG_reanalysis",
-      "estimate": null,
-      "p_value": null,
-      "q_value": null,
-      "status": "bot_MISS",
-      "sentinel": "bot_MISS[GSE239901_398MB_METHYLATION_MATRIX_STAGE2_DEFERRED]",
-      "imputed_as_zero": false,
-      "evidence_eligible": false,
-      "missing_policy": "STRICT",
-      "missing_reason": "source_unavailable",
-      "detail": "GSE239901_ALS_Matrix_Processed.txt.gz is 398 MB (Stage-2 toggle in Colab Pro); 122-donor metadata verified live; blood transcriptomic replication + mimic specificity executed across all 1,117 profiles in GSE112676 + GSE112680.",
-      "recorded_at_utc": "2026-12-20T19:36:58Z"
-    },
-    {
-      "study_id": "110DvG",
       "feature": "methylation_expression_mediation",
       "estimate": null,
       "p_value": null,
@@ -383,7 +530,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "GSE239901 (n=122) and GSE112676/GSE112680 (n=1,117) are unpaired cohorts; within-subject mediation is not estimable.",
-      "recorded_at_utc": "2026-12-20T19:36:58Z"
+      "recorded_at_utc": "2026-12-22T06:58:13Z"
     },
     {
       "study_id": "110DvG",
@@ -398,7 +545,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "Whole-blood expression may reflect leukocyte differentials or riluzole exposure.",
-      "recorded_at_utc": "2026-12-20T19:36:58Z"
+      "recorded_at_utc": "2026-12-22T06:58:13Z"
     }
   ],
   "evidence_axes": {

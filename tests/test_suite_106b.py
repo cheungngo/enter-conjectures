@@ -151,10 +151,10 @@ def test_08_cli_verify_and_summary() -> None:
 def test_09_grader_v216_106b_and_drift26() -> None:
     """Verify enter-conjectures-grader v2.16.0 grades all 25 Suite 106B studies, 48 hypotheses, and DRIFT-26."""
     grader_dir = REPO_ROOT / "results" / "grader"
-    df_s = pd.read_csv(grader_dir / "study_grades_913.csv")
+    df_s = pd.read_csv(grader_dir / "study_grades_1001.csv")
     df_c = pd.read_csv(grader_dir / "conjecture_hypothesis_grades_342.csv")
     df_d = pd.read_csv(grader_dir / "legacy_drift_audit.csv")
-    _check((df_s["suite"] == "106B").sum() == 25, "Expected 25 Suite 106B studies in study_grades_913.csv")
+    _check((df_s["suite"] == "106B").sum() == 25, "Expected 25 Suite 106B studies in study_grades_1001.csv")
     _check((df_c["suite"] == "106B").sum() == 48, "Expected 48 Suite 106B hypotheses in conjecture_hypothesis_grades_342.csv")
     _check("DRIFT-26" in set(df_d["issue_id"]), "Expected DRIFT-26 in legacy_drift_audit.csv")
 

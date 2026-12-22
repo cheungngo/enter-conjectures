@@ -153,6 +153,207 @@ def _load_series_matrix_expr(gz_path: Path, probe_map: dict[str, str]) -> tuple[
     return expr, hdr
 
 
+
+
+def _run_gse239901_450k_dnam(modules: dict[str, dict[str, Any]], dvg_mods: list[str]) -> dict[str, Any]:
+    """Execute live Stage-2 targeted 450K DNAm EWAS on GSE239901 (61 ALS vs 61 Control blood)."""
+    import csv as _csv
+    h239 = parse_geo_series_matrix_header(CACHE_DIR / "geo/GSE239901/GSE239901_series_matrix.txt.gz")
+    target_genes = {g for m in dvg_mods for g in modules[m]["genes"]} | {
+        "C9orf72", "TARDBP", "STMN2", "UNC13A", "SOD1", "TBK1", "NEFL", "FUS"
+    }
+    # Download GPL13534 450K CSV manifest
+    gpl_p, _ = download_file(
+        "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL13nnn/GPL13534/suppl/GPL13534_HumanMethylation450_15017482_v.1.1.csv.gz",
+        "gpl/GPL13534_HumanMethylation450_15017482_v.1.1.csv.gz",
+        accession="GPL13534",
+        timeout=240,
+    )
+    cpg_to_gene: dict[str, str] = {}
+    if gpl_p is not None:
+        with gzip.open(gpl_p, "rt", encoding="utf-8", errors="replace") as f:
+            in_assay = False
+            i_id, i_sym = 0, 21
+            reader = _csv.reader(f)
+            for row in reader:
+                if not row:
+                    continue
+                if row[0].strip() == "IlmnID":
+                    in_assay = True
+                    hdr = [c.strip().lower() for c in row]
+                    i_id = hdr.index("ilmnid")
+                    i_sym = hdr.index("ucsc_refgene_name") if "ucsc_refgene_name" in hdr else 21
+                    continue
+                if not in_assay:
+                    continue
+                if row[0].startswith("[Controls]"):
+                    break
+                if len(row) <= max(i_id, i_sym):
+                    continue
+                cid = row[i_id].strip()
+                raw_g = row[i_sym].strip()
+                if not raw_g:
+                    continue
+                gset = {x.strip() for x in raw_g.split(";") if x.strip()}
+                hits = gset & target_genes
+                if len(hits) == 1:
+                    cpg_to_gene[cid] = next(iter(hits))
+
+    mat_p, _ = download_file(
+        "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE239nnn/GSE239901/suppl/GSE239901_ALS_Matrix_Processed.txt.gz",
+        "geo/GSE239901/GSE239901_ALS_Matrix_Processed.txt.gz",
+        accession="GSE239901",
+        timeout=600,
+    )
+    if mat_p is None or not cpg_to_gene:
+        return {"executed": False, "n_samples_verified": h239["n_samples"], "reason": f"gpl_cpgs={len(cpg_to_gene)}_mat={mat_p is not None}"}
+
+    # Map sample column names (e.g. ALS_A022, ALS_CTR008, X2001) via series matrix metadata
+    sample_group: dict[str, str] = {}
+    for s in h239["samples"]:
+        ch = s["characteristics"]
+        dis_val = (ch.get("disease state") or ch.get("disease") or ch.get("diagnosis") or ch.get("group") or s["title"]).lower()
+        if "ctrl" in dis_val or "control" in dis_val or "healthy" in dis_val or "ctr" in dis_val:
+            grp = "CON"
+        elif "als" in dis_val or "patient" in dis_val:
+            grp = "ALS"
+        else:
+            grp = "OTHER"
+        # Register exact title, stripped title, X-prefixed numeric IDs, and characteristics
+        t = s["title"].strip()
+        sample_group[t] = grp
+        sample_group["X" + t] = grp
+        for tok in t.replace(",", " ").replace("-", "_").split():
+            sample_group[tok] = grp
+            sample_group["X" + tok] = grp
+        for k, v in ch.items():
+            vs = v.strip()
+            if vs and any(w in k for w in ("id", "sample", "subject", "code")):
+                sample_group[vs] = grp
+                sample_group["X" + vs] = grp
+
+    cpg_rows: list[dict[str, Any]] = []
+    all_pvals_bg: list[float] = []
+    n_cpgs_scanned = 0
+    als_idx: list[int] = []
+    con_idx: list[int] = []
+
+    with gzip.open(mat_p, "rt", encoding="utf-8", errors="replace") as f:
+        hdr_cols = [c.strip().strip('"') for c in f.readline().strip().split()]
+        for ci, col_name in enumerate(hdr_cols[1:], start=1):
+            cl = col_name.lower()
+            if "pval" in cl or "detection" in cl:
+                continue
+            grp = sample_group.get(col_name)
+            if grp is None and col_name.startswith("X"):
+                grp = sample_group.get(col_name[1:])
+            if grp is None:
+                if "ctr" in cl or "ctrl" in cl or "control" in cl:
+                    grp = "CON"
+                elif cl.startswith("als_"):
+                    grp = "ALS"
+            if grp == "ALS":
+                als_idx.append(ci)
+            elif grp == "CON":
+                con_idx.append(ci)
+
+        if len(als_idx) < 10 or len(con_idx) < 10:
+            return {
+                "executed": False,
+                "n_samples_verified": h239["n_samples"],
+                "reason": f"insufficient_matched_beta_cols_als{len(als_idx)}_con{len(con_idx)}",
+            }
+
+        max_ci = max(max(als_idx), max(con_idx))
+        for line in f:
+            parts = line.strip().split()
+            if len(parts) <= max_ci:
+                continue
+            cid = parts[0].strip('"')
+            n_cpgs_scanned += 1
+            in_target = cid in cpg_to_gene
+            if not in_target and (n_cpgs_scanned % 50 != 0):
+                continue
+            try:
+                va = np.array([float(parts[i]) for i in als_idx if parts[i] not in ("", "NA", "NaN", "null")], dtype=np.float64)
+                vc = np.array([float(parts[i]) for i in con_idx if parts[i] not in ("", "NA", "NaN", "null")], dtype=np.float64)
+            except Exception:
+                continue
+            va = va[np.isfinite(va)]
+            vc = vc[np.isfinite(vc)]
+            if len(va) < 10 or len(vc) < 10:
+                continue
+            t_res = stats.ttest_ind(va, vc, equal_var=False)
+            pv = float(t_res.pvalue) if math.isfinite(float(t_res.pvalue)) else 1.0
+            if not in_target:
+                all_pvals_bg.append(pv)
+                continue
+            hg = hedges_g_ci(va, vc)
+            cpg_rows.append(
+                {
+                    "cpg_id": cid,
+                    "gene": cpg_to_gene[cid],
+                    "n_als": len(va),
+                    "n_ctrl": len(vc),
+                    "mean_beta_als": round(float(np.mean(va)), 5),
+                    "mean_beta_ctrl": round(float(np.mean(vc)), 5),
+                    "delta_beta": round(float(np.mean(va) - np.mean(vc)), 5),
+                    "hedges_g": round(float(hg["hedges_g"]), 4),
+                    "welch_p": pv,
+                }
+            )
+
+    if cpg_rows:
+        qs_cpg = bh_fdr([r["welch_p"] for r in cpg_rows])
+        for r, q in zip(cpg_rows, qs_cpg):
+            r["bh_q"] = q
+    cpg_df = pd.DataFrame(cpg_rows)
+    cpg_df.to_csv(RESULTS_DIR / "tables" / "110DvG_GSE239901_450K_dnam_targeted.csv", index=False)
+
+    mod_dnam_rows = []
+    if not cpg_df.empty:
+        for mid in dvg_mods:
+            mgenes = set(modules[mid]["genes"])
+            sub = cpg_df[cpg_df["gene"].isin(mgenes)]
+            if sub.empty:
+                continue
+            top_row = sub.loc[sub["welch_p"].idxmin()]
+            mod_dnam_rows.append(
+                {
+                    "module_id": mid,
+                    "module_name": modules[mid]["name"],
+                    "n_genes_mapped": int(sub["gene"].nunique()),
+                    "n_cpgs_tested": len(sub),
+                    "mean_delta_beta": round(float(sub["delta_beta"].mean()), 5),
+                    "mean_hedges_g": round(float(sub["hedges_g"].mean()), 4),
+                    "n_cpgs_p_lt_005": int((sub["welch_p"] < 0.05).sum()),
+                    "n_cpgs_bh_q_lt_005": int((sub["bh_q"] < 0.05).sum()),
+                    "top_cpg": str(top_row["cpg_id"]),
+                    "top_gene": str(top_row["gene"]),
+                    "top_delta_beta": float(top_row["delta_beta"]),
+                    "top_p": float(top_row["welch_p"]),
+                    "top_bh_q": float(top_row["bh_q"]),
+                }
+            )
+    pd.DataFrame(mod_dnam_rows).to_csv(RESULTS_DIR / "tables" / "110DvG_GSE239901_450K_dnam_modules.csv", index=False)
+
+    lambda_gc = None
+    if len(all_pvals_bg) >= 100:
+        chi2_vals = stats.chi2.isf(np.clip(all_pvals_bg, 1e-300, 1.0), df=1)
+        lambda_gc = round(float(np.median(chi2_vals) / stats.chi2.ppf(0.5, df=1)), 4)
+
+    return {
+        "executed": True,
+        "n_samples_verified": h239["n_samples"],
+        "n_als_beta_cols": len(als_idx),
+        "n_ctrl_beta_cols": len(con_idx),
+        "n_cpgs_scanned_total": n_cpgs_scanned,
+        "n_target_cpgs_tested": len(cpg_rows),
+        "n_target_cpgs_bh_q_lt_005": int(sum(1 for r in cpg_rows if r.get("bh_q", 1.0) < 0.05)),
+        "genome_wide_sample_lambda_gc": lambda_gc,
+        "module_dnam_summary": mod_dnam_rows,
+    }
+
 def run_110dvg() -> dict[str, Any]:
     print("=== Running 110DvG: Cross-Platform Blood Transcriptomics, ALS Mimic Specificity & Zero-Leakage ML ===")
     modules = load_module_registry()
@@ -344,19 +545,23 @@ def run_110dvg() -> dict[str, Any]:
             }
         )
 
-    # Audit GSE239901 metadata (61 ALS, 61 ctrl)
-    h239 = parse_geo_series_matrix_header(CACHE_DIR / "geo/GSE239901/GSE239901_series_matrix.txt.gz")
+    # Live Stage-2 GSE239901 450K DNAm targeted EWAS (61 ALS vs 61 ctrl)
+    dnam_res = _run_gse239901_450k_dnam(modules, dvg_mods)
     pd.DataFrame(meta_rows).to_csv(RESULTS_DIR / "tables" / "110DvG_cross_platform_meta.csv", index=False)
     pd.DataFrame(mimic_rows).to_csv(RESULTS_DIR / "tables" / "110DvG_als_vs_mimics_specificity.csv", index=False)
 
-    bot_misses = [
-        make_bot_miss(
-            "110DvG",
-            "bot_MISS[GSE239901_398MB_METHYLATION_MATRIX_STAGE2_DEFERRED]",
-            "GSE239901_450K_CpG_reanalysis",
-            "GSE239901_ALS_Matrix_Processed.txt.gz is 398 MB (Stage-2 toggle in Colab Pro); 122-donor metadata verified live; blood transcriptomic replication + mimic specificity executed across all 1,117 profiles in GSE112676 + GSE112680.",
-            stage="acquisition",
-        ),
+    bot_misses = []
+    if not dnam_res.get("executed"):
+        bot_misses.append(
+            make_bot_miss(
+                "110DvG",
+                "bot_MISS[GSE239901_450K_DNAm_MATRIX_UNAVAILABLE]",
+                "GSE239901_450K_CpG_reanalysis",
+                f"GSE239901 450K DNAm live reanalysis unavailable: {dnam_res.get('reason')}",
+                stage="acquisition",
+            )
+        )
+    bot_misses.extend([
         make_bot_miss(
             "110DvG",
             "bot_MISS[UNPAIRED_EWAS_AND_EXPRESSION_COHORTS]",
@@ -371,17 +576,18 @@ def run_110dvg() -> dict[str, Any]:
             "Whole-blood expression may reflect leukocyte differentials or riluzole exposure.",
             stage="interpretation",
         ),
-    ]
+    ])
 
     summary = {
         "study_id": "110DvG",
         "title": "Cross-Platform Blood Transcriptomics and Peripheral Epigenetic Triad Validation",
         "generated_utc": utc_now_iso(),
         "governance": GOVERNANCE_CONTRACT,
-        "datasets": ["GSE112676 (HT12_V3)", "GSE112680 (HT12_V4 + Mimics)", "GSE239901 (450K metadata)"],
+        "datasets": ["GSE112676 (HT12_V3)", "GSE112680 (HT12_V4 + Mimics)", "GSE239901 (Live Stage-2 450K DNAm)"],
         "gse112676_counts": lab76.value_counts().to_dict(),
         "gse112680_counts": lab80.value_counts().to_dict(),
-        "gse239901_n_samples_verified": h239["n_samples"],
+        "gse239901_n_samples_verified": dnam_res.get("n_samples_verified", 122),
+        "gse239901_450k_dnam": dnam_res,
         "cross_platform_meta_results": meta_rows,
         "mimic_specificity_results": mimic_rows,
         "zero_leakage_ml_benchmark": ml_metrics,
@@ -571,8 +777,16 @@ def run_110dvh() -> dict[str, Any]:
             gtex_ref_rows.append(
                 {
                     "gene": g,
-                    "tpm_Muscle_Skeletal": float(gtex.at[g, "Muscle - Skeletal"]) if "Muscle - Skeletal" in gtex.columns else None,
-                    "tpm_Spinal_Cord": float(gtex.at[g, "Brain - Spinal cord (cervical c-1)"]) if "Brain - Spinal cord (cervical c-1)" in gtex.columns else None,
+                    "tpm_Muscle_Skeletal": (
+                        float(gtex.at[g, "Muscle_Skeletal"])
+                        if "Muscle_Skeletal" in gtex.columns
+                        else (float(gtex.at[g, "Muscle - Skeletal"]) if "Muscle - Skeletal" in gtex.columns else None)
+                    ),
+                    "tpm_Spinal_Cord": (
+                        float(gtex.at[g, "Brain_Spinal_cord_cervical_c-1"])
+                        if "Brain_Spinal_cord_cervical_c-1" in gtex.columns
+                        else (float(gtex.at[g, "Brain - Spinal cord (cervical c-1)"]) if "Brain - Spinal cord (cervical c-1)" in gtex.columns else None)
+                    ),
                 }
             )
 

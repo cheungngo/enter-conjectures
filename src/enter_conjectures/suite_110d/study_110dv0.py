@@ -67,8 +67,8 @@ EXTERNAL_RESOURCES = [
         "eQTL_Catalogue_R8",
         ["110DvD", "110DvE"],
         "EMBL-EBI eQTL Catalogue R8 FTP/REST",
-        "https://www.ebi.ac.uk/eqtl/api/v2/datasets?size=20",
-        "api",
+        "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/susie/QTS000015/",
+        "directory",
     ),
     (
         "GTEx_v10_Median_TPM",
@@ -87,8 +87,8 @@ EXTERNAL_RESOURCES = [
     (
         "ChEMBL_REST",
         ["110DvK"],
-        "ChEMBL REST API (TBK1 CHEMBL2189160)",
-        "https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2189160.json",
+        "ChEMBL REST API (TBK1 CHEMBL5408)",
+        "https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL5408.json",
         "api",
     ),
     (

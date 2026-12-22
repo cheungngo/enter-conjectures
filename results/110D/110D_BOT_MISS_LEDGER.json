@@ -1,7 +1,7 @@
 {
   "programme": "EC-2026",
   "suite": "110D",
-  "n_bot_misses": 25,
+  "n_bot_misses": 24,
   "bot_misses": [
     {
       "study_id": "110Dv0",
@@ -16,7 +16,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "Multi-GB raw single-nucleus count archives exceed Stage-1 Profile-1 VM budget; metadata/donor/modality reconciliation executed live and toggleable via ENABLE_STAGE2_HEAVY_ARCHIVES=True in Colab Pro.",
-      "recorded_at_utc": "2026-12-20T19:23:42Z"
+      "recorded_at_utc": "2026-12-22T06:50:05Z"
     },
     {
       "study_id": "110DvA",
@@ -31,7 +31,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "Live 110Dv0 FTP audit confirmed GSE174332/suppl/ returns HTTP 404 (no series-level snRNA-seq count matrix on GEO FTP; per-GSM/external archives require Stage-2). Donor reconciliation (66 GEO records) and GTEx v10 CNS baseline executed live.",
-      "recorded_at_utc": "2026-12-20T19:27:53Z"
+      "recorded_at_utc": "2026-12-22T06:50:06Z"
     },
     {
       "study_id": "110DvA",
@@ -46,7 +46,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "Postmortem motor cortex cannot establish longitudinal progression.",
-      "recorded_at_utc": "2026-12-20T19:27:53Z"
+      "recorded_at_utc": "2026-12-22T06:50:06Z"
     },
     {
       "study_id": "110DvA",
@@ -61,7 +61,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "Transcript abundance cannot establish PI3K-AKT-mTOR kinase phosphorylation or active synaptic pruning.",
-      "recorded_at_utc": "2026-12-20T19:27:53Z"
+      "recorded_at_utc": "2026-12-22T06:50:06Z"
     },
     {
       "study_id": "110DvB",
@@ -76,7 +76,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "Live 110Dv0 audit verified GSE219281_RAW.tar is 46 GB (exceeds Stage-1 budget; toggle ENABLE_STAGE2_HEAVY_ARCHIVES=True in Colab Pro). Full 255-record modality separation executed live; empirical C9orf72 vs sporadic ALS stress-reserve index evaluated in GSE153960 (110DvC bridge).",
-      "recorded_at_utc": "2026-12-20T19:27:53Z"
+      "recorded_at_utc": "2026-12-22T06:50:06Z"
     },
     {
       "study_id": "110DvB",
@@ -90,8 +90,8 @@
       "evidence_eligible": false,
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
-      "detail": "Public expression metadata do not contain GGGGCC repeat length or dipeptide repeat protein burden.",
-      "recorded_at_utc": "2026-12-20T19:27:53Z"
+      "detail": "Public expression metadata do not contain GGGGCC repeat length, dipeptide repeat protein burden, or GSE153960 per-donor C9orf72 carrier genotypes (bot_MISS[GSE153960_PUBLIC_METADATA_LACKS_C9ORF72_GENOTYPE]).",
+      "recorded_at_utc": "2026-12-22T06:50:06Z"
     },
     {
       "study_id": "110DvB",
@@ -106,7 +106,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "Cross-sectional Delta_SR = S_stress - S_reserve measures transcriptional imbalance, not dynamic collapse.",
-      "recorded_at_utc": "2026-12-20T19:27:53Z"
+      "recorded_at_utc": "2026-12-22T06:50:06Z"
     },
     {
       "study_id": "110DvC",
@@ -121,7 +121,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "GSE153960 RSEM matrix provides gene-level counts only; cryptic exon inclusion is tested separately in 110DvF DEXSeq exon-level data.",
-      "recorded_at_utc": "2026-12-20T19:28:07Z"
+      "recorded_at_utc": "2026-12-22T06:50:36Z"
     },
     {
       "study_id": "110DvC",
@@ -136,7 +136,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "GSE153960 and GSE124439 both include NYGC ALS Consortium donors; concordance is reported as dependent consortium check, not independent replication.",
-      "recorded_at_utc": "2026-12-20T19:28:07Z"
+      "recorded_at_utc": "2026-12-22T06:50:36Z"
     },
     {
       "study_id": "110DvD",
@@ -151,7 +151,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "MHC region (chr6:28-34 Mb) has complex long-range LD; single-causal-variant Wakefield ABF is flagged as provisional at HLA-B and C4A.",
-      "recorded_at_utc": "2026-12-20T19:32:32Z"
+      "recorded_at_utc": "2026-12-22T06:52:05Z"
     },
     {
       "study_id": "110DvD",
@@ -166,11 +166,11 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "Pairwise ALS-depression colocalization tests shared locus signal, not shared cellular mechanism.",
-      "recorded_at_utc": "2026-12-20T19:32:32Z"
+      "recorded_at_utc": "2026-12-22T06:52:05Z"
     },
     {
       "study_id": "110DvE",
-      "feature": "65_gene_tissue_pairs",
+      "feature": "115_gene_tissue_pairs",
       "estimate": null,
       "p_value": null,
       "q_value": null,
@@ -180,8 +180,8 @@
       "evidence_eligible": false,
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
-      "detail": "65/69 gene-tissue pairs lacked a SuSiE cis-eQTL credible-set instrument overlapping GCST90027164.",
-      "recorded_at_utc": "2026-12-20T19:32:33Z"
+      "detail": "115/138 gene-tissue pairs lacked a SuSiE cis-eQTL credible-set instrument overlapping GCST90027164.",
+      "recorded_at_utc": "2026-12-22T06:52:15Z"
     },
     {
       "study_id": "110DvF",
@@ -196,7 +196,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "RNA-seq expression cannot directly measure dsRNA cleavage or RTCB RNA religation.",
-      "recorded_at_utc": "2026-12-20T19:33:19Z"
+      "recorded_at_utc": "2026-12-22T06:52:19Z"
     },
     {
       "study_id": "110DvF",
@@ -211,22 +211,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "Standard gene-level count matrices exclude transposable element / ERV locus quantifications.",
-      "recorded_at_utc": "2026-12-20T19:33:19Z"
-    },
-    {
-      "study_id": "110DvG",
-      "feature": "GSE239901_450K_CpG_reanalysis",
-      "estimate": null,
-      "p_value": null,
-      "q_value": null,
-      "status": "bot_MISS",
-      "sentinel": "bot_MISS[GSE239901_398MB_METHYLATION_MATRIX_STAGE2_DEFERRED]",
-      "imputed_as_zero": false,
-      "evidence_eligible": false,
-      "missing_policy": "STRICT",
-      "missing_reason": "source_unavailable",
-      "detail": "GSE239901_ALS_Matrix_Processed.txt.gz is 398 MB (Stage-2 toggle in Colab Pro); 122-donor metadata verified live; blood transcriptomic replication + mimic specificity executed across all 1,117 profiles in GSE112676 + GSE112680.",
-      "recorded_at_utc": "2026-12-20T19:36:58Z"
+      "recorded_at_utc": "2026-12-22T06:52:19Z"
     },
     {
       "study_id": "110DvG",
@@ -241,7 +226,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "GSE239901 (n=122) and GSE112676/GSE112680 (n=1,117) are unpaired cohorts; within-subject mediation is not estimable.",
-      "recorded_at_utc": "2026-12-20T19:36:58Z"
+      "recorded_at_utc": "2026-12-22T06:58:13Z"
     },
     {
       "study_id": "110DvG",
@@ -256,7 +241,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "Whole-blood expression may reflect leukocyte differentials or riluzole exposure.",
-      "recorded_at_utc": "2026-12-20T19:36:58Z"
+      "recorded_at_utc": "2026-12-22T06:58:13Z"
     },
     {
       "study_id": "110DvH",
@@ -271,7 +256,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "30 panel genes absent or ambiguous on GPL201; never imputed as zero.",
-      "recorded_at_utc": "2026-12-20T19:36:58Z"
+      "recorded_at_utc": "2026-12-22T06:53:31Z"
     },
     {
       "study_id": "110DvI",
@@ -286,7 +271,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "Comparative conservation and lifespan scaling establish evolutionary plausibility only, not ALS clinical resistance.",
-      "recorded_at_utc": "2026-12-20T19:37:08Z"
+      "recorded_at_utc": "2026-12-22T06:53:50Z"
     },
     {
       "study_id": "110DvJ",
@@ -301,7 +286,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "Molecular signature reversal concordance cannot establish clinical efficacy in ALS patients.",
-      "recorded_at_utc": "2026-12-20T19:40:37Z"
+      "recorded_at_utc": "2026-12-22T06:54:37Z"
     },
     {
       "study_id": "110DvJ",
@@ -316,7 +301,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "GSE157988 (postmenopausal women with prediabetes) and GSE330098 (multi-tissue organ-chips) are non-ALS contexts.",
-      "recorded_at_utc": "2026-12-20T19:40:37Z"
+      "recorded_at_utc": "2026-12-22T06:54:37Z"
     },
     {
       "study_id": "110DvK",
@@ -331,7 +316,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "FAERS ROR/PRR reflect disproportional reporting, not causal incidence or indication-free risk.",
-      "recorded_at_utc": "2026-12-20T19:41:56Z"
+      "recorded_at_utc": "2026-12-22T06:55:50Z"
     },
     {
       "study_id": "110DvK",
@@ -346,7 +331,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "Trial registration and completion do not establish clinical efficacy.",
-      "recorded_at_utc": "2026-12-20T19:41:56Z"
+      "recorded_at_utc": "2026-12-22T06:55:50Z"
     },
     {
       "study_id": "110DvK",
@@ -361,7 +346,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "ChEMBL target binding/bioactivity does not prove beneficial clinical modulation in ALS.",
-      "recorded_at_utc": "2026-12-20T19:41:56Z"
+      "recorded_at_utc": "2026-12-22T06:55:50Z"
     },
     {
       "study_id": "110DvL",
@@ -375,8 +360,8 @@
       "evidence_eligible": false,
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
-      "detail": "Stage-2 multi-GB archives (GSE219281 46GB, GSE239901 398MB, GSE174332 per-GSM snRNA) deferred to Colab Pro ENABLE_STAGE2_HEAVY_ARCHIVES=True.",
-      "recorded_at_utc": "2026-12-20T19:44:34Z"
+      "detail": "Remaining Stage-2 multi-GB archives (GSE219281 46GB, GSE174332 per-GSM snRNA) deferred to Colab Pro; GSE239901 398MB 450K DNAm executed LIVE in 110D-R3.",
+      "recorded_at_utc": "2026-12-22T06:59:13Z"
     }
   ]
 }

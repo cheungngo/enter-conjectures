@@ -1,0 +1,52 @@
+{
+  "independence_groups": {
+    "TCGA_BRCA": {
+      "datasets": [
+        "brca_tcga_pan_can_atlas_2018"
+      ],
+      "independent": true
+    },
+    "METABRIC": {
+      "datasets": [
+        "brca_metabric"
+      ],
+      "independent": true
+    },
+    "SCAN_B": {
+      "datasets": [
+        "GSE96058",
+        "GSE202203"
+      ],
+      "independent_between_releases": false,
+      "note": "GSE96058 (n=3273 + 136 technical replicates) and GSE202203 (n=3207) share SCAN-B patients; never sum sample counts."
+    },
+    "ISPY2": {
+      "datasets": [
+        "GSE194040",
+        "GSE196093",
+        "GSE173839"
+      ],
+      "independent_between_releases": false,
+      "note": "GSE194040 (mRNA), GSE196093 (RPPA, n=736), and GSE173839 (Durva+Olap FFPE) belong to I-SPY2 platform."
+    },
+    "WU_2021": {
+      "datasets": [
+        "GSE176078",
+        "Zenodo_4739739"
+      ],
+      "note": "Shared primary tumor cohort across scRNA-seq and Visium."
+    },
+    "PAL_2021": {
+      "datasets": [
+        "GSE161529"
+      ],
+      "independent": true
+    },
+    "JANESICK_XENIUM": {
+      "datasets": [
+        "Zenodo_20120907"
+      ],
+      "note": "Single-specimen Xenium + Chromium reference; do not assume paired multi-donor replication."
+    }
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "suite_id": "107B",
+  "suite_revision": "107B-R2",
+  "arm_id": "107BvQ",
+  "enter_sis": "4.4",
+  "enter_core_version": "2.1.0",
+  "enter_coloc_version": "3.1.0",
+  "enter_cell_version": "0.1.0",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "generated_utc": "2026-12-22T04:11:28Z",
+  "status": "PASS",
+  "execution_grade": "A+",
+  "finding_grade": "A",
+  "dataset": "GSE232218",
+  "model": "Human_Brain_Organoid_NTD_Model_AICS0023_Day6",
+  "shroom3_ko_rnaseq_deposited": false,
+  "shroom3_ko_status": "bot_MISS[DIRECT_SHROOM3_KO_RNASEQ]",
+  "sample_groups": {
+    "Ctrl": 4,
+    "VPA_200uM": 4,
+    "VPA_400uM": 4,
+    "VPA_any": 8,
+    "CHIR99021_10uM": 3
+  },
+  "genes_mapped": 171,
+  "n_fdr_lt_005_VPA200": 0,
+  "n_fdr_lt_005_VPA400": 36,
+  "n_fdr_lt_005_VPA_all": 37,
+  "dose_200_vs_400_spearman_rho": 0.8825776566162885,
+  "dose_200_vs_400_spearman_p": 2.8277523023646646e-57,
+  "vpa400_vs_chir99021_spearman_rho": 0.2858987645932458,
+  "vpa400_vs_chir99021_spearman_p": 0.0001502712416550392,
+  "safety_module_enrichment_400uM": {
+    "SA1_Neural_Tube": {
+      "n_genes": 5,
+      "mean_effect": -0.41996287879966443,
+      "mean_abs_effect": 1.0547495345515738,
+      "mwu_p_abs_greater": 0.49467117949752526
+    },
+    "SA2_Dev_Patterning": {
+      "n_genes": 5,
+      "mean_effect": -0.1538656144953531,
+      "mean_abs_effect": 0.3998157992558914,
+      "mwu_p_abs_greater": 0.9516281929462803
+    },
+    "SA3_Folate_OneCarbon": {
+      "n_genes": 5,
+      "mean_effect": 0.4107010468117661,
+      "mean_abs_effect": 0.8325014515599545,
+      "mwu_p_abs_greater": 0.7231398045941396
+    },
+    "SA4_Neural_Crest": {
+      "n_genes": 4,
+      "mean_effect": 0.4131208614714016,
+      "mean_abs_effect": 0.5548125843709943,
+      "mwu_p_abs_greater": 0.8967134023942567
+    },
+    "SA5_Senescence_Arrest": {
+      "n_genes": 6,
+      "mean_effect": 2.508945327945245,
+      "mean_abs_effect": 3.7219689003441783,
+      "mwu_p_abs_greater": 0.05034185571768239
+    },
+    "SB1_Ovarian_Steroidogenesis": {
+      "n_genes": 4,
+      "mean_effect": -0.08969575109772246,
+      "mean_abs_effect": 0.21774197985295032,
+      "mwu_p_abs_greater": 0.9865035932669977
+    },
+    "SB2_Gonadotropin_Reg": {
+      "n_genes": 4,
+      "mean_effect": 0.047794994139209124,
+      "mean_abs_effect": 0.5281049997677987,
+      "mwu_p_abs_greater": 0.8561891986986219
+    },
+    "SB3_Androgen_Metabolic": {
+      "n_genes": 5,
+      "mean_effect": -0.6242980382679315,
+      "mean_abs_effect": 3.186067390633513,
+      "mwu_p_abs_greater": 0.4556833817283004
+    },
+    "SC1_Mito_Toxicity": {
+      "n_genes": 4,
+      "mean_effect": 0.40130518597022447,
+      "mean_abs_effect": 1.9693152796441835,
+      "mwu_p_abs_greater": 0.23456993590844444
+    },
+    "SC2_Hepatic_Ammonia": {
+      "n_genes": 4,
+      "mean_effect": 2.0089917155980395,
+      "mean_abs_effect": 2.0185017821193214,
+      "mwu_p_abs_greater": 0.33202530092592786
+    }
+  },
+  "therapeutic_module_enrichment_400uM": {
+    "N1A_GABA_Metabolism": {
+      "n_genes": 5,
+      "mean_effect": 1.8472346248213534,
+      "mean_abs_effect": 2.2109264614469786,
+      "mwu_p_abs_greater": 0.09154115517599576
+    },
+    "N1B_Tonic_Inhibition": {
+      "n_genes": 5,
+      "mean_effect": 3.0224628585537507,
+      "mean_abs_effect": 3.0224628585537507,
+      "mwu_p_abs_greater": 0.007808266850222017
+    },
+    "N1C_Chloride_Homeostasis": {
+      "n_genes": 6,
+      "mean_effect": 0.2612382035662936,
+      "mean_abs_effect": 0.9451580001389931,
+      "mwu_p_abs_greater": 0.7161702625344517
+    },
+    "N1D_Neurosteroid_Synth": {
+      "n_genes": 6,
+      "mean_effect": 3.590717121539161,
+      "mean_abs_effect": 3.590717121539161,
+      "mwu_p_abs_greater": 0.11910302306413412
+    },
+    "N2A_Sodium_Excitability": {
+      "n_genes": 4,
+      "mean_effect": 1.4663261962074894,
+      "mean_abs_effect": 1.577273344601417,
+      "mwu_p_abs_greater": 0.5258729980946744
+    },
+    "N2B_Calcium_Excitability": {
+      "n_genes": 4,
+      "mean_effect": 0.8823984173519412,
+      "mean_abs_effect": 1.0779581591489085,
+      "mwu_p_abs_greater": 0.40724535274180407
+    },
+    "N2C_Potassium_Stabilization": {
+      "n_genes": 4,
+      "mean_effect": 3.3314981128281547,
+      "mean_abs_effect": 3.3314981128281547,
+      "mwu_p_abs_greater": 0.06646163345406343
+    },
+    "N3A_Inflamm_Prostaglandin": {
+      "n_genes": 5,
+      "mean_effect": 0.9092471492022198,
+      "mean_abs_effect": 0.9092471492022198,
+      "mwu_p_abs_greater": 0.733480800204573
+    },
+    "N3B_Glial_Buffering": {
+      "n_genes": 5,
+      "mean_effect": 0.5658740581602201,
+      "mean_abs_effect": 1.0380973096415171,
+      "mwu_p_abs_greater": 0.7018948700659676
+    },
+    "N4_HDAC_Chromatin": {
+      "n_genes": 6,
+      "mean_effect": 1.5211892793915922,
+      "mean_abs_effect": 1.9715555158905538,
+      "mwu_p_abs_greater": 0.727054089789279
+    },
+    "N5A_Circadian_Timing": {
+      "n_genes": 8,
+      "mean_effect": -0.20798395236304146,
+      "mean_abs_effect": 1.3143635316987576,
+      "mwu_p_abs_greater": 0.5208788034784194
+    },
+    "N5B_Melatonin_Stress": {
+      "n_genes": 5,
+      "mean_effect": 3.1185798581960245,
+      "mean_abs_effect": 3.1185798581960245,
+      "mwu_p_abs_greater": 0.05349527334241357
+    },
+    "N5C_Hormone_Sensitivity": {
+      "n_genes": 5,
+      "mean_effect": 0.5038587200886198,
+      "mean_abs_effect": 0.6392814965443092,
+      "mwu_p_abs_greater": 0.884492169538766
+    }
+  },
+  "key_ntd_genes": [
+    {
+      "gene": "ABAT",
+      "g_VPA200_vs_Ctrl": 1.394722521326054,
+      "p_VPA200": 0.07322795242243867,
+      "g_VPA400_vs_Ctrl": 3.036581974927656,
+      "p_VPA400": 0.005590182380426843,
+      "g_VPA_all_vs_Ctrl": 1.9781899457709062,
+      "p_VPA_all": 0.014928782896666297,
+      "g_CHIR_vs_Ctrl": -0.6581136667753261,
+      "p_CHIR": 0.3388634035413035,
+      "dose_monotone_400_gt_200": true,
+      "q_VPA200": 0.644804799662241,
+      "q_VPA400": 0.02987253709540594,
+      "q_VPA_all": 0.06226394817877894
+    },
+    {
+      "gene": "CDKN1A",
+      "g_VPA200_vs_Ctrl": 0.5100564670310268,
+      "p_VPA200": 0.43956517880491003,
+      "g_VPA400_vs_Ctrl": 1.6062522580683034,
+      "p_VPA400": 0.04313268168073207,
+      "g_VPA_all_vs_Ctrl": 1.0057085990938799,
+      "p_VPA_all": 0.11528459991254589,
+      "g_CHIR_vs_Ctrl": 1.0747218393643863,
+      "p_CHIR": 0.20039159394832085,
+      "dose_monotone_400_gt_200": true,
+      "q_VPA200": 0.8528806802013384,
+      "q_VPA400": 0.13410342849827606,
+      "q_VPA_all": 0.30328717823146684
+    },
+    {
+      "gene": "CYP17A1",
+      "g_VPA200_vs_Ctrl": 0.0,
+      "p_VPA200": 1.0,
+      "g_VPA400_vs_Ctrl": 0.0,
+      "p_VPA400": 1.0,
+      "g_VPA_all_vs_Ctrl": 0.0,
+      "p_VPA_all": 1.0,
+      "g_CHIR_vs_Ctrl": 1.3435013318590294,
+      "p_CHIR": 0.22262976328072512,
+      "dose_monotone_400_gt_200": false,
+      "q_VPA200": 1.0,
+      "q_VPA400": 1.0,
+      "q_VPA_all": 1.0
+    },
+    {
+      "gene": "HDAC1",
+      "g_VPA200_vs_Ctrl": 2.2912547448161806,
+      "p_VPA200": 0.026085018984945346,
+      "g_VPA400_vs_Ctrl": 9.618993323890379,
+      "p_VPA400": 6.197592012396817e-06,
+      "g_VPA_all_vs_Ctrl": 2.7157280250854674,
+      "p_VPA_all": 0.0001155346135883281,
+      "g_CHIR_vs_Ctrl": -1.542921730276878,
+      "p_CHIR": 0.17645507058839588,
+      "dose_monotone_400_gt_200": true,
+      "q_VPA200": 0.41536261275785014,
+      "q_VPA400": 0.0005298941170599279,
+      "q_VPA_all": 0.014823762896240017
+    },
+    {
+      "gene": "HDAC2",
+      "g_VPA200_vs_Ctrl": 0.25603013666622787,
+      "p_VPA200": 0.6916073019961878,
+      "g_VPA400_vs_Ctrl": 0.10349863493849165,
+      "p_VPA400": 0.8718698598800997,
+      "g_VPA_all_vs_Ctrl": 0.1987591946509794,
+      "p_VPA_all": 0.7416991902850256,
+      "g_CHIR_vs_Ctrl": -0.08508707864703592,
+      "p_CHIR": 0.9106240961722757,
+      "dose_monotone_400_gt_200": false,
+      "q_VPA200": 0.9461187891307848,
+      "q_VPA400": 0.9905663569660383,
+      "q_VPA_all": 0.9190620401357925
+    },
+    {
+      "gene": "HDAC4",
+      "g_VPA200_vs_Ctrl": 0.002378600917224287,
+      "p_VPA200": 0.9970462378438036,
+      "g_VPA400_vs_Ctrl": -0.4038900274283213,
+      "p_VPA400": 0.5370202883389074,
+      "g_VPA_all_vs_Ctrl": -0.24148769410144677,
+      "p_VPA_all": 0.6812047637249943,
+      "g_CHIR_vs_Ctrl": -0.4129439850053635,
+      "p_CHIR": 0.6253642100780131,
+      "dose_monotone_400_gt_200": false,
+      "q_VPA200": 1.0,
+      "q_VPA400": 0.7916419767754582,
+      "q_VPA_all": 0.8758346962178497
+    },
+    {
+      "gene": "HOXA1",
+      "g_VPA200_vs_Ctrl": 0.0,
+      "p_VPA200": 1.0,
+      "g_VPA400_vs_Ctrl": 0.6148754619013457,
+      "p_VPA400": 0.39100221895577053,
+      "g_VPA_all_vs_Ctrl": 0.3900711944900846,
+      "p_VPA_all": 0.3506166628202075,
+      "g_CHIR_vs_Ctrl": 0.0,
+      "p_CHIR": 1.0,
+      "dose_monotone_400_gt_200": false,
+      "q_VPA200": 1.0,
+      "q_VPA400": 0.6367750422993977,
+      "q_VPA_all": 0.5820917411869464
+    },
+    {
+      "gene": "HOXB1",
+      "g_VPA200_vs_Ctrl": 0.0,
+      "p_VPA200": 1.0,
+      "g_VPA400_vs_Ctrl": 0.0,
+      "p_VPA400": 1.0,
+      "g_VPA_all_vs_Ctrl": 0.0,
+      "p_VPA_all": 1.0,
+      "g_CHIR_vs_Ctrl": 1.1530352098278764,
+      "p_CHIR": 0.27241240058985666,
+      "dose_monotone_400_gt_200": false,
+      "q_VPA200": 1.0,
+      "q_VPA400": 1.0,
+      "q_VPA_all": 1.0
+    },
+    {
+      "gene": "PAX3",
+      "g_VPA200_vs_Ctrl": 0.19626640876805362,
+      "p_VPA200": 0.7605953086873352,
+      "g_VPA400_vs_Ctrl": 0.3749195406361809,
+      "p_VPA400": 0.5645719632758142,
+      "g_VPA_all_vs_Ctrl": 0.3251581000274184,
+      "p_VPA_all": 0.6129217277098435,
+      "g_CHIR_vs_Ctrl": 1.2145593562562824,
+      "p_CHIR": 0.22893029464695122,
+      "dose_monotone_400_gt_200": true,
+      "q_VPA200": 0.9759375880539319,
+      "q_VPA400": 0.8112756783207077,
+      "q_VPA_all": 0.8252725625069547
+    },
+    {
+      "gene": "SHROOM3",
+      "g_VPA200_vs_Ctrl": -1.6100526431124123,
+      "p_VPA200": 0.043489827498380734,
+      "g_VPA400_vs_Ctrl": -2.2724791285747044,
+      "p_VPA400": 0.020480783438371248,
+      "g_VPA_all_vs_Ctrl": -1.6557348147989144,
+      "p_VPA_all": 0.0038788811556054376,
+      "g_CHIR_vs_Ctrl": -4.394974192596086,
+      "p_CHIR": 0.016384670988734532,
+      "dose_monotone_400_gt_200": true,
+      "q_VPA200": 0.5720585001710081,
+      "q_VPA400": 0.07959577199912461,
+      "q_VPA_all": 0.025655233809093434
+    },
+    {
+      "gene": "SLC12A5",
+      "g_VPA200_vs_Ctrl": 0.6459352077030996,
+      "p_VPA200": 0.3395155423692487,
+      "g_VPA400_vs_Ctrl": 0.7461973965040709,
+      "p_VPA400": 0.2759505780979059,
+      "g_VPA_all_vs_Ctrl": 0.8302597811387223,
+      "p_VPA_all": 0.2757555734435453,
+      "g_CHIR_vs_Ctrl": 0.17868002853200288,
+      "p_CHIR": 0.7651390676660244,
+      "dose_monotone_400_gt_200": true,
+      "q_VPA200": 0.8294446479806586,
+      "q_VPA400": 0.5185444929092518,
+      "q_VPA_all": 0.5358432165777982
+    },
+    {
+      "gene": "SOX2",
+      "g_VPA200_vs_Ctrl": -0.014553838479287956,
+      "p_VPA200": 0.981894708637008,
+      "g_VPA400_vs_Ctrl": -0.2567747287712649,
+      "p_VPA400": 0.6912883673134059,
+      "g_VPA_all_vs_Ctrl": -0.14941943393500923,
+      "p_VPA_all": 0.792687055792686,
+      "g_CHIR_vs_Ctrl": -2.439792436084907,
+      "p_CHIR": 0.06097144250013862,
+      "dose_monotone_400_gt_200": true,
+      "q_VPA200": 1.0,
+      "q_VPA400": 0.8601502390810857,
+      "q_VPA_all": 0.9347504472228565
+    },
+    {
+      "gene": "VANGL1",
+      "g_VPA200_vs_Ctrl": 0.7523107479344084,
+      "p_VPA200": 0.2677719255137777,
+      "g_VPA400_vs_Ctrl": 1.212047098743593,
+      "p_VPA400": 0.09934460153915592,
+      "g_VPA_all_vs_Ctrl": 1.1001457879030592,
+      "p_VPA_all": 0.13330833877495554,
+      "g_CHIR_vs_Ctrl": -0.4044419074077908,
+      "p_CHIR": 0.5954839999204598,
+      "dose_monotone_400_gt_200": true,
+      "q_VPA200": 0.7385322461750966,
+      "q_VPA400": 0.2573928312605403,
+      "q_VPA_all": 0.3122702182262657
+    },
+    {
+      "gene": "VANGL2",
+      "g_VPA200_vs_Ctrl": -0.2931819636420087,
+      "p_VPA200": 0.6504084291315193,
+      "g_VPA400_vs_Ctrl": -1.1105090689253425,
+      "p_VPA400": 0.12094710574794823,
+      "g_VPA_all_vs_Ctrl": -0.712486979646726,
+      "p_VPA_all": 0.23793123425524915,
+      "g_CHIR_vs_Ctrl": -0.5093842091529037,
+      "p_CHIR": 0.5107846641083147,
+      "dose_monotone_400_gt_200": true,
+      "q_VPA200": 0.9210950246547193,
+      "q_VPA400": 0.29129514201266404,
+      "q_VPA_all": 0.47866165950173656
+    }
+  ]
+}

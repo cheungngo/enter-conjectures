@@ -179,9 +179,9 @@ def test_082a_cli_verify_and_summary() -> None:
 
 def test_082a_grader_v220_and_drift_30() -> None:
     from enter_conjectures_grader import __version__ as gver, audit_legacy_drift, extract_all_studies
-    _check(gver == "2.33.0", f"Expected grader v2.20.0, got {gver}")
+    _check(gver == "2.40.0", f"Expected grader v2.20.0, got {gver}")
     studies = extract_all_studies(REPO)
-    _check(len(studies) == 913, f"Expected 913 studies, got {len(studies)}")
+    _check(len(studies) == 1001, f"Expected 1001 studies, got {len(studies)}")
     s_082a = [s for s in studies if s.suite == "082A"]
     _check(len(s_082a) == 6, f"Expected 6 Suite 082A studies, got {len(s_082a)}")
     _check(all(s.has_live_data and s.has_sha256_manifest for s in s_082a), "All 6 082A arms must have live data & SHA-256 manifest")

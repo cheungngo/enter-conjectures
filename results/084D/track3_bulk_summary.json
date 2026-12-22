@@ -1,0 +1,67 @@
+{
+  "084DvL": {
+    "study_id": "084DvL",
+    "title": "Tri-Cohort Replication of 24-Module Architecture (TCGA + METABRIC + SCAN-B)",
+    "status": "COMPLETED",
+    "execution_grade": "A+",
+    "finding_grade": "A",
+    "total_primary_tumors": 6335,
+    "n_scanb_technical_replicates": 136,
+    "mean_technical_replicate_r": 0.9355469218076435,
+    "n_3cohort_concordant_modules": 22,
+    "m20_pooled_d_bl": 1.5094509603263475,
+    "m20_pooled_d_nopam50": 1.5094509603263475,
+    "m20_scanb_beta_prolif_adj": 0.24277020660370727,
+    "m21_pooled_d_bl": 0.4879842848890262,
+    "m21_scanb_beta_prolif_adj": -0.016452569539653246
+  },
+  "084DvM": {
+    "study_id": "084DvM",
+    "title": "OXPHOS-Adjusted NAD+ & Sirtuin (M02) 7-Model Nested Divergence Audit",
+    "status": "COMPLETED",
+    "execution_grade": "A+",
+    "finding_grade": "B",
+    "m02_beta_oxphos_only": {
+      "TCGA": -0.08966826059041294,
+      "METABRIC": 0.13858390864212,
+      "SCANB": -0.16396373387964175
+    },
+    "m02_beta_full_purity_oxphos_prolif": {
+      "TCGA": 0.07709073544628997,
+      "METABRIC": 0.08032274444705258,
+      "SCANB": -0.06566076315040198
+    },
+    "scanb_aligns_with_tcga_after_full_adj": false
+  },
+  "084DvN": {
+    "study_id": "084DvN",
+    "title": "Age-at-Diagnosis Interaction & Onset-Polarity Audit (<=45 vs >=65)",
+    "status": "COMPLETED",
+    "execution_grade": "A+",
+    "finding_grade": "B",
+    "n_fdr_age_x_basal_interactions": 5,
+    "n_modules_with_ge2_cohort_age_flip": 1,
+    "top_interaction_module": "M12"
+  },
+  "084DvO": {
+    "study_id": "084DvO",
+    "title": "Variance-vs-Mean Dispersion & Tumor-Purity Deconfounding Across 24 Modules",
+    "status": "COMPLETED",
+    "execution_grade": "A+",
+    "finding_grade": "B",
+    "n_modules_higher_basal_variance_all3": 19,
+    "m20_mean_log2_var_ratio": 1.1144042371741103,
+    "m20_scanb_purity_rho": 0.41050535144403283
+  },
+  "084DvP": {
+    "study_id": "084DvP",
+    "title": "Somatic CNA (CCT3 1q22) & DNA Methylation Control of Maintenance Anchors",
+    "status": "COMPLETED",
+    "execution_grade": "A+",
+    "finding_grade": "A",
+    "cct3_tcga_cna_expr_rho": 0.46910175673442334,
+    "cct3_metabric_cna_expr_rho": 0.4240651269401354,
+    "atp2a2_tcga_cna_expr_rho": 0.3496354665244079,
+    "atp2a2_tcga_meth_expr_rho": 0.07287839824788167
+  }
+}

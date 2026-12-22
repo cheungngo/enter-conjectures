@@ -1,0 +1,45 @@
+{
+  "084DvAE": {
+    "study_id": "084DvAE",
+    "title": "DepMap 24Q4 x PRISM 24Q2 Direct-Compound Breast Cancer Sensitivity & Cytotoxicity Control",
+    "status": "COMPLETED",
+    "grade_execution": "A+",
+    "grade_biological": "A",
+    "n_prism_compounds_screened": 6790,
+    "n_prism_breast_models": 33,
+    "n_candidates_with_P1_direct_data": 21,
+    "n_broad_cytotoxic_flagged": 4,
+    "n_m20_fdr05_compounds": 0,
+    "n_m21_fdr05_compounds": 0
+  },
+  "084DvAF": {
+    "study_id": "084DvAF",
+    "title": "Independent GDSC & Secondary Dose-Response Validation Audit",
+    "status": "COMPLETED_WITH_TYPED_MISSINGNESS",
+    "grade_execution": "B+",
+    "grade_biological": "bot_MISS[GDSC2_DOSE_RESPONSE_BULK_EXCEL_NOT_STAGED]",
+    "prism_primary_p1_compounds": 21,
+    "note": "PRISM 24Q2 direct P1 viability is completed in 084DvAE; independent Sanger GDSC2 bulk IC50 Excel download requires interactive portal session and is explicitly recorded as typed bot_MISS rather than extrapolated."
+  },
+  "084DvAG": {
+    "study_id": "084DvAG",
+    "title": "ChEMBL Biochemical Target Potency & Perturbation Separation Atlas (P2 Class)",
+    "status": "COMPLETED",
+    "grade_execution": "A+",
+    "grade_biological": "A",
+    "n_compounds_queried": 26,
+    "n_mapped_to_chembl": 26,
+    "n_with_p2_pchembl_potency": 23,
+    "median_max_pchembl": 9.22,
+    "lincs_perturbation_status": "bot_MISS[LINCS_L1000_GCTX_NOT_STAGED_SEPARATED_FROM_P2_POTENCY]"
+  },
+  "084DvAH": {
+    "study_id": "084DvAH",
+    "title": "Directly Measured Combination Rescue & Dilution Quarantine (NCI ALMANAC)",
+    "status": "COMPLETED_WITH_TYPED_MISSINGNESS",
+    "grade_execution": "A-",
+    "grade_biological": "bot_MISS[NCI_ALMANAC_COMBINATION_MATRIX_NOT_STAGED]",
+    "h18_combination_quarantine_enforced": true,
+    "verdict": "Strict ENTER-SIS 4.4 combination quarantine enforced: no monotherapy PRISM or ChEMBL scores were extrapolated into synthetic synergy claims. Measured NCI ALMANAC pairwise ComboScores are explicitly recorded as typed bot_MISS."
+  }
+}

@@ -1,0 +1,643 @@
+{
+  "arm": "102BvC",
+  "citicoline_dual_axis_audit": {
+    "Full_CDP_Axis_8g_delta": 0.00468810357506555,
+    "Kennedy_Only_4g_delta": 0.0007838236311050739
+  },
+  "cyp2d6i_network_swap": [
+    {
+      "CYP2D6i": "paroxetine",
+      "delta_no_pk": 0.01127116088071034,
+      "delta_with_pk": 0.049040971537172795,
+      "full_stack_cov": 0.8612101416276317,
+      "n_binding_targets": 15,
+      "solo_cov_4dis": 0.6932031700587186
+    },
+    {
+      "CYP2D6i": "duloxetine",
+      "delta_no_pk": 0.012800466199310745,
+      "delta_with_pk": 0.0505702768557732,
+      "full_stack_cov": 0.8627394469462321,
+      "n_binding_targets": 10,
+      "solo_cov_4dis": 0.6420710309068299
+    },
+    {
+      "CYP2D6i": "fluoxetine",
+      "delta_no_pk": 0.0011294708559250743,
+      "delta_with_pk": 0.03889928151238753,
+      "full_stack_cov": 0.8510684516028464,
+      "n_binding_targets": 16,
+      "solo_cov_4dis": 0.6254740155180446
+    },
+    {
+      "CYP2D6i": "quinidine",
+      "delta_no_pk": 0.0,
+      "delta_with_pk": 0.037769810656462455,
+      "full_stack_cov": 0.8499389807469213,
+      "n_binding_targets": 7,
+      "solo_cov_4dis": 0.43473748674128593
+    },
+    {
+      "CYP2D6i": "bupropion",
+      "delta_no_pk": 0.0,
+      "delta_with_pk": 0.037769810656462455,
+      "full_stack_cov": 0.8499389807469213,
+      "n_binding_targets": 7,
+      "solo_cov_4dis": 0.4134542563391416
+    }
+  ],
+  "enter_m2_m7_m8_audit": {
+    "cutoff_sensitive": false,
+    "hub_flag": "POLYGENIC_PASS",
+    "max_block_laplacian_op_norm": 2.0000000000000013,
+    "n_paving_blocks": 4,
+    "polygenic_pass": true,
+    "rvw_700_vs_400": 0.11111111111111106,
+    "spearman_rho_700_vs_400": 0.8531468531468532,
+    "wpm_eta_1": 0.190124932086467
+  },
+  "fda_phase4_top10": [
+    {
+      "cov_BIP": 0.7203969900709581,
+      "cov_MDD": 0.6771551641959879,
+      "cov_OCD": 0.7491141305100742,
+      "cov_SCZ": 0.6390300064879998,
+      "drug_name": "KETAMINE",
+      "mean_cov_4dis": 0.6964240728162551,
+      "n_anchor_hits": 6,
+      "n_total_targets": 8,
+      "parent_chembl_id": "CHEMBL742",
+      "targets_hit": "CACNA1C, GRIN1, GRIN2A, GRIN2B, GRIN2C, GRIN2D"
+    },
+    {
+      "cov_BIP": 0.6940307959902285,
+      "cov_MDD": 0.6987662076650384,
+      "cov_OCD": 0.701064151353139,
+      "cov_SCZ": 0.6757038999724296,
+      "drug_name": "ROFLUMILAST",
+      "mean_cov_4dis": 0.6923912637452089,
+      "n_anchor_hits": 4,
+      "n_total_targets": 4,
+      "parent_chembl_id": "CHEMBL193240",
+      "targets_hit": "PDE4A, PDE4B, PDE4C, PDE4D"
+    },
+    {
+      "cov_BIP": 0.7040441847209977,
+      "cov_MDD": 0.6840573995143374,
+      "cov_OCD": 0.725563277316451,
+      "cov_SCZ": 0.6400970498752716,
+      "drug_name": "MEMANTINE",
+      "mean_cov_4dis": 0.6884404778567643,
+      "n_anchor_hits": 5,
+      "n_total_targets": 8,
+      "parent_chembl_id": "CHEMBL807",
+      "targets_hit": "GRIN1, GRIN2A, GRIN2B, GRIN2C, GRIN2D"
+    },
+    {
+      "cov_BIP": 0.6970056221315172,
+      "cov_MDD": 0.6808716193812852,
+      "cov_OCD": 0.7061655929883458,
+      "cov_SCZ": 0.6457263371328202,
+      "drug_name": "FLUVOXAMINE",
+      "mean_cov_4dis": 0.6824422929084921,
+      "n_anchor_hits": 2,
+      "n_total_targets": 4,
+      "parent_chembl_id": "CHEMBL814",
+      "targets_hit": "SIGMAR1, SLC6A4"
+    },
+    {
+      "cov_BIP": 0.6791302279226966,
+      "cov_MDD": 0.6624836810955848,
+      "cov_OCD": 0.6943823223397793,
+      "cov_SCZ": 0.631436196292942,
+      "drug_name": "ARIPIPRAZOLE",
+      "mean_cov_4dis": 0.6668581069127506,
+      "n_anchor_hits": 1,
+      "n_total_targets": 30,
+      "parent_chembl_id": "CHEMBL1112",
+      "targets_hit": "SLC6A4"
+    },
+    {
+      "cov_BIP": 0.6771790987094614,
+      "cov_MDD": 0.6546192108909626,
+      "cov_OCD": 0.6885941131106218,
+      "cov_SCZ": 0.6249220250619657,
+      "drug_name": "AMITRIPTYLINE",
+      "mean_cov_4dis": 0.6613286119432529,
+      "n_anchor_hits": 2,
+      "n_total_targets": 28,
+      "parent_chembl_id": "CHEMBL629",
+      "targets_hit": "SIGMAR1, SLC6A4"
+    },
+    {
+      "cov_BIP": 0.6621004142780215,
+      "cov_MDD": 0.6613472486203854,
+      "cov_OCD": 0.6752426681459689,
+      "cov_SCZ": 0.6456921913607585,
+      "drug_name": "VORTIOXETINE",
+      "mean_cov_4dis": 0.6610956306012836,
+      "n_anchor_hits": 1,
+      "n_total_targets": 6,
+      "parent_chembl_id": "CHEMBL2104993",
+      "targets_hit": "SLC6A4"
+    },
+    {
+      "cov_BIP": 0.6593973551733057,
+      "cov_MDD": 0.6358567949467224,
+      "cov_OCD": 0.6805503812760593,
+      "cov_SCZ": 0.6119211896736308,
+      "drug_name": "CLOZAPINE",
+      "mean_cov_4dis": 0.6469314302674296,
+      "n_anchor_hits": 1,
+      "n_total_targets": 36,
+      "parent_chembl_id": "CHEMBL42",
+      "targets_hit": "SLC6A4"
+    },
+    {
+      "cov_BIP": 0.635983164858219,
+      "cov_MDD": 0.62505437900991,
+      "cov_OCD": 0.6451851018117242,
+      "cov_SCZ": 0.5956734163923252,
+      "drug_name": "FLUOXETINE",
+      "mean_cov_4dis": 0.6254740155180446,
+      "n_anchor_hits": 3,
+      "n_total_targets": 16,
+      "parent_chembl_id": "CHEMBL41",
+      "targets_hit": "CYP2D6, SIGMAR1, SLC6A4"
+    },
+    {
+      "cov_BIP": 0.6347590592634917,
+      "cov_MDD": 0.6068404100884791,
+      "cov_OCD": 0.6473771526345439,
+      "cov_SCZ": 0.5761951114728663,
+      "drug_name": "TRAZODONE",
+      "mean_cov_4dis": 0.6162929333648453,
+      "n_anchor_hits": 2,
+      "n_total_targets": 12,
+      "parent_chembl_id": "CHEMBL621",
+      "targets_hit": "SIGMAR1, SLC6A4"
+    }
+  ],
+  "full_stack_mean_cov_4dis": 0.8499389807469213,
+  "governance": {
+    "BAR_INCREMENT": 0,
+    "CONTROLLED_ACCESS_DATA": false,
+    "ENTER_SIS_VERSION": "4.4",
+    "MISSING_AS_ZERO": false,
+    "PUBLIC_DATA_ONLY": true,
+    "SEED": 20261222,
+    "SILENT_IMPUTATION": false,
+    "STRICT_RFC8259_JSON": true,
+    "STUDY_ID": "102B",
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false
+  },
+  "greedy_pruning_curve": [
+    {
+      "dropped_this_step": "NONE (Full Stack)",
+      "k_remaining": 12,
+      "mean_cov_4dis": 0.8499389807469213,
+      "pct_of_full": 100.0,
+      "remaining_stack": "Bacopa,Citicoline,Core_CYP2D6i,Core_DXM,Core_Piracetam,Fisetin,L_Glutamine,NAC,NMN,Omega3_DHA,cAMP_Forskolin,cAMP_Sceletium",
+      "step": 0,
+      "step_loss": 0.0
+    },
+    {
+      "dropped_this_step": "Omega3_DHA",
+      "k_remaining": 11,
+      "mean_cov_4dis": 0.8468586636529785,
+      "pct_of_full": 99.63758373674825,
+      "remaining_stack": "Bacopa,Citicoline,Core_CYP2D6i,Core_DXM,Core_Piracetam,Fisetin,L_Glutamine,NAC,NMN,cAMP_Forskolin,cAMP_Sceletium",
+      "step": 1,
+      "step_loss": 0.0030803170939428526
+    },
+    {
+      "dropped_this_step": "Fisetin",
+      "k_remaining": 10,
+      "mean_cov_4dis": 0.8437006480337598,
+      "pct_of_full": 99.26602581426737,
+      "remaining_stack": "Bacopa,Citicoline,Core_CYP2D6i,Core_DXM,Core_Piracetam,L_Glutamine,NAC,NMN,cAMP_Forskolin,cAMP_Sceletium",
+      "step": 2,
+      "step_loss": 0.0031580156192186903
+    },
+    {
+      "dropped_this_step": "NAC",
+      "k_remaining": 9,
+      "mean_cov_4dis": 0.8388659458297512,
+      "pct_of_full": 98.69719648492422,
+      "remaining_stack": "Bacopa,Citicoline,Core_CYP2D6i,Core_DXM,Core_Piracetam,L_Glutamine,NMN,cAMP_Forskolin,cAMP_Sceletium",
+      "step": 3,
+      "step_loss": 0.004834702204008612
+    },
+    {
+      "dropped_this_step": "Citicoline",
+      "k_remaining": 8,
+      "mean_cov_4dis": 0.833915274797876,
+      "pct_of_full": 98.11472278457404,
+      "remaining_stack": "Bacopa,Core_CYP2D6i,Core_DXM,Core_Piracetam,L_Glutamine,NMN,cAMP_Forskolin,cAMP_Sceletium",
+      "step": 4,
+      "step_loss": 0.004950671031875187
+    },
+    {
+      "dropped_this_step": "NMN",
+      "k_remaining": 7,
+      "mean_cov_4dis": 0.8282495972398229,
+      "pct_of_full": 97.44812463030723,
+      "remaining_stack": "Bacopa,Core_CYP2D6i,Core_DXM,Core_Piracetam,L_Glutamine,cAMP_Forskolin,cAMP_Sceletium",
+      "step": 5,
+      "step_loss": 0.005665677558053028
+    },
+    {
+      "dropped_this_step": "Bacopa",
+      "k_remaining": 6,
+      "mean_cov_4dis": 0.8222882437759623,
+      "pct_of_full": 96.74673857802595,
+      "remaining_stack": "Core_CYP2D6i,Core_DXM,Core_Piracetam,L_Glutamine,cAMP_Forskolin,cAMP_Sceletium",
+      "step": 6,
+      "step_loss": 0.005961353463860619
+    },
+    {
+      "dropped_this_step": "cAMP_Forskolin",
+      "k_remaining": 5,
+      "mean_cov_4dis": 0.8125156214325975,
+      "pct_of_full": 95.59693576103118,
+      "remaining_stack": "Core_CYP2D6i,Core_DXM,Core_Piracetam,L_Glutamine,cAMP_Sceletium",
+      "step": 7,
+      "step_loss": 0.009772622343364845
+    },
+    {
+      "dropped_this_step": "L_Glutamine",
+      "k_remaining": 4,
+      "mean_cov_4dis": 0.8009728640946723,
+      "pct_of_full": 94.23886681733107,
+      "remaining_stack": "Core_CYP2D6i,Core_DXM,Core_Piracetam,cAMP_Sceletium",
+      "step": 8,
+      "step_loss": 0.011542757337925202
+    },
+    {
+      "dropped_this_step": "cAMP_Sceletium",
+      "k_remaining": 3,
+      "mean_cov_4dis": 0.7859276297763843,
+      "pct_of_full": 92.46871217575122,
+      "remaining_stack": "Core_CYP2D6i,Core_DXM,Core_Piracetam",
+      "step": 9,
+      "step_loss": 0.01504523431828797
+    },
+    {
+      "dropped_this_step": "Core_Piracetam",
+      "k_remaining": 2,
+      "mean_cov_4dis": 0.7388994119904913,
+      "pct_of_full": 86.93558346284469,
+      "remaining_stack": "Core_CYP2D6i,Core_DXM",
+      "step": 10,
+      "step_loss": 0.047028217785893056
+    },
+    {
+      "dropped_this_step": "Core_CYP2D6i",
+      "k_remaining": 1,
+      "mean_cov_4dis": 0.626834693014489,
+      "pct_of_full": 73.7505523589035,
+      "remaining_stack": "Core_DXM",
+      "step": 11,
+      "step_loss": 0.11206471897600223
+    }
+  ],
+  "hop_sensitivity": [
+    {
+      "Citicoline": 0.012028879712982943,
+      "Core_CYP2D6i": 0.028868741140992915,
+      "Core_DXM": 0.11244631873234223,
+      "Core_Piracetam": 0.061699724744156303,
+      "L_Glutamine": 0.02768616787880651,
+      "cAMP_Sceletium": 0.03857264888912981,
+      "full_cov": 0.6025328158598117,
+      "hop_scope": "d=0 (Direct Only)",
+      "pct_anchors_reached": 42.259709452322824
+    },
+    {
+      "Citicoline": 0.0048001979725446065,
+      "Core_CYP2D6i": 0.028903813142889145,
+      "Core_DXM": 0.060068591209494704,
+      "Core_Piracetam": 0.024679889897662566,
+      "L_Glutamine": 0.01570778883093893,
+      "cAMP_Sceletium": 0.014183784717280878,
+      "full_cov": 0.8071777521694599,
+      "hop_scope": "d<=1 (1-Hop)",
+      "pct_anchors_reached": 92.63322127978509
+    },
+    {
+      "Citicoline": 0.00468810357506555,
+      "Core_CYP2D6i": 0.037769810656462455,
+      "Core_DXM": 0.05868402935316175,
+      "Core_Piracetam": 0.024065933838712916,
+      "L_Glutamine": 0.011019800033956972,
+      "cAMP_Sceletium": 0.013890273784174845,
+      "full_cov": 0.8499389807469213,
+      "hop_scope": "Full Graph",
+      "pct_anchors_reached": 100.0
+    }
+  ],
+  "permutation_null_pk": [
+    {
+      "component": "Core_Piracetam",
+      "mode": "with_metabolic_and_pk",
+      "n_targets": 4,
+      "null_mean": 0.003946246894996186,
+      "null_std": 0.004856870262869002,
+      "observed_delta": 0.024065933838712916,
+      "p_value": 0.004995004995004995,
+      "pk_gated": true,
+      "q_bh": 0.03596403596403597,
+      "z_score": 4.142520976426459
+    },
+    {
+      "component": "cAMP_Sceletium",
+      "mode": "with_metabolic_and_pk",
+      "n_targets": 4,
+      "null_mean": 0.003400219295694023,
+      "null_std": 0.004038375851456367,
+      "observed_delta": 0.013890273784174845,
+      "p_value": 0.02097902097902098,
+      "pk_gated": true,
+      "q_bh": 0.08391608391608392,
+      "z_score": 2.5975924169360747
+    },
+    {
+      "component": "Core_CYP2D6i",
+      "mode": "with_metabolic_and_pk",
+      "n_targets": 7,
+      "null_mean": 0.0063649031367530315,
+      "null_std": 0.012765322188356642,
+      "observed_delta": 0.037769810656462455,
+      "p_value": 0.13086913086913088,
+      "pk_gated": true,
+      "q_bh": 0.22244422244422246,
+      "z_score": 2.460173511981868
+    },
+    {
+      "component": "Core_DXM",
+      "mode": "with_metabolic_and_pk",
+      "n_targets": 10,
+      "null_mean": 0.029720760127743495,
+      "null_std": 0.012814919208060218,
+      "observed_delta": 0.05868402935316175,
+      "p_value": 0.005994005994005994,
+      "pk_gated": true,
+      "q_bh": 0.03596403596403597,
+      "z_score": 2.2601210944194783
+    },
+    {
+      "component": "NAC",
+      "mode": "with_metabolic_and_pk",
+      "n_targets": 6,
+      "null_mean": 0.002119816090170264,
+      "null_std": 0.001392326888175527,
+      "observed_delta": 0.004655177333777627,
+      "p_value": 0.055944055944055944,
+      "pk_gated": true,
+      "q_bh": 0.16783216783216784,
+      "z_score": 1.8209525831463629
+    },
+    {
+      "component": "L_Glutamine",
+      "mode": "with_metabolic_and_pk",
+      "n_targets": 11,
+      "null_mean": 0.005723536178266659,
+      "null_std": 0.005522785691627268,
+      "observed_delta": 0.011019800033956972,
+      "p_value": 0.16183816183816183,
+      "pk_gated": true,
+      "q_bh": 0.22244422244422246,
+      "z_score": 0.9589841343508279
+    },
+    {
+      "component": "Bacopa",
+      "mode": "with_metabolic_and_pk",
+      "n_targets": 4,
+      "null_mean": 0.002664718877077548,
+      "null_std": 0.0035786554026206343,
+      "observed_delta": 0.005957123634416472,
+      "p_value": 0.08191808191808192,
+      "pk_gated": true,
+      "q_bh": 0.1966033966033966,
+      "z_score": 0.9200116767118482
+    },
+    {
+      "component": "NMN",
+      "mode": "with_metabolic_and_pk",
+      "n_targets": 4,
+      "null_mean": 0.002365754302973993,
+      "null_std": 0.0030696740033751497,
+      "observed_delta": 0.004857384449935331,
+      "p_value": 0.14985014985014986,
+      "pk_gated": true,
+      "q_bh": 0.22244422244422246,
+      "z_score": 0.8116921028818552
+    },
+    {
+      "component": "Citicoline",
+      "mode": "with_metabolic_and_pk",
+      "n_targets": 6,
+      "null_mean": 0.0023754958063152165,
+      "null_std": 0.0033105611921203184,
+      "observed_delta": 0.00468810357506555,
+      "p_value": 0.16683316683316685,
+      "pk_gated": true,
+      "q_bh": 0.22244422244422246,
+      "z_score": 0.6985546058640212
+    },
+    {
+      "component": "cAMP_Forskolin",
+      "mode": "with_metabolic_and_pk",
+      "n_targets": 3,
+      "null_mean": 0.005908589994520958,
+      "null_std": 0.005966001780195847,
+      "observed_delta": 0.008802075778566065,
+      "p_value": 0.23276723276723277,
+      "pk_gated": true,
+      "q_bh": 0.27932067932067933,
+      "z_score": 0.48499579628856937
+    },
+    {
+      "component": "Omega3_DHA",
+      "mode": "with_metabolic_and_pk",
+      "n_targets": 9,
+      "null_mean": 0.004242885036244515,
+      "null_std": 0.0032369490247578093,
+      "observed_delta": 0.0030803170939428526,
+      "p_value": 0.5304695304695305,
+      "pk_gated": true,
+      "q_bh": 0.5786940332394878,
+      "z_score": -0.3591554681305637
+    },
+    {
+      "component": "Fisetin",
+      "mode": "with_metabolic_and_pk",
+      "n_targets": 20,
+      "null_mean": 0.011947445449298806,
+      "null_std": 0.006475190601212706,
+      "observed_delta": 0.0031580156192185793,
+      "p_value": 0.99000999000999,
+      "pk_gated": true,
+      "q_bh": 0.99000999000999,
+      "z_score": -1.3574009432917848
+    }
+  ],
+  "permutation_null_string400_pk": [
+    {
+      "component": "cAMP_Sceletium",
+      "mode": "string400_pk",
+      "n_targets": 5,
+      "null_mean": 0.0015555266949571647,
+      "null_std": 0.001846464129358994,
+      "observed_delta": 0.012431083089512573,
+      "p_value": 0.0024937655860349127,
+      "pk_gated": true,
+      "q_bh": 0.014962593516209476,
+      "z_score": 5.889936458354539
+    },
+    {
+      "component": "Core_Piracetam",
+      "mode": "string400_pk",
+      "n_targets": 4,
+      "null_mean": 0.0033259791334520838,
+      "null_std": 0.0034182662921620017,
+      "observed_delta": 0.017077600194588483,
+      "p_value": 0.0024937655860349127,
+      "pk_gated": true,
+      "q_bh": 0.014962593516209476,
+      "z_score": 4.0229812091201085
+    },
+    {
+      "component": "Core_CYP2D6i",
+      "mode": "string400_pk",
+      "n_targets": 8,
+      "null_mean": 0.006884117211750414,
+      "null_std": 0.01019592334813458,
+      "observed_delta": 0.03804884444312451,
+      "p_value": 0.059850374064837904,
+      "pk_gated": true,
+      "q_bh": 0.14364089775561098,
+      "z_score": 3.056587046339056
+    },
+    {
+      "component": "Citicoline",
+      "mode": "string400_pk",
+      "n_targets": 8,
+      "null_mean": 0.000539630727131436,
+      "null_std": 0.000759831715145343,
+      "observed_delta": 0.0028169511723610263,
+      "p_value": 0.012468827930174564,
+      "pk_gated": true,
+      "q_bh": 0.04987531172069826,
+      "z_score": 2.9971379186165943
+    },
+    {
+      "component": "Core_DXM",
+      "mode": "string400_pk",
+      "n_targets": 10,
+      "null_mean": 0.0352868784139745,
+      "null_std": 0.009885471676732241,
+      "observed_delta": 0.05436158407875302,
+      "p_value": 0.0199501246882793,
+      "pk_gated": true,
+      "q_bh": 0.059850374064837904,
+      "z_score": 1.9295696036108505
+    },
+    {
+      "component": "NAC",
+      "mode": "string400_pk",
+      "n_targets": 6,
+      "null_mean": 0.002058472332579413,
+      "null_std": 0.0018944891725308315,
+      "observed_delta": 0.0034953408229866367,
+      "p_value": 0.10723192019950124,
+      "pk_gated": true,
+      "q_bh": 0.2144638403990025,
+      "z_score": 0.7584463987660187
+    },
+    {
+      "component": "NMN",
+      "mode": "string400_pk",
+      "n_targets": 4,
+      "null_mean": 0.002108124172833972,
+      "null_std": 0.002746952537784905,
+      "observed_delta": 0.003933992616165116,
+      "p_value": 0.14713216957605985,
+      "pk_gated": true,
+      "q_bh": 0.2522265764161026,
+      "z_score": 0.6646887480638792
+    },
+    {
+      "component": "Bacopa",
+      "mode": "string400_pk",
+      "n_targets": 4,
+      "null_mean": 0.002964138627351596,
+      "null_std": 0.002957035870333271,
+      "observed_delta": 0.004378342282782777,
+      "p_value": 0.19950124688279303,
+      "pk_gated": true,
+      "q_bh": 0.29925187032418954,
+      "z_score": 0.47825042287085745
+    },
+    {
+      "component": "L_Glutamine",
+      "mode": "string400_pk",
+      "n_targets": 12,
+      "null_mean": 0.0045668861172060106,
+      "null_std": 0.0030769650857707296,
+      "observed_delta": 0.005627632567405172,
+      "p_value": 0.3117206982543641,
+      "pk_gated": true,
+      "q_bh": 0.3740648379052369,
+      "z_score": 0.34473788965124436
+    },
+    {
+      "component": "Omega3_DHA",
+      "mode": "string400_pk",
+      "n_targets": 9,
+      "null_mean": 0.0020609205097660388,
+      "null_std": 0.001920941036682366,
+      "observed_delta": 0.0022363019619746627,
+      "p_value": 0.30673316708229426,
+      "pk_gated": true,
+      "q_bh": 0.3740648379052369,
+      "z_score": 0.09129975822241952
+    },
+    {
+      "component": "cAMP_Forskolin",
+      "mode": "string400_pk",
+      "n_targets": 4,
+      "null_mean": 0.0034616336447330577,
+      "null_std": 0.002205797196316663,
+      "observed_delta": 0.0035211556927525756,
+      "p_value": 0.3491271820448878,
+      "pk_gated": true,
+      "q_bh": 0.3808660167762412,
+      "z_score": 0.02698437014921878
+    },
+    {
+      "component": "Fisetin",
+      "mode": "string400_pk",
+      "n_targets": 20,
+      "null_mean": 0.015611656176832014,
+      "null_std": 0.006356549735635233,
+      "observed_delta": 0.005031491602359273,
+      "p_value": 0.9925187032418953,
+      "pk_gated": true,
+      "q_bh": 0.9925187032418953,
+      "z_score": -1.6644508443251294
+    }
+  ],
+  "status": "PASS",
+  "string_graphs": {
+    "primary_700": {
+      "edges": 1389,
+      "nodes": 235
+    },
+    "sensitivity_400": {
+      "edges": 3476,
+      "nodes": 246
+    }
+  },
+  "version": "v6.0"
+}

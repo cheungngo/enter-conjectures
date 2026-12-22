@@ -1,11 +1,11 @@
 {
   "programme": "EC-2026",
   "suite": "110D",
-  "revision": "110D-R2",
+  "revision": "110D-R3",
   "governance": {
     "programme": "EC-2026",
     "suite": "110D",
-    "revision": "110D-R2",
+    "revision": "110D-R3",
     "governance_spec": "ENTER-SIS-4.4",
     "PUBLIC_DATA_ONLY": true,
     "CONTROLLED_ACCESS_DATA": false,
@@ -22,7 +22,7 @@
     "STRICT_RFC8259_JSON": true,
     "ALLOW_NAN": false
   },
-  "generated_utc": "2026-12-20T19:44:34Z",
+  "generated_utc": "2026-12-22T06:59:13Z",
   "studies": [
     {
       "study_id": "110Dv0",
@@ -92,7 +92,7 @@
       "title": "Cross-Platform Blood Transcriptomics and Peripheral Epigenetic Triad Validation",
       "axis1_study_rigor_grade": "A",
       "axis2_finding_evidence_grade": "A-",
-      "n_bot_misses": 3,
+      "n_bot_misses": 2,
       "public_data_only": true,
       "synthetic_obs": false
     },
@@ -246,7 +246,7 @@
       "adjudication_status": "CONTRADICTED_OR_NULL_IN_BLOOD",
       "enter_genomics_policy_status": "CONTRADICTED_OR_NULL_IN_BLOOD",
       "evidence_ceiling": "NULL_IN_BLOOD_EXPRESSION_N1117",
-      "empirical_summary": "M17 protocadherins are NULL in whole-blood expression across both platforms (GSE112676 g=+0.031, GSE112680 g=+0.099, IVW meta g=+0.053, q=0.418, I2=0%). Full 398MB GSE239901 450K DNAm reanalysis Stage-2."
+      "empirical_summary": "M17 protocadherins are DOUBLY NULL in whole-blood expression (GSE112676 g=+0.031, GSE112680 g=+0.099, IVW meta g=+0.053, q=0.418, I2=0%) AND live Stage-2 GSE239901 450K DNAm (0/8 BH-FDR<0.05 CpGs, top PCDHGA1 cg22056102 q=0.254)."
     },
     {
       "claim_id": "C08",
@@ -261,22 +261,22 @@
       "adjudication_status": "CORROBORATED",
       "enter_genomics_policy_status": "CORROBORATED",
       "evidence_ceiling": "REPLICATED_BLOOD_TRANSCRIPTOMICS_MIMIC_CAVEAT",
-      "empirical_summary": "M18 sarcosine/one-carbon replicated cleanly across both Illumina platforms with I2=0.0% (HT12_V3 g=-0.265, HT12_V4 g=-0.362, IVW meta g=-0.296, q=3.33e-5); borderline mimic specificity."
+      "empirical_summary": "M18 sarcosine/one-carbon replicated across both Illumina platforms (IVW g=-0.296, q=3.33e-5, I2=0.0%) AND corroborated in live Stage-2 GSE239901 450K DNAm (7/203 FDR<0.05 CpGs, top MTHFR cg17514528 dBeta=-0.052, q=4.38e-4; lambda_GC=1.42 caveat)."
     },
     {
       "claim_id": "C09",
       "original_claim": "Trafficking and vesicle signature",
       "primary_tests": "110DvA, 110DvC, 110DvE, 110DvG",
-      "D_directness": 2.5,
-      "R_replication": 1.5,
+      "D_directness": 2.8,
+      "R_replication": 2.2,
       "Q_quality": 3.8,
-      "C_causal": 1.0,
+      "C_causal": 2.5,
       "S_specificity": 2.0,
-      "E_score": 53.62,
-      "adjudication_status": "REFINED_OR_CONTEXT_DEPENDENT",
-      "enter_genomics_policy_status": "REFINED_OR_CONTEXT_DEPENDENT",
-      "evidence_ceiling": "CNS_PRESENT_NULL_IN_BLOOD_AND_MR",
-      "empirical_summary": "Altered in ALS CNS (110DvC) but null in blood meta-analysis (M16 IVW g=+0.116, q=0.108) and no FDR-significant cis-eQTL MR support in 110DvE."
+      "E_score": 65.88,
+      "adjudication_status": "PARTIALLY_SUPPORTED",
+      "enter_genomics_policy_status": "PARTIALLY_SUPPORTED",
+      "evidence_ceiling": "CNS_DNAm_AND_RAPGEF3_CIS_MR_SUPPORT",
+      "empirical_summary": "Altered in ALS CNS (110DvC), corroborated in 110DvE 6-tissue cis-MR via RAPGEF3 (Whole Blood beta=-0.085, q_AR=0.028, PIP=1.0; concordant nominal in Cerebellum & Muscle) and GSE239901 450K DNAm (28/287 CpGs, top ASAP1 q=2.81e-4), while bulk blood mRNA is null (IVW g=+0.116, q=0.108)."
     },
     {
       "claim_id": "C10",
@@ -351,7 +351,7 @@
       "adjudication_status": "PARTIALLY_SUPPORTED",
       "enter_genomics_policy_status": "PARTIALLY_SUPPORTED",
       "evidence_ceiling": "TRACTABILITY_AND_SAFETY_LANDSCAPE_ONLY",
-      "empirical_summary": "GLP1R (113,886 ChEMBL bioactivities) & MTOR (17,668) are clinically tractable; TBK1 (46)/SARM1 (25) early-stage; FAERS confirms hepatic signals for riluzole (ROR=2.95) & edaravone (ROR=7.12); 16/100 sampled ALS trials posted results."
+      "empirical_summary": "Human ChEMBL SINGLE PROTEIN audit (110D-R3): GLP1R (113,886), MTOR (17,668), TBK1 (13,123, corrected from mouse CHEMBL2189160), SIRT1 (3,684), GPR139 (1,798), SIRT5 (1,373, corrected from QPCT; plus FDR-sig cis-MR), SARM1 (168; plus FDR-sig cis-MR beta=+0.174, q_AR=0.022); NMNAT2/NMNAT3 unmapped in ChEMBL (R2 Starch/Polypeptides purged). FAERS with Woolf 95% CIs confirms riluzole (ROR=2.95 [2.09-4.16]) & edaravone (ROR=7.12 [5.25-9.67]) hepatic signals."
     }
   ],
   "figures": [
@@ -364,7 +364,8 @@
     "Fig07_110DvI_Mammalian_Conservation.png",
     "Fig08_110DvJ_Intervention_Reversal.png",
     "Fig09_110DvK_Tractability_FAERS.png",
-    "Fig10_110DvL_Claim_Closure_Atlas.png"
+    "Fig10_110DvL_Claim_Closure_Atlas.png",
+    "Fig11_110DvEG_R3_CisMR_and_450K_DNAm.png"
   ],
   "dependency_graph": {
     "n_nodes": 37,

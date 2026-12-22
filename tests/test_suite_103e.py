@@ -189,9 +189,9 @@ def test_103e_cli_verify_and_summary() -> None:
 
 def test_103e_grader_v219_and_drift_29() -> None:
     from enter_conjectures_grader import __version__ as gver, audit_legacy_drift, extract_all_studies
-    _check(gver == "2.33.0", f"Expected grader v2.19.0, got {gver}")
+    _check(gver == "2.40.0", f"Expected grader v2.19.0, got {gver}")
     studies = extract_all_studies(REPO)
-    _check(len(studies) == 913, f"Expected 913 studies, got {len(studies)}")
+    _check(len(studies) == 1001, f"Expected 1001 studies, got {len(studies)}")
     s_103e = [s for s in studies if s.suite == "103E"]
     _check(len(s_103e) == 7, f"Expected 7 Suite 103E studies, got {len(s_103e)}")
     _check(all(s.has_live_data and s.has_sha256_manifest for s in s_103e), "All 7 103E arms must have live data & SHA-256 manifest")

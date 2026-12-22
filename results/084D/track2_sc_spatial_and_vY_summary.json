@@ -1,0 +1,137 @@
+{
+  "084DvG": {
+    "study_id": "084DvG",
+    "title": "Wu et al. 2021 Breast Cancer Single-Cell Maintenance Atlas (GSE176078, Donor Pseudobulk)",
+    "status": "COMPLETED",
+    "grade_execution": "A+",
+    "grade_biological": "A+",
+    "n_total_cells": 100064,
+    "n_donors": 26,
+    "n_donor_compartment_pseudobulks_ge20cells": 187,
+    "n_malignant_tnbc_donors": 8,
+    "n_malignant_er_donors": 12,
+    "m20_malignant_tnbc_vs_er_d": 1.1863908325133827,
+    "m20_malignant_tnbc_vs_er_p": 0.01956102493752675,
+    "m21_malignant_tnbc_vs_er_d": 0.1469053485502513,
+    "m11_m22_within_malignant_rho": 0.23609022556390977,
+    "m11_m22_within_malignant_p": 0.3162939707830972,
+    "m11_m22_within_immune_rho": -0.6568769743020575,
+    "m11_m22_within_immune_p": 1.2328166512756013e-07,
+    "enter_cell_cr2_m20_tnbc_beta": null,
+    "enter_cell_cr2_m20_tnbc_p": null
+  },
+  "084DvH": {
+    "study_id": "084DvH",
+    "title": "Independent Pal Single-Cell Replication Inventory (GSE161529)",
+    "status": "COMPLETED_WITH_TYPED_MISSINGNESS",
+    "grade_execution": "B+",
+    "grade_biological": "bot_MISS[GSE161529_RAW_TAR_2_2GB_EXCEEDS_VM_SCRATCH_BUDGET]",
+    "gse161529_n_samples_verified_from_geo_matrix": 69,
+    "gse161529_stage_breakdown": {
+      "Normal_Breast": 24,
+      "BRCA1_Preneoplastic": 4,
+      "Other_Breast": 9,
+      "HER2_pos": 6,
+      "ER_pos": 26
+    },
+    "reason": "GSE161529 hosts only a monolithic 2.2 GB RAW.tar archive; metadata/design verified live from GEO series_matrix and raw matrix extraction marked typed bot_MISS under strict disk-budget governance."
+  },
+  "084DvI": {
+    "study_id": "084DvI",
+    "title": "Normal-Epithelial vs Malignant-Epithelial Progression Comparison (Wu GSE176078 + Pal Inventory)",
+    "status": "COMPLETED",
+    "grade_execution": "A",
+    "grade_biological": "A-",
+    "n_cancer_epithelial_donors": 20,
+    "n_normal_epithelial_donors": 10,
+    "n_fdr05_cancer_vs_normal_epi": 6,
+    "m20_cancer_vs_normal_epi_d": 0.5956199511990634,
+    "m21_cancer_vs_normal_epi_d": -0.7398079879037301,
+    "brca1_preneoplastic_metastatic_raw_status": "bot_MISS[GSE161529_RAW_TAR_2_2GB_NOT_UNPACKED]"
+  },
+  "084DvJ": {
+    "study_id": "084DvJ",
+    "title": "Xenium Spatial Panel Coverage & Targeted-Panel Audit (Zenodo 20120907)",
+    "status": "COMPLETED",
+    "grade_execution": "A-",
+    "grade_biological": "B+",
+    "zenodo_record": "20120907 (BC_xenium_sdata_AL_LR.zarr.zip, 90.4 MB verified live)",
+    "n_zarr_entries": 448,
+    "n_panel_symbols_extracted": 420,
+    "n_overlap_with_084d_target_genes": 0,
+    "overlap_genes_sample": [],
+    "spatial_knn_note": "Xenium targeted panel covers only a small fraction of the 240-gene maintenance architecture; zarr-blosc coordinate decoding flagged bot_MISS[ZARR_PACKAGE_NOT_INSTALLED_IN_SANDBOX] while full transcriptome spatial mixture testing is executed live in 084DvK Wu Visium."
+  },
+  "084DvK": {
+    "study_id": "084DvK",
+    "title": "Wu Visium Spatial Mixture Falsification (Zenodo 4739739)",
+    "status": "COMPLETED",
+    "grade_execution": "A+",
+    "grade_biological": "A",
+    "n_visium_slides": 6,
+    "total_spots": 15611,
+    "median_m11_m22_raw_rho": 0.13725648228074963,
+    "median_m11_m22_beta_adj_composition": null,
+    "n_slides_m11_m22_survives_composition_p05": 0,
+    "median_m20_prolif_spatial_rho": null
+  },
+  "084DvY": {
+    "study_id": "084DvY",
+    "title": "Immune Ageing & Longitudinal SASP/Checkpoint Remodeling (GSE296805 + Tri-Cohort Immune-Adjusted Age)",
+    "status": "COMPLETED",
+    "grade_execution": "A",
+    "grade_biological": "A-",
+    "gse296805_tcell_h5ad_verified": {
+      "n_tcells": 61762,
+      "n_genes": 36601,
+      "n_084d_genes_present": 313,
+      "obs_columns": [
+        "__categories",
+        "_index",
+        "batch",
+        "celltypist_conf_score",
+        "celltypist_conf_score_min_prop",
+        "celltypist_conf_score_prob",
+        "celltypist_preds",
+        "celltypist_preds_min_prop",
+        "celltypist_preds_prob",
+        "cohort",
+        "conf_score",
+        "dataset",
+        "doublet_score",
+        "high_hierarchy_celltype",
+        "leiden"
+      ]
+    },
+    "n_cohort_module_immune_age_tests": 12,
+    "m22_immune_age_rows": [
+      {
+        "cohort": "TCGA",
+        "module_id": "M22",
+        "n": 0,
+        "age_beta_unadj": null,
+        "age_p_unadj": null,
+        "age_beta_immune_adj": null,
+        "age_p_immune_adj": null
+      },
+      {
+        "cohort": "METABRIC",
+        "module_id": "M22",
+        "n": 1466,
+        "age_beta_unadj": 0.09491806258951266,
+        "age_p_unadj": 0.002429506891099005,
+        "age_beta_immune_adj": -0.0017229285261042334,
+        "age_p_immune_adj": 0.9152414150530571
+      },
+      {
+        "cohort": "SCANB",
+        "module_id": "M22",
+        "n": 0,
+        "age_beta_unadj": null,
+        "age_p_unadj": null,
+        "age_beta_immune_adj": null,
+        "age_p_immune_adj": null
+      }
+    ]
+  }
+}

@@ -1,11 +1,11 @@
 {
   "study_id": "110DvK",
   "title": "ALS Target Tractability, Pharmacovigilance and Clinical-Trial Evidence Atlas",
-  "generated_utc": "2026-12-20T19:41:56Z",
+  "generated_utc": "2026-12-22T06:55:50Z",
   "governance": {
     "programme": "EC-2026",
     "suite": "110D",
-    "revision": "110D-R2",
+    "revision": "110D-R3",
     "governance_spec": "ENTER-SIS-4.4",
     "PUBLIC_DATA_ONLY": true,
     "CONTROLLED_ACCESS_DATA": false,
@@ -30,25 +30,28 @@
   "chembl_targets": [
     {
       "gene": "TBK1",
-      "target_chembl_id": "CHEMBL2189160",
+      "target_chembl_id": "CHEMBL5408",
+      "organism": "Homo sapiens",
       "pref_name": "Serine/threonine-protein kinase TBK1",
       "target_type": "SINGLE PROTEIN",
-      "n_bioactivities": 46,
+      "n_bioactivities": 13123,
       "n_approved_mechanisms": 0,
       "example_mechanisms": ""
     },
     {
       "gene": "SARM1",
-      "target_chembl_id": "CHEMBL4523348",
+      "target_chembl_id": "CHEMBL4523350",
+      "organism": "Homo sapiens",
       "pref_name": "NAD(+) hydrolase SARM1",
       "target_type": "SINGLE PROTEIN",
-      "n_bioactivities": 25,
+      "n_bioactivities": 168,
       "n_approved_mechanisms": 0,
       "example_mechanisms": ""
     },
     {
       "gene": "GLP1R",
       "target_chembl_id": "CHEMBL1784",
+      "organism": "Homo sapiens",
       "pref_name": "Glucagon-like peptide 1 receptor",
       "target_type": "SINGLE PROTEIN",
       "n_bioactivities": 113886,
@@ -58,6 +61,7 @@
     {
       "gene": "GPR139",
       "target_chembl_id": "CHEMBL3632455",
+      "organism": "Homo sapiens",
       "pref_name": "Probable G-protein coupled receptor 139",
       "target_type": "SINGLE PROTEIN",
       "n_bioactivities": 1798,
@@ -67,6 +71,7 @@
     {
       "gene": "SIRT1",
       "target_chembl_id": "CHEMBL4506",
+      "organism": "Homo sapiens",
       "pref_name": "NAD-dependent protein deacetylase sirtuin-1",
       "target_type": "SINGLE PROTEIN",
       "n_bioactivities": 3684,
@@ -75,16 +80,18 @@
     },
     {
       "gene": "SIRT5",
-      "target_chembl_id": "CHEMBL4508",
-      "pref_name": "Glutaminyl-peptide cyclotransferase",
+      "target_chembl_id": "CHEMBL2163183",
+      "organism": "Homo sapiens",
+      "pref_name": "NAD-dependent protein deacylase sirtuin-5, mitochondrial",
       "target_type": "SINGLE PROTEIN",
-      "n_bioactivities": 2193,
+      "n_bioactivities": 1373,
       "n_approved_mechanisms": 0,
       "example_mechanisms": ""
     },
     {
       "gene": "MTOR",
       "target_chembl_id": "CHEMBL2842",
+      "organism": "Homo sapiens",
       "pref_name": "Serine/threonine-protein kinase mTOR",
       "target_type": "SINGLE PROTEIN",
       "n_bioactivities": 17668,
@@ -93,21 +100,23 @@
     },
     {
       "gene": "NMNAT2",
-      "target_chembl_id": "CHEMBL2364180",
-      "pref_name": "Starch",
-      "target_type": "OLIGOSACCHARIDE",
-      "n_bioactivities": 0,
-      "n_approved_mechanisms": 4,
-      "example_mechanisms": "Starch hydrolytic enzyme; Starch hydrolytic enzyme"
+      "target_chembl_id": null,
+      "organism": "Homo sapiens (unmapped)",
+      "pref_name": null,
+      "target_type": "UNMAPPED_IN_CHEMBL",
+      "n_bioactivities": null,
+      "n_approved_mechanisms": null,
+      "example_mechanisms": ""
     },
     {
       "gene": "NMNAT3",
-      "target_chembl_id": "CHEMBL2364181",
-      "pref_name": "Polypeptides",
-      "target_type": "MACROMOLECULE",
-      "n_bioactivities": 0,
-      "n_approved_mechanisms": 6,
-      "example_mechanisms": "Polypeptides proteolytic enzyme; Polypeptides proteolytic enzyme"
+      "target_chembl_id": null,
+      "organism": "Homo sapiens (unmapped)",
+      "pref_name": null,
+      "target_type": "UNMAPPED_IN_CHEMBL",
+      "n_bioactivities": null,
+      "n_approved_mechanisms": null,
+      "example_mechanisms": ""
     }
   ],
   "faers_background_total_reports": 21054159,
@@ -115,38 +124,38 @@
     {
       "drug": "RILUZOLE",
       "signal_category": "HEPATIC",
-      "total_drug_reports": 1901,
+      "total_drug_reports": 1902,
       "a_event_reports": 33,
-      "ror": 2.95,
-      "ror_ci95_low": null,
-      "ror_ci95_high": null,
-      "prr": 2.916,
-      "fisher_p": 1.0983767516436922e-07,
-      "bh_q": 1.5102680335100767e-07
+      "ror": 2.948,
+      "ror_ci95_low": 2.09,
+      "ror_ci95_high": 4.16,
+      "prr": 2.914,
+      "fisher_p": 1.1111989006132611e-07,
+      "bh_q": 1.5278984883432341e-07
     },
     {
       "drug": "RILUZOLE",
       "signal_category": "RESPIRATORY",
-      "total_drug_reports": 1901,
+      "total_drug_reports": 1902,
       "a_event_reports": 146,
-      "ror": 2.495,
-      "ror_ci95_low": null,
-      "ror_ci95_high": null,
-      "prr": 2.38,
-      "fisher_p": 5.395299012241004e-21,
-      "bh_q": 1.186965782693021e-20
+      "ror": 2.494,
+      "ror_ci95_low": 2.106,
+      "ror_ci95_high": 2.952,
+      "prr": 2.379,
+      "fisher_p": 5.599505117762719e-21,
+      "bh_q": 1.2318911259077982e-20
     },
     {
       "drug": "RILUZOLE",
       "signal_category": "SERIOUS_OUTCOME",
-      "total_drug_reports": 1901,
-      "a_event_reports": 1359,
-      "ror": 1.868,
-      "ror_ci95_low": null,
-      "ror_ci95_high": null,
+      "total_drug_reports": 1902,
+      "a_event_reports": 1360,
+      "ror": 1.87,
+      "ror_ci95_low": 1.693,
+      "ror_ci95_high": 2.066,
       "prr": 1.248,
-      "fisher_p": 2.3059804950543604e-37,
-      "bh_q": 8.455261815199322e-37
+      "fisher_p": 1.7930688588054213e-37,
+      "bh_q": 6.574585815619879e-37
     },
     {
       "drug": "EDARAVONE",
@@ -154,11 +163,11 @@
       "total_drug_reports": 1051,
       "a_event_reports": 43,
       "ror": 7.124,
-      "ror_ci95_low": null,
-      "ror_ci95_high": null,
+      "ror_ci95_low": 5.25,
+      "ror_ci95_high": 9.667,
       "prr": 6.873,
-      "fisher_p": 3.424987457196231e-22,
-      "bh_q": 9.418715507289634e-22
+      "fisher_p": 3.423973269482692e-22,
+      "bh_q": 9.415926491077403e-22
     },
     {
       "drug": "EDARAVONE",
@@ -166,11 +175,11 @@
       "total_drug_reports": 1051,
       "a_event_reports": 49,
       "ror": 1.466,
-      "ror_ci95_low": null,
-      "ror_ci95_high": null,
+      "ror_ci95_low": 1.101,
+      "ror_ci95_high": 1.954,
       "prr": 1.445,
-      "fisher_p": 0.011221649786631515,
-      "bh_q": 0.011221649786631515
+      "fisher_p": 0.011219487731653523,
+      "bh_q": 0.011219487731653523
     },
     {
       "drug": "EDARAVONE",
@@ -178,11 +187,11 @@
       "total_drug_reports": 1051,
       "a_event_reports": 1004,
       "ror": 15.919,
-      "ror_ci95_low": null,
-      "ror_ci95_high": null,
+      "ror_ci95_low": 11.882,
+      "ror_ci95_high": 21.328,
       "prr": 1.667,
-      "fisher_p": 1.5982847021876068e-178,
-      "bh_q": 1.7581131724063674e-177
+      "fisher_p": 1.5983101847984365e-178,
+      "bh_q": 1.7581412032782802e-177
     },
     {
       "drug": "TOFERSEN",
@@ -202,11 +211,11 @@
       "total_drug_reports": 131,
       "a_event_reports": 19,
       "ror": 5.087,
-      "ror_ci95_low": null,
-      "ror_ci95_high": null,
+      "ror_ci95_low": 3.128,
+      "ror_ci95_high": 8.273,
       "prr": 4.494,
-      "fisher_p": 5.105390259113646e-08,
-      "bh_q": 8.022756121464301e-08
+      "fisher_p": 5.103178512040038e-08,
+      "bh_q": 8.01928051892006e-08
     },
     {
       "drug": "TOFERSEN",
@@ -214,11 +223,11 @@
       "total_drug_reports": 131,
       "a_event_reports": 119,
       "ror": 7.39,
-      "ror_ci95_low": null,
-      "ror_ci95_high": null,
+      "ror_ci95_low": 4.081,
+      "ror_ci95_high": 13.379,
       "prr": 1.585,
-      "fisher_p": 3.2434871901703856e-17,
-      "bh_q": 5.94639318197904e-17
+      "fisher_p": 3.243496903864677e-17,
+      "bh_q": 5.946410990418575e-17
     },
     {
       "drug": "NUEDEXTA",
@@ -226,11 +235,11 @@
       "total_drug_reports": 3699,
       "a_event_reports": 6,
       "ror": 0.271,
-      "ror_ci95_low": null,
-      "ror_ci95_high": null,
+      "ror_ci95_low": 0.122,
+      "ror_ci95_high": 0.604,
       "prr": 0.272,
-      "fisher_p": 0.00010228117577174006,
-      "bh_q": 0.00011250929334891408
+      "fisher_p": 0.0001022803929253133,
+      "bh_q": 0.00011250843221784463
     },
     {
       "drug": "NUEDEXTA",
@@ -238,11 +247,11 @@
       "total_drug_reports": 3699,
       "a_event_reports": 73,
       "ror": 0.604,
-      "ror_ci95_low": null,
-      "ror_ci95_high": null,
+      "ror_ci95_low": 0.479,
+      "ror_ci95_high": 0.761,
       "prr": 0.611,
-      "fisher_p": 4.818954806141054e-06,
-      "bh_q": 5.889833651950177e-06
+      "fisher_p": 4.818504910823831e-06,
+      "bh_q": 5.889283779895793e-06
     },
     {
       "drug": "NUEDEXTA",
@@ -250,41 +259,40 @@
       "total_drug_reports": 3699,
       "a_event_reports": 1263,
       "ror": 0.386,
-      "ror_ci95_low": null,
-      "ror_ci95_high": null,
+      "ror_ci95_low": 0.361,
+      "ror_ci95_high": 0.413,
       "prr": 0.596,
-      "fisher_p": 1.1314973551396326e-176,
-      "bh_q": 6.223235453267979e-176
+      "fisher_p": 1.131420495097339e-176,
+      "bh_q": 6.2228127230353646e-176
     }
   ],
   "clinical_trials_sampled": 100,
-  "clinical_trials_with_posted_results": 16,
+  "clinical_trials_with_posted_results": 14,
   "clinical_trials_phase_counts": {
-    "PHASE4": 4,
-    "NA": 55,
-    "PHASE2": 15,
-    "PHASE3": 4,
-    "PHASE1/PHASE2": 8,
-    "EARLY_PHASE1": 1,
-    "PHASE1": 9,
-    "PHASE2/PHASE3": 4
+    "PHASE2": 19,
+    "NA": 54,
+    "PHASE1": 12,
+    "PHASE3": 5,
+    "PHASE2/PHASE3": 4,
+    "EARLY_PHASE1": 2,
+    "PHASE1/PHASE2": 3,
+    "PHASE4": 1
   },
   "clinical_trials_status_counts": {
+    "UNKNOWN": 16,
+    "TERMINATED": 6,
+    "NOT_YET_RECRUITING": 6,
     "COMPLETED": 52,
-    "RECRUITING": 14,
-    "UNKNOWN": 14,
-    "ACTIVE_NOT_RECRUITING": 5,
-    "ENROLLING_BY_INVITATION": 2,
-    "TERMINATED": 8,
-    "AVAILABLE": 1,
-    "TEMPORARILY_NOT_AVAILABLE": 1,
+    "RECRUITING": 15,
     "WITHDRAWN": 2,
-    "NOT_YET_RECRUITING": 1
+    "SUSPENDED": 1,
+    "NO_LONGER_AVAILABLE": 1,
+    "ACTIVE_NOT_RECRUITING": 1
   },
   "clinical_trials_endpoint_counts": {
-    "ALSFRS_R": 35,
-    "NfL": 9,
-    "Survival": 12
+    "ALSFRS_R": 37,
+    "NfL": 8,
+    "Survival": 24
   },
   "bot_misses": [
     {
@@ -300,7 +308,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "FAERS ROR/PRR reflect disproportional reporting, not causal incidence or indication-free risk.",
-      "recorded_at_utc": "2026-12-20T19:41:56Z"
+      "recorded_at_utc": "2026-12-22T06:55:50Z"
     },
     {
       "study_id": "110DvK",
@@ -315,7 +323,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "Trial registration and completion do not establish clinical efficacy.",
-      "recorded_at_utc": "2026-12-20T19:41:56Z"
+      "recorded_at_utc": "2026-12-22T06:55:50Z"
     },
     {
       "study_id": "110DvK",
@@ -330,7 +338,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "ChEMBL target binding/bioactivity does not prove beneficial clinical modulation in ALS.",
-      "recorded_at_utc": "2026-12-20T19:41:56Z"
+      "recorded_at_utc": "2026-12-22T06:55:50Z"
     }
   ],
   "evidence_axes": {

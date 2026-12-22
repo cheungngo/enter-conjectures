@@ -129,16 +129,16 @@ def test_104d_grader_v233_and_drift43_integration() -> None:
     import enter_conjectures_grader
     from enter_conjectures_grader.atlas_adjudicator import audit_legacy_drift
 
-    _check(enter_conjectures.__version__ == "48.0.0", f"Expected repo 48.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures_grader.__version__ == "2.33.0", f"Expected grader 2.33.0, got {enter_conjectures_grader.__version__}")
+    _check(enter_conjectures.__version__ == "55.0.0", f"Expected repo 48.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures_grader.__version__ == "2.40.0", f"Expected grader 2.33.0, got {enter_conjectures_grader.__version__}")
     _check("104D" in enter_conjectures.__suites__, "104D missing from __suites__")
-    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_913_studies.json").read_text(encoding="utf-8"), parse_constant=_reject)
+    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_1001_studies.json").read_text(encoding="utf-8"), parse_constant=_reject)
     rows = fg["findings"] if isinstance(fg, dict) else fg
-    _check(len(rows) == 913, f"Expected 913 graded studies, got {len(rows)}")
+    _check(len(rows) == 1001, f"Expected 913 graded studies, got {len(rows)}")
     s104d = [r for r in rows if r.get("suite") == "104D"]
     _check(len(s104d) == 27, f"Expected 27 graded 104D studies, got {len(s104d)}")
     drifts = audit_legacy_drift(REPO)
-    _check(len(drifts) >= 43, f"Expected >= 43 drift issues, got {len(drifts)}")
+    _check(len(drifts) >= 50, f"Expected >= 43 drift issues, got {len(drifts)}")
     _check(any(d.issue_id == "DRIFT-43" for d in drifts), "DRIFT-43 missing from legacy drift audit")
 
 

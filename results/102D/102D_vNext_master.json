@@ -1,0 +1,3614 @@
+{
+  "study": "Study 102D vNext",
+  "generated_utc": "2026-12-22T05:42:07.065446+00:00",
+  "governance": {
+    "framework": "ENTER-SIS 4.4",
+    "study_suite": "Study 102D vNext (102DvC v7.0, 102DvD v7.0)",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "SILENT_IMPUTATION": false,
+    "BAR_INCREMENT": 0,
+    "BOT_MISS_ZERO_FORBIDDEN": true,
+    "RFC_8259_STRICT_JSON": true,
+    "SEED": 10260
+  },
+  "elapsed_seconds": 16.86,
+  "arms": {
+    "102DvC_v7": {
+      "arm": "102DvC",
+      "version": "v7.0",
+      "governance": {
+        "framework": "ENTER-SIS 4.4",
+        "study_suite": "Study 102D vNext (102DvC v7.0, 102DvD v7.0)",
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "SILENT_IMPUTATION": false,
+        "BAR_INCREMENT": 0,
+        "BOT_MISS_ZERO_FORBIDDEN": true,
+        "RFC_8259_STRICT_JSON": true,
+        "SEED": 10260
+      },
+      "track1a_lincs_summary": {
+        "n_panel_compounds": 27,
+        "n_matched_lincs_consensus": 21,
+        "missing_compounds": [
+          "betaine",
+          "citicoline",
+          "cytidine",
+          "nac",
+          "nmn",
+          "uridine"
+        ],
+        "n_crispr_ko_matched": 9,
+        "missing_crispr_ko": [],
+        "n_super_modules": 9
+      },
+      "track1a_compound_audit": [
+        {
+          "compound": "piracetam",
+          "compound_class": "Core_CGR",
+          "n_up": 247,
+          "n_down": 246,
+          "cos_vs_piracetam": 1.0,
+          "cos_vs_dextrorphan": -0.0258,
+          "hard_cancel_pira": false,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": 0.0434,
+          "sm7_mito_score": 0.6517,
+          "sm8_kennedy_score": -0.5588,
+          "sm9_nad_pyr_score": 0.7504,
+          "mean_sm_all": -0.0245
+        },
+        {
+          "compound": "varenicline",
+          "compound_class": "Proxy_Cholinergic_nAChR",
+          "n_up": 249,
+          "n_down": 243,
+          "cos_vs_piracetam": 0.801,
+          "cos_vs_dextrorphan": 0.3244,
+          "hard_cancel_pira": false,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": 0.8154,
+          "sm7_mito_score": 1.0871,
+          "sm8_kennedy_score": -2.2072,
+          "sm9_nad_pyr_score": 0.8512,
+          "mean_sm_all": -0.8756
+        },
+        {
+          "compound": "ketamine",
+          "compound_class": "Comparator_Glutamatergic",
+          "n_up": 249,
+          "n_down": 243,
+          "cos_vs_piracetam": 0.7555,
+          "cos_vs_dextrorphan": 0.4425,
+          "hard_cancel_pira": false,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": 0.898,
+          "sm7_mito_score": 0.8361,
+          "sm8_kennedy_score": -4.0207,
+          "sm9_nad_pyr_score": 1.2254,
+          "mean_sm_all": -0.906
+        },
+        {
+          "compound": "niacin",
+          "compound_class": "Proxy_NMN_NAD",
+          "n_up": 249,
+          "n_down": 248,
+          "cos_vs_piracetam": 0.6863,
+          "cos_vs_dextrorphan": 0.3002,
+          "hard_cancel_pira": false,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": 0.7114,
+          "sm7_mito_score": 0.3663,
+          "sm8_kennedy_score": -0.8392,
+          "sm9_nad_pyr_score": -0.006,
+          "mean_sm_all": -0.6167
+        },
+        {
+          "compound": "nicotinamide",
+          "compound_class": "Proxy_NMN_NAD",
+          "n_up": 246,
+          "n_down": 245,
+          "cos_vs_piracetam": 0.6262,
+          "cos_vs_dextrorphan": 0.4853,
+          "hard_cancel_pira": false,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": 0.3832,
+          "sm7_mito_score": 1.161,
+          "sm8_kennedy_score": -2.0103,
+          "sm9_nad_pyr_score": -0.8935,
+          "mean_sm_all": -0.9395
+        },
+        {
+          "compound": "resveratrol",
+          "compound_class": "Proxy_NMN_SIRT1",
+          "n_up": 248,
+          "n_down": 239,
+          "cos_vs_piracetam": 0.3839,
+          "cos_vs_dextrorphan": -0.1032,
+          "hard_cancel_pira": false,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": 0.8259,
+          "sm7_mito_score": 2.0946,
+          "sm8_kennedy_score": -0.9819,
+          "sm9_nad_pyr_score": 1.8307,
+          "mean_sm_all": -0.083
+        },
+        {
+          "compound": "galantamine",
+          "compound_class": "Proxy_Cholinergic_AChEi",
+          "n_up": 249,
+          "n_down": 246,
+          "cos_vs_piracetam": 0.3692,
+          "cos_vs_dextrorphan": -0.2894,
+          "hard_cancel_pira": false,
+          "hard_cancel_dxo": true,
+          "disc_holdout_r": 0.7412,
+          "sm7_mito_score": 1.3997,
+          "sm8_kennedy_score": -0.3917,
+          "sm9_nad_pyr_score": 1.6258,
+          "mean_sm_all": 0.2286
+        },
+        {
+          "compound": "physostigmine",
+          "compound_class": "Proxy_Cholinergic_AChEi",
+          "n_up": 244,
+          "n_down": 243,
+          "cos_vs_piracetam": 0.3511,
+          "cos_vs_dextrorphan": -0.4691,
+          "hard_cancel_pira": false,
+          "hard_cancel_dxo": true,
+          "disc_holdout_r": 0.81,
+          "sm7_mito_score": -1.1733,
+          "sm8_kennedy_score": 0.5467,
+          "sm9_nad_pyr_score": 1.9475,
+          "mean_sm_all": -0.2285
+        },
+        {
+          "compound": "carbachol",
+          "compound_class": "Proxy_Cholinergic_mAChR",
+          "n_up": 244,
+          "n_down": 247,
+          "cos_vs_piracetam": 0.2671,
+          "cos_vs_dextrorphan": 0.5784,
+          "hard_cancel_pira": false,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": 0.1149,
+          "sm7_mito_score": 0.2348,
+          "sm8_kennedy_score": -0.2823,
+          "sm9_nad_pyr_score": -1.2435,
+          "mean_sm_all": -0.2226
+        },
+        {
+          "compound": "quinidine",
+          "compound_class": "Core_CGR",
+          "n_up": 249,
+          "n_down": 247,
+          "cos_vs_piracetam": 0.1376,
+          "cos_vs_dextrorphan": 0.3323,
+          "hard_cancel_pira": false,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": -0.1245,
+          "sm7_mito_score": -0.4794,
+          "sm8_kennedy_score": -0.012,
+          "sm9_nad_pyr_score": -0.5826,
+          "mean_sm_all": -0.1652
+        },
+        {
+          "compound": "fisetin",
+          "compound_class": "Comparator_CGR",
+          "n_up": 247,
+          "n_down": 247,
+          "cos_vs_piracetam": 0.0884,
+          "cos_vs_dextrorphan": -0.4328,
+          "hard_cancel_pira": false,
+          "hard_cancel_dxo": true,
+          "disc_holdout_r": 0.4632,
+          "sm7_mito_score": -0.7666,
+          "sm8_kennedy_score": 0.6742,
+          "sm9_nad_pyr_score": 2.3607,
+          "mean_sm_all": 0.8823
+        },
+        {
+          "compound": "forskolin",
+          "compound_class": "Comparator_CGR",
+          "n_up": 250,
+          "n_down": 241,
+          "cos_vs_piracetam": -0.0145,
+          "cos_vs_dextrorphan": 0.145,
+          "hard_cancel_pira": false,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": 0.5685,
+          "sm7_mito_score": 1.77,
+          "sm8_kennedy_score": -0.0554,
+          "sm9_nad_pyr_score": -0.437,
+          "mean_sm_all": -0.0147
+        },
+        {
+          "compound": "dextrorphan",
+          "compound_class": "Core_CGR",
+          "n_up": 244,
+          "n_down": 246,
+          "cos_vs_piracetam": -0.0258,
+          "cos_vs_dextrorphan": 1.0,
+          "hard_cancel_pira": false,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": 0.2005,
+          "sm7_mito_score": 0.5899,
+          "sm8_kennedy_score": -1.6284,
+          "sm9_nad_pyr_score": -1.6319,
+          "mean_sm_all": -0.4499
+        },
+        {
+          "compound": "riluzole",
+          "compound_class": "Comparator_Glutamatergic",
+          "n_up": 245,
+          "n_down": 246,
+          "cos_vs_piracetam": -0.0594,
+          "cos_vs_dextrorphan": 0.4927,
+          "hard_cancel_pira": false,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": 0.3681,
+          "sm7_mito_score": -0.7606,
+          "sm8_kennedy_score": -0.5467,
+          "sm9_nad_pyr_score": -0.3763,
+          "mean_sm_all": -0.3259
+        },
+        {
+          "compound": "glutamine",
+          "compound_class": "Comparator_CGR",
+          "n_up": 244,
+          "n_down": 244,
+          "cos_vs_piracetam": -0.1421,
+          "cos_vs_dextrorphan": -0.0111,
+          "hard_cancel_pira": false,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": 0.6885,
+          "sm7_mito_score": -2.8368,
+          "sm8_kennedy_score": 1.6408,
+          "sm9_nad_pyr_score": -1.9536,
+          "mean_sm_all": -0.3488
+        },
+        {
+          "compound": "folic_acid",
+          "compound_class": "Proxy_CDP_OneCarbon",
+          "n_up": 246,
+          "n_down": 243,
+          "cos_vs_piracetam": -0.2753,
+          "cos_vs_dextrorphan": 0.5481,
+          "hard_cancel_pira": true,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": 0.2546,
+          "sm7_mito_score": -0.5688,
+          "sm8_kennedy_score": -0.2362,
+          "sm9_nad_pyr_score": -1.2798,
+          "mean_sm_all": -0.5187
+        },
+        {
+          "compound": "nicotine",
+          "compound_class": "Proxy_Cholinergic_nAChR",
+          "n_up": 243,
+          "n_down": 244,
+          "cos_vs_piracetam": -0.3476,
+          "cos_vs_dextrorphan": -0.2295,
+          "hard_cancel_pira": true,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": 0.4512,
+          "sm7_mito_score": -0.2933,
+          "sm8_kennedy_score": 0.3068,
+          "sm9_nad_pyr_score": 0.5112,
+          "mean_sm_all": 0.3219
+        },
+        {
+          "compound": "rivastigmine",
+          "compound_class": "Proxy_Cholinergic_AChEi",
+          "n_up": 245,
+          "n_down": 246,
+          "cos_vs_piracetam": -0.379,
+          "cos_vs_dextrorphan": 0.5672,
+          "hard_cancel_pira": true,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": -0.3006,
+          "sm7_mito_score": -0.1643,
+          "sm8_kennedy_score": -0.2945,
+          "sm9_nad_pyr_score": -3.2422,
+          "mean_sm_all": -0.5013
+        },
+        {
+          "compound": "bupropion",
+          "compound_class": "Core_CGR",
+          "n_up": 244,
+          "n_down": 246,
+          "cos_vs_piracetam": -0.4482,
+          "cos_vs_dextrorphan": -0.2673,
+          "hard_cancel_pira": true,
+          "hard_cancel_dxo": true,
+          "disc_holdout_r": 0.3861,
+          "sm7_mito_score": -2.1377,
+          "sm8_kennedy_score": 1.2565,
+          "sm9_nad_pyr_score": 1.192,
+          "mean_sm_all": 0.5972
+        },
+        {
+          "compound": "donepezil",
+          "compound_class": "Proxy_Cholinergic_AChEi",
+          "n_up": 248,
+          "n_down": 246,
+          "cos_vs_piracetam": -0.4739,
+          "cos_vs_dextrorphan": 0.0681,
+          "hard_cancel_pira": true,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": 0.3024,
+          "sm7_mito_score": -0.3115,
+          "sm8_kennedy_score": -0.5649,
+          "sm9_nad_pyr_score": -0.0119,
+          "mean_sm_all": 0.4297
+        },
+        {
+          "compound": "choline",
+          "compound_class": "Proxy_CDP_Metabolite",
+          "n_up": 244,
+          "n_down": 245,
+          "cos_vs_piracetam": -0.5866,
+          "cos_vs_dextrorphan": 0.3115,
+          "hard_cancel_pira": true,
+          "hard_cancel_dxo": false,
+          "disc_holdout_r": 0.2007,
+          "sm7_mito_score": -0.6518,
+          "sm8_kennedy_score": -0.8273,
+          "sm9_nad_pyr_score": -0.9469,
+          "mean_sm_all": 0.2186
+        }
+      ],
+      "track1a_crispr_ko_audit": [
+        {
+          "crispr_ko_gene": "CHKA",
+          "n_up": 244,
+          "n_down": 246,
+          "cos_vs_piracetam": 0.4474,
+          "cos_vs_dextrorphan": -0.1563,
+          "cos_vs_choline": -0.2188,
+          "cos_vs_uridine": null,
+          "cos_vs_nicotinamide": -0.0858,
+          "sm7_mito_score": 3.5207,
+          "sm8_kennedy_score": -1.4108
+        },
+        {
+          "crispr_ko_gene": "CHKB",
+          "n_up": 243,
+          "n_down": 242,
+          "cos_vs_piracetam": -0.1556,
+          "cos_vs_dextrorphan": -0.1333,
+          "cos_vs_choline": -0.266,
+          "cos_vs_uridine": null,
+          "cos_vs_nicotinamide": -0.2634,
+          "sm7_mito_score": 0.8617,
+          "sm8_kennedy_score": 1.1382
+        },
+        {
+          "crispr_ko_gene": "CHRNA7",
+          "n_up": 246,
+          "n_down": 243,
+          "cos_vs_piracetam": -0.2381,
+          "cos_vs_dextrorphan": -0.3547,
+          "cos_vs_choline": -0.2027,
+          "cos_vs_uridine": null,
+          "cos_vs_nicotinamide": -0.1717,
+          "sm7_mito_score": 1.1208,
+          "sm8_kennedy_score": 1.4047
+        },
+        {
+          "crispr_ko_gene": "NAMPT",
+          "n_up": 248,
+          "n_down": 242,
+          "cos_vs_piracetam": 0.5861,
+          "cos_vs_dextrorphan": 0.4218,
+          "cos_vs_choline": -0.1727,
+          "cos_vs_uridine": null,
+          "cos_vs_nicotinamide": 0.6235,
+          "sm7_mito_score": 0.8312,
+          "sm8_kennedy_score": -4.5407
+        },
+        {
+          "crispr_ko_gene": "NFE2L2",
+          "n_up": 247,
+          "n_down": 246,
+          "cos_vs_piracetam": -0.1524,
+          "cos_vs_dextrorphan": -0.5262,
+          "cos_vs_choline": -0.0968,
+          "cos_vs_uridine": null,
+          "cos_vs_nicotinamide": -0.3501,
+          "sm7_mito_score": 1.2359,
+          "sm8_kennedy_score": 0.6555
+        },
+        {
+          "crispr_ko_gene": "P2RY2",
+          "n_up": 243,
+          "n_down": 247,
+          "cos_vs_piracetam": 0.7855,
+          "cos_vs_dextrorphan": 0.0947,
+          "cos_vs_choline": -0.4265,
+          "cos_vs_uridine": null,
+          "cos_vs_nicotinamide": 0.6309,
+          "sm7_mito_score": 0.0245,
+          "sm8_kennedy_score": -0.6499
+        },
+        {
+          "crispr_ko_gene": "SIRT1",
+          "n_up": 246,
+          "n_down": 245,
+          "cos_vs_piracetam": -0.5629,
+          "cos_vs_dextrorphan": -0.2796,
+          "cos_vs_choline": 0.3665,
+          "cos_vs_uridine": null,
+          "cos_vs_nicotinamide": -0.6368,
+          "sm7_mito_score": -1.6814,
+          "sm8_kennedy_score": 0.4904
+        },
+        {
+          "crispr_ko_gene": "SLC44A1",
+          "n_up": 242,
+          "n_down": 243,
+          "cos_vs_piracetam": 0.803,
+          "cos_vs_dextrorphan": -0.0448,
+          "cos_vs_choline": -0.8183,
+          "cos_vs_uridine": null,
+          "cos_vs_nicotinamide": 0.6612,
+          "sm7_mito_score": 1.5069,
+          "sm8_kennedy_score": -0.7419
+        },
+        {
+          "crispr_ko_gene": "UCK2",
+          "n_up": 247,
+          "n_down": 241,
+          "cos_vs_piracetam": -0.122,
+          "cos_vs_dextrorphan": 0.0011,
+          "cos_vs_choline": -0.6057,
+          "cos_vs_uridine": null,
+          "cos_vs_nicotinamide": 0.33,
+          "sm7_mito_score": 0.6209,
+          "sm8_kennedy_score": 1.1342
+        }
+      ],
+      "track1b_cns_rnaseq": {
+        "GSE299277_CDP_Choline_iPSC_Neurons": {
+          "n_treated": 5,
+          "n_ctrl": 5,
+          "n_genes": 15736,
+          "perm_mode": "EXACT_EXHAUSTIVE (252)",
+          "abca7_baseline_reversal_all_genes": {
+            "pearson_r": -0.5748,
+            "p": 0.0
+          },
+          "abca7_baseline_reversal_top500": {
+            "pearson_r": -0.8008,
+            "p": 6.342252619689034e-113
+          },
+          "module_results": [
+            {
+              "module": "SM1_LTP_Glutamatergic",
+              "n_genes": 166,
+              "mean_mod_t": 1.3253,
+              "t_camera": 0.58653,
+              "vif": 19.05917,
+              "p_camera": 0.5759368008664383,
+              "p_exact_perm": 0.00794,
+              "perm_mode": "EXACT_EXHAUSTIVE (252)",
+              "q_bh_perm": 0.01032
+            },
+            {
+              "module": "SM2_Neurotrophin_mTOR_Transl",
+              "n_genes": 1306,
+              "mean_mod_t": 1.1649,
+              "t_camera": 0.58649,
+              "vif": 108.9447,
+              "p_camera": 0.5759635052329537,
+              "p_exact_perm": 0.00794,
+              "perm_mode": "EXACT_EXHAUSTIVE (252)",
+              "q_bh_perm": 0.01032
+            },
+            {
+              "module": "SM3_Spine_Actin_Remodel",
+              "n_genes": 368,
+              "mean_mod_t": 1.4135,
+              "t_camera": 0.75133,
+              "vif": 32.9217,
+              "p_camera": 0.47695134309356413,
+              "p_exact_perm": 0.00794,
+              "perm_mode": "EXACT_EXHAUSTIVE (252)",
+              "q_bh_perm": 0.01032
+            },
+            {
+              "module": "SM4_PSD_Adhesion_GABA",
+              "n_genes": 326,
+              "mean_mod_t": 2.1985,
+              "t_camera": 1.12888,
+              "vif": 47.69459,
+              "p_camera": 0.2961462107148053,
+              "p_exact_perm": 0.00794,
+              "perm_mode": "EXACT_EXHAUSTIVE (252)",
+              "q_bh_perm": 0.01032
+            },
+            {
+              "module": "SM5_Vesicle_Neurotrans",
+              "n_genes": 181,
+              "mean_mod_t": 1.2624,
+              "t_camera": 0.56411,
+              "vif": 18.93832,
+              "p_camera": 0.5902845078255735,
+              "p_exact_perm": 0.00794,
+              "perm_mode": "EXACT_EXHAUSTIVE (252)",
+              "q_bh_perm": 0.01032
+            },
+            {
+              "module": "SM6_Astro_GSH_Redox",
+              "n_genes": 167,
+              "mean_mod_t": 0.9642,
+              "t_camera": 0.63246,
+              "vif": 4.54854,
+              "p_camera": 0.5471801345291498,
+              "p_exact_perm": 0.00794,
+              "perm_mode": "EXACT_EXHAUSTIVE (252)",
+              "q_bh_perm": 0.01032
+            },
+            {
+              "module": "SM7_Mito_Bioenergetics",
+              "n_genes": 328,
+              "mean_mod_t": -0.8164,
+              "t_camera": -1.49935,
+              "vif": 19.36398,
+              "p_camera": 0.1774637746469913,
+              "p_exact_perm": 0.01587,
+              "perm_mode": "EXACT_EXHAUSTIVE (252)",
+              "q_bh_perm": 0.01876
+            },
+            {
+              "module": "SM8_Kennedy_PC_Cholin",
+              "n_genes": 220,
+              "mean_mod_t": 1.558,
+              "t_camera": 0.65044,
+              "vif": 35.27429,
+              "p_camera": 0.5361641285644312,
+              "p_exact_perm": 0.00794,
+              "perm_mode": "EXACT_EXHAUSTIVE (252)",
+              "q_bh_perm": 0.01032
+            },
+            {
+              "module": "SM9_NAD_Pyrimidine_Salvage",
+              "n_genes": 83,
+              "mean_mod_t": 0.9832,
+              "t_camera": 0.50184,
+              "vif": 3.90086,
+              "p_camera": 0.6311738008674528,
+              "p_exact_perm": 0.00794,
+              "perm_mode": "EXACT_EXHAUSTIVE (252)",
+              "q_bh_perm": 0.01032
+            },
+            {
+              "module": "ISR_UPRmt_Stress",
+              "n_genes": 13,
+              "mean_mod_t": 0.3509,
+              "t_camera": -0.13026,
+              "vif": 2.31985,
+              "p_camera": 0.9000277325546737,
+              "p_exact_perm": 0.34921,
+              "perm_mode": "EXACT_EXHAUSTIVE (252)",
+              "q_bh_perm": 0.34921
+            },
+            {
+              "module": "Apoptosis_Mitophagy",
+              "n_genes": 14,
+              "mean_mod_t": -0.61,
+              "t_camera": -1.08909,
+              "vif": 1.08565,
+              "p_camera": 0.3121798908211069,
+              "p_exact_perm": 0.00794,
+              "perm_mode": "EXACT_EXHAUSTIVE (252)",
+              "q_bh_perm": 0.01032
+            },
+            {
+              "module": "OXPHOS_Core_Complex",
+              "n_genes": 16,
+              "mean_mod_t": -1.8528,
+              "t_camera": -1.37316,
+              "vif": 3.31193,
+              "p_camera": 0.21207074075011284,
+              "p_exact_perm": 0.00794,
+              "perm_mode": "EXACT_EXHAUSTIVE (252)",
+              "q_bh_perm": 0.01032
+            },
+            {
+              "module": "Mito_Biogenesis_Fus",
+              "n_genes": 12,
+              "mean_mod_t": 1.5182,
+              "t_camera": 0.57693,
+              "vif": 2.1929,
+              "p_camera": 0.5820591577157976,
+              "p_exact_perm": 0.02381,
+              "perm_mode": "EXACT_EXHAUSTIVE (252)",
+              "q_bh_perm": 0.02579
+            }
+          ]
+        },
+        "GSE225718_NR_NAD_Brain_Organoids": {
+          "n_treated": 6,
+          "n_ctrl": 6,
+          "n_genes": 16836,
+          "perm_mode": "EXACT_EXHAUSTIVE (924)",
+          "alpers_baseline_reversal_all_genes": {
+            "pearson_r": -0.7109,
+            "p": 0.0
+          },
+          "alpers_baseline_reversal_top500": {
+            "pearson_r": -0.536,
+            "p": 1.560797021019711e-38
+          },
+          "module_results": [
+            {
+              "module": "SM1_LTP_Glutamatergic",
+              "n_genes": 186,
+              "mean_mod_t": 0.0439,
+              "t_camera": 0.35047,
+              "vif": 13.3214,
+              "p_camera": 0.734048885597966,
+              "p_exact_perm": 0.86797,
+              "perm_mode": "EXACT_EXHAUSTIVE (924)",
+              "q_bh_perm": 0.88528
+            },
+            {
+              "module": "SM2_Neurotrophin_mTOR_Transl",
+              "n_genes": 1532,
+              "mean_mod_t": -0.2349,
+              "t_camera": -1.4293,
+              "vif": 28.03287,
+              "p_camera": 0.1866945036365999,
+              "p_exact_perm": 0.17316,
+              "perm_mode": "EXACT_EXHAUSTIVE (924)",
+              "q_bh_perm": 0.88528
+            },
+            {
+              "module": "SM3_Spine_Actin_Remodel",
+              "n_genes": 440,
+              "mean_mod_t": -0.2274,
+              "t_camera": -1.06808,
+              "vif": 11.54473,
+              "p_camera": 0.3132963857947762,
+              "p_exact_perm": 0.30736,
+              "perm_mode": "EXACT_EXHAUSTIVE (924)",
+              "q_bh_perm": 0.88528
+            },
+            {
+              "module": "SM4_PSD_Adhesion_GABA",
+              "n_genes": 382,
+              "mean_mod_t": -0.0654,
+              "t_camera": -0.05465,
+              "vif": 20.94758,
+              "p_camera": 0.9576125206493922,
+              "p_exact_perm": 0.81818,
+              "perm_mode": "EXACT_EXHAUSTIVE (924)",
+              "q_bh_perm": 0.88528
+            },
+            {
+              "module": "SM5_Vesicle_Neurotrans",
+              "n_genes": 193,
+              "mean_mod_t": 0.1778,
+              "t_camera": 0.59543,
+              "vif": 27.42079,
+              "p_camera": 0.5662232263513921,
+              "p_exact_perm": 0.67316,
+              "perm_mode": "EXACT_EXHAUSTIVE (924)",
+              "q_bh_perm": 0.88528
+            },
+            {
+              "module": "SM6_Astro_GSH_Redox",
+              "n_genes": 185,
+              "mean_mod_t": -0.2467,
+              "t_camera": -0.7398,
+              "vif": 12.10754,
+              "p_camera": 0.4782738030574033,
+              "p_exact_perm": 0.39177,
+              "perm_mode": "EXACT_EXHAUSTIVE (924)",
+              "q_bh_perm": 0.88528
+            },
+            {
+              "module": "SM7_Mito_Bioenergetics",
+              "n_genes": 338,
+              "mean_mod_t": -0.0638,
+              "t_camera": -0.0266,
+              "vif": 60.0846,
+              "p_camera": 0.9793608745019773,
+              "p_exact_perm": 0.87229,
+              "perm_mode": "EXACT_EXHAUSTIVE (924)",
+              "q_bh_perm": 0.88528
+            },
+            {
+              "module": "SM8_Kennedy_PC_Cholin",
+              "n_genes": 244,
+              "mean_mod_t": -0.1037,
+              "t_camera": -0.23737,
+              "vif": 10.86919,
+              "p_camera": 0.8176880011192813,
+              "p_exact_perm": 0.66017,
+              "perm_mode": "EXACT_EXHAUSTIVE (924)",
+              "q_bh_perm": 0.88528
+            },
+            {
+              "module": "SM9_NAD_Pyrimidine_Salvage",
+              "n_genes": 91,
+              "mean_mod_t": -0.2021,
+              "t_camera": -0.6811,
+              "vif": 4.11894,
+              "p_camera": 0.5129466201568776,
+              "p_exact_perm": 0.37446,
+              "perm_mode": "EXACT_EXHAUSTIVE (924)",
+              "q_bh_perm": 0.88528
+            },
+            {
+              "module": "ISR_UPRmt_Stress",
+              "n_genes": 14,
+              "mean_mod_t": -0.3405,
+              "t_camera": -0.50198,
+              "vif": 4.28652,
+              "p_camera": 0.6277291980660169,
+              "p_exact_perm": 0.48052,
+              "perm_mode": "EXACT_EXHAUSTIVE (924)",
+              "q_bh_perm": 0.88528
+            },
+            {
+              "module": "Apoptosis_Mitophagy",
+              "n_genes": 14,
+              "mean_mod_t": 0.3914,
+              "t_camera": 1.23878,
+              "vif": 1.67063,
+              "p_camera": 0.2467621588436224,
+              "p_exact_perm": 0.329,
+              "perm_mode": "EXACT_EXHAUSTIVE (924)",
+              "q_bh_perm": 0.88528
+            },
+            {
+              "module": "OXPHOS_Core_Complex",
+              "n_genes": 15,
+              "mean_mod_t": 0.0914,
+              "t_camera": 0.18062,
+              "vif": 8.84207,
+              "p_camera": 0.860665706770922,
+              "p_exact_perm": 0.88528,
+              "perm_mode": "EXACT_EXHAUSTIVE (924)",
+              "q_bh_perm": 0.88528
+            },
+            {
+              "module": "Mito_Biogenesis_Fus",
+              "n_genes": 12,
+              "mean_mod_t": 0.1347,
+              "t_camera": 0.37998,
+              "vif": 2.70567,
+              "p_camera": 0.7127755090693457,
+              "p_exact_perm": 0.8355,
+              "perm_mode": "EXACT_EXHAUSTIVE (924)",
+              "q_bh_perm": 0.88528
+            }
+          ]
+        },
+        "GSE110256_Mouse_Cortical_Neurons_Exploratory": [
+          {
+            "drug": "dextromethorphan",
+            "n_treated": 1,
+            "n_vehicle": 9,
+            "qc_note": "EXPLORATORY_N1",
+            "SM1_LTP_Glutamatergic": 0.2922,
+            "SM6_Astro_GSH_Redox": -0.1679,
+            "SM7_Mito_Bioenergetics": -0.2223,
+            "SM8_Kennedy_PC_Cholin": 0.123,
+            "OXPHOS_Core_Complex": -0.1185,
+            "ISR_UPRmt_Stress": -0.796
+          },
+          {
+            "drug": "nac",
+            "n_treated": 1,
+            "n_vehicle": 9,
+            "qc_note": "EXPLORATORY_N1",
+            "SM1_LTP_Glutamatergic": -0.3452,
+            "SM6_Astro_GSH_Redox": -0.1989,
+            "SM7_Mito_Bioenergetics": -0.2019,
+            "SM8_Kennedy_PC_Cholin": -0.39,
+            "OXPHOS_Core_Complex": 0.0228,
+            "ISR_UPRmt_Stress": -0.8653
+          },
+          {
+            "drug": "riluzole",
+            "n_treated": 1,
+            "n_vehicle": 9,
+            "qc_note": "EXPLORATORY_N1",
+            "SM1_LTP_Glutamatergic": -0.8009,
+            "SM6_Astro_GSH_Redox": -0.1104,
+            "SM7_Mito_Bioenergetics": -0.1274,
+            "SM8_Kennedy_PC_Cholin": -0.5747,
+            "OXPHOS_Core_Complex": -0.0968,
+            "ISR_UPRmt_Stress": -0.0475
+          },
+          {
+            "drug": "memantine",
+            "n_treated": 1,
+            "n_vehicle": 9,
+            "qc_note": "EXPLORATORY_N1",
+            "SM1_LTP_Glutamatergic": 0.1448,
+            "SM6_Astro_GSH_Redox": 0.4744,
+            "SM7_Mito_Bioenergetics": 0.6664,
+            "SM8_Kennedy_PC_Cholin": 0.2467,
+            "OXPHOS_Core_Complex": 1.14,
+            "ISR_UPRmt_Stress": 0.95
+          },
+          {
+            "drug": "galantamine",
+            "n_treated": 1,
+            "n_vehicle": 9,
+            "qc_note": "EXPLORATORY_N1",
+            "SM1_LTP_Glutamatergic": -0.1146,
+            "SM6_Astro_GSH_Redox": -0.1186,
+            "SM7_Mito_Bioenergetics": -0.0333,
+            "SM8_Kennedy_PC_Cholin": -0.1302,
+            "OXPHOS_Core_Complex": 0.2806,
+            "ISR_UPRmt_Stress": -0.9891
+          },
+          {
+            "drug": "rivastigmine",
+            "n_treated": 1,
+            "n_vehicle": 9,
+            "qc_note": "EXPLORATORY_N1",
+            "SM1_LTP_Glutamatergic": -0.4211,
+            "SM6_Astro_GSH_Redox": -0.0483,
+            "SM7_Mito_Bioenergetics": 0.0652,
+            "SM8_Kennedy_PC_Cholin": -0.3221,
+            "OXPHOS_Core_Complex": 0.3809,
+            "ISR_UPRmt_Stress": 0.1909
+          }
+        ],
+        "GSE262303_Microglia_NMN": {
+          "status": "bot_MISS[GSE262303_NO_PROCESSED_COUNTS]",
+          "value": null,
+          "reason": "NCBI GEO provides no processed count matrix for GSE262303 (only raw SRA FASTQs); excluded under zero-fabrication governance.",
+          "scope": "geo_rnaseq_track1b"
+        }
+      }
+    },
+    "102DvD_v7": {
+      "arm": "102DvD",
+      "version": "v7.0",
+      "governance": {
+        "framework": "ENTER-SIS 4.4",
+        "study_suite": "Study 102D vNext (102DvC v7.0, 102DvD v7.0)",
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "SILENT_IMPUTATION": false,
+        "BAR_INCREMENT": 0,
+        "BOT_MISS_ZERO_FORBIDDEN": true,
+        "RFC_8259_STRICT_JSON": true,
+        "SEED": 10260
+      },
+      "marker_cassette_overlap_count": 0,
+      "cohorts": {
+        "GSE53987": {
+          "n_samples": 205,
+          "n_genes": 21753,
+          "regions": [
+            "53987_Hippocampus",
+            "53987_PFC_BA46",
+            "53987_Striatum"
+          ]
+        },
+        "GSE80655": {
+          "n_samples": 281,
+          "n_genes": 20026,
+          "regions": [
+            "80655_AnCg",
+            "80655_DLPFC",
+            "80655_nAcc"
+          ],
+          "normalization": "DESeq2_median_of_ratios_log2"
+        }
+      },
+      "stouffer_scz_all6": [
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Pyrimidine",
+          "n_regions": 6,
+          "stouffer_z": 2.4781,
+          "p_stouffer": 0.013209849777339192,
+          "sign_concordance": 1.0,
+          "q_bh": 0.2906166951014622
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NMN_NAD_Salvage",
+          "n_regions": 6,
+          "stouffer_z": 1.8773,
+          "p_stouffer": 0.060471866964348954,
+          "sign_concordance": 0.833,
+          "q_bh": 0.4713775726106603
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Glutamatergic",
+          "n_regions": 6,
+          "stouffer_z": -1.8502,
+          "p_stouffer": 0.06427875990145368,
+          "sign_concordance": 0.833,
+          "q_bh": 0.4713775726106603
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NAC_Astro_GSH",
+          "n_regions": 6,
+          "stouffer_z": -1.6038,
+          "p_stouffer": 0.10874779577656146,
+          "sign_concordance": 0.833,
+          "q_bh": 0.4812656388251255
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Steroid_Hormone",
+          "n_regions": 6,
+          "stouffer_z": -1.5139,
+          "p_stouffer": 0.1300441089264814,
+          "sign_concordance": 1.0,
+          "q_bh": 0.4812656388251255
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Salivary_Secretion",
+          "n_regions": 6,
+          "stouffer_z": -1.5092,
+          "p_stouffer": 0.13125426513412514,
+          "sign_concordance": 0.667,
+          "q_bh": 0.4812656388251255
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Synaptic_Vesicle",
+          "n_regions": 6,
+          "stouffer_z": -1.3691,
+          "p_stouffer": 0.17098193341340961,
+          "sign_concordance": 0.833,
+          "q_bh": 0.5041003192076321
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Pancreatic_Secr",
+          "n_regions": 6,
+          "stouffer_z": -1.3048,
+          "p_stouffer": 0.19194510177481328,
+          "sign_concordance": 0.5,
+          "q_bh": 0.5041003192076321
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Glutathione",
+          "n_regions": 6,
+          "stouffer_z": 1.264,
+          "p_stouffer": 0.2062228578576677,
+          "sign_concordance": 0.833,
+          "q_bh": 0.5041003192076321
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "Core_CGR_M1_M4",
+          "n_regions": 6,
+          "stouffer_z": -1.1676,
+          "p_stouffer": 0.24296355848480844,
+          "sign_concordance": 0.667,
+          "q_bh": 0.5278790490861454
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_NAD_Salvage",
+          "n_regions": 6,
+          "stouffer_z": 1.1171,
+          "p_stouffer": 0.2639395245430727,
+          "sign_concordance": 0.833,
+          "q_bh": 0.5278790490861454
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Cholinergic",
+          "n_regions": 6,
+          "stouffer_z": -1.031,
+          "p_stouffer": 0.30256284565214675,
+          "sign_concordance": 0.667,
+          "q_bh": 0.5546985503622691
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "M7b_Mito_Dynamics_Biogen",
+          "n_regions": 6,
+          "stouffer_z": -0.9077,
+          "p_stouffer": 0.3640413333458228,
+          "sign_concordance": 0.667,
+          "q_bh": 0.6160699487390848
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Kennedy_PC",
+          "n_regions": 6,
+          "stouffer_z": 0.8318,
+          "p_stouffer": 0.4055376927177461,
+          "sign_concordance": 0.667,
+          "q_bh": 0.6372735171278867
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "CDP_Pyrimidine_P2Y2",
+          "n_regions": 6,
+          "stouffer_z": 0.6712,
+          "p_stouffer": 0.5020680405116682,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7363664594171133
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Mito_Translation",
+          "n_regions": 6,
+          "stouffer_z": -0.6004,
+          "p_stouffer": 0.5482326797246151,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7538199346213458
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "M7a_Mito_Ribosome_Transl",
+          "n_regions": 6,
+          "stouffer_z": 0.5164,
+          "p_stouffer": 0.6055675692377037,
+          "sign_concordance": 0.5,
+          "q_bh": 0.758927022651049
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "CDP_Cholinergic_a7nAChR",
+          "n_regions": 6,
+          "stouffer_z": 0.448,
+          "p_stouffer": 0.654137123938755,
+          "sign_concordance": 0.833,
+          "q_bh": 0.758927022651049
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "CDP_Kennedy_PC",
+          "n_regions": 6,
+          "stouffer_z": 0.4462,
+          "p_stouffer": 0.6554369741077242,
+          "sign_concordance": 0.5,
+          "q_bh": 0.758927022651049
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "M7_Mito_Translation",
+          "n_regions": 6,
+          "stouffer_z": -0.2347,
+          "p_stouffer": 0.8144558147053815,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8572709716346198
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Bile_Secretion",
+          "n_regions": 6,
+          "stouffer_z": -0.2297,
+          "p_stouffer": 0.8183041092875916,
+          "sign_concordance": 0.5,
+          "q_bh": 0.8572709716346198
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "M5_Vesicle_VATPase",
+          "n_regions": 6,
+          "stouffer_z": 0.0806,
+          "p_stouffer": 0.9357507257322785,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9357507257322785
+        }
+      ],
+      "stouffer_all_scopes": [
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "CDP_Cholinergic_a7nAChR",
+          "n_regions": 6,
+          "stouffer_z": 0.448,
+          "p_stouffer": 0.654137123938755,
+          "sign_concordance": 0.833,
+          "q_bh": 0.758927022651049
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "CDP_Kennedy_PC",
+          "n_regions": 6,
+          "stouffer_z": 0.4462,
+          "p_stouffer": 0.6554369741077242,
+          "sign_concordance": 0.5,
+          "q_bh": 0.758927022651049
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "CDP_Pyrimidine_P2Y2",
+          "n_regions": 6,
+          "stouffer_z": 0.6712,
+          "p_stouffer": 0.5020680405116682,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7363664594171133
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "Core_CGR_M1_M4",
+          "n_regions": 6,
+          "stouffer_z": -1.1676,
+          "p_stouffer": 0.24296355848480844,
+          "sign_concordance": 0.667,
+          "q_bh": 0.5278790490861454
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "M5_Vesicle_VATPase",
+          "n_regions": 6,
+          "stouffer_z": 0.0806,
+          "p_stouffer": 0.9357507257322785,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9357507257322785
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "M7_Mito_Translation",
+          "n_regions": 6,
+          "stouffer_z": -0.2347,
+          "p_stouffer": 0.8144558147053815,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8572709716346198
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "M7a_Mito_Ribosome_Transl",
+          "n_regions": 6,
+          "stouffer_z": 0.5164,
+          "p_stouffer": 0.6055675692377037,
+          "sign_concordance": 0.5,
+          "q_bh": 0.758927022651049
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "M7b_Mito_Dynamics_Biogen",
+          "n_regions": 6,
+          "stouffer_z": -0.9077,
+          "p_stouffer": 0.3640413333458228,
+          "sign_concordance": 0.667,
+          "q_bh": 0.6160699487390848
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NAC_Astro_GSH",
+          "n_regions": 6,
+          "stouffer_z": -1.6038,
+          "p_stouffer": 0.10874779577656146,
+          "sign_concordance": 0.833,
+          "q_bh": 0.4812656388251255
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Bile_Secretion",
+          "n_regions": 6,
+          "stouffer_z": -0.2297,
+          "p_stouffer": 0.8183041092875916,
+          "sign_concordance": 0.5,
+          "q_bh": 0.8572709716346198
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Pancreatic_Secr",
+          "n_regions": 6,
+          "stouffer_z": -1.3048,
+          "p_stouffer": 0.19194510177481328,
+          "sign_concordance": 0.5,
+          "q_bh": 0.5041003192076321
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Salivary_Secretion",
+          "n_regions": 6,
+          "stouffer_z": -1.5092,
+          "p_stouffer": 0.13125426513412514,
+          "sign_concordance": 0.667,
+          "q_bh": 0.4812656388251255
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Steroid_Hormone",
+          "n_regions": 6,
+          "stouffer_z": -1.5139,
+          "p_stouffer": 0.1300441089264814,
+          "sign_concordance": 1.0,
+          "q_bh": 0.4812656388251255
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NMN_NAD_Salvage",
+          "n_regions": 6,
+          "stouffer_z": 1.8773,
+          "p_stouffer": 0.060471866964348954,
+          "sign_concordance": 0.833,
+          "q_bh": 0.4713775726106603
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Cholinergic",
+          "n_regions": 6,
+          "stouffer_z": -1.031,
+          "p_stouffer": 0.30256284565214675,
+          "sign_concordance": 0.667,
+          "q_bh": 0.5546985503622691
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Glutamatergic",
+          "n_regions": 6,
+          "stouffer_z": -1.8502,
+          "p_stouffer": 0.06427875990145368,
+          "sign_concordance": 0.833,
+          "q_bh": 0.4713775726106603
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Glutathione",
+          "n_regions": 6,
+          "stouffer_z": 1.264,
+          "p_stouffer": 0.2062228578576677,
+          "sign_concordance": 0.833,
+          "q_bh": 0.5041003192076321
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Kennedy_PC",
+          "n_regions": 6,
+          "stouffer_z": 0.8318,
+          "p_stouffer": 0.4055376927177461,
+          "sign_concordance": 0.667,
+          "q_bh": 0.6372735171278867
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Mito_Translation",
+          "n_regions": 6,
+          "stouffer_z": -0.6004,
+          "p_stouffer": 0.5482326797246151,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7538199346213458
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_NAD_Salvage",
+          "n_regions": 6,
+          "stouffer_z": 1.1171,
+          "p_stouffer": 0.2639395245430727,
+          "sign_concordance": 0.833,
+          "q_bh": 0.5278790490861454
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Pyrimidine",
+          "n_regions": 6,
+          "stouffer_z": 2.4781,
+          "p_stouffer": 0.013209849777339192,
+          "sign_concordance": 1.0,
+          "q_bh": 0.2906166951014622
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Synaptic_Vesicle",
+          "n_regions": 6,
+          "stouffer_z": -1.3691,
+          "p_stouffer": 0.17098193341340961,
+          "sign_concordance": 0.833,
+          "q_bh": 0.5041003192076321
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "CDP_Cholinergic_a7nAChR",
+          "n_regions": 3,
+          "stouffer_z": 0.6965,
+          "p_stouffer": 0.48609446918775123,
+          "sign_concordance": 1.0,
+          "q_bh": 0.8654537305144416
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "CDP_Kennedy_PC",
+          "n_regions": 3,
+          "stouffer_z": 1.745,
+          "p_stouffer": 0.0809857413702043,
+          "sign_concordance": 0.667,
+          "q_bh": 0.44542157753612366
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "CDP_Pyrimidine_P2Y2",
+          "n_regions": 3,
+          "stouffer_z": 0.6169,
+          "p_stouffer": 0.5373160974079343,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8654537305144416
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "Core_CGR_M1_M4",
+          "n_regions": 3,
+          "stouffer_z": -0.3881,
+          "p_stouffer": 0.6979378866771095,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8654537305144416
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "M5_Vesicle_VATPase",
+          "n_regions": 3,
+          "stouffer_z": 0.2964,
+          "p_stouffer": 0.7669432699102925,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8654537305144416
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "M7_Mito_Translation",
+          "n_regions": 3,
+          "stouffer_z": 0.6323,
+          "p_stouffer": 0.5272096394865242,
+          "sign_concordance": 1.0,
+          "q_bh": 0.8654537305144416
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "M7a_Mito_Ribosome_Transl",
+          "n_regions": 3,
+          "stouffer_z": 1.1359,
+          "p_stouffer": 0.25600080897585475,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8654537305144416
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "M7b_Mito_Dynamics_Biogen",
+          "n_regions": 3,
+          "stouffer_z": -0.3454,
+          "p_stouffer": 0.72979606183734,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8654537305144416
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NAC_Astro_GSH",
+          "n_regions": 3,
+          "stouffer_z": -1.0458,
+          "p_stouffer": 0.29567212572912294,
+          "sign_concordance": 1.0,
+          "q_bh": 0.8654537305144416
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NEG_Bile_Secretion",
+          "n_regions": 3,
+          "stouffer_z": 0.6973,
+          "p_stouffer": 0.48563998191057667,
+          "sign_concordance": 1.0,
+          "q_bh": 0.8654537305144416
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NEG_Pancreatic_Secr",
+          "n_regions": 3,
+          "stouffer_z": -0.2705,
+          "p_stouffer": 0.7867761186494924,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8654537305144416
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NEG_Salivary_Secretion",
+          "n_regions": 3,
+          "stouffer_z": -0.4619,
+          "p_stouffer": 0.644135889776503,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8654537305144416
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NEG_Steroid_Hormone",
+          "n_regions": 3,
+          "stouffer_z": -0.5749,
+          "p_stouffer": 0.5653371370610054,
+          "sign_concordance": 1.0,
+          "q_bh": 0.8654537305144416
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NMN_NAD_Salvage",
+          "n_regions": 3,
+          "stouffer_z": 1.7476,
+          "p_stouffer": 0.08053412173447895,
+          "sign_concordance": 1.0,
+          "q_bh": 0.44542157753612366
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Cholinergic",
+          "n_regions": 3,
+          "stouffer_z": 0.0383,
+          "p_stouffer": 0.9694705903341565,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9694705903341565
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Glutamatergic",
+          "n_regions": 3,
+          "stouffer_z": -0.3095,
+          "p_stouffer": 0.7569137650417799,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8654537305144416
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Glutathione",
+          "n_regions": 3,
+          "stouffer_z": 0.8062,
+          "p_stouffer": 0.420110045791679,
+          "sign_concordance": 1.0,
+          "q_bh": 0.8654537305144416
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Kennedy_PC",
+          "n_regions": 3,
+          "stouffer_z": 2.2652,
+          "p_stouffer": 0.023502595224126243,
+          "sign_concordance": 1.0,
+          "q_bh": 0.26001724035120527
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Mito_Translation",
+          "n_regions": 3,
+          "stouffer_z": 0.0488,
+          "p_stouffer": 0.9611000695049565,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9694705903341565
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_NAD_Salvage",
+          "n_regions": 3,
+          "stouffer_z": 1.2116,
+          "p_stouffer": 0.22565674247083767,
+          "sign_concordance": 1.0,
+          "q_bh": 0.8654537305144416
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Pyrimidine",
+          "n_regions": 3,
+          "stouffer_z": 2.263,
+          "p_stouffer": 0.02363793094101866,
+          "sign_concordance": 1.0,
+          "q_bh": 0.26001724035120527
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Synaptic_Vesicle",
+          "n_regions": 3,
+          "stouffer_z": -0.3697,
+          "p_stouffer": 0.7115830137893753,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8654537305144416
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "CDP_Cholinergic_a7nAChR",
+          "n_regions": 3,
+          "stouffer_z": -0.0629,
+          "p_stouffer": 0.9498183965993091,
+          "sign_concordance": 0.667,
+          "q_bh": 0.949818396599309
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "CDP_Kennedy_PC",
+          "n_regions": 3,
+          "stouffer_z": -1.1139,
+          "p_stouffer": 0.2653040940595329,
+          "sign_concordance": 0.667,
+          "q_bh": 0.47785104680650753
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "CDP_Pyrimidine_P2Y2",
+          "n_regions": 3,
+          "stouffer_z": 0.3324,
+          "p_stouffer": 0.7395878364715958,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8135466201187553
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "Core_CGR_M1_M4",
+          "n_regions": 3,
+          "stouffer_z": -1.2631,
+          "p_stouffer": 0.20653662712487852,
+          "sign_concordance": 0.667,
+          "q_bh": 0.47785104680650753
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "M5_Vesicle_VATPase",
+          "n_regions": 3,
+          "stouffer_z": -0.1824,
+          "p_stouffer": 0.8552897303070041,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8960178127025757
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "M7_Mito_Translation",
+          "n_regions": 3,
+          "stouffer_z": -0.9642,
+          "p_stouffer": 0.33496508191477503,
+          "sign_concordance": 0.667,
+          "q_bh": 0.47785104680650753
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "M7a_Mito_Ribosome_Transl",
+          "n_regions": 3,
+          "stouffer_z": -0.4056,
+          "p_stouffer": 0.6850517980546821,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8135466201187553
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "M7b_Mito_Dynamics_Biogen",
+          "n_regions": 3,
+          "stouffer_z": -0.9383,
+          "p_stouffer": 0.34810436690663427,
+          "sign_concordance": 0.667,
+          "q_bh": 0.47785104680650753
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NAC_Astro_GSH",
+          "n_regions": 3,
+          "stouffer_z": -1.2224,
+          "p_stouffer": 0.22154782718496968,
+          "sign_concordance": 0.667,
+          "q_bh": 0.47785104680650753
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NEG_Bile_Secretion",
+          "n_regions": 3,
+          "stouffer_z": -1.0221,
+          "p_stouffer": 0.30671328833449973,
+          "sign_concordance": 1.0,
+          "q_bh": 0.47785104680650753
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NEG_Pancreatic_Secr",
+          "n_regions": 3,
+          "stouffer_z": -1.5748,
+          "p_stouffer": 0.11529514668908522,
+          "sign_concordance": 0.667,
+          "q_bh": 0.47785104680650753
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NEG_Salivary_Secretion",
+          "n_regions": 3,
+          "stouffer_z": -1.6724,
+          "p_stouffer": 0.09445123599154741,
+          "sign_concordance": 0.667,
+          "q_bh": 0.47785104680650753
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NEG_Steroid_Hormone",
+          "n_regions": 3,
+          "stouffer_z": -1.5661,
+          "p_stouffer": 0.11732866121510997,
+          "sign_concordance": 1.0,
+          "q_bh": 0.47785104680650753
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NMN_NAD_Salvage",
+          "n_regions": 3,
+          "stouffer_z": 0.9074,
+          "p_stouffer": 0.3642161115620539,
+          "sign_concordance": 0.667,
+          "q_bh": 0.47785104680650753
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Cholinergic",
+          "n_regions": 3,
+          "stouffer_z": -1.4963,
+          "p_stouffer": 0.13458590344851834,
+          "sign_concordance": 1.0,
+          "q_bh": 0.47785104680650753
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Glutamatergic",
+          "n_regions": 3,
+          "stouffer_z": -2.3071,
+          "p_stouffer": 0.02104922153219886,
+          "sign_concordance": 1.0,
+          "q_bh": 0.463082873708375
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Glutathione",
+          "n_regions": 3,
+          "stouffer_z": 0.9814,
+          "p_stouffer": 0.32641334784301923,
+          "sign_concordance": 0.667,
+          "q_bh": 0.47785104680650753
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Kennedy_PC",
+          "n_regions": 3,
+          "stouffer_z": -1.0889,
+          "p_stouffer": 0.27621508883405577,
+          "sign_concordance": 0.667,
+          "q_bh": 0.47785104680650753
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Mito_Translation",
+          "n_regions": 3,
+          "stouffer_z": -0.8979,
+          "p_stouffer": 0.36924853616866493,
+          "sign_concordance": 0.667,
+          "q_bh": 0.47785104680650753
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_NAD_Salvage",
+          "n_regions": 3,
+          "stouffer_z": 0.3682,
+          "p_stouffer": 0.7126981185875639,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8135466201187553
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Pyrimidine",
+          "n_regions": 3,
+          "stouffer_z": 1.2415,
+          "p_stouffer": 0.21440482831710206,
+          "sign_concordance": 1.0,
+          "q_bh": 0.47785104680650753
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Synaptic_Vesicle",
+          "n_regions": 3,
+          "stouffer_z": -1.5664,
+          "p_stouffer": 0.1172536138808,
+          "sign_concordance": 1.0,
+          "q_bh": 0.47785104680650753
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "CDP_Cholinergic_a7nAChR",
+          "n_regions": 6,
+          "stouffer_z": 2.6078,
+          "p_stouffer": 0.0091133193377214,
+          "sign_concordance": 0.833,
+          "q_bh": 0.2004930254298708
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "CDP_Kennedy_PC",
+          "n_regions": 6,
+          "stouffer_z": 1.8785,
+          "p_stouffer": 0.06031270988191514,
+          "sign_concordance": 0.667,
+          "q_bh": 0.42623693748116337
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "CDP_Pyrimidine_P2Y2",
+          "n_regions": 6,
+          "stouffer_z": 1.1297,
+          "p_stouffer": 0.2585904714480386,
+          "sign_concordance": 0.833,
+          "q_bh": 0.8034163023218301
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "Core_CGR_M1_M4",
+          "n_regions": 6,
+          "stouffer_z": 1.1302,
+          "p_stouffer": 0.2583908788613014,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8034163023218301
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "M5_Vesicle_VATPase",
+          "n_regions": 6,
+          "stouffer_z": -0.6773,
+          "p_stouffer": 0.4982022907400535,
+          "sign_concordance": 0.5,
+          "q_bh": 0.8672051373451031
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "M7_Mito_Translation",
+          "n_regions": 6,
+          "stouffer_z": -0.9235,
+          "p_stouffer": 0.35574204039755564,
+          "sign_concordance": 0.833,
+          "q_bh": 0.8034163023218301
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "M7a_Mito_Ribosome_Transl",
+          "n_regions": 6,
+          "stouffer_z": -0.9358,
+          "p_stouffer": 0.34939154935760797,
+          "sign_concordance": 0.5,
+          "q_bh": 0.8034163023218301
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "M7b_Mito_Dynamics_Biogen",
+          "n_regions": 6,
+          "stouffer_z": -0.1429,
+          "p_stouffer": 0.886370853690928,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9750079390600209
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NAC_Astro_GSH",
+          "n_regions": 6,
+          "stouffer_z": -0.709,
+          "p_stouffer": 0.4783523299642868,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8672051373451031
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Bile_Secretion",
+          "n_regions": 6,
+          "stouffer_z": 0.0465,
+          "p_stouffer": 0.9628823956362185,
+          "sign_concordance": 0.833,
+          "q_bh": 0.9784937239435226
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Pancreatic_Secr",
+          "n_regions": 6,
+          "stouffer_z": -0.655,
+          "p_stouffer": 0.5124393993402881,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8672051373451031
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Salivary_Secretion",
+          "n_regions": 6,
+          "stouffer_z": -0.3716,
+          "p_stouffer": 0.7102074175416702,
+          "sign_concordance": 0.833,
+          "q_bh": 0.9750079390600209
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Steroid_Hormone",
+          "n_regions": 6,
+          "stouffer_z": -0.2199,
+          "p_stouffer": 0.8259388242748174,
+          "sign_concordance": 0.5,
+          "q_bh": 0.9750079390600209
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NMN_NAD_Salvage",
+          "n_regions": 6,
+          "stouffer_z": 0.5773,
+          "p_stouffer": 0.563750397132033,
+          "sign_concordance": 0.833,
+          "q_bh": 0.8858934812074805
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Cholinergic",
+          "n_regions": 6,
+          "stouffer_z": -0.3655,
+          "p_stouffer": 0.7147560902783529,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9750079390600209
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Glutamatergic",
+          "n_regions": 6,
+          "stouffer_z": 0.214,
+          "p_stouffer": 0.8305317887297152,
+          "sign_concordance": 0.5,
+          "q_bh": 0.9750079390600209
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Glutathione",
+          "n_regions": 6,
+          "stouffer_z": 0.027,
+          "p_stouffer": 0.9784937239435226,
+          "sign_concordance": 0.5,
+          "q_bh": 0.9784937239435226
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Kennedy_PC",
+          "n_regions": 6,
+          "stouffer_z": 0.9055,
+          "p_stouffer": 0.36518922832810463,
+          "sign_concordance": 0.833,
+          "q_bh": 0.8034163023218301
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Mito_Translation",
+          "n_regions": 6,
+          "stouffer_z": -1.3891,
+          "p_stouffer": 0.16480820144652197,
+          "sign_concordance": 0.833,
+          "q_bh": 0.7251560863646966
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_NAD_Salvage",
+          "n_regions": 6,
+          "stouffer_z": 0.1546,
+          "p_stouffer": 0.8771630053523158,
+          "sign_concordance": 0.833,
+          "q_bh": 0.9750079390600209
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Pyrimidine",
+          "n_regions": 6,
+          "stouffer_z": 1.9734,
+          "p_stouffer": 0.048444609037608784,
+          "sign_concordance": 0.833,
+          "q_bh": 0.42623693748116337
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Synaptic_Vesicle",
+          "n_regions": 6,
+          "stouffer_z": -1.7654,
+          "p_stouffer": 0.07749762499657516,
+          "sign_concordance": 0.667,
+          "q_bh": 0.42623693748116337
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "CDP_Cholinergic_a7nAChR",
+          "n_regions": 3,
+          "stouffer_z": 2.8769,
+          "p_stouffer": 0.00401545639133307,
+          "sign_concordance": 1.0,
+          "q_bh": 0.08834004060932754
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "CDP_Kennedy_PC",
+          "n_regions": 3,
+          "stouffer_z": 1.8796,
+          "p_stouffer": 0.06016119941152768,
+          "sign_concordance": 1.0,
+          "q_bh": 0.5697970703178753
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "CDP_Pyrimidine_P2Y2",
+          "n_regions": 3,
+          "stouffer_z": 0.4502,
+          "p_stouffer": 0.6525947559640637,
+          "sign_concordance": 1.0,
+          "q_bh": 0.771484904493001
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "Core_CGR_M1_M4",
+          "n_regions": 3,
+          "stouffer_z": 1.5494,
+          "p_stouffer": 0.1212820300372589,
+          "sign_concordance": 1.0,
+          "q_bh": 0.5697970703178753
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "M5_Vesicle_VATPase",
+          "n_regions": 3,
+          "stouffer_z": -0.944,
+          "p_stouffer": 0.3451674774370823,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7593684503615811
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "M7_Mito_Translation",
+          "n_regions": 3,
+          "stouffer_z": -1.1023,
+          "p_stouffer": 0.27032289885523575,
+          "sign_concordance": 1.0,
+          "q_bh": 0.7433879718518983
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "M7a_Mito_Ribosome_Transl",
+          "n_regions": 3,
+          "stouffer_z": -1.0039,
+          "p_stouffer": 0.31544803289301915,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7593684503615811
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "M7b_Mito_Dynamics_Biogen",
+          "n_regions": 3,
+          "stouffer_z": -0.418,
+          "p_stouffer": 0.6759532066818501,
+          "sign_concordance": 0.667,
+          "q_bh": 0.771484904493001
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NAC_Astro_GSH",
+          "n_regions": 3,
+          "stouffer_z": -0.8611,
+          "p_stouffer": 0.38916511416169686,
+          "sign_concordance": 1.0,
+          "q_bh": 0.771484904493001
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NEG_Bile_Secretion",
+          "n_regions": 3,
+          "stouffer_z": 0.3847,
+          "p_stouffer": 0.7004559515638693,
+          "sign_concordance": 0.667,
+          "q_bh": 0.771484904493001
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NEG_Pancreatic_Secr",
+          "n_regions": 3,
+          "stouffer_z": -0.73,
+          "p_stouffer": 0.4653989917137794,
+          "sign_concordance": 0.667,
+          "q_bh": 0.771484904493001
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NEG_Salivary_Secretion",
+          "n_regions": 3,
+          "stouffer_z": -0.3835,
+          "p_stouffer": 0.7013499131754555,
+          "sign_concordance": 1.0,
+          "q_bh": 0.771484904493001
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NEG_Steroid_Hormone",
+          "n_regions": 3,
+          "stouffer_z": -0.5191,
+          "p_stouffer": 0.6036993627763334,
+          "sign_concordance": 0.667,
+          "q_bh": 0.771484904493001
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NMN_NAD_Salvage",
+          "n_regions": 3,
+          "stouffer_z": 0.5053,
+          "p_stouffer": 0.6133256410996886,
+          "sign_concordance": 1.0,
+          "q_bh": 0.771484904493001
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Cholinergic",
+          "n_regions": 3,
+          "stouffer_z": -0.2763,
+          "p_stouffer": 0.7823348503259884,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8195888908177021
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Glutamatergic",
+          "n_regions": 3,
+          "stouffer_z": 0.1605,
+          "p_stouffer": 0.8724661737413097,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8724661737413097
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Glutathione",
+          "n_regions": 3,
+          "stouffer_z": -0.5997,
+          "p_stouffer": 0.5486739680434858,
+          "sign_concordance": 0.667,
+          "q_bh": 0.771484904493001
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Kennedy_PC",
+          "n_regions": 3,
+          "stouffer_z": 1.5161,
+          "p_stouffer": 0.12949933416315348,
+          "sign_concordance": 1.0,
+          "q_bh": 0.5697970703178753
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Mito_Translation",
+          "n_regions": 3,
+          "stouffer_z": -1.2627,
+          "p_stouffer": 0.20671307173788844,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7151288905084078
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_NAD_Salvage",
+          "n_regions": 3,
+          "stouffer_z": -0.5226,
+          "p_stouffer": 0.6012432578984643,
+          "sign_concordance": 0.667,
+          "q_bh": 0.771484904493001
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Pyrimidine",
+          "n_regions": 3,
+          "stouffer_z": 1.2067,
+          "p_stouffer": 0.2275410106163116,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7151288905084078
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Synaptic_Vesicle",
+          "n_regions": 3,
+          "stouffer_z": -1.6988,
+          "p_stouffer": 0.08935622479021085,
+          "sign_concordance": 0.667,
+          "q_bh": 0.5697970703178753
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "CDP_Cholinergic_a7nAChR",
+          "n_regions": 3,
+          "stouffer_z": 0.811,
+          "p_stouffer": 0.41736342025062956,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "CDP_Kennedy_PC",
+          "n_regions": 3,
+          "stouffer_z": 0.777,
+          "p_stouffer": 0.4371642498183498,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "CDP_Pyrimidine_P2Y2",
+          "n_regions": 3,
+          "stouffer_z": 1.1475,
+          "p_stouffer": 0.2511678037201771,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "Core_CGR_M1_M4",
+          "n_regions": 3,
+          "stouffer_z": 0.0489,
+          "p_stouffer": 0.9609727199359023,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9889318303198954
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "M5_Vesicle_VATPase",
+          "n_regions": 3,
+          "stouffer_z": -0.0139,
+          "p_stouffer": 0.9889318303198953,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9889318303198954
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "M7_Mito_Translation",
+          "n_regions": 3,
+          "stouffer_z": -0.2037,
+          "p_stouffer": 0.8385726120045034,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "M7a_Mito_Ribosome_Transl",
+          "n_regions": 3,
+          "stouffer_z": -0.3195,
+          "p_stouffer": 0.7493300801649858,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "M7b_Mito_Dynamics_Biogen",
+          "n_regions": 3,
+          "stouffer_z": 0.2159,
+          "p_stouffer": 0.8290628998024728,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NAC_Astro_GSH",
+          "n_regions": 3,
+          "stouffer_z": -0.1415,
+          "p_stouffer": 0.8874895585357852,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NEG_Bile_Secretion",
+          "n_regions": 3,
+          "stouffer_z": -0.3189,
+          "p_stouffer": 0.7498083621737077,
+          "sign_concordance": 1.0,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NEG_Pancreatic_Secr",
+          "n_regions": 3,
+          "stouffer_z": -0.1964,
+          "p_stouffer": 0.8443076037883612,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NEG_Salivary_Secretion",
+          "n_regions": 3,
+          "stouffer_z": -0.142,
+          "p_stouffer": 0.887087014235319,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NEG_Steroid_Hormone",
+          "n_regions": 3,
+          "stouffer_z": 0.2081,
+          "p_stouffer": 0.8351634475109024,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NMN_NAD_Salvage",
+          "n_regions": 3,
+          "stouffer_z": 0.3111,
+          "p_stouffer": 0.7557512036118437,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Cholinergic",
+          "n_regions": 3,
+          "stouffer_z": -0.2406,
+          "p_stouffer": 0.8098778944239365,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Glutamatergic",
+          "n_regions": 3,
+          "stouffer_z": 0.1421,
+          "p_stouffer": 0.8869673143751016,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Glutathione",
+          "n_regions": 3,
+          "stouffer_z": 0.6379,
+          "p_stouffer": 0.5235571120973991,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Kennedy_PC",
+          "n_regions": 3,
+          "stouffer_z": -0.2355,
+          "p_stouffer": 0.8138373423834954,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Mito_Translation",
+          "n_regions": 3,
+          "stouffer_z": -0.7018,
+          "p_stouffer": 0.4828029774858129,
+          "sign_concordance": 1.0,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_NAD_Salvage",
+          "n_regions": 3,
+          "stouffer_z": 0.7412,
+          "p_stouffer": 0.4585699660768765,
+          "sign_concordance": 1.0,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Pyrimidine",
+          "n_regions": 3,
+          "stouffer_z": 1.5842,
+          "p_stouffer": 0.11315759763127442,
+          "sign_concordance": 1.0,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "BP_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Synaptic_Vesicle",
+          "n_regions": 3,
+          "stouffer_z": -0.7978,
+          "p_stouffer": 0.42496320557152667,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9762385143893637
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "CDP_Cholinergic_a7nAChR",
+          "n_regions": 6,
+          "stouffer_z": 1.3936,
+          "p_stouffer": 0.16343585343716305,
+          "sign_concordance": 0.833,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "CDP_Kennedy_PC",
+          "n_regions": 6,
+          "stouffer_z": 0.3479,
+          "p_stouffer": 0.7278793839725692,
+          "sign_concordance": 0.5,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "CDP_Pyrimidine_P2Y2",
+          "n_regions": 6,
+          "stouffer_z": 2.2316,
+          "p_stouffer": 0.025638208163309244,
+          "sign_concordance": 1.0,
+          "q_bh": 0.2820202897964017
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "Core_CGR_M1_M4",
+          "n_regions": 6,
+          "stouffer_z": -0.5789,
+          "p_stouffer": 0.5626672834526829,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "M5_Vesicle_VATPase",
+          "n_regions": 6,
+          "stouffer_z": -0.398,
+          "p_stouffer": 0.6906484544761962,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "M7_Mito_Translation",
+          "n_regions": 6,
+          "stouffer_z": -0.5448,
+          "p_stouffer": 0.585899162776006,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "M7a_Mito_Ribosome_Transl",
+          "n_regions": 6,
+          "stouffer_z": -0.1911,
+          "p_stouffer": 0.8484190123640016,
+          "sign_concordance": 0.5,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "M7b_Mito_Dynamics_Biogen",
+          "n_regions": 6,
+          "stouffer_z": -0.2697,
+          "p_stouffer": 0.787382865483024,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NAC_Astro_GSH",
+          "n_regions": 6,
+          "stouffer_z": -0.0593,
+          "p_stouffer": 0.9527490131401379,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Bile_Secretion",
+          "n_regions": 6,
+          "stouffer_z": 1.1348,
+          "p_stouffer": 0.25644966354006526,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Pancreatic_Secr",
+          "n_regions": 6,
+          "stouffer_z": 0.4185,
+          "p_stouffer": 0.6755777080117868,
+          "sign_concordance": 0.5,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Salivary_Secretion",
+          "n_regions": 6,
+          "stouffer_z": 0.391,
+          "p_stouffer": 0.6958131606052158,
+          "sign_concordance": 0.5,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Steroid_Hormone",
+          "n_regions": 6,
+          "stouffer_z": 0.4318,
+          "p_stouffer": 0.6658889717750575,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NMN_NAD_Salvage",
+          "n_regions": 6,
+          "stouffer_z": -0.2642,
+          "p_stouffer": 0.791618069479489,
+          "sign_concordance": 0.5,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Cholinergic",
+          "n_regions": 6,
+          "stouffer_z": -0.2002,
+          "p_stouffer": 0.8412947161168509,
+          "sign_concordance": 0.5,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Glutamatergic",
+          "n_regions": 6,
+          "stouffer_z": 0.5117,
+          "p_stouffer": 0.6088513783942979,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Glutathione",
+          "n_regions": 6,
+          "stouffer_z": -0.0797,
+          "p_stouffer": 0.9365071621978472,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Kennedy_PC",
+          "n_regions": 6,
+          "stouffer_z": 1.329,
+          "p_stouffer": 0.1838542922361367,
+          "sign_concordance": 0.833,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Mito_Translation",
+          "n_regions": 6,
+          "stouffer_z": -1.0901,
+          "p_stouffer": 0.27564753224612315,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_NAD_Salvage",
+          "n_regions": 6,
+          "stouffer_z": 0.8746,
+          "p_stouffer": 0.3817856678758573,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Pyrimidine",
+          "n_regions": 6,
+          "stouffer_z": 2.5435,
+          "p_stouffer": 0.01097453791450857,
+          "sign_concordance": 1.0,
+          "q_bh": 0.24143983411918857
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "STD_Synaptic_Vesicle",
+          "n_regions": 6,
+          "stouffer_z": -0.1516,
+          "p_stouffer": 0.8795080037737641,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9527490131401379
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "CDP_Cholinergic_a7nAChR",
+          "n_regions": 3,
+          "stouffer_z": 1.064,
+          "p_stouffer": 0.28731455664319705,
+          "sign_concordance": 1.0,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "CDP_Kennedy_PC",
+          "n_regions": 3,
+          "stouffer_z": -0.3919,
+          "p_stouffer": 0.6951374911457255,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "CDP_Pyrimidine_P2Y2",
+          "n_regions": 3,
+          "stouffer_z": 2.0131,
+          "p_stouffer": 0.04410634183652086,
+          "sign_concordance": 1.0,
+          "q_bh": 0.48516976020172947
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "Core_CGR_M1_M4",
+          "n_regions": 3,
+          "stouffer_z": -1.3102,
+          "p_stouffer": 0.19013321509156655,
+          "sign_concordance": 1.0,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "M5_Vesicle_VATPase",
+          "n_regions": 3,
+          "stouffer_z": 0.1679,
+          "p_stouffer": 0.8666631143140134,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "M7_Mito_Translation",
+          "n_regions": 3,
+          "stouffer_z": 0.3881,
+          "p_stouffer": 0.6979399923937951,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "M7a_Mito_Ribosome_Transl",
+          "n_regions": 3,
+          "stouffer_z": 1.2078,
+          "p_stouffer": 0.22713894018137715,
+          "sign_concordance": 1.0,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "M7b_Mito_Dynamics_Biogen",
+          "n_regions": 3,
+          "stouffer_z": -0.6516,
+          "p_stouffer": 0.5146351414001242,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NAC_Astro_GSH",
+          "n_regions": 3,
+          "stouffer_z": -0.2748,
+          "p_stouffer": 0.7834865081146651,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NEG_Bile_Secretion",
+          "n_regions": 3,
+          "stouffer_z": 0.1463,
+          "p_stouffer": 0.8837197444519064,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NEG_Pancreatic_Secr",
+          "n_regions": 3,
+          "stouffer_z": 0.0029,
+          "p_stouffer": 0.9976674498386412,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9976674498386412
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NEG_Salivary_Secretion",
+          "n_regions": 3,
+          "stouffer_z": -0.1837,
+          "p_stouffer": 0.8542416380601512,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NEG_Steroid_Hormone",
+          "n_regions": 3,
+          "stouffer_z": -0.2953,
+          "p_stouffer": 0.7677500389974252,
+          "sign_concordance": 1.0,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "NMN_NAD_Salvage",
+          "n_regions": 3,
+          "stouffer_z": 0.2027,
+          "p_stouffer": 0.8394026392169147,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Cholinergic",
+          "n_regions": 3,
+          "stouffer_z": -0.4254,
+          "p_stouffer": 0.6705125857326015,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Glutamatergic",
+          "n_regions": 3,
+          "stouffer_z": 0.5328,
+          "p_stouffer": 0.5941573918245509,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Glutathione",
+          "n_regions": 3,
+          "stouffer_z": 0.8337,
+          "p_stouffer": 0.40445847610005325,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Kennedy_PC",
+          "n_regions": 3,
+          "stouffer_z": 0.8165,
+          "p_stouffer": 0.4141880789133032,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Mito_Translation",
+          "n_regions": 3,
+          "stouffer_z": 0.3799,
+          "p_stouffer": 0.7040129177117342,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_NAD_Salvage",
+          "n_regions": 3,
+          "stouffer_z": 0.5137,
+          "p_stouffer": 0.6074734824345618,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Pyrimidine",
+          "n_regions": 3,
+          "stouffer_z": 2.5055,
+          "p_stouffer": 0.012227298843553076,
+          "sign_concordance": 1.0,
+          "q_bh": 0.26900057455816767
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Cortical_3",
+          "cassette": "STD_Synaptic_Vesicle",
+          "n_regions": 3,
+          "stouffer_z": 0.2941,
+          "p_stouffer": 0.76870603561104,
+          "sign_concordance": 0.667,
+          "q_bh": 0.9258016370448543
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "CDP_Cholinergic_a7nAChR",
+          "n_regions": 3,
+          "stouffer_z": 0.9068,
+          "p_stouffer": 0.36449730929170354,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7378720926566935
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "CDP_Kennedy_PC",
+          "n_regions": 3,
+          "stouffer_z": 0.884,
+          "p_stouffer": 0.3767149934295113,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7378720926566935
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "CDP_Pyrimidine_P2Y2",
+          "n_regions": 3,
+          "stouffer_z": 1.1429,
+          "p_stouffer": 0.25305989455308875,
+          "sign_concordance": 1.0,
+          "q_bh": 0.7378720926566935
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "Core_CGR_M1_M4",
+          "n_regions": 3,
+          "stouffer_z": 0.4915,
+          "p_stouffer": 0.6230592877408434,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7615169072388086
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "M5_Vesicle_VATPase",
+          "n_regions": 3,
+          "stouffer_z": -0.7307,
+          "p_stouffer": 0.4649499103891669,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7378720926566935
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "M7_Mito_Translation",
+          "n_regions": 3,
+          "stouffer_z": -1.1585,
+          "p_stouffer": 0.24663978856505053,
+          "sign_concordance": 1.0,
+          "q_bh": 0.7378720926566935
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "M7a_Mito_Ribosome_Transl",
+          "n_regions": 3,
+          "stouffer_z": -1.4781,
+          "p_stouffer": 0.13938934460533575,
+          "sign_concordance": 1.0,
+          "q_bh": 0.7378720926566935
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "M7b_Mito_Dynamics_Biogen",
+          "n_regions": 3,
+          "stouffer_z": 0.2702,
+          "p_stouffer": 0.7869995478577003,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8868700547820176
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NAC_Astro_GSH",
+          "n_regions": 3,
+          "stouffer_z": 0.191,
+          "p_stouffer": 0.8485419088001495,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8868700547820176
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NEG_Bile_Secretion",
+          "n_regions": 3,
+          "stouffer_z": 1.4586,
+          "p_stouffer": 0.14466806051006828,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7378720926566935
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NEG_Pancreatic_Secr",
+          "n_regions": 3,
+          "stouffer_z": 0.5889,
+          "p_stouffer": 0.5559065836288088,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7615169072388086
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NEG_Salivary_Secretion",
+          "n_regions": 3,
+          "stouffer_z": 0.7366,
+          "p_stouffer": 0.4613436297604502,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7378720926566935
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NEG_Steroid_Hormone",
+          "n_regions": 3,
+          "stouffer_z": 0.906,
+          "p_stouffer": 0.3649504789874587,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7378720926566935
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "NMN_NAD_Salvage",
+          "n_regions": 3,
+          "stouffer_z": -0.5763,
+          "p_stouffer": 0.5644076476123481,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7615169072388086
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Cholinergic",
+          "n_regions": 3,
+          "stouffer_z": 0.1423,
+          "p_stouffer": 0.8868700547820177,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8868700547820176
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Glutamatergic",
+          "n_regions": 3,
+          "stouffer_z": 0.1909,
+          "p_stouffer": 0.8486420633044378,
+          "sign_concordance": 0.667,
+          "q_bh": 0.8868700547820176
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Glutathione",
+          "n_regions": 3,
+          "stouffer_z": -0.9463,
+          "p_stouffer": 0.3439740619714111,
+          "sign_concordance": 1.0,
+          "q_bh": 0.7378720926566935
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Kennedy_PC",
+          "n_regions": 3,
+          "stouffer_z": 1.0629,
+          "p_stouffer": 0.2878195965534355,
+          "sign_concordance": 1.0,
+          "q_bh": 0.7378720926566935
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Mito_Translation",
+          "n_regions": 3,
+          "stouffer_z": -1.9216,
+          "p_stouffer": 0.054654533316892705,
+          "sign_concordance": 1.0,
+          "q_bh": 0.7378720926566935
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_NAD_Salvage",
+          "n_regions": 3,
+          "stouffer_z": 0.7232,
+          "p_stouffer": 0.46955496805425956,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7378720926566935
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Pyrimidine",
+          "n_regions": 3,
+          "stouffer_z": 1.0915,
+          "p_stouffer": 0.2750315568606003,
+          "sign_concordance": 1.0,
+          "q_bh": 0.7378720926566935
+        },
+        {
+          "contrast": "MDD_vs_CTRL",
+          "scope": "Subcortical_3",
+          "cassette": "STD_Synaptic_Vesicle",
+          "n_regions": 3,
+          "stouffer_z": -0.5085,
+          "p_stouffer": 0.6111359255299038,
+          "sign_concordance": 0.667,
+          "q_bh": 0.7615169072388086
+        }
+      ],
+      "negative_control_calibration": [
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Bile_Secretion",
+          "n_regions": 6,
+          "stouffer_z": -0.2297,
+          "p_stouffer": 0.8183041092875916,
+          "sign_concordance": 0.5,
+          "q_bh": 0.8572709716346198
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Pancreatic_Secr",
+          "n_regions": 6,
+          "stouffer_z": -1.3048,
+          "p_stouffer": 0.19194510177481328,
+          "sign_concordance": 0.5,
+          "q_bh": 0.5041003192076321
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Salivary_Secretion",
+          "n_regions": 6,
+          "stouffer_z": -1.5092,
+          "p_stouffer": 0.13125426513412514,
+          "sign_concordance": 0.667,
+          "q_bh": 0.4812656388251255
+        },
+        {
+          "contrast": "SCZ_vs_CTRL",
+          "scope": "All_6_Regions",
+          "cassette": "NEG_Steroid_Hormone",
+          "n_regions": 6,
+          "stouffer_z": -1.5139,
+          "p_stouffer": 0.1300441089264814,
+          "sign_concordance": 1.0,
+          "q_bh": 0.4812656388251255
+        }
+      ],
+      "mito_pc_coupling_meta": [
+        {
+          "axis_a": "M7_Mito_Translation",
+          "axis_b": "CDP_Kennedy_PC",
+          "n_regions": 6,
+          "meta_r_all": -0.025,
+          "p_meta_all": 0.8277008929502485,
+          "I2_all": 83.5,
+          "meta_r_ctrl": -0.0873,
+          "meta_r_scz": -0.12,
+          "delta_r_scz_minus_ctrl": -0.0327,
+          "p_uncoupling": 0.8674233801057262,
+          "region_details": [
+            {
+              "region": "53987_Hippocampus",
+              "r_all": 0.2788,
+              "r_ctrl": 0.0042,
+              "r_scz": -0.0193,
+              "delta_r": -0.0235
+            },
+            {
+              "region": "53987_PFC_BA46",
+              "r_all": 0.1947,
+              "r_ctrl": 0.1674,
+              "r_scz": 0.0473,
+              "delta_r": -0.1201
+            },
+            {
+              "region": "53987_Striatum",
+              "r_all": 0.1259,
+              "r_ctrl": 0.4783,
+              "r_scz": 0.0897,
+              "delta_r": -0.3886
+            },
+            {
+              "region": "80655_AnCg",
+              "r_all": -0.2857,
+              "r_ctrl": -0.532,
+              "r_scz": -0.2,
+              "delta_r": 0.332
+            },
+            {
+              "region": "80655_DLPFC",
+              "r_all": -0.3858,
+              "r_ctrl": -0.4556,
+              "r_scz": -0.4693,
+              "delta_r": -0.0136
+            },
+            {
+              "region": "80655_nAcc",
+              "r_all": -0.0227,
+              "r_ctrl": -0.0395,
+              "r_scz": 0.0385,
+              "delta_r": 0.0779
+            }
+          ]
+        },
+        {
+          "axis_a": "M7a_Mito_Ribosome_Transl",
+          "axis_b": "CDP_Kennedy_PC",
+          "n_regions": 6,
+          "meta_r_all": -0.1053,
+          "p_meta_all": 0.2096484303958117,
+          "I2_all": 69.4,
+          "meta_r_ctrl": -0.1221,
+          "meta_r_scz": -0.1825,
+          "delta_r_scz_minus_ctrl": -0.0604,
+          "p_uncoupling": 0.7020133098267696,
+          "region_details": [
+            {
+              "region": "53987_Hippocampus",
+              "r_all": 0.0937,
+              "r_ctrl": -0.0963,
+              "r_scz": -0.2183,
+              "delta_r": -0.1219
+            },
+            {
+              "region": "53987_PFC_BA46",
+              "r_all": 0.0683,
+              "r_ctrl": 0.0177,
+              "r_scz": 0.0291,
+              "delta_r": 0.0114
+            },
+            {
+              "region": "53987_Striatum",
+              "r_all": -0.0565,
+              "r_ctrl": 0.2716,
+              "r_scz": 0.0301,
+              "delta_r": -0.2415
+            },
+            {
+              "region": "80655_AnCg",
+              "r_all": -0.1714,
+              "r_ctrl": -0.0984,
+              "r_scz": -0.0894,
+              "delta_r": 0.009
+            },
+            {
+              "region": "80655_DLPFC",
+              "r_all": -0.4287,
+              "r_ctrl": -0.5676,
+              "r_scz": -0.5273,
+              "delta_r": 0.0403
+            },
+            {
+              "region": "80655_nAcc",
+              "r_all": -0.0675,
+              "r_ctrl": -0.0941,
+              "r_scz": -0.1416,
+              "delta_r": -0.0475
+            }
+          ]
+        },
+        {
+          "axis_a": "M7_Mito_Translation",
+          "axis_b": "NMN_NAD_Salvage",
+          "n_regions": 6,
+          "meta_r_all": 0.0628,
+          "p_meta_all": 0.4533362411288743,
+          "I2_all": 69.1,
+          "meta_r_ctrl": 0.1001,
+          "meta_r_scz": 0.183,
+          "delta_r_scz_minus_ctrl": 0.083,
+          "p_uncoupling": 0.6894564562073264,
+          "region_details": [
+            {
+              "region": "53987_Hippocampus",
+              "r_all": 0.3325,
+              "r_ctrl": 0.0879,
+              "r_scz": 0.3531,
+              "delta_r": 0.2653
+            },
+            {
+              "region": "53987_PFC_BA46",
+              "r_all": -0.1447,
+              "r_ctrl": -0.0413,
+              "r_scz": -0.1995,
+              "delta_r": -0.1582
+            },
+            {
+              "region": "53987_Striatum",
+              "r_all": 0.204,
+              "r_ctrl": 0.6226,
+              "r_scz": 0.2611,
+              "delta_r": -0.3615
+            },
+            {
+              "region": "80655_AnCg",
+              "r_all": 0.0214,
+              "r_ctrl": 0.2857,
+              "r_scz": 0.0207,
+              "delta_r": -0.265
+            },
+            {
+              "region": "80655_DLPFC",
+              "r_all": -0.1891,
+              "r_ctrl": -0.3226,
+              "r_scz": -0.1278,
+              "delta_r": 0.1948
+            },
+            {
+              "region": "80655_nAcc",
+              "r_all": 0.1605,
+              "r_ctrl": -0.0715,
+              "r_scz": 0.643,
+              "delta_r": 0.7145
+            }
+          ]
+        },
+        {
+          "axis_a": "M7_Mito_Translation",
+          "axis_b": "NAC_Astro_GSH",
+          "n_regions": 6,
+          "meta_r_all": 0.4606,
+          "p_meta_all": 1.4621314834014136e-12,
+          "I2_all": 56.2,
+          "meta_r_ctrl": 0.4738,
+          "meta_r_scz": 0.4353,
+          "delta_r_scz_minus_ctrl": -0.0386,
+          "p_uncoupling": 0.811138485502691,
+          "region_details": [
+            {
+              "region": "53987_Hippocampus",
+              "r_all": 0.3711,
+              "r_ctrl": 0.2812,
+              "r_scz": 0.1629,
+              "delta_r": -0.1182
+            },
+            {
+              "region": "53987_PFC_BA46",
+              "r_all": 0.3401,
+              "r_ctrl": 0.3337,
+              "r_scz": 0.4479,
+              "delta_r": 0.1142
+            },
+            {
+              "region": "53987_Striatum",
+              "r_all": 0.3685,
+              "r_ctrl": 0.5258,
+              "r_scz": 0.0974,
+              "delta_r": -0.4284
+            },
+            {
+              "region": "80655_AnCg",
+              "r_all": 0.4159,
+              "r_ctrl": 0.2663,
+              "r_scz": 0.6875,
+              "delta_r": 0.4211
+            },
+            {
+              "region": "80655_DLPFC",
+              "r_all": 0.6585,
+              "r_ctrl": 0.7518,
+              "r_scz": 0.7577,
+              "delta_r": 0.0059
+            },
+            {
+              "region": "80655_nAcc",
+              "r_all": 0.5219,
+              "r_ctrl": 0.5081,
+              "r_scz": 0.1277,
+              "delta_r": -0.3805
+            }
+          ]
+        },
+        {
+          "axis_a": "M7_Mito_Translation",
+          "axis_b": "Core_CGR_M1_M4",
+          "n_regions": 6,
+          "meta_r_all": -0.0064,
+          "p_meta_all": 0.9607732250344779,
+          "I2_all": 87.2,
+          "meta_r_ctrl": -0.1604,
+          "meta_r_scz": 0.2755,
+          "delta_r_scz_minus_ctrl": 0.4359,
+          "p_uncoupling": 0.034975620590269096,
+          "region_details": [
+            {
+              "region": "53987_Hippocampus",
+              "r_all": -0.5706,
+              "r_ctrl": -0.6415,
+              "r_scz": -0.0843,
+              "delta_r": 0.5571
+            },
+            {
+              "region": "53987_PFC_BA46",
+              "r_all": 0.1118,
+              "r_ctrl": -0.1262,
+              "r_scz": 0.546,
+              "delta_r": 0.6722
+            },
+            {
+              "region": "53987_Striatum",
+              "r_all": 0.0339,
+              "r_ctrl": -0.3179,
+              "r_scz": 0.1008,
+              "delta_r": 0.4187
+            },
+            {
+              "region": "80655_AnCg",
+              "r_all": 0.3137,
+              "r_ctrl": 0.4606,
+              "r_scz": 0.5527,
+              "delta_r": 0.0921
+            },
+            {
+              "region": "80655_DLPFC",
+              "r_all": 0.005,
+              "r_ctrl": -0.3571,
+              "r_scz": 0.2691,
+              "delta_r": 0.6262
+            },
+            {
+              "region": "80655_nAcc",
+              "r_all": 0.1135,
+              "r_ctrl": 0.0569,
+              "r_scz": 0.1133,
+              "delta_r": 0.0564
+            }
+          ]
+        },
+        {
+          "axis_a": "M7_Mito_Translation",
+          "axis_b": "M5_Vesicle_VATPase",
+          "n_regions": 6,
+          "meta_r_all": 0.2951,
+          "p_meta_all": 5.59553947507207e-08,
+          "I2_all": 30.9,
+          "meta_r_ctrl": 0.2187,
+          "meta_r_scz": 0.3983,
+          "delta_r_scz_minus_ctrl": 0.1796,
+          "p_uncoupling": 0.33398285134894834,
+          "region_details": [
+            {
+              "region": "53987_Hippocampus",
+              "r_all": 0.1718,
+              "r_ctrl": 0.0203,
+              "r_scz": 0.1299,
+              "delta_r": 0.1095
+            },
+            {
+              "region": "53987_PFC_BA46",
+              "r_all": 0.3745,
+              "r_ctrl": -0.144,
+              "r_scz": 0.8055,
+              "delta_r": 0.9496
+            },
+            {
+              "region": "53987_Striatum",
+              "r_all": 0.4077,
+              "r_ctrl": 0.3487,
+              "r_scz": 0.2304,
+              "delta_r": -0.1183
+            },
+            {
+              "region": "80655_AnCg",
+              "r_all": 0.4155,
+              "r_ctrl": 0.6704,
+              "r_scz": 0.5418,
+              "delta_r": -0.1286
+            },
+            {
+              "region": "80655_DLPFC",
+              "r_all": 0.2561,
+              "r_ctrl": 0.2988,
+              "r_scz": 0.3374,
+              "delta_r": 0.0386
+            },
+            {
+              "region": "80655_nAcc",
+              "r_all": 0.1304,
+              "r_ctrl": -0.0819,
+              "r_scz": 0.1563,
+              "delta_r": 0.2382
+            }
+          ]
+        },
+        {
+          "axis_a": "CDP_Kennedy_PC",
+          "axis_b": "Core_CGR_M1_M4",
+          "n_regions": 6,
+          "meta_r_all": 0.0423,
+          "p_meta_all": 0.6118733077958454,
+          "I2_all": 68.8,
+          "meta_r_ctrl": 0.0722,
+          "meta_r_scz": -0.0136,
+          "delta_r_scz_minus_ctrl": -0.0858,
+          "p_uncoupling": 0.6585153675312427,
+          "region_details": [
+            {
+              "region": "53987_Hippocampus",
+              "r_all": -0.1407,
+              "r_ctrl": -0.103,
+              "r_scz": 0.2039,
+              "delta_r": 0.3069
+            },
+            {
+              "region": "53987_PFC_BA46",
+              "r_all": 0.4359,
+              "r_ctrl": 0.6299,
+              "r_scz": 0.2931,
+              "delta_r": -0.3368
+            },
+            {
+              "region": "53987_Striatum",
+              "r_all": 0.013,
+              "r_ctrl": 0.1686,
+              "r_scz": -0.2512,
+              "delta_r": -0.4198
+            },
+            {
+              "region": "80655_AnCg",
+              "r_all": -0.1036,
+              "r_ctrl": -0.3167,
+              "r_scz": -0.1517,
+              "delta_r": 0.165
+            },
+            {
+              "region": "80655_DLPFC",
+              "r_all": 0.0337,
+              "r_ctrl": 0.2802,
+              "r_scz": 0.0424,
+              "delta_r": -0.2378
+            },
+            {
+              "region": "80655_nAcc",
+              "r_all": 0.007,
+              "r_ctrl": -0.2873,
+              "r_scz": -0.0724,
+              "delta_r": 0.2148
+            }
+          ]
+        },
+        {
+          "axis_a": "CDP_Kennedy_PC",
+          "axis_b": "M5_Vesicle_VATPase",
+          "n_regions": 6,
+          "meta_r_all": -0.0681,
+          "p_meta_all": 0.3071713465693603,
+          "I2_all": 51.3,
+          "meta_r_ctrl": -0.138,
+          "meta_r_scz": -0.2139,
+          "delta_r_scz_minus_ctrl": -0.0759,
+          "p_uncoupling": 0.6742751770833841,
+          "region_details": [
+            {
+              "region": "53987_Hippocampus",
+              "r_all": -0.0825,
+              "r_ctrl": -0.4975,
+              "r_scz": -0.2323,
+              "delta_r": 0.2652
+            },
+            {
+              "region": "53987_PFC_BA46",
+              "r_all": 0.1988,
+              "r_ctrl": 0.4382,
+              "r_scz": -0.2261,
+              "delta_r": -0.6643
+            },
+            {
+              "region": "53987_Striatum",
+              "r_all": -0.1443,
+              "r_ctrl": 0.2373,
+              "r_scz": -0.3217,
+              "delta_r": -0.5589
+            },
+            {
+              "region": "80655_AnCg",
+              "r_all": -0.1435,
+              "r_ctrl": -0.354,
+              "r_scz": -0.3066,
+              "delta_r": 0.0474
+            },
+            {
+              "region": "80655_DLPFC",
+              "r_all": -0.2552,
+              "r_ctrl": -0.3683,
+              "r_scz": -0.173,
+              "delta_r": 0.1954
+            },
+            {
+              "region": "80655_nAcc",
+              "r_all": 0.0523,
+              "r_ctrl": -0.1862,
+              "r_scz": -0.045,
+              "delta_r": 0.1412
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

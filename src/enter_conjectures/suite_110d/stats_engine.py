@@ -1,7 +1,8 @@
-from pathlib import Path
 """Statistical inference engine for Suite 110D integrating cheungngo/enter-genomics algorithms."""
 
 from __future__ import annotations
+
+from pathlib import Path
 
 import math
 import os

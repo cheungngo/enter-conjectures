@@ -1,0 +1,67 @@
+{
+  "suite_id": "107B",
+  "suite_revision": "107B-R2",
+  "arm_id": "107BvS",
+  "enter_sis": "4.4",
+  "enter_core_version": "2.1.0",
+  "enter_coloc_version": "3.1.0",
+  "enter_cell_version": "0.1.0",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "generated_utc": "2026-12-22T04:11:29Z",
+  "status": "PASS",
+  "execution_grade": "A+",
+  "finding_grade": "C",
+  "dataset": "GSE186814",
+  "n_sc_libraries": 4,
+  "library_titles": [
+    "U1 NC scRNA-seq",
+    "U1 VPA scRNA-seq",
+    "U2 NC scRNA-seq",
+    "U2 VPA scRNA-seq"
+  ],
+  "n_independent_donors": 2,
+  "pseudoreplication_guard": "ENFORCED: 4 pooled libraries (2 lines) cannot support cell-level p-values or population sex inference",
+  "missingness_flags": [
+    "bot_MISS[SEX_LINE_CONFOUNDED]",
+    "bot_MISS[INSUFFICIENT_BIOLOGICAL_REPLICATES]"
+  ],
+  "paired_bulk_lineage_effects": {
+    "Radial_Glia": {
+      "n_genes": 2,
+      "mean_effect": -0.15873478392036297,
+      "mean_abs_effect": 0.18636222486534618,
+      "mwu_p_abs_greater": 0.9788597754155038
+    },
+    "Neural_Crest": {
+      "n_genes": 4,
+      "mean_effect": -1.862104496254817,
+      "mean_abs_effect": 1.862104496254817,
+      "mwu_p_abs_greater": 0.2389879338607801
+    },
+    "Inhibitory_Neurons": {
+      "n_genes": 2,
+      "mean_effect": 0.5326145160246647,
+      "mean_abs_effect": 0.5326145160246647,
+      "mwu_p_abs_greater": 0.8835557740527267
+    },
+    "Excitatory_Neurons": {
+      "n_genes": 3,
+      "mean_effect": 2.030355818443581,
+      "mean_abs_effect": 2.4462571272856968,
+      "mwu_p_abs_greater": 0.2096895494917947
+    },
+    "Oligodendrocytes": {
+      "n_genes": 2,
+      "mean_effect": -1.3710441409604508,
+      "mean_abs_effect": 1.5786591350317871,
+      "mwu_p_abs_greater": 0.6523155053803715
+    },
+    "Senescence_AP1": {
+      "n_genes": 5,
+      "mean_effect": 0.9885342244789008,
+      "mean_abs_effect": 2.6872092661223754,
+      "mwu_p_abs_greater": 0.059940149668798764
+    }
+  }
+}

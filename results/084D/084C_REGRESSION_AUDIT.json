@@ -1,0 +1,16 @@
+{
+  "defect_084CvB_reproduced": true,
+  "defect_084CvB_n_false_cross_tissue_flips": 3,
+  "defect_084CvB_affected_genes": [
+    "MCL1",
+    "BAX",
+    "ITPR1"
+  ],
+  "defect_084CvB_remediation_rule": "Require identical variant_id + effect_allele + gene across >=2 distinct tissues with opposite NES signs.",
+  "defect_084CvL_reproduced": true,
+  "defect_084CvL_n_null_modules": 9,
+  "defect_084CvL_total_modules": 9,
+  "defect_084CvL_predecessor_status": "COMPLETED",
+  "defect_084CvL_predecessor_grade": "A",
+  "defect_084CvL_remediation_rule": "Root-cause GSE113957 FPKM ID/sample alignment and fail suite if any COMPLETED module has null rho/p without typed missing_reason."
+}

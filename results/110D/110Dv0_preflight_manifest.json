@@ -1,11 +1,11 @@
 {
   "study_id": "110Dv0",
   "title": "Public-Data Discovery, Download Integrity, Modality and Donor Audit",
-  "generated_utc": "2026-12-20T19:23:42Z",
+  "generated_utc": "2026-12-22T06:50:06Z",
   "governance": {
     "programme": "EC-2026",
     "suite": "110D",
-    "revision": "110D-R2",
+    "revision": "110D-R3",
     "governance_spec": "ENTER-SIS-4.4",
     "PUBLIC_DATA_ONLY": true,
     "CONTROLLED_ACCESS_DATA": false,
@@ -25,7 +25,7 @@
   "geo_accessions_audited": 15,
   "geo_public_ready": 15,
   "external_resources_audited": 9,
-  "external_public_ready": 7,
+  "external_public_ready": 8,
   "explicit_exclusions_count": 8,
   "geo_inventory": [
     {
@@ -280,16 +280,16 @@
       "url": "https://datashare.ed.ac.uk/items/e8734c04-98d0-4a4d-87b7-058aedfdf822",
       "http_status": 403,
       "eligibility": "HTTP_403",
-      "detail": "HTTP 403, 0 bytes"
+      "detail": "HTTP 403, 52 bytes"
     },
     {
       "resource_id": "eQTL_Catalogue_R8",
       "studies": "110DvD;110DvE",
       "description": "EMBL-EBI eQTL Catalogue R8 FTP/REST",
-      "url": "https://www.ebi.ac.uk/eqtl/api/v2/datasets?size=20",
-      "http_status": 410,
-      "eligibility": "HTTP_410",
-      "detail": "HTTP 410, 0 bytes"
+      "url": "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/susie/QTS000015/",
+      "http_status": 200,
+      "eligibility": "PUBLIC_READY",
+      "detail": "245 files listed"
     },
     {
       "resource_id": "GTEx_v10_Median_TPM",
@@ -312,11 +312,11 @@
     {
       "resource_id": "ChEMBL_REST",
       "studies": "110DvK",
-      "description": "ChEMBL REST API (TBK1 CHEMBL2189160)",
-      "url": "https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2189160.json",
+      "description": "ChEMBL REST API (TBK1 CHEMBL5408)",
+      "url": "https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL5408.json",
       "http_status": 200,
       "eligibility": "PUBLIC_READY",
-      "detail": "HTTP 200, 7326 bytes"
+      "detail": "HTTP 200, 12332 bytes"
     },
     {
       "resource_id": "OpenFDA_FAERS",
@@ -334,7 +334,7 @@
       "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Amyotrophic%20Lateral%20Sclerosis&pageSize=5&format=json",
       "http_status": 200,
       "eligibility": "PUBLIC_READY",
-      "detail": "HTTP 200, 110625 bytes"
+      "detail": "HTTP 200, 50108 bytes"
     }
   ],
   "cohort_overlap_audit": [
@@ -374,7 +374,7 @@
       "missing_policy": "STRICT",
       "missing_reason": "source_unavailable",
       "detail": "Multi-GB raw single-nucleus count archives exceed Stage-1 Profile-1 VM budget; metadata/donor/modality reconciliation executed live and toggleable via ENABLE_STAGE2_HEAVY_ARCHIVES=True in Colab Pro.",
-      "recorded_at_utc": "2026-12-20T19:23:42Z"
+      "recorded_at_utc": "2026-12-22T06:50:05Z"
     }
   ],
   "evidence_axes": {

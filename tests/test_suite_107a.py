@@ -126,9 +126,9 @@ def test_107a_cli_verify_and_summary() -> None:
 def test_107a_grader_v2_26_0_integration() -> None:
     from enter_conjectures_grader import __version__ as gver, audit_legacy_drift, extract_all_studies
 
-    _check(gver == "2.33.0", f"Expected grader v2.26.0, got {gver}")
+    _check(gver == "2.40.0", f"Expected grader v2.26.0, got {gver}")
     studies = extract_all_studies(REPO)
-    _check(len(studies) == 913, f"Expected 913 studies, got {len(studies)}")
+    _check(len(studies) == 1001, f"Expected 1001 studies, got {len(studies)}")
     s_107a = [s for s in studies if s.suite == "107A"]
     _check(len(s_107a) == 6, f"Expected 6 Suite 107A studies, got {len(s_107a)}")
     _check(all(s.has_live_data and s.has_sha256_manifest for s in s_107a), "All 6 107A studies must have live data & SHA-256 manifest")

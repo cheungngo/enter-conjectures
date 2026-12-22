@@ -1,0 +1,62 @@
+{
+  "suite_id": "107B",
+  "suite_revision": "107B-R2",
+  "enter_sis": "4.4",
+  "generated_utc": "2026-12-22T05:16:43Z",
+  "missing_as_zero": false,
+  "sentinels": [
+    {
+      "token": "bot_MISS[DIRECT_PMDD_GWAS]",
+      "arms": [
+        "107BvB",
+        "107BvD"
+      ],
+      "reason": "No large public PMDD GWAS summary statistics exist; evaluated MDD, BD, PCOS, and MDD-Sleep proxies."
+    },
+    {
+      "token": "bot_MISS[DIRECT_PMDD_CNS]",
+      "arms": [
+        "107BvG",
+        "107BvH"
+      ],
+      "reason": "No postmortem human PMDD brain cohort exists; evaluated sex-stratified MDD cortical cohorts."
+    },
+    {
+      "token": "bot_MISS[LD_MATRIX_IN_SAMPLE]",
+      "arms": [
+        "107BvC"
+      ],
+      "reason": "Individual-level GWAS genotypes are controlled-access; distance-clumped multi-peak audit used."
+    },
+    {
+      "token": "bot_MISS[DIRECT_SHROOM3_KO_RNASEQ]",
+      "arms": [
+        "107BvQ"
+      ],
+      "reason": "GSE232218 deposits Vehicle, VPA 200 uM, VPA 400 uM, and CHIR99021 only; no SHROOM3 KO RNA-seq."
+    },
+    {
+      "token": "bot_MISS[SEX_LINE_CONFOUNDED]",
+      "arms": [
+        "107BvR",
+        "107BvS"
+      ],
+      "reason": "GSE187006/GSE186814 have only 2 iPSC lines (U1M, U2F); sex is completely confounded with cell line."
+    },
+    {
+      "token": "bot_MISS[INSUFFICIENT_BIOLOGICAL_REPLICATES]",
+      "arms": [
+        "107BvS"
+      ],
+      "reason": "GSE186814 has 4 pooled libraries (2 lines x 2 conditions); cell-level pseudoreplication blocked."
+    },
+    {
+      "token": "bot_MISS[EXACT_COMPOUND_LINCS_TOP300]",
+      "arms": [
+        "107BvY",
+        "107BvZ"
+      ],
+      "reason": "Prespecified panel compounds absent from top-200 SigCom LINCS enrichments are retained as explicit missingness."
+    }
+  ]
+}

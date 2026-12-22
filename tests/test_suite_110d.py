@@ -155,6 +155,7 @@ def test_110d_d10_1_zero_hardcoded_paths_and_strict_json_in_src() -> None:
     for py in py_files:
         txt = py.read_text(encoding="utf-8")
         ast.parse(txt)
+        compile(txt, str(py), 'exec')
         for bad in ["/working_dir/", "/tmp/", "/content/drive", "MyDrive"]:
             _check(bad not in txt, f"Forbidden hardcoded path {bad!r} in {py.name}")
     trans_txt = (src_dir / "study_110dv_trans.py").read_text(encoding="utf-8")
@@ -182,3 +183,72 @@ def test_110d_cli_runner_exists_and_valid() -> None:
     cli = WORK_DIR / "studies" / "110D_run_suite.py"
     _check(cli.is_file(), "Missing studies/110D_run_suite.py")
     ast.parse(cli.read_text(encoding="utf-8"))
+
+
+def test_110d_r3_zero_lifted_strings_in_all_csvs() -> None:
+    tdir = RESULTS_DIR / "tables"
+    for csv_p in sorted(tdir.glob("*.csv")):
+        raw = csv_p.read_text(encoding="utf-8")
+        _check("Lifted(" not in raw, f"Unwrapped Lifted(...) string found in {csv_p.name}")
+
+
+def test_110d_r3_chembl_human_single_protein_and_faers_cis() -> None:
+    ch = pd.read_csv(RESULTS_DIR / "tables" / "110DvK_chembl_target_tractability.csv")
+    _check(len(ch) == 9, f"Expected 9 ChEMBL targets, got {len(ch)}")
+    mapped = ch[ch["target_chembl_id"].notna()]
+    _check(len(mapped) == 7, f"Expected 7 mapped human targets (NMNAT2/NMNAT3 unmapped), got {len(mapped)}")
+    _check(bool((mapped["organism"] == "Homo sapiens").all()), "Non-human ChEMBL target detected!")
+    _check(bool((mapped["target_type"] == "SINGLE PROTEIN").all()), "Non-SINGLE PROTEIN ChEMBL target detected!")
+    tbk1 = mapped[mapped["gene"] == "TBK1"].iloc[0]
+    _check(tbk1["target_chembl_id"] == "CHEMBL5408" and float(tbk1["n_bioactivities"]) > 10000, "TBK1 must be human CHEMBL5408 (>10k bioactivities)")
+    sirt5 = mapped[mapped["gene"] == "SIRT5"].iloc[0]
+    _check(sirt5["target_chembl_id"] == "CHEMBL2163183", "SIRT5 must be human mitochondrial sirtuin-5 CHEMBL2163183")
+    unmapped_genes = set(ch[ch["target_chembl_id"].isna()]["gene"])
+    _check(unmapped_genes == {"NMNAT2", "NMNAT3"}, f"Unexpected unmapped ChEMBL genes: {unmapped_genes}")
+
+    fa = pd.read_csv(RESULTS_DIR / "tables" / "110DvK_openfda_faers_pharmacovigilance.csv")
+    non_null_ror = fa[fa["ror"].notna()]
+    _check(len(non_null_ror) >= 11, f"Expected >=11 non-null FAERS ROR rows, got {len(non_null_ror)}")
+    _check(bool(non_null_ror["ror_ci95_low"].notna().all()), "Missing ror_ci95_low in FAERS table")
+    _check(bool(non_null_ror["ror_ci95_high"].notna().all()), "Missing ror_ci95_high in FAERS table")
+    _check(bool((non_null_ror["ror_ci95_low"] < non_null_ror["ror"]).all()), "FAERS ci95_low >= ror")
+    _check(bool((non_null_ror["ror_ci95_high"] > non_null_ror["ror"]).all()), "FAERS ci95_high <= ror")
+
+
+def test_110d_r3_gtex_v10_and_nmn_arm_verdict() -> None:
+    gh = pd.read_csv(RESULTS_DIR / "tables" / "110DvH_GTEx_v10_muscle_spinal_ref.csv")
+    _check(len(gh) >= 80, f"Expected >=80 genes in 110DvH GTEx v10 ref, got {len(gh)}")
+    _check(bool(gh["tpm_Muscle_Skeletal"].notna().all()), "Missing tpm_Muscle_Skeletal in 110DvH GTEx v10 ref")
+    _check(bool(gh["tpm_Spinal_Cord"].notna().all()), "Missing tpm_Spinal_Cord in 110DvH GTEx v10 ref")
+
+    nmn = pd.read_csv(RESULTS_DIR / "tables" / "110DvJ_GSE157988_NMN_basal_paired.csv")
+    _check(len(nmn) >= 200, f"Expected >=200 genes in 110DvJ NMN paired table, got {len(nmn)}")
+    _check(bool(nmn["arm_verdict"].notna().all()) and bool((nmn["arm_verdict"].str.len() > 5).all()), "Empty arm_verdict in 110DvJ NMN table")
+
+
+def test_110d_r3_expanded_cis_mr_and_stage2_dnam() -> None:
+    dve = pd.read_csv(RESULTS_DIR / "tables" / "110DvE_cis_mr_results.csv")
+    _check(dve["tissue"].nunique() == 6, f"Expected 6 GTEx v8 tissues in 110DvE, got {dve['tissue'].nunique()}")
+    tested = dve[dve["beta_mr"].notna()]
+    _check(len(tested) >= 20, f"Expected >=20 tested cis-MR gene-tissue pairs in 110DvE R3, got {len(tested)}")
+    fdr_hits = tested[tested["classification"] == "GENETIC_SUPPORT"]
+    _check(len(fdr_hits) >= 3, f"Expected >=3 FDR-significant cis-MR hits (SARM1, SIRT5, RAPGEF3), got {len(fdr_hits)}")
+
+    dvg = json.loads((RESULTS_DIR / "110DvG_summary.json").read_text(encoding="utf-8"))
+    dnam = dvg.get("gse239901_450k_dnam", {})
+    _check(dnam.get("executed") is True, "Stage-2 GSE239901 450K DNAm did not execute live!")
+    _check(dnam.get("n_als_beta_cols") == 61 and dnam.get("n_ctrl_beta_cols") == 61, "Expected 61 ALS vs 61 Ctrl in GSE239901 DNAm")
+    _check((RESULTS_DIR / "tables" / "110DvG_GSE239901_450K_dnam_targeted.csv").is_file(), "Missing 110DvG_GSE239901_450K_dnam_targeted.csv")
+    _check((RESULTS_DIR / "tables" / "110DvG_GSE239901_450K_dnam_modules.csv").is_file(), "Missing 110DvG_GSE239901_450K_dnam_modules.csv")
+
+
+def test_110d_r3_grader_v240_and_drift50() -> None:
+    import enter_conjectures
+    from enter_conjectures_grader import __version__ as grader_version
+
+    _check(enter_conjectures.__version__ == "55.0.0", f"Expected repo v55.0.0, got {enter_conjectures.__version__}")
+    _check(grader_version == "2.40.0", f"Expected grader v2.40.0, got {grader_version}")
+    drifts = json.loads((WORK_DIR / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))["issues"]
+    drift_ids = {d["issue_id"] for d in drifts}
+    _check("DRIFT-50" in drift_ids, "DRIFT-50 missing from grader legacy_drift_audit.json")
+    _check(len(drifts) >= 50, f"Expected >=50 drift issues, got {len(drifts)}")

@@ -1,0 +1,21 @@
+hypothesis_id	primary_studies	hypothesis	verdict	empirical_evidence
+H01	084DvA	NAD+ regulatory enrichment exists beyond SIRT5	FALSIFIED	M02 breast eQTL enrichment p(with SIRT5)=0.248, p(no SIRT5)=0.215.
+H02	084DvC	Breast sQTL adds independent genetic evidence	TYPED_MISSING	eQTL Catalogue R8 FTP returned HTTP 503 for QTD000212-215; recorded as bot_MISS[EBI_FTP_503_UNAVAILABLE].
+H03	084DvD	Cross-tissue polarity is genuine (same variant+allele)	FALSIFIED	0/133 (0.0%) true same-variant sign flips across 7 GTEx v8 tissues; legacy MCL1/BAX/ITPR1 flips=0.
+H04	084DvF	Germline risk vs somatic tumor-state separation	SUPPORTED	Somatic |pooled d| vs germline breast eQTL rho=0.138 (p=0.521); orthogonal.
+H05	084DvL+084DvG	M20 (CCT/TRiC) is elevated in Basal/TNBC tumors	SUPPORTED	Tri-cohort pooled d=+1.5095 (N=6,335) AND Wu scRNA isolated malignant epithelial TNBC vs ER+ d=1.186 (p=0.0196).
+H06	084DvL	M20 is more than a proliferation marker	SUPPORTED	M20 pooled d=+1.5095 unchanged after PAM50+Proliferation gene removal; SCAN-B proliferation-adjusted beta=+0.2428.
+H07	084DvP+084DvS	CCT3 (1q22) dosage contributes to complex abundance	SUPPORTED	CCT3 CN->Expr rho=+0.469 (TCGA), +0.424 (METABRIC), 0.610 (DepMap); CPTAC protein stoichiometry mean rho=0.876.
+H08	084DvU	M21/M20 vulnerability distinct from pan-essentiality	PARTIALLY_FALSIFIED	M20 (CCT/TRiC) is strongly pan-essential (pan-cancer Chronos=-1.664); 4/24 modules pan-essential.
+H09	084DvT	ATP2A2 dependency is enriched in ESR1-low models	SUPPORTED	DepMap 24Q4 Breast (n=50): ESR1-low vs high ATP2A2 Chronos d=-0.722 (p=0.0137).
+H10	084DvG+084DvK	M11-M22 coupling is biologically compartment-specific	FALSIFIED_IN_MALIGNANT	Wu scRNA M11-M22 within malignant rho=0.236 vs immune rho=-0.657; Visium raw spot median rho=0.137.
+H11	084DvN	Maintenance trajectories differ by age at diagnosis	SUPPORTED	5/24 modules show pooled Age x Basal interaction FDR<0.05 across N=6,335 primary tumors (top: M12).
+H12	084DvV+084DvW	Fibroblast chronological age effects are reproducible	SUPPORTED	Repaired GSE113957: 24/24 finite (n=133 healthy), 16/24 FDR<0.05 sex+prolif adj (M20 rho=-0.429); HGPS vs old cross-module rho=0.526 (p=0.0083).
+H13	084DvAL	Maintenance predicts external clinical subtype/survival	PARTIAL_SUBTYPE_YES_SURVIVAL_MODEST	3-way LOCO Basal-vs-LumA AUROC=0.995; M20 OS C-index modest (0.553).
+H14	084DvZ+084DvAB	Maintenance mRNA improves pCR prediction over clinical/prolif	FALSIFIED	I-SPY2 nested CV: B1 clinical=0.6866 vs B5(+Maint)=0.6643 (delta=-0.0223); locked GSE25066 Maint=0.5066 vs Prolif=0.6228.
+H15	084DvAA+084DvR	RPPA phosphosignaling contributes independent pCR information	SUPPORTED	Matched I-SPY2 (n=735): B6(+RPPA)=0.7107 vs B5=0.6884 (delta=+0.0223).
+H16	084DvAD	Maintenance identifies CDK4/6i clinical vs cell-line resistance	INCONCLUSIVE_QUARANTINED	NeoPalAna n=118 clinical biopsies quarantined from T47D cell-line resistance (GSE150997 n=6).
+H17	084DvAE	PRISM activity is maintenance-specific beyond cytotoxicity	SUPPORTED_FOR_SELECT_ANCHORS	21/26 P1 compounds across 33 breast models; 4 flagged broadly cytotoxic.
+H18	084DvAH	Drug combinations improve resistant-state response	TYPED_MISSING_QUARANTINED	NCI ALMANAC combination matrix not staged (bot_MISS); zero monotherapy extrapolation performed.
+H19	084DvAJ	Neuropsychiatric anchors reflect tumor-specific biology	FALSIFIED_MOSTLY_IMMUNE_STROMAL	Wu scRNA Synapse Ledger (21 genes): only 4 epithelial-dominant vs 8 immune and 7 stromal.
+H20	084DvAI+084DvAK	Clinical translation supported by trials & safety frontier	SUPPORTED_FOR_PARETO_FRONTIER	21/26 drugs have Breast Phase 3 trials; 53/96 FAERS True-PS signals audited; Pareto frontier=['tamoxifen', 'elacestrant', 'paclitaxel', 'luminespib'].

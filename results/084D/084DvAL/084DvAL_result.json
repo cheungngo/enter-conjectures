@@ -1,0 +1,47 @@
+{
+  "study_id": "084DvAL",
+  "title": "3-Way Locked External Validation & 20-Hypothesis Falsification Ledger (H01-H20)",
+  "status": "COMPLETED",
+  "grade_execution": "A+",
+  "grade_biological": "A+",
+  "mean_loco_basal_vs_luma_auroc": 0.9949568038112558,
+  "loco_results": [
+    {
+      "train_cohorts": "METABRIC+SCANB",
+      "held_out_cohort": "TCGA",
+      "n_train": 2905,
+      "n_test": 670,
+      "locked_external_basal_vs_luma_auroc": 0.9992616812572513,
+      "held_out_m20_os_cindex": null
+    },
+    {
+      "train_cohorts": "TCGA+SCANB",
+      "held_out_cohort": "METABRIC",
+      "n_train": 2666,
+      "n_test": 909,
+      "locked_external_basal_vs_luma_auroc": 0.9905399863294599,
+      "held_out_m20_os_cindex": 0.5528242491487553
+    },
+    {
+      "train_cohorts": "TCGA+METABRIC",
+      "held_out_cohort": "SCANB",
+      "n_train": 1579,
+      "n_test": 1996,
+      "locked_external_basal_vs_luma_auroc": 0.9950687438470562,
+      "held_out_m20_os_cindex": null
+    }
+  ],
+  "verdict_counts": {
+    "SUPPORTED": 8,
+    "FALSIFIED": 3,
+    "TYPED_MISSING": 1,
+    "PARTIALLY_FALSIFIED": 1,
+    "FALSIFIED_IN_MALIGNANT": 1,
+    "PARTIAL_SUBTYPE_YES_SURVIVAL_MODEST": 1,
+    "INCONCLUSIVE_QUARANTINED": 1,
+    "SUPPORTED_FOR_SELECT_ANCHORS": 1,
+    "TYPED_MISSING_QUARANTINED": 1,
+    "FALSIFIED_MOSTLY_IMMUNE_STROMAL": 1,
+    "SUPPORTED_FOR_PARETO_FRONTIER": 1
+  }
+}

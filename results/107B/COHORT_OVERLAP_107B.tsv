@@ -1,0 +1,7 @@
+dataset_a	dataset_b	overlap_type	independent	mitigation
+Bryois_2022_Zenodo7276971	SingleBrain_2025_Zenodo16051904	PARTIAL_COHORT_INCLUSION	False	Treat as nested sensitivity, not 2 independent replications
+GSE187006_Forebrain_Bulk	GSE186814_Forebrain_scRNA	SHARED_IPSC_LINES_U1M_U2F	False	Line-specific sensitivity; sex confounded with cell line
+GSE53987_107AvB	GSE101521_dlPFC_MDD	INDEPENDENT_COHORTS	True	Separate cohort-level standardization before DL/REML meta-analysis
+GSE4888_Endometrium	GSE6364_Endometrium	INDEPENDENT_COHORTS	True	Carried forward from 107AvC + replicated in GSE234368/GSE246529
+PGC_MDD2025_EUR	Adams2024_MDD_Symptoms	SHARED_PGC_COHORTS	False	Interpret symptom GWAS as phenotypic decomposition of MDD, not independent replication
+SigCom_LINCS	L2S2_L1000	SHARED_L1000_UNDERLYING_ARCHIVE	False	Use as secondary API consistency check only

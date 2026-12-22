@@ -274,6 +274,11 @@ def run_110dvd_and_e() -> tuple[dict[str, Any], dict[str, Any]]:
         "n_loci_tested": len(coloc_rows),
         "n_strong_coloc_pph4_ge_080": sum(1 for r in coloc_rows if (r["PP_H4_1e5"] or 0) >= 0.80),
         "n_distinct_signal_pph3_gt_050": sum(1 for r in coloc_rows if (r["PP_H3_1e5"] or 0) > 0.50),
+        "non_mhc_sensitivity": {
+            "n_loci_non_mhc": sum(1 for r in coloc_rows if not r.get("mhc_caveat")),
+            "n_non_mhc_pph4_ge_080": sum(1 for r in coloc_rows if (not r.get("mhc_caveat")) and (r.get("PP_H4_1e5") or 0) >= 0.80),
+            "max_non_mhc_pph4": round(max((r.get("PP_H4_1e5") or 0.0) for r in coloc_rows if not r.get("mhc_caveat")), 6),
+        },
         "coloc_results": coloc_rows,
         "bot_misses": bot_misses_d,
         "evidence_axes": make_evidence_axes(
@@ -294,20 +299,22 @@ def run_110dvd_and_e() -> tuple[dict[str, Any], dict[str, Any]]:
         ("QTD000171", "GTEx_Brain_Cortex", "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/susie/QTS000015/QTD000171/QTD000171.credible_sets.tsv.gz"),
         ("QTD000176", "GTEx_Brain_Frontal_Cortex", "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/susie/QTS000015/QTD000176/QTD000176.credible_sets.tsv.gz"),
         ("QTD000201", "GTEx_Brain_Spinal_Cord", "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/susie/QTS000015/QTD000201/QTD000201.credible_sets.tsv.gz"),
+        ("QTD000166", "GTEx_Brain_Cerebellum", "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/susie/QTS000015/QTD000166/QTD000166.credible_sets.tsv.gz"),
+        ("QTD000281", "GTEx_Muscle_Skeletal", "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/susie/QTS000015/QTD000281/QTD000281.credible_sets.tsv.gz"),
+        ("QTD000356", "GTEx_Whole_Blood", "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/susie/QTS000015/QTD000356/QTD000356.credible_sets.tsv.gz"),
     ]
     ensg_to_gene = {v[0]: g for g, v in GENES_110DVE.items()}
     mr_rows = []
     bot_misses_e = []
 
     for qtd, tname, url in eqtl_tissues:
-        cs_path, _ = download_file(url, f"eqtl/{qtd}.credible_sets.tsv.gz", accession=qtd, timeout=120)
+        cs_path, _ = download_file(url, f"eqtl/{qtd}.credible_sets.tsv.gz", accession=qtd, timeout=180)
         if cs_path is None:
             bot_misses_e.append(
                 make_bot_miss("110DvE", "bot_MISS[EQTL_CREDIBLE_SETS_UNAVAILABLE]", qtd, f"Could not retrieve {url}")
             )
             continue
-        # Parse credible sets and select highest-PIP variant per gene
-        best_eqtl: dict[str, dict[str, Any]] = {}
+        eqtl_cands: dict[str, list[dict[str, Any]]] = defaultdict(list)
         with gzip.open(cs_path, "rt", encoding="utf-8", errors="replace") as f:
             hdr = [c.strip() for c in f.readline().rstrip("\n").split("\t")]
             col = {c: i for i, c in enumerate(hdr)}
@@ -323,14 +330,13 @@ def run_110dvd_and_e() -> tuple[dict[str, Any], dict[str, Any]]:
                     se_x = float(parts[col["se"]])
                     p_x = float(parts[col["pvalue"]])
                     rsid = parts[col["rsid"]]
-                    # variant column format: chr1_12345_A_G (alt = effect allele in eQTL Catalogue)
                     vparts = parts[col["variant"]].split("_")
                     ref_a = vparts[2].upper() if len(vparts) >= 4 else "A"
                     alt_a = vparts[3].upper() if len(vparts) >= 4 else "G"
                 except Exception:
                     continue
-                if gene not in best_eqtl or pip > best_eqtl[gene]["pip"]:
-                    best_eqtl[gene] = {
+                eqtl_cands[gene].append(
+                    {
                         "rsid": rsid,
                         "ea": alt_a,
                         "oa": ref_a,
@@ -339,10 +345,11 @@ def run_110dvd_and_e() -> tuple[dict[str, Any], dict[str, Any]]:
                         "p_x": p_x,
                         "pip": pip,
                     }
+                )
 
         for gene, (ensg, ch, s, e, axis) in GENES_110DVE.items():
-            eq = best_eqtl.get(gene)
-            if eq is None:
+            cands = sorted(eqtl_cands.get(gene, []), key=lambda x: (-x["pip"], x["p_x"]))
+            if not cands:
                 mr_rows.append(
                     {
                         "gene": gene,
@@ -360,25 +367,28 @@ def run_110dvd_and_e() -> tuple[dict[str, Any], dict[str, Any]]:
                     }
                 )
                 continue
-            a_rec = als_win.get(gene, {}).get(eq["rsid"])
-            if a_rec is None:
+            gene_als = als_win.get(gene, {})
+            eq = next((c for c in cands if c["rsid"] in gene_als), None)
+            if eq is None:
+                top_c = cands[0]
                 mr_rows.append(
                     {
                         "gene": gene,
                         "axis": axis,
                         "tissue": tname,
                         "qtd_id": qtd,
-                        "rsid": eq["rsid"],
-                        "pip": round(eq["pip"], 4),
-                        "F_stat": round((eq["beta_x"] / eq["se_x"]) ** 2, 2),
+                        "rsid": top_c["rsid"],
+                        "pip": round(top_c["pip"], 4),
+                        "F_stat": round((top_c["beta_x"] / top_c["se_x"]) ** 2, 2),
                         "beta_mr": None,
                         "p_wald": None,
                         "p_anderson_rubin": None,
                         "fieller_bounded": None,
-                        "classification": "NO_ELIGIBLE_INSTRUMENT",
+                        "classification": "NO_GWAS_OVERLAP_IN_CS",
                     }
                 )
                 continue
+            a_rec = gene_als[eq["rsid"]]
             ea_y, oa_y, by, sey, py = a_rec
             if eq["ea"] == ea_y and eq["oa"] == oa_y:
                 sign = 1.0

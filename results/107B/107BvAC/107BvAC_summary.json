@@ -1,0 +1,76 @@
+{
+  "suite_id": "107B",
+  "suite_revision": "107B-R2",
+  "arm_id": "107BvAC",
+  "enter_sis": "4.4",
+  "enter_core_version": "2.1.0",
+  "enter_coloc_version": "3.1.0",
+  "enter_cell_version": "0.1.0",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "generated_utc": "2026-12-22T05:13:59Z",
+  "status": "PASS",
+  "execution_grade": "A+",
+  "finding_grade": "A",
+  "disclaimer": "RESEARCH_PRIORITIZATION_ONLY; CLINICAL_PRESCRIBING_OUTPUT=False",
+  "n_compounds_evaluated": 16,
+  "stage_counts": {
+    "1": 1,
+    "3": 2,
+    "4": 8,
+    "5": 5
+  },
+  "stage5_survivors": [
+    {
+      "compound": "melatonin",
+      "nodes_covered": "N5_Circadian",
+      "composite_hazard_score": 0.0,
+      "faers_all_NTD_ROR": null,
+      "faers_all_PCOS_ROR": null
+    },
+    {
+      "compound": "levetiracetam",
+      "nodes_covered": "N2_Excitability",
+      "composite_hazard_score": 0.1,
+      "faers_all_NTD_ROR": 0.024719769743758925,
+      "faers_all_PCOS_ROR": 0.6481773834070491
+    },
+    {
+      "compound": "celecoxib",
+      "nodes_covered": "N3_Inflamm_PG",
+      "composite_hazard_score": 0.1,
+      "faers_all_NTD_ROR": 0.15097895309806245,
+      "faers_all_PCOS_ROR": 0.44575890671768537
+    },
+    {
+      "compound": "meloxicam",
+      "nodes_covered": "N3_Inflamm_PG",
+      "composite_hazard_score": 0.1,
+      "faers_all_NTD_ROR": null,
+      "faers_all_PCOS_ROR": null
+    },
+    {
+      "compound": "fluoxetine",
+      "nodes_covered": "N1_GABA_NS",
+      "composite_hazard_score": 0.1,
+      "faers_all_NTD_ROR": 1.917981590688468,
+      "faers_all_PCOS_ROR": 1.4724159682344755
+    }
+  ],
+  "vpa_reference_row": [
+    {
+      "compound": "valproic acid",
+      "class": "Reference_VPA",
+      "nodes_covered": "N1_GABA_NS,N2_Excitability",
+      "n_nodes": 2,
+      "hdac_class": "HDAC_ACTIVE_MODERATE_10_500uM",
+      "hdac_sparing": false,
+      "regulatory_repro_class": "NO_US_FDA_LABEL_OR_OTC_SUPPLEMENT",
+      "faers_all_NTD_ROR": 23.79034136778131,
+      "faers_all_PCOS_ROR": 0.015011112390259072,
+      "faers_n_signals": 2,
+      "composite_hazard_score": 0.75,
+      "funnel_stage_reached": 1
+    }
+  ]
+}

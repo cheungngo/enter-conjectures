@@ -1024,4 +1024,125 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+    # DRIFT-44: Study 102B vNext (5 Arms: 102BvB v3.0, 102BvBp2 v2.0, 102BvC v6.0, 102BvD v8.0, 102BvE v8.0, ENTER-SIS 4.4) portability, dual-schema manifest & grader integration (v49.0.0)
+    p_102b_man = repo / "results" / "102B" / "SHA256_MANIFEST_102B.json"
+    if p_102b_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-44",
+                severity="MODERATE",
+                category="PORTABILITY_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 102B (102BvB v3.0 - 102BvE v8.0, run_102b_vnext.py, 102B_vNext_All_Scripts.ipynb, SHA256_MANIFEST_102B.json)",
+                source_artifact="results/102B/SHA256_MANIFEST_102B.json",
+                reported_value="Raw 102B archive used a standalone enter_102b package namespace, hardcoded a temp cache path in scripts/run_102b_vnext.py and all 9 code cells of 102B_vNext_All_Scripts.ipynb (plus a Colab Drive mount path in Cell 1), and emitted a single-schema SHA256_MANIFEST.json.",
+                verified_value="Fixed in v49.0.0 (Fixes C102B-1..C102B-6): integrated 7 AST-valid zero-bare-assert portable modules into src/enter_conjectures/suite_102b/ (with env/tempfile cache resolution), sealed all 28 files (5 arm JSON summaries, 15 CSVs, CGR 7-module backbone, and 5 300-DPI figures) in dual-schema results/102B/SHA256_MANIFEST_102B.json, scrubbed notebooks/102B_vNext_All_Scripts.ipynb (18 cells, 9/9 AST-valid code cells), created unified studies/102B_run_suite.py CLI (verify/summary/run), and added 9 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.34.0 ingests all 5 live Study 102B vNext arms (102BvB, 102BvBp2, 102BvC, 102BvD, 102BvE) across 918 total studies (50 suites) with ENTER-SIS 4.4 governance, ENTER M2+M7+M8 POLYGENIC_PASS audit, 159-gene CGR SuSiE backbone, 3-cohort synapse ledger, LINCS L1000 reversal benchmark, and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-45: Study 102C vNext (3 Arms: 102CvD v5.0, 102CvE v7.0, 102CvG v6.0, ENTER-SIS 4.4) portability, dual-schema manifest & grader integration (v50.0.0)
+    p_102c_man = repo / "results" / "102C" / "SHA256_MANIFEST_102C.json"
+    if p_102c_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-45",
+                severity="MODERATE",
+                category="PORTABILITY_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 102C (102CvD v5.0, 102CvE v7.0, 102CvG v6.0, run_102c_vnext.py, 102C_vNext_All_Scripts.ipynb, SHA256_MANIFEST_102C.json)",
+                source_artifact="results/102C/SHA256_MANIFEST_102C.json",
+                reported_value="Raw 102C archive used a standalone enter_102c package namespace, hardcoded temp cache paths in scripts/run_102c_vnext.py and Cell 15 of 102C_vNext_All_Scripts.ipynb, and emitted a single-schema SHA256_MANIFEST.json.",
+                verified_value="Fixed in v50.0.0 (Fixes C102C-1..C102C-6): integrated 7 AST-valid zero-bare-assert portable modules into src/enter_conjectures/suite_102c/ (with env/tempfile cache resolution), sealed all 15 files (3 arm JSON summaries, master JSON, 8 CSVs, and 3 300-DPI figures) in dual-schema results/102C/SHA256_MANIFEST_102C.json, scrubbed notebooks/102C_vNext_All_Scripts.ipynb (22 cells, 11/11 AST-valid code cells), created unified studies/102C_run_suite.py CLI (verify/summary/run), and added 9 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.35.0 ingests all 3 live Study 102C vNext arms (102CvD, 102CvE, 102CvG) across 921 total studies (51 suites) with ENTER-SIS 4.4 governance, GSE53987+GSE80655 cortical replication (r=0.7272), LINCS L1000 dysphoria rescue (DXO+Piracetam Delta=-0.353), GSE152026+GSE152027 FEP methylation meta-analysis (17 FDR<0.05 CpGs, 9 DMRs), and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-46: Suite 107B-R2 (36 Live Studies: 107Bv0 + 107BvA-107BvAI, ENTER-SIS 4.4) portability, bare-assert, strict JSON & dual-schema manifest hardening (v51.0.0)
+    p_107b_man = repo / "results" / "107B" / "SHA256_MANIFEST_107B.json"
+    if p_107b_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-46",
+                severity="MODERATE",
+                category="PORTABILITY_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 107B-R2 (src/enter_conjectures/suite_107b/*, studies/107B_run_suite.py, SHA256_MANIFEST_107B.json)",
+                source_artifact="results/107B/SHA256_MANIFEST_107B.json",
+                reported_value="Raw 107B-R2 archive bundled a standalone src/enter_conjectures/__init__.py stub, hardcoded a temp cache path in common.py, used bare assert statements in track1_genetics.py and track6_safety_repurposing.py, omitted allow_nan=False in three json.dumps calls, and emitted a single-schema SHA256_MANIFEST_107B.json without verify/summary CLI subcommands.",
+                verified_value="Fixed in v51.0.0 (Fixes C107B-1..C107B-6): preserved canonical repo __init__.py, hardened all 10 suite_107b modules to AST-valid zero-bare-assert portable code with tempfile.gettempdir() cache resolution and strict allow_nan=False JSON serialization, sealed all 87 artifacts (36 study folders, 12 300-DPI PNG figures, 25 TSV tables, and governance ledgers) in dual-schema results/107B/SHA256_MANIFEST_107B.json, verified notebooks/Programme_107B_36Studies.ipynb (6 cells, 5/5 AST-valid code cells), upgraded studies/107B_run_suite.py with verify/summary/run CLI subcommands, and added 9 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.36.0 ingests all 36 live Suite 107B-R2 studies (107Bv0 + 107BvA-107BvAI) across 957 total studies (52 suites) with ENTER-SIS 4.4 governance, preserving all 3 major falsifications (107BvI cell-type attenuation, 107BvP peripheral-to-central TOST null, 107BvX 300mg QHS ER HDAC-sparing falsification), 7 major positive replications, 15-hypothesis falsification ledger, 7 typed bot_MISS sentinels, and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-47: Study 102D vNext (2 Arms: 102DvC v7.0, 102DvD v7.0, ENTER-SIS 4.4) portability, dual-schema manifest & grader integration (v52.0.0)
+    p_102d_man = repo / "results" / "102D" / "SHA256_MANIFEST_102D.json"
+    if p_102d_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-47",
+                severity="MODERATE",
+                category="PORTABILITY_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 102D (102DvC v7.0, 102DvD v7.0, run_102d_vnext.py, 102D_vNext_All_Scripts.ipynb, SHA256_MANIFEST_102D.json)",
+                source_artifact="results/102D/SHA256_MANIFEST_102D.json",
+                reported_value="Raw 102D archive used a standalone enter_102d package namespace, hardcoded temp cache paths in scripts/run_102d_vnext.py and Cell 13 of 102D_vNext_All_Scripts.ipynb, and emitted a single-schema SHA256_MANIFEST.json.",
+                verified_value="Fixed in v52.0.0 (Fixes C102D-1..C102D-6): integrated 6 AST-valid zero-bare-assert portable modules into src/enter_conjectures/suite_102d/ (with env/tempfile cache resolution), sealed all 12 files (2 arm JSON summaries, master JSON, 7 CSVs, and 2 300-DPI figures) in dual-schema results/102D/SHA256_MANIFEST_102D.json, scrubbed notebooks/102D_vNext_All_Scripts.ipynb (18 cells, 9/9 AST-valid code cells), created unified studies/102D_run_suite.py CLI (verify/summary/run), and added 9 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.37.0 ingests both live Study 102D vNext arms (102DvC, 102DvD) across 959 total studies (53 suites, 700 new v11-v52 studies) with ENTER-SIS 4.4 governance, direct human neuronal CDP-choline ABCA7 reversal (GSE299277 r=-0.8008), NR/NAD+ Alpers organoid reversal (GSE225718 r=-0.7109), 6-region Mito-GSH/Vesicle/CGR coupling meta-analysis (GSE53987+GSE80655), and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-48: Suite 084D-R2 v2.0 (40 Live Studies: 084Dv0 + 084DvA-084DvAM, ENTER-SIS 4.4) portability, bare-assert, strict JSON & dual-schema manifest hardening (v53.0.0)
+    p_084d_man = repo / "results" / "084D" / "SHA256_MANIFEST_084D.json"
+    if p_084d_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-48",
+                severity="MODERATE",
+                category="PORTABILITY_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 084D-R2 (src/enter_conjectures/suite_084d/*, Programme_084D_40Studies.ipynb, studies/084D_run_suite.py, SHA256_MANIFEST_084D.json)",
+                source_artifact="results/084D/SHA256_MANIFEST_084D.json",
+                reported_value="Raw 084D-R2 scripts used hardcoded temp paths in enter_084d_common.py, run_084d_part9_atlas_figures.py, and 12 notebook cells (plus Drive mount in Cell 1), used 4 bare assert statements in run_084d_part4_proteo_depmap.py, omitted allow_nan=False in 10 json.dumps calls, and emitted a single-schema SHA256_MANIFEST_084D.json.",
+                verified_value="Fixed in v53.0.0 (Fixes C084D-1..C084D-6): hardened all 12 suite_084d modules to AST-valid zero-bare-assert portable code with tempfile.gettempdir() resolution and strict allow_nan=False JSON serialization, sealed all 123 artifacts (40 study ledgers/dirs, 14 300-DPI PNG figures, 8 track summaries, and governance ledgers) in dual-schema results/084D/SHA256_MANIFEST_084D.json, scrubbed notebooks/Programme_084D_40Studies.ipynb (24 cells, 12/12 AST-valid code cells), created unified studies/084D_run_suite.py CLI (verify/summary/run), and added 9 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.38.0 ingests all 40 live Suite 084D-R2 studies (36 strict live + 4 explicit typed bot_MISS: 084DvC, 084DvH, 084DvAF, 084DvAH) across 999 total studies (54 suites, 740 new v11-v53 studies) with ENTER-SIS 4.4 governance, H01-H20 prespecified falsification matrix, 14 300-DPI figures, and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-49: Study 102E vNext (2 Arms: 102EvA v3.0, 102EvB v9.0, ENTER-SIS 4.4) portability, dual-schema manifest & grader integration (v54.0.0 — 1,001 Studies Milestone)
+    p_102e_man = repo / "results" / "102E" / "SHA256_MANIFEST_102E.json"
+    if p_102e_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-49",
+                severity="MODERATE",
+                category="PORTABILITY_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 102E (102EvA v3.0, 102EvB v9.0, arm_a.py, run_102e_vnext.py, 102E_vNext_All_Scripts.ipynb, SHA256_MANIFEST_102E.json)",
+                source_artifact="results/102E/SHA256_MANIFEST_102E.json",
+                reported_value="Raw 102E archive used a standalone enter_102e package namespace, hardcoded temp cache paths in arm_a.py and run_102e_vnext.py (plus a container downloads path in run_102e_vnext.py and notebook Cells 6 & 14), and emitted a single-schema 102E_vNext_sha256_manifest.json.",
+                verified_value="Fixed in v54.0.0 (Fixes C102E-1..C102E-6): integrated 6 AST-valid zero-bare-assert portable modules into src/enter_conjectures/suite_102e/ (with env/tempfile cache and downloads resolution), sealed all 19 files (2 arm JSONs, master JSON, 13 CSVs, and 3 300-DPI figures) in dual-schema results/102E/SHA256_MANIFEST_102E.json, scrubbed notebooks/102E_vNext_All_Scripts.ipynb (17 cells, 8/8 AST-valid code cells), created unified studies/102E_run_suite.py CLI (verify/summary/run), and added 9 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.39.0 ingests both live Study 102E vNext arms (102EvA, 102EvB) across 1,001 total studies (55 suites, 742 new v11-v54 studies — 1,000+ studies milestone) with ENTER-SIS 4.4 governance, SEA-AD 4-region Tier-2 Astro_Glutamate_Cycle confirmation (p=3.04e-5), live 6-region SCZ meta-analysis, 14-section Visium + ENTER M1 Huber-Voronoi, 27-donor MERFISH proximity, LIBD spatialDLPFC_SCZ bridge, and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-50: Suite 110D-R3 (v55.0.0) 9-defect forensic upgrade, lazy mkdir hardening, live Stage-2 GSE239901 450K DNAm & 6-tissue cis-MR
+    p_110d_r3 = repo / "results" / "110D" / "110D_MASTER_SUMMARY.json"
+    if p_110d_r3.is_file():
+        d_110d = json.loads(p_110d_r3.read_text(encoding="utf-8"))
+        if d_110d.get("revision") == "110D-R3":
+            issues.append(
+                LegacyDriftRecord(
+                    issue_id="DRIFT-50",
+                    severity="HIGH",
+                    category="SUITE_110D_R3_FORENSIC_UPGRADE_AND_LIVE_STAGE2",
+                    affected_entity="Suite 110D (110Dv0-110DvL, fetch_data.py, stats_engine.py, study_110dv_genetics_rna.py, study_110dv_periph_comp.py, study_110dv_trans.py)",
+                    source_artifact="results/110D/110D_MASTER_SUMMARY.json",
+                    reported_value="Revision 110D-R2 had stats_engine.py __future__ SyntaxError, 4 misassigned ChEMBL targets (mouse TBK1, QPCT for SIRT5, Starch/Polypeptides for NMNAT2/3), empty FAERS 95% CIs, GTEx v10 underscore mismatch, serialized Lifted(...) strings, empty NMN arm_verdict, 4/69 cis-MR sparsity, deferred Stage-2 GSE239901 450K DNAm, and top-level mkdir in fetch_data.py.",
+                    verified_value="Upgraded in v55.0.0 (110D-R3): fixed all 9 defects + lazy ensure_dirs() in fetch_data.py; executed live Stage-2 GSE239901 450K DNAm (61v61, 410,093 CpGs, lambda_GC=1.4194); expanded 6-tissue SuSiE cis-MR (23/138 tested, 3 BH-FDR<0.05 hits: SARM1, SIRT5, RAPGEF3); corrected human ChEMBL targets (TBK1 CHEMBL5408 13,123, SIRT5 CHEMBL2163183 1,373, SARM1 CHEMBL4523350 168) + FAERS Woolf 95% CIs; sealed 69 files in dual-schema SHA256_MANIFEST_110D.json (11 300-DPI figures, mean E=56.79).",
+                    resolution_in_grader="Grader v2.40.0 verifies all 13 Suite 110D-R3 studies (1,001 total studies across 55 suites), 14 Study-075 claim closures (C09 upgraded to PARTIALLY_SUPPORTED), 69-file dual-schema SHA-256 manifest, and 15/15 dual-mode Suite 110D tests.",
+                )
+            )
+
     return issues

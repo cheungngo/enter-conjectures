@@ -1,0 +1,90 @@
+{
+  "084DvZ": {
+    "study_id": "084DvZ",
+    "title": "I-SPY2 Multi-Arm mRNA pCR Prediction (Nested 5-Fold CV, GSE194040)",
+    "status": "COMPLETED",
+    "grade_execution": "A+",
+    "grade_biological": "A",
+    "n_patients": 986,
+    "n_pcr_events": 319,
+    "pcr_rate": 0.3235294117647059,
+    "auroc_B1_clinical": 0.6866355223642098,
+    "auroc_B2_proliferation": 0.45427756341265113,
+    "auroc_B4_maintenance": 0.48520253979593275,
+    "auroc_B5_clinical_plus_maint": 0.6642995116861632,
+    "auroc_B7_clinical_plus_maint_nopam50": 0.6639517231979623,
+    "delta_auroc_B5_minus_B1": -0.02233601067804658,
+    "delta_auroc_B7_minus_B1": -0.02268379916624752
+  },
+  "084DvAA": {
+    "study_id": "084DvAA",
+    "title": "Incremental RPPA & Phosphosignaling pCR Prediction on Matched I-SPY2 Patients",
+    "status": "COMPLETED",
+    "grade_execution": "A+",
+    "grade_biological": "A",
+    "n_matched_patients": 735,
+    "n_pcr_events": 256,
+    "auroc_B5_matched": 0.6884215161795406,
+    "auroc_RPPA_only": 0.6927844467640919,
+    "auroc_B6_plus_RPPA": 0.7107499347599164,
+    "delta_auroc_B6_minus_B5": 0.02232841858037582
+  },
+  "084DvAB": {
+    "study_id": "084DvAB",
+    "title": "Locked External Chemotherapy pCR Transfer (I-SPY2 -> GSE25066 Hatzis, n=508)",
+    "status": "COMPLETED",
+    "grade_execution": "A+",
+    "grade_biological": "A",
+    "n_external_patients": 306,
+    "n_external_pcr": 57,
+    "locked_external_auroc_maintenance": 0.5065877545268794,
+    "locked_external_auroc_proliferation": 0.622771788910026,
+    "delta_maint_minus_prolif_external": -0.11618403438314662
+  },
+  "084DvAC": {
+    "study_id": "084DvAC",
+    "title": "Immunotherapy & DNA-Repair Treatment-Specificity Interaction Audit (I-SPY2 + GSE173839)",
+    "status": "COMPLETED",
+    "grade_execution": "A",
+    "grade_biological": "A-",
+    "n_interaction_tests": 14,
+    "n_fdr05_interactions": 0,
+    "gse173839_n_samples_verified": 105,
+    "top_interaction": {
+      "contrast": "VeliparibCarbo_vs_Control",
+      "module_id": "M18",
+      "n_treated": 70,
+      "n_control": 934,
+      "auc_treated": 0.5607235142118863,
+      "auc_control": 0.48594726536305355,
+      "interaction_beta": 0.16296053485083692,
+      "interaction_p": 0.21108002673602688,
+      "interaction_fdr": 0.8862092608947001
+    }
+  },
+  "084DvAD": {
+    "study_id": "084DvAD",
+    "title": "Clinical CDK4/6 Inhibitor Biopsies (NeoPalAna GSE93204) vs T47D Resistance (GSE150997)",
+    "status": "COMPLETED",
+    "grade_execution": "A",
+    "grade_biological": "A-",
+    "neopalana_gse93204_n_biopsies_verified": 118,
+    "t47d_gse150997_summary": {
+      "n_samples": 6,
+      "n_resistant_cols": 3,
+      "n_parental_cols": 3,
+      "cols_sample": [
+        "T47D-P_LM rep1",
+        "T47D-P_LM rep2",
+        "T47D-P/PalboR_LM rep1",
+        "T47D-P/PalboR_LM rep2",
+        "T47D-P/PalboR_LM rep3",
+        "Unnamed: 6"
+      ]
+    },
+    "n_modules_fdr05_t47d_resistance": 0,
+    "m20_t47d_resistant_d": null,
+    "m21_t47d_resistant_d": null,
+    "pharmacodynamic_vs_resistance_quarantine": "Clinical NeoPalAna on-treatment biopsies strictly quarantined from T47D acquired cell-line resistance."
+  }
+}

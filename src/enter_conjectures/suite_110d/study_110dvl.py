@@ -321,7 +321,7 @@ def _generate_figures(claims_df: pd.DataFrame, master_df: pd.DataFrame) -> list[
 
     # Fig 9: 110DvK ChEMBL Target Tractability & OpenFDA FAERS Safety Signals
     k_ch = pd.read_csv(RESULTS_DIR / "tables" / "110DvK_chembl_target_tractability.csv").sort_values("n_bioactivities", ascending=True)
-    k_fa = pd.read_csv(RESULTS_DIR / "tables" / "110DvK_openfda_faers_pharmacovigilance.csv").dropna(subset=["ror"])
+    k_fa = pd.read_csv(RESULTS_DIR / "tables" / "110DvK_openfda_faers_pharmacovigilance.csv").dropna(subset=["ror", "ror_ci95_low", "ror_ci95_high"])
     fig, axes = plt.subplots(1, 2, figsize=(11.5, 4.8))
     axes[0].barh(k_ch["gene"], np.log10(k_ch["n_bioactivities"].fillna(0) + 1.0), color="#8e44ad", alpha=0.85)
     axes[0].set_xlabel("log10(ChEMBL Bioactivity Records + 1)")
@@ -364,6 +364,38 @@ def _generate_figures(claims_df: pd.DataFrame, master_df: pd.DataFrame) -> list[
     f10 = fig_dir / "Fig10_110DvL_Claim_Closure_Atlas.png"
     plt.savefig(f10, dpi=300); plt.close()
     saved.append(f10.name)
+
+    # Fig 11 (110D-R3): Expanded 6-Tissue Cis-MR (110DvE) & Stage-2 GSE239901 450K DNAm (110DvG)
+    e_df = pd.read_csv(RESULTS_DIR / "tables" / "110DvE_cis_mr_results.csv")
+    e_sub = e_df[e_df["beta_mr"].notna()].sort_values("p_anderson_rubin", ascending=True).head(12)
+    g_dnam = pd.read_csv(RESULTS_DIR / "tables" / "110DvG_GSE239901_450K_dnam_modules.csv").sort_values("n_cpgs_bh_q_lt_005", ascending=True)
+    fig, axes = plt.subplots(1, 2, figsize=(12.4, 5.2))
+    if not e_sub.empty:
+        ye = np.arange(len(e_sub))
+        cols_e = ["#c0392b" if c == "GENETIC_SUPPORT" else ("#e67e22" if c == "GENETIC_SUPPORT_NOMINAL" else "#7f8c8d") for c in e_sub["classification"]]
+        axes[0].errorbar(
+            e_sub["beta_mr"], ye,
+            xerr=[e_sub["beta_mr"] - e_sub["fieller_ci95_low"], e_sub["fieller_ci95_high"] - e_sub["beta_mr"]],
+            fmt="o", color="#2c3e50", ecolor="#34495e", capsize=3, zorder=3,
+        )
+        axes[0].scatter(e_sub["beta_mr"], ye, c=cols_e, s=55, zorder=4)
+        axes[0].axvline(0, color="black", lw=0.8, ls="--")
+        axes[0].set_yticks(ye)
+        axes[0].set_yticklabels([f"{g} ({t.replace('GTEx_', '')})" for g, t in zip(e_sub["gene"], e_sub["tissue"])], fontsize=7.8)
+        axes[0].set_xlabel("Cis-eQTL Wald MR beta (95% Fieller CI)")
+        axes[0].set_title("A. 110DvE 6-Tissue Cis-MR (3 FDR<0.05: SARM1, SIRT5, RAPGEF3)")
+    if not g_dnam.empty:
+        yg = np.arange(len(g_dnam))
+        axes[1].barh(yg, g_dnam["n_cpgs_bh_q_lt_005"], color="#2980b9", alpha=0.88)
+        axes[1].set_yticks(yg)
+        axes[1].set_yticklabels([f"{m} ({n} CpGs)" for m, n in zip(g_dnam["module_id"], g_dnam["n_cpgs_tested"])], fontsize=8)
+        axes[1].set_xlabel("Number of BH-FDR < 0.05 CpGs (GSE239901, 61 ALS vs 61 Ctrl)")
+        axes[1].set_title("B. 110DvG Live Stage-2 450K DNAm (lambda_GC=1.42 caveat)")
+    plt.suptitle("Fig 11 (110D-R3 Upgrade): Expanded 6-Tissue Cis-MR & Live Stage-2 Blood 450K DNAm", y=1.02)
+    plt.tight_layout()
+    f11 = fig_dir / "Fig11_110DvEG_R3_CisMR_and_450K_DNAm.png"
+    plt.savefig(f11, dpi=300, bbox_inches="tight"); plt.close()
+    saved.append(f11.name)
     return saved
 
 
@@ -405,11 +437,11 @@ def run_110dvl() -> dict[str, Any]:
         ("C06", "Innate immune association with RNA pathology", "110DvF, 110DvC", 3.0, 2.5, 3.8, 1.5, 2.5, "PARTIALLY_SUPPORTED", "TRANSCRIPTIONAL_ASSOCIATION_ONLY",
          "Innate immune/complement transcription elevated in ALS CNS (M11 g=+1.52) and blood (M15 IVW g=+0.15, q=0.052); direct dsRNA cleavage and ERV repeats remain bot_MISS."),
         ("C07", "Peripheral protocadherin signature", "110DvG", 1.5, 0.5, 3.8, 0.5, 1.0, "CONTRADICTED_OR_NULL_IN_BLOOD", "NULL_IN_BLOOD_EXPRESSION_N1117",
-         "M17 protocadherins are NULL in whole-blood expression across both platforms (GSE112676 g=+0.031, GSE112680 g=+0.099, IVW meta g=+0.053, q=0.418, I2=0%). Full 398MB GSE239901 450K DNAm reanalysis Stage-2."),
+         "M17 protocadherins are DOUBLY NULL in whole-blood expression (GSE112676 g=+0.031, GSE112680 g=+0.099, IVW meta g=+0.053, q=0.418, I2=0%) AND live Stage-2 GSE239901 450K DNAm (0/8 BH-FDR<0.05 CpGs, top PCDHGA1 cg22056102 q=0.254)."),
         ("C08", "Sarcosine/NMDA peripheral signature", "110DvG", 3.2, 3.5, 3.8, 1.5, 2.5, "CORROBORATED", "REPLICATED_BLOOD_TRANSCRIPTOMICS_MIMIC_CAVEAT",
-         "M18 sarcosine/one-carbon replicated cleanly across both Illumina platforms with I2=0.0% (HT12_V3 g=-0.265, HT12_V4 g=-0.362, IVW meta g=-0.296, q=3.33e-5); borderline mimic specificity."),
-        ("C09", "Trafficking and vesicle signature", "110DvA, 110DvC, 110DvE, 110DvG", 2.5, 1.5, 3.8, 1.0, 2.0, "REFINED_OR_CONTEXT_DEPENDENT", "CNS_PRESENT_NULL_IN_BLOOD_AND_MR",
-         "Altered in ALS CNS (110DvC) but null in blood meta-analysis (M16 IVW g=+0.116, q=0.108) and no FDR-significant cis-eQTL MR support in 110DvE."),
+         "M18 sarcosine/one-carbon replicated across both Illumina platforms (IVW g=-0.296, q=3.33e-5, I2=0.0%) AND corroborated in live Stage-2 GSE239901 450K DNAm (7/203 FDR<0.05 CpGs, top MTHFR cg17514528 dBeta=-0.052, q=4.38e-4; lambda_GC=1.42 caveat)."),
+        ("C09", "Trafficking and vesicle signature", "110DvA, 110DvC, 110DvE, 110DvG", 2.8, 2.2, 3.8, 2.5, 2.0, "PARTIALLY_SUPPORTED", "CNS_DNAm_AND_RAPGEF3_CIS_MR_SUPPORT",
+         "Altered in ALS CNS (110DvC), corroborated in 110DvE 6-tissue cis-MR via RAPGEF3 (Whole Blood beta=-0.085, q_AR=0.028, PIP=1.0; concordant nominal in Cerebellum & Muscle) and GSE239901 450K DNAm (28/287 CpGs, top ASAP1 q=2.81e-4), while bulk blood mRNA is null (IVW g=+0.116, q=0.108)."),
         ("C10", "Nuclear-pore and calcium vulnerability", "110DvC, 110DvH", 2.5, 1.5, 3.6, 1.0, 2.0, "PARTIALLY_SUPPORTED", "EXPLORATORY_SMALL_ALS_MUSCLE_N7v7",
          "ALS muscle (GSE41414) shows massive NMJ denervation (M19 g=+2.58, q=0.0065) and nominal nuclear-pore/CCT remodeling (M08 g=+1.48, M06 g=+1.37), but calcium/SOCE M09 is null (g=-0.12, p=0.81); distinct from normal ageing (rho=+0.30)."),
         ("C11", "Evolutionary maintenance association", "110DvI", 2.0, 2.5, 3.8, 0.5, 2.5, "PARTIALLY_SUPPORTED", "EVOLUTIONARY_PLAUSIBILITY_ONLY",
@@ -419,7 +451,7 @@ def run_110dvl() -> dict[str, Any]:
         ("C13", "Semaglutide-associated molecular reversal", "110DvJ", 1.5, 1.0, 3.8, 0.5, 1.5, "REFINED_OR_CONTEXT_DEPENDENT", "TISSUE_DEPENDENT_NEURON_MYOBLAST_NEGATIVE",
          "GSE330098 raw counts (DRIFT-16 compliant) show positive reversal only in pancreatic islet (R_rev=+0.227, p=0.001) and NEGATIVE/disease-aligned direction in neuron (R_rev=-0.232, p=0.002) and skeletal myoblast (R_rev=-0.258, p=0.002)."),
         ("C14", "Clinical translation of nominated targets", "110DvE, 110DvJ, 110DvK", 2.2, 2.0, 3.8, 1.0, 2.0, "PARTIALLY_SUPPORTED", "TRACTABILITY_AND_SAFETY_LANDSCAPE_ONLY",
-         "GLP1R (113,886 ChEMBL bioactivities) & MTOR (17,668) are clinically tractable; TBK1 (46)/SARM1 (25) early-stage; FAERS confirms hepatic signals for riluzole (ROR=2.95) & edaravone (ROR=7.12); 16/100 sampled ALS trials posted results."),
+         "Human ChEMBL SINGLE PROTEIN audit (110D-R3): GLP1R (113,886), MTOR (17,668), TBK1 (13,123, corrected from mouse CHEMBL2189160), SIRT1 (3,684), GPR139 (1,798), SIRT5 (1,373, corrected from QPCT; plus FDR-sig cis-MR), SARM1 (168; plus FDR-sig cis-MR beta=+0.174, q_AR=0.022); NMNAT2/NMNAT3 unmapped in ChEMBL (R2 Starch/Polypeptides purged). FAERS with Woolf 95% CIs confirms riluzole (ROR=2.95 [2.09-4.16]) & edaravone (ROR=7.12 [5.25-9.67]) hepatic signals."),
     ]
 
     claim_rows = []
@@ -500,7 +532,7 @@ def run_110dvl() -> dict[str, Any]:
             "110DvL",
             "bot_MISS[STAGE2_HEAVY_ARCHIVES_NOT_EXECUTED_IN_PROFILE1]",
             "GSE174332_GSE219281_GSE239901_Stage2",
-            "Stage-2 multi-GB archives (GSE219281 46GB, GSE239901 398MB, GSE174332 per-GSM snRNA) deferred to Colab Pro ENABLE_STAGE2_HEAVY_ARCHIVES=True.",
+            "Remaining Stage-2 multi-GB archives (GSE219281 46GB, GSE174332 per-GSM snRNA) deferred to Colab Pro; GSE239901 398MB 450K DNAm executed LIVE in 110D-R3.",
             stage="integration",
         )
     )
@@ -534,7 +566,7 @@ def run_110dvl() -> dict[str, Any]:
         {
             "programme": "EC-2026",
             "suite": "110D",
-            "revision": "110D-R2",
+            "revision": "110D-R3",
             "governance": GOVERNANCE_CONTRACT,
             "generated_utc": utc_now_iso(),
             "studies": master_rows,
@@ -546,7 +578,7 @@ def run_110dvl() -> dict[str, Any]:
 
     # Write Programme_110D_Master_Summary.md
     md_lines = [
-        "# Programme `EC-2026` — Suite `110D` Master Empirical Summary (Revision `110D-R2`, `ENTER-SIS 4.4`)",
+        "# Programme `EC-2026` — Suite `110D` Master Empirical Summary (Revision `110D-R3`, `ENTER-SIS 4.4`)",
         "",
         f"**Generated (UTC):** {utc_now_iso()}  ",
         "**Governance:** `PUBLIC_DATA_ONLY=True`, `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=False`, `MISSING_AS_ZERO=False`, `BAR_INCREMENT=0`, `STRICT_RFC8259_JSON=True`  ",
@@ -585,9 +617,18 @@ def run_110dvl() -> dict[str, Any]:
         if p.is_file() and p.name != "SHA256_MANIFEST_110D.json":
             rel = str(p.relative_to(RESULTS_DIR))
             out_files.append({"relative_path": rel, "size_bytes": p.stat().st_size, "sha256": sha256_file(p)})
+    sha_map = {rec["relative_path"]: rec["sha256"] for rec in out_files}
     write_strict_json(
         RESULTS_DIR / "SHA256_MANIFEST_110D.json",
-        {"programme": "EC-2026", "suite": "110D", "generated_utc": utc_now_iso(), "n_files": len(out_files), "files": out_files},
+        {
+            "programme": "EC-2026",
+            "suite": "110D",
+            "revision": "110D-R3",
+            "generated_utc": utc_now_iso(),
+            "n_files": len(out_files),
+            "files": out_files,
+            "sha256": sha_map,
+        },
     )
     print(f"=== 110DvL complete! {len(claim_rows)} claims adjudicated, {len(figs)} 300-DPI figures, {len(out_files)} output files SHA-256 sealed! ===")
     return dvl_summary

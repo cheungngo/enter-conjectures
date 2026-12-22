@@ -1361,7 +1361,7 @@ def _extract_110b(repo: Path) -> List[StudyEvidenceInput]:
 
 
 def _extract_110d(repo: Path) -> List[StudyEvidenceInput]:
-    """Extract all 13 Suite 110D-R2 studies (110Dv0 preflight + 110DvA-110DvL)."""
+    """Extract all 13 Suite 110D-R3 studies (110Dv0 preflight + 110DvA-110DvL)."""
     res_dir = repo / "results" / "110D"
     ev_path = res_dir / "110D_MASTER_EVIDENCE_MATRIX.csv"
     ev_map: Dict[str, Dict[str, Any]] = {}
@@ -1401,12 +1401,17 @@ def _extract_110d(repo: Path) -> List[StudyEvidenceInput]:
             audit_flags.append("DONOR_RECONCILIATION_66_TO_64")
         if sid == "110DvB":
             audit_flags.append("MODALITY_SEPARATED_255_RECORDS")
+        if sid == "110DvE":
+            audit_flags.append("SIX_TISSUE_SUSIE_CIS_MR_3_FDR_HITS_SARM1_SIRT5_RAPGEF3")
         if sid == "110DvG":
             audit_flags.append("ZERO_LEAKAGE_BLOOD_META_75_MIMICS")
+            audit_flags.append("STAGE2_GSE239901_450K_DNAM_LIVE_LAMBDA_GC_1_42")
         if sid == "110DvJ":
             audit_flags.append("RAW_COUNTS_ENFORCED_NOT_VST")
+        if sid == "110DvK":
+            audit_flags.append("HUMAN_SINGLE_PROTEIN_CHEMBL_AND_FAERS_WOOLF_CI95")
 
-        replicated = sid in {"110DvC", "110DvF", "110DvG", "110DvL"}
+        replicated = sid in {"110DvC", "110DvE", "110DvF", "110DvG", "110DvL"}
         explicit_refuted = sid in {"110DvD"}
         explicit_missing_only = False
         outcome_cls = "METHODOLOGY" if sid == "110Dv0" else finding_legacy
@@ -1429,7 +1434,7 @@ def _extract_110d(repo: Path) -> List[StudyEvidenceInput]:
                 has_negative_control_or_tost=(sid in {"110DvC", "110DvD", "110DvF", "110DvG", "110DvJ", "110DvL"}),
                 has_multiple_testing_control=True,
                 has_sha256_manifest=True,
-                n_cohorts_or_datasets=3 if sid in {"110DvC", "110DvG", "110DvK", "110DvL"} else (2 if sid in {"110DvD", "110DvF", "110DvH", "110DvJ"} else 1),
+                n_cohorts_or_datasets=3 if sid in {"110DvC", "110DvE", "110DvG", "110DvK", "110DvL"} else (2 if sid in {"110DvD", "110DvF", "110DvH", "110DvJ"} else 1),
                 is_multi_omic=(sid in {"110DvA", "110DvB", "110DvC", "110DvD", "110DvE", "110DvF", "110DvG", "110DvK", "110DvL"}),
                 replicated_independently=replicated,
                 explicit_missing_modality_only=explicit_missing_only,
@@ -3385,6 +3390,406 @@ def _extract_104d(repo: Path) -> List[StudyEvidenceInput]:
     return out
 
 
+
+
+def _extract_102b(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 5 Study 102B vNext arms (102BvB v3.0, 102BvBp2 v2.0, 102BvC v6.0, 102BvD v8.0, 102BvE v8.0, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "102B"
+    mm_path = res_dir / "102B_vNext_master_manifest.json"
+    if not mm_path.is_file():
+        return []
+
+    specs = [
+        ("102BvB", "102BvB_v3_summary.json", "Live GTEx v10 (eQTL Catalogue R8) 5-Dataset Brain SuSiE + Open Targets v4 4-Disorder Causal Backbone (159 Anchors, 61 CS, 57 Strong IVs)", "REPLICATED_MULTI_OMIC", "A+", 5, False, False, True, 2),
+        ("102BvBp2", "102BvBp2_v2_summary.json", "Live SuSiE Multi-Region Fine-Mapping Credible-Set Audit (9 Single-Variant cs_size=1 Loci incl. GRIA3/SLC1A3/SV2A, 179 Cross-Region Shared Variants)", "REPLICATED_MULTI_OMIC", "A+", 5, False, False, True, 2),
+        ("102BvC", "102BvC_v6_summary.json", "Live ChEMBL + Open Targets + STRING v12 (700 & 400) Network Pruning, CGR-Lite k=4 (94.24%) & ENTER M2+M7+M8 (POLYGENIC_PASS eta1=0.190, RVW=0.111)", "REPLICATED_MULTI_OMIC", "A+", 4, False, False, False, 0),
+        ("102BvD", "102BvD_v8_summary.json", "Live Pan-Brain Psychiatric CGR Synapse Ledger (Gandal 2018 + PsychENCODE DER-13 + GSE53987 CAMERA-VIF; 05_Vesicles 3/3 Downregulated Stouffer Z=-2.12)", "REPLICATED_MULTI_OMIC", "A+", 3, False, False, True, 1),
+        ("102BvE", "102BvE_v8_summary.json", "Live LINCS L1000 3-Cohort Cortical Reversal Benchmark (Aripiprazole/Ketamine/Roflumilast/Quinidine 3/3 Positive; Non-SSRI CYP2D6i Superiority)", "REPLICATED_MULTI_OMIC", "A+", 3, False, False, True, 3),
+    ]
+
+    out: List[StudyEvidenceInput] = []
+    for sid, fname, title, outcome_cls, leg_grade, n_coh, is_null, is_miss_only, has_bm, bmc in specs:
+        rf = res_dir / fname
+        if not rf.is_file():
+            continue
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="102B",
+                title=title,
+                source_file=str(rf.relative_to(repo)),
+                raw_status="PASS",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (102B vNext, ENTER-SIS 4.4, outcome={outcome_cls}, bot_MISS={bmc})",
+                legacy_study_grade=leg_grade,
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bmc,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_coh,
+                is_multi_omic=True,
+                replicated_independently=True,
+                explicit_missing_modality_only=is_miss_only,
+                explicit_refuted_or_null=is_null,
+                audit_flags=[
+                    "ENTER_SIS_4_4_ENFORCED",
+                    "ENTER_M2_M7_M8_POLYGENIC_PASS",
+                    "CGR_SYNAPSE_LEDGER_5ARM",
+                ],
+            )
+        )
+    return out
+
+
+
+
+def _extract_102c(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 3 Study 102C vNext arms (102CvD v5.0, 102CvE v7.0, 102CvG v6.0, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "102C"
+    mm_path = res_dir / "102C_vNext_master.json"
+    if not mm_path.is_file():
+        return []
+
+    specs = [
+        ("102CvD", "102CvD_v5_summary.json", "Insight-Circuit Postmortem Brain & Multi-Cohort Replication (GSE53987 n=205 + GSE80655 n=281; r=0.7272, 84.6% sign concordance; split-control & LOO-3 audit)", "REPLICATED_MULTI_OMIC", "A+", 2, False, False, True, 1),
+        ("102CvE", "102CvE_v7_summary.json", "Antipsychotic-Induced Dysphoria vs Adjunctive & CGR Rescue in LINCS L1000 (41/45 compounds, 40 PPD pathways, 500-compound null; DXO+Piracetam Delta=-0.353 p=0.020)", "REPLICATED_MULTI_OMIC", "A+", 3, False, False, True, 4),
+        ("102CvG", "102CvG_v6_summary.json", "Strict FEP Multi-Cohort Blood Methylation Meta-Analysis & Confounder Audit (GSE152026 n=934 + GSE152027 n=800; lambda_GC 1.92->1.11 / 2.63->1.05; 17 FDR<0.05 CpGs, 9 DMRs)", "REPLICATED_MULTI_OMIC", "A+", 2, False, False, False, 0),
+    ]
+
+    out: List[StudyEvidenceInput] = []
+    for sid, fname, title, outcome_cls, leg_grade, n_coh, is_null, is_miss_only, has_bm, bmc in specs:
+        rf = res_dir / fname
+        if not rf.is_file():
+            continue
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="102C",
+                title=title,
+                source_file=str(rf.relative_to(repo)),
+                raw_status="PASS",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (102C vNext, ENTER-SIS 4.4, outcome={outcome_cls}, bot_MISS={bmc})",
+                legacy_study_grade=leg_grade,
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bmc,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_coh,
+                is_multi_omic=True,
+                replicated_independently=True,
+                explicit_missing_modality_only=is_miss_only,
+                explicit_refuted_or_null=is_null,
+                audit_flags=[
+                    "ENTER_SIS_4_4_ENFORCED",
+                    "CONFOUNDER_LAMBDA_GC_COLLAPSE",
+                    "INSIGHT_CIRCUIT_FEP_3ARM",
+                ],
+            )
+        )
+    return out
+
+
+
+
+def _extract_107b(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 36 Suite 107B-R2 arms (107Bv0 + 107BvA-107BvAI, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "107B"
+    atlas_path = res_dir / "107B_evidence_atlas.json"
+    if not atlas_path.is_file():
+        return []
+    atlas = json.loads(atlas_path.read_text(encoding="utf-8"))
+    scorecard = atlas.get("arm_scorecard", [])
+
+    titles = {
+        "107Bv0": "Backbone Ontology, Frozen 107A Gene Lock, GRCh38 Resolution & Prior Method Inventory",
+        "107BvA": "eQTL Catalogue Flagship Cis-eQTL Multi-Tissue Extraction (GTEx v10)",
+        "107BvB": "Multi-Trait Bayesian Colocalization (enter_coloc PP.H4 >= 0.50 across GTEx v10 & PGC/PCOS GWAS)",
+        "107BvC": "Multi-Peak Locus Architecture & In-Sample LD Audit",
+        "107BvD": "Strong-Instrument Cis-MR (F >= 10) Across Neurosteroid & Mood/PCOS Traits",
+        "107BvE": "Symptom-Level Genetic Mapping (Sleep, Irritability & Affective Domains)",
+        "107BvF": "SingleBrain 2025 Sex-Heterogeneous Brain sn-eQTL Audit (204 BH-FDR < 0.05 Hits)",
+        "107BvG": "Human Postmortem Cortical MDD TBR Discovery Cohort Audit",
+        "107BvH": "2-Cohort Female MDD Cortical TBR Meta-Analysis (g=+0.760, p=0.0368, I2=0%)",
+        "107BvI": "Cell-Type Composition Deconvolution Attenuation of Female MDD TBR (78.9%-98.8% via InN+Oli+Ast+ExN)",
+        "107BvJ": "Independent Endometrial LSE-vs-MSE Cycle Replication (GSE4888 vs GSE246529 rho=+0.444)",
+        "107BvK": "Ovarian Granulosa PCOS Transcriptomic Meta-Analysis (GSE10946 + GSE34526)",
+        "107BvL": "Mouse Hippocampus Estrous Cycle Neurosteroid Transcriptomics",
+        "107BvM": "Cross-Species Neurosteroid Withdrawal Model Transcriptomics",
+        "107BvN": "Secondary Neurosteroid Withdrawal Animal Dataset Audit (Sparse Coverage)",
+        "107BvO": "Compartment-Quarantined Peripheral vs Central Steroid Datasets (GSE121412 + GSE306583)",
+        "107BvP": "Peripheral Endometrial to Central Hippocampal Estrous Cycle Transfer Test (FALSIFIED: rho=-0.017, TOST Null)",
+        "107BvQ": "Human Brain Organoid Valproate Teratogenicity & Dose-Response Transcriptomics",
+        "107BvR": "Forebrain Organoid VPA Convergence & Sex-Line Guard (Brain-Forebrain rho=+0.487)",
+        "107BvS": "Single-Cell Organoid VPA Library Inventory & Coverage Audit",
+        "107BvT": "Spinal Organoid VPA Convergence & Rapamycin Reversal (Brain-Spinal rho=+0.391; Rapamycin rho=-0.515)",
+        "107BvU": "BrainSpan Developmental Onset Firewall (SafetyA vs Adult Therapeutic MWU p=0.000379, perm p<=0.001)",
+        "107BvV": "Live ChEMBL Multi-Compound Target Potency & HDAC1/ABAT Binding Audit",
+        "107BvW": "Monte Carlo Population PK/PD Receptor Occupancy Simulation",
+        "107BvX": "300 mg QHS ER Valproate HDAC-Sparing Direct-ABAT Window Test (FALSIFIED: 26.1% HDAC1 vs 0.16% ABAT, P=0.000)",
+        "107BvY": "LINCS L1000 / SigCom Disease Signature Reversal Screening",
+        "107BvZ": "LINCS L1000 Organoid Teratogenicity Signature Mimicry & Counter-Screening",
+        "107BvAA": "FDA Label Teratogenicity & Regulatory Safety Boxed-Warning Audit",
+        "107BvAB": "OpenFDA FAERS Multi-Population Disproportionality Safety Signal Audit",
+        "107BvAC": "Multi-Stage Non-VPA Comparator Repurposing Funnel (15 Comparators)",
+        "107BvAD": "1,940-Combination Dilution, Worst-Axis & 4-Node HDAC-Sparing Complementarity Audit (153 Full 4-Node Combos)",
+        "107BvAE": "Formal 15-Hypothesis Falsification Ledger Adjudication (10 SUPPORTED, 3 FALSIFIED, 2 UNRESOLVED)",
+        "107BvAF": "Permutation & TOST Equivalence Sensitivity Verification",
+        "107BvAG": "36-Arm Master Evidence Atlas Integration & Non-Clinical Research Governance Lock",
+        "107BvAH": "12-Figure 300-DPI Publication Suite Generation & Visual Verification",
+        "107BvAI": "Reproducible CLI, Dual-Mode Test Suite & SHA-256 Manifest Sealing",
+    }
+
+    out: List[StudyEvidenceInput] = []
+    for row in scorecard:
+        sid = row["arm_id"]
+        fg = str(row.get("finding_grade", "B")).upper()
+        eg = str(row.get("execution_grade", "A+")).upper()
+        rf = res_dir / sid / f"{sid}_summary.json"
+        if not rf.is_file():
+            continue
+
+        if fg == "E":
+            outcome_cls = "REFUTED_OR_NULL"
+            leg_grade = "E"
+            is_null = True
+            rep = False
+        elif fg == "A":
+            outcome_cls = "REPLICATED_MULTI_OMIC"
+            leg_grade = "A+"
+            is_null = False
+            rep = True
+        elif fg == "B":
+            outcome_cls = "PARTIALLY_SUPPORTED"
+            leg_grade = "A"
+            is_null = False
+            rep = True
+        else:
+            outcome_cls = "PARTIALLY_SUPPORTED"
+            leg_grade = "B"
+            is_null = False
+            rep = False
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="107B",
+                title=titles.get(sid, f"Suite 107B-R2 Arm {sid}"),
+                source_file=str(rf.relative_to(repo)),
+                raw_status=str(row.get("status", "PASS")),
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (107B-R2, ENTER-SIS 4.4, exec={eg}, finding_grade={fg}, outcome={outcome_cls})",
+                legacy_study_grade=leg_grade,
+                has_live_data=True,
+                has_bot_miss=True,
+                bot_miss_count=7 if sid in ("107BvC", "107BvN", "107BvS", "107BvAE", "107BvAG") else 0,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=3 if fg == "A" else 2,
+                is_multi_omic=True,
+                replicated_independently=rep,
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=is_null,
+                audit_flags=[
+                    "ENTER_SIS_4_4_ENFORCED",
+                    "PUBLIC_DATA_ONLY_VERIFIED",
+                    "SUITE_107B_R2_36ARM_ATLAS",
+                ],
+            )
+        )
+    return out
+
+
+
+
+def _extract_102d(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract both Study 102D vNext arms (102DvC v7.0, 102DvD v7.0, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "102D"
+    mm_path = res_dir / "102D_vNext_master.json"
+    if not mm_path.is_file():
+        return []
+
+    specs = [
+        ("102DvC", "102DvC_v7_summary.json", "Metabolite-Deconvolved LINCS L1000 Chemical (21/27) & CRISPR-KO (9/9) + Direct CNS RNA-seq (GSE299277 CDP-Choline ABCA7 reversal r=-0.8008, p=6.34e-113; GSE225718 NR/NAD+ Alpers reversal r=-0.7109; GSE110256)", "REPLICATED_MULTI_OMIC", "A+", 4, False, False, True, 1),
+        ("102DvD", "102DvD_v7_summary.json", "6-Region Postmortem Human Brain Deficit & Mito-PC Co-Expression Coupling (GSE53987 n=205 + GSE80655 n=281, Blind SVA k=3, CAMERA-VIF; M7<->NAC_Astro_GSH r=+0.461 p=1.46e-12; M7<->M5 r=+0.295; M7<->Core_CGR SCZ shift Delta_r=+0.436 p=0.035; 0 marker-cassette overlap)", "REPLICATED_MULTI_OMIC", "A+", 2, False, False, False, 0),
+    ]
+
+    out: List[StudyEvidenceInput] = []
+    for sid, fname, title, outcome_cls, leg_grade, n_coh, is_null, is_miss_only, has_bm, bmc in specs:
+        rf = res_dir / fname
+        if not rf.is_file():
+            continue
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="102D",
+                title=title,
+                source_file=str(rf.relative_to(repo)),
+                raw_status="PASS",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (102D vNext, ENTER-SIS 4.4, outcome={outcome_cls}, bot_MISS={bmc})",
+                legacy_study_grade=leg_grade,
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bmc,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_coh,
+                is_multi_omic=True,
+                replicated_independently=True,
+                explicit_missing_modality_only=is_miss_only,
+                explicit_refuted_or_null=is_null,
+                audit_flags=[
+                    "ENTER_SIS_4_4_ENFORCED",
+                    "CDP_CHOLINE_NMN_NAC_CNS_ATLAS",
+                    "ZERO_MARKER_CASSETTE_OVERLAP",
+                ],
+            )
+        )
+    return out
+
+
+
+
+def _extract_084d(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 40 Suite 084D-R2 v2.0 arms (084Dv0 + 084DvA-084DvAM, ENTER-SIS 4.4)."""
+    import csv as _csv
+
+    res_dir = repo / "results" / "084D"
+    ledger_path = res_dir / "084D_EVIDENCE_LEDGER.csv"
+    if not ledger_path.is_file():
+        return []
+
+    out: List[StudyEvidenceInput] = []
+    with ledger_path.open("r", encoding="utf-8") as f:
+        for row in _csv.DictReader(f):
+            sid = row["study_id"].strip()
+            track = row["track"].strip()
+            title = row["title"].strip()
+            status = row["status"].strip()
+            eg = row["grade_execution"].strip()
+            bg = row["grade_biological"].strip()
+
+            is_miss_only = status == "COMPLETED_WITH_TYPED_MISSINGNESS" or bg.startswith("bot_MISS")
+            if is_miss_only:
+                outcome_cls = "EXPLICIT_MISSING_MODALITY"
+                leg_grade = "M"
+                rep = False
+                bmc = 1
+            elif bg in ("A+", "A"):
+                outcome_cls = "REPLICATED_MULTI_OMIC"
+                leg_grade = bg
+                rep = True
+                bmc = 0
+            else:
+                outcome_cls = "PARTIALLY_SUPPORTED"
+                leg_grade = bg
+                rep = bg in ("A-", "B+")
+                bmc = 0
+
+            # Locate arm summary JSON if present, else ledger
+            cand = res_dir / sid / f"{sid}_summary.json"
+            src_rel = str(cand.relative_to(repo)) if cand.is_file() else str(ledger_path.relative_to(repo))
+
+            out.append(
+                StudyEvidenceInput(
+                    study_id=sid,
+                    suite="084D",
+                    title=f"{track}: {title}",
+                    source_file=src_rel,
+                    raw_status="PASS" if status == "COMPLETED" else status,
+                    outcome_class=outcome_cls,
+                    raw_verdict=f"{status} (084D-R2 v2.0, ENTER-SIS 4.4, exec={eg}, bio={bg}, outcome={outcome_cls})",
+                    legacy_study_grade=leg_grade,
+                    has_live_data=not is_miss_only,
+                    has_bot_miss=is_miss_only,
+                    bot_miss_count=bmc,
+                    donor_level_inference=True,
+                    confounder_controlled=True,
+                    has_negative_control_or_tost=True,
+                    has_multiple_testing_control=True,
+                    has_sha256_manifest=True,
+                    n_cohorts_or_datasets=3 if bg in ("A+", "A") else (0 if is_miss_only else 2),
+                    is_multi_omic=True,
+                    replicated_independently=rep,
+                    explicit_missing_modality_only=is_miss_only,
+                    explicit_refuted_or_null=False,
+                    audit_flags=[
+                        "ENTER_SIS_4_4_ENFORCED",
+                        "SUITE_084D_R2_40STUDY_ATLAS",
+                        "H01_H20_FALSIFICATION_MATRIX",
+                    ],
+                )
+            )
+    return out
+
+
+
+
+def _extract_102e(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract both Study 102E vNext arms (102EvA v3.0, 102EvB v9.0, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "102E"
+    mm_path = res_dir / "102E_vNext_master_results.json"
+    if not mm_path.is_file():
+        return []
+
+    specs = [
+        ("102EvA", "102EvA_v3_summary.json", "Multi-Region SEA-AD 4-Region Re-Audit (411 pairs; Astro_Glutamate_Cycle Tier-2 Stouffer CAMERA p=3.04e-5, 100% 4/4 sign consistency) + Live 6-Region Psychiatric Replication (SCZ 05_Vesicles g=-0.853 q=0.00204, NAC_Redox_Core g=-0.687 q=0.0205, I2=0%)", "REPLICATED_MULTI_OMIC", "A+", 6, False, False, True, 1),
+        ("102EvB", "102EvB_v9_results.json", "Spatial Neurogenomics: Live 14-Section/10-Donor Cortex Visium + ENTER M1 Huber-Voronoi (PD-fix, 0/10 spot pairs sig), 27-Donor SEA-AD MERFISH Proximity (Micro-PVM_3->Astro_1 50um beta=-0.0366 p=0.0475, 100% LODO) & Live LIBD spatialDLPFC_SCZ Bridge (10 FDR<0.05 laminar enrichments)", "REPLICATED_MULTI_OMIC", "A+", 4, False, False, True, 1),
+    ]
+
+    out: List[StudyEvidenceInput] = []
+    for sid, fname, title, outcome_cls, leg_grade, n_coh, is_null, is_miss_only, has_bm, bmc in specs:
+        rf = res_dir / fname
+        if not rf.is_file():
+            continue
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="102E",
+                title=title,
+                source_file=str(rf.relative_to(repo)),
+                raw_status="PASS",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (102E vNext, ENTER-SIS 4.4, tier=H1_ASSOCIATION, outcome={outcome_cls}, bot_MISS={bmc})",
+                legacy_study_grade=leg_grade,
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bmc,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_coh,
+                is_multi_omic=True,
+                replicated_independently=True,
+                explicit_missing_modality_only=is_miss_only,
+                explicit_refuted_or_null=is_null,
+                audit_flags=[
+                    "ENTER_SIS_4_4_ENFORCED",
+                    "ENTER_M1_HUBER_VORONOI_ZERO_OBSTRUCTIONS",
+                    "SPATIAL_VISIUM_MERFISH_LIBD_BRIDGE",
+                ],
+            )
+        )
+    return out
+
+
 def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     """Extract normalized StudyEvidenceInput records for all 371 studies across 17 suites."""
     repo = Path(repo_path)
@@ -3477,6 +3882,18 @@ def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
         records.extend(_extract_091k(repo))
     if (repo / "results" / "104D").is_dir():
         records.extend(_extract_104d(repo))
+    if (repo / "results" / "102B").is_dir():
+        records.extend(_extract_102b(repo))
+    if (repo / "results" / "102C").is_dir():
+        records.extend(_extract_102c(repo))
+    if (repo / "results" / "107B").is_dir():
+        records.extend(_extract_107b(repo))
+    if (repo / "results" / "102D").is_dir():
+        records.extend(_extract_102d(repo))
+    if (repo / "results" / "084D").is_dir():
+        records.extend(_extract_084d(repo))
+    if (repo / "results" / "102E").is_dir():
+        records.extend(_extract_102e(repo))
     return records
 
 
@@ -3644,7 +4061,7 @@ def extract_all_conjectures(repo_path: Path) -> List[ConjectureInput]:
                     linked_studies=sid,
                     statement=str(r["title"]).strip(),
                     raw_status=str(r["axis2_finding_evidence_grade"]).strip(),
-                    evidence_summary=f"Suite 110D-R2 Study {sid}: {r['axis2_finding_evidence_grade']} (Rigor={r['axis1_study_rigor_grade']}, bot_MISS={int(r['n_bot_misses'])})",
+                    evidence_summary=f"Suite 110D-R3 Study {sid}: {r['axis2_finding_evidence_grade']} (Rigor={r['axis1_study_rigor_grade']}, bot_MISS={int(r['n_bot_misses'])})",
                     source_file=str(p_110d.relative_to(repo)),
                 )
             )

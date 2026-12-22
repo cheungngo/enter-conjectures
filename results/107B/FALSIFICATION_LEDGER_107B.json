@@ -1,0 +1,120 @@
+{
+  "suite_id": "107B",
+  "suite_revision": "107B-R2",
+  "enter_sis": "4.4",
+  "generated_utc": "2026-12-22T05:16:40Z",
+  "bar_increment": 0,
+  "clinical_prescribing_output": false,
+  "verdict_counts": {
+    "SUPPORTED": 10,
+    "FALSIFIED": 3,
+    "UNRESOLVED_MISSING_PUBLIC_DATA": 2
+  },
+  "hypotheses": [
+    {
+      "hypothesis_id": "H01",
+      "short_title": "Flagship targets show cis-eQTL & colocalization",
+      "arm_ids": "107BvA,107BvB,107BvD",
+      "verdict": "SUPPORTED",
+      "evidence": "49 cis-eQTL pairs (33 F>=10); 184 enter_coloc tests; 4 PP.H4>=0.50 (3 >=0.80); 4 concordant MR+coloc hits."
+    },
+    {
+      "hypothesis_id": "H02",
+      "short_title": "Direct PMDD GWAS colocalization achievable",
+      "arm_ids": "107BvB",
+      "verdict": "UNRESOLVED_MISSING_PUBLIC_DATA",
+      "evidence": "bot_MISS[DIRECT_PMDD_GWAS]: no public large-scale PMDD GWAS summary statistics exist; evaluated MDD, BD, PCOS, and MDD-Sleep proxies."
+    },
+    {
+      "hypothesis_id": "H03",
+      "short_title": "Sex-specific brain sn-eQTLs across InN/ExN/Oli/Ast",
+      "arm_ids": "107BvF",
+      "verdict": "SUPPORTED",
+      "evidence": "SingleBrain 2025: 413 gene-cell pairs; 204 sex-heterogeneity hits at BH-FDR < 0.05."
+    },
+    {
+      "hypothesis_id": "H04",
+      "short_title": "Female MDD cortical TBR elevation replicates",
+      "arm_ids": "107BvG,107BvH",
+      "verdict": "SUPPORTED",
+      "evidence": "GSE53987 (g=+0.967) + GSE101521 (g=+0.551) DL meta g=0.760 (p=0.0368, I2=0%)."
+    },
+    {
+      "hypothesis_id": "H05",
+      "short_title": "TBR signal is cell-intrinsic (independent of InN/Oli)",
+      "arm_ids": "107BvI",
+      "verdict": "FALSIFIED",
+      "evidence": "MAJOR FALSIFICATION: TBR correlates strongly with InN markers (rho=-0.68 to -0.85); adjusting for InN+Oli+Ast+ExN attenuates MDDxFemale beta by 78.9% (GSE53987) and 98.8% (GSE101521)."
+    },
+    {
+      "hypothesis_id": "H06",
+      "short_title": "Luteal-withdrawal endometrial signature replicates",
+      "arm_ids": "107BvJ",
+      "verdict": "SUPPORTED",
+      "evidence": "GSE246529 independently replicates GSE4888 LSE vs MSE across 171 genes: Spearman rho=0.444 (p=1.82e-09)."
+    },
+    {
+      "hypothesis_id": "H07",
+      "short_title": "Peripheral endometrial cycle transfers globally to CNS",
+      "arm_ids": "107BvL,107BvP",
+      "verdict": "FALSIFIED",
+      "evidence": "MAJOR FALSIFICATION: GSE4888 human endometrium vs GSE199722 WT mouse hippocampus estrous cycle Spearman rho=-0.017 (p=0.829, sign concordance=46.3%)."
+    },
+    {
+      "hypothesis_id": "H08",
+      "short_title": "Allopregnanolone has cell-type-specific neuron vs astrocyte effects",
+      "arm_ids": "107BvM",
+      "verdict": "SUPPORTED",
+      "evidence": "GSE229627 rat neurons vs astrocytes: 19 nominal cell-type x ALLO interactions (p<0.05) across 130 mapped genes."
+    },
+    {
+      "hypothesis_id": "H09",
+      "short_title": "PCOS granulosa steroidogenic axis replicates across cohorts",
+      "arm_ids": "107BvK",
+      "verdict": "SUPPORTED",
+      "evidence": "GSE10946 + GSE34526 meta-analysis (I2=0%): AR g=-1.107, PLA2G4A g=-1.059, FSHR g=-0.886, CYP17A1 g=+0.880, LHCGR g=+0.867."
+    },
+    {
+      "hypothesis_id": "H10",
+      "short_title": "VPA developmental teratogenicity converges across human organoids",
+      "arm_ids": "107BvQ,107BvR,107BvT",
+      "verdict": "SUPPORTED",
+      "evidence": "Triple-organoid convergence: GSE232218 dose rho=+0.883; Brain vs Forebrain rho=0.487; Brain vs Spinal rho=0.391; Rapamycin reversal rho=-0.515."
+    },
+    {
+      "hypothesis_id": "H11",
+      "short_title": "Direct SHROOM3-KO organoid RNA-seq publicly available in GSE232218",
+      "arm_ids": "107BvQ",
+      "verdict": "UNRESOLVED_MISSING_PUBLIC_DATA",
+      "evidence": "bot_MISS[DIRECT_SHROOM3_KO_RNASEQ]: GSE232218 contains Vehicle, VPA 200 uM, VPA 400 uM, and CHIR99021 only."
+    },
+    {
+      "hypothesis_id": "H12",
+      "short_title": "BrainSpan separates prenatal SafetyA from adult Therapeutic modules",
+      "arm_ids": "107BvU",
+      "verdict": "SUPPORTED",
+      "evidence": "BrainSpan onset firewall: SafetyA median D_g=0.035 vs Therapeutic (no-HDAC) D_g=-0.700 (MWU p=0.000379)."
+    },
+    {
+      "hypothesis_id": "H13",
+      "short_title": "300 mg QHS VPA achieves strictly HDAC-sparing direct-ABAT window",
+      "arm_ids": "107BvV,107BvW,107BvX",
+      "verdict": "FALSIFIED",
+      "evidence": "MAJOR FALSIFICATION (MODEL_BASED_SIMULATION): Live ChEMBL HDAC1 IC50=40.0 uM; at 300 mg QHS ER, plasma HDAC1 occ=26.1% vs brain ABAT occ=0.16% (P[strict window]=0.000)."
+    },
+    {
+      "hypothesis_id": "H14",
+      "short_title": "Valproate carries disproportional FAERS NTD/PCOS & zero PMDD RCTs",
+      "arm_ids": "107BvAA,107BvAB",
+      "verdict": "SUPPORTED",
+      "evidence": "Live OpenFDA FAERS (66 tests, 24 signals) & ClinicalTrials.gov v2 (43 trials, 0 valproate PMDD trials)."
+    },
+    {
+      "hypothesis_id": "H15",
+      "short_title": "HDAC-sparing 4-node comparator combinations exist for research prioritization",
+      "arm_ids": "107BvAC,107BvAD",
+      "verdict": "SUPPORTED",
+      "evidence": "1,940 combinations audited; 153 full 4-node HDAC-sparing low-hazard candidates (RESEARCH_PRIORITIZATION_ONLY)."
+    }
+  ]
+}

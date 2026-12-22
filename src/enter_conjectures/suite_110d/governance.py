@@ -29,7 +29,7 @@ from enter_genomics.evidence.axes import EvidenceAxes  # noqa: E402
 
 RANDOM_SEED = 2026110
 GOVERNANCE_SPEC = "ENTER-SIS-4.4"
-REVISION = "110D-R2"
+REVISION = "110D-R3"
 PROGRAMME = "EC-2026"
 SUITE = "110D"
 

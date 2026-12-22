@@ -1,0 +1,70 @@
+{
+  "suite_id": "107B",
+  "suite_revision": "107B-R2",
+  "arm_id": "107BvI",
+  "enter_sis": "4.4",
+  "enter_core_version": "2.1.0",
+  "enter_coloc_version": "3.1.0",
+  "enter_cell_version": "0.1.0",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "generated_utc": "2026-12-22T03:56:55Z",
+  "status": "PASS",
+  "execution_grade": "A+",
+  "finding_grade": "B",
+  "method": "enter_cell.donor_clustered_ols(CR2) unadjusted vs InN+Oli+Ast+ExN sentinel-adjusted",
+  "cohorts": [
+    {
+      "cohort": "GSE53987_BA46",
+      "rho_tbr_InN": -0.6792792792792793,
+      "p_tbr_InN": 5.236833860754465e-06,
+      "rho_tbr_Oli": 0.20360360360360363,
+      "p_tbr_Oli": 0.2336403496028941,
+      "beta_inter_unadj": 0.28946652843038545,
+      "p_inter_unadj": 0.04421745013703195,
+      "beta_inter_cell_adj": 0.06116668434408101,
+      "p_inter_cell_adj": 0.38796407513019215,
+      "attenuation_pct": 78.86916850948066,
+      "covariates_used": "InN;Oli;Ast;ExN"
+    },
+    {
+      "cohort": "GSE101521_BA9",
+      "rho_tbr_InN": -0.8454120397428406,
+      "p_tbr_InN": 3.6923656660654405e-17,
+      "rho_tbr_Oli": 0.43185271770894224,
+      "p_tbr_Oli": 0.0006371657862180975,
+      "beta_inter_unadj": 0.5293316236745973,
+      "p_inter_unadj": 0.13673509226057515,
+      "beta_inter_cell_adj": 0.006556716806655372,
+      "p_inter_cell_adj": 0.9447630391856782,
+      "attenuation_pct": 98.76132153957874,
+      "covariates_used": "InN;Oli;Ast;ExN"
+    },
+    {
+      "cohort": "GSE54567",
+      "rho_tbr_InN": -0.7378215654077723,
+      "p_tbr_InN": 7.4467869281266175e-06,
+      "rho_tbr_Oli": 0.1647509578544061,
+      "p_tbr_Oli": 0.40215385002100945,
+      "beta_inter_unadj": 0.0,
+      "p_inter_unadj": 1.0,
+      "beta_inter_cell_adj": -1.925725369098881e-17,
+      "p_inter_cell_adj": 0.1402361115788836,
+      "attenuation_pct": null,
+      "covariates_used": "InN;Oli;Ast;ExN"
+    },
+    {
+      "cohort": "GSE54568",
+      "rho_tbr_InN": -0.5804226918798664,
+      "p_tbr_InN": 0.0007724477313161047,
+      "rho_tbr_Oli": 0.3846496106785317,
+      "p_tbr_Oli": 0.03583387268962077,
+      "beta_inter_unadj": 0.0,
+      "p_inter_unadj": 1.0,
+      "beta_inter_cell_adj": -1.5097126830905388e-16,
+      "p_inter_cell_adj": 1.0,
+      "attenuation_pct": null,
+      "covariates_used": "InN;Oli;Ast;ExN"
+    }
+  ]
+}

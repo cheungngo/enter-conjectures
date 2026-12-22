@@ -26,6 +26,7 @@ from enter_conjectures.suite_110d.governance import (
     GOVERNANCE_CONTRACT,
     make_bot_miss,
     make_evidence_axes,
+    unwrap_lifted,
     utc_now_iso,
     write_strict_json,
 )
@@ -56,7 +57,7 @@ def load_gtex_v10_tissues(target_genes: set[str]) -> pd.DataFrame:
     with gzip.open(gtex_path, "rt", encoding="utf-8", errors="replace") as f:
         next(f)  # #1.2
         next(f)  # dims
-        header = next(f).rstrip("\n").split("\t")
+        header = [c.strip() for c in next(f).rstrip("\r\n").split("\t")]
         for line in f:
             parts = line.rstrip("\n").split("\t")
             sym = parts[1]
@@ -158,6 +159,12 @@ def run_110dva() -> dict[str, Any]:
         c
         for c in gtex.columns
         if c in (
+            "Brain_Cortex",
+            "Brain_Frontal_Cortex_BA9",
+            "Brain_Spinal_cord_cervical_c-1",
+            "Brain_Cerebellum",
+            "Muscle_Skeletal",
+            "Whole_Blood",
             "Brain - Cortex",
             "Brain - Frontal Cortex (BA9)",
             "Brain - Spinal cord (cervical c-1)",
@@ -282,7 +289,7 @@ def run_110dvb() -> dict[str, Any]:
             "110DvB",
             "bot_MISS[REPEAT_LENGTH_AND_DPR_BURDEN_UNMEASURED]",
             "C9orf72_repeat_length_DPR",
-            "Public expression metadata do not contain GGGGCC repeat length or dipeptide repeat protein burden.",
+            "Public expression metadata do not contain GGGGCC repeat length, dipeptide repeat protein burden, or GSE153960 per-donor C9orf72 carrier genotypes (bot_MISS[GSE153960_PUBLIC_METADATA_LACKS_C9ORF72_GENOTYPE]).",
             stage="interpretation",
         ),
         make_bot_miss(
@@ -655,10 +662,10 @@ def run_110dvc() -> dict[str, Any]:
                 {
                     "region": reg,
                     "n_donors": len(y_bin),
-                    "M04_mitoRNA_given_M02_OXPHOS_rho": pc_m04.get("r"),
-                    "M04_mitoRNA_given_M02_OXPHOS_p": pc_m04.get("p_value"),
-                    "M03_NAD_given_M02_OXPHOS_rho": pc_m03.get("r"),
-                    "M03_NAD_given_M02_OXPHOS_p": pc_m03.get("p_value"),
+                    "M04_mitoRNA_given_M02_OXPHOS_rho": unwrap_lifted(pc_m04.get("r")),
+                    "M04_mitoRNA_given_M02_OXPHOS_p": unwrap_lifted(pc_m04.get("p_value")),
+                    "M03_NAD_given_M02_OXPHOS_rho": unwrap_lifted(pc_m03.get("r")),
+                    "M03_NAD_given_M02_OXPHOS_p": unwrap_lifted(pc_m03.get("p_value")),
                 }
             )
 
@@ -671,10 +678,10 @@ def run_110dvc() -> dict[str, Any]:
                 {
                     "region": reg,
                     "n_donors": len(y_bin),
-                    "M06_proteostasis_comp_adj_rho": pc_m06_c.get("r"),
-                    "M06_proteostasis_comp_adj_p": pc_m06_c.get("p_value"),
-                    "M03_NAD_comp_adj_rho": pc_m03_c.get("r"),
-                    "M03_NAD_comp_adj_p": pc_m03_c.get("p_value"),
+                    "M06_proteostasis_comp_adj_rho": unwrap_lifted(pc_m06_c.get("r")),
+                    "M06_proteostasis_comp_adj_p": unwrap_lifted(pc_m06_c.get("p_value")),
+                    "M03_NAD_comp_adj_rho": unwrap_lifted(pc_m03_c.get("r")),
+                    "M03_NAD_comp_adj_p": unwrap_lifted(pc_m03_c.get("p_value")),
                 }
             )
 

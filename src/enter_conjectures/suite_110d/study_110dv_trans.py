@@ -143,7 +143,7 @@ def run_110dvj() -> dict[str, Any]:
                         "mean_delta_Placebo": round(float(np.mean(v_pla)), 4),
                         "hedges_g_NMN_vs_Placebo": round(hg["hedges_g"], 4),
                         "between_arm_p": hg["welch_p"],
-                        "arm_verdict": str(sep.get("verdict", sep.get("classification", ""))),
+                        "arm_verdict": str(sep.get("comparative_claim_ceiling", sep.get("verdict", ""))),
                     }
                 )
         qs_n = bh_fdr([r["between_arm_p"] for r in nmn_between_arm_rows])
@@ -280,33 +280,67 @@ def run_110dvj() -> dict[str, Any]:
 
 def run_110dvk() -> dict[str, Any]:
     print("=== Running 110DvK: ChEMBL Tractability, OpenFDA FAERS Pharmacovigilance & ClinicalTrials.gov v2 ===")
-    # 1. ChEMBL 9 Candidate Targets
+    # 1. ChEMBL 9 Candidate Targets (strict Homo sapiens SINGLE PROTEIN resolution; R2 non-human/non-protein IDs purged)
     chembl_targets = [
-        ("TBK1", "CHEMBL2189160"),
-        ("SARM1", "CHEMBL4523348"),
+        ("TBK1", "CHEMBL5408"),
+        ("SARM1", "CHEMBL4523350"),
         ("GLP1R", "CHEMBL1784"),
         ("GPR139", "CHEMBL3632455"),
         ("SIRT1", "CHEMBL4506"),
-        ("SIRT5", "CHEMBL4508"),
+        ("SIRT5", "CHEMBL2163183"),
         ("MTOR", "CHEMBL2842"),
-        ("NMNAT2", "CHEMBL2364180"),
-        ("NMNAT3", "CHEMBL2364181"),
+        ("NMNAT2", None),
+        ("NMNAT3", None),
     ]
+    chembl_bot_misses: list[dict[str, Any]] = []
     tractability_rows = []
-    for gene, cid in chembl_targets:
-        st_t, js_t = http_get_json(f"https://www.ebi.ac.uk/chembl/api/data/target/{cid}.json", timeout=25)
-        if st_t != 200 or not isinstance(js_t, dict):
-            # Fallback target search by gene symbol
-            st_s, js_s = http_get_json(f"https://www.ebi.ac.uk/chembl/api/data/target/search.json?q={gene}&limit=5", timeout=25)
-            found = None
-            if st_s == 200 and isinstance(js_s, dict):
-                for t in js_s.get("targets", []):
-                    if "Homo sapiens" in str(t.get("organism", "")):
-                        found = t
-                        break
-            js_t = found or {}
-            cid = js_t.get("target_chembl_id", cid)
-        # Count bioactivities and mechanisms
+    for gene, default_cid in chembl_targets:
+        q_url = (
+            "https://www.ebi.ac.uk/chembl/api/data/target.json?"
+            f"target_components__target_component_synonyms__component_synonym__iexact={urllib.parse.quote(gene)}"
+            "&organism=Homo%20sapiens&target_type=SINGLE%20PROTEIN&limit=5"
+        )
+        st_q, js_q = http_get_json(q_url, timeout=25)
+        resolved = None
+        if st_q == 200 and isinstance(js_q, dict):
+            for t in js_q.get("targets", []):
+                syns = {
+                    s.get("component_synonym", "").upper()
+                    for tc in t.get("target_components", [])
+                    for s in tc.get("target_component_synonyms", [])
+                }
+                if gene.upper() in syns and t.get("organism") == "Homo sapiens" and t.get("target_type") == "SINGLE PROTEIN":
+                    resolved = t
+                    break
+        if resolved is None and default_cid is not None:
+            st_t, js_t = http_get_json(f"https://www.ebi.ac.uk/chembl/api/data/target/{default_cid}.json", timeout=25)
+            if st_t == 200 and isinstance(js_t, dict) and js_t.get("organism") == "Homo sapiens" and js_t.get("target_type") == "SINGLE PROTEIN":
+                resolved = js_t
+        if resolved is None:
+            chembl_bot_misses.append(
+                make_bot_miss(
+                    "110DvK",
+                    f"bot_MISS[CHEMBL_NO_HUMAN_SINGLE_PROTEIN_TARGET_{gene}]",
+                    f"ChEMBL_{gene}",
+                    f"No verified Homo sapiens SINGLE PROTEIN target exists in ChEMBL for {gene} (R2 non-protein IDs purged).",
+                    stage="acquisition",
+                )
+            )
+            tractability_rows.append(
+                {
+                    "gene": gene,
+                    "target_chembl_id": None,
+                    "organism": "Homo sapiens (unmapped)",
+                    "pref_name": None,
+                    "target_type": "UNMAPPED_IN_CHEMBL",
+                    "n_bioactivities": None,
+                    "n_approved_mechanisms": None,
+                    "example_mechanisms": "",
+                }
+            )
+            continue
+
+        cid = resolved["target_chembl_id"]
         st_a, js_a = http_get_json(f"https://www.ebi.ac.uk/chembl/api/data/activity.json?target_chembl_id={cid}&limit=1", timeout=25)
         n_act = js_a.get("page_meta", {}).get("total_count", 0) if (st_a == 200 and isinstance(js_a, dict)) else None
         st_m, js_m = http_get_json(f"https://www.ebi.ac.uk/chembl/api/data/mechanism.json?target_chembl_id={cid}&limit=5", timeout=25)
@@ -316,8 +350,9 @@ def run_110dvk() -> dict[str, Any]:
             {
                 "gene": gene,
                 "target_chembl_id": cid,
-                "pref_name": js_t.get("pref_name", gene),
-                "target_type": js_t.get("target_type", "UNKNOWN"),
+                "organism": resolved.get("organism", "Homo sapiens"),
+                "pref_name": resolved.get("pref_name", gene),
+                "target_type": resolved.get("target_type", "SINGLE PROTEIN"),
                 "n_bioactivities": n_act,
                 "n_approved_mechanisms": n_mech,
                 "example_mechanisms": "; ".join(mechs[:2]),
@@ -366,6 +401,10 @@ def run_110dvk() -> dict[str, Any]:
                 ror = unwrap_lifted(ror_res.get("ror"))
                 ci_lo = unwrap_lifted(ror_res.get("ci_low"))
                 ci_hi = unwrap_lifted(ror_res.get("ci_high"))
+                if ror is not None and (ci_lo is None or ci_hi is None):
+                    se_ln = math.sqrt(1.0 / a_val + 1.0 / b_val + 1.0 / c_val + 1.0 / d_val)
+                    ci_lo = float(ror * math.exp(-1.959963984540054 * se_ln))
+                    ci_hi = float(ror * math.exp(1.959963984540054 * se_ln))
                 prr = (a_val / (a_val + b_val)) / (c_val / (c_val + d_val))
                 _, fisher_p = stats.fisher_exact([[a_val, b_val], [c_val, d_val]])
             else:

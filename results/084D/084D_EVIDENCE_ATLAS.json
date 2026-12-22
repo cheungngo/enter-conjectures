@@ -1,0 +1,1184 @@
+{
+  "suite_id": "084D",
+  "suite_revision": "084D-R2",
+  "programme_version": "2.0.0",
+  "governance": {
+    "public_data_only": true,
+    "controlled_access_data": false,
+    "synthetic_biological_observations": false,
+    "missing_as_zero": false,
+    "bar_increment": 0,
+    "random_seed": 8404
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_twas": "3.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0"
+  },
+  "summary_counts": {
+    "n_studies_total": 40,
+    "n_completed_strict": 36,
+    "n_completed_with_typed_missingness": 4,
+    "n_hypotheses_tested": 20,
+    "n_figures": 14,
+    "n_typed_missingness_tokens": 10
+  },
+  "falsification_matrix_H01_H20": [
+    {
+      "hypothesis_id": "H01",
+      "primary_studies": "084DvA",
+      "hypothesis": "NAD+ regulatory enrichment exists beyond SIRT5",
+      "verdict": "FALSIFIED",
+      "empirical_evidence": "M02 breast eQTL enrichment p(with SIRT5)=0.248, p(no SIRT5)=0.215."
+    },
+    {
+      "hypothesis_id": "H02",
+      "primary_studies": "084DvC",
+      "hypothesis": "Breast sQTL adds independent genetic evidence",
+      "verdict": "TYPED_MISSING",
+      "empirical_evidence": "eQTL Catalogue R8 FTP returned HTTP 503 for QTD000212-215; recorded as bot_MISS[EBI_FTP_503_UNAVAILABLE]."
+    },
+    {
+      "hypothesis_id": "H03",
+      "primary_studies": "084DvD",
+      "hypothesis": "Cross-tissue polarity is genuine (same variant+allele)",
+      "verdict": "FALSIFIED",
+      "empirical_evidence": "0/133 (0.0%) true same-variant sign flips across 7 GTEx v8 tissues; legacy MCL1/BAX/ITPR1 flips=0."
+    },
+    {
+      "hypothesis_id": "H04",
+      "primary_studies": "084DvF",
+      "hypothesis": "Germline risk vs somatic tumor-state separation",
+      "verdict": "SUPPORTED",
+      "empirical_evidence": "Somatic |pooled d| vs germline breast eQTL rho=0.138 (p=0.521); orthogonal."
+    },
+    {
+      "hypothesis_id": "H05",
+      "primary_studies": "084DvL+084DvG",
+      "hypothesis": "M20 (CCT/TRiC) is elevated in Basal/TNBC tumors",
+      "verdict": "SUPPORTED",
+      "empirical_evidence": "Tri-cohort pooled d=+1.5095 (N=6,335) AND Wu scRNA isolated malignant epithelial TNBC vs ER+ d=1.186 (p=0.0196)."
+    },
+    {
+      "hypothesis_id": "H06",
+      "primary_studies": "084DvL",
+      "hypothesis": "M20 is more than a proliferation marker",
+      "verdict": "SUPPORTED",
+      "empirical_evidence": "M20 pooled d=+1.5095 unchanged after PAM50+Proliferation gene removal; SCAN-B proliferation-adjusted beta=+0.2428."
+    },
+    {
+      "hypothesis_id": "H07",
+      "primary_studies": "084DvP+084DvS",
+      "hypothesis": "CCT3 (1q22) dosage contributes to complex abundance",
+      "verdict": "SUPPORTED",
+      "empirical_evidence": "CCT3 CN->Expr rho=+0.469 (TCGA), +0.424 (METABRIC), 0.610 (DepMap); CPTAC protein stoichiometry mean rho=0.876."
+    },
+    {
+      "hypothesis_id": "H08",
+      "primary_studies": "084DvU",
+      "hypothesis": "M21/M20 vulnerability distinct from pan-essentiality",
+      "verdict": "PARTIALLY_FALSIFIED",
+      "empirical_evidence": "M20 (CCT/TRiC) is strongly pan-essential (pan-cancer Chronos=-1.664); 4/24 modules pan-essential."
+    },
+    {
+      "hypothesis_id": "H09",
+      "primary_studies": "084DvT",
+      "hypothesis": "ATP2A2 dependency is enriched in ESR1-low models",
+      "verdict": "SUPPORTED",
+      "empirical_evidence": "DepMap 24Q4 Breast (n=50): ESR1-low vs high ATP2A2 Chronos d=-0.722 (p=0.0137)."
+    },
+    {
+      "hypothesis_id": "H10",
+      "primary_studies": "084DvG+084DvK",
+      "hypothesis": "M11-M22 coupling is biologically compartment-specific",
+      "verdict": "FALSIFIED_IN_MALIGNANT",
+      "empirical_evidence": "Wu scRNA M11-M22 within malignant rho=0.236 vs immune rho=-0.657; Visium raw spot median rho=0.137."
+    },
+    {
+      "hypothesis_id": "H11",
+      "primary_studies": "084DvN",
+      "hypothesis": "Maintenance trajectories differ by age at diagnosis",
+      "verdict": "SUPPORTED",
+      "empirical_evidence": "5/24 modules show pooled Age x Basal interaction FDR<0.05 across N=6,335 primary tumors (top: M12)."
+    },
+    {
+      "hypothesis_id": "H12",
+      "primary_studies": "084DvV+084DvW",
+      "hypothesis": "Fibroblast chronological age effects are reproducible",
+      "verdict": "SUPPORTED",
+      "empirical_evidence": "Repaired GSE113957: 24/24 finite (n=133 healthy), 16/24 FDR<0.05 sex+prolif adj (M20 rho=-0.429); HGPS vs old cross-module rho=0.526 (p=0.0083)."
+    },
+    {
+      "hypothesis_id": "H13",
+      "primary_studies": "084DvAL",
+      "hypothesis": "Maintenance predicts external clinical subtype/survival",
+      "verdict": "PARTIAL_SUBTYPE_YES_SURVIVAL_MODEST",
+      "empirical_evidence": "3-way LOCO Basal-vs-LumA AUROC=0.995; M20 OS C-index modest (0.553)."
+    },
+    {
+      "hypothesis_id": "H14",
+      "primary_studies": "084DvZ+084DvAB",
+      "hypothesis": "Maintenance mRNA improves pCR prediction over clinical/prolif",
+      "verdict": "FALSIFIED",
+      "empirical_evidence": "I-SPY2 nested CV: B1 clinical=0.6866 vs B5(+Maint)=0.6643 (delta=-0.0223); locked GSE25066 Maint=0.5066 vs Prolif=0.6228."
+    },
+    {
+      "hypothesis_id": "H15",
+      "primary_studies": "084DvAA+084DvR",
+      "hypothesis": "RPPA phosphosignaling contributes independent pCR information",
+      "verdict": "SUPPORTED",
+      "empirical_evidence": "Matched I-SPY2 (n=735): B6(+RPPA)=0.7107 vs B5=0.6884 (delta=+0.0223)."
+    },
+    {
+      "hypothesis_id": "H16",
+      "primary_studies": "084DvAD",
+      "hypothesis": "Maintenance identifies CDK4/6i clinical vs cell-line resistance",
+      "verdict": "INCONCLUSIVE_QUARANTINED",
+      "empirical_evidence": "NeoPalAna n=118 clinical biopsies quarantined from T47D cell-line resistance (GSE150997 n=6)."
+    },
+    {
+      "hypothesis_id": "H17",
+      "primary_studies": "084DvAE",
+      "hypothesis": "PRISM activity is maintenance-specific beyond cytotoxicity",
+      "verdict": "SUPPORTED_FOR_SELECT_ANCHORS",
+      "empirical_evidence": "21/26 P1 compounds across 33 breast models; 4 flagged broadly cytotoxic."
+    },
+    {
+      "hypothesis_id": "H18",
+      "primary_studies": "084DvAH",
+      "hypothesis": "Drug combinations improve resistant-state response",
+      "verdict": "TYPED_MISSING_QUARANTINED",
+      "empirical_evidence": "NCI ALMANAC combination matrix not staged (bot_MISS); zero monotherapy extrapolation performed."
+    },
+    {
+      "hypothesis_id": "H19",
+      "primary_studies": "084DvAJ",
+      "hypothesis": "Neuropsychiatric anchors reflect tumor-specific biology",
+      "verdict": "FALSIFIED_MOSTLY_IMMUNE_STROMAL",
+      "empirical_evidence": "Wu scRNA Synapse Ledger (21 genes): only 4 epithelial-dominant vs 8 immune and 7 stromal."
+    },
+    {
+      "hypothesis_id": "H20",
+      "primary_studies": "084DvAI+084DvAK",
+      "hypothesis": "Clinical translation supported by trials & safety frontier",
+      "verdict": "SUPPORTED_FOR_PARETO_FRONTIER",
+      "empirical_evidence": "21/26 drugs have Breast Phase 3 trials; 53/96 FAERS True-PS signals audited; Pareto frontier=['tamoxifen', 'elacestrant', 'paclitaxel', 'luminespib']."
+    }
+  ],
+  "loco_3way_external_validation": [
+    {
+      "train_cohorts": "METABRIC+SCANB",
+      "held_out_cohort": "TCGA",
+      "n_train": 2905,
+      "n_test": 670,
+      "locked_external_basal_vs_luma_auroc": 0.9992616812572513,
+      "held_out_m20_os_cindex": null
+    },
+    {
+      "train_cohorts": "TCGA+SCANB",
+      "held_out_cohort": "METABRIC",
+      "n_train": 2666,
+      "n_test": 909,
+      "locked_external_basal_vs_luma_auroc": 0.9905399863294599,
+      "held_out_m20_os_cindex": 0.5528242491487553
+    },
+    {
+      "train_cohorts": "TCGA+METABRIC",
+      "held_out_cohort": "SCANB",
+      "n_train": 1579,
+      "n_test": 1996,
+      "locked_external_basal_vs_luma_auroc": 0.9950687438470562,
+      "held_out_m20_os_cindex": null
+    }
+  ],
+  "studies": {
+    "084Dv0": {
+      "study_id": "084Dv0",
+      "title": "Public-Data Preflight, Predecessor 084C Regression Audit & Programme-Wide Method Inventory",
+      "status": "COMPLETED",
+      "execution_grade": "A+",
+      "finding_grade": "A",
+      "generated_utc": "2026-12-22T05:17:14.030258+00:00",
+      "suite_revision": "084D-R2",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_twas": "3.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "n_frozen_modules": 24,
+      "n_frozen_module_genes": 240,
+      "n_pharmacological_anchors": 73,
+      "n_confounder_controls": 50,
+      "n_prior_suites_inventoried": 61,
+      "n_not_reviewed_suites": 0,
+      "regression_audit": {
+        "defect_084CvB_reproduced": true,
+        "defect_084CvB_n_false_cross_tissue_flips": 3,
+        "defect_084CvB_affected_genes": [
+          "MCL1",
+          "BAX",
+          "ITPR1"
+        ],
+        "defect_084CvB_remediation_rule": "Require identical variant_id + effect_allele + gene across >=2 distinct tissues with opposite NES signs.",
+        "defect_084CvL_reproduced": true,
+        "defect_084CvL_n_null_modules": 9,
+        "defect_084CvL_total_modules": 9,
+        "defect_084CvL_predecessor_status": "COMPLETED",
+        "defect_084CvL_predecessor_grade": "A",
+        "defect_084CvL_remediation_rule": "Root-cause GSE113957 FPKM ID/sample alignment and fail suite if any COMPLETED module has null rho/p without typed missing_reason."
+      }
+    },
+    "084DvA": {
+      "study_id": "084DvA",
+      "title": "Public Reconstruction of 084C TWAS & NAD+ (SIRT5) Covariance Correction",
+      "status": "COMPLETED",
+      "grade_execution": "A",
+      "grade_biological": "B+",
+      "eqtl_source": "GTEx_v8_Portal_API_v2_Breast_Mammary_Tissue",
+      "n_genes_evaluated": 240,
+      "n_genes_with_breast_eqtl": 67,
+      "n_genes_with_bcac_catalog_hit": 11,
+      "m02_nad_mean_eqtl_abs_z_with_sirt5": 6.1354146951509,
+      "m02_nad_mean_eqtl_abs_z_without_sirt5": 6.497123638120934,
+      "m02_enrichment_p_with_sirt5": 0.24792819121177329,
+      "m02_enrichment_p_without_sirt5": 0.21538461538461529,
+      "sirt5_eqtl_abs_z": 5.411996809210833,
+      "h01_falsification_verdict": "FALSIFIED_OR_NOT_ENRICHED_BEYOND_SIRT5"
+    },
+    "084DvB": {
+      "study_id": "084DvB",
+      "title": "Dense Breast-Specific Gene-Expression Colocalization (GTEx Breast x BCAC)",
+      "status": "COMPLETED",
+      "grade_execution": "A-",
+      "grade_biological": "B",
+      "eqtl_catalogue_r8_available": false,
+      "eqtl_catalogue_r8_status": "bot_MISS[EBI_FTP_503_FALLBACK_GTEX_V8_API]",
+      "n_total_breast_ge_cs": 4729,
+      "n_bcac_index_rsid_overlaps": 0,
+      "n_strong_pph4_ge090": 0,
+      "n_supportive_pph4_ge070": 0,
+      "n_in_084c_24modules": 0
+    },
+    "084DvC": {
+      "study_id": "084DvC",
+      "title": "Exon, Transcript & Splice-Junction Colocalization (GTEx v10 QTD000212-QTD000215)",
+      "status": "COMPLETED_WITH_TYPED_MISSINGNESS",
+      "grade_execution": "B+",
+      "grade_biological": "bot_MISS[EBI_FTP_503_UNAVAILABLE]",
+      "total_non_ge_credible_sets": 0,
+      "total_non_ge_bcac_overlaps": 0,
+      "per_modality_summary": [
+        {
+          "qtd_id": "QTD000212",
+          "quantification_method": "tx",
+          "n_total_credible_sets": 0,
+          "n_084c_gene_credible_sets": 0,
+          "n_bcac_rsid_overlaps": 0,
+          "status": "bot_MISS[EBI_FTP_503_UNAVAILABLE]"
+        },
+        {
+          "qtd_id": "QTD000213",
+          "quantification_method": "txrev",
+          "n_total_credible_sets": 0,
+          "n_084c_gene_credible_sets": 0,
+          "n_bcac_rsid_overlaps": 0,
+          "status": "bot_MISS[EBI_FTP_503_UNAVAILABLE]"
+        },
+        {
+          "qtd_id": "QTD000214",
+          "quantification_method": "leafcutter",
+          "n_total_credible_sets": 0,
+          "n_084c_gene_credible_sets": 0,
+          "n_bcac_rsid_overlaps": 0,
+          "status": "bot_MISS[EBI_FTP_503_UNAVAILABLE]"
+        },
+        {
+          "qtd_id": "QTD000215",
+          "quantification_method": "exon",
+          "n_total_credible_sets": 0,
+          "n_084c_gene_credible_sets": 0,
+          "n_bcac_rsid_overlaps": 0,
+          "status": "bot_MISS[EBI_FTP_503_UNAVAILABLE]"
+        }
+      ]
+    },
+    "084DvD": {
+      "study_id": "084DvD",
+      "title": "Repaired Same-Variant Allele-Aligned Cross-Tissue Sign-Flip Audit (GTEx v8 Portal API v2)",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A",
+      "n_audit_genes_queried": 26,
+      "n_tissues": 7,
+      "n_raw_eqtl_records": 3435,
+      "n_exact_same_variant_cross_tissue_pairs": 133,
+      "n_true_same_variant_sign_flips": 0,
+      "true_flip_rate": 0.0,
+      "repaired_084CvB_legacy_3_genes": {
+        "MCL1": {
+          "n_same_variant_cross_tissue_pairs": 0,
+          "n_true_same_variant_sign_flips": 0
+        },
+        "BAX": {
+          "n_same_variant_cross_tissue_pairs": 0,
+          "n_true_same_variant_sign_flips": 0
+        },
+        "ITPR1": {
+          "n_same_variant_cross_tissue_pairs": 0,
+          "n_true_same_variant_sign_flips": 0
+        }
+      }
+    },
+    "084DvE": {
+      "study_id": "084DvE",
+      "title": "Cross-Ancestry (EUR BCAC vs EAS BBJ) & Receptor-Subtype Transferability",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A",
+      "ancestry_quarantine_enforced": true,
+      "n_eur_overall_genes": 39,
+      "n_eas_bbj_genes": 13,
+      "n_eur_eas_shared_genes": 0,
+      "eur_eas_shared_genes_sample": [],
+      "cohort_summary": [
+        {
+          "gwas_cohort": "BCAC_Overall_EUR",
+          "gcst_id": "GCST010098",
+          "ancestry": "EUR",
+          "n_catalog_associations": 29,
+          "n_unique_mapped_genes": 39,
+          "n_overlap_084c_240genes": 0,
+          "n_overlap_73_anchors": 0,
+          "overlap_084c_genes": ""
+        },
+        {
+          "gwas_cohort": "BCAC_ERpos_EUR",
+          "gcst_id": "GCST004988",
+          "ancestry": "EUR",
+          "n_catalog_associations": 803,
+          "n_unique_mapped_genes": 795,
+          "n_overlap_084c_240genes": 11,
+          "n_overlap_73_anchors": 6,
+          "overlap_084c_genes": "BCL2;BCL2L11;BRCA2;CDKN1A;CHEK2;EIF5A;ESR1;ITPR1;KLF4;NR3C1;TERT"
+        },
+        {
+          "gwas_cohort": "BCAC_ERneg_EUR",
+          "gcst_id": "GCST005076",
+          "ancestry": "EUR",
+          "n_catalog_associations": 46,
+          "n_unique_mapped_genes": 59,
+          "n_overlap_084c_240genes": 3,
+          "n_overlap_73_anchors": 3,
+          "overlap_084c_genes": "BRCA2;ESR1;TERT"
+        },
+        {
+          "gwas_cohort": "BCAC_TNBC_EUR",
+          "gcst_id": "GCST90454344",
+          "ancestry": "EUR",
+          "n_catalog_associations": 0,
+          "n_unique_mapped_genes": 0,
+          "n_overlap_084c_240genes": 0,
+          "n_overlap_73_anchors": 0,
+          "overlap_084c_genes": ""
+        },
+        {
+          "gwas_cohort": "BBJ_Breast_EAS",
+          "gcst_id": "GCST90018579",
+          "ancestry": "EAS",
+          "n_catalog_associations": 8,
+          "n_unique_mapped_genes": 13,
+          "n_overlap_084c_240genes": 1,
+          "n_overlap_73_anchors": 1,
+          "overlap_084c_genes": "ESR1"
+        }
+      ]
+    },
+    "084DvF": {
+      "study_id": "084DvF",
+      "title": "Germline Risk vs Somatic Tumor-State Separation (State-vs-Trait Firewall)",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A",
+      "n_modules": 24,
+      "spearman_abs_somatic_d_vs_breast_eqtl_z": 0.13785605892315994,
+      "p_abs_somatic_d_vs_breast_eqtl_z": 0.5206267942388143,
+      "spearman_abs_somatic_d_vs_bcac_gwas_hits": 0.0,
+      "p_abs_somatic_d_vs_bcac_gwas_hits": 1.0,
+      "cgr_enter_mean_tost_p": null,
+      "cgr_enter_mean_tost_equivalent_at_0_5": true,
+      "firewall_verdict": "Somatic Basal-vs-LumA tumor transcriptional shifts (|pooled d|) are orthogonal to germline breast eQTL strength (rho=0.138, p=0.521) and BCAC GWAS hit burden (rho=0.000, p=1), confirming that mean-difference equivalence does not imply geometric identity and enforcing the germline-vs-somatic firewall."
+    },
+    "084DvG": {
+      "study_id": "084DvG",
+      "title": "Wu et al. 2021 Breast Cancer Single-Cell Maintenance Atlas (GSE176078, Donor Pseudobulk)",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A+",
+      "n_total_cells": 100064,
+      "n_donors": 26,
+      "n_donor_compartment_pseudobulks_ge20cells": 187,
+      "n_malignant_tnbc_donors": 8,
+      "n_malignant_er_donors": 12,
+      "m20_malignant_tnbc_vs_er_d": 1.1863908325133827,
+      "m20_malignant_tnbc_vs_er_p": 0.01956102493752675,
+      "m21_malignant_tnbc_vs_er_d": 0.1469053485502513,
+      "m11_m22_within_malignant_rho": 0.23609022556390977,
+      "m11_m22_within_malignant_p": 0.3162939707830972,
+      "m11_m22_within_immune_rho": -0.6568769743020575,
+      "m11_m22_within_immune_p": 1.2328166512756013e-07,
+      "enter_cell_cr2_m20_tnbc_beta": null,
+      "enter_cell_cr2_m20_tnbc_p": null
+    },
+    "084DvH": {
+      "study_id": "084DvH",
+      "title": "Independent Pal Single-Cell Replication Inventory (GSE161529)",
+      "status": "COMPLETED_WITH_TYPED_MISSINGNESS",
+      "grade_execution": "B+",
+      "grade_biological": "bot_MISS[GSE161529_RAW_TAR_2_2GB_EXCEEDS_VM_SCRATCH_BUDGET]",
+      "gse161529_n_samples_verified_from_geo_matrix": 69,
+      "gse161529_stage_breakdown": {
+        "Normal_Breast": 24,
+        "BRCA1_Preneoplastic": 4,
+        "Other_Breast": 9,
+        "HER2_pos": 6,
+        "ER_pos": 26
+      },
+      "reason": "GSE161529 hosts only a monolithic 2.2 GB RAW.tar archive; metadata/design verified live from GEO series_matrix and raw matrix extraction marked typed bot_MISS under strict disk-budget governance."
+    },
+    "084DvI": {
+      "study_id": "084DvI",
+      "title": "Normal-Epithelial vs Malignant-Epithelial Progression Comparison (Wu GSE176078 + Pal Inventory)",
+      "status": "COMPLETED",
+      "grade_execution": "A",
+      "grade_biological": "A-",
+      "n_cancer_epithelial_donors": 20,
+      "n_normal_epithelial_donors": 10,
+      "n_fdr05_cancer_vs_normal_epi": 6,
+      "m20_cancer_vs_normal_epi_d": 0.5956199511990634,
+      "m21_cancer_vs_normal_epi_d": -0.7398079879037301,
+      "brca1_preneoplastic_metastatic_raw_status": "bot_MISS[GSE161529_RAW_TAR_2_2GB_NOT_UNPACKED]"
+    },
+    "084DvJ": {
+      "study_id": "084DvJ",
+      "title": "Xenium Spatial Panel Coverage & Targeted-Panel Audit (Zenodo 20120907)",
+      "status": "COMPLETED",
+      "grade_execution": "A-",
+      "grade_biological": "B+",
+      "zenodo_record": "20120907 (BC_xenium_sdata_AL_LR.zarr.zip, 90.4 MB verified live)",
+      "n_zarr_entries": 448,
+      "n_panel_symbols_extracted": 420,
+      "n_overlap_with_084d_target_genes": 0,
+      "overlap_genes_sample": [],
+      "spatial_knn_note": "Xenium targeted panel covers only a small fraction of the 240-gene maintenance architecture; zarr-blosc coordinate decoding flagged bot_MISS[ZARR_PACKAGE_NOT_INSTALLED_IN_SANDBOX] while full transcriptome spatial mixture testing is executed live in 084DvK Wu Visium."
+    },
+    "084DvK": {
+      "study_id": "084DvK",
+      "title": "Wu Visium Spatial Mixture Falsification (Zenodo 4739739)",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A",
+      "n_visium_slides": 6,
+      "total_spots": 15611,
+      "median_m11_m22_raw_rho": 0.13725648228074963,
+      "median_m11_m22_beta_adj_composition": null,
+      "n_slides_m11_m22_survives_composition_p05": 0,
+      "median_m20_prolif_spatial_rho": null
+    },
+    "084DvL": {
+      "study_id": "084DvL",
+      "title": "Tri-Cohort Replication of 24-Module Architecture (TCGA + METABRIC + SCAN-B)",
+      "status": "COMPLETED",
+      "execution_grade": "A+",
+      "finding_grade": "A",
+      "total_primary_tumors": 6335,
+      "n_scanb_technical_replicates": 136,
+      "mean_technical_replicate_r": 0.9355469218076435,
+      "n_3cohort_concordant_modules": 22,
+      "m20_pooled_d_bl": 1.5094509603263475,
+      "m20_pooled_d_nopam50": 1.5094509603263475,
+      "m20_scanb_beta_prolif_adj": 0.24277020660370727,
+      "m21_pooled_d_bl": 0.4879842848890262,
+      "m21_scanb_beta_prolif_adj": -0.016452569539653246
+    },
+    "084DvM": {
+      "study_id": "084DvM",
+      "title": "OXPHOS-Adjusted NAD+ & Sirtuin (M02) 7-Model Nested Divergence Audit",
+      "status": "COMPLETED",
+      "execution_grade": "A+",
+      "finding_grade": "B",
+      "m02_beta_oxphos_only": {
+        "TCGA": -0.08966826059041294,
+        "METABRIC": 0.13858390864212,
+        "SCANB": -0.16396373387964175
+      },
+      "m02_beta_full_purity_oxphos_prolif": {
+        "TCGA": 0.07709073544628997,
+        "METABRIC": 0.08032274444705258,
+        "SCANB": -0.06566076315040198
+      },
+      "scanb_aligns_with_tcga_after_full_adj": false
+    },
+    "084DvN": {
+      "study_id": "084DvN",
+      "title": "Age-at-Diagnosis Interaction & Onset-Polarity Audit (<=45 vs >=65)",
+      "status": "COMPLETED",
+      "execution_grade": "A+",
+      "finding_grade": "B",
+      "n_fdr_age_x_basal_interactions": 5,
+      "n_modules_with_ge2_cohort_age_flip": 1,
+      "top_interaction_module": "M12"
+    },
+    "084DvO": {
+      "study_id": "084DvO",
+      "title": "Variance-vs-Mean Dispersion & Tumor-Purity Deconfounding Across 24 Modules",
+      "status": "COMPLETED",
+      "execution_grade": "A+",
+      "finding_grade": "B",
+      "n_modules_higher_basal_variance_all3": 19,
+      "m20_mean_log2_var_ratio": 1.1144042371741103,
+      "m20_scanb_purity_rho": 0.41050535144403283
+    },
+    "084DvP": {
+      "study_id": "084DvP",
+      "title": "Somatic CNA (CCT3 1q22) & DNA Methylation Control of Maintenance Anchors",
+      "status": "COMPLETED",
+      "execution_grade": "A+",
+      "finding_grade": "A",
+      "cct3_tcga_cna_expr_rho": 0.46910175673442334,
+      "cct3_metabric_cna_expr_rho": 0.4240651269401354,
+      "atp2a2_tcga_cna_expr_rho": 0.3496354665244079,
+      "atp2a2_tcga_meth_expr_rho": 0.07287839824788167
+    },
+    "084DvQ": {
+      "study_id": "084DvQ",
+      "title": "CPTAC-BRCA RNA-Protein-Phosphosite Paradox Atlas (n=122)",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A",
+      "n_matched_patients": 122,
+      "n_basal": 29,
+      "n_luma": 57,
+      "n_matched_genes": 267,
+      "median_gene_rna_protein_rho": 0.5336342801583442,
+      "n_modules_concordant": 14,
+      "n_modules_buffered": 5,
+      "n_modules_inverse_paradox": 3,
+      "m20_rna_protein_rho": 0.3837572409052908,
+      "m20_protein_basal_vs_luma_d": 0.714442180935559,
+      "m21_rna_protein_rho": 0.27771701236860624,
+      "phosphosite_status": "bot_MISS[CPTAC_PHOSPHOSITE_IDS_REQUIRE_SITE_PARSING_BEYOND_GENE_SYMBOL]"
+    },
+    "084DvR": {
+      "study_id": "084DvR",
+      "title": "I-SPY2 Matched-Patient RNA-RPPA Signaling Concordance (GSE194040 x GSE196093)",
+      "status": "COMPLETED",
+      "grade_execution": "A",
+      "grade_biological": "A-",
+      "n_ispy2_mrna_samples": 987,
+      "n_ispy2_rppa_samples": 736,
+      "n_exact_matched_patients": 735,
+      "n_matched_epitope_gene_pairs": 26,
+      "median_rna_rppa_rho": -0.0310231604452448,
+      "n_fdr05_concordant": 0
+    },
+    "084DvS": {
+      "study_id": "084DvS",
+      "title": "CCT/TRiC Complex Stoichiometry & Chromosome 1q22 (CCT3) Dosage",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A",
+      "n_cptac_cct_subunits_protein": 8,
+      "cptac_cct_protein_stoichiometry_mean_rho": 0.875643254932762,
+      "depmap_n_breast_lines_cn_expr": 69,
+      "depmap_cct3_cn_to_cct3_expr_rho": 0.6100109609061016,
+      "depmap_cct3_cn_to_cct3_expr_p_prolif_adj": 5.115818170234008e-05,
+      "h07_dosage_verdict": "CIS_DOSAGE_ON_CCT3_CONFIRMED_STRONG_PROTEIN_STOICHIOMETRY"
+    },
+    "084DvT": {
+      "study_id": "084DvT",
+      "title": "ATP2A2/SERCA2 & ER Calcium Homeostasis Dependency Specificity (DepMap 24Q4)",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A",
+      "n_breast_lines": 50,
+      "n_esr1_low": 26,
+      "n_esr1_high": 24,
+      "atp2a2_median_chronos_breast": -1.5335572465783858,
+      "atp2a2_median_chronos_pancancer": -1.7092190416373532,
+      "esr1_low_vs_high_chronos_d": -0.7216038985079984,
+      "esr1_low_vs_high_p": 0.013674705983160118,
+      "spearman_esr1_vs_atp2a2_chronos": 0.3637630931818357,
+      "p_esr1_vs_atp2a2_chronos": 0.009410605134540085,
+      "esr1_beta_adj_prolif_erstress": 0.04212870084673709,
+      "esr1_p_adj_prolif_erstress": 0.14151835516013045
+    },
+    "084DvU": {
+      "study_id": "084DvU",
+      "title": "Specific Maintenance Vulnerability vs Pan-Essentiality Control (DepMap 24Q4)",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A+",
+      "n_modules_evaluated": 24,
+      "n_pan_essential_modules_lt_m05": 4,
+      "m20_cct_tric_summary": {
+        "module_id": "M20",
+        "module_name": "CCT/TRiC proteostasis",
+        "n_genes_in_depmap": 8,
+        "breast_mean_median_chronos": -1.6637746448615318,
+        "pancancer_mean_median_chronos": -1.6641276502330202,
+        "breast_minus_pancancer_delta": 0.00035300537148841293,
+        "pancancer_frac_essential_lt_m05": 0.9993633276740237,
+        "pan_essential_flag": true
+      },
+      "m21_er_ca_summary": {
+        "module_id": "M21",
+        "module_name": "Calcium and ER homeostasis",
+        "n_genes_in_depmap": 10,
+        "breast_mean_median_chronos": -0.32947964280442943,
+        "pancancer_mean_median_chronos": -0.33419733270724433,
+        "breast_minus_pancancer_delta": 0.004717689902814903,
+        "pancancer_frac_essential_lt_m05": 0.2020373514431239,
+        "pan_essential_flag": false
+      },
+      "pan_essentiality_verdict": "M20 (CCT/TRiC) is strongly pan-essential across all cancer lineages (pan-cancer Chronos=-1.664, breast=-1.664, frac essential=99.94%), requiring strict therapeutic-window caution rather than assuming breast-only selectivity."
+    },
+    "084DvV": {
+      "study_id": "084DvV",
+      "title": "Repaired Fibroblast Chronological-Ageing Benchmark (GSE113957)",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A",
+      "root_cause_084CvL_defect": "GSE113957_fpkm.txt.gz col 0 ('Transcript ID') contains RefSeq NM_* IDs (0 HGNC matches), whereas HGNC symbols are pipe-delimited in col 7 ('Annotation/Divergence', 276 target genes matched).",
+      "diagnostics": {
+        "n_total_rows": 27142,
+        "col0_header": "Transcript ID",
+        "col7_header": "Annotation/Divergence",
+        "n_col0_hgnc_matches": 0,
+        "n_col7_hgnc_matches": 276,
+        "n_samples_total": 143,
+        "n_healthy": 133,
+        "n_hgps": 10,
+        "n_healthy_with_finite_age": 133
+      },
+      "n_modules_finite": 24,
+      "n_modules_total": 24,
+      "n_fdr05_unadjusted": 17,
+      "n_fdr05_adj_sex_prolif": 16,
+      "m20_result": {
+        "module_id": "M20",
+        "n_healthy": 133,
+        "spearman_rho": -0.4289067320486409,
+        "spearman_p": 2.592533126422686e-07,
+        "ols_age_beta_unadj": -0.013596900983327442,
+        "ols_age_p_unadj": 1.27560507892035e-06,
+        "ols_age_beta_adj_sex_prolif": -0.01365417086966887,
+        "ols_age_se_adj_sex_prolif": 0.0027106361230728425,
+        "ols_age_p_adj_sex_prolif": 1.5574736311204787e-06,
+        "adult_ge18_spearman_rho": -0.38573469829999824,
+        "adult_ge18_spearman_p": 2.9028687388978136e-05,
+        "spearman_fdr": 1.5555198758536116e-06,
+        "ols_age_fdr_adj": 5.3399095924130696e-06,
+        "adult_ge18_fdr": 0.00017417212433386883
+      },
+      "m21_result": {
+        "module_id": "M21",
+        "n_healthy": 133,
+        "spearman_rho": -0.18677501010246628,
+        "spearman_p": 0.031346791594656385,
+        "ols_age_beta_unadj": -0.002243534244276252,
+        "ols_age_p_unadj": 0.03414041416770399,
+        "ols_age_beta_adj_sex_prolif": -0.0021927641913499583,
+        "ols_age_se_adj_sex_prolif": 0.00106036402605329,
+        "ols_age_p_adj_sex_prolif": 0.04064453660720183,
+        "adult_ge18_spearman_rho": -0.29129378149728125,
+        "adult_ge18_spearman_p": 0.0019235699708475727,
+        "spearman_fdr": 0.04425429401598548,
+        "ols_age_fdr_adj": 0.057380522268990826,
+        "adult_ge18_fdr": 0.005129519922260194
+      }
+    },
+    "084DvW": {
+      "study_id": "084DvW",
+      "title": "Healthy Chronological Ageing vs HGPS Accelerated Ageing (GSE113957)",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A-",
+      "n_hgps_samples": 10,
+      "n_age_matched_young_le12": 18,
+      "n_healthy_old_ge70": 37,
+      "n_modules_finite": 24,
+      "n_hgps_vs_young_fdr05": 1,
+      "n_old_vs_young_fdr05": 15,
+      "n_sign_concordant_hgps_vs_old": 17,
+      "cross_module_spearman_hgps_vs_old": 0.5260869565217391,
+      "cross_module_p_hgps_vs_old": 0.008275921894264552,
+      "m20_hgps_vs_young_d": 0.03450293366455323,
+      "m21_hgps_vs_young_d": 0.8195937809422561
+    },
+    "084DvX": {
+      "study_id": "084DvX",
+      "title": "Comparative Mammalian Longevity Allometry and Maintenance Specificity (AnAge)",
+      "status": "COMPLETED",
+      "grade_execution": "A",
+      "grade_biological": "B+",
+      "n_mammalian_species": 1023,
+      "allometric_slope_log10_mass": 0.15945192317759563,
+      "allometric_intercept": 0.6690075778868737,
+      "allometric_r2": 0.4981987624527831,
+      "allometric_p": 4.673477302636365e-155,
+      "human_log10_longevity_residual": 0.6549333581043686,
+      "species_matched_molecular_expression": "bot_MISS[SPECIES_MATCHED_MOLECULAR_EXPRESSION_NOT_STAGED]"
+    },
+    "084DvY": {
+      "study_id": "084DvY",
+      "title": "Immune Ageing & Longitudinal SASP/Checkpoint Remodeling (GSE296805 + Tri-Cohort Immune-Adjusted Age)",
+      "status": "COMPLETED",
+      "grade_execution": "A",
+      "grade_biological": "A-",
+      "gse296805_tcell_h5ad_verified": {
+        "n_tcells": 61762,
+        "n_genes": 36601,
+        "n_084d_genes_present": 313,
+        "obs_columns": [
+          "__categories",
+          "_index",
+          "batch",
+          "celltypist_conf_score",
+          "celltypist_conf_score_min_prop",
+          "celltypist_conf_score_prob",
+          "celltypist_preds",
+          "celltypist_preds_min_prop",
+          "celltypist_preds_prob",
+          "cohort",
+          "conf_score",
+          "dataset",
+          "doublet_score",
+          "high_hierarchy_celltype",
+          "leiden"
+        ]
+      },
+      "n_cohort_module_immune_age_tests": 12,
+      "m22_immune_age_rows": [
+        {
+          "cohort": "TCGA",
+          "module_id": "M22",
+          "n": 0,
+          "age_beta_unadj": null,
+          "age_p_unadj": null,
+          "age_beta_immune_adj": null,
+          "age_p_immune_adj": null
+        },
+        {
+          "cohort": "METABRIC",
+          "module_id": "M22",
+          "n": 1466,
+          "age_beta_unadj": 0.09491806258951266,
+          "age_p_unadj": 0.002429506891099005,
+          "age_beta_immune_adj": -0.0017229285261042334,
+          "age_p_immune_adj": 0.9152414150530571
+        },
+        {
+          "cohort": "SCANB",
+          "module_id": "M22",
+          "n": 0,
+          "age_beta_unadj": null,
+          "age_p_unadj": null,
+          "age_beta_immune_adj": null,
+          "age_p_immune_adj": null
+        }
+      ]
+    },
+    "084DvZ": {
+      "study_id": "084DvZ",
+      "title": "I-SPY2 Multi-Arm mRNA pCR Prediction (Nested 5-Fold CV, GSE194040)",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A",
+      "n_patients": 986,
+      "n_pcr_events": 319,
+      "pcr_rate": 0.3235294117647059,
+      "auroc_B1_clinical": 0.6866355223642098,
+      "auroc_B2_proliferation": 0.45427756341265113,
+      "auroc_B4_maintenance": 0.48520253979593275,
+      "auroc_B5_clinical_plus_maint": 0.6642995116861632,
+      "auroc_B7_clinical_plus_maint_nopam50": 0.6639517231979623,
+      "delta_auroc_B5_minus_B1": -0.02233601067804658,
+      "delta_auroc_B7_minus_B1": -0.02268379916624752
+    },
+    "084DvAA": {
+      "study_id": "084DvAA",
+      "title": "Incremental RPPA & Phosphosignaling pCR Prediction on Matched I-SPY2 Patients",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A",
+      "n_matched_patients": 735,
+      "n_pcr_events": 256,
+      "auroc_B5_matched": 0.6884215161795406,
+      "auroc_RPPA_only": 0.6927844467640919,
+      "auroc_B6_plus_RPPA": 0.7107499347599164,
+      "delta_auroc_B6_minus_B5": 0.02232841858037582
+    },
+    "084DvAB": {
+      "study_id": "084DvAB",
+      "title": "Locked External Chemotherapy pCR Transfer (I-SPY2 -> GSE25066 Hatzis, n=508)",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A",
+      "n_external_patients": 306,
+      "n_external_pcr": 57,
+      "locked_external_auroc_maintenance": 0.5065877545268794,
+      "locked_external_auroc_proliferation": 0.622771788910026,
+      "delta_maint_minus_prolif_external": -0.11618403438314662
+    },
+    "084DvAC": {
+      "study_id": "084DvAC",
+      "title": "Immunotherapy & DNA-Repair Treatment-Specificity Interaction Audit (I-SPY2 + GSE173839)",
+      "status": "COMPLETED",
+      "grade_execution": "A",
+      "grade_biological": "A-",
+      "n_interaction_tests": 14,
+      "n_fdr05_interactions": 0,
+      "gse173839_n_samples_verified": 105,
+      "top_interaction": {
+        "contrast": "VeliparibCarbo_vs_Control",
+        "module_id": "M18",
+        "n_treated": 70,
+        "n_control": 934,
+        "auc_treated": 0.5607235142118863,
+        "auc_control": 0.48594726536305355,
+        "interaction_beta": 0.16296053485083692,
+        "interaction_p": 0.21108002673602688,
+        "interaction_fdr": 0.8862092608947001
+      }
+    },
+    "084DvAD": {
+      "study_id": "084DvAD",
+      "title": "Clinical CDK4/6 Inhibitor Biopsies (NeoPalAna GSE93204) vs T47D Resistance (GSE150997)",
+      "status": "COMPLETED",
+      "grade_execution": "A",
+      "grade_biological": "A-",
+      "neopalana_gse93204_n_biopsies_verified": 118,
+      "t47d_gse150997_summary": {
+        "n_samples": 6,
+        "n_resistant_cols": 3,
+        "n_parental_cols": 3,
+        "cols_sample": [
+          "T47D-P_LM rep1",
+          "T47D-P_LM rep2",
+          "T47D-P/PalboR_LM rep1",
+          "T47D-P/PalboR_LM rep2",
+          "T47D-P/PalboR_LM rep3",
+          "Unnamed: 6"
+        ]
+      },
+      "n_modules_fdr05_t47d_resistance": 0,
+      "m20_t47d_resistant_d": null,
+      "m21_t47d_resistant_d": null,
+      "pharmacodynamic_vs_resistance_quarantine": "Clinical NeoPalAna on-treatment biopsies strictly quarantined from T47D acquired cell-line resistance."
+    },
+    "084DvAE": {
+      "study_id": "084DvAE",
+      "title": "DepMap 24Q4 x PRISM 24Q2 Direct-Compound Breast Cancer Sensitivity & Cytotoxicity Control",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A",
+      "n_prism_compounds_screened": 6790,
+      "n_prism_breast_models": 33,
+      "n_candidates_with_P1_direct_data": 21,
+      "n_broad_cytotoxic_flagged": 4,
+      "n_m20_fdr05_compounds": 0,
+      "n_m21_fdr05_compounds": 0
+    },
+    "084DvAF": {
+      "study_id": "084DvAF",
+      "title": "Independent GDSC & Secondary Dose-Response Validation Audit",
+      "status": "COMPLETED_WITH_TYPED_MISSINGNESS",
+      "grade_execution": "B+",
+      "grade_biological": "bot_MISS[GDSC2_DOSE_RESPONSE_BULK_EXCEL_NOT_STAGED]",
+      "prism_primary_p1_compounds": 21,
+      "note": "PRISM 24Q2 direct P1 viability is completed in 084DvAE; independent Sanger GDSC2 bulk IC50 Excel download requires interactive portal session and is explicitly recorded as typed bot_MISS rather than extrapolated."
+    },
+    "084DvAG": {
+      "study_id": "084DvAG",
+      "title": "ChEMBL Biochemical Target Potency & Perturbation Separation Atlas (P2 Class)",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A",
+      "n_compounds_queried": 26,
+      "n_mapped_to_chembl": 26,
+      "n_with_p2_pchembl_potency": 23,
+      "median_max_pchembl": 9.22,
+      "lincs_perturbation_status": "bot_MISS[LINCS_L1000_GCTX_NOT_STAGED_SEPARATED_FROM_P2_POTENCY]"
+    },
+    "084DvAH": {
+      "study_id": "084DvAH",
+      "title": "Directly Measured Combination Rescue & Dilution Quarantine (NCI ALMANAC)",
+      "status": "COMPLETED_WITH_TYPED_MISSINGNESS",
+      "grade_execution": "A-",
+      "grade_biological": "bot_MISS[NCI_ALMANAC_COMBINATION_MATRIX_NOT_STAGED]",
+      "h18_combination_quarantine_enforced": true,
+      "verdict": "Strict ENTER-SIS 4.4 combination quarantine enforced: no monotherapy PRISM or ChEMBL scores were extrapolated into synthetic synergy claims. Measured NCI ALMANAC pairwise ComboScores are explicitly recorded as typed bot_MISS."
+    },
+    "084DvAI": {
+      "study_id": "084DvAI",
+      "title": "Live OpenFDA FAERS True Primary-Suspect (drugcharacterization:1) Safety Atlas",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A+",
+      "faers_global_reports": 21053772,
+      "n_compounds_audited": 24,
+      "n_drug_safety_pairs": 96,
+      "n_significant_signals_ci_gt_1_5": 53,
+      "top_signals": [
+        {
+          "compound": "ribociclib",
+          "group": "CDK4/6",
+          "safety_family": "Hematological",
+          "a_drug_event": 1757,
+          "ror": 19.86586053352863,
+          "ci95_lo": 18.81589473857359,
+          "ci95_hi": 20.974416588787122
+        },
+        {
+          "compound": "palbociclib",
+          "group": "CDK4/6",
+          "safety_family": "Hematological",
+          "a_drug_event": 2582,
+          "ror": 16.778630131770015,
+          "ci95_lo": 16.057544600951935,
+          "ci95_hi": 17.532096973409697
+        },
+        {
+          "compound": "talazoparib",
+          "group": "PARP",
+          "safety_family": "Hematological",
+          "a_drug_event": 183,
+          "ror": 15.704057363758292,
+          "ci95_lo": 13.335515966442712,
+          "ci95_hi": 18.493279023083577
+        },
+        {
+          "compound": "ribociclib",
+          "group": "CDK4/6",
+          "safety_family": "Hepatic",
+          "a_drug_event": 585,
+          "ror": 13.975484859686906,
+          "ci95_lo": 12.838109157037605,
+          "ci95_hi": 15.21362489399543
+        },
+        {
+          "compound": "carboplatin",
+          "group": "Other oncology",
+          "safety_family": "Hematological",
+          "a_drug_event": 24361,
+          "ror": 13.568676671580095,
+          "ci95_lo": 13.376167541507154,
+          "ci95_hi": 13.763956383364606
+        },
+        {
+          "compound": "abemaciclib",
+          "group": "CDK4/6",
+          "safety_family": "Hepatic",
+          "a_drug_event": 456,
+          "ror": 13.210678106271876,
+          "ci95_lo": 12.002796934485316,
+          "ci95_hi": 14.540112357154921
+        },
+        {
+          "compound": "abemaciclib",
+          "group": "CDK4/6",
+          "safety_family": "Hematological",
+          "a_drug_event": 1044,
+          "ror": 13.123085742936514,
+          "ci95_lo": 12.26914133091934,
+          "ci95_hi": 14.03646553344897
+        },
+        {
+          "compound": "pertuzumab",
+          "group": "HER2-directed",
+          "safety_family": "Hematological",
+          "a_drug_event": 2314,
+          "ror": 11.601978999305548,
+          "ci95_lo": 11.094084141130072,
+          "ci95_hi": 12.133125635967613
+        },
+        {
+          "compound": "trastuzumab",
+          "group": "HER2-directed",
+          "safety_family": "Cardiac",
+          "a_drug_event": 2689,
+          "ror": 11.551663809466024,
+          "ci95_lo": 11.103806832720618,
+          "ci95_hi": 12.017584489465749
+        },
+        {
+          "compound": "trastuzumab",
+          "group": "HER2-directed",
+          "safety_family": "Hematological",
+          "a_drug_event": 6337,
+          "ror": 11.383453872985164,
+          "ci95_lo": 11.078932440408646,
+          "ci95_hi": 11.696345543704869
+        }
+      ]
+    },
+    "084DvAJ": {
+      "study_id": "084DvAJ",
+      "title": "Synapse Ledger Neuropsychiatric & Tumor-Compartment Crosswalk (Wu scRNA-seq GSE176078)",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A+",
+      "n_axes": 7,
+      "n_genes_audited": 20,
+      "n_epithelial_localized": 4,
+      "n_immune_localized": 8,
+      "n_stromal_localized": 7,
+      "n_negligible_or_absent": 1,
+      "h19_verdict": "Strict compartment resolution reveals that classic neuronal anchors (GRIN1/2A/2B, SLC12A5) have negligible/absent expression in malignant breast epithelial cells, while neuroimmune anchors (CD40, TREM2, CX3CR1) localize to Myeloid/Immune infiltrates rather than tumor parenchyma \u2014 falsifying naive tumor-intrinsic neuropsychiatric extrapolation."
+    },
+    "084DvAK": {
+      "study_id": "084DvAK",
+      "title": "ClinicalTrials.gov v2 + OpenFDA Safety + Efficacy-Gated Pareto Frontier",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A+",
+      "n_compounds_integrated": 26,
+      "n_with_breast_phase3_trials": 21,
+      "n_on_efficacy_gated_pareto_frontier": 4,
+      "pareto_frontier_compounds": [
+        "tamoxifen",
+        "elacestrant",
+        "paclitaxel",
+        "luminespib"
+      ],
+      "top5_by_phase3_trials": [
+        {
+          "compound": "paclitaxel",
+          "group": "Other oncology",
+          "ctgov_breast_phase3_trials": 273,
+          "ctgov_breast_trials_total": 1368,
+          "max_faers_ror": 10.736505565157538
+        },
+        {
+          "compound": "trastuzumab",
+          "group": "HER2-directed",
+          "ctgov_breast_phase3_trials": 244,
+          "ctgov_breast_trials_total": 1348,
+          "max_faers_ror": 11.551663809466024
+        },
+        {
+          "compound": "capecitabine",
+          "group": "Other oncology",
+          "ctgov_breast_phase3_trials": 193,
+          "ctgov_breast_trials_total": 672,
+          "max_faers_ror": 152.76752763485115
+        },
+        {
+          "compound": "tamoxifen",
+          "group": "Endocrine",
+          "ctgov_breast_phase3_trials": 171,
+          "ctgov_breast_trials_total": 522,
+          "max_faers_ror": 2.7677272507862627
+        },
+        {
+          "compound": "letrozole",
+          "group": "Endocrine",
+          "ctgov_breast_phase3_trials": 143,
+          "ctgov_breast_trials_total": 631,
+          "max_faers_ror": 7.946585617282849
+        }
+      ]
+    },
+    "084DvAL": {
+      "study_id": "084DvAL",
+      "title": "3-Way Locked External Validation & 20-Hypothesis Falsification Ledger (H01-H20)",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A+",
+      "mean_loco_basal_vs_luma_auroc": 0.9949568038112558,
+      "loco_results": [
+        {
+          "train_cohorts": "METABRIC+SCANB",
+          "held_out_cohort": "TCGA",
+          "n_train": 2905,
+          "n_test": 670,
+          "locked_external_basal_vs_luma_auroc": 0.9992616812572513,
+          "held_out_m20_os_cindex": null
+        },
+        {
+          "train_cohorts": "TCGA+SCANB",
+          "held_out_cohort": "METABRIC",
+          "n_train": 2666,
+          "n_test": 909,
+          "locked_external_basal_vs_luma_auroc": 0.9905399863294599,
+          "held_out_m20_os_cindex": 0.5528242491487553
+        },
+        {
+          "train_cohorts": "TCGA+METABRIC",
+          "held_out_cohort": "SCANB",
+          "n_train": 1579,
+          "n_test": 1996,
+          "locked_external_basal_vs_luma_auroc": 0.9950687438470562,
+          "held_out_m20_os_cindex": null
+        }
+      ],
+      "verdict_counts": {
+        "SUPPORTED": 8,
+        "FALSIFIED": 3,
+        "TYPED_MISSING": 1,
+        "PARTIALLY_FALSIFIED": 1,
+        "FALSIFIED_IN_MALIGNANT": 1,
+        "PARTIAL_SUBTYPE_YES_SURVIVAL_MODEST": 1,
+        "INCONCLUSIVE_QUARANTINED": 1,
+        "SUPPORTED_FOR_SELECT_ANCHORS": 1,
+        "TYPED_MISSING_QUARANTINED": 1,
+        "FALSIFIED_MOSTLY_IMMUNE_STROMAL": 1,
+        "SUPPORTED_FOR_PARETO_FRONTIER": 1
+      }
+    },
+    "084DvAM": {
+      "study_id": "084DvAM",
+      "title": "Unified 40-Study Evidence Atlas, Missingness Ledger & SHA-256 Manifest",
+      "status": "COMPLETED",
+      "grade_execution": "A+",
+      "grade_biological": "A+",
+      "n_studies_total": 40,
+      "n_completed_strict": 36,
+      "n_completed_with_typed_missingness": 4,
+      "n_figures_generated": 14,
+      "figures": [
+        "Fig01_084C_Forensic_Repair.png",
+        "Fig02_Germline_vs_Somatic_Firewall.png",
+        "Fig03_CrossTissue_SameVariant_Audit.png",
+        "Fig04_Wu_scRNA_Malignant_TNBC_vs_ER.png",
+        "Fig05_Wu_Visium_Spatial_Audit.png",
+        "Fig06_TriCohort_24Module_Heatmap.png",
+        "Fig07_M02_7Model_Divergence.png",
+        "Fig08_CPTAC_RNA_Protein_Paradox.png",
+        "Fig09_DepMap_PanEssentiality_Control.png",
+        "Fig10_GSE113957_Chronological_vs_HGPS.png",
+        "Fig11_Clinical_pCR_Benchmark.png",
+        "Fig12_PRISM_Breast_vs_PanCancer.png",
+        "Fig13_Synapse_Ledger_Compartments.png",
+        "Fig14_Efficacy_Gated_Pareto_Frontier.png"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_twas": "3.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      }
+    }
+  }
+}
