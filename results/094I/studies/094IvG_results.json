@@ -1,0 +1,139 @@
+{
+  "study_id": "094IvG",
+  "title": "Trans-Ancestry Sentinel Allele Frequency Divergence & LD Transferability Audit",
+  "timestamp_utc": "2026-12-21T15:18:58Z",
+  "enable_stage2_heavy_archives": false,
+  "summary_counts": {
+    "snps_queried": 7,
+    "snps_resolved_grch38": 7,
+    "high_divergence_fst_ge_010": 3
+  },
+  "sentinel_snp_results": [
+    {
+      "rsid": "rs1360780",
+      "gene": "FKBP5",
+      "domain": "Stress_Regulation",
+      "grch38_coord": "chr6:35639794",
+      "minor_allele": "T",
+      "af_by_superpop": {
+        "AFR": 0.421331316187595,
+        "AMR": 0.288184438040346,
+        "EAS": 0.246031746031746,
+        "EUR": 0.306163021868787,
+        "SAS": 0.333333333333333
+      },
+      "af_range_across_5pops": 0.17529957015584902,
+      "fst_proxy_5pop": 0.015757433179323065,
+      "high_divergence_flag": false
+    },
+    {
+      "rsid": "rs110402",
+      "gene": "CRHR1",
+      "domain": "Stress_Regulation",
+      "grch38_coord": "chr17:45802681",
+      "minor_allele": "A",
+      "af_by_superpop": {
+        "AFR": 0.288956127080182,
+        "AMR": 0.524495677233429,
+        "EAS": 0.901785714285714,
+        "EUR": 0.44831013916501,
+        "SAS": 0.719836400817996
+      },
+      "af_range_across_5pops": 0.612829587205532,
+      "fst_proxy_5pop": 0.1869358588080726,
+      "high_divergence_flag": true
+    },
+    {
+      "rsid": "rs6265",
+      "gene": "BDNF",
+      "domain": "Synaptic_Plasticity",
+      "grch38_coord": "chr11:27658369",
+      "minor_allele": "T",
+      "af_by_superpop": {
+        "AFR": 0.010590015128593,
+        "AMR": 0.152737752161383,
+        "EAS": 0.488095238095238,
+        "EUR": 0.196819085487078,
+        "SAS": 0.202453987730061
+      },
+      "af_range_across_5pops": 0.47750522296664505,
+      "fst_proxy_5pop": 0.14533115205183403,
+      "high_divergence_flag": true
+    },
+    {
+      "rsid": "rs1006737",
+      "gene": "CACNA1C",
+      "domain": "Neurocardiac_AF",
+      "grch38_coord": "chr12:2236129",
+      "minor_allele": "A",
+      "af_by_superpop": {
+        "AFR": 0.53857791225416,
+        "AMR": 0.282420749279539,
+        "EAS": 0.0505952380952381,
+        "EUR": 0.31610337972167,
+        "SAS": 0.238241308793456
+      },
+      "af_range_across_5pops": 0.4879826741589219,
+      "fst_proxy_5pop": 0.1200924298581924,
+      "high_divergence_flag": true
+    },
+    {
+      "rsid": "rs12672003",
+      "gene": "MAD1L1",
+      "domain": "Psychiatric_Susceptibility",
+      "grch38_coord": "chr7:24607603",
+      "minor_allele": "G",
+      "af_by_superpop": {
+        "AFR": 0.0257186081694402,
+        "AMR": 0.122478386167147,
+        "EAS": 0.058531746031746,
+        "EUR": 0.108349900596421,
+        "SAS": 0.0449897750511247
+      },
+      "af_range_across_5pops": 0.0967597779977068,
+      "fst_proxy_5pop": 0.020716840008023655,
+      "high_divergence_flag": false
+    },
+    {
+      "rsid": "rs1883832",
+      "gene": "CD40",
+      "domain": "Immune_Regulation",
+      "grch38_coord": "chr20:46118343",
+      "minor_allele": "T",
+      "af_by_superpop": {
+        "AFR": 0.0257186081694402,
+        "AMR": 0.211815561959654,
+        "EAS": 0.432539682539683,
+        "EUR": 0.259443339960239,
+        "SAS": 0.274028629856851
+      },
+      "af_range_across_5pops": 0.4068210743702428,
+      "fst_proxy_5pop": 0.09335962612688274,
+      "high_divergence_flag": false
+    },
+    {
+      "rsid": "rs2228145",
+      "gene": "IL6R",
+      "domain": "Immune_Regulation",
+      "grch38_coord": "chr1:154454494",
+      "minor_allele": "C",
+      "af_by_superpop": {
+        "AFR": 0.0869894099848714,
+        "AMR": 0.536023054755043,
+        "EAS": 0.323412698412698,
+        "EUR": 0.359840954274354,
+        "SAS": 0.29959100204499
+      },
+      "af_range_across_5pops": 0.4490336447701716,
+      "fst_proxy_5pop": 0.09445770908058428,
+      "high_divergence_flag": false
+    }
+  ],
+  "stage2_ancestry_stratified_gwas": "bot_MISS[ANCESTRY_SPECIFIC_GWAS_UNAVAILABLE]",
+  "grade": {
+    "execution_grade": "S1_GOLD",
+    "evidence_grade": "A",
+    "composite": "S1_GOLD / A",
+    "rationale": "Live Ensembl REST GRCh38 + 1000G Phase 3 5-superpopulation (AFR/AMR/EAS/EUR/SAS) allele frequency audit completed for 7/7 PTSD sentinel SNPs (3 high-divergence Fst>=0.10 loci flagged for cross-ancestry LD transfer caution)."
+  }
+}

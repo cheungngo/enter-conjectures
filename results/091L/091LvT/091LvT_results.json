@@ -1,0 +1,78 @@
+{
+  "study_id": "091LvT",
+  "title": "Expression and Splicing Colocalization at Candidate Psychiatric Loci",
+  "pillar": "V_Ageing_Genetics_Evolution",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:41:05Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED_PARTIAL_COLAB_STAGED",
+    "DATA_AVAILABILITY_STATUS": "R8_METADATA_VERIFIED_SUMSTATS_COLAB_STAGED",
+    "STATISTICAL_TEST_STATUS": "METADATA_VERIFIED_COLOC_DEFERRED",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H39": "bot_MISS",
+      "L-H40": "bot_MISS"
+    },
+    "REPLICATION_STATUS": "NOT_APPLICABLE_DEFERRED_TIER4"
+  },
+  "enter_genomics_methods": [
+    "eQTL_Catalogue_R8_live_QTD_verification",
+    "enter_coloc_staged_Colab"
+  ],
+  "mechanistic_ceiling": "Colocalization evaluates shared genetic signal compatibility only and does not prove causal disease mediation or psychedelic response.",
+  "inputs": [
+    {
+      "accession": "eQTL_Catalogue_R8_meta"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvT/091LvT_results.json"
+  ],
+  "bot_miss_entries": [
+    {
+      "field": "SNP_level_coloc_QTD000176_QTD000180",
+      "sentinel": "bot_MISS[SQTL_NOMINAL_STATISTICS_UNAVAILABLE]",
+      "reason": "Multi-GB SNP-level GWAS + eQTL/sQTL nominal summary statistics for 15 loci are staged in Colab /tmp/091l_qtl; QTD000176 & QTD000180 verified directly against live R8 metadata."
+    }
+  ],
+  "summary": {
+    "eqtl_catalogue_r8_total_datasets": 1210,
+    "live_qtd_reverification": [
+      {
+        "dataset_id": "QTD000176",
+        "study_label": "GTEx_v10",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "ge",
+        "sample_size": 268
+      },
+      {
+        "dataset_id": "QTD000180",
+        "study_label": "GTEx_v10",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "leafcutter",
+        "sample_size": 268
+      }
+    ],
+    "n_brain_ge_datasets": 18,
+    "n_brain_splicing_tx_datasets": 54,
+    "candidate_15_loci": [
+      "ERBB4",
+      "PLEKHG3",
+      "SPATA13",
+      "TNR",
+      "TENM2",
+      "KCNQ2",
+      "GCH1",
+      "CD40",
+      "MAPK3",
+      "SLC12A5",
+      "SLC1A2",
+      "SLC38A3",
+      "CACNA1C",
+      "NTRK2",
+      "GRIN2A"
+    ]
+  }
+}

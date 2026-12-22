@@ -1,0 +1,22 @@
+study_id,field,sentinel,reason
+091Jv0,,bot_MISS[HTTP_ERROR],HTTP/2 503
+091Jv0,,bot_MISS[HTTP_ERROR],HTTP/2 405
+091Jv0,,bot_MISS[HTTP_ERROR],HTTP/2 400
+091JvA,,bot_MISS[MATCHED_CHROMATIN_ACCESSIBILITY],GSE161626 provides H3K27ac ChIP-seq and RNA-seq only; no matched chromatin accessibility (ATAC/DNase) for canonical ABC.
+091JvA,,bot_MISS[MATCHED_HIC_UNAVAILABLE],No matched DOI-treated cortical Hi-C contact matrix in GSE161626; canonical ABC unavailable.
+091JvA,,bot_MISS[CANONICAL_ABC_INPUT_UNAVAILABLE],Canonical ABC requires accessibility + contact; additionally raw archive (~7.55 GB) exceeds VM disk budget and is staged in Colab /tmp.
+091JvB,,bot_MISS[CHROMATIN_RNA_PAIRING_UNRESOLVED],GSE161626 ChIP-seq and RNA-seq are cross-sectional cohorts; naive replicate-number pairing is prohibited. Raw 7 GB archive deferred to Colab /tmp.
+091JvC,,bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE],Fluoxetine 27-region rat comparator GSE194289_RAW.tar deferred to Colab /tmp due to VM disk budget; H06 fluoxetine contrast marked bot_MISS in-VM.
+091JvD,,bot_MISS[BIOLOGICAL_REPLICATE_UNRESOLVED],"GSE246451 lists only 2 GSMs (sal, psi); descriptive reference only."
+091JvD,,bot_MISS[INSUFFICIENT_GENE_COVERAGE],104 MB dense single-cell expression CSV pseudobulk extraction staged in Colab /tmp; in-VM completed full cell-level vs CR2 animal-clustered composition & QC audit across all cells.
+091JvE,,bot_MISS[INCOMPLETE_TIMEPOINT_COVERAGE],"GSE281878_RAW.tar (~22.9 GB H3K27ac bedGraph archive) exceeds VM disk budget; exact 90-sample factorial design audited live in-VM, bedGraph peak quantification staged in Colab /tmp."
+091JvG,,bot_MISS[INSUFFICIENT_GENE_COVERAGE],Full multi-GB PGC SNP-level summary statistics + PredictDB MASHR TWAS weights are staged in Colab /tmp; in-VM executed live Open Targets v4 GWAS genetic_association enrichment across all 5 disorders + PGC Figshare provenance verification.
+091JvH,,bot_MISS[SQTL_NOMINAL_STATISTICS_UNAVAILABLE],eQTL Catalogue R8 FTP returned 503 during preflight and multi-GB SNP-level GWAS/eQTL/sQTL tracks are staged in Colab /tmp; zero synthetic SNP betas permitted.
+091JvI,,bot_MISS[INSUFFICIENT_GENE_COVERAGE],Bryois 2022 Zenodo 7276971 multi-GB chromosome-specific cis-eQTL files staged in Colab /tmp; in-VM verified Zenodo inventory and computed full GTEx v10 54-tissue / 13-brain-region tau specificity.
+091JvK,,bot_MISS[CROSS_SPECIES_EXPRESSION_UNAVAILABLE],"AnAge supplies species-level lifespan/body-mass life-history records only, not a cross-species brain transcriptome matrix. ORTHOLOG_RETENTION != EXPRESSION_CONSERVATION != LIFESPAN_CAUSALITY."
+091JvL,,bot_MISS[PRIMARY_SUSPECT_ROLE_UNAVAILABLE],OpenFDA API suspect coding does not isolate FDA quarterly primary-suspect (ROLE_COD=PS) attribution; quarterly ASCII extracts are staged in Colab /tmp.
+091JvM,,bot_MISS[RAW_JUNCTION_COUNTS_UNAVAILABLE],GEO GSE286904 supplementary matrices provide RSEM gene-level ribosome-associated RNA counts (118 samples); exon-level junction/rMATS splicing PSI requires raw BAM/FASTQ or isoform files in GSE286904_RAW.tar (staged in Colab /tmp).
+091JvO,,bot_MISS[HUMAN_IN_VIVO_CORTICAL_POST_EXPOSURE_RNA],"Healthy reference atlases (GTEx v10 / SpatialLIBD) establish baseline anatomical localization only, never post-psychedelic human cortical spatial responses. Full Visium laminar R/HDF5 donor replication is staged in Colab /tmp."
+091JvP,,bot_MISS[HUMAN_IN_VIVO_CORTICAL_POST_EXPOSURE_RNA],HUMAN_IPSC_NEURON_RESPONSE != HUMAN_IN_VIVO_CORTICAL_RESPONSE != CLINICAL_THERAPEUTIC_RESPONSE.
+091JvQ,,bot_MISS[DIRECT_METABOLIC_FLUX],Transcriptional MitoCarta 3.0 indices do not directly measure NAD+ concentrations or mitochondrial respiratory flux.
+091JvV,,bot_MISS[DIRECT_CONTROLLED_HUMAN_OUTCOME_EVIDENCE],Zero completed randomized psilocybin opioid-use-disorder trials with publicly posted numerical results on ClinicalTrials.gov v2.

@@ -1,0 +1,49 @@
+{
+  "study_id": "091LvM",
+  "title": "Persistent Alternative Splicing and Neuronal Isoform Regulation",
+  "pillar": "IV_Context_Neuroimmune_Epigenomics",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:39:19Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED_PARTIAL_TIER5_RAW_READS",
+    "DATA_AVAILABILITY_STATUS": "GENE_COUNTS_LIVE_JUNCTIONS_BOT_MISS",
+    "STATISTICAL_TEST_STATUS": "PLATFORM_BATCH_AUDITED_PSI_DEFERRED",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H25": "bot_MISS",
+      "L-H26": "bot_MISS"
+    },
+    "REPLICATION_STATUS": "NOT_APPLICABLE_DEFERRED_TIER5"
+  },
+  "enter_genomics_methods": [
+    "W32_sequencing_platform_audit",
+    "strict_no_splicing_from_gene_counts"
+  ],
+  "mechanistic_ceiling": "Splicing variation must never be inferred from gene-level count matrices.",
+  "inputs": [
+    {
+      "accession": "GSE286904"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvM/091LvM_results.json"
+  ],
+  "bot_miss_entries": [
+    {
+      "field": "GSE286904_exon_junction_PSI",
+      "sentinel": "bot_MISS[RAW_JUNCTION_COUNTS_UNAVAILABLE]",
+      "reason": "GEO GSE286904 supplementary matrices contain RSEM gene-level counts only; exon-junction/rMATS splicing PSI requires raw SRA/FASTQ alignment (Tier 5) and must never be inferred from gene-level counts."
+    }
+  ],
+  "summary": {
+    "w32_sequencing_platforms_detected": {
+      "Illumina NovaSeq 6000": 90,
+      "Illumina NovaSeq X": 28
+    },
+    "w32_multi_platform_confounding_flagged": true,
+    "n_candidate_splice_genes_present_gene_level": 14,
+    "n_candidate_splice_genes_total": 14
+  }
+}

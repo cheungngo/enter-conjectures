@@ -1,0 +1,92 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvJ",
+  "title": "Sex-Stratified Human DLPFC Single-Nucleus Atlas",
+  "status": "COMPLETED_METADATA_AUDIT",
+  "timestamp_utc": "2026-12-21T17:40:23Z",
+  "summary": {
+    "cohorts": {
+      "GSE213982": {
+        "n_records": 38,
+        "sex_counts": {
+          "female": 38
+        },
+        "diagnosis_counts": {
+          "MDD": 20,
+          "Control": 18
+        }
+      },
+      "GSE144136": {
+        "n_records": 34,
+        "sex_counts": {
+          "male": 34
+        },
+        "diagnosis_counts": {
+          "MDD": 17,
+          "Control": 17
+        }
+      },
+      "GSE344216": {
+        "n_records": 46,
+        "sex_counts": {
+          "unspecified": 46
+        },
+        "diagnosis_counts": {
+          "Control": 24,
+          "MDD": 22
+        }
+      }
+    },
+    "total_records_audited": 118,
+    "sex_cohort_confounding_detected": true,
+    "cell_populations_registered": [
+      "ExN",
+      "InN",
+      "Ast",
+      "Oli",
+      "OPC",
+      "Mic",
+      "End",
+      "Per"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "K19",
+      "study": "091KvJ",
+      "final_classification": "SEX_COHORT_CONFOUNDED",
+      "evidence_note": "Audited 118 human DLPFC records across GSE213982 (female-only), GSE144136 (male-only), and GSE344216; sex-by-diagnosis is cohort-confounded across single-sex cohorts."
+    },
+    {
+      "claim_id": "K20",
+      "study": "091KvJ",
+      "final_classification": "bot_MISS",
+      "evidence_note": "Donor-by-cell-type pseudobulk abundance adjustment requires full snRNA-seq count matrices staged in Colab /tmp."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvJ",
+      "field": "sex_interaction_pooled",
+      "sentinel": "bot_MISS[SEX_COHORT_CONFOUNDED]",
+      "reason": "GSE213982 is exclusively female BA9 MDD and GSE144136 is exclusively male DLPFC MDD; pooling confounds biological sex with study cohort."
+    },
+    {
+      "study_id": "091KvJ",
+      "field": "snrna_counts_matrices",
+      "sentinel": "bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET]",
+      "reason": "Full droplet count matrices for GSE213982/GSE144136/GSE344216 staged in Colab /tmp; donor identity & sex-cohort confounding audited live in-VM."
+    }
+  ],
+  "provenance": {
+    "gse213982_soft_sha256": "f3b581a90bed94351eee0913e7ef3a052c16969209e748c9b13da07c96f66e54"
+  },
+  "outputs": [
+    "091KvJ/091KvJ_human_dlpfc_donor_audit.csv",
+    "091KvJ/091KvJ_results.json"
+  ]
+}

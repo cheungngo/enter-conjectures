@@ -1,0 +1,195 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvP",
+  "title": "Frozen Fatigue Resilience Score 2.0 Zero-Refit External Validation",
+  "track": "Track VI \u2014 Predictive Bioinformatics",
+  "timestamp_utc": "2026-12-21T17:15:58.826035+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M1",
+  "evidence_grade": "C",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "donor_bootstrap_auroc",
+    "zero_refit_frs2_benchmark"
+  ],
+  "datasets": [
+    {
+      "title": "lncRNA and mRNA expression data in peripheral blood sampled from MDD patients",
+      "platform": "GPL17976",
+      "gse": "GSE52790",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE52nnn/GSE52790/matrix/GSE52790_series_matrix.txt.gz",
+      "sha256": "f85fd47fb0a532f6c3c926806c903e1cb72015a5434cd841225bc6f47c2e3b24",
+      "n_samples": 22,
+      "n_genes_mapped": 20238
+    },
+    {
+      "title": "Peripheral whole blood: Healthy control and Major depression disorder patients",
+      "platform": "GPL32193",
+      "gse": "GSE201332",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE201nnn/GSE201332/matrix/GSE201332_series_matrix.txt.gz",
+      "sha256": "23ad6c5b2a159dcadcb92ed20a5598cb2d2da9d24f9319b0eb295826d2c5225e",
+      "n_samples": 40,
+      "n_genes_mapped": 180880
+    }
+  ],
+  "primary_results": {
+    "n_cohorts_evaluated": 5,
+    "mean_AUROC_FRS2_0a_whole_blood": 0.5735,
+    "mean_AUROC_FRS2_0a_pbmc": 0.6417,
+    "GSE52790_compartment_corrected": "PBMC (per mononuclear cell isolation protocol)",
+    "cohort_validation_table": [
+      {
+        "cohort": "GSE135524_psychomotor",
+        "compartment": "WHOLE_BLOOD",
+        "n_case": 46,
+        "n_ctrl": 42,
+        "FRS_1_0_AUROC": 0.5492,
+        "FRS_1_0_CI95": [
+          0.4274,
+          0.6741
+        ],
+        "FRS_1_0_AUPRC": 0.5239,
+        "FRS_2_0a_AUROC": 0.5735,
+        "FRS_2_0a_CI95": [
+          0.4543,
+          0.6944
+        ],
+        "FRS_2_0a_AUPRC": 0.5461,
+        "FRS_2_0b_AUROC": 0.6346,
+        "FRS_2_0b_CI95": [
+          0.5242,
+          0.7521
+        ],
+        "FRS_2_0b_AUPRC": 0.6931,
+        "M06_Inflammation_AUROC": 0.5699,
+        "M06_Inflammation_CI95": [
+          0.4604,
+          0.6904
+        ],
+        "M06_Inflammation_AUPRC": 0.5626,
+        "M01_MitoTransl_AUROC": 0.4255,
+        "M01_MitoTransl_CI95": [
+          0.3012,
+          0.5629
+        ],
+        "M01_MitoTransl_AUPRC": 0.4553,
+        "delta_AUC_FRS2a_minus_Inflam": 0.0036
+      },
+      {
+        "cohort": "GSE245661_NIH_Muscle",
+        "compartment": "SKELETAL_MUSCLE",
+        "n_case": 13,
+        "n_ctrl": 12,
+        "M06_Inflammation_AUROC": 0.4551,
+        "M06_Inflammation_CI95": [
+          0.1966,
+          0.6967
+        ],
+        "M06_Inflammation_AUPRC": 0.5298,
+        "M01_MitoTransl_AUROC": 0.5192,
+        "M01_MitoTransl_CI95": [
+          0.2867,
+          0.7564
+        ],
+        "M01_MitoTransl_AUPRC": 0.5295
+      },
+      {
+        "cohort": "GSE52790_PBMC",
+        "compartment": "PBMC",
+        "n_case": 10,
+        "n_ctrl": 12,
+        "FRS_1_0_AUROC": 0.6917,
+        "FRS_1_0_CI95": [
+          0.4464,
+          0.8974
+        ],
+        "FRS_1_0_AUPRC": 0.7117,
+        "FRS_2_0a_AUROC": 0.6417,
+        "FRS_2_0a_CI95": [
+          0.3688,
+          0.885
+        ],
+        "FRS_2_0a_AUPRC": 0.696,
+        "FRS_2_0b_AUROC": 0.275,
+        "FRS_2_0b_CI95": [
+          0.0553,
+          0.5428
+        ],
+        "FRS_2_0b_AUPRC": 0.4292,
+        "M06_Inflammation_AUROC": 0.45,
+        "M06_Inflammation_CI95": [
+          0.1599,
+          0.7308
+        ],
+        "M06_Inflammation_AUPRC": 0.5656,
+        "M01_MitoTransl_AUROC": 0.9333,
+        "M01_MitoTransl_CI95": [
+          0.7857,
+          1.0
+        ],
+        "M01_MitoTransl_AUPRC": 0.9124,
+        "delta_AUC_FRS2a_minus_Inflam": 0.1917
+      },
+      {
+        "cohort": "GSE61672_GAD_WB",
+        "compartment": "WHOLE_BLOOD",
+        "n_case": 157,
+        "n_ctrl": 179,
+        "M06_Inflammation_AUROC": 0.4867,
+        "M06_Inflammation_CI95": [
+          0.4228,
+          0.5554
+        ],
+        "M06_Inflammation_AUPRC": 0.4651,
+        "M01_MitoTransl_AUROC": 0.5236,
+        "M01_MitoTransl_CI95": [
+          0.4577,
+          0.5837
+        ],
+        "M01_MitoTransl_AUPRC": 0.5039
+      },
+      {
+        "cohort": "GSE78104_OCD_Blood",
+        "compartment": "WHOLE_BLOOD",
+        "n_case": 30,
+        "n_ctrl": 30,
+        "M06_Inflammation_AUROC": 0.5878,
+        "M06_Inflammation_CI95": [
+          0.4342,
+          0.7238
+        ],
+        "M06_Inflammation_AUPRC": 0.5587,
+        "M01_MitoTransl_AUROC": 0.6178,
+        "M01_MitoTransl_CI95": [
+          0.4763,
+          0.7579
+        ],
+        "M01_MitoTransl_AUPRC": 0.6226
+      }
+    ]
+  },
+  "secondary_results": {},
+  "limitations": [
+    "Strictly zero-refit evaluation; no probability calibration refit on external cohorts; GSE52790 quarantined as PBMC."
+  ],
+  "bot_miss_sentinels": []
+}

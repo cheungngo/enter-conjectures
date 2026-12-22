@@ -1,0 +1,62 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvN",
+  "title": "Multi-Receptor Structural Pharmacology and Ligand-Identity Audit",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:46:24Z",
+  "summary": {
+    "n_pdb_structures_audited": 11,
+    "n_pdb_identity_verified": 11,
+    "key_remediations_verified": true,
+    "uniprot_P28223_live_ok": true,
+    "chembl_targets": {
+      "HTR2A": {
+        "target_id": "CHEMBL224",
+        "live_ok": true,
+        "pref_name": "5-hydroxytryptamine receptor 2A"
+      },
+      "HTR2B": {
+        "target_id": "CHEMBL1833",
+        "live_ok": true,
+        "pref_name": "5-hydroxytryptamine receptor 2B"
+      },
+      "GRIN2B": {
+        "target_id": "CHEMBL1907604",
+        "live_ok": true,
+        "pref_name": "Glutamate NMDA receptor; GRIN1/GRIN2A"
+      },
+      "SIGMAR1": {
+        "target_id": "CHEMBL287",
+        "live_ok": true,
+        "pref_name": "Sigma non-opioid intracellular receptor 1"
+      }
+    },
+    "091J_H19_status": "RESOLVED"
+  },
+  "claims": [
+    {
+      "claim_id": "K27",
+      "study": "091KvN",
+      "final_classification": "SUPPORTED_REPLICATED",
+      "evidence_note": "Live mmCIF nonpolymer audit verified 11/11 PDB structures: 6WGT=7LD (LSD), 6WHA=25-CN-NBOH, 7EOQ=CPP control, 7EU8=S-ketamine, 6DK1=(+)-pentazocine. Directly resolves 091J H19."
+    },
+    {
+      "claim_id": "K28",
+      "study": "091KvN",
+      "final_classification": "SUPPORTED_CONTEXT_SPECIFIC",
+      "evidence_note": "ChEMBL targets (4/4 live) and UniProt P28223 verified; binding assays do not establish in-vivo clinical safety margins."
+    }
+  ],
+  "bot_misses": [],
+  "provenance": {
+    "pdb_verified_count": 11
+  },
+  "outputs": [
+    "091KvN/091KvN_pdb_11structure_audit.csv",
+    "091KvN/091KvN_results.json"
+  ]
+}

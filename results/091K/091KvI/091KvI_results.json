@@ -1,0 +1,47 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvI",
+  "title": "Human Mood-Disorder Spatial PFC and Hippocampal Architecture",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:47:46Z",
+  "summary": {
+    "gse333974_n_records": 119,
+    "gse214138_n_records": 13,
+    "gse214138_recovered_donor_tokens": 2,
+    "gtex_v10_cortical_enriched_modules_fdr05": 14,
+    "total_modules_tested": 36
+  },
+  "claims": [
+    {
+      "claim_id": "K17",
+      "study": "091KvI",
+      "final_classification": "SUPPORTED_ANATOMICAL_LOCALIZATION",
+      "evidence_note": "14/36 modules show BH-FDR<0.05 cortical grey-matter enrichment in GTEx v10; GSE333974 (119 records) & GSE214138 (13 records, 2 donor tokens) audited."
+    },
+    {
+      "claim_id": "K18",
+      "study": "091KvI",
+      "final_classification": "bot_MISS",
+      "evidence_note": "Full donor-level Visium spatial coordinate replication requires Colab /tmp HDF5/matrix staging."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvI",
+      "field": "GSE333974_spatial_matrices",
+      "sentinel": "bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET]",
+      "reason": "Full spot-level Visium/spatial matrices for GSE333974 & GSE214138 staged in Colab /tmp; donor structure & GTEx v10 cortical-vs-subcortical/WM localization computed live."
+    }
+  ],
+  "provenance": {
+    "gse214138_soft_sha256": "e4d235e4c3560a125a4322240c518fe0f22e622b59d816d5eace6b509a75eaa7"
+  },
+  "outputs": [
+    "091KvI/091KvI_gtex_v10_cortical_localization.csv",
+    "091KvI/091KvI_results.json"
+  ]
+}

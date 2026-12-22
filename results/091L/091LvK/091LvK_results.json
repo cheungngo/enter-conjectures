@@ -1,0 +1,57 @@
+{
+  "study_id": "091LvK",
+  "title": "Sensory Stimulation, Circadian Timing and Stress Confounding",
+  "pillar": "IV_Context_Neuroimmune_Epigenomics",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:39:18Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED",
+    "DATA_AVAILABILITY_STATUS": "LIVE_VERIFIED",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_2X2_INTERACTION_OLS",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H21": "SENSORY_CONTEXT_SENSITIVE",
+      "L-H22": "SUPPORTED_CONTEXT_SPECIFIC"
+    },
+    "REPLICATION_STATUS": "V1_FACTORIAL_EXPERIMENTAL"
+  },
+  "enter_genomics_methods": [
+    "2x2_factorial_interaction_OLS",
+    "W31_sensory_circadian_audit"
+  ],
+  "mechanistic_ceiling": "Inferred clock-module transcription is distinct from directly measured circadian sampling time.",
+  "inputs": [
+    {
+      "accession": "GSE285605"
+    },
+    {
+      "accession": "GSE71620"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvK/091LvK_results.json",
+    "results/091L/091LvK/091LvK_2x2_sensory_interaction_48mod.csv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "gse285605_n_samples": 24,
+    "n_48mod_light_main_fdr05": 10,
+    "n_48mod_psi_main_fdr05": 0,
+    "n_48mod_interaction_fdr05": 2,
+    "H06_circadian_p_light": 3.068559114858437e-05,
+    "H06_circadian_p_psi": 0.7892168541800769,
+    "gse71620_phenotype_rows": 210,
+    "gse71620_phenotype_cols": [
+      "ID",
+      "Age",
+      "PMI",
+      "pH",
+      "RIN",
+      "Sex",
+      "Race",
+      "TOD"
+    ]
+  }
+}

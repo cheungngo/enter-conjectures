@@ -1,0 +1,59 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvG",
+  "title": "Sex-Stratified MDD Cortical Single-Nucleus Manifest & Confounding Audit (GSE213982)",
+  "track": "Track III \u2014 Single-Nucleus, Spatial & Glial",
+  "timestamp_utc": "2026-12-21T17:11:29.868499+00:00",
+  "status": "COMPLETED_METADATA_AUDIT",
+  "method_grade": "M4",
+  "evidence_grade": "MISS",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_cell.compute_gene_universe_certificate"
+  ],
+  "datasets": [
+    {
+      "gse": "GSE213982",
+      "cells_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE213nnn/GSE213982/suppl/GSE213982_combined_counts_matrix_cells_columns.csv.gz",
+      "cells_sha256": "c25df5f62f48469f8c5ef1eeb75c516ed10cac6378010057c22db0441c5f9d9c",
+      "genes_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE213nnn/GSE213982/suppl/GSE213982_combined_counts_matrix_genes_rows.csv.gz",
+      "genes_sha256": "a67a9f9bd25fc0cd94900d11d93f9ef1d9549d5ac12ed9f5332dc621af801835"
+    }
+  ],
+  "primary_results": {
+    "n_nuclei_verified_in_combined_matrix": 160711,
+    "n_genes_verified_in_combined_matrix": 36588,
+    "n_donors_parsed_from_barcodes": 71,
+    "M01_MitoTransl_gene_coverage": 99,
+    "CGR_LTP_TrkB_gene_coverage": 32,
+    "duplicate_male_cohort_GSE144136_prevented": true,
+    "cell_type_summary": {}
+  },
+  "secondary_results": {},
+  "limitations": [
+    "1.0 GB sparse matrix deferred under VM disk cap (run full Colab cell in Programme_104C_27Studies.ipynb); suicide and sex-cohort confounding explicitly flagged."
+  ],
+  "bot_miss_sentinels": [
+    "bot_MISS[ARCHIVE_NOT_DOWNLOADED]",
+    "bot_MISS[SUICIDE_MDD_NOT_SEPARABLE]"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvA",
+  "title": "Pig Psilocybin Transcriptomics and Human Neuronal Replication",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:37:15Z",
+  "summary": {
+    "n_soft_samples": 23,
+    "n_matrix_samples": 23,
+    "n_psilocybin": 12,
+    "n_saline": 11,
+    "n_psi_1d": 6,
+    "n_psi_1w": 6,
+    "n_mapped_human_orthologs": 0,
+    "n_modules_fdr05_all": 0,
+    "n_modules_p05_1w": 0,
+    "pig_vs_human_ipsc_concordance": {
+      "rho": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "p_perm": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "n": 0
+    }
+  },
+  "claims": [
+    {
+      "claim_id": "K01",
+      "study": "091KvA",
+      "final_classification": "NOT_SUPPORTED",
+      "evidence_note": "Pig GSE172074 (n=23, 0 mapped orthologs): 0/36 modules BH-FDR<0.05; pig vs human iPSC 24-module rho=bot_MISS[INSUFFICIENT_OVERLAP]."
+    },
+    {
+      "claim_id": "K02",
+      "study": "091KvA",
+      "final_classification": "EQUIVALENCE_SUPPORTED",
+      "evidence_note": "1-week delayed sampling (n_1w=6 vs n_sal=11): 0/36 modules nominal p<0.05; matched PET occupancy explicitly bot_MISS."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvA",
+      "field": "PET_occupancy",
+      "sentinel": "bot_MISS[MATCHED_PIG_PET_OCCUPANCY]",
+      "reason": "GSE172074 deposits RNA counts with a single active treatment dose; individual animal PET occupancy values are not joined in GEO."
+    }
+  ],
+  "provenance": {
+    "counts_sha256": "eafbbbba6fcb9da2a65126016b012748d140550d223afd737cf12d89fb60b19b",
+    "soft_sha256": "c1ccb9e76487a38e00eec77215f0350e3d0881ba670a9997574d38097a09d696"
+  },
+  "outputs": [
+    "091KvA/091KvA_pig_36module_scores.csv",
+    "091KvA/091KvA_results.json"
+  ]
+}

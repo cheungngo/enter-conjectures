@@ -1,0 +1,44 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104B",
+  "suite_version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "study_id": "104BvL",
+  "timestamp_utc": "2026-12-21T15:44:54Z",
+  "status": "COMPLETED",
+  "locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "runtime": {
+    "python": "3.11.2",
+    "platform": "Linux-6.12.117+-x86_64-with-glibc2.36"
+  },
+  "inputs": [
+    "OpenFDA_FAERS_API",
+    "ClinicalTrials_v2_API"
+  ],
+  "outputs": [
+    {
+      "file": "104BvL_FAERS_DISPROPORTIONALITY.csv",
+      "bytes": 3114,
+      "sha256": "4b65a5207db70e2c14855459d722c0674a8b081ec655d28f4798fc29b963a6c5"
+    },
+    {
+      "file": "104BvL_CLINICALTRIALS_LANDSCAPE.csv",
+      "bytes": 11110,
+      "sha256": "a115e1cf1c665c4399aa7b1e9280b911719d21b135ffc8e158f02a489d42ac93"
+    },
+    {
+      "file": "104BvL_SUMMARY.json",
+      "bytes": 1230,
+      "sha256": "8059d7f7b5a82e6c3cad4199fd3873fa3b8aaac2759ca149dcc12d0f945c78f8"
+    }
+  ],
+  "notes": ""
+}

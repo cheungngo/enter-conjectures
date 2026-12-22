@@ -1,0 +1,55 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvH",
+  "title": "Mitochondrial Translation Specificity and Molecular Falsification",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:02:42Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE14786",
+    "GSE135524",
+    "GSE128078",
+    "GSE245661",
+    "GSE251872",
+    "GSE19738",
+    "GSE46743",
+    "MitoCarta3.0_Pathways"
+  ],
+  "primary_metric": {
+    "n_cohorts_tested": 7,
+    "n_fatigue_cohorts_surviving_specificity_fdr_05": 0,
+    "pooled_wholeblood_fatigue_MitoTransl_g": 0.014576055728299541,
+    "pooled_wholeblood_fatigue_p": 0.9196125369459794,
+    "pooled_wholeblood_I2": 0.0,
+    "LPS_control_g_MitoTransl": -0.4503884460623852,
+    "LPS_control_g_CytoRibo": -0.4896641826005203,
+    "Dex_control_g_MitoTransl": -1.6243258580345514,
+    "Dex_control_g_CytoRibo": -1.1994742537990097
+  },
+  "bot_miss": [],
+  "notes": "Disjoint competing modules; adjusting for OXPHOS, CytosolicRibosome & cell composition tests true mitochondrial translation specificity."
+}

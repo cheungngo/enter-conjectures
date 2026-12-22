@@ -1,0 +1,50 @@
+{
+  "study_id": "091LvN",
+  "title": "Persistent Chromatin-RNA Decoupling and Regulatory Memory",
+  "pillar": "IV_Context_Neuroimmune_Epigenomics",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:39:19Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED_PARTIAL_COLAB_STAGED",
+    "DATA_AVAILABILITY_STATUS": "SOFT_LIVE_RAW_CHIP_COLAB_STAGED",
+    "STATISTICAL_TEST_STATUS": "DESIGN_AND_RNA_EQUIVALENCE_VERIFIED",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H27": "PROXY_ONLY",
+      "L-H28": "bot_MISS"
+    },
+    "REPLICATION_STATUS": "NOT_APPLICABLE_DEFERRED_TIER4"
+  },
+  "enter_genomics_methods": [
+    "TOST_RNA_equivalence_integration",
+    "W05_technical_replicate_audit"
+  ],
+  "mechanistic_ceiling": "External reference chromatin annotations must not be represented as matched exposure-specific accessibility or contact measurements.",
+  "inputs": [
+    {
+      "accession": "GSE161626"
+    },
+    {
+      "accession": "GSE286904"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvN/091LvN_results.json"
+  ],
+  "bot_miss_entries": [
+    {
+      "field": "GSE161626_RAW_7_55GB_and_matched_ATAC_HiC",
+      "sentinel": "bot_MISS[CANONICAL_ABC_INPUT_UNAVAILABLE]",
+      "reason": "GSE161626 lacks matched ATAC/Hi-C accessibility/contact matrices and its 7.55 GB RAW.tar archive is staged in Colab /tmp/091l_chromatin."
+    }
+  ],
+  "summary": {
+    "gse161626_n_chip_samples": 52,
+    "gse161626_n_rna_samples": 32,
+    "gse161626_total_gsm": 84,
+    "cross_sectional_pairing_rule": "ChIP and RNA cohorts are cross-sectional; naive replicate-number pairing is prohibited.",
+    "rna_equivalence_anchor_091JvB": "7,004/19,234 genes (36.41%) strictly TOST-equivalent at 1-month DOI (|log2FC|<0.25, 0 FDR<0.05 DEGs)."
+  }
+}

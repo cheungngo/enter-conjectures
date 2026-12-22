@@ -1,0 +1,478 @@
+{
+  "schema": "ENTER-SHA256-MANIFEST/2.0",
+  "suite": "091L",
+  "suite_version": "1.0.0",
+  "repo_version": "46.0.0",
+  "enter_sis_version": "4.4",
+  "enter_genomics_version": "0.10.0",
+  "file_count": 66,
+  "figure_count": 14,
+  "files": {
+    "091L_48_CLAIM_LEDGER.csv": "7b6b16b0ea9671c319e806fb169774ed425674eb65a42190d885f26b89385be5",
+    "091L_BOT_MISS_LEDGER.csv": "f7b7acb89169ba5c9f5cd425d9db1f3dc5b288f2bf8ffffa86e461118b00f188",
+    "091L_CGR_CROSSWALK.tsv": "fbd5991f47cc704714ea38845bd4b81b2749768c8d570fbc3225d1163be2939b",
+    "091L_DATASET_DEPENDENCY_GRAPH.graphml": "1c5a10285fc35f9d6b2a6153e289b4a9397e17509e7d50d9468f9b866afb6170",
+    "091L_DATASET_REGISTRY.tsv": "491a86d43b9f940d5303291df2d47ba7b68619987c3e5d592ac8b85a63ab9e06",
+    "091L_EVIDENCE_ATLAS.graphml": "e3d11ebfd7ca2e1330ad46cf1b8d9a32e77332a2b99778eccd484fe549ceb93e",
+    "091L_EXECUTION_WITNESS.json": "6b016967936aa6ead1eec2717b98d484ad831ccc7d785d095edc946a0b192500",
+    "091L_FORENSIC_AUDITS.csv": "8431b47ccc8e2cca1ab61968c70b94413655985393215aec1366e6964317dde9",
+    "091L_FROZEN_MODULES.json": "02cd80e4647f98c0008201d955710fd99227461ef712052106c66f160c6feff4",
+    "091L_MASTER_SUMMARY.json": "2aebd4ddaf6ddc1e0141b071ef09aba51fbe86ccf41d29ddbb876493d6d28cf7",
+    "091L_MASTER_SUMMARY.md": "a5fcc9d4d4aeb99bf9e24e061655c105778c4074845d715cd78e80f33ec057ae",
+    "091L_PREREGISTERED_CLAIMS.json": "990e4cb1a47e9d1fe4ea4eda0b2d023b26efe4aa691717307ccb8368735bb141",
+    "091L_REPLICATION_MATRIX.csv": "6ca64dccb2cc1960c3024a77721f01acb5ea1dfed11060617a7862818892fa0a",
+    "091Lv0/091Lv0_results.json": "4f7ed4ab3ac94042a897ba08141d42fc0d5ae37bc51d6186171cf93b74e77337",
+    "091LvA/091LvA_results.json": "4531571f57a82b5244d3cb5a7d40339b2caa46d1bd86b8ca42dfa0c15156ce4a",
+    "091LvB/091LvB_compound_shared_vs_differential_48mod.csv": "d85aff5d87547b6462d273be2eeb88cf4e4de43204775d5a2bfe6837a7ba1fcc",
+    "091LvB/091LvB_results.json": "f773c2a62701bf017bf134a22b39032df5d1b9e9d9281862fa359c59472ed926",
+    "091LvC/091LvC_human_ipsc_48module_reproduction.csv": "63f8d5bac827b9f5cf6303bd7903eeab2855fa91f767c3465bced29c3d63f31b",
+    "091LvC/091LvC_results.json": "99a109934f62abaca4741c25fc4bc70c8d5793f23d694309aa293a2d28371fae",
+    "091LvD/091LvD_results.json": "6e18e552bb2789f9bfe1aee8c119530431e58d162ed8dba0c3393e30d9f693a9",
+    "091LvD/091LvD_validated_mito_residualization.csv": "15354ca2545d1ec2132730cdf8eefa5c07f78c10a7fa20c08461918520d7dc84",
+    "091LvE/091LvE_nad_salvage_consumption_redox.csv": "f8f82659aca20ee9ac01917d944681be29742328d2e6e317fa5587a542dbb7ea",
+    "091LvE/091LvE_results.json": "9ab17a9bd90b0f9b8bb26643f253fd197d8c714b55497c8daeaddaf99c9851d5",
+    "091LvF/091LvF_polyamine_proteostasis_modules.csv": "a5dc468e3ba80203fc085c78eb81221526e578373d79b8272718bc9039f6ebe6",
+    "091LvF/091LvF_results.json": "48f06baf484c564baafb97806656f50d9d0279b6aabdde98d0fd81de26f679eb",
+    "091LvG/091LvG_5region_astrocyte_glutamate_coupling.csv": "3148c3c50bd80ebe3624d7b6056a8221569451b4f96f7c063f9340b69c220c2e",
+    "091LvG/091LvG_results.json": "1e7343c9ad4bda027a852f36fced9da789a99c1f4dc8af88b28b598f97ef1a28",
+    "091LvH/091LvH_chloride_gaba_excitability_by_cre.csv": "7d21d1391610634d9222b84a23d4832f3336553cfc4ba741182debbf3bfdcaba",
+    "091LvH/091LvH_results.json": "f9fa2c549516bf69e917634d8e2ae480610455b81da094ea8d9a87651837f069",
+    "091LvI/091LvI_48module_cortical_spatial_localization.csv": "41b6991d9ae295e939a4b4f0e30f250a74b3b31d28d0b18403fa549a3e61c6a0",
+    "091LvI/091LvI_results.json": "73146f0942b7956074740463a329a12fc6d514b70f87b41daffa914ea20d52fd",
+    "091LvJ/091LvJ_results.json": "7a3abd854e4424d927f74aaecb9058cf79c8155978187e094dbb54274e453972",
+    "091LvK/091LvK_2x2_sensory_interaction_48mod.csv": "dca617b534eb81bcd3afbdeb0d7bb37e3aab5979a76e0e46aa6e507bb3bf647c",
+    "091LvK/091LvK_results.json": "f124761e41625f2b2a80e83cff65a27d5713f7b2b1fda25c608b75327dd347c0",
+    "091LvL/091LvL_results.json": "16d01dc2329a5aae9f1c1244f7a5e5d80d7004f3643a92216fea1e2454f627b2",
+    "091LvM/091LvM_results.json": "55b862e2518b6bac688270d91f23de7c68f400c3f1ac93a74c4f3def4dec7a6d",
+    "091LvN/091LvN_results.json": "bc97f2d463ffa61bc8f7432a8a4b4a18340ae77053b434b91271782f289a3025",
+    "091LvO/091LvO_human_vs_mouse_monocyte_48mod.csv": "5be1bc1b266a118734263178650feba9e34308e36a7ea22229541883efed1b8e",
+    "091LvO/091LvO_results.json": "407eea9b42bad38431eb176c14f4248bf0db9b69413758f6ae016abaf2c1cfef",
+    "091LvP/091LvP_endothelial_48module_response.csv": "42569df19e82f62f59d6bdf7eb160ffd82e1d7f3a5a0ad0428e3dae67f29306d",
+    "091LvP/091LvP_results.json": "e54f4f5965f7083bbde33ea36df66687cb16fcc38bcf497a78ce5058c7d6d6b8",
+    "091LvQ/091LvQ_48mod_ipsc_vs_rat235_ageing_context.csv": "12a1e795d89b0f48ccd81e54d960f795ad8820b7358266f51d352b84fde3228c",
+    "091LvQ/091LvQ_results.json": "59b6c2438c830767f203a03c5a417896a17929181d9b0eb439f2d9ba0a4c7e83",
+    "091LvR/091LvR_results.json": "a5ac6a0db6f79b3aed8b920b470b7af60340801a9599b4658b6926ec91c5b81b",
+    "091LvR/091LvR_subtelomeric_bands_hg38.csv": "7d8177e393c0be947a988cf43689a07308307f08459ebd9a61477d2f63da7871",
+    "091LvS/091LvS_results.json": "32d52cc8ad72db87b8fb43f0872fe0199e361ba61d56b82447f1d91f4620a8bc",
+    "091LvT/091LvT_results.json": "1b26570ed6345488d61b3a3a765f2e1af60f227ef6c20b0e7999fc56cf1eecf2",
+    "091LvU/091LvU_results.json": "660bac49b6bc22a5acdb62254bb0844aa603082366200826e651df8f52045d9a",
+    "091LvV/091LvV_perturbation_specificity_48mod.csv": "bf2c9c4d473c8ae4e26f5bad3b3c67c77fb361bee7cf3565bdb03646971ea11a",
+    "091LvV/091LvV_results.json": "54ef0ea635b8702d1563ef54f96be81b741ac07b48cd3b5d01c0c93d573ae5a8",
+    "091LvW/091LvW_results.json": "fa1b8098452536a1fa6f38d6892f7d8363b6149e50851e12f287225601f77313",
+    "091LvX/091LvX_results.json": "20ee1ce19e17a1976eea025cda53f6d94a44ddf84959cb079d5d3a878d233910",
+    "figures/Fig01_091L_dataset_architecture.png": "65d78b22e5b41556e4547e3d8f494c5747beab71c04decf15d457ed9d22fb488",
+    "figures/Fig02_091LvB_compound_divergence_48mod.png": "43cda47863b061a8520e497e0ad256ede68ba4606a39c97a98b5ace428a00154",
+    "figures/Fig03_091LvC_schmidt_ipsc_reproduction.png": "1a49c269ab7701163e7992e60a56992bb8a298724e4834608e4dec8843b43227",
+    "figures/Fig04_091LvD_mito_residualization.png": "f18332dd8586f9ecc6e4a8898b361f668df682f73f24bf96e3272040ea212f61",
+    "figures/Fig05_091LvE_mito_specificity.png": "f40931e0fa836bd7981d8fc3e5e7ca3eaefbb48027fb15a3a89677b06a578dde",
+    "figures/Fig06_091LvF_senescence_quiescence.png": "4532b6e06e5d15c3b0f5a18239326d81e9161e07c9fcd8e836aebec9c6f72ba9",
+    "figures/Fig07_091LvH_cre_chloride_gaba.png": "7de4d8b17a3a2f7292a1aec8ec2ffb681d4c4c8eb6d8dae8d810dfd45e1da92c",
+    "figures/Fig08_091LvGI_astrocyte_spatial.png": "8ae7199861b634376f0e71b4d1f01fa277778e01b0f3c98ff2fc66e46edeb506",
+    "figures/Fig09_091LvK_sensory_deconfounding.png": "e86152176dac7afc95c6d7f82c77a0e25f803b370393de85d78023e796df703c",
+    "figures/Fig10_091LvO_monocyte_concordance.png": "2fb61d8a1c2a1b2ec7bd92ad49c708159031d3449ffbe1f33d8086ecd3ceaab3",
+    "figures/Fig11_091LvQ_brain_ageing.png": "826a96eece6d2e99c5d4f046a261c1a64642f1329e61c521b828e9702a1c7de6",
+    "figures/Fig12_091LvS_psychiatric_genetics.png": "1fb55042d72390929f6bc850cef21d957aae366afe952bb7807f354533220366",
+    "figures/Fig13_091LvV_perturbation_heatmap.png": "115bc718551cb3a0912fe9abd2114f077eb3d37d7e5b70a355612f0e2d4a26cf",
+    "figures/Fig14_091LvX_master_adjudication.png": "a097376cfb28bb9d3c77d0d97be5461d2bd2db694fe742357cf788525d4fd27d"
+  },
+  "sha256": {
+    "091L_48_CLAIM_LEDGER.csv": "7b6b16b0ea9671c319e806fb169774ed425674eb65a42190d885f26b89385be5",
+    "091L_BOT_MISS_LEDGER.csv": "f7b7acb89169ba5c9f5cd425d9db1f3dc5b288f2bf8ffffa86e461118b00f188",
+    "091L_CGR_CROSSWALK.tsv": "fbd5991f47cc704714ea38845bd4b81b2749768c8d570fbc3225d1163be2939b",
+    "091L_DATASET_DEPENDENCY_GRAPH.graphml": "1c5a10285fc35f9d6b2a6153e289b4a9397e17509e7d50d9468f9b866afb6170",
+    "091L_DATASET_REGISTRY.tsv": "491a86d43b9f940d5303291df2d47ba7b68619987c3e5d592ac8b85a63ab9e06",
+    "091L_EVIDENCE_ATLAS.graphml": "e3d11ebfd7ca2e1330ad46cf1b8d9a32e77332a2b99778eccd484fe549ceb93e",
+    "091L_EXECUTION_WITNESS.json": "6b016967936aa6ead1eec2717b98d484ad831ccc7d785d095edc946a0b192500",
+    "091L_FORENSIC_AUDITS.csv": "8431b47ccc8e2cca1ab61968c70b94413655985393215aec1366e6964317dde9",
+    "091L_FROZEN_MODULES.json": "02cd80e4647f98c0008201d955710fd99227461ef712052106c66f160c6feff4",
+    "091L_MASTER_SUMMARY.json": "2aebd4ddaf6ddc1e0141b071ef09aba51fbe86ccf41d29ddbb876493d6d28cf7",
+    "091L_MASTER_SUMMARY.md": "a5fcc9d4d4aeb99bf9e24e061655c105778c4074845d715cd78e80f33ec057ae",
+    "091L_PREREGISTERED_CLAIMS.json": "990e4cb1a47e9d1fe4ea4eda0b2d023b26efe4aa691717307ccb8368735bb141",
+    "091L_REPLICATION_MATRIX.csv": "6ca64dccb2cc1960c3024a77721f01acb5ea1dfed11060617a7862818892fa0a",
+    "091Lv0/091Lv0_results.json": "4f7ed4ab3ac94042a897ba08141d42fc0d5ae37bc51d6186171cf93b74e77337",
+    "091LvA/091LvA_results.json": "4531571f57a82b5244d3cb5a7d40339b2caa46d1bd86b8ca42dfa0c15156ce4a",
+    "091LvB/091LvB_compound_shared_vs_differential_48mod.csv": "d85aff5d87547b6462d273be2eeb88cf4e4de43204775d5a2bfe6837a7ba1fcc",
+    "091LvB/091LvB_results.json": "f773c2a62701bf017bf134a22b39032df5d1b9e9d9281862fa359c59472ed926",
+    "091LvC/091LvC_human_ipsc_48module_reproduction.csv": "63f8d5bac827b9f5cf6303bd7903eeab2855fa91f767c3465bced29c3d63f31b",
+    "091LvC/091LvC_results.json": "99a109934f62abaca4741c25fc4bc70c8d5793f23d694309aa293a2d28371fae",
+    "091LvD/091LvD_results.json": "6e18e552bb2789f9bfe1aee8c119530431e58d162ed8dba0c3393e30d9f693a9",
+    "091LvD/091LvD_validated_mito_residualization.csv": "15354ca2545d1ec2132730cdf8eefa5c07f78c10a7fa20c08461918520d7dc84",
+    "091LvE/091LvE_nad_salvage_consumption_redox.csv": "f8f82659aca20ee9ac01917d944681be29742328d2e6e317fa5587a542dbb7ea",
+    "091LvE/091LvE_results.json": "9ab17a9bd90b0f9b8bb26643f253fd197d8c714b55497c8daeaddaf99c9851d5",
+    "091LvF/091LvF_polyamine_proteostasis_modules.csv": "a5dc468e3ba80203fc085c78eb81221526e578373d79b8272718bc9039f6ebe6",
+    "091LvF/091LvF_results.json": "48f06baf484c564baafb97806656f50d9d0279b6aabdde98d0fd81de26f679eb",
+    "091LvG/091LvG_5region_astrocyte_glutamate_coupling.csv": "3148c3c50bd80ebe3624d7b6056a8221569451b4f96f7c063f9340b69c220c2e",
+    "091LvG/091LvG_results.json": "1e7343c9ad4bda027a852f36fced9da789a99c1f4dc8af88b28b598f97ef1a28",
+    "091LvH/091LvH_chloride_gaba_excitability_by_cre.csv": "7d21d1391610634d9222b84a23d4832f3336553cfc4ba741182debbf3bfdcaba",
+    "091LvH/091LvH_results.json": "f9fa2c549516bf69e917634d8e2ae480610455b81da094ea8d9a87651837f069",
+    "091LvI/091LvI_48module_cortical_spatial_localization.csv": "41b6991d9ae295e939a4b4f0e30f250a74b3b31d28d0b18403fa549a3e61c6a0",
+    "091LvI/091LvI_results.json": "73146f0942b7956074740463a329a12fc6d514b70f87b41daffa914ea20d52fd",
+    "091LvJ/091LvJ_results.json": "7a3abd854e4424d927f74aaecb9058cf79c8155978187e094dbb54274e453972",
+    "091LvK/091LvK_2x2_sensory_interaction_48mod.csv": "dca617b534eb81bcd3afbdeb0d7bb37e3aab5979a76e0e46aa6e507bb3bf647c",
+    "091LvK/091LvK_results.json": "f124761e41625f2b2a80e83cff65a27d5713f7b2b1fda25c608b75327dd347c0",
+    "091LvL/091LvL_results.json": "16d01dc2329a5aae9f1c1244f7a5e5d80d7004f3643a92216fea1e2454f627b2",
+    "091LvM/091LvM_results.json": "55b862e2518b6bac688270d91f23de7c68f400c3f1ac93a74c4f3def4dec7a6d",
+    "091LvN/091LvN_results.json": "bc97f2d463ffa61bc8f7432a8a4b4a18340ae77053b434b91271782f289a3025",
+    "091LvO/091LvO_human_vs_mouse_monocyte_48mod.csv": "5be1bc1b266a118734263178650feba9e34308e36a7ea22229541883efed1b8e",
+    "091LvO/091LvO_results.json": "407eea9b42bad38431eb176c14f4248bf0db9b69413758f6ae016abaf2c1cfef",
+    "091LvP/091LvP_endothelial_48module_response.csv": "42569df19e82f62f59d6bdf7eb160ffd82e1d7f3a5a0ad0428e3dae67f29306d",
+    "091LvP/091LvP_results.json": "e54f4f5965f7083bbde33ea36df66687cb16fcc38bcf497a78ce5058c7d6d6b8",
+    "091LvQ/091LvQ_48mod_ipsc_vs_rat235_ageing_context.csv": "12a1e795d89b0f48ccd81e54d960f795ad8820b7358266f51d352b84fde3228c",
+    "091LvQ/091LvQ_results.json": "59b6c2438c830767f203a03c5a417896a17929181d9b0eb439f2d9ba0a4c7e83",
+    "091LvR/091LvR_results.json": "a5ac6a0db6f79b3aed8b920b470b7af60340801a9599b4658b6926ec91c5b81b",
+    "091LvR/091LvR_subtelomeric_bands_hg38.csv": "7d8177e393c0be947a988cf43689a07308307f08459ebd9a61477d2f63da7871",
+    "091LvS/091LvS_results.json": "32d52cc8ad72db87b8fb43f0872fe0199e361ba61d56b82447f1d91f4620a8bc",
+    "091LvT/091LvT_results.json": "1b26570ed6345488d61b3a3a765f2e1af60f227ef6c20b0e7999fc56cf1eecf2",
+    "091LvU/091LvU_results.json": "660bac49b6bc22a5acdb62254bb0844aa603082366200826e651df8f52045d9a",
+    "091LvV/091LvV_perturbation_specificity_48mod.csv": "bf2c9c4d473c8ae4e26f5bad3b3c67c77fb361bee7cf3565bdb03646971ea11a",
+    "091LvV/091LvV_results.json": "54ef0ea635b8702d1563ef54f96be81b741ac07b48cd3b5d01c0c93d573ae5a8",
+    "091LvW/091LvW_results.json": "fa1b8098452536a1fa6f38d6892f7d8363b6149e50851e12f287225601f77313",
+    "091LvX/091LvX_results.json": "20ee1ce19e17a1976eea025cda53f6d94a44ddf84959cb079d5d3a878d233910",
+    "figures/Fig01_091L_dataset_architecture.png": "65d78b22e5b41556e4547e3d8f494c5747beab71c04decf15d457ed9d22fb488",
+    "figures/Fig02_091LvB_compound_divergence_48mod.png": "43cda47863b061a8520e497e0ad256ede68ba4606a39c97a98b5ace428a00154",
+    "figures/Fig03_091LvC_schmidt_ipsc_reproduction.png": "1a49c269ab7701163e7992e60a56992bb8a298724e4834608e4dec8843b43227",
+    "figures/Fig04_091LvD_mito_residualization.png": "f18332dd8586f9ecc6e4a8898b361f668df682f73f24bf96e3272040ea212f61",
+    "figures/Fig05_091LvE_mito_specificity.png": "f40931e0fa836bd7981d8fc3e5e7ca3eaefbb48027fb15a3a89677b06a578dde",
+    "figures/Fig06_091LvF_senescence_quiescence.png": "4532b6e06e5d15c3b0f5a18239326d81e9161e07c9fcd8e836aebec9c6f72ba9",
+    "figures/Fig07_091LvH_cre_chloride_gaba.png": "7de4d8b17a3a2f7292a1aec8ec2ffb681d4c4c8eb6d8dae8d810dfd45e1da92c",
+    "figures/Fig08_091LvGI_astrocyte_spatial.png": "8ae7199861b634376f0e71b4d1f01fa277778e01b0f3c98ff2fc66e46edeb506",
+    "figures/Fig09_091LvK_sensory_deconfounding.png": "e86152176dac7afc95c6d7f82c77a0e25f803b370393de85d78023e796df703c",
+    "figures/Fig10_091LvO_monocyte_concordance.png": "2fb61d8a1c2a1b2ec7bd92ad49c708159031d3449ffbe1f33d8086ecd3ceaab3",
+    "figures/Fig11_091LvQ_brain_ageing.png": "826a96eece6d2e99c5d4f046a261c1a64642f1329e61c521b828e9702a1c7de6",
+    "figures/Fig12_091LvS_psychiatric_genetics.png": "1fb55042d72390929f6bc850cef21d957aae366afe952bb7807f354533220366",
+    "figures/Fig13_091LvV_perturbation_heatmap.png": "115bc718551cb3a0912fe9abd2114f077eb3d37d7e5b70a355612f0e2d4a26cf",
+    "figures/Fig14_091LvX_master_adjudication.png": "a097376cfb28bb9d3c77d0d97be5461d2bd2db694fe742357cf788525d4fd27d"
+  },
+  "entries": [
+    {
+      "path": "091L_48_CLAIM_LEDGER.csv",
+      "sha256": "7b6b16b0ea9671c319e806fb169774ed425674eb65a42190d885f26b89385be5",
+      "bytes": 6202
+    },
+    {
+      "path": "091L_BOT_MISS_LEDGER.csv",
+      "sha256": "f7b7acb89169ba5c9f5cd425d9db1f3dc5b288f2bf8ffffa86e461118b00f188",
+      "bytes": 380
+    },
+    {
+      "path": "091L_CGR_CROSSWALK.tsv",
+      "sha256": "fbd5991f47cc704714ea38845bd4b81b2749768c8d570fbc3225d1163be2939b",
+      "bytes": 805
+    },
+    {
+      "path": "091L_DATASET_DEPENDENCY_GRAPH.graphml",
+      "sha256": "1c5a10285fc35f9d6b2a6153e289b4a9397e17509e7d50d9468f9b866afb6170",
+      "bytes": 5836
+    },
+    {
+      "path": "091L_DATASET_REGISTRY.tsv",
+      "sha256": "491a86d43b9f940d5303291df2d47ba7b68619987c3e5d592ac8b85a63ab9e06",
+      "bytes": 5231
+    },
+    {
+      "path": "091L_EVIDENCE_ATLAS.graphml",
+      "sha256": "e3d11ebfd7ca2e1330ad46cf1b8d9a32e77332a2b99778eccd484fe549ceb93e",
+      "bytes": 18618
+    },
+    {
+      "path": "091L_EXECUTION_WITNESS.json",
+      "sha256": "6b016967936aa6ead1eec2717b98d484ad831ccc7d785d095edc946a0b192500",
+      "bytes": 643
+    },
+    {
+      "path": "091L_FORENSIC_AUDITS.csv",
+      "sha256": "8431b47ccc8e2cca1ab61968c70b94413655985393215aec1366e6964317dde9",
+      "bytes": 4867
+    },
+    {
+      "path": "091L_FROZEN_MODULES.json",
+      "sha256": "02cd80e4647f98c0008201d955710fd99227461ef712052106c66f160c6feff4",
+      "bytes": 24604
+    },
+    {
+      "path": "091L_MASTER_SUMMARY.json",
+      "sha256": "2aebd4ddaf6ddc1e0141b071ef09aba51fbe86ccf41d29ddbb876493d6d28cf7",
+      "bytes": 2839
+    },
+    {
+      "path": "091L_MASTER_SUMMARY.md",
+      "sha256": "a5fcc9d4d4aeb99bf9e24e061655c105778c4074845d715cd78e80f33ec057ae",
+      "bytes": 4763
+    },
+    {
+      "path": "091L_PREREGISTERED_CLAIMS.json",
+      "sha256": "990e4cb1a47e9d1fe4ea4eda0b2d023b26efe4aa691717307ccb8368735bb141",
+      "bytes": 8321
+    },
+    {
+      "path": "091L_REPLICATION_MATRIX.csv",
+      "sha256": "6ca64dccb2cc1960c3024a77721f01acb5ea1dfed11060617a7862818892fa0a",
+      "bytes": 6180
+    },
+    {
+      "path": "091Lv0/091Lv0_results.json",
+      "sha256": "4f7ed4ab3ac94042a897ba08141d42fc0d5ae37bc51d6186171cf93b74e77337",
+      "bytes": 1604
+    },
+    {
+      "path": "091LvA/091LvA_results.json",
+      "sha256": "4531571f57a82b5244d3cb5a7d40339b2caa46d1bd86b8ca42dfa0c15156ce4a",
+      "bytes": 2852
+    },
+    {
+      "path": "091LvB/091LvB_compound_shared_vs_differential_48mod.csv",
+      "sha256": "d85aff5d87547b6462d273be2eeb88cf4e4de43204775d5a2bfe6837a7ba1fcc",
+      "bytes": 3362
+    },
+    {
+      "path": "091LvB/091LvB_results.json",
+      "sha256": "f773c2a62701bf017bf134a22b39032df5d1b9e9d9281862fa359c59472ed926",
+      "bytes": 2263
+    },
+    {
+      "path": "091LvC/091LvC_human_ipsc_48module_reproduction.csv",
+      "sha256": "63f8d5bac827b9f5cf6303bd7903eeab2855fa91f767c3465bced29c3d63f31b",
+      "bytes": 4580
+    },
+    {
+      "path": "091LvC/091LvC_results.json",
+      "sha256": "99a109934f62abaca4741c25fc4bc70c8d5793f23d694309aa293a2d28371fae",
+      "bytes": 2319
+    },
+    {
+      "path": "091LvD/091LvD_results.json",
+      "sha256": "6e18e552bb2789f9bfe1aee8c119530431e58d162ed8dba0c3393e30d9f693a9",
+      "bytes": 3580
+    },
+    {
+      "path": "091LvD/091LvD_validated_mito_residualization.csv",
+      "sha256": "15354ca2545d1ec2132730cdf8eefa5c07f78c10a7fa20c08461918520d7dc84",
+      "bytes": 728
+    },
+    {
+      "path": "091LvE/091LvE_nad_salvage_consumption_redox.csv",
+      "sha256": "f8f82659aca20ee9ac01917d944681be29742328d2e6e317fa5587a542dbb7ea",
+      "bytes": 702
+    },
+    {
+      "path": "091LvE/091LvE_results.json",
+      "sha256": "9ab17a9bd90b0f9b8bb26643f253fd197d8c714b55497c8daeaddaf99c9851d5",
+      "bytes": 1704
+    },
+    {
+      "path": "091LvF/091LvF_polyamine_proteostasis_modules.csv",
+      "sha256": "a5dc468e3ba80203fc085c78eb81221526e578373d79b8272718bc9039f6ebe6",
+      "bytes": 359
+    },
+    {
+      "path": "091LvF/091LvF_results.json",
+      "sha256": "48f06baf484c564baafb97806656f50d9d0279b6aabdde98d0fd81de26f679eb",
+      "bytes": 1685
+    },
+    {
+      "path": "091LvG/091LvG_5region_astrocyte_glutamate_coupling.csv",
+      "sha256": "3148c3c50bd80ebe3624d7b6056a8221569451b4f96f7c063f9340b69c220c2e",
+      "bytes": 277
+    },
+    {
+      "path": "091LvG/091LvG_results.json",
+      "sha256": "1e7343c9ad4bda027a852f36fced9da789a99c1f4dc8af88b28b598f97ef1a28",
+      "bytes": 1737
+    },
+    {
+      "path": "091LvH/091LvH_chloride_gaba_excitability_by_cre.csv",
+      "sha256": "7d21d1391610634d9222b84a23d4832f3336553cfc4ba741182debbf3bfdcaba",
+      "bytes": 570
+    },
+    {
+      "path": "091LvH/091LvH_results.json",
+      "sha256": "f9fa2c549516bf69e917634d8e2ae480610455b81da094ea8d9a87651837f069",
+      "bytes": 1505
+    },
+    {
+      "path": "091LvI/091LvI_48module_cortical_spatial_localization.csv",
+      "sha256": "41b6991d9ae295e939a4b4f0e30f250a74b3b31d28d0b18403fa549a3e61c6a0",
+      "bytes": 3487
+    },
+    {
+      "path": "091LvI/091LvI_results.json",
+      "sha256": "73146f0942b7956074740463a329a12fc6d514b70f87b41daffa914ea20d52fd",
+      "bytes": 1732
+    },
+    {
+      "path": "091LvJ/091LvJ_results.json",
+      "sha256": "7a3abd854e4424d927f74aaecb9058cf79c8155978187e094dbb54274e453972",
+      "bytes": 1520
+    },
+    {
+      "path": "091LvK/091LvK_2x2_sensory_interaction_48mod.csv",
+      "sha256": "dca617b534eb81bcd3afbdeb0d7bb37e3aab5979a76e0e46aa6e507bb3bf647c",
+      "bytes": 7904
+    },
+    {
+      "path": "091LvK/091LvK_results.json",
+      "sha256": "f124761e41625f2b2a80e83cff65a27d5713f7b2b1fda25c608b75327dd347c0",
+      "bytes": 1580
+    },
+    {
+      "path": "091LvL/091LvL_results.json",
+      "sha256": "16d01dc2329a5aae9f1c1244f7a5e5d80d7004f3643a92216fea1e2454f627b2",
+      "bytes": 1690
+    },
+    {
+      "path": "091LvM/091LvM_results.json",
+      "sha256": "55b862e2518b6bac688270d91f23de7c68f400c3f1ac93a74c4f3def4dec7a6d",
+      "bytes": 1674
+    },
+    {
+      "path": "091LvN/091LvN_results.json",
+      "sha256": "bc97f2d463ffa61bc8f7432a8a4b4a18340ae77053b434b91271782f289a3025",
+      "bytes": 1820
+    },
+    {
+      "path": "091LvO/091LvO_human_vs_mouse_monocyte_48mod.csv",
+      "sha256": "5be1bc1b266a118734263178650feba9e34308e36a7ea22229541883efed1b8e",
+      "bytes": 3508
+    },
+    {
+      "path": "091LvO/091LvO_results.json",
+      "sha256": "407eea9b42bad38431eb176c14f4248bf0db9b69413758f6ae016abaf2c1cfef",
+      "bytes": 1691
+    },
+    {
+      "path": "091LvP/091LvP_endothelial_48module_response.csv",
+      "sha256": "42569df19e82f62f59d6bdf7eb160ffd82e1d7f3a5a0ad0428e3dae67f29306d",
+      "bytes": 4613
+    },
+    {
+      "path": "091LvP/091LvP_results.json",
+      "sha256": "e54f4f5965f7083bbde33ea36df66687cb16fcc38bcf497a78ce5058c7d6d6b8",
+      "bytes": 1434
+    },
+    {
+      "path": "091LvQ/091LvQ_48mod_ipsc_vs_rat235_ageing_context.csv",
+      "sha256": "12a1e795d89b0f48ccd81e54d960f795ad8820b7358266f51d352b84fde3228c",
+      "bytes": 1860
+    },
+    {
+      "path": "091LvQ/091LvQ_results.json",
+      "sha256": "59b6c2438c830767f203a03c5a417896a17929181d9b0eb439f2d9ba0a4c7e83",
+      "bytes": 1807
+    },
+    {
+      "path": "091LvR/091LvR_results.json",
+      "sha256": "a5ac6a0db6f79b3aed8b920b470b7af60340801a9599b4658b6926ec91c5b81b",
+      "bytes": 1544
+    },
+    {
+      "path": "091LvR/091LvR_subtelomeric_bands_hg38.csv",
+      "sha256": "7d8177e393c0be947a988cf43689a07308307f08459ebd9a61477d2f63da7871",
+      "bytes": 200
+    },
+    {
+      "path": "091LvS/091LvS_results.json",
+      "sha256": "32d52cc8ad72db87b8fb43f0872fe0199e361ba61d56b82447f1d91f4620a8bc",
+      "bytes": 2236
+    },
+    {
+      "path": "091LvT/091LvT_results.json",
+      "sha256": "1b26570ed6345488d61b3a3a765f2e1af60f227ef6c20b0e7999fc56cf1eecf2",
+      "bytes": 2269
+    },
+    {
+      "path": "091LvU/091LvU_results.json",
+      "sha256": "660bac49b6bc22a5acdb62254bb0844aa603082366200826e651df8f52045d9a",
+      "bytes": 1832
+    },
+    {
+      "path": "091LvV/091LvV_perturbation_specificity_48mod.csv",
+      "sha256": "bf2c9c4d473c8ae4e26f5bad3b3c67c77fb361bee7cf3565bdb03646971ea11a",
+      "bytes": 3095
+    },
+    {
+      "path": "091LvV/091LvV_results.json",
+      "sha256": "54ef0ea635b8702d1563ef54f96be81b741ac07b48cd3b5d01c0c93d573ae5a8",
+      "bytes": 2766
+    },
+    {
+      "path": "091LvW/091LvW_results.json",
+      "sha256": "fa1b8098452536a1fa6f38d6892f7d8363b6149e50851e12f287225601f77313",
+      "bytes": 2995
+    },
+    {
+      "path": "091LvX/091LvX_results.json",
+      "sha256": "20ee1ce19e17a1976eea025cda53f6d94a44ddf84959cb079d5d3a878d233910",
+      "bytes": 4890
+    },
+    {
+      "path": "figures/Fig01_091L_dataset_architecture.png",
+      "sha256": "65d78b22e5b41556e4547e3d8f494c5747beab71c04decf15d457ed9d22fb488",
+      "bytes": 125638
+    },
+    {
+      "path": "figures/Fig02_091LvB_compound_divergence_48mod.png",
+      "sha256": "43cda47863b061a8520e497e0ad256ede68ba4606a39c97a98b5ace428a00154",
+      "bytes": 128710
+    },
+    {
+      "path": "figures/Fig03_091LvC_schmidt_ipsc_reproduction.png",
+      "sha256": "1a49c269ab7701163e7992e60a56992bb8a298724e4834608e4dec8843b43227",
+      "bytes": 117013
+    },
+    {
+      "path": "figures/Fig04_091LvD_mito_residualization.png",
+      "sha256": "f18332dd8586f9ecc6e4a8898b361f668df682f73f24bf96e3272040ea212f61",
+      "bytes": 177727
+    },
+    {
+      "path": "figures/Fig05_091LvE_mito_specificity.png",
+      "sha256": "f40931e0fa836bd7981d8fc3e5e7ca3eaefbb48027fb15a3a89677b06a578dde",
+      "bytes": 70273
+    },
+    {
+      "path": "figures/Fig06_091LvF_senescence_quiescence.png",
+      "sha256": "4532b6e06e5d15c3b0f5a18239326d81e9161e07c9fcd8e836aebec9c6f72ba9",
+      "bytes": 58624
+    },
+    {
+      "path": "figures/Fig07_091LvH_cre_chloride_gaba.png",
+      "sha256": "7de4d8b17a3a2f7292a1aec8ec2ffb681d4c4c8eb6d8dae8d810dfd45e1da92c",
+      "bytes": 124701
+    },
+    {
+      "path": "figures/Fig08_091LvGI_astrocyte_spatial.png",
+      "sha256": "8ae7199861b634376f0e71b4d1f01fa277778e01b0f3c98ff2fc66e46edeb506",
+      "bytes": 75148
+    },
+    {
+      "path": "figures/Fig09_091LvK_sensory_deconfounding.png",
+      "sha256": "e86152176dac7afc95c6d7f82c77a0e25f803b370393de85d78023e796df703c",
+      "bytes": 121390
+    },
+    {
+      "path": "figures/Fig10_091LvO_monocyte_concordance.png",
+      "sha256": "2fb61d8a1c2a1b2ec7bd92ad49c708159031d3449ffbe1f33d8086ecd3ceaab3",
+      "bytes": 157921
+    },
+    {
+      "path": "figures/Fig11_091LvQ_brain_ageing.png",
+      "sha256": "826a96eece6d2e99c5d4f046a261c1a64642f1329e61c521b828e9702a1c7de6",
+      "bytes": 89453
+    },
+    {
+      "path": "figures/Fig12_091LvS_psychiatric_genetics.png",
+      "sha256": "1fb55042d72390929f6bc850cef21d957aae366afe952bb7807f354533220366",
+      "bytes": 57662
+    },
+    {
+      "path": "figures/Fig13_091LvV_perturbation_heatmap.png",
+      "sha256": "115bc718551cb3a0912fe9abd2114f077eb3d37d7e5b70a355612f0e2d4a26cf",
+      "bytes": 166294
+    },
+    {
+      "path": "figures/Fig14_091LvX_master_adjudication.png",
+      "sha256": "a097376cfb28bb9d3c77d0d97be5461d2bd2db694fe742357cf788525d4fd27d",
+      "bytes": 256133
+    }
+  ]
+}

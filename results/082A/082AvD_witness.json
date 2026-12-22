@@ -1,0 +1,80 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "enter_core_version": "2.1.0",
+  "arm_id": "082AvD",
+  "version": "v6.0-ENTER-SIS-4.4",
+  "run_utc": "2026-12-21T12:01:14Z",
+  "python_version": "3.11.2",
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT": 0,
+    "bot_MISS_neq_zero": true
+  },
+  "elapsed_sec": 0.0809,
+  "inputs": [
+    {
+      "file": "082AvD_v5_composite_axis_tests.csv",
+      "bytes": 9703,
+      "sha256": "af5c675f8872e84b66cabce5cdd54698f619b3fbc7d5b38768793a4f5e16d812"
+    },
+    {
+      "file": "082AvD_v5_composite_axis_GLS_meta.csv",
+      "bytes": 1254,
+      "sha256": "1994d72ebfd88052f502545c82091f5cd95dd85b346c4edaa65d923c71a7ebea"
+    },
+    {
+      "file": "082AvD_v5_shared_control_GLS_meta.csv",
+      "bytes": 7016,
+      "sha256": "c0a933ab8f07bd9ad58169c494e6fea6db3a07e340dc844b45db18cc6897941a"
+    },
+    {
+      "file": "082AvD_v5_donor_differential_coupling.csv",
+      "bytes": 83228,
+      "sha256": "0d6fe4aced5f154586ee713b21d9dfb9e92e1354353af3726d4ff9255e6f16fd"
+    },
+    {
+      "file": "082AvD_v5_robustness_LODO_perm.csv",
+      "bytes": 2130,
+      "sha256": "7072507d25e5ef2a0d28d14d5f46aa461d3b9986d30bdc1089d43b7690f4fd34"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "082AvD_v6_composite_spatial_audit.csv",
+      "bytes": 11290,
+      "sha256": "b6f7fdb83c111d2ab3d41bf3602163c61db81c35cff76afadc1a2588fa4ebdf8"
+    },
+    {
+      "file": "082AvD_v6_laminar_acat_audit.csv",
+      "bytes": 88605,
+      "sha256": "7bac7809bb4c24af16fe9122297f57ab3320b210c0264911813c763c1f62db23"
+    },
+    {
+      "file": "082AvD_v6_cross_disorder_divergence.csv",
+      "bytes": 8087,
+      "sha256": "50b4408c2502a4e9a459e020b8cae0eee8adbe5badd3ef861300cb1fa07d8bdf"
+    }
+  ],
+  "gates": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT_ZERO": true,
+    "PURINERGIC_MDD_UNCOUPLING": true,
+    "LODO_SIGN_STABILITY": true
+  },
+  "summary_metrics": {
+    "n_composite_tests": 30,
+    "n_donor_pair_tests": 170,
+    "n_shared_control_gls_pairs": 34,
+    "n_lodo_robust_pairs": 12,
+    "lodo_all_sign_stable": true,
+    "purinergic_mdd_rel_pct_shift": -32.32,
+    "purinergic_mdd_cohens_d": -0.5653,
+    "purinergic_mdd_p_perm": 0.018,
+    "nampt_slc1a3_z_GLS": -2.0669,
+    "nampt_slc1a3_p_GLS": 0.0387,
+    "ppp1cb_dlg4_scz_rel_pct_shift": 98.88,
+    "ppp1cb_dlg4_scz_p_perm": 0.043,
+    "n_laminar_acat_nom_sig": 3
+  }
+}

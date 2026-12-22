@@ -1,0 +1,52 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvA",
+  "title": "Persistent Fatigue Independent of Depression (GSE14786 + GSE30174)",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:23:52Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE14786",
+    "GSE30174",
+    "MitoCarta3.0_Pathways"
+  ],
+  "primary_metric": {
+    "n_donors_total": 304,
+    "n_persistent_fatigue": 49,
+    "n_consistently_non_fatigued": 102,
+    "primary_MitoTransl_hedges_g": 0.07461311758721947,
+    "primary_MitoTransl_p_unadj": 0.6518441839319808,
+    "primary_MitoTransl_beta_adj_distress_cell": 0.015355141115595347,
+    "primary_MitoTransl_p_adj": 0.8198689707164323,
+    "frozen_FRS1_AUROC_persistent_fatigue": 0.43037214885954383,
+    "frozen_FRS1_perm_p": 0.9150424787606197,
+    "GSE30174_EBRT_vs_baseline_MitoTransl_g": -0.6257220347289824,
+    "GSE30174_EBRT_vs_baseline_p": 0.03135775970866371
+  },
+  "bot_miss": [],
+  "notes": "GSE14786 donor-collapsed (patientid) persistent fatigue (2004 & 2007) adjusted for HADS distress & leukocyte proxies."
+}

@@ -1,0 +1,58 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvX",
+  "title": "Unified 091J + 091K Molecular Evidence Atlas",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:50:20Z",
+  "summary": {
+    "studies_completed": 25,
+    "claims_adjudicated": 48,
+    "classification_distribution": {
+      "COMPOSITION_SENSITIVE": 2,
+      "DESCRIPTIVE_ONLY": 1,
+      "DIRECTIONAL_CONFLICT": 1,
+      "EQUIVALENCE_SUPPORTED": 2,
+      "METABOLICALLY_CONFOUNDED": 1,
+      "NOT_SUPPORTED": 4,
+      "PROXY_ONLY": 4,
+      "SEX_COHORT_CONFOUNDED": 1,
+      "SUPPORTED_ANATOMICAL_LOCALIZATION": 2,
+      "SUPPORTED_CONTEXT_SPECIFIC": 10,
+      "SUPPORTED_REGULATORY_ASSOCIATION": 1,
+      "SUPPORTED_REPLICATED": 7,
+      "bot_MISS": 12
+    },
+    "total_bot_miss_sentinels": 29,
+    "graph_nodes": 123,
+    "graph_edges": 122
+  },
+  "claims": [
+    {
+      "claim_id": "K47",
+      "study": "091KvX",
+      "final_classification": "SUPPORTED_CONTEXT_SPECIFIC",
+      "evidence_note": "Across 091KvA-091KvW, 9 claims reach replicated/anatomical/regulatory support while 6 show honest null, conflict, or sex-cohort confounding (e.g., pig vs iPSC zero-refit null, LSD vs fluoxetine divergence)."
+    },
+    {
+      "claim_id": "K48",
+      "study": "091KvX",
+      "final_classification": "SUPPORTED_REPLICATED",
+      "evidence_note": "Core conclusions (500 matched negative controls p<0.01, 19-candidate removal, 0/19 extended-MHC hits, GTEx v10 anatomical localization, R8 GTEx v10 & 11-structure PDB verification) survive strict ENTER-SIS 4.4 downgrading."
+    }
+  ],
+  "bot_misses": [],
+  "provenance": {
+    "atlas_graphml": "091J_091K_EVIDENCE_ATLAS.graphml"
+  },
+  "outputs": [
+    "091K_48_CLAIMS.csv",
+    "091K_BOT_MISS_LEDGER.csv",
+    "091K_FORENSIC_AUDIT.csv",
+    "091J_091K_EVIDENCE_ATLAS.graphml",
+    "091KvX/091KvX_results.json"
+  ]
+}

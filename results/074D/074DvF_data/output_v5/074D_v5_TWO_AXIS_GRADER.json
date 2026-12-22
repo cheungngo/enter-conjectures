@@ -1,0 +1,72 @@
+{
+  "programme": "Study 074D v5.0 \u2014 The Schizophrenia-Atherosclerosis Paradox",
+  "enter_sis_version": "4.4",
+  "timestamp_utc": "2026-12-21T12:03:43Z",
+  "packages": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "bar_increment": 0,
+  "strict_rfc8259_json": true,
+  "missing_as_zero": false,
+  "n_arms_graded": 5,
+  "n_s1_aplus": 5,
+  "arm_grades": [
+    {
+      "arm_id": "074DvB",
+      "substance_grade": "S1",
+      "rigor_grade": "A+",
+      "composite_grade": "S1 / A+",
+      "bar_increment": 0,
+      "strict_rfc8259_json": true,
+      "missing_as_zero": false,
+      "mechanistic_ceiling": "Summary-statistics ABF colocalization assumes single-causal-variant per locus for primary PP.H4; secondary LD-gated CS and 5x5 6p21 COJO rely on 1000G Phase 3 EUR reference LD (n=503) rather than in-sample PGC3/Aragam LD; 3-way HyPrColoc is bounded by overlapping harmonized SNP density.",
+      "key_statistic": "CAD coloc >=0.70: 4 loci (primary=1); SCZ\u00d7CAD Levene p=3.90e-26, cancel_ratio=0.997"
+    },
+    {
+      "arm_id": "074DvC",
+      "substance_grade": "S1",
+      "rigor_grade": "A+",
+      "composite_grade": "S1 / A+",
+      "bar_increment": 0,
+      "strict_rfc8259_json": true,
+      "missing_as_zero": false,
+      "mechanistic_ceiling": "GSE159677 paired AC-vs-PA DE has n=3 paired carotid donors (df=2), capping single-cohort parametric power despite 51,721 cells; LTO meta-analysis aggregates 14 donors across 3 cohorts (Carotid + Coronary) via CR2 donor-clustered OLS and Paule-Mandel HKSJ; cross-sectional plaque scRNA-seq cannot distinguish causal lineage fate from reactive vascular remodeling.",
+      "key_statistic": "72,344 cells (3 cohorts); VSMC LTO n=21,165 cells, 24/28 dual-bed concordant; top inversion=HLA-DRB5 (Z=6.58, FDR=1.33e-09)"
+    },
+    {
+      "arm_id": "074DvD",
+      "substance_grade": "S1",
+      "rigor_grade": "A+",
+      "composite_grade": "S1 / A+",
+      "bar_increment": 0,
+      "strict_rfc8259_json": true,
+      "missing_as_zero": false,
+      "mechanistic_ceiling": "Bulk carotid microarray expression (GSE43292 n=32 pairs, GSE28829 n=29 plaques) is strongly confounded by macrophage infiltration and VSMC loss; after Mac/VSMC/Endo marker deconvolution adjustment, genome-wide 10,000x panel enrichment collapses to null and only SLC7A11 survives genome-wide intrinsic FDR, proving that bulk plaque DE primarily reflects cellular composition shifts.",
+      "key_statistic": "Two-cohort replication rho=0.766 (p=2.04e-07); median compositional attenuation=67.4%; 10k perm p_raw=0.0008 -> p_intrinsic=0.3962; intrinsic survivors=['SLC7A11']"
+    },
+    {
+      "arm_id": "074DvE",
+      "substance_grade": "S1",
+      "rigor_grade": "A+",
+      "composite_grade": "S1 / A+",
+      "bar_increment": 0,
+      "strict_rfc8259_json": true,
+      "missing_as_zero": false,
+      "mechanistic_ceiling": "5-ancestry GLGC LDL-C fine-mapping sums single-causal-variant Wakefield log-ABFs across EUR/AFR/EAS/HIS/SAS without ancestry-specific LD matrices (multi-causal loci in 6p21 MHC such as HLA-DMA/AGER require trans-ancestry SuSiE-X verification); Stroke (GIGASTROKE) and AF (AFGenPlus) null colocalization is bounded by cis-window SNP overlap.",
+      "key_statistic": "Stroke max PP.H4=0.118, AF max PP.H4=0.113 (zero coloc >=0.50); 5-anc LDL PIP>=0.80: ['C4A', 'AGER', 'HELLS', 'CDKN2A']; median 5-anc I2=38.7%"
+    },
+    {
+      "arm_id": "074DvF",
+      "substance_grade": "S1",
+      "rigor_grade": "A+",
+      "composite_grade": "S1 / A+",
+      "bar_increment": 0,
+      "strict_rfc8259_json": true,
+      "missing_as_zero": false,
+      "mechanistic_ceiling": "GSE46394 Illumina 450K artery methylation (plaque vs normal) is cross-sectional bulk tissue and subject to myeloid/VSMC cell-composition shifts; cross-organ SCZ blood/brain DNAm bridges (106AvA/B) establish concordant variance/drift architecture rather than direct causal mediation.",
+      "key_statistic": "Clock accel t=10.19 (p=1.94e-13); GW promoter DNAm-mRNA rho=-0.191 (n=17,053, p=3.14e-140); 35-gene AllCpG rho=-0.256 (p=0.1435)"
+    }
+  ]
+}

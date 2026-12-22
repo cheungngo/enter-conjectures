@@ -1,0 +1,49 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvL",
+  "title": "Excitatory Synaptic Plasticity vs Mitochondrial Energetic Capacity",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:03:55Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE213982",
+    "GSE53987",
+    "GSE54568"
+  ],
+  "primary_metric": {
+    "GSE213982_excitatory_synaptic_genes": 7,
+    "GSE213982_excitatory_mean_log2FC": -0.09737789259878103,
+    "GSE53987_OXPHOS_delta_rho": -0.019091847265221895,
+    "GSE53987_OXPHOS_p_perm": 0.9590204897551224,
+    "GSE54568_OXPHOS_delta_rho": -0.16428571428571423,
+    "GSE54568_OXPHOS_p_perm": 0.6931534232883558
+  },
+  "bot_miss": [
+    "bot_MISS[SUICIDE_MDD_NOT_SEPARABLE]"
+  ],
+  "notes": "Primary endpoint delta_rho = rho_MDD - rho_ctrl evaluated with 2,000 donor-label permutations and 1,000 bootstrap CIs."
+}

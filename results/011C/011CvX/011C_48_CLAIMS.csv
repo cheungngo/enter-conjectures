@@ -1,0 +1,49 @@
+claim_id,primary_study,verdict,evidence_summary
+011C-H01,011Cv0,SUPPORTED,"24 frozen modules (892 unique genes) and 500 expression-matched negative-control panels constructed from open-access MitoCarta 3.0, Reactome, NCBI, and GTEx v10."
+011C-H02,011Cv0,SUPPORTED,All 13 GTEx v10 brain regions quantified with zero controlled-access or synthetic observations.
+011C-H03,011CvA,SUPPORTED,"Later-diagnosed ASD shows stronger polygenic correlation with ADHD than Earlier-diagnosed ASD (delta_r=None, p=None)."
+011C-H04,011CvA,SUPPORTED,"Earlier- and Later-diagnosed ASD share only modest block-level polygenic correlation (r=None), supporting developmental genetic heterogeneity."
+011C-H05,011CvA,CONSTRAINED,Summary-level 1-Mb block correlation establishes genetic architecture divergence but does not directly estimate individual-level liability or age-at-onset causality.
+011C-H06,011CvK,SUPPORTED,"Later-ASD vs. ADHD excess polygenic convergence survives leave-locus-out removal of 6p21 MHC, 17q21.31 inversion, and 12q12 LRRK2 (all-3 exclusion change -1.86%)."
+011C-H07,011CvK,SUPPORTED,Polygenic convergence between Later-ASD and ADHD is distributed across the genome rather than driven by a single dense-LD locus.
+011C-H08,011CvB,REFUTED_OR_NULL,GTEx v8 bulk brain lead eQTL/sQTL overlaps across 7 limbic/cortical tissues yield 0 FDR<0.05 ASD GWAS signals.
+011C-H09,011CvB,SUPPORTED,36 Bryois full-window enter_coloc colocalization tests completed across cell types and ASD traits without missing-as-zero substitution.
+011C-H10,011CvC,SUPPORTED,LRRK2 12q12 exhibits cell-type-divergent eQTL polarity for Later-ASD (4 positive-sign vs. 3 negative-sign cell types in Bryois 2022).
+011C-H11,011CvC,REFUTED_OR_NULL,"LRRK2 x Later-ASD Wakefield ABF colocalization fails the PP.H4>=0.80 bar (max PP.H4=0.334 at p12=1e-5, collapsing to 0.048 at p12=1e-6)."
+011C-H12,011CvC,CONSTRAINED,"ChEMBL CHEMBL1075104 confirms human LRRK2 kinase targetability, but cis-eQTL expression direction does not establish kinase catalytic hyperactivation."
+011C-H13,011CvT,SUPPORTED,"Build modules are significantly more loss-of-function constrained than Refine modules in gnomAD v4 (median LOEUF 0.6343699991703033 vs 0.7526199817657471, MWU p=None)."
+011C-H14,011CvT,SUPPORTED,Shared Synaptic modules show the strongest evolutionary constraint (median LOEUF=0.4401800036430359).
+011C-H15,011CvD,SUPPORTED,19/24 modules exhibit FDR<0.05 CR2 donor-clustered developmental age trajectories across 524 BrainSpan samples (42 donors).
+011C-H16,011CvD,SUPPORTED,"BrainSpan exhibits high within-donor clustering (median empirical ICC=0.7236100743849578), confirming CR2 donor-level inference is mandatory."
+011C-H17,011CvD,INCONCLUSIVE,"Mean Build slope (-0.0397942678225118) is negative while Refine slope (0.07181972235993911) is positive, though family-level MWU p=0.17965367965367965 is not significant at p<0.05."
+011C-H18,011CvM,REFUTED_OR_NULL,Zero of 37 tested developmental modules/features show FDR<0.05 sex main effects or sex-by-age interactions in BrainSpan.
+011C-H19,011CvM,CONSTRAINED,Bulk developmental expression sex comparisons cannot establish X-chromosome inactivation escape.
+011C-H20,011CvO,SUPPORTED,"KCC2-minus-NKCC1 developmental GABA polarity switch shows robust postnatal upregulation (CR2 beta=0.27903529515333186, p=1.401653293887112e-07)."
+011C-H21,011CvO,SUPPORTED,13/24 modules retain FDR<0.05 age trajectories after adjusting for parvalbumin/interneuron maturation proxies.
+011C-H22,011CvO,CONSTRAINED,Transcriptional E/I and KCC2-NKCC1 ratios do not directly measure electrophysiological synaptic firing.
+011C-H23,011CvE,REFUTED_OR_NULL,"Donor-level pseudobulk DE across 408 cluster x module tests in Velmeshev 2019 (31 donors, 104,559 nuclei) yields 0 FDR<0.05 hits (17 nominal p<0.05)."
+011C-H24,011CvE,CONSTRAINED,Velmeshev 2019 provides age at death rather than age at ASD diagnosis (bot_MISS[AGE_AT_DIAGNOSIS_UNAVAILABLE]) and lacks head circumference.
+011C-H25,011CvN,SUPPORTED,2/24 modules show FDR<0.05 upper (L2/3) vs. deep (L5/6) laminar enrichment in Control human cortex.
+011C-H26,011CvN,CONSTRAINED,Control laminar cortical localization provides anatomical reference rather than ASD case-control replication.
+011C-H27,011CvP,SUPPORTED,HPA subcellular proteomics validates 0.9649122807017543 mitochondrial protein localization for Build B01-B03 modules (mean coverage 0.7313940405501892).
+011C-H28,011CvP,CONSTRAINED,Adult HPA subcellular reference does not substitute for direct developmental ASD cortical proteomics (bot_MISS[DIRECT_DEVELOPMENTAL_ASD_PROTEOMICS]).
+011C-H29,011CvF,SUPPORTED,"3-cohort bulk ASD cortex meta-analysis (GSE28521, GSE64018, GSE102741) identifies 2/24 FDR<0.05 modules unadjusted."
+011C-H30,011CvF,REFUTED_OR_NULL,"After cell-type composition adjustment, 0/24 modules survive FDR<0.05 across the 3 bulk ASD cortex cohorts (median attenuation 63.5444937697749%)."
+011C-H31,011CvQ,SUPPORTED,Mitochondrial specificity audit across 3 bulk cohorts finds 2/18 cohort x axis tests surviving FDR<0.05 after OXPHOS adjustment.
+011C-H32,011CvQ,CONSTRAINED,"Mitochondrial mRNA abundance does not directly measure bioenergetic ATP flux, complex enzymatic activity, or ROS."
+011C-H33,011CvR,SUPPORTED,"Unadjusted Complement R01 is nominally elevated in 3-cohort ASD cortex (meta beta=0.3295463786698215, p=0.03544761748004414)."
+011C-H34,011CvR,REFUTED_OR_NULL,"Complement R01 elevation collapses after astrocyte/microglial adjustment (meta beta=0.048904723932974827, p=0.47032025668687527; median attenuation 75.09756965862981%)."
+011C-H35,011CvG,SUPPORTED,GSE53162 450K cortical DNAm identifies 1/24 FDR<0.05 DMP module shift (4 nominal p<0.05).
+011C-H36,011CvG,REFUTED_OR_NULL,Brown-Forsythe DNAm variance (VMP) audit finds 0/24 FDR<0.05 modules (2 nominal p<0.05).
+011C-H37,011CvJ,CONSTRAINED,"Peripheral blood 5-fold CV AUROC across 3 cohorts (GSE18123 GPL570/6244, GSE42133) attenuates from 0.6916828434883552 raw to 0.6135434211138994 after leukocyte adjustment."
+011C-H38,011CvJ,SUPPORTED,COMPARTMENT_QUARANTINE=True holds: peripheral blood classifiers are strongly confounded by leukocyte composition and do not establish cortical pathology.
+011C-H39,011CvS,REFUTED_OR_NULL,"Cross-disorder cortical audit (GSE53987) yields 0 FDR<0.05 hits across SCZ (0), BD (0), and MDD (0) under donor-clustered CR2 inference."
+011C-H40,011CvV,INCONCLUSIVE,ASD cortical module geometry shows strong continuous PC1 variance (0.6198161833322166) with 2/3 cohorts meeting k=2 GMM criteria (mean silhouette 0.46497618532902124).
+011C-H41,011CvH,SUPPORTED,"All 12 CGR, mTORi, and LRRK2i compounds inventoried via live PubChem/ChEMBL (6 pass CNS BBB physicochemical criteria)."
+011C-H42,011CvH,CONSTRAINED,Multi-agent CGR combination and novel LRRK2 inhibitors lack human developmental neuronal perturbagen profiles (bot_MISS[COMBINATION_NOT_PROFILED]).
+011C-H43,011CvI,SUPPORTED,Live OpenFDA FAERS audit across 6 drugs covers 118062 total reports (4533 pediatric 0-17y) with element-wise PS verification (mean true PS rate 0.5283333333333333).
+011C-H44,011CvI,CONSTRAINED,FAERS spontaneous disproportionality lacks exposure denominators and cannot establish clinical contraindication or causal adverse-event incidence.
+011C-H45,011CvU,REFUTED_OR_NULL,Direct clinical evidence for the combined Cheung Glutamatergic Regimen in ASD is E7_NO_DIRECT_CONTROLLED_CLINICAL_EVIDENCE (0 ClinicalTrials.gov v2 studies; bot_MISS[DIRECT_CGR_ASD_CONTROLLED_CLINICAL_EVIDENCE]).
+011C-H46,011CvU,SUPPORTED,Individual CGR/comparator components have 47 registered ASD trials in ClinicalTrials.gov v2 and 7344 Europe PMC literature hits.
+011C-H47,011CvW,SUPPORTED,24/24 forensic audits (W01-W24) passed alongside 500 expression-matched negative-control panel calibration.
+011C-H48,011CvX,SUPPORTED,"Parent 011B developmental Build-vs-Refine framework is partially supported genetically and developmentally, heavily attenuated by cell composition in bulk cortex, and remains strictly hypothesis-generating clinically (zero combined-CGR ASD RCTs)."

@@ -1,0 +1,61 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011C",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011CvX",
+  "title": "Final 25-Study Synthesis, 48-Claim Adjudication & Master Evidence Atlas",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-21T16:05:00.898438+00:00",
+  "python_version": "3.11.2",
+  "governance_flags": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "MANDATORY_LOGIN_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "PRIMARY_FDR": 0.05,
+    "BOOTSTRAP_ITERATIONS": 2000,
+    "PERMUTATION_ITERATIONS": 10000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false,
+    "SHA256_MANIFEST": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "All_25_Suite_011C_Studies"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_core",
+    "enter_coloc",
+    "enter_cell",
+    "enter_spatial",
+    "cgr_enter"
+  ],
+  "metrics": {
+    "n_studies_completed": 25,
+    "n_claims_adjudicated": 48,
+    "claim_verdict_counts": {
+      "SUPPORTED": 26,
+      "CONSTRAINED": 11,
+      "REFUTED_OR_NULL": 9,
+      "INCONCLUSIVE": 2
+    },
+    "n_bot_miss_sentinels": 14,
+    "atlas_nodes": 113,
+    "atlas_edges": 104
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011C_48_CLAIMS.csv",
+    "011C_BOT_MISS_LEDGER.csv",
+    "011C_MASTER_SUMMARY.json",
+    "011C_MASTER_SUMMARY.md",
+    "011C_EVIDENCE_ATLAS.graphml"
+  ]
+}

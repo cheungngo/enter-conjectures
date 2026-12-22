@@ -1,0 +1,47 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvQ",
+  "title": "Temporal Persistence and Alternative RNA-Processing Replication",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:44:18Z",
+  "summary": {
+    "pig_expressed_genes_tested": 14368,
+    "pig_tost_equivalent_025": 8746,
+    "pig_tost_equivalent_pct": 60.87,
+    "gse286904_n_samples": 118,
+    "gse161626_n_samples": 84
+  },
+  "claims": [
+    {
+      "claim_id": "K33",
+      "study": "091KvQ",
+      "final_classification": "bot_MISS",
+      "evidence_note": "Pig cortical bulk RNA shows 8746/14368 (60.87%) genes strictly TOST-equivalent (|log2FC|<0.25), but exon-junction splicing PSI requires raw BAM/FASTQ staging in Colab /tmp."
+    },
+    {
+      "claim_id": "K34",
+      "study": "091KvQ",
+      "final_classification": "SUPPORTED_CONTEXT_SPECIFIC",
+      "evidence_note": "Temporal persistence diverges by assay across GSE172074 bulk RNA, GSE286904 RiboTag (118 samples), and GSE161626 H3K27ac (84 samples)."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvQ",
+      "field": "exon_junction_psi",
+      "sentinel": "bot_MISS[RAW_JUNCTION_COUNTS_UNAVAILABLE]",
+      "reason": "Exon-level junction/rMATS PSI quantification for GSE286904 & GSE161626 requires multi-GB raw BAM/FASTQ or isoform archives staged in Colab /tmp."
+    }
+  ],
+  "provenance": {
+    "gse286904_soft_sha256": "fbb187711fd956ac8f0722801a9fdb1fc9cc189cf0e38c6bcf3c02ab3a04b650"
+  },
+  "outputs": [
+    "091KvQ/091KvQ_temporal_assay_trajectories.csv",
+    "091KvQ/091KvQ_results.json"
+  ]
+}

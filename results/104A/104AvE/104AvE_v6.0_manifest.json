@@ -1,0 +1,301 @@
+{
+  "schema": "ENTER-MANIFEST/4.4",
+  "arm_id": "104AvE",
+  "arm_version": "v6.0",
+  "enter_sis_version": "4.4",
+  "enter_genomics_version": "0.10.0",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "timestamp_utc": "2026-12-21T14:28:30.537471+00:00",
+  "input_sha256": {
+    "104AvE_v5_monotherapy_6axis_enter_kinetics_guardrails.csv": "8d39a479450af22183397fb31dc117eefb5bddb5396f47fb040414929d1bd9fb",
+    "104AvE_v5_optimized_stacks_enter_simplex_IUT.csv": "076cb1be0af8e5936ad7391638dcb0486375d80691acc4543a0d4b8aca6cabbe",
+    "104AvE_v5_all_pairs_complementarity_landscape.csv": "c4da35cc37e0a425709f6e15e7143a60f41d1ad57b87fd06be29f80f2fff4ecc",
+    "104AvE_v5_antidepressant_cotherapy_rescue.csv": "72eb49519032408de77543dd7d8c949281137d59c73d319a648acdd1272eeb01",
+    "104AvE_v5_M3_lineage_and_kinetic_cone_quarantine.csv": "e5227f1d09ffed3a1c88fc904e0b404c06a3b0f1d1bfcbe24b764e71c446afec",
+    "104AvE_v5_M7_RVW_stability_certificates.csv": "c5fa424cd0d594a473623e0319586ef01435784df146d3a8d44bd9ff3b739d07",
+    "104AvE_v5_6axis_background_orthogonality.csv": "57f2eb3a2e798f6c20d55ec433ae51c860c2be2292b4ea831c55b4828d5cb1bc",
+    "104AvE_v5_QUANTITATIVE_PENTA_ARM_14TRAIT_CAPSTONE.csv": "1d3f7f9ac8ef8bbb4c34df42aa78c0c47e6e0e6f82645e8fae97a876a5df4d6b"
+  },
+  "output_sha256": {
+    "104AvE_v6_live_openfda_FAERS_true_PS_audit.csv": "562ab1e89f6b64923cc5e13c0eee843b53cbb0797982769d405e53c16c77e36c",
+    "104AvE_v6_optimized_stacks_simplex_IUT.csv": "bbb32a117f25419b2919b5d7119739f107beb63e174a7431cb13d6a448745762",
+    "104AvE_v6_monotherapy_6axis_guardrails.csv": "b820f09680daf94f1cbcd3ae0814871dfab0f49c29f0176e4a29d05e045f9e5c",
+    "104AvE_v6_penta_arm_14trait_capstone.csv": "1d3f7f9ac8ef8bbb4c34df42aa78c0c47e6e0e6f82645e8fae97a876a5df4d6b",
+    "104AvE_v6_summary.json": "c516d3a25db8cbc4dd07b525c2fe15d39c26e4993774729fa8fa7e3e81afc2d7",
+    "104AvE_v6.0_execution_witness.json": "ebd5a61dbd55cf9bf75bcb98471b373f5f00539c4989cfcc6097367f0ff3136c"
+  },
+  "parameters": {
+    "n_axes": 6,
+    "faers_drugs": [
+      "Riluzole",
+      "Bupropion",
+      "Mifepristone",
+      "Galantamine",
+      "Fluoxetine",
+      "Sertraline"
+    ],
+    "faers_ae_terms": [
+      "SUICIDAL IDEATION",
+      "DEPRESSION",
+      "ANXIETY",
+      "INSOMNIA",
+      "FATIGUE",
+      "AGITATION",
+      "CONFUSIONAL STATE"
+    ],
+    "faers_sample_limit": 100
+  },
+  "summary_metrics": {
+    "arm_id": "104AvE",
+    "arm_version": "v6.0",
+    "enter_sis_target": "4.4",
+    "bar_increment": 0,
+    "public_data_only": true,
+    "n_monotherapies": 22,
+    "top_monotherapies": [
+      {
+        "drug": "Riluzole",
+        "class": "082A_GluClear",
+        "n_unique_sigs": 283,
+        "mean_Z_6Axis": -0.8,
+        "n_axes_reversed": 5,
+        "net_safe_idx": 0.8,
+        "axis_balance_flag": "SINGLE_AXIS_DOMINATED",
+        "lineage_sign_flip": true
+      },
+      {
+        "drug": "Proxy_T2_Mifepristone_GR",
+        "class": "Maca_T2_GR_Antag",
+        "n_unique_sigs": 160,
+        "mean_Z_6Axis": -0.665,
+        "n_axes_reversed": 5,
+        "net_safe_idx": 0.665,
+        "axis_balance_flag": "MULTI_AXIS_PASS",
+        "lineage_sign_flip": true
+      },
+      {
+        "drug": "Proxy_T3_Resveratrol",
+        "class": "Maca_T3_SIRT1",
+        "n_unique_sigs": 669,
+        "mean_Z_6Axis": -0.435,
+        "n_axes_reversed": 4,
+        "net_safe_idx": 0.399,
+        "axis_balance_flag": "SINGLE_AXIS_DOMINATED",
+        "lineage_sign_flip": true
+      },
+      {
+        "drug": "Bupropion",
+        "class": "Clinical_NDRI",
+        "n_unique_sigs": 212,
+        "mean_Z_6Axis": -0.361,
+        "n_axes_reversed": 4,
+        "net_safe_idx": 0.3,
+        "axis_balance_flag": "SINGLE_AXIS_DOMINATED",
+        "lineage_sign_flip": false
+      },
+      {
+        "drug": "Proxy_T1_OEA_PPARa",
+        "class": "Maca_T1_PPARa",
+        "n_unique_sigs": 349,
+        "mean_Z_6Axis": -0.253,
+        "n_axes_reversed": 4,
+        "net_safe_idx": 0.253,
+        "axis_balance_flag": "SINGLE_AXIS_DOMINATED",
+        "lineage_sign_flip": true
+      }
+    ],
+    "n_stacks_total": 16,
+    "n_stacks_6of6_concordant": 11,
+    "n_stacks_iut_fdr05": 11,
+    "n_stacks_m5_tower_selected": 11,
+    "top_stacks": [
+      {
+        "stack": "Combo_Riluzole_Maca_GR",
+        "k_drugs": 2,
+        "mean_Z_6Axis": -0.732,
+        "worst_axis_Z": -0.082,
+        "simplex_opt_worst_Z": -0.336,
+        "FDR_IUT_6Axis": 0.0051989602079584,
+        "member_balance_flag": "BALANCED_STACK",
+        "simplex_weights": "Riluzole:0.68, T2_Mifepristone_GR:0.32"
+      },
+      {
+        "stack": "Combo_Riluzole_Maca_GR_SIRT1",
+        "k_drugs": 3,
+        "mean_Z_6Axis": -0.633,
+        "worst_axis_Z": -0.148,
+        "simplex_opt_worst_Z": -0.365,
+        "FDR_IUT_6Axis": 0.0051989602079584,
+        "member_balance_flag": "BALANCED_STACK",
+        "simplex_weights": "Riluzole:0.59, T2_Mifepristone_GR:0.33, T3_Resveratrol:0.08"
+      },
+      {
+        "stack": "Benchmark_Bupropion_Riluzole",
+        "k_drugs": 2,
+        "mean_Z_6Axis": -0.58,
+        "worst_axis_Z": -0.233,
+        "simplex_opt_worst_Z": -0.277,
+        "FDR_IUT_6Axis": 0.0047990401919616,
+        "member_balance_flag": "SINGLE_DRUG_CARRIED",
+        "simplex_weights": "Bupropion:0.56, Riluzole:0.44"
+      },
+      {
+        "stack": "Maca_Core_GR_SIRT1",
+        "k_drugs": 2,
+        "mean_Z_6Axis": -0.55,
+        "worst_axis_Z": -0.054,
+        "simplex_opt_worst_Z": -0.182,
+        "FDR_IUT_6Axis": 0.0053322668799573,
+        "member_balance_flag": "SINGLE_DRUG_CARRIED",
+        "simplex_weights": "T2_Mifepristone_GR:0.61, T3_Resveratrol:0.39"
+      },
+      {
+        "stack": "Combo_Riluzole_Galantamine",
+        "k_drugs": 2,
+        "mean_Z_6Axis": -0.524,
+        "worst_axis_Z": -0.088,
+        "simplex_opt_worst_Z": -0.111,
+        "FDR_IUT_6Axis": 0.0051989602079584,
+        "member_balance_flag": "SINGLE_DRUG_CARRIED",
+        "simplex_weights": "Riluzole:0.45, T4_Galantamine:0.55"
+      },
+      {
+        "stack": "Combo_Bup_Ril_OEA_GR",
+        "k_drugs": 4,
+        "mean_Z_6Axis": -0.519,
+        "worst_axis_Z": -0.279,
+        "simplex_opt_worst_Z": -0.35,
+        "FDR_IUT_6Axis": 0.0015996800639872,
+        "member_balance_flag": "BALANCED_STACK",
+        "simplex_weights": "Bupropion:0.01, Riluzole:0.30, T1_OEA_PPARa:0.32, T2_Mifepristone_GR:0.37"
+      }
+    ],
+    "n_all_pairs": 210,
+    "n_cotherapy_pairs": 52,
+    "n_m3_cone_contrasts": 44,
+    "n_m3_sign_flips": 15,
+    "n_m3_bot_miss_sparse": 9,
+    "max_6axis_offdiag_abs_r": 0.38,
+    "m7_rvw_table": [
+      {
+        "domain": "Monotherapy_Ranking (Raw_Tail vs Audit_Padded vs Net_Safe)",
+        "rvw": 0.1285714285714285,
+        "dist_low": 0.1285714285714285,
+        "dist_high": 0.0536980129339015,
+        "n_nominal": 21,
+        "n_low": 21,
+        "n_high": 21,
+        "cutoff_sensitive": false,
+        "flag": null
+      },
+      {
+        "domain": "Stack_Weighting (Equal_1/k vs Conf_Weighted vs Simplex_w*)",
+        "rvw": 0.1666666666666666,
+        "dist_low": 0.0916666666666666,
+        "dist_high": 0.1666666666666666,
+        "n_nominal": 16,
+        "n_low": 16,
+        "n_high": 16,
+        "cutoff_sensitive": true,
+        "flag": "CUTOFF_SENSITIVE"
+      }
+    ],
+    "n_capstone_traits": 14,
+    "live_faers_drugs_audited": 6,
+    "live_faers_api_ok": 6,
+    "live_faers_table": [
+      {
+        "drug": "Riluzole",
+        "api_status": "OK",
+        "failure_code": null,
+        "http_code": 200,
+        "total_reports": 1901,
+        "ps_reports_query": 1900,
+        "ae_broad_reports": 129,
+        "ae_true_ps_verified": 47,
+        "ae_sampled_n": 100,
+        "true_ps_rate_pct": 47.0,
+        "ae_share_of_total_pct": 6.786,
+        "study_104a_role": "082A_GluClear_Backbone",
+        "bar_increment": 0
+      },
+      {
+        "drug": "Bupropion",
+        "api_status": "OK",
+        "failure_code": null,
+        "http_code": 200,
+        "total_reports": 80851,
+        "ps_reports_query": 80186,
+        "ae_broad_reports": 15315,
+        "ae_true_ps_verified": 59,
+        "ae_sampled_n": 100,
+        "true_ps_rate_pct": 59.0,
+        "ae_share_of_total_pct": 18.942,
+        "study_104a_role": "NDRI_Benchmark_Backbone",
+        "bar_increment": 0
+      },
+      {
+        "drug": "Mifepristone",
+        "api_status": "OK",
+        "failure_code": null,
+        "http_code": 200,
+        "total_reports": 4676,
+        "ps_reports_query": 4669,
+        "ae_broad_reports": 140,
+        "ae_true_ps_verified": 88,
+        "ae_sampled_n": 100,
+        "true_ps_rate_pct": 88.0,
+        "ae_share_of_total_pct": 2.994,
+        "study_104a_role": "Maca_T2_GR_Antag_Proxy",
+        "bar_increment": 0
+      },
+      {
+        "drug": "Galantamine",
+        "api_status": "OK",
+        "failure_code": null,
+        "http_code": 200,
+        "total_reports": 3643,
+        "ps_reports_query": 3593,
+        "ae_broad_reports": 405,
+        "ae_true_ps_verified": 44,
+        "ae_sampled_n": 100,
+        "true_ps_rate_pct": 44.0,
+        "ae_share_of_total_pct": 11.117,
+        "study_104a_role": "Maca_T4_Cholinergic_Proxy",
+        "bar_increment": 0
+      },
+      {
+        "drug": "Fluoxetine",
+        "api_status": "OK",
+        "failure_code": null,
+        "http_code": 200,
+        "total_reports": 88814,
+        "ps_reports_query": 87777,
+        "ae_broad_reports": 14852,
+        "ae_true_ps_verified": 42,
+        "ae_sampled_n": 100,
+        "true_ps_rate_pct": 42.0,
+        "ae_share_of_total_pct": 16.723,
+        "study_104a_role": "SSRI_Cotherapy_Comparator",
+        "bar_increment": 0
+      },
+      {
+        "drug": "Sertraline",
+        "api_status": "OK",
+        "failure_code": null,
+        "http_code": 200,
+        "total_reports": 148573,
+        "ps_reports_query": 147206,
+        "ae_broad_reports": 25621,
+        "ae_true_ps_verified": 44,
+        "ae_sampled_n": 100,
+        "true_ps_rate_pct": 44.0,
+        "ae_share_of_total_pct": 17.245,
+        "study_104a_role": "SSRI_Cotherapy_Comparator",
+        "bar_increment": 0
+      }
+    ],
+    "grade": "S1/A+"
+  }
+}

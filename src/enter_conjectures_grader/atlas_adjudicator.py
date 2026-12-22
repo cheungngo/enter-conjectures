@@ -786,4 +786,242 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+    # DRIFT-30: Suite 082A vNext (082AvB v10.0 - 082AvG v5.0, ENTER-SIS 4.4) portability, bare-assert, import-time mkdir, allow_nan & manifest hardening (v35.0.0)
+    p_082a_man = repo / "results" / "082A" / "SHA256_MANIFEST_082A.json"
+    if p_082a_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-30",
+                severity="MODERATE",
+                category="PORTABILITY_BARE_ASSERT_STRICT_JSON_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 082A (082AvB v10.0 - 082AvG v5.0, Programme_082A_6Studies.ipynb, test_suite_082a.py)",
+                source_artifact="results/082A/SHA256_MANIFEST_082A.json",
+                reported_value="Raw Study_082A_vNext arm scripts used digit-prefixed non-importable filenames, contained 12 bare asserts (stripped under python3 -O), called OUT_DIR.mkdir()/FIG_DIR.mkdir() at module import time (7 scripts), omitted allow_nan=False on 7 json.dump(s) calls (including enter_sis44_runtime.py), hardcoded /tmp/082a_* and /content/drive paths across scripts, tests, and 8 notebook cells, and lacked a unified SHA-256 manifest.",
+                verified_value="Fixed in v35.0.0 (Fixes A082-1..A082-6): packaged 9 AST-valid zero-bare-assert modules in src/enter_conjectures/suite_082a/ with env-configurable defaults, deferred all mkdir() calls, enforced allow_nan=False on all json.dump(s) calls, sealed all 34 files (21 CSVs + 6 witnesses + 7 300-DPI figures) in dual-schema ENTER-SHA256-MANIFEST/2.0, scrubbed Programme_082A_6Studies.ipynb (18 cells), added studies/082A_run_suite.py CLI and 14 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.20.0 ingests all 6 live-rerun Suite 082A vNext arms (082AvB v10.0 - 082AvG v5.0) across 672 total studies (36 suites) with ENTER-EXECUTION-WITNESS/1.0 4/4-gate verification, live 8/8 OpenFDA FAERS True-PS audit integration, and dual-schema 34-file SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-31: Suite 074D v5.0 (074DvB - 074DvF, ENTER-SIS 4.4) portability, notebook IPython-magic AST & dual-schema manifest hardening (v36.0.0)
+    p_074d_man = repo / "results" / "074D" / "SHA256_MANIFEST_074D.json"
+    if p_074d_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-31",
+                severity="MODERATE",
+                category="PORTABILITY_NOTEBOOK_AST_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 074D (074DvB - 074DvF v5.0, Programme_074D_5Studies.ipynb, test_suite_074d.py)",
+                source_artifact="results/074D/SHA256_MANIFEST_074D.json",
+                reported_value="Raw Study_074D_v5 arm scripts used digit-prefixed non-importable filenames; study_074d_common.py hardcoded 7 /content/drive and /tmp/074d_work paths; 074DvB-F_v5.ipynb contained IPython cell magics (%%writefile/!) causing 8 raw Python AST syntax failures and hardcoded Drive/tmp paths; SHA256_MANIFEST_074D_v5.json was nested in 074DvF_data/output_v5/ using a single-schema format.",
+                verified_value="Fixed in v36.0.0 (Fixes D074-1..D074-6): packaged 7 AST-valid zero-bare-assert importable modules in src/enter_conjectures/suite_074d/ with env-configurable defaults, generated canonical dual-schema results/074D/SHA256_MANIFEST_074D.json sealing all result files and 5 300-DPI figures, rebuilt pure-Python AST-valid Programme_074D_5Studies.ipynb (14 cells, 7 AST-valid code cells), added studies/074D_run_suite.py CLI and 13 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.21.0 ingests all 5 live-rerun Suite 074D v5.0 arms (074DvB - 074DvF) across 677 total studies (37 suites) with ENTER-SIS 4.4 governance verification, explicit Mechanistic Ceilings, and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-32: Suite 104A vNext (104AvA v9.0 - 104AvE v6.0, ENTER-SIS 4.4) portability, allow_nan, pytest-cache cleanup & dual-schema manifest hardening (v37.0.0)
+    p_104a_man = repo / "results" / "104A" / "SHA256_MANIFEST_104A.json"
+    if p_104a_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-32",
+                severity="MODERATE",
+                category="PORTABILITY_ALLOW_NAN_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 104A (104AvA v9.0 - 104AvE v6.0, Programme_104A_5Studies.ipynb, test_suite_104a.py)",
+                source_artifact="results/104A/SHA256_MANIFEST_104A.json",
+                reported_value="Raw Study_104A_vNext arm scripts used digit-prefixed non-importable filenames and hardcoded /tmp/104A_work/scripts; enter_104a_common.py hardcoded /tmp/104A_work and /content/drive paths and omitted allow_nan=False on 1 json.dumps call; generate_104a_figures.py ran FIG_DIR.mkdir() at import time; archive included .pytest_cache artifacts and lacked a suite-level dual-schema SHA-256 manifest.",
+                verified_value="Fixed in v37.0.0 (Fixes A104-1..A104-6): packaged 8 AST-valid zero-bare-assert importable modules in src/enter_conjectures/suite_104a/ with env-configurable defaults and strict allow_nan=False, excluded .pytest_cache, generated canonical dual-schema results/104A/SHA256_MANIFEST_104A.json sealing all 44 files (38 results + 6 300-DPI figures), rebuilt pure-Python AST-valid Programme_104A_5Studies.ipynb (14 cells, 7 AST-valid code cells), added studies/104A_run_suite.py CLI and 13 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.22.0 ingests all 5 live-rerun Suite 104A vNext arms (104AvA v9.0 - 104AvE v6.0) across 682 total studies (38 suites) with ENTER-SIS 4.4 / ENTER-EXECUTION-WITNESS/1.0 verification and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-33: Suite 084C v2.0.0 (084CvA - 084CvT, 20 Studies, ENTER-SIS 4.4) RFC-8259 NaN JSON sanitization, allow_nan, portability & notebook AST hardening (v38.0.0)
+    p_084c_man = repo / "results" / "084C" / "SHA256_MANIFEST_084C.json"
+    if p_084c_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-33",
+                severity="HIGH",
+                category="RFC8259_NAN_JSON_PORTABILITY_AND_NOTEBOOK_AST_HARDENING",
+                affected_entity="Suite 084C (084CvA - 084CvT v2.0.0, Programme_084C_20Studies.ipynb, test_suite_084c.py)",
+                source_artifact="results/084C/SHA256_MANIFEST_084C.json",
+                reported_value="Raw 084C_MASTER_SUMMARY.json, part3_maintenance_summary.json, and 084CvL key_metrics_json in 084C_EVIDENCE_LEDGER.csv contained non-RFC-8259 NaN literals because 12 json.dumps calls omitted allow_nan=False; enter_084c_common.py and fetch_public_wave2.py hardcoded /tmp/p084c and /tmp/enter-genomics; Programme_084C_20Studies_v2.ipynb had 4 IPython-magic AST syntax failures; SHA256_MANIFEST.json used a single-schema dict.",
+                verified_value="Fixed in v38.0.0 (Fixes C084-1..C084-6): sanitized all JSON artifacts and CSV key_metrics_json rows to strict RFC-8259 (NaN -> null), packaged 8 AST-valid zero-bare-assert import-safe modules in src/enter_conjectures/suite_084c/ with env-configurable defaults and strict allow_nan=False on all 12 json.dumps calls, generated dual-schema results/084C/SHA256_MANIFEST_084C.json sealing all 39 files (33 results + 6 300-DPI figures), rebuilt pure-Python AST-valid Programme_084C_20Studies.ipynb (16 cells, 8 AST-valid code cells), added studies/084C_run_suite.py CLI and 14 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.23.0 ingests all 20 live Suite 084C v2.0.0 studies (084CvA - 084CvT) across 702 total studies (39 suites) with strict RFC-8259 JSON enforcement, 7 typed bot_MISS witnesses, and dual-schema SHA-256 manifest verification.",
+            )
+        )
+
+
+    # DRIFT-34: Suite 087G v2.0.0 (087Gv0 + 087GvA - 087GvL, 13 Studies, ENTER-SIS 4.4) portability, package integration & dual-schema manifest hardening (v39.0.0)
+    p_087g_man = repo / "results" / "087G" / "SHA256_MANIFEST_087G.json"
+    if p_087g_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-34",
+                severity="MODERATE",
+                category="PORTABILITY_PACKAGE_INTEGRATION_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 087G (087Gv0 + 087GvA - 087GvL v2.0.0, Programme_087G_13Studies.ipynb, test_suite_087g.py)",
+                source_artifact="results/087G/SHA256_MANIFEST_087G.json",
+                reported_value="Raw 087G_cross_ncd_atlas used standalone enter_087g package name; pipeline_087g.py and studies/087G_run_suite.py hardcoded /tmp/087G_work paths; Programme_087G_13Studies.ipynb referenced /content/drive paths; SHA256_MANIFEST_087G.json used a single-schema format.",
+                verified_value="Fixed in v39.0.0 (Fixes G087-1..G087-6): packaged 8 AST-valid zero-bare-assert relative-import modules in src/enter_conjectures/suite_087g/ with env-configurable defaults (EC2026_087G_ROOT, EC2026_087G_CACHE_DIR), preserved all 6 frozen configs and 8 300-DPI figures under results/087G/, generated canonical dual-schema results/087G/SHA256_MANIFEST_087G.json sealing all 54 files, scrubbed notebooks/Programme_087G_13Studies.ipynb (5 cells, 4 AST-valid code cells), upgraded studies/087G_run_suite.py CLI and added 13 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.24.0 ingests all 13 live Suite 087G v2.0.0 studies (087Gv0 + 087GvA - 087GvL) across 715 total studies (40 suites) with ENTER-SIS 4.4 governance, 24-hypothesis adjudication, and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-35: Suite 094I v2.0.0 (094Iv0 + 094IvA - 094IvL, 13 Studies, ENTER-SIS 4.4) portability, package integration & dual-schema manifest hardening (v40.0.0)
+    p_094i_man = repo / "results" / "094I" / "SHA256_MANIFEST_094I.json"
+    if p_094i_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-35",
+                severity="MODERATE",
+                category="PORTABILITY_PACKAGE_INTEGRATION_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 094I (094Iv0 + 094IvA - 094IvL v2.0.0, Programme_094I_13Studies.ipynb, test_suite_094i.py)",
+                source_artifact="results/094I/SHA256_MANIFEST_094I.json",
+                reported_value="Raw 094I_PTSD_Molecular_Resilience_Atlas used standalone ptsd_094i namespace; governance.py hardcoded /content/drive and /tmp/094I_cache paths and omitted allow_nan=False on one POST json.dumps call; Programme_094I_13Studies.ipynb referenced /content/drive and ptsd_094i; SHA256_MANIFEST_094I.json used a single-schema format.",
+                verified_value="Fixed in v40.0.0 (Fixes I094-1..I094-6): packaged 9 AST-valid zero-bare-assert relative-import modules in src/enter_conjectures/suite_094i/ with env-configurable defaults (EC2026_094I_DRIVE_DIR, EC2026_094I_CACHE_DIR) and strict allow_nan=False everywhere, preserved all 4 frozen configs and 6 300-DPI figures under results/094I/, generated canonical dual-schema results/094I/SHA256_MANIFEST_094I.json sealing all 26 files, scrubbed notebooks/Programme_094I_13Studies.ipynb (6 cells, 5 AST-valid code cells), upgraded studies/094I_run_suite.py CLI and added 9 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.25.0 ingests all 13 Suite 094I v2.0.0 studies (094Iv0 + 094IvA - 094IvL; 11 live S1_GOLD + 2 Stage-2 gated S5_STAGED_ONLY/M) across 728 total studies (41 suites) with ENTER-SIS 4.4 governance and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-36: Suite 107A vNext (107AvA v8.0 - 107AvF v5.0, 6 Arms, ENTER-SIS 4.4) portability, package integration & dual-schema manifest hardening (v41.0.0)
+    p_107a_man = repo / "results" / "107A" / "SHA256_MANIFEST_107A.json"
+    if p_107a_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-36",
+                severity="MODERATE",
+                category="PORTABILITY_PACKAGE_INTEGRATION_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 107A (107AvA v8.0 - 107AvF v5.0, Programme_107A_6Studies.ipynb, test_suite_107a.py)",
+                source_artifact="results/107A/SHA256_MANIFEST_107A.json",
+                reported_value="Raw 107A_vNext used standalone enter_107a namespace; scripts/run_107a_vnext.py hardcoded /tmp/107A_work paths; notebooks/107AvA_F_vNext.ipynb referenced /content/drive; SHA256_MANIFEST.json used a single-schema format.",
+                verified_value="Fixed in v41.0.0 (Fixes A107-1..A107-6): packaged 6 AST-valid zero-bare-assert relative-import modules in src/enter_conjectures/suite_107a/ (including hardened pipeline_107a.py with env-configurable EC2026_107A_* defaults and strict allow_nan=False), generated canonical dual-schema results/107A/SHA256_MANIFEST_107A.json sealing all 27 files (21 result files + 6 300-DPI figures), scrubbed notebooks/Programme_107A_6Studies.ipynb (4 cells, 3 AST-valid code cells), added studies/107A_run_suite.py CLI and 9 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.26.0 ingests all 6 live Suite 107A vNext arms (107AvA v8.0 - 107AvF v5.0) across 734 total studies (42 suites) with ENTER-SIS 4.4 governance and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-37: Suite 104B v2.0 (104Bv0 + 104BvA - 104BvX, 25 Studies, ENTER-SIS 4.4) notebook AST rebuild, portability & dual-schema manifest hardening (v42.0.0)
+    p_104b_man = repo / "results" / "104B" / "SHA256_MANIFEST_104B.json"
+    if p_104b_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-37",
+                severity="MODERATE",
+                category="NOTEBOOK_AST_PORTABILITY_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 104B (104Bv0 + 104BvA - 104BvX v2.0, Programme_104B_25Studies.ipynb, test_suite_104b.py)",
+                source_artifact="results/104B/SHA256_MANIFEST_104B.json",
+                reported_value="Raw 104B archive had 4/4 IPython shell-magic (!) AST failures and hardcoded /tmp/104B_work in Programme_104B_25Studies.ipynb; scripts/suite_104b/config.py defaulted to /tmp/104B_work; tests/.pytest_cache was bundled in the archive; SHA256_MANIFEST_104B.json used a single-schema format.",
+                verified_value="Fixed in v42.0.0 (Fixes B104-1..B104-6): packaged 12 AST-valid zero-bare-assert relative-import modules in src/enter_conjectures/suite_104b/ with env-configurable EC2026_104B_ROOT default (zero /tmp/ literals), generated canonical dual-schema results/104B/SHA256_MANIFEST_104B.json sealing all 101 files (94 result files + 7 PNG figures), rebuilt pure-Python AST-valid notebooks/Programme_104B_25Studies.ipynb (5 cells, 4/4 AST-valid code cells), added studies/104B_run_suite.py CLI and 9 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.27.0 ingests all 25 live Suite 104B v2.0 studies (104Bv0 + 104BvA - 104BvX) across 759 total studies (43 suites) with ENTER-SIS 4.4 governance, compartment quarantine, 26-target atlas, and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-38: Suite 011C v2.0 (011Cv0 + 011CvA - 011CvX, 25 Studies, ENTER-SIS 4.4) notebook path scrubbing, dual-schema manifest & grader integration (v43.0.0)
+    p_011c_man = repo / "results" / "011C" / "SHA256_MANIFEST_011C.json"
+    if p_011c_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-38",
+                severity="MODERATE",
+                category="PORTABILITY_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 011C (011Cv0 + 011CvA - 011CvX v2.0, Programme_011C_25Studies.ipynb, test_suite_011c.py)",
+                source_artifact="results/011C/SHA256_MANIFEST_011C.json",
+                reported_value="Raw 011C archive included an empty src/enter_conjectures/__init__.py, hardcoded /content/drive in Programme_011C_25Studies.ipynb, referenced /tmp/ and /content/drive in raw tests/test_suite_011c.py, and lacked a canonical dual-schema SHA256_MANIFEST_011C.json.",
+                verified_value="Fixed in v43.0.0 (Fixes C011-1..C011-6): preserved repo __init__.py while installing 10 AST-valid zero-bare-assert portable modules in src/enter_conjectures/suite_011c/ with strict allow_nan=False, generated canonical dual-schema results/011C/SHA256_MANIFEST_011C.json sealing all 77 files (including 5 300-DPI figures and 25 witnesses), scrubbed notebooks/Programme_011C_25Studies.ipynb (14 cells, 8/8 AST-valid code cells), upgraded studies/011C_run_suite.py CLI and added 9 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.28.0 ingests all 25 live Suite 011C v2.0 studies (011Cv0 + 011CvA - 011CvX) across 784 total studies (44 suites) with ENTER-SIS 4.4 governance, 48-claim adjudication, 24/24 forensic audits, and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-39: Suite 091J v2.0 (091Jv0 + 091JvA - 091JvX, 25 Studies, ENTER-SIS 4.4) config/json hardening, notebook scrubbing, zero-bare-assert tests & grader integration (v44.0.0)
+    p_091j_man = repo / "results" / "091J" / "SHA256_MANIFEST_091J.json"
+    if p_091j_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-39",
+                severity="MODERATE",
+                category="PORTABILITY_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 091J (091Jv0 + 091JvA - 091JvX v2.0, config.py, study_vg.py, Programme_091J_25Studies.ipynb, test_suite_091j.py)",
+                source_artifact="results/091J/SHA256_MANIFEST_091J.json",
+                reported_value="Raw 091J archive bundled an empty src/enter_conjectures/__init__.py, hardcoded /tmp/091j_cache in config.py, omitted allow_nan=False in study_vg.py json.dumps, included !pip and /content/drive + /tmp/ literals in Programme_091J_25Studies.ipynb, used 40 bare asserts in raw tests/test_suite_091j.py, and used a single-schema SHA-256 manifest.",
+                verified_value="Fixed in v44.0.0 (Fixes C091-1..C091-6): preserved repo __init__.py while installing 33 AST-valid zero-bare-assert portable modules in src/enter_conjectures/suite_091j/ (tempfile.gettempdir() in config.py, allow_nan=False in study_vg.py) + configs/091J/, generated canonical dual-schema results/091J/SHA256_MANIFEST_091J.json sealing all 70 files (including 8 300-DPI figures and 25 study outputs), scrubbed notebooks/Programme_091J_25Studies.ipynb (15 cells, 7/7 AST-valid pure-Python code cells), upgraded studies/091J_run_suite.py CLI (verify/summary/run), and replaced bare asserts with 9 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.29.0 ingests all 25 live Suite 091J v2.0 studies (091Jv0 + 091JvA - 091JvX) across 809 total studies (45 suites) with ENTER-SIS 4.4 governance, 48-claim adjudication, 24 forensic audits, 21 typed bot_MISS sentinels, and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-40: Suite 104C v2.0 (104Cv0 + 104CvA - 104CvZ, 27 Studies, ENTER-SIS 4.4) package migration, path/JSON hardening, notebook scrubbing & grader integration (v45.0.0)
+    p_104c_man = repo / "results" / "104C" / "SHA256_MANIFEST_104C.json"
+    if p_104c_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-40",
+                severity="MODERATE",
+                category="PORTABILITY_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 104C (104Cv0 + 104CvA - 104CvZ v2.0, common.py, study_track0.py, study_track5_6_7ext.py, Programme_104C_27Studies.ipynb, test_suite_104c.py)",
+                source_artifact="results/104C/SHA256_MANIFEST_104C.json",
+                reported_value="Raw 104C archive placed scripts under flat scripts/suite_104c/, hardcoded container workspace and temp paths with top-level mkdir side effects in common.py, omitted allow_nan=False in study_track0.py and study_track5_6_7ext.py, hardcoded /content/drive and /tmp/ in Programme_104C_27Studies.ipynb (cells 2 & 14) and raw tests/test_suite_104c.py, and stored results/figures outside results/104C/.",
+                verified_value="Fixed in v45.0.0 (Fixes C104C-1..C104C-6): packaged 7 AST-valid zero-bare-assert portable modules into src/enter_conjectures/suite_104c/ (lazy ensure_dirs(), tempfile.gettempdir(), strict allow_nan=False), organized all 27 study result/witness folders + ledgers + GraphML + 5 300-DPI PNG figures under results/104C/ sealed in dual-schema results/104C/SHA256_MANIFEST_104C.json (70 files), scrubbed notebooks/Programme_104C_27Studies.ipynb (21 cells, 10/10 AST-valid code cells), added unified studies/104C_run_suite.py CLI, and created 9 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.30.0 ingests all 27 live Suite 104C v2.0 studies (104Cv0 + 104CvA - 104CvZ) across 836 total studies (46 suites) with ENTER-SIS 4.4 governance, 13 typed bot_MISS sentinels, explicit MISSING_MODALITY_ONLY accounting for Colab-deferred heavy archives, and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-41: Suite 091L v1.0 (091Lv0 + 091LvA - 091LvX, 25 Studies, ENTER-SIS 4.4) config/pillar/figures hardening, notebook scrubbing, zero-bare-assert tests & grader integration (v46.0.0)
+    p_091l_man = repo / "results" / "091L" / "SHA256_MANIFEST_091L.json"
+    if p_091l_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-41",
+                severity="MODERATE",
+                category="PORTABILITY_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 091L (091Lv0 + 091LvA - 091LvX v1.0, config.py, figures.py, pillars 1/3/4/5, Programme_091L_25Studies.ipynb, test_suite_091l.py)",
+                source_artifact="results/091L/SHA256_MANIFEST_091L.json",
+                reported_value="Raw 091L archive bundled an empty src/enter_conjectures/__init__.py, hardcoded temp cache/staging paths in config.py and pillars 1/3/4/5, omitted allow_nan=False in figures.py line 120, referenced Colab Drive and temp paths in Programme_091L_25Studies.ipynb (cells 0, 1, 3), used 29 bare asserts in raw tests/test_suite_091l.py, and used a single-schema SHA-256 manifest.",
+                verified_value="Fixed in v46.0.0 (Fixes C091L-1..C091L-6): preserved repo __init__.py while installing 15 AST-valid zero-bare-assert portable modules in src/enter_conjectures/suite_091l/ (tempfile.gettempdir() in config.py, allow_nan=False in figures.py), generated canonical dual-schema results/091L/SHA256_MANIFEST_091L.json sealing all 66 files (including 14 300-DPI figures and 25 study outputs), scrubbed notebooks/Programme_091L_25Studies.ipynb (8 cells, 7/7 AST-valid code cells), upgraded studies/091L_run_suite.py CLI (verify/summary/run), and replaced 29 bare asserts with 9 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.31.0 ingests all 25 live Suite 091L v1.0 studies (091Lv0 + 091LvA - 091LvX) across 861 total studies (47 suites) with ENTER-SIS 4.4 governance, 48 frozen modules, 48-claim adjudication, 36 forensic audits, competing models M0-M6 (M6 best supported), and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-42: Suite 091K v2.0 (091Kv0 + 091KvA - 091KvX, 25 Studies, ENTER-SIS 4.4) allow_nan hardening, notebook scrubbing, dual-schema manifest & grader integration (v47.0.0)
+    p_091k_man = repo / "results" / "091K" / "SHA256_MANIFEST_091K.json"
+    if p_091k_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-42",
+                severity="MODERATE",
+                category="PORTABILITY_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 091K (091Kv0 + 091KvA - 091KvX v2.0, data_fetch.py, Programme_091K_25Studies.ipynb, test_suite_091k.py)",
+                source_artifact="results/091K/SHA256_MANIFEST_091K.json",
+                reported_value="Raw 091K archive bundled an empty src/enter_conjectures/__init__.py, omitted allow_nan=False in data_fetch.py line 128, included !pip magic (AST syntax error) and Colab Drive/temp paths in Programme_091K_25Studies.ipynb (cells 2, 4, 7, 8), and used a single-schema SHA-256 manifest.",
+                verified_value="Fixed in v47.0.0 (Fixes C091K-1..C091K-6): preserved repo __init__.py while installing 32 AST-valid zero-bare-assert portable modules in src/enter_conjectures/suite_091k/ (allow_nan=False in data_fetch.py) + configs/091K/, generated canonical dual-schema results/091K/SHA256_MANIFEST_091K.json sealing all 71 files (including 8 300-DPI figures, SHA512_MANIFEST_091K.json, and 25 study outputs), scrubbed notebooks/Programme_091K_25Studies.ipynb (15 cells, 7/7 AST-valid pure-Python code cells), upgraded studies/091K_run_suite.py CLI (verify/summary/run), and added 9 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.32.0 ingests all 25 live Suite 091K v2.0 studies (091Kv0 + 091KvA - 091KvX) across 886 total studies (48 suites) with ENTER-SIS 4.4 governance, 48-claim adjudication, 29 typed bot_MISS sentinels, unified 091J+091K atlas (123 nodes, 122 edges), and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
+
+    # DRIFT-43: Suite 104D v1.0 (104Dv0 + 104DvA - 104DvZ, 27 Studies, ENTER-SIS 4.4) portability, zero-bare-assert, dual-schema manifest & grader integration (v48.0.0)
+    p_104d_man = repo / "results" / "104D" / "SHA256_MANIFEST_104D.json"
+    if p_104d_man.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-43",
+                severity="MODERATE",
+                category="PORTABILITY_AND_MANIFEST_HARDENING",
+                affected_entity="Suite 104D (104Dv0 + 104DvA - 104DvZ v1.0, suite_104d_common.py, 104D_run_suite.py, package_104d.py, run_104dv0_preflight.py, run_track7.py, make_figures_104d.py, Programme_104D_27Studies.ipynb)",
+                source_artifact="results/104D/SHA256_MANIFEST_104D.json",
+                reported_value="Raw 104D archive contained hardcoded temp/sandbox paths across 5 pipeline modules and notebook Cell 2, 4 bare assert statements (stripped under python3 -O), top-level directory creation side effects on import, and a single-schema SHA-256 manifest.",
+                verified_value="Fixed in v48.0.0 (Fixes C104D-1..C104D-6): installed 14 AST-valid zero-bare-assert portable modules in src/enter_conjectures/suite_104d/ using env/tempfile paths and lazy directory creation, sealed all 79 files (including 27 study witnesses, 54-target atlas, and 6 300-DPI figures) in dual-schema results/104D/SHA256_MANIFEST_104D.json, scrubbed notebooks/Programme_104D_27Studies.ipynb (13 cells, 7/7 AST-valid code cells), created unified studies/104D_run_suite.py CLI (verify/summary/run), and added 9 zero-bare-assert dual-mode tests.",
+                resolution_in_grader="Grader v2.33.0 ingests all 27 live Suite 104D v1.0 studies (104Dv0 + 104DvA - 104DvZ) across 913 total studies (49 suites) with ENTER-SIS 4.4 governance, compartment/phenotype/direct-compound quarantine, 54-target x 15-axis x 13-dimension Evidence Atlas, 20 typed bot_MISS entries, and dual-schema SHA-256 manifest enforcement.",
+            )
+        )
+
     return issues

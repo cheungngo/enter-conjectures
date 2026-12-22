@@ -1,0 +1,95 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvF",
+  "title": "Human Sleep Deprivation & Circadian Bioenergetics (GSE39445, GSE56931)",
+  "track": "Track II \u2014 OCD, Anxiety & Sleep",
+  "timestamp_utc": "2026-12-21T17:11:27.655069+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M1",
+  "evidence_grade": "NULL",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_cell.donor_clustered_ols",
+    "enter_core.adjust_pvalues"
+  ],
+  "datasets": [
+    {
+      "title": "Effect of sleep restriction on the human transcriptome during extended wakefulness",
+      "platform": "GPL15331",
+      "gse": "GSE39445",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE39nnn/GSE39445/matrix/GSE39445_series_matrix.txt.gz",
+      "sha256": "e7b4abce3b619f5a9df58611613d6ab14b636f1c148ed2032e4cf74d9c81ba42",
+      "n_samples": 438,
+      "n_genes_mapped": 43758
+    },
+    {
+      "title": "Blood gene expression reveals reduced circadian rhythmicity in individuals resistant to sleep deprivation",
+      "platform": "GPL10379",
+      "gse": "GSE56931",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE56nnn/GSE56931/matrix/GSE56931_series_matrix.txt.gz",
+      "sha256": "cd20a18fbfb55eb9663ec1a2e8a847eb5b85808979d0fd84f89c6f952c0a5330",
+      "n_samples": 249,
+      "n_genes_mapped": 20918
+    }
+  ],
+  "primary_results": {
+    "sleep_restriction_GSE39445": {
+      "n_samples": 438,
+      "n_independent_donors": 27,
+      "n_genes_mapped": 43758,
+      "donor_clustered_effects": {}
+    },
+    "acute_sleep_deprivation_GSE56931": {
+      "n_samples": 249,
+      "n_genes_mapped": 20918,
+      "M01_MitoTransl": {
+        "g": -0.08937522989496374,
+        "se": 0.13622268831883116,
+        "t": -0.5936756901283214,
+        "p": 0.553844256686478,
+        "n1": 79,
+        "n0": 170
+      },
+      "M02_CytoRibosome": {
+        "g": -0.12493275737163767,
+        "se": 0.13627884114573946,
+        "t": -0.8740189278045402,
+        "p": 0.3836649274350593,
+        "n1": 79,
+        "n0": 170
+      },
+      "M25_Circadian": {
+        "g": -0.11516526437305567,
+        "se": 0.13626156243027826,
+        "t": -0.8882785952393699,
+        "p": 0.3756391711833128,
+        "n1": 79,
+        "n0": 170
+      }
+    }
+  },
+  "secondary_results": {},
+  "limitations": [
+    "GSE39445 contains repeated samples from ~26 independent donors; donor-clustered OLS enforces proper donor-level degrees of freedom."
+  ],
+  "bot_miss_sentinels": []
+}

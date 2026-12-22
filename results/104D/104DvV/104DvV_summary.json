@@ -1,0 +1,53 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvV",
+  "title": "DNA Repair, Senescence and Molecular Resilience in Fatigue vs Ageing",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:20:13Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE242202",
+    "GSE245661",
+    "GSE14786",
+    "AnAge_Build15"
+  ],
+  "primary_metric": {
+    "n_modules_age_fdr_lt_05": 6,
+    "n_modules_MECFS_muscle_fdr_lt_05": 0,
+    "n_modules_PersistFatigue_blood_fdr_lt_05": 0,
+    "Senescence_age_rho": 0.43419268918836906,
+    "Senescence_MECFS_muscle_g": -0.39022565160472694,
+    "anage_context": {
+      "total_species": 4645,
+      "mammalian_species": 1349,
+      "human_max_longevity_yr": 122.5,
+      "mammal_median_longevity_yr": 17.0
+    }
+  },
+  "bot_miss": [],
+  "notes": "Shared maintenance-associated expression is not proof of cellular senescence, shorter telomeres, or accelerated biological ageing."
+}

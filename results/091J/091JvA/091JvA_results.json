@@ -1,0 +1,227 @@
+{
+  "study_id": "091JvA",
+  "title": "DOI Enhancer Persistence and Regulatory-Link Audit",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE_PARTIAL_RAW_ARCHIVE_DEFERRED_TO_COLAB",
+  "executed_utc": "2026-12-21T16:01:27Z",
+  "enter_genomics_methods": [
+    "ENTER-SIS-4.4_sample_identity_audit",
+    "bot_MISS_canonical_ABC_guard"
+  ],
+  "mechanistic_ceiling": "H3K27ac signals represent chromatin-associated activity proxies only, not confirmed enhancer causality or canonical ABC links.",
+  "inputs": [
+    {
+      "accession": "GSE161626_family.soft.gz",
+      "sha256": "df72c71dd8f26cc0e853839be2aae7776b7292072ec05a543f8d6d08534d9287",
+      "size_bytes": 14328
+    },
+    {
+      "accession": "GSE161626_filelist.txt",
+      "sha256": "7f9413a3e23ddb86c298814bd4b7744906e82efd4e88917ea486d95d30b7069e",
+      "size_bytes": 5307
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvA/091JvA_results.json",
+    "results/091J/091JvA/091JvA_animal_library_map.csv",
+    "results/091J/091JvA/091JvA_regulatory_link_confidence.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study": "091JvA",
+      "resource": "GSE161626_ATAC_or_DNase",
+      "sentinel": "bot_MISS[MATCHED_CHROMATIN_ACCESSIBILITY]",
+      "reason": "GSE161626 provides H3K27ac ChIP-seq and RNA-seq only; no matched chromatin accessibility (ATAC/DNase) for canonical ABC."
+    },
+    {
+      "study": "091JvA",
+      "resource": "GSE161626_HiC",
+      "sentinel": "bot_MISS[MATCHED_HIC_UNAVAILABLE]",
+      "reason": "No matched DOI-treated cortical Hi-C contact matrix in GSE161626; canonical ABC unavailable."
+    },
+    {
+      "study": "091JvA",
+      "resource": "GSE161626_RAW.tar",
+      "sentinel": "bot_MISS[CANONICAL_ABC_INPUT_UNAVAILABLE]",
+      "reason": "Canonical ABC requires accessibility + contact; additionally raw archive (~7.55 GB) exceeds VM disk budget and is staged in Colab /tmp."
+    }
+  ],
+  "summary": {
+    "accession": "GSE161626",
+    "n_gsm_total": 84,
+    "assay_counts": {
+      "H3K27ac_ChIP": 48,
+      "ChIP-Seq": 4,
+      "RNA_seq": 32
+    },
+    "timepoint_counts": {
+      "Vehicle": 21,
+      "24h": 21,
+      "48h": 21,
+      "7d": 21
+    },
+    "cell_coverage_by_assay_timepoint": {
+      "ChIP-Seq__24h": {
+        "n_gsm_libraries": 1,
+        "n_unique_animals": 1,
+        "animals_with_2plus_tech_reps": 0,
+        "animals_with_1_tech_rep": 1,
+        "animal_ids": [
+          "24H-INPUT_GSM4911454"
+        ]
+      },
+      "ChIP-Seq__48h": {
+        "n_gsm_libraries": 1,
+        "n_unique_animals": 1,
+        "animals_with_2plus_tech_reps": 0,
+        "animals_with_1_tech_rep": 1,
+        "animal_ids": [
+          "48H-INPUT_GSM4911455"
+        ]
+      },
+      "ChIP-Seq__7d": {
+        "n_gsm_libraries": 1,
+        "n_unique_animals": 1,
+        "animals_with_2plus_tech_reps": 0,
+        "animals_with_1_tech_rep": 1,
+        "animal_ids": [
+          "7D-INPUT_GSM4911456"
+        ]
+      },
+      "ChIP-Seq__Vehicle": {
+        "n_gsm_libraries": 1,
+        "n_unique_animals": 1,
+        "animals_with_2plus_tech_reps": 0,
+        "animals_with_1_tech_rep": 1,
+        "animal_ids": [
+          "VEH-INPUT_GSM4911453"
+        ]
+      },
+      "H3K27ac_ChIP__24h": {
+        "n_gsm_libraries": 12,
+        "n_unique_animals": 12,
+        "animals_with_2plus_tech_reps": 0,
+        "animals_with_1_tech_rep": 12,
+        "animal_ids": [
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911417",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911418",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911419",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911420",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911421",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911422",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911423",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911424",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911425",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911426",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911427",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911428"
+        ]
+      },
+      "H3K27ac_ChIP__48h": {
+        "n_gsm_libraries": 12,
+        "n_unique_animals": 12,
+        "animals_with_2plus_tech_reps": 0,
+        "animals_with_1_tech_rep": 12,
+        "animal_ids": [
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911429",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911430",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911431",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911432",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911433",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911434",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911435",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911436",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911437",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911438",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911439",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911440"
+        ]
+      },
+      "H3K27ac_ChIP__7d": {
+        "n_gsm_libraries": 12,
+        "n_unique_animals": 12,
+        "animals_with_2plus_tech_reps": 0,
+        "animals_with_1_tech_rep": 12,
+        "animal_ids": [
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911441",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911442",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911443",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911444",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911445",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911446",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911447",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911448",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911449",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911450",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911451",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_GSM4911452"
+        ]
+      },
+      "H3K27ac_ChIP__Vehicle": {
+        "n_gsm_libraries": 12,
+        "n_unique_animals": 6,
+        "animals_with_2plus_tech_reps": 6,
+        "animals_with_1_tech_rep": 0,
+        "animal_ids": [
+          "VEH_M1",
+          "VEH_M2",
+          "VEH_M3",
+          "VEH_M4",
+          "VEH_M5",
+          "VEH_M6"
+        ]
+      },
+      "RNA_seq__24h": {
+        "n_gsm_libraries": 8,
+        "n_unique_animals": 2,
+        "animals_with_2plus_tech_reps": 2,
+        "animals_with_1_tech_rep": 0,
+        "animal_ids": [
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_M1",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_M2"
+        ]
+      },
+      "RNA_seq__48h": {
+        "n_gsm_libraries": 8,
+        "n_unique_animals": 2,
+        "animals_with_2plus_tech_reps": 2,
+        "animals_with_1_tech_rep": 0,
+        "animal_ids": [
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_M1",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_M2"
+        ]
+      },
+      "RNA_seq__7d": {
+        "n_gsm_libraries": 8,
+        "n_unique_animals": 2,
+        "animals_with_2plus_tech_reps": 2,
+        "animals_with_1_tech_rep": 0,
+        "animal_ids": [
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_M1",
+          "AMPHETAMINE_(2,5-DIMETHOXY-4-IODOAMPHETAMINE_[DOI]_INJECTION)_M2"
+        ]
+      },
+      "RNA_seq__Vehicle": {
+        "n_gsm_libraries": 8,
+        "n_unique_animals": 2,
+        "animals_with_2plus_tech_reps": 2,
+        "animals_with_1_tech_rep": 0,
+        "animal_ids": [
+          "VEHICLE_M1",
+          "VEHICLE_M2"
+        ]
+      }
+    },
+    "h3k27ac_animals_with_technical_replicates": 6,
+    "h3k27ac_animals_missing_second_tech_rep": 36,
+    "raw_tar_size_bytes": 7547125760,
+    "canonical_abc_feasible": false,
+    "abc_correction_verified": true,
+    "claim_H01_status": "PROXY_ONLY",
+    "claim_H02_status": "bot_MISS",
+    "key_finding": "Reconstructed all 84 GSM libraries in GSE161626 from live SOFT metadata: {'H3K27ac_ChIP': 48, 'ChIP-Seq': 4, 'RNA_seq': 32}. Technical replicate duplication is explicitly present (6 H3K27ac animal units with >=2 technical libraries; 36 with single library), confirming that naive 84-sample or library-level inference inflates df. Canonical ABC is strictly unidentifiable (bot_MISS[MATCHED_CHROMATIN_ACCESSIBILITY], bot_MISS[CANONICAL_ABC_INPUT_UNAVAILABLE]); H3K27ac links must be classified as DISTAL_REGULATORY_PROXY."
+  }
+}

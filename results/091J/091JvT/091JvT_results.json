@@ -1,0 +1,139 @@
+{
+  "study_id": "091JvT",
+  "title": "Immediate-Early Gene Independence and Sensory-Context Specificity",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:38:00Z",
+  "enter_genomics_methods": [
+    "2x2_factorial_sensory_deconfounding",
+    "IEG_exclusion_audit"
+  ],
+  "mechanistic_ceiling": "Retrospective specificity audit separating immediate-early activity and visual sensory stimulation from persistent compound effects.",
+  "inputs": [
+    {
+      "accession": "GSE285605",
+      "design": "2x2_Psilocybin_x_Light"
+    },
+    {
+      "accession": "GSE235175",
+      "design": "Psilocybin_x_Ketanserin"
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvT/091JvT_results.json",
+    "results/091J/091JvT/091JvT_sensory_and_ieg_specificity.csv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "gse285605_factorial_groups": {
+      "Psi-Light": 6,
+      "PBS-Dark": 6,
+      "Psi-Dark": 6,
+      "PBS-Light": 6
+    },
+    "gse285605_factorial_contrasts": {
+      "Light_only__PBS_Light_vs_PBS_Dark": {
+        "n_treat": 6,
+        "n_ctrl": 6,
+        "n_genes_fdr05": 2310,
+        "X01_IEG_z": -11.549769737242602,
+        "X01_IEG_q": 0.0008152053663424338,
+        "P01_LTP_z_noIEG": -1.6685607716495436,
+        "n_non_IEG_modules_fdr05": 4
+      },
+      "Psilocybin_Dark__Psi_Dark_vs_PBS_Dark": {
+        "n_treat": 6,
+        "n_ctrl": 6,
+        "n_genes_fdr05": 2,
+        "X01_IEG_z": 6.038531583931855,
+        "X01_IEG_q": 0.001159646828168221,
+        "P01_LTP_z_noIEG": 1.4719692294453166,
+        "n_non_IEG_modules_fdr05": 2
+      },
+      "Psilocybin_Light__Psi_Light_vs_PBS_Light": {
+        "n_treat": 6,
+        "n_ctrl": 6,
+        "n_genes_fdr05": 1159,
+        "X01_IEG_z": 9.858118068353956,
+        "X01_IEG_q": 0.0004558278813639145,
+        "P01_LTP_z_noIEG": 2.1547998772676995,
+        "n_non_IEG_modules_fdr05": 6
+      },
+      "Combined__Psi_Light_vs_PBS_Dark": {
+        "n_treat": 6,
+        "n_ctrl": 6,
+        "n_genes_fdr05": 9,
+        "X01_IEG_z": -6.556220896154444,
+        "X01_IEG_q": 0.01331650465325156,
+        "P01_LTP_z_noIEG": 0.8883153923705754,
+        "n_non_IEG_modules_fdr05": 7
+      }
+    },
+    "gse235175_ketanserin_blockade_contrasts": {
+      "ketanserin 1mg/kg, psilocybin 1mg/kg": {
+        "n_treat": 4,
+        "n_ctrl": 4,
+        "n_genes_fdr05": 0,
+        "X01_IEG_z": 8.705086279833411,
+        "X01_IEG_q": 2.2597203970623304e-05,
+        "X02_GC_z": 0.39881411116099613,
+        "P01_LTP_z": 0.927797802871875
+      },
+      "ketanserin 1mg/kg, vehicle": {
+        "n_treat": 4,
+        "n_ctrl": 4,
+        "n_genes_fdr05": 0,
+        "X01_IEG_z": 7.870934288792163,
+        "X01_IEG_q": 1.4521343587164435e-05,
+        "X02_GC_z": 0.5042311173756038,
+        "P01_LTP_z": 2.2719797088335616
+      },
+      "ketanserin 3mg/kg, psilocybin 3mg/kg": {
+        "n_treat": 4,
+        "n_ctrl": 4,
+        "n_genes_fdr05": 1,
+        "X01_IEG_z": 4.0010417937300495,
+        "X01_IEG_q": 0.012748325916047343,
+        "X02_GC_z": 0.1289965872826069,
+        "P01_LTP_z": 2.343403215884932
+      },
+      "ketanserin 3mg/kg, vehicle": {
+        "n_treat": 4,
+        "n_ctrl": 4,
+        "n_genes_fdr05": 0,
+        "X01_IEG_z": 6.229526050151681,
+        "X01_IEG_q": 7.080914433390818e-05,
+        "X02_GC_z": 1.1684843312654993,
+        "P01_LTP_z": 2.634239908377985
+      },
+      "vehicle, psilocybin 1mg/kg": {
+        "n_treat": 4,
+        "n_ctrl": 4,
+        "n_genes_fdr05": 0,
+        "X01_IEG_z": 4.988252899384384,
+        "X01_IEG_q": 0.0002198094624145412,
+        "X02_GC_z": -0.0065664984619617445,
+        "P01_LTP_z": 0.26142201792626885
+      },
+      "vehicle, psilocybin 3mg/kg": {
+        "n_treat": 4,
+        "n_ctrl": 4,
+        "n_genes_fdr05": 0,
+        "X01_IEG_z": 3.750251193224859,
+        "X01_IEG_q": 0.027180212903502858,
+        "X02_GC_z": -1.4000587518972885,
+        "P01_LTP_z": -1.4977851037440053
+      }
+    },
+    "sensory_light_vs_psilocybin_dark_fdr_genes": {
+      "Light_only": 2310,
+      "Psi_Dark": 2
+    },
+    "classification": "SENSORY_CONTEXT_SENSITIVE",
+    "claim_H39_status": "SUPPORTED_CONTEXT_SPECIFIC",
+    "claim_H40_status": "SUPPORTED_REPLICATED"
+  }
+}

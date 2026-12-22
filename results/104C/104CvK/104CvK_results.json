@@ -1,0 +1,67 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvK",
+  "title": "Human Exercise Adaptation & Mitochondrial Specificity Index S_MITO (GSE111551, GSE126296)",
+  "track": "Track IV \u2014 Epigenomics & Exercise",
+  "timestamp_utc": "2026-12-21T17:13:40.897182+00:00",
+  "status": "COMPLETED_METADATA_AUDIT",
+  "method_grade": "M3",
+  "evidence_grade": "NULL",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "cgr_enter.tost_equivalence_test",
+    "enter_core.adjust_pvalues"
+  ],
+  "datasets": [
+    {
+      "title": "Blood and skeletal muscle gene signatures of exercise training in men (Muscle data set)",
+      "platform": "GPL17586",
+      "gse": "GSE111551",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE111nnn/GSE111551/matrix/GSE111551_series_matrix.txt.gz",
+      "sha256": "1bf533c23b42a96e83b9f7d419fba7b8e2209a6ec8282bba989ca8e61c01851e",
+      "n_samples": 26,
+      "n_genes_mapped": 70523
+    },
+    {
+      "title": "Sprint exercise shares gene signatures with other exercise modes and hormone exposure and induces stronger upregulation of immediate early genes",
+      "platform": "GPL6244",
+      "gse": "GSE126296",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE126nnn/GSE126296/matrix/GSE126296_series_matrix.txt.gz",
+      "sha256": "0cab979d6bd7549c37aaea7aa195aef88c97314d5c9bc4f83a0236fa13649b64",
+      "n_samples": 28,
+      "n_genes_mapped": 20002
+    }
+  ],
+  "primary_results": {
+    "exercise_cohorts": {},
+    "historical_nmn_reference_104BvE": {
+      "GSE157988_Core4_dz": -0.22,
+      "GSE157988_CytoRibo_dz": -0.65,
+      "note": "Descriptive non-randomized benchmark only"
+    }
+  },
+  "secondary_results": {},
+  "limitations": [
+    "Non-randomized comparison against historical NMN muscle data (GSE157988) is descriptive only."
+  ],
+  "bot_miss_sentinels": []
+}

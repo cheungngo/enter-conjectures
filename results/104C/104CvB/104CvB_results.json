@@ -1,0 +1,97 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvB",
+  "title": "Long COVID Fatigue & Cognitive Impairment Compartment-Quarantined Audit",
+  "track": "Track I \u2014 ME/CFS & Long COVID",
+  "timestamp_utc": "2026-12-21T17:08:43.209949+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M1",
+  "evidence_grade": "C",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_core.adjust_pvalues",
+    "compartment_quarantine"
+  ],
+  "datasets": [
+    {
+      "title": "Upregulation of olfactory receptors and neuronal-associated genes highlights complex immune and neuronal dysregulation in Long COVID patients ",
+      "platform": "GPL34284",
+      "gse": "GSE270045",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE270nnn/GSE270045/matrix/GSE270045_series_matrix.txt.gz",
+      "sha256": "c8c963ae95fa84961eeadacb939cc690330edebc64a965b4d26e2a98410eeeea",
+      "n_samples": 36,
+      "n_genes_mapped": 0
+    },
+    {
+      "title": "Blood\u2013brain barrier disruption and sustained systemic inflammation in individuals with long COVID-associated cognitive impairment",
+      "platform": "GPL24676",
+      "gse": "GSE251849",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE251nnn/GSE251849/matrix/GSE251849_series_matrix.txt.gz",
+      "sha256": "9070d860ac7b90c7ef013f1505d7c3ac6e1027af5eaf73c32b0b7c24b3a84632",
+      "n_samples": 23,
+      "n_genes_mapped": 0
+    }
+  ],
+  "primary_results": {
+    "whole_blood_GSE270045": {},
+    "pbmc_GSE251849": {
+      "compartment": "PBMC",
+      "n_samples_metadata": 23,
+      "suppl_files_found": [
+        "GSE251849_Counts.txt.gz"
+      ],
+      "n_long_covid": 16,
+      "n_recovered_ctrl": 7,
+      "M01_MitoTransl": {
+        "g": 0.6549235862713998,
+        "se": 0.463337455089446,
+        "t": 1.3429774358113282,
+        "p": 0.21150181084888328,
+        "n1": 16,
+        "n0": 7
+      },
+      "M06_Inflammation": {
+        "g": -0.8508530948216685,
+        "se": 0.4702076220508336,
+        "t": -1.585472180601187,
+        "p": 0.15220477023022466,
+        "n1": 16,
+        "n0": 7
+      },
+      "M19_NVU": {
+        "g": 0.6108815518811475,
+        "se": 0.46202778106425424,
+        "t": 1.7303356312171594,
+        "p": 0.09956398601794343,
+        "n1": 16,
+        "n0": 7
+      }
+    },
+    "compartment_quarantine_enforced": true,
+    "cross_compartment_meta_pooling": "PROHIBITED_BY_M3_QUARANTINE"
+  },
+  "secondary_results": {},
+  "limitations": [
+    "Single cohort per compartment (Whole Blood vs PBMC); descriptive comparison only, no cross-compartment meta-pooling."
+  ],
+  "bot_miss_sentinels": []
+}

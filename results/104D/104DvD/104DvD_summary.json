@@ -1,0 +1,48 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvD",
+  "title": "Post-Exertional Malaise and Molecular Recovery Dynamics (GSE128078)",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:23:56Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE128078",
+    "MitoCarta3.0_Pathways"
+  ],
+  "primary_metric": {
+    "n_samples": 99,
+    "n_mecfs_donors": 14,
+    "n_ctrl_donors": 11,
+    "MitoTransl_baseline_g": -0.039204051362871396,
+    "MitoTransl_DxTime_beta": 0.06914352091502975,
+    "MitoTransl_DxTime_p": 0.2559340209857173,
+    "MitoTransl_random_null_p": 0.001996007984031936,
+    "n_modules_fdr_lt_05_DxTime": 0
+  },
+  "bot_miss": [],
+  "notes": "Donor-clustered CR2 longitudinal model across Days 1, 2, 3, 7 post-CPET; rigorous negative-result verification."
+}

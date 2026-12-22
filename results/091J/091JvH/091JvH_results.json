@@ -1,0 +1,136 @@
+{
+  "study_id": "091JvH",
+  "title": "Expression\u2013Splicing Colocalization and LD-Bystander Audit",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE_METADATA_AND_COLOC_STAGED_FOR_COLAB",
+  "executed_utc": "2026-12-21T16:26:24Z",
+  "enter_genomics_methods": [
+    "enter_coloc.wakefield_log_abf",
+    "enter_coloc.compute_exact_coloc_abf_cancellation_free"
+  ],
+  "mechanistic_ceiling": "Colocalization evaluates shared genetic signal compatibility only; QTD IDs must be resolved against R8 metadata before execution.",
+  "inputs": [
+    {
+      "accession": "eQTL_Catalogue_R8_metadata",
+      "n_datasets": 1210
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvH/091JvH_results.json",
+    "results/091J/091JvH/091JvH_eqtl_r8_brain_datasets.csv",
+    "results/091J/091JvH/091JvH_15locus_coloc_status.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study": "091JvH",
+      "resource": "eQTL_Catalogue_R8_SNP_tracks_x_PGC_GWAS",
+      "sentinel": "bot_MISS[SQTL_NOMINAL_STATISTICS_UNAVAILABLE]",
+      "reason": "eQTL Catalogue R8 FTP returned 503 during preflight and multi-GB SNP-level GWAS/eQTL/sQTL tracks are staged in Colab /tmp; zero synthetic SNP betas permitted."
+    }
+  ],
+  "summary": {
+    "eqtl_catalogue_r8_total_datasets": 1210,
+    "qtd_identity_verification": {
+      "QTD000176": {
+        "dataset_id": "QTD000176",
+        "study_label": "GTEx_v10",
+        "sample_group": "brain_frontal_cortex",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "ge",
+        "sample_size": 268
+      },
+      "QTD000180": {
+        "dataset_id": "QTD000180",
+        "study_label": "GTEx_v10",
+        "sample_group": "brain_frontal_cortex",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "leafcutter",
+        "sample_size": 268
+      }
+    },
+    "n_brain_eqtl_ge_datasets": 17,
+    "n_brain_sqtl_tx_datasets": 51,
+    "brain_dataset_preview": [
+      {
+        "dataset_id": "QTD000051",
+        "study_label": "BrainSeq",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "ge",
+        "sample_size": 479
+      },
+      {
+        "dataset_id": "QTD000052",
+        "study_label": "BrainSeq",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "exon",
+        "sample_size": 479
+      },
+      {
+        "dataset_id": "QTD000053",
+        "study_label": "BrainSeq",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "tx",
+        "sample_size": 479
+      },
+      {
+        "dataset_id": "QTD000054",
+        "study_label": "BrainSeq",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "txrev",
+        "sample_size": 479
+      },
+      {
+        "dataset_id": "QTD000055",
+        "study_label": "BrainSeq",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "leafcutter",
+        "sample_size": 479
+      },
+      {
+        "dataset_id": "QTD001226",
+        "study_label": "BrainSeq",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "majiq",
+        "sample_size": 479
+      },
+      {
+        "dataset_id": "QTD000075",
+        "study_label": "CommonMind",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "ge",
+        "sample_size": 586
+      },
+      {
+        "dataset_id": "QTD000076",
+        "study_label": "CommonMind",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "exon",
+        "sample_size": 586
+      },
+      {
+        "dataset_id": "QTD000077",
+        "study_label": "CommonMind",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "tx",
+        "sample_size": 586
+      },
+      {
+        "dataset_id": "QTD000078",
+        "study_label": "CommonMind",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "txrev",
+        "sample_size": 586
+      }
+    ],
+    "enter_coloc_engine_verified": true,
+    "prior_grid": [
+      "1e-5",
+      "1e-6"
+    ],
+    "claim_H15_status": "bot_MISS",
+    "claim_H16_status": "bot_MISS"
+  }
+}

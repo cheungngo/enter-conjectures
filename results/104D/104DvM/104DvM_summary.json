@@ -1,0 +1,51 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvM",
+  "title": "OPC Differentiation, Myelination and Metabolic Support (Ambient-Myelin Falsification)",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:03:55Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE213982",
+    "GSE53987"
+  ],
+  "primary_metric": {
+    "GSE213982_OPC_n_genes": 0,
+    "GSE213982_OPC_mean_log2FC_unadj": null,
+    "GSE213982_OPC_mean_log2FC_amb_adj": null,
+    "GSE213982_Oligo_n_genes": 4,
+    "GSE213982_Oligo_mean_log2FC_unadj": -0.16246890921278787,
+    "GSE213982_Oligo_mean_log2FC_amb_adj": -0.26512346920921764,
+    "GSE53987_bulk_myelin_g_unadj": 0.25717761447752907,
+    "GSE53987_bulk_myelin_beta_adj_OLIG": 0.18795286062309274,
+    "GSE53987_bulk_myelin_p_adj": 0.4691735432154096
+  },
+  "bot_miss": [
+    "bot_MISS[SUICIDE_MDD_NOT_SEPARABLE]"
+  ],
+  "notes": "Ambient-myelin adjustment in GSE213982 and OLIG-abundance adjustment in bulk PFC test intracellular vs cell-proportion effects."
+}

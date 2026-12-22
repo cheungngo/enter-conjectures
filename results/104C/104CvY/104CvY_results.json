@@ -1,0 +1,97 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvY",
+  "title": "Comparative Genomics & Mammalian Longevity Conservation (AnAge Build 15 + Ensembl)",
+  "track": "Track VII \u2014 Comparative Longevity",
+  "timestamp_utc": "2026-12-21T17:16:33.634203+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M1",
+  "evidence_grade": "B",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "allometric_log_mass_ols",
+    "leave_one_order_out_sensitivity"
+  ],
+  "datasets": [
+    {
+      "source": "https://genomics.senescence.info/species/dataset.zip",
+      "sha256": "e3ddb66e32e973a79932859ba53013e8f60d957c6ec01c6eb573e3ea3018d630"
+    }
+  ],
+  "primary_results": {
+    "anage_build15_allometry": {
+      "total_species": 4645,
+      "mammals_total": 1349,
+      "mammals_with_mass_and_longevity": 1023,
+      "allometric_slope_log10_mass": 0.1595,
+      "allometric_r2": 0.4982,
+      "leave_one_order_out_slopes": {
+        "Rodentia": 0.1334,
+        "Carnivora": 0.1589,
+        "Primates": 0.1543,
+        "Artiodactyla": 0.1765,
+        "Chiroptera": 0.1944,
+        "Diprotodontia": 0.1609,
+        "Cetacea": 0.1558,
+        "Dasyuromorphia": 0.156
+      },
+      "human_max_longevity_yrs": 122.5
+    },
+    "ensembl_orthology_audit": {
+      "MRPS27": {
+        "total_orthologues": 206,
+        "one2one": 186,
+        "one2many": 20
+      },
+      "LARS2": {
+        "total_orthologues": 206,
+        "one2one": 186,
+        "one2many": 20
+      },
+      "SRL": {
+        "total_orthologues": 267,
+        "one2one": 127,
+        "one2many": 138
+      },
+      "ATP2A2": {
+        "total_orthologues": 174,
+        "one2one": 146,
+        "one2many": 6
+      },
+      "SLC1A2": {
+        "total_orthologues": 284,
+        "one2one": 129,
+        "one2many": 155
+      },
+      "SIRT3": {
+        "total_orthologues": 196,
+        "one2one": 180,
+        "one2many": 16
+      }
+    }
+  },
+  "secondary_results": {},
+  "limitations": [
+    "Apparent absences in unannotated genomes are excluded from genuine gene-loss claims per 108BvB."
+  ],
+  "bot_miss_sentinels": []
+}

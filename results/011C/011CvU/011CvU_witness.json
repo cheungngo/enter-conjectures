@@ -1,0 +1,54 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011C",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011CvU",
+  "title": "Direct CGR & Component Clinical Evidence Classification (E1-E7)",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-21T16:04:40.873504+00:00",
+  "python_version": "3.11.2",
+  "governance_flags": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "MANDATORY_LOGIN_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "PRIMARY_FDR": 0.05,
+    "BOOTSTRAP_ITERATIONS": 2000,
+    "PERMUTATION_ITERATIONS": 10000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false,
+    "SHA256_MANIFEST": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "ClinicalTrials.gov_API_v2",
+    "EuropePMC_REST_API"
+  ],
+  "enter_genomics_algorithms": [
+    "cgr_enter"
+  ],
+  "metrics": {
+    "n_interventions_audited": 8,
+    "cgr_combined_ctgov_trials": 0,
+    "total_component_asd_ctgov_trials": 47,
+    "total_europepmc_hits": 7344,
+    "cgr_evidence_tier": "E7_NO_DIRECT_CONTROLLED_CLINICAL_EVIDENCE"
+  },
+  "bot_misses": [
+    {
+      "study": "011CvU",
+      "sentinel": "bot_MISS[DIRECT_CGR_ASD_CONTROLLED_CLINICAL_EVIDENCE]",
+      "note": "0 registered ClinicalTrials.gov v2 studies for the combined Cheung Glutamatergic Regimen in ASD."
+    }
+  ],
+  "outputs": [
+    "011CvU/011CvU_clinical_evidence_classification.csv"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "study_id": "091LvL",
+  "title": "Sex, Brain Region and Prior Exposure Interaction Atlas",
+  "pillar": "IV_Context_Neuroimmune_Epigenomics",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:39:18Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED_PARTIAL_COLAB_STAGED",
+    "DATA_AVAILABILITY_STATUS": "SOFT_METADATA_LIVE_RAW_COLAB_STAGED",
+    "STATISTICAL_TEST_STATUS": "DESIGN_VERIFIED_PEAKS_DEFERRED",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H23": "bot_MISS",
+      "L-H24": "bot_MISS"
+    },
+    "REPLICATION_STATUS": "NOT_APPLICABLE_DEFERRED_TIER4"
+  },
+  "enter_genomics_methods": [
+    "formal_sex_by_exposure_interaction_rule"
+  ],
+  "mechanistic_ceiling": "A significant result in one sex and a nonsignificant result in the other does not establish a sex-by-treatment interaction.",
+  "inputs": [
+    {
+      "accession": "GSE281878"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvL/091LvL_results.json"
+  ],
+  "bot_miss_entries": [
+    {
+      "field": "GSE281878_RAW_bedGraphs_22_9GB",
+      "sentinel": "bot_MISS[MULTI_GB_ARCHIVE_STAGED_IN_COLAB]",
+      "reason": "GSE281878_RAW.tar (22.9 GB H3K27ac bedGraph archive) exceeds VM disk budget; exact 90-GSM sex x region x opioid factorial metadata verified in-VM and peak interaction modeling staged in Colab /tmp/091l_chromatin."
+    }
+  ],
+  "summary": {
+    "gse281878_n_gsm_verified": 90,
+    "sexes_detected": [],
+    "regions_detected": [
+      "Frontal Cortex",
+      "Nucleus Accumbens"
+    ],
+    "formal_interaction_rule": "Stratified significance in one sex is not evidence of a sex-by-exposure interaction."
+  }
+}

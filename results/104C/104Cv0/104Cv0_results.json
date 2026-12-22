@@ -1,0 +1,107 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104Cv0",
+  "title": "Public-Data Acquisition, Frozen Modules & Phenotype Integrity Preflight",
+  "track": "Track 0 \u2014 Governance & Preflight",
+  "timestamp_utc": "2026-12-21T17:06:17.575900+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M1",
+  "evidence_grade": "B",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_genomics.v0.10.0.governance_contract"
+  ],
+  "datasets": [
+    {
+      "resource_id": "MitoCarta3_xls",
+      "name": "Human MitoCarta 3.0 Inventory",
+      "url": "https://personal.broadinstitute.org/scalvo/MitoCarta3.0/Human.MitoCarta3.0.xls",
+      "acquired": true,
+      "status": "DOWNLOADED",
+      "size_bytes": 10179584,
+      "sha256": "e6ada0ae8dcd5447a5efb6f77c69a1c10b1ffa66521540a1e81b92c61e5505f2"
+    },
+    {
+      "resource_id": "MitoPathways3_gmx",
+      "name": "Human MitoPathways 3.0 GMX",
+      "url": "https://personal.broadinstitute.org/scalvo/MitoCarta3.0/Human.MitoPathways3.0.gmx",
+      "acquired": true,
+      "status": "DOWNLOADED",
+      "size_bytes": 100153,
+      "sha256": "fef0f6e4bc9231ec4a33fa02f6f1ae998e438735e5ece94e3efbdc7728b92dff"
+    },
+    {
+      "resource_id": "Reactome_GMT",
+      "name": "Reactome Pathways GMT",
+      "url": "https://reactome.org/download/current/ReactomePathways.gmt.zip",
+      "acquired": true,
+      "status": "DOWNLOADED",
+      "size_bytes": 303347,
+      "sha256": "417d34232f689fbfcd9c6f292eaf4acc6d4b3c94da1151652fbb33a4024f4c36"
+    },
+    {
+      "resource_id": "HPA_brain_tsv",
+      "name": "Human Protein Atlas Brain Region RNA",
+      "url": "https://www.proteinatlas.org/download/tsv/rna_brain_region_hpa.tsv.zip",
+      "acquired": true,
+      "status": "DOWNLOADED",
+      "size_bytes": 2096025,
+      "sha256": "a6cd5e1423085c56f673ee4771f5dbca9a0ef4ecb257d7efa3f06b7887b4340d"
+    },
+    {
+      "resource_id": "GTEx_v10_median",
+      "name": "GTEx v10 Median Tissue TPM",
+      "url": "https://storage.googleapis.com/adult-gtex/bulk-gex/v10/rna-seq/GTEx_Analysis_v10_RNASeQCv2.4.2_gene_median_tpm.gct.gz",
+      "acquired": true,
+      "status": "DOWNLOADED",
+      "size_bytes": 8846936,
+      "sha256": "b951fd32aae5cad48435026e07225860596a411a75efd0519e00f330b7a98294"
+    },
+    {
+      "resource_id": "NCBI_Homo_sapiens_gene_info",
+      "name": "NCBI Gene Info (Homo sapiens)",
+      "url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz",
+      "acquired": true,
+      "status": "DOWNLOADED",
+      "size_bytes": 5185955,
+      "sha256": "02f13f41a637d248e589d633f32c5348c82fb76d3ae7f617cc20e1549faa8099"
+    }
+  ],
+  "primary_results": {
+    "n_references_requested": 6,
+    "n_references_acquired": 6,
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "n_frozen_modules": 25,
+    "canonical_pairwise_overlaps": 2,
+    "disjoint_pairwise_overlaps": 0,
+    "mitocarta3_official_translation_n": 0,
+    "gtex_v10_genes": 59033,
+    "gtex_v10_tissues": 68,
+    "hpa_brain_rows": 221782
+  },
+  "secondary_results": {},
+  "limitations": [
+    "Multi-GB single-cell/spatial raw matrices are audited at metadata/summary level under VM 1.8 GB disk cap."
+  ],
+  "bot_miss_sentinels": []
+}

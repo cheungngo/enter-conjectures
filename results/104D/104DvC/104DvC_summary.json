@@ -1,0 +1,75 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvC",
+  "title": "Anhedonia, CRP and Monocyte Immunometabolism (GSE336230 \u2014 EXPLORATORY_SMALL_N)",
+  "status": "PARTIAL_EXPLORATORY_SMALL_N",
+  "timestamp_utc": "2026-12-21T17:23:56Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE336230"
+  ],
+  "primary_metric": {
+    "designation": "EXPLORATORY_SMALL_N",
+    "n_samples_geo": 9,
+    "n_paired_high_crp_infliximab": 3,
+    "descriptive_table_rows": 9,
+    "descriptive_table_cols": [
+      "Admera Health ID",
+      "Patient ID",
+      "Sample Number",
+      "Condition",
+      "Timepoint",
+      "Sex",
+      "Race",
+      "Ethicity_Hispanic",
+      "Age",
+      "CRP_Avg",
+      "BMI",
+      "hsCRP (mg/l)",
+      "TNF-alpha (pg/ml)",
+      "IL-1beta (pg/ml)",
+      "IL6 (pg/ml)",
+      "MCP1 (pg/ml)",
+      "IL6sr (pg/ml)",
+      "IL-1ra (pg/ml)",
+      "TNF RII (pg/ml)",
+      "hamd_total",
+      "IDS-SR",
+      "IDS_anhed",
+      "SHAPS-C",
+      "mfi_total",
+      "mfi_RM"
+    ],
+    "crp_column_present": true,
+    "anhedonia_column_present": true
+  },
+  "bot_miss": [
+    "bot_MISS[ARCHIVE_NOT_DOWNLOADED]",
+    "bot_MISS[INSUFFICIENT_PAIRED_DONORS]"
+  ],
+  "notes": "Mandatory EXPLORATORY_SMALL_N (3 paired high-CRP donors). Descriptive metadata XLSX audited live; 1.1 GB Seurat RDS typed bot_MISS[ARCHIVE_NOT_DOWNLOADED] due to container disk cap."
+}

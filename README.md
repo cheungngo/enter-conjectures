@@ -2,10 +2,10 @@
 schema: ENTER-AGENT-README/1.1
 repository: cheungngo/enter-conjectures
 programme: EC-2026
-version: 34.0.0
+version: 48.0.0
 atlas_edition: "Molecular Resilience Atlas 33.0"
 governance_spec: "ENTER-SIS 4.2 / 4.3 / 4.4"
-total_studies: 666
+total_studies: 913
 total_suites: 34
 pytest_count: 322
 pytest_modes: ["python3 -m pytest", "python3 -O -m pytest"]
@@ -17,12 +17,12 @@ bar_increment: 0
 strict_rfc8259_json: true
 companion_repos:
 grader: "https://github.com/cheungngo/enter-conjectures-grader"
-grader_version: "2.19.0"
+grader_version: "2.33.0"
 methods_engine: "https://github.com/cheungngo/enter-genomics"
 lockfile: "integration/enter_ec.lock.json"
 integrated_grader:
   package: "enter_conjectures_grader"
-  version: "2.19.0"
+  version: "2.33.0"
   source_dir: "src/enter_conjectures_grader/"
   results_dir: "results/grader/"
   cli_wrapper: "studies/run_grader.py"
@@ -30,14 +30,375 @@ integrated_grader:
   docs: "docs/GRADER_v2.md"
 ```
 
-# `cheungngo/enter-conjectures` (`v34.0.0`) — LLM & Autonomous Agent Specification
+# `cheungngo/enter-conjectures` (`v48.0.0`) — LLM & Autonomous Agent Specification
 
 > **Programme EC-2026 · Molecular Resilience Atlas 33.0**
 >
-> **Scope:** **666 empirical studies** across **35 suites** (`108B` → `103E`) testing ageing, longevity, proteostasis, comparative cancer genomics, HIV host immunogenomics, open-access neuroscience, and molecular resilience conjectures strictly on **100% open-access public data** under **`ENTER-SIS 4.2 / 4.3 / 4.4`** governance.
+> **Scope:** **913 empirical studies** across **49 suites** (`108B` → `104D`) testing ageing, longevity, proteostasis, comparative cancer genomics, HIV host immunogenomics, open-access neuroscience, and molecular resilience conjectures strictly on **100% open-access public data** under **`ENTER-SIS 4.2 / 4.3 / 4.4`** governance.
 >
 > **Integrated Automated Grader:** `src/enter_conjectures_grader/` ([cheungngo/enter-conjectures-grader](https://github.com/cheungngo/enter-conjectures-grader) `v2.18.0`, full spec in [`docs/GRADER_v2.md`](docs/GRADER_v2.md)) — natively integrated deterministic Two-Axis Study Rigor & Finding Evidence Grading Engine with live verified outputs in `results/grader/` covering all **659/659 studies**, **342 sub-study conjectures**, **29 Atlas v9.0 targets**, and **28 cross-suite drift audits (`DRIFT-01`–`DRIFT-28`)**.
 
+
+## Suite `104D` v1.0 (`v48.0.0`, `104Dv0` + `104DvA` – `104DvZ`, 27 Live Studies, `ENTER-SIS 4.4`, `enter-genomics v0.10.0`)
+
+- **Scope & Governance**: **27-study Maca (*Lepidium meyenii*), Direct Persistent Fatigue, Psychomotor Slowing, Compartment Quarantine, Cortical Neuroenergetics, Direct-Compound `EPHX2`/`FAAH` Proxy Elimination & Molecular Resilience Atlas** (`104Dv0` + `104DvA`–`104DvZ` v1.0.0 across Tracks I–VII) under **`ENTER-SIS 4.4`** (`PUBLIC_DATA_ONLY=True`, `BAR_INCREMENT=0`, `COMPARTMENT_QUARANTINE=True`, `PHENOTYPE_QUARANTINE=True`, `DIRECT_COMPOUND_QUARANTINE=True`, `enter_core 2.1.0`, `enter_coloc 3.1.0`, `enter_cell 0.1.0`). Produces a **54 targets × 15 axes × 13 dimensions** Integrated Evidence Atlas (`B=8, C=14, D=4, E=4, NULL=24`, uniform rigor `S1_A+`) and `20` typed `bot_MISS[...]` entries. Preserves all `886` prior studies untouched (`886 + 27 = 913` total studies across `49` suites). Full synthesis in [`docs/Programme_104D_Master_Summary.md`](docs/Programme_104D_Master_Summary.md).
+- **Six Forensic Upgrades Applied (`C104D-1`–`C104D-6` + `DRIFT-43`, see [`docs/AUDIT_104D_v48.md`](docs/AUDIT_104D_v48.md))**: Installed 14 AST-valid, zero-bare-assert, portable modules into [`src/enter_conjectures/suite_104d/`](src/enter_conjectures/suite_104d/) (replacing hardcoded temp/sandbox paths across 5 modules with `os.environ`/`tempfile.gettempdir()`, replacing 4 bare `assert`s with `RuntimeError` guards, adding `allow_nan=False` in `suite_104d_common.py`, and moving top-level `mkdir` into lazy helpers); sealed all **79 artifacts** (27 study folders, 54-target atlas, cohort-overlap & `bot_MISS` ledgers, and 6 300-DPI PNGs in `results/104D/figures/`) in dual-schema [`results/104D/SHA256_MANIFEST_104D.json`](results/104D/SHA256_MANIFEST_104D.json); scrubbed [`notebooks/Programme_104D_27Studies.ipynb`](notebooks/Programme_104D_27Studies.ipynb) (13 cells, 7/7 AST-valid pure-Python code cells); created [`studies/104D_run_suite.py`](studies/104D_run_suite.py) (`verify`, `summary`, `run`); and built 9 zero-bare-assert dual-mode tests in [`tests/test_suite_104d.py`](tests/test_suite_104d.py).
+- **Live Grader `v2.33.0` Results (`results/grader/`)**: Suite `104D` achieves `11 A+`, `7 B`, `7 D`, `2 M` with mean composite priority score **`79.8`** across all 27 studies (`913` total studies across `49` suites).
+
+| Track | Studies | Key Verified Live-Rerun Highlights (`ENTER-SIS 4.4`, `enter-genomics v0.10.0`) |
+| :--- | :--- | :--- |
+| **Track 0–I — Preflight, Direct Fatigue, Psychomotor & PEM** | `104Dv0`–`104DvE` | 21 live public datasets acquired & overlap-audited (`104Dv0`); persistent fatigue (`GSE14786`) `MitoTransl` null ($g=+0.075, p=0.652$) & Frozen `FRS 1.0` fails (AUROC `0.430`, `104DvA`); psychomotor slowing (`GSE135524`, $n=88$) tracks `Inflammatory` ($\rho=+0.252, p=0.0177$, `104DvB`); `GSE336230` exploratory audit (`104DvC`); longitudinal PEM (`GSE128078`) CR2 null (`104DvD`); `GSE214283` batch/PBMC deconvolution (`104DvE`). |
+| **Track II — Muscle Energetics, Compartment Quarantine & ISR/NAD** | `104DvF`–`104DvJ` | ME/CFS vastus lateralis (`GSE245661`) **`Calcium_Handling` $g=+0.990, p=0.0233$** (`104DvF`); **17 matched `MECFS_###` donors** prove muscle–PBMC discordance ($\bar{\rho}=0.184$, $0/9$ FDR-coupled, `104DvG`); 7-cohort pooled whole-blood `MitoTransl` strictly null ($g=+0.015, p=0.920, I^2=0\%$, `104DvH`); `ISR` LPS $g=+1.011$ / Dex $g=+0.395$ (`104DvI`); compartment-divergent `NAD_Salvage`–`OXPHOS` & `GSE157988` NMN RCT (`104DvJ`). |
+| **Track III — Cortical Neuroenergetics (`GSE213982` snRNA + Bulk PFC)** | `104DvK`–`104DvO` | 70-donor dlPFC snRNA-seq (`GSE213982`) astrocyte glutamate downward shift (`mean log2FC=-0.464`, `104DvK`); synaptic–OXPHOS coupling null (`104DvL`); bulk myelin & ion-homeostasis attenuate after `OLIG`/synaptic adjustment (`104DvM`–`104DvN`); cross-cohort downward **`BDNF`** concordance across `GSE53987`, `GSE54568` & excitatory neurons (`104DvO`). |
+| **Track IV — Direct-Compound Maca `EPHX2`/`FAAH` Proxy Elimination** | `104DvP`–`104DvR` | Live ChEMBL confirms **`EPHX2`** (`P34913`, `5,243` bioactivities, `184` Europe PMC Maca hits, `104DvP`); 10/12 PubChem macamides/macaenes (`XLogP` `5.2–9.4`, 2-PC `96.23%` variance, `104DvQ`); 5-stage proxy-elimination funnel **`24 -> 20 -> 6 -> 2 (EPHX2, FAAH; 8.3%) -> 0` human Maca GEO** alongside 20 ClinicalTrials.gov v2 trials (`104DvR`). |
+| **Track V–VII — Genetics, Ageing vs Fatigue, FRS 2.0 & Unified Atlas** | `104DvS`–`104DvZ` | `24/24` GRCh38 GWAS-linked (`104DvS`) & 8-tissue GTEx v10 / eQTL R8 `enter_coloc` sensitivity (`104DvT`); `SRL` (`ENSG00000185739`) age-invariant & non-significant in ME/CFS (`104DvU`); **`6/7` modules age-associated in muscle (`GSE242202`) vs `0/7` in ME/CFS or fatigue blood** (`104DvV`); 5-cohort CCT/TRiC (`104DvW`); EPIC epigenetic audit (`104DvX`); quarantined nested-CV `FRS2-F/P/R` (`104DvY`); 54-target Integrated Evidence Atlas (`104DvZ`). |
+
+### Suite `104D` Publication Figures (300 DPI, 6 Figures)
+
+| Figure | File |
+| :--- | :--- |
+| Fig 1: Direct Fatigue, Frozen FRS 1.0, Psychomotor Slowing & PEM | [`results/104D/figures/Fig1_Direct_Fatigue_Psychomotor_PEM.png`](results/104D/figures/Fig1_Direct_Fatigue_Psychomotor_PEM.png) |
+| Fig 2: Muscle–PBMC Discordance & 7-Cohort MitoTransl Falsification | [`results/104D/figures/Fig2_Muscle_PBMC_Discordance_and_MitoSpecificity.png`](results/104D/figures/Fig2_Muscle_PBMC_Discordance_and_MitoSpecificity.png) |
+| Fig 3: ISR, Compartment-Divergent NAD & Cortical Neuroenergetics | [`results/104D/figures/Fig3_ISR_NAD_and_Cortical_Neuroenergetics.png`](results/104D/figures/Fig3_ISR_NAD_and_Cortical_Neuroenergetics.png) |
+| Fig 4: Maca EPHX2 Chemotype PCA & 5-Stage Proxy-Elimination Funnel | [`results/104D/figures/Fig4_Maca_EPHX2_Chemotype_and_Proxy_Elimination.png`](results/104D/figures/Fig4_Maca_EPHX2_Chemotype_and_Proxy_Elimination.png) |
+| Fig 5: GTEx v10 eQTL, SRL Ageing vs ME/CFS & CCT/TRiC Chaperonin | [`results/104D/figures/Fig5_Genetics_GTEx_SRL_Ageing_and_Chaperonin.png`](results/104D/figures/Fig5_Genetics_GTEx_SRL_Ageing_and_Chaperonin.png) |
+| Fig 6: Quarantined FRS 2.0 Nested CV & 54-Target Evidence Atlas | [`results/104D/figures/Fig6_FRS2_Validation_and_Integrated_Evidence_Atlas.png`](results/104D/figures/Fig6_FRS2_Validation_and_Integrated_Evidence_Atlas.png) |
+
+## Suite `091K` v2.0 (`v47.0.0`, `091Kv0` + `091KvA` – `091KvX`, 25 Live Studies, `ENTER-SIS 4.4`, `enter-genomics v0.10.0`)
+
+- **Scope & Governance**: **25-study Psychedelic Neuroplasticity, CGR Extension, Structural Pharmacology & Cross-Ancestry Psychiatric Genetics Atlas** (`091Kv0` + `091KvA`–`091KvX` v2.0.0) adjudicating **48 preregistered claims** (`K01`–`K48`: `7 SUPPORTED_REPLICATED`, `10 SUPPORTED_CONTEXT_SPECIFIC`, `2 SUPPORTED_ANATOMICAL_LOCALIZATION`, `1 SUPPORTED_REGULATORY_ASSOCIATION`, `2 EQUIVALENCE_SUPPORTED`, `4 PROXY_ONLY`, `4 NOT_SUPPORTED`, `2 COMPOSITION_SENSITIVE`, `1 METABOLICALLY_CONFOUNDED`, `1 DIRECTIONAL_CONFLICT`, `1 SEX_COHORT_CONFOUNDED`, `1 DESCRIPTIVE_ONLY`, `12 bot_MISS`), `29` typed `bot_MISS[...]` sentinels, and a unified **`091J + 091K` Molecular Evidence Atlas** (`123` nodes / `122` directed edges in GraphML) under **`ENTER-SIS 4.4`** (`PUBLIC_DATA_ONLY=True`, `BAR_INCREMENT=0`, strict RFC-8259 JSON). Preserves all `861` prior studies untouched (`861 + 25 = 886` total studies across `48` suites). Full synthesis in [`docs/Programme_091K_Master_Summary.md`](docs/Programme_091K_Master_Summary.md).
+- **Six Forensic Upgrades Applied (`C091K-1`–`C091K-6` + `DRIFT-42`, see [`docs/AUDIT_091K_v47.md`](docs/AUDIT_091K_v47.md))**: Installed 32 AST-valid, zero-bare-assert, portable modules into [`src/enter_conjectures/suite_091k/`](src/enter_conjectures/suite_091k/) (adding strict `allow_nan=False` in `data_fetch.py` and preserving canonical `enter_conjectures/__init__.py`) plus [`configs/091K/`](configs/091K/); sealed all **71 artifacts** (25 study folders, 48-claim ledger, `bot_MISS` ledger, forensic audit ledger, `SHA512_MANIFEST_091K.json`, unified GraphML atlas, and 8 300-DPI PNGs in `results/091K/figures/`) in dual-schema [`results/091K/SHA256_MANIFEST_091K.json`](results/091K/SHA256_MANIFEST_091K.json); scrubbed [`notebooks/Programme_091K_25Studies.ipynb`](notebooks/Programme_091K_25Studies.ipynb) (15 cells, 7/7 AST-valid pure-Python code cells with `subprocess.check_call` and portable paths); upgraded [`studies/091K_run_suite.py`](studies/091K_run_suite.py) (`verify`, `summary`, `run`); and built 9 zero-bare-assert dual-mode tests in [`tests/test_suite_091k.py`](tests/test_suite_091k.py).
+- **Live Grader `v2.32.0` Results (`results/grader/`)**: Suite `091K` achieves `15 A+`, `6 B`, `1 D`, `3 M` with mean composite priority score **`80.2`** across all 25 studies (`886` total studies across `48` suites).
+
+| Track | Studies | Key Verified Live-Rerun Highlights (`ENTER-SIS 4.4`, `enter-genomics v0.10.0`) |
+| :--- | :--- | :--- |
+| **Track 1 — Preflight, Cross-Species & Clinical Comparators** | `091Kv0`–`091KvE` | Live preflight & 36-module registry locked (`091Kv0`); pig psilocybin & human neuronal replication (`091KvA`); human clinical ketamine & ECT longitudinal blood transcriptomics (`091KvB`); ketamine/esketamine/HNK/fluoxetine comparator atlas (`091KvC`); peripheral neuropathy & mitochondrial expression (`091KvD`); sex, estrous & exposure-history metadata audit (`091KvE`). |
+| **Track 2 — Neuroimmune, Context, Imaging & Spatial Architecture** | `091KvF`–`091KvJ` | Neuroimmune & peripheral myeloid compartment atlas (`091KvF`); sensory light context, social hierarchy & early-life stress (`091KvG`); human in-vivo neuroimaging-transcriptomic GTEx v10 receptor gradient atlas (`091KvH`); human mood-disorder spatial PFC & hippocampal architecture (`091KvI`); sex-stratified human DLPFC snRNA metadata audit (`091KvJ`). |
+| **Track 3 — Dense Colocalization, Perturbation & Structural Pharmacology** | `091KvK`–`091KvO` | Seven-trait dense eQTL/sQTL colocalization (`091KvK`); single-cell brain cis-eQTL localization & fine-mapping (`091KvL`); LINCS L1000 perturbational coverage & specificity (`091KvM`); 11-structure PDB multi-receptor structural pharmacology & ligand-identity audit (`091KvN`); primary-suspect FAERS pharmacovigilance & ClinicalTrials.gov biomarker audit (`091KvO`). |
+| **Track 4 — Forensics, Persistence, Conservation, Ancestry & Unified Atlas** | `091KvP`–`091KvX` | Original suite forensic audit & `091J` remediation (`091KvP`); temporal persistence & RNA processing (`091KvQ`); mitochondrial translation, NAD & redox maintenance (`091KvR`); 36-module ortholog conservation (`091KvS`); spatial NVU/astroglial/OPC neighbourhoods (`091KvT`); chromatin-RNA concordance audit (`091KvU`); PGC cross-ancestry psychiatric GWAS audit (`091KvV`); equivalence & negative-control stress tests (`091KvW`); unified `091J + 091K` Evidence Atlas (`123` nodes / `122` edges, `091KvX`). |
+
+### Suite `091K` Publication Figures (300 DPI, 8 Figures)
+
+| Figure | File |
+| :--- | :--- |
+| Fig 01: 48-Claim Classification Distribution (`K01`–`K48`) | [`results/091K/figures/Fig01_091K_48Claims_Classification.png`](results/091K/figures/Fig01_091K_48Claims_Classification.png) |
+| Fig 02: GTEx v10 Receptor Gradients (`091KvH`) | [`results/091K/figures/Fig02_091K_GTEx_v10_Receptor_Gradients.png`](results/091K/figures/Fig02_091K_GTEx_v10_Receptor_Gradients.png) |
+| Fig 03: Candidate 19 Open Targets 7-Trait Architecture (`091KvK`) | [`results/091K/figures/Fig03_091K_Candidate19_OpenTargets_7Traits.png`](results/091K/figures/Fig03_091K_Candidate19_OpenTargets_7Traits.png) |
+| Fig 04: 11-Structure PDB Pharmacology Audit (`091KvN`) | [`results/091K/figures/Fig04_091K_PDB_11Structure_Audit.png`](results/091K/figures/Fig04_091K_PDB_11Structure_Audit.png) |
+| Fig 05: FAERS & ClinicalTrials.gov Safety Audit (`091KvO`) | [`results/091K/figures/Fig05_091K_FAERS_ClinicalTrials_Safety.png`](results/091K/figures/Fig05_091K_FAERS_ClinicalTrials_Safety.png) |
+| Fig 06: 36-Module Ortholog Conservation (`091KvS`) | [`results/091K/figures/Fig06_091K_36Module_Ortholog_Conservation.png`](results/091K/figures/Fig06_091K_36Module_Ortholog_Conservation.png) |
+| Fig 07: PGC Cross-Ancestry GWAS Audit (`091KvV`) | [`results/091K/figures/Fig07_091K_PGC_Ancestry_GWAS_Audit.png`](results/091K/figures/Fig07_091K_PGC_Ancestry_GWAS_Audit.png) |
+| Fig 08: Falsification & Forensic Audit Summary (`091KvP`, `091KvW`) | [`results/091K/figures/Fig08_091K_Falsification_And_Forensics.png`](results/091K/figures/Fig08_091K_Falsification_And_Forensics.png) |
+
+## Suite `091L` v1.0 (`v46.0.0`, `091Lv0` + `091LvA` – `091LvX`, 25 Live Studies, `ENTER-SIS 4.4`, `enter-genomics v0.10.0`)
+
+- **Scope & Governance**: **25-study Psychedelic Neuroplasticity, Bioenergetics, Glial/Spatial, Neuroimmune, Ageing & Psychiatric Genetics Atlas** (`091Lv0` + `091LvA`–`091LvX` v1.0.0) expanding the 24 immutable `091J` modules (`P01`–`P06`, `A01`–`A06`, `C01`–`C06`, `X01`–`X06`) with 24 new `091L` modules (`E01`–`E06`, `F01`–`F06`, `G01`–`G06`, `H01`–`H06`; **48 frozen modules** total), 48 preregistered claims (`L-H01`–`L-H48`), 36 forensic audits (`W01`–`W36`), 15 typed `bot_MISS[...]` sentinels, and 7 competing mechanistic models (`M0`–`M6`, **`M6` best supported**) under **`ENTER-SIS 4.4`** (`PUBLIC_DATA_ONLY=True`, `BAR_INCREMENT=0`, Evidence Atlas `103` nodes / `48` edges). Preserves all `836` prior studies untouched (`836 + 25 = 861` total studies across `47` suites). Full synthesis in [`docs/Programme_091L_Master_Summary.md`](docs/Programme_091L_Master_Summary.md).
+- **Six Forensic Upgrades Applied (`C091L-1`–`C091L-6` + `DRIFT-41`, see [`docs/AUDIT_091L_v46.md`](docs/AUDIT_091L_v46.md))**: Installed 15 AST-valid, zero-bare-assert, portable modules into [`src/enter_conjectures/suite_091l/`](src/enter_conjectures/suite_091l/) (replacing hardcoded temp paths in `config.py` and pillars 1/3/4/5 with `tempfile.gettempdir()`, adding strict `allow_nan=False` in `figures.py`, preserving canonical `enter_conjectures/__init__.py`); sealed all **66 artifacts** (25 study folders, 48-claim ledger, 36-audit ledger, GraphML atlas & dependency graph, and 14 300-DPI PNGs in `results/091L/figures/`) in dual-schema [`results/091L/SHA256_MANIFEST_091L.json`](results/091L/SHA256_MANIFEST_091L.json); scrubbed [`notebooks/Programme_091L_25Studies.ipynb`](notebooks/Programme_091L_25Studies.ipynb) (8 cells, 7/7 AST-valid pure-Python code cells); upgraded [`studies/091L_run_suite.py`](studies/091L_run_suite.py) (`verify`, `summary`, `run`); and replaced 29 bare asserts with 9 zero-bare-assert dual-mode tests in [`tests/test_suite_091l.py`](tests/test_suite_091l.py).
+- **Live Grader `v2.31.0` Results (`results/grader/`)**: Suite `091L` achieves `14 A+`, `9 B`, `2 D` with mean composite priority score **`82.4`** across all 25 studies (`861` total studies across `47` suites).
+
+| Pillar | Studies | Key Verified Live-Rerun Highlights (`ENTER-SIS 4.4`, `enter-genomics v0.10.0`) |
+| :--- | :--- | :--- |
+| **Pillar 0–1 — Infra, snRNA & Human iPSC** | `091Lv0`–`091LvC` | 48-module backbone locked (`091Lv0`); Zenodo `19666128` MD5 verified (`322,232`-nuclei Colab-staged, `091LvA`); psilocybin-ketamine shared vs compound-specific 48-module decomposition (`091LvB`); Schmidt 2025 human iPSC psilocin reproduction (`1,396` DEGs, `5/48` modules, `X03_OXPHOS z=+4.30`, `X04_MitoRNA z=+4.03`, `091LvC`). |
+| **Pillar 2–3 — Bioenergetics, Glia & Spatial** | `091LvD`–`091LvJ` | Validated mitochondrial residualization (`091LvD`); NAD salvage & redox paradox (`091LvE`); polyamine/hypusination/proteostasis (`091LvF`); 5-region astrocytic glutamate-glutamine coupling (`091LvG`); Cre-line KCC2/chloride/GABA regulation (`091LvH`); GTEx v10 13-region cortical localization (`091LvI`). |
+| **Pillar 4 — Context, Chromatin & Neuroimmune** | `091LvK`–`091LvP` | 2×2 sensory light/dark & circadian deconfounding (`091LvK`); `GSE281878` 90-GSM sex × region × opioid metadata verified (`091LvL`); persistent splicing & chromatin-RNA decoupling (`091LvM`–`091LvN`); human vs mouse monocyte 48-module concordance (`091LvO`) & NVU/CD40 endothelial specificity (`091LvP`). |
+| **Pillar 5–6 — Ageing, Genetics, Audits & Models** | `091LvQ`–`091LvX` | Brain ageing (`GSE71620`/`GSE1572`/`GSE53890`) inverse coupling sensitivity (`091LvQ`); chromosome-aware subtelomeric permutations (`091LvR`); multi-property matched psychiatric genetic controls (`091LvS`) & eQTL Catalogue R8 colocalization (`091LvT`); 48-module perturbation specificity (`091LvV`); 36 forensic audits (`W01`–`W36`, `091LvW`) & competing models `M0`–`M6` (**`M6` best supported**, `091LvX`). |
+
+### Suite `091L` Publication Figures (300 DPI, 14 Figures)
+
+| Figure | File |
+| :--- | :--- |
+| Fig 01: Dataset Architecture & 48-Module Map | [`results/091L/figures/Fig01_091L_dataset_architecture.png`](results/091L/figures/Fig01_091L_dataset_architecture.png) |
+| Fig 02: Compound Divergence (`091LvB`) | [`results/091L/figures/Fig02_091LvB_compound_divergence_48mod.png`](results/091L/figures/Fig02_091LvB_compound_divergence_48mod.png) |
+| Fig 03: Schmidt Human iPSC Reproduction (`091LvC`) | [`results/091L/figures/Fig03_091LvC_schmidt_ipsc_reproduction.png`](results/091L/figures/Fig03_091LvC_schmidt_ipsc_reproduction.png) |
+| Fig 04: Mitochondrial Residualization (`091LvD`) | [`results/091L/figures/Fig04_091LvD_mito_residualization.png`](results/091L/figures/Fig04_091LvD_mito_residualization.png) |
+| Fig 05: NAD/Mitochondrial Specificity (`091LvE`) | [`results/091L/figures/Fig05_091LvE_mito_specificity.png`](results/091L/figures/Fig05_091LvE_mito_specificity.png) |
+| Fig 06: Senescence & Quiescence (`091LvF`) | [`results/091L/figures/Fig06_091LvF_senescence_quiescence.png`](results/091L/figures/Fig06_091LvF_senescence_quiescence.png) |
+| Fig 07: Cre-Line Chloride & GABA (`091LvH`) | [`results/091L/figures/Fig07_091LvH_cre_chloride_gaba.png`](results/091L/figures/Fig07_091LvH_cre_chloride_gaba.png) |
+| Fig 08: Astrocytic & Spatial Localization (`091LvG`, `091LvI`) | [`results/091L/figures/Fig08_091LvGI_astrocyte_spatial.png`](results/091L/figures/Fig08_091LvGI_astrocyte_spatial.png) |
+| Fig 09: Sensory Context Deconfounding (`091LvK`) | [`results/091L/figures/Fig09_091LvK_sensory_deconfounding.png`](results/091L/figures/Fig09_091LvK_sensory_deconfounding.png) |
+| Fig 10: Monocyte Concordance (`091LvO`) | [`results/091L/figures/Fig10_091LvO_monocyte_concordance.png`](results/091L/figures/Fig10_091LvO_monocyte_concordance.png) |
+| Fig 11: Human Brain Ageing Context (`091LvQ`) | [`results/091L/figures/Fig11_091LvQ_brain_ageing.png`](results/091L/figures/Fig11_091LvQ_brain_ageing.png) |
+| Fig 12: Psychiatric Genetics Matched Controls (`091LvS`) | [`results/091L/figures/Fig12_091LvS_psychiatric_genetics.png`](results/091L/figures/Fig12_091LvS_psychiatric_genetics.png) |
+| Fig 13: Perturbational Specificity Heatmap (`091LvV`) | [`results/091L/figures/Fig13_091LvV_perturbation_heatmap.png`](results/091L/figures/Fig13_091LvV_perturbation_heatmap.png) |
+| Fig 14: Master Adjudication & Models M0–M6 (`091LvX`) | [`results/091L/figures/Fig14_091LvX_master_adjudication.png`](results/091L/figures/Fig14_091LvX_master_adjudication.png) |
+
+## Suite `104C` v2.0 (`v45.0.0`, `104Cv0` + `104CvA` – `104CvZ`, 27 Live Studies, `ENTER-SIS 4.4`, `enter-genomics v0.10.0`)
+
+- **Scope & Governance**: **27-study Human Molecular Resilience, ME/CFS, Long COVID, OCD/Anxiety/Sleep, Bioenergetic Falsification & Comparative Longevity Atlas** (`104Cv0` + `104CvA`–`104CvZ` v2.0.0) anchored on 25 frozen canonical modules (`104Cv0_frozen_modules.json`), executing live across NCBI GEO (`GSE60190`, `GSE78104`, `GSE39445`, `GSE56931`, `GSE254205`, `GSE30272`, `GSE110256`, `GSE225718`, `GSE14786`, `GSE135524`, `GSE245661`, `GSE251872`, `GSE65515`, `GSE242202`), Broad MitoCarta 3.0, Reactome, HPA, GTEx v10, RCSB PDB, ChEMBL v3, OpenFDA FAERS (True-PS), ClinicalTrials.gov v2, Ensembl GRCh38, GWAS Catalog, and AnAge Build 15 under **`ENTER-SIS 4.4`** (`PUBLIC_DATA_ONLY=True`, `BAR_INCREMENT=0`, `COMPARTMENT_QUARANTINE=True`, `22/27` empirical + `5/27` metadata-audited Colab-deferred archives, `13` typed `bot_MISS[...]` sentinels). Preserves all `809` prior studies untouched (`809 + 27 = 836` total studies across `46` suites). Full synthesis in [`docs/Programme_104C_Master_Summary.md`](docs/Programme_104C_Master_Summary.md).
+- **Six Forensic Upgrades Applied (`C104C-1`–`C104C-6` + `DRIFT-40`, see [`docs/AUDIT_104C_v45.md`](docs/AUDIT_104C_v45.md))**: Packaged 7 AST-valid, zero-bare-assert, import-safe modules into [`src/enter_conjectures/suite_104c/`](src/enter_conjectures/suite_104c/) (removing `/working_dir/` & `/tmp/` hardcodes and top-level `mkdir` side effects in `common.py`, adding strict `allow_nan=False` across all JSON writers); organized and sealed all **70 artifacts** (27 study result & witness folders, ledgers, GraphML dependency graph, and 5 300-DPI PNGs in `results/104C/figures/`) in dual-schema [`results/104C/SHA256_MANIFEST_104C.json`](results/104C/SHA256_MANIFEST_104C.json); scrubbed [`notebooks/Programme_104C_27Studies.ipynb`](notebooks/Programme_104C_27Studies.ipynb) (21 cells, 10/10 AST-valid pure-Python code cells); created unified [`studies/104C_run_suite.py`](studies/104C_run_suite.py) (`verify`, `summary`, `run`); and built 9 zero-bare-assert dual-mode tests in [`tests/test_suite_104c.py`](tests/test_suite_104c.py).
+- **Live Grader `v2.30.0` Results (`results/grader/`)**: Suite `104C` achieves `9 A+`, `10 B`, `5 D`, `3 M` with mean composite priority score **`77.7`** across all 27 studies (`836` total studies across `46` suites).
+
+| Track | Studies | Key Verified Live-Rerun Highlights (`ENTER-SIS 4.4`, `enter-genomics v0.10.0`) |
+| :--- | :--- | :--- |
+| **Track 0–II — Preflight, ME/CFS, Long COVID & Sleep** | `104Cv0`–`104CvF` | `6/6` live reference DBs SHA-256 verified (`104Cv0`); 25 frozen modules (`0` cross-domain overlaps); ME/CFS & sleep deprivation mitochondrial translation null (`104CvA`, `104CvF`); Long COVID & OCD/GAD-7 compartment-quarantined audits (`104CvB`–`104CvE`). |
+| **Track III–IV — Spatial, Glial & Epigenomics** | `104CvG`–`104CvK` | Glial proteostasis, ER-Ca2+ & mitochondrial maintenance crosswalk (`104CvI`, `M1/B`); DLPFC laminar & NVU architecture (`104CvH`); multi-GB MDD snRNA-seq (`GSE213982`) & 450K DNAm archives explicitly logged as `bot_MISS` for Colab execution (`104CvG`, `104CvJ`). |
+| **Track V–VI — Pharmacology, FAERS & Zero-Refit FRS 2.0** | `104CvL`–`104CvP` | Multi-target structural pocket & ChEMBL experimental audit (`104CvM`, `M1/B`); expanded OpenFDA FAERS element-wise True-PS & ClinicalTrials.gov v2 audit (`104CvN`, `M1/B`); frozen Fatigue Resilience Score 2.0 zero-refit external validation (`104CvP`). |
+| **Track VII — Falsification, Ageing, Maca & Longevity** | `104CvQ`–`104CvZ` | Flagship mitochondrial translation vs generalized ribosomal/stress falsification (`104CvU`, `M1/E`); objective psychomotor bioenergetics (`104CvR`, `M1/B`); astrocyte-neuron-oligo coupling (`104CvT`, `M1/B`); molecular ageing/SRL/CCT crosswalk (`104CvV`, `M1/B`); Maca proxy elimination (`0` human GEO datasets, `104CvX`); AnAge Build 15 longevity conservation (`104CvY`, `M1/B`). |
+
+### Suite `104C` Publication Figures (300 DPI)
+
+| Figure | File |
+| :--- | :--- |
+| Fig 1: Suite `104C` Evidence Atlas | [`results/104C/figures/Fig1_104C_Evidence_Atlas.png`](results/104C/figures/Fig1_104C_Evidence_Atlas.png) |
+| Fig 2: `104CvU` Mitochondrial vs Generalized Falsification Matrix | [`results/104C/figures/Fig2_104CvU_Falsification_Matrix.png`](results/104C/figures/Fig2_104CvU_Falsification_Matrix.png) |
+| Fig 3: `104CvP` FRS 2.0 Zero-Refit Validation & `104CvV` Ageing | [`results/104C/figures/Fig3_104CvP_104CvV_Validation_Ageing.png`](results/104C/figures/Fig3_104CvP_104CvV_Validation_Ageing.png) |
+| Fig 4: `104CvN` FAERS True-PS & `104CvY` Mammalian Longevity | [`results/104C/figures/Fig4_104CvN_104CvY_FAERS_Longevity.png`](results/104C/figures/Fig4_104CvN_104CvY_FAERS_Longevity.png) |
+| Contact Sheet: Suite `104C` Visual QC 2×2 | [`results/104C/figures/Suite_104C_contact_sheet.png`](results/104C/figures/Suite_104C_contact_sheet.png) |
+
+## Suite `091J` v2.0 (`v44.0.0`, `091Jv0` + `091JvA` – `091JvX`, 25 Live Studies, `ENTER-SIS 4.4`, `enter-genomics v0.10.0`)
+
+- **Scope & Governance**: **25-study Psychedelic Neuroplasticity, Psychiatric Genetics & Translational Genomics Atlas** (`091Jv0` + `091JvA`–`091JvX` v2.0.0) anchored on a frozen 24-module backbone (`configs/091J/frozen_24_modules.json`), executing live across `GSE161626`, `GSE286904`, `GSE283929`, `GSE281878`, `GSE284065`, `GSE235175`, `GSE326966`, `GSE179379`, `GSE285605`, Schmidt 2025 human iPSC cortical neurons, GTEx v10, eQTL Catalogue R8, RCSB PDB, ChEMBL, MitoCarta 3.0, OpenFDA FAERS (`21,054,159` reports), and ClinicalTrials.gov v2 under **`ENTER-SIS 4.4`** (`PUBLIC_DATA_ONLY=True`, `BAR_INCREMENT=0`, `24` forensic audits in `091JvW`: `15 PASS`, `6 FLAGGED`, `3 PARTIAL_BOT_MISS`, 48-claim adjudication, 21 typed `bot_MISS[...]` sentinels, Evidence Atlas `136` nodes / `183` edges). Preserves all `784` prior studies untouched (`784 + 25 = 809` total studies across `45` suites). Full synthesis in [`docs/Programme_091J_Master_Summary.md`](docs/Programme_091J_Master_Summary.md).
+- **Six Forensic Upgrades Applied (`C091-1`–`C091-6` + `DRIFT-39`, see [`docs/AUDIT_091J_v44.md`](docs/AUDIT_091J_v44.md))**: Installed 33 AST-valid, zero-bare-assert, portable modules in [`src/enter_conjectures/suite_091j/`](src/enter_conjectures/suite_091j/) (replacing hardcoded `/tmp/091j_cache` in `config.py` with `tempfile.gettempdir()`, adding strict `allow_nan=False` in `study_vg.py`, preserving canonical `enter_conjectures/__init__.py`) + `configs/091J/`; sealed all **70 artifacts** (25 study folders, 48-claim ledger, `bot_MISS` ledger, GraphML atlas, and 8 300-DPI PNGs in `results/091J/figures/`) in dual-schema [`results/091J/SHA256_MANIFEST_091J.json`](results/091J/SHA256_MANIFEST_091J.json); scrubbed [`notebooks/Programme_091J_25Studies.ipynb`](notebooks/Programme_091J_25Studies.ipynb) (15 cells, 7/7 AST-valid pure-Python code cells, zero `!pip`/`/content/drive`/`/tmp/`); upgraded [`studies/091J_run_suite.py`](studies/091J_run_suite.py) (`verify`, `summary`, `run`); and replaced 40 bare asserts with 9 zero-bare-assert dual-mode tests in [`tests/test_suite_091j.py`](tests/test_suite_091j.py).
+- **Live Grader `v2.29.0` Results (`results/grader/`)**: Suite `091J` achieves `15 A+`, `7 B`, `3 D` with mean composite priority score **`83.3`** across all 25 studies (`809` total studies across `45` suites).
+
+| Track | Studies | Key Verified Live-Rerun Highlights (`ENTER-SIS 4.4`, `enter-genomics v0.10.0`) |
+| :--- | :--- | :--- |
+| **Epigenomics, TOST & Single-Cell** | `091Jv0`–`091JvF`, `091JvM`, `091JvT` | `GSE286904` 1mo TOST: **`0/19,234` DEGs**, **`36.41%` strictly TOST-equivalent** (`091JvB`); `GSE283929` `39,435` cells: naive chi-square calls `8/11`, animal-level Welch & CR2 call **`0/11`** (`091JvD`); `GSE284065` X02 glucocorticoid passes FDR<0.05 in Cingulate (`z=+4.21`) & Striatum (`z=-5.87`); `GSE285605` light alone yields `2,310` DEGs vs `2` in Psi-Dark (`091JvT`). |
+| **Psychiatric Genetics & Specificity** | `091JvG`–`091JvI`, `091JvK`, `091JvU` | **`17` module × disorder pairs** pass FDR<0.05 across SCZ/MDD/BIP/OCD/ANX (`P01` LTP SCZ `OR=13.93`, `q=7.3e-4`, `091JvG`); `0/184` hit slots in extended MHC, Family A+B > D (`p=0.00615`, `091JvU`); ortholog enrichment **FALSIFIED** vs brain-expressed controls (`756` vs `824`, `p=1.00`, `091JvK`). |
+| **Human iPSC, Cortex & Mechanisms** | `091JvN`–`091JvS` | Schmidt 2025 human iPSC cortical neurons replicate rat PFC psilocybin (`GSE235175`, **`rho=+0.7104`**, `p=1.00e-4`, LOMO min `0.6769`, `091JvP`); `5/6` Family A modules enriched in cortical grey matter (`091JvO`); plasticity survives OXPHOS residualization (`adj_p=0.0269`, `091JvQ`) but chronic LSD `GSE179379` attenuates post-E/I+glial adjustment (`p=0.0322 -> 0.1395`, `091JvS`). |
+| **Structure, FAERS, Trials & Audits** | `091JvJ`, `091JvL`, `091JvV`–`091JvX` | Live RCSB PDB audit caught `6WGT` contains `7LD` (LSD, 3.4 Å), not 25-CN-NBOH (`091JvJ`); OpenFDA FAERS `21.05M` reports (Clozapine positive control `ROR=28.91`, `091JvL`); ClinicalTrials.gov v2: Psilocybin `314` trials (`11` E2 RCTs), Ketamine `1,942` (`196` E2); `500` GTEx brain-decile negative controls (`p=0.0020`, `091JvW`); 48-claim atlas (`136` nodes, `183` edges). |
+
+### Suite `091J` Publication Figures (300 DPI)
+
+| Figure | File |
+| :--- | :--- |
+| Fig 01: Frozen 24-Module Cohort Heatmap | [`results/091J/figures/Fig01_Frozen24_Cohort_Heatmap.png`](results/091J/figures/Fig01_Frozen24_Cohort_Heatmap.png) |
+| Fig 02: Pseudoreplication Audit (`091JvD`) | [`results/091J/figures/Fig02_Pseudoreplication_091JvD.png`](results/091J/figures/Fig02_Pseudoreplication_091JvD.png) |
+| Fig 03: Five-Region GC & Sensory Context (`091JvF`, `091JvT`) | [`results/091J/figures/Fig03_FiveRegion_GC_and_Sensory_091JvF_091JvT.png`](results/091J/figures/Fig03_FiveRegion_GC_and_Sensory_091JvF_091JvT.png) |
+| Fig 04: Five-Disorder Psychiatric Genetics (`091JvG`, `091JvU`) | [`results/091J/figures/Fig04_Psychiatric_Genetics_5Disorders_091JvG_091JvU.png`](results/091J/figures/Fig04_Psychiatric_Genetics_5Disorders_091JvG_091JvU.png) |
+| Fig 05: Human iPSC & Cortical Localization (`091JvP`, `091JvO`) | [`results/091J/figures/Fig05_Human_iPSC_and_Cortical_Localization_091JvP_091JvO.png`](results/091J/figures/Fig05_Human_iPSC_and_Cortical_Localization_091JvP_091JvO.png) |
+| Fig 06: Ortholog Falsification & Negative Controls (`091JvK`, `091JvW`) | [`results/091J/figures/Fig06_Ortholog_Falsification_and_NegControls_091JvK_091JvW.png`](results/091J/figures/Fig06_Ortholog_Falsification_and_NegControls_091JvK_091JvW.png) |
+| Fig 07: ClinicalTrials.gov v2 & OpenFDA FAERS (`091JvV`, `091JvL`) | [`results/091J/figures/Fig07_ClinicalTrials_and_FAERS_091JvV_091JvL.png`](results/091J/figures/Fig07_ClinicalTrials_and_FAERS_091JvV_091JvL.png) |
+| Fig 08: Master 48-Claim Adjudication & 24 Audits (`091JvW`, `091JvX`) | [`results/091J/figures/Fig08_Master_48Claims_24Audits_091JvW_091JvX.png`](results/091J/figures/Fig08_Master_48Claims_24Audits_091JvW_091JvX.png) |
+
+## Suite `011C` v2.0 (`v43.0.0`, `011Cv0` + `011CvA` – `011CvX`, 25 Live Studies, `ENTER-SIS 4.4`, `enter-genomics v0.10.0`)
+
+- **Scope & Governance**: **25-study ASD Developmental Genomics, Single-Nucleus, Bulk Cortex, DNAm, Blood Quarantine, Pharmacovigilance & CGR Clinical Evidence Audit** (`011Cv0` + `011CvA`–`011CvX` v2.0.0) anchored on a frozen 24-module lock, executing live across BrainSpan, Velmeshev 2019 snRNA-seq, GTEx Brain eQTL/sQTL, Bryois cell-type eQTLs, `GSE53162` 450K DNAm, `GSE53987` cross-disorder cortex, OpenFDA FAERS age-stratified element-wise audit, and ClinicalTrials.gov v2 under **`ENTER-SIS 4.4`** (`PUBLIC_DATA_ONLY=True`, `BAR_INCREMENT=0`, `COMPARTMENT_QUARANTINE=True`, `24/24` forensic audits PASS in `011CvW`, 48-claim adjudication, 14 typed `bot_MISS[...]` sentinels). Preserves all `759` prior studies untouched (`759 + 25 = 784` total studies across `44` suites). Full synthesis in [`docs/Programme_011C_Master_Summary.md`](docs/Programme_011C_Master_Summary.md).
+- **Six Forensic Upgrades Applied (`C011-1`–`C011-6` + `DRIFT-38`, see [`docs/AUDIT_011C_v43.md`](docs/AUDIT_011C_v43.md))**: Installed 10 AST-valid, zero-bare-assert, portable modules in [`src/enter_conjectures/suite_011c/`](src/enter_conjectures/suite_011c/) with strict `allow_nan=False` (preserving canonical `enter_conjectures/__init__.py`); sealed all **77 artifacts** (25 study witness folders, 48-claim ledger, `bot_MISS` ledger, GraphML atlas, and 5 300-DPI PNGs in `results/011C/figures/`) in dual-schema [`results/011C/SHA256_MANIFEST_011C.json`](results/011C/SHA256_MANIFEST_011C.json); scrubbed [`notebooks/Programme_011C_25Studies.ipynb`](notebooks/Programme_011C_25Studies.ipynb) (14 cells, 8/8 AST-valid pure-Python code cells); added [`studies/011C_run_suite.py`](studies/011C_run_suite.py) (`verify`, `summary`, `run`); and built 9 zero-bare-assert dual-mode tests in [`tests/test_suite_011c.py`](tests/test_suite_011c.py).
+- **Live Grader `v2.28.0` Results (`results/grader/`)**: Suite `011C` achieves `16 A+`, `6 B`, `3 D` with mean composite priority score **`83.6`** across all 25 studies (`784` total studies across `44` suites).
+
+| Track | Studies | Key Verified Live-Rerun Highlights (`ENTER-SIS 4.4`, `enter-genomics v0.10.0`) |
+| :--- | :--- | :--- |
+| **Track 0–1 — Genetics & 12q12/LRRK2** | `011Cv0`–`011CvC`, `011CvK`, `011CvT` | Frozen 24-module lock; limbic vs cortical GTEx Brain eQTL/sQTL overlap; `12q12` neighbor competition & leave-locus-out; `LRRK2` cis-eQTL direction does not establish kinase catalytic hyperactivation. |
+| **Track 2 — Dev Timing & Single-Nucleus** | `011CvD`–`011CvE`, `011CvM`–`011CvP` | BrainSpan donor-adjusted trajectories (**19 FDR age modules**, median donor ICC **`0.724`**); Velmeshev 2019 donor pseudobulk (`408` tests, **`0` FDR<0.05**); ChrX expression sex differences do not establish XCI escape. |
+| **Track 5 — Bulk Cortex, DNAm & Blood** | `011CvF`–`011CvG`, `011CvJ`, `011CvQ`–`011CvS` | 3-cohort bulk ASD cortex meta attenuates **`63.5%`** post-cell-type adjustment; Complement `R01` attenuates **`75.1%`** post-glial adjustment; blood classifier drops from **`0.692` → `0.614`** AUROC after leukocyte adjustment (quarantined from brain). |
+| **Track 3–6 — FAERS, CGR Clinical & Atlas** | `011CvH`–`011CvI`, `011CvL`, `011CvU`–`011CvX` | OpenFDA FAERS age-stratified element-wise audit; **`0` registered controlled ASD trials** for combined CGR (`011CvU`); **`24/24` forensic audits PASS** (`011CvW`); 48-claim adjudication (`26 SUPPORTED`, `11 CONSTRAINED`, `9 REFUTED_OR_NULL`, `2 INCONCLUSIVE`). |
+
+### Suite `011C` Publication Figures (300 DPI)
+
+| Figure | File |
+| :--- | :--- |
+| Fig 1: Track 1 Genetics (`011CvA`, `011CvC`, `011CvK`, `011CvT`) | [`results/011C/figures/Fig1_Track1_Genetics_011CvA_C_K_T.png`](results/011C/figures/Fig1_Track1_Genetics_011CvA_C_K_T.png) |
+| Fig 2: Track 2 Developmental & Single-Cell (`011CvD`, `011CvE`, `011CvP`) | [`results/011C/figures/Fig2_Track2_Dev_SingleCell_011CvD_E_P.png`](results/011C/figures/Fig2_Track2_Dev_SingleCell_011CvD_E_P.png) |
+| Fig 3: Track 5 Bulk Cortex, Complement & Blood (`011CvF`, `011CvR`, `011CvJ`) | [`results/011C/figures/Fig3_Track5_Bulk_Complement_Blood_011CvF_R_J.png`](results/011C/figures/Fig3_Track5_Bulk_Complement_Blood_011CvF_R_J.png) |
+| Fig 4: Tracks 3–4 FAERS, Clinical & Geometry (`011CvI`, `011CvU`, `011CvV`) | [`results/011C/figures/Fig4_Tracks3_4_FAERS_Clinical_Geometry_011CvI_U_V.png`](results/011C/figures/Fig4_Tracks3_4_FAERS_Clinical_Geometry_011CvI_U_V.png) |
+| Fig 5: Track 6 48-Claim Adjudication & Audit Master (`011CvW`, `011CvX`) | [`results/011C/figures/Fig5_Track6_48Claims_Audit_Master_011CvW_X.png`](results/011C/figures/Fig5_Track6_48Claims_Audit_Master_011CvW_X.png) |
+
+## Suite `104B` v2.0 (`v42.0.0`, `104Bv0` + `104BvA` – `104BvX`, 25 Live Studies, `ENTER-SIS 4.4`, `enter-genomics v0.10.0`)
+
+- **Scope & Governance**: **25-study Public-Data Bioinformatics, Statistical Genomics & Translational Neuroscience Audit** (`104Bv0` + `104BvA`–`104BvX` v2.0.0) evaluating *Lepidium meyenii* (Maca), mitochondrial translation, neuroimmune fatigue, and corticolimbic molecular resilience across 23/23 HTTP-200 public resources (12 mapped GEO cohorts, MitoCarta 3.0, GTEx v8/v10, HPA, eQTL Catalogue R8, Ensembl, GWAS Catalog, AnAge Build 15, PubChem, ChEMBL, PDB `4EY7`, AlphaFold, OpenFDA FAERS True-PS `21.05M` reports, ClinicalTrials.gov v2, Europe PMC) under **`ENTER-SIS 4.4`** (`PUBLIC_DATA_ONLY=True`, `BAR_INCREMENT=0`, `COMPARTMENT_QUARANTINE=True`, 20 typed `bot_MISS[...]` sentinels, 26-target evidence atlas). Preserves all `734` prior studies untouched (`734 + 25 = 759` total studies across `43` suites). Full synthesis in [`docs/Programme_104B_Master_Summary.md`](docs/Programme_104B_Master_Summary.md).
+- **Six Forensic Upgrades Applied (`B104-1`–`B104-6` + `DRIFT-37`, see [`docs/AUDIT_104B_v42.md`](docs/AUDIT_104B_v42.md))**: Packaged 12 AST-valid, zero-bare-assert, import-safe modules in [`src/enter_conjectures/suite_104b/`](src/enter_conjectures/suite_104b/) with env-configurable `EC2026_104B_ROOT` default (zero `/tmp/` literals) and strict `allow_nan=False`; sealed all **101 artifacts** (94 result files across 25 witness folders + 7 PNG figures in `results/104B/figures/`, stripping leaked `.pytest_cache`) in dual-schema [`results/104B/SHA256_MANIFEST_104B.json`](results/104B/SHA256_MANIFEST_104B.json); rebuilt pure-Python AST-valid [`notebooks/Programme_104B_25Studies.ipynb`](notebooks/Programme_104B_25Studies.ipynb) (5 cells, 4/4 AST-valid code cells — replacing 4 IPython `!` magic AST failures); added [`studies/104B_run_suite.py`](studies/104B_run_suite.py) (`verify`, `summary`, `run`); and built 9 zero-bare-assert dual-mode tests in [`tests/test_suite_104b.py`](tests/test_suite_104b.py).
+- **Live Grader `v2.27.0` Results (`results/grader/`)**: Suite `104B` achieves `14 A+`, `7 B`, `4 D` with mean composite priority score **`82.8`** across all 25 studies (`759` total studies across `43` suites).
+
+| Track | Studies | Key Verified Live-Rerun Highlights (`ENTER-SIS 4.4`, `enter-genomics v0.10.0`) |
+| :--- | :--- | :--- |
+| **Track 0–1 — Audit, eQTL & ChrX** | `104Bv0`–`104BvC` | 23/23 public resources HTTP 200; caught `GSE275334` 635-gene panel (`0/4` Core4); 1,210 eQTL Catalogue R8 datasets audited; `GSE30272` ($n=269$) ChrX `0/8` sex FDR vs **`5/8` adult ageing FDR**; CLSA `GCST90199621` verified. |
+| **Track 2 — Fatigue, Perturbations & `FRS 1.0`** | `104BvD`–`104BvF` | Whole-blood MitoCarta 155-gene translation replicates (**$g=-0.248, p=0.047, I^2=0\%$**) while 4-gene Core4 is null ($g=-0.054$); LPS/Dex suppress `CytosolicRibosome` equally; zero-refit `FRS 1.0` whole-blood mean AUROC **`0.664`** (`GSE76826` `0.858`, `GSE98793` `0.619`). |
+| **Track 3–4 — Brain Lifespan, Altitude & FAERS** | `104BvG`–`104BvL` | `GSE68719` BA9 vs HPA Cortex $n=16,693$ **$\rho=0.858$**; `GSE30272` **8/8** mito–synaptic FDR-coupled & **6/8** dev→adult shifts; `GSE46480` altitude diverges from LPS; CT.gov v2 (3,681 fatigue / 3,902 MDD) & FAERS True-PS (`21.05M` reports, 7/18 `IC025>0`). |
+| **Track 5–6 — CGR, Falsification & 26-Target Atlas** | `104BvM`–`104BvX` | `VesicleOrg`–Core4 coupling (`+0.64`/`+0.70`), `Antioxidant_Redox` (`+0.56`/`+0.93`/`+0.49`); `0` direct Maca LINCS/GEO datasets (`2/9` proxy-free links); Core4 fails 1,000 random nulls (`0/3`); 26-target atlas: **2 Grade A** (`TNF`, `TLR2`), **8 B**, **12 C**, **4 D**. |
+
+### Suite `104B` Publication Figures (300 DPI)
+
+| Figure | File |
+| :--- | :--- |
+| Fig 1: `104BvD/vF` Whole-Blood Replication & Frozen `FRS 1.0` | [`results/104B/figures/Fig1_104BvD_104BvF_Replication_FRS1.png`](results/104B/figures/Fig1_104BvD_104BvF_Replication_FRS1.png) |
+| Fig 2: `104BvE/vK` Paired Perturbations (LPS/Dex/NMN) & High-Altitude PBMC | [`results/104B/figures/Fig2_104BvE_104BvK_Perturbations_Altitude.png`](results/104B/figures/Fig2_104BvE_104BvK_Perturbations_Altitude.png) |
+| Fig 3: `104BvI/vB` Human Cortical Lifespan Coupling & ChrX Ageing | [`results/104B/figures/Fig3_104BvI_104BvB_Lifespan_ChrX.png`](results/104B/figures/Fig3_104BvI_104BvB_Lifespan_ChrX.png) |
+| Fig 4: `104BvM/vO` CGR Cholinergic–Glutamatergic–Mito Convergence & OPC Redox | [`results/104B/figures/Fig4_104BvM_104BvO_CGR_Convergence_OPC.png`](results/104B/figures/Fig4_104BvM_104BvO_CGR_Convergence_OPC.png) |
+| Fig 5: `104BvL/vW` OpenFDA FAERS True-PS & 1,000-Null Falsification | [`results/104B/figures/Fig5_104BvL_104BvW_FAERS_Falsification.png`](results/104B/figures/Fig5_104BvL_104BvW_FAERS_Falsification.png) |
+| Fig 6: `104BvX` Integrated 26-Target Evidence Atlas | [`results/104B/figures/Fig6_104BvX_Integrated_Evidence_Atlas.png`](results/104B/figures/Fig6_104BvX_Integrated_Evidence_Atlas.png) |
+| Contact Sheet: All 6 Suite `104B` Figures | [`results/104B/figures/104B_figures_contact_sheet.png`](results/104B/figures/104B_figures_contact_sheet.png) |
+
+## Suite `107A` vNext (`v41.0.0`, `107AvA` v8.0 – `107AvF` v5.0, 6 Live-Rerun Arms, `ENTER-SIS 4.4`, `enter-genomics`)
+
+- **Scope & Governance**: **6-arm Low-Dose Nocturnal Valproate (`300 mg QHS`) in Luteal–Menstrual Neurosteroid Withdrawal suite** (`107AvA v8.0`–`107AvF v5.0`) spanning a 95-gene ontology (5 therapeutic nodes + 2 reproductive safety modules `SafetyA_NTD_Folate` / `SafetyB_PCOS_Androgen`), executing live across eQTL Catalogue R8 / GTEx v10 (`QTD000181`, `QTD000176`, `QTD000180`, `QTD000146`, `QTD000291`), `GSE53987` ($n=205$), `GSE4888`/`GSE6364` endometrium, `GSE10946`/`GSE34526` PCOS granulosa, STRING v12 (95 nodes, 599 edges), Roadmap 15-state ChromHMM (`E071`/`E073` vs `E081`/`E082`), OpenFDA FAERS Female 15–49 ($n=2,258,432$ True-PS audit), ChEMBL (10 targets), and ClinicalTrials.gov v2 under **`ENTER-SIS 4.4`** (`PUBLIC_DATA_ONLY=True`, `BAR_INCREMENT=0`). Preserves all `728` prior studies untouched (`728 + 6 = 734` total studies across `42` suites). Full synthesis in [`docs/Programme_107A_Master_Summary.md`](docs/Programme_107A_Master_Summary.md).
+- **Six Forensic Upgrades Applied (`A107-1`–`A107-6` + `DRIFT-36`, see [`docs/AUDIT_107A_v41.md`](docs/AUDIT_107A_v41.md))**: Packaged 6 AST-valid, zero-bare-assert, import-safe modules in [`src/enter_conjectures/suite_107a/`](src/enter_conjectures/suite_107a/) (including hardened `pipeline_107a.py` with env-configurable `EC2026_107A_*` defaults — zero `/tmp/` or `/content/drive` literals — and strict `allow_nan=False`); sealed all **27 artifacts** (21 JSON/CSV files + 6 300-DPI PNGs in `results/107A/figures/`) in dual-schema [`results/107A/SHA256_MANIFEST_107A.json`](results/107A/SHA256_MANIFEST_107A.json); scrubbed [`notebooks/Programme_107A_6Studies.ipynb`](notebooks/Programme_107A_6Studies.ipynb) (4 cells, 3 AST-valid pure-Python code cells); added [`studies/107A_run_suite.py`](studies/107A_run_suite.py) (`verify`, `summary`, `run`); and built 9 zero-bare-assert dual-mode tests in [`tests/test_suite_107a.py`](tests/test_suite_107a.py).
+- **Live Grader `v2.26.0` Results (`results/grader/`)**: Suite `107A` achieves `6 A+` with mean composite priority score **`87.7`** across all 6 arms (`734` total studies across `42` suites).
+
+| Arm | Version | Key Verified Live-Rerun Highlights (`ENTER-SIS 4.4`, `enter-genomics`) |
+| :--- | :---: | :--- |
+| **`107AvA`** | `v8.0` | Live GTEx v10 (eQTL Catalogue R8) across 5 brain/ovary datasets: **66 valid cis-QTLs** & **17 strong IVs ($F\ge 10$)** led by `ABAT` BA9 sQTL `rs1273387` ($p=1.70\times 10^{-19}, F=106.78$) & `SLC12A5` `rs3918249` ($F=37.44$). |
+| **`107AvB`** | `v11.0` | Live `GSE53987` ($n=205$): **significant Female × MDD interaction on BA46 Tonic Bypass Ratio** ($\beta=+0.289, t=2.19, p=0.0361$); Female BA46 MDD $g=+0.967$; SCZ BA46 $g=+1.006$ ($p=0.00897$). |
+| **`107AvC`** | `v7.0` | Luteal MSE-vs-PE replication **$\rho=0.817$ ($p=3.16\times 10^{-23}$)**; late-luteal `IL1B` surge ($g=+3.27$) & `PER2`/`ABAT`/`CLOCK`/`HDAC4` collapse; PCOS `CYP17A1`/`LHCGR` up & `FSHR` down ($I^2=0\%$). |
+| **`107AvD`** | `v6.0` | Live STRING v12 (95 nodes, 599 edges) Zero-Self-Return RWR: **`HDAC_Free_4Node_Mimetic` is #1 Pareto-optimal** ($Z_{\text{ther}}=+2.040, Z_{\text{NTD}}=-1.406, J=+2.797$); only Class I/IIa HDAC sets show positive NTD proximity. |
+| **`107AvE`** | `v5.0` | Live Roadmap 15-state ChromHMM: **72.7% (8/11)** of `SafetyA_NTD` (+ `HOXA1`/`HOXB1` 100% poised / 0% adult-active) are fetal-brain poised/repressed vs **80.8% (59/73)** of Therapeutic Nodes 1–5 active in adult brain (OR=`3.51`). |
+| **`107AvF`** | `v5.0` | OpenFDA FAERS Female 15–49 ($n=2,258,432$): 1.40×–3.54× doc-level PS inflation; Valproate NTD ROR=**`4.82`** [1.79–12.94], PCOS ROR=**`3.04`** [2.02–4.59]; **0/51 PMDD trials** test valproate; minimax HDAC-free portfolio solved. |
+
+### Suite `107A` Publication Figures (300 DPI)
+
+| Figure | File |
+| :--- | :--- |
+| Fig 1: `107AvA` Live GTEx v10 Multi-Tissue cis-eQTL & sQTL Landscape | [`results/107A/figures/fig1_107AvA_eqtl_landscape.png`](results/107A/figures/fig1_107AvA_eqtl_landscape.png) |
+| Fig 2: `107AvB` `GSE53987` Sex-Stratified Tonic Bypass Ratio | [`results/107A/figures/fig2_107AvB_tbr_sex_stratified.png`](results/107A/figures/fig2_107AvB_tbr_sex_stratified.png) |
+| Fig 3: `107AvC` Luteal-Withdrawal Replication & PCOS Granulosa Meta | [`results/107A/figures/fig3_107AvC_luteal_pcos.png`](results/107A/figures/fig3_107AvC_luteal_pcos.png) |
+| Fig 4: `107AvD` STRING v12 ZSR-RWR & Pareto Safety Pruning | [`results/107A/figures/fig4_107AvD_pareto_rwr.png`](results/107A/figures/fig4_107AvD_pareto_rwr.png) |
+| Fig 5: `107AvE` Roadmap 15-State ChromHMM Fetal vs Adult Brain Poising | [`results/107A/figures/fig5_107AvE_chromhmm_poising.png`](results/107A/figures/fig5_107AvE_chromhmm_poising.png) |
+| Fig 6: `107AvF` FAERS F15–49 True-PS Audit & Minimax HDAC-Free Portfolio | [`results/107A/figures/fig6_107AvF_faers_portfolio.png`](results/107A/figures/fig6_107AvF_faers_portfolio.png) |
+
+## Suite `094I` v2.0.0 (`v40.0.0`, `094Iv0` + `094IvA` – `094IvL`, 13 Studies, `ENTER-SIS 4.4`, `enter-genomics`)
+
+- **Scope & Governance**: **13-study PTSD Molecular Resilience, Epigenomics & Neuropsychiatric Systems Atlas** (`094Iv0` + `094IvA`–`094IvL` v2.0.0) anchored on a frozen 24-module PTSD backbone (`094I-24`) + 12 maintenance modules (`M01`–`M12`), executing live across 10 GEO cohorts ($n=2,244$ samples: `GSE217320`, `GSE97356`, `GSE64813`, `GSE164877`, `GSE81761`, `GSE349373`, `GSE287261`, `GSE313257`, etc.), GTEx v8 Brain/Heart/Blood, Open Targets v4, Ensembl 1000G Phase 3, MitoCarta 3.0 (119 pathways), GenAge (307 genes), eQTL Catalogue R8 (1,210 datasets), ChEMBL, ClinicalTrials.gov v2, and OpenFDA FAERS True-PS under **`ENTER-SIS 4.4`** (`PUBLIC_DATA_ONLY=True`, `BAR_INCREMENT=0`, `ENABLE_STAGE2_HEAVY_ARCHIVES=False` cleanly gating multi-GB EPIC/RDS archives via typed `bot_MISS[...]`). Preserves all `715` prior studies untouched (`715 + 13 = 728` total studies across `41` suites). Full synthesis in [`docs/Programme_094I_Master_Summary.md`](docs/Programme_094I_Master_Summary.md).
+- **Six Forensic Upgrades Applied (`I094-1`–`I094-6` + `DRIFT-35`, see [`docs/AUDIT_094I_v40.md`](docs/AUDIT_094I_v40.md))**: Packaged 9 AST-valid, zero-bare-assert, import-safe modules in [`src/enter_conjectures/suite_094i/`](src/enter_conjectures/suite_094i/) with env-configurable defaults (`EC2026_094I_DRIVE_DIR`, `EC2026_094I_CACHE_DIR` — zero `/tmp/` or `/content/drive` literals) and strict `allow_nan=False`; sealed all **26 artifacts** (13 study JSONs, combined/witness JSONs, GraphML dependency graph, 6 300-DPI PNGs in `results/094I/figures/`, and 4 frozen configs in `results/094I/configs/`) in dual-schema [`results/094I/SHA256_MANIFEST_094I.json`](results/094I/SHA256_MANIFEST_094I.json); scrubbed [`notebooks/Programme_094I_13Studies.ipynb`](notebooks/Programme_094I_13Studies.ipynb) (6 cells, 5 AST-valid pure-Python code cells); added [`studies/094I_run_suite.py`](studies/094I_run_suite.py) (`verify`, `summary`, `run`); and built 9 zero-bare-assert dual-mode tests in [`tests/test_suite_094i.py`](tests/test_suite_094i.py).
+- **Live Grader `v2.25.0` Results (`results/grader/`)**: Suite `094I` achieves `4 A+`, `6 B`, `1 D`, `2 M` with mean composite priority score **`75.6`** across all 13 studies (`728` total studies across `41` suites).
+
+| Phase | Studies | Key Verified Live-Rerun Highlights (`ENTER-SIS 4.4`, `enter-genomics`) |
+| :--- | :--- | :--- |
+| **Phase 1 — Foundation & Transcriptomics** | `094Iv0`–`094IvC` | 10 GEO cohorts ($n=2,244$) audited with 4 forensic catches (`GSE349373` `Plasma cfDNA` mislabeling across 304 `Br####` donors / 296 tri-region; `GSE287261` mixed cell fractions; `GSE313257` $n=6$ cap; `GSE81761` timepoint whitespace); `GSE217320` DEX `FKBP5` $\Delta\log_2\text{CPM}=+2.63$ ($t=37.44$, 20/24 modules FDR<0.05); 3-cohort Paule–Mandel meta (`P09`, `P10` nominal $p<0.05$, 0 FDR<0.05). |
+| **Phase 2 — Genetics, Heart–Brain & Ancestry** | `094IvD`–`094IvG` | GTEx v8 5-tissue cis-eQTL ACAT **13/14 BH-FDR<0.05** (`CD40` 5/5 tissues, $q=1.80\times 10^{-16}$); **6/11** neurocardiac loci dual-expressed Brain/Heart with zero shared `CACNA1C` BA9/Heart cis-eQTLs; **3/8** non-APOE loci carry AD genetic evidence (`FCER1G=0.578`, `GRIA1=0.483`, `NTRK2=0.109`); **3/7** 1000G Phase 3 sentinel SNPs exceed $F_{ST}\ge 0.10$ (`CRHR1` `0.187`, `BDNF` `0.145`, `CACNA1C` `0.120`). |
+| **Phase 3 — Bioenergetics, Reversal, Safety & Transport** | `094IvH`–`094IvL` | Uniform negative Ledoit–Wolf $\Delta C_m$ (network decoherence in PTSD); `GSE81761` stronger reversal in PTSD Improved ($R_m=+0.829$) vs Not Improved ($+0.693$); leukocyte $M_0\to M_4$ median attenuation **23.2%** (20/23 sign-preserved); live CT.gov v2 (7 drugs), ChEMBL (5 targets) & FAERS True-PS (6/6 signals: `PAROXETINE` SI ROR=`8.71`, `PROPRANOLOL` Bradycardia ROR=`8.22`); WTC CV AUROC `0.661` collapses to **`0.507`** on MRS ($r_{\text{eff}}=1.54$ vs `6.90`). |
+
+### Suite `094I` Publication Figures (300 DPI)
+
+| Figure | File |
+| :--- | :--- |
+| Fig 01: `094IvC` Glucocorticoid DEX Perturbation & 3-Cohort Meta | [`results/094I/figures/fig01_094IvC_dex_and_meta.png`](results/094I/figures/fig01_094IvC_dex_and_meta.png) |
+| Fig 02: `094IvD/vE` Multi-Tissue cis-eQTL ACAT & Neurocardiac Axis | [`results/094I/figures/fig02_094IvD_vE_eqtl_neurocardiac.png`](results/094I/figures/fig02_094IvD_vE_eqtl_neurocardiac.png) |
+| Fig 03: `094IvG` 1000G Phase 3 Trans-Ancestry Allele Frequency Divergence | [`results/094I/figures/fig03_094IvG_ancestry_af.png`](results/094I/figures/fig03_094IvG_ancestry_af.png) |
+| Fig 04: `094IvH` MitoCarta 3.0, GenAge & Ledoit–Wolf Coordination | [`results/094I/figures/fig04_094IvH_bioenergetics_lw.png`](results/094I/figures/fig04_094IvH_bioenergetics_lw.png) |
+| Fig 05: `094IvJ/vK` Leukocyte Attenuation & OpenFDA FAERS True-PS | [`results/094I/figures/fig05_094IvJ_vK_attenuation_faers.png`](results/094I/figures/fig05_094IvJ_vK_attenuation_faers.png) |
+| Fig 06: `094IvL` Cross-Cohort Transport Collapse & Two-Axis Scorecard | [`results/094I/figures/fig06_094IvL_transport_scorecard.png`](results/094I/figures/fig06_094IvL_transport_scorecard.png) |
+
+## Suite `087G` v2.0.0 (`v39.0.0`, `087Gv0` + `087GvA` – `087GvL`, 13 Live Studies, `ENTER-SIS 4.4`, `enter-genomics`)
+
+- **Scope & Governance**: **13-study Cross-NCD Heart–Vascular–Neurodegenerative–Psychiatric Molecular Resilience Atlas** (`087Gv0` + `087GvA`–`087GvL` v2.0.0) anchored on a frozen 42-module pathway backbone (`087G-M42`, **4,189** unique genes across 7 domains), executing live across GEO (`GSE122063`, `GSE13162`, `GSE2240`, `GSE79768`, `GSE157988`, `GSE330098`), live GWAS Catalog v2 + Figshare (AF `GCST006414`, AD `GCST90027158`, VaD `GCST90473240`, FTD `25600692`, ALS `GCST90027164`, LBD `GCST90001390`, MDD `27061255`), GTEx v8 (54 tissues) & live GTEx v10 Tabix (`QTS000015` eQTL Catalogue R8), MitoCarta 3.0, Reactome, AnAge ($n=1,023$ mammals), OpenFDA FAERS (21,054,159 reports True-PS audit), ChEMBL (10 targets), and ClinicalTrials.gov v2 under **`ENTER-SIS 4.4`** (`PUBLIC_DATA_ONLY=True`, `BAR_INCREMENT=0`, `RANDOM_SEED=8707`). Preserves all `702` prior studies untouched (`702 + 13 = 715` total studies across `40` suites). Full synthesis in [`docs/Programme_087G_Master_Summary.md`](docs/Programme_087G_Master_Summary.md).
+- **Six Forensic Upgrades Applied (`G087-1`–`G087-6` + `DRIFT-34`, see [`docs/AUDIT_087G_v39.md`](docs/AUDIT_087G_v39.md))**: Packaged 8 AST-valid, zero-bare-assert, import-safe modules in [`src/enter_conjectures/suite_087g/`](src/enter_conjectures/suite_087g/) with env-configurable defaults (`EC2026_087G_ROOT`, `EC2026_087G_CACHE_DIR` — zero `/tmp/` literals) and strict `allow_nan=False`; sealed all **54 artifacts** (13 study JSONs, CSV/TSV/GraphML tables, 8 300-DPI PNGs in `results/087G/figures/`, and 6 frozen configs in `results/087G/config/`) in dual-schema [`results/087G/SHA256_MANIFEST_087G.json`](results/087G/SHA256_MANIFEST_087G.json); scrubbed [`notebooks/Programme_087G_13Studies.ipynb`](notebooks/Programme_087G_13Studies.ipynb) (5 cells, 4 AST-valid pure-Python code cells); added [`studies/087G_run_suite.py`](studies/087G_run_suite.py) (`verify`, `summary`, `run`); and built 13 zero-bare-assert dual-mode tests in [`tests/test_suite_087g.py`](tests/test_suite_087g.py).
+- **Live Grader `v2.24.0` Results (`results/grader/`)**: Suite `087G` achieves `9 A+`, `3 B`, `1 D` with mean composite priority score **`84.2`** across all 13 studies (`715` total studies across `40` suites).
+
+| Track | Studies | Key Verified Live-Rerun Highlights (`ENTER-SIS 4.4`, `enter-genomics`) |
+| :--- | :--- | :--- |
+| **Governance & Backbone** | `087Gv0` | 18/18 public files verified; frozen 42-module backbone (`087G-M42`, 4,189 genes); live GWAS Catalog v2 + Figshare 7-trait reconciliation & live GTEx v10 `QTS000015` Tabix index. |
+| **Cross-Disease Transcriptomics** | `087GvA`, `087GvG`, `087GvH` | AD vs FTLD-U $r=+0.8034$ ($q=0.0002$), AD vs VaD $r=+0.7350$ (95.24% sign concordance), VaD vs FTLD-U $r=+0.4657$; 10-locus LOLO $|\Delta r|\le 0.0191$; `GSE122063` 136→31 donor collapse; AF cohort divergence `GSE2240` vs `GSE79768` $r=-0.5762$; `GSE13162` Cerebellum vs Frontal $r=-0.3015$. |
+| **GWAS Power & QTL Architecture** | `087GvB`–`087GvF` | AD vs LBD 22.6× $N_{\text{eff}}$ asymmetry downgrades 7-trait GenomicSEM to 4-trait core; FTLD-U LTP triad downregulation (`M22`–`M26` $Z=-2.87$ to $-3.34$) vs `M39` Oligo/Myelin ($Z=+4.09$); live GTEx v10 Tabix (56 gene-tissue pairs, 15 strong cis-eQTL IVs $F\ge 10$); **9 `SPLICING_DOMINANT`** vs **13 `EXPRESSION_DOMINANT`** (`MAPT` & `CD40` flip mechanism across Brain vs Heart/Artery). |
+| **Bioenergetics & Perturbation** | `087GvI`–`087GvJ` | 54 GTEx v8 tissues `OXPHOS (M13)` → `MitoRNA (M11)` $R^2=0.3928$ ($r=0.6267, p=3.99\times 10^{-7}$); `CCT/TRiC` 8-subunit mean $r=0.9168$; AnAge $n=1,023$ mammals $r=0.7058$; `GSE330098` Semaglutide organ-chip `MIXED_DIRECTION` (Islet $+0.0663$/$+0.0749$ vs Gut $-0.0457$ & Myoblast $-0.0610$); `GSE157988` NMN reverses AF ($+0.0546$) but aligns with AD/VaD/FTLD-U. |
+| **Pharmacovigilance & ML Governance** | `087GvK`–`087GvL` | OpenFDA FAERS (21.05M reports) PS inflation **1.41×** (`empagliflozin`) to **7.68×** (`niacin`, 13% true PS); ChEMBL 10 targets (`GLP1R` 113,886 activities); CT.gov v2 **16.8×** trial gap; leakage-free nested CV fails 500-random-panel null (`087G-H23` = `STATISTICALLY_NULL`); external AF `ML05` AUROC `0.7857` (MCC `-0.3118`); 24-hypothesis verdict ledger complete. |
+
+### Suite `087G` Publication Figures (300 DPI)
+
+| Figure | File |
+| :--- | :--- |
+| Fig 01: `087GvA` Cross-Disease Contrast Robustness & 10-Locus LOLO | [`results/087G/figures/Fig01_087GvA_Contrast_Robustness_LOLO.png`](results/087G/figures/Fig01_087GvA_Contrast_Robustness_LOLO.png) |
+| Fig 02: `087GvG` 42-Module Cross-NCD Expression Heatmap | [`results/087G/figures/Fig02_087GvG_42Module_Heatmap.png`](results/087G/figures/Fig02_087GvG_42Module_Heatmap.png) |
+| Fig 03: `087GvE` Live GTEx v10 cis-eQTL vs cis-sQTL Divergence | [`results/087G/figures/Fig03_087GvE_eQTL_vs_sQTL_Divergence.png`](results/087G/figures/Fig03_087GvE_eQTL_vs_sQTL_Divergence.png) |
+| Fig 04: `087GvI` OXPHOS–MitoRNA–NAD+ Balance & CCT/TRiC Coupling | [`results/087G/figures/Fig04_087GvI_OXPHOS_MitoRNA_NAD_Balance.png`](results/087G/figures/Fig04_087GvI_OXPHOS_MitoRNA_NAD_Balance.png) |
+| Fig 05: `087GvK` OpenFDA FAERS Doc-Level vs True-PS Inflation | [`results/087G/figures/Fig05_087GvK_FAERS_TruePS_Inflation.png`](results/087G/figures/Fig05_087GvK_FAERS_TruePS_Inflation.png) |
+| Fig 06: `087GvK` ChEMBL Target Bioactivity & ClinicalTrials.gov v2 Landscape | [`results/087G/figures/Fig06_087GvK_ChEMBL_CTgov_Landscape.png`](results/087G/figures/Fig06_087GvK_ChEMBL_CTgov_Landscape.png) |
+| Fig 07: `087GvL` Leakage-Free Nested Donor-Grouped CV vs 500 Random Panels | [`results/087G/figures/Fig07_087GvL_NestedCV_vs_Null500.png`](results/087G/figures/Fig07_087GvL_NestedCV_vs_Null500.png) |
+| Fig 08: `087GvL` 24-Hypothesis Pre-Registered Adjudication Matrix | [`results/087G/figures/Fig08_087GvL_24Hypothesis_Adjudication.png`](results/087G/figures/Fig08_087GvL_24Hypothesis_Adjudication.png) |
+
+## Suite `084C` v2.0.0 (`v38.0.0`, `084CvA` – `084CvT`, 20 Live Studies, `ENTER-SIS 4.4`, `enter-genomics`)
+
+- **Scope & Governance**: **20-study Breast Cancer, Ageing, Cellular Maintenance & Neuropsychiatric Genomics suite** (`084CvA`–`084CvT` v2.0.0) anchored on a fixed 24-module backbone (`M01`–`M24`), executing live across S-PrediXcan TWAS, EBI GWAS Catalog v2, GTEx v8 (`QTS000015`), TCGA-BRCA ($n=1,082$ RNA-seq; $n=1,065$ DNAm), METABRIC ($n=1,980$), CPTAC-BRCA ($n=122$ matched mRNA/proteome/phospho/acetylome), DepMap 24Q4 ($n=50$ breast lines), Wu 2021 Visium ($n=6$ tumors, 15,611 spots), `GSE25066` ($n=488$ neoadjuvant pCR), OpenFDA FAERS (11 drugs True-PS), and ClinicalTrials.gov v2 (270 trials) under **`ENTER-SIS 4.4`** (`PUBLIC_DATA_ONLY=True`, `BAR_INCREMENT=0`, `RANDOM_SEED=8403`, 7 typed `bot_MISS[...]` witnesses). Preserves all `682` prior studies untouched (`682 + 20 = 702` total studies across `39` suites). Full synthesis in [`docs/Programme_084C_Master_Summary.md`](docs/Programme_084C_Master_Summary.md).
+- **Six Forensic Upgrades Applied (`C084-1`–`C084-6` + `DRIFT-33`, see [`docs/AUDIT_084C_v38.md`](docs/AUDIT_084C_v38.md))**: Sanitized non-RFC-8259 `NaN` literals out of `084C_MASTER_SUMMARY.json`, `part3_maintenance_summary.json`, and `084C_EVIDENCE_LEDGER.csv` (`084CvL`); packaged 8 AST-valid, zero-bare-assert, import-safe modules in [`src/enter_conjectures/suite_084c/`](src/enter_conjectures/suite_084c/) with env-configurable defaults (zero `/tmp/` literals) and strict `allow_nan=False` across all 12 `json.dumps` calls; sealed all **39 sanitized artifacts** (33 result files + 6 300-DPI PNGs in `results/084C/figures/`) in dual-schema [`results/084C/SHA256_MANIFEST_084C.json`](results/084C/SHA256_MANIFEST_084C.json); rebuilt pure-Python AST-valid [`notebooks/Programme_084C_20Studies.ipynb`](notebooks/Programme_084C_20Studies.ipynb) (16 cells, 8 AST-valid code cells — replacing 4 IPython-magic AST failures); added [`studies/084C_run_suite.py`](studies/084C_run_suite.py) (`verify`, `summary`, `run`); and built 14 zero-bare-assert dual-mode tests in [`tests/test_suite_084c.py`](tests/test_suite_084c.py).
+- **Live Grader `v2.23.0` Results (`results/grader/`)**: Suite `084C` achieves `15 A+`, `2 B`, `2 D`, `1 M` with mean composite priority score **`83.9`** across all 20 studies (`702` total studies across `39` suites).
+
+| Part | Studies | Key Verified Live-Rerun Highlights (`ENTER-SIS 4.4`, `enter-genomics`) |
+| :--- | :--- | :--- |
+| **Part I — Germline & Cross-Trait** | `084CvA`–`084CvC` | Covariance correction shrinks `SIRT5` $Z = +11.096 	o Z_c = +5.973$; LOO-`SIRT5` collapses NAD+ $Z_c: +1.550 	o +0.252$ (0/24 BH-FDR < 0.05); `QTS000015` pinned to `gtex_v8` (359 eQTLs); **6/6** MDD×BC pairs formally TOST-equivalent within $\pm 0.25$ Z ($P_{	ext{TOST}} < 10^{-32}$). |
+| **Part II — Spatial, Multi-Cohort, Proteome, CRISPR & FAERS** | `084CvD`–`084CvJ` | Wu 2021 Visium (6 tumors, 15,611 spots, donor $P=0.0017$, toroidal $P=0.005$); TCGA+METABRIC ($N=3,062$) **24/24** subtype-concordant & **19/24** OS-concordant modules; CPTAC ($n=122$) 149/240 inverse mito-acetyl sites; DepMap 24Q4 ($n=50$) 15 essential genes (CCT/TRiC 100% essential); `GSE25066` ($n=488$) nested CV pCR AUROC **`0.741`**; 11 FAERS True-PS drugs (`TALAZOPARIB` cytopenia ROR=5.99) + 270 trials. |
+| **Part III — Cellular Maintenance & Epigenetics** | `084CvK`–`084CvS` | `M17` Replication Fidelity strongest Basal driver ($d=+2.559$, 5-yr OS OR=1.830); OXPHOS adjustment collapses TCGA NAD+ $d: +0.266 	o +0.052$; CCT/TRiC (`M20`) 8-subunit protein co-expression mean $
+ho=+0.876$; `M22`–`M11` coupling ($
+ho=+0.653$/$+0.513$) & age-related immune decline; live TCGA-BRCA DNAm ($n=1,065$): 80 Basal-DM & 20 PAM50-adjusted age-DM genes. |
+| **Part IV — Zero-Leakage External Benchmark** | `084CvT` | Locked TCGA-BRCA → METABRIC external validation: Maintenance (`M10`–`M24`) lifts Basal vs Luminal AUROC from `0.695` (Age) / `0.807` (Metabolic) to **`0.982`** (`0.983` Full + Age, Brier `0.0254`), and 5-year OS AUROC from `0.539` (Age) to **`0.608`** (Brier `0.175`). |
+
+### Suite `084C` Publication Figures (300 DPI)
+
+| Figure | File |
+| :--- | :--- |
+| Fig 1: `084CvA` TWAS Inter-Tissue Covariance Shrinkage & LOO-`SIRT5` | [`results/084C/figures/Fig1_084CvA_TWAS_Covariance_LOO_SIRT5.png`](results/084C/figures/Fig1_084CvA_TWAS_Covariance_LOO_SIRT5.png) |
+| Fig 2: `084CvC` MDD × Breast Cancer Geometry & TOST Equivalence | [`results/084C/figures/Fig2_084CvC_MDD_BC_Geometry_TOST.png`](results/084C/figures/Fig2_084CvC_MDD_BC_Geometry_TOST.png) |
+| Fig 3: `084CvE` Wu 2021 Visium Spatial Niche Coupling (6 Tumors) | [`results/084C/figures/Fig3_084CvE_Wu_Visium_Spatial_Niche.png`](results/084C/figures/Fig3_084CvE_Wu_Visium_Spatial_Niche.png) |
+| Fig 4: `084CvF` TCGA-BRCA vs METABRIC 24-Module Meta-Analysis | [`results/084C/figures/Fig4_084CvF_TCGA_METABRIC_24Modules_Meta.png`](results/084C/figures/Fig4_084CvF_TCGA_METABRIC_24Modules_Meta.png) |
+| Fig 5: `084CvG/H/O` CPTAC Proteogenomics, DepMap CRISPR & CCT/TRiC | [`results/084C/figures/Fig5_084CvG_H_O_CPTAC_DepMap_CCT.png`](results/084C/figures/Fig5_084CvG_H_O_CPTAC_DepMap_CCT.png) |
+| Fig 6: `084CvJ/T` OpenFDA FAERS True-PS & TCGA → METABRIC Benchmark | [`results/084C/figures/Fig6_084CvJ_T_FAERS_and_External_Benchmark.png`](results/084C/figures/Fig6_084CvJ_T_FAERS_and_External_Benchmark.png) |
+
+## Suite `104A` vNext (`v37.0.0`, `104AvA` v9.0 – `104AvE` v6.0, 5 Live-Rerun Arms, `ENTER-SIS 4.4`, `enter-genomics v0.10.0`)
+
+- **Scope & Governance**: **5 live-rerun Maca (*Lepidium meyenii*) fatigue & avolition multi-omic validation arms** (`104AvA` v9.0 – `104AvE` v6.0) spanning human genetics (live Ensembl GRCh38 `35/35`), STRING v12 network pharmacology, postmortem brain (`GSE53987`/`GSE101521`), 5-cohort blood/PBMC + `GSE19738` ex vivo LPS lockdown, and 6-axis LINCS L1000 simplex-minimax stacks with live OpenFDA FAERS element-wise True-PS auditing (`6/6` drugs), executed under **`ENTER-SIS 4.4`**, `cheungngo/enter-genomics v0.10.0`, and `ENTER-EXECUTION-WITNESS/1.0` (`BAR_INCREMENT=0`, `PUBLIC_DATA_ONLY=True`, typed `bot_MISS`). Preserves all `677` prior studies untouched (`677 + 5 = 682` total studies across `38` suites). Full narrative synthesis in [`docs/Programme_104A_Master_Summary.md`](docs/Programme_104A_Master_Summary.md).
+- **Six Forensic Upgrades Applied (`A104-1`–`A104-6` + `DRIFT-32`, see [`docs/AUDIT_104A_v37.md`](docs/AUDIT_104A_v37.md))**: Packaged 8 AST-valid, zero-bare-assert, import-safe modules in [`src/enter_conjectures/suite_104a/`](src/enter_conjectures/suite_104a/) with env-configurable defaults (zero `/tmp/` or `/content/drive` literals), deferred figure-dir creation, and strict `allow_nan=False`; excluded `.pytest_cache` junk; sealed all **44 artifacts** (38 result files + 6 300-DPI PNGs in `results/104A/figures/`) in dual-schema [`results/104A/SHA256_MANIFEST_104A.json`](results/104A/SHA256_MANIFEST_104A.json); rebuilt pure-Python AST-valid [`notebooks/Programme_104A_5Studies.ipynb`](notebooks/Programme_104A_5Studies.ipynb) (14 cells, 7 AST-valid code cells); added [`studies/104A_run_suite.py`](studies/104A_run_suite.py) (`verify`, `summary`, `run`); and built 13 zero-bare-assert dual-mode tests in [`tests/test_suite_104a.py`](tests/test_suite_104a.py).
+- **Live Grader `v2.22.0` Results (`results/grader/`)**: Suite `104A` achieves **`5/5` `S1_GOLD` (`100.0`) / `A+`** with a **tied-highest suite mean composite priority score (`87.8`)** across all 38 suites (`682` studies).
+
+| Arm | Version | Witness Status | Grader `v2.22.0` | Key Verified Live-Rerun Highlights (`ENTER-SIS 4.4`, `enter-genomics v0.10.0`) |
+| :--- | :--- | :--- | :--- | :--- |
+| **`104AvA`** | `v9.0` | `VALIDATED` | `S1_GOLD` / `A+` (`87.8`) | Live Ensembl GRCh38 **35/35** (`SYN1` explicitly typed `CHR_X_NOT_COVERED`); **0/1,020** Bryois SMR/coloc pass 4-gate H2 (`SYN2` & `BCHE` prior-sensitive); **1/299** Adams TWAS FDR < 0.05 (**`ACHE` $	o$ `sleepProb`**, $Z=+3.88$, FDR=0.0313); **FAAH C385A** null for atypical fatigue ($p=0.748$) & melancholic ($p=0.419$). |
+| **`104AvB`** | `v6.0` | `VALIDATED` | `S1_GOLD` / `A+` (`87.8`) | Zero-overlap STRING v12 (cutoff 700): `Maca_Composite_All32` ($Z=-4.854$) & `Combo_Riluzole_Maca` ($Z=-4.425$), **50/50** CAT(0) (`15/50` strict), but **91/95 (95.8%)** `SINGLE_HUB_DOMINATED` (`SIRT1`/`CREB1`/`DLG4`/`AKT1`) and **12/12** M7 RVW `CUTOFF_SENSITIVE`; 20/20 empirical bridge hubs FDR=0.0133 (`NOS1AP`, `IAH1`, `SLC17A7`, `SLC6A4`, `DAGLA`). |
+| **`104AvC`** | `v6.0` | `VALIDATED` | `S1_GOLD` / `A+` (`87.8`) | `GSE53987` 3-region cortical contrasts: **4/165** FDR < 0.05 (led by `PFC_BA46` `Ratio_Mito_Survival_BCL2_vs_BAX`, $t=-4.166$, FDR=0.0107; **8/31** survive cell-adj); M3-quarantined 2-cohort dlPFC MDD meta (`GSE53987`+`GSE101521`): **`BDNF`** survives FDR=0.0186 ($Z=-2.958$), **`NTRK2`** nominal ($Z=-2.378$), **`TFAM`** quarantined (`CONE_DISCORDANT`). |
+| **`104AvD`** | `v6.0` | `VALIDATED` | `S1_GOLD` / `A+` (`87.8`) | 5-cohort blood/PBMC NLR adjustment attenuates `MMP9` (**58.0%**) & `SIRT3` (**53.9%**), while **`TNF`** strengthens ($Z=+2.922$, $p=0.0035$) & **`TLR2`** survives; `GSE19738` paired ex vivo LPS **`Maca_Tier3_Mito_Transl`** is a true `POLYGENIC_PASS` ($t=+4.722$, FDR=$1.01	imes 10^-4$, $\eta_1=0.1976$); LOCO AUC **PBMC 0.841** vs **Whole Blood 0.453**. |
+| **`104AvE`** | `v6.0` | `VALIDATED` | `S1_GOLD` / `A+` (`87.8`) | **11/16** LINCS L1000 stacks achieve 6/6 concordant axis reversal at IUT FDR < 0.05, led by **`Combo_Riluzole_Maca_GR`** (mean $Z=-0.732$, simplex worst $Z=-0.336$, FDR=0.0052) & **`Combo_Bup_Ril_OEA_GR`** (FDR=0.0016); **LIVE OpenFDA FAERS True-PS (6/6 OK)**: **Riluzole** 6.79% neuropsych AE share (47% True-PS) vs **Bupropion** 18.94% (59% True-PS) & SSRIs 16.7–17.3%; **Mifepristone** 2.99% share (88% True-PS). |
+
+### Suite `104A` Publication Figures (300 DPI)
+
+| Arm Figure | File |
+| :--- | :--- |
+| Fig 1: `104AvA` v9 Genetics, Multi-Prior Coloc & Adams TWAS | [`results/104A/figures/Fig1_104AvA_v9_Genetics_MultiPrior_TWAS.png`](results/104A/figures/Fig1_104AvA_v9_Genetics_MultiPrior_TWAS.png) |
+| Fig 2: `104AvB` v6 STRING v12 Network & Empirical Bridge Hubs | [`results/104A/figures/Fig2_104AvB_v6_STRING_Network_BridgeHubs.png`](results/104A/figures/Fig2_104AvB_v6_STRING_Network_BridgeHubs.png) |
+| Fig 3: `104AvC` v6 Postmortem Brain & dlPFC M3 Meta-Analysis | [`results/104A/figures/Fig3_104AvC_v6_Postmortem_Brain_dlPFC.png`](results/104A/figures/Fig3_104AvC_v6_Postmortem_Brain_dlPFC.png) |
+| Fig 4: `104AvD` v6 Blood NLR Attenuation & Ex Vivo LPS Lockdown | [`results/104A/figures/Fig4_104AvD_v6_Blood_NLR_LPS_Lockdown.png`](results/104A/figures/Fig4_104AvD_v6_Blood_NLR_LPS_Lockdown.png) |
+| Fig 5: `104AvE` v6 LINCS 6-Axis Stacks & Live OpenFDA FAERS | [`results/104A/figures/Fig5_104AvE_v6_LINCS_Stacks_LiveFAERS.png`](results/104A/figures/Fig5_104AvE_v6_LINCS_Stacks_LiveFAERS.png) |
+| Contact Sheet: Suite `104A` vNext 5-Arm QA Overview | [`results/104A/figures/Study_104A_vNext_contact_sheet.png`](results/104A/figures/Study_104A_vNext_contact_sheet.png) |
+
+## Suite `074D` v5.0 (`v36.0.0`, `074DvB` – `074DvF`, 5 Live-Rerun Arms, `ENTER-SIS 4.4`, `enter-genomics`)
+
+- **Scope & Governance**: **5 live-rerun Schizophrenia–Atherosclerosis Paradox multi-omic arms** (`074DvB`–`074DvF` v5.0) resolving why schizophrenia carries excess cardiovascular mortality despite near-zero global genetic correlation ($r_g$) with CAD/CAC, executed under **`ENTER-SIS 4.4`** using `cheungngo/enter-genomics` (`enter_core 2.1.0`, `enter_coloc 3.1.0`, `enter_cell 0.1.0`, `BAR_INCREMENT=0`, `STRICT_RFC8259_JSON=True`, `MISSING_AS_ZERO=False`, explicit Mechanistic Ceilings). Preserves all `672` prior studies untouched (`672 + 5 = 677` total studies across `37` suites). Full narrative synthesis in [`docs/Programme_074D_Master_Summary.md`](docs/Programme_074D_Master_Summary.md).
+- **Six Forensic Upgrades Applied (`D074-1`–`D074-6` + `DRIFT-31`, see [`docs/AUDIT_074D_v36.md`](docs/AUDIT_074D_v36.md))**: Packaged 7 AST-valid, zero-bare-assert importable modules in [`src/enter_conjectures/suite_074d/`](src/enter_conjectures/suite_074d/) with env-configurable paths (zero `/tmp/` or `/content/drive` literals), sealed all **45 artifacts** (including 5 300-DPI PNGs in `results/074D/figures/`) in dual-schema [`results/074D/SHA256_MANIFEST_074D.json`](results/074D/SHA256_MANIFEST_074D.json), rebuilt pure-Python AST-valid [`notebooks/Programme_074D_5Studies.ipynb`](notebooks/Programme_074D_5Studies.ipynb) (14 cells, 7 AST-valid code cells — replacing IPython `%%writefile`/`!` magics), added [`studies/074D_run_suite.py`](studies/074D_run_suite.py) (`verify`, `summary`, `run`), and built 13 zero-bare-assert dual-mode tests in [`tests/test_suite_074d.py`](tests/test_suite_074d.py).
+- **Live Grader `v2.21.0` Results (`results/grader/`)**: Suite `074D` achieves **`5/5` `S1_GOLD` (`100.0`) / `A+`** with a **tied-highest suite mean composite priority score (`87.8`)** across all 37 suites (`677` studies).
+
+| Arm | Version | Two-Axis Grade | Grader `v2.21.0` | Key Verified Live-Rerun Highlights (`ENTER-SIS 4.4`, `enter-genomics`) |
+| :--- | :--- | :--- | :--- | :--- |
+| **`074DvB`** | `v5.0` | `S1 / A+` | `S1_GOLD` / `A+` (`87.8`) | Local $r_g$ variance ratio **2.39×** (SCZ×CAD, Levene $p=3.90	imes 10^{-26}$, **99.66%** sign cancellation) & **1.88×** (SCZ×CAC, $p=7.35	imes 10^{-14}$, **97.01%**); **4 CAD colocs** (`SPARCL1 0.996`, `C4A 0.892`, `ERBB2 0.728`, `PTK2B 0.708`); 3-way partition separates lipid-mediated `NFKB1` (`0.801`) from lipid-independent `PTK2B` (`0.714`) & `SPARCL1` (`0.586`). |
+| **`074DvC`** | `v5.0` | `S1 / A+` | `S1_GOLD` / `A+` (`87.8`) | **72,344-cell** human plaque atlas (`GSE159677`/`131778`/`155512`): VSMC-vs-Endo inversions (`HLA-DRB5` $Z=+6.58$, `HLA-DRA` $Z=+4.26$, opposite sign); 21,165-cell dual-bed CR2 VSMC LTO (`NRGN` $
+ho=-0.301$, `SPARCL1` $-0.274$, `CBX6` $-0.142$, `CALR` $+0.120$, `PTK2B` $+0.074$); `6/6` paracrine L–R pairs FDR < 0.05. |
+| **`074DvD`** | `v5.0` | `S1 / A+` | `S1_GOLD` / `A+` (`87.8`) | Two-cohort bulk carotid replication (`GSE43292` + `GSE28829`, $
+ho=+0.766$, $p=2.04	imes 10^{-7}$); Mac/VSMC/Endo deconvolution attenuates median $|t|$ by **67.4%** (`SPARCL1 -97.5%`, `PTK2B -93.4%`); 10k-perm enrichment collapses (`1.52×, p=0.0008 → 1.03×, p=0.396`); sole genome-wide intrinsic survivor: **`SLC7A11`**. |
+| **`074DvE`** | `v5.0` | `S1 / A+` | `S1_GOLD` / `A+` (`87.8`) | **Zero** colocalization with ischemic stroke (`GIGASTROKE` max `0.118`) or AF (`AFGenPlus` max `0.113`); 5-ancestry GLGC LDL-C fine-mapping resolves `C4A` (`cs95: 2→1`, `PIP=0.991`), `AGER` (`3→1`, `0.966`), `HELLS` (`0.895`, $I^2=0\%$), `CDKN2A` (`18→3`, `0.825`), `NFKB1` (`6→2`, `0.727`). |
+| **`074DvF`** | `v5.0` | `S1 / A+` | `S1_GOLD` / `A+` (`87.8`) | `GSE46394` artery 450K epigenetic clock acceleration ($t=10.19$, $p=1.94	imes 10^{-13}$); canonical inverse promoter DNAm-to-plaque-mRNA silencing across **17,053 genes** ($
+ho=-0.1913$, $p=3.14	imes 10^{-140}$); top `5/6` 6-arm master hubs: **`SPARCL1`**, **`PTK2B`**, **`NFKB1`**. |
+
+### Suite `074D` Publication Figures (300 DPI)
+
+| Arm Figure | File |
+| :--- | :--- |
+| `074DvB` v5 Coloc, HyPrColoc & Local $r_g$ Paradox | [`results/074D/figures/074DvB_v5_coloc_hyprcoloc_paradox.png`](results/074D/figures/074DvB_v5_coloc_hyprcoloc_paradox.png) |
+| `074DvC` v5 72k-Cell Plaque Atlas & Dual-Bed LTO | [`results/074D/figures/074DvC_v5_plaque_atlas_LTO.png`](results/074D/figures/074DvC_v5_plaque_atlas_LTO.png) |
+| `074DvD` v5 Bulk Replication & Compositional Attenuation | [`results/074D/figures/074DvD_v5_bulk_compadj_6layer.png`](results/074D/figures/074DvD_v5_bulk_compadj_6layer.png) |
+| `074DvE` v5 Vascular Specificity & 5-Ancestry LDL | [`results/074D/figures/074DvE_v5_vascular_5ancestry.png`](results/074D/figures/074DvE_v5_vascular_5ancestry.png) |
+| `074DvF` v5 Artery Epigenetics & 6-Arm Master | [`results/074D/figures/074DvF_v5_epigenetic_6arm_master.png`](results/074D/figures/074DvF_v5_epigenetic_6arm_master.png) |
+
+## Suite `082A` vNext (`v35.0.0`, `082AvB` v10.0 – `082AvG` v5.0, 6 Live-Rerun Arms, `ENTER-SIS 4.4`, `enter-genomics v0.10.0`)
+
+- **Scope & Governance**: **6 live-rerun hexa-arm Major Depressive Disorder (MDD) symptom multi-omics & pharmacovigilance arms** (`082AvB` v10.0 through `082AvG` v5.0) dissecting the 12 Adams 2024 PGCv1.0 MDD symptom GWAS under **`ENTER-SIS 4.4`** using `cheungngo/enter-genomics v0.10.0` (`enter_core v2.1.0`, `PUBLIC_DATA_ONLY=true`, `BAR_INCREMENT=0`, `bot_MISS != 0.0`, `ENTER-EXECUTION-WITNESS/1.0`, `6/6` arms `4/4` witness gates PASS). Preserves all `666` prior studies untouched (`666 + 6 = 672` total studies across `36` suites). Full narrative synthesis in [`docs/Programme_082A_Master_Summary.md`](docs/Programme_082A_Master_Summary.md).
+- **Six Forensic Upgrades Applied (`A082-1`–`A082-6` + `DRIFT-30`, see [`docs/AUDIT_082A_v35.md`](docs/AUDIT_082A_v35.md))**: Packaged 9 AST-valid, zero-bare-assert importable modules in [`src/enter_conjectures/suite_082a/`](src/enter_conjectures/suite_082a/) with env-configurable paths (zero `/tmp/` or `/content/drive` literals), replaced 12 bare `assert`s with explicit `RuntimeError` guards, deferred all 7 import-time `mkdir()` calls, enforced `allow_nan=False` on all 7 `json.dump(s)` calls, sealed all **34 artifacts** (21 CSVs + 6 witnesses + 7 300-DPI PNGs) in dual-schema [`results/082A/SHA256_MANIFEST_082A.json`](results/082A/SHA256_MANIFEST_082A.json), scrubbed portable [`notebooks/Programme_082A_6Studies.ipynb`](notebooks/Programme_082A_6Studies.ipynb) (18 cells, 9 AST-valid code cells), added [`studies/082A_run_suite.py`](studies/082A_run_suite.py) (`verify`, `summary`, `run`), and built 14 zero-bare-assert dual-mode tests in [`tests/test_suite_082a.py`](tests/test_suite_082a.py).
+- **Live Grader `v2.20.0` Results (`results/grader/`)**: Suite `082A` achieves **`6/6` `S1_GOLD` (`100.0`) / `A+`** with the **highest suite mean composite priority score (`87.8`)** across all 36 suites (`672` studies).
+
+| Arm | Version | Witness Gates | Grader `v2.20.0` | Key Verified Live-Rerun Highlights (`ENTER-SIS 4.4`, `enter-genomics v0.10.0`) |
+| :--- | :--- | :--- | :--- | :--- |
+| **`082AvB`** | `v10.0` | `4/4 PASS` | `S1_GOLD` / `A+` (`87.8`) | 1,536 Bryois SMR/Coloc rows: Oligodendrocyte **`LIMD1 → MDD6_Fatigue`** sole Tier-1 anchor (`PP.H4=0.9121`, `b_cis_IVW=-0.1691`, `p=3.56e-4`, `p_HEIDI=0.1434`); `LARS2` distinct (`PP.H3=0.8203`); CGR bridge loci null (`max PP.H4=0.0664`). |
+| **`082AvC`** | `v5.0` | `4/4 PASS` | `S1_GOLD` / `A+` (`87.8`) | 72-donor `GSE213982` snRNA-seq vs `GSE101521` bulk: neuronal `Mito_Translation_OXPHOS` collapse in Inh (`beta=-0.3196`, `FDR=0.0242`) & ExN (`beta=-0.3079`, `p=0.0235`) masked in bulk (`beta=+0.0062`, `p=0.9622`; 3/7 modules masked); OPC `MBP` elevated (`log2FC=+0.6498`, `FDR=0.0136`); insomnia (`MDD4a_SleepProb`) top concordance (`rho=+0.3516`, `p=0.0208`). |
+| **`082AvD`** | `v6.0` | `4/4 PASS` | `S1_GOLD` / `A+` (`87.8`) | 182 Visium sections (`GSE333974` + `GSE307403`): `Purinergic_Glu_Triad` uncouples in MDD (`-32.32%`, `d=-0.5653`, `p_perm=0.0180`); `NAMPT-SLC1A3` #1 shared 3-disorder GLS hit (`z=-2.0669`, `p=0.0387`); `PPP1CB-DLG4` hyper-couples in SCZ (`+98.88%`, `p_perm=0.0430`); 12/12 LODO sign-stable. |
+| **`082AvE`** | `v8.0` | `4/4 PASS` | `S1_GOLD` / `A+` (`87.8`) | 288 bidirectional MR + 236 MVMR (`200/236` `F_cond>=10`, 20 `FDR<0.05`): **BMI opposing polarity** (`WtGain +0.9087` vs `WtLoss -0.5655`, `Z=14.63`); MVMR unmasks **Triglycerides → Anhedonia** (`b=+0.2985`, `FDR=8.78e-4`), **Depressed Mood** (`b=+0.3088`, `FDR=0.0147`), and **T2D → WtGain** (`b=+0.0883`, `FDR=0.0310`). |
+| **`082AvF`** | `v6.0` | `4/4 PASS` | `S1_GOLD` / `A+` (`87.8`) | 5 blood cohorts + `GSE19738` paired LPS (`n=65` pairs): MDD leukocytes lock down ex vivo LPS shutdown across `082A_Mito_Translation` (`beta=+0.4869`, `FDR=0.0005`), `CGR_Kennedy_Phospholipid` (`+0.4565`, `FDR=0.0038`), & `082A_Mito_OXPHOS` (`+0.2975`, `FDR=0.0038`); Acute-vs-Remitted `082A_NAD_Salvage_Purinergic` (`b_DL=+1.0134`, `FDR=0.0030`); 4-to-1 LOCO mean AUC `0.6443` (`5/10` `p_perm<0.05`). |
+| **`082AvG`** | `v5.0` | `4/4 PASS` | `S1_GOLD` / `A+` (`87.8`) | 210 LINCS pairs + live 8/8 OpenFDA FAERS True-PS (`206` True-PS reports): **`Bupropion + Riluzole`** sole 6/6 concordant pair (`mean Z=-0.574`, `p_IUT=0.0004`, `FDR_28=0.0112`, `PPD haz Z=-0.401`); `Fluoxetine` PPD mimicry (`Z=+2.637`); live FAERS confirms Roflumilast catabolic weight-loss (`40.4%`) & Bupropion seizure guardrail (`31.6%`). |
+
+### Suite `082A` Publication Figures (300 DPI)
+
+| Contact Sheet & Key Arm Figures | File |
+| :--- | :--- |
+| Contact Sheet (All 6 Arms) | [`results/082A/figures/Study_082A_vNext_Contact_Sheet.png`](results/082A/figures/Study_082A_vNext_Contact_Sheet.png) |
+| `082AvB` v10 Bryois Coloc & 3p21.31 | [`results/082A/figures/Fig1_082AvB_v10_Bryois_Coloc.png`](results/082A/figures/Fig1_082AvB_v10_Bryois_Coloc.png) |
+| `082AvC` v5 snRNA-seq vs Bulk Masking | [`results/082A/figures/Fig2_082AvC_v5_snRNA_vs_Bulk.png`](results/082A/figures/Fig2_082AvC_v5_snRNA_vs_Bulk.png) |
+| `082AvD` v6 Visium Spatial Coupling | [`results/082A/figures/Fig3_082AvD_v6_Visium_Spatial.png`](results/082A/figures/Fig3_082AvD_v6_Visium_Spatial.png) |
+| `082AvE` v8 MVMR & Appetite Polarity | [`results/082A/figures/Fig4_082AvE_v8_MVMR_Polarity.png`](results/082A/figures/Fig4_082AvE_v8_MVMR_Polarity.png) |
+| `082AvF` v6 Ex Vivo LPS Lockdown | [`results/082A/figures/Fig5_082AvF_v6_LPS_Lockdown.png`](results/082A/figures/Fig5_082AvF_v6_LPS_Lockdown.png) |
+| `082AvG` v5 Repurposing & Live FAERS True-PS | [`results/082A/figures/Fig6_082AvG_v5_Live_FAERS_TruePS.png`](results/082A/figures/Fig6_082AvG_v5_Live_FAERS_TruePS.png) |
 
 ## Suite `103E` vNext (`v34.0.0`, `103EvA` v9.0 – `103EvG` v4.0, 7 Live-Rerun Arms, `ENTER-SIS 4.4`, `enter-genomics v0.10.0`)
 
@@ -51,7 +412,8 @@ integrated_grader:
 | **`103EvB`** | `v4.0` | `COMPLETED` / `VALIDATED` | `S1_GOLD` / `A+` (`87.8`) | Live MyGene `206792_x_at` → `['CIST1', 'PDE4C']`; `PDE4B` **385.8×** higher than `PDE4C` in AD LS (`21.605` vs `0.056` CPM); condition number **`12,049.71`** (`is_distinguishable=False`). |
 | **`103EvC`** | `v7.0` | `COMPLETED` / `VALIDATED` | `S1_GOLD` / `A+` (`87.5`) | Live Ensembl `CRLF2` PAR1 (`chrY:1,190,490–1,212,723`, typed `CHR_X_NOT_COVERED`); 19-slide Visium (`GSE197023`) immune residualization attenuates `Mast_5LOX × ILC2` by **108.0%** (`+0.0335→-0.0027`); `ILC2` cis-$\chi^2=7.034$ ($q=0.021$) collapses to `1.450` without 5q31/2q12. |
 | **`103EvD`** | `v10.0` | `COMPLETED` / `VALIDATED` | `S1_GOLD` / `A+` (`87.5`) | Live EBI GWAS Catalog v2 3/3 OK; `AMP_BALANCE_Z` ($eta=-1.568, q=1.03	imes10^{-12}, I^2=0.0\%$) & `GPCR_CAMP_SWITCH_Z` ($eta=+2.136, q=9.56	imes10^{-10}, I^2=39.3\%$); `CST6` max `PP.H4=0.0345` vs `PP.H3=0.6432`. |
-| **`103EvE`** | `v5.0` | `COMPLETED` / `VALIDATED` | `S1_GOLD` / `A+` (`87.8`) | **0/7** bulk axis-pair correlations survive NNLS deconvolution at DL $q<0.05$; **22/56** (39.3%) genes invert polarity between biopsy (`GSE193309`) & tape-strip (`GSE199046`, median $ho=0.0946$); Crisaborole remodels `13/32` features vs Dupilumab `4/35`. |
+| **`103EvE`** | `v5.0` | `COMPLETED` / `VALIDATED` | `S1_GOLD` / `A+` (`87.8`) | **0/7** bulk axis-pair correlations survive NNLS deconvolution at DL $q<0.05$; **22/56** (39.3%) genes invert polarity between biopsy (`GSE193309`) & tape-strip (`GSE199046`, median $
+ho=0.0946$); Crisaborole remodels `13/32` features vs Dupilumab `4/35`. |
 | **`103EvF`** | `v4.0` | `COMPLETED` / `VALIDATED` | `S1_GOLD` / `A+` (`87.8`) | PBMC AD EWAS (`GSE152084`, 4,640 CpGs) $\lambda_{	ext{GC}}$ collapses **`21.4843 → 2.0570`** (**-94.84%**; `3,036 → 66` $q<0.05$ CpGs); NB-UVB (`GSE63315`) reverses 49 vs 138 refractory scars; `RM_E057_H3K4me1` CGI-adj `OR=2.1972` ($p=2.46	imes10^{-6}$). |
 | **`103EvG`** | `v4.0` | `COMPLETED` / `VALIDATED` | `S1_GOLD` / `A+` (`87.5`) | Live 8/8 OpenFDA FAERS True-PS: Ped Montelukast purity **53.0%**, NP share **60.38%** vs Adult **6.38%** (**9.46×**) & Ped Non-PS **2.13%** (**28.3×**); BrainSpan `GPR17` ($p=9.72	imes10^{-11}$) & `OPC_Myelin_Window` ($p=2.11	imes10^{-13}$) survive `ICC=0.50` DEFF; raw BrainSpan zip HTML error logged as typed `bot_MISS[HTML_ERROR_DOCUMENT]`. |
 
@@ -406,13 +768,13 @@ Any bot or agent reading, summarizing, or extending this repository **MUST** obe
 
 ### 1.2 Fast-Path Decision Tree for Agents
 
-* **Want pre-graded, normalized tables across all 666 studies without writing custom parsers?**
+* **Want pre-graded, normalized tables across all 913 studies without writing custom parsers?**
 
-  → Read the natively integrated grader artifacts directly in `results/grader/` (`results/grader/study_grades_666.json`, `results/grader/finding_grades_all_666_studies.json`, `results/grader/conjecture_hypothesis_grades_342.json`, `results/grader/atlas_v9_target_grades_29.json`, `results/grader/GRADING_MASTER_REPORT.md`).
+  → Read the natively integrated grader artifacts directly in `results/grader/` (`results/grader/study_grades_913.json`, `results/grader/finding_grades_all_913_studies.json`, `results/grader/conjecture_hypothesis_grades_342.json`, `results/grader/atlas_v9_target_grades_29.json`, `results/grader/GRADING_MASTER_REPORT.md`).
 
 * **Want to verify cryptographic integrity of this repo offline?**
 
-  → Run `python3 -m pytest -q && python3 -O -m pytest -q` (expects **`337 passed`** in both modes — including 15 dual-mode Suite `103E` tests and 10 dual-mode Suite `103B` tests, 12 dual-mode Suite `086S` tests, 10 dual-mode Suite `106B` tests, 10 dual-mode Suite `105B` tests, 12 dual-mode Suite `105A` tests, 23 dual-mode Suite `106A` tests, 8 dual-mode Suite `111D` tests, 9 dual-mode Suite `111C` tests, 8 Suite `111B` (`v2.2.0`) tests, 9 Suite `111A` tests, 10 Suite `110D` tests, 8 Suite `110B` tests, 17 Suite `110C` tests, 6 Suite `110A` tests, 6 Suite `ENTERGENO3` tests, 8 Suite `109D` tests, 7 Suite `109C` tests, and 9 integrated grader tests).
+  → Run `python3 -m pytest -q && python3 -O -m pytest -q` (expects **`485 passed`** in both modes — including 9 dual-mode Suite `104D` tests, 9 dual-mode Suite `091K` tests, 9 dual-mode Suite `091L` tests, 9 dual-mode Suite `104C` tests, 9 dual-mode Suite `091J` tests, 9 dual-mode Suite `011C` tests, 9 dual-mode Suite `104B` tests, 9 dual-mode Suite `107A` tests, 9 dual-mode Suite `094I` tests, 13 dual-mode Suite `087G` tests, 14 dual-mode Suite `084C` tests, 13 dual-mode Suite `104A` tests, 13 dual-mode Suite `074D` tests, 14 dual-mode Suite `082A` tests, 15 dual-mode Suite `103E` tests and 10 dual-mode Suite `103B` tests, 12 dual-mode Suite `086S` tests, 10 dual-mode Suite `106B` tests, 10 dual-mode Suite `105B` tests, 12 dual-mode Suite `105A` tests, 23 dual-mode Suite `106A` tests, 8 dual-mode Suite `111D` tests, 9 dual-mode Suite `111C` tests, 8 Suite `111B` (`v2.2.0`) tests, 9 Suite `111A` tests, 10 Suite `110D` tests, 8 Suite `110B` tests, 17 Suite `110C` tests, 6 Suite `110A` tests, 6 Suite `ENTERGENO3` tests, 8 Suite `109D` tests, 7 Suite `109C` tests, and 9 integrated grader tests).
 
 * **Want raw empirical JSON/CSV outputs for a specific study ID (e.g., `109AvN`, `109BvD`, `083HvP`)?**
 
@@ -422,9 +784,9 @@ Any bot or agent reading, summarizing, or extending this repository **MUST** obe
 
   → Read **Section 5.3 (`DRIFT-01`–`DRIFT-28`)** first.
 
-## 2. Master 35-Suite Machine-Indexable Registry (`666` Studies)
+## 2. Master 49-Suite Machine-Indexable Registry (`913` Studies)
 
-Every suite in `enter-conjectures v34.0.0` maps deterministically to a Python package under `src/enter_conjectures/`, a CLI runner under `studies/`, a results directory under `results/`, a cryptographic SHA-256 manifest, an audit document under `docs/`, and a portable Jupyter notebook under `notebooks/`.
+Every suite in `enter-conjectures v48.0.0` maps deterministically to a Python package under `src/enter_conjectures/`, a CLI runner under `studies/`, a results directory under `results/`, a cryptographic SHA-256 manifest, an audit document under `docs/`, and a portable Jupyter notebook under `notebooks/`.
 
 | \# | Suite ID | Wave | Studies | Release | Governance | Package (`src/enter_conjectures/`) | CLI Runner (`studies/`) | Results Dir & Manifest | Audit Doc (`docs/`) | 
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | 
@@ -463,7 +825,21 @@ Every suite in `enter-conjectures v34.0.0` maps deterministically to a Python pa
 | 33 | **`086S`** | `NEW_V11_V32` | 5 | `v32.0.0` | `ENTER-SIS 4.4` | `suite_086s/` (9 mods) | `086S_run_suite.py` | `results/086S/` · `SHA256_MANIFEST_086S.json` | `AUDIT_086S_v32.md` |
 | 34 | **`103B`** | `NEW_V11_V33` | 7 | `v33.0.0` | `ENTER-SIS 4.4` | `suite_103b/` (10 mods) | `103B_run_suite.py` | `results/103B/` · `SHA256_MANIFEST_103B.json` | `AUDIT_103B_v33.md` |
 | 35 | **`103E`** | `NEW_V11_V34` | 7 | `v34.0.0` | `ENTER-SIS 4.4` | `suite_103e/` (11 mods) | `103E_run_suite.py` | `results/103E/SHA256_MANIFEST_103E.json` | AD cis-MR prior sens., PDE4C forensic audit, 19-slide Visium, chr11q13.1 coloc, NNLS/tape-strip, PBMC $\lambda_{\text{GC}}$/UVB & live 8/8 OpenFDA FAERS True-PS |
-| **Total** | **35 Suites** | **2 Waves** | **666** | **`v34.0.0`** | **ENTER-SIS 4.4** | **35 suite packages** | **35 unified CLIs** | **35+ manifests** | **Full EC-2026 Open-Access Genomics Corpus** |
+| 36 | **`082A`** | `NEW_V11_V35` | 6 | `v35.0.0` | `ENTER-SIS 4.4` | `suite_082a/` (9 mods) | `082A_run_suite.py` | `results/082A/SHA256_MANIFEST_082A.json` | Hexa-arm MDD symptom multi-omics: Bryois LIMD1 coloc, 72-donor snRNA bulk masking, 182-section Visium, BMI/TG MVMR, ex vivo LPS lockdown & live 8/8 OpenFDA FAERS True-PS |
+| 37 | **`074D`** | `NEW_V11_V36` | 5 | `v36.0.0` | `ENTER-SIS 4.4` | `suite_074d/` (7 mods) | `074D_run_suite.py` | `results/074D/SHA256_MANIFEST_074D.json` | SCZ–Atherosclerosis Paradox: local $r_g$ sign cancellation (99.66%), 72k-cell plaque atlas, bulk compositional collapse (`SLC7A11`), Stroke/AF specificity, 5-ancestry LDL & artery 450K silencing |
+| 38 | **`104A`** | `NEW_V11_V37` | 5 | `v37.0.0` | `ENTER-SIS 4.4` | `suite_104a/` (8 mods) | `104A_run_suite.py` | `results/104A/SHA256_MANIFEST_104A.json` | Maca (*Lepidium meyenii*) fatigue/avolition: Ensembl 35/35, STRING bridges, dlPFC `BDNF`, blood NLR & LPS `Mito_Transl`, LINCS 6-axis + live OpenFDA FAERS True-PS |
+| 39 | **`084C`** | `NEW_V11_V38` | 20 | `v38.0.0` | `ENTER-SIS 4.4` | `suite_084c/` (8 mods) | `084C_run_suite.py` | `results/084C/SHA256_MANIFEST_084C.json` | Breast cancer, ageing & cellular maintenance: LOO-`SIRT5` refutation, MDD×BC TOST null, 6-tumor Visium, $N=3,062$ 24-module meta, CPTAC/DepMap CCT-TRiC, FAERS & external AUROC `0.983` |
+| 40 | **`087G`** | `NEW_V11_V39` | 13 | `v39.0.0` | `ENTER-SIS 4.4` | `suite_087g/` (8 mods) | `087G_run_suite.py` | `results/087G/SHA256_MANIFEST_087G.json` | Cross-NCD Heart–Vascular–Neurodegenerative–Psychiatric Resilience Atlas: 42-module backbone, AD/VaD/FTLD-U convergence, AF divergence, live GTEx v10 eQTL/sQTL flips, FAERS True-PS, 500-null CV & 24-hypothesis ledger |
+| 41 | **`094I`** | `NEW_V11_V40` | 13 | `v40.0.0` | `ENTER-SIS 4.4` | `suite_094i/` (9 mods) | `094I_run_suite.py` | `results/094I/SHA256_MANIFEST_094I.json` | PTSD Molecular Resilience, Epigenomics & Neuropsychiatric Systems Atlas: 10 GEO cohorts ($n=2,244$), DEX FKBP5/20-module response, 5-tissue eQTL ACAT, 1000G $F_{ST}$, Ledoit–Wolf decoherence, FAERS True-PS & WTC→MRS transport collapse |
+| 42 | **`107A`** | `NEW_V11_V41` | 6 | `v41.0.0` | `ENTER-SIS 4.4` | `suite_107a/` (6 mods) | `107A_run_suite.py` | `results/107A/SHA256_MANIFEST_107A.json` | Low-dose nocturnal valproate (`300 mg QHS`) in luteal–menstrual withdrawal: live GTEx v10 `ABAT`/`SLC12A5` sQTLs, `GSE53987` Female×MDD TBR, luteal/PCOS meta, STRING v12 Pareto HDAC-free mimetic, ChromHMM fetal poising & FAERS F15–49 True-PS |
+| 43 | **`104B`** | `NEW_V11_V42` | 25 | `v42.0.0` | `ENTER-SIS 4.4` | `suite_104b/` (12 mods) | `104B_run_suite.py` | `results/104B/SHA256_MANIFEST_104B.json` | 25-study Maca, mitochondrial translation & corticolimbic resilience audit: whole-blood MitoCarta replication ($g=-0.248$), `FRS 1.0` AUROC `0.664`, cortical lifespan coupling, FAERS True-PS, 1,000-null falsification & 26-target atlas |
+| 44 | **`011C`** | `NEW_V11_V43` | 25 | `v43.0.0` | `ENTER-SIS 4.4` | `suite_011c/` (10 mods) | `011C_run_suite.py` | `results/011C/SHA256_MANIFEST_011C.json` | 25-study ASD developmental genomics, snRNA-seq, bulk cortex, DNAm, blood quarantine, FAERS & CGR clinical audit: BrainSpan ICC `0.724`, Velmeshev null, 75.1% glial attenuation, 24/24 audits & 48-claim atlas |
+| 45 | **`091J`** | `NEW_V11_V44` | 25 | `v44.0.0` | `ENTER-SIS 4.4` | `suite_091j/` (33 mods) | `091J_run_suite.py` | `results/091J/SHA256_MANIFEST_091J.json` | 25-study psychedelic neuroplasticity, psychiatric genetics & translational genomics atlas: 1mo TOST 36.41%, pseudoreplication 0/11, 5-disorder P01 SCZ OR 13.93, iPSC rho +0.7104, 24 audits & 48-claim atlas |
+| 46 | **`104C`** | `NEW_V11_V45` | 27 | `v45.0.0` | `ENTER-SIS 4.4` | `suite_104c/` (7 mods) | `104C_run_suite.py` | `results/104C/SHA256_MANIFEST_104C.json` | 27-study human molecular resilience, ME/CFS, Long COVID, OCD/anxiety/sleep, FRS 2.0 zero-refit, `104CvU` mitochondrial vs ribosomal falsification, Maca proxy elimination & AnAge Build 15 longevity atlas |
+| 47 | **`091L`** | `NEW_V11_V46` | 25 | `v46.0.0` | `ENTER-SIS 4.4` | `suite_091l/` (15 mods) | `091L_run_suite.py` | `results/091L/SHA256_MANIFEST_091L.json` | 25-study psychedelic neuroplasticity, bioenergetics, glial/spatial, neuroimmune, ageing & psychiatric genetics atlas: 48 modules, 36 audits, Schmidt iPSC `1,396` DEGs & `M6` best-supported model |
+| 48 | **`091K`** | `NEW_V11_V47` | 25 | `v47.0.0` | `ENTER-SIS 4.4` | `suite_091k/` (32 mods) | `091K_run_suite.py` | `results/091K/SHA256_MANIFEST_091K.json` | 25-study psychedelic neuroplasticity, CGR extension, 11-structure PDB pharmacology, FAERS/ClinicalTrials safety, PGC cross-ancestry GWAS & unified `091J+091K` Evidence Atlas (`123` nodes / `122` edges, `48` claims) |
+| 49 | **`104D`** | `NEW_V11_V48` | 27 | `v48.0.0` | `ENTER-SIS 4.4` | `suite_104d/` (14 mods) | `104D_run_suite.py` | `results/104D/SHA256_MANIFEST_104D.json` | 27-study Maca/fatigue/compartment-quarantine atlas: 17-donor muscle–PBMC discordance, 7-cohort `MitoTransl` null, `EPHX2`/`FAAH` 5-stage proxy funnel (`24->2->0`), `6/7` muscle ageing vs `0/7` fatigue, 54-target Evidence Atlas |
+| **Total** | **49 Suites** | **2 Waves** | **913** | **`v48.0.0`** | **ENTER-SIS 4.4** | **49 suite packages** | **49 unified CLIs** | **49+ manifests** | **Full EC-2026 Open-Access Genomics Corpus** |
 
 > **Arithmetic Check:** `12 + 20 + 20 + 20 + 20 + 26 + 20 + 8 + 34 + 59 + 20` (`259` Core) `+ 12 + 20 + 20 + 24 + 24 + 12 + 24 + 12 + 61 + 13 + 13 + 13 + 13 + 13 + 12 + 17 + 24 + 6 + 5 + 25 + 25 + 5 + 7` (`400` New) `= 659` studies.
 
@@ -471,26 +847,26 @@ Every suite in `enter-conjectures v34.0.0` maps deterministically to a Python pa
 
 ```
 enter-conjectures/
-├── README.md                                  # This agent-first specification (v34.0.0) + historical archive
-├── pyproject.toml                             # PEP 621 metadata (version = "34.0.0", script `enter-grade`)
+├── README.md                                  # This agent-first specification (v48.0.0) + historical archive
+├── pyproject.toml                             # PEP 621 metadata (version = "48.0.0", script `enter-grade`)
 ├── requirements.txt                           # Core scientific stack (numpy, pandas, scipy, etc.)
 ├── LICENSE                                    # MIT License
 ├── integration/
 │   └── enter_ec.lock.json                     # Pinned schema ENTER-EC-LOCK/1.0 (version, study counts, algorithms)
 ├── src/enter_conjectures/
-│   ├── __init__.py                            # __version__ = "34.0.0", __grader_version__ = "2.19.0", __suites__ (35-tuple)
+│   ├── __init__.py                            # __version__ = "48.0.0", __grader_version__ = "2.33.0", __suites__ (49-tuple)
 │   ├── data_fetch.py                          # Shared public GEO/NCBI/Ensembl HTTP caching helpers
 │   ├── pipeline_108B.py                       # Suite 108B pipeline
 │   └── suite_{108cv,108dv,108f,108ev,108hv,108g,083d,entergeno,crosswalk_entergeno,108i,083e,083f,083g,083h,109a,109b,109c,109d,entergeno3,110a,110c,110b,110d,111a,111b,111c,111d,106a,105a,105b,106b,086s,103b}/
-├── src/enter_conjectures_grader/              # Integrated two-axis grader v2.19.0 (6 modules; console script `enter-grade`)
+├── src/enter_conjectures_grader/              # Integrated two-axis grader v2.33.0 (6 modules; console script `enter-grade`)
 ├── studies/
 │   ├── 108BvA_*/ ... 108BvL_*/                # Suite 108B per-study folders
 │   ├── run_grader.py                          # Integrated grader CLI wrapper (`run` / `audit` -> `results/grader/`)
-│   └── {108Cv,108Dv,108F,108Ev,108Hv,108G,083D,entergeno,crosswalk_entergeno,108I,083E,083F,083G,083H,109A,109B,109C,109D,entergeno3,110A,110C,110B,110D,111A,111B,111C,111D,106A,105A,105B,106B,086S,103B,103E}_run_suite.py
-├── notebooks/                                 # 35 portable, AST-verified Jupyter/Colab notebooks (incl. `Programme_103E_7Studies.ipynb`)
+│   └── {108Cv,108Dv,108F,108Ev,108Hv,108G,083D,entergeno,crosswalk_entergeno,108I,083E,083F,083G,083H,109A,109B,109C,109D,entergeno3,110A,110C,110B,110D,111A,111B,111C,111D,106A,105A,105B,106B,086S,103B,103E,082A,074D,104A,084C,087G,094I,107A,104B,011C,091J,104C,091L,091K,104D}_run_suite.py
+├── notebooks/                                 # 49 portable, AST-verified Jupyter/Colab notebooks (incl. `Programme_104D_27Studies.ipynb`)
 ├── results/                                   # Verified JSON, CSV, TSV, GraphML, Parquet, 300-DPI PNG & SHA-256 files across 34 suites + `results/grader/`
 ├── docs/                                      # 61 forensic AUDIT_*.md, master summaries, specs & `GRADER_v2.md`
-└── tests/                                     # 25 pytest modules (337/337 PASS under python3 & python3 -O)
+└── tests/                                     # 25 pytest modules (485/485 PASS under python3 & python3 -O)
     ├── test_enter_conjectures.py              # Cross-repo regression, lockfile, CLI & manifest suite
     ├── test_grader.py                         # Integrated two-axis grader invariants & results/grader/ integrity
     └── test_suite_{083f,083g,083h,108i,109a,109b,109c,109d,entergeno3,110a,110c,110b,110d,111a,111b,111c,111d,106a,105a,105b,106b,086s,103b}.py
@@ -505,7 +881,7 @@ enter-conjectures/
 
 * **Find all cryptographic manifests:** `results/**/SHA256_MANIFEST*.json`
 
-* **Find study JSONs for newer suites (`083F`–`103E`):** `results/<SUITE>/<SUITE_PREFIX>*.json` (excluding `*MASTER*`, `*MANIFEST*`, `*LEDGER*`)
+* **Find study JSONs for newer suites (`083F`–`104D`):** `results/<SUITE>/<SUITE_PREFIX>*.json` (excluding `*MASTER*`, `*MANIFEST*`, `*LEDGER*`)
 
 * **Find study CSV tables:** `results/<SUITE>/tables/*.csv` and `results/<SUITE>/*.csv`
 
@@ -598,7 +974,7 @@ def verify_manifest(manifest_path: Path) -> int:
 
 ## 5. Companion Grading & Methods Ecosystem
 
-### 5.1 Integrated Two-Axis Grading Engine (`src/enter_conjectures_grader/` · `v2.19.0`)
+### 5.1 Integrated Two-Axis Grading Engine (`src/enter_conjectures_grader/` · `v2.33.0`)
 
 LLM bots and downstream synthesis pipelines **should not invent ad-hoc grades** from raw study prose. As of **`v16.1.0`**, [cheungngo/enter-conjectures-grader](https://github.com/cheungngo/enter-conjectures-grader) (`v2.0.0`) is **natively integrated** into `enter-conjectures` under `src/enter_conjectures_grader/`, with live cryptographically verified outputs in `results/grader/` (14 files + `SHA256_MANIFEST.json`) and full rubric documentation in [`docs/GRADER_v2.md`](docs/GRADER_v2.md). It parses all **34 suites / 659 studies**, **342 explicit sub-study conjectures (`083H` `H01`–`H17` + `109B` `H01`–`H20` + `109C` `H01`–`H24` + `109D` `C01`–`C36` + `110A` `H01`–`H11` + `110C` `H01`–`H12` + `110B` `H01`–`H12` + `110D` `H01`–`H12` + `111A` `H01`–`H12` + `111B` `H01`–`H12` + `111C` `H01`–`H30` + `111D` `H01`–`H48` + `105B` `H01`–`H48` + `106B` `H01`–`H48`)**, and **29 Atlas v9.0 targets** deterministically under `ENTER-SIS 4.4`.
 
@@ -634,7 +1010,7 @@ LLM bots and downstream synthesis pipelines **should not invent ad-hoc grades** 
   
   Penalties: `LD_BYSTANDER_H3` (`-12.0`), `COMPOSITION_CONFOUNDED` / `PROLIFERATION_CONFOUNDED` / `PROVENANCE_CONFOUNDED` (`-10.0`), `DUAL_BACKFIRE_GUARDED` (`-8.0`), `DTHHRDY_ATTENUATED` (`-6.0` to `-8.0`), `HIGH_HETEROGENEITY_I2` (`-5.0`), `METFORMIN_ANTAGONIZED` (`-4.0`).
 
-#### Live `enter-conjectures-grader v2.19.0` Suite Matrix (All 35 Suites, `666` Studies)
+#### Live `enter-conjectures-grader v2.33.0` Suite Matrix (All 49 Suites, `913` Studies)
 
 | Suite | Wave | N | A++ | A+ | A | B | C | D | X | U | M | Mean Priority | 
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | 
@@ -673,7 +1049,21 @@ LLM bots and downstream synthesis pipelines **should not invent ad-hoc grades** 
 | `086S` | NEW | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.7 | 
 | `103B` | NEW | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 46.7 | 
 | `103E` | NEW | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.7 |
-| **TOTAL** | **35 Suites** | **666** | **0** | **191** | **161** | **113** | **102** | **41** | **20** | **16** | **22** | **76.3** |
+| `082A` | NEW | 6 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.8 |
+| `074D` | NEW | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.8 |
+| `104A` | NEW | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.8 |
+| `084C` | NEW | 20 | 0 | 15 | 0 | 2 | 0 | 2 | 0 | 0 | 1 | 83.9 |
+| `087G` | NEW | 13 | 0 | 9 | 0 | 3 | 0 | 1 | 0 | 0 | 0 | 84.2 |
+| `094I` | NEW | 13 | 0 | 4 | 0 | 6 | 0 | 1 | 0 | 0 | 2 | 75.6 |
+| `107A` | NEW | 6 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.7 |
+| `104B` | NEW | 25 | 0 | 14 | 0 | 7 | 0 | 4 | 0 | 0 | 0 | 82.8 |
+| `011C` | NEW | 25 | 0 | 16 | 0 | 6 | 0 | 3 | 0 | 0 | 0 | 83.6 |
+| `091J` | NEW | 25 | 0 | 15 | 0 | 7 | 0 | 3 | 0 | 0 | 0 | 83.3 |
+| `104C` | NEW | 27 | 0 | 9 | 0 | 10 | 0 | 5 | 0 | 0 | 3 | 77.7 |
+| `091L` | NEW | 25 | 0 | 14 | 0 | 9 | 0 | 2 | 0 | 0 | 0 | 82.4 |
+| `091K` | NEW | 25 | 0 | 15 | 0 | 6 | 0 | 1 | 0 | 0 | 3 | 80.2 |
+| `104D` | NEW | 27 | 0 | 11 | 0 | 7 | 0 | 7 | 0 | 0 | 2 | 79.8 |
+| **TOTAL** | **49 Suites** | **913** | **0** | **335** | **161** | **176** | **102** | **70** | **20** | **16** | **33** | **77.9** |
 
 #### Running the Grader Against This Repository
 
@@ -701,7 +1091,7 @@ from enter_conjectures_grader import (
 )
 
 repo = Path("/path/to/enter-conjectures")
-studies = extract_all_studies(repo)                                          # 666 studies
+studies = extract_all_studies(repo)                                          # 913 studies
 axis1 = [grade_study(ev) for ev in studies]                                  # Study rigor
 axis2 = [grade_finding(ev, sg) for ev, sg in zip(studies, axis1)]            # Finding evidence
 conjectures = [grade_conjecture_hypothesis(c) for c in extract_all_conjectures(repo)]  # 342 claims
@@ -726,9 +1116,9 @@ Suites `ENTERGENO`, `CROSSWALK_ENTERGENO`, `108I`, `083E`–`083H`, `109A`, and 
 
 * **Pinned Crosswalk Algorithms (`integration/enter_ec.lock.json`)**: `ALG-01`–`ALG-10`, `ALG-11` (`ALG-mvldsc-cfa-residual`), `ALG-12` (`ALG-lincs-dual-backfire`), plus `ENTER-RESILIENCE` `RSL-R01`–`RSL-R20`.
 
-### 5.3 Known Cross-Suite Schema & Drift Warnings (`DRIFT-01`–`DRIFT-29`)
+### 5.3 Known Cross-Suite Schema & Drift Warnings (`DRIFT-01`–`DRIFT-43`)
 
-LLM bots writing parsers across all 35 suites should account for the 29 programmatic drift items audited by `enter-conjectures-grader` (`results/grader/legacy_drift_audit.csv`):
+LLM bots writing parsers across all 49 suites should account for the 43 programmatic drift items audited by `enter-conjectures-grader` (`results/grader/legacy_drift_audit.csv`):
 
 * **`DRIFT-08` (Status Vocabulary Proliferation):** Legacy and newer suites emit 15+ raw status strings (`LIVE_COMPLETED`, `COMPLETED_LIVE`, `COMPLETED_LIVE_WITH_BOUNDARY`, `PARTIAL_LIVE_WITH_BOT_MISS`, etc.). Normalize them to the 3-value `execution_status` enum (`LIVE_COMPLETE`, `PARTIAL_BOT_MISS`, `STAGED_COLAB`) using `bot_miss_count`.
 
@@ -743,7 +1133,7 @@ LLM bots writing parsers across all 35 suites should account for the 29 programm
 ```
 pip install -e .
 
-# Dual-mode test verification (MUST pass identically in both modes: 337/337 PASS)
+# Dual-mode test verification (MUST pass identically in both modes: 485/485 PASS)
 python3 -m pytest -q
 python3 -O -m pytest -q
 
@@ -785,7 +1175,7 @@ python3 -O -m pytest -q
 
 ## 7. Scientific Knowledge Index (Structured for Agent Retrieval)
 
-### 7.1 Wave 2 — New Suites (`v11.0.0`–`v34.0.0`, `407` Studies)
+### 7.1 Wave 2 — New Suites (`v11.0.0`–`v48.0.0`, `654` Studies)
 
 * **Suite `110C` (`110Cv0` + `110CvA`–`110CvL`, 13 studies across 4 tracks, `v21.0.0`, `110C-R2`, `ENTER-SIS 4.4`) — Audit-Hardened Neuroscience, Longevity Evolution, Cancer–AD Polarity & Pharmacogenomic Atlas:**
 
@@ -841,7 +1231,7 @@ python3 -O -m pytest -q
 
 * **`108B`–`108G` (138 studies, `v1.0.0`–`v6.0.0`):** Foundational human muscle proteomics (`PXD011967`, `PXD021652`, `PXD006182`), 152,403-cell MACA & 45,987-cell Tabula Sapiens v2 deconvolution, MASTERS/MILES metformin RCT falsification, 49-tissue GTEx v8 universality (`A28` sole universal module), 25 kb Hi-C TPE-OLD falsification, centenarian DNAm remediation, Ribo-seq hypusination, and cohort-calibrated multi-ancestry LOCO-CV.
 
-## 8. Forensic Audit & Release Provenance Ledger (`v1.0.0` → `v34.0.0`)
+## 8. Forensic Audit & Release Provenance Ledger (`v1.0.0` → `v48.0.0`)
 
 | Release | Suite Added | Studies Added | Cumulative Studies | Forensic Upgrade IDs | Audit Report | 
 | ----- | ----- | ----- | ----- | ----- | ----- | 

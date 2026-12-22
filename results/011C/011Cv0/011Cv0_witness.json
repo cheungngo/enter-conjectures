@@ -1,0 +1,72 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011C",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011Cv0",
+  "title": "Public Dataset Registry, Frozen 24-Module Lock and Dependency Auditor",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-21T15:41:36.922127+00:00",
+  "python_version": "3.11.2",
+  "governance_flags": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "MANDATORY_LOGIN_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "PRIMARY_FDR": 0.05,
+    "BOOTSTRAP_ITERATIONS": 2000,
+    "PERMUTATION_ITERATIONS": 10000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false,
+    "SHA256_MANIFEST": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "R02_MitoPathways3",
+    "R05_ReactomeGMT",
+    "R06_NCBI_GeneInfo",
+    "E20_GTEx_v10_Medians"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_core",
+    "enter_coloc",
+    "enter_cell",
+    "enter_spatial",
+    "cgr_enter"
+  ],
+  "metrics": {
+    "n_modules_frozen": 24,
+    "n_unique_module_genes": 892,
+    "n_mitocarta_pathways_parsed": 149,
+    "n_reactome_pathways_parsed": 2888,
+    "n_ncbi_genes_indexed": 194077,
+    "n_gtex_v10_brain_genes": 57495,
+    "n_negative_control_panels": 500,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "enter_coloc": "3.1.0",
+      "enter_twas": "3.1.0",
+      "enter_ldsc": "3.0.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0",
+      "enter_magma": "3.0.0",
+      "cgr_enter": "8.1.0"
+    }
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011Cv0/011Cv0_DATASET_MANIFEST.csv",
+    "011Cv0/011Cv0_FROZEN_MODULES.json",
+    "011Cv0/011Cv0_GENE_ALIAS_LEDGER.csv",
+    "011Cv0/011Cv0_PHENOTYPE_DICTIONARY.csv",
+    "011Cv0/011Cv0_SAMPLE_OVERLAP.graphml",
+    "011Cv0/011Cv0_BOT_MISS_LEDGER.csv"
+  ]
+}

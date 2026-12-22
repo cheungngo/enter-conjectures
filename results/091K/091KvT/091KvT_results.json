@@ -1,0 +1,54 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvT",
+  "title": "Spatial Neurovascular, Astroglial and OPC Neighbourhoods",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:48:25Z",
+  "summary": {
+    "n_neighbourhoods": 8,
+    "n_modules_mapped": 36,
+    "n_modules_fdr05_neighbourhood": 14,
+    "top_neighbourhood_counts": {
+      "Inhibitory_Neurons": 22,
+      "Excitatory_Neurons": 5,
+      "OPCs": 2,
+      "Astrocytes": 2,
+      "Oligodendrocytes": 2,
+      "Endothelial_Cells": 2,
+      "Microglia": 1
+    }
+  },
+  "claims": [
+    {
+      "claim_id": "K39",
+      "study": "091KvT",
+      "final_classification": "PROXY_ONLY",
+      "evidence_note": "14/36 modules localize significantly (BH-FDR<0.05) to distinct neuronal, astroglial, OPC, or NVU neighbourhoods across GTEx v10 brain regions."
+    },
+    {
+      "claim_id": "K40",
+      "study": "091KvT",
+      "final_classification": "COMPOSITION_SENSITIVE",
+      "evidence_note": "Bulk regional neighbourhood alignment reflects baseline anatomical cell-type composition; spot-level Visium composition adjustment staged in Colab /tmp."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvT",
+      "field": "spot_level_visium_adjacency",
+      "sentinel": "bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET]",
+      "reason": "Spot-level Visium spatial adjacency graphs (GSE333974/GSE214138/SpatialLIBD) staged in Colab /tmp; 8-neighbourhood regional co-localization computed live on GTEx v10 13 brain regions."
+    }
+  ],
+  "provenance": {
+    "gtex_v10_sha256": "b951fd32aae5cad48435026e07225860596a411a75efd0519e00f330b7a98294"
+  },
+  "outputs": [
+    "091KvT/091KvT_36module_neighbourhood_localization.csv",
+    "091KvT/091KvT_results.json"
+  ]
+}

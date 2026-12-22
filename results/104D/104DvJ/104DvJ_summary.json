@@ -1,0 +1,49 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvJ",
+  "title": "NAD Salvage, Consumption and Redox Compensation",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:02:42Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE14786",
+    "GSE135524",
+    "GSE251872",
+    "GSE245661",
+    "GSE242202",
+    "GSE157988"
+  ],
+  "primary_metric": {
+    "mean_NAD_Salvage_OXPHOS_rho_blood": -0.02544820541720969,
+    "mean_NAD_Salvage_OXPHOS_rho_muscle": 0.21049026660072834,
+    "GSE157988_basal_n_samples": 46,
+    "GSE157988_NAD_Salvage_NMN_g": -0.30024750860748955,
+    "GSE157988_OXPHOS_NMN_g": -0.5685503503459067
+  },
+  "bot_miss": [],
+  "notes": "Expression-based NAD scores reflect transcriptional compensation/regulation, NOT measured intracellular NAD+ concentrations."
+}

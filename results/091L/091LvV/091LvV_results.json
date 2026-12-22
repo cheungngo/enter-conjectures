@@ -1,0 +1,98 @@
+{
+  "study_id": "091LvV",
+  "title": "Non-Psychedelic Comparator & Perturbational Specificity Audit",
+  "pillar": "Pillar VI: Specificity, Validation & Synthesis",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:42:27Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED_PARTIAL_COLAB_STAGED",
+    "DATA_AVAILABILITY_STATUS": "LIVE_PARTIAL_TIER2_STAGED",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_CROSS_CONTEXT_48MOD",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H43": "PROXY_ONLY",
+      "L-H44": "SUPPORTED_CONTEXT_SPECIFIC"
+    },
+    "REPLICATION_STATUS": "V2_CROSS_CONTEXT_COMPARED"
+  },
+  "enter_genomics_methods": [
+    "score_48_modules_from_logfc",
+    "spearman_specificity_matrix"
+  ],
+  "mechanistic_ceiling": "Cross-context transcriptomic specificity; full 27-region fluoxetine matrix in Colab Tier 2.",
+  "inputs": [
+    {
+      "accession": "GSE194289",
+      "role": "Fluoxetine 27-region SOFT pool-unit audit"
+    },
+    {
+      "accession": "GSE235175",
+      "role": "Psilocybin/ketanserin rat PFC"
+    },
+    {
+      "accession": "GSE285605",
+      "role": "Acute psilocybin x light"
+    },
+    {
+      "accession": "Schmidt_2025",
+      "role": "Human iPSC psilocin"
+    },
+    {
+      "accession": "GSE179379",
+      "role": "Chronic LSD rat mPFC"
+    },
+    {
+      "accession": "GSE326966",
+      "role": "LSD x Abeta"
+    }
+  ],
+  "outputs": [
+    "091LvV_results.json",
+    "091LvV_perturbation_specificity_48mod.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study_id": "091LvV",
+      "code": "bot_MISS[GSE194289_POOL_UNIT_COUNT_MATRIX_COLAB_TIER2]",
+      "detail": "GSE194289 SOFT metadata audited (212 GSMs across 3 regions, pool-unit repeated-region design); full 27-region fluoxetine count matrix comparison staged in Colab Tier 2."
+    }
+  ],
+  "summary": {
+    "gse194289_gsm_count": 212,
+    "gse194289_region_count": 3,
+    "gse235175_sample_count": 28,
+    "n_modules_scored": 48,
+    "concordant_up_modules": 13,
+    "concordant_down_modules": 11,
+    "context_specific_divergent_modules": 29,
+    "pairwise_module_correlations": {
+      "psi_light_vs_psi_dark": {
+        "n": 48,
+        "rho": 0.2622,
+        "p": 0.07185506303802153
+      },
+      "psi_light_vs_schmidt_ipsc": {
+        "n": 48,
+        "rho": 0.1407,
+        "p": 0.34020332461806424
+      },
+      "psi_light_vs_lsd_chronic": {
+        "n": 48,
+        "rho": 0.2377,
+        "p": 0.10372207686501339
+      },
+      "lsd_chronic_vs_lsd_abeta": {
+        "n": 48,
+        "rho": -0.5312,
+        "p": 0.00010241948689773644
+      },
+      "schmidt_ipsc_vs_lsd_abeta": {
+        "n": 48,
+        "rho": -0.1265,
+        "p": 0.39148731649765045
+      }
+    }
+  }
+}

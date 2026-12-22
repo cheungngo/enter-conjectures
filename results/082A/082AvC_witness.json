@@ -1,0 +1,83 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "enter_core_version": "2.1.0",
+  "arm_id": "082AvC",
+  "version": "v5.0-ENTER-SIS-4.4",
+  "run_utc": "2026-12-21T12:01:11Z",
+  "python_version": "3.11.2",
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT": 0,
+    "bot_MISS_neq_zero": true
+  },
+  "elapsed_sec": 0.0916,
+  "inputs": [
+    {
+      "file": "082AvC_v4_GSE213982_celltype_modules.csv",
+      "bytes": 6884,
+      "sha256": "e7fced882e691c1c0c5fcbda2873028f58744eb4f16a34a5026c940d52edd52b"
+    },
+    {
+      "file": "082AvC_v4_GSE213982_pseudobulk_DE.csv",
+      "bytes": 138708,
+      "sha256": "2449e69a0eeae0ba6509042196dc8d441c46edc318d160056cfb063e4be3d75f"
+    },
+    {
+      "file": "082AvC_v4_GSE101521_module_perm.csv",
+      "bytes": 3417,
+      "sha256": "2514f617971ee50b9b7fd0d2cb5f6a3a214e4633edc4a6fa8e77f207dedca5f4"
+    },
+    {
+      "file": "082AvC_v4_082AvB_concordance_summary.csv",
+      "bytes": 2441,
+      "sha256": "15e1bc149b94d66e45e363286803e7c3801f1315d7f8bdac20dc1799944c89a5"
+    },
+    {
+      "file": "082AvC_v4_HEADLINE_axis_verification.csv",
+      "bytes": 2889,
+      "sha256": "ee8f5b09280d80c263b0874102772c32adf8f0c44adb1e7c9e022e59c7919e03"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "082AvC_v5_module_acat_audit.csv",
+      "bytes": 1589,
+      "sha256": "cae9ef1fbc272ac75e252f236a838fb916263097c54616edfe8e4eebcf151a3b"
+    },
+    {
+      "file": "082AvC_v5_sex_ambient_sensitivity.csv",
+      "bytes": 168864,
+      "sha256": "266d148b3737b05f4622ae84741b550ac88c5866c4db57f30de5139c87f8abc1"
+    },
+    {
+      "file": "082AvC_v5_concordance_fdr.csv",
+      "bytes": 3105,
+      "sha256": "456331e73290ebe164fc3c711f533f8b68454c7b81be86828434fe9c2fa67aa7"
+    }
+  ],
+  "gates": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT_ZERO": true,
+    "MITO_INH_COLLAPSE_VERIFIED": true,
+    "BULK_MASKING_VERIFIED": true
+  },
+  "summary_metrics": {
+    "n_module_celltype_rows": 42,
+    "n_pseudobulk_de_rows": 402,
+    "n_ambient_flagged_genes": 24,
+    "n_bulk_masked_modules": 3,
+    "mito_inh_beta": -0.3196,
+    "mito_inh_FDR": 0.0242,
+    "mito_exn_beta": -0.3079,
+    "mito_exn_p": 0.0235,
+    "mito_bulk_beta": 0.0062,
+    "mito_bulk_p": 0.9622,
+    "mbp_opc_log2FC": 0.6498,
+    "mbp_opc_FDR": 0.0136,
+    "top_concordant_trait": "MDD4a_SleepProb",
+    "top_concordant_rho": 0.3516,
+    "top_concordant_p": 0.0208,
+    "n_headline_axes": 10
+  }
+}

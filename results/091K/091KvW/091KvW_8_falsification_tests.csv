@@ -1,0 +1,9 @@
+test_id,question,outcome,metric
+W01,Exceeds 500 expression-matched negative controls?,PASS,"obs=1.151 vs null=0.099, p=0.0020"
+W02,Survives removal of 19 candidate genes?,PASS,"obs_no19=1.204, p=0.0020"
+W03,Survives removal of strongest single gene?,PASS,"obs_no_top1=1.125, p=0.0020"
+W04,Survives removal of extended MHC locus?,PASS,0/19 candidates in extended MHC (091KvV)
+W05,Persists after cell-composition adjustment?,FLAGGED,Peripheral myeloid/PBMC & single-sex snRNA composition-sensitive
+W06,Persists after OXPHOS/metabolic adjustment?,FLAGGED,iPSC Family A OXPHOS-adjusted p=bot_MISS[INSUFFICIENT_GENE_COVERAGE]
+W07,Generalizes across species without refitting?,FAIL,Pig GSE172074 vs human iPSC rho=bot_MISS[INSUFFICIENT_OVERLAP]
+W08,Selected null results meet TOST equivalence?,PASS,Pig GSE172074 8746/14368 (60.87%) strictly TOST-equivalent (|log2FC|<0.25)

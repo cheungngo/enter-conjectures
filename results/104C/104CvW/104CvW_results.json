@@ -1,0 +1,98 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvW",
+  "title": "DNA Methylation & Exercise-Induced Molecular Memory Audit (GSE268211, GSE220928, GSE171140)",
+  "track": "Track VII \u2014 Epigenetic Memory",
+  "timestamp_utc": "2026-12-21T17:16:02.890734+00:00",
+  "status": "COMPLETED_METADATA_AUDIT",
+  "method_grade": "M4",
+  "evidence_grade": "MISS",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "cgr_enter.tost_equivalence_test"
+  ],
+  "datasets": [
+    {
+      "title": "Human skeletal muscle possesses an epigenetic memory of high intensity interval training",
+      "platform": "GPL21145",
+      "gse": "GSE268211",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE268nnn/GSE268211/matrix/GSE268211_series_matrix.txt.gz",
+      "sha256": "9b4c4362ea93a0524a93a62cf40dfc24f15105a5f931245685b04ee0aeb31dd4",
+      "n_samples": 20,
+      "n_genes_mapped": 0
+    },
+    {
+      "title": "Skeletal muscle DNA methylation and mRNA responses to a bout of higher versus lower load resistance exercise in previously trained men",
+      "platform": "GPL21145",
+      "gse": "GSE220928",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE220nnn/GSE220928/matrix/GSE220928_series_matrix.txt.gz",
+      "sha256": "73db0946e943eda3b4f0d49121b7c6b7215a2fd2e343d47138997b822f5ad591",
+      "n_samples": 64,
+      "n_genes_mapped": 0
+    },
+    {
+      "gse": "GSE171140",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE171nnn/GSE171140/matrix/GSE171140_series_matrix.txt.gz",
+      "status": "EXCEEDS_DISK_CAP_1011.6MB"
+    }
+  ],
+  "primary_results": {
+    "cohorts_audited": {
+      "GSE268211": {
+        "role": "Training, detraining & retraining DNAm",
+        "n_samples": 20,
+        "platform": "GPL21145"
+      },
+      "GSE220928": {
+        "role": "Resistance-exercise skeletal muscle DNAm",
+        "n_samples": 64,
+        "platform": "GPL21145"
+      },
+      "GSE171140": {
+        "role": "Exercise-associated DNAm",
+        "n_samples": 0,
+        "platform": null
+      }
+    },
+    "priority_genes": [
+      "SRL",
+      "RYR1",
+      "ATP2A1",
+      "ATP2A2",
+      "PPARGC1A",
+      "TFAM",
+      "NAMPT",
+      "SIRT3",
+      "NRF1",
+      "MRPL34",
+      "MRPS27"
+    ],
+    "epistemic_guard": "Nonsignificant detraining contrast is never interpreted as persistent epigenetic memory without TOST/within-donor retention."
+  },
+  "secondary_results": {},
+  "limitations": [
+    "Full EPIC methylation beta matrices deferred under VM 1.8 GB disk cap."
+  ],
+  "bot_miss_sentinels": [
+    "bot_MISS[ARCHIVE_NOT_DOWNLOADED]"
+  ]
+}

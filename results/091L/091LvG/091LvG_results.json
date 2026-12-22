@@ -1,0 +1,53 @@
+{
+  "study_id": "091LvG",
+  "title": "Astrocytic Glutamate-Glutamine and Neuronal Energy Coupling",
+  "pillar": "III_Glutamate_Glia_Spatial",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:38:06Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED",
+    "DATA_AVAILABILITY_STATUS": "LIVE_VERIFIED",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_LIVE",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H13": "NOT_SUPPORTED",
+      "L-H14": "SUPPORTED_CONTEXT_SPECIFIC"
+    },
+    "REPLICATION_STATUS": "V2_CROSS_SPECIES_ANATOMY"
+  },
+  "enter_genomics_methods": [
+    "partial_correlation_controlling_generic_astrocyte_H01",
+    "48_module_scoring"
+  ],
+  "mechanistic_ceiling": "Transcriptional coupling does not demonstrate actual glutamate uptake, glutamine cycling, or metabolite transfer.",
+  "inputs": [
+    {
+      "accession": "GSE284065"
+    },
+    {
+      "accession": "GTEx_v10_median_TPM"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvG/091LvG_results.json",
+    "results/091L/091LvG/091LvG_5region_astrocyte_glutamate_coupling.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "field": "direct_glutamate_uptake_flux",
+      "sentinel": "bot_MISS[DIRECT_METABOLIC_FLUX]",
+      "reason": "Transcriptional coupling does not measure actual astrocytic glutamate uptake or glutamine cycling."
+    }
+  ],
+  "summary": {
+    "n_rat_regions": 5,
+    "gtex13_E01_vs_FamilyA_rho": 0.3242,
+    "gtex13_E01_vs_FamilyA_p": 0.2798818688931399,
+    "gtex13_H01_generic_astro_vs_FamilyA_rho": 0.0275,
+    "gtex13_E01_vs_FamilyA_partial_ctrl_H01_r": 0.7943,
+    "gtex13_E01_vs_FamilyA_partial_ctrl_H01_p": 0.0011816801935259726,
+    "rat_mPFC_E01_z": 0.0
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvV",
+  "title": "Molecular Ageing, DNA Repair, Polyamines, SRL/Ca2+ & CCT/TRiC Proteostasis (GSE65515, GSE242202)",
+  "track": "Track VII \u2014 Molecular Ageing & Maintenance",
+  "timestamp_utc": "2026-12-21T17:16:01.487524+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M1",
+  "evidence_grade": "B",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_core.adjust_pvalues",
+    "108B_maintenance_axis_crosswalk"
+  ],
+  "datasets": [
+    {
+      "title": "Distinct epigenomes in CD4+ T cells of newborns, middle-ages and centenarians.",
+      "platform": "GPL11154",
+      "gse": "GSE65515",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE65nnn/GSE65515/matrix/GSE65515-GPL10999_series_matrix.txt.gz",
+      "sha256": "3fa93dbf1b752d6d2a6cc554bea944b56f70a1d13dc5b7edd6d8a0f8bdcc7c5a",
+      "n_samples": 18,
+      "n_genes_mapped": 0
+    },
+    {
+      "gse": "GSE242202",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE242nnn/GSE242202/suppl/GSE242202_Read_counts.txt.gz",
+      "sha256": "b208cec7e5087538a4693a7920df29e6e722af88fd02b5a07cad5cd023ba52c3"
+    }
+  ],
+  "primary_results": {
+    "cd4_tcell_ageing_GSE65515": {},
+    "muscle_ageing_inactivity_GSE242202": {
+      "n_samples": 59,
+      "n_genes_mapped": 36539,
+      "M01_vs_M17_IonCalcium": {
+        "rho": 0.5486265341905319,
+        "p": 6.836990853640178e-06
+      },
+      "M01_vs_M20_CCT_TRiC": {
+        "rho": 0.8094681472822912,
+        "p": 8.499298141662163e-15
+      },
+      "M01_vs_M21_DNARepair": {
+        "rho": 0.5935125657510228,
+        "p": 7.261039643986986e-07
+      },
+      "M01_vs_M22_Polyamine": {
+        "rho": 0.8334891876095852,
+        "p": 2.585602116949635e-16
+      },
+      "M01_vs_M09_NAD_Salvage": {
+        "rho": 0.8507890122735244,
+        "p": 1.4538013507021838e-17
+      },
+      "M01_vs_M04_MitoRNA": {
+        "rho": 0.8836937463471655,
+        "p": 1.91088684058267e-20
+      }
+    }
+  },
+  "secondary_results": {},
+  "limitations": [
+    "Molecular overlap with ageing maintenance modules is NOT proof of accelerated biological ageing in fatigue."
+  ],
+  "bot_miss_sentinels": []
+}

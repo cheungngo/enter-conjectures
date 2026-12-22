@@ -1,0 +1,40 @@
+========================================================================================
+STUDY 074DvB v5.0 (ENTER-SIS 4.4) MASTER SUMMARY | Elapsed: 5.08s
+Packages: {'enter_core': '2.1.0', 'enter_coloc': '3.1.0', 'enter_cell': '0.1.0'} | Grade: S1 / A+
+========================================================================================
+
+1. LOCAL r_g EXCESS-VARIANCE & SIGN-CANCELLATION PARADOX
+        comparison  n_blocks_total  n_blocks_h2_enriched  n_blocks_background  mean_local_r_enriched  sd_local_r_enriched  sd_local_r_background  var_ratio_enriched_vs_bg   levene_F     levene_p  perm_2000_var_ratio_p  n_pos_enriched  n_neg_enriched  polarity_balance_binom_p  enter_core_cancellation_ratio  enter_core_cancellation_detected
+ SCZ_vs_CAD_Aragam            1807                  1166                  641              -0.000878             0.320322               0.207205                  2.389858 115.398354 3.895504e-26                 0.0005             575             591                  0.660477                       0.996561                              True
+SCZ_vs_CAC_Kavousi            1802                   815                  987              -0.005935             0.257867               0.188087                  1.879637  56.866834 7.352850e-14                 0.0005             400             415                  0.623879                       0.970102                              True
+
+2. TOP ENTER-COLOC EXACT ABF + PRIOR ROBUSTNESS SURFACE (SCZ x CAD)
+   gene  n_snps  PP_H4_p12_1e6  PP_H4_p12_1e5  PP_H4_p12_1e4  PP_H4_sec_LDGated_1000G  best_PP_H4                       coloc_tier_v5
+SPARCL1    2823       0.000771       0.007655       0.071615                   0.9960    0.996000    Tier2_Secondary_LDGated_CS_Coloc
+    C4A    3870       0.000002       0.000017       0.000173                   0.8920    0.892000    Tier2_Secondary_LDGated_CS_Coloc
+  ERBB2    1833       0.004280       0.041212       0.300619                   0.7280    0.728000    Tier2_Secondary_LDGated_CS_Coloc
+  PTK2B    3648       0.194975       0.707771       0.960349                   0.0358    0.707771 Tier1b_Primary_Coloc_HEIDI_FailOrNA
+   AGER    4580       0.000002       0.000022       0.000220                   0.6057    0.605700            Tier3_Distinct_Causal_H3
+ CDKN2B    2201       0.000491       0.004893       0.046864                   0.3740    0.374000               Null_or_Indeterminate
+ CDKN2A    2249       0.000491       0.004889       0.046831                   0.3736    0.373600               Null_or_Indeterminate
+HLA-DMA    6863       0.000101       0.001012       0.010029                   0.2657    0.265700            Tier3_Distinct_Causal_H3
+   DAXX    4262       0.000262       0.002617       0.025564                   0.0416    0.041600               Null_or_Indeterminate
+ PPP3CC    2533       0.001808       0.017794       0.153380                   0.0000    0.017794               Null_or_Indeterminate
+
+3. 3-WAY SCZ x VASC x LDL (enter_core.compute_hyprcoloc)
+   gene vascular_trait  n_snps_3way  exact_partition_PP_all3  exact_partition_PP_SCZ_Vasc_only                   tri_classification
+  NFKB1     CAD_Aragam          387                 0.801195                          0.001665        Lipid_Mediated_3Way_Partition
+   NRGN    CAC_Kavousi          132                 0.770031                          0.030684        Lipid_Mediated_3Way_Partition
+  PTK2B     CAD_Aragam          557                 0.215364                          0.714352 Lipid_Independent_SCZ_Vasc_Partition
+   CALR     CAD_Aragam          152                 0.693645                          0.061085                Distinct_or_Null_3Way
+   NRGN     CAD_Aragam          165                 0.686973                          0.031495                Distinct_or_Null_3Way
+ PPP3CC    CAC_Kavousi          356                 0.652648                          0.041477                Distinct_or_Null_3Way
+   CBX6     CAD_Aragam          258                 0.585704                          0.019286                Distinct_or_Null_3Way
+SPARCL1     CAD_Aragam          380                 0.093366                          0.585628                Distinct_or_Null_3Way
+ PPP3CC     CAD_Aragam          409                 0.582474                          0.020801                Distinct_or_Null_3Way
+   CALR    CAC_Kavousi          123                 0.553182                          0.029413                Distinct_or_Null_3Way
+ CDKN2B    CAC_Kavousi          143                 0.541894                          0.008616                Distinct_or_Null_3Way
+ CDKN2A    CAC_Kavousi          151                 0.513620                          0.004756                Distinct_or_Null_3Way
+
+4. MECHANISTIC CEILING
+Summary-statistics ABF colocalization assumes single-causal-variant per locus for primary PP.H4; secondary LD-gated CS and 5x5 6p21 COJO rely on 1000G Phase 3 EUR reference LD (n=503) rather than in-sample PGC3/Aragam LD; 3-way HyPrColoc is bounded by overlapping harmonized SNP density.

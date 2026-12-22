@@ -1,0 +1,41 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104B",
+  "suite_version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "study_id": "104BvJ",
+  "timestamp_utc": "2026-12-21T15:41:33Z",
+  "status": "COMPLETED",
+  "locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "runtime": {
+    "python": "3.11.2",
+    "platform": "Linux-6.12.117+-x86_64-with-glibc2.36"
+  },
+  "inputs": [
+    "PubChem_PUG_REST",
+    "ChEMBL_REST",
+    "RCSB_PDB_4EY7",
+    "AlphaFold_Q92777"
+  ],
+  "outputs": [
+    {
+      "file": "104BvJ_MACA_COMPOUND_EVIDENCE_LEDGER.csv",
+      "bytes": 2362,
+      "sha256": "f2ed024be93e1f49dcd320e210c568c2810b8ba67ac7c9520b1419724a2a82d0"
+    },
+    {
+      "file": "104BvJ_SUMMARY.json",
+      "bytes": 384,
+      "sha256": "fe61fdfdcdd52c52edd5020339b349d8557c9da32d720f0ff9efe2c89c3a06d8"
+    }
+  ],
+  "notes": ""
+}

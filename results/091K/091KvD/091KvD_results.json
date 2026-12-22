@@ -1,0 +1,59 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvD",
+  "title": "Peripheral Neuropathy and Mitochondrial Expression",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:38:18Z",
+  "summary": {
+    "gse333441_n_samples": 40,
+    "gse333441_organisms": {
+      "Mus musculus": 11,
+      "Homo sapiens": 29
+    },
+    "mitocarta3_n_pathways": 149,
+    "mitocarta3_n_unique_genes": 1035,
+    "x03_oxphos_mitocarta_pct": 100.0,
+    "k08_phosphate_mitocarta_pct": 100.0,
+    "k09_mt_translation_mitocarta_pct": 100.0,
+    "measurement_ceiling": "TRANSCRIPTIONAL_PROXY_ONLY"
+  },
+  "claims": [
+    {
+      "claim_id": "K07",
+      "study": "091KvD",
+      "final_classification": "PROXY_ONLY",
+      "evidence_note": "GSE333441 audited (40 samples across {'Mus musculus': 11, 'Homo sapiens': 29}); MitoCarta 3.0 covers 1035 genes across 149 pathways. Direct trafficking/NAD flux marked bot_MISS."
+    },
+    {
+      "claim_id": "K08",
+      "study": "091KvD",
+      "final_classification": "SUPPORTED_CONTEXT_SPECIFIC",
+      "evidence_note": "MitoCarta 3.0 cleanly separates OXPHOS/mt-translation modules (X03/K08/K09/R01-R05) from Family A synaptic plasticity modules."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvD",
+      "field": "trafficking_flux",
+      "sentinel": "bot_MISS[DIRECT_MITOCHONDRIAL_TRAFFICKING]",
+      "reason": "RNA expression measures transcriptional abundance only, not direct mitochondrial trafficking velocity."
+    },
+    {
+      "study_id": "091KvD",
+      "field": "nad_flux",
+      "sentinel": "bot_MISS[DIRECT_NAD_MEASUREMENT]",
+      "reason": "No direct NAD+ metabolomics or Seahorse OCR assay in public GEO deposition."
+    }
+  ],
+  "provenance": {
+    "mito_sha256": "fef0f6e4bc9231ec4a33fa02f6f1ae998e438735e5ece94e3efbdc7728b92dff"
+  },
+  "outputs": [
+    "091KvD/091KvD_mitocarta3_module_coverage.csv",
+    "091KvD/091KvD_results.json"
+  ]
+}

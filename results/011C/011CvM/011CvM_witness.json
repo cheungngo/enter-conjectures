@@ -1,0 +1,50 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011C",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011CvM",
+  "title": "Sex and Chromosome X Developmental Architecture",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-21T15:53:48.054386+00:00",
+  "python_version": "3.11.2",
+  "governance_flags": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "MANDATORY_LOGIN_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "PRIMARY_FDR": 0.05,
+    "BOOTSTRAP_ITERATIONS": 2000,
+    "PERMUTATION_ITERATIONS": 10000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false,
+    "SHA256_MANIFEST": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "BrainSpan_Gencode_v10_Genes"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_cell.donor_clustered_ols(CR2)",
+    "enter_core.adjust_pvalues"
+  ],
+  "metrics": {
+    "n_donors": 42,
+    "n_male_samples": 298,
+    "n_female_samples": 226,
+    "n_features_tested": 37,
+    "n_fdr05_sex_main": 0,
+    "n_fdr05_sex_x_age": 0,
+    "interpretation_boundary": "Expression sex differences do not establish X-chromosome inactivation escape."
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011CvM/011CvM_sex_chrX_developmental_cr2.csv"
+  ]
+}

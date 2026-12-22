@@ -1,0 +1,83 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvK",
+  "title": "Seven-Trait Dense eQTL/sQTL Colocalization",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:40:30Z",
+  "summary": {
+    "eqtl_r8_ba9_verified": {
+      "QTD000176": {
+        "study_label": "GTEx_v10",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "ge",
+        "sample_size": 268
+      },
+      "QTD000177": {
+        "study_label": "GTEx_v10",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "exon",
+        "sample_size": 268
+      },
+      "QTD000178": {
+        "study_label": "GTEx_v10",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "tx",
+        "sample_size": 268
+      },
+      "QTD000179": {
+        "study_label": "GTEx_v10",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "txrev",
+        "sample_size": 268
+      },
+      "QTD000180": {
+        "study_label": "GTEx_v10",
+        "tissue_label": "brain (DLPFC)",
+        "quant_method": "leafcutter",
+        "sample_size": 268
+      }
+    },
+    "eqtl_r8_gtex_v10_confirmed": true,
+    "pgc_7trait_figshare_verified": 7,
+    "n_unique_candidates": 19,
+    "candidates_with_ot_gwas_gt_0.05": 9,
+    "coloc_p12_primary": 1e-05,
+    "coloc_p12_sensitivity": 1e-06,
+    "r8_access_format": "PARQUET_AND_SUSIE_R8_NOT_DEPRECATED_R7_TABIX"
+  },
+  "claims": [
+    {
+      "claim_id": "K21",
+      "study": "091KvK",
+      "final_classification": "SUPPORTED_REGULATORY_ASSOCIATION",
+      "evidence_note": "eQTL R8 GTEx v10 BA9 (QTD000176/QTD000180, N=268) & 7/7 PGC Figshare releases verified; 9/19 unique candidates show live Open Targets v4 genetic_association > 0.05; full SNP-level Parquet coloc staged in Colab /tmp."
+    },
+    {
+      "claim_id": "K22",
+      "study": "091KvK",
+      "final_classification": "bot_MISS",
+      "evidence_note": "SNP-level LeafCutter sQTL (QTD000180) vs gene-level eQTL (QTD000176) colocalization differential requires multi-GB R8 Parquet staging in Colab /tmp."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvK",
+      "field": "full_parquet_snp_coloc",
+      "sentinel": "bot_MISS[DENSE_EQTL_STATISTICS]",
+      "reason": "Full multi-GB eQTL Catalogue R8 Parquet + 7 PGC SNP-level summary statistics staged in Colab /tmp; R8 GTEx v10 metadata (QTD000176/QTD000180 N=268), Figshare provenance, and live Open Targets v4 7-trait genetics audited in-VM."
+    }
+  ],
+  "provenance": {
+    "r8_meta_sha256": "61aa656ff9aadcc7d0e94636d7356172c80553eb7649e8a89923a042b2577890"
+  },
+  "outputs": [
+    "091KvK/091KvK_eqtl_r8_ba9_verified.csv",
+    "091KvK/091KvK_pgc_7trait_figshare_audit.csv",
+    "091KvK/091KvK_candidate19_7trait_opentargets.csv",
+    "091KvK/091KvK_results.json"
+  ]
+}

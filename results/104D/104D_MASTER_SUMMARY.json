@@ -1,0 +1,1475 @@
+{
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "total_studies_executed": 27,
+  "biological_grade_distribution": {
+    "C": 14,
+    "B": 8,
+    "D": 4,
+    "E": 4
+  },
+  "total_bot_miss_entries": 20,
+  "studies": {
+    "104Dv0": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104Dv0",
+      "title": "Mandatory Public-Data Preflight, Phenotype Integrity & Duplication Audit",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T16:53:55Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "MitoCarta3.0_Pathways",
+        "GSE14786",
+        "GSE135524",
+        "GSE201332",
+        "GSE30174",
+        "GSE128078",
+        "GSE245661",
+        "GSE251872",
+        "GSE19738",
+        "GSE46743",
+        "GSE157988",
+        "GSE53987",
+        "GSE54568",
+        "GSE30272",
+        "GSE242202",
+        "GSE336230",
+        "GSE214283",
+        "GSE213982",
+        "GSE268211",
+        "GSE220928",
+        "AnAge_Build15"
+      ],
+      "primary_metric": {
+        "n_datasets_acquired": 21,
+        "n_new_104d_datasets": 12,
+        "n_historical_overlap_datasets": 9,
+        "elapsed_sec": 82.5
+      },
+      "bot_miss": [
+        "bot_MISS[ARCHIVE_NOT_DOWNLOADED]"
+      ],
+      "notes": "All Tier-1/2/3 live public datasets verified for G01-G15 gates, SHA-256 hashed, and mapped to HGNC symbols."
+    },
+    "104DvA": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvA",
+      "title": "Persistent Fatigue Independent of Depression (GSE14786 + GSE30174)",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:23:52Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE14786",
+        "GSE30174",
+        "MitoCarta3.0_Pathways"
+      ],
+      "primary_metric": {
+        "n_donors_total": 304,
+        "n_persistent_fatigue": 49,
+        "n_consistently_non_fatigued": 102,
+        "primary_MitoTransl_hedges_g": 0.07461311758721947,
+        "primary_MitoTransl_p_unadj": 0.6518441839319808,
+        "primary_MitoTransl_beta_adj_distress_cell": 0.015355141115595347,
+        "primary_MitoTransl_p_adj": 0.8198689707164323,
+        "frozen_FRS1_AUROC_persistent_fatigue": 0.43037214885954383,
+        "frozen_FRS1_perm_p": 0.9150424787606197,
+        "GSE30174_EBRT_vs_baseline_MitoTransl_g": -0.6257220347289824,
+        "GSE30174_EBRT_vs_baseline_p": 0.03135775970866371
+      },
+      "bot_miss": [],
+      "notes": "GSE14786 donor-collapsed (patientid) persistent fatigue (2004 & 2007) adjusted for HADS distress & leukocyte proxies."
+    },
+    "104DvB": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvB",
+      "title": "Psychomotor Slowing and Motivational Bioenergetics (GSE135524)",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:23:56Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE135524",
+        "MitoCarta3.0_Pathways"
+      ],
+      "primary_metric": {
+        "n_donors": 88,
+        "Inflammatory_spearman_rho": 0.2524215420379698,
+        "Inflammatory_p": 0.0176621841329888,
+        "MitoTransl_spearman_rho": 0.10737557676728543,
+        "MitoTransl_p": 0.3193704613580404,
+        "M0_cv_r2": 0.10114514308594147,
+        "M1_Inflammatory_cv_r2": 0.10825388700256988,
+        "M5_Combined_cv_r2": 0.15682013809179773
+      },
+      "bot_miss": [
+        "bot_MISS[AVOLITION_NOT_MEASURED]"
+      ],
+      "notes": "Psychomotor composite score evaluated with donor-level bootstrap CIs and 5-fold CV (training-only scaling)."
+    },
+    "104DvC": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvC",
+      "title": "Anhedonia, CRP and Monocyte Immunometabolism (GSE336230 \u2014 EXPLORATORY_SMALL_N)",
+      "status": "PARTIAL_EXPLORATORY_SMALL_N",
+      "timestamp_utc": "2026-12-21T17:23:56Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE336230"
+      ],
+      "primary_metric": {
+        "designation": "EXPLORATORY_SMALL_N",
+        "n_samples_geo": 9,
+        "n_paired_high_crp_infliximab": 3,
+        "descriptive_table_rows": 9,
+        "descriptive_table_cols": [
+          "Admera Health ID",
+          "Patient ID",
+          "Sample Number",
+          "Condition",
+          "Timepoint",
+          "Sex",
+          "Race",
+          "Ethicity_Hispanic",
+          "Age",
+          "CRP_Avg",
+          "BMI",
+          "hsCRP (mg/l)",
+          "TNF-alpha (pg/ml)",
+          "IL-1beta (pg/ml)",
+          "IL6 (pg/ml)",
+          "MCP1 (pg/ml)",
+          "IL6sr (pg/ml)",
+          "IL-1ra (pg/ml)",
+          "TNF RII (pg/ml)",
+          "hamd_total",
+          "IDS-SR",
+          "IDS_anhed",
+          "SHAPS-C",
+          "mfi_total",
+          "mfi_RM"
+        ],
+        "crp_column_present": true,
+        "anhedonia_column_present": true
+      },
+      "bot_miss": [
+        "bot_MISS[ARCHIVE_NOT_DOWNLOADED]",
+        "bot_MISS[INSUFFICIENT_PAIRED_DONORS]"
+      ],
+      "notes": "Mandatory EXPLORATORY_SMALL_N (3 paired high-CRP donors). Descriptive metadata XLSX audited live; 1.1 GB Seurat RDS typed bot_MISS[ARCHIVE_NOT_DOWNLOADED] due to container disk cap."
+    },
+    "104DvD": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvD",
+      "title": "Post-Exertional Malaise and Molecular Recovery Dynamics (GSE128078)",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:23:56Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE128078",
+        "MitoCarta3.0_Pathways"
+      ],
+      "primary_metric": {
+        "n_samples": 99,
+        "n_mecfs_donors": 14,
+        "n_ctrl_donors": 11,
+        "MitoTransl_baseline_g": -0.039204051362871396,
+        "MitoTransl_DxTime_beta": 0.06914352091502975,
+        "MitoTransl_DxTime_p": 0.2559340209857173,
+        "MitoTransl_random_null_p": 0.001996007984031936,
+        "n_modules_fdr_lt_05_DxTime": 0
+      },
+      "bot_miss": [],
+      "notes": "Donor-clustered CR2 longitudinal model across Days 1, 2, 3, 7 post-CPET; rigorous negative-result verification."
+    },
+    "104DvE": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvE",
+      "title": "Cell-Type-Specific Exercise Intolerance (GSE214283 Audit + PBMC Deconvolution)",
+      "status": "PARTIAL_METADATA_AND_PBMC_DECOMP",
+      "timestamp_utc": "2026-12-21T17:23:56Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE214283",
+        "GSE251872"
+      ],
+      "primary_metric": {
+        "GSE214283_n_samples": 116,
+        "GSE214283_n_donors": 58,
+        "GSE214283_n_cases": 30,
+        "GSE214283_n_controls": 28,
+        "GSE214283_batch_confounding_p": 0.9971418322731325,
+        "GSE214283_sex_balance_p": 0.9142169293399672,
+        "GSE251872_PBMC_MitoTransl_adj_cell_platelet_beta": -0.004368382103270028,
+        "GSE251872_PBMC_MitoTransl_adj_p": 0.9760635021238996
+      },
+      "bot_miss": [
+        "bot_MISS[ARCHIVE_NOT_DOWNLOADED]"
+      ],
+      "notes": "Full 116-sample GSE214283 design & chromium_batch confounding audited; multi-GB single-cell RAW.tar typed bot_MISS[ARCHIVE_NOT_DOWNLOADED]. PBMC cell-composition & platelet sensitivity evaluated on NIH ME/CFS GSE251872."
+    },
+    "104DvF": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvF",
+      "title": "Skeletal Muscle Energetic Dysfunction in Post-Infectious ME/CFS (GSE245661)",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:02:40Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE245661",
+        "MitoCarta3.0_Pathways"
+      ],
+      "primary_metric": {
+        "n_mecfs": 13,
+        "n_hv": 12,
+        "Calcium_Handling_g": 0.9897745532217157,
+        "Calcium_Handling_p": 0.023313354479906078,
+        "MitoTransl_Full_g": 0.2240912147973493,
+        "MitoTransl_Full_p": 0.5632650063916729,
+        "Core4_g": null,
+        "Core4_p": null,
+        "n_fdr_lt_05_unadj": 1,
+        "n_fdr_lt_05_adj_fiber": 1
+      },
+      "bot_miss": [],
+      "notes": "NIH deep-phenotyping ME/CFS vastus lateralis RNA-seq; fiber-type I/II and sex adjusted via CR2 OLS."
+    },
+    "104DvG": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvG",
+      "title": "Within-Person Peripheral-Muscular Molecular Discordance (GSE245661 + GSE251872)",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:02:40Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE245661",
+        "GSE251872"
+      ],
+      "primary_metric": {
+        "n_muscle_donors": 25,
+        "n_pbmc_donors": 27,
+        "n_matched_donors": 17,
+        "matched_donor_ids": [
+          "MECFS_101",
+          "MECFS_112",
+          "MECFS_113",
+          "MECFS_115",
+          "MECFS_117",
+          "MECFS_119",
+          "MECFS_120",
+          "MECFS_121",
+          "MECFS_302",
+          "MECFS_305",
+          "MECFS_310",
+          "MECFS_311",
+          "MECFS_312",
+          "MECFS_313",
+          "MECFS_316",
+          "MECFS_319",
+          "MECFS_322"
+        ],
+        "mean_within_person_rho_across_modules": 0.18412990196078433,
+        "mean_D_compartment_across_modules": 0.9352763895430729,
+        "n_modules_fdr_coupled": 0,
+        "MitoTransl_within_person_rho": 0.04656862745098039,
+        "MitoTransl_D_compartment": 1.0419618744440928
+      },
+      "bot_miss": [],
+      "notes": "Exact MECFS_### participant linkage across NIH ME/CFS vastus lateralis and PBMC substudies; compartment-specific Z-scoring confirms compartment quarantine."
+    },
+    "104DvH": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvH",
+      "title": "Mitochondrial Translation Specificity and Molecular Falsification",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:02:42Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE14786",
+        "GSE135524",
+        "GSE128078",
+        "GSE245661",
+        "GSE251872",
+        "GSE19738",
+        "GSE46743",
+        "MitoCarta3.0_Pathways"
+      ],
+      "primary_metric": {
+        "n_cohorts_tested": 7,
+        "n_fatigue_cohorts_surviving_specificity_fdr_05": 0,
+        "pooled_wholeblood_fatigue_MitoTransl_g": 0.014576055728299541,
+        "pooled_wholeblood_fatigue_p": 0.9196125369459794,
+        "pooled_wholeblood_I2": 0.0,
+        "LPS_control_g_MitoTransl": -0.4503884460623852,
+        "LPS_control_g_CytoRibo": -0.4896641826005203,
+        "Dex_control_g_MitoTransl": -1.6243258580345514,
+        "Dex_control_g_CytoRibo": -1.1994742537990097
+      },
+      "bot_miss": [],
+      "notes": "Disjoint competing modules; adjusting for OXPHOS, CytosolicRibosome & cell composition tests true mitochondrial translation specificity."
+    },
+    "104DvI": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvI",
+      "title": "Integrated Stress Response and Translational Arrest",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:02:42Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE19738",
+        "GSE46743",
+        "GSE14786",
+        "GSE245661"
+      ],
+      "primary_metric": {
+        "ISR_LPS_overall_g": 1.0113481814476344,
+        "ISR_LPS_interaction_beta": -0.14100383025697572,
+        "ISR_Dex_overall_g": 0.3951080290344341,
+        "ISR_PersistFatigue_g": 0.10657955409759057,
+        "ISR_MECFS_Muscle_g": 0.28711271013978024
+      },
+      "bot_miss": [],
+      "notes": "Explicitly separates Delta_overall (E[Y_post - Y_pre]) from Delta_interaction (Delta_cases - Delta_controls) per Safeguard #2."
+    },
+    "104DvJ": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvJ",
+      "title": "NAD Salvage, Consumption and Redox Compensation",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:02:42Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE14786",
+        "GSE135524",
+        "GSE251872",
+        "GSE245661",
+        "GSE242202",
+        "GSE157988"
+      ],
+      "primary_metric": {
+        "mean_NAD_Salvage_OXPHOS_rho_blood": -0.02544820541720969,
+        "mean_NAD_Salvage_OXPHOS_rho_muscle": 0.21049026660072834,
+        "GSE157988_basal_n_samples": 46,
+        "GSE157988_NAD_Salvage_NMN_g": -0.30024750860748955,
+        "GSE157988_OXPHOS_NMN_g": -0.5685503503459067
+      },
+      "bot_miss": [],
+      "notes": "Expression-based NAD scores reflect transcriptional compensation/regulation, NOT measured intracellular NAD+ concentrations."
+    },
+    "104DvK": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvK",
+      "title": "Astrocytic Glutamate Clearance and Glutamine Recycling (GSE213982 + PFC Bulk)",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:03:51Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE213982",
+        "GSE53987",
+        "GSE54568"
+      ],
+      "primary_metric": {
+        "GSE213982_astrocyte_genes_tested": 3,
+        "GSE213982_astrocyte_mean_log2FC_MDD": -0.463616342411499,
+        "GSE213982_astrocyte_n_fdr_lt_05": 0,
+        "GSE53987_PFC_Glu_OXPHOS_rho": -0.33796653796653797,
+        "GSE54568_dlPFC_Glu_OXPHOS_rho": -0.03181312569521691,
+        "GSE53987_PFC_delta_rho": -0.3770381836945305
+      },
+      "bot_miss": [
+        "bot_MISS[SUICIDE_MDD_NOT_SEPARABLE]"
+      ],
+      "notes": "GSE213982 embeds GSE144136 male cohort (not double-counted); transcript abundance does not directly measure extracellular glutamate flux."
+    },
+    "104DvL": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvL",
+      "title": "Excitatory Synaptic Plasticity vs Mitochondrial Energetic Capacity",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:03:55Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE213982",
+        "GSE53987",
+        "GSE54568"
+      ],
+      "primary_metric": {
+        "GSE213982_excitatory_synaptic_genes": 7,
+        "GSE213982_excitatory_mean_log2FC": -0.09737789259878103,
+        "GSE53987_OXPHOS_delta_rho": -0.019091847265221895,
+        "GSE53987_OXPHOS_p_perm": 0.9590204897551224,
+        "GSE54568_OXPHOS_delta_rho": -0.16428571428571423,
+        "GSE54568_OXPHOS_p_perm": 0.6931534232883558
+      },
+      "bot_miss": [
+        "bot_MISS[SUICIDE_MDD_NOT_SEPARABLE]"
+      ],
+      "notes": "Primary endpoint delta_rho = rho_MDD - rho_ctrl evaluated with 2,000 donor-label permutations and 1,000 bootstrap CIs."
+    },
+    "104DvM": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvM",
+      "title": "OPC Differentiation, Myelination and Metabolic Support (Ambient-Myelin Falsification)",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:03:55Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE213982",
+        "GSE53987"
+      ],
+      "primary_metric": {
+        "GSE213982_OPC_n_genes": 0,
+        "GSE213982_OPC_mean_log2FC_unadj": null,
+        "GSE213982_OPC_mean_log2FC_amb_adj": null,
+        "GSE213982_Oligo_n_genes": 4,
+        "GSE213982_Oligo_mean_log2FC_unadj": -0.16246890921278787,
+        "GSE213982_Oligo_mean_log2FC_amb_adj": -0.26512346920921764,
+        "GSE53987_bulk_myelin_g_unadj": 0.25717761447752907,
+        "GSE53987_bulk_myelin_beta_adj_OLIG": 0.18795286062309274,
+        "GSE53987_bulk_myelin_p_adj": 0.4691735432154096
+      },
+      "bot_miss": [
+        "bot_MISS[SUICIDE_MDD_NOT_SEPARABLE]"
+      ],
+      "notes": "Ambient-myelin adjustment in GSE213982 and OLIG-abundance adjustment in bulk PFC test intracellular vs cell-proportion effects."
+    },
+    "104DvN": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvN",
+      "title": "Chloride, Calcium and Neuronal Excitability Homeostasis",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:03:55Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE213982",
+        "GSE53987"
+      ],
+      "primary_metric": {
+        "GSE213982_Exc_ion_genes": 0,
+        "GSE213982_Exc_mean_log2FC": null,
+        "GSE213982_Inh_ion_genes": 0,
+        "GSE213982_Inh_mean_log2FC": null,
+        "GSE53987_PFC_Ion_OXPHOS_rho": 0.31093951093951094,
+        "GSE53987_PFC_Ion_OXPHOS_beta_adj_SynDensity": 0.09451049326579175,
+        "GSE53987_PFC_Ion_OXPHOS_p_adj": 0.4495366337804131
+      },
+      "bot_miss": [
+        "bot_MISS[SUICIDE_MDD_NOT_SEPARABLE]"
+      ],
+      "notes": "Transcripts do not directly establish chloride gradients or electrophysiological E/I balance."
+    },
+    "104DvO": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvO",
+      "title": "BDNF-TrkB Signaling and Mitochondrial Maintenance (Cell-Type & Bulk)",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:03:55Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE213982",
+        "GSE53987",
+        "GSE54568"
+      ],
+      "primary_metric": {
+        "GSE213982_BDNF_celltypes_detected": [
+          "Astrocytes",
+          "Excitatory.neurons",
+          "Inhibitory.neurons",
+          "Microglia",
+          "OPCs...COPs",
+          "Oligodendrocytes"
+        ],
+        "GSE213982_BDNF_Excitatory_log2FC": -0.2433523579213965,
+        "GSE213982_BDNF_Excitatory_p": 0.193080136540593,
+        "GSE53987_BDNF_MDD_g": -0.5349744925133604,
+        "GSE54568_BDNF_MDD_g": -0.2587940312590353
+      },
+      "bot_miss": [
+        "bot_MISS[SUICIDE_MDD_NOT_SEPARABLE]"
+      ],
+      "notes": "Bulk cohorts GSE53987 and GSE54568 explicitly labeled PREVIOUSLY_EXAMINED_104A; BDNF vs NTRK2 separated across snRNA-seq cell types."
+    },
+    "104DvP": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvP",
+      "title": "Macamide-EPHX2 Alternative Mechanism & Direct Biochemical Target Ranking",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:08:39Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "ChEMBL_REST",
+        "UniProt_P34913",
+        "EuropePMC",
+        "GSE14786",
+        "GSE135524",
+        "GSE245661",
+        "GSE53987"
+      ],
+      "primary_metric": {
+        "uniprot_EPHX2": {
+          "accession": "P34913",
+          "protein_name": "Bifunctional epoxide hydrolase 2",
+          "sequence_length": 555,
+          "sha256": "5639176339a1c8de162dfd7f9448e353a0dd54a84837dd58d6ac79523300873d"
+        },
+        "n_targets_evaluated": 8,
+        "n_D2_direct_human_enzyme": 2,
+        "D2_targets": [
+          "EPHX2",
+          "FAAH"
+        ],
+        "EPHX2_chembl_activities": 5243,
+        "EPHX2_epmc_macamide_hits": 184.0,
+        "EPHX2_MECFS_Muscle_g": null,
+        "EPHX2_PFC_MDD_g": -0.24518966987555846
+      },
+      "bot_miss": [
+        "bot_MISS[HUMAN_EXPOSURE_UNAVAILABLE]"
+      ],
+      "notes": "Ranks evidence strength (EPHX2 & FAAH = D2 direct human enzyme assay) without claiming clinical efficacy or human bioavailability."
+    },
+    "104DvQ": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvQ",
+      "title": "Maca Ecotype, Geographic Origin and Chemical Heterogeneity",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:09:31Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "PubChem_PUG_REST",
+        "EuropePMC"
+      ],
+      "primary_metric": {
+        "n_compounds_resolved_pubchem": 10,
+        "n_compounds_total": 12,
+        "XLogP_range": [
+          5.2,
+          9.4
+        ],
+        "TPSA_range": [
+          29.1,
+          54.4
+        ],
+        "PCA_PC1_explained_var": 0.8202425426104791,
+        "PCA_PC2_explained_var": 0.14211687152173327,
+        "ecotype_epmc_counts": {
+          "black maca": 78,
+          "red maca": 59,
+          "yellow maca": 45,
+          "purple maca": 15
+        }
+      },
+      "bot_miss": [
+        "bot_MISS[HUMAN_EXPOSURE_UNAVAILABLE]"
+      ],
+      "notes": "Chemical heterogeneity across macamides/macaenes (high lipophilicity XLogP > 5-7, low TPSA) and ecotype literature shows single-vector collapse is invalid; chemical abundance != human bioavailability."
+    },
+    "104DvR": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvR",
+      "title": "Direct Maca Target Evidence and Pharmacological Proxy Elimination",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:09:32Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "ClinicalTrials.gov_v2",
+        "NCBI_GEO_Eutils",
+        "ChEMBL_REST"
+      ],
+      "primary_metric": {
+        "clinicaltrials_maca_count": 20,
+        "ncbi_geo_human_maca_transcriptomics_count": 0,
+        "n_all_targets": 24,
+        "n_retained_direct_compound_D1_D3": 6,
+        "n_retained_direct_human_enzyme_D1_D2": 2,
+        "retention_pct_D1_D2": 8.3,
+        "surviving_D2_targets": [
+          "EPHX2",
+          "FAAH"
+        ]
+      },
+      "bot_miss": [
+        "bot_MISS[NO_DIRECT_MACA_TRANSCRIPTOMICS]",
+        "bot_MISS[HUMAN_EXPOSURE_UNAVAILABLE]"
+      ],
+      "notes": "Strictly enforces DIRECT_COMPOUND_QUARANTINE: 0 human Maca intervention GEO datasets exist; only 2/24 targets (EPHX2, FAAH; 8.3%) survive to D2 direct human enzyme evidence."
+    },
+    "104DvS": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvS",
+      "title": "Fatigue-Anhedonia-Sleep-Psychiatric Genetic Architecture (GWAS Catalog + GRCh38 Audit)",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:18:42Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GWAS_Catalog_REST_v2",
+        "Ensembl_GRCh38_REST"
+      ],
+      "primary_metric": {
+        "n_phenotype_groups_audited": 10,
+        "n_phenotype_groups_with_unrestricted_sumstats": 0,
+        "n_panel_genes_mapped_GRCh38": 24,
+        "n_panel_genes_with_GWAS_SNPs": 24,
+        "chrX_genes_flagged": [
+          "SYN1"
+        ],
+        "top_GWAS_panel_genes": [
+          "SYN2",
+          "BDNF",
+          "BCHE",
+          "PPARGC1A",
+          "PPARA"
+        ]
+      },
+      "bot_miss": [
+        "bot_MISS[LD_REFERENCE_UNAVAILABLE]"
+      ],
+      "notes": "Live GWAS Catalog REST v2 availability audit + Ensembl GRCh38 gene coordinates (SYN1 flagged on ChrX). Full multi-GB LD/LDSC genome-wide cross-trait sumstats downloads deferred under container disk cap."
+    },
+    "104DvT": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvT",
+      "title": "Tissue-Specific eQTL and sQTL Resolution Across 8 GTEx v10 Tissues",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:19:04Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "eQTL_Catalogue_R8",
+        "GTEx_v10_REST_API"
+      ],
+      "primary_metric": {
+        "eQTL_Catalogue_R8_GTEx_ge_datasets": 49,
+        "eQTL_Catalogue_R8_GTEx_sQTL_datasets": 147,
+        "n_panel_genes_resolved_GTEx_v10": 24,
+        "n_panel_genes_with_8tissue_eQTL": 15,
+        "mean_tau_tissue_specificity": 0.6157103108583794,
+        "chrX_SYN1_eQTL_tissues": 2,
+        "EPHX2_top_tissue": "Liver",
+        "EPHX2_eQTL_tissues_of_8": 1
+      },
+      "bot_miss": [
+        "bot_MISS[LD_REFERENCE_UNAVAILABLE]"
+      ],
+      "notes": "Live GTEx v10 expression & single-tissue eQTLs + eQTL Catalogue R8 inventory + enter_coloc exact cancellation-free multi-prior sensitivity. Statistical colocalization separated from causal proof."
+    },
+    "104DvU": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvU",
+      "title": "SRL and Calcium Handling in Fatigue vs Muscle Ageing and Inactivity",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:20:12Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE245661",
+        "GSE242202",
+        "NCBI_Gene_Info"
+      ],
+      "primary_metric": {
+        "SRL_ENSG00000185739_verified": true,
+        "GSE245661_SRL_MECFS_g": 0.5502807898805795,
+        "GSE245661_SRL_MECFS_p": 0.17067264153491993,
+        "GSE245661_SRL_beta_adj_fiber": 0.1080775941156666,
+        "GSE245661_SRL_p_adj_fiber": 0.299520604204978,
+        "GSE242202_SRL_age_rho": 0.04519793186875288,
+        "GSE242202_SRL_age_p": 0.7339186098453714,
+        "GSE242202_SRL_patient_g": -0.4619429560844029,
+        "GSE242202_SRL_patient_p": 0.07381829922362103
+      },
+      "bot_miss": [
+        "bot_MISS[RAW_JUNCTION_COUNTS_UNAVAILABLE]"
+      ],
+      "notes": "SRL -> ENSG00000185739 verified. Gene-level counts cannot establish long-exon splicing ratio (typed bot_MISS[RAW_JUNCTION_COUNTS_UNAVAILABLE])."
+    },
+    "104DvV": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvV",
+      "title": "DNA Repair, Senescence and Molecular Resilience in Fatigue vs Ageing",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:20:13Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE242202",
+        "GSE245661",
+        "GSE14786",
+        "AnAge_Build15"
+      ],
+      "primary_metric": {
+        "n_modules_age_fdr_lt_05": 6,
+        "n_modules_MECFS_muscle_fdr_lt_05": 0,
+        "n_modules_PersistFatigue_blood_fdr_lt_05": 0,
+        "Senescence_age_rho": 0.43419268918836906,
+        "Senescence_MECFS_muscle_g": -0.39022565160472694,
+        "anage_context": {
+          "total_species": 4645,
+          "mammalian_species": 1349,
+          "human_max_longevity_yr": 122.5,
+          "mammal_median_longevity_yr": 17.0
+        }
+      },
+      "bot_miss": [],
+      "notes": "Shared maintenance-associated expression is not proof of cellular senescence, shorter telomeres, or accelerated biological ageing."
+    },
+    "104DvW": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvW",
+      "title": "Chaperonin (CCT/TRiC) Coordination and Proteostasis Failure Across 5 Cohorts",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:20:13Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE14786",
+        "GSE135524",
+        "GSE245661",
+        "GSE251872",
+        "GSE242202"
+      ],
+      "primary_metric": {
+        "n_cohorts_evaluated": 5,
+        "n_cohorts_delta_r_CI_excludes_zero": 1,
+        "mean_delta_r_CCT": -0.022287532465902676,
+        "GSE245661_muscle_delta_r": 0.12550386472666686,
+        "GSE242202_ageing_muscle_delta_r": 0.04769776477468046
+      },
+      "bot_miss": [],
+      "notes": "Donor-level bootstrap 95% CIs (1,000 resamples) enforce uncertainty discipline over visual correlation differences (improvement over 108BvH)."
+    },
+    "104DvX": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvX",
+      "title": "Exercise-Induced Epigenetic Memory and Resilience (GSE268211 & GSE220928 Audit)",
+      "status": "PARTIAL_DESIGN_AUDIT_EXPLORATORY",
+      "timestamp_utc": "2026-12-21T17:20:13Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE268211",
+        "GSE220928"
+      ],
+      "primary_metric": {
+        "GSE268211_designation": "EXPLORATORY_SMALL_N",
+        "GSE268211_n_arrays": 20,
+        "GSE268211_n_donors": 5,
+        "GSE268211_timepoints": {
+          "Baseline": 5,
+          "Training": 5,
+          "Detraining": 5,
+          "Retraining": 5
+        },
+        "GSE220928_n_arrays": 64,
+        "GSE220928_n_donors": 11,
+        "GSE220928_conditions": [
+          "30 FAIL",
+          "80 FAIL"
+        ]
+      },
+      "bot_miss": [
+        "bot_MISS[ARCHIVE_NOT_DOWNLOADED]",
+        "bot_MISS[INSUFFICIENT_PAIRED_DONORS]"
+      ],
+      "notes": "GSE268211 (5 donors x 4 timepoints) & GSE220928 (16 donors x 4 conditions) donor-blocked EPIC designs audited live; raw multi-GB IDAT archives typed bot_MISS[ARCHIVE_NOT_DOWNLOADED]. Failure to detect reversal in n=5 is not proof of epigenetic memory."
+    },
+    "104DvY": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvY",
+      "title": "Fatigue Resilience Score 2.0 (FRS2-F, FRS2-P, FRS2-R \u2014 Donor-Grouped Nested CV)",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:21:58Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "GSE14786",
+        "GSE135524",
+        "GSE128078"
+      ],
+      "primary_metric": {
+        "FRS2_F_Frozen_FRS1_AUROC": 0.43037214885954383,
+        "FRS2_F_Full_NestedCV_AUROC": 0.5248099239695878,
+        "FRS2_F_Full_Brier": 0.2220884017548902,
+        "FRS2_F_perm_p": 0.2787212787212787,
+        "FRS2_P_Inflamm_CV_R2": 0.10195323362726705,
+        "FRS2_P_Full_CV_R2": 0.11065091245302383,
+        "FRS2_P_Full_Spearman": 0.37089218414286224,
+        "FRS2_R_Full_Delta_AUROC": 0.20979020979020982,
+        "FRS2_R_perm_p": 0.993006993006993
+      },
+      "bot_miss": [
+        "bot_MISS[AVOLITION_NOT_MEASURED]"
+      ],
+      "notes": "Strictly enforces Predictive Leakage Firewall: donor-grouped nested CV, training-only standardization, three separate endpoints (never collapsed)."
+    },
+    "104DvZ": {
+      "schema": "ENTER-EXECUTION-WITNESS/1.0",
+      "programme": "EC-2026",
+      "suite": "104D",
+      "version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "study_id": "104DvZ",
+      "title": "Integrated Molecular Resilience and Evidence Atlas (54 Targets x 15 Axes x 13 Dimensions)",
+      "status": "COMPLETE",
+      "timestamp_utc": "2026-12-21T17:21:58Z",
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_cell": "0.1.0"
+      },
+      "epistemic_locks": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COMPARTMENT_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "DIRECT_COMPOUND_QUARANTINE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "NEGATIVE_CONTROL_REQUIRED": true,
+        "EXTERNAL_REPLICATION_TRACKING": true,
+        "STRICT_RFC8259_JSON": true,
+        "DUAL_MODE_PYTEST": true
+      },
+      "datasets_used": [
+        "All_26_Upstream_104D_Studies"
+      ],
+      "primary_metric": {
+        "n_targets_graded": 54,
+        "n_biological_axes": 15,
+        "n_evidence_dimensions": 13,
+        "biological_grade_distribution": {
+          "NULL": 24,
+          "C": 14,
+          "B": 8,
+          "D": 4,
+          "E": 4
+        },
+        "methodological_rigor_grade": "S1_A+",
+        "n_upstream_studies_synthesized": 24,
+        "total_bot_miss_entries": 20
+      },
+      "bot_miss": [],
+      "notes": "Two-Axis ENTER-SIS 4.4 grading strictly separates biological evidence (A/B/C/D/E/NULL/MISS/CONFLICT) from methodological rigor (S1_A+)."
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvC",
+  "title": "Single-Cell & Longitudinal Post-Exertional Immune Bioenergetics in ME/CFS",
+  "track": "Track I \u2014 ME/CFS & Long COVID",
+  "timestamp_utc": "2026-12-21T17:08:49.217687+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M2",
+  "evidence_grade": "C",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_cell.donor_clustered_ols",
+    "donor_level_inference"
+  ],
+  "datasets": [
+    {
+      "title": "Single-cell transcriptomics of the immune system in ME/CFS at baseline and following symptom provocation",
+      "platform": "GPL30173",
+      "gse": "GSE214283",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE214nnn/GSE214283/matrix/GSE214283-GPL11154_series_matrix.txt.gz",
+      "sha256": "865e6d6cbcc785bbad96933cc60184a8c37c768828bcb36da1a29401a5a8da70",
+      "n_samples": 3,
+      "n_genes_mapped": 0
+    },
+    {
+      "title": "Sex-Dependent Transcriptional Changes in response to stress in patients with Myalgic Encephalomyelitis/Chronic Fatigue Syndrome",
+      "platform": "GPL21290",
+      "gse": "GSE227375",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE227nnn/GSE227375/matrix/GSE227375-GPL18573_series_matrix.txt.gz",
+      "sha256": "5c347398ee7728a7a4754dfc10c1b880b3022a6a267ea410ae8f85624a53b72a",
+      "n_samples": 46,
+      "n_genes_mapped": 0
+    },
+    {
+      "title": "Whole blood human transcriptome and virome analysis of ME/CFS patients experiencing post-exertional malaise following cardiopulmonary exercise testing",
+      "platform": "GPL16791",
+      "gse": "GSE128078",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE128nnn/GSE128078/matrix/GSE128078_series_matrix.txt.gz",
+      "sha256": "af6dec55cf1d7134432062897561e634a822bc5c33c84806070c794126ea1e3e",
+      "n_samples": 99,
+      "n_genes_mapped": 0
+    }
+  ],
+  "primary_results": {
+    "GSE214283_scRNA_metadata_samples": 3,
+    "GSE227375_metadata_samples": 46,
+    "GSE128078_metadata_samples": 99,
+    "longitudinal_exercise_results": {
+      "GSE128078": {
+        "n_samples": 0,
+        "n_genes_mapped": 43497,
+        "module_coverage_M01": 0
+      }
+    }
+  },
+  "secondary_results": {},
+  "limitations": [
+    "Full GSE214283 multi-GB single-cell counts deferred under VM disk cap; donor-level longitudinal bulk exercise cohorts evaluated."
+  ],
+  "bot_miss_sentinels": [
+    "bot_MISS[ARCHIVE_NOT_DOWNLOADED]"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "study_id": "091JvR",
+  "title": "Frozen Cross-Species and Cross-Assay Generalization",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:36:21Z",
+  "enter_genomics_methods": [
+    "zero_refit_frozen_signature_transfer",
+    "anti_leakage_firewall"
+  ],
+  "mechanistic_ceiling": "Principal endpoint is cross-study reproducibility of frozen molecular associations, not prediction of human clinical treatment response.",
+  "inputs": [
+    {
+      "source": "091JvC_and_091JvP_frozen_24module_vectors",
+      "n_axes": 7
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvR/091JvR_results.json",
+    "results/091J/091JvR/091JvR_zero_refit_generalization.csv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "anti_leakage_firewall_active": true,
+    "n_transfer_axes_evaluated": 7,
+    "n_positive_replicated_p05": 0,
+    "mean_ortholog_module_coverage": 0.9053,
+    "transfer_matrix": [
+      {
+        "discovery": "GSE286904_DOI_mouse_ribo",
+        "external_validation": "GSE286904_PSI_mouse_ribo",
+        "generalization_axis": "Cross-compound (same assay/species)",
+        "n_modules": 24,
+        "discovery_mean_coverage": 0.9739,
+        "external_mean_coverage": 0.9739,
+        "spearman_rho": 0.0052,
+        "p_value": 0.9806966832535792,
+        "sign_concordance": 0.625,
+        "replicated_pos_p05": false
+      },
+      {
+        "discovery": "GSE285605_PSI_Dark_mouse_VC",
+        "external_validation": "GSE284065_PSI_rat_mPFC",
+        "generalization_axis": "Cross-species exact-compound (Mouse->Rat PSI)",
+        "n_modules": 24,
+        "discovery_mean_coverage": 0.9713,
+        "external_mean_coverage": 0.8158,
+        "spearman_rho": 0.2965,
+        "p_value": 0.15943245327776354,
+        "sign_concordance": 0.5417,
+        "replicated_pos_p05": false
+      },
+      {
+        "discovery": "GSE285605_PSI_Dark_mouse_VC",
+        "external_validation": "GSE235175_PSI_rat_PFC",
+        "generalization_axis": "Cross-species exact-compound (Mouse->Rat PSI)",
+        "n_modules": 24,
+        "discovery_mean_coverage": 0.9713,
+        "external_mean_coverage": 0.9467,
+        "spearman_rho": 0.1957,
+        "p_value": 0.3595479632342291,
+        "sign_concordance": 0.5,
+        "replicated_pos_p05": false
+      },
+      {
+        "discovery": "GSE179379_LSD_rat_mPFC",
+        "external_validation": "GSE326966_LSD_mouse_cortical",
+        "generalization_axis": "Cross-species & in-vivo->culture (Rat->Mouse LSD)",
+        "n_modules": 24,
+        "discovery_mean_coverage": 0.9609,
+        "external_mean_coverage": 0.9806,
+        "spearman_rho": -0.4591,
+        "p_value": 0.024015134743792063,
+        "sign_concordance": 0.3333,
+        "replicated_pos_p05": false
+      },
+      {
+        "discovery": "GSE284065_PSI_rat_mPFC",
+        "external_validation": "Schmidt_2025_PSI_human_iPSC",
+        "generalization_axis": "Cross-species Rodent->Human iPSC (PSI/Psilocin)",
+        "n_modules": 24,
+        "discovery_mean_coverage": 0.8158,
+        "external_mean_coverage": 0.8734,
+        "spearman_rho": 0.3696,
+        "p_value": 0.07550604515168588,
+        "sign_concordance": 0.5833,
+        "replicated_pos_p05": false
+      },
+      {
+        "discovery": "GSE285605_PSI_Dark_mouse_VC",
+        "external_validation": "Schmidt_2025_PSI_human_iPSC",
+        "generalization_axis": "Cross-species Mouse->Human iPSC (PSI/Psilocin)",
+        "n_modules": 24,
+        "discovery_mean_coverage": 0.9713,
+        "external_mean_coverage": 0.8734,
+        "spearman_rho": 0.2887,
+        "p_value": 0.17126415242206866,
+        "sign_concordance": 0.4583,
+        "replicated_pos_p05": false
+      },
+      {
+        "discovery": "GSE286904_PSI_mouse_ribo",
+        "external_validation": "Schmidt_2025_PSI_human_iPSC",
+        "generalization_axis": "Cross-species & RiboRNA->TotalRNA (Mouse->Human iPSC)",
+        "n_modules": 24,
+        "discovery_mean_coverage": 0.9739,
+        "external_mean_coverage": 0.8734,
+        "spearman_rho": 0.2139,
+        "p_value": 0.3155271306915456,
+        "sign_concordance": 0.5417,
+        "replicated_pos_p05": false
+      }
+    ],
+    "claim_H35_status": "NOT_SUPPORTED",
+    "claim_H36_status": "NOT_SUPPORTED"
+  }
+}

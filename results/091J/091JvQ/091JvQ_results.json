@@ -1,0 +1,174 @@
+{
+  "study_id": "091JvQ",
+  "title": "Mitochondrial, NAD and Redox Specificity",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:36:21Z",
+  "enter_genomics_methods": [
+    "enter_core.residualize_confounder_signature",
+    "enter_core.adjust_pvalues",
+    "MitoCarta3.0"
+  ],
+  "mechanistic_ceiling": "Transcriptional OXPHOS/NAD indices reflect mRNA abundance only and must not be interpreted as direct NAD concentration or mitochondrial respiratory flux.",
+  "inputs": [
+    {
+      "accession": "Human.MitoPathways3.0.gmx",
+      "n_pathways": 149
+    },
+    {
+      "cohorts": [
+        "GSE179379_LSD_rat_mPFC",
+        "GSE284065_PSI_rat_mPFC",
+        "GSE285605_PSI_Dark_mouse_VC",
+        "GSE326966_LSD_mouse_cortical"
+      ]
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvQ/091JvQ_results.json",
+    "results/091J/091JvQ/091JvQ_mitocarta3_axes_by_cohort.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study": "091JvQ",
+      "resource": "Direct_NAD_and_mitochondrial_flux_assay",
+      "sentinel": "bot_MISS[DIRECT_METABOLIC_FLUX]",
+      "reason": "Transcriptional MitoCarta 3.0 indices do not directly measure NAD+ concentrations or mitochondrial respiratory flux."
+    }
+  ],
+  "summary": {
+    "n_mitopathways_loaded": 149,
+    "n_mito_axis_cohort_tests": 24,
+    "n_mito_axes_fdr05": 6,
+    "oxphos_adjusted_plasticity_audit": {
+      "GSE179379_LSD_rat_mPFC": {
+        "n_plasticity_non_oxphos": 105,
+        "raw_plasticity_mean_stat": 0.5853,
+        "raw_p": 0.1560240895227192,
+        "oxphos_mean_stat": -0.8184,
+        "oxphos_adjusted_plasticity_mean": 1.4037,
+        "oxphos_adjusted_p": 3.801015177469832e-08,
+        "classification": "NO_DETECTABLE_ASSOCIATION"
+      },
+      "GSE284065_PSI_rat_mPFC": {
+        "n_plasticity_non_oxphos": 85,
+        "raw_plasticity_mean_stat": -0.0672,
+        "raw_p": 0.13460784492061512,
+        "oxphos_mean_stat": 0.2428,
+        "oxphos_adjusted_plasticity_mean": -0.31,
+        "oxphos_adjusted_p": 0.013323680206363537,
+        "classification": "NO_DETECTABLE_ASSOCIATION"
+      },
+      "GSE285605_PSI_Dark_mouse_VC": {
+        "n_plasticity_non_oxphos": 106,
+        "raw_plasticity_mean_stat": -0.0749,
+        "raw_p": 0.5688823938786965,
+        "oxphos_mean_stat": 0.605,
+        "oxphos_adjusted_plasticity_mean": -0.6799,
+        "oxphos_adjusted_p": 5.67406734527795e-05,
+        "classification": "NO_DETECTABLE_ASSOCIATION"
+      },
+      "GSE326966_LSD_mouse_cortical": {
+        "n_plasticity_non_oxphos": 106,
+        "raw_plasticity_mean_stat": -0.279,
+        "raw_p": 6.195493559036935e-11,
+        "oxphos_mean_stat": -0.1494,
+        "oxphos_adjusted_plasticity_mean": -0.1297,
+        "oxphos_adjusted_p": 0.026858482410513307,
+        "classification": "PLASTICITY_ASSOCIATION_RETAINED"
+      }
+    },
+    "enter_core_residualize_check": {
+      "method": "enter_core.residualize_confounder_signature",
+      "n_overlap": 0,
+      "slope": 0.0
+    },
+    "top_mito_axes": [
+      {
+        "cohort": "GSE179379_LSD_rat_mPFC",
+        "mito_axis": "OXPHOS_all",
+        "n_genes": 121,
+        "mean_stat": -0.8184,
+        "p_value": 4.603869333521416e-09,
+        "q_bh": 1.1049286400451398e-07
+      },
+      {
+        "cohort": "GSE285605_PSI_Dark_mouse_VC",
+        "mito_axis": "OXPHOS_all",
+        "n_genes": 132,
+        "mean_stat": 0.605,
+        "p_value": 5.697101126665449e-08,
+        "q_bh": 6.101891855441465e-07
+      },
+      {
+        "cohort": "GSE326966_LSD_mouse_cortical",
+        "mito_axis": "OXPHOS_all",
+        "n_genes": 137,
+        "mean_stat": -0.1494,
+        "p_value": 7.627364819301831e-08,
+        "q_bh": 6.101891855441465e-07
+      },
+      {
+        "cohort": "GSE179379_LSD_rat_mPFC",
+        "mito_axis": "Redox_Maintenance",
+        "n_genes": 26,
+        "mean_stat": -0.992,
+        "p_value": 0.000618489949957612,
+        "q_bh": 0.003710939699745672
+      },
+      {
+        "cohort": "GSE284065_PSI_rat_mPFC",
+        "mito_axis": "OXPHOS_all",
+        "n_genes": 127,
+        "mean_stat": 0.2428,
+        "p_value": 0.0031121775266406485,
+        "q_bh": 0.014938452127875113
+      },
+      {
+        "cohort": "GSE285605_PSI_Dark_mouse_VC",
+        "mito_axis": "Mito_RNA_Maintenance",
+        "n_genes": 17,
+        "mean_stat": 0.9191,
+        "p_value": 0.005261717754379651,
+        "q_bh": 0.021046871017518603
+      },
+      {
+        "cohort": "GSE326966_LSD_mouse_cortical",
+        "mito_axis": "Mito_Translation",
+        "n_genes": 18,
+        "mean_stat": 0.4693,
+        "p_value": 0.03806740105049983,
+        "q_bh": 0.1305168036017137
+      },
+      {
+        "cohort": "GSE326966_LSD_mouse_cortical",
+        "mito_axis": "Redox_Maintenance",
+        "n_genes": 26,
+        "mean_stat": 0.3233,
+        "p_value": 0.09024218739322436,
+        "q_bh": 0.27072656217967306
+      },
+      {
+        "cohort": "GSE326966_LSD_mouse_cortical",
+        "mito_axis": "NAD_Metabolism",
+        "n_genes": 8,
+        "mean_stat": 0.6218,
+        "p_value": 0.10353680678825239,
+        "q_bh": 0.2760981514353397
+      },
+      {
+        "cohort": "GSE179379_LSD_rat_mPFC",
+        "mito_axis": "NAD_Metabolism",
+        "n_genes": 12,
+        "mean_stat": -0.5268,
+        "p_value": 0.2369776422065346,
+        "q_bh": 0.568746341295683
+      }
+    ],
+    "claim_H33_status": "SUPPORTED_CONTEXT_SPECIFIC",
+    "claim_H34_status": "SUPPORTED_CONTEXT_SPECIFIC"
+  }
+}

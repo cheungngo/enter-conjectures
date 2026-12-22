@@ -1,0 +1,54 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvR",
+  "title": "Direct Maca Target Evidence and Pharmacological Proxy Elimination",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:09:32Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "ClinicalTrials.gov_v2",
+    "NCBI_GEO_Eutils",
+    "ChEMBL_REST"
+  ],
+  "primary_metric": {
+    "clinicaltrials_maca_count": 20,
+    "ncbi_geo_human_maca_transcriptomics_count": 0,
+    "n_all_targets": 24,
+    "n_retained_direct_compound_D1_D3": 6,
+    "n_retained_direct_human_enzyme_D1_D2": 2,
+    "retention_pct_D1_D2": 8.3,
+    "surviving_D2_targets": [
+      "EPHX2",
+      "FAAH"
+    ]
+  },
+  "bot_miss": [
+    "bot_MISS[NO_DIRECT_MACA_TRANSCRIPTOMICS]",
+    "bot_MISS[HUMAN_EXPOSURE_UNAVAILABLE]"
+  ],
+  "notes": "Strictly enforces DIRECT_COMPOUND_QUARANTINE: 0 human Maca intervention GEO datasets exist; only 2/24 targets (EPHX2, FAAH; 8.3%) survive to D2 direct human enzyme evidence."
+}

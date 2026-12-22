@@ -1,0 +1,6 @@
+variable,dataset_examples,definition,prohibited_substitution
+age_at_diagnosis,Zhang_2025_GWAS,Chronological age when ASD diagnosis was recorded (GenomicSEM latent factors),Cannot be substituted by age_at_death or pubertal_stage
+age_at_death,Velmeshev_2019;GSE28521;GSE64018;GSE102741;GSE53162,Chronological age at postmortem tissue collection,Cannot be used as an ASD Build/Refine subtype label
+developmental_stage,BrainSpan;GSE30272,Cross-sectional prenatal/postnatal chronological age of neurotypical brain tissue,Cannot be interpreted as longitudinal within-individual progression
+chronological_age_report,OpenFDA_FAERS,Reported patient age category (A01-A06) in spontaneous adverse event reports,Cannot be treated as measured pubertal status or drug contraindication
+molecular_dimension,All_expression_cohorts,Continuous Build/Refine pathway expression score,Cannot be called clinically validated ASD subtype without external diagnosis-age labels

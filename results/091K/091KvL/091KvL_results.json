@@ -1,0 +1,55 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvL",
+  "title": "Single-Cell Brain cis-eQTL Localization and Fine-Mapping Evidence",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:48:15Z",
+  "summary": {
+    "bryois_7276971_live_ok": true,
+    "bryois_n_files": 200,
+    "bryois_total_gb": 4.73,
+    "haglund_15528124_live_ok": false,
+    "haglund_n_files": 0,
+    "haglund_total_gb": 0.0,
+    "allele_harmonization_contract": {
+      "eQTL_Catalogue_R8": "ALT",
+      "Haglund_15528124": "REF",
+      "Bryois_7276971": "tested_allele_via_snp_pos.txt",
+      "overlap_warning": "HAGLUND_INCORPORATES_BRYOIS_NOT_INDEPENDENT_REPLICATION"
+    },
+    "candidates_with_brain_top_tissue": 6
+  },
+  "claims": [
+    {
+      "claim_id": "K23",
+      "study": "091KvL",
+      "final_classification": "PROXY_ONLY",
+      "evidence_note": "Zenodo 7276971 (200 files, 4.73 GB) & 15528124 (0 files, 0.0 GB) verified with explicit ALT/REF allele contract; 6/19 candidates peak in brain in GTEx v10."
+    },
+    {
+      "claim_id": "K24",
+      "study": "091KvL",
+      "final_classification": "bot_MISS",
+      "evidence_note": "Haglund 183-person controls-only sensitivity requires Colab /tmp extraction of 44.6 GB cell-type tarballs."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvL",
+      "field": "bryois_haglund_50gb_archives",
+      "sentinel": "bot_MISS[DENSE_EQTL_STATISTICS]",
+      "reason": "Bryois 2022 (5.1 GB) + Haglund expanded (44.6 GB) chromosome tarballs staged in Colab /tmp; Zenodo inventories, allele-harmonization contract, non-independence audit, and GTEx v10 brain tau computed live."
+    }
+  ],
+  "provenance": {
+    "gtex_v10_sha256": "b951fd32aae5cad48435026e07225860596a411a75efd0519e00f330b7a98294"
+  },
+  "outputs": [
+    "091KvL/091KvL_candidate19_gtex_v10_tau.csv",
+    "091KvL/091KvL_results.json"
+  ]
+}

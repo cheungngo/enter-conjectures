@@ -1,0 +1,50 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvF",
+  "title": "Skeletal Muscle Energetic Dysfunction in Post-Infectious ME/CFS (GSE245661)",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:02:40Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE245661",
+    "MitoCarta3.0_Pathways"
+  ],
+  "primary_metric": {
+    "n_mecfs": 13,
+    "n_hv": 12,
+    "Calcium_Handling_g": 0.9897745532217157,
+    "Calcium_Handling_p": 0.023313354479906078,
+    "MitoTransl_Full_g": 0.2240912147973493,
+    "MitoTransl_Full_p": 0.5632650063916729,
+    "Core4_g": null,
+    "Core4_p": null,
+    "n_fdr_lt_05_unadj": 1,
+    "n_fdr_lt_05_adj_fiber": 1
+  },
+  "bot_miss": [],
+  "notes": "NIH deep-phenotyping ME/CFS vastus lateralis RNA-seq; fiber-type I/II and sex adjusted via CR2 OLS."
+}

@@ -1,0 +1,277 @@
+{
+  "study_id": "091JvM",
+  "title": "Persistent Alternative Splicing and Ribosome-Associated Neuronal RNA",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:35:03Z",
+  "enter_genomics_methods": [
+    "enter_core.adjust_pvalues",
+    "frozen_24module_cre_line_stratification"
+  ],
+  "mechanistic_ceiling": "Ribosome-associated RNA (RiboTag/TRAP) measures ribosome-bound transcript abundance, not directly quantified protein synthesis rates; exon-junction PSI is explicitly bot_MISS in-VM.",
+  "inputs": [
+    {
+      "accession": "GSE286904",
+      "n_samples": 118,
+      "cre_lines": [
+        "Cux2ERT",
+        "PV",
+        "Rbp4"
+      ]
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvM/091JvM_results.json",
+    "results/091J/091JvM/091JvM_gse286904_cre_timepoint_riboRNA.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study": "091JvM",
+      "resource": "GSE286904_exon_junction_PSI",
+      "sentinel": "bot_MISS[RAW_JUNCTION_COUNTS_UNAVAILABLE]",
+      "reason": "GEO GSE286904 supplementary matrices provide RSEM gene-level ribosome-associated RNA counts (118 samples); exon-level junction/rMATS splicing PSI requires raw BAM/FASTQ or isoform files in GSE286904_RAW.tar (staged in Colab /tmp)."
+    }
+  ],
+  "summary": {
+    "accession": "GSE286904",
+    "n_samples_total": 118,
+    "cre_lines": [
+      "Cux2ERT",
+      "PV",
+      "Rbp4"
+    ],
+    "timepoints": [
+      "1month",
+      "1week",
+      "48hrs"
+    ],
+    "n_stratified_contrasts": 9,
+    "n_contrasts_with_module_fdr05": 8,
+    "stratified_contrasts": [
+      {
+        "contrast": "DOI__Cux2ERT__1week",
+        "compound": "DOI",
+        "cre_line": "Cux2ERT",
+        "timepoint": "1week",
+        "n_treat": 5,
+        "n_ctrl": 5,
+        "n_genes_tested": 18722,
+        "n_genes_fdr05": 0,
+        "n_genes_nom05": 849,
+        "n_modules_fdr05": 2,
+        "P01_LTP_z": -1.9015268468019013,
+        "A01_Rho_z": 0.7236337180343596,
+        "X01_IEG_z": 0.8248350001224225,
+        "X03_OXPHOS_z": 0.09670229930554565
+      },
+      {
+        "contrast": "DOI__Cux2ERT__48hrs",
+        "compound": "DOI",
+        "cre_line": "Cux2ERT",
+        "timepoint": "48hrs",
+        "n_treat": 5,
+        "n_ctrl": 5,
+        "n_genes_tested": 18807,
+        "n_genes_fdr05": 0,
+        "n_genes_nom05": 882,
+        "n_modules_fdr05": 3,
+        "P01_LTP_z": 0.275576996146394,
+        "A01_Rho_z": -1.2170309430833361,
+        "X01_IEG_z": -4.935953285278533,
+        "X03_OXPHOS_z": 0.5139914150304915
+      },
+      {
+        "contrast": "DOI__PV__1month",
+        "compound": "DOI",
+        "cre_line": "PV",
+        "timepoint": "1month",
+        "n_treat": 4,
+        "n_ctrl": 5,
+        "n_genes_tested": 18367,
+        "n_genes_fdr05": 0,
+        "n_genes_nom05": 1198,
+        "n_modules_fdr05": 1,
+        "P01_LTP_z": 0.3523256236137825,
+        "A01_Rho_z": -0.021057761653921512,
+        "X01_IEG_z": 2.107881891450217,
+        "X03_OXPHOS_z": -0.7663544327280659
+      },
+      {
+        "contrast": "DOI__PV__1week",
+        "compound": "DOI",
+        "cre_line": "PV",
+        "timepoint": "1week",
+        "n_treat": 5,
+        "n_ctrl": 5,
+        "n_genes_tested": 18608,
+        "n_genes_fdr05": 0,
+        "n_genes_nom05": 776,
+        "n_modules_fdr05": 5,
+        "P01_LTP_z": -0.448783412525655,
+        "A01_Rho_z": 0.6050646442381027,
+        "X01_IEG_z": 1.5143730898462762,
+        "X03_OXPHOS_z": 2.106252227150026
+      },
+      {
+        "contrast": "DOI__PV__48hrs",
+        "compound": "DOI",
+        "cre_line": "PV",
+        "timepoint": "48hrs",
+        "n_treat": 5,
+        "n_ctrl": 5,
+        "n_genes_tested": 18046,
+        "n_genes_fdr05": 0,
+        "n_genes_nom05": 815,
+        "n_modules_fdr05": 0,
+        "P01_LTP_z": -0.8604414527484262,
+        "A01_Rho_z": -0.7883243517444783,
+        "X01_IEG_z": -4.04719535647273,
+        "X03_OXPHOS_z": 2.0934074516881487
+      },
+      {
+        "contrast": "DOI__Rbp4__48hrs",
+        "compound": "DOI",
+        "cre_line": "Rbp4",
+        "timepoint": "48hrs",
+        "n_treat": 5,
+        "n_ctrl": 5,
+        "n_genes_tested": 18855,
+        "n_genes_fdr05": 0,
+        "n_genes_nom05": 289,
+        "n_modules_fdr05": 5,
+        "P01_LTP_z": -1.092782970138333,
+        "A01_Rho_z": 1.5746146597180886,
+        "X01_IEG_z": 6.250925972486264,
+        "X03_OXPHOS_z": -0.5921719755034378
+      },
+      {
+        "contrast": "PSI__Cux2ERT__48hrs",
+        "compound": "Psilocybin",
+        "cre_line": "Cux2ERT",
+        "timepoint": "48hrs",
+        "n_treat": 4,
+        "n_ctrl": 4,
+        "n_genes_tested": 19230,
+        "n_genes_fdr05": 0,
+        "n_genes_nom05": 558,
+        "n_modules_fdr05": 2,
+        "P01_LTP_z": 0.8848488601302098,
+        "A01_Rho_z": -0.8456425414159571,
+        "X01_IEG_z": -0.5178608295145158,
+        "X03_OXPHOS_z": -0.2674396875073721
+      },
+      {
+        "contrast": "PSI__PV__48hrs",
+        "compound": "Psilocybin",
+        "cre_line": "PV",
+        "timepoint": "48hrs",
+        "n_treat": 5,
+        "n_ctrl": 5,
+        "n_genes_tested": 18016,
+        "n_genes_fdr05": 0,
+        "n_genes_nom05": 1060,
+        "n_modules_fdr05": 6,
+        "P01_LTP_z": -1.721350439979221,
+        "A01_Rho_z": 0.19183038806129024,
+        "X01_IEG_z": -9.445144479667718,
+        "X03_OXPHOS_z": 2.2117342984018133
+      },
+      {
+        "contrast": "PSI__Rbp4__48hrs",
+        "compound": "Psilocybin",
+        "cre_line": "Rbp4",
+        "timepoint": "48hrs",
+        "n_treat": 5,
+        "n_ctrl": 5,
+        "n_genes_tested": 19064,
+        "n_genes_fdr05": 0,
+        "n_genes_nom05": 385,
+        "n_modules_fdr05": 2,
+        "P01_LTP_z": -0.06613886394506825,
+        "A01_Rho_z": -1.1309221086448498,
+        "X01_IEG_z": -9.067905167822936,
+        "X03_OXPHOS_z": 0.018522963275058795
+      }
+    ],
+    "doi_vs_psilocybin_concordance": [
+      {
+        "doi_contrast": "DOI__Cux2ERT__1week",
+        "psi_contrast": "PSI__Cux2ERT__48hrs",
+        "spearman_rho": -0.41478260869565214,
+        "p_value": 0.04386649848070579
+      },
+      {
+        "doi_contrast": "DOI__Cux2ERT__1week",
+        "psi_contrast": "PSI__PV__48hrs",
+        "spearman_rho": -0.3417391304347826,
+        "p_value": 0.10216672120818251
+      },
+      {
+        "doi_contrast": "DOI__Cux2ERT__1week",
+        "psi_contrast": "PSI__Rbp4__48hrs",
+        "spearman_rho": -0.5069565217391303,
+        "p_value": 0.011461586292892815
+      },
+      {
+        "doi_contrast": "DOI__Cux2ERT__48hrs",
+        "psi_contrast": "PSI__Cux2ERT__48hrs",
+        "spearman_rho": 0.45739130434782604,
+        "p_value": 0.024624404496205596
+      },
+      {
+        "doi_contrast": "DOI__Cux2ERT__48hrs",
+        "psi_contrast": "PSI__PV__48hrs",
+        "spearman_rho": 0.4208695652173913,
+        "p_value": 0.04055960072223449
+      },
+      {
+        "doi_contrast": "DOI__Cux2ERT__48hrs",
+        "psi_contrast": "PSI__Rbp4__48hrs",
+        "spearman_rho": 0.37913043478260866,
+        "p_value": 0.0676846648820043
+      },
+      {
+        "doi_contrast": "DOI__PV__1month",
+        "psi_contrast": "PSI__Cux2ERT__48hrs",
+        "spearman_rho": 0.2713043478260869,
+        "p_value": 0.19971124015805522
+      },
+      {
+        "doi_contrast": "DOI__PV__1month",
+        "psi_contrast": "PSI__PV__48hrs",
+        "spearman_rho": -0.02695652173913043,
+        "p_value": 0.9004982689028822
+      },
+      {
+        "doi_contrast": "DOI__PV__1month",
+        "psi_contrast": "PSI__Rbp4__48hrs",
+        "spearman_rho": 0.003478260869565217,
+        "p_value": 0.9871304734643621
+      },
+      {
+        "doi_contrast": "DOI__PV__1week",
+        "psi_contrast": "PSI__Cux2ERT__48hrs",
+        "spearman_rho": -0.05652173913043478,
+        "p_value": 0.7930697839291405
+      },
+      {
+        "doi_contrast": "DOI__PV__1week",
+        "psi_contrast": "PSI__PV__48hrs",
+        "spearman_rho": 0.5217391304347825,
+        "p_value": 0.008926065916873628
+      },
+      {
+        "doi_contrast": "DOI__PV__1week",
+        "psi_contrast": "PSI__Rbp4__48hrs",
+        "spearman_rho": -0.1652173913043478,
+        "p_value": 0.4404029231283094
+      }
+    ],
+    "classification": "RIBOSOME_ASSOCIATED_RNA_ONLY",
+    "claim_H25_status": "bot_MISS",
+    "claim_H26_status": "SUPPORTED_CONTEXT_SPECIFIC"
+  }
+}

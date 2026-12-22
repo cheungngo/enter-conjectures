@@ -1,0 +1,50 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvR",
+  "title": "Mitochondrial Translation, NAD, Redox and Cellular Maintenance",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:44:19Z",
+  "summary": {
+    "n_cohorts_scored": 3,
+    "n_axis_cohort_pairs_fdr05": 8,
+    "ipsc_family_A_raw": {
+      "n_present": 0,
+      "mean_stat": "bot_MISS[INSUFFICIENT_GENE_COVERAGE]",
+      "z_score": "bot_MISS[INSUFFICIENT_GENE_COVERAGE]",
+      "p_value": "bot_MISS[INSUFFICIENT_GENE_COVERAGE]"
+    },
+    "ipsc_family_A_oxphos_adjusted": {
+      "n_present": 0,
+      "mean_stat": "bot_MISS[INSUFFICIENT_GENE_COVERAGE]",
+      "z_score": "bot_MISS[INSUFFICIENT_GENE_COVERAGE]",
+      "p_value": "bot_MISS[INSUFFICIENT_GENE_COVERAGE]"
+    },
+    "plasticity_survives_metabolic_adjustment": false
+  },
+  "claims": [
+    {
+      "claim_id": "K35",
+      "study": "091KvR",
+      "final_classification": "SUPPORTED_CONTEXT_SPECIFIC",
+      "evidence_note": "8/36 maintenance-axis x cohort pairs reach BH-FDR<0.05 across 3 cohorts (R01-R12)."
+    },
+    {
+      "claim_id": "K36",
+      "study": "091KvR",
+      "final_classification": "METABOLICALLY_CONFOUNDED",
+      "evidence_note": "Human iPSC Family A plasticity raw z=bot_MISS[INSUFFICIENT_GENE_COVERAGE] (p=bot_MISS[INSUFFICIENT_GENE_COVERAGE]) vs OXPHOS-adjusted z=bot_MISS[INSUFFICIENT_GENE_COVERAGE] (p=bot_MISS[INSUFFICIENT_GENE_COVERAGE])."
+    }
+  ],
+  "bot_misses": [],
+  "provenance": {
+    "n_cohorts": 3
+  },
+  "outputs": [
+    "091KvR/091KvR_12maintenance_axes_by_cohort.csv",
+    "091KvR/091KvR_results.json"
+  ]
+}

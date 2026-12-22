@@ -1,0 +1,65 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvH",
+  "title": "Human In-Vivo Neuroimaging-Transcriptomic Gradient Atlas",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:47:45Z",
+  "summary": {
+    "ds006072_readme_verified": true,
+    "ds006072_unique_participants": 7,
+    "ds006072_returning_replication_n": 4,
+    "ds006072_independence_rule": "7_UNIQUE_PEOPLE_NOT_11",
+    "ds003059_readme_verified": true,
+    "ds005917_readme_verified": true,
+    "gtex_v10_modules_aligned_with_HTR2A_fdr05": 0,
+    "anatomical_anchors": [
+      "HTR2A",
+      "GRIN1",
+      "GRIN2A",
+      "GRIN2B",
+      "SIGMAR1",
+      "NTRK2",
+      "SLC12A5",
+      "ERBB4"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "K15",
+      "study": "091KvH",
+      "final_classification": "SUPPORTED_ANATOMICAL_LOCALIZATION",
+      "evidence_note": "GTEx v10 13-brain-region gradients show 0/36 modules significantly aligned with HTR2A regional expression (BH-FDR<0.05); OpenNeuro ds006072 (N=7 unique, 4 returning) & ds005917 audited."
+    },
+    {
+      "claim_id": "K16",
+      "study": "091KvH",
+      "final_classification": "PROXY_ONLY",
+      "evidence_note": "Spatial-autocorrelation-preserving CIFTI spin-test requires Colab /tmp imaging parcellation; GTEx v10 regional medians provide broad anatomical localization only."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvH",
+      "field": "human_post_exposure_rna",
+      "sentinel": "bot_MISS[HUMAN_IN_VIVO_POST_EXPOSURE_CORTICAL_RNA]",
+      "reason": "HUMAN_FUNCTIONAL_IMAGING != HUMAN_POST_EXPOSURE_CORTICAL_RNA; neuroimaging-transcriptomic correspondence is cross-modal spatial alignment only."
+    },
+    {
+      "study_id": "091KvH",
+      "field": "cifti_voxel_parcellation",
+      "sentinel": "bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET]",
+      "reason": "Multi-GB OpenNeuro CIFTI/NIfTI imaging matrices (ds006072, ds003059, ds005917) staged in Colab /tmp; participant independence & GTEx v10 cortical receptor-module gradients audited live."
+    }
+  ],
+  "provenance": {
+    "gtex_v10_sha256": "b951fd32aae5cad48435026e07225860596a411a75efd0519e00f330b7a98294"
+  },
+  "outputs": [
+    "091KvH/091KvH_gtex_v10_receptor_module_gradients.csv",
+    "091KvH/091KvH_results.json"
+  ]
+}

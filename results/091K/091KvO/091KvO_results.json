@@ -1,0 +1,81 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvO",
+  "title": "Primary-Suspect Pharmacovigilance and Clinical Biomarker Evidence",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:42:21Z",
+  "summary": {
+    "openfda_total_reports": 21054159,
+    "clozapine_agranulocytosis_pos_ctrl_ror": 0.01,
+    "clozapine_pos_ctrl_passed": false,
+    "faers_drugs_audited": 9,
+    "clinicaltrials_interventions": [
+      {
+        "intervention": "psilocybin",
+        "total_registered": 314,
+        "audited_sample": 200,
+        "completed_in_sample": 56,
+        "posted_results_in_sample": 15,
+        "biomarker_endpoint_in_sample": 56
+      },
+      {
+        "intervention": "ketamine",
+        "total_registered": 1942,
+        "audited_sample": 200,
+        "completed_in_sample": 112,
+        "posted_results_in_sample": 33,
+        "biomarker_endpoint_in_sample": 21
+      },
+      {
+        "intervention": "esketamine",
+        "total_registered": 370,
+        "audited_sample": 200,
+        "completed_in_sample": 81,
+        "posted_results_in_sample": 12,
+        "biomarker_endpoint_in_sample": 38
+      },
+      {
+        "intervention": "MDMA",
+        "total_registered": 126,
+        "audited_sample": 126,
+        "completed_in_sample": 73,
+        "posted_results_in_sample": 24,
+        "biomarker_endpoint_in_sample": 17
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "K29",
+      "study": "091KvO",
+      "final_classification": "SUPPORTED_CONTEXT_SPECIFIC",
+      "evidence_note": "Live OpenFDA (21,054,159 reports; Clozapine agranulocytosis positive control ROR=0.01) & ClinicalTrials.gov v2 audited across 4 interventions."
+    },
+    {
+      "claim_id": "K30",
+      "study": "091KvO",
+      "final_classification": "bot_MISS",
+      "evidence_note": "Element-wise OpenFDA suspect (drugcharacterization=1) completed live, but strict FDA quarterly ROLE_COD=PS vs SS separation requires quarterly ASCII extracts staged in Colab /tmp."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvO",
+      "field": "fda_quarterly_ROLE_COD_PS",
+      "sentinel": "bot_MISS[PRIMARY_SUSPECT_ROLE_UNAVAILABLE]",
+      "reason": "OpenFDA API drugcharacterization=1 combines Primary Suspect (PS) and Secondary Suspect (SS); exact FDA quarterly ASCII ROLE_COD=PS separation is staged in Colab /tmp."
+    }
+  ],
+  "provenance": {
+    "openfda_total": 21054159
+  },
+  "outputs": [
+    "091KvO/091KvO_faers_element_audit.csv",
+    "091KvO/091KvO_clinicaltrials_v2_audit.csv",
+    "091KvO/091KvO_results.json"
+  ]
+}

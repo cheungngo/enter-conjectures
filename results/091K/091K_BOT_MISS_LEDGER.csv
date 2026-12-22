@@ -1,0 +1,30 @@
+study_id,field,sentinel,reason
+091Kv0,GSE213982,bot_MISS[HTTP_ERROR],HTTP 503
+091Kv0,GSE179379,bot_MISS[HTTP_ERROR],HTTP 503
+091KvA,PET_occupancy,bot_MISS[MATCHED_PIG_PET_OCCUPANCY],GSE172074 deposits RNA counts with a single active treatment dose; individual animal PET occupancy values are not joined in GEO.
+091KvB,GSE341751_clinical_response,bot_MISS[PUBLIC_CLINICAL_RESPONSE_LABELS],Additional clinical response metadata for GSE341751 resides in NIMH Data Archive (controlled access) and is excluded under PUBLIC_DATA_ONLY=true.
+091KvB,cross_blood_cohort_replication,bot_MISS[SUBJECT_LEVEL_CLINICAL_OUTCOME],GSE341751 processed matrix + subject clinical outcomes require Colab staging / NDA exclusion; cross-cohort replication held at bot_MISS.
+091KvC,GSE191016_737MB_scRNA,bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET],GSE191016_RAW.tar (737 MB single-cell ketamine) staged in Colab /tmp.
+091KvD,trafficking_flux,bot_MISS[DIRECT_MITOCHONDRIAL_TRAFFICKING],"RNA expression measures transcriptional abundance only, not direct mitochondrial trafficking velocity."
+091KvD,nad_flux,bot_MISS[DIRECT_NAD_MEASUREMENT],No direct NAD+ metabolomics or Seahorse OCR assay in public GEO deposition.
+091KvE,GSE281878_bedGraphs,bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET],GSE281878_RAW.tar (22.9 GB H3K27ac bedGraphs) staged in Colab /tmp; 90-sample factorial design audited live in-VM.
+091KvE,human_luteal,bot_MISS[HUMAN_LUTEAL_PHASE_EXPOSURE_COHORT],Rodent estrous cycle (proestrus/diestrus in GSE303789) is not biologically equivalent to human luteal phase; no public human luteal psychedelic cohort exists.
+091KvF,GSE262989_RAW,bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET],GSE262989_RAW.tar (12.3 GB mixed-assay SuperSeries) staged in Colab /tmp; constituent SubSeries audited live in-VM.
+091KvG,GSE143820_light_isolation,bot_MISS[ISOLATED_LIGHT_EXPOSURE_CONTRAST],GSE143820 deposits PFC RNA for combined ketamine-scopolamine-light treatment; isolated light-only effect is not identifiable.
+091KvH,human_post_exposure_rna,bot_MISS[HUMAN_IN_VIVO_POST_EXPOSURE_CORTICAL_RNA],HUMAN_FUNCTIONAL_IMAGING != HUMAN_POST_EXPOSURE_CORTICAL_RNA; neuroimaging-transcriptomic correspondence is cross-modal spatial alignment only.
+091KvH,cifti_voxel_parcellation,bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET],"Multi-GB OpenNeuro CIFTI/NIfTI imaging matrices (ds006072, ds003059, ds005917) staged in Colab /tmp; participant independence & GTEx v10 cortical receptor-module gradients audited live."
+091KvI,GSE333974_spatial_matrices,bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET],Full spot-level Visium/spatial matrices for GSE333974 & GSE214138 staged in Colab /tmp; donor structure & GTEx v10 cortical-vs-subcortical/WM localization computed live.
+091KvJ,sex_interaction_pooled,bot_MISS[SEX_COHORT_CONFOUNDED],GSE213982 is exclusively female BA9 MDD and GSE144136 is exclusively male DLPFC MDD; pooling confounds biological sex with study cohort.
+091KvJ,snrna_counts_matrices,bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET],Full droplet count matrices for GSE213982/GSE144136/GSE344216 staged in Colab /tmp; donor identity & sex-cohort confounding audited live in-VM.
+091KvK,full_parquet_snp_coloc,bot_MISS[DENSE_EQTL_STATISTICS],"Full multi-GB eQTL Catalogue R8 Parquet + 7 PGC SNP-level summary statistics staged in Colab /tmp; R8 GTEx v10 metadata (QTD000176/QTD000180 N=268), Figshare provenance, and live Open Targets v4 7-trait genetics audited in-VM."
+091KvL,bryois_haglund_50gb_archives,bot_MISS[DENSE_EQTL_STATISTICS],"Bryois 2022 (5.1 GB) + Haglund expanded (44.6 GB) chromosome tarballs staged in Colab /tmp; Zenodo inventories, allele-harmonization contract, non-independence audit, and GTEx v10 brain tau computed live."
+091KvM,GSE70138_5GB_GCTX,bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET],"GSE70138 Level 5 COMPZ GCTX (5.0 GB) staged in Colab /tmp; exact compound, landmark-gene, and neuronal cell-line coverage audited live from official GEO Phase II metadata."
+091KvM,compound_psilocybin,bot_MISS[EXACT_COMPOUND_ABSENT],"psilocybin is absent from GSE70138 Phase II pert_info; coded missing, never Z=0."
+091KvM,compound_n-acetylcysteine,bot_MISS[EXACT_COMPOUND_ABSENT],"n-acetylcysteine is absent from GSE70138 Phase II pert_info; coded missing, never Z=0."
+091KvM,compound_nicotinamide mononucleotide,bot_MISS[EXACT_COMPOUND_ABSENT],"nicotinamide mononucleotide is absent from GSE70138 Phase II pert_info; coded missing, never Z=0."
+091KvO,fda_quarterly_ROLE_COD_PS,bot_MISS[PRIMARY_SUSPECT_ROLE_UNAVAILABLE],OpenFDA API drugcharacterization=1 combines Primary Suspect (PS) and Secondary Suspect (SS); exact FDA quarterly ASCII ROLE_COD=PS separation is staged in Colab /tmp.
+091KvQ,exon_junction_psi,bot_MISS[RAW_JUNCTION_COUNTS_UNAVAILABLE],Exon-level junction/rMATS PSI quantification for GSE286904 & GSE161626 requires multi-GB raw BAM/FASTQ or isoform archives staged in Colab /tmp.
+091KvS,AnAge_expression,bot_MISS[CROSS_SPECIES_EXPRESSION_UNAVAILABLE],AnAge supplies species life-history records only; ORTHOLOG_RETENTION != EXPRESSION_CONSERVATION != LONGEVITY_CAUSATION.
+091KvT,spot_level_visium_adjacency,bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET],Spot-level Visium spatial adjacency graphs (GSE333974/GSE214138/SpatialLIBD) staged in Colab /tmp; 8-neighbourhood regional co-localization computed live on GTEx v10 13 brain regions.
+091KvU,chromatin_peak_matrices,bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET],"Multi-GB chromatin peak/bedGraph archives (GSE193040, GSE161626, GSE281878) staged in Colab /tmp; multi-assay provenance & same-programme non-independence audited live."
+091KvV,non_eur_ocd_gwas,bot_MISS[NON_EUR_OCD_GWAS_UNAVAILABLE],"Additional EAS SCZ and diverse-ancestry MDD GWAS exist on Figshare, but no compatible non-European OCD GWAS is publicly deposited."

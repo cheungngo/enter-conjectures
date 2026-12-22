@@ -1,0 +1,89 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "enter_core_version": "2.1.0",
+  "arm_id": "082AvF",
+  "version": "v6.0-ENTER-SIS-4.4",
+  "run_utc": "2026-12-21T12:01:36Z",
+  "python_version": "3.11.2",
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT": 0,
+    "bot_MISS_neq_zero": true
+  },
+  "elapsed_sec": 0.0337,
+  "inputs": [
+    {
+      "file": "082AvF_v5_5cohort_module_meta_and_tissue_mod.csv",
+      "bytes": 2886,
+      "sha256": "69282eb6b4e6431cbfe02fb87625e51760a411096a0e8aaaffe8ef90b40757a9"
+    },
+    {
+      "file": "082AvF_v5_5cohort_gene_meta_and_tissue_mod.csv",
+      "bytes": 22789,
+      "sha256": "be1c9ef34aec7ff0dd98c3aecb3f11feb77ae410046c6a5282b3d80a66b4139d"
+    },
+    {
+      "file": "082AvF_v5_GSE19738_LPS_8modules_paired.csv",
+      "bytes": 2137,
+      "sha256": "3a539856f8bbc8171b1c4ef441ce570310647ccf9504fd619793d106e2806a6f"
+    },
+    {
+      "file": "082AvF_v5_LOCO_4to1_transfer_AUC.csv",
+      "bytes": 1239,
+      "sha256": "e9df099be8c7199b837b7c17121b3e17d1e93ad026ffc0714a22c55702494b56"
+    },
+    {
+      "file": "082AvF_v5_pooled_Acute_vs_Remitted_k2_modules.csv",
+      "bytes": 2865,
+      "sha256": "bbbd99424ccf9054389102c2171878e2fe6afe23e7b26b3f0dbd50aff96c7d20"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "082AvF_v6_module_meta_audit.csv",
+      "bytes": 3344,
+      "sha256": "e0aa06a89cc01900264bdace02a69d5a846775976011f834e9e7f16e099aa84b"
+    },
+    {
+      "file": "082AvF_v6_lps_lockdown_audit.csv",
+      "bytes": 2662,
+      "sha256": "e398fb322b5e19b43b2913e87528e26669d3961b33ca97ce6892c47cdbe124e7"
+    },
+    {
+      "file": "082AvF_v6_loco_transfer_audit.csv",
+      "bytes": 1421,
+      "sha256": "d4236f8bcd9c122bb0e6fea5d151f8c7d3dd778a4c6fa8ba4ceec73e75c1a248"
+    },
+    {
+      "file": "082AvF_v6_acute_vs_remitted_audit.csv",
+      "bytes": 2976,
+      "sha256": "5e0e54f0686d85dfdbd3410d6c6ea995e5a2132c6b8c9423e1de1fd403074176"
+    }
+  ],
+  "gates": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT_ZERO": true,
+    "LPS_BIOENERGETIC_LOCKDOWN_VERIFIED": true,
+    "ACUTE_STATE_NAD_VERIFIED": true
+  },
+  "summary_metrics": {
+    "n_modules_5cohort": 8,
+    "n_genes_5cohort": 71,
+    "n_genes_cell_adj_fdr_lt_005": 1,
+    "cgr_redox_resting_b_DL": 0.5105,
+    "cgr_redox_resting_FDR": 0.0529,
+    "lps_mito_translation_beta": 0.4869,
+    "lps_mito_translation_FDR": 0.0005,
+    "lps_kennedy_beta": 0.4565,
+    "lps_kennedy_FDR": 0.00377,
+    "lps_mito_oxphos_beta": 0.2975,
+    "lps_mito_oxphos_FDR": 0.00377,
+    "lps_n_fdr_lt_005": 3,
+    "acute_vs_remitted_nad_b_DL": 1.0134,
+    "acute_vs_remitted_nad_FDR": 0.003,
+    "loco_mean_auc": 0.6443,
+    "loco_max_auc": 0.8395,
+    "loco_n_sig_p_lt_005": 5
+  }
+}

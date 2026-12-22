@@ -1,0 +1,48 @@
+{
+  "study_id": "091LvI",
+  "title": "Human Spatial Cortical Neighbourhoods and Laminar Replication",
+  "pillar": "III_Glutamate_Glia_Spatial",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:38:37Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED_PARTIAL_COLAB_STAGED",
+    "DATA_AVAILABILITY_STATUS": "GTEX_V10_LIVE_SPATIALLIBD_COLAB_R_TIER",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_LIVE",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H17": "SUPPORTED_CONTEXT_SPECIFIC",
+      "L-H18": "bot_MISS"
+    },
+    "REPLICATION_STATUS": "V2_HUMAN_REFERENCE_ATLAS"
+  },
+  "enter_genomics_methods": [
+    "GTEx_v10_13region_cortical_localization",
+    "48_module_spatial_colocalization"
+  ],
+  "mechanistic_ceiling": "Healthy human cortical localisation is not evidence of post-psychedelic human brain responses.",
+  "inputs": [
+    {
+      "accession": "GTEx_v10_median_TPM"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvI/091LvI_results.json",
+    "results/091L/091LvI/091LvI_48module_cortical_spatial_localization.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "field": "SpatialLIBD_Visium_donor_level_R_objects",
+      "sentinel": "bot_MISS[SPATIAL_VISIUM_R_TIER_STAGED_IN_COLAB]",
+      "reason": "Full multi-donor Visium SpatialDLPFC HDF5/R objects (spatialLIBD) are staged in Colab /tmp/091l_spatial; GTEx v10 13-region cortical vs WM localization verified live in-VM."
+    }
+  ],
+  "summary": {
+    "n_48modules_evaluated": 48,
+    "n_48modules_cortical_vs_wm_fdr05": 20,
+    "n_familyA_cortical_enriched_fdr05": 3,
+    "gtex13_plasticity_vs_E01_spatial_rho": 0.3242,
+    "gtex13_plasticity_vs_E01_spatial_p": 0.2798818688931399
+  }
+}

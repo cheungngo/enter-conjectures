@@ -1,0 +1,43 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvP",
+  "title": "Original Suite Forensic Audit and 091J Remediation Ledger",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:46:24Z",
+  "summary": {
+    "n_audits": 24,
+    "n_pass": 18,
+    "n_flagged": 3,
+    "n_partial_bot_miss": 3,
+    "091J_gaps_resolved": 1,
+    "091J_gaps_partially_resolved": 6,
+    "091J_gaps_still_missing": 1
+  },
+  "claims": [
+    {
+      "claim_id": "K31",
+      "study": "091KvP",
+      "final_classification": "SUPPORTED_CONTEXT_SPECIFIC",
+      "evidence_note": "091J remediation ledger: 1 RESOLVED (e.g., H19 PDB identity, H06 fluoxetine), 6 PARTIALLY_RESOLVED (Colab multi-GB staging), 1 STILL_MISSING (human in-vivo post-exposure cortical RNA)."
+    },
+    {
+      "claim_id": "K32",
+      "study": "091KvP",
+      "final_classification": "SUPPORTED_REPLICATED",
+      "evidence_note": "24/24 forensic audits executed: 18 PASS, 3 FLAGGED (sex-cohort, Bryois-in-Haglund, compartment), 3 PARTIAL_BOT_MISS."
+    }
+  ],
+  "bot_misses": [],
+  "provenance": {
+    "predecessor_091J_crosswalk": true
+  },
+  "outputs": [
+    "091KvP/091KvP_24_forensic_audits.csv",
+    "091KvP/091KvP_091J_remediation_ledger.csv",
+    "091KvP/091KvP_results.json"
+  ]
+}

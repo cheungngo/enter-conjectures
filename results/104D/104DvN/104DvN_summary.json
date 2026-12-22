@@ -1,0 +1,49 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvN",
+  "title": "Chloride, Calcium and Neuronal Excitability Homeostasis",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:03:55Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE213982",
+    "GSE53987"
+  ],
+  "primary_metric": {
+    "GSE213982_Exc_ion_genes": 0,
+    "GSE213982_Exc_mean_log2FC": null,
+    "GSE213982_Inh_ion_genes": 0,
+    "GSE213982_Inh_mean_log2FC": null,
+    "GSE53987_PFC_Ion_OXPHOS_rho": 0.31093951093951094,
+    "GSE53987_PFC_Ion_OXPHOS_beta_adj_SynDensity": 0.09451049326579175,
+    "GSE53987_PFC_Ion_OXPHOS_p_adj": 0.4495366337804131
+  },
+  "bot_miss": [
+    "bot_MISS[SUICIDE_MDD_NOT_SEPARABLE]"
+  ],
+  "notes": "Transcripts do not directly establish chloride gradients or electrophysiological E/I balance."
+}

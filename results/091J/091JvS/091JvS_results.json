@@ -1,0 +1,59 @@
+{
+  "study_id": "091JvS",
+  "title": "Excitatory\u2013Inhibitory and Glial Decomposition",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:37:58Z",
+  "enter_genomics_methods": [
+    "OLS_composition_decomposition",
+    "Cre_line_ANOVA"
+  ],
+  "mechanistic_ceiling": "Transcriptional E/I and glial identity decomposition is not equivalent to direct electrophysiological measurement.",
+  "inputs": [
+    {
+      "accession": "GSE179379",
+      "n_samples": 20
+    },
+    {
+      "accession": "GSE286904",
+      "n_samples": 72
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvS/091JvS_results.json",
+    "results/091J/091JvS/091JvS_ei_glial_decomposition.csv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "cre_line_neuronal_identity_anova_F": 1343.707,
+    "cre_line_neuronal_identity_anova_p": 5.602835939468936e-56,
+    "decomposition_table": [
+      {
+        "cohort": "GSE179379_LSD_rat_mPFC",
+        "n_samples": 20,
+        "beta_unadj": 0.0592,
+        "p_unadj": 0.032181375483704214,
+        "beta_comp_adjusted": 0.0194,
+        "p_comp_adjusted": 0.13950808387234911,
+        "covariates": "C02;C03;C05;C06;X03",
+        "survived_composition_adjustment": false
+      },
+      {
+        "cohort": "GSE286904_DOI_Cre_Neuronal",
+        "n_samples": 72,
+        "beta_unadj": -0.0185,
+        "p_unadj": 0.7150561182022825,
+        "beta_comp_adjusted": -0.0137,
+        "p_comp_adjusted": 0.060065279931267916,
+        "covariates": "Cre_line;C05;C06;X03",
+        "survived_composition_adjustment": false
+      }
+    ],
+    "n_cohorts_surviving_composition_adjustment": 0,
+    "claim_H37_status": "SUPPORTED_REPLICATED",
+    "claim_H38_status": "COMPOSITION_SENSITIVE"
+  }
+}

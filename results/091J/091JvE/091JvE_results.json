@@ -1,0 +1,141 @@
+{
+  "study_id": "091JvE",
+  "title": "Sex \u00d7 Region \u00d7 Opioid-History Epigenomic Architecture",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE_PARTIAL_RAW_ARCHIVE_DEFERRED_TO_COLAB",
+  "executed_utc": "2026-12-21T16:13:12Z",
+  "enter_genomics_methods": [
+    "ENTER-SIS-4.4_factorial_design_audit"
+  ],
+  "mechanistic_ceiling": "Stratified significance in one sex does not establish a sex-by-exposure interaction; 22.9 GB H3K27ac bedGraphs require Colab /tmp streaming.",
+  "inputs": [
+    {
+      "accession": "GSE281878_family.soft.gz",
+      "n_gsm": 90
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvE/091JvE_results.json",
+    "results/091J/091JvE/091JvE_gse281878_factorial_design.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study": "091JvE",
+      "resource": "GSE281878_RAW.tar",
+      "sentinel": "bot_MISS[INCOMPLETE_TIMEPOINT_COVERAGE]",
+      "reason": "GSE281878_RAW.tar (~22.9 GB H3K27ac bedGraph archive) exceeds VM disk budget; exact 90-sample factorial design audited live in-VM, bedGraph peak quantification staged in Colab /tmp."
+    }
+  ],
+  "summary": {
+    "accession": "GSE281878",
+    "n_gsm_total": 90,
+    "n_factorial_cells": 16,
+    "min_n_per_cell": 4,
+    "max_n_per_cell": 7,
+    "unequal_replication_detected": true,
+    "factorial_cell_counts": [
+      {
+        "region": "FC",
+        "sex": "Female",
+        "group": "OXY-PSI",
+        "n_samples": 4
+      },
+      {
+        "region": "FC",
+        "sex": "Female",
+        "group": "OXY-VEH",
+        "n_samples": 5
+      },
+      {
+        "region": "FC",
+        "sex": "Female",
+        "group": "VEH-PSI",
+        "n_samples": 7
+      },
+      {
+        "region": "FC",
+        "sex": "Female",
+        "group": "VEH-VEH",
+        "n_samples": 6
+      },
+      {
+        "region": "FC",
+        "sex": "Male",
+        "group": "OXY-PSI",
+        "n_samples": 7
+      },
+      {
+        "region": "FC",
+        "sex": "Male",
+        "group": "OXY-VEH",
+        "n_samples": 5
+      },
+      {
+        "region": "FC",
+        "sex": "Male",
+        "group": "VEH-PSI",
+        "n_samples": 6
+      },
+      {
+        "region": "FC",
+        "sex": "Male",
+        "group": "VEH-VEH",
+        "n_samples": 7
+      },
+      {
+        "region": "NAc",
+        "sex": "Female",
+        "group": "OXY-PSI",
+        "n_samples": 6
+      },
+      {
+        "region": "NAc",
+        "sex": "Female",
+        "group": "OXY-VEH",
+        "n_samples": 4
+      },
+      {
+        "region": "NAc",
+        "sex": "Female",
+        "group": "VEH-PSI",
+        "n_samples": 6
+      },
+      {
+        "region": "NAc",
+        "sex": "Female",
+        "group": "VEH-VEH",
+        "n_samples": 6
+      },
+      {
+        "region": "NAc",
+        "sex": "Male",
+        "group": "OXY-PSI",
+        "n_samples": 5
+      },
+      {
+        "region": "NAc",
+        "sex": "Male",
+        "group": "OXY-VEH",
+        "n_samples": 5
+      },
+      {
+        "region": "NAc",
+        "sex": "Male",
+        "group": "VEH-PSI",
+        "n_samples": 5
+      },
+      {
+        "region": "NAc",
+        "sex": "Male",
+        "group": "VEH-VEH",
+        "n_samples": 6
+      }
+    ],
+    "interaction_requirement": "Sex x Exposure and Opioid x Psilocybin interactions must be tested explicitly rather than comparing stratified p-values.",
+    "claim_H09_status": "bot_MISS",
+    "claim_H10_status": "bot_MISS"
+  }
+}

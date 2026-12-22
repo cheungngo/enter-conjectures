@@ -1,0 +1,75 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvT",
+  "title": "Astrocyte\u2013Neuron\u2013Oligodendrocyte Energy & Synaptic Coupling (GSE30272, GSE60190)",
+  "track": "Track VII \u2014 Glial\u2013Synaptic Coupling",
+  "timestamp_utc": "2026-12-21T17:13:32.025376+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M1",
+  "evidence_grade": "B",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_core.adjust_pvalues",
+    "fisher_z_coupling_shift"
+  ],
+  "datasets": [
+    {
+      "title": "Temporal Dynamics and Genetic Control of Transcription in the Human Prefrontal Cortex",
+      "platform": "GPL4611",
+      "gse": "GSE30272",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE30nnn/GSE30272/matrix/GSE30272_series_matrix.txt.gz",
+      "sha256": "331752a6f97e2a3a70ca7a960132b5aa91e5f6de75f25a915855021c152cb824",
+      "n_samples": 269,
+      "n_genes_mapped": 171
+    }
+  ],
+  "primary_results": {
+    "lifespan_coupling_GSE30272": {},
+    "dlpfc_ocd_coupling_GSE60190": {
+      "T1_GlutClearance_vs_SynVesicle": {
+        "rho_ocd": 0.45294117647058824,
+        "rho_ctrl": 0.2394162317431058,
+        "delta_rho": 0.21352494472748243
+      },
+      "T2_GlutamineSupply_vs_LTP": {
+        "rho_ocd": 0.4676470588235294,
+        "rho_ctrl": 0.137273750219111,
+        "delta_rho": 0.3303733086044184
+      },
+      "T3_MitoTransl_vs_SynVesicle": {
+        "rho_ocd": 0.3,
+        "rho_ctrl": 0.5047243159495847,
+        "delta_rho": -0.20472431594958468
+      },
+      "T4_OligoDiff_vs_MitoBiogenesis": {
+        "rho_ocd": -0.5235294117647059,
+        "rho_ctrl": -0.21260269944755752,
+        "delta_rho": -0.3109267123171484
+      }
+    }
+  },
+  "secondary_results": {},
+  "limitations": [
+    "Transcriptomic co-variation does not directly measure metabolic flux, glutamate clearance, or synaptic transmission."
+  ],
+  "bot_miss_sentinels": []
+}

@@ -1,0 +1,47 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011C",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011CvL",
+  "title": "First 12-Arm Integrated Atlas & GraphML Network",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-21T16:04:40.910899+00:00",
+  "python_version": "3.11.2",
+  "governance_flags": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "MANDATORY_LOGIN_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "PRIMARY_FDR": 0.05,
+    "BOOTSTRAP_ITERATIONS": 2000,
+    "PERMUTATION_ITERATIONS": 10000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false,
+    "SHA256_MANIFEST": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "Suite_011C_Arms_v0_to_vK"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_core"
+  ],
+  "metrics": {
+    "n_arms_integrated": 12,
+    "n_completed_arms": 12,
+    "graph_nodes": 65,
+    "graph_edges": 178
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011CvL/011CvL_12ARM_ATLAS.graphml",
+    "011CvL/011CvL_12arm_summary.csv"
+  ]
+}

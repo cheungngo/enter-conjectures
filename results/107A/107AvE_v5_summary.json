@@ -1,0 +1,149 @@
+{
+  "arm": "107AvE",
+  "epigenomes": [
+    "E071_Adult_Hippocampus",
+    "E073_Adult_DLPFC",
+    "E081_Fetal_Brain_Male",
+    "E082_Fetal_Brain_Female"
+  ],
+  "fetal_bivalent_ntd_genes": [
+    "CYP26A1",
+    "HOXA1",
+    "PAX3",
+    "SOX2",
+    "TYMS",
+    "VANGL1"
+  ],
+  "fisher_enrichment_tests": {
+    "adult_active_Therapeutic_vs_NTD": {
+      "g1_pos": 59,
+      "g1_rate": 0.8082191780821918,
+      "g1_total": 73,
+      "g2_pos": 6,
+      "g2_rate": 0.5454545454545454,
+      "g2_total": 11,
+      "odds_ratio": 3.511904761904762,
+      "p_fisher": 0.11398893844316163
+    },
+    "adult_active_Therapeutic_vs_PCOS": {
+      "g1_pos": 59,
+      "g1_rate": 0.8082191780821918,
+      "g1_total": 73,
+      "g2_pos": 6,
+      "g2_rate": 0.5454545454545454,
+      "g2_total": 11,
+      "odds_ratio": 3.511904761904762,
+      "p_fisher": 0.11398893844316163
+    },
+    "fetal_bivalent_NTD_vs_Therapeutic": {
+      "g1_pos": 6,
+      "g1_rate": 0.5454545454545454,
+      "g1_total": 11,
+      "g2_pos": 31,
+      "g2_rate": 0.4246575342465753,
+      "g2_total": 73,
+      "odds_ratio": 1.6258064516129032,
+      "p_fisher": 0.5243855884719856
+    },
+    "fetal_poised_repr_NTD_vs_Therapeutic": {
+      "g1_pos": 8,
+      "g1_rate": 0.7272727272727273,
+      "g1_total": 11,
+      "g2_pos": 44,
+      "g2_rate": 0.6027397260273972,
+      "g2_total": 73,
+      "odds_ratio": 1.7575757575757576,
+      "p_fisher": 0.5202688406126295
+    }
+  },
+  "governance": {
+    "BAR_INCREMENT": 0,
+    "CONTROLLED_ACCESS_DATA": false,
+    "ENTER_SIS_VERSION": "4.4",
+    "MISSING_AS_ZERO": false,
+    "PUBLIC_DATA_ONLY": true,
+    "SEED": 20261221,
+    "SILENT_IMPUTATION": false,
+    "STRICT_RFC8259_JSON": true,
+    "STUDY_ID": "107A",
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false
+  },
+  "module_chromatin_rates": [
+    {
+      "adult_dlpfc_active_rate": 0.625,
+      "adult_hipp_active_rate": 0.375,
+      "fetal_any_poised_repr_rate": 0.5625,
+      "fetal_female_bivalent_rate": 0.5625,
+      "fetal_male_bivalent_rate": 0.5625,
+      "module": "Node1_GABA_Bypass",
+      "n_genes": 16
+    },
+    {
+      "adult_dlpfc_active_rate": 0.8333333333333334,
+      "adult_hipp_active_rate": 0.5833333333333334,
+      "fetal_any_poised_repr_rate": 0.5833333333333334,
+      "fetal_female_bivalent_rate": 0.4166666666666667,
+      "fetal_male_bivalent_rate": 0.4166666666666667,
+      "module": "Node2_Limbic_Excitability",
+      "n_genes": 12
+    },
+    {
+      "adult_dlpfc_active_rate": 0.6153846153846154,
+      "adult_hipp_active_rate": 0.7692307692307693,
+      "fetal_any_poised_repr_rate": 0.8461538461538461,
+      "fetal_female_bivalent_rate": 0.38461538461538464,
+      "fetal_male_bivalent_rate": 0.46153846153846156,
+      "module": "Node3_AA_COX2_Inflamm",
+      "n_genes": 13
+    },
+    {
+      "adult_dlpfc_active_rate": 0.8,
+      "adult_hipp_active_rate": 0.9,
+      "fetal_any_poised_repr_rate": 0.55,
+      "fetal_female_bivalent_rate": 0.25,
+      "fetal_male_bivalent_rate": 0.25,
+      "module": "Node4_HDAC_ESCEZ",
+      "n_genes": 20
+    },
+    {
+      "adult_dlpfc_active_rate": 0.8333333333333334,
+      "adult_hipp_active_rate": 0.75,
+      "fetal_any_poised_repr_rate": 0.5,
+      "fetal_female_bivalent_rate": 0.25,
+      "fetal_male_bivalent_rate": 0.25,
+      "module": "Node5_Sleep_HPA_PVN",
+      "n_genes": 12
+    },
+    {
+      "adult_dlpfc_active_rate": 0.6666666666666666,
+      "adult_hipp_active_rate": 0.6666666666666666,
+      "fetal_any_poised_repr_rate": 0.6666666666666666,
+      "fetal_female_bivalent_rate": 0.5555555555555556,
+      "fetal_male_bivalent_rate": 0.4444444444444444,
+      "module": "SafetyA_NTD_Folate",
+      "n_genes": 9
+    },
+    {
+      "adult_dlpfc_active_rate": 0.0,
+      "adult_hipp_active_rate": 0.0,
+      "fetal_any_poised_repr_rate": 1.0,
+      "fetal_female_bivalent_rate": 0.5,
+      "fetal_male_bivalent_rate": 0.5,
+      "module": "SafetyA_NTD_Folate_Sens",
+      "n_genes": 2
+    },
+    {
+      "adult_dlpfc_active_rate": 0.5454545454545454,
+      "adult_hipp_active_rate": 0.45454545454545453,
+      "fetal_any_poised_repr_rate": 0.6363636363636364,
+      "fetal_female_bivalent_rate": 0.18181818181818182,
+      "fetal_male_bivalent_rate": 0.18181818181818182,
+      "module": "SafetyB_PCOS_Androgen",
+      "n_genes": 11
+    }
+  ],
+  "n_genes_mapped": 95,
+  "status": "PASS",
+  "version": "v5.0",
+  "window": "Ensembl GRCh37 TSS +/- 2,000 bp"
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011C",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011CvO",
+  "title": "Excitatory-Inhibitory Balance and PV Interneuron Maturation",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-21T15:53:48.175822+00:00",
+  "python_version": "3.11.2",
+  "governance_flags": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "MANDATORY_LOGIN_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "PRIMARY_FDR": 0.05,
+    "BOOTSTRAP_ITERATIONS": 2000,
+    "PERMUTATION_ITERATIONS": 10000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false,
+    "SHA256_MANIFEST": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "BrainSpan_Gencode_v10_Genes"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_cell.donor_clustered_ols(CR2)",
+    "enter_core.adjust_pvalues"
+  ],
+  "metrics": {
+    "n_modules_surviving_pv_adjustment_fdr05": 13,
+    "median_attenuation_pct_Build": -9.365917047746418,
+    "median_attenuation_pct_Refine": -15.197666801255881,
+    "kcc2_minus_nkcc1_switch": {
+      "beta_log_age": 0.27903529515333186,
+      "p_cr2": 1.401653293887112e-07
+    },
+    "interpretation_boundary": "Transcriptional E/I ratios do not directly measure electrophysiological firing."
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011CvO/011CvO_ei_pv_maturation_adjustment.csv"
+  ]
+}

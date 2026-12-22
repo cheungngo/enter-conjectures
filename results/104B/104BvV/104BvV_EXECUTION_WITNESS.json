@@ -1,0 +1,40 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104B",
+  "suite_version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "study_id": "104BvV",
+  "timestamp_utc": "2026-12-21T15:44:03Z",
+  "status": "COMPLETED",
+  "locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "runtime": {
+    "python": "3.11.2",
+    "platform": "Linux-6.12.117+-x86_64-with-glibc2.36"
+  },
+  "inputs": [
+    "ClinicalTrials_v2_API",
+    "EuropePMC_REST",
+    "NCBI_GEO_EUtils"
+  ],
+  "outputs": [
+    {
+      "file": "104BvV_DIRECT_MACA_HUMAN_EVIDENCE.csv",
+      "bytes": 6245,
+      "sha256": "9e8218977ca14c6ce8b139012097a79aa14cc887bc5afff40c8bb9624fff96e8"
+    },
+    {
+      "file": "104BvV_SUMMARY.json",
+      "bytes": 283,
+      "sha256": "1ab1c7bd0ef6062cf9497870d38f93cecf8dd38b6675835c88e294a2b5819fb4"
+    }
+  ],
+  "notes": ""
+}

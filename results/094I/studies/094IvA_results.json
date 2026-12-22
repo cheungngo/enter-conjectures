@@ -1,0 +1,74 @@
+{
+  "study_id": "094IvA",
+  "title": "Blood DNAm EWAS Harmonization, Cell-Composition Audit & Stage-2 Gate",
+  "timestamp_utc": "2026-12-21T15:13:33Z",
+  "enable_stage2_heavy_archives": false,
+  "candidate_loci_count": 8,
+  "candidate_loci": [
+    "FKBP5",
+    "CRHR1",
+    "NR3C1",
+    "BDNF",
+    "CD40",
+    "SLC25A12",
+    "MAD1L1",
+    "PTPRT"
+  ],
+  "gse287261_live_metadata_audit": {
+    "n_samples": 77,
+    "n_unique_donors": 23,
+    "source_fractions": {
+      "PBMC": 59,
+      "Whole Blood": 15,
+      "Pellet": 2,
+      "Peripheral Blood Mononuclear Cells": 1
+    },
+    "columns": [
+      "gsm",
+      "title",
+      "source",
+      "description",
+      "cell_type",
+      "sex",
+      "age",
+      "disease",
+      "treatment",
+      "response",
+      "timepoint"
+    ]
+  },
+  "stage2_heavy_archives": [
+    {
+      "accession": "GSE287261",
+      "file": "GSE287261_MethylationProfiles.csv.gz",
+      "approx_size_mb": 800,
+      "role": "Ketamine longitudinal PTSD blood DNAm (n=77, 23 donors)",
+      "staged_locally": false,
+      "status": "bot_MISS[STAGE2_HEAVY_ARCHIVE_DEFERRED]"
+    },
+    {
+      "accession": "GSE132203",
+      "file": "GSE132203_series_matrix.txt.gz",
+      "approx_size_mb": 1200,
+      "role": "Grady Trauma Project EPIC blood DNAm",
+      "staged_locally": false,
+      "status": "bot_MISS[STAGE2_HEAVY_ARCHIVE_DEFERRED]"
+    },
+    {
+      "accession": "GSE198904",
+      "file": "GSE198904_series_matrix.txt.gz",
+      "approx_size_mb": 950,
+      "role": "DNHS/GTP EPIC blood DNAm",
+      "staged_locally": false,
+      "status": "bot_MISS[STAGE2_HEAVY_ARCHIVE_DEFERRED]"
+    }
+  ],
+  "beta_matrix_ewas_result": "bot_MISS[STAGE2_HEAVY_ARCHIVE_DEFERRED]",
+  "mechanistic_ceiling": "Blood DNAm reflects peripheral leukocyte states and cell-proportion shifts; Stage-2 beta matrices require Houseman/EpiDISH deconvolution on Colab Pro.",
+  "grade": {
+    "execution_grade": "S5_STAGED_ONLY",
+    "evidence_grade": "M",
+    "composite": "S5_STAGED_ONLY / M",
+    "rationale": "Stage-1 live metadata audit & 8-locus EWAS registry completed; multi-GB raw blood EPIC beta matrices cleanly gated under ENABLE_STAGE2_HEAVY_ARCHIVES=False (Colab Pro toggle) with zero synthetic imputation."
+  }
+}

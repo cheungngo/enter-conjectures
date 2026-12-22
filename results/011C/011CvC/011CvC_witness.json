@@ -1,0 +1,65 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011C",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011CvC",
+  "title": "Resolving LRRK2 Cell-Type and Isoform Directionality",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-21T15:48:07.336699+00:00",
+  "python_version": "3.11.2",
+  "governance_flags": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "MANDATORY_LOGIN_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "PRIMARY_FDR": 0.05,
+    "BOOTSTRAP_ITERATIONS": 2000,
+    "PERMUTATION_ITERATIONS": 10000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false,
+    "SHA256_MANIFEST": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "Zenodo_7276971_Bryois2022_chr12",
+    "Zhang2025_GWAS",
+    "Demontis2023_ADHD",
+    "ChEMBL_CHEMBL1075104"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_coloc.wakefield_log_abf",
+    "enter_coloc.compute_coloc_abf_from_log_bf"
+  ],
+  "metrics": {
+    "n_bryois_cell_gene_profiles": 12,
+    "n_12q12_coloc_tests": 36,
+    "lrrk2_later_asd_positive_sign_cells": 4,
+    "lrrk2_later_asd_negative_sign_cells": 3,
+    "lrrk2_max_pph4_p12_1e5": 0.3343170721976105,
+    "lrrk2_max_pph4_p12_1e6": 0.04782006490066087,
+    "chembl_lrrk2": {
+      "target_chembl_id": "CHEMBL1075104",
+      "pref_name": "Leucine-rich repeat serine/threonine-protein kinase 2",
+      "organism": "Homo sapiens"
+    },
+    "interpretation_boundary": "Expression eQTL direction does not establish LRRK2 kinase activity or therapeutic synergy."
+  },
+  "bot_misses": [
+    {
+      "study": "011CvC",
+      "sentinel": "bot_MISS[DIRECT_KINASE_ACTIVITY_UNAVAILABLE]",
+      "note": "No public ASD brain LRRK2 kinase-activity dataset"
+    }
+  ],
+  "outputs": [
+    "011CvC/011CvC_bryois_12q12_celltype_eqtls.csv",
+    "011CvC/011CvC_12q12_coloc_directionality.csv"
+  ]
+}

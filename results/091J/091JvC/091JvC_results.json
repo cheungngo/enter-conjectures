@@ -1,0 +1,496 @@
+{
+  "study_id": "091JvC",
+  "title": "Cross-Compound and Cross-Context Plasticity Specificity Atlas",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:01:36Z",
+  "enter_genomics_methods": [
+    "enter_magma.acat_array",
+    "enter_core.adjust_pvalues",
+    "frozen_24module_quarantine"
+  ],
+  "mechanistic_ceiling": "Cross-compound transcriptional module concordance is strictly quarantined by species and compartment and does not establish shared in-vivo human clinical pharmacology.",
+  "inputs": [
+    {
+      "cohort": "GSE179379_LSD_rat_mPFC",
+      "compartment": "IN_VIVO_RAT_CORTEX",
+      "compound": "LSD_chronic",
+      "n_treat": 10,
+      "n_ctrl": 10,
+      "n_genes": 16578,
+      "n_fdr05": 2010
+    },
+    {
+      "cohort": "GSE235175_PSI_rat_PFC",
+      "compartment": "IN_VIVO_RAT_CORTEX",
+      "compound": "Psilocybin_3mg",
+      "n_treat": 4,
+      "n_ctrl": 4,
+      "n_genes": 15511,
+      "n_fdr05": 0
+    },
+    {
+      "cohort": "GSE284065_PSI_rat_mPFC",
+      "compartment": "IN_VIVO_RAT_CORTEX",
+      "compound": "Psilocybin",
+      "n_treat": 12,
+      "n_ctrl": 12,
+      "n_genes": 9163,
+      "n_fdr05": 4
+    },
+    {
+      "cohort": "GSE285605_PSI_Dark_mouse_VC",
+      "compartment": "IN_VIVO_MOUSE_CORTEX",
+      "compound": "Psilocybin_Dark",
+      "n_treat": 6,
+      "n_ctrl": 6,
+      "n_genes": 16525,
+      "n_fdr05": 2
+    },
+    {
+      "cohort": "GSE326966_LSD_mouse_cortical",
+      "compartment": "IN_VIVO_MOUSE_CORTEX",
+      "compound": "LSD_10uM_culture",
+      "n_treat": 3,
+      "n_ctrl": 3,
+      "n_genes": 17823,
+      "n_fdr05": 0
+    },
+    {
+      "cohort": "GSE286904_DOI_mouse_ribo",
+      "compartment": "MOUSE_RIBOSOME_ASSOCIATED_RNA",
+      "compound": "DOI",
+      "n_treat": 35,
+      "n_ctrl": 37,
+      "n_genes": 19068,
+      "n_fdr05": 0
+    },
+    {
+      "cohort": "GSE286904_PSI_mouse_ribo",
+      "compartment": "MOUSE_RIBOSOME_ASSOCIATED_RNA",
+      "compound": "Psilocybin",
+      "n_treat": 14,
+      "n_ctrl": 14,
+      "n_genes": 19166,
+      "n_fdr05": 0
+    },
+    {
+      "cohort": "GSE287518_DMT_rat_endothelial",
+      "compartment": "ENDOTHELIAL_INJURY_MODEL",
+      "compound": "DMT_endothelial",
+      "n_treat": 5,
+      "n_ctrl": 6,
+      "n_genes": 13977,
+      "n_fdr05": 2
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvC/091JvC_results.json",
+    "results/091J/091JvC/091JvC_frozen_24module_matrix.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study": "091JvC",
+      "resource": "GSE194289_RAW.tar",
+      "sentinel": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]",
+      "reason": "Fluoxetine 27-region rat comparator GSE194289_RAW.tar deferred to Colab /tmp due to VM disk budget; H06 fluoxetine contrast marked bot_MISS in-VM."
+    }
+  ],
+  "summary": {
+    "n_cohorts_analyzed": 8,
+    "n_neuronal_cohorts": 7,
+    "cohort_metadata": {
+      "GSE179379_LSD_rat_mPFC": {
+        "compartment": "IN_VIVO_RAT_CORTEX",
+        "compound": "LSD_chronic",
+        "n_treat": 10,
+        "n_ctrl": 10,
+        "n_genes": 16578,
+        "n_fdr05": 2010
+      },
+      "GSE235175_PSI_rat_PFC": {
+        "compartment": "IN_VIVO_RAT_CORTEX",
+        "compound": "Psilocybin_3mg",
+        "n_treat": 4,
+        "n_ctrl": 4,
+        "n_genes": 15511,
+        "n_fdr05": 0
+      },
+      "GSE284065_PSI_rat_mPFC": {
+        "compartment": "IN_VIVO_RAT_CORTEX",
+        "compound": "Psilocybin",
+        "n_treat": 12,
+        "n_ctrl": 12,
+        "n_genes": 9163,
+        "n_fdr05": 4
+      },
+      "GSE285605_PSI_Dark_mouse_VC": {
+        "compartment": "IN_VIVO_MOUSE_CORTEX",
+        "compound": "Psilocybin_Dark",
+        "n_treat": 6,
+        "n_ctrl": 6,
+        "n_genes": 16525,
+        "n_fdr05": 2
+      },
+      "GSE326966_LSD_mouse_cortical": {
+        "compartment": "IN_VIVO_MOUSE_CORTEX",
+        "compound": "LSD_10uM_culture",
+        "n_treat": 3,
+        "n_ctrl": 3,
+        "n_genes": 17823,
+        "n_fdr05": 0
+      },
+      "GSE286904_DOI_mouse_ribo": {
+        "compartment": "MOUSE_RIBOSOME_ASSOCIATED_RNA",
+        "compound": "DOI",
+        "n_treat": 35,
+        "n_ctrl": 37,
+        "n_genes": 19068,
+        "n_fdr05": 0
+      },
+      "GSE286904_PSI_mouse_ribo": {
+        "compartment": "MOUSE_RIBOSOME_ASSOCIATED_RNA",
+        "compound": "Psilocybin",
+        "n_treat": 14,
+        "n_ctrl": 14,
+        "n_genes": 19166,
+        "n_fdr05": 0
+      },
+      "GSE287518_DMT_rat_endothelial": {
+        "compartment": "ENDOTHELIAL_INJURY_MODEL",
+        "compound": "DMT_endothelial",
+        "n_treat": 5,
+        "n_ctrl": 6,
+        "n_genes": 13977,
+        "n_fdr05": 2
+      }
+    },
+    "pairwise_neuronal_concordance": [
+      {
+        "cohort_a": "GSE179379_LSD_rat_mPFC",
+        "cohort_b": "GSE235175_PSI_rat_PFC",
+        "n_modules": 24,
+        "spearman_rho": -0.28521739130434776,
+        "p_value": 0.17671396904879358
+      },
+      {
+        "cohort_a": "GSE179379_LSD_rat_mPFC",
+        "cohort_b": "GSE284065_PSI_rat_mPFC",
+        "n_modules": 24,
+        "spearman_rho": -0.23565217391304347,
+        "p_value": 0.26763351040669076
+      },
+      {
+        "cohort_a": "GSE179379_LSD_rat_mPFC",
+        "cohort_b": "GSE285605_PSI_Dark_mouse_VC",
+        "n_modules": 24,
+        "spearman_rho": 0.16869565217391302,
+        "p_value": 0.43070226172098125
+      },
+      {
+        "cohort_a": "GSE179379_LSD_rat_mPFC",
+        "cohort_b": "GSE326966_LSD_mouse_cortical",
+        "n_modules": 24,
+        "spearman_rho": -0.4591304347826086,
+        "p_value": 0.024015134743792063
+      },
+      {
+        "cohort_a": "GSE179379_LSD_rat_mPFC",
+        "cohort_b": "GSE286904_DOI_mouse_ribo",
+        "n_modules": 24,
+        "spearman_rho": -0.2121739130434782,
+        "p_value": 0.319571222288681
+      },
+      {
+        "cohort_a": "GSE179379_LSD_rat_mPFC",
+        "cohort_b": "GSE286904_PSI_mouse_ribo",
+        "n_modules": 24,
+        "spearman_rho": -0.2278260869565217,
+        "p_value": 0.28430742700718314
+      },
+      {
+        "cohort_a": "GSE235175_PSI_rat_PFC",
+        "cohort_b": "GSE284065_PSI_rat_mPFC",
+        "n_modules": 24,
+        "spearman_rho": 0.3139130434782608,
+        "p_value": 0.13522381083434734
+      },
+      {
+        "cohort_a": "GSE235175_PSI_rat_PFC",
+        "cohort_b": "GSE285605_PSI_Dark_mouse_VC",
+        "n_modules": 24,
+        "spearman_rho": 0.19565217391304346,
+        "p_value": 0.3595479632342291
+      },
+      {
+        "cohort_a": "GSE235175_PSI_rat_PFC",
+        "cohort_b": "GSE326966_LSD_mouse_cortical",
+        "n_modules": 24,
+        "spearman_rho": -0.010434782608695651,
+        "p_value": 0.9614038727773804
+      },
+      {
+        "cohort_a": "GSE235175_PSI_rat_PFC",
+        "cohort_b": "GSE286904_DOI_mouse_ribo",
+        "n_modules": 24,
+        "spearman_rho": 0.5391304347826086,
+        "p_value": 0.0065569969186163235
+      },
+      {
+        "cohort_a": "GSE235175_PSI_rat_PFC",
+        "cohort_b": "GSE286904_PSI_mouse_ribo",
+        "n_modules": 24,
+        "spearman_rho": 0.07652173913043478,
+        "p_value": 0.7222991032128186
+      },
+      {
+        "cohort_a": "GSE284065_PSI_rat_mPFC",
+        "cohort_b": "GSE285605_PSI_Dark_mouse_VC",
+        "n_modules": 24,
+        "spearman_rho": 0.2965217391304348,
+        "p_value": 0.15943245327776354
+      },
+      {
+        "cohort_a": "GSE284065_PSI_rat_mPFC",
+        "cohort_b": "GSE326966_LSD_mouse_cortical",
+        "n_modules": 24,
+        "spearman_rho": 0.19130434782608693,
+        "p_value": 0.37053280666994315
+      },
+      {
+        "cohort_a": "GSE284065_PSI_rat_mPFC",
+        "cohort_b": "GSE286904_DOI_mouse_ribo",
+        "n_modules": 24,
+        "spearman_rho": 0.008695652173913044,
+        "p_value": 0.967832994170269
+      },
+      {
+        "cohort_a": "GSE284065_PSI_rat_mPFC",
+        "cohort_b": "GSE286904_PSI_mouse_ribo",
+        "n_modules": 24,
+        "spearman_rho": -0.00608695652173913,
+        "p_value": 0.9774802016477158
+      },
+      {
+        "cohort_a": "GSE285605_PSI_Dark_mouse_VC",
+        "cohort_b": "GSE326966_LSD_mouse_cortical",
+        "n_modules": 24,
+        "spearman_rho": -0.3391304347826086,
+        "p_value": 0.10498302480093245
+      },
+      {
+        "cohort_a": "GSE285605_PSI_Dark_mouse_VC",
+        "cohort_b": "GSE286904_DOI_mouse_ribo",
+        "n_modules": 24,
+        "spearman_rho": 0.25217391304347825,
+        "p_value": 0.2345275709216195
+      },
+      {
+        "cohort_a": "GSE285605_PSI_Dark_mouse_VC",
+        "cohort_b": "GSE286904_PSI_mouse_ribo",
+        "n_modules": 24,
+        "spearman_rho": 0.1643478260869565,
+        "p_value": 0.4428461512393397
+      },
+      {
+        "cohort_a": "GSE326966_LSD_mouse_cortical",
+        "cohort_b": "GSE286904_DOI_mouse_ribo",
+        "n_modules": 24,
+        "spearman_rho": -0.17217391304347823,
+        "p_value": 0.42111806892778625
+      },
+      {
+        "cohort_a": "GSE326966_LSD_mouse_cortical",
+        "cohort_b": "GSE286904_PSI_mouse_ribo",
+        "n_modules": 24,
+        "spearman_rho": 0.06173913043478261,
+        "p_value": 0.7744295754905792
+      },
+      {
+        "cohort_a": "GSE286904_DOI_mouse_ribo",
+        "cohort_b": "GSE286904_PSI_mouse_ribo",
+        "n_modules": 24,
+        "spearman_rho": 0.005217391304347826,
+        "p_value": 0.9806966832535792
+      }
+    ],
+    "n_positive_sig_pairs": 1,
+    "n_negative_sig_pairs": 1,
+    "module_acat_summary": {
+      "P01": {
+        "family": "A_Plasticity",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -0.7844932797920761,
+        "sign_concordance": 0.7142857142857143,
+        "acat_p": 2.28548370073689e-06
+      },
+      "P02": {
+        "family": "A_Plasticity",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -0.9917549678648153,
+        "sign_concordance": 0.8571428571428571,
+        "acat_p": 0.14353886239218422
+      },
+      "P03": {
+        "family": "A_Plasticity",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -0.5130335167021911,
+        "sign_concordance": 0.7142857142857143,
+        "acat_p": 0.7075186003581946
+      },
+      "P04": {
+        "family": "A_Plasticity",
+        "n_neuronal_cohorts": 7,
+        "mean_z": 0.36640918995443394,
+        "sign_concordance": 0.5714285714285714,
+        "acat_p": 0.06734577164773142
+      },
+      "P05": {
+        "family": "A_Plasticity",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -1.1586636582791938,
+        "sign_concordance": 0.8571428571428571,
+        "acat_p": 2.9096791909211106e-07
+      },
+      "P06": {
+        "family": "A_Plasticity",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -1.229378262683705,
+        "sign_concordance": 0.7142857142857143,
+        "acat_p": 8.251371702572285e-08
+      },
+      "A01": {
+        "family": "B_Cytoskeletal_ECM",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -0.4284213757355583,
+        "sign_concordance": 0.7142857142857143,
+        "acat_p": 0.7164639000591294
+      },
+      "A02": {
+        "family": "B_Cytoskeletal_ECM",
+        "n_neuronal_cohorts": 7,
+        "mean_z": 0.24015443668655717,
+        "sign_concordance": 0.7142857142857143,
+        "acat_p": 0.028824801257484378
+      },
+      "A03": {
+        "family": "B_Cytoskeletal_ECM",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -0.9638810602493135,
+        "sign_concordance": 0.7142857142857143,
+        "acat_p": 0.0033181645534569038
+      },
+      "A04": {
+        "family": "B_Cytoskeletal_ECM",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -0.6544762991882814,
+        "sign_concordance": 0.5714285714285714,
+        "acat_p": 0.01999021172474641
+      },
+      "A05": {
+        "family": "B_Cytoskeletal_ECM",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -0.4810428993984522,
+        "sign_concordance": 0.7142857142857143,
+        "acat_p": 0.0007226970403542698
+      },
+      "A06": {
+        "family": "B_Cytoskeletal_ECM",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -0.6572505176626253,
+        "sign_concordance": 0.7142857142857143,
+        "acat_p": 0.019531358987311342
+      },
+      "C01": {
+        "family": "C_Compartment",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -0.1366698642577473,
+        "sign_concordance": 0.5714285714285714,
+        "acat_p": 0.015652004512602347
+      },
+      "C02": {
+        "family": "C_Compartment",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -0.9222570321313192,
+        "sign_concordance": 0.8571428571428571,
+        "acat_p": 0.00722063406604595
+      },
+      "C03": {
+        "family": "C_Compartment",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -1.2274744156514898,
+        "sign_concordance": 0.5714285714285714,
+        "acat_p": 0.0010456362212140635
+      },
+      "C04": {
+        "family": "C_Compartment",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -0.48928753580393375,
+        "sign_concordance": 0.5714285714285714,
+        "acat_p": 0.011807008963732823
+      },
+      "C05": {
+        "family": "C_Compartment",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -2.451744114829235,
+        "sign_concordance": 0.8571428571428571,
+        "acat_p": 9.842434277318457e-06
+      },
+      "C06": {
+        "family": "C_Compartment",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -3.183996918305226,
+        "sign_concordance": 0.7142857142857143,
+        "acat_p": 3.1654485499466034e-07
+      },
+      "X01": {
+        "family": "D_Alternative",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -1.34379267296114,
+        "sign_concordance": 0.7142857142857143,
+        "acat_p": 7.587346750881352e-09
+      },
+      "X02": {
+        "family": "D_Alternative",
+        "n_neuronal_cohorts": 7,
+        "mean_z": 0.5900604846793946,
+        "sign_concordance": 0.5714285714285714,
+        "acat_p": 0.0036155289121435064
+      },
+      "X03": {
+        "family": "D_Alternative",
+        "n_neuronal_cohorts": 7,
+        "mean_z": 0.5278101739170896,
+        "sign_concordance": 0.7142857142857143,
+        "acat_p": 0.00908048030161479
+      },
+      "X04": {
+        "family": "D_Alternative",
+        "n_neuronal_cohorts": 7,
+        "mean_z": 0.39163954957387137,
+        "sign_concordance": 0.7142857142857143,
+        "acat_p": 0.5657680104365542
+      },
+      "X05": {
+        "family": "D_Alternative",
+        "n_neuronal_cohorts": 7,
+        "mean_z": 0.0007762101710041309,
+        "sign_concordance": 0.5714285714285714,
+        "acat_p": 0.6541898130155533
+      },
+      "X06": {
+        "family": "D_Alternative",
+        "n_neuronal_cohorts": 7,
+        "mean_z": -0.0610962582090177,
+        "sign_concordance": 0.7142857142857143,
+        "acat_p": 0.04674670489601479
+      }
+    },
+    "fluoxetine_comparator_note": "GSE194289 (212 GSMs, 27 rat brain regions) verified in 091Jv0; RAW.tar staged in Colab /tmp; GSE122186 excluded (alcohol/histone acetylation).",
+    "claim_H05_status": "SUPPORTED_CONTEXT_SPECIFIC",
+    "claim_H06_status": "bot_MISS"
+  }
+}

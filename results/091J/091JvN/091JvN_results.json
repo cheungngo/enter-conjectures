@@ -1,0 +1,197 @@
+{
+  "study_id": "091JvN",
+  "title": "Human Monocyte and Neurovascular Compartment Evidence",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:35:09Z",
+  "enter_genomics_methods": [
+    "compartment_quarantine_audit",
+    "enter_core.adjust_pvalues"
+  ],
+  "mechanistic_ceiling": "Human monocyte and rat endothelial injury co-culture signatures represent distinct non-neuronal compartments and are never pooled with cortical neuronal expression.",
+  "inputs": [
+    {
+      "accession": "GSE262982",
+      "species": "Homo sapiens",
+      "compartment": "HUMAN_MONOCYTE_IN_VITRO"
+    },
+    {
+      "accession": "GSE287518",
+      "species": "Rattus norvegicus",
+      "compartment": "ENDOTHELIAL_INJURY_MODEL"
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvN/091JvN_results.json",
+    "results/091J/091JvN/091JvN_compartment_vs_neuronal.csv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "gse262982_human_monocyte_groups": {
+      "PBS": 3,
+      "LPS": 3,
+      "Psilocybin": 3,
+      "MDMA": 3,
+      "LPS+Psilocybin": 3,
+      "LPS+MDMA": 3
+    },
+    "gse262982_contrasts": {
+      "LPS_vs_PBS": {
+        "n_treat": 3,
+        "n_ctrl": 3,
+        "n_genes": 12203,
+        "n_fdr05": 2981,
+        "X06_Microglia_Inflam_z": 2.8431627286880983,
+        "X02_GC_z": -0.11540091217213828,
+        "X03_OXPHOS_z": -2.0755109865723864,
+        "P01_LTP_z": -1.4718418105327304
+      },
+      "LPS+MDMA_vs_PBS": {
+        "n_treat": 3,
+        "n_ctrl": 3,
+        "n_genes": 12410,
+        "n_fdr05": 1796,
+        "X06_Microglia_Inflam_z": 2.7926834555156597,
+        "X02_GC_z": 0.2902135127237566,
+        "X03_OXPHOS_z": -2.2286791092139264,
+        "P01_LTP_z": -2.0458395480788125
+      },
+      "LPS+Psilocybin_vs_PBS": {
+        "n_treat": 3,
+        "n_ctrl": 3,
+        "n_genes": 12185,
+        "n_fdr05": 4,
+        "X06_Microglia_Inflam_z": 3.3635819603588613,
+        "X02_GC_z": 1.8935206015565584,
+        "X03_OXPHOS_z": -1.654267405215929,
+        "P01_LTP_z": -1.1706901258344464
+      },
+      "MDMA_vs_PBS": {
+        "n_treat": 3,
+        "n_ctrl": 3,
+        "n_genes": 12568,
+        "n_fdr05": 0,
+        "X06_Microglia_Inflam_z": -1.6022396051191419,
+        "X02_GC_z": -0.9690004404073995,
+        "X03_OXPHOS_z": -5.221410936452873,
+        "P01_LTP_z": -3.0643215280803813
+      },
+      "Psilocybin_vs_PBS": {
+        "n_treat": 3,
+        "n_ctrl": 3,
+        "n_genes": 12669,
+        "n_fdr05": 0,
+        "X06_Microglia_Inflam_z": 3.4923148432708757,
+        "X02_GC_z": 1.6124196290367858,
+        "X03_OXPHOS_z": -2.164217516300851,
+        "P01_LTP_z": -0.970739780034573
+      }
+    },
+    "gse287518_rat_endothelial_groups": {
+      "CTR": 6,
+      "DMT": 5,
+      "DMT_plus_BD": 6,
+      "N": 6
+    },
+    "gse287518_contrasts": {
+      "DMT_vs_CTR": {
+        "n_treat": 5,
+        "n_ctrl": 6,
+        "n_genes": 13977,
+        "n_fdr05": 2,
+        "X06_Microglia_Inflam_z": 0.8476433862283662,
+        "X02_GC_z": 1.9179137330272225,
+        "X03_OXPHOS_z": -1.954024008530677,
+        "A04_ECM_z": 0.7106149643352172
+      },
+      "DMT_plus_BD_vs_CTR": {
+        "n_treat": 6,
+        "n_ctrl": 6,
+        "n_genes": 14045,
+        "n_fdr05": 174,
+        "X06_Microglia_Inflam_z": -2.2767968108416943,
+        "X02_GC_z": 1.4333381288363691,
+        "X03_OXPHOS_z": -4.238903048705261,
+        "A04_ECM_z": 1.173615978723596
+      },
+      "N_vs_CTR": {
+        "n_treat": 6,
+        "n_ctrl": 6,
+        "n_genes": 14126,
+        "n_fdr05": 3974,
+        "X06_Microglia_Inflam_z": -2.313823116331206,
+        "X02_GC_z": 8.147424317998071,
+        "X03_OXPHOS_z": -3.445764586757469,
+        "A04_ECM_z": 2.0849302024539096
+      }
+    },
+    "endothelial_DMT_vs_DMT_plus_BD_context": {
+      "spearman_rho": 0.6356521739130434,
+      "p_value": 0.0008436669168882472,
+      "n_modules": 24
+    },
+    "compartment_vs_neuronal_correlations": [
+      {
+        "compartment": "Monocyte",
+        "contrast": "LPS_vs_PBS",
+        "vs_neuronal": "GSE284065_PSI_rat_mPFC",
+        "spearman_rho": 0.08120300751879699,
+        "p_value": 0.733607630478017
+      },
+      {
+        "compartment": "Monocyte",
+        "contrast": "LPS+MDMA_vs_PBS",
+        "vs_neuronal": "GSE284065_PSI_rat_mPFC",
+        "spearman_rho": 0.025974025974025972,
+        "p_value": 0.9110154373730974
+      },
+      {
+        "compartment": "Monocyte",
+        "contrast": "LPS+Psilocybin_vs_PBS",
+        "vs_neuronal": "GSE284065_PSI_rat_mPFC",
+        "spearman_rho": 0.17662337662337665,
+        "p_value": 0.4437478469481736
+      },
+      {
+        "compartment": "Monocyte",
+        "contrast": "MDMA_vs_PBS",
+        "vs_neuronal": "GSE284065_PSI_rat_mPFC",
+        "spearman_rho": -0.24110671936758896,
+        "p_value": 0.2797303069403845
+      },
+      {
+        "compartment": "Monocyte",
+        "contrast": "Psilocybin_vs_PBS",
+        "vs_neuronal": "GSE284065_PSI_rat_mPFC",
+        "spearman_rho": 0.3103896103896104,
+        "p_value": 0.17087682060108259
+      },
+      {
+        "compartment": "Endothelial",
+        "contrast": "DMT_vs_CTR",
+        "vs_neuronal": "GSE284065_PSI_rat_mPFC",
+        "spearman_rho": 0.06956521739130435,
+        "p_value": 0.7466974841785088
+      },
+      {
+        "compartment": "Endothelial",
+        "contrast": "DMT_plus_BD_vs_CTR",
+        "vs_neuronal": "GSE284065_PSI_rat_mPFC",
+        "spearman_rho": -0.27999999999999997,
+        "p_value": 0.1851120536513263
+      },
+      {
+        "compartment": "Endothelial",
+        "contrast": "N_vs_CTR",
+        "vs_neuronal": "GSE284065_PSI_rat_mPFC",
+        "spearman_rho": 0.01826086956521739,
+        "p_value": 0.9325072970015154
+      }
+    ],
+    "claim_H27_status": "SUPPORTED_REPLICATED",
+    "claim_H28_status": "SUPPORTED_CONTEXT_SPECIFIC"
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "study": "087GvA",
+  "title": "Retroactive Robustness, Matched Empirical Null and Locus-Dependency Audit",
+  "n_permutations": 10000,
+  "contrasts": [
+    {
+      "contrast": "C01_AF_GSE2240_vs_AD_GSE122063",
+      "n_modules": 42,
+      "spearman_r": -0.3848,
+      "ci95_low": -0.6248,
+      "ci95_high": -0.0873,
+      "p_parametric": 0.011857414148991116,
+      "p_empirical_10k": 0.011998800119988001,
+      "sign_concordance": 0.5714,
+      "spearman_r_LOLO": -0.3809,
+      "delta_r_LOLO": 0.0039,
+      "lolo_preserved": true,
+      "fdr_q": 0.0144
+    },
+    {
+      "contrast": "C02_AD_GSE122063_vs_VaD_GSE122063",
+      "n_modules": 42,
+      "spearman_r": 0.735,
+      "ci95_low": 0.5244,
+      "ci95_high": 0.8692,
+      "p_parametric": 2.9755370599936373e-08,
+      "p_empirical_10k": 9.999000099990002e-05,
+      "sign_concordance": 0.9524,
+      "spearman_r_LOLO": 0.7444,
+      "delta_r_LOLO": 0.0094,
+      "lolo_preserved": true,
+      "fdr_q": 0.0002
+    },
+    {
+      "contrast": "C03_AD_GSE122063_vs_FTLD_GSE13162",
+      "n_modules": 42,
+      "spearman_r": 0.8034,
+      "ci95_low": 0.6576,
+      "ci95_high": 0.8846,
+      "p_parametric": 1.5152510173781985e-10,
+      "p_empirical_10k": 9.999000099990002e-05,
+      "sign_concordance": 0.7619,
+      "spearman_r_LOLO": 0.8015,
+      "delta_r_LOLO": -0.0019,
+      "lolo_preserved": true,
+      "fdr_q": 0.0002
+    },
+    {
+      "contrast": "C04_AF_GSE2240_vs_AF_GSE79768",
+      "n_modules": 42,
+      "spearman_r": -0.5762,
+      "ci95_low": -0.7907,
+      "ci95_high": -0.2995,
+      "p_parametric": 6.517481250425696e-05,
+      "p_empirical_10k": 9.999000099990002e-05,
+      "sign_concordance": 0.2381,
+      "spearman_r_LOLO": -0.5705,
+      "delta_r_LOLO": 0.0057,
+      "lolo_preserved": true,
+      "fdr_q": 0.0002
+    },
+    {
+      "contrast": "C05_VaD_GSE122063_vs_FTLD_GSE13162",
+      "n_modules": 42,
+      "spearman_r": 0.4657,
+      "ci95_low": 0.1505,
+      "ci95_high": 0.6861,
+      "p_parametric": 0.0018844189868500723,
+      "p_empirical_10k": 0.0020997900209979003,
+      "sign_concordance": 0.7143,
+      "spearman_r_LOLO": 0.4848,
+      "delta_r_LOLO": 0.0191,
+      "lolo_preserved": true,
+      "fdr_q": 0.00315
+    },
+    {
+      "contrast": "C06_AF_GSE79768_vs_VaD_GSE122063",
+      "n_modules": 42,
+      "spearman_r": -0.1988,
+      "ci95_low": -0.4833,
+      "ci95_high": 0.1263,
+      "p_parametric": 0.20697496499044213,
+      "p_empirical_10k": 0.20887911208879112,
+      "sign_concordance": 0.2857,
+      "spearman_r_LOLO": -0.2064,
+      "delta_r_LOLO": -0.0076,
+      "lolo_preserved": true,
+      "fdr_q": 0.20888
+    }
+  ],
+  "empirical_null": [
+    {
+      "contrast": "C01_AF_GSE2240_vs_AD_GSE122063",
+      "null_mean_r": 1e-05,
+      "null_sd_r": 0.15615,
+      "obs_r": -0.3848,
+      "p_empirical_10k": 0.011998800119988001
+    },
+    {
+      "contrast": "C02_AD_GSE122063_vs_VaD_GSE122063",
+      "null_mean_r": -0.00302,
+      "null_sd_r": 0.15729,
+      "obs_r": 0.735,
+      "p_empirical_10k": 9.999000099990002e-05
+    },
+    {
+      "contrast": "C03_AD_GSE122063_vs_FTLD_GSE13162",
+      "null_mean_r": -0.00096,
+      "null_sd_r": 0.15626,
+      "obs_r": 0.8034,
+      "p_empirical_10k": 9.999000099990002e-05
+    },
+    {
+      "contrast": "C04_AF_GSE2240_vs_AF_GSE79768",
+      "null_mean_r": -0.00069,
+      "null_sd_r": 0.15606,
+      "obs_r": -0.5762,
+      "p_empirical_10k": 9.999000099990002e-05
+    },
+    {
+      "contrast": "C05_VaD_GSE122063_vs_FTLD_GSE13162",
+      "null_mean_r": -0.00074,
+      "null_sd_r": 0.15766,
+      "obs_r": 0.4657,
+      "p_empirical_10k": 0.0020997900209979003
+    },
+    {
+      "contrast": "C06_AF_GSE79768_vs_VaD_GSE122063",
+      "null_mean_r": -0.00038,
+      "null_sd_r": 0.15648,
+      "obs_r": -0.1988,
+      "p_empirical_10k": 0.20887911208879112
+    }
+  ],
+  "lolo_sensitivity": [
+    {
+      "contrast": "C01_AF_GSE2240_vs_AD_GSE122063",
+      "n_excluded_locus_genes": 13,
+      "r_full": -0.3848,
+      "r_after_lolo": -0.3809,
+      "delta_r": 0.0039
+    },
+    {
+      "contrast": "C02_AD_GSE122063_vs_VaD_GSE122063",
+      "n_excluded_locus_genes": 13,
+      "r_full": 0.735,
+      "r_after_lolo": 0.7444,
+      "delta_r": 0.0094
+    },
+    {
+      "contrast": "C03_AD_GSE122063_vs_FTLD_GSE13162",
+      "n_excluded_locus_genes": 13,
+      "r_full": 0.8034,
+      "r_after_lolo": 0.8015,
+      "delta_r": -0.0019
+    },
+    {
+      "contrast": "C04_AF_GSE2240_vs_AF_GSE79768",
+      "n_excluded_locus_genes": 13,
+      "r_full": -0.5762,
+      "r_after_lolo": -0.5705,
+      "delta_r": 0.0057
+    },
+    {
+      "contrast": "C05_VaD_GSE122063_vs_FTLD_GSE13162",
+      "n_excluded_locus_genes": 13,
+      "r_full": 0.4657,
+      "r_after_lolo": 0.4848,
+      "delta_r": 0.0191
+    },
+    {
+      "contrast": "C06_AF_GSE79768_vs_VaD_GSE122063",
+      "n_excluded_locus_genes": 13,
+      "r_full": -0.1988,
+      "r_after_lolo": -0.2064,
+      "delta_r": -0.0076
+    }
+  ],
+  "stage2_gwas_note": "bot_MISS[STAGE2_HEAVY_ARCHIVE_GATED: Transcriptomic 6x42 contrast robustness executed live; full-GWAS MAGMA/LDSC 6-contrast rerun gated to Stage 2]",
+  "status": "PASS"
+}

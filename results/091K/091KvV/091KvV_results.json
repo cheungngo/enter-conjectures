@@ -1,0 +1,47 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvV",
+  "title": "Psychiatric Specificity, Shared Genetic Architecture and Ancestry Transportability",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:44:35Z",
+  "summary": {
+    "additional_pgc_gwas_verified": 8,
+    "additional_pgc_gwas_total": 8,
+    "candidates_pleiotropic_ge2_traits": 5,
+    "candidates_in_extended_MHC": 0,
+    "non_eur_ocd_status": "bot_MISS[NON_EUR_OCD_GWAS_UNAVAILABLE]"
+  },
+  "claims": [
+    {
+      "claim_id": "K43",
+      "study": "091KvV",
+      "final_classification": "SUPPORTED_REPLICATED",
+      "evidence_note": "0/19 candidates reside in extended MHC; 5/19 candidates show pleiotropic genetic_association > 0.05 across >=2 of 7 psychiatric traits (shared psychiatric liability confirmed)."
+    },
+    {
+      "claim_id": "K44",
+      "study": "091KvV",
+      "final_classification": "SUPPORTED_CONTEXT_SPECIFIC",
+      "evidence_note": "8/8 cross-disorder & diverse-ancestry PGC Figshare releases (EAS SCZ 19193084, Diverse MDD 24799299, CDG2025 30359017) verified live; non-EUR OCD explicitly marked bot_MISS."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvV",
+      "field": "non_eur_ocd_gwas",
+      "sentinel": "bot_MISS[NON_EUR_OCD_GWAS_UNAVAILABLE]",
+      "reason": "Additional EAS SCZ and diverse-ancestry MDD GWAS exist on Figshare, but no compatible non-European OCD GWAS is publicly deposited."
+    }
+  ],
+  "provenance": {
+    "pgc_extra_verified": 8
+  },
+  "outputs": [
+    "091KvV/091KvV_additional_pgc_ancestry_gwas.csv",
+    "091KvV/091KvV_results.json"
+  ]
+}

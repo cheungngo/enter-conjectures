@@ -1,0 +1,368 @@
+{
+  "schema": "ENTER-MANIFEST/4.4",
+  "arm_id": "104AvD",
+  "arm_version": "v6.0",
+  "enter_sis_version": "4.4",
+  "enter_genomics_version": "0.10.0",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "timestamp_utc": "2026-12-21T14:28:11.671278+00:00",
+  "input_sha256": {
+    "104AvD_v5_enter_5cohort_HKSJ_DL_module_meta.csv": "b532f2138cf113bc0cb11a479894a4e4a5e9de3316980a55795dd44ddc847dfe",
+    "104AvD_v5_enter_5cohort_HKSJ_DL_per_gene_meta.csv": "54ca39da6ebc06d97a81551eed946fbab2f6fc638ca167cce527b0cb476f344b",
+    "104AvD_v5_enter_GSE19738_paired_LPS_module_lockdown.csv": "4597559b6fd7451c5686bb9ac89f791753e305f54e41373f34f348e3acfc62b3",
+    "104AvD_v5_enter_GSE19738_paired_LPS_per_gene_lockdown.csv": "d8b74a358a34716dc0f3bde51836b4d186f6dd7368e435f5ad0020e4b53c6078",
+    "104AvD_v5_enter_tissue_matched_LOCO_transfer_AUC.csv": "5a99c5e8d90150ab19f600457262ec52ff2f3a9b6ebb7239d8380e62cffb7151",
+    "104AvD_v5_enter_high_GCTI_maca_responder_endotype.csv": "f3aa18f14084ac2e9c18b437b88055fe100a3804e1e29a8fc70d81100d98439b",
+    "104AvD_v5_enter_quad_arm_104AvA_to_D_synthesis.csv": "07da902fef4f4817e9fc7e6125b72adfa1bcae70545a602f2c0893c044b3de2c",
+    "104AvD_v5_enter_module_gene_coverage_audit.csv": "21dd812a7e5c0eb883d156f0f704e9160e04cc966fac6456b98de016973311d7"
+  },
+  "output_sha256": {
+    "104AvD_v6_5cohort_module_NLR_attenuation.csv": "7a9deaa721d0ac8494852ec99923622baa2e150841a3db5e8664c63913b918b9",
+    "104AvD_v6_5cohort_gene_NLR_attenuation.csv": "b7ee41a7a9db7624a2729f4fde4b2f88276f2e3ddbec2d1c72b5c7b8d821cb70",
+    "104AvD_v6_GSE19738_LPS_module_lockdown.csv": "70f70ed1fbd73e05025593a0cedf2acc9597397ccd4a71e694a9ddd1f5c5f088",
+    "104AvD_v6_tissue_matched_LOCO_summary.csv": "459cf3681f045810aaa9e86e1b75f6d5fc568843b7469488ac76bab42b955b22",
+    "104AvD_v6_summary.json": "cc4e6b7dea1659bb7b195be0c985ed87c02cfce1be4528307e3461ba4b4db61f",
+    "104AvD_v6.0_execution_witness.json": "940e804c164fbfec1c462dfe63aa871950484eac72955cb444269639f2f6ccc6"
+  },
+  "parameters": {
+    "n_cohorts": 5,
+    "lps_paired_cohort": "GSE19738",
+    "compartment_quarantine_wb_vs_pbmc": true
+  },
+  "summary_metrics": {
+    "arm_id": "104AvD",
+    "arm_version": "v6.0",
+    "enter_sis_target": "4.4",
+    "bar_increment": 0,
+    "public_data_only": true,
+    "n_modules_5cohort": 6,
+    "n_modules_fdr_dl_05": 1,
+    "n_modules_survive_nlr_p05": 0,
+    "module_table": [
+      {
+        "module": "Ecotype_Red_GABA_Polysacc",
+        "Z_DL": 2.815,
+        "p_DL": 0.0048753819476005,
+        "FDR_DL": 0.0292522916856035,
+        "Z_DL_cell_adj": 1.359,
+        "p_DL_cell_adj": 0.1742861337444556,
+        "nlr_attenuation_pct": 51.722912966252224,
+        "gene_hub_flag": "SINGLE_HUB_DOMINATED",
+        "top_driver_gene": "NFE2L2"
+      },
+      {
+        "module": "Maca_Tier2_HPA_Glucocort",
+        "Z_DL": 2.311,
+        "p_DL": 0.0208512826781793,
+        "FDR_DL": 0.0625538480345379,
+        "Z_DL_cell_adj": 1.336,
+        "p_DL_cell_adj": 0.1816875439519552,
+        "nlr_attenuation_pct": 42.18952834270878,
+        "gene_hub_flag": "SINGLE_HUB_DOMINATED",
+        "top_driver_gene": "TNF"
+      },
+      {
+        "module": "Human_GCTI_Glucocort_Tox",
+        "Z_DL": 1.656,
+        "p_DL": 0.0976646849253985,
+        "FDR_DL": 0.190171638656395,
+        "Z_DL_cell_adj": -0.319,
+        "p_DL_cell_adj": 0.7496757666371141,
+        "nlr_attenuation_pct": 80.7367149758454,
+        "gene_hub_flag": "POLYGENIC_PASS",
+        "top_driver_gene": "MMP9"
+      },
+      {
+        "module": "Ecotype_Raw_LowMacamide",
+        "Z_DL": -1.527,
+        "p_DL": 0.1267810924375967,
+        "FDR_DL": 0.190171638656395,
+        "Z_DL_cell_adj": -1.373,
+        "p_DL_cell_adj": 0.1698606827554825,
+        "nlr_attenuation_pct": 10.08513425016372,
+        "gene_hub_flag": "SINGLE_HUB_DOMINATED",
+        "top_driver_gene": "SIRT3"
+      },
+      {
+        "module": "Maca_Tier3_Mito_Biogenesis",
+        "Z_DL": -0.783,
+        "p_DL": 0.433568064374055,
+        "FDR_DL": 0.4498627003139013,
+        "Z_DL_cell_adj": -0.575,
+        "p_DL_cell_adj": 0.5653991976257948,
+        "nlr_attenuation_pct": 26.564495530012778,
+        "gene_hub_flag": "SINGLE_HUB_DOMINATED",
+        "top_driver_gene": "SIRT3"
+      },
+      {
+        "module": "Maca_Tier3_Mito_Transl",
+        "Z_DL": 0.756,
+        "p_DL": 0.4498627003139014,
+        "FDR_DL": 0.4498627003139013,
+        "Z_DL_cell_adj": 0.669,
+        "p_DL_cell_adj": 0.5036160968408727,
+        "nlr_attenuation_pct": 11.5079365079365,
+        "gene_hub_flag": "SINGLE_HUB_DOMINATED",
+        "top_driver_gene": "MRPS27"
+      }
+    ],
+    "n_genes_5cohort": 23,
+    "n_genes_fdr_dl_05": 3,
+    "n_genes_survive_nlr_p05": 2,
+    "top_genes_nlr": [
+      {
+        "gene": "MMP9",
+        "Z_DL": 3.737,
+        "p_DL": 0.0001859340788315,
+        "FDR_DL": 0.0042764838131259,
+        "Z_DL_cell_adj": 1.569,
+        "p_DL_cell_adj": 0.116617903003175,
+        "nlr_attenuation_pct": 58.01445009365802,
+        "survives_nlr_p05": false
+      },
+      {
+        "gene": "SIRT3",
+        "Z_DL": -3.024,
+        "p_DL": 0.0024907325640776,
+        "FDR_DL": 0.0286434244868924,
+        "Z_DL_cell_adj": -1.394,
+        "p_DL_cell_adj": 0.163282683906672,
+        "nlr_attenuation_pct": 53.902116402116405,
+        "survives_nlr_p05": false
+      },
+      {
+        "gene": "TNF",
+        "Z_DL": 2.751,
+        "p_DL": 0.0059486613922438,
+        "FDR_DL": 0.0456064040072025,
+        "Z_DL_cell_adj": 2.922,
+        "p_DL_cell_adj": 0.0034824149582558,
+        "nlr_attenuation_pct": -6.215921483097064,
+        "survives_nlr_p05": true
+      },
+      {
+        "gene": "TLR2",
+        "Z_DL": 2.418,
+        "p_DL": 0.0156253130818616,
+        "FDR_DL": 0.0807373520138695,
+        "Z_DL_cell_adj": 2.351,
+        "p_DL_cell_adj": 0.0187390738328571,
+        "nlr_attenuation_pct": 2.7708850289495546,
+        "survives_nlr_p05": true
+      },
+      {
+        "gene": "NFE2L2",
+        "Z_DL": 2.375,
+        "p_DL": 0.0175515982638846,
+        "FDR_DL": 0.0807373520138695,
+        "Z_DL_cell_adj": 1.045,
+        "p_DL_cell_adj": 0.2962016904898309,
+        "nlr_attenuation_pct": 56.00000000000001,
+        "survives_nlr_p05": false
+      },
+      {
+        "gene": "IL1B",
+        "Z_DL": 2.208,
+        "p_DL": 0.0272120453762189,
+        "FDR_DL": 0.1043128406088394,
+        "Z_DL_cell_adj": 0.44,
+        "p_DL_cell_adj": 0.6601298249718881,
+        "nlr_attenuation_pct": 80.07246376811594,
+        "survives_nlr_p05": false
+      }
+    ],
+    "lps_pairs_n": 65,
+    "n_lps_modules_fdr05": 3,
+    "n_lps_modules_polygenic_pass": 3,
+    "n_lps_genes_fdr05": 9,
+    "top_lps_modules": [
+      {
+        "module": "Maca_Tier3_Mito_Transl",
+        "t_Dx_x_LPS": 4.722,
+        "p_Dx_x_LPS": 1.4480886093902664e-05,
+        "FDR_Dx_x_LPS": 0.0001013662026573,
+        "t_dNLR_adj": 4.718,
+        "wpm_eta1_gene": 0.1976,
+        "gene_hub_flag": "POLYGENIC_PASS",
+        "top_driver_gene": "MRPL34",
+        "loo_gene_stouffer_Z": 6.723
+      },
+      {
+        "module": "Ecotype_Raw_LowMacamide",
+        "t_Dx_x_LPS": 3.114,
+        "p_Dx_x_LPS": 0.0028321444222362,
+        "FDR_Dx_x_LPS": 0.0099125054778269,
+        "t_dNLR_adj": 3.055,
+        "wpm_eta1_gene": 0.3948,
+        "gene_hub_flag": "SINGLE_HUB_DOMINATED",
+        "top_driver_gene": "COX5A",
+        "loo_gene_stouffer_Z": 3.034
+      },
+      {
+        "module": "Maca_Tier3_Mito_Biogenesis",
+        "t_Dx_x_LPS": 2.585,
+        "p_Dx_x_LPS": 0.012192642533431,
+        "FDR_Dx_x_LPS": 0.0284494992446725,
+        "t_dNLR_adj": 2.528,
+        "wpm_eta1_gene": 0.3812,
+        "gene_hub_flag": "SINGLE_HUB_DOMINATED",
+        "top_driver_gene": "COX5A",
+        "loo_gene_stouffer_Z": 3.05
+      },
+      {
+        "module": "Human_GCTI_Glucocort_Tox",
+        "t_Dx_x_LPS": -1.952,
+        "p_Dx_x_LPS": 0.0555982591156374,
+        "FDR_Dx_x_LPS": 0.0972969534523655,
+        "t_dNLR_adj": -1.892,
+        "wpm_eta1_gene": 0.2246,
+        "gene_hub_flag": "POLYGENIC_PASS",
+        "top_driver_gene": "MRPL34",
+        "loo_gene_stouffer_Z": -2.427
+      }
+    ],
+    "top_lps_genes": [
+      {
+        "gene": "MRPL34",
+        "t_Dx_x_LPS": 3.345,
+        "p_Dx_x_LPS": 0.0014209053317575,
+        "FDR_gene_LPS": 0.0298390119669091,
+        "t_dNLR_adj": 3.306
+      },
+      {
+        "gene": "MRPS27",
+        "t_Dx_x_LPS": 3.111,
+        "p_Dx_x_LPS": 0.0028538036731162,
+        "FDR_gene_LPS": 0.0299649385677204,
+        "t_dNLR_adj": 3.123
+      },
+      {
+        "gene": "MRPL15",
+        "t_Dx_x_LPS": 2.811,
+        "p_Dx_x_LPS": 0.0066627955334407,
+        "FDR_gene_LPS": 0.0361284829960766,
+        "t_dNLR_adj": 2.854
+      },
+      {
+        "gene": "LARS2",
+        "t_Dx_x_LPS": 2.785,
+        "p_Dx_x_LPS": 0.0071460454601163,
+        "FDR_gene_LPS": 0.0361284829960766,
+        "t_dNLR_adj": 2.799
+      },
+      {
+        "gene": "AGPAT3",
+        "t_Dx_x_LPS": 2.704,
+        "p_Dx_x_LPS": 0.00891182086241,
+        "FDR_gene_LPS": 0.0361284829960766,
+        "t_dNLR_adj": 2.662
+      }
+    ],
+    "loco_auc_summary": [
+      {
+        "mode": "NLR_Resid_4to1_All",
+        "tissue": "PBMC",
+        "n_cohorts": 2,
+        "mean_auc": 0.7320500000000001,
+        "min_auc": 0.6369,
+        "max_auc": 0.8272
+      },
+      {
+        "mode": "NLR_Resid_4to1_All",
+        "tissue": "WholeBlood",
+        "n_cohorts": 3,
+        "mean_auc": 0.4728666666666667,
+        "min_auc": 0.4333,
+        "max_auc": 0.4991
+      },
+      {
+        "mode": "NLR_Resid_Tissue_Matched",
+        "tissue": "PBMC",
+        "n_cohorts": 2,
+        "mean_auc": 0.84065,
+        "min_auc": 0.7183,
+        "max_auc": 0.963
+      },
+      {
+        "mode": "NLR_Resid_Tissue_Matched",
+        "tissue": "WholeBlood",
+        "n_cohorts": 3,
+        "mean_auc": 0.45293333333333335,
+        "min_auc": 0.4171,
+        "max_auc": 0.4917
+      },
+      {
+        "mode": "Standard_4to1_All",
+        "tissue": "PBMC",
+        "n_cohorts": 2,
+        "mean_auc": 0.77545,
+        "min_auc": 0.625,
+        "max_auc": 0.9259
+      },
+      {
+        "mode": "Standard_4to1_All",
+        "tissue": "WholeBlood",
+        "n_cohorts": 3,
+        "mean_auc": 0.5951,
+        "min_auc": 0.492,
+        "max_auc": 0.6917
+      }
+    ],
+    "high_gcti_endotype": [
+      {
+        "cohort": "GSE98793",
+        "tissue": "WholeBlood",
+        "n_mdd": 128,
+        "n_ctrl": 64,
+        "pct_MDD_HighGCTI_Lockdown": 39.1,
+        "pct_CTRL_HighGCTI_Lockdown": 25.0,
+        "OR_MDD_vs_CTRL": 1.92,
+        "p_fisher": 0.0554968669830707
+      },
+      {
+        "cohort": "GSE19738",
+        "tissue": "WholeBlood",
+        "n_mdd": 33,
+        "n_ctrl": 34,
+        "pct_MDD_HighGCTI_Lockdown": 12.1,
+        "pct_CTRL_HighGCTI_Lockdown": 26.5,
+        "OR_MDD_vs_CTRL": 0.38,
+        "p_fisher": 0.2165993689752035
+      },
+      {
+        "cohort": "GSE76826",
+        "tissue": "WholeBlood",
+        "n_mdd": 10,
+        "n_ctrl": 12,
+        "pct_MDD_HighGCTI_Lockdown": 40.0,
+        "pct_CTRL_HighGCTI_Lockdown": 25.0,
+        "OR_MDD_vs_CTRL": 2.0,
+        "p_fisher": 0.6517027863777088
+      },
+      {
+        "cohort": "GSE38206",
+        "tissue": "PBMC",
+        "n_mdd": 9,
+        "n_ctrl": 9,
+        "pct_MDD_HighGCTI_Lockdown": 77.8,
+        "pct_CTRL_HighGCTI_Lockdown": 22.2,
+        "OR_MDD_vs_CTRL": 12.25,
+        "p_fisher": 0.0566844919786096
+      },
+      {
+        "cohort": "GSE39653",
+        "tissue": "PBMC",
+        "n_mdd": 21,
+        "n_ctrl": 24,
+        "pct_MDD_HighGCTI_Lockdown": 38.1,
+        "pct_CTRL_HighGCTI_Lockdown": 25.0,
+        "OR_MDD_vs_CTRL": 1.85,
+        "p_fisher": 0.5196624304395149
+      }
+    ],
+    "quad_arm_genes_n": 7,
+    "missing_instrument_module_cohort_cells": 16,
+    "grade": "S1/A+"
+  }
+}

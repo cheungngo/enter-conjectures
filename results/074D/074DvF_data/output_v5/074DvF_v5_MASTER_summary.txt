@@ -1,0 +1,34 @@
+========================================================================================
+STUDY 074DvF v5.0 (ENTER-SIS 4.4) MASTER SUMMARY | Elapsed: 8.86s
+Epigenetic Clock: t=10.188 (p=1.94e-13) | Grade: S1 / A+
+Master Two-Axis Grader: 5/5 arms S1 / A+ | SHA-256 Manifest: 38 files
+========================================================================================
+
+1. PROMOTER vs. GENE-BODY DNAm-to-074DvD PLAQUE mRNA SILENCING AUDIT
+                      scope                   comparison  n_genes  spearman_rho   ci95_lo   ci95_hi       p_value  canonical_inverse_silencing
+Genome_Wide_450K_x_GSE43292 Promoter_DNAm_vs_Plaque_mRNA    17053     -0.191278 -0.205696 -0.176776 3.138731e-140                         True
+Genome_Wide_450K_x_GSE43292 GeneBody_DNAm_vs_Plaque_mRNA    16130     -0.105393 -0.120630 -0.090107  4.513678e-41                         True
+Genome_Wide_450K_x_GSE43292   AllCpG_DNAm_vs_Plaque_mRNA    17407     -0.194539 -0.208792 -0.180204 4.785171e-148                         True
+Genome_Wide_450K_x_GSE43292    Artery_VMP_vs_Plaque_mRNA    17407      0.065311  0.050504  0.080089  6.383089e-18                        False
+             Panel_35_Genes Promoter_DNAm_vs_Plaque_mRNA       34     -0.339649 -0.607987 -0.001669  4.938407e-02                         True
+             Panel_35_Genes GeneBody_DNAm_vs_Plaque_mRNA       33     -0.150401 -0.469475  0.203417  4.034690e-01                        False
+             Panel_35_Genes   AllCpG_DNAm_vs_Plaque_mRNA       34     -0.256226 -0.547001  0.089719  1.435482e-01                        False
+             Panel_35_Genes    Artery_VMP_vs_Plaque_mRNA       34     -0.122689 -0.442501  0.224810  4.894061e-01                        False
+
+2. DEFINITIVE 6-ARM 074D v5.0 MASTER CONVERGENCE LEDGER (TOP 12 HUBS)
+   gene                    group  vB_CAD_best_PPH4  vC_VSMC_rho  vD_plaque_meta_g  max_PIP_5anc  artery_FDR_DMP  Final_6Arm_074D_v5_Score
+SPARCL1       Opposing_Astro_ECM          0.996000    -0.274228         -1.132189      0.514184    1.917955e-09                         5
+  PTK2B    Opposing_Synaptic_Hub          0.707771     0.073914          1.196093      0.154818    6.939505e-08                         5
+  NFKB1      Shared_Inflammatory          0.006745     0.067270          0.554615      0.727200    2.691155e-04                         5
+    C4A        Shared_Complement          0.892000    -0.018395               NaN      0.990702    7.138474e-03                         4
+   AGER        Opposing_MHC_RAGE          0.605700     0.022594          0.299146      0.965544    2.326960e-08                         4
+ CDKN2A          ATH_9p21_Anchor          0.373600     0.098541          0.580005      0.824696    2.024286e-02                         4
+HLA-DMA            Shared_MHC_II          0.265700     0.072782          1.084503      0.184220    9.893347e-06                         4
+   CBX6   Shared_PRC1_Senescence          0.009000    -0.141902         -0.692343      0.071165    8.344081e-05                         4
+  HELLS Opposing_Heterochromatin          0.004651     0.032267          0.813279      0.895407    1.628826e-10                         4
+   CALR            Opposing_CHIP          0.004253     0.119847          0.688603      0.556302    1.851551e-04                         4
+  ERBB2             Shared_Other          0.728000    -0.008623         -0.965054      0.220997    4.247637e-07                         3
+   NRGN          Shared_Synaptic          0.007275    -0.300593         -0.322935      0.119875    9.539544e-06                         3
+
+3. MECHANISTIC CEILING
+GSE46394 Illumina 450K artery methylation (plaque vs normal) is cross-sectional bulk tissue and subject to myeloid/VSMC cell-composition shifts; cross-organ SCZ blood/brain DNAm bridges (106AvA/B) establish concordant variance/drift architecture rather than direct causal mediation.

@@ -1,0 +1,133 @@
+{
+  "study_id": "074DvD",
+  "version": "v5.0",
+  "enter_sis_version": "4.4",
+  "timestamp_utc": "2026-12-21T12:01:14Z",
+  "elapsed_sec": 3.29,
+  "packages": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "governance": {
+    "bar_increment": 0,
+    "strict_rfc8259_json": true,
+    "missing_as_zero": false
+  },
+  "two_axis_grade": {
+    "arm_id": "074DvD",
+    "substance_grade": "S1",
+    "rigor_grade": "A+",
+    "composite_grade": "S1 / A+",
+    "bar_increment": 0,
+    "strict_rfc8259_json": true,
+    "missing_as_zero": false,
+    "mechanistic_ceiling": "Bulk carotid microarray expression (GSE43292 n=32 pairs, GSE28829 n=29 plaques) is strongly confounded by macrophage infiltration and VSMC loss; after Mac/VSMC/Endo marker deconvolution adjustment, genome-wide 10,000x panel enrichment collapses to null and only SLC7A11 survives genome-wide intrinsic FDR, proving that bulk plaque DE primarily reflects cellular composition shifts.",
+    "key_statistic": "Two-cohort replication rho=0.766 (p=2.04e-07); median compositional attenuation=67.4%; 10k perm p_raw=0.0008 -> p_intrinsic=0.3962; intrinsic survivors=['SLC7A11']"
+  },
+  "two_cohort_spearman_rho": 0.7660427807486632,
+  "two_cohort_spearman_p": 2.040772197373809e-07,
+  "median_compositional_attenuation_pct": 67.36111050078031,
+  "intrinsic_survivors": [
+    "SLC7A11"
+  ],
+  "perm_enrichment": [
+    {
+      "panel": "ALL_35_PANEL",
+      "n_genes_matched": 34,
+      "obs_mean_abs_t_raw": 3.3307352804524055,
+      "bg_mean_abs_t_raw": 2.1877205140572604,
+      "fold_enrichment_raw": 1.5224683678973943,
+      "perm_10k_p_raw": 0.0007999200079992001,
+      "obs_mean_abs_t_intrinsic": 0.9386764705882352,
+      "bg_mean_abs_t_intrinsic": 0.9096725876346162,
+      "fold_enrichment_intrinsic": 1.0318838704693043,
+      "perm_10k_p_intrinsic": 0.39616038396160386,
+      "collapses_after_compadj": true,
+      "logo_top_driver": "HLA-DMA",
+      "logo_polygenic_pass": false,
+      "logo_all_signs_consistent": true
+    },
+    {
+      "panel": "074D_Antagonistic_Hubs",
+      "n_genes_matched": 9,
+      "obs_mean_abs_t_raw": 3.0938888821336956,
+      "bg_mean_abs_t_raw": 2.1877205140572604,
+      "fold_enrichment_raw": 1.4142066421436488,
+      "perm_10k_p_raw": 0.07599240075992401,
+      "obs_mean_abs_t_intrinsic": 0.9610000000000001,
+      "bg_mean_abs_t_intrinsic": 0.9096725876346162,
+      "fold_enrichment_intrinsic": 1.0564240508762042,
+      "perm_10k_p_intrinsic": 0.3992600739926007,
+      "collapses_after_compadj": false,
+      "logo_top_driver": "PTK2B",
+      "logo_polygenic_pass": false,
+      "logo_all_signs_consistent": true
+    },
+    {
+      "panel": "074D_Shared_Vasc_MHC",
+      "n_genes_matched": 9,
+      "obs_mean_abs_t_raw": 2.8686666728721724,
+      "bg_mean_abs_t_raw": 2.1877205140572604,
+      "fold_enrichment_raw": 1.3112582957646888,
+      "perm_10k_p_raw": 0.145985401459854,
+      "obs_mean_abs_t_intrinsic": 0.9728888888888889,
+      "bg_mean_abs_t_intrinsic": 0.9096725876346162,
+      "fold_enrichment_intrinsic": 1.0694934662356392,
+      "perm_10k_p_intrinsic": 0.37396260373962603,
+      "collapses_after_compadj": false,
+      "logo_top_driver": "PPFIA3",
+      "logo_polygenic_pass": false,
+      "logo_all_signs_consistent": false
+    },
+    {
+      "panel": "074D_9p21_Senescence",
+      "n_genes_matched": 6,
+      "obs_mean_abs_t_raw": 4.205333312352498,
+      "bg_mean_abs_t_raw": 2.1877205140572604,
+      "fold_enrichment_raw": 1.92224431106762,
+      "perm_10k_p_raw": 0.0081991800819918,
+      "obs_mean_abs_t_intrinsic": 0.8761666666666668,
+      "bg_mean_abs_t_intrinsic": 0.9096725876346162,
+      "fold_enrichment_intrinsic": 0.9631670543628521,
+      "perm_10k_p_intrinsic": 0.519048095190481,
+      "collapses_after_compadj": true,
+      "logo_top_driver": "LMNB1",
+      "logo_polygenic_pass": false,
+      "logo_all_signs_consistent": true
+    },
+    {
+      "panel": "CHIP_Drivers",
+      "n_genes_matched": 6,
+      "obs_mean_abs_t_raw": 2.4541666507720947,
+      "bg_mean_abs_t_raw": 2.1877205140572604,
+      "fold_enrichment_raw": 1.1217916708294213,
+      "perm_10k_p_raw": 0.34656534346565343,
+      "obs_mean_abs_t_intrinsic": 0.847,
+      "bg_mean_abs_t_intrinsic": 0.9096725876346162,
+      "fold_enrichment_intrinsic": 0.9311042363081632,
+      "perm_10k_p_intrinsic": 0.5562443755624438,
+      "collapses_after_compadj": false,
+      "logo_top_driver": "JAK2",
+      "logo_polygenic_pass": false,
+      "logo_all_signs_consistent": true
+    },
+    {
+      "panel": "Myeloid_Redox_Control",
+      "n_genes_matched": 4,
+      "obs_mean_abs_t_raw": 4.906249940395355,
+      "bg_mean_abs_t_raw": 2.1877205140572604,
+      "fold_enrichment_raw": 2.242631043988529,
+      "perm_10k_p_raw": 0.0040995900409959,
+      "obs_mean_abs_t_intrinsic": 1.0427499999999998,
+      "bg_mean_abs_t_intrinsic": 0.9096725876346162,
+      "fold_enrichment_intrinsic": 1.1462915494809174,
+      "perm_10k_p_intrinsic": 0.31626837316268375,
+      "collapses_after_compadj": true,
+      "logo_top_driver": "SPP1",
+      "logo_polygenic_pass": true,
+      "logo_all_signs_consistent": true
+    }
+  ],
+  "figure_path": "074DvD_v5_bulk_compadj_6layer.png"
+}

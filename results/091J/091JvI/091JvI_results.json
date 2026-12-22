@@ -1,0 +1,459 @@
+{
+  "study_id": "091JvI",
+  "title": "Human Cell-Type and Regional Regulatory Genetics",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:26:37Z",
+  "enter_genomics_methods": [
+    "Yanai_tau_specificity",
+    "GTEx_v10_brain_regional_audit"
+  ],
+  "mechanistic_ceiling": "Preferential regional/cell-type expression in healthy GTEx brain tissue is distinct from regulatory cis-eQTL colocalization and psychedelic treatment response.",
+  "inputs": [
+    {
+      "accession": "GTEx_v10_median_TPM",
+      "n_tissues": 68,
+      "n_brain": 13
+    },
+    {
+      "accession": "Bryois_2022_Zenodo_7276971",
+      "n_files": 200
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvI/091JvI_results.json",
+    "results/091J/091JvI/091JvI_candidate_15_gtex_v10_tau.csv",
+    "results/091J/091JvI/091JvI_24module_gtex_v10_regional.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study": "091JvI",
+      "resource": "Bryois_2022_8celltype_cis_eQTL_per_chr",
+      "sentinel": "bot_MISS[INSUFFICIENT_GENE_COVERAGE]",
+      "reason": "Bryois 2022 Zenodo 7276971 multi-GB chromosome-specific cis-eQTL files staged in Colab /tmp; in-VM verified Zenodo inventory and computed full GTEx v10 54-tissue / 13-brain-region tau specificity."
+    }
+  ],
+  "summary": {
+    "gtex_v10_n_tissues": 68,
+    "gtex_v10_n_brain_regions": 13,
+    "candidate_15_brain_enriched_count": 3,
+    "candidate_15_gtex_tau": [
+      {
+        "gene": "RHOA",
+        "tau_all_54tissues": 0.1909,
+        "tau_brain_13regions": 0.1558,
+        "ba9_median_tpm": 90.842,
+        "brain_mean_tpm": 98.091,
+        "nonbrain_mean_tpm": 216.193,
+        "brain_vs_nonbrain_ratio": 0.454,
+        "top_tissue": "Artery_Tibial",
+        "top_brain_region": "Brain_Spinal_cord_cervical_c-1",
+        "brain_enriched": false
+      },
+      {
+        "gene": "RHOB",
+        "tau_all_54tissues": 0.2843,
+        "tau_brain_13regions": 0.1547,
+        "ba9_median_tpm": 235.852,
+        "brain_mean_tpm": 267.806,
+        "nonbrain_mean_tpm": 577.508,
+        "brain_vs_nonbrain_ratio": 0.464,
+        "top_tissue": "Artery_Tibial",
+        "top_brain_region": "Brain_Spinal_cord_cervical_c-1",
+        "brain_enriched": false
+      },
+      {
+        "gene": "ERBB4",
+        "tau_all_54tissues": 0.7023,
+        "tau_brain_13regions": 0.1755,
+        "ba9_median_tpm": 8.068,
+        "brain_mean_tpm": 6.216,
+        "nonbrain_mean_tpm": 0.825,
+        "brain_vs_nonbrain_ratio": 6.825,
+        "top_tissue": "Artery_Aorta",
+        "top_brain_region": "Brain_Anterior_cingulate_cortex_BA24",
+        "brain_enriched": true
+      },
+      {
+        "gene": "PLEKHG3",
+        "tau_all_54tissues": 0.3774,
+        "tau_brain_13regions": 0.2536,
+        "ba9_median_tpm": 8.28,
+        "brain_mean_tpm": 12.412,
+        "nonbrain_mean_tpm": 20.555,
+        "brain_vs_nonbrain_ratio": 0.606,
+        "top_tissue": "Artery_Tibial",
+        "top_brain_region": "Brain_Spinal_cord_cervical_c-1",
+        "brain_enriched": false
+      },
+      {
+        "gene": "LDB2",
+        "tau_all_54tissues": 0.4569,
+        "tau_brain_13regions": 0.4668,
+        "ba9_median_tpm": 49.064,
+        "brain_mean_tpm": 12.946,
+        "nonbrain_mean_tpm": 19.189,
+        "brain_vs_nonbrain_ratio": 0.676,
+        "top_tissue": "Uterus",
+        "top_brain_region": "Brain_Frontal_Cortex_BA9",
+        "brain_enriched": false
+      },
+      {
+        "gene": "SPATA13",
+        "tau_all_54tissues": 0.4056,
+        "tau_brain_13regions": 0.3399,
+        "ba9_median_tpm": 4.95,
+        "brain_mean_tpm": 10.865,
+        "nonbrain_mean_tpm": 13.809,
+        "brain_vs_nonbrain_ratio": 0.788,
+        "top_tissue": "Spleen",
+        "top_brain_region": "Brain_Spinal_cord_cervical_c-1",
+        "brain_enriched": false
+      },
+      {
+        "gene": "TNR",
+        "tau_all_54tissues": 0.8113,
+        "tau_brain_13regions": 0.1182,
+        "ba9_median_tpm": 29.565,
+        "brain_mean_tpm": 24.748,
+        "nonbrain_mean_tpm": 0.246,
+        "brain_vs_nonbrain_ratio": 71.722,
+        "top_tissue": "Brain_Amygdala",
+        "top_brain_region": "Brain_Amygdala",
+        "brain_enriched": true
+      },
+      {
+        "gene": "TENM2",
+        "tau_all_54tissues": 0.7939,
+        "tau_brain_13regions": 0.4463,
+        "ba9_median_tpm": 7.402,
+        "brain_mean_tpm": 3.171,
+        "nonbrain_mean_tpm": 1.643,
+        "brain_vs_nonbrain_ratio": 1.877,
+        "top_tissue": "Heart_Left_Ventricle",
+        "top_brain_region": "Brain_Cortex",
+        "brain_enriched": false
+      },
+      {
+        "gene": "NEXN",
+        "tau_all_54tissues": 0.534,
+        "tau_brain_13regions": 0.2924,
+        "ba9_median_tpm": 0.943,
+        "brain_mean_tpm": 1.22,
+        "nonbrain_mean_tpm": 50.965,
+        "brain_vs_nonbrain_ratio": 0.026,
+        "top_tissue": "Muscle_Skeletal",
+        "top_brain_region": "Brain_Cerebellum",
+        "brain_enriched": false
+      },
+      {
+        "gene": "CCDC25",
+        "tau_all_54tissues": 0.1808,
+        "tau_brain_13regions": 0.1124,
+        "ba9_median_tpm": 34.399,
+        "brain_mean_tpm": 23.952,
+        "nonbrain_mean_tpm": 22.594,
+        "brain_vs_nonbrain_ratio": 1.06,
+        "top_tissue": "Cells_Cultured_fibroblasts",
+        "top_brain_region": "Brain_Frontal_Cortex_BA9",
+        "brain_enriched": false
+      },
+      {
+        "gene": "KCNQ2",
+        "tau_all_54tissues": 0.8466,
+        "tau_brain_13regions": 0.3123,
+        "ba9_median_tpm": 63.688,
+        "brain_mean_tpm": 55.52,
+        "nonbrain_mean_tpm": 0.598,
+        "brain_vs_nonbrain_ratio": 79.737,
+        "top_tissue": "Brain_Cerebellum",
+        "top_brain_region": "Brain_Cerebellum",
+        "brain_enriched": true
+      },
+      {
+        "gene": "CYP1A1",
+        "tau_all_54tissues": 0.7796,
+        "tau_brain_13regions": 0.4789,
+        "ba9_median_tpm": 0.493,
+        "brain_mean_tpm": 0.285,
+        "nonbrain_mean_tpm": 0.944,
+        "brain_vs_nonbrain_ratio": 0.369,
+        "top_tissue": "Liver",
+        "top_brain_region": "Brain_Cortex",
+        "brain_enriched": false
+      },
+      {
+        "gene": "GCH1",
+        "tau_all_54tissues": 0.4911,
+        "tau_brain_13regions": 0.3996,
+        "ba9_median_tpm": 2.312,
+        "brain_mean_tpm": 3.551,
+        "nonbrain_mean_tpm": 12.557,
+        "brain_vs_nonbrain_ratio": 0.288,
+        "top_tissue": "Pancreas_Islets",
+        "top_brain_region": "Brain_Hypothalamus",
+        "brain_enriched": false
+      },
+      {
+        "gene": "GIGYF1",
+        "tau_all_54tissues": 0.2234,
+        "tau_brain_13regions": 0.3552,
+        "ba9_median_tpm": 21.54,
+        "brain_mean_tpm": 32.504,
+        "nonbrain_mean_tpm": 51.747,
+        "brain_vs_nonbrain_ratio": 0.629,
+        "top_tissue": "Brain_Cerebellum",
+        "top_brain_region": "Brain_Cerebellum",
+        "brain_enriched": false
+      },
+      {
+        "gene": "CD40",
+        "tau_all_54tissues": 0.4927,
+        "tau_brain_13regions": 0.375,
+        "ba9_median_tpm": 2.625,
+        "brain_mean_tpm": 4.735,
+        "nonbrain_mean_tpm": 25.45,
+        "brain_vs_nonbrain_ratio": 0.189,
+        "top_tissue": "Cells_EBV-transformed_lymphocytes",
+        "top_brain_region": "Brain_Cerebellar_Hemisphere",
+        "brain_enriched": false
+      }
+    ],
+    "familyAB_vs_familyD_brain_enrichment_p": 0.003447532859297565,
+    "module_regional_summary": [
+      {
+        "module_id": "P01",
+        "family": "A_Plasticity",
+        "n_present": 18,
+        "mean_tau_all": 0.6079,
+        "median_brain_ratio": 14.054,
+        "median_cortex_tpm": 80.558
+      },
+      {
+        "module_id": "P02",
+        "family": "A_Plasticity",
+        "n_present": 17,
+        "mean_tau_all": 0.4318,
+        "median_brain_ratio": 1.201,
+        "median_cortex_tpm": 19.595
+      },
+      {
+        "module_id": "P03",
+        "family": "A_Plasticity",
+        "n_present": 18,
+        "mean_tau_all": 0.4137,
+        "median_brain_ratio": 0.92,
+        "median_cortex_tpm": 20.793
+      },
+      {
+        "module_id": "P04",
+        "family": "A_Plasticity",
+        "n_present": 17,
+        "mean_tau_all": 0.2564,
+        "median_brain_ratio": 0.631,
+        "median_cortex_tpm": 13.514
+      },
+      {
+        "module_id": "P05",
+        "family": "A_Plasticity",
+        "n_present": 17,
+        "mean_tau_all": 0.5769,
+        "median_brain_ratio": 3.054,
+        "median_cortex_tpm": 19.794
+      },
+      {
+        "module_id": "P06",
+        "family": "A_Plasticity",
+        "n_present": 19,
+        "mean_tau_all": 0.7075,
+        "median_brain_ratio": 24.107,
+        "median_cortex_tpm": 134.15
+      },
+      {
+        "module_id": "A01",
+        "family": "B_Cytoskeletal_ECM",
+        "n_present": 16,
+        "mean_tau_all": 0.3713,
+        "median_brain_ratio": 0.671,
+        "median_cortex_tpm": 26.024
+      },
+      {
+        "module_id": "A02",
+        "family": "B_Cytoskeletal_ECM",
+        "n_present": 18,
+        "mean_tau_all": 0.2818,
+        "median_brain_ratio": 0.558,
+        "median_cortex_tpm": 88.881
+      },
+      {
+        "module_id": "A03",
+        "family": "B_Cytoskeletal_ECM",
+        "n_present": 16,
+        "mean_tau_all": 0.3846,
+        "median_brain_ratio": 1.097,
+        "median_cortex_tpm": 16.209
+      },
+      {
+        "module_id": "A04",
+        "family": "B_Cytoskeletal_ECM",
+        "n_present": 17,
+        "mean_tau_all": 0.6795,
+        "median_brain_ratio": 0.735,
+        "median_cortex_tpm": 5.351
+      },
+      {
+        "module_id": "A05",
+        "family": "B_Cytoskeletal_ECM",
+        "n_present": 18,
+        "mean_tau_all": 0.6851,
+        "median_brain_ratio": 4.503,
+        "median_cortex_tpm": 10.916
+      },
+      {
+        "module_id": "A06",
+        "family": "B_Cytoskeletal_ECM",
+        "n_present": 18,
+        "mean_tau_all": 0.6337,
+        "median_brain_ratio": 6.333,
+        "median_cortex_tpm": 24.729
+      },
+      {
+        "module_id": "C01",
+        "family": "C_Compartment",
+        "n_present": 17,
+        "mean_tau_all": 0.7787,
+        "median_brain_ratio": 1.135,
+        "median_cortex_tpm": 1.043
+      },
+      {
+        "module_id": "C02",
+        "family": "C_Compartment",
+        "n_present": 15,
+        "mean_tau_all": 0.7864,
+        "median_brain_ratio": 6.288,
+        "median_cortex_tpm": 12.419
+      },
+      {
+        "module_id": "C03",
+        "family": "C_Compartment",
+        "n_present": 17,
+        "mean_tau_all": 0.7955,
+        "median_brain_ratio": 13.409,
+        "median_cortex_tpm": 26.38
+      },
+      {
+        "module_id": "C04",
+        "family": "C_Compartment",
+        "n_present": 13,
+        "mean_tau_all": 0.5873,
+        "median_brain_ratio": 1.501,
+        "median_cortex_tpm": 11.023
+      },
+      {
+        "module_id": "C05",
+        "family": "C_Compartment",
+        "n_present": 14,
+        "mean_tau_all": 0.561,
+        "median_brain_ratio": 9.988,
+        "median_cortex_tpm": 189.416
+      },
+      {
+        "module_id": "C06",
+        "family": "C_Compartment",
+        "n_present": 15,
+        "mean_tau_all": 0.711,
+        "median_brain_ratio": 75.242,
+        "median_cortex_tpm": 34.31
+      },
+      {
+        "module_id": "X01",
+        "family": "D_Alternative",
+        "n_present": 19,
+        "mean_tau_all": 0.5004,
+        "median_brain_ratio": 0.211,
+        "median_cortex_tpm": 16.622
+      },
+      {
+        "module_id": "X02",
+        "family": "D_Alternative",
+        "n_present": 16,
+        "mean_tau_all": 0.3428,
+        "median_brain_ratio": 0.228,
+        "median_cortex_tpm": 15.125
+      },
+      {
+        "module_id": "X03",
+        "family": "D_Alternative",
+        "n_present": 18,
+        "mean_tau_all": 0.1681,
+        "median_brain_ratio": 0.817,
+        "median_cortex_tpm": 135.47
+      },
+      {
+        "module_id": "X04",
+        "family": "D_Alternative",
+        "n_present": 18,
+        "mean_tau_all": 0.2681,
+        "median_brain_ratio": 0.667,
+        "median_cortex_tpm": 16.863
+      },
+      {
+        "module_id": "X05",
+        "family": "D_Alternative",
+        "n_present": 19,
+        "mean_tau_all": 0.3133,
+        "median_brain_ratio": 0.65,
+        "median_cortex_tpm": 23.379
+      },
+      {
+        "module_id": "X06",
+        "family": "D_Alternative",
+        "n_present": 18,
+        "mean_tau_all": 0.5954,
+        "median_brain_ratio": 0.256,
+        "median_cortex_tpm": 5.114
+      }
+    ],
+    "bryois_2022_zenodo_n_files": 200,
+    "bryois_2022_files_preview": [
+      {
+        "key": "Oligodendrocytes.10.gz",
+        "size_mb": 21.0
+      },
+      {
+        "key": "Microglia.21.gz",
+        "size_mb": 5.8
+      },
+      {
+        "key": "Oligodendrocytes.14.gz",
+        "size_mb": 19.0
+      },
+      {
+        "key": "Microglia.1.gz",
+        "size_mb": 38.3
+      },
+      {
+        "key": "Microglia.20.gz",
+        "size_mb": 10.5
+      },
+      {
+        "key": "Oligodendrocytes.15.gz",
+        "size_mb": 16.8
+      },
+      {
+        "key": "Microglia.19.gz",
+        "size_mb": 34.0
+      },
+      {
+        "key": "Microglia.18.gz",
+        "size_mb": 7.3
+      }
+    ],
+    "erbb4_separation_note": "ERBB4 preferential inhibitory-neuron expression (GTEx/atlas) and ERBB4 inhibitory-neuron cis-eQTL (Bryois 2022) are reported separately per Section 7.",
+    "claim_H17_status": "PROXY_ONLY",
+    "claim_H18_status": "SUPPORTED_CONTEXT_SPECIFIC"
+  }
+}

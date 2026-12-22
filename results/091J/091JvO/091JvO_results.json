@@ -1,0 +1,275 @@
+{
+  "study_id": "091JvO",
+  "title": "Spatial and Laminar Cortical Localization",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:35:10Z",
+  "enter_genomics_methods": [
+    "enter_core.adjust_pvalues",
+    "cortical_grey_vs_white_matter_atlas"
+  ],
+  "mechanistic_ceiling": "Healthy reference atlases provide anatomical localization only and do not demonstrate spatial molecular responses following human psychedelic administration.",
+  "inputs": [
+    {
+      "accession": "GTEx_v10_median_TPM",
+      "cortex_n": 3,
+      "wm_subcort_n": 4
+    },
+    {
+      "accession": "SpatialLIBD_GitHub",
+      "verified": true
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvO/091JvO_results.json",
+    "results/091J/091JvO/091JvO_24module_cortical_vs_wm_localization.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study": "091JvO",
+      "resource": "SpatialLIBD_Visium_12donor_laminar_object",
+      "sentinel": "bot_MISS[HUMAN_IN_VIVO_CORTICAL_POST_EXPOSURE_RNA]",
+      "reason": "Healthy reference atlases (GTEx v10 / SpatialLIBD) establish baseline anatomical localization only, never post-psychedelic human cortical spatial responses. Full Visium laminar R/HDF5 donor replication is staged in Colab /tmp."
+    }
+  ],
+  "summary": {
+    "cortex_tissues": [
+      "Brain_Anterior_cingulate_cortex_BA24",
+      "Brain_Cortex",
+      "Brain_Frontal_Cortex_BA9"
+    ],
+    "wm_subcortical_tissues": [
+      "Brain_Caudate_basal_ganglia",
+      "Brain_Putamen_basal_ganglia",
+      "Brain_Spinal_cord_cervical_c-1",
+      "Brain_Substantia_nigra"
+    ],
+    "positive_control_C02_excitatory": "CORTICAL_GREY_MATTER",
+    "positive_control_C06_oligodendrocyte": "WHITE_MATTER_SUBCORTICAL",
+    "n_familyA_plasticity_cortical_enriched_fdr05": 5,
+    "spatiallibd_repo_verified": true,
+    "module_localization": [
+      {
+        "module_id": "P01",
+        "family": "A_Plasticity",
+        "n_genes": 18,
+        "mean_log2_cortex_minus_wm_subcort": 1.2419,
+        "direction": "CORTICAL_GREY_MATTER",
+        "p_value": 1.1449622761431119e-10,
+        "q_bh": 6.869773656858671e-10
+      },
+      {
+        "module_id": "P02",
+        "family": "A_Plasticity",
+        "n_genes": 17,
+        "mean_log2_cortex_minus_wm_subcort": 0.4965,
+        "direction": "CORTICAL_GREY_MATTER",
+        "p_value": 0.013683237625940866,
+        "q_bh": 0.021893180201505383
+      },
+      {
+        "module_id": "P03",
+        "family": "A_Plasticity",
+        "n_genes": 18,
+        "mean_log2_cortex_minus_wm_subcort": 0.57,
+        "direction": "CORTICAL_GREY_MATTER",
+        "p_value": 1.4493187192387135e-08,
+        "q_bh": 5.797274876954854e-08
+      },
+      {
+        "module_id": "P04",
+        "family": "A_Plasticity",
+        "n_genes": 17,
+        "mean_log2_cortex_minus_wm_subcort": 0.2404,
+        "direction": "BALANCED",
+        "p_value": 0.062465359307248766,
+        "q_bh": 0.08328714574299835
+      },
+      {
+        "module_id": "P05",
+        "family": "A_Plasticity",
+        "n_genes": 17,
+        "mean_log2_cortex_minus_wm_subcort": 1.2983,
+        "direction": "CORTICAL_GREY_MATTER",
+        "p_value": 3.3066896090727727e-12,
+        "q_bh": 2.645351687258218e-11
+      },
+      {
+        "module_id": "P06",
+        "family": "A_Plasticity",
+        "n_genes": 19,
+        "mean_log2_cortex_minus_wm_subcort": 2.1605,
+        "direction": "CORTICAL_GREY_MATTER",
+        "p_value": 1.0764505395933521e-14,
+        "q_bh": 2.583481295024045e-13
+      },
+      {
+        "module_id": "A01",
+        "family": "B_Cytoskeletal_ECM",
+        "n_genes": 16,
+        "mean_log2_cortex_minus_wm_subcort": 0.2495,
+        "direction": "BALANCED",
+        "p_value": 0.53938853612885,
+        "q_bh": 0.5884238575951091
+      },
+      {
+        "module_id": "A02",
+        "family": "B_Cytoskeletal_ECM",
+        "n_genes": 18,
+        "mean_log2_cortex_minus_wm_subcort": 0.2549,
+        "direction": "CORTICAL_GREY_MATTER",
+        "p_value": 0.13650693302276565,
+        "q_bh": 0.17242981013401978
+      },
+      {
+        "module_id": "A03",
+        "family": "B_Cytoskeletal_ECM",
+        "n_genes": 16,
+        "mean_log2_cortex_minus_wm_subcort": 0.4322,
+        "direction": "CORTICAL_GREY_MATTER",
+        "p_value": 0.01190953673394928,
+        "q_bh": 0.020416348686770194
+      },
+      {
+        "module_id": "A04",
+        "family": "B_Cytoskeletal_ECM",
+        "n_genes": 17,
+        "mean_log2_cortex_minus_wm_subcort": -0.2116,
+        "direction": "BALANCED",
+        "p_value": 0.49204117133170433,
+        "q_bh": 0.5623327672362335
+      },
+      {
+        "module_id": "A05",
+        "family": "B_Cytoskeletal_ECM",
+        "n_genes": 18,
+        "mean_log2_cortex_minus_wm_subcort": 0.779,
+        "direction": "CORTICAL_GREY_MATTER",
+        "p_value": 1.224162875000888e-07,
+        "q_bh": 3.672488625002664e-07
+      },
+      {
+        "module_id": "A06",
+        "family": "B_Cytoskeletal_ECM",
+        "n_genes": 18,
+        "mean_log2_cortex_minus_wm_subcort": 1.1887,
+        "direction": "CORTICAL_GREY_MATTER",
+        "p_value": 3.768580552119183e-08,
+        "q_bh": 1.292084760726577e-07
+      },
+      {
+        "module_id": "C01",
+        "family": "C_Compartment",
+        "n_genes": 17,
+        "mean_log2_cortex_minus_wm_subcort": 0.4294,
+        "direction": "CORTICAL_GREY_MATTER",
+        "p_value": 0.022820108677692713,
+        "q_bh": 0.03423016301653907
+      },
+      {
+        "module_id": "C02",
+        "family": "C_Compartment",
+        "n_genes": 15,
+        "mean_log2_cortex_minus_wm_subcort": 2.2004,
+        "direction": "CORTICAL_GREY_MATTER",
+        "p_value": 8.592886501960641e-05,
+        "q_bh": 0.00018748116004277764
+      },
+      {
+        "module_id": "C03",
+        "family": "C_Compartment",
+        "n_genes": 17,
+        "mean_log2_cortex_minus_wm_subcort": 1.3064,
+        "direction": "CORTICAL_GREY_MATTER",
+        "p_value": 0.00022309852457463937,
+        "q_bh": 0.00044619704914927873
+      },
+      {
+        "module_id": "C04",
+        "family": "C_Compartment",
+        "n_genes": 13,
+        "mean_log2_cortex_minus_wm_subcort": 0.5978,
+        "direction": "CORTICAL_GREY_MATTER",
+        "p_value": 0.6326412977432837,
+        "q_bh": 0.6326412977432837
+      },
+      {
+        "module_id": "C05",
+        "family": "C_Compartment",
+        "n_genes": 14,
+        "mean_log2_cortex_minus_wm_subcort": 0.0048,
+        "direction": "BALANCED",
+        "p_value": 0.029199857822082426,
+        "q_bh": 0.04122332868999872
+      },
+      {
+        "module_id": "C06",
+        "family": "C_Compartment",
+        "n_genes": 15,
+        "mean_log2_cortex_minus_wm_subcort": -1.8658,
+        "direction": "WHITE_MATTER_SUBCORTICAL",
+        "p_value": 1.526604841476166e-07,
+        "q_bh": 4.0709462439364423e-07
+      },
+      {
+        "module_id": "X01",
+        "family": "D_Alternative",
+        "n_genes": 19,
+        "mean_log2_cortex_minus_wm_subcort": 0.3065,
+        "direction": "CORTICAL_GREY_MATTER",
+        "p_value": 0.005096348612254481,
+        "q_bh": 0.009408643591854428
+      },
+      {
+        "module_id": "X02",
+        "family": "D_Alternative",
+        "n_genes": 16,
+        "mean_log2_cortex_minus_wm_subcort": -0.1123,
+        "direction": "BALANCED",
+        "p_value": 0.6116572123914659,
+        "q_bh": 0.6326412977432837
+      },
+      {
+        "module_id": "X03",
+        "family": "D_Alternative",
+        "n_genes": 18,
+        "mean_log2_cortex_minus_wm_subcort": 0.4925,
+        "direction": "CORTICAL_GREY_MATTER",
+        "p_value": 2.2800967474582484e-10,
+        "q_bh": 1.0944464387799594e-09
+      },
+      {
+        "module_id": "X04",
+        "family": "D_Alternative",
+        "n_genes": 18,
+        "mean_log2_cortex_minus_wm_subcort": 0.2326,
+        "direction": "BALANCED",
+        "p_value": 3.336256900174961e-05,
+        "q_bh": 8.007016560419907e-05
+      },
+      {
+        "module_id": "X05",
+        "family": "D_Alternative",
+        "n_genes": 19,
+        "mean_log2_cortex_minus_wm_subcort": 0.1251,
+        "direction": "BALANCED",
+        "p_value": 0.27397773992202146,
+        "q_bh": 0.32877328790642574
+      },
+      {
+        "module_id": "X06",
+        "family": "D_Alternative",
+        "n_genes": 18,
+        "mean_log2_cortex_minus_wm_subcort": -1.2435,
+        "direction": "WHITE_MATTER_SUBCORTICAL",
+        "p_value": 2.695249386352407e-13,
+        "q_bh": 3.2342992636228884e-12
+      }
+    ],
+    "claim_H29_status": "SUPPORTED_REPLICATED",
+    "claim_H30_status": "bot_MISS"
+  }
+}

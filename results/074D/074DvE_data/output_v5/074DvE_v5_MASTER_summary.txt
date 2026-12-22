@@ -1,0 +1,46 @@
+========================================================================================
+STUDY 074DvE v5.0 (ENTER-SIS 4.4) MASTER SUMMARY | Elapsed: 18.69s
+Stroke max PP.H4=0.1177 | AF max PP.H4=0.1132 | Median 5-Anc LDL I2=38.7% | Grade: S1 / A+
+========================================================================================
+
+1. 5-ANCESTRY GLGC LDL-C FINE-MAPPING NARROWING (enter_coloc Cochran Q_het & XAnc Tier)
+   gene  n_ancestries  cs95_EUR  cs95_5anc  max_PIP_5anc  cs95_shrinkage_pct  cochran_p_het  I2_5anc_pct
+    C4A             5         2          1      0.990702           50.000000            NaN          NaN
+   AGER             5         3          1      0.965544           66.666667            NaN          NaN
+  HELLS             5         1          5      0.895407         -400.000000       0.695154          0.0
+ CDKN2A             5        18          3      0.824696           83.333333            NaN          NaN
+  NFKB1             5         6          2      0.727200           66.666667            NaN          NaN
+ CDKN2B             5        23          4      0.632762           82.608696            NaN          NaN
+    MAG             5       651        344      0.581859           47.158218            NaN          NaN
+   CALR             5       808        576      0.556302           28.712871            NaN          NaN
+SPARCL1             5      1262        826      0.514184           34.548336            NaN          NaN
+  TERF2             5        74        541      0.471129         -631.081081            NaN          NaN
+
+2. POLARITY-STRATIFIED CONCORDANCE (SHARED vs OPPOSING)
+           trait2 polarity_class  n_loci  mean_z_cosine  median_z_cosine  frac_positive_cosine  max_PP_H4_1e5  cancellation_ratio
+Stroke_GIGASTROKE         Shared      10      -0.168628        -0.202303              0.400000       0.117655            0.569975
+Stroke_GIGASTROKE       Opposing       9      -0.209669        -0.116867              0.222222       0.065509            0.266539
+     AF_AFGenPlus         Shared      10      -0.007558        -0.087243              0.400000       0.034041            0.976944
+     AF_AFGenPlus       Opposing       9       0.051121         0.176364              0.555556       0.113161            0.831453
+    CAC_EUR_local         Shared      10       0.370602         0.439536              0.900000       0.032072            0.071838
+    CAC_EUR_local       Opposing       9      -0.263891        -0.259802              0.111111       0.032765            0.015849
+       CAD_Aragam         Shared      10       0.132844         0.140282              0.800000       0.041212            0.215558
+       CAD_Aragam       Opposing       9       0.004186         0.030765              0.555556       0.707771            0.960357
+SCZ_CrossAnc_2026         Shared      10       0.981235         0.985060              1.000000       0.998496            0.000000
+SCZ_CrossAnc_2026       Opposing       9       0.979463         0.993220              1.000000       0.998873            0.000000
+
+3. TOP 10 LOCI IN 5-STUDY 074D MASTER LEDGER
+   gene                    group  vB_CAD_best_PPH4  vC_VSMC_rho  vD_plaque_meta_g  max_PIP_5anc  Master_074D_5Pillar_Score
+SPARCL1       Opposing_Astro_ECM          0.996000    -0.274228         -1.132189      0.514184                          4
+  PTK2B    Opposing_Synaptic_Hub          0.707771     0.073914          1.196093      0.154818                          4
+  NFKB1      Shared_Inflammatory          0.006745     0.067270          0.554615      0.727200                          4
+    C4A        Shared_Complement          0.892000    -0.018395               NaN      0.990702                          3
+   AGER        Opposing_MHC_RAGE          0.605700     0.022594          0.299146      0.965544                          3
+ CDKN2A          ATH_9p21_Anchor          0.373600     0.098541          0.580005      0.824696                          3
+HLA-DMA            Shared_MHC_II          0.265700     0.072782          1.084503      0.184220                          3
+   CBX6   Shared_PRC1_Senescence          0.009000    -0.141902         -0.692343      0.071165                          3
+  HELLS Opposing_Heterochromatin          0.004651     0.032267          0.813279      0.895407                          3
+   CALR            Opposing_CHIP          0.004253     0.119847          0.688603      0.556302                          3
+
+4. MECHANISTIC CEILING
+5-ancestry GLGC LDL-C fine-mapping sums single-causal-variant Wakefield log-ABFs across EUR/AFR/EAS/HIS/SAS without ancestry-specific LD matrices (multi-causal loci in 6p21 MHC such as HLA-DMA/AGER require trans-ancestry SuSiE-X verification); Stroke (GIGASTROKE) and AF (AFGenPlus) null colocalization is bounded by cis-window SNP overlap.

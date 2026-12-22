@@ -1,0 +1,52 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvZ",
+  "title": "Integrated Molecular Resilience and Evidence Atlas (54 Targets x 15 Axes x 13 Dimensions)",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:21:58Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "All_26_Upstream_104D_Studies"
+  ],
+  "primary_metric": {
+    "n_targets_graded": 54,
+    "n_biological_axes": 15,
+    "n_evidence_dimensions": 13,
+    "biological_grade_distribution": {
+      "NULL": 24,
+      "C": 14,
+      "B": 8,
+      "D": 4,
+      "E": 4
+    },
+    "methodological_rigor_grade": "S1_A+",
+    "n_upstream_studies_synthesized": 24,
+    "total_bot_miss_entries": 20
+  },
+  "bot_miss": [],
+  "notes": "Two-Axis ENTER-SIS 4.4 grading strictly separates biological evidence (A/B/C/D/E/NULL/MISS/CONFLICT) from methodological rigor (S1_A+)."
+}

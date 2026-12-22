@@ -1,0 +1,70 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvM",
+  "title": "LINCS L1000 Perturbational Coverage and Transcriptional Specificity",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:40:48Z",
+  "summary": {
+    "compounds_audited": 22,
+    "compounds_present_GSE70138": 11,
+    "candidate19_direct_landmark": 2,
+    "candidate19_inferred_only": 13,
+    "gse70138_total_cell_lines": 98,
+    "gse70138_neural_cell_lines": 8,
+    "sigcom_api_live_ok": true,
+    "sigcom_n_libraries": 431
+  },
+  "claims": [
+    {
+      "claim_id": "K25",
+      "study": "091KvM",
+      "final_classification": "SUPPORTED_CONTEXT_SPECIFIC",
+      "evidence_note": "GSE70138 Phase II metadata verified live: 11/22 queried compounds present (absent compounds coded bot_MISS, never Z=0); 2/19 candidates are direct landmark genes."
+    },
+    {
+      "claim_id": "K26",
+      "study": "091KvM",
+      "final_classification": "bot_MISS",
+      "evidence_note": "Only 8/98 GSE70138 cell lines are neural; 5.0 GB Level 5 COMPZ GCTX cellular-context sensitivity staged in Colab /tmp."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvM",
+      "field": "GSE70138_5GB_GCTX",
+      "sentinel": "bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET]",
+      "reason": "GSE70138 Level 5 COMPZ GCTX (5.0 GB) staged in Colab /tmp; exact compound, landmark-gene, and neuronal cell-line coverage audited live from official GEO Phase II metadata."
+    },
+    {
+      "study_id": "091KvM",
+      "field": "compound_psilocybin",
+      "sentinel": "bot_MISS[EXACT_COMPOUND_ABSENT]",
+      "reason": "psilocybin is absent from GSE70138 Phase II pert_info; coded missing, never Z=0."
+    },
+    {
+      "study_id": "091KvM",
+      "field": "compound_n-acetylcysteine",
+      "sentinel": "bot_MISS[EXACT_COMPOUND_ABSENT]",
+      "reason": "n-acetylcysteine is absent from GSE70138 Phase II pert_info; coded missing, never Z=0."
+    },
+    {
+      "study_id": "091KvM",
+      "field": "compound_nicotinamide mononucleotide",
+      "sentinel": "bot_MISS[EXACT_COMPOUND_ABSENT]",
+      "reason": "nicotinamide mononucleotide is absent from GSE70138 Phase II pert_info; coded missing, never Z=0."
+    }
+  ],
+  "provenance": {
+    "pert_info_sha256": "000171e8ce17cb00a3e80a907d97f0bc4218077eb4cb2ac03f4e0f9f4f2e5493",
+    "gene_info_sha256": "741216ccc53320119b47ab006de3bcad48963c57087c9e07f50f0d6cd088711a"
+  },
+  "outputs": [
+    "091KvM/091KvM_lincs_compound_coverage.csv",
+    "091KvM/091KvM_candidate19_landmark_audit.csv",
+    "091KvM/091KvM_results.json"
+  ]
+}

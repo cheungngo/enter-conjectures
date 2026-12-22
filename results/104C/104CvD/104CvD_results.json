@@ -1,0 +1,306 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvD",
+  "title": "OCD Cortical Synaptic Polarity & Peripheral Microarray Expression (GSE60190, GSE78104)",
+  "track": "Track II \u2014 OCD, Anxiety & Sleep",
+  "timestamp_utc": "2026-12-21T17:10:57.254941+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M2",
+  "evidence_grade": "C",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_core.adjust_pvalues",
+    "cgr_v2_sign_washout_audit"
+  ],
+  "datasets": [
+    {
+      "title": "Genetic Neuropathology of Obsessive Psychiatric Syndromes",
+      "platform": "GPL6947",
+      "gse": "GSE60190",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE60nnn/GSE60190/matrix/GSE60190_series_matrix.txt.gz",
+      "sha256": "5f4ee92adf6a43416663aaf445b2236c9c2818d9a0d66eba0d4c48c23da4939a",
+      "n_samples": 133,
+      "n_genes_mapped": 19579
+    },
+    {
+      "title": "lncRNA and mRNA expression data in peripheral blood sampled from patients with Obsessive-Compulsive Disorder",
+      "platform": "GPL19612",
+      "gse": "GSE78104",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE78nnn/GSE78104/matrix/GSE78104_series_matrix.txt.gz",
+      "sha256": "c21b72259fa2522b3d5925ea3b2b28de3e42a66a7599361d6f92aa7dde8f8f8b",
+      "n_samples": 60,
+      "n_genes_mapped": 16486
+    }
+  ],
+  "primary_results": {
+    "dlpfc_GSE60190": {
+      "n_ocd_spectrum": 16,
+      "n_eating_disorder": 0,
+      "n_control": 102,
+      "n_genes_mapped": 19579,
+      "cgr_sign_washout_detected": true,
+      "cgr_gene_effects": {
+        "GRIA2": {
+          "g": -0.8850207597375591,
+          "se": 0.2749960495506895,
+          "t": -3.342027163629149,
+          "p": 0.0032257946318216342,
+          "n1": 16,
+          "n0": 102
+        },
+        "GRIN2A": {
+          "g": -0.45705459065638343,
+          "se": 0.27053481549371977,
+          "t": -1.5977410656393523,
+          "p": 0.1265022479538879,
+          "n1": 16,
+          "n0": 102
+        },
+        "MAPK3": {
+          "g": 0.34669939075677664,
+          "se": 0.2698392958478705,
+          "t": 0.9930055706237355,
+          "p": 0.3343862765043545,
+          "n1": 16,
+          "n0": 102
+        },
+        "CAMK2A": {
+          "g": 0.47914070122974406,
+          "se": 0.27069669453326,
+          "t": 2.5874603243131054,
+          "p": 0.014681045898097874,
+          "n1": 16,
+          "n0": 102
+        },
+        "BDNF": {
+          "g": -0.2354585946132313,
+          "se": 0.26933035476879863,
+          "t": -0.8016420477944263,
+          "p": 0.4327692594291356,
+          "n1": 16,
+          "n0": 102
+        },
+        "NTRK2": {
+          "g": 0.29529295769302955,
+          "se": 0.2695800517963485,
+          "t": 0.8321680820932346,
+          "p": 0.4167182736357695,
+          "n1": 16,
+          "n0": 102
+        },
+        "DLG4": {
+          "g": 0.9241469423439583,
+          "se": 0.2755408630469228,
+          "t": 4.219311173972759,
+          "p": 0.0003028029935213792,
+          "n1": 16,
+          "n0": 102
+        },
+        "SYN2": {
+          "g": 0.31885328026008025,
+          "se": 0.26969374426774434,
+          "t": 0.9968926224275337,
+          "p": 0.332040648781845,
+          "n1": 16,
+          "n0": 102
+        },
+        "SLC1A2": {
+          "g": 0.45853571651075403,
+          "se": 0.27054543537015663,
+          "t": 1.6767306043710812,
+          "p": 0.10941072036582518,
+          "n1": 16,
+          "n0": 102
+        },
+        "SLC38A3": {
+          "g": 0.2744189907163305,
+          "se": 0.2694865745583836,
+          "t": 0.7921671533004093,
+          "p": 0.4389520980338023,
+          "n1": 16,
+          "n0": 102
+        },
+        "SLC12A5": {
+          "g": 0.5090923659358185,
+          "se": 0.2709282578067095,
+          "t": 1.8286388918696022,
+          "p": 0.08283596852166936,
+          "n1": 16,
+          "n0": 102
+        },
+        "SLC17A7": {
+          "g": 0.3656030819007788,
+          "se": 0.26994499678050726,
+          "t": 1.2782454367967324,
+          "p": 0.21646759127596066,
+          "n1": 16,
+          "n0": 102
+        },
+        "SIGMAR1": {
+          "g": 0.5591888854882952,
+          "se": 0.27134643642157025,
+          "t": 1.6194613953526893,
+          "p": 0.12334276746852381,
+          "n1": 16,
+          "n0": 102
+        },
+        "ATP2A2": {
+          "g": -0.5134428768812767,
+          "se": 0.2709630429958303,
+          "t": -1.8942687140068262,
+          "p": 0.07289247016677004,
+          "n1": 16,
+          "n0": 102
+        },
+        "NOS1AP": {
+          "g": -0.33700572470525003,
+          "se": 0.26978725413630567,
+          "t": -1.1373066751756693,
+          "p": 0.2697596841671358,
+          "n1": 16,
+          "n0": 102
+        },
+        "GLUL": {
+          "g": 0.4761617729823345,
+          "se": 0.2706744207565407,
+          "t": 1.2020730268078537,
+          "p": 0.2462357069423926,
+          "n1": 16,
+          "n0": 102
+        }
+      },
+      "module_effects": {
+        "M01_MitoTransl": {
+          "g": -0.16989952039132095,
+          "se": 0.2691212263641947,
+          "t": -0.46915368283210507,
+          "p": 0.6448960567990871,
+          "n1": 16,
+          "n0": 102
+        },
+        "M02_CytoRibosome": {
+          "g": -0.10850176424746473,
+          "se": 0.2689866271882405,
+          "t": -0.3081807332248267,
+          "p": 0.7616344647356907,
+          "n1": 16,
+          "n0": 102
+        },
+        "M03_OXPHOS": {
+          "g": -0.5883677179055112,
+          "se": 0.27160775292276135,
+          "t": -1.6066701354233275,
+          "p": 0.12653850937831618,
+          "n1": 16,
+          "n0": 102
+        },
+        "M12_GlutClearance": {
+          "g": 0.04831849145074709,
+          "se": 0.26891227987236505,
+          "t": 0.2565022863149387,
+          "p": 0.7993401364521818,
+          "n1": 16,
+          "n0": 102
+        },
+        "M14_SynapticVesicle": {
+          "g": 0.15524889946768983,
+          "se": 0.26908372232969635,
+          "t": 0.48763409193120266,
+          "p": 0.6316869520257369,
+          "n1": 16,
+          "n0": 102
+        },
+        "M15_LTP_Polarity": {
+          "g": 0.1620798706101829,
+          "se": 0.2691007889961688,
+          "t": 0.611207952155223,
+          "p": 0.5479095201200201,
+          "n1": 16,
+          "n0": 102
+        },
+        "M16_BDNF_TrkB": {
+          "g": 1.1254045071860455,
+          "se": 0.27869445022989575,
+          "t": 3.519164891656932,
+          "p": 0.0024523864689809135,
+          "n1": 16,
+          "n0": 102
+        }
+      }
+    },
+    "blood_GSE78104": {
+      "n_ocd": 30,
+      "n_ctrl": 30,
+      "n_genes_mapped": 16486,
+      "platform_note": "Agilent microarray (not RNA-seq)",
+      "module_effects": {
+        "M01_MitoTransl": {
+          "g": -0.35900084148674927,
+          "se": 0.2602703979228172,
+          "t": -1.4086990735151632,
+          "p": 0.16428683797972163,
+          "n1": 30,
+          "n0": 30
+        },
+        "M02_CytoRibosome": {
+          "g": -0.8574956938322429,
+          "se": 0.2698039236331457,
+          "t": -3.3647647856260194,
+          "p": 0.0013654105810929232,
+          "n1": 30,
+          "n0": 30
+        },
+        "M03_OXPHOS": {
+          "g": -0.4881642521878323,
+          "se": 0.2620162898420965,
+          "t": -1.9155290191864465,
+          "p": 0.060411084888787915,
+          "n1": 30,
+          "n0": 30
+        },
+        "M06_Inflammation": {
+          "g": 0.24250903431620116,
+          "se": 0.2591462044182295,
+          "t": 0.9515917860958519,
+          "p": 0.3453463847107757,
+          "n1": 30,
+          "n0": 30
+        },
+        "M15_LTP_Polarity": {
+          "g": -0.15929151511323425,
+          "se": 0.2586080333050237,
+          "t": -0.6250509297681467,
+          "p": 0.5343978815904356,
+          "n1": 30,
+          "n0": 30
+        }
+      }
+    }
+  },
+  "secondary_results": {},
+  "limitations": [
+    "GSE60190 includes OCD/OCPD/tic spectrum; GSE78104 is an Agilent microarray; neither directly measures post-OCD avolition."
+  ],
+  "bot_miss_sentinels": [
+    "bot_MISS[POST_OCD_STATUS_UNAVAILABLE]"
+  ]
+}

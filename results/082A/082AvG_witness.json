@@ -1,0 +1,94 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "enter_core_version": "2.1.0",
+  "arm_id": "082AvG",
+  "version": "v5.0-ENTER-SIS-4.4",
+  "run_utc": "2026-12-21T12:02:44Z",
+  "python_version": "3.11.2",
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT": 0,
+    "bot_MISS_neq_zero": true
+  },
+  "elapsed_sec": 5.2678,
+  "inputs": [
+    {
+      "file": "082AvG_v4_monotherapy_6axis_matrix.csv",
+      "bytes": 15163,
+      "sha256": "8ec17a3a9ea5f7b50172826890a1ae3a084b9a737eb174a74d075f4e544731bb"
+    },
+    {
+      "file": "082AvG_v4_CGR_stacks_6axis_IUT.csv",
+      "bytes": 9206,
+      "sha256": "3fbaae26b99683cac4a7cc0d84815630bacc7db9c477f319530f37bfe8cdaa83"
+    },
+    {
+      "file": "082AvG_v4_all_pairs_complementarity_landscape.csv",
+      "bytes": 35135,
+      "sha256": "a6fd5e450aab3842aa627ee48834ca62ad7bf88419b2dee5131bf2e734b8d419"
+    },
+    {
+      "file": "082AvG_v4_antidepressant_cotherapy_sim.csv",
+      "bytes": 3823,
+      "sha256": "c21c82b96da898314688343c3b62fbc766670673c34b788ec981d128addba984"
+    },
+    {
+      "file": "082AvG_v4_hexa_arm_capstone.csv",
+      "bytes": 2730,
+      "sha256": "b63db1b4e2c3105506ba98e70f37527a008e5e81e80ebe87d8dead34449661e0"
+    },
+    {
+      "file": "082AvG_v4_LOPO_pillar_ablation.csv",
+      "bytes": 2905,
+      "sha256": "8615491f6c67bbee64ae2137b387cc74c7849842fd6390a800fd3bac241d6bc6"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "082AvG_v5_monotherapy_audit.csv",
+      "bytes": 15901,
+      "sha256": "5b073c4ceb71d986973a97e2c5147d598e3407f251ef252805206b89b371420e"
+    },
+    {
+      "file": "082AvG_v5_stacks_210pairs_audit.csv",
+      "bytes": 9635,
+      "sha256": "f631ea69f99451c0e811af24d6d308fbb9fee8c0b7ed90f2852c6eb7ba865414"
+    },
+    {
+      "file": "082AvG_v5_live_openfda_true_ps_audit.csv",
+      "bytes": 1255,
+      "sha256": "b526f8e8ef5653711e9ddb091ff995e5c6f996955812fa2bece5d0f8e5f45e47"
+    },
+    {
+      "file": "082AvG_v5_hexa_arm_capstone_audit.csv",
+      "bytes": 2730,
+      "sha256": "b63db1b4e2c3105506ba98e70f37527a008e5e81e80ebe87d8dead34449661e0"
+    }
+  ],
+  "gates": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT_ZERO": true,
+    "SOLE_6OF6_CONCORDANT_PAIR_VERIFIED": true,
+    "LIVE_OPENFDA_TRUE_PS_AUDIT_OK": true
+  },
+  "summary_metrics": {
+    "n_monotherapy_drugs": 24,
+    "n_cgr_stacks": 28,
+    "n_all_pairs_landscape": 210,
+    "n_pairs_concordant_6of6": 1,
+    "bup_ril_mean_Z_6Axis": -0.574,
+    "bup_ril_worst_axis_Z": -0.233,
+    "bup_ril_p_IUT": 0.0003999200159968,
+    "bup_ril_FDR_28": 0.0112,
+    "bup_ril_ppd_haz_Z": -0.401,
+    "fluoxetine_ppd_haz_Z": 2.637,
+    "fluoxetine_ppd_flag": true,
+    "n_cotherapy_sims": 38,
+    "n_lopo_ablations": 41,
+    "n_hexa_arm_symptoms": 12,
+    "faers_drugs_queried": 8,
+    "faers_drugs_http200": 8,
+    "faers_total_true_ps_reports": 206
+  }
+}

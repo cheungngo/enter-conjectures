@@ -1,0 +1,65 @@
+{
+  "study_id": "091LvS",
+  "title": "Psychiatric Genetic Enrichment with Rigorous Multi-Property Matched Controls",
+  "pillar": "V_Ageing_Genetics_Evolution",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:41:05Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED",
+    "DATA_AVAILABILITY_STATUS": "LIVE_VERIFIED_OPEN_TARGETS_AND_GTEX_HG38",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_2000_MULTI_PROPERTY_CONTROLS",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H37": "SUPPORTED_REPLICATED",
+      "L-H38": "SUPPORTED_REPLICATED"
+    },
+    "REPLICATION_STATUS": "V5_HUMAN_GENETIC_ARCHITECTURE"
+  },
+  "enter_genomics_methods": [
+    "W14_64_stratum_multi_property_matched_controls",
+    "15_driver_removal_audit",
+    "TWAS_firewall"
+  ],
+  "mechanistic_ceiling": "Open Targets annotation enrichment reflects germline psychiatric liability, not completed TWAS or psychedelic pharmacology.",
+  "inputs": [
+    {
+      "accession": "OpenTargets_v4_5disorders"
+    },
+    {
+      "accession": "GTEx_v10_median_TPM"
+    },
+    {
+      "accession": "GRCh38_gene_lengths"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvS/091LvS_results.json"
+  ],
+  "bot_miss_entries": [
+    {
+      "field": "full_TWAS_PredictDB_weights",
+      "sentinel": "bot_MISS[TWAS_WEIGHTS_STAGED_IN_COLAB]",
+      "reason": "Full multi-GB PredictDB MASHR TWAS weights are staged in Colab; OPEN_TARGETS_ANNOTATION_ENRICHMENT is strictly separated from TWAS_ASSOCIATION."
+    }
+  ],
+  "summary": {
+    "analysis_tier_separation": "OPEN_TARGETS_ANNOTATION_ENRICHMENT (strictly separated from TWAS_ASSOCIATION)",
+    "w14_matching_properties": [
+      "GTEx_v10_brain_TPM_quartile",
+      "GTEx_v10_brain_specificity_quartile",
+      "GRCh38_gene_length_bp_quartile"
+    ],
+    "n_multi_property_strata": 47,
+    "n_matched_control_panels": 2000,
+    "n_target_ABE_genes_matched": 277,
+    "obs_psychiatric_hit_count": 67,
+    "obs_psychiatric_hit_rate": 0.2419,
+    "null_median_hit_rate": 0.0036,
+    "multi_property_empirical_p": 0.0004997501249375312,
+    "hits_after_15_driver_removal": 59,
+    "driver_removal_retention_fraction": 0.8806,
+    "extended_mhc_hits": 0
+  }
+}

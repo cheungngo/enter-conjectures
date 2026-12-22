@@ -1,0 +1,49 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvK",
+  "title": "Astrocytic Glutamate Clearance and Glutamine Recycling (GSE213982 + PFC Bulk)",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:03:51Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE213982",
+    "GSE53987",
+    "GSE54568"
+  ],
+  "primary_metric": {
+    "GSE213982_astrocyte_genes_tested": 3,
+    "GSE213982_astrocyte_mean_log2FC_MDD": -0.463616342411499,
+    "GSE213982_astrocyte_n_fdr_lt_05": 0,
+    "GSE53987_PFC_Glu_OXPHOS_rho": -0.33796653796653797,
+    "GSE54568_dlPFC_Glu_OXPHOS_rho": -0.03181312569521691,
+    "GSE53987_PFC_delta_rho": -0.3770381836945305
+  },
+  "bot_miss": [
+    "bot_MISS[SUICIDE_MDD_NOT_SEPARABLE]"
+  ],
+  "notes": "GSE213982 embeds GSE144136 male cohort (not double-counted); transcript abundance does not directly measure extracellular glutamate flux."
+}

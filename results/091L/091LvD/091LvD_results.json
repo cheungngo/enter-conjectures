@@ -1,0 +1,114 @@
+{
+  "study_id": "091LvD",
+  "title": "Mitochondrial Energy Support versus Neuronal Plasticity",
+  "pillar": "II_Bioenergetics_Maintenance",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:37:55Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED",
+    "DATA_AVAILABILITY_STATUS": "LIVE_VERIFIED",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_FULL_RANK_OLS_W33_VERIFIED",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H07": "SUPPORTED_CROSS_CONTEXT",
+      "L-H08": "METABOLIC_CONFOUNDING_SENSITIVE"
+    },
+    "REPLICATION_STATUS": "V3_MULTI_COHORT"
+  },
+  "enter_genomics_methods": [
+    "W33_full_rank_OLS_residualization",
+    "disjoint_gene_set_verification",
+    "self_residualization_negative_control"
+  ],
+  "mechanistic_ceiling": "No direct inference about ATP production or mitochondrial respiratory flux.",
+  "inputs": [
+    {
+      "accession": "Schmidt_et_al_2025_GitHub"
+    },
+    {
+      "accession": "GSE326966"
+    },
+    {
+      "accession": "GSE286904"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvD/091LvD_results.json",
+    "results/091L/091LvD/091LvD_validated_mito_residualization.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "field": "direct_respiratory_flux",
+      "sentinel": "bot_MISS[DIRECT_METABOLIC_FLUX]",
+      "reason": "mRNA abundance does not directly measure ATP production or oxygen consumption rate."
+    }
+  ],
+  "summary": {
+    "w33_residualization_diagnostics_all_pass": true,
+    "n_overlap_genes_removed_for_disjointness": 0,
+    "n_cohorts_tested": 3,
+    "n_cohorts_plast_mito_covary_p05": 2,
+    "n_cohorts_plast_survives_mito_adj_p05": 0,
+    "cohort_diagnostics": [
+      {
+        "cohort": "Schmidt_2025_Human_iPSC",
+        "n_plast_genes": 106,
+        "n_mito_genes": 74,
+        "plast_mito_r": 0.2937,
+        "plast_mito_p": 0.17379549127805477,
+        "n_aligned_samples": 23,
+        "design_rank_adj": 3,
+        "full_rank_verified": true,
+        "raw_beta": 0.17011,
+        "raw_se": 0.12881,
+        "raw_p": 0.20083375713959126,
+        "adj_beta": 0.09734,
+        "adj_se": 0.16165,
+        "adj_p": 0.5538391765729413,
+        "covariate_slope": 0.18101,
+        "covariate_r2_on_y": 0.0862,
+        "negative_control_self_residualization_pass": true
+      },
+      {
+        "cohort": "GSE326966_Primary_Cortical_LSD",
+        "n_plast_genes": 106,
+        "n_mito_genes": 73,
+        "plast_mito_r": -0.8544,
+        "plast_mito_p": 0.030251793924301575,
+        "n_aligned_samples": 6,
+        "design_rank_adj": 3,
+        "full_rank_verified": true,
+        "raw_beta": -0.23664,
+        "raw_se": 0.4868,
+        "raw_p": 0.6523204037937819,
+        "adj_beta": -0.13204,
+        "adj_se": 0.29318,
+        "adj_p": 0.6829994016112695,
+        "covariate_slope": -2.2637,
+        "covariate_r2_on_y": 0.73,
+        "negative_control_self_residualization_pass": true
+      },
+      {
+        "cohort": "GSE286904_Neuronal_RiboTag",
+        "n_plast_genes": 106,
+        "n_mito_genes": 74,
+        "plast_mito_r": -0.8318,
+        "plast_mito_p": 1.4375648947847921e-19,
+        "n_aligned_samples": 72,
+        "design_rank_adj": 3,
+        "full_rank_verified": true,
+        "raw_beta": -0.03827,
+        "raw_se": 0.04651,
+        "raw_p": 0.41341024052402364,
+        "adj_beta": -0.03804,
+        "adj_se": 0.02572,
+        "adj_p": 0.14371323110600184,
+        "covariate_slope": -0.28259,
+        "covariate_r2_on_y": 0.6919,
+        "negative_control_self_residualization_pass": true
+      }
+    ]
+  }
+}

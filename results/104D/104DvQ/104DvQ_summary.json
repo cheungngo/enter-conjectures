@@ -1,0 +1,60 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvQ",
+  "title": "Maca Ecotype, Geographic Origin and Chemical Heterogeneity",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:09:31Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "PubChem_PUG_REST",
+    "EuropePMC"
+  ],
+  "primary_metric": {
+    "n_compounds_resolved_pubchem": 10,
+    "n_compounds_total": 12,
+    "XLogP_range": [
+      5.2,
+      9.4
+    ],
+    "TPSA_range": [
+      29.1,
+      54.4
+    ],
+    "PCA_PC1_explained_var": 0.8202425426104791,
+    "PCA_PC2_explained_var": 0.14211687152173327,
+    "ecotype_epmc_counts": {
+      "black maca": 78,
+      "red maca": 59,
+      "yellow maca": 45,
+      "purple maca": 15
+    }
+  },
+  "bot_miss": [
+    "bot_MISS[HUMAN_EXPOSURE_UNAVAILABLE]"
+  ],
+  "notes": "Chemical heterogeneity across macamides/macaenes (high lipophilicity XLogP > 5-7, low TPSA) and ecotype literature shows single-vector collapse is invalid; chemical abundance != human bioavailability."
+}

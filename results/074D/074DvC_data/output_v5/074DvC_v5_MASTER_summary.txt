@@ -1,0 +1,51 @@
+========================================================================================
+STUDY 074DvC v5.0 (ENTER-SIS 4.4) MASTER SUMMARY | Elapsed: 6.86s
+Cells: 72,344 (GSE159677=51,721, GSE131778=11,756, GSE155512=8,867) | Grade: S1 / A+
+========================================================================================
+
+1. TOP CROSS-LINEAGE INVERSIONS (VSMC vs ENDOTHELIAL, GSE159677 margin >= 0.35)
+    gene  VSMC_hedges_g  Endo_hedges_g  opposite_sign  Z_VSMC_minus_Endo  FDR_inversion
+HLA-DRB5      -0.285133      -2.360469          False           6.578635   1.329406e-09
+ HLA-DRA       2.093219      -1.248046           True           4.259240   2.871725e-04
+ HLA-DMA      -0.180933      -1.167801          False           3.481713   4.650029e-03
+    CALR       0.179042       1.477369          False          -2.864499   2.923685e-02
+    CBX6      -0.998307       0.126914           True          -2.479583   7.366024e-02
+ SPARCL1       0.109581      -0.863423           True           2.347110   8.829186e-02
+   PTK2B      -0.636766      -0.971917          False           2.062035   1.568177e-01
+    DAXX      -0.264315       0.611182           True          -2.004163   1.576840e-01
+
+2. TOP DUAL-BED VSMC OSTEOCHONDROGENIC LTO (CR2 Donor-Clustered OLS + HKSJ)
+    gene  n_cells  n_donors  rho_HKSJ       p_HKSJ     CR2_t        CR2_p  dual_bed_concordant  LOCO_stable
+    NRGN    21165        14 -0.300593 2.157190e-04 -5.113569 1.989553e-04                 True         True
+ SPARCL1    21165        14 -0.274228 9.860665e-05 -5.206059 1.692969e-04                 True         True
+    CBX6    21165        14 -0.141902 2.878792e-06 -5.878166 5.427506e-05                 True         True
+    SPP1    21165        13  0.122246 3.717406e-04  1.589705 1.359159e-01                 True         True
+    CD14    21165        14  0.121560 8.872616e-04  1.695259 1.138294e-01                 True         True
+    CALR    21165        14  0.119847 8.024412e-07  8.778270 7.978879e-07                 True         True
+ HLA-DRA    21165        14  0.102553 9.946833e-04  0.728818 4.790377e-01                 True         True
+  CDKN2A    21165        14  0.098541 3.345650e-03  1.963617 7.132770e-02                 True         True
+HLA-DRB5    21165        14  0.079570 2.561533e-02  1.714448 1.101714e-01                 True         True
+   PTK2B    21165        14  0.073914 2.769270e-06  2.719894 1.751644e-02                 True         True
+
+3. TOP MACROPHAGE FOAMY-VS-INFLAMMATORY LTO (CR2 + HKSJ)
+   gene  n_cells  n_donors  rho_HKSJ       p_HKSJ     CR2_t        CR2_p  dual_bed_concordant
+  TREM2    10937        13  0.404505 3.254362e-08 10.232464 1.377245e-07                 True
+   SPP1    10937        13  0.391973 1.357830e-06  2.811328 1.470728e-02                 True
+   CD14    10937        13 -0.319290 3.818733e-05 -4.225882 9.906457e-04                 True
+HLA-DRA    10937        13  0.135268 1.241838e-01  1.145461 2.726681e-01                False
+SPARCL1    10937        13  0.119254 1.308616e-04  2.341861 3.576437e-02                 True
+ CDKN2A    10937        13  0.116226 1.141619e-07  5.444356 1.122966e-04                 True
+   NRGN    10937        13 -0.108726 1.257619e-02 -2.472331 2.801156e-02                 True
+HLA-DMA    10937        13  0.074339 2.946965e-01  1.734376 1.064830e-01                False
+
+4. PARACRINE L-R CROSS-TALK SHIFTS (AC vs PA, enter_cell.paired_donor_contrast)
+                                 pair  mean_LR_AC  mean_LR_PA  delta_LR  t_paired  p_paired   FDR_BH
+  VSMC C1QA -> Macrophage_Plaque CD14    0.253932    0.040005  0.213927 26.624544  0.001408 0.008446
+    VSMC SPARCL1 -> Endothelial ACKR1    1.166776    6.810677 -5.643901 -8.517959  0.013504 0.024028
+  VSMC C1QB -> Macrophage_Plaque CD14    0.247458    0.023452  0.224006  7.814943  0.015982 0.024028
+ Endothelial HLA-DRA -> T_NK_Cell CD2    2.540327    4.497390 -1.957062 -7.780394  0.016121 0.024028
+ VSMC CALR -> Macrophage_Plaque TREM2    0.689413    0.231318  0.458095  6.960366  0.020023 0.024028
+VSMC NFKB1 -> Macrophage_Plaque TREM2    0.064436    0.030791  0.033645  4.967222  0.038221 0.038221
+
+5. MECHANISTIC CEILING
+GSE159677 paired AC-vs-PA DE has n=3 paired carotid donors (df=2), capping single-cohort parametric power despite 51,721 cells; LTO meta-analysis aggregates 14 donors across 3 cohorts (Carotid + Coronary) via CR2 donor-clustered OLS and Paule-Mandel HKSJ; cross-sectional plaque scRNA-seq cannot distinguish causal lineage fate from reactive vascular remodeling.

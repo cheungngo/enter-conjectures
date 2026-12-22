@@ -1,0 +1,82 @@
+{
+  "study_id": "074DvE",
+  "version": "v5.0",
+  "enter_sis_version": "4.4",
+  "timestamp_utc": "2026-12-21T12:02:37Z",
+  "elapsed_sec": 18.69,
+  "packages": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "governance": {
+    "bar_increment": 0,
+    "strict_rfc8259_json": true,
+    "missing_as_zero": false
+  },
+  "two_axis_grade": {
+    "arm_id": "074DvE",
+    "substance_grade": "S1",
+    "rigor_grade": "A+",
+    "composite_grade": "S1 / A+",
+    "bar_increment": 0,
+    "strict_rfc8259_json": true,
+    "missing_as_zero": false,
+    "mechanistic_ceiling": "5-ancestry GLGC LDL-C fine-mapping sums single-causal-variant Wakefield log-ABFs across EUR/AFR/EAS/HIS/SAS without ancestry-specific LD matrices (multi-causal loci in 6p21 MHC such as HLA-DMA/AGER require trans-ancestry SuSiE-X verification); Stroke (GIGASTROKE) and AF (AFGenPlus) null colocalization is bounded by cis-window SNP overlap.",
+    "key_statistic": "Stroke max PP.H4=0.118, AF max PP.H4=0.113 (zero coloc >=0.50); 5-anc LDL PIP>=0.80: ['C4A', 'AGER', 'HELLS', 'CDKN2A']; median 5-anc I2=38.7%"
+  },
+  "max_pph4_stroke": 0.11765533689970549,
+  "max_pph4_af": 0.11316053900977611,
+  "median_5anc_ldl_I2_pct": 38.65494050974874,
+  "top_5anc_finemap": [
+    {
+      "gene": "C4A",
+      "cs95_EUR": 2,
+      "cs95_5anc": 1,
+      "max_PIP_5anc": 0.990702196815751,
+      "I2_5anc_pct": null,
+      "enter_coloc_xanc_tier": "H1_HET_NOMINAL"
+    },
+    {
+      "gene": "AGER",
+      "cs95_EUR": 3,
+      "cs95_5anc": 1,
+      "max_PIP_5anc": 0.965543667170182,
+      "I2_5anc_pct": null,
+      "enter_coloc_xanc_tier": "H1_HET_NOMINAL"
+    },
+    {
+      "gene": "HELLS",
+      "cs95_EUR": 1,
+      "cs95_5anc": 5,
+      "max_PIP_5anc": 0.8954071527682269,
+      "I2_5anc_pct": 0.0,
+      "enter_coloc_xanc_tier": "H1_SUGGESTIVE"
+    },
+    {
+      "gene": "CDKN2A",
+      "cs95_EUR": 18,
+      "cs95_5anc": 3,
+      "max_PIP_5anc": 0.8246964609916944,
+      "I2_5anc_pct": null,
+      "enter_coloc_xanc_tier": "H1_HET_NOMINAL"
+    },
+    {
+      "gene": "NFKB1",
+      "cs95_EUR": 6,
+      "cs95_5anc": 2,
+      "max_PIP_5anc": 0.7271996564413682,
+      "I2_5anc_pct": null,
+      "enter_coloc_xanc_tier": "H1_HET_NOMINAL"
+    },
+    {
+      "gene": "CDKN2B",
+      "cs95_EUR": 23,
+      "cs95_5anc": 4,
+      "max_PIP_5anc": 0.6327616345813156,
+      "I2_5anc_pct": null,
+      "enter_coloc_xanc_tier": "H1_HET_NOMINAL"
+    }
+  ],
+  "figure_path": "074DvE_v5_vascular_5ancestry.png"
+}

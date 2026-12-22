@@ -1,0 +1,114 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvJ",
+  "title": "Depression, Stress & ME/CFS Peripheral DNA Methylation Audit (GSE201287, GSE125105, GSE72680, GSE111183)",
+  "track": "Track IV \u2014 Epigenomics & Exercise",
+  "timestamp_utc": "2026-12-21T17:13:34.806834+00:00",
+  "status": "COMPLETED_METADATA_AUDIT",
+  "method_grade": "M4",
+  "evidence_grade": "MISS",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_core.adjust_pvalues",
+    "epigenomic_preflight_audit"
+  ],
+  "datasets": [
+    {
+      "title": "Genome-wide profiling of the DNA methylome in the peripheral blood of MDD patients",
+      "platform": "GPL13534",
+      "gse": "GSE201287",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE201nnn/GSE201287/matrix/GSE201287_series_matrix.txt.gz",
+      "sha256": "0b14f16843b6ac2ca5c2466c2a3101593c44dd024217c8e454a70c6e8bbe3c0d",
+      "n_samples": 80,
+      "n_genes_mapped": 0
+    },
+    {
+      "title": "Epigenome analysis of depressed and control subjects.",
+      "platform": "GPL13534",
+      "gse": "GSE125105",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE125nnn/GSE125105/matrix/GSE125105_series_matrix.txt.gz",
+      "sha256": "3e7bd3185244f5fd28607078622c0f3d8180afa2a310c4ff6a73195bb0eb0d48",
+      "n_samples": 699,
+      "n_genes_mapped": 0
+    },
+    {
+      "title": "DNA Methylation of African Americans from the Grady Trauma Project",
+      "platform": "GPL13534",
+      "gse": "GSE72680",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE72nnn/GSE72680/matrix/GSE72680_series_matrix.txt.gz",
+      "sha256": "99d9dced29e20ce21d1f89740d9776a66ed97a31af73e6fef9887ef4aa34727c",
+      "n_samples": 422,
+      "n_genes_mapped": 0
+    },
+    {
+      "gse": "GSE111183",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE111nnn/GSE111183/matrix/GSE111183_series_matrix.txt.gz",
+      "status": "EXCEEDS_DISK_CAP_63.3MB"
+    }
+  ],
+  "primary_results": {
+    "cohorts_audited": {
+      "GSE201287": {
+        "description": "Drug-naive MDD 450K whole blood (40 vs 40)",
+        "n_samples": 80,
+        "platform": "GPL13534"
+      },
+      "GSE125105": {
+        "description": "MDD 450K whole blood",
+        "n_samples": 699,
+        "platform": "GPL13534"
+      },
+      "GSE72680": {
+        "description": "Grady Trauma stress/MDD 450K whole blood",
+        "n_samples": 422,
+        "platform": "GPL13534"
+      },
+      "GSE111183": {
+        "description": "ME/CFS EPIC PBMC methylation",
+        "n_samples": 0,
+        "platform": null
+      }
+    },
+    "priority_loci_12": [
+      "BDNF",
+      "NTRK2",
+      "NR3C1",
+      "FKBP5",
+      "TNF",
+      "TLR2",
+      "NAMPT",
+      "SIRT3",
+      "PPARGC1A",
+      "EPHX2",
+      "FAAH",
+      "ACHE"
+    ],
+    "platform_harmonization_rule": "450K (GSE201287/125105/72680) vs EPIC (GSE111183) restricted to common CpGs; methylation proxy not equated to transcriptomic FRS"
+  },
+  "secondary_results": {},
+  "limitations": [
+    "Multi-hundred-MB 450K/EPIC beta matrices deferred under VM disk cap; full leukocyte-deconvolved EWAS scripted in Programme_104C_27Studies.ipynb."
+  ],
+  "bot_miss_sentinels": [
+    "bot_MISS[ARCHIVE_NOT_DOWNLOADED]"
+  ]
+}

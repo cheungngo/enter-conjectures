@@ -1,0 +1,53 @@
+{
+  "study_id": "091LvO",
+  "title": "Peripheral Monocyte-Astrocyte-Neuronal Communication",
+  "pillar": "IV_Context_Neuroimmune_Epigenomics",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:40:06Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED",
+    "DATA_AVAILABILITY_STATUS": "LIVE_VERIFIED_SUPERSERIES_GSE262989",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_LIVE",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H29": "NOT_SUPPORTED",
+      "L-H30": "PROXY_ONLY"
+    },
+    "REPLICATION_STATUS": "V4_CROSS_SPECIES_IMMUNE"
+  },
+  "enter_genomics_methods": [
+    "cross_species_monocyte_48mod_concordance",
+    "W27_superseries_provenance"
+  ],
+  "mechanistic_ceiling": "Separate human and mouse monocyte experiments cannot establish direct intercellular astrocyte-monocyte causal mediation.",
+  "inputs": [
+    {
+      "accession": "GSE262982"
+    },
+    {
+      "accession": "GSE262983"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvO/091LvO_results.json",
+    "results/091L/091LvO/091LvO_human_vs_mouse_monocyte_48mod.csv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "superseries": "GSE262989",
+    "human_monocyte_gse262982_contrast": "Psilocybin vs LPS+MDMA",
+    "mouse_monocyte_gse262983_n_genes": 55332,
+    "mouse_monocyte_gse262983_cols": {
+      "stress_or_treat": 9,
+      "control": 3
+    },
+    "human_vs_mouse_monocyte_48mod_rho": 0.2306,
+    "human_vs_mouse_monocyte_48mod_p": 0.11484997542149933,
+    "H05_immune_comm_human_z": -2.877,
+    "H05_immune_comm_mouse_z": 2.9995,
+    "X06_microglial_inflamm_human_z": -0.7935,
+    "X06_microglial_inflamm_mouse_z": 1.2114
+  }
+}

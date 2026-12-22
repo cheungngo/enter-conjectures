@@ -1,0 +1,85 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104B",
+  "suite_version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "study_id": "104Bv0",
+  "timestamp_utc": "2026-12-21T15:22:43Z",
+  "status": "COMPLETED",
+  "locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "runtime": {
+    "python": "3.11.2",
+    "platform": "Linux-6.12.117+-x86_64-with-glibc2.36"
+  },
+  "inputs": [
+    "GSE19738",
+    "GSE46743",
+    "GSE157988",
+    "GSE275334",
+    "GSE38206",
+    "GSE39653",
+    "GSE98793",
+    "GSE76826",
+    "GSE30272",
+    "GSE30272_ModelMatrix",
+    "GSE53987",
+    "GSE54568",
+    "GSE68719",
+    "GSE46480",
+    "MitoCarta3.0",
+    "GTEx_v10_MedianTPM",
+    "HPA_Brain_GTEx",
+    "eQTL_Catalogue_R8_Meta",
+    "AnAge_Build15",
+    "Reactome_GMT",
+    "GSE144136",
+    "GSE144239",
+    "GSE92742_GSE70138"
+  ],
+  "outputs": [
+    {
+      "file": "104B_PUBLIC_DATASET_MANIFEST.csv",
+      "bytes": 11509,
+      "sha256": "928008ac8b6276f70b978857aa23206805476e9b78312b652e1678115a6dd213"
+    },
+    {
+      "file": "104B_DATASET_DEPENDENCY_GRAPH.graphml",
+      "bytes": 10981,
+      "sha256": "f02db384814e440ff754acd41bfaade4ce93e751da970e8c033f6e28f46ab861"
+    },
+    {
+      "file": "104B_DATASET_ACCESS_AUDIT.json",
+      "bytes": 243,
+      "sha256": "60604c4b344797781a590283fae9a4f9858600c23861b2e9f4f03da48eef109c"
+    },
+    {
+      "file": "104B_SAMPLE_OVERLAP_LEDGER.csv",
+      "bytes": 725,
+      "sha256": "f60abc7434864583c6c83c7643498dce6a457e4627681cdeecba63389c95105a"
+    },
+    {
+      "file": "104B_PHENOTYPE_AVAILABILITY.csv",
+      "bytes": 664,
+      "sha256": "0661040a8277f0c80abdbe83d5259be0b90edf97174d8f6d656d3ced6860bf82"
+    },
+    {
+      "file": "104B_GENE_COVERAGE_MATRIX.csv",
+      "bytes": 975,
+      "sha256": "a740ea7c3f46acecfc5a81f04728f322be1d41799dae78560232eae185702981"
+    },
+    {
+      "file": "104B_SHA256_INPUT_MANIFEST.json",
+      "bytes": 5823,
+      "sha256": "2acfc219988c6820836a1412764025de4395483e2b51b4e95079d3e865e34927"
+    }
+  ],
+  "notes": "Live public-data preflight, SHA-256 verification, and GPL HGNC mapping completed."
+}

@@ -1,0 +1,102 @@
+{
+  "084CvD": {
+    "study_id": "084CvD",
+    "status": "COMPLETED_WITH_TYPED_MISSINGNESS",
+    "verified_accessions": [
+      "GSE235326",
+      "GSE161529",
+      "GSE176078"
+    ],
+    "total_geo_samples": 262,
+    "design_ceiling": "Cross-sectional cellular-state comparison",
+    "grade": "B-"
+  },
+  "084CvE": {
+    "study_id": "084CvE",
+    "status": "COMPLETED",
+    "n_donors": 6,
+    "total_spots": 15611,
+    "donor_mean_rho": 0.1839372575974326,
+    "donor_ttest_p": 0.0016820779226135326,
+    "evidence_ceiling": "Exploratory donor-level evidence (n=6)",
+    "grade": "B+"
+  },
+  "084CvF": {
+    "study_id": "084CvF",
+    "status": "COMPLETED",
+    "n_tcga": 1082,
+    "n_metabric": 1980,
+    "total_n": 3062,
+    "n_concordant_subtype_modules": 24,
+    "n_concordant_os_modules": 19,
+    "grade": "A"
+  },
+  "084CvG": {
+    "study_id": "084CvG",
+    "status": "COMPLETED_WITH_MECHANISTIC_CEILING",
+    "n_tumors": 122,
+    "sirt5_mrna_protein_rho": 0.39865856545411504,
+    "sirt5_protein_basal_vs_luma_d": -0.10757199210752717,
+    "n_mito_acetyl_sites_tested": 240,
+    "n_mito_acetyl_sites_inverse": 149,
+    "grade": "A-"
+  },
+  "084CvH": {
+    "study_id": "084CvH",
+    "status": "COMPLETED",
+    "n_breast_lines_paired": 50,
+    "n_essential_genes_lt_neg05": 15,
+    "sirt5_mean_chronos": 0.0738918819101099,
+    "interpretation_ceiling": "Conditional dependency (hypothesis-generating, not proof of synthetic lethality)",
+    "grade": "A"
+  },
+  "084CvI": {
+    "study_id": "084CvI",
+    "status": "COMPLETED",
+    "n_gse25066_pcr_labeled": 488,
+    "oof_auroc_all": 0.7411648619874841,
+    "oof_auroc_er_pos": 0.6870588235294117,
+    "oof_auroc_er_neg": 0.697687471935339,
+    "grade": "A-"
+  },
+  "084CvJ": {
+    "study_id": "084CvJ",
+    "status": "COMPLETED",
+    "queried_utc": "2026-12-21T14:40:21Z",
+    "n_drugs_audited": 11,
+    "total_trials_identified": 270,
+    "top_cytopenia_drug": "TALAZOPARIB",
+    "top_neuropsych_drug": "BUPROPION",
+    "grade": "A"
+  },
+  "bot_misses": [
+    {
+      "study_id": "084CvD",
+      "bot_miss_token": "bot_MISS[PUBLIC_DOWNLOAD_NOT_AVAILABLE]",
+      "code": "PUBLIC_DOWNLOAD_NOT_AVAILABLE",
+      "context": "Raw_scRNA_H5AD_Matrices_GSE235326_GSE161529_GSE176078",
+      "detail": "Accession metadata verified live via NCBI GEO (167 + 69 + 26 samples); full multi-GB raw single-cell matrices exceed sandbox disk budget and are never synthesized."
+    },
+    {
+      "study_id": "084CvE",
+      "bot_miss_token": "bot_MISS[INSUFFICIENT_INDEPENDENT_DONORS]",
+      "code": "INSUFFICIENT_INDEPENDENT_DONORS",
+      "context": "Population_Subtype_Spatial_Inference",
+      "detail": "Wu 2021 Visium contains n=6 independent tumors (2 ER+, 4 TNBC); restricted to exploratory donor-level evidence per Section 2 correction #11."
+    },
+    {
+      "study_id": "084CvG",
+      "bot_miss_token": "bot_MISS[NO_DIRECT_METABOLITE_MEASUREMENT]",
+      "code": "NO_DIRECT_METABOLITE_MEASUREMENT",
+      "context": "Direct_SIRT5_Desuccinylase_Demalonylase_Activity",
+      "detail": "CPTAC-BRCA measures lysine acetylation (indirect molecular proxy), not direct lysine succinylation/malonylation or NAD+/NADH flux."
+    },
+    {
+      "study_id": "084CvI",
+      "bot_miss_token": "bot_MISS[NONIDENTIFIABLE_CONFOUNDED_DESIGN]",
+      "code": "NONIDENTIFIABLE_CONFOUNDED_DESIGN",
+      "context": "GSE296805_Reassignment_to_084CvP",
+      "detail": "Per Section 2 correction #4, GSE296805 (50 samples) represents PD-1 + radiation immune remodeling and is reassigned to 084CvP; GSE150997 (33 samples) metadata verified for palbociclib resistance."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "study_id": "091JvU",
+  "title": "Psychiatric Specificity and Dense-Locus Falsification",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:38:01Z",
+  "enter_genomics_methods": [
+    "dense_LD_MHC_exclusion_audit",
+    "non_plasticity_module_control"
+  ],
+  "mechanistic_ceiling": "Pleiotropic cross-disorder enrichment reflects shared psychiatric genetic architecture and does not imply disorder-specific psychedelic pharmacology.",
+  "inputs": [
+    {
+      "source": "091JvG_and_OpenTargets_v4_comparators"
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvU/091JvU_results.json",
+    "results/091J/091JvU/091JvU_specificity_and_pleiotropy.csv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "total_module_hit_gene_slots": 184,
+    "extended_mhc_dense_ld_hits": 0,
+    "survives_mhc_exclusion": true,
+    "familyA_median_OR": 3.56,
+    "familyB_median_OR": 1.474,
+    "familyD_median_OR": 1.433,
+    "p_familyA_gt_familyD": 0.00017989557967803413,
+    "p_familyAB_gt_familyD": 0.006151310836897771,
+    "n_pleiotropic_AB_genes_ge2_disorders": 26,
+    "pleiotropic_AB_genes_sample": {
+      "CACNA1C": [
+        "ANX",
+        "BIP",
+        "MDD",
+        "OCD",
+        "SCZ"
+      ],
+      "GRIA1": [
+        "ANX",
+        "MDD",
+        "SCZ"
+      ],
+      "GRIN2A": [
+        "ANX",
+        "BIP",
+        "MDD",
+        "OCD",
+        "SCZ"
+      ],
+      "NRGN": [
+        "ANX",
+        "BIP",
+        "MDD",
+        "OCD",
+        "SCZ"
+      ],
+      "PPP3CA": [
+        "MDD",
+        "SCZ"
+      ],
+      "CREB1": [
+        "ANX",
+        "BIP",
+        "SCZ"
+      ],
+      "PDE4B": [
+        "ANX",
+        "MDD",
+        "SCZ"
+      ],
+      "BDNF": [
+        "ANX",
+        "SCZ"
+      ],
+      "GPHN": [
+        "ANX",
+        "SCZ"
+      ],
+      "PCLO": [
+        "ANX",
+        "BIP",
+        "MDD",
+        "SCZ"
+      ],
+      "NCAM1": [
+        "ANX",
+        "MDD",
+        "OCD",
+        "SCZ"
+      ],
+      "NRXN1": [
+        "MDD",
+        "SCZ"
+      ]
+    },
+    "comparator_disorder_hits": {
+      "PTSD": 0,
+      "Anorexia_Nervosa": 393,
+      "Opioid_Dependence": 0
+    },
+    "claim_H41_status": "SUPPORTED_REPLICATED",
+    "claim_H42_status": "SUPPORTED_CONTEXT_SPECIFIC"
+  }
+}

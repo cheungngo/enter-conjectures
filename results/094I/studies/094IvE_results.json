@@ -1,0 +1,142 @@
+{
+  "study_id": "094IvE",
+  "title": "Neurocardiac PTSD-AF Axis: Brain-Heart Co-Expression & Shared Genetic Architecture",
+  "timestamp_utc": "2026-12-21T15:13:50Z",
+  "enable_stage2_heavy_archives": false,
+  "finngen_r12_af_head": {
+    "http_status": 200,
+    "content_length": 817745742,
+    "content_type": "application/octet-stream",
+    "ok": true,
+    "error": null
+  },
+  "summary_counts": {
+    "loci_profiled": 11,
+    "dual_brain_heart_expressed": 6,
+    "ot_af_genetic_nonzero": 0
+  },
+  "neurocardiac_loci": [
+    {
+      "gene_symbol": "CRHR1",
+      "brain_mean_tpm": 5.828710000000001,
+      "heart_mean_tpm": 0.0155391,
+      "blood_tpm": 0.0,
+      "dual_brain_heart_expressed": false,
+      "ot_ptsd_genetic": 0.0,
+      "ot_af_genetic": 0.0,
+      "ot_af_overall": 0.0
+    },
+    {
+      "gene_symbol": "BDNF",
+      "brain_mean_tpm": 1.103792525,
+      "heart_mean_tpm": 0.47929324999999995,
+      "blood_tpm": 0.00476276,
+      "dual_brain_heart_expressed": false,
+      "ot_ptsd_genetic": 0.0,
+      "ot_af_genetic": 0.0,
+      "ot_af_overall": 0.0
+    },
+    {
+      "gene_symbol": "IL6R",
+      "brain_mean_tpm": 2.692545,
+      "heart_mean_tpm": 4.747195,
+      "blood_tpm": 52.6906,
+      "dual_brain_heart_expressed": true,
+      "ot_ptsd_genetic": 0.0,
+      "ot_af_genetic": 0.0,
+      "ot_af_overall": 0.0
+    },
+    {
+      "gene_symbol": "ERBB2",
+      "brain_mean_tpm": 6.316235000000001,
+      "heart_mean_tpm": 29.776449999999997,
+      "blood_tpm": 1.24878,
+      "dual_brain_heart_expressed": true,
+      "ot_ptsd_genetic": 0.0,
+      "ot_af_genetic": 0.0,
+      "ot_af_overall": 0.0
+    },
+    {
+      "gene_symbol": "KCNJ5",
+      "brain_mean_tpm": 0.36988825000000003,
+      "heart_mean_tpm": 3.976495,
+      "blood_tpm": 0.013971700000000002,
+      "dual_brain_heart_expressed": false,
+      "ot_ptsd_genetic": 0.0,
+      "ot_af_genetic": 0.0,
+      "ot_af_overall": 0.0
+    },
+    {
+      "gene_symbol": "CACNA1C",
+      "brain_mean_tpm": 3.2517224999999996,
+      "heart_mean_tpm": 10.843900000000001,
+      "blood_tpm": 0.024933700000000003,
+      "dual_brain_heart_expressed": true,
+      "ot_ptsd_genetic": 0.0,
+      "ot_af_genetic": 0.0,
+      "ot_af_overall": 0.0
+    },
+    {
+      "gene_symbol": "SCN5A",
+      "brain_mean_tpm": 0.288054,
+      "heart_mean_tpm": 35.6193,
+      "blood_tpm": 0.10996500000000001,
+      "dual_brain_heart_expressed": false,
+      "ot_ptsd_genetic": 0.0,
+      "ot_af_genetic": 0.0,
+      "ot_af_overall": 0.0
+    },
+    {
+      "gene_symbol": "PITX2",
+      "brain_mean_tpm": 0.0,
+      "heart_mean_tpm": 0.02498185,
+      "blood_tpm": 0.0,
+      "dual_brain_heart_expressed": false,
+      "ot_ptsd_genetic": 0.0,
+      "ot_af_genetic": 0.0,
+      "ot_af_overall": 0.0
+    },
+    {
+      "gene_symbol": "ZFHX3",
+      "brain_mean_tpm": 1.4175840000000002,
+      "heart_mean_tpm": 2.426495,
+      "blood_tpm": 0.23840999999999998,
+      "dual_brain_heart_expressed": true,
+      "ot_ptsd_genetic": 0.0,
+      "ot_af_genetic": 0.0,
+      "ot_af_overall": 0.0
+    },
+    {
+      "gene_symbol": "RYR2",
+      "brain_mean_tpm": 5.8096000000000005,
+      "heart_mean_tpm": 79.03659999999999,
+      "blood_tpm": 0.042694800000000005,
+      "dual_brain_heart_expressed": true,
+      "ot_ptsd_genetic": 0.0,
+      "ot_af_genetic": 0.0,
+      "ot_af_overall": 0.0
+    },
+    {
+      "gene_symbol": "ATP2A2",
+      "brain_mean_tpm": 75.125825,
+      "heart_mean_tpm": 515.894,
+      "blood_tpm": 6.99679,
+      "dual_brain_heart_expressed": true,
+      "ot_ptsd_genetic": 0.0,
+      "ot_af_genetic": 0.0,
+      "ot_af_overall": 0.0
+    }
+  ],
+  "cacna1c_brain_heart_coloc_check": {
+    "locus": "CACNA1C",
+    "n_shared_sig_variants": 0,
+    "status": "NO_SHARED_BRAIN_HEART_SIG_EQTL_OVERLAP"
+  },
+  "stage2_full_mr_gwas": "bot_MISS[STAGE2_HEAVY_ARCHIVE_DEFERRED]",
+  "grade": {
+    "execution_grade": "S1_GOLD",
+    "evidence_grade": "B",
+    "composite": "S1_GOLD / B",
+    "rationale": "Live GTEx v8 Brain-Heart expression profiling (6/11 neurocardiac loci dual-expressed >=1 TPM) + Open Targets AF/PTSD genetics (0/11 AF genetic>0) + FinnGen R12 AF archive verified; full bivariate MR/GWAS-PW gated for Stage-2."
+  }
+}

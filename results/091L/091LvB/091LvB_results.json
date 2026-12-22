@@ -1,0 +1,66 @@
+{
+  "study_id": "091LvB",
+  "title": "Psilocybin-Ketamine Shared and Compound-Specific Response Decomposition",
+  "pillar": "I_Temporal_Plasticity",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:25:57Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED_PARTIAL_COLAB_STAGED",
+    "DATA_AVAILABILITY_STATUS": "GEO_LIVE_AND_ZENODO_COLAB_STAGED",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_LIVE",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H03": "bot_MISS",
+      "L-H04": "SUPPORTED_CONTEXT_SPECIFIC"
+    },
+    "REPLICATION_STATUS": "V2_CROSS_COMPOUND"
+  },
+  "enter_genomics_methods": [
+    "shared_vs_differential_decomposition",
+    "48_module_scoring",
+    "W30_shared_control_audit"
+  ],
+  "mechanistic_ceiling": "Nonsignificant compound differences do not establish pharmacological equivalence; direct psilocybin-ketamine snRNA covariance requires Zenodo 19666128 in Colab.",
+  "inputs": [
+    {
+      "accession": "GSE285605"
+    },
+    {
+      "accession": "GSE326966"
+    },
+    {
+      "accession": "GSE235175"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvB/091LvB_results.json",
+    "results/091L/091LvB/091LvB_compound_shared_vs_differential_48mod.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "field": "Liao_Psilocybin_vs_Ketamine_snRNA",
+      "sentinel": "bot_MISS[MULTI_GB_ARCHIVE_STAGED_IN_COLAB]",
+      "reason": "Direct psilocybin vs ketamine shared-control covariance on 322,232 nuclei (Zenodo 19666128) staged in Colab /tmp/091l_heavy."
+    }
+  ],
+  "summary": {
+    "n_48_modules_scored": 48,
+    "gse285605_psi_contrast": "Psi-Light vs PBS-Light",
+    "gse326966_lsd_contrast": "LSD 10uM vs Ct",
+    "psi_vs_lsd_48mod_spearman_rho": -0.38,
+    "psi_vs_lsd_48mod_p": 0.007719479967867097,
+    "n_non_stress_modules_abs_diff_gt2": 20,
+    "gse235175_groups": {
+      "vehicle, vehicle": 4,
+      "vehicle, psilocybin 1mg/kg": 4,
+      "ketanserin 1mg/kg, vehicle": 4,
+      "vehicle, psilocybin 3mg/kg": 4,
+      "ketanserin 3mg/kg, vehicle": 4,
+      "ketanserin 1mg/kg, psilocybin 1mg/kg": 4,
+      "ketanserin 3mg/kg, psilocybin 3mg/kg": 4
+    },
+    "shared_control_covariance_audit_W30": "EXPLICIT_COVARIANCE_REQUIRED_FOR_SHARED_VEH"
+  }
+}

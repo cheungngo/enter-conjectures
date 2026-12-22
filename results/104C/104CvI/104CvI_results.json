@@ -1,0 +1,65 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvI",
+  "title": "Glial Proteostasis, ER-Calcium & Mitochondrial Maintenance Crosswalk (GSE254205, GSE30272)",
+  "track": "Track III \u2014 Single-Nucleus, Spatial & Glial",
+  "timestamp_utc": "2026-12-21T17:13:32.024857+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M1",
+  "evidence_grade": "B",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_core.adjust_pvalues",
+    "oxphos_partial_correlation"
+  ],
+  "datasets": [
+    {
+      "title": "APOE4/4 is linked to damaging lipid droplets in Alzheimer's microglia",
+      "platform": "GPL24676",
+      "gse": "GSE254205",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254205/matrix/GSE254205-GPL18573_series_matrix.txt.gz",
+      "sha256": "d216e2b2fc39b5124186339f2fda4b8a13888f67bec369a8c891cef53fb0bd33",
+      "n_samples": 17,
+      "n_genes_mapped": 0
+    },
+    {
+      "title": "Temporal Dynamics and Genetic Control of Transcription in the Human Prefrontal Cortex",
+      "platform": "GPL4611",
+      "gse": "GSE30272",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE30nnn/GSE30272/matrix/GSE30272_series_matrix.txt.gz",
+      "sha256": "331752a6f97e2a3a70ca7a960132b5aa91e5f6de75f25a915855021c152cb824",
+      "n_samples": 269,
+      "n_genes_mapped": 171
+    }
+  ],
+  "primary_results": {
+    "microglial_lipid_GSE254205": {
+      "n_samples_metadata": 17
+    },
+    "cortical_lifespan_OXPHOS_adj_GSE30272": {}
+  },
+  "secondary_results": {},
+  "limitations": [
+    "GSE254205 reflects APOE4 microglial lipid-droplet biology rather than direct RNA cleavage; partial correlations adjust for OXPHOS."
+  ],
+  "bot_miss_sentinels": []
+}

@@ -1,0 +1,46 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvU",
+  "title": "Chromatin-Transcription Concordance Across Antidepressant Classes",
+  "status": "COMPLETED_METADATA_AUDIT",
+  "timestamp_utc": "2026-12-21T17:44:33Z",
+  "summary": {
+    "gse193040_fluoxetine_chromatin_n": 106,
+    "gse197622_fluoxetine_scrna_n": 108,
+    "gse161626_doi_chromatin_rna_n": 84,
+    "fluoxetine_triad_flagged_non_independent": true
+  },
+  "claims": [
+    {
+      "claim_id": "K41",
+      "study": "091KvU",
+      "final_classification": "bot_MISS",
+      "evidence_note": "Fluoxetine chromatin (GSE193040 n=106) + scRNA (GSE197622 n=108) + DOI (GSE161626 n=84) audited live; peak-to-RNA concordance requires Colab /tmp bedGraph staging."
+    },
+    {
+      "claim_id": "K42",
+      "study": "091KvU",
+      "final_classification": "bot_MISS",
+      "evidence_note": "Matched genomic-window chromatin controls deferred to Colab /tmp alongside peak archives; fluoxetine triad flagged non-independent."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvU",
+      "field": "chromatin_peak_matrices",
+      "sentinel": "bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET]",
+      "reason": "Multi-GB chromatin peak/bedGraph archives (GSE193040, GSE161626, GSE281878) staged in Colab /tmp; multi-assay provenance & same-programme non-independence audited live."
+    }
+  ],
+  "provenance": {
+    "gse193040_soft_sha256": "ce80ac8936b902b26e7462c4d6af8158dc9b42d4fa8af8f0269a8e5a77c1a093"
+  },
+  "outputs": [
+    "091KvU/091KvU_cross_drug_chromatin_audit.csv",
+    "091KvU/091KvU_results.json"
+  ]
+}

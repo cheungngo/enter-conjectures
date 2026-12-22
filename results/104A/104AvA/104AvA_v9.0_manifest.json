@@ -1,0 +1,202 @@
+{
+  "schema": "ENTER-MANIFEST/4.4",
+  "arm_id": "104AvA",
+  "arm_version": "v9.0",
+  "enter_sis_version": "4.4",
+  "enter_genomics_version": "0.10.0",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "timestamp_utc": "2026-12-21T14:28:07.986058+00:00",
+  "input_sha256": {
+    "104AvA_v8_maca_35gene_17trait_simes_meff.csv": "554d50f7fa427a579a194efdc33afaa8b54299b8410e99996159e546eaaf2eba",
+    "104AvA_v8_bryois_harmonized_SMR_HEIDI_CisIVW_coloc_enter.csv": "e4d9a0da2cd58d47965f575bde8e85170b7b9c2d30e31127c41706c4daab000f",
+    "104AvA_v8_local_adams_TWAS_maca.csv": "c4f04b2a05dff39fe8a3325ae5e0b3dacc18e0232f57f311d355f338a9b36937",
+    "104AvA_v8_symptom_polarity_heterogeneity.csv": "d308660c2367dd77f024d730dfd9a8f4398778f1f6f2fef1ead9d52bceb1c135",
+    "104AvA_v8_FAAH_rs324420_C385A_17trait.csv": "dfee44d1c55b48ea8e150b6da60208e13cc5f643ac3fd3c8105e0c5ef5f09020",
+    "104AvA_v8_FAAH_domain_stouffer_meta.csv": "c425b66ccd5e45a504ab8f213be31672b686b80ca2a6a28150965fa41e0eaf7b",
+    "104AvA_v8_wakefield_abf_credible_sets.csv": "7fb08f6d79b62236fd333f788a0a39aa16b5a6086d8e138b3ea2d153ad0990c6",
+    "104AvA_v8_enter_M3_domain_cone_audit.csv": "7b25e1f00db96b9f9be38ca9b8dc31d115dcc2f4406589ec98eeeaea08a388c6",
+    "104AvA_v8_enter_M6_lifted_coverage.csv": "ab6de5f57ff04a7a6f31a14d5ea71c0c82e915e6b25029d9901a9512f8805f48",
+    "104AvA_v8_domain_tier_meta_enrichment.csv": "573c426af5ec07aebc1241b81a79fcbd128845151e97d2a489d9660d700d6e3b",
+    "104AvA_v8_082A_106A_filtered_bridge.csv": "b02959729628eb5c01e7a72178b958bb26da20499bee45c602eba0ad88da7f26",
+    "104AvA_v8_synapse_ledger_export.json": "63b2d4caa8db3d569653c95f1710e31f6875a4dd0c511b01d53892bcc63439e7"
+  },
+  "output_sha256": {
+    "104AvA_v9_ensembl_M6_lifted_coverage.csv": "a628b5b0e559342219995707290fcaa6aac19ec4dfab94424893d3edd749fc83",
+    "104AvA_v9_bryois_SMR_multiprior_coloc_fourgate.csv": "2e749e380c53b82425abb5b20a28bbc1f8fb50f8e7bd2fabc33c95cbfea5f686",
+    "104AvA_v9_adams_TWAS_reverified.csv": "bcee8e72a0e5f53fcb950cbf98cb74ddd3cc24b2b9881891994be1cae654f0f9",
+    "104AvA_v9_M3_top_polarity_flips.csv": "997540378a10f3e8cf7e5491fdabb271cb235ff1d851c9ed0727647985f1cc1a",
+    "104AvA_v9_FAAH_C385A_domain_meta.csv": "dd4f4130868a80c1d4d9dd02c466140e92f2e13e07e976e7e3971d3f0b63c857",
+    "104AvA_v9_summary.json": "c4811f623b8f7d28562de2a75b330c5635c0be009ad472c2478a27e88223da19",
+    "104AvA_v9.0_execution_witness.json": "2a913fc6b90cf30c82f52f2d95284cafa7fb0335b212c0ded87f2e27f6009546"
+  },
+  "parameters": {
+    "coloc_p12_grid": [
+      1e-06,
+      1e-05,
+      5e-05
+    ],
+    "heidi_p_floor": 0.05,
+    "f_stat_floor": 10.0,
+    "h4_threshold": 0.8,
+    "fdr_alpha": 0.05
+  },
+  "summary_metrics": {
+    "arm_id": "104AvA",
+    "arm_version": "v9.0",
+    "enter_sis_target": "4.4",
+    "bar_increment": 0,
+    "public_data_only": true,
+    "n_genes_total": 35,
+    "n_ensembl_grch38_verified": 35,
+    "ensembl_api_status": "OK",
+    "n_chrx_typed_not_covered": 1,
+    "chrx_genes": [
+      "SYN1"
+    ],
+    "n_simes_rows": 578,
+    "n_simes_fdr05": 24,
+    "n_smr_pairs": 1020,
+    "n_smr_p05": 19,
+    "n_smr_four_gate_pass": 0,
+    "n_smr_prior_sensitive_080": 2,
+    "n_twas_rows": 299,
+    "n_twas_fdr05": 1,
+    "n_m3_cone_pairs": 1639,
+    "n_m3_cone_discordant": 1094,
+    "n_m3_polarity_flips": 1094,
+    "faah_c385a_traits_found": 17,
+    "faah_c385a_min_p": 0.07021,
+    "faah_top_domain": {
+      "domain": "Cognitive_Affective",
+      "k_traits": 4,
+      "mean_Z_FAAH_LoF": -0.871,
+      "Stouffer_Z_FAAH_LoF": -1.743,
+      "p_two_sided": 0.0814209914596795,
+      "n_protective_neg": 4,
+      "Cochran_Q": 1.36,
+      "I2_pct": 0.0,
+      "FDR_domain": 0.6120087736466873
+    },
+    "top_smr_hits": [
+      {
+        "trait": "SCZ_PGC3",
+        "gene": "SYN2",
+        "celltype": "Astrocytes",
+        "b_SMR": 0.0964,
+        "p_SMR": 0.0015114089604399,
+        "p_HEIDI": 0.1866874423603995,
+        "PP_H4_p12_1e6": 0.1377,
+        "PP_H4_p12_1e5": 0.6149,
+        "PP_H4_p12_5e5": 0.8887,
+        "four_gate_pass": false
+      },
+      {
+        "trait": "Anxiety_Strom2026",
+        "gene": "BCHE",
+        "celltype": "Oligodendrocytes",
+        "b_SMR": 0.0245,
+        "p_SMR": 0.0030215004743922,
+        "p_HEIDI": 0.6203037315142337,
+        "PP_H4_p12_1e6": 0.1052,
+        "PP_H4_p12_1e5": 0.5405,
+        "PP_H4_p12_5e5": 0.8547,
+        "four_gate_pass": false
+      },
+      {
+        "trait": "SCZ_PGC3",
+        "gene": "CREB1",
+        "celltype": "Oligodendrocytes",
+        "b_SMR": 0.1329,
+        "p_SMR": 0.0096196890445205,
+        "p_HEIDI": 0.7900625688481447,
+        "PP_H4_p12_1e6": 0.043,
+        "PP_H4_p12_1e5": 0.3101,
+        "PP_H4_p12_5e5": 0.6921,
+        "four_gate_pass": false
+      },
+      {
+        "trait": "SCZ_PGC3",
+        "gene": "BCHE",
+        "celltype": "Oligodendrocytes",
+        "b_SMR": 0.0265,
+        "p_SMR": 0.0131108799270584,
+        "p_HEIDI": 0.8290556035637966,
+        "PP_H4_p12_1e6": 0.0121,
+        "PP_H4_p12_1e5": 0.109,
+        "PP_H4_p12_5e5": 0.3795,
+        "four_gate_pass": false
+      },
+      {
+        "trait": "eoMDD_Nordic2025",
+        "gene": "SOD2",
+        "celltype": "Excitatory",
+        "b_SMR": 0.3543,
+        "p_SMR": 0.0131522802521384,
+        "p_HEIDI": 0.3948399433352009,
+        "PP_H4_p12_1e6": 0.0036,
+        "PP_H4_p12_1e5": 0.0346,
+        "PP_H4_p12_5e5": 0.152,
+        "four_gate_pass": false
+      }
+    ],
+    "top_twas_hits": [
+      {
+        "symptom_twas": "twas_MDD4a_sleepProb",
+        "gene": "ACHE",
+        "tier": "Tier4_Cholinergic_Gut5HT",
+        "TWAS_Z": 3.879,
+        "TWAS_p": 0.0001047004437338,
+        "FDR_TWAS_recalc": 0.0313054326764062,
+        "top_tissue": "Brain_Amygdala_spredixcan"
+      },
+      {
+        "symptom_twas": "twas_MDD3a_weightLoss",
+        "gene": "AKT1",
+        "tier": "Tier2_HPA_Synaptic",
+        "TWAS_Z": 3.222,
+        "TWAS_p": 0.0012710635124637,
+        "FDR_TWAS_recalc": 0.19002399511332316,
+        "top_tissue": "Brain_Caudate_basal_ganglia_"
+      },
+      {
+        "symptom_twas": "twas_MDD6_fatigue",
+        "gene": "MGLL",
+        "tier": "Tier1_eCB_PPAR",
+        "TWAS_Z": -2.932,
+        "TWAS_p": 0.0033710081398394,
+        "FDR_TWAS_recalc": 0.3359771446039935,
+        "top_tissue": "Brain_Nucleus_accumbens_basa"
+      },
+      {
+        "symptom_twas": "twas_MDD5b_psychomotorSlow",
+        "gene": "DLG4",
+        "tier": "Tier2_HPA_Synaptic",
+        "TWAS_Z": -2.718,
+        "TWAS_p": 0.0065705356452782,
+        "FDR_TWAS_recalc": 0.41527239178071323,
+        "top_tissue": "Brain_Caudate_basal_ganglia_"
+      },
+      {
+        "symptom_twas": "twas_MDD5b_psychomotorSlow",
+        "gene": "TPH1",
+        "tier": "Tier4_Cholinergic_Gut5HT",
+        "TWAS_Z": 2.7,
+        "TWAS_p": 0.0069443543776039,
+        "FDR_TWAS_recalc": 0.41527239178071323,
+        "top_tissue": "Brain_Amygdala_spredixcan"
+      }
+    ],
+    "top_simes_hit": {
+      "trait": "SCZ_PGC3",
+      "gene": "RELA",
+      "tier": "Tier2_HPA_Synaptic",
+      "lead_rsid": "rs11227250",
+      "lead_p": 2.635e-08,
+      "meff_p": 1.0599336952616148e-06,
+      "FDR_meff": 3.60377456388949e-05
+    },
+    "v8_ledger_h2_promoted": 0,
+    "grade": "S1/A+"
+  }
+}

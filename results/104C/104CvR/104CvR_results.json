@@ -1,0 +1,192 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvR",
+  "title": "Objective Psychomotor Performance & Motivational Bioenergetics (GSE135524)",
+  "track": "Track VII \u2014 Direct Phenotypes",
+  "timestamp_utc": "2026-12-21T17:08:32.282868+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M1",
+  "evidence_grade": "B",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_core.adjust_pvalues",
+    "cv5_ridge_competing_models"
+  ],
+  "datasets": [
+    {
+      "title": "Gene expression and pathway enrichment associated with psychomotor slowing in patients with depression",
+      "platform": "GPL10558",
+      "gse": "GSE135524",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE135nnn/GSE135524/matrix/GSE135524_series_matrix.txt.gz",
+      "sha256": "5d9ddd71a3fe252738401a8aac991930b6da8fefb6763182b757d723861f929b",
+      "n_samples": 88,
+      "n_genes_mapped": 20757
+    }
+  ],
+  "primary_results": {
+    "n_samples": 88,
+    "n_genes_mapped": 20757,
+    "psychomotor_column_detected": "hamd score excluding item 8",
+    "continuous_correlations": {
+      "M01_MitoTransl": {
+        "spearman_rho": 0.10566641085811967,
+        "p": 0.3271788106802518,
+        "n": 88
+      },
+      "Core4_MitoTransl": {
+        "spearman_rho": 0.12358603104136857,
+        "p": 0.25131250970042124,
+        "n": 88
+      },
+      "M02_CytoRibosome": {
+        "spearman_rho": 0.1207780628762228,
+        "p": 0.2623271044023989,
+        "n": 88
+      },
+      "M03_OXPHOS": {
+        "spearman_rho": 0.07554054420303835,
+        "p": 0.4842388021378553,
+        "n": 88
+      },
+      "M06_Inflammation": {
+        "spearman_rho": 0.15935440785795732,
+        "p": 0.13807518548339479,
+        "n": 88
+      },
+      "M07_Glucocorticoid": {
+        "spearman_rho": 0.2547013142605728,
+        "p": 0.01663007753655571,
+        "n": 88
+      },
+      "M08_ISR": {
+        "spearman_rho": 0.07128873120849585,
+        "p": 0.509237044253414,
+        "n": 88
+      },
+      "M09_NAD_Salvage": {
+        "spearman_rho": 0.006661173691449912,
+        "p": 0.950885709958829,
+        "n": 88
+      },
+      "FRS_2_0a": {
+        "spearman_rho": -0.16427056663289707,
+        "p": 0.12617258969721784,
+        "n": 88
+      },
+      "FRS_2_0b": {
+        "spearman_rho": -0.2600249384474896,
+        "p": 0.014420445269862268,
+        "n": 88
+      }
+    },
+    "competing_models_cv5": {
+      "R1_Inflammation": {
+        "cv5_r2_mean": -0.0335949830388292,
+        "cv5_r2_sd": 0.06459198968276955,
+        "n": 88
+      },
+      "R2_MitoTransl": {
+        "cv5_r2_mean": -0.06309802168591547,
+        "cv5_r2_sd": 0.03441850945332661,
+        "n": 88
+      },
+      "R3_OXPHOS_NAD": {
+        "cv5_r2_mean": -0.06866663177701171,
+        "cv5_r2_sd": 0.042440407288628676,
+        "n": 88
+      },
+      "R4_Glucocorticoid_ISR": {
+        "cv5_r2_mean": 0.004286261090887455,
+        "cv5_r2_sd": 0.05824577990576615,
+        "n": 88
+      },
+      "R5_Combined": {
+        "cv5_r2_mean": -0.045678678257765705,
+        "cv5_r2_sd": 0.14199279076048266,
+        "n": 88
+      }
+    },
+    "group_contrasts": {
+      "M01_MitoTransl": {
+        "g": 0.21247706336791086,
+        "se": 0.21402142057003234,
+        "t": 0.9872930615022263,
+        "p": 0.326847821563358,
+        "n1": 46,
+        "n0": 42
+      },
+      "Core4_MitoTransl": {
+        "g": 0.2012940718015309,
+        "se": 0.21395999055606657,
+        "t": 0.9388387681356429,
+        "p": 0.3508197917097756,
+        "n1": 46,
+        "n0": 42
+      },
+      "M02_CytoRibosome": {
+        "g": 0.24370978852869546,
+        "se": 0.21421046373334768,
+        "t": 1.130177192156467,
+        "p": 0.26232512811119507,
+        "n1": 46,
+        "n0": 42
+      },
+      "M06_Inflammation": {
+        "g": 0.20042510979928743,
+        "se": 0.21395535552311526,
+        "t": 0.9325466270643663,
+        "p": 0.3541455935412172,
+        "n1": 46,
+        "n0": 42
+      },
+      "M07_Glucocorticoid": {
+        "g": 0.43391356837998524,
+        "se": 0.21591302083749253,
+        "t": 2.07330261129095,
+        "p": 0.04119947151853019,
+        "n1": 46,
+        "n0": 42
+      },
+      "FRS_2_0a": {
+        "g": -0.1390956992915242,
+        "se": 0.21367869305762416,
+        "t": -0.6498673455923303,
+        "p": 0.5177128618029211,
+        "n1": 46,
+        "n0": 42
+      },
+      "FRS_2_0b": {
+        "g": -0.4724364098017416,
+        "se": 0.21637193499095236,
+        "t": -2.2529809563214154,
+        "p": 0.02683173606998015,
+        "n1": 46,
+        "n0": 42
+      }
+    }
+  },
+  "secondary_results": {},
+  "limitations": [
+    "Psychomotor speed and avolition/anhedonia are distinct clinical constructs; blood expression is an indirect peripheral proxy."
+  ],
+  "bot_miss_sentinels": []
+}

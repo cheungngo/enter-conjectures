@@ -1,0 +1,207 @@
+{
+  "study_id": "091JvP",
+  "title": "Human iPSC-Derived Cortical Neuron Replication",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:36:18Z",
+  "enter_genomics_methods": [
+    "enter_core.adjust_pvalues",
+    "leave_one_cell_line_out_sensitivity"
+  ],
+  "mechanistic_ceiling": "HUMAN_IPSC_NEURON_RESPONSE != HUMAN_IN_VIVO_CORTICAL_RESPONSE != CLINICAL_THERAPEUTIC_RESPONSE.",
+  "inputs": [
+    {
+      "dataset": "Schmidt_et_al_2025_featureCounts",
+      "n_psi": 8,
+      "n_ctrl": 8
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvP/091JvP_results.json",
+    "results/091J/091JvP/091JvP_human_ipsc_24module_scores.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study": "091JvP",
+      "resource": "Human_in_vivo_cortical_post_psychedelic_RNA",
+      "sentinel": "bot_MISS[HUMAN_IN_VIVO_CORTICAL_POST_EXPOSURE_RNA]",
+      "reason": "HUMAN_IPSC_NEURON_RESPONSE != HUMAN_IN_VIVO_CORTICAL_RESPONSE != CLINICAL_THERAPEUTIC_RESPONSE."
+    }
+  ],
+  "summary": {
+    "dataset": "Schmidt_et_al_2025_eLife_104006_Dryad_xsj3tx9w3",
+    "n_psi_samples": 8,
+    "n_ctrl_samples": 8,
+    "n_cell_lines": 2,
+    "cell_lines": [
+      "68_3",
+      "69_2"
+    ],
+    "n_genes_tested": 19269,
+    "n_genes_fdr05": 0,
+    "n_modules_fdr05": 3,
+    "leave_one_cell_line_out": [
+      {
+        "dropped_cell_line": "68_3",
+        "n_psi": 6,
+        "n_ctrl": 3,
+        "spearman_rho_vs_full": 0.8461,
+        "p_value": 1.9065745320201353e-07
+      },
+      {
+        "dropped_cell_line": "69_2",
+        "n_psi": 2,
+        "n_ctrl": 5,
+        "spearman_rho_vs_full": 0.6322,
+        "p_value": 0.0009191401974675445
+      }
+    ],
+    "human_ipsc_vs_rodent_concordance": [
+      {
+        "rodent_cohort": "GSE179379_LSD_rat_mPFC",
+        "n_modules": 24,
+        "spearman_rho": -0.3948,
+        "p_value": 0.05624113516523863
+      },
+      {
+        "rodent_cohort": "GSE235175_PSI_rat_PFC",
+        "n_modules": 24,
+        "spearman_rho": 0.7104,
+        "p_value": 0.00010030305766051828
+      },
+      {
+        "rodent_cohort": "GSE284065_PSI_rat_mPFC",
+        "n_modules": 24,
+        "spearman_rho": 0.3696,
+        "p_value": 0.07550604515168588
+      },
+      {
+        "rodent_cohort": "GSE285605_PSI_Dark_mouse_VC",
+        "n_modules": 24,
+        "spearman_rho": 0.2887,
+        "p_value": 0.17126415242206866
+      },
+      {
+        "rodent_cohort": "GSE286904_DOI_mouse_ribo",
+        "n_modules": 24,
+        "spearman_rho": 0.3991,
+        "p_value": 0.05334496241225273
+      },
+      {
+        "rodent_cohort": "GSE286904_PSI_mouse_ribo",
+        "n_modules": 24,
+        "spearman_rho": 0.2139,
+        "p_value": 0.3155271306915456
+      },
+      {
+        "rodent_cohort": "GSE287518_DMT_rat_endothelial",
+        "n_modules": 24,
+        "spearman_rho": -0.2087,
+        "p_value": 0.3277534837670476
+      },
+      {
+        "rodent_cohort": "GSE326966_LSD_mouse_cortical",
+        "n_modules": 24,
+        "spearman_rho": 0.1226,
+        "p_value": 0.5681672657020507
+      }
+    ],
+    "candidate_15_ipsc": [
+      {
+        "gene": "RHOA",
+        "log2FC": 0.1209,
+        "pvalue": 0.2581448510335204,
+        "padj": 0.4366976064018227
+      },
+      {
+        "gene": "RHOB",
+        "log2FC": 0.3246,
+        "pvalue": 0.12606377275690014,
+        "padj": 0.3032175732013516
+      },
+      {
+        "gene": "ERBB4",
+        "log2FC": 0.2458,
+        "pvalue": 0.6747818948331965,
+        "padj": 0.7879251169934137
+      },
+      {
+        "gene": "PLEKHG3",
+        "log2FC": 0.2236,
+        "pvalue": 0.5377678390479288,
+        "padj": 0.6796254011028098
+      },
+      {
+        "gene": "LDB2",
+        "log2FC": -0.2859,
+        "pvalue": 0.1547546294920757,
+        "padj": 0.3322528591669386
+      },
+      {
+        "gene": "SPATA13",
+        "log2FC": -0.4283,
+        "pvalue": 0.02880494917742927,
+        "padj": 0.2300455742551724
+      },
+      {
+        "gene": "TNR",
+        "log2FC": -1.2339,
+        "pvalue": 0.08758516800365573,
+        "padj": 0.2654433035297367
+      },
+      {
+        "gene": "TENM2",
+        "log2FC": 0.2715,
+        "pvalue": 0.22842687018538546,
+        "padj": 0.4063628575211474
+      },
+      {
+        "gene": "NEXN",
+        "log2FC": -0.213,
+        "pvalue": 0.22647313798299468,
+        "padj": 0.40500704932415843
+      },
+      {
+        "gene": "CCDC25",
+        "log2FC": -0.3195,
+        "pvalue": 0.029748214784234138,
+        "padj": 0.23095572356750238
+      },
+      {
+        "gene": "KCNQ2",
+        "log2FC": 1.0036,
+        "pvalue": 0.07260650922598531,
+        "padj": 0.2522419413044052
+      },
+      {
+        "gene": "CYP1A1",
+        "log2FC": -0.2345,
+        "pvalue": 0.22795289565314683,
+        "padj": 0.40604741291571433
+      },
+      {
+        "gene": "GCH1",
+        "log2FC": -0.5821,
+        "pvalue": 0.1968911641534909,
+        "padj": 0.37515038485846103
+      },
+      {
+        "gene": "GIGYF1",
+        "log2FC": 0.2688,
+        "pvalue": 0.37887287505987244,
+        "padj": 0.5487036023696867
+      },
+      {
+        "gene": "CD40",
+        "log2FC": -0.2897,
+        "pvalue": 0.13246007366248694,
+        "padj": 0.309303806268633
+      }
+    ],
+    "claim_H31_status": "SUPPORTED_HUMAN_IN_VITRO",
+    "claim_H32_status": "UNDERPOWERED"
+  }
+}

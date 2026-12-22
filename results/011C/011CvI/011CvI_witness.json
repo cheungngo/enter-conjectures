@@ -1,0 +1,53 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011C",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011CvI",
+  "title": "OpenFDA FAERS Age-Stratified Element-Wise Pharmacovigilance Audit",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-21T16:04:32.274776+00:00",
+  "python_version": "3.11.2",
+  "governance_flags": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "MANDATORY_LOGIN_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "PRIMARY_FDR": 0.05,
+    "BOOTSTRAP_ITERATIONS": 2000,
+    "PERMUTATION_ITERATIONS": 10000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false,
+    "SHA256_MANIFEST": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "OpenFDA_FAERS_Live_API"
+  ],
+  "enter_genomics_algorithms": [
+    "cgr_enter"
+  ],
+  "metrics": {
+    "n_drugs_audited": 6,
+    "total_faers_reports_across_drugs": 118062,
+    "total_pediatric_0_17_reports": 4533,
+    "mean_true_element_ps_rate": 0.5283333333333333,
+    "interpretation_boundary": "Spontaneous FAERS disproportionality does not measure incidence, causal risk, or clinical contraindication."
+  },
+  "bot_misses": [
+    {
+      "study": "011CvI",
+      "sentinel": "bot_MISS[DENOMINATOR_EXPOSURE_UNAVAILABLE]",
+      "note": "FAERS lacks prescribed-patient exposure denominators"
+    }
+  ],
+  "outputs": [
+    "011CvI/011CvI_faers_age_stratified_element_audit.csv"
+  ]
+}

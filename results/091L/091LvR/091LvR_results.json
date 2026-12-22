@@ -1,0 +1,48 @@
+{
+  "study_id": "091LvR",
+  "title": "DNA Repair, Genome Maintenance and Subtelomeric Expression",
+  "pillar": "V_Ageing_Genetics_Evolution",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:40:50Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED",
+    "DATA_AVAILABILITY_STATUS": "LIVE_VERIFIED_HG38",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_CHR_AWARE_PERMUTATION",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H35": "NOT_SUPPORTED",
+      "L-H36": "SUPPORTED_CONTEXT_SPECIFIC"
+    },
+    "REPLICATION_STATUS": "V1_EXPLORATORY_HUMAN_IPSC"
+  },
+  "enter_genomics_methods": [
+    "UCSC_hg38_subtelomeric_distance_bands",
+    "chromosome_aware_2000_permutation"
+  ],
+  "mechanistic_ceiling": "No direct claim of DNA repair activity, damage reduction, telomere extension, or TPE-OLD causality.",
+  "inputs": [
+    {
+      "accession": "UCSC_hg38_chrom_sizes"
+    },
+    {
+      "accession": "Schmidt_et_al_2025_GitHub"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvR/091LvR_results.json",
+    "results/091L/091LvR/091LvR_subtelomeric_bands_hg38.csv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_hg38_chromosomes": 24,
+    "n_genes_mapped_hg38": 19115,
+    "G05_DNA_repair_ipsc_z": -0.5622,
+    "G05_DNA_repair_ipsc_q": 0.8452802116656024,
+    "G06_Telomere_ipsc_z": 1.0,
+    "G06_Telomere_ipsc_q": 0.5947100991805279,
+    "subtelomeric_lt5Mb_minus_internal_abs_lfc": 0.08093,
+    "chr_aware_perm_2000_empirical_p": 0.0004997501249375312
+  }
+}

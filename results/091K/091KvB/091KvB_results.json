@@ -1,0 +1,64 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvB",
+  "title": "Human Clinical Ketamine and ECT Longitudinal Blood Transcriptomics",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:38:09Z",
+  "summary": {
+    "gse234669_n_libraries": 35,
+    "gse234669_n_unique_subjects": 35,
+    "gse234669_treatment_groups": {
+      "tau": 12,
+      "ect": 9,
+      "ketamine": 8,
+      "other": 6
+    },
+    "gse234669_n_genes_parsed": 58739,
+    "gse234669_modules_fdr05": 0,
+    "gse234669_cr2_oxphos": {
+      "beta": "bot_MISS[INSUFFICIENT_LONGITUDINAL_PAIRS]",
+      "p_value": "bot_MISS[INSUFFICIENT_LONGITUDINAL_PAIRS]"
+    },
+    "gse341751_n_libraries": 320,
+    "gse341751_n_unique_subjects_soft": 320,
+    "compartment_quarantine": "PERIPHERAL_BLOOD_NOT_CORTICAL_PLASTICITY"
+  },
+  "claims": [
+    {
+      "claim_id": "K03",
+      "study": "091KvB",
+      "final_classification": "NOT_SUPPORTED",
+      "evidence_note": "GSE234669 PBMC (n=35 libraries, 35 subjects, 58739 genes): 0/36 modules BH-FDR<0.05; CR2 OXPHOS p=bot_MISS[INSUFFICIENT_LONGITUDINAL_PAIRS]."
+    },
+    {
+      "claim_id": "K04",
+      "study": "091KvB",
+      "final_classification": "bot_MISS",
+      "evidence_note": "GSE341751 audited (320 libraries, 320 subject tokens); NDA-gated clinical labels excluded."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvB",
+      "field": "GSE341751_clinical_response",
+      "sentinel": "bot_MISS[PUBLIC_CLINICAL_RESPONSE_LABELS]",
+      "reason": "Additional clinical response metadata for GSE341751 resides in NIMH Data Archive (controlled access) and is excluded under PUBLIC_DATA_ONLY=true."
+    },
+    {
+      "study_id": "091KvB",
+      "field": "cross_blood_cohort_replication",
+      "sentinel": "bot_MISS[SUBJECT_LEVEL_CLINICAL_OUTCOME]",
+      "reason": "GSE341751 processed matrix + subject clinical outcomes require Colab staging / NDA exclusion; cross-cohort replication held at bot_MISS."
+    }
+  ],
+  "provenance": {
+    "gse234669_raw_sha256": "2d335dbd698e4a53985288ada6b2e280c15af12dca35743d0e56c5105d0b3ebc"
+  },
+  "outputs": [
+    "091KvB/091KvB_results.json"
+  ]
+}

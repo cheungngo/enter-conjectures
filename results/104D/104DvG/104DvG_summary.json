@@ -1,0 +1,67 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvG",
+  "title": "Within-Person Peripheral-Muscular Molecular Discordance (GSE245661 + GSE251872)",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:02:40Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE245661",
+    "GSE251872"
+  ],
+  "primary_metric": {
+    "n_muscle_donors": 25,
+    "n_pbmc_donors": 27,
+    "n_matched_donors": 17,
+    "matched_donor_ids": [
+      "MECFS_101",
+      "MECFS_112",
+      "MECFS_113",
+      "MECFS_115",
+      "MECFS_117",
+      "MECFS_119",
+      "MECFS_120",
+      "MECFS_121",
+      "MECFS_302",
+      "MECFS_305",
+      "MECFS_310",
+      "MECFS_311",
+      "MECFS_312",
+      "MECFS_313",
+      "MECFS_316",
+      "MECFS_319",
+      "MECFS_322"
+    ],
+    "mean_within_person_rho_across_modules": 0.18412990196078433,
+    "mean_D_compartment_across_modules": 0.9352763895430729,
+    "n_modules_fdr_coupled": 0,
+    "MitoTransl_within_person_rho": 0.04656862745098039,
+    "MitoTransl_D_compartment": 1.0419618744440928
+  },
+  "bot_miss": [],
+  "notes": "Exact MECFS_### participant linkage across NIH ME/CFS vastus lateralis and PBMC substudies; compartment-specific Z-scoring confirms compartment quarantine."
+}

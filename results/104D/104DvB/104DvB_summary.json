@@ -1,0 +1,50 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvB",
+  "title": "Psychomotor Slowing and Motivational Bioenergetics (GSE135524)",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:23:56Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE135524",
+    "MitoCarta3.0_Pathways"
+  ],
+  "primary_metric": {
+    "n_donors": 88,
+    "Inflammatory_spearman_rho": 0.2524215420379698,
+    "Inflammatory_p": 0.0176621841329888,
+    "MitoTransl_spearman_rho": 0.10737557676728543,
+    "MitoTransl_p": 0.3193704613580404,
+    "M0_cv_r2": 0.10114514308594147,
+    "M1_Inflammatory_cv_r2": 0.10825388700256988,
+    "M5_Combined_cv_r2": 0.15682013809179773
+  },
+  "bot_miss": [
+    "bot_MISS[AVOLITION_NOT_MEASURED]"
+  ],
+  "notes": "Psychomotor composite score evaluated with donor-level bootstrap CIs and 5-fold CV (training-only scaling)."
+}

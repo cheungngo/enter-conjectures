@@ -1,0 +1,124 @@
+{
+  "study_id": "094IvL",
+  "title": "Leakage-Free Cross-Cohort Transport, Complete-Case Effective Rank & ENTER-SIS 4.4 Synthesis",
+  "timestamp_utc": "2026-12-21T15:16:30Z",
+  "n_shared_modules": 21,
+  "wtc_to_mrs_transport": {
+    "n_features": 21,
+    "n_train": 282,
+    "n_ext": 94,
+    "cv_auroc": 0.6613,
+    "cv_auprc": 0.4387,
+    "cv_brier": 0.1913,
+    "ext_auroc": 0.507,
+    "ext_auprc": 0.5114,
+    "ext_brier": 0.3194,
+    "ext_cal_slope": -0.0139,
+    "ext_cal_intercept": -0.0143
+  },
+  "mrs_to_wtc_transport": {
+    "n_features": 21,
+    "n_train": 94,
+    "n_ext": 282,
+    "cv_auroc": 0.4024,
+    "cv_auprc": 0.4733,
+    "cv_brier": 0.3227,
+    "ext_auroc": 0.4298,
+    "ext_auprc": 0.2551,
+    "ext_brier": 0.351,
+    "ext_cal_slope": -0.1768,
+    "ext_cal_intercept": -0.9224
+  },
+  "effective_rank_r_eff": {
+    "GSE97356_WTC": 1.5359701180823664,
+    "GSE64813_MRS_Post": 6.895937527292269,
+    "max_possible_rank": 21
+  },
+  "two_axis_grade_registry": {
+    "094Iv0": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "A",
+      "composite": "S1_GOLD / A",
+      "rationale": "All 10 GEO series matrices and 3 public reference registries verified live with SHA-256 checksums, donor-level counts, overlap rules, and 4 forensic metadata catches."
+    },
+    "094IvA": {
+      "execution_grade": "S5_STAGED_ONLY",
+      "evidence_grade": "M",
+      "composite": "S5_STAGED_ONLY / M",
+      "rationale": "Stage-1 live metadata audit & 8-locus EWAS registry completed; multi-GB raw blood EPIC beta matrices cleanly gated under ENABLE_STAGE2_HEAVY_ARCHIVES=False (Colab Pro toggle) with zero synthetic imputation."
+    },
+    "094IvB": {
+      "execution_grade": "S5_STAGED_ONLY",
+      "evidence_grade": "M",
+      "composite": "S5_STAGED_ONLY / M",
+      "rationale": "Live forensic audit of GSE349373 (n=904 samples, 304 unique Br#### donors, 296 with all 3 regions AMG/HPC/PFC) completed; caught GEO 'Plasma cfDNA' metadata error; 3.4 GB beta matrix gated for Stage-2 Colab Pro."
+    },
+    "094IvC": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "B",
+      "composite": "S1_GOLD / B",
+      "rationale": "Live donor-blocked DEX analysis in GSE217320 PBMC (n=19 paired donors, 20/24 modules DEX FDR<0.05, FKBP5 positive control confirmed) plus 3-cohort independent Paule-Mandel meta-analysis (GSE97356 + GSE64813 + GSE217320_0nM; 0 modules FDR<0.05, 2 nominal p<0.05) and GSE164877 continuous PCL sensitivity."
+    },
+    "094IvD": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "B",
+      "composite": "S1_GOLD / B",
+      "rationale": "Live GTEx v8 multi-tissue cis-eQTL + ACAT aggregation across 14 PTSD loci (13/14 ACAT BH-FDR<0.05) integrated with Open Targets v4 PTSD/MDD genetics (0 loci with PTSD genetic score>0) and eQTL Catalogue R8 (1210 datasets). Full genome-wide FinnGen R12 summary-stat colocalization gated under Stage-2."
+    },
+    "094IvE": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "B",
+      "composite": "S1_GOLD / B",
+      "rationale": "Live GTEx v8 Brain-Heart expression profiling (6/11 neurocardiac loci dual-expressed >=1 TPM) + Open Targets AF/PTSD genetics (0/11 AF genetic>0) + FinnGen R12 AF archive verified; full bivariate MR/GWAS-PW gated for Stage-2."
+    },
+    "094IvF": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "B",
+      "composite": "S1_GOLD / B",
+      "rationale": "Live Open Targets AD/PTSD genetic & GTEx v8 Hippocampus/Amygdala/BA9 expression profiling across 8 non-APOE synaptic/immune loci (3 with non-APOE AD genetic score>0) plus APOE exclusion benchmark."
+    },
+    "094IvG": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "A",
+      "composite": "S1_GOLD / A",
+      "rationale": "Live Ensembl REST GRCh38 + 1000G Phase 3 5-superpopulation (AFR/AMR/EAS/EUR/SAS) allele frequency audit completed for 7/7 PTSD sentinel SNPs (3 high-divergence Fst>=0.10 loci flagged for cross-ancestry LD transfer caution)."
+    },
+    "094IvH": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "B",
+      "composite": "S1_GOLD / B",
+      "rationale": "Live MitoCarta 3.0 (119 pathways), GenAge (307 genes), and M01-M12 maintenance module + Ledoit-Wolf coordination audit across GSE97356 and GSE64813 (0 FDR<0.05 in GSE97356, 10/15 directionally concordant in GSE64813)."
+    },
+    "094IvI": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "B",
+      "composite": "S1_GOLD / B",
+      "rationale": "Live paired Pre->Post deployment trajectory audit in GSE64813 (94 paired donors) plus GSE81761 longitudinal signed reversal R_m comparing PTSD Improved vs PTSD Not Improved after harmonizing Follow-Up/Follow Up timepoint labels."
+    },
+    "094IvJ": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "B",
+      "composite": "S1_GOLD / B",
+      "rationale": "Live M0->M4 leukocyte-composition attenuation audit across 24 PTSD modules in GSE97356 (median attenuation 23.2%, 20/24 sign-preserved) plus GSE313257 n=6 snRNA-seq power-ceiling audit."
+    },
+    "094IvK": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "A",
+      "composite": "S1_GOLD / A",
+      "rationale": "Live tri-source translational audit: ClinicalTrials.gov v2 (7 PTSD drugs), ChEMBL human protein tractability (5 targets), and OpenFDA FAERS True-PS disproportionality (6/6 pairs live)."
+    },
+    "094IvL": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "A",
+      "composite": "S1_GOLD / A",
+      "rationale": "Live leakage-free 5-fold donor-grouped CV & bidirectional external transport (WTC->MRS AUROC=0.507, MRS->WTC AUROC=0.430), complete-case r_eff (WTC=1.54, MRS=6.90), GraphML dependency graph, and 13-study ENTER-SIS 4.4 synthesis."
+    }
+  },
+  "dependency_graphml": "094I_DEPENDENCY_GRAPH.graphml",
+  "grade": {
+    "execution_grade": "S1_GOLD",
+    "evidence_grade": "A",
+    "composite": "S1_GOLD / A",
+    "rationale": "Live leakage-free 5-fold donor-grouped CV & bidirectional external transport (WTC->MRS AUROC=0.507, MRS->WTC AUROC=0.430), complete-case r_eff (WTC=1.54, MRS=6.90), GraphML dependency graph, and 13-study ENTER-SIS 4.4 synthesis."
+  }
+}

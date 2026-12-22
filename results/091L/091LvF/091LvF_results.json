@@ -1,0 +1,53 @@
+{
+  "study_id": "091LvF",
+  "title": "Polyamines, Hypusination, Autophagy and Proteostasis",
+  "pillar": "II_Bioenergetics_Maintenance",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:38:03Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED",
+    "DATA_AVAILABILITY_STATUS": "LIVE_VERIFIED",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_LIVE",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H11": "SUPPORTED_CONTEXT_SPECIFIC",
+      "L-H12": "PROXY_ONLY"
+    },
+    "REPLICATION_STATUS": "V2_CROSS_COHORT"
+  },
+  "enter_genomics_methods": [
+    "CCT_TRiC_subunit_coordination",
+    "48_module_scoring"
+  ],
+  "mechanistic_ceiling": "Autophagy-associated RNA is not autophagic flux; hypusination-associated expression is not measured hypusinated protein.",
+  "inputs": [
+    {
+      "accession": "Schmidt_et_al_2025_GitHub"
+    },
+    {
+      "accession": "GSE326966"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvF/091LvF_results.json",
+    "results/091L/091LvF/091LvF_polyamine_proteostasis_modules.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "field": "direct_autophagic_flux_and_hypusinated_protein",
+      "sentinel": "bot_MISS[DIRECT_PROTEIN_MODIFICATION_UNAVAILABLE]",
+      "reason": "RNA abundance of autophagy/hypusination enzymes does not measure autophagic flux or hypusinated eIF5A protein."
+    }
+  ],
+  "summary": {
+    "cct_tric_n_subunits_present": 8,
+    "cct_tric_mean_pairwise_r": 0.6698,
+    "n_G01_G04_sig_ipsc_fdr05": 1,
+    "n_G01_G04_sig_lsd_fdr05": 0,
+    "G02_hypusination_ipsc_z": 2.9618,
+    "G03_chaperonin_ipsc_z": 4.3557,
+    "G01_polyamine_lsd_z": -0.3728
+  }
+}

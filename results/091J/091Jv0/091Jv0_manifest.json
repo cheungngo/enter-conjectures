@@ -1,0 +1,983 @@
+{
+  "study_id": "091Jv0",
+  "title": "Public Data Manifest, Module Lock and Dependency Auditor",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T15:57:57Z",
+  "enter_genomics_methods": [
+    "enter_core.BAR_INCREMENT",
+    "ENTER-SIS-4.4_preflight"
+  ],
+  "mechanistic_ceiling": "Preflight verification establishes public availability and integrity only, not biological validity.",
+  "inputs": [
+    {
+      "resource": "60_public_endpoints",
+      "count": 60
+    }
+  ],
+  "outputs": [
+    "results/091J/091Jv0/091Jv0_manifest.json",
+    "results/091J/091J_FROZEN_MODULES.json",
+    "results/091J/091J_EXECUTION_WITNESS.json",
+    "configs/091J/dataset_registry.tsv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study": "091Jv0",
+      "resource": "eQTL_Catalogue_R8",
+      "sentinel": "bot_MISS[HTTP_ERROR]",
+      "reason": "HTTP/2 503"
+    },
+    {
+      "study": "091Jv0",
+      "resource": "ChEMBL_REST",
+      "sentinel": "bot_MISS[HTTP_ERROR]",
+      "reason": "HTTP/2 405"
+    },
+    {
+      "study": "091Jv0",
+      "resource": "OpenTargets_GraphQL",
+      "sentinel": "bot_MISS[HTTP_ERROR]",
+      "reason": "HTTP/2 400"
+    }
+  ],
+  "summary": {
+    "n_registry_entries": 60,
+    "n_live_verified": 57,
+    "n_failed_probes": 3,
+    "n_frozen_modules": 24,
+    "n_unique_backbone_genes": 408,
+    "frozen_modules_sha256": "986306904e9471379e652487a63cf3594a83883d953014815999eb1e74382203",
+    "n_preregistered_claims": 48,
+    "n_pdb_structures": 6,
+    "geo_inventories": {
+      "GSE161626": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE161nnn/GSE161626/suppl/",
+        "files": [
+          "GSE161626_RAW.tar",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE179379": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE179nnn/GSE179379/suppl/",
+        "files": [
+          "GSE179379_Raw_gene_counts_matrix.txt.gz",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE263662": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE263nnn/GSE263662/suppl/",
+        "files": [
+          "GSE263662_RAW.tar",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE285605": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE285nnn/GSE285605/suppl/",
+        "files": [
+          "GSE285605_countsMatrix.tsv.gz",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE235175": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE235nnn/GSE235175/suppl/",
+        "files": [
+          "GSE235175_gene_count.txt.gz",
+          "GSE235175_gene_fpkm.txt.gz",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE277053": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE277nnn/GSE277053/suppl/",
+        "files": [
+          "GSE277053_RAW.tar",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE283929": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE283nnn/GSE283929/suppl/",
+        "files": [
+          "GSE283929_cell_count.csv.gz",
+          "GSE283929_cell_metadata.csv.gz",
+          "GSE283929_expression_matrix.csv.gz",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE281878": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE281nnn/GSE281878/suppl/",
+        "files": [
+          "GSE281878_RAW.tar",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE286904": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE286nnn/GSE286904/suppl/",
+        "files": [
+          "GSE286904_28_samples_psilo_RSEM_bowtie2.genes.counts.matrix.gz",
+          "GSE286904_90_samples_merged_RSEM_bowtie2.genes.counts.matrix.gz",
+          "GSE286904_RAW.tar",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE246451": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE246nnn/GSE246451/suppl/",
+        "files": [
+          "GSE246451_RAW.tar",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE278644": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE278nnn/GSE278644/suppl/",
+        "files": [
+          "GSE278644_DataQC.xlsx",
+          "GSE278644_barcodes.tsv.gz",
+          "GSE278644_features.tsv.gz",
+          "GSE278644_matrix.mtx.gz",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE326966": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE326nnn/GSE326966/suppl/",
+        "files": [
+          "GSE326966_salmon.merged.gene_counts.tsv.gz",
+          "GSE326966_salmon.merged.gene_tpm.tsv.gz",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE262982": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE262nnn/GSE262982/suppl/",
+        "files": [
+          "GSE262982_RAW.tar",
+          "GSE262982_raw_counts_HumanMonocyteRNAseq.txt.gz",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE287518": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE287nnn/GSE287518/suppl/",
+        "files": [
+          "GSE287518_TPMs_allsamples.xlsx",
+          "GSE287518_raw_allsamples.xlsx",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE194289": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE194nnn/GSE194289/suppl/",
+        "files": [
+          "GSE194289_RAW.tar",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE174407": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE174nnn/GSE174407/suppl/",
+        "files": [
+          "GSE174407_RAW.tar",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE5281": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE5nnn/GSE5281/suppl/",
+        "files": [
+          "GSE5281_RAW.tar",
+          "GSE5281_sample_characteristics.xls",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      "GSE284065": {
+        "ok": true,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE284nnn/GSE284065/suppl/",
+        "files": [
+          "GSE284065_Amygdala-DESeq2-BH.txt.gz",
+          "GSE284065_Amygdala-EBSeq-BH.txt.gz",
+          "GSE284065_Amygdala-edgeR-BH.txt.gz",
+          "GSE284065_Cingulate-DESeq2-BH.txt.gz",
+          "GSE284065_Cingulate-EBSeq-BH.txt.gz",
+          "GSE284065_Cingulate-edgeR-BH.txt.gz",
+          "GSE284065_Hippocampus-DESeq2-BH.txt.gz",
+          "GSE284065_Hippocampus-EBSeq-BH.txt.gz",
+          "GSE284065_Hippocampus-edgeR-BH.txt.gz",
+          "GSE284065_RAW.tar",
+          "GSE284065_Striatum-DESeq2-BH.txt.gz",
+          "GSE284065_Striatum-EBSeq-BH.txt.gz",
+          "GSE284065_Striatum-edgeR-BH.txt.gz",
+          "GSE284065_mPFC-DESeq2-BH.txt.gz",
+          "GSE284065_mPFC-EBSeq-BH.txt.gz",
+          "GSE284065_mPFC-edgeR-BH.txt.gz",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      }
+    },
+    "probes": [
+      {
+        "id": "D01",
+        "accession": "GSE161626",
+        "category": "experimental",
+        "registry_status": "A",
+        "context": "Mouse DOI H3K27ac and RNA",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE161nnn/GSE161626/soft/GSE161626_family.soft.gz",
+        "live_verified": true,
+        "n_suppl_files": 3,
+        "suppl_files_preview": [
+          "GSE161626_RAW.tar",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D02",
+        "accession": "GSE179379",
+        "category": "experimental",
+        "registry_status": "A",
+        "context": "Chronic LSD rat mPFC",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE179nnn/GSE179379/suppl/GSE179379_Raw_gene_counts_matrix.txt.gz",
+        "live_verified": true,
+        "n_suppl_files": 2,
+        "suppl_files_preview": [
+          "GSE179379_Raw_gene_counts_matrix.txt.gz",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D03",
+        "accession": "GSE263662",
+        "category": "experimental",
+        "registry_status": "B",
+        "context": "Acute LSD mouse expression",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE263nnn/GSE263662/suppl/",
+        "live_verified": true,
+        "n_suppl_files": 3,
+        "suppl_files_preview": [
+          "GSE263662_RAW.tar",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D04",
+        "accession": "GSE285605",
+        "category": "experimental",
+        "registry_status": "B",
+        "context": "Psilocybin and light",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE285nnn/GSE285605/suppl/GSE285605_countsMatrix.tsv.gz",
+        "live_verified": true,
+        "n_suppl_files": 2,
+        "suppl_files_preview": [
+          "GSE285605_countsMatrix.tsv.gz",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D05",
+        "accession": "GSE235175",
+        "category": "experimental",
+        "registry_status": "B",
+        "context": "Psilocybin/ketanserin rat PFC",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE235nnn/GSE235175/suppl/",
+        "live_verified": true,
+        "n_suppl_files": 3,
+        "suppl_files_preview": [
+          "GSE235175_gene_count.txt.gz",
+          "GSE235175_gene_fpkm.txt.gz",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D06",
+        "accession": "GSE277053",
+        "category": "experimental",
+        "registry_status": "A",
+        "context": "Mouse PFC snRNA-seq",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE277nnn/GSE277053/soft/GSE277053_family.soft.gz",
+        "live_verified": true,
+        "n_suppl_files": 3,
+        "suppl_files_preview": [
+          "GSE277053_RAW.tar",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D07",
+        "accession": "GSE283929",
+        "category": "experimental",
+        "registry_status": "B",
+        "context": "Female mouse mPFC scRNA-seq",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE283nnn/GSE283929/suppl/",
+        "live_verified": true,
+        "n_suppl_files": 4,
+        "suppl_files_preview": [
+          "GSE283929_cell_count.csv.gz",
+          "GSE283929_cell_metadata.csv.gz",
+          "GSE283929_expression_matrix.csv.gz",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D08",
+        "accession": "GSE281878",
+        "category": "experimental",
+        "registry_status": "A",
+        "context": "Sex-specific mouse H3K27ac",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE281nnn/GSE281878/soft/GSE281878_family.soft.gz",
+        "live_verified": true,
+        "n_suppl_files": 3,
+        "suppl_files_preview": [
+          "GSE281878_RAW.tar",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D09",
+        "accession": "GSE286904",
+        "category": "experimental",
+        "registry_status": "B",
+        "context": "Persistent RNA processing",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE286nnn/GSE286904/suppl/",
+        "live_verified": true,
+        "n_suppl_files": 5,
+        "suppl_files_preview": [
+          "GSE286904_28_samples_psilo_RSEM_bowtie2.genes.counts.matrix.gz",
+          "GSE286904_90_samples_merged_RSEM_bowtie2.genes.counts.matrix.gz",
+          "GSE286904_RAW.tar",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D10",
+        "accession": "GSE246451",
+        "category": "experimental",
+        "registry_status": "A",
+        "context": "Mouse OFC snRNA-seq (descriptive, 2 GSMs)",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE246nnn/GSE246451/soft/GSE246451_family.soft.gz",
+        "live_verified": true,
+        "n_suppl_files": 3,
+        "suppl_files_preview": [
+          "GSE246451_RAW.tar",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D11",
+        "accession": "GSE278644",
+        "category": "experimental",
+        "registry_status": "B",
+        "context": "Responsive neuronal populations",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE278nnn/GSE278644/suppl/",
+        "live_verified": true,
+        "n_suppl_files": 5,
+        "suppl_files_preview": [
+          "GSE278644_DataQC.xlsx",
+          "GSE278644_barcodes.tsv.gz",
+          "GSE278644_features.tsv.gz",
+          "GSE278644_matrix.mtx.gz",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D12",
+        "accession": "GSE326966",
+        "category": "experimental",
+        "registry_status": "B",
+        "context": "LSD and amyloid-associated expression",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE326nnn/GSE326966/suppl/GSE326966_salmon.merged.gene_counts.tsv.gz",
+        "live_verified": true,
+        "n_suppl_files": 3,
+        "suppl_files_preview": [
+          "GSE326966_salmon.merged.gene_counts.tsv.gz",
+          "GSE326966_salmon.merged.gene_tpm.tsv.gz",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D13",
+        "accession": "GSE262982",
+        "category": "experimental",
+        "registry_status": "B",
+        "context": "Human monocyte expression",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE262nnn/GSE262982/suppl/",
+        "live_verified": true,
+        "n_suppl_files": 4,
+        "suppl_files_preview": [
+          "GSE262982_RAW.tar",
+          "GSE262982_raw_counts_HumanMonocyteRNAseq.txt.gz",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D14",
+        "accession": "GSE287518",
+        "category": "experimental",
+        "registry_status": "A",
+        "context": "Rat endothelial injury-response expression",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE287nnn/GSE287518/suppl/GSE287518_raw_allsamples.xlsx",
+        "live_verified": true,
+        "n_suppl_files": 3,
+        "suppl_files_preview": [
+          "GSE287518_TPMs_allsamples.xlsx",
+          "GSE287518_raw_allsamples.xlsx",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D15",
+        "accession": "GSE194289",
+        "category": "experimental",
+        "registry_status": "B",
+        "context": "Fluoxetine 27 rat brain regions comparator",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE194nnn/GSE194289/suppl/",
+        "live_verified": true,
+        "n_suppl_files": 3,
+        "suppl_files_preview": [
+          "GSE194289_RAW.tar",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D16",
+        "accession": "GSE174407",
+        "category": "experimental",
+        "registry_status": "A",
+        "context": "Human schizophrenia postmortem observational",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE174nnn/GSE174407/soft/GSE174407_family.soft.gz",
+        "live_verified": true,
+        "n_suppl_files": 3,
+        "suppl_files_preview": [
+          "GSE174407_RAW.tar",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D17",
+        "accession": "GSE5281",
+        "category": "experimental",
+        "registry_status": "B",
+        "context": "Human Alzheimers disease reference",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE5nnn/GSE5281/matrix/",
+        "live_verified": true,
+        "n_suppl_files": 4,
+        "suppl_files_preview": [
+          "GSE5281_RAW.tar",
+          "GSE5281_sample_characteristics.xls",
+          "filelist.txt",
+          "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+        ]
+      },
+      {
+        "id": "D18",
+        "accession": "Dryad_xsj3tx9w3",
+        "category": "experimental",
+        "registry_status": "B",
+        "context": "Human iPSC cortical neurons psilocin (Schmidt et al. eLife 104006)",
+        "url": "https://cdn.elifesciences.org/articles/104006/elife-104006-fig2-data1-v1.zip",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": 133083
+      },
+      {
+        "id": "D19",
+        "accession": "Figshare_26999302",
+        "category": "experimental",
+        "registry_status": "B",
+        "context": "TBG experimental neuroplasticity source data",
+        "url": "https://api.figshare.com/v2/articles/26999302",
+        "live_verified": true,
+        "resolved_title": "2025 Psychoplastogen Paper",
+        "n_files": 103
+      },
+      {
+        "id": "D20",
+        "accession": "GSE284065",
+        "category": "experimental",
+        "registry_status": "C",
+        "context": "Five-region rat psilocybin study (PMC13202413)",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE284nnn/GSE284065/suppl/",
+        "live_verified": true,
+        "n_suppl_files": 18,
+        "suppl_files_preview": [
+          "GSE284065_Amygdala-DESeq2-BH.txt.gz",
+          "GSE284065_Amygdala-EBSeq-BH.txt.gz",
+          "GSE284065_Amygdala-edgeR-BH.txt.gz",
+          "GSE284065_Cingulate-DESeq2-BH.txt.gz",
+          "GSE284065_Cingulate-EBSeq-BH.txt.gz",
+          "GSE284065_Cingulate-edgeR-BH.txt.gz"
+        ]
+      },
+      {
+        "id": "G01",
+        "accession": "PGC_SCZ_2022",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "SCZ 2022 GWAS",
+        "url": "https://api.figshare.com/v2/articles/19426775",
+        "live_verified": true,
+        "resolved_title": "scz2022",
+        "n_files": 32
+      },
+      {
+        "id": "G02",
+        "accession": "PGC_OCD_2025",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "OCD 2025 GWAS",
+        "url": "https://api.figshare.com/v2/articles/28707155",
+        "live_verified": true,
+        "resolved_title": "ocd2025",
+        "n_files": 12
+      },
+      {
+        "id": "G03",
+        "accession": "PGC_MDD_2025",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "MDD 2025 GWAS",
+        "url": "https://api.figshare.com/v2/articles/27061255",
+        "live_verified": true,
+        "resolved_title": "GWAS summary statistics for major depression (PGC MDD2025)",
+        "n_files": 35
+      },
+      {
+        "id": "G04",
+        "accession": "PGC_BIP_2024",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "BIP 2024 GWAS",
+        "url": "https://api.figshare.com/v2/articles/27216117",
+        "live_verified": true,
+        "resolved_title": "bip2024",
+        "n_files": 18
+      },
+      {
+        "id": "G05",
+        "accession": "PGC_ANX_2026",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "ANX 2026 case-control GWAS",
+        "url": "https://api.figshare.com/v2/articles/31389910",
+        "live_verified": true,
+        "resolved_title": "anx2026",
+        "n_files": 6
+      },
+      {
+        "id": "G06",
+        "accession": "PGC_ANX_QUANT_2026",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "Anxiety quantitative 2026 GWAS",
+        "url": "https://api.figshare.com/v2/articles/31631515",
+        "live_verified": true,
+        "resolved_title": "pgc_anx2026_GADsymptsQuant",
+        "n_files": 2
+      },
+      {
+        "id": "G07",
+        "accession": "PGC_OCS_2024",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "OCD symptoms 2024 GWAS",
+        "url": "https://api.figshare.com/v2/articles/26352157",
+        "live_verified": true,
+        "resolved_title": "ocs2024",
+        "n_files": 2
+      },
+      {
+        "id": "G08",
+        "accession": "PGC_CDG_2025",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "Cross-disorder 2025 GWAS",
+        "url": "https://api.figshare.com/v2/articles/30359017",
+        "live_verified": true,
+        "resolved_title": "cdg2025",
+        "n_files": 14
+      },
+      {
+        "id": "G09",
+        "accession": "PGC_PTSD",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "PTSD GWAS",
+        "url": "https://api.figshare.com/v2/articles/26349322",
+        "live_verified": true,
+        "resolved_title": "ptsd2024",
+        "n_files": 6
+      },
+      {
+        "id": "G10",
+        "accession": "PGC_OUD",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "Opioid dependence GWAS",
+        "url": "https://api.figshare.com/v2/articles/14672211",
+        "live_verified": true,
+        "resolved_title": "sud2020-op",
+        "n_files": 10
+      },
+      {
+        "id": "G11",
+        "accession": "PGC_CIA",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "Clozapine-induced agranulocytosis GWAS",
+        "url": "https://api.figshare.com/v2/articles/26359624",
+        "live_verified": true,
+        "resolved_title": "ciac",
+        "n_files": 3
+      },
+      {
+        "id": "G12",
+        "accession": "1000G_P3",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "1000 Genomes Phase 3 panel",
+        "url": "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/integrated_call_samples_v3.20130502.ALL.panel",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": 55156
+      },
+      {
+        "id": "G13",
+        "accession": "PredictDB_GTEx_v8",
+        "category": "genetics",
+        "registry_status": "B",
+        "context": "PredictDB GTEx v8 MASHR models",
+        "url": "https://predictdb.org/post/2021/07/21/gtex-v8-models-on-eqtl-and-sqtl/",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": 11735
+      },
+      {
+        "id": "G14",
+        "accession": "eQTL_Catalogue_R8",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "eQTL Catalogue R8 FTP",
+        "url": "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/r8/",
+        "live_verified": false,
+        "http_status": "HTTP/2 503",
+        "content_length": 98
+      },
+      {
+        "id": "G15",
+        "accession": "eQTL_Catalogue_R8_meta",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "eQTL Catalogue R8 metadata",
+        "url": "https://raw.githubusercontent.com/eQTL-Catalogue/eQTL-Catalogue-resources/master/data_tables/dataset_metadata_r8.tsv",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": 124058
+      },
+      {
+        "id": "G16",
+        "accession": "Bryois_2022",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "Bryois 8-cell-type brain cis-eQTLs",
+        "url": "https://zenodo.org/api/records/7276971",
+        "live_verified": true,
+        "resolved_title": "Summary statistics of cell-type specific cis-eQTLs in eight brain cell-types",
+        "n_files": 200
+      },
+      {
+        "id": "G17",
+        "accession": "Zenodo_15528124",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "Brain cell-specific eQTL expansion",
+        "url": "https://zenodo.org/api/records/15528124",
+        "live_verified": true,
+        "resolved_title": "Summary statistics of eQTLs obtained from single-nuclei RNA-seq in 8 major brain cell-types for mendelian randomisation",
+        "n_files": 18
+      },
+      {
+        "id": "G18",
+        "accession": "GTEx_v10_median_TPM",
+        "category": "genetics",
+        "registry_status": "A",
+        "context": "GTEx v10 median gene TPM",
+        "url": "https://storage.googleapis.com/adult-gtex/bulk-gex/v10/rna-seq/GTEx_Analysis_v10_RNASeQCv2.4.2_gene_median_tpm.gct.gz",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": 8846936
+      },
+      {
+        "id": "R01",
+        "accession": "PDB_6WGT",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "RCSB 6WGT 5-HT2A",
+        "url": "https://files.rcsb.org/download/6WGT.cif",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": null
+      },
+      {
+        "id": "R02",
+        "accession": "PDB_7WC6",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "RCSB 7WC6 LSD",
+        "url": "https://files.rcsb.org/download/7WC6.cif",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": null
+      },
+      {
+        "id": "R03",
+        "accession": "PDB_7WC5",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "RCSB 7WC5 Psilocin",
+        "url": "https://files.rcsb.org/download/7WC5.cif",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": null
+      },
+      {
+        "id": "R04",
+        "accession": "PDB_8UWL",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "RCSB 8UWL Lisuride",
+        "url": "https://files.rcsb.org/download/8UWL.cif",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": null
+      },
+      {
+        "id": "R05",
+        "accession": "PDB_9AS8",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "RCSB 9AS8 Psilocin-5HT2A",
+        "url": "https://files.rcsb.org/download/9AS8.cif",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": null
+      },
+      {
+        "id": "R06",
+        "accession": "PDB_9LL8",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "RCSB 9LL8 Psilocin-5HT2A-Gi",
+        "url": "https://files.rcsb.org/download/9LL8.cif",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": null
+      },
+      {
+        "id": "R07",
+        "accession": "ChEMBL_REST",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "ChEMBL HTR2A pharmacology",
+        "url": "https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL224.json",
+        "live_verified": false,
+        "http_status": "HTTP/2 405",
+        "content_length": 3
+      },
+      {
+        "id": "R08",
+        "accession": "AnAge",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "AnAge species lifespan database",
+        "url": "https://genomics.senescence.info/species/dataset.zip",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": 169150
+      },
+      {
+        "id": "R09",
+        "accession": "NCBI_gene_orthologs",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "NCBI gene_orthologs.gz",
+        "url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_orthologs.gz",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": 131948478
+      },
+      {
+        "id": "R10",
+        "accession": "Human_MitoCarta3",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "Human MitoCarta 3.0",
+        "url": "https://personal.broadinstitute.org/scalvo/MitoCarta3.0/Human.MitoCarta3.0.xls",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": 10179584
+      },
+      {
+        "id": "R11",
+        "accession": "Mouse_MitoCarta3",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "Mouse MitoCarta 3.0",
+        "url": "https://personal.broadinstitute.org/scalvo/MitoCarta3.0/Mouse.MitoCarta3.0.xls",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": 10983424
+      },
+      {
+        "id": "R12",
+        "accession": "Human_MitoPathways3",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "Human MitoPathways 3.0",
+        "url": "https://personal.broadinstitute.org/scalvo/MitoCarta3.0/Human.MitoPathways3.0.gmx",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": 100153
+      },
+      {
+        "id": "R13",
+        "accession": "Gene_Ontology",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "Gene Ontology OBO",
+        "url": "https://purl.obolibrary.org/obo/go/go-basic.obo",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": 32227785
+      },
+      {
+        "id": "R14",
+        "accession": "Reactome_GMT",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "Reactome Pathways GMT",
+        "url": "https://reactome.org/download/current/ReactomePathways.gmt.zip",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": 303347
+      },
+      {
+        "id": "R15",
+        "accession": "SpatialLIBD",
+        "category": "reference",
+        "registry_status": "B",
+        "context": "SpatialLIBD cortical layers",
+        "url": "https://api.github.com/repos/LieberInstitute/spatialLIBD",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": 6993
+      },
+      {
+        "id": "R16",
+        "accession": "Allen_Human_Brain",
+        "category": "reference",
+        "registry_status": "B",
+        "context": "Allen Human Brain Atlas",
+        "url": "https://human.brain-map.org/static/download",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": null
+      },
+      {
+        "id": "R17",
+        "accession": "BrainSpan",
+        "category": "reference",
+        "registry_status": "B",
+        "context": "BrainSpan developmental transcriptome",
+        "url": "https://www.brainspan.org/static/download.html",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": null
+      },
+      {
+        "id": "R18",
+        "accession": "FDA_FAERS_Quarterly",
+        "category": "reference",
+        "registry_status": "B",
+        "context": "FDA FAERS quarterly extract interface",
+        "url": "https://fis.fda.gov/extensions/fpd-qde-faers/fpd-qde-faers.html",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": 0
+      },
+      {
+        "id": "R19",
+        "accession": "OpenFDA_FAERS",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "OpenFDA drug event API",
+        "url": "https://api.fda.gov/download.json",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": 603044
+      },
+      {
+        "id": "R20",
+        "accession": "ClinicalTrials_v2",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "ClinicalTrials.gov v2 API",
+        "url": "https://clinicaltrials.gov/api/v2/version",
+        "live_verified": true,
+        "resolved_title": "2.0.5",
+        "n_files": 0
+      },
+      {
+        "id": "R21",
+        "accession": "OpenTargets_GraphQL",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "Open Targets Platform API",
+        "url": "https://api.platform.opentargets.org/api/v4/graphql",
+        "live_verified": false,
+        "http_status": "HTTP/2 400",
+        "content_length": 1179
+      },
+      {
+        "id": "R22",
+        "accession": "UniProt_HTR2A",
+        "category": "reference",
+        "registry_status": "A",
+        "context": "UniProt P28223 HTR2A",
+        "url": "https://rest.uniprot.org/uniprotkb/P28223.json",
+        "live_verified": true,
+        "http_status": "HTTP/2 200",
+        "content_length": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011C",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011CvD",
+  "title": "Human Brain Developmental Timing and Donor-Adjusted Trajectories",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-21T15:53:47.956961+00:00",
+  "python_version": "3.11.2",
+  "governance_flags": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "MANDATORY_LOGIN_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "PRIMARY_FDR": 0.05,
+    "BOOTSTRAP_ITERATIONS": 2000,
+    "PERMUTATION_ITERATIONS": 10000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false,
+    "SHA256_MANIFEST": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "BrainSpan_Gencode_v10_Genes"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_cell.donor_clustered_ols(CR2)",
+    "enter_core.adjust_pvalues"
+  ],
+  "metrics": {
+    "n_samples": 524,
+    "n_donors": 42,
+    "n_modules_scored": 24,
+    "n_fdr05_age_modules": 19,
+    "mean_beta_log_age_Build": -0.0397942678225118,
+    "mean_beta_log_age_Refine": 0.07181972235993911,
+    "Build_vs_Refine_slope_mwu_p": 0.17965367965367965,
+    "median_empirical_donor_icc": 0.7236100743849578
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011CvD/011CvD_brainspan_cr2_trajectories.csv",
+    "011CvD/011CvD_brainspan_stage_means.csv"
+  ]
+}

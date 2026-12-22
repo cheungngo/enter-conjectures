@@ -1,0 +1,199 @@
+{
+  "study_id": "074DvC",
+  "version": "v5.0",
+  "enter_sis_version": "4.4",
+  "timestamp_utc": "2026-12-21T12:00:14Z",
+  "elapsed_sec": 6.86,
+  "packages": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "governance": {
+    "bar_increment": 0,
+    "strict_rfc8259_json": true,
+    "missing_as_zero": false
+  },
+  "two_axis_grade": {
+    "arm_id": "074DvC",
+    "substance_grade": "S1",
+    "rigor_grade": "A+",
+    "composite_grade": "S1 / A+",
+    "bar_increment": 0,
+    "strict_rfc8259_json": true,
+    "missing_as_zero": false,
+    "mechanistic_ceiling": "GSE159677 paired AC-vs-PA DE has n=3 paired carotid donors (df=2), capping single-cohort parametric power despite 51,721 cells; LTO meta-analysis aggregates 14 donors across 3 cohorts (Carotid + Coronary) via CR2 donor-clustered OLS and Paule-Mandel HKSJ; cross-sectional plaque scRNA-seq cannot distinguish causal lineage fate from reactive vascular remodeling.",
+    "key_statistic": "72,344 cells (3 cohorts); VSMC LTO n=21,165 cells, 24/28 dual-bed concordant; top inversion=HLA-DRB5 (Z=6.58, FDR=1.33e-09)"
+  },
+  "total_cells": 72344,
+  "vsmc_cells": 21165,
+  "n_vsmc_dual_bed_concordant": 24,
+  "top_vsmc_lto": [
+    {
+      "gene": "NRGN",
+      "rho_HKSJ": -0.30059317059620305,
+      "p_HKSJ": 0.00021571900331588087,
+      "CR2_t": -5.113568589413298,
+      "CR2_p": 0.00019895527564033218,
+      "dual_bed_concordant": true,
+      "LOCO_stable": true
+    },
+    {
+      "gene": "SPARCL1",
+      "rho_HKSJ": -0.27422809876942184,
+      "p_HKSJ": 9.860665164481519e-05,
+      "CR2_t": -5.2060592405835635,
+      "CR2_p": 0.00016929690445970577,
+      "dual_bed_concordant": true,
+      "LOCO_stable": true
+    },
+    {
+      "gene": "CBX6",
+      "rho_HKSJ": -0.14190242493262714,
+      "p_HKSJ": 2.8787917892868935e-06,
+      "CR2_t": -5.878165570964707,
+      "CR2_p": 5.427506287553534e-05,
+      "dual_bed_concordant": true,
+      "LOCO_stable": true
+    },
+    {
+      "gene": "SPP1",
+      "rho_HKSJ": 0.12224600294616231,
+      "p_HKSJ": 0.0003717406333640376,
+      "CR2_t": 1.5897050903160928,
+      "CR2_p": 0.13591588445136646,
+      "dual_bed_concordant": true,
+      "LOCO_stable": true
+    },
+    {
+      "gene": "CD14",
+      "rho_HKSJ": 0.12156004467094894,
+      "p_HKSJ": 0.0008872616398654117,
+      "CR2_t": 1.69525885703835,
+      "CR2_p": 0.11382939397207746,
+      "dual_bed_concordant": true,
+      "LOCO_stable": true
+    },
+    {
+      "gene": "CALR",
+      "rho_HKSJ": 0.11984744682087142,
+      "p_HKSJ": 8.024412117947724e-07,
+      "CR2_t": 8.77826988297597,
+      "CR2_p": 7.978879133858174e-07,
+      "dual_bed_concordant": true,
+      "LOCO_stable": true
+    },
+    {
+      "gene": "HLA-DRA",
+      "rho_HKSJ": 0.10255252796192506,
+      "p_HKSJ": 0.0009946833427604519,
+      "CR2_t": 0.7288183547458277,
+      "CR2_p": 0.4790376593624299,
+      "dual_bed_concordant": true,
+      "LOCO_stable": true
+    },
+    {
+      "gene": "CDKN2A",
+      "rho_HKSJ": 0.09854080717459165,
+      "p_HKSJ": 0.003345650496119541,
+      "CR2_t": 1.9636171301561978,
+      "CR2_p": 0.07132769899742811,
+      "dual_bed_concordant": true,
+      "LOCO_stable": true
+    }
+  ],
+  "top_inversions": [
+    {
+      "gene": "HLA-DRB5",
+      "VSMC_hedges_g": -0.2851330596502192,
+      "Endo_hedges_g": -2.3604686949394913,
+      "Z_VSMC_minus_Endo": 6.578634670332812,
+      "FDR_inversion": 1.3294056476817617e-09
+    },
+    {
+      "gene": "HLA-DRA",
+      "VSMC_hedges_g": 2.0932192242867713,
+      "Endo_hedges_g": -1.2480458676932127,
+      "Z_VSMC_minus_Endo": 4.259239922638043,
+      "FDR_inversion": 0.00028717249289437395
+    },
+    {
+      "gene": "HLA-DMA",
+      "VSMC_hedges_g": -0.18093332559748648,
+      "Endo_hedges_g": -1.1678010231882636,
+      "Z_VSMC_minus_Endo": 3.4817129868089536,
+      "FDR_inversion": 0.00465002897359733
+    },
+    {
+      "gene": "CALR",
+      "VSMC_hedges_g": 0.1790424928491392,
+      "Endo_hedges_g": 1.4773692460295111,
+      "Z_VSMC_minus_Endo": -2.8644991037405196,
+      "FDR_inversion": 0.029236853565818708
+    },
+    {
+      "gene": "CBX6",
+      "VSMC_hedges_g": -0.9983074834020164,
+      "Endo_hedges_g": 0.12691386978770067,
+      "Z_VSMC_minus_Endo": -2.47958292517881,
+      "FDR_inversion": 0.0736602385074243
+    }
+  ],
+  "paracrine_lr": [
+    {
+      "pair": "VSMC C1QA -> Macrophage_Plaque CD14",
+      "mean_LR_AC": 0.2539324662102151,
+      "mean_LR_PA": 0.04000549407672888,
+      "delta_LR": 0.21392697213348622,
+      "t_paired": 26.624543541728354,
+      "p_paired": 0.0014077250980214359,
+      "FDR_BH": 0.008446350588128617
+    },
+    {
+      "pair": "VSMC SPARCL1 -> Endothelial ACKR1",
+      "mean_LR_AC": 1.166775682894576,
+      "mean_LR_PA": 6.810677042739005,
+      "delta_LR": -5.64390135984443,
+      "t_paired": -8.517958944829093,
+      "p_paired": 0.013503983051857177,
+      "FDR_BH": 0.024028046458999145
+    },
+    {
+      "pair": "VSMC C1QB -> Macrophage_Plaque CD14",
+      "mean_LR_AC": 0.24745808314608184,
+      "mean_LR_PA": 0.023451767258771062,
+      "delta_LR": 0.22400631588731076,
+      "t_paired": 7.81494284849488,
+      "p_paired": 0.015982277835288675,
+      "FDR_BH": 0.024028046458999145
+    },
+    {
+      "pair": "Endothelial HLA-DRA -> T_NK_Cell CD2",
+      "mean_LR_AC": 2.54032747448181,
+      "mean_LR_PA": 4.497389629675262,
+      "delta_LR": -1.957062155193453,
+      "t_paired": -7.780394109392143,
+      "p_paired": 0.016121109650587984,
+      "FDR_BH": 0.024028046458999145
+    },
+    {
+      "pair": "VSMC CALR -> Macrophage_Plaque TREM2",
+      "mean_LR_AC": 0.689412752574038,
+      "mean_LR_PA": 0.23131755413469268,
+      "delta_LR": 0.45809519843934526,
+      "t_paired": 6.960365977859173,
+      "p_paired": 0.020023372049165957,
+      "FDR_BH": 0.024028046458999145
+    },
+    {
+      "pair": "VSMC NFKB1 -> Macrophage_Plaque TREM2",
+      "mean_LR_AC": 0.06443615203885535,
+      "mean_LR_PA": 0.03079078477824415,
+      "delta_LR": 0.03364536726061118,
+      "t_paired": 4.967221620130679,
+      "p_paired": 0.038221114157680515,
+      "FDR_BH": 0.038221114157680515
+    }
+  ],
+  "figure_path": "074DvC_v5_plaque_atlas_LTO.png"
+}

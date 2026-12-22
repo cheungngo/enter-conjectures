@@ -1,0 +1,95 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011C",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011CvK",
+  "title": "Dense-LD and Neighbouring-Gene Falsification",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-21T15:48:16.273842+00:00",
+  "python_version": "3.11.2",
+  "governance_flags": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "MANDATORY_LOGIN_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "PRIMARY_FDR": 0.05,
+    "BOOTSTRAP_ITERATIONS": 2000,
+    "PERMUTATION_ITERATIONS": 10000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false,
+    "SHA256_MANIFEST": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "Zhang2025_GWAS",
+    "Demontis2023_ADHD",
+    "Bryois2022_12q12"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_core.adjust_pvalues",
+    "enter_cell.leave_one_locus_out_genes"
+  ],
+  "metrics": {
+    "leave_locus_out": [
+      {
+        "sensitivity_set": "ALL_BLOCKS",
+        "n_blocks": 2690,
+        "r_LaterASD_ADHD": 0.17102737549857236,
+        "r_EarlierASD_ADHD": 0.10513129419430332,
+        "delta_r": 0.06589608130426904,
+        "pct_change_vs_base": 0.0
+      },
+      {
+        "sensitivity_set": "EXCL_6p21_MHC",
+        "n_blocks": 2680,
+        "r_LaterASD_ADHD": 0.1697993193073832,
+        "r_EarlierASD_ADHD": 0.10432356371478284,
+        "delta_r": 0.06547575559260037,
+        "pct_change_vs_base": -0.6378614681620485
+      },
+      {
+        "sensitivity_set": "EXCL_17q21.31",
+        "n_blocks": 2686,
+        "r_LaterASD_ADHD": 0.16961537660150647,
+        "r_EarlierASD_ADHD": 0.10345174201738636,
+        "delta_r": 0.06616363458412011,
+        "pct_change_vs_base": 0.40602305107594205
+      },
+      {
+        "sensitivity_set": "EXCL_12q12_LRRK2",
+        "n_blocks": 2686,
+        "r_LaterASD_ADHD": 0.17002323189992913,
+        "r_EarlierASD_ADHD": 0.10517970863229328,
+        "delta_r": 0.06484352326763584,
+        "pct_change_vs_base": -1.597299893711589
+      },
+      {
+        "sensitivity_set": "EXCL_ALL_3_DENSE_LD",
+        "n_blocks": 2672,
+        "r_LaterASD_ADHD": 0.16735027286238605,
+        "r_EarlierASD_ADHD": 0.102677748600056,
+        "delta_r": 0.06467252426233004,
+        "pct_change_vs_base": -1.8567978819397972
+      }
+    ],
+    "n_12q12_neighbor_rows": 6
+  },
+  "bot_misses": [
+    {
+      "study": "011CvK",
+      "sentinel": "bot_MISS[LD_REFERENCE_STAGE2_SKIPPED]",
+      "note": "1.57GB 1000G PLINK archive toggled to Stage-2 Colab; block-level leave-locus-out & neighbor competition executed live"
+    }
+  ],
+  "outputs": [
+    "011CvK/011CvK_dense_ld_leave_locus_out.csv",
+    "011CvK/011CvK_12q12_neighbor_competition.csv"
+  ]
+}

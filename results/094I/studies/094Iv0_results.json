@@ -1,0 +1,234 @@
+{
+  "study_id": "094Iv0",
+  "title": "Public Cohort Audit, Overlap Matrix, Donor Registry & Manifest",
+  "timestamp_utc": "2026-12-21T15:13:33Z",
+  "governance": {
+    "specification": "ENTER-SIS-4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "PRIVATE_INPUTS": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0
+  },
+  "enable_stage2_heavy_archives": false,
+  "n_cohorts_audited": 10,
+  "total_samples_audited": 2244,
+  "staged_manifest_entries": 0,
+  "cohorts": [
+    {
+      "accession": "GSE217320",
+      "description": "PBMC + NGN2 DEX/HCort RNA-seq",
+      "assay": "RNA-seq",
+      "tier": "Stage-1_Live",
+      "n_samples": 266,
+      "n_unique_donors": 77,
+      "donor_grouping_rule": "donor_blocked_multi_dose",
+      "series_matrix_sha256": "6a9540b21627ae76612b5c402227157fe1a09baa30cc4632b6d018914abb29e3",
+      "series_matrix_bytes": 10061,
+      "extra": {
+        "n_pbmc_samples": 152,
+        "n_ngn2_samples": 114
+      }
+    },
+    {
+      "accession": "GSE97356",
+      "description": "WTC Responder Whole Blood RNA-seq (Never/Past/Current)",
+      "assay": "RNA-seq",
+      "tier": "Stage-1_Live",
+      "n_samples": 324,
+      "n_unique_donors": 324,
+      "donor_grouping_rule": "1_sample_per_donor_assumed",
+      "series_matrix_sha256": "7454185860e5a1b4fd4d35df8150842807e1e5961b08c6ffd1093d72caa37197",
+      "series_matrix_bytes": 11531,
+      "extra": {}
+    },
+    {
+      "accession": "GSE164877",
+      "description": "WTC Responder Whole Blood RNA-seq (Continuous PCL)",
+      "assay": "RNA-seq",
+      "tier": "Stage-1_Live",
+      "n_samples": 226,
+      "n_unique_donors": 226,
+      "donor_grouping_rule": "1_sample_per_donor_assumed",
+      "series_matrix_sha256": "124b5210719743671a29ff993545002c007ebd620de6ff28444a42be7353f543",
+      "series_matrix_bytes": 10267,
+      "extra": {}
+    },
+    {
+      "accession": "GSE64813",
+      "description": "Marine Resiliency Study Paired Pre/Post RNA-seq",
+      "assay": "RNA-seq",
+      "tier": "Stage-1_Live",
+      "n_samples": 188,
+      "n_unique_donors": 94,
+      "donor_grouping_rule": "paired_pre_post_deployment",
+      "series_matrix_sha256": "0a6878979e595e7d215212c409f89cc60f0aa12a23f8827d8d5b468b28d59f91",
+      "series_matrix_bytes": 9022,
+      "extra": {}
+    },
+    {
+      "accession": "GSE63878",
+      "description": "Marine Resiliency Study Paired Pre/Post Affymetrix",
+      "assay": "Microarray",
+      "tier": "Stage-1_Live",
+      "n_samples": 96,
+      "n_unique_donors": 48,
+      "donor_grouping_rule": "paired_pre_post_deployment",
+      "series_matrix_sha256": "7ab631aa0e1a299316a19174beb24aceae88a4381e77af794cdf77c926fb9dbe",
+      "series_matrix_bytes": 11490360,
+      "extra": {}
+    },
+    {
+      "accession": "GSE81761",
+      "description": "Longitudinal Military Blood Microarray (Improved vs Not)",
+      "assay": "Microarray",
+      "tier": "Stage-1_Live",
+      "n_samples": 109,
+      "n_unique_donors": 66,
+      "donor_grouping_rule": "longitudinal_baseline_followup",
+      "series_matrix_sha256": "7cb06b54e8690d0b686e32acde61f73a245791632c0c2ca2bbe92cb445821334",
+      "series_matrix_bytes": 20010465,
+      "extra": {
+        "timepoint_counts": {
+          "Baseline": 66,
+          "Follow-Up": 26,
+          "Follow Up": 17
+        }
+      }
+    },
+    {
+      "accession": "GSE199841",
+      "description": "PTSD vs Healthy Control Blood Microarray",
+      "assay": "Microarray",
+      "tier": "Stage-1_Live",
+      "n_samples": 48,
+      "n_unique_donors": 48,
+      "donor_grouping_rule": "1_sample_per_donor_assumed",
+      "series_matrix_sha256": "39fac1dc88abe4bb29619fe9e6778b1dbda57ad4bc87eca6ce2c84e630ac694e",
+      "series_matrix_bytes": 9423499,
+      "extra": {}
+    },
+    {
+      "accession": "GSE349373",
+      "description": "Postmortem Brain EPIC DNAm (AMG/HPC/PFC; PTSD/MDD/Ctrl)",
+      "assay": "EPIC_DNAm",
+      "tier": "Stage-2_Heavy_3.4GB",
+      "n_samples": 904,
+      "n_unique_donors": 304,
+      "donor_grouping_rule": "multi_region_brain_bank_BrID",
+      "series_matrix_sha256": "846c5cc8d0a3adeb22023b623c2d526b026a88f276b2337aca09d3b0f4f6e113",
+      "series_matrix_bytes": 36762,
+      "extra": {
+        "regions": {
+          "HPC": 303,
+          "AMG": 302,
+          "PFC": 299
+        },
+        "raw_source_field": {
+          "Plasma cfDNA": 904
+        }
+      }
+    },
+    {
+      "accession": "GSE287261",
+      "description": "Oral Ketamine Longitudinal PTSD DNAm (BL/FUP1/FUP2)",
+      "assay": "EPIC_DNAm",
+      "tier": "Stage-2_Heavy_800MB",
+      "n_samples": 77,
+      "n_unique_donors": 23,
+      "donor_grouping_rule": "longitudinal_ketamine_BL_FUP1_FUP2",
+      "series_matrix_sha256": "b1ced09a569fe64251a2fa219b1c170007bc5d7d3a8416dc098ec4a663364485",
+      "series_matrix_bytes": 5842,
+      "extra": {
+        "sample_sources": {
+          "PBMC": 59,
+          "Whole Blood": 15,
+          "Pellet": 2,
+          "Peripheral Blood Mononuclear Cells": 1
+        }
+      }
+    },
+    {
+      "accession": "GSE313257",
+      "description": "Postmortem Hippocampal snRNA-seq (PTSD vs Control)",
+      "assay": "snRNA-seq",
+      "tier": "Stage-2_Heavy_2.3GB",
+      "n_samples": 6,
+      "n_unique_donors": 6,
+      "donor_grouping_rule": "pseudobulk_donor_n6_exploratory",
+      "series_matrix_sha256": "d9e54f4bd5d01988d91aeb8a9f310e61305ec86ab1483f07feb3d57166fd7c2e",
+      "series_matrix_bytes": 2915,
+      "extra": {}
+    }
+  ],
+  "cohort_overlap_matrix": [
+    {
+      "cohort_a": "GSE97356",
+      "cohort_b": "GSE164877",
+      "overlap_risk": "HIGH_SAME_PARENT_COHORT",
+      "parent_study": "World Trade Center (WTC) Responders",
+      "governance_rule": "Never pool GSE97356 and GSE164877 as independent replication arms in meta-analysis; treat GSE164877 as continuous-severity sensitivity arm."
+    },
+    {
+      "cohort_a": "GSE64813",
+      "cohort_b": "GSE63878",
+      "overlap_risk": "HIGH_SAME_PARENT_COHORT",
+      "parent_study": "Marine Resiliency Study (MRS)",
+      "governance_rule": "Same parent military cohort assayed on RNA-seq (GSE64813) vs Affymetrix (GSE63878); use GSE64813 as primary RNA-seq arm and GSE63878 as platform sensitivity only."
+    },
+    {
+      "cohort_a": "GSE217320_PBMC",
+      "cohort_b": "GSE217320_NGN2",
+      "overlap_risk": "MODERATE_DONOR_SUBSET",
+      "parent_study": "Mount Sinai PTSD Stem Cell / PBMC Stress Cohort",
+      "governance_rule": "Separate cell-type arms; never pool PBMC and NGN2 samples in a single unblocked donor model."
+    }
+  ],
+  "forensic_metadata_catches": [
+    {
+      "accession": "GSE81761",
+      "severity": "MODERATE",
+      "finding": "Timepoint spelling inconsistency: 'Follow-Up' (n=26) vs 'Follow Up' (n=17); harmonized before longitudinal pairing."
+    },
+    {
+      "accession": "GSE349373",
+      "severity": "HIGH",
+      "finding": "GEO source_name_ch1 erroneously labels postmortem brain samples (Br####_AMG/HPC/PFC, PRJNA1538106) as 'Plasma cfDNA'; brain-bank IDs and regions parsed directly from sample titles."
+    },
+    {
+      "accession": "GSE287261",
+      "severity": "HIGH",
+      "finding": "Mixed tissue/cell-fraction sources across 77 samples ({'PBMC': 59, 'Whole Blood': 15, 'Pellet': 2, 'Peripheral Blood Mononuclear Cells': 1}); requires cell-type composition covariate adjustment in Stage-2 DNAm models."
+    },
+    {
+      "accession": "GSE313257",
+      "severity": "HIGH",
+      "finding": "Only n=6 independent donors (3 PTSD, 3 Control); strictly capped at exploratory Grade C/N regardless of nucleus count."
+    }
+  ],
+  "reference_registries": {
+    "Human.MitoPathways3.0.gmx": {
+      "present": true,
+      "bytes": 100153,
+      "sha256": "fef0f6e4bc9231ec4a33fa02f6f1ae998e438735e5ece94e3efbdc7728b92dff"
+    },
+    "human_genes.zip": {
+      "present": true,
+      "bytes": 9465,
+      "sha256": "cd4b1d63c9a3fb9574da8453487ad528622b2ae70b6afcde0c8b372b08c52c7b"
+    },
+    "dataset_metadata_r8.tsv": {
+      "present": true,
+      "bytes": 124058,
+      "sha256": "61aa656ff9aadcc7d0e94636d7356172c80553eb7649e8a89923a042b2577890"
+    }
+  },
+  "grade": {
+    "execution_grade": "S1_GOLD",
+    "evidence_grade": "A",
+    "composite": "S1_GOLD / A",
+    "rationale": "All 10 GEO series matrices and 3 public reference registries verified live with SHA-256 checksums, donor-level counts, overlap rules, and 4 forensic metadata catches."
+  }
+}

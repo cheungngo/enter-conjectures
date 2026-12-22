@@ -1,0 +1,47 @@
+{
+  "study_id": "091LvJ",
+  "title": "Oligodendrocyte Precursor Cells, Myelin and Redox Maintenance",
+  "pillar": "III_Glutamate_Glia_Spatial",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:39:15Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED",
+    "DATA_AVAILABILITY_STATUS": "LIVE_VERIFIED",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_LIVE",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H19": "NOT_SUPPORTED",
+      "L-H20": "SUPPORTED_CONTEXT_SPECIFIC"
+    },
+    "REPLICATION_STATUS": "V2_HUMAN_REFERENCE_AND_MOUSE_SC"
+  },
+  "enter_genomics_methods": [
+    "animal_level_OPC_Oligo_comparison",
+    "GTEx_v10_redox_coupling"
+  ],
+  "mechanistic_ceiling": "Lineage-associated transcription cannot independently establish remyelination, OPC differentiation, or neuroprotection.",
+  "inputs": [
+    {
+      "accession": "GSE283929"
+    },
+    {
+      "accession": "GTEx_v10_median_TPM"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvJ/091LvJ_results.json"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "gse283929_OPC_animal_welch_p": 1.0,
+    "gse283929_Oligo_animal_welch_p": 1.0,
+    "gtex13_H02_OPC_vs_F03_redox_rho": -0.1154,
+    "gtex13_H02_OPC_vs_F03_redox_p": 0.7073898735142602,
+    "gtex13_H03_Myelin_vs_F03_redox_rho": -0.0824,
+    "gtex13_H03_Myelin_vs_F03_redox_p": 0.788950927847518,
+    "gtex13_H02_OPC_vs_F06_transport_rho": -0.6758,
+    "gtex13_H02_OPC_vs_F06_transport_p": 0.011225245577668611
+  }
+}

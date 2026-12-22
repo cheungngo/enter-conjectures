@@ -1,0 +1,124 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvU",
+  "title": "Mitochondrial Translation Specificity vs Generalized Ribosomal/Stress Falsification",
+  "track": "Track VII \u2014 Flagship Falsification",
+  "timestamp_utc": "2026-12-21T17:13:40.965151+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M1",
+  "evidence_grade": "E",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_core.adjust_pvalues",
+    "enter_core.acat"
+  ],
+  "datasets": [
+    {
+      "source": "All Suite 104C cached human cohorts"
+    }
+  ],
+  "primary_results": {
+    "n_cohorts_evaluated": 5,
+    "n_cohorts_H1_mito_specific": 0,
+    "acat_p_adjusted_M01": 0.44605845507601355,
+    "verdict_counts": {
+      "NO_DETECTABLE_ASSOCIATION": 5
+    },
+    "cohort_table": [
+      {
+        "cohort": "GSE135524_psychomotor",
+        "compartment": "WHOLE_BLOOD",
+        "n_case": 46,
+        "n_ctrl": 42,
+        "g_M01_unadj": 0.2124770633679108,
+        "p_M01_unadj": 0.3268478215633579,
+        "g_M02_CytoRibo": 0.24370978852869546,
+        "g_M03_OXPHOS": 0.07792776381739268,
+        "g_M06_Inflam": 0.2004251097992874,
+        "beta_M01_adj": 0.051291243434178,
+        "p_M01_adj": 0.12430804237474122,
+        "mechanism_verdict": "NO_DETECTABLE_ASSOCIATION"
+      },
+      {
+        "cohort": "GSE245661_NIH_Muscle",
+        "compartment": "SKELETAL_MUSCLE",
+        "n_case": 13,
+        "n_ctrl": 12,
+        "g_M01_unadj": 0.20173897558432913,
+        "p_M01_unadj": 0.6017434495019133,
+        "g_M02_CytoRibo": 0.6136955149325803,
+        "g_M03_OXPHOS": -0.2279213766662429,
+        "g_M06_Inflam": -0.1758228276751711,
+        "beta_M01_adj": 0.09004204414789538,
+        "p_M01_adj": 0.39131606192257495,
+        "mechanism_verdict": "NO_DETECTABLE_ASSOCIATION"
+      },
+      {
+        "cohort": "GSE251872_NIH_PBMC",
+        "compartment": "PBMC",
+        "n_case": 3,
+        "n_ctrl": 7,
+        "g_M01_unadj": 0.3404546892458612,
+        "p_M01_unadj": 0.4346072154010855,
+        "g_M02_CytoRibo": -0.32911038493189837,
+        "g_M03_OXPHOS": 0.28568095663999693,
+        "g_M06_Inflam": 0.06252728780445545,
+        "beta_M01_adj": -0.013322453422091991,
+        "p_M01_adj": 0.9394812001174211,
+        "mechanism_verdict": "NO_DETECTABLE_ASSOCIATION"
+      },
+      {
+        "cohort": "GSE61672_GAD_WB",
+        "compartment": "WHOLE_BLOOD",
+        "n_case": 157,
+        "n_ctrl": 179,
+        "g_M01_unadj": -0.11993693224019106,
+        "p_M01_unadj": 0.2715342021642035,
+        "g_M02_CytoRibo": -0.05059862388933153,
+        "g_M03_OXPHOS": -0.08988710752153418,
+        "g_M06_Inflam": -0.031520581517370715,
+        "beta_M01_adj": -0.026660106500794534,
+        "p_M01_adj": 0.1628415255082838,
+        "mechanism_verdict": "NO_DETECTABLE_ASSOCIATION"
+      },
+      {
+        "cohort": "GSE78104_OCD_Blood",
+        "compartment": "WHOLE_BLOOD",
+        "n_case": 30,
+        "n_ctrl": 30,
+        "g_M01_unadj": -0.35900084148674927,
+        "p_M01_unadj": 0.16428683797972177,
+        "g_M02_CytoRibo": -0.8574956938322429,
+        "g_M03_OXPHOS": -0.4881642521878323,
+        "g_M06_Inflam": 0.24250903431620116,
+        "beta_M01_adj": 0.06778185424494655,
+        "p_M01_adj": 0.18854346402460936,
+        "mechanism_verdict": "NO_DETECTABLE_ASSOCIATION"
+      }
+    ]
+  },
+  "secondary_results": {},
+  "limitations": [
+    "Competes H1 (mitochondrial-specific) against H2 (cytosolic ribosome), H3 (OXPHOS content), and H4/H5 (inflammation/ISR)."
+  ],
+  "bot_miss_sentinels": []
+}

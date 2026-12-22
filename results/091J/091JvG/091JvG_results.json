@@ -1,0 +1,412 @@
+{
+  "study_id": "091JvG",
+  "title": "Five-Disorder Psychiatric TWAS and Gene-Set Enrichment",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:28:00Z",
+  "enter_genomics_methods": [
+    "enter_core.adjust_pvalues",
+    "enter_core.leave_one_gene_out_jackknife"
+  ],
+  "mechanistic_ceiling": "GWAS/TWAS genetic associations reflect germline psychiatric liability, not observed psychedelic pharmacological response.",
+  "inputs": [
+    {
+      "resource": "OpenTargets_v4_GraphQL",
+      "disorders": [
+        "SCZ",
+        "OCD",
+        "MDD",
+        "BIP",
+        "ANX"
+      ]
+    },
+    {
+      "resource": "PGC_Figshare_API",
+      "releases": [
+        "SCZ_2022",
+        "OCD_2025",
+        "MDD_2025",
+        "BIP_2024",
+        "ANX_2026",
+        "CDG_2025"
+      ]
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvG/091JvG_results.json",
+    "results/091J/091JvG/091JvG_candidate_15_5disorder_genetics.csv",
+    "results/091J/091JvG/091JvG_24module_5disorder_enrichment.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study": "091JvG",
+      "resource": "PGC_full_SNP_sumstats_PredictDB_TWAS",
+      "sentinel": "bot_MISS[INSUFFICIENT_GENE_COVERAGE]",
+      "reason": "Full multi-GB PGC SNP-level summary statistics + PredictDB MASHR TWAS weights are staged in Colab /tmp; in-VM executed live Open Targets v4 GWAS genetic_association enrichment across all 5 disorders + PGC Figshare provenance verification."
+    }
+  ],
+  "summary": {
+    "pgc_figshare_releases_verified": {
+      "SCZ_2022": {
+        "figshare_id": 19426775,
+        "doi": "10.6084/m9.figshare.19426775.v7",
+        "title": "scz2022",
+        "n_files": 32,
+        "total_size_mb": 4154.2
+      },
+      "OCD_2025": {
+        "figshare_id": 28707155,
+        "doi": "10.6084/m9.figshare.28707155.v4",
+        "title": "ocd2025",
+        "n_files": 12,
+        "total_size_mb": 621.4
+      },
+      "MDD_2025": {
+        "figshare_id": 27061255,
+        "doi": "10.6084/m9.figshare.27061255.v5",
+        "title": "GWAS summary statistics for major depression (PGC MDD2025)",
+        "n_files": 35,
+        "total_size_mb": 5212.1
+      },
+      "BIP_2024": {
+        "figshare_id": 27216117,
+        "doi": "10.6084/m9.figshare.27216117.v2",
+        "title": "bip2024",
+        "n_files": 18,
+        "total_size_mb": 2193.8
+      },
+      "ANX_2026": {
+        "figshare_id": 31389910,
+        "doi": "10.6084/m9.figshare.31389910.v1",
+        "title": "anx2026",
+        "n_files": 6,
+        "total_size_mb": 351.1
+      },
+      "CDG_2025": {
+        "figshare_id": 30359017,
+        "doi": "10.6084/m9.figshare.30359017.v3",
+        "title": "cdg2025",
+        "n_files": 14,
+        "total_size_mb": 1290.5
+      }
+    },
+    "opentargets_genetic_hits_per_disorder": {
+      "SCZ": 858,
+      "OCD": 327,
+      "MDD": 681,
+      "BIP": 736,
+      "ANX": 609
+    },
+    "candidate_15_with_genetic_signal": 6,
+    "candidate_15_details": [
+      {
+        "gene": "RHOA",
+        "in_5gene_panel": true,
+        "SCZ_ot_genetic_score": 0.0,
+        "OCD_ot_genetic_score": 0.0,
+        "MDD_ot_genetic_score": 0.1451,
+        "BIP_ot_genetic_score": 0.0,
+        "ANX_ot_genetic_score": 0.0,
+        "n_disorders_with_genetic_signal": 1,
+        "max_genetic_score": 0.1451,
+        "classification": "CANDIDATE_ONLY"
+      },
+      {
+        "gene": "RHOB",
+        "in_5gene_panel": false,
+        "SCZ_ot_genetic_score": 0.0,
+        "OCD_ot_genetic_score": 0.0,
+        "MDD_ot_genetic_score": 0.0,
+        "BIP_ot_genetic_score": 0.0,
+        "ANX_ot_genetic_score": 0.0,
+        "n_disorders_with_genetic_signal": 0,
+        "max_genetic_score": 0.0,
+        "classification": "NO_DETECTABLE_ENRICHMENT"
+      },
+      {
+        "gene": "ERBB4",
+        "in_5gene_panel": true,
+        "SCZ_ot_genetic_score": 0.5479,
+        "OCD_ot_genetic_score": 0.0,
+        "MDD_ot_genetic_score": 0.6898,
+        "BIP_ot_genetic_score": 0.0,
+        "ANX_ot_genetic_score": 0.3678,
+        "n_disorders_with_genetic_signal": 3,
+        "max_genetic_score": 0.6898,
+        "classification": "GENOME_WIDE_SUPPORTED"
+      },
+      {
+        "gene": "PLEKHG3",
+        "in_5gene_panel": true,
+        "SCZ_ot_genetic_score": 0.0,
+        "OCD_ot_genetic_score": 0.0,
+        "MDD_ot_genetic_score": 0.0,
+        "BIP_ot_genetic_score": 0.0,
+        "ANX_ot_genetic_score": 0.0,
+        "n_disorders_with_genetic_signal": 0,
+        "max_genetic_score": 0.0,
+        "classification": "NO_DETECTABLE_ENRICHMENT"
+      },
+      {
+        "gene": "LDB2",
+        "in_5gene_panel": true,
+        "SCZ_ot_genetic_score": 0.0,
+        "OCD_ot_genetic_score": 0.0,
+        "MDD_ot_genetic_score": 0.0,
+        "BIP_ot_genetic_score": 0.0,
+        "ANX_ot_genetic_score": 0.0,
+        "n_disorders_with_genetic_signal": 0,
+        "max_genetic_score": 0.0,
+        "classification": "NO_DETECTABLE_ENRICHMENT"
+      },
+      {
+        "gene": "SPATA13",
+        "in_5gene_panel": true,
+        "SCZ_ot_genetic_score": 0.0,
+        "OCD_ot_genetic_score": 0.0,
+        "MDD_ot_genetic_score": 0.0,
+        "BIP_ot_genetic_score": 0.0,
+        "ANX_ot_genetic_score": 0.0,
+        "n_disorders_with_genetic_signal": 0,
+        "max_genetic_score": 0.0,
+        "classification": "NO_DETECTABLE_ENRICHMENT"
+      },
+      {
+        "gene": "TNR",
+        "in_5gene_panel": false,
+        "SCZ_ot_genetic_score": 0.0,
+        "OCD_ot_genetic_score": 0.0,
+        "MDD_ot_genetic_score": 0.3912,
+        "BIP_ot_genetic_score": 0.2381,
+        "ANX_ot_genetic_score": 0.0,
+        "n_disorders_with_genetic_signal": 2,
+        "max_genetic_score": 0.3912,
+        "classification": "GENOME_WIDE_SUPPORTED"
+      },
+      {
+        "gene": "TENM2",
+        "in_5gene_panel": false,
+        "SCZ_ot_genetic_score": 0.4611,
+        "OCD_ot_genetic_score": 0.5763,
+        "MDD_ot_genetic_score": 0.7384,
+        "BIP_ot_genetic_score": 0.5763,
+        "ANX_ot_genetic_score": 0.5763,
+        "n_disorders_with_genetic_signal": 5,
+        "max_genetic_score": 0.7384,
+        "classification": "GENOME_WIDE_SUPPORTED"
+      },
+      {
+        "gene": "NEXN",
+        "in_5gene_panel": false,
+        "SCZ_ot_genetic_score": 0.0,
+        "OCD_ot_genetic_score": 0.0,
+        "MDD_ot_genetic_score": 0.0,
+        "BIP_ot_genetic_score": 0.0,
+        "ANX_ot_genetic_score": 0.0,
+        "n_disorders_with_genetic_signal": 0,
+        "max_genetic_score": 0.0,
+        "classification": "NO_DETECTABLE_ENRICHMENT"
+      },
+      {
+        "gene": "CCDC25",
+        "in_5gene_panel": false,
+        "SCZ_ot_genetic_score": 0.0,
+        "OCD_ot_genetic_score": 0.0,
+        "MDD_ot_genetic_score": 0.0,
+        "BIP_ot_genetic_score": 0.0,
+        "ANX_ot_genetic_score": 0.0,
+        "n_disorders_with_genetic_signal": 0,
+        "max_genetic_score": 0.0,
+        "classification": "NO_DETECTABLE_ENRICHMENT"
+      },
+      {
+        "gene": "KCNQ2",
+        "in_5gene_panel": false,
+        "SCZ_ot_genetic_score": 0.0,
+        "OCD_ot_genetic_score": 0.0,
+        "MDD_ot_genetic_score": 0.0,
+        "BIP_ot_genetic_score": 0.0,
+        "ANX_ot_genetic_score": 0.0,
+        "n_disorders_with_genetic_signal": 0,
+        "max_genetic_score": 0.0,
+        "classification": "NO_DETECTABLE_ENRICHMENT"
+      },
+      {
+        "gene": "CYP1A1",
+        "in_5gene_panel": false,
+        "SCZ_ot_genetic_score": 0.0,
+        "OCD_ot_genetic_score": 0.0,
+        "MDD_ot_genetic_score": 0.0,
+        "BIP_ot_genetic_score": 0.0,
+        "ANX_ot_genetic_score": 0.0,
+        "n_disorders_with_genetic_signal": 0,
+        "max_genetic_score": 0.0,
+        "classification": "NO_DETECTABLE_ENRICHMENT"
+      },
+      {
+        "gene": "GCH1",
+        "in_5gene_panel": false,
+        "SCZ_ot_genetic_score": 0.0,
+        "OCD_ot_genetic_score": 0.0,
+        "MDD_ot_genetic_score": 0.0,
+        "BIP_ot_genetic_score": 0.0,
+        "ANX_ot_genetic_score": 0.0,
+        "n_disorders_with_genetic_signal": 0,
+        "max_genetic_score": 0.0,
+        "classification": "NO_DETECTABLE_ENRICHMENT"
+      },
+      {
+        "gene": "GIGYF1",
+        "in_5gene_panel": false,
+        "SCZ_ot_genetic_score": 0.4063,
+        "OCD_ot_genetic_score": 0.0,
+        "MDD_ot_genetic_score": 0.0,
+        "BIP_ot_genetic_score": 0.0,
+        "ANX_ot_genetic_score": 0.0,
+        "n_disorders_with_genetic_signal": 1,
+        "max_genetic_score": 0.4063,
+        "classification": "GENOME_WIDE_SUPPORTED"
+      },
+      {
+        "gene": "CD40",
+        "in_5gene_panel": false,
+        "SCZ_ot_genetic_score": 0.1676,
+        "OCD_ot_genetic_score": 0.0,
+        "MDD_ot_genetic_score": 0.453,
+        "BIP_ot_genetic_score": 0.7649,
+        "ANX_ot_genetic_score": 0.6846,
+        "n_disorders_with_genetic_signal": 4,
+        "max_genetic_score": 0.7649,
+        "classification": "GENOME_WIDE_SUPPORTED"
+      }
+    ],
+    "five_gene_panel_logo_jackknife": {
+      "ok": true,
+      "method": "jackknife_mean_fallback",
+      "full_stat": 0.1669721910639052,
+      "min_loo": 0.03626840163914985,
+      "max_loo": 0.20871523882988152,
+      "driver_gene": "ERBB4",
+      "driver_dependent": false
+    },
+    "n_module_disorder_pairs_fdr05": 17,
+    "n_familyA_plasticity_fdr05": 7,
+    "top10_module_enrichments": [
+      {
+        "disorder": "SCZ",
+        "module_id": "P01",
+        "family": "A_Plasticity",
+        "n_module_genes": 18,
+        "n_genetic_hits": 7,
+        "hit_genes": "CACNA1C;CAMK2G;GRIA1;GRIN2A;GRIN2B;NRGN;PPP3CA",
+        "odds_ratio": 13.932,
+        "p_fisher": 6.474957498290477e-06,
+        "q_bh": 0.0007316409789262324
+      },
+      {
+        "disorder": "ANX",
+        "module_id": "P03",
+        "family": "A_Plasticity",
+        "n_module_genes": 18,
+        "n_genetic_hits": 6,
+        "hit_genes": "BDNF;BRAF;MAPK3;NTF3;NTRK2;NTRK3",
+        "odds_ratio": 15.654,
+        "p_fisher": 1.2194016315437207e-05,
+        "q_bh": 0.0007316409789262324
+      },
+      {
+        "disorder": "MDD",
+        "module_id": "P01",
+        "family": "A_Plasticity",
+        "n_module_genes": 18,
+        "n_genetic_hits": 6,
+        "hit_genes": "CACNA1C;GRIA1;GRIN2A;GRM5;NRGN;PPP3CA",
+        "odds_ratio": 13.931,
+        "p_fisher": 2.299334161918451e-05,
+        "q_bh": 0.0009197336647673804
+      },
+      {
+        "disorder": "SCZ",
+        "module_id": "A05",
+        "family": "B_Cytoskeletal_ECM",
+        "n_module_genes": 18,
+        "n_genetic_hits": 6,
+        "hit_genes": "NCAM1;NLGN4X;NRXN1;NRXN3;PTPRD;TENM2",
+        "odds_ratio": 10.933,
+        "p_fisher": 8.394684940017837e-05,
+        "q_bh": 0.002518405482005351
+      },
+      {
+        "disorder": "ANX",
+        "module_id": "P01",
+        "family": "A_Plasticity",
+        "n_module_genes": 18,
+        "n_genetic_hits": 5,
+        "hit_genes": "CACNA1C;GRIA1;GRIN2A;GRM5;NRGN",
+        "odds_ratio": 12.021,
+        "p_fisher": 0.00017858252319725445,
+        "q_bh": 0.004285980556734107
+      },
+      {
+        "disorder": "MDD",
+        "module_id": "A05",
+        "family": "B_Cytoskeletal_ECM",
+        "n_module_genes": 18,
+        "n_genetic_hits": 5,
+        "hit_genes": "CDH10;NCAM1;NLGN1;NRXN1;TENM2",
+        "odds_ratio": 10.7,
+        "p_fisher": 0.0003003022272682867,
+        "q_bh": 0.005148038181742059
+      },
+      {
+        "disorder": "MDD",
+        "module_id": "A06",
+        "family": "B_Cytoskeletal_ECM",
+        "n_module_genes": 18,
+        "n_genetic_hits": 5,
+        "hit_genes": "ERBB4;MAP2;MAPT;ROBO1;SEMA3A",
+        "odds_ratio": 10.7,
+        "p_fisher": 0.0003003022272682867,
+        "q_bh": 0.005148038181742059
+      },
+      {
+        "disorder": "BIP",
+        "module_id": "C04",
+        "family": "C_Compartment",
+        "n_module_genes": 13,
+        "n_genetic_hits": 4,
+        "hit_genes": "CLCN2;GABRA1;GABRG2;SLC12A5",
+        "odds_ratio": 11.387,
+        "p_fisher": 0.001095663649456457,
+        "q_bh": 0.016434954741846853
+      },
+      {
+        "disorder": "MDD",
+        "module_id": "C02",
+        "family": "C_Compartment",
+        "n_module_genes": 15,
+        "n_genetic_hits": 4,
+        "hit_genes": "BCL11B;CUX2;FOXP2;TLE4",
+        "odds_ratio": 10.102,
+        "p_fisher": 0.0014794219467582587,
+        "q_bh": 0.01972562595677678
+      },
+      {
+        "disorder": "ANX",
+        "module_id": "A05",
+        "family": "B_Cytoskeletal_ECM",
+        "n_module_genes": 18,
+        "n_genetic_hits": 4,
+        "hit_genes": "NCAM1;NRXN3;TENM2;TENM3",
+        "odds_ratio": 8.915,
+        "p_fisher": 0.0020328223301128083,
+        "q_bh": 0.022176243601230636
+      }
+    ],
+    "claim_H13_status": "PATHWAY_LEVEL_SUPPORTED",
+    "claim_H14_status": "PATHWAY_LEVEL_SUPPORTED"
+  }
+}

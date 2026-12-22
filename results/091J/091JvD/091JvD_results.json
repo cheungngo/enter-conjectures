@@ -1,0 +1,246 @@
+{
+  "study_id": "091JvD",
+  "title": "Single-Cell mPFC Psilocybin Architecture",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:24:24Z",
+  "enter_genomics_methods": [
+    "enter_cell.donor_clustered_ols(CR2)",
+    "enter_core.adjust_pvalues"
+  ],
+  "mechanistic_ceiling": "GSE283929 is female mouse mPFC only; cell-level p-values are severely pseudoreplicated and animal-level CR2/pseudobulk governs inference.",
+  "inputs": [
+    {
+      "accession": "GSE283929_meta.csv.gz",
+      "n_cells": 39435,
+      "n_animals": 9
+    },
+    {
+      "accession": "GSE246451_family.soft.gz",
+      "n_gsm": 2
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvD/091JvD_results.json",
+    "results/091J/091JvD/091JvD_cell_composition_animal_level.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study": "091JvD",
+      "resource": "GSE246451",
+      "sentinel": "bot_MISS[BIOLOGICAL_REPLICATE_UNRESOLVED]",
+      "reason": "GSE246451 lists only 2 GSMs (sal, psi); descriptive reference only."
+    },
+    {
+      "study": "091JvD",
+      "resource": "GSE283929_expression_matrix.csv.gz",
+      "sentinel": "bot_MISS[INSUFFICIENT_GENE_COVERAGE]",
+      "reason": "104 MB dense single-cell expression CSV pseudobulk extraction staged in Colab /tmp; in-VM completed full cell-level vs CR2 animal-clustered composition & QC audit across all cells."
+    }
+  ],
+  "summary": {
+    "gse283929_design": {
+      "n_cells": 39435,
+      "n_biological_animals": 9,
+      "n_psy_animals": 4,
+      "n_sal_animals": 5,
+      "sexes": [
+        "F"
+      ],
+      "n_subtypes": 11,
+      "n_subtypes_naive_chi2_p05": 8,
+      "n_subtypes_animal_nom05": 0,
+      "n_subtypes_animal_fdr05": 0
+    },
+    "naive_vs_cr2_qc_audit": {
+      "percent.mt": {
+        "mean_PSY": 1.8615100191313838,
+        "mean_SAL": 2.618100753544101,
+        "naive_cell_p": 1e-300,
+        "animal_pseudobulk_p": 0.302501307440533,
+        "cr2_result": {
+          "ok": true,
+          "method": "enter_cell.donor_clustered_ols(CR2)",
+          "n_clusters": 9,
+          "n_obs": 97,
+          "beta": [
+            2.6189075157335093,
+            -0.6821681140484165
+          ],
+          "se": [
+            0.3758924094959511,
+            0.5050402462098161
+          ],
+          "t_stats": [],
+          "pvalues": []
+        }
+      },
+      "nFeature_RNA": {
+        "mean_PSY": 2477.6649505766063,
+        "mean_SAL": 2570.612762980361,
+        "naive_cell_p": 1.6266517112389587e-16,
+        "animal_pseudobulk_p": 0.5898392176062413,
+        "cr2_result": {
+          "ok": true,
+          "method": "enter_cell.donor_clustered_ols(CR2)",
+          "n_clusters": 9,
+          "n_obs": 97,
+          "beta": [
+            2977.6131244054523,
+            -258.46840274933214
+          ],
+          "se": [
+            256.32222555804594,
+            305.45221484522546
+          ],
+          "t_stats": [],
+          "pvalues": []
+        }
+      },
+      "nCount_RNA": {
+        "mean_PSY": 6108.895232701812,
+        "mean_SAL": 6587.629103992804,
+        "naive_cell_p": 1.9434140411982055e-23,
+        "animal_pseudobulk_p": 0.5724882975488632,
+        "cr2_result": {
+          "ok": true,
+          "method": "enter_cell.donor_clustered_ols(CR2)",
+          "n_clusters": 9,
+          "n_obs": 97,
+          "beta": [
+            8984.399340859769,
+            -1556.1214102348345
+          ],
+          "se": [
+            1528.3719926082986,
+            1835.277778655919
+          ],
+          "t_stats": [],
+          "pvalues": []
+        }
+      }
+    },
+    "cell_composition_table": [
+      {
+        "cell_type": "Astro",
+        "mean_prop_PSY": 0.331081898866035,
+        "mean_prop_SAL": 0.336449789908435,
+        "diff_PSY_minus_SAL": -0.005367891042399986,
+        "n_cells_total": 13079,
+        "p_naive_cell_chi2": 7.988096729193268e-12,
+        "p_animal_welch": 0.8762175508086448,
+        "q_animal_bh": 0.8919689372899741
+      },
+      {
+        "cell_type": "Endo",
+        "mean_prop_PSY": 0.10776962862022531,
+        "mean_prop_SAL": 0.16012871632574918,
+        "diff_PSY_minus_SAL": -0.052359087705523874,
+        "n_cells_total": 4559,
+        "p_naive_cell_chi2": 9.185982303363861e-37,
+        "p_animal_welch": 0.18674130394067343,
+        "q_animal_bh": 0.8919689372899741
+      },
+      {
+        "cell_type": "GABA",
+        "mean_prop_PSY": 0.026959847155290585,
+        "mean_prop_SAL": 0.023699007669478526,
+        "diff_PSY_minus_SAL": 0.0032608394858120587,
+        "n_cells_total": 944,
+        "p_naive_cell_chi2": 0.0001502391706416655,
+        "p_animal_welch": 0.3391551490441039,
+        "q_animal_bh": 0.8919689372899741
+      },
+      {
+        "cell_type": "L2-5_IT",
+        "mean_prop_PSY": 0.07294588263020758,
+        "mean_prop_SAL": 0.07781704272823216,
+        "diff_PSY_minus_SAL": -0.004871160098024574,
+        "n_cells_total": 2495,
+        "p_naive_cell_chi2": 0.4181258217073227,
+        "p_animal_welch": 0.8010864618366927,
+        "q_animal_bh": 0.8919689372899741
+      },
+      {
+        "cell_type": "L5-6_NP",
+        "mean_prop_PSY": 0.011555925806954456,
+        "mean_prop_SAL": 0.01287405405998342,
+        "diff_PSY_minus_SAL": -0.0013181282530289641,
+        "n_cells_total": 429,
+        "p_naive_cell_chi2": 0.2136518670277177,
+        "p_animal_welch": 0.7609361103482323,
+        "q_animal_bh": 0.8919689372899741
+      },
+      {
+        "cell_type": "L5_PT",
+        "mean_prop_PSY": 0.014603594273043738,
+        "mean_prop_SAL": 0.008590529769297691,
+        "diff_PSY_minus_SAL": 0.006013064503746047,
+        "n_cells_total": 399,
+        "p_naive_cell_chi2": 0.0002943461960752091,
+        "p_animal_welch": 0.16722510554147726,
+        "q_animal_bh": 0.8919689372899741
+      },
+      {
+        "cell_type": "L6_CT",
+        "mean_prop_PSY": 0.05977600817856181,
+        "mean_prop_SAL": 0.052982806905972304,
+        "diff_PSY_minus_SAL": 0.006793201272589505,
+        "n_cells_total": 2139,
+        "p_naive_cell_chi2": 0.041139139431551605,
+        "p_animal_welch": 0.5436403623315856,
+        "q_animal_bh": 0.8919689372899741
+      },
+      {
+        "cell_type": "Micro",
+        "mean_prop_PSY": 0.06354519846237011,
+        "mean_prop_SAL": 0.060499308933143967,
+        "diff_PSY_minus_SAL": 0.003045889529226145,
+        "n_cells_total": 2550,
+        "p_naive_cell_chi2": 1.2192312574965293e-06,
+        "p_animal_welch": 0.8919689372899742,
+        "q_animal_bh": 0.8919689372899741
+      },
+      {
+        "cell_type": "NFO",
+        "mean_prop_PSY": 0.044354364306710296,
+        "mean_prop_SAL": 0.037723474698415624,
+        "diff_PSY_minus_SAL": 0.0066308896082946725,
+        "n_cells_total": 1718,
+        "p_naive_cell_chi2": 0.0015129769341079733,
+        "p_animal_welch": 0.2830968088247963,
+        "q_animal_bh": 0.8919689372899741
+      },
+      {
+        "cell_type": "OPC",
+        "mean_prop_PSY": 0.13393752346889787,
+        "mean_prop_SAL": 0.1271084653748471,
+        "diff_PSY_minus_SAL": 0.006829058094050766,
+        "n_cells_total": 4809,
+        "p_naive_cell_chi2": 0.4095494359446372,
+        "p_animal_welch": 0.7300523749638119,
+        "q_animal_bh": 0.8919689372899741
+      },
+      {
+        "cell_type": "Oligo",
+        "mean_prop_PSY": 0.13347012823170323,
+        "mean_prop_SAL": 0.10212680362644497,
+        "diff_PSY_minus_SAL": 0.031343324605258266,
+        "n_cells_total": 6314,
+        "p_naive_cell_chi2": 1.7884037516472552e-23,
+        "p_animal_welch": 0.6131875955720976,
+        "q_animal_bh": 0.8919689372899741
+      }
+    ],
+    "gse246451_ofc_audit": {
+      "n_gsm": 2,
+      "classification": "DESCRIPTIVE_ONLY_UNDERPOWERED",
+      "note": "Only 2 GEO sample records (sal, psi); biological replicate inference unidentifiable."
+    },
+    "claim_H07_status": "COMPOSITION_SENSITIVE",
+    "claim_H08_status": "NOT_SUPPORTED"
+  }
+}

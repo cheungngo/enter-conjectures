@@ -1,0 +1,81 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011C",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011CvH",
+  "title": "CGR, LRRK2i & mTORi Compound Inventory & Perturbagen Concordance",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-21T16:03:59.903199+00:00",
+  "python_version": "3.11.2",
+  "governance_flags": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "MANDATORY_LOGIN_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "PRIMARY_FDR": 0.05,
+    "BOOTSTRAP_ITERATIONS": 2000,
+    "PERMUTATION_ITERATIONS": 10000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false,
+    "SHA256_MANIFEST": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "PubChem_REST_API",
+    "ChEMBL_REST_API",
+    "SigCom_LINCS_Availability_Audit"
+  ],
+  "enter_genomics_algorithms": [
+    "cgr_enter"
+  ],
+  "metrics": {
+    "n_compounds_audited": 12,
+    "n_pubchem_resolved": 12,
+    "n_chembl_resolved": 10,
+    "n_cns_bbb_pass": 6,
+    "n_exact_compound_not_profiled_lincs": 5,
+    "interpretation_boundary": "Single-agent cancer-line perturbagen profiles do not establish multi-agent CGR efficacy or optimal developmental timing in human ASD cortex."
+  },
+  "bot_misses": [
+    {
+      "study": "011CvH",
+      "sentinel": "bot_MISS[COMBINATION_NOT_PROFILED]",
+      "note": "No open-access perturbagen database profiles the multi-agent Cheung Glutamatergic Regimen combination in human developing cortical neurons."
+    },
+    {
+      "study": "011CvH",
+      "compound": "agmatine",
+      "sentinel": "bot_MISS[EXACT_COMPOUND_NOT_PROFILED]"
+    },
+    {
+      "study": "011CvH",
+      "compound": "ubidecarenone",
+      "sentinel": "bot_MISS[EXACT_COMPOUND_NOT_PROFILED]"
+    },
+    {
+      "study": "011CvH",
+      "compound": "levocarnitine",
+      "sentinel": "bot_MISS[EXACT_COMPOUND_NOT_PROFILED]"
+    },
+    {
+      "study": "011CvH",
+      "compound": "DNL151",
+      "sentinel": "bot_MISS[EXACT_COMPOUND_NOT_PROFILED]"
+    },
+    {
+      "study": "011CvH",
+      "compound": "MLi-2",
+      "sentinel": "bot_MISS[EXACT_COMPOUND_NOT_PROFILED]"
+    }
+  ],
+  "outputs": [
+    "011CvH/011CvH_cgr_lrrk2_mtor_compound_inventory.csv"
+  ]
+}

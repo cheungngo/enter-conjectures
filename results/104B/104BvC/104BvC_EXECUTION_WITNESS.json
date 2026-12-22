@@ -1,0 +1,40 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104B",
+  "suite_version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "study_id": "104BvC",
+  "timestamp_utc": "2026-12-21T15:31:21Z",
+  "status": "COMPLETED",
+  "locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "runtime": {
+    "python": "3.11.2",
+    "platform": "Linux-6.12.117+-x86_64-with-glibc2.36"
+  },
+  "inputs": [
+    "GTEx_API_v2",
+    "GWAS_Catalog_REST",
+    "CLSA_FTP_Probe"
+  ],
+  "outputs": [
+    {
+      "file": "104BvC_ENDOCANNABINOID_METABOLOMICS.csv",
+      "bytes": 552,
+      "sha256": "2d7b460da0803e9760e920a0926e97bea47efc11c3545594e8843e6a57c715f7"
+    },
+    {
+      "file": "104BvC_SUMMARY.json",
+      "bytes": 166,
+      "sha256": "7d48b7f110f6bf63b726f7b3014a5d70fc8593827192b5461f35040c9f02a102"
+    }
+  ],
+  "notes": ""
+}

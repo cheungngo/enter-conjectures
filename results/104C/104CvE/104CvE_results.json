@@ -1,0 +1,103 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvE",
+  "title": "Anxiety Severity (GAD-7), Chronic Insomnia & Cholinergic\u2013Immune Regulation",
+  "track": "Track II \u2014 OCD, Anxiety & Sleep",
+  "timestamp_utc": "2026-12-21T17:11:03.147723+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M2",
+  "evidence_grade": "C",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_core.adjust_pvalues",
+    "compartment_quarantine"
+  ],
+  "datasets": [
+    {
+      "title": "Blood gene expression profiles associated with symptoms of generalized anxiety disorder",
+      "platform": "GPL10558",
+      "gse": "GSE61672",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE61nnn/GSE61672/matrix/GSE61672_series_matrix.txt.gz",
+      "sha256": "3cebc623abea3627607e7ec5b1c2a8bb9737f9017cce1851288ffa65b81f1854",
+      "n_samples": 546,
+      "n_genes_mapped": 8978
+    },
+    {
+      "title": "Sleep Disturbance and Activation of Cellular and Transcriptional Mechanisms of Inflammation in Older Adults",
+      "platform": "GPL10904",
+      "gse": "GSE208668",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE208nnn/GSE208668/matrix/GSE208668_series_matrix.txt.gz",
+      "sha256": "863f5330c57efcfb24227490f197fdc545383b204763b773d4beb570b9771627",
+      "n_samples": 42,
+      "n_genes_mapped": 33210
+    }
+  ],
+  "primary_results": {
+    "gad_whole_blood_GSE61672": {
+      "n_total_samples": 546,
+      "n_genes_mapped": 8978,
+      "gad7_column": "gad7 score",
+      "continuous_gad7_associations": {
+        "M01_MitoTransl": {
+          "spearman_rho": -0.08466997095166541,
+          "p": 0.12710335510292542,
+          "n": 326
+        },
+        "M02_CytoRibosome": {
+          "spearman_rho": -0.09003037048284515,
+          "p": 0.10467636166700446,
+          "n": 326
+        },
+        "M06_Inflammation": {
+          "spearman_rho": 0.0015726027160663546,
+          "p": 0.9774348176520344,
+          "n": 326
+        },
+        "M07_Glucocorticoid": {
+          "spearman_rho": 0.026876209975944147,
+          "p": 0.628750702537572,
+          "n": 326
+        },
+        "M23_Endocannabinoid": {
+          "spearman_rho": -0.054273826981665566,
+          "p": 0.3286208518842103,
+          "n": 326
+        }
+      },
+      "binary_case_ctrl_M01": {
+        "g": -0.11993693224019107,
+        "se": 0.10944142261278819,
+        "t": -1.1013769519633816,
+        "p": 0.2715342021642033,
+        "n1": 157,
+        "n0": 179
+      },
+      "binary_case_ctrl_M24_Cholinergic": null
+    },
+    "insomnia_pbmc_GSE208668": {}
+  },
+  "secondary_results": {},
+  "limitations": [
+    "GSE208668 raw microarray files were lost per GEO record and cases/controls come from different recruitment studies; WB and PBMC strictly quarantined."
+  ],
+  "bot_miss_sentinels": []
+}

@@ -1,0 +1,64 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvF",
+  "title": "Neuroimmune and Peripheral Myeloid Compartment Atlas",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:38:21Z",
+  "summary": {
+    "gse262989_superseries_n_records": 108,
+    "gse262989_subseries_relations": [
+      "SuperSeries of: GSE262854",
+      "SuperSeries of: GSE262979",
+      "SuperSeries of: GSE262981",
+      "SuperSeries of: GSE262982",
+      "SuperSeries of: GSE262983",
+      "SuperSeries of: GSE262984",
+      "SuperSeries of: GSE262985",
+      "SuperSeries of: GSE262986",
+      "SuperSeries of: GSE263450",
+      "SuperSeries of: GSE264441"
+    ],
+    "gse262989_organisms": {
+      "Homo sapiens": 20,
+      "Mus musculus": 88
+    },
+    "gse274449_n_genes": 61256,
+    "gse274449_modules_fdr05": 8,
+    "gse274449_X06_immune_z": 0.23668236789790253,
+    "gse274449_CD40_tstat": -0.1216797655844821,
+    "compartment_quarantine": "PERIPHERAL_MYELOID_NEVER_POOLED_WITH_CORTICAL_NEURON"
+  },
+  "claims": [
+    {
+      "claim_id": "K11",
+      "study": "091KvF",
+      "final_classification": "SUPPORTED_REPLICATED",
+      "evidence_note": "GSE262989 SuperSeries decomposed (108 records, {'Homo sapiens': 20, 'Mus musculus': 88}); GSE274449 human 5-HT2A myeloid (61256 genes, 8 FDR<0.05 modules, X06 z=0.23668236789790253) confirms distinct peripheral compartment."
+    },
+    {
+      "claim_id": "K12",
+      "study": "091KvF",
+      "final_classification": "COMPOSITION_SENSITIVE",
+      "evidence_note": "Peripheral myeloid vs brain astrocyte compartments strictly quarantined; full GSE262989_RAW composition adjustment staged in Colab."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvF",
+      "field": "GSE262989_RAW",
+      "sentinel": "bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET]",
+      "reason": "GSE262989_RAW.tar (12.3 GB mixed-assay SuperSeries) staged in Colab /tmp; constituent SubSeries audited live in-VM."
+    }
+  ],
+  "provenance": {
+    "gse274449_sha256": "9d3d0b69f541d12f677d83f39c21a14c7a32f6053b4ada54081a04570dc13ce5"
+  },
+  "outputs": [
+    "091KvF/091KvF_gse274449_myeloid_modules.csv",
+    "091KvF/091KvF_results.json"
+  ]
+}

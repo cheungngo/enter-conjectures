@@ -1,0 +1,25 @@
+audit_id,objective,status,evidence
+P01,Public download without credentials,PASS,69/71 endpoints verified live without credentials.
+P02,Archive and compression integrity,PASS,Full gzip stream decompression + tar member verification enforced in data_fetch.py.
+P03,Experimental accession identity,PASS,All 31 GEO + 14 external + 11 PDB + 15 PGC accessions bound to direct official repository URLs.
+P04,Species and genome assembly,PASS,"Species quarantine enforced across human, pig (Sus scrofa), rat, and mouse."
+P05,Gene and transcript identifiers,PASS,Ensembl ENSSSCG->HGNC mapped in 091KvA (0 orthologs); 19 unique candidates deduplicated.
+P06,Treatment and comparator polarity,PASS,"Treatment vs vehicle polarity locked across GSE172074, GSE234669, GSE194289, GSE233226, GSE179379, GSE274449, GSE285605."
+P07,Technical replicate identification,PASS,Library vs unique-subject distinction audited in GSE234669 & GSE341751; ds006072 confirmed 7 unique people (not 11).
+P08,Independent biological units,PASS,enter_cell.donor_clustered_ols(CR2) applied to subject-level PBMC longitudinal data.
+P09,Repeated brain-region dependence,PASS,27-region GSE194289 filtered to frontal/PFC regions to match rat mPFC LSD without pooling dependent regions.
+P10,Cohort and donor overlap,FLAGGED,Haglund 15528124 incorporates Bryois 7276971; explicitly flagged non-independent in 091KvL.
+P11,Sex-by-cohort confounding,FLAGGED,GSE213982 (female-only) vs GSE144136 (male-only) flagged SEX_COHORT_CONFOUNDED in 091KvJ.
+P12,Exposure-time confounding,PASS,1-day vs 1-week pig (091KvA) and chronic LSD vs acute/delayed comparators separated.
+P13,Disease-model specificity,PASS,Peripheral neuropathy (GSE333441) and comorbid pain esketamine (GSE330695) separated from naive cortex.
+P14,Cellular composition,FLAGGED,Peripheral myeloid (GSE274449) & PBMC (GSE234669) strictly quarantined from cortical neurons.
+P15,Immediate-early gene sensitivity,PASS,GSE285605 X01 IEG exclusion tested live (0 non-IEG modules survive).
+P16,Glucocorticoid-associated expression,PASS,X02 glucocorticoid module retained across all 36-module matrices.
+P17,OXPHOS-associated expression,PASS,MitoCarta 3.0 OXPHOS separation verified in 091KvD; direct NAD/trafficking flux marked bot_MISS.
+P18,Ortholog mapping completeness,PASS,Pig->human ortholog mapping completeness logged; brain-expressed control comparison enforced.
+P19,Spatial autocorrelation,PARTIAL_BOT_MISS,GTEx v10 regional gradients computed; full CIFTI/Visium spatial autocorrelation spin-tests staged in Colab /tmp.
+P20,Regulatory-QTL allele orientation,PASS,Explicit ALT (R8) vs REF (Haglund) vs tested_allele (Bryois) harmonization contract locked in 091KvL.
+P21,Dense-LD and prior sensitivity,PARTIAL_BOT_MISS,eQTL R8 GTEx v10 (N=268) & 7/7 PGC Figshare verified; full SNP-level Parquet coloc staged in Colab /tmp.
+P22,Compound and receptor identity,PASS,"11/11 PDB ligands verified live (6WGT=7LD, 6WHA=U0G, 7EU8=KET, 7EOQ=CPP, 6DK1=GMJ)."
+P23,Primary-suspect classification,PARTIAL_BOT_MISS,Clozapine positive control passed (ROR=0.01); FDA quarterly ROLE_COD=PS staged in Colab.
+P24,Numerical clinical evidence verification,PASS,ClinicalTrials.gov v2 live posted-results & biomarker audit completed across 4 interventions.

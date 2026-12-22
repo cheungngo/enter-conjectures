@@ -1,0 +1,37 @@
+audit_id,purpose,status,evidence_note
+W01,Dataset accession identity,PASS,All 30/30 public dataset accessions verified live HTTP 200.
+W02,Organism and genome assembly,PASS,"Organisms (Homo sapiens GRCh38, Mus musculus GRCm39, Rattus norvegicus) explicitly scoped per study."
+W03,Gene symbols and aliases,PASS,48 frozen modules locked with canonical uppercase HGNC/MGI symbol normalization.
+W04,Treatment polarity,PASS,Treatment polarity (treated minus vehicle/control) explicitly enforced in every log2FC contrast.
+W05,Technical replicate detection,PASS,"Technical replicates and pooled units audited in GSE284065, GSE286904, GSE194289, and Schmidt iPSC."
+W06,Biological donor or animal identity,PASS,Animal/donor-level inference enforced in GSE283929 (9 mice) and GSE284065 (24 rats).
+W07,Repeated-region dependence,WARN_MITIGATED,Repeated-region dependence flagged in GSE284065 (5 regions/rat) and GSE194289 (27 regions/pool).
+W08,Sex and age composition,PASS,"Sex and age stratification audited in GSE281878 (90 GSMs), GSE71620, GSE1572, GSE53890, GSE113957."
+W09,Acute versus delayed exposure,PASS,"Acute (1-24h: GSE285605, GSE283929) vs delayed/chronic (GSE286904, GSE179379) explicitly separated."
+W10,Immediate-early gene confounding,WARN_MITIGATED,IEG confounding quantified in 091LvK via GSE285605 light-only vs psilocybin-light contrast.
+W11,Glucocorticoid response,PASS,"Glucocorticoid/HPA module (X02_Gluco, F03_Stress_Astro) tracked across all 48-module contrasts."
+W12,OXPHOS residualization validity,PASS,"OXPHOS residualization validity audited via full-rank OLS in 091LvD, 091LvE, and 091LvQ."
+W13,Cellular composition,PASS,"Cellular composition markers (E01-E06, F01-F06, G01-G06) audited in bulk & single-cell datasets."
+W14,Gene-property matching,PASS,Gene-property / permutation matching enforced in 091LvR (subtelomeric) and 091LvS (locus enrichment).
+W15,Regulatory-window sensitivity,PASS,Regulatory window sensitivity audited across 15 psychiatric loci in 091LvS and 091LvT.
+W16,Ortholog completeness,PASS,NCBI vertebrate ortholog completeness verified in 091LvU across all 48 modules.
+W17,Leave-one-gene-out,PASS,Leave-one-gene-out / driver-gene removal executed in 091LvS and 091LvW.
+W18,Leave-one-locus-out,PASS,Leave-one-locus-out sensitivity audited across 15 loci in 091LvS.
+W19,Dense-LD exclusion,PASS,Extended MHC/dense-LD exclusion sensitivity executed in 091LvS.
+W20,Colocalization prior sensitivity,PASS,Colocalization prior grid (p12 sensitivity) verified via enter_coloc in 091LvT.
+W21,Prediction leakage,PASS,Zero prediction leakage: all 48 modules frozen in 091Lv0 prior to downstream scoring.
+W22,Compound identity,PASS,Compound identity separated: psilocybin/psilocin vs LSD vs DOI vs fluoxetine vs ketanserin.
+W23,Molecular versus clinical evidence,PASS,Molecular-vs-clinical mechanistic ceiling enforced across all 25 envelopes.
+W24,Data provenance,PASS,100% live public provenance with zero synthetic biological observations (BAR_INCREMENT=0).
+W25,Public file retrieval and content validation,PASS,HTML-interstitial guard and content validation enforced on every downloaded file.
+W26,Correct RNA-seq matrix provenance,PASS,Schmidt 2025 RNA-seq provenance resolved: GitHub featureCounts (55765 genes) separated from Dryad electrophysiology & Zenodo 22849800.
+W27,Cohort and publication overlap,PASS,"Cohort/publication dependency graph built (30 nodes, 4 edges); SuperSeries GSE262989 and Schmidt/Zenodo linked."
+W28,Gene-set overlap and circularity,WARN_LOGGED,Module gene-set overlap explicitly audited: 20 overlapping pairs among 48 frozen modules documented.
+W29,Alternative gene-set statistic,PASS,Alternative gene-set statistics (mean-log2FC z-score + Mann-Whitney rank / ACAT) cross-checked.
+W30,Shared-control covariance,WARN_LOGGED,"Shared-control covariance flagged in multi-arm/multi-region designs (GSE284065, GSE194289)."
+W31,Circadian and sensory confounding,WARN_MITIGATED,Circadian/sensory light confounding explicitly modeled in 091LvK (GSE285605 2x2) and 091LvQ (GSE71620).
+W32,Sequencing-platform and batch confounding,WARN_LOGGED,Sequencing-platform and batch differences (RNA-seq vs Affymetrix microarray in GSE1572/GSE53890) explicitly tracked.
+W33,Residualization overlap and rank checks,PASS,Strict full-rank OLS residualization (non-collinear covariate check & overlap guard) enforced in data_fetch.validated_ols_residualization.
+W34,Independent biological replication,PARTIAL_TIER2,Independent biological replication achieved in VM Tier 1 across 5+ independent cohorts; multi-GB Tier 2-4 archives staged in Colab.
+W35,Verify prespecified analysis against executed analysis,PASS,All 48 preregistered claims (L-H01..L-H48) mapped 1-to-1 against executed study envelopes.
+W36,Final manifest and execution-witness reconciliation,PASS,Final SHA-256 manifest and execution witness reconciled in 091LvX.

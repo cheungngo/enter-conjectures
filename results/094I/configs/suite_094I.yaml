@@ -1,0 +1,44 @@
+programme: "094I"
+programme_name: "PTSD Molecular Resilience, Epigenomics & Neuropsychiatric Systems Atlas"
+version: "2.0.0"
+parent_programme: "094_PTSD_epi"
+
+governance:
+  specification: "ENTER-SIS-4.4"
+  PUBLIC_DATA_ONLY: true
+  ANONYMOUS_DOWNLOAD_ONLY: true
+  CONTROLLED_ACCESS_DATA: false
+  PRIVATE_INPUTS: false
+  SYNTHETIC_BIOLOGICAL_OBSERVATIONS: false
+  MISSING_AS_ZERO: false
+  BAR_INCREMENT: 0
+
+google_drive:
+  mount_point: "/content/drive"
+  studies_root: "/content/drive/MyDrive/Dr Uccello/00_Studies"
+  programme_dir: "/content/drive/MyDrive/Dr Uccello/00_Studies/094_PTSD_epi/094I_Atlas"
+  cache_subdir: "cache_public"
+  results_subdir: "results_v2"
+  enable_stage2_heavy_archives: false
+
+statistics:
+  BH_FDR: 0.05
+  CONFIDENCE_LEVEL: 0.95
+  BOOTSTRAP_ITERATIONS: 2000
+  PERMUTATION_ITERATIONS: 2000
+  RANDOM_SEED: 94094
+  DONOR_LEVEL_INFERENCE: true
+  COHORT_OVERLAP_AUDIT: true
+  MULTIPLE_TESTING_CORRECTION: true
+  LEAVE_ONE_DRIVER_OUT: true
+  LEAVE_ONE_COHORT_OUT: true
+  PRIOR_SENSITIVITY: [1.0e-6, 1.0e-5, 1.0e-4]
+
+prediction:
+  NESTED_CV: true
+  OUTER_FOLDS: 5
+  INNER_FOLDS: 5
+  GROUP_BY_DONOR: true
+  TRAIN_ONLY_SCALING: true
+  TRAIN_ONLY_FEATURE_SELECTION: true
+  EXTERNAL_VALIDATION_REQUIRED: true

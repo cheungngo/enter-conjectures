@@ -1,0 +1,154 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvN",
+  "title": "Expanded OpenFDA FAERS Element-Wise True-PS & ClinicalTrials.gov v2 Audit",
+  "track": "Track V \u2014 Pharmacology & Safety",
+  "timestamp_utc": "2026-12-21T17:15:29.949107+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M1",
+  "evidence_grade": "B",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "openfda_element_wise_true_ps_audit"
+  ],
+  "datasets": [
+    {
+      "source": "Live OpenFDA FAERS REST API + ClinicalTrials.gov v2 API"
+    }
+  ],
+  "primary_results": {
+    "openfda_element_wise_true_ps": [
+      {
+        "drug": "RILUZOLE",
+        "role": "CGR_GluClear_Backbone",
+        "total_faers_reports": 1901,
+        "neuropsych_fatigue_reports": 0,
+        "neuropsych_share_pct": 0.0,
+        "element_verified_sampled_n": 0,
+        "element_verified_true_ps_n": 0,
+        "element_verified_true_ps_pct": null
+      },
+      {
+        "drug": "DEXTROMETHORPHAN",
+        "role": "CGR_Core_NMDA_SERT_SIGMAR1",
+        "total_faers_reports": 16243,
+        "neuropsych_fatigue_reports": 0,
+        "neuropsych_share_pct": 0.0,
+        "element_verified_sampled_n": 0,
+        "element_verified_true_ps_n": 0,
+        "element_verified_true_ps_pct": null
+      },
+      {
+        "drug": "BUPROPION",
+        "role": "NDRI_Comparator",
+        "total_faers_reports": 80851,
+        "neuropsych_fatigue_reports": 0,
+        "neuropsych_share_pct": 0.0,
+        "element_verified_sampled_n": 0,
+        "element_verified_true_ps_n": 0,
+        "element_verified_true_ps_pct": null
+      },
+      {
+        "drug": "LITHIUM",
+        "role": "CGR_GSK3B_Comparator",
+        "total_faers_reports": 44405,
+        "neuropsych_fatigue_reports": 0,
+        "neuropsych_share_pct": 0.0,
+        "element_verified_sampled_n": 0,
+        "element_verified_true_ps_n": 0,
+        "element_verified_true_ps_pct": null
+      },
+      {
+        "drug": "MEMANTINE",
+        "role": "CGR_NMDA_Comparator",
+        "total_faers_reports": 17440,
+        "neuropsych_fatigue_reports": 0,
+        "neuropsych_share_pct": 0.0,
+        "element_verified_sampled_n": 0,
+        "element_verified_true_ps_n": 0,
+        "element_verified_true_ps_pct": null
+      },
+      {
+        "drug": "GALANTAMINE",
+        "role": "Maca_T4_Cholinergic_Proxy",
+        "total_faers_reports": 3643,
+        "neuropsych_fatigue_reports": 0,
+        "neuropsych_share_pct": 0.0,
+        "element_verified_sampled_n": 0,
+        "element_verified_true_ps_n": 0,
+        "element_verified_true_ps_pct": null
+      },
+      {
+        "drug": "MIFEPRISTONE",
+        "role": "Maca_T2_GR_Proxy",
+        "total_faers_reports": 4676,
+        "neuropsych_fatigue_reports": 0,
+        "neuropsych_share_pct": 0.0,
+        "element_verified_sampled_n": 0,
+        "element_verified_true_ps_n": 0,
+        "element_verified_true_ps_pct": null
+      },
+      {
+        "drug": "ACETYLCYSTEINE",
+        "role": "CGR_Redox_NAC",
+        "total_faers_reports": 11161,
+        "neuropsych_fatigue_reports": 0,
+        "neuropsych_share_pct": 0.0,
+        "element_verified_sampled_n": 0,
+        "element_verified_true_ps_n": 0,
+        "element_verified_true_ps_pct": null
+      },
+      {
+        "drug": "MODAFINIL",
+        "role": "Wakefulness_Comparator",
+        "total_faers_reports": 17101,
+        "neuropsych_fatigue_reports": 3045,
+        "neuropsych_share_pct": 17.81,
+        "element_verified_sampled_n": 100,
+        "element_verified_true_ps_n": 25,
+        "element_verified_true_ps_pct": 25.0
+      }
+    ],
+    "clinicaltrials_v2_coverage": {
+      "Lepidium_meyenii": {
+        "total_trials": 27,
+        "sample_size": 20,
+        "sample_with_results": 2
+      },
+      "fatigue_mitochondria": {
+        "total_trials": 299,
+        "sample_size": 20,
+        "sample_with_results": 3
+      },
+      "post_covid_fatigue": {
+        "total_trials": 548,
+        "sample_size": 20,
+        "sample_with_results": 2
+      }
+    }
+  },
+  "secondary_results": {},
+  "limitations": [
+    "FAERS reporting shares and True-PS rates are spontaneous reporting disproportionality metrics, NOT clinical incidence, causality, or comparative safety."
+  ],
+  "bot_miss_sentinels": []
+}

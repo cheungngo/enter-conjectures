@@ -1,0 +1,506 @@
+{
+  "schema": "ENTER-SHA256-MANIFEST/2.0",
+  "suite": "091J",
+  "suite_version": "2.0.0",
+  "repo_version": "44.0.0",
+  "enter_sis_version": "4.4",
+  "enter_genomics_version": "0.10.0",
+  "file_count": 70,
+  "figure_count": 8,
+  "files": {
+    "091J_48_CLAIMS.csv": "af7e74a58cb141fccc15ab829480003f5c75976f26ea1baf71ae6b9831f02655",
+    "091J_BOT_MISS_LEDGER.csv": "d45d17113887cdc5831d4f8af5c80d85e9907a69172c8c8770f59e4d1432a673",
+    "091J_EVIDENCE_ATLAS.graphml": "14724075434b4a467d5ecf4f6c1725ff016956dfede5cbe8cd9c10028156e2ce",
+    "091J_EXECUTION_WITNESS.json": "f4285f30129ac0d834777bd0c9a4fa8cc2955f52e09a5ff08758a81d5eb05973",
+    "091J_FROZEN_MODULES.json": "986306904e9471379e652487a63cf3594a83883d953014815999eb1e74382203",
+    "091J_MASTER_SUMMARY.json": "33cdba5c51acf04da08886e49f78246907d4aed433148b610c9d8d031011ed36",
+    "091J_MASTER_SUMMARY.md": "c580e48c139ac91c8fe7b98f58bccd3c17db21f867e5917d26999b1613a1498d",
+    "091Jv0/091Jv0_manifest.json": "e222753d2a5a1bbe963868e0e36577b8734b76cb86a4e5f27c32058fa9c925b2",
+    "091JvA/091JvA_animal_library_map.csv": "d66f4f0fce6d23caf0a0d09478b394000d35ae7c63e6b5eebd7172a890ad1cbd",
+    "091JvA/091JvA_regulatory_link_confidence.csv": "2b7d770b74fa2fdc416b0c12aaf41c2e5e82daaff0e33b97891b24a9d1c679d2",
+    "091JvA/091JvA_results.json": "e48f776a5ddcf1622272142ce03bd81027f22a843fd301c5e1d3058c143ab573",
+    "091JvB/091JvB_candidate_tost_equivalence.csv": "e3e76fe54ebdca8be9520038ad61308ab2b39a5d9cb533316a432133783907a9",
+    "091JvB/091JvB_results.json": "51cc6b82f45eb972de8ce318a37a229bf3597414ba303e46f5f57d9ef425f719",
+    "091JvC/091JvC_frozen_24module_matrix.csv": "329609e6530a9cc66d20fa058432822a382bbaf3fbeea38bdbcba66c1db742a9",
+    "091JvC/091JvC_results.json": "6b4724472a9f4afcbf1ab792169bfea16e8930118102de7bb72f1ccf0f2f23ac",
+    "091JvD/091JvD_cell_composition_animal_level.csv": "1262b69969e513fcd3a3a2dd7d7899ded291050d1da691eba508ceaa512429f0",
+    "091JvD/091JvD_results.json": "0ddeaf3ca39b73edb851c9539cc45d71bb70e26aaf48acf213656c07142976f4",
+    "091JvE/091JvE_gse281878_factorial_design.csv": "a0aa8a35ac4bc80e04f59b4698b34b03bd44acba1a5a37961832c5a702483102",
+    "091JvE/091JvE_results.json": "d758917f008606e90c3149da60bb11579893788e29c75c8ae6c7421a586913a5",
+    "091JvF/091JvF_F1_5region_glucocorticoid_vs_plasticity.csv": "5a89a9b00bf31a108a7d80ba2258bb1ad5ad3f009acdd2e70e10d16825bd2790",
+    "091JvF/091JvF_results.json": "3c2070c8aaf010eddabbde9e623611d3830d5921bc10d6223f4517994f4f1b1d",
+    "091JvG/091JvG_24module_5disorder_enrichment.csv": "c9dab49ddad680fcba28e1fe742433c4ffc60f44e83063817bdac204ea3ca186",
+    "091JvG/091JvG_candidate_15_5disorder_genetics.csv": "6ebcd6bf46e725995b50d63a11da9f07629599bfb623d2b92920e3274214aee5",
+    "091JvG/091JvG_results.json": "e3014753b169eb485187658c25be44db6db810c39f502be7c346bd25507abcfc",
+    "091JvH/091JvH_15locus_coloc_status.csv": "b5f4d291316cb73596027debd495848dc96df3364f9d17142885f6fd2483250f",
+    "091JvH/091JvH_eqtl_r8_brain_datasets.csv": "49df237c4e1e1d36146f3625faa76f4388814f42eaf9593beb03c58c5874b5b6",
+    "091JvH/091JvH_results.json": "bb66a43c672e725c04dac90cdaafe60c8cea94d9bb8b465454147fc82d70d2a8",
+    "091JvI/091JvI_24module_gtex_v10_regional.csv": "29c2100837ca25a2214a02da88ee50f662c7a09ff1bad806ae1a62d1087d75d1",
+    "091JvI/091JvI_candidate_15_gtex_v10_tau.csv": "cbe09a19a6af47e2ca8f1222ddabbbd1d3ee6d47a7c311046b87bbce0825b7a1",
+    "091JvI/091JvI_results.json": "9d9ac0a39bdf9fa264a47969af517b659af76b4edb201bbc5fa2c75fc08a1f59",
+    "091JvJ/091JvJ_chembl_htr2a_htr2b_pharmacology.csv": "602c44078a8a0d20357dffe4faca1e4c3454d2807dbb1cf170b07be21994e388",
+    "091JvJ/091JvJ_pdb_structure_verification.csv": "bcc10aed5df9c5c4e5c6af343761ef3d42bf55531b5881988324665ef7604f1b",
+    "091JvJ/091JvJ_results.json": "533b4b35bb345b0ef88cca03d51f8cbd1fb0c70e7d779c8112dba403e916a2cf",
+    "091JvK/091JvK_24module_ortholog_conservation.csv": "4a10e3690b8568be64e7be25c3f6155828650d5d116870ac9f618a857f52c252",
+    "091JvK/091JvK_candidate_15_ortholog_retention.csv": "a967ec9c4bb3f8e6eae8518d74c0ad09690f874a64bb2ffc09aef3c9f5f5ab2c",
+    "091JvK/091JvK_results.json": "ce23821568f8a9dc647f75f812f7f5863b75e46ff8d1c7fe38986cb3e04bff1a",
+    "091JvL/091JvL_openfda_faers_disproportionality.csv": "4aba11c14e99b48d414328d6ce6b681c27f71a76f478e0183b24aba99565700d",
+    "091JvL/091JvL_results.json": "3b8891521c09c06b0ca92c052da70a2b0ee9ea619fc0b28e9cf889103cf89172",
+    "091JvM/091JvM_gse286904_cre_timepoint_riboRNA.csv": "51482d6b8ca1589624adb9c47a3522570ee1ce717ee8e2b21d7891a44f6f1acb",
+    "091JvM/091JvM_results.json": "53f183fba656b04827b14be49a2d0ded0f45b6b6aee211d558caedfbc80a9937",
+    "091JvN/091JvN_compartment_vs_neuronal.csv": "b32207d3ee732902eca5b3473d45e796c09795f6081c63e7efc51ba6a0e35d03",
+    "091JvN/091JvN_results.json": "64af5781898e34ecc240699f296cb64cc5d1177a6dca07d5919123ba6ff74050",
+    "091JvO/091JvO_24module_cortical_vs_wm_localization.csv": "4b21b8b115f449fec30f4b8fcb98ece9c7da95c191f610882ff4737ad8a04fef",
+    "091JvO/091JvO_results.json": "f89ef1535501236155edc302940bfa7b1864e2464391f394cb7524099ca6f12c",
+    "091JvP/091JvP_human_ipsc_24module_scores.csv": "5bdc0a30caaa7ef447e3d6f613f55336621d31f78e825010cf7184a5d5cd5b12",
+    "091JvP/091JvP_results.json": "d582f14b7ab429e3028b40997430aa10146c85d637f066f73fe2f72b24a39f06",
+    "091JvQ/091JvQ_mitocarta3_axes_by_cohort.csv": "4db22ae5e338b02d7c625c10af149262a5f2f32cd2357a8773d56cda2f3cfbd3",
+    "091JvQ/091JvQ_results.json": "defe6477a86778f02b992494079378651d3a6f2fd5485ef20f31d8796c160871",
+    "091JvR/091JvR_results.json": "d5cdc8cc9a5aa428c838b466b49cc4718c84ff100dad6550a3cdbcbcb752d200",
+    "091JvR/091JvR_zero_refit_generalization.csv": "e3cba2e7cc8a8aa59e4ac699057e2e59787b9bce05ac6a01047d864847e9b2b8",
+    "091JvS/091JvS_ei_glial_decomposition.csv": "5bda811f1080bb3bf33e6e5738c2c2e774ff42c2bf818219206d59486b4b2c84",
+    "091JvS/091JvS_results.json": "9671d6a590537f36b52fabbd8588a7fc2f09d2e96f989852a9a45e39350f2a33",
+    "091JvT/091JvT_results.json": "227b96f7b0e12b04ac1c2c96f3b416a126a76118815a4bd25abe9d7e132bf504",
+    "091JvT/091JvT_sensory_and_ieg_specificity.csv": "5dc474681fc0b4e70ce9a48ae05ec867a804cb83b28e8ab444a15811eece0981",
+    "091JvU/091JvU_results.json": "e196b70417bb20c681978ba670f35d3a7ec455d66a06e818121464bab6c51cee",
+    "091JvU/091JvU_specificity_and_pleiotropy.csv": "cc821cac228fa0b4d86865d4cea59caa581b3d674bd20a34c829049ffa4725a3",
+    "091JvV/091JvV_clinicaltrials_v2_summary.csv": "7d159ee9313fadc519bf50246997668ef3f0ea8d86c3b6000171b051577a6e7b",
+    "091JvV/091JvV_psilocybin_indication_trials.csv": "fa1bb4fb5a1ae80243d2c444086eeb632c50f724480e1d49d53c041184e794ac",
+    "091JvV/091JvV_results.json": "604f7c978b3d21ccf786458dfedd81a5625346b7ad4542d4308e116f02278c24",
+    "091JvW/091JvW_24_forensic_audits.csv": "0872283d57071014d40cf72ae6de8b003efa62b16ef808f51dc595ed705752bd",
+    "091JvW/091JvW_results.json": "07c25d1f45b149b8d89041078496dc6097b72ead5f4ceee3763b2491e5cf9f7c",
+    "091JvX/091JvX_results.json": "0a4490b3c405fe28180aaca9e66a1e3fa33bcf68bd8999d8b6a169e684925258",
+    "figures/Fig01_Frozen24_Cohort_Heatmap.png": "876b171ef1419c465de4e7d3acb52c6c71e3aa0c416b87a511ecd2df74bd349e",
+    "figures/Fig02_Pseudoreplication_091JvD.png": "34b0826ee5a3129c28c7dc499a8a7825c0b2e449d3bc9c161e34aeb0f170827a",
+    "figures/Fig03_FiveRegion_GC_and_Sensory_091JvF_091JvT.png": "4d88bd4e65a0853d3985cfe48ea58d16241cc23a18ba1084e639ac5255aa62d7",
+    "figures/Fig04_Psychiatric_Genetics_5Disorders_091JvG_091JvU.png": "b3d51a0e29658729846d25937c6292f180d61f385c56ae1a1e75c374bc80a932",
+    "figures/Fig05_Human_iPSC_and_Cortical_Localization_091JvP_091JvO.png": "ab639406839d7a2dcaa07190e030dd0473043bf77c5b8b8992ee0d280f8b74c1",
+    "figures/Fig06_Ortholog_Falsification_and_NegControls_091JvK_091JvW.png": "2b93faea0883fe95a0d0a43ea97440ae77acc15c2d87385d34029eba7ee7f3b7",
+    "figures/Fig07_ClinicalTrials_and_FAERS_091JvV_091JvL.png": "0d051460ec543a35556712761d5e4058ea58a6600a09ccd9a58c9d831bc0a1e9",
+    "figures/Fig08_Master_48Claims_24Audits_091JvW_091JvX.png": "34667d32ff1bebb52ae47d6275bfbd8fe26abe30cce9247e972bddb2dc39bf43"
+  },
+  "sha256": {
+    "091J_48_CLAIMS.csv": "af7e74a58cb141fccc15ab829480003f5c75976f26ea1baf71ae6b9831f02655",
+    "091J_BOT_MISS_LEDGER.csv": "d45d17113887cdc5831d4f8af5c80d85e9907a69172c8c8770f59e4d1432a673",
+    "091J_EVIDENCE_ATLAS.graphml": "14724075434b4a467d5ecf4f6c1725ff016956dfede5cbe8cd9c10028156e2ce",
+    "091J_EXECUTION_WITNESS.json": "f4285f30129ac0d834777bd0c9a4fa8cc2955f52e09a5ff08758a81d5eb05973",
+    "091J_FROZEN_MODULES.json": "986306904e9471379e652487a63cf3594a83883d953014815999eb1e74382203",
+    "091J_MASTER_SUMMARY.json": "33cdba5c51acf04da08886e49f78246907d4aed433148b610c9d8d031011ed36",
+    "091J_MASTER_SUMMARY.md": "c580e48c139ac91c8fe7b98f58bccd3c17db21f867e5917d26999b1613a1498d",
+    "091Jv0/091Jv0_manifest.json": "e222753d2a5a1bbe963868e0e36577b8734b76cb86a4e5f27c32058fa9c925b2",
+    "091JvA/091JvA_animal_library_map.csv": "d66f4f0fce6d23caf0a0d09478b394000d35ae7c63e6b5eebd7172a890ad1cbd",
+    "091JvA/091JvA_regulatory_link_confidence.csv": "2b7d770b74fa2fdc416b0c12aaf41c2e5e82daaff0e33b97891b24a9d1c679d2",
+    "091JvA/091JvA_results.json": "e48f776a5ddcf1622272142ce03bd81027f22a843fd301c5e1d3058c143ab573",
+    "091JvB/091JvB_candidate_tost_equivalence.csv": "e3e76fe54ebdca8be9520038ad61308ab2b39a5d9cb533316a432133783907a9",
+    "091JvB/091JvB_results.json": "51cc6b82f45eb972de8ce318a37a229bf3597414ba303e46f5f57d9ef425f719",
+    "091JvC/091JvC_frozen_24module_matrix.csv": "329609e6530a9cc66d20fa058432822a382bbaf3fbeea38bdbcba66c1db742a9",
+    "091JvC/091JvC_results.json": "6b4724472a9f4afcbf1ab792169bfea16e8930118102de7bb72f1ccf0f2f23ac",
+    "091JvD/091JvD_cell_composition_animal_level.csv": "1262b69969e513fcd3a3a2dd7d7899ded291050d1da691eba508ceaa512429f0",
+    "091JvD/091JvD_results.json": "0ddeaf3ca39b73edb851c9539cc45d71bb70e26aaf48acf213656c07142976f4",
+    "091JvE/091JvE_gse281878_factorial_design.csv": "a0aa8a35ac4bc80e04f59b4698b34b03bd44acba1a5a37961832c5a702483102",
+    "091JvE/091JvE_results.json": "d758917f008606e90c3149da60bb11579893788e29c75c8ae6c7421a586913a5",
+    "091JvF/091JvF_F1_5region_glucocorticoid_vs_plasticity.csv": "5a89a9b00bf31a108a7d80ba2258bb1ad5ad3f009acdd2e70e10d16825bd2790",
+    "091JvF/091JvF_results.json": "3c2070c8aaf010eddabbde9e623611d3830d5921bc10d6223f4517994f4f1b1d",
+    "091JvG/091JvG_24module_5disorder_enrichment.csv": "c9dab49ddad680fcba28e1fe742433c4ffc60f44e83063817bdac204ea3ca186",
+    "091JvG/091JvG_candidate_15_5disorder_genetics.csv": "6ebcd6bf46e725995b50d63a11da9f07629599bfb623d2b92920e3274214aee5",
+    "091JvG/091JvG_results.json": "e3014753b169eb485187658c25be44db6db810c39f502be7c346bd25507abcfc",
+    "091JvH/091JvH_15locus_coloc_status.csv": "b5f4d291316cb73596027debd495848dc96df3364f9d17142885f6fd2483250f",
+    "091JvH/091JvH_eqtl_r8_brain_datasets.csv": "49df237c4e1e1d36146f3625faa76f4388814f42eaf9593beb03c58c5874b5b6",
+    "091JvH/091JvH_results.json": "bb66a43c672e725c04dac90cdaafe60c8cea94d9bb8b465454147fc82d70d2a8",
+    "091JvI/091JvI_24module_gtex_v10_regional.csv": "29c2100837ca25a2214a02da88ee50f662c7a09ff1bad806ae1a62d1087d75d1",
+    "091JvI/091JvI_candidate_15_gtex_v10_tau.csv": "cbe09a19a6af47e2ca8f1222ddabbbd1d3ee6d47a7c311046b87bbce0825b7a1",
+    "091JvI/091JvI_results.json": "9d9ac0a39bdf9fa264a47969af517b659af76b4edb201bbc5fa2c75fc08a1f59",
+    "091JvJ/091JvJ_chembl_htr2a_htr2b_pharmacology.csv": "602c44078a8a0d20357dffe4faca1e4c3454d2807dbb1cf170b07be21994e388",
+    "091JvJ/091JvJ_pdb_structure_verification.csv": "bcc10aed5df9c5c4e5c6af343761ef3d42bf55531b5881988324665ef7604f1b",
+    "091JvJ/091JvJ_results.json": "533b4b35bb345b0ef88cca03d51f8cbd1fb0c70e7d779c8112dba403e916a2cf",
+    "091JvK/091JvK_24module_ortholog_conservation.csv": "4a10e3690b8568be64e7be25c3f6155828650d5d116870ac9f618a857f52c252",
+    "091JvK/091JvK_candidate_15_ortholog_retention.csv": "a967ec9c4bb3f8e6eae8518d74c0ad09690f874a64bb2ffc09aef3c9f5f5ab2c",
+    "091JvK/091JvK_results.json": "ce23821568f8a9dc647f75f812f7f5863b75e46ff8d1c7fe38986cb3e04bff1a",
+    "091JvL/091JvL_openfda_faers_disproportionality.csv": "4aba11c14e99b48d414328d6ce6b681c27f71a76f478e0183b24aba99565700d",
+    "091JvL/091JvL_results.json": "3b8891521c09c06b0ca92c052da70a2b0ee9ea619fc0b28e9cf889103cf89172",
+    "091JvM/091JvM_gse286904_cre_timepoint_riboRNA.csv": "51482d6b8ca1589624adb9c47a3522570ee1ce717ee8e2b21d7891a44f6f1acb",
+    "091JvM/091JvM_results.json": "53f183fba656b04827b14be49a2d0ded0f45b6b6aee211d558caedfbc80a9937",
+    "091JvN/091JvN_compartment_vs_neuronal.csv": "b32207d3ee732902eca5b3473d45e796c09795f6081c63e7efc51ba6a0e35d03",
+    "091JvN/091JvN_results.json": "64af5781898e34ecc240699f296cb64cc5d1177a6dca07d5919123ba6ff74050",
+    "091JvO/091JvO_24module_cortical_vs_wm_localization.csv": "4b21b8b115f449fec30f4b8fcb98ece9c7da95c191f610882ff4737ad8a04fef",
+    "091JvO/091JvO_results.json": "f89ef1535501236155edc302940bfa7b1864e2464391f394cb7524099ca6f12c",
+    "091JvP/091JvP_human_ipsc_24module_scores.csv": "5bdc0a30caaa7ef447e3d6f613f55336621d31f78e825010cf7184a5d5cd5b12",
+    "091JvP/091JvP_results.json": "d582f14b7ab429e3028b40997430aa10146c85d637f066f73fe2f72b24a39f06",
+    "091JvQ/091JvQ_mitocarta3_axes_by_cohort.csv": "4db22ae5e338b02d7c625c10af149262a5f2f32cd2357a8773d56cda2f3cfbd3",
+    "091JvQ/091JvQ_results.json": "defe6477a86778f02b992494079378651d3a6f2fd5485ef20f31d8796c160871",
+    "091JvR/091JvR_results.json": "d5cdc8cc9a5aa428c838b466b49cc4718c84ff100dad6550a3cdbcbcb752d200",
+    "091JvR/091JvR_zero_refit_generalization.csv": "e3cba2e7cc8a8aa59e4ac699057e2e59787b9bce05ac6a01047d864847e9b2b8",
+    "091JvS/091JvS_ei_glial_decomposition.csv": "5bda811f1080bb3bf33e6e5738c2c2e774ff42c2bf818219206d59486b4b2c84",
+    "091JvS/091JvS_results.json": "9671d6a590537f36b52fabbd8588a7fc2f09d2e96f989852a9a45e39350f2a33",
+    "091JvT/091JvT_results.json": "227b96f7b0e12b04ac1c2c96f3b416a126a76118815a4bd25abe9d7e132bf504",
+    "091JvT/091JvT_sensory_and_ieg_specificity.csv": "5dc474681fc0b4e70ce9a48ae05ec867a804cb83b28e8ab444a15811eece0981",
+    "091JvU/091JvU_results.json": "e196b70417bb20c681978ba670f35d3a7ec455d66a06e818121464bab6c51cee",
+    "091JvU/091JvU_specificity_and_pleiotropy.csv": "cc821cac228fa0b4d86865d4cea59caa581b3d674bd20a34c829049ffa4725a3",
+    "091JvV/091JvV_clinicaltrials_v2_summary.csv": "7d159ee9313fadc519bf50246997668ef3f0ea8d86c3b6000171b051577a6e7b",
+    "091JvV/091JvV_psilocybin_indication_trials.csv": "fa1bb4fb5a1ae80243d2c444086eeb632c50f724480e1d49d53c041184e794ac",
+    "091JvV/091JvV_results.json": "604f7c978b3d21ccf786458dfedd81a5625346b7ad4542d4308e116f02278c24",
+    "091JvW/091JvW_24_forensic_audits.csv": "0872283d57071014d40cf72ae6de8b003efa62b16ef808f51dc595ed705752bd",
+    "091JvW/091JvW_results.json": "07c25d1f45b149b8d89041078496dc6097b72ead5f4ceee3763b2491e5cf9f7c",
+    "091JvX/091JvX_results.json": "0a4490b3c405fe28180aaca9e66a1e3fa33bcf68bd8999d8b6a169e684925258",
+    "figures/Fig01_Frozen24_Cohort_Heatmap.png": "876b171ef1419c465de4e7d3acb52c6c71e3aa0c416b87a511ecd2df74bd349e",
+    "figures/Fig02_Pseudoreplication_091JvD.png": "34b0826ee5a3129c28c7dc499a8a7825c0b2e449d3bc9c161e34aeb0f170827a",
+    "figures/Fig03_FiveRegion_GC_and_Sensory_091JvF_091JvT.png": "4d88bd4e65a0853d3985cfe48ea58d16241cc23a18ba1084e639ac5255aa62d7",
+    "figures/Fig04_Psychiatric_Genetics_5Disorders_091JvG_091JvU.png": "b3d51a0e29658729846d25937c6292f180d61f385c56ae1a1e75c374bc80a932",
+    "figures/Fig05_Human_iPSC_and_Cortical_Localization_091JvP_091JvO.png": "ab639406839d7a2dcaa07190e030dd0473043bf77c5b8b8992ee0d280f8b74c1",
+    "figures/Fig06_Ortholog_Falsification_and_NegControls_091JvK_091JvW.png": "2b93faea0883fe95a0d0a43ea97440ae77acc15c2d87385d34029eba7ee7f3b7",
+    "figures/Fig07_ClinicalTrials_and_FAERS_091JvV_091JvL.png": "0d051460ec543a35556712761d5e4058ea58a6600a09ccd9a58c9d831bc0a1e9",
+    "figures/Fig08_Master_48Claims_24Audits_091JvW_091JvX.png": "34667d32ff1bebb52ae47d6275bfbd8fe26abe30cce9247e972bddb2dc39bf43"
+  },
+  "entries": [
+    {
+      "path": "091J_48_CLAIMS.csv",
+      "sha256": "af7e74a58cb141fccc15ab829480003f5c75976f26ea1baf71ae6b9831f02655",
+      "bytes": 11553
+    },
+    {
+      "path": "091J_BOT_MISS_LEDGER.csv",
+      "sha256": "d45d17113887cdc5831d4f8af5c80d85e9907a69172c8c8770f59e4d1432a673",
+      "bytes": 3899
+    },
+    {
+      "path": "091J_EVIDENCE_ATLAS.graphml",
+      "sha256": "14724075434b4a467d5ecf4f6c1725ff016956dfede5cbe8cd9c10028156e2ce",
+      "bytes": 42819
+    },
+    {
+      "path": "091J_EXECUTION_WITNESS.json",
+      "sha256": "f4285f30129ac0d834777bd0c9a4fa8cc2955f52e09a5ff08758a81d5eb05973",
+      "bytes": 643
+    },
+    {
+      "path": "091J_FROZEN_MODULES.json",
+      "sha256": "986306904e9471379e652487a63cf3594a83883d953014815999eb1e74382203",
+      "bytes": 12519
+    },
+    {
+      "path": "091J_MASTER_SUMMARY.json",
+      "sha256": "33cdba5c51acf04da08886e49f78246907d4aed433148b610c9d8d031011ed36",
+      "bytes": 4099
+    },
+    {
+      "path": "091J_MASTER_SUMMARY.md",
+      "sha256": "c580e48c139ac91c8fe7b98f58bccd3c17db21f867e5917d26999b1613a1498d",
+      "bytes": 3370
+    },
+    {
+      "path": "091Jv0/091Jv0_manifest.json",
+      "sha256": "e222753d2a5a1bbe963868e0e36577b8734b76cb86a4e5f27c32058fa9c925b2",
+      "bytes": 33657
+    },
+    {
+      "path": "091JvA/091JvA_animal_library_map.csv",
+      "sha256": "d66f4f0fce6d23caf0a0d09478b394000d35ae7c63e6b5eebd7172a890ad1cbd",
+      "bytes": 16634
+    },
+    {
+      "path": "091JvA/091JvA_regulatory_link_confidence.csv",
+      "sha256": "2b7d770b74fa2fdc416b0c12aaf41c2e5e82daaff0e33b97891b24a9d1c679d2",
+      "bytes": 2372
+    },
+    {
+      "path": "091JvA/091JvA_results.json",
+      "sha256": "e48f776a5ddcf1622272142ce03bd81027f22a843fd301c5e1d3058c143ab573",
+      "bytes": 9510
+    },
+    {
+      "path": "091JvB/091JvB_candidate_tost_equivalence.csv",
+      "sha256": "e3e76fe54ebdca8be9520038ad61308ab2b39a5d9cb533316a432133783907a9",
+      "bytes": 1850
+    },
+    {
+      "path": "091JvB/091JvB_results.json",
+      "sha256": "51cc6b82f45eb972de8ce318a37a229bf3597414ba303e46f5f57d9ef425f719",
+      "bytes": 6479
+    },
+    {
+      "path": "091JvC/091JvC_frozen_24module_matrix.csv",
+      "sha256": "329609e6530a9cc66d20fa058432822a382bbaf3fbeea38bdbcba66c1db742a9",
+      "bytes": 29567
+    },
+    {
+      "path": "091JvC/091JvC_results.json",
+      "sha256": "6b4724472a9f4afcbf1ab792169bfea16e8930118102de7bb72f1ccf0f2f23ac",
+      "bytes": 15048
+    },
+    {
+      "path": "091JvD/091JvD_cell_composition_animal_level.csv",
+      "sha256": "1262b69969e513fcd3a3a2dd7d7899ded291050d1da691eba508ceaa512429f0",
+      "bytes": 1581
+    },
+    {
+      "path": "091JvD/091JvD_results.json",
+      "sha256": "0ddeaf3ca39b73edb851c9539cc45d71bb70e26aaf48acf213656c07142976f4",
+      "bytes": 7969
+    },
+    {
+      "path": "091JvE/091JvE_gse281878_factorial_design.csv",
+      "sha256": "a0aa8a35ac4bc80e04f59b4698b34b03bd44acba1a5a37961832c5a702483102",
+      "bytes": 7326
+    },
+    {
+      "path": "091JvE/091JvE_results.json",
+      "sha256": "d758917f008606e90c3149da60bb11579893788e29c75c8ae6c7421a586913a5",
+      "bytes": 3471
+    },
+    {
+      "path": "091JvF/091JvF_F1_5region_glucocorticoid_vs_plasticity.csv",
+      "sha256": "5a89a9b00bf31a108a7d80ba2258bb1ad5ad3f009acdd2e70e10d16825bd2790",
+      "bytes": 910
+    },
+    {
+      "path": "091JvF/091JvF_results.json",
+      "sha256": "3c2070c8aaf010eddabbde9e623611d3830d5921bc10d6223f4517994f4f1b1d",
+      "bytes": 5850
+    },
+    {
+      "path": "091JvG/091JvG_24module_5disorder_enrichment.csv",
+      "sha256": "c9dab49ddad680fcba28e1fe742433c4ffc60f44e83063817bdac204ea3ca186",
+      "bytes": 8967
+    },
+    {
+      "path": "091JvG/091JvG_candidate_15_5disorder_genetics.csv",
+      "sha256": "6ebcd6bf46e725995b50d63a11da9f07629599bfb623d2b92920e3274214aee5",
+      "bytes": 1185
+    },
+    {
+      "path": "091JvG/091JvG_results.json",
+      "sha256": "e3014753b169eb485187658c25be44db6db810c39f502be7c346bd25507abcfc",
+      "bytes": 12819
+    },
+    {
+      "path": "091JvH/091JvH_15locus_coloc_status.csv",
+      "sha256": "b5f4d291316cb73596027debd495848dc96df3364f9d17142885f6fd2483250f",
+      "bytes": 1953
+    },
+    {
+      "path": "091JvH/091JvH_eqtl_r8_brain_datasets.csv",
+      "sha256": "49df237c4e1e1d36146f3625faa76f4388814f42eaf9593beb03c58c5874b5b6",
+      "bytes": 4860
+    },
+    {
+      "path": "091JvH/091JvH_results.json",
+      "sha256": "bb66a43c672e725c04dac90cdaafe60c8cea94d9bb8b465454147fc82d70d2a8",
+      "bytes": 4020
+    },
+    {
+      "path": "091JvI/091JvI_24module_gtex_v10_regional.csv",
+      "sha256": "29c2100837ca25a2214a02da88ee50f662c7a09ff1bad806ae1a62d1087d75d1",
+      "bytes": 1106
+    },
+    {
+      "path": "091JvI/091JvI_candidate_15_gtex_v10_tau.csv",
+      "sha256": "cbe09a19a6af47e2ca8f1222ddabbbd1d3ee6d47a7c311046b87bbce0825b7a1",
+      "bytes": 1531
+    },
+    {
+      "path": "091JvI/091JvI_results.json",
+      "sha256": "9d9ac0a39bdf9fa264a47969af517b659af76b4edb201bbc5fa2c75fc08a1f59",
+      "bytes": 13501
+    },
+    {
+      "path": "091JvJ/091JvJ_chembl_htr2a_htr2b_pharmacology.csv",
+      "sha256": "602c44078a8a0d20357dffe4faca1e4c3454d2807dbb1cf170b07be21994e388",
+      "bytes": 1657
+    },
+    {
+      "path": "091JvJ/091JvJ_pdb_structure_verification.csv",
+      "sha256": "bcc10aed5df9c5c4e5c6af343761ef3d42bf55531b5881988324665ef7604f1b",
+      "bytes": 1422
+    },
+    {
+      "path": "091JvJ/091JvJ_results.json",
+      "sha256": "533b4b35bb345b0ef88cca03d51f8cbd1fb0c70e7d779c8112dba403e916a2cf",
+      "bytes": 9388
+    },
+    {
+      "path": "091JvK/091JvK_24module_ortholog_conservation.csv",
+      "sha256": "4a10e3690b8568be64e7be25c3f6155828650d5d116870ac9f618a857f52c252",
+      "bytes": 2045
+    },
+    {
+      "path": "091JvK/091JvK_candidate_15_ortholog_retention.csv",
+      "sha256": "a967ec9c4bb3f8e6eae8518d74c0ad09690f874a64bb2ffc09aef3c9f5f5ab2c",
+      "bytes": 553
+    },
+    {
+      "path": "091JvK/091JvK_results.json",
+      "sha256": "ce23821568f8a9dc647f75f812f7f5863b75e46ff8d1c7fe38986cb3e04bff1a",
+      "bytes": 12709
+    },
+    {
+      "path": "091JvL/091JvL_openfda_faers_disproportionality.csv",
+      "sha256": "4aba11c14e99b48d414328d6ce6b681c27f71a76f478e0183b24aba99565700d",
+      "bytes": 4698
+    },
+    {
+      "path": "091JvL/091JvL_results.json",
+      "sha256": "3b8891521c09c06b0ca92c052da70a2b0ee9ea619fc0b28e9cf889103cf89172",
+      "bytes": 18584
+    },
+    {
+      "path": "091JvM/091JvM_gse286904_cre_timepoint_riboRNA.csv",
+      "sha256": "51482d6b8ca1589624adb9c47a3522570ee1ce717ee8e2b21d7891a44f6f1acb",
+      "bytes": 1339
+    },
+    {
+      "path": "091JvM/091JvM_results.json",
+      "sha256": "53f183fba656b04827b14be49a2d0ded0f45b6b6aee211d558caedfbc80a9937",
+      "bytes": 8412
+    },
+    {
+      "path": "091JvN/091JvN_compartment_vs_neuronal.csv",
+      "sha256": "b32207d3ee732902eca5b3473d45e796c09795f6081c63e7efc51ba6a0e35d03",
+      "bytes": 760
+    },
+    {
+      "path": "091JvN/091JvN_results.json",
+      "sha256": "64af5781898e34ecc240699f296cb64cc5d1177a6dca07d5919123ba6ff74050",
+      "bytes": 5908
+    },
+    {
+      "path": "091JvO/091JvO_24module_cortical_vs_wm_localization.csv",
+      "sha256": "4b21b8b115f449fec30f4b8fcb98ece9c7da95c191f610882ff4737ad8a04fef",
+      "bytes": 2250
+    },
+    {
+      "path": "091JvO/091JvO_results.json",
+      "sha256": "f89ef1535501236155edc302940bfa7b1864e2464391f394cb7524099ca6f12c",
+      "bytes": 8666
+    },
+    {
+      "path": "091JvP/091JvP_human_ipsc_24module_scores.csv",
+      "sha256": "5bdc0a30caaa7ef447e3d6f613f55336621d31f78e825010cf7184a5d5cd5b12",
+      "bytes": 3979
+    },
+    {
+      "path": "091JvP/091JvP_results.json",
+      "sha256": "d582f14b7ab429e3028b40997430aa10146c85d637f066f73fe2f72b24a39f06",
+      "bytes": 5382
+    },
+    {
+      "path": "091JvQ/091JvQ_mitocarta3_axes_by_cohort.csv",
+      "sha256": "4db22ae5e338b02d7c625c10af149262a5f2f32cd2357a8773d56cda2f3cfbd3",
+      "bytes": 2253
+    },
+    {
+      "path": "091JvQ/091JvQ_results.json",
+      "sha256": "defe6477a86778f02b992494079378651d3a6f2fd5485ef20f31d8796c160871",
+      "bytes": 5535
+    },
+    {
+      "path": "091JvR/091JvR_results.json",
+      "sha256": "d5cdc8cc9a5aa428c838b466b49cc4718c84ff100dad6550a3cdbcbcb752d200",
+      "bytes": 4315
+    },
+    {
+      "path": "091JvR/091JvR_zero_refit_generalization.csv",
+      "sha256": "e3cba2e7cc8a8aa59e4ac699057e2e59787b9bce05ac6a01047d864847e9b2b8",
+      "bytes": 1256
+    },
+    {
+      "path": "091JvS/091JvS_ei_glial_decomposition.csv",
+      "sha256": "5bda811f1080bb3bf33e6e5738c2c2e774ff42c2bf818219206d59486b4b2c84",
+      "bytes": 337
+    },
+    {
+      "path": "091JvS/091JvS_results.json",
+      "sha256": "9671d6a590537f36b52fabbd8588a7fc2f09d2e96f989852a9a45e39350f2a33",
+      "bytes": 1801
+    },
+    {
+      "path": "091JvT/091JvT_results.json",
+      "sha256": "227b96f7b0e12b04ac1c2c96f3b416a126a76118815a4bd25abe9d7e132bf504",
+      "bytes": 4299
+    },
+    {
+      "path": "091JvT/091JvT_sensory_and_ieg_specificity.csv",
+      "sha256": "5dc474681fc0b4e70ce9a48ae05ec867a804cb83b28e8ab444a15811eece0981",
+      "bytes": 571
+    },
+    {
+      "path": "091JvU/091JvU_results.json",
+      "sha256": "e196b70417bb20c681978ba670f35d3a7ec455d66a06e818121464bab6c51cee",
+      "bytes": 2332
+    },
+    {
+      "path": "091JvU/091JvU_specificity_and_pleiotropy.csv",
+      "sha256": "cc821cac228fa0b4d86865d4cea59caa581b3d674bd20a34c829049ffa4725a3",
+      "bytes": 1415
+    },
+    {
+      "path": "091JvV/091JvV_clinicaltrials_v2_summary.csv",
+      "sha256": "7d159ee9313fadc519bf50246997668ef3f0ea8d86c3b6000171b051577a6e7b",
+      "bytes": 748
+    },
+    {
+      "path": "091JvV/091JvV_psilocybin_indication_trials.csv",
+      "sha256": "fa1bb4fb5a1ae80243d2c444086eeb632c50f724480e1d49d53c041184e794ac",
+      "bytes": 26487
+    },
+    {
+      "path": "091JvV/091JvV_results.json",
+      "sha256": "604f7c978b3d21ccf786458dfedd81a5625346b7ad4542d4308e116f02278c24",
+      "bytes": 5198
+    },
+    {
+      "path": "091JvW/091JvW_24_forensic_audits.csv",
+      "sha256": "0872283d57071014d40cf72ae6de8b003efa62b16ef808f51dc595ed705752bd",
+      "bytes": 4586
+    },
+    {
+      "path": "091JvW/091JvW_results.json",
+      "sha256": "07c25d1f45b149b8d89041078496dc6097b72ead5f4ceee3763b2491e5cf9f7c",
+      "bytes": 2400
+    },
+    {
+      "path": "091JvX/091JvX_results.json",
+      "sha256": "0a4490b3c405fe28180aaca9e66a1e3fa33bcf68bd8999d8b6a169e684925258",
+      "bytes": 1864
+    },
+    {
+      "path": "figures/Fig01_Frozen24_Cohort_Heatmap.png",
+      "sha256": "876b171ef1419c465de4e7d3acb52c6c71e3aa0c416b87a511ecd2df74bd349e",
+      "bytes": 303368
+    },
+    {
+      "path": "figures/Fig02_Pseudoreplication_091JvD.png",
+      "sha256": "34b0826ee5a3129c28c7dc499a8a7825c0b2e449d3bc9c161e34aeb0f170827a",
+      "bytes": 146937
+    },
+    {
+      "path": "figures/Fig03_FiveRegion_GC_and_Sensory_091JvF_091JvT.png",
+      "sha256": "4d88bd4e65a0853d3985cfe48ea58d16241cc23a18ba1084e639ac5255aa62d7",
+      "bytes": 207364
+    },
+    {
+      "path": "figures/Fig04_Psychiatric_Genetics_5Disorders_091JvG_091JvU.png",
+      "sha256": "b3d51a0e29658729846d25937c6292f180d61f385c56ae1a1e75c374bc80a932",
+      "bytes": 194471
+    },
+    {
+      "path": "figures/Fig05_Human_iPSC_and_Cortical_Localization_091JvP_091JvO.png",
+      "sha256": "ab639406839d7a2dcaa07190e030dd0473043bf77c5b8b8992ee0d280f8b74c1",
+      "bytes": 281274
+    },
+    {
+      "path": "figures/Fig06_Ortholog_Falsification_and_NegControls_091JvK_091JvW.png",
+      "sha256": "2b93faea0883fe95a0d0a43ea97440ae77acc15c2d87385d34029eba7ee7f3b7",
+      "bytes": 223306
+    },
+    {
+      "path": "figures/Fig07_ClinicalTrials_and_FAERS_091JvV_091JvL.png",
+      "sha256": "0d051460ec543a35556712761d5e4058ea58a6600a09ccd9a58c9d831bc0a1e9",
+      "bytes": 192304
+    },
+    {
+      "path": "figures/Fig08_Master_48Claims_24Audits_091JvW_091JvX.png",
+      "sha256": "34667d32ff1bebb52ae47d6275bfbd8fe26abe30cce9247e972bddb2dc39bf43",
+      "bytes": 231362
+    }
+  ]
+}

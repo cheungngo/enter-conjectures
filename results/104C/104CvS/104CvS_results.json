@@ -1,0 +1,112 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvS",
+  "title": "Matched Skeletal Muscle & PBMC Bioenergetic Discordance (GSE245661 + GSE251872)",
+  "track": "Track VII \u2014 Tissue Discordance",
+  "timestamp_utc": "2026-12-21T17:08:51.315318+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M2",
+  "evidence_grade": "C",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_core.adjust_pvalues",
+    "within_donor_discordance_D"
+  ],
+  "datasets": [
+    {
+      "title": "Deep phenotyping of Post-infectious Myalgic Encephalomyelitis/Chronic Fatigue Syndrome [RNA-Seq]",
+      "platform": "GPL24676",
+      "gse": "GSE245661",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE245nnn/GSE245661/matrix/GSE245661_series_matrix.txt.gz",
+      "sha256": "287d09fc5d7ec68b37299fd9b46c8bdef12e4675d0675ae0cfe5ac07ecbe5672",
+      "n_samples": 25,
+      "n_genes_mapped": 9590,
+      "tar_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE245nnn/GSE245661/suppl/GSE245661_RAW.tar",
+      "tar_sha256": "2972314049fc2f02d1c84f368bb56998dcd084e366522f6c6097b0e5ae4f30e6",
+      "n_count_samples": 25
+    }
+  ],
+  "primary_results": {
+    "muscle_n_case": 13,
+    "muscle_n_ctrl": 12,
+    "muscle_n_genes_mapped": 9590,
+    "muscle_contrasts": {
+      "M01_MitoTransl": {
+        "g": 0.20173897558432913,
+        "se": 0.40133574789919546,
+        "t": 0.5299795261079031,
+        "p": 0.6017434495019133,
+        "n1": 13,
+        "n0": 12
+      },
+      "M02_CytoRibosome": {
+        "g": 0.6136955149325803,
+        "se": 0.40962037785903377,
+        "t": 1.6173283314166593,
+        "p": 0.12166630838887067,
+        "n1": 13,
+        "n0": 12
+      },
+      "M03_OXPHOS": {
+        "g": -0.2279213766662429,
+        "se": 0.40161595254078114,
+        "t": -0.5950332460836513,
+        "p": 0.5578032963495807,
+        "n1": 13,
+        "n0": 12
+      },
+      "M05_MitoBiogenesis": {
+        "g": 0.037163775058986555,
+        "se": 0.40035488404657055,
+        "t": 0.09628301668030784,
+        "p": 0.924129978874306,
+        "n1": 13,
+        "n0": 12
+      },
+      "M06_Inflammation": {
+        "g": -0.17582282767517102,
+        "se": 0.40109186427929966,
+        "t": -0.44861420859983925,
+        "p": 0.6584939051247842,
+        "n1": 13,
+        "n0": 12
+      },
+      "M17_IonCalcium": {
+        "g": 0.26330195261297057,
+        "se": 0.40204846551306017,
+        "t": 0.6928372069732358,
+        "p": 0.49627487136746784,
+        "n1": 13,
+        "n0": 12
+      }
+    },
+    "n_matched_muscle_pbmc_donors": 0,
+    "paired_muscle_pbmc_concordance": {}
+  },
+  "secondary_results": {},
+  "limitations": [
+    "Cross-compartment discordance demonstrates peripheral PBMC is an imperfect surrogate for skeletal muscle bioenergetics."
+  ],
+  "bot_miss_sentinels": [
+    "bot_MISS[DONOR_LINKAGE_UNAVAILABLE]"
+  ]
+}

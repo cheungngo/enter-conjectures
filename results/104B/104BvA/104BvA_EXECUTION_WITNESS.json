@@ -1,0 +1,41 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104B",
+  "suite_version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "study_id": "104BvA",
+  "timestamp_utc": "2026-12-21T15:30:55Z",
+  "status": "COMPLETED",
+  "locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "runtime": {
+    "python": "3.11.2",
+    "platform": "Linux-6.12.117+-x86_64-with-glibc2.36"
+  },
+  "inputs": [
+    "eQTL_Catalogue_R8_Meta",
+    "GTEx_API_v2",
+    "Ensembl_REST",
+    "GWAS_Catalog_REST"
+  ],
+  "outputs": [
+    {
+      "file": "104BvA_MULTI_PRIOR_COLOC.csv",
+      "bytes": 1001,
+      "sha256": "90b67f7be1d5f8246a20364bc0ddc98e498ff862640a4316588fd8c0430da1fc"
+    },
+    {
+      "file": "104BvA_SUMMARY.json",
+      "bytes": 344,
+      "sha256": "ef1735757514288c80dd0c519cc74a0758cffe829df1fb95b92064cd9d1e969f"
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,69 @@
+{
+  "study_id": "091JvW",
+  "title": "Forensic Audit Battery (W01-W24), 500 Matched Negative Controls & Driver Removal",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:41:57Z",
+  "enter_genomics_methods": [
+    "enter_core.leave_one_gene_out_jackknife",
+    "500_matched_negative_control_panels",
+    "24_point_forensic_audit_W01_W24"
+  ],
+  "mechanistic_ceiling": "Forensic audits identify true positive controls, exposure-context flags, and explicit bot_MISS boundaries without post-hoc refitting.",
+  "inputs": [
+    {
+      "source": "091Jv0..091JvV_live_results_and_GTEx_v10"
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvW/091JvW_results.json",
+    "results/091J/091JvW/091JvW_24_forensic_audits.csv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_forensic_audits": 24,
+    "audit_status_counts": {
+      "PASS": 15,
+      "FLAGGED": 6,
+      "PARTIAL_BOT_MISS": 3
+    },
+    "matched_negative_controls": {
+      "n_matched_panels": 500,
+      "target_ab_genes_in_gtex": 209,
+      "obs_ab_median_brain_to_body_ratio": 1.5088,
+      "null_median_brain_to_body_ratio": 0.8517,
+      "null_95th_brain_to_body_ratio": 0.9258,
+      "empirical_p_brain_enrichment": 0.001996007984031936,
+      "obs_ab_vs_cd_psychiatric_OR_diff": 0.624,
+      "empirical_p_ab_vs_cd_psychiatric_OR": 0.06387225548902195,
+      "survives_matched_negative_controls": false
+    },
+    "driver_removal": {
+      "ipsc_vs_rat235_full_rho": 0.7104,
+      "ipsc_vs_rat235_full_p": 0.00010030305766051828,
+      "lomo_min_rho": 0.6769,
+      "lomo_most_influential_module": "X03",
+      "lomo_all_positive_gt_0_60": true,
+      "enter_core_jackknife_ipsc": {
+        "ok": true,
+        "method": "jackknife_mean_fallback",
+        "full_stat": 0.738519182654901,
+        "min_loo": 0.6206632748379742,
+        "max_loo": 0.8819630873825197,
+        "driver_gene": "C04",
+        "driver_dependent": false
+      },
+      "p01_scz_hits_full": 7,
+      "p01_scz_logo_minus1_fisher_p": 5.046335085769734e-05,
+      "ab_total_psychiatric_hit_slots": 113,
+      "ab_hits_after_removing_15_candidates": 102,
+      "ab_hit_retention_fraction_after_15cand_removal": 0.9027,
+      "survives_driver_removal": true
+    },
+    "claim_H45_status": "NOT_SUPPORTED",
+    "claim_H46_status": "SUPPORTED_REPLICATED"
+  }
+}

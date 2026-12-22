@@ -1,0 +1,54 @@
+{
+  "study_id": "091LvU",
+  "title": "Evolutionary Conservation and Comparative Brain-Longevity Coupling",
+  "pillar": "V_Ageing_Genetics_Evolution",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:41:06Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED",
+    "DATA_AVAILABILITY_STATUS": "LIVE_VERIFIED_ANAGE_AND_NCBI",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_LIVE",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H41": "NOT_SUPPORTED",
+      "L-H42": "bot_MISS"
+    },
+    "REPLICATION_STATUS": "V4_COMPARATIVE_GENOMICS"
+  },
+  "enter_genomics_methods": [
+    "AnAge_mammalian_allometry",
+    "brain_expressed_matched_neuronal_ortholog_control"
+  ],
+  "mechanistic_ceiling": "Ortholog retention is not expression conservation and does not establish lifespan causality.",
+  "inputs": [
+    {
+      "accession": "AnAge_longevity"
+    },
+    {
+      "accession": "NCBI_gene_orthologs"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvU/091LvU_results.json"
+  ],
+  "bot_miss_entries": [
+    {
+      "field": "cross_species_quantitative_brain_expression",
+      "sentinel": "bot_MISS[CROSS_SPECIES_EXPRESSION_UNAVAILABLE]",
+      "reason": "AnAge provides life-history metrics only, not cross-species quantitative brain transcriptomes; L-H42 marked bot_MISS rather than conflating ortholog retention with expression conservation."
+    }
+  ],
+  "summary": {
+    "anage_total_species": 4645,
+    "anage_mammals_with_mass_and_lifespan": 1023,
+    "allometry_log10_slope": 0.1595,
+    "allometry_r": 0.7058,
+    "allometry_p": 4.673477302636365e-155,
+    "ncbi_genome_median_ortholog_species": 621.0,
+    "ncbi_familyAB_median_ortholog_species": 756.0,
+    "ncbi_brain_expressed_control_median": 824.0,
+    "p_familyAB_gt_brain_control": 1.0
+  }
+}

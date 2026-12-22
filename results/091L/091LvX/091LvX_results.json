@@ -1,0 +1,172 @@
+{
+  "study_id": "091LvX",
+  "title": "Competing Models (M0-M6), 48-Claim Adjudication, Evidence Atlas & SHA-256 Manifest",
+  "pillar": "Pillar VI: Specificity, Validation & Synthesis",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:42:27Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED",
+    "DATA_AVAILABILITY_STATUS": "LIVE_VERIFIED",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_48_CLAIMS_7_MODELS",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H47": "SUPPORTED_CROSS_CONTEXT",
+      "L-H48": "SUPPORTED_REPLICATED"
+    },
+    "REPLICATION_STATUS": "SYNTHESIZED_25_STUDIES"
+  },
+  "enter_genomics_methods": [
+    "competing_model_adjudication",
+    "evidence_atlas_graphml",
+    "sha256_manifest"
+  ],
+  "mechanistic_ceiling": "Programmatic synthesis of 25 live-executed studies; Tier 2-4 multi-GB archives clearly logged as bot_MISS.",
+  "inputs": [
+    {
+      "study_id": "091Lv0"
+    },
+    {
+      "study_id": "091LvA"
+    },
+    {
+      "study_id": "091LvB"
+    },
+    {
+      "study_id": "091LvC"
+    },
+    {
+      "study_id": "091LvD"
+    },
+    {
+      "study_id": "091LvE"
+    },
+    {
+      "study_id": "091LvF"
+    },
+    {
+      "study_id": "091LvG"
+    },
+    {
+      "study_id": "091LvH"
+    },
+    {
+      "study_id": "091LvI"
+    },
+    {
+      "study_id": "091LvJ"
+    },
+    {
+      "study_id": "091LvK"
+    },
+    {
+      "study_id": "091LvL"
+    },
+    {
+      "study_id": "091LvM"
+    },
+    {
+      "study_id": "091LvN"
+    },
+    {
+      "study_id": "091LvO"
+    },
+    {
+      "study_id": "091LvP"
+    },
+    {
+      "study_id": "091LvQ"
+    },
+    {
+      "study_id": "091LvR"
+    },
+    {
+      "study_id": "091LvS"
+    },
+    {
+      "study_id": "091LvT"
+    },
+    {
+      "study_id": "091LvU"
+    },
+    {
+      "study_id": "091LvV"
+    },
+    {
+      "study_id": "091LvW"
+    }
+  ],
+  "outputs": [
+    "091LvX_results.json",
+    "../091L_48_CLAIM_LEDGER.csv",
+    "../091L_BOT_MISS_LEDGER.csv",
+    "../091L_REPLICATION_MATRIX.csv",
+    "../091L_EVIDENCE_ATLAS.graphml",
+    "../091L_MASTER_SUMMARY.json",
+    "../091L_MASTER_SUMMARY.md",
+    "../SHA256_MANIFEST_091L.json"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "studies_synthesized": 25,
+    "total_claims": 48,
+    "verdict_distribution": {
+      "bot_MISS": 11,
+      "NOT_SUPPORTED": 7,
+      "SUPPORTED_CONTEXT_SPECIFIC": 12,
+      "SUPPORTED_COMPUTATIONAL_REPRODUCTION": 1,
+      "PROXY_ONLY": 5,
+      "SUPPORTED_CROSS_CONTEXT": 3,
+      "METABOLIC_CONFOUNDING_SENSITIVE": 1,
+      "SUPPORTED_CELL_TYPE_SPECIFIC": 2,
+      "SENSORY_CONTEXT_SENSITIVE": 1,
+      "SUPPORTED_REPLICATED": 5
+    },
+    "best_supported_model": "M6",
+    "competing_models": [
+      {
+        "model_id": "M0",
+        "name": "Pure Artifact / Null Model",
+        "status": "REJECTED",
+        "rationale": "Falsified by reproducible 5/48 module & 1,396-DEG signal in Schmidt human iPSC (091LvC) and live brain ageing/bioenergetic contrasts."
+      },
+      {
+        "model_id": "M1",
+        "name": "Universal Plasticity-Only Model",
+        "status": "REJECTED_TOO_NARROW",
+        "rationale": "Falsified by directional divergence across sensory light/dark (GSE285605), LSD x Abeta (GSE326966, rho=-0.380), and animal-level mPFC null (GSE283929)."
+      },
+      {
+        "model_id": "M2",
+        "name": "General Activity / IEG Confounding Model",
+        "status": "PARTIALLY_SUPPORTED",
+        "rationale": "Captures acute light/IEG component (091LvK), but fails to explain delayed RiboTag neuronal and human iPSC OXPHOS/Actin shifts."
+      },
+      {
+        "model_id": "M3",
+        "name": "Bioenergetic / Mitochondrial Primary Model",
+        "status": "PARTIALLY_SUPPORTED",
+        "rationale": "Strong signal in Schmidt iPSC (X03_OXPHOS z=+4.30, X04_MitoRNA z=+4.03) and MitoCarta pathways, interacting with plasticity & actin remodeling."
+      },
+      {
+        "model_id": "M4",
+        "name": "Neuroimmune / Astrocyte-Monocyte Axis Model",
+        "status": "PARTIALLY_SUPPORTED",
+        "rationale": "Supported in human/mouse monocyte & injury-endothelial comparisons (091LvO, 091LvP), context-dependent."
+      },
+      {
+        "model_id": "M5",
+        "name": "Anti-Ageing / Genome-Maintenance Model",
+        "status": "MIXED_CONFOUND_SENSITIVE",
+        "rationale": "Ageing inverse coupling (GSE71620/GSE1572/GSE53890) sensitive to OXPHOS/composition controls (091LvQ) and chromosome-aware permutations (091LvR)."
+      },
+      {
+        "model_id": "M6",
+        "name": "Context-Specific Multi-Lineage Plasticity + Bioenergetic + Neuroimmune Model",
+        "status": "BEST_SUPPORTED",
+        "rationale": "Integrates reproducible human iPSC OXPHOS/Actin shifts, sensory/state context dependence, glial/immune modularity, and strict mechanistic ceilings."
+      }
+    ]
+  }
+}

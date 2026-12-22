@@ -1,0 +1,108 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011C",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011CvA",
+  "title": "Earlier/Later Autism and ADHD Genetic Architecture",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-21T15:45:07.301203+00:00",
+  "python_version": "3.11.2",
+  "governance_flags": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "MANDATORY_LOGIN_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "PRIMARY_FDR": 0.05,
+    "BOOTSTRAP_ITERATIONS": 2000,
+    "PERMUTATION_ITERATIONS": 10000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false,
+    "SHA256_MANIFEST": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "Earlier_ASD",
+    "Later_ASD",
+    "SPARK_AgeDx",
+    "Grove_ASD",
+    "Demontis_ADHD"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_core.acat",
+    "enter_core.adjust_pvalues"
+  ],
+  "metrics": {
+    "delta_convergence": {
+      "n_shared_1mb_blocks": 2690,
+      "r_LaterASD_ADHD": 0.17102737549857236,
+      "r_EarlierASD_ADHD": 0.10513129419430332,
+      "delta_r": 0.06589608130426904,
+      "delta_r_ci95_lo": 0.011283982175142423,
+      "delta_r_ci95_hi": 0.12183341368404017,
+      "delta_r_p": 0.016977345206913408,
+      "r_LaterASD_ADHD_no_dense_ld": 0.16735027286238605,
+      "r_EarlierASD_ADHD_no_dense_ld": 0.102677748600056,
+      "delta_r_no_dense_ld": 0.06467252426233004,
+      "r_Earlier_vs_Later_ASD": 0.06620497342662598
+    },
+    "gwas_extractions": [
+      {
+        "trait": "Earlier_ASD",
+        "n_total_snps": 3164478,
+        "n_blocks": 2690,
+        "n_locus_snps": 6325,
+        "status": "EXTRACTED",
+        "sha256_raw": "d0dede3a75d33f1bf3585655c60ec6d79b440e9de450294509617714a9a271af",
+        "bytes_raw": 121255424
+      },
+      {
+        "trait": "Later_ASD",
+        "n_total_snps": 3164478,
+        "n_blocks": 2690,
+        "n_locus_snps": 6325,
+        "status": "EXTRACTED",
+        "sha256_raw": "b0c9dc2c4744607a81bb3e4238d0b1d49ab7de60cb656496c29e2e95270945f0",
+        "bytes_raw": 121428598
+      },
+      {
+        "trait": "SPARK_AgeDx",
+        "n_total_snps": 8536636,
+        "n_blocks": 2712,
+        "n_locus_snps": 23453,
+        "status": "EXTRACTED",
+        "sha256_raw": "87b401caacef0eb2143c8b3003da052570578fe064c7f527ce31bc8a9a5f2be9",
+        "bytes_raw": 233093666
+      },
+      {
+        "trait": "Grove_ASD",
+        "n_total_snps": 9112386,
+        "n_blocks": 2715,
+        "n_locus_snps": 27688,
+        "status": "EXTRACTED",
+        "sha256_raw": "fa30c2767d6f32a3482aa6bf3f223832f62a28a618a6b40a60475ffdde48086a",
+        "bytes_raw": 183397420
+      },
+      {
+        "trait": "Demontis_ADHD",
+        "n_total_snps": 6774224,
+        "n_blocks": 2707,
+        "n_locus_snps": 18419,
+        "status": "EXTRACTED",
+        "sha256_raw": "c58a96031ec44b1edba81c91d603037a2efd03fcd946531424866e3f5f1d40c5",
+        "bytes_raw": 200588408
+      }
+    ]
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011CvA/011CvA_cross_trait_block_concordance.csv",
+    "011CvA/011CvA_priority_locus_acat.csv"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011C",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011CvE",
+  "title": "Single-Nucleus Autism Cortical Decomposition (Velmeshev 2019)",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-21T15:56:39.099069+00:00",
+  "python_version": "3.11.2",
+  "governance_flags": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "MANDATORY_LOGIN_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "PRIMARY_FDR": 0.05,
+    "BOOTSTRAP_ITERATIONS": 2000,
+    "PERMUTATION_ITERATIONS": 10000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false,
+    "SHA256_MANIFEST": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "Velmeshev2019_UCSC_CellBrowser_104559_nuclei"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_core.adjust_pvalues",
+    "enter_cell.compute_gene_universe_certificate"
+  ],
+  "metrics": {
+    "n_nuclei_metadata": 104559,
+    "n_unique_donors": 31,
+    "n_cluster_module_tests": 408,
+    "n_fdr05_hits": 0,
+    "n_nominal_p05_hits": 17,
+    "top_hit": {
+      "cluster": "Oligodendrocytes",
+      "module": "S02",
+      "family": "Shared_Synaptic",
+      "n_asd_donors": 15,
+      "n_ctl_donors": 16,
+      "cohens_d": -1.0880316442254643,
+      "t_stat": -3.0038441209174156,
+      "p_value": 0.005742573494042561,
+      "q_fdr": 0.7322114944178819
+    }
+  },
+  "bot_misses": [
+    {
+      "study": "011CvE",
+      "sentinel": "bot_MISS[AGE_AT_DIAGNOSIS_UNAVAILABLE]",
+      "note": "Velmeshev 2019 provides age at death, not age at ASD diagnosis"
+    },
+    {
+      "study": "011CvE",
+      "sentinel": "bot_MISS[HEAD_CIRCUMFERENCE_UNAVAILABLE]",
+      "note": "Macrocephaly cannot be tested directly without head circumference"
+    }
+  ],
+  "outputs": [
+    "011CvE/011CvE_velmeshev_donor_pseudobulk_de.csv"
+  ]
+}

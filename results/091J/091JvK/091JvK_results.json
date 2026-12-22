@@ -1,0 +1,420 @@
+{
+  "study_id": "091JvK",
+  "title": "Cross-Species Conservation and Longevity-Coupling Audit",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:35:01Z",
+  "enter_genomics_methods": [
+    "NCBI_1to1_ortholog_audit",
+    "GTEx_brain_expression_matched_control"
+  ],
+  "mechanistic_ceiling": "ORTHOLOG_RETENTION != EXPRESSION_CONSERVATION != LIFESPAN_CAUSALITY. AnAge does not provide cross-species brain expression.",
+  "inputs": [
+    {
+      "accession": "NCBI_gene_orthologs.gz",
+      "n_human_genes": 20578
+    },
+    {
+      "accession": "AnAge_dataset.zip",
+      "n_mammals": 1023
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvK/091JvK_results.json",
+    "results/091J/091JvK/091JvK_candidate_15_ortholog_retention.csv",
+    "results/091J/091JvK/091JvK_24module_ortholog_conservation.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study": "091JvK",
+      "resource": "AnAge_cross_species_brain_transcriptome",
+      "sentinel": "bot_MISS[CROSS_SPECIES_EXPRESSION_UNAVAILABLE]",
+      "reason": "AnAge supplies species-level lifespan/body-mass life-history records only, not a cross-species brain transcriptome matrix. ORTHOLOG_RETENTION != EXPRESSION_CONSERVATION != LIFESPAN_CAUSALITY."
+    }
+  ],
+  "summary": {
+    "n_human_protein_coding_genes": 20578,
+    "genome_median_ortholog_species": 621.0,
+    "brain_expressed_median_ortholog_species": 824.0,
+    "plasticity_AB_median_ortholog_species": 756.0,
+    "p_plasticity_AB_vs_genome": 0.00017877146500425473,
+    "p_plasticity_AB_vs_brain_expressed": 0.9999932174405892,
+    "anage_mammalian_allometry": {
+      "n_species_total": 4645,
+      "n_mammals_with_mls_and_mass": 1023,
+      "allometry_log10_slope": 0.1595,
+      "allometry_r": 0.7058,
+      "allometry_p": 4.673477302636365e-155,
+      "human_mls_yrs": 122.5
+    },
+    "candidate_15_orthologs": [
+      {
+        "gene": "RHOA",
+        "ncbi_gene_id": "387",
+        "n_ortholog_species": 551,
+        "pct_rank_vs_genome": 41.8,
+        "mouse_ortholog": true,
+        "rat_ortholog": true
+      },
+      {
+        "gene": "RHOB",
+        "ncbi_gene_id": "388",
+        "n_ortholog_species": 502,
+        "pct_rank_vs_genome": 34.7,
+        "mouse_ortholog": true,
+        "rat_ortholog": true
+      },
+      {
+        "gene": "ERBB4",
+        "ncbi_gene_id": "2066",
+        "n_ortholog_species": 702,
+        "pct_rank_vs_genome": 54.0,
+        "mouse_ortholog": true,
+        "rat_ortholog": true
+      },
+      {
+        "gene": "PLEKHG3",
+        "ncbi_gene_id": "26030",
+        "n_ortholog_species": 526,
+        "pct_rank_vs_genome": 37.2,
+        "mouse_ortholog": true,
+        "rat_ortholog": true
+      },
+      {
+        "gene": "LDB2",
+        "ncbi_gene_id": "9079",
+        "n_ortholog_species": 829,
+        "pct_rank_vs_genome": 65.4,
+        "mouse_ortholog": true,
+        "rat_ortholog": true
+      },
+      {
+        "gene": "SPATA13",
+        "ncbi_gene_id": "221178",
+        "n_ortholog_species": 562,
+        "pct_rank_vs_genome": 46.2,
+        "mouse_ortholog": true,
+        "rat_ortholog": true
+      },
+      {
+        "gene": "TNR",
+        "ncbi_gene_id": "7143",
+        "n_ortholog_species": 869,
+        "pct_rank_vs_genome": 82.0,
+        "mouse_ortholog": true,
+        "rat_ortholog": true
+      },
+      {
+        "gene": "TENM2",
+        "ncbi_gene_id": "57451",
+        "n_ortholog_species": 540,
+        "pct_rank_vs_genome": 39.3,
+        "mouse_ortholog": true,
+        "rat_ortholog": true
+      },
+      {
+        "gene": "NEXN",
+        "ncbi_gene_id": "91624",
+        "n_ortholog_species": 883,
+        "pct_rank_vs_genome": 93.7,
+        "mouse_ortholog": true,
+        "rat_ortholog": true
+      },
+      {
+        "gene": "CCDC25",
+        "ncbi_gene_id": "55246",
+        "n_ortholog_species": 880,
+        "pct_rank_vs_genome": 91.3,
+        "mouse_ortholog": true,
+        "rat_ortholog": true
+      },
+      {
+        "gene": "KCNQ2",
+        "ncbi_gene_id": "3785",
+        "n_ortholog_species": 559,
+        "pct_rank_vs_genome": 44.7,
+        "mouse_ortholog": true,
+        "rat_ortholog": true
+      },
+      {
+        "gene": "CYP1A1",
+        "ncbi_gene_id": "1543",
+        "n_ortholog_species": 548,
+        "pct_rank_vs_genome": 41.0,
+        "mouse_ortholog": true,
+        "rat_ortholog": true
+      },
+      {
+        "gene": "GCH1",
+        "ncbi_gene_id": "2643",
+        "n_ortholog_species": 870,
+        "pct_rank_vs_genome": 82.7,
+        "mouse_ortholog": true,
+        "rat_ortholog": true
+      },
+      {
+        "gene": "GIGYF1",
+        "ncbi_gene_id": "64599",
+        "n_ortholog_species": 376,
+        "pct_rank_vs_genome": 29.5,
+        "mouse_ortholog": true,
+        "rat_ortholog": true
+      },
+      {
+        "gene": "CD40",
+        "ncbi_gene_id": "958",
+        "n_ortholog_species": 554,
+        "pct_rank_vs_genome": 42.7,
+        "mouse_ortholog": true,
+        "rat_ortholog": true
+      }
+    ],
+    "module_ortholog_summary": [
+      {
+        "module_id": "P01",
+        "family": "A_Plasticity",
+        "n_mapped": 18,
+        "median_ortholog_species": 630.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.3654078279673886,
+        "p_vs_brain_expressed": 0.9878765876904774
+      },
+      {
+        "module_id": "P02",
+        "family": "A_Plasticity",
+        "n_mapped": 17,
+        "median_ortholog_species": 783.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.11371629860814725,
+        "p_vs_brain_expressed": 0.8450457602831916
+      },
+      {
+        "module_id": "P03",
+        "family": "A_Plasticity",
+        "n_mapped": 18,
+        "median_ortholog_species": 845.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.012355074798408083,
+        "p_vs_brain_expressed": 0.3743766080528113
+      },
+      {
+        "module_id": "P04",
+        "family": "A_Plasticity",
+        "n_mapped": 17,
+        "median_ortholog_species": 841.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.004598775307090571,
+        "p_vs_brain_expressed": 0.20155393201498262
+      },
+      {
+        "module_id": "P05",
+        "family": "A_Plasticity",
+        "n_mapped": 17,
+        "median_ortholog_species": 561.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.3196695410872886,
+        "p_vs_brain_expressed": 0.9735052600999217
+      },
+      {
+        "module_id": "P06",
+        "family": "A_Plasticity",
+        "n_mapped": 19,
+        "median_ortholog_species": 647.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.47548649851447095,
+        "p_vs_brain_expressed": 0.9961520792747394
+      },
+      {
+        "module_id": "A01",
+        "family": "B_Cytoskeletal_ECM",
+        "n_mapped": 16,
+        "median_ortholog_species": 708.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.18195942050378644,
+        "p_vs_brain_expressed": 0.9147658829554772
+      },
+      {
+        "module_id": "A02",
+        "family": "B_Cytoskeletal_ECM",
+        "n_mapped": 18,
+        "median_ortholog_species": 701.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.2770894891296927,
+        "p_vs_brain_expressed": 0.9701608367931813
+      },
+      {
+        "module_id": "A03",
+        "family": "B_Cytoskeletal_ECM",
+        "n_mapped": 16,
+        "median_ortholog_species": 757.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.14192149349838756,
+        "p_vs_brain_expressed": 0.8782606883700537
+      },
+      {
+        "module_id": "A04",
+        "family": "B_Cytoskeletal_ECM",
+        "n_mapped": 17,
+        "median_ortholog_species": 800.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.11215981893732574,
+        "p_vs_brain_expressed": 0.8432998838451737
+      },
+      {
+        "module_id": "A05",
+        "family": "B_Cytoskeletal_ECM",
+        "n_mapped": 18,
+        "median_ortholog_species": 584.0,
+        "pct_mouse_ortholog": 94.4,
+        "pct_rat_ortholog": 88.9,
+        "p_vs_genome": 0.46332142164073264,
+        "p_vs_brain_expressed": 0.9939007486584677
+      },
+      {
+        "module_id": "A06",
+        "family": "B_Cytoskeletal_ECM",
+        "n_mapped": 18,
+        "median_ortholog_species": 829.5,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.04686194670273486,
+        "p_vs_brain_expressed": 0.685737951576163
+      },
+      {
+        "module_id": "C01",
+        "family": "C_Compartment",
+        "n_mapped": 17,
+        "median_ortholog_species": 568.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.2739338385372406,
+        "p_vs_brain_expressed": 0.952609360465606
+      },
+      {
+        "module_id": "C02",
+        "family": "C_Compartment",
+        "n_mapped": 15,
+        "median_ortholog_species": 814.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.058839136435363724,
+        "p_vs_brain_expressed": 0.639635572231336
+      },
+      {
+        "module_id": "C03",
+        "family": "C_Compartment",
+        "n_mapped": 17,
+        "median_ortholog_species": 832.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.010781761812893321,
+        "p_vs_brain_expressed": 0.35839015640999194
+      },
+      {
+        "module_id": "C04",
+        "family": "C_Compartment",
+        "n_mapped": 13,
+        "median_ortholog_species": 825.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.20461188546393966,
+        "p_vs_brain_expressed": 0.8848441114029723
+      },
+      {
+        "module_id": "C05",
+        "family": "C_Compartment",
+        "n_mapped": 14,
+        "median_ortholog_species": 628.5,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.6600301151532229,
+        "p_vs_brain_expressed": 0.9976884459911595
+      },
+      {
+        "module_id": "C06",
+        "family": "C_Compartment",
+        "n_mapped": 15,
+        "median_ortholog_species": 782.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.2129885856638835,
+        "p_vs_brain_expressed": 0.8886999473475735
+      },
+      {
+        "module_id": "X01",
+        "family": "D_Alternative",
+        "n_mapped": 19,
+        "median_ortholog_species": 771.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.10801199829895097,
+        "p_vs_brain_expressed": 0.8653743049447229
+      },
+      {
+        "module_id": "X02",
+        "family": "D_Alternative",
+        "n_mapped": 16,
+        "median_ortholog_species": 839.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.06649166821255789,
+        "p_vs_brain_expressed": 0.6379291978954342
+      },
+      {
+        "module_id": "X03",
+        "family": "D_Alternative",
+        "n_mapped": 18,
+        "median_ortholog_species": 849.5,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.0004937358862589001,
+        "p_vs_brain_expressed": 0.050032884172838216
+      },
+      {
+        "module_id": "X04",
+        "family": "D_Alternative",
+        "n_mapped": 18,
+        "median_ortholog_species": 877.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 4.927346861429211e-07,
+        "p_vs_brain_expressed": 6.055524405122281e-05
+      },
+      {
+        "module_id": "X05",
+        "family": "D_Alternative",
+        "n_mapped": 19,
+        "median_ortholog_species": 857.0,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 100.0,
+        "p_vs_genome": 0.0004022963304884187,
+        "p_vs_brain_expressed": 0.04505138853657958
+      },
+      {
+        "module_id": "X06",
+        "family": "D_Alternative",
+        "n_mapped": 18,
+        "median_ortholog_species": 464.5,
+        "pct_mouse_ortholog": 100.0,
+        "pct_rat_ortholog": 94.4,
+        "p_vs_genome": 0.9427939029987421,
+        "p_vs_brain_expressed": 0.9999906738621248
+      }
+    ],
+    "claim_H21_status": "SUPPORTED_REPLICATED",
+    "claim_H22_status": "NOT_SUPPORTED"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "study": "087GvJ",
+  "title": "Human Perturbation Reversal, Tissue Polarity and Dual-Backfire Audit",
+  "nmn_gse157988": {
+    "dataset": "GSE157988",
+    "intervention": "NMN (250 mg/d, 10 wk RCT)",
+    "n_genes_expressed": 12816,
+    "n_samples_matched": {
+      "NMN_pre": 46,
+      "NMN_post": 46,
+      "Placebo_pre": 0,
+      "Placebo_post": 0
+    },
+    "disease_reversal_R_rev": {
+      "AF_GSE2240": {
+        "n_genes": 8744,
+        "R_rev": -0.0253,
+        "pvalue": 0.01801945067715165
+      },
+      "AF_GSE79768": {
+        "n_genes": 11623,
+        "R_rev": 0.0546,
+        "pvalue": 3.914431812306407e-09
+      },
+      "AD_GSE122063": {
+        "n_genes": 11208,
+        "R_rev": -0.1166,
+        "pvalue": 3.2854344477000674e-35
+      },
+      "VaD_GSE122063": {
+        "n_genes": 11208,
+        "R_rev": -0.0893,
+        "pvalue": 2.786690084255746e-21
+      },
+      "FTLD_GSE13162": {
+        "n_genes": 8744,
+        "R_rev": -0.0955,
+        "pvalue": 3.6048402245301393e-19
+      }
+    },
+    "top_up_modules": {
+      "M34": 6.708,
+      "M19": 3.257,
+      "M24": 2.57,
+      "M33": 2.152,
+      "M36": 1.503
+    },
+    "top_down_modules": {
+      "M13": -13.286,
+      "M20": -6.101,
+      "M14": -5.703,
+      "M03": -5.418,
+      "M12": -5.397
+    },
+    "status": "COMPUTED_LIVE"
+  },
+  "semaglutide_gse330098": {
+    "dataset": "GSE330098",
+    "intervention": "Semaglutide multi-tissue organ-chip",
+    "n_genes_expressed": 15174,
+    "n_total_samples": 108,
+    "detected_tissue_arms": {
+      "Adipocyte": {
+        "NormalDiet": 4,
+        "Other": 4,
+        "Sema": 2,
+        "Ctrl": 2
+      },
+      "Gut_Epithelium": {
+        "NormalDiet": 4,
+        "Other": 4,
+        "Sema": 2,
+        "Ctrl": 2
+      },
+      "Pancreatic_Islet": {
+        "NormalDiet": 4,
+        "Other": 4,
+        "Sema": 2,
+        "Ctrl": 2
+      },
+      "Skeletal_Myoblast": {
+        "NormalDiet": 4,
+        "Other": 4,
+        "Sema": 2,
+        "Ctrl": 2
+      }
+    },
+    "tissue_reversals": [
+      {
+        "tissue": "Adipocyte",
+        "n_sema": 2,
+        "n_ctrl": 2,
+        "R_rev_AF_GSE2240": -0.0026,
+        "p_AF_GSE2240": 0.8000409311492171,
+        "R_rev_AD_GSE122063": -0.0075,
+        "p_AD_GSE122063": 0.404635594272555,
+        "R_rev_VaD_GSE122063": -0.0312,
+        "p_VaD_GSE122063": 0.0005762407572456114
+      },
+      {
+        "tissue": "Gut_Epithelium",
+        "n_sema": 2,
+        "n_ctrl": 2,
+        "R_rev_AF_GSE2240": 0.0307,
+        "p_AF_GSE2240": 0.002715058772916768,
+        "R_rev_AD_GSE122063": -0.0457,
+        "p_AD_GSE122063": 4.448320116400871e-07,
+        "R_rev_VaD_GSE122063": -0.0188,
+        "p_VaD_GSE122063": 0.038322397528162
+      },
+      {
+        "tissue": "Pancreatic_Islet",
+        "n_sema": 2,
+        "n_ctrl": 2,
+        "R_rev_AF_GSE2240": 0.0018,
+        "p_AF_GSE2240": 0.8562124370328955,
+        "R_rev_AD_GSE122063": 0.0663,
+        "p_AD_GSE122063": 1.1481411442904216e-13,
+        "R_rev_VaD_GSE122063": 0.0749,
+        "p_VaD_GSE122063": 4.9847582856468096e-17
+      },
+      {
+        "tissue": "Skeletal_Myoblast",
+        "n_sema": 2,
+        "n_ctrl": 2,
+        "R_rev_AF_GSE2240": -0.061,
+        "p_AF_GSE2240": 2.241155569680815e-09,
+        "R_rev_AD_GSE122063": -0.0421,
+        "p_AD_GSE122063": 2.9761690611455345e-06,
+        "R_rev_VaD_GSE122063": -0.0379,
+        "p_VaD_GSE122063": 2.5667204000040845e-05
+      }
+    ],
+    "dual_backfire_classification": "MIXED_DIRECTION",
+    "status": "COMPUTED_LIVE"
+  },
+  "quercetin_gse278420": "bot_MISS[SUPPLEMENTARY_COUNTS_UNAVAILABLE_IN_SERIES_MATRIX: GSE278420 series matrix contains metadata only; raw counts gated to Stage 2]",
+  "lincs_l1000": "bot_MISS[STAGE2_HEAVY_ARCHIVE_GATED: GSE92742 & GSE70138 multi-GB GCTX archives gated to Colab Stage 2]",
+  "interpretation_ceiling": "Transcriptional reversal (R_rev > 0) or disease-aligned shift (R_rev < 0) does not establish clinical benefit or clinical harm.",
+  "status": "PASS"
+}

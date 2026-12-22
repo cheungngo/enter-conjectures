@@ -1,0 +1,52 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvY",
+  "title": "Fatigue Resilience Score 2.0 (FRS2-F, FRS2-P, FRS2-R \u2014 Donor-Grouped Nested CV)",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:21:58Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE14786",
+    "GSE135524",
+    "GSE128078"
+  ],
+  "primary_metric": {
+    "FRS2_F_Frozen_FRS1_AUROC": 0.43037214885954383,
+    "FRS2_F_Full_NestedCV_AUROC": 0.5248099239695878,
+    "FRS2_F_Full_Brier": 0.2220884017548902,
+    "FRS2_F_perm_p": 0.2787212787212787,
+    "FRS2_P_Inflamm_CV_R2": 0.10195323362726705,
+    "FRS2_P_Full_CV_R2": 0.11065091245302383,
+    "FRS2_P_Full_Spearman": 0.37089218414286224,
+    "FRS2_R_Full_Delta_AUROC": 0.20979020979020982,
+    "FRS2_R_perm_p": 0.993006993006993
+  },
+  "bot_miss": [
+    "bot_MISS[AVOLITION_NOT_MEASURED]"
+  ],
+  "notes": "Strictly enforces Predictive Leakage Firewall: donor-grouped nested CV, training-only standardization, three separate endpoints (never collapsed)."
+}

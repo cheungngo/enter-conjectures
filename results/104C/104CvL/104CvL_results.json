@@ -1,0 +1,68 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvL",
+  "title": "Neuronal Perturbation Evidence & CGR Gate-3 Robustness Audit (GSE110256, GSE225718)",
+  "track": "Track V \u2014 Pharmacology & Safety",
+  "timestamp_utc": "2026-12-21T17:13:47.824020+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M2",
+  "evidence_grade": "D",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "cgr_v2_3gene_leaveout",
+    "cgr_v2_gate3_backfire_guard"
+  ],
+  "datasets": [
+    {
+      "gse": "GSE110256",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE110nnn/GSE110256/suppl/GSE110256_combined.count.txt.gz",
+      "sha256": "60d26a3b35562c412a91c36edbc5e03bee767789859de963e99ef7283c5e07ba"
+    },
+    {
+      "gse": "GSE225718",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE225nnn/GSE225718/suppl/GSE225718_Count_organoid_alpers.csv.gz",
+      "sha256": "eda1136c14829352b4a9c10bfc0edeacffbd02e35ed3652d2907c46f8944bca8"
+    }
+  ],
+  "primary_results": {
+    "mouse_cortical_GSE110256": {
+      "species": "Mus musculus",
+      "evidence_class": "EXPLORATORY_SINGLE_REPLICATE_NONHUMAN",
+      "n_compounds_total": 230,
+      "n_genes": 31689,
+      "n_cgr_targets_matched": 0,
+      "matched_cgr_drugs": {}
+    },
+    "human_organoid_GSE225718": {
+      "species": "Homo sapiens",
+      "system": "Cortical organoid (Alpers POLG model)",
+      "n_samples": 16,
+      "n_genes_mapped": 60128,
+      "n_nr_labeled": 0
+    }
+  },
+  "secondary_results": {},
+  "limitations": [
+    "GSE110256 is single-replicate mouse cortical cultures (exploratory only); GSE225718 is a POLG Alpers disease model; neither proves human clinical efficacy."
+  ],
+  "bot_miss_sentinels": []
+}

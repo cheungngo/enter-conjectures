@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <key id="d0" for="node" attr.name="node_type" attr.type="string" />
+  <key id="d1" for="node" attr.name="label" attr.type="string" />
+  <key id="d2" for="node" attr.name="status" attr.type="string" />
+  <key id="d3" for="edge" attr.name="relation" attr.type="string" />
+  <graph id="087G_Dependency_Graph" edgedefault="directed">
+    <node id="087Gv0">
+      <data key="d0">study</data>
+      <data key="d1">Study 087Gv0</data>
+      <data key="d2">PASS</data>
+    </node>
+    <node id="087GvA">
+      <data key="d0">study</data>
+      <data key="d1">Study 087GvA</data>
+      <data key="d2">PASS</data>
+    </node>
+    <node id="087GvB">
+      <data key="d0">study</data>
+      <data key="d1">Study 087GvB</data>
+      <data key="d2">PASS</data>
+    </node>
+    <node id="087GvC">
+      <data key="d0">study</data>
+      <data key="d1">Study 087GvC</data>
+      <data key="d2">PASS</data>
+    </node>
+    <node id="087GvD">
+      <data key="d0">study</data>
+      <data key="d1">Study 087GvD</data>
+      <data key="d2">PASS</data>
+    </node>
+    <node id="087GvE">
+      <data key="d0">study</data>
+      <data key="d1">Study 087GvE</data>
+      <data key="d2">PASS</data>
+    </node>
+    <node id="087GvF">
+      <data key="d0">study</data>
+      <data key="d1">Study 087GvF</data>
+      <data key="d2">PASS</data>
+    </node>
+    <node id="087GvG">
+      <data key="d0">study</data>
+      <data key="d1">Study 087GvG</data>
+      <data key="d2">PASS</data>
+    </node>
+    <node id="087GvH">
+      <data key="d0">study</data>
+      <data key="d1">Study 087GvH</data>
+      <data key="d2">PASS</data>
+    </node>
+    <node id="087GvI">
+      <data key="d0">study</data>
+      <data key="d1">Study 087GvI</data>
+      <data key="d2">PASS</data>
+    </node>
+    <node id="087GvJ">
+      <data key="d0">study</data>
+      <data key="d1">Study 087GvJ</data>
+      <data key="d2">PASS</data>
+    </node>
+    <node id="087GvK">
+      <data key="d0">study</data>
+      <data key="d1">Study 087GvK</data>
+      <data key="d2">PASS</data>
+    </node>
+    <node id="087GvL">
+      <data key="d0">study</data>
+      <data key="d1">Study 087GvL</data>
+      <data key="d2">PASS</data>
+    </node>
+    <node id="DS_GEO_HEART">
+      <data key="d0">dataset</data>
+      <data key="d1">GSE2240 + GSE79768</data>
+      <data key="d2">LIVE</data>
+    </node>
+    <node id="DS_GEO_BRAIN">
+      <data key="d0">dataset</data>
+      <data key="d1">GSE122063 + GSE13162</data>
+      <data key="d2">LIVE</data>
+    </node>
+    <node id="DS_GTEX_V8_V10">
+      <data key="d0">dataset</data>
+      <data key="d1">GTEx v8 TPM + R8 v10 Tabix eQTL/sQTL</data>
+      <data key="d2">LIVE</data>
+    </node>
+    <node id="DS_PERTURB">
+      <data key="d0">dataset</data>
+      <data key="d1">GSE157988 NMN + GSE330098 Sema</data>
+      <data key="d2">LIVE</data>
+    </node>
+    <node id="DS_TRANSLATIONAL">
+      <data key="d0">dataset</data>
+      <data key="d1">OpenFDA FAERS + ChEMBL + CT.gov v2</data>
+      <data key="d2">LIVE</data>
+    </node>
+    <node id="DS_GWAS_META">
+      <data key="d0">dataset</data>
+      <data key="d1">GWAS Catalog v2 + PGC MDD 2025 Figshare</data>
+      <data key="d2">LIVE</data>
+    </node>
+    <node id="DS_PATHWAYS">
+      <data key="d0">dataset</data>
+      <data key="d1">MitoCarta 3.0 + Reactome GMT + AnAge</data>
+      <data key="d2">LIVE</data>
+    </node>
+    <edge id="e0" source="DS_PATHWAYS" target="087Gv0">
+      <data key="d3">freezes_M42</data>
+    </edge>
+    <edge id="e1" source="DS_GWAS_META" target="087Gv0">
+      <data key="d3">reconciles</data>
+    </edge>
+    <edge id="e2" source="087Gv0" target="087GvA">
+      <data key="d3">preflight_gate</data>
+    </edge>
+    <edge id="e3" source="087Gv0" target="087GvB">
+      <data key="d3">preflight_gate</data>
+    </edge>
+    <edge id="e4" source="087Gv0" target="087GvC">
+      <data key="d3">preflight_gate</data>
+    </edge>
+    <edge id="e5" source="DS_GTEX_V8_V10" target="087GvD">
+      <data key="d3">cis_eqtl_tabix</data>
+    </edge>
+    <edge id="e6" source="DS_GTEX_V8_V10" target="087GvE">
+      <data key="d3">eqtl_vs_sqtl</data>
+    </edge>
+    <edge id="e7" source="DS_GTEX_V8_V10" target="087GvF">
+      <data key="d3">cis_iv_audit</data>
+    </edge>
+    <edge id="e8" source="DS_GEO_HEART" target="087GvG">
+      <data key="d3">atrial_de</data>
+    </edge>
+    <edge id="e9" source="DS_GEO_BRAIN" target="087GvG">
+      <data key="d3">cortex_de</data>
+    </edge>
+    <edge id="e10" source="DS_GEO_BRAIN" target="087GvH">
+      <data key="d3">postmortem_de</data>
+    </edge>
+    <edge id="e11" source="DS_GTEX_V8_V10" target="087GvI">
+      <data key="d3">bioenergetics</data>
+    </edge>
+    <edge id="e12" source="DS_PATHWAYS" target="087GvI">
+      <data key="d3">anage_allometry</data>
+    </edge>
+    <edge id="e13" source="DS_PERTURB" target="087GvJ">
+      <data key="d3">perturbation_reversal</data>
+    </edge>
+    <edge id="e14" source="DS_TRANSLATIONAL" target="087GvK">
+      <data key="d3">pharmacovigilance_trials</data>
+    </edge>
+    <edge id="e15" source="087GvG" target="087GvA">
+      <data key="d3">module_z_scores</data>
+    </edge>
+    <edge id="e16" source="087GvH" target="087GvA">
+      <data key="d3">module_z_scores</data>
+    </edge>
+    <edge id="e17" source="087GvG" target="087GvL">
+      <data key="d3">donor_ml_benchmarks</data>
+    </edge>
+    <edge id="e18" source="087GvH" target="087GvL">
+      <data key="d3">donor_ml_benchmarks</data>
+    </edge>
+    <edge id="e19" source="087GvK" target="087GvL">
+      <data key="d3">evidence_adjudication</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,172 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvX",
+  "title": "Direct Maca Constituent Evidence & Pharmacological Proxy Elimination (X1\u2013X4)",
+  "track": "Track VII \u2014 Direct Maca Pharmacology",
+  "timestamp_utc": "2026-12-21T17:16:12.133937+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M1",
+  "evidence_grade": "D",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "proxy_elimination_cascade_D1_D6"
+  ],
+  "datasets": [
+    {
+      "source": "PubChem PUG REST + Europe PMC + ClinicalTrials.gov v2 + NCBI GEO E-utilities"
+    }
+  ],
+  "primary_results": {
+    "X1_pubchem_resolved": 8,
+    "X1_compounds": [
+      {
+        "name": "N-benzylhexadecanamide",
+        "cid": 11198769,
+        "formula": "C23H39NO",
+        "mw": "345.6",
+        "resolved": true
+      },
+      {
+        "name": "N-benzyloctadecanamide",
+        "cid": 220495,
+        "formula": "C25H43NO",
+        "mw": "373.6",
+        "resolved": true
+      },
+      {
+        "name": "N-benzyl-(9Z,12Z)-octadecadienamide",
+        "cid": 68742556,
+        "formula": "C25H39NO",
+        "mw": "369.6",
+        "resolved": true
+      },
+      {
+        "name": "N-benzyl-(9Z,12Z,15Z)-octadecatrienamide",
+        "cid": 68741582,
+        "formula": "C25H37NO",
+        "mw": "367.6",
+        "resolved": true
+      },
+      {
+        "name": "N-(3-methoxybenzyl)hexadecanamide",
+        "cid": null,
+        "resolved": false
+      },
+      {
+        "name": "macaridine",
+        "cid": 636583,
+        "formula": "C13H13NO2",
+        "mw": "215.25",
+        "resolved": true
+      },
+      {
+        "name": "lepidiline A",
+        "cid": 404702,
+        "formula": "C19H21ClN2",
+        "mw": "312.8",
+        "resolved": true
+      },
+      {
+        "name": "lepidiline B",
+        "cid": 9862174,
+        "formula": "C20H23ClN2",
+        "mw": "326.9",
+        "resolved": true
+      },
+      {
+        "name": "benzyl glucosinolate",
+        "cid": 6537197,
+        "formula": "C14H19NO9S2",
+        "mw": "409.4",
+        "resolved": true
+      }
+    ],
+    "X3_europe_pmc_maca_records": 896,
+    "X3_clinicaltrials_maca_records": 27,
+    "X3_ncbi_geo_human_maca_transcriptomics": 0,
+    "X4_proxy_elimination_summary": {
+      "D1_direct_human_omics": 0,
+      "D2_direct_human_protein": 1,
+      "D5_D6_proxy_or_pred_only": 4
+    },
+    "X4_target_cascade": [
+      {
+        "target": "EPHX2",
+        "best_evidence_class": "D2",
+        "note": "Direct in vitro human sEH inhibition reported for specific macamides; no human PK/target engagement"
+      },
+      {
+        "target": "FAAH",
+        "best_evidence_class": "D3",
+        "note": "In vitro/nonhuman enzymatic inhibition reported; human FAAH C385A fatigue GWAS null (104AvA)"
+      },
+      {
+        "target": "MGLL",
+        "best_evidence_class": "D4",
+        "note": "Human disease genetics nominal only; no direct clinical macamide assay"
+      },
+      {
+        "target": "PPARA",
+        "best_evidence_class": "D5",
+        "note": "Relies on OEA/fenofibrate pharmacological proxy"
+      },
+      {
+        "target": "CNR1",
+        "best_evidence_class": "D3",
+        "note": "Weak/nonhuman binding reports; no human clinical engagement"
+      },
+      {
+        "target": "CNR2",
+        "best_evidence_class": "D6",
+        "note": "Computational/indirect hypothesis only"
+      },
+      {
+        "target": "ACHE",
+        "best_evidence_class": "D4",
+        "note": "Human TWAS sleep signal (104AvA); galantamine is D5 proxy"
+      },
+      {
+        "target": "BCHE",
+        "best_evidence_class": "D4",
+        "note": "Human anxiety prior-sensitive eQTL; no direct macamide clinical assay"
+      },
+      {
+        "target": "SIRT1",
+        "best_evidence_class": "D5",
+        "note": "Relies on resveratrol proxy"
+      },
+      {
+        "target": "NR3C1",
+        "best_evidence_class": "D5",
+        "note": "Relies on mifepristone GR-antagonist proxy"
+      }
+    ]
+  },
+  "secondary_results": {},
+  "limitations": [
+    "Eliminating unrelated pharmaceutical proxies leaves 0/10 D1 human molecular trials and only 1/10 D2 direct human protein target (EPHX2/sEH)."
+  ],
+  "bot_miss_sentinels": [
+    "bot_MISS[NO_DIRECT_MACA_TRANSCRIPTOMICS]",
+    "bot_MISS[HUMAN_TARGET_ENGAGEMENT_UNAVAILABLE]"
+  ]
+}

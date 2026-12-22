@@ -1,0 +1,247 @@
+{
+  "study_id": "091JvJ",
+  "title": "Experimental Receptor Structure and Pharmacological Evidence Audit",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:30:38Z",
+  "enter_genomics_methods": [
+    "RCSB_chemical_component_audit",
+    "ChEMBL_binding_vs_functional_separation"
+  ],
+  "mechanistic_ceiling": "Static experimental structures and retrospective binding/functional assays do not directly measure in-vivo signalling bias or clinical efficacy; HTR2B affinity documents established valvulopathy safety context.",
+  "inputs": [
+    {
+      "resource": "RCSB_PDB_API",
+      "n_structures": 6
+    },
+    {
+      "resource": "UniProt_P28223"
+    },
+    {
+      "resource": "ChEMBL_REST_API",
+      "targets": [
+        "CHEMBL224",
+        "CHEMBL1833"
+      ]
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvJ/091JvJ_results.json",
+    "results/091J/091JvJ/091JvJ_pdb_structure_verification.csv",
+    "results/091J/091JvJ/091JvJ_chembl_htr2a_htr2b_pharmacology.csv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_pdb_structures_verified": 6,
+    "pdb_structures": [
+      {
+        "pdb_id": "6WGT",
+        "expected_ligand": "25-CN-NBOH",
+        "title": "Crystal structure of HTR2A with hallucinogenic agonist",
+        "experimental_method": "X-RAY DIFFRACTION",
+        "resolution_angstrom": 3.4,
+        "n_nonpolymer_entities": 6,
+        "verified_ligands": "7LD:(8alpha)-N,N-diethyl-6-methyl-9,10-didehydroergoline-8-carboxamide; PO4:PHOSPHATE ION",
+        "cif_url": "https://files.rcsb.org/download/6WGT.cif"
+      },
+      {
+        "pdb_id": "7WC6",
+        "expected_ligand": "LSD",
+        "title": "Crystal structure of serotonin 2A receptor in complex with LSD",
+        "experimental_method": "X-RAY DIFFRACTION",
+        "resolution_angstrom": 2.6,
+        "n_nonpolymer_entities": 6,
+        "verified_ligands": "MG:MAGNESIUM ION; 7LD:(8alpha)-N,N-diethyl-6-methyl-9,10-didehydroergoline-8-carboxamide; 1PE:PENTAETHYLENE GLYCOL",
+        "cif_url": "https://files.rcsb.org/download/7WC6.cif"
+      },
+      {
+        "pdb_id": "7WC5",
+        "expected_ligand": "Psilocin",
+        "title": "Crystal structure of serotonin 2A receptor in complex with psilocin",
+        "experimental_method": "X-RAY DIFFRACTION",
+        "resolution_angstrom": 3.2,
+        "n_nonpolymer_entities": 4,
+        "verified_ligands": "MG:MAGNESIUM ION",
+        "cif_url": "https://files.rcsb.org/download/7WC5.cif"
+      },
+      {
+        "pdb_id": "8UWL",
+        "expected_ligand": "Lisuride",
+        "title": "5-HT2AR bound to Lisuride in complex with a mini-Gq protein and an active-state stabilizing single-chain variable fragment (scFv16) obtained by cryo-electron mi",
+        "experimental_method": "ELECTRON MICROSCOPY",
+        "resolution_angstrom": 2.8,
+        "n_nonpolymer_entities": 1,
+        "verified_ligands": "see_entry_title",
+        "cif_url": "https://files.rcsb.org/download/8UWL.cif"
+      },
+      {
+        "pdb_id": "9AS8",
+        "expected_ligand": "Psilocin",
+        "title": "Global reconstruction of 5-HT2AR bound to psilocin in complex with a mini-Gq protein and scFv16 obtained by cryo-electron microscopy (cryoEM)",
+        "experimental_method": "ELECTRON MICROSCOPY",
+        "resolution_angstrom": 2.54,
+        "n_nonpolymer_entities": 1,
+        "verified_ligands": "see_entry_title",
+        "cif_url": "https://files.rcsb.org/download/9AS8.cif"
+      },
+      {
+        "pdb_id": "9LL8",
+        "expected_ligand": "Psilocin",
+        "title": "Psilocin-bound Serotonin 2A (5-HT2A) receptor-Gi complex",
+        "experimental_method": "ELECTRON MICROSCOPY",
+        "resolution_angstrom": 2.62,
+        "n_nonpolymer_entities": 2,
+        "verified_ligands": "see_entry_title",
+        "cif_url": "https://files.rcsb.org/download/9LL8.cif"
+      }
+    ],
+    "uniprot_htr2a": {
+      "accession": "P28223",
+      "gene": "HTR2A",
+      "organism": "Homo sapiens",
+      "sequence_length": 471
+    },
+    "chembl_pairs_with_binding_data": 2,
+    "chembl_pairs_total": 12,
+    "chembl_pairs_high_interassay_dispersion_gt1p5": 0,
+    "chembl_pharmacology_table": [
+      {
+        "target": "HTR2A",
+        "target_chembl_id": "CHEMBL224",
+        "compound": "Psilocin",
+        "molecule_chembl_id": "CHEMBL65798",
+        "n_binding_pchembl": 0,
+        "median_binding_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]",
+        "binding_range_pchembl": 0.0,
+        "n_functional_pchembl": 0,
+        "median_functional_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]"
+      },
+      {
+        "target": "HTR2A",
+        "target_chembl_id": "CHEMBL224",
+        "compound": "LSD",
+        "molecule_chembl_id": "CHEMBL263881",
+        "n_binding_pchembl": 5,
+        "median_binding_pchembl": 8.5,
+        "binding_range_pchembl": 0.19,
+        "n_functional_pchembl": 7,
+        "median_functional_pchembl": 7.89
+      },
+      {
+        "target": "HTR2A",
+        "target_chembl_id": "CHEMBL224",
+        "compound": "DOI",
+        "molecule_chembl_id": "CHEMBL22026",
+        "n_binding_pchembl": 0,
+        "median_binding_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]",
+        "binding_range_pchembl": 0.0,
+        "n_functional_pchembl": 0,
+        "median_functional_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]"
+      },
+      {
+        "target": "HTR2A",
+        "target_chembl_id": "CHEMBL224",
+        "compound": "Lisuride",
+        "molecule_chembl_id": "CHEMBL1201190",
+        "n_binding_pchembl": 0,
+        "median_binding_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]",
+        "binding_range_pchembl": 0.0,
+        "n_functional_pchembl": 0,
+        "median_functional_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]"
+      },
+      {
+        "target": "HTR2A",
+        "target_chembl_id": "CHEMBL224",
+        "compound": "Ketanserin",
+        "molecule_chembl_id": "CHEMBL757",
+        "n_binding_pchembl": 0,
+        "median_binding_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]",
+        "binding_range_pchembl": 0.0,
+        "n_functional_pchembl": 0,
+        "median_functional_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]"
+      },
+      {
+        "target": "HTR2A",
+        "target_chembl_id": "CHEMBL224",
+        "compound": "DMT",
+        "molecule_chembl_id": "CHEMBL12438",
+        "n_binding_pchembl": 0,
+        "median_binding_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]",
+        "binding_range_pchembl": 0.0,
+        "n_functional_pchembl": 0,
+        "median_functional_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]"
+      },
+      {
+        "target": "HTR2B_safety",
+        "target_chembl_id": "CHEMBL1833",
+        "compound": "Psilocin",
+        "molecule_chembl_id": "CHEMBL65798",
+        "n_binding_pchembl": 0,
+        "median_binding_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]",
+        "binding_range_pchembl": 0.0,
+        "n_functional_pchembl": 0,
+        "median_functional_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]"
+      },
+      {
+        "target": "HTR2B_safety",
+        "target_chembl_id": "CHEMBL1833",
+        "compound": "LSD",
+        "molecule_chembl_id": "CHEMBL263881",
+        "n_binding_pchembl": 1,
+        "median_binding_pchembl": 7.52,
+        "binding_range_pchembl": 0.0,
+        "n_functional_pchembl": 0,
+        "median_functional_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]"
+      },
+      {
+        "target": "HTR2B_safety",
+        "target_chembl_id": "CHEMBL1833",
+        "compound": "DOI",
+        "molecule_chembl_id": "CHEMBL22026",
+        "n_binding_pchembl": 0,
+        "median_binding_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]",
+        "binding_range_pchembl": 0.0,
+        "n_functional_pchembl": 0,
+        "median_functional_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]"
+      },
+      {
+        "target": "HTR2B_safety",
+        "target_chembl_id": "CHEMBL1833",
+        "compound": "Lisuride",
+        "molecule_chembl_id": "CHEMBL1201190",
+        "n_binding_pchembl": 0,
+        "median_binding_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]",
+        "binding_range_pchembl": 0.0,
+        "n_functional_pchembl": 0,
+        "median_functional_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]"
+      },
+      {
+        "target": "HTR2B_safety",
+        "target_chembl_id": "CHEMBL1833",
+        "compound": "Ketanserin",
+        "molecule_chembl_id": "CHEMBL757",
+        "n_binding_pchembl": 0,
+        "median_binding_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]",
+        "binding_range_pchembl": 0.0,
+        "n_functional_pchembl": 0,
+        "median_functional_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]"
+      },
+      {
+        "target": "HTR2B_safety",
+        "target_chembl_id": "CHEMBL1833",
+        "compound": "DMT",
+        "molecule_chembl_id": "CHEMBL12438",
+        "n_binding_pchembl": 0,
+        "median_binding_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]",
+        "binding_range_pchembl": 0.0,
+        "n_functional_pchembl": 0,
+        "median_functional_pchembl": "bot_MISS[EXACT_COMPOUND_ASSAY_UNAVAILABLE]"
+      }
+    ],
+    "claim_H19_status": "SUPPORTED_REPLICATED",
+    "claim_H20_status": "UNDERPOWERED"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvM",
+  "title": "Multi-Target Structural Pocket & ChEMBL Experimental Target-Evidence Audit",
+  "track": "Track V \u2014 Pharmacology & Safety",
+  "timestamp_utc": "2026-12-21T17:14:54.116907+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M1",
+  "evidence_grade": "B",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "construct_identity_quarantine"
+  ],
+  "datasets": [
+    {
+      "source": "RCSB PDB CIF + ChEMBL REST API v3"
+    }
+  ],
+  "primary_results": {
+    "pdb_structural_audit": {
+      "4EY7": {
+        "target": "ACHE",
+        "organism_construct": "Homo sapiens",
+        "construct_note": "Canonical human AChE",
+        "acquired": true,
+        "resolution_angstrom": null,
+        "experimental_method": null,
+        "sha256": "f77d9a9dca20c4e6824ea0d943c4d068d83e6383469bf7a5c335155e377d67a1"
+      },
+      "5HK1": {
+        "target": "SIGMAR1",
+        "organism_construct": "Homo sapiens",
+        "construct_note": "Canonical human Sigma-1 receptor",
+        "acquired": true,
+        "resolution_angstrom": null,
+        "experimental_method": null,
+        "sha256": "fe894529e34b0481eff8a01f651a5d3a8cf318ebc43b6fb4035a665bd0e41286"
+      },
+      "9M42": {
+        "target": "GPR139",
+        "organism_construct": "Homo sapiens",
+        "construct_note": "Human GPR139 cryo-EM complex",
+        "acquired": true,
+        "resolution_angstrom": null,
+        "experimental_method": null,
+        "sha256": "3ee125963a48ca5bdd90c9e8e1946def43ce40d15a3da330b9774b82a635e8ff"
+      },
+      "3K84": {
+        "target": "FAAH",
+        "organism_construct": "Rattus norvegicus (humanized mutant)",
+        "construct_note": "NONHUMAN_HUMANIZED_CONSTRUCT",
+        "acquired": true,
+        "resolution_angstrom": null,
+        "experimental_method": null,
+        "sha256": "d44071b40663915feb60f17e63e2421d70f2e58a36001a37cbc6aa55d3a4a2c9"
+      }
+    },
+    "chembl_human_bioactivity_counts": {
+      "ACHE": {
+        "chembl_id": "CHEMBL220",
+        "human_ic50_ki_records": 12049,
+        "api_status": "OK"
+      },
+      "BCHE": {
+        "chembl_id": "CHEMBL1914",
+        "human_ic50_ki_records": 6133,
+        "api_status": "OK"
+      },
+      "FAAH": {
+        "chembl_id": "CHEMBL2243",
+        "human_ic50_ki_records": 3540,
+        "api_status": "OK"
+      },
+      "EPHX2": {
+        "chembl_id": "CHEMBL2409",
+        "human_ic50_ki_records": 3780,
+        "api_status": "OK"
+      },
+      "SIGMAR1": {
+        "chembl_id": "CHEMBL287",
+        "human_ic50_ki_records": 6490,
+        "api_status": "OK"
+      },
+      "PPARA": {
+        "chembl_id": "CHEMBL239",
+        "human_ic50_ki_records": 1512,
+        "api_status": "OK"
+      },
+      "NR3C1": {
+        "chembl_id": "CHEMBL2034",
+        "human_ic50_ki_records": 7536,
+        "api_status": "OK"
+      },
+      "SIRT1": {
+        "chembl_id": "CHEMBL4506",
+        "human_ic50_ki_records": 1331,
+        "api_status": "OK"
+      }
+    }
+  },
+  "secondary_results": {},
+  "limitations": [
+    "3K84 is a humanized rat FAAH construct (not native human); ChEMBL counts reflect total human single-protein assays across all ligands, not Maca-specific potency."
+  ],
+  "bot_miss_sentinels": []
+}

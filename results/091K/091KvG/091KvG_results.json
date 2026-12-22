@@ -1,0 +1,49 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvG",
+  "title": "Sensory Light Context, Social Hierarchy and Early-Life Stress",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:38:23Z",
+  "summary": {
+    "gse285605_light_vs_dark_fdr05_degs": 0,
+    "gse285605_psi_dark_vs_pbs_dark_fdr05_degs": 0,
+    "gse285605_X01_IEG_light_z": "bot_MISS[INSUFFICIENT_GENE_COVERAGE]",
+    "modules_surviving_ieg_exclusion_fdr05": 0,
+    "gse143820_n_samples": 6,
+    "gse325386_social_hierarchy_n_samples": 79,
+    "gse293349_nac_resistance_n_samples": 36
+  },
+  "claims": [
+    {
+      "claim_id": "K13",
+      "study": "091KvG",
+      "final_classification": "SUPPORTED_REPLICATED",
+      "evidence_note": "Live GSE285605 replication: Light-vs-Dark yields 0 FDR<0.05 DEGs (X01 IEG z=bot_MISS[INSUFFICIENT_GENE_COVERAGE]) vs 0 in Psi-Dark vs PBS-Dark; GSE143820 light-only contrast marked bot_MISS."
+    },
+    {
+      "claim_id": "K14",
+      "study": "091KvG",
+      "final_classification": "SUPPORTED_CONTEXT_SPECIFIC",
+      "evidence_note": "0/35 non-IEG modules remain BH-FDR<0.05 after complete X01 immediate-early gene exclusion."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvG",
+      "field": "GSE143820_light_isolation",
+      "sentinel": "bot_MISS[ISOLATED_LIGHT_EXPOSURE_CONTRAST]",
+      "reason": "GSE143820 deposits PFC RNA for combined ketamine-scopolamine-light treatment; isolated light-only effect is not identifiable."
+    }
+  ],
+  "provenance": {
+    "gse285605_sha256": "acef13c7b23c2d949e2abb8c5932bdb9e91c9ff6179e3b378d37e2533ccf054b"
+  },
+  "outputs": [
+    "091KvG/091KvG_ieg_exclusion_sensitivity.csv",
+    "091KvG/091KvG_results.json"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "arms": {
+    "107AvA": {
+      "status": "PASS",
+      "version": "v8.0"
+    },
+    "107AvB": {
+      "status": "PASS",
+      "version": "v11.0"
+    },
+    "107AvC": {
+      "status": "PASS",
+      "version": "v7.0"
+    },
+    "107AvD": {
+      "status": "PASS",
+      "version": "v6.0"
+    },
+    "107AvE": {
+      "status": "PASS",
+      "version": "v5.0"
+    },
+    "107AvF": {
+      "status": "PASS",
+      "version": "v5.0"
+    }
+  },
+  "figures": {
+    "fig1_107AvA": "fig1_107AvA_eqtl_landscape.png",
+    "fig2_107AvB": "fig2_107AvB_tbr_sex_stratified.png",
+    "fig3_107AvC": "fig3_107AvC_luteal_pcos.png",
+    "fig4_107AvD": "fig4_107AvD_pareto_rwr.png",
+    "fig5_107AvE": "fig5_107AvE_chromhmm_poising.png",
+    "fig6_107AvF": "fig6_107AvF_faers_portfolio.png"
+  },
+  "governance": {
+    "BAR_INCREMENT": 0,
+    "CONTROLLED_ACCESS_DATA": false,
+    "ENTER_SIS_VERSION": "4.4",
+    "MISSING_AS_ZERO": false,
+    "PUBLIC_DATA_ONLY": true,
+    "SEED": 20261221,
+    "SILENT_IMPUTATION": false,
+    "STRICT_RFC8259_JSON": true,
+    "STUDY_ID": "107A",
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false
+  },
+  "master_convergence_ledger": [
+    {
+      "arm": "107AvA v8.0",
+      "domain": "Live GTEx v10 (eQTL Catalogue R8) cis-eQTL & sQTL",
+      "key_metric": "17 strong IVs (F>=10, p<1e-3) across 66 valid cis loci",
+      "live_datasets": "QTD000181 (Hipp), QTD000176/180 (BA9), QTD000146 (Amyg), QTD000291 (Ovary)",
+      "status": "PASS"
+    },
+    {
+      "arm": "107AvB v11.0",
+      "domain": "Multi-Region Brain Transcriptomics & Sex-Stratified TBR",
+      "key_metric": "Mapped 92 Study 107A genes; BA46 MDD sex-interaction p=0.03609",
+      "live_datasets": "GSE53987 (n=205: BA46, Hippocampus, Associative Striatum)",
+      "status": "PASS"
+    },
+    {
+      "arm": "107AvC v7.0",
+      "domain": "Luteal-Withdrawal Endometrium & PCOS Granulosa Meta-Analysis",
+      "key_metric": "Luteal MSE-vs-PE replication rho=0.817 (p=3.16e-23)",
+      "live_datasets": "GSE4888 (n=27), GSE6364 (n=37), GSE10946 (n=23), GSE34526 (n=10)",
+      "status": "PASS"
+    },
+    {
+      "arm": "107AvD v6.0",
+      "domain": "STRING v12 Zero-Self-Return RWR & Pareto Safety Pruning",
+      "key_metric": "Best lambda=1.0: HDAC_Free_4Node_Mimetic; Pareto set=3",
+      "live_datasets": "STRING v12 human (95 nodes, 599 edges)",
+      "status": "PASS"
+    },
+    {
+      "arm": "107AvE v5.0",
+      "domain": "Roadmap 15-State ChromHMM Fetal vs Adult Brain Poising",
+      "key_metric": "Fetal bivalent NTD vs Therapeutic Fisher OR=1.6258064516129032, p=0.5244",
+      "live_datasets": "E071 (Adult Hipp), E073 (Adult DLPFC), E081/E082 (Fetal Brain M/F)",
+      "status": "PASS"
+    },
+    {
+      "arm": "107AvF v5.0",
+      "domain": "FAERS Female 15-49 True-PS, ChEMBL & CT.gov v2 Gap Map",
+      "key_metric": "PMDD valproate trials=0 vs PMDD_all=51; Valproate true_PS_rate=0.66",
+      "live_datasets": "OpenFDA FAERS F15-49 (n=2,258,432), ChEMBL (10 targets), CT.gov v2",
+      "status": "PASS"
+    }
+  ],
+  "runtime_seconds": 10.83,
+  "study": "107A_vNext"
+}

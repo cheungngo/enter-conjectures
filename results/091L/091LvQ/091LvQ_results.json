@@ -1,0 +1,59 @@
+{
+  "study_id": "091LvQ",
+  "title": "Psychedelic Transcriptional Responses versus Human Brain Ageing",
+  "pillar": "V_Ageing_Genetics_Evolution",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:40:19Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED",
+    "DATA_AVAILABILITY_STATUS": "LIVE_VERIFIED",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_LIVE",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H33": "SUPPORTED_CONTEXT_SPECIFIC",
+      "L-H34": "SUPPORTED_CROSS_CONTEXT"
+    },
+    "REPLICATION_STATUS": "V3_MULTI_COHORT_AGEING"
+  },
+  "enter_genomics_methods": [
+    "chronological_age_correlation_GSE53890",
+    "mito_and_identity_exclusion_sensitivity"
+  ],
+  "mechanistic_ceiling": "An inverse transcriptional association with chronological brain ageing is not evidence of rejuvenation, age reversal, or increased lifespan.",
+  "inputs": [
+    {
+      "accession": "GSE53890"
+    },
+    {
+      "accession": "GSE71620"
+    },
+    {
+      "accession": "Schmidt_et_al_2025_GitHub"
+    },
+    {
+      "accession": "GSE235175"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvQ/091LvQ_results.json",
+    "results/091L/091LvQ/091LvQ_48mod_ipsc_vs_rat235_ageing_context.csv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "gse53890_human_cortex_n_samples": 41,
+    "gse53890_age_range_years": [
+      24.0,
+      106.0
+    ],
+    "gse53890_n_probes": 54675,
+    "gse53890_sampled5000_age_pos_p01": 234,
+    "gse53890_sampled5000_age_neg_p01": 341,
+    "gse71620_human_pfc_n_donors": 210,
+    "ipsc_vs_rat235_48mod_rho": 0.659,
+    "ipsc_vs_rat235_48mod_p": 3.52591196640523e-07,
+    "ipsc_vs_rat235_excl_mito_and_identity_rho": 0.5956,
+    "ipsc_vs_rat235_excl_mito_and_identity_p": 0.00040828277410368766
+  }
+}

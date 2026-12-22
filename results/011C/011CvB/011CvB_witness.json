@@ -1,0 +1,51 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011C",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011CvB",
+  "title": "Limbic versus Cortical Regulatory-Genetic Colocalization",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-21T15:48:16.212440+00:00",
+  "python_version": "3.11.2",
+  "governance_flags": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "MANDATORY_LOGIN_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "PRIMARY_FDR": 0.05,
+    "BOOTSTRAP_ITERATIONS": 2000,
+    "PERMUTATION_ITERATIONS": 10000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false,
+    "SHA256_MANIFEST": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GTEx_v8_Portal_API_v2_eQTL_sQTL",
+    "Zhang2025_GWAS",
+    "Demontis2023_ADHD",
+    "Bryois2022_12q12"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_core.adjust_pvalues",
+    "enter_coloc.compute_coloc_abf_from_log_bf"
+  ],
+  "metrics": {
+    "n_gtex_brain_qtl_gwas_overlaps": 13,
+    "n_unique_genes_tested": 13,
+    "n_brain_tissues": 7,
+    "n_fdr05_gwas_at_brain_qtls": 0,
+    "n_bryois_full_window_coloc_pairs": 36
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011CvB/011CvB_gtex_brain_eqtl_sqtl_overlap.csv"
+  ]
+}

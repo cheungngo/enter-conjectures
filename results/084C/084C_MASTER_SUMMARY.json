@@ -1,0 +1,291 @@
+{
+  "programme_id": "084C",
+  "programme_version": "2.0.0",
+  "governance_version": "ENTER-SIS-4.4",
+  "public_data_only": true,
+  "bar_increment": 0,
+  "n_studies_completed": 20,
+  "n_bot_miss_witnesses": 7,
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_twas": "3.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0"
+  },
+  "studies": {
+    "084CvA": {
+      "study_id": "084CvA",
+      "status": "COMPLETED",
+      "n_genes_brs": 16729,
+      "n_genes_tnbc": 17954,
+      "mean_tissue_corr_brs": 0.6126923905694062,
+      "mean_tissue_corr_tnbc": 0.5398144854592133,
+      "sirt5_brs_z_naive": 11.095970218578787,
+      "sirt5_brs_z_cov": 5.973203392662609,
+      "sirt5_tnbc_z_cov": 1.236967422228922,
+      "nad_combined_full": {
+        "n_genes": 21,
+        "z_cov": 1.5495096999593936,
+        "z_naive": 2.438542255108255,
+        "p_perm": 0.27477252274772523
+      },
+      "nad_combined_loo_sirt5": {
+        "n_genes": 20,
+        "z_cov": 0.2521260777434774,
+        "z_naive": 0.01762787437510132,
+        "p_perm": 0.8557144285571443
+      },
+      "sirt5_driver_collapse": false,
+      "n_modules_fdr_brs": 0,
+      "n_modules_fdr_tnbc": 0,
+      "ancestry_audit": {
+        "GCST010098": {
+          "trait": "Breast cancer",
+          "discovery_ancestry": [
+            "247173 European (Australia, Belarus, Belgium, Canada, Denmark, Finland, France, Germany, Greece, Israel, Italy, NR, Netherlands, New Zealand, Norway, Poland, Republic of Ireland, Russian Federation, Spain, Sweden, The former Yugoslav Republic of Macedonia, U.K., U.S.)"
+          ],
+          "initial_sample_size": "133,384 European ancestry female cases, 113,789 European ancestry female controls",
+          "cohort": [
+            "BCAC"
+          ],
+          "classification": "EUR_BCAC_DISCOVERY"
+        },
+        "GCST90018579": {
+          "trait": "Breast cancer",
+          "discovery_ancestry": [
+            "79550 East Asian (Japan)"
+          ],
+          "initial_sample_size": "6,325 East Asian ancestry cases, 73,225 East Asian ancestry controls",
+          "cohort": [
+            "BBJ"
+          ],
+          "classification": "PURE_EAS_BBJ_REPLICATION"
+        },
+        "GCST90018799": {
+          "trait": "Breast cancer",
+          "discovery_ancestry": [
+            "79550 East Asian (Japan)",
+            "257730 European (Finland, U.K.)"
+          ],
+          "initial_sample_size": "17,389 European ancestry cases, 240,341 European ancestry controls, 6,325 East Asian ancestry cases, 73,225 East Asian ancestry controls",
+          "cohort": [
+            "BBJ",
+            "UKB",
+            "FinnGen"
+          ],
+          "classification": "CROSS_POPULATION_META_NOT_PURE_EAS"
+        }
+      },
+      "grade": "B+"
+    },
+    "084CvB": {
+      "study_id": "084CvB",
+      "status": "COMPLETED_WITH_TYPED_MISSINGNESS",
+      "gtex_release_pinned": "gtex_v8 (GENCODE v26, GRCh38/hg38)",
+      "n_target_loci_with_eqtl": 5,
+      "total_sig_eqtls_5tissues": 359,
+      "n_loci_breast_eqtl": 0,
+      "n_loci_cross_tissue_sign_flip": 3,
+      "grade": "B"
+    },
+    "084CvC": {
+      "study_id": "084CvC",
+      "status": "COMPLETED",
+      "n_pairs_tested": 6,
+      "mdd_vs_bc_overall_rho": 0.036365905039427826,
+      "mdd_vs_bc_overall_p": 3.201532056513681e-05,
+      "mdd_vs_bc_tnbc_rho": -0.015936495778246976,
+      "mdd_vs_bc_tnbc_p": 0.06157440634610341,
+      "tost_margin_z": 0.25,
+      "grade": "A-"
+    },
+    "084CvD": {
+      "study_id": "084CvD",
+      "status": "COMPLETED_WITH_TYPED_MISSINGNESS",
+      "verified_accessions": [
+        "GSE235326",
+        "GSE161529",
+        "GSE176078"
+      ],
+      "total_geo_samples": 262,
+      "design_ceiling": "Cross-sectional cellular-state comparison",
+      "grade": "B-"
+    },
+    "084CvE": {
+      "study_id": "084CvE",
+      "status": "COMPLETED",
+      "n_donors": 6,
+      "total_spots": 15611,
+      "donor_mean_rho": 0.1839372575974326,
+      "donor_ttest_p": 0.0016820779226135326,
+      "evidence_ceiling": "Exploratory donor-level evidence (n=6)",
+      "grade": "B+"
+    },
+    "084CvF": {
+      "study_id": "084CvF",
+      "status": "COMPLETED",
+      "n_tcga": 1082,
+      "n_metabric": 1980,
+      "total_n": 3062,
+      "n_concordant_subtype_modules": 24,
+      "n_concordant_os_modules": 19,
+      "grade": "A"
+    },
+    "084CvG": {
+      "study_id": "084CvG",
+      "status": "COMPLETED_WITH_MECHANISTIC_CEILING",
+      "n_tumors": 122,
+      "sirt5_mrna_protein_rho": 0.39865856545411504,
+      "sirt5_protein_basal_vs_luma_d": -0.10757199210752717,
+      "n_mito_acetyl_sites_tested": 240,
+      "n_mito_acetyl_sites_inverse": 149,
+      "grade": "A-"
+    },
+    "084CvH": {
+      "study_id": "084CvH",
+      "status": "COMPLETED",
+      "n_breast_lines_paired": 50,
+      "n_essential_genes_lt_neg05": 15,
+      "sirt5_mean_chronos": 0.0738918819101099,
+      "interpretation_ceiling": "Conditional dependency (hypothesis-generating, not proof of synthetic lethality)",
+      "grade": "A"
+    },
+    "084CvI": {
+      "study_id": "084CvI",
+      "status": "COMPLETED",
+      "n_gse25066_pcr_labeled": 488,
+      "oof_auroc_all": 0.7411648619874841,
+      "oof_auroc_er_pos": 0.6870588235294117,
+      "oof_auroc_er_neg": 0.697687471935339,
+      "grade": "A-"
+    },
+    "084CvJ": {
+      "study_id": "084CvJ",
+      "status": "COMPLETED",
+      "queried_utc": "2026-12-21T14:40:21Z",
+      "n_drugs_audited": 11,
+      "total_trials_identified": 270,
+      "top_cytopenia_drug": "TALAZOPARIB",
+      "top_neuropsych_drug": "BUPROPION",
+      "grade": "A"
+    },
+    "084CvK": {
+      "study_id": "084CvK",
+      "status": "COMPLETED",
+      "cptac_brca1_bard1_protein_rho": 0.17701092736155846,
+      "cptac_brca1_bard1_protein_p": 0.09141648992798934,
+      "grade": "A"
+    },
+    "084CvL": {
+      "study_id": "084CvL",
+      "status": "COMPLETED",
+      "gse113957_n_donors": 97,
+      "gse113957_age_corrs": {
+        "M01": {
+          "rho": null,
+          "p": null
+        },
+        "M02": {
+          "rho": null,
+          "p": null
+        },
+        "M03": {
+          "rho": null,
+          "p": null
+        },
+        "M04": {
+          "rho": null,
+          "p": null
+        },
+        "M05": {
+          "rho": null,
+          "p": null
+        },
+        "M10": {
+          "rho": null,
+          "p": null
+        },
+        "M12": {
+          "rho": null,
+          "p": null
+        },
+        "M13": {
+          "rho": null,
+          "p": null
+        },
+        "M20": {
+          "rho": null,
+          "p": null
+        }
+      },
+      "grade": "A"
+    },
+    "084CvM": {
+      "study_id": "084CvM",
+      "status": "COMPLETED",
+      "pooled_m21_d": 0.4471478481545915,
+      "cptac_atp2a2_rho": 0.27630931098634925,
+      "grade": "A-"
+    },
+    "084CvN": {
+      "study_id": "084CvN",
+      "status": "COMPLETED",
+      "tcga_sen_minus_qui_d": -0.03709038125561277,
+      "metabric_sen_minus_qui_d": -0.0393396738465921,
+      "grade": "A"
+    },
+    "084CvO": {
+      "study_id": "084CvO",
+      "status": "COMPLETED",
+      "mean_cct_protein_coexpr_rho": 0.8756432549327618,
+      "pooled_m20_basal_vs_luma_d": 1.4386658541079012,
+      "grade": "A"
+    },
+    "084CvP": {
+      "study_id": "084CvP",
+      "status": "COMPLETED",
+      "tcga_m22_vs_m11_rho": 0.652849887571963,
+      "metabric_m22_vs_m11_rho": 0.5127840659570465,
+      "gse296805_reassigned_samples": 50,
+      "grade": "A-"
+    },
+    "084CvQ": {
+      "study_id": "084CvQ",
+      "status": "COMPLETED",
+      "n_tumors": 1065,
+      "n_genes_audited": 221,
+      "n_basal_dm_fdr": 80,
+      "n_age_adj_dm_fdr": 20,
+      "grade": "A"
+    },
+    "084CvR": {
+      "study_id": "084CvR",
+      "status": "COMPLETED",
+      "pooled_m19_d": 0.6451778031393866,
+      "tcga_rho_m19_m17": 0.3950196310037921,
+      "grade": "A-"
+    },
+    "084CvS": {
+      "study_id": "084CvS",
+      "status": "COMPLETED",
+      "n_concordant_m24_couplings": 19,
+      "strongest_negative_module": "M20",
+      "strongest_positive_module": "M12",
+      "grade": "A"
+    },
+    "084CvT": {
+      "study_id": "084CvT",
+      "status": "COMPLETED",
+      "basal_tcga_oof_auroc": 0.9980254755663103,
+      "basal_metabric_ext_auroc": 0.9826692456479691,
+      "os5yr_tcga_oof_auroc": 0.6702365015618028,
+      "os5yr_metabric_ext_auroc": 0.6012853037812026,
+      "grade": "A"
+    }
+  }
+}

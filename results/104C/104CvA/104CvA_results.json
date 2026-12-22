@@ -1,0 +1,163 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvA",
+  "title": "Full-Transcriptome Post-Infectious ME/CFS Mitochondrial Translation Replication",
+  "track": "Track I \u2014 ME/CFS & Long COVID",
+  "timestamp_utc": "2026-12-21T17:08:38.865905+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M1",
+  "evidence_grade": "NULL",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_core.adjust_pvalues",
+    "expression_matched_null_1000"
+  ],
+  "datasets": [
+    {
+      "title": "Deep phenotyping of Post-infectious Myalgic Encephalomyelitis/Chronic Fatigue Syndrome [PBMC RNA-Seq]",
+      "platform": "GPL24676",
+      "gse": "GSE251872",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE251nnn/GSE251872/matrix/GSE251872-GPL21290_series_matrix.txt.gz",
+      "sha256": "5da7da5c159afc7f4ff98fbf1556b17bc3308a845331f2241f93aaed10828303",
+      "n_samples": 10,
+      "n_genes_mapped": 15025,
+      "tar_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE251nnn/GSE251872/suppl/GSE251872_RAW.tar",
+      "tar_sha256": "414b0ba8c24b48702b6358f703c16964373e22bedb6cd07322337bab3535fd35",
+      "n_count_samples": 27
+    },
+    {
+      "title": "A Gene Signature for Chronic Fatigue Syndrome",
+      "platform": "GPL97",
+      "gse": "GSE14577",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE14nnn/GSE14577/matrix/GSE14577-GPL96_series_matrix.txt.gz",
+      "sha256": "83fc11e4453cd8775f4d8a86f50181fcd3d16cfb58bc9b952b2c69051a54cec8",
+      "n_samples": 15,
+      "n_genes_mapped": 102
+    }
+  ],
+  "primary_results": {
+    "cohorts": {
+      "GSE251872_NIH_PBMC": {
+        "n_case": 3,
+        "n_ctrl": 7,
+        "n_genes_mapped": 15025,
+        "core4_found": 4,
+        "M01_found": 96,
+        "M01_MitoTransl": {
+          "g": 0.3404546892458613,
+          "se": 0.6942520766709676,
+          "t": 0.8281517076266542,
+          "p": 0.4346072154010854,
+          "n1": 3,
+          "n0": 7,
+          "q_bh": 0.8164657392568251
+        },
+        "Core4_MitoTransl": {
+          "g": -0.3255778422011087,
+          "se": 0.6938951813905992,
+          "t": -0.6685304783465107,
+          "p": 0.5248708323793876,
+          "n1": 3,
+          "n0": 7,
+          "q_bh": 0.8164657392568251
+        },
+        "M02_CytoRibosome": {
+          "g": -0.3291103849318983,
+          "se": 0.6939785000012445,
+          "t": -0.8073833806970567,
+          "p": 0.44644356717705247,
+          "n1": 3,
+          "n0": 7,
+          "q_bh": 0.8164657392568251
+        },
+        "M06_Inflammation": {
+          "g": 0.06252728780445546,
+          "se": 0.6902071857612649,
+          "t": 0.13324388839866033,
+          "p": 0.8974410454960735,
+          "n1": 3,
+          "n0": 7,
+          "q_bh": 0.9327855758096557
+        },
+        "FRS_2_0a": {
+          "g": -0.035877981853520736,
+          "se": 0.6901121920887721,
+          "t": -0.08947121614889142,
+          "p": 0.9314143874784063,
+          "n1": 3,
+          "n0": 7,
+          "q_bh": 0.9327855758096557
+        },
+        "FRS_2_0b": {
+          "g": 0.11984153150343901,
+          "se": 0.690585675947692,
+          "t": 0.293864089429088,
+          "p": 0.7775112584412007,
+          "n1": 3,
+          "n0": 7,
+          "q_bh": 0.9327855758096557
+        },
+        "M01_expression_matched_null_1000": {
+          "n_genes": 96,
+          "obs_g": 0.34045468924586153,
+          "obs_p": 0.4346072154010855,
+          "null_mean_g": 0.6201995163581252,
+          "null_sd_g": 0.209861193626678,
+          "p_emp_two_sided": 0.9250749250749251,
+          "n_perm": 1000
+        }
+      },
+      "GSE14577_PBMC": {
+        "n_case": 8,
+        "n_ctrl": 7,
+        "n_genes_mapped": 102,
+        "core4_found": 0,
+        "M01_found": 0,
+        "M01_MitoTransl": null,
+        "Core4_MitoTransl": null,
+        "M02_CytoRibosome": {
+          "g": -0.7968709921459778,
+          "se": 0.5376094513007871,
+          "t": -1.5449036252969304,
+          "p": 0.16505563139108362,
+          "n1": 8,
+          "n0": 7,
+          "q_bh": 0.16505563139108362
+        },
+        "M06_Inflammation": null,
+        "FRS_2_0a": null,
+        "FRS_2_0b": null,
+        "M01_expression_matched_null_1000": {
+          "n_genes": 0,
+          "obs_g": null,
+          "p_emp": null
+        }
+      }
+    },
+    "n_cohorts_analyzed": 2
+  },
+  "secondary_results": {},
+  "limitations": [
+    "NIH clinical databank covariates require registration and are excluded under PUBLIC_DATA_ONLY=True."
+  ],
+  "bot_miss_sentinels": []
+}

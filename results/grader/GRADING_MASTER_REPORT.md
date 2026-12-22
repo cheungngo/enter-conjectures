@@ -1,11 +1,11 @@
-# Programme EC-2026 (`v34.0.0`) Unified Grading Master Report (`grader v2.19.0`)
+# Programme EC-2026 (`v48.0.0`) Unified Grading Master Report (`grader v2.33.0`)
 
-- **Generated (UTC)**: `2026-12-21T12:16:03Z`
+- **Generated (UTC)**: `2026-12-22T02:47:25Z`
 - **Governance**: `ENTER-SIS 4.4` (`TWO_AXIS_DECOUPLING=true`, `BAR_INCREMENT=0`, `bot_MISS != 0.0`)
-- **Total Coverage**: **666 studies** across **35 suites** (**259** Core v1–v10 + **407** New v11–v34), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
-- **Legacy & Cross-Suite Drift Issues Flagged**: **29** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 111DvH, 111DvS, 105BvC, 106BvD`)
+- **Total Coverage**: **913 studies** across **49 suites** (**259** Core v1–v10 + **654** New v11–v48), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
+- **Legacy & Cross-Suite Drift Issues Flagged**: **43** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 111DvH, 111DvS, 105BvC, 106BvD`)
 
-## 1. Suite-by-Suite Finding Tier Matrix (All 35 Suites, 666 Studies)
+## 1. Suite-by-Suite Finding Tier Matrix (All 49 Suites, 913 Studies)
 
 | Suite | Wave | N | A++ | A+ | A | B | C | D | X | U | M | Mean Priority |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -20,56 +20,70 @@
 | **ENTERGENO** | CORE (v1-v10) | 34 | 0 | 1 | 23 | 3 | 3 | 0 | 3 | 1 | 0 | 76.9 |
 | **CROSSWALK_ENTERGENO** | CORE (v1-v10) | 59 | 0 | 23 | 17 | 0 | 0 | 6 | 12 | 1 | 0 | 82.1 |
 | **108I** | CORE (v1-v10) | 20 | 0 | 4 | 5 | 3 | 5 | 1 | 1 | 1 | 0 | 75.3 |
-| **083E** | NEW (v11-v34) | 12 | 0 | 2 | 2 | 0 | 0 | 4 | 0 | 1 | 3 | 72.2 |
-| **083F** | NEW (v11-v34) | 20 | 0 | 10 | 0 | 1 | 4 | 3 | 0 | 2 | 0 | 82.4 |
-| **083G** | NEW (v11-v34) | 20 | 0 | 4 | 0 | 6 | 3 | 0 | 0 | 5 | 2 | 70.9 |
-| **083H** | NEW (v11-v34) | 24 | 0 | 5 | 8 | 1 | 6 | 1 | 3 | 0 | 0 | 77.3 |
-| **109A** | NEW (v11-v34) | 24 | 0 | 2 | 5 | 9 | 7 | 0 | 0 | 1 | 0 | 72.1 |
-| **109B** | NEW (v11-v34) | 12 | 0 | 5 | 4 | 2 | 1 | 0 | 0 | 0 | 0 | 80.6 |
-| **109C** | NEW (v11-v34) | 24 | 0 | 6 | 8 | 7 | 3 | 0 | 0 | 0 | 0 | 78.4 |
-| **109D** | NEW (v11-v34) | 12 | 0 | 5 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 84.2 |
-| **ENTERGENO3** | NEW (v11-v34) | 61 | 0 | 28 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 83.5 |
-| **110A** | NEW (v11-v34) | 13 | 0 | 4 | 1 | 0 | 3 | 1 | 0 | 1 | 3 | 67.0 |
-| **110C** | NEW (v11-v34) | 13 | 0 | 5 | 6 | 0 | 0 | 1 | 0 | 0 | 1 | 78.6 |
-| **110B** | NEW (v11-v34) | 13 | 0 | 2 | 2 | 2 | 1 | 5 | 0 | 0 | 1 | 73.8 |
-| **110D** | NEW (v11-v34) | 13 | 0 | 4 | 0 | 3 | 5 | 1 | 0 | 0 | 0 | 72.2 |
-| **111A** | NEW (v11-v34) | 13 | 0 | 7 | 0 | 5 | 0 | 1 | 0 | 0 | 0 | 79.4 |
-| **111B** | NEW (v11-v34) | 12 | 0 | 4 | 1 | 0 | 6 | 0 | 0 | 0 | 1 | 68.2 |
-| **111C** | NEW (v11-v34) | 17 | 0 | 2 | 5 | 6 | 0 | 2 | 0 | 0 | 2 | 73.6 |
-| **111D** | NEW (v11-v34) | 24 | 0 | 3 | 6 | 12 | 0 | 2 | 0 | 0 | 1 | 73.6 |
-| **106A** | NEW (v11-v34) | 6 | 0 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 84.7 |
-| **105A** | NEW (v11-v34) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.5 |
-| **105B** | NEW (v11-v34) | 25 | 0 | 14 | 0 | 10 | 0 | 1 | 0 | 0 | 0 | 82.1 |
-| **106B** | NEW (v11-v34) | 25 | 0 | 8 | 0 | 16 | 0 | 1 | 0 | 0 | 0 | 79.0 |
-| **086S** | NEW (v11-v34) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.7 |
-| **103B** | NEW (v11-v34) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 46.7 |
-| **103E** | NEW (v11-v34) | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.7 |
+| **083E** | NEW (v11-v48) | 12 | 0 | 2 | 2 | 0 | 0 | 4 | 0 | 1 | 3 | 72.2 |
+| **083F** | NEW (v11-v48) | 20 | 0 | 10 | 0 | 1 | 4 | 3 | 0 | 2 | 0 | 82.4 |
+| **083G** | NEW (v11-v48) | 20 | 0 | 4 | 0 | 6 | 3 | 0 | 0 | 5 | 2 | 70.9 |
+| **083H** | NEW (v11-v48) | 24 | 0 | 5 | 8 | 1 | 6 | 1 | 3 | 0 | 0 | 77.3 |
+| **109A** | NEW (v11-v48) | 24 | 0 | 2 | 5 | 9 | 7 | 0 | 0 | 1 | 0 | 72.1 |
+| **109B** | NEW (v11-v48) | 12 | 0 | 5 | 4 | 2 | 1 | 0 | 0 | 0 | 0 | 80.6 |
+| **109C** | NEW (v11-v48) | 24 | 0 | 6 | 8 | 7 | 3 | 0 | 0 | 0 | 0 | 78.4 |
+| **109D** | NEW (v11-v48) | 12 | 0 | 5 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 84.2 |
+| **ENTERGENO3** | NEW (v11-v48) | 61 | 0 | 28 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 83.5 |
+| **110A** | NEW (v11-v48) | 13 | 0 | 4 | 1 | 0 | 3 | 1 | 0 | 1 | 3 | 67.0 |
+| **110C** | NEW (v11-v48) | 13 | 0 | 5 | 6 | 0 | 0 | 1 | 0 | 0 | 1 | 78.6 |
+| **110B** | NEW (v11-v48) | 13 | 0 | 2 | 2 | 2 | 1 | 5 | 0 | 0 | 1 | 73.8 |
+| **110D** | NEW (v11-v48) | 13 | 0 | 4 | 0 | 3 | 5 | 1 | 0 | 0 | 0 | 72.2 |
+| **111A** | NEW (v11-v48) | 13 | 0 | 7 | 0 | 5 | 0 | 1 | 0 | 0 | 0 | 79.4 |
+| **111B** | NEW (v11-v48) | 12 | 0 | 4 | 1 | 0 | 6 | 0 | 0 | 0 | 1 | 68.2 |
+| **111C** | NEW (v11-v48) | 17 | 0 | 2 | 5 | 6 | 0 | 2 | 0 | 0 | 2 | 73.6 |
+| **111D** | NEW (v11-v48) | 24 | 0 | 3 | 6 | 12 | 0 | 2 | 0 | 0 | 1 | 73.6 |
+| **106A** | NEW (v11-v48) | 6 | 0 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 84.7 |
+| **105A** | NEW (v11-v48) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.5 |
+| **105B** | NEW (v11-v48) | 25 | 0 | 14 | 0 | 10 | 0 | 1 | 0 | 0 | 0 | 82.1 |
+| **106B** | NEW (v11-v48) | 25 | 0 | 8 | 0 | 16 | 0 | 1 | 0 | 0 | 0 | 79.0 |
+| **086S** | NEW (v11-v48) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.7 |
+| **103B** | NEW (v11-v48) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 46.7 |
+| **103E** | NEW (v11-v48) | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.7 |
+| **082A** | NEW (v11-v48) | 6 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.8 |
+| **074D** | NEW (v11-v48) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.8 |
+| **104A** | NEW (v11-v48) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.8 |
+| **084C** | NEW (v11-v48) | 20 | 0 | 15 | 0 | 2 | 0 | 2 | 0 | 0 | 1 | 83.9 |
+| **087G** | NEW (v11-v48) | 13 | 0 | 9 | 0 | 3 | 0 | 1 | 0 | 0 | 0 | 84.2 |
+| **094I** | NEW (v11-v48) | 13 | 0 | 4 | 0 | 6 | 0 | 1 | 0 | 0 | 2 | 75.6 |
+| **107A** | NEW (v11-v48) | 6 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.7 |
+| **104B** | NEW (v11-v48) | 25 | 0 | 14 | 0 | 7 | 0 | 4 | 0 | 0 | 0 | 82.8 |
+| **011C** | NEW (v11-v48) | 25 | 0 | 16 | 0 | 6 | 0 | 3 | 0 | 0 | 0 | 83.6 |
+| **091J** | NEW (v11-v48) | 25 | 0 | 15 | 0 | 7 | 0 | 3 | 0 | 0 | 0 | 83.3 |
+| **104C** | NEW (v11-v48) | 27 | 0 | 9 | 0 | 10 | 0 | 5 | 0 | 0 | 3 | 77.7 |
+| **091L** | NEW (v11-v48) | 25 | 0 | 14 | 0 | 9 | 0 | 2 | 0 | 0 | 0 | 82.4 |
+| **091K** | NEW (v11-v48) | 25 | 0 | 15 | 0 | 6 | 0 | 1 | 0 | 0 | 3 | 80.2 |
+| **104D** | NEW (v11-v48) | 27 | 0 | 11 | 0 | 7 | 0 | 7 | 0 | 0 | 2 | 79.8 |
 
-## 2. Study-Level Distributions (Axis 1 — All 666 Studies)
+## 2. Study-Level Distributions (Axis 1 — All 913 Studies)
 
 | Execution Status | Count | | Audit Status | Count | | Rigor Tier | Count |
 | :--- | ---: | :---: | :--- | ---: | :---: | :--- | ---: |
-| `LIVE_COMPLETE` | 359 | | `CERTIFIED` | 604 | | `S1_GOLD` | 557 |
-| `PARTIAL_BOT_MISS` | 297 | | `GUARDED` | 22 | | `S2_HIGH` | 94 |
+| `LIVE_COMPLETE` | 524 | | `CERTIFIED` | 849 | | `S1_GOLD` | 804 |
+| `PARTIAL_BOT_MISS` | 379 | | `GUARDED` | 22 | | `S2_HIGH` | 94 |
 | `STAGED_COLAB` | 10 | | `CAPPED` | 17 | | `S3_STANDARD` | 5 |
 | | | | `CONFOUNDED` | 11 | | `S5_STAGED_ONLY` | 10 |
-| | | | `UNAUDITED` | 12 | | | |
+| | | | `UNAUDITED` | 14 | | | |
 
-## 3. Finding-Level Tier Totals (All 666 Studies vs. 407 New v11–v34 Studies vs. 342 Conjectures)
+## 3. Finding-Level Tier Totals (All 913 Studies vs. 654 New v11–v48 Studies vs. 342 Conjectures)
 
-| Finding Tier | All 666 Studies | New 407 Studies (`083E`–`103E`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
+| Finding Tier | All 913 Studies | New 654 Studies (`083E`–`104D`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
 | :---: | ---: | ---: | ---: |
 | **A++** | 0 | 0 | 0 |
-| **A+** | 191 | 141 | 0 |
+| **A+** | 335 | 285 | 0 |
 | **A** | 161 | 88 | 180 |
-| **B** | 113 | 82 | 53 |
+| **B** | 176 | 145 | 53 |
 | **C** | 102 | 39 | 83 |
-| **D** | 41 | 23 | 5 |
+| **D** | 70 | 52 | 5 |
 | **X** | 20 | 3 | 4 |
 | **U** | 16 | 10 | 10 |
-| **M** | 22 | 21 | 7 |
+| **M** | 33 | 32 | 7 |
 
-## 4. Spotlight: Top Findings from the 24 New Suites (`083E`–`103E`, 407 Studies)
+## 4. Spotlight: Top Findings from the 38 New Suites (`083E`–`104D`, 654 Studies)
 
 | Study | Suite | Tier | Confounder Flag | Novelty | Impact | Robustness | Priority | Claim Summary |
 | :--- | :--- | :---: | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -441,7 +455,7 @@
 | `106B-H47` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Integrated 96-module / 24-axis SCZ Molecular Resilience Atlas synthesizes multi- |
 | `106B-H48` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Two-Axis Automated Grader (S1-S4 x A+-M) and dual-mode pytest verify 100% determ |
 
-## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-29`)
+## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-43`)
 
 | Issue ID | Category | Affected Entity | Severity | Resolution |
 | :--- | :--- | :--- | :---: | :--- |
@@ -474,3 +488,17 @@
 | `DRIFT-27` | `PORTABILITY_STRICT_JSON_AND_MANIFEST_HARDENING` | Suite 086S (086S v4.0, 086SvB v6.0, 086SvC v7.0, 086SvD v4.0, 086SvE v8.0, Programme_086S_5Studies.ipynb, test_suite_086s.py) | **MODERATE** | Grader v2.17.0 extracts and scores all 5 Suite 086S vNext arms (086S v4.0 - 086SvE v8.0) across 652 total studies (33 suites) with two-axis scoring, strict RFC-8259 JSON enforcement, and dual-schema SHA-256 manifest verification (32 files, 6 figures). |
 | `DRIFT-28` | `STAGED_PREFLIGHT_HONESTY_PORTABILITY_AND_MANIFEST_HARDENING` | Suite 103B (103BvA, 103BvD-103BvI, Programme_103B_7Studies.ipynb, test_suite_103b.py) | **MODERATE** | Grader v2.18.0 extracts all 7 Suite 103B studies across 659 total studies (34 suites) and grades all 7 honestly as STAGED_COLAB / S5_STAGED_ONLY / Finding Tier M (zero grade inflation) until empirical Colab CSV/TXT tables are serialized into results/103B/. |
 | `DRIFT-29` | `PORTABILITY_STRICT_JSON_IMPORT_GUARD_AND_MANIFEST_HARDENING` | Suite 103E (103EvA v9.0 - 103EvG v4.0, Programme_103E_7Studies.ipynb, test_suite_103e.py) | **MODERATE** | Grader v2.19.0 ingests all 7 live-rerun Suite 103E vNext arms (103EvA v9.0 - 103EvG v4.0) across 666 total studies (35 suites) with ENTER-EXECUTION-WITNESS/1.0 verification, explicit typed bot_MISS boundary tracking (CRLF2 PAR1, GWAS Catalog audit, BrainSpan raw zip HTML error), and dual-schema 58-file SHA-256 manifest enforcement. |
+| `DRIFT-30` | `PORTABILITY_BARE_ASSERT_STRICT_JSON_AND_MANIFEST_HARDENING` | Suite 082A (082AvB v10.0 - 082AvG v5.0, Programme_082A_6Studies.ipynb, test_suite_082a.py) | **MODERATE** | Grader v2.20.0 ingests all 6 live-rerun Suite 082A vNext arms (082AvB v10.0 - 082AvG v5.0) across 672 total studies (36 suites) with ENTER-EXECUTION-WITNESS/1.0 4/4-gate verification, live 8/8 OpenFDA FAERS True-PS audit integration, and dual-schema 34-file SHA-256 manifest enforcement. |
+| `DRIFT-31` | `PORTABILITY_NOTEBOOK_AST_AND_MANIFEST_HARDENING` | Suite 074D (074DvB - 074DvF v5.0, Programme_074D_5Studies.ipynb, test_suite_074d.py) | **MODERATE** | Grader v2.21.0 ingests all 5 live-rerun Suite 074D v5.0 arms (074DvB - 074DvF) across 677 total studies (37 suites) with ENTER-SIS 4.4 governance verification, explicit Mechanistic Ceilings, and dual-schema SHA-256 manifest enforcement. |
+| `DRIFT-32` | `PORTABILITY_ALLOW_NAN_AND_MANIFEST_HARDENING` | Suite 104A (104AvA v9.0 - 104AvE v6.0, Programme_104A_5Studies.ipynb, test_suite_104a.py) | **MODERATE** | Grader v2.22.0 ingests all 5 live-rerun Suite 104A vNext arms (104AvA v9.0 - 104AvE v6.0) across 682 total studies (38 suites) with ENTER-SIS 4.4 / ENTER-EXECUTION-WITNESS/1.0 verification and dual-schema SHA-256 manifest enforcement. |
+| `DRIFT-33` | `RFC8259_NAN_JSON_PORTABILITY_AND_NOTEBOOK_AST_HARDENING` | Suite 084C (084CvA - 084CvT v2.0.0, Programme_084C_20Studies.ipynb, test_suite_084c.py) | **HIGH** | Grader v2.23.0 ingests all 20 live Suite 084C v2.0.0 studies (084CvA - 084CvT) across 702 total studies (39 suites) with strict RFC-8259 JSON enforcement, 7 typed bot_MISS witnesses, and dual-schema SHA-256 manifest verification. |
+| `DRIFT-34` | `PORTABILITY_PACKAGE_INTEGRATION_AND_MANIFEST_HARDENING` | Suite 087G (087Gv0 + 087GvA - 087GvL v2.0.0, Programme_087G_13Studies.ipynb, test_suite_087g.py) | **MODERATE** | Grader v2.24.0 ingests all 13 live Suite 087G v2.0.0 studies (087Gv0 + 087GvA - 087GvL) across 715 total studies (40 suites) with ENTER-SIS 4.4 governance, 24-hypothesis adjudication, and dual-schema SHA-256 manifest enforcement. |
+| `DRIFT-35` | `PORTABILITY_PACKAGE_INTEGRATION_AND_MANIFEST_HARDENING` | Suite 094I (094Iv0 + 094IvA - 094IvL v2.0.0, Programme_094I_13Studies.ipynb, test_suite_094i.py) | **MODERATE** | Grader v2.25.0 ingests all 13 Suite 094I v2.0.0 studies (094Iv0 + 094IvA - 094IvL; 11 live S1_GOLD + 2 Stage-2 gated S5_STAGED_ONLY/M) across 728 total studies (41 suites) with ENTER-SIS 4.4 governance and dual-schema SHA-256 manifest enforcement. |
+| `DRIFT-36` | `PORTABILITY_PACKAGE_INTEGRATION_AND_MANIFEST_HARDENING` | Suite 107A (107AvA v8.0 - 107AvF v5.0, Programme_107A_6Studies.ipynb, test_suite_107a.py) | **MODERATE** | Grader v2.26.0 ingests all 6 live Suite 107A vNext arms (107AvA v8.0 - 107AvF v5.0) across 734 total studies (42 suites) with ENTER-SIS 4.4 governance and dual-schema SHA-256 manifest enforcement. |
+| `DRIFT-37` | `NOTEBOOK_AST_PORTABILITY_AND_MANIFEST_HARDENING` | Suite 104B (104Bv0 + 104BvA - 104BvX v2.0, Programme_104B_25Studies.ipynb, test_suite_104b.py) | **MODERATE** | Grader v2.27.0 ingests all 25 live Suite 104B v2.0 studies (104Bv0 + 104BvA - 104BvX) across 759 total studies (43 suites) with ENTER-SIS 4.4 governance, compartment quarantine, 26-target atlas, and dual-schema SHA-256 manifest enforcement. |
+| `DRIFT-38` | `PORTABILITY_AND_MANIFEST_HARDENING` | Suite 011C (011Cv0 + 011CvA - 011CvX v2.0, Programme_011C_25Studies.ipynb, test_suite_011c.py) | **MODERATE** | Grader v2.28.0 ingests all 25 live Suite 011C v2.0 studies (011Cv0 + 011CvA - 011CvX) across 784 total studies (44 suites) with ENTER-SIS 4.4 governance, 48-claim adjudication, 24/24 forensic audits, and dual-schema SHA-256 manifest enforcement. |
+| `DRIFT-39` | `PORTABILITY_AND_MANIFEST_HARDENING` | Suite 091J (091Jv0 + 091JvA - 091JvX v2.0, config.py, study_vg.py, Programme_091J_25Studies.ipynb, test_suite_091j.py) | **MODERATE** | Grader v2.29.0 ingests all 25 live Suite 091J v2.0 studies (091Jv0 + 091JvA - 091JvX) across 809 total studies (45 suites) with ENTER-SIS 4.4 governance, 48-claim adjudication, 24 forensic audits, 21 typed bot_MISS sentinels, and dual-schema SHA-256 manifest enforcement. |
+| `DRIFT-40` | `PORTABILITY_AND_MANIFEST_HARDENING` | Suite 104C (104Cv0 + 104CvA - 104CvZ v2.0, common.py, study_track0.py, study_track5_6_7ext.py, Programme_104C_27Studies.ipynb, test_suite_104c.py) | **MODERATE** | Grader v2.30.0 ingests all 27 live Suite 104C v2.0 studies (104Cv0 + 104CvA - 104CvZ) across 836 total studies (46 suites) with ENTER-SIS 4.4 governance, 13 typed bot_MISS sentinels, explicit MISSING_MODALITY_ONLY accounting for Colab-deferred heavy archives, and dual-schema SHA-256 manifest enforcement. |
+| `DRIFT-41` | `PORTABILITY_AND_MANIFEST_HARDENING` | Suite 091L (091Lv0 + 091LvA - 091LvX v1.0, config.py, figures.py, pillars 1/3/4/5, Programme_091L_25Studies.ipynb, test_suite_091l.py) | **MODERATE** | Grader v2.31.0 ingests all 25 live Suite 091L v1.0 studies (091Lv0 + 091LvA - 091LvX) across 861 total studies (47 suites) with ENTER-SIS 4.4 governance, 48 frozen modules, 48-claim adjudication, 36 forensic audits, competing models M0-M6 (M6 best supported), and dual-schema SHA-256 manifest enforcement. |
+| `DRIFT-42` | `PORTABILITY_AND_MANIFEST_HARDENING` | Suite 091K (091Kv0 + 091KvA - 091KvX v2.0, data_fetch.py, Programme_091K_25Studies.ipynb, test_suite_091k.py) | **MODERATE** | Grader v2.32.0 ingests all 25 live Suite 091K v2.0 studies (091Kv0 + 091KvA - 091KvX) across 886 total studies (48 suites) with ENTER-SIS 4.4 governance, 48-claim adjudication, 29 typed bot_MISS sentinels, unified 091J+091K atlas (123 nodes, 122 edges), and dual-schema SHA-256 manifest enforcement. |
+| `DRIFT-43` | `PORTABILITY_AND_MANIFEST_HARDENING` | Suite 104D (104Dv0 + 104DvA - 104DvZ v1.0, suite_104d_common.py, 104D_run_suite.py, package_104d.py, run_104dv0_preflight.py, run_track7.py, make_figures_104d.py, Programme_104D_27Studies.ipynb) | **MODERATE** | Grader v2.33.0 ingests all 27 live Suite 104D v1.0 studies (104Dv0 + 104DvA - 104DvZ) across 913 total studies (49 suites) with ENTER-SIS 4.4 governance, compartment/phenotype/direct-compound quarantine, 54-target x 15-axis x 13-dimension Evidence Atlas, 20 typed bot_MISS entries, and dual-schema SHA-256 manifest enforcement. |

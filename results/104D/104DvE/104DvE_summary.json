@@ -1,0 +1,50 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvE",
+  "title": "Cell-Type-Specific Exercise Intolerance (GSE214283 Audit + PBMC Deconvolution)",
+  "status": "PARTIAL_METADATA_AND_PBMC_DECOMP",
+  "timestamp_utc": "2026-12-21T17:23:56Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE214283",
+    "GSE251872"
+  ],
+  "primary_metric": {
+    "GSE214283_n_samples": 116,
+    "GSE214283_n_donors": 58,
+    "GSE214283_n_cases": 30,
+    "GSE214283_n_controls": 28,
+    "GSE214283_batch_confounding_p": 0.9971418322731325,
+    "GSE214283_sex_balance_p": 0.9142169293399672,
+    "GSE251872_PBMC_MitoTransl_adj_cell_platelet_beta": -0.004368382103270028,
+    "GSE251872_PBMC_MitoTransl_adj_p": 0.9760635021238996
+  },
+  "bot_miss": [
+    "bot_MISS[ARCHIVE_NOT_DOWNLOADED]"
+  ],
+  "notes": "Full 116-sample GSE214283 design & chromium_batch confounding audited; multi-GB single-cell RAW.tar typed bot_MISS[ARCHIVE_NOT_DOWNLOADED]. PBMC cell-composition & platelet sensitivity evaluated on NIH ME/CFS GSE251872."
+}

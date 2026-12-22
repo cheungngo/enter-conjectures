@@ -1,0 +1,87 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "enter_core_version": "2.1.0",
+  "arm_id": "082AvB",
+  "version": "v10.0-ENTER-SIS-4.4",
+  "run_utc": "2026-12-21T12:01:08Z",
+  "python_version": "3.11.2",
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT": 0,
+    "bot_MISS_neq_zero": true
+  },
+  "elapsed_sec": 0.4096,
+  "inputs": [
+    {
+      "file": "082AvB_v9_Bryois_SMR_HEIDI_CisMR_SuSiE.csv",
+      "bytes": 593686,
+      "sha256": "3e285414a8ed5d3ce65d955cd930b06d31be96de08824b90412b29cae1341a5f"
+    },
+    {
+      "file": "082AvB_v9_Empirical_GLS_Meta_SMR.csv",
+      "bytes": 62766,
+      "sha256": "e548dfdef0a6dc42aeb918b8a90ea051547e5c0f90cb57c7791c191b1e208d7a"
+    },
+    {
+      "file": "082AvB_v9_3p21_TWAS_PIP_all.csv",
+      "bytes": 12698,
+      "sha256": "211c1c3e4e42a8e84867d262f593f426448109583c26bcb3353392b051d073dd"
+    },
+    {
+      "file": "082AvB_v9_cross_symptom_coloc.csv",
+      "bytes": 287896,
+      "sha256": "8ee4a5a31d1b8030a51925638712cced434b9ca86474d34771928c817e46fa30"
+    },
+    {
+      "file": "082AvB_v9_multitrait_hyprcoloc_exact.csv",
+      "bytes": 890,
+      "sha256": "b3e4ebb1f983035bcef63387452a48858dc5a9bf748d21d181f6bf7784557717"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "082AvB_v10_enter_sis44_smr_audit.csv",
+      "bytes": 679871,
+      "sha256": "ed2293b9c6ad6858250660b604986903ce2e4411aedaf655b0e75c07d5ef46f2"
+    },
+    {
+      "file": "082AvB_v10_acat_celltype_meta.csv",
+      "bytes": 61845,
+      "sha256": "764f92280797b1fbabcaf46d74699404346e7f5784d34dd3f50817aed16c6403"
+    },
+    {
+      "file": "082AvB_v10_3p21_anchor_audit.csv",
+      "bytes": 15028,
+      "sha256": "f4e05ec1bcd2d5105e14d3f65d706cbb18a9ceded9f2cb79391b9748e36bc56e"
+    }
+  ],
+  "gates": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT_ZERO": true,
+    "LIMD1_TIER1_PASS": true,
+    "CGR_BRIDGE_NULL_VERIFIED": true
+  },
+  "summary_metrics": {
+    "n_smr_rows": 1536,
+    "n_unique_genes": 27,
+    "n_unique_traits": 12,
+    "n_gls_meta_rows": 312,
+    "n_cross_symptom_coloc_rows": 1980,
+    "n_hyprcoloc_rows": 4,
+    "n_twas_3p21_rows": 72,
+    "n_tier1_coloc_heidi": 1,
+    "n_distinct_pp_h3_ge_070": 1,
+    "cgr_bridge_max_PP_H4": 0.066418,
+    "limd1_oligo_fatigue_PP_H4": 0.9121,
+    "limd1_oligo_fatigue_b_cis_IVW": -0.1691,
+    "limd1_oligo_fatigue_p_cis_IVW": 0.0003557563453308,
+    "limd1_oligo_fatigue_p_HEIDI": 0.1434,
+    "lars2_exn_fatigue_PP_H3": 0.8203,
+    "mrps27_exn_fatigue_PP_H4": 0.4462,
+    "mrps27_exn_fatigue_p_cis_IVW": 0.007619328375645,
+    "top_acat_gene": "LIMD1",
+    "top_acat_trait": "MDD6_Fatigue",
+    "top_acat_max_PP_H4": 0.9121
+  }
+}

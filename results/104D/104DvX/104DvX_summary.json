@@ -1,0 +1,58 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvX",
+  "title": "Exercise-Induced Epigenetic Memory and Resilience (GSE268211 & GSE220928 Audit)",
+  "status": "PARTIAL_DESIGN_AUDIT_EXPLORATORY",
+  "timestamp_utc": "2026-12-21T17:20:13Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE268211",
+    "GSE220928"
+  ],
+  "primary_metric": {
+    "GSE268211_designation": "EXPLORATORY_SMALL_N",
+    "GSE268211_n_arrays": 20,
+    "GSE268211_n_donors": 5,
+    "GSE268211_timepoints": {
+      "Baseline": 5,
+      "Training": 5,
+      "Detraining": 5,
+      "Retraining": 5
+    },
+    "GSE220928_n_arrays": 64,
+    "GSE220928_n_donors": 11,
+    "GSE220928_conditions": [
+      "30 FAIL",
+      "80 FAIL"
+    ]
+  },
+  "bot_miss": [
+    "bot_MISS[ARCHIVE_NOT_DOWNLOADED]",
+    "bot_MISS[INSUFFICIENT_PAIRED_DONORS]"
+  ],
+  "notes": "GSE268211 (5 donors x 4 timepoints) & GSE220928 (16 donors x 4 conditions) donor-blocked EPIC designs audited live; raw multi-GB IDAT archives typed bot_MISS[ARCHIVE_NOT_DOWNLOADED]. Failure to detect reversal in n=5 is not proof of epigenetic memory."
+}

@@ -1,0 +1,274 @@
+{
+  "schema": "ENTER-MANIFEST/4.4",
+  "arm_id": "104AvC",
+  "arm_version": "v6.0",
+  "enter_sis_version": "4.4",
+  "enter_genomics_version": "0.10.0",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "timestamp_utc": "2026-12-21T14:28:10.720373+00:00",
+  "input_sha256": {
+    "104AvC_v5_enter_GSE53987_regional_module_and_ratio_OLS.csv": "c60cb68ce93bf853b989eb3b8f1ec60209aada9f7006f84d594c3fcb64a93b86",
+    "104AvC_v5_enter_GSE53987_regional_gene_OLS_all_contrasts.csv": "800ed619501e45997d0bb0d812d4d197b1a85284291997c7b9ec22d44b26c947",
+    "104AvC_v5_enter_M3_compartment_6layer_bridge.csv": "725d4062afaa4c1fe94a82b308f410606c9b7602b08cfd9533797d41b79e860c",
+    "104AvC_v5_enter_M7_covariate_rvw_certificates.csv": "9e64dac73d68cbdd4414b74fd6bcbdaa37377d030821ccb2619ec53a2913b6b1",
+    "104AvC_v5_enter_transdiagnostic_GLS_and_M2_stouffer.csv": "2f0af533a7e1f33afbd7afc0e1e76d9952209d25240f129ee3f9fb4ba9ee2857",
+    "104AvC_v5_enter_M3_quarantined_two_cohort_dlPFC_MDD_meta.csv": "7c8fba279b9719b7cc102e3c55c6197495c3c0c13b9ea481ed9ac097e74c8198",
+    "104AvC_v5_enter_within_donor_circuit_coherence.csv": "761471497ae1833810a2926874bb1d94b9abd75cf85f2a7a773927c1a1432bfe",
+    "104AvC_v5_enter_donor_clustered_Region_x_Dx_interaction.csv": "b294a3f2aa302a484e7e1cce82a8c042c2382357a774aa50f00755ca35877768"
+  },
+  "output_sha256": {
+    "104AvC_v6_regional_module_cell_attenuation.csv": "1c768846f264e9f5ad9e218e0b73ba25480f4ffeebe9b4375ce2e78876d7e038",
+    "104AvC_v6_m3_two_cohort_dlPFC_MDD_meta.csv": "fbba5a22df796a47a4d6c42bd2fb4cc7627e679c345d76c49da2f34f6a101c23",
+    "104AvC_v6_transdiagnostic_GLS_M2.csv": "bcc9afacb84df04e7f3fcd65497af8e95b472fff58dab665438428f05e6ac699",
+    "104AvC_v6_circuit_coherence_p05.csv": "c1a08e53d53eb0c5623a9fc559058057f6fa8b5c10df9456ae14cc1ec1d18681",
+    "104AvC_v6_m7_covariate_rvw.csv": "9e64dac73d68cbdd4414b74fd6bcbdaa37377d030821ccb2619ec53a2913b6b1",
+    "104AvC_v6_summary.json": "8ac40df5b7c57027233fb13426be8bc0e6244632d9a795ef0db797685fdd7a5f",
+    "104AvC_v6.0_execution_witness.json": "08589b46ad2760dcb783fdfdd3a59c27fca60f11c375db01ae902c22357466fb"
+  },
+  "parameters": {
+    "regions": [
+      "PFC_BA46",
+      "Hippocampus",
+      "Striatum"
+    ],
+    "contrasts": [
+      "MDD_vs_CTRL",
+      "BD_vs_CTRL",
+      "SCZ_vs_CTRL",
+      "MDD_vs_SCZ",
+      "MDD_vs_BD"
+    ],
+    "m3_compartment_quarantine": true
+  },
+  "summary_metrics": {
+    "arm_id": "104AvC",
+    "arm_version": "v6.0",
+    "enter_sis_target": "4.4",
+    "bar_increment": 0,
+    "public_data_only": true,
+    "n_regional_module_tests": 165,
+    "n_regional_module_p05": 31,
+    "n_regional_module_fdr05": 4,
+    "n_regional_module_survives_cell_adj_p05": 8,
+    "top_regional_modules": [
+      {
+        "region": "PFC_BA46",
+        "contrast": "MDD_vs_SCZ",
+        "module": "Ratio_Mito_Survival_BCL2_vs_BAX",
+        "t_stat": -4.166,
+        "p_val": 0.0003228790269549,
+        "t_cell_adj": -2.432,
+        "p_cell_adj": 0.0240299258129159,
+        "FDR": 0.0106550078895149,
+        "wpm_flag": "SINGLE_HUB_DOMINATED",
+        "top_driver_gene": "BCL2"
+      },
+      {
+        "region": "PFC_BA46",
+        "contrast": "BD_vs_CTRL",
+        "module": "Ecotype_Red_GABA_Polysacc",
+        "t_stat": 3.496,
+        "p_val": 0.0015407836694299,
+        "t_cell_adj": 2.582,
+        "p_cell_adj": 0.0160680117015306,
+        "FDR": 0.0325160357930944,
+        "wpm_flag": "SINGLE_HUB_DOMINATED",
+        "top_driver_gene": "BCL2"
+      },
+      {
+        "region": "Hippocampus",
+        "contrast": "SCZ_vs_CTRL",
+        "module": "Tier3_Mito_Biogenesis",
+        "t_stat": 3.338,
+        "p_val": 0.00255546652724,
+        "t_cell_adj": 1.617,
+        "p_cell_adj": 0.12020934228753,
+        "FDR": 0.0787762399725224,
+        "wpm_flag": "SINGLE_HUB_DOMINATED",
+        "top_driver_gene": "SOD2"
+      },
+      {
+        "region": "PFC_BA46",
+        "contrast": "BD_vs_CTRL",
+        "module": "Tier3_Mito_Biogenesis",
+        "t_stat": 3.291,
+        "p_val": 0.0026283032924233,
+        "t_cell_adj": 2.512,
+        "p_cell_adj": 0.0188489863207115,
+        "FDR": 0.0325160357930944,
+        "wpm_flag": "SINGLE_HUB_DOMINATED",
+        "top_driver_gene": "PPARGC1A"
+      },
+      {
+        "region": "PFC_BA46",
+        "contrast": "MDD_vs_BD",
+        "module": "Ecotype_Red_GABA_Polysacc",
+        "t_stat": -3.296,
+        "p_val": 0.0027481134482114,
+        "t_cell_adj": -2.194,
+        "p_cell_adj": 0.0385999657572803,
+        "FDR": 0.0718974547330078,
+        "wpm_flag": "SINGLE_HUB_DOMINATED",
+        "top_driver_gene": "BCL2"
+      },
+      {
+        "region": "PFC_BA46",
+        "contrast": "BD_vs_CTRL",
+        "module": "Ecotype_Raw_LowMacamide",
+        "t_stat": 3.245,
+        "p_val": 0.0029560032539176,
+        "t_cell_adj": 2.082,
+        "p_cell_adj": 0.0477590849397101,
+        "FDR": 0.0325160357930944,
+        "wpm_flag": "SINGLE_HUB_DOMINATED",
+        "top_driver_gene": "PPARGC1A"
+      }
+    ],
+    "n_regional_gene_tests": 555,
+    "n_regional_gene_p05": 79,
+    "n_regional_gene_fdr05": 9,
+    "dlpfc_meta_total_genes": 7,
+    "dlpfc_meta_concordant": 6,
+    "dlpfc_meta_quarantined": 1,
+    "dlpfc_meta_fdr05": 1,
+    "dlpfc_meta_table": [
+      {
+        "gene": "BDNF",
+        "tier": "Tier2_Synaptic_Rescue",
+        "GSE53987_PFC_t": -2.51,
+        "GSE101521_dlPFC_FC": -0.496,
+        "m3_cone_status": "CONCORDANT_POOLED",
+        "Stouffer_Z_dlPFC": -2.958,
+        "p_meta_dlPFC": 0.0030917701446942,
+        "FDR_dlPFC_M3": 0.0185506208681657
+      },
+      {
+        "gene": "NTRK2",
+        "tier": "Tier2_Synaptic_Rescue",
+        "GSE53987_PFC_t": -1.248,
+        "GSE101521_dlPFC_FC": -0.247,
+        "m3_cone_status": "CONCORDANT_POOLED",
+        "Stouffer_Z_dlPFC": -2.378,
+        "p_meta_dlPFC": 0.0173846235654049,
+        "FDR_dlPFC_M3": 0.0521538706962148
+      },
+      {
+        "gene": "DLG4",
+        "tier": "Tier2_Synaptic_Rescue",
+        "GSE53987_PFC_t": 0.675,
+        "GSE101521_dlPFC_FC": 0.144,
+        "m3_cone_status": "CONCORDANT_POOLED",
+        "Stouffer_Z_dlPFC": 1.667,
+        "p_meta_dlPFC": 0.0955363775676386,
+        "FDR_dlPFC_M3": 0.1910727551352773
+      },
+      {
+        "gene": "SIRT1",
+        "tier": "Tier3_Mito_Biogenesis",
+        "GSE53987_PFC_t": 1.53,
+        "GSE101521_dlPFC_FC": 0.012,
+        "m3_cone_status": "CONCORDANT_POOLED",
+        "Stouffer_Z_dlPFC": 1.184,
+        "p_meta_dlPFC": 0.2364672948801257,
+        "FDR_dlPFC_M3": 0.3547009423201886
+      },
+      {
+        "gene": "SIRT3",
+        "tier": "Tier3_Mito_Biogenesis",
+        "GSE53987_PFC_t": 0.976,
+        "GSE101521_dlPFC_FC": 0.016,
+        "m3_cone_status": "CONCORDANT_POOLED",
+        "Stouffer_Z_dlPFC": 0.896,
+        "p_meta_dlPFC": 0.3703994581547873,
+        "FDR_dlPFC_M3": 0.3834512619928205
+      },
+      {
+        "gene": "GPX1",
+        "tier": "Tier3_Mito_Biogenesis",
+        "GSE53987_PFC_t": -0.673,
+        "GSE101521_dlPFC_FC": -0.053,
+        "m3_cone_status": "CONCORDANT_POOLED",
+        "Stouffer_Z_dlPFC": -0.872,
+        "p_meta_dlPFC": 0.3834512619928205,
+        "FDR_dlPFC_M3": 0.3834512619928205
+      },
+      {
+        "gene": "TFAM",
+        "tier": "Tier3_Mito_Biogenesis",
+        "GSE53987_PFC_t": -0.196,
+        "GSE101521_dlPFC_FC": 0.031,
+        "m3_cone_status": "CONE_DISCORDANT",
+        "Stouffer_Z_dlPFC": null,
+        "p_meta_dlPFC": null,
+        "FDR_dlPFC_M3": null
+      }
+    ],
+    "n_transdiag_gls_p05": 4,
+    "top_transdiag_gls": [
+      {
+        "region": "PFC_BA46",
+        "module": "Ecotype_Red_GABA_Polysacc",
+        "Z_GLS": 2.781,
+        "p_GLS": 0.0054139608526296,
+        "Z_m2_stouffer": 2.91,
+        "p_m2_stouffer": 0.0036166227429395,
+        "FDR_GLS": 0.119272971194794
+      },
+      {
+        "region": "PFC_BA46",
+        "module": "Tier3_Mito_Biogenesis",
+        "Z_GLS": 2.686,
+        "p_GLS": 0.0072286649208966,
+        "Z_m2_stouffer": 2.56,
+        "p_m2_stouffer": 0.0104780517421283,
+        "FDR_GLS": 0.119272971194794
+      },
+      {
+        "region": "PFC_BA46",
+        "module": "Ecotype_Raw_LowMacamide",
+        "Z_GLS": 2.243,
+        "p_GLS": 0.0249037325995405,
+        "Z_m2_stouffer": 1.97,
+        "p_m2_stouffer": 0.0488812405386658,
+        "FDR_GLS": 0.2739410585949463
+      },
+      {
+        "region": "PFC_BA46",
+        "module": "Ratio_AEA_Tone_NAPEPLD_vs_FAAH",
+        "Z_GLS": 2.039,
+        "p_GLS": 0.0414132180978203,
+        "Z_m2_stouffer": 2.03,
+        "p_m2_stouffer": 0.0423614881299084,
+        "FDR_GLS": 0.3416590493070175
+      },
+      {
+        "region": "Hippocampus",
+        "module": "Ecotype_Raw_LowMacamide",
+        "Z_GLS": 1.83,
+        "p_GLS": 0.0671963592186732,
+        "Z_m2_stouffer": 2.157,
+        "p_m2_stouffer": 0.0310093376983232,
+        "FDR_GLS": 0.4434959708432431
+      }
+    ],
+    "n_circuit_shifts_p05": 1,
+    "top_circuit_shifts": [
+      {
+        "circuit": "PFC_BA46_to_Striatum",
+        "dx": "SCZ",
+        "module": "Ratio_Mito_Survival_BCL2_vs_BAX",
+        "rho_circuit_case": -0.411,
+        "rho_circuit_ctrl": 0.548,
+        "Z_fisher_shift": -2.651,
+        "p_circuit_shift": 0.0080274557756171
+      }
+    ],
+    "n_region_x_dx_p05": 3,
+    "m7_rvw_total": 15,
+    "m7_rvw_covariate_sensitive_n": 10,
+    "m7_rvw_max": 0.3818,
+    "n_6layer_cns_and_blood_genes": 15,
+    "grade": "S1/A+"
+  }
+}

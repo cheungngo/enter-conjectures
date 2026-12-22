@@ -1,0 +1,91 @@
+{
+  "study_id": "091LvA",
+  "title": "Time-Resolved Single-Nucleus Psychedelic Response Atlas",
+  "pillar": "I_Temporal_Plasticity",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:24:53Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED_PARTIAL_COLAB_STAGED",
+    "DATA_AVAILABILITY_STATUS": "ZENODO_METADATA_LIVE_AND_GEO_LIVE",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_ANIMAL_LEVEL",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H01": "bot_MISS",
+      "L-H02": "NOT_SUPPORTED"
+    },
+    "REPLICATION_STATUS": "V1_WITHIN_COHORT_TEMPORAL"
+  },
+  "enter_genomics_methods": [
+    "animal_level_pseudobulk_inference",
+    "48_module_temporal_scoring"
+  ],
+  "mechanistic_ceiling": "A temporal transcriptional response does not establish persistent structural plasticity or clinical benefit.",
+  "inputs": [
+    {
+      "accession": "Zenodo_19666128"
+    },
+    {
+      "accession": "GSE283929"
+    },
+    {
+      "accession": "GSE286904"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvA/091LvA_results.json"
+  ],
+  "bot_miss_entries": [
+    {
+      "field": "PRJNA1204073_SQLite_and_H5AD",
+      "sentinel": "bot_MISS[MULTI_GB_ARCHIVE_STAGED_IN_COLAB]",
+      "reason": "Liao et al. Zenodo 19666128 (1.7 GB SQLite + 13.2 GB H5AD) exceeds VM disk budget; live Zenodo MD5 verified in-VM and full 322,232-nuclei pipeline staged in Colab /tmp/091l_heavy."
+    },
+    {
+      "field": "GSE246451",
+      "sentinel": "bot_MISS[BIOLOGICAL_REPLICATE_UNRESOLVED]",
+      "reason": "GSE246451 contains only 2 GSMs (sal, psi); descriptive reference only."
+    }
+  ],
+  "summary": {
+    "zenodo_19666128_title": "Processed Data - Single-nucleus transcriptomics reveals time-dependent and cell-type-specific effects of psilocybin on gene expression",
+    "zenodo_19666128_files": [
+      {
+        "filename": "differential_expression_results.sqlite",
+        "size_gb": 1.7,
+        "md5": "md5:c9954ace113c92df4a6dbb47a53a8831"
+      },
+      {
+        "filename": "adata_for_user_download.h5ad",
+        "size_gb": 13.166,
+        "md5": "md5:fbbddffd1e3ed4d254d81c0624bc0117"
+      }
+    ],
+    "kwanlab_github_files": [
+      "10x_metrics.csv",
+      "LICENSE",
+      "PsiloKet snRNA Seq (2022-11-19).csv",
+      "README.md",
+      "Snakefile",
+      "analysis",
+      "paper_figures",
+      "requirements.txt",
+      "ribosomal_genes.txt"
+    ],
+    "gse283929_n_cells": 39435,
+    "gse283929_n_animals": 1,
+    "gse283929_animal_level_sig_subtypes": 0,
+    "gse286904_early_n": {
+      "doi": 0,
+      "sal": 0
+    },
+    "gse286904_delayed_n": {
+      "doi": 0,
+      "sal": 0
+    },
+    "gse286904_early_vs_delayed_48mod_rho": "bot_MISS[TIMEPOINT_COLUMNS_UNMATCHED]",
+    "gse286904_early_sig_modules_fdr05": 0,
+    "gse286904_delayed_sig_modules_fdr05": 0
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvS",
+  "title": "Ortholog Retention and Cross-Species Expression Conservation",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:48:24Z",
+  "summary": {
+    "n_human_protein_coding_mapped": 19066,
+    "family_AB_median_orthologs": 756.0,
+    "genome_median_orthologs": 696.0,
+    "brain_ctrl_median_orthologs": 827.0,
+    "p_AB_gt_genome": 0.030375305150362755,
+    "p_AB_gt_brain_ctrl": 0.9999988048542527,
+    "anage_species_records": 4646,
+    "pig_vs_human_ipsc_rho": "bot_MISS[INSUFFICIENT_OVERLAP]"
+  },
+  "claims": [
+    {
+      "claim_id": "K37",
+      "study": "091KvS",
+      "final_classification": "NOT_SUPPORTED",
+      "evidence_note": "Family A+B median orthologs=756.0 vs genome=696.0 (p=3.04e-02), vs GTEx brain-expressed controls=827.0 (p=1.000). Replicates 091JvK falsification."
+    },
+    {
+      "claim_id": "K38",
+      "study": "091KvS",
+      "final_classification": "NOT_SUPPORTED",
+      "evidence_note": "Measured cross-species expression concordance (pig cortex GSE172074 vs human iPSC) rho=bot_MISS[INSUFFICIENT_OVERLAP]; ortholog retention does not guarantee expression generalization."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvS",
+      "field": "AnAge_expression",
+      "sentinel": "bot_MISS[CROSS_SPECIES_EXPRESSION_UNAVAILABLE]",
+      "reason": "AnAge supplies species life-history records only; ORTHOLOG_RETENTION != EXPRESSION_CONSERVATION != LONGEVITY_CAUSATION."
+    }
+  ],
+  "provenance": {
+    "ortho_sha256": "c5a575138c3efd22e611924c7d202aa0f23e82eed3e060d2575d9bfc639ba6d3"
+  },
+  "outputs": [
+    "091KvS/091KvS_36module_ortholog_conservation.csv",
+    "091KvS/091KvS_results.json"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "study_id": "094IvB",
+  "title": "Postmortem Brain Regional DNAm (GSE349373: AMG/HPC/PFC; PTSD vs MDD vs Control)",
+  "timestamp_utc": "2026-12-21T15:13:33Z",
+  "enable_stage2_heavy_archives": false,
+  "n_samples": 904,
+  "n_unique_donors": 304,
+  "donor_region_completeness": {
+    "all_3_regions_AMG_HPC_PFC": 296,
+    "exactly_2_regions": 8,
+    "exactly_1_region": 0
+  },
+  "sample_region_counts": {
+    "HPC": 303,
+    "AMG": 302,
+    "PFC": 299
+  },
+  "sample_diagnosis_counts": {
+    "Control": 304,
+    "MDD": 302,
+    "PTSD": 298
+  },
+  "donor_diagnosis_counts": {
+    "Control": 102,
+    "MDD": 101,
+    "PTSD": 101
+  },
+  "region_by_diagnosis_samples": {
+    "AMG": {
+      "Control": 102,
+      "MDD": 101,
+      "PTSD": 99
+    },
+    "HPC": {
+      "Control": 101,
+      "MDD": 101,
+      "PTSD": 101
+    },
+    "PFC": {
+      "Control": 101,
+      "MDD": 100,
+      "PTSD": 98
+    }
+  },
+  "forensic_metadata_catch": {
+    "raw_source_field_counts": {
+      "Plasma cfDNA": 904
+    },
+    "finding": "GEO source_name_ch1 erroneously reports 'Plasma cfDNA' despite Br####_AMG/HPC/PFC postmortem brain-bank IDs (BioProject PRJNA1538106)."
+  },
+  "stage2_beta_matrix": {
+    "filename": "GSE349373_beta_funnorm.tsv.gz",
+    "approx_size_gb": 3.4,
+    "status": "bot_MISS[STAGE2_HEAVY_ARCHIVE_DEFERRED]"
+  },
+  "grade": {
+    "execution_grade": "S5_STAGED_ONLY",
+    "evidence_grade": "M",
+    "composite": "S5_STAGED_ONLY / M",
+    "rationale": "Live forensic audit of GSE349373 (n=904 samples, 304 unique Br#### donors, 296 with all 3 regions AMG/HPC/PFC) completed; caught GEO 'Plasma cfDNA' metadata error; 3.4 GB beta matrix gated for Stage-2 Colab Pro."
+  }
+}

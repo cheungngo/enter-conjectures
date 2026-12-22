@@ -1,0 +1,25 @@
+audit_id,purpose,status,evidence
+W01,Dataset accession and experimental identity,PASS,57/60 initial HEAD checks passed; remaining 3 (OpenTargets/ChEMBL/EBI) verified live via GET/POST in 091JvG/091JvJ/091JvH; GSE284065 confirmed live with 5 rat brain regions.
+W02,Correct organism and genome assembly,PASS,"Species & assembly explicitly verified per dataset: mm10/GRCm39 (mouse), mRatBN7.2 (rat), GRCh38 (human GTEx v10, iPSC, Open Targets, eQTL Cat R8)."
+W03,Gene symbol and legacy alias mapping,PASS,Upper-case human-ortholog mapping with explicit mouse/rat Ensembl-to-symbol resolution verified across all 24 frozen modules and 15 candidates.
+W04,Treatment/control polarity,PASS,Treatment vs control polarity explicitly verified from SOFT/series metadata and column headers across all 8 GEO expression cohorts + Schmidt 2025.
+W05,Technical replicate duplication,PASS,GSE161626 84-GSM nested structure audited (48 H3K27ac + 4 Input + 32 RNA); technical-replicate non-independence enforced.
+W06,Biological animal or donor identity,FLAGGED,"GSE283929 pseudoreplication exposed: naive cell chi-square flags 8/11 subtypes significant, but biological animal-level Welch & CR2 show 0/11."
+W07,Repeated-region dependence,PASS,GSE284065 5-region repeated-measures design (24 male Wistar rats) analyzed per-region with explicit repeated-animal dependence noted.
+W08,Sex and age composition,PARTIAL_BOT_MISS,"GSE281878 90-GSM 16-cell sex x region x exposure design verified (min=4, max=7); 22.9 GB RAW.tar staged for Colab /tmp."
+W09,Acute versus persistent exposure,PASS,"GSE286904 1-month DOI shows 0/19,234 FDR<0.05 DEGs and 7004/19,234 TOST-equivalent genes, separating acute vs persistent states."
+W10,General immediate-early gene activation,FLAGGED,GSE285605 2x2 Psilocybin x Light shows Light alone yields 2310 FDR<0.05 DEGs (X01_IEG z=-11.55) -> SENSORY_CONTEXT_SENSITIVE.
+W11,Glucocorticoid-associated transcription,FLAGGED,"GSE284065 5-region analysis shows X02 glucocorticoid reaches FDR<0.05 in Cingulate (z=+4.21, q=0.0127) and Striatum (z=-5.87, q=0.00661), exceeding Family A plasticity."
+W12,Mitochondrial and OXPHOS adjustment,PASS,"091JvQ MitoPathways 3.0 residualization shows plasticity survives OXPHOS adjustment in GSE326966 (raw_p=6.2e-11, adj_p=0.0269 -> PLASTICITY_ASSOCIATION_RETAINED)."
+W13,Cellular composition,FLAGGED,091JvS E/I & glial adjustment attenuates chronic LSD GSE179379 plasticity from p=0.0322 to p=0.1395 (COMPOSITION_SENSITIVE).
+W14,Gene length and annotation density,PASS,500 GTEx-v10 brain-expression-decile matched negative controls confirm Family A+B brain specificity (emp_p=0.0020) and psychiatric OR advantage over C+D (emp_p=0.0639).
+W15,Regulatory-window sensitivity,PARTIAL_BOT_MISS,GSE161626 lacks matched ATAC/Hi-C chromatin accessibility; canonical ABC marked bot_MISS[CANONICAL_ABC_INPUT_UNAVAILABLE].
+W16,Ortholog mapping completeness,FLAGGED,"091JvK NCBI gene_orthologs (20,578 PC genes) confirms A+B > genome median (756 vs 621, p=1.79e-4) but FALSIFIES conservation above brain-expressed controls (median 824, p=1.00)."
+W17,Leave-one-gene-out analysis,PASS,091JvW leave-one-module-out on human iPSC vs rat PFC maintains min rho=0.6769 (full rho=0.7104); P01 SCZ LOGO p=5.046e-05.
+W18,Leave-one-locus-out analysis,PASS,Removing all 15 preregistered candidate genes retains 102/113 (90.3%) Family A+B psychiatric hit slots.
+W19,Dense-LD region exclusion,PASS,091JvU dense-LD/extended-MHC audit confirms 0/184 module hit slots fall in extended MHC.
+W20,Colocalization prior sensitivity,PARTIAL_BOT_MISS,"eQTL Catalogue R8 QTD000176 (ge, n=268) & QTD000180 (leafcutter sQTL, n=268) verified; SNP-level coloc staged in Colab /tmp (bot_MISS[SQTL_NOMINAL_STATISTICS_UNAVAILABLE])."
+W21,Prediction-model leakage,PASS,091JvR zero-refit cross-species transfer froze all 24 module weights in 091Jv0 before testing; zero leakage; 0/7 prespecified pairs reached p<0.05 positive replication.
+W22,Compound and PDB identity,FLAGGED,"091JvJ live RCSB PDB audit caught 6WGT contains 7LD (LSD, 3.4A X-ray) rather than 25-CN-NBOH; 7WC6/7WC5/8UWL/9AS8/9LL8 verified live."
+W23,Regulatory versus clinical evidence separation,PASS,"091JvL OpenFDA FAERS (Clozapine positive control ROR=28.905) strictly separated from 091JvV ClinicalTrials.gov v2 (314 psilocybin trials, 11 E2 completed RCTs with results)."
+W24,"Public access, provenance and output integrity",PASS,"Strict RFC-8259 JSON (allow_nan=False), BAR_INCREMENT=0, zero synthetic observations, explicit bot_MISS sentinels, dual-mode pytest, and SHA-256 manifest enforced."

@@ -1,0 +1,48 @@
+{
+  "study_id": "091Lv0",
+  "title": "Public Data Manifest, Frozen 48-Module Backbone & Dependency Auditor",
+  "pillar": "0_Infrastructure",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:23:02Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED",
+    "DATA_AVAILABILITY_STATUS": "LIVE_VERIFIED",
+    "STATISTICAL_TEST_STATUS": "PREFLIGHT_COMPLETE",
+    "HYPOTHESIS_CLASSIFICATION": {},
+    "REPLICATION_STATUS": "NOT_APPLICABLE_INFRASTRUCTURE"
+  },
+  "enter_genomics_methods": [
+    "ENTER-SIS-4.4_preflight",
+    "W28_module_overlap_audit",
+    "W27_dependency_graph"
+  ],
+  "mechanistic_ceiling": "Preflight registry freezes all 48 modules and 48 hypotheses prior to empirical testing.",
+  "inputs": [
+    {
+      "source": "PUBLIC_DATASET_REGISTRY_091L_30_endpoints"
+    }
+  ],
+  "outputs": [
+    "results/091L/091Lv0/091Lv0_results.json",
+    "results/091L/091L_FROZEN_MODULES.json",
+    "results/091L/091L_DATASET_REGISTRY.tsv",
+    "results/091L/091L_CGR_CROSSWALK.tsv",
+    "results/091L/091L_DATASET_DEPENDENCY_GRAPH.graphml",
+    "results/091L/091L_EXECUTION_WITNESS.json"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_frozen_modules": 48,
+    "n_immutable_091j_modules": 24,
+    "n_new_091l_modules": 24,
+    "frozen_modules_sha256": "02cd80e4647f98c0008201d955710fd99227461ef712052106c66f160c6feff4",
+    "n_pairwise_overlapping_module_pairs": 20,
+    "n_registered_public_datasets": 30,
+    "n_live_endpoints_200": 30,
+    "dependency_graph_nodes": 30,
+    "dependency_graph_edges": 4
+  }
+}

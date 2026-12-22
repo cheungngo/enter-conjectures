@@ -1,0 +1,60 @@
+{
+  "study_id": "091JvX",
+  "title": "Master Synthesis, 48-Claim Adjudication & Evidence Atlas",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:43:22Z",
+  "enter_genomics_methods": [
+    "ENTER-SIS-4.4_48_claim_adjudication",
+    "NetworkX_evidence_atlas_graphml",
+    "SHA256_manifest_verification"
+  ],
+  "mechanistic_ceiling": "Cross-suite synthesis integrates 25 studies under BAR_INCREMENT=0 with explicit bot_MISS boundaries and zero synthetic biological observations.",
+  "inputs": [
+    {
+      "source": "091Jv0..091JvW_live_study_envelopes"
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvX/091JvX_results.json",
+    "results/091J/091J_48_CLAIMS.csv",
+    "results/091J/091J_BOT_MISS_LEDGER.csv",
+    "results/091J/091J_EVIDENCE_ATLAS.graphml",
+    "results/091J/091J_MASTER_SUMMARY.json",
+    "results/091J/091J_MASTER_SUMMARY.md",
+    "results/091J/SHA256_MANIFEST_091J.json"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_studies_completed": 25,
+    "n_claims_adjudicated": 48,
+    "claim_classification_counts": {
+      "COMPOSITION_SENSITIVE": 2,
+      "DIRECTIONAL_CONFLICT": 1,
+      "EQUIVALENCE_SUPPORTED": 1,
+      "NOT_SUPPORTED": 5,
+      "PROXY_ONLY": 3,
+      "SUPPORTED_CONTEXT_SPECIFIC": 13,
+      "SUPPORTED_HUMAN_IN_VITRO": 1,
+      "SUPPORTED_REPLICATED": 9,
+      "SUPPORTED_SINGLE_COHORT": 1,
+      "UNDERPOWERED": 2,
+      "bot_MISS": 10
+    },
+    "n_forensic_audits": 24,
+    "forensic_audit_counts": {
+      "FLAGGED": 6,
+      "PARTIAL_BOT_MISS": 3,
+      "PASS": 15
+    },
+    "n_bot_miss_entries": 21,
+    "evidence_atlas_nodes": 136,
+    "evidence_atlas_edges": 183,
+    "claim_H47_status": "SUPPORTED_CONTEXT_SPECIFIC",
+    "claim_H48_status": "SUPPORTED_REPLICATED",
+    "sha256_manifest_files": 65
+  }
+}

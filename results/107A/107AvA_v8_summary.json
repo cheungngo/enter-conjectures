@@ -1,0 +1,219 @@
+{
+  "arm": "107AvA",
+  "brain_ba9_vs_ovary_abs_z_spearman": {
+    "pvalue": 0.1808891631049407,
+    "rho": 0.39560439560439564
+  },
+  "datasets_queried": [
+    "brain_hippocampus_ge",
+    "brain_frontal_cortex_ge",
+    "brain_frontal_cortex_leafcutter",
+    "brain_amygdala_ge",
+    "ovary_ge"
+  ],
+  "ensembl_coverage": {
+    "grch37_mapped": 95,
+    "grch38_mapped": 94
+  },
+  "governance": {
+    "BAR_INCREMENT": 0,
+    "CONTROLLED_ACCESS_DATA": false,
+    "ENTER_SIS_VERSION": "4.4",
+    "MISSING_AS_ZERO": false,
+    "PUBLIC_DATA_ONLY": true,
+    "SEED": 20261221,
+    "SILENT_IMPUTATION": false,
+    "STRICT_RFC8259_JSON": true,
+    "STUDY_ID": "107A",
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false
+  },
+  "n_strong_iv_f_ge_10_p_lt_1e3": 17,
+  "n_total_locus_tissue_tests": 90,
+  "n_valid_cis_signals": 66,
+  "stage2_drive_archive_gates": {
+    "bryois_2022_celltype_eqtl_8_celltypes": "bot_MISS[STAGE2_DRIVE_BRYOIS_ARCHIVE]",
+    "pcos_3way_coloc_full_sumstats": "bot_MISS[STAGE2_DRIVE_PCOS_GWAS_ARCHIVE]",
+    "pgc_mdd_bd_scz_ilae_gwas_hyprcoloc": "bot_MISS[STAGE2_DRIVE_GWAS_ARCHIVE]"
+  },
+  "status": "PASS",
+  "tissue_summary": {
+    "brain_amygdala_ge": {
+      "dataset_id": "QTD000146",
+      "n_f_ge_10": 6,
+      "n_fdr_lt_005": 16,
+      "n_loci_queried": 18,
+      "n_loci_with_signal": 17,
+      "sample_size": 180,
+      "top_f_stat": 21.586048585639166,
+      "top_gene": "ABAT",
+      "top_pvalue": 9.13906e-06
+    },
+    "brain_frontal_cortex_ge": {
+      "dataset_id": "QTD000176",
+      "n_f_ge_10": 7,
+      "n_fdr_lt_005": 16,
+      "n_loci_queried": 18,
+      "n_loci_with_signal": 17,
+      "sample_size": 268,
+      "top_f_stat": 24.245506506608066,
+      "top_gene": "ALDH5A1",
+      "top_pvalue": 2.09528e-06
+    },
+    "brain_frontal_cortex_leafcutter": {
+      "dataset_id": "QTD000180",
+      "n_f_ge_10": 2,
+      "n_fdr_lt_005": 2,
+      "n_loci_queried": 18,
+      "n_loci_with_signal": 2,
+      "sample_size": 268,
+      "top_f_stat": 106.78485338677402,
+      "top_gene": "ABAT",
+      "top_pvalue": 1.70137e-19
+    },
+    "brain_hippocampus_ge": {
+      "dataset_id": "QTD000181",
+      "n_f_ge_10": 2,
+      "n_fdr_lt_005": 15,
+      "n_loci_queried": 18,
+      "n_loci_with_signal": 17,
+      "sample_size": 254,
+      "top_f_stat": 22.986871786390804,
+      "top_gene": "SLC12A5",
+      "top_pvalue": 3.89336e-06
+    },
+    "ovary_ge": {
+      "dataset_id": "QTD000291",
+      "n_f_ge_10": 7,
+      "n_fdr_lt_005": 13,
+      "n_loci_queried": 18,
+      "n_loci_with_signal": 13,
+      "sample_size": 191,
+      "top_f_stat": 19.966666249036717,
+      "top_gene": "SCN8A",
+      "top_pvalue": 1.53061e-05
+    }
+  },
+  "top_10_cis_signals": [
+    {
+      "beta": 0.808916,
+      "dataset_key": "brain_frontal_cortex_leafcutter",
+      "f_stat": 106.78485338677402,
+      "gene": "ABAT",
+      "lead_rsid": "rs1273387",
+      "log_abf": 45.290372087870175,
+      "module": "Node1_GABA_Bypass",
+      "pvalue": 1.70137e-19,
+      "q_bh_tissue": 3.40274e-19,
+      "se": 0.0782796
+    },
+    {
+      "beta": -0.552499,
+      "dataset_key": "brain_frontal_cortex_leafcutter",
+      "f_stat": 37.43923192230104,
+      "gene": "SLC12A5",
+      "lead_rsid": "rs3918249",
+      "log_abf": 14.66202016253748,
+      "module": "Node1_GABA_Bypass",
+      "pvalue": 6.98864e-09,
+      "q_bh_tissue": 6.98864e-09,
+      "se": 0.0902959
+    },
+    {
+      "beta": -0.28552,
+      "dataset_key": "brain_frontal_cortex_ge",
+      "f_stat": 24.245506506608066,
+      "gene": "ALDH5A1",
+      "lead_rsid": "rs7754824",
+      "log_abf": 9.904270961969413,
+      "module": "Node1_GABA_Bypass",
+      "pvalue": 2.09528e-06,
+      "q_bh_tissue": 3.561976e-05,
+      "se": 0.0579857
+    },
+    {
+      "beta": 0.188198,
+      "dataset_key": "brain_hippocampus_ge",
+      "f_stat": 22.986871786390804,
+      "gene": "SLC12A5",
+      "lead_rsid": "rs12624433",
+      "log_abf": 9.419943517930236,
+      "module": "Node1_GABA_Bypass",
+      "pvalue": 3.89336e-06,
+      "q_bh_tissue": 6.618711999999999e-05,
+      "se": 0.0392532
+    },
+    {
+      "beta": 1.1264,
+      "dataset_key": "brain_amygdala_ge",
+      "f_stat": 21.586048585639166,
+      "gene": "ABAT",
+      "lead_rsid": "rs866894641",
+      "log_abf": 4.111079791841783,
+      "module": "Node1_GABA_Bypass",
+      "pvalue": 9.13906e-06,
+      "q_bh_tissue": 0.00015536401999999999,
+      "se": 0.242441
+    },
+    {
+      "beta": 0.469366,
+      "dataset_key": "ovary_ge",
+      "f_stat": 19.966666249036717,
+      "gene": "SCN8A",
+      "lead_rsid": "rs113368091",
+      "log_abf": 7.059139046406398,
+      "module": "Node2_Limbic_Excitability",
+      "pvalue": 1.53061e-05,
+      "q_bh_tissue": 0.0001989793,
+      "se": 0.105041
+    },
+    {
+      "beta": 0.541797,
+      "dataset_key": "brain_amygdala_ge",
+      "f_stat": 18.414598757196742,
+      "gene": "ERBB4",
+      "lead_rsid": "rs73988938",
+      "log_abf": 5.955893294659314,
+      "module": "SafetyB_PCOS_Androgen",
+      "pvalue": 3.74475e-05,
+      "q_bh_tissue": 0.00031830374999999996,
+      "se": 0.126257
+    },
+    {
+      "beta": 0.343712,
+      "dataset_key": "ovary_ge",
+      "f_stat": 17.33209549904913,
+      "gene": "ABAT",
+      "lead_rsid": "rs36024066",
+      "log_abf": 6.440857810610058,
+      "module": "Node1_GABA_Bypass",
+      "pvalue": 5.23852e-05,
+      "q_bh_tissue": 0.00034050380000000003,
+      "se": 0.0825599
+    },
+    {
+      "beta": 0.496337,
+      "dataset_key": "brain_amygdala_ge",
+      "f_stat": 16.01012695965291,
+      "gene": "HDAC4",
+      "lead_rsid": "rs6543512",
+      "log_abf": 5.140761757719472,
+      "module": "Node4_HDAC_ESCEZ",
+      "pvalue": 0.000112379,
+      "q_bh_tissue": 0.0006368143333333334,
+      "se": 0.124045
+    },
+    {
+      "beta": -0.408055,
+      "dataset_key": "ovary_ge",
+      "f_stat": 15.485675413927757,
+      "gene": "ALDH5A1",
+      "lead_rsid": "rs807540",
+      "log_abf": 5.3265218631401705,
+      "module": "Node1_GABA_Bypass",
+      "pvalue": 0.000126136,
+      "q_bh_tissue": 0.0005465893333333334,
+      "se": 0.103694
+    }
+  ],
+  "version": "v8.0"
+}

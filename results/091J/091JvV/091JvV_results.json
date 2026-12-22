@@ -1,0 +1,160 @@
+{
+  "study_id": "091JvV",
+  "title": "Direct Human Clinical Evidence and Endpoint Audit",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:38:15Z",
+  "enter_genomics_methods": [
+    "CTgov_v2_paginated_E1_E8_audit"
+  ],
+  "mechanistic_ceiling": "A registered clinical trial is not evidence of efficacy; a completed trial without posted numerical results is not a positive trial.",
+  "inputs": [
+    {
+      "resource": "ClinicalTrials.gov_v2_API",
+      "n_queries": 9
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvV/091JvV_results.json",
+    "results/091J/091JvV/091JvV_clinicaltrials_v2_summary.csv",
+    "results/091J/091JvV/091JvV_psilocybin_indication_trials.csv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study": "091JvV",
+      "resource": "Psilocybin_OUD_E2_posted_results",
+      "sentinel": "bot_MISS[DIRECT_CONTROLLED_HUMAN_OUTCOME_EVIDENCE]",
+      "reason": "Zero completed randomized psilocybin opioid-use-disorder trials with publicly posted numerical results on ClinicalTrials.gov v2."
+    }
+  ],
+  "summary": {
+    "queries_summary": [
+      {
+        "query": "Psilocybin_all",
+        "intervention": "psilocybin",
+        "condition": "ALL",
+        "n_studies_retrieved": 314,
+        "pagination_complete": true,
+        "n_completed": 95,
+        "n_randomized": 189,
+        "n_with_posted_results": 24,
+        "n_completed_rct_with_results_E2": 11,
+        "n_with_molecular_biomarker_outcome": 30,
+        "total_enrollment": 17504
+      },
+      {
+        "query": "Psilocin_all",
+        "intervention": "psilocin",
+        "condition": "ALL",
+        "n_studies_retrieved": 18,
+        "pagination_complete": true,
+        "n_completed": 7,
+        "n_randomized": 12,
+        "n_with_posted_results": 0,
+        "n_completed_rct_with_results_E2": 0,
+        "n_with_molecular_biomarker_outcome": 3,
+        "total_enrollment": 1702
+      },
+      {
+        "query": "LSD_all",
+        "intervention": "lysergic acid diethylamide",
+        "condition": "ALL",
+        "n_studies_retrieved": 47,
+        "pagination_complete": true,
+        "n_completed": 29,
+        "n_randomized": 36,
+        "n_with_posted_results": 6,
+        "n_completed_rct_with_results_E2": 5,
+        "n_with_molecular_biomarker_outcome": 3,
+        "total_enrollment": 3221
+      },
+      {
+        "query": "MDMA_all",
+        "intervention": "MDMA",
+        "condition": "ALL",
+        "n_studies_retrieved": 126,
+        "pagination_complete": true,
+        "n_completed": 73,
+        "n_randomized": 71,
+        "n_with_posted_results": 24,
+        "n_completed_rct_with_results_E2": 12,
+        "n_with_molecular_biomarker_outcome": 5,
+        "total_enrollment": 7805
+      },
+      {
+        "query": "Ketamine_all",
+        "intervention": "ketamine",
+        "condition": "ALL",
+        "n_studies_retrieved": 1942,
+        "pagination_complete": true,
+        "n_completed": 994,
+        "n_randomized": 1538,
+        "n_with_posted_results": 317,
+        "n_completed_rct_with_results_E2": 196,
+        "n_with_molecular_biomarker_outcome": 48,
+        "total_enrollment": 341553
+      },
+      {
+        "query": "Esketamine_all",
+        "intervention": "esketamine",
+        "condition": "ALL",
+        "n_studies_retrieved": 370,
+        "pagination_complete": true,
+        "n_completed": 152,
+        "n_randomized": 308,
+        "n_with_posted_results": 23,
+        "n_completed_rct_with_results_E2": 18,
+        "n_with_molecular_biomarker_outcome": 14,
+        "total_enrollment": 106810
+      },
+      {
+        "query": "Psilocybin_Depression",
+        "intervention": "psilocybin",
+        "condition": "depression",
+        "n_studies_retrieved": 116,
+        "pagination_complete": true,
+        "n_completed": 33,
+        "n_randomized": 69,
+        "n_with_posted_results": 12,
+        "n_completed_rct_with_results_E2": 7,
+        "n_with_molecular_biomarker_outcome": 9,
+        "total_enrollment": 8219
+      },
+      {
+        "query": "Psilocybin_OCD",
+        "intervention": "psilocybin",
+        "condition": "OCD",
+        "n_studies_retrieved": 11,
+        "pagination_complete": true,
+        "n_completed": 4,
+        "n_randomized": 6,
+        "n_with_posted_results": 1,
+        "n_completed_rct_with_results_E2": 1,
+        "n_with_molecular_biomarker_outcome": 4,
+        "total_enrollment": 255
+      },
+      {
+        "query": "Psilocybin_OUD",
+        "intervention": "psilocybin",
+        "condition": "opioid use disorder",
+        "n_studies_retrieved": 11,
+        "pagination_complete": true,
+        "n_completed": 0,
+        "n_randomized": 6,
+        "n_with_posted_results": 0,
+        "n_completed_rct_with_results_E2": 0,
+        "n_with_molecular_biomarker_outcome": 1,
+        "total_enrollment": 695
+      }
+    ],
+    "psilocybin_depression_E2_completed_rct_results": 7,
+    "psilocybin_ocd_E2_completed_rct_results": 1,
+    "psilocybin_oud_E2_completed_rct_results": 0,
+    "psilocybin_molecular_biomarker_trials": 30,
+    "claim_H43_status": "SUPPORTED_CONTEXT_SPECIFIC",
+    "claim_H44_status": "PROXY_ONLY"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvO",
+  "title": "BDNF-TrkB Signaling and Mitochondrial Maintenance (Cell-Type & Bulk)",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:03:55Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE213982",
+    "GSE53987",
+    "GSE54568"
+  ],
+  "primary_metric": {
+    "GSE213982_BDNF_celltypes_detected": [
+      "Astrocytes",
+      "Excitatory.neurons",
+      "Inhibitory.neurons",
+      "Microglia",
+      "OPCs...COPs",
+      "Oligodendrocytes"
+    ],
+    "GSE213982_BDNF_Excitatory_log2FC": -0.2433523579213965,
+    "GSE213982_BDNF_Excitatory_p": 0.193080136540593,
+    "GSE53987_BDNF_MDD_g": -0.5349744925133604,
+    "GSE54568_BDNF_MDD_g": -0.2587940312590353
+  },
+  "bot_miss": [
+    "bot_MISS[SUICIDE_MDD_NOT_SEPARABLE]"
+  ],
+  "notes": "Bulk cohorts GSE53987 and GSE54568 explicitly labeled PREVIOUSLY_EXAMINED_104A; BDNF vs NTRK2 separated across snRNA-seq cell types."
+}

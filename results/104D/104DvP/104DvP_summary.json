@@ -1,0 +1,63 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvP",
+  "title": "Macamide-EPHX2 Alternative Mechanism & Direct Biochemical Target Ranking",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:08:39Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "ChEMBL_REST",
+    "UniProt_P34913",
+    "EuropePMC",
+    "GSE14786",
+    "GSE135524",
+    "GSE245661",
+    "GSE53987"
+  ],
+  "primary_metric": {
+    "uniprot_EPHX2": {
+      "accession": "P34913",
+      "protein_name": "Bifunctional epoxide hydrolase 2",
+      "sequence_length": 555,
+      "sha256": "5639176339a1c8de162dfd7f9448e353a0dd54a84837dd58d6ac79523300873d"
+    },
+    "n_targets_evaluated": 8,
+    "n_D2_direct_human_enzyme": 2,
+    "D2_targets": [
+      "EPHX2",
+      "FAAH"
+    ],
+    "EPHX2_chembl_activities": 5243,
+    "EPHX2_epmc_macamide_hits": 184.0,
+    "EPHX2_MECFS_Muscle_g": null,
+    "EPHX2_PFC_MDD_g": -0.24518966987555846
+  },
+  "bot_miss": [
+    "bot_MISS[HUMAN_EXPOSURE_UNAVAILABLE]"
+  ],
+  "notes": "Ranks evidence strength (EPHX2 & FAAH = D2 direct human enzyme assay) without claiming clinical efficacy or human bioavailability."
+}

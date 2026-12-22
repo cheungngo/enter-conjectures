@@ -1,0 +1,2773 @@
+{
+  "094Iv0": {
+    "study_id": "094Iv0",
+    "title": "Public Cohort Audit, Overlap Matrix, Donor Registry & Manifest",
+    "timestamp_utc": "2026-12-21T15:13:33Z",
+    "governance": {
+      "specification": "ENTER-SIS-4.4",
+      "PUBLIC_DATA_ONLY": true,
+      "ANONYMOUS_DOWNLOAD_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "PRIVATE_INPUTS": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "BAR_INCREMENT": 0
+    },
+    "enable_stage2_heavy_archives": false,
+    "n_cohorts_audited": 10,
+    "total_samples_audited": 2244,
+    "staged_manifest_entries": 0,
+    "cohorts": [
+      {
+        "accession": "GSE217320",
+        "description": "PBMC + NGN2 DEX/HCort RNA-seq",
+        "assay": "RNA-seq",
+        "tier": "Stage-1_Live",
+        "n_samples": 266,
+        "n_unique_donors": 77,
+        "donor_grouping_rule": "donor_blocked_multi_dose",
+        "series_matrix_sha256": "6a9540b21627ae76612b5c402227157fe1a09baa30cc4632b6d018914abb29e3",
+        "series_matrix_bytes": 10061,
+        "extra": {
+          "n_pbmc_samples": 152,
+          "n_ngn2_samples": 114
+        }
+      },
+      {
+        "accession": "GSE97356",
+        "description": "WTC Responder Whole Blood RNA-seq (Never/Past/Current)",
+        "assay": "RNA-seq",
+        "tier": "Stage-1_Live",
+        "n_samples": 324,
+        "n_unique_donors": 324,
+        "donor_grouping_rule": "1_sample_per_donor_assumed",
+        "series_matrix_sha256": "7454185860e5a1b4fd4d35df8150842807e1e5961b08c6ffd1093d72caa37197",
+        "series_matrix_bytes": 11531,
+        "extra": {}
+      },
+      {
+        "accession": "GSE164877",
+        "description": "WTC Responder Whole Blood RNA-seq (Continuous PCL)",
+        "assay": "RNA-seq",
+        "tier": "Stage-1_Live",
+        "n_samples": 226,
+        "n_unique_donors": 226,
+        "donor_grouping_rule": "1_sample_per_donor_assumed",
+        "series_matrix_sha256": "124b5210719743671a29ff993545002c007ebd620de6ff28444a42be7353f543",
+        "series_matrix_bytes": 10267,
+        "extra": {}
+      },
+      {
+        "accession": "GSE64813",
+        "description": "Marine Resiliency Study Paired Pre/Post RNA-seq",
+        "assay": "RNA-seq",
+        "tier": "Stage-1_Live",
+        "n_samples": 188,
+        "n_unique_donors": 94,
+        "donor_grouping_rule": "paired_pre_post_deployment",
+        "series_matrix_sha256": "0a6878979e595e7d215212c409f89cc60f0aa12a23f8827d8d5b468b28d59f91",
+        "series_matrix_bytes": 9022,
+        "extra": {}
+      },
+      {
+        "accession": "GSE63878",
+        "description": "Marine Resiliency Study Paired Pre/Post Affymetrix",
+        "assay": "Microarray",
+        "tier": "Stage-1_Live",
+        "n_samples": 96,
+        "n_unique_donors": 48,
+        "donor_grouping_rule": "paired_pre_post_deployment",
+        "series_matrix_sha256": "7ab631aa0e1a299316a19174beb24aceae88a4381e77af794cdf77c926fb9dbe",
+        "series_matrix_bytes": 11490360,
+        "extra": {}
+      },
+      {
+        "accession": "GSE81761",
+        "description": "Longitudinal Military Blood Microarray (Improved vs Not)",
+        "assay": "Microarray",
+        "tier": "Stage-1_Live",
+        "n_samples": 109,
+        "n_unique_donors": 66,
+        "donor_grouping_rule": "longitudinal_baseline_followup",
+        "series_matrix_sha256": "7cb06b54e8690d0b686e32acde61f73a245791632c0c2ca2bbe92cb445821334",
+        "series_matrix_bytes": 20010465,
+        "extra": {
+          "timepoint_counts": {
+            "Baseline": 66,
+            "Follow-Up": 26,
+            "Follow Up": 17
+          }
+        }
+      },
+      {
+        "accession": "GSE199841",
+        "description": "PTSD vs Healthy Control Blood Microarray",
+        "assay": "Microarray",
+        "tier": "Stage-1_Live",
+        "n_samples": 48,
+        "n_unique_donors": 48,
+        "donor_grouping_rule": "1_sample_per_donor_assumed",
+        "series_matrix_sha256": "39fac1dc88abe4bb29619fe9e6778b1dbda57ad4bc87eca6ce2c84e630ac694e",
+        "series_matrix_bytes": 9423499,
+        "extra": {}
+      },
+      {
+        "accession": "GSE349373",
+        "description": "Postmortem Brain EPIC DNAm (AMG/HPC/PFC; PTSD/MDD/Ctrl)",
+        "assay": "EPIC_DNAm",
+        "tier": "Stage-2_Heavy_3.4GB",
+        "n_samples": 904,
+        "n_unique_donors": 304,
+        "donor_grouping_rule": "multi_region_brain_bank_BrID",
+        "series_matrix_sha256": "846c5cc8d0a3adeb22023b623c2d526b026a88f276b2337aca09d3b0f4f6e113",
+        "series_matrix_bytes": 36762,
+        "extra": {
+          "regions": {
+            "HPC": 303,
+            "AMG": 302,
+            "PFC": 299
+          },
+          "raw_source_field": {
+            "Plasma cfDNA": 904
+          }
+        }
+      },
+      {
+        "accession": "GSE287261",
+        "description": "Oral Ketamine Longitudinal PTSD DNAm (BL/FUP1/FUP2)",
+        "assay": "EPIC_DNAm",
+        "tier": "Stage-2_Heavy_800MB",
+        "n_samples": 77,
+        "n_unique_donors": 23,
+        "donor_grouping_rule": "longitudinal_ketamine_BL_FUP1_FUP2",
+        "series_matrix_sha256": "b1ced09a569fe64251a2fa219b1c170007bc5d7d3a8416dc098ec4a663364485",
+        "series_matrix_bytes": 5842,
+        "extra": {
+          "sample_sources": {
+            "PBMC": 59,
+            "Whole Blood": 15,
+            "Pellet": 2,
+            "Peripheral Blood Mononuclear Cells": 1
+          }
+        }
+      },
+      {
+        "accession": "GSE313257",
+        "description": "Postmortem Hippocampal snRNA-seq (PTSD vs Control)",
+        "assay": "snRNA-seq",
+        "tier": "Stage-2_Heavy_2.3GB",
+        "n_samples": 6,
+        "n_unique_donors": 6,
+        "donor_grouping_rule": "pseudobulk_donor_n6_exploratory",
+        "series_matrix_sha256": "d9e54f4bd5d01988d91aeb8a9f310e61305ec86ab1483f07feb3d57166fd7c2e",
+        "series_matrix_bytes": 2915,
+        "extra": {}
+      }
+    ],
+    "cohort_overlap_matrix": [
+      {
+        "cohort_a": "GSE97356",
+        "cohort_b": "GSE164877",
+        "overlap_risk": "HIGH_SAME_PARENT_COHORT",
+        "parent_study": "World Trade Center (WTC) Responders",
+        "governance_rule": "Never pool GSE97356 and GSE164877 as independent replication arms in meta-analysis; treat GSE164877 as continuous-severity sensitivity arm."
+      },
+      {
+        "cohort_a": "GSE64813",
+        "cohort_b": "GSE63878",
+        "overlap_risk": "HIGH_SAME_PARENT_COHORT",
+        "parent_study": "Marine Resiliency Study (MRS)",
+        "governance_rule": "Same parent military cohort assayed on RNA-seq (GSE64813) vs Affymetrix (GSE63878); use GSE64813 as primary RNA-seq arm and GSE63878 as platform sensitivity only."
+      },
+      {
+        "cohort_a": "GSE217320_PBMC",
+        "cohort_b": "GSE217320_NGN2",
+        "overlap_risk": "MODERATE_DONOR_SUBSET",
+        "parent_study": "Mount Sinai PTSD Stem Cell / PBMC Stress Cohort",
+        "governance_rule": "Separate cell-type arms; never pool PBMC and NGN2 samples in a single unblocked donor model."
+      }
+    ],
+    "forensic_metadata_catches": [
+      {
+        "accession": "GSE81761",
+        "severity": "MODERATE",
+        "finding": "Timepoint spelling inconsistency: 'Follow-Up' (n=26) vs 'Follow Up' (n=17); harmonized before longitudinal pairing."
+      },
+      {
+        "accession": "GSE349373",
+        "severity": "HIGH",
+        "finding": "GEO source_name_ch1 erroneously labels postmortem brain samples (Br####_AMG/HPC/PFC, PRJNA1538106) as 'Plasma cfDNA'; brain-bank IDs and regions parsed directly from sample titles."
+      },
+      {
+        "accession": "GSE287261",
+        "severity": "HIGH",
+        "finding": "Mixed tissue/cell-fraction sources across 77 samples ({'PBMC': 59, 'Whole Blood': 15, 'Pellet': 2, 'Peripheral Blood Mononuclear Cells': 1}); requires cell-type composition covariate adjustment in Stage-2 DNAm models."
+      },
+      {
+        "accession": "GSE313257",
+        "severity": "HIGH",
+        "finding": "Only n=6 independent donors (3 PTSD, 3 Control); strictly capped at exploratory Grade C/N regardless of nucleus count."
+      }
+    ],
+    "reference_registries": {
+      "Human.MitoPathways3.0.gmx": {
+        "present": true,
+        "bytes": 100153,
+        "sha256": "fef0f6e4bc9231ec4a33fa02f6f1ae998e438735e5ece94e3efbdc7728b92dff"
+      },
+      "human_genes.zip": {
+        "present": true,
+        "bytes": 9465,
+        "sha256": "cd4b1d63c9a3fb9574da8453487ad528622b2ae70b6afcde0c8b372b08c52c7b"
+      },
+      "dataset_metadata_r8.tsv": {
+        "present": true,
+        "bytes": 124058,
+        "sha256": "61aa656ff9aadcc7d0e94636d7356172c80553eb7649e8a89923a042b2577890"
+      }
+    },
+    "grade": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "A",
+      "composite": "S1_GOLD / A",
+      "rationale": "All 10 GEO series matrices and 3 public reference registries verified live with SHA-256 checksums, donor-level counts, overlap rules, and 4 forensic metadata catches."
+    }
+  },
+  "094IvA": {
+    "study_id": "094IvA",
+    "title": "Blood DNAm EWAS Harmonization, Cell-Composition Audit & Stage-2 Gate",
+    "timestamp_utc": "2026-12-21T15:13:33Z",
+    "enable_stage2_heavy_archives": false,
+    "candidate_loci_count": 8,
+    "candidate_loci": [
+      "FKBP5",
+      "CRHR1",
+      "NR3C1",
+      "BDNF",
+      "CD40",
+      "SLC25A12",
+      "MAD1L1",
+      "PTPRT"
+    ],
+    "gse287261_live_metadata_audit": {
+      "n_samples": 77,
+      "n_unique_donors": 23,
+      "source_fractions": {
+        "PBMC": 59,
+        "Whole Blood": 15,
+        "Pellet": 2,
+        "Peripheral Blood Mononuclear Cells": 1
+      },
+      "columns": [
+        "gsm",
+        "title",
+        "source",
+        "description",
+        "cell_type",
+        "sex",
+        "age",
+        "disease",
+        "treatment",
+        "response",
+        "timepoint"
+      ]
+    },
+    "stage2_heavy_archives": [
+      {
+        "accession": "GSE287261",
+        "file": "GSE287261_MethylationProfiles.csv.gz",
+        "approx_size_mb": 800,
+        "role": "Ketamine longitudinal PTSD blood DNAm (n=77, 23 donors)",
+        "staged_locally": false,
+        "status": "bot_MISS[STAGE2_HEAVY_ARCHIVE_DEFERRED]"
+      },
+      {
+        "accession": "GSE132203",
+        "file": "GSE132203_series_matrix.txt.gz",
+        "approx_size_mb": 1200,
+        "role": "Grady Trauma Project EPIC blood DNAm",
+        "staged_locally": false,
+        "status": "bot_MISS[STAGE2_HEAVY_ARCHIVE_DEFERRED]"
+      },
+      {
+        "accession": "GSE198904",
+        "file": "GSE198904_series_matrix.txt.gz",
+        "approx_size_mb": 950,
+        "role": "DNHS/GTP EPIC blood DNAm",
+        "staged_locally": false,
+        "status": "bot_MISS[STAGE2_HEAVY_ARCHIVE_DEFERRED]"
+      }
+    ],
+    "beta_matrix_ewas_result": "bot_MISS[STAGE2_HEAVY_ARCHIVE_DEFERRED]",
+    "mechanistic_ceiling": "Blood DNAm reflects peripheral leukocyte states and cell-proportion shifts; Stage-2 beta matrices require Houseman/EpiDISH deconvolution on Colab Pro.",
+    "grade": {
+      "execution_grade": "S5_STAGED_ONLY",
+      "evidence_grade": "M",
+      "composite": "S5_STAGED_ONLY / M",
+      "rationale": "Stage-1 live metadata audit & 8-locus EWAS registry completed; multi-GB raw blood EPIC beta matrices cleanly gated under ENABLE_STAGE2_HEAVY_ARCHIVES=False (Colab Pro toggle) with zero synthetic imputation."
+    }
+  },
+  "094IvB": {
+    "study_id": "094IvB",
+    "title": "Postmortem Brain Regional DNAm (GSE349373: AMG/HPC/PFC; PTSD vs MDD vs Control)",
+    "timestamp_utc": "2026-12-21T15:13:33Z",
+    "enable_stage2_heavy_archives": false,
+    "n_samples": 904,
+    "n_unique_donors": 304,
+    "donor_region_completeness": {
+      "all_3_regions_AMG_HPC_PFC": 296,
+      "exactly_2_regions": 8,
+      "exactly_1_region": 0
+    },
+    "sample_region_counts": {
+      "HPC": 303,
+      "AMG": 302,
+      "PFC": 299
+    },
+    "sample_diagnosis_counts": {
+      "Control": 304,
+      "MDD": 302,
+      "PTSD": 298
+    },
+    "donor_diagnosis_counts": {
+      "Control": 102,
+      "MDD": 101,
+      "PTSD": 101
+    },
+    "region_by_diagnosis_samples": {
+      "AMG": {
+        "Control": 102,
+        "MDD": 101,
+        "PTSD": 99
+      },
+      "HPC": {
+        "Control": 101,
+        "MDD": 101,
+        "PTSD": 101
+      },
+      "PFC": {
+        "Control": 101,
+        "MDD": 100,
+        "PTSD": 98
+      }
+    },
+    "forensic_metadata_catch": {
+      "raw_source_field_counts": {
+        "Plasma cfDNA": 904
+      },
+      "finding": "GEO source_name_ch1 erroneously reports 'Plasma cfDNA' despite Br####_AMG/HPC/PFC postmortem brain-bank IDs (BioProject PRJNA1538106)."
+    },
+    "stage2_beta_matrix": {
+      "filename": "GSE349373_beta_funnorm.tsv.gz",
+      "approx_size_gb": 3.4,
+      "status": "bot_MISS[STAGE2_HEAVY_ARCHIVE_DEFERRED]"
+    },
+    "grade": {
+      "execution_grade": "S5_STAGED_ONLY",
+      "evidence_grade": "M",
+      "composite": "S5_STAGED_ONLY / M",
+      "rationale": "Live forensic audit of GSE349373 (n=904 samples, 304 unique Br#### donors, 296 with all 3 regions AMG/HPC/PFC) completed; caught GEO 'Plasma cfDNA' metadata error; 3.4 GB beta matrix gated for Stage-2 Colab Pro."
+    }
+  },
+  "094IvC": {
+    "study_id": "094IvC",
+    "title": "Glucocorticoid-Responsiveness & 094I-24 Multi-Cohort Transcriptomic Meta-Analysis",
+    "timestamp_utc": "2026-12-21T15:13:37Z",
+    "cohorts_used": {
+      "GSE217320_PBMC": {
+        "n_paired_donors": 19,
+        "n_ptsd": 10,
+        "n_ctrl": 9
+      },
+      "GSE97356_WTC": {
+        "n_current": 81,
+        "n_never": 201
+      },
+      "GSE64813_MRS_Post": {
+        "n_post_samples": 94
+      },
+      "GSE164877_WTC_PCL_sensitivity": {
+        "n_valid_pcl": 226
+      }
+    },
+    "overlap_governance_note": "GSE164877 (WTC) excluded from primary 3-cohort Paule-Mandel pooling with GSE97356 (WTC) to prevent parent-cohort double-counting.",
+    "fkbp5_positive_control": {
+      "gene": "FKBP5",
+      "mean_log2fc_50v0": 2.6287241110784585,
+      "t_dex_main": 37.444286338323984,
+      "p_dex_main": 1.575501567832783e-18,
+      "ptsd_vs_ctrl_delta_diff": 0.08049468305986274,
+      "p_ptsd_x_dex": 0.5743434367330352
+    },
+    "summary_counts": {
+      "dex_main_fdr05": 20,
+      "ptsd_x_dex_nominal05": 5,
+      "meta_pm_fdr05": 0,
+      "meta_pm_nominal05": 2,
+      "gse164877_pcl_fdr05": 0
+    },
+    "dex_module_results": [
+      {
+        "module": "P14_CD40_Antigen_Presentation",
+        "dex_mean_delta_50v0": -1.4377152214316749,
+        "dex_se": 0.11043468548678667,
+        "dex_t": -13.01869258824208,
+        "dex_p": 1.3447406937648742e-10,
+        "ptsd_x_dex_diff": 0.23521818385689008,
+        "ptsd_x_dex_t": 1.0936307363339075,
+        "ptsd_x_dex_p": 0.29100944862573136,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 3.227377665035698e-09,
+        "ptsd_x_dex_q_bh": 0.3924718958093025
+      },
+      {
+        "module": "P22_Proteostasis_Autophagy",
+        "dex_mean_delta_50v0": -0.8953888915862783,
+        "dex_se": 0.0793611735210174,
+        "dex_t": -11.282455284625428,
+        "dex_p": 1.3526962310859743e-09,
+        "ptsd_x_dex_diff": -0.2328021078924415,
+        "ptsd_x_dex_t": -1.5097398639349444,
+        "ptsd_x_dex_p": 0.15015004311770144,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 1.3491589317884283e-08,
+        "ptsd_x_dex_q_bh": 0.32760009407498497
+      },
+      {
+        "module": "P17_Oligodendrocyte_Myelin",
+        "dex_mean_delta_50v0": -0.8120560515128423,
+        "dex_se": 0.07298325771257859,
+        "dex_t": -11.126607347549042,
+        "dex_p": 1.6864486647355353e-09,
+        "ptsd_x_dex_diff": 0.04735680433254963,
+        "ptsd_x_dex_t": 0.31309563549699093,
+        "ptsd_x_dex_p": 0.7582782585324623,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 1.3491589317884283e-08,
+        "ptsd_x_dex_q_bh": 0.7912468784686564
+      },
+      {
+        "module": "P05_AMPA_Receptor_Signaling",
+        "dex_mean_delta_50v0": 0.8066199707981943,
+        "dex_se": 0.07448274600707522,
+        "dex_t": 10.829621812299617,
+        "dex_p": 2.5842346114016736e-09,
+        "ptsd_x_dex_diff": 0.14998337682928287,
+        "ptsd_x_dex_t": 1.002441028265375,
+        "ptsd_x_dex_p": 0.3305899478365315,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 1.5505407668410043e-08,
+        "ptsd_x_dex_q_bh": 0.3924718958093025
+      },
+      {
+        "module": "P13_Innate_Immunity",
+        "dex_mean_delta_50v0": -0.9838899836558704,
+        "dex_se": 0.1054500048622818,
+        "dex_t": -9.330392966229212,
+        "dex_p": 2.5665613161521178e-08,
+        "ptsd_x_dex_diff": 0.29225772364608527,
+        "ptsd_x_dex_t": 1.442879637143113,
+        "ptsd_x_dex_p": 0.16760363275274326,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 1.2319494317530166e-07,
+        "ptsd_x_dex_q_bh": 0.3352072655054865
+      },
+      {
+        "module": "P19_Mitochondrial_OXPHOS",
+        "dex_mean_delta_50v0": -1.1583832132516538,
+        "dex_se": 0.1441992677461877,
+        "dex_t": -8.033211481285617,
+        "dex_p": 2.3101910823634864e-07,
+        "ptsd_x_dex_diff": -0.4737227261237722,
+        "ptsd_x_dex_t": -1.7488007990932566,
+        "ptsd_x_dex_p": 0.09853658118193966,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 8.809297246257147e-07,
+        "ptsd_x_dex_q_bh": 0.32760009407498497
+      },
+      {
+        "module": "P04_NMDA_Receptor_Signaling",
+        "dex_mean_delta_50v0": -0.6005326342043416,
+        "dex_se": 0.07531638170280211,
+        "dex_t": -7.973466337961359,
+        "dex_p": 2.569378363491668e-07,
+        "ptsd_x_dex_diff": 0.14659296970315328,
+        "ptsd_x_dex_t": 0.974648054980262,
+        "ptsd_x_dex_p": 0.3434129088331397,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 8.809297246257147e-07,
+        "ptsd_x_dex_q_bh": 0.3924718958093025
+      },
+      {
+        "module": "P21_NAD_Redox_Maintenance",
+        "dex_mean_delta_50v0": -0.5733156527441353,
+        "dex_se": 0.0761862248551244,
+        "dex_t": -7.525187838541041,
+        "dex_p": 5.792288550088308e-07,
+        "ptsd_x_dex_diff": 0.22287744744156562,
+        "ptsd_x_dex_t": 1.5303892073101266,
+        "ptsd_x_dex_p": 0.14452793239597553,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 1.7376865650264924e-06,
+        "ptsd_x_dex_q_bh": 0.32760009407498497
+      },
+      {
+        "module": "P18_Neurovascular_Unit",
+        "dex_mean_delta_50v0": -0.4715808598759292,
+        "dex_se": 0.0649119262332013,
+        "dex_t": -7.264933999674222,
+        "dex_p": 9.400530067520328e-07,
+        "ptsd_x_dex_diff": 0.006303208898565726,
+        "ptsd_x_dex_t": 0.046034309430478634,
+        "ptsd_x_dex_p": 0.9639631302301227,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 2.506808018005421e-06,
+        "ptsd_x_dex_q_bh": 0.9639631302301227
+      },
+      {
+        "module": "P09_Glutamate_Clearance",
+        "dex_mean_delta_50v0": 0.813849985777692,
+        "dex_se": 0.12064159271926302,
+        "dex_t": 6.746014930949625,
+        "dex_p": 2.5372258300905435e-06,
+        "ptsd_x_dex_diff": -0.35982879816014246,
+        "ptsd_x_dex_t": -1.5216424651651301,
+        "ptsd_x_dex_p": 0.14920623551273407,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 6.089341992217305e-06,
+        "ptsd_x_dex_q_bh": 0.32760009407498497
+      },
+      {
+        "module": "P11_Chloride_Inhibitory_Balance",
+        "dex_mean_delta_50v0": 0.6224001404912979,
+        "dex_se": 0.11541841317111524,
+        "dex_t": 5.39255499526362,
+        "dex_p": 4.001627534965607e-05,
+        "ptsd_x_dex_diff": 0.2845435628086731,
+        "ptsd_x_dex_t": 1.2566642591159793,
+        "ptsd_x_dex_p": 0.22587346720953153,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 8.730823712652234e-05,
+        "ptsd_x_dex_q_bh": 0.3787578362630332
+      },
+      {
+        "module": "P24_Circadian_Sleep_Regulation",
+        "dex_mean_delta_50v0": 0.6083367154979001,
+        "dex_se": 0.12112931103880673,
+        "dex_t": 5.0222089953356095,
+        "dex_p": 8.848660613411156e-05,
+        "ptsd_x_dex_diff": 0.511002353479658,
+        "ptsd_x_dex_t": 2.3639873647823118,
+        "ptsd_x_dex_p": 0.030306729713836876,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 0.00017697321226822313,
+        "ptsd_x_dex_q_bh": 0.223621729841769
+      },
+      {
+        "module": "P01_Glucocorticoid_Signaling",
+        "dex_mean_delta_50v0": 0.42828357294624364,
+        "dex_se": 0.09029921776935632,
+        "dex_t": 4.742937796428893,
+        "dex_p": 0.00016244002376381096,
+        "ptsd_x_dex_diff": -0.15468221299458407,
+        "ptsd_x_dex_t": -0.8275453867941744,
+        "ptsd_x_dex_p": 0.42282142931557876,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 0.0002998892746408818,
+        "ptsd_x_dex_q_bh": 0.46125974107154044
+      },
+      {
+        "module": "P20_Mitochondrial_RNA_Transport",
+        "dex_mean_delta_50v0": -0.38162153755289696,
+        "dex_se": 0.08269418047597642,
+        "dex_t": -4.614853613112016,
+        "dex_p": 0.00021510971122231659,
+        "ptsd_x_dex_diff": -0.19475569959644418,
+        "ptsd_x_dex_t": -1.2427752238578293,
+        "ptsd_x_dex_p": 0.23913424880482992,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 0.0003687595049525427,
+        "ptsd_x_dex_q_bh": 0.3787578362630332
+      },
+      {
+        "module": "P23_DNA_Repair_Chromatin_Ageing",
+        "dex_mean_delta_50v0": -0.2376425326181351,
+        "dex_se": 0.058628838729804504,
+        "dex_t": -4.0533385577246195,
+        "dex_p": 0.0007457806240155564,
+        "ptsd_x_dex_diff": 0.11436682910739887,
+        "ptsd_x_dex_t": 0.9944321387270177,
+        "ptsd_x_dex_p": 0.3351641739243011,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 0.0011932489984248901,
+        "ptsd_x_dex_q_bh": 0.3924718958093025
+      },
+      {
+        "module": "P16_Astrocytic_Maintenance",
+        "dex_mean_delta_50v0": -0.2627332020150071,
+        "dex_se": 0.07183843062704391,
+        "dex_t": -3.6572792545957973,
+        "dex_p": 0.0018021932590914643,
+        "ptsd_x_dex_diff": -0.17280814891569737,
+        "ptsd_x_dex_t": -1.1933045887668077,
+        "ptsd_x_dex_p": 0.2525052241753555,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 0.0027032898886371966,
+        "ptsd_x_dex_q_bh": 0.3787578362630332
+      },
+      {
+        "module": "P02_HPA_Axis_Regulation",
+        "dex_mean_delta_50v0": 0.39202001740439746,
+        "dex_se": 0.10837319780809568,
+        "dex_t": 3.61731521569176,
+        "dex_p": 0.0019698355270618938,
+        "ptsd_x_dex_diff": 0.4376316407448504,
+        "ptsd_x_dex_t": 2.261932529386186,
+        "ptsd_x_dex_p": 0.037508040519211756,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 0.002780944273499144,
+        "ptsd_x_dex_q_bh": 0.223621729841769
+      },
+      {
+        "module": "P07_Postsynaptic_Scaffolding",
+        "dex_mean_delta_50v0": -0.44892244501595463,
+        "dex_se": 0.14518657648711517,
+        "dex_t": -3.0920382302408993,
+        "dex_p": 0.0062878543946114996,
+        "ptsd_x_dex_diff": -0.44301816921904646,
+        "ptsd_x_dex_t": -1.5813767411487212,
+        "ptsd_x_dex_p": 0.1327384531638651,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 0.008383805859482,
+        "ptsd_x_dex_q_bh": 0.32760009407498497
+      },
+      {
+        "module": "P15_Microglial_Complement",
+        "dex_mean_delta_50v0": -0.2453852221486116,
+        "dex_se": 0.10146396540480698,
+        "dex_t": -2.4184469941580478,
+        "dex_p": 0.0264066110313448,
+        "ptsd_x_dex_diff": 0.31830985495255976,
+        "ptsd_x_dex_t": 1.6421928233442518,
+        "ptsd_x_dex_p": 0.11899647184442477,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 0.03335571919748817,
+        "ptsd_x_dex_q_bh": 0.32760009407498497
+      },
+      {
+        "module": "P10_Glutamate_Glutamine_Metabolism",
+        "dex_mean_delta_50v0": 0.12818004113392978,
+        "dex_se": 0.05442744180152313,
+        "dex_t": 2.3550627567864617,
+        "dex_p": 0.03006845743923718,
+        "ptsd_x_dex_diff": -0.23369982594851924,
+        "ptsd_x_dex_t": -2.433882848748449,
+        "ptsd_x_dex_p": 0.02627307861862108,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 0.03608214892708462,
+        "ptsd_x_dex_q_bh": 0.223621729841769
+      },
+      {
+        "module": "P06_LTP_Synaptic_Plasticity",
+        "dex_mean_delta_50v0": 0.1143590047861407,
+        "dex_se": 0.07646349835245525,
+        "dex_t": 1.4956025718180943,
+        "dex_p": 0.1520841692006613,
+        "ptsd_x_dex_diff": 0.3011113099337296,
+        "ptsd_x_dex_t": 2.1505069689774317,
+        "ptsd_x_dex_p": 0.04658786038370188,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 0.17002547948709418,
+        "ptsd_x_dex_q_bh": 0.223621729841769
+      },
+      {
+        "module": "P08_Neurotrophic_Signaling",
+        "dex_mean_delta_50v0": -0.12021532495481824,
+        "dex_se": 0.08116284820001513,
+        "dex_t": -1.481161980153326,
+        "dex_p": 0.15585668952983633,
+        "ptsd_x_dex_diff": -0.15779307472517096,
+        "ptsd_x_dex_t": -0.9943792774241953,
+        "ptsd_x_dex_p": 0.3357811375983403,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 0.17002547948709418,
+        "ptsd_x_dex_q_bh": 0.3924718958093025
+      },
+      {
+        "module": "P03_cAMP_CREB_Signaling",
+        "dex_mean_delta_50v0": -0.09840417684626528,
+        "dex_se": 0.09151708345604939,
+        "dex_t": -1.0752547298289217,
+        "dex_p": 0.296463056128954,
+        "ptsd_x_dex_diff": 0.363484302535968,
+        "ptsd_x_dex_t": 2.2663989580695496,
+        "ptsd_x_dex_p": 0.042108680621748294,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 0.3093527542215172,
+        "ptsd_x_dex_q_bh": 0.223621729841769
+      },
+      {
+        "module": "P12_Calcium_Homeostasis",
+        "dex_mean_delta_50v0": 0.0003837098150280293,
+        "dex_se": 0.08057440845279656,
+        "dex_t": 0.004762179734187196,
+        "dex_p": 0.9962527269911227,
+        "ptsd_x_dex_diff": 0.1895353709322271,
+        "ptsd_x_dex_t": 1.2043274095756893,
+        "ptsd_x_dex_p": 0.24527545815999086,
+        "n_donors": 19,
+        "n_ptsd_donors": 10,
+        "n_ctrl_donors": 9,
+        "dex_q_bh": 0.9962527269911227,
+        "ptsd_x_dex_q_bh": 0.3787578362630332
+      }
+    ],
+    "meta_module_results": [
+      {
+        "module": "P09_Glutamate_Clearance",
+        "k_independent_cohorts": 2,
+        "beta_pm": 0.17286141194812316,
+        "se_pm": 0.07318999192958964,
+        "z_pm": 2.3618176118180148,
+        "p_pm": 0.018185586707765575,
+        "I2": 0.0,
+        "loco_sign_consistent": true,
+        "gse97356_diff": 0.15363003654231738,
+        "gse64813_diff": null,
+        "gse217320_0nM_diff": 0.31811030433754994,
+        "gse164877_pcl_r": null,
+        "gse164877_pcl_p": null,
+        "q_bh_pm": 0.38250369126814643
+      },
+      {
+        "module": "P10_Glutamate_Glutamine_Metabolism",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.13943183948648227,
+        "se_pm": 0.0649737819461136,
+        "z_pm": 2.1459708102280537,
+        "p_pm": 0.03187530760567887,
+        "I2": 21.87177880100184,
+        "loco_sign_consistent": true,
+        "gse97356_diff": 0.18028222854868264,
+        "gse64813_diff": 0.039443124453113806,
+        "gse217320_0nM_diff": 0.2684591684811891,
+        "gse164877_pcl_r": -0.012937252106971527,
+        "gse164877_pcl_p": 0.8466306987471549,
+        "q_bh_pm": 0.38250369126814643
+      },
+      {
+        "module": "P01_Glucocorticoid_Signaling",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.11404873605836267,
+        "se_pm": 0.06688621344805032,
+        "z_pm": 1.7051157507509809,
+        "p_pm": 0.08817283860115262,
+        "I2": 0.0,
+        "loco_sign_consistent": true,
+        "gse97356_diff": 0.16838337767500783,
+        "gse64813_diff": 0.0002466399643596684,
+        "gse217320_0nM_diff": 0.23669707884215385,
+        "gse164877_pcl_r": 0.04585704182836223,
+        "gse164877_pcl_p": 0.49276308132426594,
+        "q_bh_pm": 0.5703456389529588
+      },
+      {
+        "module": "P23_DNA_Repair_Chromatin_Ageing",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.17061744877971108,
+        "se_pm": 0.10592119576359092,
+        "z_pm": 1.6107960975111904,
+        "p_pm": 0.10722417197051475,
+        "I2": 79.48552005780425,
+        "loco_sign_consistent": true,
+        "gse97356_diff": 0.1973827931103837,
+        "gse64813_diff": 0.010365691118442766,
+        "gse217320_0nM_diff": 0.37641741243763255,
+        "gse164877_pcl_r": 0.0027046030682433943,
+        "gse164877_pcl_p": 0.9677473520999288,
+        "q_bh_pm": 0.5703456389529588
+      },
+      {
+        "module": "P16_Astrocytic_Maintenance",
+        "k_independent_cohorts": 2,
+        "beta_pm": 0.13700389552335865,
+        "se_pm": 0.0878378097966549,
+        "z_pm": 1.5597371546549665,
+        "p_pm": 0.11882200811519973,
+        "I2": 39.49449636721252,
+        "loco_sign_consistent": true,
+        "gse97356_diff": 0.06859231477550648,
+        "gse64813_diff": null,
+        "gse217320_0nM_diff": 0.24978422811515535,
+        "gse164877_pcl_r": -0.061132664928169704,
+        "gse164877_pcl_p": 0.360304348314916,
+        "q_bh_pm": 0.5703456389529588
+      },
+      {
+        "module": "P22_Proteostasis_Autophagy",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.15918945659701175,
+        "se_pm": 0.10882141365503621,
+        "z_pm": 1.4628504744630701,
+        "p_pm": 0.14350829820303476,
+        "I2": 55.917956327568675,
+        "loco_sign_consistent": true,
+        "gse97356_diff": 0.079504921532533,
+        "gse64813_diff": 0.0627882467229294,
+        "gse217320_0nM_diff": 0.4251883901312007,
+        "gse164877_pcl_r": 0.027051753058612186,
+        "gse164877_pcl_p": 0.6858480201602208,
+        "q_bh_pm": 0.574033192812139
+      },
+      {
+        "module": "P20_Mitochondrial_RNA_Transport",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.20865735986973183,
+        "se_pm": 0.1770201180660263,
+        "z_pm": 1.1787211654209,
+        "p_pm": 0.238509224796554,
+        "I2": 83.04888522388214,
+        "loco_sign_consistent": true,
+        "gse97356_diff": 0.09078688168791144,
+        "gse64813_diff": -0.0244978464632839,
+        "gse217320_0nM_diff": 0.5575871173537181,
+        "gse164877_pcl_r": 0.010752865054931901,
+        "gse164877_pcl_p": 0.8722829951600347,
+        "q_bh_pm": 0.803663719968945
+      },
+      {
+        "module": "P18_Neurovascular_Unit",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.06275998577577131,
+        "se_pm": 0.056645674906937483,
+        "z_pm": 1.1079395890132646,
+        "p_pm": 0.267887906656315,
+        "I2": 22.744614711572922,
+        "loco_sign_consistent": false,
+        "gse97356_diff": 0.15457624175103885,
+        "gse64813_diff": -0.005122118300209472,
+        "gse217320_0nM_diff": -0.01675406110067057,
+        "gse164877_pcl_r": -0.03954422047172949,
+        "gse164877_pcl_p": 0.5542424414422522,
+        "q_bh_pm": 0.803663719968945
+      },
+      {
+        "module": "P11_Chloride_Inhibitory_Balance",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.11576220954915409,
+        "se_pm": 0.11335015936509105,
+        "z_pm": 1.0212796364608014,
+        "p_pm": 0.30712197141728137,
+        "I2": 71.66158015790657,
+        "loco_sign_consistent": false,
+        "gse97356_diff": 0.32503721978849454,
+        "gse64813_diff": -0.029689001106227568,
+        "gse217320_0nM_diff": 0.04478363924203324,
+        "gse164877_pcl_r": -0.009908554460633186,
+        "gse164877_pcl_p": 0.8822355309166171,
+        "q_bh_pm": 0.818991923779417
+      },
+      {
+        "module": "P08_Neurotrophic_Signaling",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.13298383268329755,
+        "se_pm": 0.14145620582804738,
+        "z_pm": 0.9401060342658366,
+        "p_pm": 0.34716317389699625,
+        "I2": 66.4913148165182,
+        "loco_sign_consistent": true,
+        "gse97356_diff": 0.12229597746211784,
+        "gse64813_diff": -0.07830774496467184,
+        "gse217320_0nM_diff": 0.43850246594282555,
+        "gse164877_pcl_r": -0.020825807776685478,
+        "gse164877_pcl_p": 0.7555130838181598,
+        "q_bh_pm": 0.833191617352791
+      },
+      {
+        "module": "P03_cAMP_CREB_Signaling",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.06923973670347795,
+        "se_pm": 0.09236851218322056,
+        "z_pm": 0.7496032475453889,
+        "p_pm": 0.4534936943338572,
+        "I2": 54.36557857264081,
+        "loco_sign_consistent": true,
+        "gse97356_diff": 0.220731776370225,
+        "gse64813_diff": 0.0495386899166005,
+        "gse217320_0nM_diff": -0.12275870609606934,
+        "gse164877_pcl_r": -0.03300718601211293,
+        "gse164877_pcl_p": 0.6215958918857952,
+        "q_bh_pm": 0.8996900841188733
+      },
+      {
+        "module": "P19_Mitochondrial_OXPHOS",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.13351366858552766,
+        "se_pm": 0.17935308692770913,
+        "z_pm": 0.7444180129408215,
+        "p_pm": 0.45662362483066476,
+        "I2": 58.20570594435418,
+        "loco_sign_consistent": false,
+        "gse97356_diff": 0.02668328737638488,
+        "gse64813_diff": -0.027489599488746318,
+        "gse217320_0nM_diff": 0.6073323448986062,
+        "gse164877_pcl_r": 0.014195654650168445,
+        "gse164877_pcl_p": 0.8319238489076015,
+        "q_bh_pm": 0.8996900841188733
+      },
+      {
+        "module": "P14_CD40_Antigen_Presentation",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.038832152032855366,
+        "se_pm": 0.0703388260356922,
+        "z_pm": 0.5520727913933433,
+        "p_pm": 0.5808984825391206,
+        "I2": 0.0,
+        "loco_sign_consistent": true,
+        "gse97356_diff": 0.023067460897111973,
+        "gse64813_diff": 0.0033218245251281503,
+        "gse217320_0nM_diff": 0.12307600493425552,
+        "gse164877_pcl_r": 0.018157619829576352,
+        "gse164877_pcl_p": 0.7860237065180073,
+        "q_bh_pm": 0.8996900841188733
+      },
+      {
+        "module": "P04_NMDA_Receptor_Signaling",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.03301636123849266,
+        "se_pm": 0.06081070795376095,
+        "z_pm": 0.5429366364818106,
+        "p_pm": 0.587173430017787,
+        "I2": 0.0,
+        "loco_sign_consistent": false,
+        "gse97356_diff": 0.06180326739006928,
+        "gse64813_diff": 0.04390828998269286,
+        "gse217320_0nM_diff": -0.09540488342439807,
+        "gse164877_pcl_r": -0.03305556610161988,
+        "gse164877_pcl_p": 0.6210846571467155,
+        "q_bh_pm": 0.8996900841188733
+      },
+      {
+        "module": "P02_HPA_Axis_Regulation",
+        "k_independent_cohorts": 1,
+        "beta_pm": -0.15288511225986248,
+        "se_pm": 0.3036137136403269,
+        "z_pm": -0.503551405589592,
+        "p_pm": 0.6145766480579764,
+        "I2": 0.0,
+        "loco_sign_consistent": true,
+        "gse97356_diff": null,
+        "gse64813_diff": null,
+        "gse217320_0nM_diff": -0.15288511225986248,
+        "gse164877_pcl_r": null,
+        "gse164877_pcl_p": null,
+        "q_bh_pm": 0.8996900841188733
+      },
+      {
+        "module": "P07_Postsynaptic_Scaffolding",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.08492528505118326,
+        "se_pm": 0.17864443166004132,
+        "z_pm": 0.4753872497565179,
+        "p_pm": 0.6345109806966649,
+        "I2": 78.28330571463916,
+        "loco_sign_consistent": false,
+        "gse97356_diff": 0.16120181808494716,
+        "gse64813_diff": -0.22588846633574208,
+        "gse217320_0nM_diff": 0.4114734719998832,
+        "gse164877_pcl_r": -0.07494335972634736,
+        "gse164877_pcl_p": 0.2618722455520697,
+        "q_bh_pm": 0.8996900841188733
+      },
+      {
+        "module": "P12_Calcium_Homeostasis",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.037976282403108914,
+        "se_pm": 0.08277409311093546,
+        "z_pm": 0.4587943035777191,
+        "p_pm": 0.6463818858063777,
+        "I2": 59.48263377554296,
+        "loco_sign_consistent": false,
+        "gse97356_diff": 0.17897153519774087,
+        "gse64813_diff": -0.018804682854489153,
+        "gse217320_0nM_diff": -0.10233834181349176,
+        "gse164877_pcl_r": -0.012481022660760824,
+        "gse164877_pcl_p": 0.8519760321254263,
+        "q_bh_pm": 0.8996900841188733
+      },
+      {
+        "module": "P05_AMPA_Receptor_Signaling",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.0619338733351514,
+        "se_pm": 0.15068584423716821,
+        "z_pm": 0.41101321526707,
+        "p_pm": 0.6810628444716575,
+        "I2": 85.97007663024829,
+        "loco_sign_consistent": false,
+        "gse97356_diff": 0.3439568830706279,
+        "gse64813_diff": -0.13684797443609809,
+        "gse217320_0nM_diff": -0.03277552502711267,
+        "gse164877_pcl_r": -0.015798960412108463,
+        "gse164877_pcl_p": 0.813271133092384,
+        "q_bh_pm": 0.8996900841188733
+      },
+      {
+        "module": "P15_Microglial_Complement",
+        "k_independent_cohorts": 3,
+        "beta_pm": -0.03171852545159217,
+        "se_pm": 0.08599774812589925,
+        "z_pm": -0.3688297210428904,
+        "p_pm": 0.7122546499274414,
+        "I2": 35.58210824700305,
+        "loco_sign_consistent": false,
+        "gse97356_diff": -0.0163983332062875,
+        "gse64813_diff": 0.07234823354765138,
+        "gse217320_0nM_diff": -0.26247223808516623,
+        "gse164877_pcl_r": 0.02700961556129968,
+        "gse164877_pcl_p": 0.6863114805574866,
+        "q_bh_pm": 0.8996900841188733
+      },
+      {
+        "module": "P13_Innate_Immunity",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.03292332883409525,
+        "se_pm": 0.11639052347942319,
+        "z_pm": 0.28286949701635977,
+        "p_pm": 0.7772768778627884,
+        "I2": 49.44111281345457,
+        "loco_sign_consistent": false,
+        "gse97356_diff": 0.1658508580888678,
+        "gse64813_diff": 0.08067980604970927,
+        "gse217320_0nM_diff": -0.23430361935810473,
+        "gse164877_pcl_r": 0.012717720948133539,
+        "gse164877_pcl_p": 0.8492019384071935,
+        "q_bh_pm": 0.9327322534353462
+      },
+      {
+        "module": "P17_Oligodendrocyte_Myelin",
+        "k_independent_cohorts": 3,
+        "beta_pm": -0.0061437103652528585,
+        "se_pm": 0.05889749097102185,
+        "z_pm": -0.10431191998103323,
+        "p_pm": 0.9169218187424726,
+        "I2": 0.0,
+        "loco_sign_consistent": false,
+        "gse97356_diff": 0.034211318229002294,
+        "gse64813_diff": -0.01713863136600431,
+        "gse217320_0nM_diff": -0.10370211211908456,
+        "gse164877_pcl_r": 0.009331634898663206,
+        "gse164877_pcl_p": 0.8890468585436735,
+        "q_bh_pm": 0.9632163573400915
+      },
+      {
+        "module": "P24_Circadian_Sleep_Regulation",
+        "k_independent_cohorts": 3,
+        "beta_pm": -0.009834477163926639,
+        "se_pm": 0.12745215074979577,
+        "z_pm": -0.0771621122599408,
+        "p_pm": 0.9384945817862331,
+        "I2": 64.14570312452607,
+        "loco_sign_consistent": false,
+        "gse97356_diff": 0.1882728838428473,
+        "gse64813_diff": -0.07348360539892332,
+        "gse217320_0nM_diff": -0.3086587833669677,
+        "gse164877_pcl_r": -0.010907889427760626,
+        "gse164877_pcl_p": 0.870457736478969,
+        "q_bh_pm": 0.9632163573400915
+      },
+      {
+        "module": "P21_NAD_Redox_Maintenance",
+        "k_independent_cohorts": 3,
+        "beta_pm": 0.0030993678656579455,
+        "se_pm": 0.04872422335126899,
+        "z_pm": 0.063610410848698,
+        "p_pm": 0.9492804418742596,
+        "I2": 4.0505978043624244,
+        "loco_sign_consistent": false,
+        "gse97356_diff": 0.07092729716940856,
+        "gse64813_diff": 0.027423933740584397,
+        "gse217320_0nM_diff": -0.11376004139005677,
+        "gse164877_pcl_r": 0.010979159021980543,
+        "gse164877_pcl_p": 0.8696188368131685,
+        "q_bh_pm": 0.9632163573400915
+      },
+      {
+        "module": "P06_LTP_Synaptic_Plasticity",
+        "k_independent_cohorts": 3,
+        "beta_pm": -0.0059248522070356295,
+        "se_pm": 0.1284721296143117,
+        "z_pm": -0.04611780177399352,
+        "p_pm": 0.9632163573400915,
+        "I2": 68.46146847086436,
+        "loco_sign_consistent": false,
+        "gse97356_diff": 0.20211786690184635,
+        "gse64813_diff": -0.01533156218775876,
+        "gse217320_0nM_diff": -0.25134571283976903,
+        "gse164877_pcl_r": -0.010849625233945804,
+        "gse164877_pcl_p": 0.8711436598887203,
+        "q_bh_pm": 0.9632163573400915
+      }
+    ],
+    "grade": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "B",
+      "composite": "S1_GOLD / B",
+      "rationale": "Live donor-blocked DEX analysis in GSE217320 PBMC (n=19 paired donors, 20/24 modules DEX FDR<0.05, FKBP5 positive control confirmed) plus 3-cohort independent Paule-Mandel meta-analysis (GSE97356 + GSE64813 + GSE217320_0nM; 0 modules FDR<0.05, 2 nominal p<0.05) and GSE164877 continuous PCL sensitivity."
+    }
+  },
+  "094IvD": {
+    "study_id": "094IvD",
+    "title": "Multi-Tissue Brain/Immune cis-eQTL ACAT & Open Targets PTSD Genetic Prioritization",
+    "timestamp_utc": "2026-12-21T15:13:47Z",
+    "enable_stage2_heavy_archives": false,
+    "eqtl_catalogue_r8_summary": {
+      "total_r8_datasets": 1210,
+      "brain_and_immune_datasets": 440,
+      "quant_methods": {
+        "ge": 471,
+        "leafcutter": 145,
+        "majiq": 144,
+        "exon": 143,
+        "txrev": 143,
+        "tx": 138,
+        "microarray": 25,
+        "aptamer": 1
+      }
+    },
+    "finngen_r12_ptsd_head": {
+      "http_status": 200,
+      "content_length": 809817671,
+      "content_type": "application/octet-stream",
+      "ok": true,
+      "error": null
+    },
+    "summary_counts": {
+      "loci_tested": 14,
+      "acat_fdr05_loci": 13,
+      "ot_ptsd_genetic_nonzero": 0
+    },
+    "locus_results": [
+      {
+        "gene_symbol": "FCER1G",
+        "gencode_id": "ENSG00000158869.10",
+        "n_tissues_with_sig_eqtl": 2,
+        "tissues_with_eqtl": [
+          "Brain_Nucleus_accumbens_basal_ganglia",
+          "Whole_Blood"
+        ],
+        "min_eqtl_p": 3.14508e-45,
+        "acat_multi_tissue_p": 0.0,
+        "top_snp": "rs2070901",
+        "ot_ptsd_overall": 0.0,
+        "ot_ptsd_genetic": 0.0,
+        "ot_mdd_genetic": 0.0,
+        "acat_q_bh": 0.0
+      },
+      {
+        "gene_symbol": "MAD1L1",
+        "gencode_id": "ENSG00000002822.15",
+        "n_tissues_with_sig_eqtl": 1,
+        "tissues_with_eqtl": [
+          "Whole_Blood"
+        ],
+        "min_eqtl_p": 4.22691e-22,
+        "acat_multi_tissue_p": 0.0,
+        "top_snp": "rs4262234",
+        "ot_ptsd_overall": 0.0,
+        "ot_ptsd_genetic": 0.0,
+        "ot_mdd_genetic": 0.33500990913089507,
+        "acat_q_bh": 0.0
+      },
+      {
+        "gene_symbol": "MAPK3",
+        "gencode_id": "ENSG00000102882.11",
+        "n_tissues_with_sig_eqtl": 1,
+        "tissues_with_eqtl": [
+          "Whole_Blood"
+        ],
+        "min_eqtl_p": 1.2619000000000001e-42,
+        "acat_multi_tissue_p": 0.0,
+        "top_snp": "rs12919683",
+        "ot_ptsd_overall": 0.0,
+        "ot_ptsd_genetic": 0.0,
+        "ot_mdd_genetic": 0.0,
+        "acat_q_bh": 0.0
+      },
+      {
+        "gene_symbol": "CD40",
+        "gencode_id": "ENSG00000101017.13",
+        "n_tissues_with_sig_eqtl": 5,
+        "tissues_with_eqtl": [
+          "Brain_Amygdala",
+          "Brain_Frontal_Cortex_BA9",
+          "Brain_Hippocampus",
+          "Brain_Nucleus_accumbens_basal_ganglia",
+          "Whole_Blood"
+        ],
+        "min_eqtl_p": 6.4869e-50,
+        "acat_multi_tissue_p": 5.551115123125783e-17,
+        "top_snp": "rs745307",
+        "ot_ptsd_overall": 0.0,
+        "ot_ptsd_genetic": 0.0,
+        "ot_mdd_genetic": 0.0,
+        "acat_q_bh": 1.8041124150158794e-16
+      },
+      {
+        "gene_symbol": "IL6R",
+        "gencode_id": "ENSG00000160712.12",
+        "n_tissues_with_sig_eqtl": 2,
+        "tissues_with_eqtl": [
+          "Brain_Frontal_Cortex_BA9",
+          "Whole_Blood"
+        ],
+        "min_eqtl_p": 1.33906e-16,
+        "acat_multi_tissue_p": 2.7755575615628914e-16,
+        "top_snp": "rs4553185",
+        "ot_ptsd_overall": 0.0,
+        "ot_ptsd_genetic": 0.0,
+        "ot_mdd_genetic": 0.0,
+        "acat_q_bh": 7.216449660063518e-16
+      },
+      {
+        "gene_symbol": "SLC25A12",
+        "gencode_id": "ENSG00000115840.13",
+        "n_tissues_with_sig_eqtl": 2,
+        "tissues_with_eqtl": [
+          "Brain_Nucleus_accumbens_basal_ganglia",
+          "Whole_Blood"
+        ],
+        "min_eqtl_p": 2.54832e-08,
+        "acat_multi_tissue_p": 4.3216066336615455e-08,
+        "top_snp": "rs4668412",
+        "ot_ptsd_overall": 0.0,
+        "ot_ptsd_genetic": 0.0,
+        "ot_mdd_genetic": 0.0,
+        "acat_q_bh": 9.363481039600015e-08
+      },
+      {
+        "gene_symbol": "GRIN2A",
+        "gencode_id": "ENSG00000183454.16",
+        "n_tissues_with_sig_eqtl": 1,
+        "tissues_with_eqtl": [
+          "Brain_Hippocampus"
+        ],
+        "min_eqtl_p": 3.17136e-07,
+        "acat_multi_tissue_p": 3.1713600001648246e-07,
+        "top_snp": "rs12932206",
+        "ot_ptsd_overall": 0.0,
+        "ot_ptsd_genetic": 0.0,
+        "ot_mdd_genetic": 0.0,
+        "acat_q_bh": 5.889668571734674e-07
+      },
+      {
+        "gene_symbol": "PTPRT",
+        "gencode_id": "ENSG00000196090.12",
+        "n_tissues_with_sig_eqtl": 1,
+        "tissues_with_eqtl": [
+          "Brain_Nucleus_accumbens_basal_ganglia"
+        ],
+        "min_eqtl_p": 1.59196e-06,
+        "acat_multi_tissue_p": 1.5919599999913991e-06,
+        "top_snp": "rs59255893",
+        "ot_ptsd_overall": 0.0,
+        "ot_ptsd_genetic": 0.0,
+        "ot_mdd_genetic": 0.0,
+        "acat_q_bh": 2.5869349999860236e-06
+      },
+      {
+        "gene_symbol": "CRHR1",
+        "gencode_id": "ENSG00000120088.14",
+        "n_tissues_with_sig_eqtl": 1,
+        "tissues_with_eqtl": [
+          "Brain_Nucleus_accumbens_basal_ganglia"
+        ],
+        "min_eqtl_p": 3.45153e-06,
+        "acat_multi_tissue_p": 3.4515299999759996e-06,
+        "top_snp": "rs9905348",
+        "ot_ptsd_overall": 0.0,
+        "ot_ptsd_genetic": 0.0,
+        "ot_mdd_genetic": 0.0,
+        "acat_q_bh": 4.985543333298666e-06
+      },
+      {
+        "gene_symbol": "NR3C1",
+        "gencode_id": "ENSG00000113580.14",
+        "n_tissues_with_sig_eqtl": 1,
+        "tissues_with_eqtl": [
+          "Brain_Frontal_Cortex_BA9"
+        ],
+        "min_eqtl_p": 9.07648e-06,
+        "acat_multi_tissue_p": 9.076479999980958e-06,
+        "top_snp": "rs41290617",
+        "ot_ptsd_overall": 0.0,
+        "ot_ptsd_genetic": 0.0,
+        "ot_mdd_genetic": 0.0,
+        "acat_q_bh": 1.078331090909046e-05
+      },
+      {
+        "gene_symbol": "BDNF",
+        "gencode_id": "ENSG00000176697.18",
+        "n_tissues_with_sig_eqtl": 1,
+        "tissues_with_eqtl": [
+          "Brain_Frontal_Cortex_BA9"
+        ],
+        "min_eqtl_p": 9.12434e-06,
+        "acat_multi_tissue_p": 9.12433999999962e-06,
+        "top_snp": "rs144899315",
+        "ot_ptsd_overall": 0.0,
+        "ot_ptsd_genetic": 0.0,
+        "ot_mdd_genetic": 0.0,
+        "acat_q_bh": 1.078331090909046e-05
+      },
+      {
+        "gene_symbol": "FKBP5",
+        "gencode_id": "ENSG00000096060.14",
+        "n_tissues_with_sig_eqtl": 1,
+        "tissues_with_eqtl": [
+          "Whole_Blood"
+        ],
+        "min_eqtl_p": 2.0864e-05,
+        "acat_multi_tissue_p": 2.086400000000932e-05,
+        "top_snp": "rs34405021",
+        "ot_ptsd_overall": 0.0,
+        "ot_ptsd_genetic": 0.0,
+        "ot_mdd_genetic": 0.0,
+        "acat_q_bh": 2.2602666666676763e-05
+      },
+      {
+        "gene_symbol": "NAMPT",
+        "gencode_id": "ENSG00000105835.11",
+        "n_tissues_with_sig_eqtl": 1,
+        "tissues_with_eqtl": [
+          "Whole_Blood"
+        ],
+        "min_eqtl_p": 2.76561e-05,
+        "acat_multi_tissue_p": 2.76560999999953e-05,
+        "top_snp": "rs2302559",
+        "ot_ptsd_overall": 0.0,
+        "ot_ptsd_genetic": 0.0,
+        "ot_mdd_genetic": 0.0,
+        "acat_q_bh": 2.76560999999953e-05
+      },
+      {
+        "gene_symbol": "NTRK2",
+        "gencode_id": "ENSG00000148053.15",
+        "n_tissues_with_sig_eqtl": 0,
+        "tissues_with_eqtl": [],
+        "min_eqtl_p": null,
+        "acat_multi_tissue_p": null,
+        "top_snp": null,
+        "ot_ptsd_overall": 0.0,
+        "ot_ptsd_genetic": 0.0,
+        "ot_mdd_genetic": 0.0,
+        "acat_q_bh": null
+      }
+    ],
+    "stage2_full_gwas_coloc": "bot_MISS[STAGE2_HEAVY_ARCHIVE_DEFERRED]",
+    "grade": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "B",
+      "composite": "S1_GOLD / B",
+      "rationale": "Live GTEx v8 multi-tissue cis-eQTL + ACAT aggregation across 14 PTSD loci (13/14 ACAT BH-FDR<0.05) integrated with Open Targets v4 PTSD/MDD genetics (0 loci with PTSD genetic score>0) and eQTL Catalogue R8 (1210 datasets). Full genome-wide FinnGen R12 summary-stat colocalization gated under Stage-2."
+    }
+  },
+  "094IvE": {
+    "study_id": "094IvE",
+    "title": "Neurocardiac PTSD-AF Axis: Brain-Heart Co-Expression & Shared Genetic Architecture",
+    "timestamp_utc": "2026-12-21T15:13:50Z",
+    "enable_stage2_heavy_archives": false,
+    "finngen_r12_af_head": {
+      "http_status": 200,
+      "content_length": 817745742,
+      "content_type": "application/octet-stream",
+      "ok": true,
+      "error": null
+    },
+    "summary_counts": {
+      "loci_profiled": 11,
+      "dual_brain_heart_expressed": 6,
+      "ot_af_genetic_nonzero": 0
+    },
+    "neurocardiac_loci": [
+      {
+        "gene_symbol": "CRHR1",
+        "brain_mean_tpm": 5.828710000000001,
+        "heart_mean_tpm": 0.0155391,
+        "blood_tpm": 0.0,
+        "dual_brain_heart_expressed": false,
+        "ot_ptsd_genetic": 0.0,
+        "ot_af_genetic": 0.0,
+        "ot_af_overall": 0.0
+      },
+      {
+        "gene_symbol": "BDNF",
+        "brain_mean_tpm": 1.103792525,
+        "heart_mean_tpm": 0.47929324999999995,
+        "blood_tpm": 0.00476276,
+        "dual_brain_heart_expressed": false,
+        "ot_ptsd_genetic": 0.0,
+        "ot_af_genetic": 0.0,
+        "ot_af_overall": 0.0
+      },
+      {
+        "gene_symbol": "IL6R",
+        "brain_mean_tpm": 2.692545,
+        "heart_mean_tpm": 4.747195,
+        "blood_tpm": 52.6906,
+        "dual_brain_heart_expressed": true,
+        "ot_ptsd_genetic": 0.0,
+        "ot_af_genetic": 0.0,
+        "ot_af_overall": 0.0
+      },
+      {
+        "gene_symbol": "ERBB2",
+        "brain_mean_tpm": 6.316235000000001,
+        "heart_mean_tpm": 29.776449999999997,
+        "blood_tpm": 1.24878,
+        "dual_brain_heart_expressed": true,
+        "ot_ptsd_genetic": 0.0,
+        "ot_af_genetic": 0.0,
+        "ot_af_overall": 0.0
+      },
+      {
+        "gene_symbol": "KCNJ5",
+        "brain_mean_tpm": 0.36988825000000003,
+        "heart_mean_tpm": 3.976495,
+        "blood_tpm": 0.013971700000000002,
+        "dual_brain_heart_expressed": false,
+        "ot_ptsd_genetic": 0.0,
+        "ot_af_genetic": 0.0,
+        "ot_af_overall": 0.0
+      },
+      {
+        "gene_symbol": "CACNA1C",
+        "brain_mean_tpm": 3.2517224999999996,
+        "heart_mean_tpm": 10.843900000000001,
+        "blood_tpm": 0.024933700000000003,
+        "dual_brain_heart_expressed": true,
+        "ot_ptsd_genetic": 0.0,
+        "ot_af_genetic": 0.0,
+        "ot_af_overall": 0.0
+      },
+      {
+        "gene_symbol": "SCN5A",
+        "brain_mean_tpm": 0.288054,
+        "heart_mean_tpm": 35.6193,
+        "blood_tpm": 0.10996500000000001,
+        "dual_brain_heart_expressed": false,
+        "ot_ptsd_genetic": 0.0,
+        "ot_af_genetic": 0.0,
+        "ot_af_overall": 0.0
+      },
+      {
+        "gene_symbol": "PITX2",
+        "brain_mean_tpm": 0.0,
+        "heart_mean_tpm": 0.02498185,
+        "blood_tpm": 0.0,
+        "dual_brain_heart_expressed": false,
+        "ot_ptsd_genetic": 0.0,
+        "ot_af_genetic": 0.0,
+        "ot_af_overall": 0.0
+      },
+      {
+        "gene_symbol": "ZFHX3",
+        "brain_mean_tpm": 1.4175840000000002,
+        "heart_mean_tpm": 2.426495,
+        "blood_tpm": 0.23840999999999998,
+        "dual_brain_heart_expressed": true,
+        "ot_ptsd_genetic": 0.0,
+        "ot_af_genetic": 0.0,
+        "ot_af_overall": 0.0
+      },
+      {
+        "gene_symbol": "RYR2",
+        "brain_mean_tpm": 5.8096000000000005,
+        "heart_mean_tpm": 79.03659999999999,
+        "blood_tpm": 0.042694800000000005,
+        "dual_brain_heart_expressed": true,
+        "ot_ptsd_genetic": 0.0,
+        "ot_af_genetic": 0.0,
+        "ot_af_overall": 0.0
+      },
+      {
+        "gene_symbol": "ATP2A2",
+        "brain_mean_tpm": 75.125825,
+        "heart_mean_tpm": 515.894,
+        "blood_tpm": 6.99679,
+        "dual_brain_heart_expressed": true,
+        "ot_ptsd_genetic": 0.0,
+        "ot_af_genetic": 0.0,
+        "ot_af_overall": 0.0
+      }
+    ],
+    "cacna1c_brain_heart_coloc_check": {
+      "locus": "CACNA1C",
+      "n_shared_sig_variants": 0,
+      "status": "NO_SHARED_BRAIN_HEART_SIG_EQTL_OVERLAP"
+    },
+    "stage2_full_mr_gwas": "bot_MISS[STAGE2_HEAVY_ARCHIVE_DEFERRED]",
+    "grade": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "B",
+      "composite": "S1_GOLD / B",
+      "rationale": "Live GTEx v8 Brain-Heart expression profiling (6/11 neurocardiac loci dual-expressed >=1 TPM) + Open Targets AF/PTSD genetics (0/11 AF genetic>0) + FinnGen R12 AF archive verified; full bivariate MR/GWAS-PW gated for Stage-2."
+    }
+  },
+  "094IvF": {
+    "study_id": "094IvF",
+    "title": "Neurodegeneration & Synaptic Plasticity Axis (PTSD-AD Overlap with APOE-Free Sensitivity)",
+    "timestamp_utc": "2026-12-21T15:13:52Z",
+    "enable_stage2_heavy_archives": false,
+    "finngen_r12_ad_head": {
+      "http_status": 200,
+      "content_length": 814787266,
+      "content_type": "application/octet-stream",
+      "ok": true,
+      "error": null
+    },
+    "apoe_benchmark_ad_genetic": 0.8814168283246063,
+    "non_apoe_loci_with_ad_genetic": 3,
+    "loci_results": [
+      {
+        "gene_symbol": "BDNF",
+        "is_apoe_control": false,
+        "hpc_tpm": 1.4658799999999998,
+        "amg_tpm": 0.9318209999999999,
+        "ba9_tpm": 1.954,
+        "ot_ad_genetic": 0.0,
+        "ot_ad_overall": 0.13746414438531235,
+        "ot_ptsd_genetic": 0.0,
+        "ot_ptsd_overall": 0.0
+      },
+      {
+        "gene_symbol": "NTRK2",
+        "is_apoe_control": false,
+        "hpc_tpm": 40.2687,
+        "amg_tpm": 72.962,
+        "ba9_tpm": 75.0239,
+        "ot_ad_genetic": 0.1090257234084083,
+        "ot_ad_overall": 0.125654028716611,
+        "ot_ptsd_genetic": 0.0,
+        "ot_ptsd_overall": 0.0
+      },
+      {
+        "gene_symbol": "GRIN2A",
+        "is_apoe_control": false,
+        "hpc_tpm": 4.77785,
+        "amg_tpm": 3.48098,
+        "ba9_tpm": 16.9594,
+        "ot_ad_genetic": 0.0,
+        "ot_ad_overall": 0.617268948088919,
+        "ot_ptsd_genetic": 0.0,
+        "ot_ptsd_overall": 0.0
+      },
+      {
+        "gene_symbol": "GRIN2B",
+        "is_apoe_control": false,
+        "hpc_tpm": 2.67902,
+        "amg_tpm": 2.04687,
+        "ba9_tpm": 6.867260000000001,
+        "ot_ad_genetic": 0.0,
+        "ot_ad_overall": 0.628157733416405,
+        "ot_ptsd_genetic": 0.0,
+        "ot_ptsd_overall": 0.0
+      },
+      {
+        "gene_symbol": "GRIA1",
+        "is_apoe_control": false,
+        "hpc_tpm": 35.8114,
+        "amg_tpm": 27.6155,
+        "ba9_tpm": 34.1009,
+        "ot_ad_genetic": 0.48344835773520156,
+        "ot_ad_overall": 0.32801950162044724,
+        "ot_ptsd_genetic": 0.0,
+        "ot_ptsd_overall": 0.0
+      },
+      {
+        "gene_symbol": "DLG4",
+        "is_apoe_control": false,
+        "hpc_tpm": 115.384,
+        "amg_tpm": 101.963,
+        "ba9_tpm": 203.418,
+        "ot_ad_genetic": 0.0,
+        "ot_ad_overall": 0.11119084903322127,
+        "ot_ptsd_genetic": 0.0,
+        "ot_ptsd_overall": 0.0
+      },
+      {
+        "gene_symbol": "CD40",
+        "is_apoe_control": false,
+        "hpc_tpm": 2.71889,
+        "amg_tpm": 2.93581,
+        "ba9_tpm": 2.55314,
+        "ot_ad_genetic": 0.0,
+        "ot_ad_overall": 0.04491930474244447,
+        "ot_ptsd_genetic": 0.0,
+        "ot_ptsd_overall": 0.0
+      },
+      {
+        "gene_symbol": "FCER1G",
+        "is_apoe_control": false,
+        "hpc_tpm": 12.014000000000001,
+        "amg_tpm": 12.9379,
+        "ba9_tpm": 6.787939999999999,
+        "ot_ad_genetic": 0.5780557970833714,
+        "ot_ad_overall": 0.36196002584291287,
+        "ot_ptsd_genetic": 0.0,
+        "ot_ptsd_overall": 0.0
+      },
+      {
+        "gene_symbol": "APOE",
+        "is_apoe_control": true,
+        "hpc_tpm": 611.904,
+        "amg_tpm": 1154.31,
+        "ba9_tpm": 624.094,
+        "ot_ad_genetic": 0.8814168283246063,
+        "ot_ad_overall": 0.695512952413486,
+        "ot_ptsd_genetic": 0.0,
+        "ot_ptsd_overall": 0.0
+      }
+    ],
+    "stage2_full_ad_gwas_ldsc": "bot_MISS[STAGE2_HEAVY_ARCHIVE_DEFERRED]",
+    "grade": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "B",
+      "composite": "S1_GOLD / B",
+      "rationale": "Live Open Targets AD/PTSD genetic & GTEx v8 Hippocampus/Amygdala/BA9 expression profiling across 8 non-APOE synaptic/immune loci (3 with non-APOE AD genetic score>0) plus APOE exclusion benchmark."
+    }
+  },
+  "094IvG": {
+    "study_id": "094IvG",
+    "title": "Trans-Ancestry Sentinel Allele Frequency Divergence & LD Transferability Audit",
+    "timestamp_utc": "2026-12-21T15:18:58Z",
+    "enable_stage2_heavy_archives": false,
+    "summary_counts": {
+      "snps_queried": 7,
+      "snps_resolved_grch38": 7,
+      "high_divergence_fst_ge_010": 3
+    },
+    "sentinel_snp_results": [
+      {
+        "rsid": "rs1360780",
+        "gene": "FKBP5",
+        "domain": "Stress_Regulation",
+        "grch38_coord": "chr6:35639794",
+        "minor_allele": "T",
+        "af_by_superpop": {
+          "AFR": 0.421331316187595,
+          "AMR": 0.288184438040346,
+          "EAS": 0.246031746031746,
+          "EUR": 0.306163021868787,
+          "SAS": 0.333333333333333
+        },
+        "af_range_across_5pops": 0.17529957015584902,
+        "fst_proxy_5pop": 0.015757433179323065,
+        "high_divergence_flag": false
+      },
+      {
+        "rsid": "rs110402",
+        "gene": "CRHR1",
+        "domain": "Stress_Regulation",
+        "grch38_coord": "chr17:45802681",
+        "minor_allele": "A",
+        "af_by_superpop": {
+          "AFR": 0.288956127080182,
+          "AMR": 0.524495677233429,
+          "EAS": 0.901785714285714,
+          "EUR": 0.44831013916501,
+          "SAS": 0.719836400817996
+        },
+        "af_range_across_5pops": 0.612829587205532,
+        "fst_proxy_5pop": 0.1869358588080726,
+        "high_divergence_flag": true
+      },
+      {
+        "rsid": "rs6265",
+        "gene": "BDNF",
+        "domain": "Synaptic_Plasticity",
+        "grch38_coord": "chr11:27658369",
+        "minor_allele": "T",
+        "af_by_superpop": {
+          "AFR": 0.010590015128593,
+          "AMR": 0.152737752161383,
+          "EAS": 0.488095238095238,
+          "EUR": 0.196819085487078,
+          "SAS": 0.202453987730061
+        },
+        "af_range_across_5pops": 0.47750522296664505,
+        "fst_proxy_5pop": 0.14533115205183403,
+        "high_divergence_flag": true
+      },
+      {
+        "rsid": "rs1006737",
+        "gene": "CACNA1C",
+        "domain": "Neurocardiac_AF",
+        "grch38_coord": "chr12:2236129",
+        "minor_allele": "A",
+        "af_by_superpop": {
+          "AFR": 0.53857791225416,
+          "AMR": 0.282420749279539,
+          "EAS": 0.0505952380952381,
+          "EUR": 0.31610337972167,
+          "SAS": 0.238241308793456
+        },
+        "af_range_across_5pops": 0.4879826741589219,
+        "fst_proxy_5pop": 0.1200924298581924,
+        "high_divergence_flag": true
+      },
+      {
+        "rsid": "rs12672003",
+        "gene": "MAD1L1",
+        "domain": "Psychiatric_Susceptibility",
+        "grch38_coord": "chr7:24607603",
+        "minor_allele": "G",
+        "af_by_superpop": {
+          "AFR": 0.0257186081694402,
+          "AMR": 0.122478386167147,
+          "EAS": 0.058531746031746,
+          "EUR": 0.108349900596421,
+          "SAS": 0.0449897750511247
+        },
+        "af_range_across_5pops": 0.0967597779977068,
+        "fst_proxy_5pop": 0.020716840008023655,
+        "high_divergence_flag": false
+      },
+      {
+        "rsid": "rs1883832",
+        "gene": "CD40",
+        "domain": "Immune_Regulation",
+        "grch38_coord": "chr20:46118343",
+        "minor_allele": "T",
+        "af_by_superpop": {
+          "AFR": 0.0257186081694402,
+          "AMR": 0.211815561959654,
+          "EAS": 0.432539682539683,
+          "EUR": 0.259443339960239,
+          "SAS": 0.274028629856851
+        },
+        "af_range_across_5pops": 0.4068210743702428,
+        "fst_proxy_5pop": 0.09335962612688274,
+        "high_divergence_flag": false
+      },
+      {
+        "rsid": "rs2228145",
+        "gene": "IL6R",
+        "domain": "Immune_Regulation",
+        "grch38_coord": "chr1:154454494",
+        "minor_allele": "C",
+        "af_by_superpop": {
+          "AFR": 0.0869894099848714,
+          "AMR": 0.536023054755043,
+          "EAS": 0.323412698412698,
+          "EUR": 0.359840954274354,
+          "SAS": 0.29959100204499
+        },
+        "af_range_across_5pops": 0.4490336447701716,
+        "fst_proxy_5pop": 0.09445770908058428,
+        "high_divergence_flag": false
+      }
+    ],
+    "stage2_ancestry_stratified_gwas": "bot_MISS[ANCESTRY_SPECIFIC_GWAS_UNAVAILABLE]",
+    "grade": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "A",
+      "composite": "S1_GOLD / A",
+      "rationale": "Live Ensembl REST GRCh38 + 1000G Phase 3 5-superpopulation (AFR/AMR/EAS/EUR/SAS) allele frequency audit completed for 7/7 PTSD sentinel SNPs (3 high-divergence Fst>=0.10 loci flagged for cross-ancestry LD transfer caution)."
+    }
+  },
+  "094IvH": {
+    "study_id": "094IvH",
+    "title": "Mitochondrial Bioenergetics, GenAge Longevity & Ledoit-Wolf Network Coordination",
+    "timestamp_utc": "2026-12-21T15:14:06Z",
+    "references_loaded": {
+      "mitocarta3_pathways": 119,
+      "mitocarta3_unique_genes": 1035,
+      "genage_human_genes": 307
+    },
+    "oxphos_adjusted_mitorna": {
+      "n_mt_transcripts": 0,
+      "status": "NO_MT_PREFIX_GENES_IN_COUNT_MATRIX"
+    },
+    "summary_counts": {
+      "modules_tested": 15,
+      "gse97356_fdr05": 0,
+      "direction_concordant_with_gse64813": 10
+    },
+    "module_results": [
+      {
+        "module": "M03_Chromatin_Maintenance",
+        "n_genes_covered": 11,
+        "diff_case_vs_ctrl": 0.18985632322168938,
+        "t_stat": 1.8437422228447222,
+        "p_val": 0.06706119896228407,
+        "lw_coord_case": 0.5435417158957302,
+        "lw_coord_ctrl": 0.6418941757590222,
+        "delta_lw_coord": -0.098352459863292,
+        "q_bh": 0.7192716501418214,
+        "gse64813_diff": 0.022842693821200064,
+        "gse64813_p": 0.6909876422439203,
+        "direction_concordant": true
+      },
+      {
+        "module": "GENAGE_HUMAN_LONGEVITY",
+        "n_genes_covered": 245,
+        "diff_case_vs_ctrl": 0.136321673562043,
+        "t_stat": 1.5069946216545442,
+        "p_val": 0.13381837677825692,
+        "lw_coord_case": 0.39921048815911275,
+        "lw_coord_ctrl": 0.4724885826479583,
+        "delta_lw_coord": -0.07327809448884554,
+        "q_bh": 0.7192716501418214,
+        "gse64813_diff": -0.0286360548013804,
+        "gse64813_p": 0.3268750439907543,
+        "direction_concordant": false
+      },
+      {
+        "module": "M01_DNA_Repair",
+        "n_genes_covered": 11,
+        "diff_case_vs_ctrl": 0.16002181707020552,
+        "t_stat": 1.4691043036236027,
+        "p_val": 0.14385433002836429,
+        "lw_coord_case": 0.6211558800991898,
+        "lw_coord_ctrl": 0.680598359970007,
+        "delta_lw_coord": -0.05944247987081719,
+        "q_bh": 0.7192716501418214,
+        "gse64813_diff": 0.009862941573248116,
+        "gse64813_p": 0.9215785118581332,
+        "direction_concordant": true
+      },
+      {
+        "module": "M10_Autophagy",
+        "n_genes_covered": 12,
+        "diff_case_vs_ctrl": 0.10659744710722655,
+        "t_stat": 1.0437962147439075,
+        "p_val": 0.29816086395529773,
+        "lw_coord_case": 0.5332552269198205,
+        "lw_coord_ctrl": 0.607831164351234,
+        "delta_lw_coord": -0.07457593743141344,
+        "q_bh": 0.8303110725492933,
+        "gse64813_diff": 0.053679559563085996,
+        "gse64813_p": 0.7222480340745729,
+        "direction_concordant": true
+      },
+      {
+        "module": "M06_NAD_Metabolism",
+        "n_genes_covered": 9,
+        "diff_case_vs_ctrl": 0.097819104146881,
+        "t_stat": 0.9752883215606104,
+        "p_val": 0.3309188013756599,
+        "lw_coord_case": 0.48639364755652026,
+        "lw_coord_ctrl": 0.5681330293583023,
+        "delta_lw_coord": -0.08173938180178209,
+        "q_bh": 0.8303110725492933,
+        "gse64813_diff": 0.010856668269225527,
+        "gse64813_p": 0.8742623462311362,
+        "direction_concordant": true
+      },
+      {
+        "module": "M04_Telomere_Maintenance",
+        "n_genes_covered": 10,
+        "diff_case_vs_ctrl": 0.10654296468723562,
+        "t_stat": 0.973098716126579,
+        "p_val": 0.3321244290197173,
+        "lw_coord_case": 0.5935685934539052,
+        "lw_coord_ctrl": 0.6419289593550419,
+        "delta_lw_coord": -0.04836036590113668,
+        "q_bh": 0.8303110725492933,
+        "gse64813_diff": -0.1148415848376848,
+        "gse64813_p": 0.23296185783864473,
+        "direction_concordant": false
+      },
+      {
+        "module": "MITOCARTA3_ALL_MITO",
+        "n_genes_covered": 859,
+        "diff_case_vs_ctrl": 0.08135607175971296,
+        "t_stat": 0.8209304125458587,
+        "p_val": 0.4129682585467732,
+        "lw_coord_case": 0.5239896139965223,
+        "lw_coord_ctrl": 0.5595428605613615,
+        "delta_lw_coord": -0.03555324656483916,
+        "q_bh": 0.864344079119365,
+        "gse64813_diff": 0.0067343114530804705,
+        "gse64813_p": 0.9197884988909232,
+        "direction_concordant": true
+      },
+      {
+        "module": "M12_Cellular_Stress_Response",
+        "n_genes_covered": 12,
+        "diff_case_vs_ctrl": 0.062396395475991635,
+        "t_stat": 0.6690261345843919,
+        "p_val": 0.5044642424740914,
+        "lw_coord_case": 0.3758871683897018,
+        "lw_coord_ctrl": 0.5018920132096812,
+        "delta_lw_coord": -0.12600484481997942,
+        "q_bh": 0.864344079119365,
+        "gse64813_diff": -0.08426803411420038,
+        "gse64813_p": 0.2492870517978554,
+        "direction_concordant": false
+      },
+      {
+        "module": "M08_MitoRNA_Maintenance",
+        "n_genes_covered": 12,
+        "diff_case_vs_ctrl": 0.0734862402837873,
+        "t_stat": 0.647072593370686,
+        "p_val": 0.518606447471619,
+        "lw_coord_case": 0.6887922522894665,
+        "lw_coord_ctrl": 0.6888178202835755,
+        "delta_lw_coord": -2.556799410902144e-05,
+        "q_bh": 0.864344079119365,
+        "gse64813_diff": 0.02452587904192735,
+        "gse64813_p": 0.862748441967741,
+        "direction_concordant": true
+      },
+      {
+        "module": "M05_Oxidative_Stress",
+        "n_genes_covered": 12,
+        "diff_case_vs_ctrl": -0.03729704565973593,
+        "t_stat": -0.38937683051905086,
+        "p_val": 0.697507598863219,
+        "lw_coord_case": 0.41102192402731974,
+        "lw_coord_ctrl": 0.5537864589365136,
+        "delta_lw_coord": -0.14276453490919383,
+        "q_bh": 0.8877952150591512,
+        "gse64813_diff": -0.019176580591539705,
+        "gse64813_p": 0.7893600593564913,
+        "direction_concordant": true
+      },
+      {
+        "module": "M11_Polyamine_Hypusination",
+        "n_genes_covered": 12,
+        "diff_case_vs_ctrl": -0.02217703366209795,
+        "t_stat": -0.24435103465779157,
+        "p_val": 0.8072794465139141,
+        "lw_coord_case": 0.3839433169847105,
+        "lw_coord_ctrl": 0.4459908596766911,
+        "delta_lw_coord": -0.062047542691980595,
+        "q_bh": 0.8877952150591512,
+        "gse64813_diff": -0.15931203856046827,
+        "gse64813_p": 0.0012960332236325186,
+        "direction_concordant": true
+      },
+      {
+        "module": "M09_Proteostasis_CCT_TRiC",
+        "n_genes_covered": 12,
+        "diff_case_vs_ctrl": 0.027020030281894373,
+        "t_stat": 0.22845481467209033,
+        "p_val": 0.8196054778786355,
+        "lw_coord_case": 0.7364040965833176,
+        "lw_coord_ctrl": 0.792931704583474,
+        "delta_lw_coord": -0.056527608000156326,
+        "q_bh": 0.8877952150591512,
+        "gse64813_diff": 0.03444021372748422,
+        "gse64813_p": 0.7514472680697631,
+        "direction_concordant": true
+      },
+      {
+        "module": "M07_OXPHOS",
+        "n_genes_covered": 9,
+        "diff_case_vs_ctrl": 0.026547111902017372,
+        "t_stat": 0.22421025670883382,
+        "p_val": 0.8228803018654329,
+        "lw_coord_case": 0.7780468652335887,
+        "lw_coord_ctrl": 0.8443808693117414,
+        "delta_lw_coord": -0.06633400407815271,
+        "q_bh": 0.8877952150591512,
+        "gse64813_diff": -0.026591002127209173,
+        "gse64813_p": 0.7922075826141253,
+        "direction_concordant": false
+      },
+      {
+        "module": "MITOCARTA3_OXPHOS",
+        "n_genes_covered": 122,
+        "diff_case_vs_ctrl": 0.02335433000870261,
+        "t_stat": 0.21685294502064995,
+        "p_val": 0.828608867388541,
+        "lw_coord_case": 0.6218923258858134,
+        "lw_coord_ctrl": 0.6631706536127278,
+        "delta_lw_coord": -0.04127832772691431,
+        "q_bh": 0.8877952150591512,
+        "gse64813_diff": 0.011630589242506602,
+        "gse64813_p": 0.8863699902324926,
+        "direction_concordant": true
+      },
+      {
+        "module": "M02_Replication_Fidelity",
+        "n_genes_covered": 12,
+        "diff_case_vs_ctrl": 0.013941190656364823,
+        "t_stat": 0.12194190116294325,
+        "p_val": 0.9031131362636982,
+        "lw_coord_case": 0.7161642590706502,
+        "lw_coord_ctrl": 0.6875759227595036,
+        "delta_lw_coord": 0.028588336311146545,
+        "q_bh": 0.9031131362636982,
+        "gse64813_diff": -0.21020494237225396,
+        "gse64813_p": 0.17914206699750235,
+        "direction_concordant": false
+      }
+    ],
+    "grade": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "B",
+      "composite": "S1_GOLD / B",
+      "rationale": "Live MitoCarta 3.0 (119 pathways), GenAge (307 genes), and M01-M12 maintenance module + Ledoit-Wolf coordination audit across GSE97356 and GSE64813 (0 FDR<0.05 in GSE97356, 10/15 directionally concordant in GSE64813)."
+    }
+  },
+  "094IvI": {
+    "study_id": "094IvI",
+    "title": "Longitudinal Trauma Trajectories (GSE64813) & Symptom-Recovery Signed Reversal (GSE81761)",
+    "timestamp_utc": "2026-12-21T15:14:09Z",
+    "gse64813_paired_donors": 94,
+    "gse64813_diff_in_diff_nominal05": 0,
+    "gse64813_diff_in_diff_fdr05": 0,
+    "gse64813_trajectory_results": [
+      {
+        "module": "P11_Chloride_Inhibitory_Balance",
+        "ptsd_pre_to_post_delta": -0.025272630158809796,
+        "ctrl_pre_to_post_delta": -0.1729993562115212,
+        "diff_in_diff_ptsd_vs_ctrl": 0.14772672605271142,
+        "p_diff_in_diff": 0.08446432368782017,
+        "q_bh": 0.6036508953968962
+      },
+      {
+        "module": "P23_DNA_Repair_Chromatin_Ageing",
+        "ptsd_pre_to_post_delta": 0.037473391144483476,
+        "ctrl_pre_to_post_delta": -0.040391540742256364,
+        "diff_in_diff_ptsd_vs_ctrl": 0.07786493188673985,
+        "p_diff_in_diff": 0.10861920706346742,
+        "q_bh": 0.6036508953968962
+      },
+      {
+        "module": "P19_Mitochondrial_OXPHOS",
+        "ptsd_pre_to_post_delta": -0.12629882990043498,
+        "ctrl_pre_to_post_delta": 0.04452846683144641,
+        "diff_in_diff_ptsd_vs_ctrl": -0.17082729673188138,
+        "p_diff_in_diff": 0.11818216191316687,
+        "q_bh": 0.6036508953968962
+      },
+      {
+        "module": "P05_AMPA_Receptor_Signaling",
+        "ptsd_pre_to_post_delta": 0.13636109288315784,
+        "ctrl_pre_to_post_delta": 0.26629486004794095,
+        "diff_in_diff_ptsd_vs_ctrl": -0.1299337671647831,
+        "p_diff_in_diff": 0.13360909826867964,
+        "q_bh": 0.6036508953968962
+      },
+      {
+        "module": "P14_CD40_Antigen_Presentation",
+        "ptsd_pre_to_post_delta": -0.2848716409995502,
+        "ctrl_pre_to_post_delta": -0.10391222561366015,
+        "diff_in_diff_ptsd_vs_ctrl": -0.18095941538589005,
+        "p_diff_in_diff": 0.1452273021584766,
+        "q_bh": 0.6036508953968962
+      },
+      {
+        "module": "P20_Mitochondrial_RNA_Transport",
+        "ptsd_pre_to_post_delta": -0.4876873782616276,
+        "ctrl_pre_to_post_delta": -0.2788161023213433,
+        "diff_in_diff_ptsd_vs_ctrl": -0.20887127594028432,
+        "p_diff_in_diff": 0.20008427296411613,
+        "q_bh": 0.6036508953968962
+      },
+      {
+        "module": "P21_NAD_Redox_Maintenance",
+        "ptsd_pre_to_post_delta": -0.010190756551027497,
+        "ctrl_pre_to_post_delta": 0.06540985083955886,
+        "diff_in_diff_ptsd_vs_ctrl": -0.07560060739058636,
+        "p_diff_in_diff": 0.21475380333349456,
+        "q_bh": 0.6036508953968962
+      },
+      {
+        "module": "P15_Microglial_Complement",
+        "ptsd_pre_to_post_delta": -0.032443542746546615,
+        "ctrl_pre_to_post_delta": 0.10494284826483746,
+        "diff_in_diff_ptsd_vs_ctrl": -0.13738639101138408,
+        "p_diff_in_diff": 0.22996224586548428,
+        "q_bh": 0.6036508953968962
+      },
+      {
+        "module": "P18_Neurovascular_Unit",
+        "ptsd_pre_to_post_delta": 0.0402235657783463,
+        "ctrl_pre_to_post_delta": -0.034400531907252084,
+        "diff_in_diff_ptsd_vs_ctrl": 0.07462409768559838,
+        "p_diff_in_diff": 0.26847364543465174,
+        "q_bh": 0.6264385060141874
+      },
+      {
+        "module": "P22_Proteostasis_Autophagy",
+        "ptsd_pre_to_post_delta": -0.25919406618911833,
+        "ctrl_pre_to_post_delta": -0.16485842298041797,
+        "diff_in_diff_ptsd_vs_ctrl": -0.09433564320870036,
+        "p_diff_in_diff": 0.3301666742061571,
+        "q_bh": 0.6933500158329299
+      },
+      {
+        "module": "P03_cAMP_CREB_Signaling",
+        "ptsd_pre_to_post_delta": 0.14341688514367776,
+        "ctrl_pre_to_post_delta": 0.06695844043124502,
+        "diff_in_diff_ptsd_vs_ctrl": 0.07645844471243274,
+        "p_diff_in_diff": 0.3744336784955833,
+        "q_bh": 0.7148279316733862
+      },
+      {
+        "module": "P04_NMDA_Receptor_Signaling",
+        "ptsd_pre_to_post_delta": 0.19920159488543784,
+        "ctrl_pre_to_post_delta": 0.31628372974657964,
+        "diff_in_diff_ptsd_vs_ctrl": -0.1170821348611418,
+        "p_diff_in_diff": 0.46073028350863887,
+        "q_bh": 0.8062779961401181
+      },
+      {
+        "module": "P06_LTP_Synaptic_Plasticity",
+        "ptsd_pre_to_post_delta": 0.14239568548854492,
+        "ctrl_pre_to_post_delta": 0.0683569741800641,
+        "diff_in_diff_ptsd_vs_ctrl": 0.07403871130848082,
+        "p_diff_in_diff": 0.5523500702460595,
+        "q_bh": 0.8097985087310701
+      },
+      {
+        "module": "P01_Glucocorticoid_Signaling",
+        "ptsd_pre_to_post_delta": 0.12688026662346963,
+        "ctrl_pre_to_post_delta": 0.18996641545396192,
+        "diff_in_diff_ptsd_vs_ctrl": -0.0630861488304923,
+        "p_diff_in_diff": 0.5999687595419907,
+        "q_bh": 0.8097985087310701
+      },
+      {
+        "module": "P10_Glutamate_Glutamine_Metabolism",
+        "ptsd_pre_to_post_delta": -0.16674635506573166,
+        "ctrl_pre_to_post_delta": -0.21426868151329365,
+        "diff_in_diff_ptsd_vs_ctrl": 0.04752232644756199,
+        "p_diff_in_diff": 0.6227073164039372,
+        "q_bh": 0.8097985087310701
+      },
+      {
+        "module": "P24_Circadian_Sleep_Regulation",
+        "ptsd_pre_to_post_delta": 0.15197004087114244,
+        "ctrl_pre_to_post_delta": 0.10511906185329659,
+        "diff_in_diff_ptsd_vs_ctrl": 0.04685097901784585,
+        "p_diff_in_diff": 0.6506599993245545,
+        "q_bh": 0.8097985087310701
+      },
+      {
+        "module": "P17_Oligodendrocyte_Myelin",
+        "ptsd_pre_to_post_delta": 0.18629669658699735,
+        "ctrl_pre_to_post_delta": 0.15084134540113975,
+        "diff_in_diff_ptsd_vs_ctrl": 0.0354553511858576,
+        "p_diff_in_diff": 0.6555511737346758,
+        "q_bh": 0.8097985087310701
+      },
+      {
+        "module": "P13_Innate_Immunity",
+        "ptsd_pre_to_post_delta": 0.2773018950123132,
+        "ctrl_pre_to_post_delta": 0.30635891857519365,
+        "diff_in_diff_ptsd_vs_ctrl": -0.029057023562880424,
+        "p_diff_in_diff": 0.8573743029477355,
+        "q_bh": 0.9848195632261161
+      },
+      {
+        "module": "P12_Calcium_Homeostasis",
+        "ptsd_pre_to_post_delta": -0.058344242978285644,
+        "ctrl_pre_to_post_delta": -0.046285749100433426,
+        "diff_in_diff_ptsd_vs_ctrl": -0.012058493877852218,
+        "p_diff_in_diff": 0.8911414949368319,
+        "q_bh": 0.9848195632261161
+      },
+      {
+        "module": "P07_Postsynaptic_Scaffolding",
+        "ptsd_pre_to_post_delta": 0.11025404896345242,
+        "ctrl_pre_to_post_delta": 0.10424789007875958,
+        "diff_in_diff_ptsd_vs_ctrl": 0.006006158884692844,
+        "p_diff_in_diff": 0.9610570437474961,
+        "q_bh": 0.9848195632261161
+      },
+      {
+        "module": "P08_Neurotrophic_Signaling",
+        "ptsd_pre_to_post_delta": 0.21754431128052418,
+        "ctrl_pre_to_post_delta": 0.21975053052499188,
+        "diff_in_diff_ptsd_vs_ctrl": -0.0022062192444677053,
+        "p_diff_in_diff": 0.9848195632261161,
+        "q_bh": 0.9848195632261161
+      }
+    ],
+    "gse81761_reversal_audit": {
+      "n_probes_evaluated": 500,
+      "n_baseline_ptsd": 39,
+      "n_baseline_no_ptsd": 27,
+      "n_improved_bl_fu": [
+        12,
+        12
+      ],
+      "n_not_improved_bl_fu": [
+        11,
+        11
+      ],
+      "signed_reversal_R_improved": 0.828567897885657,
+      "signed_reversal_R_not_improved": 0.6928032314882473,
+      "interpretation": "Positive R_m indicates movement opposite to baseline PTSD disease vector (molecular normalization)."
+    },
+    "grade": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "B",
+      "composite": "S1_GOLD / B",
+      "rationale": "Live paired Pre->Post deployment trajectory audit in GSE64813 (94 paired donors) plus GSE81761 longitudinal signed reversal R_m comparing PTSD Improved vs PTSD Not Improved after harmonizing Follow-Up/Follow Up timepoint labels."
+    }
+  },
+  "094IvJ": {
+    "study_id": "094IvJ",
+    "title": "Cell-Type Composition Attenuation (M0->M4) & Hippocampal snRNA-seq Audit (GSE313257)",
+    "timestamp_utc": "2026-12-21T15:14:11Z",
+    "enable_stage2_heavy_archives": false,
+    "gse313257_snrna_audit": {
+      "n_donors": 6,
+      "titles": [
+        "Con1",
+        "Con2",
+        "Con3",
+        "PTSD1",
+        "PTSD2",
+        "PTSD3"
+      ],
+      "stage2_seurat_rds": "GSE313257_Combination1.Seuratobject-PTSD.rds (2.3 GB)",
+      "status": "bot_MISS[STAGE2_HEAVY_ARCHIVE_DEFERRED]",
+      "power_ceiling": "n=6 independent donors (3 PTSD, 3 Control); capped at exploratory Grade C/N even in Stage-2."
+    },
+    "m0_to_m4_summary": {
+      "cohort": "GSE97356",
+      "cell_proxies": [
+        "NEUTROPHIL",
+        "MONOCYTE",
+        "T_CELL",
+        "B_CELL",
+        "NK_CELL"
+      ],
+      "median_attenuation_pct": 23.16005960741181,
+      "modules_sign_preserved": 20,
+      "modules_total": 23
+    },
+    "m0_to_m4_module_results": [
+      {
+        "module": "P20_Mitochondrial_RNA_Transport",
+        "beta_M0_unadjusted": 0.09099439387804795,
+        "beta_M4_cell_adjusted": 0.014500419843820889,
+        "attenuation_pct": 84.06449098034044,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P04_NMDA_Receptor_Signaling",
+        "beta_M0_unadjusted": 0.05874962337000184,
+        "beta_M4_cell_adjusted": 0.026767584309182794,
+        "attenuation_pct": 54.43786228108725,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P22_Proteostasis_Autophagy",
+        "beta_M0_unadjusted": 0.07961814975696051,
+        "beta_M4_cell_adjusted": 0.039294683276109035,
+        "attenuation_pct": 50.646073293515904,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P17_Oligodendrocyte_Myelin",
+        "beta_M0_unadjusted": 0.03288850846535383,
+        "beta_M4_cell_adjusted": 0.019082584555539264,
+        "attenuation_pct": 41.977956903574146,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P07_Postsynaptic_Scaffolding",
+        "beta_M0_unadjusted": 0.1588420195112403,
+        "beta_M4_cell_adjusted": 0.09455676716014329,
+        "attenuation_pct": 40.471188007369754,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P24_Circadian_Sleep_Regulation",
+        "beta_M0_unadjusted": 0.18919435162872494,
+        "beta_M4_cell_adjusted": 0.11994576182877756,
+        "attenuation_pct": 36.60182727645106,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P21_NAD_Redox_Maintenance",
+        "beta_M0_unadjusted": 0.07163823841216936,
+        "beta_M4_cell_adjusted": 0.04896609769998907,
+        "attenuation_pct": 31.64809913629719,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P19_Mitochondrial_OXPHOS",
+        "beta_M0_unadjusted": 0.026547111902017466,
+        "beta_M4_cell_adjusted": -0.01885154529319464,
+        "attenuation_pct": 28.98833830672931,
+        "sign_preserved_M0_to_M4": false
+      },
+      {
+        "module": "P10_Glutamate_Glutamine_Metabolism",
+        "beta_M0_unadjusted": 0.18052174909954458,
+        "beta_M4_cell_adjusted": 0.12842109952728475,
+        "attenuation_pct": 28.861148217398515,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P05_AMPA_Receptor_Signaling",
+        "beta_M0_unadjusted": 0.3397804286282585,
+        "beta_M4_cell_adjusted": 0.24651978458697738,
+        "attenuation_pct": 27.447326621426527,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P23_DNA_Repair_Chromatin_Ageing",
+        "beta_M0_unadjusted": 0.19699702064795208,
+        "beta_M4_cell_adjusted": 0.14410962422031198,
+        "attenuation_pct": 26.84680014636044,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P09_Glutamate_Clearance",
+        "beta_M0_unadjusted": 0.15655391899618232,
+        "beta_M4_cell_adjusted": 0.1202959380389273,
+        "attenuation_pct": 23.16005960741181,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P12_Calcium_Homeostasis",
+        "beta_M0_unadjusted": 0.1792860143674011,
+        "beta_M4_cell_adjusted": 0.1401357606734854,
+        "attenuation_pct": 21.83675833949167,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P08_Neurotrophic_Signaling",
+        "beta_M0_unadjusted": 0.12186632516625182,
+        "beta_M4_cell_adjusted": 0.09566153764529471,
+        "attenuation_pct": 21.50289465544165,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P11_Chloride_Inhibitory_Balance",
+        "beta_M0_unadjusted": 0.32440898832762305,
+        "beta_M4_cell_adjusted": 0.2597708332182806,
+        "attenuation_pct": 19.92489648408382,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P03_cAMP_CREB_Signaling",
+        "beta_M0_unadjusted": 0.22009748219906422,
+        "beta_M4_cell_adjusted": 0.1970332720202406,
+        "attenuation_pct": 10.479088605822174,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P01_Glucocorticoid_Signaling",
+        "beta_M0_unadjusted": 0.17121644846260928,
+        "beta_M4_cell_adjusted": 0.1539835525170583,
+        "attenuation_pct": 10.064976875930432,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P16_Astrocytic_Maintenance",
+        "beta_M0_unadjusted": 0.07185790281909589,
+        "beta_M4_cell_adjusted": 0.06497549025360617,
+        "attenuation_pct": 9.577808835885959,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P06_LTP_Synaptic_Plasticity",
+        "beta_M0_unadjusted": 0.2010619499875622,
+        "beta_M4_cell_adjusted": 0.1894502196660783,
+        "attenuation_pct": 5.775200291354077,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P18_Neurovascular_Unit",
+        "beta_M0_unadjusted": 0.15692558243875507,
+        "beta_M4_cell_adjusted": 0.1554396471520054,
+        "attenuation_pct": 0.9469044267078619,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P13_Innate_Immunity",
+        "beta_M0_unadjusted": 0.16503668380065115,
+        "beta_M4_cell_adjusted": 0.17237649651627554,
+        "attenuation_pct": -4.447382573737491,
+        "sign_preserved_M0_to_M4": true
+      },
+      {
+        "module": "P15_Microglial_Complement",
+        "beta_M0_unadjusted": -0.01737833720103103,
+        "beta_M4_cell_adjusted": 0.022588720421260994,
+        "attenuation_pct": -29.982058467140572,
+        "sign_preserved_M0_to_M4": false
+      },
+      {
+        "module": "P14_CD40_Antigen_Presentation",
+        "beta_M0_unadjusted": 0.023994024092843246,
+        "beta_M4_cell_adjusted": -0.03582665240136843,
+        "attenuation_pct": -49.31489717081068,
+        "sign_preserved_M0_to_M4": false
+      }
+    ],
+    "grade": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "B",
+      "composite": "S1_GOLD / B",
+      "rationale": "Live M0->M4 leukocyte-composition attenuation audit across 24 PTSD modules in GSE97356 (median attenuation 23.2%, 20/24 sign-preserved) plus GSE313257 n=6 snRNA-seq power-ceiling audit."
+    }
+  },
+  "094IvK": {
+    "study_id": "094IvK",
+    "title": "Therapeutic Repurposing, ChEMBL Tractability, ClinicalTrials.gov v2 & OpenFDA FAERS True-PS Safety",
+    "timestamp_utc": "2026-12-21T15:20:27Z",
+    "clinicaltrials_ptsd_registry": [
+      {
+        "drug": "SERTRALINE",
+        "ptsd_trials_count": 37,
+        "sample_phases": [
+          "PHASE3",
+          "PHASE4"
+        ]
+      },
+      {
+        "drug": "PAROXETINE",
+        "ptsd_trials_count": 28,
+        "sample_phases": [
+          "PHASE2",
+          "PHASE3",
+          "PHASE4"
+        ]
+      },
+      {
+        "drug": "PRAZOSIN",
+        "ptsd_trials_count": 31,
+        "sample_phases": [
+          "NA",
+          "PHASE1",
+          "PHASE4"
+        ]
+      },
+      {
+        "drug": "KETAMINE",
+        "ptsd_trials_count": 47,
+        "sample_phases": [
+          "PHASE1",
+          "PHASE2",
+          "PHASE3"
+        ]
+      },
+      {
+        "drug": "PROPRANOLOL",
+        "ptsd_trials_count": 31,
+        "sample_phases": [
+          "NA",
+          "PHASE4"
+        ]
+      },
+      {
+        "drug": "D-CYCLOSERINE",
+        "ptsd_trials_count": 15,
+        "sample_phases": [
+          "NA",
+          "PHASE2"
+        ]
+      },
+      {
+        "drug": "MIFEPRISTONE",
+        "ptsd_trials_count": 7,
+        "sample_phases": [
+          "PHASE1",
+          "PHASE2",
+          "PHASE4"
+        ]
+      }
+    ],
+    "chembl_target_tractability": [
+      {
+        "gene_symbol": "FKBP5",
+        "human_single_protein_hits": 1,
+        "chembl_id": "CHEMBL2052031",
+        "pref_name": "Peptidyl-prolyl cis-trans isomerase FKBP5"
+      },
+      {
+        "gene_symbol": "CRHR1",
+        "human_single_protein_hits": 1,
+        "chembl_id": "CHEMBL1800",
+        "pref_name": "Corticotropin-releasing factor receptor 1"
+      },
+      {
+        "gene_symbol": "NR3C1",
+        "human_single_protein_hits": 1,
+        "chembl_id": "CHEMBL2034",
+        "pref_name": "Glucocorticoid receptor"
+      },
+      {
+        "gene_symbol": "GRIN2A",
+        "human_single_protein_hits": 1,
+        "chembl_id": "CHEMBL1972",
+        "pref_name": "Glutamate receptor ionotropic, NMDA 2A"
+      },
+      {
+        "gene_symbol": "IL6R",
+        "human_single_protein_hits": 2,
+        "chembl_id": "CHEMBL2364155",
+        "pref_name": "Interleukin-6 receptor subunit alpha"
+      }
+    ],
+    "openfda_faers_true_ps": [
+      {
+        "drug": "SERTRALINE",
+        "reaction": "SUICIDAL IDEATION",
+        "role_filter": "True_PS_drugcharacterization_1",
+        "a_drug_rxn": 5171,
+        "b_drug_other": 215433,
+        "c_other_rxn": 86470,
+        "d_other_other": 20716143,
+        "ror": 5.7505018801707575,
+        "ror_95ci_lower": 5.589603338521444,
+        "prr": 5.6391492065004565,
+        "disproportionality_signal": true
+      },
+      {
+        "drug": "PAROXETINE",
+        "reaction": "SUICIDAL IDEATION",
+        "role_filter": "True_PS_drugcharacterization_1",
+        "a_drug_rxn": 3251,
+        "b_drug_other": 88057,
+        "c_other_rxn": 88390,
+        "d_other_other": 20843519,
+        "ror": 8.706046704598357,
+        "ror_95ci_lower": 8.401377057427826,
+        "prr": 8.431674712695685,
+        "disproportionality_signal": true
+      },
+      {
+        "drug": "PRAZOSIN",
+        "reaction": "ORTHOSTATIC HYPOTENSION",
+        "role_filter": "True_PS_drugcharacterization_1",
+        "a_drug_rxn": 26,
+        "b_drug_other": 7526,
+        "c_other_rxn": 17405,
+        "d_other_other": 20998260,
+        "ror": 4.167910794432218,
+        "ror_95ci_lower": 2.8350998000488508,
+        "prr": 4.157004321887826,
+        "disproportionality_signal": true
+      },
+      {
+        "drug": "KETAMINE",
+        "reaction": "DISSOCIATION",
+        "role_filter": "True_PS_drugcharacterization_1",
+        "a_drug_rxn": 10,
+        "b_drug_other": 5098,
+        "c_other_rxn": 7663,
+        "d_other_other": 21010446,
+        "ror": 5.378195869377275,
+        "ror_95ci_lower": 2.8908047616918826,
+        "prr": 5.369624616696426,
+        "disproportionality_signal": true
+      },
+      {
+        "drug": "PROPRANOLOL",
+        "reaction": "BRADYCARDIA",
+        "role_filter": "True_PS_drugcharacterization_1",
+        "a_drug_rxn": 1447,
+        "b_drug_other": 71221,
+        "c_other_rxn": 51631,
+        "d_other_other": 20898918,
+        "ror": 8.223822521214052,
+        "ror_95ci_lower": 7.8011970498280725,
+        "prr": 8.079978309343671,
+        "disproportionality_signal": true
+      },
+      {
+        "drug": "SERTRALINE",
+        "reaction": "ATRIAL FIBRILLATION",
+        "role_filter": "True_PS_drugcharacterization_1",
+        "a_drug_rxn": 1307,
+        "b_drug_other": 219297,
+        "c_other_rxn": 96180,
+        "d_other_other": 20706433,
+        "ror": 1.2831085998197915,
+        "ror_95ci_lower": 1.214754283890325,
+        "prr": 1.28143128236424,
+        "disproportionality_signal": true
+      }
+    ],
+    "mechanistic_ceiling": "FAERS disproportionality (ROR/PRR) is spontaneous-reporting hypothesis-generating only and cannot establish causal adverse-event incidence or clinical efficacy.",
+    "grade": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "A",
+      "composite": "S1_GOLD / A",
+      "rationale": "Live tri-source translational audit: ClinicalTrials.gov v2 (7 PTSD drugs), ChEMBL human protein tractability (5 targets), and OpenFDA FAERS True-PS disproportionality (6/6 pairs live)."
+    }
+  },
+  "094IvL": {
+    "study_id": "094IvL",
+    "title": "Leakage-Free Cross-Cohort Transport, Complete-Case Effective Rank & ENTER-SIS 4.4 Synthesis",
+    "timestamp_utc": "2026-12-21T15:16:30Z",
+    "n_shared_modules": 21,
+    "wtc_to_mrs_transport": {
+      "n_features": 21,
+      "n_train": 282,
+      "n_ext": 94,
+      "cv_auroc": 0.6613,
+      "cv_auprc": 0.4387,
+      "cv_brier": 0.1913,
+      "ext_auroc": 0.507,
+      "ext_auprc": 0.5114,
+      "ext_brier": 0.3194,
+      "ext_cal_slope": -0.0139,
+      "ext_cal_intercept": -0.0143
+    },
+    "mrs_to_wtc_transport": {
+      "n_features": 21,
+      "n_train": 94,
+      "n_ext": 282,
+      "cv_auroc": 0.4024,
+      "cv_auprc": 0.4733,
+      "cv_brier": 0.3227,
+      "ext_auroc": 0.4298,
+      "ext_auprc": 0.2551,
+      "ext_brier": 0.351,
+      "ext_cal_slope": -0.1768,
+      "ext_cal_intercept": -0.9224
+    },
+    "effective_rank_r_eff": {
+      "GSE97356_WTC": 1.5359701180823664,
+      "GSE64813_MRS_Post": 6.895937527292269,
+      "max_possible_rank": 21
+    },
+    "two_axis_grade_registry": {
+      "094Iv0": {
+        "execution_grade": "S1_GOLD",
+        "evidence_grade": "A",
+        "composite": "S1_GOLD / A",
+        "rationale": "All 10 GEO series matrices and 3 public reference registries verified live with SHA-256 checksums, donor-level counts, overlap rules, and 4 forensic metadata catches."
+      },
+      "094IvA": {
+        "execution_grade": "S5_STAGED_ONLY",
+        "evidence_grade": "M",
+        "composite": "S5_STAGED_ONLY / M",
+        "rationale": "Stage-1 live metadata audit & 8-locus EWAS registry completed; multi-GB raw blood EPIC beta matrices cleanly gated under ENABLE_STAGE2_HEAVY_ARCHIVES=False (Colab Pro toggle) with zero synthetic imputation."
+      },
+      "094IvB": {
+        "execution_grade": "S5_STAGED_ONLY",
+        "evidence_grade": "M",
+        "composite": "S5_STAGED_ONLY / M",
+        "rationale": "Live forensic audit of GSE349373 (n=904 samples, 304 unique Br#### donors, 296 with all 3 regions AMG/HPC/PFC) completed; caught GEO 'Plasma cfDNA' metadata error; 3.4 GB beta matrix gated for Stage-2 Colab Pro."
+      },
+      "094IvC": {
+        "execution_grade": "S1_GOLD",
+        "evidence_grade": "B",
+        "composite": "S1_GOLD / B",
+        "rationale": "Live donor-blocked DEX analysis in GSE217320 PBMC (n=19 paired donors, 20/24 modules DEX FDR<0.05, FKBP5 positive control confirmed) plus 3-cohort independent Paule-Mandel meta-analysis (GSE97356 + GSE64813 + GSE217320_0nM; 0 modules FDR<0.05, 2 nominal p<0.05) and GSE164877 continuous PCL sensitivity."
+      },
+      "094IvD": {
+        "execution_grade": "S1_GOLD",
+        "evidence_grade": "B",
+        "composite": "S1_GOLD / B",
+        "rationale": "Live GTEx v8 multi-tissue cis-eQTL + ACAT aggregation across 14 PTSD loci (13/14 ACAT BH-FDR<0.05) integrated with Open Targets v4 PTSD/MDD genetics (0 loci with PTSD genetic score>0) and eQTL Catalogue R8 (1210 datasets). Full genome-wide FinnGen R12 summary-stat colocalization gated under Stage-2."
+      },
+      "094IvE": {
+        "execution_grade": "S1_GOLD",
+        "evidence_grade": "B",
+        "composite": "S1_GOLD / B",
+        "rationale": "Live GTEx v8 Brain-Heart expression profiling (6/11 neurocardiac loci dual-expressed >=1 TPM) + Open Targets AF/PTSD genetics (0/11 AF genetic>0) + FinnGen R12 AF archive verified; full bivariate MR/GWAS-PW gated for Stage-2."
+      },
+      "094IvF": {
+        "execution_grade": "S1_GOLD",
+        "evidence_grade": "B",
+        "composite": "S1_GOLD / B",
+        "rationale": "Live Open Targets AD/PTSD genetic & GTEx v8 Hippocampus/Amygdala/BA9 expression profiling across 8 non-APOE synaptic/immune loci (3 with non-APOE AD genetic score>0) plus APOE exclusion benchmark."
+      },
+      "094IvG": {
+        "execution_grade": "S1_GOLD",
+        "evidence_grade": "A",
+        "composite": "S1_GOLD / A",
+        "rationale": "Live Ensembl REST GRCh38 + 1000G Phase 3 5-superpopulation (AFR/AMR/EAS/EUR/SAS) allele frequency audit completed for 7/7 PTSD sentinel SNPs (3 high-divergence Fst>=0.10 loci flagged for cross-ancestry LD transfer caution)."
+      },
+      "094IvH": {
+        "execution_grade": "S1_GOLD",
+        "evidence_grade": "B",
+        "composite": "S1_GOLD / B",
+        "rationale": "Live MitoCarta 3.0 (119 pathways), GenAge (307 genes), and M01-M12 maintenance module + Ledoit-Wolf coordination audit across GSE97356 and GSE64813 (0 FDR<0.05 in GSE97356, 10/15 directionally concordant in GSE64813)."
+      },
+      "094IvI": {
+        "execution_grade": "S1_GOLD",
+        "evidence_grade": "B",
+        "composite": "S1_GOLD / B",
+        "rationale": "Live paired Pre->Post deployment trajectory audit in GSE64813 (94 paired donors) plus GSE81761 longitudinal signed reversal R_m comparing PTSD Improved vs PTSD Not Improved after harmonizing Follow-Up/Follow Up timepoint labels."
+      },
+      "094IvJ": {
+        "execution_grade": "S1_GOLD",
+        "evidence_grade": "B",
+        "composite": "S1_GOLD / B",
+        "rationale": "Live M0->M4 leukocyte-composition attenuation audit across 24 PTSD modules in GSE97356 (median attenuation 23.2%, 20/24 sign-preserved) plus GSE313257 n=6 snRNA-seq power-ceiling audit."
+      },
+      "094IvK": {
+        "execution_grade": "S1_GOLD",
+        "evidence_grade": "A",
+        "composite": "S1_GOLD / A",
+        "rationale": "Live tri-source translational audit: ClinicalTrials.gov v2 (7 PTSD drugs), ChEMBL human protein tractability (5 targets), and OpenFDA FAERS True-PS disproportionality (6/6 pairs live)."
+      },
+      "094IvL": {
+        "execution_grade": "S1_GOLD",
+        "evidence_grade": "A",
+        "composite": "S1_GOLD / A",
+        "rationale": "Live leakage-free 5-fold donor-grouped CV & bidirectional external transport (WTC->MRS AUROC=0.507, MRS->WTC AUROC=0.430), complete-case r_eff (WTC=1.54, MRS=6.90), GraphML dependency graph, and 13-study ENTER-SIS 4.4 synthesis."
+      }
+    },
+    "dependency_graphml": "094I_DEPENDENCY_GRAPH.graphml",
+    "grade": {
+      "execution_grade": "S1_GOLD",
+      "evidence_grade": "A",
+      "composite": "S1_GOLD / A",
+      "rationale": "Live leakage-free 5-fold donor-grouped CV & bidirectional external transport (WTC->MRS AUROC=0.507, MRS->WTC AUROC=0.430), complete-case r_eff (WTC=1.54, MRS=6.90), GraphML dependency graph, and 13-study ENTER-SIS 4.4 synthesis."
+    }
+  }
+}

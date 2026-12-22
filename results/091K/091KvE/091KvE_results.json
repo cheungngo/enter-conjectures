@@ -1,0 +1,71 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvE",
+  "title": "Sex, Estrous Cycle and Exposure-History Architecture",
+  "status": "COMPLETED_METADATA_AUDIT",
+  "timestamp_utc": "2026-12-21T17:38:19Z",
+  "summary": {
+    "gse281878_n_samples": 90,
+    "gse281878_sex_counts": {
+      "male": 46,
+      "female": 44
+    },
+    "gse303789_n_samples": 39,
+    "gse303789_female_only_confirmed": true,
+    "gse303789_estrous_counts": {
+      "diestrus": 20,
+      "proestrus": 19
+    },
+    "gse303789_population_counts": {
+      "D1_MSN": 20,
+      "D2_MSN": 19
+    },
+    "cgr_ion_anchors_registered": [
+      "SCN8A",
+      "SLC12A5",
+      "SLC12A2",
+      "CACNA1G"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "K09",
+      "study": "091KvE",
+      "final_classification": "bot_MISS",
+      "evidence_note": "GSE281878 90-sample factorial design audited live ({'male': 46, 'female': 44}); 22.9 GB H3K27ac bedGraph interaction test staged in Colab /tmp."
+    },
+    {
+      "claim_id": "K10",
+      "study": "091KvE",
+      "final_classification": "DESCRIPTIVE_ONLY",
+      "evidence_note": "GSE303789 female-only rat NAc estrous design confirmed (39 samples, {'diestrus': 20, 'proestrus': 19}); human luteal cohort marked bot_MISS."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvE",
+      "field": "GSE281878_bedGraphs",
+      "sentinel": "bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET]",
+      "reason": "GSE281878_RAW.tar (22.9 GB H3K27ac bedGraphs) staged in Colab /tmp; 90-sample factorial design audited live in-VM."
+    },
+    {
+      "study_id": "091KvE",
+      "field": "human_luteal",
+      "sentinel": "bot_MISS[HUMAN_LUTEAL_PHASE_EXPOSURE_COHORT]",
+      "reason": "Rodent estrous cycle (proestrus/diestrus in GSE303789) is not biologically equivalent to human luteal phase; no public human luteal psychedelic cohort exists."
+    }
+  ],
+  "provenance": {
+    "gse281878_soft_sha256": "fd8baa69a54152dccff23a16753875ea7de6b91e48f6d79be5f24366c06eb2f9",
+    "gse303789_soft_sha256": "9b816aea3d6c5fa64cab6e621828e4d00714361490b4e5a7da5ae01b93225ef6"
+  },
+  "outputs": [
+    "091KvE/091KvE_gse281878_factorial_audit.csv",
+    "091KvE/091KvE_gse303789_estrous_audit.csv",
+    "091KvE/091KvE_results.json"
+  ]
+}

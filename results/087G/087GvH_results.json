@@ -1,0 +1,169 @@
+{
+  "study": "087GvH",
+  "title": "Human Postmortem Donor-Level Bulk and Regional Validation (GSE13162 FTLD-U + GSE122063)",
+  "gse13162_summary": {
+    "n_raw_samples": 56,
+    "n_unique_donors_FTLD_U": 16,
+    "n_unique_donors_CTRL": 11,
+    "regions": {
+      "Frontal": {
+        "n_FTLD_U": 16,
+        "n_CTRL": 8,
+        "top_up_modules": {
+          "M34": 5.678,
+          "M38": 3.869,
+          "M33": 2.37
+        },
+        "top_down_modules": {
+          "M32": -5.459,
+          "M24": -5.151,
+          "M23": -5.112
+        }
+      },
+      "Cerebellum": {
+        "n_FTLD_U": 10,
+        "n_CTRL": 6,
+        "top_up_modules": {
+          "M39": 10.119,
+          "M13": 9.52,
+          "M18": 6.156
+        },
+        "top_down_modules": {
+          "M33": -3.597,
+          "M37": -3.12,
+          "M38": -1.82
+        }
+      }
+    },
+    "inter_region_module_concordance": {
+      "Cerebellum_vs_Frontal": {
+        "spearman_r": -0.3015,
+        "pvalue": 0.05231912107168117
+      }
+    }
+  },
+  "focus_12_genes": [
+    {
+      "gene": "RIPK1",
+      "FTLD_U_t": 0.685,
+      "FTLD_U_p": 0.5034779959554556,
+      "AD_t": 2.643,
+      "AD_p": 0.01526992977622606,
+      "VaD_t": 1.413,
+      "VaD_p": 0.17910955289614683,
+      "ad_vs_ftld_direction": "CONCORDANT"
+    },
+    {
+      "gene": "VASH1",
+      "FTLD_U_t": 3.605,
+      "FTLD_U_p": 0.0013677253662488966,
+      "AD_t": 2.524,
+      "AD_p": 0.024714267773597597,
+      "VaD_t": 0.476,
+      "VaD_p": 0.6475065658820276,
+      "ad_vs_ftld_direction": "CONCORDANT"
+    },
+    {
+      "gene": "TBK1",
+      "FTLD_U_t": -1.266,
+      "FTLD_U_p": 0.2202523722478515,
+      "AD_t": -0.963,
+      "AD_p": 0.3476356700130738,
+      "VaD_t": 0.442,
+      "VaD_p": 0.6650963888373291,
+      "ad_vs_ftld_direction": "CONCORDANT"
+    },
+    {
+      "gene": "RANGRF",
+      "FTLD_U_t": 0.818,
+      "FTLD_U_p": 0.42594090340978075,
+      "AD_t": 0.546,
+      "AD_p": 0.5945821691911279,
+      "VaD_t": 0.168,
+      "VaD_p": 0.8685025665256904,
+      "ad_vs_ftld_direction": "CONCORDANT"
+    },
+    {
+      "gene": "YPEL3",
+      "FTLD_U_t": null,
+      "FTLD_U_p": null,
+      "AD_t": -1.604,
+      "AD_p": 0.12382899426314947,
+      "VaD_t": 0.789,
+      "VaD_p": 0.44079288973029274,
+      "ad_vs_ftld_direction": "UNASSAYED"
+    },
+    {
+      "gene": "NDUFS2",
+      "FTLD_U_t": -0.705,
+      "FTLD_U_p": 0.4887619663256283,
+      "AD_t": -2.487,
+      "AD_p": 0.021371026655533806,
+      "VaD_t": -1.897,
+      "VaD_p": 0.08031685232863944,
+      "ad_vs_ftld_direction": "CONCORDANT"
+    },
+    {
+      "gene": "UGT8",
+      "FTLD_U_t": 4.79,
+      "FTLD_U_p": 6.505086162353396e-05,
+      "AD_t": 2.996,
+      "AD_p": 0.00695151672327857,
+      "VaD_t": -0.225,
+      "VaD_p": 0.8248090545832699,
+      "ad_vs_ftld_direction": "CONCORDANT"
+    },
+    {
+      "gene": "ADGRB3",
+      "FTLD_U_t": -1.733,
+      "FTLD_U_p": 0.09749249022114923,
+      "AD_t": null,
+      "AD_p": null,
+      "VaD_t": null,
+      "VaD_p": null,
+      "ad_vs_ftld_direction": "UNASSAYED"
+    },
+    {
+      "gene": "MAPK3",
+      "FTLD_U_t": -0.978,
+      "FTLD_U_p": 0.34222302485479683,
+      "AD_t": -1.906,
+      "AD_p": 0.07514573981341363,
+      "VaD_t": -0.409,
+      "VaD_p": 0.6875272901034681,
+      "ad_vs_ftld_direction": "CONCORDANT"
+    },
+    {
+      "gene": "CD40",
+      "FTLD_U_t": 0.277,
+      "FTLD_U_p": 0.7858664440153796,
+      "AD_t": 1.024,
+      "AD_p": 0.31816249448499506,
+      "VaD_t": 0.753,
+      "VaD_p": 0.4708160037729502,
+      "ad_vs_ftld_direction": "CONCORDANT"
+    },
+    {
+      "gene": "SLC1A2",
+      "FTLD_U_t": 0.539,
+      "FTLD_U_p": 0.5958539722407592,
+      "AD_t": -1.233,
+      "AD_p": 0.23203524595121056,
+      "VaD_t": -2.403,
+      "VaD_p": 0.029308723229406076,
+      "ad_vs_ftld_direction": "OPPOSING"
+    },
+    {
+      "gene": "SLC12A5",
+      "FTLD_U_t": -2.628,
+      "FTLD_U_p": 0.015012853886305924,
+      "AD_t": -2.133,
+      "AD_p": 0.05064366275709437,
+      "VaD_t": -0.705,
+      "VaD_p": 0.49150627757305054,
+      "ad_vs_ftld_direction": "CONCORDANT"
+    }
+  ],
+  "snrna_spatial_note": "bot_MISS[STAGE2_HEAVY_ARCHIVE_GATED: GSE157827, GSE160936, GSE219281, GSE153960, GSE174332, GSE220442 snRNA/spatial TARs gated to Colab Stage 2]",
+  "status": "PASS"
+}

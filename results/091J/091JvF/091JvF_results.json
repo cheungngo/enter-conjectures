@@ -1,0 +1,183 @@
+{
+  "study_id": "091JvF",
+  "title": "Glucocorticoid, Synaptic and Amyloid-Associated Stress Separation",
+  "suite": "091J",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "status": "EXECUTED_LIVE",
+  "executed_utc": "2026-12-21T16:13:13Z",
+  "enter_genomics_methods": [
+    "enter_core.adjust_pvalues",
+    "frozen_24module_stress_separation"
+  ],
+  "mechanistic_ceiling": "Opposing transcriptional directions between LSD and amyloid-beta do not independently demonstrate neuroprotection, disease modification, or reversal of ageing.",
+  "inputs": [
+    {
+      "accession": "GSE284065",
+      "regions": 5
+    },
+    {
+      "accession": "GSE326966",
+      "groups": [
+        "Ct",
+        "LSD 10uM",
+        "Abeta 100nM",
+        "Abeta 500nM",
+        "Abeta 1uM",
+        "Abeta 100nM + LSD",
+        "Abeta 500nM + LSD",
+        "Abeta 1uM + LSD"
+      ]
+    }
+  ],
+  "outputs": [
+    "results/091J/091JvF/091JvF_results.json",
+    "results/091J/091JvF/091JvF_F1_5region_glucocorticoid_vs_plasticity.csv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "F1_five_region_rat_psilocybin": {
+      "accession": "GSE284065",
+      "n_animals_reported": 24,
+      "n_regions": 5,
+      "repeated_animal_dependence_warning": "5 brain regions sampled from 24 male Wistar rats; not 120 independent animals.",
+      "n_regions_X02_glucocorticoid_fdr05": 2,
+      "regions": [
+        {
+          "region": "mPFC",
+          "n_genes": 9163,
+          "n_fdr05": 4,
+          "X02_glucocorticoid_z": 3.389561490373924,
+          "X02_glucocorticoid_q": 0.35440621540277045,
+          "X01_IEG_z": 2.011284816316517,
+          "X03_OXPHOS_z": 0.3807876185774688,
+          "FamilyA_plasticity_mean_z": -0.4372659899480211,
+          "Fkbp5_log2FC": 0.443420518,
+          "Sgk1_log2FC": 1.234038465,
+          "Tsc22d3_log2FC": 0.610301575
+        },
+        {
+          "region": "Cingulate",
+          "n_genes": 11505,
+          "n_fdr05": 4,
+          "X02_glucocorticoid_z": 4.211551623271781,
+          "X02_glucocorticoid_q": 0.01272091074821144,
+          "X01_IEG_z": 1.0848462176269769,
+          "X03_OXPHOS_z": -0.8895087566792508,
+          "FamilyA_plasticity_mean_z": 0.24977292168215084,
+          "Fkbp5_log2FC": 0.378257003,
+          "Sgk1_log2FC": 1.510898127,
+          "Tsc22d3_log2FC": 0.752186957
+        },
+        {
+          "region": "Hippocampus",
+          "n_genes": 11078,
+          "n_fdr05": 16,
+          "X02_glucocorticoid_z": 9.49857581550871,
+          "X02_glucocorticoid_q": 0.11370779690695218,
+          "X01_IEG_z": -1.480025628897955,
+          "X03_OXPHOS_z": 0.004993147438705462,
+          "FamilyA_plasticity_mean_z": -0.19403229087061316,
+          "Fkbp5_log2FC": 0.137017865,
+          "Sgk1_log2FC": 1.573961837,
+          "Tsc22d3_log2FC": 0.35907069
+        },
+        {
+          "region": "Amygdala",
+          "n_genes": 9816,
+          "n_fdr05": 4,
+          "X02_glucocorticoid_z": 2.849453885756536,
+          "X02_glucocorticoid_q": 0.9061746546666021,
+          "X01_IEG_z": -3.347462683418294,
+          "X03_OXPHOS_z": 0.3815600622894102,
+          "FamilyA_plasticity_mean_z": -0.5055833470084062,
+          "Fkbp5_log2FC": 0.106808046,
+          "Sgk1_log2FC": 1.343662461,
+          "Tsc22d3_log2FC": 0.764102923
+        },
+        {
+          "region": "Striatum",
+          "n_genes": 9484,
+          "n_fdr05": 8,
+          "X02_glucocorticoid_z": -5.8707287568597275,
+          "X02_glucocorticoid_q": 0.006608104844460689,
+          "X01_IEG_z": -3.236995147686501,
+          "X03_OXPHOS_z": -1.0068771243406223,
+          "FamilyA_plasticity_mean_z": -1.1809627366209723,
+          "Fkbp5_log2FC": -0.279305504,
+          "Sgk1_log2FC": -1.686291405,
+          "Tsc22d3_log2FC": -0.394605713
+        }
+      ]
+    },
+    "F2_lsd_amyloid_factorial": {
+      "accession": "GSE326966",
+      "available_groups": {
+        "Ct": 3,
+        "LSD 10uM": 3,
+        "Abeta 100nM": 3,
+        "Abeta 500nM": 3,
+        "Abeta 1uM": 3,
+        "Abeta 100nM + LSD": 3,
+        "Abeta 500nM + LSD": 3,
+        "Abeta 1uM + LSD": 3
+      },
+      "contrasts": {
+        "LSD_10uM_vs_Ct": {
+          "n_treat": 3,
+          "n_ctrl": 3,
+          "P01_LTP_z": -5.063665491519628,
+          "X03_OXPHOS_z": -1.0966348579102667,
+          "X02_GC_z": -1.068196273874263
+        },
+        "Abeta 100nM_vs_Ct": {
+          "n_treat": 3,
+          "n_ctrl": 3,
+          "P01_LTP_z": -8.65382626243591,
+          "X03_OXPHOS_z": -1.8333681775367587,
+          "X02_GC_z": 0.02664365863874604,
+          "spearman_vs_basal_LSD": 0.6950277032758393,
+          "p_vs_basal_LSD": 0.0
+        },
+        "Abeta 1uM_vs_Ct": {
+          "n_treat": 3,
+          "n_ctrl": 3,
+          "P01_LTP_z": -8.751936306326407,
+          "X03_OXPHOS_z": -2.378133846675736,
+          "X02_GC_z": 0.3800312327133924,
+          "spearman_vs_basal_LSD": 0.6540103764397375,
+          "p_vs_basal_LSD": 0.0
+        },
+        "Abeta 500nM_vs_Ct": {
+          "n_treat": 3,
+          "n_ctrl": 3,
+          "P01_LTP_z": -9.654904861912318,
+          "X03_OXPHOS_z": -0.7638335266279246,
+          "X02_GC_z": -0.11935982782232589,
+          "spearman_vs_basal_LSD": 0.6815241499449475,
+          "p_vs_basal_LSD": 0.0
+        }
+      },
+      "abeta_vs_lsd_correlations": [
+        {
+          "contrast": "Abeta 100nM",
+          "spearman_rho": 0.6950277032758393,
+          "p_value": 0.0
+        },
+        {
+          "contrast": "Abeta 1uM",
+          "spearman_rho": 0.6540103764397375,
+          "p_value": 0.0
+        },
+        {
+          "contrast": "Abeta 500nM",
+          "spearman_rho": 0.6815241499449475,
+          "p_value": 0.0
+        }
+      ]
+    },
+    "claim_H11_status": "SUPPORTED_SINGLE_COHORT",
+    "claim_H12_status": "SUPPORTED_CONTEXT_SPECIFIC"
+  }
+}

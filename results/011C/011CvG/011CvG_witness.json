@@ -1,0 +1,48 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011C",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011CvG",
+  "title": "ASD Cortical 450K DNA Methylation DMP & VMP Audit (GSE53162)",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-21T15:59:08.890081+00:00",
+  "python_version": "3.11.2",
+  "governance_flags": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "MANDATORY_LOGIN_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "PRIMARY_FDR": 0.05,
+    "BOOTSTRAP_ITERATIONS": 2000,
+    "PERMUTATION_ITERATIONS": 10000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false,
+    "SHA256_MANIFEST": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE53162_450K_Cortex",
+    "GPL13534"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_core.adjust_pvalues"
+  ],
+  "metrics": {
+    "n_modules_tested": 24,
+    "n_fdr05_dmp": 1,
+    "n_fdr05_vmp": 0,
+    "n_nominal_p05_dmp": 4,
+    "n_nominal_p05_vmp": 2
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011CvG/011CvG_gse53162_dnam_dmp_vmp.csv"
+  ]
+}

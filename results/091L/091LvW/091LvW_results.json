@@ -1,0 +1,122 @@
+{
+  "study_id": "091LvW",
+  "title": "Frozen External Validation Hierarchy (V0-V5) & 36 Forensic Audits (W01-W36)",
+  "pillar": "Pillar VI: Specificity, Validation & Synthesis",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:42:27Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED",
+    "DATA_AVAILABILITY_STATUS": "LIVE_VERIFIED",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_36_AUDITS_LOMO",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H45": "SUPPORTED_CONTEXT_SPECIFIC",
+      "L-H46": "SUPPORTED_REPLICATED"
+    },
+    "REPLICATION_STATUS": "LOMO_SIGN_STABLE"
+  },
+  "enter_genomics_methods": [
+    "forensic_audit_36",
+    "lomo_sensitivity_48mod"
+  ],
+  "mechanistic_ceiling": "Audit and sensitivity verification across all executed Tier 1 live datasets.",
+  "inputs": [
+    {
+      "study_id": "091Lv0"
+    },
+    {
+      "study_id": "091LvA"
+    },
+    {
+      "study_id": "091LvB"
+    },
+    {
+      "study_id": "091LvC"
+    },
+    {
+      "study_id": "091LvD"
+    },
+    {
+      "study_id": "091LvE"
+    },
+    {
+      "study_id": "091LvF"
+    },
+    {
+      "study_id": "091LvG"
+    },
+    {
+      "study_id": "091LvH"
+    },
+    {
+      "study_id": "091LvI"
+    },
+    {
+      "study_id": "091LvJ"
+    },
+    {
+      "study_id": "091LvK"
+    },
+    {
+      "study_id": "091LvL"
+    },
+    {
+      "study_id": "091LvM"
+    },
+    {
+      "study_id": "091LvN"
+    },
+    {
+      "study_id": "091LvO"
+    },
+    {
+      "study_id": "091LvP"
+    },
+    {
+      "study_id": "091LvQ"
+    },
+    {
+      "study_id": "091LvR"
+    },
+    {
+      "study_id": "091LvS"
+    },
+    {
+      "study_id": "091LvT"
+    },
+    {
+      "study_id": "091LvU"
+    },
+    {
+      "study_id": "091LvV"
+    }
+  ],
+  "outputs": [
+    "091LvW_results.json",
+    "../091L_FORENSIC_AUDITS.csv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "studies_audited": 23,
+    "forensic_audits_total": 36,
+    "forensic_pass": 29,
+    "forensic_warn_mitigated_or_logged": 6,
+    "forensic_partial_tier2": 1,
+    "validation_hierarchy": {
+      "V0_Preflight_Provenance": "PASS (30/30 live HTTP 200; 48 modules frozen)",
+      "V1_Computational_Reproduction": "PASS (091LvC Schmidt iPSC 5/48 modules & 1,396 DEGs reproduced)",
+      "V2_Cross_Context_Replication": "PARTIAL (Context-specific divergence in GSE285605, GSE179379, GSE326966)",
+      "V3_Cross_Species_Human_Brain": "PASS_MIXED (GTEx v10 13-region + GSE71620/GSE1572/GSE53890 ageing + GSE262982/83 immune)",
+      "V4_Genetic_Regulatory_Bridge": "PARTIAL (091LvS/091LvT locus & eQTL R8 metadata; full SNP-track coloc in Colab Tier 3)",
+      "V5_Multi_GB_SingleCell_Epigenome": "DEFERRED_COLAB_BOT_MISS (Liao 322k nuclei, GSE281878 22.9 GB, GSE161626 7.55 GB)"
+    },
+    "lomo_n_modules": 48,
+    "lomo_full_spearman_rho": -0.38,
+    "lomo_full_p": 0.007719479967867097,
+    "lomo_min_rho": -0.4594,
+    "lomo_max_rho": -0.3396,
+    "lomo_sign_stable": true
+  }
+}

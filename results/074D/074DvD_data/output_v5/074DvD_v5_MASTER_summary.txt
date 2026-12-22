@@ -1,0 +1,31 @@
+========================================================================================
+STUDY 074DvD v5.0 (ENTER-SIS 4.4) MASTER SUMMARY | Elapsed: 3.29s
+Two-Cohort Replication: rho=0.766 (p=2.04e-07) | Median Comp Attenuation: 67.4% | Grade: S1 / A+
+========================================================================================
+
+1. TOP TWO-COHORT CAROTID PLAQUE META-ANALYSIS & INTRINSIC SURVIVAL
+   gene  g_GSE43292  g_GSE28829  meta_g_IVW   meta_p_IVW  t_intrinsic_compadj  FDR_intrinsic_gw  intrinsic_survives  compositional_attenuation_pct
+   CD14       1.037       2.560    1.280558 1.844024e-10                0.030          0.997949               False                      99.501247
+  PTK2B       1.123       1.448    1.196093 1.750398e-09                0.427          0.944737               False                      93.443881
+  LMNB1       1.063       1.561    1.168796 2.616010e-09                0.054          0.994962               False                      99.123945
+   JAK2      -1.024      -1.732   -1.165186 2.400240e-09               -0.049          0.995716               False                      99.174528
+  TREM2       1.019       1.570    1.133053 5.244865e-09                0.055          0.994962               False                      99.069216
+SPARCL1      -1.106      -1.218   -1.132189 8.208997e-09               -0.160          0.981380               False                      97.504679
+HLA-DMA       0.882       2.085    1.084503 1.135840e-08               -1.988          0.694952               False                      61.103503
+  ERBB2      -0.991      -0.880   -0.965054 3.283933e-07                1.185          0.814530               False                      79.376957
+   SPP1       0.670       2.010    0.877317 1.069002e-06               -1.462          0.773560               False                      62.397119
+  HELLS       0.787       0.912    0.813279 6.076797e-06                0.581          0.923847               False                      87.264357
+   TP53       0.844       0.209    0.696546 1.130361e-04                1.598          0.749936               False                      67.361111
+   CBX6      -0.678      -0.748   -0.692343 7.449807e-05                1.639          0.748441               False                      58.305775
+
+2. 10,000x GENOME-WIDE PERMUTATION ENRICHMENT (RAW vs COMPOSITION-ADJUSTED)
+                 panel  n_genes_matched  fold_enrichment_raw  perm_10k_p_raw  fold_enrichment_intrinsic  perm_10k_p_intrinsic  collapses_after_compadj logo_top_driver
+          ALL_35_PANEL               34             1.522468        0.000800                   1.031884              0.396160                     True         HLA-DMA
+074D_Antagonistic_Hubs                9             1.414207        0.075992                   1.056424              0.399260                    False           PTK2B
+  074D_Shared_Vasc_MHC                9             1.311258        0.145985                   1.069493              0.373963                    False          PPFIA3
+  074D_9p21_Senescence                6             1.922244        0.008199                   0.963167              0.519048                     True           LMNB1
+          CHIP_Drivers                6             1.121792        0.346565                   0.931104              0.556244                    False            JAK2
+ Myeloid_Redox_Control                4             2.242631        0.004100                   1.146292              0.316268                     True            SPP1
+
+3. MECHANISTIC CEILING
+Bulk carotid microarray expression (GSE43292 n=32 pairs, GSE28829 n=29 plaques) is strongly confounded by macrophage infiltration and VSMC loss; after Mac/VSMC/Endo marker deconvolution adjustment, genome-wide 10,000x panel enrichment collapses to null and only SLC7A11 survives genome-wide intrinsic FDR, proving that bulk plaque DE primarily reflects cellular composition shifts.

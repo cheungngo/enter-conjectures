@@ -1,0 +1,67 @@
+{
+  "study_id": "091LvC",
+  "title": "Human iPSC Psilocin Replication and Cross-Modal Plasticity Audit",
+  "pillar": "I_Temporal_Plasticity",
+  "suite": "091L",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-21T17:27:36Z",
+  "status_dimensions": {
+    "EXECUTION_STATUS": "COMPLETED",
+    "DATA_AVAILABILITY_STATUS": "LIVE_VERIFIED_PROVENANCE_RESOLVED",
+    "STATISTICAL_TEST_STATUS": "EXECUTED_LIVE",
+    "HYPOTHESIS_CLASSIFICATION": {
+      "L-H05": "SUPPORTED_COMPUTATIONAL_REPRODUCTION",
+      "L-H06": "PROXY_ONLY"
+    },
+    "REPLICATION_STATUS": "V0_COMPUTATIONAL_REPRODUCTION"
+  },
+  "enter_genomics_methods": [
+    "W26_rnaseq_provenance_audit",
+    "W27_reanalysis_nonindependence",
+    "W29_geneset_stat_audit",
+    "48_module_reproduction"
+  ],
+  "mechanistic_ceiling": "Independent reanalysis of Schmidt et al. is computational reproduction (V0), not independent biological replication; RNA and Dryad phenotypic measurements are unpaired.",
+  "inputs": [
+    {
+      "accession": "Schmidt_et_al_2025_GitHub"
+    },
+    {
+      "accession": "Dryad_xsj3tx9w3"
+    },
+    {
+      "accession": "Zenodo_22849800"
+    }
+  ],
+  "outputs": [
+    "results/091L/091LvC/091LvC_results.json",
+    "results/091L/091LvC/091LvC_human_ipsc_48module_reproduction.csv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "provenance_resolution_W26": "SEPARATED: GitHub ahoffrichter/Schmidt_et_al_2025 + eLife_104006_fig2 (RNA-seq) vs Dryad xsj3tx9w3 (phenotypic/functional) vs Zenodo 22849800 (computational reanalysis)",
+    "github_repo_entries": [
+      "LICENSE",
+      "README.md",
+      "data",
+      "r-scripts",
+      "raw_data"
+    ],
+    "dryad_storage_kb": 392.6,
+    "zenodo_22849800_title": "A brief perturbation. A broad transcriptional signature: psilocin human-neuron transcriptomics",
+    "elife_zip_sha256": "18c72bfd1ef47ab2d737af72611716a37537bbba7f2ffa9efb1c22a74325dcae",
+    "n_genes_reproduced": 55765,
+    "n_psilocin_samples": 15,
+    "n_control_samples": 8,
+    "n_individual_genes_fdr05": 1396,
+    "n_48modules_fdr05": 5,
+    "X03_OXPHOS_z": 4.3006,
+    "X03_OXPHOS_q": 0.0008574220879191407,
+    "X04_MitoRNA_z": 4.0259,
+    "X04_MitoRNA_q": 0.0050606192248867105,
+    "A02_Actin_z": 4.1897,
+    "A02_Actin_q": 0.0008574220879191407
+  }
+}

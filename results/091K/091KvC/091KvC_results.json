@@ -1,0 +1,60 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvC",
+  "title": "Ketamine, Esketamine, HNK and Fluoxetine Comparator Atlas",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:38:17Z",
+  "summary": {
+    "gse194289_flx_pfc_genes": 0,
+    "gse194289_total_samples": 212,
+    "gse233226_hnk_apvt_genes": 18956,
+    "gse179379_lsd_mpfc_genes": 31037,
+    "gse330695_esketamine_samples": 15,
+    "lsd_vs_fluoxetine_rat_pfc": {
+      "rho": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "p_perm": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "n": 0
+    },
+    "lsd_vs_hnk_apvt": {
+      "rho": 0.09420849420849423,
+      "p_asym": 0.5847083834433182,
+      "p_perm": 0.5774225774225774,
+      "n": 36
+    },
+    "091J_H06_status": "PARTIALLY_RESOLVED"
+  },
+  "claims": [
+    {
+      "claim_id": "K05",
+      "study": "091KvC",
+      "final_classification": "DIRECTIONAL_CONFLICT",
+      "evidence_note": "Rat PFC chronic LSD vs 27-region rat PFC fluoxetine (0 genes): rho=bot_MISS[INSUFFICIENT_OVERLAP], p=bot_MISS[INSUFFICIENT_OVERLAP]; HNK aPVT rho=0.09420849420849423."
+    },
+    {
+      "claim_id": "K06",
+      "study": "091KvC",
+      "final_classification": "bot_MISS",
+      "evidence_note": "Matched rat frontal/PFC regions compared directly (GSE179379 vs GSE194289); parent ketamine vs (2S,6S)-HNK separated."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study_id": "091KvC",
+      "field": "GSE191016_737MB_scRNA",
+      "sentinel": "bot_MISS[ARCHIVE_EXCEEDS_VM_BUDGET]",
+      "reason": "GSE191016_RAW.tar (737 MB single-cell ketamine) staged in Colab /tmp."
+    }
+  ],
+  "provenance": {
+    "flx_sha256": "619de7172a0f2cd484bd039dc9112b58c12fdaacbe229418ec0eb1f3b5a26979",
+    "hnk_sha256": "7e345a42ae46fbe7c589e5f7c9eb27e74a0b640a71ac2d85c60dfe1107236a9d"
+  },
+  "outputs": [
+    "091KvC/091KvC_antidepressant_comparator_matrix.csv",
+    "091KvC/091KvC_results.json"
+  ]
+}

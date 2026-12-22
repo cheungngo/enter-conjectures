@@ -1,0 +1,52 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "programme": "EC-2026",
+  "suite": "104D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "104DvU",
+  "title": "SRL and Calcium Handling in Fatigue vs Muscle Ageing and Inactivity",
+  "status": "COMPLETE",
+  "timestamp_utc": "2026-12-21T17:20:12Z",
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "DIRECT_COMPOUND_QUARANTINE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "NEGATIVE_CONTROL_REQUIRED": true,
+    "EXTERNAL_REPLICATION_TRACKING": true,
+    "STRICT_RFC8259_JSON": true,
+    "DUAL_MODE_PYTEST": true
+  },
+  "datasets_used": [
+    "GSE245661",
+    "GSE242202",
+    "NCBI_Gene_Info"
+  ],
+  "primary_metric": {
+    "SRL_ENSG00000185739_verified": true,
+    "GSE245661_SRL_MECFS_g": 0.5502807898805795,
+    "GSE245661_SRL_MECFS_p": 0.17067264153491993,
+    "GSE245661_SRL_beta_adj_fiber": 0.1080775941156666,
+    "GSE245661_SRL_p_adj_fiber": 0.299520604204978,
+    "GSE242202_SRL_age_rho": 0.04519793186875288,
+    "GSE242202_SRL_age_p": 0.7339186098453714,
+    "GSE242202_SRL_patient_g": -0.4619429560844029,
+    "GSE242202_SRL_patient_p": 0.07381829922362103
+  },
+  "bot_miss": [
+    "bot_MISS[RAW_JUNCTION_COUNTS_UNAVAILABLE]"
+  ],
+  "notes": "SRL -> ENSG00000185739 verified. Gene-level counts cannot establish long-exon splicing ratio (typed bot_MISS[RAW_JUNCTION_COUNTS_UNAVAILABLE])."
+}

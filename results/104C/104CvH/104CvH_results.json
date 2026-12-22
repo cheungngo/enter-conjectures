@@ -1,0 +1,179 @@
+{
+  "schema": "ENTER-SIS-4.4/STUDY-RESULT/2.0",
+  "study_id": "104CvH",
+  "title": "Spatial DLPFC Laminar & Neurovascular-Unit (NVU) Architecture Audit",
+  "track": "Track III \u2014 Single-Nucleus, Spatial & Glial",
+  "timestamp_utc": "2026-12-21T17:13:24.723491+00:00",
+  "status": "COMPLETED_EMPIRICAL",
+  "method_grade": "M2",
+  "evidence_grade": "C",
+  "governance": {
+    "programme": "EC-2026",
+    "suite": "104C",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS-4.4",
+    "enter_genomics_loaded": true,
+    "enter_genomics_version": "0.10.0",
+    "PUBLIC_DATA_ONLY": true,
+    "ANONYMOUS_DOWNLOAD_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COMPARTMENT_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "SPECIES_QUARANTINE": true,
+    "PROXY_COMPOUND_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true
+  },
+  "enter_genomics_algorithms_used": [
+    "gtex_v10_regional_tau_audit"
+  ],
+  "datasets": [
+    {
+      "title": "Schizophrenia-linked gene expression changes across cortical layers and cellular microenvironments in human prefrontal cortex [Visium]",
+      "platform": "GPL24676",
+      "gse": "GSE307403",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE307nnn/GSE307403/matrix/GSE307403_series_matrix.txt.gz",
+      "sha256": "d21fe69bafa4bf792d1e4c3b34db063ffb2816ccc7b344d927fbd679a2aaa428",
+      "n_samples": 63,
+      "n_genes_mapped": 0
+    },
+    {
+      "title": "Schizophrenia-linked gene expression changes across cortical layers and cellular microenvironments in human prefrontal cortex [Xenium]",
+      "platform": "GPL33762",
+      "gse": "GSE307404",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE307nnn/GSE307404/matrix/GSE307404_series_matrix.txt.gz",
+      "sha256": "4e6581172073b4f95f5dbbfe8b77ee73302af8b334cf6eaef04b313329526d77",
+      "n_samples": 24,
+      "n_genes_mapped": 0
+    }
+  ],
+  "primary_results": {
+    "GSE307403_Visium_metadata_samples": 63,
+    "GSE307404_Xenium_metadata_samples": 24,
+    "control_only_atlas_rule": "SCZ vs control separated in GSE307403",
+    "gtex_v10_cortical_nvu_cgr_reference": {
+      "CD40": {
+        "BA9_TPM": 2.62526,
+        "Whole_Blood_TPM": null,
+        "Brain_Median_TPM": 3.68798,
+        "Brain_Max_Region": "Brain_Cerebellar_Hemisphere",
+        "Brain_Max_TPM": 11.5818
+      },
+      "MAPK3": {
+        "BA9_TPM": 120.077,
+        "Whole_Blood_TPM": null,
+        "Brain_Median_TPM": 75.5069,
+        "Brain_Max_Region": "Brain_Cortex",
+        "Brain_Max_TPM": 125.148
+      },
+      "SLC1A2": {
+        "BA9_TPM": 246.098,
+        "Whole_Blood_TPM": null,
+        "Brain_Median_TPM": 230.748,
+        "Brain_Max_Region": "Brain_Caudate_basal_ganglia",
+        "Brain_Max_TPM": 323.107
+      },
+      "SLC38A3": {
+        "BA9_TPM": 15.0733,
+        "Whole_Blood_TPM": null,
+        "Brain_Median_TPM": 14.3307,
+        "Brain_Max_Region": "Brain_Spinal_cord_cervical_c-1",
+        "Brain_Max_TPM": 27.3187
+      },
+      "BDNF": {
+        "BA9_TPM": 1.9143,
+        "Whole_Blood_TPM": null,
+        "Brain_Median_TPM": 1.05004,
+        "Brain_Max_Region": "Brain_Cerebellar_Hemisphere",
+        "Brain_Max_TPM": 5.75242
+      },
+      "NTRK2": {
+        "BA9_TPM": 59.7591,
+        "Whole_Blood_TPM": null,
+        "Brain_Median_TPM": 47.6985,
+        "Brain_Max_Region": "Brain_Anterior_cingulate_cortex_BA24",
+        "Brain_Max_TPM": 64.3493
+      },
+      "SLC12A5": {
+        "BA9_TPM": 97.1624,
+        "Whole_Blood_TPM": null,
+        "Brain_Median_TPM": 39.557,
+        "Brain_Max_Region": "Brain_Cerebellum",
+        "Brain_Max_TPM": 206.591
+      },
+      "SLC17A7": {
+        "BA9_TPM": 569.54,
+        "Whole_Blood_TPM": null,
+        "Brain_Median_TPM": 267.653,
+        "Brain_Max_Region": "Brain_Frontal_Cortex_BA9",
+        "Brain_Max_TPM": 569.54
+      },
+      "CLDN5": {
+        "BA9_TPM": 41.4195,
+        "Whole_Blood_TPM": null,
+        "Brain_Median_TPM": 45.4651,
+        "Brain_Max_Region": "Brain_Spinal_cord_cervical_c-1",
+        "Brain_Max_TPM": 69.0117
+      },
+      "TJP1": {
+        "BA9_TPM": 20.1084,
+        "Whole_Blood_TPM": null,
+        "Brain_Median_TPM": 22.2247,
+        "Brain_Max_Region": "Brain_Spinal_cord_cervical_c-1",
+        "Brain_Max_TPM": 39.8388
+      },
+      "PDGFRB": {
+        "BA9_TPM": 17.5821,
+        "Whole_Blood_TPM": null,
+        "Brain_Median_TPM": 15.93,
+        "Brain_Max_Region": "Brain_Cortex",
+        "Brain_Max_TPM": 24.4192
+      },
+      "AQP4": {
+        "BA9_TPM": 123.259,
+        "Whole_Blood_TPM": null,
+        "Brain_Median_TPM": 123.259,
+        "Brain_Max_Region": "Brain_Caudate_basal_ganglia",
+        "Brain_Max_TPM": 237.065
+      },
+      "NAMPT": {
+        "BA9_TPM": 7.44834,
+        "Whole_Blood_TPM": null,
+        "Brain_Median_TPM": 6.83398,
+        "Brain_Max_Region": "Brain_Spinal_cord_cervical_c-1",
+        "Brain_Max_TPM": 14.1017
+      },
+      "GPX4": {
+        "BA9_TPM": 285.632,
+        "Whole_Blood_TPM": null,
+        "Brain_Median_TPM": 229.976,
+        "Brain_Max_Region": "Brain_Nucleus_accumbens_basal_ganglia",
+        "Brain_Max_TPM": 293.466
+      },
+      "SOD2": {
+        "BA9_TPM": 32.7952,
+        "Whole_Blood_TPM": null,
+        "Brain_Median_TPM": 23.8075,
+        "Brain_Max_Region": "Brain_Frontal_Cortex_BA9",
+        "Brain_Max_TPM": 32.7952
+      },
+      "MYRF": {
+        "BA9_TPM": 20.6242,
+        "Whole_Blood_TPM": null,
+        "Brain_Median_TPM": 31.3484,
+        "Brain_Max_Region": "Brain_Spinal_cord_cervical_c-1",
+        "Brain_Max_TPM": 226.535
+      }
+    }
+  },
+  "secondary_results": {},
+  "limitations": [
+    "Anatomical localization does not establish Maca target engagement in human cortex; raw Visium/Xenium spot matrices deferred under VM disk cap."
+  ],
+  "bot_miss_sentinels": [
+    "bot_MISS[ARCHIVE_NOT_DOWNLOADED]"
+  ]
+}

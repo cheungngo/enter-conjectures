@@ -1,0 +1,143 @@
+{
+  "study": "087GvC",
+  "title": "FTD-MDD Architecture, Glutamatergic Plasticity Triad and Seven-Trait Genetic Factors",
+  "closes_legacy_arm": "087FpII",
+  "pgc_mdd_2025_public_files_n": 35,
+  "pgc_mdd_2025_strata_verified": {
+    "Clin": true,
+    "EHR": true,
+    "Quest": true,
+    "no23andMe": true,
+    "top10k_eur": true
+  },
+  "pgc_mdd_2025_top10k_eur_live": {
+    "file_present": true,
+    "n_variants_top10k": 9999,
+    "columns": [
+      "1",
+      "1060355",
+      "rs12567855",
+      "C",
+      "G",
+      "0.008801155953068695",
+      "0.0027",
+      "9.368e-4",
+      "0.38",
+      "0.376",
+      "0.949",
+      "1511163.86"
+    ],
+    "min_pvalue": null,
+    "n_gws_p_lt_5e8": null,
+    "median_neff": null
+  },
+  "ltp_triad_ftld_u": [
+    {
+      "component": "Postsynaptic_NMDA_Receptors",
+      "module_id": "M24",
+      "ftld_u_z_gse13162": -3.2217,
+      "ftld_u_p_gse13162": 0.001274174362449468
+    },
+    {
+      "component": "Postsynaptic_AMPA_Trafficking",
+      "module_id": "M25",
+      "ftld_u_z_gse13162": -2.8734,
+      "ftld_u_p_gse13162": 0.004060294912373956
+    },
+    {
+      "component": "Intracellular_LTP_Signaling",
+      "module_id": "M22",
+      "ftld_u_z_gse13162": -3.0256,
+      "ftld_u_p_gse13162": 0.0024812271078762816
+    },
+    {
+      "component": "Intracellular_LTD_Signaling",
+      "module_id": "M23",
+      "ftld_u_z_gse13162": -3.3352,
+      "ftld_u_p_gse13162": 0.0008524294763454652
+    },
+    {
+      "component": "Astrocytic_Glutamate_Clearance",
+      "module_id": "M26",
+      "ftld_u_z_gse13162": -2.9068,
+      "ftld_u_p_gse13162": 0.0036516464146974406
+    },
+    {
+      "component": "Glutamate_Glutamine_Cycling",
+      "module_id": "M27",
+      "ftld_u_z_gse13162": 0.2035,
+      "ftld_u_p_gse13162": 0.838768492648635
+    },
+    {
+      "component": "GABAergic_Excitability",
+      "module_id": "M28",
+      "ftld_u_z_gse13162": -2.1792,
+      "ftld_u_p_gse13162": 0.0293194240119513
+    },
+    {
+      "component": "Oligodendrocyte_Myelin",
+      "module_id": "M39",
+      "ftld_u_z_gse13162": 4.085,
+      "ftld_u_p_gse13162": 4.40823227055681e-05
+    },
+    {
+      "component": "RNA_Splicing",
+      "module_id": "M41",
+      "ftld_u_z_gse13162": -0.0936,
+      "ftld_u_p_gse13162": 0.9254311134390696
+    }
+  ],
+  "seven_trait_precision_gate": [
+    {
+      "trait": "AF",
+      "n_cases": 60620,
+      "n_controls": 970216,
+      "neff": 228220.6,
+      "gsem_gate": "ELIGIBLE_HIGH_PRECISION"
+    },
+    {
+      "trait": "AD",
+      "n_cases": 39106,
+      "n_controls": 401577,
+      "neff": 142543.0,
+      "gsem_gate": "ELIGIBLE_HIGH_PRECISION"
+    },
+    {
+      "trait": "MDD",
+      "n_cases": 294322,
+      "n_controls": 741438,
+      "neff": 842749.3,
+      "gsem_gate": "ELIGIBLE_HIGH_PRECISION"
+    },
+    {
+      "trait": "ALS",
+      "n_cases": 27205,
+      "n_controls": 110881,
+      "neff": 87380.8,
+      "gsem_gate": "ELIGIBLE_HIGH_PRECISION"
+    },
+    {
+      "trait": "FTD",
+      "n_cases": 4685,
+      "n_controls": 15308,
+      "neff": 14348.6,
+      "gsem_gate": "BORDERLINE_LOW_H2_PRECISION"
+    },
+    {
+      "trait": "VaD",
+      "n_cases": 2074,
+      "n_controls": 456366,
+      "neff": 8258.5,
+      "gsem_gate": "DOWNGRADE_TO_REDUCED_TRAIT_MODEL"
+    },
+    {
+      "trait": "LBD",
+      "n_cases": 2591,
+      "n_controls": 4027,
+      "neff": 6306.4,
+      "gsem_gate": "DOWNGRADE_TO_REDUCED_TRAIT_MODEL"
+    }
+  ],
+  "gsem_note": "VaD (N_eff=8,258) and LBD (N_eff=6,306) trigger the preregistered statistical gate; confirmatory GenomicSEM must run on the 4-trait high-precision core (AF, AD, MDD, ALS) with FTD/VaD/LBD as sensitivity additions in Stage 2.",
+  "status": "PASS"
+}

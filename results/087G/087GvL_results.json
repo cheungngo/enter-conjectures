@@ -1,0 +1,131 @@
+{
+  "study": "087GvL",
+  "title": "Leakage-Free Predictive Benchmark, Integrated Evidence Adjudication and Reproducibility Capsule",
+  "predictive_benchmarks": {
+    "ML01_GSE122063_VaD_vs_AD": {
+      "status": "EVALUATED",
+      "n_samples": 20,
+      "n_unique_donors": 20,
+      "n_outer_folds": 5,
+      "donor_leakage_verified_zero": true,
+      "class_counts": {
+        "0": 12,
+        "1": 8
+      },
+      "n_features": 44,
+      "observed_metrics": {
+        "auroc": 0.7396,
+        "auprc": 0.6213,
+        "balanced_accuracy": 0.625,
+        "macro_f1": 0.6267,
+        "mcc": 0.2568,
+        "brier": 0.2215
+      },
+      "null_500_panels_auroc_mean": 0.6338,
+      "null_500_panels_auroc_sd": 0.1127,
+      "null_500_panels_p95": 0.8125,
+      "p_obs_gt_null_500": 0.20958,
+      "beats_null_p_lt_005": false
+    },
+    "ML02_GSE122063_VaD_AD_CTRL": {
+      "status": "EVALUATED",
+      "n_samples": 31,
+      "n_unique_donors": 31,
+      "n_outer_folds": 5,
+      "donor_leakage_verified_zero": true,
+      "class_counts": {
+        "1": 12,
+        "0": 11,
+        "2": 8
+      },
+      "n_features": 44,
+      "observed_metrics": {
+        "auroc": 0.7258,
+        "auprc": null,
+        "balanced_accuracy": 0.5038,
+        "macro_f1": 0.5024,
+        "mcc": 0.2713,
+        "brier": null
+      },
+      "null_500_panels_auroc_mean": 0.7106,
+      "null_500_panels_auroc_sd": 0.0753,
+      "null_500_panels_p95": 0.8199,
+      "p_obs_gt_null_500": 0.43513,
+      "beats_null_p_lt_005": false
+    },
+    "ML03_GSE13162_FTLD_vs_CTRL": {
+      "status": "EVALUATED",
+      "n_samples": 56,
+      "n_unique_donors": 27,
+      "n_outer_folds": 5,
+      "donor_leakage_verified_zero": true,
+      "class_counts": {
+        "1": 39,
+        "0": 17
+      },
+      "n_features": 41,
+      "observed_metrics": {
+        "auroc": 0.8431,
+        "auprc": 0.9208,
+        "balanced_accuracy": 0.7262,
+        "macro_f1": 0.7441,
+        "mcc": 0.507,
+        "brier": 0.1369
+      },
+      "null_500_panels_auroc_mean": 0.8662,
+      "null_500_panels_auroc_sd": 0.0579,
+      "null_500_panels_p95": 0.9413,
+      "p_obs_gt_null_500": 0.70459,
+      "beats_null_p_lt_005": false
+    },
+    "ML04_GSE2240_AF_vs_SR": {
+      "status": "EVALUATED",
+      "n_samples": 30,
+      "n_unique_donors": 30,
+      "n_outer_folds": 5,
+      "donor_leakage_verified_zero": true,
+      "class_counts": {
+        "0": 20,
+        "1": 10
+      },
+      "n_features": 41,
+      "observed_metrics": {
+        "auroc": 0.99,
+        "auprc": 0.9833,
+        "balanced_accuracy": 0.95,
+        "macro_f1": 0.9615,
+        "mcc": 0.9258,
+        "brier": 0.0649
+      },
+      "null_500_panels_auroc_mean": 0.9211,
+      "null_500_panels_auroc_sd": 0.0556,
+      "null_500_panels_p95": 0.99,
+      "p_obs_gt_null_500": 0.07186,
+      "beats_null_p_lt_005": false
+    },
+    "ML05_External_AF_Transport_GSE2240_to_GSE79768": {
+      "status": "EVALUATED_EXTERNAL_COHORT",
+      "n_train_donors_GSE2240": 30,
+      "n_test_donors_GSE79768": 13,
+      "n_shared_anchor_genes": 41,
+      "auroc": 0.7857,
+      "auprc": 0.7254,
+      "balanced_accuracy": 0.4167,
+      "mcc": -0.3118
+    }
+  },
+  "adjudication_counts": {
+    "REPLICATED_ASSOCIATION": 6,
+    "PARTIALLY_SUPPORTED": 5,
+    "CONTEXT_DEPENDENT": 4,
+    "ROBUST_SINGLE_COHORT_ASSOCIATION": 2,
+    "bot_MISS": 2,
+    "EXPLORATORY_ONLY": 1,
+    "SHARED_GENETIC_SIGNAL_SUPPORTED": 1,
+    "CAUSAL_EVIDENCE_CONDITIONAL": 1,
+    "COMPOSITION_SENSITIVE": 1,
+    "STATISTICALLY_NULL": 1
+  },
+  "n_hypotheses_adjudicated": 24,
+  "status": "PASS"
+}

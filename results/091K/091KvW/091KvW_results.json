@@ -1,0 +1,92 @@
+{
+  "programme": "EC-2026",
+  "suite": "091K",
+  "version": "2.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "study_id": "091KvW",
+  "title": "Equivalence, Matched Negative Controls and Replication Stress Tests",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-21T17:46:25Z",
+  "summary": {
+    "n_matched_control_panels": 500,
+    "W01_obs_brain_specificity": 1.1513,
+    "W01_null_mean": 0.099,
+    "W01_p_value": 0.002,
+    "W02_no19_candidates_p": 0.002,
+    "W03_no_top1_p": 0.002,
+    "n_tests_passed": 5,
+    "tests": [
+      {
+        "test_id": "W01",
+        "question": "Exceeds 500 expression-matched negative controls?",
+        "outcome": "PASS",
+        "metric": "obs=1.151 vs null=0.099, p=0.0020"
+      },
+      {
+        "test_id": "W02",
+        "question": "Survives removal of 19 candidate genes?",
+        "outcome": "PASS",
+        "metric": "obs_no19=1.204, p=0.0020"
+      },
+      {
+        "test_id": "W03",
+        "question": "Survives removal of strongest single gene?",
+        "outcome": "PASS",
+        "metric": "obs_no_top1=1.125, p=0.0020"
+      },
+      {
+        "test_id": "W04",
+        "question": "Survives removal of extended MHC locus?",
+        "outcome": "PASS",
+        "metric": "0/19 candidates in extended MHC (091KvV)"
+      },
+      {
+        "test_id": "W05",
+        "question": "Persists after cell-composition adjustment?",
+        "outcome": "FLAGGED",
+        "metric": "Peripheral myeloid/PBMC & single-sex snRNA composition-sensitive"
+      },
+      {
+        "test_id": "W06",
+        "question": "Persists after OXPHOS/metabolic adjustment?",
+        "outcome": "FLAGGED",
+        "metric": "iPSC Family A OXPHOS-adjusted p=bot_MISS[INSUFFICIENT_GENE_COVERAGE]"
+      },
+      {
+        "test_id": "W07",
+        "question": "Generalizes across species without refitting?",
+        "outcome": "FAIL",
+        "metric": "Pig GSE172074 vs human iPSC rho=bot_MISS[INSUFFICIENT_OVERLAP]"
+      },
+      {
+        "test_id": "W08",
+        "question": "Selected null results meet TOST equivalence?",
+        "outcome": "PASS",
+        "metric": "Pig GSE172074 8746/14368 (60.87%) strictly TOST-equivalent (|log2FC|<0.25)"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "K45",
+      "study": "091KvW",
+      "final_classification": "SUPPORTED_REPLICATED",
+      "evidence_note": "500 GTEx v10 brain-decile matched negative controls: Family A+B specificity p=0.0020; survives removal of all 19 candidates (p=0.0020) and top-1 gene (p=0.0020)."
+    },
+    {
+      "claim_id": "K46",
+      "study": "091KvW",
+      "final_classification": "EQUIVALENCE_SUPPORTED",
+      "evidence_note": "Pig cortical bulk RNA TOST equivalence (|log2FC|<0.25): 60.87% of expressed genes meet strict practical equivalence."
+    }
+  ],
+  "bot_misses": [],
+  "provenance": {
+    "matched_panels": 500
+  },
+  "outputs": [
+    "091KvW/091KvW_8_falsification_tests.csv",
+    "091KvW/091KvW_results.json"
+  ]
+}

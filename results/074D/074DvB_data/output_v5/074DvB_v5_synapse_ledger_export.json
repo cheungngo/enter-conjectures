@@ -1,0 +1,93 @@
+{
+  "study_id": "074DvB",
+  "version": "v5.0",
+  "enter_sis_version": "4.4",
+  "timestamp_utc": "2026-12-21T11:44:52Z",
+  "elapsed_sec": 5.08,
+  "packages": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0"
+  },
+  "governance": {
+    "bar_increment": 0,
+    "strict_rfc8259_json": true,
+    "missing_as_zero": false
+  },
+  "two_axis_grade": {
+    "arm_id": "074DvB",
+    "substance_grade": "S1",
+    "rigor_grade": "A+",
+    "composite_grade": "S1 / A+",
+    "bar_increment": 0,
+    "strict_rfc8259_json": true,
+    "missing_as_zero": false,
+    "mechanistic_ceiling": "Summary-statistics ABF colocalization assumes single-causal-variant per locus for primary PP.H4; secondary LD-gated CS and 5x5 6p21 COJO rely on 1000G Phase 3 EUR reference LD (n=503) rather than in-sample PGC3/Aragam LD; 3-way HyPrColoc is bounded by overlapping harmonized SNP density.",
+    "key_statistic": "CAD coloc >=0.70: 4 loci (primary=1); SCZ\u00d7CAD Levene p=3.90e-26, cancel_ratio=0.997"
+  },
+  "local_rg_paradox": {
+    "n_comparisons": 2,
+    "n_perm_var": 2000,
+    "summary": [
+      {
+        "comparison": "SCZ_vs_CAD_Aragam",
+        "n_blocks_total": 1807,
+        "n_blocks_h2_enriched": 1166,
+        "n_blocks_background": 641,
+        "mean_local_r_enriched": -0.0008776157804459675,
+        "sd_local_r_enriched": 0.32032151903767325,
+        "sd_local_r_background": 0.20720493304204857,
+        "var_ratio_enriched_vs_bg": 2.38985773792811,
+        "levene_F": 115.3983537271374,
+        "levene_p": 3.8955043656551144e-26,
+        "perm_2000_var_ratio_p": 0.0004997501249375312,
+        "n_pos_enriched": 575,
+        "n_neg_enriched": 591,
+        "polarity_balance_binom_p": 0.6604766438238484,
+        "enter_core_cancellation_ratio": 0.9965614029664074,
+        "enter_core_cancellation_detected": true
+      },
+      {
+        "comparison": "SCZ_vs_CAC_Kavousi",
+        "n_blocks_total": 1802,
+        "n_blocks_h2_enriched": 815,
+        "n_blocks_background": 987,
+        "mean_local_r_enriched": -0.005935092024539881,
+        "sd_local_r_enriched": 0.2578669742966025,
+        "sd_local_r_background": 0.1880869867286325,
+        "var_ratio_enriched_vs_bg": 1.8796368523368028,
+        "levene_F": 56.866834453303355,
+        "levene_p": 7.352850200583793e-14,
+        "perm_2000_var_ratio_p": 0.0004997501249375312,
+        "n_pos_enriched": 400,
+        "n_neg_enriched": 415,
+        "polarity_balance_binom_p": 0.623878867244944,
+        "enter_core_cancellation_ratio": 0.9701017705542214,
+        "enter_core_cancellation_detected": true
+      }
+    ]
+  },
+  "n_cad_coloc_ge_070": 4,
+  "cad_coloc_genes": [
+    "C4A",
+    "ERBB2",
+    "SPARCL1",
+    "PTK2B"
+  ],
+  "n_3way_hyprcoloc_cad_ge_070": 2,
+  "tri_cad_highlights": [
+    {
+      "gene": "NFKB1",
+      "hyprcoloc_traits": "SCZ,CAD_Aragam,LDL",
+      "hyprcoloc_PP": null,
+      "tri_classification": "Lipid_Mediated_3Way_Partition"
+    },
+    {
+      "gene": "PTK2B",
+      "hyprcoloc_traits": "SCZ,CAD_Aragam,LDL",
+      "hyprcoloc_PP": null,
+      "tri_classification": "Lipid_Independent_SCZ_Vasc_Partition"
+    }
+  ],
+  "figure_path": "074DvB_v5_coloc_hyprcoloc_paradox.png"
+}

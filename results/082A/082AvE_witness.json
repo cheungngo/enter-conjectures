@@ -1,0 +1,90 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "enter_sis_version": "4.4",
+  "enter_core_version": "2.1.0",
+  "arm_id": "082AvE",
+  "version": "v8.0-ENTER-SIS-4.4",
+  "run_utc": "2026-12-21T12:01:34Z",
+  "python_version": "3.11.2",
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT": 0,
+    "bot_MISS_neq_zero": true
+  },
+  "elapsed_sec": 0.1172,
+  "inputs": [
+    {
+      "file": "082AvE_v7_bidirectional_MR_9est.csv",
+      "bytes": 139338,
+      "sha256": "c7a64cda00c3560f2614d920a4ed7d849b0dcbe4fb9d70e34cad317a4cafd51b"
+    },
+    {
+      "file": "082AvE_v7_multi_model_MVMR.csv",
+      "bytes": 45004,
+      "sha256": "74062a574d5f01b77f67fb8db512b0574b1cf453f30bf79a21d5aa1b237023d8"
+    },
+    {
+      "file": "082AvE_v7_polarity_contrasts.csv",
+      "bytes": 5980,
+      "sha256": "653dd3a34c10b2881eb8e318672560b087a7a1e595c2b9d9a95b9e7da955d4c7"
+    },
+    {
+      "file": "082AvE_v7_cis_drug_target_MR.csv",
+      "bytes": 20210,
+      "sha256": "520a4007e17605bb18e8cbb85d00e21ee185efd1ca08e4becd4fe4625518a04d"
+    },
+    {
+      "file": "082AvE_v7_bidirectional_mediation_MC.csv",
+      "bytes": 10670,
+      "sha256": "486f88a1d69d69d78b02d6762e0053fea53ed066cee06af4d14a3e447c8eb344"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "082AvE_v8_mr_concordance_acat.csv",
+      "bytes": 146028,
+      "sha256": "acbd6a7b35723abe09e3b849e453bbbf520b0809a6e178dd0525a6381b0bd5f4"
+    },
+    {
+      "file": "082AvE_v8_mvmr_weak_iv_audit.csv",
+      "bytes": 54147,
+      "sha256": "0a9d6d9546d1a611853e3d6fcf245fde17dfa7be18d895923fdb9d9616d465b0"
+    },
+    {
+      "file": "082AvE_v8_polarity_contrasts_audit.csv",
+      "bytes": 6570,
+      "sha256": "4001f9b15d8c70859542f6e75a8d9f0f6bbdcb4896816bce0823024d951c9cd7"
+    },
+    {
+      "file": "082AvE_v8_cis_drug_target_audit.csv",
+      "bytes": 22543,
+      "sha256": "2bd33b00ce45d35bf9cc9ac29d3edf547cba154660517596c483e666b02b16a2"
+    }
+  ],
+  "gates": {
+    "PUBLIC_DATA_ONLY": true,
+    "BAR_INCREMENT_ZERO": true,
+    "BMI_OPPOSING_POLARITY_VERIFIED": true,
+    "TG_MVMR_ANHEDONIA_VERIFIED": true
+  },
+  "summary_metrics": {
+    "n_bidir_mr_rows": 288,
+    "n_mr_fdr_acat_lt_005": 2,
+    "n_mr_concordant_fdr_lt_005": 2,
+    "n_mvmr_rows": 236,
+    "n_mvmr_cond_F_pass": 200,
+    "n_mvmr_fdr_lt_005": 20,
+    "bmi_polarity_b_WtGain": 0.9087,
+    "bmi_polarity_b_WtLoss": -0.5655,
+    "bmi_polarity_Z": 14.63,
+    "tg_mvmr_anhedonia_b": 0.2985,
+    "tg_mvmr_anhedonia_FDR": 0.0008776850803019,
+    "tg_mvmr_depressed_b": 0.3088,
+    "tg_mvmr_depressed_FDR": 0.0147064915014516,
+    "t2d_mvmr_wtgain_b": 0.0883,
+    "t2d_mvmr_wtgain_FDR": 0.0309918310359948,
+    "n_cis_drug_target_rows": 132,
+    "n_mediation_rows": 42,
+    "n_mediation_sig_p_lt_005": 2
+  }
+}
