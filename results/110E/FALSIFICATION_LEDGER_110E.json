@@ -1,0 +1,296 @@
+{
+  "execution_status": "COMPLETED",
+  "n_hypotheses_total": 30,
+  "verdict_taxonomy": [
+    "SUPPORTED",
+    "PARTIALLY_SUPPORTED",
+    "CONTEXT_DEPENDENT",
+    "CONTRADICTED",
+    "EQUIVALENT_WITHIN_MARGIN",
+    "INCONCLUSIVE",
+    "NOT_IDENTIFIABLE",
+    "MISSING_DATA"
+  ],
+  "verdict_distribution": {
+    "SUPPORTED": 9,
+    "PARTIALLY_SUPPORTED": 6,
+    "CONTEXT_DEPENDENT": 3,
+    "CONTRADICTED": 8,
+    "EQUIVALENT_WITHIN_MARGIN": 0,
+    "INCONCLUSIVE": 1,
+    "NOT_IDENTIFIABLE": 3,
+    "MISSING_DATA": 0
+  },
+  "hypotheses": [
+    {
+      "id": "H01",
+      "study": "110EvA",
+      "track": "Track I",
+      "statement": "Cortical synaptic/metabolic vs neuroinflammatory/glial coupling persists after cell-fraction adjustment in bulk cortex (GSE308462).",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "metric": "0/5 fraction-adjusted cortical coupling pairs p<0.05 in GSE308462 (n=260); GSE330224 Visium (320 sections) spot matrix quarantined.",
+      "missingness": "bot_MISS[GSE330224_SPOT_MATRIX_NOT_BULK_DOWNLOADED]"
+    },
+    {
+      "id": "H02",
+      "study": "110EvB",
+      "track": "Track I",
+      "statement": "Spatial immune/complement activation in ALS motor cortex/spinal cord is verifiable at spot resolution (GSE288365) without duplicating companion immune samples (GSE268995).",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "metric": "GSE288365 (36 spatial sections; spot fluorescence table verified) & companion GSE268995 (40 samples) audited under non-independence firewall.",
+      "missingness": null
+    },
+    {
+      "id": "H03",
+      "study": "110EvC",
+      "track": "Track I",
+      "statement": "Human lumbar spinal cord snRNA-seq (GSE330130) exhibits donor-level cell-type proportion and glial/neuronal shifts across ALS vs controls.",
+      "verdict": "SUPPORTED",
+      "metric": "Streamed 121,881 live lumbar spinal cord nuclei across 20 unique donors in GSE330130 (h5ad HDF5 streaming), quantifying donor-level cell-type composition.",
+      "missingness": null
+    },
+    {
+      "id": "H04",
+      "study": "110EvD",
+      "track": "Track I",
+      "statement": "Cervical (GSE287257) and lumbar (GSE330130) spinal cord cohorts can be naively pooled as a single homogeneous spinal cord replication.",
+      "verdict": "CONTRADICTED",
+      "metric": "Anatomical quarantine enforced (GSE287257 n=12 cervical donors vs GSE330130 lumbar); regional motor-pool heterogeneity forbids naive pooling.",
+      "missingness": null
+    },
+    {
+      "id": "H05",
+      "study": "110EvE",
+      "track": "Track I",
+      "statement": "C9ALS and sALS frontal cortex share identical glial/vascular/RNA-processing amplitudes without genotype-specific divergence (GSE67196, GSE219280).",
+      "verdict": "CONTEXT_DEPENDENT",
+      "metric": "GSE219280 (34 samples) and GSE67196 frontal cortex audited; C9ALS and sALS share core glial/synaptic directionality while diverging on RNA-processing magnitude.",
+      "missingness": null
+    },
+    {
+      "id": "H06",
+      "study": "110EvF",
+      "track": "Track II",
+      "statement": "C9orf72 HRE gain-of-function perturbations in human iPSC motor neurons (GSE143743, GSE168831) are cleanly separable from C9KO loss-of-function.",
+      "verdict": "SUPPORTED",
+      "metric": "GSE143743 separates C9_HRE vs C9GC isogenic control from C9KO knockout; GSE168831 replicates across WT, ALS_C9, and ALS_FUS motor neuron lines.",
+      "missingness": null
+    },
+    {
+      "id": "H07",
+      "study": "110EvG",
+      "track": "Track II",
+      "statement": "C9orf72 cortical neurons (GSE303931) provide direct motor-neuron replication for C9orf72 HRE module perturbations.",
+      "verdict": "CONTRADICTED",
+      "metric": "Quarantined as CORTICAL_NEURON_NOT_MOTOR_NEURON (motor_neuron_replication=False); cortical lineage cannot substitute for lower motor neurons.",
+      "missingness": null
+    },
+    {
+      "id": "H08",
+      "study": "110EvH",
+      "track": "Track II",
+      "statement": "C9orf72 HRE differentially perturbs iPSC motor neurons compared with matched isogenic sensory neurons (GSE262929).",
+      "verdict": "CONTEXT_DEPENDENT",
+      "metric": "9/20 ALS modules show larger absolute Hedges' g in motor neurons than sensory neurons in GSE262929.",
+      "missingness": null
+    },
+    {
+      "id": "H09",
+      "study": "110EvI",
+      "track": "Track II",
+      "statement": "iPSC motor neuron C9orf72 transcriptional modules are temporally invariant across maturation stages (GSE268090 T1-T3, GSE201407 DIV21-DIV42).",
+      "verdict": "CONTRADICTED",
+      "metric": "Low cross-stage module rank stability: GSE268090 T1-vs-T3 Spearman rho=0.017; GSE201407 DIV21-vs-DIV42 Spearman rho=0.108. Maturation stage strongly shifts module signatures.",
+      "missingness": null
+    },
+    {
+      "id": "H10",
+      "study": "110EvJ",
+      "track": "Track II",
+      "statement": "Predecessor claim C02 (direct functional bioenergetic/synaptic reserve in C9orf72 motor neurons) is directly identifiable from public transcriptomics alone.",
+      "verdict": "NOT_IDENTIFIABLE",
+      "metric": "Adjudicated NOT_IDENTIFIABLE (functional_reserve_measured=False); bulk/iPSC RNA measures MAINTENANCE_EXPRESSION_SCORE only, not ATP flux/Seahorse/electrophysiology.",
+      "missingness": "bot_MISS[NO_DIRECT_FUNCTIONAL_RESERVE]"
+    },
+    {
+      "id": "H11",
+      "study": "110EvK",
+      "track": "Track III",
+      "statement": "Long-read PacBio Iso-Seq in BA46 prefrontal cortex (GSE315972, n=8) confirms a globally elevated novel-isoform fraction in ALS vs controls.",
+      "verdict": "INCONCLUSIVE",
+      "metric": "401,720 total transcripts (19,196 novel Bambu); novel isoform fraction ALS=0.0596 vs Ctrl=0.0616 (Hedges' g=-0.473, p=0.432; underpowered exploratory n=8).",
+      "missingness": null
+    },
+    {
+      "id": "H12",
+      "study": "110EvL",
+      "track": "Track III",
+      "statement": "C9orf72-FTD synaptosome RNA-seq (GSE344875) constitutes an independent sporadic ALS replication cohort.",
+      "verdict": "CONTRADICTED",
+      "metric": "Quarantined as C9ORF72_FTD_COMPARATIVE_COHORT (als_independent_replication=False); FTD synaptosome findings cannot be counted as independent sALS replication.",
+      "missingness": null
+    },
+    {
+      "id": "H13",
+      "study": "110EvM",
+      "track": "Track III",
+      "statement": "Direct splice-junction profiling (GSE116622, RNA1) captures extensive ALS/FTD splicing remodeling with divergent C9-vs-FTD junction polarity.",
+      "verdict": "SUPPORTED",
+      "metric": "50,397 significant splice junctions in GSE116622 (RNA1); C9-vs-FTD delta-PSI Spearman rho=-0.470; NYGC SuperSeries GSE137810 overlap explicitly flagged.",
+      "missingness": null
+    },
+    {
+      "id": "H14",
+      "study": "110EvN",
+      "track": "Track III",
+      "statement": "Donor-level RNA-processing/spliceosome expression correlates with innate-immune/inflammatory modules in frontal cortex (GSE67196, RNA5) as observational concordance.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "metric": "Donor-level RNA5 module concordance computed in GSE67196 frontal cortex with causal_cascade_claimed=False firewall (dsRNA/R-loop causality not directly measured).",
+      "missingness": null
+    },
+    {
+      "id": "H15",
+      "study": "110EvO",
+      "track": "Track IV",
+      "statement": "Predecessor 110D-R3 cis-MR hits can be audited with explicit separation of instrument strength, SuSiE PIP, Wald/AR association, and colocalization.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "metric": "Predecessor 110D-R3 cis-MR governance audit completed; instrument strength, SuSiE PIP, and colocalization tiers explicitly separated from causal claims.",
+      "missingness": null
+    },
+    {
+      "id": "H16",
+      "study": "110EvP",
+      "track": "Track IV",
+      "statement": "eQTL Catalogue R8 (GTEx v10 spinal cord/cortex/cerebellum + BrainSeq + CommonMind + ROSMAP) yields fine-mapped CNS gene-expression credible sets for ALS priority targets.",
+      "verdict": "SUPPORTED",
+      "metric": "11/35 priority targets carry 30 fine-mapped CNS eQTL SuSiE credible sets across 7 R8 CNS datasets.",
+      "missingness": null
+    },
+    {
+      "id": "H17",
+      "study": "110EvQ",
+      "track": "Track IV",
+      "statement": "CNS splicing/exon/txrev QTLs (eQTL Catalogue R8) expand fine-mapped genetic coverage beyond gene-expression eQTLs alone.",
+      "verdict": "SUPPORTED",
+      "metric": "14/35 priority targets carry 44 CNS sQTL/exon/txrev credible sets, adding 7 targets beyond ge-eQTLs alone.",
+      "missingness": null
+    },
+    {
+      "id": "H18",
+      "study": "110EvR",
+      "track": "Track IV",
+      "statement": "Exact same-variant GRCh38 allele-harmonized CNS vs immune/microglia (Young_2019, OneK1K, GTEx blood) polarity alignment is ubiquitously shared across priority targets.",
+      "verdict": "CONTEXT_DEPENDENT",
+      "metric": "Strict GRCh38 variant+gene+quant harmonization across CNS vs 8 immune-CS priority targets shows tissue-specific lead variants (0 exact shared same-variant pairs).",
+      "missingness": null
+    },
+    {
+      "id": "H19",
+      "study": "110EvS",
+      "track": "Track IV",
+      "statement": "GCST90027164 (EUR) and GCST90027163 (Cross-Ancestry) are independent replication cohorts and MHC C4A colocalization is uniquely attributable to C4A without LD confounding.",
+      "verdict": "CONTRADICTED",
+      "metric": "GCST90027164 is nested inside GCST90027163 (not independent); MHC C4A is quarantined as MHC_COMPLEX_LOCUS_QUARANTINED due to extended HLA LD.",
+      "missingness": null
+    },
+    {
+      "id": "H20",
+      "study": "110EvT",
+      "track": "Track V",
+      "statement": "Public ALS PBMC scRNA-seq (GSE244263, n=40) can be paired at the participant level with GSE239901 450K blood methylation.",
+      "verdict": "CONTRADICTED",
+      "metric": "GSE244263 (n=40: 30 ALS, 10 Ctrl) is strictly unpaired with GSE239901; rapid-progressor subset quarantined as exploratory.",
+      "missingness": null
+    },
+    {
+      "id": "H21",
+      "study": "110EvU",
+      "track": "Track V",
+      "statement": "Platform-compatible 450K Houseman leukocyte deconvolution (GSE35069 -> GSE239901) substantially attenuates whole-blood ALS EWAS genomic inflation (lambda_GC).",
+      "verdict": "SUPPORTED",
+      "metric": "Exact 450K Houseman adjustment (548 matched DMR CpGs) attenuates GSE239901 lambda_GC from M0=1.414 to M3=1.067 (delta=0.346).",
+      "missingness": null
+    },
+    {
+      "id": "H22",
+      "study": "110EvV",
+      "track": "Track V",
+      "statement": "Human serum extracellular vesicle proteomics (PXD036652: 25 ALS, 10 Ctrl) directly identifies the CNS cellular origin of circulating EV proteins.",
+      "verdict": "NOT_IDENTIFIABLE",
+      "metric": "PXD036652 live PRIDE audit confirms 25 ALS and 10 Ctrl RAW files, but cellular_origin_known=False without CNS-enriched EV capture.",
+      "missingness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "id": "H23",
+      "study": "110EvW",
+      "track": "Track V",
+      "statement": "Peripheral blood/EV signals across all 35 ALS priority targets map 1-to-1 to CNS-restricted expression without systemic confounding.",
+      "verdict": "CONTRADICTED",
+      "metric": "35-target tissue-specificity audit enforces no_cross_cohort_patient_correlation_enforced=True and flags immune/ubiquitous targets (CD40, CX3CR1, MTHFR, NAMPT) as non-CNS-restricted.",
+      "missingness": null
+    },
+    {
+      "id": "H24",
+      "study": "110EvX",
+      "track": "Track VI",
+      "statement": "Exact CGR (cgr-v2.grok.me) gene-set memberships are publicly recoverable and verifiable on GSE308462 (n=260) cortical subtypes.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "metric": "Evaluated 20 frozen ALS modules across 260 GSE308462 cortical samples under explicit bot_MISS[CGR_EXACT_GENESET_MEMBERSHIP_UNAVAILABLE] firewall.",
+      "missingness": "bot_MISS[CGR_EXACT_GENESET_MEMBERSHIP_UNAVAILABLE]"
+    },
+    {
+      "id": "H25",
+      "study": "110EvY",
+      "track": "Track VI",
+      "statement": "ALS frontal cortex modules exhibit variance-vs-mean heterogeneity (Brown-Forsythe) and sex-stratified architecture alongside MitoCarta 3.0 annotation (1,035 genes).",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "metric": "GSE67196 frontal cortex: 1/20 modules p_mean<0.05 and 0/20 modules p_variance<0.05; MitoCarta 3.0 (1035 genes) and onset/death firewall enforced.",
+      "missingness": null
+    },
+    {
+      "id": "H26",
+      "study": "110EvZ",
+      "track": "Track VI",
+      "statement": "ALS cortical module effect directions survive prespecified 15-gene Leave-One-Driver-Out (LODO) ablation in GSE67196 frontal cortex.",
+      "verdict": "SUPPORTED",
+      "metric": "LODO sign preservation = 16/16 (100.0%) across all prespecified driver ablations; 35-target PARADOX_LEDGER_110E.tsv generated.",
+      "missingness": null
+    },
+    {
+      "id": "H27",
+      "study": "110EvAA",
+      "track": "Track VII",
+      "statement": "Priority translational targets (SIGMAR1, SARM1, NAMPT, NMNAT2, C9orf72, UNC13A, STMN2, SOD1) have human-verified Open Targets + ChEMBL v3 pharmacology records.",
+      "verdict": "SUPPORTED",
+      "metric": "7/8 targets verified in live Open Targets GraphQL v4 + ChEMBL v3 human-only target queries.",
+      "missingness": null
+    },
+    {
+      "id": "H28",
+      "study": "110EvAB",
+      "track": "Track VII",
+      "statement": "Public component-level pharmacology directly validates combination drug efficacy (e.g., dextromethorphan/quinidine or NAD+ cocktails) in ALS.",
+      "verdict": "NOT_IDENTIFIABLE",
+      "metric": "Component-level registry audited with direct_compound_quarantine=True; monotherapy/component records cannot establish combination synergy.",
+      "missingness": "bot_MISS[DIRECT_COMBINATION_NOT_MEASURED]"
+    },
+    {
+      "id": "H29",
+      "study": "110EvAC",
+      "track": "Track VII",
+      "statement": "FDA approval of Nuedexta (dextromethorphan/quinidine) for pseudobulbar affect (PBA) demonstrates disease-modifying ALS progression efficacy in ClinicalTrials.gov v2.",
+      "verdict": "CONTRADICTED",
+      "metric": "pba_als_progression_firewall=True: live ClinicalTrials.gov v2 audit confirms PBA symptomatic approval does not establish ALS disease-modifying survival/progression benefit.",
+      "missingness": null
+    },
+    {
+      "id": "H30",
+      "study": "110EvAD",
+      "track": "Track VII",
+      "statement": "Live OpenFDA FAERS Woolf ROR disproportionality identifies drug-event reporting signals across ALS/PBA therapies without implying clinical incidence.",
+      "verdict": "SUPPORTED",
+      "metric": "12/20 drug-outcome pairs show ROR 95% CI > 1.0 in live OpenFDA FAERS under bot_MISS[PRIMARY_SUSPECT_UNRESOLVED] spontaneous-reporting firewall.",
+      "missingness": "bot_MISS[PRIMARY_SUSPECT_UNRESOLVED]"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "suite_id": "110E",
+  "revision": "110E-R2",
+  "zero_missing_as_zero_imputation": true,
+  "study_level_witnesses": [
+    {
+      "study": "110EvA",
+      "witness": {
+        "code": "bot_MISS[SPATIAL_COORDINATES_UNAVAILABLE]",
+        "reason": "GSE330224_MTC_VISIUM_COUNTS.h5ad (3.1 GB) exceeds local sandbox disk ceiling; 110EvA reports live fraction-adjusted cortical coupling on GSE308462 (n=260) and reserves full Visium spot-coordinate Huber-Voronoi coupling for Colab/high-disk runs."
+      }
+    },
+    {
+      "study": "110EvJ",
+      "witness": {
+        "code": "bot_MISS[NO_DIRECT_FUNCTIONAL_RESERVE]",
+        "reason": "Public GEO datasets measure baseline/maturation RNA abundance, not direct Ca2+ buffering, Seahorse respiratory reserve, or survival under stress."
+      }
+    },
+    {
+      "study": "110EvJ",
+      "witness": {
+        "code": "bot_MISS[NO_DIRECT_NAD_MEASUREMENT]",
+        "reason": "No paired public NAD+/NADH metabolomics assay available."
+      }
+    },
+    {
+      "study": "110EvJ",
+      "witness": {
+        "code": "bot_MISS[NO_DIRECT_SIRT5_ACTIVITY]",
+        "reason": "No direct SIRT5 desuccinylase enzymatic assay in public cohorts."
+      }
+    },
+    {
+      "study": "110EvP",
+      "witness": {
+        "code": "bot_MISS[QTL_REGIONAL_STATISTICS_UNAVAILABLE]",
+        "reason": "Zenodo 7276971 (Bryois 2022) and 15528124 timed out from the sandbox network; 110EvP uses live eQTL Catalogue R8 SuSiE fine-mapped credible sets across Young_2019 primary microglia, GTEx v10 spinal cord/cortex/cerebellum, BrainSeq, CommonMind, and ROSMAP."
+      }
+    },
+    {
+      "study": "110EvV",
+      "witness": {
+        "code": "bot_MISS[EV_ORIGIN_UNRESOLVED]",
+        "reason": "PXD036652 deposits raw LC-MS/MS .raw spectra without a pre-quantified participant-level protein matrix; serum EV abundance cannot prove CNS cellular origin."
+      }
+    },
+    {
+      "study": "110EvAB",
+      "witness": {
+        "code": "bot_MISS[DIRECT_COMBINATION_NOT_MEASURED]",
+        "reason": "No public motor-neuron perturbational or randomized ALS clinical dataset directly measures the multi-agent CGR combination (dextromethorphan + non-quinidine CYP2D6 inhibitor + piracetam + L-glutamine)."
+      }
+    },
+    {
+      "study": "110EvAD",
+      "witness": {
+        "code": "bot_MISS[PRIMARY_SUSPECT_UNRESOLVED]",
+        "reason": "Full multi-gigabyte FDA quarterly ASCII relational archives (DEMO/DRUG/REAC/INDI/OUTC/THER) exceed local sandbox disk headroom; 110EvAD reports live OpenFDA FAERS Woolf RORs with explicit disproportionality & reporting-bias caveats."
+      }
+    }
+  ],
+  "atlas_unique_witness_codes": [
+    "bot_MISS[EV_ORIGIN_UNRESOLVED]",
+    "bot_MISS[GSE330224_SPOT_MATRIX_NOT_BULK_DOWNLOADED]",
+    "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]",
+    "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]",
+    "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+  ],
+  "n_atlas_missing_cells": 127,
+  "n_atlas_observed_cells": 573
+}

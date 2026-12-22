@@ -1,0 +1,75 @@
+{
+  "schema": "ENTER-110E-STUDY/1.0",
+  "suite_id": "110E",
+  "suite_revision": "110E-R2",
+  "enter_sis": "4.4",
+  "study_id": "110EvA",
+  "track": "Track I \u2014 CNS Spatial & Single-Nucleus",
+  "timestamp_utc": "2026-12-22T08:54:12Z",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "execution_status": "COMPLETED",
+  "datasets": [
+    "GSE330224 (metadata audited)",
+    "GSE308462 (260 ALS cortex samples)"
+  ],
+  "gse330224_n_visium_sections_audited": 320,
+  "fraction_adjusted_cortical_coupling": [
+    {
+      "n_samples": 260,
+      "r_unadjusted": 0.5319050106106145,
+      "p_unadjusted": 2.156410087396811e-20,
+      "r_fraction_adjusted": 0.10248712304461144,
+      "p_fraction_adjusted": 0.09916048468261095,
+      "pair": "ALS06_Astro_Glutamate ~ ALS17_Microglia",
+      "module_a": "ALS06",
+      "module_b": "ALS17"
+    },
+    {
+      "n_samples": 260,
+      "r_unadjusted": 0.7638354269080255,
+      "p_unadjusted": 5.614584927598895e-51,
+      "r_fraction_adjusted": 0.024634159537660648,
+      "p_fraction_adjusted": 0.6925772431815134,
+      "pair": "ALS06_Astro_Glutamate ~ ALS01_Axonal_Maint",
+      "module_a": "ALS06",
+      "module_b": "ALS01"
+    },
+    {
+      "n_samples": 260,
+      "r_unadjusted": 0.7746984743700769,
+      "p_unadjusted": 2.8126404178179176e-53,
+      "r_fraction_adjusted": -0.16311804038221941,
+      "p_fraction_adjusted": 0.008408800986739252,
+      "pair": "ALS16_WM_Axonal_Metab ~ ALS15_Oligo_Maint",
+      "module_a": "ALS16",
+      "module_b": "ALS15"
+    },
+    {
+      "n_samples": 260,
+      "r_unadjusted": 0.7927386345492917,
+      "p_unadjusted": 2.138726192480955e-57,
+      "r_fraction_adjusted": 0.2609684358024855,
+      "p_fraction_adjusted": 2.0279037645737402e-05,
+      "pair": "ALS02_NAD_Metab ~ ALS01_Axonal_Maint",
+      "module_a": "ALS02",
+      "module_b": "ALS01"
+    },
+    {
+      "n_samples": 260,
+      "r_unadjusted": 0.5929440966968048,
+      "p_unadjusted": 4.4556366387071686e-26,
+      "r_fraction_adjusted": -0.14318312747436612,
+      "p_fraction_adjusted": 0.020913259387627472,
+      "pair": "ALS19_Neurovascular ~ ALS17_Microglia",
+      "module_a": "ALS19",
+      "module_b": "ALS17"
+    }
+  ],
+  "missingness": [
+    {
+      "code": "bot_MISS[SPATIAL_COORDINATES_UNAVAILABLE]",
+      "reason": "GSE330224_MTC_VISIUM_COUNTS.h5ad (3.1 GB) exceeds local sandbox disk ceiling; 110EvA reports live fraction-adjusted cortical coupling on GSE308462 (n=260) and reserves full Visium spot-coordinate Huber-Voronoi coupling for Colab/high-disk runs."
+    }
+  ]
+}

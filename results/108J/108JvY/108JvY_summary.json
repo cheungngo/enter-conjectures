@@ -1,0 +1,51 @@
+{
+  "study_id": "108JvY",
+  "suite": "108J",
+  "revision": "108J-R2",
+  "enter_sis": "4.4",
+  "timestamp_utc": "2026-12-22T09:38:29.629761+00:00",
+  "title": "Mean-vs-Dispersion & Sex/Age-Stratified Myocardial Heterogeneity (GSE57338)",
+  "cohort": "GSE57338",
+  "strata_counts": {
+    "male_hf": 144,
+    "male_nf": 73,
+    "female_hf": 33,
+    "female_nf": 63,
+    "age_median": 56.0,
+    "older_hf": 108,
+    "older_nf": 56,
+    "younger_hf": 69,
+    "younger_nf": 80
+  },
+  "n_modules_dispersion_fdr_lt_0_05": 3,
+  "sex_direction_concordance_rate": 0.875,
+  "age_direction_concordance_rate": 0.7916666666666666,
+  "top_dispersion_shift_modules": [
+    {
+      "module": "CV16_ER_Stress_Quality",
+      "log_var_ratio_hf_vs_nf": -1.0358848393547369,
+      "levene_q": 2.030953153754433e-05
+    },
+    {
+      "module": "CV17_Heat_Shock_Proteostasis",
+      "log_var_ratio_hf_vs_nf": -0.9697687090558689,
+      "levene_q": 4.358107783592309e-05
+    },
+    {
+      "module": "CV04_Membrane_Calcium_Exchange",
+      "log_var_ratio_hf_vs_nf": -0.5434565080181439,
+      "levene_q": 0.003724565287282338
+    },
+    {
+      "module": "CV13_Fatty_Acid_Oxidation",
+      "log_var_ratio_hf_vs_nf": -0.3162705208436521,
+      "levene_q": 0.07022663205415842
+    },
+    {
+      "module": "CV05_ER_Mito_Communication",
+      "log_var_ratio_hf_vs_nf": 0.627834175115599,
+      "levene_q": 0.10974356195163859
+    }
+  ],
+  "table_path": "tables/cv24_dispersion_sex_age.tsv"
+}

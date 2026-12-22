@@ -1,0 +1,90 @@
+{
+  "schema": "ENTER-110E-STUDY/1.0",
+  "suite_id": "110E",
+  "suite_revision": "110E-R2",
+  "enter_sis": "4.4",
+  "study_id": "110EvU",
+  "track": "Track V \u2014 Peripheral Immune, Methylation & Serum EV",
+  "timestamp_utc": "2026-12-22T09:01:01Z",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "execution_status": "COMPLETED",
+  "datasets": [
+    "GSE239901 (61 ALS vs 61 ctrl whole-blood 450K)",
+    "GSE35069 (Reinius 2012 sorted blood 450K)"
+  ],
+  "platform_compatible_deconvolution": true,
+  "deconvolution_recalibration": {
+    "reference_dataset": "GSE35069 (Reinius 2012 sorted adult human blood 450K)",
+    "n_reference_dmr_cpgs": 600,
+    "cell_types_estimated": [
+      "CD4T",
+      "CD8T",
+      "NK",
+      "Bcell",
+      "Mono",
+      "Gran"
+    ],
+    "n_participants_gse239901": 122,
+    "n_als": 61,
+    "n_ctrl": 61,
+    "n_matched_houseman_cpgs": 548,
+    "n_strided_genomewide_cpgs_tested": 20505,
+    "lambda_gc_M0_unadjusted": 1.4135898208956688,
+    "lambda_gc_M3_leukocyte_adjusted": 1.0671424602251465,
+    "lambda_gc_attenuation": 0.3464473606705223,
+    "n_fdr05_cpgs_M0": 1301,
+    "n_fdr05_cpgs_M3": 10,
+    "leukocyte_proportion_shifts_als_vs_ctrl": [
+      {
+        "cell_type": "CD4T",
+        "mean_als": 0.18595029550750047,
+        "mean_ctrl": 0.22957613187488513,
+        "hedges_g": -0.6749134834457938,
+        "p_value": 0.0002728260757393647,
+        "q_bh": 0.0005456521514787294
+      },
+      {
+        "cell_type": "CD8T",
+        "mean_als": 0.03307577942878021,
+        "mean_ctrl": 0.021098469943628618,
+        "hedges_g": 0.3489977447809187,
+        "p_value": 0.054902353589794235,
+        "q_bh": 0.054902353589794235
+      },
+      {
+        "cell_type": "NK",
+        "mean_als": 0.05271692234237681,
+        "mean_ctrl": 0.10329391760302607,
+        "hedges_g": -1.146181096426413,
+        "p_value": 4.976116985383476e-09,
+        "q_bh": 2.9856701912300854e-08
+      },
+      {
+        "cell_type": "Bcell",
+        "mean_als": 0.0381554861471989,
+        "mean_ctrl": 0.04760595816743458,
+        "hedges_g": -0.40830853582688403,
+        "p_value": 0.025050181820682547,
+        "q_bh": 0.03757527273102382
+      },
+      {
+        "cell_type": "Mono",
+        "mean_als": 0.08331877812024911,
+        "mean_ctrl": 0.07385573735192139,
+        "hedges_g": 0.38838175762373095,
+        "p_value": 0.033086888082913025,
+        "q_bh": 0.03970426569949563
+      },
+      {
+        "cell_type": "Gran",
+        "mean_als": 0.6067827384538946,
+        "mean_ctrl": 0.5245697850591042,
+        "hedges_g": 0.8910153851819743,
+        "p_value": 2.4361511323089487e-06,
+        "q_bh": 7.308453396926847e-06
+      }
+    ],
+    "predecessor_110dvg_full_lambda_gc": null
+  }
+}

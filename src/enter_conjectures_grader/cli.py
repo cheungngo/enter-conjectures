@@ -105,7 +105,7 @@ def run_grading_pipeline(repo_path: Path, out_dir: Path) -> Dict[str, Any]:
     # Per-suite breakdown table
     suite_order = [
         "108B", "108Cv", "108Dv", "108F", "108Ev", "108Hv", "108G", "083D", "ENTERGENO", "CROSSWALK_ENTERGENO", "108I",
-        "083E", "083F", "083G", "083H", "109A", "109B", "109C", "109D", "ENTERGENO3", "110A", "110C", "110B", "110D", "111A", "111B", "111C", "111D", "106A", "105A", "105B", "106B", "086S", "103B", "103E", "082A", "074D", "104A", "084C", "087G", "094I", "107A", "104B", "011C", "091J", "104C", "091L", "091K", "104D", "102B", "102C", "107B", "102D", "084D", "102E", "102B",
+        "083E", "083F", "083G", "083H", "109A", "109B", "109C", "109D", "ENTERGENO3", "110A", "110C", "110B", "110D", "111A", "111B", "111C", "111D", "106A", "105A", "105B", "106B", "086S", "103B", "103E", "082A", "074D", "104A", "084C", "087G", "094I", "107A", "104B", "011C", "091J", "104C", "091L", "091K", "104D", "102B", "102C", "107B", "102D", "084D", "102E", "110E", "108J",
     ]
     by_suite_f: Dict[str, List[Any]] = {s: [] for s in suite_order}
     for f in finding_grades:
@@ -130,7 +130,7 @@ def run_grading_pipeline(repo_path: Path, out_dir: Path) -> Dict[str, Any]:
         if not flist:
             continue
         tc = Counter(x.finding_tier for x in flist)
-        wave = "NEW (v11-v55)" if flist[0].cohort_wave == "NEW_V11_TO_V16" else "CORE (v1-v10)"
+        wave = "NEW (v11-v57)" if flist[0].cohort_wave == "NEW_V11_TO_V16" else "CORE (v1-v10)"
         mean_p = sum(x.composite_priority_score for x in flist) / len(flist)
         lines.append(
             f"| **{s}** | {wave} | {len(flist)} | {tc['A++']} | {tc['A+']} | {tc['A']} | {tc['B']} | {tc['C']} | {tc['D']} | {tc['X']} | {tc['U']} | {tc['M']} | {mean_p:.1f} |"
@@ -150,7 +150,7 @@ def run_grading_pipeline(repo_path: Path, out_dir: Path) -> Dict[str, Any]:
         "",
         f"## 3. Finding-Level Tier Totals (All {len(study_grades)} Studies vs. {len(new_suite_findings)} New v11–v54 Studies vs. {len(conjecture_grades)} Conjectures)",
         "",
-        f"| Finding Tier | All {len(study_grades)} Studies | New {len(new_suite_findings)} Studies (`083E`–`102E`) | {len(conjecture_grades)} Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |",
+        f"| Finding Tier | All {len(study_grades)} Studies | New {len(new_suite_findings)} Studies (`083E`–`108J`) | {len(conjecture_grades)} Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |",
         "| :---: | ---: | ---: | ---: |",
     ]
     for k in ("A++", "A+", "A", "B", "C", "D", "X", "U", "M"):
@@ -158,7 +158,7 @@ def run_grading_pipeline(repo_path: Path, out_dir: Path) -> Dict[str, Any]:
 
     lines += [
         "",
-        f"## 4. Spotlight: Top Findings from the 44 New Suites (`083E`–`102E`, {len(new_suite_findings)} Studies)",
+        f"## 4. Spotlight: Top Findings from the 46 New Suites (`083E`–`108J`, {len(new_suite_findings)} Studies)",
         "",
         "| Study | Suite | Tier | Confounder Flag | Novelty | Impact | Robustness | Priority | Claim Summary |",
         "| :--- | :--- | :---: | :--- | ---: | ---: | ---: | ---: | :--- |",
@@ -249,7 +249,7 @@ def main(argv: List[str] | None = None) -> int:
     if args.command == "run":
         summary = run_grading_pipeline(args.repo, args.out)
         print(
-            f"[enter-grade v{__version__}] Graded {summary['n_studies']} studies ({summary['n_new_studies']} new v11-v55), "
+            f"[enter-grade v{__version__}] Graded {summary['n_studies']} studies ({summary['n_new_studies']} new v11-v57), "
             f"{summary['n_findings']} study findings, {summary['n_conjectures']} conjectures/hypotheses, "
             f"{summary['n_atlas_targets']} Atlas v9 targets, and logged {summary['n_legacy_drift_issues']} drift issues -> {args.out}"
         )

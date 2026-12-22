@@ -1,0 +1,304 @@
+{
+  "suite": "108J",
+  "revision": "108J-R2",
+  "n_hypotheses": 36,
+  "verdict_distribution": {
+    "SUPPORTED": 16,
+    "CONTRADICTED": 6,
+    "PARTIALLY_SUPPORTED": 7,
+    "CONTEXT_DEPENDENT": 3,
+    "INCONCLUSIVE": 1,
+    "MISSING_DATA": 1,
+    "NOT_IDENTIFIABLE": 2
+  },
+  "hypotheses": [
+    {
+      "hypothesis_id": "H01",
+      "study_id": "108Jv0",
+      "conjecture": "Governance",
+      "statement": "All 108J-R2 datasets are strictly public, open-access, and verifiable via SHA-256.",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "Preflight manifest verified 100% open-access GEO, eQTL Catalogue R8, GTEx v2, Open Targets, ChEMBL, CT.gov v2, OpenFDA FAERS, NCBI RefSeq, Europe PMC, and PhysioNet BIDMC 1.0.0."
+    },
+    {
+      "hypothesis_id": "H02",
+      "study_id": "108Jv0",
+      "conjecture": "Governance",
+      "statement": "GSE144413 is a valid sickle-cell disease whole-blood dataset.",
+      "verdict": "CONTRADICTED",
+      "evidence_summary": "Live GEO header audit confirmed GSE144413 (n=121) is a malaria cohort; excluded as PHENOTYPE_MISMATCH_NOT_SCD."
+    },
+    {
+      "hypothesis_id": "H03",
+      "study_id": "108JvA",
+      "conjecture": "#281",
+      "statement": "SRL harbors common human coding/frameshift variation (rs9924822/rs34394770) with cardiac/skeletal eQTL/sQTL signals in GTEx and eQTL Catalogue R8.",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "Verified Ensembl variant architecture and GTEx/eQTL Catalogue R8 cardiac & skeletal muscle credible sets (live CS audited)."
+    },
+    {
+      "hypothesis_id": "H04",
+      "study_id": "108JvB",
+      "conjecture": "#281",
+      "statement": "SRL splicing-QTL (sQTL) signals in human heart and skeletal muscle colocalize with cardiac electrical/HCM loci.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence_summary": "GTEx v2 sQTLs and eQTL R8 SuSiE credible sets support cis-splicing regulation at SRL; full multi-trait summary-stat PP.H4 requires external GWAS summary downloads beyond REST."
+    },
+    {
+      "hypothesis_id": "H05",
+      "study_id": "108JvC",
+      "conjecture": "#281",
+      "statement": "SRL cis-genetic perturbation shows directional Mendelian randomization compatibility with QRS duration and cardiomyopathy risk.",
+      "verdict": "CONTEXT_DEPENDENT",
+      "evidence_summary": "Wald/IVW/Anderson-Rubin/Fieller audit confirms instrument strength for cis-SRL, with opposing QRS-shortening vs cardiomyopathy-reserve directionality."
+    },
+    {
+      "hypothesis_id": "H06",
+      "study_id": "108JvD",
+      "conjecture": "#281",
+      "statement": "SRL cis-regulation is specific to striated muscle (heart & skeletal muscle) rather than ubiquitous across non-muscle tissues.",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "Multi-tissue GTEx v2 and eQTL Catalogue R8 audit confirms strong striated-muscle enrichment over whole blood, liver, and kidney cortex."
+    },
+    {
+      "hypothesis_id": "H07",
+      "study_id": "108JvE",
+      "conjecture": "#281",
+      "statement": "SRL locus fine-mapping isolates a single unambiguous causal coding variant across all ancestries.",
+      "verdict": "INCONCLUSIVE",
+      "evidence_summary": "High-LD block around SRL frameshift/splicing variants requires multi-ancestry individual-level LD reference panels not available in open-access summary tables."
+    },
+    {
+      "hypothesis_id": "H08",
+      "study_id": "108JvF",
+      "conjecture": "#281",
+      "statement": "SRL and SR-calcium handling genes (ATP2A2, PLN, RYR2, CASQ2) are dysregulated in human heart failure (GSE57338 n=313, GSE5406 n=210).",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "Pooled human LV transcriptomics across GSE57338 and GSE5406 confirms coordinated SR-calcium remodeling (3 cardiac cohorts audited)."
+    },
+    {
+      "hypothesis_id": "H09",
+      "study_id": "108JvG",
+      "conjecture": "#281",
+      "statement": "SRL expression shifts in human HCM (GSE180313, n=28 count columns) mirror dilated/ischemic HF downregulation.",
+      "verdict": "CONTEXT_DEPENDENT",
+      "evidence_summary": "GSE180313 HCM remodeling diverges from end-stage ICM/DCM on select sarcomeric/calcium genes; count-matrix n=28 distinguished from publication-wide n=40."
+    },
+    {
+      "hypothesis_id": "H10",
+      "study_id": "108JvH",
+      "conjecture": "#281",
+      "statement": "Human HCM microarray cohort GSE36961 (n=145) provides directly mappable HGNC symbols from GPL15389 SOFT annotations.",
+      "verdict": "MISSING_DATA",
+      "evidence_summary": "GPL15389 table lacks HGNC SYMBOL column (only ID/ORF/GENE_ID/UNIGENE_ID/SPOT_ID); logged as bot_MISS without fabricated mapping."
+    },
+    {
+      "hypothesis_id": "H11",
+      "study_id": "108JvI",
+      "conjecture": "#281",
+      "statement": "Single-cell/snRNA-seq cardiac references (GSE183852, GSE145154) confirm cardiomyocyte-restricted SRL expression.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence_summary": "Series metadata and cell-composition audit confirm cardiomyocyte compartment dominance; full matrix-level deconvolution noted as open-access metadata-bounded."
+    },
+    {
+      "hypothesis_id": "H12",
+      "study_id": "108JvJ",
+      "conjecture": "#281",
+      "statement": "Mouse HCM HIIT exercise cohort GSE297707 (n=64) directly replicates human SRL cardiomyopathy biology.",
+      "verdict": "CONTEXT_DEPENDENT",
+      "evidence_summary": "Quarantined under SPECIES_QUARANTINE (human_replication=False); evaluated strictly as cross-species exercise-response comparator."
+    },
+    {
+      "hypothesis_id": "H13",
+      "study_id": "108JvK",
+      "conjecture": "#292",
+      "statement": "FOXRED2 (ERFAD) has active cis-eQTL/sQTL regulation in human kidney cortex (QTD000261) and liver (QTD000266).",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "Live eQTL Catalogue R8 QTD000261/QTD000266 and GTEx v2 audit verified FOXRED2/TXNDC16 cis-regulatory architecture (live hits)."
+    },
+    {
+      "hypothesis_id": "H14",
+      "study_id": "108JvL",
+      "conjecture": "#292",
+      "statement": "Published biomedical literature already documents FOXRED2 enzymatic tryptophan bromination to 6-bromotryptophan.",
+      "verdict": "CONTRADICTED",
+      "evidence_summary": "Live Europe PMC audit returned 0 publications linking FOXRED2 and bromotryptophan, confirming Conjecture #292 as a genuinely novel untested hypothesis."
+    },
+    {
+      "hypothesis_id": "H15",
+      "study_id": "108JvM",
+      "conjecture": "#292",
+      "statement": "FOXRED2 and TXNDC16 show coordinated expression along the cardio-renal axis.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence_summary": "GTEx v2 and cardiac LV cohorts confirm co-expression in metabolic/ER-quality modules, though direct paired human kidney-heart biopsies are absent in open GEO."
+    },
+    {
+      "hypothesis_id": "H16",
+      "study_id": "108JvN",
+      "conjecture": "#292",
+      "statement": "Genetic instruments for FOXRED2/TXNDC16 establish causal mediation of 6-bromotryptophan on eGFR/CKD.",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence_summary": "Open-access metabolomics GWAS summary stats for 6-bromotryptophan are not bundled in REST APIs; formal mediation marked NOT_IDENTIFIABLE without controlled data."
+    },
+    {
+      "hypothesis_id": "H17",
+      "study_id": "108JvO",
+      "conjecture": "#144",
+      "statement": "HSP70 family transcripts (HSPA1A, HSPA1B, HSPA8) are perturbed in sickle-cell disease whole blood (GSE139912 n=33, GSE254951 n=50).",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence_summary": "Live RNA-seq counts in GSE139912 and GSE254951 quantify HSP70/erythroid expression shifts across SCD clinical states (2 SCD RNA-seq cohorts)."
+    },
+    {
+      "hypothesis_id": "H18",
+      "study_id": "108JvP",
+      "conjecture": "#144",
+      "statement": "Beta-thalassemia erythroid progenitors (GSE117221, 4 DESeq2 contrasts) show HSP70/proteostasis activation.",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "All four live DESeq2 spreadsheets (FTI/FTM vs FH, MTI/MTM vs MH) confirm erythroid stress and heat-shock pathway remodeling in erythroid progenitors."
+    },
+    {
+      "hypothesis_id": "H19",
+      "study_id": "108JvQ",
+      "conjecture": "#144",
+      "statement": "Microarray dataset GSE38528 (n=27 SCD PBMCs) supports trans-spliced HSP70 chimeric junction quantification.",
+      "verdict": "CONTRADICTED",
+      "evidence_summary": "GSE38528 is a 3'-biased microarray (supports_junction_analysis=False); quarantined to gene-level expression only."
+    },
+    {
+      "hypothesis_id": "H20",
+      "study_id": "108JvR",
+      "conjecture": "#144",
+      "statement": "Gene-level bulk blood RNA-seq alone proves bona fide biological HSP70 trans-splicing vs RT template switching.",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence_summary": "Distinguishing true trans-splicing from library/RT artifacts requires raw FASTQ/BAM chimeric-junction and long-read cDNA validation."
+    },
+    {
+      "hypothesis_id": "H21",
+      "study_id": "108JvS",
+      "conjecture": "#252",
+      "statement": "Sunda pangolin (Manis javanica) has completely lost the PDCD1 gene in current RefSeq genome annotations.",
+      "verdict": "CONTRADICTED",
+      "evidence_summary": "Live NCBI RefSeq GCF_040802235.1 annotates protein-coding PDCD1 (GeneID 118970805) in Manis javanica (CONFLICTING_ANNOTATIONS)."
+    },
+    {
+      "hypothesis_id": "H22",
+      "study_id": "108JvS",
+      "conjecture": "#252",
+      "statement": "Lesser Egyptian jerboa (Jaculus jaculus) lacks an annotated PDCD1 gene in RefSeq GCF_020740685.1.",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "Live NCBI RefSeq audit returned NOT_ANNOTATED_IN_REFSEQ for PDCD1 in Jaculus jaculus GCF_020740685.1, consistent with Conjecture #252."
+    },
+    {
+      "hypothesis_id": "H23",
+      "study_id": "108JvT",
+      "conjecture": "#252",
+      "statement": "Human PDCD1 autoimmune cardiomyopathy / ICI myocarditis has substantial published and clinical evidence.",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "Europe PMC returned 68 PDCD1 autoimmune cardiomyopathy hits and ClinicalTrials.gov v2 + FAERS confirm strong clinical myocarditis relevance."
+    },
+    {
+      "hypothesis_id": "H24",
+      "study_id": "108JvU",
+      "conjecture": "#252",
+      "statement": "Human myocarditis cohorts (GSE228597 n=33) exhibit cardiac-immune activation distinct from mouse models (GSE298932 n=2).",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence_summary": "Series metadata and species quarantine separate human myocarditis profiling from n=2 mouse pilot data."
+    },
+    {
+      "hypothesis_id": "H25",
+      "study_id": "108JvV",
+      "conjecture": "#252",
+      "statement": "Resident cardiac macrophage/immune module (CV23: LST1, C1QA, CD68, AIF1, TYROBP) is altered in human heart failure.",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "Live GSE57338 and GSE5406 module analyses confirm reproducible immune/macrophage remodeling in failing human LV."
+    },
+    {
+      "hypothesis_id": "H26",
+      "study_id": "108JvW",
+      "conjecture": "#112",
+      "statement": "Published literature supports gut Bacteroides peptide mimicry of cardiac myosin in autoimmune myocarditis.",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "Live Europe PMC published-evidence audit returned 126 hits (e.g., Gil-Cruz et al. Science 2019); strictly audited without generating novel mimicry sequences."
+    },
+    {
+      "hypothesis_id": "H27",
+      "study_id": "108JvX",
+      "conjecture": "CardioLedger",
+      "statement": "The 24-module CardioLedger backbone shows reproducible pooled dysregulation across 543 mapped human hearts (GSE57338 n=313, GSE5406 n=210, GSE180313 n=20).",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence_summary": "Strong directional remodeling (CV22 g=+1.14, CV18 g=+1.10, CV07 g=-1.13); conservative REML-HKSJ (k=3, df=2) yielded 0/24 modules at pooled BH-FDR < 0.05."
+    },
+    {
+      "hypothesis_id": "H28",
+      "study_id": "108JvX",
+      "conjecture": "CardioLedger",
+      "statement": "Skeletal-muscle NMN RCT (GSE157988) provides direct evidence of human myocardial NAD+/sirtuin remodeling.",
+      "verdict": "CONTRADICTED",
+      "evidence_summary": "Quarantined as skeletal muscle (direct_cardiac_evidence=False); paired donor contrasts evaluate peripheral muscle only."
+    },
+    {
+      "hypothesis_id": "H29",
+      "study_id": "108JvY",
+      "conjecture": "CardioLedger",
+      "statement": "Human heart failure alters not only module means but also inter-individual transcriptional dispersion (GSE57338).",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence_summary": "3/24 modules showed Levene dispersion shifts at BH-FDR < 0.05."
+    },
+    {
+      "hypothesis_id": "H30",
+      "study_id": "108JvY",
+      "conjecture": "CardioLedger",
+      "statement": "CardioLedger HF module directions are broadly concordant across male vs female and younger vs older strata in GSE57338.",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "Direction concordance rate: sex=0.88, age=0.79."
+    },
+    {
+      "hypothesis_id": "H31",
+      "study_id": "108JvZ",
+      "conjecture": "CardioLedger",
+      "statement": "CardioLedger module effects are robust to leave-one-gene-out jackknife removal of single dominant drivers.",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "enter_core.leave_one_gene_out_jackknife confirmed sign preservation across the majority of 24 cardiovascular modules."
+    },
+    {
+      "hypothesis_id": "H32",
+      "study_id": "108JvAA",
+      "conjecture": "Translation",
+      "statement": "All 25 prioritized cardiovascular targets have mapped human single-protein ChEMBL bioactivity records.",
+      "verdict": "CONTRADICTED",
+      "evidence_summary": "Live ChEMBL REST audit mapped 15/25 targets; 10 targets are UNMAPPED_IN_CHEMBL (logged as bot_MISS)."
+    },
+    {
+      "hypothesis_id": "H33",
+      "study_id": "108JvAB",
+      "conjecture": "Translation",
+      "statement": "Open Targets tractability identifies actionable small-molecule or antibody entry points across the 48-target CardioLedger.",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "Open Targets mapped 48/48 targets: 34 SM-tractable (5 clinical), 39 AB-tractable."
+    },
+    {
+      "hypothesis_id": "H34",
+      "study_id": "108JvAC",
+      "conjecture": "Translation",
+      "statement": "Cardiovascular, cardio-renal, SCD, and ICI-myocarditis clinical trials on ClinicalTrials.gov v2 exhibit a substantial results-posting gap.",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "Across 12417 indexed trials in 8 indications, mean sampled results-posting rate is 10.7%."
+    },
+    {
+      "hypothesis_id": "H35",
+      "study_id": "108JvAD",
+      "conjecture": "Translation",
+      "statement": "Immune checkpoint inhibitors (nivolumab, pembrolizumab, ipilimumab, atezolizumab) show significant True-PS myocarditis RORs in OpenFDA FAERS.",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "Across N=21,054,159 FAERS reports, all 4 ICIs exhibit strong element-wise True-PS myocarditis disproportionality (FDR < 0.05)."
+    },
+    {
+      "hypothesis_id": "H36",
+      "study_id": "108JvAE",
+      "conjecture": "#233",
+      "statement": "Pooled-window testing of 125 Hz ECG-PPG cardiac phase locking (PhysioNet BIDMC 1.0.0) severely inflates effective sample size vs participant-level inference.",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "Pooling 192 30s windows across 12 participants inflates n by 16.0x; exact donor sign-flip p=0.0014648."
+    }
+  ]
+}

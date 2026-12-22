@@ -246,9 +246,9 @@ def test_110d_r3_grader_v240_and_drift50() -> None:
     import enter_conjectures
     from enter_conjectures_grader import __version__ as grader_version
 
-    _check(enter_conjectures.__version__ == "55.0.0", f"Expected repo v55.0.0, got {enter_conjectures.__version__}")
-    _check(grader_version == "2.40.0", f"Expected grader v2.40.0, got {grader_version}")
+    _check(enter_conjectures.__version__ == "57.0.0", f"Expected repo v55.0.0, got {enter_conjectures.__version__}")
+    _check(grader_version == "2.42.0", f"Expected grader v2.40.0, got {grader_version}")
     drifts = json.loads((WORK_DIR / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))["issues"]
     drift_ids = {d["issue_id"] for d in drifts}
     _check("DRIFT-50" in drift_ids, "DRIFT-50 missing from grader legacy_drift_audit.json")
-    _check(len(drifts) >= 50, f"Expected >=50 drift issues, got {len(drifts)}")
+    _check(len(drifts) >= 52, f"Expected >=50 drift issues, got {len(drifts)}")

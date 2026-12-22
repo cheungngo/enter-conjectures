@@ -1,0 +1,77 @@
+{
+  "schema": "ENTER-110E-STUDY/1.0",
+  "suite_id": "110E",
+  "suite_revision": "110E-R2",
+  "enter_sis": "4.4",
+  "study_id": "110EvAB",
+  "track": "Track VII \u2014 Pharmacology, Trials & Pharmacovigilance",
+  "timestamp_utc": "2026-12-22T08:57:20Z",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "execution_status": "COMPLETED",
+  "direct_compound_quarantine": true,
+  "component_registry": [
+    {
+      "compound": "Dextromethorphan",
+      "role": "SIGMAR1 agonist / NMDA uncompetitive antagonist",
+      "cgr_component": true,
+      "als_indication_status": "Component of Nuedexta (PBA only, NOT ALS disease modification)",
+      "direct_combination_evidence": false
+    },
+    {
+      "compound": "Quinidine",
+      "role": "CYP2D6 inhibitor (Nuedexta pharmacokinetic booster)",
+      "cgr_component": false,
+      "als_indication_status": "Component of Nuedexta (carries QT prolongation label warning)",
+      "direct_combination_evidence": false
+    },
+    {
+      "compound": "Bupropion / Fluoxetine / Paroxetine / Duloxetine",
+      "role": "CGR CYP2D6 inhibitor class alternatives",
+      "cgr_component": true,
+      "als_indication_status": "Not approved for ALS; distinct pharmacology & DDI profiles (not mutually substitutable)",
+      "direct_combination_evidence": false
+    },
+    {
+      "compound": "Piracetam",
+      "role": "AMPA positive allosteric modulator (racetam)",
+      "cgr_component": true,
+      "als_indication_status": "Not FDA-approved for ALS; no pivotal ALSFRS-R survival trial",
+      "direct_combination_evidence": false
+    },
+    {
+      "compound": "L-Glutamine",
+      "role": "Metabolic glutamate-glutamine cycle substrate",
+      "cgr_component": true,
+      "als_indication_status": "Nutritional/metabolic substrate; distinguished from drug perturbation",
+      "direct_combination_evidence": false
+    },
+    {
+      "compound": "Riluzole",
+      "role": "ALS standard-of-care glutamate release / persistent Na+ modulator",
+      "cgr_component": false,
+      "als_indication_status": "FDA-approved ALS disease-modifying therapy (survival)",
+      "direct_combination_evidence": true
+    },
+    {
+      "compound": "Edaravone",
+      "role": "ALS standard-of-care free-radical scavenger",
+      "cgr_component": false,
+      "als_indication_status": "FDA-approved ALS therapy (ALSFRS-R functional decline)",
+      "direct_combination_evidence": true
+    },
+    {
+      "compound": "Tofersen",
+      "role": "SOD1 antisense oligonucleotide",
+      "cgr_component": false,
+      "als_indication_status": "FDA-approved for SOD1-ALS (accelerated approval via NfL)",
+      "direct_combination_evidence": true
+    }
+  ],
+  "missingness": [
+    {
+      "code": "bot_MISS[DIRECT_COMBINATION_NOT_MEASURED]",
+      "reason": "No public motor-neuron perturbational or randomized ALS clinical dataset directly measures the multi-agent CGR combination (dextromethorphan + non-quinidine CYP2D6 inhibitor + piracetam + L-glutamine)."
+    }
+  ]
+}

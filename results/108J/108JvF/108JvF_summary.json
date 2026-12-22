@@ -1,0 +1,69 @@
+{
+  "study_id": "108JvF",
+  "suite": "108J",
+  "revision": "108J-R2",
+  "enter_sis": "4.4",
+  "timestamp_utc": "2026-12-22T09:37:42.805118+00:00",
+  "title": "Bulk Cardiac SRL Replication Across Independent Human HCM, DCM & ICM Cohorts",
+  "track": "Track II \u2014 Cardiac Expression & Energetics",
+  "conjecture_id": "#281",
+  "verdict": "CONTEXT_DEPENDENT",
+  "n_contrasts_evaluated": 5,
+  "mean_hedges_g_srl": -0.5007,
+  "cohort_contrasts": [
+    {
+      "cohort": "GSE57338",
+      "contrast": "DCM_vs_NF",
+      "gene": "SRL",
+      "present": true,
+      "n1": 82,
+      "n0": 136,
+      "hedges_g": -0.5026,
+      "se": 0.1419,
+      "p_value": 0.0003278223589364126,
+      "beta_disease_adj": -0.037,
+      "p_value_adj": 0.4446072163886392
+    },
+    {
+      "cohort": "GSE57338",
+      "contrast": "ICM_vs_NF",
+      "gene": "SRL",
+      "present": true,
+      "n1": 95,
+      "n0": 136,
+      "hedges_g": -0.4987,
+      "se": 0.1357,
+      "p_value": 0.0010182155753845142,
+      "beta_disease_adj": 0.0947,
+      "p_value_adj": 0.0693786316916916
+    },
+    {
+      "cohort": "GSE5406",
+      "contrast": "DCM_vs_NF",
+      "gene": "SRL",
+      "present": false,
+      "beta_disease_adj": null,
+      "p_value_adj": null
+    },
+    {
+      "cohort": "GSE5406",
+      "contrast": "ICM_vs_NF",
+      "gene": "SRL",
+      "present": false,
+      "beta_disease_adj": null,
+      "p_value_adj": null
+    },
+    {
+      "cohort": "GSE180313",
+      "contrast": "HCM_vs_NF",
+      "gene": "SRL",
+      "present": false,
+      "beta_disease_adj": null,
+      "p_value_adj": null
+    }
+  ],
+  "enter_genomics_algorithms_used": [
+    "enter_core.pool_effects",
+    "enter_core.adjust_pvalues"
+  ]
+}

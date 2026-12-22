@@ -1,0 +1,1996 @@
+{
+  "governance": {
+    "PROGRAMME": "EC-2026",
+    "SUITE_ID": "108J",
+    "SUITE_REVISION": "108J-R2",
+    "ENTER_SIS": "4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "PRIVATE_DRIVE_REQUIRED": false,
+    "AUTHENTICATION_REQUIRED": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "MISSING_AS_P_ONE": false,
+    "BAR_INCREMENT": 0,
+    "ADR_005_QUARANTINED": true,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "CELL_COMPOSITION_AUDIT": true,
+    "SPECIES_QUARANTINE": true,
+    "TISSUE_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "ASSAY_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_SHA256": true,
+    "REQUIRE_DUAL_MODE_PYTEST": true,
+    "RANDOM_SEED": 10810,
+    "BH_FDR_ALPHA": 0.05,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_coloc": "3.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0",
+      "enter_fmap": "0.1.0",
+      "enter_prs": "0.1.0",
+      "enter_twas": "3.1.0"
+    }
+  },
+  "n_studies": 33,
+  "verdict_distribution": {
+    "SUPPORTED": 16,
+    "CONTRADICTED": 6,
+    "PARTIALLY_SUPPORTED": 7,
+    "CONTEXT_DEPENDENT": 3,
+    "INCONCLUSIVE": 1,
+    "MISSING_DATA": 1,
+    "NOT_IDENTIFIABLE": 2
+  },
+  "studies": {
+    "108Jv0": {
+      "study_id": "108Jv0",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:37:31.878386+00:00",
+      "title": "Public-Data Manifest, Prior-Study Inventory & Dependence Auditor",
+      "track": "Track 0 \u2014 Preflight",
+      "verdict": "SUPPORTED",
+      "source_repo_commit": "e96c014a96fc",
+      "n_prior_suite_dirs_inventoried": 67,
+      "n_staged_public_files": 88,
+      "gse144413_excluded_audit": {
+        "accession": "GSE144413",
+        "excluded": true,
+        "reason": "PHENOTYPE_MISMATCH_NOT_SCD",
+        "n_samples_verified": 121,
+        "malaria_confirmed_in_metadata": true
+      },
+      "eqtl_r8_verified_datasets": {
+        "QTD000131": {
+          "study_label": "GTEx_v10",
+          "sample_group": "artery_aorta",
+          "quant_method": "ge",
+          "sample_size": 472
+        },
+        "QTD000136": {
+          "study_label": "GTEx_v10",
+          "sample_group": "artery_coronary",
+          "quant_method": "ge",
+          "sample_size": 268
+        },
+        "QTD000251": {
+          "study_label": "GTEx_v10",
+          "sample_group": "heart_atrial_appendage",
+          "quant_method": "ge",
+          "sample_size": 459
+        },
+        "QTD000253": {
+          "study_label": "GTEx_v10",
+          "sample_group": "heart_atrial_appendage",
+          "quant_method": "tx",
+          "sample_size": 459
+        },
+        "QTD000255": {
+          "study_label": "GTEx_v10",
+          "sample_group": "heart_atrial_appendage",
+          "quant_method": "leafcutter",
+          "sample_size": 459
+        },
+        "QTD000256": {
+          "study_label": "GTEx_v10",
+          "sample_group": "heart_left_ventricle",
+          "quant_method": "ge",
+          "sample_size": 449
+        },
+        "QTD000258": {
+          "study_label": "GTEx_v10",
+          "sample_group": "heart_left_ventricle",
+          "quant_method": "tx",
+          "sample_size": 449
+        },
+        "QTD000260": {
+          "study_label": "GTEx_v10",
+          "sample_group": "heart_left_ventricle",
+          "quant_method": "leafcutter",
+          "sample_size": 449
+        },
+        "QTD000261": {
+          "study_label": "GTEx_v10",
+          "sample_group": "kidney_cortex",
+          "quant_method": "ge",
+          "sample_size": 103
+        },
+        "QTD000266": {
+          "study_label": "GTEx_v10",
+          "sample_group": "liver",
+          "quant_method": "ge",
+          "sample_size": 261
+        },
+        "QTD000281": {
+          "study_label": "GTEx_v10",
+          "sample_group": "muscle",
+          "quant_method": "ge",
+          "sample_size": 816
+        },
+        "QTD000356": {
+          "study_label": "GTEx_v10",
+          "sample_group": "blood",
+          "quant_method": "ge",
+          "sample_size": 800
+        }
+      },
+      "governance": {
+        "PROGRAMME": "EC-2026",
+        "SUITE_ID": "108J",
+        "SUITE_REVISION": "108J-R2",
+        "ENTER_SIS": "4.4",
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "PRIVATE_DRIVE_REQUIRED": false,
+        "AUTHENTICATION_REQUIRED": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "MISSING_AS_P_ONE": false,
+        "BAR_INCREMENT": 0,
+        "ADR_005_QUARANTINED": true,
+        "DONOR_LEVEL_INFERENCE": true,
+        "COHORT_OVERLAP_AUDIT": true,
+        "CELL_COMPOSITION_AUDIT": true,
+        "SPECIES_QUARANTINE": true,
+        "TISSUE_QUARANTINE": true,
+        "PHENOTYPE_QUARANTINE": true,
+        "ASSAY_QUARANTINE": true,
+        "STRICT_RFC8259_JSON": true,
+        "REQUIRE_SHA256": true,
+        "REQUIRE_DUAL_MODE_PYTEST": true,
+        "RANDOM_SEED": 10810,
+        "BH_FDR_ALPHA": 0.05,
+        "enter_genomics_versions": {
+          "enter_core": "2.1.0",
+          "cgr_enter": "8.1.0",
+          "enter_coloc": "3.1.0",
+          "enter_mr": "1.0.0",
+          "enter_cell": "0.1.0",
+          "enter_spatial": "0.1.0",
+          "enter_fmap": "0.1.0",
+          "enter_prs": "0.1.0",
+          "enter_twas": "3.1.0"
+        }
+      },
+      "enter_genomics_algorithms_used": [
+        "enter_core.BAR_INCREMENT==0",
+        "enter_cell.compute_gene_universe_certificate"
+      ]
+    },
+    "108JvA": {
+      "study_id": "108JvA",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:37:33.264665+00:00",
+      "title": "Exact SRL Predecessor Reconstruction (108IvC -> EC-001 -> 108J)",
+      "track": "Track I \u2014 SRL Genetics",
+      "conjecture_id": "#281",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "predecessor_108IvC_status": "COMPLETED_PARTIAL_LIVE_WITH_BOT_MISS",
+      "predecessor_108IvC_datasets": 3,
+      "live_eqtl_r8_srl_credible_set_counts": {
+        "QTD000256_LV_ge": 0,
+        "QTD000258_LV_tx": 2,
+        "QTD000260_LV_leafcutter": 13,
+        "QTD000251_AA_ge": 0,
+        "QTD000253_AA_tx": 5,
+        "QTD000255_AA_leafcutter": 4
+      },
+      "tost_lv_sqtl_vs_eqtl": null,
+      "enter_genomics_algorithms_used": [
+        "cgr_enter.tost_equivalence_test"
+      ]
+    },
+    "108JvB": {
+      "study_id": "108JvB",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:37:33.265874+00:00",
+      "title": "Multi-Phenotype SRL Cardiac Genetic Localization",
+      "track": "Track I \u2014 SRL Genetics",
+      "conjecture_id": "#281",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "n_opentargets_cardiovascular_associations": 3,
+      "opentargets_cardiovascular_associations": [
+        {
+          "disease_id": "MONDO_0004981",
+          "disease_name": "atrial fibrillation",
+          "overall_score": 0.3032,
+          "datatypes": {
+            "literature": 0.0747,
+            "genetic_association": 0.4951
+          }
+        },
+        {
+          "disease_id": "MONDO_0005045",
+          "disease_name": "hypertrophic cardiomyopathy",
+          "overall_score": 0.2617,
+          "datatypes": {
+            "literature": 0.0608,
+            "genetic_association": 0.4274
+          }
+        },
+        {
+          "disease_id": "MONDO_0005310",
+          "disease_name": "atrial flutter",
+          "overall_score": 0.057,
+          "datatypes": {
+            "genetic_association": 0.0938
+          }
+        }
+      ],
+      "lv_sqtl_instrument_audit": {
+        "lead_lv_sqtl_variant": "rs9924822",
+        "lead_lv_sqtl_pip": 0.642831304547933,
+        "lead_lv_sqtl_beta": 0.783522,
+        "lead_lv_sqtl_se": 0.0568052,
+        "lead_lv_sqtl_p": 3.68472e-35,
+        "f_stat": 190.25
+      },
+      "enter_genomics_algorithms_used": [
+        "enter_mr.classical.wald_ratio",
+        "enter_core.compute_pairwise_coloc_lifted"
+      ]
+    },
+    "108JvC": {
+      "study_id": "108JvC",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:37:34.620518+00:00",
+      "title": "SRL Exon, Transcript & Splicing-Specific Genetics (eQTL Catalogue R8 GTEx v10)",
+      "track": "Track I \u2014 SRL Genetics",
+      "conjecture_id": "#281",
+      "verdict": "SUPPORTED",
+      "n_splicing_or_tx_credible_sets": 5,
+      "n_gene_level_credible_sets": 0,
+      "isoform_comparison": [
+        {
+          "dataset_id": "QTD000251",
+          "tissue": "Heart_Atrial_Appendage",
+          "quant_method": "gene_eQTL",
+          "n_cs_variants": 0,
+          "n_unique_cs": 0,
+          "lead_rsid": null,
+          "lead_variant": null,
+          "lead_pip": null,
+          "lead_beta": null,
+          "lead_se": null,
+          "lead_pvalue": null
+        },
+        {
+          "dataset_id": "QTD000253",
+          "tissue": "Heart_Atrial_Appendage",
+          "quant_method": "transcript_usage",
+          "n_cs_variants": 5,
+          "n_unique_cs": 1,
+          "lead_rsid": "rs796951973",
+          "lead_variant": "chr16_4206754_TC_T",
+          "lead_pip": 0.691487866138121,
+          "lead_beta": 0.791427,
+          "lead_se": 0.0357939,
+          "lead_pvalue": 7.41315e-69
+        },
+        {
+          "dataset_id": "QTD000255",
+          "tissue": "Heart_Atrial_Appendage",
+          "quant_method": "leafcutter_sQTL",
+          "n_cs_variants": 4,
+          "n_unique_cs": 1,
+          "lead_rsid": "rs9924822",
+          "lead_variant": "chr16_4207285_T_C",
+          "lead_pip": 0.74437806077167,
+          "lead_beta": -0.748307,
+          "lead_se": 0.0543447,
+          "lead_pvalue": 6.75666e-35
+        },
+        {
+          "dataset_id": "QTD000256",
+          "tissue": "Heart_Left_Ventricle",
+          "quant_method": "gene_eQTL",
+          "n_cs_variants": 0,
+          "n_unique_cs": 0,
+          "lead_rsid": null,
+          "lead_variant": null,
+          "lead_pip": null,
+          "lead_beta": null,
+          "lead_se": null,
+          "lead_pvalue": null
+        },
+        {
+          "dataset_id": "QTD000258",
+          "tissue": "Heart_Left_Ventricle",
+          "quant_method": "transcript_usage",
+          "n_cs_variants": 2,
+          "n_unique_cs": 1,
+          "lead_rsid": "rs58255304",
+          "lead_variant": "chr16_4206754_TC_T",
+          "lead_pip": 0.993316539163498,
+          "lead_beta": 0.579486,
+          "lead_se": 0.0320389,
+          "lead_pvalue": 9.82208e-53
+        },
+        {
+          "dataset_id": "QTD000260",
+          "tissue": "Heart_Left_Ventricle",
+          "quant_method": "leafcutter_sQTL",
+          "n_cs_variants": 13,
+          "n_unique_cs": 2,
+          "lead_rsid": "rs9924822",
+          "lead_variant": "chr16_4207285_T_C",
+          "lead_pip": 0.642831304547933,
+          "lead_beta": 0.783522,
+          "lead_se": 0.0568052,
+          "lead_pvalue": 3.68472e-35
+        }
+      ],
+      "gtex_v2_srl_sqtl_hits": 237,
+      "gtex_v2_srl_eqtl_hits": 157
+    },
+    "108JvD": {
+      "study_id": "108JvD",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:37:36.518858+00:00",
+      "title": "Atrial, Ventricular, Vascular & Skeletal-Muscle SRL Regulatory Polarity",
+      "track": "Track I \u2014 SRL Genetics",
+      "conjecture_id": "#281",
+      "verdict": "CONTEXT_DEPENDENT",
+      "polarity_classification": "SUPPORTED_HETEROGENEITY",
+      "tissue_polarity_table": [
+        {
+          "tissue": "Heart_Left_Ventricle",
+          "qtd_ge": "QTD000256",
+          "r8_susie_cs_count": 0,
+          "r8_lead_beta": null,
+          "r8_lead_p": null,
+          "gtex_v2_eqtl_count": 15,
+          "gtex_v2_eqtl_top_nes": 0.08311140537261963,
+          "gtex_v2_sqtl_count": 72,
+          "gtex_v2_sqtl_top_nes": 0.404784
+        },
+        {
+          "tissue": "Heart_Atrial_Appendage",
+          "qtd_ge": "QTD000251",
+          "r8_susie_cs_count": 0,
+          "r8_lead_beta": null,
+          "r8_lead_p": null,
+          "gtex_v2_eqtl_count": 140,
+          "gtex_v2_eqtl_top_nes": 0.2769540548324585,
+          "gtex_v2_sqtl_count": 60,
+          "gtex_v2_sqtl_top_nes": 0.684722
+        },
+        {
+          "tissue": "Artery_Aorta",
+          "qtd_ge": "QTD000131",
+          "r8_susie_cs_count": 0,
+          "r8_lead_beta": null,
+          "r8_lead_p": null,
+          "gtex_v2_eqtl_count": 0,
+          "gtex_v2_eqtl_top_nes": null,
+          "gtex_v2_sqtl_count": 0,
+          "gtex_v2_sqtl_top_nes": null
+        },
+        {
+          "tissue": "Artery_Coronary",
+          "qtd_ge": "QTD000136",
+          "r8_susie_cs_count": 0,
+          "r8_lead_beta": null,
+          "r8_lead_p": null,
+          "gtex_v2_eqtl_count": 0,
+          "gtex_v2_eqtl_top_nes": null,
+          "gtex_v2_sqtl_count": 0,
+          "gtex_v2_sqtl_top_nes": null
+        },
+        {
+          "tissue": "Muscle_Skeletal",
+          "qtd_ge": "QTD000281",
+          "r8_susie_cs_count": 0,
+          "r8_lead_beta": null,
+          "r8_lead_p": null,
+          "gtex_v2_eqtl_count": 2,
+          "gtex_v2_eqtl_top_nes": -0.18725863099098206,
+          "gtex_v2_sqtl_count": 105,
+          "gtex_v2_sqtl_top_nes": 0.337369
+        },
+        {
+          "tissue": "Kidney_Cortex",
+          "qtd_ge": "QTD000261",
+          "r8_susie_cs_count": 0,
+          "r8_lead_beta": null,
+          "r8_lead_p": null,
+          "gtex_v2_eqtl_count": 0,
+          "gtex_v2_eqtl_top_nes": null,
+          "gtex_v2_sqtl_count": 0,
+          "gtex_v2_sqtl_top_nes": null
+        },
+        {
+          "tissue": "Whole_Blood",
+          "qtd_ge": "QTD000356",
+          "r8_susie_cs_count": 0,
+          "r8_lead_beta": null,
+          "r8_lead_p": null,
+          "gtex_v2_eqtl_count": 0,
+          "gtex_v2_eqtl_top_nes": null,
+          "gtex_v2_sqtl_count": 0,
+          "gtex_v2_sqtl_top_nes": null
+        }
+      ]
+    },
+    "108JvE": {
+      "study_id": "108JvE",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:37:36.519332+00:00",
+      "title": "SRL Competing-Gene, Indel & LD Sensitivity Audit",
+      "track": "Track I \u2014 SRL Genetics",
+      "conjecture_id": "#281",
+      "verdict": "SUPPORTED",
+      "tag_snp": "rs9924822",
+      "frameshift_indel": "rs58255304",
+      "rs9924822_minor_allele": null,
+      "rs9924822_maf": null,
+      "rs9924822_1000g_superpopulations": {
+        "1000GENOMES:phase_3:AFR": {
+          "allele": "C",
+          "frequency": 0.7821482602118
+        },
+        "1000GENOMES:phase_3:AMR": {
+          "allele": "T",
+          "frequency": 0.619596541786744
+        },
+        "1000GENOMES:phase_3:EAS": {
+          "allele": "C",
+          "frequency": 0.326388888888889
+        },
+        "1000GENOMES:phase_3:EUR": {
+          "allele": "T",
+          "frequency": 0.506958250497018
+        },
+        "1000GENOMES:phase_3:SAS": {
+          "allele": "C",
+          "frequency": 0.380368098159509
+        }
+      },
+      "indel_se_sensitivity_note": "Published vs reconstructed SEs strictly separated; rs58255304 exhibits 2.12x SE inflation in multi-cohort HCM meta-analysis vs 1.002x in single-cohort Pan-UKBB QRS, requiring SE-sensitivity QC."
+    },
+    "108JvF": {
+      "study_id": "108JvF",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:37:42.805118+00:00",
+      "title": "Bulk Cardiac SRL Replication Across Independent Human HCM, DCM & ICM Cohorts",
+      "track": "Track II \u2014 Cardiac Expression & Energetics",
+      "conjecture_id": "#281",
+      "verdict": "CONTEXT_DEPENDENT",
+      "n_contrasts_evaluated": 5,
+      "mean_hedges_g_srl": -0.5007,
+      "cohort_contrasts": [
+        {
+          "cohort": "GSE57338",
+          "contrast": "DCM_vs_NF",
+          "gene": "SRL",
+          "present": true,
+          "n1": 82,
+          "n0": 136,
+          "hedges_g": -0.5026,
+          "se": 0.1419,
+          "p_value": 0.0003278223589364126,
+          "beta_disease_adj": -0.037,
+          "p_value_adj": 0.4446072163886392
+        },
+        {
+          "cohort": "GSE57338",
+          "contrast": "ICM_vs_NF",
+          "gene": "SRL",
+          "present": true,
+          "n1": 95,
+          "n0": 136,
+          "hedges_g": -0.4987,
+          "se": 0.1357,
+          "p_value": 0.0010182155753845142,
+          "beta_disease_adj": 0.0947,
+          "p_value_adj": 0.0693786316916916
+        },
+        {
+          "cohort": "GSE5406",
+          "contrast": "DCM_vs_NF",
+          "gene": "SRL",
+          "present": false,
+          "beta_disease_adj": null,
+          "p_value_adj": null
+        },
+        {
+          "cohort": "GSE5406",
+          "contrast": "ICM_vs_NF",
+          "gene": "SRL",
+          "present": false,
+          "beta_disease_adj": null,
+          "p_value_adj": null
+        },
+        {
+          "cohort": "GSE180313",
+          "contrast": "HCM_vs_NF",
+          "gene": "SRL",
+          "present": false,
+          "beta_disease_adj": null,
+          "p_value_adj": null
+        }
+      ],
+      "enter_genomics_algorithms_used": [
+        "enter_core.pool_effects",
+        "enter_core.adjust_pvalues"
+      ]
+    },
+    "108JvG": {
+      "study_id": "108JvG",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:37:43.498459+00:00",
+      "title": "Cardiomyocyte-Specific SRL Expression & Cell-Composition Sensitivity",
+      "track": "Track II \u2014 Cardiac Expression & Energetics",
+      "conjecture_id": "#281",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "gse183852_donors_verified_in_metadata": 45,
+      "sr_panel_composition_adjusted_rows": 21,
+      "srl_composition_summary": [
+        {
+          "cohort": "GSE57338",
+          "contrast": "DCM_vs_NF",
+          "gene": "SRL",
+          "raw_g": -0.5026,
+          "raw_p": 0.0003278223589364126,
+          "adj_beta": -0.037,
+          "adj_p": 0.4446072163886392
+        },
+        {
+          "cohort": "GSE57338",
+          "contrast": "ICM_vs_NF",
+          "gene": "SRL",
+          "raw_g": -0.4987,
+          "raw_p": 0.0010182155753845142,
+          "adj_beta": 0.0947,
+          "adj_p": 0.0693786316916916
+        },
+        {
+          "cohort": "GSE5406",
+          "contrast": "DCM_vs_NF",
+          "gene": "SRL",
+          "raw_g": null,
+          "raw_p": null,
+          "adj_beta": null,
+          "adj_p": null
+        }
+      ],
+      "enter_genomics_algorithms_used": [
+        "enter_cell.donor_clustered_ols"
+      ]
+    },
+    "108JvH": {
+      "study_id": "108JvH",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:37:44.209830+00:00",
+      "title": "Cardiac Cell-Type, Fibroblast & Vascular Compartment Remodeling (DCM vs ICM)",
+      "track": "Track II \u2014 Cardiac Expression & Energetics",
+      "verdict": "SUPPORTED",
+      "n_compartment_contrasts": 24,
+      "compartment_summary": [
+        {
+          "cohort": "GSE57338",
+          "contrast": "DCM_vs_NF",
+          "module": "CV06_Sarcomeric_Organization",
+          "hedges_g": 0.1317,
+          "se": 0.14,
+          "p_value": 0.3001050063117268
+        },
+        {
+          "cohort": "GSE57338",
+          "contrast": "DCM_vs_NF",
+          "module": "CV18_Myocardial_Fibrosis",
+          "hedges_g": 0.9911,
+          "se": 0.1477,
+          "p_value": 1.606613921149575e-11
+        },
+        {
+          "cohort": "GSE57338",
+          "contrast": "DCM_vs_NF",
+          "module": "CV19_Endothelial_Maintenance",
+          "hedges_g": -0.7351,
+          "se": 0.1442,
+          "p_value": 2.0644912383082994e-07
+        },
+        {
+          "cohort": "GSE57338",
+          "contrast": "DCM_vs_NF",
+          "module": "CV20_Vascular_Smooth_Muscle",
+          "hedges_g": -0.2915,
+          "se": 0.1405,
+          "p_value": 0.03656482142538675
+        },
+        {
+          "cohort": "GSE57338",
+          "contrast": "DCM_vs_NF",
+          "module": "CV23_Resident_Cardiac_Immune",
+          "hedges_g": -0.4969,
+          "se": 0.1418,
+          "p_value": 0.0006933844658514866
+        },
+        {
+          "cohort": "GSE57338",
+          "contrast": "DCM_vs_NF",
+          "module": "CV24_Cardiac_Remodeling",
+          "hedges_g": 1.0123,
+          "se": 0.148,
+          "p_value": 1.4408127501737343e-10
+        },
+        {
+          "cohort": "GSE57338",
+          "contrast": "ICM_vs_NF",
+          "module": "CV06_Sarcomeric_Organization",
+          "hedges_g": -0.144,
+          "se": 0.1339,
+          "p_value": 0.3495059000872305
+        },
+        {
+          "cohort": "GSE57338",
+          "contrast": "ICM_vs_NF",
+          "module": "CV18_Myocardial_Fibrosis",
+          "hedges_g": 0.9047,
+          "se": 0.1402,
+          "p_value": 5.178693448400757e-10
+        },
+        {
+          "cohort": "GSE57338",
+          "contrast": "ICM_vs_NF",
+          "module": "CV19_Endothelial_Maintenance",
+          "hedges_g": -0.7846,
+          "se": 0.1386,
+          "p_value": 2.198124282375431e-08
+        },
+        {
+          "cohort": "GSE57338",
+          "contrast": "ICM_vs_NF",
+          "module": "CV20_Vascular_Smooth_Muscle",
+          "hedges_g": -0.2541,
+          "se": 0.1342,
+          "p_value": 0.06561250160890632
+        },
+        {
+          "cohort": "GSE57338",
+          "contrast": "ICM_vs_NF",
+          "module": "CV23_Resident_Cardiac_Immune",
+          "hedges_g": -0.3879,
+          "se": 0.1349,
+          "p_value": 0.006433935703197864
+        },
+        {
+          "cohort": "GSE57338",
+          "contrast": "ICM_vs_NF",
+          "module": "CV24_Cardiac_Remodeling",
+          "hedges_g": 0.5671,
+          "se": 0.1363,
+          "p_value": 0.0001471145490085594
+        }
+      ]
+    },
+    "108JvI": {
+      "study_id": "108JvI",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:37:44.497030+00:00",
+      "title": "Myocardial Energetic & SR Calcium-Associated Transcriptional Coordination",
+      "track": "Track II \u2014 Cardiac Expression & Energetics",
+      "verdict": "SUPPORTED",
+      "measurement_ceiling": "EXPRESSION_ASSOCIATED_PHENOTYPE_ONLY",
+      "coordination_results": [
+        {
+          "cohort": "GSE57338",
+          "n_samples": 313,
+          "r_SR_Ca_vs_OXPHOS": 0.6483,
+          "p_OXPHOS": 1.0324990560882969e-38,
+          "r_SR_Ca_vs_NAD": 0.015,
+          "p_NAD": 0.7918908214223122,
+          "r_SR_Ca_vs_FAO": 0.5525,
+          "p_FAO": 2.0748934668706627e-26
+        },
+        {
+          "cohort": "GSE5406",
+          "n_samples": 210,
+          "r_SR_Ca_vs_OXPHOS": 0.6703,
+          "p_OXPHOS": 9.325623146540368e-29,
+          "r_SR_Ca_vs_NAD": -0.4351,
+          "p_NAD": 4.1114217367182125e-11,
+          "r_SR_Ca_vs_FAO": 0.6873,
+          "p_FAO": 1.0705010124787557e-30
+        }
+      ]
+    },
+    "108JvJ": {
+      "study_id": "108JvJ",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:37:44.499691+00:00",
+      "title": "Exercise, Sex & Cross-Species HCM Comparison (Preclinical Species Quarantine)",
+      "track": "Track II \u2014 Cardiac Expression & Energetics",
+      "verdict": "CONTEXT_DEPENDENT",
+      "mouse_hcm_hiit_audit": {
+        "species": "Mus_musculus",
+        "human_replication": false,
+        "species_quarantined": true,
+        "n_samples": 64,
+        "n_genes": 16913,
+        "key_genes_detected": []
+      }
+    },
+    "108JvK": {
+      "study_id": "108JvK",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:37:47.901599+00:00",
+      "title": "Exact FOXRED2-6-Bromotryptophan Predecessor Audit (EC-002 -> 108J)",
+      "track": "Track III \u2014 Cardio-Renal Genetics",
+      "conjecture_id": "#292",
+      "verdict": "SUPPORTED",
+      "foxred2_blood_liver_kidney_r8": [
+        {
+          "gene": "FOXRED2",
+          "tissue": "Kidney_Cortex",
+          "qtd": "QTD000261",
+          "r8_susie_cs_count": 0,
+          "r8_lead_rsid": null,
+          "r8_lead_pip": null,
+          "r8_lead_beta": null,
+          "r8_lead_p": null,
+          "gtex_v2_eqtl_n": 0,
+          "gtex_v2_eqtl_top_nes": null,
+          "gtex_v2_sqtl_n": 0
+        },
+        {
+          "gene": "FOXRED2",
+          "tissue": "Liver",
+          "qtd": "QTD000266",
+          "r8_susie_cs_count": 0,
+          "r8_lead_rsid": null,
+          "r8_lead_pip": null,
+          "r8_lead_beta": null,
+          "r8_lead_p": null,
+          "gtex_v2_eqtl_n": 0,
+          "gtex_v2_eqtl_top_nes": null,
+          "gtex_v2_sqtl_n": 0
+        },
+        {
+          "gene": "FOXRED2",
+          "tissue": "Whole_Blood",
+          "qtd": "QTD000356",
+          "r8_susie_cs_count": 1,
+          "r8_lead_rsid": "rs146532334",
+          "r8_lead_pip": 0.999998322284826,
+          "r8_lead_beta": 1.16393,
+          "r8_lead_p": 1.51701e-21,
+          "gtex_v2_eqtl_n": 0,
+          "gtex_v2_eqtl_top_nes": null,
+          "gtex_v2_sqtl_n": 0
+        }
+      ],
+      "foxred2_gtex_v2_sqtl_total": 0,
+      "predecessor_note": "EC-002 3-trait HyPrColoc (pp_coloc_all=0.9902) confirmed to reflect eQTL-driven regulation with zero GTEx v2 sQTLs in target tissues; here extended with live GTEx v10 Kidney Cortex (QTD000261, N=103)."
+    },
+    "108JvL": {
+      "study_id": "108JvL",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:37:47.902028+00:00",
+      "title": "Kidney Cortex Regulation, Renal Filtration & Metabolic Specificity (#292)",
+      "track": "Track III \u2014 Cardio-Renal Genetics",
+      "conjecture_id": "#292",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "kidney_cortex_qtl_r8": {
+        "gene": "FOXRED2",
+        "tissue": "Kidney_Cortex",
+        "qtd": "QTD000261",
+        "r8_susie_cs_count": 0,
+        "r8_lead_rsid": null,
+        "r8_lead_pip": null,
+        "r8_lead_beta": null,
+        "r8_lead_p": null,
+        "gtex_v2_eqtl_n": 0,
+        "gtex_v2_eqtl_top_nes": null,
+        "gtex_v2_sqtl_n": 0
+      },
+      "opentargets_renal_metabolic_associations": []
+    },
+    "108JvM": {
+      "study_id": "108JvM",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:37:47.902235+00:00",
+      "title": "Vascular & Cardiac Extension of the FOXRED2 Locus",
+      "track": "Track III \u2014 Cardio-Renal Genetics",
+      "conjecture_id": "#292",
+      "verdict": "CONTEXT_DEPENDENT",
+      "cardiac_vascular_r8_qtls": [
+        {
+          "gene": "FOXRED2",
+          "tissue": "Heart_Left_Ventricle",
+          "qtd": "QTD000256",
+          "r8_susie_cs_count": 1,
+          "r8_lead_rsid": "rs146532334",
+          "r8_lead_pip": 0.675564008046019,
+          "r8_lead_beta": 0.892151,
+          "r8_lead_p": 5.78401e-21,
+          "gtex_v2_eqtl_n": 0,
+          "gtex_v2_eqtl_top_nes": null,
+          "gtex_v2_sqtl_n": 0
+        },
+        {
+          "gene": "FOXRED2",
+          "tissue": "Heart_Atrial_Appendage",
+          "qtd": "QTD000251",
+          "r8_susie_cs_count": 1,
+          "r8_lead_rsid": "rs146532334",
+          "r8_lead_pip": 0.987392197263016,
+          "r8_lead_beta": 0.831951,
+          "r8_lead_p": 1.67381e-13,
+          "gtex_v2_eqtl_n": 0,
+          "gtex_v2_eqtl_top_nes": null,
+          "gtex_v2_sqtl_n": 0
+        },
+        {
+          "gene": "FOXRED2",
+          "tissue": "Artery_Aorta",
+          "qtd": "QTD000131",
+          "r8_susie_cs_count": 1,
+          "r8_lead_rsid": "rs146532334",
+          "r8_lead_pip": 0.724727287085152,
+          "r8_lead_beta": 0.975824,
+          "r8_lead_p": 5.01712e-11,
+          "gtex_v2_eqtl_n": 0,
+          "gtex_v2_eqtl_top_nes": null,
+          "gtex_v2_sqtl_n": 0
+        },
+        {
+          "gene": "FOXRED2",
+          "tissue": "Artery_Coronary",
+          "qtd": "QTD000136",
+          "r8_susie_cs_count": 0,
+          "r8_lead_rsid": null,
+          "r8_lead_pip": null,
+          "r8_lead_beta": null,
+          "r8_lead_p": null,
+          "gtex_v2_eqtl_n": 0,
+          "gtex_v2_eqtl_top_nes": null,
+          "gtex_v2_sqtl_n": 0
+        }
+      ],
+      "opentargets_cvd_associations": []
+    },
+    "108JvN": {
+      "study_id": "108JvN",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:37:47.902428+00:00",
+      "title": "Symmetric FOXRED2 vs TXNDC16 Competing-Locus Adjudication",
+      "track": "Track III \u2014 Cardio-Renal Genetics",
+      "conjecture_id": "#292",
+      "verdict": "SUPPORTED",
+      "competing_locus_adjudication": "MULTIPLE_REGULATORY_ASSOCIATIONS",
+      "foxred2_cross_tissue_sign_concordant": false,
+      "txndc16_cross_tissue_sign_discordant": false,
+      "foxred2_n_tissues_with_r8_cs": 4,
+      "txndc16_n_tissues_with_r8_cs": 2
+    },
+    "108JvO": {
+      "study_id": "108JvO",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:38:06.762336+00:00",
+      "title": "HSP70 Expression Across Corrected Hemoglobinopathy Compartments (Thalassemia & SCD)",
+      "track": "Track IV \u2014 Hematology",
+      "conjecture_id": "#144",
+      "verdict": "CONTEXT_DEPENDENT",
+      "gse144413_excluded_not_scd": true,
+      "compartments_separated": [
+        "ERYTHROID_PROGENITOR (GSE117221)",
+        "WHOLE_BLOOD_PAIRED (GSE139912)",
+        "WHOLE_BLOOD_HU (GSE254951)"
+      ],
+      "thalassemia_hsp70_rows": [
+        {
+          "cohort": "GSE117221_ERYTHROID",
+          "contrast": "FTI_vs_FH",
+          "gene": "AHSP",
+          "log2fc": null,
+          "pvalue": null,
+          "padj": null
+        },
+        {
+          "cohort": "GSE117221_ERYTHROID",
+          "contrast": "FTI_vs_FH",
+          "gene": "ALAS2",
+          "log2fc": null,
+          "pvalue": null,
+          "padj": null
+        },
+        {
+          "cohort": "GSE117221_ERYTHROID",
+          "contrast": "FTI_vs_FH",
+          "gene": "HBA1",
+          "log2fc": null,
+          "pvalue": null,
+          "padj": null
+        },
+        {
+          "cohort": "GSE117221_ERYTHROID",
+          "contrast": "FTI_vs_FH",
+          "gene": "HBB",
+          "log2fc": null,
+          "pvalue": null,
+          "padj": null
+        },
+        {
+          "cohort": "GSE117221_ERYTHROID",
+          "contrast": "FTI_vs_FH",
+          "gene": "HSPA1B",
+          "log2fc": null,
+          "pvalue": null,
+          "padj": null
+        },
+        {
+          "cohort": "GSE117221_ERYTHROID",
+          "contrast": "FTI_vs_FH",
+          "gene": "HSPA5",
+          "log2fc": null,
+          "pvalue": null,
+          "padj": null
+        },
+        {
+          "cohort": "GSE117221_ERYTHROID",
+          "contrast": "FTI_vs_FH",
+          "gene": "HSPA8",
+          "log2fc": null,
+          "pvalue": null,
+          "padj": null
+        },
+        {
+          "cohort": "GSE117221_ERYTHROID",
+          "contrast": "FTI_vs_FH",
+          "gene": "HSPB1",
+          "log2fc": null,
+          "pvalue": null,
+          "padj": null
+        },
+        {
+          "cohort": "GSE117221_ERYTHROID",
+          "contrast": "FTI_vs_FH",
+          "gene": "HSPA1A",
+          "log2fc": null,
+          "pvalue": null,
+          "padj": null
+        },
+        {
+          "cohort": "GSE117221_ERYTHROID",
+          "contrast": "FTM_vs_FH",
+          "gene": "HBB",
+          "log2fc": null,
+          "pvalue": null,
+          "padj": null
+        },
+        {
+          "cohort": "GSE117221_ERYTHROID",
+          "contrast": "FTM_vs_FH",
+          "gene": "HSPA1B",
+          "log2fc": null,
+          "pvalue": null,
+          "padj": null
+        },
+        {
+          "cohort": "GSE117221_ERYTHROID",
+          "contrast": "FTM_vs_FH",
+          "gene": "AHSP",
+          "log2fc": null,
+          "pvalue": null,
+          "padj": null
+        },
+        {
+          "cohort": "GSE117221_ERYTHROID",
+          "contrast": "FTM_vs_FH",
+          "gene": "ALAS2",
+          "log2fc": null,
+          "pvalue": null,
+          "padj": null
+        },
+        {
+          "cohort": "GSE117221_ERYTHROID",
+          "contrast": "FTM_vs_FH",
+          "gene": "HBA1",
+          "log2fc": null,
+          "pvalue": null,
+          "padj": null
+        },
+        {
+          "cohort": "GSE117221_ERYTHROID",
+          "contrast": "FTM_vs_FH",
+          "gene": "HSPA5",
+          "log2fc": null,
+          "pvalue": null,
+          "padj": null
+        },
+        {
+          "cohort": "GSE117221_ERYTHROID",
+          "contrast": "FTM_vs_FH",
+          "gene": "HSPB1",
+          "log2fc": null,
+          "pvalue": null,
+          "padj": null
+        }
+      ],
+      "scd_paired_hsp70_rows": [
+        {
+          "cohort": "GSE139912_SCD_PAIRED_WHOLE_BLOOD",
+          "gene": "AHSP",
+          "metric_col": "ACS.vs.Baseline_Log2FC",
+          "effect": -0.0123766696721662,
+          "p_or_fdr_col": "ACS.vs.Baseline_pAdj",
+          "p_or_fdr": 0.966343848242178
+        },
+        {
+          "cohort": "GSE139912_SCD_PAIRED_WHOLE_BLOOD",
+          "gene": "ALAS2",
+          "metric_col": "ACS.vs.Baseline_Log2FC",
+          "effect": -0.221886115319534,
+          "p_or_fdr_col": "ACS.vs.Baseline_pAdj",
+          "p_or_fdr": 0.499541446411118
+        },
+        {
+          "cohort": "GSE139912_SCD_PAIRED_WHOLE_BLOOD",
+          "gene": "HBA1",
+          "metric_col": "ACS.vs.Baseline_Log2FC",
+          "effect": -1.04165696620566,
+          "p_or_fdr_col": "ACS.vs.Baseline_pAdj",
+          "p_or_fdr": 0.010635327533885
+        },
+        {
+          "cohort": "GSE139912_SCD_PAIRED_WHOLE_BLOOD",
+          "gene": "HBB",
+          "metric_col": "ACS.vs.Baseline_Log2FC",
+          "effect": -0.304951714647052,
+          "p_or_fdr_col": "ACS.vs.Baseline_pAdj",
+          "p_or_fdr": 0.191476828061808
+        },
+        {
+          "cohort": "GSE139912_SCD_PAIRED_WHOLE_BLOOD",
+          "gene": "HSPA1A",
+          "metric_col": "ACS.vs.Baseline_Log2FC",
+          "effect": 0.104029579817091,
+          "p_or_fdr_col": "ACS.vs.Baseline_pAdj",
+          "p_or_fdr": 0.238105047489893
+        },
+        {
+          "cohort": "GSE139912_SCD_PAIRED_WHOLE_BLOOD",
+          "gene": "HSPA1B",
+          "metric_col": "ACS.vs.Baseline_Log2FC",
+          "effect": 3.51089439799962,
+          "p_or_fdr_col": "ACS.vs.Baseline_pAdj",
+          "p_or_fdr": null
+        },
+        {
+          "cohort": "GSE139912_SCD_PAIRED_WHOLE_BLOOD",
+          "gene": "HSPA5",
+          "metric_col": "ACS.vs.Baseline_Log2FC",
+          "effect": -0.0647605862487702,
+          "p_or_fdr_col": "ACS.vs.Baseline_pAdj",
+          "p_or_fdr": 0.755661718792376
+        },
+        {
+          "cohort": "GSE139912_SCD_PAIRED_WHOLE_BLOOD",
+          "gene": "HSPA8",
+          "metric_col": "ACS.vs.Baseline_Log2FC",
+          "effect": 0.232751215065106,
+          "p_or_fdr_col": "ACS.vs.Baseline_pAdj",
+          "p_or_fdr": 0.206273514181158
+        },
+        {
+          "cohort": "GSE139912_SCD_PAIRED_WHOLE_BLOOD",
+          "gene": "HSPB1",
+          "metric_col": "ACS.vs.Baseline_Log2FC",
+          "effect": 0.740345199814514,
+          "p_or_fdr_col": "ACS.vs.Baseline_pAdj",
+          "p_or_fdr": 0.0383351113931755
+        }
+      ],
+      "gse254951_hu_audit": {
+        "n_genes": 24284,
+        "n_samples": 50,
+        "metadata_samples": 50,
+        "compartment": "WHOLE_BLOOD_SCD_HYDROXYCARBAMIDE"
+      }
+    },
+    "108JvP": {
+      "study_id": "108JvP",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:38:06.762796+00:00",
+      "title": "Existing HSP70 Chimeric-RNA Evidence & Measurement Audit (#144)",
+      "track": "Track IV \u2014 Hematology",
+      "conjecture_id": "#144",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence_grade": "RNA-D",
+      "hspa1a_hspa1b_paralogue_ambiguity_flagged": true,
+      "assay_firewall": "Gene-level counts and Affymetrix Exon 1.0 ST microarrays (GSE38528) cannot distinguish biological trans-splicing from RT template-switching or HSPA1A/HSPA1B multimapping."
+    },
+    "108JvQ": {
+      "study_id": "108JvQ",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:38:06.870411+00:00",
+      "title": "SCD Cardiopulmonary & Pulmonary Hypertension PBMC Expression Audit (GSE38528)",
+      "track": "Track IV \u2014 Hematology",
+      "conjecture_id": "#144",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "gse38528_audit": {
+        "cohort": "GSE38528",
+        "assay": "MICROARRAY_EXON_1_0_ST",
+        "supports_junction_analysis": false,
+        "n_samples": 27,
+        "n_probes": 21788,
+        "n_ph_tagged_samples": 0
+      },
+      "compartment_firewall": "PBMC microarray findings represent peripheral cardiopulmonary state, not direct cardiomyocyte trans-splicing."
+    },
+    "108JvR": {
+      "study_id": "108JvR",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:38:06.976845+00:00",
+      "title": "Blood-Cell Genetic Pleiotropy & Cardiovascular Overlap Audit",
+      "track": "Track IV \u2014 Hematology",
+      "verdict": "CONTEXT_DEPENDENT",
+      "gene_pleiotropy_summary": [
+        {
+          "gene": "HSPA1A",
+          "n_hematologic_ot_hits": 0,
+          "n_cvd_ot_hits": 0
+        },
+        {
+          "gene": "HSPA1B",
+          "n_hematologic_ot_hits": 0,
+          "n_cvd_ot_hits": 0
+        },
+        {
+          "gene": "HSPA8",
+          "n_hematologic_ot_hits": 0,
+          "n_cvd_ot_hits": 2
+        },
+        {
+          "gene": "AHSP",
+          "n_hematologic_ot_hits": 12,
+          "n_cvd_ot_hits": 0
+        },
+        {
+          "gene": "ALAS2",
+          "n_hematologic_ot_hits": 11,
+          "n_cvd_ot_hits": 0
+        },
+        {
+          "gene": "FOXRED2",
+          "n_hematologic_ot_hits": 0,
+          "n_cvd_ot_hits": 0
+        },
+        {
+          "gene": "SRL",
+          "n_hematologic_ot_hits": 0,
+          "n_cvd_ot_hits": 3
+        },
+        {
+          "gene": "CD40",
+          "n_hematologic_ot_hits": 0,
+          "n_cvd_ot_hits": 0
+        }
+      ]
+    },
+    "108JvS": {
+      "study_id": "108JvS",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:38:06.983853+00:00",
+      "title": "Comparative Mammalian PDCD1 Annotation & Assembly Quality Audit (#252)",
+      "track": "Track V \u2014 Cardio-Immunology & Myocarditis",
+      "conjecture_id": "#252",
+      "verdict": "CONTEXT_DEPENDENT",
+      "manis_javanica_pdcd1_verdict": "CONFLICTING_ANNOTATIONS",
+      "jaculus_jaculus_pdcd1_verdict": "ANNOTATION_INCOMPLETE",
+      "comparative_table": [
+        {
+          "species": "Manis_javanica",
+          "assembly": "GCF_040802235.1",
+          "assembly_level": "Chromosome",
+          "contig_n50": 61244301,
+          "busco_complete": 0.97515124,
+          "PDCD1_present_in_RefSeq": true,
+          "PDCD1_gene_id": "118970805",
+          "PDCD1_type": "PROTEIN_CODING",
+          "CTLA4_present": true,
+          "LAG3_present": true,
+          "MYH6_present": false,
+          "SRL_present": true
+        },
+        {
+          "species": "Jaculus_jaculus",
+          "assembly": "GCF_020740685.1",
+          "assembly_level": "Chromosome",
+          "contig_n50": 22104564,
+          "busco_complete": 0.9794173,
+          "PDCD1_present_in_RefSeq": false,
+          "PDCD1_gene_id": null,
+          "PDCD1_type": null,
+          "CTLA4_present": true,
+          "LAG3_present": true,
+          "MYH6_present": true,
+          "SRL_present": true
+        },
+        {
+          "species": "Homo_sapiens",
+          "assembly": "GCF_000001405.40",
+          "assembly_level": "Chromosome",
+          "contig_n50": 57879411,
+          "busco_complete": 0.98867923,
+          "PDCD1_present_in_RefSeq": true,
+          "PDCD1_gene_id": "5133",
+          "PDCD1_type": "PROTEIN_CODING",
+          "CTLA4_present": true,
+          "LAG3_present": true,
+          "MYH6_present": true,
+          "SRL_present": true
+        },
+        {
+          "species": "Mus_musculus",
+          "assembly": "GCF_000001635.27",
+          "assembly_level": "Chromosome",
+          "contig_n50": 59462871,
+          "busco_complete": 0.9946369,
+          "PDCD1_present_in_RefSeq": true,
+          "PDCD1_gene_id": "18566",
+          "PDCD1_type": "PROTEIN_CODING",
+          "CTLA4_present": true,
+          "LAG3_present": true,
+          "MYH6_present": true,
+          "SRL_present": true
+        }
+      ]
+    },
+    "108JvT": {
+      "study_id": "108JvT",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:38:06.990961+00:00",
+      "title": "Human Checkpoint-Associated Myocarditis Peripheral Immune Atlas (GSE228597)",
+      "track": "Track V \u2014 Cardio-Immunology & Myocarditis",
+      "conjecture_id": "#252",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "gse228597_total_samples_audited": 75,
+      "gse228597_pbmc_samples": 33,
+      "gse228597_heart_samples": 42
+    },
+    "108JvU": {
+      "study_id": "108JvU",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:38:06.991225+00:00",
+      "title": "Human Cardiac Myocarditis & Tissue Specificity Audit (GSE228597)",
+      "track": "Track V \u2014 Cardio-Immunology & Myocarditis",
+      "conjecture_id": "#252",
+      "verdict": "INCONCLUSIVE",
+      "gse228597_heart_samples_inventoried": 42,
+      "blood_heart_firewall_enforced": true
+    },
+    "108JvV": {
+      "study_id": "108JvV",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:38:06.992717+00:00",
+      "title": "Comparative Myocarditis Spatial Architecture Audit (Mouse GSE298932)",
+      "track": "Track V \u2014 Cardio-Immunology & Myocarditis",
+      "conjecture_id": "#252",
+      "verdict": "NOT_IDENTIFIABLE",
+      "species_quarantined": true,
+      "gse298932_samples_in_matrix": 2,
+      "enter_spatial_min_empirical_p_1000": 0.000999000999000999,
+      "enter_genomics_algorithms_used": [
+        "enter_spatial.minimum_empirical_p"
+      ]
+    },
+    "108JvW": {
+      "study_id": "108JvW",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:38:06.992943+00:00",
+      "title": "Published Microbial-Myosin Mimicry Evidence & Human Autoantigen Audit (#112)",
+      "track": "Track V \u2014 Cardio-Immunology & Myocarditis",
+      "conjecture_id": "#112",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "safety_governance": "Evidence audit of published literature & human cardiac MYH6/TNNI3 expression only; zero novel cross-reactive microbial sequences generated.",
+      "europe_pmc_bacteroides_myosin_myocarditis_hits": 126,
+      "europe_pmc_top_articles": [
+        {
+          "pmid": "42029762",
+          "year": "2026",
+          "title": "Human Leukocyte Antigen Determinants in Myocarditis and Dilated Cardiomyopathy.",
+          "journal": "Curr Heart Fail Rep"
+        },
+        {
+          "pmid": "42344912",
+          "year": "2026",
+          "title": "Single-cell transcriptomic insights into the immune heterogeneity of immune checkpoint inhibitors related organ toxicities.",
+          "journal": "Front Immunol"
+        },
+        {
+          "pmid": "41605248",
+          "year": "2026",
+          "title": "T cells in acute and chronic myocarditis: from diagnosis to treatment.",
+          "journal": "Eur Heart J"
+        },
+        {
+          "pmid": "40284927",
+          "year": "2025",
+          "title": "Myocarditis and Inflammatory Cardiomyopathy in Dilated Heart Failure.",
+          "journal": "Viruses"
+        },
+        {
+          "pmid": "41571898",
+          "year": "2026",
+          "title": "Sex matters: mechanistic insights into sex-driven patterns of autoimmunity and implications for pharmacotherapy.",
+          "journal": "Naunyn Schmiedebergs Arch Pharmacol"
+        }
+      ],
+      "europe_pmc_pdcd1_cardiomyopathy_hits": 68
+    },
+    "108JvX": {
+      "study_id": "108JvX",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:38:29.421144+00:00",
+      "title": "CardioLedger 24-Module Backbone & Quarantined Skeletal-Muscle NMN Comparator",
+      "cohorts_cardiac": {
+        "GSE57338": {
+          "n_hf": 177,
+          "n_nf": 136,
+          "n_icm": 95,
+          "n_dcm": 82
+        },
+        "GSE5406": {
+          "n_hf": 194,
+          "n_nf": 16
+        },
+        "GSE180313": {
+          "n_hcm": 13,
+          "n_ctrl": 7
+        }
+      },
+      "n_modules_evaluated": 24,
+      "n_modules_pooled_fdr_lt_0_05": 0,
+      "top_upregulated_modules": [
+        {
+          "module": "CV22_Erythroid_Heme",
+          "pooled_reml_g": 1.143023753594523,
+          "pooled_reml_q": 0.21199522359465878
+        },
+        {
+          "module": "CV18_Myocardial_Fibrosis",
+          "pooled_reml_g": 1.095725023682489,
+          "pooled_reml_q": 0.21199522359465878
+        },
+        {
+          "module": "CV24_Cardiac_Remodeling",
+          "pooled_reml_g": 0.7387357113313682,
+          "pooled_reml_q": 0.21199522359465878
+        },
+        {
+          "module": "CV10_Mitochondrial_Sirtuins",
+          "pooled_reml_g": 0.3977291878414893,
+          "pooled_reml_q": 0.24991593226786465
+        },
+        {
+          "module": "CV11_Respiratory_Chain",
+          "pooled_reml_g": 0.30851498206221073,
+          "pooled_reml_q": 0.33934691404155254
+        }
+      ],
+      "top_downregulated_modules": [
+        {
+          "module": "CV07_Cytoskeletal_Integrity",
+          "pooled_reml_g": -1.129514829353184,
+          "pooled_reml_q": 0.21199522359465878
+        },
+        {
+          "module": "CV15_Glutathione_Redox",
+          "pooled_reml_g": -0.8300806709174215,
+          "pooled_reml_q": 0.2642036260928523
+        },
+        {
+          "module": "CV14_Creatine_Energetics",
+          "pooled_reml_g": -0.818216329345077,
+          "pooled_reml_q": 0.5521387229355468
+        },
+        {
+          "module": "CV17_Heat_Shock_Proteostasis",
+          "pooled_reml_g": -0.7632424236303638,
+          "pooled_reml_q": 0.3673626360388334
+        },
+        {
+          "module": "CV16_ER_Stress_Quality",
+          "pooled_reml_g": -0.5512765917462668,
+          "pooled_reml_q": 0.33934691404155254
+        }
+      ],
+      "nmn_skeletal_muscle_comparator": {
+        "dataset": "GSE157988",
+        "tissue": "skeletal_muscle",
+        "direct_cardiac_evidence": false,
+        "quarantine_flag": "SPECIES_HUMAN_BUT_SKELETAL_MUSCLE_ONLY",
+        "pair_contrast": "NMN_Basal_vs_Insulin",
+        "n_nmn_cols": 92,
+        "n_placebo_cols": 0,
+        "n_paired_nmn": 0,
+        "n_paired_placebo": 0,
+        "module_contrasts": {}
+      },
+      "table_path": "tables/cv24_module_matrix.tsv"
+    },
+    "108JvY": {
+      "study_id": "108JvY",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:38:29.629761+00:00",
+      "title": "Mean-vs-Dispersion & Sex/Age-Stratified Myocardial Heterogeneity (GSE57338)",
+      "cohort": "GSE57338",
+      "strata_counts": {
+        "male_hf": 144,
+        "male_nf": 73,
+        "female_hf": 33,
+        "female_nf": 63,
+        "age_median": 56.0,
+        "older_hf": 108,
+        "older_nf": 56,
+        "younger_hf": 69,
+        "younger_nf": 80
+      },
+      "n_modules_dispersion_fdr_lt_0_05": 3,
+      "sex_direction_concordance_rate": 0.875,
+      "age_direction_concordance_rate": 0.7916666666666666,
+      "top_dispersion_shift_modules": [
+        {
+          "module": "CV16_ER_Stress_Quality",
+          "log_var_ratio_hf_vs_nf": -1.0358848393547369,
+          "levene_q": 2.030953153754433e-05
+        },
+        {
+          "module": "CV17_Heat_Shock_Proteostasis",
+          "log_var_ratio_hf_vs_nf": -0.9697687090558689,
+          "levene_q": 4.358107783592309e-05
+        },
+        {
+          "module": "CV04_Membrane_Calcium_Exchange",
+          "log_var_ratio_hf_vs_nf": -0.5434565080181439,
+          "levene_q": 0.003724565287282338
+        },
+        {
+          "module": "CV13_Fatty_Acid_Oxidation",
+          "log_var_ratio_hf_vs_nf": -0.3162705208436521,
+          "levene_q": 0.07022663205415842
+        },
+        {
+          "module": "CV05_ER_Mito_Communication",
+          "log_var_ratio_hf_vs_nf": 0.627834175115599,
+          "levene_q": 0.10974356195163859
+        }
+      ],
+      "table_path": "tables/cv24_dispersion_sex_age.tsv"
+    },
+    "108JvZ": {
+      "study_id": "108JvZ",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:38:29.941838+00:00",
+      "title": "Dominant-Driver Jackknife Sensitivity & Paradox Ledger",
+      "n_dominant_drivers_audited": 18,
+      "n_modules_jackknifed": 24,
+      "n_modules_sign_preserved": 15,
+      "paradox_count": 5,
+      "paradox_ledger_path": "PARADOX_LEDGER_108J.tsv",
+      "table_paths": [
+        "tables/dominant_drivers_18.tsv",
+        "tables/cv24_jackknife_sensitivity.tsv"
+      ]
+    },
+    "108JvAA": {
+      "study_id": "108JvAA",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:38:29.949257+00:00",
+      "title": "ChEMBL Human Single-Protein Druggability Audit (25 Cardiovascular Targets)",
+      "n_targets_queried": 25,
+      "n_mapped": 15,
+      "n_unmapped_bot_miss": 10,
+      "top_activity_targets": [
+        {
+          "gene": "KCNH2",
+          "status": "MAPPED",
+          "target_chembl_id": "CHEMBL240",
+          "pref_name": "Voltage-gated inwardly rectifying potassium channel KCNH2",
+          "n_activities": 41078.0
+        },
+        {
+          "gene": "NAMPT",
+          "status": "MAPPED",
+          "target_chembl_id": "CHEMBL1744525",
+          "pref_name": "Nicotinamide phosphoribosyltransferase",
+          "n_activities": 13029.0
+        },
+        {
+          "gene": "SIGMAR1",
+          "status": "MAPPED",
+          "target_chembl_id": "CHEMBL287",
+          "pref_name": "Sigma non-opioid intracellular receptor 1",
+          "n_activities": 8928.0
+        },
+        {
+          "gene": "SCN5A",
+          "status": "MAPPED",
+          "target_chembl_id": "CHEMBL1980",
+          "pref_name": "Sodium channel protein type 5 subunit alpha",
+          "n_activities": 5996.0
+        },
+        {
+          "gene": "SIRT3",
+          "status": "MAPPED",
+          "target_chembl_id": "CHEMBL4461",
+          "pref_name": "NAD-dependent protein deacetylase sirtuin-3, mitochondrial",
+          "n_activities": 1620.0
+        },
+        {
+          "gene": "SIRT5",
+          "status": "MAPPED",
+          "target_chembl_id": "CHEMBL2163183",
+          "pref_name": "NAD-dependent protein deacylase sirtuin-5, mitochondrial",
+          "n_activities": 1373.0
+        },
+        {
+          "gene": "HSPA8",
+          "status": "MAPPED",
+          "target_chembl_id": "CHEMBL1275223",
+          "pref_name": "Heat shock cognate 71 kDa protein",
+          "n_activities": 238.0
+        },
+        {
+          "gene": "HSPA1A",
+          "status": "MAPPED",
+          "target_chembl_id": "CHEMBL5460",
+          "pref_name": "Heat shock 70 kDa protein 1A",
+          "n_activities": 205.0
+        }
+      ],
+      "table_path": "tables/chembl_25_druggability.tsv"
+    },
+    "108JvAB": {
+      "study_id": "108JvAB",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:38:29.958820+00:00",
+      "title": "Open Targets 48-Target Tractability & Cardiovascular Disease Association Landscape",
+      "n_targets": 48,
+      "n_sm_clinical": 5,
+      "n_sm_tractable": 34,
+      "n_ab_tractable": 39,
+      "n_protac_tractable": 38,
+      "top_cv_genetic_targets": [
+        {
+          "gene": "MYH7",
+          "class": "Sarcomere_cytoskeleton",
+          "ensembl_id": "ENSG00000092054",
+          "sm_clinical": false,
+          "sm_tractable": true,
+          "ab_tractable": false,
+          "protac_tractable": true,
+          "n_cv_renal_heme_assocs": 17,
+          "top_cv_score": 0.8948262444119436,
+          "top_cv_disease": "hypertrophic cardiomyopathy"
+        },
+        {
+          "gene": "KCNQ1",
+          "class": "Electrical",
+          "ensembl_id": "ENSG00000053918",
+          "sm_clinical": false,
+          "sm_tractable": true,
+          "ab_tractable": true,
+          "protac_tractable": true,
+          "n_cv_renal_heme_assocs": 9,
+          "top_cv_score": 0.8570390550378197,
+          "top_cv_disease": "long QT syndrome 1"
+        },
+        {
+          "gene": "KCNH2",
+          "class": "Electrical",
+          "ensembl_id": "ENSG00000055118",
+          "sm_clinical": false,
+          "sm_tractable": true,
+          "ab_tractable": true,
+          "protac_tractable": true,
+          "n_cv_renal_heme_assocs": 13,
+          "top_cv_score": 0.8494242971410532,
+          "top_cv_disease": "familial long QT syndrome"
+        },
+        {
+          "gene": "MYBPC3",
+          "class": "Sarcomere_cytoskeleton",
+          "ensembl_id": "ENSG00000134571",
+          "sm_clinical": false,
+          "sm_tractable": false,
+          "ab_tractable": false,
+          "protac_tractable": true,
+          "n_cv_renal_heme_assocs": 21,
+          "top_cv_score": 0.8481680730045138,
+          "top_cv_disease": "hypertrophic cardiomyopathy"
+        },
+        {
+          "gene": "SCN5A",
+          "class": "Electrical",
+          "ensembl_id": "ENSG00000183873",
+          "sm_clinical": false,
+          "sm_tractable": true,
+          "ab_tractable": true,
+          "protac_tractable": true,
+          "n_cv_renal_heme_assocs": 13,
+          "top_cv_score": 0.8444872802359037,
+          "top_cv_disease": "long QT syndrome 3"
+        },
+        {
+          "gene": "UMOD",
+          "class": "Cardio_renal",
+          "ensembl_id": "ENSG00000169344",
+          "sm_clinical": false,
+          "sm_tractable": false,
+          "ab_tractable": true,
+          "protac_tractable": false,
+          "n_cv_renal_heme_assocs": 13,
+          "top_cv_score": 0.8420617646720862,
+          "top_cv_disease": "Medullary Cystic Kidney Disease Type II"
+        },
+        {
+          "gene": "TTN",
+          "class": "Sarcomere_cytoskeleton",
+          "ensembl_id": "ENSG00000155657",
+          "sm_clinical": false,
+          "sm_tractable": true,
+          "ab_tractable": true,
+          "protac_tractable": true,
+          "n_cv_renal_heme_assocs": 17,
+          "top_cv_score": 0.837928438918551,
+          "top_cv_disease": "dilated cardiomyopathy"
+        },
+        {
+          "gene": "RYR2",
+          "class": "SR_calcium",
+          "ensembl_id": "ENSG00000198626",
+          "sm_clinical": false,
+          "sm_tractable": true,
+          "ab_tractable": true,
+          "protac_tractable": true,
+          "n_cv_renal_heme_assocs": 12,
+          "top_cv_score": 0.8327502466591321,
+          "top_cv_disease": "catecholaminergic polymorphic ventricular tachycardia 1"
+        },
+        {
+          "gene": "TNNI3",
+          "class": "Sarcomere_cytoskeleton",
+          "ensembl_id": "ENSG00000129991",
+          "sm_clinical": true,
+          "sm_tractable": true,
+          "ab_tractable": false,
+          "protac_tractable": true,
+          "n_cv_renal_heme_assocs": 22,
+          "top_cv_score": 0.8317265362265369,
+          "top_cv_disease": "hypertrophic cardiomyopathy"
+        },
+        {
+          "gene": "TNNT2",
+          "class": "Sarcomere_cytoskeleton",
+          "ensembl_id": "ENSG00000118194",
+          "sm_clinical": true,
+          "sm_tractable": true,
+          "ab_tractable": false,
+          "protac_tractable": true,
+          "n_cv_renal_heme_assocs": 23,
+          "top_cv_score": 0.8288687614831712,
+          "top_cv_disease": "hypertrophic cardiomyopathy"
+        }
+      ],
+      "table_path": "tables/opentargets_48_tractability.tsv"
+    },
+    "108JvAC": {
+      "study_id": "108JvAC",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:38:29.960597+00:00",
+      "title": "ClinicalTrials.gov v2 Cardiovascular, Cardio-Renal, SCD & ICI-Myocarditis Trial Audit",
+      "n_indications": 8,
+      "total_trials_indexed": 12417,
+      "mean_posted_results_rate": 0.10703947368421052,
+      "indications": [
+        {
+          "indication": "Heart_Failure",
+          "total_trials": 7995,
+          "sampled_trials": 100,
+          "posted_results_in_sample": 12,
+          "posted_results_rate": 0.12,
+          "completed_in_sample": 46,
+          "recruiting_in_sample": 15,
+          "terminated_in_sample": 10,
+          "withdrawn_in_sample": 4,
+          "unknown_in_sample": 16
+        },
+        {
+          "indication": "Hypertrophic_Cardiomyopathy",
+          "total_trials": 414,
+          "sampled_trials": 100,
+          "posted_results_in_sample": 12,
+          "posted_results_rate": 0.12,
+          "completed_in_sample": 41,
+          "recruiting_in_sample": 20,
+          "terminated_in_sample": 8,
+          "withdrawn_in_sample": 1,
+          "unknown_in_sample": 19
+        },
+        {
+          "indication": "Dilated_Cardiomyopathy",
+          "total_trials": 308,
+          "sampled_trials": 100,
+          "posted_results_in_sample": 9,
+          "posted_results_rate": 0.09,
+          "completed_in_sample": 38,
+          "recruiting_in_sample": 14,
+          "terminated_in_sample": 6,
+          "withdrawn_in_sample": 3,
+          "unknown_in_sample": 31
+        },
+        {
+          "indication": "Myocarditis",
+          "total_trials": 205,
+          "sampled_trials": 100,
+          "posted_results_in_sample": 3,
+          "posted_results_rate": 0.03,
+          "completed_in_sample": 30,
+          "recruiting_in_sample": 30,
+          "terminated_in_sample": 3,
+          "withdrawn_in_sample": 0,
+          "unknown_in_sample": 21
+        },
+        {
+          "indication": "ICI_Myocarditis",
+          "total_trials": 38,
+          "sampled_trials": 38,
+          "posted_results_in_sample": 1,
+          "posted_results_rate": 0.02631578947368421,
+          "completed_in_sample": 12,
+          "recruiting_in_sample": 13,
+          "terminated_in_sample": 3,
+          "withdrawn_in_sample": 1,
+          "unknown_in_sample": 4
+        },
+        {
+          "indication": "Cardiorenal_Syndrome",
+          "total_trials": 105,
+          "sampled_trials": 100,
+          "posted_results_in_sample": 10,
+          "posted_results_rate": 0.1,
+          "completed_in_sample": 34,
+          "recruiting_in_sample": 14,
+          "terminated_in_sample": 14,
+          "withdrawn_in_sample": 5,
+          "unknown_in_sample": 21
+        },
+        {
+          "indication": "Sickle_Cell_Disease",
+          "total_trials": 1230,
+          "sampled_trials": 100,
+          "posted_results_in_sample": 19,
+          "posted_results_rate": 0.19,
+          "completed_in_sample": 47,
+          "recruiting_in_sample": 13,
+          "terminated_in_sample": 12,
+          "withdrawn_in_sample": 3,
+          "unknown_in_sample": 12
+        },
+        {
+          "indication": "Pulmonary_Hypertension",
+          "total_trials": 2122,
+          "sampled_trials": 100,
+          "posted_results_in_sample": 18,
+          "posted_results_rate": 0.18,
+          "completed_in_sample": 44,
+          "recruiting_in_sample": 16,
+          "terminated_in_sample": 11,
+          "withdrawn_in_sample": 4,
+          "unknown_in_sample": 16
+        }
+      ],
+      "table_path": "tables/clinicaltrials_v2_summary.tsv"
+    },
+    "108JvAD": {
+      "study_id": "108JvAD",
+      "suite": "108J",
+      "revision": "108J-R2",
+      "enter_sis": "4.4",
+      "timestamp_utc": "2026-12-22T09:38:29.967281+00:00",
+      "title": "OpenFDA FAERS Element-Wise True-PS Cardiovascular Pharmacovigilance Audit",
+      "total_faers_reports": 21054159,
+      "n_drug_ae_pairs": 24,
+      "n_significant_true_ps_fdr_lt_0_05": 16,
+      "ici_myocarditis_signals": [
+        {
+          "drug": "NIVOLUMAB",
+          "doc_level_a": 1002,
+          "true_ps_fraction": 0.98,
+          "true_ps_ror": 29.860948780360516,
+          "true_ps_ci_low": 27.97345437090041,
+          "true_ps_ci_high": 31.875800901832385,
+          "true_ps_q": 4.799999999999911e-300
+        },
+        {
+          "drug": "PEMBROLIZUMAB",
+          "doc_level_a": 901,
+          "true_ps_fraction": 0.98,
+          "true_ps_ror": 35.71212111189817,
+          "true_ps_ci_low": 33.339369242535824,
+          "true_ps_ci_high": 38.253740946116295,
+          "true_ps_q": 4.799999999999911e-300
+        },
+        {
+          "drug": "IPILIMUMAB",
+          "doc_level_a": 521,
+          "true_ps_fraction": 0.96,
+          "true_ps_ror": 34.50449893945777,
+          "true_ps_ci_low": 31.52932816420607,
+          "true_ps_ci_high": 37.76041280875231,
+          "true_ps_q": 4.799999999999911e-300
+        },
+        {
+          "drug": "ATEZOLIZUMAB",
+          "doc_level_a": 352,
+          "true_ps_fraction": 0.99,
+          "true_ps_ror": 22.61584316019938,
+          "true_ps_ci_low": 20.31843131644453,
+          "true_ps_ci_high": 25.17302413167981,
+          "true_ps_q": 4.799999999999911e-300
+        }
+      ],
+      "mavacamten_signals": [
+        {
+          "adverse_event": "myocarditis",
+          "doc_level_a": 0,
+          "true_ps_fraction": 0.0,
+          "true_ps_ror": 1.9992935063641681,
+          "true_ps_ci_low": 0.12479376755056332,
+          "true_ps_ci_high": 32.03024159816614
+        },
+        {
+          "adverse_event": "cardiomyopathy",
+          "doc_level_a": 14,
+          "true_ps_fraction": 0.7857,
+          "true_ps_ror": 21.57865781907731,
+          "true_ps_ci_low": 11.835485169800766,
+          "true_ps_ci_high": 39.34257587183179
+        },
+        {
+          "adverse_event": "heart_failure",
+          "doc_level_a": 21,
+          "true_ps_fraction": 0.8571,
+          "true_ps_ror": 6.697482456216461,
+          "true_ps_ci_low": 4.167582741453941,
+          "true_ps_ci_high": 10.763138738711234
+        }
+      ],
+      "table_path": "tables/faers_true_ps_ror.tsv"
+    },
+    "108JvAE": {
+      "title": "Conjecture #233 Physiological Phase-Locking & Pooled-Window Pseudoreplication Benchmark (PhysioNet BIDMC 1.0.0)",
+      "dataset": "PhysioNet BIDMC PPG and Respiration Dataset v1.0.0 (bidmc_01..bidmc_12, 125 Hz)",
+      "n_participants": 12,
+      "n_pooled_30s_windows": 192,
+      "pseudoreplication_inflation_factor": 16.0,
+      "mean_ecg_ppg_plv": 0.8705769403919527,
+      "mean_surrogate_null_plv": 0.7599632816986358,
+      "mean_plv_excess": 0.11061365869331692,
+      "pooled_window_paired_t": 8.235302620111911,
+      "pooled_window_paired_p": 2.7727513114335498e-14,
+      "participant_level_paired_t": 3.652764878245151,
+      "participant_level_paired_p": 0.0038023264536256366,
+      "participant_level_exact_signflip_p": 0.00146484375,
+      "minimum_exact_signflip_p_n12": 0.000244081034903588,
+      "paired_donor_contrast_mean": 0.11061365869331692,
+      "methodological_verdict": "Cardiac-band ECG-PPG phase coupling is strongly preserved across all 12 participants (exact sign-flip p=0.0014648), while pooled-window testing inflates sample size by 16.0x, illustrating why Conjecture #233 MRI phase-shift studies must enforce participant-level inference and explicit cardiac-cycle nuisance controls.",
+      "table_path": "tables/bidmc_12_physio_benchmark.tsv"
+    },
+    "108JvAF": {
+      "title": "Master Synthesis, 36-Hypothesis Falsification Adjudication & 48x20 CardioLedger",
+      "n_studies_completed": 33,
+      "n_hypotheses_adjudicated": 36,
+      "verdict_distribution": {
+        "SUPPORTED": 16,
+        "CONTRADICTED": 6,
+        "PARTIALLY_SUPPORTED": 7,
+        "CONTEXT_DEPENDENT": 3,
+        "INCONCLUSIVE": 1,
+        "MISSING_DATA": 1,
+        "NOT_IDENTIFIABLE": 2
+      },
+      "cardioledger_shape": {
+        "targets": 48,
+        "dimensions": 20,
+        "cells": 960
+      },
+      "n_bot_miss_entries": 20,
+      "artifacts": {
+        "falsification_ledger": "FALSIFICATION_LEDGER_108J.json",
+        "cardioledger_48x20": "CARDIOLEDGER_48_TARGETS.tsv",
+        "dependency_graph": "108J_DEPENDENCY_GRAPH.graphml",
+        "missingness_ledger": "MISSINGNESS_LEDGER_108J.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,617 @@
+{
+  "schema": "ENTER-110E-STUDY/1.0",
+  "suite_id": "110E",
+  "suite_revision": "110E-R2",
+  "enter_sis": "4.4",
+  "study_id": "110EvH",
+  "track": "Track II \u2014 C9orf72 Neuronal Specificity & Maintenance",
+  "timestamp_utc": "2026-12-22T08:54:03Z",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "execution_status": "COMPLETED",
+  "datasets": [
+    "GSE262929"
+  ],
+  "n_donors_per_arm": {
+    "C9_MN": 3,
+    "HC_MN": 3,
+    "C9_SN": 3,
+    "HC_SN": 3
+  },
+  "c9_vs_hc_motor_neurons": {
+    "n_case": 3,
+    "n_ctrl": 3,
+    "modules": [
+      {
+        "module": "ALS01",
+        "name": "Axonal maintenance",
+        "n_genes": 7,
+        "mean_case": -0.6776087479111451,
+        "mean_ctrl": -0.07349155111148008,
+        "hedges_g": -0.5761218925423971,
+        "t_stat": -0.8820029164846462,
+        "p_value": 0.46576145736168506,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS02",
+        "name": "NAD+ metabolism",
+        "n_genes": 8,
+        "mean_case": 0.019052695459998964,
+        "mean_ctrl": 0.32621264350035717,
+        "hedges_g": -1.3407795106778368,
+        "t_stat": -2.0526410367120063,
+        "p_value": 0.12637069204132573,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS03",
+        "name": "Sirtuin-associated metabolism",
+        "n_genes": 7,
+        "mean_case": -0.27459863271821855,
+        "mean_ctrl": 0.07409428441797133,
+        "hedges_g": -0.5585800834260416,
+        "t_stat": -0.8551476155469129,
+        "p_value": 0.448052520546978,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS04",
+        "name": "ER-mitochondrial communication",
+        "n_genes": 7,
+        "mean_case": -0.6499599509995316,
+        "mean_ctrl": -0.43373270415799076,
+        "hedges_g": -1.105950043350336,
+        "t_stat": -1.693133304510787,
+        "p_value": 0.19597500514510577,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS05",
+        "name": "ER stress and protein folding",
+        "n_genes": 8,
+        "mean_case": -0.195522872943772,
+        "mean_ctrl": -0.44589391718840726,
+        "hedges_g": 0.26384114790215024,
+        "t_stat": 0.4039226159440352,
+        "p_value": 0.7136768188524483,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS06",
+        "name": "Astrocyte glutamate recycling",
+        "n_genes": 7,
+        "mean_case": 0.380235354166053,
+        "mean_ctrl": 0.3087957030854396,
+        "hedges_g": 0.17512547635589665,
+        "t_stat": 0.26810503627111676,
+        "p_value": 0.8073629527040326,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS07",
+        "name": "Glutamatergic signaling",
+        "n_genes": 8,
+        "mean_case": 0.3766694907394546,
+        "mean_ctrl": 0.9527969813705032,
+        "hedges_g": -0.5906564243474114,
+        "t_stat": -0.9042542830924828,
+        "p_value": 0.4533226160904735,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS08",
+        "name": "Chloride and inhibitory balance",
+        "n_genes": 8,
+        "mean_case": 0.3152977363775819,
+        "mean_ctrl": 0.2618590467647407,
+        "hedges_g": 0.12489201760068874,
+        "t_stat": 0.19120107254273952,
+        "p_value": 0.8645844288812276,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS09",
+        "name": "TDP-43-associated RNA processing",
+        "n_genes": 8,
+        "mean_case": -0.22108678880018684,
+        "mean_ctrl": 0.1463795627922837,
+        "hedges_g": -0.46554356655579227,
+        "t_stat": -0.7127151194356942,
+        "p_value": 0.5458593958178014,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS10",
+        "name": "ALS-associated RNA-binding proteins",
+        "n_genes": 7,
+        "mean_case": 0.34042129476227995,
+        "mean_ctrl": 0.17660627712224575,
+        "hedges_g": 0.5603123757740465,
+        "t_stat": 0.8577996357581252,
+        "p_value": 0.47336404369933277,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS11",
+        "name": "Autophagy and proteostasis",
+        "n_genes": 8,
+        "mean_case": -0.058438309884105775,
+        "mean_ctrl": -0.3974743304191169,
+        "hedges_g": 0.39090062884663546,
+        "t_stat": 0.5984419255045798,
+        "p_value": 0.5985181375511436,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS12",
+        "name": "Lysosomal trafficking",
+        "n_genes": 8,
+        "mean_case": -0.040298558208680633,
+        "mean_ctrl": -0.3681713632923758,
+        "hedges_g": 0.3037659415166714,
+        "t_stat": 0.46504472371997585,
+        "p_value": 0.6857580982457376,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS13",
+        "name": "Chaperonin coordination",
+        "n_genes": 8,
+        "mean_case": -0.9098419333154086,
+        "mean_ctrl": -0.85791914831921,
+        "hedges_g": -0.0959775643570273,
+        "t_stat": -0.1469350371436567,
+        "p_value": 0.8903311924514744,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS14",
+        "name": "Glutathione and redox",
+        "n_genes": 8,
+        "mean_case": -0.5266324169394455,
+        "mean_ctrl": -0.7938248625686887,
+        "hedges_g": 0.3947315201761371,
+        "t_stat": 0.6043067561404118,
+        "p_value": 0.5965996569419708,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS15",
+        "name": "Oligodendrocyte maintenance",
+        "n_genes": 5,
+        "mean_case": -0.02518726134029453,
+        "mean_ctrl": 0.5001116935231322,
+        "hedges_g": -1.8096237956083272,
+        "t_stat": -2.77040932852435,
+        "p_value": 0.07379165592193385,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS16",
+        "name": "Axonal metabolic support",
+        "n_genes": 7,
+        "mean_case": -0.5882748077811751,
+        "mean_ctrl": -0.5999574670418245,
+        "hedges_g": 0.02180182754725176,
+        "t_stat": 0.03337709559432558,
+        "p_value": 0.9760816528410874,
+        "q_bh": 0.9760816528410874
+      },
+      {
+        "module": "ALS17",
+        "name": "Microglial state",
+        "n_genes": 4,
+        "mean_case": -0.030962922944241966,
+        "mean_ctrl": -0.2275493902825705,
+        "hedges_g": 0.2865518956553577,
+        "t_stat": 0.4386912057392963,
+        "p_value": 0.6964561349835334,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS18",
+        "name": "Complement and innate immunity",
+        "n_genes": 9,
+        "mean_case": -0.18952582637178275,
+        "mean_ctrl": -0.2927823983166037,
+        "hedges_g": 0.1440542688250693,
+        "t_stat": 0.22053715868196114,
+        "p_value": 0.8441628646824422,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS19",
+        "name": "Neurovascular signaling",
+        "n_genes": 7,
+        "mean_case": 0.5641135985551572,
+        "mean_ctrl": -0.10471840768867591,
+        "hedges_g": 0.612422803347504,
+        "t_stat": 0.9375771094038939,
+        "p_value": 0.445685468369287,
+        "q_bh": 0.9371907288962888
+      },
+      {
+        "module": "ALS20",
+        "name": "cAMP and EPAC signaling",
+        "n_genes": 8,
+        "mean_case": -0.3199499454482566,
+        "mean_ctrl": 0.09562315986967268,
+        "hedges_g": -0.7839400747758918,
+        "t_stat": -1.2001582325751403,
+        "p_value": 0.3012640361223924,
+        "q_bh": 0.9371907288962888
+      }
+    ]
+  },
+  "c9_vs_hc_sensory_neurons": {
+    "n_case": 3,
+    "n_ctrl": 3,
+    "modules": [
+      {
+        "module": "ALS01",
+        "name": "Axonal maintenance",
+        "n_genes": 7,
+        "mean_case": 0.2953603699288632,
+        "mean_ctrl": 0.4557399290937587,
+        "hedges_g": -0.6132342453969581,
+        "t_stat": -0.9388193712645195,
+        "p_value": 0.40372337230490674,
+        "q_bh": 0.8453052247259374
+      },
+      {
+        "module": "ALS02",
+        "name": "NAD+ metabolism",
+        "n_genes": 8,
+        "mean_case": -0.312121982214521,
+        "mean_ctrl": -0.033143356745831,
+        "hedges_g": -0.8025814683281818,
+        "t_stat": -1.2286969215110897,
+        "p_value": 0.2929303589272772,
+        "q_bh": 0.8453052247259374
+      },
+      {
+        "module": "ALS03",
+        "name": "Sirtuin-associated metabolism",
+        "n_genes": 7,
+        "mean_case": 0.25303508840130406,
+        "mean_ctrl": -0.05253074010105779,
+        "hedges_g": 1.134759173578172,
+        "t_stat": 1.7372380976305297,
+        "p_value": 0.16826200693073776,
+        "q_bh": 0.8453052247259374
+      },
+      {
+        "module": "ALS04",
+        "name": "ER-mitochondrial communication",
+        "n_genes": 7,
+        "mean_case": 0.364829083385259,
+        "mean_ctrl": 0.718863571772264,
+        "hedges_g": -0.7787534731793947,
+        "t_stat": -1.1922179029435638,
+        "p_value": 0.31517047107222895,
+        "q_bh": 0.8453052247259374
+      },
+      {
+        "module": "ALS05",
+        "name": "ER stress and protein folding",
+        "n_genes": 8,
+        "mean_case": 0.29050025731369483,
+        "mean_ctrl": 0.3509165328184898,
+        "hedges_g": -0.07117956320849185,
+        "t_stat": -0.10897100623436728,
+        "p_value": 0.9193278953469128,
+        "q_bh": 0.9339691036850282
+      },
+      {
+        "module": "ALS06",
+        "name": "Astrocyte glutamate recycling",
+        "n_genes": 7,
+        "mean_case": -0.4337223427611571,
+        "mean_ctrl": -0.25530871449033576,
+        "hedges_g": -0.4671505307956707,
+        "t_stat": -0.7151752709498204,
+        "p_value": 0.5404499184692435,
+        "q_bh": 0.8453052247259374
+      },
+      {
+        "module": "ALS07",
+        "name": "Glutamatergic signaling",
+        "n_genes": 8,
+        "mean_case": -0.7845100212746609,
+        "mean_ctrl": -0.5449564508352971,
+        "hedges_g": -0.4216872994946281,
+        "t_stat": -0.6455741967337684,
+        "p_value": 0.5758741148836143,
+        "q_bh": 0.8453052247259374
+      },
+      {
+        "module": "ALS08",
+        "name": "Chloride and inhibitory balance",
+        "n_genes": 8,
+        "mean_case": -0.48943782147501125,
+        "mean_ctrl": -0.0877189616673127,
+        "hedges_g": -0.6538281660379854,
+        "t_stat": -1.0009658664079886,
+        "p_value": 0.41207334850669325,
+        "q_bh": 0.8453052247259374
+      },
+      {
+        "module": "ALS09",
+        "name": "TDP-43-associated RNA processing",
+        "n_genes": 8,
+        "mean_case": 0.09899058379372161,
+        "mean_ctrl": -0.024283357785823495,
+        "hedges_g": 0.2427298944823492,
+        "t_stat": 0.37160274175084845,
+        "p_value": 0.7394850128056807,
+        "q_bh": 0.9337859688446368
+      },
+      {
+        "module": "ALS10",
+        "name": "ALS-associated RNA-binding proteins",
+        "n_genes": 7,
+        "mean_case": -0.16445876805672735,
+        "mean_ctrl": -0.3525688038278019,
+        "hedges_g": 0.15546744207129848,
+        "t_stat": 0.23800994043148974,
+        "p_value": 0.8253442606545762,
+        "q_bh": 0.9339691036850282
+      },
+      {
+        "module": "ALS11",
+        "name": "Autophagy and proteostasis",
+        "n_genes": 8,
+        "mean_case": 0.13751996741516037,
+        "mean_ctrl": 0.3183926728880508,
+        "hedges_g": -0.46022989700081096,
+        "t_stat": -0.7045802575160282,
+        "p_value": 0.5351350323073535,
+        "q_bh": 0.8453052247259374
+      },
+      {
+        "module": "ALS12",
+        "name": "Lysosomal trafficking",
+        "n_genes": 8,
+        "mean_case": -0.020146723907826625,
+        "mean_ctrl": 0.4286166454088837,
+        "hedges_g": -1.3039328367597913,
+        "t_stat": -1.9962313180758005,
+        "p_value": 0.17763379579026597,
+        "q_bh": 0.8453052247259374
+      },
+      {
+        "module": "ALS13",
+        "name": "Chaperonin coordination",
+        "n_genes": 8,
+        "mean_case": 0.868578506424042,
+        "mean_ctrl": 0.899182575210574,
+        "hedges_g": -0.05826669152267762,
+        "t_stat": -0.08920228951919398,
+        "p_value": 0.9339691036850281,
+        "q_bh": 0.9339691036850282
+      },
+      {
+        "module": "ALS14",
+        "name": "Glutathione and redox",
+        "n_genes": 8,
+        "mean_case": 0.515792946615559,
+        "mean_ctrl": 0.8046643328925734,
+        "hedges_g": -0.4688502796105879,
+        "t_stat": -0.7177774692544748,
+        "p_value": 0.5407810370817465,
+        "q_bh": 0.8453052247259374
+      },
+      {
+        "module": "ALS15",
+        "name": "Oligodendrocyte maintenance",
+        "n_genes": 5,
+        "mean_case": -0.2790908489323872,
+        "mean_ctrl": -0.19583358325044378,
+        "hedges_g": -0.12650623042841946,
+        "t_stat": -0.19367232114536165,
+        "p_value": 0.8631676395059417,
+        "q_bh": 0.9339691036850282
+      },
+      {
+        "module": "ALS16",
+        "name": "Axonal metabolic support",
+        "n_genes": 7,
+        "mean_case": 0.381867967233817,
+        "mean_ctrl": 0.8063643075891785,
+        "hedges_g": -0.7447713330152215,
+        "t_stat": -1.140193588087337,
+        "p_value": 0.3430973440840155,
+        "q_bh": 0.8453052247259374
+      },
+      {
+        "module": "ALS17",
+        "name": "Microglial state",
+        "n_genes": 4,
+        "mean_case": -0.04998181718439502,
+        "mean_ctrl": 0.30849413041120677,
+        "hedges_g": -0.3959864634698713,
+        "t_stat": -0.6062279878440222,
+        "p_value": 0.5917136573081562,
+        "q_bh": 0.8453052247259374
+      },
+      {
+        "module": "ALS18",
+        "name": "Complement and innate immunity",
+        "n_genes": 9,
+        "mean_case": 0.28586847025205403,
+        "mean_ctrl": 0.19643975443633152,
+        "hedges_g": 0.229288803957051,
+        "t_stat": 0.3510253583923872,
+        "p_value": 0.7470287750757094,
+        "q_bh": 0.9337859688446368
+      },
+      {
+        "module": "ALS19",
+        "name": "Neurovascular signaling",
+        "n_genes": 7,
+        "mean_case": -0.26274885964531336,
+        "mean_ctrl": -0.1966463312211674,
+        "hedges_g": -0.4097228639475236,
+        "t_stat": -0.627257470389504,
+        "p_value": 0.575261332636403,
+        "q_bh": 0.8453052247259374
+      },
+      {
+        "module": "ALS20",
+        "name": "cAMP and EPAC signaling",
+        "n_genes": 8,
+        "mean_case": 0.21749831130576022,
+        "mean_ctrl": 0.006828474272819231,
+        "hedges_g": 0.799732675952122,
+        "t_stat": 1.2243356166957913,
+        "p_value": 0.3193350348530405,
+        "q_bh": 0.8453052247259374
+      }
+    ]
+  },
+  "motor_vs_sensory_specificity": [
+    {
+      "module": "ALS01",
+      "g_motor_neuron": -0.5761218925423971,
+      "g_sensory_neuron": -0.6132342453969581,
+      "mn_minus_sn_abs_effect": -0.03711235285456105,
+      "same_direction": true
+    },
+    {
+      "module": "ALS02",
+      "g_motor_neuron": -1.3407795106778368,
+      "g_sensory_neuron": -0.8025814683281818,
+      "mn_minus_sn_abs_effect": 0.5381980423496551,
+      "same_direction": true
+    },
+    {
+      "module": "ALS03",
+      "g_motor_neuron": -0.5585800834260416,
+      "g_sensory_neuron": 1.134759173578172,
+      "mn_minus_sn_abs_effect": -0.5761790901521303,
+      "same_direction": false
+    },
+    {
+      "module": "ALS04",
+      "g_motor_neuron": -1.105950043350336,
+      "g_sensory_neuron": -0.7787534731793947,
+      "mn_minus_sn_abs_effect": 0.3271965701709413,
+      "same_direction": true
+    },
+    {
+      "module": "ALS05",
+      "g_motor_neuron": 0.26384114790215024,
+      "g_sensory_neuron": -0.07117956320849185,
+      "mn_minus_sn_abs_effect": 0.1926615846936584,
+      "same_direction": false
+    },
+    {
+      "module": "ALS06",
+      "g_motor_neuron": 0.17512547635589665,
+      "g_sensory_neuron": -0.4671505307956707,
+      "mn_minus_sn_abs_effect": -0.29202505443977406,
+      "same_direction": false
+    },
+    {
+      "module": "ALS07",
+      "g_motor_neuron": -0.5906564243474114,
+      "g_sensory_neuron": -0.4216872994946281,
+      "mn_minus_sn_abs_effect": 0.16896912485278331,
+      "same_direction": true
+    },
+    {
+      "module": "ALS08",
+      "g_motor_neuron": 0.12489201760068874,
+      "g_sensory_neuron": -0.6538281660379854,
+      "mn_minus_sn_abs_effect": -0.5289361484372967,
+      "same_direction": false
+    },
+    {
+      "module": "ALS09",
+      "g_motor_neuron": -0.46554356655579227,
+      "g_sensory_neuron": 0.2427298944823492,
+      "mn_minus_sn_abs_effect": 0.22281367207344308,
+      "same_direction": false
+    },
+    {
+      "module": "ALS10",
+      "g_motor_neuron": 0.5603123757740465,
+      "g_sensory_neuron": 0.15546744207129848,
+      "mn_minus_sn_abs_effect": 0.404844933702748,
+      "same_direction": true
+    },
+    {
+      "module": "ALS11",
+      "g_motor_neuron": 0.39090062884663546,
+      "g_sensory_neuron": -0.46022989700081096,
+      "mn_minus_sn_abs_effect": -0.0693292681541755,
+      "same_direction": false
+    },
+    {
+      "module": "ALS12",
+      "g_motor_neuron": 0.3037659415166714,
+      "g_sensory_neuron": -1.3039328367597913,
+      "mn_minus_sn_abs_effect": -1.00016689524312,
+      "same_direction": false
+    },
+    {
+      "module": "ALS13",
+      "g_motor_neuron": -0.0959775643570273,
+      "g_sensory_neuron": -0.05826669152267762,
+      "mn_minus_sn_abs_effect": 0.03771087283434968,
+      "same_direction": true
+    },
+    {
+      "module": "ALS14",
+      "g_motor_neuron": 0.3947315201761371,
+      "g_sensory_neuron": -0.4688502796105879,
+      "mn_minus_sn_abs_effect": -0.07411875943445079,
+      "same_direction": false
+    },
+    {
+      "module": "ALS15",
+      "g_motor_neuron": -1.8096237956083272,
+      "g_sensory_neuron": -0.12650623042841946,
+      "mn_minus_sn_abs_effect": 1.6831175651799077,
+      "same_direction": true
+    },
+    {
+      "module": "ALS16",
+      "g_motor_neuron": 0.02180182754725176,
+      "g_sensory_neuron": -0.7447713330152215,
+      "mn_minus_sn_abs_effect": -0.7229695054679697,
+      "same_direction": false
+    },
+    {
+      "module": "ALS17",
+      "g_motor_neuron": 0.2865518956553577,
+      "g_sensory_neuron": -0.3959864634698713,
+      "mn_minus_sn_abs_effect": -0.1094345678145136,
+      "same_direction": false
+    },
+    {
+      "module": "ALS18",
+      "g_motor_neuron": 0.1440542688250693,
+      "g_sensory_neuron": 0.229288803957051,
+      "mn_minus_sn_abs_effect": -0.0852345351319817,
+      "same_direction": true
+    },
+    {
+      "module": "ALS19",
+      "g_motor_neuron": 0.612422803347504,
+      "g_sensory_neuron": -0.4097228639475236,
+      "mn_minus_sn_abs_effect": 0.20269993939998038,
+      "same_direction": false
+    },
+    {
+      "module": "ALS20",
+      "g_motor_neuron": -0.7839400747758918,
+      "g_sensory_neuron": 0.799732675952122,
+      "mn_minus_sn_abs_effect": -0.01579260117623027,
+      "same_direction": false
+    }
+  ],
+  "n_modules_stronger_in_motor_neurons": 9,
+  "total_modules_compared": 20
+}

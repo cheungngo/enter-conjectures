@@ -1145,4 +1145,42 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
                 )
             )
 
+
+    # DRIFT-51: Suite 110E-R2 (v56.0.0, 33 ALS/FTLD Studies: 110Ev0 + 110EvA-110EvAF) portability, dual-schema manifest & grader integration
+    p_110e = repo / "results" / "110E" / "FALSIFICATION_LEDGER_110E.json"
+    if p_110e.is_file():
+        d_110e = json.loads(p_110e.read_text(encoding="utf-8"))
+        if int(d_110e.get("n_hypotheses_total", 0)) == 30:
+            issues.append(
+                LegacyDriftRecord(
+                    issue_id="DRIFT-51",
+                    severity="HIGH",
+                    category="SUITE_110E_R2_PORTABILITY_DUAL_MANIFEST_AND_GRADER",
+                    affected_entity="Suite 110E (110Ev0 + 110EvA-110EvAF, enter_110e_common.py, run_110e_part8_adjudication.py, Programme_110E_33Studies_R2.ipynb)",
+                    source_artifact="results/110E/FALSIFICATION_LEDGER_110E.json",
+                    reported_value="Raw Suite 110E-R2 bundle had container-specific fallback paths in enter_110e_common.py and notebook cell 1, json.dumps without allow_nan=False in curl_json, top-level FIG_DIR.mkdir in run_110e_part8_adjudication.py, and single-schema SHA256_MANIFEST_110E.json.",
+                    verified_value="Fixed in v56.0.0: scrubbed all hardcoded paths to repo-relative/tempfile defaults, added allow_nan=False to curl_json, moved FIG_DIR.mkdir lazily into run_track8(), upgraded SHA256_MANIFEST_110E.json to dual-schema ENTER-SHA256-MANIFEST/2.0 (58 sealed files, 16 300-DPI figures, 700-cell atlas, 30-hypothesis falsification ledger), and added verify/summary/run CLI + 46/46 dual-mode tests.",
+                    resolution_in_grader="Grader v2.41.0 ingests all 33 live Suite 110E-R2 studies across 1,034 total studies (56 suites, 775 new v11-v56 studies), enforcing epistemic firewalls (Houseman 450K lambda_GC 1.414->1.067, C02 NOT_IDENTIFIABLE, anatomical/lineage/MHC/PBA quarantines).",
+                )
+            )
+
+
+    # DRIFT-52: Suite 108J-R2 (v57.0.0, 33 Cardiovascular/Cardio-Renal/Hematology/Physiology Studies) portability, dual-schema manifest & grader integration
+    p_108j = repo / "results" / "108J" / "FALSIFICATION_LEDGER_108J.json"
+    if p_108j.is_file():
+        d_108j = json.loads(p_108j.read_text(encoding="utf-8"))
+        if int(d_108j.get("n_hypotheses", 0)) == 36:
+            issues.append(
+                LegacyDriftRecord(
+                    issue_id="DRIFT-52",
+                    severity="HIGH",
+                    category="SUITE_108J_R2_PORTABILITY_DUAL_MANIFEST_AND_GRADER",
+                    affected_entity="Suite 108J (108Jv0 + 108JvA-108JvAF, enter_108j_common.py, Programme_108J_33Studies.ipynb, SHA256_MANIFEST_108J.json)",
+                    source_artifact="results/108J/FALSIFICATION_LEDGER_108J.json",
+                    reported_value="Raw Suite 108J-R2 bundle had 3 hardcoded temp paths in enter_108j_common.py, Colab Drive mount paths in notebook cell 0, and single-schema SHA256_MANIFEST_108J.json.",
+                    verified_value="Fixed in v57.0.0: replaced hardcoded paths in enter_108j_common.py with tempfile.gettempdir()/repo-relative defaults, scrubbed notebook cell 0 to env-driven EC2026_108J_DRIVE_ROOT, upgraded SHA256_MANIFEST_108J.json to dual-schema ENTER-SHA256-MANIFEST/2.0 (84 sealed files, 18 300-DPI figures, 960-cell CardioLedger, 36-hypothesis falsification ledger), and added verify/summary/run CLI + 9/9 dual-mode tests.",
+                    resolution_in_grader="Grader v2.42.0 ingests all 33 live Suite 108J-R2 studies across 1,067 total studies (57 suites, 808 new v11-v57 studies), including live SRL cardiac sQTLs, GSE144413 malaria exclusion, pangolin PDCD1 GeneID 118970805 correction, OpenFDA FAERS True-PS ICI myocarditis (nivolumab ROR=29.86), and PhysioNet BIDMC 1.0.0 ECG-PPG PLV=0.871 (p=0.001465).",
+                )
+            )
+
     return issues

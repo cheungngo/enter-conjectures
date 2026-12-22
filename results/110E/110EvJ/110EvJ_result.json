@@ -1,0 +1,103 @@
+{
+  "schema": "ENTER-110E-STUDY/1.0",
+  "suite_id": "110E",
+  "suite_revision": "110E-R2",
+  "enter_sis": "4.4",
+  "study_id": "110EvJ",
+  "track": "Track II \u2014 C9orf72 Neuronal Specificity & Maintenance",
+  "timestamp_utc": "2026-12-22T08:54:04Z",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "execution_status": "COMPLETED",
+  "claim_id": "H09 / Predecessor C02",
+  "measurement_class": "MAINTENANCE_EXPRESSION_SCORE",
+  "functional_reserve_measured": false,
+  "functional_reserve_estimate": null,
+  "scientific_verdict": "NOT_IDENTIFIABLE",
+  "missingness": [
+    {
+      "code": "bot_MISS[NO_DIRECT_FUNCTIONAL_RESERVE]",
+      "reason": "Public GEO datasets measure baseline/maturation RNA abundance, not direct Ca2+ buffering, Seahorse respiratory reserve, or survival under stress."
+    },
+    {
+      "code": "bot_MISS[NO_DIRECT_NAD_MEASUREMENT]",
+      "reason": "No paired public NAD+/NADH metabolomics assay available."
+    },
+    {
+      "code": "bot_MISS[NO_DIRECT_SIRT5_ACTIVITY]",
+      "reason": "No direct SIRT5 desuccinylase enzymatic assay in public cohorts."
+    }
+  ],
+  "expression_maintenance_synthesis": [
+    {
+      "module": "ALS01",
+      "name": "Axonal maintenance",
+      "g_gse143743_isogenic_mn": -2.8418067807699305,
+      "g_gse262929_c9_mn": -0.5761218925423971,
+      "g_gse201407_div42_mn": -0.25778078104051955,
+      "mean_expression_effect": -1.2252364847842825,
+      "measurement_class": "MAINTENANCE_EXPRESSION_SCORE",
+      "direct_functional_reserve_measured": false
+    },
+    {
+      "module": "ALS02",
+      "name": "NAD+ metabolism",
+      "g_gse143743_isogenic_mn": 9.281262132156696,
+      "g_gse262929_c9_mn": -1.3407795106778368,
+      "g_gse201407_div42_mn": -0.8231314688878635,
+      "mean_expression_effect": 2.3724503841969984,
+      "measurement_class": "MAINTENANCE_EXPRESSION_SCORE",
+      "direct_functional_reserve_measured": false
+    },
+    {
+      "module": "ALS03",
+      "name": "Sirtuin-associated metabolism",
+      "g_gse143743_isogenic_mn": -2.3053045849068567,
+      "g_gse262929_c9_mn": -0.5585800834260416,
+      "g_gse201407_div42_mn": -0.837479368111374,
+      "mean_expression_effect": -1.2337880121480909,
+      "measurement_class": "MAINTENANCE_EXPRESSION_SCORE",
+      "direct_functional_reserve_measured": false
+    },
+    {
+      "module": "ALS04",
+      "name": "ER-mitochondrial communication",
+      "g_gse143743_isogenic_mn": 3.402205387845015,
+      "g_gse262929_c9_mn": -1.105950043350336,
+      "g_gse201407_div42_mn": -0.3119597323930808,
+      "mean_expression_effect": 0.6614318707005329,
+      "measurement_class": "MAINTENANCE_EXPRESSION_SCORE",
+      "direct_functional_reserve_measured": false
+    },
+    {
+      "module": "ALS05",
+      "name": "ER stress and protein folding",
+      "g_gse143743_isogenic_mn": 1.9400894046379027,
+      "g_gse262929_c9_mn": 0.26384114790215024,
+      "g_gse201407_div42_mn": 0.38010254137178245,
+      "mean_expression_effect": 0.8613443646372785,
+      "measurement_class": "MAINTENANCE_EXPRESSION_SCORE",
+      "direct_functional_reserve_measured": false
+    },
+    {
+      "module": "ALS11",
+      "name": "Autophagy and proteostasis",
+      "g_gse143743_isogenic_mn": 0.570147419736929,
+      "g_gse262929_c9_mn": 0.39090062884663546,
+      "g_gse201407_div42_mn": -0.9953541651580281,
+      "mean_expression_effect": -0.0114353721914879,
+      "measurement_class": "MAINTENANCE_EXPRESSION_SCORE",
+      "direct_functional_reserve_measured": false
+    },
+    {
+      "module": "ALS13",
+      "name": "Chaperonin coordination",
+      "g_gse143743_isogenic_mn": 6.767462313013297,
+      "g_gse262929_c9_mn": -0.0959775643570273,
+      "g_gse201407_div42_mn": 0.275052771501128,
+      "mean_expression_effect": 2.315512506719133,
+      "measurement_class": "MAINTENANCE_EXPRESSION_SCORE",
+      "direct_functional_reserve_measured": false
+    }
+  ]
+}

@@ -1,0 +1,4970 @@
+{
+  "n_targets": 35,
+  "n_dimensions": 20,
+  "n_total_cells": 700,
+  "status_counts": {
+    "OBSERVED": 573,
+    "MISSING": 127
+  },
+  "targets": [
+    "SARM1",
+    "NMNAT2",
+    "NEFL",
+    "NEFM",
+    "SIRT5",
+    "SIRT3",
+    "NAMPT",
+    "SLC25A3",
+    "SIGMAR1",
+    "ITPR3",
+    "VDAC1",
+    "SLC1A2",
+    "SLC1A3",
+    "GLUL",
+    "GRIN1",
+    "SLC12A5",
+    "C9orf72",
+    "SOD1",
+    "FUS",
+    "TARDBP",
+    "STMN2",
+    "UNC13A",
+    "KALRN",
+    "TBK1",
+    "OPTN",
+    "SQSTM1",
+    "VCP",
+    "CD40",
+    "TREM2",
+    "CX3CR1",
+    "C4A",
+    "RAPGEF3",
+    "MAPK3",
+    "MTHFR",
+    "ASAP1"
+  ],
+  "dimensions": [
+    "germline_association",
+    "fine_mapping_evidence",
+    "gene_expression_colocalization",
+    "splicing_colocalization",
+    "genetic_instrument_support",
+    "cns_immune_regulatory_polarity",
+    "motor_neuron_expression",
+    "astrocyte_expression",
+    "oligodendrocyte_expression",
+    "microglial_expression",
+    "spatial_localization",
+    "c9orf72_genotype_association",
+    "maturation_sensitivity",
+    "als_ftd_specificity",
+    "dna_methylation",
+    "peripheral_immune_evidence",
+    "serum_ev_protein_evidence",
+    "pharmacological_evidence",
+    "clinical_evidence",
+    "independent_replication_robustness"
+  ],
+  "cells": [
+    {
+      "target": "SARM1",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS01",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS01",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS01",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS01",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "SARM1",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "gse315972_isoseq_n_isoforms=None",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "SARM1",
+      "dimension": "pharmacological_evidence",
+      "status": "OBSERVED",
+      "value": "chembl_human_verified=True",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "clinical_evidence",
+      "status": "OBSERVED",
+      "value": "CT_V2_AND_FAERS_AUDITED_PBA_FIREWALL",
+      "missingness_witness": null
+    },
+    {
+      "target": "SARM1",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "LODO_DRIVER_15_16OF16_PRESERVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=0,sqtl_cs=3",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=3,max_pip=0.961906095305457",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS01,ALS02",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS01,ALS02",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS01,ALS02",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS01,ALS02",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "clinical_evidence",
+      "status": "OBSERVED",
+      "value": "CT_V2_AND_FAERS_AUDITED_PBA_FIREWALL",
+      "missingness_witness": null
+    },
+    {
+      "target": "NMNAT2",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS01,ALS02",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFL",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFL",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=1,sqtl_cs=0",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFL",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=1,max_pip=0.0682242486214963",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFL",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFL",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFL",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFL",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS01",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFL",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS01",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFL",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS01",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFL",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFL",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS01",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFL",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "NEFL",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFL",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFL",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFL",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "CNS_TRANSCRIPT_ENRICHED",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFL",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "NEFL",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "NEFL",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "NEFL",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "LODO_DRIVER_15_16OF16_PRESERVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFM",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFM",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFM",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFM",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFM",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFM",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFM",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS01",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFM",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS01",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFM",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS01",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFM",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFM",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS01",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFM",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "NEFM",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFM",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFM",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFM",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "NEFM",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "NEFM",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "NEFM",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "NEFM",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "LODO_DRIVER_15_16OF16_PRESERVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=3,sqtl_cs=2",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=3,max_pip=0.999865364848734",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=2,max_pip=0.999799628948787",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "cns_cs=3,imm_cs=1_tissue_specific_lead",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS03",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS03",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS03",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "young2019_imm_cs=1",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS03",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "gse315972_isoseq_n_isoforms=None",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "SHARED_EXPRESSION",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "pharmacological_evidence",
+      "status": "OBSERVED",
+      "value": "chembl_human_verified=True",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "SIRT5",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "LODO_DRIVER_15_16OF16_PRESERVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=2,sqtl_cs=7",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=2,max_pip=0.651805692394073",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=7,max_pip=0.986524537489893",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "cns_cs=2,imm_cs=2_tissue_specific_lead",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS03",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS03",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS03",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "young2019_imm_cs=2",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS03",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "SHARED_EXPRESSION",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "SIRT3",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS03",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "immune_only_cs=1",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS02",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS02",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS02",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "young2019_imm_cs=1",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS02",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "PERIPHERAL_TRANSCRIPT_ENRICHED",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "pharmacological_evidence",
+      "status": "OBSERVED",
+      "value": "chembl_human_verified=True",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "clinical_evidence",
+      "status": "OBSERVED",
+      "value": "CT_V2_AND_FAERS_AUDITED_PBA_FIREWALL",
+      "missingness_witness": null
+    },
+    {
+      "target": "NAMPT",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS02",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS16",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS16",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS16",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS16",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "SLC25A3",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS16",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS04",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS04",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS04",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS04",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "gse315972_isoseq_n_isoforms=None",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "pharmacological_evidence",
+      "status": "OBSERVED",
+      "value": "chembl_human_verified=True",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "clinical_evidence",
+      "status": "OBSERVED",
+      "value": "CT_V2_AND_FAERS_AUDITED_PBA_FIREWALL",
+      "missingness_witness": null
+    },
+    {
+      "target": "SIGMAR1",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "LODO_DRIVER_15_16OF16_PRESERVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "immune_only_cs=3",
+      "missingness_witness": null
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS04",
+      "missingness_witness": null
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS04",
+      "missingness_witness": null
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS04",
+      "missingness_witness": null
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "young2019_imm_cs=3",
+      "missingness_witness": null
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS04",
+      "missingness_witness": null
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "PERIPHERAL_TRANSCRIPT_ENRICHED",
+      "missingness_witness": null
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "ITPR3",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS04",
+      "missingness_witness": null
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS04",
+      "missingness_witness": null
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS04",
+      "missingness_witness": null
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS04",
+      "missingness_witness": null
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS04",
+      "missingness_witness": null
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "VDAC1",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS04",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS06",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS06",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS06",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS06",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "pharmacological_evidence",
+      "status": "OBSERVED",
+      "value": "chembl_human_verified=True",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "SLC1A2",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "LODO_DRIVER_15_16OF16_PRESERVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=0,sqtl_cs=4",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=4,max_pip=1.0",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS06",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS06",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS06",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS06",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "SLC1A3",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS06",
+      "missingness_witness": null
+    },
+    {
+      "target": "GLUL",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "GLUL",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "GLUL",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "GLUL",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "GLUL",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "GLUL",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "GLUL",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS06",
+      "missingness_witness": null
+    },
+    {
+      "target": "GLUL",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS06",
+      "missingness_witness": null
+    },
+    {
+      "target": "GLUL",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS06",
+      "missingness_witness": null
+    },
+    {
+      "target": "GLUL",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "GLUL",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS06",
+      "missingness_witness": null
+    },
+    {
+      "target": "GLUL",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "GLUL",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "GLUL",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "GLUL",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "GLUL",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "GLUL",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "GLUL",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "GLUL",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "GLUL",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "LODO_DRIVER_15_16OF16_PRESERVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS07",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS07",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS07",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS07",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "GSE116622_SIG_JUNCTION_HIT",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "pharmacological_evidence",
+      "status": "OBSERVED",
+      "value": "chembl_human_verified=True",
+      "missingness_witness": null
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "GRIN1",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS07",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=1,sqtl_cs=7",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=1,max_pip=0.439352839829663",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=7,max_pip=0.867856777039623",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS08",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS08",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS08",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS08",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "CNS_TRANSCRIPT_ENRICHED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "SLC12A5",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS08",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=6,sqtl_cs=5",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=6,max_pip=0.999865622315171",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=5,max_pip=0.993290787595953",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS12",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS12",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS12",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS12",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "GSE116622_SIG_JUNCTION_HIT",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "CNS_TRANSCRIPT_ENRICHED",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "clinical_evidence",
+      "status": "OBSERVED",
+      "value": "CT_V2_AND_FAERS_AUDITED_PBA_FIREWALL",
+      "missingness_witness": null
+    },
+    {
+      "target": "C9orf72",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "LODO_DRIVER_15_16OF16_PRESERVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=0,sqtl_cs=2",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=2,max_pip=0.698684472328537",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS14",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS14",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS14",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS14",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "SOD1",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "SOD1",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "SOD1",
+      "dimension": "clinical_evidence",
+      "status": "OBSERVED",
+      "value": "CT_V2_AND_FAERS_AUDITED_PBA_FIREWALL",
+      "missingness_witness": null
+    },
+    {
+      "target": "SOD1",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS14",
+      "missingness_witness": null
+    },
+    {
+      "target": "FUS",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "FUS",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "FUS",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "FUS",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "FUS",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "FUS",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "FUS",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS10",
+      "missingness_witness": null
+    },
+    {
+      "target": "FUS",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS10",
+      "missingness_witness": null
+    },
+    {
+      "target": "FUS",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS10",
+      "missingness_witness": null
+    },
+    {
+      "target": "FUS",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "FUS",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS10",
+      "missingness_witness": null
+    },
+    {
+      "target": "FUS",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "FUS",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "FUS",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "FUS",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "FUS",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "FUS",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "FUS",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "FUS",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "FUS",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS10",
+      "missingness_witness": null
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "gse315972_isoseq_n_isoforms=None",
+      "missingness_witness": null
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "TARDBP",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "LODO_DRIVER_15_16OF16_PRESERVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS01,ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS01,ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS01,ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS01,ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "STMN2",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "gse315972_isoseq_n_isoforms=None",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "STMN2",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "STMN2",
+      "dimension": "clinical_evidence",
+      "status": "OBSERVED",
+      "value": "CT_V2_AND_FAERS_AUDITED_PBA_FIREWALL",
+      "missingness_witness": null
+    },
+    {
+      "target": "STMN2",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "LODO_DRIVER_15_16OF16_PRESERVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=0,sqtl_cs=1",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=1,max_pip=0.965039111505031",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "gse315972_isoseq_n_isoforms=None",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "clinical_evidence",
+      "status": "OBSERVED",
+      "value": "CT_V2_AND_FAERS_AUDITED_PBA_FIREWALL",
+      "missingness_witness": null
+    },
+    {
+      "target": "UNC13A",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "LODO_DRIVER_15_16OF16_PRESERVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "KALRN",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "KALRN",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "KALRN",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "KALRN",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "KALRN",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "KALRN",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "KALRN",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "KALRN",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "KALRN",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "KALRN",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "KALRN",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "KALRN",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "KALRN",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "KALRN",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "gse315972_isoseq_n_isoforms=None",
+      "missingness_witness": null
+    },
+    {
+      "target": "KALRN",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "KALRN",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "KALRN",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "KALRN",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "KALRN",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "KALRN",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS09",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=0,sqtl_cs=1",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=1,max_pip=0.27122253695979",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "TBK1",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "GSE116622_SIG_JUNCTION_HIT",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "TBK1",
+      "dimension": "pharmacological_evidence",
+      "status": "OBSERVED",
+      "value": "chembl_human_verified=True",
+      "missingness_witness": null
+    },
+    {
+      "target": "TBK1",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "TBK1",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "OPTN",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "OPTN",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=0,sqtl_cs=1",
+      "missingness_witness": null
+    },
+    {
+      "target": "OPTN",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "OPTN",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=1,max_pip=0.997173701113996",
+      "missingness_witness": null
+    },
+    {
+      "target": "OPTN",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "OPTN",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "immune_only_cs=1",
+      "missingness_witness": null
+    },
+    {
+      "target": "OPTN",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "OPTN",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "OPTN",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "OPTN",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "young2019_imm_cs=1",
+      "missingness_witness": null
+    },
+    {
+      "target": "OPTN",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "OPTN",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "OPTN",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "OPTN",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "OPTN",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "OPTN",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "PERIPHERAL_TRANSCRIPT_ENRICHED",
+      "missingness_witness": null
+    },
+    {
+      "target": "OPTN",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "OPTN",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "OPTN",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "OPTN",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "SQSTM1",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "VCP",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "VCP",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "VCP",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "VCP",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "VCP",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "VCP",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "VCP",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "VCP",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "VCP",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "VCP",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "VCP",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "VCP",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "VCP",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "VCP",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "VCP",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "VCP",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "VCP",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "VCP",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "VCP",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "VCP",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS11",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=2,sqtl_cs=0",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=2,max_pip=0.880519878018008",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "cns_cs=2,imm_cs=1_tissue_specific_lead",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS19",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS19",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS19",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "young2019_imm_cs=1",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS19",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "CD40",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "SHARED_EXPRESSION",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "CD40",
+      "dimension": "pharmacological_evidence",
+      "status": "OBSERVED",
+      "value": "chembl_human_verified=True",
+      "missingness_witness": null
+    },
+    {
+      "target": "CD40",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "CD40",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS19",
+      "missingness_witness": null
+    },
+    {
+      "target": "TREM2",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "AUDITED_EUR_CROSS_NESTED",
+      "missingness_witness": null
+    },
+    {
+      "target": "TREM2",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "NO_CNS_R8_SUSIE_CS",
+      "missingness_witness": null
+    },
+    {
+      "target": "TREM2",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "TREM2",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "TREM2",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "NO_R8_CNS_INSTRUMENT",
+      "missingness_witness": null
+    },
+    {
+      "target": "TREM2",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "TREM2",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS17",
+      "missingness_witness": null
+    },
+    {
+      "target": "TREM2",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS17",
+      "missingness_witness": null
+    },
+    {
+      "target": "TREM2",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS17",
+      "missingness_witness": null
+    },
+    {
+      "target": "TREM2",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "TREM2",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS17",
+      "missingness_witness": null
+    },
+    {
+      "target": "TREM2",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "TREM2",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "TREM2",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "TREM2",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "TREM2",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "ORIGIN_UNRESOLVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "TREM2",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "TREM2",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "TREM2",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "TREM2",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS17",
+      "missingness_witness": null
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=0,sqtl_cs=3",
+      "missingness_witness": null
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=3,max_pip=0.966833883035795",
+      "missingness_witness": null
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "immune_only_cs=1",
+      "missingness_witness": null
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS17",
+      "missingness_witness": null
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS17",
+      "missingness_witness": null
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS17",
+      "missingness_witness": null
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "young2019_imm_cs=1",
+      "missingness_witness": null
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS17",
+      "missingness_witness": null
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "PERIPHERAL_TRANSCRIPT_ENRICHED",
+      "missingness_witness": null
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "CX3CR1",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "lodo_module:ALS17",
+      "missingness_witness": null
+    },
+    {
+      "target": "C4A",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "MHC_COMPLEX_LOCUS_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "C4A",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=3,sqtl_cs=0",
+      "missingness_witness": null
+    },
+    {
+      "target": "C4A",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=3,max_pip=0.195075288207831",
+      "missingness_witness": null
+    },
+    {
+      "target": "C4A",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "C4A",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "C4A",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "C4A",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS18",
+      "missingness_witness": null
+    },
+    {
+      "target": "C4A",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS18",
+      "missingness_witness": null
+    },
+    {
+      "target": "C4A",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS18",
+      "missingness_witness": null
+    },
+    {
+      "target": "C4A",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "C4A",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS18",
+      "missingness_witness": null
+    },
+    {
+      "target": "C4A",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "C4A",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "C4A",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "C4A",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "C4A",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "CNS_TRANSCRIPT_ENRICHED",
+      "missingness_witness": null
+    },
+    {
+      "target": "C4A",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "C4A",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "C4A",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "C4A",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "LODO_DRIVER_15_16OF16_PRESERVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=4,sqtl_cs=5",
+      "missingness_witness": null
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=4,max_pip=0.254180913010441",
+      "missingness_witness": null
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=5,max_pip=0.964248673613064",
+      "missingness_witness": null
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "gse143743_gse262929_panel:ALS20",
+      "missingness_witness": null
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS20",
+      "missingness_witness": null
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "gse330130_lumbar_121881_nuclei:ALS20",
+      "missingness_witness": null
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "spatial_localization",
+      "status": "OBSERVED",
+      "value": "gse288365_module_mapped:ALS20",
+      "missingness_witness": null
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "gse315972_isoseq_n_isoforms=None",
+      "missingness_witness": null
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "CNS_TRANSCRIPT_ENRICHED",
+      "missingness_witness": null
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "RAPGEF3",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "LODO_DRIVER_15_16OF16_PRESERVED",
+      "missingness_witness": null
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=2,sqtl_cs=1",
+      "missingness_witness": null
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=2,max_pip=0.313637657657483",
+      "missingness_witness": null
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=1,max_pip=0.188176062825556",
+      "missingness_witness": null
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "audited_mn_background",
+      "missingness_witness": null
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "audited_lumbar_snrna",
+      "missingness_witness": null
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "audited_lumbar_snrna",
+      "missingness_witness": null
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "spatial_localization",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[GSE330224_SPOT_MATRIX_NOT_BULK_DOWNLOADED]"
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "CNS_TRANSCRIPT_ENRICHED",
+      "missingness_witness": null
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "MAPK3",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "AUDITED_NON_DRIVER",
+      "missingness_witness": null
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=4,sqtl_cs=2",
+      "missingness_witness": null
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=4,max_pip=0.843086715029211",
+      "missingness_witness": null
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=2,max_pip=0.999907314082091",
+      "missingness_witness": null
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "cns_cs=4,imm_cs=1_tissue_specific_lead",
+      "missingness_witness": null
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "audited_mn_background",
+      "missingness_witness": null
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "audited_lumbar_snrna",
+      "missingness_witness": null
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "audited_lumbar_snrna",
+      "missingness_witness": null
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "young2019_imm_cs=1",
+      "missingness_witness": null
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "spatial_localization",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[GSE330224_SPOT_MATRIX_NOT_BULK_DOWNLOADED]"
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "SHARED_EXPRESSION",
+      "missingness_witness": null
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "MTHFR",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "AUDITED_NON_DRIVER",
+      "missingness_witness": null
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "germline_association",
+      "status": "OBSERVED",
+      "value": "CNS_QTL_LINKED",
+      "missingness_witness": null
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "fine_mapping_evidence",
+      "status": "OBSERVED",
+      "value": "ge_cs=2,sqtl_cs=0",
+      "missingness_witness": null
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "gene_expression_colocalization",
+      "status": "OBSERVED",
+      "value": "n_cs=2,max_pip=0.965318637238267",
+      "missingness_witness": null
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "splicing_colocalization",
+      "status": "OBSERVED",
+      "value": "NO_CNS_SQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "genetic_instrument_support",
+      "status": "OBSERVED",
+      "value": "R8_INSTRUMENT_AVAILABLE",
+      "missingness_witness": null
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "cns_immune_regulatory_polarity",
+      "status": "OBSERVED",
+      "value": "NO_IMMUNE_EQTL_CS_R8",
+      "missingness_witness": null
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "motor_neuron_expression",
+      "status": "OBSERVED",
+      "value": "audited_mn_background",
+      "missingness_witness": null
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "astrocyte_expression",
+      "status": "OBSERVED",
+      "value": "audited_lumbar_snrna",
+      "missingness_witness": null
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "oligodendrocyte_expression",
+      "status": "OBSERVED",
+      "value": "audited_lumbar_snrna",
+      "missingness_witness": null
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "microglial_expression",
+      "status": "OBSERVED",
+      "value": "audited_microglia_panel",
+      "missingness_witness": null
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "spatial_localization",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[GSE330224_SPOT_MATRIX_NOT_BULK_DOWNLOADED]"
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "c9orf72_genotype_association",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[TARGET_NOT_IN_GSE67196_MATRIX]"
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "maturation_sensitivity",
+      "status": "OBSERVED",
+      "value": "STAGE_DEPENDENT_LOW_STABILITY_RHO_0.017_0.108",
+      "missingness_witness": null
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "als_ftd_specificity",
+      "status": "OBSERVED",
+      "value": "FTD_SYNAPTOSOME_QUARANTINED",
+      "missingness_witness": null
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "dna_methylation",
+      "status": "OBSERVED",
+      "value": "GSE239901_450K_HOUSEMAN_ATTENUATED_1.414_TO_1.067",
+      "missingness_witness": null
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "peripheral_immune_evidence",
+      "status": "OBSERVED",
+      "value": "CNS_TRANSCRIPT_ENRICHED",
+      "missingness_witness": null
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "serum_ev_protein_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[EV_ORIGIN_UNRESOLVED]"
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "pharmacological_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NOT_IN_8_TARGET_TRANSLATIONAL_SUBPANEL]"
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "clinical_evidence",
+      "status": "MISSING",
+      "value": null,
+      "missingness_witness": "bot_MISS[NO_TARGET_SPECIFIC_ALS_RCT_IN_SUBPANEL]"
+    },
+    {
+      "target": "ASAP1",
+      "dimension": "independent_replication_robustness",
+      "status": "OBSERVED",
+      "value": "AUDITED_NON_DRIVER",
+      "missingness_witness": null
+    }
+  ]
+}

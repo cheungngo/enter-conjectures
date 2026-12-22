@@ -1,0 +1,103 @@
+suite: "108J"
+revision: "108J-R2"
+programme: "EC-2026"
+enter_sis: "4.4"
+public_data_only: true
+controlled_access_data: false
+synthetic_biological_observations: false
+
+datasets:
+  cardiac_expression:
+    - id: GSE57338
+      platform: GPL11532
+      tissue: human_left_ventricle
+      n_samples: 313
+      groups: [ICM, DCM, NF]
+      url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE57nnn/GSE57338/matrix/GSE57338_series_matrix.txt.gz"
+    - id: GSE5406
+      platform: GPL96
+      tissue: human_left_ventricle
+      n_samples: 210
+      groups: [ICM, DCM, NF]
+      url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE54nnn/GSE5406/matrix/GSE5406_series_matrix.txt.gz"
+    - id: GSE180313
+      platform: RNA-seq
+      tissue: human_left_ventricle
+      n_samples_readcounts: 20
+      groups: [HCM_myectomy, Donor_control]
+      note: "Readcounts matrix contains 20 sample columns (13 M* HCM + 7 D* Donor) plus 8 annotation columns; distinguished from publication-wide n=40."
+      url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE180nnn/GSE180313/suppl/GSE180313_readcounts.txt.gz"
+    - id: GSE36961
+      platform: GPL15389
+      tissue: human_left_ventricle
+      n_samples: 145
+      note: "GPL15389 lacks HGNC SYMBOL column; logged as bot_MISS without fabricated mapping."
+      url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE36nnn/GSE36961/matrix/GSE36961_series_matrix.txt.gz"
+    - id: GSE297707
+      species: Mus_musculus
+      quarantine: SPECIES_QUARANTINE
+      human_replication: false
+      n_samples: 64
+      url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE297nnn/GSE297707/suppl/GSE297707_raw_counts.txt.gz"
+
+  skeletal_muscle_comparator:
+    - id: GSE157988
+      tissue: human_skeletal_muscle
+      quarantine: TISSUE_QUARANTINE
+      direct_cardiac_evidence: false
+      n_samples: 92
+      url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE157nnn/GSE157988/suppl/GSE157988_NMN_all.gene_counts.xlsx"
+
+  hematology:
+    - id: GSE139912
+      tissue: human_whole_blood
+      phenotype: Sickle_Cell_Disease_paired
+      n_samples: 33
+      url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE139nnn/GSE139912/suppl/GSE139912_AllData_180702_RNAseq_TruSeq_Kopp_drop_low_Results.xlsx"
+    - id: GSE254951
+      tissue: human_whole_blood
+      phenotype: Sickle_Cell_Disease_hydroxycarbamide
+      n_samples: 50
+      url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254951/suppl/GSE254951_geo_normalized_counts.txt.gz"
+    - id: GSE117221
+      tissue: human_erythroid_progenitors
+      phenotype: Beta_Thalassemia
+      n_samples: 49
+      url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE117nnn/GSE117221/suppl/"
+    - id: GSE38528
+      platform: microarray
+      supports_junction_analysis: false
+      n_samples: 27
+      url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE38nnn/GSE38528/matrix/GSE38528_series_matrix.txt.gz"
+    - id: GSE144413
+      status: EXCLUDED_PHENOTYPE_MISMATCH_NOT_SCD
+      actual_phenotype: Malaria
+      n_samples: 121
+
+  eqtl_catalogue_r8:
+    base_url: "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/susie/QTS000015/"
+    datasets: [QTD000251, QTD000253, QTD000255, QTD000256, QTD000258, QTD000260, QTD000261, QTD000266, QTD000281, QTD000356, QTD000131, QTD000136]
+
+  rest_and_graphql_apis:
+    - name: Ensembl_REST_GRCh38
+      url: "https://rest.ensembl.org"
+    - name: GTEx_Portal_API_v2
+      url: "https://gtexportal.org/api/v2"
+    - name: Open_Targets_Platform_GraphQL
+      url: "https://api.platform.opentargets.org/api/v4/graphql"
+    - name: ChEMBL_REST_API
+      url: "https://www.ebi.ac.uk/chembl/api/data"
+    - name: ClinicalTrials_gov_API_v2
+      url: "https://clinicaltrials.gov/api/v2/studies"
+    - name: OpenFDA_FAERS
+      url: "https://api.fda.gov/drug/event.json"
+    - name: NCBI_Datasets_v2
+      url: "https://api.ncbi.nlm.nih.gov/datasets/v2"
+    - name: Europe_PMC_REST
+      url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+
+  physiology:
+    - id: PhysioNet_BIDMC_1.0.0
+      n_participants: 12
+      sampling_rate_hz: 125
+      url: "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/"

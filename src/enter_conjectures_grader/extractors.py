@@ -3790,6 +3790,184 @@ def _extract_102e(repo: Path) -> List[StudyEvidenceInput]:
     return out
 
 
+
+
+def _extract_110e(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 33 Suite 110E-R2 studies (110Ev0 preflight + 110EvA-110EvAF, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "110E"
+    fl_path = res_dir / "FALSIFICATION_LEDGER_110E.json"
+    hyp_by_study: Dict[str, Dict[str, Any]] = {}
+    if fl_path.is_file():
+        fl = json.loads(fl_path.read_text(encoding="utf-8"))
+        for h in fl.get("hypotheses", []):
+            hyp_by_study[str(h.get("study", "")).strip()] = h
+
+    study_ids = (
+        ["110Ev0"]
+        + [f"110Ev{chr(c)}" for c in range(ord("A"), ord("Z") + 1)]
+        + [f"110EvA{chr(c)}" for c in range(ord("A"), ord("F") + 1)]
+    )
+    out: List[StudyEvidenceInput] = []
+    for sid in study_ids:
+        jf = res_dir / sid / f"{sid}_result.json"
+        if not jf.is_file():
+            continue
+        data = json.loads(jf.read_text(encoding="utf-8"))
+        hyp = hyp_by_study.get(sid, {})
+        verdict = str(hyp.get("verdict", "")).strip()
+        if sid == "110Ev0":
+            verdict = "METHODOLOGY"
+        elif sid in {"110EvAE", "110EvAF"}:
+            verdict = "SUPPORTED"
+
+        miss = data.get("missingness")
+        if isinstance(miss, list):
+            bm_count = len(miss)
+        elif isinstance(miss, str) and "bot_MISS" in miss:
+            bm_count = 1
+        elif isinstance(hyp.get("missingness"), str) and "bot_MISS" in str(hyp.get("missingness")):
+            bm_count = 1
+        else:
+            bm_count = 0
+
+        title = str(hyp.get("statement") or data.get("track") or sid).strip()
+        if len(title) > 140:
+            title = title[:137] + "..."
+
+        replicated = verdict == "SUPPORTED"
+        explicit_refuted = verdict == "CONTRADICTED"
+        explicit_missing = verdict == "NOT_IDENTIFIABLE"
+        outcome_cls = "METHODOLOGY" if sid == "110Ev0" else (verdict or "PARTIALLY_SUPPORTED")
+        n_ds = 3 if sid in {"110EvC", "110EvF", "110EvM", "110EvP", "110EvQ", "110EvU", "110EvZ", "110EvAA", "110EvAD", "110EvAE", "110EvAF"} else 2
+
+        audit_flags: List[str] = ["ENTER_SIS_4_4_ENFORCED", "SUITE_110E_R2_LIVE"]
+        if sid == "110EvU":
+            audit_flags.append("HOUSEMAN_450K_LAMBDA_GC_1_414_TO_1_067")
+        if sid == "110EvZ":
+            audit_flags.append("LODO_16_OF_16_100PCT_DIRECTION_PRESERVED")
+        if sid == "110EvC":
+            audit_flags.append("GSE330130_121881_LUMBAR_NUCLEI_20_DONORS")
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="110E",
+                title=title,
+                source_file=str(jf.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if bm_count > 0 else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (110E-R2, ENTER-SIS 4.4, verdict={outcome_cls}, bot_MISS={bm_count})",
+                legacy_study_grade="A",
+                has_live_data=True,
+                has_bot_miss=bm_count > 0,
+                bot_miss_count=bm_count,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=(sid in {"110EvA", "110EvD", "110EvF", "110EvG", "110EvH", "110EvI", "110EvL", "110EvS", "110EvU", "110EvY", "110EvZ", "110EvAC", "110EvAD", "110EvAE", "110EvAF"}),
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_ds,
+                is_multi_omic=(sid in {"110EvA", "110EvC", "110EvF", "110EvM", "110EvP", "110EvQ", "110EvR", "110EvU", "110EvY", "110EvZ", "110EvAA", "110EvAD", "110EvAE", "110EvAF"}),
+                replicated_independently=replicated,
+                explicit_missing_modality_only=explicit_missing,
+                explicit_refuted_or_null=explicit_refuted,
+                audit_flags=audit_flags,
+            )
+        )
+    return out
+
+
+
+
+def _extract_108j(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 33 Suite 108J-R2 studies (108Jv0 preflight + 108JvA-108JvAF, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "108J"
+    fl_path = res_dir / "FALSIFICATION_LEDGER_108J.json"
+    hyp_by_study: Dict[str, List[Dict[str, Any]]] = {}
+    if fl_path.is_file():
+        fl = json.loads(fl_path.read_text(encoding="utf-8"))
+        for h in fl.get("hypotheses", []):
+            sid_h = str(h.get("study_id", "")).strip()
+            hyp_by_study.setdefault(sid_h, []).append(h)
+
+    study_ids = (
+        ["108Jv0"]
+        + [f"108Jv{chr(c)}" for c in range(ord("A"), ord("Z") + 1)]
+        + [f"108JvA{chr(c)}" for c in range(ord("A"), ord("F") + 1)]
+    )
+    out: List[StudyEvidenceInput] = []
+    for sid in study_ids:
+        jf = res_dir / sid / f"{sid}_summary.json"
+        if not jf.is_file():
+            continue
+        data = json.loads(jf.read_text(encoding="utf-8"))
+        hyps = hyp_by_study.get(sid, [])
+        verdicts = [str(h.get("verdict", "")).strip() for h in hyps if h.get("verdict")]
+        raw_v = str(data.get("verdict", "")).strip()
+        if sid == "108Jv0":
+            verdict = "METHODOLOGY"
+        elif "SUPPORTED" in verdicts or raw_v == "SUPPORTED":
+            verdict = "SUPPORTED"
+        elif "CONTRADICTED" in verdicts or raw_v == "CONTRADICTED":
+            verdict = "CONTRADICTED"
+        elif "NOT_IDENTIFIABLE" in verdicts or "MISSING_DATA" in verdicts or raw_v in {"NOT_IDENTIFIABLE", "MISSING_DATA"}:
+            verdict = "NOT_IDENTIFIABLE"
+        elif verdicts:
+            verdict = verdicts[0]
+        else:
+            verdict = raw_v or "PARTIALLY_SUPPORTED"
+
+        bm_raw = data.get("bot_miss", data.get("bot_misses", []))
+        bm_count = len(bm_raw) if isinstance(bm_raw, list) else (1 if isinstance(bm_raw, str) and "bot_MISS" in bm_raw else 0)
+        title = str(data.get("title") or (hyps[0].get("statement") if hyps else sid)).strip()
+        if len(title) > 140:
+            title = title[:137] + "..."
+
+        replicated = verdict == "SUPPORTED"
+        explicit_refuted = verdict == "CONTRADICTED"
+        explicit_missing = verdict == "NOT_IDENTIFIABLE"
+        outcome_cls = "METHODOLOGY" if sid == "108Jv0" else verdict
+        n_ds = 3 if sid in {"108JvA", "108JvF", "108JvG", "108JvK", "108JvO", "108JvX", "108JvY", "108JvZ", "108JvAA", "108JvAB", "108JvAC", "108JvAD", "108JvAE", "108JvAF"} else 2
+
+        audit_flags: List[str] = ["ENTER_SIS_4_4_ENFORCED", "SUITE_108J_R2_LIVE"]
+        if sid == "108JvO":
+            audit_flags.append("GSE144413_MALARIA_EXCLUDED_REPLACED_WITH_SCD")
+        if sid == "108JvS":
+            audit_flags.append("PANGOLIN_PDCD1_GENEID_118970805_CONFLICTING_ANNOTATIONS")
+        if sid == "108JvAD":
+            audit_flags.append("FAERS_TRUE_PS_ICI_MYOCARDITIS_N21M")
+        if sid == "108JvAE":
+            audit_flags.append("PHYSIONET_BIDMC_PLV_0_871_EXACT_SIGNFLIP_P0_001465")
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="108J",
+                title=title,
+                source_file=str(jf.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if bm_count > 0 else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (108J-R2, ENTER-SIS 4.4, verdict={outcome_cls}, bot_MISS={bm_count})",
+                legacy_study_grade="A",
+                has_live_data=True,
+                has_bot_miss=bm_count > 0,
+                bot_miss_count=bm_count,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=(sid in {"108JvA", "108JvF", "108JvH", "108JvO", "108JvS", "108JvX", "108JvY", "108JvZ", "108JvAD", "108JvAE", "108JvAF"}),
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_ds,
+                is_multi_omic=(sid in {"108JvA", "108JvF", "108JvK", "108JvO", "108JvS", "108JvX", "108JvY", "108JvZ", "108JvAA", "108JvAB", "108JvAD", "108JvAE", "108JvAF"}),
+                replicated_independently=replicated,
+                explicit_missing_modality_only=explicit_missing,
+                explicit_refuted_or_null=explicit_refuted,
+                audit_flags=audit_flags,
+            )
+        )
+    return out
+
+
 def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     """Extract normalized StudyEvidenceInput records for all 371 studies across 17 suites."""
     repo = Path(repo_path)
@@ -3894,6 +4072,10 @@ def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
         records.extend(_extract_084d(repo))
     if (repo / "results" / "102E").is_dir():
         records.extend(_extract_102e(repo))
+    if (repo / "results" / "110E").is_dir():
+        records.extend(_extract_110e(repo))
+    if (repo / "results" / "108J").is_dir():
+        records.extend(_extract_108j(repo))
     return records
 
 

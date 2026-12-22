@@ -1,0 +1,93 @@
+{
+  "study_id": "108JvX",
+  "suite": "108J",
+  "revision": "108J-R2",
+  "enter_sis": "4.4",
+  "timestamp_utc": "2026-12-22T09:38:29.421144+00:00",
+  "title": "CardioLedger 24-Module Backbone & Quarantined Skeletal-Muscle NMN Comparator",
+  "cohorts_cardiac": {
+    "GSE57338": {
+      "n_hf": 177,
+      "n_nf": 136,
+      "n_icm": 95,
+      "n_dcm": 82
+    },
+    "GSE5406": {
+      "n_hf": 194,
+      "n_nf": 16
+    },
+    "GSE180313": {
+      "n_hcm": 13,
+      "n_ctrl": 7
+    }
+  },
+  "n_modules_evaluated": 24,
+  "n_modules_pooled_fdr_lt_0_05": 0,
+  "top_upregulated_modules": [
+    {
+      "module": "CV22_Erythroid_Heme",
+      "pooled_reml_g": 1.143023753594523,
+      "pooled_reml_q": 0.21199522359465878
+    },
+    {
+      "module": "CV18_Myocardial_Fibrosis",
+      "pooled_reml_g": 1.095725023682489,
+      "pooled_reml_q": 0.21199522359465878
+    },
+    {
+      "module": "CV24_Cardiac_Remodeling",
+      "pooled_reml_g": 0.7387357113313682,
+      "pooled_reml_q": 0.21199522359465878
+    },
+    {
+      "module": "CV10_Mitochondrial_Sirtuins",
+      "pooled_reml_g": 0.3977291878414893,
+      "pooled_reml_q": 0.24991593226786465
+    },
+    {
+      "module": "CV11_Respiratory_Chain",
+      "pooled_reml_g": 0.30851498206221073,
+      "pooled_reml_q": 0.33934691404155254
+    }
+  ],
+  "top_downregulated_modules": [
+    {
+      "module": "CV07_Cytoskeletal_Integrity",
+      "pooled_reml_g": -1.129514829353184,
+      "pooled_reml_q": 0.21199522359465878
+    },
+    {
+      "module": "CV15_Glutathione_Redox",
+      "pooled_reml_g": -0.8300806709174215,
+      "pooled_reml_q": 0.2642036260928523
+    },
+    {
+      "module": "CV14_Creatine_Energetics",
+      "pooled_reml_g": -0.818216329345077,
+      "pooled_reml_q": 0.5521387229355468
+    },
+    {
+      "module": "CV17_Heat_Shock_Proteostasis",
+      "pooled_reml_g": -0.7632424236303638,
+      "pooled_reml_q": 0.3673626360388334
+    },
+    {
+      "module": "CV16_ER_Stress_Quality",
+      "pooled_reml_g": -0.5512765917462668,
+      "pooled_reml_q": 0.33934691404155254
+    }
+  ],
+  "nmn_skeletal_muscle_comparator": {
+    "dataset": "GSE157988",
+    "tissue": "skeletal_muscle",
+    "direct_cardiac_evidence": false,
+    "quarantine_flag": "SPECIES_HUMAN_BUT_SKELETAL_MUSCLE_ONLY",
+    "pair_contrast": "NMN_Basal_vs_Insulin",
+    "n_nmn_cols": 92,
+    "n_placebo_cols": 0,
+    "n_paired_nmn": 0,
+    "n_paired_placebo": 0,
+    "module_contrasts": {}
+  },
+  "table_path": "tables/cv24_module_matrix.tsv"
+}

@@ -1,0 +1,136 @@
+{
+  "study_id": "108Jv0",
+  "suite": "108J",
+  "revision": "108J-R2",
+  "enter_sis": "4.4",
+  "timestamp_utc": "2026-12-22T09:37:31.878386+00:00",
+  "title": "Public-Data Manifest, Prior-Study Inventory & Dependence Auditor",
+  "track": "Track 0 \u2014 Preflight",
+  "verdict": "SUPPORTED",
+  "source_repo_commit": "e96c014a96fc",
+  "n_prior_suite_dirs_inventoried": 67,
+  "n_staged_public_files": 88,
+  "gse144413_excluded_audit": {
+    "accession": "GSE144413",
+    "excluded": true,
+    "reason": "PHENOTYPE_MISMATCH_NOT_SCD",
+    "n_samples_verified": 121,
+    "malaria_confirmed_in_metadata": true
+  },
+  "eqtl_r8_verified_datasets": {
+    "QTD000131": {
+      "study_label": "GTEx_v10",
+      "sample_group": "artery_aorta",
+      "quant_method": "ge",
+      "sample_size": 472
+    },
+    "QTD000136": {
+      "study_label": "GTEx_v10",
+      "sample_group": "artery_coronary",
+      "quant_method": "ge",
+      "sample_size": 268
+    },
+    "QTD000251": {
+      "study_label": "GTEx_v10",
+      "sample_group": "heart_atrial_appendage",
+      "quant_method": "ge",
+      "sample_size": 459
+    },
+    "QTD000253": {
+      "study_label": "GTEx_v10",
+      "sample_group": "heart_atrial_appendage",
+      "quant_method": "tx",
+      "sample_size": 459
+    },
+    "QTD000255": {
+      "study_label": "GTEx_v10",
+      "sample_group": "heart_atrial_appendage",
+      "quant_method": "leafcutter",
+      "sample_size": 459
+    },
+    "QTD000256": {
+      "study_label": "GTEx_v10",
+      "sample_group": "heart_left_ventricle",
+      "quant_method": "ge",
+      "sample_size": 449
+    },
+    "QTD000258": {
+      "study_label": "GTEx_v10",
+      "sample_group": "heart_left_ventricle",
+      "quant_method": "tx",
+      "sample_size": 449
+    },
+    "QTD000260": {
+      "study_label": "GTEx_v10",
+      "sample_group": "heart_left_ventricle",
+      "quant_method": "leafcutter",
+      "sample_size": 449
+    },
+    "QTD000261": {
+      "study_label": "GTEx_v10",
+      "sample_group": "kidney_cortex",
+      "quant_method": "ge",
+      "sample_size": 103
+    },
+    "QTD000266": {
+      "study_label": "GTEx_v10",
+      "sample_group": "liver",
+      "quant_method": "ge",
+      "sample_size": 261
+    },
+    "QTD000281": {
+      "study_label": "GTEx_v10",
+      "sample_group": "muscle",
+      "quant_method": "ge",
+      "sample_size": 816
+    },
+    "QTD000356": {
+      "study_label": "GTEx_v10",
+      "sample_group": "blood",
+      "quant_method": "ge",
+      "sample_size": 800
+    }
+  },
+  "governance": {
+    "PROGRAMME": "EC-2026",
+    "SUITE_ID": "108J",
+    "SUITE_REVISION": "108J-R2",
+    "ENTER_SIS": "4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "PRIVATE_DRIVE_REQUIRED": false,
+    "AUTHENTICATION_REQUIRED": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "MISSING_AS_P_ONE": false,
+    "BAR_INCREMENT": 0,
+    "ADR_005_QUARANTINED": true,
+    "DONOR_LEVEL_INFERENCE": true,
+    "COHORT_OVERLAP_AUDIT": true,
+    "CELL_COMPOSITION_AUDIT": true,
+    "SPECIES_QUARANTINE": true,
+    "TISSUE_QUARANTINE": true,
+    "PHENOTYPE_QUARANTINE": true,
+    "ASSAY_QUARANTINE": true,
+    "STRICT_RFC8259_JSON": true,
+    "REQUIRE_SHA256": true,
+    "REQUIRE_DUAL_MODE_PYTEST": true,
+    "RANDOM_SEED": 10810,
+    "BH_FDR_ALPHA": 0.05,
+    "enter_genomics_versions": {
+      "enter_core": "2.1.0",
+      "cgr_enter": "8.1.0",
+      "enter_coloc": "3.1.0",
+      "enter_mr": "1.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0",
+      "enter_fmap": "0.1.0",
+      "enter_prs": "0.1.0",
+      "enter_twas": "3.1.0"
+    }
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_core.BAR_INCREMENT==0",
+    "enter_cell.compute_gene_universe_certificate"
+  ]
+}

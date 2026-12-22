@@ -1,0 +1,66 @@
+{
+  "schema": "ENTER-110E-STUDY/1.0",
+  "suite_id": "110E",
+  "suite_revision": "110E-R2",
+  "enter_sis": "4.4",
+  "study_id": "110EvC",
+  "track": "Track I \u2014 CNS Spatial & Single-Nucleus",
+  "timestamp_utc": "2026-12-22T08:54:29Z",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "execution_status": "COMPLETED",
+  "datasets": [
+    "GSE330130",
+    "GSE190442"
+  ],
+  "anatomical_region": "LUMBAR_SPINAL_CORD",
+  "gse330130_n_series_samples": 87,
+  "gse330130_live_snrna_summary": {
+    "downloaded": true,
+    "size_bytes": 516466879,
+    "sha256": "8a7ea6dfac678fbfade62ea46fe76f5b148a94ed050660f4ff7c7a84fd57743f",
+    "obs_columns": [
+      "10x_cell_barcode",
+      "Age",
+      "Cell_Subtype",
+      "Cell_Type",
+      "Level 1",
+      "Level 2",
+      "PMI",
+      "Sex",
+      "Subject ID",
+      "Tissue Type",
+      "_index",
+      "library_id",
+      "library_name",
+      "n_counts"
+    ],
+    "n_nuclei": 121881,
+    "n_genes": 36601,
+    "detected_cols": {
+      "donor": "Subject ID",
+      "diagnosis": null,
+      "cell_type": "Cell_Type"
+    },
+    "n_unique_donors": 20,
+    "diagnosis_donor_counts": {
+      "UNKNOWN": 20
+    },
+    "cell_type_nuclei_counts": {
+      "Oligodendrocytes": 59813,
+      "Astrocyte": 30024,
+      "Microglia": 16297,
+      "OPCs": 6834,
+      "Meninges": 3511,
+      "Endothelial": 2952,
+      "Inhibitory Neuron": 1392,
+      "Excitatory  Neuron": 620,
+      "Motor Neurons": 438
+    },
+    "donor_level_cell_proportion_shifts": []
+  },
+  "gse190442_reference_summary": {
+    "present_in_local_cache": true,
+    "n_nuclei_reference": 55289
+  }
+}

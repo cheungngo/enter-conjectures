@@ -1,0 +1,633 @@
+{
+  "schema": "ENTER-PUBLIC-DATASET/1.0",
+  "suite": "108J-R2",
+  "source_repo_commit": "e96c014a96fc",
+  "n_staged_public_files": 88,
+  "excluded_datasets": [
+    {
+      "accession": "GSE144413",
+      "excluded": true,
+      "reason": "PHENOTYPE_MISMATCH_NOT_SCD",
+      "n_samples_verified": 121,
+      "malaria_confirmed_in_metadata": true
+    }
+  ],
+  "files": [
+    {
+      "rel_path": "108I_MASTER_SUMMARY.json",
+      "bytes": 54784,
+      "sha256": "6ab204ecc1eae92a17a1cec35bfab4a1b75f3ea5e46bcfae9f225186d6393f3d",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "108IvC_summary.json",
+      "bytes": 2089,
+      "sha256": "e65361634b33723bdae9840e6c9e0713157824efc777c2ff521df56d24c557b7",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "api/chembl_25_targets.json",
+      "bytes": 3744,
+      "sha256": "ceec87266081578e5be47b5a0a45292622db7b695fadbe4446887c5e47f4e023",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "api/clinicaltrials_v2.json",
+      "bytes": 2886,
+      "sha256": "8735b01c8087caf87f0adfc21431c84b131f3e725c687f2229620d4853c2101a",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "api/ensembl_48_targets.json",
+      "bytes": 26435,
+      "sha256": "5b86232237fd91fbb31c0668f2944690d2592b2f51dff52775d5dbf6deac09fa",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "api/ensembl_variants.json",
+      "bytes": 59776,
+      "sha256": "32a988bed566710f21d87d9ae30319e6c05a23ff5f22e72ea7dddb7dde808923",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "api/europepmc_audit.json",
+      "bytes": 3684,
+      "sha256": "3878d0c01d11d161b01b060e63609b2d3cbd33fa68cd340b6c013af2e97d22d6",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "api/gtex_eqtls.json",
+      "bytes": 73321,
+      "sha256": "ff520d1efc15e71fbd35764b8ba6c13fa944aa895ea3d73161d04c7e354d42da",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "api/gtex_gene_ref.json",
+      "bytes": 23317,
+      "sha256": "5001da0d1e04146daf75288b5155a1c88d1ede26e926270111b2a41e7ea55bc3",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "api/gtex_median_expr.json",
+      "bytes": 1790,
+      "sha256": "b1fd2c7272f1f307e110a1464c73fb2349951dc204d47210f07a8ef072339287",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "api/gtex_sqtls.json",
+      "bytes": 431270,
+      "sha256": "ee4fdf02f0c435ccdaf0db16b5ae601a4602066200211c3ef88799c07b07a6da",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "api/ncbi_comparative_pdcd1.json",
+      "bytes": 6666,
+      "sha256": "dd116a126e18fc53b4db3b5f5ee86d5d2b10930dcf1dbf57bf707c692aa811cc",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "api/openfda_faers_true_ps.json",
+      "bytes": 4434,
+      "sha256": "936ad2401f7d02f4b104693eb0b9498091ec4f84424d1733074d18dde19b773d",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "api/opentargets_48.json",
+      "bytes": 641051,
+      "sha256": "46f701e43fc896a649632c1211884d3897e2e4689485357fd4c070ed3d2189a3",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "eqtl_r8/QTD000131.credible_sets.tsv.gz",
+      "bytes": 3117194,
+      "sha256": "e5019c9732980b0f7b27e5541002bb6ebeabb97fa112ba1b0ec1471cf4d11f76",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "eqtl_r8/QTD000136.credible_sets.tsv.gz",
+      "bytes": 1376164,
+      "sha256": "80805b821233c3a20186d054469f55f19e7e9581fb2fffa7acf1594db658fea8",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "eqtl_r8/QTD000251.credible_sets.tsv.gz",
+      "bytes": 2713452,
+      "sha256": "9e4bd4f74e056342c240c3cde2a69e979018ad1bbf2d03bed7891aaacb0ac866",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "eqtl_r8/QTD000253.credible_sets.tsv.gz",
+      "bytes": 2680098,
+      "sha256": "c46b934d62cfdf698c4d15e600bc87e53c67ce28e256bedc02a3c98e62b0fdc5",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "eqtl_r8/QTD000255.credible_sets.tsv.gz",
+      "bytes": 1785901,
+      "sha256": "884c4fdae470f6415a655c745cb9ed802d1fbc68c7c13ef62fff3434b74987c3",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "eqtl_r8/QTD000256.credible_sets.tsv.gz",
+      "bytes": 2555263,
+      "sha256": "2424d5da298a5656cb12b86126b5a06ec3f85c05508e2f8258c14f0988d7a861",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "eqtl_r8/QTD000258.credible_sets.tsv.gz",
+      "bytes": 2054163,
+      "sha256": "39dc84074c00763090094a16def6fe0bc68101f93001ee4f76a610a3dab37fe4",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "eqtl_r8/QTD000260.credible_sets.tsv.gz",
+      "bytes": 1227229,
+      "sha256": "fdda1c30be20e2a56615d093386599d3ee4e929291eecdfb40f4dfa873ab4a2e",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "eqtl_r8/QTD000261.credible_sets.tsv.gz",
+      "bytes": 275495,
+      "sha256": "75de90325084a2ae29e96028a72d8b7ef4a9c9f5c85f77b865daa5070f5155c4",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "eqtl_r8/QTD000266.credible_sets.tsv.gz",
+      "bytes": 1280028,
+      "sha256": "91f63ffaac04d49bce19ac0b825b51c05699a8ee94bc842ef044f0b068f2991d",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "eqtl_r8/QTD000281.credible_sets.tsv.gz",
+      "bytes": 3795218,
+      "sha256": "855eeb764ad5d31b5e747efc7e89e3a2b4807333fc8edfd2ded21a492311c7de",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "eqtl_r8/QTD000356.credible_sets.tsv.gz",
+      "bytes": 3323960,
+      "sha256": "edd820667eb200f0af6af1dcf6a65ec9870148c1591aceb8d29a5c82a999e4b4",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GPL11532_probe_map.json",
+      "bytes": 460163,
+      "sha256": "2e545dc8e9709db41d963c61eb1a24c94e468c57660f3aa38494ca4625908f33",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GPL15389_probe_map.json",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GPL96_probe_map.json",
+      "bytes": 494415,
+      "sha256": "77aa31d0031e7157ddae6bfb7e1c392d442c1c664b865488f25fc0bbe6d2ce0e",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE117221_DEanalysis_FTI-9samples_vs_FH-9samples.xlsx",
+      "bytes": 2479752,
+      "sha256": "3caf67b6e52c08df199bd8ab52f8f42c7323e4e9537ece0b6af600c8ca80caab",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE117221_DEanalysis_FTM-8samples_vs_FH-9samples.xlsx",
+      "bytes": 2496373,
+      "sha256": "0a420f37f83cfbc96319b5cec6ecaca077ecc83ec15e8e5f46e6d8141bf3c17c",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE117221_DEanalysis_MTI-7samples_vs_MH-8samples.xlsx",
+      "bytes": 2510906,
+      "sha256": "32ba2f29234e0d9533399ec4d9f51be3f856417f3805115df7ce94d0eda580a1",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE117221_DEanalysis_MTM-8samples_vs_MH-8samples.xlsx",
+      "bytes": 2491645,
+      "sha256": "8f157347f04d0a7520333f0cc64475c5ac79a92e358389b427a984c41de55349",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE117221_series_matrix.txt.gz",
+      "bytes": 5925,
+      "sha256": "14263f924e7ec19c335b57f8bc712627f37e54dc456cb649b55d8057bfb68116",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE139912_AllData_180702_RNAseq_TruSeq_Kopp_drop_low_Results.xlsx",
+      "bytes": 18936520,
+      "sha256": "728ba729e93e6c88155d87183056add936a4196779ac06448dfe11fa4c1698bf",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE139912_series_matrix.txt.gz",
+      "bytes": 3530,
+      "sha256": "fe38dce109ac505336c647a77ccc18f58b7afc8b06404b85b352647e7fe44f47",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE141910_series_matrix.txt.gz",
+      "bytes": 16678,
+      "sha256": "b7b0bca21624e0836d29b941109bc22744134af44132d9d1cdfdaa41abd09632",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE144413_series_matrix.txt.gz",
+      "bytes": 7723,
+      "sha256": "8699df03f79d16a3e182f5f87f49e1f9ae3141a4d72af7231866c96d3e46f320",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE145154-GPL20795_series_matrix.txt.gz",
+      "bytes": 6928,
+      "sha256": "f3b7ad956fb6a7c8b20c618b146318f8f9968bda219126d155f01dcf16f41882",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE145154-GPL24676_series_matrix.txt.gz",
+      "bytes": 2426,
+      "sha256": "f73c9a10c7b7b315682454faacb6fb96086f47506dc1a466ee6421fb822c1fae",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE157988_NMN_all.gene_counts.xlsx",
+      "bytes": 14585179,
+      "sha256": "54b4e8dd1c5b2cd6170e73f5681a8f9567b9164f8903f003b054c4896f02b6f7",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE157988_series_matrix.txt.gz",
+      "bytes": 5444,
+      "sha256": "60bf2e7751a91fadf1f8330577a606fc09bcac163af4a28d07cc482eb906ab2e",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE160997_series_matrix.txt.gz",
+      "bytes": 3545,
+      "sha256": "36074a64a39a626393648923d1f6d61b37d7989c788a47c57d021565cabb1c3d",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE161470_series_matrix.txt.gz",
+      "bytes": 2784,
+      "sha256": "cd8191d89afde8bba31a79fcb6f6ab3edafc94c4b6fc03e6fc00fae5c746772c",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE180313_readcounts.txt.gz",
+      "bytes": 2257478,
+      "sha256": "075dc5eb532457ed8152d6117a0a815821f9d6ce1b7fcbb1030b17ac066669c8",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE180313_series_matrix.txt.gz",
+      "bytes": 3071,
+      "sha256": "285a865b4d8814045510209593dd839f592199e987a9d4a4563b888393630c2c",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE183852_series_matrix.txt.gz",
+      "bytes": 3959,
+      "sha256": "b8491cd9ff6d1cb8348e599c9b28152b4472ae7ed0ab233535943c22d8068b52",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE228597-GPL18573_series_matrix.txt.gz",
+      "bytes": 6121,
+      "sha256": "f74cada325e039feb3292988858dfd57d2b42ca57dbaf02456df6be472d6f90a",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE228597-GPL24676_series_matrix.txt.gz",
+      "bytes": 5451,
+      "sha256": "e09b9969c2c8fa873afc17db3ee0efa7a53a04894fa95a1738356387d776ba6d",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE254951_geo_normalized_counts.txt.gz",
+      "bytes": 5611274,
+      "sha256": "26979279889216a75f889f744378204373a58353b55b17bc5da1311d675e95ab",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE254951_geo_rawcounts.txt.gz",
+      "bytes": 1189696,
+      "sha256": "bc2a022f164b81de3d12eebc59d1630019641c6a27f15b47f645f23f77d8808c",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE254951_series_matrix.txt.gz",
+      "bytes": 4143,
+      "sha256": "cc67dfb927caefb355808a89d8ee1a23deb1349a66f6902bbda006bebad491e6",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE297707_lncrna_raw_counts.txt.gz",
+      "bytes": 153013,
+      "sha256": "13839113b58f7dbd056926e596e19d4c3dfb08ea194fa47a02defd97423fccd5",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE297707_raw_counts.txt.gz",
+      "bytes": 1902703,
+      "sha256": "670664dad1499a3de5632bec0a95978f0f0e066ef7ef31400faf0803fc2da3de",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE297707_series_matrix.txt.gz",
+      "bytes": 6351,
+      "sha256": "8d8fcd20036bd448d5d2013f9db44c33316d307e3131195c50e16757d63bdc66",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE298932_series_matrix.txt.gz",
+      "bytes": 2932,
+      "sha256": "b980c523796248d37c2b5e912ecd5c8ad60472e8d8e61ae6627799ea3c564cbe",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE36961_series_matrix.txt.gz",
+      "bytes": 28898140,
+      "sha256": "bc8bd7e5a5c87d7f8a187d500ec8118ba4b147e0295c26f9aac00b01db6a5e9b",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE38528_series_matrix.txt.gz",
+      "bytes": 2467550,
+      "sha256": "829e373988d50676967b69add20b53f6dfb4d79871304b961e9e7e7a9f5706ab",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE5406_series_matrix.txt.gz",
+      "bytes": 23607082,
+      "sha256": "a837345905701efc7ff4e4740aa926f9b0e2874ef713636d25e1041acdeeac74",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "geo/GSE57338_series_matrix.txt.gz",
+      "bytes": 56110721,
+      "sha256": "7bcc3b96442bb8b42fa5ee56537b943b01c0b3ce079d5c2d5c6f3db0f1778a1d",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "github_results_dir.json",
+      "bytes": 54141,
+      "sha256": "8d7ac6d8be0632b0f4e00361c867f7853b8f0bc35fa01ecb8303eecffa9bd953",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_01_Numerics.csv",
+      "bytes": 7644,
+      "sha256": "27d43794cf2e7150db10e8bfe61d2bfdb26873a8f1629ffc5fbee5c9a4eb6ef5",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_01_Signals.csv",
+      "bytes": 2678552,
+      "sha256": "21495169cc36e82352d8e12cc6430927946d02d240b030715088d02396ea2d5c",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_02_Numerics.csv",
+      "bytes": 8094,
+      "sha256": "99aef20b2846815d45ecde184da753de58c8a85b7dd7af74a2f4c5282013704d",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_02_Signals.csv",
+      "bytes": 2771917,
+      "sha256": "cbe4cc6532df50aaa56382cc6348effc76ed2347f6562a590876a0dfb747e2ea",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_03_Numerics.csv",
+      "bytes": 7619,
+      "sha256": "6666475c072fe079f35f1fffe0890a97b56d1086985f8a5d76a23b88eb6c6036",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_03_Signals.csv",
+      "bytes": 3155425,
+      "sha256": "c8a642b9d5c0054d401489a96b050f8977890fa45c7ffe1f778bd32ce7086c53",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_04_Numerics.csv",
+      "bytes": 7618,
+      "sha256": "2d3f34558f11ae5ff4170793942c86fd76ecc9c11a3868fd9dbaabf3249ee121",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_04_Signals.csv",
+      "bytes": 3305980,
+      "sha256": "46363e8552709b13b0ff35fc81914f441ac84e1ee656a5f5dbbf66cf7bcfea59",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_05_Numerics.csv",
+      "bytes": 7836,
+      "sha256": "b26e17895c9961bf36c0172e0da2fd58120e30ab6df5c21a3cfc56665630c308",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_05_Signals.csv",
+      "bytes": 2628692,
+      "sha256": "1963671232fca4962400f660bcb437db3d53a414de2f9538ca423a67212112cf",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_06_Numerics.csv",
+      "bytes": 7619,
+      "sha256": "d7b221639fe1baa3360544ac6507af78871ec190ac79a44f122ddde119c22d05",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_06_Signals.csv",
+      "bytes": 3515832,
+      "sha256": "fd82ddab95eb5c0d83b5e68f787809f29f8c3d2e3c02f6798d8630bc093e1a51",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_07_Numerics.csv",
+      "bytes": 7619,
+      "sha256": "ea43103b33f9cb4d5b99076d642f79819b971a5b177dae8e30718f32bd240d00",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_07_Signals.csv",
+      "bytes": 3502846,
+      "sha256": "eb58108883ba819b26eb80e1984e395b31b4cb7fb4c3341c84b733bff97d090f",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_08_Numerics.csv",
+      "bytes": 8304,
+      "sha256": "a2d66b1e07d2845a3a9e50329bdea1288fa98f7adaca5cd8077cb091104c96f2",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_08_Signals.csv",
+      "bytes": 3583173,
+      "sha256": "3f2d0e9711ef2225e3ad3f25544140270ed88e34409ea456eb7c95a765ca69fc",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_09_Numerics.csv",
+      "bytes": 7618,
+      "sha256": "f73d989891d2eed70868750aa9529c148bd90d771b4c8b199e815c68f00f7932",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_09_Signals.csv",
+      "bytes": 3265636,
+      "sha256": "512173b79872d29d3b572bcd3a7b91f69d331eb78fe580d82e3faecfda8dd04b",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_10_Numerics.csv",
+      "bytes": 7638,
+      "sha256": "fc697ba7af8bb74eed871ab0eba10f4913ad14633e9e6b6337cdc19d03fb6df0",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_10_Signals.csv",
+      "bytes": 3197147,
+      "sha256": "36b50117c1445d929f551ecdd1cb1d4f243ec78f687a253dea27a5046693d662",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_11_Numerics.csv",
+      "bytes": 7760,
+      "sha256": "8adf747b0c52ea69cea47a8562149b68cb900b9b99215e6e17a33f88ad62f664",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_11_Signals.csv",
+      "bytes": 2762383,
+      "sha256": "64b931ccd9f6b94b293a8ff0558eca000d32a8c5c790247c04e5a883b259200f",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_12_Numerics.csv",
+      "bytes": 7618,
+      "sha256": "9add05d655e275b955bd8462be9c65433eb9c6433d0c567f25b6f984ccdbd8d4",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "physio/bidmc_12_Signals.csv",
+      "bytes": 2799995,
+      "sha256": "12b32c92e49c243ce8921b96ff25ac5fa0e6b22c7d1da289336893a3f7f6b32a",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "ref/Human.MitoPathways3.0.gmx",
+      "bytes": 100153,
+      "sha256": "fef0f6e4bc9231ec4a33fa02f6f1ae998e438735e5ece94e3efbdc7728b92dff",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "ref/dataset_metadata_r8.tsv",
+      "bytes": 124058,
+      "sha256": "61aa656ff9aadcc7d0e94636d7356172c80553eb7649e8a89923a042b2577890",
+      "public_only": true,
+      "authentication_required": false
+    },
+    {
+      "rel_path": "ref/tabix_ftp_paths.tsv",
+      "bytes": 287387,
+      "sha256": "20912adbeb700bb0224e73f1acba79921cb7afd4323955b00e4e9a73da49b7f4",
+      "public_only": true,
+      "authentication_required": false
+    }
+  ]
+}

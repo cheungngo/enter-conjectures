@@ -1,0 +1,210 @@
+{
+  "suite": "108J",
+  "revision": "108J-R2",
+  "missing_as_zero": false,
+  "missing_as_p_one": false,
+  "bar_increment": 0,
+  "n_entries": 20,
+  "entries": [
+    {
+      "study_id": "108Jv0",
+      "code": "bot_MISS[CGR_EXACT_MEMBERSHIP_UNAVAILABLE]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "cgr-v2.grok.me",
+      "reason": "Exact machine-readable 1,213-gene CGR backbone table is not directly downloadable as a static TSV from cgr-v2.grok.me; Suite 108J-R2 executes the frozen 24 cardiovascular modules (CV01-CV24) plus cgr_enter algorithms."
+    },
+    {
+      "study_id": "108JvB",
+      "code": "bot_MISS[GWAS_FULL_STATISTICS_UNAVAILABLE]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "GWAS_Catalog_Full_Sumstats",
+      "reason": "Multi-hundred-MB full genome-wide GWAS summary-stat tarballs (HCM/DCM/CAD/AF/SBP) were not bulk-downloaded in lightweight session; Open Targets v4 genetic association scores and live eQTL Catalogue R8 SuSiE credible sets were analyzed directly."
+    },
+    {
+      "study_id": "108JvG",
+      "code": "bot_MISS[NO_CARDIOMYOCYTE_MEASUREMENT]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "GSE183852 / Chaffin_HCA",
+      "reason": "Multi-GB raw single-nucleus objects (GSE183852_DCM_Nuclei.Robj.gz 8.1 GB / Chaffin HCA 600k nuclei) are gated in lightweight VM execution; donor metadata (n=45) was audited live and cardiomyocyte-marker-adjusted regression was executed across 523 human LV hearts (GSE57338 + GSE5406)."
+    },
+    {
+      "study_id": "108JvI",
+      "code": "bot_MISS[NO_DIRECT_ATP_FLUX]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "GSE180313 / GSE57338",
+      "reason": "Expression-function firewall enforced: GSE180313/GSE57338/GSE5406 provide transcriptional abundance only, not direct myocardial ATP flux or Ca2+ transient measurements."
+    },
+    {
+      "study_id": "108JvL",
+      "code": "bot_MISS[GWAS_FULL_STATISTICS_UNAVAILABLE]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "CKDGen_Full_Sumstats",
+      "reason": "CKDGen multi-cohort eGFRcrea/eGFRcys/UACR full summary-stat archives were not bulk-downloaded in-session; live GTEx v10 Kidney Cortex SuSiE (QTD000261) and Open Targets v4 renal/metabolite scores were evaluated directly."
+    },
+    {
+      "study_id": "108JvP",
+      "code": "bot_MISS[NO_JUNCTION_LEVEL_MEASUREMENT]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "GSE117221 / GSE139912 / GSE38528",
+      "reason": "Publicly staged GSE117221/GSE139912/GSE254951/GSE38528 matrices provide gene-level counts or exon-array intensities, not raw FASTQ/BAM chimeric splice-junction reads; graded RNA-D (gene-level abundance only, cannot establish biological trans-splicing)."
+    },
+    {
+      "study_id": "108JvS",
+      "code": "bot_MISS[FUNCTIONAL_COMPENSATION_UNMEASURED]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "NCBI_Datasets_v2",
+      "reason": "RefSeq annotation status alone cannot prove functional immune compensation or freedom from autoimmune cardiomyopathy in pangolins/jerboas; Manis javanica RefSeq GCF_040802235.1 annotates PDCD1 (gene_id 118970805, PROTEIN_CODING), directly conflicting with a blanket loss claim without exon-level disruption verification."
+    },
+    {
+      "study_id": "108JvU",
+      "code": "bot_MISS[INSUFFICIENT_DONORS]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "GSE228597_RAW.tar",
+      "reason": "GSE228597_RAW.tar (3.2 GB) multi-GB processed single-cell archive was gated in lightweight session; tissue vs PBMC metadata inventory was completed and cardiac-vs-blood compartment firewall enforced."
+    },
+    {
+      "study_id": "108JvV",
+      "code": "bot_MISS[SPATIAL_DONOR_ID_UNAVAILABLE]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "GSE298932",
+      "reason": "GSE298932 series matrix lists n=2 pooled heart samples (Ctla4+/-Pdcd1-/- mouse); insufficient independent biological replicates for inferential spatial modeling beyond descriptive audit."
+    },
+    {
+      "study_id": "108JvX",
+      "code": "bot_MISS[NON_CARDIAC_TISSUE_QUARANTINE]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "GSE157988",
+      "reason": "GSE157988 is human skeletal muscle NMN RCT; quarantined as non-cardiac comparator (direct_cardiac_evidence=False)."
+    },
+    {
+      "study_id": "108JvAA",
+      "code": "bot_MISS[UNMAPPED_IN_CHEMBL]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "ChEMBL_REST",
+      "reason": "SRL has no mapped human SINGLE PROTEIN ChEMBL target."
+    },
+    {
+      "study_id": "108JvAA",
+      "code": "bot_MISS[UNMAPPED_IN_CHEMBL]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "ChEMBL_REST",
+      "reason": "PLN has no mapped human SINGLE PROTEIN ChEMBL target."
+    },
+    {
+      "study_id": "108JvAA",
+      "code": "bot_MISS[UNMAPPED_IN_CHEMBL]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "ChEMBL_REST",
+      "reason": "CASQ2 has no mapped human SINGLE PROTEIN ChEMBL target."
+    },
+    {
+      "study_id": "108JvAA",
+      "code": "bot_MISS[UNMAPPED_IN_CHEMBL]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "ChEMBL_REST",
+      "reason": "MYH6 has no mapped human SINGLE PROTEIN ChEMBL target."
+    },
+    {
+      "study_id": "108JvAA",
+      "code": "bot_MISS[UNMAPPED_IN_CHEMBL]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "ChEMBL_REST",
+      "reason": "MYH7 has no mapped human SINGLE PROTEIN ChEMBL target."
+    },
+    {
+      "study_id": "108JvAA",
+      "code": "bot_MISS[UNMAPPED_IN_CHEMBL]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "ChEMBL_REST",
+      "reason": "MYBPC3 has no mapped human SINGLE PROTEIN ChEMBL target."
+    },
+    {
+      "study_id": "108JvAA",
+      "code": "bot_MISS[UNMAPPED_IN_CHEMBL]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "ChEMBL_REST",
+      "reason": "TNNT2 has no mapped human SINGLE PROTEIN ChEMBL target."
+    },
+    {
+      "study_id": "108JvAA",
+      "code": "bot_MISS[UNMAPPED_IN_CHEMBL]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "ChEMBL_REST",
+      "reason": "FOXRED2 has no mapped human SINGLE PROTEIN ChEMBL target."
+    },
+    {
+      "study_id": "108JvAA",
+      "code": "bot_MISS[UNMAPPED_IN_CHEMBL]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "ChEMBL_REST",
+      "reason": "TXNDC16 has no mapped human SINGLE PROTEIN ChEMBL target."
+    },
+    {
+      "study_id": "108JvAA",
+      "code": "bot_MISS[UNMAPPED_IN_CHEMBL]",
+      "status": "bot_MISS",
+      "zero_imputed": false,
+      "p_one_imputed": false,
+      "bar_increment": 0,
+      "dataset": "ChEMBL_REST",
+      "reason": "HSPA1B has no mapped human SINGLE PROTEIN ChEMBL target."
+    }
+  ]
+}

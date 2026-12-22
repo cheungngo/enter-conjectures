@@ -1,5 +1,5 @@
 {
-  "grader_version": "2.40.0",
+  "grader_version": "2.42.0",
   "governance": {
     "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": true,
@@ -11,13 +11,13 @@
     "TWO_AXIS_DECOUPLING": true,
     "TARGET_EC2026_RELEASE": "v19.0.0"
   },
-  "generated_utc": "2026-12-22T07:19:15Z",
-  "n_studies": 1001,
-  "n_new_v11_v16_studies": 742,
-  "n_findings": 1001,
+  "generated_utc": "2026-12-22T09:44:02Z",
+  "n_studies": 1067,
+  "n_new_v11_v16_studies": 808,
+  "n_findings": 1067,
   "n_conjecture_hypotheses": 342,
   "n_atlas_targets": 29,
-  "n_legacy_drift_issues": 50,
+  "n_legacy_drift_issues": 52,
   "issues": [
     {
       "issue_id": "DRIFT-01",
@@ -518,6 +518,26 @@
       "verified_value": "Upgraded in v55.0.0 (110D-R3): fixed all 9 defects + lazy ensure_dirs() in fetch_data.py; executed live Stage-2 GSE239901 450K DNAm (61v61, 410,093 CpGs, lambda_GC=1.4194); expanded 6-tissue SuSiE cis-MR (23/138 tested, 3 BH-FDR<0.05 hits: SARM1, SIRT5, RAPGEF3); corrected human ChEMBL targets (TBK1 CHEMBL5408 13,123, SIRT5 CHEMBL2163183 1,373, SARM1 CHEMBL4523350 168) + FAERS Woolf 95% CIs; sealed 69 files in dual-schema SHA256_MANIFEST_110D.json (11 300-DPI figures, mean E=56.79).",
       "severity": "HIGH",
       "resolution_in_grader": "Grader v2.40.0 verifies all 13 Suite 110D-R3 studies (1,001 total studies across 55 suites), 14 Study-075 claim closures (C09 upgraded to PARTIALLY_SUPPORTED), 69-file dual-schema SHA-256 manifest, and 15/15 dual-mode Suite 110D tests."
+    },
+    {
+      "issue_id": "DRIFT-51",
+      "category": "SUITE_110E_R2_PORTABILITY_DUAL_MANIFEST_AND_GRADER",
+      "affected_entity": "Suite 110E (110Ev0 + 110EvA-110EvAF, enter_110e_common.py, run_110e_part8_adjudication.py, Programme_110E_33Studies_R2.ipynb)",
+      "source_artifact": "results/110E/FALSIFICATION_LEDGER_110E.json",
+      "reported_value": "Raw Suite 110E-R2 bundle had container-specific fallback paths in enter_110e_common.py and notebook cell 1, json.dumps without allow_nan=False in curl_json, top-level FIG_DIR.mkdir in run_110e_part8_adjudication.py, and single-schema SHA256_MANIFEST_110E.json.",
+      "verified_value": "Fixed in v56.0.0: scrubbed all hardcoded paths to repo-relative/tempfile defaults, added allow_nan=False to curl_json, moved FIG_DIR.mkdir lazily into run_track8(), upgraded SHA256_MANIFEST_110E.json to dual-schema ENTER-SHA256-MANIFEST/2.0 (58 sealed files, 16 300-DPI figures, 700-cell atlas, 30-hypothesis falsification ledger), and added verify/summary/run CLI + 46/46 dual-mode tests.",
+      "severity": "HIGH",
+      "resolution_in_grader": "Grader v2.41.0 ingests all 33 live Suite 110E-R2 studies across 1,034 total studies (56 suites, 775 new v11-v56 studies), enforcing epistemic firewalls (Houseman 450K lambda_GC 1.414->1.067, C02 NOT_IDENTIFIABLE, anatomical/lineage/MHC/PBA quarantines)."
+    },
+    {
+      "issue_id": "DRIFT-52",
+      "category": "SUITE_108J_R2_PORTABILITY_DUAL_MANIFEST_AND_GRADER",
+      "affected_entity": "Suite 108J (108Jv0 + 108JvA-108JvAF, enter_108j_common.py, Programme_108J_33Studies.ipynb, SHA256_MANIFEST_108J.json)",
+      "source_artifact": "results/108J/FALSIFICATION_LEDGER_108J.json",
+      "reported_value": "Raw Suite 108J-R2 bundle had 3 hardcoded temp paths in enter_108j_common.py, Colab Drive mount paths in notebook cell 0, and single-schema SHA256_MANIFEST_108J.json.",
+      "verified_value": "Fixed in v57.0.0: replaced hardcoded paths in enter_108j_common.py with tempfile.gettempdir()/repo-relative defaults, scrubbed notebook cell 0 to env-driven EC2026_108J_DRIVE_ROOT, upgraded SHA256_MANIFEST_108J.json to dual-schema ENTER-SHA256-MANIFEST/2.0 (84 sealed files, 18 300-DPI figures, 960-cell CardioLedger, 36-hypothesis falsification ledger), and added verify/summary/run CLI + 9/9 dual-mode tests.",
+      "severity": "HIGH",
+      "resolution_in_grader": "Grader v2.42.0 ingests all 33 live Suite 108J-R2 studies across 1,067 total studies (57 suites, 808 new v11-v57 studies), including live SRL cardiac sQTLs, GSE144413 malaria exclusion, pangolin PDCD1 GeneID 118970805 correction, OpenFDA FAERS True-PS ICI myocarditis (nivolumab ROR=29.86), and PhysioNet BIDMC 1.0.0 ECG-PPG PLV=0.871 (p=0.001465)."
     }
   ]
 }

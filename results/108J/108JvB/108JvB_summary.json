@@ -1,0 +1,52 @@
+{
+  "study_id": "108JvB",
+  "suite": "108J",
+  "revision": "108J-R2",
+  "enter_sis": "4.4",
+  "timestamp_utc": "2026-12-22T09:37:33.265874+00:00",
+  "title": "Multi-Phenotype SRL Cardiac Genetic Localization",
+  "track": "Track I \u2014 SRL Genetics",
+  "conjecture_id": "#281",
+  "verdict": "PARTIALLY_SUPPORTED",
+  "n_opentargets_cardiovascular_associations": 3,
+  "opentargets_cardiovascular_associations": [
+    {
+      "disease_id": "MONDO_0004981",
+      "disease_name": "atrial fibrillation",
+      "overall_score": 0.3032,
+      "datatypes": {
+        "literature": 0.0747,
+        "genetic_association": 0.4951
+      }
+    },
+    {
+      "disease_id": "MONDO_0005045",
+      "disease_name": "hypertrophic cardiomyopathy",
+      "overall_score": 0.2617,
+      "datatypes": {
+        "literature": 0.0608,
+        "genetic_association": 0.4274
+      }
+    },
+    {
+      "disease_id": "MONDO_0005310",
+      "disease_name": "atrial flutter",
+      "overall_score": 0.057,
+      "datatypes": {
+        "genetic_association": 0.0938
+      }
+    }
+  ],
+  "lv_sqtl_instrument_audit": {
+    "lead_lv_sqtl_variant": "rs9924822",
+    "lead_lv_sqtl_pip": 0.642831304547933,
+    "lead_lv_sqtl_beta": 0.783522,
+    "lead_lv_sqtl_se": 0.0568052,
+    "lead_lv_sqtl_p": 3.68472e-35,
+    "f_stat": 190.25
+  },
+  "enter_genomics_algorithms_used": [
+    "enter_mr.classical.wald_ratio",
+    "enter_core.compute_pairwise_coloc_lifted"
+  ]
+}
