@@ -1,0 +1,36 @@
+# BRIDGE-007: Host Immunogenomics, Viral Restriction, and Cancer-HIV Molecular Compensation
+
+- **Category:** `CROSS_DISEASE_BRIDGE`
+- **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
+- **Causal Ceiling:** `L2_OBSERVATIONAL_ASSOCIATION`
+- **Priority Score:** `98.0`
+- **Matched Live Studies:** 42 across 13 suites (083H, 084C, 084D, 104D, 108Ev, 109A, 109B, 109C, 109D, 110C, 110H, 111D)
+
+## Summary
+Links somatic cancer dependency and immune-evasion signatures with HIV host restriction and compensatory transcriptional resilience.
+
+## Supporting Studies (Top Matched)
+- `084CvC` (084C, rigor=S1_GOLD/100.0, finding=D): MDD x Breast Cancer Cross-Trait Geometry, EO/LO & Formal TOST Equivalence
+- `084CvF` (084C, rigor=S1_GOLD/100.0, finding=A+): Multi-Cohort PAM50 & 5-Yr Survival PM-HKSJ Meta-Analysis (TCGA + METABRIC)
+- `084CvH` (084C, rigor=S1_GOLD/100.0, finding=A+): DepMap 24Q4 Breast Cancer CRISPR Functional Dependency Atlas
+- `084CvQ` (084C, rigor=S1_GOLD/100.0, finding=A+): TCGA-BRCA DNA Methylation Epigenetic Maintenance & PAM50 Confounding Audit
+- `084CvT` (084C, rigor=S1_GOLD/100.0, finding=A+): Integrated 24-Module Maintenance Atlas & Zero-Leakage TCGA->METABRIC Benchmark
+- `084DvAC` (084D, rigor=S1_GOLD/100.0, finding=A+): Track VI: Immunotherapy & DNA-repair treatment-specificity interaction
+- `084DvAE` (084D, rigor=S1_GOLD/100.0, finding=A+): Track VII: DepMap 24Q4 x PRISM 24Q2 direct-compound sensitivity
+- `084DvG` (084D, rigor=S1_GOLD/100.0, finding=A+): Track II: Wu et al. 2021 breast cancer single-cell maintenance atlas
+- `104DvJ` (104D, rigor=S1_GOLD/100.0, finding=B): NAD Salvage, Consumption and Redox Compensation (Blood vs Muscle + GSE157988 NMN RCT)
+- `109AvL` (109A, rigor=S1_GOLD/100.0, finding=B): HIV-Associated Host Checkpoint and Immune-State Atlas
+- `109AvX` (109A, rigor=S1_GOLD/100.0, finding=A+): Integrated Cancer and Immune Resilience Atlas
+- `109BvD` (109B, rigor=S1_GOLD/100.0, finding=A+): Natural PD-1 Loss & Human Immunotherapy Toxicity
+
+## Contradictory / Opposing Evidence
+- `TENS-0043`
+- `TENS-0062`
+- `TENS-0089`
+
+## Missing Evidence & Bottlenecks
+- 13 matched studies carry bot_MISS tokens requiring primary artifact resolution
+
+## Alternative Explanations
+- Tumor purity and immune-infiltrate fraction confounding TCGA bulk profiles
+- Cell-line culture artifacts in DepMap/CCLE compared to primary tissue

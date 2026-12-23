@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hypothesis",
+  "type": "object",
+  "required": [
+    "hypothesis_id",
+    "title",
+    "status",
+    "falsification_criteria",
+    "causal_status",
+    "evidence_tier",
+    "review_status"
+  ],
+  "properties": {
+    "hypothesis_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "origin": {
+      "type": "object"
+    },
+    "supporting_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "alternative_explanations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "falsification_criteria": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "causal_status": {
+      "type": "string"
+    },
+    "evidence_tier": {
+      "type": "string"
+    },
+    "priority_score": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "review_status": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

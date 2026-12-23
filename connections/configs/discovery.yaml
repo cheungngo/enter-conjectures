@@ -1,0 +1,31 @@
+engine: ENTER-LINK
+version: "1.0.0"
+hub_penalty_enabled: true
+max_generic_hub_df_fraction: 0.35
+min_cross_suite_count: 2
+algorithms:
+  - {id: LINK-01, name: shared_gene_discovery, enabled: true}
+  - {id: LINK-02, name: shared_pathway_discovery, enabled: true}
+  - {id: LINK-03, name: cross_disease_convergence, enabled: true}
+  - {id: LINK-04, name: cross_tissue_convergence, enabled: true}
+  - {id: LINK-05, name: opposite_direction_discovery, enabled: true}
+  - {id: LINK-06, name: shared_confounder_discovery, enabled: true}
+  - {id: LINK-07, name: dataset_overlap_detection, enabled: true}
+  - {id: LINK-08, name: independent_replication_discovery, enabled: true}
+  - {id: LINK-09, name: genetic_anchoring_discovery, enabled: true}
+  - {id: LINK-10, name: cross_modal_convergence, enabled: true}
+  - {id: LINK-11, name: intervention_convergence, enabled: true}
+  - {id: LINK-12, name: intervention_antagonism, enabled: true}
+  - {id: LINK-13, name: null_result_convergence, enabled: true}
+  - {id: LINK-14, name: missingness_recovery, enabled: true}
+  - {id: LINK-15, name: semantic_similarity, enabled: true}
+  - {id: LINK-16, name: graph_motif_discovery, enabled: true}
+  - {id: LINK-17, name: intermediate_node_discovery, enabled: true}
+  - {id: LINK-18, name: community_detection, enabled: true}
+  - {id: LINK-19, name: temporal_evidence_evolution, enabled: true}
+  - {id: LINK-20, name: evidence_gap_discovery, enabled: true}
+  - {id: LINK-21, name: negative_control_transfer, enabled: true}
+  - {id: LINK-22, name: methodological_transfer, enabled: true}
+  - {id: LINK-23, name: biological_context_stratification, enabled: true}
+  - {id: LINK-24, name: competing_mechanism_discovery, enabled: true}
+  - {id: LINK-25, name: knowledge_graph_link_prediction, enabled: true}

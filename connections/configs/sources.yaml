@@ -1,0 +1,28 @@
+sources:
+  primary:
+    name: enter-conjectures
+    repository: cheungngo/enter-conjectures
+    url: https://github.com/cheungngo/enter-conjectures.git
+    authority_rank: 1
+    expected_paths:
+      readme: README.md
+      pyproject: pyproject.toml
+      grader_dir: results/grader
+      docs_dir: docs
+  authority_hierarchy:
+    - rank: 1
+      level: verified_primary_result_artifacts
+    - rank: 2
+      level: machine_readable_statistical_outputs
+    - rank: 3
+      level: version_matched_grader_outputs
+    - rank: 4
+      level: study_specific_audit_documentation
+    - rank: 5
+      level: master_summaries
+    - rank: 6
+      level: readme_descriptions
+    - rank: 7
+      level: cross_study_narrative_syntheses
+    - rank: 8
+      level: llm_interpretations

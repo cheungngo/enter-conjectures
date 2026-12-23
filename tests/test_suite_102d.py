@@ -133,7 +133,7 @@ def test_102d_grader_v237_drift47_and_docs_integration() -> None:
     import enter_conjectures_grader
     from enter_conjectures_grader.atlas_adjudicator import audit_legacy_drift
 
-    _check(enter_conjectures.__version__ == "67.0.0", f"Expected repo 52.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__version__ == "68.0.0", f"Expected repo 52.0.0, got {enter_conjectures.__version__}")
     _check(enter_conjectures_grader.__version__ == "2.52.0", f"Expected grader 2.37.0, got {enter_conjectures_grader.__version__}")
     _check("102D" in enter_conjectures.__suites__, "102D missing from __suites__")
     fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_1232_studies.json").read_text(encoding="utf-8"), parse_constant=_reject)

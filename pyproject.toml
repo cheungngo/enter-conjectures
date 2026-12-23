@@ -4,14 +4,17 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "enter-conjectures"
-version = "67.0.0"
-description = "Programme EC-2026 (ENTER-CONJECTURES): 1067-Study Open-Access Ageing, Cancer, HIV, Neuroscience & Longevity Genomics Repository + Integrated Two-Axis Grader (enter-conjectures-grader v2.39.0)"
+version = "68.0.0"
+description = "Programme EC-2026 (ENTER-CONJECTURES): 1,232-Study (63-Suite) Open-Access Genomics & Molecular Resilience Repository + Integrated Two-Axis Grader (enter-conjectures-grader v2.52.0) + Integrated Knowledge Graph & Discovery Engine (enter-connections v1.0.0)"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
 dependencies = [
     "numpy>=1.24",
     "pandas>=2.0",
+    "networkx>=3.1",
+    "pyyaml>=6.0",
+    "jsonschema>=4.18",
     "scipy>=1.11",
     "statsmodels>=0.14",
     "scikit-learn>=1.3",
@@ -26,6 +29,7 @@ dev = [
 
 [project.scripts]
 enter-grade = "enter_conjectures_grader.cli:main"
+enter-connect = "enter_connections.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

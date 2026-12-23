@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Connection",
+  "type": "object",
+  "required": [
+    "connection_id",
+    "algorithm_id",
+    "connection_type",
+    "entities",
+    "supporting_studies",
+    "tier",
+    "flags"
+  ],
+  "properties": {
+    "connection_id": {
+      "type": "string"
+    },
+    "algorithm_id": {
+      "type": "string"
+    },
+    "connection_type": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "supporting_studies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "supporting_suites": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "supporting_claims": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_score": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "priority_score": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "tier": {
+      "type": "string"
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

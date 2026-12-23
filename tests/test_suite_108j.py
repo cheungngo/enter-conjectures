@@ -188,7 +188,7 @@ def test_9_108j_grader_v242_and_drift52() -> None:
     import enter_conjectures
     from enter_conjectures_grader import __version__ as grader_version
 
-    if enter_conjectures.__version__ != "67.0.0":
+    if enter_conjectures.__version__ != "68.0.0":
         raise AssertionError(f"Expected repo v57.0.0, got {enter_conjectures.__version__}")
     if grader_version != "2.52.0":
         raise AssertionError(f"Expected grader v2.42.0, got {grader_version}")

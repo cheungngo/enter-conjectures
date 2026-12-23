@@ -1,0 +1,12 @@
+# Gene Context Pack: SARM1 (`GENE:SARM1`)
+- Studies: 4 | Suites: 4
+
+## Claims
+- `CLM-110AvJ-000` (110AvJ/110A): REPORTS_PRIMARY_FINDING `{'summary': 'Indirect transcriptional support; shared cohorts with 110AvI; no NAD+/Ca2+ flux', 'title': 'Orai Ca2+ Entry & NAD+-Cleaving TIR/SARM1 Transcriptional Axis in Microglia & Nerve'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-110AvJ-001` (110AvJ/110A): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110AvJ', 'summary': 'Indirect transcriptional support; shared cohorts with 110AvI; no NAD+/Ca2+ flux'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-110EvAA-000` (110EvAA/110E): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (110E-R2, ENTER-SIS 4.4, verdict=SUPPORTED, bot_MISS=0)', 'title': 'Priority translational targets (SIGMAR1, SARM1, NAMPT, NMNAT2, C9orf72, UNC13A, STMN2, SOD1) have human-verified Open Targets + ChEMBL v3...'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-110EvAA-001` (110EvAA/110E): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110EvAA', 'summary': 'PASS (110E-R2, ENTER-SIS 4.4, verdict=SUPPORTED, bot_MISS=0)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-110FvW-000` (110FvW/110F): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (110F-R1, ENTER-SIS 4.4, Rigor=A+, Finding=A, status=COMPLETED)', 'title': 'NAD-SARM1-Mitochondrial Evidence Triangulation'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-110FvW-001` (110FvW/110F): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110FvW', 'summary': 'PASS (110F-R1, ENTER-SIS 4.4, Rigor=A+, Finding=A, status=COMPLETED)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-110HvS-000` (110HvS/110H): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (110H-R1, ENTER-SIS 4.4, AxisA=92, E3/PARTIALLY_SUPPORTED)', 'title': 'SARM1, SIRT5 and RAPGEF3 Genetic Replication and Tissue Specificity'}` [dir=DIRECTION_UNSPECIFIED, grade=B, ceiling=Observational public-cohort inference]
+- `CLM-110HvS-001` (110HvS/110H): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110HvS', 'summary': 'PASS (110H-R1, ENTER-SIS 4.4, AxisA=92, E3/PARTIALLY_SUPPORTED)'}` [dir=DIRECTION_UNSPECIFIED, grade=B, ceiling=Observational public-cohort inference]

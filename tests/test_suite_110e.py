@@ -387,7 +387,7 @@ def test_46_110e_grader_v241_drift51_dual_manifest_and_portability() -> None:
     from enter_conjectures_grader import __version__ as grader_version
 
     repo_root = Path(__file__).resolve().parents[1]
-    _check(enter_conjectures.__version__ == "67.0.0", f"Expected v56.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__version__ == "68.0.0", f"Expected v56.0.0, got {enter_conjectures.__version__}")
     _check(grader_version == "2.52.0", f"Expected grader v2.41.0, got {grader_version}")
     _check("110E" in enter_conjectures.__suites__, "110E missing from __suites__")
     _check(len(enter_conjectures.__suites__) == 63, f"Expected 57 suites, got {len(enter_conjectures.__suites__)}")

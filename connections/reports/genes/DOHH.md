@@ -1,0 +1,10 @@
+# GENE Dossier: DOHH
+
+- **Canonical ID:** `GENE:DOHH`
+- **Studies:** 2 | **Suites:** 2
+
+## Linked Atomic Claims
+- `CLM-083FvD-000` (`083FvD` / `083F`): REPORTS_PRIMARY_FINDING `{'summary': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq) — Live 083F v2.0 empirical execution (4 datasets, 1 bot_MISS witnesses)', 'title': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq)'}`
+- `CLM-083FvD-001` (`083FvD` / `083F`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '083FvD', 'summary': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq) — Live 083F v2.0 empirical execution (4 datasets, 1 bot_MISS witnesses)'}`
+- `CLM-108HvN-000` (`108HvN` / `108Hv`): REPORTS_PRIMARY_FINDING `{'summary': 'Across 8685 expressed human genes in matched Ribo-seq/RNA-seq (GSE132007/GSE132008), EIF5A KO and DOHH KO produce highly concordant translation-efficiency shifts (r=0.808, p=0); M03 ECM/collagen dTE=0.532, A16 OXPHOS dTE=-0.056, CCT neg ctrl dTE=0.366.', 'title': 'Suite 108Hv Study (108HvN)'}`
+- `CLM-108HvN-001` (`108HvN` / `108Hv`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '108HvN', 'summary': 'Across 8685 expressed human genes in matched Ribo-seq/RNA-seq (GSE132007/GSE132008), EIF5A KO and DOHH KO produce highly concordant translation-efficiency shifts (r=0.808, p=0); M03 ECM/collagen dTE=0.532, A16 OXPHOS dTE'}`

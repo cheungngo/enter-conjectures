@@ -180,7 +180,7 @@ def test_10_grader_v251_and_drift61_ingestion():
     from enter_conjectures_grader.extractors import _extract_112c
     from enter_conjectures_grader.atlas_adjudicator import audit_legacy_drift
 
-    _check(ec.__version__ == "67.0.0", f"Expected v66.0.0, got {ec.__version__}")
+    _check(ec.__version__ == "68.0.0", f"Expected v66.0.0, got {ec.__version__}")
     _check(ecg.__version__ == "2.52.0", f"Expected grader v2.51.0, got {ecg.__version__}")
     _check("112C" in ec.__suites__, "112C missing from __suites__")
     recs = _extract_112c(REPO_ROOT)

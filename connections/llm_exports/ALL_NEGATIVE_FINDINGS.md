@@ -1,0 +1,114 @@
+# All Negative & Refuted Findings Context Pack (112 studies)
+
+- `108CvT` (108Cv, finding=X, rigor=S1_GOLD): Suite 108Cv Multi-Cohort Study (108CvT)
+- `108FvH` (108F, finding=D, rigor=S1_GOLD): Suite 108F Study (108FvH)
+- `108FvT` (108F, finding=D, rigor=S1_GOLD): Suite 108F Study (108FvT)
+- `108EvM` (108Ev, finding=D, rigor=S1_GOLD): Independent replication of TPE-OLD using matched Hi-C and RNA-seq
+- `108EvP` (108Ev, finding=D, rigor=S1_GOLD): Longitudinal validation of centenarian-associated methylation loci
+- `108HvA` (108Hv, finding=D, rigor=S2_HIGH): Suite 108Hv Study (108HvA)
+- `108HvF` (108Hv, finding=D, rigor=S2_HIGH): Suite 108Hv Study (108HvF)
+- `108HvJ` (108Hv, finding=D, rigor=S1_GOLD): Suite 108Hv Study (108HvJ)
+- `108HvQ` (108Hv, finding=D, rigor=S2_HIGH): Suite 108Hv Study (108HvQ)
+- `108HvT` (108Hv, finding=D, rigor=S2_HIGH): Suite 108Hv Study (108HvT)
+- `108GvH` (108G, finding=D, rigor=S1_GOLD): Suite 108G Study (108GvH)
+- `108GvK` (108G, finding=D, rigor=S1_GOLD): Suite 108G Study (108GvK)
+- `108BvG-entergeno` (ENTERGENO, finding=X, rigor=S1_GOLD): enter-genomics Upgrade of 108BvG (RSL-R05 ENTER-SIGNPATH)
+- `108BvH-entergeno` (ENTERGENO, finding=X, rigor=S1_GOLD): enter-genomics Upgrade of 108BvH (RSL-R06 ENTER-COMPLEX-GEOMETRY)
+- `108GvJ-entergeno` (ENTERGENO, finding=X, rigor=S1_GOLD): enter-genomics Upgrade of 108GvJ (cgr-enter.score_dual_backfire_reversal; cgr-enter.efficacy_gated_pareto_frontier)
+- `108CvT-entergeno` (CROSSWALK_ENTERGENO, finding=X, rigor=S1_GOLD): Crosswalk ALG-06;ALG-03 Audit (108CvT)
+- `108DvT-entergeno` (CROSSWALK_ENTERGENO, finding=X, rigor=S1_GOLD): Crosswalk ALG-06;ALG-09 Audit (108DvT)
+- `108EvA-entergeno` (CROSSWALK_ENTERGENO, finding=D, rigor=S1_GOLD): Crosswalk ALG-03;ALG-10 Audit (108EvA)
+- `108HvG-entergeno` (CROSSWALK_ENTERGENO, finding=D, rigor=S1_GOLD): Crosswalk ALG-08;ALG-02 Audit (108HvG)
+- `108HvH-entergeno` (CROSSWALK_ENTERGENO, finding=X, rigor=S1_GOLD): Crosswalk ALG-04;ALG-01 Audit (108HvH)
+- `108HvN-entergeno` (CROSSWALK_ENTERGENO, finding=D, rigor=S1_GOLD): Crosswalk ALG-03;ALG-02 Audit (108HvN)
+- `108HvW-entergeno` (CROSSWALK_ENTERGENO, finding=X, rigor=S1_GOLD): Crosswalk ALG-04;ALG-02 Audit (108HvW)
+- `108GvH-entergeno` (CROSSWALK_ENTERGENO, finding=D, rigor=S1_GOLD): Crosswalk ALG-08;ALG-02 Audit (108GvH)
+- `108GvI-entergeno` (CROSSWALK_ENTERGENO, finding=X, rigor=S1_GOLD): Crosswalk ALG-01;ALG-04 Audit (108GvI)
+- `083DvA-entergeno` (CROSSWALK_ENTERGENO, finding=X, rigor=S1_GOLD): Crosswalk ALG-01;ALG-04 Audit (083DvA)
+- `083DvC-entergeno` (CROSSWALK_ENTERGENO, finding=X, rigor=S1_GOLD): Crosswalk ALG-04;ALG-10 Audit (083DvC)
+- `083DvE-entergeno` (CROSSWALK_ENTERGENO, finding=X, rigor=S1_GOLD): Crosswalk ALG-12;ALG-02 Audit (083DvE)
+- `EGC-S03-entergeno` (CROSSWALK_ENTERGENO, finding=D, rigor=S1_GOLD): Crosswalk ALG-03 Audit (EGC-S03)
+- `EGC-S04-entergeno` (CROSSWALK_ENTERGENO, finding=X, rigor=S1_GOLD): Crosswalk ALG-04 Audit (EGC-S04)
+- `EGC-S06-entergeno` (CROSSWALK_ENTERGENO, finding=X, rigor=S1_GOLD): Crosswalk ALG-06 Audit (EGC-S06)
+- `EGC-S08-entergeno` (CROSSWALK_ENTERGENO, finding=D, rigor=S1_GOLD): Crosswalk ALG-08 Audit (EGC-S08)
+- `EGC-S12-entergeno` (CROSSWALK_ENTERGENO, finding=X, rigor=S1_GOLD): Crosswalk ALG-12 Audit (EGC-S12)
+- `EGC-S20-entergeno` (CROSSWALK_ENTERGENO, finding=X, rigor=S1_GOLD): Crosswalk ALG-12;ALG-10 Audit (EGC-S20)
+- `108IvC` (108I, finding=D, rigor=S2_HIGH): LMNA/NUP/SRL Isoform Splicing & GTEx v8 Leafcutter sQTL Colocalization Registry
+- `108IvL` (108I, finding=X, rigor=S1_GOLD): Plasma Proteome Ageing Undulation & Organ-Specific Clock Bridge
+- `083EvC` (083E, finding=D, rigor=S2_HIGH): Suite 083E Empirical Reconciliation (083EvC: A06: HTTP 410 -> BOT_MISS_QTL_API_RETIRED; matched tissue+GWAS required for reproduction)
+- `083EvE` (083E, finding=D, rigor=S1_GOLD): Suite 083E Empirical Reconciliation (083EvE: A22/A23: Canonical SenMayo SHA-256; exported 11 empirical GTEx muscle slopes to 083EvF v3.)
+- `083EvF` (083E, finding=D, rigor=S1_GOLD): Suite 083E Empirical Reconciliation (083EvF: A08/A09: Calibrated Hedges-g 90% CI TOST (23/28 INCONCLUSIVE_UNDERPOWERED_FOR_0.80_G); liv)
+- `083EvI` (083E, finding=D, rigor=S1_GOLD): Suite 083E Empirical Reconciliation (083EvI: A13/A14 MAJOR UNBLOCK: 12/12 PASS (5/5 calib clean), 6/6 Visium slices & 25,293 spots load)
+- `083FvG` (083F, finding=D, rigor=S1_GOLD): CCT/TRiC Chaperonin 28-Pair Fisher-z Coordination (Donor Bootstrap CIs, Permutation Test & LOSO)
+- `083FvH` (083F, finding=D, rigor=S1_GOLD): Subtelomeric Transcriptional Enrichment & 1Mb Hi-C Contact Remodeling (GSE133292 & GSE268487)
+- `083FvK` (083F, finding=D, rigor=S1_GOLD): Leakage-Free Sarcopenia Prediction (P0-P10), Reconciled GSE167186 Older-Only (n=53) & 4-Cohort External Validation
+- `083HvB` (083H, finding=D, rigor=S1_GOLD): Spatial Metabolic Neighborhoods and Intercellular Resilience
+- `083HvD` (083H, finding=X, rigor=S1_GOLD): Translational Buffering Failure During Aging
+- `083HvR` (083H, finding=X, rigor=S1_GOLD): RNA-Protein Discordance in Aging Human Skeletal Muscle
+- `083HvS` (083H, finding=X, rigor=S1_GOLD): Tissue-to-Circulation Transferability of Resilience Signatures
+- `110AvG` (110A, finding=D, rigor=S3_STANDARD): Human Epilepsy Glutamate-Excitation vs K+-Repolarization Transcriptional Imbalance Map
+- `110CvB` (110C, finding=D, rigor=S1_GOLD): Within-Patient Epileptic Cortical Excitability and Cell-Type Localization
+- `110BvC` (110B, finding=D, rigor=S1_GOLD): Within-Patient Epileptic Excitability and Potassium-Repolarization Atlas
+- `110BvE` (110B, finding=D, rigor=S1_GOLD): DNA Repair, Replication Independence and Regional Human Brain Ageing
+- `110BvG` (110B, finding=D, rigor=S1_GOLD): Mitochondrial RNA Maintenance and NAD+ Resilience in Human Neurodegeneration
+- `110BvH` (110B, finding=D, rigor=S2_HIGH): Human Alzheimer's Microglial Response: From Cell Models to Postmortem Tissue
+- `110BvI` (110B, finding=D, rigor=S1_GOLD): Alzheimer's Epigenetic Remodelling and Subtelomeric Vulnerability
+- `110DvD` (110D, finding=D, rigor=S1_GOLD): ALS-Depression Shared Genetic Architecture and Locus-Level Colocalization
+- `111AvB` (111A, finding=D, rigor=S1_GOLD): Time-Dependent Estradiol Transcriptional Response and Equivalence in Human Cerebral Organoids
+- `111CvE` (111C, finding=D, rigor=S1_GOLD): Mitochondrial RNA Maintenance and Respiratory Coordination
+- `111CvH` (111C, finding=D, rigor=S1_GOLD): CCT/TRiC Chaperonin and Proteostasis Coordination
+- `111DvH` (111D, finding=D, rigor=S1_GOLD): Paired estradiol transcriptional dynamics and equivalence testing
+- `111DvS` (111D, finding=D, rigor=S2_HIGH): Transcriptome-wide association and enhancer RNA genetic architecture
+- `105BvC` (105B, finding=D, rigor=S1_GOLD): Donor-Collapsed SLC7A11 x Astro_Glutamate_Cycle OLS-HC3 & Diagnosis-by-Sex Boundary Audit (GSE307403)
+- `106BvD` (106B, finding=D, rigor=S1_GOLD): Multi-Region Brain DNAm Meta-Analysis & Regional Heterogeneity Audit (dlPFC, PFC, BA8)
+- `084CvA` (084C, finding=D, rigor=S1_GOLD): Covariance-Corrected Subtype TWAS, LOO-SIRT5 Ablation & Ancestry Audit
+- `084CvC` (084C, finding=D, rigor=S1_GOLD): MDD x Breast Cancer Cross-Trait Geometry, EO/LO & Formal TOST Equivalence
+- `087GvL` (087G, finding=D, rigor=S1_GOLD): Leakage-Free Nested Donor-Grouped CV (ML01-ML05 vs Null-500: H23 Statistically Null) & 24-Hypothesis Closure
+- `094IvL` (094I, finding=D, rigor=S1_GOLD): Leakage-Free Bidirectional Transport (WTC->MRS AUROC=0.507, MRS->WTC=0.430) & Effective Rank Gap (1.54 vs 6.90)
+- `104BvP` (104B, finding=D, rigor=S1_GOLD): NAD, OXPHOS & Mitochondrial Maintenance Specificity (Zero Overlap Across 9 Modules; 31/36 Null Post-OXPHOS)
+- `104BvR` (104B, finding=D, rigor=S1_GOLD): Pharmacological Proxy Robustness Audit (Removing Indirect Proxies Retains 2/9 = 22.2% Mechanistic Links)
+- `104BvS` (104B, finding=D, rigor=S1_GOLD): Cross-Disorder Psychiatric Specificity (GSE53987 PFC & GSE39653 PBMC: 0/30 BH-FDR Single-Disorder Specific)
+- `104BvW` (104B, finding=D, rigor=S1_GOLD): Falsification & Expression-Matched Random 4-Gene Nulls (0/3 Cohorts Beat 1,000 Random Nulls; p_emp=0.48-0.94)
+- `011CvE` (011C, finding=D, rigor=S1_GOLD): Single-Nucleus Autism Cortical Decomposition (Velmeshev 2019: 408 Donor Pseudobulk Tests, 0 FDR<0.05)
+- `011CvM` (011C, finding=D, rigor=S1_GOLD): Sex and Chromosome X Developmental Architecture (Expression Sex Differences != XCI Escape)
+- `011CvU` (011C, finding=D, rigor=S1_GOLD): Direct CGR & Component Clinical Evidence Classification (E1-E7; 0 Combined CGR ASD Trials)
+- `091JvB` (091J, finding=D, rigor=S1_GOLD): Chromatin-RNA Concordance & Transcriptional Equivalence (GSE286904 1mo TOST: 0 DEGs, 36.41% TOST-Equivalent)
+- `091JvD` (091J, finding=D, rigor=S1_GOLD): Single-Cell mPFC Psilocybin Architecture (GSE283929 39,435 Cells: Naive 8/11 vs Animal Welch & CR2 0/11)
+- `091JvK` (091J, finding=D, rigor=S1_GOLD): Cross-Species Conservation & Longevity-Coupling Audit (Falsified vs Brain-Expressed Controls: 756 vs 824, p=1.00)
+- `104CvA` (104C, finding=D, rigor=S1_GOLD): Full-Transcriptome Post-Infectious ME/CFS Mitochondrial Translation Replication
+- `104CvF` (104C, finding=D, rigor=S1_GOLD): Human Sleep Deprivation & Circadian Bioenergetics (GSE39445, GSE56931)
+- `104CvK` (104C, finding=D, rigor=S1_GOLD): Human Exercise Adaptation & Mitochondrial Specificity Index S_MITO (GSE111551, GSE126296)
+- `104CvQ` (104C, finding=D, rigor=S1_GOLD): Direct Persistent Fatigue Independent of Psychological Distress (GSE14786)
+- `104CvU` (104C, finding=D, rigor=S1_GOLD): Mitochondrial Translation Specificity vs Generalized Ribosomal/Stress Flagship Falsification
+- `091LvR` (091L, finding=D, rigor=S1_GOLD): DNA Repair, Genome Maintenance and Subtelomeric Expression (Chromosome-Aware Permutations)
+- `091LvU` (091L, finding=D, rigor=S1_GOLD): Evolutionary Conservation and Comparative Brain-Longevity Coupling
+- `091KvS` (091K, finding=D, rigor=S1_GOLD): 36-Module Ortholog Retention and Cross-Species Expression Conservation
+- `104DvA` (104D, finding=D, rigor=S1_GOLD): Persistent Fatigue Independent of Depression (GSE14786 + GSE30174; MitoTransl Null)
+- `104DvD` (104D, finding=D, rigor=S1_GOLD): Post-Exertional Malaise and Molecular Recovery Dynamics (GSE128078; CR2 Null)
+- `104DvH` (104D, finding=D, rigor=S1_GOLD): Mitochondrial Translation Specificity and 7-Cohort Molecular Falsification (Pooled g=+0.015 Null)
+- `104DvL` (104D, finding=D, rigor=S1_GOLD): Excitatory Synaptic Plasticity vs Mitochondrial Energetic Capacity (GSE213982 + PFC Bulk)
+- `104DvM` (104D, finding=D, rigor=S1_GOLD): OPC Differentiation, Myelination and Ambient-Myelin Falsification (GSE213982 + GSE53987)
+- `104DvN` (104D, finding=D, rigor=S1_GOLD): Chloride, Calcium and Neuronal Excitability Homeostasis (GSE213982 + GSE53987)
+- `104DvU` (104D, finding=D, rigor=S1_GOLD): SRL (ENSG00000185739) and Calcium Handling in Fatigue vs Muscle Ageing and Inactivity
+- `107BvP` (107B, finding=D, rigor=S1_GOLD): Peripheral Endometrial to Central Hippocampal Estrous Cycle Transfer Test (FALSIFIED: rho=-0.017, TOST Null)
+- `107BvX` (107B, finding=D, rigor=S1_GOLD): 300 mg QHS ER Valproate HDAC-Sparing Direct-ABAT Window Test (FALSIFIED: 26.1% HDAC1 vs 0.16% ABAT, P=0.000)
+- `110EvD` (110E, finding=D, rigor=S1_GOLD): Cervical (GSE287257) and lumbar (GSE330130) spinal cord cohorts can be naively pooled as a single homogeneous spinal cord replication.
+- `110EvG` (110E, finding=D, rigor=S1_GOLD): C9orf72 cortical neurons (GSE303931) provide direct motor-neuron replication for C9orf72 HRE module perturbations.
+- `110EvI` (110E, finding=D, rigor=S1_GOLD): iPSC motor neuron C9orf72 transcriptional modules are temporally invariant across maturation stages (GSE268090 T1-T3, GSE201407 DIV21-DIV...
+- `110EvL` (110E, finding=D, rigor=S1_GOLD): C9orf72-FTD synaptosome RNA-seq (GSE344875) constitutes an independent sporadic ALS replication cohort.
+- `110EvS` (110E, finding=D, rigor=S1_GOLD): GCST90027164 (EUR) and GCST90027163 (Cross-Ancestry) are independent replication cohorts and MHC C4A colocalization is uniquely attributa...
+- `110EvT` (110E, finding=D, rigor=S1_GOLD): Public ALS PBMC scRNA-seq (GSE244263, n=40) can be paired at the participant level with GSE239901 450K blood methylation.
+- `110EvW` (110E, finding=D, rigor=S1_GOLD): Peripheral blood/EV signals across all 35 ALS priority targets map 1-to-1 to CNS-restricted expression without systemic confounding.
+- `110EvAC` (110E, finding=D, rigor=S1_GOLD): FDA approval of Nuedexta (dextromethorphan/quinidine) for pseudobulbar affect (PBA) demonstrates disease-modifying ALS progression effica...
+- `108JvL` (108J, finding=D, rigor=S1_GOLD): Kidney Cortex Regulation, Renal Filtration & Metabolic Specificity (#292)
+- `108JvQ` (108J, finding=D, rigor=S1_GOLD): SCD Cardiopulmonary & Pulmonary Hypertension PBMC Expression Audit (GSE38528)
+- `108JvX` (108J, finding=D, rigor=S1_GOLD): CardioLedger 24-Module Backbone & Quarantined Skeletal-Muscle NMN Comparator
+- `108JvAA` (108J, finding=D, rigor=S1_GOLD): ChEMBL Human Single-Protein Druggability Audit (25 Cardiovascular Targets)
+- `112AvB` (112A, finding=D, rigor=S1_GOLD): Live GTEx eQTL + MAGIC enter_coloc ABF (48 pairs)
+- `112AvE` (112A, finding=D, rigor=S1_GOLD): Cis-MR Wald ratio (48 instruments F>=10) + coloc gate
+- `112AvO` (112A, finding=D, rigor=S1_GOLD): Live ChEMBL human bioactivity audit across 6 sweeteners
+- `112AvP` (112A, finding=D, rigor=S1_GOLD): Receptor-vs-transporter specificity matrix (QC06 strict)
+- `112AvV` (112A, finding=D, rigor=S1_GOLD): GSE50244 partial correlation & composition-collapse audit
+- `112BvC` (112B, finding=D, rigor=S1_GOLD): 112BvC (H27): TAS1R lipid GWAS hits=0, M01 OT lipid=0.0, enter_coloc Cochran Q
+- `112BvN` (112B, finding=D, rigor=S1_GOLD): 112BvN (H39): FAERS SGLT2i DKA ROR 43-128x vs Levothyroxine neg-ctrl 1.53x; CAERS N=153,305; explicit co-reports=5 -> NOT_IDENTIFIABLE
+- `112CvX` (112C, finding=D, rigor=S1_GOLD): Nested M0->M3 Islet Cell-Composition Collapse Test (CELL_INTRINSIC_SUPPORTED, H64 REFUTED)

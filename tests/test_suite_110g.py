@@ -169,7 +169,7 @@ def test_grader_v244_ingests_suite_110g_and_drift54():
     from enter_conjectures_grader.extractors import _extract_110g
 
     repo_root = Path(__file__).resolve().parents[1]
-    _check(ec.__version__ == "67.0.0", f"Expected ec version 59.0.0, got {ec.__version__}")
+    _check(ec.__version__ == "68.0.0", f"Expected ec version 59.0.0, got {ec.__version__}")
     _check(ecg.__version__ == "2.52.0", f"Expected grader version 2.44.0, got {ecg.__version__}")
     _check("110G" in ec.__suites__, "110G missing from __suites__")
     recs = _extract_110g(repo_root)

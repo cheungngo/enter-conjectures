@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Insight",
+  "type": "object",
+  "required": [
+    "insight_id",
+    "title",
+    "category",
+    "summary",
+    "supporting_claims",
+    "evidence_tier",
+    "review_status"
+  ],
+  "properties": {
+    "insight_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "supporting_claims": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "supporting_studies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "contradictory_findings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "alternative_explanations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "missing_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_tier": {
+      "type": "string"
+    },
+    "priority_score": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "causal_ceiling": {
+      "type": "string"
+    },
+    "review_status": {
+      "type": "string"
+    },
+    "revisions": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Missingness",
+  "type": "object",
+  "required": [
+    "missingness_id",
+    "study_id",
+    "suite",
+    "bot_miss_count",
+    "zero_imputed"
+  ],
+  "properties": {
+    "missingness_id": {
+      "type": "string"
+    },
+    "study_id": {
+      "type": "string"
+    },
+    "suite": {
+      "type": "string"
+    },
+    "bot_miss_count": {
+      "type": "integer"
+    },
+    "zero_imputed": {
+      "type": "boolean",
+      "const": false
+    },
+    "reason": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

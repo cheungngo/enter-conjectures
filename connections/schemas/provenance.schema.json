@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Provenance",
+  "type": "object",
+  "required": [
+    "source_repository",
+    "source_release",
+    "source_commit",
+    "generated_utc"
+  ],
+  "properties": {
+    "source_repository": {
+      "type": "string"
+    },
+    "source_release": {
+      "type": "string"
+    },
+    "source_commit": {
+      "type": "string"
+    },
+    "grader_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "generated_utc": {
+      "type": "string"
+    },
+    "artifacts": {
+      "type": "array"
+    },
+    "discrepancies": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Claim",
+  "type": "object",
+  "required": [
+    "claim_id",
+    "source_study",
+    "source_suite",
+    "subject",
+    "predicate",
+    "object",
+    "provenance"
+  ],
+  "properties": {
+    "claim_id": {
+      "type": "string"
+    },
+    "source_study": {
+      "type": "string"
+    },
+    "source_suite": {
+      "type": "string"
+    },
+    "subject": {
+      "type": "string"
+    },
+    "predicate": {
+      "type": "string"
+    },
+    "object": {
+      "type": [
+        "object",
+        "string",
+        "number"
+      ]
+    },
+    "context": {
+      "type": "object"
+    },
+    "effect_direction": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_grade": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rigor_tier": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "causal_ceiling": {
+      "type": "string"
+    },
+    "verification_status": {
+      "type": "string"
+    },
+    "provenance": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

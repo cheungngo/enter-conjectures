@@ -1,0 +1,19 @@
+evidence_weights:
+  R_source_rigor: 0.25
+  S_evidence_strength: 0.25
+  I_independence: 0.20
+  C_convergence: 0.15
+  T_context_compatibility: 0.15
+priority_weights:
+  N_novelty: 0.30
+  V_scientific_value: 0.25
+  F_feasibility: 0.20
+  G_evidence_gap_importance: 0.15
+  B_cross_domain_breadth: 0.10
+tiers:
+  K1_ESTABLISHED: {min_E: 82.0, min_independent_suites: 3, forbid_flags: [LD_CONFOUNDED, COMPOSITION_CONFOUNDED, CONTRADICTORY_EVIDENCE]}
+  K2_REPLICATED: {min_E: 72.0, min_independent_suites: 2}
+  K3_CONVERGENT: {min_E: 62.0}
+  K4_SUGGESTIVE: {min_E: 50.0}
+  K5_HYPOTHETICAL: {min_E: 35.0}
+  K6_SPECULATIVE: {min_E: 0.0}

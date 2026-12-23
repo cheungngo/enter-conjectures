@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LLMOutput",
+  "type": "object",
+  "required": [
+    "candidate_insight_id",
+    "title",
+    "insight_type",
+    "supporting_claim_ids",
+    "interpretation",
+    "alternative_explanations",
+    "evidence_status",
+    "requires_human_review",
+    "accepted_into_canonical_graph"
+  ],
+  "properties": {
+    "candidate_insight_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "insight_type": {
+      "type": "string"
+    },
+    "supporting_claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "contradictory_claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "interpretation": {
+      "type": "string"
+    },
+    "alternative_explanations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_status": {
+      "type": "string"
+    },
+    "independent_evidence_verified": {
+      "type": "boolean"
+    },
+    "requires_human_review": {
+      "type": "boolean",
+      "const": true
+    },
+    "accepted_into_canonical_graph": {
+      "type": "boolean",
+      "const": false
+    }
+  },
+  "additionalProperties": true
+}

@@ -208,7 +208,7 @@ def test_grader_v247_ingests_suite_110f_and_drift57() -> None:
     from enter_conjectures_grader.extractors import _extract_110f
 
     repo_root = Path(__file__).resolve().parents[1]
-    if ec.__version__ != "67.0.0":
+    if ec.__version__ != "68.0.0":
         raise AssertionError(f"Expected ec version 62.0.0, got {ec.__version__}")
     if ecg.__version__ != "2.52.0":
         raise AssertionError(f"Expected grader version 2.47.0, got {ecg.__version__}")

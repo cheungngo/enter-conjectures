@@ -98,7 +98,7 @@ def test_8_110evm_v2_portability_dual_manifest_and_grader_v248() -> None:
     from enter_conjectures_grader import __version__ as grader_version
 
     root = Path(__file__).resolve().parents[1]
-    _check(enter_conjectures.__version__ == "67.0.0", f"Expected v63.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__version__ == "68.0.0", f"Expected v63.0.0, got {enter_conjectures.__version__}")
     _check(grader_version == "2.52.0", f"Expected grader v2.48.0, got {grader_version}")
 
     pkg_dir = root / "src" / "enter_conjectures" / "suite_110e" / "study_110evm_v2"

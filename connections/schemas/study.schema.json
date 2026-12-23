@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Study",
+  "type": "object",
+  "required": [
+    "study_id",
+    "suite",
+    "title",
+    "rigor_tier",
+    "rigor_score",
+    "finding_tier"
+  ],
+  "properties": {
+    "study_id": {
+      "type": "string"
+    },
+    "suite": {
+      "type": "string"
+    },
+    "cohort_wave": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "execution_status": {
+      "type": "string"
+    },
+    "rigor_tier": {
+      "type": "string"
+    },
+    "rigor_score": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "finding_tier": {
+      "type": "string"
+    },
+    "composite_priority_score": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "bot_miss_count": {
+      "type": "integer"
+    },
+    "source_file": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

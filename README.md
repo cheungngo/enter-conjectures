@@ -2,12 +2,12 @@
 schema: ENTER-AGENT-README/1.1
 repository: cheungngo/enter-conjectures
 programme: EC-2026
-version: 67.0.0
+version: 68.0.0
 atlas_edition: "Molecular Resilience Atlas 33.0"
 governance_spec: "ENTER-SIS 4.2 / 4.3 / 4.4"
 total_studies: 1232
 total_suites: 63
-pytest_count: 690
+pytest_count: 697
 pytest_modes: ["python3 -m pytest", "python3 -O -m pytest"]
 public_data_only: true
 controlled_access_data: false
@@ -28,9 +28,19 @@ integrated_grader:
   cli_wrapper: "studies/run_grader.py"
   console_script: "enter-grade"
   docs: "docs/GRADER_v2.md"
+integrated_connections:
+  package: "enter_connections"
+  version: "1.0.0"
+  governance: "ENTER-KIS 1.0"
+  source_dir: "src/enter_connections/"
+  workspace_dir: "connections/"
+  cli_wrapper: "studies/run_connections.py"
+  console_script: "enter-connect"
+  dashboard: "connections/dashboard/index.html"
+  docs: "docs/ENTER_KIS_1.0.md"
 ```
 
-# `cheungngo/enter-conjectures` (`v67.0.0`) — LLM & Autonomous Agent Specification
+# `cheungngo/enter-conjectures` (`v68.0.0`) — LLM & Autonomous Agent Specification
 
 > **Programme EC-2026 · Molecular Resilience Atlas 33.0**
 >
@@ -38,6 +48,29 @@ integrated_grader:
 >
 > **Integrated Automated Grader:** `src/enter_conjectures_grader/` ([cheungngo/enter-conjectures-grader](https://github.com/cheungngo/enter-conjectures-grader) `v2.52.0`, full spec in [`docs/GRADER_v2.md`](docs/GRADER_v2.md)) — natively integrated deterministic Two-Axis Study Rigor & Finding Evidence Grading Engine with live verified outputs in `results/grader/` covering all **1,232/1,232 studies**, **342 sub-study conjectures**, **29 Atlas v9.0 targets**, and **62 cross-suite drift audits (`DRIFT-01`–`DRIFT-62`)**.
 
+
+## Integrated Knowledge Graph & Cross-Suite Discovery Engine: `enter-connections v1.0.0` (`ENTER-KG` · `ENTER-KIS 1.0`, `v68.0.0`)
+
+- **Native Integration & Governance**: Natively incorporated [`cheungngo/enter-connections`](connections/README.md) **`v1.0.0`** into `enter-conjectures v68.0.0` (`src/enter_connections/`, `connections/`, unified wrapper [`studies/run_connections.py`](studies/run_connections.py), console script `enter-connect`, governance spec [`docs/ENTER_KIS_1.0.md`](docs/ENTER_KIS_1.0.md), and audit [`docs/AUDIT_ENTER_CONNECTIONS_v68.md`](docs/AUDIT_ENTER_CONNECTIONS_v68.md)) and executed the full 15-stage live discovery pipeline against all **1,232 graded studies across 63 suites** (`v68.0.0`, grader `v2.52.0`, `62` drift audits).
+- **Verification & Hardening**: Passes **`30/30` `ENTER-KIS 1.0` rules (`KIS-01`–`KIS-30`)**, **`10/10` benchmarks (`BENCH-01`–`BENCH-10`)**, **`55/55` dual-schema `ENTER-SHA256-MANIFEST/2.0` checks** ([`connections/manifests/SHA256_MANIFEST.json`](connections/manifests/SHA256_MANIFEST.json)), zero bare `assert`s, strict RFC-8259 JSON (`allow_nan=False`), and portable relative `sync_state.json` (`".."`).
+
+### Live Discovery Expansion (`v57.0.0` Baseline → `v68.0.0` Full 63-Suite Live Run)
+
+| Knowledge Graph Metric | `v57.0.0` Baseline (`57` Suites) | `v68.0.0` Live Run (`63` Suites) | Net Gain |
+|---|---:|---:|---:|
+| **Graded Studies Indexed** | `1,067` | **`1,232`** | `+165` (`+6` suites) |
+| **Atomic Claims (`CLM-*`) / Canonical Entities** | `1,770` / `354` | **`1,947` / `379`** | `+177` / `+25` |
+| **Knowledge Graph (`ENTER-KG`) Nodes / Edges** | `1,478` / `2,751` | **`1,674` / `3,061`** | `+196` / `+310` |
+| **Cross-Suite Connections (`ENTER-LINK`, 16/25 algos)** | `287` | **`301`** (`55 K1`, `179 K2`, `26 K3`, `10 KD`, `30 KM`, `1 KX`) | `+14` |
+| **Preserved Contradictions (`ENTER-TENSION`, 0 auto-resolved)** | `87` | **`100`** (`72` confounder, `14` context, `7` power, `3` metadata, `2` direct, `2` repl.) | `+13` |
+| **Scientific Bridges & Novel Insights (`ENTER-SYNTH`)** | `20` | **`20`** (`10` canonical + `10` data-driven, `19` `K1`, `1` `K2`) | Updated to `63` suites |
+| **Falsifiable Hypotheses (`ENTER-HYP`)** | `50` | **`53`** (`37` prioritized, `16` proposed) | `+3` |
+| **Typed Missingness (`bot_MISS != 0.0`)** | `445` studies | **`477` studies** | `+32` |
+
+- **Headline Cross-Suite Connections & Novel Insights**:
+  - **Canonical Convergent Bridges (`BRIDGE-001`–`BRIDGE-010`)**: Splicing & Isoform Architecture (`SRL`, `MAPT`, `BIN1`, `OAS1`, `30` studies, `K1` `98.0`), Bioenergetic & Mitochondrial Translation Resilience (`30` studies, `K1` `98.0`), Glutamatergic Excitotoxicity & ER Ca²⁺ Homeostasis (`30` studies, `K1` `98.0`), Sex-Dependent Bioenergetics & XCI (`30` studies, `K1` `98.0`), and Innate Immunity / OAS–RNase L–RTCB RNA Repair (`14` studies, `K1` `98.0`).
+  - **Data-Driven Cross-Suite Hubs & Predicted Unexplored Bridges (`BRIDGE-011`–`BRIDGE-020`)**: **`SRL`** converges across `11` suites (`17` studies) with predicted missing links **`SRL ↔ JPH2`** (Adamic–Adar `3.58`, priority `82.3`, hypothesis-only) and **`SRL ↔ IL7R`** (Adamic–Adar `3.23`, priority `82.3`); **`BRCA1`** converges across `7` suites (`11` studies); **`CD40`** across `6` suites (`6` studies); **`C9orf72`** across `5` suites (`11` studies, strengthened by `110EvQ v2.0.0` CNS sQTL MR $p=3.29	imes 10^{-13}$ & `PP.H4=0.9999`).
+- **Key Artifacts & Commands**: Interactive HTML dashboard ([`connections/dashboard/index.html`](connections/dashboard/index.html)), Master Synthesis ([`connections/reports/MASTER_SYNTHESIS.md`](connections/reports/MASTER_SYNTHESIS.md)), Novel Insights ([`connections/reports/NOVEL_INSIGHTS.md`](connections/reports/NOVEL_INSIGHTS.md)), Contradiction Report ([`connections/reports/CONTRADICTION_REPORT.md`](connections/reports/CONTRADICTION_REPORT.md)), Research Agenda ([`connections/research/EXECUTIVE_RESEARCH_AGENDA.md`](connections/research/EXECUTIVE_RESEARCH_AGENDA.md)), SQLite + GraphML graph (`connections/databases/build/enter_kg.sqlite`, `enter_kg.graphml`), and offline LLM context packs (`connections/llm_exports/`). Run `python3 studies/run_connections.py verify`, `python3 studies/run_connections.py summary`, or `python3 studies/run_connections.py rebuild`.
 
 ## Study `110EvQ v2.0.0` (`110E-R3`) In-Place Deep Forensic Upgrade: Expanded 24-Dataset CNS sQTL Fine-Mapping, Live `enter_mr` & `enter_coloc` ALS GWAS Linkage, Exact Intron Polarity & `110EvM` Double-Hit Triangulation (`v67.0.0`, `ENTER-SIS 4.4`)
 
@@ -50,7 +83,8 @@ integrated_grader:
 | **24-Dataset Fine-Mapping Expansion** | Priority-35 yield expanded from **`19` targets / `102` CS** (`110E-R2`) to **`27` targets / `197` CS** (+93.1%, newly discovering `CD40`, `FUS`, `GLUL`, `NEFL`, `SIGMAR1`, `SLC25A3`, `SQSTM1`, `TARDBP`); across **228 genes**, **`115/228` (50.4%)** carry **`825` unique CNS sQTL CS** vs `71/228` (`174` CS) in matched CNS `ge`, with **`64/115` (55.7%) `sQTL-beyond-eQTL`** and **`85/115` (73.9%) CNS-specific** vs GTEx Blood (`QTD000360`). |
 | **Live `enter_mr 1.0.0` (`CNS sQTL → ALS`)** | Across `601` CNS sQTL CS vs `125` CNS eQTL CS: **19 sQTL CS** pass Wald BH FDR < 0.05 (`C9orf72`, `AIF1`, `SIRT5`, `CX3CR1`) and **7 genes** pass `enter_core.acat` BH FDR < 0.05 (**`C9orf72`** $p=3.29	imes 10^{-13}$, **`AIF1`** microglia `QTD000563` $p=4.86	imes 10^{-5}$, **`SIRT5`**, **`CX3CR1`**, **`OPTN`**, **`UNC13A`**, **`VAMP2`**) — whereas matched CNS eQTL MR finds only `C9orf72` ($p=1.0	imes 10^{-6}$, 7 orders of magnitude weaker). |
 | **Live `enter_coloc 3.1.0` (`CS_SCOPED_ABF_SCREEN`)** | Across `528` CNS sQTL CS ($\ge 3$ harmonized GWAS SNPs): **16 CS pass `PP.H4 >= 0.80`** (`C9orf72` `0.9999`, `AIF1` `0.9870`, `OPTN` `0.9416`, `C4B` `0.9328`, `SIRT5` `0.8918`) and **20 CS pass `PP.H4 >= 0.50`** (`UNC13A` `0.7793`, `NFE2L2` `0.6546`, `VAMP2` `0.5558`). |
-| **Exact Intron CNS-vs-Blood Polarity Law** | Matching exact genomic intron coordinates (`chr:start:end`) + variant + ALT allele yields **`188/188` (100.0%) sign concordance** ($r=0.9445, p=7.66	imes 10^{-92}$; $ho=0.8878$) vs only **`462/792` (58.3%)** naive gene+variant concordance ($r=0.2229$), proving `41.7%` of naive gene-level "flips" are reciprocal intra-cluster LeafCutter intron competition. |
+| **Exact Intron CNS-vs-Blood Polarity Law** | Matching exact genomic intron coordinates (`chr:start:end`) + variant + ALT allele yields **`188/188` (100.0%) sign concordance** ($r=0.9445, p=7.66	imes 10^{-92}$; $
+ho=0.8878$) vs only **`462/792` (58.3%)** naive gene+variant concordance ($r=0.2229$), proving `41.7%` of naive gene-level "flips" are reciprocal intra-cluster LeafCutter intron competition. |
 | **`110EvM` × `110EvQ` Double-Hit & `CGR01`–`CGR12`** | **`71/228` (31.1%) Double-Hit genes** carry both germline CNS sQTLs and somatic `GSE116622` ALS-FTD mis-splicing (`C9orf72`, `OPTN`, `TBK1`, `SLC1A3`, `SLC12A5`, `FUS`, `TARDBP`, `CHPT1`, `SYT1`); **`12/12` `CGR01`–`CGR12` modules** populated (led by `CGR03` `73` CS, `CGR08` `49` CS, `CGR07` `47` CS). |
 
 - **Documentation & Figures**: Full summary in [`docs/110EvQ_v2_Master_Summary.md`](docs/110EvQ_v2_Master_Summary.md), audit in [`docs/AUDIT_110EvQ_v2_v67.md`](docs/AUDIT_110EvQ_v2_v67.md), CLI in [`studies/110EvQ_v2_run.py`](studies/110EvQ_v2_run.py), and 6 300-DPI figures in [`results/110E/110EvQ_v2/figures/`](results/110E/110EvQ_v2/figures/fig01_r2_vs_v2_expansion_and_datasets.png) ([`fig03_cns_vs_blood_sqtl_polarity.png`](results/110E/110EvQ_v2/figures/fig03_cns_vs_blood_sqtl_polarity.png), [`fig04_enter_mr_als_volcano_and_forest.png`](results/110E/110EvQ_v2/figures/fig04_enter_mr_als_volcano_and_forest.png), [`fig06_double_hit_110evm_x_110evq_triangulation.png`](results/110E/110EvQ_v2/figures/fig06_double_hit_110evm_x_110evq_triangulation.png)).
@@ -1202,7 +1236,7 @@ Any bot or agent reading, summarizing, or extending this repository **MUST** obe
 
 ## 2. Master 55-Suite Machine-Indexable Registry (`1,001` Studies)
 
-Every suite in `enter-conjectures v67.0.0` maps deterministically to a Python package under `src/enter_conjectures/`, a CLI runner under `studies/`, a results directory under `results/`, a cryptographic SHA-256 manifest, an audit document under `docs/`, and a portable Jupyter notebook under `notebooks/`.
+Every suite in `enter-conjectures v68.0.0` maps deterministically to a Python package under `src/enter_conjectures/`, a CLI runner under `studies/`, a results directory under `results/`, a cryptographic SHA-256 manifest, an audit document under `docs/`, and a portable Jupyter notebook under `notebooks/`.
 
 | \# | Suite ID | Wave | Studies | Release | Governance | Package (`src/enter_conjectures/`) | CLI Runner (`studies/`) | Results Dir & Manifest | Audit Doc (`docs/`) | 
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | 
@@ -1272,7 +1306,7 @@ Every suite in `enter-conjectures v67.0.0` maps deterministically to a Python pa
 | `v58.0.0` | `110EvC v2.0.0` (`110E-R3`) + Grader `v2.43.0` | +0 (in-place) | **1,067** | `C110EvC-1`–`C110EvC-5` & `DRIFT-53` ([`AUDIT_110EvC_v2_v58.md`](docs/AUDIT_110EvC_v2_v58.md)): 8 hardened `study_110evc_v2` modules (`tempfile.gettempdir()`/repo-relative defaults), `GSE330130` (`121,881` nuclei × `20` donors, `NY7149` MN/Inhibitory quarantine, `Activated/Inflammatory` microglia `7.5×` & `Oligo Progenitor` `2.6×` CLR shifts, `15/32` Kitagawa composition-confounded modules, `4` CR2 FDR<0.05 pseudobulk DE hits, `7/17` paired glial niche polarity hits, `15/15` LODO sign preservation, 12-hypothesis ledger, 6 300-DPI figures, 15-file dual-schema manifest); `110EvC` graded `A+` (`87.5`); **607/607** dual-mode `pytest` PASS. |
 | **`110EvC v2`** | `python3 studies/110EvC_v2_run.py --summary` | `python3 studies/110EvC_v2_run.py --verify` |
 | `v55.0.0` | `110D-R3` (upgrade) + Grader `v2.40.0` | 0 *(13 upgraded)* | **1,001** | `DRIFT-50` ([`AUDIT_110D_R3_v55.md`](docs/AUDIT_110D_R3_v55.md)): 9-defect `110D-R3` forensic upgrade + lazy `fetch_data.py` `ensure_dirs()`; live Stage-2 `GSE239901` 450K DNAm (`61v61`, $\lambda_{\text{GC}}=1.4194$); 6-tissue SuSiE cis-MR (`23/138` tested, 3 FDR<0.05 hits `SARM1`/`SIRT5`/`RAPGEF3`, `110DvE` `C→A+`); human ChEMBL & FAERS Woolf 95% CIs; 69-file dual-schema manifest & 11 300-DPI figures; **544/544** dual-mode `pytest` PASS. |
-| **Total** | **63 Suites** | **2 Waves** | **1,232** | **`v67.0.0`** | **ENTER-SIS 4.4** | **63 suite packages** | **66 unified CLIs** | **64+ manifests** | **Full EC-2026 Open-Access Genomics Corpus (1,000+ Studies Milestone)** |
+| **Total** | **63 Suites** | **2 Waves** | **1,232** | **`v68.0.0`** | **ENTER-SIS 4.4** | **63 suite packages + grader + connections** | **67 unified CLIs** | **64+ manifests** | **Full EC-2026 Open-Access Genomics Corpus (1,000+ Studies Milestone)** |
 
 > **Arithmetic Check:** `12 + 20 + 20 + 20 + 20 + 26 + 20 + 8 + 34 + 59 + 20` (`259` Core) `+ 12 + 20 + 20 + 24 + 24 + 12 + 24 + 12 + 61 + 13 + 13 + 13 + 13 + 13 + 12 + 17 + 24 + 6 + 5 + 25 + 25 + 5 + 7` (`400` New) `= 659` studies.
 
@@ -1280,18 +1314,20 @@ Every suite in `enter-conjectures v67.0.0` maps deterministically to a Python pa
 
 ```
 enter-conjectures/
-├── README.md                                  # This agent-first specification (v67.0.0) + historical archive
+├── README.md                                  # This agent-first specification (v68.0.0) + historical archive
 ├── pyproject.toml                             # PEP 621 metadata (version = "62.0.0", script `enter-grade`)
 ├── requirements.txt                           # Core scientific stack (numpy, pandas, scipy, etc.)
 ├── LICENSE                                    # MIT License
 ├── integration/
 │   └── enter_ec.lock.json                     # Pinned schema ENTER-EC-LOCK/1.0 (version, study counts, algorithms)
 ├── src/enter_conjectures/
-│   ├── __init__.py                            # __version__ = "67.0.0", __grader_version__ = "2.52.0", __suites__ (63-tuple)
+│   ├── __init__.py                            # __version__ = "68.0.0", __grader_version__ = "2.52.0", __connections_version__ = "1.0.0", __suites__ (63-tuple)
 │   ├── data_fetch.py                          # Shared public GEO/NCBI/Ensembl HTTP caching helpers
 │   ├── pipeline_108B.py                       # Suite 108B pipeline
 │   └── suite_{108cv,108dv,108f,108ev,108hv,108g,083d,entergeno,crosswalk_entergeno,108i,083e,083f,083g,083h,109a,109b,109c,109d,entergeno3,110a,110c,110b,110d,111a,111b,111c,111d,106a,105a,105b,106b,086s,103b}/
 ├── src/enter_conjectures_grader/              # Integrated two-axis grader v2.52.0 (6 modules; console script `enter-grade`)
+├── src/enter_connections/                     # Integrated knowledge graph & discovery engine v1.0.0 (16 engines; `enter-connect`)
+├── connections/                               # ENTER-KG workspace (databases/, knowledge/, reports/, llm_exports/, dashboard/, manifests/)
 ├── studies/
 │   ├── 108BvA_*/ ... 108BvL_*/                # Suite 108B per-study folders
 │   ├── run_grader.py                          # Integrated grader CLI wrapper (`run` / `audit` -> `results/grader/`)
@@ -1623,7 +1659,7 @@ python3 -O -m pytest -q
 
 ## 7. Scientific Knowledge Index (Structured for Agent Retrieval)
 
-### 7.1 Wave 2 — New Suites (`v11.0.0`–`v67.0.0`, `973` Studies)
+### 7.1 Wave 2 — New Suites (`v11.0.0`–`v68.0.0`, `973` Studies)
 
 * **Suite `110C` (`110Cv0` + `110CvA`–`110CvL`, 13 studies across 4 tracks, `v21.0.0`, `110C-R2`, `ENTER-SIS 4.4`) — Audit-Hardened Neuroscience, Longevity Evolution, Cancer–AD Polarity & Pharmacogenomic Atlas:**
 
@@ -1679,7 +1715,7 @@ python3 -O -m pytest -q
 
 * **`108B`–`108G` (138 studies, `v1.0.0`–`v6.0.0`):** Foundational human muscle proteomics (`PXD011967`, `PXD021652`, `PXD006182`), 152,403-cell MACA & 45,987-cell Tabula Sapiens v2 deconvolution, MASTERS/MILES metformin RCT falsification, 49-tissue GTEx v8 universality (`A28` sole universal module), 25 kb Hi-C TPE-OLD falsification, centenarian DNAm remediation, Ribo-seq hypusination, and cohort-calibrated multi-ancestry LOCO-CV.
 
-## 8. Forensic Audit & Release Provenance Ledger (`v1.0.0` → `v67.0.0`)
+## 8. Forensic Audit & Release Provenance Ledger (`v1.0.0` → `v68.0.0`)
 
 | Release | Suite Added | Studies Added | Cumulative Studies | Forensic Upgrade IDs | Audit Report | 
 | ----- | ----- | ----- | ----- | ----- | ----- | 

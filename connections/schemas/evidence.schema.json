@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence",
+  "type": "object",
+  "required": [
+    "evidence_id",
+    "study_id",
+    "suite",
+    "finding_tier",
+    "rigor_score",
+    "source_file"
+  ],
+  "properties": {
+    "evidence_id": {
+      "type": "string"
+    },
+    "study_id": {
+      "type": "string"
+    },
+    "suite": {
+      "type": "string"
+    },
+    "finding_tier": {
+      "type": "string"
+    },
+    "rigor_score": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "composite_priority_score": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "causal_genetic_flag": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "confounder_flag": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "intervention_flag": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_file": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

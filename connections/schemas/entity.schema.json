@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Entity",
+  "type": "object",
+  "required": [
+    "entity_id",
+    "entity_type",
+    "canonical_name",
+    "reference_version"
+  ],
+  "properties": {
+    "entity_id": {
+      "type": "string"
+    },
+    "entity_type": {
+      "type": "string"
+    },
+    "canonical_name": {
+      "type": "string"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "reference_version": {
+      "type": "string"
+    },
+    "quarantined": {
+      "type": "boolean"
+    },
+    "study_count": {
+      "type": "integer"
+    },
+    "suite_count": {
+      "type": "integer"
+    }
+  },
+  "additionalProperties": true
+}

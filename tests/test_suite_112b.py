@@ -140,7 +140,7 @@ def test_13_notebook_ast_dual_manifest_and_grader_v250():
     from enter_conjectures_grader.extractors import _extract_112b
     from enter_conjectures_grader.atlas_adjudicator import audit_legacy_drift
 
-    _check(ec.__version__ == "67.0.0", f"Expected v65.0.0, got {ec.__version__}")
+    _check(ec.__version__ == "68.0.0", f"Expected v65.0.0, got {ec.__version__}")
     _check(ecg.__version__ == "2.52.0", f"Expected grader v2.50.0, got {ecg.__version__}")
     _check("112B" in ec.__suites__, "112B missing from __suites__")
 

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Contradiction",
+  "type": "object",
+  "required": [
+    "tension_id",
+    "classification",
+    "description",
+    "resolution_status"
+  ],
+  "properties": {
+    "tension_id": {
+      "type": "string"
+    },
+    "entity": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "claim_a": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "claim_b": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "classification": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "resolution_status": {
+      "type": "string"
+    },
+    "possible_explanations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "automatic_resolution": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": true
+}
