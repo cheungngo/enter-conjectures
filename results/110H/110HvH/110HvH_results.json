@@ -1,0 +1,44 @@
+{
+  "study_id": "110HvH",
+  "title": "Functional Reserve Adjudication of Original Claim C02",
+  "track": "Track II: Functional Mitochondrial Validation",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:31:38Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 96,
+    "axis_b_scientific_evidence_tier": "E3",
+    "scientific_verdict": "PARTIALLY_SUPPORTED",
+    "decoupled_label": "A=96/100 | E3 / PARTIALLY_SUPPORTED"
+  },
+  "execution_status": "COMPLETED_PARTIAL_BOT_MISS",
+  "inference_unit": "Cross-genotype functional evidence partition",
+  "mechanistic_ceiling": "FUS/TARDBP direct respiration & transport do NOT close C9orf72-specific synaptic reserve.",
+  "datasets_used": [
+    "D04_Seahorse_MOESM10",
+    "D06_Transport_MOESM10"
+  ],
+  "enter_genomics_methods": [
+    "strict_evidence_partition_adjudication"
+  ],
+  "outputs": [
+    "110HvH/110HvH_results.json",
+    "110HvH/110HvH_C02_evidence_partition.tsv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study_id": "110HvH",
+      "missing_type": "DIRECT_FUNCTION_NOT_MEASURED",
+      "detail": "Public replicate-level C9orf72 motor-neuron electrophysiology and Seahorse numerical source tables not verified; C02 remains C02_PARTIAL_CROSS_GENOTYPE_SUPPORT rather than closed for C9orf72."
+    }
+  ],
+  "summary": {
+    "c02_adjudication_code": "C02_PARTIAL_CROSS_GENOTYPE_SUPPORT",
+    "fus_tardbp_respiration_direct_support": "CONTEXT_DEPENDENT",
+    "fus_tardbp_transport_direct_support": "SUPPORTED_DIRECT",
+    "c9_specific_direct_electrophysiology_available": false
+  }
+}

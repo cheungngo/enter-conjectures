@@ -1,0 +1,41 @@
+{
+  "study_id": "110HvE",
+  "title": "Axonal Mitochondrial Transport and Energy-Production Dissociation",
+  "track": "Track II: Functional Mitochondrial Validation",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:31:31Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 95,
+    "axis_b_scientific_evidence_tier": "E5",
+    "scientific_verdict": "SUPPORTED_DIRECT",
+    "decoupled_label": "A=95/100 | E5 / SUPPORTED_DIRECT"
+  },
+  "execution_status": "COMPLETED",
+  "inference_unit": "Biological replicate means (individual mitochondria never treated as independent N)",
+  "mechanistic_ceiling": "Direct axonal transport measurements in iPSC motor neurons; genotype-specific dissociation from respiration.",
+  "datasets_used": [
+    "D06_Transport_MOESM10",
+    "D04_Seahorse_MOESM10"
+  ],
+  "enter_genomics_methods": [
+    "replicate_blocked_transport_welch",
+    "enter_core_bh_fdr"
+  ],
+  "outputs": [
+    "110HvE/110HvE_results.json",
+    "110HvE/110HvE_TRANSPORT_EFFECTS.tsv",
+    "110HvE/110HvE_RESPIRATION_TRANSPORT_CONCORDANCE.tsv",
+    "110HvE/110HvE_GENOTYPE_HETEROGENEITY.tsv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_genotypes_tracked": 6,
+    "n_transport_contrasts": 24,
+    "motile_fraction_impaired_p05": 1,
+    "transport_fdr05_count": 0
+  }
+}

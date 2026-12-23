@@ -1,0 +1,54 @@
+{
+  "study_id": "110HvX",
+  "title": "Independent Plasma Proteomic Replication of ALS Molecular Modules",
+  "track": "Track VI: Peripheral Blood, Proteomics & Biomarker Specificity",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:44:11Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 97,
+    "axis_b_scientific_evidence_tier": "E5",
+    "scientific_verdict": "SUPPORTED_REPLICATED",
+    "decoupled_label": "A=97/100 | E5 / SUPPORTED_REPLICATED"
+  },
+  "execution_status": "COMPLETED",
+  "inference_unit": "Independent Discovery vs Replication Olink plasma proteomics cohorts (Zenodo 18894683)",
+  "mechanistic_ceiling": "Cross-cohort plasma protein replication; RNA-protein agreement from unrelated cohorts is cross-cohort convergence, not individual-level correlation.",
+  "datasets_used": [
+    "D08_Zenodo_18894683_Olink_Discovery",
+    "D08_Zenodo_18894683_Olink_Replication"
+  ],
+  "enter_genomics_methods": [
+    "discovery_replication_proteomics",
+    "score_36_modules_from_effects"
+  ],
+  "outputs": [
+    "110HvX/110HvX_results.json",
+    "110HvX/110HvX_olink_discovery_vs_replication.tsv",
+    "110HvX/110HvX_olink_36modules_replication.tsv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_proteins_shared": 2868,
+    "discovery_fdr05": 203,
+    "replicated_fdr05_same_direction": 17,
+    "replication_rate_pct": 8.37,
+    "discovery_vs_replication_spearman_rho": 0.4753,
+    "discovery_vs_replication_p": 1.4729603693506135e-161,
+    "top_replicated_proteins": [
+      "ALDH3A1",
+      "NEFL",
+      "CSRP3",
+      "MYLPF",
+      "MEGF10",
+      "MYBPC2",
+      "MYBPC1",
+      "EDA2R",
+      "CORO6",
+      "HS6ST2"
+    ]
+  }
+}

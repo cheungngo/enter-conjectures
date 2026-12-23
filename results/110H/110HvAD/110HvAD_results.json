@@ -1,0 +1,60 @@
+{
+  "study_id": "110HvAD",
+  "title": "50-Target Human Evidence, Tractability & Therapeutic Direction Registry",
+  "track": "Track VII: Translation, Targets, Trials & Pharmacovigilance",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:51:51Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 96,
+    "axis_b_scientific_evidence_tier": "E4",
+    "scientific_verdict": "SUPPORTED_REPLICATED",
+    "decoupled_label": "A=96/100 | E4 / SUPPORTED_REPLICATED"
+  },
+  "execution_status": "LIVE_EXECUTED",
+  "inference_unit": "50 pre-registered ALS/resilience targets queried live against Open Targets v4 + Olink + Cortex",
+  "mechanistic_ceiling": "Human genetic + tractability + multi-omic triangulation; pre-clinical causal direction still requires perturbation validation",
+  "datasets_used": [
+    "Open Targets Platform v4 GraphQL (MONDO_0004976)",
+    "Chia Olink Plasma (Zenodo 18894683)",
+    "GSE67196 Cortex"
+  ],
+  "enter_genomics_methods": [
+    "Open Targets v4 live target triangulation"
+  ],
+  "outputs": [
+    "110HvAD/110HvAD_TARGET_EVIDENCE_REGISTRY.tsv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_targets": 50,
+    "n_with_live_ot_als_association": 36,
+    "n_tractable_small_molecule": 41,
+    "n_with_known_drugs": 0,
+    "top_5_ot_als_targets": [
+      {
+        "gene": "SOD1",
+        "score": 0.888
+      },
+      {
+        "gene": "TARDBP",
+        "score": 0.8498
+      },
+      {
+        "gene": "FUS",
+        "score": 0.8434
+      },
+      {
+        "gene": "TBK1",
+        "score": 0.831
+      },
+      {
+        "gene": "SQSTM1",
+        "score": 0.8184
+      }
+    ]
+  }
+}

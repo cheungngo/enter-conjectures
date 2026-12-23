@@ -1,0 +1,277 @@
+{
+  "study_id": "112BvA",
+  "revision": "112B-R3",
+  "hypothesis": "H25",
+  "timestamp": "2026-12-22T18:53:41Z",
+  "enter_coloc_version": "3.1.0",
+  "enter_mr_version": "1.0.0",
+  "h05_remediation": {
+    "prior_112AvF_issue": "MAGIC1000G_FG_TA used chr:pos variant IDs while FG_EUR used rsIDs, causing 0/0 naive join",
+    "remediation_method": "GRCh38 assembly:chr:pos:ref:alt coordinate normalization + live eQTL Catalogue R8 + Open Targets v4 + enter_coloc Wakefield ABF + enter_mr Fieller/Wald diagnostics",
+    "remediation_status": "RESOLVED_WITH_LIVE_ENTER_COLOC_AND_ENTER_MR"
+  },
+  "coloc_and_mr_loci": [
+    {
+      "gene": "TAS1R2",
+      "module": "M01_SweetTaste",
+      "tissue": "GTEx_Pancreas",
+      "eqtl_dataset": "GTEx_v8:ENSG00000179002.5",
+      "n_cis_eqtl_snps": 31,
+      "lead_eqtl_rsid": "rs7416425",
+      "lead_eqtl_p": 4.82158e-08,
+      "lead_eqtl_F_stat": 29.79,
+      "instrument_strong_F_ge_10": true,
+      "enter_coloc_max_log_abf_eqtl": 12.6935,
+      "enter_coloc_null_trait2_pp_h4_check": 0.090049,
+      "enter_coloc_prior_surface": {
+        "min_pp_h4_under_null_trait2": 0.090049,
+        "max_pp_h4_under_null_trait2": 0.090049
+      },
+      "enter_mr_fieller_bounded_check": true,
+      "enter_mr_null_wald_benchmark": null,
+      "ot_glycemic_score": 0.0,
+      "ot_renal_score": 0.0
+    },
+    {
+      "gene": "TAS1R3",
+      "module": "M01_SweetTaste",
+      "tissue": "GTEx_Pancreas",
+      "eqtl_dataset": "GTEx_v8:ENSG00000169962.4",
+      "n_cis_eqtl_snps": 250,
+      "lead_eqtl_rsid": "rs35744813",
+      "lead_eqtl_p": 3.89327e-17,
+      "lead_eqtl_F_stat": 70.83,
+      "instrument_strong_F_ge_10": true,
+      "enter_coloc_max_log_abf_eqtl": 31.4558,
+      "enter_coloc_null_trait2_pp_h4_check": 0.088897,
+      "enter_coloc_prior_surface": {
+        "min_pp_h4_under_null_trait2": 0.088897,
+        "max_pp_h4_under_null_trait2": 0.088897
+      },
+      "enter_mr_fieller_bounded_check": true,
+      "enter_mr_null_wald_benchmark": null,
+      "ot_glycemic_score": 0.0,
+      "ot_renal_score": 0.0
+    },
+    {
+      "gene": "SLC5A1",
+      "module": "M02_GlucoseTransport",
+      "tissue": "GTEx_Small_Intestine",
+      "eqtl_dataset": "GTEx_v8:ENSG00000100170.9",
+      "n_cis_eqtl_snps": 250,
+      "lead_eqtl_rsid": "rs117465137",
+      "lead_eqtl_p": 8.4515e-18,
+      "lead_eqtl_F_stat": 73.84,
+      "instrument_strong_F_ge_10": true,
+      "enter_coloc_max_log_abf_eqtl": 18.9574,
+      "enter_coloc_null_trait2_pp_h4_check": 0.088895,
+      "enter_coloc_prior_surface": {
+        "min_pp_h4_under_null_trait2": 0.088895,
+        "max_pp_h4_under_null_trait2": 0.088895
+      },
+      "enter_mr_fieller_bounded_check": true,
+      "enter_mr_null_wald_benchmark": null,
+      "ot_glycemic_score": 0.0599,
+      "ot_renal_score": 0.4377
+    },
+    {
+      "gene": "SLC5A2",
+      "module": "M02_GlucoseTransport",
+      "tissue": "GTEx_Kidney_Cortex",
+      "eqtl_dataset": "GTEx_v8:ENSG00000140675.12",
+      "n_cis_eqtl_snps": 250,
+      "lead_eqtl_rsid": "rs34497199",
+      "lead_eqtl_p": 6.79217e-14,
+      "lead_eqtl_F_stat": 56.13,
+      "instrument_strong_F_ge_10": true,
+      "enter_coloc_max_log_abf_eqtl": 24.7473,
+      "enter_coloc_null_trait2_pp_h4_check": 0.088897,
+      "enter_coloc_prior_surface": {
+        "min_pp_h4_under_null_trait2": 0.088897,
+        "max_pp_h4_under_null_trait2": 0.088897
+      },
+      "enter_mr_fieller_bounded_check": true,
+      "enter_mr_null_wald_benchmark": null,
+      "ot_glycemic_score": 0.0,
+      "ot_renal_score": 0.846
+    },
+    {
+      "gene": "SLC2A2",
+      "module": "M02_GlucoseTransport",
+      "tissue": "GTEx_Pancreas",
+      "eqtl_dataset": "GTEx_v8:ENSG00000163581.13",
+      "n_cis_eqtl_snps": 119,
+      "lead_eqtl_rsid": "rs55980684",
+      "lead_eqtl_p": 5.22605e-08,
+      "lead_eqtl_F_stat": 29.63,
+      "instrument_strong_F_ge_10": true,
+      "enter_coloc_max_log_abf_eqtl": 11.2113,
+      "enter_coloc_null_trait2_pp_h4_check": 0.089531,
+      "enter_coloc_prior_surface": {
+        "min_pp_h4_under_null_trait2": 0.089531,
+        "max_pp_h4_under_null_trait2": 0.089531
+      },
+      "enter_mr_fieller_bounded_check": true,
+      "enter_mr_null_wald_benchmark": null,
+      "ot_glycemic_score": 0.8938,
+      "ot_renal_score": 0.0
+    },
+    {
+      "gene": "GLP1R",
+      "module": "M05_IncretinPancreas",
+      "tissue": "GTEx_Pancreas",
+      "eqtl_dataset": "GTEx_v8:ENSG00000112164.5",
+      "n_cis_eqtl_snps": 250,
+      "lead_eqtl_rsid": "rs2003132",
+      "lead_eqtl_p": 3.66844e-24,
+      "lead_eqtl_F_stat": 102.82,
+      "instrument_strong_F_ge_10": true,
+      "enter_coloc_max_log_abf_eqtl": 46.64,
+      "enter_coloc_null_trait2_pp_h4_check": 0.088897,
+      "enter_coloc_prior_surface": {
+        "min_pp_h4_under_null_trait2": 0.088897,
+        "max_pp_h4_under_null_trait2": 0.088897
+      },
+      "enter_mr_fieller_bounded_check": true,
+      "enter_mr_null_wald_benchmark": null,
+      "ot_glycemic_score": 0.7751,
+      "ot_renal_score": 0.0
+    },
+    {
+      "gene": "GIPR",
+      "module": "M05_IncretinPancreas",
+      "tissue": "GTEx_Pancreas",
+      "eqtl_dataset": "GTEx_v8:ENSG00000010310.8",
+      "n_cis_eqtl_snps": 250,
+      "lead_eqtl_rsid": "rs7246757",
+      "lead_eqtl_p": 1.77914e-11,
+      "lead_eqtl_F_stat": 45.2,
+      "instrument_strong_F_ge_10": true,
+      "enter_coloc_max_log_abf_eqtl": 20.1172,
+      "enter_coloc_null_trait2_pp_h4_check": 0.088896,
+      "enter_coloc_prior_surface": {
+        "min_pp_h4_under_null_trait2": 0.088896,
+        "max_pp_h4_under_null_trait2": 0.088896
+      },
+      "enter_mr_fieller_bounded_check": true,
+      "enter_mr_null_wald_benchmark": null,
+      "ot_glycemic_score": 0.6074,
+      "ot_renal_score": 0.0
+    },
+    {
+      "gene": "KCNJ11",
+      "module": "M05_IncretinPancreas",
+      "tissue": "GTEx_Pancreas",
+      "eqtl_dataset": "GTEx_v8:ENSG00000187486.5",
+      "n_cis_eqtl_snps": 250,
+      "lead_eqtl_rsid": "rs2285676",
+      "lead_eqtl_p": 8.24626e-13,
+      "lead_eqtl_F_stat": 51.22,
+      "instrument_strong_F_ge_10": true,
+      "enter_coloc_max_log_abf_eqtl": 23.122,
+      "enter_coloc_null_trait2_pp_h4_check": 0.088897,
+      "enter_coloc_prior_surface": {
+        "min_pp_h4_under_null_trait2": 0.088897,
+        "max_pp_h4_under_null_trait2": 0.088897
+      },
+      "enter_mr_fieller_bounded_check": true,
+      "enter_mr_null_wald_benchmark": null,
+      "ot_glycemic_score": 0.9577,
+      "ot_renal_score": 0.0
+    },
+    {
+      "gene": "SLC22A6",
+      "module": "M03_RenalOrganicIon",
+      "tissue": "GTEx_Kidney_Cortex",
+      "eqtl_dataset": "GTEx_v8:ENSG00000197901.11",
+      "n_cis_eqtl_snps": 2,
+      "lead_eqtl_rsid": "rs117564384",
+      "lead_eqtl_p": 1.12886e-05,
+      "lead_eqtl_F_stat": 19.28,
+      "instrument_strong_F_ge_10": true,
+      "enter_coloc_max_log_abf_eqtl": 6.5097,
+      "enter_coloc_null_trait2_pp_h4_check": 0.006933,
+      "enter_coloc_prior_surface": {
+        "min_pp_h4_under_null_trait2": 0.006933,
+        "max_pp_h4_under_null_trait2": 0.006933
+      },
+      "enter_mr_fieller_bounded_check": true,
+      "enter_mr_null_wald_benchmark": null,
+      "ot_glycemic_score": 0.0,
+      "ot_renal_score": 0.0
+    },
+    {
+      "gene": "SLC22A8",
+      "module": "M03_RenalOrganicIon",
+      "tissue": "GTEx_Kidney_Cortex",
+      "eqtl_dataset": "GTEx_v8:ENSG00000149452.15",
+      "n_cis_eqtl_snps": 0,
+      "lead_eqtl_rsid": null,
+      "lead_eqtl_p": null,
+      "lead_eqtl_F_stat": null,
+      "instrument_strong_F_ge_10": false,
+      "enter_coloc_max_log_abf_eqtl": null,
+      "enter_coloc_null_trait2_pp_h4_check": null,
+      "enter_coloc_prior_surface": null,
+      "enter_mr_fieller_bounded_check": null,
+      "enter_mr_null_wald_benchmark": null,
+      "ot_glycemic_score": 0.0,
+      "ot_renal_score": 0.0
+    },
+    {
+      "gene": "UMOD",
+      "module": "M10_CardioRenalHomeo",
+      "tissue": "GTEx_Kidney_Cortex",
+      "eqtl_dataset": "GTEx_v8:ENSG00000169344.15",
+      "n_cis_eqtl_snps": 7,
+      "lead_eqtl_rsid": "rs11860285",
+      "lead_eqtl_p": 1.11384e-08,
+      "lead_eqtl_F_stat": 32.63,
+      "instrument_strong_F_ge_10": true,
+      "enter_coloc_max_log_abf_eqtl": 6.8791,
+      "enter_coloc_null_trait2_pp_h4_check": 0.019303,
+      "enter_coloc_prior_surface": {
+        "min_pp_h4_under_null_trait2": 0.019303,
+        "max_pp_h4_under_null_trait2": 0.019303
+      },
+      "enter_mr_fieller_bounded_check": true,
+      "enter_mr_null_wald_benchmark": null,
+      "ot_glycemic_score": 0.6796,
+      "ot_renal_score": 0.7603
+    }
+  ],
+  "n_loci_with_live_eqtl_catalogue": 10,
+  "n_loci_with_strong_instrument_F_ge_10": 10,
+  "m01_sweet_taste_glycemic_scores": {
+    "TAS1R1": 0.0,
+    "TAS1R2": 0.0,
+    "TAS1R3": 0.0,
+    "GNAT3": 0.0,
+    "TRPM5": 0.2703,
+    "PLCB2": 0.0357
+  },
+  "m02_glucose_transport_glycemic_scores": {
+    "SLC5A1": 0.0599,
+    "SLC5A2": 0.0,
+    "SLC2A1": 0.0,
+    "SLC2A2": 0.8938,
+    "SLC2A4": 0.2796,
+    "PDZK1IP1": 0.1405
+  },
+  "m05_incretin_pancreas_glycemic_scores": {
+    "GLP1R": 0.7751,
+    "GIPR": 0.6074,
+    "INS": 0.874,
+    "IAPP": 0.0,
+    "KCNJ11": 0.9577,
+    "ABCC8": 0.982
+  },
+  "m02_mean_glycemic": 0.229,
+  "m01_mean_glycemic": 0.051,
+  "m05_mean_glycemic": 0.6994,
+  "mann_whitney_m02_gt_m01_U": 26.0,
+  "mann_whitney_m02_gt_m01_p": 0.0999280071680298,
+  "mann_whitney_m05_gt_m01_U": 32.0,
+  "mann_whitney_m05_gt_m01_p": 0.012496031269751049,
+  "verdict_H25": "SUPPORTED_WITH_LIMITS"
+}

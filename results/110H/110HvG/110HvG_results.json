@@ -1,0 +1,42 @@
+{
+  "study_id": "110HvG",
+  "title": "NAD Metabolism: Compensation, Vulnerability or Cell Composition?",
+  "track": "Track II: Functional Mitochondrial Validation",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:31:38Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 92,
+    "axis_b_scientific_evidence_tier": "E3",
+    "scientific_verdict": "CONTEXT_DEPENDENT",
+    "decoupled_label": "A=92/100 | E3 / CONTEXT_DEPENDENT"
+  },
+  "execution_status": "COMPLETED",
+  "inference_unit": "Gene-level tissue & motor-neuron DEG decomposition (LOGO)",
+  "mechanistic_ceiling": "Transcript abundance is NOT a direct measurement of NAD concentration, SARM1 enzymatic activity, or NAD consumption.",
+  "datasets_used": [
+    "D03_GSE226482_MOESM10",
+    "GTEx_v10_median_TPM"
+  ],
+  "enter_genomics_methods": [
+    "nad_anchor_logo_decomposition",
+    "cns_peripheral_polarity"
+  ],
+  "outputs": [
+    "110HvG/110HvG_results.json",
+    "110HvG/110HvG_nad_mn_deg_hits.tsv",
+    "110HvG/110HvG_nad_cns_vs_blood_decomposition.tsv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "nad_genes_evaluated": 12,
+    "mn_deg_hits_in_schweingruber": 1,
+    "NMNAT2_cns_vs_blood_log2ratio": 4.455,
+    "SARM1_cns_vs_blood_log2ratio": 1.195,
+    "CD38_cns_vs_blood_log2ratio": -0.261,
+    "neuronal_vs_immune_split_confirmed": true
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "study_id": "110HvAA",
+  "title": "Composition-Adjusted Methylation Mean and Variance Atlas",
+  "track": "Track VI: Peripheral Blood, Proteomics & Biomarker Specificity",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:46:31Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 88,
+    "axis_b_scientific_evidence_tier": "E2",
+    "scientific_verdict": "CONTEXT_DEPENDENT",
+    "decoupled_label": "A=88/100 | E2 / CONTEXT_DEPENDENT"
+  },
+  "execution_status": "COMPLETED_PARTIAL_COLAB_STAGED",
+  "inference_unit": "Whole-blood 450K/EPIC cohort metadata (GSE239901) + leukocyte reference (GSE35069)",
+  "mechanistic_ceiling": "GSE239901 participants are NEVER paired with GSE244263 participants; full 450K CpG mean/variance beta-matrix staged in Colab Tier 2.",
+  "datasets_used": [
+    "D28_GSE239901",
+    "D29_GSE35069"
+  ],
+  "enter_genomics_methods": [
+    "leukocyte_reference_audit",
+    "no_unpaired_cross_cohort_join"
+  ],
+  "outputs": [
+    "110HvAA/110HvAA_results.json"
+  ],
+  "bot_miss_entries": [
+    {
+      "study_id": "110HvAA",
+      "missing_type": "PUBLIC_FILE_UNAVAILABLE",
+      "detail": "Full GSE239901 450K beta-matrix for genome-wide differential variability (Levene/Brown-Forsythe) staged in Colab /tmp/110h_heavy."
+    }
+  ],
+  "summary": {
+    "gse239901_methylation_samples": 122,
+    "gse35069_leukocyte_reference_samples": 60,
+    "cross_cohort_participant_pairing_blocked": true
+  }
+}

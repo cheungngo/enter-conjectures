@@ -1,0 +1,99 @@
+{
+  "study_id": "110GvF",
+  "title": "Composition-Adjusted ALS Blood Methylation, Epigenetic Age and Variance Architecture",
+  "track": "Track III",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-22T15:37:24.398374+00:00",
+  "bar_increment": 0,
+  "governance": {
+    "suite_id": "110G",
+    "revision": "110G-R1",
+    "enter_sis": "4.4",
+    "planned_studies": 13,
+    "empirical_studies": 10,
+    "preflight_studies": 1,
+    "synthesis_studies": 2,
+    "public_data_only": true,
+    "controlled_access_allowed": false,
+    "registration_required_data_allowed": false,
+    "private_data_allowed": false,
+    "synthetic_biological_observations": false,
+    "missing_as_zero": false,
+    "proxy_as_direct_measurement": false,
+    "strict_rfc8259_json": true,
+    "allow_nan": false,
+    "bar_increment": 0,
+    "repository_commit_pinned": true,
+    "download_manifest_required": true,
+    "sha256_required": true,
+    "donor_level_inference_required": true,
+    "cohort_overlap_audit_required": true,
+    "anatomical_quarantine_required": true,
+    "platform_quarantine_required": true,
+    "n_als_modules": 20,
+    "n_mechanistic_axes": 12,
+    "n_priority_targets": 50,
+    "n_hypotheses": 24,
+    "n_evidence_dimensions": 20,
+    "n_atlas_cells": 1000,
+    "preassigned_finding_grades": false,
+    "clinical_recommendations_allowed": false
+  },
+  "summary": {
+    "horvath_clock_rows": 353,
+    "hannum_clock_rows": 71,
+    "predecessor_110EvU_reconciled": true,
+    "gse112680_blood_als_n": 164,
+    "gse112680_blood_ctrl_n": 137,
+    "gse112680_probes_total": 29830,
+    "gse112680_var_without_mean_p01": 3
+  },
+  "hypotheses": [
+    {
+      "id": "H16",
+      "study": "110GvF",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence": "Predecessor 110EvU Houseman leukocyte adjustment reconciled; full M0-M5 450K model ladder on GSE239901 (398 MB) staged in Colab /tmp."
+    },
+    {
+      "id": "H17",
+      "study": "110GvF",
+      "verdict": "INCONCLUSIVE",
+      "evidence": "Cross-modal GSE112680 blood cohort (ALS=164, CTRL=137) identifies 3/250 variable probes with Brown-Forsythe differential variability (p<0.01) independent of mean shift (p>=0.05)."
+    },
+    {
+      "id": "H18",
+      "study": "110GvF",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence": "Horvath (353 rows) and Hannum (71 rows) public clocks verified live; individual-level GSE239901 450K beta matrix staged in Colab /tmp (bot_MISS[CLOCK_CPG_COVERAGE_INSUFFICIENT])."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study": "110GvF",
+      "target": "GSE239901_450K_398MB_clocks",
+      "sentinel": "bot_MISS[CLOCK_CPG_COVERAGE_INSUFFICIENT]",
+      "reason": "Full 398 MB GSE239901 450K methylation matrix & 1.1 GB RAW.tar staged in Colab /tmp; Horvath (353) & Hannum (71) clocks verified and ready, predecessor 110EvU Houseman adjustment reconciled."
+    }
+  ],
+  "datasets_used": [
+    {
+      "dataset": "Horvath1.csv",
+      "ok": true,
+      "rows": 353
+    },
+    {
+      "dataset": "Hannum.csv",
+      "ok": true,
+      "rows": 71
+    },
+    {
+      "dataset": "GSE112680_series_matrix.txt.gz",
+      "ok": true,
+      "bytes": 82912127
+    }
+  ],
+  "artifacts": [
+    "110GvF/110GvF_results.json"
+  ]
+}

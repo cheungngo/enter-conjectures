@@ -1,0 +1,47 @@
+{
+  "study_id": "110HvI",
+  "title": "Human TDP-43 Pathology Cross-Modal Replication Atlas",
+  "track": "Track III: TDP-43 & RNA Processing",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:41:03Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 94,
+    "axis_b_scientific_evidence_tier": "E3",
+    "scientific_verdict": "PARTIALLY_SUPPORTED",
+    "decoupled_label": "A=94/100 | E3 / PARTIALLY_SUPPORTED"
+  },
+  "execution_status": "COMPLETED",
+  "inference_unit": "Donor-level TDP-43- vs TDP-43+ nuclei (GSE126542) & biological replicates (GSE121569)",
+  "mechanistic_ceiling": "Cross-cohort transcriptomic replication (STMN2/UNC13A treated as positive controls); Ruf 2026 Zenodo multiome staged in Colab Tier 2.",
+  "datasets_used": [
+    "D21_GSE121569",
+    "D22_GSE126542"
+  ],
+  "enter_genomics_methods": [
+    "enter_core_bh_fdr",
+    "score_36_modules_from_effects"
+  ],
+  "outputs": [
+    "110HvI/110HvI_results.json",
+    "110HvI/110HvI_TDP43_PATHOLOGY_CONSENSUS.tsv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study_id": "110HvI",
+      "missing_type": "PUBLIC_FILE_UNAVAILABLE",
+      "detail": "Ruf et al. 2026 multi-GB Zenodo 18370646/18371193 multiome/FANS-seq objects staged in Colab /tmp/110h_heavy."
+    }
+  ],
+  "summary": {
+    "n_anchors_evaluated": 7,
+    "anchors_directionally_concordant": 0,
+    "gse126542_neg_n": 7,
+    "gse126542_pos_n": 6,
+    "module_36_cross_cohort_rho": 0.0,
+    "module_36_cross_cohort_p": 1.0
+  }
+}

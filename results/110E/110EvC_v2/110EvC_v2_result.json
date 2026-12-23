@@ -1,0 +1,767 @@
+{
+  "schema": "ENTER-110E-STUDY/2.0",
+  "study_id": "110EvC",
+  "version": "2.0.0",
+  "suite_id": "110E",
+  "suite_revision": "110E-R3",
+  "enter_sis": "4.4",
+  "timestamp_utc": "2026-12-22T15:28:28Z",
+  "governance": {
+    "public_data_only": true,
+    "controlled_access_data": false,
+    "synthetic_biological_observations": false,
+    "zero_missing_as_zero_imputation": true,
+    "anatomical_region": "LUMBAR_SPINAL_CORD",
+    "anatomical_quarantine_enforced": true,
+    "donor_unit_of_inference": true,
+    "strict_rfc8259_json": true,
+    "bar_increment": 0
+  },
+  "enter_genomics_wiring": {
+    "enter_genomics_wired": true,
+    "versions": {
+      "enter_core": "2.1.0",
+      "enter_cell": "0.1.0",
+      "cgr_enter": "8.1.0"
+    },
+    "algorithms_invoked": [
+      "cgr_enter.singlecell_audit.audit_expression_scale",
+      "enter_cell.scoring.compute_gene_universe_certificate",
+      "enter_cell.decomposition.kitagawa_composition_decomposition",
+      "enter_cell.decomposition.build_cell_claim_ceiling_card",
+      "enter_cell.inference.donor_clustered_ols (CR2)",
+      "enter_cell.inference.paired_donor_contrast",
+      "cgr_enter.donor_inference.donor_influence_diagnostics",
+      "cgr_enter.donor_inference.donor_cluster_interval",
+      "cgr_enter.donor_inference.exact_donor_signflip_test",
+      "cgr_enter.donor_inference.effective_cluster_count"
+    ]
+  },
+  "dataset_witness": {
+    "gse_accession": "GSE330130",
+    "h5ad_filename": "GSE330130_LSC_SNRNASEQ_COUNTS.h5ad",
+    "h5ad_size_bytes": 516466879,
+    "h5ad_sha256": "8a7ea6dfac678fbfade62ea46fe76f5b148a94ed050660f4ff7c7a84fd57743f",
+    "sha256_matches_110e_r2": true,
+    "series_matrix_sha256": "1417aa3a3068a1679bc44132886bd820ddb0be5922fc6c2ab3906905ddf79fd9",
+    "n_nuclei": 121881,
+    "n_genes": 36601,
+    "n_panel_genes_extracted": 257,
+    "reference_cohort_note": "GSE190442 (Yadav et al. 2023 adult human lumbar spinal cord snRNA-seq, 55,289 nuclei) cited as anatomical reference; cervical GSE287257 remains strictly quarantined."
+  },
+  "scale_audit": {
+    "detected_scale": "RAW_COUNTS",
+    "declared_scale": "raw_counts",
+    "is_consistent": true,
+    "integer_valued_fraction": 1.0,
+    "max_sampled_count": 129.0,
+    "n_sampled_cells": 512
+  },
+  "covariate_balance": {
+    "n_donors_total": 20,
+    "n_als": 11,
+    "n_bulbar_als": 5,
+    "n_limb_als": 6,
+    "n_control": 9,
+    "age_als_mean": 65.72727272727273,
+    "age_control_mean": 69.22222222222223,
+    "age_hedges_g": -0.3591251436459817,
+    "age_welch_p": 0.4376410670916312,
+    "pmi_als_median": 15.65,
+    "pmi_control_median": 35.5,
+    "pmi_hedges_g": -0.565777418612273,
+    "pmi_welch_p": 0.2114990649527195,
+    "pmi_missing_n_donors": 2,
+    "sex_als_female_n": 6,
+    "sex_control_female_n": 3,
+    "sex_fisher_p": 0.4058585377470827
+  },
+  "cell_type_dominance": {
+    "Astrocyte": {
+      "total_nuclei": 30024,
+      "n_donors_with_nuclei": 20,
+      "n_donors_ge_10_nuclei": 20,
+      "n_als_ge_10": 11,
+      "n_control_ge_10": 9,
+      "effective_donor_n": 13.623219740380987,
+      "top_donor": "NEUDM397JGD",
+      "top_donor_nuclei": 4316,
+      "top_donor_share": 0.14375166533439915,
+      "donor_dominated_flag": false
+    },
+    "Endothelial": {
+      "total_nuclei": 2952,
+      "n_donors_with_nuclei": 20,
+      "n_donors_ge_10_nuclei": 20,
+      "n_als_ge_10": 11,
+      "n_control_ge_10": 9,
+      "effective_donor_n": 12.349819024917023,
+      "top_donor": "NEUKT470MVZ",
+      "top_donor_nuclei": 421,
+      "top_donor_share": 0.14261517615176153,
+      "donor_dominated_flag": false
+    },
+    "Excitatory Neuron": {
+      "total_nuclei": 620,
+      "n_donors_with_nuclei": 17,
+      "n_donors_ge_10_nuclei": 11,
+      "n_als_ge_10": 7,
+      "n_control_ge_10": 4,
+      "effective_donor_n": 5.78776198506384,
+      "top_donor": "NY7149",
+      "top_donor_nuclei": 200,
+      "top_donor_share": 0.3225806451612903,
+      "donor_dominated_flag": false
+    },
+    "Inhibitory Neuron": {
+      "total_nuclei": 1392,
+      "n_donors_with_nuclei": 20,
+      "n_donors_ge_10_nuclei": 14,
+      "n_als_ge_10": 9,
+      "n_control_ge_10": 5,
+      "effective_donor_n": 3.4548333262013777,
+      "top_donor": "NY7149",
+      "top_donor_nuclei": 692,
+      "top_donor_share": 0.49712643678160917,
+      "donor_dominated_flag": true
+    },
+    "Meninges": {
+      "total_nuclei": 3511,
+      "n_donors_with_nuclei": 20,
+      "n_donors_ge_10_nuclei": 20,
+      "n_als_ge_10": 11,
+      "n_control_ge_10": 9,
+      "effective_donor_n": 13.346080933166315,
+      "top_donor": "NEULV205HP5",
+      "top_donor_nuclei": 485,
+      "top_donor_share": 0.13813728282540585,
+      "donor_dominated_flag": false
+    },
+    "Microglia": {
+      "total_nuclei": 16297,
+      "n_donors_with_nuclei": 20,
+      "n_donors_ge_10_nuclei": 20,
+      "n_als_ge_10": 11,
+      "n_control_ge_10": 9,
+      "effective_donor_n": 14.732187162175242,
+      "top_donor": "NEUVM032BF2",
+      "top_donor_nuclei": 1740,
+      "top_donor_share": 0.10676811683131865,
+      "donor_dominated_flag": false
+    },
+    "Motor Neurons": {
+      "total_nuclei": 438,
+      "n_donors_with_nuclei": 12,
+      "n_donors_ge_10_nuclei": 5,
+      "n_als_ge_10": 4,
+      "n_control_ge_10": 1,
+      "effective_donor_n": 1.7278262122631314,
+      "top_donor": "NY7149",
+      "top_donor_nuclei": 330,
+      "top_donor_share": 0.7534246575342466,
+      "donor_dominated_flag": true
+    },
+    "OPCs": {
+      "total_nuclei": 6834,
+      "n_donors_with_nuclei": 20,
+      "n_donors_ge_10_nuclei": 20,
+      "n_als_ge_10": 11,
+      "n_control_ge_10": 9,
+      "effective_donor_n": 13.82295299725101,
+      "top_donor": "NY7149",
+      "top_donor_nuclei": 783,
+      "top_donor_share": 0.11457418788410886,
+      "donor_dominated_flag": false
+    },
+    "Oligodendrocytes": {
+      "total_nuclei": 59813,
+      "n_donors_with_nuclei": 20,
+      "n_donors_ge_10_nuclei": 20,
+      "n_als_ge_10": 11,
+      "n_control_ge_10": 9,
+      "effective_donor_n": 14.802844274368175,
+      "top_donor": "NEUDM397JGD",
+      "top_donor_nuclei": 8406,
+      "top_donor_share": 0.14053801013157674,
+      "donor_dominated_flag": false
+    }
+  },
+  "claim_ceiling_cards": {
+    "Astrocyte": {
+      "entity_id": "110EvC::Astrocyte",
+      "n_independent_donors": 20,
+      "claim_ceiling": "CELL_ASSOCIATION_DONOR_CONDITIONAL",
+      "dominated_by_single_donor": false
+    },
+    "Endothelial": {
+      "entity_id": "110EvC::Endothelial",
+      "n_independent_donors": 20,
+      "claim_ceiling": "CELL_ASSOCIATION_DONOR_CONDITIONAL",
+      "dominated_by_single_donor": false
+    },
+    "Excitatory Neuron": {
+      "entity_id": "110EvC::Excitatory Neuron",
+      "n_independent_donors": 11,
+      "claim_ceiling": "CELL_ASSOCIATION_DONOR_CONDITIONAL",
+      "dominated_by_single_donor": false
+    },
+    "Inhibitory Neuron": {
+      "entity_id": "110EvC::Inhibitory Neuron",
+      "n_independent_donors": 14,
+      "claim_ceiling": "EXPLORATORY_NON_CONFIRMATORY",
+      "dominated_by_single_donor": true
+    },
+    "Meninges": {
+      "entity_id": "110EvC::Meninges",
+      "n_independent_donors": 20,
+      "claim_ceiling": "CELL_ASSOCIATION_DONOR_CONDITIONAL",
+      "dominated_by_single_donor": false
+    },
+    "Microglia": {
+      "entity_id": "110EvC::Microglia",
+      "n_independent_donors": 20,
+      "claim_ceiling": "CELL_ASSOCIATION_DONOR_CONDITIONAL",
+      "dominated_by_single_donor": false
+    },
+    "Motor Neurons": {
+      "entity_id": "110EvC::Motor Neurons",
+      "n_independent_donors": 5,
+      "claim_ceiling": "EXPLORATORY_NON_CONFIRMATORY",
+      "dominated_by_single_donor": true
+    },
+    "OPCs": {
+      "entity_id": "110EvC::OPCs",
+      "n_independent_donors": 20,
+      "claim_ceiling": "CELL_ASSOCIATION_DONOR_CONDITIONAL",
+      "dominated_by_single_donor": false
+    },
+    "Oligodendrocytes": {
+      "entity_id": "110EvC::Oligodendrocytes",
+      "n_independent_donors": 20,
+      "claim_ceiling": "CELL_ASSOCIATION_DONOR_CONDITIONAL",
+      "dominated_by_single_donor": false
+    }
+  },
+  "gene_universe_certificates": [
+    {
+      "module_id": "ALS01",
+      "family": "ALS20",
+      "name": "Axonal maintenance",
+      "n_target_genes": 7,
+      "n_assayed": 7,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS02",
+      "family": "ALS20",
+      "name": "NAD+ metabolism",
+      "n_target_genes": 8,
+      "n_assayed": 8,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS03",
+      "family": "ALS20",
+      "name": "Sirtuin-associated metabolism",
+      "n_target_genes": 7,
+      "n_assayed": 7,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS04",
+      "family": "ALS20",
+      "name": "ER-mitochondrial communication",
+      "n_target_genes": 7,
+      "n_assayed": 7,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS05",
+      "family": "ALS20",
+      "name": "ER stress and protein folding",
+      "n_target_genes": 8,
+      "n_assayed": 8,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS06",
+      "family": "ALS20",
+      "name": "Astrocyte glutamate recycling",
+      "n_target_genes": 7,
+      "n_assayed": 7,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS07",
+      "family": "ALS20",
+      "name": "Glutamatergic signaling",
+      "n_target_genes": 8,
+      "n_assayed": 8,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS08",
+      "family": "ALS20",
+      "name": "Chloride and inhibitory balance",
+      "n_target_genes": 8,
+      "n_assayed": 8,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS09",
+      "family": "ALS20",
+      "name": "TDP-43-associated RNA processing",
+      "n_target_genes": 8,
+      "n_assayed": 8,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS10",
+      "family": "ALS20",
+      "name": "ALS-associated RNA-binding proteins",
+      "n_target_genes": 7,
+      "n_assayed": 7,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS11",
+      "family": "ALS20",
+      "name": "Autophagy and proteostasis",
+      "n_target_genes": 8,
+      "n_assayed": 8,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS12",
+      "family": "ALS20",
+      "name": "Lysosomal trafficking",
+      "n_target_genes": 8,
+      "n_assayed": 8,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS13",
+      "family": "ALS20",
+      "name": "Chaperonin coordination",
+      "n_target_genes": 8,
+      "n_assayed": 8,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS14",
+      "family": "ALS20",
+      "name": "Glutathione and redox",
+      "n_target_genes": 8,
+      "n_assayed": 8,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS15",
+      "family": "ALS20",
+      "name": "Oligodendrocyte maintenance",
+      "n_target_genes": 7,
+      "n_assayed": 7,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS16",
+      "family": "ALS20",
+      "name": "Axonal metabolic support",
+      "n_target_genes": 7,
+      "n_assayed": 7,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS17",
+      "family": "ALS20",
+      "name": "Microglial state",
+      "n_target_genes": 8,
+      "n_assayed": 8,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS18",
+      "family": "ALS20",
+      "name": "Complement and innate immunity",
+      "n_target_genes": 11,
+      "n_assayed": 11,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS19",
+      "family": "ALS20",
+      "name": "Neurovascular signaling",
+      "n_target_genes": 7,
+      "n_assayed": 7,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "ALS20",
+      "family": "ALS20",
+      "name": "cAMP and EPAC signaling",
+      "n_target_genes": 8,
+      "n_assayed": 8,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "CGR01",
+      "family": "CGR12",
+      "name": "01_LTP_Initiation",
+      "n_target_genes": 10,
+      "n_assayed": 10,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "CGR02",
+      "family": "CGR12",
+      "name": "02_TrkB_mTOR_LocalTransl",
+      "n_target_genes": 12,
+      "n_assayed": 12,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "CGR03",
+      "family": "CGR12",
+      "name": "03_Actin_Spine_Remodeling",
+      "n_target_genes": 10,
+      "n_assayed": 10,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "CGR04",
+      "family": "CGR12",
+      "name": "04_Adhesion_PSD_Scaffold",
+      "n_target_genes": 10,
+      "n_assayed": 10,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "CGR05",
+      "family": "CGR12",
+      "name": "05_Synaptic_Vesicle_Cycle",
+      "n_target_genes": 10,
+      "n_assayed": 10,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "CGR06",
+      "family": "CGR12",
+      "name": "06_Astro_Glutamate_Cycle",
+      "n_target_genes": 9,
+      "n_assayed": 9,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "CGR07",
+      "family": "CGR12",
+      "name": "07_NAC_Redox_GSH_Core",
+      "n_target_genes": 11,
+      "n_assayed": 11,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "CGR08",
+      "family": "CGR12",
+      "name": "08_Bioenergetic_NMN_NAD",
+      "n_target_genes": 10,
+      "n_assayed": 10,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "CGR09",
+      "family": "CGR12",
+      "name": "09_CDP_Choline_Kennedy",
+      "n_target_genes": 10,
+      "n_assayed": 10,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "CGR10",
+      "family": "CGR12",
+      "name": "10_Core_DXM_SIGMAR1_ER",
+      "n_target_genes": 9,
+      "n_assayed": 9,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "CGR11",
+      "family": "CGR12",
+      "name": "11_Core_Piracetam_AMPA",
+      "n_target_genes": 8,
+      "n_assayed": 8,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    },
+    {
+      "module_id": "CGR12",
+      "family": "CGR12",
+      "name": "12_cAMP_PDE4_HAT_Axis",
+      "n_target_genes": 10,
+      "n_assayed": 10,
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true,
+      "missing_genes": []
+    }
+  ],
+  "ambient_soup_audit": [
+    {
+      "cell_type": "Oligodendrocytes",
+      "n_donors": 20,
+      "als_mean_neuronal_soup_logcpm": 2.2213915917559692,
+      "ctl_mean_neuronal_soup_logcpm": 2.3276744585047577,
+      "soup_hedges_g_als_vs_ctl": -0.23421908459560828,
+      "soup_welch_p": 0.6123376012283798,
+      "asymmetric_soup_flag": false
+    },
+    {
+      "cell_type": "Astrocyte",
+      "n_donors": 20,
+      "als_mean_neuronal_soup_logcpm": 2.579809420447412,
+      "ctl_mean_neuronal_soup_logcpm": 2.9866270522840774,
+      "soup_hedges_g_als_vs_ctl": -0.7909352457719739,
+      "soup_welch_p": 0.11343432533716737,
+      "asymmetric_soup_flag": false
+    },
+    {
+      "cell_type": "Microglia",
+      "n_donors": 20,
+      "als_mean_neuronal_soup_logcpm": 2.223459273070787,
+      "ctl_mean_neuronal_soup_logcpm": 2.3827894219521344,
+      "soup_hedges_g_als_vs_ctl": -0.22038430541714285,
+      "soup_welch_p": 0.6358368958732439,
+      "asymmetric_soup_flag": false
+    },
+    {
+      "cell_type": "OPCs",
+      "n_donors": 20,
+      "als_mean_neuronal_soup_logcpm": 3.123505288739278,
+      "ctl_mean_neuronal_soup_logcpm": 3.0876124216999568,
+      "soup_hedges_g_als_vs_ctl": 0.05245489546039774,
+      "soup_welch_p": 0.9115291722851551,
+      "asymmetric_soup_flag": false
+    },
+    {
+      "cell_type": "Endothelial",
+      "n_donors": 20,
+      "als_mean_neuronal_soup_logcpm": 2.259286393667036,
+      "ctl_mean_neuronal_soup_logcpm": 2.2978440923138574,
+      "soup_hedges_g_als_vs_ctl": -0.059854421300244945,
+      "soup_welch_p": 0.8928066765033005,
+      "asymmetric_soup_flag": false
+    },
+    {
+      "cell_type": "Meninges",
+      "n_donors": 20,
+      "als_mean_neuronal_soup_logcpm": 2.473848885162484,
+      "ctl_mean_neuronal_soup_logcpm": 2.469494407824469,
+      "soup_hedges_g_als_vs_ctl": 0.007455124954648117,
+      "soup_welch_p": 0.986879918984668,
+      "asymmetric_soup_flag": false
+    }
+  ],
+  "lodo_15_sensitivity": [
+    {
+      "module_id": "ALS01",
+      "driver_removed": "NEFL",
+      "hedges_g_full": 0.13211225190463982,
+      "hedges_g_lodo": 0.17794420303620076,
+      "sign_preserved": true
+    },
+    {
+      "module_id": "ALS01",
+      "driver_removed": "STMN2",
+      "hedges_g_full": 0.13211225190463982,
+      "hedges_g_lodo": 0.11186837293521949,
+      "sign_preserved": true
+    },
+    {
+      "module_id": "ALS06",
+      "driver_removed": "SLC1A2",
+      "hedges_g_full": 1.4117274721142872,
+      "hedges_g_lodo": 1.0250820823727556,
+      "sign_preserved": true
+    },
+    {
+      "module_id": "ALS06",
+      "driver_removed": "GLUL",
+      "hedges_g_full": 1.4117274721142872,
+      "hedges_g_lodo": 1.6424672683374573,
+      "sign_preserved": true
+    },
+    {
+      "module_id": "ALS06",
+      "driver_removed": "AQP4",
+      "hedges_g_full": 1.4117274721142872,
+      "hedges_g_lodo": 0.9302701129113079,
+      "sign_preserved": true
+    },
+    {
+      "module_id": "ALS07",
+      "driver_removed": "GRIN1",
+      "hedges_g_full": 0.45467508072295065,
+      "hedges_g_lodo": 0.5144152225802066,
+      "sign_preserved": true
+    },
+    {
+      "module_id": "ALS14",
+      "driver_removed": "SLC7A11",
+      "hedges_g_full": 0.7099450470271649,
+      "hedges_g_lodo": 0.3503353100213084,
+      "sign_preserved": true
+    },
+    {
+      "module_id": "ALS14",
+      "driver_removed": "SOD1",
+      "hedges_g_full": 0.7099450470271649,
+      "hedges_g_lodo": 0.9752588313844487,
+      "sign_preserved": true
+    },
+    {
+      "module_id": "ALS15",
+      "driver_removed": "MBP",
+      "hedges_g_full": -1.0318542412948464,
+      "hedges_g_lodo": -1.0923474243732034,
+      "sign_preserved": true
+    },
+    {
+      "module_id": "ALS15",
+      "driver_removed": "PLP1",
+      "hedges_g_full": -1.0318542412948464,
+      "hedges_g_lodo": -1.0772097125363915,
+      "sign_preserved": true
+    },
+    {
+      "module_id": "ALS17",
+      "driver_removed": "TREM2",
+      "hedges_g_full": 1.168764378654869,
+      "hedges_g_lodo": 1.2042738675614892,
+      "sign_preserved": true
+    },
+    {
+      "module_id": "ALS17",
+      "driver_removed": "APOE",
+      "hedges_g_full": 1.168764378654869,
+      "hedges_g_lodo": 1.0037809802321196,
+      "sign_preserved": true
+    },
+    {
+      "module_id": "ALS17",
+      "driver_removed": "C1QA",
+      "hedges_g_full": 1.168764378654869,
+      "hedges_g_lodo": 1.1413263597833243,
+      "sign_preserved": true
+    },
+    {
+      "module_id": "ALS18",
+      "driver_removed": "C3",
+      "hedges_g_full": 1.282544428488013,
+      "hedges_g_lodo": 1.2360468192870635,
+      "sign_preserved": true
+    },
+    {
+      "module_id": "CGR06",
+      "driver_removed": "SLC1A2",
+      "hedges_g_full": 1.3744146447898709,
+      "hedges_g_lodo": 1.1018065160265833,
+      "sign_preserved": true
+    }
+  ],
+  "sex_stratification": {
+    "Bulk_Lumbar": {
+      "n_modules_compared": 32,
+      "female_vs_male_spearman_rho": 0.564882697947214,
+      "female_vs_male_p": 0.0007563242850368534
+    },
+    "Astrocyte": {
+      "n_modules_compared": 32,
+      "female_vs_male_spearman_rho": 0.12829912023460407,
+      "female_vs_male_p": 0.4840556594761317
+    },
+    "Microglia": {
+      "n_modules_compared": 32,
+      "female_vs_male_spearman_rho": 0.3478739002932551,
+      "female_vs_male_p": 0.05105675675656759
+    },
+    "Oligodendrocytes": {
+      "n_modules_compared": 32,
+      "female_vs_male_spearman_rho": 0.32587976539589436,
+      "female_vs_male_p": 0.06873464670948462
+    }
+  },
+  "verdict_distribution": {
+    "SUPPORTED": 8,
+    "CONTRADICTED": 1,
+    "PARTIALLY_SUPPORTED": 1,
+    "INCONCLUSIVE": 1,
+    "NOT_IDENTIFIABLE": 1
+  },
+  "figures_generated": [
+    "Fig01_Donor_Composition_and_MN_Dominance.png",
+    "Fig02_CLR_Subtype_Shifts_Limb_vs_Bulbar.png",
+    "Fig03_Kitagawa_Composition_vs_Intrinsic_State.png",
+    "Fig04_ALS20_and_CGR12_Pseudobulk_Heatmap.png",
+    "Fig05_Paired_Glial_Niche_and_Ambient_Soup.png",
+    "Fig06_Target35_Atlas_and_LODO_Sensitivity.png"
+  ]
+}

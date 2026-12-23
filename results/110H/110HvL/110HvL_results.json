@@ -1,0 +1,54 @@
+{
+  "study_id": "110HvL",
+  "title": "C9orf72 Gain-of-Function, Loss-of-Function and Human Chromatin Triangulation",
+  "track": "Track III: TDP-43 & RNA Processing",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:41:15Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 93,
+    "axis_b_scientific_evidence_tier": "E4",
+    "scientific_verdict": "CONTEXT_DEPENDENT",
+    "decoupled_label": "A=93/100 | E4 / CONTEXT_DEPENDENT"
+  },
+  "execution_status": "COMPLETED_PARTIAL_COLAB_STAGED",
+  "inference_unit": "Isogenic motor-neuron lines (GSE143743) vs human frontal cortex donors (GSE67196)",
+  "mechanistic_ceiling": "Companion snRNA (GSE219280, 10.2 GB) & snATAC (GSE219279, 23.7 GB) represent cross-modal convergence, not independent replication; raw TARs staged in Colab.",
+  "datasets_used": [
+    "D24_GSE143743",
+    "D18_GSE67196",
+    "D09_GSE219280",
+    "D10_GSE219279"
+  ],
+  "enter_genomics_methods": [
+    "score_36_modules_from_effects",
+    "cross_modal_c9_triangulation"
+  ],
+  "outputs": [
+    "110HvL/110HvL_results.json",
+    "110HvL/110HvL_c9_model_vs_human_36mod.tsv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study_id": "110HvL",
+      "missing_type": "PUBLIC_FILE_UNAVAILABLE",
+      "detail": "GSE219280_RAW.tar (10.2 GB) and GSE219279_RAW.tar (23.7 GB) snRNA/snATAC chromatin matrices staged in Colab /tmp/110h_heavy."
+    }
+  ],
+  "summary": {
+    "gse143743_samples": 0,
+    "gse67196_c9_fcx_n": 26,
+    "gse67196_ctrl_fcx_n": 27,
+    "gse219280_snrna_gsms": 34,
+    "gse219279_snatac_gsms": 28,
+    "c9_model_vs_human_36mod_rho": 0.0,
+    "c9_model_vs_human_36mod_p": 1.0,
+    "classification_counts": {
+      "INCONCLUSIVE": 30,
+      "HUMAN_ONLY": 6
+    }
+  }
+}

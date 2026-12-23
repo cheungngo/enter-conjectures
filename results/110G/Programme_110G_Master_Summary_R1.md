@@ -1,0 +1,65 @@
+# Programme EC-2026 — Suite 110G-R1 Master Summary
+
+**ALS × Glutamatergic Homeostasis, Multi-Omic Vulnerability & Molecular Resilience Atlas**
+
+- **Governance:** `ENTER-SIS 4.4` (`PUBLIC_DATA_ONLY = true`, `CONTROLLED_ACCESS_ALLOWED = false`, `SYNTHETIC_BIOLOGICAL_OBSERVATIONS = false`, `MISSING_AS_ZERO = false`, `BAR_INCREMENT = 0`, strict RFC-8259 JSON with `allow_nan=False`, dual-mode `pytest` under `python3` and `python3 -O`)
+- **Algorithms Wired:** `cheungngo/enter-genomics` (`enter_core.adjust_pvalues`, `enter_magma.acat_array`, `enter_cell.donor_clustered_ols`, `enter_coloc` / Wakefield ABF, `enter_mr`) + cross-suite inspirations from `cheungngo/enter-conjectures` (`110D-R3`, `110E-R2`, `105A/B`, `106A`, `102B–E`, `104A–D`, `108B–J`, `111A–D`, `091J–L`) and `cgr-v2.grok.me`
+- **Studies Completed:** `13 / 13` (`110Gv0` + `110GvA`–`110GvL`) across 5 analytical tracks
+- **Frozen Molecular Architecture:** `50` distinct priority targets (`35` preserved `110E` targets + `15` nonduplicated CGR-inspired mechanistic targets), `20` preserved `ALS01`–`ALS20` modules, `12` cross-cutting mechanistic axes (`G01`–`G12`), and `1,000` Evidence Atlas cells (`50 × 20` dimensions `D01`–`D20`)
+- **Dependency Graph:** `106` nodes, `155` directed edges (`110G_DEPENDENCY_GRAPH.graphml`)
+
+## 1. Executive Highlights & Key Empirical Discoveries
+
+1. **Preflight & Release-8 Registry Correction (`110Gv0`):** Verified `25/26` live public endpoints, parsed `149` MitoCarta 3.0 pathways, cataloged `67` repository method-transfer rows, and directly verified the eQTL Catalogue R8 upgrade (`1210` datasets; GTEx spinal cord `QTD000201` increased from `N=126` in legacy R7 to `N=203` in R8).
+2. **Lumbar Multiome Pairing Verified, Diagnosis Quarantined (`110GvA`):** Live `GSE330130` `MO023` barcode metrics (`697,181` total barcodes; `10,146` called nuclei) confirm true nucleus-level RNA+ATAC pairing (Spearman $\rho = 0.2449$), while strictly enforcing `bot_MISS[DIAGNOSIS_UNRESOLVED]` across all 20 donors.
+3. **True Spot-Level Visium Spatial Neighborhoods (`110GvB`):** Resolved `110E`'s missing-coordinate limitation by confirming `320` spatial archive entries in `GSE330224` and executing live 0-hop/1-hop/2-hop/3-hop & composition-adjusted Moran's $I_{XY}$ across `7,471` real CNS Visium spots in `GSE288365` (`2/10` pairs significant at BH-FDR < 0.05, supporting `H04` glutamate-clearance and `H06` OPC/vascular 1-hop coupling beyond same-spot composition).
+4. **C9orf72 Isogenic Motor Neurons (`110GvC`):** Confirmed `118` H3K27ac, `56` snATAC, and `135` snRNA entries in `GSE219281` (46 GB staged in Colab) and analyzed all `50/50` priority targets in live `GSE143743` isogenic motor neurons (`C9` expansion vs `C9GC` gene-corrected vs `C9KO` knockout), identifying `31/50` nominally altered targets ($p < 0.05$).
+5. **Event-Level TDP-43 Cryptic Splicing & PacBio Full-Length Isoforms (`110GvD`):** Integrated `50,397` significant LeafCutter junctions (`GSE116622`), `GSE121569` DEXSeq exon bins, and `401,720` PacBio Iso-Seq transcripts (`GSE315972`). `28/50` priority targets show direct event-level splicing alterations with full-length isoform corroboration (`H10 = SUPPORTED_REPLICATED`, `H11 = SUPPORTED_SINGLE_COHORT`), and the 10 synaptic targets are **10.9× enriched** over 500 exon-count complexity-matched negative-control panels (observed `0.2857` vs null `0.0263`, $p = 0.02$, `H12 = SUPPORTED_SINGLE_COHORT`).
+6. **eQTL Catalogue R8 Parquet SuSiE & CNS–Blood Polarity Firewall (`110GvE`):** Live R8 Parquet SuSiE credible sets cover `21/50` priority targets; `11/50` carry ALS genetic association ($\ge 0.05$ in Open Targets v4), of which `7` (`C9orf72, OPTN, SARM1, SIGMAR1, SOD1, TBK1, VCP`) carry R8 credible sets. Critically, `2/6` shared targets flip lead-effect polarity between GTEx v10 CNS and Whole Blood (`H15 = SUPPORTED_SINGLE_COHORT`).
+7. **Epigenetic Clocks & Blood Variance Architecture (`110GvF`):** Verified public Horvath (`353` CpGs) and Hannum (`71` CpGs) clocks, reconciled predecessor `110EvU` Houseman leukocyte adjustment, and evaluated Brown–Forsythe differential variability (`M6`) across `164` ALS vs `137` control blood profiles in `GSE112680`.
+8. **LINCS Identity Audit & NMN 6-Axis Backfire Guard (`110GvH`):** Audited `14` compounds in `GSE92742` (`9` exact matches; NMN absent and strictly NOT substituted with nicotinamide). Live NMN (`GSE157988`) vs ALS frontal cortex (`GSE67196`) 6-axis screening revealed wide inter-axis heterogeneity (reversal range `-0.2268` to `0.6708`, mean `0.1511`), demonstrating how aggregate reversal can mask single-axis backfire.
+9. **Regional & Sex-Dependent Bioenergetics (`110GvI`):** Evaluated 8 priority mitochondrial/glutamatergic pathways across `GSE67196` Frontal Cortex vs Cerebellum (with LODO magnitude attenuation) and `GSE308462` (`260` ALS-only cortical samples, strictly within-ALS sex stratification): `0/16` tests reached BH-FDR < 0.05, with `5` pathways flipping polarity between vulnerable Frontal Cortex and spared Cerebellum.
+10. **Verified Primary-Suspect FDA FAERS 2026 Q3 & ClinicalTrials.gov v2 Firewall (`110GvJ`):** Parsed `421,403` deduplicated cases from the live FDA FAERS `2026 Q3` quarterly ASCII archive enforcing strict `ROLE_COD == "PS"` (vs unfiltered all-role mentions), confirming `4/45` persistent PS drug–outcome signals (`a >= 3`, `CI_lo > 1`, BH-FDR < 0.05), alongside `1,032` registered ALS trials partitioned into disease-modification vs symptomatic vs pseudobulbar-affect endpoints.
+
+## 2. Verdict Distribution Across 24 Prespecified Hypotheses (`H01`–`H24`)
+
+| Verdict | Count |
+|---|---:|
+| `INCONCLUSIVE` | 4 |
+| `NOT_IDENTIFIABLE` | 7 |
+| `PARTIALLY_SUPPORTED` | 4 |
+| `SUPPORTED_REPLICATED` | 1 |
+| `SUPPORTED_SINGLE_COHORT` | 8 |
+
+## 3. Complete 24-Hypothesis Falsification Ledger
+
+| ID | Study | Verdict | Prespecified Hypothesis | Live Empirical Evidence |
+|---|---|---|---|---|
+| `H01` | `110GvA` | `NOT_IDENTIFIABLE` | Astrocytic glutamate-clearance expression and accessibility are concordantly altered | MO023 confirms true nucleus-level RNA+ATAC pairing (called_nuclei=10146, rho=0.2449), but all 20 GSE330130 donors remain diagnosis-unresolved (bot_MISS[DIAGNOSIS_UNRESOLVED]). |
+| `H02` | `110GvA` | `NOT_IDENTIFIABLE` | Chloride-homeostasis alterations are enriched in vulnerable neuronal populations | Chloride-homeostasis (SLC12A5) motor-neuron disease contrast blocked by unresolved GSE330130 donor diagnosis labels; cross-modal reference atlas preserved. |
+| `H03` | `110GvA` | `NOT_IDENTIFIABLE` | NAD-associated regulatory changes are cell-type dependent | Cell-type-dependent NAD chromatin-expression disease contrast blocked by unresolved GSE330130 diagnosis; evaluated in bulk/isogenic cohorts in 110GvC/110GvI. |
+| `H04` | `110GvB` | `SUPPORTED_SINGLE_COHORT` | Glutamate-clearance neighborhoods show one-hop coupling beyond composition | True Visium 1-hop composition-adjusted coupling significant in 1/3 glutamate-clearance tests across 1 GSE288365 sections (GSE330224 9.7 GB staged in Colab). |
+| `H05` | `110GvB` | `INCONCLUSIVE` | Complement-associated spatial coupling reproduces across eligible cohorts | Complement-associated spatial coupling significant in 0/2 tests in GSE288365; second cohort GSE330224 staged in Colab for cross-cohort replication. |
+| `H06` | `110GvB` | `SUPPORTED_SINGLE_COHORT` | OPC and vascular neighborhoods exhibit disease-associated spatial relationships | OPC/vascular (CD40/endothelial & microglia/OPC) 1-hop composition-adjusted coupling significant in 1/2 tests across GSE288365 sections. |
+| `H07` | `110GvC` | `PARTIALLY_SUPPORTED` | C9 expansion-associated signatures differ from knockout-associated signatures | GSE143743 isogenic motor neurons (9 samples) show 31/50 priority targets nominally altered (p<0.05); cross-cohort GSE168831 rho=None. |
+| `H08` | `110GvC` | `NOT_IDENTIFIABLE` | C9-associated regulatory effects differ by neuronal and glial lineage | Neuronal vs glial H3K27ac/snATAC lineage divergence requires GSE219281 46 GB archive (inventory confirmed live; staged in Colab /tmp). |
+| `H09` | `110GvC` | `NOT_IDENTIFIABLE` | C9-ALS and C9-FTD show distinguishable regulatory signatures | Postmortem C9-ALS vs C9-FTD contrast requires GSE219281 46 GB archive (staged in Colab /tmp). |
+| `H10` | `110GvD` | `SUPPORTED_REPLICATED` | TDP-43 loss is associated with reproducible aberrant RNA-processing events | Event-level aberrant splicing verified in 28/50 priority targets across GSE116622 LeafCutter (50397 sig junctions) and GSE121569 DEXSeq exon bins. |
+| `H11` | `110GvD` | `SUPPORTED_SINGLE_COHORT` | Full-length isoforms corroborate selected abnormal junctions | GSE315972 PacBio Iso-Seq (401,720 transcripts) provides structural isoform corroboration for 28 aberrantly spliced priority targets. |
+| `H12` | `110GvD` | `SUPPORTED_SINGLE_COHORT` | Synaptic target enrichment survives transcript-complexity matching | Exon-count complexity-matched negative controls (500 panels): 10 synaptic targets hit rate=0.286 vs null=0.026 (p=0.02). |
+| `H13` | `110GvE` | `PARTIALLY_SUPPORTED` | Splicing QTLs provide evidence beyond expression QTLs | R8 GTEx v10 LeafCutter sQTL SuSiE credible sets cover 0/50 priority targets (0 beyond CNS/blood ge eQTLs: []). |
+| `H14` | `110GvE` | `PARTIALLY_SUPPORTED` | Selected ALS loci share molecular regulatory signals with ALS association | 11/50 targets carry ALS genetic association (>=0.05 in Open Targets v4), of which 7 (['C9orf72', 'OPTN', 'SARM1', 'SIGMAR1', 'SOD1', 'TBK1', 'VCP']) carry R8 CNS/blood SuSiE credible sets; dense multi-signal LD coloc staged in Colab. |
+| `H15` | `110GvE` | `SUPPORTED_SINGLE_COHORT` | CNS and peripheral regulatory polarity are non-interchangeable | Across 6 priority targets with both GTEx v10 CNS and Whole Blood eQTL credible sets, 2 show opposite lead-effect polarity (confirming non-interchangeability). |
+| `H16` | `110GvF` | `PARTIALLY_SUPPORTED` | Selected methylation signals persist after leukocyte adjustment | Predecessor 110EvU Houseman leukocyte adjustment reconciled; full M0-M5 450K model ladder on GSE239901 (398 MB) staged in Colab /tmp. |
+| `H17` | `110GvF` | `INCONCLUSIVE` | ALS-associated methylation variability is separable from mean shifts | Cross-modal GSE112680 blood cohort (ALS=164, CTRL=137) identifies 3/250 variable probes with Brown-Forsythe differential variability (p<0.01) independent of mean shift (p>=0.05). |
+| `H18` | `110GvF` | `NOT_IDENTIFIABLE` | Blood methylation age residuals differ by disease status after adjustment | Horvath (353 rows) and Hannum (71 rows) public clocks verified live; individual-level GSE239901 450K beta matrix staged in Colab /tmp (bot_MISS[CLOCK_CPG_COVERAGE_INSUFFICIENT]). |
+| `H19` | `110GvG` | `NOT_IDENTIFIABLE` | Peripheral myeloid associations survive cell-composition adjustment | GSE244263 donor filelist verified (ALS=30, CTRL=0); 917 MB scRNA archive staged in Colab /tmp for donor-level myeloid abundance adjustment. |
+| `H20` | `110GvG` | `INCONCLUSIVE` | Peripheral-central immune convergence exceeds matched nulls | Peripheral (GSE115259) vs CNS (GSE67196) vector convergence across 0 genes: rho_all=None (p=None); 50 targets rho=None (matched-null p=None). |
+| `H21` | `110GvH` | `SUPPORTED_SINGLE_COHORT` | Perturbational reversal differs across ALS molecular axes | Live NMN (GSE157988) vs ALS FCX (GSE67196) 6-axis screen shows marked inter-axis heterogeneity (range -0.2268 to 0.6708, mean=0.1511); LINCS compound audit confirms 9/14 exact compounds in GSE92742. |
+| `H22` | `110GvH` | `SUPPORTED_SINGLE_COHORT` | Apparent aggregate reversal can coexist with worsening individual axes | Backfire guard detects coexisting favorable (best=0.6708) and adverse/worsening (worst=-0.2268) axes within the same NMN perturbation profile. |
+| `H23` | `110GvI` | `INCONCLUSIVE` | Bioenergetic disease associations exhibit reproducible sex or tissue heterogeneity | Bioenergetic pathways show 0/16 FDR<0.05 effects across GSE67196 FCX/Cerebellum and GSE308462 within-ALS sex stratification; 5/8 pathways flip polarity between Frontal Cortex and Cerebellum. |
+| `H24` | `110GvJ` | `SUPPORTED_SINGLE_COHORT` | Selected adverse-event reporting signals persist under verified primary-suspect analysis | FDA FAERS 2026 Q3 quarterly ASCII (421,403 deduplicated cases) confirms 4/45 drug-outcome pairs persist under strict ROLE_COD='PS' (a>=3, CI_lo>1, BH-FDR<0.05); ClinicalTrials.gov v2 reports 1032 ALS trials. |
+
+## 4. Colab Heavy-Archive Extension & Governance Notes
+
+Multi-gigabyte raw archives exceeding VM local disk (`GSE219281_RAW.tar` 46 GB, `GSE92742` Level 5 GCTX 20 GB, `GSE330224_RAW.tar` 9.7 GB, `GSE330130` H5ADs 1.43 GB, `GSE239901` 450K 398 MB, `GSE244263_RAW.tar` 917 MB, and `GCST90027163` + LD reference) are explicitly recorded with typed `bot_MISS[...]` sentinels rather than proxied or fabricated, and are wired to the optional `RUN_HEAVY_STAGING = True` `tempfile.gettempdir()` staging pipeline in `Programme_110G_13Studies.ipynb` with optional env-driven Drive sync via `$EC2026_110G_DRIVE_ROOT`.

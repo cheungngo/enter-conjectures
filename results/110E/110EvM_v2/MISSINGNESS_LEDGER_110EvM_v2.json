@@ -1,0 +1,32 @@
+{
+  "study_id": "110EvM",
+  "version": "2.0.0",
+  "zero_missing_as_zero_imputation": true,
+  "witnesses": [
+    {
+      "code": "bot_MISS[GSE116622_SUBJECT_ID_NA]",
+      "n_samples_affected": 47,
+      "repeated_known_subjects": [
+        "NEUCW292DYJ",
+        "NEUPK732LNT"
+      ],
+      "reason": "47/77 samples in GSE116622 have subject_id=NA in GEO series matrix; known repeated subjects (NEUCW292DYJ, NEUPK732LNT) are clustered via CR2 donor_clustered_ols, while NA-subject samples are retained as singleton clusters without fabricating donor links."
+    },
+    {
+      "code": "bot_MISS[GSE116622_PUBLISHED_ZERO_MASKING_AND_SIGNFLIP]",
+      "n_junctions_affected": 50397,
+      "reason": "Published GSE116622_sig.junctions.txt.gz masks non-significant group cells as 0.0 (61.2% ALShigh, 59.3% C9, 99.9% ALSlow) and inverts ALShigh/C9 signs (Control-Case) relative to FTD (FTD-Control). All primary analyses use raw 77-sample LeafCutter PSI ratios."
+    },
+    {
+      "code": "bot_MISS[GSE67196_UNPAIRED_DONOR_AND_NO_DEMOGRAPHICS]",
+      "unpaired_donors": [
+        "ALS100"
+      ],
+      "reason": "Donor(s) ALS100 have Frontal Cortex but lack Cerebellum RNA-seq in GSE67196 (excluded from n=26 paired FCX-vs-CER test without imputation); GEO series matrix omits Age/Sex/PMI covariates."
+    },
+    {
+      "code": "bot_MISS[NYGC_SUPERSERIES_OVERLAP_GSE137810]",
+      "reason": "GSE116622 belongs to NYGC SuperSeries GSE137810 (shared with GSE153960 and GSE308462); must not be meta-analyzed as an independent replication cohort with other GSE137810 sub-series."
+    }
+  ]
+}

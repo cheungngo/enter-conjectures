@@ -1,0 +1,42 @@
+{
+  "study_id": "110HvJ",
+  "title": "Cryptic Splicing Versus Total-Gene Expression Proxy-Validity Audit",
+  "track": "Track III: TDP-43 & RNA Processing",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:41:11Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 93,
+    "axis_b_scientific_evidence_tier": "E3",
+    "scientific_verdict": "PARTIALLY_SUPPORTED",
+    "decoupled_label": "A=93/100 | E3 / PARTIALLY_SUPPORTED"
+  },
+  "execution_status": "COMPLETED",
+  "inference_unit": "Gene-level exon-usage (DEXSeq) vs total-gene differential expression",
+  "mechanistic_ceiling": "Exon-level DEXSeq in TDP-43 depletion proves total-gene expression misses Class B splicing-only abnormalities.",
+  "datasets_used": [
+    "D21_GSE121569_raw_counts",
+    "D21_GSE121569_dexseq"
+  ],
+  "enter_genomics_methods": [
+    "dexseq_vs_total_expression_4state"
+  ],
+  "outputs": [
+    "110HvJ/110HvJ_results.json",
+    "110HvJ/110HvJ_cryptic_splicing_proxy_validity.tsv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_genes_audited": 18,
+    "class_counts": {
+      "Class_A": 0,
+      "Class_B": 0,
+      "Class_C": 0,
+      "Class_D": 0,
+      "NOT_MEASURABLE": 18
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "study_id": "110EvM",
+  "version": "2.0.0",
+  "revision": "110E-R3",
+  "enter_sis": "4.4",
+  "verdict_distribution": {
+    "CONTRADICTED": 1,
+    "SUPPORTED": 6,
+    "PARTIALLY_SUPPORTED": 2,
+    "INCONCLUSIVE": 2,
+    "NOT_IDENTIFIABLE": 1
+  },
+  "hypotheses": [
+    {
+      "id": "H110EvM_01",
+      "statement": "The apparent negative splicing correlation between ALS (ALShigh/C9) and FTD reported in 110E-R2 (rho=-0.47) reflects true biological opposition rather than a contrast sign-flip.",
+      "verdict": "CONTRADICTED",
+      "evidence": "Direct recomputation from all 77 raw LeafCutter samples proves published ALShigh (rho=-0.940) and C9 (rho=-0.934) were exported as Control-Case, whereas FTD (rho=+0.949) was exported as FTD-Control due to alphabetical factor ordering. True Case-Control correlations are strongly positive: ALShigh vs FTD rho=+0.7641, C9 vs FTD rho=+0.7152."
+    },
+    {
+      "id": "H110EvM_02",
+      "statement": "TDP-43-spectrum groups (FTD, C9, ALShigh) show elevated donor-clustered Splicing Dysregulation Index (SDI) relative to Controls in GSE116622.",
+      "verdict": "SUPPORTED",
+      "evidence": "CR2 donor-clustered SDI vs Control: FTD g=4.48 (CR2 FDR=2.042e-06), C9 g=1.39 (CR2 FDR=2.880e-03), ALShigh g=1.48 (CR2 FDR=2.450e-03)."
+    },
+    {
+      "id": "H110EvM_03",
+      "statement": "SOD1-ALS (which lacks TDP-43 pathology) acts as a negative genetic control decoupled from the C9/ALShigh/FTD cerebellar splicing axis.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence": "RAW(C9-CTL) vs RAW(SOD1-CTL) rho=+0.2532; RAW(FTD-CTL) vs RAW(SOD1-CTL) rho=+0.0285; SOD1 SDI vs Control g=0.28 (CR2 p=0.5946)."
+    },
+    {
+      "id": "H110EvM_04",
+      "statement": "ALS20 and CGR12 Synapse Ledger modules exhibit pervasive splice-junction disruption in GSE116622.",
+      "verdict": "SUPPORTED",
+      "evidence": "30/32 modules harbor significant splice junctions (total 1051 junctions across 134 module-gene hits); top modules by mean |dPSI|: ALS12, ALS05, ALS14."
+    },
+    {
+      "id": "H110EvM_05",
+      "statement": "GSE67196 raw counts pass cgr_enter integer-count scale audit and 32/32 ALS20+CGR12 modules achieve adequate gene-universe coverage (>=50%) with full FCX+CER genotype resolution.",
+      "verdict": "SUPPORTED",
+      "evidence": "Scale audit: RAW_COUNTS (int_frac=1.000); 32/32 modules pass coverage>=0.50; 53/53 samples resolved (FCX: 8 c9ALS, 10 sALS, 9 Healthy; CER: 8 c9ALS, 10 sALS, 8 Healthy)."
+    },
+    {
+      "id": "H110EvM_06",
+      "statement": "ALS Frontal Cortex and/or Cerebellum in GSE67196 show FDR-significant ALS20/CGR12 module dysregulation under CR2 donor-clustered inference.",
+      "verdict": "INCONCLUSIVE",
+      "evidence": "CR2 FDR<0.05 module hits: FCX ALS_vs_Healthy=0, CER ALS_vs_Healthy=0, FCX c9ALS_vs_Healthy=0, CER c9ALS_vs_Healthy=0."
+    },
+    {
+      "id": "H110EvM_07",
+      "statement": "c9ALS and sALS diverge transcriptionally in GSE67196 Frontal Cortex or Cerebellum.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence": "c9ALS vs sALS CR2 FDR<0.05 module hits=0; c9ALS vs sALS 32-module concordance: FCX rho=+0.252, CER rho=+0.516; C9ORF72 haploinsufficiency check (c9ALS vs Healthy): FCX g=-1.99, CER g=-2.44."
+    },
+    {
+      "id": "H110EvM_08",
+      "statement": "Paired within-donor Frontal Cortex vs Cerebellum contrasts (n=26 donors) reveal robust regional ALS20/CGR12 polarity under exact donor sign-flip testing.",
+      "verdict": "SUPPORTED",
+      "evidence": "23/32 modules pass exact donor sign-flip FDR<0.05 across n=26 paired donors; 1/32 modules show nominal Disease x Region (ALS vs Healthy) interaction (p<0.05)."
+    },
+    {
+      "id": "H110EvM_09",
+      "statement": "Genes with stronger cerebellar splicing dysregulation in GSE116622 show concordant expression-magnitude perturbation in GSE67196.",
+      "verdict": "SUPPORTED",
+      "evidence": "Across n=5580 shared spliced genes: GSE116622 C9 |dPSI| vs GSE67196 C9 |d| CER rho=+0.0783 (p=4.712e-09), FCX rho=+0.0672 (p=5.053e-07)."
+    },
+    {
+      "id": "H110EvM_10",
+      "statement": "GSE67196 ALS20/CGR12 module effect directions survive prespecified 15-gene Leave-One-Driver-Out (LODO) ablation across FCX and CER.",
+      "verdict": "SUPPORTED",
+      "evidence": "29/30 (96.7%) prespecified LODO ablations preserve effect sign."
+    },
+    {
+      "id": "H110EvM_11",
+      "statement": "Suite 110E 35 priority targets show FDR-significant expression shifts in GSE67196 Frontal Cortex or Cerebellum.",
+      "verdict": "INCONCLUSIVE",
+      "evidence": "0 target-region pairs pass within-region BH FDR<0.05 across FCX and CER."
+    },
+    {
+      "id": "H110EvM_12",
+      "statement": "Bulk post-mortem cerebellar/cortical RNA-seq and LeafCutter PSI ratios alone establish single-cell-autonomous causality or functional synaptic physiology.",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence": "Bulk tissue splicing/expression cannot separate cell-intrinsic from compositional effects or measure electrophysiology/germline causality; governed by ENTER-SIS 4.4 claim ceiling."
+    }
+  ]
+}

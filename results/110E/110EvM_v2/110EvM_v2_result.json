@@ -1,0 +1,490 @@
+{
+  "schema": "ENTER-110E-STUDY/2.0",
+  "study_id": "110EvM",
+  "version": "2.0.0",
+  "suite_id": "110E",
+  "suite_revision": "110E-R3",
+  "enter_sis": "4.4",
+  "timestamp_utc": "2026-12-22T16:44:03Z",
+  "governance": {
+    "public_data_only": true,
+    "synthetic_biological_observations": false,
+    "zero_missing_as_zero_imputation": true,
+    "strict_rfc8259_json": true,
+    "bar_increment": 0,
+    "dual_mode_pytest_required": true,
+    "nygc_superseries_overlap_flag": "GSE116622 shares NYGC SuperSeries GSE137810 with GSE153960 and GSE308462; do not pool as independent replication cohorts.",
+    "measurement_classes": {
+      "GSE116622": "RNA1_DIRECT_SPLICE_JUNCTION",
+      "GSE67196": "RNA2_PAIRED_BRAIN_BULK_EXPRESSION"
+    }
+  },
+  "enter_genomics_wiring": {
+    "versions": {
+      "enter_core": "2.1.0",
+      "enter_cell": "0.1.0",
+      "cgr_enter": "8.1.0"
+    },
+    "functions_invoked": [
+      "cgr_enter.singlecell_audit.audit_expression_scale",
+      "enter_cell.scoring.compute_gene_universe_certificate",
+      "enter_cell.inference.donor_clustered_ols",
+      "enter_cell.inference.paired_donor_contrast",
+      "cgr_enter.donor_inference.exact_donor_signflip_test",
+      "cgr_enter.donor_inference.donor_cluster_interval"
+    ]
+  },
+  "input_witnesses": {
+    "GSE116622_sig.junctions.txt.gz": {
+      "bytes": 1150849,
+      "sha256": "756c6e5eaed8db2caa24f8e80d2dd7531fdd16fdbd77a7712841b6373ab17bb6",
+      "sha256_match": true
+    },
+    "GSE116622_DS_leafcutter.ratios.txt.gz": {
+      "bytes": 26615629,
+      "sha256": "ebec091b5007f3d09ad17e6a21df8ed6101182493333ecdd547ce0789fc6894c",
+      "sha256_match": true
+    },
+    "GSE116622_series_matrix.txt.gz": {
+      "bytes": 8025,
+      "sha256": "2ad7a1c549a93a5532f5ad44197072bb6ed7b801dce2a41c474a9cb0dab43d11",
+      "sha256_match": true
+    },
+    "GSE67196_rawcount.txt.gz": {
+      "bytes": 1806254,
+      "sha256": "585af2a3cf28bc43dd6785199922e5e928841029353837a0fdfd9516cad0a61a",
+      "sha256_match": true
+    },
+    "GSE67196_series_matrix.txt.gz": {
+      "bytes": 4052,
+      "sha256": "96f0b2f6bccf158c6577914ee414ae5c42bf2ac5f3d4c6d5688f2f80c8b38690",
+      "sha256_match": true
+    }
+  },
+  "gse116622_summary": {
+    "n_samples": 77,
+    "group_counts": {
+      "ungrouped ALS": 17,
+      "ALShigh": 14,
+      "C9": 13,
+      "ALSlow": 8,
+      "FTD": 8,
+      "Control": 6,
+      "ungrouped FTD": 6,
+      "SOD1": 5
+    },
+    "total_leafcutter_junctions": 109608,
+    "n_published_sig_junctions": 50397,
+    "n_matched_raw_sig_junctions": 49793,
+    "n_top_consensus_sdi_junctions": 2000,
+    "signflip_audit": [
+      {
+        "published_column": "ALShigh",
+        "n_total_matched": 49793,
+        "n_nonzero_published": 19352,
+        "zero_fraction_published": 0.6113509931114816,
+        "spearman_raw_vs_published_nz": -0.940024510352664,
+        "p_value": 0.0,
+        "same_sign_fraction_nz": 0.08944811905746176,
+        "alphabetical_contrast_inverted": true,
+        "inferred_published_direction": "Control - ALShigh (INVERTED)"
+      },
+      {
+        "published_column": "ALSlow",
+        "n_total_matched": 49793,
+        "n_nonzero_published": 53,
+        "zero_fraction_published": 0.9989355933564958,
+        "spearman_raw_vs_published_nz": -0.956781164328334,
+        "p_value": 5.110347504970092e-29,
+        "same_sign_fraction_nz": 0.03773584905660377,
+        "alphabetical_contrast_inverted": true,
+        "inferred_published_direction": "Control - ALSlow (INVERTED)"
+      },
+      {
+        "published_column": "C9",
+        "n_total_matched": 49793,
+        "n_nonzero_published": 20240,
+        "zero_fraction_published": 0.5935171610467335,
+        "spearman_raw_vs_published_nz": -0.9338974509960789,
+        "p_value": 0.0,
+        "same_sign_fraction_nz": 0.09436758893280632,
+        "alphabetical_contrast_inverted": true,
+        "inferred_published_direction": "Control - C9 (INVERTED)"
+      },
+      {
+        "published_column": "FTD",
+        "n_total_matched": 49793,
+        "n_nonzero_published": 45948,
+        "zero_fraction_published": 0.0772196895145904,
+        "spearman_raw_vs_published_nz": 0.9490932016333135,
+        "p_value": 0.0,
+        "same_sign_fraction_nz": 0.9220423086967877,
+        "alphabetical_contrast_inverted": false,
+        "inferred_published_direction": "FTD - Control (STANDARD)"
+      }
+    ]
+  },
+  "gse67196_summary": {
+    "n_samples": 53,
+    "n_fcx": 27,
+    "n_cer": 26,
+    "n_paired_donors": 26,
+    "unpaired_donors": [
+      "ALS100"
+    ],
+    "fcx_genotype_counts": {
+      "sALS": 10,
+      "Healthy": 9,
+      "c9ALS": 8
+    },
+    "cer_genotype_counts": {
+      "sALS": 10,
+      "c9ALS": 8,
+      "Healthy": 8
+    },
+    "scale_audit": {
+      "detected_scale": "RAW_COUNTS",
+      "declared_scale": "raw_counts",
+      "integer_valued_fraction": 1.0,
+      "max_sampled_count": 1188198.0,
+      "n_sampled_samples": 53,
+      "n_genes": 23344,
+      "is_consistent": true
+    },
+    "gene_universe_certificates": [
+      {
+        "module_id": "ALS01",
+        "family": "ALS20",
+        "n_expected": 7,
+        "n_present": 7,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "ALS02",
+        "family": "ALS20",
+        "n_expected": 8,
+        "n_present": 7,
+        "weighted_coverage": 0.875,
+        "coverage_adequate": true,
+        "missing_genes": [
+          "NAPRT"
+        ]
+      },
+      {
+        "module_id": "ALS03",
+        "family": "ALS20",
+        "n_expected": 7,
+        "n_present": 7,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "ALS04",
+        "family": "ALS20",
+        "n_expected": 7,
+        "n_present": 6,
+        "weighted_coverage": 0.8571428571428571,
+        "coverage_adequate": true,
+        "missing_genes": [
+          "RMDN3"
+        ]
+      },
+      {
+        "module_id": "ALS05",
+        "family": "ALS20",
+        "n_expected": 8,
+        "n_present": 8,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "ALS06",
+        "family": "ALS20",
+        "n_expected": 7,
+        "n_present": 7,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "ALS07",
+        "family": "ALS20",
+        "n_expected": 8,
+        "n_present": 8,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "ALS08",
+        "family": "ALS20",
+        "n_expected": 8,
+        "n_present": 8,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "ALS09",
+        "family": "ALS20",
+        "n_expected": 8,
+        "n_present": 8,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "ALS10",
+        "family": "ALS20",
+        "n_expected": 7,
+        "n_present": 7,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "ALS11",
+        "family": "ALS20",
+        "n_expected": 8,
+        "n_present": 8,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "ALS12",
+        "family": "ALS20",
+        "n_expected": 8,
+        "n_present": 8,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "ALS13",
+        "family": "ALS20",
+        "n_expected": 8,
+        "n_present": 8,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "ALS14",
+        "family": "ALS20",
+        "n_expected": 8,
+        "n_present": 8,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "ALS15",
+        "family": "ALS20",
+        "n_expected": 7,
+        "n_present": 7,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "ALS16",
+        "family": "ALS20",
+        "n_expected": 7,
+        "n_present": 7,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "ALS17",
+        "family": "ALS20",
+        "n_expected": 8,
+        "n_present": 8,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "ALS18",
+        "family": "ALS20",
+        "n_expected": 11,
+        "n_present": 10,
+        "weighted_coverage": 0.9090909090909091,
+        "coverage_adequate": true,
+        "missing_genes": [
+          "RTCB"
+        ]
+      },
+      {
+        "module_id": "ALS19",
+        "family": "ALS20",
+        "n_expected": 7,
+        "n_present": 7,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "ALS20",
+        "family": "ALS20",
+        "n_expected": 8,
+        "n_present": 8,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "CGR01",
+        "family": "CGR12",
+        "n_expected": 10,
+        "n_present": 10,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "CGR02",
+        "family": "CGR12",
+        "n_expected": 12,
+        "n_present": 12,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "CGR03",
+        "family": "CGR12",
+        "n_expected": 10,
+        "n_present": 10,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "CGR04",
+        "family": "CGR12",
+        "n_expected": 10,
+        "n_present": 10,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "CGR05",
+        "family": "CGR12",
+        "n_expected": 10,
+        "n_present": 10,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "CGR06",
+        "family": "CGR12",
+        "n_expected": 9,
+        "n_present": 9,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "CGR07",
+        "family": "CGR12",
+        "n_expected": 11,
+        "n_present": 11,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "CGR08",
+        "family": "CGR12",
+        "n_expected": 10,
+        "n_present": 10,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "CGR09",
+        "family": "CGR12",
+        "n_expected": 10,
+        "n_present": 10,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "CGR10",
+        "family": "CGR12",
+        "n_expected": 9,
+        "n_present": 9,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "CGR11",
+        "family": "CGR12",
+        "n_expected": 8,
+        "n_present": 8,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      },
+      {
+        "module_id": "CGR12",
+        "family": "CGR12",
+        "n_expected": 10,
+        "n_present": 10,
+        "weighted_coverage": 1.0,
+        "coverage_adequate": true,
+        "missing_genes": []
+      }
+    ],
+    "regional_concordance": {
+      "fcx_vs_cer_als_32mod_rho": 0.3192815249266862,
+      "fcx_vs_cer_als_32mod_p": 0.07487617974854181,
+      "fcx_c9_vs_sals_32mod_rho": 0.25183284457478,
+      "fcx_c9_vs_sals_32mod_p": 0.16439794285045076,
+      "cer_c9_vs_sals_32mod_rho": 0.5161290322580645,
+      "cer_c9_vs_sals_32mod_p": 0.002495742031769408
+    },
+    "splicing_expression_convergence": {
+      "CER": {
+        "n_shared_genes": 5580,
+        "c9_splice_vs_c9_expr_abs_d_rho": 0.07834742795788739,
+        "c9_splice_vs_c9_expr_p": 4.711589772810615e-09,
+        "alshigh_splice_vs_sals_expr_abs_d_rho": -0.03173823247138408,
+        "alshigh_splice_vs_sals_expr_p": 0.01781674685920574
+      },
+      "FCX": {
+        "n_shared_genes": 5580,
+        "c9_splice_vs_c9_expr_abs_d_rho": 0.06722335483628075,
+        "c9_splice_vs_c9_expr_p": 5.05265982461191e-07,
+        "alshigh_splice_vs_sals_expr_abs_d_rho": -0.028208175463799688,
+        "alshigh_splice_vs_sals_expr_p": 0.03520893549420612
+      }
+    }
+  },
+  "verdict_distribution": {
+    "CONTRADICTED": 1,
+    "SUPPORTED": 6,
+    "PARTIALLY_SUPPORTED": 2,
+    "INCONCLUSIVE": 2,
+    "NOT_IDENTIFIABLE": 1
+  },
+  "figures_generated": [
+    "figures/Fig01_GSE116622_SignFlip_Forensics_and_Concordance.png",
+    "figures/Fig02_GSE116622_77Sample_SDI_Spectrum.png",
+    "figures/Fig03_ALS20_CGR12_Module_Splicing_and_Top_Junctions.png",
+    "figures/Fig04_GSE67196_FCX_CER_ALS20_CGR12_Heatmap.png",
+    "figures/Fig05_GSE67196_Paired_FCX_vs_CER_Polarity.png",
+    "figures/Fig06_Target35_Atlas_and_LODO_Sensitivity.png"
+  ]
+}

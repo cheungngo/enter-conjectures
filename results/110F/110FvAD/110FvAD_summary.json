@@ -1,0 +1,172 @@
+{
+  "suite_id": "110F",
+  "suite_revision": "110F-R1",
+  "arm_id": "110FvAD",
+  "enter_sis": "4.4",
+  "enter_core_version": "2.1.0",
+  "enter_coloc_version": "3.1.0",
+  "enter_cell_version": "0.1.0",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "generated_utc": "2026-12-22T16:12:35Z",
+  "study_id": "110FvAD",
+  "title": "FAERS/AEMS Case-Level Primary-Suspect Pharmacovigilance",
+  "status": "COMPLETED",
+  "rigor_grade": "A+",
+  "finding_grade": "A",
+  "observation_window": "2015-01-01 to 2026-12-31",
+  "total_faers_reports_window": 16063555,
+  "product_PS_counts": {
+    "Riluzole": {
+      "total_PS": 1734,
+      "period_2015_2020": 712,
+      "period_2021_2026": 1022
+    },
+    "Edaravone": {
+      "total_PS": 4367,
+      "period_2015_2020": 1877,
+      "period_2021_2026": 2490
+    },
+    "NUEDEXTA": {
+      "total_PS": 3516,
+      "period_2015_2020": 2462,
+      "period_2021_2026": 1054
+    },
+    "AUVELITY": {
+      "total_PS": 3560,
+      "period_2015_2020": 0,
+      "period_2021_2026": 3557
+    },
+    "Memantine": {
+      "total_PS": 14223,
+      "period_2015_2020": 6052,
+      "period_2021_2026": 8171
+    }
+  },
+  "n_drug_pt_pairs_tested": 40,
+  "n_disproportionate_signals_fdr05_ror2": 12,
+  "top_signals": [
+    {
+      "product": "AUVELITY",
+      "meddra_pt": "SEROTONIN SYNDROME",
+      "n_drug_PS": 3560,
+      "a": 52,
+      "b": 3508,
+      "c": 13857,
+      "d": 16046138,
+      "ror": 17.16504968612038,
+      "ci_low": 13.047009032073872,
+      "ci_high": 22.582871676003375,
+      "p_fisher": 1.0543667507330081e-44,
+      "q_fdr": 8.434934005864065e-44,
+      "signal_fdr05_ror2": true
+    },
+    {
+      "product": "AUVELITY",
+      "meddra_pt": "SUICIDAL IDEATION",
+      "n_drug_PS": 3560,
+      "a": 129,
+      "b": 3431,
+      "c": 58840,
+      "d": 16001155,
+      "ror": 10.224631394961087,
+      "ci_low": 8.57482658578888,
+      "ci_high": 12.191860222116192,
+      "p_fisher": 6.203935371210222e-81,
+      "q_fdr": 1.2407870742420445e-79,
+      "signal_fdr05_ror2": true
+    },
+    {
+      "product": "Riluzole",
+      "meddra_pt": "RESPIRATORY FAILURE",
+      "n_drug_PS": 1734,
+      "a": 47,
+      "b": 1687,
+      "c": 47865,
+      "d": 16013956,
+      "ror": 9.321017921687595,
+      "ci_low": 6.974652108865798,
+      "ci_high": 12.456732427698068,
+      "p_fisher": 5.100090980536716e-29,
+      "q_fdr": 3.400060653691144e-28,
+      "signal_fdr05_ror2": true
+    },
+    {
+      "product": "Memantine",
+      "meddra_pt": "ELECTROCARDIOGRAM QT PROLONGED",
+      "n_drug_PS": 14223,
+      "a": 149,
+      "b": 14074,
+      "c": 26900,
+      "d": 16022432,
+      "ror": 6.3058680484935445,
+      "ci_low": 5.363522546943702,
+      "ci_high": 7.413779190258185,
+      "p_fisher": 1.7607260053338282e-66,
+      "q_fdr": 2.3476346737784377e-65,
+      "signal_fdr05_ror2": true
+    },
+    {
+      "product": "Memantine",
+      "meddra_pt": "FALL",
+      "n_drug_PS": 14223,
+      "a": 1031,
+      "b": 13192,
+      "c": 237969,
+      "d": 15811363,
+      "ror": 5.192744404620625,
+      "ci_low": 4.873201203466424,
+      "ci_high": 5.533240538588527,
+      "p_fisher": 0.0,
+      "q_fdr": 0.0,
+      "signal_fdr05_ror2": true
+    },
+    {
+      "product": "Edaravone",
+      "meddra_pt": "RESPIRATORY FAILURE",
+      "n_drug_PS": 4367,
+      "a": 57,
+      "b": 4310,
+      "c": 47855,
+      "d": 16011333,
+      "ror": 4.424841869326351,
+      "ci_low": 3.4067581844644934,
+      "ci_high": 5.747172093936326,
+      "p_fisher": 1.9243456600425846e-19,
+      "q_fdr": 1.0996260914529056e-18,
+      "signal_fdr05_ror2": true
+    },
+    {
+      "product": "Memantine",
+      "meddra_pt": "SEROTONIN SYNDROME",
+      "n_drug_PS": 14223,
+      "a": 54,
+      "b": 14169,
+      "c": 13855,
+      "d": 16035477,
+      "ror": 4.410927429389705,
+      "ci_low": 3.37480061275424,
+      "ci_high": 5.765164529665007,
+      "p_fisher": 1.6938559665279167e-18,
+      "q_fdr": 8.469279832639583e-18,
+      "signal_fdr05_ror2": true
+    },
+    {
+      "product": "NUEDEXTA",
+      "meddra_pt": "FALL",
+      "n_drug_PS": 3516,
+      "a": 194,
+      "b": 3322,
+      "c": 238806,
+      "d": 15821233,
+      "ror": 3.868986319018191,
+      "ci_low": 3.3473391131203996,
+      "ci_high": 4.471926694871298,
+      "p_fisher": 2.591133885820283e-52,
+      "q_fdr": 2.5911338858202833e-51,
+      "signal_fdr05_ror2": true
+    }
+  ],
+  "evidence_boundary": "Spontaneous reporting disproportionality (ROR) reflects reporting associations with potential indication confounding (e.g. ALS respiratory failure / falls) and MUST NOT be interpreted as adverse-event incidence or comparative clinical safety."
+}

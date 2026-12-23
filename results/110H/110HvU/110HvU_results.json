@@ -1,0 +1,38 @@
+{
+  "study_id": "110HvU",
+  "title": "Cell-Type and CNS Regional Localization of ALS Genetic Evidence",
+  "track": "Track V: Genetic & Regulatory Triangulation",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:43:24Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 91,
+    "axis_b_scientific_evidence_tier": "E3",
+    "scientific_verdict": "PARTIALLY_SUPPORTED",
+    "decoupled_label": "A=91/100 | E3 / PARTIALLY_SUPPORTED"
+  },
+  "execution_status": "COMPLETED",
+  "inference_unit": "10-gene ALS genetic-evidence set vs genome-wide GTEx v10 background",
+  "mechanistic_ceiling": "Regional CNS localization of genetically prioritized genes; does not prove single-cell exclusivity.",
+  "datasets_used": [
+    "GTEx_v10_median_TPM"
+  ],
+  "enter_genomics_methods": [
+    "cns_enrichment_mannwhitney",
+    "driver_removal_sensitivity"
+  ],
+  "outputs": [
+    "110HvU/110HvU_results.json"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_als_genetic_genes_matched": 10,
+    "median_cns_enrichment_log2": -0.2021,
+    "background_median_log2": 0.0,
+    "mannwhitney_p": 0.5884222914394628,
+    "leave_out_STMN2_UNC13A_p": 0.9364724644018252
+  }
+}

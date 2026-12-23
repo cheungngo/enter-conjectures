@@ -1,0 +1,147 @@
+{
+  "study_id": "110GvE",
+  "title": "Release-8 Multi-Tissue eQTL/sQTL Fine-Mapping, Dense Colocalization and Genetic Instrument Analysis",
+  "track": "Track II",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-22T15:37:01.185867+00:00",
+  "bar_increment": 0,
+  "governance": {
+    "suite_id": "110G",
+    "revision": "110G-R1",
+    "enter_sis": "4.4",
+    "planned_studies": 13,
+    "empirical_studies": 10,
+    "preflight_studies": 1,
+    "synthesis_studies": 2,
+    "public_data_only": true,
+    "controlled_access_allowed": false,
+    "registration_required_data_allowed": false,
+    "private_data_allowed": false,
+    "synthetic_biological_observations": false,
+    "missing_as_zero": false,
+    "proxy_as_direct_measurement": false,
+    "strict_rfc8259_json": true,
+    "allow_nan": false,
+    "bar_increment": 0,
+    "repository_commit_pinned": true,
+    "download_manifest_required": true,
+    "sha256_required": true,
+    "donor_level_inference_required": true,
+    "cohort_overlap_audit_required": true,
+    "anatomical_quarantine_required": true,
+    "platform_quarantine_required": true,
+    "n_als_modules": 20,
+    "n_mechanistic_axes": 12,
+    "n_priority_targets": 50,
+    "n_hypotheses": 24,
+    "n_evidence_dimensions": 20,
+    "n_atlas_cells": 1000,
+    "preassigned_finding_grades": false,
+    "clinical_recommendations_allowed": false
+  },
+  "summary": {
+    "r8_metadata": {
+      "total_r8_datasets": 1210,
+      "priority_found": 7,
+      "has_QTS000043_microglia": true,
+      "has_QTS000059_macrophage": true
+    },
+    "gwas_gcst90027163_meta_ok": true,
+    "targets50_als_genetic_ge005": 11,
+    "r8_ge_targets50_covered": 21,
+    "r8_sqtl_targets50_covered": 0,
+    "r8_sqtl_unique_beyond_ge": [],
+    "cns_vs_blood_shared_targets": 6,
+    "cns_vs_blood_opposite_polarity_n": 2,
+    "shared_als_genetic_and_r8_qtl": [
+      "C9orf72",
+      "OPTN",
+      "SARM1",
+      "SIGMAR1",
+      "SOD1",
+      "TBK1",
+      "VCP"
+    ]
+  },
+  "hypotheses": [
+    {
+      "id": "H13",
+      "study": "110GvE",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence": "R8 GTEx v10 LeafCutter sQTL SuSiE credible sets cover 0/50 priority targets (0 beyond CNS/blood ge eQTLs: [])."
+    },
+    {
+      "id": "H14",
+      "study": "110GvE",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence": "11/50 targets carry ALS genetic association (>=0.05 in Open Targets v4), of which 7 (['C9orf72', 'OPTN', 'SARM1', 'SIGMAR1', 'SOD1', 'TBK1', 'VCP']) carry R8 CNS/blood SuSiE credible sets; dense multi-signal LD coloc staged in Colab."
+    },
+    {
+      "id": "H15",
+      "study": "110GvE",
+      "verdict": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "Across 6 priority targets with both GTEx v10 CNS and Whole Blood eQTL credible sets, 2 show opposite lead-effect polarity (confirming non-interchangeability)."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study": "110GvE",
+      "target": "GCST90027163_dense_LD_SuSiE",
+      "sentinel": "bot_MISS[GWAS_LD_REFERENCE_UNAVAILABLE]",
+      "reason": "Full 285 MB GWAS sumstats + ancestry-matched 1000G/UKB LD panel for multi-signal SuSiE colocalization staged in Colab /tmp; live R8 SuSiE credible sets + Open Targets genetic scores analyzed."
+    }
+  ],
+  "datasets_used": [
+    {
+      "dataset": "GTEx_SpinalCord_ge",
+      "qtd": "QTD000201",
+      "compartment": "CNS",
+      "quant_method": "ge",
+      "ok": true,
+      "total_credible_sets": 132699,
+      "targets50_with_cs": 7
+    },
+    {
+      "dataset": "GTEx_SpinalCord_leafcutter",
+      "qtd": "QTD000205",
+      "compartment": "CNS",
+      "quant_method": "leafcutter",
+      "ok": true,
+      "total_credible_sets": 41453,
+      "targets50_with_cs": 0
+    },
+    {
+      "dataset": "GTEx_FrontalCortex_ge",
+      "qtd": "QTD000176",
+      "compartment": "CNS",
+      "quant_method": "ge",
+      "ok": true,
+      "total_credible_sets": 182513,
+      "targets50_with_cs": 9
+    },
+    {
+      "dataset": "GTEx_FrontalCortex_leafcutter",
+      "qtd": "QTD000180",
+      "compartment": "CNS",
+      "quant_method": "leafcutter",
+      "ok": true,
+      "total_credible_sets": 49615,
+      "targets50_with_cs": 0
+    },
+    {
+      "dataset": "GTEx_WholeBlood_ge",
+      "qtd": "QTD000356",
+      "compartment": "PERIPHERAL",
+      "quant_method": "ge",
+      "ok": true,
+      "total_credible_sets": 208435,
+      "targets50_with_cs": 16
+    }
+  ],
+  "artifacts": [
+    "110GvE/110GvE_r8_priority_datasets.csv",
+    "110GvE/110GvE_targets50_als_opentargets.csv",
+    "110GvE/110GvE_r8_susie_coverage.csv",
+    "110GvE/110GvE_results.json"
+  ]
+}

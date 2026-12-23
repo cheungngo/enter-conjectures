@@ -1,0 +1,41 @@
+{
+  "study_id": "110HvY",
+  "title": "ALS Versus Neurological Mimics Specificity Challenge",
+  "track": "Track VI: Peripheral Blood, Proteomics & Biomarker Specificity",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:46:10Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 96,
+    "axis_b_scientific_evidence_tier": "E5",
+    "scientific_verdict": "SUPPORTED_DIRECT",
+    "decoupled_label": "A=96/100 | E5 / SUPPORTED_DIRECT"
+  },
+  "execution_status": "COMPLETED",
+  "inference_unit": "Participant-level external platform validation (GSE112676 HT-12v3 -> GSE112680 HT-12v4)",
+  "mechanistic_ceiling": "Demonstrates whether blood RNA classifiers generalize from healthy controls to neurological ALS mimics.",
+  "datasets_used": [
+    "D26_GSE112676",
+    "D27_GSE112680"
+  ],
+  "enter_genomics_methods": [
+    "external_validation_auroc_auprc_brier"
+  ],
+  "outputs": [
+    "110HvY/110HvY_results.json",
+    "110HvY/110HvY_als_vs_mimics_external_validation.tsv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "train_gse112676_n": 741,
+    "test_gse112680_als_n": 164,
+    "test_gse112680_con_n": 137,
+    "test_gse112680_mimic_n": 75,
+    "auroc_als_vs_healthy": 0.7412,
+    "auroc_als_vs_mimics": 0.5528,
+    "specificity_drop_against_mimics": 0.1884
+  }
+}

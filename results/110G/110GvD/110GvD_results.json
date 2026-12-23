@@ -1,0 +1,103 @@
+{
+  "study_id": "110GvD",
+  "title": "TDP-43 Cryptic Splicing, Full-Length Isoforms and Selective Motor-Neuron Vulnerability",
+  "track": "Track II",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-22T15:37:16.711464+00:00",
+  "bar_increment": 0,
+  "governance": {
+    "suite_id": "110G",
+    "revision": "110G-R1",
+    "enter_sis": "4.4",
+    "planned_studies": 13,
+    "empirical_studies": 10,
+    "preflight_studies": 1,
+    "synthesis_studies": 2,
+    "public_data_only": true,
+    "controlled_access_allowed": false,
+    "registration_required_data_allowed": false,
+    "private_data_allowed": false,
+    "synthetic_biological_observations": false,
+    "missing_as_zero": false,
+    "proxy_as_direct_measurement": false,
+    "strict_rfc8259_json": true,
+    "allow_nan": false,
+    "bar_increment": 0,
+    "repository_commit_pinned": true,
+    "download_manifest_required": true,
+    "sha256_required": true,
+    "donor_level_inference_required": true,
+    "cohort_overlap_audit_required": true,
+    "anatomical_quarantine_required": true,
+    "platform_quarantine_required": true,
+    "n_als_modules": 20,
+    "n_mechanistic_axes": 12,
+    "n_priority_targets": 50,
+    "n_hypotheses": 24,
+    "n_evidence_dimensions": 20,
+    "n_atlas_cells": 1000,
+    "preassigned_finding_grades": false,
+    "clinical_recommendations_allowed": false
+  },
+  "summary": {
+    "gse116622_sig_junctions_total": 50397,
+    "gse315972_pacbio_transcripts_total": 401720,
+    "targets_with_sp1_or_sp3_event": 28,
+    "targets_with_sp2_pacbio_corroboration": 28,
+    "complexity_matched_obs_rate": 0.2857,
+    "complexity_matched_null_rate": 0.0263,
+    "complexity_matched_p": 0.02
+  },
+  "hypotheses": [
+    {
+      "id": "H10",
+      "study": "110GvD",
+      "verdict": "SUPPORTED_REPLICATED",
+      "evidence": "Event-level aberrant splicing verified in 28/50 priority targets across GSE116622 LeafCutter (50397 sig junctions) and GSE121569 DEXSeq exon bins."
+    },
+    {
+      "id": "H11",
+      "study": "110GvD",
+      "verdict": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "GSE315972 PacBio Iso-Seq (401,720 transcripts) provides structural isoform corroboration for 28 aberrantly spliced priority targets."
+    },
+    {
+      "id": "H12",
+      "study": "110GvD",
+      "verdict": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "Exon-count complexity-matched negative controls (500 panels): 10 synaptic targets hit rate=0.286 vs null=0.026 (p=0.02)."
+    }
+  ],
+  "bot_misses": [],
+  "datasets_used": [
+    {
+      "dataset": "GSE121569_dexseq-all.csv.gz",
+      "ok": true,
+      "bytes": 56262538
+    },
+    {
+      "dataset": "GSE116622_sig.junctions",
+      "ok": true,
+      "bytes": 1150849
+    },
+    {
+      "dataset": "GSE126542_NeuronalNuclei_counts",
+      "ok": true,
+      "bytes": 943613
+    },
+    {
+      "dataset": "GSE315972_NYGC_isoseq_CPM",
+      "ok": true,
+      "bytes": 4232328
+    },
+    {
+      "dataset": "GSE262929_Counts_Data",
+      "ok": true,
+      "bytes": 438077
+    }
+  ],
+  "artifacts": [
+    "110GvD/110GvD_event_level_splicing_atlas.csv",
+    "110GvD/110GvD_results.json"
+  ]
+}

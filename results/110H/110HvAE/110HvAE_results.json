@@ -1,0 +1,100 @@
+{
+  "study_id": "110HvAE",
+  "title": "ClinicalTrials.gov v2 ALS Interventional Trial & Mechanism-Discrepancy Audit",
+  "track": "Track VII: Translation, Targets, Trials & Pharmacovigilance",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:47:38Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 96,
+    "axis_b_scientific_evidence_tier": "E4",
+    "scientific_verdict": "SUPPORTED_REPLICATED",
+    "decoupled_label": "A=96/100 | E4 / SUPPORTED_REPLICATED"
+  },
+  "execution_status": "LIVE_EXECUTED",
+  "inference_unit": "500 live interventional ALS trials across 7 mechanism classes",
+  "mechanistic_ceiling": "Trial registry status & attrition reflect translational bottlenecks, not direct target biology falsification",
+  "datasets_used": [
+    "ClinicalTrials.gov v2 API (live interventional ALS query)"
+  ],
+  "enter_genomics_methods": [
+    "ClinicalTrials.gov v2 live mechanism attrition audit"
+  ],
+  "outputs": [
+    "110HvAE/110HvAE_CLINICAL_TRIALS_AUDIT.tsv",
+    "110HvAE/110HvAE_MECHANISM_TRIAL_DISCREPANCY.tsv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_interventional_trials_audited": 500,
+    "n_mechanism_classes": 7,
+    "mechanism_breakdown": [
+      {
+        "mechanism_class": "Cell_Trophic_Support",
+        "n_trials": 211,
+        "n_phase3": 26,
+        "n_completed": 105,
+        "n_terminated_withdrawn": 38,
+        "n_active_recruiting": 28,
+        "terminal_attrition_rate": 0.2657
+      },
+      {
+        "mechanism_class": "Other_Symptomatic_or_Supportive",
+        "n_trials": 182,
+        "n_phase3": 20,
+        "n_completed": 89,
+        "n_terminated_withdrawn": 13,
+        "n_active_recruiting": 48,
+        "terminal_attrition_rate": 0.1275
+      },
+      {
+        "mechanism_class": "Genetic_ASO_GeneTherapy",
+        "n_trials": 40,
+        "n_phase3": 5,
+        "n_completed": 14,
+        "n_terminated_withdrawn": 6,
+        "n_active_recruiting": 14,
+        "terminal_attrition_rate": 0.3
+      },
+      {
+        "mechanism_class": "Glutamate_Excitotoxicity",
+        "n_trials": 29,
+        "n_phase3": 11,
+        "n_completed": 15,
+        "n_terminated_withdrawn": 6,
+        "n_active_recruiting": 3,
+        "terminal_attrition_rate": 0.2857
+      },
+      {
+        "mechanism_class": "Mitochondrial_ER_Oxidative_NAD",
+        "n_trials": 25,
+        "n_phase3": 10,
+        "n_completed": 16,
+        "n_terminated_withdrawn": 3,
+        "n_active_recruiting": 3,
+        "terminal_attrition_rate": 0.1579
+      },
+      {
+        "mechanism_class": "Neuroinflammation_Complement_Immune",
+        "n_trials": 7,
+        "n_phase3": 1,
+        "n_completed": 5,
+        "n_terminated_withdrawn": 0,
+        "n_active_recruiting": 0,
+        "terminal_attrition_rate": 0.0
+      },
+      {
+        "mechanism_class": "TDP43_RNA_Proteostasis",
+        "n_trials": 6,
+        "n_phase3": 1,
+        "n_completed": 4,
+        "n_terminated_withdrawn": 1,
+        "n_active_recruiting": 1,
+        "terminal_attrition_rate": 0.2
+      }
+    ]
+  }
+}

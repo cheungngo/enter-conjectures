@@ -1,0 +1,42 @@
+{
+  "study_id": "110HvM",
+  "title": "Long-Read Isoform Specificity and False Novelty Audit",
+  "track": "Track III: TDP-43 & RNA Processing",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:41:15Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 86,
+    "axis_b_scientific_evidence_tier": "E2",
+    "scientific_verdict": "PARTIALLY_SUPPORTED",
+    "decoupled_label": "A=86/100 | E2 / PARTIALLY_SUPPORTED"
+  },
+  "execution_status": "COMPLETED_PARTIAL_COLAB_STAGED",
+  "inference_unit": "Donor-level long-read metadata (GSE315972) + short-read exon corroboration (GSE121569)",
+  "mechanistic_ceiling": "Full long-read transcript GTF/isoform abundance depth-regression staged in Colab Tier 2; short-read exon specificity verified.",
+  "datasets_used": [
+    "D20_GSE315972",
+    "D21_GSE121569_dexseq"
+  ],
+  "enter_genomics_methods": [
+    "isoform_specificity_audit"
+  ],
+  "outputs": [
+    "110HvM/110HvM_results.json"
+  ],
+  "bot_miss_entries": [
+    {
+      "study_id": "110HvM",
+      "missing_type": "INSUFFICIENT_JUNCTION_COVERAGE",
+      "detail": "Full GSE315972 long-read isoform count matrices staged in Colab Tier 2 for depth-adjusted novel-isoform regression."
+    }
+  ],
+  "summary": {
+    "gse315972_long_read_gsms": 8,
+    "short_read_dexseq_corroborated_genes": 0,
+    "total_panel_genes": 18
+  }
+}

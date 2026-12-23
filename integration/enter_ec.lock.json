@@ -1,6 +1,6 @@
 {
   "schema": "ENTER-EC-LOCK/1.0",
-  "enter_conjectures_version": "57.0.0",
+  "enter_conjectures_version": "67.0.0",
   "enter_genomics_version": "0.6.0",
   "scientific_interface_target": "ENTER-SIS 4.4",
   "bar_increment": 0,
@@ -9,7 +9,7 @@
   "legacy_studies_preserved": 146,
   "v8_entergeno_studies_preserved": 34,
   "v9_crosswalk_entergeno_studies_added": 59,
-  "total_studies": 1067,
+  "total_studies": 1232,
   "crosswalk_algorithms": [
     "ALG-01",
     "ALG-02",
@@ -51,7 +51,7 @@
   },
   "integrated_grader": {
     "package": "enter_conjectures_grader",
-    "version": "2.42.0",
+    "version": "2.52.0",
     "results_dir": "results/grader",
     "outputs_files": 14,
     "graded_studies": 659,
@@ -114,8 +114,8 @@
     "graded_new_v11_v31_studies": 388,
     "graded_new_v11_v32_studies": 393,
     "drift_audit_issues": 27,
-    "total_studies": 1067,
-    "total_suites": 57
+    "total_studies": 1232,
+    "total_suites": 63
   },
   "suite_109c": {
     "studies": 24,
@@ -136,7 +136,7 @@
     ]
   },
   "version": "19.0.0",
-  "total_suites": 30,
+  "total_suites": 63,
   "suite_entergeno3": {
     "series": "ENTERGENO-3",
     "enter_genomics_version": "0.9.0",
@@ -308,6 +308,101 @@
     "sha256_sealed_files": 84,
     "figures_300dpi": 18,
     "drift_id": "DRIFT-52",
+    "governance": "ENTER-SIS 4.4"
+  },
+  "study_110evc_v2": {
+    "revision": "110E-R3",
+    "version": "2.0.0",
+    "release": "v58.0.0",
+    "dataset": "GSE330130",
+    "n_nuclei": 121881,
+    "n_donors": 20,
+    "n_als": 11,
+    "n_control": 9,
+    "kitagawa_confounded_modules": 15,
+    "sha256_sealed_files": 15,
+    "figures_300dpi": 6,
+    "drift_id": "DRIFT-53",
+    "governance": "ENTER-SIS 4.4"
+  },
+  "study_110evm_v2": {
+    "revision": "110E-R3",
+    "version": "2.0.0",
+    "release": "v63.0.0",
+    "datasets": [
+      "GSE116622",
+      "GSE67196"
+    ],
+    "gse116622_samples": 77,
+    "gse116622_leafcutter_junctions": 109608,
+    "gse67196_samples": 53,
+    "gse67196_paired_donors": 26,
+    "lodo_sign_preserved": "29/30",
+    "sha256_sealed_files": 19,
+    "figures_300dpi": 6,
+    "drift_id": "DRIFT-58",
+    "governance": "ENTER-SIS 4.4"
+  },
+  "suite_112b_r2": {
+    "revision": "112B-R2",
+    "release": "v64.0.0",
+    "n_studies": 17,
+    "n_hypotheses": 16,
+    "ledger_schema": "NNSLedger/2.1",
+    "total_ledger_slots": 11760,
+    "sha256_sealed_files": 44,
+    "figures_300dpi_pairs": 12,
+    "drift_id": "DRIFT-59",
+    "governance": "ENTER-SIS 4.4"
+  },
+  "suite_112b_r3": {
+    "revision": "112B-R3",
+    "release": "v65.0.0",
+    "n_studies": 17,
+    "n_hypotheses": 16,
+    "ledger_schema": "NNSLedger/3.0",
+    "total_ledger_slots": 11760,
+    "paradoxes_resolved": 10,
+    "cryo_em_structures": 9,
+    "gse50244_donors": 77,
+    "gse76427_matched_pairs": 52,
+    "sha256_sealed_files": 43,
+    "figures_300dpi_pairs": 12,
+    "drift_id": "DRIFT-60",
+    "governance": "ENTER-SIS 4.4"
+  },
+  "suite_112c_r1": {
+    "revision": "112C-R1",
+    "release": "v66.0.0",
+    "n_studies": 33,
+    "n_hypotheses": 32,
+    "ledger_schema": "NNSLedger/3.0",
+    "total_ledger_slots": 47520,
+    "measured_slots": 2884,
+    "paradox_count": 12,
+    "sha256_sealed_files": 78,
+    "figures_300dpi_pairs": 20,
+    "drift_id": "DRIFT-61",
+    "governance": "ENTER-SIS 4.4"
+  },
+  "study_110evq_v2": {
+    "revision": "110E-R3",
+    "release": "v67.0.0",
+    "study_id": "110EvQ",
+    "version": "2.0.0",
+    "eqtl_catalogue_datasets": 24,
+    "gene_universe": 228,
+    "cns_sqtl_genes": 115,
+    "cns_sqtl_cs": 825,
+    "sqtl_beyond_eqtl_genes": 64,
+    "cns_specific_genes": 85,
+    "exact_intron_concordance_pct": 100.0,
+    "enter_mr_acat_fdr05_genes": 7,
+    "enter_coloc_pph4_ge_080_cs": 16,
+    "double_hit_110evm_x_110evq_genes": 71,
+    "sha256_sealed_files": 16,
+    "figures_300dpi": 6,
+    "drift_id": "DRIFT-62",
     "governance": "ENTER-SIS 4.4"
   }
 }

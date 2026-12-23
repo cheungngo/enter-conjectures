@@ -1,0 +1,45 @@
+{
+  "study_id": "110HvAF",
+  "title": "OpenFDA FAERS True-PS Disproportionality & Indication-Confounding Audit",
+  "track": "Track VII: Translation, Targets, Trials & Pharmacovigilance",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:52:19Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 96,
+    "axis_b_scientific_evidence_tier": "E4",
+    "scientific_verdict": "SUPPORTED_REPLICATED",
+    "decoupled_label": "A=96/100 | E4 / SUPPORTED_REPLICATED"
+  },
+  "execution_status": "LIVE_EXECUTED",
+  "inference_unit": "4 FDA-approved ALS therapies \u00d7 10 MedDRA PTs across 21,054,159 live FAERS reports (Primary Suspect only)",
+  "mechanistic_ceiling": "Disproportionality hypothesis generation only; cannot establish causal incidence or compare absolute safety rates",
+  "datasets_used": [
+    "OpenFDA FAERS API (live drug/event.json, drugcharacterization:1)"
+  ],
+  "enter_genomics_methods": [
+    "OpenFDA FAERS True-PS ROR/PRR + Woolf 95% CI"
+  ],
+  "outputs": [
+    "110HvAF/110HvAF_REPORTING_SIGNAL_TABLE.tsv",
+    "110HvAF/110HvAF_LABEL_CONCORDANCE.tsv",
+    "110HvAF/110HvAF_INDICATION_CONFOUNDING.tsv",
+    "110HvAF/110HvAF_SAFETY_LIMITATIONS.md"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "faers_background_total_reports": 21054159,
+    "n_drug_event_pairs": 40,
+    "n_labeled_drug_signals_ror_ci_gt_1": 5,
+    "n_indication_confounder_signals_ror_ci_gt_1": 14,
+    "drug_ps_totals": {
+      "RILUZOLE": 1901,
+      "EDARAVONE": 1050,
+      "TOFERSEN": 567,
+      "RELYVRIO_PB_TURSO": 696
+    }
+  }
+}

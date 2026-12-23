@@ -1,0 +1,48 @@
+{
+  "study_id": "110HvS",
+  "title": "SARM1, SIRT5 and RAPGEF3 Genetic Replication and Tissue Specificity",
+  "track": "Track V: Genetic & Regulatory Triangulation",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:43:22Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 92,
+    "axis_b_scientific_evidence_tier": "E3",
+    "scientific_verdict": "PARTIALLY_SUPPORTED",
+    "decoupled_label": "A=92/100 | E3 / PARTIALLY_SUPPORTED"
+  },
+  "execution_status": "COMPLETED_PARTIAL_COLAB_STAGED",
+  "inference_unit": "Locus-level Open Targets v4 genetics + eQTL Catalogue R8 metadata",
+  "mechanistic_ceiling": "Significant MR without locus-level SNP colocalization remains a candidate association, NOT confirmed causality.",
+  "datasets_used": [
+    "OpenTargets_v4_MONDO_0004976",
+    "eQTL_Catalogue_R8_meta"
+  ],
+  "enter_genomics_methods": [
+    "opentargets_graphql_v4",
+    "enter_coloc_audit",
+    "eqtl_r8_registry"
+  ],
+  "outputs": [
+    "110HvS/110HvS_results.json",
+    "110HvS/110HvS_sarm1_sirt5_rapgef3_genetics.tsv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study_id": "110HvS",
+      "missing_type": "PUBLIC_FILE_UNAVAILABLE",
+      "detail": "Full multi-GB eQTL Catalogue R8 & GWAS Catalog per-SNP summary tracks for coloc_abf staged in Colab /tmp/110h_heavy."
+    }
+  ],
+  "summary": {
+    "SARM1_ot_genetic": 0.1945,
+    "SIRT5_ot_genetic": 0.0,
+    "RAPGEF3_ot_genetic": 0.0,
+    "cns_ge_eqtl_datasets_r8": 41,
+    "cns_sqtl_datasets_r8": 92,
+    "enter_coloc_ready": true
+  }
+}

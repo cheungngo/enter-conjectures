@@ -1,0 +1,44 @@
+{
+  "study_id": "110HvW",
+  "title": "ALS-FTD / C9-ALS vs sALS Shared Versus Divergent Regulatory Architecture",
+  "track": "Track V: Genetic & Regulatory Triangulation",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:44:10Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 92,
+    "axis_b_scientific_evidence_tier": "E3",
+    "scientific_verdict": "CONTEXT_DEPENDENT",
+    "decoupled_label": "A=92/100 | E3 / CONTEXT_DEPENDENT"
+  },
+  "execution_status": "COMPLETED",
+  "inference_unit": "Direct between-group donor contrast (C9-ALS vs sALS vs Control in GSE67196)",
+  "mechanistic_ceiling": "Requires direct between-disease contrast (never inferring specificity from one significant and one null p-value); pure FTD snATAC staged in Colab.",
+  "datasets_used": [
+    "D18_GSE67196"
+  ],
+  "enter_genomics_methods": [
+    "direct_between_disease_contrast",
+    "score_36_modules_from_effects"
+  ],
+  "outputs": [
+    "110HvW/110HvW_results.json",
+    "110HvW/110HvW_c9_vs_sals_direct_comparison_36mod.tsv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_c9": 8,
+    "n_sals": 10,
+    "n_ctrl": 9,
+    "c9_vs_sals_36mod_rho": 0.5129,
+    "c9_vs_sals_36mod_p": 0.0013818246578452557,
+    "classification_counts": {
+      "INCONCLUSIVE": 29,
+      "FTD_C9_ENRICHED": 6,
+      "SHARED": 1
+    }
+  }
+}

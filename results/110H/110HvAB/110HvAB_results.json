@@ -1,0 +1,43 @@
+{
+  "study_id": "110HvAB",
+  "title": "Immune Progression Signatures Across Independent PBMC Cohorts",
+  "track": "Track VI: Peripheral Blood, Proteomics & Biomarker Specificity",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:46:32Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 89,
+    "axis_b_scientific_evidence_tier": "E2",
+    "scientific_verdict": "CONTEXT_DEPENDENT",
+    "decoupled_label": "A=89/100 | E2 / CONTEXT_DEPENDENT"
+  },
+  "execution_status": "COMPLETED_PARTIAL_COLAB_STAGED",
+  "inference_unit": "Independent PBMC cohort metadata (GSE244263 vs GSE268995; Zenodo 16039496 flagged as repackaged)",
+  "mechanistic_ceiling": "Zenodo 16039496 repackages GSE244263 and is explicitly NOT counted as a second independent cohort; single-cell PBMC count matrices staged in Colab Tier 2.",
+  "datasets_used": [
+    "D30_GSE244263",
+    "D31_GSE268995",
+    "D12_Zenodo_16039496"
+  ],
+  "enter_genomics_methods": [
+    "cohort_independence_quarantine_audit"
+  ],
+  "outputs": [
+    "110HvAB/110HvAB_results.json"
+  ],
+  "bot_miss_entries": [
+    {
+      "study_id": "110HvAB",
+      "missing_type": "PUBLIC_FILE_UNAVAILABLE",
+      "detail": "Multi-GB PBMC scRNA-seq matrices (GSE244263, GSE268995) and CyTOF FCS files (Zenodo 16039496) staged in Colab /tmp/110h_heavy."
+    }
+  ],
+  "summary": {
+    "gse244263_pbmc_samples": 40,
+    "gse268995_independent_pbmc_samples": 40,
+    "zenodo_16039496_repackaged_quarantined": true
+  }
+}

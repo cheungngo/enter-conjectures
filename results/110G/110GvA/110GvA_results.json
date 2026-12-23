@@ -1,0 +1,116 @@
+{
+  "study_id": "110GvA",
+  "title": "Lumbar Spinal Cord RNA-Chromatin Coupling and Cell-Type-Specific Vulnerability",
+  "track": "Track I",
+  "status": "COMPLETED_REFERENCE_AUDIT",
+  "timestamp_utc": "2026-12-22T15:23:49.220247+00:00",
+  "bar_increment": 0,
+  "governance": {
+    "suite_id": "110G",
+    "revision": "110G-R1",
+    "enter_sis": "4.4",
+    "planned_studies": 13,
+    "empirical_studies": 10,
+    "preflight_studies": 1,
+    "synthesis_studies": 2,
+    "public_data_only": true,
+    "controlled_access_allowed": false,
+    "registration_required_data_allowed": false,
+    "private_data_allowed": false,
+    "synthetic_biological_observations": false,
+    "missing_as_zero": false,
+    "proxy_as_direct_measurement": false,
+    "strict_rfc8259_json": true,
+    "allow_nan": false,
+    "bar_increment": 0,
+    "repository_commit_pinned": true,
+    "download_manifest_required": true,
+    "sha256_required": true,
+    "donor_level_inference_required": true,
+    "cohort_overlap_audit_required": true,
+    "anatomical_quarantine_required": true,
+    "platform_quarantine_required": true,
+    "n_als_modules": 20,
+    "n_mechanistic_axes": 12,
+    "n_priority_targets": 50,
+    "n_hypotheses": 24,
+    "n_evidence_dimensions": 20,
+    "n_atlas_cells": 1000,
+    "preassigned_finding_grades": false,
+    "clinical_recommendations_allowed": false
+  },
+  "summary": {
+    "gse330130_h5ad_files_confirmed": 0,
+    "gse330130_h5ad_listing": [],
+    "gse287257_filelist_ok": true,
+    "mo023_barcode_pairing": {
+      "total_barcodes": 697181,
+      "called_nuclei": 10146,
+      "rna_col": "gex_raw_reads",
+      "atac_col": "atac_fragments",
+      "median_gex_umis": 5437.5,
+      "median_atac_fragments": 3677.0,
+      "paired_nucleus_rna_atac_spearman_rho": 0.2449,
+      "paired_nucleus_rna_atac_p": 1.9028491489078595e-138,
+      "true_nucleus_level_pairing_verified": true
+    },
+    "predecessor_110EvC_donors": 20,
+    "predecessor_110EvC_diagnosis_unresolved": 20,
+    "disease_contrast_quarantined": true
+  },
+  "hypotheses": [
+    {
+      "id": "H01",
+      "study": "110GvA",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence": "MO023 confirms true nucleus-level RNA+ATAC pairing (called_nuclei=10146, rho=0.2449), but all 20 GSE330130 donors remain diagnosis-unresolved (bot_MISS[DIAGNOSIS_UNRESOLVED])."
+    },
+    {
+      "id": "H02",
+      "study": "110GvA",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence": "Chloride-homeostasis (SLC12A5) motor-neuron disease contrast blocked by unresolved GSE330130 donor diagnosis labels; cross-modal reference atlas preserved."
+    },
+    {
+      "id": "H03",
+      "study": "110GvA",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence": "Cell-type-dependent NAD chromatin-expression disease contrast blocked by unresolved GSE330130 diagnosis; evaluated in bulk/isogenic cohorts in 110GvC/110GvI."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study": "110GvA",
+      "target": "GSE330130_diagnosis",
+      "sentinel": "bot_MISS[DIAGNOSIS_UNRESOLVED]",
+      "reason": "All 20 GSE330130 lumbar donors lack public ALS/control diagnosis labels in GEO metadata (confirmed against 110EvC); retained strictly as paired-modality reference atlas."
+    },
+    {
+      "study": "110GvA",
+      "target": "GSE330130_H5AD_935MB_493MB",
+      "sentinel": "bot_MISS[INSUFFICIENT_DONOR_COVERAGE]",
+      "reason": "Full 1.43 GB snRNA+snATAC H5AD matrices staged in Colab /tmp heavy pipeline; disease contrast remains unidentifiable without public diagnosis crosswalk."
+    }
+  ],
+  "datasets_used": [
+    {
+      "dataset": "GSE330130_MO023_per_barcode_metrics.csv.gz",
+      "ok": true,
+      "bytes": 15703964
+    },
+    {
+      "dataset": "GSE330130_filelist.txt",
+      "ok": true,
+      "bytes": 14111
+    },
+    {
+      "dataset": "GSE287257_filelist.txt",
+      "ok": true,
+      "bytes": 1130
+    }
+  ],
+  "artifacts": [
+    "110GvA/110GvA_MO023_multiome_pairing_audit.csv",
+    "110GvA/110GvA_results.json"
+  ]
+}

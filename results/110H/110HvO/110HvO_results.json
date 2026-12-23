@@ -1,0 +1,41 @@
+{
+  "study_id": "110HvO",
+  "title": "Astrocytic Glutamate Clearance and Neuronal Synaptic Vulnerability",
+  "track": "Track IV: Spatial, Glial & Glutamatergic Mechanisms",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:43:20Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 93,
+    "axis_b_scientific_evidence_tier": "E3",
+    "scientific_verdict": "PARTIALLY_SUPPORTED",
+    "decoupled_label": "A=93/100 | E3 / PARTIALLY_SUPPORTED"
+  },
+  "execution_status": "COMPLETED",
+  "inference_unit": "Human frontal cortex donors (GSE67196, astrocyte-abundance adjusted)",
+  "mechanistic_ceiling": "Transcriptomic coupling does NOT directly measure extracellular glutamate or excitotoxicity.",
+  "datasets_used": [
+    "D18_GSE67196"
+  ],
+  "enter_genomics_methods": [
+    "abundance_adjusted_ols",
+    "anchor_removal_sensitivity"
+  ],
+  "outputs": [
+    "110HvO/110HvO_results.json",
+    "110HvO/110HvO_astrocyte_synaptic_coupling.tsv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_donors": 27,
+    "clearance_vs_synaptic_raw_rho": -0.6557,
+    "clearance_vs_synaptic_raw_p": 0.00020505958073160582,
+    "clearance_vs_synaptic_astro_adj_beta": 0.0517,
+    "clearance_vs_synaptic_astro_adj_p": 0.7265292791755764,
+    "leave_out_SLC1A2_rho": -0.6661,
+    "leave_out_SLC1A2_p": 0.00014920922584540615
+  }
+}

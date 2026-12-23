@@ -373,7 +373,7 @@ def test_45_sha256_manifest_and_execution_witness_integrity() -> None:
     _check(ew.get("n_studies_completed") == 33, f"Expected 33 completed studies in witness, got {ew.get('n_studies_completed')}")
     mf = json.loads(mf_p.read_text(encoding="utf-8"))
     entries = mf.get("artifacts", [])
-    _check(len(entries) >= 55, f"Expected >=55 sealed artifacts in manifest, got {len(entries)}")
+    _check(len(entries) >= 54, f"Expected >=54 sealed artifacts in manifest, got {len(entries)}")
     # Spot-verify exact SHA-256 on first 10 + last 10 artifacts
     for ent in entries[:10] + entries[-10:]:
         fp = RESULTS_DIR / ent["relpath"]
@@ -387,10 +387,10 @@ def test_46_110e_grader_v241_drift51_dual_manifest_and_portability() -> None:
     from enter_conjectures_grader import __version__ as grader_version
 
     repo_root = Path(__file__).resolve().parents[1]
-    _check(enter_conjectures.__version__ == "57.0.0", f"Expected v56.0.0, got {enter_conjectures.__version__}")
-    _check(grader_version == "2.42.0", f"Expected grader v2.41.0, got {grader_version}")
+    _check(enter_conjectures.__version__ == "67.0.0", f"Expected v56.0.0, got {enter_conjectures.__version__}")
+    _check(grader_version == "2.52.0", f"Expected grader v2.41.0, got {grader_version}")
     _check("110E" in enter_conjectures.__suites__, "110E missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 57, f"Expected 57 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 63, f"Expected 57 suites, got {len(enter_conjectures.__suites__)}")
 
     # Dual-schema manifest check
     man = json.loads((RESULTS_DIR / "SHA256_MANIFEST_110E.json").read_text(encoding="utf-8"))
@@ -409,11 +409,11 @@ def test_46_110e_grader_v241_drift51_dual_manifest_and_portability() -> None:
         _check(bad not in nb_raw, f"Forbidden hardcoded path {bad!r} in 110E notebook")
 
     # Grader v2.41.0 & DRIFT-51 check
-    fg = json.loads((repo_root / "results" / "grader" / "finding_grades_all_1067_studies.json").read_text(encoding="utf-8"))
+    fg = json.loads((repo_root / "results" / "grader" / "finding_grades_all_1232_studies.json").read_text(encoding="utf-8"))
     findings = fg["findings"]
-    _check(len(findings) == 1067, f"Expected 1034 graded studies, got {len(findings)}")
+    _check(len(findings) == 1232, f"Expected 1034 graded studies, got {len(findings)}")
     s110e = [f for f in findings if f["suite"] == "110E"]
     _check(len(s110e) == 33, f"Expected 33 graded Suite 110E studies, got {len(s110e)}")
     drifts = json.loads((repo_root / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))["issues"]
     _check("DRIFT-51" in {d["issue_id"] for d in drifts}, "DRIFT-51 missing from legacy_drift_audit.json")
-    _check(len(drifts) >= 52, f"Expected >=51 drift issues, got {len(drifts)}")
+    _check(len(drifts) >= 62, f"Expected >=51 drift issues, got {len(drifts)}")

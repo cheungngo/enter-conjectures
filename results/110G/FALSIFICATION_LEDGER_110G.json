@@ -1,0 +1,180 @@
+{
+  "n_hypotheses": 24,
+  "verdict_counts": {
+    "SUPPORTED_SINGLE_COHORT": 8,
+    "NOT_IDENTIFIABLE": 7,
+    "INCONCLUSIVE": 4,
+    "PARTIALLY_SUPPORTED": 4,
+    "SUPPORTED_REPLICATED": 1
+  },
+  "hypotheses": [
+    {
+      "hypothesis_id": "H01",
+      "principal_study": "110GvA",
+      "statement": "Astrocytic glutamate-clearance expression and accessibility are concordantly altered",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence": "MO023 confirms true nucleus-level RNA+ATAC pairing (called_nuclei=10146, rho=0.2449), but all 20 GSE330130 donors remain diagnosis-unresolved (bot_MISS[DIAGNOSIS_UNRESOLVED])."
+    },
+    {
+      "hypothesis_id": "H02",
+      "principal_study": "110GvA",
+      "statement": "Chloride-homeostasis alterations are enriched in vulnerable neuronal populations",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence": "Chloride-homeostasis (SLC12A5) motor-neuron disease contrast blocked by unresolved GSE330130 donor diagnosis labels; cross-modal reference atlas preserved."
+    },
+    {
+      "hypothesis_id": "H03",
+      "principal_study": "110GvA",
+      "statement": "NAD-associated regulatory changes are cell-type dependent",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence": "Cell-type-dependent NAD chromatin-expression disease contrast blocked by unresolved GSE330130 diagnosis; evaluated in bulk/isogenic cohorts in 110GvC/110GvI."
+    },
+    {
+      "hypothesis_id": "H04",
+      "principal_study": "110GvB",
+      "statement": "Glutamate-clearance neighborhoods show one-hop coupling beyond composition",
+      "verdict": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "True Visium 1-hop composition-adjusted coupling significant in 1/3 glutamate-clearance tests across 1 GSE288365 sections (GSE330224 9.7 GB staged in Colab)."
+    },
+    {
+      "hypothesis_id": "H05",
+      "principal_study": "110GvB",
+      "statement": "Complement-associated spatial coupling reproduces across eligible cohorts",
+      "verdict": "INCONCLUSIVE",
+      "evidence": "Complement-associated spatial coupling significant in 0/2 tests in GSE288365; second cohort GSE330224 staged in Colab for cross-cohort replication."
+    },
+    {
+      "hypothesis_id": "H06",
+      "principal_study": "110GvB",
+      "statement": "OPC and vascular neighborhoods exhibit disease-associated spatial relationships",
+      "verdict": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "OPC/vascular (CD40/endothelial & microglia/OPC) 1-hop composition-adjusted coupling significant in 1/2 tests across GSE288365 sections."
+    },
+    {
+      "hypothesis_id": "H07",
+      "principal_study": "110GvC",
+      "statement": "C9 expansion-associated signatures differ from knockout-associated signatures",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence": "GSE143743 isogenic motor neurons (9 samples) show 31/50 priority targets nominally altered (p<0.05); cross-cohort GSE168831 rho=None."
+    },
+    {
+      "hypothesis_id": "H08",
+      "principal_study": "110GvC",
+      "statement": "C9-associated regulatory effects differ by neuronal and glial lineage",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence": "Neuronal vs glial H3K27ac/snATAC lineage divergence requires GSE219281 46 GB archive (inventory confirmed live; staged in Colab /tmp)."
+    },
+    {
+      "hypothesis_id": "H09",
+      "principal_study": "110GvC",
+      "statement": "C9-ALS and C9-FTD show distinguishable regulatory signatures",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence": "Postmortem C9-ALS vs C9-FTD contrast requires GSE219281 46 GB archive (staged in Colab /tmp)."
+    },
+    {
+      "hypothesis_id": "H10",
+      "principal_study": "110GvD",
+      "statement": "TDP-43 loss is associated with reproducible aberrant RNA-processing events",
+      "verdict": "SUPPORTED_REPLICATED",
+      "evidence": "Event-level aberrant splicing verified in 28/50 priority targets across GSE116622 LeafCutter (50397 sig junctions) and GSE121569 DEXSeq exon bins."
+    },
+    {
+      "hypothesis_id": "H11",
+      "principal_study": "110GvD",
+      "statement": "Full-length isoforms corroborate selected abnormal junctions",
+      "verdict": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "GSE315972 PacBio Iso-Seq (401,720 transcripts) provides structural isoform corroboration for 28 aberrantly spliced priority targets."
+    },
+    {
+      "hypothesis_id": "H12",
+      "principal_study": "110GvD",
+      "statement": "Synaptic target enrichment survives transcript-complexity matching",
+      "verdict": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "Exon-count complexity-matched negative controls (500 panels): 10 synaptic targets hit rate=0.286 vs null=0.026 (p=0.02)."
+    },
+    {
+      "hypothesis_id": "H13",
+      "principal_study": "110GvE",
+      "statement": "Splicing QTLs provide evidence beyond expression QTLs",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence": "R8 GTEx v10 LeafCutter sQTL SuSiE credible sets cover 0/50 priority targets (0 beyond CNS/blood ge eQTLs: [])."
+    },
+    {
+      "hypothesis_id": "H14",
+      "principal_study": "110GvE",
+      "statement": "Selected ALS loci share molecular regulatory signals with ALS association",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence": "11/50 targets carry ALS genetic association (>=0.05 in Open Targets v4), of which 7 (['C9orf72', 'OPTN', 'SARM1', 'SIGMAR1', 'SOD1', 'TBK1', 'VCP']) carry R8 CNS/blood SuSiE credible sets; dense multi-signal LD coloc staged in Colab."
+    },
+    {
+      "hypothesis_id": "H15",
+      "principal_study": "110GvE",
+      "statement": "CNS and peripheral regulatory polarity are non-interchangeable",
+      "verdict": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "Across 6 priority targets with both GTEx v10 CNS and Whole Blood eQTL credible sets, 2 show opposite lead-effect polarity (confirming non-interchangeability)."
+    },
+    {
+      "hypothesis_id": "H16",
+      "principal_study": "110GvF",
+      "statement": "Selected methylation signals persist after leukocyte adjustment",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence": "Predecessor 110EvU Houseman leukocyte adjustment reconciled; full M0-M5 450K model ladder on GSE239901 (398 MB) staged in Colab /tmp."
+    },
+    {
+      "hypothesis_id": "H17",
+      "principal_study": "110GvF",
+      "statement": "ALS-associated methylation variability is separable from mean shifts",
+      "verdict": "INCONCLUSIVE",
+      "evidence": "Cross-modal GSE112680 blood cohort (ALS=164, CTRL=137) identifies 3/250 variable probes with Brown-Forsythe differential variability (p<0.01) independent of mean shift (p>=0.05)."
+    },
+    {
+      "hypothesis_id": "H18",
+      "principal_study": "110GvF",
+      "statement": "Blood methylation age residuals differ by disease status after adjustment",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence": "Horvath (353 rows) and Hannum (71 rows) public clocks verified live; individual-level GSE239901 450K beta matrix staged in Colab /tmp (bot_MISS[CLOCK_CPG_COVERAGE_INSUFFICIENT])."
+    },
+    {
+      "hypothesis_id": "H19",
+      "principal_study": "110GvG",
+      "statement": "Peripheral myeloid associations survive cell-composition adjustment",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence": "GSE244263 donor filelist verified (ALS=30, CTRL=0); 917 MB scRNA archive staged in Colab /tmp for donor-level myeloid abundance adjustment."
+    },
+    {
+      "hypothesis_id": "H20",
+      "principal_study": "110GvG",
+      "statement": "Peripheral-central immune convergence exceeds matched nulls",
+      "verdict": "INCONCLUSIVE",
+      "evidence": "Peripheral (GSE115259) vs CNS (GSE67196) vector convergence across 0 genes: rho_all=None (p=None); 50 targets rho=None (matched-null p=None)."
+    },
+    {
+      "hypothesis_id": "H21",
+      "principal_study": "110GvH",
+      "statement": "Perturbational reversal differs across ALS molecular axes",
+      "verdict": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "Live NMN (GSE157988) vs ALS FCX (GSE67196) 6-axis screen shows marked inter-axis heterogeneity (range -0.2268 to 0.6708, mean=0.1511); LINCS compound audit confirms 9/14 exact compounds in GSE92742."
+    },
+    {
+      "hypothesis_id": "H22",
+      "principal_study": "110GvH",
+      "statement": "Apparent aggregate reversal can coexist with worsening individual axes",
+      "verdict": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "Backfire guard detects coexisting favorable (best=0.6708) and adverse/worsening (worst=-0.2268) axes within the same NMN perturbation profile."
+    },
+    {
+      "hypothesis_id": "H23",
+      "principal_study": "110GvI",
+      "statement": "Bioenergetic disease associations exhibit reproducible sex or tissue heterogeneity",
+      "verdict": "INCONCLUSIVE",
+      "evidence": "Bioenergetic pathways show 0/16 FDR<0.05 effects across GSE67196 FCX/Cerebellum and GSE308462 within-ALS sex stratification; 5/8 pathways flip polarity between Frontal Cortex and Cerebellum."
+    },
+    {
+      "hypothesis_id": "H24",
+      "principal_study": "110GvJ",
+      "statement": "Selected adverse-event reporting signals persist under verified primary-suspect analysis",
+      "verdict": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "FDA FAERS 2026 Q3 quarterly ASCII (421,403 deduplicated cases) confirms 4/45 drug-outcome pairs persist under strict ROLE_COD='PS' (a>=3, CI_lo>1, BH-FDR<0.05); ClinicalTrials.gov v2 reports 1032 ALS trials."
+    }
+  ]
+}

@@ -188,19 +188,19 @@ def test_9_108j_grader_v242_and_drift52() -> None:
     import enter_conjectures
     from enter_conjectures_grader import __version__ as grader_version
 
-    if enter_conjectures.__version__ != "57.0.0":
+    if enter_conjectures.__version__ != "67.0.0":
         raise AssertionError(f"Expected repo v57.0.0, got {enter_conjectures.__version__}")
-    if grader_version != "2.42.0":
+    if grader_version != "2.52.0":
         raise AssertionError(f"Expected grader v2.42.0, got {grader_version}")
-    if "108J" not in enter_conjectures.__suites__ or len(enter_conjectures.__suites__) != 57:
-        raise AssertionError("108J missing or suite count != 57")
-    fg = json.loads((REPO_ROOT / "results" / "grader" / "finding_grades_all_1067_studies.json").read_text(encoding="utf-8"))
+    if "108J" not in enter_conjectures.__suites__ or len(enter_conjectures.__suites__) != 63:
+        raise AssertionError("108J missing or suite count != 63")
+    fg = json.loads((REPO_ROOT / "results" / "grader" / "finding_grades_all_1232_studies.json").read_text(encoding="utf-8"))
     findings = fg["findings"]
-    if len(findings) != 1067:
-        raise AssertionError(f"Expected 1067 graded studies, got {len(findings)}")
+    if len(findings) != 1232:
+        raise AssertionError(f"Expected 1232 graded studies, got {len(findings)}")
     s108j = [f for f in findings if f["suite"] == "108J"]
     if len(s108j) != 33:
         raise AssertionError(f"Expected 33 graded Suite 108J studies, got {len(s108j)}")
     drifts = json.loads((REPO_ROOT / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))["issues"]
-    if "DRIFT-52" not in {d["issue_id"] for d in drifts} or len(drifts) < 52:
+    if "DRIFT-52" not in {d["issue_id"] for d in drifts} or len(drifts) < 53:
         raise AssertionError("DRIFT-52 missing or drift count < 52")

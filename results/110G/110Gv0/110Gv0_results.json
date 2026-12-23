@@ -1,0 +1,314 @@
+{
+  "study_id": "110Gv0",
+  "title": "Public-Data Preflight, Repository-Wide Method Transfer & Cohort-Overlap Firewall",
+  "track": "Track 0",
+  "status": "COMPLETED_LIVE_PREFLIGHT",
+  "timestamp_utc": "2026-12-22T15:23:42.429137+00:00",
+  "bar_increment": 0,
+  "governance": {
+    "suite_id": "110G",
+    "revision": "110G-R1",
+    "enter_sis": "4.4",
+    "planned_studies": 13,
+    "empirical_studies": 10,
+    "preflight_studies": 1,
+    "synthesis_studies": 2,
+    "public_data_only": true,
+    "controlled_access_allowed": false,
+    "registration_required_data_allowed": false,
+    "private_data_allowed": false,
+    "synthetic_biological_observations": false,
+    "missing_as_zero": false,
+    "proxy_as_direct_measurement": false,
+    "strict_rfc8259_json": true,
+    "allow_nan": false,
+    "bar_increment": 0,
+    "repository_commit_pinned": true,
+    "download_manifest_required": true,
+    "sha256_required": true,
+    "donor_level_inference_required": true,
+    "cohort_overlap_audit_required": true,
+    "anatomical_quarantine_required": true,
+    "platform_quarantine_required": true,
+    "n_als_modules": 20,
+    "n_mechanistic_axes": 12,
+    "n_priority_targets": 50,
+    "n_hypotheses": 24,
+    "n_evidence_dimensions": 20,
+    "n_atlas_cells": 1000,
+    "preassigned_finding_grades": false,
+    "clinical_recommendations_allowed": false
+  },
+  "summary": {
+    "pinned_enter_conjectures_sha": "UNAVAILABLE_OFFLINE",
+    "endpoints_verified_ok": 25,
+    "endpoints_total": 26,
+    "method_transfer_rows": 67,
+    "eqtl_r8_dataset_rows": 1210,
+    "eqtl_r8_QTD000201_sample_size": 203,
+    "eqtl_r7_QTD000201_sample_size": 126,
+    "mitocarta3_pathways_parsed": 149,
+    "n_priority_targets": 50,
+    "n_als_modules": 20,
+    "n_mechanistic_axes": 12,
+    "n_hypotheses": 24,
+    "n_cohort_overlap_families": 7
+  },
+  "hypotheses": [],
+  "bot_misses": [
+    {
+      "study": "110Gv0",
+      "target": "Synapse_Ledger_CGR_v2",
+      "sentinel": "bot_MISS[CGR_EXACT_GENESET_MEMBERSHIP_UNAVAILABLE]",
+      "reason": "Exact unpublished 15 pharmacological-anchor gene list not publicly exported; replaced by frozen transparent 15-gene extension."
+    }
+  ],
+  "datasets_used": [
+    {
+      "endpoint_id": "EC_README",
+      "study": "110Gv0",
+      "url": "https://raw.githubusercontent.com/cheungngo/enter-conjectures/main/README.md",
+      "state": "FORMAT_VALIDATED",
+      "ok": true,
+      "bytes": 444948,
+      "sha256": "93cb4514c44258e1492ea2f5a5da9754b2ceb5f610d05a4a215183cee0345886"
+    },
+    {
+      "endpoint_id": "110E_ATLAS",
+      "study": "110Gv0",
+      "url": "https://raw.githubusercontent.com/cheungngo/enter-conjectures/main/results/110E/110E_EVIDENCE_ATLAS.json",
+      "state": "FORMAT_VALIDATED",
+      "ok": true,
+      "bytes": 138055,
+      "sha256": "fa1cbc19c2447e63c051b2d37087c0931849d76143d1baa793278ea9ee5ca875"
+    },
+    {
+      "endpoint_id": "110E_FALSIF",
+      "study": "110Gv0",
+      "url": "https://raw.githubusercontent.com/cheungngo/enter-conjectures/main/results/110E/FALSIFICATION_LEDGER_110E.json",
+      "state": "FORMAT_VALIDATED",
+      "ok": true,
+      "bytes": 14956,
+      "sha256": "e873db6b0434c82025e258bdf5a70f3602b203e8b64658900424dcd2a7fa44bd"
+    },
+    {
+      "endpoint_id": "110E_SHA256",
+      "study": "110Gv0",
+      "url": "https://raw.githubusercontent.com/cheungngo/enter-conjectures/main/results/110E/SHA256_MANIFEST_110E.json",
+      "state": "FORMAT_VALIDATED",
+      "ok": true,
+      "bytes": 26943,
+      "sha256": "ace889f7bb4282567c26893c9ef61fb63d4d467c1b3110f8e3f2f300fcc18573"
+    },
+    {
+      "endpoint_id": "MITOCARTA_GMX",
+      "study": "110Gv0",
+      "url": "https://sites.broadinstitute.org/files/mitocarta/files/documents/human.mitopathways3.0.gmx_.txt",
+      "state": "FORMAT_VALIDATED",
+      "ok": true,
+      "bytes": 100153,
+      "sha256": "fef0f6e4bc9231ec4a33fa02f6f1ae998e438735e5ece94e3efbdc7728b92dff"
+    },
+    {
+      "endpoint_id": "EQTL_R8_META",
+      "study": "110GvE",
+      "url": "https://raw.githubusercontent.com/eQTL-Catalogue/eQTL-Catalogue-resources/master/data_tables/dataset_metadata_r8.tsv",
+      "state": "FORMAT_VALIDATED",
+      "ok": true,
+      "bytes": 124058,
+      "sha256": "61aa656ff9aadcc7d0e94636d7356172c80553eb7649e8a89923a042b2577890"
+    },
+    {
+      "endpoint_id": "EQTL_R7_LEGACY",
+      "study": "110GvE",
+      "url": "https://raw.githubusercontent.com/eQTL-Catalogue/eQTL-Catalogue-resources/master/tabix/tabix_ftp_paths.tsv",
+      "state": "FORMAT_VALIDATED",
+      "ok": true,
+      "bytes": 287387,
+      "sha256": "20912adbeb700bb0224e73f1acba79921cb7afd4323955b00e4e9a73da49b7f4"
+    },
+    {
+      "endpoint_id": "GSE330130_SNATAC",
+      "study": "110GvA",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE330nnn/GSE330130/suppl/GSE330130_LSC_SNATACSEQ_COUNTS.h5ad",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 980181841,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "GSE330130_SNRNA",
+      "study": "110GvA",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE330nnn/GSE330130/suppl/GSE330130_LSC_SNRNASEQ_COUNTS.h5ad",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 516466879,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "GSE330224_RAW",
+      "study": "110GvB",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE330nnn/GSE330224/suppl/GSE330224_RAW.tar",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 10395965440,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "GSE288365_DIR",
+      "study": "110GvB",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE288nnn/GSE288365/suppl/filelist.txt",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 2551,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "GSE219281_RAW",
+      "study": "110GvC",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE219nnn/GSE219281/suppl/GSE219281_RAW.tar",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 49012387840,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "GSE143743_COUNTS",
+      "study": "110GvC",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE143nnn/GSE143743/suppl/GSE143743_bfx1299.genecounts.csv.gz",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 5074766,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "GSE121569_DEXSEQ",
+      "study": "110GvD",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE121nnn/GSE121569/suppl/GSE121569_dexseq-all.csv.gz",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 56262538,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "GSE315972_ISOSEQ",
+      "study": "110GvD",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE315nnn/GSE315972/suppl/GSE315972_NYGC_isoseq_CPM_transcript.txt.gz",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 4232328,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "GWAS_GCST90027163",
+      "study": "110GvE",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90027001-GCST90028000/GCST90027163/harmonised/34873335-GCST90027163-MONDO_0004976.h.tsv.gz",
+      "state": "DISCOVERED",
+      "ok": false,
+      "bytes": 98,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "GSE239901_450K",
+      "study": "110GvF",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE239nnn/GSE239901/suppl/GSE239901_ALS_Matrix_Processed.txt.gz",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 417261966,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "HORVATH_CLOCK",
+      "study": "110GvF",
+      "url": "https://raw.githubusercontent.com/bio-learn/biolearn/master/biolearn/data/Horvath1.csv",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 8336,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "HANNUM_CLOCK",
+      "study": "110GvF",
+      "url": "https://raw.githubusercontent.com/bio-learn/biolearn/master/biolearn/data/Hannum.csv",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 1203,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "GSE244263_PBMC",
+      "study": "110GvG",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE244nnn/GSE244263/suppl/GSE244263_RAW.tar",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 961648640,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "GSE153960_NYGC",
+      "study": "110GvG",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE153nnn/GSE153960/suppl/GSE153960_Gene_counts_matrix_RSEM_Prudencio_et_al_2020.txt.gz",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 71066165,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "GSE92742_SIGINFO",
+      "study": "110GvH",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_Broad_LINCS_sig_info.txt.gz",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 11124404,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "GSE157988_NMN",
+      "study": "110GvH",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE157nnn/GSE157988/suppl/GSE157988_NMN_all.gene_counts.xlsx",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 14585179,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "GSE308462_260ALS",
+      "study": "110GvI",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE308nnn/GSE308462/suppl/GSE308462_260_samples_for_geo_gex_counts.csv.gz",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 10495482,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "GSE67196_PETRUCELLI",
+      "study": "110GvI",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE67nnn/GSE67196/suppl/GSE67196_Petrucelli2015_ALS_genes.rawcount.txt.gz",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 1806254,
+      "sha256": ""
+    },
+    {
+      "endpoint_id": "FAERS_2026Q3",
+      "study": "110GvJ",
+      "url": "https://fis.fda.gov/content/Exports/faers_ascii_2026q3.zip",
+      "state": "PUBLIC_DIRECTORY_CONFIRMED",
+      "ok": true,
+      "bytes": 0,
+      "sha256": ""
+    }
+  ],
+  "artifacts": [
+    "DATASET_MANIFEST_110G.tsv",
+    "DOWNLOAD_VALIDATION_110G.json",
+    "METHOD_TRANSFER_LEDGER_110G.tsv",
+    "COHORT_OVERLAP_110G.tsv",
+    "DONOR_CROSSWALK_110G.tsv",
+    "TARGETS_50_110G.tsv",
+    "MECHANISTIC_AXES_110G.gmt",
+    "MODULE_CROSSWALK_110G.tsv",
+    "HYPOTHESIS_REGISTRY_110G.json",
+    "110Gv0/110Gv0_results.json"
+  ]
+}

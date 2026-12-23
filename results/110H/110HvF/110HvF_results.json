@@ -1,0 +1,37 @@
+{
+  "study_id": "110HvF",
+  "title": "Nuclear-Mitochondrial Transcriptional Imbalance Across ALS Genotypes",
+  "track": "Track II: Functional Mitochondrial Validation",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:31:34Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 90,
+    "axis_b_scientific_evidence_tier": "E3",
+    "scientific_verdict": "PARTIALLY_SUPPORTED",
+    "decoupled_label": "A=90/100 | E3 / PARTIALLY_SUPPORTED"
+  },
+  "execution_status": "COMPLETED",
+  "inference_unit": "Single-cell motor-neuron genotype strata (whole-cell scRNA; snRNA explicitly not conflated)",
+  "mechanistic_ceiling": "Whole-cell scRNA nuclear vs mtDNA polarity; single-nucleus depletion is explicitly excluded as a proxy.",
+  "datasets_used": [
+    "D03_GSE226482_MOESM10"
+  ],
+  "enter_genomics_methods": [
+    "compartment_polarity_welch"
+  ],
+  "outputs": [
+    "110HvF/110HvF_results.json",
+    "110HvF/110HvF_nuclear_vs_mito_polarity.tsv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_cells_analyzed": 419,
+    "n_genotypes_compared": 5,
+    "genotypes_with_opposite_nuclear_vs_mt_polarity": 0,
+    "control_reference": "CTRL"
+  }
+}

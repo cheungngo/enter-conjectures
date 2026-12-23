@@ -1,0 +1,14 @@
+# Forensic Audit & Upgrade Ledger — Study `110EvC v2.0.0` (`110E-R3`, `v58.0.0`, `DRIFT-53`)
+
+**Repository:** `cheungngo/enter-conjectures` (`v58.0.0`, `1,067` studies across `57` suites, `808` new `v11`–`v58` studies)  
+**Grader:** `enter-conjectures-grader` (`v2.43.0`, `53` drift records `DRIFT-01`–`DRIFT-53`)  
+**Study:** `110EvC v2.0.0` (`110E-R3` in-place upgrade of Suite `110E` Study `110EvC` on `GSE330130` Human Lumbar Spinal Cord snRNA-seq: `121,881` nuclei × `36,601` genes × `20` donors)  
+**Governance:** `ENTER-SIS 4.4` (`PUBLIC_DATA_ONLY=True`, `BAR_INCREMENT=0`, strict RFC-8259 JSON `allow_nan=False`, dual-schema `ENTER-SHA256-MANIFEST/2.0`, zero bare asserts)
+
+## Key Empirical & Forensic Upgrades (`DRIFT-53`)
+
+1. **Diagnosis & Clinical Onset Resolution:** Resolved `GSE330130` `obs['Level 1']` (`11 ALS`, `9 Control`) and `obs['Level 2']` (`6 Limb`, `5 Bulbar`, `9 Control`) plus `Age`, `Sex`, `PMI` (`2` missing PMI donors logged as `bot_MISS[DONOR_PMI_MISSING]`), fixing `110E-R2`'s `diagnosis: null` / `UNKNOWN: 20`.
+2. **Donor-Dominance Quarantine (`cgr_enter` + `enter_cell`):** Flagged Control donor `NY7149` contributing **`75.3%` (`330/438`)** of `Motor Neurons` ($N_{\text{eff}}=1.73$) and **`49.7%` (`692/1,392`)** of `Inhibitory Neuron` ($N_{\text{eff}}=3.45$); both lineages formally quarantined via `bot_MISS`.
+3. **CLR Compositional & Kitagawa 2-Way Decomposition:** `Activated/Inflammatory` microglia expand **7.5-fold** (`0.56%→4.25%`, CR2 $q_{\text{adj}}=0.0117$, Huber $p_{\text{adj}}=0.000764$) and `Oligo Progenitor` **2.6-fold** ($q_{\text{adj}}=0.0255$). 500-bootstrap Kitagawa decomposition across `32` certified modules (`ALS01`–`ALS20` + `CGR01`–`CGR12`) flags **15/32 (46.9%)** as `composition_confounded=True` (including 10 bulk-vs-intrinsic sign inversions).
+4. **Donor-Level Pseudobulk & Paired Glial-Niche Polarity:** **4** confirmatory cell-type × module hits pass CR2 FDR < 0.05 (`Endothelial|ALS05` $g=+2.054, q=0.00445$; `Microglia|ALS18` $g=+2.007, q=0.00859$; `Astrocyte|ALS18` $g=+1.707, q=0.0300$; `Microglia|CGR07` $g=+1.496, q=0.0418$); **7/17** paired within-donor glial-niche contrasts pass exact sign-flip FDR < 0.05 (`GM vs WM Astrocytes` `CGR07` `0/17` donors $>0$, $q=1.73\times 10^{-4}$); `Microglia|OPTN` passes FDR < 0.05 ($g=-1.824, q=0.0254$); `0/6` ambient soup; `15/15` (`100%`) LODO sign preservation.
+5. **Repo Hardening & Dual-Schema Sealing:** Namespaced 8 modules into `src/enter_conjectures/suite_110e/study_110evc_v2/`, scrubbed 3 `/tmp/` paths in `config.py` & `enter_genomics_bridge.py`, preserved Suite `110E-R2`'s 58-file manifest untouched while sealing all `15/15` `110EvC v2.0.0` artifacts (`6` 300-DPI figures) in dual-schema `results/110E/110EvC_v2/SHA256_MANIFEST_110EvC_v2.json`, and verified **8/8** dual-mode tests (**607/607** repo-wide).

@@ -1,0 +1,33 @@
+{
+  "study_id": "110EvC",
+  "version": "2.0.0",
+  "zero_missing_as_zero_imputation": true,
+  "witnesses": [
+    {
+      "code": "bot_MISS[DONOR_PMI_MISSING]",
+      "donors": [
+        "NEUGA843KLV",
+        "NY7032"
+      ],
+      "reason": "2/20 donors (NEUGA843KLV, NY7032) lack recorded PMI in GSE330130 h5ad obs; covariate-adjusted models run on complete-case donors (n=18) without zero- or mean-imputation."
+    },
+    {
+      "code": "bot_MISS[UNDERPOWERED_OR_DOMINATED_CELLTYPE::Inhibitory_Neuron]",
+      "cell_type": "Inhibitory Neuron",
+      "top_donor": "NY7149",
+      "top_donor_share": 0.49712643678160917,
+      "n_als_ge_10": 9,
+      "n_control_ge_10": 5,
+      "reason": "Inhibitory Neuron has top_donor=NY7149 (49.7% of nuclei) and n_als_ge10=9, n_control_ge10=5; excluded from confirmatory donor-level pseudobulk DE claims and quarantined to exploratory ceiling."
+    },
+    {
+      "code": "bot_MISS[UNDERPOWERED_OR_DOMINATED_CELLTYPE::Motor_Neurons]",
+      "cell_type": "Motor Neurons",
+      "top_donor": "NY7149",
+      "top_donor_share": 0.7534246575342466,
+      "n_als_ge_10": 4,
+      "n_control_ge_10": 1,
+      "reason": "Motor Neurons has top_donor=NY7149 (75.3% of nuclei) and n_als_ge10=4, n_control_ge10=1; excluded from confirmatory donor-level pseudobulk DE claims and quarantined to exploratory ceiling."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "study_id": "110EvC",
+  "version": "2.0.0",
+  "revision": "110E-R3",
+  "enter_sis": "4.4",
+  "verdict_distribution": {
+    "SUPPORTED": 8,
+    "CONTRADICTED": 1,
+    "PARTIALLY_SUPPORTED": 1,
+    "INCONCLUSIVE": 1,
+    "NOT_IDENTIFIABLE": 1
+  },
+  "hypotheses": [
+    {
+      "id": "H110EvC_01",
+      "statement": "GSE330130 lumbar spinal cord h5ad contains genuine raw integer UMI counts and complete donor-level ALS (Limb/Bulbar) vs Control diagnosis metadata (Level 1/Level 2).",
+      "verdict": "SUPPORTED",
+      "evidence": "Detected scale=RAW_COUNTS; 20 unique donors (11 ALS: 6 Limb, 5 Bulbar; 9 Control) across 121,881 nuclei and 36,601 genes."
+    },
+    {
+      "id": "H110EvC_02",
+      "statement": "Motor Neurons (n=438 nuclei) are well-balanced across lumbar spinal cord donors and support confirmatory donor-level pseudobulk DE.",
+      "verdict": "CONTRADICTED",
+      "evidence": "Single Control donor NY7149 contributes 330/438 (75.3%) of all Motor Neurons; only 4 ALS and 1 Control donors reach >=10 Motor Neuron nuclei. Quarantined via CellClaimCeilingCard."
+    },
+    {
+      "id": "H110EvC_03",
+      "statement": "Donor-level PMI and demographic covariates are balanced between ALS and Control lumbar spinal cord donors.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence": "PMI ALS median=15.7h vs Control median=35.5h (Welch p=0.2115, n_missing=2); Age Welch p=0.4376; Sex Fisher p=0.4059."
+    },
+    {
+      "id": "H110EvC_04",
+      "statement": "CLR-transformed cell-type and cell-subtype proportions shift between ALS and Control lumbar spinal cord donors under CR2 donor-clustered inference.",
+      "verdict": "SUPPORTED",
+      "evidence": "2 compositional shifts pass CR2 FDR<0.05 unadjusted; 3 reach nominal CR2 p<0.05 after Age+Sex+PMI adjustment."
+    },
+    {
+      "id": "H110EvC_05",
+      "statement": "Limb-onset and Bulbar-onset ALS exhibit distinct lumbar spinal cord cell-type/subtype compositional profiles.",
+      "verdict": "INCONCLUSIVE",
+      "evidence": "0 cell types/subtypes show nominal Limb-vs-Bulbar CLR differences (p<0.05) across n=6 Limb vs n=5 Bulbar donors."
+    },
+    {
+      "id": "H110EvC_06",
+      "statement": "All 20 frozen ALS modules and 12 CGR Synapse Ledger modules achieve adequate gene-universe coverage (>=50%) in GSE330130.",
+      "verdict": "SUPPORTED",
+      "evidence": "32/32 modules pass GeneUniverseCertificate weighted coverage >=0.50."
+    },
+    {
+      "id": "H110EvC_07",
+      "statement": "Bulk lumbar spinal cord ALS-vs-Control module shifts are substantially confounded by cell-type composition (Kitagawa composition_share >= 50%).",
+      "verdict": "SUPPORTED",
+      "evidence": "15/32 modules flagged composition_confounded (composition_share >= 0.50) by enter_cell Kitagawa 2-way decomposition."
+    },
+    {
+      "id": "H110EvC_08",
+      "statement": "Within-donor lumbar glial niche states (GM vs WM Astrocytes; Activated vs Homeostatic Microglia; RBFOX1 vs OPALIN Oligodendrocytes) exhibit reproducible ALS20/CGR12 transcriptional polarity under exact donor sign-flip testing.",
+      "verdict": "SUPPORTED",
+      "evidence": "7/17 paired within-donor niche contrasts pass exact donor sign-flip FDR<0.05."
+    },
+    {
+      "id": "H110EvC_09",
+      "statement": "Astrocyte CGR06_Astro_Glutamate_Cycle and Microglia ALS17_Microglial_state shift in lumbar spinal cord ALS donors at donor-level pseudobulk resolution.",
+      "verdict": "SUPPORTED",
+      "evidence": "Astrocyte CGR06 Hedges g=0.590452454766581 (CR2 p_unadj=0.2074501505270016, p_adj=0.5045586542343208); Microglia ALS17 Hedges g=1.2424418520841582 (CR2 p_unadj=0.010902996093951118, p_adj=0.004860080815160792); total pseudobulk CR2 FDR<0.05 hits=4, Age+Sex+PMI nominal p<0.05=27."
+    },
+    {
+      "id": "H110EvC_10",
+      "statement": "Non-neuronal lumbar cell types are free of ALS-vs-Control asymmetric ambient neuronal RNA soup contamination.",
+      "verdict": "SUPPORTED",
+      "evidence": "0/6 non-neuronal cell types show asymmetric ambient neuronal RNA soup (Welch p<0.05 between ALS and Control)."
+    },
+    {
+      "id": "H110EvC_11",
+      "statement": "Lumbar spinal cord bulk ALS20/CGR12 module effect directions survive 15-gene Leave-One-Driver-Out (LODO) ablation.",
+      "verdict": "SUPPORTED",
+      "evidence": "15/15 (100.0%) prespecified LODO driver ablations preserve module effect direction."
+    },
+    {
+      "id": "H110EvC_12",
+      "statement": "Lumbar spinal cord snRNA-seq alone identifies direct motor-neuron bioenergetic functional reserve or causal germline effects.",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence": "Single-nucleus transcriptomics measures nuclear RNA abundance only, not ATP flux/electrophysiology or germline causal variants; governed by ENTER-SIS 4.4 claim ceiling."
+    }
+  ]
+}

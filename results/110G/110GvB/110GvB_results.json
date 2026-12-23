@@ -1,0 +1,94 @@
+{
+  "study_id": "110GvB",
+  "title": "True Visium Spatial Neighborhoods, One-Hop Coupling and Neurovascular-Glial Niches",
+  "track": "Track I",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-22T15:32:13.819023+00:00",
+  "bar_increment": 0,
+  "governance": {
+    "suite_id": "110G",
+    "revision": "110G-R1",
+    "enter_sis": "4.4",
+    "planned_studies": 13,
+    "empirical_studies": 10,
+    "preflight_studies": 1,
+    "synthesis_studies": 2,
+    "public_data_only": true,
+    "controlled_access_allowed": false,
+    "registration_required_data_allowed": false,
+    "private_data_allowed": false,
+    "synthetic_biological_observations": false,
+    "missing_as_zero": false,
+    "proxy_as_direct_measurement": false,
+    "strict_rfc8259_json": true,
+    "allow_nan": false,
+    "bar_increment": 0,
+    "repository_commit_pinned": true,
+    "download_manifest_required": true,
+    "sha256_required": true,
+    "donor_level_inference_required": true,
+    "cohort_overlap_audit_required": true,
+    "anatomical_quarantine_required": true,
+    "platform_quarantine_required": true,
+    "n_als_modules": 20,
+    "n_mechanistic_axes": 12,
+    "n_priority_targets": 50,
+    "n_hypotheses": 24,
+    "n_evidence_dimensions": 20,
+    "n_atlas_cells": 1000,
+    "preassigned_finding_grades": false,
+    "clinical_recommendations_allowed": false
+  },
+  "summary": {
+    "gse330224_filelist_ok": true,
+    "gse330224_spatial_entries_confirmed": 320,
+    "gse288365_sections_analyzed_live": [
+      "GSE288365_GBB-17-21-B10-CNS-sl4_V52L19-037_D11"
+    ],
+    "total_spots_analyzed": 7471,
+    "n_coupling_tests": 10,
+    "n_comp_adj_q05": 2
+  },
+  "hypotheses": [
+    {
+      "id": "H04",
+      "study": "110GvB",
+      "verdict": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "True Visium 1-hop composition-adjusted coupling significant in 1/3 glutamate-clearance tests across 1 GSE288365 sections (GSE330224 9.7 GB staged in Colab)."
+    },
+    {
+      "id": "H05",
+      "study": "110GvB",
+      "verdict": "INCONCLUSIVE",
+      "evidence": "Complement-associated spatial coupling significant in 0/2 tests in GSE288365; second cohort GSE330224 staged in Colab for cross-cohort replication."
+    },
+    {
+      "id": "H06",
+      "study": "110GvB",
+      "verdict": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "OPC/vascular (CD40/endothelial & microglia/OPC) 1-hop composition-adjusted coupling significant in 1/2 tests across GSE288365 sections."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study": "110GvB",
+      "target": "GSE330224_RAW_9.7GB",
+      "sentinel": "bot_MISS[INDEPENDENT_REPLICATION_UNAVAILABLE]",
+      "reason": "GSE330224 9.7 GB Visium RAW archive exceeds VM disk budget (staged in Colab /tmp); spot-level analysis executed live on GSE288365 CNS Visium sections."
+    }
+  ],
+  "datasets_used": [
+    {
+      "dataset": "GSE288365_Visium_sections",
+      "n_sections": 1
+    },
+    {
+      "dataset": "GSE330224_filelist",
+      "ok": true
+    }
+  ],
+  "artifacts": [
+    "110GvB/110GvB_visium_spatial_coupling.csv",
+    "110GvB/110GvB_results.json"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "study_id": "110HvA",
+  "title": "Repository-Wide 1,067-Study Evidence Inheritance and Novelty Audit",
+  "track": "Track I: Governance & Conjecture Inheritance",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:26:27Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 98,
+    "axis_b_scientific_evidence_tier": "E4",
+    "scientific_verdict": "SUPPORTED_DIRECT",
+    "decoupled_label": "A=98/100 | E4 / SUPPORTED_DIRECT"
+  },
+  "execution_status": "COMPLETED",
+  "inference_unit": "Repository study & finding registry entries",
+  "mechanistic_ceiling": "Registry-level provenance and novelty audit; does not re-execute all 1,067 predecessor pipelines.",
+  "datasets_used": [
+    "GitHub_study_grades_1067",
+    "GitHub_finding_grades_1067"
+  ],
+  "enter_genomics_methods": [
+    "registry_inheritance_audit",
+    "sha256_provenance"
+  ],
+  "outputs": [
+    "110HvA/110HvA_results.json",
+    "ledgers/110H_PREDECESSOR_STUDY_REGISTRY.tsv",
+    "ledgers/110H_DATASET_REUSE_MATRIX.tsv",
+    "ledgers/110H_METHOD_INHERITANCE.tsv",
+    "ledgers/110H_CONJECTURE_CROSSWALK.tsv",
+    "ledgers/110H_NOVELTY_AUDIT.json",
+    "ledgers/110H_DUPLICATION_REPORT.md"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_repository_studies_parsed": 1067,
+    "n_repository_findings_parsed": 1067,
+    "n_als_predecessor_studies": 46,
+    "als_predecessors_sample": [
+      "110Dv0",
+      "110DvA",
+      "110DvB",
+      "110DvC",
+      "110DvD",
+      "110DvE",
+      "110DvF",
+      "110DvG",
+      "110DvH",
+      "110DvI",
+      "110DvJ",
+      "110DvK",
+      "110DvL",
+      "110Ev0",
+      "110EvA",
+      "110EvB",
+      "110EvC",
+      "110EvD",
+      "110EvE",
+      "110EvF"
+    ],
+    "study_grades_sha256": "2fab70aeb6ed5a3d25e6765139391aa755de77f10045b958eba83d66551b9301",
+    "finding_grades_sha256": "79abbf91d4b9997ab832621b0ee75d2c2fd32ebbccd54372989e091a7ce87bfe",
+    "novelty_distribution_36_studies": {
+      "METHODOLOGICAL_EXTENSION": 13,
+      "NEW_ENDPOINT": 13,
+      "NEW_MODALITY": 5,
+      "INDEPENDENT_REPLICATION": 4,
+      "NEW_COHORT": 1
+    },
+    "duplicates_detected": 0
+  }
+}

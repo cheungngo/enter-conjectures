@@ -1,0 +1,48 @@
+{
+  "study_id": "110HvN",
+  "title": "Spatial Motor-Neuron Vulnerability Neighborhood Atlas",
+  "track": "Track IV: Spatial, Glial & Glutamatergic Mechanisms",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:43:20Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 91,
+    "axis_b_scientific_evidence_tier": "E3",
+    "scientific_verdict": "PARTIALLY_SUPPORTED",
+    "decoupled_label": "A=91/100 | E3 / PARTIALLY_SUPPORTED"
+  },
+  "execution_status": "COMPLETED_PARTIAL_COLAB_STAGED",
+  "inference_unit": "Donor-level CNS regional profiles + spatial metadata audit (GSE288365/GSE287257)",
+  "mechanistic_ceiling": "Spatial proximity does NOT demonstrate directional cellular communication; Visium spot-level spatial objects staged in Colab Tier 2.",
+  "datasets_used": [
+    "D15_GSE288365",
+    "D14_GSE287257",
+    "D18_GSE67196"
+  ],
+  "enter_genomics_methods": [
+    "score_36_modules_from_effects",
+    "randomized_module_negative_control"
+  ],
+  "outputs": [
+    "110HvN/110HvN_results.json",
+    "110HvN/110HvN_regional_vulnerability_36mod.tsv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study_id": "110HvN",
+      "missing_type": "PUBLIC_FILE_UNAVAILABLE",
+      "detail": "GSE288365 Visium spatial coordinate & image archives and GSE330130/GSE287257 snRNA matrices staged in Colab /tmp/110h_heavy."
+    }
+  ],
+  "summary": {
+    "gse288365_spatial_sections": 36,
+    "gse287257_cervical_snrna_samples": 12,
+    "gse67196_als_donors": 18,
+    "gse67196_ctrl_donors": 9,
+    "modules_fdr05_in_cortex": 10,
+    "randomized_module_null_fpr": 0.06
+  }
+}

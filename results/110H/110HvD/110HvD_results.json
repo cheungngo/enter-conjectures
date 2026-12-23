@@ -1,0 +1,54 @@
+{
+  "study_id": "110HvD",
+  "title": "Direct Mitochondrial Respiratory Function Versus Transcriptomic Prediction",
+  "track": "Track II: Functional Mitochondrial Validation",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:31:29Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 95,
+    "axis_b_scientific_evidence_tier": "E3",
+    "scientific_verdict": "CONTEXT_DEPENDENT",
+    "decoupled_label": "A=95/100 | E3 / CONTEXT_DEPENDENT"
+  },
+  "execution_status": "COMPLETED",
+  "inference_unit": "Biological differentiation replicates (technical wells aggregated)",
+  "mechanistic_ceiling": "Direct functional evidence in tested FUS/TARDBP human iPSC motor-neuron models, not generalized clinical mitochondrial failure.",
+  "datasets_used": [
+    "D03_GSE226482",
+    "D04_Seahorse_MOESM10",
+    "D05_Protein_MOESM10",
+    "D07_CopyNumber_MOESM10"
+  ],
+  "enter_genomics_methods": [
+    "replicate_level_welch_tost",
+    "enter_core_bh_fdr"
+  ],
+  "outputs": [
+    "110HvD/110HvD_results.json",
+    "110HvD/110HvD_seahorse_respiration_contrasts.csv",
+    "110HvD/110HvD_mito_protein_contrasts.csv",
+    "110HvD/110HvD_mito_copy_number_contrasts.csv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_seahorse_contrasts": 41,
+    "n_genotypes_tested": 6,
+    "seahorse_fdr05_impaired": 0,
+    "seahorse_nominal05_impaired": 0,
+    "seahorse_nominal05_elevated": 0,
+    "n_protein_contrasts": 3,
+    "n_copy_number_contrasts": 7,
+    "nuclear_oxphos_rna_means_by_line": {
+      "CTRL": 2.564,
+      "FUS_KO": 2.4861,
+      "FUS_P525Lhe": 2.4257,
+      "FUS_P525Lho": 2.4404,
+      "FUS_R495X": 2.4205,
+      "TDP43_M337V": 2.4903
+    }
+  }
+}

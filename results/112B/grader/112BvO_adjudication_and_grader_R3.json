@@ -1,0 +1,295 @@
+{
+  "study_id": "112BvO",
+  "revision": "112B-R3",
+  "hypothesis": "H40",
+  "timestamp": "2026-12-22T19:08:27Z",
+  "ledger_total_slots": 11760,
+  "coverage_counts": {
+    "MEASURED_ACTIVE": 2500,
+    "NOT_TESTED": 7532,
+    "MEASURED_INACTIVE": 1154,
+    "BELOW_DETECTION": 147,
+    "INSUFFICIENT_POWER": 427
+  },
+  "directness_counts": {
+    "GENETIC_CONTEXT": 2377,
+    "UNTESTED": 6478,
+    "EXPRESSION_PERMISSIVE": 1015,
+    "EXPOSURE_REACH": 420,
+    "DISEASE_CONTEXT": 966,
+    "BYSTANDER": 406,
+    "DIRECT_BINDING_TARGET": 38,
+    "EXPERIMENTAL_STRUCTURAL_TARGET": 4,
+    "CANDIDATE_TARGET": 56
+  },
+  "cgr_v2_six_axis_coverage": [
+    {
+      "compound": "Aspartame",
+      "cgr_role": "Initiator_LumenOnly",
+      "pk_reach": "HYDROLYZED_IN_GUT",
+      "axis1_identity_pubchem": "VERIFIED",
+      "axis2_cryo_em_3d_pocket": "9NOW(VFT_unmodeled)",
+      "axis3_tox21_coverage": "0.57% (1759 assays)",
+      "axis4_exposure_margin": 298.18,
+      "axis5_faers_drug_interaction": "NOT_IDENTIFIABLE_FROM_FAERS",
+      "axis6_hcc_dietary_causality": "NOT_IDENTIFIABLE_FROM_TCGA"
+    },
+    {
+      "compound": "Acesulfame potassium",
+      "cgr_role": "Initiator_SystemicRenal",
+      "pk_reach": "ABSORBED_RENALLY_CLEARED",
+      "axis1_identity_pubchem": "VERIFIED",
+      "axis2_cryo_em_3d_pocket": "NO_CRYOEM_COMPLEX",
+      "axis3_tox21_coverage": "1.59% (1008 assays)",
+      "axis4_exposure_margin": 3.08,
+      "axis5_faers_drug_interaction": "NOT_IDENTIFIABLE_FROM_FAERS",
+      "axis6_hcc_dietary_causality": "NOT_IDENTIFIABLE_FROM_TCGA"
+    },
+    {
+      "compound": "Sucralose",
+      "cgr_role": "Initiator_LumenRetained",
+      "pk_reach": "PREDOMINANTLY_LUMEN_RETAINED",
+      "axis1_identity_pubchem": "VERIFIED",
+      "axis2_cryo_em_3d_pocket": "9NOV+9UTC(23-atom)",
+      "axis3_tox21_coverage": "0.36% (1102 assays)",
+      "axis4_exposure_margin": 1.25,
+      "axis5_faers_drug_interaction": "NOT_IDENTIFIABLE_FROM_FAERS",
+      "axis6_hcc_dietary_causality": "NOT_IDENTIFIABLE_FROM_TCGA"
+    },
+    {
+      "compound": "Saccharin",
+      "cgr_role": "Initiator_SystemicRenal",
+      "pk_reach": "ABSORBED_RENALLY_CLEARED",
+      "axis1_identity_pubchem": "VERIFIED",
+      "axis2_cryo_em_3d_pocket": "NO_CRYOEM_COMPLEX",
+      "axis3_tox21_coverage": "8.37% (1589 assays)",
+      "axis4_exposure_margin": 0.08,
+      "axis5_faers_drug_interaction": "NOT_IDENTIFIABLE_FROM_FAERS",
+      "axis6_hcc_dietary_causality": "NOT_IDENTIFIABLE_FROM_TCGA"
+    },
+    {
+      "compound": "Rebaudioside A",
+      "cgr_role": "Initiator_ColonicMetabolized",
+      "pk_reach": "COLONIC_STEVIOL_HYDROLYSIS",
+      "axis1_identity_pubchem": "VERIFIED",
+      "axis2_cryo_em_3d_pocket": "NO_CRYOEM_COMPLEX",
+      "axis3_tox21_coverage": "0.0% (504 assays)",
+      "axis4_exposure_margin": null,
+      "axis5_faers_drug_interaction": "NOT_IDENTIFIABLE_FROM_FAERS",
+      "axis6_hcc_dietary_causality": "NOT_IDENTIFIABLE_FROM_TCGA"
+    },
+    {
+      "compound": "Sodium cyclamate",
+      "cgr_role": "Initiator_PartialMicrobial",
+      "pk_reach": "RENAL_AND_MICROBIAL_CYCLOHEXYLAMINE",
+      "axis1_identity_pubchem": "VERIFIED",
+      "axis2_cryo_em_3d_pocket": "NO_CRYOEM_COMPLEX",
+      "axis3_tox21_coverage": "1.26% (633 assays)",
+      "axis4_exposure_margin": 0.0,
+      "axis5_faers_drug_interaction": "NOT_IDENTIFIABLE_FROM_FAERS",
+      "axis6_hcc_dietary_causality": "NOT_IDENTIFIABLE_FROM_TCGA"
+    },
+    {
+      "compound": "Sucralose-6-acetate",
+      "cgr_role": "Uncharacterized_HazardCandidate",
+      "pk_reach": "COVERAGE_GAP",
+      "axis1_identity_pubchem": "VERIFIED",
+      "axis2_cryo_em_3d_pocket": "NO_CRYOEM_COMPLEX",
+      "axis3_tox21_coverage": "COVERAGE_GAP",
+      "axis4_exposure_margin": null,
+      "axis5_faers_drug_interaction": "NOT_IDENTIFIABLE_FROM_FAERS",
+      "axis6_hcc_dietary_causality": "NOT_IDENTIFIABLE_FROM_TCGA"
+    }
+  ],
+  "paradox_atlas": [
+    {
+      "id": "PRX-01",
+      "title": "Sweet-receptor binding vs null glycemic GWAS",
+      "resolution": "TAS1R2/3 bind sucralose (9NOV/9UTC 23-atom) yet M01 glycemic score=0.051 vs M02=0.229 & M05=0.699; chemosensation is decoupled from systemic glucose-transport genetics."
+    },
+    {
+      "id": "PRX-02",
+      "title": "SGLT2i DKA (ROR 43-128x) vs NNS non-inhibition",
+      "resolution": "9-structure cryo-EM proves TAS1R polar VFT pocket (0.560) diverges from SGLT hydrophobic tunnel (0.479, p=0.0249); 0 ChEMBL SGLT assays for primary NNS."
+    },
+    {
+      "id": "PRX-03",
+      "title": "Bulk gut TAS1R2 dilution vs EEC SGLT1 dominance",
+      "resolution": "In human enteroendocrine cells (112BvF), SLC5A1=54.2 nCPM vs TAS1R2=0.0 and TAS1R3=0.0 nCPM."
+    },
+    {
+      "id": "PRX-04",
+      "title": "Renal Ace-K excretion vs OAT1/3 transport causality",
+      "resolution": "Proximal tubule transporters are 227.3x enriched (p=0.0005), but genetic renal association at SLC22A6/8 does not establish direct NNS substrate kinetics."
+    },
+    {
+      "id": "PRX-05",
+      "title": "Aspartame oral sweetness vs zero systemic intact pancreas reach",
+      "resolution": "Intestinal hydrolysis prevents intact aspartame from reaching pancreatic islets or liver (PK Reach Firewall)."
+    },
+    {
+      "id": "PRX-06",
+      "title": "Sucralose alone vs sucralose + carbohydrate metabolic response",
+      "resolution": "112A TOST proves NNS-alone glycemic equivalence to water, while Dalenberg 2020 & Veldhuizen 2017 isolate carb-context uncoupling."
+    },
+    {
+      "id": "PRX-07",
+      "title": "GSE50244 n=9 R2 bug vs n=77 R3 CR2 reality",
+      "resolution": "Fixing donor-ID matching in R3 restored all 77 complete donors (47M/30F) with Age+BMI CR2 OLS: 9 nominal HbA1c genes, 5 nominal Sex*HbA1c genes, 0 FDR<0.05."
+    },
+    {
+      "id": "PRX-08",
+      "title": "Carnivore TAS1R2 loss vs SLC5A2 conservation",
+      "resolution": "Ensembl Compara confirms TAS1R2 in only 3/8 obligate carnivores vs SLC5A2 in 7/8 (OR=11.67), proving dietary dispensability of sweet sensing vs essential renal glucose reabsorption."
+    },
+    {
+      "id": "PRX-09",
+      "title": "HCC hepatic pathway disruption vs IARC 2B dietary causality",
+      "resolution": "GSE76427 (52 matched pairs) proves 6 hepatic modules shift beyond hepatocyte dedifferentiation (FDR<0.05), yet dietary aspartame causality remains strictly NOT_IDENTIFIABLE_FROM_TCGA."
+    },
+    {
+      "id": "PRX-10",
+      "title": "Sucralose-6-acetate zero assays vs true inactivity",
+      "resolution": "CID 10094747 has 0 deposited PubChem BioAssays and is sealed as NOT_TESTED_COVERAGE_GAP (never imputed as zero!), contrasting with 57.77x toxicant-vs-NNS OR."
+    }
+  ],
+  "study_grades_17": [
+    {
+      "study": "112Bv0",
+      "hypothesis": "Governance",
+      "verdict": "PASSED",
+      "rigor": "M",
+      "evidence": "NA",
+      "metric": "7/7 compounds, 60/60 Ensembl GRCh38, 22/22 public assets, 56 enter-conjectures suites audited"
+    },
+    {
+      "study": "112BvA",
+      "hypothesis": "H25",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A+",
+      "evidence": "E3",
+      "metric": "M02=0.229 vs M01=0.051 (p=0.09993); M05=0.6994 (p=0.0125); live GTEx v8 enter_coloc+enter_mr=10/11"
+    },
+    {
+      "study": "112BvB",
+      "hypothesis": "H26",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A",
+      "evidence": "E2",
+      "metric": "Renal=0.176 vs Sweet=0.0087, UMOD=0.7603, enter_cell 1Mb LOLO"
+    },
+    {
+      "study": "112BvC",
+      "hypothesis": "H27",
+      "verdict": "REFUTED",
+      "rigor": "A+",
+      "evidence": "E3",
+      "metric": "TAS1R lipid GWAS hits=0, M01 OT lipid=0.0, enter_coloc Cochran Q"
+    },
+    {
+      "study": "112BvD",
+      "hypothesis": "H28",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A",
+      "evidence": "E3",
+      "metric": "Transport=0.2592 vs Sweet=0.0597; 10,000 perms; CGR-v2 54-tissue cov=PUBLIC_VERIFIED"
+    },
+    {
+      "study": "112BvE",
+      "hypothesis": "H29",
+      "verdict": "SUPPORTED",
+      "rigor": "A+",
+      "evidence": "E3",
+      "metric": "PT renal=163.69 vs sweet=0.72 nCPM (227.3x, p=0.0004995)"
+    },
+    {
+      "study": "112BvF",
+      "hypothesis": "H30",
+      "verdict": "SUPPORTED",
+      "rigor": "A",
+      "evidence": "E3",
+      "metric": "EEC SLC5A1=54.2 vs TAS1R2=0.0, TAS1R3=0.0 nCPM"
+    },
+    {
+      "study": "112BvG",
+      "hypothesis": "H31/H32",
+      "verdict": "SUPPORTED_WITH_LIMITS/SUPPORTED_WITH_LIMITS",
+      "rigor": "B",
+      "evidence": "E4",
+      "metric": "Mendeley Veldhuizen 2017 & Dalenberg 2020 manifests + NeuroVault 2570/2588 + CT.gov=233 trials"
+    },
+    {
+      "study": "112BvH",
+      "hypothesis": "H33",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "rigor": "A",
+      "evidence": "E3",
+      "metric": "GSE50244 FULL n=77 (47M/30F) enter_cell CR2 Age+BMI OLS: HbA1c nom=9, Sex*HbA1c nom=5, FDR=0"
+    },
+    {
+      "study": "112BvI",
+      "hypothesis": "H34",
+      "verdict": "SUPPORTED",
+      "rigor": "A+",
+      "evidence": "E4",
+      "metric": "9 cryo-EM structures (9NOV/9UTC 23-atom RRJ+RRY): TAS1R polar=0.56 vs SGLT=0.479 (p=0.02487)"
+    },
+    {
+      "study": "112BvJ",
+      "hypothesis": "H35",
+      "verdict": "SUPPORTED",
+      "rigor": "A",
+      "evidence": "E3",
+      "metric": "Obligate carnivores: TAS1R2=3/8 vs SLC5A2=7/8 (OR=11.667)"
+    },
+    {
+      "study": "112BvK",
+      "hypothesis": "H36",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A",
+      "evidence": "E2",
+      "metric": "60-gene gnomAD constraint + 5 key variants (TAS1R2/3 benign vs SLC5A2 renal glucosuria)"
+    },
+    {
+      "study": "112BvL",
+      "hypothesis": "H37",
+      "verdict": "SUPPORTED",
+      "rigor": "A+",
+      "evidence": "E4",
+      "metric": "PosCtrl vs Primary NNS active OR=57.771 (p=1.16e-305); Sucralose-6-acetate=0 (COVERAGE_GAP)"
+    },
+    {
+      "study": "112BvM",
+      "hypothesis": "H38",
+      "verdict": "SUPPORTED",
+      "rigor": "A+",
+      "evidence": "E4",
+      "metric": "GSE76427 N=167 (52 pairs) enter_cell paired contrast + diff-adj OLS: 6 modules FDR<0.05; causal exposure NOT_IDENTIFIABLE"
+    },
+    {
+      "study": "112BvN",
+      "hypothesis": "H39",
+      "verdict": "REFUTED",
+      "rigor": "A+",
+      "evidence": "E3",
+      "metric": "FAERS SGLT2i DKA ROR 43-128x vs Levothyroxine neg-ctrl 1.53x; CAERS N=153,305; explicit co-reports=5 -> NOT_IDENTIFIABLE"
+    },
+    {
+      "study": "112BvO",
+      "hypothesis": "H40",
+      "verdict": "SUPPORTED",
+      "rigor": "A+",
+      "evidence": "E4",
+      "metric": "NNSLedger v3.0 (11,760 slots, CGR-v2 roles/firewalls, 10 paradoxes); core conclusions invariant under sensitivity/driver removal"
+    },
+    {
+      "study": "112BvP",
+      "hypothesis": "Release",
+      "verdict": "SEALED",
+      "rigor": "A+",
+      "evidence": "NA",
+      "metric": "Dual-mode pytest PASS + ENTER-SHA256-MANIFEST/2.0 cryptographic seal + 12 300-DPI PNG/SVG figures"
+    }
+  ],
+  "verdict_H40": "SUPPORTED"
+}

@@ -1,0 +1,726 @@
+{
+  "schema": "ENTER-SHA256-MANIFEST/2.0",
+  "suite_id": "110F",
+  "suite_revision": "110F-R1",
+  "enter_sis": "4.4",
+  "n_files": 119,
+  "generated_utc": "2026-12-22T16:18:26Z",
+  "files": {
+    "configs/110F/ALS20_frozen.json": "7149733f320716aea9ae451eb3f4dc8c58965c4c7e2f2f0f981c621fd4d5e88e",
+    "configs/110F/ANALYSIS_PLAN.json": "52b6c03f550de2ef42a4cf3b1d11f6fa18fbec6c7dae238f17c4777dcdf36885",
+    "configs/110F/CGR_EXACT_status.json": "d0eb4d3c2d02353b5cd22d338edbdd096400a020734fbec95b2cd4cd2315a6aa",
+    "configs/110F/CGR_PUBLIC24_frozen.json": "5cc7bb584f4a45ed38fe9e1062f9b066d5ee9c84f830e47d8a0007c25545a989",
+    "configs/110F/DATASET_REGISTRY.tsv": "bd98a8d6029573006cfd0df14d927e1cecb07e8147c5d4186218131a68d55dbc",
+    "configs/110F/HYPOTHESES_60.json": "23e1bcb75607e9a8e0b103a26ba538e65a00ca3d56ff3ff96f09898d34baecd5",
+    "configs/110F/MODULE_COVERAGE_RULES.json": "c57e9d8858f6d0b69187c2ec5c4594b9fed6615a94a7ff89978dbb5175a29b9e",
+    "configs/110F/MODULE_OVERLAP.tsv": "99d59201e04f9e21e025c7afef58816e6ead6f825af0358ab1ec25725c70b06a",
+    "configs/110F/MODULE_SOURCE_MAP.tsv": "9fa5cca9144a3eaee499906ccdc6a436b19d1086375e12b7e4d2894b3677c65b",
+    "configs/110F/NEGATIVE_CONTROL_PLAN.json": "5548b4aeb62a134fdd7f6e37680450aa370d1f09d05d5f4f24bd88d50c1543cf",
+    "configs/110F/PRIORITY_TARGETS.json": "15622e614f862783b4026e262100f54094def34f3fd957dc4664d64260b3e246",
+    "results/110F/110F_DEPENDENCY_GRAPH.graphml": "3d1882ec57f4dddff70ca1c6089d533ede7545a1ff5b4fe858d1a5caeb6f52b3",
+    "results/110F/110F_EVIDENCE_ATLAS.json": "f6f3cb5ad8c378c291fe80021df2c03eab769ee956fb0c1d19412dde9719fd16",
+    "results/110F/110Fv0/110Fv0_summary.json": "4a00c499e24b581153e3229d7d5f75390b3118a9e182ce895921eea7fc416684",
+    "results/110F/110Fv0/COHORT_OVERLAP.graphml": "3d1882ec57f4dddff70ca1c6089d533ede7545a1ff5b4fe858d1a5caeb6f52b3",
+    "results/110F/110Fv0/FROZEN_MODULE_REGISTRY.json": "eb9fbb569e0d56ed6a19a1d50fb73ed238cb7b24fd8dd0b8339e3ffbc8e40b55",
+    "results/110F/110Fv0/PREDECESSOR_REGRESSION.json": "ea24d1f4a875f5f9b42336328182a9eafc6ad8be4cb1baf73c246583b42e0c91",
+    "results/110F/110Fv0/REPOSITORY_STUDY_INVENTORY.tsv": "83a1f92f0d74c7fd00bd012da1061d50706607ffb2799076de7e63b787053af0",
+    "results/110F/110FvA/110FvA_summary.json": "b2cf256a97ec135e5b644afe3c416ca1bf42fe0ee845320314933b31c431a9b7",
+    "results/110F/110FvA/GSE153960_spinal_vs_cortex_interaction.tsv": "ef2aa1fce0b824e9750e6663e9080efeff6e0253103d14b704ba1f5aa0179726",
+    "results/110F/110FvA/GSE153960_target_gene_regional.tsv": "697d88e2459f8730129515935e4455099693aedb8b26dd5d28b20697170dca96",
+    "results/110F/110FvA/multi_region_module_effects.tsv": "9e43856175530086fddeb67be896d435dd9b289092d7594fb2005c7706849312",
+    "results/110F/110FvAA/110FvAA_summary.json": "607b6c606d0de425113631c8612df30491e08e34400a70cf8857de05bc300943",
+    "results/110F/110FvAA/priority_target_pharmacology_registry.tsv": "27c8cc9287bf2dfd1a2194728b57cad37d55cfe89cff8473fa25871d5655ef41",
+    "results/110F/110FvAB/110FvAB_summary.json": "f55c7e41f69ab0c8af9d07f3352415bf40641c6c7afb83f0e8d037112afb7b31",
+    "results/110F/110FvAB/sigcom_lincs_reversers.tsv": "c343f660c9e87adfc00f7f22eda92cf89c0ca3c34589634de341479c1683c25d",
+    "results/110F/110FvAC/110FvAC_summary.json": "70a41efe6dcb7d065959422bb82691fd8c7cab42be8025af46f5f6530fe6d51d",
+    "results/110F/110FvAC/clinicaltrials_als_endpoint_audit.tsv": "685a2a4a98df67fc573c24f04ab41b7389932b702b361868b084e91e7663ae0e",
+    "results/110F/110FvAD/110FvAD_summary.json": "c9044d9ec5572198f5cbf4eee0860ef5c8bdb0de74dd993e6564b17ad8254f80",
+    "results/110F/110FvAD/faers_true_ps_disproportionality.tsv": "e8624a91b04847b7cae52b1f3d542c06fa143f48c85fafede71d8191e83270fc",
+    "results/110F/110FvAE/110FvAE_summary.json": "456b2c32c32939acc4eba17a0984e35f958429e94365e56bed10900117544544",
+    "results/110F/110FvAE/FALSIFICATION_LEDGER_110F.json": "f9c515c3cccf4dae4cc328a32e22376839c9b4d05c156be19fac9b2655326cfa",
+    "results/110F/110FvAF/110F_EVIDENCE_ATLAS.json": "f6f3cb5ad8c378c291fe80021df2c03eab769ee956fb0c1d19412dde9719fd16",
+    "results/110F/110FvAF/110FvAF_summary.json": "74e77bb7f3546e5a163906a146a65b7a42b06787898b4d6a392a210754b6334e",
+    "results/110F/110FvB/110FvB_summary.json": "366c3dc78c57d6a256b05d67731e2202bbd77e8b1ffd7db91ed5b305e7838c80",
+    "results/110F/110FvB/composition_attenuation_classification.tsv": "6a60e7133e75bb8e0121c1ab7fd23644835c5722c3866f00a330390c35c45a24",
+    "results/110F/110FvC/110FvC_summary.json": "629c441a121fdd500092b2c205ac1cc713ce1d3fcc8543b4c19f054af45344f1",
+    "results/110F/110FvC/GSE330130_cell_proportions.tsv": "8ad1ab5b2627c7fa16561ebdb59894a04b6e53ecd2162f79ae218a77521d1b75",
+    "results/110F/110FvC/GSE330130_pseudobulk_module_effects.tsv": "aaa4d4934ae2dea3bfb8bc7085a5284727080ae7f4cd0abd21fc185fade681d1",
+    "results/110F/110FvC/GSE330130_pseudobulk_target_genes.tsv": "3b1198c05ffc62e1fe5ffe74d314bf758b5c6de01634466490043e4a14abc685",
+    "results/110F/110FvD/110FvD_summary.json": "0087265b108d9bb2cdf2860a9e0b25d56174553e0fdb9593f55fdae6e61573ea",
+    "results/110F/110FvD/GSE288365_donor_aggregated_spatial.tsv": "49571b92dd7a29b6f9fda9cc4b8527073f05cb5ba6077cee72e209375563ef00",
+    "results/110F/110FvD/GSE288365_spatial_coupling.tsv": "a7e94507ea0378d3e803028b37bd963dd209646b4ad632bb7f35d6feafc97bb4",
+    "results/110F/110FvE/110FvE_summary.json": "8d160399006024502262f8e98612f9aa860e4a8da33fbd50b192c89ed8dbc3d4",
+    "results/110F/110FvE/regional_vulnerability_vs_gtex.tsv": "826b5e95849a35bd41231ef9a8856701875e4530338c84c9c0dd69ab2c130511",
+    "results/110F/110FvF/110FvF_summary.json": "94c87a7bb9d4a3f7a8ad1adc7d11c687f86898e026af164674b3c1d6cb4ab89a",
+    "results/110F/110FvF/GSE143743_c9_expansion_vs_ko.tsv": "9eb65f6da6a511d2ee0d135a7bb0588a53e6e088a96cff2ce0c2131c5f9e9c01",
+    "results/110F/110FvF/GSE143743_target_genes.tsv": "c6f98106a5b0261c2fcf34fbac9c0e2dfc316d583ade2fa45cb45e6edceddda8",
+    "results/110F/110FvG/110FvG_summary.json": "3526f396898aed16bc01c6987bf23d812e07d5db18ca6eb25b538c4e75984df9",
+    "results/110F/110FvG/cross_genotype_meta_analysis.tsv": "2d4ead18d60206ce88d7e04fabc39f2f77609ea69c4938794f77277522e0c922",
+    "results/110F/110FvH/110FvH_summary.json": "7e6eeb109bd1f942f2dae0ee7e712b78724afb3e00e16d503d85d1e2a0e77911",
+    "results/110F/110FvH/ipsc_maturation_confounding.tsv": "a93a56f72665db90461fba227d9e255987debb85625465a919ab914c1a738836",
+    "results/110F/110FvI/110FvI_summary.json": "b96c6e55364a5020f5a374f875f292c4c4290826ef5cca7db12e1b6897b82b20",
+    "results/110F/110FvJ/110FvJ_summary.json": "4b47b8e7695b9528e971f984a0b56e59327cb48dd41b49a9a8cff1fb9c31a771",
+    "results/110F/110FvJ/tdp43_module_replication.tsv": "c6c1f66d3a765c5cee0edb6b8791899ea12335603c4a68ed0eeff75a68169a4d",
+    "results/110F/110FvJ/tdp43_target_gene_replication.tsv": "392f71900f5a47c0ca32299b67ba78f5bf1425b4bc8e0a5555cd88b9f7d3168a",
+    "results/110F/110FvK/110FvK_summary.json": "c93af2c9e7ad549903c01f14a231067647d2caf7f33809a331791bb0c3c2f708",
+    "results/110F/110FvK/splicing_exon_enrichment.tsv": "5a094dbc34a32bc2c457364d4da963dfa8a497042d2854bfb1704218cd00a22d",
+    "results/110F/110FvK/target_splicing_hits.tsv": "2d43bda007d17a69624e217629894d4f21aa2ef6d1d3acfabc206ea42c3b5336",
+    "results/110F/110FvL/110FvL_summary.json": "d1fd86c8f1a74ff5536965c68251a58e9f56e3243c0af7ff36e0d2005f2336a6",
+    "results/110F/110FvL/GSE315972_isoseq_dtu.tsv": "041ab99cdadb099657d92df1d2f45bf7405a31e827d92bd493d34716d2c3bde4",
+    "results/110F/110FvM/110FvM_summary.json": "7398b6436704747fbcef63b317c8ba08888406a4b70d9a0122dbeb7447b3d7c7",
+    "results/110F/110FvN/110FvN_summary.json": "3f38d7f4e8a60bfd375ea99276baacc20b0b0d2b4e6eeaf649322fb128223062",
+    "results/110F/110FvN/CNS_ge_eQTL_atlas.tsv": "424b7e75aa7aa3164a7c83a25dfa5aa436b51d321ca62c890f4f75f00c1e46a5",
+    "results/110F/110FvO/110FvO_summary.json": "696a0c5d3e8c87329710227d6853710934327ab695f797d880481dd0baa0e7a4",
+    "results/110F/110FvO/CNS_splicing_exon_txrev_expansion.tsv": "43f5b572277320b7bf3e3c13d4ad409da967286d793849a421448c081f56b4bf",
+    "results/110F/110FvP/110FvP_summary.json": "e4779fd0cae6a905ec3ee0aa7dd003917854bbbe218ad865a6115d2fd3cd1d40",
+    "results/110F/110FvP/ALS_GWAS_QTL_colocalization.tsv": "745c756ccf07d99d2cf8cdff1ee25032a5a2eabbe5d540d8dcb1b8414411b8aa",
+    "results/110F/110FvQ/110FvQ_summary.json": "0cea1eddead5e516f896c1a34e43832dd869033ac5dce6b6d231590a97236818",
+    "results/110F/110FvQ/CNS_vs_Blood_matched_variant_discordance.tsv": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "results/110F/110FvR/110FvR_summary.json": "cf228cb1ea890f284e7522f746ab85a40d22b509e4aa9cbf3f32cde40f560f3f",
+    "results/110F/110FvS/110FvS_summary.json": "f82a325fb1c1ee3943c2e48548d10fbdd5d889689b44c0a38b291870182cc373",
+    "results/110F/110FvS/blood_cross_platform_meta.tsv": "f1627c290343f2f70f02f542fc5219d9fb78b80d41766d689822f3f16930d53a",
+    "results/110F/110FvS/blood_target_meta.tsv": "3d718e73d9827750a6cc3d728eefe506ad8f2a2d4fcd64ccb094ab2a9356a67f",
+    "results/110F/110FvT/110FvT_summary.json": "f7f7a3bddb6d2cccbe3e89fb62029d168640637a8459992fc7b5baf779dbdd75",
+    "results/110F/110FvT/GSE239901_cpg_context_summary.tsv": "958c53e73cd92da34765ab3d763984fdabeca83a7c9bf1b27317595776806e96",
+    "results/110F/110FvT/GSE239901_target_cpg_ewas.tsv": "9196dcf9cd0f9041e2a5c2d757ddabae2a01cdfd69a78ae9441a5900217bc6ea",
+    "results/110F/110FvU/110FvU_summary.json": "3d2d86017d0ccd0e8a4c9598bb4c5dd29167f135f79879fb7a302f41ffeff6c5",
+    "results/110F/110FvU/blood_mrna_dnam_triangulation.tsv": "9b4cd78e878cebedd6dbca0f6374ad358e0baf9e2541202dae33a751f19baf35",
+    "results/110F/110FvV/110FvV_summary.json": "9b3844a81a21fb867a3e83117e8a2b5ab174c4abfbbd305797549dd7e471a898",
+    "results/110F/110FvV/muscle_als_vs_ageing_vs_lsc.tsv": "476d152a6d0f5a04fd7665e878e91c6dcdb3b7a0f3a47ab898d8b4781aa728e5",
+    "results/110F/110FvV/muscle_target_genes.tsv": "1eff05ddb808a9c0039dc44de0f178aad781a513dcfbb8b3f95320a69ca9e7c3",
+    "results/110F/110FvW/110FvW_summary.json": "a38aab30e31b658b712eac5583fe8d31f9f554b5ee63b92b4bc3053d1544afef",
+    "results/110F/110FvW/nad_oxphos_specificity_triangulation.tsv": "a0c848cbdd9ece0b16731f9fb51bce8a7b7e2242d1fcbf48e5670823ff925e14",
+    "results/110F/110FvX/110FvX_summary.json": "92557ae99e48bdbb2d307c305ce4e19ca5157b19d29899fdb1099906dc77e609",
+    "results/110F/110FvY/110FvY_summary.json": "192fca2ca6890fa6024d47c87be40c9762c8adf736e19e355369831c09eaeadb",
+    "results/110F/110FvY/donor_differential_variance.tsv": "1309be00dd94851ca97b03219da5aaa2d5155c5a478d873f672e43d6a393ea2d",
+    "results/110F/110FvZ/110FvZ_summary.json": "b1aa6e76a9490bc1090c91e034873c13b7bfb035d05939f08d5b66125b704746",
+    "results/110F/110FvZ/robustness_and_matched_null_audit.tsv": "a70f12d4fbb1d84b79c9fc470c5118485383bb98c0ebbc0d5a9ff2fb7a901d21",
+    "results/110F/CLAIM_REGRESSION_075_MND.tsv": "e4994662a1c02cfeb668ac84bebb344ab9c77085e5e12de7177162ec838ddc25",
+    "results/110F/CLAIM_REGRESSION_110E.tsv": "b9289bd4ffa32726a8547a9e8ad9a30b324b00bac4c0af80827d032b9525ea2b",
+    "results/110F/FALSIFICATION_LEDGER_110F.json": "f9c515c3cccf4dae4cc328a32e22376839c9b4d05c156be19fac9b2655326cfa",
+    "results/110F/PARADOX_LEDGER_110F.tsv": "899ef563303a946b65b9003d8b397db1aef0e869d76f8f2d0b9a531ce37a963f",
+    "results/110F/PUBLIC_DATA_MANIFEST_110F.json": "f83c26b066053e0b1f1acbb5a487f47a998732e9ac806847faa5042cd085e9f3",
+    "results/110F/Programme_110F_Master_Summary.md": "43e479efb3d596e061b051dece8f64e7d3e19cfda7791df1fb1955196b676046",
+    "results/110F/figures/Fig01_suite_110F_architecture.png": "4793fd254539fe1805ebaa58856927e8a4748c27de7f0f9a5ba49960ec6062c9",
+    "results/110F/figures/Fig02_cohort_overlap_graph.png": "0bed8f6728fbcaa48ad73e92125ac34bfbe85a23591b8c7811f0901497f07d32",
+    "results/110F/figures/Fig03_module_overlap_jaccard.png": "451fa85f82a9cbc66e500da2ff92840ad9c4815a97e8a0c9cc5c9aaa6a3201ad",
+    "results/110F/figures/Fig04_multiregion_cns_heatmap.png": "5eb698e94f3c5b7d1366e430e2988dee6068208ce49eeae3130cbb40797435ed",
+    "results/110F/figures/Fig05_composition_attenuation.png": "64482fe7222dd1bdf3f0db5c85b132e326e8f44b88471da2b0522a4cf4d65750",
+    "results/110F/figures/Fig06_lsc_snrna_cell_atlas.png": "9762edc471a6173d276c809e8ddad14d81f1a0b7f8ce7600cda1204c14067d4e",
+    "results/110F/figures/Fig07_spatial_astrocyte_neuron.png": "552a180d30d30308186f76991857b4e681c08a4d5da559bf4ca45e0f065d44be",
+    "results/110F/figures/Fig08_cervical_vs_lumbar_heterogeneity.png": "9a1be2e0d1a0f27dee155d05ecceea18542490d31f3a1afbd1b6ce6bdbd1829e",
+    "results/110F/figures/Fig09_c9_expansion_vs_ko.png": "97803b47b600fe852fbf43664a4f7ac2759812e57b04b4f69f70fd708122473b",
+    "results/110F/figures/Fig10_cross_genotype_convergence.png": "6d3ad62f9a29077b6914a63feed72c2e351e679feece75e2c163e5e0f5b012a0",
+    "results/110F/figures/Fig11_ipsc_maturation_sensitivity.png": "5b1fab76ec55f520a015b02e83701eecbd9c757ddd1a88c9c3d31ca47d305371",
+    "results/110F/figures/Fig12_tdp43_stmn2_replication.png": "94bb8ee19cf82c455b90403823a9c7c570c02e604cb40fe24142bdb5c72755c2",
+    "results/110F/figures/Fig13_differential_splicing_junctions.png": "7bdb6447fed12ef4268557f7c4db47357519ecb26644e12e51870a6dc8341182",
+    "results/110F/figures/Fig14_longread_isoseq_dtu.png": "be8fef91c1d55bb358b6247bc07fd4c3a7a5c288700fce1381eeffa568213857",
+    "results/110F/figures/Fig15_cns_eqtl_sqtl_expansion.png": "8adfb8f23097d71adc548a5a0e5188865898c6e5579405a387c2fbe4646e027b",
+    "results/110F/figures/Fig16_als_gwas_qtl_colocalization.png": "e2e8b094bc6a708785e7cd91e15ee064c9740651051a104c211f8c09d8de4a5e",
+    "results/110F/figures/Fig17_blood_meta_analysis.png": "5b06e2a8e1a48bc96c83977632d67c9a1ba2ecf5b58afc92ee3526463e6d8055",
+    "results/110F/figures/Fig18_dnam_composition_diagnostics.png": "56b6e3065423ab312f17eccf39a1bded433b0ef9d128fa82ac8e1c568e7400fb",
+    "results/110F/figures/Fig19_nad_vs_oxphos_specificity.png": "ef4475ab06d7904c240946056520a92a1b7994a722f75d62f2d3062c018e2a3f",
+    "results/110F/figures/Fig20_proteomics_audit_and_diff_variance.png": "b6cff8fad06fa504ce0aafba6f5a9729542a0b2dd6ac0d8be3f2a8b0f146bcee",
+    "results/110F/figures/Fig21_lodo_and_matched_nulls.png": "417f32f52ce23801728895e366f1cc3c6ef983ff66286fbece407771666641b0",
+    "results/110F/figures/Fig22_lincs_context_guard.png": "ad18b369d65d138b0d85bf0549488505ab4cf720ce893231553e246a9e52d842",
+    "results/110F/figures/Fig23_pharmacovigilance_and_clinical_endpoints.png": "2f6c277c62c17a0db80f78c7576fa2397f9c174bee589d0093aceb2124c66df0",
+    "results/110F/figures/Fig24_integrated_atlas_and_60hyp_ledger.png": "fbccc62b12c3df074e70164e3e8835cb81ea0d87902ed27af61d253c13718ccf"
+  },
+  "entries": [
+    {
+      "path": "configs/110F/ALS20_frozen.json",
+      "bytes": 7332,
+      "sha256": "7149733f320716aea9ae451eb3f4dc8c58965c4c7e2f2f0f981c621fd4d5e88e"
+    },
+    {
+      "path": "configs/110F/ANALYSIS_PLAN.json",
+      "bytes": 452,
+      "sha256": "52b6c03f550de2ef42a4cf3b1d11f6fa18fbec6c7dae238f17c4777dcdf36885"
+    },
+    {
+      "path": "configs/110F/CGR_EXACT_status.json",
+      "bytes": 413,
+      "sha256": "d0eb4d3c2d02353b5cd22d338edbdd096400a020734fbec95b2cd4cd2315a6aa"
+    },
+    {
+      "path": "configs/110F/CGR_PUBLIC24_frozen.json",
+      "bytes": 20443,
+      "sha256": "5cc7bb584f4a45ed38fe9e1062f9b066d5ee9c84f830e47d8a0007c25545a989"
+    },
+    {
+      "path": "configs/110F/DATASET_REGISTRY.tsv",
+      "bytes": 1338,
+      "sha256": "bd98a8d6029573006cfd0df14d927e1cecb07e8147c5d4186218131a68d55dbc"
+    },
+    {
+      "path": "configs/110F/HYPOTHESES_60.json",
+      "bytes": 18835,
+      "sha256": "23e1bcb75607e9a8e0b103a26ba538e65a00ca3d56ff3ff96f09898d34baecd5"
+    },
+    {
+      "path": "configs/110F/MODULE_COVERAGE_RULES.json",
+      "bytes": 161,
+      "sha256": "c57e9d8858f6d0b69187c2ec5c4594b9fed6615a94a7ff89978dbb5175a29b9e"
+    },
+    {
+      "path": "configs/110F/MODULE_OVERLAP.tsv",
+      "bytes": 47855,
+      "sha256": "99d59201e04f9e21e025c7afef58816e6ead6f825af0358ab1ec25725c70b06a"
+    },
+    {
+      "path": "configs/110F/MODULE_SOURCE_MAP.tsv",
+      "bytes": 4179,
+      "sha256": "9fa5cca9144a3eaee499906ccdc6a436b19d1086375e12b7e4d2894b3677c65b"
+    },
+    {
+      "path": "configs/110F/NEGATIVE_CONTROL_PLAN.json",
+      "bytes": 143,
+      "sha256": "5548b4aeb62a134fdd7f6e37680450aa370d1f09d05d5f4f24bd88d50c1543cf"
+    },
+    {
+      "path": "configs/110F/PRIORITY_TARGETS.json",
+      "bytes": 16884,
+      "sha256": "15622e614f862783b4026e262100f54094def34f3fd957dc4664d64260b3e246"
+    },
+    {
+      "path": "results/110F/110F_DEPENDENCY_GRAPH.graphml",
+      "bytes": 5352,
+      "sha256": "3d1882ec57f4dddff70ca1c6089d533ede7545a1ff5b4fe858d1a5caeb6f52b3"
+    },
+    {
+      "path": "results/110F/110F_EVIDENCE_ATLAS.json",
+      "bytes": 302280,
+      "sha256": "f6f3cb5ad8c378c291fe80021df2c03eab769ee956fb0c1d19412dde9719fd16"
+    },
+    {
+      "path": "results/110F/110Fv0/110Fv0_summary.json",
+      "bytes": 3124,
+      "sha256": "4a00c499e24b581153e3229d7d5f75390b3118a9e182ce895921eea7fc416684"
+    },
+    {
+      "path": "results/110F/110Fv0/COHORT_OVERLAP.graphml",
+      "bytes": 5352,
+      "sha256": "3d1882ec57f4dddff70ca1c6089d533ede7545a1ff5b4fe858d1a5caeb6f52b3"
+    },
+    {
+      "path": "results/110F/110Fv0/FROZEN_MODULE_REGISTRY.json",
+      "bytes": 31198,
+      "sha256": "eb9fbb569e0d56ed6a19a1d50fb73ed238cb7b24fd8dd0b8339e3ffbc8e40b55"
+    },
+    {
+      "path": "results/110F/110Fv0/PREDECESSOR_REGRESSION.json",
+      "bytes": 381,
+      "sha256": "ea24d1f4a875f5f9b42336328182a9eafc6ad8be4cb1baf73c246583b42e0c91"
+    },
+    {
+      "path": "results/110F/110Fv0/REPOSITORY_STUDY_INVENTORY.tsv",
+      "bytes": 284,
+      "sha256": "83a1f92f0d74c7fd00bd012da1061d50706607ffb2799076de7e63b787053af0"
+    },
+    {
+      "path": "results/110F/110FvA/110FvA_summary.json",
+      "bytes": 2635,
+      "sha256": "b2cf256a97ec135e5b644afe3c416ca1bf42fe0ee845320314933b31c431a9b7"
+    },
+    {
+      "path": "results/110F/110FvA/GSE153960_spinal_vs_cortex_interaction.tsv",
+      "bytes": 6484,
+      "sha256": "ef2aa1fce0b824e9750e6663e9080efeff6e0253103d14b704ba1f5aa0179726"
+    },
+    {
+      "path": "results/110F/110FvA/GSE153960_target_gene_regional.tsv",
+      "bytes": 34021,
+      "sha256": "697d88e2459f8730129515935e4455099693aedb8b26dd5d28b20697170dca96"
+    },
+    {
+      "path": "results/110F/110FvA/multi_region_module_effects.tsv",
+      "bytes": 52542,
+      "sha256": "9e43856175530086fddeb67be896d435dd9b289092d7594fb2005c7706849312"
+    },
+    {
+      "path": "results/110F/110FvAA/110FvAA_summary.json",
+      "bytes": 685,
+      "sha256": "607b6c606d0de425113631c8612df30491e08e34400a70cf8857de05bc300943"
+    },
+    {
+      "path": "results/110F/110FvAA/priority_target_pharmacology_registry.tsv",
+      "bytes": 5074,
+      "sha256": "27c8cc9287bf2dfd1a2194728b57cad37d55cfe89cff8473fa25871d5655ef41"
+    },
+    {
+      "path": "results/110F/110FvAB/110FvAB_summary.json",
+      "bytes": 3272,
+      "sha256": "f55c7e41f69ab0c8af9d07f3352415bf40641c6c7afb83f0e8d037112afb7b31"
+    },
+    {
+      "path": "results/110F/110FvAB/sigcom_lincs_reversers.tsv",
+      "bytes": 4053,
+      "sha256": "c343f660c9e87adfc00f7f22eda92cf89c0ca3c34589634de341479c1683c25d"
+    },
+    {
+      "path": "results/110F/110FvAC/110FvAC_summary.json",
+      "bytes": 1206,
+      "sha256": "70a41efe6dcb7d065959422bb82691fd8c7cab42be8025af46f5f6530fe6d51d"
+    },
+    {
+      "path": "results/110F/110FvAC/clinicaltrials_als_endpoint_audit.tsv",
+      "bytes": 173130,
+      "sha256": "685a2a4a98df67fc573c24f04ab41b7389932b702b361868b084e91e7663ae0e"
+    },
+    {
+      "path": "results/110F/110FvAD/110FvAD_summary.json",
+      "bytes": 4684,
+      "sha256": "c9044d9ec5572198f5cbf4eee0860ef5c8bdb0de74dd993e6564b17ad8254f80"
+    },
+    {
+      "path": "results/110F/110FvAD/faers_true_ps_disproportionality.tsv",
+      "bytes": 6448,
+      "sha256": "e8624a91b04847b7cae52b1f3d542c06fa143f48c85fafede71d8191e83270fc"
+    },
+    {
+      "path": "results/110F/110FvAE/110FvAE_summary.json",
+      "bytes": 831,
+      "sha256": "456b2c32c32939acc4eba17a0984e35f958429e94365e56bed10900117544544"
+    },
+    {
+      "path": "results/110F/110FvAE/FALSIFICATION_LEDGER_110F.json",
+      "bytes": 29997,
+      "sha256": "f9c515c3cccf4dae4cc328a32e22376839c9b4d05c156be19fac9b2655326cfa"
+    },
+    {
+      "path": "results/110F/110FvAF/110F_EVIDENCE_ATLAS.json",
+      "bytes": 302280,
+      "sha256": "f6f3cb5ad8c378c291fe80021df2c03eab769ee956fb0c1d19412dde9719fd16"
+    },
+    {
+      "path": "results/110F/110FvAF/110FvAF_summary.json",
+      "bytes": 792,
+      "sha256": "74e77bb7f3546e5a163906a146a65b7a42b06787898b4d6a392a210754b6334e"
+    },
+    {
+      "path": "results/110F/110FvB/110FvB_summary.json",
+      "bytes": 759,
+      "sha256": "366c3dc78c57d6a256b05d67731e2202bbd77e8b1ffd7db91ed5b305e7838c80"
+    },
+    {
+      "path": "results/110F/110FvB/composition_attenuation_classification.tsv",
+      "bytes": 6032,
+      "sha256": "6a60e7133e75bb8e0121c1ab7fd23644835c5722c3866f00a330390c35c45a24"
+    },
+    {
+      "path": "results/110F/110FvC/110FvC_summary.json",
+      "bytes": 3700,
+      "sha256": "629c441a121fdd500092b2c205ac1cc713ce1d3fcc8543b4c19f054af45344f1"
+    },
+    {
+      "path": "results/110F/110FvC/GSE330130_cell_proportions.tsv",
+      "bytes": 1797,
+      "sha256": "8ad1ab5b2627c7fa16561ebdb59894a04b6e53ecd2162f79ae218a77521d1b75"
+    },
+    {
+      "path": "results/110F/110FvC/GSE330130_pseudobulk_module_effects.tsv",
+      "bytes": 60348,
+      "sha256": "aaa4d4934ae2dea3bfb8bc7085a5284727080ae7f4cd0abd21fc185fade681d1"
+    },
+    {
+      "path": "results/110F/110FvC/GSE330130_pseudobulk_target_genes.tsv",
+      "bytes": 67344,
+      "sha256": "3b1198c05ffc62e1fe5ffe74d314bf758b5c6de01634466490043e4a14abc685"
+    },
+    {
+      "path": "results/110F/110FvD/110FvD_summary.json",
+      "bytes": 845,
+      "sha256": "0087265b108d9bb2cdf2860a9e0b25d56174553e0fdb9593f55fdae6e61573ea"
+    },
+    {
+      "path": "results/110F/110FvD/GSE288365_donor_aggregated_spatial.tsv",
+      "bytes": 685,
+      "sha256": "49571b92dd7a29b6f9fda9cc4b8527073f05cb5ba6077cee72e209375563ef00"
+    },
+    {
+      "path": "results/110F/110FvD/GSE288365_spatial_coupling.tsv",
+      "bytes": 1403,
+      "sha256": "a7e94507ea0378d3e803028b37bd963dd209646b4ad632bb7f35d6feafc97bb4"
+    },
+    {
+      "path": "results/110F/110FvE/110FvE_summary.json",
+      "bytes": 809,
+      "sha256": "8d160399006024502262f8e98612f9aa860e4a8da33fbd50b192c89ed8dbc3d4"
+    },
+    {
+      "path": "results/110F/110FvE/regional_vulnerability_vs_gtex.tsv",
+      "bytes": 7891,
+      "sha256": "826b5e95849a35bd41231ef9a8856701875e4530338c84c9c0dd69ab2c130511"
+    },
+    {
+      "path": "results/110F/110FvF/110FvF_summary.json",
+      "bytes": 717,
+      "sha256": "94c87a7bb9d4a3f7a8ad1adc7d11c687f86898e026af164674b3c1d6cb4ab89a"
+    },
+    {
+      "path": "results/110F/110FvF/GSE143743_c9_expansion_vs_ko.tsv",
+      "bytes": 7759,
+      "sha256": "9eb65f6da6a511d2ee0d135a7bb0588a53e6e088a96cff2ce0c2131c5f9e9c01"
+    },
+    {
+      "path": "results/110F/110FvF/GSE143743_target_genes.tsv",
+      "bytes": 5070,
+      "sha256": "c6f98106a5b0261c2fcf34fbac9c0e2dfc316d583ade2fa45cb45e6edceddda8"
+    },
+    {
+      "path": "results/110F/110FvG/110FvG_summary.json",
+      "bytes": 663,
+      "sha256": "3526f396898aed16bc01c6987bf23d812e07d5db18ca6eb25b538c4e75984df9"
+    },
+    {
+      "path": "results/110F/110FvG/cross_genotype_meta_analysis.tsv",
+      "bytes": 5053,
+      "sha256": "2d4ead18d60206ce88d7e04fabc39f2f77609ea69c4938794f77277522e0c922"
+    },
+    {
+      "path": "results/110F/110FvH/110FvH_summary.json",
+      "bytes": 685,
+      "sha256": "7e6eeb109bd1f942f2dae0ee7e712b78724afb3e00e16d503d85d1e2a0e77911"
+    },
+    {
+      "path": "results/110F/110FvH/ipsc_maturation_confounding.tsv",
+      "bytes": 5229,
+      "sha256": "a93a56f72665db90461fba227d9e255987debb85625465a919ab914c1a738836"
+    },
+    {
+      "path": "results/110F/110FvI/110FvI_summary.json",
+      "bytes": 901,
+      "sha256": "b96c6e55364a5020f5a374f875f292c4c4290826ef5cca7db12e1b6897b82b20"
+    },
+    {
+      "path": "results/110F/110FvJ/110FvJ_summary.json",
+      "bytes": 1178,
+      "sha256": "4b47b8e7695b9528e971f984a0b56e59327cb48dd41b49a9a8cff1fb9c31a771"
+    },
+    {
+      "path": "results/110F/110FvJ/tdp43_module_replication.tsv",
+      "bytes": 6928,
+      "sha256": "c6c1f66d3a765c5cee0edb6b8791899ea12335603c4a68ed0eeff75a68169a4d"
+    },
+    {
+      "path": "results/110F/110FvJ/tdp43_target_gene_replication.tsv",
+      "bytes": 6130,
+      "sha256": "392f71900f5a47c0ca32299b67ba78f5bf1425b4bc8e0a5555cd88b9f7d3168a"
+    },
+    {
+      "path": "results/110F/110FvK/110FvK_summary.json",
+      "bytes": 2272,
+      "sha256": "c93af2c9e7ad549903c01f14a231067647d2caf7f33809a331791bb0c3c2f708"
+    },
+    {
+      "path": "results/110F/110FvK/splicing_exon_enrichment.tsv",
+      "bytes": 1077,
+      "sha256": "5a094dbc34a32bc2c457364d4da963dfa8a497042d2854bfb1704218cd00a22d"
+    },
+    {
+      "path": "results/110F/110FvK/target_splicing_hits.tsv",
+      "bytes": 1172,
+      "sha256": "2d43bda007d17a69624e217629894d4f21aa2ef6d1d3acfabc206ea42c3b5336"
+    },
+    {
+      "path": "results/110F/110FvL/110FvL_summary.json",
+      "bytes": 653,
+      "sha256": "d1fd86c8f1a74ff5536965c68251a58e9f56e3243c0af7ff36e0d2005f2336a6"
+    },
+    {
+      "path": "results/110F/110FvL/GSE315972_isoseq_dtu.tsv",
+      "bytes": 93990,
+      "sha256": "041ab99cdadb099657d92df1d2f45bf7405a31e827d92bd493d34716d2c3bde4"
+    },
+    {
+      "path": "results/110F/110FvM/110FvM_summary.json",
+      "bytes": 672,
+      "sha256": "7398b6436704747fbcef63b317c8ba08888406a4b70d9a0122dbeb7447b3d7c7"
+    },
+    {
+      "path": "results/110F/110FvN/110FvN_summary.json",
+      "bytes": 1452,
+      "sha256": "3f38d7f4e8a60bfd375ea99276baacc20b0b0d2b4e6eeaf649322fb128223062"
+    },
+    {
+      "path": "results/110F/110FvN/CNS_ge_eQTL_atlas.tsv",
+      "bytes": 3762,
+      "sha256": "424b7e75aa7aa3164a7c83a25dfa5aa436b51d321ca62c890f4f75f00c1e46a5"
+    },
+    {
+      "path": "results/110F/110FvO/110FvO_summary.json",
+      "bytes": 820,
+      "sha256": "696a0c5d3e8c87329710227d6853710934327ab695f797d880481dd0baa0e7a4"
+    },
+    {
+      "path": "results/110F/110FvO/CNS_splicing_exon_txrev_expansion.tsv",
+      "bytes": 1028,
+      "sha256": "43f5b572277320b7bf3e3c13d4ad409da967286d793849a421448c081f56b4bf"
+    },
+    {
+      "path": "results/110F/110FvP/110FvP_summary.json",
+      "bytes": 4148,
+      "sha256": "e4779fd0cae6a905ec3ee0aa7dd003917854bbbe218ad865a6115d2fd3cd1d40"
+    },
+    {
+      "path": "results/110F/110FvP/ALS_GWAS_QTL_colocalization.tsv",
+      "bytes": 3802,
+      "sha256": "745c756ccf07d99d2cf8cdff1ee25032a5a2eabbe5d540d8dcb1b8414411b8aa"
+    },
+    {
+      "path": "results/110F/110FvQ/110FvQ_summary.json",
+      "bytes": 722,
+      "sha256": "0cea1eddead5e516f896c1a34e43832dd869033ac5dce6b6d231590a97236818"
+    },
+    {
+      "path": "results/110F/110FvQ/CNS_vs_Blood_matched_variant_discordance.tsv",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "results/110F/110FvR/110FvR_summary.json",
+      "bytes": 1288,
+      "sha256": "cf228cb1ea890f284e7522f746ab85a40d22b509e4aa9cbf3f32cde40f560f3f"
+    },
+    {
+      "path": "results/110F/110FvS/110FvS_summary.json",
+      "bytes": 1625,
+      "sha256": "f82a325fb1c1ee3943c2e48548d10fbdd5d889689b44c0a38b291870182cc373"
+    },
+    {
+      "path": "results/110F/110FvS/blood_cross_platform_meta.tsv",
+      "bytes": 10866,
+      "sha256": "f1627c290343f2f70f02f542fc5219d9fb78b80d41766d689822f3f16930d53a"
+    },
+    {
+      "path": "results/110F/110FvS/blood_target_meta.tsv",
+      "bytes": 5595,
+      "sha256": "3d718e73d9827750a6cc3d728eefe506ad8f2a2d4fcd64ccb094ab2a9356a67f"
+    },
+    {
+      "path": "results/110F/110FvT/110FvT_summary.json",
+      "bytes": 1413,
+      "sha256": "f7f7a3bddb6d2cccbe3e89fb62029d168640637a8459992fc7b5baf779dbdd75"
+    },
+    {
+      "path": "results/110F/110FvT/GSE239901_cpg_context_summary.tsv",
+      "bytes": 249,
+      "sha256": "958c53e73cd92da34765ab3d763984fdabeca83a7c9bf1b27317595776806e96"
+    },
+    {
+      "path": "results/110F/110FvT/GSE239901_target_cpg_ewas.tsv",
+      "bytes": 2371422,
+      "sha256": "9196dcf9cd0f9041e2a5c2d757ddabae2a01cdfd69a78ae9441a5900217bc6ea"
+    },
+    {
+      "path": "results/110F/110FvU/110FvU_summary.json",
+      "bytes": 842,
+      "sha256": "3d2d86017d0ccd0e8a4c9598bb4c5dd29167f135f79879fb7a302f41ffeff6c5"
+    },
+    {
+      "path": "results/110F/110FvU/blood_mrna_dnam_triangulation.tsv",
+      "bytes": 12340,
+      "sha256": "9b4cd78e878cebedd6dbca0f6374ad358e0baf9e2541202dae33a751f19baf35"
+    },
+    {
+      "path": "results/110F/110FvV/110FvV_summary.json",
+      "bytes": 825,
+      "sha256": "9b3844a81a21fb867a3e83117e8a2b5ab174c4abfbbd305797549dd7e471a898"
+    },
+    {
+      "path": "results/110F/110FvV/muscle_als_vs_ageing_vs_lsc.tsv",
+      "bytes": 4276,
+      "sha256": "476d152a6d0f5a04fd7665e878e91c6dcdb3b7a0f3a47ab898d8b4781aa728e5"
+    },
+    {
+      "path": "results/110F/110FvV/muscle_target_genes.tsv",
+      "bytes": 2025,
+      "sha256": "1eff05ddb808a9c0039dc44de0f178aad781a513dcfbb8b3f95320a69ca9e7c3"
+    },
+    {
+      "path": "results/110F/110FvW/110FvW_summary.json",
+      "bytes": 1740,
+      "sha256": "a38aab30e31b658b712eac5583fe8d31f9f554b5ee63b92b4bc3053d1544afef"
+    },
+    {
+      "path": "results/110F/110FvW/nad_oxphos_specificity_triangulation.tsv",
+      "bytes": 5226,
+      "sha256": "a0c848cbdd9ece0b16731f9fb51bce8a7b7e2242d1fcbf48e5670823ff925e14"
+    },
+    {
+      "path": "results/110F/110FvX/110FvX_summary.json",
+      "bytes": 918,
+      "sha256": "92557ae99e48bdbb2d307c305ce4e19ca5157b19d29899fdb1099906dc77e609"
+    },
+    {
+      "path": "results/110F/110FvY/110FvY_summary.json",
+      "bytes": 759,
+      "sha256": "192fca2ca6890fa6024d47c87be40c9762c8adf736e19e355369831c09eaeadb"
+    },
+    {
+      "path": "results/110F/110FvY/donor_differential_variance.tsv",
+      "bytes": 27329,
+      "sha256": "1309be00dd94851ca97b03219da5aaa2d5155c5a478d873f672e43d6a393ea2d"
+    },
+    {
+      "path": "results/110F/110FvZ/110FvZ_summary.json",
+      "bytes": 822,
+      "sha256": "b1aa6e76a9490bc1090c91e034873c13b7bfb035d05939f08d5b66125b704746"
+    },
+    {
+      "path": "results/110F/110FvZ/robustness_and_matched_null_audit.tsv",
+      "bytes": 7718,
+      "sha256": "a70f12d4fbb1d84b79c9fc470c5118485383bb98c0ebbc0d5a9ff2fb7a901d21"
+    },
+    {
+      "path": "results/110F/CLAIM_REGRESSION_075_MND.tsv",
+      "bytes": 1354,
+      "sha256": "e4994662a1c02cfeb668ac84bebb344ab9c77085e5e12de7177162ec838ddc25"
+    },
+    {
+      "path": "results/110F/CLAIM_REGRESSION_110E.tsv",
+      "bytes": 1580,
+      "sha256": "b9289bd4ffa32726a8547a9e8ad9a30b324b00bac4c0af80827d032b9525ea2b"
+    },
+    {
+      "path": "results/110F/FALSIFICATION_LEDGER_110F.json",
+      "bytes": 29997,
+      "sha256": "f9c515c3cccf4dae4cc328a32e22376839c9b4d05c156be19fac9b2655326cfa"
+    },
+    {
+      "path": "results/110F/PARADOX_LEDGER_110F.tsv",
+      "bytes": 1769,
+      "sha256": "899ef563303a946b65b9003d8b397db1aef0e869d76f8f2d0b9a531ce37a963f"
+    },
+    {
+      "path": "results/110F/PUBLIC_DATA_MANIFEST_110F.json",
+      "bytes": 24606,
+      "sha256": "f83c26b066053e0b1f1acbb5a487f47a998732e9ac806847faa5042cd085e9f3"
+    },
+    {
+      "path": "results/110F/Programme_110F_Master_Summary.md",
+      "bytes": 3912,
+      "sha256": "43e479efb3d596e061b051dece8f64e7d3e19cfda7791df1fb1955196b676046"
+    },
+    {
+      "path": "results/110F/figures/Fig01_suite_110F_architecture.png",
+      "bytes": 174478,
+      "sha256": "4793fd254539fe1805ebaa58856927e8a4748c27de7f0f9a5ba49960ec6062c9"
+    },
+    {
+      "path": "results/110F/figures/Fig02_cohort_overlap_graph.png",
+      "bytes": 299172,
+      "sha256": "0bed8f6728fbcaa48ad73e92125ac34bfbe85a23591b8c7811f0901497f07d32"
+    },
+    {
+      "path": "results/110F/figures/Fig03_module_overlap_jaccard.png",
+      "bytes": 146722,
+      "sha256": "451fa85f82a9cbc66e500da2ff92840ad9c4815a97e8a0c9cc5c9aaa6a3201ad"
+    },
+    {
+      "path": "results/110F/figures/Fig04_multiregion_cns_heatmap.png",
+      "bytes": 187651,
+      "sha256": "5eb698e94f3c5b7d1366e430e2988dee6068208ce49eeae3130cbb40797435ed"
+    },
+    {
+      "path": "results/110F/figures/Fig05_composition_attenuation.png",
+      "bytes": 223693,
+      "sha256": "64482fe7222dd1bdf3f0db5c85b132e326e8f44b88471da2b0522a4cf4d65750"
+    },
+    {
+      "path": "results/110F/figures/Fig06_lsc_snrna_cell_atlas.png",
+      "bytes": 175110,
+      "sha256": "9762edc471a6173d276c809e8ddad14d81f1a0b7f8ce7600cda1204c14067d4e"
+    },
+    {
+      "path": "results/110F/figures/Fig07_spatial_astrocyte_neuron.png",
+      "bytes": 192354,
+      "sha256": "552a180d30d30308186f76991857b4e681c08a4d5da559bf4ca45e0f065d44be"
+    },
+    {
+      "path": "results/110F/figures/Fig08_cervical_vs_lumbar_heterogeneity.png",
+      "bytes": 188318,
+      "sha256": "9a1be2e0d1a0f27dee155d05ecceea18542490d31f3a1afbd1b6ce6bdbd1829e"
+    },
+    {
+      "path": "results/110F/figures/Fig09_c9_expansion_vs_ko.png",
+      "bytes": 159300,
+      "sha256": "97803b47b600fe852fbf43664a4f7ac2759812e57b04b4f69f70fd708122473b"
+    },
+    {
+      "path": "results/110F/figures/Fig10_cross_genotype_convergence.png",
+      "bytes": 121343,
+      "sha256": "6d3ad62f9a29077b6914a63feed72c2e351e679feece75e2c163e5e0f5b012a0"
+    },
+    {
+      "path": "results/110F/figures/Fig11_ipsc_maturation_sensitivity.png",
+      "bytes": 135355,
+      "sha256": "5b1fab76ec55f520a015b02e83701eecbd9c757ddd1a88c9c3d31ca47d305371"
+    },
+    {
+      "path": "results/110F/figures/Fig12_tdp43_stmn2_replication.png",
+      "bytes": 194959,
+      "sha256": "94bb8ee19cf82c455b90403823a9c7c570c02e604cb40fe24142bdb5c72755c2"
+    },
+    {
+      "path": "results/110F/figures/Fig13_differential_splicing_junctions.png",
+      "bytes": 106816,
+      "sha256": "7bdb6447fed12ef4268557f7c4db47357519ecb26644e12e51870a6dc8341182"
+    },
+    {
+      "path": "results/110F/figures/Fig14_longread_isoseq_dtu.png",
+      "bytes": 305618,
+      "sha256": "be8fef91c1d55bb358b6247bc07fd4c3a7a5c288700fce1381eeffa568213857"
+    },
+    {
+      "path": "results/110F/figures/Fig15_cns_eqtl_sqtl_expansion.png",
+      "bytes": 119657,
+      "sha256": "8adfb8f23097d71adc548a5a0e5188865898c6e5579405a387c2fbe4646e027b"
+    },
+    {
+      "path": "results/110F/figures/Fig16_als_gwas_qtl_colocalization.png",
+      "bytes": 147790,
+      "sha256": "e2e8b094bc6a708785e7cd91e15ee064c9740651051a104c211f8c09d8de4a5e"
+    },
+    {
+      "path": "results/110F/figures/Fig17_blood_meta_analysis.png",
+      "bytes": 193364,
+      "sha256": "5b06e2a8e1a48bc96c83977632d67c9a1ba2ecf5b58afc92ee3526463e6d8055"
+    },
+    {
+      "path": "results/110F/figures/Fig18_dnam_composition_diagnostics.png",
+      "bytes": 166232,
+      "sha256": "56b6e3065423ab312f17eccf39a1bded433b0ef9d128fa82ac8e1c568e7400fb"
+    },
+    {
+      "path": "results/110F/figures/Fig19_nad_vs_oxphos_specificity.png",
+      "bytes": 190574,
+      "sha256": "ef4475ab06d7904c240946056520a92a1b7994a722f75d62f2d3062c018e2a3f"
+    },
+    {
+      "path": "results/110F/figures/Fig20_proteomics_audit_and_diff_variance.png",
+      "bytes": 211464,
+      "sha256": "b6cff8fad06fa504ce0aafba6f5a9729542a0b2dd6ac0d8be3f2a8b0f146bcee"
+    },
+    {
+      "path": "results/110F/figures/Fig21_lodo_and_matched_nulls.png",
+      "bytes": 250694,
+      "sha256": "417f32f52ce23801728895e366f1cc3c6ef983ff66286fbece407771666641b0"
+    },
+    {
+      "path": "results/110F/figures/Fig22_lincs_context_guard.png",
+      "bytes": 128605,
+      "sha256": "ad18b369d65d138b0d85bf0549488505ab4cf720ce893231553e246a9e52d842"
+    },
+    {
+      "path": "results/110F/figures/Fig23_pharmacovigilance_and_clinical_endpoints.png",
+      "bytes": 235607,
+      "sha256": "2f6c277c62c17a0db80f78c7576fa2397f9c174bee589d0093aceb2124c66df0"
+    },
+    {
+      "path": "results/110F/figures/Fig24_integrated_atlas_and_60hyp_ledger.png",
+      "bytes": 192514,
+      "sha256": "fbccc62b12c3df074e70164e3e8835cb81ea0d87902ed27af61d253c13718ccf"
+    }
+  ]
+}

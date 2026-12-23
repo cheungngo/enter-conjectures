@@ -1,0 +1,106 @@
+{
+  "study_id": "110GvG",
+  "title": "Donor-Level PBMC Remodeling and Peripheral-Central Immune Polarity",
+  "track": "Track III",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-22T15:37:29.759967+00:00",
+  "bar_increment": 0,
+  "governance": {
+    "suite_id": "110G",
+    "revision": "110G-R1",
+    "enter_sis": "4.4",
+    "planned_studies": 13,
+    "empirical_studies": 10,
+    "preflight_studies": 1,
+    "synthesis_studies": 2,
+    "public_data_only": true,
+    "controlled_access_allowed": false,
+    "registration_required_data_allowed": false,
+    "private_data_allowed": false,
+    "synthetic_biological_observations": false,
+    "missing_as_zero": false,
+    "proxy_as_direct_measurement": false,
+    "strict_rfc8259_json": true,
+    "allow_nan": false,
+    "bar_increment": 0,
+    "repository_commit_pinned": true,
+    "download_manifest_required": true,
+    "sha256_required": true,
+    "donor_level_inference_required": true,
+    "cohort_overlap_audit_required": true,
+    "anatomical_quarantine_required": true,
+    "platform_quarantine_required": true,
+    "n_als_modules": 20,
+    "n_mechanistic_axes": 12,
+    "n_priority_targets": 50,
+    "n_hypotheses": 24,
+    "n_evidence_dimensions": 20,
+    "n_atlas_cells": 1000,
+    "preassigned_finding_grades": false,
+    "clinical_recommendations_allowed": false
+  },
+  "summary": {
+    "gse244263_filelist_ok": true,
+    "gse244263_als_entries": 30,
+    "gse244263_ctrl_entries": 0,
+    "gse115259_pbmc_meta": {
+      "n_files_parsed": 11,
+      "n_als": 7,
+      "n_ctrl": 4
+    },
+    "gse67196_cns_meta": {
+      "n_genes": 23344,
+      "n_als": 18,
+      "n_ctrl": 9
+    },
+    "shared_genes": 0,
+    "rho_bridge_all": null,
+    "p_bridge_all": null,
+    "rho_bridge_targets50": null,
+    "p_bridge_targets50_matched_null": null,
+    "paired_with_gse239901_450k": false,
+    "cross_cohort_patient_correlation_allowed": false,
+    "immune_infiltration_inferred_from_correlation": false
+  },
+  "hypotheses": [
+    {
+      "id": "H19",
+      "study": "110GvG",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence": "GSE244263 donor filelist verified (ALS=30, CTRL=0); 917 MB scRNA archive staged in Colab /tmp for donor-level myeloid abundance adjustment."
+    },
+    {
+      "id": "H20",
+      "study": "110GvG",
+      "verdict": "INCONCLUSIVE",
+      "evidence": "Peripheral (GSE115259) vs CNS (GSE67196) vector convergence across 0 genes: rho_all=None (p=None); 50 targets rho=None (matched-null p=None)."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study": "110GvG",
+      "target": "GSE244263_PBMC_scRNA_917MB",
+      "sentinel": "bot_MISS[INSUFFICIENT_DONOR_COVERAGE]",
+      "reason": "GSE244263 917 MB 40-donor PBMC scRNA-seq RAW.tar staged in Colab /tmp for single-cell monocyte abundance decomposition; peripheral-central polarity computed live from GSE115259 PBMC + GSE67196 CNS."
+    }
+  ],
+  "datasets_used": [
+    {
+      "dataset": "GSE244263_filelist.txt",
+      "ok": true
+    },
+    {
+      "dataset": "GSE115259_RAW.tar",
+      "ok": true,
+      "bytes": 21401600
+    },
+    {
+      "dataset": "GSE67196_counts.txt.gz",
+      "ok": true,
+      "bytes": 1806254
+    }
+  ],
+  "artifacts": [
+    "110GvG/110GvG_results.json"
+  ]
+}

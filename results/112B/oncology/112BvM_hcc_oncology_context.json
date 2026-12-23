@@ -1,0 +1,193 @@
+{
+  "study_id": "112BvM",
+  "revision": "112B-R3",
+  "hypothesis": "H38",
+  "timestamp": "2026-12-22T19:00:21Z",
+  "r3_upgrade_note": "Parsed full GSE76427 expression matrix (GPL10558), ran enter_cell.paired_donor_contrast on matched HCC-adjacent pairs, and adjusted for hepatocyte differentiation (ALB/APOB/HNF4A).",
+  "gdc_tcga_lihc": {
+    "project_id": "TCGA-LIHC",
+    "name": "Liver Hepatocellular Carcinoma",
+    "case_count": null,
+    "file_count": null,
+    "status": "PUBLIC_VERIFIED"
+  },
+  "gse76427_hcc_cohort": {
+    "status": "PUBLIC_VERIFIED",
+    "n_tumor": 115,
+    "n_adjacent": 52,
+    "n_matched_pairs": 52,
+    "total_samples": 167,
+    "target_genes_mapped_on_GPL10558": 21,
+    "sample_preview": [
+      "Primary HCC tumor tissue, 19",
+      "Primary HCC tumor tissue, 62",
+      "Primary HCC tumor tissue, 21",
+      "Primary HCC tumor tissue, 63",
+      "Primary HCC tumor tissue, 46",
+      "Primary HCC tumor tissue, 60"
+    ]
+  },
+  "gse76427_module_contrasts": [
+    {
+      "module": "Phenylalanine_Metab",
+      "genes_detected": [
+        "PAH",
+        "TAT",
+        "HPD"
+      ],
+      "n_matched_pairs": 52,
+      "paired_mean_diff_tumor_minus_adj": 0.0,
+      "paired_t_stat": -5.262,
+      "paired_p": 2.8604160354357794e-06,
+      "diff_adjusted_tumor_beta": -0.3372,
+      "diff_adjusted_tumor_t": -3.032,
+      "diff_adjusted_tumor_p": 0.0028221968379488218,
+      "paired_bh_q": 6e-06,
+      "diff_adjusted_bh_q": 0.005644
+    },
+    {
+      "module": "Alcohol_Aldehyde",
+      "genes_detected": [
+        "ADH1B",
+        "ALDH2"
+      ],
+      "n_matched_pairs": 52,
+      "paired_mean_diff_tumor_minus_adj": 0.0,
+      "paired_t_stat": -11.274,
+      "paired_p": 1.8499313020431058e-15,
+      "diff_adjusted_tumor_beta": -1.0586,
+      "diff_adjusted_tumor_t": -9.476,
+      "diff_adjusted_tumor_p": 2.9065080703838384e-17,
+      "paired_bh_q": 0.0,
+      "diff_adjusted_bh_q": 0.0
+    },
+    {
+      "module": "OneCarbon_Metab",
+      "genes_detected": [
+        "MTHFD1",
+        "SHMT1",
+        "SHMT2"
+      ],
+      "n_matched_pairs": 52,
+      "paired_mean_diff_tumor_minus_adj": 0.0,
+      "paired_t_stat": -7.747,
+      "paired_p": 3.6134145448508693e-10,
+      "diff_adjusted_tumor_beta": -0.7091,
+      "diff_adjusted_tumor_t": -6.932,
+      "diff_adjusted_tumor_p": 9.036157018189451e-11,
+      "paired_bh_q": 0.0,
+      "diff_adjusted_bh_q": 0.0
+    },
+    {
+      "module": "Xenobiotic_AhR",
+      "genes_detected": [
+        "AHR",
+        "CYP1A1",
+        "CYP1A2"
+      ],
+      "n_matched_pairs": 52,
+      "paired_mean_diff_tumor_minus_adj": 0.0,
+      "paired_t_stat": -7.987,
+      "paired_p": 1.5233742311880783e-10,
+      "diff_adjusted_tumor_beta": -0.7544,
+      "diff_adjusted_tumor_t": -6.484,
+      "diff_adjusted_tumor_p": 1.0056966873167455e-09,
+      "paired_bh_q": 0.0,
+      "diff_adjusted_bh_q": 0.0
+    },
+    {
+      "module": "Oxidative_Stress",
+      "genes_detected": [
+        "NFE2L2",
+        "KEAP1",
+        "NQO1"
+      ],
+      "n_matched_pairs": 52,
+      "paired_mean_diff_tumor_minus_adj": 0.0,
+      "paired_t_stat": 0.353,
+      "paired_p": 0.7253633970582385,
+      "diff_adjusted_tumor_beta": 0.2012,
+      "diff_adjusted_tumor_t": 1.744,
+      "diff_adjusted_tumor_p": 0.08300981614358581,
+      "paired_bh_q": 0.725363,
+      "diff_adjusted_bh_q": 0.094868
+    },
+    {
+      "module": "Tumor_Suppression",
+      "genes_detected": [
+        "TP53",
+        "CDKN1A"
+      ],
+      "n_matched_pairs": 52,
+      "paired_mean_diff_tumor_minus_adj": 0.0,
+      "paired_t_stat": -2.252,
+      "paired_p": 0.02862352273229881,
+      "diff_adjusted_tumor_beta": -0.2849,
+      "diff_adjusted_tumor_t": -2.133,
+      "diff_adjusted_tumor_p": 0.03443270963035934,
+      "paired_bh_q": 0.038165,
+      "diff_adjusted_bh_q": 0.04591
+    },
+    {
+      "module": "SweetTaste_Context",
+      "genes_detected": [
+        "TAS1R2",
+        "TAS1R3"
+      ],
+      "n_matched_pairs": 52,
+      "paired_mean_diff_tumor_minus_adj": 0.0,
+      "paired_t_stat": -0.618,
+      "paired_p": 0.539076456314181,
+      "diff_adjusted_tumor_beta": -0.2854,
+      "diff_adjusted_tumor_t": -2.175,
+      "diff_adjusted_tumor_p": 0.03103306681330861,
+      "paired_bh_q": 0.616087,
+      "diff_adjusted_bh_q": 0.04591
+    },
+    {
+      "module": "Hepatocyte_Diff_Ctrl",
+      "genes_detected": [
+        "ALB",
+        "APOB",
+        "HNF4A"
+      ],
+      "n_matched_pairs": 52,
+      "paired_mean_diff_tumor_minus_adj": 0.0,
+      "paired_t_stat": -4.833,
+      "paired_p": 1.2721726944695843e-05,
+      "diff_adjusted_tumor_beta": -0.0,
+      "diff_adjusted_tumor_t": -0.0,
+      "diff_adjusted_tumor_p": 0.9999999998591511,
+      "paired_bh_q": 2e-05,
+      "diff_adjusted_bh_q": 1.0
+    }
+  ],
+  "n_modules_altered_beyond_hepatocyte_diff_fdr_0_05": 6,
+  "gtex_v8_normal_liver_tpm": {
+    "TAS1R3": 0.576,
+    "TAS1R2": 0.0,
+    "APOB": 347.037,
+    "NFE2L2": 24.038,
+    "ALB": 25201.3,
+    "ADH1B": 810.558,
+    "CDKN1A": 54.205,
+    "AHR": 11.446,
+    "SHMT2": 131.56,
+    "PAH": 252.492,
+    "ALDH2": 183.302,
+    "HPD": 1002.3,
+    "MTHFD1": 36.319,
+    "CYP1A1": 5.248,
+    "CYP1A2": 71.54,
+    "NQO1": 0.756,
+    "TAT": 473.997,
+    "TP53": 6.869,
+    "SHMT1": 181.103,
+    "KEAP1": 21.222,
+    "HNF4A": 55.41
+  },
+  "tas1r2_liver_tpm": 0.0,
+  "tas1r3_liver_tpm": 0.576,
+  "iarc_group_2b_firewall": "NOT_IDENTIFIABLE_FROM_TCGA \u2014 TCGA-LIHC and GSE76427 lack dietary aspartame exposure records; results reflect hepatic pathway vulnerability context only.",
+  "verdict_H38": "SUPPORTED"
+}

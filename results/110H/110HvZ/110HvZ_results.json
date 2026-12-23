@@ -1,0 +1,45 @@
+{
+  "study_id": "110HvZ",
+  "title": "One-Carbon and Sarcosine Pathway Replication Beyond C08",
+  "track": "Track VI: Peripheral Blood, Proteomics & Biomarker Specificity",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:46:10Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 93,
+    "axis_b_scientific_evidence_tier": "E3",
+    "scientific_verdict": "PARTIALLY_SUPPORTED",
+    "decoupled_label": "A=93/100 | E3 / PARTIALLY_SUPPORTED"
+  },
+  "execution_status": "COMPLETED",
+  "inference_unit": "Independent plasma protein measurement of C08 one-carbon anchors (missing proteins distinguished from nulls)",
+  "mechanistic_ceiling": "Without direct metabolomics, NO claims are made about circulating sarcosine, folate, or methyl-donor concentrations.",
+  "datasets_used": [
+    "D08_Zenodo_18894683",
+    "D26_GSE112676",
+    "D27_GSE112680"
+  ],
+  "enter_genomics_methods": [
+    "typed_missing_vs_null_proteomics"
+  ],
+  "outputs": [
+    "110HvZ/110HvZ_results.json",
+    "110HvZ/110HvZ_C08_one_carbon_plasma_check.tsv"
+  ],
+  "bot_miss_entries": [
+    {
+      "study_id": "110HvZ",
+      "missing_type": "FEATURE_NOT_MEASURED",
+      "detail": "8/11 C08 one-carbon enzymes are intracellular and not measured on the Olink plasma panel (explicitly distinguished from null results)."
+    }
+  ],
+  "summary": {
+    "c08_anchors_total": 11,
+    "c08_measured_in_olink": 3,
+    "c08_not_measured_in_olink": 8,
+    "c08_replicated_fdr05_plasma": 0
+  }
+}

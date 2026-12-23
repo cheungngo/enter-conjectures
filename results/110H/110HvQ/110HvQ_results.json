@@ -1,0 +1,41 @@
+{
+  "study_id": "110HvQ",
+  "title": "Complement Activation: Microglial State or Changing Tissue Composition?",
+  "track": "Track IV: Spatial, Glial & Glutamatergic Mechanisms",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:43:21Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 94,
+    "axis_b_scientific_evidence_tier": "E3",
+    "scientific_verdict": "SUPPORTED_DIRECT",
+    "decoupled_label": "A=94/100 | E3 / SUPPORTED_DIRECT"
+  },
+  "execution_status": "COMPLETED",
+  "inference_unit": "Donor-level M0-M2 nested composition decomposition (GSE67196)",
+  "mechanistic_ceiling": "Bulk marker-adjusted decomposition; M3 single-nucleus microglial pseudobulk staged in Colab Tier 2.",
+  "datasets_used": [
+    "D18_GSE67196"
+  ],
+  "enter_genomics_methods": [
+    "nested_m0_m2_composition_ols"
+  ],
+  "outputs": [
+    "110HvQ/110HvQ_results.json",
+    "110HvQ/110HvQ_complement_M0_M2_decomposition.tsv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_donors": 27,
+    "M0_beta": -0.0403,
+    "M0_p": 0.9180828559988485,
+    "M1_beta": -0.6765,
+    "M1_p": 0.13478256439213163,
+    "M2_composition_adj_beta": -0.1243,
+    "M2_p": 0.6395442242958902,
+    "attenuation_by_composition_pct": -208.72
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "study_id": "110GvC",
+  "title": "C9orf72 Regulatory Divergence Across H3K27ac, snATAC, snRNA and Isogenic Motor Neurons",
+  "track": "Track I",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-22T15:37:02.707067+00:00",
+  "bar_increment": 0,
+  "governance": {
+    "suite_id": "110G",
+    "revision": "110G-R1",
+    "enter_sis": "4.4",
+    "planned_studies": 13,
+    "empirical_studies": 10,
+    "preflight_studies": 1,
+    "synthesis_studies": 2,
+    "public_data_only": true,
+    "controlled_access_allowed": false,
+    "registration_required_data_allowed": false,
+    "private_data_allowed": false,
+    "synthetic_biological_observations": false,
+    "missing_as_zero": false,
+    "proxy_as_direct_measurement": false,
+    "strict_rfc8259_json": true,
+    "allow_nan": false,
+    "bar_increment": 0,
+    "repository_commit_pinned": true,
+    "download_manifest_required": true,
+    "sha256_required": true,
+    "donor_level_inference_required": true,
+    "cohort_overlap_audit_required": true,
+    "anatomical_quarantine_required": true,
+    "platform_quarantine_required": true,
+    "n_als_modules": 20,
+    "n_mechanistic_axes": 12,
+    "n_priority_targets": 50,
+    "n_hypotheses": 24,
+    "n_evidence_dimensions": 20,
+    "n_atlas_cells": 1000,
+    "preassigned_finding_grades": false,
+    "clinical_recommendations_allowed": false
+  },
+  "summary": {
+    "gse219281_inventory": {
+      "h3k27ac": 118,
+      "atac": 56,
+      "rna": 135
+    },
+    "gse143743_meta": {
+      "n_genes": 58143,
+      "n_samples": 9,
+      "n_c9": 3,
+      "n_iso_ctrl": 3,
+      "n_ko": 3,
+      "sample_cols_head": [
+        "C9KO-1_2",
+        "C9-1_3",
+        "C9GC-1_1",
+        "C9GC-1_3",
+        "C9GC-1_2",
+        "C9KO-1_3",
+        "C9-1_2",
+        "C9-1_1",
+        "C9KO-1_1"
+      ]
+    },
+    "gse168831_meta": {
+      "n_genes": 58735,
+      "n_samples": 22,
+      "n_c9": 12,
+      "n_ctrl": 6,
+      "sample_cols_head": [
+        "WT_1_A",
+        "WT_1_B",
+        "WT_1_C",
+        "WT_2_A",
+        "WT_2_B",
+        "WT_2_C",
+        "ALS_C1_A",
+        "ALS_C1_B",
+        "ALS_C1_C",
+        "ALS_C2_A"
+      ]
+    },
+    "gse143743_targets_tested": 50,
+    "gse143743_nominal_p05": 31,
+    "cross_cohort_spearman_rho": null,
+    "cross_cohort_spearman_p": null
+  },
+  "hypotheses": [
+    {
+      "id": "H07",
+      "study": "110GvC",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence": "GSE143743 isogenic motor neurons (9 samples) show 31/50 priority targets nominally altered (p<0.05); cross-cohort GSE168831 rho=None."
+    },
+    {
+      "id": "H08",
+      "study": "110GvC",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence": "Neuronal vs glial H3K27ac/snATAC lineage divergence requires GSE219281 46 GB archive (inventory confirmed live; staged in Colab /tmp)."
+    },
+    {
+      "id": "H09",
+      "study": "110GvC",
+      "verdict": "NOT_IDENTIFIABLE",
+      "evidence": "Postmortem C9-ALS vs C9-FTD contrast requires GSE219281 46 GB archive (staged in Colab /tmp)."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study": "110GvC",
+      "target": "GSE219281_RAW_46GB",
+      "sentinel": "bot_MISS[INSUFFICIENT_DONOR_COVERAGE]",
+      "reason": "GSE219281 46 GB multi-omic H3K27ac/snATAC/snRNA SuperSeries staged in Colab /tmp; C9-ALS vs C9-FTD & lineage chromatin divergence require full archive."
+    }
+  ],
+  "datasets_used": [
+    {
+      "dataset": "GSE143743_bfx1299.genecounts.csv.gz",
+      "ok": true,
+      "bytes": 5074766
+    },
+    {
+      "dataset": "GSE168831_fpkm_genename.xls.gz",
+      "ok": true,
+      "bytes": 7071538
+    },
+    {
+      "dataset": "GSE219281_filelist.txt",
+      "ok": true,
+      "bytes": 30598
+    }
+  ],
+  "artifacts": [
+    "110GvC/110GvC_results.json"
+  ]
+}

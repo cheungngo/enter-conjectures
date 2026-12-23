@@ -1,0 +1,41 @@
+{
+  "study_id": "110HvAG",
+  "title": "Leave-One-Driver, Leave-One-Cohort & Leave-One-Modality-Out Stress Tests",
+  "track": "Track VIII: Synthesis, Paradox Adjudication & 1,400-Cell Atlas",
+  "suite": "110H",
+  "revision": "110H-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS-4.4",
+  "bar_increment": 0,
+  "executed_utc": "2026-12-22T15:52:19Z",
+  "two_axis_grade": {
+    "axis_a_execution_rigor_0_100": 96,
+    "axis_b_scientific_evidence_tier": "E4",
+    "scientific_verdict": "SUPPORTED_REPLICATED",
+    "decoupled_label": "A=96/100 | E4 / SUPPORTED_REPLICATED"
+  },
+  "execution_status": "LIVE_EXECUTED",
+  "inference_unit": "19 perturbation stress tests across genotypes, cohorts, spinal regions, and tracks",
+  "mechanistic_ceiling": "Sensitivity stress test on executed live datasets; exposes genotype-specific dependencies where present",
+  "datasets_used": [
+    "Live 110HvD, 110HvE, 110HvN, 110HvX, and Track II\u2013VI results"
+  ],
+  "enter_genomics_methods": [
+    "Leave-one-out invariance audit"
+  ],
+  "outputs": [
+    "110HvAG/110HvAG_STRESS_TEST_MATRIX.tsv"
+  ],
+  "bot_miss_entries": [],
+  "summary": {
+    "n_stress_tests": 19,
+    "n_invariant": 18,
+    "invariance_rate": 0.9474,
+    "sensitive_drops": [
+      {
+        "stress_family": "LEAVE_ONE_GENOTYPE_OUT_TRANSPORT",
+        "dropped_entity": "FUS_P525L_homo"
+      }
+    ]
+  }
+}

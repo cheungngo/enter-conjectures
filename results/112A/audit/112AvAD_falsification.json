@@ -1,0 +1,37 @@
+{
+  "study_id": "112AvAD",
+  "timestamp_utc": "2026-12-22T16:05:25Z",
+  "paradox_adjudication": [
+    {
+      "model": "PRX-1",
+      "label": "Sweet-receptor signaling without direct glucose transport",
+      "status": "SUPPORTED",
+      "evidence": "Experimental cryo-EM structures (9NOW aspartame, 9NOV/9UTC sucralose) confirm direct TAS1R2/TAS1R3 binding; 0 ChEMBL SGLT1/SGLT2 direct inhibition rows."
+    },
+    {
+      "model": "PRX-2",
+      "label": "Indirect modulation of intestinal glucose transport (T1R2/T1R3 -> SGLT1/GLUT2)",
+      "status": "SUPPORTED_WITH_CONSTRAINTS",
+      "evidence": "Biologically plausible in preclinical gut models and select carb-co-ingestion trials, but human islet/tissue co-expression shows attenuation after composition control and NNS-alone RCTs show equivalence to water."
+    },
+    {
+      "model": "PRX-3",
+      "label": "Direct SGLT1/SGLT2 transporter inhibition",
+      "status": "REFUTED_OR_UNSUPPORTED",
+      "evidence": "SLC5A2 is overwhelmingly renal-restricted (HPA kidney/SI ratio=87.0, GTEx ratio=48.64); no direct SGLT1/SGLT2 ChEMBL bioactivity exists for aspartame, Ace-K, or sucralose."
+    },
+    {
+      "model": "PRX-4",
+      "label": "Microbiome-associated metabolic effects without direct transporter interaction",
+      "status": "SUPPORTED_WITH_CONSTRAINTS",
+      "evidence": "Published PRJEB47383 RCT reports compound-specific sucralose/saccharin glycemic shifts vs controls, but individual-level mediation is NOT_IDENTIFIABLE from ENA sequencing metadata alone."
+    }
+  ],
+  "negative_controls": {
+    "SLC5A2_renal_enrichment_HPA_ratio": 87.0,
+    "SLC5A2_renal_enrichment_GTEx_ratio": 48.64,
+    "ribosomal_control_GSE50244_perm_p": 0.001,
+    "tost_nns_alone_vs_water_p": 0.00799,
+    "caers_vs_faers_denominators_separated": true
+  }
+}

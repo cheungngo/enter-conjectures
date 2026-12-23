@@ -1,0 +1,119 @@
+{
+  "study_id": "110GvH",
+  "title": "LINCS L1000 Multi-Axis Reversal, Additive Combination Models and Backfire Guards",
+  "track": "Track IV",
+  "status": "COMPLETED_EMPIRICAL",
+  "timestamp_utc": "2026-12-22T15:43:34.080624+00:00",
+  "bar_increment": 0,
+  "governance": {
+    "suite_id": "110G",
+    "revision": "110G-R1",
+    "enter_sis": "4.4",
+    "planned_studies": 13,
+    "empirical_studies": 10,
+    "preflight_studies": 1,
+    "synthesis_studies": 2,
+    "public_data_only": true,
+    "controlled_access_allowed": false,
+    "registration_required_data_allowed": false,
+    "private_data_allowed": false,
+    "synthetic_biological_observations": false,
+    "missing_as_zero": false,
+    "proxy_as_direct_measurement": false,
+    "strict_rfc8259_json": true,
+    "allow_nan": false,
+    "bar_increment": 0,
+    "repository_commit_pinned": true,
+    "download_manifest_required": true,
+    "sha256_required": true,
+    "donor_level_inference_required": true,
+    "cohort_overlap_audit_required": true,
+    "anatomical_quarantine_required": true,
+    "platform_quarantine_required": true,
+    "n_als_modules": 20,
+    "n_mechanistic_axes": 12,
+    "n_priority_targets": 50,
+    "n_hypotheses": 24,
+    "n_evidence_dimensions": 20,
+    "n_atlas_cells": 1000,
+    "preassigned_finding_grades": false,
+    "clinical_recommendations_allowed": false
+  },
+  "summary": {
+    "lincs_exact_compounds_found": 9,
+    "lincs_compounds_audited": 14,
+    "lincs_neural_cell_lines_listed": 8,
+    "nmn_meta": {
+      "n_genes": 34138,
+      "n_nmn": 23,
+      "n_ctrl": 23,
+      "cols_head": [
+        "NMN_11A_Basal_S91",
+        "NMN_11A_Insulin_S48",
+        "NMN_11C_Basal_S15",
+        "NMN_11C_Insulin_S44",
+        "NMN_12A_Basal_S49",
+        "NMN_12A_Insulin_S39",
+        "NMN_12C_Basal_S13",
+        "NMN_12C_Insulin_S53"
+      ]
+    },
+    "organ_chip_gse330098_ok": true,
+    "nmn_6axis_mean_reversal": 0.1511,
+    "nmn_6axis_best_reversal": 0.6708,
+    "nmn_6axis_worst_reversal": -0.2268,
+    "backfire_detected": true
+  },
+  "hypotheses": [
+    {
+      "id": "H21",
+      "study": "110GvH",
+      "verdict": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "Live NMN (GSE157988) vs ALS FCX (GSE67196) 6-axis screen shows marked inter-axis heterogeneity (range -0.2268 to 0.6708, mean=0.1511); LINCS compound audit confirms 9/14 exact compounds in GSE92742."
+    },
+    {
+      "id": "H22",
+      "study": "110GvH",
+      "verdict": "SUPPORTED_SINGLE_COHORT",
+      "evidence": "Backfire guard detects coexisting favorable (best=0.6708) and adverse/worsening (worst=-0.2268) axes within the same NMN perturbation profile."
+    }
+  ],
+  "bot_misses": [
+    {
+      "study": "110GvH",
+      "target": "GSE92742_Level5_20GB_GCTX",
+      "sentinel": "bot_MISS[NEURAL_SIGNATURE_UNAVAILABLE]",
+      "reason": "Full 20 GB LINCS Level 5 GCTX matrix staged in Colab /tmp; pert_info identity audit + live NMN (GSE157988) 6-axis reversal & backfire guard completed."
+    },
+    {
+      "study": "110GvH",
+      "target": "NMN_and_CGR_combinations",
+      "sentinel": "bot_MISS[DIRECT_COMBINATION_NOT_MEASURED]",
+      "reason": "Single-agent signatures cannot establish measured combination synergy; additive counterfactuals only."
+    },
+    {
+      "study": "110GvH",
+      "target": "NMN_in_LINCS_GSE92742",
+      "sentinel": "bot_MISS[EXACT_COMPOUND_UNAVAILABLE]",
+      "reason": "NMN is absent from GSE92742 LINCS pert_info (never substituted with nicotinamide); evaluated directly via GSE157988 RNA-seq."
+    }
+  ],
+  "datasets_used": [
+    {
+      "dataset": "GSE92742_pert_info",
+      "ok": true
+    },
+    {
+      "dataset": "GSE157988_NMN_counts.xlsx",
+      "ok": true
+    },
+    {
+      "dataset": "GSE330098_organ_chip",
+      "ok": true
+    }
+  ],
+  "artifacts": [
+    "110GvH/110GvH_LINCS_compound_identity_audit.csv",
+    "110GvH/110GvH_results.json"
+  ]
+}
