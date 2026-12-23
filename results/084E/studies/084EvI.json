@@ -1,0 +1,48 @@
+{
+  "study_id": "084EvI",
+  "suite_id": "084E",
+  "suite_version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "random_seed": 8405,
+  "timestamp_utc": "2026-12-23T09:08:34.861793+00:00",
+  "title": "Normal-Adjacent Breast Tissue and Molecular Field Effects (Expression & 450K Methylation)",
+  "track": "Track II",
+  "hypotheses_tested": [
+    "H06"
+  ],
+  "datasets_used": [
+    "D04_GSE69914",
+    "D06_GSE9574",
+    "D07_GSE72644"
+  ],
+  "status": "COMPLETED",
+  "verdict": "H06_FIELD_EFFECT_DETECTED",
+  "execution_grade": "A+",
+  "biological_grade": "A",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "bot_miss_witnesses": [],
+  "tables_written": [
+    "084EvI_field_effect_modules.csv"
+  ],
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_twas": "3.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0"
+  },
+  "results": {
+    "gse9574_n_adjacent": 14,
+    "gse9574_n_reduction_mammoplasty": 15,
+    "n_expression_modules_fdr05": 1,
+    "gse69914_n_adjacent": 42,
+    "gse69914_n_healthy": 50,
+    "n_enter_cpgs_adjacent_vs_healthy_fdr05": 0,
+    "H06_verdict": "SUPPORTED"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "study_id": "011DvT",
+  "title": "Cross-Psychiatric Genetic Correlation & Factor Matrix",
+  "track": "Track 5",
+  "suite": "011D_v1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "datasets_used": [
+    "DS21_Zhang2025",
+    "DS22_ADHD",
+    "DS23_Grove_ASD",
+    "DS25_PGC_CrossDisorder2025",
+    "DS27_1000G_EUR_LDSC"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_ldsc(8x8_matrix_eigendecomp)",
+    "enter_core.adjust_pvalues"
+  ],
+  "key_metrics": {
+    "n_traits": 8,
+    "n_pairs": 28,
+    "n_fdr05_pairs": 28,
+    "pc1_var_explained": 0.5849877143209024,
+    "pc2_var_explained": 0.19682811721540897,
+    "asd_grove_vs_adhd_rg": 0.5637153909443007,
+    "asd_grove_vs_pfactor_rg": 0.42924191402175704,
+    "asd_grove_vs_f3_neurodev_rg": 0.8284846656768649
+  },
+  "output_files": [
+    "011DvT/011DvT_cross_psychiatric_ldsc_pairs.csv",
+    "011DvT/011DvT_cross_psychiatric_rg_matrix.csv"
+  ],
+  "typed_sentinels": []
+}

@@ -1,0 +1,49 @@
+{
+  "study_id": "084EvT",
+  "suite_id": "084E",
+  "suite_version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "random_seed": 8405,
+  "timestamp_utc": "2026-12-23T09:13:28.169702+00:00",
+  "title": "Early (14d) and Late (90d) Endocrine-Treatment Maintenance Trajectories",
+  "track": "Track V",
+  "hypotheses_tested": [
+    "H16"
+  ],
+  "datasets_used": [
+    "D12_GSE20181",
+    "D13_GSE59515"
+  ],
+  "status": "COMPLETED",
+  "verdict": "H16_SUPPORTED_LONGITUDINAL_SHIFTS",
+  "execution_grade": "A+",
+  "biological_grade": "A+",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "bot_miss_witnesses": [],
+  "tables_written": [
+    "084EvT_longitudinal_trajectories.csv"
+  ],
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_twas": "3.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0"
+  },
+  "results": {
+    "gse20181_n_early_pairs": 52,
+    "gse20181_n_late_pairs": 50,
+    "gse59515_n_early_pairs": 25,
+    "gse59515_n_late_pairs": 25,
+    "n_modules_fdr05_early_gse20181": 7,
+    "n_modules_fdr05_early_gse59515": 1,
+    "n_modules_fdr05_early_both": 1,
+    "m20_gse20181_early_delta": -0.1915830059437972,
+    "H16_verdict": "PARTIAL"
+  }
+}

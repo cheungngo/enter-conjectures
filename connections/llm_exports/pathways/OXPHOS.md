@@ -1,9 +1,15 @@
 # Pathway Context Pack: OXPHOS (`PATHWAY:OXPHOS`)
-- Studies: 40 | Suites: 25
+- Studies: 48 | Suites: 31
 
 ## Claims
 - `CLM-011CvQ-000` (011CvQ/011C): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (011C v2.0.0, ENTER-SIS 4.4, outcome=REPLICATED_MULTI_OMIC, bot_MISS=0)', 'title': 'Mitochondrial Functional Specificity & OXPHOS-Adjusted MitoRNA'}`
 - `CLM-011CvQ-001` (011CvQ/011C): IMPLICATED_IN_STUDY_FINDING `{'study_id': '011CvQ', 'summary': 'PASS (011C v2.0.0, ENTER-SIS 4.4, outcome=REPLICATED_MULTI_OMIC, bot_MISS=0)'}`
+- `CLM-011DvN-000` (011DvN/011D): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (011D v1.0.0, ENTER-SIS 4.4, Rigor=A+, Evidence=E3, verdicts=SUPPORTED)', 'title': 'Parvalbumin (IN-PV) x OXPHOS (B01) Coupling (BrainSpan p=0.0409; Velmeshev IN-PV beta=+0.506 p=0.012)'}`
+- `CLM-011DvN-001` (011DvN/011D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '011DvN', 'summary': 'PASS (011D v1.0.0, ENTER-SIS 4.4, Rigor=A+, Evidence=E3, verdicts=SUPPORTED)'}`
+- `CLM-011DvO-000` (011DvO/011D): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (011D v1.0.0, ENTER-SIS 4.4, Rigor=B, Evidence=E2, verdicts=PARTIALLY_SUPPORTED)', 'title': 'Within-Cell OXPHOS-Translation Decoupling Under Strict QC Covariate Adjustment (FDR=0, 5 Nom)'}`
+- `CLM-011DvO-001` (011DvO/011D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '011DvO', 'summary': 'PASS (011D v1.0.0, ENTER-SIS 4.4, Rigor=B, Evidence=E2, verdicts=PARTIALLY_SUPPORTED)'}`
+- `CLM-011EvN-000` (011EvN/011E): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (011E v1.0.0, ENTER-SIS 4.4, Rigor=A, Evidence=E3, verdicts=SUPPORTED)', 'title': 'NAD-Redox-OXPHOS Conditional Partial-Correlation Network in ASD vs Control Cortex'}`
+- `CLM-011EvN-001` (011EvN/011E): IMPLICATED_IN_STUDY_FINDING `{'study_id': '011EvN', 'summary': 'PASS (011E v1.0.0, ENTER-SIS 4.4, Rigor=A, Evidence=E3, verdicts=SUPPORTED)'}`
 - `CLM-083DvF-000` (083DvF/083D): REPORTS_PRIMARY_FINDING `{'summary': '37/37 unit tests PASS; Live VM run 7/7 Ledgers PASS: SUPPORTED_CNS_ANCHORED_OXPHOS_GSH_COUPLING (All rho=+0.388, P=0.00535; Peripheral rho=+0.019, P=0.912); Fix D2 resolves Aim 4 CNS_Brain silent drop.', 'title': 'GTEx v8 (17,382 samples, 54 tissues) MitoCarta 3.0 Partition, SenMayo Trajectories & OXPHOS-GSH Flux'}`
 - `CLM-083DvF-001` (083DvF/083D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '083DvF', 'summary': '37/37 unit tests PASS; Live VM run 7/7 Ledgers PASS: SUPPORTED_CNS_ANCHORED_OXPHOS_GSH_COUPLING (All rho=+0.388, P=0.00535; Peripheral rho=+0.019, P=0.912); Fix D2 resolves Aim 4 CNS_Brain silent drop.'}`
 - `CLM-083FvF-000` (083FvF/083F): REPORTS_PRIMARY_FINDING `{'summary': 'Flagship MitoRNA Maintenance + OXPHOS Joint M0/M1/M2 Modeling (GSE164471 & GTEx v8 17,382) — Live 083F v2.0 empirical execution (2 datasets, 1 bot_MISS witnesses)', 'title': 'Flagship MitoRNA Maintenance + OXPHOS Joint M0/M1/M2 Modeling (GSE164471 & GTEx v8 17,382)'}`
@@ -16,14 +22,8 @@
 - `CLM-084CvL-001` (084CvL/084C): IMPLICATED_IN_STUDY_FINDING `{'study_id': '084CvL', 'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)'}`
 - `CLM-084DvM-000` (084DvM/084D): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084D-R2 v2.0, ENTER-SIS 4.4, exec=A, bio=A-, outcome=PARTIALLY_SUPPORTED)', 'title': 'Track III: 7-model nested OXPHOS-adjusted M02 divergence resolution'}`
 - `CLM-084DvM-001` (084DvM/084D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '084DvM', 'summary': 'COMPLETED (084D-R2 v2.0, ENTER-SIS 4.4, exec=A, bio=A-, outcome=PARTIALLY_SUPPORTED)'}`
+- `CLM-084EvR-000` (084EvR/084E): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (084E v1.0.0, ENTER-SIS 4.4, Exec=A+, Bio=A, buckets=SUPPORTED)', 'title': 'NAD+, OXPHOS and Mitochondrial Transcriptomic Divergence Across Platforms'}`
+- `CLM-084EvR-001` (084EvR/084E): IMPLICATED_IN_STUDY_FINDING `{'study_id': '084EvR', 'summary': 'PASS (084E v1.0.0, ENTER-SIS 4.4, Exec=A+, Bio=A, buckets=SUPPORTED)'}`
 - `CLM-087GvI-000` (087GvI/087G): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (087G v2.0.0, ENTER-SIS 4.4, outcome=REPLICATED_MULTI_OMIC, bot_MISS=0)', 'title': 'Cross-Tissue Bioenergetics (54 GTEx v8 OXPHOS->MitoRNA R2=0.393, CCT/TRiC r=0.917) & AnAge (n=1,023)'}`
 - `CLM-087GvI-001` (087GvI/087G): IMPLICATED_IN_STUDY_FINDING `{'study_id': '087GvI', 'summary': 'PASS (087G v2.0.0, ENTER-SIS 4.4, outcome=REPLICATED_MULTI_OMIC, bot_MISS=0)'}`
 - `CLM-091JvQ-000` (091JvQ/091J): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (091J v2.0.0, ENTER-SIS 4.4, outcome=REPLICATED_MULTI_OMIC, bot_MISS=0)', 'title': 'Mitochondrial, NAD & Redox Specificity (MitoCarta3: Plasticity Survives OXPHOS Residualization adj_p=0.0269)'}`
-- `CLM-091JvQ-001` (091JvQ/091J): IMPLICATED_IN_STUDY_FINDING `{'study_id': '091JvQ', 'summary': 'PASS (091J v2.0.0, ENTER-SIS 4.4, outcome=REPLICATED_MULTI_OMIC, bot_MISS=0)'}`
-- `CLM-091LvC-000` (091LvC/091L): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (091L v1.0.0, ENTER-SIS 4.4, outcome=REPLICATED_MULTI_OMIC, bot_MISS=0)', 'title': 'Human iPSC Psilocin Replication & Cross-Modal Plasticity Audit (Schmidt 2025: 1,396 DEGs, 5/48 Modules, OXPHOS z=+4.30)'}`
-- `CLM-091LvC-001` (091LvC/091L): IMPLICATED_IN_STUDY_FINDING `{'study_id': '091LvC', 'summary': 'PASS (091L v1.0.0, ENTER-SIS 4.4, outcome=REPLICATED_MULTI_OMIC, bot_MISS=0)'}`
-- `CLM-104BvP-000` (104BvP/104B): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (104B v2.0.0, ENTER-SIS 4.4, outcome=REFUTED_OR_NULL, bot_MISS=0)', 'title': 'NAD, OXPHOS & Mitochondrial Maintenance Specificity (Zero Overlap Across 9 Modules; 31/36 Null Post-OXPHOS)'}`
-- `CLM-104BvP-001` (104BvP/104B): IMPLICATED_IN_STUDY_FINDING `{'study_id': '104BvP', 'summary': 'PASS (104B v2.0.0, ENTER-SIS 4.4, outcome=REFUTED_OR_NULL, bot_MISS=0)'}`
-- `CLM-105BvE-000` (105BvE/105B): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_CONTEXT_DEPENDENT (105B-R2 v2.0.0, internal_grade=A, bot_MISS=0)', 'title': 'ER Calcium Handling & 108BvG OXPHOS-Adjustment Sign-Flip Sensitivity (6/18 Flips)'}`
-- `CLM-105BvE-001` (105BvE/105B): IMPLICATED_IN_STUDY_FINDING `{'study_id': '105BvE', 'summary': 'SUPPORTED_CONTEXT_DEPENDENT (105B-R2 v2.0.0, internal_grade=A, bot_MISS=0)'}`
-- `CLM-106BvP-000` (106BvP/106B): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_SINGLE_COHORT (106B-R2 v2.0.0, internal_grade=B, bot_MISS=1) — 16 Mito/OXPHOS/NAD/Redox modules + OXPHOS-adjusted residuals evaluated in GSE53987', 'title': 'Mitochondrial, OXPHOS, NAD & Redox Maintenance Residuals (16 Modules in GSE53987)'}`

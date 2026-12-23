@@ -1,0 +1,79 @@
+{
+  "study_id": "011DvZ",
+  "title": "3-Cohort Epigenomic DNAm Replication Across 48 BERM Modules",
+  "track": "Track 6",
+  "suite": "011D_v1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "datasets_used": [
+    "DS17_GSE53162",
+    "DS18_GSE53924",
+    "DS19_GSE38608",
+    "GPL13534_450K_Annotation"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_core.adjust_pvalues"
+  ],
+  "key_metrics": {
+    "n_cohorts": 3,
+    "n_cpgs_mapped": 25857,
+    "n_modules_meta": 48,
+    "n_meta_fdr05": 0,
+    "n_meta_nom05": 1,
+    "n_all_same_sign": 7,
+    "top_5_dnam_meta": [
+      {
+        "module": "M02",
+        "n_cohorts": 3,
+        "meta_delta_beta": -0.00551539679474571,
+        "meta_z": -2.1213285878552557,
+        "meta_p": 0.03389416021505485,
+        "meta_q": 0.996971280308276,
+        "all_cohorts_same_sign": 0
+      },
+      {
+        "module": "R03",
+        "n_cohorts": 3,
+        "meta_delta_beta": -0.004773050762345348,
+        "meta_z": -1.6792998459391586,
+        "meta_p": 0.09309362101758167,
+        "meta_q": 0.996971280308276,
+        "all_cohorts_same_sign": 0
+      },
+      {
+        "module": "R04",
+        "n_cohorts": 3,
+        "meta_delta_beta": -0.008229971434450926,
+        "meta_z": -1.639506683159572,
+        "meta_p": 0.10110777996559746,
+        "meta_q": 0.996971280308276,
+        "all_cohorts_same_sign": 0
+      },
+      {
+        "module": "D04",
+        "n_cohorts": 3,
+        "meta_delta_beta": -0.0017962315396958968,
+        "meta_z": -1.5170748756034274,
+        "meta_p": 0.12924778075165577,
+        "meta_q": 0.996971280308276,
+        "all_cohorts_same_sign": 0
+      },
+      {
+        "module": "M01",
+        "n_cohorts": 3,
+        "meta_delta_beta": -0.0053735116522128385,
+        "meta_z": -1.2805019574838907,
+        "meta_p": 0.20036865674946802,
+        "meta_q": 0.996971280308276,
+        "all_cohorts_same_sign": 0
+      }
+    ]
+  },
+  "output_files": [
+    "011DvZ/011DvZ_dnam_per_cohort_48modules.csv",
+    "011DvZ/011DvZ_dnam_3cohort_meta.csv"
+  ],
+  "typed_sentinels": []
+}

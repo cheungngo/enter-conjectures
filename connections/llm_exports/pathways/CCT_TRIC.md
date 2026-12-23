@@ -1,5 +1,5 @@
 # Pathway Context Pack: CCT_TRIC (`PATHWAY:CCT_TRIC`)
-- Studies: 11 | Suites: 11
+- Studies: 13 | Suites: 13
 
 ## Claims
 - `CLM-083FvG-000` (083FvG/083F): REPORTS_PRIMARY_FINDING `{'summary': 'CCT/TRiC Chaperonin 28-Pair Fisher-z Coordination (Donor Bootstrap CIs, Permutation Test & LOSO) — Live 083F v2.0 empirical execution (3 datasets, 0 bot_MISS witnesses)', 'title': 'CCT/TRiC Chaperonin 28-Pair Fisher-z Coordination (Donor Bootstrap CIs, Permutation Test & LOSO)'}`
@@ -8,6 +8,8 @@
 - `CLM-084CvO-001` (084CvO/084C): IMPLICATED_IN_STUDY_FINDING `{'study_id': '084CvO', 'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)'}`
 - `CLM-084DvS-000` (084DvS/084D): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084D-R2 v2.0, ENTER-SIS 4.4, exec=A+, bio=A, outcome=REPLICATED_MULTI_OMIC)', 'title': 'Track IV: CCT/TRiC stoichiometry & chromosome 1q22 (CCT3) dosage'}`
 - `CLM-084DvS-001` (084DvS/084D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '084DvS', 'summary': 'COMPLETED (084D-R2 v2.0, ENTER-SIS 4.4, exec=A+, bio=A, outcome=REPLICATED_MULTI_OMIC)'}`
+- `CLM-084EvO-000` (084EvO/084E): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (084E v1.0.0, ENTER-SIS 4.4, Exec=A+, Bio=A+, buckets=SUPPORTED)', 'title': 'CCT/TRiC Abundance Versus Subunit Coordination Across Ageing and Cancer'}`
+- `CLM-084EvO-001` (084EvO/084E): IMPLICATED_IN_STUDY_FINDING `{'study_id': '084EvO', 'summary': 'PASS (084E v1.0.0, ENTER-SIS 4.4, Exec=A+, Bio=A+, buckets=SUPPORTED)'}`
 - `CLM-087GvI-000` (087GvI/087G): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (087G v2.0.0, ENTER-SIS 4.4, outcome=REPLICATED_MULTI_OMIC, bot_MISS=0)', 'title': 'Cross-Tissue Bioenergetics (54 GTEx v8 OXPHOS->MitoRNA R2=0.393, CCT/TRiC r=0.917) & AnAge (n=1,023)'}`
 - `CLM-087GvI-001` (087GvI/087G): IMPLICATED_IN_STUDY_FINDING `{'study_id': '087GvI', 'summary': 'PASS (087G v2.0.0, ENTER-SIS 4.4, outcome=REPLICATED_MULTI_OMIC, bot_MISS=0)'}`
 - `CLM-104CvV-000` (104CvV/104C): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (104C v2.0.0, ENTER-SIS 4.4, outcome=REPLICATED_MULTI_OMIC, bot_MISS=0)', 'title': 'Molecular Ageing, DNA Repair, Polyamines, SRL/Ca2+ & CCT/TRiC Proteostasis (GSE65515, GSE242202)'}`
@@ -24,3 +26,4 @@
 - `CLM-111CvH-001` (111CvH/111C): IMPLICATED_IN_STUDY_FINDING `{'study_id': '111CvH', 'summary': 'NOT_SUPPORTED (outcomes=NOT_SUPPORTED,NOT_SUPPORTED)'}`
 - `CLM-111DvL-000` (111DvL/111D): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_INDEPENDENT_REPLICATION (outcomes=SUPPORTED_CONTEXT_DEPENDENT,SUPPORTED_INDEPENDENT_REPLICATION)', 'title': 'Eight-system proteostasis compensation beyond CCT/TRiC'}`
 - `CLM-111DvL-001` (111DvL/111D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '111DvL', 'summary': 'SUPPORTED_INDEPENDENT_REPLICATION (outcomes=SUPPORTED_CONTEXT_DEPENDENT,SUPPORTED_INDEPENDENT_REPLICATION)'}`
+- `CLM-113AvAB-000` (113AvAB/113A): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (113A-R1, ENTER-SIS 4.4, Rigor=B, Evidence=E2, verdicts=PARTIALLY_SUPPORTED)', 'title': 'CCT/TRiC Chaperonin (PD12) & Proteostasis Buffer Resilience Across PD Progression'}`

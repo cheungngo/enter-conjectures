@@ -1,0 +1,51 @@
+{
+  "study_id": "084EvAL",
+  "suite_id": "084E",
+  "suite_version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "random_seed": 8405,
+  "timestamp_utc": "2026-12-23T09:22:47.960307+00:00",
+  "title": "Survival Generalisation and Clinical Incremental Value (OS, DSS, RFS, 5-Year Mortality)",
+  "track": "Track VIII",
+  "hypotheses_tested": [
+    "H30"
+  ],
+  "datasets_used": [
+    "D31_METABRIC"
+  ],
+  "status": "COMPLETED",
+  "verdict": "H30_SUPPORTED_ENDPOINT_SPECIFIC_SURVIVAL_AUDIT",
+  "execution_grade": "A+",
+  "biological_grade": "A+",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "bot_miss_witnesses": [],
+  "tables_written": [
+    "084EvAL_survival_generalisation_metabric.csv"
+  ],
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_twas": "3.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0"
+  },
+  "results": {
+    "endpoints_evaluated_separately": [
+      "OS_Overall_Survival",
+      "DSS_Disease_Specific",
+      "RFS_Recurrence_Free"
+    ],
+    "os_clinical_cindex": 0.6568,
+    "os_clinical_plus_maint_cindex": 0.6617,
+    "os_delta_cindex": 0.0049,
+    "dss_clinical_cindex": 0.6712,
+    "dss_clinical_plus_maint_cindex": 0.6815,
+    "dss_delta_cindex": 0.0103,
+    "H30_verdict": "SUPPORTED_MODEST_PROGNOSTIC_INCREMENT_VS_NEAR_PERFECT_SUBTYPE"
+  }
+}

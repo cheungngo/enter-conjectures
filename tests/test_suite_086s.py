@@ -169,10 +169,10 @@ def test_10_suite_cli_verify_and_summary() -> None:
 
 def test_11_integrated_grader_v217_covers_086s_and_drift27() -> None:
     grader_dir = REPO_ROOT / "results" / "grader"
-    df_s = pd.read_csv(grader_dir / "study_grades_1232.csv")
-    _check(len(df_s) == 1232, f"Expected 659 graded studies, got {len(df_s)}")
+    df_s = pd.read_csv(grader_dir / "study_grades_1475.csv")
+    _check(len(df_s) == 1475, f"Expected 659 graded studies, got {len(df_s)}")
     s086 = df_s[df_s["suite"] == "086S"]
-    _check(len(s086) == 5, f"Expected 5 Suite 086S studies in study_grades_1232.csv, got {len(s086)}")
+    _check(len(s086) == 5, f"Expected 5 Suite 086S studies in study_grades_1475.csv, got {len(s086)}")
     df_d = pd.read_csv(grader_dir / "legacy_drift_audit.csv")
     _check("DRIFT-27" in set(df_d["issue_id"]), "Expected DRIFT-27 in legacy_drift_audit.csv")
 

@@ -1,0 +1,109 @@
+{
+  "study_id": "011DvW",
+  "title": "Locus / Driver-Removal & 12q12 Prior-Sensitivity Colocalization Audit",
+  "track": "Track 5",
+  "suite": "011D_v1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "datasets_used": [
+    "DS21_Zhang2025",
+    "DS22_ADHD",
+    "DS23_Grove_ASD",
+    "DS25_F3_Neurodev"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_coloc(Wakefield_ABF_5point_prior_grid)",
+    "enter_ldsc(dense_LD_exclusion)"
+  ],
+  "key_metrics": {
+    "n_locus_pair_prior_evals": 100,
+    "n_default_p12_PP_H4_ge_080": 2,
+    "n_default_p12_PP_H3_ge_080": 0,
+    "12q12_summary_p12_1e5": [
+      {
+        "trait1": "Earlier_ASD",
+        "trait2": "Later_ASD",
+        "n_snps": 8433,
+        "min_p1": 0.000243258250763305,
+        "min_p2": 5.5811433815346e-05,
+        "PP_H3": 0.10385871636606281,
+        "PP_H4": 0.00862654234890085
+      },
+      {
+        "trait1": "ASD_Grove",
+        "trait2": "ADHD_2022",
+        "n_snps": 20827,
+        "min_p1": 0.0003598,
+        "min_p2": 2.175e-05,
+        "PP_H3": 0.310124425783344,
+        "PP_H4": 0.014086179586173829
+      },
+      {
+        "trait1": "ASD_Grove",
+        "trait2": "F3_Neurodev",
+        "n_snps": 10098,
+        "min_p1": 0.0005715,
+        "min_p2": 0.002481662,
+        "PP_H3": 0.02734617637630168,
+        "PP_H4": 0.005546423482937178
+      },
+      {
+        "trait1": "Later_ASD",
+        "trait2": "ADHD_2022",
+        "n_snps": 8377,
+        "min_p1": 5.5811433815346e-05,
+        "min_p2": 2.175e-05,
+        "PP_H3": 0.2622672154760822,
+        "PP_H4": 0.03126568545901347
+      }
+    ],
+    "top_coloc_hits": [
+      {
+        "locus": "20p11.22",
+        "trait1": "ASD_Grove",
+        "trait2": "F3_Neurodev",
+        "n_snps": 1634,
+        "PP_H3": 0.14064429295761832,
+        "PP_H4": 0.8592444807726077
+      },
+      {
+        "locus": "17q21.31",
+        "trait1": "ASD_Grove",
+        "trait2": "F3_Neurodev",
+        "n_snps": 1461,
+        "PP_H3": 0.14537322839729502,
+        "PP_H4": 0.8323100161236349
+      },
+      {
+        "locus": "20p11.22",
+        "trait1": "Earlier_ASD",
+        "trait2": "Later_ASD",
+        "n_snps": 1495,
+        "PP_H3": 0.07860117549764441,
+        "PP_H4": 0.7781148459071675
+      },
+      {
+        "locus": "20p11.22",
+        "trait1": "Later_ASD",
+        "trait2": "ADHD_2022",
+        "n_snps": 1480,
+        "PP_H3": 0.24045690566531586,
+        "PP_H4": 0.7595428482143024
+      },
+      {
+        "locus": "20p11.22",
+        "trait1": "ASD_Grove",
+        "trait2": "ADHD_2022",
+        "n_snps": 4047,
+        "PP_H3": 0.2574096602088985,
+        "PP_H4": 0.7425342585068523
+      }
+    ]
+  },
+  "output_files": [
+    "011DvW/011DvW_locus_coloc_prior_sensitivity.csv"
+  ],
+  "typed_sentinels": []
+}

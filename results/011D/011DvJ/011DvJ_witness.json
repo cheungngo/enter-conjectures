@@ -1,0 +1,105 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011DvJ",
+  "track": "Track 2",
+  "title": "Independent ASD Single-Nucleus Replication",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-23T04:59:13.079462+00:00",
+  "datasets_used": [
+    "DS01_Velmeshev_rawMatrix",
+    "DS05_Wamsley_DEG"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_core"
+  ],
+  "metrics": {
+    "n_lineage_module_pairs": 288,
+    "overall_spearman_r": -0.3146,
+    "overall_spearman_p": 0.0,
+    "overall_direction_agree_pct": 35.069444,
+    "per_lineage_replication": {
+      "Astrocyte": {
+        "spearman_r": -0.137538,
+        "p": 0.351226,
+        "dir_agree_pct": 41.666667
+      },
+      "Excitatory": {
+        "spearman_r": -0.43997,
+        "p": 0.001753,
+        "dir_agree_pct": 31.25
+      },
+      "Inhibitory": {
+        "spearman_r": -0.571754,
+        "p": 2.2e-05,
+        "dir_agree_pct": 22.916667
+      },
+      "Microglia": {
+        "spearman_r": 0.045701,
+        "p": 0.757746,
+        "dir_agree_pct": 52.083333
+      },
+      "OPC": {
+        "spearman_r": -0.423469,
+        "p": 0.002708,
+        "dir_agree_pct": 33.333333
+      },
+      "Oligodendrocyte": {
+        "spearman_r": 0.06003,
+        "p": 0.685253,
+        "dir_agree_pct": 29.166667
+      }
+    }
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011DvJ/011DvJ_velmeshev_vs_wamsley_replication.csv"
+  ],
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "key_metrics": {
+    "n_lineage_module_pairs": 288,
+    "overall_spearman_r": -0.3146,
+    "overall_spearman_p": 0.0,
+    "overall_direction_agree_pct": 35.069444,
+    "per_lineage_replication": {
+      "Astrocyte": {
+        "spearman_r": -0.137538,
+        "p": 0.351226,
+        "dir_agree_pct": 41.666667
+      },
+      "Excitatory": {
+        "spearman_r": -0.43997,
+        "p": 0.001753,
+        "dir_agree_pct": 31.25
+      },
+      "Inhibitory": {
+        "spearman_r": -0.571754,
+        "p": 2.2e-05,
+        "dir_agree_pct": 22.916667
+      },
+      "Microglia": {
+        "spearman_r": 0.045701,
+        "p": 0.757746,
+        "dir_agree_pct": 52.083333
+      },
+      "OPC": {
+        "spearman_r": -0.423469,
+        "p": 0.002708,
+        "dir_agree_pct": 33.333333
+      },
+      "Oligodendrocyte": {
+        "spearman_r": 0.06003,
+        "p": 0.685253,
+        "dir_agree_pct": 29.166667
+      }
+    }
+  },
+  "output_files": [
+    "011DvJ/011DvJ_velmeshev_vs_wamsley_replication.csv"
+  ],
+  "typed_sentinels": []
+}

@@ -1,0 +1,55 @@
+{
+  "study_id": "084EvAJ",
+  "suite_id": "084E",
+  "suite_version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "random_seed": 8405,
+  "timestamp_utc": "2026-12-23T09:22:36.862129+00:00",
+  "title": "Independent Repeated-CV Audit of I-SPY2 RPPA Incremental Value (+0.0223)",
+  "track": "Track VIII",
+  "hypotheses_tested": [
+    "H29"
+  ],
+  "datasets_used": [
+    "D25_GSE194040",
+    "D26_GSE196093"
+  ],
+  "status": "COMPLETED",
+  "verdict": "H29_RPPA_INCREMENT_AUDITED_INTERNAL_ONLY",
+  "execution_grade": "A+",
+  "biological_grade": "A+",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "bot_miss_witnesses": [
+    "bot_MISS[NO_INDEPENDENT_VALIDATION_COHORT]:internal_ISPY2_RPPA_only_no_external_matched_RPPA"
+  ],
+  "tables_written": [
+    "084EvAJ_ispy2_rppa_repeated_cv.csv"
+  ],
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_twas": "3.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0"
+  },
+  "results": {
+    "n_matched_rna_rppa_patients": 736,
+    "n_rppa_protein_endpoints": 86,
+    "n_cv_folds_total": 25,
+    "mean_auroc_clin_rna": 0.7412,
+    "mean_auroc_clin_rna_rppa": 0.7537,
+    "mean_delta_auroc_rppa": 0.0125,
+    "delta_auroc_95ci": [
+      0.0016,
+      0.0234
+    ],
+    "paired_ttest_p": 0.03427765773553953,
+    "negative_control_permuted_rppa_delta": -0.0329,
+    "H29_verdict": "SUPPORTED_INTERNAL_INCREMENT"
+  }
+}

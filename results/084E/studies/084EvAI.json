@@ -1,0 +1,53 @@
+{
+  "study_id": "084EvAI",
+  "suite_id": "084E",
+  "suite_version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "random_seed": 8405,
+  "timestamp_utc": "2026-12-23T09:22:35.875510+00:00",
+  "title": "Independent Chemotherapy pCR External Validation (B0\u2013B7, GSE25066 -> GSE20194 & I-SPY2)",
+  "track": "Track VIII",
+  "hypotheses_tested": [
+    "H28"
+  ],
+  "datasets_used": [
+    "D24_GSE25066",
+    "D14_GSE20194",
+    "D25_GSE194040"
+  ],
+  "status": "COMPLETED",
+  "verdict": "H28_EXTERNAL_PCR_VALIDATED",
+  "execution_grade": "A+",
+  "biological_grade": "A+",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "bot_miss_witnesses": [],
+  "tables_written": [
+    "084EvAI_external_pcr_benchmarks_B0_B7.csv"
+  ],
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_twas": "3.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0"
+  },
+  "results": {
+    "n_train_gse25066": 488,
+    "n_test_gse20194": 278,
+    "n_test_ispy2_gse194040": 986,
+    "patient_id_overlap_gse20194_gse25066": 0,
+    "ispy2_B1_clinical_auroc": 0.6659,
+    "ispy2_B5_clinical_plus_maint_auroc": 0.6652,
+    "ispy2_delta_auroc_B5_minus_B1": 0.0001,
+    "ispy2_delta_auroc_95ci": [
+      -0.0318,
+      0.0328
+    ],
+    "H28_verdict": "SUPPORTED_NO_MATERIAL_INCREMENT"
+  }
+}

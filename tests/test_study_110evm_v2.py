@@ -98,8 +98,8 @@ def test_8_110evm_v2_portability_dual_manifest_and_grader_v248() -> None:
     from enter_conjectures_grader import __version__ as grader_version
 
     root = Path(__file__).resolve().parents[1]
-    _check(enter_conjectures.__version__ == "68.0.0", f"Expected v63.0.0, got {enter_conjectures.__version__}")
-    _check(grader_version == "2.52.0", f"Expected grader v2.48.0, got {grader_version}")
+    _check(enter_conjectures.__version__ == "76.0.0", f"Expected v63.0.0, got {enter_conjectures.__version__}")
+    _check(grader_version == "2.60.0", f"Expected grader v2.48.0, got {grader_version}")
 
     pkg_dir = root / "src" / "enter_conjectures" / "suite_110e" / "study_110evm_v2"
     py_files = sorted(pkg_dir.glob("*.py"))
@@ -116,4 +116,4 @@ def test_8_110evm_v2_portability_dual_manifest_and_grader_v248() -> None:
 
     drifts = json.loads((root / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))["issues"]
     _check("DRIFT-58" in {d["issue_id"] for d in drifts}, "DRIFT-58 missing from legacy_drift_audit.json")
-    _check(len(drifts) >= 62, f"Expected >= 62 drift issues, got {len(drifts)}")
+    _check(len(drifts) >= 66, f"Expected >= 66 drift issues, got {len(drifts)}")

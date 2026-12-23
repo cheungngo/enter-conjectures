@@ -1,0 +1,65 @@
+audit_id,study_id,check,status
+W01,011Ev0,72-module freeze & zero label drift,PASS
+W02,011Ev0,Public-data-only compliance (0 synthetic observations),PASS
+W03,011Ev0,Missing-as-zero prohibition enforced,PASS
+W04,011Ev0,Strict RFC 8259 JSON allow_nan=False across all witnesses,PASS
+W05,011Ev0,Donor overlap quarantine matrix locked,PASS
+W06,011Ev0,CGR 8-gene canonical anchor & 12 negative-control families locked,PASS
+W07,011Ev0,Stage-2 multi-GB typed sentinels (bot_MISS) explicit,PASS
+W08,011EvA,BrainCloud GSE30272 external generalization M0-M6 verified,PASS
+W09,011EvA,BrainSpan -> BrainCloud cross-cohort transfer rho > 0.70,PASS
+W10,011EvA,Random matched null models M5/M6 benchmarked,PASS
+W11,011EvB,72-module BrainSpan vs BrainCloud trajectory concordance,PASS
+W12,011EvC,Cell-composition residualization in developmental trajectories,PASS
+W13,011EvD,KCC2-NKCC1 linear vs log2(PCW) vs cubic spline reconciliation,PASS
+W14,011EvD,Perinatal jump replicated in both BrainSpan & BrainCloud,PASS
+W15,011EvE,Development vs adult ageing reversal tested in 2 cohorts,PASS
+W16,011EvF,Velmeshev vs Wamsley canonical marker sign audit,PASS
+W17,011EvF,Velmeshev vs Wamsley vs spatialLIBD 3-way gene LFC audit,PASS
+W18,011EvG,Donor-level cell-type composition shift FDR audit,PASS
+W19,011EvH,Microglial 4-state donor-level Welch & BH-FDR audit,PASS
+W20,011EvI,Excitatory vs Inhibitory donor-level lineage vulnerability,PASS
+W21,011EvJ,Sex + age covariate adjustment sign-preservation audit,PASS
+W22,011EvK,"Astrocytic triad Fisher-z + 1,000 donor permutations + LODO",PASS
+W23,011EvL,IN-PV OXPHOS load rank & nuclear RNA technical boundary check,PASS
+W24,011EvM,Chloride-energetic co-maturation across 3 cortical datasets,PASS
+W25,011EvN,Regularized precision-matrix partial-correlation network,PASS
+W26,011EvO,Lactate & purinergic spatial coupling in ASD Visium,PASS
+W27,011EvP,Direct ASD DLPFC Visium 72x9 spatial atlas (648 tests),PASS
+W28,011EvP,LSIM vs LAM aggregation concordance (rho > 0.95),PASS
+W29,011EvQ,"Cortical depth domain stratification (L1, L2/3, L5/6, WM)",PASS
+W30,011EvR,OPC-Myelin WM vs GM spatial gradient in ASD vs CTL,PASS
+W31,011EvS,Neurovascular V01-V06 Vasc-domain specificity sanity check,PASS
+W32,011EvT,"Spatial technical QC (nspots, UMI, chrM, RIN) adjustment",PASS
+W33,011EvT,"1,000 exact donor-level permutations on top 20 spatial signals",PASS
+W34,011EvU,PXD048017 BA9 proteome mzIdentML decoy exclusion,PASS
+W35,011EvU,"UniProt->HGNC mapping of 5,198 BA9 proteins (72/72 modules)",PASS
+W36,011EvV,Domain-level Child->Adult proteome maturation aggregation,PASS
+W37,011EvW,BA9 proteome vs BrainCloud mRNA adult-vs-child concordance,PASS
+W38,011EvW,"Gandal WholeCortex (4,223 genes) vs spatialLIBD alignment",PASS
+W39,011EvX,MitoCarta 3.0 (149 pathways) Complex I-V stoichiometry audit,PASS
+W40,011EvY,GSE113834 donor-paired ELUTED-WASH poly(A) index,PASS
+W41,011EvZ,Earlier vs Later ASD GWAS shared-SNP Z-score reproduction,PASS
+W42,011EvAA,72-module ASD genetic enrichment with hg19RefSeq coordinates,PASS
+W43,011EvAB,8-trait cross-psychiatric shared-liability matrix,PASS
+W44,011EvAC,Velmeshev developmental cell-type genetic specificity,PASS
+W45,011EvAD,enter_coloc 3.1.0 brain eQTL colocalization atlas (100 loci),PASS
+W46,011EvAD,Walker2019 23.25GB fetal sQTL Stage-2 sentinel,PASS_STAGE2_SENTINEL
+W47,011EvAE,"Coloc multi-prior sensitivity (p12 = 1e-6, 1e-5, 1e-4)",PASS
+W48,011EvAF,Cross-disorder 8-trait x 72-module specificity matrix,PASS
+W49,011EvAG,Rare monogenic ASD panel x common GWAS convergence,PASS
+W50,011EvAH,"GSE204682 open-chromatin TSS peaks (304,034 peaks)",PASS
+W51,011EvAH,GSE168408 22.2GB snATAC Stage-2 sentinel,PASS_STAGE2_SENTINEL
+W52,011EvAI,4-cohort ASD cortical 450K DNAm (incl. new GSE80017),PASS
+W53,011EvAI,Promoter (<0.25) vs Gene-Body (>0.75) sign cancellation test,PASS
+W54,011EvAJ,4-cohort DNAm epigenetic variance ratio audit,PASS
+W55,011EvAK,Parikshak & Voineagu WGCNA x BERM-R Fisher exact tests,PASS
+W56,011EvAL,RBP x GSE113834 PolyA x PXD048017 proteome convergence,PASS
+W57,011EvAM,"GSE250378 ASDCROP 401,504 DE rows across 23 perturbations",PASS
+W58,011EvAM,CHOOSE 12.1GB Stage-2 sentinel explicitly logged,PASS_STAGE2_SENTINEL
+W59,011EvAN,Multi-gene ASD perturbation pairwise convergence test,PASS
+W60,011EvAO,SHANK3 (2242-5 vs H9) vs CNTNAP2 (MUT vs WT) transportability,PASS
+W61,011EvAP,Organoid & ASDCROP vs Human ASD Cortex external validity,PASS
+W62,011EvAS,"CGR 10,000 matched negative-control panel specificity",PASS
+W63,011EvAV,Blood-brain compartment quarantine enforced,PASS
+W64,011EvAX,openFDA FAERS medicinalproduct vs openfda.generic_name reconciliation,PASS

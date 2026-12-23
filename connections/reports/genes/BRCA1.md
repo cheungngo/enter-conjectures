@@ -1,7 +1,7 @@
 # GENE Dossier: BRCA1
 
 - **Canonical ID:** `GENE:BRCA1`
-- **Studies:** 11 | **Suites:** 7
+- **Studies:** 12 | **Suites:** 8
 
 ## Linked Atomic Claims
 - `CLM-083FvM-000` (`083FvM` / `083F`): REPORTS_PRIMARY_FINDING `{'summary': 'Amphibian BRCA1-BARD1 Comparative Genomic & Annotation Completeness Audit (Explicit Evidence Categories) — Live 083F v2.0 empirical execution (2 datasets, 1 bot_MISS witnesses)', 'title': 'Amphibian BRCA1-BARD1 Comparative Genomic & Annotation Completeness Audit (Explicit Evidence Categories)'}`
@@ -10,6 +10,8 @@
 - `CLM-084CvD-001` (`084CvD` / `084C`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '084CvD', 'summary': 'COMPLETED_WITH_TYPED_MISSINGNESS (084C v2.0.0, internal_grade=B-, bot_MISS=1)'}`
 - `CLM-084CvK-000` (`084CvK` / `084C`): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)', 'title': 'BRCA1-BARD1 Coordination, DNA Repair & Replication Fidelity (M15-M18)'}`
 - `CLM-084CvK-001` (`084CvK` / `084C`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '084CvK', 'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)'}`
+- `CLM-084EvK-000` (`084EvK` / `084E`): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (084E v1.0.0, ENTER-SIS 4.4, Exec=A+, Bio=A, buckets=PARTIAL_OR_CONTEXT_DEPENDENT)', 'title': 'Normal, BRCA1-Associated Preneoplastic and Malignant Mammary Luminal Cell Atlas'}`
+- `CLM-084EvK-001` (`084EvK` / `084E`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '084EvK', 'summary': 'PASS (084E v1.0.0, ENTER-SIS 4.4, Exec=A+, Bio=A, buckets=PARTIAL_OR_CONTEXT_DEPENDENT)'}`
 - `CLM-108HvP-000` (`108HvP` / `108Hv`): REPORTS_PRIMARY_FINDING `{'summary': 'NCBI Datasets v2 confirms GCA_054668525.1 (Spea multiplicata) is an unannotated GenBank assembly (annotation_present=False, scaffold_N50=110727404); across Amphibia (taxon 8292), BRCA1 is present in 0 RefSeq species, BARD1 in 0, BRCA2 in 0, and RAD51 in 0 — supporting an annotation-gap artifact rath', 'title': 'Suite 108Hv Study (108HvP)'}`
 - `CLM-108HvP-001` (`108HvP` / `108Hv`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '108HvP', 'summary': 'NCBI Datasets v2 confirms GCA_054668525.1 (Spea multiplicata) is an unannotated GenBank assembly (annotation_present=False, scaffold_N50=110727404); across Amphibia (taxon 8292), BRCA1 is present in 0 RefSeq species, BAR'}`
 - `CLM-108IvP-000` (`108IvP` / `108I`): REPORTS_PRIMARY_FINDING `{'summary': 'Amphibian BRCA1/BARD1 Syntenic Loss & Live NCBI Datasets v2 / Ensembl Compara Audit — SPEA_UNANNOTATED_CONFIRMED_LIVE_BRCA1_BARD1_COLOSS_JACCARD_0_924', 'title': 'Amphibian BRCA1/BARD1 Syntenic Loss & Live NCBI Datasets v2 / Ensembl Compara Audit'}`
@@ -22,5 +24,3 @@
 - `CLM-109BvB-001` (`109BvB` / `109B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '109BvB', 'summary': 'Evolutionary BRCA1/BARD1 Architecture & Human Cancer Dependencies [REPLICATED, Legacy Grade A]'}`
 - `CLM-109BvB-ortholog-entergeno-000` (`109BvB-ortholog-entergeno` / `ENTERGENO3`): REPORTS_PRIMARY_FINDING `{'summary': 'Annotation-Aware Amphibian BRCA1/BARD1/NBR1 Homeolog (.L/.S) Resolution Re-Check [EMPIRICAL_DEPOSITED_REPLAY, R6]', 'title': 'Annotation-Aware Amphibian BRCA1/BARD1/NBR1 Homeolog (.L/.S) Resolution Re-Check'}`
 - `CLM-109BvB-ortholog-entergeno-001` (`109BvB-ortholog-entergeno` / `ENTERGENO3`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '109BvB-ortholog-entergeno', 'summary': 'Annotation-Aware Amphibian BRCA1/BARD1/NBR1 Homeolog (.L/.S) Resolution Re-Check [EMPIRICAL_DEPOSITED_REPLAY, R6]'}`
-- `CLM-EGC-sci-19-entergeno-000` (`EGC-sci-19-entergeno` / `ENTERGENO3`): REPORTS_PRIMARY_FINDING `{'summary': 'Amphibian BRCA1 Evolutionary Forensic & Homeolog Verification [EMPIRICAL_DEPOSITED_REPLAY, R6]', 'title': 'Amphibian BRCA1 Evolutionary Forensic & Homeolog Verification'}`
-- `CLM-EGC-sci-19-entergeno-001` (`EGC-sci-19-entergeno` / `ENTERGENO3`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'EGC-sci-19-entergeno', 'summary': 'Amphibian BRCA1 Evolutionary Forensic & Homeolog Verification [EMPIRICAL_DEPOSITED_REPLAY, R6]'}`

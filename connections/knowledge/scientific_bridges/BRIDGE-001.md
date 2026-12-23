@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 45 across 26 suites (011C, 083F, 083H, 084D, 086S, 087G, 091J, 091K, 091L, 104C, 104D, 105B)
+- **Matched Live Studies:** 49 across 30 suites (011C, 011D, 011E, 083F, 083H, 084D, 086S, 087G, 091J, 091K, 091L, 104C)
 
 ## Summary
 Connects cardiac sarcalumenin (SRL) isoform switching with neurodegenerative (MAPT/BIN1) and innate-immune (OAS1) splicing mechanisms, establishing RNA splicing as a cross-organ causal axis.
@@ -21,15 +21,15 @@ Connects cardiac sarcalumenin (SRL) isoform switching with neurodegenerative (MA
 - `108JvA` (108J, rigor=S1_GOLD/100.0, finding=A+): Exact SRL Predecessor Reconstruction (108IvC -> EC-001 -> 108J)
 - `108JvF` (108J, rigor=S1_GOLD/100.0, finding=A+): Bulk Cardiac SRL Replication Across Independent Human HCM, DCM & ICM Cohorts
 - `110GvD` (110G, rigor=S1_GOLD/100.0, finding=A+): TDP-43 Cryptic Splicing, Full-Length Isoforms and Selective Motor-Neuron Vulnerability
-- `EGC-sci-14-entergeno` (ENTERGENO3, rigor=S1_GOLD/100.0, finding=A+): SOCE / SRL Multi-Omics Triangulation Across Muscle Transcriptome & Methylome
+- `112DvX` (112D, rigor=S1_GOLD/100.0, finding=A+): Live GTEx v2 sQTL (6/16 Genes, 964 sQTLs) & eQTL/sQTL Non-Conflation Enforcement
 
 ## Contradictory / Opposing Evidence
-- `TENS-0016`
-- `TENS-0086`
-- `TENS-0087`
+- `TENS-0019`
+- `TENS-0089`
+- `TENS-0090`
 
 ## Missing Evidence & Bottlenecks
-- 11 matched studies carry bot_MISS tokens requiring primary artifact resolution
+- 12 matched studies carry bot_MISS tokens requiring primary artifact resolution
 
 ## Alternative Explanations
 - Tissue-specific LD proxies mimicking shared splicing QTLs

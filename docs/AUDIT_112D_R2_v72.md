@@ -1,0 +1,14 @@
+# Forensic Audit & Upgrade Report — Suite `112D-R2` (`v2.0.0` In-Place Upgrade, `enter-conjectures v72.0.0`, `DRIFT-66`)
+
+- **Suite**: `112D` (`112D-R2`, `v2.0.0`, in-place upgrade from `112D-R1`) — Direct-Exposure Non-Nutritive Sweetener Genomics, Neuroendocrine Resilience & Human Genetic Susceptibility Atlas (`33` live open-access studies `112Dv0` + `112DvA`–`112DvAF`, `10/10` `cheungngo/enter-genomics` packages live, CGR-v2 *Synapse Ledger* roles & PK-reach firewalls, `NNSLedger v4.1` `161,280` slots / `2,812` measured, `ENTER-KIS 1.1` graph `110` nodes / `40` edges, `32` 300-DPI PNG + `32` SVG figures, `104` sealed files).
+- **Governance**: `ENTER-SIS 4.4` + `ENTER-KIS 1.1` (`PUBLIC_DATA_ONLY=True`, `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=False`, `MISSING_AS_ZERO=False`, `BAR_INCREMENT=0`, strict RFC-8259 JSON `allow_nan=False`, dual-mode zero-bare-`assert` `pytest`).
+- **Grader & Knowledge Graph Integration**: `enter-conjectures-grader v2.56.0` (`DRIFT-66`, `1,351` studies across `66` suites) + `enter-connections v1.0.0` (`ENTER-KIS 1.0`, `30/30` PASS).
+
+## Six Major `112D-R1` → `112D-R2` Scientific & Algorithmic Upgrades + Repo Hardening (`D112D2-1`–`D112D2-4`)
+
+| ID | Defect / Gap Resolved | Resolution in `v72.0.0` |
+|---|---|---|
+| `D112D2-1` | `step2_track1_intestinal.py` (3) and `step3_tracks2_4_exp.py` (7) plus Notebook cells 6 & 8 contained 10 bare `assert` statements (stripped under `python3 -O`) | Replaced all 10 bare `assert`s with explicit `RuntimeError` raises across `src/enter_conjectures/suite_112d/` (`8` files) and `notebooks/Programme_112D_R2_33Studies.ipynb` (`15` cells AST-verified, 0 bare asserts, 0 forbidden paths). |
+| `D112D2-2` | `SHA256_MANIFEST_112D_R2.json` lacked `n_files`, `entries`, and flat `sha256` lookup dict | Verified all `104/104` byte-identical sealed artifacts and upgraded `results/112D/SHA256_MANIFEST_112D_R2.json` to full dual-schema `ENTER-SHA256-MANIFEST/2.0`. |
+| `D112D2-3` | Live scientific breakthroughs over `112D-R1`: `112DvJ` fixed (`n=54` live rat–mouse orthologs, `dHPC`–Amyg `ρ=0.3844`); Track V (`112DvQ`–`U`) upgraded to live `GSE50244` (`77` human islet donors, `enter_cell.donor_clustered_ols(CR2)`, `S1`–`S4` KW `p=0.0218`); `112DvW`–`X` replaced HTTP-410 EBI with live GTEx v2 (`14/16` eQTL, `6/16` sQTL, `14/14` Fieller, `enter_coloc` exact ABF); `112DvN` verified `42` live ENA 16S runs; `112DvZ` added 54-tissue GTEx covariance | Updated `studies/112D_run_suite.py`, `tests/test_suite_112d.py` (`16/16` dual-mode PASS), and `_extract_112d` in Grader `v2.56.0` (`DRIFT-66`). |
+| `D112D2-4` | `enter-connections` knowledge graph (`ENTER-KG`) needed re-execution on upgraded `112D-R2` grades | Executed `enter-connections` full 15-stage pipeline live on all `1,351` studies across `66` suites (`30/30` `ENTER-KIS 1.0`, `10/10` benchmarks). |

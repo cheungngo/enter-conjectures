@@ -1,0 +1,31 @@
+{
+  "study_id": "011DvU",
+  "title": "Cortical eQTL/sQTL & Isoform-Weighted BrainSpan TWAS Audit",
+  "track": "Track 5",
+  "suite": "011D_v1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "datasets_used": [
+    "GTEx_v8_Portal_API_v2_Brain_Cortex",
+    "DS07_BrainSpan"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_twas(audit_contract)",
+    "enter_core"
+  ],
+  "key_metrics": {
+    "n_anchor_genes_queried": 17,
+    "n_with_brain_cortex_eqtl": 5,
+    "n_with_brain_cortex_sqtl": 4,
+    "total_eqtls_retrieved": 518,
+    "total_sqtls_retrieved": 543
+  },
+  "output_files": [
+    "011DvU/011DvU_gtex_v8_brain_cortex_eqtl_sqtl.csv"
+  ],
+  "typed_sentinels": [
+    "bot_MISS[DS13_WALKER2019_23GB_STAGE2_EXCEEDS_VM_TMP]"
+  ]
+}

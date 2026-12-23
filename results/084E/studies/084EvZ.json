@@ -1,0 +1,50 @@
+{
+  "study_id": "084EvZ",
+  "suite_id": "084E",
+  "suite_version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "random_seed": 8405,
+  "timestamp_utc": "2026-12-23T09:18:21.201238+00:00",
+  "title": "Cross-Platform Replication of Primary-Metastatic Differences (Paired vs Unpaired)",
+  "track": "Track VI",
+  "hypotheses_tested": [
+    "H21"
+  ],
+  "datasets_used": [
+    "D15_GSE173661",
+    "D16_GSE125989",
+    "D18_GSE52604",
+    "D19_GSE43837"
+  ],
+  "status": "COMPLETED",
+  "verdict": "CROSS_PLATFORM_REPLICATION_QUANTIFIED",
+  "execution_grade": "A+",
+  "biological_grade": "A",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "bot_miss_witnesses": [],
+  "tables_written": [
+    "084EvZ_cross_platform_metastatic.csv"
+  ],
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_twas": "3.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0"
+  },
+  "results": {
+    "paired_rnaseq_vs_paired_affy_r": 0.7157,
+    "paired_rnaseq_vs_unpaired_gse43837_r": null,
+    "paired_rnaseq_vs_unpaired_gse52604_r": 0.6292,
+    "gse43837_n_bm": 0,
+    "gse43837_n_prim": 38,
+    "gse52604_n_bbm": 35,
+    "gse52604_n_normal_brain": 10,
+    "gse52604_n_normal_breast": 10
+  }
+}

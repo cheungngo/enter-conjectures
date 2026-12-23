@@ -4,34 +4,36 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L2_OBSERVATIONAL_ASSOCIATION`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 166 across 49 suites (011C, 074D, 082A, 083D, 083E, 083F, 083G, 083H, 084C, 084D, 087G, 091J)
+- **Matched Live Studies:** 215 across 55 suites (011C, 011D, 011E, 074D, 082A, 083D, 083E, 083F, 083G, 083H, 084C, 084D)
 
 ## Summary
 Links ER calcium buffering and glutamatergic signaling across schizophrenia, spatial neurogenomics, and ALS/FTLD vulnerability models.
 
 ## Supporting Studies (Top Matched)
 - `011CvS` (011C, rigor=S1_GOLD/100.0, finding=B): Cross-Disorder Cortical Specificity (GSE53987: SCZ, BD, MDD)
+- `011DvAF` (011D, rigor=S1_GOLD/100.0, finding=A+): Master 64-Hypothesis Adjudication (46 Supp, 10 Ref, 6 Part, 2 Sentinel) & GraphML Atlas (155n/122e)
+- `011DvQ` (011D, rigor=S1_GOLD/100.0, finding=B): Ribosome (B04) QC Confounder Audit (0/5 Lineages ASD p<0.05) & ISR Coupling (3/5 Lineages)
+- `011DvS` (011D, rigor=S1_GOLD/100.0, finding=A+): Earlier vs Later-Diagnosed ASD Bivariate LDSC (rg=0.416; Later>Earlier F4 +0.421, pFactor +0.385, ADHD +0.355)
+- `011EvAT` (011E, rigor=S1_GOLD/100.0, finding=A+): CGR Anchor Leave-One-Gene-Out (LOGO) Driver & Redundancy Forensics
+- `011EvAU` (011E, rigor=S1_GOLD/100.0, finding=D): Cross-Disorder CGR Anchor Genetic Specificity Matrix (8 GWAS Traits)
+- `011EvAZ` (011E, rigor=S1_GOLD/100.0, finding=A+): Master Multimodal GraphML Evidence Atlas & Dual-Schema ENTER-SHA256-MANIFEST/2.0
+- `011EvK` (011E, rigor=S1_GOLD/100.0, finding=A+): Formal Differential-Correlation Test of the Astrocytic Glutamate-Bioenergetic-Redox Triad
 - `074DvF` (074D, rigor=S1_GOLD/100.0, finding=A+): Artery 450K Epigenetics (GSE46394 Clock t=10.19, GW Promoter Silencing n=17,053) & 6-Arm Master Convergence Ledger (v5.0)
 - `082AvF` (082A, rigor=S1_GOLD/100.0, finding=A+): 5-Cohort Peripheral Blood Meta-Analysis, Paired Ex Vivo LPS Bioenergetic Lockdown & 4-to-1 LOCO Transfer (v6.0)
 - `083DvG` (083D, rigor=S1_GOLD/100.0, finding=A+): OpenFDA FAERS/CAERS/SPL, CT.gov v2 True-Denominator AEs, DDInter & Norén Omega DDI Audit
 - `084CvC` (084C, rigor=S1_GOLD/100.0, finding=D): MDD x Breast Cancer Cross-Trait Geometry, EO/LO & Formal TOST Equivalence
-- `084CvH` (084C, rigor=S1_GOLD/100.0, finding=A+): DepMap 24Q4 Breast Cancer CRISPR Functional Dependency Atlas
-- `084CvM` (084C, rigor=S1_GOLD/100.0, finding=A+): Calcium Handling & ER Homeostasis (M21)
-- `084CvS` (084C, rigor=S1_GOLD/100.0, finding=A+): CGR-Inspired Cross-Disorder Metabolic & Neuroendocrine Atlas (M24)
-- `084DvAB` (084D, rigor=S1_GOLD/100.0, finding=A+): Track VI: Locked external chemotherapy pCR transfer (I-SPY2 -> GSE25066)
-- `084DvAJ` (084D, rigor=S1_GOLD/100.0, finding=A+): Track VIII: Synapse Ledger neuropsychiatric & tumor-compartment crosswalk
-- `084DvAM` (084D, rigor=S1_GOLD/100.0, finding=A+): Track IX: Unified 40-study Evidence Atlas, missingness ledger & SHA-256 manifest
-- `084DvG` (084D, rigor=S1_GOLD/100.0, finding=A+): Track II: Wu et al. 2021 breast cancer single-cell maintenance atlas
 
 ## Contradictory / Opposing Evidence
-- `TENS-0019`
 - `TENS-0022`
-- `TENS-0037`
-- `TENS-0049`
-- `TENS-0056`
-- `TENS-0065`
-- `TENS-0079`
-- `TENS-0083`
+- `TENS-0025`
+- `TENS-0040`
+- `TENS-0052`
+- `TENS-0059`
+- `TENS-0068`
+- `TENS-0082`
+- `TENS-0086`
+- `TENS-0105`
+- `TENS-0111`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

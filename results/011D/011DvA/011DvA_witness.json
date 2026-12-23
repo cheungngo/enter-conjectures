@@ -1,0 +1,49 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011DvA",
+  "track": "Track 1",
+  "title": "Structural Build versus Bioenergetic Build",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-23T04:58:37.232278+00:00",
+  "datasets_used": [
+    "DS07_BrainSpan",
+    "DS09_DevImmune_H5AD",
+    "DS01_Velmeshev_snRNA"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_cell.donor_clustered_ols(CR2)",
+    "enter_core.adjust_pvalues"
+  ],
+  "metrics": {
+    "bs_structural_mean_beta": -0.519558,
+    "bs_bioenergetic_mean_beta": 0.402743,
+    "bs_bifurcation_contrast_beta": 0.922301,
+    "bs_bifurcation_contrast_p": 0.0,
+    "devimmune_bifurcation_contrast_beta": -0.033317,
+    "devimmune_bifurcation_contrast_p": 0.174694,
+    "devimmune_n_donors": 152
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011DvA/011DvA_structural_vs_bioenergetic_build.csv"
+  ],
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "key_metrics": {
+    "bs_structural_mean_beta": -0.519558,
+    "bs_bioenergetic_mean_beta": 0.402743,
+    "bs_bifurcation_contrast_beta": 0.922301,
+    "bs_bifurcation_contrast_p": 0.0,
+    "devimmune_bifurcation_contrast_beta": -0.033317,
+    "devimmune_bifurcation_contrast_p": 0.174694,
+    "devimmune_n_donors": 152
+  },
+  "output_files": [
+    "011DvA/011DvA_structural_vs_bioenergetic_build.csv"
+  ],
+  "typed_sentinels": []
+}

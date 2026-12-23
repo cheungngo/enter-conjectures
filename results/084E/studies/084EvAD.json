@@ -1,0 +1,51 @@
+{
+  "study_id": "084EvAD",
+  "suite_id": "084E",
+  "suite_version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "random_seed": 8405,
+  "timestamp_utc": "2026-12-23T09:18:25.113081+00:00",
+  "title": "Full CGR v2 Synapse Ledger x Mammary Tissue Cell-Type Crosswalk",
+  "track": "Track VII",
+  "hypotheses_tested": [
+    "H24"
+  ],
+  "datasets_used": [
+    "D10_GSE161529",
+    "CGR_v2_24"
+  ],
+  "status": "COMPLETED",
+  "verdict": "H24_SUPPORTED_NON_EPITHELIAL_CGR_EXPRESSION",
+  "execution_grade": "A+",
+  "biological_grade": "A+",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "bot_miss_witnesses": [],
+  "tables_written": [
+    "084EvAD_cgr_celltype_crosswalk.csv"
+  ],
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_twas": "3.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0"
+  },
+  "results": {
+    "n_cgr_genes_assayed_in_sc": 195,
+    "n_detectable_cgr_genes": 191,
+    "class_counts": {
+      "Broadly_Expressed": 105,
+      "Predominantly_Immune": 39,
+      "Predominantly_Epithelial": 25,
+      "Predominantly_Stromal": 22,
+      "Low_Detection": 4
+    },
+    "fraction_not_epithelial_specific": 0.8691,
+    "H24_verdict": "SUPPORTED"
+  }
+}

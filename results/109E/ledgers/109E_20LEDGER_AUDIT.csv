@@ -1,0 +1,21 @@
+ledger_id,check,status,detail
+L01,Public_Data_Only,PASS,PUBLIC_DATA_ONLY=True; zero controlled-access records.
+L02,Zero_Synthetic_Observations,PASS,SYNTHETIC_BIOLOGICAL_OBSERVATIONS=False across all 24 studies.
+L03,Explicit_Typed_bot_MISS,PASS,7 typed bot_MISS witnesses logged with imputed_as_zero=False.
+L04,Strict_RFC8259_JSON,PASS,All JSON serialized with allow_nan=False.
+L05,EnterGenomics_Integration,PASS,"Direct calls to enter_core, enter_cell, cgr_enter, and enter_spatial."
+L06,Locked_ENTER_EPIRES_24_SHA256,PASS,ENTER-EPIRES-24 v1.0 locked SHA-256=362120a0398a40b5...
+L07,Section2_GSE73894_Psoriasis_Correction,PASS,"GSE73894 strictly classified as Psoriasis skin methylation, not AD."
+L08,Section2_GSE63315_Psoriasis_NBUVB_Correction,PASS,"GSE63315 strictly classified as Psoriasis NB-UVB, not AD."
+L09,Section2_GSE60709_Expression_Correction,PASS,"GSE60709 strictly used as GPL6947 epidermal expression, not methylation."
+L10,Section2_GSE186143_Cohort_Reconstruction,PASS,"GSE186143 restricted to Bulk cohort 1+2 (n=53), excluding technical/sc samples."
+L11,GeneUniverseCertificate_Verified,PASS,11 cohorts certified via enter_cell.compute_gene_universe_certificate.
+L12,Steiger_Dependent_Correlation_Test,PASS,enter_core.steiger_dependent_r_test executed in 109EvB.
+L13,CR2_Donor_Clustered_Prolif_Adjustment,PASS,enter_cell.donor_clustered_ols + cgr_enter.tost_equivalence_test executed in 109EvD.
+L14,Live_850K_AK_cSCC_Methylation,PASS,"GSE277273 live 5,000-CpG slice analyzed in 109EvE/109EvF."
+L15,Spatial_Layer_Restricted_Permutation,PASS,enter_spatial.layer_restricted_permutation_test executed on live GSE221000.
+L16,Live_GWAS_Catalog_v2_8Traits,PASS,8 allergy/cancer traits queried live via EBI GWAS Catalog API v2.
+L17,Live_GTEx_v8_60_eQTL_sQTL,PASS,60 gene-tissue eQTL/sQTL pairs queried live via GTEx Portal API v2.
+L18,Live_Ensembl_Compara_HPA,PASS,16x7 mammalian orthology & 24-gene HPA protein evidence verified live.
+L19,Randomized_AD_Trial_DiD,PASS,Paired baseline-adjusted DiD executed on live GSE130588 & GSE133477.
+L20,Conjecture_and_Falsification_Register,PASS,All 24 conjectures (109E-H01..H24) and 109EvW validation statuses sealed.

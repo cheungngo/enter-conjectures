@@ -1,0 +1,52 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011DvD",
+  "track": "Track 1",
+  "title": "Developmental Chromatin-RNA Concordance",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-23T04:58:38.806656+00:00",
+  "datasets_used": [
+    "DS10_GSE204682_peaks",
+    "DS07_BrainSpan",
+    "DS43_NCBI_GeneInfo"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_core"
+  ],
+  "metrics": {
+    "gse204682_n_atac_peaks": 304034,
+    "n_modules_mapped": 48,
+    "peak_density_vs_age_spearman_r": -0.254885,
+    "peak_density_vs_age_p": 0.080403
+  },
+  "bot_misses": [
+    {
+      "sentinel": "bot_MISS[DS10_PER_CELL_ATAC_RDS_STAGE2]",
+      "detail": "GSE204682_peaks.bed.gz audited live (peak universe verified); per-cell multiome RDS deferred to Stage-2 Colab"
+    }
+  ],
+  "outputs": [
+    "011DvD/011DvD_chromatin_rna_audit.csv"
+  ],
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "key_metrics": {
+    "gse204682_n_atac_peaks": 304034,
+    "n_modules_mapped": 48,
+    "peak_density_vs_age_spearman_r": -0.254885,
+    "peak_density_vs_age_p": 0.080403
+  },
+  "output_files": [
+    "011DvD/011DvD_chromatin_rna_audit.csv"
+  ],
+  "typed_sentinels": [
+    {
+      "sentinel": "bot_MISS[DS10_PER_CELL_ATAC_RDS_STAGE2]",
+      "detail": "GSE204682_peaks.bed.gz audited live (peak universe verified); per-cell multiome RDS deferred to Stage-2 Colab"
+    }
+  ]
+}

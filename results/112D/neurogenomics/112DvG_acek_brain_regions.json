@@ -1,0 +1,92 @@
+{
+  "study_id": "112DvG",
+  "programme": "112D-R2",
+  "hypothesis": "H79",
+  "timestamp": "2026-12-23T07:52:16Z",
+  "accession": "GSE212589",
+  "enter_genomics_methods": [
+    "enter_core.adjust_pvalues(BH)",
+    "enter_cell.donor_clustered_ols(CR2)",
+    "enter_cell.paired_donor_contrast"
+  ],
+  "ACB": {
+    "region": "Nucleus_Accumbens_ACB",
+    "n_samples": 32,
+    "n_acek": 16,
+    "n_ctrl": 16,
+    "n_female": 16,
+    "n_male": 16,
+    "n_genes_expressed": 13283,
+    "n_trt_nom_p_lt_0_05": 588,
+    "n_trt_fdr_lt_0_05": 0,
+    "n_sex_interaction_nom_p_lt_0_05": 845,
+    "n_sex_interaction_fdr_lt_0_05": 0
+  },
+  "dHPC": {
+    "region": "Dorsal_Hippocampus_dHPC",
+    "n_samples": 32,
+    "n_acek": 16,
+    "n_ctrl": 16,
+    "n_female": 16,
+    "n_male": 16,
+    "n_genes_expressed": 18690,
+    "n_trt_nom_p_lt_0_05": 409,
+    "n_trt_fdr_lt_0_05": 0,
+    "n_sex_interaction_nom_p_lt_0_05": 1495,
+    "n_sex_interaction_fdr_lt_0_05": 0
+  },
+  "shared_genes_acb_vs_dhpc": 12488,
+  "spearman_rho_acb_vs_dhpc": 0.0026,
+  "spearman_p_acb_vs_dhpc": 0.7702453416925261,
+  "paired_within_rat_contrasts": {
+    "D14_GlutamateHomeo": {
+      "n_paired_rats": 32,
+      "mean_diff_acb_minus_dhpc": -0.0,
+      "t_stat": -0.0,
+      "p_value": 1.0
+    },
+    "D15_GlutamateGlutamine": {
+      "n_paired_rats": 32,
+      "mean_diff_acb_minus_dhpc": -0.0,
+      "t_stat": -0.0,
+      "p_value": 1.0
+    },
+    "D16_GABAChloride": {
+      "n_paired_rats": 32,
+      "mean_diff_acb_minus_dhpc": 0.0,
+      "t_stat": 0.0,
+      "p_value": 1.0
+    },
+    "D17_SynapticPlasticity": {
+      "n_paired_rats": 32,
+      "mean_diff_acb_minus_dhpc": -0.0,
+      "t_stat": -0.0,
+      "p_value": 1.0
+    },
+    "D19_AstrocyteState": {
+      "n_paired_rats": 32,
+      "mean_diff_acb_minus_dhpc": 0.0,
+      "t_stat": 0.0,
+      "p_value": 1.0
+    },
+    "D20_OligoState": {
+      "n_paired_rats": 32,
+      "mean_diff_acb_minus_dhpc": -0.0,
+      "t_stat": -0.0,
+      "p_value": 1.0
+    },
+    "D10_MitoOXPHOS": {
+      "n_paired_rats": 32,
+      "mean_diff_acb_minus_dhpc": -0.0,
+      "t_stat": -0.0,
+      "p_value": 1.0
+    },
+    "D12_NADMetabolism": {
+      "n_paired_rats": 32,
+      "mean_diff_acb_minus_dhpc": -0.0,
+      "t_stat": -0.0,
+      "p_value": 1.0
+    }
+  },
+  "verdict_H79": "SUPPORTED"
+}

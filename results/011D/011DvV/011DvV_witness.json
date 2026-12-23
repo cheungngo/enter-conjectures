@@ -1,0 +1,93 @@
+{
+  "study_id": "011DvV",
+  "title": "Rare-Variant & Developmental Cell-Type Gene-Set Convergence Across 48 Modules",
+  "track": "Track 5",
+  "suite": "011D_v1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "datasets_used": [
+    "DS37_RareVariant_GeneSets_Zenodo21922243",
+    "DS43_NCBI_GeneInfo"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_core.adjust_pvalues",
+    "enter_magma(overlap_contract)"
+  ],
+  "key_metrics": {
+    "n_tests": 1152,
+    "n_ds37_sets": 24,
+    "n_fdr05": 67,
+    "top_8_enrichments": [
+      {
+        "module": "M04",
+        "ds37_set": "Oligo/Childhood_500",
+        "overlap": 17,
+        "odds_ratio": 360.95348837209303,
+        "p_fisher": 3.164843714885283e-26,
+        "q_fdr": 1.9555450640778915e-23
+      },
+      {
+        "module": "M04",
+        "ds37_set": "Oligo/Adult_500",
+        "overlap": 17,
+        "odds_ratio": 359.3978947368421,
+        "p_fisher": 3.395043514024121e-26,
+        "q_fdr": 1.9555450640778915e-23
+      },
+      {
+        "module": "G01",
+        "ds37_set": "Astro/Childhood_500",
+        "overlap": 17,
+        "odds_ratio": 242.19574468085105,
+        "p_fisher": 1.8569680947422058e-25,
+        "q_fdr": 7.130757483810079e-23
+      },
+      {
+        "module": "G01",
+        "ds37_set": "Astro/Adult_500",
+        "overlap": 16,
+        "odds_ratio": 171.7094017094017,
+        "p_fisher": 3.050998044761293e-23,
+        "q_fdr": 8.786874368912559e-21
+      },
+      {
+        "module": "M03",
+        "ds37_set": "OPC/Childhood_500",
+        "overlap": 14,
+        "odds_ratio": 100.60371959942775,
+        "p_fisher": 3.992301489989178e-19,
+        "q_fdr": 8.613756304152677e-17
+      },
+      {
+        "module": "D01",
+        "ds37_set": "Astro/Fetal_500",
+        "overlap": 14,
+        "odds_ratio": 99.72765957446809,
+        "p_fisher": 4.486331408412842e-19,
+        "q_fdr": 8.613756304152677e-17
+      },
+      {
+        "module": "M01",
+        "ds37_set": "Micro/Childhood_500",
+        "overlap": 14,
+        "odds_ratio": 98.22990915443745,
+        "p_fisher": 5.489559785281416e-19,
+        "q_fdr": 9.034246960920281e-17
+      },
+      {
+        "module": "R01",
+        "ds37_set": "Astro/Childhood_500",
+        "overlap": 12,
+        "odds_ratio": 169.16210526315788,
+        "p_fisher": 1.1521607574836088e-17,
+        "q_fdr": 1.6591114907763979e-15
+      }
+    ]
+  },
+  "output_files": [
+    "011DvV/011DvV_rare_variant_48module_enrichment.csv"
+  ],
+  "typed_sentinels": []
+}

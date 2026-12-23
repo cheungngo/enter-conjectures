@@ -1,0 +1,48 @@
+{
+  "study_id": "011EvD",
+  "title": "KCC2-NKCC1 Chloride-Switch Functional Form Reconciliation (BrainSpan + BrainCloud)",
+  "status": "COMPLETED",
+  "reconciliation_records": [
+    {
+      "cohort": "BrainSpan",
+      "n_samples": 524,
+      "n_prenatal": 237,
+      "n_postnatal": 287,
+      "linear_age_r": 0.4564435996356139,
+      "linear_age_p": 2.505576933208963e-28,
+      "linear_age_r2": 0.20834075964831658,
+      "log2pcw_r": 0.5294182768941178,
+      "log2pcw_p": 3.436390587532834e-39,
+      "log2pcw_spearman_rho": 0.5878492896148524,
+      "cubic_log2pcw_r2": 0.3670863492463623,
+      "prenatal_mean_ratio": 0.9321373871382752,
+      "postnatal_mean_ratio": 2.4143817130016307,
+      "postnatal_minus_prenatal_delta": 1.4822443258633555,
+      "welch_t_post_vs_pre": 13.610415535103055,
+      "welch_p_post_vs_pre": 2.908790296208981e-36,
+      "prenatal_spearman_rho": 0.5224677313051569,
+      "adult_gt2y_spearman_rho": 0.3433577156930355
+    },
+    {
+      "cohort": "BrainCloud",
+      "n_samples": 269,
+      "n_prenatal": 38,
+      "n_postnatal": 231,
+      "linear_age_r": 0.36314172472856654,
+      "linear_age_p": 8.300235854458208e-10,
+      "linear_age_r2": 0.13187191223883798,
+      "log2pcw_r": 0.5984134486519948,
+      "log2pcw_p": 1.604888434175698e-27,
+      "log2pcw_spearman_rho": 0.33350935956137207,
+      "cubic_log2pcw_r2": 0.5609965084957615,
+      "prenatal_mean_ratio": -3.6602199671578948,
+      "postnatal_mean_ratio": -1.2305063375541125,
+      "postnatal_minus_prenatal_delta": 2.429713629603782,
+      "welch_t_post_vs_pre": 21.8516438917451,
+      "welch_p_post_vs_pre": 1.4886589471386656e-29,
+      "prenatal_spearman_rho": 0.06584935283017222,
+      "adult_gt2y_spearman_rho": -0.020489007549724714
+    }
+  ],
+  "reconciliation_verdict": "Steep perinatal/postnatal KCC2/NKCC1 switch is strongly captured by log2(PCW) and cubic spline (R2>>linear age); linear age across lifespan underestimates the perinatal transition due to postnatal plateau."
+}

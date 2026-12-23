@@ -1,0 +1,50 @@
+{
+  "study_id": "084EvJ",
+  "suite_id": "084E",
+  "suite_version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "random_seed": 8405,
+  "timestamp_utc": "2026-12-23T09:07:30.000932+00:00",
+  "title": "Streaming Recovery of Missing 084DvH Single-Cell Dataset (GSE161529, 428K Cells)",
+  "track": "Track III",
+  "hypotheses_tested": [
+    "H07"
+  ],
+  "datasets_used": [
+    "D10_GSE161529"
+  ],
+  "status": "COMPLETED",
+  "verdict": "084DvH_MISSINGNESS_RECOVERED",
+  "execution_grade": "A+",
+  "biological_grade": "A+",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "bot_miss_witnesses": [],
+  "tables_written": [
+    "084EvJ_gse161529_pseudobulk_inventory.csv"
+  ],
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_twas": "3.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0"
+  },
+  "results": {
+    "n_profiles_recovered": 69,
+    "n_total_single_cells": 428024,
+    "n_donor_compartment_pseudobulks": 430,
+    "n_target_genes_extracted": 374,
+    "enter_gene_coverage_fraction": 0.9917,
+    "state_counts": {
+      "Normal": 27,
+      "Primary_Tumour": 27,
+      "BRCA1_Preneoplastic": 8,
+      "LymphNode_Met": 7
+    }
+  }
+}

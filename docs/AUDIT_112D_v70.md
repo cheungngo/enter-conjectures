@@ -1,0 +1,15 @@
+# Forensic Audit & Upgrade Report — Suite `112D-R1` (`v1.0.0`, `enter-conjectures v70.0.0`, `DRIFT-64`)
+
+- **Suite**: `112D` (`112D-R1`, `v1.0.0`) — Direct-Exposure Non-Nutritive Sweetener Genomics, Neuroendocrine Resilience & Human Genetic Susceptibility Atlas (`33` live open-access studies `112Dv0` + `112DvA`–`112DvAF` across `8` scientific tracks + governance, `32` `NNS-CGR` modules / `240` GRCh38 anchors, `32` prespecified hypotheses `H73`–`H104` with `X0`–`X6` Exposure Directness axis, `16` paradoxes `PRX-17`–`PRX-32`, `16` predecessor reconciliations `R01`–`R16`, `161,280`-slot `NNSLedger v4.0`, `ENTER-KIS 1.0` subgraph `110` nodes / `38` edges, `32` 300-DPI PNG + `32` SVG figures, `104` sealed files).
+- **Governance**: `ENTER-SIS 4.4` + `ENTER-KIS 1.0` (`PUBLIC_DATA_ONLY=True`, `SYNTHETIC_BIOLOGICAL_OBSERVATIONS=False`, `MISSING_AS_ZERO=False`, `UNMEASURED_AS_REFUTED=False`, `NONSIGNIFICANCE_AS_EQUIVALENCE=False`, `BAR_INCREMENT=0`, strict RFC-8259 JSON `allow_nan=False`, dual-mode zero-bare-`assert` `pytest`).
+- **Grader & Knowledge Graph Integration**: `enter-conjectures-grader v2.54.0` (`DRIFT-64`, `1,298` studies across `65` suites) + `enter-connections v1.0.0` (`ENTER-KIS 1.0`, `30/30` PASS).
+
+## Forensic Defects Identified & Resolved (`D112D-1`–`D112D-5`)
+
+| ID | Defect / Finding | Resolution in `v70.0.0` |
+|---|---|---|
+| `D112D-1` | Hardcoded container/temporary paths and import-time `mkdir()` side effects in `src/enter_112d_common.py`, `src/step3_tracks2_3_4_neuro_sucralose_ageing.py`, `src/step6_package_112d.py`, and `Programme_112D_33Studies.ipynb` cells 2 & 8 | Packaged all 7 modules into `src/enter_conjectures/suite_112d/` with `ENTER_GENOMICS_ROOT` / `EC2026_112D_WORK_DIR` / `tempfile.gettempdir()` defaults and lazy `ensure_dirs()`; scrubbed & AST-verified all 15 cells of `notebooks/Programme_112D_33Studies.ipynb`. |
+| `D112D-2` | `results/SHA256_MANIFEST_112D.json` lacked `n_files`, `entries`, and flat `sha256` lookup dict | Verified all `104/104` byte-identical sealed artifacts and upgraded `results/112D/SHA256_MANIFEST_112D.json` to full dual-schema `ENTER-SHA256-MANIFEST/2.0`. |
+| `D112D-3` | Standalone `tests/test_112d/test_programme_112d_r1.py` assumed local `BASE_DIR/results/` without repository portability/grader checks | Relocated to `tests/test_suite_112d.py` (`results/112D/`, 0 bare asserts) and added AST/portability, dual-schema manifest, and grader `v2.54.0` / `DRIFT-64` tests (`11/11` dual-mode PASS). |
+| `D112D-4` | No unified `studies/` CLI and no Suite `112D` extractor or drift record in Grader `v2.53.0` | Added `studies/112D_run_suite.py` (`--verify`, `--summary`), added `_extract_112d` (`33` studies) + `"112D"` in `__suites__` / `NEW_SUITES_V11_TO_V19`, and logged `DRIFT-64` in Grader `v2.54.0`. |
+| `D112D-5` | `enter-connections` knowledge graph (`ENTER-KG`) had not yet indexed Suite `112D` | Executed `enter-connections` full 15-stage pipeline live on all `1,298` studies across `65` suites (`30/30` `ENTER-KIS 1.0`, `10/10` benchmarks). |

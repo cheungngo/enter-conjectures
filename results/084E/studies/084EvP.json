@@ -1,0 +1,48 @@
+{
+  "study_id": "084EvP",
+  "suite_id": "084E",
+  "suite_version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "random_seed": 8405,
+  "timestamp_utc": "2026-12-23T09:10:12.222689+00:00",
+  "title": "Chromosome 1q Copy-Number Confounding and Local CCT3 Dosage Audit",
+  "track": "Track IV",
+  "hypotheses_tested": [
+    "H12"
+  ],
+  "datasets_used": [
+    "D31_METABRIC_mRNA_CNA"
+  ],
+  "status": "COMPLETED",
+  "verdict": "H12_SUPPORTED_LOCAL_CCT3_DOSAGE_PERSISTS",
+  "execution_grade": "A+",
+  "biological_grade": "A+",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "bot_miss_witnesses": [],
+  "tables_written": [
+    "084EvP_cct3_1q_cna_models.csv"
+  ],
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_twas": "3.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0"
+  },
+  "results": {
+    "n_matched_mrna_cna_samples": 1980,
+    "n_chr1q_arm_proxy_genes": 19,
+    "cct3_cna_unadj_beta": 0.2767,
+    "cct3_cna_unadj_p": 8.16121942988411e-87,
+    "cct3_cna_adj_1q_beta": 0.2775,
+    "cct3_cna_adj_1q_p": 1.7074810410125807e-17,
+    "cct3_cna_adj_1q_prolif_beta": 0.2468,
+    "cct3_cna_adj_1q_prolif_p": 9.240243679389095e-18,
+    "H12_verdict": "SUPPORTED"
+  }
+}

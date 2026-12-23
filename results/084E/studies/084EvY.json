@@ -1,0 +1,48 @@
+{
+  "study_id": "084EvY",
+  "suite_id": "084E",
+  "suite_version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "random_seed": 8405,
+  "timestamp_utc": "2026-12-23T09:18:19.088152+00:00",
+  "title": "Paired Primary Breast Cancer and Brain Metastasis Maintenance Atlas",
+  "track": "Track VI",
+  "hypotheses_tested": [
+    "H21"
+  ],
+  "datasets_used": [
+    "D15_GSE173661",
+    "D16_GSE125989"
+  ],
+  "status": "COMPLETED",
+  "verdict": "H21_SUPPORTED_PAIRED_METASTATIC_SHIFTS",
+  "execution_grade": "A+",
+  "biological_grade": "A+",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "bot_miss_witnesses": [],
+  "tables_written": [
+    "084EvY_paired_primary_brainmet.csv"
+  ],
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_twas": "3.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0"
+  },
+  "results": {
+    "gse173661_n_pairs": 45,
+    "gse125989_n_pairs": 16,
+    "cross_cohort_paired_r": 0.7157,
+    "cross_cohort_paired_p": 8.41278785310424e-05,
+    "n_modules_fdr05_gse173661": 15,
+    "n_modules_fdr05_gse125989": 2,
+    "n_modules_replicated_same_dir_meta_fdr05": 9,
+    "H21_verdict": "SUPPORTED"
+  }
+}

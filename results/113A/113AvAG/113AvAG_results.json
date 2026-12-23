@@ -1,0 +1,178 @@
+{
+  "governance": {
+    "SUITE_ID": "113A",
+    "REVISION": "113A-R1",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "RANDOM_SEED": 2026113,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT_PYTEST": true
+  },
+  "study_id": "113AvAG",
+  "title": "CSF Sphingolipid & GBA1/Ceramide/Glucosylceramide Falsification Audit (D36)",
+  "n_samples_total": 274,
+  "diagnosis_counts": {
+    "Control": 49,
+    "DLB": 30,
+    "GBA DLB": 12,
+    "FTLD": 1,
+    "GBA PD": 83,
+    "PD": 92,
+    "GD PD": 7
+  },
+  "pd_vs_ctrl_all": {
+    "cer": {
+      "n_case": 182,
+      "n_ctrl": 49,
+      "case_median": 3.795,
+      "ctrl_median": 3.8,
+      "hedges_g_log2": 0.085,
+      "p_mannwhitney": 0.5124189818666254
+    },
+    "glucer": {
+      "n_case": 182,
+      "n_ctrl": 49,
+      "case_median": 0.904,
+      "ctrl_median": 0.876,
+      "hedges_g_log2": 0.146,
+      "p_mannwhitney": 0.14810958259826126
+    },
+    "sm": {
+      "n_case": 182,
+      "n_ctrl": 49,
+      "case_median": 327.5,
+      "ctrl_median": 325.0,
+      "hedges_g_log2": 0.105,
+      "p_mannwhitney": 0.4714612211070892
+    },
+    "glusph": {
+      "n_case": 177,
+      "n_ctrl": 48,
+      "case_median": 0.0132,
+      "ctrl_median": 0.014,
+      "hedges_g_log2": -0.112,
+      "p_mannwhitney": 0.4331607575985008
+    },
+    "galsph": {
+      "n_case": 182,
+      "n_ctrl": 48,
+      "case_median": 0.148,
+      "ctrl_median": 0.1555,
+      "hedges_g_log2": -0.403,
+      "p_mannwhitney": 0.059413149676575086
+    },
+    "glucer_cer_ratio": {
+      "n_case": 182,
+      "n_ctrl": 49,
+      "case_median": 0.2329,
+      "ctrl_median": 0.2396,
+      "hedges_g_log2": 0.065,
+      "p_mannwhitney": 0.829343172607985
+    }
+  },
+  "pd_vs_ctrl_hb_qc_le50": {
+    "cer": {
+      "n_case": 159,
+      "n_ctrl": 41,
+      "case_median": 3.79,
+      "ctrl_median": 3.9,
+      "hedges_g_log2": -0.024,
+      "p_mannwhitney": 0.9192476657766505
+    },
+    "glucer": {
+      "n_case": 159,
+      "n_ctrl": 41,
+      "case_median": 0.902,
+      "ctrl_median": 0.878,
+      "hedges_g_log2": 0.103,
+      "p_mannwhitney": 0.27794999053719016
+    },
+    "sm": {
+      "n_case": 159,
+      "n_ctrl": 41,
+      "case_median": 329.0,
+      "ctrl_median": 330.0,
+      "hedges_g_log2": -0.009,
+      "p_mannwhitney": 1.0
+    },
+    "glusph": {
+      "n_case": 155,
+      "n_ctrl": 41,
+      "case_median": 0.0131,
+      "ctrl_median": 0.0142,
+      "hedges_g_log2": -0.152,
+      "p_mannwhitney": 0.35455956989591697
+    },
+    "galsph": {
+      "n_case": 159,
+      "n_ctrl": 41,
+      "case_median": 0.149,
+      "ctrl_median": 0.156,
+      "hedges_g_log2": -0.398,
+      "p_mannwhitney": 0.10803985167134057
+    },
+    "glucer_cer_ratio": {
+      "n_case": 159,
+      "n_ctrl": 41,
+      "case_median": 0.2327,
+      "ctrl_median": 0.2357,
+      "hedges_g_log2": 0.163,
+      "p_mannwhitney": 0.4902061538944268
+    }
+  },
+  "gba_vs_ctrl_hb_qc_le50": {
+    "cer": {
+      "n_case": 85,
+      "n_ctrl": 41,
+      "case_median": 3.9,
+      "ctrl_median": 3.9,
+      "hedges_g_log2": 0.022,
+      "p_mannwhitney": 0.8697117747523871
+    },
+    "glucer": {
+      "n_case": 85,
+      "n_ctrl": 41,
+      "case_median": 0.914,
+      "ctrl_median": 0.878,
+      "hedges_g_log2": 0.113,
+      "p_mannwhitney": 0.22106353810149593
+    },
+    "sm": {
+      "n_case": 85,
+      "n_ctrl": 41,
+      "case_median": 330.0,
+      "ctrl_median": 330.0,
+      "hedges_g_log2": 0.016,
+      "p_mannwhitney": 0.8964249329019475
+    },
+    "glusph": {
+      "n_case": 82,
+      "n_ctrl": 41,
+      "case_median": 0.0136,
+      "ctrl_median": 0.0142,
+      "hedges_g_log2": -0.13,
+      "p_mannwhitney": 0.7658494070206194
+    },
+    "galsph": {
+      "n_case": 85,
+      "n_ctrl": 41,
+      "case_median": 0.146,
+      "ctrl_median": 0.156,
+      "hedges_g_log2": -0.438,
+      "p_mannwhitney": 0.06756783280409652
+    },
+    "glucer_cer_ratio": {
+      "n_case": 85,
+      "n_ctrl": 41,
+      "case_median": 0.2304,
+      "ctrl_median": 0.2357,
+      "hedges_g_log2": 0.104,
+      "p_mannwhitney": 0.6808138551985768
+    }
+  },
+  "timestamp_utc": "2026-12-23T08:58:39Z"
+}

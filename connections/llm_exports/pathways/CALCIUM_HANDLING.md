@@ -1,5 +1,5 @@
 # Pathway Context Pack: CALCIUM_HANDLING (`PATHWAY:CALCIUM_HANDLING`)
-- Studies: 9 | Suites: 7
+- Studies: 10 | Suites: 8
 
 ## Claims
 - `CLM-083FvA-000` (083FvA/083F): REPORTS_PRIMARY_FINDING `{'summary': 'SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance Training — Live 083F v2.0 empirical execution (4 datasets, 1 bot_MISS witnesses)', 'title': 'SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance Training'}`
@@ -18,5 +18,7 @@
 - `CLM-108DvI-001` (108DvI/108Dv): IMPLICATED_IN_STUDY_FINDING `{'study_id': '108DvI', 'summary': 'GSE268218 Age×Time interaction across all differentiation timepoints (37 cell samples): 1/660 CpGs FDR<0.05 (34 nominal p<0.05; ATP2A2=5 nominal).'}`
 - `CLM-109CvE-000` (109CvE/109C): REPORTS_PRIMARY_FINDING `{'summary': 'Calcium Handling and Energetic Coordination [REPLICATED_DIRECTIONAL_ASSOCIATION, Legacy Grade A]', 'title': 'Calcium Handling and Energetic Coordination'}`
 - `CLM-109CvE-001` (109CvE/109C): IMPLICATED_IN_STUDY_FINDING `{'study_id': '109CvE', 'summary': 'Calcium Handling and Energetic Coordination [REPLICATED_DIRECTIONAL_ASSOCIATION, Legacy Grade A]'}`
+- `CLM-109EvN-000` (109EvN/109E): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (109E v1.0.0, ENTER-SIS 4.4, SUPPORTED)', 'title': 'Calcium Handling-OXPHOS Coordination Across Epithelial States'}`
+- `CLM-109EvN-001` (109EvN/109E): IMPLICATED_IN_STUDY_FINDING `{'study_id': '109EvN', 'summary': 'PASS (109E v1.0.0, ENTER-SIS 4.4, SUPPORTED)'}`
 - `CLM-110DvH-000` (110DvH/110D): REPORTS_PRIMARY_FINDING `{'summary': 'B_EXPLORATORY_DISEASE_MUSCLE (Rigor=A, bot_MISS=1)', 'title': 'ALS Skeletal Muscle, Nuclear-Pore, Calcium Handling and Neuromuscular Resilience'}`
 - `CLM-110DvH-001` (110DvH/110D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110DvH', 'summary': 'B_EXPLORATORY_DISEASE_MUSCLE (Rigor=A, bot_MISS=1)'}`

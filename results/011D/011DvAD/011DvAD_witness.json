@@ -1,0 +1,127 @@
+{
+  "study_id": "011DvAD",
+  "title": "Blood-Brain Quarantine, ClinicalTrials.gov v2 & OpenFDA FAERS True-PS Audit",
+  "track": "Track 7",
+  "suite": "011D_v1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "datasets_used": [
+    "DS45_GSE18123_GPL570",
+    "DS45_GSE18123_GPL6244",
+    "DS46_GSE42133",
+    "ClinicalTrials.gov_API_v2",
+    "OpenFDA_FAERS_API_TruePS"
+  ],
+  "enter_genomics_algorithms": [
+    "cgr_enter(true_ps_audit)",
+    "enter_core"
+  ],
+  "key_metrics": {
+    "n_blood_cohorts": 3,
+    "total_blood_samples": 432,
+    "compartment_quarantine_enforced": true,
+    "n_agents_audited": 10,
+    "total_asd_clinical_trials": 67,
+    "total_asd_phase3_4_trials": 14,
+    "total_faers_true_ps_reports": 272217,
+    "agents_table": [
+      {
+        "agent": "memantine",
+        "ctgov_asd_trials_total": 13,
+        "ctgov_asd_completed": 9,
+        "ctgov_asd_phase3_or_4": 3,
+        "faers_true_ps_reports": 0,
+        "faers_top_reaction": "NONE",
+        "faers_top_reaction_count": 0
+      },
+      {
+        "agent": "riluzole",
+        "ctgov_asd_trials_total": 4,
+        "ctgov_asd_completed": 3,
+        "ctgov_asd_phase3_or_4": 0,
+        "faers_true_ps_reports": 1901,
+        "faers_top_reaction": "DEATH",
+        "faers_top_reaction_count": 320
+      },
+      {
+        "agent": "acetylcysteine",
+        "ctgov_asd_trials_total": 10,
+        "ctgov_asd_completed": 6,
+        "ctgov_asd_phase3_or_4": 3,
+        "faers_true_ps_reports": 11090,
+        "faers_top_reaction": "DYSPNOEA",
+        "faers_top_reaction_count": 883
+      },
+      {
+        "agent": "bumetanide",
+        "ctgov_asd_trials_total": 7,
+        "ctgov_asd_completed": 3,
+        "ctgov_asd_phase3_or_4": 4,
+        "faers_true_ps_reports": 20900,
+        "faers_top_reaction": "DYSPNOEA",
+        "faers_top_reaction_count": 2022
+      },
+      {
+        "agent": "sulforaphane",
+        "ctgov_asd_trials_total": 8,
+        "ctgov_asd_completed": 5,
+        "ctgov_asd_phase3_or_4": 1,
+        "faers_true_ps_reports": 25,
+        "faers_top_reaction": "FATIGUE",
+        "faers_top_reaction_count": 6
+      },
+      {
+        "agent": "arbaclofen",
+        "ctgov_asd_trials_total": 11,
+        "ctgov_asd_completed": 7,
+        "ctgov_asd_phase3_or_4": 3,
+        "faers_true_ps_reports": 5,
+        "faers_top_reaction": "FATIGUE",
+        "faers_top_reaction_count": 2
+      },
+      {
+        "agent": "ketamine",
+        "ctgov_asd_trials_total": 6,
+        "ctgov_asd_completed": 4,
+        "ctgov_asd_phase3_or_4": 0,
+        "faers_true_ps_reports": 16345,
+        "faers_top_reaction": "DRUG INEFFECTIVE",
+        "faers_top_reaction_count": 2305
+      },
+      {
+        "agent": "magnesium",
+        "ctgov_asd_trials_total": 6,
+        "ctgov_asd_completed": 4,
+        "ctgov_asd_phase3_or_4": 0,
+        "faers_true_ps_reports": 221909,
+        "faers_top_reaction": "FATIGUE",
+        "faers_top_reaction_count": 18422
+      },
+      {
+        "agent": "nicotinamide riboside",
+        "ctgov_asd_trials_total": 0,
+        "ctgov_asd_completed": 0,
+        "ctgov_asd_phase3_or_4": 0,
+        "faers_true_ps_reports": 42,
+        "faers_top_reaction": "DYSPNOEA",
+        "faers_top_reaction_count": 11
+      },
+      {
+        "agent": "coenzyme q10",
+        "ctgov_asd_trials_total": 2,
+        "ctgov_asd_completed": 1,
+        "ctgov_asd_phase3_or_4": 0,
+        "faers_true_ps_reports": 0,
+        "faers_top_reaction": "NONE",
+        "faers_top_reaction_count": 0
+      }
+    ]
+  },
+  "output_files": [
+    "011DvAD/011DvAD_blood_quarantine_3cohorts.csv",
+    "011DvAD/011DvAD_ctgov_v2_and_faers_true_ps.csv"
+  ],
+  "typed_sentinels": []
+}

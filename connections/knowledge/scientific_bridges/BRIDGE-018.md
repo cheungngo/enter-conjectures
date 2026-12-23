@@ -1,24 +1,25 @@
-# BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene C9orf72 converges across 5 suites (11 studies)
+# BRIDGE-018: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: SRL <-> GENE:GLP1R (Adamic-Adar=2.88)
 
-- **Source Connection:** `CONN-00007` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.59` | **Priority Score:** `78.25`
-- **Flags:** `NONE`
+- **Source Connection:** `CONN-00270` (`LINK-19`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.86` | **Priority Score:** `82.3`
+- **Flags:** `HYPOTHESIS_ONLY_LINK_PREDICTION`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:C9orf72 across 5 suites.
+Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:GLP1R, GENE:SRL across 11 suites.
 
 ## Supporting Studies
-- `110DvB` (110D)
-- `110EvAA` (110E)
-- `110EvF` (110E)
-- `110EvG` (110E)
-- `110EvH` (110E)
-- `110EvI` (110E)
-- `110EvJ` (110E)
-- `110EvL` (110E)
-- `110FvF` (110F)
-- `110GvC` (110G)
-- `110HvL` (110H)
+- `083FvA` (083F)
+- `087GvE` (087G)
+- `104CvV` (104C)
+- `104DvU` (104D)
+- `108BvA-entergeno` (ENTERGENO)
+- `108DvG` (108Dv)
+- `108HvA` (108Hv)
+- `108IvC` (108I)
+- `108JvA` (108J)
+- `108JvB` (108J)
+- `108JvC` (108J)
+- `108JvD` (108J)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

@@ -1,0 +1,63 @@
+{
+  "study_id": "112DvK",
+  "programme": "112D-R2",
+  "hypothesis": "H83",
+  "timestamp": "2026-12-23T07:52:18Z",
+  "datasets": [
+    "GSE260936",
+    "GSE220862"
+  ],
+  "enter_genomics_methods": [
+    "enter_core.adjust_pvalues(BH)",
+    "enter_cell.compute_gene_universe_certificate"
+  ],
+  "gene_universe_certificate_coverage": 0.8167,
+  "gse260936_bulk_genes": 21653,
+  "gse260936_bulk_samples": 12,
+  "n_sucralose_samples": 9,
+  "n_control_samples": 3,
+  "gse260936_nom_p_lt_0_05": 2278,
+  "gse260936_fdr_lt_0_05": 4,
+  "oxphos_mean_log2_diff": -0.072,
+  "immune_comp_mean_log2_diff": 0.0299,
+  "cgr_modules": {
+    "D10_MitoOXPHOS": {
+      "cgr_v2_role": "Amplifier",
+      "n_detected": 6,
+      "mean_log2_diff": -0.072,
+      "welch_t": -0.4869,
+      "welch_p": 0.638479
+    },
+    "D25_ImmuneComp": {
+      "cgr_v2_role": "Amplifier",
+      "n_detected": 7,
+      "mean_log2_diff": 0.0299,
+      "welch_t": 0.3035,
+      "welch_p": 0.768866
+    },
+    "D09_ERStressUPR": {
+      "cgr_v2_role": "Amplifier",
+      "n_detected": 8,
+      "mean_log2_diff": -0.0008,
+      "welch_t": -0.0121,
+      "welch_p": 0.990664
+    },
+    "D13_RedoxHomeostasis": {
+      "cgr_v2_role": "Amplifier",
+      "n_detected": 7,
+      "mean_log2_diff": 0.0119,
+      "welch_t": 0.0942,
+      "welch_p": 0.928755
+    },
+    "D26_EnergyMetab": {
+      "cgr_v2_role": "Amplifier",
+      "n_detected": 7,
+      "mean_log2_diff": -0.1728,
+      "welch_t": -2.0251,
+      "welch_p": 0.073565
+    }
+  },
+  "gse220862_reference_n": 24,
+  "firewall": "Retrospective murine host transcriptomics only; does not establish clinical human immune harm.",
+  "verdict_H83": "SUPPORTED_WITH_LIMITS"
+}

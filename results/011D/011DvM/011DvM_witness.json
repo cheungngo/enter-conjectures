@@ -1,0 +1,114 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011DvM",
+  "track": "Track 3",
+  "title": "KCC2-NKCC1 Developmental Dysregulation",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-23T04:59:13.164996+00:00",
+  "datasets_used": [
+    "DS07_BrainSpan",
+    "DS01_Velmeshev_rawMatrix",
+    "DS02_Velmeshev_meta"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_cell.donor_clustered_ols(CR2)"
+  ],
+  "metrics": {
+    "brainspan_kcc2_nkcc1_age_beta": 0.082553,
+    "brainspan_kcc2_nkcc1_age_p": 0.499524,
+    "velmeshev_results": [
+      {
+        "dataset": "Velmeshev",
+        "lineage": "Excitatory",
+        "contrast": "ASD_vs_CTL",
+        "beta": 0.127865,
+        "se": 0.096228,
+        "p": 0.183923,
+        "n_donors": 31
+      },
+      {
+        "dataset": "Velmeshev",
+        "lineage": "Excitatory",
+        "contrast": "Age_Postnatal",
+        "beta": -0.023375,
+        "se": 0.010469,
+        "p": 0.02556,
+        "n_donors": 31
+      },
+      {
+        "dataset": "Velmeshev",
+        "lineage": "Inhibitory",
+        "contrast": "ASD_vs_CTL",
+        "beta": 0.347222,
+        "se": 0.216729,
+        "p": 0.109133,
+        "n_donors": 31
+      },
+      {
+        "dataset": "Velmeshev",
+        "lineage": "Inhibitory",
+        "contrast": "Age_Postnatal",
+        "beta": -0.013644,
+        "se": 0.027454,
+        "p": 0.619214,
+        "n_donors": 31
+      }
+    ]
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011DvM/011DvM_kcc2_nkcc1_lineage_dysregulation.csv"
+  ],
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "key_metrics": {
+    "brainspan_kcc2_nkcc1_age_beta": 0.082553,
+    "brainspan_kcc2_nkcc1_age_p": 0.499524,
+    "velmeshev_results": [
+      {
+        "dataset": "Velmeshev",
+        "lineage": "Excitatory",
+        "contrast": "ASD_vs_CTL",
+        "beta": 0.127865,
+        "se": 0.096228,
+        "p": 0.183923,
+        "n_donors": 31
+      },
+      {
+        "dataset": "Velmeshev",
+        "lineage": "Excitatory",
+        "contrast": "Age_Postnatal",
+        "beta": -0.023375,
+        "se": 0.010469,
+        "p": 0.02556,
+        "n_donors": 31
+      },
+      {
+        "dataset": "Velmeshev",
+        "lineage": "Inhibitory",
+        "contrast": "ASD_vs_CTL",
+        "beta": 0.347222,
+        "se": 0.216729,
+        "p": 0.109133,
+        "n_donors": 31
+      },
+      {
+        "dataset": "Velmeshev",
+        "lineage": "Inhibitory",
+        "contrast": "Age_Postnatal",
+        "beta": -0.013644,
+        "se": 0.027454,
+        "p": 0.619214,
+        "n_donors": 31
+      }
+    ]
+  },
+  "output_files": [
+    "011DvM/011DvM_kcc2_nkcc1_lineage_dysregulation.csv"
+  ],
+  "typed_sentinels": []
+}

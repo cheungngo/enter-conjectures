@@ -1,0 +1,70 @@
+{
+  "governance": {
+    "SUITE_ID": "113A",
+    "REVISION": "113A-R1",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "RANDOM_SEED": 2026113,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT_PYTEST": true
+  },
+  "study_id": "113AvAA",
+  "title": "Mitochondrial Translation (MitoRNA/PD11) vs Nuclear OXPHOS Residual Coupling",
+  "pd11_meta": {
+    "module": "PD11",
+    "k": 3,
+    "g_re": -0.4971,
+    "se_re": 0.2498,
+    "z_re": -1.9903,
+    "p_re": 0.04655498046608264,
+    "I2": 0.0,
+    "tau2": 0.0,
+    "per_cohort": {
+      "GSE7621": {
+        "g": -0.26,
+        "p": 0.5914096814922394
+      },
+      "GSE20292": {
+        "g": -0.537,
+        "p": 0.08045745606233029
+      },
+      "GSE49036_B56": {
+        "g": -0.791,
+        "p": 0.116533417098794
+      }
+    },
+    "q_bh": 0.17189531249015128
+  },
+  "pd01_meta": {
+    "module": "PD01",
+    "k": 3,
+    "g_re": -0.6216,
+    "se_re": 0.2513,
+    "z_re": -2.4738,
+    "p_re": 0.013370032637915466,
+    "I2": 0.0,
+    "tau2": 0.0,
+    "per_cohort": {
+      "GSE7621": {
+        "g": -0.582,
+        "p": 0.16980531945060728
+      },
+      "GSE20292": {
+        "g": -0.555,
+        "p": 0.07142620559466716
+      },
+      "GSE49036_B56": {
+        "g": -0.8,
+        "p": 0.11304214164153531
+      }
+    },
+    "q_bh": 0.09935987430513238
+  },
+  "spearman_pd11_vs_pd01_gse7621": 0.6931,
+  "p_coupling": 0.00012273987658660733,
+  "timestamp_utc": "2026-12-23T08:58:38Z"
+}

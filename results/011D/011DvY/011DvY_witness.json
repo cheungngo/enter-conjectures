@@ -1,0 +1,70 @@
+{
+  "study_id": "011DvY",
+  "title": "0/1/2/3-Hop Astrocyte-Neuron Spatial Coupling & Layer-Restricted Nulls",
+  "track": "Track 6",
+  "suite": "011D_v1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "datasets_used": [
+    "DS29_DevSpatial_gw34_umb5900_ba17_Zenodo14422018"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_spatial.layer_restricted_permutation_test",
+    "enter_core.adjust_pvalues"
+  ],
+  "key_metrics": {
+    "n_cells_analyzed": 25000,
+    "n_module_pairs": 6,
+    "n_hop_tests": 24,
+    "n_fdr05": 23,
+    "mean_r_by_hop": {
+      "0": -0.2090246276743611,
+      "1": -0.20397985715853365,
+      "2": -0.2174931272194467,
+      "3": -0.21239752993982927
+    },
+    "top_1hop_hits": [
+      {
+        "mod_a": "R01",
+        "mod_b": "B06",
+        "pearson_r": -0.312392935333074,
+        "layer_perm_p": 0.005,
+        "q_fdr": 0.006000000000000004
+      },
+      {
+        "mod_a": "G01",
+        "mod_b": "B06",
+        "pearson_r": -0.3179086540295003,
+        "layer_perm_p": 0.005,
+        "q_fdr": 0.006000000000000004
+      },
+      {
+        "mod_a": "D03",
+        "mod_b": "D04",
+        "pearson_r": -0.4081126739913779,
+        "layer_perm_p": 0.005,
+        "q_fdr": 0.006000000000000004
+      },
+      {
+        "mod_a": "C03",
+        "mod_b": "B06",
+        "pearson_r": -0.10290200212155341,
+        "layer_perm_p": 0.005,
+        "q_fdr": 0.006000000000000004
+      },
+      {
+        "mod_a": "G02",
+        "mod_b": "B06",
+        "pearson_r": -0.10904905868998571,
+        "layer_perm_p": 0.005,
+        "q_fdr": 0.006000000000000004
+      }
+    ]
+  },
+  "output_files": [
+    "011DvY/011DvY_spatial_0_to_3hop_coupling.csv"
+  ],
+  "typed_sentinels": []
+}

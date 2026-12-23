@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 71 across 40 suites (011C, 074D, 082A, 083D, 083E, 084C, 084D, 086S, 087G, 091J, 091K, 091L)
+- **Matched Live Studies:** 81 across 45 suites (011C, 011D, 011E, 074D, 082A, 083D, 083E, 084C, 084D, 084E, 086S, 087G)
 
 ## Summary
 Synthesizes cases where MR significance diverges from colocalization (PP.H3 vs PP.H4), establishing strict triangulation guardrails against LD-driven false causal claims.
@@ -12,6 +12,7 @@ Synthesizes cases where MR significance diverges from colocalization (PP.H3 vs P
 ## Supporting Studies (Top Matched)
 - `011CvB` (011C, rigor=S1_GOLD/100.0, finding=A+): Limbic versus Cortical Regulatory-Genetic Colocalization (GTEx Brain eQTL/sQTL Overlap)
 - `011CvK` (011C, rigor=S1_GOLD/100.0, finding=A+): Dense-LD and Neighbouring-Gene Falsification (12q12 Neighbor Competition & Leave-Locus-Out)
+- `011DvW` (011D, rigor=S1_GOLD/100.0, finding=B): Wakefield ABF Colocalization Prior-Sensitivity (20p11.22 PP.H4=0.859, 17q21.31 PP.H4=0.832; 12q12 Refuted)
 - `074DvB` (074D, rigor=S1_GOLD/100.0, finding=A+): PGC3 SCZ x CAD/CAC/LDL Bidirectional Local r_g Sign Cancellation (99.66%), Exact Coloc ABF & 3-Way Lipid Partition (v5.0)
 - `082AvB` (082A, rigor=S1_GOLD/100.0, finding=A+): 3p21.31 Fine-Mapping, Bryois Cell-Type eQTL Coloc (Oligo LIMD1->Fatigue PP.H4=0.9121) & ACAT Meta-SMR (v10.0)
 - `082AvE` (082A, rigor=S1_GOLD/100.0, finding=A+): 9-Estimator Bidirectional MR, 6-Model MVMR (F_cond>=10; TG->Anhedonia, T2D->WtGain) & BMI Polarity Z=14.63 (v8.0)
@@ -21,19 +22,18 @@ Synthesizes cases where MR significance diverges from colocalization (PP.H3 vs P
 - `086SvB` (086S, rigor=S1_GOLD/100.0, finding=A+): Multi-Ancestry Brain xQTL SMR/HEIDI/Coloc & CD40 Isoform/Cell-Type Deep-Dive (v6.0)
 - `086SvE` (086S, rigor=S1_GOLD/100.0, finding=A+): Dense-LD True GReX Kriging Op-Norm Audit, 34-Gene Priority & Extra-3p21 Polygenicity Falsification (v8.0)
 - `091JvJ` (091J, rigor=S1_GOLD/100.0, finding=A+): Experimental Receptor Structure & Pharmacological Evidence (RCSB PDB Live Audit: 6WGT=7LD LSD; 5 Structures Verified)
-- `091JvU` (091J, rigor=S1_GOLD/100.0, finding=A+): Psychiatric Specificity & Dense-Locus Falsification (0/184 MHC; Family A+B > D p=0.00615; 26 Pleiotropic Genes)
 
 ## Contradictory / Opposing Evidence
-- `TENS-0028`
-- `TENS-0029`
-- `TENS-0036`
-- `TENS-0044`
+- `TENS-0031`
+- `TENS-0032`
+- `TENS-0039`
 - `TENS-0047`
-- `TENS-0056`
-- `TENS-0057`
-- `TENS-0061`
-- `TENS-0063`
-- `TENS-0067`
+- `TENS-0050`
+- `TENS-0059`
+- `TENS-0060`
+- `TENS-0064`
+- `TENS-0066`
+- `TENS-0070`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

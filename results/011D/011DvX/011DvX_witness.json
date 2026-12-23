@@ -1,0 +1,66 @@
+{
+  "study_id": "011DvX",
+  "title": "Developmental Cortical Spatial Atlas of BERM Modules (gw34 BA17)",
+  "track": "Track 6",
+  "suite": "011D_v1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "datasets_used": [
+    "DS29_DevSpatial_gw34_umb5900_ba17_Zenodo14422018"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_spatial",
+    "enter_core.adjust_pvalues"
+  ],
+  "key_metrics": {
+    "n_spatial_cells": 240659,
+    "n_panel_genes": 300,
+    "n_frozen_genes_matched": 59,
+    "n_modules_scored": 25,
+    "n_depth_fdr05": 23,
+    "n_layer_fdr05": 25,
+    "top_5_depth_gradients": [
+      {
+        "module": "D03",
+        "n_genes_in_spatial": 8,
+        "depth_spearman_rho": 0.45105372612271283,
+        "depth_q": 6.249999999999982e-300,
+        "peak_layer": "cp"
+      },
+      {
+        "module": "D04",
+        "n_genes_in_spatial": 14,
+        "depth_spearman_rho": -0.3621550489403981,
+        "depth_q": 6.249999999999982e-300,
+        "peak_layer": "NA"
+      },
+      {
+        "module": "G03",
+        "n_genes_in_spatial": 2,
+        "depth_spearman_rho": 0.21322011370273722,
+        "depth_q": 6.249999999999982e-300,
+        "peak_layer": "cp"
+      },
+      {
+        "module": "R02",
+        "n_genes_in_spatial": 2,
+        "depth_spearman_rho": 0.21322011370273722,
+        "depth_q": 6.249999999999982e-300,
+        "peak_layer": "cp"
+      },
+      {
+        "module": "G06",
+        "n_genes_in_spatial": 2,
+        "depth_spearman_rho": 0.18044559709968236,
+        "depth_q": 3.4553131133832946e-248,
+        "peak_layer": "cp"
+      }
+    ]
+  },
+  "output_files": [
+    "011DvX/011DvX_spatial_cortical_depth_layer.csv"
+  ],
+  "typed_sentinels": []
+}

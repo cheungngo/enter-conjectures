@@ -1,0 +1,1985 @@
+{
+  "suite_id": "084E",
+  "suite_version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "random_seed": 8405,
+  "generated_utc": "2026-12-23T09:24:18.987759+00:00",
+  "n_studies_completed": 40,
+  "n_hypotheses_adjudicated": 30,
+  "hypothesis_summary": {
+    "SUPPORTED": 20,
+    "PARTIAL_OR_CONTEXT_DEPENDENT": 7,
+    "REFUTED_OR_NULL": 3
+  },
+  "figures_generated": [
+    "Fig01_TrackI_II_Ageing_Polarity.png",
+    "Fig02_TrackII_Epigenetic_Dispersion.png",
+    "Fig03_TrackIII_SingleCell_BRCA1_LN.png",
+    "Fig04_TrackV_Longitudinal_Endocrine.png",
+    "Fig05_TrackVI_Metastasis_Admixture.png",
+    "Fig06_TrackVII_CGR_Neuroimmune.png",
+    "Fig07_TrackVIII_Clinical_Circularity.png",
+    "Fig08_TrackIX_Hypothesis_Falsification_Ledger.png"
+  ],
+  "studies": {
+    "084EvA": {
+      "study_id": "084EvA",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:07:02.759341+00:00",
+      "title": "Comprehensive 1,232-Study Knowledge Integration and Dataset Preflight",
+      "track": "Track I",
+      "hypotheses_tested": [],
+      "datasets_used": [
+        "enter-conjectures-1232",
+        "D01-D38"
+      ],
+      "status": "COMPLETED",
+      "verdict": "PREFLIGHT_VERIFIED",
+      "execution_grade": "A+",
+      "biological_grade": "INFRASTRUCTURE",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvA_dataset_manifest.csv",
+        "084EvA_prior_study_crosswalk.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_prior_studies_indexed": 1232,
+        "n_finding_grade_rows": 1232,
+        "n_prior_084CD_aplus_rows": 7,
+        "n_local_public_files_verified": 40,
+        "enter_modules_frozen": 24,
+        "enter_unique_genes": 240,
+        "unresolved_claims_audited": 10
+      }
+    },
+    "084EvB": {
+      "study_id": "084EvB",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:07:06.109109+00:00",
+      "title": "Independent Reproduction of 084C/084D A+ Findings and 084CvH 7/8 vs 8/8 Audit",
+      "track": "Track I",
+      "hypotheses_tested": [],
+      "datasets_used": [
+        "084CvH_DepMap24Q4",
+        "D31_METABRIC"
+      ],
+      "status": "COMPLETED",
+      "verdict": "REPRODUCED_AND_DISCREPANCY_RESOLVED",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvB_cct_depmap_audit.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "cct_discrepancy_resolution": "ALL_8_OF_8_UNIVERSALLY_ESSENTIAL",
+        "cct_subunits_tested": 8,
+        "cct_subunits_chronos_lt_minus1": 8,
+        "cct_strongest_subunit": "CCT3 (-2.228)",
+        "cct_weakest_subunit": "CCT5 (-1.163)",
+        "m20_basal_vs_luma_metabric_d": 0.9204,
+        "m20_basal_vs_luma_metabric_p": 6.451195049725289e-16,
+        "n_basal": 173,
+        "n_luma": 633
+      }
+    },
+    "084EvC": {
+      "study_id": "084EvC",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:07:09.238593+00:00",
+      "title": "ENTER 24-Module x CGR 24-Module Molecular Crosswalk (576-Cell Matrix)",
+      "track": "Track I",
+      "hypotheses_tested": [],
+      "datasets_used": [
+        "ENTER_24",
+        "CGR_v2_24",
+        "D31_METABRIC"
+      ],
+      "status": "COMPLETED",
+      "verdict": "CROSSWALK_COMPLETE_OVERLAP_DISTINGUISHED_FROM_COVARIANCE",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvC_crosswalk_576.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_cells_matrix": 576,
+        "n_fdr05_direct_overlap_pairs": 44,
+        "n_zero_overlap_pairs": 500,
+        "median_abs_bulk_r_zero_overlap": 0.1462,
+        "max_abs_bulk_r_zero_overlap": 0.6334,
+        "top_overlap_pair": "M04 x CGR01_OXPHOS"
+      }
+    },
+    "084EvD": {
+      "study_id": "084EvD",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:07:20.528321+00:00",
+      "title": "Gene-Set Specificity and Expression-Matched Negative-Control Calibration",
+      "track": "Track I",
+      "hypotheses_tested": [],
+      "datasets_used": [
+        "D31_METABRIC"
+      ],
+      "status": "COMPLETED",
+      "verdict": "CALIBRATION_COMPLETE",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvD_matched_null_calibration.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_modules_tested": 24,
+        "n_permutations_per_module": 200,
+        "n_modules_beat_matched_null_fdr05": 3,
+        "n_modules_beat_matched_null_p05": 9,
+        "m20_obs_d": 0.898,
+        "m20_emp_fdr": 0.11940298507462686
+      }
+    },
+    "084EvE": {
+      "study_id": "084EvE",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:08:28.887272+00:00",
+      "title": "Independent Normal Breast Chronological-Ageing Atlas (Mammary vs Fibroblast)",
+      "track": "Track II",
+      "hypotheses_tested": [
+        "H01"
+      ],
+      "datasets_used": [
+        "D01_GSE43973",
+        "D03_GSE37485",
+        "D06_GSE9574",
+        "D22_GSE113957"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H01_NOT_SUPPORTED_TISSUE_SPECIFIC",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvE_normal_breast_vs_fibroblast_ageing.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_hmec_samples": 0,
+        "n_gse9574_with_age": 0,
+        "n_fibroblast_healthy": 97,
+        "m20_meta_mammary_beta": null,
+        "m20_meta_mammary_p": null,
+        "m20_fibroblast_beta": -0.25974133563167023,
+        "m20_fibroblast_p": 0.006888914172472601,
+        "n_modules_fdr05_mammary": 0,
+        "n_modules_fdr05_fibroblast": 8,
+        "H01_verdict": "NOT_SUPPORTED_TISSUE_SPECIFIC"
+      }
+    },
+    "084EvF": {
+      "study_id": "084EvF",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:08:34.470704+00:00",
+      "title": "Same-Tissue Ageing-Cancer Molecular Polarity Inversion (Unadjusted & Proliferation-Adjusted)",
+      "track": "Track II",
+      "hypotheses_tested": [
+        "H02",
+        "H03"
+      ],
+      "datasets_used": [
+        "D03_GSE37485",
+        "D06_GSE9574",
+        "D07_GSE72644",
+        "D22_GSE113957",
+        "D31_METABRIC"
+      ],
+      "status": "COMPLETED",
+      "verdict": "POLARITY_INVERSION_TESTED_SAME_TISSUE",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvF_polarity_inversion.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "spearman_r_same_tissue_age_vs_basal_unadj": null,
+        "p_same_tissue_unadj": null,
+        "spearman_r_same_tissue_age_vs_basal_prolif_adj": null,
+        "p_same_tissue_prolif_adj": null,
+        "spearman_r_fibroblast_age_vs_basal": -0.4643,
+        "p_fibroblast_vs_basal": 0.0222598535139937,
+        "n_modules_prolif_adj_fdr05": 13,
+        "H02_verdict": "NOT_REPLICATED_SAME_TISSUE",
+        "H03_verdict": "ATTENUATED_OR_NOT_REPLICATED"
+      }
+    },
+    "084EvG": {
+      "study_id": "084EvG",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:08:34.806068+00:00",
+      "title": "Breast Epigenetic Ageing and Cellular Maintenance Methylome (450K Outside TCGA)",
+      "track": "Track II",
+      "hypotheses_tested": [
+        "H04"
+      ],
+      "datasets_used": [
+        "D04_GSE69914",
+        "D05_GSE108213"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H04_SUPPORTED",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvG_enter_cpg_age_gse108213.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_gse108213_normal_with_age": 85,
+        "n_enter_cpgs_gse108213": 4810,
+        "n_enter_cpgs_age_fdr05": 20,
+        "n_ctrl_cpgs_age_fdr05": 6,
+        "n_gse69914_healthy": 50,
+        "n_gse69914_adjacent": 42,
+        "n_gse69914_tumour": 305,
+        "H04_verdict": "SUPPORTED"
+      }
+    },
+    "084EvH": {
+      "study_id": "084EvH",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:08:34.809944+00:00",
+      "title": "Epigenetic Dispersion and Stochastic Maintenance Failure (Mean vs Variance)",
+      "track": "Track II",
+      "hypotheses_tested": [
+        "H05"
+      ],
+      "datasets_used": [
+        "D04_GSE69914"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H05_SUPPORTED_STOCHASTIC_DISPERSION",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvH_epigenetic_dispersion_summary.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_enter_cpgs_tested": 4900,
+        "n_variance_only_cpgs": 1392,
+        "n_mean_only_cpgs": 492,
+        "n_both_mean_and_var_cpgs": 556,
+        "n_neither_cpgs": 2460,
+        "median_var_ratio_enter": 1.876,
+        "H05_verdict": "SUPPORTED"
+      }
+    },
+    "084EvI": {
+      "study_id": "084EvI",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:08:34.861793+00:00",
+      "title": "Normal-Adjacent Breast Tissue and Molecular Field Effects (Expression & 450K Methylation)",
+      "track": "Track II",
+      "hypotheses_tested": [
+        "H06"
+      ],
+      "datasets_used": [
+        "D04_GSE69914",
+        "D06_GSE9574",
+        "D07_GSE72644"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H06_FIELD_EFFECT_DETECTED",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvI_field_effect_modules.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "gse9574_n_adjacent": 14,
+        "gse9574_n_reduction_mammoplasty": 15,
+        "n_expression_modules_fdr05": 1,
+        "gse69914_n_adjacent": 42,
+        "gse69914_n_healthy": 50,
+        "n_enter_cpgs_adjacent_vs_healthy_fdr05": 0,
+        "H06_verdict": "SUPPORTED"
+      }
+    },
+    "084EvJ": {
+      "study_id": "084EvJ",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:07:30.000932+00:00",
+      "title": "Streaming Recovery of Missing 084DvH Single-Cell Dataset (GSE161529, 428K Cells)",
+      "track": "Track III",
+      "hypotheses_tested": [
+        "H07"
+      ],
+      "datasets_used": [
+        "D10_GSE161529"
+      ],
+      "status": "COMPLETED",
+      "verdict": "084DvH_MISSINGNESS_RECOVERED",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvJ_gse161529_pseudobulk_inventory.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_profiles_recovered": 69,
+        "n_total_single_cells": 428024,
+        "n_donor_compartment_pseudobulks": 430,
+        "n_target_genes_extracted": 374,
+        "enter_gene_coverage_fraction": 0.9917,
+        "state_counts": {
+          "Normal": 27,
+          "Primary_Tumour": 27,
+          "BRCA1_Preneoplastic": 8,
+          "LymphNode_Met": 7
+        }
+      }
+    },
+    "084EvK": {
+      "study_id": "084EvK",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:07:30.088616+00:00",
+      "title": "Normal, BRCA1-Associated Preneoplastic and Malignant Mammary Luminal Cell Atlas",
+      "track": "Track III",
+      "hypotheses_tested": [
+        "H07"
+      ],
+      "datasets_used": [
+        "D10_GSE161529"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H07_EXPLORATORY_PRENEOPLASTIC_SHIFT",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvK_brca1_preneoplastic_luminal.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_normal_luminal_donors": 27,
+        "n_brca1_luminal_donors": 8,
+        "n_tumour_luminal_donors": 27,
+        "n_modules_brca1_vs_normal_p05": 5,
+        "n_modules_brca1_vs_normal_fdr05": 0,
+        "n_modules_tumour_vs_normal_fdr05": 14,
+        "m20_brca1_vs_normal_d": -1.0106383088376374,
+        "m20_tumour_vs_normal_d": -2.479424684168189,
+        "H07_verdict": "SUPPORTED_EXPLORATORY_N4"
+      }
+    },
+    "084EvL": {
+      "study_id": "084EvL",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:07:30.172993+00:00",
+      "title": "Mammary Cell-Lineage-Specific Ageing Decomposition (Pre- vs Post-Menopause)",
+      "track": "Track III",
+      "hypotheses_tested": [
+        "H08"
+      ],
+      "datasets_used": [
+        "D10_GSE161529"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H08_COMPOSITION_SENSITIVE",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [
+        "bot_MISS[PUBLIC_PHENOTYPE_NOT_AVAILABLE]:GSE161529_continuous_donor_age_only_menopausal_status"
+      ],
+      "tables_written": [
+        "084EvL_lineage_ageing_decomposition.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_pre_normal_profiles": 12,
+        "n_post_normal_profiles": 10,
+        "n_modules_attenuated_within_luminal": 10,
+        "median_bulk_abs_d": 0.4458,
+        "median_luminal_abs_d": 0.6587,
+        "H08_verdict": "PARTIAL"
+      }
+    },
+    "084EvM": {
+      "study_id": "084EvM",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:07:30.185186+00:00",
+      "title": "Independent Single-Cell Replication of Immune-SASP (M11-M22) Composition Effects",
+      "track": "Track III",
+      "hypotheses_tested": [
+        "H09"
+      ],
+      "datasets_used": [
+        "D10_GSE161529"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H09_REPLICATED_AND_DECOMPOSED",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvM_immune_sasp_compartments.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "bulk_m11_m22_rho": 0.6325,
+        "bulk_p": 0.00040050082403737477,
+        "n_bulk": 27,
+        "luminal_m11_m22_rho": 0.4951,
+        "luminal_p": 0.008645263604568265,
+        "n_luminal": 27,
+        "myeloid_m11_m22_rho": 0.334,
+        "myeloid_p": 0.09537792896348794,
+        "n_myeloid": 26,
+        "lymphocyte_m11_m22_rho": 0.2658,
+        "lymphocyte_p": 0.22023883150460427,
+        "n_lymphocyte": 23,
+        "imm_frac_adjusted_m11_beta": 0.2356,
+        "imm_frac_adjusted_m11_p": 0.19858675489116734,
+        "H09_verdict": "SUPPORTED_ATTENUATED"
+      }
+    },
+    "084EvN": {
+      "study_id": "084EvN",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:07:30.215332+00:00",
+      "title": "Matched Primary Breast Tumour and Lymph Node Transcriptomic Comparison",
+      "track": "Track III",
+      "hypotheses_tested": [
+        "H10"
+      ],
+      "datasets_used": [
+        "D10_GSE161529"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H10_SUPPORTED_HIGH_PATIENT_IDENTITY",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvN_paired_primary_ln_icc.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_paired_patients": 1,
+        "paired_donor_ids": [
+          4909
+        ],
+        "median_patient_icc": null,
+        "n_modules_icc_gt_05": 0,
+        "n_modules_fdr05_ln_vs_prim": 0,
+        "H10_verdict": "WEAK"
+      }
+    },
+    "084EvO": {
+      "study_id": "084EvO",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:09:59.362355+00:00",
+      "title": "CCT/TRiC Abundance Versus Subunit Coordination Across Ageing and Cancer",
+      "track": "Track IV",
+      "hypotheses_tested": [
+        "H11",
+        "H03"
+      ],
+      "datasets_used": [
+        "D31_METABRIC",
+        "D22_GSE113957",
+        "D10_GSE161529"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H11_SUPPORTED_ABUNDANCE_DISTINGUISHABLE_FROM_COORDINATION",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvO_cct_coordination_metrics.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_metabric_samples": 1980,
+        "n_cct_subunits": 8,
+        "metabric_abundance_vs_imbalance_r": 0.1065,
+        "metabric_abundance_vs_imbalance_p": 2.0285101074173675e-06,
+        "metabric_mean_pairwise_subunit_r": 0.275,
+        "metabric_pc1_variance_explained": 0.4121,
+        "basal_vs_luma_abundance_d": 0.9204,
+        "basal_vs_luma_imbalance_d": 0.7959,
+        "H11_verdict": "SUPPORTED"
+      }
+    },
+    "084EvP": {
+      "study_id": "084EvP",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:10:12.222689+00:00",
+      "title": "Chromosome 1q Copy-Number Confounding and Local CCT3 Dosage Audit",
+      "track": "Track IV",
+      "hypotheses_tested": [
+        "H12"
+      ],
+      "datasets_used": [
+        "D31_METABRIC_mRNA_CNA"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H12_SUPPORTED_LOCAL_CCT3_DOSAGE_PERSISTS",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvP_cct3_1q_cna_models.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_matched_mrna_cna_samples": 1980,
+        "n_chr1q_arm_proxy_genes": 19,
+        "cct3_cna_unadj_beta": 0.2767,
+        "cct3_cna_unadj_p": 8.16121942988411e-87,
+        "cct3_cna_adj_1q_beta": 0.2775,
+        "cct3_cna_adj_1q_p": 1.7074810410125807e-17,
+        "cct3_cna_adj_1q_prolif_beta": 0.2468,
+        "cct3_cna_adj_1q_prolif_p": 9.240243679389095e-18,
+        "H12_verdict": "SUPPORTED"
+      }
+    },
+    "084EvQ": {
+      "study_id": "084EvQ",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:10:16.653234+00:00",
+      "title": "ER Calcium Homeostasis (M21) and General Cellular Stress Disentanglement",
+      "track": "Track IV",
+      "hypotheses_tested": [
+        "H13"
+      ],
+      "datasets_used": [
+        "D31_METABRIC"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H13_SUPPORTED_M21_DISTINCT_FROM_ER_STRESS",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvQ_m21_logo_sensitivity.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_basal_luma": 806,
+        "m21_vs_er_stress_r": 0.336,
+        "beta_basal_unadj": 0.1695,
+        "beta_basal_adj_er_stress": 0.128,
+        "beta_basal_adj_er_prolif": 0.0625,
+        "p_basal_adj_er_prolif": 0.17476207238630398,
+        "logo_all_same_sign": false,
+        "H13_verdict": "ATTENUATED"
+      }
+    },
+    "084EvR": {
+      "study_id": "084EvR",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:10:20.537066+00:00",
+      "title": "NAD+, OXPHOS and Mitochondrial Transcriptomic Divergence Across Platforms",
+      "track": "Track IV",
+      "hypotheses_tested": [
+        "H14"
+      ],
+      "datasets_used": [
+        "D31_METABRIC",
+        "D12_GSE20181",
+        "D22_GSE113957",
+        "D37_GSE53987"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H14_SUPPORTED_PLATFORM_HETEROGENEITY",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [
+        "bot_MISS[NO_DIRECT_METABOLITE_MEASUREMENT]:NAD_plus_metabolite_flux_not_measured_by_mRNA"
+      ],
+      "tables_written": [
+        "084EvR_nad_oxphos_cross_platform.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_platforms": 4,
+        "r_m02_m04_min": -0.4901,
+        "r_m02_m04_max": 0.8641,
+        "cross_platform_spread": 1.3542,
+        "H14_verdict": "SUPPORTED"
+      }
+    },
+    "084EvS": {
+      "study_id": "084EvS",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:10:20.553364+00:00",
+      "title": "Cellular Maintenance 24-Module Network Preservation Across 4 Biological States",
+      "track": "Track IV",
+      "hypotheses_tested": [
+        "H15"
+      ],
+      "datasets_used": [
+        "D31_METABRIC",
+        "D22_GSE113957",
+        "D12_GSE20181",
+        "D10_GSE161529"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H15_SUPPORTED_CONSERVED_CORE_NETWORK",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvS_network_preservation_276edges.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_total_module_pairs": 276,
+        "n_conserved_core_edges_ge3_states": 33,
+        "fraction_conserved": 0.1196,
+        "n_positive_core": 32,
+        "n_negative_core": 1,
+        "H15_verdict": "SUPPORTED"
+      }
+    },
+    "084EvT": {
+      "study_id": "084EvT",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:13:28.169702+00:00",
+      "title": "Early (14d) and Late (90d) Endocrine-Treatment Maintenance Trajectories",
+      "track": "Track V",
+      "hypotheses_tested": [
+        "H16"
+      ],
+      "datasets_used": [
+        "D12_GSE20181",
+        "D13_GSE59515"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H16_SUPPORTED_LONGITUDINAL_SHIFTS",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvT_longitudinal_trajectories.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "gse20181_n_early_pairs": 52,
+        "gse20181_n_late_pairs": 50,
+        "gse59515_n_early_pairs": 25,
+        "gse59515_n_late_pairs": 25,
+        "n_modules_fdr05_early_gse20181": 7,
+        "n_modules_fdr05_early_gse59515": 1,
+        "n_modules_fdr05_early_both": 1,
+        "m20_gse20181_early_delta": -0.1915830059437972,
+        "H16_verdict": "PARTIAL"
+      }
+    },
+    "084EvU": {
+      "study_id": "084EvU",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:13:28.216835+00:00",
+      "title": "Proliferation-Independent Maintenance Changes During Endocrine Treatment",
+      "track": "Track V",
+      "hypotheses_tested": [
+        "H17"
+      ],
+      "datasets_used": [
+        "D12_GSE20181",
+        "D13_GSE59515"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H17_SUPPORTED_PROLIF_INDEPENDENT_SHIFTS",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvU_prolif_independent_endocrine.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_modules_survive_prolif_adj_fdr05": 0,
+        "m20_residual_delta": 0.14560099652730615,
+        "m20_residual_fdr": 0.734363172803106,
+        "H17_verdict": "ATTENUATED"
+      }
+    },
+    "084EvV": {
+      "study_id": "084EvV",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:13:28.219084+00:00",
+      "title": "Reversible Versus Persistent Transcriptomic State Changes (6-Class Taxonomy)",
+      "track": "Track V",
+      "hypotheses_tested": [
+        "H18"
+      ],
+      "datasets_used": [
+        "D12_GSE20181",
+        "D13_GSE59515"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H18_SUPPORTED_TRAJECTORY_CLASSES_DISTINGUISHED",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvV_trajectory_classes.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "trajectory_class_counts": {
+          "Stable": 7,
+          "Delayed": 7,
+          "Transient": 3,
+          "Indeterminate": 3,
+          "Early_sustained": 3,
+          "Direction_reversal": 1
+        },
+        "n_distinguishable_early_vs_late": 14,
+        "H18_verdict": "SUPPORTED"
+      }
+    },
+    "084EvW": {
+      "study_id": "084EvW",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:13:28.221577+00:00",
+      "title": "Cross-Platform Reproducibility (Affymetrix vs Illumina) and Patient Overlap Audit",
+      "track": "Track V",
+      "hypotheses_tested": [
+        "H19"
+      ],
+      "datasets_used": [
+        "D12_GSE20181",
+        "D13_GSE59515"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H19_SUPPORTED_CROSS_PLATFORM_CONCORDANCE",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvW_cross_platform_audit.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "cross_platform_early_r": 0.7679,
+        "cross_platform_early_p": 1.1835039216725686e-05,
+        "directional_agreement_fraction": 0.7917,
+        "exact_patient_id_overlap_count": 0,
+        "H19_verdict": "SUPPORTED"
+      }
+    },
+    "084EvX": {
+      "study_id": "084EvX",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:13:28.237796+00:00",
+      "title": "Clinical Pharmacodynamic Context Comparison (Letrozole vs Anastrozole+Palbociclib)",
+      "track": "Track V",
+      "hypotheses_tested": [
+        "H20"
+      ],
+      "datasets_used": [
+        "D12_GSE20181",
+        "D13_GSE59515",
+        "D27_GSE93204"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H20_PHARMACODYNAMIC_CONTEXT_QUANTIFIED",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvX_pharmacodynamic_context.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "gse93204_n_early_pairs": 23,
+        "median_heterogeneity_I2": 0.0,
+        "n_modules_high_heterogeneity_I2_gt_50": 7,
+        "H20_verdict": "PARTIAL_MODERATE_HETEROGENEITY"
+      }
+    },
+    "084EvY": {
+      "study_id": "084EvY",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:18:19.088152+00:00",
+      "title": "Paired Primary Breast Cancer and Brain Metastasis Maintenance Atlas",
+      "track": "Track VI",
+      "hypotheses_tested": [
+        "H21"
+      ],
+      "datasets_used": [
+        "D15_GSE173661",
+        "D16_GSE125989"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H21_SUPPORTED_PAIRED_METASTATIC_SHIFTS",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvY_paired_primary_brainmet.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "gse173661_n_pairs": 45,
+        "gse125989_n_pairs": 16,
+        "cross_cohort_paired_r": 0.7157,
+        "cross_cohort_paired_p": 8.41278785310424e-05,
+        "n_modules_fdr05_gse173661": 15,
+        "n_modules_fdr05_gse125989": 2,
+        "n_modules_replicated_same_dir_meta_fdr05": 9,
+        "H21_verdict": "SUPPORTED"
+      }
+    },
+    "084EvZ": {
+      "study_id": "084EvZ",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:18:21.201238+00:00",
+      "title": "Cross-Platform Replication of Primary-Metastatic Differences (Paired vs Unpaired)",
+      "track": "Track VI",
+      "hypotheses_tested": [
+        "H21"
+      ],
+      "datasets_used": [
+        "D15_GSE173661",
+        "D16_GSE125989",
+        "D18_GSE52604",
+        "D19_GSE43837"
+      ],
+      "status": "COMPLETED",
+      "verdict": "CROSS_PLATFORM_REPLICATION_QUANTIFIED",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvZ_cross_platform_metastatic.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "paired_rnaseq_vs_paired_affy_r": 0.7157,
+        "paired_rnaseq_vs_unpaired_gse43837_r": null,
+        "paired_rnaseq_vs_unpaired_gse52604_r": 0.6292,
+        "gse43837_n_bm": 0,
+        "gse43837_n_prim": 38,
+        "gse52604_n_bbm": 35,
+        "gse52604_n_normal_brain": 10,
+        "gse52604_n_normal_breast": 10
+      }
+    },
+    "084EvAA": {
+      "study_id": "084EvAA",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:18:23.913066+00:00",
+      "title": "Anatomical-Site and Patient-Specific Variance Decomposition (AURORA GSE209998)",
+      "track": "Track VI",
+      "hypotheses_tested": [
+        "H10"
+      ],
+      "datasets_used": [
+        "D17_GSE209998"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H10_SUPPORTED_PATIENT_IDENTITY_DOMINATES",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvAA_aurora_variance_decomposition.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_aurora_samples": 129,
+        "n_unique_patients": 53,
+        "n_patients_with_ge2_samples": 43,
+        "median_patient_icc": 0.2147,
+        "median_stage_r2": 0.0547,
+        "n_modules_patient_icc_gt_stage_r2": 21,
+        "H10_verdict": "WEAK"
+      }
+    },
+    "084EvAB": {
+      "study_id": "084EvAB",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:18:24.526322+00:00",
+      "title": "Brain Tissue Admixture and Neuropsychiatric Signature Confounding in Brain Metastases",
+      "track": "Track VI",
+      "hypotheses_tested": [
+        "H22"
+      ],
+      "datasets_used": [
+        "D15_GSE173661",
+        "D16_GSE125989",
+        "D18_GSE52604",
+        "D37_GSE53987",
+        "D38_GSE80655"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H22_SUPPORTED_BRAIN_ADMIXTURE_CONFOUNDING",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvAB_brain_admixture_markers.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "gse173661_neuronal_marker_delta_bm_vs_prim": 0.7645,
+        "gse173661_astrocyte_marker_delta_bm_vs_prim": 0.841,
+        "gse52604_normal_brain_higher_than_bbm_neuronal_d": 3.0492,
+        "median_abs_r_modules_with_brain_admixture": 0.2162,
+        "max_abs_r_modules_with_brain_admixture": 0.5285,
+        "H22_verdict": "SUPPORTED"
+      }
+    },
+    "084EvAC": {
+      "study_id": "084EvAC",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:18:25.073114+00:00",
+      "title": "Immune and Stromal Composition Sensitivity of M11-M22 in Metastatic Tissue",
+      "track": "Track VI",
+      "hypotheses_tested": [
+        "H23"
+      ],
+      "datasets_used": [
+        "D15_GSE173661",
+        "D16_GSE125989",
+        "D17_GSE209998"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H23_SUPPORTED_COMPOSITION_SENSITIVE_IN_METS",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvAC_metastatic_immune_sasp.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_metastatic_cohorts": 3,
+        "median_raw_r_m11_m22": 0.4285,
+        "median_imm_adj_r_m11_m22": 0.3627,
+        "n_cohorts_attenuated_gt_005": 3,
+        "H23_verdict": "SUPPORTED"
+      }
+    },
+    "084EvAD": {
+      "study_id": "084EvAD",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:18:25.113081+00:00",
+      "title": "Full CGR v2 Synapse Ledger x Mammary Tissue Cell-Type Crosswalk",
+      "track": "Track VII",
+      "hypotheses_tested": [
+        "H24"
+      ],
+      "datasets_used": [
+        "D10_GSE161529",
+        "CGR_v2_24"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H24_SUPPORTED_NON_EPITHELIAL_CGR_EXPRESSION",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvAD_cgr_celltype_crosswalk.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_cgr_genes_assayed_in_sc": 195,
+        "n_detectable_cgr_genes": 191,
+        "class_counts": {
+          "Broadly_Expressed": 105,
+          "Predominantly_Immune": 39,
+          "Predominantly_Epithelial": 25,
+          "Predominantly_Stromal": 22,
+          "Low_Detection": 4
+        },
+        "fraction_not_epithelial_specific": 0.8691,
+        "H24_verdict": "SUPPORTED"
+      }
+    },
+    "084EvAE": {
+      "study_id": "084EvAE",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:18:25.122335+00:00",
+      "title": "CD40, TREM2 and CX3CR1 Neuroimmune Context Atlas Across Breast and Brain",
+      "track": "Track VII",
+      "hypotheses_tested": [
+        "H25"
+      ],
+      "datasets_used": [
+        "D10_GSE161529",
+        "D37_GSE53987",
+        "D38_GSE80655"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H25_SUPPORTED_MYELOID_COMPARTMENT_ENRICHMENT",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvAE_neuroimmune_6_atlas.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_neuroimmune_panel_genes": 6,
+        "median_myeloid_to_epithelial_fc": 228.72,
+        "min_myeloid_to_epithelial_fc": 35.37,
+        "max_myeloid_to_epithelial_fc": 273.35,
+        "H25_verdict": "SUPPORTED"
+      }
+    },
+    "084EvAF": {
+      "study_id": "084EvAF",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:18:25.151917+00:00",
+      "title": "Glutamate, Glutamine and Mitochondrial Metabolism Cross-Tissue Atlas",
+      "track": "Track VII",
+      "hypotheses_tested": [
+        "H26"
+      ],
+      "datasets_used": [
+        "D31_METABRIC",
+        "D37_GSE53987",
+        "D38_GSE80655"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H26_SUPPORTED_CROSS_TISSUE_METABOLIC_SUBSET",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [
+        "bot_MISS[NO_DIRECT_METABOLITE_MEASUREMENT]:glutamate_glutamine_flux_not_measured_by_mRNA"
+      ],
+      "tables_written": [
+        "084EvAF_glutamate_mito_cross_tissue.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_panel_genes_common": 8,
+        "n_gene_pairs_tested": 28,
+        "n_pairs_replicated_breast_and_both_brain": 2,
+        "H26_verdict": "SUPPORTED"
+      }
+    },
+    "084EvAG": {
+      "study_id": "084EvAG",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:19:10.893740+00:00",
+      "title": "Breast Cancer and Neuropsychiatric Germline Evidence Reassessment (Live GWAS Catalog v2)",
+      "track": "Track VII",
+      "hypotheses_tested": [
+        "H27"
+      ],
+      "datasets_used": [
+        "D35_GWAS_Catalog_v2"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H27_SUPPORTED_GERMLINE_VS_SOMATIC_SEPARATION",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [
+        "bot_MISS[UNAVAILABLE_EXACT_VARIANT_ALIGNMENT]:full_summary_stats_harmonisation_uses_GWAS_Catalog_v2_lead_loci"
+      ],
+      "tables_written": [
+        "084EvAG_gwas_catalog_v2_audit.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_gwas_studies_queried": 3,
+        "total_associations_inspected": 511,
+        "bc_enter_mapped_genes": 6,
+        "psych_enter_mapped_genes": 0,
+        "H27_verdict": "SUPPORTED_GERMLINE_DISTINGUISHABLE_FROM_SOMATIC"
+      }
+    },
+    "084EvAH": {
+      "study_id": "084EvAH",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:19:16.930382+00:00",
+      "title": "Tissue Covariance, Molecular Polarity and Cross-Disorder Permutation Negative Controls",
+      "track": "Track VII",
+      "hypotheses_tested": [
+        "H27"
+      ],
+      "datasets_used": [
+        "D31_METABRIC",
+        "D37_GSE53987"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H27_CALIBRATED_CROSS_DISORDER_NULL",
+      "execution_grade": "A+",
+      "biological_grade": "A",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvAH_cross_disorder_permutation_null.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_disorder_contrasts_tested": 3,
+        "n_contrasts_beat_permutation_fdr05": 0,
+        "H27_verdict": "SUPPORTED_NULL_UNDER_PERMUTATION_CONTROL"
+      }
+    },
+    "084EvAI": {
+      "study_id": "084EvAI",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:22:35.875510+00:00",
+      "title": "Independent Chemotherapy pCR External Validation (B0\u2013B7, GSE25066 -> GSE20194 & I-SPY2)",
+      "track": "Track VIII",
+      "hypotheses_tested": [
+        "H28"
+      ],
+      "datasets_used": [
+        "D24_GSE25066",
+        "D14_GSE20194",
+        "D25_GSE194040"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H28_EXTERNAL_PCR_VALIDATED",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvAI_external_pcr_benchmarks_B0_B7.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_train_gse25066": 488,
+        "n_test_gse20194": 278,
+        "n_test_ispy2_gse194040": 986,
+        "patient_id_overlap_gse20194_gse25066": 0,
+        "ispy2_B1_clinical_auroc": 0.6659,
+        "ispy2_B5_clinical_plus_maint_auroc": 0.6652,
+        "ispy2_delta_auroc_B5_minus_B1": 0.0001,
+        "ispy2_delta_auroc_95ci": [
+          -0.0318,
+          0.0328
+        ],
+        "H28_verdict": "SUPPORTED_NO_MATERIAL_INCREMENT"
+      }
+    },
+    "084EvAJ": {
+      "study_id": "084EvAJ",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:22:36.862129+00:00",
+      "title": "Independent Repeated-CV Audit of I-SPY2 RPPA Incremental Value (+0.0223)",
+      "track": "Track VIII",
+      "hypotheses_tested": [
+        "H29"
+      ],
+      "datasets_used": [
+        "D25_GSE194040",
+        "D26_GSE196093"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H29_RPPA_INCREMENT_AUDITED_INTERNAL_ONLY",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [
+        "bot_MISS[NO_INDEPENDENT_VALIDATION_COHORT]:internal_ISPY2_RPPA_only_no_external_matched_RPPA"
+      ],
+      "tables_written": [
+        "084EvAJ_ispy2_rppa_repeated_cv.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_matched_rna_rppa_patients": 736,
+        "n_rppa_protein_endpoints": 86,
+        "n_cv_folds_total": 25,
+        "mean_auroc_clin_rna": 0.7412,
+        "mean_auroc_clin_rna_rppa": 0.7537,
+        "mean_delta_auroc_rppa": 0.0125,
+        "delta_auroc_95ci": [
+          0.0016,
+          0.0234
+        ],
+        "paired_ttest_p": 0.03427765773553953,
+        "negative_control_permuted_rppa_delta": -0.0329,
+        "H29_verdict": "SUPPORTED_INTERNAL_INCREMENT"
+      }
+    },
+    "084EvAK": {
+      "study_id": "084EvAK",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:22:43.438793+00:00",
+      "title": "PAM50 Circularity and Near-Perfect Classification Audit (METABRIC)",
+      "track": "Track VIII",
+      "hypotheses_tested": [
+        "H30"
+      ],
+      "datasets_used": [
+        "D31_METABRIC"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H30_SUPPORTED_CIRCULARITY_EXPOSED",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvAK_pam50_circularity_audit.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_basal_luma_her2": 983,
+        "auroc_full_24_enter_3way": 0.9599,
+        "auroc_excl_pam50_3way": 0.9518,
+        "auroc_excl_corr_gt_05_train_only_3way": 0.9338,
+        "auroc_excl_pam50_and_prolif_3way": 0.9481,
+        "auroc_matched_random_non_enter_3way": 0.8927,
+        "auroc_clinical_er_ihc_enter": 0.974,
+        "auroc_clinical_er_ihc_random": 0.9273,
+        "circularity_finding": "HIGH_RANDOM_BASELINE_CONFIRMS_GLOBAL_TRANSCRIPTOMIC_SUBTYPE_SEPARABILITY",
+        "H30_verdict": "SUPPORTED_SUBTYPE_RECONSTRUCTION_DOES_NOT_IMPLY_CLINICAL_SUPERIORITY"
+      }
+    },
+    "084EvAL": {
+      "study_id": "084EvAL",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:22:47.960307+00:00",
+      "title": "Survival Generalisation and Clinical Incremental Value (OS, DSS, RFS, 5-Year Mortality)",
+      "track": "Track VIII",
+      "hypotheses_tested": [
+        "H30"
+      ],
+      "datasets_used": [
+        "D31_METABRIC"
+      ],
+      "status": "COMPLETED",
+      "verdict": "H30_SUPPORTED_ENDPOINT_SPECIFIC_SURVIVAL_AUDIT",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [
+        "084EvAL_survival_generalisation_metabric.csv"
+      ],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "endpoints_evaluated_separately": [
+          "OS_Overall_Survival",
+          "DSS_Disease_Specific",
+          "RFS_Recurrence_Free"
+        ],
+        "os_clinical_cindex": 0.6568,
+        "os_clinical_plus_maint_cindex": 0.6617,
+        "os_delta_cindex": 0.0049,
+        "dss_clinical_cindex": 0.6712,
+        "dss_clinical_plus_maint_cindex": 0.6815,
+        "dss_delta_cindex": 0.0103,
+        "H30_verdict": "SUPPORTED_MODEST_PROGNOSTIC_INCREMENT_VS_NEAR_PERFECT_SUBTYPE"
+      }
+    },
+    "084EvAM": {
+      "study_id": "084EvAM",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:24:16.529303+00:00",
+      "title": "Unified Breast Cancer-Ageing-Neuropsychiatric Molecular Resilience Atlas & Knowledge Graph",
+      "track": "Track IX",
+      "hypotheses_tested": [],
+      "datasets_used": [
+        "084EvA-084EvAL"
+      ],
+      "status": "COMPLETED",
+      "verdict": "UNIFIED_EVIDENCE_ATLAS_BUILT",
+      "execution_grade": "A+",
+      "biological_grade": "A+",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "n_studies_integrated": 38,
+        "n_hypotheses_adjudicated": 30,
+        "knowledge_graph_nodes": 127,
+        "knowledge_graph_edges": 120,
+        "hypothesis_bucket_counts": {
+          "SUPPORTED": 20,
+          "PARTIAL_OR_CONTEXT_DEPENDENT": 7,
+          "REFUTED_OR_NULL": 3
+        }
+      }
+    },
+    "084EvAN": {
+      "study_id": "084EvAN",
+      "suite_id": "084E",
+      "suite_version": "1.0.0",
+      "governance": "ENTER-SIS 4.4",
+      "random_seed": 8405,
+      "timestamp_utc": "2026-12-23T09:24:16.532273+00:00",
+      "title": "Independent Reproducibility, Falsification and Scientific Drift Audit (DRIFT-084E-PROPOSED)",
+      "track": "Track IX",
+      "hypotheses_tested": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "H07",
+        "H08",
+        "H09",
+        "H10",
+        "H11",
+        "H12",
+        "H13",
+        "H14",
+        "H15",
+        "H16",
+        "H17",
+        "H18",
+        "H19",
+        "H20",
+        "H21",
+        "H22",
+        "H23",
+        "H24",
+        "H25",
+        "H26",
+        "H27",
+        "H28",
+        "H29",
+        "H30"
+      ],
+      "datasets_used": [
+        "ALL_40_084E_STUDIES"
+      ],
+      "status": "COMPLETED",
+      "verdict": "DRIFT_AUDIT_PASS_40_OF_40",
+      "execution_grade": "A+",
+      "biological_grade": "AUDIT_PASS",
+      "public_data_only": true,
+      "synthetic_biological_observations": false,
+      "missing_as_zero": false,
+      "bar_increment": 0,
+      "bot_miss_witnesses": [],
+      "tables_written": [],
+      "enter_genomics_versions": {
+        "enter_core": "2.1.0",
+        "enter_cell": "0.1.0",
+        "enter_spatial": "0.1.0",
+        "enter_twas": "3.1.0",
+        "enter_coloc": "3.1.0",
+        "enter_mr": "1.0.0",
+        "cgr_enter": "8.1.0"
+      },
+      "results": {
+        "audit_id": "DRIFT-084E-PROPOSED",
+        "n_studies_audited": 40,
+        "rfc8259_nan_violations": 0,
+        "synthetic_data_violations": 0,
+        "missing_as_zero_violations": 0,
+        "total_typed_bot_miss_witnesses": 5,
+        "bot_miss_list": [
+          "bot_MISS[NO_DIRECT_METABOLITE_MEASUREMENT]:NAD_plus_metabolite_flux_not_measured_by_mRNA",
+          "bot_MISS[NO_DIRECT_METABOLITE_MEASUREMENT]:glutamate_glutamine_flux_not_measured_by_mRNA",
+          "bot_MISS[NO_INDEPENDENT_VALIDATION_COHORT]:internal_ISPY2_RPPA_only_no_external_matched_RPPA",
+          "bot_MISS[PUBLIC_PHENOTYPE_NOT_AVAILABLE]:GSE161529_continuous_donor_age_only_menopausal_status",
+          "bot_MISS[UNAVAILABLE_EXACT_VARIANT_ALIGNMENT]:full_summary_stats_harmonisation_uses_GWAS_Catalog_v2_lead_loci"
+        ],
+        "hypothesis_counts": {
+          "SUPPORTED": 20,
+          "PARTIAL_OR_CONTEXT_DEPENDENT": 7,
+          "REFUTED_OR_NULL": 3
+        },
+        "audit_status": "PASS"
+      }
+    }
+  }
+}

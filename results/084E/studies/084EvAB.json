@@ -1,0 +1,49 @@
+{
+  "study_id": "084EvAB",
+  "suite_id": "084E",
+  "suite_version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "random_seed": 8405,
+  "timestamp_utc": "2026-12-23T09:18:24.526322+00:00",
+  "title": "Brain Tissue Admixture and Neuropsychiatric Signature Confounding in Brain Metastases",
+  "track": "Track VI",
+  "hypotheses_tested": [
+    "H22"
+  ],
+  "datasets_used": [
+    "D15_GSE173661",
+    "D16_GSE125989",
+    "D18_GSE52604",
+    "D37_GSE53987",
+    "D38_GSE80655"
+  ],
+  "status": "COMPLETED",
+  "verdict": "H22_SUPPORTED_BRAIN_ADMIXTURE_CONFOUNDING",
+  "execution_grade": "A+",
+  "biological_grade": "A+",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "bot_miss_witnesses": [],
+  "tables_written": [
+    "084EvAB_brain_admixture_markers.csv"
+  ],
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_twas": "3.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0"
+  },
+  "results": {
+    "gse173661_neuronal_marker_delta_bm_vs_prim": 0.7645,
+    "gse173661_astrocyte_marker_delta_bm_vs_prim": 0.841,
+    "gse52604_normal_brain_higher_than_bbm_neuronal_d": 3.0492,
+    "median_abs_r_modules_with_brain_admixture": 0.2162,
+    "max_abs_r_modules_with_brain_admixture": 0.5285,
+    "H22_verdict": "SUPPORTED"
+  }
+}

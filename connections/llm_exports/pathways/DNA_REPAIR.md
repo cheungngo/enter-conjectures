@@ -1,5 +1,5 @@
 # Pathway Context Pack: DNA_REPAIR (`PATHWAY:DNA_REPAIR`)
-- Studies: 14 | Suites: 14
+- Studies: 15 | Suites: 15
 
 ## Claims
 - `CLM-083FvB-000` (083FvB/083F): REPORTS_PRIMARY_FINDING `{'summary': 'DNA Repair & Replication Fidelity (M01-M04): Senescence vs Quiescence vs Proliferation & GESTALT Skin Fibroblasts (GSE226189) — Live 083F v2.0 empirical execution (5 datasets, 0 bot_MISS witnesses)', 'title': 'DNA Repair & Replication Fidelity (M01-M04): Senescence vs Quiescence vs Proliferation & GESTALT Skin Fibroblasts (GSE226189)'}`
@@ -24,6 +24,6 @@
 - `CLM-109AvE-001` (109AvE/109A): IMPLICATED_IN_STUDY_FINDING `{'study_id': '109AvE', 'summary': 'BARD1 Retention and Evolutionary DNA-Repair Compensation [EXPLORATORY_ONLY]'}`
 - `CLM-109CvJ-000` (109CvJ/109C): REPORTS_PRIMARY_FINDING `{'summary': 'DNA Repair Residuals Beyond Proliferation [REPLICATED_DIRECTIONAL_ASSOCIATION, Legacy Grade A+]', 'title': 'DNA Repair Residuals Beyond Proliferation'}`
 - `CLM-109CvJ-001` (109CvJ/109C): IMPLICATED_IN_STUDY_FINDING `{'study_id': '109CvJ', 'summary': 'DNA Repair Residuals Beyond Proliferation [REPLICATED_DIRECTIONAL_ASSOCIATION, Legacy Grade A+]'}`
+- `CLM-109EvD-000` (109EvD/109E): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (109E v1.0.0, ENTER-SIS 4.4, SUPPORTED)', 'title': 'Proliferation-Independent DNA Repair and Epithelial Maintenance'}`
+- `CLM-109EvD-001` (109EvD/109E): IMPLICATED_IN_STUDY_FINDING `{'study_id': '109EvD', 'summary': 'PASS (109E v1.0.0, ENTER-SIS 4.4, SUPPORTED)'}`
 - `CLM-110BvE-000` (110BvE/110B): REPORTS_PRIMARY_FINDING `{'summary': 'ATTENUATED_OR_NULL_AFTER_CELL_ADJ (E=88.75, Grade=B)', 'title': 'DNA Repair, Replication Independence and Regional Human Brain Ageing'}`
-- `CLM-110BvE-001` (110BvE/110B): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110BvE', 'summary': 'ATTENUATED_OR_NULL_AFTER_CELL_ADJ (E=88.75, Grade=B)'}`
-- `CLM-111BvJ-000` (111BvJ/111B): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED_EMPIRICAL (Grade=E2, bot_MISS=4)', 'title': 'Proteostasis, DNA Repair and Chromosomal Architecture'}`

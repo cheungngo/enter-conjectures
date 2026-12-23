@@ -1,0 +1,194 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011DvR",
+  "track": "Track 4",
+  "title": "Oligodendrocyte and Myelin Development",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-23T04:59:13.287106+00:00",
+  "datasets_used": [
+    "DS07_BrainSpan",
+    "DS01_Velmeshev_rawMatrix",
+    "DS02_Velmeshev_meta"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_cell.donor_clustered_ols(CR2)"
+  ],
+  "metrics": {
+    "brainspan_M03_opc_age_beta": 0.224007,
+    "brainspan_M03_opc_age_p": 0.002155,
+    "brainspan_M04_myelin_age_beta": 0.896133,
+    "brainspan_M04_myelin_age_p": 0.0,
+    "brainspan_C04_age_beta": 0.744071,
+    "brainspan_C04_age_p": 0.0,
+    "velmeshev_opc_abundance_mwu_p": 0.621231,
+    "velmeshev_oligo_abundance_mwu_p": 0.243578,
+    "within_cell_results": [
+      {
+        "cluster": "OPC",
+        "module": "B01",
+        "beta_asd": -0.163785,
+        "p_cr2": 0.325169,
+        "q_fdr": 0.696424
+      },
+      {
+        "cluster": "OPC",
+        "module": "C04",
+        "beta_asd": -0.040693,
+        "p_cr2": 0.811456,
+        "q_fdr": 0.931681
+      },
+      {
+        "cluster": "OPC",
+        "module": "E02",
+        "beta_asd": -0.051589,
+        "p_cr2": 0.636122,
+        "q_fdr": 0.887308
+      },
+      {
+        "cluster": "OPC",
+        "module": "M03",
+        "beta_asd": 0.140646,
+        "p_cr2": 0.381876,
+        "q_fdr": 0.746837
+      },
+      {
+        "cluster": "OPC",
+        "module": "M04",
+        "beta_asd": -0.218014,
+        "p_cr2": 0.218328,
+        "q_fdr": 0.638218
+      },
+      {
+        "cluster": "Oligodendrocytes",
+        "module": "B01",
+        "beta_asd": 0.073407,
+        "p_cr2": 0.523097,
+        "q_fdr": 0.832284
+      },
+      {
+        "cluster": "Oligodendrocytes",
+        "module": "C04",
+        "beta_asd": 0.066204,
+        "p_cr2": 0.617927,
+        "q_fdr": 0.877835
+      },
+      {
+        "cluster": "Oligodendrocytes",
+        "module": "E02",
+        "beta_asd": -0.023941,
+        "p_cr2": 0.809099,
+        "q_fdr": 0.931206
+      },
+      {
+        "cluster": "Oligodendrocytes",
+        "module": "M03",
+        "beta_asd": 0.075588,
+        "p_cr2": 0.578263,
+        "q_fdr": 0.864217
+      },
+      {
+        "cluster": "Oligodendrocytes",
+        "module": "M04",
+        "beta_asd": 0.033001,
+        "p_cr2": 0.814667,
+        "q_fdr": 0.932354
+      }
+    ]
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011DvR/011DvR_opc_oligodendrocyte_maturation.csv"
+  ],
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "key_metrics": {
+    "brainspan_M03_opc_age_beta": 0.224007,
+    "brainspan_M03_opc_age_p": 0.002155,
+    "brainspan_M04_myelin_age_beta": 0.896133,
+    "brainspan_M04_myelin_age_p": 0.0,
+    "brainspan_C04_age_beta": 0.744071,
+    "brainspan_C04_age_p": 0.0,
+    "velmeshev_opc_abundance_mwu_p": 0.621231,
+    "velmeshev_oligo_abundance_mwu_p": 0.243578,
+    "within_cell_results": [
+      {
+        "cluster": "OPC",
+        "module": "B01",
+        "beta_asd": -0.163785,
+        "p_cr2": 0.325169,
+        "q_fdr": 0.696424
+      },
+      {
+        "cluster": "OPC",
+        "module": "C04",
+        "beta_asd": -0.040693,
+        "p_cr2": 0.811456,
+        "q_fdr": 0.931681
+      },
+      {
+        "cluster": "OPC",
+        "module": "E02",
+        "beta_asd": -0.051589,
+        "p_cr2": 0.636122,
+        "q_fdr": 0.887308
+      },
+      {
+        "cluster": "OPC",
+        "module": "M03",
+        "beta_asd": 0.140646,
+        "p_cr2": 0.381876,
+        "q_fdr": 0.746837
+      },
+      {
+        "cluster": "OPC",
+        "module": "M04",
+        "beta_asd": -0.218014,
+        "p_cr2": 0.218328,
+        "q_fdr": 0.638218
+      },
+      {
+        "cluster": "Oligodendrocytes",
+        "module": "B01",
+        "beta_asd": 0.073407,
+        "p_cr2": 0.523097,
+        "q_fdr": 0.832284
+      },
+      {
+        "cluster": "Oligodendrocytes",
+        "module": "C04",
+        "beta_asd": 0.066204,
+        "p_cr2": 0.617927,
+        "q_fdr": 0.877835
+      },
+      {
+        "cluster": "Oligodendrocytes",
+        "module": "E02",
+        "beta_asd": -0.023941,
+        "p_cr2": 0.809099,
+        "q_fdr": 0.931206
+      },
+      {
+        "cluster": "Oligodendrocytes",
+        "module": "M03",
+        "beta_asd": 0.075588,
+        "p_cr2": 0.578263,
+        "q_fdr": 0.864217
+      },
+      {
+        "cluster": "Oligodendrocytes",
+        "module": "M04",
+        "beta_asd": 0.033001,
+        "p_cr2": 0.814667,
+        "q_fdr": 0.932354
+      }
+    ]
+  },
+  "output_files": [
+    "011DvR/011DvR_opc_oligodendrocyte_maturation.csv"
+  ],
+  "typed_sentinels": []
+}

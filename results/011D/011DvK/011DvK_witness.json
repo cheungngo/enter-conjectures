@@ -1,0 +1,142 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011DvK",
+  "track": "Track 3",
+  "title": "Astrocyte-Neuron Glutamate-Glutamine Coordination",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-23T04:59:13.135235+00:00",
+  "datasets_used": [
+    "DS01_Velmeshev_rawMatrix",
+    "DS02_Velmeshev_meta"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_cell.donor_clustered_ols(CR2)",
+    "enter_core.adjust_pvalues"
+  ],
+  "metrics": {
+    "n_tests": 21,
+    "n_fdr05": 0,
+    "n_nominal_p05": 2,
+    "primary_lineage_results": [
+      {
+        "component": "C1_Astro_Glu_Uptake",
+        "tested_lineage": "Astrocyte",
+        "beta_asd": 0.35772,
+        "p_cr2": 0.185541,
+        "q_fdr": 0.556623
+      },
+      {
+        "component": "C2_Glutamine_Synthesis",
+        "tested_lineage": "Astrocyte",
+        "beta_asd": 0.11952,
+        "p_cr2": 0.72659,
+        "q_fdr": 0.868533
+      },
+      {
+        "component": "C3_Astro_Gln_Export",
+        "tested_lineage": "Astrocyte",
+        "beta_asd": -0.044114,
+        "p_cr2": 0.868533,
+        "q_fdr": 0.868533
+      },
+      {
+        "component": "C4_Neuron_Gln_Uptake",
+        "tested_lineage": "Excitatory",
+        "beta_asd": -0.028276,
+        "p_cr2": 0.834926,
+        "q_fdr": 0.868533
+      },
+      {
+        "component": "C5_Neuron_Glu_Prod",
+        "tested_lineage": "Excitatory",
+        "beta_asd": 0.269243,
+        "p_cr2": 0.085952,
+        "q_fdr": 0.45125
+      },
+      {
+        "component": "C6_Vesicular_Glu",
+        "tested_lineage": "Excitatory",
+        "beta_asd": 0.333522,
+        "p_cr2": 0.057224,
+        "q_fdr": 0.400567
+      },
+      {
+        "component": "C7_Postsynaptic_Rec",
+        "tested_lineage": "Excitatory",
+        "beta_asd": 0.12992,
+        "p_cr2": 0.448225,
+        "q_fdr": 0.739003
+      }
+    ]
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011DvK/011DvK_7component_glutamate_coordination.csv"
+  ],
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "key_metrics": {
+    "n_tests": 21,
+    "n_fdr05": 0,
+    "n_nominal_p05": 2,
+    "primary_lineage_results": [
+      {
+        "component": "C1_Astro_Glu_Uptake",
+        "tested_lineage": "Astrocyte",
+        "beta_asd": 0.35772,
+        "p_cr2": 0.185541,
+        "q_fdr": 0.556623
+      },
+      {
+        "component": "C2_Glutamine_Synthesis",
+        "tested_lineage": "Astrocyte",
+        "beta_asd": 0.11952,
+        "p_cr2": 0.72659,
+        "q_fdr": 0.868533
+      },
+      {
+        "component": "C3_Astro_Gln_Export",
+        "tested_lineage": "Astrocyte",
+        "beta_asd": -0.044114,
+        "p_cr2": 0.868533,
+        "q_fdr": 0.868533
+      },
+      {
+        "component": "C4_Neuron_Gln_Uptake",
+        "tested_lineage": "Excitatory",
+        "beta_asd": -0.028276,
+        "p_cr2": 0.834926,
+        "q_fdr": 0.868533
+      },
+      {
+        "component": "C5_Neuron_Glu_Prod",
+        "tested_lineage": "Excitatory",
+        "beta_asd": 0.269243,
+        "p_cr2": 0.085952,
+        "q_fdr": 0.45125
+      },
+      {
+        "component": "C6_Vesicular_Glu",
+        "tested_lineage": "Excitatory",
+        "beta_asd": 0.333522,
+        "p_cr2": 0.057224,
+        "q_fdr": 0.400567
+      },
+      {
+        "component": "C7_Postsynaptic_Rec",
+        "tested_lineage": "Excitatory",
+        "beta_asd": 0.12992,
+        "p_cr2": 0.448225,
+        "q_fdr": 0.739003
+      }
+    ]
+  },
+  "output_files": [
+    "011DvK/011DvK_7component_glutamate_coordination.csv"
+  ],
+  "typed_sentinels": []
+}

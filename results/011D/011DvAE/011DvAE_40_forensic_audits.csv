@@ -1,0 +1,41 @@
+audit_id,description,study_id,artifact,artifact_exists,status
+W01,"Module label drift lock (R01=Astrocyte Glutamate Uptake, R03=Complement)",011Dv0,011Dv0/011D_FROZEN_48_MODULES.json,True,PASS
+W02,"48-module exact gene freeze (24 Layer A + 24 Layer B, 1,146 unique genes)",011Dv0,011Dv0/011D_MODULE_LOCK.gmt,True,PASS
+W03,Zero synthetic biological observations across all studies,011Dv0,011Dv0/011D_DATASET_ACCESS_AUDIT.json,True,PASS
+W04,100% open-access public datasets enforced,011Dv0,011Dv0/011D_DATASET_ACCESS_AUDIT.json,True,PASS
+W05,Strict RFC 8259 JSON compliance (allow_nan=False),011Dv0,011Dv0/011Dv0_witness.json,True,PASS
+W06,BAR_INCREMENT == 0 governance lock across all studies,011Dv0,011Dv0/011Dv0_witness.json,True,PASS
+W07,Typed bot_MISS sentinels for Stage-2 multi-GB archives (DS13/CHOOSE),011DvU,011DvU/011DvU_witness.json,True,PASS
+W08,Developmental bifurcation CR2 donor-clustered inference (BrainSpan),011DvA,011DvA/011DvA_structural_vs_bioenergetic_build.csv,True,PASS
+W09,Neural vs Immune lineage specificity check (DevImmune 152 donors),011DvA,011DvA/011DvA_structural_vs_bioenergetic_build.csv,True,PASS
+W10,48-module x lineage developmental trajectories BH-FDR control,011DvB,011DvB/011DvB_48module_lineage_dev_trajectories.csv,True,PASS
+W11,Donor-blocked cross-validation for nonlinear developmental curves,011DvC,011DvC/011DvC_developmental_changepoints.csv,True,PASS
+W12,"Chromatin accessibility peak audit (GSE204682, 304k peaks)",011DvD,011DvD/011DvD_chromatin_rna_audit.csv,True,PASS
+W13,Formal nested model comparison (Binary M1 vs 4-Axis BERM M3),011DvE,011DvE/011DvE_framework_model_comparison.csv,True,PASS
+W14,"Velmeshev donor-level CR2 inference (104,559 nuclei, 691 pseudobulk groups)",011DvF,011DvF/011DvF_velmeshev_48mod_17cluster_cr2.csv,True,PASS
+W15,Bulk composition vs cell-intrinsic attenuation decomposition,011DvG,011DvG/011DvG_composition_vs_within_cell_decomposition.csv,True,PASS
+W16,Cortical laminar (L2/3 vs L5/6) diagnosis x layer interaction audit,011DvH,011DvH/011DvH_upper_vs_deep_layer_interaction.csv,True,PASS
+W17,Microglial fraction vs within-microglia R04 state separation,011DvI,011DvI/011DvI_devimmune_microglia_trajectories.csv,True,PASS
+W18,Independent snRNA-seq cross-cohort replication (Velmeshev vs Wamsley),011DvJ,011DvJ/011DvJ_velmeshev_vs_wamsley_replication.csv,True,PASS
+W19,7-component Glutamate-Glutamine cycle within-cell audit,011DvK,011DvK/011DvK_7component_glutamate_coordination.csv,True,PASS
+W20,EAAT2-GLUL-SNAT3 astrocytic triadic coupling check,011DvL,011DvL/011DvL_eaat2_glul_snat3_coordination.csv,True,PASS
+W21,KCC2-NKCC1 developmental chloride switch audit,011DvM,011DvM/011DvM_kcc2_nkcc1_lineage_dysregulation.csv,True,PASS
+W22,Parvalbumin interneuron (IN-PV) x OXPHOS (B01) bioenergetic coupling,011DvN,011DvN/011DvN_pv_bioenergetic_coupling.csv,True,PASS
+W23,Within-cell OXPHOS-Translation decoupling with QC covariates,011DvO,011DvO/011DvO_oxphos_translation_decoupling.csv,True,PASS
+W24,NAD-Redox (E01/E02) x OXPHOS (B01) coupling audit,011DvP,011DvP/011DvP_nad_redox_celltype_atlas.csv,True,PASS
+W25,Ribosome (B04) QC/UMI/RIN confounder & ISR coupling audit,011DvQ,011DvQ/011DvQ_isr_ribosome_qc_audit.csv,True,PASS
+W26,OPC (M03) vs Mature Myelin (M04) developmental dissociation,011DvR,011DvR/011DvR_opc_oligodendrocyte_maturation.csv,True,PASS
+W27,200-block jackknife bivariate LDSC (Earlier vs Later ASD),011DvS,011DvS/011DvS_earlier_vs_later_delta_rg.csv,True,PASS
+W28,Dense-LD exclusion sensitivity (MHC/8p23.1/17q21.31) on LDSC rg,011DvS,011DvS/011DvS_earlier_vs_later_delta_rg.csv,True,PASS
+W29,Paired block-jackknife delta_rg FDR control (ADHD/Internalizing/p-Factor),011DvS,011DvS/011DvS_earlier_vs_later_delta_rg.csv,True,PASS
+W30,8x8 Cross-psychiatric LDSC matrix & eigendecomposition,011DvT,011DvT/011DvT_cross_psychiatric_rg_matrix.csv,True,PASS
+W31,Live GTEx v8 Brain_Cortex eQTL & sQTL retrieval + Stage-2 sentinel,011DvU,011DvU/011DvU_gtex_v8_brain_cortex_eqtl_sqtl.csv,True,PASS
+W32,DS37 developmental cell-type x 48-module rare/intolerance convergence,011DvV,011DvV/011DvV_rare_variant_48module_enrichment.csv,True,PASS
+W33,5-point p12 prior-sensitivity Wakefield ABF colocalization (enter_coloc),011DvW,011DvW/011DvW_locus_coloc_prior_sensitivity.csv,True,PASS
+W34,"Spatial cortical depth & laminar atlas (DS29 gw34 BA17, 240,659 cells)",011DvX,011DvX/011DvX_spatial_cortical_depth_layer.csv,True,PASS
+W35,0/1/2/3-hop spatial coupling with enter_spatial layer-restricted nulls,011DvY,011DvY/011DvY_spatial_0_to_3hop_coupling.csv,True,PASS
+W36,"3-cohort brain DNAm replication (GSE53162, GSE53924, GSE38608; 25,857 CpGs)",011DvZ,011DvZ/011DvZ_dnam_3cohort_meta.csv,True,PASS
+W37,Human SHANK3 cortical organoid vs human ASD cortex concordance,011DvAA,011DvAA/011DvAA_shank3_organoid_48modules.csv,True,PASS
+W38,CGR pathway specificity vs 500 gene-size-matched negative-control panels,011DvAB,011DvAB/011DvAB_cgr_specificity_and_driver_removal.csv,True,PASS
+W39,Composition-adjusted continuous PC1-4 vs discrete GMM cross-cohort audit,011DvAC,011DvAC/011DvAC_continuous_vs_discrete_gmm.csv,True,PASS
+W40,"Compartment quarantine (3 blood cohorts, n=432) + live CT.gov v2 + FAERS True-PS",011DvAD,011DvAD/011DvAD_ctgov_v2_and_faers_true_ps.csv,True,PASS

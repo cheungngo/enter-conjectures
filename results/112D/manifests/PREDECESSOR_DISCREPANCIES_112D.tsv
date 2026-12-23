@@ -1,0 +1,17 @@
+reconciliation_id	predecessor_issue	112D_R2_correction	status
+R01	112A reports both 0/48 and 0/0 TAS1R colocalization	Reconstructed testable receptor-specific denominator explicitly in 112DvV-112DvX with live GTEx v2 eQTL/sQTL + enter_coloc	RECONCILED
+R02	Zero ChEMBL SGLT assays interpreted as refutation	Reclassified strictly as NOT_MEASURED (UNMEASURED_AS_REFUTED=False)	RECONCILED
+R03	Nonsignificant TAS1R3 association classified as equivalence	Enforced NONSIGNIFICANCE_AS_EQUIVALENCE=False; formal equivalence margin required	RECONCILED
+R04	Islet anchor findings reported as strong despite high genome-wide FDR	Separated nominal, targeted, and genome-wide BH-FDR via enter_core.adjust_pvalues across 112DvA-112DvU	RECONCILED
+R05	112B 9NOW described as aspartame-bound with 0 parsed ligand atoms	Flagged ligand coordinate parsing limitation separately from modelled ligand identity	RECONCILED
+R06	112C groups 9MAU and 8SDU with SGLT structures	Explicitly separated OAT comparators (9MAU, 8SDU) from SGLT transporters (7VSI, 8HEZ, 7WMV)	RECONCILED
+R07	4,181 bp separation interpreted as proof of one LD block	Qualified as physical tandem proximity; evaluated via enter_cell.leave_one_locus_out_genes (1 Mb LOLO) & MAGIC 2026 fine-mapping	RECONCILED
+R08	112C M3 p=0.07365 classified as cell-intrinsic support	Directly challenged via live 77-donor GSE50244 CR2 OLS nuclear-vs-mtDNA decomposition & GSE24555 time-course in 112DvQ-112DvR	RECONCILED
+R09	112C 974 nominal amygdala genes with 0 FDR-significant genes	Calibrated against exact permutation floor, matched-null expectations, and live GSE210561 ortholog comparison in 112DvJ & 112DvAC	RECONCILED
+R10	Zero PubChem BioAssays for S6A interpreted as absence of literature	Distinguished PubChem database coverage gap from published literature (Schiffman et al. 2023 PMID 37246822)	RECONCILED
+R11	Shared-assay toxicology odds ratios without matched-pair dependence	Documented assay-level pairing and dependence caveats in 112DvAC	RECONCILED
+R12	112C matched-AID OR comparator definition ambiguity	Documented exact 2x2 contingency table definitions (Rotenone vs Sucralose across 498 shared AIDs)	RECONCILED
+R13	GSE164416 133 donors vs listed groups summing to 130	Explicitly audited remaining 3 unclassified/borderline donors in cohort registry	RECONCILED
+R14	FAERS dietary co-reports insufficient	Maintained NOT_IDENTIFIABLE_FROM_FAERS (never absence of interaction)	RECONCILED
+R15	Reference-tissue expression conflated with exposure	Added explicit X0-X6 Exposure Directness axis separating reference (X1) from direct exposure (X3-X6)	RECONCILED
+R16	H01-H72 combine biological and governance hypotheses	Separated biological hypotheses (H73-H100) from governance/falsification/release (H101-H104, grade M)	RECONCILED

@@ -1,0 +1,80 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011DvH",
+  "track": "Track 2",
+  "title": "Upper-Layer versus Deep-Layer Neuronal Specificity",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-23T04:58:39.900207+00:00",
+  "datasets_used": [
+    "DS01_Velmeshev_rawMatrix",
+    "DS02_Velmeshev_meta"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_cell.donor_clustered_ols(CR2)",
+    "enter_core.adjust_pvalues"
+  ],
+  "metrics": {
+    "n_modules": 48,
+    "n_fdr05_interaction": 0,
+    "n_nominal_p05_interaction": 2,
+    "top_interaction": [
+      {
+        "module": "S06",
+        "beta_asd_x_upper": -0.12682,
+        "p_interaction": 0.003509,
+        "q_interaction": 0.168433
+      },
+      {
+        "module": "M04",
+        "beta_asd_x_upper": -0.183203,
+        "p_interaction": 0.045996,
+        "q_interaction": 0.888143
+      },
+      {
+        "module": "M06",
+        "beta_asd_x_upper": 0.106464,
+        "p_interaction": 0.071793,
+        "q_interaction": 0.888143
+      }
+    ]
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011DvH/011DvH_upper_vs_deep_layer_interaction.csv"
+  ],
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "key_metrics": {
+    "n_modules": 48,
+    "n_fdr05_interaction": 0,
+    "n_nominal_p05_interaction": 2,
+    "top_interaction": [
+      {
+        "module": "S06",
+        "beta_asd_x_upper": -0.12682,
+        "p_interaction": 0.003509,
+        "q_interaction": 0.168433
+      },
+      {
+        "module": "M04",
+        "beta_asd_x_upper": -0.183203,
+        "p_interaction": 0.045996,
+        "q_interaction": 0.888143
+      },
+      {
+        "module": "M06",
+        "beta_asd_x_upper": 0.106464,
+        "p_interaction": 0.071793,
+        "q_interaction": 0.888143
+      }
+    ]
+  },
+  "output_files": [
+    "011DvH/011DvH_upper_vs_deep_layer_interaction.csv"
+  ],
+  "typed_sentinels": []
+}

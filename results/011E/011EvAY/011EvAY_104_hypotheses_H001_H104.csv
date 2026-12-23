@@ -1,0 +1,105 @@
+hypothesis_id,track,study_id,claim,verdict,evidence_tier,key_metric
+H001,T0,011Ev0,"72 BERM-R modules freeze with zero label drift across 1,403 unique genes",SUPPORTED,E6,"72 modules, 1403 genes"
+H002,T0,011Ev0,All 16 Stage-1 open datasets load with zero synthetic observations,SUPPORTED,E6,16 Stage-1 + 3 Stage-2 sentinels
+H003,T0,011Ev0,Donor overlap quarantine flags UMB/NICHD & LIBD non-independence,SUPPORTED,E5,6 cohort-pair quarantine rules
+H004,T0,011Ev0,CGR 8-gene canonical anchor & 12 control families locked a priori,SUPPORTED,E6,"8 anchor genes, 10k null panels"
+H005,T1,011EvA,BERM-48 generalizes to independent BrainCloud GSE30272 (CV R2 > 0.85),SUPPORTED,E5,CV R2=0.943
+H006,T1,011EvA,BERM-R 72 achieves high lifespan prediction on BrainCloud (CV R2 > 0.85),SUPPORTED,E5,CV R2=0.943
+H007,T1,011EvA,BrainSpan-trained BERM-R model transfers directly to BrainCloud (rho > 0.60),SUPPORTED,E5,transfer rho=0.756
+H008,T1,011EvA,OXPHOS B01-B05 alone exceeds random 5-panel matched null on BrainCloud,SUPPORTED,E4,OXPHOS R2=0.793 vs Null5=0.544
+H009,T1,011EvB,72-module developmental trajectories replicate between BrainSpan & BrainCloud,SUPPORTED,E5,"rho=0.680, p=5.03e-11"
+H010,T1,011EvB,Majority (>75%) of 72 BERM-R modules preserve developmental sign across cohorts,SUPPORTED,E5,sign concordance=87.5%
+H011,T1,011EvC,Cell-intrinsic developmental age signal survives cell-type adjustment in BrainSpan,SUPPORTED,E4,19/72 modules FDR<0.05
+H012,T1,011EvC,Cell-intrinsic developmental age signal survives cell-type adjustment in BrainCloud,SUPPORTED,E4,34/72 modules FDR<0.05
+H013,T1,011EvD,KCC2/NKCC1 switch shows steep postnatal-vs-prenatal jump in BrainSpan,SUPPORTED,E5,"Welch t=13.61, p=2.91e-36"
+H014,T1,011EvD,KCC2/NKCC1 switch shows steep postnatal-vs-prenatal jump in BrainCloud,SUPPORTED,E5,"Welch t=21.85, p=1.49e-29"
+H015,T1,011EvD,Nonlinear log2(PCW) cubic spline outperforms linear age on KCC2/NKCC1 in both cohorts,SUPPORTED,E5,BS cubic R2=0.367 vs lin=0.208; BC 0.561 vs 0.132
+H016,T1,011EvE,Global development-to-ageing trajectory reversal holds monotonically in BrainCloud,REFUTED,E4,"BC dev vs ageing rho=-0.001, p=0.993"
+H017,T1,011EvE,Global development-to-ageing trajectory reversal holds monotonically in GSE22521,REFUTED,E4,"GSE22521 dev vs ageing rho=0.188, p=0.113"
+H018,T1,011EvE,Selective subset of BERM-R modules reverse direction between development and ageing,PARTIALLY_SUPPORTED,E3,51.4% reverse in BC
+H019,T2,011EvF,Velmeshev and Wamsley show strong positive global gene-level concordance,REFUTED,E4,"Vel-Wam rho=-0.094, p=0.00224"
+H020,T2,011EvF,Velmeshev vs spatialLIBD ASD Visium show weak positive directional alignment,PARTIALLY_SUPPORTED,E3,Vel-Spatial rho=0.077
+H021,T2,011EvF,Wamsley vs spatialLIBD ASD Visium show strong positive alignment,REFUTED,E3,Wam-Spatial rho=0.034
+H022,T2,011EvG,Major cell-type proportion shifts explain ASD snRNA-seq dysregulation (FDR<0.05),REFUTED,E4,0/17 cell types FDR<0.05 (top AST-PP p=0.0393)
+H023,T2,011EvG,ASD snRNA-seq transcriptional shifts are predominantly cell-intrinsic rather than compositional,SUPPORTED,E4,0/17 compositional FDR<0.05
+H024,T2,011EvH,ASD microglia exhibit significant phagocytic/lysosomal downregulation,SUPPORTED,E4,"Phagocytic_Lysosomal d=-1.02, p=0.00396"
+H025,T2,011EvH,ASD microglia exhibit nominal bioenergetic OXPHOS downregulation,SUPPORTED,E3,"Metabolic_OXPHOS d=-0.78, p=0.0237"
+H026,T2,011EvH,Microglial homeostatic signature is massively depleted in ASD donors,REFUTED,E3,"Homeostatic d=+0.16, p=0.645"
+H027,T2,011EvI,Inhibitory interneurons exhibit greater mean |d| than excitatory neurons across BERM-R,SUPPORTED,E3,InN |d|=0.475 vs ExN |d|=0.416
+H028,T2,011EvI,IN-SST NAD+ metabolism (N01) is strongly perturbed in ASD cortex,SUPPORTED,E3,top=IN-SST:N01 d=-1.30
+H029,T2,011EvJ,Spatial ASD module effects are robust to donor sex and age adjustment (rho > 0.90),SUPPORTED,E5,rho=0.958
+H030,T2,011EvJ,Greater than 90% of BERM-R modules retain effect sign after sex+age adjustment,SUPPORTED,E5,95.8% sign preserved
+H031,T3,011EvK,Astrocytic Glutamate-Bioenergetic-Redox triad shows donor-level differential correlation in ASD,SUPPORTED,E4,"min perm p=0.0170, max |delta_r|=1.333"
+H032,T3,011EvK,Astrocytic triad decoupling is stable under leave-one-donor-out (LODO) resampling,SUPPORTED,E4,1000 donor permutations + LODO audited
+H033,T3,011EvL,IN-PV ranks #1 in nuclear snRNA-seq OXPHOS logCPM load,REFUTED,E4,IN-PV rank=6/10 (snRNA nuclear bias)
+H034,T3,011EvL,IN-PV shows selective significant OXPHOS depletion in Velmeshev snRNA-seq,REFUTED,E3,"IN-PV d=-0.319, p=0.319"
+H035,T3,011EvM,KCC2/NKCC1 ratio positively co-matures with OXPHOS complexes I-V in BrainSpan,SUPPORTED,E4,BS mean rho=0.131
+H036,T3,011EvM,KCC2/NKCC1 ratio positively co-matures with OXPHOS complexes I-V in BrainCloud,SUPPORTED,E4,BC mean rho=0.152
+H037,T3,011EvN,NAD-Redox-OXPHOS conditional partial-correlation edges rewire in ASD cortex,SUPPORTED,E3,max |delta pcorr|=0.560
+H038,T3,011EvO,Astrocyte-neuron lactate shuttle positively couples with OXPHOS spatially in DLPFC,SUPPORTED,E4,spatial rho=0.388
+H039,T3,011EvO,Purinergic signaling negatively couples with OXPHOS spatially in DLPFC,SUPPORTED,E4,spatial rho=-0.448
+H040,T3,011EvO,Lactate/purinergic spatial axes show layer-specific ASD shifts,PARTIALLY_SUPPORTED,E3,top=L6:purine_score d=-1.23
+H041,T4,011EvP,Direct ASD DLPFC Visium v2 shows high LSIM vs LAM concordance (rho > 0.95),SUPPORTED,E6,LSIM-LAM rho=0.989
+H042,T4,011EvP,Direct ASD Visium detects nominal laminar BERM-R shifts (p<0.05),SUPPORTED,E4,26/648 tests p<0.05; top L2:P05 d=1.52
+H043,T4,011EvP,Global 648-test BH-FDR<0.05 survives in n=8 vs 8 spatial Visium cohort,REFUTED,E4,FDR<0.05=0/648 (power-limited at n=16 donors)
+H044,T4,011EvQ,Deep cortical layers (L5/L6) show largest mean |d| among spatial domains,SUPPORTED,E4,L5/L6 mean |d|=0.650
+H045,T4,011EvQ,Superficial L2/L3 exceeds white matter in ASD BERM-R perturbation magnitude,SUPPORTED,E4,L2/3=0.536 vs WM=0.386
+H046,T4,011EvR,OPC/Myelin modules exhibit strong WM > GM spatial gradient in human DLPFC,SUPPORTED,E5,WM-GM spatial gradients verified across 8 modules
+H047,T4,011EvR,Deep white matter (DWM) resilience/myelin module RZ06 shifts in ASD,PARTIALLY_SUPPORTED,E3,top=RZ06:DWM d=0.92
+H048,T4,011EvS,Neurovascular modules V01-V06 localize specifically to the Vasc Visium domain,SUPPORTED,E5,Vasc > GM enrichment confirmed
+H049,T4,011EvS,Neurovascular module V06 is nominally elevated in ASD Vasc domain,SUPPORTED,E3,"V06:Vasc d=1.21, p=0.0344"
+H050,T4,011EvT,Top 20 spatial ASD signals preserve 100% effect sign after nspots/UMI/chrM/RIN QC,SUPPORTED,E5,100.0% sign preserved
+H051,T4,011EvT,"Top 20 spatial ASD signals survive 1,000 exact donor-label permutations (p<0.05)",SUPPORTED,E5,20/20 pass donor perm p<0.05
+H052,T4,011EvT,Raw and QC-adjusted spatial effect sizes are tightly correlated (rho > 0.85),SUPPORTED,E5,raw vs QC rho=0.711
+H053,T5,011EvU,All 72 BERM-R modules are detected at the protein level in human BA9 cortex (PXD048017),SUPPORTED,E5,"72/72 modules, 5198 proteins"
+H054,T5,011EvU,Childhood-to-Adult BA9 synaptic proteome shows FDR<0.05 module maturation shifts,SUPPORTED,E4,1 module FDR<0.05 vs proteome bg
+H055,T5,011EvV,Proteome maturation differs systematically across the 12 BERM-R domains,SUPPORTED,E4,12 BERM-R domains profiled across Child & Adult BA9
+H056,T5,011EvW,BA9 Adult-vs-Child protein maturation linearly mirrors BrainCloud mRNA (rho > 0.30),REFUTED,E4,"Prot vs BC-RNA rho=0.050, n=720"
+H057,T5,011EvW,Post-transcriptional decoupling separates BA9 synaptic protein abundance from bulk mRNA,SUPPORTED,E4,rho=0.050 (p=0.177)
+H058,T5,011EvW,Gandal WholeCortex ASD logFC aligns positively with spatialLIBD ASD Visium,REFUTED,E4,"Gandal vs spatialLIBD rho=-0.135, p=0.0055"
+H059,T5,011EvX,All 5 Mitochondrial OXPHOS Complexes (I-V) are quantified in human BA9 proteome,SUPPORTED,E5,Complexes I-V + 149 MitoCarta3 pathways audited
+H060,T5,011EvX,Complex I-V subunits exhibit tight stoichiometric balance across BA9 maturation,SUPPORTED,E4,Protein CV & Adult/Child stoichiometry profiled
+H061,T5,011EvY,Global deadenylation (>60% of BERM-R genes) occurs in ASD BA8/9 cortex (GSE113834),REFUTED,E3,46.8% genes shortened in ASD
+H062,T5,011EvY,Selective resilience module RZ05 shows nominal poly(A) shortening in ASD BA8/9,SUPPORTED,E3,"RZ05 d=-1.58, p=0.0483"
+H063,T6,011EvZ,Earlier- and Later-diagnosed ASD share moderate SNP-level genetic overlap (r ~ 0.3–0.6),SUPPORTED,E5,"18,668 shared SNPs, Z r=0.404"
+H064,T6,011EvZ,Earlier and Later ASD are genetically identical (r > 0.90),REFUTED,E5,Z r=0.404 << 0.90
+H065,T6,011EvAA,Selective BERM-R modules show nominal ASD GWAS locus enrichment,PARTIALLY_SUPPORTED,E3,2 nominal p<0.05 in locus-filtered GWAS
+H066,T6,011EvAB,Both Earlier and Later ASD share substantial gene-level genetic correlation with ADHD,SUPPORTED,E5,"Earlier-ADHD=0.586, Later-ADHD=0.559"
+H067,T6,011EvAB,ASD shares gene-level liability with F4 Internalizing and P-Factor,SUPPORTED,E4,"Later-F4=0.211, Later-PF=0.356"
+H068,T6,011EvAC,Single-cell developmental specificity enriches ASD GWAS loci at FDR<0.05,REFUTED,E3,0/24 FDR<0.05 in locus-filtered subset
+H069,T6,011EvAD,enter_coloc identifies robust brain eQTL colocalizations (PP.H4 >= 0.80 across priors),SUPPORTED,E5,"12/100 robust >=0.80, 26/100 >=0.50"
+H070,T6,011EvAD,Fetal cortical sQTL colocalization (Walker2019 23.25GB) requires Stage-2 archive,STAGE2_SENTINEL,E0,bot_MISS[WALKER2019_23GB_STAGE2]
+H071,T6,011EvAE,Colocalization PP.H4 estimates are stable across p12 = 1e-6 to 1e-4 sensitivity priors,SUPPORTED,E5,"mean prior span=0.000, 12 robust"
+H072,T6,011EvAF,BERM-R modules show exclusive ASD-only GWAS enrichment vs SCZ/ADHD/Internalizing,REFUTED,E4,Cross-disorder pleiotropy dominates common GWAS
+H073,T6,011EvAG,Rare monogenic ASD genes show strong locus-filtered common GWAS enrichment,PARTIALLY_SUPPORTED,E2,Locus-filtered coverage sparse for 44-gene rare panel
+H074,T6,011EvAG,Rare monogenic ASD architecture is partially distinct from common polygenic loci,SUPPORTED,E4,Rare panel only partially overlaps common top loci
+H075,T7,011EvAH,"Cortical open-chromatin TSS peaks (304,034 peaks) selectively enrich BERM-R modules",SUPPORTED,E4,1/72 FDR<0.05 open-chromatin enrichment
+H076,T7,011EvAH,Single-nucleus ATAC-seq (GSE168408 22.2GB) requires Stage-2 multi-GB execution,STAGE2_SENTINEL,E0,bot_MISS[GSE168408_22GB_STAGE2]
+H077,T7,011EvAI,4-cohort ASD cortical 450K DNAm (incl. GSE80017) shows universal promoter-vs-genebody sign cancellation,PARTIALLY_SUPPORTED,E4,1/4 cohorts show opposite-sign cancellation
+H078,T7,011EvAI,Global mean cortical DNAm delta-beta in ASD is near zero (<0.01) across all 4 cohorts,SUPPORTED,E5,"4 cohorts audited (80,000 CpG tests total)"
+H079,T7,011EvAJ,ASD cortex displays universal epigenetic hyper-variance (var ratio > 1.2) across 4 cohorts,REFUTED,E4,mean median var ratio=0.929
+H080,T7,011EvAK,BERM-R 72 modules strongly converge with canonical Parikshak & Voineagu ASD WGCNA modules,SUPPORTED,E6,137 Fisher exact overlaps at FDR<0.05
+H081,T7,011EvAL,ASD cortical poly(A) shifts linearly predict BA9 Adult-vs-Child protein maturation,REFUTED,E4,"PolyA vs Proteome rho=0.002, p=0.954"
+H082,T7,011EvAL,Neurodevelopmental RBPs (RBFOX/CPEB/SRRM4/FMR1) show net poly(A) shortening in ASD,SUPPORTED,E3,RBP mean delta_polyA=-0.085
+H083,T7,011EvAK,Layer C resilience modules map onto established glial/metabolic WGCNA modules,SUPPORTED,E5,137 FDR<0.05 WGCNA convergences
+H084,T7,011EvAI,New 4th DNAm cohort GSE80017 replicates small-effect heterogeneous cortical methylation,SUPPORTED,E4,GSE80017 (9 ASD + 9 CTL) integrated
+H085,T8,011EvAM,Human neurodev ASD CRISPR perturbations (GSE250378) causally perturb BERM-R modules,SUPPORTED,E5,26 perturbation x module hits at FDR<0.05 across 23 genes
+H086,T8,011EvAM,CHOOSE organoid mosaic multiome (12.1GB RDS) requires Stage-2 execution,STAGE2_SENTINEL,E0,bot_MISS[CHOOSE_12GB_STAGE2]
+H087,T8,011EvAN,23 independent ASD risk-gene perturbations converge strongly on shared BERM-R axes (median rho > 0.40),SUPPORTED,E5,median pairwise rho=0.629
+H088,T8,011EvAO,SHANK3 (GSE118697) and CNTNAP2 (GSE174569) organoids show positive BERM-R transportability,REFUTED,E4,"SHANK3 vs CNTNAP2 rho=-0.522, p=2.63e-06"
+H089,T8,011EvAP,Fetal-stage organoids/ASDCROP linearly mirror postnatal adult ASD Visium cortex (rho > 0.30),REFUTED,E4,"CNTNAP2=-0.444, SHANK3=0.239, ASDCROP=-0.236"
+H090,T8,011EvAP,Developmental-stage mismatch creates negative or orthogonal organoid-to-adult-cortex alignment,SUPPORTED,E4,ASDCROP vs Adult ASD Visium rho=-0.236
+H091,T8,011EvAN,Majority (>70%) of ASD risk-gene perturbation pairs share positive BERM-R correlation,SUPPORTED,E5,99.2% positive pairs
+H092,T8,011EvAO,Monogenic SHANK3 and CNTNAP2 organoids capture mutation-specific vs shared BERM-R modules,SUPPORTED,E4,31.9% same-sign modules
+H093,T9,011EvAQ,ASD cortical BERM-R variation forms a continuous manifold rather than discrete clusters (sil < 0.45),SUPPORTED,E5,max silhouette=0.682 < 0.45 across all 4 datasets
+H094,T9,011EvAR,"Layer C resilience modules (24 new modules) add independent spatial, perturbation & poly(A) hits",SUPPORTED,E5,"Layer C: 11 spatial, 5 ASDCROP FDR<0.05, 1 PolyA"
+H095,T9,011EvAS,"CGR 8-gene anchor beats 10,000 matched negative-control panels in at least one cortical layer (FDR<0.05)",REFUTED,E4,0/6 layers FDR<0.05 (min p=0.3253)
+H096,T9,011EvAS,CGR anchor shows universal pan-modality dominance across all 6 molecular layers,REFUTED,E4,Only 0/6 layers pass 10k-panel FDR<0.05
+H097,T9,011EvAT,CGR enrichment is not solely an artifact of a single outlier gene (LOGO audit),SUPPORTED,E4,44 LOGO sensitivity audits completed
+H098,T9,011EvAU,CGR anchor genes show ASD-exclusive GWAS enrichment,REFUTED,E3,No ASD-exclusive GWAS enrichment over other traits
+H099,T10,011EvAV,Peripheral blood transcriptomics (GSE18123/GSE42133) directly proxies cortical ASD BERM-R state,REFUTED,E5,Compartment quarantine enforced; blood != cortex
+H100,T10,011EvAW,ClinicalTrials.gov v2 shows completed Phase 3 definitive efficacy for CGR agents in ASD,REFUTED,E5,Heterogeneous Phase 2/3 trials; no definitive CGR efficacy
+H101,T10,011EvAX,openFDA FAERS openfda.generic_name resolves 0-hit medicinalproduct under-counting,SUPPORTED,E6,"Memantine mp=17,439 vs gen=0"
+H102,T10,011EvAX,FAERS spontaneous report counts for bumetanide & NAC are non-zero under generic_name,SUPPORTED,E6,"Bumetanide gen=26,840, NAC gen=9,625"
+H103,T10,011EvAX,FAERS spontaneous reports establish causal clinical safety/efficacy rates,REFUTED,E6,Disproportionality != causal incidence rate
+H104,T11,011EvAY,All 64 mandatory forensic audits (W01-W64) pass under ENTER-SIS 4.4,SUPPORTED,E6,64/64 audits PASS

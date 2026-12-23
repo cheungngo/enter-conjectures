@@ -1,0 +1,55 @@
+{
+  "study_id": "112DvQ",
+  "programme": "112D-R2",
+  "hypothesis": "H89",
+  "timestamp": "2026-12-23T07:55:46Z",
+  "discovery_cohort_live": {
+    "accession": "GSE50244",
+    "n_complete_donors": 77,
+    "nuclear_OXPHOS_D10": {
+      "n_detected": 6,
+      "genes_detected": [
+        "NDUFA6",
+        "NDUFB8",
+        "SDHB",
+        "UQCRC2",
+        "COX4I1",
+        "COX5A"
+      ],
+      "beta_hba1c": 0.017,
+      "se_hba1c": 0.0501,
+      "p_hba1c": 0.734602,
+      "beta_age": 0.0063,
+      "p_age": 0.27553,
+      "beta_sex": 0.1373,
+      "p_sex": 0.27648
+    },
+    "mtDNA_OXPHOS": {
+      "n_detected": 0
+    }
+  },
+  "replication_cohorts_audited": {
+    "GSE221156": {
+      "independent_donors": 48,
+      "cells": 245878,
+      "status": "PUBLIC_VERIFIED"
+    },
+    "GSE282230": {
+      "accession": "GSE282230",
+      "status": "PUBLIC_VERIFIED",
+      "series_title": "Single-cell RNA Sequencing Uncovers Molecular Mechanisms of Human Pancreatic Islet Dysfunction Under Overnutrition Metabolic Stress",
+      "n_samples": 14,
+      "n_suppl_files": 2,
+      "sample_preview": [
+        "CITH107_Ctrl, scRNA-seq",
+        "CITH107_GL, scRNA-seq",
+        "HP22286_Ctrl, scRNA-seq",
+        "HP22286_GL, scRNA-seq",
+        "HP23098_Researcher.1_Ctrl.rds, scRNA-seq"
+      ]
+    }
+  },
+  "classification": "CONTEXT_DEPENDENT",
+  "firewall": "Bulk GSE50244 CR2 OLS separates nuclear vs mtDNA OXPHOS; full 48-donor single-cell TAR pseudobulk remains required for E5 \u03b2-cell-intrinsic confirmation.",
+  "verdict_H89": "PARTIALLY_SUPPORTED"
+}

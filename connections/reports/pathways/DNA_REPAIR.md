@@ -1,7 +1,7 @@
 # PATHWAY Dossier: DNA_REPAIR
 
 - **Canonical ID:** `PATHWAY:DNA_REPAIR`
-- **Studies:** 14 | **Suites:** 14
+- **Studies:** 15 | **Suites:** 15
 
 ## Linked Atomic Claims
 - `CLM-083FvB-000` (`083FvB` / `083F`): REPORTS_PRIMARY_FINDING `{'summary': 'DNA Repair & Replication Fidelity (M01-M04): Senescence vs Quiescence vs Proliferation & GESTALT Skin Fibroblasts (GSE226189) — Live 083F v2.0 empirical execution (5 datasets, 0 bot_MISS witnesses)', 'title': 'DNA Repair & Replication Fidelity (M01-M04): Senescence vs Quiescence vs Proliferation & GESTALT Skin Fibroblasts (GSE226189)'}`

@@ -1,0 +1,673 @@
+{
+  "governance": {
+    "SUITE_ID": "113A",
+    "REVISION": "113A-R1",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "RANDOM_SEED": 2026113,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT_PYTEST": true
+  },
+  "study_id": "113AvB",
+  "title": "PD Multi-Tissue eQTL Catalogue R8 GTEx v10 SuSiE Credible-Set Fine-Mapping",
+  "n_tracks_parsed": 16,
+  "total_target_cs_hits": 1574,
+  "n_priority_targets_with_cs": 26,
+  "track_summary": [
+    {
+      "dataset_id": "QTD000171",
+      "tissue": "Brain_Cortex",
+      "quant_method": "ge",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_id": "QTD000172",
+      "tissue": "Brain_Cortex",
+      "quant_method": "exon",
+      "total_cs_rows": 156280,
+      "target_hits": 637,
+      "unique_target_genes": 18
+    },
+    {
+      "dataset_id": "QTD000174",
+      "tissue": "Brain_Cortex",
+      "quant_method": "tx",
+      "total_cs_rows": 96038,
+      "target_hits": 783,
+      "unique_target_genes": 23
+    },
+    {
+      "dataset_id": "QTD000175",
+      "tissue": "Brain_Cortex",
+      "quant_method": "txrev",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_id": "QTD000196",
+      "tissue": "Putamen",
+      "quant_method": "ge",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_id": "QTD000197",
+      "tissue": "Putamen",
+      "quant_method": "exon",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_id": "QTD000199",
+      "tissue": "Putamen",
+      "quant_method": "tx",
+      "error": "IncompleteRead(1144134 bytes read, 68555 more expected)"
+    },
+    {
+      "dataset_id": "QTD000200",
+      "tissue": "Putamen",
+      "quant_method": "txrev",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_id": "QTD000206",
+      "tissue": "Substantia_Nigra",
+      "quant_method": "ge",
+      "error": "IncompleteRead(600136 bytes read, 49151 more expected)"
+    },
+    {
+      "dataset_id": "QTD000207",
+      "tissue": "Substantia_Nigra",
+      "quant_method": "exon",
+      "total_cs_rows": 59734,
+      "target_hits": 154,
+      "unique_target_genes": 3
+    },
+    {
+      "dataset_id": "QTD000209",
+      "tissue": "Substantia_Nigra",
+      "quant_method": "tx",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_id": "QTD000210",
+      "tissue": "Substantia_Nigra",
+      "quant_method": "txrev",
+      "error": "IncompleteRead(295752 bytes read, 23362 more expected)"
+    },
+    {
+      "dataset_id": "QTD000356",
+      "tissue": "Whole_Blood",
+      "quant_method": "ge",
+      "error": "IncompleteRead(3288518 bytes read, 35442 more expected)"
+    },
+    {
+      "dataset_id": "QTD000357",
+      "tissue": "Whole_Blood",
+      "quant_method": "exon",
+      "error": "IncompleteRead(4999750 bytes read, 44437 more expected)"
+    },
+    {
+      "dataset_id": "QTD000359",
+      "tissue": "Whole_Blood",
+      "quant_method": "tx",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_id": "QTD000360",
+      "tissue": "Whole_Blood",
+      "quant_method": "txrev",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ],
+  "per_gene_susie_summary": {
+    "ATP13A2": {
+      "cns_ge": 0,
+      "cns_rna_proc": 8,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.551651381919266,
+      "best_hit": {
+        "gene": "ATP13A2",
+        "ensembl_id": "ENSG00000159363",
+        "variant": "chr1_16987159_C_T",
+        "rsid": "rs761421",
+        "cs_id": "ENSG00000159363.grp_1.contained.ENST00000466561_L1",
+        "pip": 0.551651381919266,
+        "pvalue": 4.25699e-25,
+        "beta": -0.718184,
+        "se": 0.0597847,
+        "dataset_id": "QTD000174",
+        "tissue": "Brain_Cortex",
+        "quant_method": "tx"
+      }
+    },
+    "ATP5F1A": {
+      "cns_ge": 0,
+      "cns_rna_proc": 225,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.247276505181196,
+      "best_hit": {
+        "gene": "ATP5F1A",
+        "ensembl_id": "ENSG00000152234",
+        "variant": "chr18_46640976_C_T",
+        "rsid": "rs582464",
+        "cs_id": "ENSG00000152234.16_18_46088136_46088257_L1",
+        "pip": 0.247276505181196,
+        "pvalue": 6.47611e-06,
+        "beta": 0.230259,
+        "se": 0.048321,
+        "dataset_id": "QTD000207",
+        "tissue": "Substantia_Nigra",
+        "quant_method": "exon"
+      }
+    },
+    "C9ORF72": {
+      "cns_ge": 0,
+      "cns_rna_proc": 15,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.888975951037602,
+      "best_hit": {
+        "gene": "C9ORF72",
+        "ensembl_id": "ENSG00000147894",
+        "variant": "chr9_27582853_C_G",
+        "rsid": "rs7033616",
+        "cs_id": "ENSG00000147894.17_9_27546555_27547107_L1",
+        "pip": 0.888975951037602,
+        "pvalue": 2.52205e-10,
+        "beta": -0.590993,
+        "se": 0.0884279,
+        "dataset_id": "QTD000172",
+        "tissue": "Brain_Cortex",
+        "quant_method": "exon"
+      }
+    },
+    "CAMK2A": {
+      "cns_ge": 0,
+      "cns_rna_proc": 4,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.500435237715347,
+      "best_hit": {
+        "gene": "CAMK2A",
+        "ensembl_id": "ENSG00000070808",
+        "variant": "chr5_150248633_G_T",
+        "rsid": "rs4958268",
+        "cs_id": "ENSG00000070808.17_5_150248504_150248647_L1",
+        "pip": 0.500435237715347,
+        "pvalue": 1.91337e-19,
+        "beta": 1.06112,
+        "se": 0.105158,
+        "dataset_id": "QTD000172",
+        "tissue": "Brain_Cortex",
+        "quant_method": "exon"
+      }
+    },
+    "CHCHD10": {
+      "cns_ge": 0,
+      "cns_rna_proc": 1,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.998739401890723,
+      "best_hit": {
+        "gene": "CHCHD10",
+        "ensembl_id": "ENSG00000250479",
+        "variant": "chr22_23767587_T_G",
+        "rsid": "rs179468",
+        "cs_id": "ENSG00000250479.grp_2.contained.ENST00000517886_L1",
+        "pip": 0.998739401890723,
+        "pvalue": 3.57885e-12,
+        "beta": 0.843909,
+        "se": 0.113576,
+        "dataset_id": "QTD000174",
+        "tissue": "Brain_Cortex",
+        "quant_method": "tx"
+      }
+    },
+    "CHCHD2": {
+      "cns_ge": 0,
+      "cns_rna_proc": 96,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.206745364408712,
+      "best_hit": {
+        "gene": "CHCHD2",
+        "ensembl_id": "ENSG00000106153",
+        "variant": "chr7_56071757_C_T",
+        "rsid": "rs62457282",
+        "cs_id": "ENSG00000106153.13_7_56106432_56106476_L1",
+        "pip": 0.206745364408712,
+        "pvalue": 2.81812e-09,
+        "beta": 0.675047,
+        "se": 0.10822,
+        "dataset_id": "QTD000172",
+        "tissue": "Brain_Cortex",
+        "quant_method": "exon"
+      }
+    },
+    "COX4I1": {
+      "cns_ge": 0,
+      "cns_rna_proc": 5,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.999989854287391,
+      "best_hit": {
+        "gene": "COX4I1",
+        "ensembl_id": "ENSG00000131143",
+        "variant": "chr16_85801212_G_A",
+        "rsid": "rs11557187",
+        "cs_id": "ENSG00000131143.grp_1.upstream.ENST00000565078_L1",
+        "pip": 0.999989854287391,
+        "pvalue": 1.22381e-29,
+        "beta": -1.6363,
+        "se": 0.120971,
+        "dataset_id": "QTD000174",
+        "tissue": "Brain_Cortex",
+        "quant_method": "tx"
+      }
+    },
+    "CTSB": {
+      "cns_ge": 0,
+      "cns_rna_proc": 176,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.999999918279631,
+      "best_hit": {
+        "gene": "CTSB",
+        "ensembl_id": "ENSG00000164733",
+        "variant": "chr8_11841899_T_G",
+        "rsid": "rs11250169",
+        "cs_id": "ENSG00000164733.22_8_11844313_11844317_L1",
+        "pip": 0.999999918279631,
+        "pvalue": 3.38086e-15,
+        "beta": 0.516797,
+        "se": 0.0602495,
+        "dataset_id": "QTD000172",
+        "tissue": "Brain_Cortex",
+        "quant_method": "exon"
+      }
+    },
+    "GAK": {
+      "cns_ge": 0,
+      "cns_rna_proc": 81,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.136063555237689,
+      "best_hit": {
+        "gene": "GAK",
+        "ensembl_id": "ENSG00000178950",
+        "variant": "chr4_771323_G_A",
+        "rsid": "rs6828898",
+        "cs_id": "ENSG00000178950.18_4_884087_884390_L1",
+        "pip": 0.136063555237689,
+        "pvalue": 6.34773e-10,
+        "beta": 0.936141,
+        "se": 0.143689,
+        "dataset_id": "QTD000172",
+        "tissue": "Brain_Cortex",
+        "quant_method": "exon"
+      }
+    },
+    "GBA": {
+      "cns_ge": 0,
+      "cns_rna_proc": 43,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.911309365798532,
+      "best_hit": {
+        "gene": "GBA",
+        "ensembl_id": "ENSG00000177628",
+        "variant": "chr1_155216951_G_A",
+        "rsid": "rs1057941",
+        "cs_id": "ENSG00000177628.16_1_155238213_155238306_L1",
+        "pip": 0.911309365798532,
+        "pvalue": 6.7544e-16,
+        "beta": 0.753582,
+        "se": 0.0853128,
+        "dataset_id": "QTD000172",
+        "tissue": "Brain_Cortex",
+        "quant_method": "exon"
+      }
+    },
+    "GPNMB": {
+      "cns_ge": 0,
+      "cns_rna_proc": 24,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.927993129826585,
+      "best_hit": {
+        "gene": "GPNMB",
+        "ensembl_id": "ENSG00000136235",
+        "variant": "chr7_22618770_T_G",
+        "rsid": "rs79748032",
+        "cs_id": "ENSG00000136235.17_7_23236759_23236823_L1",
+        "pip": 0.927993129826585,
+        "pvalue": 3.26654e-07,
+        "beta": 0.450769,
+        "se": 0.0851284,
+        "dataset_id": "QTD000172",
+        "tissue": "Brain_Cortex",
+        "quant_method": "exon"
+      }
+    },
+    "GPX4": {
+      "cns_ge": 0,
+      "cns_rna_proc": 1,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.959549140055759,
+      "best_hit": {
+        "gene": "GPX4",
+        "ensembl_id": "ENSG00000167468",
+        "variant": "chr19_1105622_A_AG",
+        "rsid": "rs8178973",
+        "cs_id": "ENSG00000167468.19_19_1106400_1106443_L1",
+        "pip": 0.959549140055759,
+        "pvalue": 5.83776e-12,
+        "beta": 0.637023,
+        "se": 0.0867104,
+        "dataset_id": "QTD000172",
+        "tissue": "Brain_Cortex",
+        "quant_method": "exon"
+      }
+    },
+    "LRRK2": {
+      "cns_ge": 0,
+      "cns_rna_proc": 3,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.352337073685091,
+      "best_hit": {
+        "gene": "LRRK2",
+        "ensembl_id": "ENSG00000188906",
+        "variant": "chr12_40249666_C_T",
+        "rsid": "rs732374",
+        "cs_id": "ENSG00000188906.grp_1.contained.ENST00000679360_L1",
+        "pip": 0.352337073685091,
+        "pvalue": 1.5706e-08,
+        "beta": 0.58774,
+        "se": 0.0994767,
+        "dataset_id": "QTD000174",
+        "tissue": "Brain_Cortex",
+        "quant_method": "tx"
+      }
+    },
+    "MAPT": {
+      "cns_ge": 0,
+      "cns_rna_proc": 47,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.999999923714475,
+      "best_hit": {
+        "gene": "MAPT",
+        "ensembl_id": "ENSG00000186868",
+        "variant": "chr17_45585273_C_CG",
+        "rsid": "rs1367136032",
+        "cs_id": "ENSG00000186868.grp_1.upstream.ENSG00000186868_CAGE1_L1",
+        "pip": 0.999999923714475,
+        "pvalue": 2.94933e-26,
+        "beta": -2.30822,
+        "se": 0.186139,
+        "dataset_id": "QTD000174",
+        "tissue": "Brain_Cortex",
+        "quant_method": "tx"
+      }
+    },
+    "MFN2": {
+      "cns_ge": 0,
+      "cns_rna_proc": 9,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.198077804794709,
+      "best_hit": {
+        "gene": "MFN2",
+        "ensembl_id": "ENSG00000116688",
+        "variant": "chr1_11982449_T_C",
+        "rsid": "rs4845891",
+        "cs_id": "ENSG00000116688.grp_1.upstream.ENST00000674706_L1",
+        "pip": 0.198077804794709,
+        "pvalue": 5.29621e-09,
+        "beta": 0.607486,
+        "se": 0.0992941,
+        "dataset_id": "QTD000174",
+        "tissue": "Brain_Cortex",
+        "quant_method": "tx"
+      }
+    },
+    "NDUFS2": {
+      "cns_ge": 0,
+      "cns_rna_proc": 15,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.994722130428956,
+      "best_hit": {
+        "gene": "NDUFS2",
+        "ensembl_id": "ENSG00000158864",
+        "variant": "chr1_161214307_A_G",
+        "rsid": "rs1136224",
+        "cs_id": "ENSG00000158864.13_1_161213380_161213475_L1",
+        "pip": 0.994722130428956,
+        "pvalue": 4.3479e-08,
+        "beta": 0.499296,
+        "se": 0.0874812,
+        "dataset_id": "QTD000172",
+        "tissue": "Brain_Cortex",
+        "quant_method": "exon"
+      }
+    },
+    "NFE2L2": {
+      "cns_ge": 0,
+      "cns_rna_proc": 16,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.133741988055515,
+      "best_hit": {
+        "gene": "NFE2L2",
+        "ensembl_id": "ENSG00000116044",
+        "variant": "chr2_177283742_A_T",
+        "rsid": "rs6745756",
+        "cs_id": "ENSG00000116044.grp_2.upstream.ENST00000588123_L1",
+        "pip": 0.133741988055515,
+        "pvalue": 2.28594e-13,
+        "beta": 0.677933,
+        "se": 0.0858923,
+        "dataset_id": "QTD000174",
+        "tissue": "Brain_Cortex",
+        "quant_method": "tx"
+      }
+    },
+    "OPTN": {
+      "cns_ge": 0,
+      "cns_rna_proc": 15,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.946750358134959,
+      "best_hit": {
+        "gene": "OPTN",
+        "ensembl_id": "ENSG00000123240",
+        "variant": "chr10_13138287_T_G",
+        "rsid": "rs12415716",
+        "cs_id": "ENSG00000123240.grp_2.downstream.ENST00000263036_L1",
+        "pip": 0.946750358134959,
+        "pvalue": 8.2362e-34,
+        "beta": 1.00467,
+        "se": 0.0673614,
+        "dataset_id": "QTD000174",
+        "tissue": "Brain_Cortex",
+        "quant_method": "tx"
+      }
+    },
+    "PARK7": {
+      "cns_ge": 0,
+      "cns_rna_proc": 104,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.495462732901875,
+      "best_hit": {
+        "gene": "PARK7",
+        "ensembl_id": "ENSG00000116288",
+        "variant": "chr1_7961680_G_A",
+        "rsid": "rs17523802",
+        "cs_id": "ENSG00000116288.grp_1.upstream.ENST00000460192_L1",
+        "pip": 0.495462732901875,
+        "pvalue": 3.45736e-28,
+        "beta": 1.07414,
+        "se": 0.0823477,
+        "dataset_id": "QTD000174",
+        "tissue": "Brain_Cortex",
+        "quant_method": "tx"
+      }
+    },
+    "SCARB2": {
+      "cns_ge": 0,
+      "cns_rna_proc": 79,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.322239389617852,
+      "best_hit": {
+        "gene": "SCARB2",
+        "ensembl_id": "ENSG00000138760",
+        "variant": "chr4_76116807_G_T",
+        "rsid": "rs72655521",
+        "cs_id": "ENSG00000138760.11_4_76161752_76163224_L1",
+        "pip": 0.322239389617852,
+        "pvalue": 5.41995e-12,
+        "beta": 0.967678,
+        "se": 0.13149,
+        "dataset_id": "QTD000172",
+        "tissue": "Brain_Cortex",
+        "quant_method": "exon"
+      }
+    },
+    "SIGMAR1": {
+      "cns_ge": 0,
+      "cns_rna_proc": 36,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.129048873454241,
+      "best_hit": {
+        "gene": "SIGMAR1",
+        "ensembl_id": "ENSG00000147955",
+        "variant": "chr9_34636402_G_A",
+        "rsid": "rs184931484",
+        "cs_id": "ENSG00000147955.18_9_34634813_34634818_L1",
+        "pip": 0.129048873454241,
+        "pvalue": 2.13165e-11,
+        "beta": -1.17584,
+        "se": 0.165092,
+        "dataset_id": "QTD000172",
+        "tissue": "Brain_Cortex",
+        "quant_method": "exon"
+      }
+    },
+    "SIRT3": {
+      "cns_ge": 0,
+      "cns_rna_proc": 209,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.139710297904501,
+      "best_hit": {
+        "gene": "SIRT3",
+        "ensembl_id": "ENSG00000142082",
+        "variant": "chr11_223733_T_A",
+        "rsid": "rs11246009",
+        "cs_id": "ENSG00000142082.15_11_230553_230602_L1",
+        "pip": 0.139710297904501,
+        "pvalue": 1.458e-06,
+        "beta": -0.506049,
+        "se": 0.101725,
+        "dataset_id": "QTD000172",
+        "tissue": "Brain_Cortex",
+        "quant_method": "exon"
+      }
+    },
+    "SIRT5": {
+      "cns_ge": 0,
+      "cns_rna_proc": 26,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.938307209656434,
+      "best_hit": {
+        "gene": "SIRT5",
+        "ensembl_id": "ENSG00000124523",
+        "variant": "chr6_13599071_C_T",
+        "rsid": "rs3757261",
+        "cs_id": "ENSG00000124523.grp_1.contained.ENST00000681012_L1",
+        "pip": 0.938307209656434,
+        "pvalue": 1.84744e-17,
+        "beta": 0.920982,
+        "se": 0.0980368,
+        "dataset_id": "QTD000174",
+        "tissue": "Brain_Cortex",
+        "quant_method": "tx"
+      }
+    },
+    "SNCA": {
+      "cns_ge": 0,
+      "cns_rna_proc": 250,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.112426137556692,
+      "best_hit": {
+        "gene": "SNCA",
+        "ensembl_id": "ENSG00000145335",
+        "variant": "chr4_89916152_ACTC_A",
+        "rsid": "rs111969179",
+        "cs_id": "ENSG00000145335.grp_1.upstream.ENST00000508895_L1",
+        "pip": 0.112426137556692,
+        "pvalue": 5.71376e-10,
+        "beta": 1.13564,
+        "se": 0.173794,
+        "dataset_id": "QTD000174",
+        "tissue": "Brain_Cortex",
+        "quant_method": "tx"
+      }
+    },
+    "TBK1": {
+      "cns_ge": 0,
+      "cns_rna_proc": 7,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.215400351994648,
+      "best_hit": {
+        "gene": "TBK1",
+        "ensembl_id": "ENSG00000183735",
+        "variant": "chr12_64490903_CAA_C",
+        "rsid": "rs34642435",
+        "cs_id": "ENSG00000183735.grp_2.downstream.ENST00000676654_L1",
+        "pip": 0.215400351994648,
+        "pvalue": 2.64693e-21,
+        "beta": 0.791638,
+        "se": 0.0737725,
+        "dataset_id": "QTD000174",
+        "tissue": "Brain_Cortex",
+        "quant_method": "tx"
+      }
+    },
+    "TMEM175": {
+      "cns_ge": 0,
+      "cns_rna_proc": 79,
+      "blood_ge": 0,
+      "blood_rna_proc": 0,
+      "max_pip": 0.999800825053528,
+      "best_hit": {
+        "gene": "TMEM175",
+        "ensembl_id": "ENSG00000127419",
+        "variant": "chr4_952438_T_C",
+        "rsid": "rs11552301",
+        "cs_id": "ENSG00000127419.17_4_952437_952450_L1",
+        "pip": 0.999800825053528,
+        "pvalue": 9.42598e-15,
+        "beta": -0.681915,
+        "se": 0.0810523,
+        "dataset_id": "QTD000172",
+        "tissue": "Brain_Cortex",
+        "quant_method": "exon"
+      }
+    }
+  },
+  "timestamp_utc": "2026-12-23T08:52:26Z"
+}

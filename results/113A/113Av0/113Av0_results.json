@@ -1,0 +1,181 @@
+{
+  "governance": {
+    "SUITE_ID": "113A",
+    "REVISION": "113A-R1",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "RANDOM_SEED": 2026113,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT_PYTEST": true
+  },
+  "study_id": "113Av0",
+  "title": "Governance, 1,232-Study Predecessor Audit, 113A-M48 Module Freeze & Public Data Preflight",
+  "predecessor_audit": {
+    "total_audited": 1232,
+    "disposition_counts": {
+      "COMPARATOR": 437,
+      "NOT_APPLICABLE": 654,
+      "ADAPTED": 84,
+      "ADOPTED": 57
+    },
+    "n_adopted_aplus": 57
+  },
+  "n_modules": 48,
+  "n_unique_module_genes": 506,
+  "n_priority_targets": 60,
+  "n_studies_planned": 53,
+  "n_paradoxes": 16,
+  "n_hypotheses": 80,
+  "public_data_manifest": [
+    {
+      "dataset_id": "D02_CELL",
+      "filename": "GSE157783_IPDCO_hg_midbrain_cell.tar.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE157nnn/GSE157783/suppl/GSE157783_IPDCO_hg_midbrain_cell.tar.gz",
+      "bytes": 167602,
+      "sha256": "7064a11d4de7dac9b20542158be9933af6b159780bb52c54cee4819c96777baa",
+      "status": "DOWNLOADED"
+    },
+    {
+      "dataset_id": "D02_GENES",
+      "filename": "GSE157783_IPDCO_hg_midbrain_genes.tar.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE157nnn/GSE157783/suppl/GSE157783_IPDCO_hg_midbrain_genes.tar.gz",
+      "bytes": 791602,
+      "sha256": "0684f6121fcd87a99d099cfd7584bad9268731f9ffbcf5c7cebc63add3c9f260",
+      "status": "DOWNLOADED"
+    },
+    {
+      "dataset_id": "D02_UMI",
+      "filename": "GSE157783_IPDCO_hg_midbrain_UMI.tar.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE157nnn/GSE157783/suppl/GSE157783_IPDCO_hg_midbrain_UMI.tar.gz",
+      "bytes": 128506735,
+      "sha256": "44a1616805f9d209cdefaa0d302a060a1f2e4428823ba3da30f28ed64826e37b",
+      "status": "DOWNLOADED"
+    },
+    {
+      "dataset_id": "D06",
+      "filename": "GSE7621_series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE7nnn/GSE7621/matrix/GSE7621_series_matrix.txt.gz",
+      "bytes": 2880369,
+      "sha256": "3f714a09ecc1189eeb3a4b16131282710ca543cc0d837fc15e251ff809d998a6",
+      "status": "DOWNLOADED"
+    },
+    {
+      "dataset_id": "D07",
+      "filename": "GSE49036_series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE49nnn/GSE49036/matrix/GSE49036_series_matrix.txt.gz",
+      "bytes": 4772465,
+      "sha256": "d31ab93c7b75237d1160086cd82a3de703f80058a2a6eeffa12387aec23edbd7",
+      "status": "DOWNLOADED"
+    },
+    {
+      "dataset_id": "D08",
+      "filename": "GSE20292_series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE20nnn/GSE20292/matrix/GSE20292_series_matrix.txt.gz",
+      "bytes": 1575601,
+      "sha256": "b11aee89ceb1f5eb8f0d2b36f6c508f9f4cefabb0480a7ee79a037131bfad3bf",
+      "status": "DOWNLOADED"
+    },
+    {
+      "dataset_id": "D09",
+      "filename": "GSE54282-GPL17047_series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE54nnn/GSE54282/matrix/GSE54282-GPL17047_series_matrix.txt.gz",
+      "bytes": 0,
+      "sha256": null,
+      "status": "FAILED: HTTP Error 404: Not Found"
+    },
+    {
+      "dataset_id": "D12",
+      "filename": "GSE99039_series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE99nnn/GSE99039/matrix/GSE99039_series_matrix.txt.gz",
+      "bytes": 62366576,
+      "sha256": "0b7c8b4e0100171060eaa9677ce3c5d69be4a59b1d18e40543e040a93652f851",
+      "status": "DOWNLOADED"
+    },
+    {
+      "dataset_id": "D13",
+      "filename": "GSE6613_series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE6nnn/GSE6613/matrix/GSE6613_series_matrix.txt.gz",
+      "bytes": 3675889,
+      "sha256": "fc76479a1ab7d9d274b196d228e1cca49fd7dbbe807fd30581921992a2e82c4d",
+      "status": "DOWNLOADED"
+    },
+    {
+      "dataset_id": "D16",
+      "filename": "GSE35069_series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE35nnn/GSE35069/matrix/GSE35069_series_matrix.txt.gz",
+      "bytes": 122723375,
+      "sha256": "3755e7bfdf3f76517bbe8fa76ed88040b399a991d01d683c6207c5f450c4dc22",
+      "status": "DOWNLOADED"
+    },
+    {
+      "dataset_id": "D20",
+      "filename": "GSE43364_series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE43nnn/GSE43364/matrix/GSE43364_series_matrix.txt.gz",
+      "bytes": 0,
+      "sha256": null,
+      "status": "FAILED: Remote end closed connection without response"
+    },
+    {
+      "dataset_id": "D21",
+      "filename": "GSE51922_series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE51nnn/GSE51922/matrix/GSE51922_series_matrix.txt.gz",
+      "bytes": 960753,
+      "sha256": "a116a090caa55938d4f859f4da652039b147eae1bce76acebfe56a7f60a36cb8",
+      "status": "DOWNLOADED"
+    },
+    {
+      "dataset_id": "D27",
+      "filename": "GWAS_PDdementia_Real_2022.zip.gz",
+      "url": "https://github.com/rreal-ucl/pd_dementia_gwas/raw/main/GWAS_PDdementia_Real_2022.zip.gz",
+      "bytes": 0,
+      "sha256": null,
+      "status": "FAILED: HTTP Error 404: Not Found"
+    },
+    {
+      "dataset_id": "D30",
+      "filename": "genes_parkinsons.tsv",
+      "url": "https://raw.githubusercontent.com/cheungngo/enter-conjectures/main/data/magma/genes_parkinsons.tsv",
+      "bytes": 0,
+      "sha256": null,
+      "status": "FAILED: HTTP Error 404: Not Found"
+    },
+    {
+      "dataset_id": "D32",
+      "filename": "tabix_ftp_paths.tsv",
+      "url": "https://raw.githubusercontent.com/eQTL-Catalogue/eQTL-Catalogue-resources/master/tabix/tabix_ftp_paths.tsv",
+      "bytes": 287387,
+      "sha256": "20912adbeb700bb0224e73f1acba79921cb7afd4323955b00e4e9a73da49b7f4",
+      "status": "DOWNLOADED"
+    },
+    {
+      "dataset_id": "D36",
+      "filename": "CSF_sphingolipids.xlsx",
+      "url": "https://zenodo.org/records/5718802/files/CSF_sphingolipids.xlsx?download=1",
+      "bytes": 0,
+      "sha256": null,
+      "status": "FAILED: HTTP Error 404: Not Found"
+    },
+    {
+      "dataset_id": "GPL570",
+      "filename": "GPL570.annot.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz",
+      "bytes": 7496561,
+      "sha256": "96fa10cd16931ba7756b3a005000ee1c06fec983eeb46d94f7a2445cde5999bc",
+      "status": "DOWNLOADED"
+    },
+    {
+      "dataset_id": "GPL96",
+      "filename": "GPL96.annot.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL96/annot/GPL96.annot.gz",
+      "bytes": 3219057,
+      "sha256": "d3b4d9bb3994708dab043399be09617487e6b51cba264f182b3ff0f18112f823",
+      "status": "DOWNLOADED"
+    }
+  ],
+  "n_datasets_ready": 13,
+  "timestamp_utc": "2026-12-23T08:50:06Z"
+}

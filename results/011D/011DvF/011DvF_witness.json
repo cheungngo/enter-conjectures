@@ -1,0 +1,118 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011DvF",
+  "track": "Track 2",
+  "title": "ASD Cell-Intrinsic Transcriptomic Atlas",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-23T04:58:39.555481+00:00",
+  "datasets_used": [
+    "DS01_Velmeshev_rawMatrix",
+    "DS02_Velmeshev_meta"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_cell.donor_clustered_ols(CR2)",
+    "enter_core.adjust_pvalues"
+  ],
+  "metrics": {
+    "n_tests": 816,
+    "n_clusters": 17,
+    "n_donors": 31,
+    "n_fdr05": 2,
+    "n_nominal_p05": 121,
+    "top_5_hits": [
+      {
+        "cluster": "OPC",
+        "module": "G01",
+        "beta_asd": 0.488373,
+        "p_cr2": 1e-06,
+        "q_fdr": 0.000997
+      },
+      {
+        "cluster": "OPC",
+        "module": "R01",
+        "beta_asd": 0.44894,
+        "p_cr2": 7e-06,
+        "q_fdr": 0.002757
+      },
+      {
+        "cluster": "L5/6-CC",
+        "module": "M01",
+        "beta_asd": -0.342187,
+        "p_cr2": 0.000336,
+        "q_fdr": 0.077236
+      },
+      {
+        "cluster": "L4",
+        "module": "C01",
+        "beta_asd": -0.330674,
+        "p_cr2": 0.000436,
+        "q_fdr": 0.077236
+      },
+      {
+        "cluster": "IN-PV",
+        "module": "M05",
+        "beta_asd": -0.306413,
+        "p_cr2": 0.000473,
+        "q_fdr": 0.077236
+      }
+    ]
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011DvF/011DvF_velmeshev_48mod_17cluster_cr2.csv"
+  ],
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "key_metrics": {
+    "n_tests": 816,
+    "n_clusters": 17,
+    "n_donors": 31,
+    "n_fdr05": 2,
+    "n_nominal_p05": 121,
+    "top_5_hits": [
+      {
+        "cluster": "OPC",
+        "module": "G01",
+        "beta_asd": 0.488373,
+        "p_cr2": 1e-06,
+        "q_fdr": 0.000997
+      },
+      {
+        "cluster": "OPC",
+        "module": "R01",
+        "beta_asd": 0.44894,
+        "p_cr2": 7e-06,
+        "q_fdr": 0.002757
+      },
+      {
+        "cluster": "L5/6-CC",
+        "module": "M01",
+        "beta_asd": -0.342187,
+        "p_cr2": 0.000336,
+        "q_fdr": 0.077236
+      },
+      {
+        "cluster": "L4",
+        "module": "C01",
+        "beta_asd": -0.330674,
+        "p_cr2": 0.000436,
+        "q_fdr": 0.077236
+      },
+      {
+        "cluster": "IN-PV",
+        "module": "M05",
+        "beta_asd": -0.306413,
+        "p_cr2": 0.000473,
+        "q_fdr": 0.077236
+      }
+    ]
+  },
+  "output_files": [
+    "011DvF/011DvF_velmeshev_48mod_17cluster_cr2.csv"
+  ],
+  "typed_sentinels": []
+}

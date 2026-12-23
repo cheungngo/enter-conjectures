@@ -4,13 +4,16 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L2_OBSERVATIONAL_ASSOCIATION`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 100 across 41 suites (011C, 082A, 083D, 083F, 083G, 083H, 084C, 084D, 087G, 091J, 091K, 091L)
+- **Matched Live Studies:** 123 across 47 suites (011C, 011D, 011E, 082A, 083D, 083F, 083G, 083H, 084C, 084D, 084E, 087G)
 
 ## Summary
 Synthesizes mitochondrial translation, OXPHOS reserve, and bioenergetic resilience findings spanning neuropsychiatric, cardiac, and longevity suites.
 
 ## Supporting Studies (Top Matched)
 - `011CvQ` (011C, rigor=S1_GOLD/100.0, finding=A+): Mitochondrial Functional Specificity & OXPHOS-Adjusted MitoRNA
+- `011DvA` (011D, rigor=S1_GOLD/100.0, finding=A+): Bioenergetic vs Structural Developmental Bifurcation (BrainSpan CR2 beta=+0.9223 vs DevImmune Null)
+- `011EvK` (011E, rigor=S1_GOLD/100.0, finding=A+): Formal Differential-Correlation Test of the Astrocytic Glutamate-Bioenergetic-Redox Triad
+- `011EvL` (011E, rigor=S1_GOLD/100.0, finding=D): PV Interneuron Bioenergetic Load & ASD Vulnerability Specificity Test
 - `082AvC` (082A, rigor=S1_GOLD/100.0, finding=A+): 72-Donor GSE213982 dlPFC snRNA-seq vs GSE101521 Bulk Masking Audit (3/7 Masked; Inh Mito Collapse) (v5.0)
 - `082AvF` (082A, rigor=S1_GOLD/100.0, finding=A+): 5-Cohort Peripheral Blood Meta-Analysis, Paired Ex Vivo LPS Bioenergetic Lockdown & 4-to-1 LOCO Transfer (v6.0)
 - `083DvF` (083D, rigor=S1_GOLD/100.0, finding=A+): GTEx v8 (17,382 samples, 54 tissues) MitoCarta 3.0 Partition, SenMayo Trajectories & OXPHOS-GSH Flux
@@ -19,19 +22,17 @@ Synthesizes mitochondrial translation, OXPHOS reserve, and bioenergetic resilien
 - `084DvM` (084D, rigor=S1_GOLD/100.0, finding=A+): Track III: 7-model nested OXPHOS-adjusted M02 divergence resolution
 - `084DvT` (084D, rigor=S1_GOLD/100.0, finding=A+): Track IV: ATP2A2/SERCA2 & ER calcium homeostasis dependency specificity
 - `087GvI` (087G, rigor=S1_GOLD/100.0, finding=A+): Cross-Tissue Bioenergetics (54 GTEx v8 OXPHOS->MitoRNA R2=0.393, CCT/TRiC r=0.917) & AnAge (n=1,023)
-- `091JvQ` (091J, rigor=S1_GOLD/100.0, finding=A+): Mitochondrial, NAD & Redox Specificity (MitoCarta3: Plasticity Survives OXPHOS Residualization adj_p=0.0269)
-- `091KvD` (091K, rigor=S1_GOLD/100.0, finding=B): Peripheral Neuropathy and Mitochondrial Expression (MitoCarta 3.0 Coverage)
-- `091KvH` (091K, rigor=S1_GOLD/100.0, finding=A+): Human In-Vivo Neuroimaging-Transcriptomic Receptor-Module Gradient Atlas (GTEx v10)
 
 ## Contradictory / Opposing Evidence
-- `TENS-0005`
-- `TENS-0024`
-- `TENS-0038`
-- `TENS-0039`
-- `TENS-0043`
+- `TENS-0008`
+- `TENS-0027`
+- `TENS-0041`
+- `TENS-0042`
 - `TENS-0046`
-- `TENS-0060`
-- `TENS-0067`
+- `TENS-0049`
+- `TENS-0063`
+- `TENS-0070`
+- `TENS-0117`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

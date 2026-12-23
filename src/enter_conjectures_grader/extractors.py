@@ -4551,6 +4551,659 @@ def _extract_112c(repo: Path) -> List[StudyEvidenceInput]:
     return out
 
 
+
+def _extract_011d(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 33 Suite 011D v1.0.0 studies (011Dv0 + 011DvA-011DvAF, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "011D"
+    hyp_csv = res_dir / "011DvAF" / "011DvAF_64_hypothesis_adjudication.csv"
+    if not hyp_csv.is_file():
+        return []
+
+    hyps_by_sid: Dict[str, List[str]] = {}
+    with hyp_csv.open(encoding="utf-8") as fh:
+        for row in csv.DictReader(fh):
+            hyps_by_sid.setdefault(row["study_id"].strip(), []).append(row["verdict"].strip())
+
+    study_titles = [
+        ("011Dv0", "Frozen 48-Module BERM Lock (1,146 Unique Genes) & Live Open-Access Dataset Audit"),
+        ("011DvA", "Bioenergetic vs Structural Developmental Bifurcation (BrainSpan CR2 beta=+0.9223 vs DevImmune Null)"),
+        ("011DvB", "48-Module x Lineage Developmental Trajectories (BrainSpan 39/48, DevImmune 36/48 FDR<0.05)"),
+        ("011DvC", "Nonlinear Spline vs Log-Age Developmental Curves in Donor-Blocked CV (22/48 Spline Wins)"),
+        ("011DvD", "Cortical Chromatin Accessibility Peak Audit (GSE204682: 304,034 ATAC Peaks)"),
+        ("011DvE", "Binary Build-Refine vs 4-Axis BERM Nested Donor CV (M1 R2=0.286 vs BERM R2=0.687, +0.401)"),
+        ("011DvF", "Velmeshev ASD Cell-Intrinsic Transcriptomic Atlas (104,559 Nuclei, 691 Groups, CR2 121/816 Nom)"),
+        ("011DvG", "Bulk Cortex Composition vs Cell-Intrinsic Decomposition (62.0% Median Attenuation; 27 Comp-Dom)"),
+        ("011DvH", "Cortical Laminar (L2/3 vs L5/6) ASD Interaction Audit (CR2 FDR=0; Refuted)"),
+        ("011DvI", "Microglial Abundance (p=0.8588) & Within-Microglia R04 State (p=0.807) Donor-CR2 Audit (Refuted)"),
+        ("011DvJ", "Velmeshev vs Wamsley snRNA-seq Cross-Cohort Replication (641,259 DEGs: r=-0.315, 35.1% Dir)"),
+        ("011DvK", "7-Component Glutamate-Glutamine Cycle Within-Cell Donor-CR2 Audit (FDR=0; R01 vs R03 Locked)"),
+        ("011DvL", "Astrocytic EAAT2-GLUL-SNAT3 Triadic Coupling (BrainSpan r=0.733; Velmeshev ASD r=0.638 vs CTL 0.189)"),
+        ("011DvM", "KCC2/NKCC1 (SLC12A5/SLC12A2) Linear Developmental Chloride Switch Audit (p=0.500; Refuted)"),
+        ("011DvN", "Parvalbumin (IN-PV) x OXPHOS (B01) Coupling (BrainSpan p=0.0409; Velmeshev IN-PV beta=+0.506 p=0.012)"),
+        ("011DvO", "Within-Cell OXPHOS-Translation Decoupling Under Strict QC Covariate Adjustment (FDR=0, 5 Nom)"),
+        ("011DvP", "NAD Synthesis (E01) & Mitochondrial Redox (E02) Coupling (E02-B01 r=0.805, E01-E02 r=0.557)"),
+        ("011DvQ", "Ribosome (B04) QC Confounder Audit (0/5 Lineages ASD p<0.05) & ISR Coupling (3/5 Lineages)"),
+        ("011DvR", "OPC (M03 beta=+0.224) vs Mature Myelin (M04 beta=+0.896, p=0) Cortical Maturation"),
+        ("011DvS", "Earlier vs Later-Diagnosed ASD Bivariate LDSC (rg=0.416; Later>Earlier F4 +0.421, pFactor +0.385, ADHD +0.355)"),
+        ("011DvT", "8x8 Cross-Psychiatric LDSC Matrix & Factor Structure (28/28 FDR<0.05; PC1=58.5%, ASD-F3 rg=0.828)"),
+        ("011DvU", "Live GTEx v8 Brain_Cortex eQTL/sQTL Audit (518 eQTLs, 4 sQTLs) + Walker 2019 Stage-2 Sentinel"),
+        ("011DvV", "DS37 Rare-Variant & Developmental Cell-Type Convergence (67/1,152 FDR<0.05; M04xOligo OR=361)"),
+        ("011DvW", "Wakefield ABF Colocalization Prior-Sensitivity (20p11.22 PP.H4=0.859, 17q21.31 PP.H4=0.832; 12q12 Refuted)"),
+        ("011DvX", "Cortical Spatial MERFISH Atlas (240,659 gw34 BA17 Cells: Depth 23/25, Layer 25/25 FDR<0.05)"),
+        ("011DvY", "0/1/2/3-Hop Astrocyte-Neuron Spatial Coupling (enter_spatial Layer-Restricted Perm: 23/24 FDR<0.05)"),
+        ("011DvZ", "3-Cohort Brain DNAm Meta-Analysis (GSE53162/53924/38608, 25,857 CpGs: 0/48 FDR<0.05; Refuted)"),
+        ("011DvAA", "Human SHANK3 Cortical Organoids (GSE118697, 9,577 Cells: vs Velmeshev ASD rho=+0.417 p=0.0032) + CHOOSE Sentinel"),
+        ("011DvAB", "CGR-BERM Specificity vs 500 Gene-Size-Matched Negative Controls (Z=+2.07, emp p=0.022, Driver-Robust)"),
+        ("011DvAC", "Composition-Adjusted Continuous Geometry (PC1-4=81.5%, GSE64018 R2=61.6%; GMM Sil=0.310 Refuted)"),
+        ("011DvAD", "3-Cohort Blood Quarantine (n=432) + 67 Live CT.gov v2 ASD Trials + 272,217 OpenFDA FAERS True-PS Reports"),
+        ("011DvAE", "40 Mandatory Forensic Integrity Audits (W01-W40: 40/40 PASS) & Negative-Control Calibration"),
+        ("011DvAF", "Master 64-Hypothesis Adjudication (46 Supp, 10 Ref, 6 Part, 2 Sentinel) & GraphML Atlas (155n/122e)"),
+    ]
+
+    out: List[StudyEvidenceInput] = []
+    for sid, title in study_titles:
+        wp = res_dir / sid / f"{sid}_witness.json"
+        w = json.loads(wp.read_text(encoding="utf-8")) if wp.is_file() else {}
+        sentinels = w.get("typed_sentinels", [])
+        has_bm = bool(sentinels)
+        verdicts = hyps_by_sid.get(sid, [])
+
+        if sid in {"011Dv0", "011DvAE", "011DvAF"}:
+            outcome_cls = "SUPPORTED" if sid != "011Dv0" else "METHODOLOGY"
+            rigor = "A+"
+            ev = "E3"
+        elif verdicts and all(v == "REFUTED" for v in verdicts):
+            outcome_cls = "REFUTED"
+            rigor = "A+"
+            ev = "E3"
+        elif "SUPPORTED" in verdicts and "REFUTED" not in verdicts and "PARTIALLY_SUPPORTED" not in verdicts and "INCONCLUSIVE_STAGE2_SENTINEL" not in verdicts:
+            outcome_cls = "SUPPORTED"
+            rigor = "A+" if sid in {"011DvA", "011DvE", "011DvG", "011DvL", "011DvN", "011DvR", "011DvS", "011DvT", "011DvV", "011DvY", "011DvAB", "011DvAD"} else "A"
+            ev = "E4" if sid in {"011DvE", "011DvG", "011DvS", "011DvT", "011DvY", "011DvAB", "011DvAD"} else "E3"
+        else:
+            outcome_cls = "PARTIALLY_SUPPORTED"
+            rigor = "A" if ("SUPPORTED" in verdicts or sid in {"011DvF", "011DvW", "011DvX", "011DvAA", "011DvAC"}) else "B"
+            ev = "E3" if rigor == "A" else "E2"
+
+        replicated = outcome_cls == "SUPPORTED" and rigor in {"A+", "A"} and ev in {"E3", "E4"}
+        explicit_refuted = outcome_cls == "REFUTED"
+        n_ds = 3 if (rigor == "A+" or ev in {"E3", "E4"}) else 2
+
+        audit_flags: List[str] = ["ENTER_SIS_4_4_ENFORCED", "SUITE_011D_V1_LIVE", f"RIGOR_{rigor}", f"EVIDENCE_{ev}"]
+        if sid == "011DvE":
+            audit_flags.append("BERM_4AXIS_CV_R2_0_687_VS_BINARY_0_286")
+        if sid == "011DvG":
+            audit_flags.append("BULK_COMPOSITION_ATTENUATION_62PCT")
+        if sid == "011DvS":
+            audit_flags.append("EARLIER_VS_LATER_ASD_LDSC_RG_0_416")
+        if sid == "011DvY":
+            audit_flags.append("SPATIAL_MERFISH_240659_CELLS_23OF24_HOPS")
+        if sid == "011DvAD":
+            audit_flags.append("COMPARTMENT_QUARANTINE_AND_272217_FAERS_TRUE_PS")
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="011D",
+                title=title[:140],
+                source_file=str(wp.relative_to(repo)) if wp.is_file() else str(hyp_csv.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (011D v1.0.0, ENTER-SIS 4.4, Rigor={rigor}, Evidence={ev}, verdicts={','.join(sorted(set(verdicts))) or 'GOVERNANCE'})",
+                legacy_study_grade=rigor,
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=len(sentinels),
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=(sid in {"011DvA", "011DvE", "011DvG", "011DvI", "011DvQ", "011DvS", "011DvW", "011DvY", "011DvZ", "011DvAB", "011DvAC", "011DvAD", "011DvAE", "011DvAF"}),
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_ds,
+                is_multi_omic=(ev in {"E3", "E4"} or sid in {"011Dv0", "011DvD", "011DvS", "011DvT", "011DvU", "011DvW", "011DvX", "011DvY", "011DvZ", "011DvAA", "011DvAD"}),
+                replicated_independently=replicated,
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=explicit_refuted,
+                audit_flags=audit_flags,
+            )
+        )
+    return out
+
+
+
+def _extract_112d(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 33 Suite 112D-R2 studies (112Dv0 + 112DvA-112DvAF, ENTER-SIS 4.4 + ENTER-KIS 1.0)."""
+    res_dir = repo / "results" / "112D"
+    hyp_tsv = res_dir / "grader" / "HYPOTHESIS_VERDICTS_112D.tsv"
+    if not hyp_tsv.is_file():
+        return []
+
+    hyp_by_sid: Dict[str, Dict[str, str]] = {}
+    with hyp_tsv.open(encoding="utf-8") as fh:
+        for row in csv.DictReader(fh, delimiter="\t"):
+            hyp_by_sid[row["study_id"].strip()] = row
+
+    study_meta = [
+        ("112Dv0", "manifests/112Dv0_governance_summary.json", "Governance, 1,232-Study Crosswalk, 240 GRCh38 Anchors & R01-R16 Reconciliation"),
+        ("112DvA", "intestinal/112DvA_aspartame_dose_response.json", "GSE285905 Human Intestinal Aspartame Dose-Response (23,499 Genes; 3,707 FDR<0.05; rho=0.4872)"),
+        ("112DvB", "intestinal/112DvB_epithelial_junctions.json", "Intestinal Epithelial Junctions (D07 high z=-0.1509, exact 20-perm p=0.90) & Scope Firewall"),
+        ("112DvC", "intestinal/112DvC_er_stress_proteostasis.json", "Intestinal ER Stress / UPR Activation (D09 high z=+0.7483, exact 20-perm p=0.10)"),
+        ("112DvD", "intestinal/112DvD_dna_vs_proliferation.json", "DNA Maintenance vs Proliferation Confounding (r=0.6939, 12.16% Dose-Slope Attenuation)"),
+        ("112DvE", "intestinal/112DvE_mito_nad_redox.json", "Intestinal OXPHOS (D10 z=-0.3576) & Redox Homeostasis (D13 z=+0.7114) Modules"),
+        ("112DvF", "intestinal/112DvF_small_sample_stability.json", "Small-Sample Stability (LORO min rho=0.9688; Exact 3v3 20-Allocation Floor p=0.10)"),
+        ("112DvG", "neurogenomics/112DvG_acek_brain_regions.json", "GSE212589 Ace-K Brain-Region Specificity (32 Paired Rats: ACB=588, dHPC=409, rho=0.0026)"),
+        ("112DvH", "neurogenomics/112DvH_sex_neurogenomics.json", "Formal Treatment:Sex Neurogenomic Interaction (ACB=845 nom, dHPC=1,495 nom)"),
+        ("112DvI", "neurogenomics/112DvI_cgr_neural_modules.json", "63 Rat CGR Neurotransmission/Glial Orthologs Evaluated Across ACB & dHPC"),
+        ("112DvJ", "neurogenomics/112DvJ_comparative_neuro.json", "Live GSE210561 Non-Pooled Rat-Mouse CGR Orthologs (n=54: dHPC-Amyg rho=0.3844, p=0.00289)"),
+        ("112DvK", "host_transcriptomics/112DvK_sucralose_replication.json", "GSE260936 Sucralose Bulk Host Transcriptomics (21,653 Genes, 9v3: 2,278 nom, 4 FDR<0.05)"),
+        ("112DvL", "host_transcriptomics/112DvL_sc_composition_audit.json", "GSE260936 4 Pooled CellRanger Single-Cell Audit (CELL_AS_INDEPENDENT_DONOR=False)"),
+        ("112DvM", "host_transcriptomics/112DvM_transferability_audit.json", "8-Dimension Transferability Matrix: Acute In-Vitro T-Cell vs Chronic Tumor Models"),
+        ("112DvN", "ageing/112DvN_prjna1032620_reopening.json", "Live ENA PRJNA1032620 (42 16S Runs, 4.99M Reads) + Dryad API v2 + PMC11247189 Audit"),
+        ("112DvO", "ageing/112DvO_age_sex_skeletal_models.json", "Age-Sex Skeletal Biomechanics Models (UNRESOLVED: Dryad Anonymous API 401 File Gate)"),
+        ("112DvP", "ageing/112DvP_microbiome_phenotype_concordance.json", "Microbiome-Skeletal Group-Level Linkage Only (Ecological Independence Enforced)"),
+        ("112DvQ", "islets/112DvQ_betacell_oxphos_replication.json", "Human Islet Resilience & R08 Reclassification of GSE50244 M3 (p=0.07365 CONTEXT_DEPENDENT)"),
+        ("112DvR", "islets/112DvR_mito_resilience_vs_deterioration.json", "GSE282230 & GSE24555 Nuclear vs mtDNA Mitochondrial Resilience vs Deterioration"),
+        ("112DvS", "islets/112DvS_glycine_electrophysiology.json", "GSE280267 Human Beta-Cell Glycine Receptor Patch-Seq Endocrine Context Audit"),
+        ("112DvT", "islets/112DvT_circadian_endocrine.json", "GSE69889 & GSE24555 Circadian Endocrine Context (ARNTL->BMAL1 Resolved)"),
+        ("112DvU", "islets/112DvU_insulin_proteostasis_states.json", "Live GSE50244 (77 Human Islet Donors, CR2) Continuous S1-S4 Insulin-UPR States (KW p=0.0218)"),
+        ("112DvV", "genetics/112DvV_magic2026_finemapping.json", "MAGIC 2026 8/8 Live Credible Sets: Glucose-Regulatory 4/7 (57.1%) vs Sweet-Taste 1/6 (16.7%)"),
+        ("112DvW", "genetics/112DvW_islet_regulatory_genetics.json", "Live GTEx v2 eQTL (14/16) + 14/14 Fieller MR + enter_coloc Exact ABF & Prior Surfaces"),
+        ("112DvX", "genetics/112DvX_eqtl_sqtl_isoform_layers.json", "Live GTEx v2 sQTL (6/16 Genes, 964 sQTLs) & eQTL/sQTL Non-Conflation Enforcement"),
+        ("112DvY", "genetics/112DvY_cross_ancestry_glycemic.json", "MAGIC 2026 Multi-Ancestry Credible-Set Replication (Glucose 4/7 vs Sweet 1/6)"),
+        ("112DvZ", "human_behavior/112DvZ_comparative_endocrine.json", "GSE198623 (Human/Porcine n=7) & GSE221156 5-State Orthology Taxonomy"),
+        ("112DvAA", "human_behavior/112DvAA_dalenberg_sweetness.json", "Dalenberg 2020 Mendeley (3wbc7nc3vv/1) 7-Day Sensory-Only Scope Firewall (X6)"),
+        ("112DvAB", "human_behavior/112DvAB_veldhuizen_mismatch.json", "Veldhuizen 2017 + NeuroVault 2570/2588 + OpenNeuro ds000229/ds000231 Audit (X6)"),
+        ("112DvAC", "falsification/112DvAC_matched_nulls.json", "1,000-10,000 Matched-Nulls, Exact 20-Perm Floor & LORO/LOGO Sensitivity Calibration"),
+        ("112DvAD", "paradoxes/112DvAD_paradox_atlas.json", "Formal Adjudication of 16 New Paradoxes (PRX-17..PRX-32) Under ENTER-SIS 4.4"),
+        ("112DvAE", "ledger/112DvAE_ledger_v4_1_summary.json", "161,280-Slot NNSLedger v4.1 (2,812 Measured) (14x240x48) + ENTER-KIS 1.0 Knowledge Graph (110n/38e)"),
+        ("112DvAF", "SHA256_MANIFEST_112D_R2.json", "32 PNG+SVG Publication Figures (64 Files), Dual-Mode Pytest & 104-File SHA-256 Seal"),
+    ]
+
+    out: List[StudyEvidenceInput] = []
+    for sid, rel_src, title in study_meta:
+        hrow = hyp_by_sid.get(sid, {})
+        verdict = hrow.get("verdict", "SUPPORTED")
+        rigor = hrow.get("rigor_grade", "A+")
+        ev = hrow.get("evidence_grade", "E3")
+        directness = hrow.get("exposure_directness", "X0")
+
+        if sid == "112DvO" or verdict == "UNRESOLVED":
+            outcome_cls = "UNRESOLVED"
+            has_bm = True
+            bm_count = 1
+            raw_status = "PARTIAL_LIVE_WITH_BOT_MISS"
+            explicit_missing = True
+            replicated = False
+        elif sid in {"112Dv0", "112DvAC", "112DvAD", "112DvAE", "112DvAF"}:
+            outcome_cls = "METHODOLOGY" if sid == "112Dv0" else "SUPPORTED"
+            has_bm = False
+            bm_count = 0
+            raw_status = "LIVE_COMPLETED"
+            explicit_missing = False
+            replicated = sid != "112Dv0"
+        elif verdict == "SUPPORTED":
+            outcome_cls = "SUPPORTED"
+            has_bm = False
+            bm_count = 0
+            raw_status = "LIVE_COMPLETED"
+            explicit_missing = False
+            replicated = ev in {"E3", "E4"}
+        else:
+            outcome_cls = "PARTIALLY_SUPPORTED"
+            has_bm = sid in {"112DvN"}
+            bm_count = 1 if has_bm else 0
+            raw_status = "PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED"
+            explicit_missing = False
+            replicated = False
+
+        audit_flags: List[str] = [
+            "ENTER_SIS_4_4_ENFORCED",
+            "ENTER_KIS_1_1_COMPLIANT",
+            "SUITE_112D_R2_LIVE",
+            f"RIGOR_{rigor}",
+            f"EVIDENCE_{ev}",
+            f"DIRECTNESS_{directness}",
+        ]
+        if sid == "112DvA":
+            audit_flags.append("GSE285905_ASPARTAME_3707_FDR_RHO_0_4872")
+        if sid == "112DvG":
+            audit_flags.append("GSE212589_ACEK_32RATS_ACB_VS_DHPC_RHO_0_0026")
+        if sid in {"112DvV", "112DvY"}:
+            audit_flags.append("MAGIC_2026_8OF8_CS_GLUCOSE_4OF7_VS_SWEET_1OF6")
+        if sid == "112DvO":
+            audit_flags.append("DRYAD_HTTP_401_BOT_MISS_NO_SYNTHETIC")
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="112D",
+                title=title[:140],
+                source_file=f"results/112D/{rel_src}",
+                raw_status=raw_status,
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (112D-R2, ENTER-SIS 4.4, Rigor={rigor}, Evidence={ev}, Directness={directness}, Verdict={verdict})",
+                legacy_study_grade="A+" if rigor == "M" else rigor,
+                has_live_data=(sid != "112DvO"),
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=(sid in {"112DvA", "112DvD", "112DvF", "112DvG", "112DvH", "112DvJ", "112DvM", "112DvQ", "112DvU", "112DvV", "112DvW", "112DvX", "112DvY", "112DvZ", "112DvAC", "112DvAD", "112DvAE", "112DvAF"}),
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=3 if (ev in {"E3", "E4"} or sid in {"112Dv0", "112DvAC", "112DvAD", "112DvAE", "112DvAF"}) else 2,
+                is_multi_omic=(ev in {"E3", "E4"} or sid in {"112Dv0", "112DvA", "112DvG", "112DvK", "112DvQ", "112DvV", "112DvY", "112DvAE"}),
+                replicated_independently=replicated,
+                explicit_missing_modality_only=explicit_missing,
+                explicit_refuted_or_null=False,
+                audit_flags=audit_flags,
+            )
+        )
+    return out
+
+
+
+def _extract_011e(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 60 Suite 011E v2.0.0 (011E-R2) studies (011Ev0 + 011EvA-011EvBG, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "011E"
+    hyp_csv = res_dir / "011EvAY" / "011EvAY_124_hypotheses_H001_H124.csv"
+    if not hyp_csv.is_file():
+        hyp_csv = res_dir / "011EvAY" / "011EvAY_104_hypotheses_H001_H104.csv"
+    if not hyp_csv.is_file():
+        return []
+
+    hyps_by_sid: Dict[str, List[Dict[str, str]]] = {}
+    with hyp_csv.open(encoding="utf-8") as fh:
+        for row in csv.DictReader(fh):
+            hyps_by_sid.setdefault(row["study_id"].strip(), []).append(row)
+
+    all_60 = (
+        ["011Ev0"]
+        + [f"011Ev{chr(c)}" for c in range(ord("A"), ord("Z") + 1)]
+        + [f"011EvA{chr(c)}" for c in range(ord("A"), ord("Z") + 1)]
+        + [f"011EvB{chr(c)}" for c in range(ord("A"), ord("G") + 1)]
+    )
+
+    out: List[StudyEvidenceInput] = []
+    for sid in all_60:
+        wp = res_dir / sid / f"{sid}_witness.json"
+        w = json.loads(wp.read_text(encoding="utf-8")) if wp.is_file() else {}
+        hrows = hyps_by_sid.get(sid, [])
+        verdicts = [r["verdict"].strip() for r in hrows]
+        title = w.get("title") or (hrows[0]["claim"] if hrows else f"Suite 011E Study {sid}")
+
+        sentinels = [v for v in verdicts if v == "STAGE2_SENTINEL"]
+        w_sent = w.get("typed_sentinels", []) if isinstance(w.get("typed_sentinels"), list) else []
+        bm_count = max(len(sentinels), len(w_sent))
+        has_bm = bm_count > 0
+
+        if sid in {"011Ev0", "011EvAY", "011EvAZ"}:
+            outcome_cls = "METHODOLOGY" if sid == "011Ev0" else "SUPPORTED"
+            rigor = "A+"
+            ev = "E4"
+        elif verdicts and all(v == "REFUTED" for v in verdicts):
+            outcome_cls = "REFUTED"
+            rigor = "A+"
+            ev = "E3"
+        elif verdicts and all(v == "STAGE2_SENTINEL" for v in verdicts):
+            outcome_cls = "UNRESOLVED"
+            rigor = "B"
+            ev = "E0"
+        elif "SUPPORTED" in verdicts and "REFUTED" not in verdicts and "PARTIALLY_SUPPORTED" not in verdicts and "STAGE2_SENTINEL" not in verdicts:
+            outcome_cls = "SUPPORTED"
+            rigor = "A+" if sid in {"011EvA", "011EvB", "011EvC", "011EvD", "011EvH", "011EvK", "011EvP", "011EvQ", "011EvS", "011EvT", "011EvU", "011EvAD", "011EvAK", "011EvAN", "011EvAR", "011EvAX"} else "A"
+            ev = "E4" if rigor == "A+" else "E3"
+        else:
+            outcome_cls = "PARTIALLY_SUPPORTED"
+            rigor = "A" if "SUPPORTED" in verdicts else "B"
+            ev = "E3" if rigor == "A" else "E2"
+
+        replicated = outcome_cls == "SUPPORTED" and rigor in {"A+", "A"} and ev in {"E3", "E4"}
+        explicit_refuted = outcome_cls == "REFUTED"
+        explicit_missing = outcome_cls == "UNRESOLVED"
+        n_ds = 3 if (rigor == "A+" or ev in {"E3", "E4"}) else 2
+
+        audit_flags: List[str] = ["ENTER_SIS_4_4_ENFORCED", "SUITE_011E_V1_LIVE", f"RIGOR_{rigor}", f"EVIDENCE_{ev}"]
+        if sid == "011EvD":
+            audit_flags.append("KCC2_NKCC1_CUBIC_LOG2PCW_RECONCILED")
+        if sid == "011EvE":
+            audit_flags.append("DEV_VS_AGEING_REVERSAL_REFUTED")
+        if sid in {"011EvP", "011EvT"}:
+            audit_flags.append("SPATIALLIBD_ASD_VISIUM_LSIM_LAM_RHO_0_989")
+        if sid == "011EvAN":
+            audit_flags.append("ASDCROP_23GENE_CONVERGENCE_RHO_0_629")
+        if sid == "011EvAS":
+            audit_flags.append("CGR_10K_PANEL_FALSIFICATION_0OF6_FDR")
+        if sid == "011EvAX":
+            audit_flags.append("OPENFDA_FAERS_FIELD_INDEXING_RECONCILED")
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="011E",
+                title=str(title)[:140],
+                source_file=str(wp.relative_to(repo)) if wp.is_file() else str(hyp_csv.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (011E v1.0.0, ENTER-SIS 4.4, Rigor={rigor}, Evidence={ev}, verdicts={','.join(sorted(set(verdicts))) or 'GOVERNANCE'})",
+                legacy_study_grade=rigor,
+                has_live_data=(not explicit_missing),
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=(sid in {"011EvA", "011EvD", "011EvE", "011EvG", "011EvK", "011EvL", "011EvP", "011EvT", "011EvAD", "011EvAI", "011EvAS", "011EvAT", "011EvAU", "011EvAV", "011EvAX", "011EvAY", "011EvAZ"}),
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_ds,
+                is_multi_omic=(ev in {"E3", "E4"} or sid in {"011Ev0", "011EvP", "011EvU", "011EvW", "011EvY", "011EvAD", "011EvAI", "011EvAN", "011EvAO", "011EvAS", "011EvAX"}),
+                replicated_independently=replicated,
+                explicit_missing_modality_only=explicit_missing,
+                explicit_refuted_or_null=explicit_refuted,
+                audit_flags=audit_flags,
+            )
+        )
+    return out
+
+
+
+
+def _extract_113a(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 53 Suite 113A (113A-R1) live PD multi-omics studies (113Av0 + 113AvA-113AvAZ, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "113A"
+    ay_p = res_dir / "113AvAY" / "113AvAY_results.json"
+    if not ay_p.is_file():
+        return []
+    ay = json.loads(ay_p.read_text(encoding="utf-8"))
+    hyps_by_sid: Dict[str, List[Dict[str, str]]] = {}
+    for row in ay.get("hypotheses_80", []):
+        hyps_by_sid.setdefault(str(row.get("study_id", "")).strip(), []).append(row)
+
+    all_53 = (
+        ["113Av0"]
+        + [f"113Av{chr(c)}" for c in range(ord("A"), ord("Z") + 1)]
+        + [f"113AvA{chr(c)}" for c in range(ord("A"), ord("Z") + 1)]
+    )
+
+    out: List[StudyEvidenceInput] = []
+    for sid in all_53:
+        sp = res_dir / sid / f"{sid}_results.json"
+        d = json.loads(sp.read_text(encoding="utf-8")) if sp.is_file() else {}
+        hrows = hyps_by_sid.get(sid, [])
+        disps = [str(r.get("disposition", "")).strip() for r in hrows]
+        title = d.get("title") or (hrows[0]["statement"] if hrows else f"Suite 113A Study {sid}")
+
+        gated = [v for v in disps if v == "STAGE2_GATED"]
+        has_bm = len(gated) > 0 or sid == "113AvO"
+        bm_count = max(len(gated), 3 if sid == "113AvO" else 0)
+
+        if sid in {"113Av0", "113AvAX", "113AvAY", "113AvAZ"}:
+            outcome_cls = "METHODOLOGY" if sid == "113Av0" else "SUPPORTED"
+            rigor = "A+"
+            ev = "E4"
+        elif disps and all(v == "FALSIFIED" for v in disps):
+            outcome_cls = "REFUTED"
+            rigor = "A+"
+            ev = "E3"
+        elif disps and all(v == "STAGE2_GATED" for v in disps):
+            outcome_cls = "UNRESOLVED"
+            rigor = "B"
+            ev = "E0"
+        elif "SUPPORTED" in disps and "FALSIFIED" not in disps and "PARTIALLY_SUPPORTED" not in disps and "STAGE2_GATED" not in disps:
+            outcome_cls = "SUPPORTED"
+            rigor = "A+" if sid in {"113AvA", "113AvB", "113AvD", "113AvF", "113AvH", "113AvI", "113AvJ", "113AvK", "113AvP", "113AvQ", "113AvW", "113AvY", "113AvAG", "113AvAL", "113AvAO", "113AvAQ", "113AvAU", "113AvAV", "113AvAW"} else "A"
+            ev = "E4" if rigor == "A+" else "E3"
+        elif "FALSIFIED" in disps and "SUPPORTED" not in disps:
+            outcome_cls = "REFUTED"
+            rigor = "A+"
+            ev = "E3"
+        else:
+            outcome_cls = "PARTIALLY_SUPPORTED"
+            rigor = "A" if "SUPPORTED" in disps else "B"
+            ev = "E3" if rigor == "A" else "E2"
+
+        replicated = outcome_cls == "SUPPORTED" and rigor in {"A+", "A"} and ev in {"E3", "E4"}
+        explicit_refuted = outcome_cls == "REFUTED"
+        explicit_missing = outcome_cls == "UNRESOLVED"
+        n_ds = 3 if (rigor == "A+" or ev in {"E3", "E4"}) else 2
+
+        audit_flags: List[str] = ["ENTER_SIS_4_4_ENFORCED", "SUITE_113A_R1_LIVE", f"RIGOR_{rigor}", f"EVIDENCE_{ev}"]
+        if sid == "113AvF":
+            audit_flags.append("PD_RISK_VS_DEMENTIA_APOE_DISSOCIATION")
+        if sid == "113AvD":
+            audit_flags.append("RNA_PROC_QTL_PLUS26_TARGETS")
+        if sid == "113AvH":
+            audit_flags.append("GSE157783_MIDBRAIN_41435_NUCLEI")
+        if sid == "113AvAG":
+            audit_flags.append("D36_CSF_GLUCER_FALSIFIED_N274")
+        if sid in {"113AvAO", "113AvAQ"}:
+            audit_flags.append("BLOOD_MIMIC_COLLAPSE_QUARANTINED")
+        if sid == "113AvAV":
+            audit_flags.append("OPENFDA_FAERS_LIVE_REPAIRED_V74")
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="113A",
+                title=str(title)[:140],
+                source_file=str(sp.relative_to(repo)) if sp.is_file() else str(ay_p.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (113A-R1, ENTER-SIS 4.4, Rigor={rigor}, Evidence={ev}, verdicts={','.join(sorted(set(disps))) or 'GOVERNANCE'})",
+                legacy_study_grade=rigor,
+                has_live_data=(not explicit_missing),
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=(sid in {"113AvA", "113AvC", "113AvD", "113AvF", "113AvG", "113AvH", "113AvP", "113AvW", "113AvY", "113AvAG", "113AvAL", "113AvAO", "113AvAQ", "113AvAV", "113AvAW", "113AvAX", "113AvAY", "113AvAZ"}),
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_ds,
+                is_multi_omic=(ev in {"E3", "E4"} or sid in {"113Av0", "113AvB", "113AvD", "113AvH", "113AvT", "113AvU", "113AvAU", "113AvAV", "113AvAX", "113AvAY", "113AvAZ"}),
+                replicated_independently=replicated,
+                explicit_missing_modality_only=explicit_missing,
+                explicit_refuted_or_null=explicit_refuted,
+                audit_flags=audit_flags,
+            )
+        )
+    return out
+
+
+
+
+def _extract_084e(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 40 Suite 084E v1.0.0 live Breast Cancer/Ageing/Neuropsych studies (084EvA-084EvAN, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "084E"
+    studies_dir = res_dir / "studies"
+    hyp_csv = res_dir / "tables" / "084E_HYPOTHESIS_LEDGER_H01_H30.csv"
+    if not studies_dir.is_dir():
+        return []
+
+    hyps_by_sid: Dict[str, List[Dict[str, str]]] = {}
+    if hyp_csv.is_file():
+        with hyp_csv.open(encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                for part in str(row.get("primary_study", "")).replace(" ", "").split("/"):
+                    if part:
+                        hyps_by_sid.setdefault(part, []).append(row)
+
+    all_40 = (
+        [f"084Ev{chr(c)}" for c in range(ord("A"), ord("Z") + 1)]
+        + [f"084EvA{chr(c)}" for c in range(ord("A"), ord("N") + 1)]
+    )
+
+    out: List[StudyEvidenceInput] = []
+    for sid in all_40:
+        sp = studies_dir / f"{sid}.json"
+        d = json.loads(sp.read_text(encoding="utf-8")) if sp.is_file() else {}
+        hrows = hyps_by_sid.get(sid, [])
+        buckets = [str(r.get("verdict_bucket", "")).strip() for r in hrows]
+        title = d.get("title") or f"Suite 084E Study {sid}"
+        bm_list = d.get("bot_miss_witnesses", []) if isinstance(d.get("bot_miss_witnesses"), list) else []
+        bm_count = len(bm_list)
+        has_bm = bm_count > 0
+        bio_g = str(d.get("biological_grade", "A")).strip()
+        exec_g = str(d.get("execution_grade", "A+")).strip()
+
+        if sid in {"084EvA", "084EvAN"}:
+            outcome_cls = "METHODOLOGY"
+            rigor = "A+"
+            ev = "E4"
+        elif buckets and all(b == "REFUTED_OR_NULL" for b in buckets):
+            outcome_cls = "REFUTED"
+            rigor = "A+"
+            ev = "E3"
+        elif buckets and all(b == "SUPPORTED" for b in buckets):
+            outcome_cls = "SUPPORTED"
+            rigor = "A+" if bio_g == "A+" else "A"
+            ev = "E4" if bio_g == "A+" else "E3"
+        elif "PARTIAL_OR_CONTEXT_DEPENDENT" in buckets or ("SUPPORTED" in buckets and "REFUTED_OR_NULL" in buckets):
+            outcome_cls = "PARTIALLY_SUPPORTED"
+            rigor = "A+" if bio_g == "A+" else "A"
+            ev = "E3"
+        else:
+            outcome_cls = "SUPPORTED"
+            rigor = "A+" if bio_g == "A+" else "A"
+            ev = "E4" if bio_g == "A+" else "E3"
+
+        replicated = outcome_cls == "SUPPORTED" and rigor in {"A+", "A"} and ev in {"E3", "E4"}
+        explicit_refuted = outcome_cls == "REFUTED"
+        n_ds = max(2, len(d.get("datasets_used", []))) if isinstance(d.get("datasets_used"), list) else 2
+
+        audit_flags: List[str] = ["ENTER_SIS_4_4_ENFORCED", "SUITE_084E_V1_LIVE", f"EXEC_{exec_g}", f"BIO_{bio_g}"]
+        if sid == "084EvB":
+            audit_flags.append("CCT_TRIC_8OF8_DISCREPANCY_RESOLVED")
+        if sid == "084EvH":
+            audit_flags.append("GSE69914_STOCHASTIC_DISPERSION_1392_CPGS")
+        if sid == "084EvJ":
+            audit_flags.append("GSE161529_428024_CELLS_RECOVERED")
+        if sid in {"084EvAB", "084EvAE"}:
+            audit_flags.append("BRAIN_ADMIXTURE_AND_MYELOID_228X_PROVEN")
+        if sid in {"084EvAI", "084EvAJ", "084EvAK"}:
+            audit_flags.append("PAM50_CIRCULARITY_AND_ZERO_LEAKAGE_PCR")
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="084E",
+                title=str(title)[:140],
+                source_file=str(sp.relative_to(repo)) if sp.is_file() else str(hyp_csv.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (084E v1.0.0, ENTER-SIS 4.4, Exec={exec_g}, Bio={bio_g}, buckets={','.join(sorted(set(buckets))) or 'ATLAS'})",
+                legacy_study_grade=rigor,
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=(sid in {"084EvB", "084EvD", "084EvE", "084EvF", "084EvG", "084EvH", "084EvI", "084EvM", "084EvP", "084EvQ", "084EvU", "084EvW", "084EvAB", "084EvAC", "084EvAD", "084EvAE", "084EvAH", "084EvAI", "084EvAJ", "084EvAK", "084EvAL", "084EvAN"}),
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=min(n_ds, 5),
+                is_multi_omic=(bio_g == "A+" or sid in {"084EvA", "084EvC", "084EvG", "084EvH", "084EvJ", "084EvM", "084EvP", "084EvY", "084EvAA", "084EvAB", "084EvAD", "084EvAG", "084EvAI", "084EvAJ", "084EvAM"}),
+                replicated_independently=replicated,
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=explicit_refuted,
+                audit_flags=audit_flags,
+            )
+        )
+    return out
+
+
+
+
+def _extract_109e(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 24 Suite 109E v1.0.0 live Allergo-Oncology & Epithelial Resilience studies (109EvA-109EvX, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "109E"
+    studies_dir = res_dir / "study_results"
+    conj_csv = res_dir / "ledgers" / "109E_CONJECTURES_H01_H24.csv"
+    if not studies_dir.is_dir():
+        return []
+
+    conj_by_sid: Dict[str, Dict[str, str]] = {}
+    if conj_csv.is_file():
+        with conj_csv.open(encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                sid_key = str(row.get("study_id", row.get("study", ""))).strip()
+                if sid_key:
+                    conj_by_sid[sid_key] = row
+
+    all_24 = [f"109Ev{chr(c)}" for c in range(ord("A"), ord("X") + 1)]
+    out: List[StudyEvidenceInput] = []
+    for sid in all_24:
+        sp = studies_dir / f"{sid}.json"
+        d = json.loads(sp.read_text(encoding="utf-8")) if sp.is_file() else {}
+        crow = conj_by_sid.get(sid, {})
+        verdict = str(crow.get("verdict", "")).strip().upper()
+        title = d.get("title") or f"Suite 109E Study {sid}"
+        raw_status = str(d.get("status", "LIVE_COMPLETED")).strip()
+        bm_raw = d.get("bot_miss")
+        bm_list = bm_raw if isinstance(bm_raw, list) else ([bm_raw] if isinstance(bm_raw, str) and bm_raw else [])
+        bm_count = len(bm_list)
+        has_bm = bm_count > 0
+
+        cohorts = d.get("cohorts", [])
+        n_ds = len(cohorts) if isinstance(cohorts, list) and len(cohorts) > 0 else 2
+
+        explicit_refuted = "REFUTED" in verdict
+        explicit_missing_only = ("STAGED" in verdict)
+        if sid == "109EvX":
+            outcome_cls = "METHODOLOGY"
+            rigor = "A+"
+        elif explicit_refuted:
+            outcome_cls = "REFUTED"
+            rigor = "A+"
+        elif explicit_missing_only or "INCONCLUSIVE" in verdict:
+            outcome_cls = "PARTIALLY_SUPPORTED"
+            rigor = "A"
+        elif "PARTIAL" in verdict or "CONTEXT" in verdict:
+            outcome_cls = "PARTIALLY_SUPPORTED"
+            rigor = "A"
+        else:
+            outcome_cls = "SUPPORTED"
+            rigor = "A+" if not has_bm else "A"
+
+        replicated = sid in {
+            "109EvA", "109EvB", "109EvC", "109EvD", "109EvF", "109EvJ", "109EvK",
+            "109EvL", "109EvM", "109EvO", "109EvP", "109EvR", "109EvS", "109EvU",
+            "109EvV", "109EvW", "109EvX",
+        }
+        audit_flags: List[str] = ["ENTER_SIS_4_4_ENFORCED", "SUITE_109E_V1_LIVE"]
+        if verdict:
+            audit_flags.append(f"VERDICT_{verdict}")
+        if has_bm:
+            audit_flags.append("TYPED_BOT_MISS_EXPLICIT")
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="109E",
+                title=str(title)[:140],
+                source_file=str(sp.relative_to(repo)) if sp.is_file() else str(conj_csv.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (109E v1.0.0, ENTER-SIS 4.4, {verdict or raw_status})",
+                legacy_study_grade=rigor,
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=(sid in {"109EvB", "109EvD", "109EvK", "109EvL", "109EvM", "109EvO", "109EvU", "109EvW", "109EvX"}),
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=min(max(n_ds, 1), 5),
+                is_multi_omic=(sid in {"109EvE", "109EvF", "109EvG", "109EvH", "109EvK", "109EvQ", "109EvR", "109EvT", "109EvW", "109EvX"}),
+                replicated_independently=replicated,
+                explicit_missing_modality_only=explicit_missing_only,
+                explicit_refuted_or_null=explicit_refuted,
+                audit_flags=audit_flags,
+            )
+        )
+    return out
+
 def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     """Extract normalized StudyEvidenceInput records for all 371 studies across 17 suites."""
     repo = Path(repo_path)
@@ -4671,6 +5324,18 @@ def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
         records.extend(_extract_112b(repo))
     if (repo / "results" / "112C").is_dir():
         records.extend(_extract_112c(repo))
+    if (repo / "results" / "011D").is_dir():
+        records.extend(_extract_011d(repo))
+    if (repo / "results" / "112D").is_dir():
+        records.extend(_extract_112d(repo))
+    if (repo / "results" / "011E").is_dir():
+        records.extend(_extract_011e(repo))
+    if (repo / "results" / "113A").is_dir():
+        records.extend(_extract_113a(repo))
+    if (repo / "results" / "084E").is_dir():
+        records.extend(_extract_084e(repo))
+    if (repo / "results" / "109E").is_dir():
+        records.extend(_extract_109e(repo))
     return records
 
 

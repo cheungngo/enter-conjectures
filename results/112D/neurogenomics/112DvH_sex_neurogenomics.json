@@ -1,0 +1,98 @@
+{
+  "study_id": "112DvH",
+  "hypothesis": "H80",
+  "timestamp": "2026-12-23T07:52:16Z",
+  "accession": "GSE212589",
+  "model": "Expression ~ Treatment + Sex + Treatment:Sex (CR2 donor-clustered OLS)",
+  "ACB_interaction_nom_p_lt_0_05": 845,
+  "ACB_interaction_fdr_lt_0_05": 0,
+  "dHPC_interaction_nom_p_lt_0_05": 1495,
+  "dHPC_interaction_fdr_lt_0_05": 0,
+  "n_cgr_modules_with_nom_sex_interaction": 1,
+  "ACB_module_interactions": {
+    "D14_GlutamateHomeo": {
+      "beta_int": 0.5759,
+      "se_int": 0.3859,
+      "p_int": 0.145754
+    },
+    "D15_GlutamateGlutamine": {
+      "beta_int": 0.3447,
+      "se_int": 0.3428,
+      "p_int": 0.322321
+    },
+    "D16_GABAChloride": {
+      "beta_int": -0.0926,
+      "se_int": 0.4437,
+      "p_int": 0.836064
+    },
+    "D17_SynapticPlasticity": {
+      "beta_int": 1.0539,
+      "se_int": 0.4229,
+      "p_int": 0.018248
+    },
+    "D19_AstrocyteState": {
+      "beta_int": -0.1761,
+      "se_int": 0.4576,
+      "p_int": 0.70303
+    },
+    "D20_OligoState": {
+      "beta_int": -0.3598,
+      "se_int": 0.44,
+      "p_int": 0.419757
+    },
+    "D10_MitoOXPHOS": {
+      "beta_int": 0.2518,
+      "se_int": 0.3231,
+      "p_int": 0.441689
+    },
+    "D12_NADMetabolism": {
+      "beta_int": -0.2108,
+      "se_int": 0.263,
+      "p_int": 0.42898
+    }
+  },
+  "dHPC_module_interactions": {
+    "D14_GlutamateHomeo": {
+      "beta_int": 0.3037,
+      "se_int": 0.4085,
+      "p_int": 0.462784
+    },
+    "D15_GlutamateGlutamine": {
+      "beta_int": -0.2815,
+      "se_int": 0.2402,
+      "p_int": 0.250189
+    },
+    "D16_GABAChloride": {
+      "beta_int": -0.2758,
+      "se_int": 0.4029,
+      "p_int": 0.498669
+    },
+    "D17_SynapticPlasticity": {
+      "beta_int": 0.3,
+      "se_int": 0.2934,
+      "p_int": 0.314518
+    },
+    "D19_AstrocyteState": {
+      "beta_int": -0.3171,
+      "se_int": 0.4257,
+      "p_int": 0.461922
+    },
+    "D20_OligoState": {
+      "beta_int": -0.2901,
+      "se_int": 0.6942,
+      "p_int": 0.678883
+    },
+    "D10_MitoOXPHOS": {
+      "beta_int": 0.3059,
+      "se_int": 0.5811,
+      "p_int": 0.602298
+    },
+    "D12_NADMetabolism": {
+      "beta_int": 0.292,
+      "se_int": 0.313,
+      "p_int": 0.358094
+    }
+  },
+  "firewall": "Formal Treatment:Sex interaction required; significant in one sex and NS in the other does not prove sex interaction.",
+  "verdict_H80": "SUPPORTED_WITH_LIMITS"
+}

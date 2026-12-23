@@ -1,11 +1,11 @@
-# BRIDGE-017: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for SRL
+# BRIDGE-017: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: SRL <-> GENE:IL7R (Adamic-Adar=3.23)
 
-- **Source Connection:** `CONN-00300` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.86` | **Priority Score:** `78.95`
-- **Flags:** `NONE`
+- **Source Connection:** `CONN-00266` (`LINK-19`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.86` | **Priority Score:** `82.3`
+- **Flags:** `HYPOTHESIS_ONLY_LINK_PREDICTION`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:SRL across 11 suites.
+Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:IL7R, GENE:SRL across 11 suites.
 
 ## Supporting Studies
 - `083FvA` (083F)

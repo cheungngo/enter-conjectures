@@ -1,0 +1,56 @@
+=== STANDARD MODE (python3 -m pytest) ===
+============================= test session starts ==============================
+platform linux -- Python 3.11.2, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /tmp/109E_work
+plugins: platformdirs-4.16.0, anyio-4.14.2
+collecting ... collected 6 items
+
+results/109E/tests/test_suite_109e.py::test_master_json_rfc8259_and_governance PASSED [ 16%]
+results/109E/tests/test_suite_109e.py::test_all_24_studies_present_and_rfc8259 PASSED [ 33%]
+results/109E/tests/test_suite_109e.py::test_24_conjectures_and_20_ledgers_pass PASSED [ 50%]
+results/109E/tests/test_suite_109e.py::test_bot_miss_registry_and_no_silent_zero PASSED [ 66%]
+results/109E/tests/test_suite_109e.py::test_six_figures_and_dashboard_exist PASSED [ 83%]
+results/109E/tests/test_suite_109e.py::test_enter_genomics_live_metrics_present PASSED [100%]
+
+=============================== warnings summary ===============================
+../../opt/spark/local/lib/python3.11/dist-packages/anyio/pytest_plugin.py:14
+  /opt/spark/local/lib/python3.11/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+========================= 6 passed, 1 warning in 0.34s =========================
+
+=== OPTIMIZED MODE (python3 -O -m pytest) ===
+============================= test session starts ==============================
+platform linux -- Python 3.11.2, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /tmp/109E_work
+plugins: platformdirs-4.16.0, anyio-4.14.2
+collecting ... collected 6 items
+
+results/109E/tests/test_suite_109e.py::test_master_json_rfc8259_and_governance PASSED [ 16%]
+results/109E/tests/test_suite_109e.py::test_all_24_studies_present_and_rfc8259 PASSED [ 33%]
+results/109E/tests/test_suite_109e.py::test_24_conjectures_and_20_ledgers_pass PASSED [ 50%]
+results/109E/tests/test_suite_109e.py::test_bot_miss_registry_and_no_silent_zero PASSED [ 66%]
+results/109E/tests/test_suite_109e.py::test_six_figures_and_dashboard_exist PASSED [ 83%]
+results/109E/tests/test_suite_109e.py::test_enter_genomics_live_metrics_present PASSED [100%]
+
+=============================== warnings summary ===============================
+../../usr/local/lib/python3.11/site-packages/_pytest/config/__init__.py:1508
+  /usr/local/lib/python3.11/site-packages/_pytest/config/__init__.py:1508: PytestConfigWarning: assertions not in test modules or plugins will be ignored because assert statements are not executed by the underlying Python interpreter (are you using python -O?)
+  
+    self._warn_about_missing_assertion(mode)
+
+../../opt/spark/local/lib/python3.11/dist-packages/anyio/pytest_plugin.py:14
+  /opt/spark/local/lib/python3.11/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 6 passed, 2 warnings in 1.19s =========================

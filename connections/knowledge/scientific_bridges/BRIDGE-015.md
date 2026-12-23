@@ -1,11 +1,11 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: SRL <-> GENE:IL7R (Adamic-Adar=3.23)
+# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene SRL converges across 11 suites (17 studies)
 
-- **Source Connection:** `CONN-00248` (`LINK-19`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.86` | **Priority Score:** `82.3`
-- **Flags:** `HYPOTHESIS_ONLY_LINK_PREDICTION`
+- **Source Connection:** `CONN-00027` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.86` | **Priority Score:** `78.25`
+- **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:IL7R, GENE:SRL across 11 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SRL across 11 suites.
 
 ## Supporting Studies
 - `083FvA` (083F)

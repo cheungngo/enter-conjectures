@@ -1,0 +1,290 @@
+{
+  "study_id": "112Dv0",
+  "programme": "112D-R2",
+  "timestamp": "2026-12-23T07:48:51Z",
+  "contract": {
+    "PROGRAMME_ID": "112D-R2",
+    "schema": "ENTER-112D-R2/2.0",
+    "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1 + CGR-v2 Synapse Ledger",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "UNMEASURED_AS_REFUTED": false,
+    "UNDETECTED_AS_ABSENT": false,
+    "NONSIGNIFICANCE_AS_EQUIVALENCE": false,
+    "STRICT_RFC8259_JSON": true,
+    "BAR_INCREMENT": 0,
+    "DIRECT_EXPOSURE_REQUIRED_FOR_EXPOSURE_CLAIMS": true,
+    "REFERENCE_EXPRESSION_IS_NOT_EXPOSURE": true,
+    "ASSOCIATION_IS_NOT_CAUSATION": true,
+    "STRUCTURAL_SIMILARITY_IS_NOT_BINDING": true,
+    "TRANSCRIPTION_IS_NOT_FUNCTION": true,
+    "ANIMAL_TO_HUMAN_EXTRAPOLATION": false,
+    "CROSS_SPECIES_RAW_POOLING": false,
+    "CELL_AS_INDEPENDENT_DONOR": false,
+    "SHARED_COHORT_AS_REPLICATION": false
+  },
+  "enter_genomics": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_twas": "3.1.0",
+    "enter_mr": "1.0.0",
+    "enter_fmap": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_validate": "3.0.0"
+  },
+  "n_enter_genomics_loaded": 10,
+  "upstream_crosswalk": {
+    "source_url": "https://raw.githubusercontent.com/cheungngo/enter-conjectures/main/results/grader/study_grades_1232.csv",
+    "fetch_ok": true,
+    "total_audited": 1232,
+    "not_reviewed_count": 0,
+    "counts": {
+      "ADOPTED": 113,
+      "ADAPTED": 661,
+      "REFERENCE_ONLY": 292,
+      "NOT_APPLICABLE": 166
+    }
+  },
+  "n_compounds_verified": 14,
+  "compounds": [
+    {
+      "id": "N01",
+      "name": "Aspartame",
+      "cid": 134601,
+      "role": "Primary",
+      "pubchem_verified": true,
+      "formula": "C14H18N2O5",
+      "mw": "294.30",
+      "inchikey": "IAOZJIPTCAWIRG-QWRGUYRKSA-N",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": false,
+        "bbb_intact": false,
+        "note": "Hydrolyzed in gut lumen/enterocytes to Phe, Asp, MeOH; intact systemic exposure negligible"
+      }
+    },
+    {
+      "id": "N02",
+      "name": "Acesulfame potassium",
+      "cid": 11074431,
+      "role": "Primary",
+      "pubchem_verified": true,
+      "formula": "C4H4KNO4S",
+      "mw": "201.24",
+      "inchikey": "WBZFUFAFFUEMEI-UHFFFAOYSA-M",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": true,
+        "bbb_intact": false,
+        "note": "Rapidly absorbed & renally excreted unchanged; developmental CNS shifts are indirect/context-dependent"
+      }
+    },
+    {
+      "id": "N03",
+      "name": "Sucralose",
+      "cid": 71485,
+      "role": "Primary",
+      "pubchem_verified": true,
+      "formula": "C12H19Cl3O8",
+      "mw": "397.6",
+      "inchikey": "BAQAVOSOZGMPRM-QBMZZYIRSA-N",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": false,
+        "bbb_intact": false,
+        "note": "Low (~11-27%) oral absorption; predominantly luminal gut/fecal excretion"
+      }
+    },
+    {
+      "id": "N04",
+      "name": "Saccharin",
+      "cid": 5143,
+      "role": "Comparator",
+      "pubchem_verified": true,
+      "formula": "C7H5NO3S",
+      "mw": "183.19",
+      "inchikey": "CVHZOJJKTDOEJC-UHFFFAOYSA-N",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": true,
+        "bbb_intact": false,
+        "note": "Renally cleared via OAT1/OAT3 (SLC22A6/SLC22A8)"
+      }
+    },
+    {
+      "id": "N05",
+      "name": "Stevioside",
+      "cid": 442089,
+      "role": "Comparator",
+      "pubchem_verified": true,
+      "formula": "C38H60O18",
+      "mw": "804.9",
+      "inchikey": "UEDUENGHJMELGK-HYDKPPNVSA-N",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": false,
+        "bbb_intact": false,
+        "note": "Microbiota-hydrolyzed to steviol glucuronide"
+      }
+    },
+    {
+      "id": "N06",
+      "name": "Rebaudioside A",
+      "cid": 6918840,
+      "role": "Comparator",
+      "pubchem_verified": true,
+      "formula": "C44H70O23",
+      "mw": "967.0",
+      "inchikey": "HELXLJCILKEWJH-NCGAPWICSA-N",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": false,
+        "bbb_intact": false,
+        "note": "Microbiota-hydrolyzed to steviol glucuronide"
+      }
+    },
+    {
+      "id": "N07",
+      "name": "Sodium cyclamate",
+      "cid": 23665706,
+      "role": "Comparator",
+      "pubchem_verified": true,
+      "formula": "C6H12NNaO3S",
+      "mw": "201.22",
+      "inchikey": "UDIPTWFVPPPURJ-UHFFFAOYSA-M",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": true,
+        "bbb_intact": false,
+        "note": "Partial microbial conversion to cyclohexylamine"
+      }
+    },
+    {
+      "id": "N08",
+      "name": "Sucralose-6-acetate",
+      "cid": 11960949,
+      "role": "Impurity/metabolite",
+      "pubchem_verified": true,
+      "formula": "C16H16FNO",
+      "mw": "257.30",
+      "inchikey": "ALELAJPEDWZREY-UHFFFAOYSA-N",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": false,
+        "bbb_intact": false,
+        "note": "Trace sucralose manufacturing impurity/metabolite; PubChem BioAssay coverage gap"
+      }
+    },
+    {
+      "id": "N09",
+      "name": "Neotame",
+      "cid": 9810997,
+      "role": "Coverage comparator",
+      "pubchem_verified": true,
+      "formula": "C41H78O12S",
+      "mw": "795.1",
+      "inchikey": "RVUUQPKXGDTQPG-KAXIARAUSA-N",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": false,
+        "bbb_intact": false,
+        "note": "De-esterified rapidly; ultra-low dietary mass"
+      }
+    },
+    {
+      "id": "N10",
+      "name": "Advantame",
+      "cid": 11347916,
+      "role": "Coverage comparator",
+      "pubchem_verified": true,
+      "formula": "C15H17BrO3",
+      "mw": "325.20",
+      "inchikey": "MRLZHQCBXPXOIY-UHFFFAOYSA-N",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": false,
+        "bbb_intact": false,
+        "note": "Ultra-high potency; negligible systemic intact levels"
+      }
+    },
+    {
+      "id": "N11",
+      "name": "Erythritol",
+      "cid": 222285,
+      "role": "Polyol comparator",
+      "pubchem_verified": true,
+      "formula": "C4H10O4",
+      "mw": "122.12",
+      "inchikey": "UNXHWFMMPAWVPI-ZXZARUISSA-N",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": true,
+        "bbb_intact": false,
+        "note": "High oral absorption + endogenous pentose-phosphate synthesis"
+      }
+    },
+    {
+      "id": "N12",
+      "name": "Xylitol",
+      "cid": 6912,
+      "role": "Polyol comparator",
+      "pubchem_verified": true,
+      "formula": "C5H12O5",
+      "mw": "152.15",
+      "inchikey": "HEBKCHPVOIAQTA-NGQZWQHPSA-N",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": true,
+        "bbb_intact": false,
+        "note": "Hepatic metabolism + colonic fermentation"
+      }
+    },
+    {
+      "id": "N13",
+      "name": "Sucrose",
+      "cid": 5988,
+      "role": "Caloric comparator",
+      "pubchem_verified": true,
+      "formula": "C12H22O11",
+      "mw": "342.30",
+      "inchikey": "CZMRCDWAGMRECN-UGDNZRGBSA-N",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": false,
+        "bbb_intact": false,
+        "note": "Hydrolyzed by brush-border sucrase-isomaltase (SI)"
+      }
+    },
+    {
+      "id": "N14",
+      "name": "Glucose",
+      "cid": 5793,
+      "role": "Physiological comparator",
+      "pubchem_verified": true,
+      "formula": "C6H12O6",
+      "mw": "180.16",
+      "inchikey": "WQZGKKKJIJFFOK-GASJEMHNSA-N",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": true,
+        "bbb_intact": true,
+        "note": "Physiological SGLT1/2 & GLUT2/1 substrate; positive glycemic reference"
+      }
+    }
+  ],
+  "n_anchors_requested": 240,
+  "n_anchors_verified_grch38": 240,
+  "n_cgr_modules": 32,
+  "cgr_v2_role_counts": {
+    "Initiator": 5,
+    "Amplifier": 11,
+    "Structural": 9,
+    "Permissive": 7
+  },
+  "n_predecessor_reconciliations": 16
+}

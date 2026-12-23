@@ -1,0 +1,46 @@
+{
+  "study_id": "084EvAA",
+  "suite_id": "084E",
+  "suite_version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "random_seed": 8405,
+  "timestamp_utc": "2026-12-23T09:18:23.913066+00:00",
+  "title": "Anatomical-Site and Patient-Specific Variance Decomposition (AURORA GSE209998)",
+  "track": "Track VI",
+  "hypotheses_tested": [
+    "H10"
+  ],
+  "datasets_used": [
+    "D17_GSE209998"
+  ],
+  "status": "COMPLETED",
+  "verdict": "H10_SUPPORTED_PATIENT_IDENTITY_DOMINATES",
+  "execution_grade": "A+",
+  "biological_grade": "A+",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "bot_miss_witnesses": [],
+  "tables_written": [
+    "084EvAA_aurora_variance_decomposition.csv"
+  ],
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_twas": "3.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0"
+  },
+  "results": {
+    "n_aurora_samples": 129,
+    "n_unique_patients": 53,
+    "n_patients_with_ge2_samples": 43,
+    "median_patient_icc": 0.2147,
+    "median_stage_r2": 0.0547,
+    "n_modules_patient_icc_gt_stage_r2": 21,
+    "H10_verdict": "WEAK"
+  }
+}

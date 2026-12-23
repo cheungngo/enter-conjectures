@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L2_OBSERVATIONAL_ASSOCIATION`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 42 across 13 suites (083H, 084C, 084D, 104D, 108Ev, 109A, 109B, 109C, 109D, 110C, 110H, 111D)
+- **Matched Live Studies:** 49 across 15 suites (083H, 084C, 084D, 084E, 104D, 108Ev, 109A, 109B, 109C, 109D, 109E, 110C)
 
 ## Summary
 Links somatic cancer dependency and immune-evasion signatures with HIV host restriction and compensatory transcriptional resilience.
@@ -18,18 +18,18 @@ Links somatic cancer dependency and immune-evasion signatures with HIV host rest
 - `084DvAC` (084D, rigor=S1_GOLD/100.0, finding=A+): Track VI: Immunotherapy & DNA-repair treatment-specificity interaction
 - `084DvAE` (084D, rigor=S1_GOLD/100.0, finding=A+): Track VII: DepMap 24Q4 x PRISM 24Q2 direct-compound sensitivity
 - `084DvG` (084D, rigor=S1_GOLD/100.0, finding=A+): Track II: Wu et al. 2021 breast cancer single-cell maintenance atlas
+- `084EvG` (084E, rigor=S1_GOLD/100.0, finding=A+): Breast Epigenetic Ageing and Cellular Maintenance Methylome (450K Outside TCGA)
 - `104DvJ` (104D, rigor=S1_GOLD/100.0, finding=B): NAD Salvage, Consumption and Redox Compensation (Blood vs Muscle + GSE157988 NMN RCT)
 - `109AvL` (109A, rigor=S1_GOLD/100.0, finding=B): HIV-Associated Host Checkpoint and Immune-State Atlas
 - `109AvX` (109A, rigor=S1_GOLD/100.0, finding=A+): Integrated Cancer and Immune Resilience Atlas
-- `109BvD` (109B, rigor=S1_GOLD/100.0, finding=A+): Natural PD-1 Loss & Human Immunotherapy Toxicity
 
 ## Contradictory / Opposing Evidence
-- `TENS-0043`
-- `TENS-0062`
-- `TENS-0089`
+- `TENS-0046`
+- `TENS-0065`
+- `TENS-0092`
 
 ## Missing Evidence & Bottlenecks
-- 13 matched studies carry bot_MISS tokens requiring primary artifact resolution
+- 8 matched studies carry bot_MISS tokens requiring primary artifact resolution
 
 ## Alternative Explanations
 - Tumor purity and immune-infiltrate fraction confounding TCGA bulk profiles

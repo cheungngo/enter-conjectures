@@ -1,0 +1,257 @@
+{
+  "study_id": "112DvV",
+  "programme": "112D-R2",
+  "hypothesis": "H94",
+  "timestamp": "2026-12-23T07:55:47Z",
+  "resource": "MAGIC 2026 Soenksen et al. 99% Credible Sets",
+  "enter_genomics_methods": [
+    "enter_cell.leave_one_locus_out_genes(1Mb)"
+  ],
+  "window_bp": 250000,
+  "physical_1mb_tandem_clusters": {
+    "SLC22A6": [
+      "SLC22A6",
+      "SLC22A8"
+    ],
+    "SLC22A8": [
+      "SLC22A6",
+      "SLC22A8"
+    ]
+  },
+  "files_verified": {
+    "MA_agno_FG": {
+      "status": "PUBLIC_VERIFIED",
+      "n_rows": 30709,
+      "cols": [
+        "chr",
+        "pos",
+        "A1",
+        "A2",
+        "MPP",
+        "credset_size",
+        "credset_id",
+        "max_causal_variants"
+      ]
+    },
+    "MA_agno_FI": {
+      "status": "PUBLIC_VERIFIED",
+      "n_rows": 47453,
+      "cols": [
+        "chr",
+        "pos",
+        "A1",
+        "A2",
+        "MPP",
+        "credset_size",
+        "credset_id",
+        "max_causal_variants"
+      ]
+    },
+    "MA_agno_HbA1c": {
+      "status": "PUBLIC_VERIFIED",
+      "n_rows": 95240,
+      "cols": [
+        "chr",
+        "pos",
+        "A1",
+        "A2",
+        "MPP",
+        "credset_size",
+        "credset_id",
+        "max_causal_variants"
+      ]
+    },
+    "MA_agno_2hGlu": {
+      "status": "PUBLIC_VERIFIED",
+      "n_rows": 5392,
+      "cols": [
+        "chr",
+        "pos",
+        "A1",
+        "A2",
+        "MPP",
+        "credset_size",
+        "credset_id",
+        "max_causal_variants"
+      ]
+    },
+    "MT_anno_FG": {
+      "status": "PUBLIC_VERIFIED",
+      "n_rows": 2878,
+      "cols": [
+        "chr",
+        "pos",
+        "A1",
+        "A2",
+        "MPP",
+        "credset_size",
+        "credset_id",
+        "max_causal_variants"
+      ]
+    },
+    "MT_anno_FI": {
+      "status": "PUBLIC_VERIFIED",
+      "n_rows": 3760,
+      "cols": [
+        "chr",
+        "pos",
+        "A1",
+        "A2",
+        "MPP",
+        "credset_size",
+        "credset_id",
+        "max_causal_variants"
+      ]
+    },
+    "MT_anno_HbA1c": {
+      "status": "PUBLIC_VERIFIED",
+      "n_rows": 6936,
+      "cols": [
+        "chr",
+        "pos",
+        "A1",
+        "A2",
+        "MPP",
+        "credset_size",
+        "credset_id",
+        "max_causal_variants"
+      ]
+    },
+    "MT_anno_2hGlu": {
+      "status": "PUBLIC_VERIFIED",
+      "n_rows": 1250,
+      "cols": [
+        "chr",
+        "pos",
+        "A1",
+        "A2",
+        "MPP",
+        "credset_size",
+        "credset_id",
+        "max_causal_variants"
+      ]
+    }
+  },
+  "sweet_taste_loci_with_cs": "1/6",
+  "glucose_regulatory_loci_with_cs": "4/7",
+  "target_gene_hits": {
+    "TAS1R1": [],
+    "TAS1R2": [],
+    "TAS1R3": [],
+    "GNAT3": [],
+    "PLCB2": [],
+    "TRPM5": [
+      {
+        "method": "MA_agno",
+        "trait": "FG",
+        "n_cs_variants": 309,
+        "max_pip": 0.5958
+      },
+      {
+        "method": "MA_agno",
+        "trait": "FI",
+        "n_cs_variants": 309,
+        "max_pip": 0.5958
+      },
+      {
+        "method": "MA_agno",
+        "trait": "HbA1c",
+        "n_cs_variants": 647,
+        "max_pip": 0.5958
+      },
+      {
+        "method": "MA_agno",
+        "trait": "2hGlu",
+        "n_cs_variants": 306,
+        "max_pip": 0.0035
+      },
+      {
+        "method": "MT_anno",
+        "trait": "FG",
+        "n_cs_variants": 2,
+        "max_pip": 0.9377
+      },
+      {
+        "method": "MT_anno",
+        "trait": "HbA1c",
+        "n_cs_variants": 432,
+        "max_pip": 0.9489
+      }
+    ],
+    "SLC5A1": [],
+    "SLC5A2": [
+      {
+        "method": "MA_agno",
+        "trait": "HbA1c",
+        "n_cs_variants": 17,
+        "max_pip": 0.7542
+      }
+    ],
+    "SLC2A2": [
+      {
+        "method": "MA_agno",
+        "trait": "FG",
+        "n_cs_variants": 217,
+        "max_pip": 0.0065
+      },
+      {
+        "method": "MA_agno",
+        "trait": "FI",
+        "n_cs_variants": 217,
+        "max_pip": 0.0065
+      },
+      {
+        "method": "MA_agno",
+        "trait": "HbA1c",
+        "n_cs_variants": 898,
+        "max_pip": 0.2272
+      },
+      {
+        "method": "MT_anno",
+        "trait": "FG",
+        "n_cs_variants": 18,
+        "max_pip": 0.0016
+      },
+      {
+        "method": "MT_anno",
+        "trait": "HbA1c",
+        "n_cs_variants": 923,
+        "max_pip": 0.039
+      }
+    ],
+    "GLP1R": [
+      {
+        "method": "MA_agno",
+        "trait": "FG",
+        "n_cs_variants": 257,
+        "max_pip": 1.0
+      },
+      {
+        "method": "MA_agno",
+        "trait": "FI",
+        "n_cs_variants": 257,
+        "max_pip": 1.0
+      },
+      {
+        "method": "MA_agno",
+        "trait": "HbA1c",
+        "n_cs_variants": 257,
+        "max_pip": 1.0
+      }
+    ],
+    "GIPR": [
+      {
+        "method": "MA_agno",
+        "trait": "HbA1c",
+        "n_cs_variants": 3,
+        "max_pip": 0.0001
+      }
+    ],
+    "GCG": [],
+    "GIP": [],
+    "SLC22A6": [],
+    "SLC22A8": [],
+    "SLC22A11": []
+  },
+  "verdict_H94": "SUPPORTED"
+}

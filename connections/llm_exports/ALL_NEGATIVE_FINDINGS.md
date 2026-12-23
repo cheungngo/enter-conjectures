@@ -1,4 +1,4 @@
-# All Negative & Refuted Findings Context Pack (112 studies)
+# All Negative & Refuted Findings Context Pack (131 studies)
 
 - `108CvT` (108Cv, finding=X, rigor=S1_GOLD): Suite 108Cv Multi-Cohort Study (108CvT)
 - `108FvH` (108F, finding=D, rigor=S1_GOLD): Suite 108F Study (108FvH)
@@ -112,3 +112,22 @@
 - `112BvC` (112B, finding=D, rigor=S1_GOLD): 112BvC (H27): TAS1R lipid GWAS hits=0, M01 OT lipid=0.0, enter_coloc Cochran Q
 - `112BvN` (112B, finding=D, rigor=S1_GOLD): 112BvN (H39): FAERS SGLT2i DKA ROR 43-128x vs Levothyroxine neg-ctrl 1.53x; CAERS N=153,305; explicit co-reports=5 -> NOT_IDENTIFIABLE
 - `112CvX` (112C, finding=D, rigor=S1_GOLD): Nested M0->M3 Islet Cell-Composition Collapse Test (CELL_INTRINSIC_SUPPORTED, H64 REFUTED)
+- `011DvH` (011D, finding=D, rigor=S1_GOLD): Cortical Laminar (L2/3 vs L5/6) ASD Interaction Audit (CR2 FDR=0; Refuted)
+- `011DvI` (011D, finding=D, rigor=S1_GOLD): Microglial Abundance (p=0.8588) & Within-Microglia R04 State (p=0.807) Donor-CR2 Audit (Refuted)
+- `011DvM` (011D, finding=D, rigor=S1_GOLD): KCC2/NKCC1 (SLC12A5/SLC12A2) Linear Developmental Chloride Switch Audit (p=0.500; Refuted)
+- `011DvZ` (011D, finding=D, rigor=S1_GOLD): 3-Cohort Brain DNAm Meta-Analysis (GSE53162/53924/38608, 25,857 CpGs: 0/48 FDR<0.05; Refuted)
+- `011EvL` (011E, finding=D, rigor=S1_GOLD): PV Interneuron Bioenergetic Load & ASD Vulnerability Specificity Test
+- `011EvAC` (011E, finding=D, rigor=S1_GOLD): Developmental Cortical Cell-Type Genetic Enrichment Across ASD, ADHD & SCZ/BIP
+- `011EvAF` (011E, finding=D, rigor=S1_GOLD): Cross-Disorder 72-Module BERM-R Genetic Specificity Matrix (8 GWAS Traits)
+- `011EvAJ` (011E, finding=D, rigor=S1_GOLD): 4-Cohort ASD Cortical DNAm Epigenetic Variance & Heterogeneity Audit
+- `011EvAS` (011E, finding=D, rigor=S1_GOLD): CGR Competitive Enrichment vs 10,000 Matched Negative-Control Panels (NC01-NC12)
+- `011EvAU` (011E, finding=D, rigor=S1_GOLD): Cross-Disorder CGR Anchor Genetic Specificity Matrix (8 GWAS Traits)
+- `011EvAV` (011E, finding=D, rigor=S1_GOLD): Leukocyte-Adjusted Blood-Brain Transportability Audit (GSE18123 + GSE42133, Compartment Quarantine)
+- `011EvAW` (011E, finding=D, rigor=S1_GOLD): ClinicalTrials.gov v2 Randomized/Controlled/Reported Trial Evidence Audit
+- `113AvC` (113A, finding=D, rigor=S1_GOLD): Substantia Nigra & Putamen vs Whole Blood eQTL Tissue-Specificity Audit
+- `113AvG` (113A, finding=D, rigor=S1_GOLD): PD Motor Progression GWAS (D28) & Genetic Stratification Map
+- `113AvL` (113A, finding=D, rigor=S1_GOLD): Midbrain Oligodendrocyte & OPC Stress, Myelin & SNCA Burden in iPD
+- `113AvT` (113A, finding=D, rigor=S1_GOLD): SNpc Bulk vs Midbrain snRNA-seq Deconvolution & Composition-Confounding Concordance
+- `084EvE` (084E, finding=D, rigor=S1_GOLD): Independent Normal Breast Chronological-Ageing Atlas (Mammary vs Fibroblast)
+- `084EvF` (084E, finding=D, rigor=S1_GOLD): Same-Tissue Ageing-Cancer Molecular Polarity Inversion (Unadjusted & Proliferation-Adjusted)
+- `109EvB` (109E, finding=D, rigor=S1_GOLD): Allergy-Specific versus Generic Inflammatory Carcinogenesis

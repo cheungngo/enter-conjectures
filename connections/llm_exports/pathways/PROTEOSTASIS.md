@@ -1,5 +1,5 @@
 # Pathway Context Pack: PROTEOSTASIS (`PATHWAY:PROTEOSTASIS`)
-- Studies: 12 | Suites: 11
+- Studies: 13 | Suites: 12
 
 ## Claims
 - `CLM-084CvO-000` (084CvO/084C): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)', 'title': 'Chaperonin CCT/TRiC Coordination & Proteostasis (M20)'}`
@@ -26,3 +26,4 @@
 - `CLM-111CvH-001` (111CvH/111C): IMPLICATED_IN_STUDY_FINDING `{'study_id': '111CvH', 'summary': 'NOT_SUPPORTED (outcomes=NOT_SUPPORTED,NOT_SUPPORTED)'}`
 - `CLM-111DvL-000` (111DvL/111D): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_INDEPENDENT_REPLICATION (outcomes=SUPPORTED_CONTEXT_DEPENDENT,SUPPORTED_INDEPENDENT_REPLICATION)', 'title': 'Eight-system proteostasis compensation beyond CCT/TRiC'}`
 - `CLM-111DvL-001` (111DvL/111D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '111DvL', 'summary': 'SUPPORTED_INDEPENDENT_REPLICATION (outcomes=SUPPORTED_CONTEXT_DEPENDENT,SUPPORTED_INDEPENDENT_REPLICATION)'}`
+- `CLM-113AvAB-000` (113AvAB/113A): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (113A-R1, ENTER-SIS 4.4, Rigor=B, Evidence=E2, verdicts=PARTIALLY_SUPPORTED)', 'title': 'CCT/TRiC Chaperonin (PD12) & Proteostasis Buffer Resilience Across PD Progression'}`

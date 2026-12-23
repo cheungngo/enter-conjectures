@@ -1,24 +1,18 @@
-# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene BRCA1 converges across 7 suites (11 studies)
+# BRIDGE-012: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: EIF5A <-> PDCD1 (Adamic-Adar=2.88)
 
-- **Source Connection:** `CONN-00005` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.07` | **Priority Score:** `78.25`
-- **Flags:** `NONE`
+- **Source Connection:** `CONN-00271` (`LINK-19`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.44` | **Priority Score:** `82.3`
+- **Flags:** `HYPOTHESIS_ONLY_LINK_PREDICTION`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:BRCA1 across 7 suites.
+Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:EIF5A, GENE:PDCD1 across 5 suites.
 
 ## Supporting Studies
-- `083FvM` (083F)
-- `084CvD` (084C)
-- `084CvK` (084C)
-- `108HvP` (108Hv)
-- `108IvP` (108I)
-- `109AvD` (109A)
-- `109AvF` (109A)
-- `109BvB` (109B)
-- `109BvB-ortholog-entergeno` (ENTERGENO3)
-- `EGC-sci-19-entergeno` (ENTERGENO3)
-- `EGC-sci-v17-01-entergeno` (ENTERGENO3)
+- `083FvD` (083F)
+- `108HvN` (108Hv)
+- `108IvN` (108I)
+- `108JvS` (108J)
+- `ATLAS_V9` (UNKNOWN)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

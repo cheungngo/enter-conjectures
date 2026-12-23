@@ -1,25 +1,25 @@
-# BRIDGE-014: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: SRL <-> GENE:JPH2 (Adamic-Adar=3.58)
+# BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene BRCA1 converges across 8 suites (12 studies)
 
-- **Source Connection:** `CONN-00239` (`LINK-19`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.86` | **Priority Score:** `82.3`
-- **Flags:** `HYPOTHESIS_ONLY_LINK_PREDICTION`
+- **Source Connection:** `CONN-00005` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.98` | **Priority Score:** `78.25`
+- **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:JPH2, GENE:SRL across 11 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:BRCA1 across 8 suites.
 
 ## Supporting Studies
-- `083FvA` (083F)
-- `087GvE` (087G)
-- `104CvV` (104C)
-- `104DvU` (104D)
-- `108BvA-entergeno` (ENTERGENO)
-- `108DvG` (108Dv)
-- `108HvA` (108Hv)
-- `108IvC` (108I)
-- `108JvA` (108J)
-- `108JvB` (108J)
-- `108JvC` (108J)
-- `108JvD` (108J)
+- `083FvM` (083F)
+- `084CvD` (084C)
+- `084CvK` (084C)
+- `084EvK` (084E)
+- `108HvP` (108Hv)
+- `108IvP` (108I)
+- `109AvD` (109A)
+- `109AvF` (109A)
+- `109BvB` (109B)
+- `109BvB-ortholog-entergeno` (ENTERGENO3)
+- `EGC-sci-19-entergeno` (ENTERGENO3)
+- `EGC-sci-v17-01-entergeno` (ENTERGENO3)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

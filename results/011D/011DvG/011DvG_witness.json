@@ -1,0 +1,51 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011DvG",
+  "track": "Track 2",
+  "title": "Cellular Composition and Expression Decomposition",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-23T04:58:39.856333+00:00",
+  "datasets_used": [
+    "DS01_Velmeshev_rawMatrix",
+    "DS02_Velmeshev_meta",
+    "DS15_GSE64018",
+    "DS16_GSE102741"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_cell.donor_clustered_ols(CR2)"
+  ],
+  "metrics": {
+    "n_modules": 48,
+    "median_bulk_attenuation_pct": 62.009244,
+    "category_counts": {
+      "COMPOSITION_DOMINANT": 27,
+      "MIXED": 10,
+      "UNRESOLVED": 9,
+      "WITHIN_CELL_DOMINANT": 2
+    }
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011DvG/011DvG_composition_vs_within_cell_decomposition.csv"
+  ],
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "key_metrics": {
+    "n_modules": 48,
+    "median_bulk_attenuation_pct": 62.009244,
+    "category_counts": {
+      "COMPOSITION_DOMINANT": 27,
+      "MIXED": 10,
+      "UNRESOLVED": 9,
+      "WITHIN_CELL_DOMINANT": 2
+    }
+  },
+  "output_files": [
+    "011DvG/011DvG_composition_vs_within_cell_decomposition.csv"
+  ],
+  "typed_sentinels": []
+}

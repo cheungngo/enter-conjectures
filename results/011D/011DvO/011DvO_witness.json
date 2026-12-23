@@ -1,0 +1,103 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011DvO",
+  "track": "Track 4",
+  "title": "OXPHOS-Translation Decoupling",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-23T04:59:13.222608+00:00",
+  "datasets_used": [
+    "DS01_Velmeshev_rawMatrix",
+    "DS02_Velmeshev_meta",
+    "DS38_MitoCarta3"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_cell.donor_clustered_ols(CR2)",
+    "enter_core.adjust_pvalues"
+  ],
+  "metrics": {
+    "n_tests": 20,
+    "n_fdr05_unadj": 0,
+    "n_fdr05_oxphos_adj": 0,
+    "n_nominal_oxphos_adj": 5,
+    "top_hits": [
+      {
+        "lineage": "Microglia",
+        "target_module": "E05",
+        "beta_unadj": -0.111018,
+        "beta_oxphos_adj": -0.101794,
+        "p_oxphos_adj": 0.01159
+      },
+      {
+        "lineage": "Excitatory",
+        "target_module": "B03",
+        "beta_unadj": -0.236812,
+        "beta_oxphos_adj": -0.085874,
+        "p_oxphos_adj": 0.014336
+      },
+      {
+        "lineage": "Oligodendrocyte",
+        "target_module": "B03",
+        "beta_unadj": 0.21512,
+        "beta_oxphos_adj": 0.15823,
+        "p_oxphos_adj": 0.030023
+      },
+      {
+        "lineage": "Inhibitory",
+        "target_module": "B03",
+        "beta_unadj": -0.182389,
+        "beta_oxphos_adj": -0.087734,
+        "p_oxphos_adj": 0.03208
+      }
+    ]
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011DvO/011DvO_oxphos_translation_decoupling.csv"
+  ],
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "key_metrics": {
+    "n_tests": 20,
+    "n_fdr05_unadj": 0,
+    "n_fdr05_oxphos_adj": 0,
+    "n_nominal_oxphos_adj": 5,
+    "top_hits": [
+      {
+        "lineage": "Microglia",
+        "target_module": "E05",
+        "beta_unadj": -0.111018,
+        "beta_oxphos_adj": -0.101794,
+        "p_oxphos_adj": 0.01159
+      },
+      {
+        "lineage": "Excitatory",
+        "target_module": "B03",
+        "beta_unadj": -0.236812,
+        "beta_oxphos_adj": -0.085874,
+        "p_oxphos_adj": 0.014336
+      },
+      {
+        "lineage": "Oligodendrocyte",
+        "target_module": "B03",
+        "beta_unadj": 0.21512,
+        "beta_oxphos_adj": 0.15823,
+        "p_oxphos_adj": 0.030023
+      },
+      {
+        "lineage": "Inhibitory",
+        "target_module": "B03",
+        "beta_unadj": -0.182389,
+        "beta_oxphos_adj": -0.087734,
+        "p_oxphos_adj": 0.03208
+      }
+    ]
+  },
+  "output_files": [
+    "011DvO/011DvO_oxphos_translation_decoupling.csv"
+  ],
+  "typed_sentinels": []
+}

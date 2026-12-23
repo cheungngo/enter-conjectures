@@ -1,7 +1,7 @@
-"""Programme EC-2026 (ENTER-CONJECTURES): 1,232-Study (63-Suite) Open-Access Ageing, Cancer, HIV, Neuroscience, Dermatology, Vascular, Nutraceutical, Cross-NCD, PTSD, Luteal Neurosteroid, Maca/Fatigue, ASD Developmental, Psychedelic Neuroplasticity, CGR Synapse Ledger, Insight-Circuit/FEP Methylation, Valproate HDAC-Sparing Repurposing, CDP-Choline/NMN/NAC CNS, Breast Cancer Cellular Maintenance, Spatial Visium/MERFISH/LIBD Neurogenomics & Longevity Genomics + Integrated Two-Axis Grader (v68.0.0)."""
+"""Programme EC-2026 (ENTER-CONJECTURES): 1,475-Study (69-Suite) Open-Access Ageing, Cancer, HIV, Neuroscience, Dermatology, Vascular, Nutraceutical, Cross-NCD, PTSD, Luteal Neurosteroid, Maca/Fatigue, ASD Developmental, Psychedelic Neuroplasticity, CGR Synapse Ledger, Insight-Circuit/FEP Methylation, Valproate HDAC-Sparing Repurposing, CDP-Choline/NMN/NAC CNS, Breast Cancer Cellular Maintenance, Spatial Visium/MERFISH/LIBD Neurogenomics & Longevity Genomics + Integrated Two-Axis Grader (v75.0.0)."""
 
-__version__ = "68.0.0"
-__grader_version__ = "2.52.0"
+__version__ = "76.0.0"
+__grader_version__ = "2.60.0"
 __connections_version__ = "1.0.0"
 __suites__ = (
     "108B", "108Cv", "108Dv", "108F", "108Ev", "108Hv", "108G", "083D",
@@ -43,4 +43,10 @@ __suites__ = (
     "110F",
     "112B",
     "112C",
+    "011D",
+    "112D",
+    "011E",
+    "113A",
+    "084E",
+    "109E",
 )

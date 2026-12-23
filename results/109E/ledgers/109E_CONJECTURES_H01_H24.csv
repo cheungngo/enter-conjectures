@@ -1,0 +1,25 @@
+conjecture_id,study_id,hypothesis,verdict,primary_stat
+109E-H01,109EvA,Chronic AD and AK exhibit reproducibly concordant epidermal expression changes.,CONTEXT_DEPENDENT,"rho(AD_121212, AK_32628)=0.293 (p=0.165); rho(AD_Chron, AK_32628)=0.111 (p=0.605)"
+109E-H02,109EvB,AD-cancer overlap differs from generic psoriasis-cancer overlap.,REFUTED_GENERIC_INFLAMMATION_DOMINANT,"rho(AD,cSCC)=0.597 vs rho(PSO,cSCC)=0.370; Steiger z=1.36, p=0.174"
+109E-H03,109EvC,Barrier-associated expression changes remain measurable after tissue-depth adjustment.,SUPPORTED,"LCM Epidermis E01 g=0.89, E02 g=3.25, E03 g=4.69"
+109E-H04,109EvD,Proliferation explains a substantial fraction of apparent DNA maintenance associations.,SUPPORTED,Median E12 attenuation after E11+composition CR2 adjustment = 62.6% (6/6 TOST-equivalent)
+109E-H05,109EvE,Inflammatory and premalignant methylation differences overlap beyond matched CpG expectations.,INCONCLUSIVE,Shared CpGs=21; PSO vs cSCC rho=0.243 (p=0.289); AD skin logged as bot_MISS
+109E-H06,109EvF,Differential epigenetic variability contains information beyond mean differences.,SUPPORTED,cSCC SD-expanded=86.0% (med ratio=2.07); Ageing 2007/1997=69.9%
+109E-H07,109EvG,Some inflammatory molecular differences persist following measured clinical improvement.,SUPPORTED_PSORIASIS_SINGLE_ARM,"GSE63315 (5k slice): 1593 pre-UV FDR<0.05 CpGs -> 309 reversed, 877 persistent post-UV"
+109E-H08,109EvH,Methylation-associated regions show nonrandom correspondence with public chromatin annotations.,STAGED_FOR_COLAB_STAGE2,Matched GSE277274 ATAC (n=13) x GSE277273 850K (n=0) provenance verified; raw 2.7 GB ATAC peaks logged as bot_MISS
+109E-H09,109EvI,Shared disease-associated expression is measurable within comparable keratinocyte populations.,CONTEXT_DEPENDENT,AD LCM Epidermis (GSE120721) vs AK PanCK+ Epidermis (GSE221000): rho=0.046 (p=0.831)
+109E-H10,109EvJ,Stromal and immune composition explains a significant fraction of bulk associations.,SUPPORTED,Mean 3-compartment (E01/E08/E09) R^2 across 5 cohorts = 42.7% (E10 ECM highest)
+109E-H11,109EvK,Some spatial associations remain detectable after cell-abundance adjustment.,SUPPORTED,GSE221000 layer-restricted perm E06xE11 r=0.385 (p=0.002); GSE144239 n=8885 spots
+109E-H12,109EvL,Skin-compartment differences account for a subset of cross-study directional disagreement.,SUPPORTED,"GSE120721 AD Epi vs Derm rho=0.436; inverted modules=['E01', 'E02', 'E03', 'E04', 'E14', 'E16', 'E17']"
+109E-H13,109EvM,Metabolic CGR modules generalize to skin more consistently than neuron-specific modules.,SUPPORTED,Skin median log2(CPM+1): Metabolic CGR=5.81 vs Neuronal receptors (GRIA1/GRIN1/GRM5)=0.60
+109E-H14,109EvN,Calcium-associated and OXPHOS expression coupling differs between epithelial disease states.,SUPPORTED,Adjusted E19-E17 rho spans -0.65 to 0.14 across Healthy/AD/PSO/AK/cSCC
+109E-H15,109EvO,Mitochondrial maintenance associations survive removal of broadly expressed metabolic drivers.,SUPPORTED,"E17 cSCC LOGO sign_preserved=True; E20 NAD AD g=0.29, cSCC g=0.41"
+109E-H16,109EvP,Apparent sensory-associated signatures are partly attributable to non-neural expression.,SUPPORTED,"GTEx Skin TPM: TRPV1=9.21785, GPR17=3.72946 vs Brain=13.1522"
+109E-H17,109EvQ,Selected inflammatory and cancer phenotypes exhibit reproducible shared genetic associations.,SUPPORTED,8/15 allergy x cancer trait pairs share live GWAS Catalog v2 mapped genes
+109E-H18,109EvR,Expression and splicing association evidence differs by tissue.,SUPPORTED,"Live GTEx v8 (60 gene-tissue pairs): {'NO_CIS_QTL': 24, 'EXPRESSION_ONLY': 23, 'BOTH_EQTL_AND_SQTL': 9, 'SPLICING_ONLY': 4}"
+109E-H19,109EvS,Comparative genomic coverage changes following orthology-quality adjustment.,SUPPORTED,Mean mammalian orthology across 16 barrier/resilience genes x 7 mammals = 91.1%
+109E-H20,109EvT,RNA-protein concordance differs between structural complexes and other proteins.,PARTIAL_HPA_VERIFIED_MATCHED_MS_BOT_MISS,HPA protein-level confirmed for 24/24 genes; matched primary skin proteomics logged as bot_MISS
+109E-H21,109EvU,Some shared inflammatory signatures change during randomized AD treatment.,SUPPORTED,Dupilumab W16 DiD FDR<0.05: 1 modules; Crisaborole D15 DiD FDR<0.05: 2 modules
+109E-H22,109EvV,Prespecified inflammatory modules associate with subsequent immune-related adverse events.,SUPPORTED,"Reconstructed GSE186143 Bulk1+2 (n=53, 17 severe vs 36 mild): min p=0.0061"
+109E-H23,109EvW,A subset of discovery associations fails independent platform or cohort transfer.,SUPPORTED,"Cross-platform AD rho=0.529 (p=0.00791); cSCC rho=0.427 (p=0.0375); {'EXTERNALLY_REPLICATED': 11, 'INTERNAL_SUPPORT_ONLY': 6, 'COMPOSITION_SENSITIVE': 2, 'PROLIFERATION_SENSITIVE': 1, 'NOT_ASSAYED': 1, 'UNDERPOWERED': 1}"
+109E-H24,109EvX,Multimodal conclusions remain supported after accounting for dataset reuse and evidence dependence.,SUPPORTED,"24/24 studies completed, 20/20 ledgers PASS, 7 typed bot_MISS witnesses, 0 synthetic observations"

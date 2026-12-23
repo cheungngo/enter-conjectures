@@ -1,0 +1,122 @@
+{
+  "study_id": "112DvAD",
+  "programme": "112D-R2",
+  "hypothesis": "H102",
+  "timestamp": "2026-12-23T07:57:45Z",
+  "n_paradoxes": 16,
+  "paradoxes": [
+    {
+      "id": "PRX-17",
+      "paradox": "Aspartame is hydrolyzed yet intestinal cells respond to intact experimental exposure",
+      "studies": "112DvA-F",
+      "verdict": "CONTEXT_DEPENDENT",
+      "basis": "GSE285905 exposes gut-on-chip directly to 2.5-10 mg/mL intact aspartame (3707 BH-FDR<0.05 genes via enter_core); local luminal vs systemic portal clearance"
+    },
+    {
+      "id": "PRX-18",
+      "paradox": "Low aggregate toxicology activity versus measurable transcriptional changes",
+      "studies": "112DvA-E",
+      "verdict": "MEASUREMENT_MISMATCH",
+      "basis": "PubChem/Tox21 cell-death endpoints vs sensitive gut-on-chip RNA-seq (D09 UPR +0.7483 SD, driver_dom=0.5075)"
+    },
+    {
+      "id": "PRX-19",
+      "paradox": "DNA maintenance transcripts decrease without direct evidence of DNA damage",
+      "studies": "112DvD",
+      "verdict": "PARTIALLY_RESOLVED",
+      "basis": "DNA maintenance strongly correlates with proliferation (r=0.6939, 12.16% attenuation); transcription != genotoxicity"
+    },
+    {
+      "id": "PRX-20",
+      "paradox": "Mitochondrial expression increases despite metabolic dysfunction",
+      "studies": "112DvE,Q-R",
+      "verdict": "CONTEXT_DEPENDENT",
+      "basis": "Acute compensatory stress vs chronic diabetes; live GSE50244 77-donor CR2 OLS nuclear OXPHOS p=0.734602, S1-S4 Insulin-UPR KW p=0.021818"
+    },
+    {
+      "id": "PRX-21",
+      "paradox": "Ace-K is rapidly cleared yet long-term animal brain signatures are observed",
+      "studies": "112DvG-J",
+      "verdict": "CONTEXT_DEPENDENT",
+      "basis": "GSE212589 developmental early-life exposure yields region-specific adult shifts (rho ACB vs dHPC = 0.0026)"
+    },
+    {
+      "id": "PRX-22",
+      "paradox": "Apparent sex-specific findings without a significant interaction",
+      "studies": "112DvH",
+      "verdict": "RESOLVED",
+      "basis": "Formal CR2 Treatment:Sex interaction tested in GSE212589 (ACB 845 nom, dHPC 1495 nom); stratified significance alone rejected"
+    },
+    {
+      "id": "PRX-23",
+      "paradox": "Shared sweet taste but different neural expression signatures",
+      "studies": "112DvI-J",
+      "verdict": "RESOLVED",
+      "basis": "Live ortholog comparison (n=54 CGR orthologs, non-pooled): Ace-K ACB vs Asp Amygdala rho=0.0853, dHPC vs Amygdala rho=0.3844"
+    },
+    {
+      "id": "PRX-24",
+      "paradox": "Consistent bulk host expression but inconsistent cell-level findings",
+      "studies": "112DvK-L",
+      "verdict": "PARTIALLY_RESOLVED",
+      "basis": "GSE260936 bulk (21653 genes, 2278 nom, 4 FDR) vs 4 pooled single-cell archives lacking biological replicates"
+    },
+    {
+      "id": "PRX-25",
+      "paradox": "Similar experimental compound but divergent transcriptomic results",
+      "studies": "112DvM",
+      "verdict": "RESOLVED",
+      "basis": "Transferability matrix separates acute T-cell culture (GSE220862) from chronic tumor immunotherapy (GSE260936)"
+    },
+    {
+      "id": "PRX-26",
+      "paradox": "Microbiome differences without matching skeletal phenotype differences",
+      "studies": "112DvN-P",
+      "verdict": "CONTEXT_DEPENDENT",
+      "basis": "PRJNA1032620 (42 ENA 16S runs verified) / Dryad linkage is group-level only; ecological independence enforced"
+    },
+    {
+      "id": "PRX-27",
+      "paradox": "Increased skeletal strength alongside increased body mass",
+      "studies": "112DvO",
+      "verdict": "UNRESOLVED",
+      "basis": "Dryad raw XLSX download remains HTTP 401 token-gated; M3 body-mass adjustment deferred without synthetic substitution"
+    },
+    {
+      "id": "PRX-28",
+      "paradox": "Bulk islet OXPHOS shifts without strong donor-level association",
+      "studies": "112DvQ",
+      "verdict": "PARTIALLY_RESOLVED",
+      "basis": "Live 77-donor GSE50244 CR2 OLS nuclear OXPHOS HbA1c p=0.734602 confirms CONTEXT_DEPENDENT classification pending 48-donor scRNA TAR pseudobulk"
+    },
+    {
+      "id": "PRX-29",
+      "paradox": "Neurotransmitter-related genes expressed outside the central nervous system",
+      "studies": "112DvS",
+      "verdict": "RESOLVED",
+      "basis": "GSE280267 + live GSE50244 D30_GlycineSignaling CR2 verifies endocrine beta-cell glycine receptor context distinct from CNS synapses"
+    },
+    {
+      "id": "PRX-30",
+      "paradox": "Little gene-level eQTL evidence despite regional GWAS associations",
+      "studies": "112DvV-X",
+      "verdict": "RESOLVED",
+      "basis": "MAGIC 2026 (4/7 glucose vs 1/6 sweet CS) + live GTEx v2 (14/16 eQTL, 6/16 sQTL, 14 Fieller-bounded)"
+    },
+    {
+      "id": "PRX-31",
+      "paradox": "Stable perceived sweetness alongside changing metabolic responses",
+      "studies": "112DvAA-AB",
+      "verdict": "MEASUREMENT_MISMATCH",
+      "basis": "Dalenberg 2020 Mendeley provides 7-day sensory ratings only, distinct from metabolic endpoints"
+    },
+    {
+      "id": "PRX-32",
+      "paradox": "More evidence slots but limited direct biological coverage",
+      "studies": "112DvAE",
+      "verdict": "RESOLVED",
+      "basis": "NNSLedger v4.1 explicitly distinguishes 161,280 schema slots from directly measured cells (MISSING_AS_ZERO=False) with CGR-v2 PK firewalls"
+    }
+  ],
+  "verdict_H102": "SUPPORTED"
+}

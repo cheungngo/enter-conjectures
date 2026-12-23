@@ -1,0 +1,134 @@
+{
+  "schema": "ENTER-EXECUTION-WITNESS/1.0",
+  "suite": "011D",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "study_id": "011DvN",
+  "track": "Track 3",
+  "title": "PV Interneuron Bioenergetic Coupling",
+  "status": "COMPLETED",
+  "executed_utc": "2026-12-23T04:59:13.173882+00:00",
+  "datasets_used": [
+    "DS07_BrainSpan",
+    "DS01_Velmeshev_rawMatrix",
+    "DS02_Velmeshev_meta"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_cell.donor_clustered_ols(CR2)"
+  ],
+  "metrics": {
+    "results": [
+      {
+        "dataset": "BrainSpan",
+        "lineage": "Bulk_Cortex",
+        "oxphos_module": "B01",
+        "beta_G05_adj_age": 0.270393,
+        "se": 0.132272,
+        "p": 0.040931
+      },
+      {
+        "dataset": "Velmeshev",
+        "lineage": "IN-PV",
+        "oxphos_module": "B01",
+        "beta_G05_adj_age": 0.506166,
+        "se": 0.20141,
+        "p": 0.011967
+      },
+      {
+        "dataset": "Velmeshev_ASD_in_PV",
+        "lineage": "IN-PV",
+        "oxphos_module": "B01",
+        "beta_G05_adj_age": -0.278901,
+        "se": 0.19662,
+        "p": 0.156051
+      },
+      {
+        "dataset": "BrainSpan",
+        "lineage": "Bulk_Cortex",
+        "oxphos_module": "B02",
+        "beta_G05_adj_age": 0.289531,
+        "se": 0.138897,
+        "p": 0.037114
+      },
+      {
+        "dataset": "Velmeshev",
+        "lineage": "IN-PV",
+        "oxphos_module": "B02",
+        "beta_G05_adj_age": 0.22652,
+        "se": 0.219946,
+        "p": 0.303062
+      },
+      {
+        "dataset": "Velmeshev_ASD_in_PV",
+        "lineage": "IN-PV",
+        "oxphos_module": "B02",
+        "beta_G05_adj_age": -0.080489,
+        "se": 0.229243,
+        "p": 0.725508
+      }
+    ]
+  },
+  "bot_misses": [],
+  "outputs": [
+    "011DvN/011DvN_pv_bioenergetic_coupling.csv"
+  ],
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "key_metrics": {
+    "results": [
+      {
+        "dataset": "BrainSpan",
+        "lineage": "Bulk_Cortex",
+        "oxphos_module": "B01",
+        "beta_G05_adj_age": 0.270393,
+        "se": 0.132272,
+        "p": 0.040931
+      },
+      {
+        "dataset": "Velmeshev",
+        "lineage": "IN-PV",
+        "oxphos_module": "B01",
+        "beta_G05_adj_age": 0.506166,
+        "se": 0.20141,
+        "p": 0.011967
+      },
+      {
+        "dataset": "Velmeshev_ASD_in_PV",
+        "lineage": "IN-PV",
+        "oxphos_module": "B01",
+        "beta_G05_adj_age": -0.278901,
+        "se": 0.19662,
+        "p": 0.156051
+      },
+      {
+        "dataset": "BrainSpan",
+        "lineage": "Bulk_Cortex",
+        "oxphos_module": "B02",
+        "beta_G05_adj_age": 0.289531,
+        "se": 0.138897,
+        "p": 0.037114
+      },
+      {
+        "dataset": "Velmeshev",
+        "lineage": "IN-PV",
+        "oxphos_module": "B02",
+        "beta_G05_adj_age": 0.22652,
+        "se": 0.219946,
+        "p": 0.303062
+      },
+      {
+        "dataset": "Velmeshev_ASD_in_PV",
+        "lineage": "IN-PV",
+        "oxphos_module": "B02",
+        "beta_G05_adj_age": -0.080489,
+        "se": 0.229243,
+        "p": 0.725508
+      }
+    ]
+  },
+  "output_files": [
+    "011DvN/011DvN_pv_bioenergetic_coupling.csv"
+  ],
+  "typed_sentinels": []
+}

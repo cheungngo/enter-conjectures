@@ -1,0 +1,37 @@
+{
+  "study_id": "011DvAB",
+  "title": "CGR Anchor & Pathway Specificity vs 500 Matched Negative Controls",
+  "track": "Track 7",
+  "suite": "011D_v1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "datasets_used": [
+    "cgr_enter_v8.1.0_CGR_V2_PILLAR_MAP",
+    "DS01_Velmeshev",
+    "DS07_BrainSpan"
+  ],
+  "enter_genomics_algorithms": [
+    "cgr_enter",
+    "enter_core.adjust_pvalues"
+  ],
+  "key_metrics": {
+    "n_cgr_v2_pillars": 18,
+    "n_cgr_core_modules": 11,
+    "n_cgr_genes_tested": 256,
+    "n_matched_null_panels": 500,
+    "obs_cgr_mean_abs_velmeshev": 0.19045779240464616,
+    "null_500_mean": 0.17243317824567952,
+    "null_500_sd": 0.008694583243781568,
+    "specificity_z_vs_500_null": 2.07308546638598,
+    "empirical_p_vs_500_null": 0.021956087824351298,
+    "max_single_module_removal_shift": 0.010505404668174428
+  },
+  "output_files": [
+    "011DvAB/011DvAB_cgr_specificity_and_driver_removal.csv"
+  ],
+  "typed_sentinels": [
+    "bot_MISS[CGR_COMPLETE_122_ANCHOR_JSON_EXPORT_UNAVAILABLE_ON_WEB_BUNDLE]"
+  ]
+}

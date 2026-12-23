@@ -1,0 +1,1013 @@
+{
+  "schema": "ENTER-KIS/1.1",
+  "programme": "112D-R2",
+  "causal_chaining_prohibited": true,
+  "n_nodes": 110,
+  "n_edges": 40,
+  "nodes": [
+    {
+      "id": "N01",
+      "type": "COMPOUND",
+      "label": "Aspartame",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": false,
+        "bbb_intact": false,
+        "note": "Hydrolyzed in gut lumen/enterocytes to Phe, Asp, MeOH; intact systemic exposure negligible"
+      }
+    },
+    {
+      "id": "N02",
+      "type": "COMPOUND",
+      "label": "Acesulfame potassium",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": true,
+        "bbb_intact": false,
+        "note": "Rapidly absorbed & renally excreted unchanged; developmental CNS shifts are indirect/context-dependent"
+      }
+    },
+    {
+      "id": "N03",
+      "type": "COMPOUND",
+      "label": "Sucralose",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": false,
+        "bbb_intact": false,
+        "note": "Low (~11-27%) oral absorption; predominantly luminal gut/fecal excretion"
+      }
+    },
+    {
+      "id": "N04",
+      "type": "COMPOUND",
+      "label": "Saccharin",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": true,
+        "bbb_intact": false,
+        "note": "Renally cleared via OAT1/OAT3 (SLC22A6/SLC22A8)"
+      }
+    },
+    {
+      "id": "N05",
+      "type": "COMPOUND",
+      "label": "Stevioside",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": false,
+        "bbb_intact": false,
+        "note": "Microbiota-hydrolyzed to steviol glucuronide"
+      }
+    },
+    {
+      "id": "N06",
+      "type": "COMPOUND",
+      "label": "Rebaudioside A",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": false,
+        "bbb_intact": false,
+        "note": "Microbiota-hydrolyzed to steviol glucuronide"
+      }
+    },
+    {
+      "id": "N07",
+      "type": "COMPOUND",
+      "label": "Sodium cyclamate",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": true,
+        "bbb_intact": false,
+        "note": "Partial microbial conversion to cyclohexylamine"
+      }
+    },
+    {
+      "id": "N08",
+      "type": "COMPOUND",
+      "label": "Sucralose-6-acetate",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": false,
+        "bbb_intact": false,
+        "note": "Trace sucralose manufacturing impurity/metabolite; PubChem BioAssay coverage gap"
+      }
+    },
+    {
+      "id": "N09",
+      "type": "COMPOUND",
+      "label": "Neotame",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": false,
+        "bbb_intact": false,
+        "note": "De-esterified rapidly; ultra-low dietary mass"
+      }
+    },
+    {
+      "id": "N10",
+      "type": "COMPOUND",
+      "label": "Advantame",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": false,
+        "bbb_intact": false,
+        "note": "Ultra-high potency; negligible systemic intact levels"
+      }
+    },
+    {
+      "id": "N11",
+      "type": "COMPOUND",
+      "label": "Erythritol",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": true,
+        "bbb_intact": false,
+        "note": "High oral absorption + endogenous pentose-phosphate synthesis"
+      }
+    },
+    {
+      "id": "N12",
+      "type": "COMPOUND",
+      "label": "Xylitol",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": true,
+        "bbb_intact": false,
+        "note": "Hepatic metabolism + colonic fermentation"
+      }
+    },
+    {
+      "id": "N13",
+      "type": "COMPOUND",
+      "label": "Sucrose",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": false,
+        "bbb_intact": false,
+        "note": "Hydrolyzed by brush-border sucrase-isomaltase (SI)"
+      }
+    },
+    {
+      "id": "N14",
+      "type": "COMPOUND",
+      "label": "Glucose",
+      "pk_firewall": {
+        "luminal_gut": true,
+        "systemic_intact": true,
+        "bbb_intact": true,
+        "note": "Physiological SGLT1/2 & GLUT2/1 substrate; positive glycemic reference"
+      }
+    },
+    {
+      "id": "D01_SweetTaste",
+      "type": "PATHWAY",
+      "label": "D01_SweetTaste",
+      "cgr_v2_role": "Permissive"
+    },
+    {
+      "id": "D02_GlucoseTransport",
+      "type": "PATHWAY",
+      "label": "D02_GlucoseTransport",
+      "cgr_v2_role": "Initiator"
+    },
+    {
+      "id": "D03_IncretinSignaling",
+      "type": "PATHWAY",
+      "label": "D03_IncretinSignaling",
+      "cgr_v2_role": "Initiator"
+    },
+    {
+      "id": "D04_BetaCellIdentity",
+      "type": "PATHWAY",
+      "label": "D04_BetaCellIdentity",
+      "cgr_v2_role": "Structural"
+    },
+    {
+      "id": "D05_InsulinProcessing",
+      "type": "PATHWAY",
+      "label": "D05_InsulinProcessing",
+      "cgr_v2_role": "Initiator"
+    },
+    {
+      "id": "D06_RenalOAT",
+      "type": "PATHWAY",
+      "label": "D06_RenalOAT",
+      "cgr_v2_role": "Permissive"
+    },
+    {
+      "id": "D07_EpithelialJunctions",
+      "type": "PATHWAY",
+      "label": "D07_EpithelialJunctions",
+      "cgr_v2_role": "Structural"
+    },
+    {
+      "id": "D08_EpithelialDiff",
+      "type": "PATHWAY",
+      "label": "D08_EpithelialDiff",
+      "cgr_v2_role": "Structural"
+    },
+    {
+      "id": "D09_ERStressUPR",
+      "type": "PATHWAY",
+      "label": "D09_ERStressUPR",
+      "cgr_v2_role": "Amplifier"
+    },
+    {
+      "id": "D10_MitoOXPHOS",
+      "type": "PATHWAY",
+      "label": "D10_MitoOXPHOS",
+      "cgr_v2_role": "Amplifier"
+    },
+    {
+      "id": "D11_MitoTranslation",
+      "type": "PATHWAY",
+      "label": "D11_MitoTranslation",
+      "cgr_v2_role": "Amplifier"
+    },
+    {
+      "id": "D12_NADMetabolism",
+      "type": "PATHWAY",
+      "label": "D12_NADMetabolism",
+      "cgr_v2_role": "Permissive"
+    },
+    {
+      "id": "D13_RedoxHomeostasis",
+      "type": "PATHWAY",
+      "label": "D13_RedoxHomeostasis",
+      "cgr_v2_role": "Amplifier"
+    },
+    {
+      "id": "D14_GlutamateHomeo",
+      "type": "PATHWAY",
+      "label": "D14_GlutamateHomeo",
+      "cgr_v2_role": "Initiator"
+    },
+    {
+      "id": "D15_GlutamateGlutamine",
+      "type": "PATHWAY",
+      "label": "D15_GlutamateGlutamine",
+      "cgr_v2_role": "Permissive"
+    },
+    {
+      "id": "D16_GABAChloride",
+      "type": "PATHWAY",
+      "label": "D16_GABAChloride",
+      "cgr_v2_role": "Structural"
+    },
+    {
+      "id": "D17_SynapticPlasticity",
+      "type": "PATHWAY",
+      "label": "D17_SynapticPlasticity",
+      "cgr_v2_role": "Structural"
+    },
+    {
+      "id": "D18_Neurotrophic",
+      "type": "PATHWAY",
+      "label": "D18_Neurotrophic",
+      "cgr_v2_role": "Permissive"
+    },
+    {
+      "id": "D19_AstrocyteState",
+      "type": "PATHWAY",
+      "label": "D19_AstrocyteState",
+      "cgr_v2_role": "Amplifier"
+    },
+    {
+      "id": "D20_OligoState",
+      "type": "PATHWAY",
+      "label": "D20_OligoState",
+      "cgr_v2_role": "Structural"
+    },
+    {
+      "id": "D21_Circadian",
+      "type": "PATHWAY",
+      "label": "D21_Circadian",
+      "cgr_v2_role": "Permissive"
+    },
+    {
+      "id": "D22_CellularAgeing",
+      "type": "PATHWAY",
+      "label": "D22_CellularAgeing",
+      "cgr_v2_role": "Amplifier"
+    },
+    {
+      "id": "D23_ECM",
+      "type": "PATHWAY",
+      "label": "D23_ECM",
+      "cgr_v2_role": "Structural"
+    },
+    {
+      "id": "D24_CalciumHomeo",
+      "type": "PATHWAY",
+      "label": "D24_CalciumHomeo",
+      "cgr_v2_role": "Amplifier"
+    },
+    {
+      "id": "D25_ImmuneComp",
+      "type": "PATHWAY",
+      "label": "D25_ImmuneComp",
+      "cgr_v2_role": "Amplifier"
+    },
+    {
+      "id": "D26_EnergyMetab",
+      "type": "PATHWAY",
+      "label": "D26_EnergyMetab",
+      "cgr_v2_role": "Amplifier"
+    },
+    {
+      "id": "D27_DNAMaintenance",
+      "type": "PATHWAY",
+      "label": "D27_DNAMaintenance",
+      "cgr_v2_role": "Structural"
+    },
+    {
+      "id": "D28_Autophagy",
+      "type": "PATHWAY",
+      "label": "D28_Autophagy",
+      "cgr_v2_role": "Amplifier"
+    },
+    {
+      "id": "D29_LipidHomeo",
+      "type": "PATHWAY",
+      "label": "D29_LipidHomeo",
+      "cgr_v2_role": "Permissive"
+    },
+    {
+      "id": "D30_GlycineSignaling",
+      "type": "PATHWAY",
+      "label": "D30_GlycineSignaling",
+      "cgr_v2_role": "Initiator"
+    },
+    {
+      "id": "D31_SecretoryGranules",
+      "type": "PATHWAY",
+      "label": "D31_SecretoryGranules",
+      "cgr_v2_role": "Structural"
+    },
+    {
+      "id": "D32_StressRecovery",
+      "type": "PATHWAY",
+      "label": "D32_StressRecovery",
+      "cgr_v2_role": "Amplifier"
+    },
+    {
+      "id": "112DvA",
+      "type": "STUDY",
+      "label": "112DvA",
+      "directness": "X4"
+    },
+    {
+      "id": "112DvB",
+      "type": "STUDY",
+      "label": "112DvB",
+      "directness": "X4"
+    },
+    {
+      "id": "112DvC",
+      "type": "STUDY",
+      "label": "112DvC",
+      "directness": "X4"
+    },
+    {
+      "id": "112DvD",
+      "type": "STUDY",
+      "label": "112DvD",
+      "directness": "X4"
+    },
+    {
+      "id": "112DvE",
+      "type": "STUDY",
+      "label": "112DvE",
+      "directness": "X4"
+    },
+    {
+      "id": "112DvF",
+      "type": "STUDY",
+      "label": "112DvF",
+      "directness": "X4"
+    },
+    {
+      "id": "112DvG",
+      "type": "STUDY",
+      "label": "112DvG",
+      "directness": "X3"
+    },
+    {
+      "id": "112DvH",
+      "type": "STUDY",
+      "label": "112DvH",
+      "directness": "X3"
+    },
+    {
+      "id": "112DvI",
+      "type": "STUDY",
+      "label": "112DvI",
+      "directness": "X3"
+    },
+    {
+      "id": "112DvJ",
+      "type": "STUDY",
+      "label": "112DvJ",
+      "directness": "X3"
+    },
+    {
+      "id": "112DvK",
+      "type": "STUDY",
+      "label": "112DvK",
+      "directness": "X3"
+    },
+    {
+      "id": "112DvL",
+      "type": "STUDY",
+      "label": "112DvL",
+      "directness": "X3"
+    },
+    {
+      "id": "112DvM",
+      "type": "STUDY",
+      "label": "112DvM",
+      "directness": "X3"
+    },
+    {
+      "id": "112DvN",
+      "type": "STUDY",
+      "label": "112DvN",
+      "directness": "X3"
+    },
+    {
+      "id": "112DvO",
+      "type": "STUDY",
+      "label": "112DvO",
+      "directness": "X3"
+    },
+    {
+      "id": "112DvP",
+      "type": "STUDY",
+      "label": "112DvP",
+      "directness": "X3"
+    },
+    {
+      "id": "112DvQ",
+      "type": "STUDY",
+      "label": "112DvQ",
+      "directness": "X1"
+    },
+    {
+      "id": "112DvR",
+      "type": "STUDY",
+      "label": "112DvR",
+      "directness": "X1"
+    },
+    {
+      "id": "112DvS",
+      "type": "STUDY",
+      "label": "112DvS",
+      "directness": "X1"
+    },
+    {
+      "id": "112DvT",
+      "type": "STUDY",
+      "label": "112DvT",
+      "directness": "X1"
+    },
+    {
+      "id": "112DvU",
+      "type": "STUDY",
+      "label": "112DvU",
+      "directness": "X1"
+    },
+    {
+      "id": "112DvV",
+      "type": "STUDY",
+      "label": "112DvV",
+      "directness": "X1"
+    },
+    {
+      "id": "112DvW",
+      "type": "STUDY",
+      "label": "112DvW",
+      "directness": "X1"
+    },
+    {
+      "id": "112DvX",
+      "type": "STUDY",
+      "label": "112DvX",
+      "directness": "X1"
+    },
+    {
+      "id": "112DvY",
+      "type": "STUDY",
+      "label": "112DvY",
+      "directness": "X1"
+    },
+    {
+      "id": "112DvZ",
+      "type": "STUDY",
+      "label": "112DvZ",
+      "directness": "X1"
+    },
+    {
+      "id": "112DvAA",
+      "type": "STUDY",
+      "label": "112DvAA",
+      "directness": "X6"
+    },
+    {
+      "id": "112DvAB",
+      "type": "STUDY",
+      "label": "112DvAB",
+      "directness": "X6"
+    },
+    {
+      "id": "112DvAC",
+      "type": "STUDY",
+      "label": "112DvAC",
+      "directness": "X0"
+    },
+    {
+      "id": "112DvAD",
+      "type": "STUDY",
+      "label": "112DvAD",
+      "directness": "X0"
+    },
+    {
+      "id": "112DvAE",
+      "type": "STUDY",
+      "label": "112DvAE",
+      "directness": "X0"
+    },
+    {
+      "id": "112DvAF",
+      "type": "STUDY",
+      "label": "112DvAF",
+      "directness": "X0"
+    },
+    {
+      "id": "H73",
+      "type": "HYPOTHESIS",
+      "label": "H73",
+      "verdict": "SUPPORTED",
+      "rigor": "A+",
+      "evidence": "E4"
+    },
+    {
+      "id": "H74",
+      "type": "HYPOTHESIS",
+      "label": "H74",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A",
+      "evidence": "E3"
+    },
+    {
+      "id": "H75",
+      "type": "HYPOTHESIS",
+      "label": "H75",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A",
+      "evidence": "E4"
+    },
+    {
+      "id": "H76",
+      "type": "HYPOTHESIS",
+      "label": "H76",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "rigor": "A",
+      "evidence": "E3"
+    },
+    {
+      "id": "H77",
+      "type": "HYPOTHESIS",
+      "label": "H77",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A",
+      "evidence": "E3"
+    },
+    {
+      "id": "H78",
+      "type": "HYPOTHESIS",
+      "label": "H78",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A+",
+      "evidence": "E3"
+    },
+    {
+      "id": "H79",
+      "type": "HYPOTHESIS",
+      "label": "H79",
+      "verdict": "SUPPORTED",
+      "rigor": "A+",
+      "evidence": "E4"
+    },
+    {
+      "id": "H80",
+      "type": "HYPOTHESIS",
+      "label": "H80",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A+",
+      "evidence": "E3"
+    },
+    {
+      "id": "H81",
+      "type": "HYPOTHESIS",
+      "label": "H81",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A",
+      "evidence": "E3"
+    },
+    {
+      "id": "H82",
+      "type": "HYPOTHESIS",
+      "label": "H82",
+      "verdict": "SUPPORTED",
+      "rigor": "A",
+      "evidence": "E3"
+    },
+    {
+      "id": "H83",
+      "type": "HYPOTHESIS",
+      "label": "H83",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A",
+      "evidence": "E3"
+    },
+    {
+      "id": "H84",
+      "type": "HYPOTHESIS",
+      "label": "H84",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A",
+      "evidence": "E2"
+    },
+    {
+      "id": "H85",
+      "type": "HYPOTHESIS",
+      "label": "H85",
+      "verdict": "SUPPORTED",
+      "rigor": "A",
+      "evidence": "E3"
+    },
+    {
+      "id": "H86",
+      "type": "HYPOTHESIS",
+      "label": "H86",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "rigor": "A",
+      "evidence": "E2"
+    },
+    {
+      "id": "H87",
+      "type": "HYPOTHESIS",
+      "label": "H87",
+      "verdict": "UNRESOLVED",
+      "rigor": "C",
+      "evidence": "E0"
+    },
+    {
+      "id": "H88",
+      "type": "HYPOTHESIS",
+      "label": "H88",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "B",
+      "evidence": "E2"
+    },
+    {
+      "id": "H89",
+      "type": "HYPOTHESIS",
+      "label": "H89",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "rigor": "A+",
+      "evidence": "E3"
+    },
+    {
+      "id": "H90",
+      "type": "HYPOTHESIS",
+      "label": "H90",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A",
+      "evidence": "E3"
+    },
+    {
+      "id": "H91",
+      "type": "HYPOTHESIS",
+      "label": "H91",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A",
+      "evidence": "E3"
+    },
+    {
+      "id": "H92",
+      "type": "HYPOTHESIS",
+      "label": "H92",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A",
+      "evidence": "E3"
+    },
+    {
+      "id": "H93",
+      "type": "HYPOTHESIS",
+      "label": "H93",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A+",
+      "evidence": "E3"
+    },
+    {
+      "id": "H94",
+      "type": "HYPOTHESIS",
+      "label": "H94",
+      "verdict": "SUPPORTED",
+      "rigor": "A+",
+      "evidence": "E4"
+    },
+    {
+      "id": "H95",
+      "type": "HYPOTHESIS",
+      "label": "H95",
+      "verdict": "SUPPORTED",
+      "rigor": "A+",
+      "evidence": "E4"
+    },
+    {
+      "id": "H96",
+      "type": "HYPOTHESIS",
+      "label": "H96",
+      "verdict": "SUPPORTED",
+      "rigor": "A",
+      "evidence": "E3"
+    },
+    {
+      "id": "H97",
+      "type": "HYPOTHESIS",
+      "label": "H97",
+      "verdict": "SUPPORTED",
+      "rigor": "A",
+      "evidence": "E4"
+    },
+    {
+      "id": "H98",
+      "type": "HYPOTHESIS",
+      "label": "H98",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "A",
+      "evidence": "E3"
+    },
+    {
+      "id": "H99",
+      "type": "HYPOTHESIS",
+      "label": "H99",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "B",
+      "evidence": "E2"
+    },
+    {
+      "id": "H100",
+      "type": "HYPOTHESIS",
+      "label": "H100",
+      "verdict": "SUPPORTED_WITH_LIMITS",
+      "rigor": "B",
+      "evidence": "E2"
+    },
+    {
+      "id": "H101",
+      "type": "HYPOTHESIS",
+      "label": "H101",
+      "verdict": "SUPPORTED",
+      "rigor": "M",
+      "evidence": "NA"
+    },
+    {
+      "id": "H102",
+      "type": "HYPOTHESIS",
+      "label": "H102",
+      "verdict": "SUPPORTED",
+      "rigor": "M",
+      "evidence": "NA"
+    },
+    {
+      "id": "H103",
+      "type": "HYPOTHESIS",
+      "label": "H103",
+      "verdict": "SUPPORTED",
+      "rigor": "M",
+      "evidence": "NA"
+    },
+    {
+      "id": "H104",
+      "type": "HYPOTHESIS",
+      "label": "H104",
+      "verdict": "SUPPORTED",
+      "rigor": "M",
+      "evidence": "NA"
+    }
+  ],
+  "edges": [
+    {
+      "source": "N01",
+      "target": "112DvA",
+      "type": "DIRECTLY_MEASURED_IN",
+      "dataset": "GSE285905"
+    },
+    {
+      "source": "N02",
+      "target": "112DvG",
+      "type": "DIRECTLY_MEASURED_IN",
+      "dataset": "GSE212589"
+    },
+    {
+      "source": "N01",
+      "target": "112DvJ",
+      "type": "ORTHOLOG_COMPARED_IN",
+      "dataset": "GSE210561"
+    },
+    {
+      "source": "N03",
+      "target": "112DvK",
+      "type": "DIRECTLY_MEASURED_IN",
+      "dataset": "GSE260936"
+    },
+    {
+      "source": "N08",
+      "target": "112DvAE",
+      "type": "NOT_MEASURED_IN",
+      "dataset": "PubChem_BioAssay"
+    },
+    {
+      "source": "112DvQ",
+      "target": "112CvX",
+      "type": "QUALIFIES",
+      "note": "Live GSE50244 n=77 CR2 nuclear OXPHOS p=0.734602"
+    },
+    {
+      "source": "112DvV",
+      "target": "112DvW",
+      "type": "COLOCALIZED_WITH",
+      "dataset": "MAGIC_2026_x_GTEx_v8"
+    },
+    {
+      "source": "112DvV",
+      "target": "112DvY",
+      "type": "REPLICATES",
+      "dataset": "MAGIC_2026_Soenksen"
+    },
+    {
+      "source": "112DvA",
+      "target": "H73",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvB",
+      "target": "H74",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvC",
+      "target": "H75",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvD",
+      "target": "H76",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvE",
+      "target": "H77",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvF",
+      "target": "H78",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvG",
+      "target": "H79",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvH",
+      "target": "H80",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvI",
+      "target": "H81",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvJ",
+      "target": "H82",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvK",
+      "target": "H83",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvL",
+      "target": "H84",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvM",
+      "target": "H85",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvN",
+      "target": "H86",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvO",
+      "target": "H87",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvP",
+      "target": "H88",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvQ",
+      "target": "H89",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvR",
+      "target": "H90",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvS",
+      "target": "H91",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvT",
+      "target": "H92",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvU",
+      "target": "H93",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvV",
+      "target": "H94",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvW",
+      "target": "H95",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvX",
+      "target": "H96",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvY",
+      "target": "H97",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvZ",
+      "target": "H98",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvAA",
+      "target": "H99",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvAB",
+      "target": "H100",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvAC",
+      "target": "H101",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvAD",
+      "target": "H102",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvAE",
+      "target": "H103",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "source": "112DvAF",
+      "target": "H104",
+      "type": "ASSOCIATED_WITH"
+    }
+  ]
+}

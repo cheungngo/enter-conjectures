@@ -1,0 +1,53 @@
+{
+  "study_id": "084EvF",
+  "suite_id": "084E",
+  "suite_version": "1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "random_seed": 8405,
+  "timestamp_utc": "2026-12-23T09:08:34.470704+00:00",
+  "title": "Same-Tissue Ageing-Cancer Molecular Polarity Inversion (Unadjusted & Proliferation-Adjusted)",
+  "track": "Track II",
+  "hypotheses_tested": [
+    "H02",
+    "H03"
+  ],
+  "datasets_used": [
+    "D03_GSE37485",
+    "D06_GSE9574",
+    "D07_GSE72644",
+    "D22_GSE113957",
+    "D31_METABRIC"
+  ],
+  "status": "COMPLETED",
+  "verdict": "POLARITY_INVERSION_TESTED_SAME_TISSUE",
+  "execution_grade": "A+",
+  "biological_grade": "A",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "bot_miss_witnesses": [],
+  "tables_written": [
+    "084EvF_polarity_inversion.csv"
+  ],
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_twas": "3.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0"
+  },
+  "results": {
+    "spearman_r_same_tissue_age_vs_basal_unadj": null,
+    "p_same_tissue_unadj": null,
+    "spearman_r_same_tissue_age_vs_basal_prolif_adj": null,
+    "p_same_tissue_prolif_adj": null,
+    "spearman_r_fibroblast_age_vs_basal": -0.4643,
+    "p_fibroblast_vs_basal": 0.0222598535139937,
+    "n_modules_prolif_adj_fdr05": 13,
+    "H02_verdict": "NOT_REPLICATED_SAME_TISSUE",
+    "H03_verdict": "ATTENUATED_OR_NOT_REPLICATED"
+  }
+}

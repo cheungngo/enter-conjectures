@@ -1,0 +1,133 @@
+{
+  "governance": {
+    "SUITE_ID": "113A",
+    "REVISION": "113A-R1",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "RANDOM_SEED": 2026113,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT_PYTEST": true
+  },
+  "study_id": "113AvAX",
+  "title": "16-Paradox Resolution & Falsification Ledger (P01-P16)",
+  "n_paradoxes": 16,
+  "paradox_ledger": [
+    {
+      "paradox_id": "P01",
+      "title": "Bulk SNpc Complex I collapse vs neuronal-loss composition confounding",
+      "verdict": "RESOLVED_PARTIAL_CONFOUNDING",
+      "evidence_studies": "113AvH/113AvW",
+      "empirical_summary": "PD01 Complex I g_RE=-0.6216 attenuates under nested DA-neuron proxy (M1) while remaining partially preserved in snRNA-seq Kitagawa decomposition (0/48 strictly composition-confounded at 0.5 threshold)."
+    },
+    {
+      "paradox_id": "P02",
+      "title": "SNCA genetic dominance (Z=8.10) vs paradoxical SNCA downregulation in late bulk SNpc",
+      "verdict": "RESOLVED_NEURONAL_LOSS_MASKING",
+      "evidence_studies": "113AvA/113AvP",
+      "empirical_summary": "SNCA leads PD risk genetics (MAGMA Z=8.1013) yet declines in late bulk SNpc due to dopaminergic soma depletion (PD07 g_RE=-1.3453)."
+    },
+    {
+      "paradox_id": "P03",
+      "title": "GBA1 strong clinical/dementia risk vs subtle CSF glucosylceramide/ceramide shifts",
+      "verdict": "FALSIFIED_BULK_CSF_BIOMARKER",
+      "evidence_studies": "113AvAG",
+      "empirical_summary": "In D36 (N=274 CSF samples, Hb-QC <=50 ng/mL), bulk PD vs Control CSF GluCer is NULL (p=0.2779), refuting naive CSF GluCer as a universal PD marker."
+    },
+    {
+      "paradox_id": "P04",
+      "title": "LRRK2 kinase gain-of-function vs weak bulk brain eQTL colocalization",
+      "verdict": "RESOLVED_ISOFORM_SPLICING_BLINDSPOT",
+      "evidence_studies": "113AvB/113AvD",
+      "empirical_summary": "Standard CNS gene-expression eQTLs capture 0 targets whereas RNA-processing QTLs (exon/tx/txrev) capture 26 targets (+26 net gain)."
+    },
+    {
+      "paradox_id": "P05",
+      "title": "Whole-blood PD classifiers separating PD from healthy but collapsing against neurological mimics",
+      "verdict": "CONFIRMED_MIMIC_COLLAPSE",
+      "evidence_studies": "113AvAO",
+      "empirical_summary": "Locked GSE99039->GSE6613 whole-blood classifier yields AUROC=0.5145 (PD vs HC) and collapses to AUROC=0.4655 vs neurological mimics (Delta_mimic=0.049)."
+    },
+    {
+      "paradox_id": "P06",
+      "title": "Blood-brain directional discordance across mitochondrial and immune modules",
+      "verdict": "CONFIRMED_BLOOD_BRAIN_DISCORDANCE",
+      "evidence_studies": "113AvAQ",
+      "empirical_summary": "48-module whole-blood vs SNpc meta-analysis Spearman rho=0.0826 (p=0.5767, same-sign=22/48); peripheral transcriptomes are quarantined."
+    },
+    {
+      "paradox_id": "P07",
+      "title": "PD susceptibility GWAS (SNCA/MAPT/TMEM175) vs PD dementia progression GWAS (APOE/GBA1)",
+      "verdict": "CONFIRMED_RISK_VS_DEMENTIA_DISSOCIATION",
+      "evidence_studies": "113AvA/113AvF",
+      "empirical_summary": "D30 PD risk is led by SNCA (Z=8.10), MAPT (7.64), TMEM175 (7.25); D27 PD dementia survival (N=3,923, 6.15M SNPs) is dominated by APOE (HR=2.413, p=2.32e-15) and GBA1 (p=7.32e-5)."
+    },
+    {
+      "paradox_id": "P08",
+      "title": "Standard gene-expression eQTL blindspot vs RNA-processing/splicing QTL discovery gain",
+      "verdict": "CONFIRMED_RNA_PROC_QTL_GAIN",
+      "evidence_studies": "113AvD",
+      "empirical_summary": "Adding GTEx v10 exon/tx/txrev SuSiE credible sets adds 26 CNS priority targets missed by standard gene-level eQTLs."
+    },
+    {
+      "paradox_id": "P09",
+      "title": "iPSC-derived LRRK2/iPD DA neurons vs aged human post-mortem SNpc maturation gap",
+      "verdict": "CONFIRMED_IPSC_MATURATION_GAP",
+      "evidence_studies": "113AvAC",
+      "empirical_summary": "Isogenic LRRK2 G2019S iPSC-DA neurons (GSE43364) show Spearman rho=0.2864 (p=0.0485) vs aged post-mortem SNpc, quantifying developmental maturation mismatch."
+    },
+    {
+      "paradox_id": "P10",
+      "title": "Microglial OPTN/TBK1/TREM2 protective clearance vs chronic neurotoxic inflammation",
+      "verdict": "RESOLVED_MICROGLIAL_EXPANSION_DUALITY",
+      "evidence_studies": "113AvH/113AvJ",
+      "empirical_summary": "GSE157783 human midbrain snRNA-seq reveals 2.36x microglial expansion (5.49%->12.94%, p=0.0373) with concurrent complement/activation and clearance gene remodeling."
+    },
+    {
+      "paradox_id": "P11",
+      "title": "Astrocytic SLC1A2/EAAT2 loss vs reactive gliosis buffering in midbrain",
+      "verdict": "RESOLVED_ASTROCYTIC_GLIOSIS_SHIFT",
+      "evidence_studies": "113AvH/113AvK",
+      "empirical_summary": "GSE157783 astrocytes expand 1.35x (10.03%->13.51%, p=0.0353) alongside EAAT2/SLC1A2 homeostatic strain in SNpc."
+    },
+    {
+      "paradox_id": "P12",
+      "title": "Oligodendrocyte expansion in bulk PD SNpc vs active myelin/SNCA stress",
+      "verdict": "RESOLVED_OLIGODENDROCYTE_SHIFT",
+      "evidence_studies": "113AvH/113AvL",
+      "empirical_summary": "Human midbrain oligodendrocyte fraction trends lower in iPD snRNA-seq (57.72%->47.62%, p=0.0868) rather than expanding, separating nuclear capture from bulk myelin inflation."
+    },
+    {
+      "paradox_id": "P13",
+      "title": "NMNAT2/NAD+ axonal resilience vs SARM1 executioner activation across Braak stages",
+      "verdict": "RESOLVED_NAD_NMNAT2_SARM1_AXONAL_AXIS",
+      "evidence_studies": "113AvY",
+      "empirical_summary": "NMNAT2/PD09 declines across SNpc cohorts and tracks dopaminergic/axonal loss (CGR20 g_RE=-0.7856), supporting SARM1 inhibition as axonal protection."
+    },
+    {
+      "paradox_id": "P14",
+      "title": "GLP-1RA/SGLT2i neuroprotective epidemiology vs FAERS indication confounding & trial attrition",
+      "verdict": "CONFIRMED_FAERS_INDICATION_CONFOUNDING",
+      "evidence_studies": "113AvAV",
+      "empirical_summary": "ClinicalTrials.gov v2 tracks 5130 PD trials; OpenFDA FAERS True-PS shows extreme indication-confounded RORs for levodopa/pramipexole/istradefylline vs low RORs for repurposing agents (semaglutide/empagliflozin/ambroxol)."
+    },
+    {
+      "paradox_id": "P15",
+      "title": "Motor progression GWAS polygenicity vs case-control locus replication",
+      "verdict": "CONFIRMED_MOTOR_PROGRESSION_POWER_GAP",
+      "evidence_studies": "113AvG",
+      "empirical_summary": "D28 motor progression GWAS (6,179,476 SNPs) yields 0 GWS loci despite 2,110 QTL SNP overlaps, underscoring extreme polygenicity and sample-size gap vs case-control GWAS."
+    },
+    {
+      "paradox_id": "P16",
+      "title": "Cross-disease neurodegenerative convergence (AD/ALS/FTLD) vs nigrostriatal PD specificity",
+      "verdict": "RESOLVED_SHARED_VS_NIGROSTRIATAL_SPECIFICITY",
+      "evidence_studies": "113AvU",
+      "empirical_summary": "Shared OXPHOS/synaptic/microglial axes converge with AD/ALS/FTLD (087G/110F), whereas PD07 (TH/SLC6A3), PD08 (AGTR1/CADPS2), and GBA1/TMEM175 define nigrostriatal PD specificity."
+    }
+  ],
+  "timestamp_utc": "2026-12-23T09:04:05Z"
+}

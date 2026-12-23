@@ -1,0 +1,30 @@
+{
+  "study_id": "011DvAC",
+  "title": "Composition-Adjusted Continuous Dimensions vs Discrete Subtypes",
+  "track": "Track 7",
+  "suite": "011D_v1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "datasets_used": [
+    "DS15_GSE64018",
+    "DS16_GSE102741"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_core"
+  ],
+  "key_metrics": {
+    "n_modules_common": 48,
+    "gse102741_pc1_var": 0.5135166724733309,
+    "gse102741_pc1_to_4_cumvar": 0.8154577997985643,
+    "cross_cohort_gse64018_pc4_r2": 0.6162558762898522,
+    "gmm_best_k_by_bic": 4,
+    "gmm_max_silhouette": 0.31033802300212143,
+    "supports_continuous_over_discrete": 0
+  },
+  "output_files": [
+    "011DvAC/011DvAC_continuous_vs_discrete_gmm.csv"
+  ],
+  "typed_sentinels": []
+}

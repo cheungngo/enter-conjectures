@@ -1,0 +1,139 @@
+{
+  "governance": {
+    "SUITE_ID": "113A",
+    "REVISION": "113A-R1",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "RANDOM_SEED": 2026113,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT_PYTEST": true
+  },
+  "study_id": "113AvY",
+  "title": "NAD+-NMNAT2-SARM1 Axonal Degeneration Axis Under Nested M0-M4 Regression Models",
+  "pd09_meta": {
+    "module": "PD09",
+    "k": 3,
+    "g_re": -0.391,
+    "se_re": 0.2483,
+    "z_re": -1.5743,
+    "p_re": 0.11541017893889195,
+    "I2": 0.0,
+    "tau2": 0.0,
+    "per_cohort": {
+      "GSE7621": {
+        "g": -0.129,
+        "p": 0.726857423847376
+      },
+      "GSE20292": {
+        "g": -0.537,
+        "p": 0.08024714975411067
+      },
+      "GSE49036_B56": {
+        "g": -0.531,
+        "p": 0.2843997571189163
+      }
+    },
+    "q_bh": 0.2841014650098773
+  },
+  "nmnat2_meta": {
+    "gene": "NMNAT2",
+    "domain": "Axonal_NAD_Resilience",
+    "k": 3,
+    "g_re": -0.7987,
+    "se_re": 0.2561,
+    "z_re": -3.1187,
+    "p_re": 0.0018166982754385897,
+    "I2": 0.0,
+    "tau2": 0.0,
+    "per_cohort": {
+      "GSE7621": {
+        "g": -0.742,
+        "p": 0.06579498401204116
+      },
+      "GSE20292": {
+        "g": -0.57,
+        "p": 0.06473533342392698
+      },
+      "GSE49036_B56": {
+        "g": -1.355,
+        "p": 0.013243319447582193
+      }
+    },
+    "q_bh": 0.014533586203508716
+  },
+  "sarm1_meta": {
+    "gene": "SARM1",
+    "domain": "Axonal_Degeneration",
+    "k": 3,
+    "g_re": -0.7585,
+    "se_re": 0.32,
+    "z_re": -2.3699,
+    "p_re": 0.017794018931716327,
+    "I2": 33.6,
+    "tau2": 0.104,
+    "per_cohort": {
+      "GSE7621": {
+        "g": -0.469,
+        "p": 0.1924549918704462
+      },
+      "GSE20292": {
+        "g": -0.521,
+        "p": 0.08901874091724747
+      },
+      "GSE49036_B56": {
+        "g": -1.61,
+        "p": 0.004366337971824894
+      }
+    },
+    "q_bh": 0.055830774926130596
+  },
+  "nested_GSE7621_NMNAT2": {
+    "M0_unadjusted": {
+      "beta_pd": -1.1598,
+      "p_pd": 0.07852812225246278,
+      "r2": 0.1285
+    },
+    "M1_plus_DA_proxy": {
+      "beta_pd": 0.1251,
+      "p_pd": 0.870331986320492,
+      "r2": 0.3273
+    },
+    "M2_plus_DA_glia": {
+      "beta_pd": 0.5503,
+      "p_pd": 0.44970463929330595,
+      "r2": 0.4661
+    },
+    "M3_plus_DA_glia_OXPHOS": {
+      "beta_pd": 0.308,
+      "p_pd": 0.5548486981584744,
+      "r2": 0.7407
+    }
+  },
+  "nested_GSE20292_NMNAT2": {
+    "M0_unadjusted": {
+      "beta_pd": -1.3524,
+      "p_pd": 0.13688069517984286,
+      "r2": 0.0801
+    },
+    "M1_plus_DA_proxy": {
+      "beta_pd": 0.0379,
+      "p_pd": 0.5820540617625884,
+      "r2": 0.9952
+    },
+    "M2_plus_DA_glia": {
+      "beta_pd": 0.0135,
+      "p_pd": 0.8234216289426262,
+      "r2": 0.9965
+    },
+    "M3_plus_DA_glia_OXPHOS": {
+      "beta_pd": -0.0291,
+      "p_pd": 0.43731570264995323,
+      "r2": 0.9988
+    }
+  },
+  "timestamp_utc": "2026-12-23T08:58:38Z"
+}

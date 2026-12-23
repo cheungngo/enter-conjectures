@@ -1,0 +1,42 @@
+{
+  "governance": {
+    "SUITE_ID": "113A",
+    "REVISION": "113A-R1",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "RANDOM_SEED": 2026113,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT_PYTEST": true
+  },
+  "study_id": "113AvAO",
+  "title": "Locked External PD vs Healthy & PD vs Neurological-Mimics Blood Classifier (Delta_mimic)",
+  "train_cohort": "GSE99039 (PD=205, Healthy=233, features=48 frozen modules)",
+  "external_test_gse6613_pd_vs_healthy": {
+    "n_pos": 50,
+    "n_neg": 22,
+    "auroc": 0.5145,
+    "auprc": 0.7213,
+    "brier": 0.3041
+  },
+  "external_test_gse6613_pd_vs_neuro_mimics": {
+    "n_pos": 50,
+    "n_neg": 33,
+    "auroc": 0.4655,
+    "auprc": 0.5504,
+    "brier": 0.3262
+  },
+  "internal_gse99039_pd_vs_neuro_ctrl": {
+    "n_pos": 205,
+    "n_neg": 120,
+    "auroc": 0.6136,
+    "auprc": 0.6909,
+    "brier": 0.2416
+  },
+  "delta_mimic_auroc": 0.049,
+  "paradox_p05_verdict": "CONFIRMED_WEAK_EXTERNAL_TRANSFER_AND_MIMIC_FAILURE",
+  "timestamp_utc": "2026-12-23T09:02:12Z"
+}

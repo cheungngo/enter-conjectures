@@ -1,0 +1,38 @@
+{
+  "study_id": "011DvAA",
+  "title": "Human SHANK3 Cortical Organoid (GSE118697) vs Human Cortex Concordance",
+  "track": "Track 6",
+  "suite": "011D_v1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "datasets_used": [
+    "DS35_GSE118697_SHANK3_1m_Organoids",
+    "DS01_Velmeshev",
+    "DS07_BrainSpan"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_core.adjust_pvalues"
+  ],
+  "key_metrics": {
+    "n_organoid_cells": 9577,
+    "n_organoid_samples": 4,
+    "n_mutant_samples": 2,
+    "n_ctrl_samples": 2,
+    "n_genes_matched": 1027,
+    "n_modules_scored": 48,
+    "n_fdr05": 0,
+    "n_nom05": 1,
+    "concordance_vs_velmeshev_rho": 0.4165219279201042,
+    "concordance_vs_velmeshev_p": 0.0032317504389326505,
+    "concordance_vs_brainspan_rho": null,
+    "concordance_vs_brainspan_p": null
+  },
+  "output_files": [
+    "011DvAA/011DvAA_shank3_organoid_48modules.csv"
+  ],
+  "typed_sentinels": [
+    "bot_MISS[CHOOSE_11GB_RDS_STAGE2_EXCEEDS_VM_TMP]"
+  ]
+}

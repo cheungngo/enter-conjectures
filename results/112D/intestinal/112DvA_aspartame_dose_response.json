@@ -1,0 +1,277 @@
+{
+  "study_id": "112DvA",
+  "programme": "112D-R2",
+  "hypothesis": "H73",
+  "timestamp": "2026-12-23T07:49:33Z",
+  "accession": "GSE285905",
+  "source_counts_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE285nnn/GSE285905/suppl/GSE285905_raw_counts.tsv.gz",
+  "series_title": "Cellular stress, inflammation and barrier damage in gut epithelial cells caused by aspartame",
+  "enter_genomics_methods": [
+    "enter_core.adjust_pvalues(BH)",
+    "enter_cell.compute_gene_universe_certificate"
+  ],
+  "gene_universe_certificate": {
+    "panel_name": "NNS_CGR_240_GSE285905",
+    "weighted_coverage": 0.8208,
+    "n_target_genes": 240,
+    "n_present_retained": 197,
+    "passed": true
+  },
+  "n_samples_total": 9,
+  "sample_groups": {
+    "control": [
+      "Control_1_S87.bam",
+      "Control_2_S132.bam",
+      "Control_3_S99.bam"
+    ],
+    "aspartame_2.5mg_mL": [
+      "Asp_medium_1_S131.bam",
+      "Asp_medium_2_S98.bam",
+      "Asp_medium_3_S111.bam"
+    ],
+    "aspartame_10mg_mL": [
+      "Asp_high_1_S123.bam",
+      "Asp_high_2_S116.bam",
+      "Asp_high_3_S94.bam"
+    ]
+  },
+  "n_genes_expressed": 23499,
+  "low_vs_ctrl_nom_p_lt_0_05": 2349,
+  "low_vs_ctrl_fdr_lt_0_05": 0,
+  "high_vs_ctrl_nom_p_lt_0_05": 8208,
+  "high_vs_ctrl_fdr_lt_0_05": 3707,
+  "dose_trend_nom_p_lt_0_05": 10797,
+  "dose_trend_fdr_lt_0_05": 8882,
+  "spearman_rho_low_vs_high_lfc": 0.4872,
+  "spearman_p_low_vs_high_lfc": 0.0,
+  "n_monotonic_nom_genes": 6261,
+  "n_cgr_modules_evaluated": 32,
+  "all_32_modules_summary": {
+    "D01_SweetTaste": {
+      "role": "Permissive",
+      "n_detected": 3,
+      "z_high": -0.5628,
+      "perm_p": 0.4,
+      "driver_dom": 1.3157
+    },
+    "D02_GlucoseTransport": {
+      "role": "Initiator",
+      "n_detected": 7,
+      "z_high": -0.9308,
+      "perm_p": 0.1,
+      "driver_dom": 0.3507
+    },
+    "D03_IncretinSignaling": {
+      "role": "Initiator",
+      "n_detected": 5,
+      "z_high": -0.2101,
+      "perm_p": 0.5,
+      "driver_dom": 2.2144
+    },
+    "D04_BetaCellIdentity": {
+      "role": "Structural",
+      "n_detected": 4,
+      "z_high": 0.7328,
+      "perm_p": 0.1,
+      "driver_dom": 0.6148
+    },
+    "D05_InsulinProcessing": {
+      "role": "Initiator",
+      "n_detected": 4,
+      "z_high": 0.4026,
+      "perm_p": 0.4,
+      "driver_dom": 1.4034
+    },
+    "D06_RenalOAT": {
+      "role": "Permissive",
+      "n_detected": 6,
+      "z_high": -0.9768,
+      "perm_p": 0.1,
+      "driver_dom": 0.1353
+    },
+    "D07_EpithelialJunctions": {
+      "role": "Structural",
+      "n_detected": 8,
+      "z_high": -0.1509,
+      "perm_p": 0.9,
+      "driver_dom": 2.2728
+    },
+    "D08_EpithelialDiff": {
+      "role": "Structural",
+      "n_detected": 7,
+      "z_high": -1.0884,
+      "perm_p": 0.1,
+      "driver_dom": 0.4299
+    },
+    "D09_ERStressUPR": {
+      "role": "Amplifier",
+      "n_detected": 8,
+      "z_high": 0.7483,
+      "perm_p": 0.1,
+      "driver_dom": 0.5075
+    },
+    "D10_MitoOXPHOS": {
+      "role": "Amplifier",
+      "n_detected": 8,
+      "z_high": -0.3576,
+      "perm_p": 0.3,
+      "driver_dom": 0.9123
+    },
+    "D11_MitoTranslation": {
+      "role": "Amplifier",
+      "n_detected": 7,
+      "z_high": -1.52,
+      "perm_p": 0.1,
+      "driver_dom": 0.2793
+    },
+    "D12_NADMetabolism": {
+      "role": "Permissive",
+      "n_detected": 7,
+      "z_high": -1.148,
+      "perm_p": 0.1,
+      "driver_dom": 0.2788
+    },
+    "D13_RedoxHomeostasis": {
+      "role": "Amplifier",
+      "n_detected": 7,
+      "z_high": 0.7114,
+      "perm_p": 0.1,
+      "driver_dom": 0.5525
+    },
+    "D14_GlutamateHomeo": {
+      "role": "Initiator",
+      "n_detected": 5,
+      "z_high": -0.3069,
+      "perm_p": 0.1,
+      "driver_dom": 1.785
+    },
+    "D15_GlutamateGlutamine": {
+      "role": "Permissive",
+      "n_detected": 6,
+      "z_high": -1.0734,
+      "perm_p": 0.1,
+      "driver_dom": 0.2022
+    },
+    "D16_GABAChloride": {
+      "role": "Structural",
+      "n_detected": 2,
+      "z_high": -0.146,
+      "perm_p": 1.0,
+      "driver_dom": 13.0064
+    },
+    "D17_SynapticPlasticity": {
+      "role": "Structural",
+      "n_detected": 6,
+      "z_high": -1.1941,
+      "perm_p": 0.1,
+      "driver_dom": 0.208
+    },
+    "D18_Neurotrophic": {
+      "role": "Permissive",
+      "n_detected": 7,
+      "z_high": -0.8187,
+      "perm_p": 0.1,
+      "driver_dom": 0.5205
+    },
+    "D19_AstrocyteState": {
+      "role": "Amplifier",
+      "n_detected": 6,
+      "z_high": -0.7504,
+      "perm_p": 0.1,
+      "driver_dom": 0.4621
+    },
+    "D20_OligoState": {
+      "role": "Structural",
+      "n_detected": 4,
+      "z_high": -0.8982,
+      "perm_p": 0.2,
+      "driver_dom": 0.4747
+    },
+    "D21_Circadian": {
+      "role": "Permissive",
+      "n_detected": 7,
+      "z_high": -0.3198,
+      "perm_p": 0.1,
+      "driver_dom": 1.3258
+    },
+    "D22_CellularAgeing": {
+      "role": "Amplifier",
+      "n_detected": 7,
+      "z_high": -0.6846,
+      "perm_p": 0.1,
+      "driver_dom": 0.6581
+    },
+    "D23_ECM": {
+      "role": "Structural",
+      "n_detected": 6,
+      "z_high": -0.4986,
+      "perm_p": 0.3,
+      "driver_dom": 0.5496
+    },
+    "D24_CalciumHomeo": {
+      "role": "Amplifier",
+      "n_detected": 7,
+      "z_high": -0.9311,
+      "perm_p": 0.1,
+      "driver_dom": 0.2262
+    },
+    "D25_ImmuneComp": {
+      "role": "Amplifier",
+      "n_detected": 3,
+      "z_high": -0.654,
+      "perm_p": 0.3,
+      "driver_dom": 1.0437
+    },
+    "D26_EnergyMetab": {
+      "role": "Amplifier",
+      "n_detected": 7,
+      "z_high": -1.5494,
+      "perm_p": 0.1,
+      "driver_dom": 0.3113
+    },
+    "D27_DNAMaintenance": {
+      "role": "Structural",
+      "n_detected": 8,
+      "z_high": -1.8972,
+      "perm_p": 0.1,
+      "driver_dom": 0.0617
+    },
+    "D28_Autophagy": {
+      "role": "Amplifier",
+      "n_detected": 7,
+      "z_high": 0.0535,
+      "perm_p": 0.9,
+      "driver_dom": 6.3852
+    },
+    "D29_LipidHomeo": {
+      "role": "Permissive",
+      "n_detected": 7,
+      "z_high": -0.8906,
+      "perm_p": 0.1,
+      "driver_dom": 0.5611
+    },
+    "D30_GlycineSignaling": {
+      "role": "Initiator",
+      "n_detected": 3,
+      "z_high": -0.0328,
+      "perm_p": 1.0,
+      "driver_dom": 27.4764
+    },
+    "D31_SecretoryGranules": {
+      "role": "Structural",
+      "n_detected": 6,
+      "z_high": -0.3294,
+      "perm_p": 0.3,
+      "driver_dom": 0.9606
+    },
+    "D32_StressRecovery": {
+      "role": "Amplifier",
+      "n_detected": 8,
+      "z_high": 1.3251,
+      "perm_p": 0.1,
+      "driver_dom": 0.308
+    }
+  },
+  "firewall": "In-vitro human intestinal gut-on-chip (2.5 & 10 mg/mL, 24h); cannot convert directly to daily human dietary intake.",
+  "verdict_H73": "SUPPORTED"
+}

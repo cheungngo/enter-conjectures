@@ -1,0 +1,135 @@
+{
+  "governance": {
+    "SUITE_ID": "113A",
+    "REVISION": "113A-R1",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "RANDOM_SEED": 2026113,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT_PYTEST": true
+  },
+  "study_id": "113AvW",
+  "title": "Complex I (NDUFS2/PD01) Collapse Under Nested Cell-Composition & Mitochondrial Adjustment",
+  "pd01_meta": {
+    "module": "PD01",
+    "k": 3,
+    "g_re": -0.6216,
+    "se_re": 0.2513,
+    "z_re": -2.4738,
+    "p_re": 0.013370032637915466,
+    "I2": 0.0,
+    "tau2": 0.0,
+    "per_cohort": {
+      "GSE7621": {
+        "g": -0.582,
+        "p": 0.16980531945060728
+      },
+      "GSE20292": {
+        "g": -0.555,
+        "p": 0.07142620559466716
+      },
+      "GSE49036_B56": {
+        "g": -0.8,
+        "p": 0.11304214164153531
+      }
+    },
+    "q_bh": 0.09935987430513238
+  },
+  "ndufs2_meta": {
+    "gene": "NDUFS2",
+    "domain": "Complex_I_Core",
+    "k": 3,
+    "g_re": -0.2571,
+    "se_re": 0.248,
+    "z_re": -1.0366,
+    "p_re": 0.2999093810781468,
+    "I2": 0.0,
+    "tau2": 0.0,
+    "per_cohort": {
+      "GSE7621": {
+        "g": 0.176,
+        "p": 0.6774509634207369
+      },
+      "GSE20292": {
+        "g": -0.547,
+        "p": 0.0751836024084229
+      },
+      "GSE49036_B56": {
+        "g": -0.402,
+        "p": 0.40992236800897575
+      }
+    },
+    "q_bh": 0.3998791747708624
+  },
+  "nested_GSE7621_PD01": {
+    "M0_unadjusted": {
+      "beta_pd": -0.494,
+      "p_pd": 0.16231603208514508,
+      "r2": 0.0831
+    },
+    "M1_plus_DA_proxy": {
+      "beta_pd": -0.024,
+      "p_pd": 0.9574242913683573,
+      "r2": 0.178
+    },
+    "M2_plus_DA_glia": {
+      "beta_pd": 0.2084,
+      "p_pd": 0.6290741750882196,
+      "r2": 0.3258
+    },
+    "M3_plus_DA_glia_OXPHOS": {
+      "beta_pd": 0.0188,
+      "p_pd": 0.8985047228944752,
+      "r2": 0.9255
+    }
+  },
+  "nested_GSE20292_PD01": {
+    "M0_unadjusted": {
+      "beta_pd": -0.5686,
+      "p_pd": 0.14714212855372907,
+      "r2": 0.0762
+    },
+    "M1_plus_DA_proxy": {
+      "beta_pd": 0.0311,
+      "p_pd": 0.3786556382524635,
+      "r2": 0.9932
+    },
+    "M2_plus_DA_glia": {
+      "beta_pd": 0.0096,
+      "p_pd": 0.5480425930019419,
+      "r2": 0.9987
+    },
+    "M3_plus_DA_glia_OXPHOS": {
+      "beta_pd": -0.0037,
+      "p_pd": 0.4970164685885814,
+      "r2": 0.9999
+    }
+  },
+  "nested_GSE49036_PD01": {
+    "M0_unadjusted": {
+      "beta_pd": -0.5125,
+      "p_pd": 0.17575514001718642,
+      "r2": 0.0693
+    },
+    "M1_plus_DA_proxy": {
+      "beta_pd": 0.0456,
+      "p_pd": 0.8813697358117966,
+      "r2": 0.4943
+    },
+    "M2_plus_DA_glia": {
+      "beta_pd": -0.0344,
+      "p_pd": 0.9177822358381622,
+      "r2": 0.5031
+    },
+    "M3_plus_DA_glia_OXPHOS": {
+      "beta_pd": -0.1018,
+      "p_pd": 0.25081781883386145,
+      "r2": 0.9673
+    }
+  },
+  "timestamp_utc": "2026-12-23T08:58:38Z"
+}

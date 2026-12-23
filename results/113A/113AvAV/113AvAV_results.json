@@ -1,0 +1,123 @@
+{
+  "governance": {
+    "SUITE_ID": "113A",
+    "REVISION": "113A-R1",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "RANDOM_SEED": 2026113,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT_PYTEST": true
+  },
+  "study_id": "113AvAV",
+  "title": "Live ClinicalTrials.gov v2 & OpenFDA FAERS True-PS Indication-Confounding Audit",
+  "clinicaltrials_v2_pd": {
+    "total_count": 5130,
+    "phase_counts": {
+      "NA": 645,
+      "PHASE2": 164,
+      "PHASE1": 99,
+      "EARLY_PHASE1": 14,
+      "PHASE4": 31,
+      "PHASE3": 91
+    },
+    "status_counts": {
+      "COMPLETED": 549,
+      "UNKNOWN": 169,
+      "TERMINATED": 46,
+      "RECRUITING": 114,
+      "NOT_YET_RECRUITING": 32,
+      "WITHDRAWN": 32,
+      "ACTIVE_NOT_RECRUITING": 43,
+      "ENROLLING_BY_INVITATION": 9,
+      "SUSPENDED": 3,
+      "NO_LONGER_AVAILABLE": 2,
+      "APPROVED_FOR_MARKETING": 1
+    },
+    "drug_trial_counts": {}
+  },
+  "openfda_faers_true_ps": {
+    "n_total_reports": 21043907,
+    "n_pd_event_reports": 2544,
+    "query_audit": "REPAIRED_LIVE_V74_DOUBLE_ENCODING_FIX",
+    "repaired_utc": "2026-12-23T09:45:39Z",
+    "drugs": [
+      {
+        "drug": "SEMAGLUTIDE",
+        "role": "REPURPOSING_CANDIDATE",
+        "n_true_ps_total": 8075,
+        "n_pd_events": 0,
+        "ror": 0.0,
+        "ci95_lo": null,
+        "ci95_hi": null
+      },
+      {
+        "drug": "EXENATIDE",
+        "role": "REPURPOSING_CANDIDATE",
+        "n_true_ps_total": 4954,
+        "n_pd_events": 0,
+        "ror": 0.0,
+        "ci95_lo": null,
+        "ci95_hi": null
+      },
+      {
+        "drug": "EMPAGLIFLOZIN",
+        "role": "REPURPOSING_CANDIDATE",
+        "n_true_ps_total": 11422,
+        "n_pd_events": 0,
+        "ror": 0.0,
+        "ci95_lo": null,
+        "ci95_hi": null
+      },
+      {
+        "drug": "AMBROXOL",
+        "role": "REPURPOSING_CANDIDATE",
+        "n_true_ps_total": 5988,
+        "n_pd_events": 0,
+        "ror": 0.0,
+        "ci95_lo": null,
+        "ci95_hi": null
+      },
+      {
+        "drug": "SIROLIMUS",
+        "role": "REPURPOSING_CANDIDATE",
+        "n_true_ps_total": 14299,
+        "n_pd_events": 0,
+        "ror": 0.0,
+        "ci95_lo": null,
+        "ci95_hi": null
+      },
+      {
+        "drug": "ISTRADEFYLLINE",
+        "role": "INDICATION_CONFOUNDED_PD_THERAPY",
+        "n_true_ps_total": 262,
+        "n_pd_events": 0,
+        "ror": 0.0,
+        "ci95_lo": null,
+        "ci95_hi": null
+      },
+      {
+        "drug": "LEVODOPA",
+        "role": "INDICATION_CONFOUNDED_PD_THERAPY",
+        "n_true_ps_total": 62701,
+        "n_pd_events": 201,
+        "ror": 28.796,
+        "ci95_lo": 24.927,
+        "ci95_hi": 33.265
+      },
+      {
+        "drug": "PRAMIPEXOLE",
+        "role": "INDICATION_CONFOUNDED_PD_THERAPY",
+        "n_true_ps_total": 21659,
+        "n_pd_events": 53,
+        "ror": 20.699,
+        "ci95_lo": 15.763,
+        "ci95_hi": 27.181
+      }
+    ]
+  },
+  "timestamp_utc": "2026-12-23T09:00:54Z"
+}

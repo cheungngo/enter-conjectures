@@ -1,0 +1,38 @@
+{
+  "study_id": "011DvS",
+  "title": "Earlier vs Later-Diagnosed ASD Genetic Architecture (Bivariate LDSC)",
+  "track": "Track 5",
+  "suite": "011D_v1.0.0",
+  "governance": "ENTER-SIS 4.4",
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "bar_increment": 0,
+  "datasets_used": [
+    "DS21_Zhang2025_Earlier_Later_ASD",
+    "DS22_Demontis2023_ADHD",
+    "DS23_Grove2019_ASD",
+    "DS25_PGC_CrossDisorder2025",
+    "DS27_1000G_EUR_LDSC"
+  ],
+  "enter_genomics_algorithms": [
+    "enter_ldsc(bivariate_200block_jackknife)",
+    "enter_core.adjust_pvalues"
+  ],
+  "key_metrics": {
+    "earlier_vs_later_rg": 0.415691859475197,
+    "earlier_vs_later_se": 0.06367808653171507,
+    "earlier_vs_later_p": 6.664454091952756e-11,
+    "earlier_vs_later_rg_no_dense_ld": 0.39919547354790186,
+    "delta_rg_ADHD": 0.35548474696056687,
+    "p_delta_ADHD": 1.9118568630756433e-08,
+    "delta_rg_Internalizing": 0.42125154981250024,
+    "p_delta_Internalizing": 9.934084430530988e-15,
+    "delta_rg_PFactor": 0.3853424501777249,
+    "p_delta_PFactor": 9.213571998695364e-14,
+    "n_delta_fdr05": 5
+  },
+  "output_files": [
+    "011DvS/011DvS_earlier_vs_later_delta_rg.csv"
+  ],
+  "typed_sentinels": []
+}

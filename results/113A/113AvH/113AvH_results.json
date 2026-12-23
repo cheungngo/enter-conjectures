@@ -1,0 +1,1026 @@
+{
+  "governance": {
+    "SUITE_ID": "113A",
+    "REVISION": "113A-R1",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "RANDOM_SEED": 2026113,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT_PYTEST": true
+  },
+  "study_id": "113AvH",
+  "title": "Human Midbrain snRNA-seq Composition Census & Kitagawa Decomposition (GSE157783)",
+  "dataset": "D02 GSE157783 (Smajic et al. 2022 Brain)",
+  "n_nuclei": 41435,
+  "n_donors": 11,
+  "n_pd": 5,
+  "n_ctrl": 6,
+  "cell_type_composition_tests": [
+    {
+      "cell_type": "Astrocytes",
+      "total_nuclei": 4708,
+      "ctrl_mean_prop": 0.10032,
+      "pd_mean_prop": 0.13509,
+      "delta_prop": 0.03477,
+      "log2_fc_prop": 0.4293,
+      "welch_t": 2.7504,
+      "p_value": 0.035272248085705005,
+      "q_bh": 0.16818207114190034
+    },
+    {
+      "cell_type": "CADPS2+ neurons",
+      "total_nuclei": 120,
+      "ctrl_mean_prop": 0.00023,
+      "pd_mean_prop": 0.00573,
+      "delta_prop": 0.00551,
+      "log2_fc_prop": 4.6098,
+      "welch_t": 2.9323,
+      "p_value": 0.04204551778547509,
+      "q_bh": 0.16818207114190034
+    },
+    {
+      "cell_type": "DaNs",
+      "total_nuclei": 74,
+      "ctrl_mean_prop": 0.0015,
+      "pd_mean_prop": 0.00152,
+      "delta_prop": 2e-05,
+      "log2_fc_prop": 0.0169,
+      "welch_t": 0.0139,
+      "p_value": 0.9892397755742017,
+      "q_bh": 0.9892397755742017
+    },
+    {
+      "cell_type": "Endothelial cells",
+      "total_nuclei": 1723,
+      "ctrl_mean_prop": 0.03713,
+      "pd_mean_prop": 0.0338,
+      "delta_prop": -0.00333,
+      "log2_fc_prop": -0.1355,
+      "welch_t": -0.2551,
+      "p_value": 0.8066043354347107,
+      "q_bh": 0.9679252025216527
+    },
+    {
+      "cell_type": "Ependymal",
+      "total_nuclei": 536,
+      "ctrl_mean_prop": 0.00869,
+      "pd_mean_prop": 0.01715,
+      "delta_prop": 0.00846,
+      "log2_fc_prop": 0.9795,
+      "welch_t": 1.7635,
+      "p_value": 0.12688219219687877,
+      "q_bh": 0.304517261272509
+    },
+    {
+      "cell_type": "Excitatory",
+      "total_nuclei": 3037,
+      "ctrl_mean_prop": 0.07705,
+      "pd_mean_prop": 0.06105,
+      "delta_prop": -0.016,
+      "log2_fc_prop": -0.3357,
+      "welch_t": -0.839,
+      "p_value": 0.4242711061708674,
+      "q_bh": 0.7273218962929155
+    },
+    {
+      "cell_type": "GABA",
+      "total_nuclei": 535,
+      "ctrl_mean_prop": 0.01057,
+      "pd_mean_prop": 0.01356,
+      "delta_prop": 0.00299,
+      "log2_fc_prop": 0.3588,
+      "welch_t": 0.6524,
+      "p_value": 0.5306619457279369,
+      "q_bh": 0.7959929185919054
+    },
+    {
+      "cell_type": "Inhibitory",
+      "total_nuclei": 1548,
+      "ctrl_mean_prop": 0.03591,
+      "pd_mean_prop": 0.03436,
+      "delta_prop": -0.00155,
+      "log2_fc_prop": -0.0637,
+      "welch_t": -0.1246,
+      "p_value": 0.9035949956299504,
+      "q_bh": 0.9857399952326731
+    },
+    {
+      "cell_type": "Microglia",
+      "total_nuclei": 3903,
+      "ctrl_mean_prop": 0.05495,
+      "pd_mean_prop": 0.12939,
+      "delta_prop": 0.07445,
+      "log2_fc_prop": 1.2355,
+      "welch_t": 2.9678,
+      "p_value": 0.037279600719988315,
+      "q_bh": 0.16818207114190034
+    },
+    {
+      "cell_type": "OPCs",
+      "total_nuclei": 2754,
+      "ctrl_mean_prop": 0.0717,
+      "pd_mean_prop": 0.06304,
+      "delta_prop": -0.00866,
+      "log2_fc_prop": -0.1856,
+      "welch_t": -1.109,
+      "p_value": 0.310045159322106,
+      "q_bh": 0.620090318644212
+    },
+    {
+      "cell_type": "Oligodendrocytes",
+      "total_nuclei": 21268,
+      "ctrl_mean_prop": 0.57722,
+      "pd_mean_prop": 0.47623,
+      "delta_prop": -0.10099,
+      "log2_fc_prop": -0.2775,
+      "welch_t": -2.0049,
+      "p_value": 0.08684078533369127,
+      "q_bh": 0.2605223560010738
+    },
+    {
+      "cell_type": "Pericytes",
+      "total_nuclei": 1229,
+      "ctrl_mean_prop": 0.02473,
+      "pd_mean_prop": 0.02907,
+      "delta_prop": 0.00434,
+      "log2_fc_prop": 0.2332,
+      "welch_t": 0.5553,
+      "p_value": 0.5978755141092993,
+      "q_bh": 0.7971673521457324
+    }
+  ],
+  "kitagawa_decomposition_48_modules": [
+    {
+      "module": "PD01",
+      "n_genes_present": 9,
+      "total_delta": -0.030217682612448758,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD02",
+      "n_genes_present": 11,
+      "total_delta": 0.05245401580367953,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD03",
+      "n_genes_present": 12,
+      "total_delta": 0.11516843338746384,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD04",
+      "n_genes_present": 11,
+      "total_delta": 0.04486340547551963,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD05",
+      "n_genes_present": 12,
+      "total_delta": 0.022082426822499134,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD06",
+      "n_genes_present": 12,
+      "total_delta": 0.42443936120785664,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD07",
+      "n_genes_present": 11,
+      "total_delta": -0.10654776805326178,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD08",
+      "n_genes_present": 12,
+      "total_delta": -0.10146495538470619,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD09",
+      "n_genes_present": 12,
+      "total_delta": 0.08331260643721078,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD10",
+      "n_genes_present": 12,
+      "total_delta": 0.00662220685555042,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD11",
+      "n_genes_present": 11,
+      "total_delta": 0.030354143847429783,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD12",
+      "n_genes_present": 12,
+      "total_delta": 0.34706096136801,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD13",
+      "n_genes_present": 11,
+      "total_delta": 0.19205125433384565,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD14",
+      "n_genes_present": 12,
+      "total_delta": 0.7577019294951695,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD15",
+      "n_genes_present": 12,
+      "total_delta": 0.15133205764023142,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD16",
+      "n_genes_present": 12,
+      "total_delta": 0.1344686330028511,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD17",
+      "n_genes_present": 12,
+      "total_delta": -0.9242541947046203,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD18",
+      "n_genes_present": 11,
+      "total_delta": 0.128236359366704,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD19",
+      "n_genes_present": 12,
+      "total_delta": 0.34509353808970705,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD20",
+      "n_genes_present": 12,
+      "total_delta": 0.011427402798070724,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD21",
+      "n_genes_present": 11,
+      "total_delta": 0.034163681016119454,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD22",
+      "n_genes_present": 12,
+      "total_delta": 0.3505914996636721,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD23",
+      "n_genes_present": 12,
+      "total_delta": 0.05561223914885323,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "PD24",
+      "n_genes_present": 12,
+      "total_delta": 0.1275793701705675,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR01",
+      "n_genes_present": 12,
+      "total_delta": -0.3611376288596201,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR02",
+      "n_genes_present": 11,
+      "total_delta": -0.1619611765234629,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR03",
+      "n_genes_present": 12,
+      "total_delta": -0.20152541244838526,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR04",
+      "n_genes_present": 12,
+      "total_delta": -0.07401575126354784,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR05",
+      "n_genes_present": 12,
+      "total_delta": -0.03956451023638424,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR06",
+      "n_genes_present": 11,
+      "total_delta": 0.15987557397755542,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR07",
+      "n_genes_present": 10,
+      "total_delta": 0.19209708349581003,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR08",
+      "n_genes_present": 12,
+      "total_delta": 0.19468839091706727,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR09",
+      "n_genes_present": 12,
+      "total_delta": 0.16822008231700153,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR10",
+      "n_genes_present": 12,
+      "total_delta": -0.28383814129741236,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR11",
+      "n_genes_present": 10,
+      "total_delta": 0.12259262761588877,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR12",
+      "n_genes_present": 12,
+      "total_delta": 0.12090440413152392,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR13",
+      "n_genes_present": 11,
+      "total_delta": 0.0697057237466695,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR14",
+      "n_genes_present": 12,
+      "total_delta": 0.5051511839107835,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR15",
+      "n_genes_present": 11,
+      "total_delta": 0.07628322219860871,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR16",
+      "n_genes_present": 11,
+      "total_delta": 0.14570245127439058,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR17",
+      "n_genes_present": 12,
+      "total_delta": -0.6791210743886147,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR18",
+      "n_genes_present": 12,
+      "total_delta": 0.8616872388822828,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR19",
+      "n_genes_present": 11,
+      "total_delta": 0.1309891908664651,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR20",
+      "n_genes_present": 12,
+      "total_delta": -0.06436228874143007,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR21",
+      "n_genes_present": 12,
+      "total_delta": 0.06471213843275675,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR22",
+      "n_genes_present": 11,
+      "total_delta": -0.05972312775928644,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR23",
+      "n_genes_present": 11,
+      "total_delta": 0.003800166854099729,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    },
+    {
+      "module": "CGR24",
+      "n_genes_present": 12,
+      "total_delta": 0.16614262757494647,
+      "rate_component": null,
+      "composition_component": null,
+      "interaction_component": null,
+      "composition_share": null,
+      "composition_confounded": false
+    }
+  ],
+  "donor_clustered_cr2_ols": [
+    {
+      "module": "PD01",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD02",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD03",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD04",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD05",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD06",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD07",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD08",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD09",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD10",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD11",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD12",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD13",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD14",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD15",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD16",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD17",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD18",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD19",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD20",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD21",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD22",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD23",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "PD24",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR01",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR02",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR03",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR04",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR05",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR06",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR07",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR08",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR09",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR10",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR11",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR12",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR13",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR14",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR15",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR16",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR17",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR18",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR19",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR20",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR21",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR22",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR23",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    },
+    {
+      "module": "CGR24",
+      "n_obs": 119,
+      "n_donors": 11,
+      "beta_pd_cr2": null,
+      "p_pd_cr2": null,
+      "q_bh_cr2": 1.0
+    }
+  ],
+  "n_modules_composition_confounded": 0,
+  "timestamp_utc": "2026-12-23T08:54:56Z"
+}

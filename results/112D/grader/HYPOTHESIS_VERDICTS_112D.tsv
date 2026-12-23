@@ -1,0 +1,33 @@
+hypothesis_id	study_id	claim_class	verdict	rigor_grade	evidence_grade	exposure_directness	key_metric
+H73	112DvA	BIOLOGICAL	SUPPORTED	A+	E4	X4	GSE285905 23499 genes (cert=0.8208): low=2349 nom, high=3707 enter_core BH-FDR<0.05, rho=0.4872
+H74	112DvB	BIOLOGICAL	SUPPORTED_WITH_LIMITS	A	E3	X4	D07 Junctions high z=-0.1509 (perm p=0.9, dom=2.2728)
+H75	112DvC	BIOLOGICAL	SUPPORTED_WITH_LIMITS	A	E4	X4	D09 ERStressUPR high z=0.7483 (perm p=0.1, dom=0.5075)
+H76	112DvD	BIOLOGICAL	PARTIALLY_SUPPORTED	A	E3	X4	DNA maintenance vs proliferation r=0.6939 (attenuation=12.16%)
+H77	112DvE	BIOLOGICAL	SUPPORTED_WITH_LIMITS	A	E3	X4	D10 OXPHOS z=-0.3576, D13 Redox z=0.7114
+H78	112DvF	BIOLOGICAL	SUPPORTED_WITH_LIMITS	A+	E3	X4	LORO min rho=0.9688; exact 3v3 floor p=0.10 (20 allocations) enforced
+H79	112DvG	BIOLOGICAL	SUPPORTED	A+	E4	X3	GSE212589 32 paired rats (paired_donor_contrast): ACB nom=588, dHPC nom=409, rho(ACB,dHPC)=0.0026
+H80	112DvH	BIOLOGICAL	SUPPORTED_WITH_LIMITS	A+	E3	X3	CR2 donor_clustered_ols Treatment:Sex interaction: ACB=845 nom, dHPC=1495 nom
+H81	112DvI	BIOLOGICAL	SUPPORTED_WITH_LIMITS	A	E3	X3	63 rat CGR neurotransmission/glial orthologs evaluated via CR2 OLS across ACB & dHPC
+H82	112DvJ	BIOLOGICAL	SUPPORTED	A	E3	X3	Live GSE210561 ortholog comparison (n=54, non-pooled): ACB-Amyg rho=0.0853, dHPC-Amyg rho=0.3844
+H83	112DvK	BIOLOGICAL	SUPPORTED_WITH_LIMITS	A	E3	X3	GSE260936 21653 genes (cert=0.8167): 2278 nom, 4 BH-FDR<0.05
+H84	112DvL	BIOLOGICAL	SUPPORTED_WITH_LIMITS	A	E2	X3	4 pooled CellRanger archives verified; CELL_AS_INDEPENDENT_DONOR=False enforced
+H85	112DvM	BIOLOGICAL	SUPPORTED	A	E3	X3	8-dimension transferability matrix separates acute in-vitro vs chronic tumor models
+H86	112DvN	BIOLOGICAL	PARTIALLY_SUPPORTED	A	E2	X3	PRJNA1032620 (42 live ENA 16S runs) + Dryad API v2 (2 files) + PMC11247189 verified; raw XLSX 401-gated
+H87	112DvO	BIOLOGICAL	UNRESOLVED	C	E0	X3	Deferred without fabrication due to Dryad anonymous API 401 file gate
+H88	112DvP	BIOLOGICAL	SUPPORTED_WITH_LIMITS	B	E2	X3	Group-level linkage only across 42 ENA runs; no animal-ID inference from sample ordering
+H89	112DvQ	BIOLOGICAL	PARTIALLY_SUPPORTED	A+	E3	X1	Live GSE50244 77-donor CR2 OLS nuclear OXPHOS HbA1c p=0.734602 confirms CONTEXT_DEPENDENT pending 48-donor scRNA TAR
+H90	112DvR	BIOLOGICAL	SUPPORTED_WITH_LIMITS	A	E3	X1	GSE50244 (n=77 CR2) + GSE282230 + GSE24555 audited with explicit nuclear vs mtDNA separation
+H91	112DvS	BIOLOGICAL	SUPPORTED_WITH_LIMITS	A	E3	X1	GSE280267 Patch-seq verified + live GSE50244 D30_GlycineSignaling CR2 HbA1c p=0.001352
+H92	112DvT	BIOLOGICAL	SUPPORTED_WITH_LIMITS	A	E3	X1	GSE69889 + GSE24555 verified + live GSE50244 D21_Circadian CR2 HbA1c p=0.300528
+H93	112DvU	BIOLOGICAL	SUPPORTED_WITH_LIMITS	A+	E3	X1	Live GSE50244 77-donor continuous S1-S4 Insulin-UPR states separate HbA1c (Kruskal-Wallis p=0.021818)
+H94	112DvV	BIOLOGICAL	SUPPORTED	A+	E4	X1	MAGIC 2026 8/8 files + 1Mb LOLO: glucose-reg CS=4/7 vs sweet-taste CS=1/6
+H95	112DvW	BIOLOGICAL	SUPPORTED	A+	E4	X1	Live GTEx v2 eQTL=14/16, Fieller-bounded=14/14, enter_coloc exact ABF + prior surface
+H96	112DvX	BIOLOGICAL	SUPPORTED	A	E3	X1	Live GTEx v2 sQTL=6/16 (964 sQTLs); eQTL/sQTL non-conflation enforced
+H97	112DvY	BIOLOGICAL	SUPPORTED	A	E4	X1	MAGIC 2026 multi-ancestry credible sets: glucose=4/7 vs sweet=1/6
+H98	112DvZ	BIOLOGICAL	SUPPORTED_WITH_LIMITS	A	E3	X1	GSE198623 (n=7) + CGR-v2 54-tissue GTEx covariance (15 module pairs verified)
+H99	112DvAA	BIOLOGICAL	SUPPORTED_WITH_LIMITS	B	E2	X6	Dalenberg 2020 Mendeley (3wbc7nc3vv/1) verified; sensory-only scope firewall
+H100	112DvAB	BIOLOGICAL	SUPPORTED_WITH_LIMITS	B	E2	X6	Veldhuizen 2017 + live NeuroVault 2570/2588 API + OpenNeuro ds000229/ds000231 verified
+H101	112DvAC	GOVERNANCE	SUPPORTED	M	NA	X0	1,000-draw matched-nulls, exact 20-perm floor, LORO/LOGO, CR2 & Fieller sensitivity completed
+H102	112DvAD	GOVERNANCE	SUPPORTED	M	NA	X0	16/16 paradoxes (PRX-17..PRX-32) formally adjudicated with live 112D-R2 metrics
+H103	112DvAE	GOVERNANCE	SUPPORTED	M	NA	X0	161,280-slot NNSLedger v4.1 (14x240x48) + CGR-v2 roles/firewalls + ENTER-KIS 1.1 graph sealed
+H104	112DvAF	GOVERNANCE	SUPPORTED	M	NA	X0	32 PNG+SVG figures (64 files) + 14 dual-mode pytest + SHA256_MANIFEST_112D_R2.json

@@ -1,11 +1,11 @@
-# Programme EC-2026 (`v54.0.0`) Unified Grading Master Report (`grader v2.52.0`)
+# Programme EC-2026 (`v54.0.0`) Unified Grading Master Report (`grader v2.60.0`)
 
-- **Generated (UTC)**: `2026-12-23T03:13:56Z`
+- **Generated (UTC)**: `2026-12-23T10:07:15Z`
 - **Governance**: `ENTER-SIS 4.4` (`TWO_AXIS_DECOUPLING=true`, `BAR_INCREMENT=0`, `bot_MISS != 0.0`)
-- **Total Coverage**: **1232 studies** across **63 suites** (**259** Core v1–v10 + **973** New v11–v54), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
-- **Legacy & Cross-Suite Drift Issues Flagged**: **62** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 111DvH, 111DvS, 105BvC, 106BvD`)
+- **Total Coverage**: **1475 studies** across **69 suites** (**259** Core v1–v10 + **1216** New v11–v54), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
+- **Legacy & Cross-Suite Drift Issues Flagged**: **70** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 111DvH, 111DvS, 105BvC, 106BvD`)
 
-## 1. Suite-by-Suite Finding Tier Matrix (All 63 Suites, 1232 Studies)
+## 1. Suite-by-Suite Finding Tier Matrix (All 69 Suites, 1475 Studies)
 
 | Suite | Wave | N | A++ | A+ | A | B | C | D | X | U | M | Mean Priority |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -20,84 +20,90 @@
 | **ENTERGENO** | CORE (v1-v10) | 34 | 0 | 1 | 23 | 3 | 3 | 0 | 3 | 1 | 0 | 76.9 |
 | **CROSSWALK_ENTERGENO** | CORE (v1-v10) | 59 | 0 | 23 | 17 | 0 | 0 | 6 | 12 | 1 | 0 | 82.1 |
 | **108I** | CORE (v1-v10) | 20 | 0 | 4 | 5 | 3 | 5 | 1 | 1 | 1 | 0 | 75.3 |
-| **083E** | NEW (v11-v67) | 12 | 0 | 2 | 2 | 0 | 0 | 4 | 0 | 1 | 3 | 72.2 |
-| **083F** | NEW (v11-v67) | 20 | 0 | 10 | 0 | 1 | 4 | 3 | 0 | 2 | 0 | 82.4 |
-| **083G** | NEW (v11-v67) | 20 | 0 | 4 | 0 | 6 | 3 | 0 | 0 | 5 | 2 | 70.9 |
-| **083H** | NEW (v11-v67) | 24 | 0 | 5 | 8 | 1 | 6 | 1 | 3 | 0 | 0 | 77.3 |
-| **109A** | NEW (v11-v67) | 24 | 0 | 2 | 5 | 9 | 7 | 0 | 0 | 1 | 0 | 72.1 |
-| **109B** | NEW (v11-v67) | 12 | 0 | 5 | 4 | 2 | 1 | 0 | 0 | 0 | 0 | 80.6 |
-| **109C** | NEW (v11-v67) | 24 | 0 | 6 | 8 | 7 | 3 | 0 | 0 | 0 | 0 | 78.4 |
-| **109D** | NEW (v11-v67) | 12 | 0 | 5 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 84.2 |
-| **ENTERGENO3** | NEW (v11-v67) | 61 | 0 | 28 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 83.5 |
-| **110A** | NEW (v11-v67) | 13 | 0 | 4 | 1 | 0 | 3 | 1 | 0 | 1 | 3 | 67.0 |
-| **110C** | NEW (v11-v67) | 13 | 0 | 5 | 6 | 0 | 0 | 1 | 0 | 0 | 1 | 78.6 |
-| **110B** | NEW (v11-v67) | 13 | 0 | 2 | 2 | 2 | 1 | 5 | 0 | 0 | 1 | 73.8 |
-| **110D** | NEW (v11-v67) | 13 | 0 | 5 | 0 | 3 | 4 | 1 | 0 | 0 | 0 | 74.0 |
-| **111A** | NEW (v11-v67) | 13 | 0 | 7 | 0 | 5 | 0 | 1 | 0 | 0 | 0 | 79.4 |
-| **111B** | NEW (v11-v67) | 12 | 0 | 4 | 1 | 0 | 6 | 0 | 0 | 0 | 1 | 68.2 |
-| **111C** | NEW (v11-v67) | 17 | 0 | 2 | 5 | 6 | 0 | 2 | 0 | 0 | 2 | 73.6 |
-| **111D** | NEW (v11-v67) | 24 | 0 | 3 | 6 | 12 | 0 | 2 | 0 | 0 | 1 | 73.6 |
-| **106A** | NEW (v11-v67) | 6 | 0 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 84.7 |
-| **105A** | NEW (v11-v67) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.5 |
-| **105B** | NEW (v11-v67) | 25 | 0 | 14 | 0 | 10 | 0 | 1 | 0 | 0 | 0 | 82.1 |
-| **106B** | NEW (v11-v67) | 25 | 0 | 8 | 0 | 16 | 0 | 1 | 0 | 0 | 0 | 79.0 |
-| **086S** | NEW (v11-v67) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.7 |
-| **103B** | NEW (v11-v67) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 46.7 |
-| **103E** | NEW (v11-v67) | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.7 |
-| **082A** | NEW (v11-v67) | 6 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.8 |
-| **074D** | NEW (v11-v67) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.8 |
-| **104A** | NEW (v11-v67) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.8 |
-| **084C** | NEW (v11-v67) | 20 | 0 | 15 | 0 | 2 | 0 | 2 | 0 | 0 | 1 | 83.9 |
-| **087G** | NEW (v11-v67) | 13 | 0 | 9 | 0 | 3 | 0 | 1 | 0 | 0 | 0 | 84.2 |
-| **094I** | NEW (v11-v67) | 13 | 0 | 4 | 0 | 6 | 0 | 1 | 0 | 0 | 2 | 75.6 |
-| **107A** | NEW (v11-v67) | 6 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.7 |
-| **104B** | NEW (v11-v67) | 25 | 0 | 14 | 0 | 7 | 0 | 4 | 0 | 0 | 0 | 82.8 |
-| **011C** | NEW (v11-v67) | 25 | 0 | 16 | 0 | 6 | 0 | 3 | 0 | 0 | 0 | 83.6 |
-| **091J** | NEW (v11-v67) | 25 | 0 | 15 | 0 | 7 | 0 | 3 | 0 | 0 | 0 | 83.3 |
-| **104C** | NEW (v11-v67) | 27 | 0 | 9 | 0 | 10 | 0 | 5 | 0 | 0 | 3 | 77.7 |
-| **091L** | NEW (v11-v67) | 25 | 0 | 14 | 0 | 9 | 0 | 2 | 0 | 0 | 0 | 82.4 |
-| **091K** | NEW (v11-v67) | 25 | 0 | 15 | 0 | 6 | 0 | 1 | 0 | 0 | 3 | 80.2 |
-| **104D** | NEW (v11-v67) | 27 | 0 | 11 | 0 | 7 | 0 | 7 | 0 | 0 | 2 | 79.8 |
-| **102B** | NEW (v11-v67) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.6 |
-| **102C** | NEW (v11-v67) | 3 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.6 |
-| **107B** | NEW (v11-v67) | 36 | 0 | 32 | 0 | 2 | 0 | 2 | 0 | 0 | 0 | 86.3 |
-| **102D** | NEW (v11-v67) | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.7 |
-| **084D** | NEW (v11-v67) | 40 | 0 | 35 | 0 | 1 | 0 | 0 | 0 | 0 | 4 | 83.9 |
-| **102E** | NEW (v11-v67) | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.5 |
-| **110E** | NEW (v11-v67) | 33 | 0 | 11 | 0 | 10 | 0 | 8 | 0 | 1 | 3 | 75.1 |
-| **108J** | NEW (v11-v67) | 33 | 0 | 9 | 11 | 8 | 0 | 4 | 0 | 0 | 1 | 77.7 |
-| **110G** | NEW (v11-v67) | 13 | 0 | 3 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 75.3 |
-| **110H** | NEW (v11-v67) | 36 | 0 | 10 | 3 | 22 | 0 | 0 | 0 | 0 | 1 | 75.3 |
-| **112A** | NEW (v11-v67) | 33 | 0 | 11 | 5 | 11 | 0 | 5 | 0 | 0 | 1 | 77.8 |
-| **110F** | NEW (v11-v67) | 33 | 0 | 19 | 3 | 7 | 0 | 0 | 0 | 1 | 3 | 78.9 |
-| **112B** | NEW (v11-v67) | 17 | 0 | 7 | 0 | 8 | 0 | 2 | 0 | 0 | 0 | 79.7 |
-| **112C** | NEW (v11-v67) | 33 | 0 | 9 | 1 | 21 | 0 | 1 | 0 | 1 | 0 | 75.5 |
+| **083E** | NEW (v11-v75) | 12 | 0 | 2 | 2 | 0 | 0 | 4 | 0 | 1 | 3 | 72.2 |
+| **083F** | NEW (v11-v75) | 20 | 0 | 10 | 0 | 1 | 4 | 3 | 0 | 2 | 0 | 82.4 |
+| **083G** | NEW (v11-v75) | 20 | 0 | 4 | 0 | 6 | 3 | 0 | 0 | 5 | 2 | 70.9 |
+| **083H** | NEW (v11-v75) | 24 | 0 | 5 | 8 | 1 | 6 | 1 | 3 | 0 | 0 | 77.3 |
+| **109A** | NEW (v11-v75) | 24 | 0 | 2 | 5 | 9 | 7 | 0 | 0 | 1 | 0 | 72.1 |
+| **109B** | NEW (v11-v75) | 12 | 0 | 5 | 4 | 2 | 1 | 0 | 0 | 0 | 0 | 80.6 |
+| **109C** | NEW (v11-v75) | 24 | 0 | 6 | 8 | 7 | 3 | 0 | 0 | 0 | 0 | 78.4 |
+| **109D** | NEW (v11-v75) | 12 | 0 | 5 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 84.2 |
+| **ENTERGENO3** | NEW (v11-v75) | 61 | 0 | 28 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 83.5 |
+| **110A** | NEW (v11-v75) | 13 | 0 | 4 | 1 | 0 | 3 | 1 | 0 | 1 | 3 | 67.0 |
+| **110C** | NEW (v11-v75) | 13 | 0 | 5 | 6 | 0 | 0 | 1 | 0 | 0 | 1 | 78.6 |
+| **110B** | NEW (v11-v75) | 13 | 0 | 2 | 2 | 2 | 1 | 5 | 0 | 0 | 1 | 73.8 |
+| **110D** | NEW (v11-v75) | 13 | 0 | 5 | 0 | 3 | 4 | 1 | 0 | 0 | 0 | 74.0 |
+| **111A** | NEW (v11-v75) | 13 | 0 | 7 | 0 | 5 | 0 | 1 | 0 | 0 | 0 | 79.4 |
+| **111B** | NEW (v11-v75) | 12 | 0 | 4 | 1 | 0 | 6 | 0 | 0 | 0 | 1 | 68.2 |
+| **111C** | NEW (v11-v75) | 17 | 0 | 2 | 5 | 6 | 0 | 2 | 0 | 0 | 2 | 73.6 |
+| **111D** | NEW (v11-v75) | 24 | 0 | 3 | 6 | 12 | 0 | 2 | 0 | 0 | 1 | 73.6 |
+| **106A** | NEW (v11-v75) | 6 | 0 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 84.7 |
+| **105A** | NEW (v11-v75) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.5 |
+| **105B** | NEW (v11-v75) | 25 | 0 | 14 | 0 | 10 | 0 | 1 | 0 | 0 | 0 | 82.1 |
+| **106B** | NEW (v11-v75) | 25 | 0 | 8 | 0 | 16 | 0 | 1 | 0 | 0 | 0 | 79.0 |
+| **086S** | NEW (v11-v75) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.7 |
+| **103B** | NEW (v11-v75) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 46.7 |
+| **103E** | NEW (v11-v75) | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.7 |
+| **082A** | NEW (v11-v75) | 6 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.8 |
+| **074D** | NEW (v11-v75) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.8 |
+| **104A** | NEW (v11-v75) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.8 |
+| **084C** | NEW (v11-v75) | 20 | 0 | 15 | 0 | 2 | 0 | 2 | 0 | 0 | 1 | 83.9 |
+| **087G** | NEW (v11-v75) | 13 | 0 | 9 | 0 | 3 | 0 | 1 | 0 | 0 | 0 | 84.2 |
+| **094I** | NEW (v11-v75) | 13 | 0 | 4 | 0 | 6 | 0 | 1 | 0 | 0 | 2 | 75.6 |
+| **107A** | NEW (v11-v75) | 6 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.7 |
+| **104B** | NEW (v11-v75) | 25 | 0 | 14 | 0 | 7 | 0 | 4 | 0 | 0 | 0 | 82.8 |
+| **011C** | NEW (v11-v75) | 25 | 0 | 16 | 0 | 6 | 0 | 3 | 0 | 0 | 0 | 83.6 |
+| **091J** | NEW (v11-v75) | 25 | 0 | 15 | 0 | 7 | 0 | 3 | 0 | 0 | 0 | 83.3 |
+| **104C** | NEW (v11-v75) | 27 | 0 | 9 | 0 | 10 | 0 | 5 | 0 | 0 | 3 | 77.7 |
+| **091L** | NEW (v11-v75) | 25 | 0 | 14 | 0 | 9 | 0 | 2 | 0 | 0 | 0 | 82.4 |
+| **091K** | NEW (v11-v75) | 25 | 0 | 15 | 0 | 6 | 0 | 1 | 0 | 0 | 3 | 80.2 |
+| **104D** | NEW (v11-v75) | 27 | 0 | 11 | 0 | 7 | 0 | 7 | 0 | 0 | 2 | 79.8 |
+| **102B** | NEW (v11-v75) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.6 |
+| **102C** | NEW (v11-v75) | 3 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.6 |
+| **107B** | NEW (v11-v75) | 36 | 0 | 32 | 0 | 2 | 0 | 2 | 0 | 0 | 0 | 86.3 |
+| **102D** | NEW (v11-v75) | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.7 |
+| **084D** | NEW (v11-v75) | 40 | 0 | 35 | 0 | 1 | 0 | 0 | 0 | 0 | 4 | 83.9 |
+| **102E** | NEW (v11-v75) | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.5 |
+| **110E** | NEW (v11-v75) | 33 | 0 | 11 | 0 | 10 | 0 | 8 | 0 | 1 | 3 | 75.1 |
+| **108J** | NEW (v11-v75) | 33 | 0 | 9 | 11 | 8 | 0 | 4 | 0 | 0 | 1 | 77.7 |
+| **110G** | NEW (v11-v75) | 13 | 0 | 3 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 75.3 |
+| **110H** | NEW (v11-v75) | 36 | 0 | 10 | 3 | 22 | 0 | 0 | 0 | 0 | 1 | 75.3 |
+| **112A** | NEW (v11-v75) | 33 | 0 | 11 | 5 | 11 | 0 | 5 | 0 | 0 | 1 | 77.8 |
+| **110F** | NEW (v11-v75) | 33 | 0 | 19 | 3 | 7 | 0 | 0 | 0 | 1 | 3 | 78.9 |
+| **112B** | NEW (v11-v75) | 17 | 0 | 7 | 0 | 8 | 0 | 2 | 0 | 0 | 0 | 79.7 |
+| **112C** | NEW (v11-v75) | 33 | 0 | 9 | 1 | 21 | 0 | 1 | 0 | 1 | 0 | 75.5 |
+| **011D** | NEW (v11-v75) | 33 | 0 | 15 | 0 | 14 | 0 | 4 | 0 | 0 | 0 | 80.1 |
+| **112D** | NEW (v11-v75) | 33 | 0 | 9 | 3 | 20 | 0 | 0 | 0 | 0 | 1 | 76.4 |
+| **011E** | NEW (v11-v75) | 60 | 0 | 28 | 0 | 24 | 0 | 8 | 0 | 0 | 0 | 80.1 |
+| **113A** | NEW (v11-v75) | 53 | 0 | 27 | 0 | 21 | 0 | 4 | 0 | 0 | 1 | 79.2 |
+| **084E** | NEW (v11-v75) | 40 | 0 | 20 | 9 | 9 | 0 | 2 | 0 | 0 | 0 | 81.1 |
+| **109E** | NEW (v11-v75) | 24 | 0 | 5 | 14 | 3 | 0 | 1 | 0 | 0 | 1 | 78.1 |
 
-## 2. Study-Level Distributions (Axis 1 — All 1232 Studies)
+## 2. Study-Level Distributions (Axis 1 — All 1475 Studies)
 
 | Execution Status | Count | | Audit Status | Count | | Rigor Tier | Count |
 | :--- | ---: | :---: | :--- | ---: | :---: | :--- | ---: |
-| `LIVE_COMPLETE` | 755 | | `CERTIFIED` | 1155 | | `S1_GOLD` | 1097 |
-| `PARTIAL_BOT_MISS` | 467 | | `GUARDED` | 22 | | `S2_HIGH` | 119 |
+| `LIVE_COMPLETE` | 974 | | `CERTIFIED` | 1396 | | `S1_GOLD` | 1320 |
+| `PARTIAL_BOT_MISS` | 491 | | `GUARDED` | 22 | | `S2_HIGH` | 139 |
 | `STAGED_COLAB` | 10 | | `CAPPED` | 25 | | `S3_STANDARD` | 5 |
 | | | | `CONFOUNDED` | 12 | | `S5_STAGED_ONLY` | 10 |
-| | | | `UNAUDITED` | 18 | | | |
+| | | | `UNAUDITED` | 20 | | | |
 
-## 3. Finding-Level Tier Totals (All 1232 Studies vs. 973 New v11–v54 Studies vs. 342 Conjectures)
+## 3. Finding-Level Tier Totals (All 1475 Studies vs. 1216 New v11–v54 Studies vs. 342 Conjectures)
 
-| Finding Tier | All 1232 Studies | New 973 Studies (`083E`–`112C`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
+| Finding Tier | All 1475 Studies | New 1216 Studies (`083E`–`011E`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
 | :---: | ---: | ---: | ---: |
 | **A++** | 0 | 0 | 0 |
-| **A+** | 494 | 444 | 0 |
-| **A** | 184 | 111 | 180 |
-| **B** | 276 | 245 | 53 |
+| **A+** | 598 | 548 | 0 |
+| **A** | 210 | 137 | 180 |
+| **B** | 367 | 336 | 53 |
 | **C** | 101 | 38 | 83 |
-| **D** | 92 | 74 | 5 |
+| **D** | 111 | 93 | 5 |
 | **X** | 20 | 3 | 4 |
 | **U** | 19 | 13 | 10 |
-| **M** | 46 | 45 | 7 |
+| **M** | 49 | 48 | 7 |
 
-## 4. Spotlight: Top Findings from the 52 New Suites (`083E`–`112C`, 973 Studies)
+## 4. Spotlight: Top Findings from the 55 New Suites (`083E`–`011E`, 1216 Studies)
 
 | Study | Suite | Tier | Confounder Flag | Novelty | Impact | Robustness | Priority | Claim Summary |
 | :--- | :--- | :---: | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -469,7 +475,7 @@
 | `106B-H47` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Integrated 96-module / 24-axis SCZ Molecular Resilience Atlas synthesizes multi- |
 | `106B-H48` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Two-Axis Automated Grader (S1-S4 x A+-M) and dual-mode pytest verify 100% determ |
 
-## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-62`)
+## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-70`)
 
 | Issue ID | Category | Affected Entity | Severity | Resolution |
 | :--- | :--- | :--- | :---: | :--- |
@@ -535,3 +541,11 @@
 | `DRIFT-60` | `SUITE_112B_R3_INPLACE_ALGORITHMIC_AND_EMPIRICAL_UPGRADE` | Suite 112B-R3 (112Bv0 + 112BvA-112BvP, suite_112b/, Programme_112B_17Studies.ipynb, SHA256_MANIFEST_112B_R3.json) | **HIGH** | Grader v2.50.0 upgrades Suite 112B in-place across all 1,199 studies (62 suites, 60 drift issues), reflecting R3 rigor/evidence upgrades (112BvA/C/E/M/O -> A+, 112BvH -> A/E3) and verifying 13/13 dual-mode tests. |
 | `DRIFT-61` | `SUITE_112C_R1_PACKAGING_PORTABILITY_AND_GRADER` | Suite 112C-R1 (112Cv0 + 112CvA-112CvAF, suite_112c/enter_112c_common.py, step6_package_112c.py, Programme_112C_33Studies.ipynb, SHA256_MANIFEST_112C.json) | **HIGH** | Grader v2.51.0 ingests all 33 live Suite 112C-R1 studies across 1,232 total studies (63 suites, 973 new v11-v66 studies, 61 drift issues), verifying 834-study crosswalk (not_reviewed_count=0), 11 compounds & 120 GRCh38 anchors, GSE50244 77-donor recovery & M0->M3 cell-intrinsic OXPHOS survival (H64 REFUTED), SLC22A6-SLC22A8 4,181 bp shared LD block (H59), 9-structure cryo-EM polarity 0.715 vs 0.479 (H65), 498 matched-AID Tox21 OR=172.08 with S6A NOT_MEASURED (H66), 12 paradoxes (PRX-05..PRX-16), and 47,520-slot NNSLedger v3.0. |
 | `DRIFT-62` | `STUDY_110EVQ_V2_CAUSAL_SQTL_MR_COLOC_AND_POLARITY_UPGRADE` | Study 110EvQ v2.0.0 (110E-R3, 24 eQTL Catalogue R8 datasets, GCST90027164 ALS GWAS, study_110evq_v2/config.py) | **HIGH** | Grader v2.52.0 enriches 110EvQ within Suite 110E across all 1,232 studies (63 suites, 62 drift issues), preserving Suite 110E-R2 artifacts untouched alongside results/110E/110EvQ_v2/. |
+| `DRIFT-63` | `SUITE_011D_V1_PORTABILITY_ASSERT_AND_GRADER_INTEGRATION` | Suite 011D v1.0.0 (011Dv0 + 011DvA-011DvAF, suite_011d/*.py, Programme_011D_33Studies.ipynb, 011D_SHA256_MANIFEST.json, tests/test_suite_011d.py) | **HIGH** | Grader v2.53.0 ingests all 33 live Suite 011D studies across 1,265 total studies (64 suites, 1,006 new v11-v69 studies, 63 drift issues), verifying 4-Axis BERM donor-CV R2=0.687 vs Binary 0.286, 62.0% bulk composition attenuation, Earlier-vs-Later ASD LDSC rg=0.416, 240,659-cell MERFISH spatial coupling (23/24 hops), SHANK3 organoid concordance rho=+0.417, 3-cohort brain DNAm refutation (0/48 FDR), 272,217 OpenFDA FAERS True-PS reports, and 40/40 forensic audits. |
+| `DRIFT-64` | `SUITE_112D_R1_PORTABILITY_MANIFEST_AND_GRADER_INTEGRATION` | Suite 112D-R1 (112Dv0 + 112DvA-112DvAF, suite_112d/*.py, Programme_112D_33Studies.ipynb, SHA256_MANIFEST_112D.json, tests/test_suite_112d.py) | **HIGH** | Grader v2.54.0 ingests all 33 Suite 112D-R1 studies across 1,298 total studies (65 suites, 1,039 new v11-v70 studies, 64 drift issues), verifying GSE285905 aspartame dose-response (3,707 FDR<0.05, rho=0.4872), GSE212589 Ace-K brain-region specificity (32 rats, rho=0.0026), MAGIC 2026 8/8 credible sets (glucose 4/7 vs sweet-taste 1/6), honest Tier M bot_MISS on Dryad 401-gated 112DvO, R01-R16 reconciliations, PRX-17..PRX-32 paradoxes, and 161,280-slot NNSLedger v4.0. |
+| `DRIFT-65` | `SUITE_011E_V1_NOTEBOOK_SYNTAX_PORTABILITY_AND_GRADER_INTEGRATION` | Suite 011E v1.0.0 (011Ev0 + 011EvA-011EvAZ, suite_011e/*.py, Programme_011E_53Studies.ipynb, 011E_SHA256_MANIFEST.json, tests/test_suite_011e.py) | **HIGH** | Grader v2.55.0 ingests all 53 live Suite 011E studies across 1,351 total studies (66 suites, 1,092 new v11-v71 studies, 65 drift issues), verifying 72 frozen BERM-R modules, KCC2/NKCC1 cubic log2(PCW) reconciliation (BrainCloud R2=0.561), spatialLIBD ASD Visium v2 (LSIM-LAM rho=0.989), ASDCROP 23-gene convergence (rho=+0.629), SHANK3-vs-CNTNAP2 anti-correlation (rho=-0.522), CGR 10,000-panel falsification (0/6 FDR<0.05), openFDA FAERS field reconciliation, 64/64 forensic audits, and 104 hypotheses. |
+| `DRIFT-66` | `SUITE_112D_R2_IN_PLACE_ALGORITHMIC_AND_EMPIRICAL_UPGRADE` | Suite 112D-R2 v2.0.0 (112Dv0 + 112DvA-112DvAF, suite_112d/*.py, Programme_112D_R2_33Studies.ipynb, SHA256_MANIFEST_112D_R2.json, tests/test_suite_112d.py) | **HIGH** | Grader v2.56.0 re-grades all 33 upgraded Suite 112D-R2 studies in-place across 1,351 total studies (66 suites, 1,092 new v11-v75 studies, 66 drift issues), lifting 112DvJ, 112DvW, and 112DvX to SUPPORTED (A+/A) while honestly preserving 112DvO at Tier M (Dryad HTTP 401 gate). |
+| `DRIFT-67` | `SUITE_011E_V2_TRACK12_PORTABILITY_MANIFEST_AND_GRADER_UPGRADE` | Suite 011E v2.0.0 / 011E-R2 (011Ev0 + 011EvA-011EvBG, suite_011e/*.py, Programme_011E_v2_60Studies.ipynb, 011E_v2_SHA256_MANIFEST.json, docs/Suite_011E_v2_Master_Summary.md, tests/test_suite_011e.py) | **HIGH** | Grader v2.57.0 ingests all 60 live Suite 011E v2.0.0 studies across 1,358 total studies (66 suites, 1,099 new v11-v75 studies, 67 drift issues), verifying +7 Track 12 enter-genomics studies (011EvBA-011EvBG), 24 cgr-v2.grok.me Synapse Ledger sets (27/30 6-layer ACAT FDR<0.05), BrainSpan CR2 timing (18/20 Postnatal-vs-Prenatal FDR<0.05), 1 Mb physical LOLO, live GTEx v8 brain cis-eQTL Fieller-MR (13/25 genes; LRRK2 gated PP.H4=0.000869), enter_spatial B=999 laminar nulls (8/8 q=0.001), enter_ldsc LOBO + 59/72 BERM-R ACAT, live openFDA FAERS (21,043,907 reports) + 58 CT.gov v2 ASD trials + 5 enter-conjectures bridges, 76/76 audits PASS, 124 hypotheses, and 20 300-DPI figures. |
+| `DRIFT-68` | `SUITE_113A_R1_FAERS_DOUBLE_ENCODING_REPAIR_PORTABILITY_AND_GRADER_INTEGRATION` | Suite 113A-R1 (113Av0 + 113AvA-113AvAZ, suite_113a/*.py, Programme_113A_53Studies.ipynb, results/113A/113AvAV/113AvAV_results.json, results/113A/SHA256_MANIFEST.json, docs/Suite_113A_R1_Master_Summary.md, tests/test_suite_113a.py) | **HIGH** | Grader v2.58.0 ingests all 53 live Suite 113A-R1 PD studies across 1,411 total studies (67 suites, 1,152 new v11-v75 studies, 68 drift issues), verifying D30 MAGMA (19,203 genes, 121 FDR<0.05), D27 PD Dementia GWAS (6.15M SNPs, APOE HR=2.413 p=2.32e-15), 26 RNA-processing QTL targets missed by ge, GSE157783 midbrain snRNA-seq (41,435 nuclei, 2.36x microglia, 28.5x CADPS2+), D36 CSF GluCer falsification (N=274, p=0.2779), GSE99039->GSE6613 blood mimic collapse (AUROC=0.4655), live Open Targets v4 (8,994 PD targets), 5,130 CT.gov v2 PD trials, live repaired OpenFDA FAERS True-PS, 16 paradoxes, 80 hypotheses, 2,400-cell atlas, and 6 300-DPI figures. |
+| `DRIFT-69` | `SUITE_084E_V1_PORTABILITY_IMPORT_MKDIR_DUAL_MANIFEST_AND_GRADER_INTEGRATION` | Suite 084E v1.0.0 (084EvA-084EvAN, suite_084e/*.py, Programme_084E_40Studies_v1.ipynb, results/084E/SHA256_MANIFEST_084E.json, tests/test_suite_084e.py) | **MEDIUM** | Grader v2.59.0 ingests all 40 live Suite 084E v1.0.0 studies across 1,451 total studies (68 suites, 1,192 new v11-v75 studies, 69 drift issues), resolving 084CvH CCT/TRiC 8/8 essentiality (084EvB), GSE69914 stochastic epigenetic dispersion (1,392 variance-only CpGs, 084EvH), GSE161529 streaming recovery (428,024 cells / 69 profiles, 084EvJ), brain metastasis admixture (d=3.0492, 084EvAB) & 228.72x Myeloid neuroimmune enrichment (084EvAE), PAM50 circularity (0.9599 vs random 0.8927, 084EvAK), zero-leakage external pCR validation (I-SPY2 Delta AUROC=+0.0001, 084EvAI), internal RPPA increment (+0.0125 p=0.0343, 084EvAJ), 30 prespecified hypotheses (20 SUPPORTED, 7 PARTIAL, 3 REFUTED), 8 300-DPI figures, and 084EvAN audit PASS. |
+| `DRIFT-70` | `SUITE_109E_V1_PORTABILITY_IMPORT_MKDIR_DUAL_MANIFEST_AND_GRADER_INTEGRATION` | Suite 109E v1.0.0 (109EvA-109EvX, suite_109e/run_programme_109e.py, Programme_109E_24Studies.ipynb, results/109E/SHA256_MANIFEST_109E.json) | **RESOLVED** | Grader v2.60.0 ingests all 24 live Suite 109E v1.0.0 studies (17 LIVE_COMPLETED, 7 PARTIAL_LIVE_WITH_BOT_MISS) across 1,475 total studies (69 suites, 1,216 new v11-v76 studies) with live enter-connections v1.0.0 indexing. |

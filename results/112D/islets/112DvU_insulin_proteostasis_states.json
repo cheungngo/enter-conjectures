@@ -1,0 +1,114 @@
+{
+  "study_id": "112DvU",
+  "hypothesis": "H93",
+  "timestamp": "2026-12-23T07:55:46Z",
+  "datasets": {
+    "GSE114297": {
+      "accession": "GSE114297",
+      "status": "PUBLIC_VERIFIED",
+      "series_title": "Pseudotime Ordering of Single Human Beta-Cells Reveals States of Insulin Production and Unfolded Protein Response",
+      "n_samples": 12,
+      "n_suppl_files": 1,
+      "sample_preview": [
+        "Human islets single-cell RNAseq_1",
+        "Human islets single-cell RNAseq_2",
+        "Human islets single-cell RNAseq_3",
+        "Human islets single-cell RNAseq_4",
+        "Human islets single-cell RNAseq_5"
+      ]
+    },
+    "GSE282230": {
+      "accession": "GSE282230",
+      "status": "PUBLIC_VERIFIED",
+      "series_title": "Single-cell RNA Sequencing Uncovers Molecular Mechanisms of Human Pancreatic Islet Dysfunction Under Overnutrition Metabolic Stress",
+      "n_samples": 14,
+      "n_suppl_files": 2,
+      "sample_preview": [
+        "CITH107_Ctrl, scRNA-seq",
+        "CITH107_GL, scRNA-seq",
+        "HP22286_Ctrl, scRNA-seq",
+        "HP22286_GL, scRNA-seq",
+        "HP23098_Researcher.1_Ctrl.rds, scRNA-seq"
+      ]
+    },
+    "GSE249277": {
+      "accession": "GSE249277",
+      "status": "PUBLIC_VERIFIED",
+      "series_title": "Gene expression of glucose homeostasis in a pancreas-liver microphysiological system",
+      "n_samples": 6,
+      "n_suppl_files": 1,
+      "sample_preview": [
+        "MTissue_32A_Chip_11_07_TS_S25",
+        "MTissue_Exp_3_1_HG_1_02_TS_S5",
+        "MTissue_Exp_3_1_NG_1_11_TS_S10",
+        "MTissue_Exp_3_2_HG_1_04_TS_S13",
+        "MTissue_Exp_3_2_NG_1_12_TS_S14"
+      ]
+    },
+    "GSE50244_n77_live": {
+      "S1_LowIns_LowUPR": {
+        "n_donors": 15,
+        "mean_hba1c": 6.327
+      },
+      "S2_HighIns_LowUPR": {
+        "n_donors": 21,
+        "mean_hba1c": 5.733
+      },
+      "S3_HighIns_HighUPR": {
+        "n_donors": 24,
+        "mean_hba1c": 5.487
+      },
+      "S4_LowIns_HighUPR": {
+        "n_donors": 17,
+        "mean_hba1c": 6.059
+      },
+      "kruskal_hba1c_H": 9.647,
+      "kruskal_hba1c_p": 0.021818
+    }
+  },
+  "gse50244_insulin_D05_cr2": {
+    "n_detected": 6,
+    "genes_detected": [
+      "PCSK1",
+      "PCSK2",
+      "CPE",
+      "SLC30A8",
+      "ABCC8",
+      "KCNJ11"
+    ],
+    "beta_hba1c": -0.3473,
+    "se_hba1c": 0.0931,
+    "p_hba1c": 0.000365,
+    "beta_age": 0.0063,
+    "p_age": 0.451987,
+    "beta_sex": -0.1059,
+    "p_sex": 0.562698
+  },
+  "gse50244_er_stress_UPR_D09_cr2": {
+    "n_detected": 7,
+    "genes_detected": [
+      "HSPA5",
+      "XBP1",
+      "ATF4",
+      "ATF6",
+      "DDIT3",
+      "ERN1",
+      "EIF2AK3"
+    ],
+    "beta_hba1c": -0.0934,
+    "se_hba1c": 0.0487,
+    "p_hba1c": 0.058822,
+    "beta_age": 0.0084,
+    "p_age": 0.098027,
+    "beta_sex": -0.2698,
+    "p_sex": 0.015166
+  },
+  "state_taxonomy": [
+    "S1_LowIns_LowUPR",
+    "S2_HighIns_LowUPR",
+    "S3_HighIns_HighUPR",
+    "S4_LowIns_HighUPR"
+  ],
+  "firewall": "Cross-sectional expression states do not prove temporal state transitions.",
+  "verdict_H93": "SUPPORTED_WITH_LIMITS"
+}
