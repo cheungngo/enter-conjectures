@@ -60,59 +60,59 @@
 - Status: `PRIORITIZED` | Tier: `K1_ESTABLISHED` | Priority: `82.3` | Causal Status: `L1_EXPLORATORY`
 - Falsification Criteria: Independent multi-ancestry replication shows null effect (95% CI spans null) after cell-type deconvolution; Colocalization PP.H3 >= 0.80 with PP.H4 < 0.20 rules out shared causal variant
 
-### HYP-EC-0037: Investigate predicted unexplored link: Predicted unexplored bridge: EIF5A <-> PDCD1 (Adamic-Adar=2.88)
+### HYP-EC-0038: Investigate predicted unexplored link: Predicted unexplored bridge: EIF5A <-> PDCD1 (Adamic-Adar=2.88)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0038: Investigate predicted unexplored link: Predicted unexplored bridge: SRL <-> GENE:JPH2 (Adamic-Adar=3.58)
+### HYP-EC-0039: Investigate predicted unexplored link: Predicted unexplored bridge: SRL <-> GENE:JPH2 (Adamic-Adar=3.58)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0039: Investigate predicted unexplored link: Predicted unexplored bridge: SRL <-> GENE:IL7R (Adamic-Adar=3.23)
+### HYP-EC-0040: Investigate predicted unexplored link: Predicted unexplored bridge: SRL <-> GENE:IL7R (Adamic-Adar=3.23)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0040: Investigate predicted unexplored link: Predicted unexplored bridge: SRL <-> GENE:GLP1R (Adamic-Adar=2.88)
+### HYP-EC-0041: Investigate predicted unexplored link: Predicted unexplored bridge: SRL <-> GENE:GLP1R (Adamic-Adar=2.88)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0041: Investigate predicted unexplored link: Predicted unexplored bridge: NFKB1 <-> CCDC71L (Adamic-Adar=3.55)
+### HYP-EC-0042: Investigate predicted unexplored link: Predicted unexplored bridge: NFKB1 <-> CCDC71L (Adamic-Adar=3.55)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0042: Investigate predicted unexplored link: Predicted unexplored bridge: EIF5A <-> ODC1 (Adamic-Adar=3.80)
+### HYP-EC-0043: Investigate predicted unexplored link: Predicted unexplored bridge: EIF5A <-> ODC1 (Adamic-Adar=3.80)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0043: Investigate predicted unexplored link: Predicted unexplored bridge: DOHH <-> ODC1 (Adamic-Adar=3.47)
+### HYP-EC-0044: Investigate predicted unexplored link: Predicted unexplored bridge: DOHH <-> ODC1 (Adamic-Adar=3.47)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0044: Investigate predicted unexplored link: Predicted unexplored bridge: DOHH <-> GENE:NUP93 (Adamic-Adar=3.52)
+### HYP-EC-0045: Investigate predicted unexplored link: Predicted unexplored bridge: DOHH <-> GENE:NUP93 (Adamic-Adar=3.52)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0045: Investigate predicted unexplored link: Predicted unexplored bridge: EIF5A <-> GENE:ORAI1 (Adamic-Adar=3.20)
+### HYP-EC-0046: Investigate predicted unexplored link: Predicted unexplored bridge: EIF5A <-> GENE:ORAI1 (Adamic-Adar=3.20)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0046: Investigate predicted unexplored link: Predicted unexplored bridge: DOHH <-> GENE:ORAI1 (Adamic-Adar=2.87)
+### HYP-EC-0047: Investigate predicted unexplored link: Predicted unexplored bridge: DOHH <-> GENE:ORAI1 (Adamic-Adar=2.87)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0047: Investigate predicted unexplored link: Predicted unexplored bridge: GENE:NUP153 <-> CCDC71L (Adamic-Adar=3.19)
+### HYP-EC-0048: Investigate predicted unexplored link: Predicted unexplored bridge: GENE:NUP153 <-> CCDC71L (Adamic-Adar=3.19)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0048: Investigate predicted unexplored link: Predicted unexplored bridge: GENE:NUP93 <-> CCDC71L (Adamic-Adar=2.88)
+### HYP-EC-0049: Investigate predicted unexplored link: Predicted unexplored bridge: GENE:NUP93 <-> CCDC71L (Adamic-Adar=2.88)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0049: Investigate predicted unexplored link: Predicted unexplored bridge: GENE:IL7R <-> PDCD1 (Adamic-Adar=3.55)
+### HYP-EC-0050: Investigate predicted unexplored link: Predicted unexplored bridge: GENE:IL7R <-> PDCD1 (Adamic-Adar=3.55)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0050: Investigate predicted unexplored link: Predicted unexplored bridge: GENE:GLP1R <-> PDCD1 (Adamic-Adar=3.20)
+### HYP-EC-0051: Investigate predicted unexplored link: Predicted unexplored bridge: GENE:GLP1R <-> PDCD1 (Adamic-Adar=3.20)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 

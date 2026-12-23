@@ -1,11 +1,11 @@
-# Programme EC-2026 (`v54.0.0`) Unified Grading Master Report (`grader v2.60.0`)
+# Programme EC-2026 (`v54.0.0`) Unified Grading Master Report (`grader v2.61.0`)
 
-- **Generated (UTC)**: `2026-12-23T10:07:15Z`
+- **Generated (UTC)**: `2026-12-23T10:25:10Z`
 - **Governance**: `ENTER-SIS 4.4` (`TWO_AXIS_DECOUPLING=true`, `BAR_INCREMENT=0`, `bot_MISS != 0.0`)
-- **Total Coverage**: **1475 studies** across **69 suites** (**259** Core v1–v10 + **1216** New v11–v54), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
-- **Legacy & Cross-Suite Drift Issues Flagged**: **70** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 111DvH, 111DvS, 105BvC, 106BvD`)
+- **Total Coverage**: **1488 studies** across **70 suites** (**259** Core v1–v10 + **1229** New v11–v54), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
+- **Legacy & Cross-Suite Drift Issues Flagged**: **71** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 111DvH, 111DvS, 105BvC, 106BvD`)
 
-## 1. Suite-by-Suite Finding Tier Matrix (All 69 Suites, 1475 Studies)
+## 1. Suite-by-Suite Finding Tier Matrix (All 70 Suites, 1488 Studies)
 
 | Suite | Wave | N | A++ | A+ | A | B | C | D | X | U | M | Mean Priority |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -78,32 +78,33 @@
 | **113A** | NEW (v11-v75) | 53 | 0 | 27 | 0 | 21 | 0 | 4 | 0 | 0 | 1 | 79.2 |
 | **084E** | NEW (v11-v75) | 40 | 0 | 20 | 9 | 9 | 0 | 2 | 0 | 0 | 0 | 81.1 |
 | **109E** | NEW (v11-v75) | 24 | 0 | 5 | 14 | 3 | 0 | 1 | 0 | 0 | 1 | 78.1 |
+| **113B** | NEW (v11-v75) | 13 | 0 | 7 | 3 | 1 | 0 | 2 | 0 | 0 | 0 | 82.9 |
 
-## 2. Study-Level Distributions (Axis 1 — All 1475 Studies)
+## 2. Study-Level Distributions (Axis 1 — All 1488 Studies)
 
 | Execution Status | Count | | Audit Status | Count | | Rigor Tier | Count |
 | :--- | ---: | :---: | :--- | ---: | :---: | :--- | ---: |
-| `LIVE_COMPLETE` | 974 | | `CERTIFIED` | 1396 | | `S1_GOLD` | 1320 |
-| `PARTIAL_BOT_MISS` | 491 | | `GUARDED` | 22 | | `S2_HIGH` | 139 |
+| `LIVE_COMPLETE` | 981 | | `CERTIFIED` | 1408 | | `S1_GOLD` | 1333 |
+| `PARTIAL_BOT_MISS` | 497 | | `GUARDED` | 22 | | `S2_HIGH` | 139 |
 | `STAGED_COLAB` | 10 | | `CAPPED` | 25 | | `S3_STANDARD` | 5 |
-| | | | `CONFOUNDED` | 12 | | `S5_STAGED_ONLY` | 10 |
+| | | | `CONFOUNDED` | 13 | | `S5_STAGED_ONLY` | 10 |
 | | | | `UNAUDITED` | 20 | | | |
 
-## 3. Finding-Level Tier Totals (All 1475 Studies vs. 1216 New v11–v54 Studies vs. 342 Conjectures)
+## 3. Finding-Level Tier Totals (All 1488 Studies vs. 1229 New v11–v54 Studies vs. 342 Conjectures)
 
-| Finding Tier | All 1475 Studies | New 1216 Studies (`083E`–`011E`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
+| Finding Tier | All 1488 Studies | New 1229 Studies (`083E`–`011E`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
 | :---: | ---: | ---: | ---: |
 | **A++** | 0 | 0 | 0 |
-| **A+** | 598 | 548 | 0 |
-| **A** | 210 | 137 | 180 |
-| **B** | 367 | 336 | 53 |
+| **A+** | 605 | 555 | 0 |
+| **A** | 213 | 140 | 180 |
+| **B** | 368 | 337 | 53 |
 | **C** | 101 | 38 | 83 |
-| **D** | 111 | 93 | 5 |
+| **D** | 113 | 95 | 5 |
 | **X** | 20 | 3 | 4 |
 | **U** | 19 | 13 | 10 |
 | **M** | 49 | 48 | 7 |
 
-## 4. Spotlight: Top Findings from the 55 New Suites (`083E`–`011E`, 1216 Studies)
+## 4. Spotlight: Top Findings from the 55 New Suites (`083E`–`011E`, 1229 Studies)
 
 | Study | Suite | Tier | Confounder Flag | Novelty | Impact | Robustness | Priority | Claim Summary |
 | :--- | :--- | :---: | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -475,7 +476,7 @@
 | `106B-H47` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Integrated 96-module / 24-axis SCZ Molecular Resilience Atlas synthesizes multi- |
 | `106B-H48` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Two-Axis Automated Grader (S1-S4 x A+-M) and dual-mode pytest verify 100% determ |
 
-## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-70`)
+## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-71`)
 
 | Issue ID | Category | Affected Entity | Severity | Resolution |
 | :--- | :--- | :--- | :---: | :--- |
@@ -549,3 +550,4 @@
 | `DRIFT-68` | `SUITE_113A_R1_FAERS_DOUBLE_ENCODING_REPAIR_PORTABILITY_AND_GRADER_INTEGRATION` | Suite 113A-R1 (113Av0 + 113AvA-113AvAZ, suite_113a/*.py, Programme_113A_53Studies.ipynb, results/113A/113AvAV/113AvAV_results.json, results/113A/SHA256_MANIFEST.json, docs/Suite_113A_R1_Master_Summary.md, tests/test_suite_113a.py) | **HIGH** | Grader v2.58.0 ingests all 53 live Suite 113A-R1 PD studies across 1,411 total studies (67 suites, 1,152 new v11-v75 studies, 68 drift issues), verifying D30 MAGMA (19,203 genes, 121 FDR<0.05), D27 PD Dementia GWAS (6.15M SNPs, APOE HR=2.413 p=2.32e-15), 26 RNA-processing QTL targets missed by ge, GSE157783 midbrain snRNA-seq (41,435 nuclei, 2.36x microglia, 28.5x CADPS2+), D36 CSF GluCer falsification (N=274, p=0.2779), GSE99039->GSE6613 blood mimic collapse (AUROC=0.4655), live Open Targets v4 (8,994 PD targets), 5,130 CT.gov v2 PD trials, live repaired OpenFDA FAERS True-PS, 16 paradoxes, 80 hypotheses, 2,400-cell atlas, and 6 300-DPI figures. |
 | `DRIFT-69` | `SUITE_084E_V1_PORTABILITY_IMPORT_MKDIR_DUAL_MANIFEST_AND_GRADER_INTEGRATION` | Suite 084E v1.0.0 (084EvA-084EvAN, suite_084e/*.py, Programme_084E_40Studies_v1.ipynb, results/084E/SHA256_MANIFEST_084E.json, tests/test_suite_084e.py) | **MEDIUM** | Grader v2.59.0 ingests all 40 live Suite 084E v1.0.0 studies across 1,451 total studies (68 suites, 1,192 new v11-v75 studies, 69 drift issues), resolving 084CvH CCT/TRiC 8/8 essentiality (084EvB), GSE69914 stochastic epigenetic dispersion (1,392 variance-only CpGs, 084EvH), GSE161529 streaming recovery (428,024 cells / 69 profiles, 084EvJ), brain metastasis admixture (d=3.0492, 084EvAB) & 228.72x Myeloid neuroimmune enrichment (084EvAE), PAM50 circularity (0.9599 vs random 0.8927, 084EvAK), zero-leakage external pCR validation (I-SPY2 Delta AUROC=+0.0001, 084EvAI), internal RPPA increment (+0.0125 p=0.0343, 084EvAJ), 30 prespecified hypotheses (20 SUPPORTED, 7 PARTIAL, 3 REFUTED), 8 300-DPI figures, and 084EvAN audit PASS. |
 | `DRIFT-70` | `SUITE_109E_V1_PORTABILITY_IMPORT_MKDIR_DUAL_MANIFEST_AND_GRADER_INTEGRATION` | Suite 109E v1.0.0 (109EvA-109EvX, suite_109e/run_programme_109e.py, Programme_109E_24Studies.ipynb, results/109E/SHA256_MANIFEST_109E.json) | **RESOLVED** | Grader v2.60.0 ingests all 24 live Suite 109E v1.0.0 studies (17 LIVE_COMPLETED, 7 PARTIAL_LIVE_WITH_BOT_MISS) across 1,475 total studies (69 suites, 1,216 new v11-v76 studies) with live enter-connections v1.0.0 indexing. |
+| `DRIFT-71` | `SUITE_113B_R1_PORTABILITY_IMPORT_MKDIR_DUAL_MANIFEST_AND_GRADER_INTEGRATION` | Suite 113B-R1 v2.0.0 (113Bv0 + 113BvA-113BvL, suite_113b/*.py, Programme_113B_12Studies.ipynb, results/113B/SHA256_MANIFEST_113B.json) | **RESOLVED** | Grader v2.61.0 ingests all 13 live Suite 113B-R1 v2.0.0 modules across 1,488 total studies (70 suites, 1,229 new v11-v77 studies) with live enter-connections v1.0.0 indexing. |

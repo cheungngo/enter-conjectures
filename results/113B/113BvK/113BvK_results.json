@@ -1,0 +1,2055 @@
+{
+  "governance": {
+    "SUITE_ID": "113B",
+    "REVISION": "113B-R1",
+    "VERSION": "2.0.0",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "ACCOUNT_REQUIRED_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SAMPLE_OVERLAP_AUDIT": true,
+    "CELL_COMPOSITION_AUDIT": true,
+    "DRIVER_REMOVAL_AUDIT": true,
+    "MULTIPLE_TESTING_CORRECTION": true,
+    "PRESPECIFIED_HYPOTHESES": 20,
+    "RANDOM_SEED": 11302,
+    "PERMUTATION_NULLS": 1000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "FDR_THRESHOLD": 0.05,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT": true,
+    "DUAL_MODE_PYTEST": true,
+    "ALLOW_CLINICAL_EFFICACY_INFERENCE_FROM_OMICS": false,
+    "ALLOW_SYNTHETIC_DRUG_COMBINATIONS": false,
+    "ALLOW_FAERS_CAUSAL_INFERENCE": false,
+    "ALLOW_UNLINKED_PATIENT_LEVEL_INFERENCE": false
+  },
+  "study_id": "113BvK",
+  "title": "Cross-Disorder Psychiatric Brain Genomics (GSE53987) & PD Symptom ClinicalTrials.gov v2 Audit",
+  "gse53987_summary": {
+    "n_genes": 21753,
+    "n_samples": 205,
+    "disease_counts": {
+      "Control": 55,
+      "BD": 52,
+      "MDD": 50,
+      "SCZ": 48
+    },
+    "region_counts": {
+      "Striatum": 69,
+      "Hippocampus": 68,
+      "PFC": 68
+    }
+  },
+  "cross_disorder_PD_BA9_correlations": {
+    "PD_BA9_vs_MDD_PFC": {
+      "n_shared_modules": 29,
+      "spearman_rho": -0.364,
+      "p_value": 0.052211793642452445
+    },
+    "PD_BA9_vs_BD_PFC": {
+      "n_shared_modules": 29,
+      "spearman_rho": 0.4759,
+      "p_value": 0.009074818278750582
+    },
+    "PD_BA9_vs_SCZ_PFC": {
+      "n_shared_modules": 29,
+      "spearman_rho": 0.7744,
+      "p_value": 8.248966062786678e-07
+    }
+  },
+  "cgr01_500_null_audits": {
+    "CGR01_PFC_MDD": {
+      "observed_hedges_g": -0.1739,
+      "parametric_p": 0.6010619555963932,
+      "null_500_empirical_two_sided_p": 0.6248
+    },
+    "CGR01_PFC_SCZ": {
+      "observed_hedges_g": -1.0301,
+      "parametric_p": 0.0034172868018987105,
+      "null_500_empirical_two_sided_p": 0.022
+    }
+  },
+  "psychiatric_region_modules": {
+    "PFC": {
+      "MDD": {
+        "n_cases": 17,
+        "n_controls": 19,
+        "modules": [
+          {
+            "module": "CGR01_NMDA_AMPA_LTP",
+            "n_genes": 12,
+            "hedges_g": -0.1739,
+            "p_value": 0.6010619555963932,
+            "q_value": 0.973719
+          },
+          {
+            "module": "CGR02_DARPP32_STRIATAL",
+            "n_genes": 11,
+            "hedges_g": -0.5374,
+            "p_value": 0.11233998258562349,
+            "q_value": 0.478144
+          },
+          {
+            "module": "CGR03_BDNF_TRKB_CREB",
+            "n_genes": 12,
+            "hedges_g": -0.8426,
+            "p_value": 0.01605136639932242,
+            "q_value": 0.155163
+          },
+          {
+            "module": "CGR04_ASTRO_GLUTAMATE",
+            "n_genes": 15,
+            "hedges_g": -0.5531,
+            "p_value": 0.09834977094451564,
+            "q_value": 0.478144
+          },
+          {
+            "module": "CGR09_SIGMA1_ER_MITO",
+            "n_genes": 14,
+            "hedges_g": 0.0223,
+            "p_value": 0.9459064548997542,
+            "q_value": 0.973719
+          },
+          {
+            "module": "F01",
+            "n_genes": 29,
+            "hedges_g": -0.5338,
+            "p_value": 0.115414056328154,
+            "q_value": 0.478144
+          },
+          {
+            "module": "F02",
+            "n_genes": 28,
+            "hedges_g": -0.719,
+            "p_value": 0.03240165882923307,
+            "q_value": 0.234912
+          },
+          {
+            "module": "F03",
+            "n_genes": 28,
+            "hedges_g": -0.0491,
+            "p_value": 0.881878946659479,
+            "q_value": 0.973719
+          },
+          {
+            "module": "F04",
+            "n_genes": 28,
+            "hedges_g": -0.0284,
+            "p_value": 0.9322348064105364,
+            "q_value": 0.973719
+          },
+          {
+            "module": "F05",
+            "n_genes": 29,
+            "hedges_g": 0.3542,
+            "p_value": 0.29101806150396514,
+            "q_value": 0.7824
+          },
+          {
+            "module": "F06",
+            "n_genes": 22,
+            "hedges_g": -0.3587,
+            "p_value": 0.2811476773461483,
+            "q_value": 0.7824
+          },
+          {
+            "module": "F07",
+            "n_genes": 22,
+            "hedges_g": -1.0049,
+            "p_value": 0.003734138992692057,
+            "q_value": 0.10829
+          },
+          {
+            "module": "F08",
+            "n_genes": 25,
+            "hedges_g": -0.2854,
+            "p_value": 0.3983473241729989,
+            "q_value": 0.888621
+          },
+          {
+            "module": "F09",
+            "n_genes": 27,
+            "hedges_g": 0.1185,
+            "p_value": 0.7263229399282201,
+            "q_value": 0.973719
+          },
+          {
+            "module": "F10",
+            "n_genes": 28,
+            "hedges_g": -0.4867,
+            "p_value": 0.15006437823061453,
+            "q_value": 0.543983
+          },
+          {
+            "module": "F11",
+            "n_genes": 28,
+            "hedges_g": -0.9404,
+            "p_value": 0.0074962362511905726,
+            "q_value": 0.108695
+          },
+          {
+            "module": "F12",
+            "n_genes": 27,
+            "hedges_g": -0.0109,
+            "p_value": 0.9737192918554163,
+            "q_value": 0.973719
+          },
+          {
+            "module": "F13",
+            "n_genes": 126,
+            "hedges_g": 0.0872,
+            "p_value": 0.7905730549961815,
+            "q_value": 0.973719
+          },
+          {
+            "module": "F14",
+            "n_genes": 49,
+            "hedges_g": -0.1934,
+            "p_value": 0.5564268236920339,
+            "q_value": 0.973719
+          },
+          {
+            "module": "F15",
+            "n_genes": 27,
+            "hedges_g": -0.16,
+            "p_value": 0.6228347902417182,
+            "q_value": 0.973719
+          },
+          {
+            "module": "F16",
+            "n_genes": 25,
+            "hedges_g": -0.1037,
+            "p_value": 0.7557446294902055,
+            "q_value": 0.973719
+          },
+          {
+            "module": "F17",
+            "n_genes": 34,
+            "hedges_g": -0.1247,
+            "p_value": 0.7079389509306768,
+            "q_value": 0.973719
+          },
+          {
+            "module": "F18",
+            "n_genes": 29,
+            "hedges_g": -0.0577,
+            "p_value": 0.8601826377352229,
+            "q_value": 0.973719
+          },
+          {
+            "module": "F19",
+            "n_genes": 23,
+            "hedges_g": 0.0695,
+            "p_value": 0.8326273661612918,
+            "q_value": 0.973719
+          },
+          {
+            "module": "F20",
+            "n_genes": 26,
+            "hedges_g": -0.2896,
+            "p_value": 0.37719002989169526,
+            "q_value": 0.888621
+          },
+          {
+            "module": "F21",
+            "n_genes": 29,
+            "hedges_g": -0.1463,
+            "p_value": 0.6593107064405954,
+            "q_value": 0.973719
+          },
+          {
+            "module": "F22",
+            "n_genes": 25,
+            "hedges_g": 0.1345,
+            "p_value": 0.6858491830337208,
+            "q_value": 0.973719
+          },
+          {
+            "module": "F23",
+            "n_genes": 24,
+            "hedges_g": 0.1261,
+            "p_value": 0.6951178251346843,
+            "q_value": 0.973719
+          },
+          {
+            "module": "F24",
+            "n_genes": 29,
+            "hedges_g": -0.3406,
+            "p_value": 0.2967724337877895,
+            "q_value": 0.7824
+          }
+        ]
+      },
+      "BD": {
+        "n_cases": 17,
+        "n_controls": 19,
+        "modules": [
+          {
+            "module": "CGR01_NMDA_AMPA_LTP",
+            "n_genes": 12,
+            "hedges_g": -0.486,
+            "p_value": 0.1461339815810275,
+            "q_value": 0.492784
+          },
+          {
+            "module": "CGR02_DARPP32_STRIATAL",
+            "n_genes": 11,
+            "hedges_g": 0.1515,
+            "p_value": 0.6590069631146498,
+            "q_value": 0.835027
+          },
+          {
+            "module": "CGR03_BDNF_TRKB_CREB",
+            "n_genes": 12,
+            "hedges_g": -0.0636,
+            "p_value": 0.8525564311948384,
+            "q_value": 0.915709
+          },
+          {
+            "module": "CGR04_ASTRO_GLUTAMATE",
+            "n_genes": 15,
+            "hedges_g": 0.4517,
+            "p_value": 0.16858060544979486,
+            "q_value": 0.492784
+          },
+          {
+            "module": "CGR09_SIGMA1_ER_MITO",
+            "n_genes": 14,
+            "hedges_g": 0.2375,
+            "p_value": 0.47263957972299186,
+            "q_value": 0.721397
+          },
+          {
+            "module": "F01",
+            "n_genes": 29,
+            "hedges_g": -0.4619,
+            "p_value": 0.17155340190318047,
+            "q_value": 0.492784
+          },
+          {
+            "module": "F02",
+            "n_genes": 28,
+            "hedges_g": 0.109,
+            "p_value": 0.7408849721643782,
+            "q_value": 0.859427
+          },
+          {
+            "module": "F03",
+            "n_genes": 28,
+            "hedges_g": -0.2757,
+            "p_value": 0.40200934325283244,
+            "q_value": 0.685781
+          },
+          {
+            "module": "F04",
+            "n_genes": 28,
+            "hedges_g": -0.2412,
+            "p_value": 0.4682054659726065,
+            "q_value": 0.721397
+          },
+          {
+            "module": "F05",
+            "n_genes": 29,
+            "hedges_g": -0.4369,
+            "p_value": 0.18691803673073495,
+            "q_value": 0.492784
+          },
+          {
+            "module": "F06",
+            "n_genes": 22,
+            "hedges_g": 0.5557,
+            "p_value": 0.0914692301905495,
+            "q_value": 0.492784
+          },
+          {
+            "module": "F07",
+            "n_genes": 22,
+            "hedges_g": 0.2117,
+            "p_value": 0.519885069015843,
+            "q_value": 0.753833
+          },
+          {
+            "module": "F08",
+            "n_genes": 25,
+            "hedges_g": -0.5693,
+            "p_value": 0.0946221007093338,
+            "q_value": 0.492784
+          },
+          {
+            "module": "F09",
+            "n_genes": 27,
+            "hedges_g": 0.0174,
+            "p_value": 0.9586521786441682,
+            "q_value": 0.958652
+          },
+          {
+            "module": "F10",
+            "n_genes": 28,
+            "hedges_g": 0.0809,
+            "p_value": 0.8100940088035786,
+            "q_value": 0.903566
+          },
+          {
+            "module": "F11",
+            "n_genes": 28,
+            "hedges_g": -0.2926,
+            "p_value": 0.3877290200401119,
+            "q_value": 0.685781
+          },
+          {
+            "module": "F12",
+            "n_genes": 27,
+            "hedges_g": -0.2747,
+            "p_value": 0.40167836417141256,
+            "q_value": 0.685781
+          },
+          {
+            "module": "F13",
+            "n_genes": 126,
+            "hedges_g": -0.0351,
+            "p_value": 0.914542919576975,
+            "q_value": 0.947205
+          },
+          {
+            "module": "F14",
+            "n_genes": 49,
+            "hedges_g": -0.1506,
+            "p_value": 0.6467253275359788,
+            "q_value": 0.835027
+          },
+          {
+            "module": "F15",
+            "n_genes": 27,
+            "hedges_g": 0.3041,
+            "p_value": 0.3549720807796565,
+            "q_value": 0.685781
+          },
+          {
+            "module": "F16",
+            "n_genes": 25,
+            "hedges_g": 0.5211,
+            "p_value": 0.1243443727068363,
+            "q_value": 0.492784
+          },
+          {
+            "module": "F17",
+            "n_genes": 34,
+            "hedges_g": 0.8452,
+            "p_value": 0.014320036400089322,
+            "q_value": 0.415281
+          },
+          {
+            "module": "F18",
+            "n_genes": 29,
+            "hedges_g": -0.1181,
+            "p_value": 0.7180117185872524,
+            "q_value": 0.859427
+          },
+          {
+            "module": "F19",
+            "n_genes": 23,
+            "hedges_g": 0.2875,
+            "p_value": 0.38810521526669317,
+            "q_value": 0.685781
+          },
+          {
+            "module": "F20",
+            "n_genes": 26,
+            "hedges_g": 0.5371,
+            "p_value": 0.12156727839639037,
+            "q_value": 0.492784
+          },
+          {
+            "module": "F21",
+            "n_genes": 29,
+            "hedges_g": 0.5059,
+            "p_value": 0.12777658742131023,
+            "q_value": 0.492784
+          },
+          {
+            "module": "F22",
+            "n_genes": 25,
+            "hedges_g": -0.2938,
+            "p_value": 0.3756711297798082,
+            "q_value": 0.685781
+          },
+          {
+            "module": "F23",
+            "n_genes": 24,
+            "hedges_g": 0.1441,
+            "p_value": 0.6622627848128608,
+            "q_value": 0.835027
+          },
+          {
+            "module": "F24",
+            "n_genes": 29,
+            "hedges_g": -0.5351,
+            "p_value": 0.11418938033332492,
+            "q_value": 0.492784
+          }
+        ]
+      },
+      "SCZ": {
+        "n_cases": 15,
+        "n_controls": 19,
+        "modules": [
+          {
+            "module": "CGR01_NMDA_AMPA_LTP",
+            "n_genes": 12,
+            "hedges_g": -1.0301,
+            "p_value": 0.0034172868018987105,
+            "q_value": 0.023705
+          },
+          {
+            "module": "CGR02_DARPP32_STRIATAL",
+            "n_genes": 11,
+            "hedges_g": -0.3396,
+            "p_value": 0.3594176997395321,
+            "q_value": 0.473778
+          },
+          {
+            "module": "CGR03_BDNF_TRKB_CREB",
+            "n_genes": 12,
+            "hedges_g": -0.4899,
+            "p_value": 0.18478523751217432,
+            "q_value": 0.282041
+          },
+          {
+            "module": "CGR04_ASTRO_GLUTAMATE",
+            "n_genes": 15,
+            "hedges_g": 0.4539,
+            "p_value": 0.17876334076193898,
+            "q_value": 0.282041
+          },
+          {
+            "module": "CGR09_SIGMA1_ER_MITO",
+            "n_genes": 14,
+            "hedges_g": 0.3023,
+            "p_value": 0.382541030479686,
+            "q_value": 0.482334
+          },
+          {
+            "module": "F01",
+            "n_genes": 29,
+            "hedges_g": -1.1346,
+            "p_value": 0.0022900435112383215,
+            "q_value": 0.023034
+          },
+          {
+            "module": "F02",
+            "n_genes": 28,
+            "hedges_g": -1.086,
+            "p_value": 0.002382822394211871,
+            "q_value": 0.023034
+          },
+          {
+            "module": "F03",
+            "n_genes": 28,
+            "hedges_g": -0.7265,
+            "p_value": 0.03552854211541283,
+            "q_value": 0.085861
+          },
+          {
+            "module": "F04",
+            "n_genes": 28,
+            "hedges_g": -0.7739,
+            "p_value": 0.032715854767521924,
+            "q_value": 0.085861
+          },
+          {
+            "module": "F05",
+            "n_genes": 29,
+            "hedges_g": -0.8805,
+            "p_value": 0.012966018301088629,
+            "q_value": 0.062669
+          },
+          {
+            "module": "F06",
+            "n_genes": 22,
+            "hedges_g": 0.785,
+            "p_value": 0.01872607145259497,
+            "q_value": 0.070503
+          },
+          {
+            "module": "F07",
+            "n_genes": 22,
+            "hedges_g": -0.1283,
+            "p_value": 0.714638308518079,
+            "q_value": 0.82898
+          },
+          {
+            "module": "F08",
+            "n_genes": 25,
+            "hedges_g": -1.1034,
+            "p_value": 0.004087083885101423,
+            "q_value": 0.023705
+          },
+          {
+            "module": "F09",
+            "n_genes": 27,
+            "hedges_g": -0.4448,
+            "p_value": 0.2077224647969972,
+            "q_value": 0.301198
+          },
+          {
+            "module": "F10",
+            "n_genes": 28,
+            "hedges_g": 0.023,
+            "p_value": 0.9459715030143827,
+            "q_value": 0.954802
+          },
+          {
+            "module": "F11",
+            "n_genes": 28,
+            "hedges_g": -0.0359,
+            "p_value": 0.9192656608960419,
+            "q_value": 0.954802
+          },
+          {
+            "module": "F12",
+            "n_genes": 27,
+            "hedges_g": -1.2317,
+            "p_value": 0.0011191825386170715,
+            "q_value": 0.023034
+          },
+          {
+            "module": "F13",
+            "n_genes": 126,
+            "hedges_g": -0.6099,
+            "p_value": 0.0734829264330388,
+            "q_value": 0.152215
+          },
+          {
+            "module": "F14",
+            "n_genes": 49,
+            "hedges_g": -0.7642,
+            "p_value": 0.027159634434567124,
+            "q_value": 0.078763
+          },
+          {
+            "module": "F15",
+            "n_genes": 27,
+            "hedges_g": 0.0421,
+            "p_value": 0.9024467743616486,
+            "q_value": 0.954802
+          },
+          {
+            "module": "F16",
+            "n_genes": 25,
+            "hedges_g": 0.9331,
+            "p_value": 0.020261558713664935,
+            "q_value": 0.070503
+          },
+          {
+            "module": "F17",
+            "n_genes": 34,
+            "hedges_g": 0.523,
+            "p_value": 0.14009485482893613,
+            "q_value": 0.238985
+          },
+          {
+            "module": "F18",
+            "n_genes": 29,
+            "hedges_g": -0.5709,
+            "p_value": 0.10570211567662194,
+            "q_value": 0.191585
+          },
+          {
+            "module": "F19",
+            "n_genes": 23,
+            "hedges_g": -0.6057,
+            "p_value": 0.08683459678524798,
+            "q_value": 0.16788
+          },
+          {
+            "module": "F20",
+            "n_genes": 26,
+            "hedges_g": 0.7137,
+            "p_value": 0.06709630592972306,
+            "q_value": 0.149676
+          },
+          {
+            "module": "F21",
+            "n_genes": 29,
+            "hedges_g": -0.371,
+            "p_value": 0.27696836548085524,
+            "q_value": 0.38248
+          },
+          {
+            "module": "F22",
+            "n_genes": 25,
+            "hedges_g": -0.833,
+            "p_value": 0.02188036171372198,
+            "q_value": 0.070503
+          },
+          {
+            "module": "F23",
+            "n_genes": 24,
+            "hedges_g": -0.2461,
+            "p_value": 0.4865964968723464,
+            "q_value": 0.587971
+          },
+          {
+            "module": "F24",
+            "n_genes": 29,
+            "hedges_g": -0.0205,
+            "p_value": 0.9548021177328556,
+            "q_value": 0.954802
+          }
+        ]
+      }
+    },
+    "Striatum": {
+      "MDD": {
+        "n_cases": 16,
+        "n_controls": 18,
+        "modules": [
+          {
+            "module": "CGR01_NMDA_AMPA_LTP",
+            "n_genes": 12,
+            "hedges_g": -0.2405,
+            "p_value": 0.4935245320554068,
+            "q_value": 0.769524
+          },
+          {
+            "module": "CGR02_DARPP32_STRIATAL",
+            "n_genes": 11,
+            "hedges_g": -0.1623,
+            "p_value": 0.6445767928732951,
+            "q_value": 0.769524
+          },
+          {
+            "module": "CGR03_BDNF_TRKB_CREB",
+            "n_genes": 12,
+            "hedges_g": -0.4653,
+            "p_value": 0.1841135029499688,
+            "q_value": 0.769524
+          },
+          {
+            "module": "CGR04_ASTRO_GLUTAMATE",
+            "n_genes": 15,
+            "hedges_g": -0.2058,
+            "p_value": 0.5502445106076443,
+            "q_value": 0.769524
+          },
+          {
+            "module": "CGR09_SIGMA1_ER_MITO",
+            "n_genes": 14,
+            "hedges_g": 0.1224,
+            "p_value": 0.7164534536136269,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F01",
+            "n_genes": 29,
+            "hedges_g": -0.3845,
+            "p_value": 0.2776134255189809,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F02",
+            "n_genes": 28,
+            "hedges_g": 0.3072,
+            "p_value": 0.36211445260646347,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F03",
+            "n_genes": 28,
+            "hedges_g": -0.1903,
+            "p_value": 0.5800020925653897,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F04",
+            "n_genes": 28,
+            "hedges_g": -0.2719,
+            "p_value": 0.42830486527067213,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F05",
+            "n_genes": 29,
+            "hedges_g": -0.3314,
+            "p_value": 0.33542170356755385,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F06",
+            "n_genes": 22,
+            "hedges_g": -0.3738,
+            "p_value": 0.28609008546956555,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F07",
+            "n_genes": 22,
+            "hedges_g": -0.2796,
+            "p_value": 0.4173981300578541,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F08",
+            "n_genes": 25,
+            "hedges_g": -0.2012,
+            "p_value": 0.5650533295921956,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F09",
+            "n_genes": 27,
+            "hedges_g": -0.2045,
+            "p_value": 0.5606240903287256,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F10",
+            "n_genes": 28,
+            "hedges_g": -0.3005,
+            "p_value": 0.3746181750127058,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F11",
+            "n_genes": 28,
+            "hedges_g": -0.8307,
+            "p_value": 0.019508228205701177,
+            "q_value": 0.565739
+          },
+          {
+            "module": "F12",
+            "n_genes": 27,
+            "hedges_g": 0.0237,
+            "p_value": 0.9455043823484189,
+            "q_value": 0.945504
+          },
+          {
+            "module": "F13",
+            "n_genes": 126,
+            "hedges_g": -0.1849,
+            "p_value": 0.5883887354543591,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F14",
+            "n_genes": 49,
+            "hedges_g": 0.1834,
+            "p_value": 0.5868659810206327,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F15",
+            "n_genes": 27,
+            "hedges_g": -0.1282,
+            "p_value": 0.7083944909590818,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F16",
+            "n_genes": 25,
+            "hedges_g": 0.2863,
+            "p_value": 0.4094623418857365,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F17",
+            "n_genes": 34,
+            "hedges_g": 0.6604,
+            "p_value": 0.05917434976239711,
+            "q_value": 0.572019
+          },
+          {
+            "module": "F18",
+            "n_genes": 29,
+            "hedges_g": 0.4387,
+            "p_value": 0.19420024667638155,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F19",
+            "n_genes": 23,
+            "hedges_g": 0.2785,
+            "p_value": 0.40145928888743576,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F20",
+            "n_genes": 26,
+            "hedges_g": -0.1472,
+            "p_value": 0.6657150819666922,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F21",
+            "n_genes": 29,
+            "hedges_g": 0.4147,
+            "p_value": 0.2249059266021219,
+            "q_value": 0.769524
+          },
+          {
+            "module": "F22",
+            "n_genes": 25,
+            "hedges_g": 0.0428,
+            "p_value": 0.9022228099102882,
+            "q_value": 0.934445
+          },
+          {
+            "module": "F23",
+            "n_genes": 24,
+            "hedges_g": 0.6858,
+            "p_value": 0.04453179501973033,
+            "q_value": 0.572019
+          },
+          {
+            "module": "F24",
+            "n_genes": 29,
+            "hedges_g": -0.1393,
+            "p_value": 0.684944481794383,
+            "q_value": 0.769524
+          }
+        ]
+      },
+      "BD": {
+        "n_cases": 17,
+        "n_controls": 18,
+        "modules": [
+          {
+            "module": "CGR01_NMDA_AMPA_LTP",
+            "n_genes": 12,
+            "hedges_g": -0.1707,
+            "p_value": 0.6104706542616288,
+            "q_value": 0.942637
+          },
+          {
+            "module": "CGR02_DARPP32_STRIATAL",
+            "n_genes": 11,
+            "hedges_g": -0.0398,
+            "p_value": 0.9065493357540351,
+            "q_value": 0.942637
+          },
+          {
+            "module": "CGR03_BDNF_TRKB_CREB",
+            "n_genes": 12,
+            "hedges_g": -0.1164,
+            "p_value": 0.7320791836747444,
+            "q_value": 0.942637
+          },
+          {
+            "module": "CGR04_ASTRO_GLUTAMATE",
+            "n_genes": 15,
+            "hedges_g": -0.2707,
+            "p_value": 0.4237881676183799,
+            "q_value": 0.942637
+          },
+          {
+            "module": "CGR09_SIGMA1_ER_MITO",
+            "n_genes": 14,
+            "hedges_g": 0.0397,
+            "p_value": 0.9064817846265798,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F01",
+            "n_genes": 29,
+            "hedges_g": -0.2213,
+            "p_value": 0.5133409468071324,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F02",
+            "n_genes": 28,
+            "hedges_g": -0.2506,
+            "p_value": 0.4529520262159854,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F03",
+            "n_genes": 28,
+            "hedges_g": -0.1254,
+            "p_value": 0.7085904454982622,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F04",
+            "n_genes": 28,
+            "hedges_g": -0.1533,
+            "p_value": 0.6445738338454411,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F05",
+            "n_genes": 29,
+            "hedges_g": -0.2905,
+            "p_value": 0.3810717268706063,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F06",
+            "n_genes": 22,
+            "hedges_g": -0.3574,
+            "p_value": 0.2891803802680072,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F07",
+            "n_genes": 22,
+            "hedges_g": -0.1537,
+            "p_value": 0.6512449981311219,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F08",
+            "n_genes": 25,
+            "hedges_g": -0.1103,
+            "p_value": 0.7426510949248238,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F09",
+            "n_genes": 27,
+            "hedges_g": -0.2746,
+            "p_value": 0.4143030549374267,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F10",
+            "n_genes": 28,
+            "hedges_g": -0.3478,
+            "p_value": 0.3009906141265979,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F11",
+            "n_genes": 28,
+            "hedges_g": -0.1269,
+            "p_value": 0.7080166924340778,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F12",
+            "n_genes": 27,
+            "hedges_g": 0.145,
+            "p_value": 0.6651163970139087,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F13",
+            "n_genes": 126,
+            "hedges_g": -0.1259,
+            "p_value": 0.7079666277529346,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F14",
+            "n_genes": 49,
+            "hedges_g": -0.1472,
+            "p_value": 0.662544339884274,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F15",
+            "n_genes": 27,
+            "hedges_g": -0.1032,
+            "p_value": 0.7598733557280872,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F16",
+            "n_genes": 25,
+            "hedges_g": 0.1956,
+            "p_value": 0.5615432548244921,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F17",
+            "n_genes": 34,
+            "hedges_g": 0.2575,
+            "p_value": 0.44667463573888233,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F18",
+            "n_genes": 29,
+            "hedges_g": -0.1553,
+            "p_value": 0.6442228409902442,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F19",
+            "n_genes": 23,
+            "hedges_g": -0.025,
+            "p_value": 0.9403876946889611,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F20",
+            "n_genes": 26,
+            "hedges_g": 0.094,
+            "p_value": 0.7825954610579746,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F21",
+            "n_genes": 29,
+            "hedges_g": -0.0241,
+            "p_value": 0.9426372564938645,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F22",
+            "n_genes": 25,
+            "hedges_g": 0.0871,
+            "p_value": 0.7952142212670305,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F23",
+            "n_genes": 24,
+            "hedges_g": 0.065,
+            "p_value": 0.8446206601288381,
+            "q_value": 0.942637
+          },
+          {
+            "module": "F24",
+            "n_genes": 29,
+            "hedges_g": -0.5008,
+            "p_value": 0.1447243663360355,
+            "q_value": 0.942637
+          }
+        ]
+      },
+      "SCZ": {
+        "n_cases": 18,
+        "n_controls": 18,
+        "modules": [
+          {
+            "module": "CGR01_NMDA_AMPA_LTP",
+            "n_genes": 12,
+            "hedges_g": -0.4873,
+            "p_value": 0.14531380684234516,
+            "q_value": 0.234117
+          },
+          {
+            "module": "CGR02_DARPP32_STRIATAL",
+            "n_genes": 11,
+            "hedges_g": -0.592,
+            "p_value": 0.0804239118731338,
+            "q_value": 0.199664
+          },
+          {
+            "module": "CGR03_BDNF_TRKB_CREB",
+            "n_genes": 12,
+            "hedges_g": 0.3292,
+            "p_value": 0.32112737932418683,
+            "q_value": 0.443462
+          },
+          {
+            "module": "CGR04_ASTRO_GLUTAMATE",
+            "n_genes": 15,
+            "hedges_g": -0.4578,
+            "p_value": 0.16936811310491368,
+            "q_value": 0.258509
+          },
+          {
+            "module": "CGR09_SIGMA1_ER_MITO",
+            "n_genes": 14,
+            "hedges_g": -0.0451,
+            "p_value": 0.8910353007300097,
+            "q_value": 0.935971
+          },
+          {
+            "module": "F01",
+            "n_genes": 29,
+            "hedges_g": -0.6632,
+            "p_value": 0.05025552647440203,
+            "q_value": 0.199664
+          },
+          {
+            "module": "F02",
+            "n_genes": 28,
+            "hedges_g": -0.1577,
+            "p_value": 0.6318039311801462,
+            "q_value": 0.757389
+          },
+          {
+            "module": "F03",
+            "n_genes": 28,
+            "hedges_g": -0.6186,
+            "p_value": 0.06795381451185524,
+            "q_value": 0.199664
+          },
+          {
+            "module": "F04",
+            "n_genes": 28,
+            "hedges_g": -0.525,
+            "p_value": 0.11706675489318726,
+            "q_value": 0.212183
+          },
+          {
+            "module": "F05",
+            "n_genes": 29,
+            "hedges_g": -0.6888,
+            "p_value": 0.04250513116711121,
+            "q_value": 0.199664
+          },
+          {
+            "module": "F06",
+            "n_genes": 22,
+            "hedges_g": -0.164,
+            "p_value": 0.6180883472126675,
+            "q_value": 0.757389
+          },
+          {
+            "module": "F07",
+            "n_genes": 22,
+            "hedges_g": -0.615,
+            "p_value": 0.0706717887169899,
+            "q_value": 0.199664
+          },
+          {
+            "module": "F08",
+            "n_genes": 25,
+            "hedges_g": -0.9047,
+            "p_value": 0.009862418928555574,
+            "q_value": 0.199664
+          },
+          {
+            "module": "F09",
+            "n_genes": 27,
+            "hedges_g": -0.767,
+            "p_value": 0.026171478179455077,
+            "q_value": 0.199664
+          },
+          {
+            "module": "F10",
+            "n_genes": 28,
+            "hedges_g": -0.0397,
+            "p_value": 0.903695969920663,
+            "q_value": 0.935971
+          },
+          {
+            "module": "F11",
+            "n_genes": 28,
+            "hedges_g": 0.0103,
+            "p_value": 0.975093070983469,
+            "q_value": 0.975093
+          },
+          {
+            "module": "F12",
+            "n_genes": 27,
+            "hedges_g": -0.5519,
+            "p_value": 0.10270837171941825,
+            "q_value": 0.212183
+          },
+          {
+            "module": "F13",
+            "n_genes": 126,
+            "hedges_g": -0.73,
+            "p_value": 0.033653689056705016,
+            "q_value": 0.199664
+          },
+          {
+            "module": "F14",
+            "n_genes": 49,
+            "hedges_g": -0.7146,
+            "p_value": 0.03709519207728546,
+            "q_value": 0.199664
+          },
+          {
+            "module": "F15",
+            "n_genes": 27,
+            "hedges_g": -0.2583,
+            "p_value": 0.4356816298910239,
+            "q_value": 0.574308
+          },
+          {
+            "module": "F16",
+            "n_genes": 25,
+            "hedges_g": 0.5195,
+            "p_value": 0.12654266730185867,
+            "q_value": 0.215867
+          },
+          {
+            "module": "F17",
+            "n_genes": 34,
+            "hedges_g": 0.091,
+            "p_value": 0.7821307012040405,
+            "q_value": 0.872377
+          },
+          {
+            "module": "F18",
+            "n_genes": 29,
+            "hedges_g": -0.5852,
+            "p_value": 0.0826196032351805,
+            "q_value": 0.199664
+          },
+          {
+            "module": "F19",
+            "n_genes": 23,
+            "hedges_g": -0.7357,
+            "p_value": 0.03095881390318262,
+            "q_value": 0.199664
+          },
+          {
+            "module": "F20",
+            "n_genes": 26,
+            "hedges_g": 0.3866,
+            "p_value": 0.24826327246113183,
+            "q_value": 0.359982
+          },
+          {
+            "module": "F21",
+            "n_genes": 29,
+            "hedges_g": -0.5324,
+            "p_value": 0.11390437494953304,
+            "q_value": 0.212183
+          },
+          {
+            "module": "F22",
+            "n_genes": 25,
+            "hedges_g": -0.6085,
+            "p_value": 0.07411080780387878,
+            "q_value": 0.199664
+          },
+          {
+            "module": "F23",
+            "n_genes": 24,
+            "hedges_g": -0.1479,
+            "p_value": 0.6529212002328328,
+            "q_value": 0.757389
+          },
+          {
+            "module": "F24",
+            "n_genes": 29,
+            "hedges_g": -0.5319,
+            "p_value": 0.11400149478139517,
+            "q_value": 0.212183
+          }
+        ]
+      }
+    },
+    "Hippocampus": {
+      "MDD": {
+        "n_cases": 17,
+        "n_controls": 18,
+        "modules": [
+          {
+            "module": "CGR01_NMDA_AMPA_LTP",
+            "n_genes": 12,
+            "hedges_g": -0.0426,
+            "p_value": 0.9006393930934622,
+            "q_value": 0.999246
+          },
+          {
+            "module": "CGR02_DARPP32_STRIATAL",
+            "n_genes": 11,
+            "hedges_g": 0.3473,
+            "p_value": 0.30369302598647835,
+            "q_value": 0.999246
+          },
+          {
+            "module": "CGR03_BDNF_TRKB_CREB",
+            "n_genes": 12,
+            "hedges_g": -0.6346,
+            "p_value": 0.0728318937507622,
+            "q_value": 0.999246
+          },
+          {
+            "module": "CGR04_ASTRO_GLUTAMATE",
+            "n_genes": 15,
+            "hedges_g": -0.0675,
+            "p_value": 0.8409627948573483,
+            "q_value": 0.999246
+          },
+          {
+            "module": "CGR09_SIGMA1_ER_MITO",
+            "n_genes": 14,
+            "hedges_g": 0.0814,
+            "p_value": 0.8080698787994474,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F01",
+            "n_genes": 29,
+            "hedges_g": -0.1881,
+            "p_value": 0.5823090911345669,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F02",
+            "n_genes": 28,
+            "hedges_g": -0.1883,
+            "p_value": 0.5785418631246935,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F03",
+            "n_genes": 28,
+            "hedges_g": -0.0003,
+            "p_value": 0.9992458262410919,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F04",
+            "n_genes": 28,
+            "hedges_g": -0.0469,
+            "p_value": 0.890343602440111,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F05",
+            "n_genes": 29,
+            "hedges_g": -0.1297,
+            "p_value": 0.7038016415828185,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F06",
+            "n_genes": 22,
+            "hedges_g": -0.2692,
+            "p_value": 0.4286925129162662,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F07",
+            "n_genes": 22,
+            "hedges_g": -0.0047,
+            "p_value": 0.9888312789767175,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F08",
+            "n_genes": 25,
+            "hedges_g": -0.3137,
+            "p_value": 0.3601712132852536,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F09",
+            "n_genes": 27,
+            "hedges_g": -0.1636,
+            "p_value": 0.6313709202746481,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F10",
+            "n_genes": 28,
+            "hedges_g": -0.2195,
+            "p_value": 0.5085361115242083,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F11",
+            "n_genes": 28,
+            "hedges_g": 0.2738,
+            "p_value": 0.41496079158031085,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F12",
+            "n_genes": 27,
+            "hedges_g": -0.137,
+            "p_value": 0.6863380594390267,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F13",
+            "n_genes": 126,
+            "hedges_g": -0.1299,
+            "p_value": 0.6948146023936841,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F14",
+            "n_genes": 49,
+            "hedges_g": 0.0668,
+            "p_value": 0.8401926131593904,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F15",
+            "n_genes": 27,
+            "hedges_g": -0.1514,
+            "p_value": 0.6482266864770599,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F16",
+            "n_genes": 25,
+            "hedges_g": -0.004,
+            "p_value": 0.9904870436342105,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F17",
+            "n_genes": 34,
+            "hedges_g": 0.0568,
+            "p_value": 0.8660848718628197,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F18",
+            "n_genes": 29,
+            "hedges_g": -0.176,
+            "p_value": 0.5962577720558774,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F19",
+            "n_genes": 23,
+            "hedges_g": 0.0552,
+            "p_value": 0.8672690407996368,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F20",
+            "n_genes": 26,
+            "hedges_g": -0.3044,
+            "p_value": 0.36290821512626514,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F21",
+            "n_genes": 29,
+            "hedges_g": -0.0762,
+            "p_value": 0.8190792301750627,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F22",
+            "n_genes": 25,
+            "hedges_g": -0.1085,
+            "p_value": 0.748504332187556,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F23",
+            "n_genes": 24,
+            "hedges_g": 0.0814,
+            "p_value": 0.8073620417083389,
+            "q_value": 0.999246
+          },
+          {
+            "module": "F24",
+            "n_genes": 29,
+            "hedges_g": -0.5367,
+            "p_value": 0.11640517846897977,
+            "q_value": 0.999246
+          }
+        ]
+      },
+      "BD": {
+        "n_cases": 18,
+        "n_controls": 18,
+        "modules": [
+          {
+            "module": "CGR01_NMDA_AMPA_LTP",
+            "n_genes": 12,
+            "hedges_g": -0.1444,
+            "p_value": 0.6610641708278303,
+            "q_value": 0.871403
+          },
+          {
+            "module": "CGR02_DARPP32_STRIATAL",
+            "n_genes": 11,
+            "hedges_g": 0.4174,
+            "p_value": 0.20967169741322358,
+            "q_value": 0.519416
+          },
+          {
+            "module": "CGR03_BDNF_TRKB_CREB",
+            "n_genes": 12,
+            "hedges_g": -0.427,
+            "p_value": 0.20414839136779,
+            "q_value": 0.519416
+          },
+          {
+            "module": "CGR04_ASTRO_GLUTAMATE",
+            "n_genes": 15,
+            "hedges_g": -0.0401,
+            "p_value": 0.9028154156920309,
+            "q_value": 0.935059
+          },
+          {
+            "module": "CGR09_SIGMA1_ER_MITO",
+            "n_genes": 14,
+            "hedges_g": 0.0021,
+            "p_value": 0.9948127870471309,
+            "q_value": 0.994813
+          },
+          {
+            "module": "F01",
+            "n_genes": 29,
+            "hedges_g": -0.4845,
+            "p_value": 0.14772236940645558,
+            "q_value": 0.519416
+          },
+          {
+            "module": "F02",
+            "n_genes": 28,
+            "hedges_g": -0.5761,
+            "p_value": 0.0869589491134368,
+            "q_value": 0.519416
+          },
+          {
+            "module": "F03",
+            "n_genes": 28,
+            "hedges_g": -0.3921,
+            "p_value": 0.2378935700613008,
+            "q_value": 0.519416
+          },
+          {
+            "module": "F04",
+            "n_genes": 28,
+            "hedges_g": -0.187,
+            "p_value": 0.5703544495980934,
+            "q_value": 0.855318
+          },
+          {
+            "module": "F05",
+            "n_genes": 29,
+            "hedges_g": -0.4832,
+            "p_value": 0.147798740263798,
+            "q_value": 0.519416
+          },
+          {
+            "module": "F06",
+            "n_genes": 22,
+            "hedges_g": -0.0496,
+            "p_value": 0.8799522408544294,
+            "q_value": 0.935059
+          },
+          {
+            "module": "F07",
+            "n_genes": 22,
+            "hedges_g": -0.1257,
+            "p_value": 0.702304079848876,
+            "q_value": 0.885514
+          },
+          {
+            "module": "F08",
+            "n_genes": 25,
+            "hedges_g": -0.7851,
+            "p_value": 0.02250345733637938,
+            "q_value": 0.519416
+          },
+          {
+            "module": "F09",
+            "n_genes": 27,
+            "hedges_g": -0.3385,
+            "p_value": 0.3064153428526842,
+            "q_value": 0.573868
+          },
+          {
+            "module": "F10",
+            "n_genes": 28,
+            "hedges_g": -0.2374,
+            "p_value": 0.4714364047850026,
+            "q_value": 0.759536
+          },
+          {
+            "module": "F11",
+            "n_genes": 28,
+            "hedges_g": 0.3808,
+            "p_value": 0.25075233143512476,
+            "q_value": 0.519416
+          },
+          {
+            "module": "F12",
+            "n_genes": 27,
+            "hedges_g": -0.5058,
+            "p_value": 0.13012488461568425,
+            "q_value": 0.519416
+          },
+          {
+            "module": "F13",
+            "n_genes": 126,
+            "hedges_g": -0.3959,
+            "p_value": 0.23294492528710786,
+            "q_value": 0.519416
+          },
+          {
+            "module": "F14",
+            "n_genes": 49,
+            "hedges_g": -0.3045,
+            "p_value": 0.3572020441646061,
+            "q_value": 0.609345
+          },
+          {
+            "module": "F15",
+            "n_genes": 27,
+            "hedges_g": -0.0825,
+            "p_value": 0.801892840045693,
+            "q_value": 0.930196
+          },
+          {
+            "module": "F16",
+            "n_genes": 25,
+            "hedges_g": 0.3321,
+            "p_value": 0.3166166065235214,
+            "q_value": 0.573868
+          },
+          {
+            "module": "F17",
+            "n_genes": 34,
+            "hedges_g": 0.056,
+            "p_value": 0.8647734546854151,
+            "q_value": 0.935059
+          },
+          {
+            "module": "F18",
+            "n_genes": 29,
+            "hedges_g": -0.5115,
+            "p_value": 0.1274989831942166,
+            "q_value": 0.519416
+          },
+          {
+            "module": "F19",
+            "n_genes": 23,
+            "hedges_g": -0.5142,
+            "p_value": 0.12444799419295036,
+            "q_value": 0.519416
+          },
+          {
+            "module": "F20",
+            "n_genes": 26,
+            "hedges_g": -0.1781,
+            "p_value": 0.5898746897675314,
+            "q_value": 0.855318
+          },
+          {
+            "module": "F21",
+            "n_genes": 29,
+            "hedges_g": -0.1563,
+            "p_value": 0.6346549266907062,
+            "q_value": 0.871403
+          },
+          {
+            "module": "F22",
+            "n_genes": 25,
+            "hedges_g": -0.4451,
+            "p_value": 0.18168323955554788,
+            "q_value": 0.519416
+          },
+          {
+            "module": "F23",
+            "n_genes": 24,
+            "hedges_g": 0.1058,
+            "p_value": 0.7475902550953579,
+            "q_value": 0.903338
+          },
+          {
+            "module": "F24",
+            "n_genes": 29,
+            "hedges_g": -0.4419,
+            "p_value": 0.187658282743352,
+            "q_value": 0.519416
+          }
+        ]
+      },
+      "SCZ": {
+        "n_cases": 15,
+        "n_controls": 18,
+        "modules": [
+          {
+            "module": "CGR01_NMDA_AMPA_LTP",
+            "n_genes": 12,
+            "hedges_g": -0.2406,
+            "p_value": 0.5129412091551333,
+            "q_value": 0.67615
+          },
+          {
+            "module": "CGR02_DARPP32_STRIATAL",
+            "n_genes": 11,
+            "hedges_g": 0.1287,
+            "p_value": 0.7025437261697282,
+            "q_value": 0.814951
+          },
+          {
+            "module": "CGR03_BDNF_TRKB_CREB",
+            "n_genes": 12,
+            "hedges_g": -0.78,
+            "p_value": 0.04343845597135575,
+            "q_value": 0.096901
+          },
+          {
+            "module": "CGR04_ASTRO_GLUTAMATE",
+            "n_genes": 15,
+            "hedges_g": -0.2784,
+            "p_value": 0.4285760073521273,
+            "q_value": 0.591843
+          },
+          {
+            "module": "CGR09_SIGMA1_ER_MITO",
+            "n_genes": 14,
+            "hedges_g": -0.5675,
+            "p_value": 0.1234184298186119,
+            "q_value": 0.210537
+          },
+          {
+            "module": "F01",
+            "n_genes": 29,
+            "hedges_g": -0.8812,
+            "p_value": 0.021567301137826095,
+            "q_value": 0.056859
+          },
+          {
+            "module": "F02",
+            "n_genes": 28,
+            "hedges_g": -0.5463,
+            "p_value": 0.13472777702355174,
+            "q_value": 0.217061
+          },
+          {
+            "module": "F03",
+            "n_genes": 28,
+            "hedges_g": -0.7666,
+            "p_value": 0.03648797874407647,
+            "q_value": 0.088179
+          },
+          {
+            "module": "F04",
+            "n_genes": 28,
+            "hedges_g": -0.3804,
+            "p_value": 0.3018649182708715,
+            "q_value": 0.437704
+          },
+          {
+            "module": "F05",
+            "n_genes": 29,
+            "hedges_g": -1.0094,
+            "p_value": 0.00933104576473082,
+            "q_value": 0.030067
+          },
+          {
+            "module": "F06",
+            "n_genes": 22,
+            "hedges_g": 0.01,
+            "p_value": 0.9772157779888366,
+            "q_value": 0.981917
+          },
+          {
+            "module": "F07",
+            "n_genes": 22,
+            "hedges_g": -1.1148,
+            "p_value": 0.0033755289828617144,
+            "q_value": 0.012236
+          },
+          {
+            "module": "F08",
+            "n_genes": 25,
+            "hedges_g": -1.555,
+            "p_value": 0.0002970659475361408,
+            "q_value": 0.004307
+          },
+          {
+            "module": "F09",
+            "n_genes": 27,
+            "hedges_g": -0.9691,
+            "p_value": 0.01266287678591154,
+            "q_value": 0.036722
+          },
+          {
+            "module": "F10",
+            "n_genes": 28,
+            "hedges_g": -0.0376,
+            "p_value": 0.9160853339278558,
+            "q_value": 0.981917
+          },
+          {
+            "module": "F11",
+            "n_genes": 28,
+            "hedges_g": 0.1818,
+            "p_value": 0.6101717151003722,
+            "q_value": 0.737291
+          },
+          {
+            "module": "F12",
+            "n_genes": 27,
+            "hedges_g": -1.3011,
+            "p_value": 0.0008198477302333554,
+            "q_value": 0.004755
+          },
+          {
+            "module": "F13",
+            "n_genes": 126,
+            "hedges_g": -1.3169,
+            "p_value": 0.000614335427203391,
+            "q_value": 0.004755
+          },
+          {
+            "module": "F14",
+            "n_genes": 49,
+            "hedges_g": -1.2075,
+            "p_value": 0.0014437608755341598,
+            "q_value": 0.006978
+          },
+          {
+            "module": "F15",
+            "n_genes": 27,
+            "hedges_g": -0.6873,
+            "p_value": 0.06707484821981438,
+            "q_value": 0.129678
+          },
+          {
+            "module": "F16",
+            "n_genes": 25,
+            "hedges_g": 0.4739,
+            "p_value": 0.2114455206963057,
+            "q_value": 0.322733
+          },
+          {
+            "module": "F17",
+            "n_genes": 34,
+            "hedges_g": -0.5964,
+            "p_value": 0.10795556734014962,
+            "q_value": 0.195669
+          },
+          {
+            "module": "F18",
+            "n_genes": 29,
+            "hedges_g": -1.1676,
+            "p_value": 0.0024574961410690583,
+            "q_value": 0.010181
+          },
+          {
+            "module": "F19",
+            "n_genes": 23,
+            "hedges_g": -1.5289,
+            "p_value": 8.803949908988493e-05,
+            "q_value": 0.002553
+          },
+          {
+            "module": "F20",
+            "n_genes": 26,
+            "hedges_g": -0.067,
+            "p_value": 0.8566443275975146,
+            "q_value": 0.955488
+          },
+          {
+            "module": "F21",
+            "n_genes": 29,
+            "hedges_g": -0.6574,
+            "p_value": 0.056461088596583206,
+            "q_value": 0.116955
+          },
+          {
+            "module": "F22",
+            "n_genes": 25,
+            "hedges_g": -1.3237,
+            "p_value": 0.0007007749912489484,
+            "q_value": 0.004755
+          },
+          {
+            "module": "F23",
+            "n_genes": 24,
+            "hedges_g": -0.0079,
+            "p_value": 0.9819170185813497,
+            "q_value": 0.981917
+          },
+          {
+            "module": "F24",
+            "n_genes": 29,
+            "hedges_g": -0.1931,
+            "p_value": 0.6054632193063682,
+            "q_value": 0.737291
+          }
+        ]
+      }
+    }
+  },
+  "clinicaltrials_v2_pd_domains": {
+    "PD_depression": {
+      "query": "Parkinson disease depression",
+      "total_registered_trials": 120,
+      "sampled_n": 100,
+      "completed_with_posted_results_in_sample": 15,
+      "phase_counts": {
+        "NA": 71,
+        "PHASE1": 5,
+        "PHASE2": 14,
+        "PHASE4": 8,
+        "PHASE3": 3,
+        "EARLY_PHASE1": 1
+      },
+      "cgr_drug_mentions_in_sample": {
+        "pimavanserin": 2,
+        "ketamine": 2
+      },
+      "clinical_evidence_grade": "C1_PHASE3_COMPLETED_RESULTS"
+    },
+    "PD_apathy": {
+      "query": "Parkinson disease apathy",
+      "total_registered_trials": 23,
+      "sampled_n": 23,
+      "completed_with_posted_results_in_sample": 2,
+      "phase_counts": {
+        "NA": 16,
+        "PHASE2": 2,
+        "PHASE1": 1,
+        "PHASE4": 3,
+        "PHASE3": 2
+      },
+      "cgr_drug_mentions_in_sample": {},
+      "clinical_evidence_grade": "C2_PHASE2_3_RESULTS_AVAILABLE"
+    },
+    "PD_dyskinesia": {
+      "query": "Parkinson disease dyskinesia",
+      "total_registered_trials": 333,
+      "sampled_n": 100,
+      "completed_with_posted_results_in_sample": 17,
+      "phase_counts": {
+        "PHASE1": 6,
+        "NA": 62,
+        "PHASE2": 21,
+        "PHASE3": 13,
+        "PHASE4": 3
+      },
+      "cgr_drug_mentions_in_sample": {
+        "safinamide": 1,
+        "amantadine": 2
+      },
+      "clinical_evidence_grade": "C1_PHASE3_COMPLETED_RESULTS"
+    },
+    "PD_cognitive_impairment": {
+      "query": "Parkinson disease cognitive impairment dementia",
+      "total_registered_trials": 66,
+      "sampled_n": 66,
+      "completed_with_posted_results_in_sample": 7,
+      "phase_counts": {
+        "NA": 51,
+        "PHASE2": 9,
+        "PHASE4": 3,
+        "PHASE1": 4,
+        "EARLY_PHASE1": 1
+      },
+      "cgr_drug_mentions_in_sample": {
+        "memantine": 1
+      },
+      "clinical_evidence_grade": "C2_PHASE2_3_RESULTS_AVAILABLE"
+    },
+    "PD_hallucinations_psychosis": {
+      "query": "Parkinson disease hallucinations psychosis",
+      "total_registered_trials": 12,
+      "sampled_n": 12,
+      "completed_with_posted_results_in_sample": 1,
+      "phase_counts": {
+        "NA": 5,
+        "PHASE3": 1,
+        "PHASE4": 1,
+        "PHASE2": 1,
+        "PHASE1": 3,
+        "EARLY_PHASE1": 1
+      },
+      "cgr_drug_mentions_in_sample": {
+        "pimavanserin": 3
+      },
+      "clinical_evidence_grade": "C2_PHASE2_3_RESULTS_AVAILABLE"
+    }
+  }
+}

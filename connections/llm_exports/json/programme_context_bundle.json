@@ -1,98 +1,90 @@
 {
   "provenance": {
     "source_repository": "cheungngo/enter-conjectures",
-    "source_release": "v76.0.0",
+    "source_release": "v77.0.0",
     "source_commit": "a0ef644527c2bded56cf6ddd4e2ac432c12aa4f6",
-    "grader_version": "v2.60.0",
-    "generated_utc": "2026-12-23T10:07:31Z",
+    "grader_version": "v2.61.0",
+    "generated_utc": "2026-12-23T10:25:10Z",
     "ingestion_mode": "full",
     "verification_status": "VERIFIED",
     "counts": {
-      "studies": 1475,
-      "suites": 69,
-      "drift_issues": 70
+      "studies": 1488,
+      "suites": 70,
+      "drift_issues": 71
     },
     "artifacts": [
       {
         "role": "readme",
         "path": "README.md",
-        "sha256": "2d5d6d63f1ff5ed25c22970572d889c4ba7ec5f90eb2df2721208b562191a510",
-        "bytes": 543335
+        "sha256": "81f785b13c33aee08dfc66bf11e5aed6a271650d49900914c8c4be0e0c6c7530",
+        "bytes": 549729
       },
       {
         "role": "pyproject",
         "path": "pyproject.toml",
-        "sha256": "b8a2d5d2afa628228c3beab841701546eca5b7daa7248afa4d3e5aaa172cb2a1",
-        "bytes": 957
+        "sha256": "fc5386c087260a016d3ed69263bafd0fbb6e9913ff2d8b5f64eb101d42498318",
+        "bytes": 1070
       },
       {
         "role": "study_grades",
-        "path": "results/grader/study_grades_1475.json",
-        "sha256": "a3b264a6f31c44460a89b8abb4b51f5ab60f5ce24eee583f5afde27a3d099b65",
-        "bytes": 1403781
+        "path": "results/grader/study_grades_1488.json",
+        "sha256": "c4c82ac33164133d10b542bb208a4314be1abfa4f0b4fcde189c8df9bd460566",
+        "bytes": 1417039
       },
       {
         "role": "finding_grades",
-        "path": "results/grader/finding_grades_all_1475_studies.json",
-        "sha256": "f15017a0981daf7a5c4bfd76ac0ebf9d13a1518213a85a02be3ad43c7cfb9190",
-        "bytes": 1433212
+        "path": "results/grader/finding_grades_all_1488_studies.json",
+        "sha256": "8caf8afcfa38b635517d84de84802a6786efced55799af5283f1db42113e071c",
+        "bytes": 1445476
       },
       {
         "role": "conjectures",
         "path": "results/grader/conjecture_hypothesis_grades_342.json",
-        "sha256": "2143fd86c790c995edb28b5066fa35d4e06231a4a4d07e9b30860f4a70f2539a",
+        "sha256": "7ec86bc82b91a9ee128b6d8ff11d24dd30521d32c4469710b71b175ae265f552",
         "bytes": 274777
       },
       {
         "role": "atlas_targets",
         "path": "results/grader/atlas_v9_target_grades_29.json",
-        "sha256": "f930caf302c3bc54903a8aed1fc44586692d8134a5a8e596efb312b7741b7803",
+        "sha256": "45f9cd771ff53016fdca255c9187f9d642d3868295cd2c030b12603299ccb44f",
         "bytes": 30087
       },
       {
         "role": "drift_audit",
         "path": "results/grader/legacy_drift_audit.json",
-        "sha256": "dc0b8cfd3f5ba8a5bd21e4bad220c5c177453e7dc3b470db040a217eb61acb65",
-        "bytes": 94854
+        "sha256": "9a2672d9fbbda959ee0bd95642bafe53b4fd18350e5183d72e433767d9368c1f",
+        "bytes": 96065
       },
       {
         "role": "grading_report",
         "path": "results/grader/GRADING_MASTER_REPORT.md",
-        "sha256": "64b353b594a51d1ea8a96cdf8457ee666b8728fdf7e4b25f499655730067fbce",
-        "bytes": 97103
+        "sha256": "dadbd05eeeb36b2ef5cdecf667b61308a18b7104b28216d20efcef47065d5679",
+        "bytes": 97604
       }
     ],
     "discrepancies": [
       {
-        "discrepancy_id": "SRC-DISC-001",
-        "classification": "METADATA_CONFLICT",
-        "artifact": "pyproject.toml",
-        "reported": "enter-conjectures-grader v2.59.0",
-        "verified": "v2.60.0 (in study_grades_1475.json)",
-        "severity": "MODERATE"
-      },
-      {
         "discrepancy_id": "SRC-DISC-002",
         "classification": "METADATA_CONFLICT",
-        "artifact": "study_grades_1475.json",
+        "artifact": "study_grades_1488.json",
         "reported": "TARGET_EC2026_RELEASE=v19.0.0",
-        "verified": "source_release=v76.0.0",
+        "verified": "source_release=v77.0.0",
         "severity": "LOW"
       },
       {
         "discrepancy_id": "SRC-DISC-003",
         "classification": "METADATA_CONFLICT",
         "artifact": "README.md (YAML frontmatter)",
-        "reported": "total_studies=1451",
-        "verified": "actual_studies=1475",
+        "reported": "total_studies=1475",
+        "verified": "actual_studies=1488",
         "severity": "MODERATE"
       },
       {
         "discrepancy_id": "SRC-DISC-004",
         "classification": "METADATA_CONFLICT",
         "artifact": "README.md (YAML frontmatter)",
-        "reported": "total_suites=68",
-        "verified": "actual_suites=69",
+        "reported": "total_suites=69",
+        "verified": "actual_suites=70",
         "severity": "MODERATE"
       },
       {
@@ -114,13 +106,13 @@
     ]
   },
   "counts": {
-    "studies": 1475,
-    "claims": 2214,
-    "entities": 413,
-    "connections": 322,
-    "contradictions": 127,
+    "studies": 1488,
+    "claims": 2227,
+    "entities": 416,
+    "connections": 324,
+    "contradictions": 128,
     "insights": 20,
-    "hypotheses": 50
+    "hypotheses": 51
   },
   "top_bridges": [
     {
@@ -193,9 +185,9 @@
         "110FvO"
       ],
       "contradictory_findings": [
-        "TENS-0019",
-        "TENS-0089",
-        "TENS-0090"
+        "TENS-0018",
+        "TENS-0088",
+        "TENS-0089"
       ],
       "alternative_explanations": [
         "Tissue-specific LD proxies mimicking shared splicing QTLs",
@@ -211,7 +203,7 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-23T10:07:33Z",
+          "timestamp_utc": "2026-12-23T10:25:12Z",
           "note": "Grounded against 49 live studies across 30 suites"
         }
       ]
@@ -286,15 +278,15 @@
         "104CvR"
       ],
       "contradictory_findings": [
-        "TENS-0008",
-        "TENS-0027",
+        "TENS-0007",
+        "TENS-0026",
+        "TENS-0040",
         "TENS-0041",
-        "TENS-0042",
-        "TENS-0046",
-        "TENS-0049",
-        "TENS-0063",
-        "TENS-0070",
-        "TENS-0117"
+        "TENS-0045",
+        "TENS-0048",
+        "TENS-0062",
+        "TENS-0069",
+        "TENS-0116"
       ],
       "alternative_explanations": [
         "Shared cell-type proportion shifts (neuronal vs glial ratio) in bulk brain transcriptomics",
@@ -310,7 +302,7 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-23T10:07:33Z",
+          "timestamp_utc": "2026-12-23T10:25:12Z",
           "note": "Grounded against 123 live studies across 47 suites"
         }
       ]
@@ -372,9 +364,9 @@
         "110BvH"
       ],
       "contradictory_findings": [
-        "TENS-0045",
-        "TENS-0086",
-        "TENS-0093"
+        "TENS-0044",
+        "TENS-0085",
+        "TENS-0092"
       ],
       "alternative_explanations": [
         "MHC/HLA locus LD complexity confounding nearby immune gene signals",
@@ -390,7 +382,7 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-23T10:07:33Z",
+          "timestamp_utc": "2026-12-23T10:25:12Z",
           "note": "Grounded against 22 live studies across 14 suites"
         }
       ]
@@ -465,16 +457,16 @@
         "102CvG"
       ],
       "contradictory_findings": [
-        "TENS-0022",
-        "TENS-0025",
-        "TENS-0040",
-        "TENS-0052",
-        "TENS-0059",
-        "TENS-0068",
-        "TENS-0082",
-        "TENS-0086",
-        "TENS-0105",
-        "TENS-0111"
+        "TENS-0021",
+        "TENS-0024",
+        "TENS-0039",
+        "TENS-0051",
+        "TENS-0058",
+        "TENS-0067",
+        "TENS-0081",
+        "TENS-0085",
+        "TENS-0104",
+        "TENS-0110"
       ],
       "alternative_explanations": [
         "Antipsychotic or neuroactive medication effects on synaptic gene expression",
@@ -490,8 +482,8 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-23T10:07:33Z",
-          "note": "Grounded against 215 live studies across 55 suites"
+          "timestamp_utc": "2026-12-23T10:25:12Z",
+          "note": "Grounded against 217 live studies across 56 suites"
         }
       ]
     },
@@ -565,9 +557,9 @@
         "108JvJ"
       ],
       "contradictory_findings": [
-        "TENS-0051",
-        "TENS-0077",
-        "TENS-0078"
+        "TENS-0050",
+        "TENS-0076",
+        "TENS-0077"
       ],
       "alternative_explanations": [
         "Unequal male/female case-control ratios across public GEO and PGC3 cohorts",
@@ -583,7 +575,7 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-23T10:07:33Z",
+          "timestamp_utc": "2026-12-23T10:25:12Z",
           "note": "Grounded against 43 live studies across 29 suites"
         }
       ]
@@ -631,7 +623,7 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-23T10:07:33Z",
+          "timestamp_utc": "2026-12-23T10:25:12Z",
           "note": "Grounded against 7 live studies across 4 suites"
         }
       ]
@@ -706,9 +698,9 @@
         "109BvB"
       ],
       "contradictory_findings": [
-        "TENS-0046",
-        "TENS-0065",
-        "TENS-0092"
+        "TENS-0045",
+        "TENS-0064",
+        "TENS-0091"
       ],
       "alternative_explanations": [
         "Tumor purity and immune-infiltrate fraction confounding TCGA bulk profiles",
@@ -724,7 +716,7 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-23T10:07:33Z",
+          "timestamp_utc": "2026-12-23T10:25:12Z",
           "note": "Grounded against 49 live studies across 15 suites"
         }
       ]
@@ -799,16 +791,16 @@
         "113AvH"
       ],
       "contradictory_findings": [
+        "TENS-0032",
         "TENS-0033",
         "TENS-0034",
         "TENS-0035",
         "TENS-0036",
-        "TENS-0037",
+        "TENS-0040",
         "TENS-0041",
         "TENS-0042",
         "TENS-0043",
-        "TENS-0044",
-        "TENS-0045"
+        "TENS-0044"
       ],
       "alternative_explanations": [
         "Reference-panel mismatch between single-nucleus and bulk RNA-seq platforms",
@@ -824,8 +816,8 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-23T10:07:33Z",
-          "note": "Grounded against 95 live studies across 44 suites"
+          "timestamp_utc": "2026-12-23T10:25:12Z",
+          "note": "Grounded against 97 live studies across 45 suites"
         }
       ]
     },
@@ -899,16 +891,16 @@
         "083DvC"
       ],
       "contradictory_findings": [
+        "TENS-0030",
         "TENS-0031",
-        "TENS-0032",
-        "TENS-0039",
-        "TENS-0047",
-        "TENS-0050",
+        "TENS-0038",
+        "TENS-0046",
+        "TENS-0049",
+        "TENS-0058",
         "TENS-0059",
-        "TENS-0060",
-        "TENS-0064",
-        "TENS-0066",
-        "TENS-0070"
+        "TENS-0063",
+        "TENS-0065",
+        "TENS-0069"
       ],
       "alternative_explanations": [
         "Multiple independent causal variants in a locus violating single-causal-variant coloc assumptions",
@@ -924,7 +916,7 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-23T10:07:33Z",
+          "timestamp_utc": "2026-12-23T10:25:12Z",
           "note": "Grounded against 81 live studies across 45 suites"
         }
       ]
@@ -999,16 +991,16 @@
         "086SvD"
       ],
       "contradictory_findings": [
-        "TENS-0038",
-        "TENS-0045",
+        "TENS-0037",
+        "TENS-0044",
+        "TENS-0049",
         "TENS-0050",
-        "TENS-0051",
-        "TENS-0054",
-        "TENS-0070",
-        "TENS-0088",
+        "TENS-0053",
+        "TENS-0069",
+        "TENS-0087",
+        "TENS-0093",
         "TENS-0094",
-        "TENS-0095",
-        "TENS-0100"
+        "TENS-0099"
       ],
       "alternative_explanations": [
         "FAERS reporting bias, stimulated reporting, and indication confounding",
@@ -1024,8 +1016,8 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-23T10:07:33Z",
-          "note": "Grounded against 203 live studies across 60 suites"
+          "timestamp_utc": "2026-12-23T10:25:12Z",
+          "note": "Grounded against 207 live studies across 61 suites"
         }
       ]
     },
@@ -1078,7 +1070,7 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-23T10:07:33Z",
+          "timestamp_utc": "2026-12-23T10:25:12Z",
           "note": "Promoted from CONN-00010 (LINK-01)"
         }
       ]
@@ -1111,8 +1103,8 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-23T10:07:33Z",
-          "note": "Promoted from CONN-00271 (LINK-19)"
+          "timestamp_utc": "2026-12-23T10:25:12Z",
+          "note": "Promoted from CONN-00273 (LINK-19)"
         }
       ]
     },
@@ -1160,7 +1152,7 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-23T10:07:33Z",
+          "timestamp_utc": "2026-12-23T10:25:12Z",
           "note": "Promoted from CONN-00023 (LINK-01)"
         }
       ]
@@ -1221,7 +1213,7 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-23T10:07:33Z",
+          "timestamp_utc": "2026-12-23T10:25:12Z",
           "note": "Promoted from CONN-00005 (LINK-01)"
         }
       ]
@@ -1287,7 +1279,7 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-23T10:07:33Z",
+          "timestamp_utc": "2026-12-23T10:25:12Z",
           "note": "Promoted from CONN-00027 (LINK-01)"
         }
       ]
@@ -1366,20 +1358,6 @@
     },
     {
       "tension_id": "TENS-0006",
-      "entity": "SRC-DISC",
-      "claim_a": "upstream_metadata",
-      "claim_b": "grader_json",
-      "classification": "METADATA_CONFLICT",
-      "description": "Upstream source discrepancy detected.",
-      "resolution_status": "UNRESOLVED",
-      "possible_explanations": [
-        "Upstream README or summary report lags behind live grader JSON artifact",
-        "Multi-loci or multi-phenotype colocalization summaries reported side-by-side rather than single-locus sum"
-      ],
-      "automatic_resolution": false
-    },
-    {
-      "tension_id": "TENS-0007",
       "entity": "GENE:ABAT",
       "claim_a": "CLM-107AvA-000",
       "claim_b": "CLM-107BvX-000",
@@ -1394,7 +1372,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0008",
+      "tension_id": "TENS-0007",
       "entity": "GENE:ATP2A2",
       "claim_a": "CLM-084DvT-000",
       "claim_b": "CLM-108DvI-000",
@@ -1408,7 +1386,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0009",
+      "tension_id": "TENS-0008",
       "entity": "GENE:BARD1",
       "claim_a": "CLM-084CvK-000",
       "claim_b": "CLM-108HvP-000",
@@ -1422,7 +1400,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0010",
+      "tension_id": "TENS-0009",
       "entity": "GENE:BRCA1",
       "claim_a": "CLM-084CvK-000",
       "claim_b": "CLM-084CvD-000",
@@ -1436,7 +1414,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0011",
+      "tension_id": "TENS-0010",
       "entity": "GENE:C4A",
       "claim_a": "CLM-074DvE-000",
       "claim_b": "CLM-110EvS-000",
@@ -1451,7 +1429,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0012",
+      "tension_id": "TENS-0011",
       "entity": "GENE:C9orf72",
       "claim_a": "CLM-110EvAA-000",
       "claim_b": "CLM-110EvG-000",
@@ -1466,7 +1444,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0013",
+      "tension_id": "TENS-0012",
       "entity": "GENE:CCDC71L",
       "claim_a": "CLM-083EvA-000",
       "claim_b": "CLM-083DvA-000",
@@ -1480,7 +1458,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0014",
+      "tension_id": "TENS-0013",
       "entity": "GENE:GPR139",
       "claim_a": "CLM-110AvH-000",
       "claim_b": "CLM-110BvB-000",
@@ -1494,7 +1472,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0015",
+      "tension_id": "TENS-0014",
       "entity": "GENE:HDAC1",
       "claim_a": "CLM-107BvV-000",
       "claim_b": "CLM-107BvX-000",
@@ -1509,7 +1487,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0016",
+      "tension_id": "TENS-0015",
       "entity": "GENE:LINC03112",
       "claim_a": "CLM-110BvA-000",
       "claim_b": "CLM-110AvA-000",
@@ -1523,7 +1501,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0017",
+      "tension_id": "TENS-0016",
       "entity": "GENE:SIRT5",
       "claim_a": "CLM-084DvA-000",
       "claim_b": "CLM-084CvA-000",
@@ -1538,7 +1516,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0018",
+      "tension_id": "TENS-0017",
       "entity": "GENE:SLC7A11",
       "claim_a": "CLM-074DvD-000",
       "claim_b": "CLM-105BvC-000",
@@ -1553,7 +1531,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0019",
+      "tension_id": "TENS-0018",
       "entity": "GENE:SRL",
       "claim_a": "CLM-083FvA-000",
       "claim_b": "CLM-104DvU-000",
@@ -1568,7 +1546,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0020",
+      "tension_id": "TENS-0019",
       "entity": "GENE:STMN2",
       "claim_a": "CLM-110DvC-000",
       "claim_b": "CLM-110HvK-000",
@@ -1582,7 +1560,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0021",
+      "tension_id": "TENS-0020",
       "entity": "GENE:UNC13A",
       "claim_a": "CLM-110EvAA-000",
       "claim_b": "CLM-110HvK-000",
@@ -1596,7 +1574,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0022",
+      "tension_id": "TENS-0021",
       "entity": "PATHWAY:CALCIUM_HANDLING",
       "claim_a": "CLM-083FvA-000",
       "claim_b": "CLM-104DvU-000",
@@ -1611,7 +1589,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0023",
+      "tension_id": "TENS-0022",
       "entity": "PATHWAY:CCT_TRIC",
       "claim_a": "CLM-084CvO-000",
       "claim_b": "CLM-083FvG-000",
@@ -1626,7 +1604,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0024",
+      "tension_id": "TENS-0023",
       "entity": "PATHWAY:DNA_REPAIR",
       "claim_a": "CLM-083FvB-000",
       "claim_b": "CLM-091LvR-000",
@@ -1641,12 +1619,27 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0025",
+      "tension_id": "TENS-0024",
       "entity": "PATHWAY:GLUTAMATE_CYCLE",
       "claim_a": "CLM-102EvA-000",
       "claim_b": "CLM-105BvC-000",
       "classification": "CONTEXT_DEPENDENCE",
       "description": "GLUTAMATE_CYCLE shows positive support in 102EvA (102E, grade A+) but refuted/negative outcome in 105BvC (105B, grade D).",
+      "resolution_status": "UNRESOLVED",
+      "possible_explanations": [
+        "Tissue, isoform, or ancestry context-dependence across suites",
+        "LD confounding or cell-type composition attenuation in one cohort",
+        "Differences in study rigor or statistical power"
+      ],
+      "automatic_resolution": false
+    },
+    {
+      "tension_id": "TENS-0025",
+      "entity": "PATHWAY:NUCLEAR_LAMINA",
+      "claim_a": "CLM-083HvI-000",
+      "claim_b": "CLM-108HvT-000",
+      "classification": "CONTEXT_DEPENDENCE",
+      "description": "NUCLEAR_LAMINA shows positive support in 083HvI (083H, grade A) but refuted/negative outcome in 108HvT (108Hv, grade D).",
       "resolution_status": "UNRESOLVED",
       "possible_explanations": [
         "Tissue, isoform, or ancestry context-dependence across suites",
@@ -1959,7 +1952,7 @@
       "title": "Resolve DIRECT_CONTRADICTION on GENE:C9orf72: CLM-110EvAA-000 vs CLM-110EvG-000",
       "status": "PRIORITIZED",
       "origin": {
-        "source_id": "TENS-0012",
+        "source_id": "TENS-0011",
         "source_type": "TENS"
       },
       "supporting_evidence": [
@@ -1985,7 +1978,7 @@
       "title": "Resolve DIRECT_CONTRADICTION on GENE:HDAC1: CLM-107BvV-000 vs CLM-107BvX-000",
       "status": "PRIORITIZED",
       "origin": {
-        "source_id": "TENS-0015",
+        "source_id": "TENS-0014",
         "source_type": "TENS"
       },
       "supporting_evidence": [
@@ -2134,11 +2127,11 @@
       "review_status": "UNREVIEWED_AUTO_GENERATED"
     },
     {
-      "hypothesis_id": "HYP-EC-0037",
+      "hypothesis_id": "HYP-EC-0038",
       "title": "Investigate predicted unexplored link: Predicted unexplored bridge: EIF5A <-> PDCD1 (Adamic-Adar=2.88)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00271",
+        "source_id": "CONN-00273",
         "source_type": "CONN"
       },
       "supporting_evidence": [
@@ -2162,44 +2155,11 @@
       "review_status": "UNREVIEWED_AUTO_GENERATED"
     },
     {
-      "hypothesis_id": "HYP-EC-0038",
+      "hypothesis_id": "HYP-EC-0039",
       "title": "Investigate predicted unexplored link: Predicted unexplored bridge: SRL <-> GENE:JPH2 (Adamic-Adar=3.58)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00260",
-        "source_type": "CONN"
-      },
-      "supporting_evidence": [
-        "083FvA",
-        "087GvE",
-        "104CvV",
-        "104DvU",
-        "108BvA-entergeno",
-        "108DvG",
-        "108HvA",
-        "108IvC",
-        "108JvA",
-        "108JvB"
-      ],
-      "alternative_explanations": [
-        "Graph topology artifact driven by high-degree study hubs",
-        "Entities co-occur via shared disease umbrella without direct molecular interaction"
-      ],
-      "falsification_criteria": [
-        "Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20)",
-        "Negative-control permutation shows link score within null expectation"
-      ],
-      "causal_status": "L0_HYPOTHESIS_ONLY",
-      "evidence_tier": "K4_SPECULATIVE_EXPLORATORY",
-      "priority_score": 82.3,
-      "review_status": "UNREVIEWED_AUTO_GENERATED"
-    },
-    {
-      "hypothesis_id": "HYP-EC-0039",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: SRL <-> GENE:IL7R (Adamic-Adar=3.23)",
-      "status": "PROPOSED",
-      "origin": {
-        "source_id": "CONN-00266",
+        "source_id": "CONN-00262",
         "source_type": "CONN"
       },
       "supporting_evidence": [
@@ -2229,10 +2189,10 @@
     },
     {
       "hypothesis_id": "HYP-EC-0040",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: SRL <-> GENE:GLP1R (Adamic-Adar=2.88)",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: SRL <-> GENE:IL7R (Adamic-Adar=3.23)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00270",
+        "source_id": "CONN-00268",
         "source_type": "CONN"
       },
       "supporting_evidence": [
@@ -2262,10 +2222,43 @@
     },
     {
       "hypothesis_id": "HYP-EC-0041",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: SRL <-> GENE:GLP1R (Adamic-Adar=2.88)",
+      "status": "PROPOSED",
+      "origin": {
+        "source_id": "CONN-00272",
+        "source_type": "CONN"
+      },
+      "supporting_evidence": [
+        "083FvA",
+        "087GvE",
+        "104CvV",
+        "104DvU",
+        "108BvA-entergeno",
+        "108DvG",
+        "108HvA",
+        "108IvC",
+        "108JvA",
+        "108JvB"
+      ],
+      "alternative_explanations": [
+        "Graph topology artifact driven by high-degree study hubs",
+        "Entities co-occur via shared disease umbrella without direct molecular interaction"
+      ],
+      "falsification_criteria": [
+        "Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20)",
+        "Negative-control permutation shows link score within null expectation"
+      ],
+      "causal_status": "L0_HYPOTHESIS_ONLY",
+      "evidence_tier": "K4_SPECULATIVE_EXPLORATORY",
+      "priority_score": 82.3,
+      "review_status": "UNREVIEWED_AUTO_GENERATED"
+    },
+    {
+      "hypothesis_id": "HYP-EC-0042",
       "title": "Investigate predicted unexplored link: Predicted unexplored bridge: NFKB1 <-> CCDC71L (Adamic-Adar=3.55)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00262",
+        "source_id": "CONN-00264",
         "source_type": "CONN"
       },
       "supporting_evidence": [
@@ -2289,38 +2282,11 @@
       "review_status": "UNREVIEWED_AUTO_GENERATED"
     },
     {
-      "hypothesis_id": "HYP-EC-0042",
+      "hypothesis_id": "HYP-EC-0043",
       "title": "Investigate predicted unexplored link: Predicted unexplored bridge: EIF5A <-> ODC1 (Adamic-Adar=3.80)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00259",
-        "source_type": "CONN"
-      },
-      "supporting_evidence": [
-        "083FvD",
-        "108HvN",
-        "108HvY",
-        "ATLAS_V9"
-      ],
-      "alternative_explanations": [
-        "Graph topology artifact driven by high-degree study hubs",
-        "Entities co-occur via shared disease umbrella without direct molecular interaction"
-      ],
-      "falsification_criteria": [
-        "Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20)",
-        "Negative-control permutation shows link score within null expectation"
-      ],
-      "causal_status": "L0_HYPOTHESIS_ONLY",
-      "evidence_tier": "K4_SPECULATIVE_EXPLORATORY",
-      "priority_score": 82.3,
-      "review_status": "UNREVIEWED_AUTO_GENERATED"
-    },
-    {
-      "hypothesis_id": "HYP-EC-0043",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: DOHH <-> ODC1 (Adamic-Adar=3.47)",
-      "status": "PROPOSED",
-      "origin": {
-        "source_id": "CONN-00265",
+        "source_id": "CONN-00261",
         "source_type": "CONN"
       },
       "supporting_evidence": [
@@ -2344,15 +2310,16 @@
     },
     {
       "hypothesis_id": "HYP-EC-0044",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: DOHH <-> GENE:NUP93 (Adamic-Adar=3.52)",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: DOHH <-> ODC1 (Adamic-Adar=3.47)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00264",
+        "source_id": "CONN-00267",
         "source_type": "CONN"
       },
       "supporting_evidence": [
         "083FvD",
         "108HvN",
+        "108HvY",
         "ATLAS_V9"
       ],
       "alternative_explanations": [
@@ -2370,10 +2337,10 @@
     },
     {
       "hypothesis_id": "HYP-EC-0045",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: EIF5A <-> GENE:ORAI1 (Adamic-Adar=3.20)",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: DOHH <-> GENE:NUP93 (Adamic-Adar=3.52)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00267",
+        "source_id": "CONN-00266",
         "source_type": "CONN"
       },
       "supporting_evidence": [
@@ -2396,10 +2363,36 @@
     },
     {
       "hypothesis_id": "HYP-EC-0046",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: EIF5A <-> GENE:ORAI1 (Adamic-Adar=3.20)",
+      "status": "PROPOSED",
+      "origin": {
+        "source_id": "CONN-00269",
+        "source_type": "CONN"
+      },
+      "supporting_evidence": [
+        "083FvD",
+        "108HvN",
+        "ATLAS_V9"
+      ],
+      "alternative_explanations": [
+        "Graph topology artifact driven by high-degree study hubs",
+        "Entities co-occur via shared disease umbrella without direct molecular interaction"
+      ],
+      "falsification_criteria": [
+        "Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20)",
+        "Negative-control permutation shows link score within null expectation"
+      ],
+      "causal_status": "L0_HYPOTHESIS_ONLY",
+      "evidence_tier": "K4_SPECULATIVE_EXPLORATORY",
+      "priority_score": 82.3,
+      "review_status": "UNREVIEWED_AUTO_GENERATED"
+    },
+    {
+      "hypothesis_id": "HYP-EC-0047",
       "title": "Investigate predicted unexplored link: Predicted unexplored bridge: DOHH <-> GENE:ORAI1 (Adamic-Adar=2.87)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00273",
+        "source_id": "CONN-00275",
         "source_type": "CONN"
       },
       "supporting_evidence": [

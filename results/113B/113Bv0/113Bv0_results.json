@@ -1,0 +1,273 @@
+{
+  "governance": {
+    "SUITE_ID": "113B",
+    "REVISION": "113B-R1",
+    "VERSION": "2.0.0",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "ACCOUNT_REQUIRED_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SAMPLE_OVERLAP_AUDIT": true,
+    "CELL_COMPOSITION_AUDIT": true,
+    "DRIVER_REMOVAL_AUDIT": true,
+    "MULTIPLE_TESTING_CORRECTION": true,
+    "PRESPECIFIED_HYPOTHESES": 20,
+    "RANDOM_SEED": 11302,
+    "PERMUTATION_NULLS": 1000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "FDR_THRESHOLD": 0.05,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT": true,
+    "DUAL_MODE_PYTEST": true,
+    "ALLOW_CLINICAL_EFFICACY_INFERENCE_FROM_OMICS": false,
+    "ALLOW_SYNTHETIC_DRUG_COMBINATIONS": false,
+    "ALLOW_FAERS_CAUSAL_INFERENCE": false,
+    "ALLOW_UNLINKED_PATIENT_LEVEL_INFERENCE": false
+  },
+  "study_id": "113Bv0",
+  "title": "Governance, Pinned Commit Registry, CGR-PUBLIC24 Freeze & Sample-Overlap Audit",
+  "pinned_commits": {
+    "cheungngo/enter-conjectures": "456ced8cb8c916d75c703431eb4f7c07e2c7602a",
+    "cheungngo/enter-genomics": "2363c2a8c805a7e60c4ef86a29c6fa6fd503c8c0"
+  },
+  "cgr_exact_status": {
+    "registry_id": "CGR-EXACT",
+    "status": "bot_MISS[CGR_EXACT_GENESET_MEMBERSHIP_UNAVAILABLE]",
+    "documented_counts": {
+      "n_backbone_sets": 24,
+      "n_backbone_genes": 1213,
+      "n_cgr_linked_genes": 122,
+      "n_extra_anchors": 15
+    },
+    "predecessor_110Ev0_confirmation": "bot_MISS[CGR_EXACT_GENESET_MEMBERSHIP_UNAVAILABLE]",
+    "policy": "CGR-PUBLIC24 must never be represented as exact CGR membership."
+  },
+  "cgr_public24_n_modules": 24,
+  "cgr_public24_unique_genes": 780,
+  "sample_overlap_graph": {
+    "GSE20295_SuperSeries_Constraint": {
+      "subseries": [
+        "GSE20168 (BA9)",
+        "GSE20291 (Putamen)",
+        "GSE20292 (SNpc)"
+      ],
+      "n_donors_ba9": 29,
+      "n_donors_putamen": 35,
+      "n_donors_snpc": 29,
+      "n_shared_ba9_putamen": 29,
+      "n_shared_ba9_snpc": 25,
+      "n_shared_putamen_snpc": 28,
+      "n_shared_all_three_regions": 25,
+      "rule": "GSE20168 and GSE20295 are NEVER counted as independent cortical replications; shared donor IDs are modeled as paired within-donor regional contrasts."
+    },
+    "GSE68719_RNA_Proteomics_Overlap": {
+      "rna_n": 73,
+      "proteomics_n": 24,
+      "rule": "GSE68719 proteomics (12 PD, 12 Ctrl) is an orthogonal molecular assay on a donor subset of GSE68719 RNA-seq, NOT an independent replication cohort."
+    }
+  },
+  "hypotheses_20_frozen": [
+    {
+      "id": "113B-H81",
+      "study": "113BvA",
+      "statement": "CGR01 expression is lower in PD BA9 across eligible cortical cohorts (GSE68719, GSE20168)."
+    },
+    {
+      "id": "113B-H82",
+      "study": "113BvA",
+      "statement": "CGR03 changes persist after available PMI/age/RIN and cell-composition adjustment."
+    },
+    {
+      "id": "113B-H83",
+      "study": "113BvA",
+      "statement": "CGR-associated RNA and protein changes show greater concordance than matched controls in GSE68719."
+    },
+    {
+      "id": "113B-H84",
+      "study": "113BvB",
+      "statement": "DARPP-32-associated expression shows a PD-by-region interaction across BA9, putamen, and SNpc."
+    },
+    {
+      "id": "113B-H85",
+      "study": "113BvB",
+      "statement": "LID-associated striatal signatures differ from levodopa exposure alone in animal models."
+    },
+    {
+      "id": "113B-H86",
+      "study": "113BvB",
+      "statement": "Disease/LID-associated changes differ between direct (D1) and indirect (D2) pathway striatal neurons."
+    },
+    {
+      "id": "113B-H87",
+      "study": "113BvC",
+      "statement": "Vulnerable dopaminergic subtypes show distinct CGR-associated expression changes in human SNpc."
+    },
+    {
+      "id": "113B-H88",
+      "study": "113BvC",
+      "statement": "Subtype-associated CGR effects survive removal of subtype-defining marker genes."
+    },
+    {
+      "id": "113B-H89",
+      "study": "113BvD",
+      "statement": "Astrocytic SLC1A2 differs between PD and controls at donor level in human SNpc snRNA-seq."
+    },
+    {
+      "id": "113B-H90",
+      "study": "113BvD",
+      "statement": "Glutamate-homeostasis changes persist after separating astrocyte abundance and within-cell expression."
+    },
+    {
+      "id": "113B-H91",
+      "study": "113BvE",
+      "statement": "At least one measured candidate perturbation shows reproducible negative connectivity with a PD signature beyond matched nulls."
+    },
+    {
+      "id": "113B-H92",
+      "study": "113BvE",
+      "statement": "Observed perturbation concordance is robust to dominant-gene removal and cellular context."
+    },
+    {
+      "id": "113B-H93",
+      "study": "113BvF",
+      "statement": "Direct pharmacological evidence (P1/P2) covers more prespecified CGR targets than matched comparison panels."
+    },
+    {
+      "id": "113B-H94",
+      "study": "113BvG",
+      "statement": "Document-level drug matching and element-wise primary-suspect matching produce materially different FAERS report counts."
+    },
+    {
+      "id": "113B-H95",
+      "study": "113BvG",
+      "statement": "Prespecified drug-event reporting associations remain detectable under alternative defensible case definitions."
+    },
+    {
+      "id": "113B-H96",
+      "study": "113BvH",
+      "statement": "Proposed CGR pharmacogenetic relationships have unequal CPIC guideline and FDA label support."
+    },
+    {
+      "id": "113B-H97",
+      "study": "113BvI",
+      "statement": "PD dementia GWAS signals (D27) show enrichment in prespecified CGR-linked loci beyond 500 matched genomic controls."
+    },
+    {
+      "id": "113B-H98",
+      "study": "113BvJ",
+      "statement": "cg06690548 (SLC7A11) exhibits PD-associated hypermethylation after leukocyte adjustment."
+    },
+    {
+      "id": "113B-H99",
+      "study": "113BvK",
+      "statement": "PD cortical CGR-associated changes show measurable overlap with psychiatric comparator signatures (GSE53987) beyond matched nulls."
+    },
+    {
+      "id": "113B-H100",
+      "study": "113BvL",
+      "statement": "At least one prespecified CGR molecular association survives independent replication, composition adjustment, driver removal, and matched-null testing."
+    }
+  ],
+  "public_dataset_manifest": [
+    {
+      "filename": "GPL10741_family.soft.gz",
+      "bytes": 127730672,
+      "sha256": "d4e9b39645872f2d82781cf4ac8611ab174deb914709046ecfb6acc2551c34f4"
+    },
+    {
+      "filename": "GPL1261.annot.gz",
+      "bytes": 8389179,
+      "sha256": "394c103cf4ca99500d06369e4fb2b9b9bffc2c10fd3cbeb0b0d64c51c3fc95f8"
+    },
+    {
+      "filename": "GPL570.annot.gz",
+      "bytes": 8471521,
+      "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394"
+    },
+    {
+      "filename": "GPL96.annot.gz",
+      "bytes": 4522748,
+      "sha256": "88e0b22362bac779eb220b3b185c80faa6510a92b9358eaad159a561ab4351c4"
+    },
+    {
+      "filename": "GSE20168_series_matrix.txt.gz",
+      "bytes": 2606704,
+      "sha256": "57e3aedd80fdc159bff6ff6a561f899c8ce21eea8f58d2e0177d73d45dd96215"
+    },
+    {
+      "filename": "GSE20291_series_matrix.txt.gz",
+      "bytes": 3187976,
+      "sha256": "24aae0c1f269e0bc8eec2dd14d135dbdf8b95f78b7333ff8668fb84b8b078805"
+    },
+    {
+      "filename": "GSE20292_series_matrix.txt.gz",
+      "bytes": 2652743,
+      "sha256": "40ea0bcd51e7fe5e183abe9a9f2b922d68f9d7f5eef47af8225b98b4bc4fcc28"
+    },
+    {
+      "filename": "GSE243639_Clinical_data.csv.gz",
+      "bytes": 1376,
+      "sha256": "ffea1163eb0c145d452fc08f8d4550986353c29b8b9496f1b69fa208296ebe24"
+    },
+    {
+      "filename": "GSE243639_Filtered_count_table.csv.gz",
+      "bytes": 231624817,
+      "sha256": "8a9fd3b08d4357ef2a667b28a9c7c0f658f57782df57f60d2145d4870a6d7f7f"
+    },
+    {
+      "filename": "GSE243639_UMAP_coordinates.xlsx",
+      "bytes": 7958258,
+      "sha256": "2fcd06645d8b5e4a32ec4462310b5571df5b657ce1e29c651c19b493a63035f4"
+    },
+    {
+      "filename": "GSE35069_series_matrix.txt.gz",
+      "bytes": 123432101,
+      "sha256": "4cff54b48462159ff543cdb96d637dd51771c4b20582457a2eccf8d34f7570f4"
+    },
+    {
+      "filename": "GSE53987_series_matrix.txt.gz",
+      "bytes": 27870898,
+      "sha256": "b49ad3a6d6a868fa808b595d904f055c613e6f8866a053df4f7775cdcf5d1a32"
+    },
+    {
+      "filename": "GSE55096_series_matrix.txt.gz",
+      "bytes": 19127917,
+      "sha256": "ba46d27ff66b87020218fa205391ad915856e987a9a5fda6b0a22d173545a8a9"
+    },
+    {
+      "filename": "GSE68719_mlpd_DESeq2_diffexp_pmi_age_rin_default.txt.gz",
+      "bytes": 1031462,
+      "sha256": "cfc9b07bb78affffed89c2ca1acdb1b9963c7744137ad4a2ef1465e6fe38b085"
+    },
+    {
+      "filename": "GSE68719_mlpd_PCG_DESeq2_norm_counts.txt.gz",
+      "bytes": 10266681,
+      "sha256": "726fa74d623d9d083540e4d00c41710cc67b4c52507499c02a4beec174131383"
+    },
+    {
+      "filename": "GSE68719_proteomics_dataset.RData.gz",
+      "bytes": 696296,
+      "sha256": "ad82fca38cb625dd496736faada659e2ad4c851c40ddc8cff7c71f5707734174"
+    },
+    {
+      "filename": "GSE88726_series_matrix.txt.gz",
+      "bytes": 28088683,
+      "sha256": "92d67c01a5e5cd3b41045a52ce7560b5b5d6995da7d428a453f3fca72a3ec5c2"
+    },
+    {
+      "filename": "GSE92742_Broad_LINCS_pert_info.txt.gz",
+      "bytes": 1138509,
+      "sha256": "b1945b3fde51021865b12269929cc78ccf2665be27f53a4da9336e4ddcf4b42f"
+    },
+    {
+      "filename": "GWAS_PDdementia_Real_2022.zip.gz",
+      "bytes": 210985425,
+      "sha256": "ac44e83260ae4eac01419fc5bdc579d6886be14dd49059c8ce7073dd25e978b9"
+    }
+  ],
+  "timestamp_utc": "2026-12-23T10:04:00Z"
+}

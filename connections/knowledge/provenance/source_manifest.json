@@ -1,97 +1,89 @@
 {
   "source_repository": "cheungngo/enter-conjectures",
-  "source_release": "v76.0.0",
+  "source_release": "v77.0.0",
   "source_commit": "a0ef644527c2bded56cf6ddd4e2ac432c12aa4f6",
-  "grader_version": "v2.60.0",
-  "generated_utc": "2026-12-23T10:07:31Z",
+  "grader_version": "v2.61.0",
+  "generated_utc": "2026-12-23T10:25:10Z",
   "ingestion_mode": "full",
   "verification_status": "VERIFIED",
   "counts": {
-    "studies": 1475,
-    "suites": 69,
-    "drift_issues": 70
+    "studies": 1488,
+    "suites": 70,
+    "drift_issues": 71
   },
   "artifacts": [
     {
       "role": "readme",
       "path": "README.md",
-      "sha256": "2d5d6d63f1ff5ed25c22970572d889c4ba7ec5f90eb2df2721208b562191a510",
-      "bytes": 543335
+      "sha256": "81f785b13c33aee08dfc66bf11e5aed6a271650d49900914c8c4be0e0c6c7530",
+      "bytes": 549729
     },
     {
       "role": "pyproject",
       "path": "pyproject.toml",
-      "sha256": "b8a2d5d2afa628228c3beab841701546eca5b7daa7248afa4d3e5aaa172cb2a1",
-      "bytes": 957
+      "sha256": "fc5386c087260a016d3ed69263bafd0fbb6e9913ff2d8b5f64eb101d42498318",
+      "bytes": 1070
     },
     {
       "role": "study_grades",
-      "path": "results/grader/study_grades_1475.json",
-      "sha256": "a3b264a6f31c44460a89b8abb4b51f5ab60f5ce24eee583f5afde27a3d099b65",
-      "bytes": 1403781
+      "path": "results/grader/study_grades_1488.json",
+      "sha256": "c4c82ac33164133d10b542bb208a4314be1abfa4f0b4fcde189c8df9bd460566",
+      "bytes": 1417039
     },
     {
       "role": "finding_grades",
-      "path": "results/grader/finding_grades_all_1475_studies.json",
-      "sha256": "f15017a0981daf7a5c4bfd76ac0ebf9d13a1518213a85a02be3ad43c7cfb9190",
-      "bytes": 1433212
+      "path": "results/grader/finding_grades_all_1488_studies.json",
+      "sha256": "8caf8afcfa38b635517d84de84802a6786efced55799af5283f1db42113e071c",
+      "bytes": 1445476
     },
     {
       "role": "conjectures",
       "path": "results/grader/conjecture_hypothesis_grades_342.json",
-      "sha256": "2143fd86c790c995edb28b5066fa35d4e06231a4a4d07e9b30860f4a70f2539a",
+      "sha256": "7ec86bc82b91a9ee128b6d8ff11d24dd30521d32c4469710b71b175ae265f552",
       "bytes": 274777
     },
     {
       "role": "atlas_targets",
       "path": "results/grader/atlas_v9_target_grades_29.json",
-      "sha256": "f930caf302c3bc54903a8aed1fc44586692d8134a5a8e596efb312b7741b7803",
+      "sha256": "45f9cd771ff53016fdca255c9187f9d642d3868295cd2c030b12603299ccb44f",
       "bytes": 30087
     },
     {
       "role": "drift_audit",
       "path": "results/grader/legacy_drift_audit.json",
-      "sha256": "dc0b8cfd3f5ba8a5bd21e4bad220c5c177453e7dc3b470db040a217eb61acb65",
-      "bytes": 94854
+      "sha256": "9a2672d9fbbda959ee0bd95642bafe53b4fd18350e5183d72e433767d9368c1f",
+      "bytes": 96065
     },
     {
       "role": "grading_report",
       "path": "results/grader/GRADING_MASTER_REPORT.md",
-      "sha256": "64b353b594a51d1ea8a96cdf8457ee666b8728fdf7e4b25f499655730067fbce",
-      "bytes": 97103
+      "sha256": "dadbd05eeeb36b2ef5cdecf667b61308a18b7104b28216d20efcef47065d5679",
+      "bytes": 97604
     }
   ],
   "discrepancies": [
     {
-      "discrepancy_id": "SRC-DISC-001",
-      "classification": "METADATA_CONFLICT",
-      "artifact": "pyproject.toml",
-      "reported": "enter-conjectures-grader v2.59.0",
-      "verified": "v2.60.0 (in study_grades_1475.json)",
-      "severity": "MODERATE"
-    },
-    {
       "discrepancy_id": "SRC-DISC-002",
       "classification": "METADATA_CONFLICT",
-      "artifact": "study_grades_1475.json",
+      "artifact": "study_grades_1488.json",
       "reported": "TARGET_EC2026_RELEASE=v19.0.0",
-      "verified": "source_release=v76.0.0",
+      "verified": "source_release=v77.0.0",
       "severity": "LOW"
     },
     {
       "discrepancy_id": "SRC-DISC-003",
       "classification": "METADATA_CONFLICT",
       "artifact": "README.md (YAML frontmatter)",
-      "reported": "total_studies=1451",
-      "verified": "actual_studies=1475",
+      "reported": "total_studies=1475",
+      "verified": "actual_studies=1488",
       "severity": "MODERATE"
     },
     {
       "discrepancy_id": "SRC-DISC-004",
       "classification": "METADATA_CONFLICT",
       "artifact": "README.md (YAML frontmatter)",
-      "reported": "total_suites=68",
-      "verified": "actual_suites=69",
+      "reported": "total_suites=69",
+      "verified": "actual_suites=70",
       "severity": "MODERATE"
     },
     {

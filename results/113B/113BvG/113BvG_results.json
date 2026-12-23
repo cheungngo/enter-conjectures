@@ -1,0 +1,538 @@
+{
+  "governance": {
+    "SUITE_ID": "113B",
+    "REVISION": "113B-R1",
+    "VERSION": "2.0.0",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "ACCOUNT_REQUIRED_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SAMPLE_OVERLAP_AUDIT": true,
+    "CELL_COMPOSITION_AUDIT": true,
+    "DRIVER_REMOVAL_AUDIT": true,
+    "MULTIPLE_TESTING_CORRECTION": true,
+    "PRESPECIFIED_HYPOTHESES": 20,
+    "RANDOM_SEED": 11302,
+    "PERMUTATION_NULLS": 1000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "FDR_THRESHOLD": 0.05,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT": true,
+    "DUAL_MODE_PYTEST": true,
+    "ALLOW_CLINICAL_EFFICACY_INFERENCE_FROM_OMICS": false,
+    "ALLOW_SYNTHETIC_DRUG_COMBINATIONS": false,
+    "ALLOW_FAERS_CAUSAL_INFERENCE": false,
+    "ALLOW_UNLINKED_PATIENT_LEVEL_INFERENCE": false
+  },
+  "study_id": "113BvG",
+  "title": "OpenFDA FAERS Disproportionality, Document-Level Role Inflation & MAO-B/DXM Contraindication Audit",
+  "total_faers_background_reports": 21053772,
+  "ae_background_totals": {
+    "SEROTONIN SYNDROME": 19225,
+    "HALLUCINATION": 75435,
+    "CONFUSIONAL STATE": 161745,
+    "DYSKINESIA": 40689,
+    "FALL": 333190
+  },
+  "drug_role_audit": [
+    {
+      "drug": "DEXTROMETHORPHAN",
+      "faers_any_role_reports": 16242,
+      "faers_doc_level_ps_reports": 16153,
+      "faers_generic_name_reports": null,
+      "doc_level_ps_to_any_ratio": 0.9945,
+      "element_wise_ps_note": "OpenFDA search joins patient.drug fields at the document level; element-wise Primary Suspect confirmation requires quarterly FAERS ASCII DRUG files (Stage-2 gated)."
+    },
+    {
+      "drug": "AMANTADINE",
+      "faers_any_role_reports": 18830,
+      "faers_doc_level_ps_reports": 18759,
+      "faers_generic_name_reports": 20607,
+      "doc_level_ps_to_any_ratio": 0.9962,
+      "element_wise_ps_note": "OpenFDA search joins patient.drug fields at the document level; element-wise Primary Suspect confirmation requires quarterly FAERS ASCII DRUG files (Stage-2 gated)."
+    },
+    {
+      "drug": "MEMANTINE",
+      "faers_any_role_reports": null,
+      "faers_doc_level_ps_reports": null,
+      "faers_generic_name_reports": null,
+      "doc_level_ps_to_any_ratio": null,
+      "element_wise_ps_note": "OpenFDA search joins patient.drug fields at the document level; element-wise Primary Suspect confirmation requires quarterly FAERS ASCII DRUG files (Stage-2 gated)."
+    },
+    {
+      "drug": "PIRACETAM",
+      "faers_any_role_reports": 1237,
+      "faers_doc_level_ps_reports": null,
+      "faers_generic_name_reports": 0,
+      "doc_level_ps_to_any_ratio": null,
+      "element_wise_ps_note": "OpenFDA search joins patient.drug fields at the document level; element-wise Primary Suspect confirmation requires quarterly FAERS ASCII DRUG files (Stage-2 gated)."
+    },
+    {
+      "drug": "RASAGILINE",
+      "faers_any_role_reports": 4651,
+      "faers_doc_level_ps_reports": 4600,
+      "faers_generic_name_reports": 11266,
+      "doc_level_ps_to_any_ratio": 0.989,
+      "element_wise_ps_note": "OpenFDA search joins patient.drug fields at the document level; element-wise Primary Suspect confirmation requires quarterly FAERS ASCII DRUG files (Stage-2 gated)."
+    },
+    {
+      "drug": "SELEGILINE",
+      "faers_any_role_reports": 2873,
+      "faers_doc_level_ps_reports": 2836,
+      "faers_generic_name_reports": 3578,
+      "doc_level_ps_to_any_ratio": 0.9871,
+      "element_wise_ps_note": "OpenFDA search joins patient.drug fields at the document level; element-wise Primary Suspect confirmation requires quarterly FAERS ASCII DRUG files (Stage-2 gated)."
+    },
+    {
+      "drug": "SAFINAMIDE",
+      "faers_any_role_reports": 471,
+      "faers_doc_level_ps_reports": 468,
+      "faers_generic_name_reports": null,
+      "doc_level_ps_to_any_ratio": 0.9936,
+      "element_wise_ps_note": "OpenFDA search joins patient.drug fields at the document level; element-wise Primary Suspect confirmation requires quarterly FAERS ASCII DRUG files (Stage-2 gated)."
+    },
+    {
+      "drug": "FLUOXETINE",
+      "faers_any_role_reports": null,
+      "faers_doc_level_ps_reports": null,
+      "faers_generic_name_reports": null,
+      "doc_level_ps_to_any_ratio": null,
+      "element_wise_ps_note": "OpenFDA search joins patient.drug fields at the document level; element-wise Primary Suspect confirmation requires quarterly FAERS ASCII DRUG files (Stage-2 gated)."
+    },
+    {
+      "drug": "BUPROPION",
+      "faers_any_role_reports": 80853,
+      "faers_doc_level_ps_reports": 80188,
+      "faers_generic_name_reports": null,
+      "doc_level_ps_to_any_ratio": 0.9918,
+      "element_wise_ps_note": "OpenFDA search joins patient.drug fields at the document level; element-wise Primary Suspect confirmation requires quarterly FAERS ASCII DRUG files (Stage-2 gated)."
+    },
+    {
+      "drug": "LEVODOPA",
+      "faers_any_role_reports": 62984,
+      "faers_doc_level_ps_reports": 62705,
+      "faers_generic_name_reports": 60513,
+      "doc_level_ps_to_any_ratio": 0.9956,
+      "element_wise_ps_note": "OpenFDA search joins patient.drug fields at the document level; element-wise Primary Suspect confirmation requires quarterly FAERS ASCII DRUG files (Stage-2 gated)."
+    }
+  ],
+  "drug_ae_disproportionality_matrix": [
+    {
+      "drug": "DEXTROMETHORPHAN",
+      "adverse_event": "SEROTONIN SYNDROME",
+      "count_any_role": 366,
+      "ror_any_role": 25.694,
+      "ror_lower_95": 23.142,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "DEXTROMETHORPHAN",
+      "adverse_event": "HALLUCINATION",
+      "count_any_role": 129,
+      "ror_any_role": 2.229,
+      "ror_lower_95": 1.874,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": false
+    },
+    {
+      "drug": "DEXTROMETHORPHAN",
+      "adverse_event": "CONFUSIONAL STATE",
+      "count_any_role": 277,
+      "ror_any_role": 2.243,
+      "ror_lower_95": 1.992,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": false
+    },
+    {
+      "drug": "DEXTROMETHORPHAN",
+      "adverse_event": "DYSKINESIA",
+      "count_any_role": 18,
+      "ror_any_role": 0.573,
+      "ror_lower_95": 0.361,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": false
+    },
+    {
+      "drug": "DEXTROMETHORPHAN",
+      "adverse_event": "FALL",
+      "count_any_role": 240,
+      "ror_any_role": 0.933,
+      "ror_lower_95": 0.821,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": false
+    },
+    {
+      "drug": "AMANTADINE",
+      "adverse_event": "SEROTONIN SYNDROME",
+      "count_any_role": 165,
+      "ror_any_role": 9.747,
+      "ror_lower_95": 8.357,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "AMANTADINE",
+      "adverse_event": "HALLUCINATION",
+      "count_any_role": 1246,
+      "ror_any_role": 20.02,
+      "ror_lower_95": 18.894,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "AMANTADINE",
+      "adverse_event": "CONFUSIONAL STATE",
+      "count_any_role": 0,
+      "ror_any_role": 0.0,
+      "ror_lower_95": 0.0,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": false
+    },
+    {
+      "drug": "AMANTADINE",
+      "adverse_event": "DYSKINESIA",
+      "count_any_role": 1107,
+      "ror_any_role": 33.131,
+      "ror_lower_95": 31.154,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "AMANTADINE",
+      "adverse_event": "FALL",
+      "count_any_role": 1868,
+      "ror_any_role": 6.882,
+      "ror_lower_95": 6.56,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "MEMANTINE",
+      "adverse_event": "SEROTONIN SYNDROME",
+      "count_any_role": 0,
+      "ror_any_role": 0.0,
+      "ror_lower_95": 0.0,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": false
+    },
+    {
+      "drug": "MEMANTINE",
+      "adverse_event": "HALLUCINATION",
+      "count_any_role": 764,
+      "ror_any_role": 214640.874,
+      "ror_lower_95": 30194.833,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "MEMANTINE",
+      "adverse_event": "CONFUSIONAL STATE",
+      "count_any_role": 933,
+      "ror_any_role": 121211.478,
+      "ror_lower_95": 17055.633,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "MEMANTINE",
+      "adverse_event": "DYSKINESIA",
+      "count_any_role": 193,
+      "ror_any_role": 100146.306,
+      "ror_lower_95": 14034.756,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "MEMANTINE",
+      "adverse_event": "FALL",
+      "count_any_role": 1319,
+      "ror_any_role": 82352.62,
+      "ror_lower_95": 11591.411,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "PIRACETAM",
+      "adverse_event": "SEROTONIN SYNDROME",
+      "count_any_role": 6,
+      "ror_any_role": 5.334,
+      "ror_lower_95": 2.391,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": false
+    },
+    {
+      "drug": "PIRACETAM",
+      "adverse_event": "HALLUCINATION",
+      "count_any_role": 16,
+      "ror_any_role": 3.645,
+      "ror_lower_95": 2.226,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "PIRACETAM",
+      "adverse_event": "CONFUSIONAL STATE",
+      "count_any_role": 51,
+      "ror_any_role": 5.556,
+      "ror_lower_95": 4.198,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "PIRACETAM",
+      "adverse_event": "DYSKINESIA",
+      "count_any_role": 6,
+      "ror_any_role": 2.517,
+      "ror_lower_95": 1.129,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": false
+    },
+    {
+      "drug": "PIRACETAM",
+      "adverse_event": "FALL",
+      "count_any_role": 52,
+      "ror_any_role": 2.729,
+      "ror_lower_95": 2.067,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "RASAGILINE",
+      "adverse_event": "SEROTONIN SYNDROME",
+      "count_any_role": 139,
+      "ror_any_role": 33.945,
+      "ror_lower_95": 28.656,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "RASAGILINE",
+      "adverse_event": "HALLUCINATION",
+      "count_any_role": 485,
+      "ror_any_role": 32.579,
+      "ror_lower_95": 29.647,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "RASAGILINE",
+      "adverse_event": "CONFUSIONAL STATE",
+      "count_any_role": 244,
+      "ror_any_role": 7.161,
+      "ror_lower_95": 6.294,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "RASAGILINE",
+      "adverse_event": "DYSKINESIA",
+      "count_any_role": 362,
+      "ror_any_role": 43.97,
+      "ror_lower_95": 39.48,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "RASAGILINE",
+      "adverse_event": "FALL",
+      "count_any_role": 458,
+      "ror_any_role": 6.801,
+      "ror_lower_95": 6.175,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "SELEGILINE",
+      "adverse_event": "SEROTONIN SYNDROME",
+      "count_any_role": 52,
+      "ror_any_role": 20.22,
+      "ror_lower_95": 15.364,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "SELEGILINE",
+      "adverse_event": "HALLUCINATION",
+      "count_any_role": 279,
+      "ror_any_role": 30.018,
+      "ror_lower_95": 26.526,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "SELEGILINE",
+      "adverse_event": "CONFUSIONAL STATE",
+      "count_any_role": 134,
+      "ror_any_role": 6.324,
+      "ror_lower_95": 5.316,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "SELEGILINE",
+      "adverse_event": "DYSKINESIA",
+      "count_any_role": 202,
+      "ror_any_role": 39.246,
+      "ror_lower_95": 34.005,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "SELEGILINE",
+      "adverse_event": "FALL",
+      "count_any_role": 207,
+      "ror_any_role": 4.831,
+      "ror_lower_95": 4.194,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "SAFINAMIDE",
+      "adverse_event": "SEROTONIN SYNDROME",
+      "count_any_role": 3,
+      "ror_any_role": 7.015,
+      "ror_lower_95": 2.254,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": false
+    },
+    {
+      "drug": "SAFINAMIDE",
+      "adverse_event": "HALLUCINATION",
+      "count_any_role": 42,
+      "ror_any_role": 27.241,
+      "ror_lower_95": 19.841,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "SAFINAMIDE",
+      "adverse_event": "CONFUSIONAL STATE",
+      "count_any_role": 34,
+      "ror_any_role": 10.051,
+      "ror_lower_95": 7.09,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "SAFINAMIDE",
+      "adverse_event": "DYSKINESIA",
+      "count_any_role": 53,
+      "ror_any_role": 65.565,
+      "ror_lower_95": 49.259,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "SAFINAMIDE",
+      "adverse_event": "FALL",
+      "count_any_role": 40,
+      "ror_any_role": 5.772,
+      "ror_lower_95": 4.175,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "FLUOXETINE",
+      "adverse_event": "SEROTONIN SYNDROME",
+      "count_any_role": 2335,
+      "ror_any_role": 2907973.056,
+      "ror_lower_95": 409416.863,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "FLUOXETINE",
+      "adverse_event": "HALLUCINATION",
+      "count_any_role": 772,
+      "ror_any_role": 216911.662,
+      "ror_lower_95": 30514.684,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "FLUOXETINE",
+      "adverse_event": "CONFUSIONAL STATE",
+      "count_any_role": 0,
+      "ror_any_role": 0.0,
+      "ror_lower_95": 0.0,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": false
+    },
+    {
+      "drug": "FLUOXETINE",
+      "adverse_event": "DYSKINESIA",
+      "count_any_role": 628,
+      "ror_any_role": 329403.048,
+      "ror_lower_95": 46325.737,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "FLUOXETINE",
+      "adverse_event": "FALL",
+      "count_any_role": 2893,
+      "ror_any_role": 181487.088,
+      "ror_lower_95": 25555.25,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "BUPROPION",
+      "adverse_event": "SEROTONIN SYNDROME",
+      "count_any_role": 1419,
+      "ror_any_role": 21.023,
+      "ror_lower_95": 19.908,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "BUPROPION",
+      "adverse_event": "HALLUCINATION",
+      "count_any_role": 848,
+      "ror_any_role": 2.97,
+      "ror_lower_95": 2.774,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "BUPROPION",
+      "adverse_event": "CONFUSIONAL STATE",
+      "count_any_role": 1264,
+      "ror_any_role": 2.06,
+      "ror_lower_95": 1.948,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": false
+    },
+    {
+      "drug": "BUPROPION",
+      "adverse_event": "DYSKINESIA",
+      "count_any_role": 359,
+      "ror_any_role": 2.315,
+      "ror_lower_95": 2.086,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "BUPROPION",
+      "adverse_event": "FALL",
+      "count_any_role": 0,
+      "ror_any_role": 0.0,
+      "ror_lower_95": 0.0,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": false
+    },
+    {
+      "drug": "LEVODOPA",
+      "adverse_event": "SEROTONIN SYNDROME",
+      "count_any_role": 320,
+      "ror_any_role": 5.665,
+      "ror_lower_95": 5.071,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "LEVODOPA",
+      "adverse_event": "HALLUCINATION",
+      "count_any_role": 5819,
+      "ror_any_role": 30.591,
+      "ror_lower_95": 29.747,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "LEVODOPA",
+      "adverse_event": "CONFUSIONAL STATE",
+      "count_any_role": 2938,
+      "ror_any_role": 6.418,
+      "ror_lower_95": 6.183,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "LEVODOPA",
+      "adverse_event": "DYSKINESIA",
+      "count_any_role": 4569,
+      "ror_any_role": 45.376,
+      "ror_lower_95": 43.955,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    },
+    {
+      "drug": "LEVODOPA",
+      "adverse_event": "FALL",
+      "count_any_role": 6914,
+      "ror_any_role": 7.81,
+      "ror_lower_95": 7.615,
+      "signal_flag_ror_l95_gt_2_and_n_ge_10": true
+    }
+  ],
+  "serotonin_syndrome_co_mentions": {
+    "DEXTROMETHORPHAN_plus_RASAGILINE": 0,
+    "DEXTROMETHORPHAN_plus_SELEGILINE": 5,
+    "DEXTROMETHORPHAN_plus_FLUOXETINE": 58
+  },
+  "regulatory_label_verification": {
+    "dailymed_rasagiline_spl_count": 3,
+    "openfda_rasagiline_labels_contraindicating_dextromethorphan": 0,
+    "contraindication_excerpt": "7 DRUG INTERACTIONS Meperidine: Risk of serotonin syndrome ( 4 , 7.1 ) Dextromethorphan: Risk of psychosis or bizarre behavior ( 4 , 7.2 ) MAO inhibitors: Risk of non-selective MAO inhibition and hypertensive crisis ( 4 , 7.3 ) 7.1 Meperidine Serious, sometimes fatal reactions have been pre",
+    "openfda_rasagiline_labels_dxm_interaction_warning": 19
+  },
+  "stage2_quarterly_ascii_gate": "bot_MISS[FAERS_quarterly_multi_gb_stage2]",
+  "governance_disclaimer": "FAERS disproportionality (ROR) reflects spontaneous reporting associations, not incidence rates or causal clinical risk."
+}

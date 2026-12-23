@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dual-mode zero-bare-assert pytest suite for Programme EC-2026 Suite 113A-R1 (53 PD Studies, v76.0.0)."""
+"""Dual-mode zero-bare-assert pytest suite for Programme EC-2026 Suite 113A-R1 (53 PD Studies, v77.0.0)."""
 
 from __future__ import annotations
 
@@ -142,13 +142,13 @@ def test_113a_09_portability_ast_and_zero_bare_asserts():
 
 
 def test_113a_10_grader_v258_and_drift68():
-    grades_p = REPO_ROOT / "results" / "grader" / "study_grades_1475.json"
-    _check(grades_p.exists(), "Missing study_grades_1475.json")
+    grades_p = REPO_ROOT / "results" / "grader" / "study_grades_1488.json"
+    _check(grades_p.exists(), "Missing study_grades_1488.json")
     g = json.loads(grades_p.read_text(encoding="utf-8"))
-    _check(g.get("grader_version") == "2.60.0", f"Expected grader 2.59.0, got {g.get('grader_version')}")
-    _check(len(g.get("studies", [])) == 1475, f"Expected 1411 total studies, got {len(g.get('studies', []))}")
+    _check(g.get("grader_version") == "2.61.0", f"Expected grader 2.59.0, got {g.get('grader_version')}")
+    _check(len(g.get("studies", [])) == 1488, f"Expected 1411 total studies, got {len(g.get('studies', []))}")
     suites = {st.get("suite") for st in g["studies"]}
-    _check(len(suites) == 69, f"Expected 67 suites, got {len(suites)}")
+    _check(len(suites) == 70, f"Expected 67 suites, got {len(suites)}")
     s113a = [st for st in g["studies"] if st.get("suite") == "113A"]
     _check(len(s113a) == 53, f"Expected 53 graded Suite 113A studies, got {len(s113a)}")
 

@@ -24,9 +24,9 @@ Connects cardiac sarcalumenin (SRL) isoform switching with neurodegenerative (MA
 - `112DvX` (112D, rigor=S1_GOLD/100.0, finding=A+): Live GTEx v2 sQTL (6/16 Genes, 964 sQTLs) & eQTL/sQTL Non-Conflation Enforcement
 
 ## Contradictory / Opposing Evidence
-- `TENS-0019`
+- `TENS-0018`
+- `TENS-0088`
 - `TENS-0089`
-- `TENS-0090`
 
 ## Missing Evidence & Bottlenecks
 - 12 matched studies carry bot_MISS tokens requiring primary artifact resolution

@@ -24,9 +24,9 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `110AvJ` (110A, rigor=S1_GOLD/93.0, finding=A+): Orai Ca2+ Entry & NAD+-Cleaving TIR/SARM1 Transcriptional Axis in Microglia & Nerve
 
 ## Contradictory / Opposing Evidence
-- `TENS-0045`
-- `TENS-0086`
-- `TENS-0093`
+- `TENS-0044`
+- `TENS-0085`
+- `TENS-0092`
 
 ## Missing Evidence & Bottlenecks
 - 12 matched studies carry bot_MISS tokens requiring primary artifact resolution

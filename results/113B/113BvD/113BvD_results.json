@@ -1,0 +1,478 @@
+{
+  "governance": {
+    "SUITE_ID": "113B",
+    "REVISION": "113B-R1",
+    "VERSION": "2.0.0",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "ACCOUNT_REQUIRED_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SAMPLE_OVERLAP_AUDIT": true,
+    "CELL_COMPOSITION_AUDIT": true,
+    "DRIVER_REMOVAL_AUDIT": true,
+    "MULTIPLE_TESTING_CORRECTION": true,
+    "PRESPECIFIED_HYPOTHESES": 20,
+    "RANDOM_SEED": 11302,
+    "PERMUTATION_NULLS": 1000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "FDR_THRESHOLD": 0.05,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT": true,
+    "DUAL_MODE_PYTEST": true,
+    "ALLOW_CLINICAL_EFFICACY_INFERENCE_FROM_OMICS": false,
+    "ALLOW_SYNTHETIC_DRUG_COMBINATIONS": false,
+    "ALLOW_FAERS_CAUSAL_INFERENCE": false,
+    "ALLOW_UNLINKED_PATIENT_LEVEL_INFERENCE": false
+  },
+  "study_id": "113BvD",
+  "title": "Astrocytic Glutamate Clearance, Cystine/Glutamate Transport & Kitagawa Composition Decomposition",
+  "dataset": {
+    "primary_live_snrna": "GSE243639 (human SNpc snRNA-seq)",
+    "n_astrocyte_nuclei": 20710,
+    "n_pd_donors": 15,
+    "n_ctrl_donors": 14
+  },
+  "cell_type_proportion_shifts": {
+    "Astro": {
+      "mean_prop_PD": 0.2947,
+      "mean_prop_Ctrl": 0.2284,
+      "hedges_g": 0.7962,
+      "p_value": 0.035757280425817765
+    },
+    "Micro": {
+      "mean_prop_PD": 0.1649,
+      "mean_prop_Ctrl": 0.1583,
+      "hedges_g": 0.0803,
+      "p_value": 0.8275893999261733
+    },
+    "Neurons": {
+      "mean_prop_PD": 0.0404,
+      "mean_prop_Ctrl": 0.0882,
+      "hedges_g": -0.8253,
+      "p_value": 0.03628391353155359
+    },
+    "OPC": {
+      "mean_prop_PD": 0.096,
+      "mean_prop_Ctrl": 0.0843,
+      "hedges_g": 0.3039,
+      "p_value": 0.40348552968864315
+    },
+    "Oligo": {
+      "mean_prop_PD": 0.3852,
+      "mean_prop_Ctrl": 0.4212,
+      "hedges_g": -0.237,
+      "p_value": 0.51879925328488
+    },
+    "VC": {
+      "mean_prop_PD": 0.0189,
+      "mean_prop_Ctrl": 0.0196,
+      "hedges_g": -0.0658,
+      "p_value": 0.8556210521498844
+    }
+  },
+  "astrocyte_glutamate_redox_genes": {
+    "SLC1A2": {
+      "mean_log1p_CPM_PD": 7.2927,
+      "mean_log1p_CPM_Ctrl": 7.2451,
+      "hedges_g_within_astro": 0.1479,
+      "t_stat": 0.4064,
+      "p_value": 0.6878884596249739
+    },
+    "SLC1A3": {
+      "mean_log1p_CPM_PD": 6.8807,
+      "mean_log1p_CPM_Ctrl": 7.1555,
+      "hedges_g_within_astro": -0.7463,
+      "t_stat": -2.0812,
+      "p_value": 0.047200719616083846
+    },
+    "GLUL": {
+      "mean_log1p_CPM_PD": 5.5233,
+      "mean_log1p_CPM_Ctrl": 5.8147,
+      "hedges_g_within_astro": -0.6285,
+      "t_stat": -1.7478,
+      "p_value": 0.09188577585263571
+    },
+    "SLC7A11": {
+      "mean_log1p_CPM_PD": 6.3114,
+      "mean_log1p_CPM_Ctrl": 6.1206,
+      "hedges_g_within_astro": 0.5713,
+      "t_stat": 1.6197,
+      "p_value": 0.12120030533113149
+    },
+    "GCLC": {
+      "mean_log1p_CPM_PD": 4.5457,
+      "mean_log1p_CPM_Ctrl": 4.5035,
+      "hedges_g_within_astro": 0.1668,
+      "t_stat": 0.4579,
+      "p_value": 0.6510556419076852
+    },
+    "GCLM": {
+      "mean_log1p_CPM_PD": 3.5562,
+      "mean_log1p_CPM_Ctrl": 3.5751,
+      "hedges_g_within_astro": -0.0443,
+      "t_stat": -0.1245,
+      "p_value": 0.9019700700510913
+    },
+    "NFE2L2": {
+      "mean_log1p_CPM_PD": 5.4002,
+      "mean_log1p_CPM_Ctrl": 5.3766,
+      "hedges_g_within_astro": 0.2275,
+      "t_stat": 0.6225,
+      "p_value": 0.5396304191982242
+    },
+    "KEAP1": {
+      "mean_log1p_CPM_PD": 2.8986,
+      "mean_log1p_CPM_Ctrl": 2.8442,
+      "hedges_g_within_astro": 0.1457,
+      "t_stat": 0.4061,
+      "p_value": 0.6879293451520807
+    },
+    "AQP4": {
+      "mean_log1p_CPM_PD": 6.5161,
+      "mean_log1p_CPM_Ctrl": 6.4898,
+      "hedges_g_within_astro": 0.0636,
+      "t_stat": 0.1765,
+      "p_value": 0.8612105348283554
+    },
+    "GFAP": {
+      "mean_log1p_CPM_PD": 7.0229,
+      "mean_log1p_CPM_Ctrl": 7.0648,
+      "hedges_g_within_astro": -0.0602,
+      "t_stat": -0.1641,
+      "p_value": 0.8711874547438494
+    },
+    "GPX4": {
+      "mean_log1p_CPM_PD": 3.2847,
+      "mean_log1p_CPM_Ctrl": 3.6214,
+      "hedges_g_within_astro": -0.4218,
+      "t_stat": -1.1582,
+      "p_value": 0.25784290792096154
+    }
+  },
+  "cgr04_astro_glutamate_summary": {
+    "n_genes": 15,
+    "unadjusted_hedges_g": -0.3642,
+    "unadjusted_p_value": 0.32131605592165974,
+    "cr2_ols_pd_beta": -0.04983,
+    "cr2_ols_pd_se": 0.04628,
+    "cr2_ols_pd_p_value": 0.2908714904012203,
+    "covariates": [
+      "Age_z",
+      "Sex_male",
+      "PMI_z",
+      "RIN_z"
+    ]
+  },
+  "kitagawa_composition_decomposition": {
+    "CGR04_ASTRO_GLUTAMATE": {
+      "compartments": [
+        "Astro",
+        "Neurons",
+        "Other_Glia_Vascular"
+      ],
+      "total_effect": 0.04627,
+      "composition_effect": 0.06328,
+      "expression_effect": -0.01701,
+      "composition_share": 0.7881,
+      "is_composition_confounded": true
+    },
+    "CGR01_NMDA_AMPA_LTP": {
+      "compartments": [
+        "Astro",
+        "Neurons",
+        "Other_Glia_Vascular"
+      ],
+      "total_effect": -0.21953,
+      "composition_effect": -0.08186,
+      "expression_effect": -0.13767,
+      "composition_share": 0.3729,
+      "is_composition_confounded": false
+    },
+    "SLC1A2": {
+      "compartments": [
+        "Astro",
+        "Neurons",
+        "Other_Glia_Vascular"
+      ],
+      "total_effect": 0.39692,
+      "composition_effect": 0.19101,
+      "expression_effect": 0.20591,
+      "composition_share": 0.4812,
+      "is_composition_confounded": false
+    },
+    "SLC7A11": {
+      "compartments": [
+        "Astro",
+        "Neurons",
+        "Other_Glia_Vascular"
+      ],
+      "total_effect": 0.40067,
+      "composition_effect": 0.22422,
+      "expression_effect": 0.17645,
+      "composition_share": 0.5596,
+      "is_composition_confounded": true
+    },
+    "GLUL": {
+      "compartments": [
+        "Astro",
+        "Neurons",
+        "Other_Glia_Vascular"
+      ],
+      "total_effect": -0.01881,
+      "composition_effect": 0.1071,
+      "expression_effect": -0.12591,
+      "composition_share": 0.4596,
+      "is_composition_confounded": false
+    },
+    "NFE2L2": {
+      "compartments": [
+        "Astro",
+        "Neurons",
+        "Other_Glia_Vascular"
+      ],
+      "total_effect": 0.01801,
+      "composition_effect": 0.03345,
+      "expression_effect": -0.01544,
+      "composition_share": 0.6842,
+      "is_composition_confounded": true
+    }
+  },
+  "astrocyte_all_cgr_modules": [
+    {
+      "module": "CGR01_NMDA_AMPA_LTP",
+      "n_genes": 12,
+      "hedges_g_astro_PD_vs_Ctrl": -0.3829,
+      "t_stat": -1.0566,
+      "p_value": 0.3002868068643033,
+      "q_value": 0.582385
+    },
+    {
+      "module": "CGR02_DARPP32_STRIATAL",
+      "n_genes": 12,
+      "hedges_g_astro_PD_vs_Ctrl": -0.446,
+      "t_stat": -1.2197,
+      "p_value": 0.23492778326629615,
+      "q_value": 0.582385
+    },
+    {
+      "module": "CGR03_BDNF_TRKB_CREB",
+      "n_genes": 12,
+      "hedges_g_astro_PD_vs_Ctrl": -0.7733,
+      "t_stat": -2.0954,
+      "p_value": 0.04991324879439496,
+      "q_value": 0.241247
+    },
+    {
+      "module": "CGR04_ASTRO_GLUTAMATE",
+      "n_genes": 15,
+      "hedges_g_astro_PD_vs_Ctrl": -0.3642,
+      "t_stat": -1.0103,
+      "p_value": 0.32131605592165974,
+      "q_value": 0.582385
+    },
+    {
+      "module": "CGR09_SIGMA1_ER_MITO",
+      "n_genes": 14,
+      "hedges_g_astro_PD_vs_Ctrl": -0.4383,
+      "t_stat": -1.1977,
+      "p_value": 0.24337127603306727,
+      "q_value": 0.582385
+    },
+    {
+      "module": "F01",
+      "n_genes": 30,
+      "hedges_g_astro_PD_vs_Ctrl": -0.5226,
+      "t_stat": -1.424,
+      "p_value": 0.16888075996773783,
+      "q_value": 0.582385
+    },
+    {
+      "module": "F02",
+      "n_genes": 28,
+      "hedges_g_astro_PD_vs_Ctrl": -0.384,
+      "t_stat": -1.0541,
+      "p_value": 0.30210098981744715,
+      "q_value": 0.582385
+    },
+    {
+      "module": "F03",
+      "n_genes": 28,
+      "hedges_g_astro_PD_vs_Ctrl": -0.1724,
+      "t_stat": -0.4718,
+      "p_value": 0.6414035138354498,
+      "q_value": 0.715412
+    },
+    {
+      "module": "F04",
+      "n_genes": 28,
+      "hedges_g_astro_PD_vs_Ctrl": -0.2765,
+      "t_stat": -0.7661,
+      "p_value": 0.45025382143657733,
+      "q_value": 0.633582
+    },
+    {
+      "module": "F05",
+      "n_genes": 29,
+      "hedges_g_astro_PD_vs_Ctrl": -1.0294,
+      "t_stat": -2.8108,
+      "p_value": 0.010077566386000937,
+      "q_value": 0.192216
+    },
+    {
+      "module": "F06",
+      "n_genes": 22,
+      "hedges_g_astro_PD_vs_Ctrl": 0.0521,
+      "t_stat": 0.1442,
+      "p_value": 0.8863986996076129,
+      "q_value": 0.918056
+    },
+    {
+      "module": "F07",
+      "n_genes": 24,
+      "hedges_g_astro_PD_vs_Ctrl": -0.4489,
+      "t_stat": -1.2398,
+      "p_value": 0.22593623126417414,
+      "q_value": 0.582385
+    },
+    {
+      "module": "F08",
+      "n_genes": 25,
+      "hedges_g_astro_PD_vs_Ctrl": -0.7921,
+      "t_stat": -2.1751,
+      "p_value": 0.039363098045113565,
+      "q_value": 0.241247
+    },
+    {
+      "module": "F09",
+      "n_genes": 28,
+      "hedges_g_astro_PD_vs_Ctrl": -0.9987,
+      "t_stat": -2.7144,
+      "p_value": 0.013256295244895376,
+      "q_value": 0.192216
+    },
+    {
+      "module": "F10",
+      "n_genes": 28,
+      "hedges_g_astro_PD_vs_Ctrl": -0.5381,
+      "t_stat": -1.4619,
+      "p_value": 0.15927052757346805,
+      "q_value": 0.582385
+    },
+    {
+      "module": "F11",
+      "n_genes": 28,
+      "hedges_g_astro_PD_vs_Ctrl": -0.2531,
+      "t_stat": -0.7005,
+      "p_value": 0.48962932433621853,
+      "q_value": 0.633582
+    },
+    {
+      "module": "F12",
+      "n_genes": 27,
+      "hedges_g_astro_PD_vs_Ctrl": -0.8002,
+      "t_stat": -2.177,
+      "p_value": 0.04120058984853735,
+      "q_value": 0.241247
+    },
+    {
+      "module": "F13",
+      "n_genes": 166,
+      "hedges_g_astro_PD_vs_Ctrl": -0.3294,
+      "t_stat": -0.8998,
+      "p_value": 0.3777202814030498,
+      "q_value": 0.608549
+    },
+    {
+      "module": "F14",
+      "n_genes": 52,
+      "hedges_g_astro_PD_vs_Ctrl": -0.3939,
+      "t_stat": -1.0791,
+      "p_value": 0.2913102090216077,
+      "q_value": 0.582385
+    },
+    {
+      "module": "F15",
+      "n_genes": 26,
+      "hedges_g_astro_PD_vs_Ctrl": -0.4609,
+      "t_stat": -1.2553,
+      "p_value": 0.22304101148843203,
+      "q_value": 0.582385
+    },
+    {
+      "module": "F16",
+      "n_genes": 26,
+      "hedges_g_astro_PD_vs_Ctrl": -0.1466,
+      "t_stat": -0.4012,
+      "p_value": 0.691909638771766,
+      "q_value": 0.743162
+    },
+    {
+      "module": "F17",
+      "n_genes": 36,
+      "hedges_g_astro_PD_vs_Ctrl": -0.0168,
+      "t_stat": -0.0463,
+      "p_value": 0.9634536020166995,
+      "q_value": 0.963454
+    },
+    {
+      "module": "F18",
+      "n_genes": 29,
+      "hedges_g_astro_PD_vs_Ctrl": -0.2544,
+      "t_stat": -0.6979,
+      "p_value": 0.4918123450700371,
+      "q_value": 0.633582
+    },
+    {
+      "module": "F19",
+      "n_genes": 27,
+      "hedges_g_astro_PD_vs_Ctrl": -0.2401,
+      "t_stat": -0.6586,
+      "p_value": 0.5163516486342452,
+      "q_value": 0.633582
+    },
+    {
+      "module": "F20",
+      "n_genes": 28,
+      "hedges_g_astro_PD_vs_Ctrl": -0.3417,
+      "t_stat": -0.9396,
+      "p_value": 0.35629667798128495,
+      "q_value": 0.6078
+    },
+    {
+      "module": "F21",
+      "n_genes": 30,
+      "hedges_g_astro_PD_vs_Ctrl": -0.2597,
+      "t_stat": -0.7169,
+      "p_value": 0.47972807592276356,
+      "q_value": 0.633582
+    },
+    {
+      "module": "F22",
+      "n_genes": 25,
+      "hedges_g_astro_PD_vs_Ctrl": -0.789,
+      "t_stat": -2.1474,
+      "p_value": 0.04367238954512084,
+      "q_value": 0.241247
+    },
+    {
+      "module": "F23",
+      "n_genes": 24,
+      "hedges_g_astro_PD_vs_Ctrl": 0.2318,
+      "t_stat": 0.6451,
+      "p_value": 0.5243438510702089,
+      "q_value": 0.633582
+    },
+    {
+      "module": "F24",
+      "n_genes": 30,
+      "hedges_g_astro_PD_vs_Ctrl": -0.2153,
+      "t_stat": -0.5961,
+      "p_value": 0.5560962315361608,
+      "q_value": 0.645072
+    }
+  ]
+}

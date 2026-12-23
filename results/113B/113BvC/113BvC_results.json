@@ -1,0 +1,870 @@
+{
+  "governance": {
+    "SUITE_ID": "113B",
+    "REVISION": "113B-R1",
+    "VERSION": "2.0.0",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "ACCOUNT_REQUIRED_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SAMPLE_OVERLAP_AUDIT": true,
+    "CELL_COMPOSITION_AUDIT": true,
+    "DRIVER_REMOVAL_AUDIT": true,
+    "MULTIPLE_TESTING_CORRECTION": true,
+    "PRESPECIFIED_HYPOTHESES": 20,
+    "RANDOM_SEED": 11302,
+    "PERMUTATION_NULLS": 1000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "FDR_THRESHOLD": 0.05,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT": true,
+    "DUAL_MODE_PYTEST": true,
+    "ALLOW_CLINICAL_EFFICACY_INFERENCE_FROM_OMICS": false,
+    "ALLOW_SYNTHETIC_DRUG_COMBINATIONS": false,
+    "ALLOW_FAERS_CAUSAL_INFERENCE": false,
+    "ALLOW_UNLINKED_PATIENT_LEVEL_INFERENCE": false
+  },
+  "study_id": "113BvC",
+  "title": "Human Midbrain Vulnerable AGTR1/SOX6 vs CALB1 Dopaminergic Subtype CGR Analysis & Circularity Audit",
+  "dataset": {
+    "primary_live_snrna": "GSE243639 (Martirosyan et al. 2024 human SNpc snRNA-seq)",
+    "n_total_nuclei": 83484,
+    "n_donors_clinical": 29,
+    "n_pd_donors": 15,
+    "n_ctrl_donors": 14,
+    "n_neuron_nuclei": 6196,
+    "n_da_nuclei": 4509,
+    "n_da_vulnerable_AGTR1_SOX6": 1538,
+    "n_da_resilient_CALB1": 191,
+    "secondary_replication_gate": "bot_MISS[GSE178265_multi_gb_stage2_deferred]"
+  },
+  "da_abundance_shift_PD_vs_Ctrl": {
+    "mean_da_frac_PD": 0.02389,
+    "mean_da_frac_Ctrl": 0.06075,
+    "hedges_g": -0.706,
+    "t_stat": -1.9146,
+    "p_value": 0.07058013997268962,
+    "vuln_share_of_DA_hedges_g": -0.4899,
+    "vuln_share_of_DA_p_value": 0.18789533612244197
+  },
+  "neuron_subcluster_DA_markers": [
+    {
+      "subcluster": "neurons00",
+      "n_nuclei": 2615,
+      "pct_TH_pos": 81.72,
+      "pct_SLC6A3_pos": 89.87,
+      "pct_AGTR1_pos": 20.76,
+      "pct_SOX6_pos": 17.78,
+      "pct_CALB1_pos": 5.51
+    },
+    {
+      "subcluster": "neurons01",
+      "n_nuclei": 931,
+      "pct_TH_pos": 53.81,
+      "pct_SLC6A3_pos": 66.7,
+      "pct_AGTR1_pos": 18.58,
+      "pct_SOX6_pos": 49.09,
+      "pct_CALB1_pos": 2.15
+    },
+    {
+      "subcluster": "neurons02",
+      "n_nuclei": 509,
+      "pct_TH_pos": 10.22,
+      "pct_SLC6A3_pos": 8.64,
+      "pct_AGTR1_pos": 0.98,
+      "pct_SOX6_pos": 11.79,
+      "pct_CALB1_pos": 6.88
+    },
+    {
+      "subcluster": "neurons03",
+      "n_nuclei": 338,
+      "pct_TH_pos": 21.6,
+      "pct_SLC6A3_pos": 21.3,
+      "pct_AGTR1_pos": 1.48,
+      "pct_SOX6_pos": 3.85,
+      "pct_CALB1_pos": 1.78
+    },
+    {
+      "subcluster": "neurons04",
+      "n_nuclei": 110,
+      "pct_TH_pos": 46.36,
+      "pct_SLC6A3_pos": 41.82,
+      "pct_AGTR1_pos": 10.0,
+      "pct_SOX6_pos": 27.27,
+      "pct_CALB1_pos": 8.18
+    },
+    {
+      "subcluster": "neurons05",
+      "n_nuclei": 158,
+      "pct_TH_pos": 27.85,
+      "pct_SLC6A3_pos": 21.52,
+      "pct_AGTR1_pos": 1.9,
+      "pct_SOX6_pos": 5.7,
+      "pct_CALB1_pos": 0.63
+    }
+  ],
+  "paired_vulnerable_vs_resilient_DA_modules": [
+    {
+      "module": "CGR01_NMDA_AMPA_LTP",
+      "n_genes": 12,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.4265,
+      "t_stat": 2.0966,
+      "p_value": 0.06243426596276499,
+      "q_value": 0.226324
+    },
+    {
+      "module": "CGR02_DARPP32_STRIATAL",
+      "n_genes": 12,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.1683,
+      "t_stat": 1.059,
+      "p_value": 0.3145033055294638,
+      "q_value": 0.466642
+    },
+    {
+      "module": "CGR03_BDNF_TRKB_CREB",
+      "n_genes": 12,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.1806,
+      "t_stat": 1.0423,
+      "p_value": 0.32182223417009803,
+      "q_value": 0.466642
+    },
+    {
+      "module": "CGR04_ASTRO_GLUTAMATE",
+      "n_genes": 15,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.1579,
+      "t_stat": 0.7264,
+      "p_value": 0.48426735818314726,
+      "q_value": 0.625847
+    },
+    {
+      "module": "CGR09_SIGMA1_ER_MITO",
+      "n_genes": 14,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.0287,
+      "t_stat": 0.1494,
+      "p_value": 0.8841892662807299,
+      "q_value": 0.955055
+    },
+    {
+      "module": "F01",
+      "n_genes": 30,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.2404,
+      "t_stat": 1.8834,
+      "p_value": 0.08901832568607379,
+      "q_value": 0.259075
+    },
+    {
+      "module": "F02",
+      "n_genes": 28,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.3359,
+      "t_stat": 2.2474,
+      "p_value": 0.04839008995479176,
+      "q_value": 0.200473
+    },
+    {
+      "module": "F03",
+      "n_genes": 28,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.2033,
+      "t_stat": 1.2999,
+      "p_value": 0.22278794505390592,
+      "q_value": 0.466642
+    },
+    {
+      "module": "F04",
+      "n_genes": 28,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.5786,
+      "t_stat": 2.8983,
+      "p_value": 0.015880292308466375,
+      "q_value": 0.164563
+    },
+    {
+      "module": "F05",
+      "n_genes": 29,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.0775,
+      "t_stat": 0.7059,
+      "p_value": 0.49636158794714247,
+      "q_value": 0.625847
+    },
+    {
+      "module": "F06",
+      "n_genes": 22,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.2572,
+      "t_stat": 1.2867,
+      "p_value": 0.22719723712351647,
+      "q_value": 0.466642
+    },
+    {
+      "module": "F07",
+      "n_genes": 24,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.1871,
+      "t_stat": 1.0514,
+      "p_value": 0.31783294175527876,
+      "q_value": 0.466642
+    },
+    {
+      "module": "F08",
+      "n_genes": 25,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.1629,
+      "t_stat": 1.162,
+      "p_value": 0.2722350717358002,
+      "q_value": 0.466642
+    },
+    {
+      "module": "F09",
+      "n_genes": 28,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.3697,
+      "t_stat": 2.4536,
+      "p_value": 0.03404751276241685,
+      "q_value": 0.164563
+    },
+    {
+      "module": "F10",
+      "n_genes": 28,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.3785,
+      "t_stat": 2.4554,
+      "p_value": 0.033943677180108475,
+      "q_value": 0.164563
+    },
+    {
+      "module": "F11",
+      "n_genes": 28,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.3594,
+      "t_stat": 2.6678,
+      "p_value": 0.023580890208943186,
+      "q_value": 0.164563
+    },
+    {
+      "module": "F12",
+      "n_genes": 27,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": -0.0067,
+      "t_stat": -0.0578,
+      "p_value": 0.9550545413238241,
+      "q_value": 0.955055
+    },
+    {
+      "module": "F13",
+      "n_genes": 166,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.0109,
+      "t_stat": 0.0826,
+      "p_value": 0.9358209122331662,
+      "q_value": 0.955055
+    },
+    {
+      "module": "F14",
+      "n_genes": 52,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.038,
+      "t_stat": 0.3815,
+      "p_value": 0.7107976965571563,
+      "q_value": 0.824525
+    },
+    {
+      "module": "F15",
+      "n_genes": 26,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": -0.0167,
+      "t_stat": -0.1,
+      "p_value": 0.9223243872008374,
+      "q_value": 0.955055
+    },
+    {
+      "module": "F16",
+      "n_genes": 26,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.2245,
+      "t_stat": 0.9688,
+      "p_value": 0.3554845550607133,
+      "q_value": 0.490907
+    },
+    {
+      "module": "F17",
+      "n_genes": 36,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.4442,
+      "t_stat": 2.9511,
+      "p_value": 0.014507293234688547,
+      "q_value": 0.164563
+    },
+    {
+      "module": "F18",
+      "n_genes": 29,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.2112,
+      "t_stat": 1.1481,
+      "p_value": 0.27765618679094284,
+      "q_value": 0.466642
+    },
+    {
+      "module": "F19",
+      "n_genes": 27,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.17,
+      "t_stat": 1.1141,
+      "p_value": 0.2912924913759867,
+      "q_value": 0.466642
+    },
+    {
+      "module": "F20",
+      "n_genes": 28,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": -0.1534,
+      "t_stat": -1.177,
+      "p_value": 0.2664477304903567,
+      "q_value": 0.466642
+    },
+    {
+      "module": "F21",
+      "n_genes": 30,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.1367,
+      "t_stat": 1.2312,
+      "p_value": 0.24642862221044798,
+      "q_value": 0.466642
+    },
+    {
+      "module": "F22",
+      "n_genes": 25,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": -0.0795,
+      "t_stat": -0.5955,
+      "p_value": 0.5647156234434383,
+      "q_value": 0.682365
+    },
+    {
+      "module": "F23",
+      "n_genes": 24,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.519,
+      "t_stat": 1.8813,
+      "p_value": 0.08933633060515804,
+      "q_value": 0.259075
+    },
+    {
+      "module": "F24",
+      "n_genes": 30,
+      "n_paired_donors": 11,
+      "mean_diff_vuln_minus_resil": 0.4605,
+      "t_stat": 2.5091,
+      "p_value": 0.030960247037261076,
+      "q_value": 0.164563
+    }
+  ],
+  "da_neuron_PD_vs_Ctrl_modules": [
+    {
+      "module": "CGR01_NMDA_AMPA_LTP",
+      "n_genes": 12,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.0277,
+      "t_stat": -0.0762,
+      "p_value": 0.9401252246105881,
+      "q_value": 0.985947
+    },
+    {
+      "module": "CGR02_DARPP32_STRIATAL",
+      "n_genes": 12,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.3323,
+      "t_stat": -0.901,
+      "p_value": 0.37673619753634946,
+      "q_value": 0.780382
+    },
+    {
+      "module": "CGR03_BDNF_TRKB_CREB",
+      "n_genes": 12,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": 0.0123,
+      "t_stat": 0.0324,
+      "p_value": 0.9744186280575542,
+      "q_value": 0.985947
+    },
+    {
+      "module": "CGR04_ASTRO_GLUTAMATE",
+      "n_genes": 15,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.4264,
+      "t_stat": -1.1544,
+      "p_value": 0.25973398929863534,
+      "q_value": 0.74867
+    },
+    {
+      "module": "CGR09_SIGMA1_ER_MITO",
+      "n_genes": 14,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.1234,
+      "t_stat": -0.328,
+      "p_value": 0.7458456441053442,
+      "q_value": 0.902282
+    },
+    {
+      "module": "F01",
+      "n_genes": 30,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": 0.0067,
+      "t_stat": 0.0178,
+      "p_value": 0.9859467148127496,
+      "q_value": 0.985947
+    },
+    {
+      "module": "F02",
+      "n_genes": 28,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": 0.1003,
+      "t_stat": 0.2686,
+      "p_value": 0.7904449671175504,
+      "q_value": 0.916916
+    },
+    {
+      "module": "F03",
+      "n_genes": 28,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.1811,
+      "t_stat": -0.4844,
+      "p_value": 0.6323689535554151,
+      "q_value": 0.902282
+    },
+    {
+      "module": "F04",
+      "n_genes": 28,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.2609,
+      "t_stat": -0.7149,
+      "p_value": 0.4831987549357315,
+      "q_value": 0.875798
+    },
+    {
+      "module": "F05",
+      "n_genes": 29,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.3728,
+      "t_stat": -0.9959,
+      "p_value": 0.32903193126197394,
+      "q_value": 0.74867
+    },
+    {
+      "module": "F06",
+      "n_genes": 22,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.1207,
+      "t_stat": -0.3272,
+      "p_value": 0.7464018059361183,
+      "q_value": 0.902282
+    },
+    {
+      "module": "F07",
+      "n_genes": 24,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.7059,
+      "t_stat": -1.909,
+      "p_value": 0.0682114959495548,
+      "q_value": 0.74867
+    },
+    {
+      "module": "F08",
+      "n_genes": 25,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.8391,
+      "t_stat": -2.2631,
+      "p_value": 0.03268794258440563,
+      "q_value": 0.74867
+    },
+    {
+      "module": "F09",
+      "n_genes": 28,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.0704,
+      "t_stat": -0.1925,
+      "p_value": 0.8492749875230758,
+      "q_value": 0.947268
+    },
+    {
+      "module": "F10",
+      "n_genes": 28,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.1462,
+      "t_stat": -0.3895,
+      "p_value": 0.7003118321223463,
+      "q_value": 0.902282
+    },
+    {
+      "module": "F11",
+      "n_genes": 28,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.5724,
+      "t_stat": -1.5293,
+      "p_value": 0.13895442699485566,
+      "q_value": 0.74867
+    },
+    {
+      "module": "F12",
+      "n_genes": 27,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.2064,
+      "t_stat": -0.551,
+      "p_value": 0.586609889508492,
+      "q_value": 0.902282
+    },
+    {
+      "module": "F13",
+      "n_genes": 166,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.4115,
+      "t_stat": -1.0967,
+      "p_value": 0.28364856969074326,
+      "q_value": 0.74867
+    },
+    {
+      "module": "F14",
+      "n_genes": 52,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.4593,
+      "t_stat": -1.2292,
+      "p_value": 0.23054251153777525,
+      "q_value": 0.74867
+    },
+    {
+      "module": "F15",
+      "n_genes": 26,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.2928,
+      "t_stat": -0.7821,
+      "p_value": 0.44161181531298,
+      "q_value": 0.853783
+    },
+    {
+      "module": "F16",
+      "n_genes": 26,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.3691,
+      "t_stat": -0.9827,
+      "p_value": 0.33561058169920643,
+      "q_value": 0.74867
+    },
+    {
+      "module": "F17",
+      "n_genes": 36,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.4825,
+      "t_stat": -1.2871,
+      "p_value": 0.21020060970186405,
+      "q_value": 0.74867
+    },
+    {
+      "module": "F18",
+      "n_genes": 29,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.4457,
+      "t_stat": -1.2007,
+      "p_value": 0.2412068259782258,
+      "q_value": 0.74867
+    },
+    {
+      "module": "F19",
+      "n_genes": 27,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.1224,
+      "t_stat": -0.3271,
+      "p_value": 0.7463497613275683,
+      "q_value": 0.902282
+    },
+    {
+      "module": "F20",
+      "n_genes": 28,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.1234,
+      "t_stat": -0.327,
+      "p_value": 0.7467157345949047,
+      "q_value": 0.902282
+    },
+    {
+      "module": "F21",
+      "n_genes": 30,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.4365,
+      "t_stat": -1.1757,
+      "p_value": 0.25086219237740054,
+      "q_value": 0.74867
+    },
+    {
+      "module": "F22",
+      "n_genes": 25,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.1581,
+      "t_stat": -0.4202,
+      "p_value": 0.6782063899193441,
+      "q_value": 0.902282
+    },
+    {
+      "module": "F23",
+      "n_genes": 24,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.3699,
+      "t_stat": -1.0156,
+      "p_value": 0.3229400792373385,
+      "q_value": 0.74867
+    },
+    {
+      "module": "F24",
+      "n_genes": 30,
+      "n_pd_donors": 14,
+      "n_ctrl_donors": 13,
+      "hedges_g_PD_vs_Ctrl": -0.4223,
+      "t_stat": -1.1345,
+      "p_value": 0.26733405905261265,
+      "q_value": 0.74867
+    }
+  ],
+  "da_key_genes_PD_vs_Ctrl": {
+    "TH": {
+      "hedges_g": -0.3171,
+      "t_stat": -0.8629,
+      "p_value": 0.39742395559555466
+    },
+    "SLC6A3": {
+      "hedges_g": -0.2013,
+      "t_stat": -0.5504,
+      "p_value": 0.5880763316124562
+    },
+    "NR4A2": {
+      "hedges_g": -0.1493,
+      "t_stat": -0.3991,
+      "p_value": 0.6932511173753366
+    },
+    "AGTR1": {
+      "hedges_g": -0.3587,
+      "t_stat": -0.9608,
+      "p_value": 0.3459159868073083
+    },
+    "SOX6": {
+      "hedges_g": -0.801,
+      "t_stat": -2.1846,
+      "p_value": 0.040186759591813254
+    },
+    "CALB1": {
+      "hedges_g": 0.0412,
+      "t_stat": 0.11,
+      "p_value": 0.913338458177216
+    },
+    "GRIN1": {
+      "hedges_g": 0.0268,
+      "t_stat": 0.0715,
+      "p_value": 0.9435487128664325
+    },
+    "GRIN2B": {
+      "hedges_g": 0.04,
+      "t_stat": 0.1099,
+      "p_value": 0.9136734008055595
+    },
+    "GRIA2": {
+      "hedges_g": 0.4251,
+      "t_stat": 1.1477,
+      "p_value": 0.26217130186402926
+    },
+    "BDNF": {
+      "hedges_g": 1.0979,
+      "t_stat": 2.8937,
+      "p_value": 0.00887590577355899
+    },
+    "NTRK2": {
+      "hedges_g": -0.1414,
+      "t_stat": -0.385,
+      "p_value": 0.7039413487439234
+    },
+    "SIGMAR1": {
+      "hedges_g": 0.0814,
+      "t_stat": 0.2183,
+      "p_value": 0.8289581862302678
+    },
+    "SNCA": {
+      "hedges_g": -0.5815,
+      "t_stat": -1.5611,
+      "p_value": 0.13106350003904177
+    }
+  },
+  "marker_removal_circularity_audit": {
+    "excluded_defining_markers": [
+      "AGTR1",
+      "CALB1",
+      "NR4A2",
+      "SLC6A3",
+      "SOX6",
+      "TH"
+    ],
+    "n_modules_tested": 29,
+    "n_sign_preserved": 29,
+    "max_abs_delta": 0.2253,
+    "module_details": [
+      {
+        "module": "CGR01_NMDA_AMPA_LTP",
+        "n_genes_original": 12,
+        "n_genes_after_marker_removal": 12,
+        "mean_diff_original": 0.4265,
+        "mean_diff_no_markers": 0.4265,
+        "delta_after_marker_removal": 0.0,
+        "sign_preserved": true,
+        "p_value_no_markers": 0.06243426596276499
+      },
+      {
+        "module": "CGR02_DARPP32_STRIATAL",
+        "n_genes_original": 12,
+        "n_genes_after_marker_removal": 12,
+        "mean_diff_original": 0.1683,
+        "mean_diff_no_markers": 0.1683,
+        "delta_after_marker_removal": 0.0,
+        "sign_preserved": true,
+        "p_value_no_markers": 0.3145033055294638
+      },
+      {
+        "module": "CGR03_BDNF_TRKB_CREB",
+        "n_genes_original": 12,
+        "n_genes_after_marker_removal": 12,
+        "mean_diff_original": 0.1806,
+        "mean_diff_no_markers": 0.1806,
+        "delta_after_marker_removal": 0.0,
+        "sign_preserved": true,
+        "p_value_no_markers": 0.32182223417009803
+      },
+      {
+        "module": "CGR04_ASTRO_GLUTAMATE",
+        "n_genes_original": 15,
+        "n_genes_after_marker_removal": 15,
+        "mean_diff_original": 0.1579,
+        "mean_diff_no_markers": 0.1579,
+        "delta_after_marker_removal": 0.0,
+        "sign_preserved": true,
+        "p_value_no_markers": 0.48426735818314726
+      },
+      {
+        "module": "CGR09_SIGMA1_ER_MITO",
+        "n_genes_original": 14,
+        "n_genes_after_marker_removal": 14,
+        "mean_diff_original": 0.0287,
+        "mean_diff_no_markers": 0.0287,
+        "delta_after_marker_removal": 0.0,
+        "sign_preserved": true,
+        "p_value_no_markers": 0.8841892662807299
+      },
+      {
+        "module": "F01",
+        "n_genes_original": 30,
+        "n_genes_after_marker_removal": 30,
+        "mean_diff_original": 0.2404,
+        "mean_diff_no_markers": 0.2404,
+        "delta_after_marker_removal": 0.0,
+        "sign_preserved": true,
+        "p_value_no_markers": 0.08901832568607379
+      },
+      {
+        "module": "F02",
+        "n_genes_original": 28,
+        "n_genes_after_marker_removal": 28,
+        "mean_diff_original": 0.3359,
+        "mean_diff_no_markers": 0.3359,
+        "delta_after_marker_removal": 0.0,
+        "sign_preserved": true,
+        "p_value_no_markers": 0.04839008995479176
+      },
+      {
+        "module": "F03",
+        "n_genes_original": 28,
+        "n_genes_after_marker_removal": 28,
+        "mean_diff_original": 0.2033,
+        "mean_diff_no_markers": 0.2033,
+        "delta_after_marker_removal": 0.0,
+        "sign_preserved": true,
+        "p_value_no_markers": 0.22278794505390592
+      },
+      {
+        "module": "F04",
+        "n_genes_original": 28,
+        "n_genes_after_marker_removal": 28,
+        "mean_diff_original": 0.5786,
+        "mean_diff_no_markers": 0.5786,
+        "delta_after_marker_removal": 0.0,
+        "sign_preserved": true,
+        "p_value_no_markers": 0.015880292308466375
+      },
+      {
+        "module": "F05",
+        "n_genes_original": 29,
+        "n_genes_after_marker_removal": 29,
+        "mean_diff_original": 0.0775,
+        "mean_diff_no_markers": 0.0775,
+        "delta_after_marker_removal": 0.0,
+        "sign_preserved": true,
+        "p_value_no_markers": 0.49636158794714247
+      },
+      {
+        "module": "F06",
+        "n_genes_original": 22,
+        "n_genes_after_marker_removal": 22,
+        "mean_diff_original": 0.2572,
+        "mean_diff_no_markers": 0.2572,
+        "delta_after_marker_removal": 0.0,
+        "sign_preserved": true,
+        "p_value_no_markers": 0.22719723712351647
+      },
+      {
+        "module": "F07",
+        "n_genes_original": 24,
+        "n_genes_after_marker_removal": 24,
+        "mean_diff_original": 0.1871,
+        "mean_diff_no_markers": 0.1871,
+        "delta_after_marker_removal": 0.0,
+        "sign_preserved": true,
+        "p_value_no_markers": 0.31783294175527876
+      }
+    ]
+  },
+  "hypothesis_adjudication": {
+    "113B-H85": "SUPPORTED_IF_DA_SIGNAL_AND_CIRCULARITY_PASS"
+  }
+}

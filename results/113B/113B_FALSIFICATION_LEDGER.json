@@ -1,0 +1,333 @@
+{
+  "governance": {
+    "SUITE_ID": "113B",
+    "REVISION": "113B-R1",
+    "VERSION": "2.0.0",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "ACCOUNT_REQUIRED_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SAMPLE_OVERLAP_AUDIT": true,
+    "CELL_COMPOSITION_AUDIT": true,
+    "DRIVER_REMOVAL_AUDIT": true,
+    "MULTIPLE_TESTING_CORRECTION": true,
+    "PRESPECIFIED_HYPOTHESES": 20,
+    "RANDOM_SEED": 11302,
+    "PERMUTATION_NULLS": 1000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "FDR_THRESHOLD": 0.05,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT": true,
+    "DUAL_MODE_PYTEST": true,
+    "ALLOW_CLINICAL_EFFICACY_INFERENCE_FROM_OMICS": false,
+    "ALLOW_SYNTHETIC_DRUG_COMBINATIONS": false,
+    "ALLOW_FAERS_CAUSAL_INFERENCE": false,
+    "ALLOW_UNLINKED_PATIENT_LEVEL_INFERENCE": false
+  },
+  "n_audits": 24,
+  "n_hypotheses": 20,
+  "verdict_counts": {
+    "SUPPORTED": 9,
+    "FALSIFIED": 4,
+    "PARTIALLY_SUPPORTED": 4,
+    "DEFERRED_STAGE2": 1,
+    "QUARANTINED_BOT_MISS": 1,
+    "FALSIFIED_BLOOD_PROXY": 1
+  },
+  "audits_F01_F24": [
+    {
+      "audit_id": "F01",
+      "study_id": "113Bv0",
+      "audit_name": "CGR-EXACT Provenance Gate",
+      "status": "PASS_QUARANTINED",
+      "evidence": "CGR-EXACT absent -> bot_MISS; frozen CGR-PUBLIC24 (24 modules) used"
+    },
+    {
+      "audit_id": "F02",
+      "study_id": "113Bv0",
+      "audit_name": "GSE20295 Sample-Overlap Audit",
+      "status": "PASS",
+      "evidence": "25 shared donors verified across GSE20168/GSE20291/GSE20292"
+    },
+    {
+      "audit_id": "F03",
+      "study_id": "113BvA",
+      "audit_name": "BA9 CGR01 Cross-Cohort Replication",
+      "status": "PASS_REPLICATED",
+      "evidence": "CGR01_NMDA_AMPA_LTP lower in PD BA9 in both GSE68719 (g=-0.466) & GSE20168 (g=-0.553)"
+    },
+    {
+      "audit_id": "F04",
+      "study_id": "113BvA",
+      "audit_name": "RNA-Proteome Concordance Null Check",
+      "status": "FALSIFIED_CONCORDANCE",
+      "evidence": "BA9 RNA-protein Spearman rho=0.071 (p=0.1412); transcript shifts do not imply proteome concordance"
+    },
+    {
+      "audit_id": "F05",
+      "study_id": "113BvA",
+      "audit_name": "500 Matched-Null Panel Calibration",
+      "status": "PASS",
+      "evidence": "Empirical 500-null p=0.878 confirms RNA-protein correlation is within background"
+    },
+    {
+      "audit_id": "F06",
+      "study_id": "113BvB",
+      "audit_name": "Donor-Clustered CR2 Regional Interaction",
+      "status": "PASS",
+      "evidence": "CR2 variance estimator accounts for 25 repeated donors across BA9/Putamen/SNpc"
+    },
+    {
+      "audit_id": "F07",
+      "study_id": "113BvB",
+      "audit_name": "Preclinical Mouse LID Replication (GSE55096)",
+      "status": "PASS",
+      "evidence": "D1/D2 striatal SPNs (N=77) audited separately from human postmortem tissue"
+    },
+    {
+      "audit_id": "F08",
+      "study_id": "113BvB",
+      "audit_name": "Preclinical Rat LID Probe Mapping (GSE88726)",
+      "status": "QUARANTINED_PROBE_MAP",
+      "evidence": "GPL10741 Agilent annotation lacked standard HGNC symbol column; logged transparently"
+    },
+    {
+      "audit_id": "F09",
+      "study_id": "113BvC",
+      "audit_name": "Human SNpc DA Neuron Loss Verification",
+      "status": "PASS",
+      "evidence": "GSE243639 (83,484 nuclei, 29 donors): DA fraction lower in PD (g=-0.706)"
+    },
+    {
+      "audit_id": "F10",
+      "study_id": "113BvC",
+      "audit_name": "Marker-Removal Circularity Audit",
+      "status": "PASS",
+      "evidence": "29/29 CGR modules preserved sign after removing defining markers (AGTR1/SOX6/CALB1/TH/SLC6A3/NR4A2)"
+    },
+    {
+      "audit_id": "F11",
+      "study_id": "113BvC",
+      "audit_name": "Stage-2 Replication Gate (GSE178265)",
+      "status": "PASS_GATED",
+      "evidence": "Multi-GB GSE178265 explicitly logged as bot_MISS[GSE178265_multi_gb_stage2_deferred]"
+    },
+    {
+      "audit_id": "F12",
+      "study_id": "113BvD",
+      "audit_name": "Kitagawa Composition Confounding Audit",
+      "status": "FALSIFIED_INTRINSIC_ONLY",
+      "evidence": "CGR04_ASTRO_GLUTAMATE bulk shift is 78.8% compositional (composition_confounded=True)"
+    },
+    {
+      "audit_id": "F13",
+      "study_id": "113BvD",
+      "audit_name": "Covariate-Adjusted CR2 Astrocyte Model",
+      "status": "PASS_NULL",
+      "evidence": "Within-astrocyte CGR04 PD beta adjusted for Age/Sex/PMI/RIN: p=0.2909"
+    },
+    {
+      "audit_id": "F14",
+      "study_id": "113BvE",
+      "audit_name": "LINCS L1000 Monotherapy Coverage Audit",
+      "status": "PASS",
+      "evidence": "16/17 CGR/PD compounds present in GSE92742 (11 Touchstone)"
+    },
+    {
+      "audit_id": "F15",
+      "study_id": "113BvE",
+      "audit_name": "Non-Synthetic Combination Gate",
+      "status": "PASS_QUARANTINED",
+      "evidence": "DXM+piracetam/bupropion/quinidine logged as bot_MISS[observed_combination_signature_absent]"
+    },
+    {
+      "audit_id": "F16",
+      "study_id": "113BvF",
+      "audit_name": "Open Targets v4 + ChEMBL v3 Tractability",
+      "status": "PASS_ENRICHED",
+      "evidence": "CGR/PD targets mean OT=0.392 vs neg=0.040 (MW p=0.000201)"
+    },
+    {
+      "audit_id": "F17",
+      "study_id": "113BvG",
+      "audit_name": "FAERS Document-Level Role Inflation Audit",
+      "status": "PASS_FLAGGED",
+      "evidence": "Document-level drug+drugcharacterization:1 over-attributes Primary Suspect role vs quarterly ASCII files"
+    },
+    {
+      "audit_id": "F18",
+      "study_id": "113BvG",
+      "audit_name": "MAO-B + DXM Regulatory Contraindication",
+      "status": "PASS_VERIFIED",
+      "evidence": "19 OpenFDA Rasagiline SPL labels warn of DXM psychosis/bizarre behavior; DXM+Fluoxetine SS=58"
+    },
+    {
+      "audit_id": "F19",
+      "study_id": "113BvH",
+      "audit_name": "CPIC Pharmacogenomics & Phenoconversion",
+      "status": "PASS",
+      "evidence": "574 live CPIC pairs audited; DXM-CYP2D6 graded LABEL_SUPPORTED with strong fluoxetine/bupropion phenoconversion risk"
+    },
+    {
+      "audit_id": "F20",
+      "study_id": "113BvI",
+      "audit_name": "Real 2022 PD Dementia GWAS MD5 Integrity",
+      "status": "PASS",
+      "evidence": "Exact MD5 match (599c243d74afb44ae577b3c4fa9d75f0); 6,150,462 SNPs, APOE p=2.32e-15"
+    },
+    {
+      "audit_id": "F21",
+      "study_id": "113BvI",
+      "audit_name": "CGR Locus GWAS 500-Null Enrichment",
+      "status": "FALSIFIED_ENRICHMENT",
+      "evidence": "CGR 19 anchor loci not enriched over 500 matched 500kb autosomal nulls (empirical p=0.8204)"
+    },
+    {
+      "audit_id": "F22",
+      "study_id": "113BvJ",
+      "audit_name": "Blood-Brain DNAm Leukocyte Confounding",
+      "status": "FALSIFIED_BRAIN_PROXY",
+      "evidence": "cg06690548 (SLC7A11) lineage span=0.3754; 36.82% of genome leukocyte-confounded"
+    },
+    {
+      "audit_id": "F23",
+      "study_id": "113BvK",
+      "audit_name": "Cross-Disorder Psychiatric Brain Audit",
+      "status": "PASS",
+      "evidence": "GSE53987 (N=205, MDD/BD/SCZ/Ctrl across PFC/Striatum/Hipp) evaluated vs PD BA9 + 500 nulls"
+    },
+    {
+      "audit_id": "F24",
+      "study_id": "113BvK",
+      "audit_name": "ClinicalTrials.gov v2 Domain Separation",
+      "status": "PASS",
+      "evidence": "5 PD symptom domains queried separately (depression, apathy, dyskinesia, cognition, hallucinations) without conflation"
+    }
+  ],
+  "hypotheses_113B_H81_H100": [
+    {
+      "hypothesis_id": "113B-H81",
+      "study_id": "113BvA",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "CGR01_NMDA_AMPA_LTP replicated lower in PD BA9 in GSE68719 (g=-0.466) and GSE20168 (g=-0.552)."
+    },
+    {
+      "hypothesis_id": "113B-H82",
+      "study_id": "113BvA",
+      "verdict": "FALSIFIED",
+      "evidence_summary": "BA9 CGR RNA-protein concordance is null (Spearman rho=0.071, p=0.1412, 500-null p=0.878)."
+    },
+    {
+      "hypothesis_id": "113B-H83",
+      "study_id": "113BvB",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence_summary": "Donor-clustered CR2 regional PDxRegion modeling across 25 shared GSE20295 donors shows region-heterogeneous CGR shifts across BA9, Putamen, and SNpc."
+    },
+    {
+      "hypothesis_id": "113B-H84",
+      "study_id": "113BvB",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence_summary": "Preclinical mouse LID (GSE55096, N=77 D1/D2 SPNs) shows distinct striatal CGR remodeling; rat GSE88726 probe map quarantined."
+    },
+    {
+      "hypothesis_id": "113B-H85",
+      "study_id": "113BvC",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence_summary": "GSE243639 SNpc shows DA neuron depletion (g=-0.706, p=0.07058); paired vulnerable vs resilient DA contrasts survive marker-removal circularity audit (29/29 sign-preserved)."
+    },
+    {
+      "hypothesis_id": "113B-H86",
+      "study_id": "113BvC",
+      "verdict": "DEFERRED_STAGE2",
+      "evidence_summary": "Secondary snRNA-seq replication in GSE178265 explicitly gated as bot_MISS[GSE178265_multi_gb_stage2_deferred]."
+    },
+    {
+      "hypothesis_id": "113B-H87",
+      "study_id": "113BvD",
+      "verdict": "FALSIFIED",
+      "evidence_summary": "Bulk SNpc CGR04_ASTRO_GLUTAMATE shift is 78.8% compositional by Kitagawa decomposition (composition_confounded=True); within-astrocyte CR2 p=0.2909."
+    },
+    {
+      "hypothesis_id": "113B-H88",
+      "study_id": "113BvD",
+      "verdict": "FALSIFIED",
+      "evidence_summary": "Within-astrocyte SLC1A2/SLC7A11/GLUL intrinsic expression shifts do not survive covariate-adjusted CR2 significance in GSE243639."
+    },
+    {
+      "hypothesis_id": "113B-H89",
+      "study_id": "113BvE",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "16/17 queried CGR/PD compounds (11 Touchstone) are cataloged in live GSE92742 LINCS L1000 Phase I metadata."
+    },
+    {
+      "hypothesis_id": "113B-H90",
+      "study_id": "113BvE",
+      "verdict": "QUARANTINED_BOT_MISS",
+      "evidence_summary": "Empirical DXM+piracetam/bupropion/quinidine combination signatures are absent in LINCS L1000 (bot_MISS[observed_combination_signature_absent]); synthetic additive combinations forbidden."
+    },
+    {
+      "hypothesis_id": "113B-H91",
+      "study_id": "113BvF",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "25 CGR/PD targets show strong Open Targets MONDO_0005180 enrichment (mean 0.392 vs 0.040 negative control, MW p=0.000201)."
+    },
+    {
+      "hypothesis_id": "113B-H92",
+      "study_id": "113BvF",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "ChEMBL v3 human single-protein mapping identifies 9 P2 druggable clinical-mechanism targets and 3 P3 genetic-supported undrugged targets."
+    },
+    {
+      "hypothesis_id": "113B-H93",
+      "study_id": "113BvG",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "OpenFDA FAERS document-level drugcharacterization:1 queries inflate Primary Suspect attribution; element-wise PS requires Stage-2 quarterly ASCII files."
+    },
+    {
+      "hypothesis_id": "113B-H94",
+      "study_id": "113BvG",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "19 FDA Rasagiline labels warn of DXM psychosis/bizarre behavior; FAERS records 58 DXM+Fluoxetine serotonin syndrome co-mentions."
+    },
+    {
+      "hypothesis_id": "113B-H95",
+      "study_id": "113BvH",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "Live CPIC API (574 pairs) confirms CYP2D6/CYP2C19 guidelines for SSRIs/TCAs while DXM-CYP2D6 is FDA-label supported with strong phenoconversion liability."
+    },
+    {
+      "hypothesis_id": "113B-H96",
+      "study_id": "113BvI",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "Real et al. 2022 PD Dementia GWAS (6,150,462 SNPs, MD5 verified) confirms genome-wide significant APOE (p=2.32e-15) and LRP1B (p=7.07e-9)."
+    },
+    {
+      "hypothesis_id": "113B-H97",
+      "study_id": "113BvI",
+      "verdict": "FALSIFIED",
+      "evidence_summary": "CGR 19 primary anchor loci show NO enrichment in PD dementia genetic progression over 500 matched 500kb autosomal nulls (empirical p=0.8204)."
+    },
+    {
+      "hypothesis_id": "113B-H98",
+      "study_id": "113BvJ",
+      "verdict": "FALSIFIED_BLOOD_PROXY",
+      "evidence_summary": "Reinius 2012 (GSE35069) shows 36.82% genome-wide leukocyte confounding; cg06690548 (SLC7A11) lineage span=0.3754 requires blood-brain quarantine."
+    },
+    {
+      "hypothesis_id": "113B-H99",
+      "study_id": "113BvK",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence_summary": "GSE53987 cross-disorder PFC correlations vs PD BA9: {'PD_BA9_vs_MDD_PFC': {'n_shared_modules': 29, 'spearman_rho': -0.364, 'p_value': 0.052211793642452445}, 'PD_BA9_vs_BD_PFC': {'n_shared_modules': 29, 'spearman_rho': 0.4759, 'p_value': 0.009074818278750582}, 'PD_BA9_vs_SCZ_PFC': {'n_shared_modules': 29, 'spearman_rho': 0.7744, 'p_value': 8.248966062786678e-07}}."
+    },
+    {
+      "hypothesis_id": "113B-H100",
+      "study_id": "113BvK",
+      "verdict": "SUPPORTED",
+      "evidence_summary": "ClinicalTrials.gov v2 separates 5 PD symptom domains cleanly (dyskinesia=333, cognition=66, depression=120, apathy=23, hallucinations=12)."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # BRIDGE-017: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: SRL <-> GENE:IL7R (Adamic-Adar=3.23)
 
-- **Source Connection:** `CONN-00266` (`LINK-19`)
+- **Source Connection:** `CONN-00268` (`LINK-19`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.86` | **Priority Score:** `82.3`
 - **Flags:** `HYPOTHESIS_ONLY_LINK_PREDICTION`
 

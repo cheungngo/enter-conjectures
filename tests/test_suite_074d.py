@@ -160,9 +160,9 @@ def test_074d_cli_verify_and_summary() -> None:
 
 def test_074d_grader_v221_and_drift_31() -> None:
     from enter_conjectures_grader import __version__ as gver, audit_legacy_drift, extract_all_studies
-    _check(gver == "2.60.0", f"Expected grader v2.21.0, got {gver}")
+    _check(gver == "2.61.0", f"Expected grader v2.21.0, got {gver}")
     studies = extract_all_studies(REPO)
-    _check(len(studies) == 1475, f"Expected 1351 studies, got {len(studies)}")
+    _check(len(studies) == 1488, f"Expected 1351 studies, got {len(studies)}")
     s_074d = [s for s in studies if s.suite == "074D"]
     _check(len(s_074d) == 5, f"Expected 5 Suite 074D studies, got {len(s_074d)}")
     _check(all(s.has_live_data and s.has_sha256_manifest for s in s_074d), "All 5 074D arms must have live data & SHA-256 manifest")

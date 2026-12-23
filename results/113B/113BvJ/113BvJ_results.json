@@ -1,0 +1,108 @@
+{
+  "governance": {
+    "SUITE_ID": "113B",
+    "REVISION": "113B-R1",
+    "VERSION": "2.0.0",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "ACCOUNT_REQUIRED_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SAMPLE_OVERLAP_AUDIT": true,
+    "CELL_COMPOSITION_AUDIT": true,
+    "DRIVER_REMOVAL_AUDIT": true,
+    "MULTIPLE_TESTING_CORRECTION": true,
+    "PRESPECIFIED_HYPOTHESES": 20,
+    "RANDOM_SEED": 11302,
+    "PERMUTATION_NULLS": 1000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "FDR_THRESHOLD": 0.05,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT": true,
+    "DUAL_MODE_PYTEST": true,
+    "ALLOW_CLINICAL_EFFICACY_INFERENCE_FROM_OMICS": false,
+    "ALLOW_SYNTHETIC_DRUG_COMBINATIONS": false,
+    "ALLOW_FAERS_CAUSAL_INFERENCE": false,
+    "ALLOW_UNLINKED_PATIENT_LEVEL_INFERENCE": false
+  },
+  "study_id": "113BvJ",
+  "title": "Epigenetic Blood-Brain Quarantine & Sorted Leukocyte DNAm Confounding Audit (GSE35069)",
+  "source": "GEO GSE35069 (Reinius et al. 2012 sorted human leukocytes, 450K DNAm)",
+  "n_samples": 60,
+  "sorted_lineages_audited": [
+    "Neutrophils",
+    "Eosinophils",
+    "CD4_T",
+    "CD8_T",
+    "CD19_B",
+    "CD14_Mono",
+    "CD56_NK"
+  ],
+  "n_cpgs_total_streamed": 485577,
+  "target_cpg_leukocyte_audits": {
+    "cg06690548": {
+      "lineage_means": {
+        "Neutrophils": 0.7991,
+        "Eosinophils": 0.5387,
+        "CD4_T": 0.9141,
+        "CD8_T": 0.8842,
+        "CD19_B": 0.9124,
+        "CD14_Mono": 0.8863,
+        "CD56_NK": 0.858
+      },
+      "granulocyte_minus_lymphocyte_delta_beta": -0.0768,
+      "max_min_lineage_span": 0.3754,
+      "anova_F": 92.223,
+      "anova_p": 1.4066190475631e-19,
+      "leukocyte_confounded_flag_span_ge_0_10_or_p_lt_1e4": true,
+      "gene": "SLC7A11"
+    },
+    "cg26033520": {
+      "lineage_means": {
+        "Neutrophils": 0.795,
+        "Eosinophils": 0.7698,
+        "CD4_T": 0.7157,
+        "CD8_T": 0.6267,
+        "CD19_B": 0.8942,
+        "CD14_Mono": 0.8221,
+        "CD56_NK": 0.6472
+      },
+      "granulocyte_minus_lymphocyte_delta_beta": 0.0486,
+      "max_min_lineage_span": 0.2675,
+      "anova_F": 16.72,
+      "anova_p": 5.4317546899201175e-09,
+      "leukocyte_confounded_flag_span_ge_0_10_or_p_lt_1e4": true,
+      "gene": "ASCC1"
+    },
+    "cg05575921": {
+      "lineage_means": {
+        "Neutrophils": 0.7613,
+        "Eosinophils": 0.7651,
+        "CD4_T": 0.8973,
+        "CD8_T": 0.8583,
+        "CD19_B": 0.8577,
+        "CD14_Mono": 0.7863,
+        "CD56_NK": 0.8011
+      },
+      "granulocyte_minus_lymphocyte_delta_beta": -0.0921,
+      "max_min_lineage_span": 0.136,
+      "anova_F": 1.412,
+      "anova_p": 0.2378403868166022,
+      "leukocyte_confounded_flag_span_ge_0_10_or_p_lt_1e4": true,
+      "gene": "AHRR"
+    }
+  },
+  "genome_wide_leukocyte_confounding_benchmark": {
+    "n_background_cpgs_sampled": 5005,
+    "pct_leukocyte_confounded_span_ge_0_10_or_p_lt_1e4": 36.82,
+    "median_lineage_span": 0.0442
+  },
+  "stage2_gated_whole_blood_pd_ewas": {
+    "GSE145361": "bot_MISS[stage2_multi_gb_ewas_GSE145361]",
+    "GSE111629": "bot_MISS[stage2_multi_gb_ewas_GSE111629]"
+  },
+  "blood_brain_quarantine_rule": "Blood CpGs with sorted-leukocyte lineage span >= 0.10 or ANOVA p < 1e-4 cannot be interpreted as intrinsic CNS/PD biology without cell-proportion adjustment and brain tissue replication."
+}

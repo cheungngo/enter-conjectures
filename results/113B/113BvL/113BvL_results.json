@@ -1,0 +1,59 @@
+{
+  "governance": {
+    "SUITE_ID": "113B",
+    "REVISION": "113B-R1",
+    "VERSION": "2.0.0",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "ACCOUNT_REQUIRED_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SAMPLE_OVERLAP_AUDIT": true,
+    "CELL_COMPOSITION_AUDIT": true,
+    "DRIVER_REMOVAL_AUDIT": true,
+    "MULTIPLE_TESTING_CORRECTION": true,
+    "PRESPECIFIED_HYPOTHESES": 20,
+    "RANDOM_SEED": 11302,
+    "PERMUTATION_NULLS": 1000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "FDR_THRESHOLD": 0.05,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT": true,
+    "DUAL_MODE_PYTEST": true,
+    "ALLOW_CLINICAL_EFFICACY_INFERENCE_FROM_OMICS": false,
+    "ALLOW_SYNTHETIC_DRUG_COMBINATIONS": false,
+    "ALLOW_FAERS_CAUSAL_INFERENCE": false,
+    "ALLOW_UNLINKED_PATIENT_LEVEL_INFERENCE": false
+  },
+  "study_id": "113BvL",
+  "title": "24-Audit Falsification Matrix, 20-Hypothesis Adjudication, 6,912-Slot CGR-PD Atlas & Knowledge Graph",
+  "atlas_dimensions": {
+    "modules": 24,
+    "studies": 12,
+    "evidence_layers": 8,
+    "epistemic_axes": 3,
+    "total_slots": 6912
+  },
+  "atlas_observed_slots": 216,
+  "atlas_bot_miss_slots": 6672,
+  "knowledge_graph": {
+    "nodes": 53,
+    "edges": 60,
+    "file": "CGR_PD_Knowledge_Graph_113B.graphml"
+  },
+  "n_falsification_audits": 24,
+  "n_hypotheses_adjudicated": 20,
+  "verdict_counts": {
+    "SUPPORTED": 9,
+    "FALSIFIED": 4,
+    "PARTIALLY_SUPPORTED": 4,
+    "DEFERRED_STAGE2": 1,
+    "QUARANTINED_BOT_MISS": 1,
+    "FALSIFIED_BLOOD_PROXY": 1
+  },
+  "n_bot_miss_gates": 8,
+  "n_figures_generated": 8
+}

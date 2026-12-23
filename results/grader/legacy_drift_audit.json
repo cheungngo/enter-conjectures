@@ -1,5 +1,5 @@
 {
-  "grader_version": "2.60.0",
+  "grader_version": "2.61.0",
   "governance": {
     "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": true,
@@ -11,13 +11,13 @@
     "TWO_AXIS_DECOUPLING": true,
     "TARGET_EC2026_RELEASE": "v19.0.0"
   },
-  "generated_utc": "2026-12-23T10:07:15Z",
-  "n_studies": 1475,
-  "n_new_v11_v16_studies": 1216,
-  "n_findings": 1475,
+  "generated_utc": "2026-12-23T10:25:10Z",
+  "n_studies": 1488,
+  "n_new_v11_v16_studies": 1229,
+  "n_findings": 1488,
   "n_conjecture_hypotheses": 342,
   "n_atlas_targets": 29,
-  "n_legacy_drift_issues": 70,
+  "n_legacy_drift_issues": 71,
   "issues": [
     {
       "issue_id": "DRIFT-01",
@@ -718,6 +718,16 @@
       "verified_value": "Fixed in v76.0.0: packaged and scrubbed src/enter_conjectures/suite_109e/ with lazy ensure_dirs(), scrubbed and AST-verified 9-cell Programme_109E_24Studies.ipynb, removed bundled bytecode caches, verified 56/56 SHA-256 hashes and upgraded SHA256_MANIFEST_109E.json to dual-schema ENTER-SHA256-MANIFEST/2.0, and added 10/10 dual-mode tests.",
       "severity": "RESOLVED",
       "resolution_in_grader": "Grader v2.60.0 ingests all 24 live Suite 109E v1.0.0 studies (17 LIVE_COMPLETED, 7 PARTIAL_LIVE_WITH_BOT_MISS) across 1,475 total studies (69 suites, 1,216 new v11-v76 studies) with live enter-connections v1.0.0 indexing."
+    },
+    {
+      "issue_id": "DRIFT-71",
+      "category": "SUITE_113B_R1_PORTABILITY_IMPORT_MKDIR_DUAL_MANIFEST_AND_GRADER_INTEGRATION",
+      "affected_entity": "Suite 113B-R1 v2.0.0 (113Bv0 + 113BvA-113BvL, suite_113b/*.py, Programme_113B_12Studies.ipynb, results/113B/SHA256_MANIFEST_113B.json)",
+      "source_artifact": "results/113B/113B_FALSIFICATION_LEDGER.json",
+      "reported_value": "Raw Suite 113B-R1 v2.0.0 bundle contained hardcoded temporary paths across 5 source modules and 8 notebook cells, plus import-time FIG_DIR.mkdir() in stage4_ewas_psych_falsification_atlas.py.",
+      "verified_value": "Fixed in v77.0.0: packaged and scrubbed all 5 src/enter_conjectures/suite_113b/ modules with lazy ensure_dirs() and package-qualified imports, scrubbed and AST-verified 15-cell Programme_113B_12Studies.ipynb, verified 25/25 SHA-256 hashes and upgraded SHA256_MANIFEST_113B.json to dual-schema ENTER-SHA256-MANIFEST/2.0, and added 10/10 dual-mode tests.",
+      "severity": "RESOLVED",
+      "resolution_in_grader": "Grader v2.61.0 ingests all 13 live Suite 113B-R1 v2.0.0 modules across 1,488 total studies (70 suites, 1,229 new v11-v77 studies) with live enter-connections v1.0.0 indexing."
     }
   ]
 }

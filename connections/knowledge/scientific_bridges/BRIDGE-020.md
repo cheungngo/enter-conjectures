@@ -1,6 +1,6 @@
 # BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for SRL
 
-- **Source Connection:** `CONN-00321` (`LINK-25`)
+- **Source Connection:** `CONN-00323` (`LINK-25`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.86` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 

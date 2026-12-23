@@ -24,15 +24,15 @@ Synthesizes mitochondrial translation, OXPHOS reserve, and bioenergetic resilien
 - `087GvI` (087G, rigor=S1_GOLD/100.0, finding=A+): Cross-Tissue Bioenergetics (54 GTEx v8 OXPHOS->MitoRNA R2=0.393, CCT/TRiC r=0.917) & AnAge (n=1,023)
 
 ## Contradictory / Opposing Evidence
-- `TENS-0008`
-- `TENS-0027`
+- `TENS-0007`
+- `TENS-0026`
+- `TENS-0040`
 - `TENS-0041`
-- `TENS-0042`
-- `TENS-0046`
-- `TENS-0049`
-- `TENS-0063`
-- `TENS-0070`
-- `TENS-0117`
+- `TENS-0045`
+- `TENS-0048`
+- `TENS-0062`
+- `TENS-0069`
+- `TENS-0116`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

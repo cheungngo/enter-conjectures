@@ -149,11 +149,11 @@ def test_10_grader_v260_and_drift_70() -> None:
     import enter_conjectures_grader
 
     _check("109E" in enter_conjectures.__suites__, "109E must be registered in __suites__")
-    _check(enter_conjectures.__version__ == "76.0.0", f"Expected v76.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures_grader.__version__ == "2.60.0", f"Expected grader v2.60.0, got {enter_conjectures_grader.__version__}")
+    _check(enter_conjectures.__version__ == "77.0.0", f"Expected v77.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures_grader.__version__ == "2.61.0", f"Expected grader v2.60.0, got {enter_conjectures_grader.__version__}")
 
-    grades_p = REPO_ROOT / "results" / "grader" / "study_grades_1475.json"
-    _check(grades_p.is_file(), "Missing study_grades_1475.json")
+    grades_p = REPO_ROOT / "results" / "grader" / "study_grades_1488.json"
+    _check(grades_p.is_file(), "Missing study_grades_1488.json")
     g = _strict_json(grades_p)
     studies = g.get("studies", g if isinstance(g, list) else [])
     s109e = [r for r in studies if r.get("suite") == "109E"]

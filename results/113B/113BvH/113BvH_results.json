@@ -1,0 +1,165 @@
+{
+  "governance": {
+    "SUITE_ID": "113B",
+    "REVISION": "113B-R1",
+    "VERSION": "2.0.0",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "ACCOUNT_REQUIRED_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SAMPLE_OVERLAP_AUDIT": true,
+    "CELL_COMPOSITION_AUDIT": true,
+    "DRIVER_REMOVAL_AUDIT": true,
+    "MULTIPLE_TESTING_CORRECTION": true,
+    "PRESPECIFIED_HYPOTHESES": 20,
+    "RANDOM_SEED": 11302,
+    "PERMUTATION_NULLS": 1000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "FDR_THRESHOLD": 0.05,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT": true,
+    "DUAL_MODE_PYTEST": true,
+    "ALLOW_CLINICAL_EFFICACY_INFERENCE_FROM_OMICS": false,
+    "ALLOW_SYNTHETIC_DRUG_COMBINATIONS": false,
+    "ALLOW_FAERS_CAUSAL_INFERENCE": false,
+    "ALLOW_UNLINKED_PATIENT_LEVEL_INFERENCE": false
+  },
+  "study_id": "113BvH",
+  "title": "CPIC Public API Pharmacogenomics & CYP2D6 Phenoconversion Evidence Grading",
+  "cpic_api_pair_view_total_rows": 574,
+  "cpic_cyp2d6_diplotype_sample_count": 0,
+  "cyp2d6_sample_phenotypes": [],
+  "grade_summary": {
+    "HUMAN_PK_SUPPORTED": 5,
+    "LABEL_SUPPORTED": 1,
+    "NOT_EVALUABLE": 3,
+    "GUIDELINE_SUPPORTED": 3
+  },
+  "drug_gene_grades": [
+    {
+      "drug": "dextromethorphan",
+      "gene": "CYP2D6",
+      "in_cpic_pair_view": true,
+      "cpic_level": "B/C",
+      "cpic_status": null,
+      "pharmgkb_level": null,
+      "fda_pgx_label": null,
+      "evidence_grade": "HUMAN_PK_SUPPORTED"
+    },
+    {
+      "drug": "fluoxetine",
+      "gene": "CYP2D6",
+      "in_cpic_pair_view": true,
+      "cpic_level": "C",
+      "cpic_status": null,
+      "pharmgkb_level": null,
+      "fda_pgx_label": "Actionable PGx",
+      "evidence_grade": "LABEL_SUPPORTED"
+    },
+    {
+      "drug": "bupropion",
+      "gene": "CYP2B6",
+      "in_cpic_pair_view": true,
+      "cpic_level": "B/C",
+      "cpic_status": null,
+      "pharmgkb_level": null,
+      "fda_pgx_label": null,
+      "evidence_grade": "HUMAN_PK_SUPPORTED"
+    },
+    {
+      "drug": "amantadine",
+      "gene": "SLC22A2",
+      "in_cpic_pair_view": false,
+      "cpic_level": null,
+      "cpic_status": null,
+      "pharmgkb_level": null,
+      "fda_pgx_label": null,
+      "evidence_grade": "NOT_EVALUABLE"
+    },
+    {
+      "drug": "memantine",
+      "gene": "SLC22A2",
+      "in_cpic_pair_view": false,
+      "cpic_level": null,
+      "cpic_status": null,
+      "pharmgkb_level": null,
+      "fda_pgx_label": null,
+      "evidence_grade": "NOT_EVALUABLE"
+    },
+    {
+      "drug": "piracetam",
+      "gene": "CYP2D6",
+      "in_cpic_pair_view": false,
+      "cpic_level": null,
+      "cpic_status": null,
+      "pharmgkb_level": null,
+      "fda_pgx_label": null,
+      "evidence_grade": "NOT_EVALUABLE"
+    },
+    {
+      "drug": "rasagiline",
+      "gene": "CYP1A2",
+      "in_cpic_pair_view": false,
+      "cpic_level": null,
+      "cpic_status": null,
+      "pharmgkb_level": null,
+      "fda_pgx_label": null,
+      "evidence_grade": "HUMAN_PK_SUPPORTED"
+    },
+    {
+      "drug": "selegiline",
+      "gene": "CYP2B6",
+      "in_cpic_pair_view": false,
+      "cpic_level": null,
+      "cpic_status": null,
+      "pharmgkb_level": null,
+      "fda_pgx_label": null,
+      "evidence_grade": "HUMAN_PK_SUPPORTED"
+    },
+    {
+      "drug": "levodopa",
+      "gene": "COMT",
+      "in_cpic_pair_view": false,
+      "cpic_level": null,
+      "cpic_status": null,
+      "pharmgkb_level": null,
+      "fda_pgx_label": null,
+      "evidence_grade": "HUMAN_PK_SUPPORTED"
+    },
+    {
+      "drug": "amitriptyline",
+      "gene": "CYP2D6",
+      "in_cpic_pair_view": true,
+      "cpic_level": "A",
+      "cpic_status": null,
+      "pharmgkb_level": null,
+      "fda_pgx_label": "Informative PGx",
+      "evidence_grade": "GUIDELINE_SUPPORTED"
+    },
+    {
+      "drug": "sertraline",
+      "gene": "CYP2C19",
+      "in_cpic_pair_view": true,
+      "cpic_level": "A",
+      "cpic_status": null,
+      "pharmgkb_level": null,
+      "fda_pgx_label": null,
+      "evidence_grade": "GUIDELINE_SUPPORTED"
+    },
+    {
+      "drug": "citalopram",
+      "gene": "CYP2C19",
+      "in_cpic_pair_view": true,
+      "cpic_level": "A",
+      "cpic_status": null,
+      "pharmgkb_level": null,
+      "fda_pgx_label": "Actionable PGx",
+      "evidence_grade": "GUIDELINE_SUPPORTED"
+    }
+  ],
+  "phenoconversion_note": "Fluoxetine and bupropion are strong CYP2D6 inhibitors; coadministration with CYP2D6 substrates such as dextromethorphan induces phenoconversion toward poor-metabolizer exposure profiles regardless of baseline CYP2D6 genotype."
+}

@@ -1,0 +1,259 @@
+{
+  "governance": {
+    "SUITE_ID": "113B",
+    "REVISION": "113B-R1",
+    "VERSION": "2.0.0",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "ACCOUNT_REQUIRED_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SAMPLE_OVERLAP_AUDIT": true,
+    "CELL_COMPOSITION_AUDIT": true,
+    "DRIVER_REMOVAL_AUDIT": true,
+    "MULTIPLE_TESTING_CORRECTION": true,
+    "PRESPECIFIED_HYPOTHESES": 20,
+    "RANDOM_SEED": 11302,
+    "PERMUTATION_NULLS": 1000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "FDR_THRESHOLD": 0.05,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT": true,
+    "DUAL_MODE_PYTEST": true,
+    "ALLOW_CLINICAL_EFFICACY_INFERENCE_FROM_OMICS": false,
+    "ALLOW_SYNTHETIC_DRUG_COMBINATIONS": false,
+    "ALLOW_FAERS_CAUSAL_INFERENCE": false,
+    "ALLOW_UNLINKED_PATIENT_LEVEL_INFERENCE": false
+  },
+  "study_id": "113BvE",
+  "title": "LINCS L1000 Transcriptomic Perturbation Coverage & Non-Synthetic Combination Gate",
+  "source": "GEO GSE92742 (Broad LINCS L1000 Phase I pert_info)",
+  "total_lincs_perturbagens": 51383,
+  "total_trt_cp_compounds": 20413,
+  "query_compounds_present": 16,
+  "query_compounds_total": 17,
+  "query_compounds_touchstone": 11,
+  "compound_coverage": [
+    {
+      "compound": "dextromethorphan",
+      "present_in_LINCS_Phase1_GSE92742": true,
+      "n_pert_ids": 2,
+      "is_touchstone": true,
+      "pert_ids": [
+        "BRD-K24053527",
+        "BRD-K33211335"
+      ],
+      "pubchem_cids": [
+        "-666"
+      ]
+    },
+    {
+      "compound": "amantadine",
+      "present_in_LINCS_Phase1_GSE92742": true,
+      "n_pert_ids": 2,
+      "is_touchstone": true,
+      "pert_ids": [
+        "BRD-K70330367",
+        "BRD-M94527406"
+      ],
+      "pubchem_cids": [
+        "-666",
+        "21249869"
+      ]
+    },
+    {
+      "compound": "memantine",
+      "present_in_LINCS_Phase1_GSE92742": true,
+      "n_pert_ids": 2,
+      "is_touchstone": true,
+      "pert_ids": [
+        "BRD-A79803969",
+        "BRD-K91938660"
+      ],
+      "pubchem_cids": [
+        "2842572",
+        "11229655"
+      ]
+    },
+    {
+      "compound": "piracetam",
+      "present_in_LINCS_Phase1_GSE92742": true,
+      "n_pert_ids": 1,
+      "is_touchstone": false,
+      "pert_ids": [
+        "BRD-K19456237"
+      ],
+      "pubchem_cids": [
+        "4843"
+      ]
+    },
+    {
+      "compound": "fluoxetine",
+      "present_in_LINCS_Phase1_GSE92742": true,
+      "n_pert_ids": 1,
+      "is_touchstone": true,
+      "pert_ids": [
+        "BRD-A31159102"
+      ],
+      "pubchem_cids": [
+        "-666"
+      ]
+    },
+    {
+      "compound": "bupropion",
+      "present_in_LINCS_Phase1_GSE92742": true,
+      "n_pert_ids": 1,
+      "is_touchstone": true,
+      "pert_ids": [
+        "BRD-A05186015"
+      ],
+      "pubchem_cids": [
+        "-666"
+      ]
+    },
+    {
+      "compound": "acetylcysteine",
+      "present_in_LINCS_Phase1_GSE92742": true,
+      "n_pert_ids": 1,
+      "is_touchstone": false,
+      "pert_ids": [
+        "BRD-K59058747"
+      ],
+      "pubchem_cids": [
+        "12035"
+      ]
+    },
+    {
+      "compound": "fisetin",
+      "present_in_LINCS_Phase1_GSE92742": true,
+      "n_pert_ids": 1,
+      "is_touchstone": false,
+      "pert_ids": [
+        "BRD-K89853519"
+      ],
+      "pubchem_cids": [
+        "-666"
+      ]
+    },
+    {
+      "compound": "levodopa",
+      "present_in_LINCS_Phase1_GSE92742": true,
+      "n_pert_ids": 1,
+      "is_touchstone": false,
+      "pert_ids": [
+        "BRD-K34730807"
+      ],
+      "pubchem_cids": [
+        "6047"
+      ]
+    },
+    {
+      "compound": "rasagiline",
+      "present_in_LINCS_Phase1_GSE92742": false,
+      "n_pert_ids": 0,
+      "is_touchstone": false,
+      "pert_ids": [],
+      "pubchem_cids": []
+    },
+    {
+      "compound": "selegiline",
+      "present_in_LINCS_Phase1_GSE92742": true,
+      "n_pert_ids": 1,
+      "is_touchstone": true,
+      "pert_ids": [
+        "BRD-K86434416"
+      ],
+      "pubchem_cids": [
+        "26758"
+      ]
+    },
+    {
+      "compound": "safinamide",
+      "present_in_LINCS_Phase1_GSE92742": true,
+      "n_pert_ids": 1,
+      "is_touchstone": true,
+      "pert_ids": [
+        "BRD-K84639753"
+      ],
+      "pubchem_cids": [
+        "5487407"
+      ]
+    },
+    {
+      "compound": "riluzole",
+      "present_in_LINCS_Phase1_GSE92742": true,
+      "n_pert_ids": 1,
+      "is_touchstone": true,
+      "pert_ids": [
+        "BRD-K21283037"
+      ],
+      "pubchem_cids": [
+        "5070"
+      ]
+    },
+    {
+      "compound": "ketamine",
+      "present_in_LINCS_Phase1_GSE92742": true,
+      "n_pert_ids": 1,
+      "is_touchstone": true,
+      "pert_ids": [
+        "BRD-A10355991"
+      ],
+      "pubchem_cids": [
+        "123767"
+      ]
+    },
+    {
+      "compound": "quinidine",
+      "present_in_LINCS_Phase1_GSE92742": true,
+      "n_pert_ids": 4,
+      "is_touchstone": true,
+      "pert_ids": [
+        "BRD-A64479082",
+        "BRD-K59632282",
+        "BRD-K70799801",
+        "BRD-K99257182"
+      ],
+      "pubchem_cids": [
+        "11068",
+        "441074",
+        "10448938"
+      ]
+    },
+    {
+      "compound": "donepezil",
+      "present_in_LINCS_Phase1_GSE92742": true,
+      "n_pert_ids": 1,
+      "is_touchstone": true,
+      "pert_ids": [
+        "BRD-A49160188"
+      ],
+      "pubchem_cids": [
+        "-666"
+      ]
+    },
+    {
+      "compound": "rivastigmine",
+      "present_in_LINCS_Phase1_GSE92742": true,
+      "n_pert_ids": 1,
+      "is_touchstone": false,
+      "pert_ids": [
+        "BRD-K10706131"
+      ],
+      "pubchem_cids": [
+        "77991"
+      ]
+    }
+  ],
+  "combination_governance_gate": {
+    "dextromethorphan_plus_piracetam": "bot_MISS[observed_combination_signature_absent]",
+    "dextromethorphan_plus_bupropion": "bot_MISS[observed_combination_signature_absent]",
+    "dextromethorphan_plus_quinidine": "bot_MISS[observed_combination_signature_absent]",
+    "additive_combination_synthesis_forbidden": true,
+    "rationale": "ENTER-SIS 4.4 forbids synthesizing linear/additive combination perturbation profiles from monotherapy signatures when no empirical combination perturbation exists in LINCS L1000."
+  },
+  "stage2_deferred_signature_matrix": "bot_MISS[GSE92742_Level5_GCTX_20GB_stage2_deferred]"
+}

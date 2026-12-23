@@ -1,6 +1,6 @@
 # BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target SRL (tier UNKNOWN) triangulated across 17 studies
 
-- **Source Connection:** `CONN-00296` (`LINK-20`)
+- **Source Connection:** `CONN-00298` (`LINK-20`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.86` | **Priority Score:** `79.55`
 - **Flags:** `NONE`
 

@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L2_OBSERVATIONAL_ASSOCIATION`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 203 across 60 suites (011C, 011D, 011E, 074D, 082A, 083D, 083E, 083F, 083G, 083H, 084C, 084D)
+- **Matched Live Studies:** 207 across 61 suites (011C, 011D, 011E, 074D, 082A, 083D, 083E, 083F, 083G, 083H, 084C, 084D)
 
 ## Summary
 Connects genetically prioritized Atlas v9 targets with openFDA FAERS disproportionality signals and ClinicalTrials.gov v2 pipeline evidence.
@@ -24,16 +24,16 @@ Connects genetically prioritized Atlas v9 targets with openFDA FAERS disproporti
 - `083DvG` (083D, rigor=S1_GOLD/100.0, finding=A+): OpenFDA FAERS/CAERS/SPL, CT.gov v2 True-Denominator AEs, DDInter & Norén Omega DDI Audit
 
 ## Contradictory / Opposing Evidence
-- `TENS-0038`
-- `TENS-0045`
+- `TENS-0037`
+- `TENS-0044`
+- `TENS-0049`
 - `TENS-0050`
-- `TENS-0051`
-- `TENS-0054`
-- `TENS-0070`
-- `TENS-0088`
+- `TENS-0053`
+- `TENS-0069`
+- `TENS-0087`
+- `TENS-0093`
 - `TENS-0094`
-- `TENS-0095`
-- `TENS-0100`
+- `TENS-0099`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

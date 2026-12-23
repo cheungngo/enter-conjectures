@@ -1499,4 +1499,21 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+    # DRIFT-71: Suite 113B-R1 v2.0.0 (v77.0.0, 13 Live PD Glutamatergic Resilience & CGR Modules)
+    p_113b = repo / "results" / "113B" / "113B_FALSIFICATION_LEDGER.json"
+    if p_113b.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-71",
+                severity="RESOLVED",
+                category="SUITE_113B_R1_PORTABILITY_IMPORT_MKDIR_DUAL_MANIFEST_AND_GRADER_INTEGRATION",
+                affected_entity="Suite 113B-R1 v2.0.0 (113Bv0 + 113BvA-113BvL, suite_113b/*.py, Programme_113B_12Studies.ipynb, results/113B/SHA256_MANIFEST_113B.json)",
+                source_artifact="results/113B/113B_FALSIFICATION_LEDGER.json",
+                reported_value="Raw Suite 113B-R1 v2.0.0 bundle contained hardcoded temporary paths across 5 source modules and 8 notebook cells, plus import-time FIG_DIR.mkdir() in stage4_ewas_psych_falsification_atlas.py.",
+                verified_value="Fixed in v77.0.0: packaged and scrubbed all 5 src/enter_conjectures/suite_113b/ modules with lazy ensure_dirs() and package-qualified imports, scrubbed and AST-verified 15-cell Programme_113B_12Studies.ipynb, verified 25/25 SHA-256 hashes and upgraded SHA256_MANIFEST_113B.json to dual-schema ENTER-SHA256-MANIFEST/2.0, and added 10/10 dual-mode tests.",
+                resolution_in_grader="Grader v2.61.0 ingests all 13 live Suite 113B-R1 v2.0.0 modules across 1,488 total studies (70 suites, 1,229 new v11-v77 studies) with live enter-connections v1.0.0 indexing.",
+            )
+        )
+
     return issues

@@ -1,0 +1,311 @@
+{
+  "governance": {
+    "SUITE_ID": "113B",
+    "REVISION": "113B-R1",
+    "VERSION": "2.0.0",
+    "GOVERNANCE": "ENTER-SIS 4.4",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "ACCOUNT_REQUIRED_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "DONOR_LEVEL_INFERENCE": true,
+    "SAMPLE_OVERLAP_AUDIT": true,
+    "CELL_COMPOSITION_AUDIT": true,
+    "DRIVER_REMOVAL_AUDIT": true,
+    "MULTIPLE_TESTING_CORRECTION": true,
+    "PRESPECIFIED_HYPOTHESES": 20,
+    "RANDOM_SEED": 11302,
+    "PERMUTATION_NULLS": 1000,
+    "MATCHED_NEGATIVE_CONTROL_PANELS": 500,
+    "FDR_THRESHOLD": 0.05,
+    "STRICT_RFC8259_JSON": true,
+    "ZERO_BARE_ASSERT": true,
+    "DUAL_MODE_PYTEST": true,
+    "ALLOW_CLINICAL_EFFICACY_INFERENCE_FROM_OMICS": false,
+    "ALLOW_SYNTHETIC_DRUG_COMBINATIONS": false,
+    "ALLOW_FAERS_CAUSAL_INFERENCE": false,
+    "ALLOW_UNLINKED_PATIENT_LEVEL_INFERENCE": false
+  },
+  "study_id": "113BvB",
+  "title": "Nigrostriatal CGR Coupling (GSE20168/20291/20292) & Direct Animal LID Audit (GSE55096/GSE88726)",
+  "human_donor_clustered_pd_x_region": [
+    {
+      "module": "CGR01_NMDA_AMPA_LTP",
+      "n_obs": 93,
+      "n_unique_donors": 36,
+      "ba9_g": -0.5525,
+      "putamen_g": -0.7324,
+      "snpc_g": -0.544,
+      "beta_pd_x_putamen_cr2": null,
+      "p_pd_x_putamen_cr2": null,
+      "beta_pd_x_snpc_cr2": null,
+      "p_pd_x_snpc_cr2": null
+    },
+    {
+      "module": "CGR02_DARPP32_STRIATAL",
+      "n_obs": 93,
+      "n_unique_donors": 36,
+      "ba9_g": 0.0284,
+      "putamen_g": -0.7461,
+      "snpc_g": -0.5364,
+      "beta_pd_x_putamen_cr2": null,
+      "p_pd_x_putamen_cr2": null,
+      "beta_pd_x_snpc_cr2": null,
+      "p_pd_x_snpc_cr2": null
+    },
+    {
+      "module": "CGR03_BDNF_TRKB_CREB",
+      "n_obs": 93,
+      "n_unique_donors": 36,
+      "ba9_g": -1.1337,
+      "putamen_g": -0.7208,
+      "snpc_g": -0.5248,
+      "beta_pd_x_putamen_cr2": null,
+      "p_pd_x_putamen_cr2": null,
+      "beta_pd_x_snpc_cr2": null,
+      "p_pd_x_snpc_cr2": null
+    },
+    {
+      "module": "CGR04_ASTRO_GLUTAMATE",
+      "n_obs": 93,
+      "n_unique_donors": 36,
+      "ba9_g": 0.4423,
+      "putamen_g": -0.7198,
+      "snpc_g": -0.5475,
+      "beta_pd_x_putamen_cr2": null,
+      "p_pd_x_putamen_cr2": null,
+      "beta_pd_x_snpc_cr2": null,
+      "p_pd_x_snpc_cr2": null
+    },
+    {
+      "module": "CGR09_SIGMA1_ER_MITO",
+      "n_obs": 93,
+      "n_unique_donors": 36,
+      "ba9_g": -0.4494,
+      "putamen_g": -0.7271,
+      "snpc_g": -0.5446,
+      "beta_pd_x_putamen_cr2": null,
+      "p_pd_x_putamen_cr2": null,
+      "beta_pd_x_snpc_cr2": null,
+      "p_pd_x_snpc_cr2": null
+    },
+    {
+      "module": "F01",
+      "n_obs": 93,
+      "n_unique_donors": 36,
+      "ba9_g": -0.9416,
+      "putamen_g": -0.7276,
+      "snpc_g": -0.5453,
+      "beta_pd_x_putamen_cr2": null,
+      "p_pd_x_putamen_cr2": null,
+      "beta_pd_x_snpc_cr2": null,
+      "p_pd_x_snpc_cr2": null
+    },
+    {
+      "module": "F02",
+      "n_obs": 93,
+      "n_unique_donors": 36,
+      "ba9_g": -0.3025,
+      "putamen_g": -0.7246,
+      "snpc_g": -0.5386,
+      "beta_pd_x_putamen_cr2": null,
+      "p_pd_x_putamen_cr2": null,
+      "beta_pd_x_snpc_cr2": null,
+      "p_pd_x_snpc_cr2": null
+    },
+    {
+      "module": "F03",
+      "n_obs": 93,
+      "n_unique_donors": 36,
+      "ba9_g": -0.6514,
+      "putamen_g": -0.7332,
+      "snpc_g": -0.5474,
+      "beta_pd_x_putamen_cr2": null,
+      "p_pd_x_putamen_cr2": null,
+      "beta_pd_x_snpc_cr2": null,
+      "p_pd_x_snpc_cr2": null
+    },
+    {
+      "module": "F04",
+      "n_obs": 93,
+      "n_unique_donors": 36,
+      "ba9_g": -0.5349,
+      "putamen_g": -0.7335,
+      "snpc_g": -0.5312,
+      "beta_pd_x_putamen_cr2": null,
+      "p_pd_x_putamen_cr2": null,
+      "beta_pd_x_snpc_cr2": null,
+      "p_pd_x_snpc_cr2": null
+    },
+    {
+      "module": "F05",
+      "n_obs": 93,
+      "n_unique_donors": 36,
+      "ba9_g": -0.6371,
+      "putamen_g": -0.7339,
+      "snpc_g": -0.548,
+      "beta_pd_x_putamen_cr2": null,
+      "p_pd_x_putamen_cr2": null,
+      "beta_pd_x_snpc_cr2": null,
+      "p_pd_x_snpc_cr2": null
+    },
+    {
+      "module": "F06",
+      "n_obs": 93,
+      "n_unique_donors": 36,
+      "ba9_g": 0.3118,
+      "putamen_g": -0.7193,
+      "snpc_g": -0.5422,
+      "beta_pd_x_putamen_cr2": null,
+      "p_pd_x_putamen_cr2": null,
+      "beta_pd_x_snpc_cr2": null,
+      "p_pd_x_snpc_cr2": null
+    },
+    {
+      "module": "F07",
+      "n_obs": 93,
+      "n_unique_donors": 36,
+      "ba9_g": -0.8858,
+      "putamen_g": -0.7315,
+      "snpc_g": -0.5439,
+      "beta_pd_x_putamen_cr2": null,
+      "p_pd_x_putamen_cr2": null,
+      "beta_pd_x_snpc_cr2": null,
+      "p_pd_x_snpc_cr2": null
+    },
+    {
+      "module": "F08",
+      "n_obs": 93,
+      "n_unique_donors": 36,
+      "ba9_g": -1.0759,
+      "putamen_g": -0.7397,
+      "snpc_g": -0.5432,
+      "beta_pd_x_putamen_cr2": null,
+      "p_pd_x_putamen_cr2": null,
+      "beta_pd_x_snpc_cr2": null,
+      "p_pd_x_snpc_cr2": null
+    }
+  ],
+  "preclinical_lid_gse55096_mouse_d1_d2": {
+    "n_samples": 77,
+    "n_d1": 52,
+    "n_d2": 54,
+    "n_ldopa": 77,
+    "n_saline": 38,
+    "d1_vs_d2_under_ldopa": {
+      "CGR01_NMDA_AMPA_LTP": {
+        "g": -0.0553,
+        "se": 0.1943,
+        "delta": -0.0241,
+        "t": -0.287,
+        "p": 0.7746826044142727,
+        "n1": 52,
+        "n0": 54
+      },
+      "CGR02_DARPP32_STRIATAL": {
+        "g": -1.0508,
+        "se": 0.2073,
+        "delta": -0.3274,
+        "t": -5.4173,
+        "p": 4.65160364159032e-07,
+        "n1": 52,
+        "n0": 54
+      },
+      "CGR03_BDNF_TRKB_CREB": {
+        "g": 0.8306,
+        "se": 0.2025,
+        "delta": 0.3974,
+        "t": 4.2672,
+        "p": 5.249186741550524e-05,
+        "n1": 52,
+        "n0": 54
+      },
+      "CGR04_ASTRO_GLUTAMATE": {
+        "g": -0.5512,
+        "se": 0.1979,
+        "delta": -0.1288,
+        "t": -2.8574,
+        "p": 0.005160815035521774,
+        "n1": 52,
+        "n0": 54
+      },
+      "CGR09_SIGMA1_ER_MITO": {
+        "g": 0.5848,
+        "se": 0.1984,
+        "delta": 0.197,
+        "t": 3.039,
+        "p": 0.0030075867206955154,
+        "n1": 52,
+        "n0": 54
+      }
+    },
+    "ldopa_vs_saline_d1": {
+      "CGR01_NMDA_AMPA_LTP": {
+        "g": -0.7375,
+        "se": 0.2657,
+        "delta": -0.298,
+        "t": -3.2343,
+        "p": 0.002200472853425063,
+        "n1": 52,
+        "n0": 21
+      },
+      "CGR02_DARPP32_STRIATAL": {
+        "g": -0.3176,
+        "se": 0.2599,
+        "delta": -0.1014,
+        "t": -1.5749,
+        "p": 0.12015000844436706,
+        "n1": 52,
+        "n0": 21
+      },
+      "CGR03_BDNF_TRKB_CREB": {
+        "g": 1.0984,
+        "se": 0.2741,
+        "delta": 0.5697,
+        "t": 5.6562,
+        "p": 3.2651186086302223e-07,
+        "n1": 52,
+        "n0": 21
+      },
+      "CGR04_ASTRO_GLUTAMATE": {
+        "g": -0.6751,
+        "se": 0.2645,
+        "delta": -0.1466,
+        "t": -3.0722,
+        "p": 0.00335010447576423,
+        "n1": 52,
+        "n0": 21
+      },
+      "CGR09_SIGMA1_ER_MITO": {
+        "g": 0.537,
+        "se": 0.2623,
+        "delta": 0.1649,
+        "t": 2.2036,
+        "p": 0.03319643825543801,
+        "n1": 52,
+        "n0": 21
+      }
+    },
+    "fosb_d1_ldopa_vs_saline": {
+      "g": 1.2101,
+      "se": 0.2773,
+      "delta": 1.7936,
+      "t": 7.0639,
+      "p": 1.4899155068304025e-09,
+      "n1": 52,
+      "n0": 21
+    }
+  },
+  "preclinical_lid_gse88726_rat_dysk_vs_nondysk": {
+    "n_samples": 24,
+    "n_dyskinetic": 6,
+    "n_nondyskinetic": 6,
+    "n_cgr_genes_mapped": 0,
+    "dyskinetic_vs_nondyskinetic_modules": {},
+    "anchor_genes_dysk_vs_nondysk": {}
+  },
+  "scientific_boundary": "Preclinical rodent LID datasets are analyzed strictly separately and NEVER pooled with human postmortem endpoints.",
+  "timestamp_utc": "2026-12-23T10:04:07Z"
+}

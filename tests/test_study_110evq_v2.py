@@ -136,8 +136,8 @@ def test_grader_v252_and_drift62_ingestion() -> None:
     from enter_conjectures_grader.extractors import _extract_110e
     from enter_conjectures_grader.atlas_adjudicator import audit_legacy_drift
 
-    _require(ec.__version__ == "76.0.0", f"Expected v67.0.0, got {ec.__version__}")
-    _require(ecg.__version__ == "2.60.0", f"Expected grader v2.52.0, got {ecg.__version__}")
+    _require(ec.__version__ == "77.0.0", f"Expected v67.0.0, got {ec.__version__}")
+    _require(ecg.__version__ == "2.61.0", f"Expected grader v2.52.0, got {ecg.__version__}")
     recs = {r.study_id: r for r in _extract_110e(REPO_ROOT)}
     _require("110EvQ" in recs, "110EvQ missing from _extract_110e")
     _require("STUDY_110EVQ_V2_110E_R3_UPGRADED" in recs["110EvQ"].audit_flags, "110EvQ v2 flag missing")

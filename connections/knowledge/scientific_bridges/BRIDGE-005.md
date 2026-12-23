@@ -24,9 +24,9 @@ Integrates sex-stratified bioenergetic divergence, XCI escape genes, and estroge
 - `112AvJ` (112A, rigor=S1_GOLD/100.0, finding=A+): Live GSE50244 human islets (n=77 HbA1c, age/BMI/sex-adj)
 
 ## Contradictory / Opposing Evidence
-- `TENS-0051`
+- `TENS-0050`
+- `TENS-0076`
 - `TENS-0077`
-- `TENS-0078`
 
 ## Missing Evidence & Bottlenecks
 - 11 matched studies carry bot_MISS tokens requiring primary artifact resolution

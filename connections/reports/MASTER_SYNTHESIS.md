@@ -1,14 +1,14 @@
 # ENTER-CONNECTIONS Master Synthesis Report
 
-- **Upstream Source:** `cheungngo/enter-conjectures` (`v76.0.0`, commit `a0ef644527c2`)
-- **Grader Version:** `v2.60.0`
-- **Live Corpus:** 1475 studies across 69 suites | 2214 atomic claims | 413 entities
-- **Knowledge Graph:** 1957 nodes, 3582 edges
-- **Discovered Connections:** 322 | **Contradictions/Tensions:** 127 | **Hypotheses:** 50
+- **Upstream Source:** `cheungngo/enter-conjectures` (`v77.0.0`, commit `a0ef644527c2`)
+- **Grader Version:** `v2.61.0`
+- **Live Corpus:** 1488 studies across 70 suites | 2227 atomic claims | 416 entities
+- **Knowledge Graph:** 1974 nodes, 3635 edges
+- **Discovered Connections:** 324 | **Contradictions/Tensions:** 128 | **Hypotheses:** 51
 
 ## Connection Tier Distribution
-- `K1_ESTABLISHED`: 61
-- `K2_REPLICATED`: 196
+- `K1_ESTABLISHED`: 59
+- `K2_REPLICATED`: 200
 - `K3_CONVERGENT`: 26
 - `KD_REFUTED`: 10
 - `KM_MISSING`: 28

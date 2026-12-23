@@ -2,12 +2,12 @@
 schema: ENTER-AGENT-README/1.1
 repository: cheungngo/enter-conjectures
 programme: EC-2026
-version: 76.0.0
+version: 77.0.0
 atlas_edition: "Molecular Resilience Atlas 33.0"
 governance_spec: "ENTER-SIS 4.2 / 4.3 / 4.4"
-total_studies: 1475
-total_suites: 69
-pytest_count: 761
+total_studies: 1488
+total_suites: 70
+pytest_count: 771
 pytest_modes: ["python3 -m pytest", "python3 -O -m pytest"]
 public_data_only: true
 controlled_access_data: false
@@ -17,12 +17,12 @@ bar_increment: 0
 strict_rfc8259_json: true
 companion_repos:
 grader: "https://github.com/cheungngo/enter-conjectures-grader"
-grader_version: "2.60.0"
+grader_version: "2.61.0"
 methods_engine: "https://github.com/cheungngo/enter-genomics"
 lockfile: "integration/enter_ec.lock.json"
 integrated_grader:
   package: "enter_conjectures_grader"
-  version: "2.60.0"
+  version: "2.61.0"
   source_dir: "src/enter_conjectures_grader/"
   results_dir: "results/grader/"
   cli_wrapper: "studies/run_grader.py"
@@ -40,14 +40,25 @@ integrated_connections:
   docs: "docs/ENTER_KIS_1.0.md"
 ```
 
-# `cheungngo/enter-conjectures` (`v76.0.0`) — LLM & Autonomous Agent Specification
+# `cheungngo/enter-conjectures` (`v77.0.0`) — LLM & Autonomous Agent Specification
 
 > **Programme EC-2026 · Molecular Resilience Atlas 33.0**
 >
-> **Scope:** **1,475 empirical studies** across **69 suites** (`074D` → `113A` + `084E` + `109E`) testing ageing, longevity, proteostasis, comparative cancer genomics, HIV host immunogenomics, open-access neuroscience, and molecular resilience conjectures strictly on **100% open-access public data** under **`ENTER-SIS 4.2 / 4.3 / 4.4`** governance.
+> **Scope:** **1,488 empirical studies** across **70 suites** (`074D` → `113B`) testing ageing, longevity, proteostasis, comparative cancer genomics, HIV host immunogenomics, open-access neuroscience, and molecular resilience conjectures strictly on **100% open-access public data** under **`ENTER-SIS 4.2 / 4.3 / 4.4`** governance.
 >
-> **Integrated Automated Grader:** `src/enter_conjectures_grader/` ([cheungngo/enter-conjectures-grader](https://github.com/cheungngo/enter-conjectures-grader) `v2.60.0`, full spec in [`docs/GRADER_v2.md`](docs/GRADER_v2.md)) — natively integrated deterministic Two-Axis Study Rigor & Finding Evidence Grading Engine with live verified outputs in `results/grader/` covering all **1,475/1,475 studies**, **342 sub-study conjectures**, **29 Atlas v9.0 targets**, and **70 cross-suite drift audits (`DRIFT-01`–`DRIFT-70`)**.
+> **Integrated Automated Grader:** `src/enter_conjectures_grader/` ([cheungngo/enter-conjectures-grader](https://github.com/cheungngo/enter-conjectures-grader) `v2.61.0`, full spec in [`docs/GRADER_v2.md`](docs/GRADER_v2.md)) — natively integrated deterministic Two-Axis Study Rigor & Finding Evidence Grading Engine with live verified outputs in `results/grader/` covering all **1,488/1,488 studies**, **342 sub-study conjectures**, **29 Atlas v9.0 targets**, and **71 cross-suite drift audits (`DRIFT-01`–`DRIFT-71`)**.
 
+
+## Suite `113B` (`113B-R1`, `v2.0.0`) Parkinson's Disease Glutamatergic Resilience, Neuropsychiatric Genomics & CGR Evidence Atlas (`v77.0.0`, 13 Live Modules)
+
+- **Scope & Governance**: **13 live open-access falsification-first modules** (`113Bv0` + `113BvA`–`113BvL`) auditing the frozen `CGR-PUBLIC24` (24 modules `F01`–`F24`) proxy architecture across human PD brain bulk RNA-seq/proteomics (`GSE68719`, `GSE20168`, `GSE20295`), human SNpc snRNA-seq (`GSE243639`: `83,484` nuclei, `29` donors), mouse LID (`GSE55096`, `N=77`), LINCS L1000 (`GSE92742`), Open Targets v4 (`MONDO_0005180`), ChEMBL v3, OpenFDA FAERS/SPL Labels, CPIC (`574` pairs), Real et al. 2022 PD Dementia GWAS (`6,150,462` SNPs, MD5 verified), Reinius 2012 leukocyte DNAm (`GSE35069`, `485,577` CpGs), psychiatric PFC (`GSE53987`, `N=205`), and ClinicalTrials.gov v2 — delivering **24 falsification audits (`F01`–`F24`)**, **20 preregistered hypotheses (`113B-H81`–`113B-H100`)**, a **6,912-slot Evidence Atlas** (`216` observed, `6,672` `bot_MISS`), GraphML Knowledge Graph (`53` nodes / `60` edges), and **8 publication-grade 300-DPI PNG figures** under `ENTER-SIS 4.4`.
+- **Grader `v2.61.0` (`DRIFT-71`) & `enter-connections v1.0.0`**: All **13 modules** graded live (**`7 A+`**, **`3 A`**, **`1 B`**, **`2 D`**; mean priority **`82.9`**), bringing the repository to **`1,488` studies across `70` suites** (`1,229` new `v11`–`v77` studies; **`605 A+`, `213 A`, `368 B`, `101 C`, `113 D`, `49 M`, `20 X`, `19 U`**) with live `enter-connections v1.0.0` knowledge-graph ingestion (`2,227` claims, `1,974` nodes, `3,635` edges, `324` connections, `128` contradictions, `51` hypotheses, `30/30` `ENTER-KIS 1.0`, `10/10` benchmarks).
+- **Key Verified Empirical Findings & Five Major Falsifications (`113Bv0`–`113BvL`)**:
+  - **Replicated Cortical Downregulation vs. RNA–Proteome Discordance (`113BvA`, `113B-H81`/`H82`)**: `CGR01_NMDA_AMPA_LTP` replicated lower in PD BA9 across `GSE68719` ($g=-0.4657$) and `GSE20168` ($g=-0.5525$), while BA9 RNA–protein concordance across `435` shared CGR genes was null ($\rho=+0.0707, p=0.1412$, 500-null $p=0.8780$).
+  - **Astrocytic Composition Confounding (`113BvD`, `113B-H87`/`H88` Falsified)**: In `GSE243639` (`20,710` astrocyte nuclei), `enter_cell.decomposition.kitagawa_composition_decomposition` proved **78.8%** of bulk SNpc `CGR04_ASTRO_GLUTAMATE` shift is compositional (`composition_confounded=True`), with covariate-adjusted within-astrocyte CR2 $p=0.2909$.
+  - **PD Dementia GWAS Null & Leukocyte Blood–Brain Quarantine (`113BvI`–`113BvJ`, `113B-H97`/`H98` Falsified)**: Real et al. 2022 (`6,150,462` SNPs) confirmed `APOE` ($p=2.32\times 10^{-15}$) and `LRP1B` ($p=7.07\times 10^{-9}$) but **zero enrichment** across 19 CGR anchor loci over 500 matched nulls ($p=0.8204$); `GSE35069` (`485,577` CpGs) proved `cg06690548` (`SLC7A11`) spans $\Delta\beta=0.3754$ ($p=1.41\times 10^{-19}$) across leukocyte lineages (`36.8%` genome-wide confounded).
+  - **Cross-Disorder Psychiatric Polarity & Translational Safety Guardrails (`113BvF`–`113BvH`, `113BvK`)**: PD BA9 aligns positively with SCZ PFC ($\rho=+0.7744, p=8.25\times 10^{-7}$) and BD PFC ($\rho=+0.4759$) but diverges from MDD PFC ($\rho=-0.3640$); Open Targets v4 confirms target tractability (`0.392` vs. `0.040`, $p=0.000201$), while **19 Rasagiline FDA labels** warn of DXM-induced psychosis, FAERS logs **58 DXM+Fluoxetine serotonin syndrome** co-mentions, and CPIC (`574` pairs) flags CYP2D6 phenoconversion.
+- **Artifacts & CLI**: Portable package `src/enter_conjectures/suite_113b/` (`5` scrubbed modules + `__init__.py`, `0` bare asserts, `0` forbidden paths, lazy `ensure_dirs()`), AST-verified 15-cell notebook [`notebooks/Programme_113B_12Studies.ipynb`](notebooks/Programme_113B_12Studies.ipynb), CLI [`studies/113B_run_suite.py`](studies/113B_run_suite.py) (`--verify`, `--summary`), dual-schema `25/25` manifest [`results/113B/SHA256_MANIFEST_113B.json`](results/113B/SHA256_MANIFEST_113B.json), Master Summary [`docs/Suite_113B_Master_Summary.md`](docs/Suite_113B_Master_Summary.md), Audit [`docs/AUDIT_113B_v77.md`](docs/AUDIT_113B_v77.md), `10/10` dual-mode tests [`tests/test_suite_113b.py`](tests/test_suite_113b.py), and 8 300-DPI figures: [`fig01`](results/113B/figures/fig01_113BvA_ba9_replication.png) · [`fig02`](results/113B/figures/fig02_113BvC_da_circularity.png) · [`fig03`](results/113B/figures/fig03_113BvD_kitagawa.png) · [`fig04`](results/113B/figures/fig04_113BvF_opentargets.png) · [`fig05`](results/113B/figures/fig05_113BvG_faers_heatmap.png) · [`fig06`](results/113B/figures/fig06_113BvI_gwas_dementia.png) · [`fig07`](results/113B/figures/fig07_113BvJ_leukocyte_dnam.png) · [`fig08`](results/113B/figures/fig08_113BvKL_trials_and_verdicts.png).
 
 ## Suite `109E` (`v1.0.0`) Allergo-Oncology, Epithelial Resilience, Neuroimmune Signalling & Carcinogenesis Atlas (`v76.0.0`, 24 Live Studies)
 
@@ -122,23 +133,23 @@ ho=0.6325, p=4.01	imes 10^{-4}$) attenuates in Luminal (`0.4951`), Myeloid (`0.3
   - **Spatial MERFISH, Organoids, DNAm & Translational Audit (`011DvX`–`011DvAD`)**: `240,659` gw34 BA17 MERFISH cells (`23/25` depth, `25/25` layer, `23/24` 0–3 hop layer-restricted permutations FDR<0.05, `011DvX`–`011DvY`); human `SHANK3` organoids (`9,577` cells, `ρ = +0.417`, `p = 0.0032` vs Velmeshev ASD, `011DvAA`); 3-cohort brain DNAm (`25,857` CpGs, `0/48` FDR<0.05, **REFUTED**, `011DvZ`); CGR specificity vs 500 matched nulls (`Z = +2.07`, `emp p = 0.022`, `011DvAB`); continuous geometry (`PC1–4 = 81.5%`, `GSE64018 R² = 61.6%`, GMM `0.310` refuted, `011DvAC`); 3 quarantined blood cohorts (`n = 432`), `67` live CT.gov v2 ASD trials (`14` Ph3/4), and `272,217` OpenFDA FAERS True-PS reports (`011DvAD`).
 - **Artifacts & CLI**: Portable package `src/enter_conjectures/suite_011d/` (`8` scrubbed modules), AST-verified notebook [`notebooks/Programme_011D_33Studies.ipynb`](notebooks/Programme_011D_33Studies.ipynb), CLI [`studies/011D_run_suite.py`](studies/011D_run_suite.py) (`--verify`, `--summary`), GraphML Evidence Atlas (`155` nodes, `122` edges), `8/8` dual-mode tests [`tests/test_suite_011d.py`](tests/test_suite_011d.py), and 6 300-DPI figures: [`Fig1`](results/011D/figures/Fig1_Developmental_Bifurcation_and_BERM_CV.png) · [`Fig2`](results/011D/figures/Fig2_Composition_Attenuation_and_WithinCell_Atlas.png) · [`Fig3`](results/011D/figures/Fig3_Earlier_vs_Later_ASD_LDSC_and_CrossPsych_Matrix.png) · [`Fig4`](results/011D/figures/Fig4_Coloc_PriorSensitivity_and_DS37_RareConvergence.png) · [`Fig5`](results/011D/figures/Fig5_Spatial_0to3Hop_DNAm_and_SHANK3_Organoid.png) · [`Fig6`](results/011D/figures/Fig6_Translational_CGR_CTgov_FAERS_and_H64_Scorecard.png).
 
-## Integrated Knowledge Graph & Cross-Suite Discovery Engine: `enter-connections v1.0.0` (`ENTER-KG` · `ENTER-KIS 1.0`, `v68.0.0` → Live `v76.0.0`)
+## Integrated Knowledge Graph & Cross-Suite Discovery Engine: `enter-connections v1.0.0` (`ENTER-KG` · `ENTER-KIS 1.0`, `v68.0.0` → Live `v77.0.0`)
 
-- **Native Integration & Governance**: Natively incorporated [`cheungngo/enter-connections`](connections/README.md) **`v1.0.0`** into `enter-conjectures v68.0.0` (`src/enter_connections/`, `connections/`, unified wrapper [`studies/run_connections.py`](studies/run_connections.py), console script `enter-connect`, governance spec [`docs/ENTER_KIS_1.0.md`](docs/ENTER_KIS_1.0.md), and audit [`docs/AUDIT_ENTER_CONNECTIONS_v68.md`](docs/AUDIT_ENTER_CONNECTIONS_v68.md)) and executed the full 15-stage live discovery pipeline against all **1,475 graded studies across 69 suites** (`v76.0.0`, grader `v2.60.0`, `70` drift audits).
+- **Native Integration & Governance**: Natively incorporated [`cheungngo/enter-connections`](connections/README.md) **`v1.0.0`** into `enter-conjectures v68.0.0` (`src/enter_connections/`, `connections/`, unified wrapper [`studies/run_connections.py`](studies/run_connections.py), console script `enter-connect`, governance spec [`docs/ENTER_KIS_1.0.md`](docs/ENTER_KIS_1.0.md), and audit [`docs/AUDIT_ENTER_CONNECTIONS_v68.md`](docs/AUDIT_ENTER_CONNECTIONS_v68.md)) and executed the full 15-stage live discovery pipeline against all **1,488 graded studies across 70 suites** (`v77.0.0`, grader `v2.61.0`, `71` drift audits).
 - **Verification & Hardening**: Passes **`30/30` `ENTER-KIS 1.0` rules (`KIS-01`–`KIS-30`)**, **`10/10` benchmarks (`BENCH-01`–`BENCH-10`)**, **`55/55` dual-schema `ENTER-SHA256-MANIFEST/2.0` checks** ([`connections/manifests/SHA256_MANIFEST.json`](connections/manifests/SHA256_MANIFEST.json)), zero bare `assert`s, strict RFC-8259 JSON (`allow_nan=False`), and portable relative `sync_state.json` (`".."`).
 
-### Live Discovery Expansion (`v57.0.0` Baseline → `v76.0.0` Full 69-Suite Live Run)
+### Live Discovery Expansion (`v57.0.0` Baseline → `v77.0.0` Full 70-Suite Live Run)
 
-| Knowledge Graph Metric | `v57.0.0` Baseline (`57` Suites) | `v76.0.0` Live Run (`69` Suites) | Net Gain |
+| Knowledge Graph Metric | `v57.0.0` Baseline (`57` Suites) | `v77.0.0` Live Run (`70` Suites) | Net Gain |
 |---|---:|---:|---:|
-| **Graded Studies Indexed** | `1,067` | **`1,475`** | `+408` (`+12` suites) |
-| **Atomic Claims (`CLM-*`) / Canonical Entities** | `1,770` / `354` | **`2,214` / `413`** | `+444` / `+59` |
-| **Knowledge Graph (`ENTER-KG`) Nodes / Edges** | `1,478` / `2,751` | **`1,957` / `3,582`** | `+479` / `+831` |
-| **Cross-Suite Connections (`ENTER-LINK`, 16/25 algos)** | `287` | **`322`** (`61 K1`, `196 K2`, `26 K3`, `10 KD`, `28 KM`, `1 KX`) | `+35` |
-| **Preserved Contradictions (`ENTER-TENSION`, 0 auto-resolved)** | `87` | **`127`** (all preserved, `0` auto-resolved; incl. `109E`, `084E`, `113A`, `011E`, `011D` & `112D-R2`) | `+40` |
-| **Scientific Bridges & Novel Insights (`ENTER-SYNTH`)** | `20` | **`20`** (`10` canonical + `10` data-driven) | Updated to `69` suites |
-| **Falsifiable Hypotheses (`ENTER-HYP`)** | `50` | **`50`** (auto-synthesized from `69`-suite graph) | Updated to `69` suites |
-| **Typed Missingness (`bot_MISS != 0.0`)** | `445` studies | **`501` studies (`768` tokens)** | `+56` |
+| **Graded Studies Indexed** | `1,067` | **`1,488`** | `+421` (`+13` suites) |
+| **Atomic Claims (`CLM-*`) / Canonical Entities** | `1,770` / `354` | **`2,227` / `416`** | `+457` / `+62` |
+| **Knowledge Graph (`ENTER-KG`) Nodes / Edges** | `1,478` / `2,751` | **`1,974` / `3,635`** | `+496` / `+884` |
+| **Cross-Suite Connections (`ENTER-LINK`, 16/25 algos)** | `287` | **`324`** (`59 K1`, `200 K2`, `26 K3`, `10 KD`, `28 KM`, `1 KX`) | `+37` |
+| **Preserved Contradictions (`ENTER-TENSION`, 0 auto-resolved)** | `87` | **`128`** (all preserved, `0` auto-resolved; incl. `113B`, `109E`, `084E`, `113A`, `011E`, `011D` & `112D-R2`) | `+41` |
+| **Scientific Bridges & Novel Insights (`ENTER-SYNTH`)** | `20` | **`20`** (`10` canonical + `10` data-driven) | Updated to `70` suites |
+| **Falsifiable Hypotheses (`ENTER-HYP`)** | `50` | **`51`** (auto-synthesized from `70`-suite graph) | `+1` |
+| **Typed Missingness (`bot_MISS != 0.0`)** | `445` studies | **`507` studies (`776` tokens)** | `+62` |
 
 - **Headline Cross-Suite Connections & Novel Insights**:
   - **Canonical Convergent Bridges (`BRIDGE-001`–`BRIDGE-010`)**: Splicing & Isoform Architecture (`SRL`, `MAPT`, `BIN1`, `OAS1`, `30` studies, `K1` `98.0`), Bioenergetic & Mitochondrial Translation Resilience (`30` studies, `K1` `98.0`), Glutamatergic Excitotoxicity & ER Ca²⁺ Homeostasis (`30` studies, `K1` `98.0`), Sex-Dependent Bioenergetics & XCI (`30` studies, `K1` `98.0`), and Innate Immunity / OAS–RNase L–RTCB RNA Repair (`14` studies, `K1` `98.0`).
@@ -1293,7 +1304,7 @@ Any bot or agent reading, summarizing, or extending this repository **MUST** obe
 
 * **Want pre-graded, normalized tables across all 1,001 studies without writing custom parsers?**
 
-  → Read the natively integrated grader artifacts directly in `results/grader/` (`results/grader/study_grades_1475.json`, `results/grader/finding_grades_all_1475_studies.json`, `results/grader/conjecture_hypothesis_grades_342.json`, `results/grader/atlas_v9_target_grades_29.json`, `results/grader/GRADING_MASTER_REPORT.md`).
+  → Read the natively integrated grader artifacts directly in `results/grader/` (`results/grader/study_grades_1488.json`, `results/grader/finding_grades_all_1488_studies.json`, `results/grader/conjecture_hypothesis_grades_342.json`, `results/grader/atlas_v9_target_grades_29.json`, `results/grader/GRADING_MASTER_REPORT.md`).
 
 * **Want to verify cryptographic integrity of this repo offline?**
 
@@ -1516,7 +1527,7 @@ def verify_manifest(manifest_path: Path) -> int:
 
 ## 5. Companion Grading & Methods Ecosystem
 
-### 5.1 Integrated Two-Axis Grading Engine (`src/enter_conjectures_grader/` · `v2.60.0`)
+### 5.1 Integrated Two-Axis Grading Engine (`src/enter_conjectures_grader/` · `v2.61.0`)
 
 LLM bots and downstream synthesis pipelines **should not invent ad-hoc grades** from raw study prose. As of **`v16.1.0`**, [cheungngo/enter-conjectures-grader](https://github.com/cheungngo/enter-conjectures-grader) (`v2.0.0`) is **natively integrated** into `enter-conjectures` under `src/enter_conjectures_grader/`, with live cryptographically verified outputs in `results/grader/` (14 files + `SHA256_MANIFEST.json`) and full rubric documentation in [`docs/GRADER_v2.md`](docs/GRADER_v2.md). It parses all **34 suites / 659 studies**, **342 explicit sub-study conjectures (`083H` `H01`–`H17` + `109B` `H01`–`H20` + `109C` `H01`–`H24` + `109D` `C01`–`C36` + `110A` `H01`–`H11` + `110C` `H01`–`H12` + `110B` `H01`–`H12` + `110D` `H01`–`H12` + `111A` `H01`–`H12` + `111B` `H01`–`H12` + `111C` `H01`–`H30` + `111D` `H01`–`H48` + `105B` `H01`–`H48` + `106B` `H01`–`H48`)**, and **29 Atlas v9.0 targets** deterministically under `ENTER-SIS 4.4`.
 
@@ -1647,12 +1658,12 @@ from enter_conjectures_grader import (
 )
 
 repo = Path("/path/to/enter-conjectures")
-studies = extract_all_studies(repo)                                          # 1,475 studies
+studies = extract_all_studies(repo)                                          # 1,488 studies
 axis1 = [grade_study(ev) for ev in studies]                                  # Study rigor
 axis2 = [grade_finding(ev, sg) for ev, sg in zip(studies, axis1)]            # Finding evidence
 conjectures = [grade_conjecture_hypothesis(c) for c in extract_all_conjectures(repo)]  # 342 claims
 atlas_v9 = adjudicate_atlas_v9(repo)                                         # 29 targets (0 NaNs)
-drift = audit_legacy_drift(repo)                                             # DRIFT-01..DRIFT-70
+drift = audit_legacy_drift(repo)                                             # DRIFT-01..DRIFT-71
 
 ```
 
@@ -1672,9 +1683,9 @@ Suites `ENTERGENO`, `CROSSWALK_ENTERGENO`, `108I`, `083E`–`083H`, `109A`, and 
 
 * **Pinned Crosswalk Algorithms (`integration/enter_ec.lock.json`)**: `ALG-01`–`ALG-10`, `ALG-11` (`ALG-mvldsc-cfa-residual`), `ALG-12` (`ALG-lincs-dual-backfire`), plus `ENTER-RESILIENCE` `RSL-R01`–`RSL-R20`.
 
-### 5.3 Known Cross-Suite Schema & Drift Warnings (`DRIFT-01`–`DRIFT-70`)
+### 5.3 Known Cross-Suite Schema & Drift Warnings (`DRIFT-01`–`DRIFT-71`)
 
-LLM bots writing parsers across all 69 suites should account for the 70 programmatic drift items audited by `enter-conjectures-grader` (`results/grader/legacy_drift_audit.csv`), including **`DRIFT-70`** (Suite `109E v1.0.0` 24-study Allergo-Oncology & Epithelial Resilience integration: temporary path scrubbing & lazy `ensure_dirs()`, 9-cell notebook scrubbing, bytecode cache cleanup, `56/56` dual-schema `ENTER-SHA256-MANIFEST/2.0`, `24` conjectures, `20/20` ledgers, `7` `bot_MISS` witnesses & live `enter-connections` indexing), **`DRIFT-69`** (Suite `084E v1.0.0` 40-study Breast Cancer, Biological Ageing, Cellular Resilience & Neuropsychiatric Genomics integration: `/tmp/p084e` scrubbing & lazy `ensure_dirs()`, `93/93` dual-schema `ENTER-SHA256-MANIFEST/2.0`, `30`-hypothesis ledger, `8` 300-DPI figures, GraphML KG & HTML dashboard, and live `enter-connections` indexing), **`DRIFT-68`** (Suite `113A-R1` 53-study PD Multi-Omics integration & live OpenFDA FAERS double-encoding repair across `21,043,907` reports), **`DRIFT-66`** (Suite `112D-R2 v2.0.0` in-place upgrade: 10/10 live `enter-genomics`, fixed `112DvJ` orthologs, live `GSE50244` 77-donor CR2 islets, live GTEx v2 eQTL/sQTL + Fieller MR, 42 ENA 16S runs, 54-tissue covariance, 10 bare asserts removed & `104`-file dual-schema manifest), **`DRIFT-65`** (Suite `011E v1.0.0` 53-study ASD BERM-R integration, repair of truncated notebook cell-8 `SyntaxError`, path/bare-assert hardening, `132`-file dual-schema manifest & `enter-connections` live indexing), **`DRIFT-64`** (Suite `112D-R1` 33-study direct-exposure NNS genomics integration, path/lazy-`mkdir` hardening, `104`-file dual-schema manifest, honest Tier `M` `bot_MISS` on Dryad 401-gated `112DvO` & `enter-connections` live indexing), **`DRIFT-63`** (Suite `011D v1.0.0` 33-study ASD 48-module BERM integration, bare-assert & path hardening, 81-file dual-schema manifest & `enter-connections` live indexing), **`DRIFT-60`** (Suite `112B-R3` in-place upgrade: GTEx v8 `enter_coloc`/`enter_mr`, `GSE50244` `n=77` CR2 fix, 9-structure 23-atom cryo-EM, `GSE76427` 52-pair HCC, `levothyroxine` neg-control/CAERS & `NNSLedger v3.0`) and **`DRIFT-59`** (Suite `112B-R2` packaging/portability, lazy `ensure_dirs()`, dual-schema `44`-file manifest & `H39`/`Sucralose-6-acetate` firewalls) and **`DRIFT-58`** (Study `110EvM v2.0.0` / `110E-R3` resolution of `GSE116622` LeafCutter alphabetical `Control - Case` sign-flip & `GSE67196` `53`-sample / `26`-paired-donor rescue):
+LLM bots writing parsers across all 70 suites should account for the 71 programmatic drift items audited by `enter-conjectures-grader` (`results/grader/legacy_drift_audit.csv`), including **`DRIFT-71`** (Suite `113B-R1 v2.0.0` 13-module PD Glutamatergic Resilience & CGR integration: temporary path scrubbing & lazy `ensure_dirs()`, 15-cell notebook scrubbing, `25/25` dual-schema `ENTER-SHA256-MANIFEST/2.0`, `24` falsification audits, `20` hypotheses, `6,912`-slot atlas, GraphML KG & live `enter-connections` indexing), **`DRIFT-70`** (Suite `109E v1.0.0` 24-study Allergo-Oncology & Epithelial Resilience integration: temporary path scrubbing & lazy `ensure_dirs()`, 9-cell notebook scrubbing, bytecode cache cleanup, `56/56` dual-schema `ENTER-SHA256-MANIFEST/2.0`, `24` conjectures, `20/20` ledgers, `7` `bot_MISS` witnesses & live `enter-connections` indexing), **`DRIFT-69`** (Suite `084E v1.0.0` 40-study Breast Cancer, Biological Ageing, Cellular Resilience & Neuropsychiatric Genomics integration: `/tmp/p084e` scrubbing & lazy `ensure_dirs()`, `93/93` dual-schema `ENTER-SHA256-MANIFEST/2.0`, `30`-hypothesis ledger, `8` 300-DPI figures, GraphML KG & HTML dashboard, and live `enter-connections` indexing), **`DRIFT-68`** (Suite `113A-R1` 53-study PD Multi-Omics integration & live OpenFDA FAERS double-encoding repair across `21,043,907` reports), **`DRIFT-66`** (Suite `112D-R2 v2.0.0` in-place upgrade: 10/10 live `enter-genomics`, fixed `112DvJ` orthologs, live `GSE50244` 77-donor CR2 islets, live GTEx v2 eQTL/sQTL + Fieller MR, 42 ENA 16S runs, 54-tissue covariance, 10 bare asserts removed & `104`-file dual-schema manifest), **`DRIFT-65`** (Suite `011E v1.0.0` 53-study ASD BERM-R integration, repair of truncated notebook cell-8 `SyntaxError`, path/bare-assert hardening, `132`-file dual-schema manifest & `enter-connections` live indexing), **`DRIFT-64`** (Suite `112D-R1` 33-study direct-exposure NNS genomics integration, path/lazy-`mkdir` hardening, `104`-file dual-schema manifest, honest Tier `M` `bot_MISS` on Dryad 401-gated `112DvO` & `enter-connections` live indexing), **`DRIFT-63`** (Suite `011D v1.0.0` 33-study ASD 48-module BERM integration, bare-assert & path hardening, 81-file dual-schema manifest & `enter-connections` live indexing), **`DRIFT-60`** (Suite `112B-R3` in-place upgrade: GTEx v8 `enter_coloc`/`enter_mr`, `GSE50244` `n=77` CR2 fix, 9-structure 23-atom cryo-EM, `GSE76427` 52-pair HCC, `levothyroxine` neg-control/CAERS & `NNSLedger v3.0`) and **`DRIFT-59`** (Suite `112B-R2` packaging/portability, lazy `ensure_dirs()`, dual-schema `44`-file manifest & `H39`/`Sucralose-6-acetate` firewalls) and **`DRIFT-58`** (Study `110EvM v2.0.0` / `110E-R3` resolution of `GSE116622` LeafCutter alphabetical `Control - Case` sign-flip & `GSE67196` `53`-sample / `26`-paired-donor rescue):
 
 * **`DRIFT-08` (Status Vocabulary Proliferation):** Legacy and newer suites emit 15+ raw status strings (`LIVE_COMPLETED`, `COMPLETED_LIVE`, `COMPLETED_LIVE_WITH_BOUNDARY`, `PARTIAL_LIVE_WITH_BOT_MISS`, etc.). Normalize them to the 3-value `execution_status` enum (`LIVE_COMPLETE`, `PARTIAL_BOT_MISS`, `STAGED_COLAB`) using `bot_miss_count`.
 
@@ -1732,7 +1743,7 @@ python3 -O -m pytest -q
 
 ## 7. Scientific Knowledge Index (Structured for Agent Retrieval)
 
-### 7.1 Wave 2 — New Suites (`v11.0.0`–`v76.0.0`, `1,216` Studies)
+### 7.1 Wave 2 — New Suites (`v11.0.0`–`v77.0.0`, `1,229` Studies)
 
 * **Suite `110C` (`110Cv0` + `110CvA`–`110CvL`, 13 studies across 4 tracks, `v21.0.0`, `110C-R2`, `ENTER-SIS 4.4`) — Audit-Hardened Neuroscience, Longevity Evolution, Cancer–AD Polarity & Pharmacogenomic Atlas:**
 
@@ -1788,7 +1799,7 @@ python3 -O -m pytest -q
 
 * **`108B`–`108G` (138 studies, `v1.0.0`–`v6.0.0`):** Foundational human muscle proteomics (`PXD011967`, `PXD021652`, `PXD006182`), 152,403-cell MACA & 45,987-cell Tabula Sapiens v2 deconvolution, MASTERS/MILES metformin RCT falsification, 49-tissue GTEx v8 universality (`A28` sole universal module), 25 kb Hi-C TPE-OLD falsification, centenarian DNAm remediation, Ribo-seq hypusination, and cohort-calibrated multi-ancestry LOCO-CV.
 
-## 8. Forensic Audit & Release Provenance Ledger (`v1.0.0` → `v76.0.0`)
+## 8. Forensic Audit & Release Provenance Ledger (`v1.0.0` → `v77.0.0`)
 
 | Release | Suite Added | Studies Added | Cumulative Studies | Forensic Upgrade IDs | Audit Report | 
 | ----- | ----- | ----- | ----- | ----- | ----- | 
@@ -1837,6 +1848,7 @@ python3 -O -m pytest -q
 | `v74.0.0` | `113A` (`113A-R1`, PD Multi-Omics) + Grader `v2.58.0` + `enter-connections` Live | 53 | **1,411** | `C113A-1`–`C113A-6` & `DRIFT-68` (live OpenFDA FAERS double-encoding repair across `21,043,907` reports: `LEVODOPA ROR=28.796`, `PRAMIPEXOLE ROR=20.699` vs `0` PD events for 5 repurposing candidates; `8` scrubbed `suite_113a` modules + AST-verified `Programme_113A_53Studies.ipynb`; `63/63` dual-schema SHA-256 manifest; `6` 300-DPI figures; `16` paradoxes; `80` hypotheses; `2,400`-cell atlas; Grader `v2.58.0` `27 A+`/`21 B`/`4 D`/`1 M` mean `79.2`; live `enter-connections`: `317` connections, `118` contradictions, `51` hypotheses, `30/30` KIS, `10/10` benchmarks; [`docs/AUDIT_113A_v74.md`](docs/AUDIT_113A_v74.md)) |
 | `v75.0.0` | `084E` (`v1.0.0`, Breast Cancer, Ageing & Resilience) + Grader `v2.59.0` + `enter-connections` Live | 40 | **1,451** | `C084E-1`–`C084E-5` & `DRIFT-69` (`11` scrubbed `suite_084e` modules + lazy `ensure_dirs()`, `configs/084E/cgr_v2_full_24sets.json`, AST-verified 26-cell `Programme_084E_40Studies_v1.ipynb`, `93/93` dual-schema `ENTER-SHA256-MANIFEST/2.0`, `30` hypotheses, `8` 300-DPI figures, GraphML KG `127/120` & HTML dashboard, CCT/TRiC 8/8 resolution, `GSE161529` `428,024` cells, `GSE69914` `1,392` dispersion CpGs, `228.72x` neuroimmune myeloid enrichment, external `I-SPY2` `n=986` zero-leakage validation, Grader `v2.59.0` `20 A+`/`9 A`/`9 B`/`2 D` mean `81.1`, live `enter-connections`: `2,187` claims, `1,931` nodes, `3,548` edges, `322` connections, `125` contradictions, `51` hypotheses, `30/30` KIS, `10/10` benchmarks, `751/751` dual-mode pytest) | [`docs/AUDIT_084E_v75.md`](docs/AUDIT_084E_v75.md) |
 | `v76.0.0` | `109E` (`v1.0.0`, Allergo-Oncology & Epithelial Resilience) + Grader `v2.60.0` + `enter-connections` Live | 24 | **1,475** | `C109E-1`–`C109E-5` & `DRIFT-70` (scrubbed `src/enter_conjectures/suite_109e/run_programme_109e.py` + lazy `ensure_dirs()`, AST-verified 9-cell `Programme_109E_24Studies.ipynb`, bytecode cleanup, `56/56` dual-schema `ENTER-SHA256-MANIFEST/2.0`, `24` conjectures, `20/20` ledgers, `7` `bot_MISS` witnesses, `6` 300-DPI figures & HTML dashboard, Steiger $z=1.36/p=0.174$ generic-inflammation dominance, `62.6%` `E12` attenuation / `6/6` TOST, `86.0%` cSCC methylation SD expansion, `7` LCM epidermal-dermal sign inversions, metabolic CGR `5.81` vs neuronal `0.60`, Grader `v2.60.0` `5 A+`/`14 A`/`3 B`/`1 D`/`1 M` mean `78.1`, live `enter-connections`: `2,214` claims, `1,957` nodes, `3,582` edges, `322` connections, `127` contradictions, `50` hypotheses, `30/30` KIS, `10/10` benchmarks, `761/761` dual-mode pytest) | [`docs/AUDIT_109E_v76.md`](docs/AUDIT_109E_v76.md) |
+| `v77.0.0` | `113B` (`113B-R1`, `v2.0.0`, PD Glutamatergic Resilience & CGR) + Grader `v2.61.0` + `enter-connections` Live | 13 | **1,488** | `C113B-1`–`C113B-5` & `DRIFT-71` (`5` scrubbed `suite_113b` modules + lazy `ensure_dirs()`, AST-verified 15-cell `Programme_113B_12Studies.ipynb`, `25/25` dual-schema `ENTER-SHA256-MANIFEST/2.0`, `24` falsification audits `F01`–`F24`, `20` hypotheses `113B-H81`–`H100`, `6,912`-slot Atlas, GraphML `53N/60E`, `8` 300-DPI figures, BA9 `CGR01` replication vs RNA-proteome null $\rho=+0.071$, `78.8%` Kitagawa astrocytic confounding, Real 2022 `6.15M`-SNP GWAS null $p=0.8204$, Reinius `485,577`-CpG blood quarantine, `19` Rasagiline DXM labels, Grader `v2.61.0` `7 A+`/`3 A`/`1 B`/`2 D` mean `82.9`, live `enter-connections`: `2,227` claims, `1,974` nodes, `3,635` edges, `324` connections, `128` contradictions, `51` hypotheses, `30/30` KIS, `10/10` benchmarks, `771/771` dual-mode pytest) | [`docs/AUDIT_113B_v77.md`](docs/AUDIT_113B_v77.md) |
 
 ## 9. License & Attribution
 

@@ -1,6 +1,6 @@
 # BRIDGE-012: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: EIF5A <-> PDCD1 (Adamic-Adar=2.88)
 
-- **Source Connection:** `CONN-00271` (`LINK-19`)
+- **Source Connection:** `CONN-00273` (`LINK-19`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.44` | **Priority Score:** `82.3`
 - **Flags:** `HYPOTHESIS_ONLY_LINK_PREDICTION`
 

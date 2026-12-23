@@ -136,9 +136,9 @@ def test_094i_cli_verify_and_summary() -> None:
 def test_094i_grader_v2_25_0_integration() -> None:
     from enter_conjectures_grader import __version__ as gver, audit_legacy_drift, extract_all_studies
 
-    _check(gver == "2.60.0", f"Expected grader v2.25.0, got {gver}")
+    _check(gver == "2.61.0", f"Expected grader v2.25.0, got {gver}")
     studies = extract_all_studies(REPO)
-    _check(len(studies) == 1475, f"Expected 1351 studies, got {len(studies)}")
+    _check(len(studies) == 1488, f"Expected 1351 studies, got {len(studies)}")
     s_094i = [s for s in studies if s.suite == "094I"]
     _check(len(s_094i) == 13, f"Expected 13 Suite 094I studies, got {len(s_094i)}")
     _check(all(s.has_sha256_manifest for s in s_094i), "All 13 094I studies must have SHA-256 manifest")
