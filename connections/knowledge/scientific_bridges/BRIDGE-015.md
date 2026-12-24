@@ -1,21 +1,25 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene SARM1 converges across 7 suites (8 studies)
+# BRIDGE-015: Data-Driven Bridge (LINK-20): Atlas v9 target ORAI1 (tier UNKNOWN) triangulated across 12 studies
 
-- **Source Connection:** `CONN-00030` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.5` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00348` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.8` | **Priority Score:** `76.55`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SARM1 across 7 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ORAI1 across 4 suites.
 
 ## Supporting Studies
-- `110AvJ` (110A)
-- `110EvAA` (110E)
-- `110FvW` (110F)
-- `110HvS` (110H)
-- `113AvY` (113A)
-- `113CvZ` (113C)
-- `CONN04vA` (CONN04)
-- `CONN04vF` (CONN04)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN01Bv0` (CONN01B)
+- `CONN01BvA` (CONN01B)
+- `CONN01BvB` (CONN01B)
+- `CONN01BvC` (CONN01B)
+- `CONN01BvD` (CONN01B)
+- `CONN01BvE` (CONN01B)
+- `CONN01BvF` (CONN01B)
+- `CONN01BvG` (CONN01B)
+- `CONN01BvH` (CONN01B)
+- `CONN01vA` (CONN01)
+- `CONN02vD` (CONN02)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

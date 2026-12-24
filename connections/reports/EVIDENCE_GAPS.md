@@ -1,7 +1,7 @@
 # Evidence Gaps & Typed Missingness Report
 
-- **Studies with `bot_MISS` tokens:** 548
-- **Total `bot_MISS` tokens:** 1029
+- **Studies with `bot_MISS` tokens:** 552
+- **Total `bot_MISS` tokens:** 1036
 - **Zero-imputation count:** 0 (strictly prohibited by `KIS-02`)
 
 | Study ID | Suite | `bot_MISS` Count | Zero Imputed |
@@ -77,6 +77,7 @@
 | `113Cv0` | `113C` | 3 | `False` |
 | `REV002AvG` | `REV002A` | 3 | `False` |
 | `REV001CvAZ` | `REV001C` | 3 | `False` |
+| `CONN01BvE` | `CONN01B` | 3 | `False` |
 | `108FvJ` | `108F` | 2 | `False` |
 | `108GvA` | `108G` | 2 | `False` |
 | `108GvO` | `108G` | 2 | `False` |
@@ -105,4 +106,3 @@
 | `110DvG` | `110D` | 2 | `False` |
 | `110DvJ` | `110D` | 2 | `False` |
 | `111AvA` | `111A` | 2 | `False` |
-| `111AvD` | `111A` | 2 | `False` |

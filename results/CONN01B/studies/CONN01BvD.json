@@ -1,0 +1,61 @@
+{
+  "study_id": "CONN01BvD",
+  "title": "Resolving TENS-0018 (ODC1: CONN05vE vs 108HvY) Across Vascular, Aging/Progeria & Neurodegenerative Cohorts",
+  "status": "SUPPORTED",
+  "tension_resolved": "TENS-0018",
+  "resolution_verdict": "PROLIFERATION_AND_MACROPHAGE_CONFOUNDING_RESOLVED_TO_NULL",
+  "cohorts": [
+    {
+      "cohort": "GSE43292_Carotid_Atheroma",
+      "domain": "Vascular_Inflammatory",
+      "n_samples": 64,
+      "beta_raw": -0.6456,
+      "p_raw": 0.0005991847272488128,
+      "beta_prolif_adj": -0.3195,
+      "p_prolif_adj": 0.09348896337189672,
+      "beta_full_adj": -0.1714,
+      "se_full_adj": 0.218,
+      "p_full_adj": 0.43756099792450065,
+      "p_tost_0p5sd": 0.0709,
+      "equivalent_null": false,
+      "direction": "DOWN"
+    },
+    {
+      "cohort": "GSE113957_Human_Aging_Fibroblasts",
+      "domain": "Proliferative_Aging",
+      "n_samples": 97,
+      "beta_raw": -0.2055,
+      "p_raw": 0.05120143779473935,
+      "beta_prolif_adj": -0.1049,
+      "p_prolif_adj": 0.27130525704162367,
+      "beta_full_adj": -0.1049,
+      "se_full_adj": 0.0948,
+      "p_full_adj": 0.27130525704162367,
+      "p_tost_0p5sd": 0.0,
+      "equivalent_null": true,
+      "direction": "DOWN"
+    },
+    {
+      "cohort": "GSE68719_PD_BA9_Cortex",
+      "domain": "PostMitotic_Neurodegeneration",
+      "n_samples": 73,
+      "beta_raw": -0.0799,
+      "p_raw": 0.7497068207580586,
+      "beta_prolif_adj": -0.08,
+      "p_prolif_adj": 0.7511589689120238,
+      "beta_full_adj": -0.08,
+      "se_full_adj": 0.2513,
+      "p_full_adj": 0.7511589689120238,
+      "p_tost_0p5sd": 0.0495,
+      "equivalent_null": true,
+      "direction": "DOWN"
+    }
+  ],
+  "heterogeneity": {
+    "cochran_Q": 0.096,
+    "df": 2,
+    "p_het": 0.9531085052470898,
+    "I2_pct": 0.0
+  },
+  "bot_MISS_count": 0
+}

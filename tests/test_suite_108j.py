@@ -188,15 +188,15 @@ def test_9_108j_grader_v242_and_drift52() -> None:
     import enter_conjectures
     from enter_conjectures_grader import __version__ as grader_version
 
-    if enter_conjectures.__version__ != "91.0.0":
+    if enter_conjectures.__version__ != "92.0.0":
         raise AssertionError(f"Expected repo v57.0.0, got {enter_conjectures.__version__}")
-    if grader_version != "2.75.0":
+    if grader_version != "2.76.0":
         raise AssertionError(f"Expected grader v2.42.0, got {grader_version}")
     if "108J" not in enter_conjectures.__suites__ or len(enter_conjectures.__suites__) != 82:
         raise AssertionError("108J missing or suite count != 66")
-    fg = json.loads((REPO_ROOT / "results" / "grader" / "finding_grades_all_1728_studies.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO_ROOT / "results" / "grader" / "finding_grades_all_1737_studies.json").read_text(encoding="utf-8"))
     findings = fg["findings"]
-    if len(findings) != 1728:
+    if len(findings) != 1737:
         raise AssertionError(f"Expected 1351 graded studies, got {len(findings)}")
     s108j = [f for f in findings if f["suite"] == "108J"]
     if len(s108j) != 33:

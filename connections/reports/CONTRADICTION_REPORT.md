@@ -1,4 +1,4 @@
-# Contradiction, Tension & Numerical Inconsistency Report (153 total)
+# Contradiction, Tension & Numerical Inconsistency Report (155 total)
 
 All contradictions are preserved without automatic resolution (`ENTER-KIS 1.0` `KIS-03`).
 
@@ -21,8 +21,8 @@ All contradictions are preserved without automatic resolution (`ENTER-KIS 1.0` `
 | `TENS-0015` | `DIRECT_CONTRADICTION` | `GENE:HDAC1` | HDAC1 shows positive support in 107BvV (107B, grade A+) but refuted/negative outcome in 107BvX (107B, grade D). |
 | `TENS-0016` | `INSUFFICIENT_POWER` | `GENE:LINC03112` | LINC03112 is positive in 110BvA (110B) but null/indeterminate in 110AvA (110A). |
 | `TENS-0017` | `FAILED_REPLICATION` | `GENE:NFKB1` | NFKB1 is positive in CONN05vC (CONN05) but null/indeterminate in 108DvQ (108Dv). |
-| `TENS-0018` | `FAILED_REPLICATION` | `GENE:ODC1` | ODC1 is positive in CONN05vE (CONN05) but null/indeterminate in 108HvY (108Hv). |
-| `TENS-0019` | `CONTEXT_DEPENDENCE` | `GENE:ORAI1` | ORAI1 shows positive support in CONN01vA (CONN01, grade A+) but refuted/negative outcome in CONN02vD (CONN02, grade D). |
+| `TENS-0018` | `DIRECT_CONTRADICTION` | `GENE:ODC1` | ODC1 shows positive support in CONN01BvF (CONN01B, grade A+) but refuted/negative outcome in CONN01BvD (CONN01B, grade D |
+| `TENS-0019` | `DIRECT_CONTRADICTION` | `GENE:ORAI1` | ORAI1 shows positive support in CONN01Bv0 (CONN01B, grade A+) but refuted/negative outcome in CONN01BvD (CONN01B, grade  |
 | `TENS-0020` | `CONTEXT_DEPENDENCE` | `GENE:SARM1` | SARM1 shows positive support in 110AvJ (110A, grade A+) but refuted/negative outcome in CONN04vA (CONN04, grade D). |
 | `TENS-0021` | `CONTEXT_DEPENDENCE` | `GENE:SIRT5` | SIRT5 shows positive support in 084DvA (084D, grade A+) but refuted/negative outcome in 084CvA (084C, grade D). |
 | `TENS-0022` | `CONTEXT_DEPENDENCE` | `GENE:SLC7A11` | SLC7A11 shows positive support in 074DvD (074D, grade A+) but refuted/negative outcome in 105BvC (105B, grade D). |

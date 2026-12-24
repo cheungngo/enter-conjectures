@@ -109,8 +109,8 @@ def test_08_grader_v253_drift63_and_connections_ingestion() -> None:
     from enter_conjectures_grader.extractors import _extract_011d
     from enter_conjectures_grader.atlas_adjudicator import audit_legacy_drift
 
-    _check(ec.__version__ == "91.0.0", f"Expected v69.0.0, got {ec.__version__}")
-    _check(ecg.__version__ == "2.75.0", f"Expected grader v2.53.0, got {ecg.__version__}")
+    _check(ec.__version__ == "92.0.0", f"Expected v69.0.0, got {ec.__version__}")
+    _check(ecg.__version__ == "2.76.0", f"Expected grader v2.53.0, got {ecg.__version__}")
     _check("011D" in ec.__suites__, "011D missing from __suites__")
     recs = _extract_011d(REPO_ROOT)
     _check(len(recs) == 33, f"Expected 33 Suite 011D records, got {len(recs)}")

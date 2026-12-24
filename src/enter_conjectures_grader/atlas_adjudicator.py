@@ -1836,4 +1836,34 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+    if (repo / "results" / "CONN01B" / "SHA256_MANIFEST_CONN01B.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-86",
+                severity="RESOLVED",
+                category="SUITE_CONN01B_TRIAXIS_OXPHOS_PORTABILITY_MANIFEST_KIS11_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN01B v1.0.0 (CONN01Bv0 + CONN01BvA-CONN01BvH, src/enter_conjectures/suite_conn01b/, notebooks/Programme_CONN01B_9Studies.ipynb, results/CONN01B/SHA256_MANIFEST_CONN01B.json)",
+                source_artifact="results/CONN01B/SHA256_MANIFEST_CONN01B.json",
+                reported_value=(
+                    "Incoming CONN01B-R1 scripts (stage1/stage2/stage3) and notebook contained 41 hardcoded /tmp/ paths and "
+                    "top-level import-time execution; SHA256_MANIFEST_CONN01B.json lacked dual-schema sha256_by_path/checksums keys "
+                    "and sha256_manifest.json alias; CONN01B_claims.jsonl lacked ENTER-KIS 1.1 suite_id/predicate/verdict fields; "
+                    "Master Summary listed 10 CSV tables instead of 12 (including identical CONN01BvC subcomplex alias pair)."
+                ),
+                verified_value=(
+                    "9 live public-data studies (9/9 SUPPORTED: CONN-00328 CCDC71L-ORAI1 mac-adj rho=+0.491, CONN-00325/00330 "
+                    "cardiac Simpson reversal, universal MitoCarta 3.0 OXPHOS CI-CV translational collapse z=-9.047 p=0.001, "
+                    "TENS-0018 ODC1 resolved as uniform null Q=0.10 I2=0.0%, TENS-0019 ORAI1 dual-haplotype coloc PP.H4=0.9233/0.8739, "
+                    "ORAI1/Zegocractin prioritized over contraindicated DHPS/DOHH inhibitors), 47 SHA-256 sealed files, 0 bare asserts, 0 forbidden paths."
+                ),
+                resolution_in_grader=(
+                    "Extracted hardened src/enter_conjectures/suite_conn01b/ with EC2026_CONN01B_* env-configurable paths and "
+                    "main() guards; scrubbed notebook paths; upgraded claims JSONL to ENTER-KIS 1.1 schema; upgraded "
+                    "SHA256_MANIFEST_CONN01B.json + sha256_manifest.json alias to dual-schema (47 sealed files); updated "
+                    "Suite_CONN01B_Master_Summary.md; wired _extract_conn01b in enter-conjectures-grader v2.76.0 (1,737 studies / 83 suites)."
+                ),
+            )
+        )
+
     return issues

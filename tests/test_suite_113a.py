@@ -142,13 +142,13 @@ def test_113a_09_portability_ast_and_zero_bare_asserts():
 
 
 def test_113a_10_grader_v258_and_drift68():
-    grades_p = REPO_ROOT / "results" / "grader" / "study_grades_1728.json"
-    _check(grades_p.exists(), "Missing study_grades_1728.json")
+    grades_p = REPO_ROOT / "results" / "grader" / "study_grades_1737.json"
+    _check(grades_p.exists(), "Missing study_grades_1737.json")
     g = json.loads(grades_p.read_text(encoding="utf-8"))
-    _check(g.get("grader_version") == "2.75.0", f"Expected grader 2.59.0, got {g.get('grader_version')}")
-    _check(len(g.get("studies", [])) == 1728, f"Expected 1411 total studies, got {len(g.get('studies', []))}")
+    _check(g.get("grader_version") == "2.76.0", f"Expected grader 2.59.0, got {g.get('grader_version')}")
+    _check(len(g.get("studies", [])) == 1737, f"Expected 1411 total studies, got {len(g.get('studies', []))}")
     suites = {st.get("suite") for st in g["studies"]}
-    _check(len(suites) == 82, f"Expected 67 suites, got {len(suites)}")
+    _check(len(suites) == 83, f"Expected 67 suites, got {len(suites)}")
     s113a = [st for st in g["studies"] if st.get("suite") == "113A"]
     _check(len(s113a) == 53, f"Expected 53 graded Suite 113A studies, got {len(s113a)}")
 

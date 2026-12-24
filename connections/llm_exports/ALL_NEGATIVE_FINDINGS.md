@@ -1,4 +1,4 @@
-# All Negative & Refuted Findings Context Pack (154 studies)
+# All Negative & Refuted Findings Context Pack (155 studies)
 
 - `108CvT` (108Cv, finding=X, rigor=S1_GOLD): Suite 108Cv Multi-Cohort Study (108CvT)
 - `108FvH` (108F, finding=D, rigor=S1_GOLD): Suite 108F Study (108FvH)

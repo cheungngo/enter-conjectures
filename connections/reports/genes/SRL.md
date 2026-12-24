@@ -1,7 +1,7 @@
 # GENE Dossier: SRL
 
 - **Canonical ID:** `GENE:SRL`
-- **Studies:** 25 | **Suites:** 11
+- **Studies:** 26 | **Suites:** 12
 
 ## Linked Atomic Claims
 - `CLM-083FvA-000` (`083FvA` / `083F`): REPORTS_PRIMARY_FINDING `{'summary': 'SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance Training — Live 083F v2.0 empirical execution (4 datasets, 1 bot_MISS witnesses)', 'title': 'SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance Training'}`

@@ -130,8 +130,8 @@ def test_grader_v246_ingests_suite_112a_and_drift56():
     from enter_conjectures_grader.atlas_adjudicator import audit_legacy_drift
     from enter_conjectures_grader.extractors import _extract_112a
 
-    _check(ec.__version__ == "91.0.0", f"Expected ec version 61.0.0, got {ec.__version__}")
-    _check(ecg.__version__ == "2.75.0", f"Expected grader version 2.46.0, got {ecg.__version__}")
+    _check(ec.__version__ == "92.0.0", f"Expected ec version 61.0.0, got {ec.__version__}")
+    _check(ecg.__version__ == "2.76.0", f"Expected grader version 2.46.0, got {ecg.__version__}")
     _check("112A" in ec.__suites__, "112A missing from __suites__")
     recs = _extract_112a(SUITE_ROOT)
     _check(len(recs) == 33, f"Expected 33 Suite 112A records, got {len(recs)}")

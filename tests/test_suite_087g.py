@@ -146,9 +146,9 @@ def test_087g_cli_verify_and_summary() -> None:
 
 def test_087g_grader_v224_and_drift_34() -> None:
     from enter_conjectures_grader import __version__ as gver, audit_legacy_drift, extract_all_studies
-    _check(gver == "2.75.0", f"Expected grader v2.24.0, got {gver}")
+    _check(gver == "2.76.0", f"Expected grader v2.24.0, got {gver}")
     studies = extract_all_studies(REPO)
-    _check(len(studies) == 1728, f"Expected 1351 studies, got {len(studies)}")
+    _check(len(studies) == 1737, f"Expected 1351 studies, got {len(studies)}")
     s_087g = [s for s in studies if s.suite == "087G"]
     _check(len(s_087g) == 13, f"Expected 13 Suite 087G studies, got {len(s_087g)}")
     _check(all(s.has_live_data and s.has_sha256_manifest for s in s_087g), "All 13 087G studies must have live data & SHA-256 manifest")

@@ -1,0 +1,282 @@
+{
+  "study_id": "CONN01BvF",
+  "title": "CGR-v2 Backfire Screen: ODC1, DHPS, DOHH & ORAI1 vs MITOCARTA_OXPHOS & CGR01_NMDA_AMPA",
+  "status": "SUPPORTED",
+  "oxphos_all_dte_eif5a": -0.4987,
+  "oxphos_all_dte_dohh": -0.6187,
+  "cgr01_synaptic_detected_in_gse132007": 1,
+  "cgr01_synaptic_mean_dte_combined": -0.1752,
+  "target_screen": [
+    {
+      "target": "ODC1",
+      "compound": "Eflornithine (DFMO)",
+      "mechanism": "Upstream polyamine rate-limiting enzyme",
+      "oxphos_dte": "bot_MISS[NO_ODC1_RIBOSEQ]",
+      "oxphos_backfire_risk": "MODERATE_UPSTREAM",
+      "gtex_aorta_tpm": 79.74,
+      "gtex_heart_lv_tpm": 21.51,
+      "gtex_brain_ba9_tpm": 23.38,
+      "gtex_blood_tpm": 18.31,
+      "brain_to_aorta_ratio": 0.293,
+      "n_reactome_pathways_top": 11,
+      "top_reactome_pathway": "PXLP-K69-ODC1",
+      "cgr_v2_recommendation": "CAUTION_DOSE_CAPPED"
+    },
+    {
+      "target": "DHPS",
+      "compound": "GC7",
+      "mechanism": "Deoxyhypusine synthase (hypusination step 1)",
+      "oxphos_dte": -0.4987,
+      "oxphos_backfire_risk": "HIGH_DIRECT_BACKFIRE",
+      "gtex_aorta_tpm": 70.66,
+      "gtex_heart_lv_tpm": 25.64,
+      "gtex_brain_ba9_tpm": 60.74,
+      "gtex_blood_tpm": "bot_MISS[NON_FINITE]",
+      "brain_to_aorta_ratio": 0.86,
+      "n_reactome_pathways_top": 20,
+      "top_reactome_pathway": "DHPS",
+      "cgr_v2_recommendation": "CONTRAINDICATED_CARDIAC_OXPHOS_COLLAPSE"
+    },
+    {
+      "target": "DOHH",
+      "compound": "Ciclopirox / Deferiprone",
+      "mechanism": "Deoxyhypusine hydroxylase (hypusination step 2)",
+      "oxphos_dte": -0.6187,
+      "oxphos_backfire_risk": "SEVERE_DIRECT_BACKFIRE",
+      "gtex_aorta_tpm": 14.53,
+      "gtex_heart_lv_tpm": 7.21,
+      "gtex_brain_ba9_tpm": 25.15,
+      "gtex_blood_tpm": 4.09,
+      "brain_to_aorta_ratio": 1.731,
+      "n_reactome_pathways_top": 15,
+      "top_reactome_pathway": "DOHH",
+      "cgr_v2_recommendation": "CONTRAINDICATED_CARDIAC_OXPHOS_COLLAPSE"
+    },
+    {
+      "target": "ORAI1",
+      "compound": "Zegocractin (CM4620)",
+      "mechanism": "Downstream SOCE Ca2+ pore (bypasses eIF5A)",
+      "oxphos_dte": "BYPASSES_EIF5A_TRANSLATION",
+      "oxphos_backfire_risk": "LOW_BYPASS_SAFE",
+      "gtex_aorta_tpm": 9.53,
+      "gtex_heart_lv_tpm": 4.91,
+      "gtex_brain_ba9_tpm": 3.03,
+      "gtex_blood_tpm": 45.47,
+      "brain_to_aorta_ratio": 0.318,
+      "n_reactome_pathways_top": 4,
+      "top_reactome_pathway": "Signaling by the B Cell Receptor (BCR)",
+      "cgr_v2_recommendation": "PRIORITY_LEAD_NO_OXPHOS_BACKFIRE"
+    }
+  ],
+  "reactome_pathways": {
+    "ODC1": [
+      {
+        "stId": "R-HSA-70689",
+        "name": "PXLP-K69-ODC1"
+      },
+      {
+        "stId": "R-DRE-2975982",
+        "name": "odc1"
+      },
+      {
+        "stId": "R-SSC-70689",
+        "name": "ODC1"
+      },
+      {
+        "stId": "R-DRE-70689",
+        "name": "odc1"
+      },
+      {
+        "stId": "R-XTR-70689",
+        "name": "odc1"
+      },
+      {
+        "stId": "R-HSA-9955582",
+        "name": "PXLP-K69-ODC1 dimer"
+      },
+      {
+        "stId": "R-SPO-9955582",
+        "name": "PXLP-K69-ODC1 dimer"
+      },
+      {
+        "stId": "R-MMU-9955582",
+        "name": "PXLP-K69-ODC1 dimer"
+      },
+      {
+        "stId": "R-DDI-9955582",
+        "name": "PXLP-K69-ODC1 dimer"
+      },
+      {
+        "stId": "R-RNO-9955582",
+        "name": "PXLP-K69-ODC1 dimer"
+      },
+      {
+        "stId": "R-HSA-9955574",
+        "name": "ODC dimerizes"
+      }
+    ],
+    "DHPS": [
+      {
+        "stId": "R-HSA-204630",
+        "name": "DHPS"
+      },
+      {
+        "stId": "R-CFA-204630",
+        "name": "DHPS"
+      },
+      {
+        "stId": "R-SSC-204630",
+        "name": "DHPS"
+      },
+      {
+        "stId": "R-DRE-204630",
+        "name": "dhps"
+      },
+      {
+        "stId": "R-RNO-204630",
+        "name": "DHPS"
+      },
+      {
+        "stId": "R-HSA-204644",
+        "name": "DHPS tetramer"
+      },
+      {
+        "stId": "R-BTA-204644",
+        "name": "DHPS tetramer"
+      },
+      {
+        "stId": "R-DRE-204644",
+        "name": "DHPS tetramer"
+      },
+      {
+        "stId": "R-SPO-204644",
+        "name": "DHPS tetramer"
+      },
+      {
+        "stId": "R-RNO-204644",
+        "name": "DHPS tetramer"
+      },
+      {
+        "stId": "R-HSA-204617",
+        "name": "DHPS tetramer synthesizes EIF5A and spermidine from Dhp-K50-EIF5A"
+      },
+      {
+        "stId": "R-HSA-204647",
+        "name": "DHPS tetramer synthesizes Dhp-K50-EIF5A from EIF5A and spermidine"
+      },
+      {
+        "stId": "R-MMU-204647",
+        "name": "DHPS tetramer synthesizes Dhp-K50-EIF5A from EIF5A and spermidine"
+      },
+      {
+        "stId": "R-RNO-204647",
+        "name": "DHPS tetramer synthesizes Dhp-K50-EIF5A from EIF5A and spermidine"
+      },
+      {
+        "stId": "R-CFA-204647",
+        "name": "DHPS tetramer synthesizes Dhp-K50-EIF5A from EIF5A and spermidine"
+      },
+      {
+        "stId": "R-HSA-3149583",
+        "name": "Dhp-K50-EIF5A"
+      },
+      {
+        "stId": "R-SPO-3149583",
+        "name": "Dhp-K50-EIF5A"
+      },
+      {
+        "stId": "R-SCE-3149583",
+        "name": "Dhp-K50-EIF5A"
+      },
+      {
+        "stId": "R-CEL-3149583",
+        "name": "Dhp-K50-EIF5A"
+      },
+      {
+        "stId": "R-SSC-3149583",
+        "name": "Dhp-K50-EIF5A"
+      }
+    ],
+    "DOHH": [
+      {
+        "stId": "R-HSA-204619",
+        "name": "DOHH"
+      },
+      {
+        "stId": "R-SCE-204619",
+        "name": "DOHH"
+      },
+      {
+        "stId": "R-PFA-204619",
+        "name": "DOHH"
+      },
+      {
+        "stId": "R-DDI-204619",
+        "name": "DOHH"
+      },
+      {
+        "stId": "R-RNO-204619",
+        "name": "DOHH"
+      },
+      {
+        "stId": "R-HSA-204627",
+        "name": "DOHH:Fe++"
+      },
+      {
+        "stId": "R-SCE-204627",
+        "name": "DOHH:Fe++"
+      },
+      {
+        "stId": "R-RNO-204627",
+        "name": "DOHH:Fe++"
+      },
+      {
+        "stId": "R-DME-204627",
+        "name": "DOHH:Fe++"
+      },
+      {
+        "stId": "R-SSC-204627",
+        "name": "DOHH:Fe++"
+      },
+      {
+        "stId": "R-HSA-204662",
+        "name": "DOHH:Fe2+ hydroxylates Dhp-K50-EIF5A to form Hyp-K50-EIF5A"
+      },
+      {
+        "stId": "R-MMU-204662",
+        "name": "DOHH:Fe2+ hydroxylates Dhp-K50-EIF5A to form Hyp-K50-EIF5A"
+      },
+      {
+        "stId": "R-RNO-204662",
+        "name": "DOHH:Fe2+ hydroxylates Dhp-K50-EIF5A to form Hyp-K50-EIF5A"
+      },
+      {
+        "stId": "R-CFA-204662",
+        "name": "DOHH:Fe2+ hydroxylates Dhp-K50-EIF5A to form Hyp-K50-EIF5A"
+      },
+      {
+        "stId": "R-BTA-204662",
+        "name": "DOHH:Fe2+ hydroxylates Dhp-K50-EIF5A to form Hyp-K50-EIF5A"
+      }
+    ],
+    "ORAI1": [
+      {
+        "stId": "R-HSA-983705",
+        "name": "Signaling by the B Cell Receptor (BCR)"
+      },
+      {
+        "stId": "R-HSA-983695",
+        "name": "Antigen activates B Cell Receptor (BCR) leading to generation of second messengers"
+      },
+      {
+        "stId": "R-HSA-139853",
+        "name": "Elevation of cytosolic Ca2+ levels"
+      },
+      {
+        "stId": "R-HSA-418360",
+        "name": "Platelet calcium homeostasis"
+      }
+    ]
+  },
+  "bot_MISS_count": 1
+}

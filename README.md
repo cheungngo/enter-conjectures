@@ -2,14 +2,14 @@
 schema: ENTER-AGENT-README/2.0
 repository: cheungngo/enter-conjectures
 programme: EC-2026
-version: 91.0.0
-atlas_edition: "Molecular Resilience Atlas 33.0"
+version: 92.0.0
+atlas_edition: "Molecular Resilience Atlas 34.0"
 governance_spec: "ENTER-SIS 4.2 / 4.3 / 4.4 + ENTER-KIS 1.0 / 1.1"
-total_studies: 1728
-total_suites: 82
+total_studies: 1737
+total_suites: 83
 core_studies_v1_v10: 259
-new_studies_v11_v91: 1469
-pytest_count: 903
+new_studies_v11_v92: 1478
+pytest_count: 913
 pytest_modes: ["python3 -m pytest", "python3 -O -m pytest"]
 public_data_only: true
 controlled_access_data: false
@@ -19,16 +19,16 @@ bar_increment: 0
 strict_rfc8259_json: true
 companion_repos:
   grader: "https://github.com/cheungngo/enter-conjectures-grader"
-  grader_version: "2.75.0"
+  grader_version: "2.76.0"
   methods_engine: "https://github.com/cheungngo/enter-genomics"
 lockfile: "integration/enter_ec.lock.json"
 integrated_grader:
   package: "enter_conjectures_grader"
-  version: "2.75.0"
+  version: "2.76.0"
   source_dir: "src/enter_conjectures_grader/"
   results_dir: "results/grader/"
-  study_grades_csv: "results/grader/study_grades_1728.csv"
-  finding_grades_csv: "results/grader/finding_grades_all_1728_studies.csv"
+  study_grades_csv: "results/grader/study_grades_1737.csv"
+  finding_grades_csv: "results/grader/finding_grades_all_1737_studies.csv"
   master_report: "results/grader/GRADING_MASTER_REPORT.md"
   cli_wrapper: "studies/run_grader.py"
   console_script: "enter-grade"
@@ -49,10 +49,10 @@ integrated_connections:
 
 ```
 
-# `cheungngo/enter-conjectures` (`v91.0.0`) — LLM & Autonomous Agent Specification
+# `cheungngo/enter-conjectures` (`v92.0.0`) — LLM & Autonomous Agent Specification
 
-> **Programme EC-2026 · Molecular Resilience Atlas 33.0 · 1,728 Live Computational Studies · 82 Suites · 100% Open-Access Public Data**
-> **Grader:** `enter-conjectures-grader v2.75.0` (`DRIFT-85`) · **Knowledge Synthesis:** `enter-connections v1.0.0` (`30/30` `ENTER-KIS 1.0`, `10/10` benchmarks) · **Verification:** `903/903` dual-mode `pytest` (`python3` & `python3 -O`)
+> **Programme EC-2026 · Molecular Resilience Atlas 34.0 · 1,737 Live Computational Studies · 83 Suites · 100% Open-Access Public Data**
+> **Grader:** `enter-conjectures-grader v2.76.0` (`DRIFT-86`) · **Knowledge Synthesis:** `enter-connections v1.0.0` (`30/30` `ENTER-KIS 1.0`, `10/10` benchmarks) · **Verification:** `913/913` dual-mode `pytest` (`python3` & `python3 -O`)
 
 ## 1. Quick-Start Guide for LLMs & Autonomous Agents
 
@@ -62,31 +62,31 @@ This repository is structured for deterministic, zero-hallucination ingestion by
 
 | Purpose | File Path | Format | Notes | 
 | ----- | ----- | ----- | ----- | 
-| **Single-File LLM Context Bundle** | [connections/llm_exports/json/programme_context_bundle.json](https://www.google.com/search?q=connections%2Fllm_exports%2Fjson%2Fprogramme_context_bundle.json) | JSON | Corpus counts, bridges, hypotheses, contradictions, top entities | 
-| **Per-Study Rigor Grades (1,728 rows)** | [results/grader/study_grades_1728.csv](https://www.google.com/search?q=results%2Fgrader%2Fstudy_grades_1728.csv) | CSV | `study_id`, `suite`, `rigor_tier` (`S1`–`S5`), `rigor_score`, `bot_miss_count`, `audit_flags` | 
-| **Per-Study Finding Grades (1,728 rows)** | [results/grader/finding_grades_all_1728_studies.csv](https://www.google.com/search?q=results%2Fgrader%2Ffinding_grades_all_1728_studies.csv) | CSV | `finding_tier` (`A+`–`X`), `composite_priority_score`, `mechanistic_ceiling`, `claim_summary` | 
-| **Master Grading & Drift Report** | [results/grader/GRADING_MASTER_REPORT.md](https://www.google.com/search?q=results%2Fgrader%2FGRADING_MASTER_REPORT.md) | Markdown | Suite-by-suite grading breakdown + `DRIFT-01` through `DRIFT-85` audit ledger | 
-| **Knowledge Graph (SQLite / GraphML)** | [connections/databases/build/enter_kg.sqlite](https://www.google.com/search?q=connections%2Fdatabases%2Fbuild%2Fenter_kg.sqlite) · [connections/databases/build/enter_kg.graphml](https://www.google.com/search?q=connections%2Fdatabases%2Fbuild%2Fenter_kg.graphml) | SQLite / GraphML | `2,272` nodes, `4,653` edges, `2,552` atomic claims, `394` discovered cross-suite connections | 
-| **Pre-Built LLM Context Packs** | [connections/llm_exports/ALL_SCIENTIFIC_BRIDGES.md](https://www.google.com/search?q=connections%2Fllm_exports%2FALL_SCIENTIFIC_BRIDGES.md) · [connections/llm_exports/ALL_HIGH_PRIORITY_HYPOTHESES.md](https://www.google.com/search?q=connections%2Fllm_exports%2FALL_HIGH_PRIORITY_HYPOTHESES.md) · [connections/llm_exports/ALL_UNRESOLVED_CONTRADICTIONS.md](https://www.google.com/search?q=connections%2Fllm_exports%2FALL_UNRESOLVED_CONTRADICTIONS.md) · [connections/llm_exports/ALL_MISSING_EVIDENCE.md](https://www.google.com/search?q=connections%2Fllm_exports%2FALL_MISSING_EVIDENCE.md) · [connections/llm_exports/ALL_NEGATIVE_FINDINGS.md](https://www.google.com/search?q=connections%2Fllm_exports%2FALL_NEGATIVE_FINDINGS.md) | Markdown | Ready-to-inject context packs plus per-gene (`connections/llm_exports/genes/`) & per-pathway (`connections/llm_exports/pathways/`) briefs | 
-| **Agent Operating Rules** | [connections/AGENTS.md](https://www.google.com/search?q=connections%2FAGENTS.md) · [docs/ENTER_KIS_1.0.md](https://www.google.com/search?q=docs%2FENTER_KIS_1.0.md) | Markdown | `KIS-01`–`KIS-30` anti-hallucination, claim-ID citation, and `bot_MISS` rules | 
-| **Version & Dependency Lockfile** | [integration/enter_ec.lock.json](https://www.google.com/search?q=integration%2Fenter_ec.lock.json) | JSON | Exact repo/suite versions, `enter-genomics` pins, study totals | 
+| **Single-File LLM Context Bundle** | [connections/llm_exports/json/programme_context_bundle.json](connections/llm_exports/json/programme_context_bundle.json) | JSON | Corpus counts, bridges, hypotheses, contradictions, top entities | 
+| **Per-Study Rigor Grades (1,737 rows)** | [results/grader/study_grades_1737.csv](results/grader/study_grades_1737.csv) | CSV | `study_id`, `suite`, `rigor_tier` (`S1`–`S5`), `rigor_score`, `bot_miss_count`, `audit_flags` | 
+| **Per-Study Finding Grades (1,737 rows)** | [results/grader/finding_grades_all_1737_studies.csv](results/grader/finding_grades_all_1737_studies.csv) | CSV | `finding_tier` (`A+`–`X`), `composite_priority_score`, `mechanistic_ceiling`, `claim_summary` | 
+| **Master Grading & Drift Report** | [results/grader/GRADING_MASTER_REPORT.md](results/grader/GRADING_MASTER_REPORT.md) | Markdown | Suite-by-suite grading breakdown + `DRIFT-01` through `DRIFT-86` audit ledger | 
+| **Knowledge Graph (SQLite / GraphML)** | [connections/databases/build/enter_kg.sqlite](connections/databases/build/enter_kg.sqlite) · [connections/databases/build/enter_kg.graphml](connections/databases/build/enter_kg.graphml) | SQLite / GraphML | `2,283` nodes, `4,698` edges, `2,588` atomic claims, `393` discovered cross-suite connections | 
+| **Pre-Built LLM Context Packs** | [connections/llm_exports/ALL_SCIENTIFIC_BRIDGES.md](connections/llm_exports/ALL_SCIENTIFIC_BRIDGES.md) · [connections/llm_exports/ALL_HIGH_PRIORITY_HYPOTHESES.md](connections/llm_exports/ALL_HIGH_PRIORITY_HYPOTHESES.md) · [connections/llm_exports/ALL_UNRESOLVED_CONTRADICTIONS.md](connections/llm_exports/ALL_UNRESOLVED_CONTRADICTIONS.md) · [connections/llm_exports/ALL_MISSING_EVIDENCE.md](connections/llm_exports/ALL_MISSING_EVIDENCE.md) · [connections/llm_exports/ALL_NEGATIVE_FINDINGS.md](connections/llm_exports/ALL_NEGATIVE_FINDINGS.md) | Markdown | Ready-to-inject context packs plus per-gene (`connections/llm_exports/genes/`) & per-pathway (`connections/llm_exports/pathways/`) briefs | 
+| **Agent Operating Rules** | [connections/AGENTS.md](connections/AGENTS.md) · [docs/ENTER_KIS_1.0.md](docs/ENTER_KIS_1.0.md) | Markdown | `KIS-01`–`KIS-30` anti-hallucination, claim-ID citation, and `bot_MISS` rules | 
+| **Version & Dependency Lockfile** | [integration/enter_ec.lock.json](integration/enter_ec.lock.json) | JSON | Exact repo/suite versions, `enter-genomics` pins, study totals | 
 
 ### 1.2 Repository Layout
 
 ```
 enter-conjectures/
-├── README.md                          # This LLM-first specification & master index (v91.0.0)
+├── README.md                          # This LLM-first specification & master index (v92.0.0)
 ├── pyproject.toml                     # Package metadata, entry points (enter-grade, enter-connect)
 ├── integration/enter_ec.lock.json     # Cross-repo version & suite lockfile
 ├── src/
 │   ├── enter_conjectures/             # Hardened Python pipelines per suite (zero bare asserts)
-│   ├── enter_conjectures_grader/      # Integrated automated grader (v2.75.0, DRIFT-01..DRIFT-85)
+│   ├── enter_conjectures_grader/      # Integrated automated grader (v2.76.0, DRIFT-01..DRIFT-86)
 │   └── enter_connections/             # Integrated KG & cross-suite synthesis engine (v1.0.0)
 ├── results/
 │   ├── <SUITE>/                       # Strict RFC-8259 per-study JSONs + dual-schema SHA-256 manifests
-│   └── grader/                        # Live graded tables (1,728 studies, 1,469 new) & master report
+│   └── grader/                        # Live graded tables (1,737 studies, 1,478 new) & master report
 ├── connections/
-│   ├── databases/build/               # enter_kg.sqlite & enter_kg.graphml (2,272 nodes, 4,653 edges)
+│   ├── databases/build/               # enter_kg.sqlite & enter_kg.graphml (2,283 nodes, 4,698 edges)
 │   ├── knowledge/                     # 20 scientific bridges, memory ledger, KIS-30 validation report
 │   ├── llm_exports/                   # Single-file JSON bundle + gene/pathway/bridge/contradiction packs
 │   ├── reports/                       # MASTER_SYNTHESIS, NOVEL_INSIGHTS, CONTRADICTION_REPORT, EVIDENCE_GAPS
@@ -96,7 +96,7 @@ enter-conjectures/
 ├── notebooks/                         # Scrubbed reproducible Jupyter notebooks (zero hardcoded paths)
 ├── figures/                           # 300-DPI publication figures across suites
 ├── docs/                              # Per-suite master summaries & forensic AUDIT_*_v*.md reports
-└── tests/                             # 903 dual-mode tests (zero bare asserts; pass under python3 & python3 -O)
+└── tests/                             # 913 dual-mode tests (zero bare asserts; pass under python3 & python3 -O)
 
 ```
 
@@ -104,7 +104,7 @@ enter-conjectures/
 
 1. **`PUBLIC_DATA_ONLY = True`**: Every study uses 100% open-access public repositories (GEO, GTEx v8/v10, HPA, TCGA PanCancer Atlas, eQTL Catalogue R8, GWAS Catalog, DepMap/CCLE, Open Targets, ChEMBL, ClinicalTrials.gov v2, openFDA FAERS, AnAge, PDB, UniProt, ENA). Zero controlled-access or synthetic biological observations.
 
-2. **`MISSING_AS_ZERO = False` (`bot_MISS`)**: Unprofiled, unavailable, or underpowered data slots are encoded as explicit typed `bot_MISS[...]` tokens and **never** coerced to `0.0`. Across the corpus, `548` studies record `1,029` typed `bot_MISS` tokens with **`0` zero-imputation violations**.
+2. **`MISSING_AS_ZERO = False` (`bot_MISS`)**: Unprofiled, unavailable, or underpowered data slots are encoded as explicit typed `bot_MISS[...]` tokens and **never** coerced to `0.0`. Across the corpus, `552` studies record `1,036` typed `bot_MISS` tokens with **`0` zero-imputation violations**.
 
 3. **Strict Causal Ceilings**: Every finding carries an explicit mechanistic ceiling (`L1_EXPLORATORY` < `L2_OBSERVATIONAL_ASSOCIATION` < `L3_GENETIC_CAUSAL` < `L4_INTERVENTIONAL_CAUSAL`) and is penalized for confounding, LD proxy divergence, or composition artifacts.
 
@@ -120,22 +120,22 @@ enter-conjectures/
    
    ```
 
-## 2. Matrix of Studies vs. Gradings (`enter-conjectures-grader v2.75.0`)
+## 2. Matrix of Studies vs. Gradings (`enter-conjectures-grader v2.76.0`)
 
 Every study is scored independently on **Methodological Rigor** (`S1_GOLD`–`S5_STAGED_ONLY`) and **Scientific Finding Tier** (`A+` high-impact replicated positive, `A` strong positive, `B` moderate/partial, `C` preliminary/narrow, `D` explicit falsification/refutation, `M` typed missingness/underpowered boundary, `U` unresolved/ambiguous, `X` confounded/invalidated).
 
-### 2.1 Corpus Cross-Tabulation: Rigor Tier × Finding Tier (`N = 1,728` Studies)
+### 2.1 Corpus Cross-Tabulation: Rigor Tier × Finding Tier (`N = 1,737` Studies)
 
 | Rigor Tier \\ Finding Tier | A+ | A | B | C | D | M | U | X | Total | 
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | 
-| `S1_GOLD` | 806 | 184 | 335 | 67 | 126 | 22 | 18 | 20 | **1578** | 
+| `S1_GOLD` | 814 | 184 | 335 | 67 | 127 | 22 | 18 | 20 | **1587** | 
 | `S2_HIGH` | 15 | 18 | 33 | 38 | 7 | 17 | 3 | 0 | **131** | 
 | `S3_STANDARD` | 0 | 0 | 0 | 2 | 1 | 1 | 1 | 0 | **5** | 
 | `S4_EXPLORATORY` | 0 | 0 | 0 | 0 | 0 | 3 | 1 | 0 | **4** | 
 | `S5_STAGED_ONLY` | 0 | 0 | 0 | 0 | 0 | 10 | 0 | 0 | **10** | 
-| **Total (All 82 Suites)** | **821** | **202** | **368** | **107** | **134** | **53** | **23** | **20** | **1728** | 
+| **Total (All 83 Suites)** | **829** | **202** | **368** | **107** | **135** | **53** | **23** | **20** | **1737** | 
 
-### 2.2 Complete 82-Suite × Grading Matrix (`1,728` Studies: `259` Core `v1`–`v10` + `1,469` New `v11`–`v91`)
+### 2.2 Complete 83-Suite × Grading Matrix (`1,737` Studies: `259` Core `v1`–`v10` + `1,478` New `v11`–`v92`)
 
 | \# | Suite | Wave | Studies | S1 | S2 | S3–S5 | A+ | A | B | C | D | M | U | X | Mean Rigor | Mean Priority | Top Study (P) | 
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | 
@@ -220,12 +220,13 @@ Every study is scored independently on **Methodological Rigor** (`S1_GOLD`–`S5
 | 79 | `CONN05` | `NEW_V11_TO_V16` | 8 | 8 | 0 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 98.2 | 87.8 | `CONN05vA` (90.3) | 
 | 80 | `REV002B` | `NEW_V11_TO_V16` | 27 | 26 | 0 | 1 | 16 | 0 | 5 | 0 | 5 | 1 | 0 | 0 | 96.3 | 83.1 | `REV002BvF` (90.3) | 
 | 81 | `CONN06` | `NEW_V11_TO_V16` | 9 | 9 | 0 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 100.0 | 87.5 | `CONN06vD` (90.3) | 
-| 82 | `REV001C` | `NEW_V11_TO_V16` | 53 | 51 | 0 | 2 | 49 | 0 | 0 | 0 | 2 | 2 | 0 | 0 | 97.7 | 86.2 | `REV001CvQ` (90.3) | 
-| — | **ALL 82 SUITES** | `CORE+NEW` | **1728** | **1578** | **131** | **19** | **821** | **202** | **368** | **107** | **134** | **53** | **23** | **20** | **94.7** | **79.6** | `083FvS` / `083FvQ` (94.4) | 
+| 82 | `REV001C` | `NEW_V11_TO_V16` | 53 | 51 | 0 | 2 | 49 | 0 | 0 | 0 | 2 | 2 | 0 | 0 | 97.7 | 86.2 | `REV001CvQ` (90.3) |
+| 83 | `CONN01B` | `NEW_V11_TO_V16` | 9 | 9 | 0 | 0 | 8 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 96.9 | 87.0 | `CONN01BvE` (90.0) |
+| — | **ALL 83 SUITES** | `CORE+NEW` | **1737** | **1587** | **131** | **19** | **829** | **202** | **368** | **107** | **135** | **53** | **23** | **20** | **94.7** | **79.7** | `083FvS` / `083FvQ` (94.4) | 
 
 ## 3. Most Promising Findings (Top `S1_GOLD` + `A+` Live Adjudications)
 
-The table below highlights the highest-priority, rigorously adjudicated findings across the corpus (all `S1_GOLD` rigor, `A+` finding tier, live public cohorts, verified in [results/grader/finding_grades_all_1728_studies.csv](https://www.google.com/search?q=results%2Fgrader%2Ffinding_grades_all_1728_studies.csv)).
+The table below highlights the highest-priority, rigorously adjudicated findings across the corpus (all `S1_GOLD` rigor, `A+` finding tier, live public cohorts, verified in [results/grader/finding_grades_all_1737_studies.csv](results/grader/finding_grades_all_1737_studies.csv)).
 
 ### 3.1 Top-Priority Positive Discoveries & Mechanistic Bridges
 
@@ -243,11 +244,12 @@ The table below highlights the highest-priority, rigorously adjudicated findings
 | **7q22.3 Vascular Effector & NVU CD40** | `CONN05vA` (`CONN05`) · `CONN03vC` (`CONN03`) | **90.3** / **90.3** | Resolves `7q22.3` vascular effector architecture (`CONN05`, `8/8 A+`) and cross-organ `CD40` splicing / neurovascular unit (NVU) endothelium-vs-myeloid deconvolution (`CONN03`). | 
 | **Immunometabolic Psychiatry Biotypes** | `REV002BvI` / `REV002BvF` (`REV002B`) · `REV002AvC` (`REV002A`) | **90.3** / **90.0** | Single-nucleus, spatial neurobiology, and immunometabolic biotype stratification across major affective disorders (`REV002A`, `REV002B`), separating neuroimmune inflammation from metabolic fatigue. | 
 | **Post-Mitotic `BRCA1`–`BARD1` Resilience** | `CONN06vD` / `CONN06vE` (`CONN06`) | **90.3** | Despite strong mitotic enrichment (`2.48x` `BRCA1`, `5.73x` `BARD1`), post-mitotic DNA-repair resilience persists after proliferation PC adjustment while bounding `107BvX` `HDAC1`/`ABAT` refutations. | 
-| **Sex-Dependent Psychiatric Bioenergetics** | `111CvM` (`111C`) · `111DvS` (`111D`) | **90.0** / **90.0** | Live BA9 eQTL colocalization (`111C-R2`) and XCI/estrogen receptor bioenergetic divergence (`111D-R2`) establishing sex-stratified synaptic and ER $\text{Ca}^{2+}$ vulnerability (`BRIDGE-005`). | 
+| **Sex-Dependent Psychiatric Bioenergetics** | `111CvM` (`111C`) · `111DvS` (`111D`) | **90.0** / **90.0** | Live BA9 eQTL colocalization (`111C-R2`) and XCI/estrogen receptor bioenergetic divergence (`111D-R2`) establishing sex-stratified synaptic and ER $\text{Ca}^{2+}$ vulnerability (`BRIDGE-005`). |
+| **Tri-Axis Polyamine–OXPHOS–`ORAI1`** | `CONN01BvE` / `CONN01BvC` (`CONN01B`) | **90.0** / **87.8** | Resolves `TENS-0019` via dual-haplotype `ORAI1` cis-eQTL colocalization (`Whole_Blood` $\leftrightarrow$ `Artery_Aorta` $\text{PP.H4}=0.9233$, `Muscle_Skeletal` $\text{PP.H4}=0.8739$), confirms composition-independent `CCDC71L`–`ORAI1` (`CONN-00328`), proves universal MitoCarta 3.0 OXPHOS Complexes I–V translational collapse under `EIF5A`/`DOHH` KO ($z=-9.047, p=0.001$), and prioritizes `ORAI1` (`Zegocractin`) over contraindicated `DHPS`/`DOHH` inhibitors. | 
 
 ### 3.2 High-Value Falsifications, Refutations & Epistemic Boundaries (`D` / `M` / `X`)
 
-Equally important to the programme's scientific reliability are explicit negative results (`134 D`, `53 M`, `20 X` studies) that prevent downstream overclaiming:
+Equally important to the programme's scientific reliability are explicit negative results (`135 D`, `53 M`, `20 X` studies) that prevent downstream overclaiming:
 
 | Boundary / Trap | Anchor Study | Verdict | Mechanism Proven | 
 | ----- | ----- | ----- | ----- | 
@@ -256,53 +258,60 @@ Equally important to the programme's scientific reliability are explicit negativ
 | **Scalar-Leverage 3'DGE Inflation** | `REV001CvA` (`REV001C`) | `FALSIFIED` (`D`) | Replacing scalar leverage with exact multivariate $(X^T W_g X)^{-1}$ in `limma-voom` collapses 3'DGE NNK DEGs from `1,812 -> 9` (SFL `36 -> 8`) and drops `DDIT4` LOBO to `0/6`. | 
 | **Proteomics & `n=1` Spatial Firewalls** | `REV001CvAB` · `REV001CvAI`–`AJ` | `INVALIDATED_PROVENANCE` / `EXPLORATORY` | Audits `PXD021142` as `RELATED_STUDY` (`bot_MISS`, zero imputation) and quarantines `GSE332601` (`n=1`/arm) to `WITHIN_SECTION_DESCRIPTIVE_ONLY`. | 
 | **Pan-Psychiatric Splicing Boundary** | `CONN03vD` (`CONN03`) | `REFUTED` (`D`) | Falsifies naive pan-psychiatric generalization of `CD40` cross-organ splicing outside specific myeloid/NVU contexts. | 
-| **Between- vs. Within-Tissue Paradox** | `083GvJ` (`083G`) | `CONTEXT_DEPENDENT` | GTEx v8 ($n=17,382$) OXPHOS–GSH coupling is null between tissues ($r=0.184, p=0.183$) but strongly coupled within tissues, warning against Simpson's paradox in bulk pan-tissue scans. | 
+| **Between- vs. Within-Tissue Paradox** | `083GvJ` (`083G`) | `CONTEXT_DEPENDENT` | GTEx v8 ($n=17,382$) OXPHOS–GSH coupling is null between tissues ($r=0.184, p=0.183$) but strongly coupled within tissues, warning against Simpson's paradox in bulk pan-tissue scans. |
+| **`TENS-0018` (`ODC1`) Confounding Null** | `CONN01BvD` (`CONN01B`) | `REFUTED` (`D`) | Proliferation PC1 + macrophage CR2 adjustment collapses apparent `ODC1` directionality splits to a uniform null across `GSE43292`, `GSE113957`, and `GSE68719` (Cochran $Q=0.10, I^2=0.0\%, p_{\text{het}}=0.953$; TOST-equivalent in aging and PD cortex). | 
 
 ## 4. Most Remarkable `enter-connections v1.0.0` Results
 
-The integrated `enter-connections v1.0.0` engine continuously ingests all `1,728` studies (`82` suites) into a unified, provenance-sealed Knowledge Graph under `ENTER-KIS 1.0` (`30/30` governance rules PASS, `10/10` benchmarks PASS).
+The integrated `enter-connections v1.0.0` engine continuously ingests all `1,737` studies (`83` suites) into a unified, provenance-sealed Knowledge Graph under `ENTER-KIS 1.0` (`30/30` governance rules PASS, `10/10` benchmarks PASS).
 
 ### 4.1 Live Knowledge Graph Telemetry
 
 | Metric | Live Value | Source Artifact | 
 | ----- | ----- | ----- | 
-| **Indexed Corpus** | `1,728` studies · `82` suites · `2,552` atomic claims · `462` entities | [connections/reports/MASTER_SYNTHESIS.md](https://www.google.com/search?q=connections%2Freports%2FMASTER_SYNTHESIS.md) | 
-| **Knowledge Graph Topology** | `2,272` nodes · `4,653` edges · `773` dataset-overlap pairs | [connections/knowledge/graph_summary.json](https://www.google.com/search?q=connections%2Fknowledge%2Fgraph_summary.json) | 
-| **Cross-Suite Connections** | `394` total across `16` fired algorithms (`52 K1_ESTABLISHED`, `278 K2_REPLICATED`, `32 K3_CONVERGENT`, `10 KD_REFUTED`, `21 KM_MISSING`, `1 KX_CONFOUNDED`) | [connections/knowledge/connections_summary.json](https://www.google.com/search?q=connections%2Fknowledge%2Fconnections_summary.json) | 
-| **Preserved Contradictions** | `153` tracked (`118` confounder attenuation, `22` context dependence, `5` insufficient power, `3` direct contradictions, `3` metadata conflicts, `2` failed replications) | [connections/reports/CONTRADICTION_REPORT.md](https://www.google.com/search?q=connections%2Freports%2FCONTRADICTION_REPORT.md) | 
-| **Falsifiable Hypotheses** | `53` active (`38 PRIORITIZED`, `15 PROPOSED`; `10 K1_CANONICAL_CONVERGENT`, `10 K1_ESTABLISHED`, `18 KX_CONFLICTING`, `15 K4_SPECULATIVE_EXPLORATORY`) | [connections/research/EXECUTIVE_RESEARCH_AGENDA.md](https://www.google.com/search?q=connections%2Fresearch%2FEXECUTIVE_RESEARCH_AGENDA.md) | 
-| **Typed Missingness (`bot_MISS`)** | `548` studies · `1,029` tokens · **`0` zero-imputations** | [connections/reports/EVIDENCE_GAPS.md](https://www.google.com/search?q=connections%2Freports%2FEVIDENCE_GAPS.md) | 
+| **Indexed Corpus** | `1,737` studies · `83` suites · `2,588` atomic claims · `463` entities | [connections/reports/MASTER_SYNTHESIS.md](connections/reports/MASTER_SYNTHESIS.md) | 
+| **Knowledge Graph Topology** | `2,283` nodes · `4,698` edges · `773` dataset-overlap pairs | [connections/knowledge/graph_summary.json](connections/knowledge/graph_summary.json) | 
+| **Cross-Suite Connections** | `393` total across `16` fired algorithms (`54 K1_ESTABLISHED`, `275 K2_REPLICATED`, `32 K3_CONVERGENT`, `10 KD_REFUTED`, `21 KM_MISSING`, `1 KX_CONFOUNDED`) | [connections/knowledge/connections_summary.json](connections/knowledge/connections_summary.json) | 
+| **Preserved Contradictions** | `155` tracked (`120` confounder attenuation, `21` context dependence, `5` insufficient power, `5` direct contradictions, `3` metadata conflicts, `1` failed replication) | [connections/reports/CONTRADICTION_REPORT.md](connections/reports/CONTRADICTION_REPORT.md) | 
+| **Falsifiable Hypotheses** | `51` active (`36 PRIORITIZED`, `15 PROPOSED`; `10 K1_CANONICAL_CONVERGENT`, `10 K1_ESTABLISHED`, `16 KX_CONFLICTING`, `15 K4_SPECULATIVE_EXPLORATORY`) | [connections/research/EXECUTIVE_RESEARCH_AGENDA.md](connections/research/EXECUTIVE_RESEARCH_AGENDA.md) | 
+| **Typed Missingness (`bot_MISS`)** | `552` studies · `1,036` tokens · **`0` zero-imputations** | [connections/reports/EVIDENCE_GAPS.md](connections/reports/EVIDENCE_GAPS.md) | 
 
 ### 4.2 Top Canonical Convergent Scientific Bridges (`BRIDGE-001`–`BRIDGE-010`)
 
 | Bridge ID | Cross-Suite Mechanistic Axis | Tier | Priority | Ceiling | Matched Studies | Brief | 
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- | 
-| `BRIDGE-001` | Splicing & Isoform Architecture (`SRL`, `MAPT`, `BIN1`, `OAS1`) | `K1_CANONICAL_CONVERGENT` | `98.0` | `L3_GENETIC_CAUSAL` | 30 | [BRIDGE-001.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-001.md) | 
-| `BRIDGE-002` | Bioenergetic & Mitochondrial Translation Resilience (Brain, Heart, Aging) | `K1_CANONICAL_CONVERGENT` | `98.0` | `L2_OBSERVATIONAL` | 30 | [BRIDGE-002.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-002.md) | 
-| `BRIDGE-003` | Innate Immunity, `OAS`–`RNase L`–`RTCB` RNA Repair & Neuro-Systemic Inflammation | `K1_CANONICAL_CONVERGENT` | `98.0` | `L3_GENETIC_CAUSAL` | 25 | [BRIDGE-003.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-003.md) | 
-| `BRIDGE-004` | Glutamatergic Excitotoxicity, ER $\text{Ca}^{2+}$ Homeostasis & Synaptic Resilience | `K1_CANONICAL_CONVERGENT` | `98.0` | `L2_OBSERVATIONAL` | 30 | [BRIDGE-004.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-004.md) | 
-| `BRIDGE-005` | Sex-Dependent Bioenergetics, XCI & Estrogen Signaling | `K1_CANONICAL_CONVERGENT` | `98.0` | `L2_OBSERVATIONAL` | 30 | [BRIDGE-005.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-005.md) | 
-| `BRIDGE-007` | Host Immunogenomics, Viral Restriction & Cancer–HIV Compensation | `K1_CANONICAL_CONVERGENT` | `98.0` | `L2_OBSERVATIONAL` | 30 | [BRIDGE-007.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-007.md) | 
-| `BRIDGE-008` | Cell-Type Composition Confounding as a Programme-Wide Epistemic Trap | `K1_CANONICAL_CONVERGENT` | `98.0` | `L1_EXPLORATORY` | 30 | [BRIDGE-008.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-008.md) | 
-| `BRIDGE-009` | LD Proxy & Horizontal Pleiotropy Boundaries in MR/Coloc Triangulation | `K1_CANONICAL_CONVERGENT` | `98.0` | `L3_GENETIC_CAUSAL` | 30 | [BRIDGE-009.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-009.md) | 
-| `BRIDGE-010` | Pharmacovigilance (FAERS) & ClinicalTrials.gov Translational Triangulation | `K1_CANONICAL_CONVERGENT` | `98.0` | `L2_OBSERVATIONAL` | 30 | [BRIDGE-010.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-010.md) | 
-| `BRIDGE-006` | ER Protein Quality Control (`FOXRED2`/`TXNDC16`) & 6-BrTrp Metabolic Stress | `K1_CANONICAL_CONVERGENT` | `78.0` | `L3_GENETIC_CAUSAL` | 7 | [BRIDGE-006.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-006.md) | 
+| `BRIDGE-001` | Splicing & Isoform Architecture (`SRL`, `MAPT`, `BIN1`, `OAS1`) | `K1_CANONICAL_CONVERGENT` | `98.0` | `L3_GENETIC_CAUSAL` | 30 | [BRIDGE-001.md](connections/knowledge/scientific_bridges/BRIDGE-001.md) | 
+| `BRIDGE-002` | Bioenergetic & Mitochondrial Translation Resilience (Brain, Heart, Aging) | `K1_CANONICAL_CONVERGENT` | `98.0` | `L2_OBSERVATIONAL` | 30 | [BRIDGE-002.md](connections/knowledge/scientific_bridges/BRIDGE-002.md) | 
+| `BRIDGE-003` | Innate Immunity, `OAS`–`RNase L`–`RTCB` RNA Repair & Neuro-Systemic Inflammation | `K1_CANONICAL_CONVERGENT` | `98.0` | `L3_GENETIC_CAUSAL` | 25 | [BRIDGE-003.md](connections/knowledge/scientific_bridges/BRIDGE-003.md) | 
+| `BRIDGE-004` | Glutamatergic Excitotoxicity, ER $\text{Ca}^{2+}$ Homeostasis & Synaptic Resilience | `K1_CANONICAL_CONVERGENT` | `98.0` | `L2_OBSERVATIONAL` | 30 | [BRIDGE-004.md](connections/knowledge/scientific_bridges/BRIDGE-004.md) | 
+| `BRIDGE-005` | Sex-Dependent Bioenergetics, XCI & Estrogen Signaling | `K1_CANONICAL_CONVERGENT` | `98.0` | `L2_OBSERVATIONAL` | 30 | [BRIDGE-005.md](connections/knowledge/scientific_bridges/BRIDGE-005.md) | 
+| `BRIDGE-007` | Host Immunogenomics, Viral Restriction & Cancer–HIV Compensation | `K1_CANONICAL_CONVERGENT` | `98.0` | `L2_OBSERVATIONAL` | 30 | [BRIDGE-007.md](connections/knowledge/scientific_bridges/BRIDGE-007.md) | 
+| `BRIDGE-008` | Cell-Type Composition Confounding as a Programme-Wide Epistemic Trap | `K1_CANONICAL_CONVERGENT` | `98.0` | `L1_EXPLORATORY` | 30 | [BRIDGE-008.md](connections/knowledge/scientific_bridges/BRIDGE-008.md) | 
+| `BRIDGE-009` | LD Proxy & Horizontal Pleiotropy Boundaries in MR/Coloc Triangulation | `K1_CANONICAL_CONVERGENT` | `98.0` | `L3_GENETIC_CAUSAL` | 30 | [BRIDGE-009.md](connections/knowledge/scientific_bridges/BRIDGE-009.md) | 
+| `BRIDGE-010` | Pharmacovigilance (FAERS) & ClinicalTrials.gov Translational Triangulation | `K1_CANONICAL_CONVERGENT` | `98.0` | `L2_OBSERVATIONAL` | 30 | [BRIDGE-010.md](connections/knowledge/scientific_bridges/BRIDGE-010.md) | 
+| `BRIDGE-006` | ER Protein Quality Control (`FOXRED2`/`TXNDC16`) & 6-BrTrp Metabolic Stress | `K1_CANONICAL_CONVERGENT` | `78.0` | `L3_GENETIC_CAUSAL` | 7 | [BRIDGE-006.md](connections/knowledge/scientific_bridges/BRIDGE-006.md) | 
 
 ### 4.3 Most Remarkable Novel Data-Driven Bridges & Link Predictions (`BRIDGE-011`–`BRIDGE-020`)
 
-Automatically discovered by the 16 active graph-mining algorithms (`LINK-01`, `LINK-19`, `LINK-20`, `LINK-25`, etc.) in [connections/reports/NOVEL_INSIGHTS.md](https://www.google.com/search?q=connections%2Freports%2FNOVEL_INSIGHTS.md):
+Automatically discovered by the 16 active graph-mining algorithms (`LINK-01`, `LINK-19`, `LINK-20`, `LINK-25`, etc.) in [connections/reports/NOVEL_INSIGHTS.md](connections/reports/NOVEL_INSIGHTS.md):
 
-| Bridge ID | Algorithm | Discovered Cross-Suite Connection | Priority | Suites / Studies | Brief | 
-| ----- | ----- | ----- | ----- | ----- | ----- | 
-| `BRIDGE-017` | `LINK-19` (Link Prediction) | **Predicted Unexplored Bridge: `CCDC71L`** $\leftrightarrow$ **`ORAI1`** (Adamic-Adar = `4.60`; hypothesis-only) | **82.3** | 7 suites / 9 studies | [BRIDGE-017.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-017.md) | 
-| `BRIDGE-018` | `LINK-19` (Link Prediction) | **Predicted Unexplored Bridge: `DOHH`** $\leftrightarrow$ **`ODC1`** (Adamic-Adar = `4.60`; polyamine-hypusination axis) | **82.3** | 5 suites / 6 studies | [BRIDGE-018.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-018.md) | 
-| `BRIDGE-012` | `LINK-20` (Atlas Triangulation) | **`NAMPT`** Atlas v9 target triangulated across metabolic, ALS, and psychiatric cohorts | **79.55** | 5 suites / 5 studies | [BRIDGE-012.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-012.md) | 
-| `BRIDGE-013` | `LINK-25` (Causal-Obs Triangulation) | **`NAMPT`** joint genetic-causal and observational evidence convergence | **78.95** | 5 suites / 5 studies | [BRIDGE-013.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-013.md) | 
-| `BRIDGE-016` | `LINK-01` (Shared Gene) | **`BRCA1`** converges across cancer, aging, longevity, and post-mitotic resilience suites | **78.25** | 9 suites / 13 studies | [BRIDGE-016.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-016.md) | 
-| `BRIDGE-015` | `LINK-01` (Shared Gene) | **`SARM1`** axon-degeneration axis converging across ALS, PD, and NAD+ suites | **78.25** | 7 suites / 8 studies | [BRIDGE-015.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-015.md) | 
-| `BRIDGE-014` | `LINK-01` (Shared Gene) | **`SIRT5`** mitochondrial desuccinylation convergence across 6 suites | **78.25** | 6 suites / 8 studies | [BRIDGE-014.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-014.md) | 
-| `BRIDGE-020` | `LINK-01` (Shared Gene) | **`C9orf72`** cross-suite ALS/FTLD convergence (also flagged in `HYP-EC-0027`, `P=84.0`, `DIRECT_CONTRADICTION`) | **78.25** | 6 suites / 12 studies | [BRIDGE-020.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-020.md) | 
-| `BRIDGE-011` / `019` | `LINK-01` (Shared Gene) | **`NAMPT`** and **`STMN2`** cross-suite convergence (`5` suites each) | **78.25** | 5 suites / 5 studies | [BRIDGE-011.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-011.md) · [BRIDGE-019.md](https://www.google.com/search?q=connections%2Fknowledge%2Fscientific_bridges%2FBRIDGE-019.md) | 
+| Bridge ID | Algorithm | Discovered Cross-Suite Connection | Priority | Suites / Studies | Brief |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| `BRIDGE-012` / `018` | `LINK-20` (Atlas Triangulation) | **`NAMPT`** and **`DOHH`** Atlas v9 targets triangulated across metabolic, cardiac, ALS, and polyamine-hypusination suites | **79.55** | 5 suites / 5–7 studies | [BRIDGE-012.md](connections/knowledge/scientific_bridges/BRIDGE-012.md) · [BRIDGE-018.md](connections/knowledge/scientific_bridges/BRIDGE-018.md) |
+| `BRIDGE-013` / `016` / `019` | `LINK-25` (Causal-Obs Triangulation) | **`NAMPT`**, **`ORAI1`**, and **`DOHH`** joint genetic-causal and observational evidence convergence (promoted by `CONN01B`) | **78.95** | 4–5 suites / 5–12 studies | [BRIDGE-013.md](connections/knowledge/scientific_bridges/BRIDGE-013.md) · [BRIDGE-016.md](connections/knowledge/scientific_bridges/BRIDGE-016.md) · [BRIDGE-019.md](connections/knowledge/scientific_bridges/BRIDGE-019.md) |
+| `BRIDGE-011` / `017` / `020` | `LINK-01` (Shared Gene) | **`NAMPT`**, **`DOHH`**, and **`SIRT5`** cross-suite convergence (`5`–`6` suites each) | **78.25** | 5–6 suites / 5–8 studies | [BRIDGE-011.md](connections/knowledge/scientific_bridges/BRIDGE-011.md) · [BRIDGE-017.md](connections/knowledge/scientific_bridges/BRIDGE-017.md) · [BRIDGE-020.md](connections/knowledge/scientific_bridges/BRIDGE-020.md) |
+| `BRIDGE-015` | `LINK-20` (Atlas Triangulation) | **`ORAI1`** SOCE calcium-channel target triangulated across `12` studies (`CONN01`, `CONN01B`, vascular & muscle QTLs) | **76.55** | 4 suites / 12 studies | [BRIDGE-015.md](connections/knowledge/scientific_bridges/BRIDGE-015.md) |
+| `BRIDGE-014` | `LINK-01` (Shared Gene) | **`ORAI1`** cross-suite convergence linking `CCDC71L` vascular bridge (`CONN-00328`) and dual-haplotype eQTLs (`TENS-0019`) | **75.25** | 4 suites / 12 studies | [BRIDGE-014.md](connections/knowledge/scientific_bridges/BRIDGE-014.md) | 
+
+## Suite `CONN01B` (`CONN01B-R1`, v1.0.0 — Added in `v92.0.0`, `DRIFT-86`)
+
+**Tri-Axis Vascular–Cardiac–Polyamine Integration (`CONN-00328`, `CONN-00325`, `CONN-00330`), MitoCarta 3.0 OXPHOS Sub-Complex Translational Backfire Dissection, Tension Resolution (`TENS-0018` `ODC1` & `TENS-0019` `ORAI1`), and `CGR-v2` / `ChEMBL v34` / `ClinicalTrials.gov v2` / OpenFDA FAERS True-PS Safety Audit (`CONN01B-R1 v1.0.0` — 9 Live Studies: `CONN01Bv0` + `CONN01BvA`–`CONN01BvH`).**
+
+* **Grader `v2.76.0` Verdict:** `9/9 S1_GOLD` (mean rigor **`96.9`**); `8 A+`, `1 D` (`CONN01BvD` resolving `TENS-0018` `ODC1` as uniform proliferation/macrophage confounding null); mean composite priority **`87.0`** (`CONN01BvE` **`90.0`**).
+
+* **Key Empirical Findings:** (1) `CONN-00328` (`CCDC71L` $\leftrightarrow$ `ORAI1`) survives macrophage control in paired human carotid atheroma (`GSE43292`, $N=64$, $\rho_{\text{mac-adj}}=+0.491, p=3.83\times 10^{-5}$) and GTEx 54-tissue ($\rho_{\text{mac-adj}}=+0.405, p=2.38\times 10^{-3}$); (2) `CONN-00325` (`SRL` $\leftrightarrow$ `DOHH`) and `CONN-00330` (`SRL` $\leftrightarrow$ `CCDC71L`) exhibit Simpson's reversal inside failing human LV (`GSE57338`, $N=313$, comp-adj $\rho=-0.230$ vs GTEx $+0.521$); (3) `EIF5A` and `DOHH` KO ($N=7,924$ genes, `GSE132007`/`GSE132008`, $r=0.8164$) collapse all five MitoCarta 3.0 OXPHOS complexes (`OXPHOS_ALL` $z=-9.047, p=0.001$) and mito-ribosome ($z=-4.17$) while upregulating `TCA_Cycle` ($+0.392$); (4) `TENS-0018` (`ODC1`) collapses to a uniform null ($Q=0.10, I^2=0.0\%, p_{\text{het}}=0.953$) and `TENS-0019` (`ORAI1`) resolves via a dual-haplotype cis-eQTL bridge (`Whole_Blood` $\leftrightarrow$ `Artery_Aorta` $\text{PP.H4}=0.9233$ & `Muscle_Skeletal` $\text{PP.H4}=0.8739$; Aorta–Muscle disjoint); (5) **`ORAI1` (`Zegocractin` / `CM4620`)** is prioritized as the sole OXPHOS-sparing lead (max $\text{pChEMBL}=7.72$, 8 Phase 2 trials, Brain/Aorta TPM `0.32`), while `DHPS`/`DOHH` inhibitors (`GC7`, `Ciclopirox` 32 True-PS, `Deferiprone` 9 True-PS) are contraindicated.
+
+* **Artifacts (`47` SHA-256 sealed files):** [results/CONN01B/SHA256_MANIFEST_CONN01B.json](results/CONN01B/SHA256_MANIFEST_CONN01B.json) · [results/CONN01B/CONN01B_knowledge_graph.graphml](results/CONN01B/CONN01B_knowledge_graph.graphml) · [results/CONN01B/CONN01B_enter_connections_claims.jsonl](results/CONN01B/CONN01B_enter_connections_claims.jsonl) · [studies/CONN01B_run_suite.py](studies/CONN01B_run_suite.py) · [notebooks/Programme_CONN01B_9Studies.ipynb](notebooks/Programme_CONN01B_9Studies.ipynb) · [docs/Suite_CONN01B_Master_Summary.md](docs/Suite_CONN01B_Master_Summary.md) · [docs/AUDIT_CONN01B_v92.md](docs/AUDIT_CONN01B_v92.md) · [tests/test_suite_conn01b.py](tests/test_suite_conn01b.py)
 
 ## Suite `REV001C` (`REV001C-R1`, v1.0.0 — Added in `v91.0.0`, `DRIFT-85`)
 
@@ -314,39 +323,39 @@ Automatically discovered by the 16 active graph-mining algorithms (`LINK-01`, `L
 
 * **Unified Atlas (`3,840` slots):** `3,089/3,840` (`80.44%`) `OBSERVED`; explicit `bot_MISS`: `NOT_PROFILED=559`, `UNAVAILABLE_PUBLIC_FILE=96`, `NO_DIRECT_HUMAN_EXPOSURE_COHORT=96` (`0` zero-imputations).
 
-* **Artifacts (`110` SHA-256 sealed files):** [results/REV001C/SHA256_MANIFEST_REV001C.json](https://www.google.com/search?q=results%2FREV001C%2FSHA256_MANIFEST_REV001C.json) · [results/REV001C/results/grader/REV001CvAZ_100_hypothesis_ledger.csv](https://www.google.com/search?q=results%2FREV001C%2Fresults%2Fgrader%2FREV001CvAZ_100_hypothesis_ledger.csv) · [results/REV001C/results/atlas/REV001CvAZ_evidence_atlas_3840.csv](https://www.google.com/search?q=results%2FREV001C%2Fresults%2Fatlas%2FREV001CvAZ_evidence_atlas_3840.csv) · [results/REV001C/results/knowledge_graph/REV001CvAY_knowledge_graph.graphml](https://www.google.com/search?q=results%2FREV001C%2Fresults%2Fknowledge_graph%2FREV001CvAY_knowledge_graph.graphml) · [studies/REV001C_run_suite.py](https://www.google.com/search?q=studies%2FREV001C_run_suite.py) · [notebooks/REV001C_NOC_Molecular_Resilience_Atlas_ENTER_SIS44.ipynb](https://www.google.com/search?q=notebooks%2FREV001C_NOC_Molecular_Resilience_Atlas_ENTER_SIS44.ipynb) · [docs/Suite_REV001C_Master_Summary.md](https://www.google.com/search?q=docs%2FSuite_REV001C_Master_Summary.md) · [docs/AUDIT_REV001C_v91.md](https://www.google.com/search?q=docs%2FAUDIT_REV001C_v91.md) · [tests/test_suite_rev001c.py](https://www.google.com/search?q=tests%2Ftest_suite_rev001c.py)
+* **Artifacts (`110` SHA-256 sealed files):** [results/REV001C/SHA256_MANIFEST_REV001C.json](results/REV001C/SHA256_MANIFEST_REV001C.json) · [results/REV001C/results/grader/REV001CvAZ_100_hypothesis_ledger.csv](results/REV001C/results/grader/REV001CvAZ_100_hypothesis_ledger.csv) · [results/REV001C/results/atlas/REV001CvAZ_evidence_atlas_3840.csv](results/REV001C/results/atlas/REV001CvAZ_evidence_atlas_3840.csv) · [results/REV001C/results/knowledge_graph/REV001CvAY_knowledge_graph.graphml](results/REV001C/results/knowledge_graph/REV001CvAY_knowledge_graph.graphml) · [studies/REV001C_run_suite.py](studies/REV001C_run_suite.py) · [notebooks/REV001C_NOC_Molecular_Resilience_Atlas_ENTER_SIS44.ipynb](notebooks/REV001C_NOC_Molecular_Resilience_Atlas_ENTER_SIS44.ipynb) · [docs/Suite_REV001C_Master_Summary.md](docs/Suite_REV001C_Master_Summary.md) · [docs/AUDIT_REV001C_v91.md](docs/AUDIT_REV001C_v91.md) · [tests/test_suite_rev001c.py](tests/test_suite_rev001c.py)
 
 ## Suite `CONN06` (CONN06-R1, v1.0.0 — Added in `v90.0.0`, `DRIFT-84`)
 
 Programme-Wide Proliferation Confounding Meta-Audit (`CONN-00056`), `SENESCENCE-CCT_TRIC` Disentanglement, `QUIESCENCE` `TENS-0027`, `BRCA1-BARD1` Post-Mitotic Audit & `enter-connections` KIS-1.1 Benchmark.
 
-* **Grader `v2.75.0` Verdict (9 studies):** `9 S1_GOLD`; `9 U`; mean priority **`0.0`**.
+* **Grader `v2.76.0` Verdict (9 studies):** `9 S1_GOLD`; `9 A+`; mean priority **`87.5`** (`CONN06vD` `90.3`).
 
-* **Artifacts:** [results/CONN06/SHA256_MANIFEST_CONN06.json](https://www.google.com/search?q=results%2FCONN06%2FSHA256_MANIFEST_CONN06.json) · [studies/CONN06_run_suite.py](https://www.google.com/search?q=studies%2FCONN06_run_suite.py) · [docs/Suite_CONN06_Master_Summary.md](https://www.google.com/search?q=docs%2FSuite_CONN06_Master_Summary.md) · [docs/AUDIT_CONN06_v90.md](https://www.google.com/search?q=docs%2FAUDIT_CONN06_v90.md) · [tests/test_suite_conn06.py](https://www.google.com/search?q=tests%2Ftest_suite_conn06.py)
+* **Artifacts:** [results/CONN06/SHA256_MANIFEST_CONN06.json](results/CONN06/SHA256_MANIFEST_CONN06.json) · [studies/CONN06_run_suite.py](studies/CONN06_run_suite.py) · [docs/Suite_CONN06_Master_Summary.md](docs/Suite_CONN06_Master_Summary.md) · [docs/AUDIT_CONN06_v90.md](docs/AUDIT_CONN06_v90.md) · [tests/test_suite_conn06.py](tests/test_suite_conn06.py)
 
 ## Suite `REV002B` (REV002B-R1, v1.0.0 — Added in `v89.0.0`, `DRIFT-83`)
 
 Immunometabolic Biotype Genomics, Single-Nucleus Resilience, Spatial Neurobiology & Falsification Atlas (27 Live Studies across 9 Tracks).
 
-* **Grader `v2.75.0` Verdict (27 studies):** `26 S1_GOLD`, `1 S4_EXPLORATORY`; `27 U`; mean priority **`0.0`**.
+* **Grader `v2.76.0` Verdict (27 studies):** `26 S1_GOLD`, `1 S4_EXPLORATORY`; `16 A+`, `5 B`, `5 D`, `1 M`; mean priority **`83.1`** (`REV002BvF` `90.3`).
 
-* **Artifacts:** [results/REV002B/SHA256_MANIFEST_REV002B.json](https://www.google.com/search?q=results%2FREV002B%2FSHA256_MANIFEST_REV002B.json) · [studies/REV002B_run_suite.py](https://www.google.com/search?q=studies%2FREV002B_run_suite.py) · [docs/Suite_REV002B_Master_Summary.md](https://www.google.com/search?q=docs%2FSuite_REV002B_Master_Summary.md) · [docs/AUDIT_REV002B_v89.md](https://www.google.com/search?q=docs%2FAUDIT_REV002B_v89.md) · [tests/test_suite_rev002b.py](https://www.google.com/search?q=tests%2Ftest_suite_rev002b.py)
+* **Artifacts:** [results/REV002B/SHA256_MANIFEST_REV002B.json](results/REV002B/SHA256_MANIFEST_REV002B.json) · [studies/REV002B_run_suite.py](studies/REV002B_run_suite.py) · [docs/Suite_REV002B_Master_Summary.md](docs/Suite_REV002B_Master_Summary.md) · [docs/AUDIT_REV002B_v89.md](docs/AUDIT_REV002B_v89.md) · [tests/test_suite_rev002b.py](tests/test_suite_rev002b.py)
 
 ## Suite `CONN05` (CONN05-R1, v1.0.0 — Added in `v88.0.0`, `DRIFT-82`)
 
 Cross-Suite `enter-connections` Hypothesis & Contradiction Resolution Suite (8 Live Studies: `CONN05v0` + `CONN05vA`–`CONN05vG`).
 
-* **Grader `v2.75.0` Verdict (8 studies):** `8 S1_GOLD`; `8 U`; mean priority **`0.0`**.
+* **Grader `v2.76.0` Verdict (8 studies):** `8 S1_GOLD`; `8 A+`; mean priority **`87.8`** (`CONN05vA` `90.3`).
 
-* **Artifacts:** [results/CONN05/SHA256_MANIFEST_CONN05.json](https://www.google.com/search?q=results%2FCONN05%2FSHA256_MANIFEST_CONN05.json) · [studies/CONN05_run_suite.py](https://www.google.com/search?q=studies%2FCONN05_run_suite.py) · [docs/Suite_CONN05_Master_Summary.md](https://www.google.com/search?q=docs%2FSuite_CONN05_Master_Summary.md) · [docs/AUDIT_CONN05_v88.md](https://www.google.com/search?q=docs%2FAUDIT_CONN05_v88.md) · [tests/test_suite_conn05.py](https://www.google.com/search?q=tests%2Ftest_suite_conn05.py)
+* **Artifacts:** [results/CONN05/SHA256_MANIFEST_CONN05.json](results/CONN05/SHA256_MANIFEST_CONN05.json) · [studies/CONN05_run_suite.py](studies/CONN05_run_suite.py) · [docs/Suite_CONN05_Master_Summary.md](docs/Suite_CONN05_Master_Summary.md) · [docs/AUDIT_CONN05_v88.md](docs/AUDIT_CONN05_v88.md) · [tests/test_suite_conn05.py](tests/test_suite_conn05.py)
 
 ## Suite `CONN04` (CONN04-R1, v1.0.0 — Added in `v87.0.0`, `DRIFT-81`)
 
 Cross-Suite `enter-connections` ALS–PD `NMNAT2`–`SARM1`–`SIRT5`–`NAMPT`–`C9orf72`–`STMN2`/`UNC13A` Tension Resolution Suite (9 Live Studies: `CONN04v0` + `CONN04vA`–`CONN04vH`).
 
-* **Grader `v2.75.0` Verdict (9 studies):** `9 S1_GOLD`; `9 U`; mean priority **`0.0`**.
+* **Grader `v2.76.0` Verdict (9 studies):** `9 S1_GOLD`; `9 A+`; mean priority **`87.5`** (`CONN06vD` `90.3`).
 
-* **Artifacts:** [results/CONN04/SHA256_MANIFEST_CONN04.json](https://www.google.com/search?q=results%2FCONN04%2FSHA256_MANIFEST_CONN04.json) · [studies/CONN04_run_suite.py](https://www.google.com/search?q=studies%2FCONN04_run_suite.py) · [docs/Suite_CONN04_Master_Summary.md](https://www.google.com/search?q=docs%2FSuite_CONN04_Master_Summary.md) · [docs/AUDIT_CONN04_v87.md](https://www.google.com/search?q=docs%2FAUDIT_CONN04_v87.md) · [tests/test_suite_conn04.py](https://www.google.com/search?q=tests%2Ftest_suite_conn04.py)
+* **Artifacts:** [results/CONN04/SHA256_MANIFEST_CONN04.json](results/CONN04/SHA256_MANIFEST_CONN04.json) · [studies/CONN04_run_suite.py](studies/CONN04_run_suite.py) · [docs/Suite_CONN04_Master_Summary.md](docs/Suite_CONN04_Master_Summary.md) · [docs/AUDIT_CONN04_v87.md](docs/AUDIT_CONN04_v87.md) · [tests/test_suite_conn04.py](tests/test_suite_conn04.py)
 
 ## 6. Release History, Core Suite Anchors & Verified Figure Index
 
@@ -358,31 +367,32 @@ Cross-Suite `enter-connections` ALS–PD `NMNAT2`–`SARM1`–`SIRT5`–`NAMPT`�
 | **108Cv** (`108CvA`–`108CvT`) | 20 | Cardiac, neuropsychiatric & metabolic conjecture battery | 
 | **108Dv** (`108DvA`–`108DvT`) | 20 | Extended cross-tissue colocalization & perturbation battery | 
 
-### 6.2 Programme Release Milestones (`v4.0.0`–`v91.0.0`)
+### 6.2 Programme Release Milestones (`v4.0.0`–`v92.0.0`)
 
 | Release | Atlas Edition | Scale | Suite(s) Added | Audit & Key Artifacts | 
 | ----- | ----- | ----- | ----- | ----- | 
-| `v4.0.0` | Molecular Resilience Atlas 4.0 | 92 studies across 5 suites | `108Ev` | [results/108Ev/SHA256_MANIFEST_108Ev.json](https://www.google.com/search?q=results%2F108Ev%2FSHA256_MANIFEST_108Ev.json) | 
-| `v5.0.0` | Molecular Resilience Atlas 5.0 | 118 studies across 6 suites | `108Hv` | [results/108Hv/SHA256_MANIFEST_108Hv.json](https://www.google.com/search?q=results%2F108Hv%2FSHA256_MANIFEST_108Hv.json) | 
-| `v6.0.0` | Molecular Resilience Atlas 6.0 | 138 studies across 7 suites | `108G` | [docs/AUDIT_108G_v6.md](https://www.google.com/search?q=docs%2FAUDIT_108G_v6.md) | 
-| `v7.0.0` | Molecular Resilience Atlas 7.0 | 146 studies across 8 suites | `083D` | [docs/AUDIT_083D_v7.md](https://www.google.com/search?q=docs%2FAUDIT_083D_v7.md) | 
-| `v8.0.0` | Molecular Resilience Atlas 8.0 | 180 studies across 9 suites | `ENTERGENO` | [docs/AUDIT_entergeno_v8.md](https://www.google.com/search?q=docs%2FAUDIT_entergeno_v8.md) | 
-| `v9.0.0` | Molecular Resilience Atlas 9.0 | 239 studies across 10 suites | `CROSSWALK_ENTERGENO` | [docs/AUDIT_crosswalk_entergeno_v9.md](https://www.google.com/search?q=docs%2FAUDIT_crosswalk_entergeno_v9.md) | 
-| `v10.0.0` | Molecular Resilience Atlas 10.0 | 259 studies across 11 suites | `108I` | [docs/AUDIT_108I_v10.md](https://www.google.com/search?q=docs%2FAUDIT_108I_v10.md) | 
-| `v11.0.0` | Molecular Resilience Atlas 11.0 | 271 studies across 12 suites | `083E` | [docs/AUDIT_083E_v11.md](https://www.google.com/search?q=docs%2FAUDIT_083E_v11.md) | 
-| `v12.0.0` | Molecular Resilience Atlas 12.0 | 291 studies across 13 suites | `083F` | [docs/AUDIT_083F_v12.md](https://www.google.com/search?q=docs%2FAUDIT_083F_v12.md) | 
-| `v13.0.0` | Molecular Resilience Atlas 13.0 | 311 studies across 14 suites | `083G` | [docs/AUDIT_083G_v13.md](https://www.google.com/search?q=docs%2FAUDIT_083G_v13.md) · [docs/Programme_083G_Master_Results_Summary.md](https://www.google.com/search?q=docs%2FProgramme_083G_Master_Results_Summary.md) | 
-| `v14.0.0` | Molecular Resilience Atlas 14.0 | 335 studies across 15 suites | `083H` | [docs/AUDIT_083H_v14.md](https://www.google.com/search?q=docs%2FAUDIT_083H_v14.md) · [docs/Programme_083H_Master_Summary.md](https://www.google.com/search?q=docs%2FProgramme_083H_Master_Summary.md) | 
-| `v15.1.0` | Molecular Resilience Atlas 15.1 | 359 studies across 16 suites | `109A` | [docs/AUDIT_109A_v15.md](https://www.google.com/search?q=docs%2FAUDIT_109A_v15.md) · [docs/Programme_109A_Master_Summary.md](https://www.google.com/search?q=docs%2FProgramme_109A_Master_Summary.md) | 
-| `v17.0.0` | Molecular Resilience Atlas 17.0 | 395 studies across 18 suites | `109C` | [studies/109C_run_suite.py](https://www.google.com/search?q=studies%2F109C_run_suite.py) · [docs/AUDIT_109C_v17.md](https://www.google.com/search?q=docs%2FAUDIT_109C_v17.md) · [docs/Programme_109C_Master_Summary.md](https://www.google.com/search?q=docs%2FProgramme_109C_Master_Summary.md) | 
-| `v34.0.0`–`v54.0.0` | Atlas 18.0–25.0 | 407–1,069 studies | `103E` (`v34.0.0`), `082A` (`v35.0.0`), `074D` (`v36.0.0`), `104A` (`v37.0.0`), `084C` (`v38.0.0`), `087G` (`v39.0.0`), `094I` (`v40.0.0`), `107A` (`v41.0.0`), `104B` (`v42.0.0`), `011C` (`v43.0.0`), `091J` (`v44.0.0`), `104C` (`v45.0.0`), `091L` (`v46.0.0`), `091K` (`v47.0.0`), `104D` (`v48.0.0`), `102B` (`v49.0.0`), `102C` (`v50.0.0`), `107B` (`v51.0.0`), `102D` (`v52.0.0`), `084D` (`v53.0.0`), `102E` (`v54.0.0`) | [results/grader/GRADING_MASTER_REPORT.md](https://www.google.com/search?q=results%2Fgrader%2FGRADING_MASTER_REPORT.md) | 
-| `v84.0.0`–`v91.0.0` | Molecular Resilience Atlas 33.0 | 1,598–1,728 studies across 82 suites | `REV001B` (`v84.0.0`), `CONN03` (`v85.0.0`), `REV002A` (`v86.0.0`), `CONN04` (`v87.0.0`), `CONN05` (`v88.0.0`), `REV002B` (`v89.0.0`), `CONN06` (`v90.0.0`), `REV001C` (`v91.0.0`) | [docs/Suite_REV001C_Master_Summary.md](https://www.google.com/search?q=docs%2FSuite_REV001C_Master_Summary.md) · [docs/AUDIT_REV001C_v91.md](https://www.google.com/search?q=docs%2FAUDIT_REV001C_v91.md) | 
+| `v4.0.0` | Molecular Resilience Atlas 4.0 | 92 studies across 5 suites | `108Ev` | [results/108Ev/SHA256_MANIFEST_108Ev.json](results/108Ev/SHA256_MANIFEST_108Ev.json) | 
+| `v5.0.0` | Molecular Resilience Atlas 5.0 | 118 studies across 6 suites | `108Hv` | [results/108Hv/SHA256_MANIFEST_108Hv.json](results/108Hv/SHA256_MANIFEST_108Hv.json) | 
+| `v6.0.0` | Molecular Resilience Atlas 6.0 | 138 studies across 7 suites | `108G` | [docs/AUDIT_108G_v6.md](docs/AUDIT_108G_v6.md) | 
+| `v7.0.0` | Molecular Resilience Atlas 7.0 | 146 studies across 8 suites | `083D` | [docs/AUDIT_083D_v7.md](docs/AUDIT_083D_v7.md) | 
+| `v8.0.0` | Molecular Resilience Atlas 8.0 | 180 studies across 9 suites | `ENTERGENO` | [docs/AUDIT_entergeno_v8.md](docs/AUDIT_entergeno_v8.md) | 
+| `v9.0.0` | Molecular Resilience Atlas 9.0 | 239 studies across 10 suites | `CROSSWALK_ENTERGENO` | [docs/AUDIT_crosswalk_entergeno_v9.md](docs/AUDIT_crosswalk_entergeno_v9.md) | 
+| `v10.0.0` | Molecular Resilience Atlas 10.0 | 259 studies across 11 suites | `108I` | [docs/AUDIT_108I_v10.md](docs/AUDIT_108I_v10.md) | 
+| `v11.0.0` | Molecular Resilience Atlas 11.0 | 271 studies across 12 suites | `083E` | [docs/AUDIT_083E_v11.md](docs/AUDIT_083E_v11.md) | 
+| `v12.0.0` | Molecular Resilience Atlas 12.0 | 291 studies across 13 suites | `083F` | [docs/AUDIT_083F_v12.md](docs/AUDIT_083F_v12.md) | 
+| `v13.0.0` | Molecular Resilience Atlas 13.0 | 311 studies across 14 suites | `083G` | [docs/AUDIT_083G_v13.md](docs/AUDIT_083G_v13.md) · [docs/Programme_083G_Master_Results_Summary.md](docs/Programme_083G_Master_Results_Summary.md) | 
+| `v14.0.0` | Molecular Resilience Atlas 14.0 | 335 studies across 15 suites | `083H` | [docs/AUDIT_083H_v14.md](docs/AUDIT_083H_v14.md) · [docs/Programme_083H_Master_Summary.md](docs/Programme_083H_Master_Summary.md) | 
+| `v15.1.0` | Molecular Resilience Atlas 15.1 | 359 studies across 16 suites | `109A` | [docs/AUDIT_109A_v15.md](docs/AUDIT_109A_v15.md) · [docs/Programme_109A_Master_Summary.md](docs/Programme_109A_Master_Summary.md) | 
+| `v17.0.0` | Molecular Resilience Atlas 17.0 | 395 studies across 18 suites | `109C` | [studies/109C_run_suite.py](studies/109C_run_suite.py) · [docs/AUDIT_109C_v17.md](docs/AUDIT_109C_v17.md) · [docs/Programme_109C_Master_Summary.md](docs/Programme_109C_Master_Summary.md) | 
+| `v34.0.0`–`v54.0.0` | Atlas 18.0–25.0 | 407–1,069 studies | `103E` (`v34.0.0`), `082A` (`v35.0.0`), `074D` (`v36.0.0`), `104A` (`v37.0.0`), `084C` (`v38.0.0`), `087G` (`v39.0.0`), `094I` (`v40.0.0`), `107A` (`v41.0.0`), `104B` (`v42.0.0`), `011C` (`v43.0.0`), `091J` (`v44.0.0`), `104C` (`v45.0.0`), `091L` (`v46.0.0`), `091K` (`v47.0.0`), `104D` (`v48.0.0`), `102B` (`v49.0.0`), `102C` (`v50.0.0`), `107B` (`v51.0.0`), `102D` (`v52.0.0`), `084D` (`v53.0.0`), `102E` (`v54.0.0`) | [results/grader/GRADING_MASTER_REPORT.md](results/grader/GRADING_MASTER_REPORT.md) | 
+| `v84.0.0`–`v91.0.0` | Molecular Resilience Atlas 33.0 | 1,598–1,728 studies across 82 suites | `REV001B` (`v84.0.0`), `CONN03` (`v85.0.0`), `REV002A` (`v86.0.0`), `CONN04` (`v87.0.0`), `CONN05` (`v88.0.0`), `REV002B` (`v89.0.0`), `CONN06` (`v90.0.0`), `REV001C` (`v91.0.0`) | [docs/Suite_REV001C_Master_Summary.md](docs/Suite_REV001C_Master_Summary.md) · [docs/AUDIT_REV001C_v91.md](docs/AUDIT_REV001C_v91.md) |
+| `v92.0.0` | Molecular Resilience Atlas 34.0 | 1,737 studies across 83 suites | `CONN01B` (`v92.0.0`, `DRIFT-86`) | [docs/Suite_CONN01B_Master_Summary.md](docs/Suite_CONN01B_Master_Summary.md) · [docs/AUDIT_CONN01B_v92.md](docs/AUDIT_CONN01B_v92.md) | 
 
 ### 6.3 Grader & Connections Key Files
 
-* Grader source & CLI: `src/enter_conjectures_grader/` · [studies/run_grader.py](https://www.google.com/search?q=studies%2Frun_grader.py) · [docs/GRADER_v2.md](https://www.google.com/search?q=docs%2FGRADER_v2.md) · legacy snapshot alias `results/grader/study_grades_1541.json` (superseded by live [results/grader/study_grades_1728.csv](https://www.google.com/search?q=results%2Fgrader%2Fstudy_grades_1728.csv) and [results/grader/study_grades_1728.json](https://www.google.com/search?q=results%2Fgrader%2Fstudy_grades_1728.json))
+* Grader source & CLI: `src/enter_conjectures_grader/` · [studies/run_grader.py](studies/run_grader.py) · [docs/GRADER_v2.md](docs/GRADER_v2.md) · legacy snapshot alias `results/grader/study_grades_1541.json` (superseded by live [results/grader/study_grades_1737.csv](results/grader/study_grades_1737.csv) and [results/grader/study_grades_1737.json](results/grader/study_grades_1737.json))
 
-* Connections source & CLI: `src/enter_connections/` · [studies/run_connections.py](https://www.google.com/search?q=studies%2Frun_connections.py) · [connections/dashboard/index.html](https://www.google.com/search?q=connections%2Fdashboard%2Findex.html)
+* Connections source & CLI: `src/enter_connections/` · [studies/run_connections.py](studies/run_connections.py) · [connections/dashboard/index.html](connections/dashboard/index.html)
 
 ### 6.4 Verified Benchmark Figures Index
 
@@ -390,15 +400,15 @@ All `66` canonical benchmark figures checked by `tests/test_enter_conjectures.py
 
 | Suite | Figures | 
 | ----- | ----- | 
-| `083D` | [Fig1_083DvF_MitoCarta_SenMayo_Flux_And_Pareto.png](https://www.google.com/search?q=results%2F083D%2Ffigures%2FFig1_083DvF_MitoCarta_SenMayo_Flux_And_Pareto.png) · [Fig2_083DvG_Pharmacovigilance_DDI_And_CTgov_Safety.png](https://www.google.com/search?q=results%2F083D%2Ffigures%2FFig2_083DvG_Pharmacovigilance_DDI_And_CTgov_Safety.png) | 
-| `083E` | [Fig_083EvD_Confounding_Attenuation_Atlas.png](https://www.google.com/search?q=results%2F083E%2Ffigures%2FFig_083EvD_Confounding_Attenuation_Atlas.png) · [Fig_083EvF_Calibrated_HedgesG_TOST.png](https://www.google.com/search?q=results%2F083E%2Ffigures%2FFig_083EvF_Calibrated_HedgesG_TOST.png) · [Fig_083EvG_CrossBatch_SharedRef_Audit.png](https://www.google.com/search?q=results%2F083E%2Ffigures%2FFig_083EvG_CrossBatch_SharedRef_Audit.png) · [Fig_083EvI_Visium_AD_vs_Control_Laminar.png](https://www.google.com/search?q=results%2F083E%2Ffigures%2FFig_083EvI_Visium_AD_vs_Control_Laminar.png) | 
-| `083F` | [fig1_083FvE_nad_paradox_nr_nmn.png](https://www.google.com/search?q=results%2F083F%2Ffigures%2Ffig1_083FvE_nad_paradox_nr_nmn.png) · [fig2_083FvF_mitorna_oxphos_m0_m1_m2.png](https://www.google.com/search?q=results%2F083F%2Ffigures%2Ffig2_083FvF_mitorna_oxphos_m0_m1_m2.png) · [fig3_083FvI_gtex_49tissue_heatmap.png](https://www.google.com/search?q=results%2F083F%2Ffigures%2Ffig3_083FvI_gtex_49tissue_heatmap.png) · [fig4_083FvG_cct_tric_coordination.png](https://www.google.com/search?q=results%2F083F%2Ffigures%2Ffig4_083FvG_cct_tric_coordination.png) · [fig5_083FvK_nested_cv_transfer.png](https://www.google.com/search?q=results%2F083F%2Ffigures%2Ffig5_083FvK_nested_cv_transfer.png) · [fig6_083FvT_5vector_resilience_orthogonality.png](https://www.google.com/search?q=results%2F083F%2Ffigures%2Ffig6_083FvT_5vector_resilience_orthogonality.png) · [fig7_083FvS_quercetin_exact_randomization.png](https://www.google.com/search?q=results%2F083F%2Ffigures%2Ffig7_083FvS_quercetin_exact_randomization.png) | 
-| `083G` | [fig01_083GvA_repeated_disuse_trajectories.png](https://www.google.com/search?q=results%2F083G%2Ffigures%2Ffig01_083GvA_repeated_disuse_trajectories.png) · [fig02_083GvB_recovery_memory_taxonomy.png](https://www.google.com/search?q=results%2F083G%2Ffigures%2Ffig02_083GvB_recovery_memory_taxonomy.png) · [fig03_083GvC_chronological_vs_biological_aging.png](https://www.google.com/search?q=results%2F083G%2Ffigures%2Ffig03_083GvC_chronological_vs_biological_aging.png) · [fig04_083GvD_cross_population_sarcopenia.png](https://www.google.com/search?q=results%2F083G%2Ffigures%2Ffig04_083GvD_cross_population_sarcopenia.png) · [fig05_083GvI_nad_metabolic_state_interaction.png](https://www.google.com/search?q=results%2F083G%2Ffigures%2Ffig05_083GvI_nad_metabolic_state_interaction.png) · [fig06_083GvJ_mitochondrial_redox_coordination.png](https://www.google.com/search?q=results%2F083G%2Ffigures%2Ffig06_083GvJ_mitochondrial_redox_coordination.png) · [fig07_083GvK_brain_composition_decomposition.png](https://www.google.com/search?q=results%2F083G%2Ffigures%2Ffig07_083GvK_brain_composition_decomposition.png) · [fig08_083GvQ_evolutionary_conservation.png](https://www.google.com/search?q=results%2F083G%2Ffigures%2Ffig08_083GvQ_evolutionary_conservation.png) · [fig09_083GvR_human_intervention_specificity.png](https://www.google.com/search?q=results%2F083G%2Ffigures%2Ffig09_083GvR_human_intervention_specificity.png) · [fig10_083GvT_12vector_dynamic_resilience_atlas.png](https://www.google.com/search?q=results%2F083G%2Ffigures%2Ffig10_083GvT_12vector_dynamic_resilience_atlas.png) | 
-| `083H` | [Fig1_083HvA_HvC_Glial_Redox_Circadian.png](https://www.google.com/search?q=results%2F083H%2Ffigures%2FFig1_083HvA_HvC_Glial_Redox_Circadian.png) · [Fig2_083HvD_HvF_Translational_Buffering_Stoichiometry.png](https://www.google.com/search?q=results%2F083H%2Ffigures%2FFig2_083HvD_HvF_Translational_Buffering_Stoichiometry.png) · [Fig3_083HvI_HvJ_Subtelomeric_Senescence_Specificity.png](https://www.google.com/search?q=results%2F083H%2Ffigures%2FFig3_083HvI_HvJ_Subtelomeric_Senescence_Specificity.png) · [Fig4_083HvM_Evolutionary_Aging_Longevity_Opposition.png](https://www.google.com/search?q=results%2F083H%2Ffigures%2FFig4_083HvM_Evolutionary_Aging_Longevity_Opposition.png) · [Fig5_083HvQ_HvR_Locked_MRS_Validation_and_RNA_Protein.png](https://www.google.com/search?q=results%2F083H%2Ffigures%2FFig5_083HvQ_HvR_Locked_MRS_Validation_and_RNA_Protein.png) · [Fig6_083HvV_HvW_Coordination_Breakdown_and_Latent_States.png](https://www.google.com/search?q=results%2F083H%2Ffigures%2FFig6_083HvV_HvW_Coordination_Breakdown_and_Latent_States.png) | 
-| `108Ev` | [Fig1_Nuclear_Envelope_Bulk_Cellular_Spatial.png](https://www.google.com/search?q=results%2F108Ev%2Ffigures%2FFig1_Nuclear_Envelope_Bulk_Cellular_Spatial.png) · [Fig2_Ageing_Disuse_Exercise_Triangulation.png](https://www.google.com/search?q=results%2F108Ev%2Ffigures%2FFig2_Ageing_Disuse_Exercise_Triangulation.png) · [Fig3_Calcium_Methylation_Epigenetic_Memory.png](https://www.google.com/search?q=results%2F108Ev%2Ffigures%2FFig3_Calcium_Methylation_Epigenetic_Memory.png) · [Fig4_Senescence_Heterogeneity_3D_Chromatin.png](https://www.google.com/search?q=results%2F108Ev%2Ffigures%2FFig4_Senescence_Heterogeneity_3D_Chromatin.png) · [Fig5_Longitudinal_Composition_Proteostasis.png](https://www.google.com/search?q=results%2F108Ev%2Ffigures%2FFig5_Longitudinal_Composition_Proteostasis.png) · [Fig6_Resilience_Prediction_Atlas_v4.png](https://www.google.com/search?q=results%2F108Ev%2Ffigures%2FFig6_Resilience_Prediction_Atlas_v4.png) | 
-| `108F` | [Fig01_108FvB_G_Proteomics_Validation.png](https://www.google.com/search?q=results%2F108F%2Ffigures%2FFig01_108FvB_G_Proteomics_Validation.png) · [Fig02_108FvE_F_Metformin_RCT_Falsification.png](https://www.google.com/search?q=results%2F108F%2Ffigures%2FFig02_108FvE_F_Metformin_RCT_Falsification.png) · [Fig03_108FvM_R_RiboSeq_and_PhysicalFunctionCV.png](https://www.google.com/search?q=results%2F108F%2Ffigures%2FFig03_108FvM_R_RiboSeq_and_PhysicalFunctionCV.png) | 
-| `108G` | [Fig1_108G_Proteomics_and_MACA_A08_Resolution.png](https://www.google.com/search?q=results%2F108G%2Ffigures%2FFig1_108G_Proteomics_and_MACA_A08_Resolution.png) · [Fig2_108G_Causal_Genetics_MR_and_Coloc.png](https://www.google.com/search?q=results%2F108G%2Ffigures%2FFig2_108G_Causal_Genetics_MR_and_Coloc.png) · [Fig3_108G_Interventions_NMN_Metformin_RT_CR.png](https://www.google.com/search?q=results%2F108G%2Ffigures%2FFig3_108G_Interventions_NMN_Metformin_RT_CR.png) · [Fig4_108G_Clocks_and_Vertebrate_Conservation.png](https://www.google.com/search?q=results%2F108G%2Ffigures%2FFig4_108G_Clocks_and_Vertebrate_Conservation.png) | 
-| `108Hv` | [Fig1_108Hv_Muscle_Proteome_RNA_Concordance.png](https://www.google.com/search?q=results%2F108Hv%2Ffigures%2FFig1_108Hv_Muscle_Proteome_RNA_Concordance.png) · [Fig2_108Hv_Sarcopenia_5Cohort_And_MasterAthletes.png](https://www.google.com/search?q=results%2F108Hv%2Ffigures%2FFig2_108Hv_Sarcopenia_5Cohort_And_MasterAthletes.png) · [Fig3_108Hv_Senescence_TPEOLD_HiC_And_RiboSeq.png](https://www.google.com/search?q=results%2F108Hv%2Ffigures%2FFig3_108Hv_Senescence_TPEOLD_HiC_And_RiboSeq.png) · [Fig4_108Hv_Clocks_Longitudinal_And_MetforminTOST.png](https://www.google.com/search?q=results%2F108Hv%2Ffigures%2FFig4_108Hv_Clocks_Longitudinal_And_MetforminTOST.png) · [Fig5_108Hv_SingleCell_CrossSpecies_And_OpenTargets.png](https://www.google.com/search?q=results%2F108Hv%2Ffigures%2FFig5_108Hv_SingleCell_CrossSpecies_And_OpenTargets.png) · [Fig6_108Hv_Programme_EC2026_118Study_Atlas.png](https://www.google.com/search?q=results%2F108Hv%2Ffigures%2FFig6_108Hv_Programme_EC2026_118Study_Atlas.png) | 
-| `109A` | [fig01_109AvA_mc38_provenance_census.png](https://www.google.com/search?q=results%2F109A%2Ffigures%2Ffig01_109AvA_mc38_provenance_census.png) · [fig02_109AvBC_mc38_tme_effects.png](https://www.google.com/search?q=results%2F109A%2Ffigures%2Ffig02_109AvBC_mc38_tme_effects.png) · [fig03_109AvDE_amphibian_brca1_bard1.png](https://www.google.com/search?q=results%2F109A%2Ffigures%2Ffig03_109AvDE_amphibian_brca1_bard1.png) · [fig04_109AvF_brca1_dependencies.png](https://www.google.com/search?q=results%2F109A%2Ffigures%2Ffig04_109AvF_brca1_dependencies.png) · [fig05_109AvG_hrd_genomic_memory.png](https://www.google.com/search?q=results%2F109A%2Ffigures%2Ffig05_109AvG_hrd_genomic_memory.png) · [fig06_109AvH_pole_vs_mmr.png](https://www.google.com/search?q=results%2F109A%2Ffigures%2Ffig06_109AvH_pole_vs_mmr.png) · [fig07_109AvN_b2m_discordance.png](https://www.google.com/search?q=results%2F109A%2Ffigures%2Ffig07_109AvN_b2m_discordance.png) · [fig08_109AvO_cross_disease_meta.png](https://www.google.com/search?q=results%2F109A%2Ffigures%2Ffig08_109AvO_cross_disease_meta.png) · [fig09_109AvT_linc01278_sex_cancer.png](https://www.google.com/search?q=results%2F109A%2Ffigures%2Ffig09_109AvT_linc01278_sex_cancer.png) · [fig10_109AvX_programme_evidence_atlas.png](https://www.google.com/search?q=results%2F109A%2Ffigures%2Ffig10_109AvX_programme_evidence_atlas.png) | 
-| `crosswalk_entergeno` | [Fig_CW01_Crosswalk_59Study_Algorithm_Matrix.png](https://www.google.com/search?q=results%2Fcrosswalk_entergeno%2Ffigures%2FFig_CW01_Crosswalk_59Study_Algorithm_Matrix.png) · [Fig_CW02_083DvH_CFA_Cholesky_and_LINCS_Backfire.png](https://www.google.com/search?q=results%2Fcrosswalk_entergeno%2Ffigures%2FFig_CW02_083DvH_CFA_Cholesky_and_LINCS_Backfire.png) · [Fig_CW03_ClockTransport_TOST_and_CrossModal.png](https://www.google.com/search?q=results%2Fcrosswalk_entergeno%2Ffigures%2FFig_CW03_ClockTransport_TOST_and_CrossModal.png) · [Fig_CW04_Atlas_v9_EightAxis_and_Suite_Growth.png](https://www.google.com/search?q=results%2Fcrosswalk_entergeno%2Ffigures%2FFig_CW04_Atlas_v9_EightAxis_and_Suite_Growth.png) | 
-| `entergeno` | [Fig_EG01_108B_Resilience_Audit_Matrix.png](https://www.google.com/search?q=results%2Fentergeno%2Ffigures%2FFig_EG01_108B_Resilience_Audit_Matrix.png) · [Fig_EG02_SignPath_ComplexGeometry_Quadrant.png](https://www.google.com/search?q=results%2Fentergeno%2Ffigures%2FFig_EG02_SignPath_ComplexGeometry_Quadrant.png) · [Fig_EG03_CrossSuite_Pillar1_Upgrades.png](https://www.google.com/search?q=results%2Fentergeno%2Ffigures%2FFig_EG03_CrossSuite_Pillar1_Upgrades.png) · [Fig_EG04_ReuseBudget_and_Atlas_v8.png](https://www.google.com/search?q=results%2Fentergeno%2Ffigures%2FFig_EG04_ReuseBudget_and_Atlas_v8.png) | 
+| `083D` | [Fig1_083DvF_MitoCarta_SenMayo_Flux_And_Pareto.png](results/083D/figures/Fig1_083DvF_MitoCarta_SenMayo_Flux_And_Pareto.png) · [Fig2_083DvG_Pharmacovigilance_DDI_And_CTgov_Safety.png](results/083D/figures/Fig2_083DvG_Pharmacovigilance_DDI_And_CTgov_Safety.png) | 
+| `083E` | [Fig_083EvD_Confounding_Attenuation_Atlas.png](results/083E/figures/Fig_083EvD_Confounding_Attenuation_Atlas.png) · [Fig_083EvF_Calibrated_HedgesG_TOST.png](results/083E/figures/Fig_083EvF_Calibrated_HedgesG_TOST.png) · [Fig_083EvG_CrossBatch_SharedRef_Audit.png](results/083E/figures/Fig_083EvG_CrossBatch_SharedRef_Audit.png) · [Fig_083EvI_Visium_AD_vs_Control_Laminar.png](results/083E/figures/Fig_083EvI_Visium_AD_vs_Control_Laminar.png) | 
+| `083F` | [fig1_083FvE_nad_paradox_nr_nmn.png](results/083F/figures/fig1_083FvE_nad_paradox_nr_nmn.png) · [fig2_083FvF_mitorna_oxphos_m0_m1_m2.png](results/083F/figures/fig2_083FvF_mitorna_oxphos_m0_m1_m2.png) · [fig3_083FvI_gtex_49tissue_heatmap.png](results/083F/figures/fig3_083FvI_gtex_49tissue_heatmap.png) · [fig4_083FvG_cct_tric_coordination.png](results/083F/figures/fig4_083FvG_cct_tric_coordination.png) · [fig5_083FvK_nested_cv_transfer.png](results/083F/figures/fig5_083FvK_nested_cv_transfer.png) · [fig6_083FvT_5vector_resilience_orthogonality.png](results/083F/figures/fig6_083FvT_5vector_resilience_orthogonality.png) · [fig7_083FvS_quercetin_exact_randomization.png](results/083F/figures/fig7_083FvS_quercetin_exact_randomization.png) | 
+| `083G` | [fig01_083GvA_repeated_disuse_trajectories.png](results/083G/figures/fig01_083GvA_repeated_disuse_trajectories.png) · [fig02_083GvB_recovery_memory_taxonomy.png](results/083G/figures/fig02_083GvB_recovery_memory_taxonomy.png) · [fig03_083GvC_chronological_vs_biological_aging.png](results/083G/figures/fig03_083GvC_chronological_vs_biological_aging.png) · [fig04_083GvD_cross_population_sarcopenia.png](results/083G/figures/fig04_083GvD_cross_population_sarcopenia.png) · [fig05_083GvI_nad_metabolic_state_interaction.png](results/083G/figures/fig05_083GvI_nad_metabolic_state_interaction.png) · [fig06_083GvJ_mitochondrial_redox_coordination.png](results/083G/figures/fig06_083GvJ_mitochondrial_redox_coordination.png) · [fig07_083GvK_brain_composition_decomposition.png](results/083G/figures/fig07_083GvK_brain_composition_decomposition.png) · [fig08_083GvQ_evolutionary_conservation.png](results/083G/figures/fig08_083GvQ_evolutionary_conservation.png) · [fig09_083GvR_human_intervention_specificity.png](results/083G/figures/fig09_083GvR_human_intervention_specificity.png) · [fig10_083GvT_12vector_dynamic_resilience_atlas.png](results/083G/figures/fig10_083GvT_12vector_dynamic_resilience_atlas.png) | 
+| `083H` | [Fig1_083HvA_HvC_Glial_Redox_Circadian.png](results/083H/figures/Fig1_083HvA_HvC_Glial_Redox_Circadian.png) · [Fig2_083HvD_HvF_Translational_Buffering_Stoichiometry.png](results/083H/figures/Fig2_083HvD_HvF_Translational_Buffering_Stoichiometry.png) · [Fig3_083HvI_HvJ_Subtelomeric_Senescence_Specificity.png](results/083H/figures/Fig3_083HvI_HvJ_Subtelomeric_Senescence_Specificity.png) · [Fig4_083HvM_Evolutionary_Aging_Longevity_Opposition.png](results/083H/figures/Fig4_083HvM_Evolutionary_Aging_Longevity_Opposition.png) · [Fig5_083HvQ_HvR_Locked_MRS_Validation_and_RNA_Protein.png](results/083H/figures/Fig5_083HvQ_HvR_Locked_MRS_Validation_and_RNA_Protein.png) · [Fig6_083HvV_HvW_Coordination_Breakdown_and_Latent_States.png](results/083H/figures/Fig6_083HvV_HvW_Coordination_Breakdown_and_Latent_States.png) | 
+| `108Ev` | [Fig1_Nuclear_Envelope_Bulk_Cellular_Spatial.png](results/108Ev/figures/Fig1_Nuclear_Envelope_Bulk_Cellular_Spatial.png) · [Fig2_Ageing_Disuse_Exercise_Triangulation.png](results/108Ev/figures/Fig2_Ageing_Disuse_Exercise_Triangulation.png) · [Fig3_Calcium_Methylation_Epigenetic_Memory.png](results/108Ev/figures/Fig3_Calcium_Methylation_Epigenetic_Memory.png) · [Fig4_Senescence_Heterogeneity_3D_Chromatin.png](results/108Ev/figures/Fig4_Senescence_Heterogeneity_3D_Chromatin.png) · [Fig5_Longitudinal_Composition_Proteostasis.png](results/108Ev/figures/Fig5_Longitudinal_Composition_Proteostasis.png) · [Fig6_Resilience_Prediction_Atlas_v4.png](results/108Ev/figures/Fig6_Resilience_Prediction_Atlas_v4.png) | 
+| `108F` | [Fig01_108FvB_G_Proteomics_Validation.png](results/108F/figures/Fig01_108FvB_G_Proteomics_Validation.png) · [Fig02_108FvE_F_Metformin_RCT_Falsification.png](results/108F/figures/Fig02_108FvE_F_Metformin_RCT_Falsification.png) · [Fig03_108FvM_R_RiboSeq_and_PhysicalFunctionCV.png](results/108F/figures/Fig03_108FvM_R_RiboSeq_and_PhysicalFunctionCV.png) | 
+| `108G` | [Fig1_108G_Proteomics_and_MACA_A08_Resolution.png](results/108G/figures/Fig1_108G_Proteomics_and_MACA_A08_Resolution.png) · [Fig2_108G_Causal_Genetics_MR_and_Coloc.png](results/108G/figures/Fig2_108G_Causal_Genetics_MR_and_Coloc.png) · [Fig3_108G_Interventions_NMN_Metformin_RT_CR.png](results/108G/figures/Fig3_108G_Interventions_NMN_Metformin_RT_CR.png) · [Fig4_108G_Clocks_and_Vertebrate_Conservation.png](results/108G/figures/Fig4_108G_Clocks_and_Vertebrate_Conservation.png) | 
+| `108Hv` | [Fig1_108Hv_Muscle_Proteome_RNA_Concordance.png](results/108Hv/figures/Fig1_108Hv_Muscle_Proteome_RNA_Concordance.png) · [Fig2_108Hv_Sarcopenia_5Cohort_And_MasterAthletes.png](results/108Hv/figures/Fig2_108Hv_Sarcopenia_5Cohort_And_MasterAthletes.png) · [Fig3_108Hv_Senescence_TPEOLD_HiC_And_RiboSeq.png](results/108Hv/figures/Fig3_108Hv_Senescence_TPEOLD_HiC_And_RiboSeq.png) · [Fig4_108Hv_Clocks_Longitudinal_And_MetforminTOST.png](results/108Hv/figures/Fig4_108Hv_Clocks_Longitudinal_And_MetforminTOST.png) · [Fig5_108Hv_SingleCell_CrossSpecies_And_OpenTargets.png](results/108Hv/figures/Fig5_108Hv_SingleCell_CrossSpecies_And_OpenTargets.png) · [Fig6_108Hv_Programme_EC2026_118Study_Atlas.png](results/108Hv/figures/Fig6_108Hv_Programme_EC2026_118Study_Atlas.png) | 
+| `109A` | [fig01_109AvA_mc38_provenance_census.png](results/109A/figures/fig01_109AvA_mc38_provenance_census.png) · [fig02_109AvBC_mc38_tme_effects.png](results/109A/figures/fig02_109AvBC_mc38_tme_effects.png) · [fig03_109AvDE_amphibian_brca1_bard1.png](results/109A/figures/fig03_109AvDE_amphibian_brca1_bard1.png) · [fig04_109AvF_brca1_dependencies.png](results/109A/figures/fig04_109AvF_brca1_dependencies.png) · [fig05_109AvG_hrd_genomic_memory.png](results/109A/figures/fig05_109AvG_hrd_genomic_memory.png) · [fig06_109AvH_pole_vs_mmr.png](results/109A/figures/fig06_109AvH_pole_vs_mmr.png) · [fig07_109AvN_b2m_discordance.png](results/109A/figures/fig07_109AvN_b2m_discordance.png) · [fig08_109AvO_cross_disease_meta.png](results/109A/figures/fig08_109AvO_cross_disease_meta.png) · [fig09_109AvT_linc01278_sex_cancer.png](results/109A/figures/fig09_109AvT_linc01278_sex_cancer.png) · [fig10_109AvX_programme_evidence_atlas.png](results/109A/figures/fig10_109AvX_programme_evidence_atlas.png) | 
+| `crosswalk_entergeno` | [Fig_CW01_Crosswalk_59Study_Algorithm_Matrix.png](results/crosswalk_entergeno/figures/Fig_CW01_Crosswalk_59Study_Algorithm_Matrix.png) · [Fig_CW02_083DvH_CFA_Cholesky_and_LINCS_Backfire.png](results/crosswalk_entergeno/figures/Fig_CW02_083DvH_CFA_Cholesky_and_LINCS_Backfire.png) · [Fig_CW03_ClockTransport_TOST_and_CrossModal.png](results/crosswalk_entergeno/figures/Fig_CW03_ClockTransport_TOST_and_CrossModal.png) · [Fig_CW04_Atlas_v9_EightAxis_and_Suite_Growth.png](results/crosswalk_entergeno/figures/Fig_CW04_Atlas_v9_EightAxis_and_Suite_Growth.png) | 
+| `entergeno` | [Fig_EG01_108B_Resilience_Audit_Matrix.png](results/entergeno/figures/Fig_EG01_108B_Resilience_Audit_Matrix.png) · [Fig_EG02_SignPath_ComplexGeometry_Quadrant.png](results/entergeno/figures/Fig_EG02_SignPath_ComplexGeometry_Quadrant.png) · [Fig_EG03_CrossSuite_Pillar1_Upgrades.png](results/entergeno/figures/Fig_EG03_CrossSuite_Pillar1_Upgrades.png) · [Fig_EG04_ReuseBudget_and_Atlas_v8.png](results/entergeno/figures/Fig_EG04_ReuseBudget_and_Atlas_v8.png) | 

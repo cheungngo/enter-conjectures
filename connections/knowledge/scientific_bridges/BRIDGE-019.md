@@ -1,18 +1,20 @@
-# BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene STMN2 converges across 5 suites (5 studies)
+# BRIDGE-019: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for DOHH
 
-- **Source Connection:** `CONN-00036` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.8` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00378` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.58` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:STMN2 across 5 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:DOHH across 5 suites.
 
 ## Supporting Studies
-- `110DvC` (110D)
-- `110EvAA` (110E)
-- `110FvJ` (110F)
-- `110HvK` (110H)
-- `CONN04vB` (CONN04)
+- `083FvD` (083F)
+- `108HvN` (108Hv)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN01BvB` (CONN01B)
+- `CONN01BvC` (CONN01B)
+- `CONN01BvF` (CONN01B)
+- `CONN01vA` (CONN01)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

@@ -1,22 +1,20 @@
-# BRIDGE-017: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: CCDC71L <-> ORAI1 (Adamic-Adar=4.60)
+# BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene DOHH converges across 5 suites (7 studies)
 
-- **Source Connection:** `CONN-00328` (`LINK-19`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.94` | **Priority Score:** `82.3`
-- **Flags:** `HYPOTHESIS_ONLY_LINK_PREDICTION`
+- **Source Connection:** `CONN-00011` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.58` | **Priority Score:** `78.25`
+- **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:CCDC71L, GENE:ORAI1 across 7 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:DOHH across 5 suites.
 
 ## Supporting Studies
-- `083DvA` (083D)
-- `083EvA` (083E)
-- `083FvO` (083F)
+- `083FvD` (083F)
+- `108HvN` (108Hv)
 - `ATLAS_V9` (UNKNOWN)
+- `CONN01BvB` (CONN01B)
+- `CONN01BvC` (CONN01B)
+- `CONN01BvF` (CONN01B)
 - `CONN01vA` (CONN01)
-- `CONN02vD` (CONN02)
-- `CONN05vC` (CONN05)
-- `CONN05vD` (CONN05)
-- `CONN05vE` (CONN05)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

@@ -114,6 +114,7 @@ def run_grading_pipeline(repo_path: Path, out_dir: Path) -> Dict[str, Any]:
     "REV002B",
     "CONN06",
     "REV001C",
+    "CONN01B",
     ]
     by_suite_f: Dict[str, List[Any]] = {s: [] for s in suite_order}
     for f in finding_grades:

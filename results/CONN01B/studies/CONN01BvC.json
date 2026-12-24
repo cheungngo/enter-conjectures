@@ -1,0 +1,92 @@
+{
+  "study_id": "CONN01BvC",
+  "title": "Dissecting the MITOCARTA_OXPHOS Translational Backfire Threshold (EIF5A vs DOHH KO Sub-Complexes)",
+  "status": "SUPPORTED",
+  "n_expressed_genes": 7924,
+  "eif5a_vs_dohh_pearson_r": 0.8164,
+  "eif5a_vs_dohh_spearman_rho": 0.8086,
+  "subcomplex_results": [
+    {
+      "subcomplex": "OXPHOS_ALL",
+      "n_genes": 115,
+      "mean_dte_eif5a": -0.4987,
+      "mean_dte_dohh": -0.6187,
+      "mean_dte_combined": -0.5587,
+      "z_score_vs_null": -9.047,
+      "p_perm_one_sided": 0.001,
+      "backfire_flag": true
+    },
+    {
+      "subcomplex": "Complex_I",
+      "n_genes": 92,
+      "mean_dte_eif5a": -0.478,
+      "mean_dte_dohh": -0.6053,
+      "mean_dte_combined": -0.5417,
+      "z_score_vs_null": -7.964,
+      "p_perm_one_sided": 0.001,
+      "backfire_flag": true
+    },
+    {
+      "subcomplex": "Complex_II",
+      "n_genes": 21,
+      "mean_dte_eif5a": -0.3692,
+      "mean_dte_dohh": -0.4507,
+      "mean_dte_combined": -0.4099,
+      "z_score_vs_null": -2.879,
+      "p_perm_one_sided": 0.003,
+      "backfire_flag": true
+    },
+    {
+      "subcomplex": "Complex_III",
+      "n_genes": 14,
+      "mean_dte_eif5a": -0.344,
+      "mean_dte_dohh": -0.4491,
+      "mean_dte_combined": -0.3966,
+      "z_score_vs_null": -2.177,
+      "p_perm_one_sided": 0.019,
+      "backfire_flag": true
+    },
+    {
+      "subcomplex": "Complex_IV",
+      "n_genes": 28,
+      "mean_dte_eif5a": -0.575,
+      "mean_dte_dohh": -0.6604,
+      "mean_dte_combined": -0.6177,
+      "z_score_vs_null": -5.013,
+      "p_perm_one_sided": 0.001,
+      "backfire_flag": true
+    },
+    {
+      "subcomplex": "Complex_V",
+      "n_genes": 19,
+      "mean_dte_eif5a": -0.5867,
+      "mean_dte_dohh": -0.6652,
+      "mean_dte_combined": -0.626,
+      "z_score_vs_null": -4.105,
+      "p_perm_one_sided": 0.001,
+      "backfire_flag": true
+    },
+    {
+      "subcomplex": "Mito_Ribosome",
+      "n_genes": 83,
+      "mean_dte_eif5a": -0.2607,
+      "mean_dte_dohh": -0.3487,
+      "mean_dte_combined": -0.3047,
+      "z_score_vs_null": -4.175,
+      "p_perm_one_sided": 0.001,
+      "backfire_flag": true
+    },
+    {
+      "subcomplex": "TCA_Cycle",
+      "n_genes": 14,
+      "mean_dte_eif5a": 0.2688,
+      "mean_dte_dohh": 0.3919,
+      "mean_dte_combined": 0.3304,
+      "z_score_vs_null": 2.131,
+      "p_perm_one_sided": 0.979,
+      "backfire_flag": false
+    }
+  ],
+  "n_subcomplexes_backfire_flagged": 7,
+  "bot_MISS_count": 0
+}

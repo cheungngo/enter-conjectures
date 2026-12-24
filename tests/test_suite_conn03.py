@@ -34,10 +34,10 @@ def test_01_suite_conn03_registered_and_versions() -> None:
     from enter_conjectures import suite_conn03
     from enter_conjectures_grader import __version__ as grader_version
 
-    _check(enter_conjectures.__version__ == "91.0.0", f"Expected repo v91.0.0, got {enter_conjectures.__version__}")
-    _check(grader_version == "2.75.0", f"Expected grader v2.70.0, got {grader_version}")
+    _check(enter_conjectures.__version__ == "92.0.0", f"Expected repo v91.0.0, got {enter_conjectures.__version__}")
+    _check(grader_version == "2.76.0", f"Expected grader v2.70.0, got {grader_version}")
     _check("CONN03" in enter_conjectures.__suites__, "CONN03 missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 82, f"Expected 76 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 83, f"Expected 76 suites, got {len(enter_conjectures.__suites__)}")
     _check(suite_conn03.SUITE_ID == "CONN03", "Unexpected SUITE_ID")
     _check(suite_conn03.STUDY_IDS == STUDY_IDS, "Unexpected STUDY_IDS tuple")
 
@@ -145,11 +145,11 @@ def test_09_notebook_docs_and_cli_verifier() -> None:
 def test_10_grader_v269_and_drift80_present() -> None:
     import pandas as pd
 
-    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_1728.csv")
+    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_1737.csv")
     c3 = df_s[df_s["suite"] == "CONN03"]
     _check(len(c3) == 9, f"Expected 9 CONN03 rows in grader output, got {len(c3)}")
     drift = json.loads((REPO_ROOT / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))
     items = drift["issues"] if isinstance(drift, dict) else drift
     ids = {d["issue_id"] for d in items}
     _check("DRIFT-80" in ids, "DRIFT-80 missing from legacy_drift_audit.json")
-    _check(len(items) == 85, f"Expected 80 drift records, got {len(items)}")
+    _check(len(items) == 86, f"Expected 80 drift records, got {len(items)}")

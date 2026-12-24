@@ -97,11 +97,11 @@ def test_111cd_r2_07_docs_present() -> None:
 
 
 def test_111cd_r2_08_grader_v267_lift_and_drift77() -> None:
-    gp = REPO_ROOT / "results" / "grader" / "study_grades_1728.json"
+    gp = REPO_ROOT / "results" / "grader" / "study_grades_1737.json"
     g = json.loads(gp.read_text(encoding="utf-8"))
-    _check(g.get("grader_version") == "2.75.0", f"Expected grader 2.67.0, got {g.get('grader_version')}")
-    _check(len(g.get("studies", [])) == 1728, f"Expected 1728 studies, got {len(g.get('studies', []))}")
-    fg = json.loads((REPO_ROOT / "results" / "grader" / "finding_grades_all_1728_studies.json").read_text(encoding="utf-8"))
+    _check(g.get("grader_version") == "2.76.0", f"Expected grader 2.67.0, got {g.get('grader_version')}")
+    _check(len(g.get("studies", [])) == 1737, f"Expected 1737 studies, got {len(g.get('studies', []))}")
+    fg = json.loads((REPO_ROOT / "results" / "grader" / "finding_grades_all_1737_studies.json").read_text(encoding="utf-8"))
     c_ap = sum(1 for f in fg["findings"] if f["suite"] == "111C" and f["finding_tier"] == "A+")
     d_ap = sum(1 for f in fg["findings"] if f["suite"] == "111D" and f["finding_tier"] == "A+")
     _check(c_ap == 9 and d_ap == 14, f"Expected 111C=9 A+ & 111D=14 A+, got {c_ap} / {d_ap}")
@@ -117,4 +117,4 @@ def test_111cd_r2_09_r1_baselines_preserved() -> None:
 
 def test_111cd_r2_10_enter_connections_sync() -> None:
     ms = (REPO_ROOT / "connections" / "reports" / "MASTER_SYNTHESIS.md").read_text(encoding="utf-8")
-    _check("1728" in ms or "1,571" in ms, "Expected 1728 studies in MASTER_SYNTHESIS.md")
+    _check("1737" in ms or "1,571" in ms, "Expected 1737 studies in MASTER_SYNTHESIS.md")

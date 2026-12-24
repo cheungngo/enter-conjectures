@@ -1,25 +1,25 @@
-# BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene BRCA1 converges across 9 suites (13 studies)
+# BRIDGE-016: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ORAI1
 
-- **Source Connection:** `CONN-00005` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.12` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00390` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.8` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:BRCA1 across 9 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ORAI1 across 4 suites.
 
 ## Supporting Studies
-- `083FvM` (083F)
-- `084CvD` (084C)
-- `084CvK` (084C)
-- `084EvK` (084E)
-- `108HvP` (108Hv)
-- `108IvP` (108I)
-- `109AvD` (109A)
-- `109AvF` (109A)
-- `109BvB` (109B)
-- `109BvB-ortholog-entergeno` (ENTERGENO3)
-- `CONN06vD` (CONN06)
-- `EGC-sci-19-entergeno` (ENTERGENO3)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN01Bv0` (CONN01B)
+- `CONN01BvA` (CONN01B)
+- `CONN01BvB` (CONN01B)
+- `CONN01BvC` (CONN01B)
+- `CONN01BvD` (CONN01B)
+- `CONN01BvE` (CONN01B)
+- `CONN01BvF` (CONN01B)
+- `CONN01BvG` (CONN01B)
+- `CONN01BvH` (CONN01B)
+- `CONN01vA` (CONN01)
+- `CONN02vD` (CONN02)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

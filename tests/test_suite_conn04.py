@@ -32,10 +32,10 @@ def test_conn04_repo_versions_and_registry() -> None:
     import enter_conjectures
     from enter_conjectures_grader import __version__ as grader_version
 
-    _check(enter_conjectures.__version__ == "91.0.0", f"Expected repo v91.0.0, got {enter_conjectures.__version__}")
-    _check(grader_version == "2.75.0", f"Expected grader v2.71.0, got {grader_version}")
+    _check(enter_conjectures.__version__ == "92.0.0", f"Expected repo v91.0.0, got {enter_conjectures.__version__}")
+    _check(grader_version == "2.76.0", f"Expected grader v2.71.0, got {grader_version}")
     _check("CONN04" in enter_conjectures.__suites__, "CONN04 missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 82, f"Expected 78 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 83, f"Expected 78 suites, got {len(enter_conjectures.__suites__)}")
 
 
 def test_conn04_dual_schema_manifest_and_sha256() -> None:
@@ -142,24 +142,24 @@ def test_conn04_tables_figures_and_kg_files() -> None:
 
 
 def test_conn04_grader_v271_and_drift_81() -> None:
-    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_1728.csv")
-    _check(len(df_s) == 1728, f"Expected 1728 studies, got {len(df_s)}")
+    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_1737.csv")
+    _check(len(df_s) == 1737, f"Expected 1737 studies, got {len(df_s)}")
     c4 = df_s[df_s["suite"] == "CONN04"]
     _check(len(c4) == 9, f"Expected 9 CONN04 graded studies, got {len(c4)}")
     _check((c4["rigor_tier"] == "S1_GOLD").all(), "All 9 CONN04 studies must be S1_GOLD")
 
     drift = _load_strict_json(REPO_ROOT / "results" / "grader" / "legacy_drift_audit.json")
     items = drift.get('issues', [])
-    _check(len(items) == 85, f"Expected 81 drift records, got {len(items)}")
+    _check(len(items) == 86, f"Expected 81 drift records, got {len(items)}")
     d81 = [x for x in items if x.get("issue_id") == "DRIFT-81"]
     _check(len(d81) == 1 and d81[0].get("severity") == "RESOLVED", "DRIFT-81 missing or not RESOLVED")
 
 
 def test_conn04_readme_and_connections_integration() -> None:
     rm = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
-    _check("version: 91.0.0" in rm, "README.md YAML version != 87.0.0")
-    _check("total_studies: 1728" in rm, "README.md YAML total_studies != 1728")
-    _check("total_suites: 82" in rm, "README.md YAML total_suites != 78")
+    _check("version: 92.0.0" in rm, "README.md YAML version != 87.0.0")
+    _check("total_studies: 1737" in rm, "README.md YAML total_studies != 1737")
+    _check("total_suites: 83" in rm, "README.md YAML total_suites != 78")
     _check("## Suite `CONN04`" in rm, "README.md missing Suite CONN04 section")
     prov = _load_strict_json(REPO_ROOT / Path('connections/knowledge/provenance.json'))
-    _check(prov["counts"]["studies"] == 1728 and prov["counts"]["suites"] == 82, "Connections snapshot counts mismatch")
+    _check(prov["counts"]["studies"] == 1737 and prov["counts"]["suites"] == 83, "Connections snapshot counts mismatch")

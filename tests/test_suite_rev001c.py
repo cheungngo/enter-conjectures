@@ -32,10 +32,10 @@ def test_rev001c_01_repo_versions_and_registry() -> None:
     import enter_conjectures
     from enter_conjectures_grader import __version__ as grader_version
 
-    _check(enter_conjectures.__version__ == "91.0.0", f"Expected repo v91.0.0, got {enter_conjectures.__version__}")
-    _check(grader_version == "2.75.0", f"Expected grader v2.75.0, got {grader_version}")
+    _check(enter_conjectures.__version__ == "92.0.0", f"Expected repo v91.0.0, got {enter_conjectures.__version__}")
+    _check(grader_version == "2.76.0", f"Expected grader v2.75.0, got {grader_version}")
     _check("REV001C" in enter_conjectures.__suites__, "REV001C missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 82, f"Expected 82 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 83, f"Expected 83 suites, got {len(enter_conjectures.__suites__)}")
 
 
 def test_rev001c_02_dual_schema_manifest_and_sha256() -> None:
@@ -113,10 +113,10 @@ def test_rev001c_07_grader_v275_and_drift_85() -> None:
     rpt = report_p.read_text(encoding="utf-8")
     _check("| **REV001C** | NEW" in rpt, "REV001C not classified as NEW in GRADING_MASTER_REPORT.md")
     _check("`DRIFT-85`" in rpt, "DRIFT-85 missing from GRADING_MASTER_REPORT.md")
-    _check("All 1728 Studies" in rpt, "Expected 1728 studies in GRADING_MASTER_REPORT.md")
-    csv_p = REPO_ROOT / "results" / "grader" / "study_grades_1728.csv"
+    _check("All 1737 Studies" in rpt, "Expected 1737 studies in GRADING_MASTER_REPORT.md")
+    csv_p = REPO_ROOT / "results" / "grader" / "study_grades_1737.csv"
     df = pd.read_csv(csv_p)
-    _check(len(df) == 1728, f"Expected 1728 rows in MASTER_GRADED_TABLE, got {len(df)}")
+    _check(len(df) == 1737, f"Expected 1737 rows in MASTER_GRADED_TABLE, got {len(df)}")
     sub = df[df["suite"] == "REV001C"]
     _check(len(sub) == 53, f"Expected 53 REV001C rows in grader table, got {len(sub)}")
 
@@ -127,7 +127,7 @@ def test_rev001c_08_connections_v1_live_indexing() -> None:
     passed = [x for x in b.get("benchmarks", b.get("results", [])) if x.get("passed")]
     _check(len(passed) == 10, f"Expected 10/10 benchmarks passed, got {len(passed)}")
     gaps = (REPO_ROOT / "connections" / "reports" / "EVIDENCE_GAPS.md").read_text(encoding="utf-8")
-    _check("548" in gaps and "1029" in gaps, "Unexpected EVIDENCE_GAPS counts")
+    _check("552" in gaps and "1036" in gaps, "Unexpected EVIDENCE_GAPS counts")
 
 
 def test_rev001c_09_predecessors_preserved_untouched() -> None:
@@ -140,8 +140,8 @@ def test_rev001c_10_docs_readme_and_lockfile_v91() -> None:
     _check((REPO_ROOT / "docs" / "Suite_REV001C_Master_Summary.md").is_file(), "Missing REV001C master summary doc")
     _check((REPO_ROOT / "docs" / "AUDIT_REV001C_v91.md").is_file(), "Missing REV001C audit doc")
     lock = _load_strict_json(REPO_ROOT / "integration" / "enter_ec.lock.json")
-    _check(lock.get("enter_conjectures_version") == "91.0.0", f"Lockfile version != 91.0.0: {lock.get('enter_conjectures_version')}")
-    _check(lock.get("total_studies") == 1728, f"Lockfile total_studies != 1728: {lock.get('total_studies')}")
-    _check(lock.get("total_studies") == 1728, f"Lockfile total_studies != 1728: {lock.get('total_studies')}")
+    _check(lock.get("enter_conjectures_version") == "92.0.0", f"Lockfile version != 91.0.0: {lock.get('enter_conjectures_version')}")
+    _check(lock.get("total_studies") == 1737, f"Lockfile total_studies != 1737: {lock.get('total_studies')}")
+    _check(lock.get("total_studies") == 1737, f"Lockfile total_studies != 1737: {lock.get('total_studies')}")
     readme = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
-    _check("version: 91.0.0" in readme and "## Suite `REV001C`" in readme, "README.md missing v91.0.0 or Suite REV001C section")
+    _check("version: 92.0.0" in readme and "## Suite `REV001C`" in readme, "README.md missing v91.0.0 or Suite REV001C section")

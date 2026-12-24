@@ -1,19 +1,20 @@
-# BRIDGE-018: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: DOHH <-> ODC1 (Adamic-Adar=4.60)
+# BRIDGE-018: Data-Driven Bridge (LINK-20): Atlas v9 target DOHH (tier UNKNOWN) triangulated across 7 studies
 
-- **Source Connection:** `CONN-00327` (`LINK-19`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.9` | **Priority Score:** `82.3`
-- **Flags:** `HYPOTHESIS_ONLY_LINK_PREDICTION`
+- **Source Connection:** `CONN-00362` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.58` | **Priority Score:** `79.55`
+- **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:DOHH, GENE:ODC1 across 5 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:DOHH across 5 suites.
 
 ## Supporting Studies
 - `083FvD` (083F)
 - `108HvN` (108Hv)
-- `108HvY` (108Hv)
 - `ATLAS_V9` (UNKNOWN)
+- `CONN01BvB` (CONN01B)
+- `CONN01BvC` (CONN01B)
+- `CONN01BvF` (CONN01B)
 - `CONN01vA` (CONN01)
-- `CONN05vE` (CONN05)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

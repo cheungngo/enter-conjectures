@@ -1,6 +1,6 @@
 # BRIDGE-012: Data-Driven Bridge (LINK-20): Atlas v9 target NAMPT (tier UNKNOWN) triangulated across 5 studies
 
-- **Source Connection:** `CONN-00365` (`LINK-20`)
+- **Source Connection:** `CONN-00364` (`LINK-20`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.88` | **Priority Score:** `79.55`
 - **Flags:** `NONE`
 

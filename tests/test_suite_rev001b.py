@@ -108,11 +108,11 @@ def test_rev001b_06_dual_schema_manifest_and_cli() -> None:
 def test_rev001b_07_grader_v268_and_drift80() -> None:
     import enter_conjectures_grader as g
 
-    _check(g.__version__ == "2.75.0", f"Expected grader 2.68.0, got {g.__version__}")
+    _check(g.__version__ == "2.76.0", f"Expected grader 2.68.0, got {g.__version__}")
     rpt = (REPO_ROOT / "results" / "grader" / "GRADING_MASTER_REPORT.md").read_text(encoding="utf-8")
     _check("| **REV001B** | NEW" in rpt, "REV001B not classified as NEW in GRADING_MASTER_REPORT.md")
     _check("`DRIFT-80`" in rpt, "DRIFT-80 missing from GRADING_MASTER_REPORT.md")
-    _check("All 1728 Studies" in rpt, "Expected 1728 studies in GRADING_MASTER_REPORT.md")
+    _check("All 1737 Studies" in rpt, "Expected 1737 studies in GRADING_MASTER_REPORT.md")
 
 
 def test_rev001b_08_connections_v1_live_indexing() -> None:
@@ -122,7 +122,7 @@ def test_rev001b_08_connections_v1_live_indexing() -> None:
     passed = [x for x in b.get("benchmarks", b.get("results", [])) if x.get("passed")]
     _check(len(passed) == 10, f"Expected 10/10 benchmarks passed, got {len(passed)}")
     gaps = (REPO_ROOT / "connections" / "reports" / "EVIDENCE_GAPS.md").read_text(encoding="utf-8")
-    _check("548" in gaps and "1029" in gaps, "Unexpected EVIDENCE_GAPS counts")
+    _check("552" in gaps and "1036" in gaps, "Unexpected EVIDENCE_GAPS counts")
 
 
 def test_rev001b_09_predecessor_rev001_preserved_untouched() -> None:
@@ -136,7 +136,7 @@ def test_rev001b_10_docs_and_lockfile_v84() -> None:
     _check((REPO_ROOT / "docs" / "Suite_REV001B_Master_Summary.md").is_file(), "Missing master summary doc")
     _check((REPO_ROOT / "docs" / "AUDIT_REV001B_v84.md").is_file(), "Missing audit doc")
     lock = json.loads((REPO_ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
-    _check(lock.get("enter_conjectures_version") == "91.0.0", "Lockfile version not 84.0.0")
-    _check(lock.get("total_studies") == 1728, "Lockfile total_studies != 1728")
-    _check(lock.get("total_suites") == 75, "Lockfile total_suites != 75")
+    _check(lock.get("enter_conjectures_version") == "92.0.0", "Lockfile version not 84.0.0")
+    _check(lock.get("total_studies") == 1737, "Lockfile total_studies != 1737")
+    _check(lock.get("total_suites") == 83, "Lockfile total_suites != 75")
     _check("suite_rev001b_r1" in lock, "Missing suite_rev001b_r1 in lockfile")

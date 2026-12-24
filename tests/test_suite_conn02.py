@@ -128,11 +128,11 @@ def test_conn02_08_docs_present_and_zero_google_search_urls() -> None:
 
 
 def test_conn02_09_grader_v266_and_drift76() -> None:
-    gp = REPO_ROOT / "results" / "grader" / "study_grades_1728.json"
-    _check(gp.is_file(), "Missing results/grader/study_grades_1728.json")
+    gp = REPO_ROOT / "results" / "grader" / "study_grades_1737.json"
+    _check(gp.is_file(), "Missing results/grader/study_grades_1737.json")
     g = json.loads(gp.read_text(encoding="utf-8"))
-    _check(g.get("grader_version") == "2.75.0", f"Expected grader 2.66.0, got {g.get('grader_version')}")
-    _check(len(g.get("studies", [])) == 1728, f"Expected 1728 studies, got {len(g.get('studies', []))}")
+    _check(g.get("grader_version") == "2.76.0", f"Expected grader 2.66.0, got {g.get('grader_version')}")
+    _check(len(g.get("studies", [])) == 1737, f"Expected 1737 studies, got {len(g.get('studies', []))}")
     conn_rows = [s for s in g["studies"] if s.get("suite") == "CONN02"]
     _check(len(conn_rows) == 9, f"Expected 9 CONN02 studies graded, got {len(conn_rows)}")
 
@@ -144,6 +144,6 @@ def test_conn02_09_grader_v266_and_drift76() -> None:
 
 def test_conn02_10_enter_connections_coverage() -> None:
     ms = (REPO_ROOT / "connections" / "reports" / "MASTER_SYNTHESIS.md").read_text(encoding="utf-8")
-    _check("1728" in ms or "1,571" in ms, "Expected 1728 studies in connections/reports/MASTER_SYNTHESIS.md")
+    _check("1737" in ms or "1,571" in ms, "Expected 1737 studies in connections/reports/MASTER_SYNTHESIS.md")
     gaps = (REPO_ROOT / "connections" / "reports" / "EVIDENCE_GAPS.md").read_text(encoding="utf-8")
     _check("CONN02" in gaps, "Expected CONN02 in connections/reports/EVIDENCE_GAPS.md")

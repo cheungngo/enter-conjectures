@@ -27,9 +27,9 @@ def _check(cond: bool, msg: str) -> None:
 
 def test_01_rev001_registered_and_versions():
     _check("REV001" in enter_conjectures.__suites__, "REV001 missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 82, f"Expected 72 suites, got {len(enter_conjectures.__suites__)}")
-    _check(enter_conjectures.__version__ == "91.0.0", f"Expected 80.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures_grader.__version__ == "2.75.0", f"Expected grader 2.64.0, got {enter_conjectures_grader.__version__}")
+    _check(len(enter_conjectures.__suites__) == 83, f"Expected 72 suites, got {len(enter_conjectures.__suites__)}")
+    _check(enter_conjectures.__version__ == "92.0.0", f"Expected 80.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures_grader.__version__ == "2.76.0", f"Expected grader 2.64.0, got {enter_conjectures_grader.__version__}")
 
 
 def test_02_all_12_study_jsons_and_master_strict_rfc8259():

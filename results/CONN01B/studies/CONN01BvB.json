@@ -1,0 +1,95 @@
+{
+  "study_id": "CONN01BvB",
+  "title": "Testing CONN-00325 (SRL <-> DOHH) & CONN-00330 (SRL <-> CCDC71L) Across Failing Heart",
+  "status": "SUPPORTED",
+  "bridges_tested": [
+    "CONN-00325",
+    "CONN-00330"
+  ],
+  "n_gse57338": 313,
+  "n_gse135055": 30,
+  "pair_audits": [
+    {
+      "cohort": "GSE57338_Human_LV_N313",
+      "pair": "SRL<->DOHH",
+      "n": 313,
+      "rho_raw": 0.1545,
+      "p_raw": 0.0061707112026629495,
+      "rho_comp_adj": 0.0233,
+      "p_comp_adj": 0.681691185848279
+    },
+    {
+      "cohort": "GSE135055_Human_LV_N30",
+      "pair": "SRL<->DOHH",
+      "n": 30,
+      "rho_raw": -0.2529,
+      "p_raw": 0.1774544892042374,
+      "rho_comp_adj": -0.2338,
+      "p_comp_adj": 0.21378793998485182
+    },
+    {
+      "cohort": "GTEx_54_Tissues",
+      "pair": "SRL<->DOHH",
+      "n": 34,
+      "rho_raw": -0.3336,
+      "p_raw": 0.01368386425791692,
+      "rho_comp_adj": -0.6391,
+      "p_comp_adj": 4.739427556021544e-05
+    },
+    {
+      "cohort": "GSE57338_Human_LV_N313",
+      "pair": "SRL<->CCDC71L",
+      "n": 313,
+      "rho_raw": -0.3187,
+      "p_raw": 8.08294125766689e-09,
+      "rho_comp_adj": -0.2298,
+      "p_comp_adj": 4.05619729105232e-05
+    },
+    {
+      "cohort": "GSE135055_Human_LV_N30",
+      "pair": "SRL<->CCDC71L",
+      "n": 30,
+      "rho_raw": -0.0358,
+      "p_raw": 0.8509511779244581,
+      "rho_comp_adj": -0.201,
+      "p_comp_adj": 0.2869046430054139
+    },
+    {
+      "cohort": "GTEx_54_Tissues",
+      "pair": "SRL<->CCDC71L",
+      "n": 34,
+      "rho_raw": 0.5214,
+      "p_raw": 5.282303429649649e-05,
+      "rho_comp_adj": 0.5214,
+      "p_comp_adj": 0.0015643198465331307
+    }
+  ],
+  "gse57338_hf_comp_adj_de": {
+    "SRL": {
+      "beta_hf_comp_adj": -0.1219,
+      "se": 0.0849,
+      "p_value": 0.15190911265434717
+    },
+    "DOHH": {
+      "beta_hf_comp_adj": -0.276,
+      "se": 0.1171,
+      "p_value": 0.019043281857948968
+    },
+    "CCDC71L": {
+      "beta_hf_comp_adj": -0.4251,
+      "se": 0.1168,
+      "p_value": 0.00031931507182027534
+    },
+    "ORAI1": {
+      "beta_hf_comp_adj": -0.7791,
+      "se": 0.1128,
+      "p_value": 2.7639617029438912e-11
+    },
+    "ATP2A2": {
+      "beta_hf_comp_adj": -0.4364,
+      "se": 0.0929,
+      "p_value": 3.906904781043405e-06
+    }
+  },
+  "bot_MISS_count": 0
+}

@@ -387,10 +387,10 @@ def test_46_110e_grader_v241_drift51_dual_manifest_and_portability() -> None:
     from enter_conjectures_grader import __version__ as grader_version
 
     repo_root = Path(__file__).resolve().parents[1]
-    _check(enter_conjectures.__version__ == "91.0.0", f"Expected v56.0.0, got {enter_conjectures.__version__}")
-    _check(grader_version == "2.75.0", f"Expected grader v2.41.0, got {grader_version}")
+    _check(enter_conjectures.__version__ == "92.0.0", f"Expected v56.0.0, got {enter_conjectures.__version__}")
+    _check(grader_version == "2.76.0", f"Expected grader v2.41.0, got {grader_version}")
     _check("110E" in enter_conjectures.__suites__, "110E missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 82, f"Expected 57 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 83, f"Expected 57 suites, got {len(enter_conjectures.__suites__)}")
 
     # Dual-schema manifest check
     man = json.loads((RESULTS_DIR / "SHA256_MANIFEST_110E.json").read_text(encoding="utf-8"))
@@ -409,9 +409,9 @@ def test_46_110e_grader_v241_drift51_dual_manifest_and_portability() -> None:
         _check(bad not in nb_raw, f"Forbidden hardcoded path {bad!r} in 110E notebook")
 
     # Grader v2.41.0 & DRIFT-51 check
-    fg = json.loads((repo_root / "results" / "grader" / "finding_grades_all_1728_studies.json").read_text(encoding="utf-8"))
+    fg = json.loads((repo_root / "results" / "grader" / "finding_grades_all_1737_studies.json").read_text(encoding="utf-8"))
     findings = fg["findings"]
-    _check(len(findings) == 1728, f"Expected 1034 graded studies, got {len(findings)}")
+    _check(len(findings) == 1737, f"Expected 1034 graded studies, got {len(findings)}")
     s110e = [f for f in findings if f["suite"] == "110E"]
     _check(len(s110e) == 33, f"Expected 33 graded Suite 110E studies, got {len(s110e)}")
     drifts = json.loads((repo_root / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))["issues"]
