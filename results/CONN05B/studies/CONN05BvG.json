@@ -1,0 +1,78 @@
+{
+  "study_id": "CONN05BvG",
+  "title": "ChEMBL v34 Medicinal Chemistry, ClinicalTrials.gov v2 & OpenFDA FAERS True-PS Vascular Safety Audit",
+  "status": "SUPPORTED",
+  "chembl_targets": [
+    {
+      "target": "KDM6A",
+      "target_chembl_id": "CHEMBL2424504",
+      "n_activities_pchembl_ge_6": 911,
+      "max_pchembl_sampled": 8.64
+    },
+    {
+      "target": "NFKB1",
+      "target_chembl_id": "CHEMBL3251",
+      "n_activities_pchembl_ge_6": 310,
+      "max_pchembl_sampled": 8.55
+    },
+    {
+      "target": "PIK3CG",
+      "target_chembl_id": "CHEMBL3267",
+      "n_activities_pchembl_ge_6": 3380,
+      "max_pchembl_sampled": 8.72
+    },
+    {
+      "target": "PRKAR2B",
+      "target_chembl_id": "CHEMBL4523363",
+      "n_activities_pchembl_ge_6": 2,
+      "max_pchembl_sampled": 6.41
+    }
+  ],
+  "drugs_audited": [
+    {
+      "target": "NFKB1_VASCULAR",
+      "drug_name": "COLCHICINE",
+      "ctgov_total_trials": 336,
+      "ctgov_max_phase": "PHASE4",
+      "faers_true_ps_total": 8382,
+      "faers_any_role_total": 28193,
+      "bystander_inflation_ratio": 3.364,
+      "faers_vascular_ps_pct": 4.474,
+      "faers_hepatic_ps_pct": 0.382
+    },
+    {
+      "target": "NFKB1_IL1B",
+      "drug_name": "CANAKINUMAB",
+      "ctgov_total_trials": 117,
+      "ctgov_max_phase": "PHASE3",
+      "faers_true_ps_total": 939,
+      "faers_any_role_total": 1314,
+      "bystander_inflation_ratio": 1.399,
+      "faers_vascular_ps_pct": 6.283,
+      "faers_hepatic_ps_pct": 1.171
+    },
+    {
+      "target": "PRKAR2B_PKA",
+      "drug_name": "PENTOXIFYLLINE",
+      "ctgov_total_trials": 201,
+      "ctgov_max_phase": "PHASE4",
+      "faers_true_ps_total": 0,
+      "faers_any_role_total": 4718,
+      "bystander_inflation_ratio": "bot_MISS[ZERO_TRUE_PS]",
+      "faers_vascular_ps_pct": "bot_MISS[ZERO_TRUE_PS]",
+      "faers_hepatic_ps_pct": "bot_MISS[ZERO_TRUE_PS]"
+    },
+    {
+      "target": "KDM6A_PREMARKET",
+      "drug_name": "GSK-J4",
+      "ctgov_total_trials": 0,
+      "ctgov_max_phase": "PRECLINICAL",
+      "faers_true_ps_total": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:GSK-J4]",
+      "faers_any_role_total": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:GSK-J4]",
+      "bystander_inflation_ratio": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:GSK-J4]",
+      "faers_vascular_ps_pct": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:GSK-J4]",
+      "faers_hepatic_ps_pct": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:GSK-J4]"
+    }
+  ],
+  "bot_MISS_count": 1
+}

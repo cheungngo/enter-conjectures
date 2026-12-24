@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="edge" attr.name="study" attr.type="string"/>
+<key id="d1" for="edge" attr.name="relation" attr.type="string"/>
+<key id="d0" for="node" attr.name="node_type" attr.type="string"/>
+<graph edgedefault="directed"><node id="CCDC71L">
+  <data key="d0">gene</data>
+</node>
+<node id="PRKAR2B">
+  <data key="d0">gene</data>
+</node>
+<node id="PIK3CG">
+  <data key="d0">gene</data>
+</node>
+<node id="NFKB1">
+  <data key="d0">gene</data>
+</node>
+<node id="KDM6A">
+  <data key="d0">gene</data>
+</node>
+<node id="KDM5C">
+  <data key="d0">gene</data>
+</node>
+<node id="DDX3X">
+  <data key="d0">gene</data>
+</node>
+<node id="ISG15">
+  <data key="d0">gene</data>
+</node>
+<node id="MITOCARTA_OXPHOS">
+  <data key="d0">module</data>
+</node>
+<node id="VSMC_TONE">
+  <data key="d0">celltype</data>
+</node>
+<node id="Macrophage">
+  <data key="d0">celltype</data>
+</node>
+<node id="Epithelium">
+  <data key="d0">celltype</data>
+</node>
+<node id="PFC_7Lineages">
+  <data key="d0">celltype</data>
+</node>
+<node id="HYP-EC-0005">
+  <data key="d0">hypothesis</data>
+</node>
+<node id="TENS-0017">
+  <data key="d0">tension</data>
+</node>
+<node id="TENS-0035">
+  <data key="d0">tension</data>
+</node>
+<node id="COLCHICINE">
+  <data key="d0">drug</data>
+</node>
+<node id="CANAKINUMAB">
+  <data key="d0">drug</data>
+</node>
+<edge source="CCDC71L" target="VSMC_TONE">
+  <data key="d1">tracks_vsmc_dediff_rho_neg038</data>
+  <data key="d2">CONN05BvA</data>
+</edge>
+<edge source="CCDC71L" target="NFKB1">
+  <data key="d1">epithelial_intrinsic_p1e7</data>
+  <data key="d2">CONN05BvB</data>
+</edge>
+<edge source="PRKAR2B" target="VSMC_TONE">
+  <data key="d1">aorta_vs_tibial_distinct_causal</data>
+  <data key="d2">CONN05BvF</data>
+</edge>
+<edge source="PIK3CG" target="Macrophage">
+  <data key="d1">macrophage_locked_rho_090</data>
+  <data key="d2">CONN05BvA</data>
+</edge>
+<edge source="KDM6A" target="HYP-EC-0005">
+  <data key="d1">female_xci_dosage_p1e7</data>
+  <data key="d2">CONN05BvC</data>
+</edge>
+<edge source="ISG15" target="TENS-0035">
+  <data key="d1">survives_prolif_p3e5_vs_tost_null</data>
+  <data key="d2">CONN05BvE</data>
+</edge>
+<edge source="Epithelium" target="TENS-0017">
+  <data key="d1">resolves_epithelial_vs_myeloid</data>
+  <data key="d2">CONN05BvB</data>
+</edge>
+<edge source="PFC_7Lineages" target="HYP-EC-0005">
+  <data key="d1">universal_7of7_snrna_xci</data>
+  <data key="d2">CONN05BvD</data>
+</edge>
+<edge source="COLCHICINE" target="NFKB1">
+  <data key="d1">faers_true_ps_8382_bystander_3p36x</data>
+  <data key="d2">CONN05BvG</data>
+</edge>
+</graph></graphml>
