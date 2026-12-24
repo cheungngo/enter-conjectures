@@ -1,0 +1,134 @@
+{
+  "study_id": "CONN03CvG",
+  "title": "ChEMBL v34, ClinicalTrials.gov v2 & OpenFDA FAERS True-PS Audit (KMO, IDO1, VCP & ER Chaperones)",
+  "chembl_v34_targets": [
+    {
+      "target": "KMO",
+      "target_chembl_id": "CHEMBL2145",
+      "n_activities_pchembl_ge_6": 254,
+      "max_pchembl": 9.7
+    },
+    {
+      "target": "IDO1",
+      "target_chembl_id": "CHEMBL4685",
+      "n_activities_pchembl_ge_6": 3581,
+      "max_pchembl": 10.74
+    },
+    {
+      "target": "VCP",
+      "target_chembl_id": "CHEMBL1075145",
+      "n_activities_pchembl_ge_6": 436,
+      "max_pchembl": 7.62
+    },
+    {
+      "target": "HSPA5",
+      "target_chembl_id": "CHEMBL1781865",
+      "n_activities_pchembl_ge_6": 23,
+      "max_pchembl": 7.62
+    }
+  ],
+  "drug_safety_audit": [
+    {
+      "drug": "EPACADOSTAT",
+      "target": "IDO1",
+      "n_ctgov_trials": 61,
+      "ctgov_phases": [
+        "EARLY_PHASE1",
+        "PHASE1",
+        "PHASE2",
+        "PHASE3"
+      ],
+      "faers_any_role": 58,
+      "faers_status": "OK_LIVE_TRUE_PS",
+      "faers_broad_ps_total": 58,
+      "faers_sampled_n": 58,
+      "faers_true_ps_sampled": 47,
+      "faers_true_ps_rate": 0.8103,
+      "faers_est_true_ps_total": 47,
+      "bystander_inflation_ratio": 1.234,
+      "hepatic_gi_pct_in_true_ps": 21.28,
+      "neuro_ocular_pct_in_true_ps": 8.51
+    },
+    {
+      "drug": "CB-5083",
+      "target": "VCP",
+      "n_ctgov_trials": 2,
+      "ctgov_phases": [
+        "PHASE1"
+      ],
+      "faers_any_role": 0,
+      "faers_status": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:CB-5083]",
+      "faers_broad_ps_total": 0,
+      "faers_sampled_n": 0,
+      "faers_true_ps_sampled": null,
+      "faers_true_ps_rate": null,
+      "faers_est_true_ps_total": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:CB-5083]",
+      "bystander_inflation_ratio": "bot_MISS[NO_TRUE_PS]",
+      "hepatic_gi_pct_in_true_ps": "bot_MISS[NO_TRUE_PS]",
+      "neuro_ocular_pct_in_true_ps": "bot_MISS[NO_TRUE_PS]"
+    },
+    {
+      "drug": "RO 61-8048",
+      "target": "KMO",
+      "n_ctgov_trials": 0,
+      "ctgov_phases": [],
+      "faers_any_role": 0,
+      "faers_status": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:RO 61-8048]",
+      "faers_broad_ps_total": 0,
+      "faers_sampled_n": 0,
+      "faers_true_ps_sampled": null,
+      "faers_true_ps_rate": null,
+      "faers_est_true_ps_total": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:RO 61-8048]",
+      "bystander_inflation_ratio": "bot_MISS[NO_TRUE_PS]",
+      "hepatic_gi_pct_in_true_ps": "bot_MISS[NO_TRUE_PS]",
+      "neuro_ocular_pct_in_true_ps": "bot_MISS[NO_TRUE_PS]"
+    },
+    {
+      "drug": "URSODIOL",
+      "target": "ER_CHAPERONE_UDCA",
+      "n_ctgov_trials": 222,
+      "ctgov_phases": [
+        "EARLY_PHASE1",
+        "NA",
+        "PHASE1",
+        "PHASE2",
+        "PHASE3",
+        "PHASE4"
+      ],
+      "faers_any_role": 20365,
+      "faers_status": "OK_LIVE_TRUE_PS",
+      "faers_broad_ps_total": 20231,
+      "faers_sampled_n": 100,
+      "faers_true_ps_sampled": 2,
+      "faers_true_ps_rate": 0.02,
+      "faers_est_true_ps_total": 405,
+      "bystander_inflation_ratio": 50.284,
+      "hepatic_gi_pct_in_true_ps": 0.0,
+      "neuro_ocular_pct_in_true_ps": 0.0
+    },
+    {
+      "drug": "SODIUM PHENYLBUTYRATE",
+      "target": "ER_CHAPERONE_4PBA",
+      "n_ctgov_trials": 75,
+      "ctgov_phases": [
+        "EARLY_PHASE1",
+        "NA",
+        "PHASE1",
+        "PHASE2",
+        "PHASE3",
+        "PHASE4"
+      ],
+      "faers_any_role": 208,
+      "faers_status": "OK_LIVE_TRUE_PS",
+      "faers_broad_ps_total": 208,
+      "faers_sampled_n": 100,
+      "faers_true_ps_sampled": 50,
+      "faers_true_ps_rate": 0.5,
+      "faers_est_true_ps_total": 104,
+      "bystander_inflation_ratio": 2.0,
+      "hepatic_gi_pct_in_true_ps": 16.0,
+      "neuro_ocular_pct_in_true_ps": 6.0
+    }
+  ],
+  "verdict": "SUPPORTED"
+}

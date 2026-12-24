@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d5" for="edge" attr.name="status" attr.type="string"/>
+<key id="d4" for="edge" attr.name="effect" attr.type="double"/>
+<key id="d3" for="edge" attr.name="study" attr.type="string"/>
+<key id="d2" for="node" attr.name="target" attr.type="string"/>
+<key id="d1" for="node" attr.name="panel" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="TXNDC16">
+  <data key="d0">gene</data>
+  <data key="d1">ERAD_CORE_CNS</data>
+</node>
+<node id="FOXRED2">
+  <data key="d0">gene</data>
+  <data key="d1">ERAD_CORE_CNS</data>
+</node>
+<node id="SEL1L_SYVN1_VCP">
+  <data key="d0">module</data>
+  <data key="d1">ERAD_CORE_CNS</data>
+</node>
+<node id="UPR_APOP_DDIT3">
+  <data key="d0">module</data>
+  <data key="d1">UPR_FERROPTOSIS</data>
+</node>
+<node id="CGR01_SYNAPTIC_CA2">
+  <data key="d0">module</data>
+  <data key="d1">SYNAPTIC</data>
+</node>
+<node id="KYNURENINE_PERIPH">
+  <data key="d0">module</data>
+  <data key="d1">KYNURENINE_PERIPH</data>
+</node>
+<node id="SODIUM_4PBA">
+  <data key="d0">drug</data>
+  <data key="d2">ER_CHAPERONE</data>
+</node>
+<node id="URSODIOL_TUDCA">
+  <data key="d0">drug</data>
+  <data key="d2">ER_CHAPERONE</data>
+</node>
+<node id="EPACADOSTAT">
+  <data key="d0">drug</data>
+  <data key="d2">IDO1</data>
+</node>
+<node id="CB_5083">
+  <data key="d0">drug</data>
+  <data key="d2">VCP</data>
+</node>
+<edge source="TXNDC16" target="CGR01_SYNAPTIC_CA2">
+  <data key="d3">CONN03CvA</data>
+  <data key="d4">0.489</data>
+  <data key="d5">SURVIVES_NEURONAL_CONTROL</data>
+</edge>
+<edge source="TXNDC16" target="SEL1L_SYVN1_VCP">
+  <data key="d3">CONN03CvB</data>
+  <data key="d4">0.61</data>
+  <data key="d5">3_OF_3_STEIGER_ERAD_DOMINANT</data>
+</edge>
+<edge source="FOXRED2" target="CGR01_SYNAPTIC_CA2">
+  <data key="d3">CONN03CvA</data>
+  <data key="d4">-0.023</data>
+  <data key="d5">NEURONAL_CONFOUND_COLLAPSE</data>
+</edge>
+<edge source="SEL1L_SYVN1_VCP" target="CGR01_SYNAPTIC_CA2">
+  <data key="d3">CONN03CvF</data>
+  <data key="d4">0.505</data>
+  <data key="d5">ADAPTIVE_ERAD_SUPPORTS_SYNAPSE</data>
+</edge>
+<edge source="UPR_APOP_DDIT3" target="CGR01_SYNAPTIC_CA2">
+  <data key="d3">CONN03CvF</data>
+  <data key="d4">-0.592</data>
+  <data key="d5">MALADAPTIVE_UPR_SYNAPSE_LOSS</data>
+</edge>
+<edge source="KYNURENINE_PERIPH" target="TXNDC16">
+  <data key="d3">CONN03CvE</data>
+  <data key="d4">251.7</data>
+  <data key="d5">8_OF_8_PERIPHERAL_POWER_BIAS</data>
+</edge>
+<edge source="SODIUM_4PBA" target="SEL1L_SYVN1_VCP">
+  <data key="d3">CONN03CvG</data>
+  <data key="d4">50.0</data>
+  <data key="d5">50pct_TRUE_PS_16pct_HEP</data>
+</edge>
+<edge source="URSODIOL_TUDCA" target="UPR_APOP_DDIT3">
+  <data key="d3">CONN03CvG</data>
+  <data key="d4">50.284</data>
+  <data key="d5">50.3x_BYSTANDER_0pct_TOX</data>
+</edge>
+<edge source="EPACADOSTAT" target="KYNURENINE_PERIPH">
+  <data key="d3">CONN03CvG</data>
+  <data key="d4">21.28</data>
+  <data key="d5">81pct_TRUE_PS_21pct_HEP</data>
+</edge>
+<edge source="CB_5083" target="SEL1L_SYVN1_VCP">
+  <data key="d3">CONN03CvG</data>
+  <data key="d4">0.0</data>
+  <data key="d5">PREMARKET_bot_MISS</data>
+</edge>
+</graph></graphml>

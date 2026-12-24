@@ -1,0 +1,120 @@
+{
+  "study_id": "CONN03CvD",
+  "title": "GTEx v8 Wakefield ABF Colocalization & HYP-EC-0009 Firewall for FOXRED2, TXNDC16, KMO & IDO1",
+  "n_pairs_tested": 9,
+  "n_robust_coloc": 3,
+  "n_prior_sensitive": 2,
+  "pair_results": [
+    {
+      "gene": "FOXRED2",
+      "qtl_type": "eQTL",
+      "tissue_a": "Whole_Blood",
+      "tissue_b": "Brain_Cortex",
+      "n_shared": 182,
+      "pp_h4_1e-6": 0.99999,
+      "pp_h4_1e-5": 1.0,
+      "pp_h4_1e-4": 1.0,
+      "delta_pp_h4": 1e-05,
+      "f_stat": 169.01,
+      "sign_concordance": 1.0,
+      "firewall_status": "PASS_ROBUST_COLOC"
+    },
+    {
+      "gene": "FOXRED2",
+      "qtl_type": "eQTL",
+      "tissue_a": "Whole_Blood",
+      "tissue_b": "Artery_Aorta",
+      "n_shared": 211,
+      "pp_h4_1e-6": 0.99998,
+      "pp_h4_1e-5": 1.0,
+      "pp_h4_1e-4": 1.0,
+      "delta_pp_h4": 2e-05,
+      "f_stat": 169.01,
+      "sign_concordance": 1.0,
+      "firewall_status": "PASS_ROBUST_COLOC"
+    },
+    {
+      "gene": "FOXRED2",
+      "qtl_type": "sQTL",
+      "tissue_a": "Whole_Blood",
+      "tissue_b": "Artery_Aorta",
+      "n_a": 0,
+      "n_b": 0,
+      "n_shared": 0,
+      "firewall_status": "bot_MISS[NO_SHARED_sQTL]"
+    },
+    {
+      "gene": "TXNDC16",
+      "qtl_type": "eQTL",
+      "tissue_a": "Whole_Blood",
+      "tissue_b": "Brain_Cortex",
+      "n_shared": 114,
+      "pp_h4_1e-6": 0.6099,
+      "pp_h4_1e-5": 0.93988,
+      "pp_h4_1e-4": 0.99364,
+      "delta_pp_h4": 0.38375,
+      "f_stat": 29.98,
+      "sign_concordance": 1.0,
+      "firewall_status": "DOWNGRADED_PRIOR_SENSITIVE"
+    },
+    {
+      "gene": "TXNDC16",
+      "qtl_type": "eQTL",
+      "tissue_a": "Whole_Blood",
+      "tissue_b": "Artery_Aorta",
+      "n_shared": 100,
+      "pp_h4_1e-6": 0.82974,
+      "pp_h4_1e-5": 0.97989,
+      "pp_h4_1e-4": 0.99795,
+      "delta_pp_h4": 0.16821,
+      "f_stat": 29.98,
+      "sign_concordance": 1.0,
+      "firewall_status": "PASS_ROBUST_COLOC"
+    },
+    {
+      "gene": "TXNDC16",
+      "qtl_type": "eQTL",
+      "tissue_a": "Brain_Cortex",
+      "tissue_b": "Artery_Aorta",
+      "n_shared": 141,
+      "pp_h4_1e-6": 0.66827,
+      "pp_h4_1e-5": 0.95271,
+      "pp_h4_1e-4": 0.99506,
+      "delta_pp_h4": 0.32679,
+      "f_stat": 38.76,
+      "sign_concordance": 1.0,
+      "firewall_status": "DOWNGRADED_PRIOR_SENSITIVE"
+    },
+    {
+      "gene": "KMO",
+      "qtl_type": "eQTL",
+      "tissue_a": "Liver",
+      "tissue_b": "Whole_Blood",
+      "n_a": 0,
+      "n_b": 27,
+      "n_shared": 0,
+      "firewall_status": "bot_MISS[NO_SHARED_eQTL]"
+    },
+    {
+      "gene": "KMO",
+      "qtl_type": "eQTL",
+      "tissue_a": "Whole_Blood",
+      "tissue_b": "Artery_Aorta",
+      "n_a": 27,
+      "n_b": 0,
+      "n_shared": 0,
+      "firewall_status": "bot_MISS[NO_SHARED_eQTL]"
+    },
+    {
+      "gene": "IDO1",
+      "qtl_type": "eQTL",
+      "tissue_a": "Whole_Blood",
+      "tissue_b": "Artery_Aorta",
+      "n_a": 13,
+      "n_b": 0,
+      "n_shared": 0,
+      "firewall_status": "bot_MISS[NO_SHARED_eQTL]"
+    }
+  ],
+  "verdict": "SUPPORTED"
+}
