@@ -1,0 +1,87 @@
+{
+  "study_id": "CONN06BvC",
+  "title": "Resolving TENS-0014 (GPR139: 110AvH vs 110BvB) via GTEx v8 54-Tissue & GSE53987 Multi-Region Brain Audit",
+  "tension_id": "TENS-0014",
+  "gene": "GPR139",
+  "gencode_id": "ENSG00000180269.7",
+  "gtex_v8_striatal_tpms": {
+    "Brain_Caudate_basal_ganglia": 0.27047899999999997,
+    "Brain_Putamen_basal_ganglia": 0.12172999999999999,
+    "Brain_Nucleus_accumbens_basal_ganglia": 0.24774899999999997
+  },
+  "gtex_v8_cortical_tpms": {
+    "Brain_Cortex": 0.0,
+    "Brain_Frontal_Cortex_BA9": 0.0,
+    "Brain_Anterior_cingulate_cortex_BA24": 0.0
+  },
+  "gtex_v8_mean_striatal_tpm": 0.2133,
+  "gtex_v8_mean_cortical_tpm": 0.0,
+  "gtex_v8_striatal_to_cortical_ratio": 213319.33,
+  "gtex_v8_non_brain_max_tpm": 0.1176,
+  "gtex_v8_all_brain_tpms": {
+    "Brain_Caudate_basal_ganglia": 0.2705,
+    "Brain_Nucleus_accumbens_basal_ganglia": 0.2477,
+    "Brain_Hypothalamus": 0.1731,
+    "Brain_Putamen_basal_ganglia": 0.1217,
+    "Brain_Amygdala": 0.0,
+    "Brain_Anterior_cingulate_cortex_BA24": 0.0,
+    "Brain_Cerebellar_Hemisphere": 0.0,
+    "Brain_Cerebellum": 0.0,
+    "Brain_Cortex": 0.0,
+    "Brain_Frontal_Cortex_BA9": 0.0,
+    "Brain_Hippocampus": 0.0,
+    "Brain_Spinal_cord_cervical_c-1": 0.0,
+    "Brain_Substantia_nigra": 0.0
+  },
+  "gse53987_n_samples": 205,
+  "gse53987_tissue_counts": {
+    "Associative striatum": 69,
+    "hippocampus": 68,
+    "Pre-frontal cortex (BA46)": 68
+  },
+  "gse53987_gpr139_probes": [],
+  "resolution_classification": "ANATOMICAL_COMPARTMENT_RESTRICTION",
+  "verdict": "RESOLVED (ANATOMICAL_COMPARTMENT_RESTRICTION + GPL570_PROBE_ABSENT): GTEx v8 striatal/basal ganglia GPR139 (0.213 TPM) is 213319.3x higher than cortex (0.000000 TPM); Affymetrix GPL570 (GSE53987, N=205) lacks any GPR139 probe (bot_MISS[GPL570_PROBE_ABSENT]), while canonical striatal co-anchors PDE10A (FC=45.9x) and PPP1R1B/DARPP-32 (FC=21.4x) confirm stark striatal compartmentalization (p<1e-30).",
+  "gse53987_gpr139_array_status": "bot_MISS[GPL570_PROBE_ABSENT]",
+  "gse53987_striatal_positive_controls": [
+    {
+      "probe_id": "205501_at",
+      "gene": "PDE10A",
+      "role": "striatal_compartment_positive_control",
+      "mean_striatum": 6087.683,
+      "mean_pfc": 132.697,
+      "mean_hippocampus": 153.02,
+      "fc_striatum_vs_pfc": 45.88,
+      "welch_t_str_vs_pfc": 28.25,
+      "welch_p_str_vs_pfc": 2.614e-39,
+      "fc_striatum_vs_hip": 39.78,
+      "welch_p_str_vs_hip": 3.143e-39
+    },
+    {
+      "probe_id": "211170_s_at",
+      "gene": "PDE10A",
+      "role": "striatal_compartment_positive_control",
+      "mean_striatum": 248.64,
+      "mean_pfc": 8.073,
+      "mean_hippocampus": 8.354,
+      "fc_striatum_vs_pfc": 30.8,
+      "welch_t_str_vs_pfc": 13.54,
+      "welch_p_str_vs_pfc": 5.574e-21,
+      "fc_striatum_vs_hip": 29.76,
+      "welch_p_str_vs_hip": 5.908e-21
+    },
+    {
+      "probe_id": "225165_at",
+      "gene": "PPP1R1B",
+      "role": "striatal_compartment_positive_control",
+      "mean_striatum": 12390.996,
+      "mean_pfc": 577.997,
+      "mean_hippocampus": 364.51,
+      "fc_striatum_vs_pfc": 21.44,
+      "welch_t_str_vs_pfc": 66.62,
+      "welch_p_str_vs_pfc": 2.856e-64,
+      "fc_striatum_vs_hip": 33.99,
+      "welch_p_str_vs_hip": 1.058e-64
+    }
+  ]
+}

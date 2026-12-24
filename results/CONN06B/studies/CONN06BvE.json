@@ -1,0 +1,163 @@
+{
+  "study_id": "CONN06BvE",
+  "title": "Automated Metadata Healing of UNKNOWN-Suite Tags & SRC-DISC Precedence Resolution",
+  "corpus_audited": {
+    "n_connections": 402,
+    "n_claims": 2725,
+    "n_studies": 1805,
+    "n_provenance_discrepancies": 3
+  },
+  "unknown_suite_healing": {
+    "connections_unknown_before": 99,
+    "connections_healed": 95,
+    "connections_unmapped_bot_miss": 4,
+    "connections_residual_unknown": 0,
+    "healing_rate_pct": 95.96,
+    "healed_suite_distribution": {
+      "ATLAS_V9": 89,
+      "REV002C": 34,
+      "CONN02": 33,
+      "CONN05": 27,
+      "108I": 24,
+      "CONN02B": 23,
+      "CONN01B": 23,
+      "CONN01": 22,
+      "108H": 20,
+      "108D": 20,
+      "083F": 18,
+      "108E": 15,
+      "084D": 15,
+      "111C": 13,
+      "083D": 9
+    },
+    "sample_healed_connections": [
+      {
+        "connection_id": "CONN-00353",
+        "before_suites": [
+          "UNKNOWN"
+        ],
+        "supporting_studies": [
+          "ATLAS_V9"
+        ],
+        "healed_suites": [
+          "ATLAS_V9"
+        ]
+      },
+      {
+        "connection_id": "CONN-00354",
+        "before_suites": [
+          "UNKNOWN"
+        ],
+        "supporting_studies": [
+          "ATLAS_V9"
+        ],
+        "healed_suites": [
+          "ATLAS_V9"
+        ]
+      },
+      {
+        "connection_id": "CONN-00355",
+        "before_suites": [
+          "UNKNOWN"
+        ],
+        "supporting_studies": [
+          "ATLAS_V9"
+        ],
+        "healed_suites": [
+          "ATLAS_V9"
+        ]
+      },
+      {
+        "connection_id": "CONN-00358",
+        "before_suites": [
+          "UNKNOWN"
+        ],
+        "supporting_studies": [
+          "ATLAS_V9"
+        ],
+        "healed_suites": [
+          "ATLAS_V9"
+        ]
+      },
+      {
+        "connection_id": "CONN-00360",
+        "before_suites": [
+          "UNKNOWN"
+        ],
+        "supporting_studies": [
+          "ATLAS_V9"
+        ],
+        "healed_suites": [
+          "ATLAS_V9"
+        ]
+      },
+      {
+        "connection_id": "CONN-00363",
+        "before_suites": [
+          "UNKNOWN"
+        ],
+        "supporting_studies": [
+          "ATLAS_V9"
+        ],
+        "healed_suites": [
+          "ATLAS_V9"
+        ]
+      },
+      {
+        "connection_id": "CONN-00365",
+        "before_suites": [
+          "UNKNOWN"
+        ],
+        "supporting_studies": [
+          "ATLAS_V9"
+        ],
+        "healed_suites": [
+          "ATLAS_V9"
+        ]
+      },
+      {
+        "connection_id": "CONN-00369",
+        "before_suites": [
+          "UNKNOWN"
+        ],
+        "supporting_studies": [
+          "ATLAS_V9"
+        ],
+        "healed_suites": [
+          "ATLAS_V9"
+        ]
+      }
+    ]
+  },
+  "src_disc_resolution": {
+    "n_src_disc_tensions_found": 3,
+    "precedence_policy": "Machine-readable grader JSON overrides narrative README prose (ENTER-KIS 2.0 Section 4.1)",
+    "resolved_tensions": [
+      {
+        "tension_id": "TENS-0001",
+        "entity": "SRC-DISC",
+        "original_classification": "METADATA_CONFLICT",
+        "original_status": "UNRESOLVED",
+        "precedence_rule": "GRADER_JSON_OVER_README_PROSE",
+        "healed_status": "RESOLVED_BY_MACHINE_GRADER_PRECEDENCE"
+      },
+      {
+        "tension_id": "TENS-0002",
+        "entity": "SRC-DISC",
+        "original_classification": "METADATA_CONFLICT",
+        "original_status": "UNRESOLVED",
+        "precedence_rule": "GRADER_JSON_OVER_README_PROSE",
+        "healed_status": "RESOLVED_BY_MACHINE_GRADER_PRECEDENCE"
+      },
+      {
+        "tension_id": "TENS-0003",
+        "entity": "SRC-DISC",
+        "original_classification": "METADATA_CONFLICT",
+        "original_status": "UNRESOLVED",
+        "precedence_rule": "GRADER_JSON_OVER_README_PROSE",
+        "healed_status": "RESOLVED_BY_MACHINE_GRADER_PRECEDENCE"
+      }
+    ]
+  },
+  "verdict": "PASS: Healed 95/99 (96.0%) UNKNOWN-suite connection tags (0 residual UNKNOWNs; dominant source ATLAS_V9) and resolved 3 SRC-DISC tensions via grader-JSON precedence."
+}

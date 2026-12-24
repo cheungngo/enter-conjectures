@@ -1,0 +1,126 @@
+{
+  "study_id": "CONN06BvG",
+  "title": "Live LINK-19 Empirical Precision & AUROC Benchmark Across All 98 Prior + 6 Active Studies",
+  "n_completed_studies_parsed": 104,
+  "n_connections_in_corpus": 402,
+  "n_connections_empirically_tested": 217,
+  "n_empirically_uncontested_supported": 93,
+  "n_empirically_contested_or_attenuated": 124,
+  "baseline_empirical_precision": 0.4286,
+  "score_discrimination": {
+    "evidence_score": {
+      "auroc": 0.5464,
+      "pr_auc": 0.4693
+    },
+    "priority_score": {
+      "auroc": 0.4779,
+      "pr_auc": 0.4303
+    },
+    "n_supporting_suites": {
+      "auroc": 0.6012,
+      "pr_auc": 0.5823
+    },
+    "enter_connections_v2_insample": {
+      "auroc": 0.6546,
+      "pr_auc": 0.6301
+    },
+    "enter_connections_v2_5fold_cv": {
+      "auroc": 0.6332,
+      "pr_auc": 0.6083
+    }
+  },
+  "v2_composite_standardized_weights": {
+    "intercept": -0.2917,
+    "evidence_score": 0.2506,
+    "priority_score": -0.5664,
+    "n_supp_suites": 0.6975,
+    "n_supp_claims": 0.0703
+  },
+  "algorithm_precision_breakdown": {
+    "LINK-01": {
+      "n_matched": 32,
+      "empirical_precision": 0.4688,
+      "mean_evidence_score": 89.301,
+      "mean_priority_score": 73.844
+    },
+    "LINK-02": {
+      "n_matched": 7,
+      "empirical_precision": 0.7143,
+      "mean_evidence_score": 93.983,
+      "mean_priority_score": 75.821
+    },
+    "LINK-03": {
+      "n_matched": 5,
+      "empirical_precision": 1.0,
+      "mean_evidence_score": 92.514,
+      "mean_priority_score": 75.65
+    },
+    "LINK-06": {
+      "n_matched": 1,
+      "empirical_precision": 1.0,
+      "mean_evidence_score": 97.3,
+      "mean_priority_score": 79.25
+    },
+    "LINK-08": {
+      "n_matched": 21,
+      "empirical_precision": 0.5714,
+      "mean_evidence_score": 86.562,
+      "mean_priority_score": 70.536
+    },
+    "LINK-09": {
+      "n_matched": 63,
+      "empirical_precision": 0.4286,
+      "mean_evidence_score": 84.611,
+      "mean_priority_score": 78.107
+    },
+    "LINK-11": {
+      "n_matched": 5,
+      "empirical_precision": 0.6,
+      "mean_evidence_score": 81.724,
+      "mean_priority_score": 72.2
+    },
+    "LINK-16": {
+      "n_matched": 18,
+      "empirical_precision": 0.1111,
+      "mean_evidence_score": 83.268,
+      "mean_priority_score": 74.417
+    },
+    "LINK-17": {
+      "n_matched": 5,
+      "empirical_precision": 0.6,
+      "mean_evidence_score": 92.816,
+      "mean_priority_score": 87.5
+    },
+    "LINK-18": {
+      "n_matched": 8,
+      "empirical_precision": 0.75,
+      "mean_evidence_score": 92.438,
+      "mean_priority_score": 78.688
+    },
+    "LINK-19": {
+      "n_matched": 15,
+      "empirical_precision": 0.2,
+      "mean_evidence_score": 91.133,
+      "mean_priority_score": 82.3
+    },
+    "LINK-20": {
+      "n_matched": 20,
+      "empirical_precision": 0.3,
+      "mean_evidence_score": 70.911,
+      "mean_priority_score": 72.15
+    },
+    "LINK-22": {
+      "n_matched": 1,
+      "empirical_precision": 1.0,
+      "mean_evidence_score": 75.44,
+      "mean_priority_score": 64.25
+    },
+    "LINK-25": {
+      "n_matched": 16,
+      "empirical_precision": 0.25,
+      "mean_evidence_score": 88.639,
+      "mean_priority_score": 76.363
+    }
+  },
+  "verdict": "BENCHMARKED (217/402 connections empirically audited across 104 studies): uncontested precision=42.9%; evidence_score AUROC=0.546, priority_score AUROC=0.478, enter-connections v2.0 5-fold CV AUROC=0.633 (PR-AUC=0.608)."
+}

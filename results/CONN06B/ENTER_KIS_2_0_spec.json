@@ -1,0 +1,59 @@
+{
+  "schema_name": "ENTER-KIS 2.0",
+  "version": "2.0.0",
+  "supersedes": "ENTER-KIS 1.1",
+  "programme": "EC-2026 (CONN01-CONN06B, 107 studies)",
+  "predicates_12": [
+    "UPREGULATES",
+    "DOWNREGULATES",
+    "ACTIVATES",
+    "INHIBITS",
+    "COLOCALIZES_WITH",
+    "CAUSALLY_INCREASES_RISK",
+    "CAUSALLY_PROTECTS",
+    "SPLICES_ISOFORM",
+    "METHYLATES_LOCUS",
+    "BINDS_OR_CLEAVES",
+    "CONFIRMED_NULL_EQUIVALENCE",
+    "CONFOUNDED_BY_CELL_PROLIFERATION"
+  ],
+  "epistemic_axes": [
+    "POLARITY_SIGN",
+    "COMPARTMENT (MITOTIC vs POSTMITOTIC)",
+    "ASSAY (TOTAL_MRNA vs SPLICING vs PROTEIN vs DNAM)",
+    "ANATOMY",
+    "ANCESTRY_LD",
+    "CONFOUNDER_ATTENUATION"
+  ],
+  "hyp_ec_0009_gates": [
+    {
+      "gate": "COLOC_PRIOR_SENSITIVITY",
+      "threshold": "max_abs_delta_PP_H4 <= 0.25 across p12 in [1e-6, 1e-5, 1e-4]",
+      "action_on_fail": "DOWNGRADE_TO_PRIOR_SENSITIVE"
+    },
+    {
+      "gate": "FIELLER_RATIO_BOUNDEDNESS",
+      "threshold": "exposure_z^2 > 3.8415 (F > 3.8415; strong F > 10)",
+      "action_on_fail": "FLAG_FIELLER_UNBOUNDED"
+    },
+    {
+      "gate": "CROSS_ANCESTRY_LD_PORTABILITY",
+      "threshold": "EAS_r2 >= 0.40 for top EUR LD proxies (EUR_r2 >= 0.80)",
+      "action_on_fail": "FLAG_ANCESTRY_LD_FRAGILE"
+    },
+    {
+      "gate": "ZERO_SILENT_ZERO_IMPUTATION",
+      "threshold": "MISSING_AS_ZERO = False; all unassayed loci emitted as bot_MISS[...]",
+      "action_on_fail": "HARD_FAIL"
+    }
+  ],
+  "metadata_precedence": "GRADER_JSON_OVER_README_PROSE",
+  "missingness_policy": "MISSING_AS_ZERO = False; mandatory explicit bot_MISS[<REASON>] tokens",
+  "enter_connections_v2_weights": {
+    "intercept": -0.2917,
+    "evidence_score": 0.2506,
+    "priority_score": -0.5664,
+    "n_supp_suites": 0.6975,
+    "n_supp_claims": 0.0703
+  }
+}

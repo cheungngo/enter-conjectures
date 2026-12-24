@@ -1,0 +1,44 @@
+{
+  "study_id": "CONN06BvD",
+  "title": "Resolving TENS-0016 (LINC03112: 110BvA vs 110AvA) via Ensembl GRCh38, GTEx v8/v10 & GSE68719 Capture Audit",
+  "tension_id": "TENS-0016",
+  "gene_symbol": "LINC03112",
+  "ensembl_grch38": {
+    "ensembl_id": "ENSG00000292360",
+    "biotype": "lncRNA",
+    "chromosome": "Y",
+    "start": 2566022,
+    "end": 2609292,
+    "n_transcripts": 31,
+    "description": "long intergenic non-protein coding RNA 3112 [Source:HGNC Symbol;Acc:HGNC:56853]"
+  },
+  "gtex_v8_gencode_v26": {
+    "symbol_found_in_v26": 0,
+    "ensembl_id_found_in_v26": 0,
+    "v26_symbol_if_present": "bot_MISS[UNANNOTATED_IN_GENCODE_V26]",
+    "n_tissues_quantified": 0,
+    "max_median_tpm": "bot_MISS[LNCRNA_NOT_CAPTURED_GTEX_V8]",
+    "top_5_tissues": []
+  },
+  "gtex_v10_gencode_v39": {
+    "symbol_found_in_v39": 0,
+    "ensembl_id_found_in_v39": 0,
+    "v39_symbol_if_present": "bot_MISS[UNANNOTATED_IN_GENCODE_V39]",
+    "n_tissues_quantified": 0,
+    "max_median_tpm": "bot_MISS[LNCRNA_NOT_CAPTURED_GTEX_V10]",
+    "top_5_tissues": []
+  },
+  "gse68719_pd_ba9_pcg_audit": {
+    "n_samples": 74,
+    "n_genes_in_matrix": 17580,
+    "linc03112_present": 0,
+    "n_linc_genes_in_pcg_matrix": 0,
+    "capture_token": "bot_MISS[LNCRNA_NOT_CAPTURED]"
+  },
+  "gpl570_array_audit": {
+    "linc03112_present": 0,
+    "capture_token": "bot_MISS[LNCRNA_NOT_CAPTURED]"
+  },
+  "resolution_classification": "ASSAY_CAPTURE_AND_ANNOTATION_DRIFT",
+  "verdict": "RESOLVED (bot_MISS[LNCRNA_NOT_CAPTURED] + GENCODE annotation drift): LINC03112 (ENSG00000292360, biotype=lncRNA, chrY) is completely absent from GSE68719 PD BA9 protein-coding count matrix (0/17580 genes; bot_MISS[LNCRNA_NOT_CAPTURED]) and Affymetrix GPL570 (bot_MISS[LNCRNA_NOT_CAPTURED]), and unannotated by HGNC symbol in GTEx v8 GENCODE v26 (symbol_found=False, ensembl_found=False). Treating uncaptured lncRNA cohorts as zero creates a false contradiction."
+}

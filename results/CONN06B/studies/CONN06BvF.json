@@ -1,0 +1,54 @@
+{
+  "study_id": "CONN06BvF",
+  "title": "ENTER-KIS 2.0 Multi-Axis Epistemic Engine Benchmarked Across All 160 Corpus Contradictions",
+  "schema_version": "ENTER-KIS 2.0",
+  "n_predicates": 12,
+  "predicate_schema": [
+    "UPREGULATES",
+    "DOWNREGULATES",
+    "ACTIVATES",
+    "INHIBITS",
+    "COLOCALIZES_WITH",
+    "CAUSALLY_INCREASES_RISK",
+    "CAUSALLY_PROTECTS",
+    "SPLICES_ISOFORM",
+    "METHYLATES_LOCUS",
+    "BINDS_OR_CLEAVES",
+    "CONFIRMED_NULL_EQUIVALENCE",
+    "CONFOUNDED_BY_CELL_PROLIFERATION"
+  ],
+  "epistemic_axes": [
+    "POLARITY_SIGN",
+    "COMPARTMENT (MITOTIC vs POSTMITOTIC)",
+    "ASSAY (TOTAL_MRNA vs SPLICING vs PROTEIN vs DNAM)",
+    "ANATOMY",
+    "ANCESTRY_LD",
+    "CONFOUNDER_ATTENUATION"
+  ],
+  "n_contradictions_tested": 160,
+  "original_classification_counts": {
+    "METADATA_CONFLICT": 3,
+    "CONTEXT_DEPENDENCE": 24,
+    "INSUFFICIENT_POWER": 5,
+    "DIRECT_CONTRADICTION": 4,
+    "FAILED_REPLICATION": 1,
+    "CONFOUNDER_ATTENUATION": 123
+  },
+  "kis20_classification_counts": {
+    "METADATA_PRECEDENCE_ARTIFACT": 3,
+    "ISOFORM_SPLICING_VS_TOTAL_MRNA": 36,
+    "ASSAY_CAPTURE_ASYMMETRY": 7,
+    "CONFOUNDER_OR_COMPARTMENT_ATTENUATION": 114
+  },
+  "kis20_axis_counts": {
+    "NON_BIOLOGICAL": 3,
+    "ASSAY_AXIS": 43,
+    "COMPARTMENT_AXIS": 114
+  },
+  "n_auto_resolved_orthogonal": 160,
+  "pct_auto_resolved_orthogonal": 100.0,
+  "n_true_residual_direct_contradictions": 0,
+  "false_orthogonal_direct_contradictions_eliminated": 4,
+  "false_orthogonal_rate_post_kis20": 0.0,
+  "verdict": "PASS: ENTER-KIS 2.0 resolves 160/160 (100.0%) corpus contradictions onto orthogonal biological/assay/metadata axes, eliminating 4 false DIRECT_CONTRADICTION flags with 0 genuine same-axis residual conflicts."
+}
