@@ -1,0 +1,150 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d7" for="edge" attr.name="effect" attr.type="string"/>
+<key id="d6" for="edge" attr.name="study" attr.type="string"/>
+<key id="d5" for="node" attr.name="dataset" attr.type="string"/>
+<key id="d4" for="node" attr.name="eqtl_lead" attr.type="string"/>
+<key id="d3" for="node" attr.name="eqtl_ranks" attr.type="long"/>
+<key id="d2" for="node" attr.name="phase" attr.type="string"/>
+<key id="d1" for="node" attr.name="role" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="GENE:ORAI1">
+  <data key="d0">GENE</data>
+  <data key="d1">SOCE_CA2_PORE_PRIORITY_LEAD</data>
+</node>
+<node id="GENE:CCDC71L">
+  <data key="d0">GENE</data>
+  <data key="d1">7Q22_3_VASCULAR_EFFECTOR</data>
+</node>
+<node id="GENE:STIM1">
+  <data key="d0">GENE</data>
+  <data key="d1">ER_CA2_SENSOR</data>
+</node>
+<node id="GENE:ODC1">
+  <data key="d0">GENE</data>
+  <data key="d1">POLYAMINE_RATE_LIMITING</data>
+</node>
+<node id="GENE:DHPS">
+  <data key="d0">GENE</data>
+  <data key="d1">HYPUSINATION_STEP1_CONTRAINDICATED</data>
+</node>
+<node id="GENE:DOHH">
+  <data key="d0">GENE</data>
+  <data key="d1">HYPUSINATION_STEP2_CONTRAINDICATED</data>
+</node>
+<node id="GENE:EIF5A">
+  <data key="d0">GENE</data>
+  <data key="d1">HYPUSINATED_TRANSLATION_FACTOR</data>
+</node>
+<node id="GENE:SRL">
+  <data key="d0">GENE</data>
+  <data key="d1">CARDIAC_SR_CA2_BUFFER</data>
+</node>
+<node id="PATHWAY:MITOCARTA_OXPHOS_CI_CV">
+  <data key="d0">PATHWAY</data>
+  <data key="d1">TRANSLATIONAL_COLLAPSE_TARGET</data>
+</node>
+<node id="PATHWAY:TCA_CYCLE">
+  <data key="d0">PATHWAY</data>
+  <data key="d1">COMPENSATORY_UPREGULATION</data>
+</node>
+<node id="DRUG:ZEGOCRACTIN">
+  <data key="d0">DRUG</data>
+  <data key="d2">PHASE2_ACUTE_CRITICAL_CARE</data>
+</node>
+<node id="DRUG:DEFERIPRONE">
+  <data key="d0">DRUG</data>
+  <data key="d2">PHASE4_CONTRAINDICATED</data>
+</node>
+<node id="DRUG:DEFERASIROX">
+  <data key="d0">DRUG</data>
+  <data key="d2">PHASE4_INDICATION_COMPARATOR</data>
+</node>
+<node id="DRUG:CICLOPIROX">
+  <data key="d0">DRUG</data>
+  <data key="d2">PHASE4_CONTRAINDICATED</data>
+</node>
+<node id="DRUG:TERBINAFINE">
+  <data key="d0">DRUG</data>
+  <data key="d2">PHASE4_INDICATION_COMPARATOR</data>
+</node>
+<node id="TISSUE:WHOLE_BLOOD">
+  <data key="d0">TISSUE</data>
+  <data key="d3">2</data>
+</node>
+<node id="TISSUE:PANCREAS">
+  <data key="d0">TISSUE</data>
+  <data key="d4">rs4760125</data>
+</node>
+<node id="TISSUE:ARTERY_AORTA">
+  <data key="d0">TISSUE</data>
+  <data key="d4">rs73227911</data>
+</node>
+<node id="TISSUE:MUSCLE_SKELETAL">
+  <data key="d0">TISSUE</data>
+  <data key="d4">rs117592564</data>
+</node>
+<node id="TISSUE:HEART_ATRIAL_APPENDAGE">
+  <data key="d0">TISSUE</data>
+  <data key="d4">rs7398511</data>
+</node>
+<node id="CELLTYPE:AORTA_MACROPHAGE">
+  <data key="d0">CELLTYPE</data>
+  <data key="d5">GSE155468</data>
+</node>
+<node id="CELLTYPE:AORTA_VSMC">
+  <data key="d0">CELLTYPE</data>
+  <data key="d5">GSE155468</data>
+</node>
+<edge source="GENE:CCDC71L" target="GENE:ORAI1">
+  <data key="d6">CONN01BvA_vJ</data>
+  <data key="d7">carotid_mac_adj_rho=+0.491; aorta_scRNA_adj_rho=+0.329; macrophage_rho=+0.682</data>
+</edge>
+<edge source="GENE:DOHH" target="PATHWAY:MITOCARTA_OXPHOS_CI_CV">
+  <data key="d6">CONN01BvC_vJ</data>
+  <data key="d7">dTE=-0.6187, DOHH_harsher_p=3.94e-5</data>
+</edge>
+<edge source="GENE:DOHH" target="PATHWAY:TCA_CYCLE">
+  <data key="d6">CONN01BvC_vJ</data>
+  <data key="d7">compensatory_dTE=+0.3919, MW_p=0.024</data>
+</edge>
+<edge source="GENE:EIF5A" target="PATHWAY:MITOCARTA_OXPHOS_CI_CV">
+  <data key="d6">CONN01BvC_vJ</data>
+  <data key="d7">dTE=-0.4987, MW_p=2.14e-19</data>
+</edge>
+<edge source="DRUG:ZEGOCRACTIN" target="GENE:ORAI1">
+  <data key="d6">CONN01BvG_vK</data>
+  <data key="d7">8_Phase2_acute_trials; bypasses_eIF5A_OXPHOS</data>
+</edge>
+<edge source="DRUG:DEFERIPRONE" target="GENE:DOHH">
+  <data key="d6">CONN01BvK</data>
+  <data key="d7">Cardiomyopathy_ROR=5.66_p=0.022_vs_Deferasirox</data>
+</edge>
+<edge source="DRUG:CICLOPIROX" target="GENE:DOHH">
+  <data key="d6">CONN01BvK</data>
+  <data key="d7">Cardiac_Failure_ROR=4.55_p=1.12e-4_vs_Terbinafine</data>
+</edge>
+<edge source="TISSUE:WHOLE_BLOOD" target="TISSUE:PANCREAS">
+  <data key="d6">CONN01BvI</data>
+  <data key="d7">shared_rank1_rs4760125, PP.H4=0.9331</data>
+</edge>
+<edge source="TISSUE:WHOLE_BLOOD" target="TISSUE:HEART_ATRIAL_APPENDAGE">
+  <data key="d6">CONN01BvI</data>
+  <data key="d7">r2_pan_ancestry=1.00, PP.H4=0.9064</data>
+</edge>
+<edge source="TISSUE:WHOLE_BLOOD" target="TISSUE:ARTERY_AORTA">
+  <data key="d6">CONN01BvE_vI</data>
+  <data key="d7">PP.H4=0.9233_p12_1e-5; low_MAF_0.036_rs73227911</data>
+</edge>
+<edge source="TISSUE:WHOLE_BLOOD" target="TISSUE:MUSCLE_SKELETAL">
+  <data key="d6">CONN01BvE_vI</data>
+  <data key="d7">PP.H4=0.8739_p12_1e-5; unlinked_to_Aorta_r2&lt;0.05</data>
+</edge>
+<edge source="CELLTYPE:AORTA_MACROPHAGE" target="GENE:ORAI1">
+  <data key="d6">CONN01BvJ</data>
+  <data key="d7">20.4pct_expr; CCDC71L_rho=+0.682_p=0.021</data>
+</edge>
+<edge source="CELLTYPE:AORTA_VSMC" target="GENE:ORAI1">
+  <data key="d6">CONN01BvJ</data>
+  <data key="d7">TAA_vs_Control_delta=+0.0175_p=0.0485</data>
+</edge>
+</graph></graphml>

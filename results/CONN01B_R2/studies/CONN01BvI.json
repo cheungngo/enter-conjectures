@@ -1,0 +1,439 @@
+{
+  "study_id": "CONN01BvI",
+  "suite": "CONN01B_R2",
+  "title": "ORAI1 49-Tissue Conditional eQTL Fine-Mapping, Cross-Ancestry 1000G LD (EUR/EAS/AFR), Prior-Sensitivity Wakefield ABF & Open Targets v4 Constraint Audit",
+  "status": "SUPPORTED",
+  "upgrades_study": "CONN01BvE",
+  "orai1_gencode_id": "ENSG00000276045.2",
+  "gtex_v8_49tissue_overview": {
+    "total_sig_eqtl_rows": 1471,
+    "n_tissues_with_sig_eqtl": 17,
+    "n_independent_conditional_signals": 20,
+    "n_tissues_with_rank2_signal": 3,
+    "top_10_tissues_by_eqtl_count": {
+      "Whole_Blood": 235,
+      "Esophagus_Mucosa": 188,
+      "Nerve_Tibial": 170,
+      "Muscle_Skeletal": 131,
+      "Thyroid": 124,
+      "Esophagus_Muscularis": 114,
+      "Artery_Aorta": 68,
+      "Esophagus_Gastroesophageal_Junction": 67,
+      "Colon_Transverse": 65,
+      "Pancreas": 64
+    },
+    "whole_blood_conditional_signals": [
+      {
+        "tissueSiteDetailId": "Whole_Blood",
+        "rank": 1,
+        "snpId": "rs4760125",
+        "variantId": "chr12_121642853_G_A_b38",
+        "pos": 121642853,
+        "tssDistance": 16303,
+        "maf": 0.160448,
+        "nes": 0.246807,
+        "pValue": 6.317160000000001e-18
+      },
+      {
+        "tissueSiteDetailId": "Whole_Blood",
+        "rank": 2,
+        "snpId": "rs78888415",
+        "variantId": "chr12_121646034_G_A_b38",
+        "pos": 121646034,
+        "tssDistance": 19484,
+        "maf": 0.0156716,
+        "nes": 0.447369,
+        "pValue": 9.11242e-08
+      }
+    ],
+    "pancreas_conditional_signals": [
+      {
+        "tissueSiteDetailId": "Pancreas",
+        "rank": 1,
+        "snpId": "rs4760125",
+        "variantId": "chr12_121642853_G_A_b38",
+        "pos": 121642853,
+        "tssDistance": 16303,
+        "maf": 0.159016,
+        "nes": 0.315563,
+        "pValue": 2.35843e-09
+      }
+    ],
+    "heart_atrial_appendage_conditional_signals": [
+      {
+        "tissueSiteDetailId": "Heart_Atrial_Appendage",
+        "rank": 1,
+        "snpId": "rs7398511",
+        "variantId": "chr12_121634923_C_A_b38",
+        "pos": 121634923,
+        "tssDistance": 8373,
+        "maf": 0.185484,
+        "nes": 0.227097,
+        "pValue": 1.69091e-06
+      }
+    ]
+  },
+  "prior_sensitivity_coloc_highlights": [
+    {
+      "pair": "Whole_Blood<->Artery_Aorta",
+      "n_shared": 33,
+      "nes_spearman_rho": 0.47,
+      "PP_H4_p12_1e-06": 0.546114,
+      "PP_H4_p12_1e-05": 0.923265,
+      "PP_H4_p12_5e-05": 0.983649,
+      "PP_H4_p12_1e-04": 0.991757
+    },
+    {
+      "pair": "Whole_Blood<->Muscle_Skeletal",
+      "n_shared": 113,
+      "nes_spearman_rho": 0.7154,
+      "PP_H4_p12_1e-06": 0.409293,
+      "PP_H4_p12_1e-05": 0.873879,
+      "PP_H4_p12_5e-05": 0.971945,
+      "PP_H4_p12_1e-04": 0.985773
+    },
+    {
+      "pair": "Whole_Blood<->Pancreas",
+      "n_shared": 64,
+      "nes_spearman_rho": 0.17,
+      "PP_H4_p12_1e-06": 0.58235,
+      "PP_H4_p12_1e-05": 0.933081,
+      "PP_H4_p12_5e-05": 0.985859,
+      "PP_H4_p12_1e-04": 0.992879
+    },
+    {
+      "pair": "Whole_Blood<->Heart_Atrial_Appendage",
+      "n_shared": 27,
+      "nes_spearman_rho": 0.3187,
+      "PP_H4_p12_1e-06": 0.492099,
+      "PP_H4_p12_1e-05": 0.906445,
+      "PP_H4_p12_5e-05": 0.979775,
+      "PP_H4_p12_1e-04": 0.989784
+    },
+    {
+      "pair": "Artery_Aorta<->Muscle_Skeletal",
+      "n_shared": 0,
+      "nes_spearman_rho": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "PP_H4_p12_1e-06": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "PP_H4_p12_1e-05": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "PP_H4_p12_5e-05": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "PP_H4_p12_1e-04": "bot_MISS[INSUFFICIENT_OVERLAP]"
+    },
+    {
+      "pair": "Artery_Aorta<->Pancreas",
+      "n_shared": 0,
+      "nes_spearman_rho": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "PP_H4_p12_1e-06": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "PP_H4_p12_1e-05": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "PP_H4_p12_5e-05": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "PP_H4_p12_1e-04": "bot_MISS[INSUFFICIENT_OVERLAP]"
+    }
+  ],
+  "cross_ancestry_ld_matrix": [
+    {
+      "snp_1": "rs4760125",
+      "label_1": "Whole_Blood_rank1 / Pancreas_rank1",
+      "snp_2": "rs78888415",
+      "label_2": "Whole_Blood_rank2",
+      "r2_EUR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_EUR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "r2_EAS": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_EAS": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "r2_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]"
+    },
+    {
+      "snp_1": "rs4760125",
+      "label_1": "Whole_Blood_rank1 / Pancreas_rank1",
+      "snp_2": "rs73227933",
+      "label_2": "Whole_Blood_marginal_lead",
+      "r2_EUR": 0.8258,
+      "d_prime_EUR": 1.0,
+      "r2_EAS": 0.4937,
+      "d_prime_EAS": 1.0,
+      "r2_AFR": 0.1252,
+      "d_prime_AFR": 1.0
+    },
+    {
+      "snp_1": "rs4760125",
+      "label_1": "Whole_Blood_rank1 / Pancreas_rank1",
+      "snp_2": "rs73227911",
+      "label_2": "Artery_Aorta_rank1",
+      "r2_EUR": 0.1835,
+      "d_prime_EUR": 0.8541,
+      "r2_EAS": 0.437,
+      "d_prime_EAS": 0.7801,
+      "r2_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]"
+    },
+    {
+      "snp_1": "rs4760125",
+      "label_1": "Whole_Blood_rank1 / Pancreas_rank1",
+      "snp_2": "rs117592564",
+      "label_2": "Muscle_Skeletal_rank1",
+      "r2_EUR": 0.5953,
+      "d_prime_EUR": 0.9769,
+      "r2_EAS": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_EAS": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "r2_AFR": 0.0805,
+      "d_prime_AFR": 1.0
+    },
+    {
+      "snp_1": "rs4760125",
+      "label_1": "Whole_Blood_rank1 / Pancreas_rank1",
+      "snp_2": "rs7398511",
+      "label_2": "Heart_Atrial_Appendage_rank1",
+      "r2_EUR": 1.0,
+      "d_prime_EUR": 1.0,
+      "r2_EAS": 0.9949,
+      "d_prime_EAS": 1.0,
+      "r2_AFR": 1.0,
+      "d_prime_AFR": 1.0
+    },
+    {
+      "snp_1": "rs78888415",
+      "label_1": "Whole_Blood_rank2",
+      "snp_2": "rs73227933",
+      "label_2": "Whole_Blood_marginal_lead",
+      "r2_EUR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_EUR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "r2_EAS": 0.1792,
+      "d_prime_EAS": 1.0,
+      "r2_AFR": 0.1633,
+      "d_prime_AFR": 1.0
+    },
+    {
+      "snp_1": "rs78888415",
+      "label_1": "Whole_Blood_rank2",
+      "snp_2": "rs73227911",
+      "label_2": "Artery_Aorta_rank1",
+      "r2_EUR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_EUR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "r2_EAS": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_EAS": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "r2_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]"
+    },
+    {
+      "snp_1": "rs78888415",
+      "label_1": "Whole_Blood_rank2",
+      "snp_2": "rs117592564",
+      "label_2": "Muscle_Skeletal_rank1",
+      "r2_EUR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_EUR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "r2_EAS": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_EAS": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "r2_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]"
+    },
+    {
+      "snp_1": "rs78888415",
+      "label_1": "Whole_Blood_rank2",
+      "snp_2": "rs7398511",
+      "label_2": "Heart_Atrial_Appendage_rank1",
+      "r2_EUR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_EUR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "r2_EAS": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_EAS": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "r2_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]"
+    },
+    {
+      "snp_1": "rs73227933",
+      "label_1": "Whole_Blood_marginal_lead",
+      "snp_2": "rs73227911",
+      "label_2": "Artery_Aorta_rank1",
+      "r2_EUR": 0.1484,
+      "d_prime_EUR": 0.8452,
+      "r2_EAS": 0.2138,
+      "d_prime_EAS": 0.7765,
+      "r2_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]"
+    },
+    {
+      "snp_1": "rs73227933",
+      "label_1": "Whole_Blood_marginal_lead",
+      "snp_2": "rs117592564",
+      "label_2": "Muscle_Skeletal_rank1",
+      "r2_EUR": 0.4901,
+      "d_prime_EUR": 0.9754,
+      "r2_EAS": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_EAS": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "r2_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]"
+    },
+    {
+      "snp_1": "rs73227933",
+      "label_1": "Whole_Blood_marginal_lead",
+      "snp_2": "rs7398511",
+      "label_2": "Heart_Atrial_Appendage_rank1",
+      "r2_EUR": 0.8258,
+      "d_prime_EUR": 1.0,
+      "r2_EAS": 0.4911,
+      "d_prime_EAS": 1.0,
+      "r2_AFR": 0.1252,
+      "d_prime_AFR": 1.0
+    },
+    {
+      "snp_1": "rs73227911",
+      "label_1": "Artery_Aorta_rank1",
+      "snp_2": "rs117592564",
+      "label_2": "Muscle_Skeletal_rank1",
+      "r2_EUR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_EUR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "r2_EAS": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_EAS": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "r2_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]"
+    },
+    {
+      "snp_1": "rs73227911",
+      "label_1": "Artery_Aorta_rank1",
+      "snp_2": "rs7398511",
+      "label_2": "Heart_Atrial_Appendage_rank1",
+      "r2_EUR": 0.1835,
+      "d_prime_EUR": 0.8541,
+      "r2_EAS": 0.4397,
+      "d_prime_EAS": 0.7805,
+      "r2_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_AFR": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]"
+    },
+    {
+      "snp_1": "rs117592564",
+      "label_1": "Muscle_Skeletal_rank1",
+      "snp_2": "rs7398511",
+      "label_2": "Heart_Atrial_Appendage_rank1",
+      "r2_EUR": 0.5953,
+      "d_prime_EUR": 0.9769,
+      "r2_EAS": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "d_prime_EAS": "bot_MISS[LD_BELOW_0.05_OR_MONOMORPHIC]",
+      "r2_AFR": 0.0805,
+      "d_prime_AFR": 1.0
+    }
+  ],
+  "opentargets_v4_orai1": {
+    "genetic_constraint": [
+      {
+        "constraintType": "syn",
+        "exp": 187.9199981689453,
+        "obs": 221,
+        "oe": 1.1759999990463257,
+        "oeLower": 1.0540000200271606,
+        "oeUpper": 1.3147000074386597,
+        "score": -1.4397000074386597,
+        "upperRank": null
+      },
+      {
+        "constraintType": "mis",
+        "exp": 435.54998779296875,
+        "obs": 418,
+        "oe": 0.9597200155258179,
+        "oeLower": 0.8860399723052979,
+        "oeUpper": 1.0405999422073364,
+        "score": 0.3585500121116638,
+        "upperRank": null
+      },
+      {
+        "constraintType": "lof",
+        "exp": 17.33099937438965,
+        "obs": 14,
+        "oe": 0.8078100085258484,
+        "oeLower": 0.533519983291626,
+        "oeUpper": 1.2628999948501587,
+        "score": 8.453900227323174e-05,
+        "upperRank": 14488
+      }
+    ],
+    "total_associated_diseases": 1224,
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0014383",
+        "disease_name": "myopathy, tubular aggregate, 2",
+        "overall_score": 0.7514,
+        "genetic_association_score": 0.8849
+      },
+      {
+        "disease_id": "MONDO_0013007",
+        "disease_name": "combined immunodeficiency due to ORAI1 deficiency",
+        "overall_score": 0.75,
+        "genetic_association_score": 0.8191
+      },
+      {
+        "disease_id": "MONDO_0008051",
+        "disease_name": "tubular aggregate myopathy",
+        "overall_score": 0.642,
+        "genetic_association_score": 0.6079
+      },
+      {
+        "disease_id": "MONDO_0015974",
+        "disease_name": "severe combined immunodeficiency",
+        "overall_score": 0.4663,
+        "genetic_association_score": 0.0
+      },
+      {
+        "disease_id": "MONDO_0015131",
+        "disease_name": "combined immunodeficiency",
+        "overall_score": 0.4645,
+        "genetic_association_score": 0.0
+      },
+      {
+        "disease_id": "MONDO_0017855",
+        "disease_name": "T-B- severe combined immunodeficiency",
+        "overall_score": 0.462,
+        "genetic_association_score": 0.0
+      },
+      {
+        "disease_id": "MONDO_0044200",
+        "disease_name": "T-B+ severe combined immunodeficiency",
+        "overall_score": 0.462,
+        "genetic_association_score": 0.0
+      },
+      {
+        "disease_id": "MONDO_0008497",
+        "disease_name": "Stormorken syndrome",
+        "overall_score": 0.4206,
+        "genetic_association_score": 0.6079
+      },
+      {
+        "disease_id": "MONDO_0024531",
+        "disease_name": "myopathy, tubular aggregate, 1",
+        "overall_score": 0.3823,
+        "genetic_association_score": 0.0
+      },
+      {
+        "disease_id": "MONDO_0015695",
+        "disease_name": "combined immunodeficiency due to CRAC channel dysfunction",
+        "overall_score": 0.3696,
+        "genetic_association_score": 0.6079
+      },
+      {
+        "disease_id": "MONDO_0003847",
+        "disease_name": "hereditary disease",
+        "overall_score": 0.1191,
+        "genetic_association_score": 0.1945
+      },
+      {
+        "disease_id": "MONDO_0007254",
+        "disease_name": "breast cancer",
+        "overall_score": 0.1135,
+        "genetic_association_score": 0.0
+      }
+    ],
+    "mouse_ko_phenotype_class_counts": {
+      "reproductive system phenotype": 20,
+      "cellular phenotype": 17,
+      "immune system phenotype": 13,
+      "muscle phenotype": 11,
+      "hematopoietic system phenotype": 9,
+      "homeostasis/metabolism phenotype": 8,
+      "endocrine/exocrine gland phenotype": 8,
+      "mortality/aging": 7,
+      "growth/size/body region phenotype": 6,
+      "behavior/neurological phenotype": 3,
+      "integument phenotype": 3,
+      "vision/eye phenotype": 1
+    }
+  },
+  "key_mechanistic_verdict": "GTEx v8 stepwise conditional mapping confirms Whole_Blood harbors TWO independent ORAI1 cis-eQTLs (rank-1 rs4760125 shared identically with Pancreas p=2.36e-9, Stomach, and Esophagus_GEJ; rank-2 rare signal rs78888415 MAF=0.016). Ensembl 1000G LD proves Artery_Aorta lead rs73227911 (MAF=0.036) and Muscle_Skeletal lead rs117592564 (MAF=0.113) are mutually unlinked (r2<0.05 across EUR/EAS/AFR), while Whole_Blood marginal lead rs73227933 bridges both in EUR (D'=0.845 and 0.975) and LD breaks completely in AFR. Prior-sensitivity ABF confirms Whole_Blood<->Pancreas and Whole_Blood<->Artery_Aorta colocalization remains robust down to p12=1e-6, and Heart_Atrial_Appendage carries a newly identified cis-eQTL (rs7398511, p=1.69e-6) missed in the 6-tissue R1 scan.",
+  "bot_MISS_count": 16
+}

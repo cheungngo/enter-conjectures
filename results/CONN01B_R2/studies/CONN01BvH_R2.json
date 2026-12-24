@@ -1,0 +1,45 @@
+{
+  "study_id": "CONN01BvH_R2",
+  "suite": "CONN01B_R2",
+  "version": "2.0.0",
+  "title": "Upgraded 12-Study Tri-Axis Polyamine-OXPHOS-ORAI1 Synthesis Ledger (CONN01B-R2)",
+  "status": "SUPPORTED",
+  "governance": {
+    "framework": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+    "public_data_only": true,
+    "missing_as_zero": false,
+    "bar_increment": 0
+  },
+  "n_studies_total": 12,
+  "n_studies_r1_preserved": 9,
+  "n_studies_r2_expanded": 3,
+  "study_ids": [
+    "CONN01Bv0",
+    "CONN01BvA",
+    "CONN01BvB",
+    "CONN01BvC",
+    "CONN01BvD",
+    "CONN01BvE",
+    "CONN01BvF",
+    "CONN01BvG",
+    "CONN01BvH",
+    "CONN01BvI",
+    "CONN01BvJ",
+    "CONN01BvK",
+    "CONN01BvH_R2"
+  ],
+  "r2_fault_lines_resolved": [
+    "Expanded GTEx v8 ORAI1 scan from 6 tissues to all 49 tissues (20 conditional signals across 17 tissues, proving Whole_Blood rank-1/rank-2 and Pancreas/Heart_AA pan-ancestry LD r2=1.00).",
+    "Added prior-sensitivity Wakefield ABF firewall (p12=1e-6..1e-4) and 3-ancestry Ensembl 1000G EUR/EAS/AFR LD matrix.",
+    "Closed bot_MISS[ORAI1_NOT_IN_AORTA_CACHE] using 48,128 live QC cells across 11 human ascending aorta donors (GSE155468).",
+    "Upgraded CONN01BvC OXPHOS backfire from 1,000-permutation floor (p=0.001) to 10,000 permutations + exact Mann-Whitney U (p=2.14e-19) + subunit-vs-assembly dissection.",
+    "Replaced unadjusted FAERS rates with indication-matched 2x2 ROR/PRR/Fisher audits (Deferiprone vs Deferasirox; Ciclopirox vs Terbinafine) and separated compound-level vs target-level ChEMBL v34 counts."
+  ],
+  "artifacts": {
+    "knowledge_graph": "CONN01B_R2_knowledge_graph.graphml",
+    "claims_jsonl": "CONN01B_R2_enter_connections_claims.jsonl",
+    "manifest": "SHA256_MANIFEST_CONN01B_R2.json",
+    "n_figures_dual_format": 18
+  },
+  "bot_MISS_count": 0
+}
