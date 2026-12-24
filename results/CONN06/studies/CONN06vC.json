@@ -1,0 +1,42 @@
+{
+  "study_id": "CONN06vC",
+  "title": "Resolving TENS-0027 (QUIESCENCE FAILED_REPLICATION: 083FvB vs 108HvK)",
+  "status": "SUPPORTED",
+  "tension_addressed": "TENS-0027",
+  "gse227766_fibroblast_quiescence": {
+    "n_quiescent": 3,
+    "n_cycling": 2,
+    "n_senescent": 6,
+    "mean_Q": 0.3603,
+    "mean_C": -0.112,
+    "mean_Sen": -0.1428,
+    "t_Q_vs_C": 1.6858,
+    "p_Q_vs_C": 0.2667933958789297,
+    "t_Q_vs_Sen": 2.0253,
+    "p_Q_vs_Sen": 0.08251174308166592,
+    "top3_drivers": [
+      "NR4A1",
+      "BTG2",
+      "KLF4"
+    ],
+    "t_Q_vs_C_after_top3_removal": 1.9114,
+    "p_Q_vs_C_after_top3_removal": 0.1602176582775695
+  },
+  "gse157988_human_muscle_nmn": {
+    "n_total_samples": 92,
+    "n_nmn_arm": 92,
+    "nmn_post_vs_pre_d": 0.0891,
+    "nmn_post_vs_pre_p": 0.6714695973821678,
+    "insulin_vs_basal_d": -0.218,
+    "insulin_vs_basal_p": 0.29835854054150984
+  },
+  "gtex_54tissue_quiescence": {
+    "rho_quiescence_proliferation": 0.6364,
+    "p_quiescence_proliferation": 2.3086147780151954e-07,
+    "rho_quiescence_senescence_arrest_raw": 0.8346,
+    "rho_quiescence_senescence_arrest_prolif_adj": 0.7,
+    "p_quiescence_senescence_arrest_prolif_adj": 3.848074781847274e-09
+  },
+  "adjudication": "CONTEXT_DEPENDENT_STATE_SPECIFIC_QUIESCENCE_REPLICATES_IN_FIBROBLASTS_AND_INSULIN_STIMULUS_NULL_IN_NMN_MUSCLE",
+  "bot_MISS_count": 0
+}

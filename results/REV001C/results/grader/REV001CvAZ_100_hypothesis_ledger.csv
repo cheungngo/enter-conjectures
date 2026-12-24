@@ -1,0 +1,101 @@
+hypothesis_id,track,study,statement,metric_name,observed_value,rule,verdict,source
+REV001C-H001,Track I,v0,Public data acquisition verifies >=25 live files with SHA-256 hashes,v0_verified_new_files,29,>=25 SUPPORTED,SUPPORTED,track01_summary.json
+REV001C-H002,Track I,vA,"Exact weighted covariance keeps 3'DGE NNK DEGs <=20 (eliminating 1,812 artifact)",vA_dge_exact_degs,9,<=20 SUPPORTED,SUPPORTED,track01_summary.json
+REV001C-H003,Track I,vA,AALE SFL vs 3'DGE NNK interaction concordance exceeds r>=0.20,sfl_3pdge_r,0.005152,>=0.20 SUPPORTED; else FALSIFIED,FALSIFIED,track01_summary.json
+REV001C-H004,Track I,vA,DDIT4 retains >=5/6 LOBO hits under per-fold recomputed TMM+voom,ddit4_lobo,0,>=5 SUPPORTED; else FALSIFIED,FALSIFIED,track01_summary.json
+REV001C-H005,Track I,vB,Empirical null calibration maintains max FPR <= 0.07 across models,max_null_fpr,0.05956,<=0.07 SUPPORTED,SUPPORTED,track01_summary.json
+REV001C-H006,Track I,vB,Exact weighted-cov models exhibit zero calibration-drifting models,null_drift_models,0,==0 SUPPORTED,SUPPORTED,track01_summary.json
+REV001C-H007,Track I,vC,Cohort independence audit identifies >=3 genuinely independent external pairs,indep_pairs,3,>=3 SUPPORTED,SUPPORTED,track01_summary.json
+REV001C-H008,Track I,vC,Caco-2 GSE20993 & GSE14284 represent independent external lab replication,shared_maastricht,True,False SUPPORTED; True INVALIDATED_PROVENANCE,INVALIDATED_PROVENANCE,track01_summary.json
+REV001C-H009,Track I,vD,RNA-seq cross-platform discordance correlates negatively with detection rate (rho<=-0.30),det_rate_rho,-0.5974,<=-0.30 SUPPORTED,SUPPORTED,track01_summary.json
+REV001C-H010,Track I,vD,Main exposure effects exceed genetic interactions by >=3x in cross-platform r,main_int_ratio,5.78,>=3.0 SUPPORTED,SUPPORTED,track01_summary.json
+REV001C-H011,Track II,vF,Mgmt-/- mouse liver retains >=100 PERSISTENT_RESPONSE genes from Day1 to Month10,vF_persistent_n,172,>=100 SUPPORTED,SUPPORTED,track02_summary.json
+REV001C-H012,Track II,vF,Acute transient genes outnumber persistent genes in Mgmt-/- Day1->Month10,trans_vs_pers,1070,>0 SUPPORTED,SUPPORTED,track02_summary.json
+REV001C-H013,Track II,vF,Delayed reprogramming emerges at Month10 (>=100 DELAYED_RESPONSE genes),vF_delayed_n,320,>=100 SUPPORTED,SUPPORTED,track02_summary.json
+REV001C-H014,Track II,vI,Month10 NDMA persistence is NOT driven by ordinary aging/maturation (age r < 0.25),vI_age_r,-0.4047,<0.25 SUPPORTED,SUPPORTED,track02_summary.json
+REV001C-H015,Track II,vG,Repair-competent WT mice resolve acute Day1 DEGs (>500) down to <=10 by Month10,vG_wt_m10_sig,0,<=10 SUPPORTED,SUPPORTED,track02_summary.json
+REV001C-H016,Track II,vG,Mgmt-/- mice retain >=300 DEGs at Month10 (DNA-repair gated molecular memory),vG_mgmt_m10_sig,503,>=300 SUPPORTED,SUPPORTED,track02_summary.json
+REV001C-H017,Track II,vG,Mgmt-/- retains >=500 DEGs at Week10 intermediate recovery checkpoint,vG_mgmt_w10_sig,956,>=500 SUPPORTED,SUPPORTED,track02_summary.json
+REV001C-H018,Track II,vJ,Residual variance testing uncovers >=10 VARIANCE_ONLY_MEMORY genes at Month10,vJ_var_only_n,14,>=10 SUPPORTED,SUPPORTED,track02_summary.json
+REV001C-H019,Track II,vH,Early (Day1) and late (Month10) NOC-PUBLIC48 module profiles correlate positively (r>=0.30),vH_mod_r,0.4957,>=0.30 SUPPORTED,SUPPORTED,track02_summary.json
+REV001C-H020,Track II,vF,"Biphasic direction-reversing genes exist (<50 genes, minor fraction of memory)",vF_biphasic_n,11,1..49 SUPPORTED,SUPPORTED,track02_summary.json
+REV001C-H021,Track III,vK,"GSE182860 Rat DEN HCC exhibits massive transcriptional reprogramming (>=3,000 DEGs)",vK_de_fdr05,9195,>=3000 SUPPORTED,SUPPORTED,track03_summary.json
+REV001C-H022,Track III,vL,"GSE93392 Mouse DEN Advanced HCC exhibits >=3,000 DEGs vs Normal liver",vL_adv_de,13337,>=3000 SUPPORTED,SUPPORTED,track03_summary.json
+REV001C-H023,Track III,vM,Rat DEN HCC & Mouse DEN AdvHCC share positive gene-level concordance (r>=0.25),vM_gene_r,0.285,>=0.25 SUPPORTED; >=0.10 PARTIAL,SUPPORTED,track03_summary.json
+REV001C-H024,Track III,vM,Rat DEN HCC & Mouse DEN AdvHCC share reproducible NOC-PUBLIC48 module concordance (r>=0.40),vM_mod_r,0.4299,>=0.40 SUPPORTED; >=0.20 PARTIAL,SUPPORTED,track03_summary.json
+REV001C-H025,Track III,vN,"GSE6764 Human HCC exhibits >=2,000 DEGs vs Normal human liver",vN_hcc_de,4208,>=2000 SUPPORTED,SUPPORTED,track03_summary.json
+REV001C-H026,Track III,vN,GSE6764 Human Cirrhosis exhibits measurable pre-neoplastic remodeling (>=200 DEGs),vN_cirr_de,2807,>=200 SUPPORTED; >=50 PARTIAL,SUPPORTED,track03_summary.json
+REV001C-H027,Track III,vN,Rat DEN HCC converges with Human HCC at NOC-PUBLIC48 module level (r>=0.40),vN_rat_hum_r,0.5104,>=0.40 SUPPORTED,SUPPORTED,track03_summary.json
+REV001C-H028,Track III,vN,Mouse DEN AdvHCC converges with Human HCC at NOC-PUBLIC48 module level (r>=0.35),vN_mouse_hum_r,0.3302,>=0.35 SUPPORTED; >=0.15 PARTIAL,PARTIALLY_SUPPORTED,track03_summary.json
+REV001C-H029,Track III,vP,Human Cirrhosis and Human HCC share a positive module trajectory (r>=0.30),vP_cirr_hcc_r,0.467,>=0.30 SUPPORTED; >=0.10 PARTIAL,SUPPORTED,track03_summary.json
+REV001C-H030,Track III,vO,"Non-NOC Human NASH (GSE89632) induces strong hepatic reprogramming (>=2,000 DEGs)",vO_nash_de,6611,>=2000 SUPPORTED,SUPPORTED,track03_summary.json
+REV001C-H031,Track III,vO,Human HCC module signature is distinct from non-NOC NASH (r < 0.40),vO_hcc_nash_r,0.5894,<0.40 SUPPORTED; >=0.40 FALSIFIED,FALSIFIED,track03_summary.json
+REV001C-H032,Track III,vN,Apparent Rat->Human HCC module concordance disappears (r<0.20) after removing proliferation modules,vN_nonprolif_r,0.4287,<0.20 SUPPORTED; >=0.30 FALSIFIED,FALSIFIED,track03_summary.json
+REV001C-H033,Track IV,vQ,PRJEB37808 ENA WGS archive verifies >=400 DEN mouse liver tumor samples,vQ_samples,455,>=400 SUPPORTED,SUPPORTED,track04_summary.json
+REV001C-H034,Track IV,vT,PRJEB37808 exhibits multi-tumor within-animal clustering (>1.5 samples/animal cluster),vT_samples_per_animal,2.21,>1.5 SUPPORTED; else EXPLORATORY_ONLY,SUPPORTED,track04_summary.json
+REV001C-H035,Track IV,vQ,PRJEB36272 verifies >=200 HepG2 NOC WGS runs,vQ_36272_runs,214,>=200 SUPPORTED,SUPPORTED,track04_summary.json
+REV001C-H036,Track IV,vR,Open GDC TCGA-LIHC returns >=150 top somatically mutated human HCC genes,vR_tcga_n,200,>=150 SUPPORTED,SUPPORTED,track04_summary.json
+REV001C-H037,Track IV,vS,At least 1 Original 12 NNK gene is among TCGA-LIHC top-200 mutated HCC genes,vS_orig12_mut_n,0,>=1 SUPPORTED; 0 FALSIFIED,FALSIFIED,track04_summary.json
+REV001C-H038,Track IV,vS,At least 1 of the 48 candidates is among TCGA-LIHC top-200 mutated HCC genes,vS_cand48_mut_n,1,>=1 SUPPORTED,SUPPORTED,track04_summary.json
+REV001C-H039,Track IV,vS,"TCGA-LIHC top-200 mutated genes are enriched among GSE6764 Human HCC DEGs (OR>=1.3, p<0.05)",vS_or,1.812,>=1.3 SUPPORTED,SUPPORTED,track04_summary.json
+REV001C-H040,Track IV,vS,TCGA-LIHC mutated gene DE rate exceeds genome-wide GSE6764 background DE rate,de_rate_diff,0.1083,>0 SUPPORTED,SUPPORTED,track04_summary.json
+REV001C-H041,Track IV,vU,At least 3 NOC-PUBLIC48 modules contain TCGA-LIHC top-200 somatically mutated genes,vU_mod_mut,3,>=3 SUPPORTED; >=1 PARTIAL,SUPPORTED,track04_summary.json
+REV001C-H042,Track V,vV,PXD021142 PRIDE archive verifies live mouse NDMA phosphoproteomics files (>=5 files),vV_pxd_files,7,>=5 SUPPORTED,SUPPORTED,track05_summary.json
+REV001C-H043,Track V,vW,Processed gene-level phosphoproteomic matrix is available in PXD021142 for RNA concordance,vW_phospho_status,bot_MISS (UNAVAILABLE_PUBLIC_FILE),bot_MISS -> INCONCLUSIVE_BOT_MISS,INCONCLUSIVE_BOT_MISS,track05_summary.json
+REV001C-H044,Track V,vV,PXD021142 establishes SAME_SPECIMEN linkage with GSE332646 Mgmt-/- RNA-seq,vV_linkage,RELATED_STUDY,SAME_SPECIMEN SUPPORTED; else INVALIDATED_PROVENANCE,INVALIDATED_PROVENANCE,track05_summary.json
+REV001C-H045,Track V,vY,Open TG-GATEs Single 24h NDEA shows concordant histopathology findings (>=5),vY_path,10,>=5 SUPPORTED,SUPPORTED,track05_summary.json
+REV001C-H046,Track V,vY,Open TG-GATEs Single 24h NDEA elevates serum ALT (FC > 1.2),vY_alt,1.487,>1.2 SUPPORTED,SUPPORTED,track05_summary.json
+REV001C-H047,Track V,vY,PHH cell viability correlates inversely with transcriptional DE burden (rho <= -0.5),vY_viab_rho,-1,<=-0.5 SUPPORTED,SUPPORTED,track05_summary.json
+REV001C-H048,Track V,vZ,At least 10 of 48 candidates pass Tier 5 orthogonal evidence,n_t5_pass,21,>=10 SUPPORTED,SUPPORTED,track05_summary.json
+REV001C-H049,Track V,vZ,At least 3 Original 12 candidates pass Tier 5 orthogonal evidence,o12_t5_pass,7,>=3 SUPPORTED; >=1 PARTIAL,SUPPORTED,track05_summary.json
+REV001C-H050,Track V,vY,TG-GATEs Repeat 29d ALT fold-change is directly estimable from public biochemistry,rep29_alt,bot_MISS (MISSING),bot_MISS -> INCONCLUSIVE_BOT_MISS,INCONCLUSIVE_BOT_MISS,track05_summary.json
+REV001C-H051,Track VI,vAA,GSE332601 GEO deposition contains 4 Visium sections (10wk & 10mo NDMA/Saline),vAA_sections,4,==4 SUPPORTED,SUPPORTED,track06_summary.json
+REV001C-H052,Track VI,vAA,GSE332601 provides >=3 independent biological animals per arm for population inference,vAA_animals,1,>=3 SUPPORTED; <3 INCONCLUSIVE_LOW_POWER,INCONCLUSIVE_LOW_POWER,track06_summary.json
+REV001C-H053,Track VI,vAB,NDMA Visium section exhibits >=2x higher median Moran's I than Saline (descriptive),vAB_ratio,5.66,>=2.0 EXPLORATORY_ONLY,EXPLORATORY_ONLY,track06_summary.json
+REV001C-H054,Track VI,vAB,NDMA Visium section exhibits strong focal spatial clustering (max Moran's I >= 0.40),vAB_max_mi,0.5945,>=0.40 EXPLORATORY_ONLY,EXPLORATORY_ONLY,track06_summary.json
+REV001C-H055,Track VI,vAB,Saline control Visium section remains spatially near-random (median Moran's I < 0.10),vAB_sal_mi,0.0356,<0.10 SUPPORTED,SUPPORTED,track06_summary.json
+REV001C-H056,Track VI,vAC,Metabolic/zonation modules show strong spatial autocorrelation under NDMA (median I >= 0.30),vAC_zon_mi,0.5341,>=0.30 EXPLORATORY_ONLY,EXPLORATORY_ONLY,track06_summary.json
+REV001C-H057,Track VI,vAC,Injury/ECM remodeling modules show elevated spatial autocorrelation under NDMA (median I >= 0.20),vAC_inj_mi,0.3364,>=0.20 EXPLORATORY_ONLY,EXPLORATORY_ONLY,track06_summary.json
+REV001C-H058,Track VI,vAC,Metabolic zonation Moran's I exceeds injury remodeling Moran's I (zonation baseline effect),zon_minus_inj,0.1978,>0 SUPPORTED,SUPPORTED,track06_summary.json
+REV001C-H059,Track VI,vAE,External UQ human liver spatial dataset is directly downloadable without manual portal step,vAE_status,bot_MISS (UNAVAILABLE_PUBLIC_FILE),bot_MISS -> INCONCLUSIVE_BOT_MISS,INCONCLUSIVE_BOT_MISS,track06_summary.json
+REV001C-H060,Track VI,vAA,Spatial evidence firewall restricts GSE332601 to WITHIN_SECTION_DESCRIPTIVE_ONLY,vAA_scope,WITHIN_SECTION_DESCRIPTIVE_ONLY,WITHIN_SECTION_DESCRIPTIVE_ONLY SUPPORTED,SUPPORTED,track06_summary.json
+REV001C-H061,Track VII,vAF,Human Protein Atlas live API profiles all 48 candidate genes,vAF_hpa,48,==48 SUPPORTED,SUPPORTED,track07_summary.json
+REV001C-H062,Track VII,vAG,GSE63726 fractionated rat DEN hepatocytes exhibit >=200 DEGs vs PBS hepatocytes,vAG_hc_de,763,>=200 SUPPORTED,SUPPORTED,track07_summary.json
+REV001C-H063,Track VII,vAG,GSE63726 fractionated rat DEN non-parenchymal cells exhibit >=100 DEGs vs PBS NPCs,vAG_npc_de,235,>=100 SUPPORTED,SUPPORTED,track07_summary.json
+REV001C-H064,Track VII,vAG,Fractionated DEN Hepatocyte and NPC responses share substantial concordance (r>=0.30),vAG_hc_npc_r,0.5934,>=0.30 SUPPORTED,SUPPORTED,track07_summary.json
+REV001C-H065,Track VII,vAG,Bulk Rat DEN HCC (GSE182860) correlates positively with isolated DEN Hepatocytes,vAG_bulk_hc_r,0.5758,>=0.15 SUPPORTED; >0 PARTIAL,SUPPORTED,track07_summary.json
+REV001C-H066,Track VII,vAG,Bulk Rat DEN HCC (GSE182860) correlates positively with isolated DEN NPCs,vAG_bulk_npc_r,0.4869,>=0.15 SUPPORTED; >0 PARTIAL,SUPPORTED,track07_summary.json
+REV001C-H067,Track VII,vAI,At least 10 of 48 candidates are liver- or group-enriched in HPA,vAI_enriched,0,>=10 SUPPORTED,FALSIFIED,track07_summary.json
+REV001C-H068,Track VII,vAF,Original 12 candidates span >=3 distinct human liver cell lineages in GSE115469,orig12_lin,4,>=3 SUPPORTED,SUPPORTED,track07_summary.json
+REV001C-H069,Track VII,vAG,In vivo GSE304540 shows detectable bulk cell-composition proxy shift (|shift|>=0.5),comp_shift,1.757,>=0.5 SUPPORTED,SUPPORTED,track07_summary.json
+REV001C-H070,Track VII,vAJ,HepaRG differentiation (2D_RG vs 2D_PROL) induces hepatic CYP markers by >=0.5 log2,heparg_shift,1.04,>=0.5 SUPPORTED,SUPPORTED,track07_summary.json
+REV001C-H071,Track VIII,vAK,PHH MNU top-200 signature is NOC-specific (<50% overlap with APAP/Tunicamycin),vAK_mimic,90.5,<50% SUPPORTED; >=50% FALSIFIED,FALSIFIED,track08_summary.json
+REV001C-H072,Track VIII,vAK,Tunicamycin ER stress alone mimics >50% of top-200 PHH MNU genes,tun_mimic,80.5,>50% SUPPORTED,SUPPORTED,track08_summary.json
+REV001C-H073,Track VIII,vAL,Non-NOC Human NASH mimics substantial fraction of Human HCC modules (r>=0.40),vAL_hcc_nash_r,0.5894,>=0.40 SUPPORTED,SUPPORTED,track08_summary.json
+REV001C-H074,Track VIII,vAL,Human Cirrhosis correlates positively with non-NOC Human NASH modules (r>=0.30),vAL_cirr_nash_r,0.1669,>=0.30 SUPPORTED; >0 PARTIAL,PARTIALLY_SUPPORTED,track08_summary.json
+REV001C-H075,Track VIII,vAM,Non-proliferative Rat->Human HCC module concordance remains >=0.35 after proliferation removal,vAM_nonprolif_r,0.4287,>=0.35 SUPPORTED,SUPPORTED,track08_summary.json
+REV001C-H076,Track VIII,vAN,LODO driver removal preserves >=85% of Rat DEN HCC module signs across NOC-PUBLIC48,vAN_rat_lodo,95.8,>=85% SUPPORTED,SUPPORTED,track08_summary.json
+REV001C-H077,Track VIII,vAN,LODO driver removal preserves >=75% of Human HCC module signs across NOC-PUBLIC48,vAN_hum_lodo,81.2,>=75% SUPPORTED,SUPPORTED,track08_summary.json
+REV001C-H078,Track VIII,vAO,8-Axis biological assessment spans all 8 prespecified functional axes (A1-A8),vAO_n_axes,8,==8 SUPPORTED,SUPPORTED,track08_summary.json
+REV001C-H079,Track VIII,vAN,Caco-2 GSEA pathway leave-one-driver-out stability exceeds 85%,caco2_lodo,91.06,>=85% SUPPORTED,SUPPORTED,track08_summary.json
+REV001C-H080,Track VIII,vAK,In vivo RLV NDEA vs Bone Marrow negative control shows near-zero concordance (r<0.10),bm_neg_r,0.01358,<0.10 SUPPORTED,SUPPORTED,track08_summary.json
+REV001C-H081,Track IX,vAR,Open Targets links >=30 of 48 candidates to Human HCC (MONDO_0007256),vAR_ot_hcc,39,>=30 SUPPORTED,SUPPORTED,track09_summary.json
+REV001C-H082,Track IX,vAR,Open Targets links >=30 of 48 candidates to Human Liver Cirrhosis (MONDO_0005155),vAR_ot_cirr,41,>=30 SUPPORTED,SUPPORTED,track09_summary.json
+REV001C-H083,Track IX,vAR,Open Targets links >=6 of Original 12 candidates to Human HCC,vAR_o12_hcc,7,>=6 SUPPORTED,SUPPORTED,track09_summary.json
+REV001C-H084,Track IX,vAT,At least 20 of 48 candidates are significantly DE in GSE6764 Human HCC (FDR<0.05),vAT_c48_hcc,21,>=20 SUPPORTED,SUPPORTED,track09_summary.json
+REV001C-H085,Track IX,vAT,At least 5 of Original 12 candidates are significantly DE in GSE6764 Human HCC (FDR<0.05),vAT_o12_hcc,6,>=5 SUPPORTED,SUPPORTED,track09_summary.json
+REV001C-H086,Track IX,vAT,Direct human nitrosamine exposure cohort is available for causal human exposure validation,vAT_hum_exp,bot_MISS (NO_DIRECT_HUMAN_EXPOSURE_COHORT),bot_MISS -> INCONCLUSIVE_BOT_MISS,INCONCLUSIVE_BOT_MISS,track09_summary.json
+REV001C-H087,Track IX,vAP,All 48 candidates have verified HPA human tissue expression records,vAP_hpa,48,==48 SUPPORTED,SUPPORTED,track09_summary.json
+REV001C-H088,Track IX,vAS,At least 1 candidate is recurrently mutated in open TCGA-LIHC top-200 list,vAS_mut,0,>=1 SUPPORTED,FALSIFIED,track09_summary.json
+REV001C-H089,Track IX,vAT,At least 15 of 48 candidates pass Tier 6 Human Contextual Evidence,n_t6_pass,5,>=15 SUPPORTED; >=8 PARTIAL,FALSIFIED,track09_summary.json
+REV001C-H090,Track IX,vAT,At least 3 of Original 12 candidates pass Tier 6 Human Contextual Evidence,o12_t6_pass,1,>=3 SUPPORTED; >=1 PARTIAL,PARTIALLY_SUPPORTED,track09_summary.json
+REV001C-H091,Track X,vAU,Frozen NOC-PUBLIC48-v1.0 registry covers all 48 modules across 6 families,n_mods,48,==48 SUPPORTED,SUPPORTED,track10_summary.json
+REV001C-H092,Track X,vAV,Expanded candidate registry covers all 48 genes (12 original + 36 prospective),n_cands,48,==48 SUPPORTED,SUPPORTED,track10_summary.json
+REV001C-H093,Track X,vAW,At least 1 of the 48 candidates passes all 6 biological evidence tiers,n_6of6_c48,1,>=1 SUPPORTED; 0 FALSIFIED,SUPPORTED,track10_summary.json
+REV001C-H094,Track X,vAW,At least 10 of the 48 candidates pass >=4 of 6 biological evidence tiers,n_4plus_c48,13,>=10 SUPPORTED,SUPPORTED,track10_summary.json
+REV001C-H095,Track X,vAW,At least 1 of the Original 12 NNK candidates passes all 6 biological evidence tiers,n_6of6_o12,0,>=1 SUPPORTED; 0 FALSIFIED,FALSIFIED,track10_summary.json
+REV001C-H096,Track X,vAX,24-Paradox ledger preserves unresolved/contradictory statuses rather than forcing 24/24 resolved,n_non_full_res,8,>=5 SUPPORTED,SUPPORTED,track10_summary.json
+REV001C-H097,Track X,vAY,Typed Knowledge Graph integrates >=100 biological/dataset nodes with >=150 typed edges,kg_edges,142,>=150 SUPPORTED,FALSIFIED,track10_summary.json
+REV001C-H098,Track X,vAY,Knowledge Graph explicitly preserves contradiction or replication-failure edges (>=2),kg_contra,2,>=2 SUPPORTED,SUPPORTED,track10_summary.json
+REV001C-H099,Track X,vAZ,"Unified 3,840-slot Atlas populates >=75% live observed slots while preserving bot_MISS integrity",atlas_obs_pct,80.44,>=75% SUPPORTED,SUPPORTED,track10_summary.json
+REV001C-H100,Track X,vAZ,Affymetrix NNK (96 slots) and Human Exposure Cohort (96 slots) remain 100% bot_MISS,bot_miss_guard,192,==192 SUPPORTED,SUPPORTED,track10_summary.json

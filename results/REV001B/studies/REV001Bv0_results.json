@@ -1,0 +1,40 @@
+{
+  "study_id": "REV001Bv0",
+  "suite": "REV001B",
+  "revision": "REV001B-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "track": "Track I",
+  "title": "AALE Forensic Reference Engine Calibration (Exact Weighted-Covariance limma-voom)",
+  "outcome_class": "METHODOLOGY",
+  "hypotheses": [
+    {
+      "hypothesis_id": "NOC-H01",
+      "statement": "AALE NNK interaction candidates replicate across SFL and 3'DGE RNA-seq",
+      "metric_name": "mean_sfl_vs_3pdge_r",
+      "observed_value": "0.005152",
+      "verdict": "FALSIFIED"
+    },
+    {
+      "hypothesis_id": "REV001B-H13",
+      "statement": "Exact weighted covariance reduces 3'DGE NNK omnibus discoveries by >90% vs unweighted artifact",
+      "metric_name": "dge_reduction_pct",
+      "observed_value": "99.5",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "metrics": {
+    "v0_pred_vs_ref": {
+      "sfl_voom_pred": 36,
+      "sfl_voom_exact": 8,
+      "sfl_dual_exact": 0,
+      "dge_voom_pred": 1812,
+      "dge_voom_exact": 9,
+      "dge_dual_exact": 1
+    }
+  },
+  "bot_miss_tokens": [],
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0
+}

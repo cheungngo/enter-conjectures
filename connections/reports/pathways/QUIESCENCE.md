@@ -1,7 +1,7 @@
 # PATHWAY Dossier: QUIESCENCE
 
 - **Canonical ID:** `PATHWAY:QUIESCENCE`
-- **Studies:** 6 | **Suites:** 6
+- **Studies:** 8 | **Suites:** 8
 
 ## Linked Atomic Claims
 - `CLM-083FvB-000` (`083FvB` / `083F`): REPORTS_PRIMARY_FINDING `{'summary': 'DNA Repair & Replication Fidelity (M01-M04): Senescence vs Quiescence vs Proliferation & GESTALT Skin Fibroblasts (GSE226189) — Live 083F v2.0 empirical execution (5 datasets, 0 bot_MISS witnesses)', 'title': 'DNA Repair & Replication Fidelity (M01-M04): Senescence vs Quiescence vs Proliferation & GESTALT Skin Fibroblasts (GSE226189)'}`
@@ -16,3 +16,7 @@
 - `CLM-108HvK-001` (`108HvK` / `108Hv`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '108HvK', 'summary': 'A28 Polyamine/Hypusine drops in Sen vs Pro (k=3, g=-0.876, p=0.381), but in mandatory quiescence-controlled Sen vs Qui contrasts (k=1), g=1.162 (p=0.211), demonstrating how much of the apparent A28 shift is shared cell-c'}`
 - `CLM-109DvH-000` (`109DvH` / `109D`): REPORTS_PRIMARY_FINDING `{'summary': 'Senescence vs. Quiescence 3-Contrast Algebra & Retrotransposon Feature-Coverage Audit [SUPPORTED, Legacy Grade A]', 'title': 'Senescence vs. Quiescence 3-Contrast Algebra & Retrotransposon Feature-Coverage Audit'}`
 - `CLM-109DvH-001` (`109DvH` / `109D`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '109DvH', 'summary': 'Senescence vs. Quiescence 3-Contrast Algebra & Retrotransposon Feature-Coverage Audit [SUPPORTED, Legacy Grade A]'}`
+- `CLM-CONN01vB-000` (`CONN01vB` / `CONN01`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN01 (CONN01vB, LINK-19): REFUTED (bot_MISS=0)', 'title': 'Replicative/DNA-Damage Senescence vs. Quiescence Ribo-seq Decoupling (GSE227766)'}`
+- `CLM-CONN01vB-001` (`CONN01vB` / `CONN01`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01vB', 'summary': 'Suite CONN01 (CONN01vB, LINK-19): REFUTED (bot_MISS=0)'}`
+- `CLM-CONN06vC-000` (`CONN06vC` / `CONN06`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN06 (CONN06vC, Proliferation & KIS-1.1 Governance): SUPPORTED (bot_MISS=0)', 'title': 'Resolving TENS-0027 (QUIESCENCE FAILED_REPLICATION: 083FvB vs 108HvK)'}`
+- `CLM-CONN06vC-001` (`CONN06vC` / `CONN06`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN06vC', 'summary': 'Suite CONN06 (CONN06vC, Proliferation & KIS-1.1 Governance): SUPPORTED (bot_MISS=0)'}`

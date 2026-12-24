@@ -1,0 +1,34 @@
+{
+  "study_id": "REV001CvAA",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track VI",
+  "title": "Track VI (REV001CvAA): GSE332601 GEO deposition contains 4 Visium sections (10wk & 10mo NDMA/Saline)",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H051",
+      "statement": "GSE332601 GEO deposition contains 4 Visium sections (10wk & 10mo NDMA/Saline)",
+      "metric_name": "vAA_sections",
+      "observed_value": "4",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H052",
+      "statement": "GSE332601 provides >=3 independent biological animals per arm for population inference",
+      "metric_name": "vAA_animals",
+      "observed_value": "1",
+      "verdict": "INCONCLUSIVE_LOW_POWER"
+    },
+    {
+      "hypothesis_id": "REV001C-H060",
+      "statement": "Spatial evidence firewall restricts GSE332601 to WITHIN_SECTION_DESCRIPTIVE_ONLY",
+      "metric_name": "vAA_scope",
+      "observed_value": "WITHIN_SECTION_DESCRIPTIVE_ONLY",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "bot_miss_tokens": [],
+  "track_summary_source": "results/track06_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

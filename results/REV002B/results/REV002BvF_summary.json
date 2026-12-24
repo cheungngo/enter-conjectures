@@ -1,0 +1,52 @@
+{
+  "study": "REV002BvF",
+  "title": "Early- vs Late-Onset MDD Polygenic Architecture & Z_EO-LO Contrast",
+  "track": "Track II",
+  "execution_grade": "E4",
+  "scientific_verdict": "SUPPORTED",
+  "status": "COMPLETED",
+  "primary_hypothesis": "Immunometabolic and synaptic loci show statistically distinguishable genetic effect sizes between Early-Onset and Late-Onset MDD (Z_EO-LO contrast).",
+  "metrics": {
+    "n_genes_evaluated": 147,
+    "n_snps_eo_scanned": 8848589,
+    "n_snps_lo_scanned": 8820060,
+    "spearman_r_gene_chi2_eo_lo": -0.07995904766941948,
+    "spearman_p": 0.3356888804617485,
+    "n_genes_het_nominal_p05": 93,
+    "n_genes_het_fdr05": 83,
+    "bonferroni_alpha_30_rev002a": 0.0016666666666666668,
+    "irs1_contrast": null,
+    "il6st_contrast": {
+      "gene": "IL6ST",
+      "lead_rsid": "rs72765604",
+      "n_snps_eo": 457,
+      "mean_chi2_eo": 1.0089910650614697,
+      "min_p_eo": 2.502e-06,
+      "n_snps_lo": 459,
+      "mean_chi2_lo": 0.640967387764288,
+      "min_p_lo": 0.0005358,
+      "beta_eo_lead": 0.1263,
+      "se_eo_lead": 0.0268,
+      "p_eo_lead": 2.502e-06,
+      "beta_lo_lead": -0.0252,
+      "se_lo_lead": 0.0259,
+      "p_lo_lead": 0.3298,
+      "z_eo_minus_lo": 4.064935823653671,
+      "p_eo_minus_lo": 4.804568047489782e-05,
+      "fdr_eo_minus_lo": 0.00706271502980998,
+      "fdr_min_p_eo": 9.19485e-05,
+      "fdr_min_p_lo": 0.001969065
+    }
+  },
+  "bot_miss": [],
+  "datasets_used": [
+    "Shorter 2025 Nordic_eoMDD",
+    "Shorter 2025 Nordic_loMDD"
+  ],
+  "enter_packages_used": [
+    "enter_mr",
+    "enter_magma"
+  ],
+  "notes": "Evaluated explicit Z_EO-LO contrast across 147 Panel A+B genes; Spearman r(mean chi2 EO vs LO)=-0.080 (p=0.336); 93 nominal / 83 FDR<0.05 heterogeneity loci.",
+  "timestamp_utc": "2026-12-24T05:57:01.803370+00:00"
+}

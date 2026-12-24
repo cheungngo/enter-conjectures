@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <key id="d0" for="node" attr.name="kind" attr.type="string"/>
+  <key id="d1" for="edge" attr.name="relation" attr.type="string"/>
+  <graph id="CONN05_KG" edgedefault="directed">
+    <node id="CONN05"><data key="d0">Suite</data></node>
+    <node id="TENS-0011_7q22_3"><data key="d0">Tension</data></node>
+    <node id="rs12705390"><data key="d0">Variant</data></node>
+    <node id="CCDC71L"><data key="d0">Gene</data></node>
+    <node id="PRKAR2B"><data key="d0">Gene</data></node>
+    <node id="PIK3CG"><data key="d0">Gene</data></node>
+    <node id="HBP1"><data key="d0">Gene</data></node>
+    <node id="NFKB1"><data key="d0">Gene</data></node>
+    <node id="NUP153"><data key="d0">Gene</data></node>
+    <node id="NUP93"><data key="d0">Gene</data></node>
+    <node id="ODC1"><data key="d0">Gene</data></node>
+    <node id="GTEx_v2"><data key="d0">Dataset</data></node>
+    <node id="GSE155468"><data key="d0">Dataset</data></node>
+    <node id="GSE227766"><data key="d0">Dataset</data></node>
+    <node id="GSE132008"><data key="d0">Dataset</data></node>
+    <node id="GSE330098"><data key="d0">Dataset</data></node>
+    <node id="Bryois_2022"><data key="d0">Dataset</data></node>
+    <node id="OpenTargets_v4"><data key="d0">Dataset</data></node>
+    <node id="CONN05v0"><data key="d0">Study</data></node>
+    <node id="CONN05vA"><data key="d0">Study</data></node>
+    <node id="CONN05vB"><data key="d0">Study</data></node>
+    <node id="CONN05vC"><data key="d0">Study</data></node>
+    <node id="CONN05vD"><data key="d0">Study</data></node>
+    <node id="CONN05vE"><data key="d0">Study</data></node>
+    <node id="CONN05vF"><data key="d0">Study</data></node>
+    <node id="CONN05vG"><data key="d0">Study</data></node>
+    <edge id="e0" source="CONN05v0" target="rs12705390"><data key="d1">LOCKS_GRCH38</data></edge>
+    <edge id="e1" source="rs12705390" target="PRKAR2B"><data key="d1">DIRECT_TIBIAL_EQTL</data></edge>
+    <edge id="e2" source="CONN05vA" target="PRKAR2B"><data key="d1">STRONGEST_ARTERIAL_EQTL</data></edge>
+    <edge id="e3" source="CONN05vA" target="CCDC71L"><data key="d1">AORTA_EQTL</data></edge>
+    <edge id="e4" source="CONN05vA" target="GTEx_v2"><data key="d1">USES</data></edge>
+    <edge id="e5" source="CONN05vB" target="GSE155468"><data key="d1">USES</data></edge>
+    <edge id="e6" source="CONN05vB" target="CCDC71L"><data key="d1">VSMC_ENDO_EXPRESSED</data></edge>
+    <edge id="e7" source="CONN05vB" target="PRKAR2B"><data key="d1">SPARSE_VSMC_ENDO</data></edge>
+    <edge id="e8" source="CONN05vC" target="NFKB1"><data key="d1">LINK19_SUPPORTED_MAC_PARTIAL</data></edge>
+    <edge id="e9" source="CONN05vC" target="CCDC71L"><data key="d1">COUPLES</data></edge>
+    <edge id="e10" source="CONN05vD" target="NUP153"><data key="d1">VSMC_COUPLED_BULK_PROLIF_ATTEN</data></edge>
+    <edge id="e11" source="CONN05vD" target="NUP93"><data key="d1">TESTS</data></edge>
+    <edge id="e12" source="CONN05vD" target="GSE227766"><data key="d1">USES</data></edge>
+    <edge id="e13" source="CONN05vE" target="ODC1"><data key="d1">LINK19_SUPPORTED</data></edge>
+    <edge id="e14" source="CONN05vE" target="GSE132008"><data key="d1">USES</data></edge>
+    <edge id="e15" source="CONN05vE" target="GSE330098"><data key="d1">USES</data></edge>
+    <edge id="e16" source="CONN05vF" target="Bryois_2022"><data key="d1">USES</data></edge>
+    <edge id="e17" source="CONN05vF" target="OpenTargets_v4"><data key="d1">USES</data></edge>
+    <edge id="e18" source="CONN05vG" target="TENS-0011_7q22_3"><data key="d1">ADJUDICATES_DUAL_EFFECTOR</data></edge>
+    <edge id="e19" source="CONN05vG" target="CONN05"><data key="d1">SEALS_ATLAS</data></edge>
+  </graph>
+</graphml>

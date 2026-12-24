@@ -22,8 +22,8 @@
 - `CLM-110DvC-001` (110DvC/110D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110DvC', 'summary': 'A- (Rigor=A, bot_MISS=2)'}`
 - `CLM-111BvJ-000` (111BvJ/111B): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED_EMPIRICAL (Grade=E2, bot_MISS=4)', 'title': 'Proteostasis, DNA Repair and Chromosomal Architecture'}`
 - `CLM-111BvJ-001` (111BvJ/111B): IMPLICATED_IN_STUDY_FINDING `{'study_id': '111BvJ', 'summary': 'COMPLETED_EMPIRICAL (Grade=E2, bot_MISS=4)'}`
-- `CLM-111CvH-000` (111CvH/111C): REPORTS_PRIMARY_FINDING `{'summary': 'NOT_SUPPORTED (outcomes=NOT_SUPPORTED,NOT_SUPPORTED)', 'title': 'CCT/TRiC Chaperonin and Proteostasis Coordination'}`
-- `CLM-111CvH-001` (111CvH/111C): IMPLICATED_IN_STUDY_FINDING `{'study_id': '111CvH', 'summary': 'NOT_SUPPORTED (outcomes=NOT_SUPPORTED,NOT_SUPPORTED)'}`
-- `CLM-111DvL-000` (111DvL/111D): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_INDEPENDENT_REPLICATION (outcomes=SUPPORTED_CONTEXT_DEPENDENT,SUPPORTED_INDEPENDENT_REPLICATION)', 'title': 'Eight-system proteostasis compensation beyond CCT/TRiC'}`
-- `CLM-111DvL-001` (111DvL/111D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '111DvL', 'summary': 'SUPPORTED_INDEPENDENT_REPLICATION (outcomes=SUPPORTED_CONTEXT_DEPENDENT,SUPPORTED_INDEPENDENT_REPLICATION)'}`
+- `CLM-111CvH-000` (111CvH/111C): REPORTS_PRIMARY_FINDING `{'summary': 'Suite 111C-R2 (111CvH, 11/11 enter-genomics): NOT_SUPPORTED [upgrades=1]', 'title': 'CCT/TRiC Proteostasis & chr6 HSPA1A–C4A 1 Mb LOLO Collision Audit'}`
+- `CLM-111CvH-001` (111CvH/111C): IMPLICATED_IN_STUDY_FINDING `{'study_id': '111CvH', 'summary': 'Suite 111C-R2 (111CvH, 11/11 enter-genomics): NOT_SUPPORTED [upgrades=1]'}`
+- `CLM-111DvL-000` (111DvL/111D): REPORTS_PRIMARY_FINDING `{'summary': 'Suite 111D-R2 (111DvL, 11/11 enter-genomics): RESULT_VALIDATED [upgrades=1, claims=2]', 'title': 'Eight-system proteostasis compensation & chr6 HSPA1A-C4A LOLO audit'}`
+- `CLM-111DvL-001` (111DvL/111D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '111DvL', 'summary': 'Suite 111D-R2 (111DvL, 11/11 enter-genomics): RESULT_VALIDATED [upgrades=1, claims=2]'}`
 - `CLM-113AvAB-000` (113AvAB/113A): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (113A-R1, ENTER-SIS 4.4, Rigor=B, Evidence=E2, verdicts=PARTIALLY_SUPPORTED)', 'title': 'CCT/TRiC Chaperonin (PD12) & Proteostasis Buffer Resilience Across PD Progression'}`

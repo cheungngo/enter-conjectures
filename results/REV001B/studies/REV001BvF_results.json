@@ -1,0 +1,50 @@
+{
+  "study_id": "REV001BvF",
+  "suite": "REV001B",
+  "revision": "REV001B-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "track": "Track II",
+  "title": "Caco-2 Pathway Bottleneck Decomposition: Exact QR Rotation FRY vs CAMERA",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "NOC-H05",
+      "statement": "Caco-2 GSE20993 vs GSE14284 show high directional Hallmark NES concordance (>=80%)",
+      "metric_name": "nes_concordance_pct",
+      "observed_value": "86.57",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "NOC-H06",
+      "statement": "Exact QR rotation FRY resolves the CAMERA n=2/group bottleneck (>=50 dual pairs)",
+      "metric_name": "dual_gsea_fry_pairs",
+      "observed_value": "100",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001B-H19",
+      "statement": "CAMERA fixed-rho=0.01 recovers more dual pathways than estimated-rho CAMERA",
+      "metric_name": "cam001_minus_camest",
+      "observed_value": "7",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001B-H24",
+      "statement": "Inter-gene correlation rho_hat is positive (median > 0.01) in both Caco-2 cohorts",
+      "metric_name": "min_median_rho",
+      "observed_value": "0.01739",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "metrics": {
+    "nes_concordant": 303,
+    "gsea_both": 123,
+    "dual_fry_both": 100,
+    "dual_cam_est_both": 1
+  },
+  "bot_miss_tokens": [],
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0
+}

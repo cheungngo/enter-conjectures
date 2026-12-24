@@ -1,0 +1,183 @@
+{
+  "study_id": "CONN03vA",
+  "suite": "CONN03",
+  "title": "Multi-Tissue CD40 sQTL vs. eQTL Dominance, Exact ABF Colocalization & 54-Tissue GTEx v2 Firewall",
+  "datasets": [
+    "GTEx Portal API v2 (54-tissue median TPM + 5-tissue eQTL/sQTL)"
+  ],
+  "enter_core_gavish_donoho_effective_rank": 10,
+  "cd40_compartment_coupling_54tissues": {
+    "M2_NVU_ENDOTHELIUM": {
+      "n_genes": 8,
+      "spearman_raw": 0.7058,
+      "p_raw": 2.510879157751214e-09,
+      "spearman_partial_oxphos": 0.6803,
+      "p_partial_oxphos": 1.5280247079574078e-08
+    },
+    "M3_NVU_PERICYTE": {
+      "n_genes": 6,
+      "spearman_raw": 0.6901,
+      "p_raw": 7.79310459435197e-09,
+      "spearman_partial_oxphos": 0.6512,
+      "p_partial_oxphos": 9.717790424049681e-08
+    },
+    "M4_MYELOID_MICROGLIA": {
+      "n_genes": 8,
+      "spearman_raw": 0.2151,
+      "p_raw": 0.11829396124913089,
+      "spearman_partial_oxphos": 0.4464,
+      "p_partial_oxphos": 0.00071664601167623
+    },
+    "M5_BCELL_LEUKOCYTE": {
+      "n_genes": 7,
+      "spearman_raw": 0.6183,
+      "p_raw": 6.293319227892436e-07,
+      "spearman_partial_oxphos": 0.6436,
+      "p_partial_oxphos": 1.5238209287781533e-07
+    }
+  },
+  "cd40_sqtl_vs_eqtl_dominance": {
+    "Brain_Frontal_Cortex_BA9": {
+      "n_eqtl": 11,
+      "n_sqtl": 0,
+      "min_eqtl_p": 7.39199e-06,
+      "min_sqtl_p": null,
+      "sqtl_dominant": 0
+    },
+    "Brain_Substantia_nigra": {
+      "n_eqtl": 0,
+      "n_sqtl": 0,
+      "min_eqtl_p": null,
+      "min_sqtl_p": null,
+      "sqtl_dominant": 0
+    },
+    "Artery_Aorta": {
+      "n_eqtl": 98,
+      "n_sqtl": 44,
+      "min_eqtl_p": 6.32778e-15,
+      "min_sqtl_p": 3.84639e-46,
+      "sqtl_dominant": 1
+    },
+    "Artery_Coronary": {
+      "n_eqtl": 1,
+      "n_sqtl": 29,
+      "min_eqtl_p": 9.7784e-06,
+      "min_sqtl_p": 3.56864e-27,
+      "sqtl_dominant": 1
+    },
+    "Whole_Blood": {
+      "n_eqtl": 132,
+      "n_sqtl": 0,
+      "min_eqtl_p": 6.4869e-50,
+      "min_sqtl_p": null,
+      "sqtl_dominant": 0
+    }
+  },
+  "enter_coloc_exact_abf_results": [
+    {
+      "gene": "CD40",
+      "qtl_type": "eqtl",
+      "tissue_pair": "Artery_Aorta_vs_Whole_Blood",
+      "n_shared": 52,
+      "pp_h3": 0.0105,
+      "pp_h4": 0.9895,
+      "prior_sensitive": 0
+    },
+    {
+      "gene": "CD40",
+      "qtl_type": "eqtl",
+      "tissue_pair": "Artery_Aorta_vs_Brain_Frontal_Cortex_BA9",
+      "n_shared": 11,
+      "pp_h3": 0.008,
+      "pp_h4": 0.9872,
+      "prior_sensitive": 0
+    },
+    {
+      "gene": "CD40",
+      "qtl_type": "eqtl",
+      "tissue_pair": "Whole_Blood_vs_Brain_Frontal_Cortex_BA9",
+      "n_shared": 11,
+      "pp_h3": 0.0099,
+      "pp_h4": 0.9844,
+      "prior_sensitive": 0
+    },
+    {
+      "gene": "CD40",
+      "qtl_type": "sqtl",
+      "tissue_pair": "Artery_Aorta_vs_Artery_Coronary",
+      "n_shared": 19,
+      "pp_h3": 0.0001,
+      "pp_h4": 0.9999,
+      "prior_sensitive": 0
+    }
+  ],
+  "enter_mr_fieller_results": [
+    {
+      "gene": "CD40",
+      "qtl_type": "eqtl",
+      "tissue_pair": "Artery_Aorta_to_Whole_Blood",
+      "lead_variant": "chr20_46118343_T_C_b38",
+      "beta_wald": 0.5435,
+      "fieller_kind": "ConfidenceSetKind.BOUNDED",
+      "fieller_intervals": [
+        [
+          0.372,
+          0.789
+        ]
+      ]
+    },
+    {
+      "gene": "CD40",
+      "qtl_type": "eqtl",
+      "tissue_pair": "Artery_Aorta_to_Brain_Frontal_Cortex_BA9",
+      "lead_variant": "chr20_46118343_T_C_b38",
+      "beta_wald": 0.7314,
+      "fieller_kind": "ConfidenceSetKind.BOUNDED",
+      "fieller_intervals": [
+        [
+          0.396,
+          1.165
+        ]
+      ]
+    },
+    {
+      "gene": "CD40",
+      "qtl_type": "eqtl",
+      "tissue_pair": "Whole_Blood_to_Brain_Frontal_Cortex_BA9",
+      "lead_variant": "chr20_46120612_T_C_b38",
+      "beta_wald": 1.2708,
+      "fieller_kind": "ConfidenceSetKind.BOUNDED",
+      "fieller_intervals": [
+        [
+          0.665,
+          2.061
+        ]
+      ]
+    },
+    {
+      "gene": "CD40",
+      "qtl_type": "sqtl",
+      "tissue_pair": "Artery_Aorta_to_Artery_Coronary",
+      "lead_variant": "chr20_46126737_G_C_b38",
+      "beta_wald": 0.9777,
+      "fieller_kind": "ConfidenceSetKind.BOUNDED",
+      "fieller_intervals": [
+        [
+          0.771,
+          1.222
+        ]
+      ]
+    }
+  ],
+  "n_pairs_pph4_ge_080": 4,
+  "bot_miss_tokens": [
+    "bot_MISS[GTEX_SHARED_EQTL_LT3:CD40:Artery_Aorta_vs_Artery_Coronary:n=1]",
+    "bot_MISS[GTEX_SHARED_EQTL_LT3:CD40:Artery_Coronary_vs_Whole_Blood:n=1]",
+    "bot_MISS[GTEX_SHARED_SQTL_LT3:CD40:Artery_Aorta_vs_Whole_Blood:n=0]",
+    "bot_MISS[GTEX_SHARED_SQTL_LT3:CD40:Artery_Aorta_vs_Brain_Frontal_Cortex_BA9:n=0]",
+    "bot_MISS[GTEX_SHARED_SQTL_LT3:CD40:Whole_Blood_vs_Brain_Frontal_Cortex_BA9:n=0]",
+    "bot_MISS[GTEX_SHARED_SQTL_LT3:CD40:Artery_Coronary_vs_Whole_Blood:n=0]"
+  ],
+  "bot_miss_count": 6,
+  "verdict": "SUPPORTED"
+}

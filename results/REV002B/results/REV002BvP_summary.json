@@ -1,0 +1,74 @@
+{
+  "study": "REV002BvP",
+  "title": "Longitudinal Placebo-Controlled Antidepressant Response (GSE146446)",
+  "track": "Track V",
+  "execution_grade": "E4",
+  "scientific_verdict": "NOT_SUPPORTED",
+  "status": "COMPLETED",
+  "primary_hypothesis": "Baseline blood HIMS transcriptional score modifies duloxetine vs placebo response (HIMS x Treatment interaction) or changes dynamically with recovery.",
+  "metrics": {
+    "n_total_samples": 406,
+    "gpl": "GPL10558",
+    "baseline_n": 203,
+    "prognostic_HIMS_beta": -0.2874531437829195,
+    "prognostic_HIMS_p": 0.26704997827094074,
+    "treatment_beta": 0.37086833301821465,
+    "HIMS_x_Treatment_interaction_beta": 0.3241397288723583,
+    "HIMS_x_Treatment_interaction_p": 0.366143942343197,
+    "paired_longitudinal_change": {
+      "Duloxetine": {
+        "HIMS_score": {
+          "n_paired": 96,
+          "delta": 0.006997368745398351,
+          "p": 0.8018597565528143
+        },
+        "MitoCarta3_OXPHOS": {
+          "n_paired": 96,
+          "delta": -0.013203668723077683,
+          "p": 0.7279385023299981
+        },
+        "CGRv2_02_TrkB_mTOR": {
+          "n_paired": 96,
+          "delta": 0.08649130082766125,
+          "p": 0.07064127580214187
+        },
+        "CONN01_NAD_SARM1": {
+          "n_paired": 96,
+          "delta": 0.06182082914183224,
+          "p": 0.13530053577705572
+        }
+      },
+      "Placebo": {
+        "HIMS_score": {
+          "n_paired": 107,
+          "delta": -0.003827272389569129,
+          "p": 0.8616483714297789
+        },
+        "MitoCarta3_OXPHOS": {
+          "n_paired": 107,
+          "delta": 0.031205869224588467,
+          "p": 0.3347934170234036
+        },
+        "CGRv2_02_TrkB_mTOR": {
+          "n_paired": 107,
+          "delta": 0.04753781490718637,
+          "p": 0.317133961432323
+        },
+        "CONN01_NAD_SARM1": {
+          "n_paired": 107,
+          "delta": 0.05682039822738314,
+          "p": 0.08297856117716422
+        }
+      }
+    }
+  },
+  "bot_miss": [],
+  "datasets_used": [
+    "GSE146446 (duloxetine vs placebo longitudinal blood expression)"
+  ],
+  "enter_packages_used": [
+    "enter_cell"
+  ],
+  "notes": "Retrospective biomarker interaction analysis separating general prognostic effect from medication-specific HIMS x Treatment interaction.",
+  "timestamp_utc": "2026-12-24T06:13:31.278918+00:00"
+}

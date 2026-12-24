@@ -1,0 +1,33 @@
+{
+  "study_id": "REV001vD",
+  "suite": "REV001",
+  "series": "REV001",
+  "hypothesis_id": "NOC-H04",
+  "pillar": "Pillar 2",
+  "title": "NOC-H04 (Pillar 2): In Caco-2 (GSE20993), TREAT minimum-effect testing (log2(1.5)) reduces NDMA 24 h discoveries by >=80% relative to conven",
+  "claim": "In Caco-2 (GSE20993), TREAT minimum-effect testing (log2(1.5)) reduces NDMA 24 h discoveries by >=80% relative to conventional FDR < 0.05.",
+  "observed": "NDMA 24h: conventional FDR<0.05 = 2616 -> TREAT log2(1.5) = 144",
+  "verdict": "SUPPORTED",
+  "governance": "ENTER-SIS 4.4",
+  "enter_core_version": "2.1.0",
+  "bar_increment": 0,
+  "synthetic_biological_observations": false,
+  "originating_benchmark": "Zhao & Lu (Dali University, LDCT-2026-1391_Proof_hi.pdf)",
+  "bot_miss_tokens": [],
+  "pillar_metrics": {
+    "n_shared_caco_genes": 10980,
+    "n_pathway_contrast_pairs": 350,
+    "ndma_24h_fdr05": 2616,
+    "ndma_24h_treat": 144,
+    "nitrosamine_r_min": 0.773223913054303,
+    "nitrosamine_r_max": 0.8439665037570356,
+    "pw_nes_concordant": 301,
+    "pw_gsea_both": 87,
+    "pw_dual_fry_both": 77,
+    "pw_dual_cam_rho001_both": 28,
+    "pw_dual_cam_rho005_both": 5,
+    "pw_dual_cam_est_both": 4,
+    "median_rho_hat_20993": 0.020830208449451347,
+    "median_rho_hat_14284": 0.020306062201914596
+  }
+}

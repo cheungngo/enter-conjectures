@@ -1,0 +1,35 @@
+{
+  "study_id": "REV001BvR",
+  "suite": "REV001B",
+  "revision": "REV001B-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "track": "Track III",
+  "title": "Factorial BMD1SD Transcriptomic Potency (tPOD) in PHH MNU & RLV Single NDEA",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "NOC-H11",
+      "statement": "Multi-dose PHH MNU yields stable factorial transcriptomic potency (tPOD p10 CV < 10%)",
+      "metric_name": "phh_mnu_p10_ratio",
+      "observed_value": "0.04199",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001B-H33",
+      "statement": "Recovered RLV Single NDEA dose-response series yields >=5,000 estimable BMD1SD gene curves",
+      "metric_name": "rlv_single_estimable_genes",
+      "observed_value": "7363",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "metrics": {
+    "phh_mnu_p10_fdr05": 282.4343065004352,
+    "phh_mnu_p10_fdr05_lfc05": 294.29399371365867,
+    "rlv_single_ndea_estimable": 7363
+  },
+  "bot_miss_tokens": [],
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0
+}

@@ -1,0 +1,73 @@
+{
+  "study": "REV002BvN",
+  "title": "Spatial Glial-Neuronal & Metabolic Coupling (enter_spatial Permutations)",
+  "track": "Track IV",
+  "execution_grade": "E4",
+  "scientific_verdict": "PARTIAL",
+  "status": "COMPLETED",
+  "primary_hypothesis": "OXPHOS-synaptic and glial-metabolic coupling persists under region/layer-restricted spatial null permutations.",
+  "metrics": {
+    "n_pairs_tested": 6,
+    "n_fdr05": 2,
+    "pairs": [
+      {
+        "cohort": "GSE53987",
+        "module_a": "MitoCarta3_OXPHOS",
+        "module_b": "CGRv2_01_Activity_LTP",
+        "n": 205,
+        "observed_r": 0.4438897922441612,
+        "layer_restricted_perm_p": 0.079
+      },
+      {
+        "cohort": "GSE53987",
+        "module_a": "MitoCarta3_OXPHOS",
+        "module_b": "CGRv2_02_TrkB_mTOR",
+        "n": 205,
+        "observed_r": 0.9330134355185514,
+        "layer_restricted_perm_p": 1.0
+      },
+      {
+        "cohort": "GSE53987",
+        "module_a": "Astro_Redox_MarkerFree",
+        "module_b": "MitoCarta3_OXPHOS",
+        "n": 205,
+        "observed_r": 0.8868150282424987,
+        "layer_restricted_perm_p": 0.538
+      },
+      {
+        "cohort": "GSE53987",
+        "module_a": "Astro_Redox_MarkerFree",
+        "module_b": "HIMS_score",
+        "n": 205,
+        "observed_r": 0.8795009142286592,
+        "layer_restricted_perm_p": 0.001
+      },
+      {
+        "cohort": "GSE53987",
+        "module_a": "CGRv2_Oligo_Myelin",
+        "module_b": "HIMS_score",
+        "n": 205,
+        "observed_r": 0.8944125759919574,
+        "layer_restricted_perm_p": 0.922
+      },
+      {
+        "cohort": "GSE53987",
+        "module_a": "CONN01_NAD_SARM1",
+        "module_b": "MitoCarta3_OXPHOS",
+        "n": 205,
+        "observed_r": 0.9446547781581623,
+        "layer_restricted_perm_p": 0.001
+      }
+    ]
+  },
+  "bot_miss": [],
+  "datasets_used": [
+    "GSE53987",
+    "GSE80655"
+  ],
+  "enter_packages_used": [
+    "enter_spatial"
+  ],
+  "notes": "Evaluated 999 layer/region-restricted permutations via enter_spatial.layer_restricted_permutation_test across 6 metabolic-synaptic-glial module pairs.",
+  "timestamp_utc": "2026-12-24T06:11:01.747391+00:00"
+}

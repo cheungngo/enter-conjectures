@@ -1,0 +1,127 @@
+{
+  "study_id": "REV001vG",
+  "suite": "REV001",
+  "series": "REV001",
+  "hypothesis_id": "NOC-H07",
+  "pillar": "Pillar 3",
+  "title": "NOC-H07 (Pillar 3): Independent metabolically competent Human PHH NDEA (Open TG-GATEs) shows strong gene-level concordance (r >= 0.30) with ",
+  "claim": "Independent metabolically competent Human PHH NDEA (Open TG-GATEs) shows strong gene-level concordance (r >= 0.30) with Caco-2 NDEA at 24 h.",
+  "observed": "Caco2(GSE20993) vs PHH NDEA: gene r=-0.039, Hallmark NES r=-0.174",
+  "verdict": "FALSIFIED",
+  "governance": "ENTER-SIS 4.4",
+  "enter_core_version": "2.1.0",
+  "bar_increment": 0,
+  "synthetic_biological_observations": false,
+  "originating_benchmark": "Zhao & Lu (Dali University, LDCT-2026-1391_Proof_hi.pdf)",
+  "bot_miss_tokens": [],
+  "pillar_metrics": {
+    "rat_liver_invivo_status": {
+      "status": "bot_MISS",
+      "reasons": [
+        "PENDING_EXTERNAL"
+      ]
+    },
+    "external_concordance": [
+      {
+        "comparison": "Caco2_GSE20993_NDEA_vs_PHH_NDEA",
+        "n_shared_genes": 10173,
+        "gene_pearson_r": -0.03873206568726521,
+        "gene_spearman_rho": -0.05650189953368768,
+        "gene_sign_agree_pct": 47.694878600216256,
+        "n_shared_pathways": 50,
+        "pathway_nes_pearson_r": -0.17378598695017772,
+        "pathway_nes_sign_agree_pct": 32.0
+      },
+      {
+        "comparison": "Caco2_GSE14284_NDEA_vs_PHH_NDEA",
+        "n_shared_genes": 10173,
+        "gene_pearson_r": 0.036720075221462894,
+        "gene_spearman_rho": 0.020284751720411845,
+        "gene_sign_agree_pct": 50.162194043055145,
+        "n_shared_pathways": 50,
+        "pathway_nes_pearson_r": -0.13907815362348763,
+        "pathway_nes_sign_agree_pct": 36.0
+      },
+      {
+        "comparison": "Caco2_GSE20993_MNU_vs_PHH_MNU",
+        "n_shared_genes": 10173,
+        "gene_pearson_r": 0.01761456332113139,
+        "gene_spearman_rho": 0.017425285347267127,
+        "gene_sign_agree_pct": 50.61437137520889,
+        "n_shared_pathways": 50,
+        "pathway_nes_pearson_r": -0.29835670596066094,
+        "pathway_nes_sign_agree_pct": 52.0
+      },
+      {
+        "comparison": "PHH_NDEA_vs_PRH_NDEA_1to1_Orthologs",
+        "n_shared_genes": 12280,
+        "gene_pearson_r": 0.14329258924269656,
+        "gene_spearman_rho": 0.11821819136739957,
+        "gene_sign_agree_pct": 53.97394136807817,
+        "n_shared_pathways": 50,
+        "pathway_nes_pearson_r": 0.28474004136760034,
+        "pathway_nes_sign_agree_pct": 62.0
+      },
+      {
+        "comparison": "PHH_NDEA_vs_PHH_MNU_SameTissue",
+        "n_shared_genes": 22880,
+        "gene_pearson_r": 0.1695428659595857,
+        "gene_spearman_rho": 0.16934046834817315,
+        "gene_sign_agree_pct": 57.552447552447546,
+        "n_shared_pathways": 50,
+        "pathway_nes_pearson_r": 0.40977935213825845,
+        "pathway_nes_sign_agree_pct": 74.0
+      }
+    ],
+    "tpod_sensitivity": [
+      {
+        "series": "PHH_NDEA_24h",
+        "doses_uM": "[0, 2000, 10000]",
+        "n_genes_high_fdr05": 130,
+        "n_genes_high_treat": 0,
+        "n_gene_bmd_strict_fdr05": 0,
+        "gene_bmd_strict_p10_uM": {
+          "status": "bot_MISS",
+          "reason": "NON_FINITE"
+        },
+        "n_gene_bmd_relaxed": 42,
+        "gene_bmd_relaxed_p10_uM": 377.8048633666661,
+        "n_pw_tpod_strict": 0,
+        "min_pw_tpod_strict_uM": {
+          "status": "bot_MISS",
+          "reason": "NON_FINITE"
+        },
+        "n_pw_tpod_relaxed": 3,
+        "min_pw_tpod_relaxed_uM": 1522.34490849081
+      },
+      {
+        "series": "PHH_MNU_24h",
+        "doses_uM": "[0, 1200, 6000, 10000]",
+        "n_genes_high_fdr05": 9336,
+        "n_genes_high_treat": 1087,
+        "n_gene_bmd_strict_fdr05": 6624,
+        "gene_bmd_strict_p10_uM": 625.8692959326069,
+        "n_gene_bmd_relaxed": 2910,
+        "gene_bmd_relaxed_p10_uM": 425.6436220697426,
+        "n_pw_tpod_strict": 50,
+        "min_pw_tpod_strict_uM": 855.984677036511,
+        "n_pw_tpod_relaxed": 49,
+        "min_pw_tpod_relaxed_uM": 734.9759587392558
+      },
+      {
+        "series": "PRH_NDEA_24h",
+        "doses_uM": "[0, 400, 2000, 10000]",
+        "n_genes_high_fdr05": 2717,
+        "n_genes_high_treat": 98,
+        "n_gene_bmd_strict_fdr05": 2363,
+        "gene_bmd_strict_p10_uM": 146.8519482091515,
+        "n_gene_bmd_relaxed": 565,
+        "gene_bmd_relaxed_p10_uM": 84.99774757042977,
+        "n_pw_tpod_strict": 50,
+        "min_pw_tpod_strict_uM": 188.6375311290687,
+        "n_pw_tpod_relaxed": 45,
+        "min_pw_tpod_relaxed_uM": 96.69504205585953
+      }
+    ]
+  }
+}

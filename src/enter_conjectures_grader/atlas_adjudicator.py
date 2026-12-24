@@ -1550,4 +1550,290 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    # DRIFT-74: Series REV001 v1.0.0 (v80.0.0, 12 Live 6-Dataset NOC Multilevel Toxicogenomics Studies)
+    p_rev001 = repo / "results" / "REV001" / "SHA256_MANIFEST_REV001.json"
+    if p_rev001.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-74",
+                severity="RESOLVED",
+                category="SERIES_REV001_NOC_6DATASET_PORTABILITY_BOT_MISS_AND_GRADER_INTEGRATION",
+                affected_entity="Series REV001 v1.0.0 (REV001vA-REV001vL / NOC-H01..NOC-H12, src/enter_conjectures/suite_rev001/, notebooks/Programme_REV001_NOC_6Dataset_Toxicogenomics.ipynb, results/REV001/SHA256_MANIFEST_REV001.json)",
+                source_artifact="results/REV001/SHA256_MANIFEST_REV001.json",
+                reported_value="Incoming NOC scripts (step1_parsers.py, step3_run_all_pillars.py) and notebook contained hardcoded temporary data, Colab Drive, and container workspace paths plus import-time mkdir; Affymetrix GSE118799 NNK and Open TG-GATEs Rat Liver in vivo NDEA were unassayed/unavailable.",
+                verified_value="Scrubbed all hardcoded paths to portable EC2026_REV001_DATA_DIR/OUT_DIR/tempfile defaults, wrapped import-time mkdir in lazy ensure_dirs(), materialized 12 per-study RFC-8259 JSONs (8 SUPPORTED, 3 FALSIFIED, 1 PARTIAL_OR_FALSIFIED) with explicit bot_MISS tokens, 17 CSV tables, 5 300-DPI PNG figures, and dual-schema ENTER-SHA256-MANIFEST/2.0.",
+                resolution_in_grader="RESOLVED in enter-conjectures v80.0.0 (grader v2.64.0): live grading across all 1,553 studies / 72 suites with live enter-connections v1.0.0 indexing and dual-mode pytest verification.",
+            )
+        )
+
+    # DRIFT-75: Suite CONN01 (CONN01-R1 v1.0.0, v81.0.0, 9 Live LINK-19 Studies)
+    p_conn01 = repo / "results" / "CONN01" / "SHA256_MANIFEST_CONN01.json"
+    if p_conn01.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-75",
+                severity="RESOLVED",
+                category="SUITE_CONN01_LINK19_PORTABILITY_PACKAGING_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN01 v1.0.0 (CONN01v0 + CONN01vA-CONN01vH, src/enter_conjectures/suite_conn01/, notebooks/Programme_CONN01_9Studies.ipynb, results/CONN01/SHA256_MANIFEST_CONN01.json)",
+                source_artifact="results/CONN01/SHA256_MANIFEST_CONN01.json",
+                reported_value="Incoming CONN01 test script hardcoded temporary and container workspace paths; notebook cells hardcoded temporary and Colab Drive paths with top-level directory creation and unpackaged stage scripts.",
+                verified_value="Fixed in v81.0.0 (Fixes C01-1..C01-5): extracted and hardened 3 importable stage modules in src/enter_conjectures/suite_conn01/ with env-configurable EC2026_CONN01_* dirs and lazy ensure_dirs(), scrubbed all hardcoded paths from Programme_CONN01_9Studies.ipynb, sealed 28 files (9 strict RFC-8259 JSONs, 5 CSVs, 12 dual-format 300-DPI figures, 80-node/75-edge GraphML KG, 8-claim JSONL) under dual-schema ENTER-SHA256-MANIFEST/2.0 preserving 23 bot_MISS tokens, and integrated _extract_conn01 in grader v2.65.0 + live enter-connections v1.0.0.",
+                resolution_in_grader="Packaged src/enter_conjectures/suite_conn01/, scrubbed notebook, added CLI studies/CONN01_run_suite.py and tests/test_suite_conn01.py, graded all 9 studies in enter-conjectures-grader v2.65.0, and ran enter-connections v1.0.0 live.",
+            )
+        )
+
+    # DRIFT-76: Suite CONN02 (CONN02-R1 v1.0.0, v82.0.0, 9 Live SRL-JPH2-ATP2A2-LMNA / TENS-0006 & TENS-0017 Studies)
+    p_conn02 = repo / "results" / "CONN02" / "SHA256_MANIFEST_CONN02.json"
+    if p_conn02.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-76",
+                severity="RESOLVED",
+                category="SUITE_CONN02_SRL_DYAD_PORTABILITY_URL_SCRUB_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN02 v1.0.0 (CONN02v0 + CONN02vA-CONN02vH, src/enter_conjectures/suite_conn02/, notebooks/Programme_CONN02_9Studies.ipynb, results/CONN02/SHA256_MANIFEST_CONN02.json)",
+                source_artifact="results/CONN02/SHA256_MANIFEST_CONN02.json",
+                reported_value="Incoming CONN02 summary wrapped 12 public dataset/API URLs in Google-search redirects; notebook cells hardcoded temporary and Colab Drive paths with unpackaged stage scripts.",
+                verified_value="Fixed in v82.0.0 (Fixes C02-1..C02-5): unwrapped all 12 redirect URLs in docs/Suite_CONN02_Master_Summary.md, extracted and hardened 3 importable stage modules in src/enter_conjectures/suite_conn02/ with env-configurable EC2026_CONN02_* dirs and lazy ensure_dirs(), scrubbed Programme_CONN02_9Studies.ipynb, sealed 27 files under dual-schema ENTER-SHA256-MANIFEST/2.0 preserving 43 bot_MISS tokens, and locked TENS-0017/TENS-0006 resolutions plus Atlas v9 SRL tier patch.",
+                resolution_in_grader="RESOLVED in enter-conjectures v82.0.0 (grader v2.66.0): live grading across all 1,571 studies / 74 suites with live enter-connections v1.0.0 indexing and dual-mode pytest verification.",
+            )
+        )
+
+    # DRIFT-77: Suites 111C-R2 & 111D-R2 (v2.0.0 In-Place Upgrade, v83.0.0, 17 + 24 Studies, 11/11 enter-genomics)
+    p_111c_r2 = repo / "results" / "111C_R2" / "SHA256_MANIFEST_111C_R2.json"
+    p_111d_r2 = repo / "results" / "111D_R2" / "SHA256_MANIFEST_111D_R2.json"
+    if p_111c_r2.is_file() and p_111d_r2.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-77",
+                severity="RESOLVED",
+                category="SUITES_111C_111D_R2_LIVE_UPGRADE_PORTABILITY_AND_GRADER_INTEGRATION",
+                affected_entity="Suites 111C-R2 (17 studies) & 111D-R2 (24 studies) (src/enter_conjectures/suite_111c/r2/, suite_111d/r2/, results/111C_R2/, results/111D_R2/)",
+                source_artifact="results/111C_R2/SHA256_MANIFEST_111C_R2.json",
+                reported_value="Incoming 111C-R2 and 111D-R2 live_compute_r2.py scripts hardcoded temporary base directories with top-level mkdir; R1 baselines (v26/v27) deferred multi-tissue GTEx v2 eQTL coloc/MR and lacked 11/11 enter-genomics verification.",
+                verified_value="Fixed in v83.0.0 (Fixes CD111-1..CD111-5): hardened R2 packages with EC2026_111CD_BASE_DIR/tempfile defaults and lazy ensure_dirs(), preserved R1 artifacts untouched, installed live R2 outputs (9 GEO cohorts, 32 Ensembl GRCh38 targets with chr20 SLC12A5-CD40 & chr6 HSPA1A-C4A 1 Mb LOLO audits, 31/32 GTEx v2 54-tissue + 94 BA9/306 Blood eQTLs, EIF5A PP.H4=0.996, C4A PP.H4=0.995, 32 Open Targets v4 4-disorder profiles, 6 preserved ENTER-KIS 1.1 contradictions, 12 dual-format 300-DPI figures, GraphML KGs) and upgraded _extract_111c/_extract_111d.",
+                resolution_in_grader="RESOLVED in enter-conjectures v83.0.0 (grader v2.67.0): re-graded 111C-R2 & 111D-R2 in place across all 1,571 studies / 74 suites with live enter-connections v1.0.0 indexing and dual-mode pytest verification.",
+            )
+        )
+
+
+    # DRIFT-78: Suite REV001B (REV001B-R1 v1.0.0, v84.0.0, 33 Live Multilevel NOC Resilience Studies)
+    p_rev001b = repo / "results" / "REV001B" / "SHA256_MANIFEST_REV001B.json"
+    if p_rev001b.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-78",
+                severity="RESOLVED",
+                category="SUITE_REV001B_NOC_RESILIENCE_PORTABILITY_ASSERT_FIX_AND_GRADER_INTEGRATION",
+                affected_entity="Suite REV001B v1.0.0 (REV001Bv0 + REV001BvA-REV001BvAF, src/enter_conjectures/suite_rev001b/, notebooks/Programme_REV001B_NOC_Molecular_Resilience_Atlas.ipynb, results/REV001B/SHA256_MANIFEST_REV001B.json)",
+                source_artifact="results/REV001B/SHA256_MANIFEST_REV001B.json",
+                reported_value="Incoming REV001B scripts hardcoded temporary, working_dir, and Colab Drive paths with top-level mkdir and 3 bare asserts in track5_atlas_grader_figures.py; predecessor REV001A exhibited unweighted-covariance 3'DGE DEG inflation (1,812->9), CAMERA n=2 bottleneck (1->100 via exact QR FRY), and static-fold LOBO DDIT4 fragility (6->0).",
+                verified_value="Fixed in v84.0.0 (Fixes R1B-1..R1B-6): scrubbed all hardcoded paths to env-configurable EC2026_REV001B_* / tempfile defaults, rewired step1_parsers to enter_conjectures.suite_rev001.step1_parsers, wrapped mkdir in lazy ensure_dirs(), replaced all 3 bare asserts with explicit ValueError/RuntimeError guards, scrubbed notebook, materialized 33 strict RFC-8259 per-study JSONs plus 864-slot atlas (765/864 live, 36 bot_MISS [NOT_PROFILED], 63 unmapped), 48-hypothesis ledger (37 SUPPORTED, 2 PARTIALLY_SUPPORTED, 7 FALSIFIED, 2 INCONCLUSIVE_BOT_MISS), 12-paradox ledger, 73-node GraphML KG, 8 300-DPI figures, and dual-schema ENTER-SHA256-MANIFEST/2.0 (86 sealed files), preserving predecessor REV001 (12 studies) untouched.",
+                resolution_in_grader="RESOLVED in enter-conjectures v84.0.0 (grader v2.68.0): live grading across all 1,604 studies / 75 suites with live enter-connections v1.0.0 indexing and dual-mode pytest verification.",
+            )
+        )
+
+
+
+    # DRIFT-79: Suite CONN03 (CONN03-R1 v1.0.0, v85.0.0, 9 Live BRIDGE-011 CD40 NVU Studies)
+    p_conn03 = repo / "results" / "CONN03" / "SHA256_MANIFEST_CONN03.json"
+    if p_conn03.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-79",
+                severity="RESOLVED",
+                category="SUITE_CONN03_CD40_NVU_PORTABILITY_URL_SCRUB_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN03 v1.0.0 (CONN03v0 + CONN03vA-CONN03vH, src/enter_conjectures/suite_conn03/, notebooks/Programme_CONN03_9Studies.ipynb, docs/Suite_CONN03_Master_Summary.md)",
+                source_artifact="results/CONN03/SHA256_MANIFEST_CONN03.json",
+                reported_value=(
+                    "Attached CONN03-R1 notebook cells and standalone test referenced hardcoded /tmp/ and "
+                    "/content/drive/MyDrive/ paths, and the master summary contained 12 Google Search redirect URLs; "
+                    "suite lacked a dedicated grader extractor, CLI verifier, and dual-schema sha256_manifest.json alias."
+                ),
+                verified_value=(
+                    "9 live public-data studies (8 SUPPORTED, 1 REFUTED [CONN03vD pan-psychiatric boundary], "
+                    "11 explicit typed bot_MISS tokens, CGR-v2 role=NVU_VASCULAR_AMPLIFIER), 31 SHA-256 sealed files, "
+                    "0 bare asserts, 0 forbidden paths, 0 Google Search redirect URLs."
+                ),
+                resolution_in_grader=(
+                    "Extracted and hardened 3 stage modules in src/enter_conjectures/suite_conn03/ with env-configurable "
+                    "tempfile.gettempdir() defaults and main() guards, scrubbed Programme_CONN03_9Studies.ipynb and decoded "
+                    "all 12 URLs in docs/Suite_CONN03_Master_Summary.md, added dual-schema sha256_manifest.json alias "
+                    "(31 sealed files) and studies/CONN03_run_suite.py, added _extract_conn03 in grader v2.69.0 "
+                    "(1,613 studies / 76 suites), rebuilt enter-connections v1.0.0 live, and verified dual-mode pytest."
+                ),
+            )
+        )
+
+    # DRIFT-80: Suite REV002A (REV002A-R1 v1.0.0, v86.0.0, 9 Live Immunometabolic Biotype Studies)
+    p_rev002a = repo / "results" / "REV002A" / "SHA256_MANIFEST_REV002A.json"
+    if p_rev002a.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-80",
+                severity="RESOLVED",
+                category="SUITE_REV002A_IMMUNOMETABOLIC_PORTABILITY_PER_STUDY_JSON_AND_GRADER_INTEGRATION",
+                affected_entity="Suite REV002A v1.0.0 (REV002Av0 + REV002AvA-REV002AvH, src/enter_conjectures/suite_rev002a/, notebooks/Programme_REV002A_9Studies.ipynb, results/REV002A/SHA256_MANIFEST_REV002A.json)",
+                source_artifact="results/REV002A/SHA256_MANIFEST_REV002A.json",
+                reported_value=(
+                    "Incoming REV002A-R1 stage scripts hardcoded container workspace and temporary data paths with "
+                    "import-time mkdir; notebook cells referenced /tmp/ and /content/; master summary had 1 Google Search "
+                    "redirect URL; results lacked per-study JSONs and dual-schema manifest checksums map."
+                ),
+                verified_value=(
+                    "9 live public-data studies (7 SUPPORTED, 2 PARTIAL [REV002AvA NHANES, REV002AvB GTEx OXPHOS firewall], "
+                    "24 explicit typed bot_MISS tokens preserved), 42 SHA-256 sealed files, 0 bare asserts, 0 forbidden paths, "
+                    "0 Google Search redirect URLs."
+                ),
+                resolution_in_grader=(
+                    "Hardened 3 stage modules in src/enter_conjectures/suite_rev002a/ with env-configurable tempfile.gettempdir() "
+                    "defaults and main() guards, scrubbed Programme_REV002A_9Studies.ipynb and decoded redirect URL in "
+                    "docs/Suite_REV002A_Master_Summary.md, materialized 9 strict RFC-8259 per-study JSONs and dual-schema "
+                    "ENTER-SHA256-MANIFEST/2.0 (42 sealed files + sha256_manifest.json alias), added studies/REV002A_run_suite.py "
+                    "and _extract_rev002a in grader v2.70.0 (1,622 studies / 77 suites), rebuilt enter-connections v1.0.0 live, "
+                    "and verified dual-mode pytest."
+                ),
+            )
+        )
+
+
+    if (repo / "results" / "CONN04" / "SHA256_MANIFEST_CONN04.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-81",
+                severity="RESOLVED",
+                category="SUITE_CONN04_ALS_PD_ADJUDICATION_ASSERT_PORTABILITY_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN04 v1.0.0 (CONN04v0 + CONN04vA-CONN04vH, src/enter_conjectures/suite_conn04/, notebooks/Programme_CONN04_9Studies.ipynb, results/CONN04/SHA256_MANIFEST_CONN04.json)",
+                source_artifact="results/CONN04/SHA256_MANIFEST_CONN04.json",
+                reported_value=(
+                    "Incoming CONN04-R1 notebook cell 3 contained 1 bare assert on the 63-gene registry and cells 1/3/5/7/9 "
+                    "hardcoded temporary, Colab, and Google Drive paths with import-time mkdir; master summary had 11 Google "
+                    "Search redirect URLs; SHA256_MANIFEST_CONN04.json omitted the dual-schema checksums map."
+                ),
+                verified_value=(
+                    "9 live public-data studies (7 SUPPORTED, 2 REFUTED [CONN04vA Kitagawa 81.11% compositional artifact on "
+                    "113CvZ; CONN04vB underpowered bulk mRNA on TENS-0018/TENS-0019], 7 explicit typed bot_MISS tokens "
+                    "preserved), 34 SHA-256 sealed files, 0 bare asserts, 0 forbidden paths, 0 Google Search redirect URLs."
+                ),
+                resolution_in_grader=(
+                    "Replaced bare assert with explicit RuntimeError guard; extracted hardened src/enter_conjectures/suite_conn04/ "
+                    "with EC2026_CONN04_* env-configurable paths; scrubbed notebook paths and decoded all 11 redirect URLs in "
+                    "docs/Suite_CONN04_Master_Summary.md; upgraded SHA256_MANIFEST_CONN04.json + sha256_manifest.json alias to "
+                    "dual-schema; wired _extract_conn04 in enter-conjectures-grader v2.71.0 (1,631 studies / 78 suites)."
+                ),
+            )
+        )
+
+
+    if (repo / "results" / "CONN05" / "SHA256_MANIFEST_CONN05.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-82",
+                severity="RESOLVED",
+                category="SUITE_CONN05_7Q22_EFFECTOR_PORTABILITY_REDIRECT_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN05 v1.0.0 (CONN05v0 + CONN05vA-CONN05vG, src/enter_conjectures/suite_conn05/, notebooks/Programme_CONN05_8Studies.ipynb, results/CONN05/SHA256_MANIFEST_CONN05.json)",
+                source_artifact="results/CONN05/SHA256_MANIFEST_CONN05.json",
+                reported_value=(
+                    "Incoming CONN05-R1 notebook cells 1/3/5/7/9 hardcoded temporary, Colab, and Google Drive paths with "
+                    "import-time mkdir; master summary contained 1 Google Search redirect URL (GSE330098); "
+                    "SHA256_MANIFEST_CONN05.json omitted the dual-schema checksums map."
+                ),
+                verified_value=(
+                    "8 live public-data studies (8/8 SUPPORTED; TENS-0011 formally resolved as "
+                    "DUAL_EFFECTOR_PRKAR2B_CIS_EQTL_PLUS_CCDC71L_VSMC_EXPRESSION; 13 explicit typed bot_MISS tokens "
+                    "preserved), 31 SHA-256 sealed files, 0 bare asserts, 0 forbidden paths, 0 Google Search redirect URLs."
+                ),
+                resolution_in_grader=(
+                    "Extracted hardened src/enter_conjectures/suite_conn05/ with EC2026_CONN05_* env-configurable paths "
+                    "and main() guards; scrubbed notebook paths and decoded the redirect URL in "
+                    "docs/Suite_CONN05_Master_Summary.md; upgraded SHA256_MANIFEST_CONN05.json + sha256_manifest.json "
+                    "alias to dual-schema; wired _extract_conn05 in enter-conjectures-grader v2.72.0 (1,639 studies / 79 suites)."
+                ),
+            )
+        )
+
+
+    if (repo / "results" / "REV002B" / "SHA256_MANIFEST_REV002B.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-83",
+                severity="RESOLVED",
+                category="SUITE_REV002B_IMMUNOMETABOLIC_ATLAS_ASSERT_PORTABILITY_AND_GRADER_INTEGRATION",
+                affected_entity="Suite REV002B v1.0.0 (REV002Bv0 + REV002BvA-REV002BvZ, src/enter_conjectures/suite_rev002b/, notebooks/Programme_REV002B_27Studies.ipynb, results/REV002B/SHA256_MANIFEST_REV002B.json)",
+                source_artifact="results/REV002B/SHA256_MANIFEST_REV002B.json",
+                reported_value=(
+                    "Incoming REV002B-R1 scripts/build_deliverables.py contained 1 bare assert on ZIP integrity and a Colab "
+                    "path; scripts/rev002b_common.py hardcoded container workspace and temporary paths with import-time mkdir; "
+                    "notebook cells 1/3/19 referenced container/Colab/temporary paths; SHA256_MANIFEST.json omitted dual-schema maps."
+                ),
+                verified_value=(
+                    "27 live public-data studies across 9 tracks (15 SUPPORTED, 1 REPLICATED, 5 PARTIAL, 1 CONTRADICTED "
+                    "[REV002BvB discrete HIMS/LIMS falsified], 4 NOT_SUPPORTED, 1 NOT_TESTABLE [REV002BvO]; 8 explicit typed "
+                    "bot_MISS ledger records preserved), 129 SHA-256 sealed files, 54 triple-format figures, 0 bare asserts, 0 forbidden paths."
+                ),
+                resolution_in_grader=(
+                    "Replaced bare assert with explicit RuntimeError guard; moved rev002b_common.py directory creation into "
+                    "lazy ensure_dirs() with EC2026_REV002B_* env-configurable paths across 10 modules in "
+                    "src/enter_conjectures/suite_rev002b/; scrubbed notebook paths; upgraded SHA256_MANIFEST_REV002B.json + "
+                    "sha256_manifest.json alias to dual-schema; wired _extract_rev002b in enter-conjectures-grader v2.73.0 (1,666 studies / 80 suites)."
+                ),
+            )
+        )
+
+
+    if (repo / "results" / "CONN06" / "SHA256_MANIFEST_CONN06.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-84",
+                severity="RESOLVED",
+                category="SUITE_CONN06_PROLIFERATION_KIS11_PORTABILITY_MANIFEST_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN06 v1.0.0 (CONN06v0 + CONN06vA-CONN06vH, src/enter_conjectures/suite_conn06/, notebooks/Programme_CONN06_9Studies.ipynb, results/CONN06/SHA256_MANIFEST_CONN06.json)",
+                source_artifact="results/CONN06/SHA256_MANIFEST_CONN06.json",
+                reported_value=(
+                    "Incoming CONN06-R1 notebook cells 1/3/5/7/9/10 hardcoded temporary paths with import-time mkdir; "
+                    "SHA256_MANIFEST_CONN06.json omitted the dual-schema sha256_by_path map."
+                ),
+                verified_value=(
+                    "9 live public-data studies (9/9 SUPPORTED: mitotic 91.35% vs post-mitotic -2.05% proliferation boundary, "
+                    "SENESCENCE-CCT_TRIC compartment split, QUIESCENCE non-replication, BRCA1-BARD1 post-mitotic rho=+0.7393, "
+                    "107BvX HDAC1/ABAT compartment inversion, 0 zero_imputed bot_MISS violations, 3/3 KIS-1.1 predicate separation), "
+                    "43 SHA-256 sealed files, 0 bare asserts, 0 forbidden paths."
+                ),
+                resolution_in_grader=(
+                    "Extracted hardened src/enter_conjectures/suite_conn06/ with EC2026_CONN06_* env-configurable paths and "
+                    "main() guards; scrubbed notebook paths; upgraded SHA256_MANIFEST_CONN06.json + sha256_manifest.json "
+                    "alias to dual-schema; wired _extract_conn06 in enter-conjectures-grader v2.74.0 (1,675 studies / 81 suites)."
+                ),
+            )
+        )
+
+
+    if (repo / "results" / "REV001C" / "SHA256_MANIFEST_REV001C.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-85",
+                severity="RESOLVED",
+                category="SUITE_REV001C_NOC_ATLAS_ASSERT_PORTABILITY_SHA256_AND_GRADER_INTEGRATION",
+                affected_entity="Suite REV001C v1.0.0 (REV001Cv0 + REV001CvA-REV001CvAZ, src/enter_conjectures/suite_rev001c/, notebooks/REV001C_NOC_Molecular_Resilience_Atlas_ENTER_SIS44.ipynb, results/REV001C/SHA256_MANIFEST_REV001C.json)",
+                source_artifact="results/REV001C/SHA256_MANIFEST_REV001C.json",
+                reported_value=(
+                    "Incoming REV001C-R1 scripts contained 7 bare asserts (build_rev001c_deliverables.py: 2, rev001c_core.py: 3, "
+                    "run_track10_atlas_grader_figures.py: 2) and hardcoded temporary/container paths; notebook cell 1 referenced "
+                    "temporary paths; manifests/output_sha256.json had a stale post-write digest on track10_summary.json; "
+                    "results shipped 10 track summaries without per-study JSONs or dual-schema manifest."
+                ),
+                verified_value=(
+                    "53 live public-data studies across 10 tracks (100 hypotheses: 75 SUPPORTED, 11 FALSIFIED, 4 INCONCLUSIVE_BOT_MISS, "
+                    "4 EXPLORATORY_ONLY, 3 PARTIALLY_SUPPORTED, 2 INVALIDATED_PROVENANCE, 1 INCONCLUSIVE_LOW_POWER; 3,089/3,840 "
+                    "[80.44%] observed Unified Atlas; 118-node/142-edge KG; 16 300-DPI figures), 110 SHA-256 sealed files, 0 bare asserts, 0 forbidden paths."
+                ),
+                resolution_in_grader=(
+                    "Replaced all 7 bare asserts with explicit RuntimeError guards and routed paths via EC2026_REV001C_* env "
+                    "defaults in src/enter_conjectures/suite_rev001c/; resealed manifests/output_sha256.json on track10_summary.json; "
+                    "scrubbed notebook cell 1; materialized 53 strict RFC-8259 per-study JSONs and dual-schema "
+                    "ENTER-SHA256-MANIFEST/2.0 (110 sealed files + sha256_manifest.json alias); wired _extract_rev001c in "
+                    "enter-conjectures-grader v2.75.0 (1,728 studies / 82 suites)."
+                ),
+            )
+        )
+
     return issues

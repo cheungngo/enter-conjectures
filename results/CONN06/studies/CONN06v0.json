@@ -1,0 +1,127 @@
+{
+  "study_id": "CONN06v0",
+  "title": "Programme-Wide Confounder & bot_MISS Bottleneck Registry",
+  "status": "SUPPORTED",
+  "governance": {
+    "standard": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+    "PUBLIC_DATA_ONLY": true,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "enter_core_version": "2.1.0"
+  },
+  "panel_registry": {
+    "n_panels": 9,
+    "n_unique_genes": 69,
+    "ensembl_grch38_mapped": 69,
+    "ensembl_missing": [],
+    "gtex_v8_mapped": 69,
+    "gtex_n_tissues": 54,
+    "max_proliferation_overlap_fraction": 0.0,
+    "falsification_gate_overlap_lt_5pct_passed": true,
+    "overlap_audit": {
+      "QUIESCENCE": {
+        "n_genes": 8,
+        "overlap_genes": [],
+        "overlap_fraction": 0.0
+      },
+      "SENESCENCE_ARREST": {
+        "n_genes": 6,
+        "overlap_genes": [],
+        "overlap_fraction": 0.0
+      },
+      "SENESCENCE_SASP": {
+        "n_genes": 8,
+        "overlap_genes": [],
+        "overlap_fraction": 0.0
+      },
+      "CCT_TRIC": {
+        "n_genes": 9,
+        "overlap_genes": [],
+        "overlap_fraction": 0.0
+      },
+      "DNA_REPAIR_BRCA": {
+        "n_genes": 8,
+        "overlap_genes": [],
+        "overlap_fraction": 0.0
+      },
+      "OXPHOS_MITO": {
+        "n_genes": 8,
+        "overlap_genes": [],
+        "overlap_fraction": 0.0
+      },
+      "NEURO_EPIGENETIC_107B": {
+        "n_genes": 6,
+        "overlap_genes": [],
+        "overlap_fraction": 0.0
+      },
+      "LEUKOCYTE_FIREWALL": {
+        "n_genes": 6,
+        "overlap_genes": [],
+        "overlap_fraction": 0.0
+      }
+    }
+  },
+  "enter_connections_corpus_audit": {
+    "n_claims": 2455,
+    "n_contradictions": 148,
+    "n_connections": 386,
+    "n_missingness_records": 535,
+    "contradiction_classifications": {
+      "METADATA_CONFLICT": 3,
+      "CONTEXT_DEPENDENCE": 22,
+      "INSUFFICIENT_POWER": 5,
+      "DIRECT_CONTRADICTION": 3,
+      "FAILED_REPLICATION": 2,
+      "CONFOUNDER_ATTENUATION": 113
+    },
+    "confounder_attenuation_fraction": 0.7635,
+    "unknown_suite_claims": 2455,
+    "top_missingness_suites": [
+      [
+        "107B",
+        36
+      ],
+      [
+        "CROSSWALK_ENTERGENO",
+        20
+      ],
+      [
+        "083H",
+        20
+      ],
+      [
+        "109A",
+        17
+      ],
+      [
+        "104D",
+        17
+      ],
+      [
+        "108I",
+        16
+      ],
+      [
+        "083G",
+        14
+      ],
+      [
+        "110B",
+        13
+      ],
+      [
+        "110D",
+        13
+      ],
+      [
+        "104B",
+        13
+      ]
+    ],
+    "conn_00056_found": true,
+    "conn_00056_n_suites": 3,
+    "conn_00277_found": true,
+    "conn_00238_found": true
+  },
+  "bot_MISS_count": 0
+}

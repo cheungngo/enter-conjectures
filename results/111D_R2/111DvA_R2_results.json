@@ -1,0 +1,46 @@
+{
+  "study_id": "111DvA",
+  "suite_id": "111D-R2",
+  "version": "2.0.0",
+  "title": "Cell-type-resolved ageing convergence + enter_cell donor-clustered OLS",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "enter_genomics_packages_verified": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_twas": "3.1.0",
+    "enter_mr": "1.0.0",
+    "enter_fmap": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0",
+    "enter_prs": "0.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "cgr_enter": "8.1.0"
+  },
+  "r1_baseline_status": "RESULT_VALIDATED",
+  "r2_live_upgrades": {
+    "ageing_convergence_4cohorts": {
+      "GSE53987_PFC_SCZ": {
+        "n_modules": 48,
+        "spearman_rho": 0.5465696917064699,
+        "p_value": 5.842612384641378e-05
+      },
+      "GSE21138_SCZ": {
+        "n_modules": 45,
+        "spearman_rho": 0.4418459108428149,
+        "p_value": 0.00237635575979496
+      },
+      "GSE17612_SCZ": {
+        "n_modules": 48,
+        "spearman_rho": 0.27149370386452454,
+        "p_value": 0.06195590322360982
+      },
+      "GSE21935_SCZ": {
+        "n_modules": 48,
+        "spearman_rho": 0.08858011289622232,
+        "p_value": 0.5493710656430315
+      }
+    },
+    "donor_clustered_ols_fdr005": 25
+  }
+}

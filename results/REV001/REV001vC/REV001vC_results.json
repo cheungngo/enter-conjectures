@@ -1,0 +1,46 @@
+{
+  "study_id": "REV001vC",
+  "suite": "REV001",
+  "series": "REV001",
+  "hypothesis_id": "NOC-H03",
+  "pillar": "Pillar 1",
+  "title": "NOC-H03 (Pillar 1): AALE 3-platform triad (SFL, 3'DGE, Affymetrix GSE118799) preserves strong cross-platform vector-control exposure concord",
+  "claim": "AALE 3-platform triad (SFL, 3'DGE, Affymetrix GSE118799) preserves strong cross-platform vector-control exposure concordance (r >= 0.50) for BaP & CSC while auditing NNK on Affymetrix as bot_MISS.",
+  "observed": "SFL vs Affy: HCRED BaP r=0.345, HCRED CSC r=0.344, NRF2xBaP r=0.046; Affy NNK = bot_MISS",
+  "verdict": "PARTIAL_OR_FALSIFIED",
+  "governance": "ENTER-SIS 4.4",
+  "enter_core_version": "2.1.0",
+  "bar_increment": 0,
+  "synthetic_biological_observations": false,
+  "originating_benchmark": "Zhao & Lu (Dali University, LDCT-2026-1391_Proof_hi.pdf)",
+  "bot_miss_tokens": [
+    "bot_MISS[GSE118799_AFFY_NNK_NOT_PROFILED]"
+  ],
+  "pillar_metrics": {
+    "n_genes_sfl": 20656,
+    "n_genes_3pdge": 16294,
+    "n_genes_affy": 25912,
+    "n_shared_sfl_3pdge": 14633,
+    "n_shared_3plat": 13537,
+    "sfl_nnk_omnibus_voom_sig": 36,
+    "sfl_nnk_omnibus_dual_sig": 4,
+    "dge3p_nnk_omnibus_voom_sig": 1812,
+    "dge3p_nnk_omnibus_dual_sig": 1,
+    "sfl_lobo_sign_agree_pct": 100.0,
+    "sfl_lobo_sign_match": "360/360",
+    "sfl_lobo_max_abs_lfc_diff": 0.0,
+    "dge3p_lobo_sign_agree_pct": 100.0,
+    "dge3p_lobo_sign_match": "360/360",
+    "ddit4_sfl_lobo_rounds": 5,
+    "ddit4_3pdge_lobo_rounds": 0,
+    "affy_nnk_coverage": {
+      "status": "bot_MISS",
+      "reasons": [
+        "NOT_PROFILED"
+      ]
+    },
+    "triad_hcred_bap_sfl_vs_affy_r": 0.3450181884395454,
+    "triad_hcred_csc_sfl_vs_affy_r": 0.34356876953976656,
+    "triad_nrf2_bap_sfl_vs_affy_r": 0.04574956936809942
+  }
+}

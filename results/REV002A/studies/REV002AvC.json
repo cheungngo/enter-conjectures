@@ -1,0 +1,414 @@
+{
+  "study_id": "REV002AvC",
+  "suite": "REV002A",
+  "revision": "REV002A-R1",
+  "version": "1.0.0",
+  "title": "GTEx v8 Peripheral-to-Brain Cross-Tissue cis-eQTL Colocalization & Fieller Cis-MR",
+  "governance": "ENTER-SIS 4.4 / ENTER-KIS 1.1",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "verdict": "SUPPORTED",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    {
+      "study": "REV002AvC",
+      "entity": "CRP:GTEx_eQTL",
+      "reason": "NO_SIG_EQTLS_IN_TARGET_TISSUES"
+    }
+  ],
+  "master_record": {
+    "study": "REV002AvC",
+    "status": "SUPPORTED",
+    "n_genes_queried": 24,
+    "n_tissue_pairs_tested": 33,
+    "n_pairs_pph4_ge_080": 30,
+    "n_unique_genes_pph4_ge_080": 5,
+    "top_coloc_pairs": [
+      {
+        "gene": "LIMD1",
+        "gencode_id": "ENSG00000144791.9",
+        "peripheral_tissue": "Adipose_Subcutaneous",
+        "brain_tissue": "Brain_Nucleus_accumbens_basal_ganglia",
+        "n_shared_eqtl_snps": 6,
+        "lead_variant": "chr3_45576817_G_A_b38",
+        "PP_H4": 0.9999845740665242,
+        "lead_wald_ratio": 0.7894404719965002,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LIMD1",
+        "gencode_id": "ENSG00000144791.9",
+        "peripheral_tissue": "Pancreas",
+        "brain_tissue": "Brain_Anterior_cingulate_cortex_BA24",
+        "n_shared_eqtl_snps": 27,
+        "lead_variant": "chr3_45669875_T_C_b38",
+        "PP_H4": 0.9901063806814979,
+        "lead_wald_ratio": 0.36271102036751157,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LIMD1",
+        "gencode_id": "ENSG00000144791.9",
+        "peripheral_tissue": "Pancreas",
+        "brain_tissue": "Brain_Nucleus_accumbens_basal_ganglia",
+        "n_shared_eqtl_snps": 71,
+        "lead_variant": "chr3_45669875_T_C_b38",
+        "PP_H4": 0.9898931703575983,
+        "lead_wald_ratio": 0.5993282760376032,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Adipose_Subcutaneous",
+        "brain_tissue": "Brain_Frontal_Cortex_BA9",
+        "n_shared_eqtl_snps": 129,
+        "lead_variant": "chr3_45469534_C_T_b38",
+        "PP_H4": 0.9896842366302999,
+        "lead_wald_ratio": 1.6110003263115915,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Adipose_Subcutaneous",
+        "brain_tissue": "Brain_Hippocampus",
+        "n_shared_eqtl_snps": 57,
+        "lead_variant": "chr3_45469534_C_T_b38",
+        "PP_H4": 0.9884149217555489,
+        "lead_wald_ratio": 1.5954072938409982,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Adipose_Subcutaneous",
+        "brain_tissue": "Brain_Anterior_cingulate_cortex_BA24",
+        "n_shared_eqtl_snps": 66,
+        "lead_variant": "chr3_45469534_C_T_b38",
+        "PP_H4": 0.9884044586250901,
+        "lead_wald_ratio": 1.4173525252891483,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Adipose_Subcutaneous",
+        "brain_tissue": "Brain_Nucleus_accumbens_basal_ganglia",
+        "n_shared_eqtl_snps": 92,
+        "lead_variant": "chr3_45469534_C_T_b38",
+        "PP_H4": 0.9881776663689482,
+        "lead_wald_ratio": 1.4093915583709282,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LIMD1",
+        "gencode_id": "ENSG00000144791.9",
+        "peripheral_tissue": "Pancreas",
+        "brain_tissue": "Brain_Frontal_Cortex_BA9",
+        "n_shared_eqtl_snps": 39,
+        "lead_variant": "chr3_45669875_T_C_b38",
+        "PP_H4": 0.9881562341191014,
+        "lead_wald_ratio": 0.4225840899910916,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Whole_Blood",
+        "brain_tissue": "Brain_Frontal_Cortex_BA9",
+        "n_shared_eqtl_snps": 128,
+        "lead_variant": "chr3_45518621_A_G_b38",
+        "PP_H4": 0.9806198015519505,
+        "lead_wald_ratio": 5.197449994151363,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Pancreas",
+        "brain_tissue": "Brain_Anterior_cingulate_cortex_BA24",
+        "n_shared_eqtl_snps": 140,
+        "lead_variant": "chr3_45518621_A_G_b38",
+        "PP_H4": 0.9799300747388269,
+        "lead_wald_ratio": 1.3287172365571558,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Pancreas",
+        "brain_tissue": "Brain_Hippocampus",
+        "n_shared_eqtl_snps": 126,
+        "lead_variant": "chr3_45518621_A_G_b38",
+        "PP_H4": 0.9799027838411728,
+        "lead_wald_ratio": 1.4956372058694998,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Pancreas",
+        "brain_tissue": "Brain_Nucleus_accumbens_basal_ganglia",
+        "n_shared_eqtl_snps": 140,
+        "lead_variant": "chr3_45518621_A_G_b38",
+        "PP_H4": 0.9798720545485926,
+        "lead_wald_ratio": 1.3212541151564001,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Pancreas",
+        "brain_tissue": "Brain_Frontal_Cortex_BA9",
+        "n_shared_eqtl_snps": 128,
+        "lead_variant": "chr3_45518621_A_G_b38",
+        "PP_H4": 0.9797739830021909,
+        "lead_wald_ratio": 1.510255115418605,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Whole_Blood",
+        "brain_tissue": "Brain_Hippocampus",
+        "n_shared_eqtl_snps": 100,
+        "lead_variant": "chr3_45518621_A_G_b38",
+        "PP_H4": 0.9792040891109899,
+        "lead_wald_ratio": 5.147143358454622,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Whole_Blood",
+        "brain_tissue": "Brain_Anterior_cingulate_cortex_BA24",
+        "n_shared_eqtl_snps": 108,
+        "lead_variant": "chr3_45518621_A_G_b38",
+        "PP_H4": 0.9791776659791123,
+        "lead_wald_ratio": 4.572698561235232,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      }
+    ],
+    "bot_miss": [
+      {
+        "study": "REV002AvC",
+        "entity": "CRP:GTEx_eQTL",
+        "reason": "NO_SIG_EQTLS_IN_TARGET_TISSUES"
+      }
+    ]
+  },
+  "stage_metrics": {
+    "study": "REV002AvC",
+    "status": "SUPPORTED",
+    "n_genes_queried": 24,
+    "n_tissue_pairs_tested": 33,
+    "n_pairs_pph4_ge_080": 30,
+    "n_unique_genes_pph4_ge_080": 5,
+    "top_coloc_pairs": [
+      {
+        "gene": "LIMD1",
+        "gencode_id": "ENSG00000144791.9",
+        "peripheral_tissue": "Adipose_Subcutaneous",
+        "brain_tissue": "Brain_Nucleus_accumbens_basal_ganglia",
+        "n_shared_eqtl_snps": 6,
+        "lead_variant": "chr3_45576817_G_A_b38",
+        "PP_H4": 0.9999845740665242,
+        "lead_wald_ratio": 0.7894404719965002,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LIMD1",
+        "gencode_id": "ENSG00000144791.9",
+        "peripheral_tissue": "Pancreas",
+        "brain_tissue": "Brain_Anterior_cingulate_cortex_BA24",
+        "n_shared_eqtl_snps": 27,
+        "lead_variant": "chr3_45669875_T_C_b38",
+        "PP_H4": 0.9901063806814979,
+        "lead_wald_ratio": 0.36271102036751157,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LIMD1",
+        "gencode_id": "ENSG00000144791.9",
+        "peripheral_tissue": "Pancreas",
+        "brain_tissue": "Brain_Nucleus_accumbens_basal_ganglia",
+        "n_shared_eqtl_snps": 71,
+        "lead_variant": "chr3_45669875_T_C_b38",
+        "PP_H4": 0.9898931703575983,
+        "lead_wald_ratio": 0.5993282760376032,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Adipose_Subcutaneous",
+        "brain_tissue": "Brain_Frontal_Cortex_BA9",
+        "n_shared_eqtl_snps": 129,
+        "lead_variant": "chr3_45469534_C_T_b38",
+        "PP_H4": 0.9896842366302999,
+        "lead_wald_ratio": 1.6110003263115915,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Adipose_Subcutaneous",
+        "brain_tissue": "Brain_Hippocampus",
+        "n_shared_eqtl_snps": 57,
+        "lead_variant": "chr3_45469534_C_T_b38",
+        "PP_H4": 0.9884149217555489,
+        "lead_wald_ratio": 1.5954072938409982,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Adipose_Subcutaneous",
+        "brain_tissue": "Brain_Anterior_cingulate_cortex_BA24",
+        "n_shared_eqtl_snps": 66,
+        "lead_variant": "chr3_45469534_C_T_b38",
+        "PP_H4": 0.9884044586250901,
+        "lead_wald_ratio": 1.4173525252891483,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Adipose_Subcutaneous",
+        "brain_tissue": "Brain_Nucleus_accumbens_basal_ganglia",
+        "n_shared_eqtl_snps": 92,
+        "lead_variant": "chr3_45469534_C_T_b38",
+        "PP_H4": 0.9881776663689482,
+        "lead_wald_ratio": 1.4093915583709282,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LIMD1",
+        "gencode_id": "ENSG00000144791.9",
+        "peripheral_tissue": "Pancreas",
+        "brain_tissue": "Brain_Frontal_Cortex_BA9",
+        "n_shared_eqtl_snps": 39,
+        "lead_variant": "chr3_45669875_T_C_b38",
+        "PP_H4": 0.9881562341191014,
+        "lead_wald_ratio": 0.4225840899910916,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Whole_Blood",
+        "brain_tissue": "Brain_Frontal_Cortex_BA9",
+        "n_shared_eqtl_snps": 128,
+        "lead_variant": "chr3_45518621_A_G_b38",
+        "PP_H4": 0.9806198015519505,
+        "lead_wald_ratio": 5.197449994151363,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Pancreas",
+        "brain_tissue": "Brain_Anterior_cingulate_cortex_BA24",
+        "n_shared_eqtl_snps": 140,
+        "lead_variant": "chr3_45518621_A_G_b38",
+        "PP_H4": 0.9799300747388269,
+        "lead_wald_ratio": 1.3287172365571558,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Pancreas",
+        "brain_tissue": "Brain_Hippocampus",
+        "n_shared_eqtl_snps": 126,
+        "lead_variant": "chr3_45518621_A_G_b38",
+        "PP_H4": 0.9799027838411728,
+        "lead_wald_ratio": 1.4956372058694998,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Pancreas",
+        "brain_tissue": "Brain_Nucleus_accumbens_basal_ganglia",
+        "n_shared_eqtl_snps": 140,
+        "lead_variant": "chr3_45518621_A_G_b38",
+        "PP_H4": 0.9798720545485926,
+        "lead_wald_ratio": 1.3212541151564001,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Pancreas",
+        "brain_tissue": "Brain_Frontal_Cortex_BA9",
+        "n_shared_eqtl_snps": 128,
+        "lead_variant": "chr3_45518621_A_G_b38",
+        "PP_H4": 0.9797739830021909,
+        "lead_wald_ratio": 1.510255115418605,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Whole_Blood",
+        "brain_tissue": "Brain_Hippocampus",
+        "n_shared_eqtl_snps": 100,
+        "lead_variant": "chr3_45518621_A_G_b38",
+        "PP_H4": 0.9792040891109899,
+        "lead_wald_ratio": 5.147143358454622,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      },
+      {
+        "gene": "LARS2",
+        "gencode_id": "ENSG00000011376.9",
+        "peripheral_tissue": "Whole_Blood",
+        "brain_tissue": "Brain_Anterior_cingulate_cortex_BA24",
+        "n_shared_eqtl_snps": 108,
+        "lead_variant": "chr3_45518621_A_G_b38",
+        "PP_H4": 0.9791776659791123,
+        "lead_wald_ratio": 4.572698561235232,
+        "fieller_topology": "ConfidenceSetKind.BOUNDED",
+        "concordant_sign": 1
+      }
+    ],
+    "bot_miss": [
+      {
+        "study": "REV002AvC",
+        "entity": "CRP:GTEx_eQTL",
+        "reason": "NO_SIG_EQTLS_IN_TARGET_TISSUES"
+      }
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 # GENE Dossier: BARD1
 
 - **Canonical ID:** `GENE:BARD1`
-- **Studies:** 8 | **Suites:** 7
+- **Studies:** 9 | **Suites:** 8
 
 ## Linked Atomic Claims
 - `CLM-083FvM-000` (`083FvM` / `083F`): REPORTS_PRIMARY_FINDING `{'summary': 'Amphibian BRCA1-BARD1 Comparative Genomic & Annotation Completeness Audit (Explicit Evidence Categories) — Live 083F v2.0 empirical execution (2 datasets, 1 bot_MISS witnesses)', 'title': 'Amphibian BRCA1-BARD1 Comparative Genomic & Annotation Completeness Audit (Explicit Evidence Categories)'}`
@@ -18,5 +18,7 @@
 - `CLM-109BvB-001` (`109BvB` / `109B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '109BvB', 'summary': 'Evolutionary BRCA1/BARD1 Architecture & Human Cancer Dependencies [REPLICATED, Legacy Grade A]'}`
 - `CLM-109BvB-ortholog-entergeno-000` (`109BvB-ortholog-entergeno` / `ENTERGENO3`): REPORTS_PRIMARY_FINDING `{'summary': 'Annotation-Aware Amphibian BRCA1/BARD1/NBR1 Homeolog (.L/.S) Resolution Re-Check [EMPIRICAL_DEPOSITED_REPLAY, R6]', 'title': 'Annotation-Aware Amphibian BRCA1/BARD1/NBR1 Homeolog (.L/.S) Resolution Re-Check'}`
 - `CLM-109BvB-ortholog-entergeno-001` (`109BvB-ortholog-entergeno` / `ENTERGENO3`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '109BvB-ortholog-entergeno', 'summary': 'Annotation-Aware Amphibian BRCA1/BARD1/NBR1 Homeolog (.L/.S) Resolution Re-Check [EMPIRICAL_DEPOSITED_REPLAY, R6]'}`
+- `CLM-CONN06vD-000` (`CONN06vD` / `CONN06`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN06 (CONN06vD, Proliferation & KIS-1.1 Governance): SUPPORTED (bot_MISS=0)', 'title': 'BRCA1-BARD1 Non-Oncologic Somatic Resilience vs Mitotic Spillover (CONN-00238, TENS-0007/0008)'}`
+- `CLM-CONN06vD-001` (`CONN06vD` / `CONN06`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN06vD', 'summary': 'Suite CONN06 (CONN06vD, Proliferation & KIS-1.1 Governance): SUPPORTED (bot_MISS=0)'}`
 - `CLM-EGC-sci-v17-01-entergeno-000` (`EGC-sci-v17-01-entergeno` / `ENTERGENO3`): REPORTS_PRIMARY_FINDING `{'summary': 'Amphibian BRCA1/BARD1/NBR1 Homeolog + Synonym Re-Run (109A/109B/109CvS) [EMPIRICAL_DEPOSITED_REPLAY, R6]', 'title': 'Amphibian BRCA1/BARD1/NBR1 Homeolog + Synonym Re-Run (109A/109B/109CvS)'}`
 - `CLM-EGC-sci-v17-01-entergeno-001` (`EGC-sci-v17-01-entergeno` / `ENTERGENO3`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'EGC-sci-v17-01-entergeno', 'summary': 'Amphibian BRCA1/BARD1/NBR1 Homeolog + Synonym Re-Run (109A/109B/109CvS) [EMPIRICAL_DEPOSITED_REPLAY, R6]'}`

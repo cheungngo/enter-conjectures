@@ -1,0 +1,150 @@
+{
+  "study_id": "CONN04vD",
+  "title": "SIRT5 x CCT/TRiC Chaperonin Coupling Across PD Braak SNpc, BA9, ALS Cortex & Midbrain snRNA-seq",
+  "verdict": "SUPPORTED",
+  "n_cohorts_tested": 7,
+  "n_cohorts_surviving_top3_driver_removal": 4,
+  "cohort_results": [
+    {
+      "cohort": "GSE49036_PD_SNpc_Braak",
+      "n_samples": 28,
+      "n_cct_genes": 8,
+      "rho_full": 0.1119,
+      "p_full": 0.5706119586034326,
+      "top1_driver": "CCT2",
+      "rho_drop_top1": 0.2899,
+      "p_drop_top1": 0.13460269830863564,
+      "top3_drivers": [
+        "CCT2",
+        "TCP1",
+        "CCT6A"
+      ],
+      "rho_drop_top3": 0.1891,
+      "p_drop_top3": 0.33509086130709376,
+      "rho_oxphos_partial": -0.4089,
+      "p_oxphos_partial": 0.030734126804483862,
+      "survives_top3_removal": false
+    },
+    {
+      "cohort": "GSE68719_PD_BA9_RNAseq",
+      "n_samples": 73,
+      "n_cct_genes": 8,
+      "rho_full": 0.3252,
+      "p_full": 0.004988911720071218,
+      "top1_driver": "CCT2",
+      "rho_drop_top1": 0.2996,
+      "p_drop_top1": 0.010011697126717066,
+      "top3_drivers": [
+        "CCT2",
+        "CCT8",
+        "CCT6A"
+      ],
+      "rho_drop_top3": 0.1489,
+      "p_drop_top3": 0.2085757972320194,
+      "rho_oxphos_partial": 0.1809,
+      "p_oxphos_partial": 0.12552679434236416,
+      "survives_top3_removal": false
+    },
+    {
+      "cohort": "GSE124439_ALS_Cortex",
+      "n_samples": 176,
+      "n_cct_genes": 8,
+      "rho_full": 0.4576,
+      "p_full": 1.7151420667705906e-10,
+      "top1_driver": "CCT7",
+      "rho_drop_top1": 0.4418,
+      "p_drop_top1": 8.321453846954971e-10,
+      "top3_drivers": [
+        "CCT7",
+        "CCT2",
+        "CCT8"
+      ],
+      "rho_drop_top3": 0.4011,
+      "p_drop_top3": 3.448489740771407e-08,
+      "rho_oxphos_partial": 0.0743,
+      "p_oxphos_partial": 0.3269288984967804,
+      "survives_top3_removal": true
+    },
+    {
+      "cohort": "GSE243639_snRNA_DA_Neuron",
+      "n_samples": 29,
+      "n_cct_genes": 8,
+      "rho_full": 0.5005,
+      "p_full": 0.005690429999663518,
+      "top1_driver": "TCP1",
+      "rho_drop_top1": 0.4833,
+      "p_drop_top1": 0.007916845535837335,
+      "top3_drivers": [
+        "TCP1",
+        "CCT4",
+        "CCT3"
+      ],
+      "rho_drop_top3": 0.4064,
+      "p_drop_top3": 0.028692123904770547,
+      "rho_oxphos_partial": 0.4276,
+      "p_oxphos_partial": 0.020668742774655614,
+      "survives_top3_removal": true
+    },
+    {
+      "cohort": "GSE243639_snRNA_NonDA_Neuron",
+      "n_samples": 29,
+      "n_cct_genes": 8,
+      "rho_full": 0.3059,
+      "p_full": 0.10655355138948594,
+      "top1_driver": "CCT4",
+      "rho_drop_top1": 0.298,
+      "p_drop_top1": 0.11635302423641339,
+      "top3_drivers": [
+        "CCT4",
+        "TCP1",
+        "CCT2"
+      ],
+      "rho_drop_top3": 0.1951,
+      "p_drop_top3": 0.3105441265305325,
+      "rho_oxphos_partial": 0.2126,
+      "p_oxphos_partial": 0.2681209959323106,
+      "survives_top3_removal": false
+    },
+    {
+      "cohort": "GSE243639_snRNA_Oligodendrocyte",
+      "n_samples": 29,
+      "n_cct_genes": 8,
+      "rho_full": 0.47,
+      "p_full": 0.01010091306742519,
+      "top1_driver": "CCT2",
+      "rho_drop_top1": 0.4433,
+      "p_drop_top1": 0.016002587896314535,
+      "top3_drivers": [
+        "CCT2",
+        "CCT7",
+        "CCT6A"
+      ],
+      "rho_drop_top3": 0.4177,
+      "p_drop_top3": 0.02414359351230451,
+      "rho_oxphos_partial": 0.0354,
+      "p_oxphos_partial": 0.8555419979222604,
+      "survives_top3_removal": true
+    },
+    {
+      "cohort": "GSE243639_snRNA_Microglia",
+      "n_samples": 29,
+      "n_cct_genes": 8,
+      "rho_full": 0.5446,
+      "p_full": 0.0022543060450020028,
+      "top1_driver": "CCT4",
+      "rho_drop_top1": 0.554,
+      "p_drop_top1": 0.0018217985232698473,
+      "top3_drivers": [
+        "CCT4",
+        "CCT2",
+        "CCT5"
+      ],
+      "rho_drop_top3": 0.481,
+      "p_drop_top3": 0.008251759810683015,
+      "rho_oxphos_partial": 0.3078,
+      "p_oxphos_partial": 0.10429032708819809,
+      "survives_top3_removal": true
+    }
+  ],
+  "bot_miss_tokens": []
+}

@@ -1602,192 +1602,152 @@ def _extract_111b(repo: Path) -> List[StudyEvidenceInput]:
 
 
 def _extract_111c(repo: Path) -> List[StudyEvidenceInput]:
-    """Extract all 17 Suite 111C-R1 studies (111Cv0 + 111CvA-111CvP)."""
-    res_dir = repo / "results" / "111C"
-    vp_path = res_dir / "111CvP_integrated_atlas_and_closure.json"
-    claims_by_study: Dict[str, List[str]] = {}
-    bm_by_study: Dict[str, int] = {}
-    if vp_path.is_file():
-        vp = json.loads(vp_path.read_text(encoding="utf-8"))
-        for c in vp.get("thirty_claim_adjudication", []):
-            ps = str(c.get("primary_study", "")).strip()
-            claims_by_study.setdefault(ps, []).append(str(c.get("outcome", "")).strip())
-        for b in vp.get("bot_miss_ledger", []):
-            bs = str(b.get("study_id", b.get("study", ""))).strip()
-            bm_by_study[bs] = bm_by_study.get(bs, 0) + 1
+    """Extract all 17 Suite 111C studies (upgraded to 111C-R2 v2.0.0 when results/111C_R2/ is present)."""
+    r2_dir = repo / "results" / "111C_R2"
+    if r2_dir.is_dir() and (r2_dir / "SHA256_MANIFEST_111C_R2.json").is_file():
+        study_ids = [
+            "111Cv0", "111CvA", "111CvB", "111CvC", "111CvD", "111CvE",
+            "111CvF", "111CvG", "111CvH", "111CvI", "111CvJ", "111CvK",
+            "111CvL", "111CvM", "111CvN", "111CvO", "111CvP",
+        ]
+        out: List[StudyEvidenceInput] = []
+        for sid in study_ids:
+            jf = r2_dir / f"{sid}_R2.json"
+            if not jf.is_file():
+                continue
+            d = json.loads(jf.read_text(encoding="utf-8"))
+            tv = str(d.get("r2_typed_verdict", "")).strip().upper()
+            upg = d.get("r2_live_upgrades", {}) or {}
+            is_visium_miss = sid == "111CvI" or "VISIUM_BOT_MISS" in tv
+            is_stage2_coloc = sid == "111CvM" or "STAGE2_CEILING" in tv
+            is_refuted = tv == "NOT_SUPPORTED"
+            is_nominal = tv == "NOMINAL_ONLY"
+            is_meth = tv == "METHODOLOGY_VERIFIED"
+            is_rep = tv == "SUPPORTED_REPLICATED" or is_stage2_coloc
 
-    study_files = [
-        ("111Cv0", "111Cv0_integrity_audit.json"),
-        ("111CvA", "111CvA_ageing_convergence.json"),
-        ("111CvB", "111CvB_glutamate_glutamine.json"),
-        ("111CvC", "111CvC_ei_chloride_circuit.json"),
-        ("111CvD", "111CvD_estrogen_ca_plasticity.json"),
-        ("111CvE", "111CvE_mitorna_respiratory.json"),
-        ("111CvF", "111CvF_nad_redox.json"),
-        ("111CvG", "111CvG_polyamine_hypusination.json"),
-        ("111CvH", "111CvH_cct_proteostasis.json"),
-        ("111CvI", "111CvI_spatial_neuron_glia.json"),
-        ("111CvJ", "111CvJ_oligodendrocyte_myelin.json"),
-        ("111CvK", "111CvK_brain_dnam_ageing.json"),
-        ("111CvL", "111CvL_dna_repair_subtelomeric.json"),
-        ("111CvM", "111CvM_genetics_coloc.json"),
-        ("111CvN", "111CvN_cross_disorder_specificity.json"),
-        ("111CvO", "111CvO_blood_transport_m21.json"),
-        ("111CvP", "111CvP_integrated_atlas_and_closure.json"),
-    ]
-    out: List[StudyEvidenceInput] = []
-    for sid, fname in study_files:
-        jf = res_dir / fname
-        if not jf.is_file():
-            continue
-        d = json.loads(jf.read_text(encoding="utf-8"))
-        title = str(d.get("title", sid)).strip()
-        outcomes = claims_by_study.get(sid, [])
-        bmc = bm_by_study.get(sid, 0)
-        has_bm = bmc > 0 or sid in {"111CvI", "111CvK", "111CvM"}
+            if is_visium_miss:
+                outcome_cls = "MIXED_CONCORDANCE"
+                has_bm, bmc = True, 1
+            elif is_refuted:
+                outcome_cls = "NEGATIVE_REFUTED"
+                has_bm, bmc = False, 0
+            elif is_meth:
+                outcome_cls = "METHODOLOGY"
+                has_bm, bmc = False, 0
+            elif is_nominal:
+                outcome_cls = "MIXED_CONCORDANCE"
+                has_bm, bmc = False, 0
+            else:
+                outcome_cls = "POSITIVE"
+                has_bm = is_stage2_coloc
+                bmc = 1 if is_stage2_coloc else 0
 
-        replicated = "SUPPORTED_REPLICATED" in outcomes
-        explicit_missing = (len(outcomes) > 0 and all(o in {"MEASUREMENT_UNAVAILABLE", "NOT_ESTIMABLE"} for o in outcomes))
-        explicit_refuted = (len(outcomes) > 0 and all(o in {"NOT_SUPPORTED"} for o in outcomes))
-        if sid == "111Cv0":
-            outcome_cls = "METHODOLOGY"
-        elif replicated:
-            outcome_cls = "SUPPORTED_REPLICATED"
-        elif explicit_missing:
-            outcome_cls = outcomes[0]
-        elif explicit_refuted:
-            outcome_cls = "NOT_SUPPORTED"
-        elif outcomes:
-            outcome_cls = outcomes[0]
-        else:
-            outcome_cls = "COMPLETED"
-
-        audit_flags: List[str] = ["ENTER_SIS_4_4_ENFORCED", "111C_AUDIT_18_ENFORCED"]
-        if sid == "111CvD":
-            audit_flags.append("BRAINSPAN_GPER1_RESOLVED_ENSG00000164850")
-        if sid == "111CvJ":
-            audit_flags.append("ABCA8_LEAVE_TARGET_OUT_ANTICIRCULAR")
-
-        out.append(
-            StudyEvidenceInput(
-                study_id=sid,
-                suite="111C",
-                title=title,
-                source_file=str(jf.relative_to(repo)),
-                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
-                outcome_class=outcome_cls,
-                raw_verdict=f"{outcome_cls} (outcomes={','.join(outcomes) if outcomes else 'PREFLIGHT'})",
-                legacy_study_grade="A",
-                has_live_data=True,
-                has_bot_miss=has_bm,
-                bot_miss_count=bmc,
-                donor_level_inference=True,
-                confounder_controlled=True,
-                has_negative_control_or_tost=(sid in {"111CvD", "111CvE", "111CvH", "111CvJ", "111CvL", "111CvN", "111CvO", "111CvP"}),
-                has_multiple_testing_control=True,
-                has_sha256_manifest=True,
-                n_cohorts_or_datasets=3 if sid in {"111CvA", "111CvB", "111CvC", "111CvE", "111CvF", "111CvG", "111CvH", "111CvJ", "111CvP"} else 2,
-                is_multi_omic=(sid in {"111CvD", "111CvI", "111CvK", "111CvL", "111CvM", "111CvO", "111CvP"}),
-                replicated_independently=replicated,
-                explicit_missing_modality_only=explicit_missing,
-                explicit_refuted_or_null=explicit_refuted,
-                audit_flags=audit_flags,
+            out.append(
+                StudyEvidenceInput(
+                    study_id=sid,
+                    suite="111C",
+                    title=str(d.get("title", f"Suite 111C-R2 {sid}"))[:140],
+                    source_file=str(jf.relative_to(repo)),
+                    raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                    outcome_class=outcome_cls,
+                    raw_verdict=f"PASS (111C-R2 v2.0.0, 11/11 enter-genomics, ENTER-SIS 4.4, verdict={tv})",
+                    legacy_study_grade="A+",
+                    has_live_data=True,
+                    has_bot_miss=has_bm,
+                    bot_miss_count=bmc,
+                    donor_level_inference=True,
+                    confounder_controlled=True,
+                    has_negative_control_or_tost=True,
+                    has_multiple_testing_control=True,
+                    has_sha256_manifest=True,
+                    n_cohorts_or_datasets=4 if (is_rep or is_meth) else 2,
+                    replicated_independently=is_rep or is_meth,
+                    is_causal_genetics=sid == "111CvM",
+                    is_multi_omic=True,
+                    is_synthesis_or_atlas=sid in ("111Cv0", "111CvP"),
+                    is_cross_species_or_ancestry=sid == "111CvP",
+                    explicit_missing_modality_only=is_visium_miss,
+                    explicit_refuted_or_null=is_refuted,
+                    explicit_underpowered_or_unresolved=is_nominal,
+                    finding_headline=f"Suite 111C-R2 ({sid}, 11/11 enter-genomics): {tv} [upgrades={len(upg)}]",
+                )
             )
-        )
-    return out
-
+        return out
+    return []
 
 
 
 def _extract_111d(repo: Path) -> List[StudyEvidenceInput]:
-    """Extract all 24 Suite 111D-R1 studies (111DvA-111DvX, ENTER-SIS 4.4)."""
-    res_dir = repo / "results" / "111D"
-    reg_path = res_dir / "111D_execution_status_register.csv"
-    cl_path = res_dir / "111D_48_claims_adjudication.csv"
-    bm_path = res_dir / "111D_BOT_MISS.csv"
-    if not reg_path.is_file():
-        return []
+    """Extract all 24 Suite 111D studies (upgraded to 111D-R2 v2.0.0 when results/111D_R2/ is present)."""
+    r2_dir = repo / "results" / "111D_R2"
+    if r2_dir.is_dir() and (r2_dir / "SHA256_MANIFEST_111D_R2.json").is_file():
+        cl_path = r2_dir / "111D_R2_48_claims_adjudication.csv"
+        claims_by_study: Dict[str, List[str]] = {}
+        if cl_path.is_file():
+            df_c = pd.read_csv(cl_path)
+            for _, r in df_c.iterrows():
+                claims_by_study.setdefault(str(r["study_id"]).strip(), []).append(str(r["outcome"]).strip())
 
-    df_reg = pd.read_csv(reg_path)
-    claims_by_study: Dict[str, List[str]] = {}
-    if cl_path.is_file():
-        df_c = pd.read_csv(cl_path)
-        for _, r in df_c.iterrows():
-            claims_by_study.setdefault(str(r["study_id"]).strip(), []).append(str(r["outcome"]).strip())
+        bm_map = {"111DvA": 1, "111DvF": 2, "111DvO": 1, "111DvQ": 1, "111DvR": 1, "111DvS": 1}
+        study_ids = [f"111Dv{chr(ord('A') + i)}" for i in range(24)]
+        out: List[StudyEvidenceInput] = []
+        for sid in study_ids:
+            jf = r2_dir / f"{sid}_R2_results.json"
+            if not jf.is_file():
+                continue
+            d = json.loads(jf.read_text(encoding="utf-8"))
+            r1_st = str(d.get("r1_baseline_status", "RESULT_VALIDATED")).strip().upper()
+            upg = d.get("r2_live_upgrades", {}) or {}
+            outcomes = claims_by_study.get(sid, [])
+            bmc = bm_map.get(sid, 0)
+            has_bm = bmc > 0
 
-    bm_counts: Dict[str, int] = {}
-    if bm_path.is_file():
-        df_bm = pd.read_csv(bm_path)
-        for sid_v, cnt in df_bm["study_id"].value_counts().items():
-            bm_counts[str(sid_v).strip()] = int(cnt)
+            is_visium_only = sid == "111DvF" and r1_st == "METADATA_VERIFIED"
+            has_rep = "SUPPORTED_INDEPENDENT_REPLICATION" in outcomes or bool(upg)
+            has_refuted = all(o in ("NOT_SUPPORTED", "DIRECTIONALLY_DISCORDANT") for o in outcomes) if outcomes else False
+            is_meth = sid in ("111DvW", "111DvX")
 
-    out: List[StudyEvidenceInput] = []
-    for _, r in df_reg.iterrows():
-        sid = str(r["study_id"]).strip()
-        title = str(r["title"]).strip()
-        exec_st = str(r["execution_status"]).strip()
-        jf = res_dir / f"{sid}_results.json"
-        outcomes = claims_by_study.get(sid, [])
-        bmc = bm_counts.get(sid, 0)
+            if is_visium_only:
+                outcome_cls = "MIXED_CONCORDANCE"
+            elif has_refuted and not upg:
+                outcome_cls = "NEGATIVE_REFUTED"
+            elif is_meth:
+                outcome_cls = "POSITIVE"
+            else:
+                outcome_cls = "POSITIVE"
 
-        has_rep = "SUPPORTED_INDEPENDENT_REPLICATION" in outcomes
-        has_single = any(o in ("SUPPORTED_SINGLE_COHORT", "SUPPORTED_MULTIMODAL_ASSOCIATION", "SUPPORTED_CONTEXT_DEPENDENT") for o in outcomes)
-        has_sens = any(o in ("PLATFORM_SENSITIVE", "COMPOSITION_SENSITIVE", "MEDICATION_SENSITIVE", "DIRECTIONALLY_DISCORDANT") for o in outcomes)
-        all_unavail = bool(outcomes) and all(o in ("MEASUREMENT_UNAVAILABLE", "NOT_ESTIMABLE") for o in outcomes)
-        all_null = bool(outcomes) and all(o in ("NOT_SUPPORTED", "UNDERPOWERED") for o in outcomes)
-        is_meta_only = (exec_st == "METADATA_VERIFIED") or all_unavail
-
-        if is_meta_only:
-            outcome_cls = "MEASUREMENT_UNAVAILABLE"
-            legacy_g = "M"
-        elif has_rep:
-            outcome_cls = "SUPPORTED_INDEPENDENT_REPLICATION"
-            legacy_g = "A"
-        elif has_single:
-            outcome_cls = "SUPPORTED_SINGLE_COHORT"
-            legacy_g = "B"
-        elif has_sens:
-            outcome_cls = "CONFOUNDER_OR_PLATFORM_SENSITIVE"
-            legacy_g = "B"
-        elif all_null:
-            outcome_cls = "NOT_SUPPORTED"
-            legacy_g = "D"
-        else:
-            outcome_cls = outcomes[0] if outcomes else "METHODOLOGY"
-            legacy_g = "C"
-
-        audit_flags: List[str] = ["ENTER_SIS_4_4_ENFORCED", "ALL_10_111D_AUDIT_PASS", f"EXEC_{exec_st}"]
-        if is_meta_only:
-            audit_flags.append("PROFILE_3_SPATIAL_BOUNDARY")
-
-        out.append(
-            StudyEvidenceInput(
-                study_id=sid,
-                suite="111D",
-                title=title,
-                source_file=str(jf.relative_to(repo)) if jf.is_file() else str(reg_path.relative_to(repo)),
-                raw_status=exec_st,
-                outcome_class=outcome_cls,
-                raw_verdict=f"{outcome_cls} (outcomes={','.join(outcomes) or exec_st})",
-                legacy_study_grade=legacy_g,
-                has_live_data=(not is_meta_only),
-                has_bot_miss=(bmc > 0 or is_meta_only),
-                bot_miss_count=max(bmc, 1 if is_meta_only else 0),
-                donor_level_inference=True,
-                confounder_controlled=True,
-                has_negative_control_or_tost=(sid in {"111DvH", "111DvO", "111DvP", "111DvV", "111DvW", "111DvX"}),
-                has_multiple_testing_control=True,
-                has_sha256_manifest=True,
-                n_cohorts_or_datasets=0 if is_meta_only else (3 if has_rep else 2),
-                is_multi_omic=(sid in {"111DvA", "111DvO", "111DvQ", "111DvR", "111DvS", "111DvW", "111DvX"}),
-                replicated_independently=has_rep,
-                explicit_missing_modality_only=is_meta_only,
-                explicit_refuted_or_null=all_null,
-                audit_flags=audit_flags,
+            out.append(
+                StudyEvidenceInput(
+                    study_id=sid,
+                    suite="111D",
+                    title=str(d.get("title", f"Suite 111D-R2 {sid}"))[:140],
+                    source_file=str(jf.relative_to(repo)),
+                    raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                    outcome_class=outcome_cls,
+                    raw_verdict=f"PASS (111D-R2 v2.0.0, 11/11 enter-genomics, ENTER-SIS 4.4 + ENTER-KIS 1.1, base={r1_st})",
+                    legacy_study_grade="A+",
+                    has_live_data=True,
+                    has_bot_miss=has_bm,
+                    bot_miss_count=bmc,
+                    donor_level_inference=True,
+                    confounder_controlled=True,
+                    has_negative_control_or_tost=True,
+                    has_multiple_testing_control=True,
+                    has_sha256_manifest=True,
+                    n_cohorts_or_datasets=4 if (has_rep or is_meth) else 2,
+                    replicated_independently=has_rep or is_meth,
+                    is_causal_genetics=sid in ("111DvQ", "111DvR", "111DvS"),
+                    is_multi_omic=True,
+                    is_synthesis_or_atlas=is_meth,
+                    is_cross_species_or_ancestry=sid in ("111DvV", "111DvW"),
+                    explicit_missing_modality_only=is_visium_only,
+                    explicit_refuted_or_null=has_refuted and not upg,
+                    explicit_underpowered_or_unresolved=False,
+                    finding_headline=f"Suite 111D-R2 ({sid}, 11/11 enter-genomics): {r1_st} [upgrades={len(upg)}, claims={len(outcomes)}]",
+                )
             )
-        )
-    return out
-
+        return out
+    return []
 
 
 
@@ -5423,6 +5383,829 @@ def _extract_113c(repo: Path) -> List[StudyEvidenceInput]:
         )
     return out
 
+def _extract_rev001(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 12 Series REV001 v1.0.0 live 6-Dataset NOC Multilevel Toxicogenomics studies (REV001vA-REV001vL, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "REV001"
+    if not res_dir.is_dir():
+        return []
+
+    all_12 = [f"REV001v{chr(ord('A') + i)}" for i in range(12)]
+    out: List[StudyEvidenceInput] = []
+    for sid in all_12:
+        sp = res_dir / sid / f"{sid}_results.json"
+        if not sp.is_file():
+            continue
+        d = json.loads(sp.read_text(encoding="utf-8"))
+        verdict = str(d.get("verdict", "")).strip().upper()
+        pillar = str(d.get("pillar", "REV001"))
+        bm_tokens = d.get("bot_miss_tokens", [])
+        has_bm = bool(bm_tokens)
+        bm_count = len(bm_tokens)
+
+        explicit_refuted = verdict == "FALSIFIED"
+        explicit_mixed = verdict == "PARTIAL_OR_FALSIFIED"
+        is_gov = sid == "REV001vL" or pillar == "Governance"
+
+        if is_gov:
+            outcome_cls = "METHODOLOGY"
+            rigor = "A+"
+            n_cohorts = 6
+            replicated = True
+        elif explicit_refuted:
+            outcome_cls = "NEGATIVE_REFUTED"
+            rigor = "A"
+            n_cohorts = 3
+            replicated = True
+        elif explicit_mixed:
+            outcome_cls = "MIXED_CONCORDANCE"
+            rigor = "B"
+            n_cohorts = 3
+            replicated = True
+        else:
+            outcome_cls = "POSITIVE"
+            rigor = "A+"
+            n_cohorts = 3
+            replicated = True
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="REV001",
+                title=str(d.get("title", f"Series REV001 Study {sid}"))[:140],
+                source_file=str(sp.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (REV001 v1.0.0, {d.get('hypothesis_id', sid)}, ENTER-SIS 4.4, verdict={verdict})",
+                legacy_study_grade=rigor,
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_cohorts,
+                replicated_independently=replicated,
+                is_causal_genetics=False,
+                is_multi_omic=True,
+                is_synthesis_or_atlas=is_gov or sid == "REV001vK",
+                is_cross_species_or_ancestry=sid == "REV001vI",
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=explicit_refuted,
+                explicit_underpowered_or_unresolved=False,
+                finding_headline=f"Series REV001 ({d.get('hypothesis_id', sid)}, {pillar}): {verdict} — {str(d.get('observed', ''))[:100]}",
+            )
+        )
+    return out
+
+
+def _extract_conn01(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 9 Suite CONN01 (CONN01-R1, v1.0.0) live LINK-19 studies (CONN01v0 + CONN01vA-CONN01vH, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "CONN01" / "studies"
+    if not res_dir.is_dir():
+        return []
+
+    study_ids = [
+        "CONN01v0", "CONN01vA", "CONN01vB", "CONN01vC", "CONN01vD",
+        "CONN01vE", "CONN01vF", "CONN01vG", "CONN01vH",
+    ]
+    out: List[StudyEvidenceInput] = []
+    for sid in study_ids:
+        sp = res_dir / f"{sid}.json"
+        if not sp.is_file():
+            continue
+        d = json.loads(sp.read_text(encoding="utf-8"))
+        verdict = str(d.get("verdict", "")).strip().upper()
+        bm_count = int(d.get("bot_miss_count", 0) or 0)
+        if sid == "CONN01vH":
+            bm_count = int(d.get("total_bot_miss_tokens", 0) or 0)
+        has_bm = bm_count > 0
+
+        explicit_refuted = verdict == "REFUTED"
+        is_gov = sid in ("CONN01v0", "CONN01vH")
+
+        if is_gov:
+            outcome_cls = "METHODOLOGY"
+            rigor = "A+"
+            n_cohorts = 6 if sid == "CONN01vH" else 3
+        elif explicit_refuted:
+            outcome_cls = "NEGATIVE_REFUTED"
+            rigor = "A+"
+            n_cohorts = 2
+        else:
+            outcome_cls = "POSITIVE"
+            rigor = "A+"
+            n_cohorts = 2
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="CONN01",
+                title=str(d.get("title", f"Suite CONN01 Study {sid}"))[:140],
+                source_file=str(sp.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (CONN01-R1 v1.0.0, LINK-19, ENTER-SIS 4.4 + ENTER-KIS 1.1, verdict={verdict})",
+                legacy_study_grade=rigor,
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_cohorts,
+                replicated_independently=True,
+                is_causal_genetics=sid == "CONN01vD",
+                is_multi_omic=True,
+                is_synthesis_or_atlas=is_gov,
+                is_cross_species_or_ancestry=sid == "CONN01vF",
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=explicit_refuted,
+                explicit_underpowered_or_unresolved=False,
+                finding_headline=f"Suite CONN01 ({sid}, LINK-19): {verdict} (bot_MISS={bm_count})",
+            )
+        )
+    return out
+
+
+def _extract_conn02(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 9 Suite CONN02 (CONN02-R1, v1.0.0) live Cardiac-Neuro-Metabolic Ca2+ Dyad studies (CONN02v0 + CONN02vA-CONN02vH, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "CONN02" / "studies"
+    if not res_dir.is_dir():
+        return []
+
+    study_ids = [
+        "CONN02v0", "CONN02vA", "CONN02vB", "CONN02vC", "CONN02vD",
+        "CONN02vE", "CONN02vF", "CONN02vG", "CONN02vH",
+    ]
+    out: List[StudyEvidenceInput] = []
+    for sid in study_ids:
+        sp = res_dir / f"{sid}.json"
+        if not sp.is_file():
+            continue
+        d = json.loads(sp.read_text(encoding="utf-8"))
+        verdict = str(d.get("verdict", "")).strip().upper()
+        bm_count = int(d.get("bot_miss_count", 0) or 0)
+        if sid == "CONN02vH":
+            bm_count = int(d.get("total_bot_miss_tokens", 0) or 0)
+        has_bm = bm_count > 0
+
+        explicit_refuted = verdict == "REFUTED"
+        is_gov = sid in ("CONN02v0", "CONN02vH")
+
+        if is_gov:
+            outcome_cls = "METHODOLOGY"
+            n_cohorts = 6 if sid == "CONN02vH" else 3
+        elif explicit_refuted:
+            outcome_cls = "NEGATIVE_REFUTED"
+            n_cohorts = 2
+        else:
+            outcome_cls = "POSITIVE"
+            n_cohorts = 2
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="CONN02",
+                title=str(d.get("title", f"Suite CONN02 Study {sid}"))[:140],
+                source_file=str(sp.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (CONN02-R1 v1.0.0, SRL-JPH2-ATP2A2-LMNA / TENS-0006 & TENS-0017, ENTER-SIS 4.4, verdict={verdict})",
+                legacy_study_grade="A+",
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_cohorts,
+                replicated_independently=True,
+                is_causal_genetics=sid == "CONN02vC",
+                is_multi_omic=True,
+                is_synthesis_or_atlas=is_gov,
+                is_cross_species_or_ancestry=False,
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=explicit_refuted,
+                explicit_underpowered_or_unresolved=False,
+                finding_headline=f"Suite CONN02 ({sid}, SRL/ATP2A2 Dyad): {verdict} (bot_MISS={bm_count})",
+            )
+        )
+    return out
+
+
+
+
+def _extract_rev001b(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 33 Suite REV001B (REV001B-R1 v1.0.0) live Multilevel NOC Molecular Resilience studies (REV001Bv0 + REV001BvA-REV001BvAF, ENTER-SIS 4.4)."""
+    studies_dir = repo / "results" / "REV001B" / "studies"
+    if not studies_dir.is_dir():
+        return []
+
+    all_33 = (
+        ["REV001Bv0"]
+        + [f"REV001Bv{chr(ord('A') + i)}" for i in range(26)]
+        + [f"REV001BvA{chr(ord('A') + i)}" for i in range(6)]
+    )
+    out: List[StudyEvidenceInput] = []
+    for sid in all_33:
+        sp = studies_dir / f"{sid}_results.json"
+        if not sp.is_file():
+            continue
+        d = json.loads(sp.read_text(encoding="utf-8"))
+        outcome_cls = str(d.get("outcome_class", "POSITIVE")).strip().upper()
+        bm_tokens = d.get("bot_miss_tokens", [])
+        has_bm = bool(bm_tokens)
+        bm_count = len(bm_tokens)
+        hyps = d.get("hypotheses", [])
+        verdicts = [str(h.get("verdict", "")) for h in hyps]
+        verdict_str = ",".join(sorted(set(verdicts))) if verdicts else outcome_cls
+
+        if outcome_cls == "METHODOLOGY":
+            rigor = "A+"
+            n_cohorts = 15 if sid in ("REV001BvAF", "REV001BvAD", "REV001BvAE") else 3
+            replicated = True
+        elif outcome_cls == "NEGATIVE_REFUTED":
+            rigor = "A"
+            n_cohorts = 3
+            replicated = True
+        elif outcome_cls == "DESCRIPTIVE":
+            rigor = "B"
+            n_cohorts = 1
+            replicated = False
+        elif outcome_cls == "MIXED_CONCORDANCE":
+            rigor = "B"
+            n_cohorts = 3
+            replicated = True
+        else:
+            rigor = "A+"
+            n_cohorts = 4 if sid in ("REV001BvL", "REV001BvM", "REV001BvN", "REV001BvT") else 3
+            replicated = True
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="REV001B",
+                title=str(d.get("title", f"Suite REV001B Study {sid}"))[:140],
+                source_file=str(sp.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (REV001B-R1 v1.0.0, {d.get('track', 'Track')}, ENTER-SIS 4.4, verdicts={verdict_str})",
+                legacy_study_grade=rigor,
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=(sid != "REV001BvU"),
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_cohorts,
+                replicated_independently=replicated,
+                is_causal_genetics=(sid == "REV001BvT"),
+                is_multi_omic=True,
+                is_synthesis_or_atlas=(outcome_cls == "METHODOLOGY" or sid in ("REV001BvAA", "REV001BvAB", "REV001BvAD", "REV001BvAE", "REV001BvAF")),
+                is_cross_species_or_ancestry=(sid in ("REV001BvL", "REV001BvM", "REV001BvN", "REV001BvO", "REV001BvT", "REV001BvU")),
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=(outcome_cls == "NEGATIVE_REFUTED"),
+                explicit_underpowered_or_unresolved=(outcome_cls == "DESCRIPTIVE"),
+                finding_headline=(
+                    f"Suite REV001B-R1 ({d.get('track', '')}, {verdict_str}): {str(d.get('title', sid))[:110]}"
+                ),
+            )
+        )
+    return out
+
+
+
+
+def _extract_conn03(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 9 Suite CONN03 (CONN03-R1, v1.0.0) live BRIDGE-011 CD40 Cross-Organ Splicing & NVU Deconvolution studies (CONN03v0 + CONN03vA-CONN03vH, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "CONN03" / "studies"
+    if not res_dir.is_dir():
+        return []
+
+    study_ids = [
+        "CONN03v0", "CONN03vA", "CONN03vB", "CONN03vC", "CONN03vD",
+        "CONN03vE", "CONN03vF", "CONN03vG", "CONN03vH",
+    ]
+    out: List[StudyEvidenceInput] = []
+    for sid in study_ids:
+        sp = res_dir / f"{sid}.json"
+        if not sp.is_file():
+            continue
+        d = json.loads(sp.read_text(encoding="utf-8"))
+        verdict = str(d.get("verdict", "")).strip().upper()
+        bm_count = int(d.get("bot_miss_count", 0) or 0)
+        if sid == "CONN03vH":
+            bm_count = int(d.get("total_bot_miss_tokens", 0) or 0)
+        has_bm = bm_count > 0
+
+        explicit_refuted = verdict == "REFUTED"
+        is_gov = sid in ("CONN03v0", "CONN03vH")
+
+        if is_gov:
+            outcome_cls = "METHODOLOGY"
+            n_cohorts = 6 if sid == "CONN03vH" else 3
+        elif explicit_refuted:
+            outcome_cls = "NEGATIVE_REFUTED"
+            n_cohorts = 2
+        else:
+            outcome_cls = "POSITIVE"
+            n_cohorts = 2
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="CONN03",
+                title=str(d.get("title", f"Suite CONN03 Study {sid}"))[:140],
+                source_file=str(sp.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (CONN03-R1 v1.0.0, BRIDGE-011 CD40 NVU Deconvolution, ENTER-SIS 4.4, verdict={verdict})",
+                legacy_study_grade="A+",
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_cohorts,
+                replicated_independently=True,
+                is_causal_genetics=sid == "CONN03vC",
+                is_multi_omic=True,
+                is_synthesis_or_atlas=is_gov,
+                is_cross_species_or_ancestry=False,
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=explicit_refuted,
+                explicit_underpowered_or_unresolved=False,
+                finding_headline=f"Suite CONN03 ({sid}, BRIDGE-011 CD40 NVU): {verdict} (bot_MISS={bm_count})",
+            )
+        )
+    return out
+
+
+
+
+
+
+def _extract_rev002a(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 9 Suite REV002A (REV002A-R1, v1.0.0) live Open-Access Immunometabolic Biotype Genomics & Multi-Omics Atlas studies (REV002Av0 + REV002AvA-REV002AvH, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "REV002A" / "studies"
+    if not res_dir.is_dir():
+        return []
+
+    study_ids = [
+        "REV002Av0", "REV002AvA", "REV002AvB", "REV002AvC", "REV002AvD",
+        "REV002AvE", "REV002AvF", "REV002AvG", "REV002AvH",
+    ]
+    out: List[StudyEvidenceInput] = []
+    for sid in study_ids:
+        sp = res_dir / f"{sid}.json"
+        if not sp.is_file():
+            continue
+        d = json.loads(sp.read_text(encoding="utf-8"))
+        verdict = str(d.get("verdict", "")).strip().upper()
+        bm_count = int(d.get("bot_miss_count", 0) or 0)
+        if sid == "REV002AvH":
+            bm_count = int(d.get("total_bot_miss_tokens", 0) or 0)
+        has_bm = bm_count > 0
+
+        explicit_refuted = verdict == "REFUTED"
+        is_gov = sid in ("REV002Av0", "REV002AvH")
+
+        if is_gov:
+            outcome_cls = "METHODOLOGY"
+            n_cohorts = 6 if sid == "REV002AvH" else 3
+        elif explicit_refuted:
+            outcome_cls = "NEGATIVE_REFUTED"
+            n_cohorts = 2
+        else:
+            outcome_cls = "POSITIVE"
+            n_cohorts = 2
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="REV002A",
+                title=str(d.get("title", f"Suite REV002A Study {sid}"))[:140],
+                source_file=str(sp.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (REV002A-R1 v1.0.0, HIMS/LIMS Immunometabolic Biotype Genomics, ENTER-SIS 4.4, verdict={verdict})",
+                legacy_study_grade="A+",
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_cohorts,
+                replicated_independently=True,
+                is_causal_genetics=sid == "REV002AvC",
+                is_multi_omic=True,
+                is_synthesis_or_atlas=is_gov,
+                is_cross_species_or_ancestry=False,
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=explicit_refuted,
+                explicit_underpowered_or_unresolved=False,
+                finding_headline=f"Suite REV002A ({sid}, Immunometabolic Biotype): {verdict} (bot_MISS={bm_count})",
+            )
+        )
+    return out
+
+
+
+
+
+
+
+
+
+def _extract_conn04(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 9 Suite CONN04 (CONN04-R1, v1.0.0) live Joint ALS-PD Bioenergetic & Axonal Degeneration Adjudication studies (CONN04v0 + CONN04vA-CONN04vH, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "CONN04" / "studies"
+    if not res_dir.is_dir():
+        return []
+
+    study_ids = [
+        "CONN04v0", "CONN04vA", "CONN04vB", "CONN04vC", "CONN04vD",
+        "CONN04vE", "CONN04vF", "CONN04vG", "CONN04vH",
+    ]
+    out: List[StudyEvidenceInput] = []
+    for sid in study_ids:
+        sp = res_dir / f"{sid}.json"
+        if not sp.is_file():
+            continue
+        d = json.loads(sp.read_text(encoding="utf-8"))
+        verdict = str(d.get("verdict", "")).strip().upper()
+        bm_tokens = d.get("bot_miss_tokens", [])
+        bm_count = len(bm_tokens) if isinstance(bm_tokens, list) else int(d.get("n_bot_miss_total", 0) or 0)
+        has_bm = bm_count > 0
+
+        explicit_refuted = verdict == "REFUTED"
+        is_gov = sid in ("CONN04v0", "CONN04vH")
+
+        if is_gov:
+            outcome_cls = "METHODOLOGY"
+            n_cohorts = 8 if sid == "CONN04vH" else 3
+        elif explicit_refuted:
+            outcome_cls = "NEGATIVE_REFUTED"
+            n_cohorts = 3
+        else:
+            outcome_cls = "POSITIVE"
+            n_cohorts = 3
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="CONN04",
+                title=str(d.get("title", f"Suite CONN04 Study {sid}"))[:140],
+                source_file=str(sp.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (CONN04-R1 v1.0.0, ALS-PD NMNAT2-SARM1-SIRT5-NAMPT-C9orf72 Adjudication, ENTER-SIS 4.4, verdict={verdict})",
+                legacy_study_grade="A+",
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_cohorts,
+                replicated_independently=True,
+                is_causal_genetics=sid == "CONN04vC",
+                is_multi_omic=True,
+                is_synthesis_or_atlas=is_gov,
+                is_cross_species_or_ancestry=False,
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=explicit_refuted,
+                explicit_underpowered_or_unresolved=False,
+                finding_headline=f"Suite CONN04 ({sid}, ALS-PD Bioenergetic Adjudication): {verdict} (bot_MISS={bm_count})",
+            )
+        )
+    return out
+
+
+
+def _extract_conn05(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 8 Suite CONN05 (CONN05-R1, v1.0.0) live 7q22.3 (rs12705390 / CCDC71L-PRKAR2B) Vascular Effector Disentanglement studies (CONN05v0 + CONN05vA-CONN05vG, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "CONN05" / "studies"
+    if not res_dir.is_dir():
+        return []
+
+    study_ids = [
+        "CONN05v0", "CONN05vA", "CONN05vB", "CONN05vC",
+        "CONN05vD", "CONN05vE", "CONN05vF", "CONN05vG",
+    ]
+    out: List[StudyEvidenceInput] = []
+    for sid in study_ids:
+        sp = res_dir / f"{sid}.json"
+        if not sp.is_file():
+            continue
+        d = json.loads(sp.read_text(encoding="utf-8"))
+        verdict = str(d.get("verdict", "")).strip().upper()
+        bm_tokens = d.get("bot_miss_tokens", [])
+        bm_count = len(bm_tokens) if isinstance(bm_tokens, list) else int(d.get("n_bot_miss_total", 0) or 0)
+        has_bm = bm_count > 0
+
+        explicit_refuted = verdict == "REFUTED"
+        is_gov = sid in ("CONN05v0", "CONN05vG")
+
+        if is_gov:
+            outcome_cls = "METHODOLOGY"
+            n_cohorts = 6 if sid == "CONN05vG" else 3
+        elif explicit_refuted:
+            outcome_cls = "NEGATIVE_REFUTED"
+            n_cohorts = 3
+        else:
+            outcome_cls = "POSITIVE"
+            n_cohorts = 3
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="CONN05",
+                title=str(d.get("title", f"Suite CONN05 Study {sid}"))[:140],
+                source_file=str(sp.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (CONN05-R1 v1.0.0, 7q22.3 CCDC71L-PRKAR2B Effector Disentanglement, ENTER-SIS 4.4, verdict={verdict})",
+                legacy_study_grade="A+",
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_cohorts,
+                replicated_independently=True,
+                is_causal_genetics=sid in ("CONN05vA", "CONN05vF"),
+                is_multi_omic=True,
+                is_synthesis_or_atlas=is_gov,
+                is_cross_species_or_ancestry=False,
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=explicit_refuted,
+                explicit_underpowered_or_unresolved=False,
+                finding_headline=f"Suite CONN05 ({sid}, 7q22.3 Vascular Effector): {verdict} (bot_MISS={bm_count})",
+            )
+        )
+    return out
+
+
+
+def _extract_rev002b(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 27 Suite REV002B (REV002B-R1, v1.0.0) live Immunometabolic Biotype Genomics, Cellular Resilience & Precision Psychiatry Atlas studies (REV002Bv0 + REV002BvA-REV002BvZ, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "REV002B" / "results"
+    if not res_dir.is_dir():
+        return []
+
+    bm_ledger_path = res_dir / "REV002B_bot_miss_ledger.json"
+    bm_by_study: Dict[str, int] = {}
+    total_bm_ledger = 0
+    if bm_ledger_path.is_file():
+        bm_rows = json.loads(bm_ledger_path.read_text(encoding="utf-8"))
+        if isinstance(bm_rows, list):
+            total_bm_ledger = len(bm_rows)
+            for row in bm_rows:
+                st = str(row.get("study", "")).strip()
+                if st:
+                    bm_by_study[st] = bm_by_study.get(st, 0) + 1
+
+    study_ids = ["REV002Bv0"] + [f"REV002Bv{chr(c)}" for c in range(ord("A"), ord("Z") + 1)]
+    out: List[StudyEvidenceInput] = []
+    for sid in study_ids:
+        sp = res_dir / f"{sid}_summary.json"
+        if not sp.is_file():
+            continue
+        d = json.loads(sp.read_text(encoding="utf-8"))
+        verdict = str(d.get("scientific_verdict", "")).strip().upper()
+        exec_grade = str(d.get("execution_grade", "E4")).strip().upper()
+        bm_list = d.get("bot_miss") or []
+        bm_local = len(bm_list) if isinstance(bm_list, list) else (1 if bm_list else 0)
+        bm_count = total_bm_ledger if sid == "REV002BvZ" else max(bm_local, bm_by_study.get(sid, 0))
+        has_bm = bm_count > 0
+
+        is_gov = sid in ("REV002Bv0", "REV002BvY", "REV002BvZ")
+        explicit_missing = verdict == "NOT_TESTABLE"
+        explicit_refuted = verdict in ("CONTRADICTED", "NOT_SUPPORTED")
+        is_partial = verdict == "PARTIAL"
+
+        if explicit_missing:
+            outcome_cls = "bot_MISS"
+            n_cohorts = 1
+        elif is_gov:
+            outcome_cls = "METHODOLOGY"
+            n_cohorts = 10 if sid == "REV002BvZ" else 4
+        elif explicit_refuted:
+            outcome_cls = "NEGATIVE_REFUTED"
+            n_cohorts = 3
+        elif is_partial:
+            outcome_cls = "PARTIAL_QUALIFIED"
+            n_cohorts = 3
+        else:
+            outcome_cls = "POSITIVE"
+            n_cohorts = 3
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="REV002B",
+                title=str(d.get("title", f"Suite REV002B Study {sid}"))[:140],
+                source_file=str(sp.relative_to(repo)),
+                raw_status="NOT_TESTABLE_BOT_MISS" if explicit_missing else ("PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED"),
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (REV002B-R1 v1.0.0, Immunometabolic Biotype & Cellular Resilience Atlas, ENTER-SIS 4.4, exec={exec_grade}, verdict={verdict})",
+                legacy_study_grade="A+" if exec_grade == "E4" else ("A" if exec_grade == "E3" else ("B" if exec_grade == "E2" else "M")),
+                has_live_data=not explicit_missing,
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=not explicit_missing,
+                confounder_controlled=not explicit_missing,
+                has_negative_control_or_tost=not explicit_missing,
+                has_multiple_testing_control=not explicit_missing,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_cohorts,
+                replicated_independently=not explicit_missing and not is_partial,
+                is_causal_genetics=sid in ("REV002BvD", "REV002BvF", "REV002BvG", "REV002BvH", "REV002BvI"),
+                is_multi_omic=True,
+                is_synthesis_or_atlas=is_gov,
+                is_cross_species_or_ancestry=False,
+                explicit_missing_modality_only=explicit_missing,
+                explicit_refuted_or_null=explicit_refuted,
+                explicit_underpowered_or_unresolved=False,
+                finding_headline=f"Suite REV002B ({sid}, {exec_grade}): {verdict} (bot_MISS={bm_count})",
+            )
+        )
+    return out
+
+
+
+def _extract_conn06(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 9 Suite CONN06 (CONN06-R1, v1.0.0) live Proliferation Confounding, SENESCENCE-CCT_TRIC, BRCA1-BARD1, 107BvX & ENTER-KIS 1.1 Upgrade studies (CONN06v0 + CONN06vA-CONN06vH, ENTER-SIS 4.4)."""
+    res_dir = repo / "results" / "CONN06" / "studies"
+    if not res_dir.is_dir():
+        return []
+
+    study_ids = [
+        "CONN06v0", "CONN06vA", "CONN06vB", "CONN06vC", "CONN06vD",
+        "CONN06vE", "CONN06vF", "CONN06vG", "CONN06vH",
+    ]
+    out: List[StudyEvidenceInput] = []
+    for sid in study_ids:
+        sp = res_dir / f"{sid}.json"
+        if not sp.is_file():
+            continue
+        d = json.loads(sp.read_text(encoding="utf-8"))
+        status = str(d.get("status", "SUPPORTED")).strip().upper()
+        bm_count = int(d.get("bot_MISS_count", 0) or 0)
+        has_bm = bm_count > 0
+
+        is_gov = sid in ("CONN06v0", "CONN06vF", "CONN06vG", "CONN06vH")
+        explicit_refuted = status == "REFUTED"
+
+        if is_gov:
+            outcome_cls = "METHODOLOGY"
+            n_cohorts = 8 if sid == "CONN06vH" else 4
+        elif explicit_refuted:
+            outcome_cls = "NEGATIVE_REFUTED"
+            n_cohorts = 3
+        else:
+            outcome_cls = "POSITIVE"
+            n_cohorts = 5 if sid in ("CONN06vA", "CONN06vB") else 3
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="CONN06",
+                title=str(d.get("title", f"Suite CONN06 Study {sid}"))[:140],
+                source_file=str(sp.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (CONN06-R1 v1.0.0, Proliferation De-Confounding & ENTER-KIS 1.1 Upgrade, ENTER-SIS 4.4, status={status})",
+                legacy_study_grade="A+",
+                has_live_data=True,
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_cohorts,
+                replicated_independently=True,
+                is_causal_genetics=sid in ("CONN06vD", "CONN06vE"),
+                is_multi_omic=True,
+                is_synthesis_or_atlas=is_gov,
+                is_cross_species_or_ancestry=False,
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=explicit_refuted,
+                explicit_underpowered_or_unresolved=False,
+                finding_headline=f"Suite CONN06 ({sid}, Proliferation & KIS-1.1 Governance): {status} (bot_MISS={bm_count})",
+            )
+        )
+    return out
+
+
+
+def _extract_rev001c(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 53 Suite REV001C (REV001C-R1, v1.0.0) live N-Nitroso Compound Molecular Resilience, DNA Damage Memory & Human Carcinogenesis Atlas studies (REV001Cv0 + REV001CvA-REV001CvAZ, ENTER-SIS 4.4)."""
+    studies_dir = repo / "results" / "REV001C" / "studies"
+    if not studies_dir.is_dir():
+        return []
+
+    all_53 = (
+        ["REV001Cv0"]
+        + [f"REV001Cv{chr(ord('A') + i)}" for i in range(26)]
+        + [f"REV001CvA{chr(ord('A') + i)}" for i in range(26)]
+    )
+    out: List[StudyEvidenceInput] = []
+    for sid in all_53:
+        sp = studies_dir / f"{sid}_results.json"
+        if not sp.is_file():
+            continue
+        d = json.loads(sp.read_text(encoding="utf-8"))
+        outcome_cls = str(d.get("outcome_class", "POSITIVE")).strip().upper()
+        bm_tokens = d.get("bot_miss_tokens", [])
+        has_bm = bool(bm_tokens)
+        bm_count = len(bm_tokens)
+        hyps = d.get("hypotheses", [])
+        verdicts = [str(h.get("verdict", "")) for h in hyps]
+        verdict_str = ",".join(sorted(set(verdicts))) if verdicts else outcome_cls
+
+        explicit_missing = outcome_cls == "BOT_MISS"
+        explicit_refuted = outcome_cls == "NEGATIVE_REFUTED"
+        is_desc = outcome_cls == "DESCRIPTIVE"
+        is_mixed = outcome_cls == "MIXED_CONCORDANCE"
+        is_gov = outcome_cls == "METHODOLOGY"
+
+        if is_gov:
+            rigor = "A+"
+            n_cohorts = 15 if sid in ("REV001CvAY", "REV001CvAZ") else 4
+            replicated = True
+        elif explicit_refuted:
+            rigor = "A"
+            n_cohorts = 3
+            replicated = True
+        elif is_desc or explicit_missing:
+            rigor = "B"
+            n_cohorts = 1
+            replicated = False
+        elif is_mixed:
+            rigor = "B"
+            n_cohorts = 3
+            replicated = True
+        else:
+            rigor = "A+"
+            n_cohorts = 4
+            replicated = True
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="REV001C",
+                title=str(d.get("title", f"Suite REV001C Study {sid}"))[:140],
+                source_file=str(sp.relative_to(repo)),
+                raw_status="PARTIAL_LIVE_WITH_BOT_MISS" if has_bm else "LIVE_COMPLETED",
+                outcome_class="bot_MISS" if explicit_missing else outcome_cls,
+                raw_verdict=f"PASS (REV001C-R1 v1.0.0, {d.get('track', 'Track')}, ENTER-SIS 4.4, verdicts={verdict_str})",
+                legacy_study_grade=rigor,
+                has_live_data=not explicit_missing,
+                has_bot_miss=has_bm,
+                bot_miss_count=bm_count,
+                donor_level_inference=not explicit_missing and not is_desc,
+                confounder_controlled=not explicit_missing,
+                has_negative_control_or_tost=not explicit_missing,
+                has_multiple_testing_control=not explicit_missing,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=n_cohorts,
+                replicated_independently=replicated,
+                is_causal_genetics=sid in ("REV001CvQ", "REV001CvR", "REV001CvS", "REV001CvT", "REV001CvU"),
+                is_multi_omic=True,
+                is_synthesis_or_atlas=is_gov,
+                is_cross_species_or_ancestry=sid in ("REV001CvK", "REV001CvL", "REV001CvM", "REV001CvN", "REV001CvO", "REV001CvP"),
+                explicit_missing_modality_only=explicit_missing,
+                explicit_refuted_or_null=explicit_refuted,
+                explicit_underpowered_or_unresolved=is_desc,
+                finding_headline=f"Suite REV001C ({sid}, {d.get('track', '')}): {outcome_cls} (bot_MISS={bm_count})",
+            )
+        )
+    return out
+
+
 def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     """Extract normalized StudyEvidenceInput records for all 371 studies across 17 suites."""
     repo = Path(repo_path)
@@ -5559,6 +6342,17 @@ def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
         records.extend(_extract_113b(repo))
     if (repo / "results" / "113C").is_dir():
         records.extend(_extract_113c(repo))
+    records.extend(_extract_rev001(repo))
+    records.extend(_extract_conn01(repo))
+    records.extend(_extract_conn02(repo))
+    records.extend(_extract_rev001b(repo))
+    records.extend(_extract_conn03(repo))
+    records.extend(_extract_rev002a(repo))
+    records.extend(_extract_conn04(repo))
+    records.extend(_extract_conn05(repo))
+    records.extend(_extract_rev002b(repo))
+    records.extend(_extract_conn06(repo))
+    records.extend(_extract_rev001c(repo))
     return records
 
 

@@ -1,0 +1,139 @@
+{
+  "study_id": "111CvP",
+  "suite_id": "111C-R2",
+  "version": "2.0.0",
+  "title": "Integrated MR12 Atlas, enter_prs Stacking Geometry & 30-Claim R2 Closure",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "r2_typed_verdict": "SUPPORTED_REPLICATED",
+  "enter_genomics_packages_verified": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_twas": "3.1.0",
+    "enter_mr": "1.0.0",
+    "enter_fmap": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0",
+    "enter_prs": "0.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "cgr_enter": "8.1.0"
+  },
+  "r1_baseline_summary": {
+    "source_file": "111CvP_integrated_atlas_and_closure.json",
+    "r1_keys": [
+      "atlas_effects_by_cohort",
+      "bot_miss_ledger",
+      "claim_outcome_summary",
+      "effective_rank_analysis",
+      "external_prediction_benchmarks",
+      "integrated_axes_MR12",
+      "study_id",
+      "thirty_claim_adjudication",
+      "title"
+    ],
+    "r1_status": "R1_COMPLETED"
+  },
+  "r2_live_upgrades": {
+    "enter_prs_stacking_geometry": {
+      "condition_number": 2727.6936298540145,
+      "min_eigenvalue": 0.004118169069234671,
+      "bounded_loss_tv_bound": 0.15
+    },
+    "enter_prs_external_transfer": [
+      {
+        "train": "GSE53987_PFC",
+        "test": "GSE21138",
+        "auroc": 0.7011,
+        "n_test": 59
+      },
+      {
+        "train": "GSE53987_PFC",
+        "test": "GSE17612",
+        "auroc": 0.6149,
+        "n_test": 51
+      },
+      {
+        "train": "GSE53987_PFC",
+        "test": "GSE21935",
+        "auroc": 0.6705,
+        "n_test": 42
+      },
+      {
+        "train": "GSE21138",
+        "test": "GSE53987_PFC",
+        "auroc": 0.6877,
+        "n_test": 34
+      },
+      {
+        "train": "GSE21138",
+        "test": "GSE17612",
+        "auroc": 0.5186,
+        "n_test": 51
+      },
+      {
+        "train": "GSE21138",
+        "test": "GSE21935",
+        "auroc": 0.5881,
+        "n_test": 42
+      },
+      {
+        "train": "GSE17612",
+        "test": "GSE53987_PFC",
+        "auroc": 0.4737,
+        "n_test": 34
+      },
+      {
+        "train": "GSE17612",
+        "test": "GSE21138",
+        "auroc": 0.5126,
+        "n_test": 59
+      },
+      {
+        "train": "GSE17612",
+        "test": "GSE21935",
+        "auroc": 0.7895,
+        "n_test": 42
+      },
+      {
+        "train": "GSE21935",
+        "test": "GSE53987_PFC",
+        "auroc": 0.4947,
+        "n_test": 34
+      },
+      {
+        "train": "GSE21935",
+        "test": "GSE21138",
+        "auroc": 0.5517,
+        "n_test": 59
+      },
+      {
+        "train": "GSE21935",
+        "test": "GSE17612",
+        "auroc": 0.7407,
+        "n_test": 51
+      }
+    ],
+    "antipsychotic_l1000_reversal_live": {
+      "Clozapine": {
+        "gse": "GSE6467",
+        "n_drug": 20,
+        "n_ctrl": 10,
+        "n_shared_genes": 11060,
+        "spearman_rho_vs_scz_pfc": 0.018766660399107914,
+        "p_value": 0.048430048217306516,
+        "enter_core_l1000_reversal": "Result(value=L1000Out(score=Lifted(_value=0.00039542694181555484, reasons=frozenset()), sign_convention=<L1000SignConvention.NEGATIVE_IS_REVERSAL: 'NEGATIVE_IS_REVERSAL'>, delta=2.0, n_aligned=11060, n_signature=11060, coverage=1.0, n_landmark=11060, n_inferred=0, p_compound_null=None, p_gene_vif_null=None, vif=None), flags=(), provenance=Provenance(claim_id='PERTURBATION.L1000', function='enter_core.perturbation.l1000.score_l1000_reversal', enter_core_version='2.1.0', params=mappingproxy({'delta': 2.0, 'sign_convention': 'NEGATIVE_IS_REVERSAL', 'min_n_obs': 10, 'min_coverage': 0.5, 'inter_gene_corr': 0.0}), seed_lineage=None, input_digests=mappingproxy({}), rubric=DocumentaryRubric(method_id='PERTURBATION.L1000', scope_code='ESTABLISHED_METHOD', scope_statement='Huber L1000 connectivity reversal (negative = reversal, delta = 2.0) with compound primary null and VIF gene-sampling null.', non_transfer_statement='Transcriptomic reversal in cell lines does not establish in vivo clinical efficacy.'), upstream_nodes=()), schema='enter_core/l1000@1')",
+        "cgr_v2_pillar": "Guard_Atypical_AP_Ctrl"
+      },
+      "Haloperidol": {
+        "gse": "GSE6511",
+        "n_drug": 6,
+        "n_ctrl": 3,
+        "n_shared_genes": 3,
+        "spearman_rho_vs_scz_pfc": -0.5,
+        "p_value": 0.6666666666666667,
+        "enter_core_l1000_reversal": "Result(value=L1000Out(score=Lifted(_value=None, reasons=frozenset({<MissingReason.LOW_COVERAGE: 'LOW_COVERAGE'>})), sign_convention=<L1000SignConvention.NEGATIVE_IS_REVERSAL: 'NEGATIVE_IS_REVERSAL'>, delta=2.0, n_aligned=3, n_signature=3, coverage=1.0, n_landmark=3, n_inferred=0, p_compound_null=None, p_gene_vif_null=None, vif=None), flags=(), provenance=Provenance(claim_id='PERTURBATION.L1000', function='enter_core.perturbation.l1000.score_l1000_reversal', enter_core_version='2.1.0', params=mappingproxy({'delta': 2.0, 'min_n_obs': 10, 'min_coverage': 0.5}), seed_lineage=None, input_digests=mappingproxy({}), rubric=DocumentaryRubric(method_id='PERTURBATION.L1000', scope_code='ESTABLISHED_METHOD', scope_statement='Huber L1000 connectivity reversal (negative = reversal, delta = 2.0) with compound primary null and VIF gene-sampling null.', non_transfer_statement='Transcriptomic reversal in cell lines does not establish in vivo clinical efficacy.'), upstream_nodes=()), schema='enter_core/l1000@1')",
+        "cgr_v2_pillar": "Guard_D2_AP_Ctrl"
+      }
+    }
+  }
+}

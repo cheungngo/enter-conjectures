@@ -1,0 +1,33 @@
+{
+  "study_id": "REV001vF",
+  "suite": "REV001",
+  "series": "REV001",
+  "hypothesis_id": "NOC-H06",
+  "pillar": "Pillar 2",
+  "title": "NOC-H06 (Pillar 2): Relaxing CAMERA estimated inter-gene correlation (rho_hat) to fixed rho=0.01 or self-contained FRY rotation testing reco",
+  "claim": "Relaxing CAMERA estimated inter-gene correlation (rho_hat) to fixed rho=0.01 or self-contained FRY rotation testing recovers >5x more cross-dataset consensus pathways, proving the 0/343 bottleneck is driven by variance-inflation/small-n power rather than total biological discordance.",
+  "observed": "GSEA+CAMERA(est)=4 vs GSEA+CAMERA(rho=0.01)=28 vs GSEA+FRY=77 (median rho_hat: GSE20993=0.0208, GSE14284=0.0203)",
+  "verdict": "SUPPORTED",
+  "governance": "ENTER-SIS 4.4",
+  "enter_core_version": "2.1.0",
+  "bar_increment": 0,
+  "synthetic_biological_observations": false,
+  "originating_benchmark": "Zhao & Lu (Dali University, LDCT-2026-1391_Proof_hi.pdf)",
+  "bot_miss_tokens": [],
+  "pillar_metrics": {
+    "n_shared_caco_genes": 10980,
+    "n_pathway_contrast_pairs": 350,
+    "ndma_24h_fdr05": 2616,
+    "ndma_24h_treat": 144,
+    "nitrosamine_r_min": 0.773223913054303,
+    "nitrosamine_r_max": 0.8439665037570356,
+    "pw_nes_concordant": 301,
+    "pw_gsea_both": 87,
+    "pw_dual_fry_both": 77,
+    "pw_dual_cam_rho001_both": 28,
+    "pw_dual_cam_rho005_both": 5,
+    "pw_dual_cam_est_both": 4,
+    "median_rho_hat_20993": 0.020830208449451347,
+    "median_rho_hat_14284": 0.020306062201914596
+  }
+}

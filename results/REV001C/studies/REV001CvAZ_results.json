@@ -1,0 +1,31 @@
+{
+  "study_id": "REV001CvAZ",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track X",
+  "title": "Track X (REV001CvAZ): Unified 3,840-slot Atlas populates >=75% live observed slots while preserving bot_MISS integrity",
+  "outcome_class": "METHODOLOGY",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H099",
+      "statement": "Unified 3,840-slot Atlas populates >=75% live observed slots while preserving bot_MISS integrity",
+      "metric_name": "atlas_obs_pct",
+      "observed_value": "80.44",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H100",
+      "statement": "Affymetrix NNK (96 slots) and Human Exposure Cohort (96 slots) remain 100% bot_MISS",
+      "metric_name": "bot_miss_guard",
+      "observed_value": "192",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "bot_miss_tokens": [
+    "bot_MISS:NOT_PROFILED(559/3840)",
+    "bot_MISS:UNAVAILABLE_PUBLIC_FILE(96/3840)",
+    "bot_MISS:NO_DIRECT_HUMAN_EXPOSURE_COHORT(96/3840)"
+  ],
+  "track_summary_source": "results/track10_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

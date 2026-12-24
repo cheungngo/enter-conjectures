@@ -1,0 +1,44 @@
+{
+  "study_id": "REV001BvT",
+  "suite": "REV001B",
+  "revision": "REV001B-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "track": "Track IV",
+  "title": "Mgmt-/- DNA-Repair Gating of Mouse Liver NDMA Response (GSE332646, 213 Mice)",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001B-H35",
+      "statement": "Mgmt-/- DNA-repair deficiency amplifies mouse liver NDMA DEGs by >=2-fold vs WT",
+      "metric_name": "mgmt_vs_wt_deg_ratio",
+      "observed_value": "4.842",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001B-H36",
+      "statement": "Formal Genotype x NDMA interaction model identifies >=100 repair-gated genes (FDR<0.05)",
+      "metric_name": "mgmt_x_ndma_int_sig",
+      "observed_value": "313",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001B-H37",
+      "statement": "Caco-2 NDMA response directly mirrors in vivo mouse WT liver NDMA response (r>=0.20)",
+      "metric_name": "caco2_vs_mouse_wt_ndma_r",
+      "observed_value": "-0.0446",
+      "verdict": "FALSIFIED"
+    }
+  ],
+  "metrics": {
+    "n_mice": 213,
+    "wt_ndma_sig": 545,
+    "mgmt_ndma_sig": 2639,
+    "mgmt_x_ndma_int_sig": 313,
+    "caco2_vs_mouse_wt_r": -0.04460245419054665
+  },
+  "bot_miss_tokens": [],
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0
+}

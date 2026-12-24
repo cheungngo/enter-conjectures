@@ -1,0 +1,35 @@
+{
+  "study": "REV002BvX",
+  "title": "Comprehensive Medication Safety (FAERS 2018-2025) & Deduplicated ClinicalTrials.gov v2 Audit",
+  "track": "Track VIII",
+  "execution_grade": "E4",
+  "scientific_verdict": "SUPPORTED",
+  "status": "COMPLETED",
+  "primary_hypothesis": "Document-level FAERS queries suffer substantial bystander-drug inflation and cross-agent CT.gov counts require NCT-level deduplication and status stratification.",
+  "metrics": {
+    "faers_drugs_audited": 12,
+    "faers_mean_bystander_inflation_pct": 35.54081632653061,
+    "ctgov_unique_nct_trials": 98,
+    "ctgov_raw_sum_before_dedup": 99,
+    "ctgov_status_breakdown": {
+      "COMPLETED": 59,
+      "UNKNOWN": 14,
+      "RECRUITING": 11,
+      "TERMINATED": 6,
+      "NOT_YET_RECRUITING": 3,
+      "WITHDRAWN": 3,
+      "ACTIVE_NOT_RECRUITING": 1,
+      "ENROLLING_BY_INVITATION": 1
+    }
+  },
+  "bot_miss": [],
+  "datasets_used": [
+    "OpenFDA FAERS API (2018-2025, limit=100/drug)",
+    "ClinicalTrials.gov API v2"
+  ],
+  "enter_packages_used": [
+    "enter_core"
+  ],
+  "notes": "FAERS signals represent pharmacovigilance reporting disproportionality, not incidence or causality; CT.gov counts reflect trial activity, not efficacy.",
+  "timestamp_utc": "2026-12-24T06:18:21.715584+00:00"
+}

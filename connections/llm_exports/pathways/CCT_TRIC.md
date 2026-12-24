@@ -1,5 +1,5 @@
 # Pathway Context Pack: CCT_TRIC (`PATHWAY:CCT_TRIC`)
-- Studies: 14 | Suites: 14
+- Studies: 15 | Suites: 15
 
 ## Claims
 - `CLM-083FvG-000` (083FvG/083F): REPORTS_PRIMARY_FINDING `{'summary': 'CCT/TRiC Chaperonin 28-Pair Fisher-z Coordination (Donor Bootstrap CIs, Permutation Test & LOSO) — Live 083F v2.0 empirical execution (3 datasets, 0 bot_MISS witnesses)', 'title': 'CCT/TRiC Chaperonin 28-Pair Fisher-z Coordination (Donor Bootstrap CIs, Permutation Test & LOSO)'}`
@@ -22,8 +22,8 @@
 - `CLM-106BvQ-001` (106BvQ/106B): IMPLICATED_IN_STUDY_FINDING `{'study_id': '106BvQ', 'summary': 'NOMINAL_ONLY (106B-R2 v2.0.0, internal_grade=C, bot_MISS=0) — 8 Polyamine/Hypusination/CCT modules + subunit coordination audited in GSE53987'}`
 - `CLM-108EvR-000` (108EvR/108Ev): REPORTS_PRIMARY_FINDING `{'summary': '10-arm proteostasis profiling across GSE117525, GSE165630, GSE126865, and GSE175495 confirms CCT/TRiC stability/absence of global collapse alongside redistribution across autophagy/lysosome, UPS, and HSP70/90 arms.', 'title': 'Proteostasis network redistribution rather than global CCT/TRiC collapse'}`
 - `CLM-108EvR-001` (108EvR/108Ev): IMPLICATED_IN_STUDY_FINDING `{'study_id': '108EvR', 'summary': '10-arm proteostasis profiling across GSE117525, GSE165630, GSE126865, and GSE175495 confirms CCT/TRiC stability/absence of global collapse alongside redistribution across autophagy/lysosome, UPS, and HSP70/90 arms.'}`
-- `CLM-111CvH-000` (111CvH/111C): REPORTS_PRIMARY_FINDING `{'summary': 'NOT_SUPPORTED (outcomes=NOT_SUPPORTED,NOT_SUPPORTED)', 'title': 'CCT/TRiC Chaperonin and Proteostasis Coordination'}`
-- `CLM-111CvH-001` (111CvH/111C): IMPLICATED_IN_STUDY_FINDING `{'study_id': '111CvH', 'summary': 'NOT_SUPPORTED (outcomes=NOT_SUPPORTED,NOT_SUPPORTED)'}`
-- `CLM-111DvL-000` (111DvL/111D): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_INDEPENDENT_REPLICATION (outcomes=SUPPORTED_CONTEXT_DEPENDENT,SUPPORTED_INDEPENDENT_REPLICATION)', 'title': 'Eight-system proteostasis compensation beyond CCT/TRiC'}`
-- `CLM-111DvL-001` (111DvL/111D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '111DvL', 'summary': 'SUPPORTED_INDEPENDENT_REPLICATION (outcomes=SUPPORTED_CONTEXT_DEPENDENT,SUPPORTED_INDEPENDENT_REPLICATION)'}`
+- `CLM-111CvH-000` (111CvH/111C): REPORTS_PRIMARY_FINDING `{'summary': 'Suite 111C-R2 (111CvH, 11/11 enter-genomics): NOT_SUPPORTED [upgrades=1]', 'title': 'CCT/TRiC Proteostasis & chr6 HSPA1A–C4A 1 Mb LOLO Collision Audit'}`
+- `CLM-111CvH-001` (111CvH/111C): IMPLICATED_IN_STUDY_FINDING `{'study_id': '111CvH', 'summary': 'Suite 111C-R2 (111CvH, 11/11 enter-genomics): NOT_SUPPORTED [upgrades=1]'}`
 - `CLM-113AvAB-000` (113AvAB/113A): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (113A-R1, ENTER-SIS 4.4, Rigor=B, Evidence=E2, verdicts=PARTIALLY_SUPPORTED)', 'title': 'CCT/TRiC Chaperonin (PD12) & Proteostasis Buffer Resilience Across PD Progression'}`
+- `CLM-113AvAB-001` (113AvAB/113A): IMPLICATED_IN_STUDY_FINDING `{'study_id': '113AvAB', 'summary': 'PASS (113A-R1, ENTER-SIS 4.4, Rigor=B, Evidence=E2, verdicts=PARTIALLY_SUPPORTED)'}`
+- `CLM-113CvAC-000` (113CvAC/113C): REPORTS_PRIMARY_FINDING `{'summary': 'Suite 113C-R2 (Track VI, CGR-v2=Permissive): CONTEXT_DEPENDENT [LIVE_GEO_FRESH_PARSE(GSE68719) + LIVE_GTEX_V2_54TISSUE]', 'title': 'SIRT5 & CCT/TRiC Chaperonin (C10) Stage- and Lineage-Dependent Remodeling'}`

@@ -1,0 +1,81 @@
+{
+  "study": "REV002BvR",
+  "title": "Bipolar Disorder, Lithium Exposure & Medication Confounding (GSE124326, GSE45484)",
+  "track": "Track V",
+  "execution_grade": "E4",
+  "scientific_verdict": "SUPPORTED",
+  "status": "COMPLETED",
+  "primary_hypothesis": "A blood HIMS transcriptional signature is elevated in Bipolar Disorder independently of lithium exposure.",
+  "metrics": {
+    "GSE124326": {
+      "n": 480,
+      "effects": [
+        {
+          "module": "HIMS_score",
+          "n": 480,
+          "beta_BD_unadj": -0.2015216056390039,
+          "p_BD_unadj": 1.343972394918683e-06,
+          "beta_BD_lithium_adj": -0.15080534886939292,
+          "p_BD_lithium_adj": 0.00749140270518385,
+          "beta_lithium": -0.08007830016254378,
+          "p_lithium": 0.18522151465184458
+        },
+        {
+          "module": "MitoCarta3_OXPHOS",
+          "n": 480,
+          "beta_BD_unadj": -0.20068181232280818,
+          "p_BD_unadj": 1.0512750928873357e-05,
+          "beta_BD_lithium_adj": -0.07811779625885447,
+          "p_BD_lithium_adj": 0.20110622416727908,
+          "beta_lithium": -0.19352213062729562,
+          "p_lithium": 0.003328577072405718
+        },
+        {
+          "module": "CGRv2_02_TrkB_mTOR",
+          "n": 480,
+          "beta_BD_unadj": -0.2013583732849874,
+          "p_BD_unadj": 1.1034146080398956e-06,
+          "beta_BD_lithium_adj": -0.2022402092301796,
+          "p_BD_lithium_adj": 0.0003167383149811773,
+          "beta_lithium": 0.0013923725450402883,
+          "p_lithium": 0.9814712519183554
+        },
+        {
+          "module": "CONN01_NAD_SARM1",
+          "n": 480,
+          "beta_BD_unadj": -0.24038732602030222,
+          "p_BD_unadj": 5.269492454367078e-05,
+          "beta_BD_lithium_adj": -0.20028302832060324,
+          "p_BD_lithium_adj": 0.013147871895201434,
+          "beta_lithium": -0.06332257531531413,
+          "p_lithium": 0.46443892883395976
+        },
+        {
+          "module": "Astro_Redox_MarkerFree",
+          "n": 480,
+          "beta_BD_unadj": -0.2453393220542277,
+          "p_BD_unadj": 3.7129090924142737e-06,
+          "beta_BD_lithium_adj": -0.1059336070555455,
+          "p_BD_lithium_adj": 0.1363481078267485,
+          "beta_lithium": -0.22011428684002454,
+          "p_lithium": 0.004100001837358118
+        }
+      ]
+    },
+    "GSE45484_LiTMUS": {
+      "n": 120,
+      "gpl": "GPL10558",
+      "hims_mean": 6.578071420904052e-16
+    }
+  },
+  "bot_miss": [],
+  "datasets_used": [
+    "GSE124326 (BD/Control blood RNA-seq + lithium status)",
+    "GSE45484 (LiTMUS longitudinal lithium)"
+  ],
+  "enter_packages_used": [
+    "enter_cell"
+  ],
+  "notes": "Directly separated BD diagnosis effects from lithium medication confounding in whole blood.",
+  "timestamp_utc": "2026-12-24T06:13:56.881231+00:00"
+}

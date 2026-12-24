@@ -138,8 +138,8 @@ def test_10_grader_v261_and_drift_71() -> None:
     import enter_conjectures_grader
 
     _check("113B" in enter_conjectures.__suites__, "113B must be registered in __suites__")
-    _check(enter_conjectures.__version__ == "79.0.0", f"Expected v78.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures_grader.__version__ == "2.63.0", f"Expected grader v2.61.0, got {enter_conjectures_grader.__version__}")
+    _check(enter_conjectures.__version__ == "91.0.0", f"Expected v78.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures_grader.__version__ == "2.75.0", f"Expected grader v2.61.0, got {enter_conjectures_grader.__version__}")
 
     grades_p = REPO_ROOT / "results" / "grader" / "study_grades_1541.json"
     _check(grades_p.is_file(), "Missing study_grades_1541.json")

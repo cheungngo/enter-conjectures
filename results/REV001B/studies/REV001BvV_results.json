@@ -1,0 +1,30 @@
+{
+  "study_id": "REV001BvV",
+  "suite": "REV001B",
+  "revision": "REV001B-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "track": "Track IV",
+  "title": "Human Liver Single-Cell Lineage Specificity of Orig12 Candidates (GSE115469, 8,444 Cells)",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001B-H39",
+      "statement": "Original 12 genes span multiple human liver cell lineages (>=3 distinct top lineages in GSE115469)",
+      "metric_name": "orig12_distinct_lineages",
+      "observed_value": "4",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "metrics": {
+    "sc_cells": 8444,
+    "sc_donors": 5,
+    "orig12_distinct_lineages": 4,
+    "tau_min": 0.3707565478467262,
+    "tau_max": 0.9752682299393787
+  },
+  "bot_miss_tokens": [],
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0
+}

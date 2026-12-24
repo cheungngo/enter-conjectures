@@ -1,24 +1,38 @@
 # Evidence Gaps & Typed Missingness Report
 
-- **Studies with `bot_MISS` tokens:** 511
-- **Total `bot_MISS` tokens:** 783
+- **Studies with `bot_MISS` tokens:** 548
+- **Total `bot_MISS` tokens:** 1029
 - **Zero-imputation count:** 0 (strictly prohibited by `KIS-02`)
 
 | Study ID | Suite | `bot_MISS` Count | Zero Imputed |
 |---|---|---:|---|
+| `CONN02vH` | `CONN02` | 43 | `False` |
+| `CONN02vC` | `CONN02` | 34 | `False` |
 | `091KvX` | `091K` | 29 | `False` |
+| `CONN01vH` | `CONN01` | 23 | `False` |
 | `091JvX` | `091J` | 21 | `False` |
 | `104BvX` | `104B` | 20 | `False` |
+| `REV002AvB` | `REV002A` | 19 | `False` |
 | `091LvX` | `091L` | 15 | `False` |
 | `011CvX` | `011C` | 14 | `False` |
 | `104CvZ` | `104C` | 13 | `False` |
+| `CONN01vD` | `CONN01` | 13 | `False` |
+| `CONN05vF` | `CONN05` | 13 | `False` |
+| `CONN05vG` | `CONN05` | 13 | `False` |
+| `CONN03vH` | `CONN03` | 11 | `False` |
+| `CONN01vA` | `CONN01` | 9 | `False` |
+| `CONN02vF` | `CONN02` | 8 | `False` |
+| `REV002BvZ` | `REV002B` | 8 | `False` |
 | `111AvK` | `111A` | 7 | `False` |
 | `107BvC` | `107B` | 7 | `False` |
 | `107BvN` | `107B` | 7 | `False` |
 | `107BvS` | `107B` | 7 | `False` |
 | `107BvAE` | `107B` | 7 | `False` |
 | `107BvAG` | `107B` | 7 | `False` |
+| `CONN04vH` | `CONN04` | 7 | `False` |
 | `110Cv0` | `110C` | 6 | `False` |
+| `CONN03vA` | `CONN03` | 6 | `False` |
+| `CONN04vC` | `CONN04` | 6 | `False` |
 | `108FvT` | `108F` | 4 | `False` |
 | `108EvP` | `108Ev` | 4 | `False` |
 | `108GvT` | `108G` | 4 | `False` |
@@ -35,6 +49,7 @@
 | `102CvE` | `102C` | 4 | `False` |
 | `110EvM` | `110E` | 4 | `False` |
 | `110EvQ` | `110E` | 4 | `False` |
+| `CONN03vB` | `CONN03` | 4 | `False` |
 | `109BvG` | `109B` | 3 | `False` |
 | `110CvB` | `110C` | 3 | `False` |
 | `110CvJ` | `110C` | 3 | `False` |
@@ -60,6 +75,8 @@
 | `110GvH` | `110G` | 3 | `False` |
 | `113AvO` | `113A` | 3 | `False` |
 | `113Cv0` | `113C` | 3 | `False` |
+| `REV002AvG` | `REV002A` | 3 | `False` |
+| `REV001CvAZ` | `REV001C` | 3 | `False` |
 | `108FvJ` | `108F` | 2 | `False` |
 | `108GvA` | `108G` | 2 | `False` |
 | `108GvO` | `108G` | 2 | `False` |
@@ -89,20 +106,3 @@
 | `110DvJ` | `110D` | 2 | `False` |
 | `111AvA` | `111A` | 2 | `False` |
 | `111AvD` | `111A` | 2 | `False` |
-| `111AvG` | `111A` | 2 | `False` |
-| `111BvC` | `111B` | 2 | `False` |
-| `111BvE` | `111B` | 2 | `False` |
-| `106AvA` | `106A` | 2 | `False` |
-| `106AvC` | `106A` | 2 | `False` |
-| `105AvB` | `105A` | 2 | `False` |
-| `105AvD` | `105A` | 2 | `False` |
-| `105AvE` | `105A` | 2 | `False` |
-| `106BvN` | `106B` | 2 | `False` |
-| `103BvA` | `103B` | 2 | `False` |
-| `103BvE` | `103B` | 2 | `False` |
-| `103BvF` | `103B` | 2 | `False` |
-| `084CvA` | `084C` | 2 | `False` |
-| `107AvB` | `107A` | 2 | `False` |
-| `104BvQ` | `104B` | 2 | `False` |
-| `011Cv0` | `011C` | 2 | `False` |
-| `104CvG` | `104C` | 2 | `False` |

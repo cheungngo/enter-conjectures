@@ -1,0 +1,190 @@
+{
+  "study_id": "REV002AvG",
+  "suite": "REV002A",
+  "revision": "REV002A-R1",
+  "version": "1.0.0",
+  "title": "Two-Sample Cis-MR on Shorter 2025 Early-Onset vs. Late-Onset MDD (Nordic eoMDD/loMDD)",
+  "governance": "ENTER-SIS 4.4 / ENTER-KIS 1.1",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "verdict": "SUPPORTED",
+  "bot_miss_count": 3,
+  "bot_miss_tokens": [
+    {
+      "study": "REV002AvG",
+      "entity": "CRP:Liver",
+      "reason": "NO_SIG_PERIPHERAL_EQTL"
+    },
+    {
+      "study": "REV002AvG",
+      "entity": "TNF:Whole_Blood",
+      "reason": "NO_SIG_PERIPHERAL_EQTL"
+    },
+    {
+      "study": "REV002AvG",
+      "entity": "MRPS27:Whole_Blood",
+      "reason": "NO_SIG_PERIPHERAL_EQTL"
+    }
+  ],
+  "master_record": {
+    "study": "REV002AvG",
+    "status": "SUPPORTED",
+    "n_genes_with_instruments": 15,
+    "n_mr_tests_completed": 30,
+    "n_eomdd_nominal_hits": 0,
+    "n_lomdd_nominal_hits": 2,
+    "top_mr_results": [
+      {
+        "gene": "IRS1",
+        "exposure_tissue": "Adipose_Subcutaneous",
+        "outcome": "LateOnset_MDD_Shorter2025",
+        "method": "IVW_RE",
+        "n_ivs": 3,
+        "beta_mr": 0.06521090026713423,
+        "se_mr": 0.028870069682803104,
+        "p_mr": 0.023897581383307755,
+        "lead_fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "IL6ST",
+        "exposure_tissue": "Whole_Blood",
+        "outcome": "LateOnset_MDD_Shorter2025",
+        "method": "IVW_RE",
+        "n_ivs": 2,
+        "beta_mr": 0.1485568374991641,
+        "se_mr": 0.0752863927373976,
+        "p_mr": 0.04847016755993073,
+        "lead_fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "LARS2",
+        "exposure_tissue": "Whole_Blood",
+        "outcome": "EarlyOnset_MDD_Shorter2025",
+        "method": "IVW_RE",
+        "n_ivs": 2,
+        "beta_mr": -0.11042413355528762,
+        "se_mr": 0.06403829654635572,
+        "p_mr": 0.0846455319743817,
+        "lead_fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "SIRT3",
+        "exposure_tissue": "Whole_Blood",
+        "outcome": "EarlyOnset_MDD_Shorter2025",
+        "method": "Wald_ratio",
+        "n_ivs": 1,
+        "beta_mr": 0.07005335189051265,
+        "se_mr": 0.041249873322355905,
+        "p_mr": 0.08945713646456728,
+        "lead_fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "ADIPOR2",
+        "exposure_tissue": "Whole_Blood",
+        "outcome": "LateOnset_MDD_Shorter2025",
+        "method": "IVW_RE",
+        "n_ivs": 2,
+        "beta_mr": -0.0643467103492533,
+        "se_mr": 0.042820697245665756,
+        "p_mr": 0.13291612993774796,
+        "lead_fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "IL6ST",
+        "exposure_tissue": "Whole_Blood",
+        "outcome": "EarlyOnset_MDD_Shorter2025",
+        "method": "IVW_RE",
+        "n_ivs": 2,
+        "beta_mr": -0.13852531358027698,
+        "se_mr": 0.09275722679849026,
+        "p_mr": 0.1353278000275337,
+        "lead_fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "ADIPOR1",
+        "exposure_tissue": "Whole_Blood",
+        "outcome": "LateOnset_MDD_Shorter2025",
+        "method": "IVW_RE",
+        "n_ivs": 2,
+        "beta_mr": -0.15844181006250313,
+        "se_mr": 0.11919679643972336,
+        "p_mr": 0.1837669750508939,
+        "lead_fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "INSR",
+        "exposure_tissue": "Adipose_Subcutaneous",
+        "outcome": "LateOnset_MDD_Shorter2025",
+        "method": "Wald_ratio",
+        "n_ivs": 1,
+        "beta_mr": 0.2420996176216087,
+        "se_mr": 0.18698351414770276,
+        "p_mr": 0.19540147919939654,
+        "lead_fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "GLP1R",
+        "exposure_tissue": "Pancreas",
+        "outcome": "EarlyOnset_MDD_Shorter2025",
+        "method": "Wald_ratio",
+        "n_ivs": 1,
+        "beta_mr": -0.030230792485224988,
+        "se_mr": 0.02346801580447786,
+        "p_mr": 0.19768681379492314,
+        "lead_fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "LIMD1",
+        "exposure_tissue": "Whole_Blood",
+        "outcome": "EarlyOnset_MDD_Shorter2025",
+        "method": "IVW_RE",
+        "n_ivs": 4,
+        "beta_mr": 0.03473032528143168,
+        "se_mr": 0.0327306387567997,
+        "p_mr": 0.2886466167802707,
+        "lead_fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "SIRT3",
+        "exposure_tissue": "Whole_Blood",
+        "outcome": "LateOnset_MDD_Shorter2025",
+        "method": "Wald_ratio",
+        "n_ivs": 1,
+        "beta_mr": -0.0380422175829274,
+        "se_mr": 0.04122011591190185,
+        "p_mr": 0.35605713821796925,
+        "lead_fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "INSR",
+        "exposure_tissue": "Adipose_Subcutaneous",
+        "outcome": "EarlyOnset_MDD_Shorter2025",
+        "method": "Wald_ratio",
+        "n_ivs": 1,
+        "beta_mr": -0.09961993835147535,
+        "se_mr": 0.11840470277379556,
+        "p_mr": 0.4001512173688774,
+        "lead_fieller_kind": "ConfidenceSetKind.BOUNDED"
+      }
+    ],
+    "bot_miss": [
+      {
+        "study": "REV002AvG",
+        "entity": "CRP:Liver",
+        "reason": "NO_SIG_PERIPHERAL_EQTL"
+      },
+      {
+        "study": "REV002AvG",
+        "entity": "TNF:Whole_Blood",
+        "reason": "NO_SIG_PERIPHERAL_EQTL"
+      },
+      {
+        "study": "REV002AvG",
+        "entity": "MRPS27:Whole_Blood",
+        "reason": "NO_SIG_PERIPHERAL_EQTL"
+      }
+    ]
+  },
+  "stage_metrics": {}
+}

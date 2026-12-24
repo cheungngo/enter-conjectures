@@ -1,0 +1,213 @@
+{
+  "study_id": "CONN02vA",
+  "suite": "CONN02",
+  "title": "Cross-Tissue SRL Splicing vs. Expression Dominance & 54-Tissue GTEx v2 Covariance Firewall",
+  "datasets": [
+    "GTEx Portal API v2 (54-tissue median TPM + 5-tissue singleTissueEqtl/Sqtl)",
+    "MitoCarta 3.0 OXPHOS"
+  ],
+  "n_tissues": 54,
+  "n_genes_queried": 41,
+  "enter_core_gavish_donoho_effective_rank": 8,
+  "srl_sqtl_vs_eqtl_dominance": {
+    "Heart_Left_Ventricle": {
+      "n_eqtl": 27,
+      "n_sqtl": 72,
+      "min_eqtl_p": 1.0114e-10,
+      "min_sqtl_p": 4.52242e-34,
+      "sqtl_over_eqtl_count_ratio": 2.667,
+      "sqtl_dominant": 1
+    },
+    "Heart_Atrial_Appendage": {
+      "n_eqtl": 75,
+      "n_sqtl": 60,
+      "min_eqtl_p": 2.89731e-07,
+      "min_sqtl_p": 9.71593e-59,
+      "sqtl_over_eqtl_count_ratio": 0.8,
+      "sqtl_dominant": 1
+    },
+    "Muscle_Skeletal": {
+      "n_eqtl": 1,
+      "n_sqtl": 105,
+      "min_eqtl_p": 4.61746e-08,
+      "min_sqtl_p": 9.264249999999999e-186,
+      "sqtl_over_eqtl_count_ratio": 105.0,
+      "sqtl_dominant": 1
+    },
+    "Brain_Frontal_Cortex_BA9": {
+      "n_eqtl": 0,
+      "n_sqtl": 0,
+      "min_eqtl_p": null,
+      "min_sqtl_p": null,
+      "sqtl_over_eqtl_count_ratio": null,
+      "sqtl_dominant": 0
+    },
+    "Whole_Blood": {
+      "n_eqtl": 0,
+      "n_sqtl": 0,
+      "min_eqtl_p": null,
+      "min_sqtl_p": null,
+      "sqtl_over_eqtl_count_ratio": null,
+      "sqtl_dominant": 0
+    }
+  },
+  "link19_pairwise_firewall": {
+    "SRL__JPH2": {
+      "n_tissues": 54,
+      "spearman_raw": 0.7841,
+      "p_raw": 2.3431452211534658e-12,
+      "spearman_partial_oxphos": 0.7625,
+      "p_partial_oxphos": 2.0982556746543447e-11,
+      "survives_firewall": 1
+    },
+    "SRL__ATP2A2": {
+      "n_tissues": 54,
+      "spearman_raw": 0.3528,
+      "p_raw": 0.008886517653263221,
+      "spearman_partial_oxphos": 0.2981,
+      "p_partial_oxphos": 0.028581549527071592,
+      "survives_firewall": 1
+    },
+    "SRL__LMNA": {
+      "n_tissues": 54,
+      "spearman_raw": 0.5203,
+      "p_raw": 5.52238785375115e-05,
+      "spearman_partial_oxphos": 0.4556,
+      "p_partial_oxphos": 0.000536346427836862,
+      "survives_firewall": 1
+    },
+    "SRL__GLP1R": {
+      "n_tissues": 54,
+      "spearman_raw": 0.1289,
+      "p_raw": 0.35277042993545127,
+      "spearman_partial_oxphos": 0.1716,
+      "p_partial_oxphos": 0.2146261091232932,
+      "survives_firewall": 0
+    },
+    "SRL__IL7R": {
+      "n_tissues": 54,
+      "spearman_raw": 0.3966,
+      "p_raw": 0.002986960943959164,
+      "spearman_partial_oxphos": 0.3458,
+      "p_partial_oxphos": 0.010421782753537183,
+      "survives_firewall": 1
+    },
+    "SRL__EIF5A": {
+      "n_tissues": 54,
+      "spearman_raw": 0.36,
+      "p_raw": 0.007495927766347433,
+      "spearman_partial_oxphos": 0.2483,
+      "p_partial_oxphos": 0.07017729544474016,
+      "survives_firewall": 0
+    },
+    "GLP1R__ORAI1": {
+      "n_tissues": 54,
+      "spearman_raw": -0.069,
+      "p_raw": 0.6202633137622158,
+      "spearman_partial_oxphos": -0.0201,
+      "p_partial_oxphos": 0.8852271895132576,
+      "survives_firewall": 0
+    },
+    "JPH2__ATP2A2": {
+      "n_tissues": 54,
+      "spearman_raw": 0.4698,
+      "p_raw": 0.00033829044847234844,
+      "spearman_partial_oxphos": 0.4156,
+      "p_partial_oxphos": 0.0017742371437376476,
+      "survives_firewall": 1
+    }
+  },
+  "n_link19_surviving_firewall": 5,
+  "tissue_specificity_firewall": {
+    "SRL": {
+      "tau_specificity": 0.9663,
+      "heart_median_tpm": 156.436,
+      "skeletal_muscle_tpm": 235.505,
+      "non_striated_median_tpm": 0.935,
+      "heart_to_non_striated_ratio": 165.509,
+      "flag": "STRIATED_MUSCLE_ENRICHED"
+    },
+    "JPH2": {
+      "tau_specificity": 0.8585,
+      "heart_median_tpm": 45.522,
+      "skeletal_muscle_tpm": 48.306,
+      "non_striated_median_tpm": 2.317,
+      "heart_to_non_striated_ratio": 19.571,
+      "flag": "STRIATED_MUSCLE_ENRICHED"
+    },
+    "ATP2A2": {
+      "tau_specificity": 0.9105,
+      "heart_median_tpm": 515.894,
+      "skeletal_muscle_tpm": 1018.44,
+      "non_striated_median_tpm": 69.24,
+      "heart_to_non_striated_ratio": 7.45,
+      "flag": "STRIATED_MUSCLE_ENRICHED"
+    },
+    "LMNA": {
+      "tau_specificity": 0.7254,
+      "heart_median_tpm": 64.182,
+      "skeletal_muscle_tpm": 60.223,
+      "non_striated_median_tpm": 107.94,
+      "heart_to_non_striated_ratio": 0.595,
+      "flag": "MODERATE_SHARED"
+    },
+    "RYR2": {
+      "tau_specificity": 0.9322,
+      "heart_median_tpm": 79.037,
+      "skeletal_muscle_tpm": 0.087,
+      "non_striated_median_tpm": 1.904,
+      "heart_to_non_striated_ratio": 41.303,
+      "flag": "STRIATED_MUSCLE_ENRICHED"
+    },
+    "PLN": {
+      "tau_specificity": 0.9058,
+      "heart_median_tpm": 656.502,
+      "skeletal_muscle_tpm": 178.763,
+      "non_striated_median_tpm": 9.936,
+      "heart_to_non_striated_ratio": 66.005,
+      "flag": "STRIATED_MUSCLE_ENRICHED"
+    },
+    "GLP1R": {
+      "tau_specificity": 0.9652,
+      "heart_median_tpm": 1.169,
+      "skeletal_muscle_tpm": 0.0,
+      "non_striated_median_tpm": 0.049,
+      "heart_to_non_striated_ratio": 19.948,
+      "flag": "STRIATED_MUSCLE_ENRICHED"
+    },
+    "ORAI1": {
+      "tau_specificity": 0.8049,
+      "heart_median_tpm": 5.372,
+      "skeletal_muscle_tpm": 20.848,
+      "non_striated_median_tpm": 14.584,
+      "heart_to_non_striated_ratio": 0.369,
+      "flag": "MODERATE_SHARED"
+    },
+    "IL7R": {
+      "tau_specificity": 0.9418,
+      "heart_median_tpm": 0.51,
+      "skeletal_muscle_tpm": 0.273,
+      "non_striated_median_tpm": 1.993,
+      "heart_to_non_striated_ratio": 0.259,
+      "flag": "MODERATE_SHARED"
+    },
+    "EIF5A": {
+      "tau_specificity": 0.7072,
+      "heart_median_tpm": 105.156,
+      "skeletal_muscle_tpm": 194.469,
+      "non_striated_median_tpm": 168.98,
+      "heart_to_non_striated_ratio": 0.622,
+      "flag": "MODERATE_SHARED"
+    },
+    "ODC1": {
+      "tau_specificity": 0.8351,
+      "heart_median_tpm": 25.715,
+      "skeletal_muscle_tpm": 88.623,
+      "non_striated_median_tpm": 43.953,
+      "heart_to_non_striated_ratio": 0.585,
+      "flag": "MODERATE_SHARED"
+    }
+  },
+  "verdict": "SUPPORTED",
+  "bot_miss_count": 0
+}

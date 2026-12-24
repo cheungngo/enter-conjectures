@@ -1,0 +1,47 @@
+{
+  "study": "REV002BvV",
+  "title": "External Cross-Cohort Transferability & Calibration (Frozen Molecular Score)",
+  "track": "Track VII",
+  "execution_grade": "E4",
+  "scientific_verdict": "NOT_SUPPORTED",
+  "status": "COMPLETED",
+  "primary_hypothesis": "A frozen blood immunometabolic-resilience molecular score trained in GSE98793 transfers with clinically useful discrimination (AUROC >= 0.65) to independent BD and treatment-response cohorts.",
+  "metrics": {
+    "transfer_results": [
+      {
+        "cohort": "GSE98793_in_sample_MDD",
+        "n": 192,
+        "auroc": 0.643310546875,
+        "brier": 0.2112590707782804
+      },
+      {
+        "cohort": "GSE124326_external_BD",
+        "n": 480,
+        "auroc": 0.4233854166666666,
+        "brier": 0.3145877376260525
+      },
+      {
+        "cohort": "GSE146446_external_Response",
+        "n": 203,
+        "auroc": 0.49289715886354535,
+        "brier": 0.26008146496121987
+      }
+    ],
+    "stacking_geometry": {
+      "condition_number": 17.12371686483676,
+      "repr": "StackingGeometryAssessment(component_names=('HIMS_score', 'MitoCarta3_OXPHOS', 'CGRv2_02_TrkB_mTOR', 'CONN01_NAD_SARM1', 'Astro_Redox_MarkerFree'), condition_number=17.12371686483676, min_eigenvalue=0.16254784630178085, prediction_function_status='COMBINED_PREDICTION_STABLE', component_attribution_s"
+    },
+    "best_external_auroc": 0.49289715886354535
+  },
+  "bot_miss": [],
+  "datasets_used": [
+    "GSE98793",
+    "GSE124326",
+    "GSE146446"
+  ],
+  "enter_packages_used": [
+    "enter_prs"
+  ],
+  "notes": "Frozen GSE98793 classifier (in-sample AUROC=0.643) evaluated externally on GSE124326 & GSE146446 (best external AUROC=0.493); explicitly distinguished as HIMS-like molecular score transferability.",
+  "timestamp_utc": "2026-12-24T06:15:25.781811+00:00"
+}

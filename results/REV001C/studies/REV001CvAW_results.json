@@ -1,0 +1,34 @@
+{
+  "study_id": "REV001CvAW",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track X",
+  "title": "Track X (REV001CvAW): At least 1 of the 48 candidates passes all 6 biological evidence tiers",
+  "outcome_class": "METHODOLOGY",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H093",
+      "statement": "At least 1 of the 48 candidates passes all 6 biological evidence tiers",
+      "metric_name": "n_6of6_c48",
+      "observed_value": "1",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H094",
+      "statement": "At least 10 of the 48 candidates pass >=4 of 6 biological evidence tiers",
+      "metric_name": "n_4plus_c48",
+      "observed_value": "13",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H095",
+      "statement": "At least 1 of the Original 12 NNK candidates passes all 6 biological evidence tiers",
+      "metric_name": "n_6of6_o12",
+      "observed_value": "0",
+      "verdict": "FALSIFIED"
+    }
+  ],
+  "bot_miss_tokens": [],
+  "track_summary_source": "results/track10_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

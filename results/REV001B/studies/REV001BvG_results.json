@@ -1,0 +1,34 @@
+{
+  "study_id": "REV001BvG",
+  "suite": "REV001B",
+  "revision": "REV001B-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "track": "Track II",
+  "title": "Caco-2 Leading-Edge Jaccard Overlap & Leave-One-Driver-Out Stability",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001B-H20",
+      "statement": "Shared Caco-2 GSEA pathways exhibit substantial leading-edge gene overlap (median Jaccard >=0.40)",
+      "metric_name": "median_leading_edge_jaccard",
+      "observed_value": "0.5",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001B-H21",
+      "statement": "Leave-one-driver-out pathway enrichment stability exceeds 85% across shared Caco-2 pathways",
+      "metric_name": "lodo_driver_stability_pct",
+      "observed_value": "91.06",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "metrics": {
+    "median_leading_edge_jaccard": 0.5,
+    "lodo_driver_stability_pct": 91.0569105691057
+  },
+  "bot_miss_tokens": [],
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0
+}

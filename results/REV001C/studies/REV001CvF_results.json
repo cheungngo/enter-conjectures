@@ -1,0 +1,41 @@
+{
+  "study_id": "REV001CvF",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track II",
+  "title": "Track II (REV001CvF): Mgmt-/- mouse liver retains >=100 PERSISTENT_RESPONSE genes from Day1 to Month10",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H011",
+      "statement": "Mgmt-/- mouse liver retains >=100 PERSISTENT_RESPONSE genes from Day1 to Month10",
+      "metric_name": "vF_persistent_n",
+      "observed_value": "172",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H012",
+      "statement": "Acute transient genes outnumber persistent genes in Mgmt-/- Day1->Month10",
+      "metric_name": "trans_vs_pers",
+      "observed_value": "1070",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H013",
+      "statement": "Delayed reprogramming emerges at Month10 (>=100 DELAYED_RESPONSE genes)",
+      "metric_name": "vF_delayed_n",
+      "observed_value": "320",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H020",
+      "statement": "Biphasic direction-reversing genes exist (<50 genes, minor fraction of memory)",
+      "metric_name": "vF_biphasic_n",
+      "observed_value": "11",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "bot_miss_tokens": [],
+  "track_summary_source": "results/track02_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

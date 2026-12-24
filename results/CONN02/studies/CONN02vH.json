@@ -1,0 +1,40 @@
+{
+  "study_id": "CONN02vH",
+  "suite": "CONN02",
+  "title": "CONN02 Resolution Ledger (TENS-0006, TENS-0017, Atlas v9 SRL Tier Patch), GraphML KG & SHA-256 Manifest",
+  "n_studies_completed": 9,
+  "verdict_distribution_v0_to_vG": {
+    "SUPPORTED": 6,
+    "REFUTED": 2
+  },
+  "total_bot_miss_tokens": 43,
+  "missing_as_zero": 0,
+  "graphml_nodes": 73,
+  "graphml_edges": 85,
+  "n_figures_dual_format": 12,
+  "resolution_ledger": {
+    "TENS-0017_SRL": {
+      "anchor_tension": "TENS-0017 (SRL / CALCIUM_HANDLING: 083FvA vs 104DvU)",
+      "adjudication": "RESOLVED_CONSISTENT_DOWNREGULATION",
+      "evidence": "DL RE meta across 4 HF contrasts (N=430, GSE116250+GSE141910): comp-adjusted beta=-0.7866, p=9.161e-06; sQTL-dominant across all 3 striated muscle tissues (LV p=4.52e-34, AA p=9.72e-59, SkM p=9.26e-186)"
+    },
+    "TENS-0006_ATP2A2": {
+      "anchor_tension": "TENS-0006 (ATP2A2 FAILED_REPLICATION: 084DvT vs 108DvI)",
+      "adjudication": "RESOLVED_ROBUST_INTRINSIC_REPLICATION",
+      "evidence": "DL RE meta across 4 HF contrasts (N=430): I2=0.0%, comp-adjusted beta=-1.0239, p=8.318e-36"
+    },
+    "ATLAS_V9_SRL_TIER_PATCH": {
+      "previous_tier": "UNKNOWN",
+      "patched_tier": "TIER_1_SPLICING_DOMINANT_STRIATED_HUB",
+      "rationale": "21 GRCh38 transcripts (17 protein-coding), 105x skeletal-muscle and 2.67x LV sQTL/eQTL dominance, PP.H4=0.99+ cross-striated sQTL colocalization, and intrinsic HF downregulation (p=9.16e-6)"
+    },
+    "BRIDGE_017_020_LINK19_VERDICTS": {
+      "SRL_JPH2": "SUPPORTED (54-tissue OXPHOS-partial firewall + concordant HF downregulation)",
+      "GLP1R_ORAI1_SRL_incretin": "REFUTED in non-cardiac MOTIVE-6 organ-chips (GSE330098 paired dz=-0.044, p=0.882)",
+      "SRL_IL7R": "CONTEXT_DEPENDENT_SIMPSON_FLIP (negative raw correlation is T-cell/fibrosis confounded; positive intrinsic partial beta=+0.300, p=3.33e-7 in GSE141910 N=366)",
+      "SRL_EIF5A_RiboSeq": "REFUTED in non-muscle Ribo-seq (SRL/JPH2/RYR2 unexpressed -> typed bot_MISS; requires cardiomyocyte Ribo-seq)"
+    }
+  },
+  "verdict": "SUPPORTED",
+  "bot_miss_count": 0
+}

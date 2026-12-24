@@ -1,0 +1,120 @@
+{
+  "study_id": "111DvQ",
+  "suite_id": "111D-R2",
+  "version": "2.0.0",
+  "title": "Human genetic anchoring + live GTEx v2 BA9 enter_coloc & enter_mr",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "enter_genomics_packages_verified": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_twas": "3.1.0",
+    "enter_mr": "1.0.0",
+    "enter_fmap": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0",
+    "enter_prs": "0.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "cgr_enter": "8.1.0"
+  },
+  "r1_baseline_status": "RESULT_ESTIMABLE",
+  "r2_live_upgrades": {
+    "enter_coloc_mr_live_ba9": [
+      {
+        "gene": "NDUFS1",
+        "n_ba9_eqtls": 25,
+        "n_blood_eqtls": 0,
+        "lead_snp": "rs12618490",
+        "lead_ba9_nes": 0.27,
+        "lead_ba9_se": 0.0396,
+        "lead_f_stat": 46.49,
+        "max_ba9_log_abf": 20.728,
+        "ot_scz_genetic_score": 0.0,
+        "ot_scz_overall": 0.2715,
+        "instrument_strength": "STRONG_IV"
+      },
+      {
+        "gene": "EIF5A",
+        "n_ba9_eqtls": 25,
+        "n_blood_eqtls": 25,
+        "lead_snp": "rs7503161",
+        "lead_ba9_nes": -0.3883,
+        "lead_ba9_se": 0.0507,
+        "lead_f_stat": 58.74,
+        "max_ba9_log_abf": 26.194,
+        "ot_scz_genetic_score": 0.0,
+        "ot_scz_overall": 0.0,
+        "instrument_strength": "STRONG_IV",
+        "ba9_vs_blood_coloc": {
+          "n_shared_variants": 23,
+          "pp_h4": 0.996,
+          "pp_h3": 0.004,
+          "prior_robustness_min": 0.1989,
+          "prior_robustness_max": 1.0,
+          "decision_stability": "PRIOR_SENSITIVE"
+        }
+      },
+      {
+        "gene": "ABCA8",
+        "n_ba9_eqtls": 3,
+        "n_blood_eqtls": 0,
+        "lead_snp": "rs34931250",
+        "lead_ba9_nes": 0.71,
+        "lead_ba9_se": 0.0935,
+        "lead_f_stat": 57.7,
+        "max_ba9_log_abf": 22.82,
+        "ot_scz_genetic_score": 0.0,
+        "ot_scz_overall": 0.0,
+        "instrument_strength": "STRONG_IV"
+      },
+      {
+        "gene": "CD40",
+        "n_ba9_eqtls": 11,
+        "n_blood_eqtls": 25,
+        "lead_snp": "rs1883832",
+        "lead_ba9_nes": 0.2965,
+        "lead_ba9_se": 0.0662,
+        "lead_f_stat": 20.09,
+        "max_ba9_log_abf": 7.896,
+        "ot_scz_genetic_score": 0.1676,
+        "ot_scz_overall": 0.1136,
+        "instrument_strength": "STRONG_IV"
+      },
+      {
+        "gene": "C4A",
+        "n_ba9_eqtls": 25,
+        "n_blood_eqtls": 25,
+        "lead_snp": "rs3130574",
+        "lead_ba9_nes": -0.4917,
+        "lead_ba9_se": 0.0951,
+        "lead_f_stat": 26.74,
+        "max_ba9_log_abf": 10.061,
+        "ot_scz_genetic_score": 0.0,
+        "ot_scz_overall": 0.108,
+        "instrument_strength": "STRONG_IV",
+        "ba9_vs_blood_coloc": {
+          "n_shared_variants": 21,
+          "pp_h4": 0.9949,
+          "pp_h3": 0.0046,
+          "prior_robustness_min": 0.1766,
+          "prior_robustness_max": 0.9999,
+          "decision_stability": "PRIOR_SENSITIVE"
+        }
+      },
+      {
+        "gene": "DISC1",
+        "n_ba9_eqtls": 3,
+        "n_blood_eqtls": 25,
+        "lead_snp": "rs9787273",
+        "lead_ba9_nes": 0.2146,
+        "lead_ba9_se": 0.049,
+        "lead_f_stat": 19.17,
+        "max_ba9_log_abf": 7.604,
+        "ot_scz_genetic_score": 0.0,
+        "ot_scz_overall": 0.1149,
+        "instrument_strength": "STRONG_IV"
+      }
+    ],
+    "ba9_blood_power_ratio": 3.255
+  }
+}

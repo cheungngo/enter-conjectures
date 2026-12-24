@@ -193,7 +193,7 @@ def test_09_grader_v215_105b_and_drift25() -> None:
     df_s = pd.read_csv(grader_dir / "study_grades_1541.csv")
     df_c = pd.read_csv(grader_dir / "conjecture_hypothesis_grades_342.csv")
     df_d = pd.read_csv(grader_dir / "legacy_drift_audit.csv")
-    _check((df_s["suite"] == "105B").sum() == 25, "Expected 25 Suite 105B studies in study_grades_1541.csv")
+    _check((df_s["suite"] == "105B").sum() == 25, "Expected 25 Suite 105B studies in study_grades_1728.csv")
     _check((df_c["suite"] == "105B").sum() == 48, "Expected 48 Suite 105B hypotheses in conjecture_hypothesis_grades_342.csv")
     _check("DRIFT-25" in set(df_d["issue_id"]), "Expected DRIFT-25 in legacy_drift_audit.csv")
 

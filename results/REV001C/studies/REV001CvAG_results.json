@@ -1,0 +1,55 @@
+{
+  "study_id": "REV001CvAG",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track VII",
+  "title": "Track VII (REV001CvAG): GSE63726 fractionated rat DEN hepatocytes exhibit >=200 DEGs vs PBS hepatocytes",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H062",
+      "statement": "GSE63726 fractionated rat DEN hepatocytes exhibit >=200 DEGs vs PBS hepatocytes",
+      "metric_name": "vAG_hc_de",
+      "observed_value": "763",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H063",
+      "statement": "GSE63726 fractionated rat DEN non-parenchymal cells exhibit >=100 DEGs vs PBS NPCs",
+      "metric_name": "vAG_npc_de",
+      "observed_value": "235",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H064",
+      "statement": "Fractionated DEN Hepatocyte and NPC responses share substantial concordance (r>=0.30)",
+      "metric_name": "vAG_hc_npc_r",
+      "observed_value": "0.5934",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H065",
+      "statement": "Bulk Rat DEN HCC (GSE182860) correlates positively with isolated DEN Hepatocytes",
+      "metric_name": "vAG_bulk_hc_r",
+      "observed_value": "0.5758",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H066",
+      "statement": "Bulk Rat DEN HCC (GSE182860) correlates positively with isolated DEN NPCs",
+      "metric_name": "vAG_bulk_npc_r",
+      "observed_value": "0.4869",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H069",
+      "statement": "In vivo GSE304540 shows detectable bulk cell-composition proxy shift (|shift|>=0.5)",
+      "metric_name": "comp_shift",
+      "observed_value": "1.757",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "bot_miss_tokens": [],
+  "track_summary_source": "results/track07_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

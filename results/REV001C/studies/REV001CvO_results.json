@@ -1,0 +1,27 @@
+{
+  "study_id": "REV001CvO",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track III",
+  "title": "Track III (REV001CvO): Non-NOC Human NASH (GSE89632) induces strong hepatic reprogramming (>=2,000 DEGs)",
+  "outcome_class": "MIXED_CONCORDANCE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H030",
+      "statement": "Non-NOC Human NASH (GSE89632) induces strong hepatic reprogramming (>=2,000 DEGs)",
+      "metric_name": "vO_nash_de",
+      "observed_value": "6611",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H031",
+      "statement": "Human HCC module signature is distinct from non-NOC NASH (r < 0.40)",
+      "metric_name": "vO_hcc_nash_r",
+      "observed_value": "0.5894",
+      "verdict": "FALSIFIED"
+    }
+  ],
+  "bot_miss_tokens": [],
+  "track_summary_source": "results/track03_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

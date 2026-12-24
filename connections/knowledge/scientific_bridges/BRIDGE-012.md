@@ -1,18 +1,18 @@
-# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene SIRT5 converges across 5 suites (5 studies)
+# BRIDGE-012: Data-Driven Bridge (LINK-20): Atlas v9 target NAMPT (tier UNKNOWN) triangulated across 5 studies
 
-- **Source Connection:** `CONN-00024` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.15` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00365` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.88` | **Priority Score:** `79.55`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SIRT5 across 5 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:NAMPT across 5 suites.
 
 ## Supporting Studies
-- `084CvA` (084C)
-- `084DvA` (084D)
-- `110HvS` (110H)
-- `113AvZ` (113A)
-- `113CvAC` (113C)
+- `082AvD` (082A)
+- `108EvH` (108Ev)
+- `110EvAA` (110E)
+- `111CvF` (111C)
+- `ATLAS_V9` (UNKNOWN)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

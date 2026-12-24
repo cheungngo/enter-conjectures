@@ -1,0 +1,416 @@
+{
+  "study_id": "REV002AvB",
+  "suite": "REV002A",
+  "revision": "REV002A-R1",
+  "version": "1.0.0",
+  "title": "GTEx v2 54-Tissue Co-Expression & MitoCarta 3.0 OXPHOS Partial-Correlation Firewall",
+  "governance": "ENTER-SIS 4.4 / ENTER-KIS 1.1",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "verdict": "PARTIAL",
+  "bot_miss_count": 19,
+  "bot_miss_tokens": [
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5F1A",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5F1B",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5F1C",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5F1D",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5F1E",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5IF1",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5MC1",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5MC2",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5MC3",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5MD",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5ME",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5MF",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5MG",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5MPL",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5PB",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5PD",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5PF",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATP5PO",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    },
+    {
+      "study": "REV002AvB",
+      "entity": "ATPSCKMT",
+      "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+    }
+  ],
+  "master_record": {
+    "study": "REV002AvB",
+    "status": "PARTIAL",
+    "n_tissues": 54,
+    "n_genes_queried": 27,
+    "gavish_donoho_effective_rank": 6,
+    "n_pairs_tested": 5,
+    "n_surviving_oxphos_firewall": 1,
+    "top_pairs": [
+      {
+        "module_A": "HIMS_Cytokines_Receptors",
+        "module_B": "CGRv2_06_Astro_Glu_Redox",
+        "r_raw": -0.3604939453641261,
+        "p_raw": 0.0074110875231019465,
+        "r_oxphos_partial": -0.10427828342550047,
+        "p_oxphos_partial": 0.4530108927242399,
+        "survives_oxphos_firewall": 0
+      },
+      {
+        "module_A": "HIMS_Cytokines_Receptors",
+        "module_B": "CGRv2_02_TrkB_mTOR",
+        "r_raw": -0.2417152894112381,
+        "p_raw": 0.07825706339386204,
+        "r_oxphos_partial": 0.08317047152321923,
+        "p_oxphos_partial": 0.5498984941398745,
+        "survives_oxphos_firewall": 0
+      },
+      {
+        "module_A": "HIMS_Cytokines_Receptors",
+        "module_B": "CONN01_NAD_SARM1_Bioenergetics",
+        "r_raw": -0.5793274216267063,
+        "p_raw": 4.4364709784510715e-06,
+        "r_oxphos_partial": -0.25142817563035535,
+        "p_oxphos_partial": 0.06665932633389554,
+        "survives_oxphos_firewall": 0
+      },
+      {
+        "module_A": "HIMS_Appetite_Metabolic",
+        "module_B": "CGRv2_02_TrkB_mTOR",
+        "r_raw": 0.3155242888502334,
+        "p_raw": 0.02012113040287964,
+        "r_oxphos_partial": 0.573498446241191,
+        "p_oxphos_partial": 5.816270133098849e-06,
+        "survives_oxphos_firewall": 1
+      },
+      {
+        "module_A": "HIMS_Appetite_Metabolic",
+        "module_B": "CGRv2_06_Astro_Glu_Redox",
+        "r_raw": 0.03602011028451707,
+        "p_raw": 0.7959569610116336,
+        "r_oxphos_partial": 0.22640988061775857,
+        "p_oxphos_partial": 0.09970373066441876,
+        "survives_oxphos_firewall": 0
+      }
+    ],
+    "bot_miss": [
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5F1A",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5F1B",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5F1C",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5F1D",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5F1E",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5IF1",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5MC1",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5MC2",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5MC3",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5MD",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5ME",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5MF",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5MG",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5MPL",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5PB",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5PD",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5PF",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5PO",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATPSCKMT",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      }
+    ]
+  },
+  "stage_metrics": {
+    "study": "REV002AvB",
+    "status": "PARTIAL",
+    "n_tissues": 54,
+    "n_genes_queried": 27,
+    "gavish_donoho_effective_rank": 6,
+    "n_pairs_tested": 5,
+    "n_surviving_oxphos_firewall": 1,
+    "top_pairs": [
+      {
+        "module_A": "HIMS_Cytokines_Receptors",
+        "module_B": "CGRv2_06_Astro_Glu_Redox",
+        "r_raw": -0.3604939453641261,
+        "p_raw": 0.0074110875231019465,
+        "r_oxphos_partial": -0.10427828342550047,
+        "p_oxphos_partial": 0.4530108927242399,
+        "survives_oxphos_firewall": 0
+      },
+      {
+        "module_A": "HIMS_Cytokines_Receptors",
+        "module_B": "CGRv2_02_TrkB_mTOR",
+        "r_raw": -0.2417152894112381,
+        "p_raw": 0.07825706339386204,
+        "r_oxphos_partial": 0.08317047152321923,
+        "p_oxphos_partial": 0.5498984941398745,
+        "survives_oxphos_firewall": 0
+      },
+      {
+        "module_A": "HIMS_Cytokines_Receptors",
+        "module_B": "CONN01_NAD_SARM1_Bioenergetics",
+        "r_raw": -0.5793274216267063,
+        "p_raw": 4.4364709784510715e-06,
+        "r_oxphos_partial": -0.25142817563035535,
+        "p_oxphos_partial": 0.06665932633389554,
+        "survives_oxphos_firewall": 0
+      },
+      {
+        "module_A": "HIMS_Appetite_Metabolic",
+        "module_B": "CGRv2_02_TrkB_mTOR",
+        "r_raw": 0.3155242888502334,
+        "p_raw": 0.02012113040287964,
+        "r_oxphos_partial": 0.573498446241191,
+        "p_oxphos_partial": 5.816270133098849e-06,
+        "survives_oxphos_firewall": 1
+      },
+      {
+        "module_A": "HIMS_Appetite_Metabolic",
+        "module_B": "CGRv2_06_Astro_Glu_Redox",
+        "r_raw": 0.03602011028451707,
+        "p_raw": 0.7959569610116336,
+        "r_oxphos_partial": 0.22640988061775857,
+        "p_oxphos_partial": 0.09970373066441876,
+        "survives_oxphos_firewall": 0
+      }
+    ],
+    "bot_miss": [
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5F1A",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5F1B",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5F1C",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5F1D",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5F1E",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5IF1",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5MC1",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5MC2",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5MC3",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5MD",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5ME",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5MF",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5MG",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5MPL",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5PB",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5PD",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5PF",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATP5PO",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      },
+      {
+        "study": "REV002AvB",
+        "entity": "ATPSCKMT",
+        "reason": "GTEX_V8_GENCODE26_UNMAPPED"
+      }
+    ]
+  }
+}

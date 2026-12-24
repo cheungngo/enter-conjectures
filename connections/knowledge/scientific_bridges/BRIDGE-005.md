@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L2_OBSERVATIONAL_ASSOCIATION`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 44 across 30 suites (011C, 011E, 091J, 091K, 091L, 104A, 104B, 104C, 104D, 105A, 105B, 107A)
+- **Matched Live Studies:** 45 across 31 suites (011C, 011E, 091J, 091K, 091L, 104A, 104B, 104C, 104D, 105A, 105B, 107A)
 
 ## Summary
 Integrates sex-stratified bioenergetic divergence, XCI escape genes, and estrogen receptor signaling across psychiatric and neuroimmune suites.
@@ -20,16 +20,16 @@ Integrates sex-stratified bioenergetic divergence, XCI escape genes, and estroge
 - `109DvI` (109D, rigor=S1_GOLD/100.0, finding=A): X-Chromosome Inactivation Escape Specification Curve & XIST-Sex Collinearity Audit
 - `110EvY` (110E, rigor=S1_GOLD/100.0, finding=B): ALS frontal cortex modules exhibit variance-vs-mean heterogeneity (Brown-Forsythe) and sex-stratified architecture alongside MitoCarta 3....
 - `110GvI` (110G, rigor=S1_GOLD/100.0, finding=B): Sex-Dependent Bioenergetics, ER-Mitochondrial Calcium and CNS-Muscle Divergence
-- `111CvD` (111C, rigor=S1_GOLD/100.0, finding=A+): Estrogen Receptor, ER Calcium and Synaptic Plasticity Coupling
-- `112AvJ` (112A, rigor=S1_GOLD/100.0, finding=A+): Live GSE50244 human islets (n=77 HbA1c, age/BMI/sex-adj)
+- `111CvD` (111C, rigor=S1_GOLD/100.0, finding=A+): Estrogen Receptor (GPER1/ESR1/ESR2), ER-Ca2+ Plasticity & GTEx v2 54-Tissue Specificity
+- `111DvB` (111D, rigor=S1_GOLD/100.0, finding=B): Platform, sex & universe audit of inverted ageing signature
 
 ## Contradictory / Opposing Evidence
-- `TENS-0049`
-- `TENS-0075`
-- `TENS-0076`
+- `TENS-0055`
+- `TENS-0080`
+- `TENS-0081`
 
 ## Missing Evidence & Bottlenecks
-- 11 matched studies carry bot_MISS tokens requiring primary artifact resolution
+- 9 matched studies carry bot_MISS tokens requiring primary artifact resolution
 
 ## Alternative Explanations
 - Unequal male/female case-control ratios across public GEO and PGC3 cohorts

@@ -1,0 +1,360 @@
+{
+  "study_id": "REV002AvD",
+  "suite": "REV002A",
+  "revision": "REV002A-R1",
+  "version": "1.0.0",
+  "title": "Whole-Blood MDD Biotypes (GSE98793) & Ex Vivo LPS Bioenergetic Rigidity (GSE19738)",
+  "governance": "ENTER-SIS 4.4 / ENTER-KIS 1.1",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "verdict": "SUPPORTED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "master_record": {
+    "study": "REV002AvD",
+    "status": "SUPPORTED",
+    "gse98793_mdd_n": 128,
+    "gse98793_hims_n": 73,
+    "gse98793_silhouette": 0.3722,
+    "gse98793_sig_modules": 2,
+    "gse98793_results": [
+      {
+        "cohort": "GSE98793_MDD_HIMS_vs_LIMS_LeukocyteAdj",
+        "module": "CGRv2_06_Astro_Glu_Redox",
+        "n": 128,
+        "n_HIMS": 73,
+        "beta_HIMS_cr2": 0.09630374446667812,
+        "se_cr2": 0.059195383278934054,
+        "t_stat": 1.6268793127478554,
+        "p_value": 0.1063219262204194
+      },
+      {
+        "cohort": "GSE98793_MDD_HIMS_vs_LIMS_LeukocyteAdj",
+        "module": "CGRv2_Kennedy_PC_Choline",
+        "n": 128,
+        "n_HIMS": 73,
+        "beta_HIMS_cr2": -0.14320585768174765,
+        "se_cr2": 0.09195360498942529,
+        "t_stat": -1.5573707816916629,
+        "p_value": 0.12195181846097088
+      },
+      {
+        "cohort": "GSE98793_MDD_HIMS_vs_LIMS_LeukocyteAdj",
+        "module": "CONN01_NAD_SARM1_Bioenergetics",
+        "n": 128,
+        "n_HIMS": 73,
+        "beta_HIMS_cr2": 0.07110042227993411,
+        "se_cr2": 0.06529803448341434,
+        "t_stat": 1.0888600681846492,
+        "p_value": 0.2783444182741252
+      },
+      {
+        "cohort": "GSE98793_MDD_HIMS_vs_LIMS_LeukocyteAdj",
+        "module": "MitoCarta3_OXPHOS",
+        "n": 128,
+        "n_HIMS": 73,
+        "beta_HIMS_cr2": 0.13537146787347648,
+        "se_cr2": 0.04694549351508192,
+        "t_stat": 2.8835881303492195,
+        "p_value": 0.0046426936706610205
+      },
+      {
+        "cohort": "GSE98793_MDD_HIMS_vs_LIMS_LeukocyteAdj",
+        "module": "CGRv2_02_TrkB_mTOR",
+        "n": 128,
+        "n_HIMS": 73,
+        "beta_HIMS_cr2": 0.05109615805348207,
+        "se_cr2": 0.05876931550154431,
+        "t_stat": 0.8694359908299322,
+        "p_value": 0.3863021613375278
+      },
+      {
+        "cohort": "GSE98793_MDD_HIMS_vs_LIMS_LeukocyteAdj",
+        "module": "Study082A_MDD_Symptom_Anchors",
+        "n": 128,
+        "n_HIMS": 73,
+        "beta_HIMS_cr2": 0.13717977305152512,
+        "se_cr2": 0.062273799210356785,
+        "t_stat": 2.2028489475668716,
+        "p_value": 0.029468663297913835
+      }
+    ],
+    "gse19738_paired_results": [
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "MDD",
+        "module": "MitoCarta3_OXPHOS",
+        "n_paired_donors": 33,
+        "mean_diff_LPS_minus_Basal": -0.2027413226156656,
+        "cohens_dz": null,
+        "t_stat": -6.053222994104453,
+        "p_value": 9.3054657486145e-07
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "Control",
+        "module": "MitoCarta3_OXPHOS",
+        "n_paired_donors": 32,
+        "mean_diff_LPS_minus_Basal": -0.4377453607998899,
+        "cohens_dz": null,
+        "t_stat": -7.251914826171829,
+        "p_value": 3.7035448053526286e-08
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "MDD",
+        "module": "CGRv2_Kennedy_PC_Choline",
+        "n_paired_donors": 33,
+        "mean_diff_LPS_minus_Basal": -0.15442010345058993,
+        "cohens_dz": null,
+        "t_stat": -2.1466722304637473,
+        "p_value": 0.039501153699512286
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "Control",
+        "module": "CGRv2_Kennedy_PC_Choline",
+        "n_paired_donors": 32,
+        "mean_diff_LPS_minus_Basal": -0.24328547737178857,
+        "cohens_dz": null,
+        "t_stat": -2.677972245141139,
+        "p_value": 0.011739502101664703
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "MDD",
+        "module": "CGRv2_06_Astro_Glu_Redox",
+        "n_paired_donors": 33,
+        "mean_diff_LPS_minus_Basal": 0.4996192394294198,
+        "cohens_dz": null,
+        "t_stat": 6.11634240883546,
+        "p_value": 7.754024129225173e-07
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "Control",
+        "module": "CGRv2_06_Astro_Glu_Redox",
+        "n_paired_donors": 32,
+        "mean_diff_LPS_minus_Basal": 0.29298653162624627,
+        "cohens_dz": null,
+        "t_stat": 2.6266436455328406,
+        "p_value": 0.01328088357534354
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "MDD",
+        "module": "CONN01_NAD_SARM1_Bioenergetics",
+        "n_paired_donors": 33,
+        "mean_diff_LPS_minus_Basal": 0.05882572959531724,
+        "cohens_dz": null,
+        "t_stat": 1.2006404611028736,
+        "p_value": 0.23870325956154226
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "Control",
+        "module": "CONN01_NAD_SARM1_Bioenergetics",
+        "n_paired_donors": 32,
+        "mean_diff_LPS_minus_Basal": -0.12436870496260648,
+        "cohens_dz": null,
+        "t_stat": -2.552435175535485,
+        "p_value": 0.015842952073775594
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "MDD",
+        "module": "HIMS_Cytokines_Receptors",
+        "n_paired_donors": 33,
+        "mean_diff_LPS_minus_Basal": 0.9668972009009703,
+        "cohens_dz": null,
+        "t_stat": 17.96470354378084,
+        "p_value": 2.813621366822522e-18
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "Control",
+        "module": "HIMS_Cytokines_Receptors",
+        "n_paired_donors": 32,
+        "mean_diff_LPS_minus_Basal": 0.8608431332109421,
+        "cohens_dz": null,
+        "t_stat": 13.145703691054331,
+        "p_value": 3.231328152147113e-14
+      }
+    ],
+    "bot_miss": []
+  },
+  "stage_metrics": {
+    "study": "REV002AvD",
+    "status": "SUPPORTED",
+    "gse98793_mdd_n": 128,
+    "gse98793_hims_n": 73,
+    "gse98793_silhouette": 0.3722,
+    "gse98793_sig_modules": 2,
+    "gse98793_results": [
+      {
+        "cohort": "GSE98793_MDD_HIMS_vs_LIMS_LeukocyteAdj",
+        "module": "CGRv2_06_Astro_Glu_Redox",
+        "n": 128,
+        "n_HIMS": 73,
+        "beta_HIMS_cr2": 0.09630374446667812,
+        "se_cr2": 0.059195383278934054,
+        "t_stat": 1.6268793127478554,
+        "p_value": 0.1063219262204194
+      },
+      {
+        "cohort": "GSE98793_MDD_HIMS_vs_LIMS_LeukocyteAdj",
+        "module": "CGRv2_Kennedy_PC_Choline",
+        "n": 128,
+        "n_HIMS": 73,
+        "beta_HIMS_cr2": -0.14320585768174765,
+        "se_cr2": 0.09195360498942529,
+        "t_stat": -1.5573707816916629,
+        "p_value": 0.12195181846097088
+      },
+      {
+        "cohort": "GSE98793_MDD_HIMS_vs_LIMS_LeukocyteAdj",
+        "module": "CONN01_NAD_SARM1_Bioenergetics",
+        "n": 128,
+        "n_HIMS": 73,
+        "beta_HIMS_cr2": 0.07110042227993411,
+        "se_cr2": 0.06529803448341434,
+        "t_stat": 1.0888600681846492,
+        "p_value": 0.2783444182741252
+      },
+      {
+        "cohort": "GSE98793_MDD_HIMS_vs_LIMS_LeukocyteAdj",
+        "module": "MitoCarta3_OXPHOS",
+        "n": 128,
+        "n_HIMS": 73,
+        "beta_HIMS_cr2": 0.13537146787347648,
+        "se_cr2": 0.04694549351508192,
+        "t_stat": 2.8835881303492195,
+        "p_value": 0.0046426936706610205
+      },
+      {
+        "cohort": "GSE98793_MDD_HIMS_vs_LIMS_LeukocyteAdj",
+        "module": "CGRv2_02_TrkB_mTOR",
+        "n": 128,
+        "n_HIMS": 73,
+        "beta_HIMS_cr2": 0.05109615805348207,
+        "se_cr2": 0.05876931550154431,
+        "t_stat": 0.8694359908299322,
+        "p_value": 0.3863021613375278
+      },
+      {
+        "cohort": "GSE98793_MDD_HIMS_vs_LIMS_LeukocyteAdj",
+        "module": "Study082A_MDD_Symptom_Anchors",
+        "n": 128,
+        "n_HIMS": 73,
+        "beta_HIMS_cr2": 0.13717977305152512,
+        "se_cr2": 0.062273799210356785,
+        "t_stat": 2.2028489475668716,
+        "p_value": 0.029468663297913835
+      }
+    ],
+    "gse19738_paired_results": [
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "MDD",
+        "module": "MitoCarta3_OXPHOS",
+        "n_paired_donors": 33,
+        "mean_diff_LPS_minus_Basal": -0.2027413226156656,
+        "cohens_dz": null,
+        "t_stat": -6.053222994104453,
+        "p_value": 9.3054657486145e-07
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "Control",
+        "module": "MitoCarta3_OXPHOS",
+        "n_paired_donors": 32,
+        "mean_diff_LPS_minus_Basal": -0.4377453607998899,
+        "cohens_dz": null,
+        "t_stat": -7.251914826171829,
+        "p_value": 3.7035448053526286e-08
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "MDD",
+        "module": "CGRv2_Kennedy_PC_Choline",
+        "n_paired_donors": 33,
+        "mean_diff_LPS_minus_Basal": -0.15442010345058993,
+        "cohens_dz": null,
+        "t_stat": -2.1466722304637473,
+        "p_value": 0.039501153699512286
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "Control",
+        "module": "CGRv2_Kennedy_PC_Choline",
+        "n_paired_donors": 32,
+        "mean_diff_LPS_minus_Basal": -0.24328547737178857,
+        "cohens_dz": null,
+        "t_stat": -2.677972245141139,
+        "p_value": 0.011739502101664703
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "MDD",
+        "module": "CGRv2_06_Astro_Glu_Redox",
+        "n_paired_donors": 33,
+        "mean_diff_LPS_minus_Basal": 0.4996192394294198,
+        "cohens_dz": null,
+        "t_stat": 6.11634240883546,
+        "p_value": 7.754024129225173e-07
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "Control",
+        "module": "CGRv2_06_Astro_Glu_Redox",
+        "n_paired_donors": 32,
+        "mean_diff_LPS_minus_Basal": 0.29298653162624627,
+        "cohens_dz": null,
+        "t_stat": 2.6266436455328406,
+        "p_value": 0.01328088357534354
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "MDD",
+        "module": "CONN01_NAD_SARM1_Bioenergetics",
+        "n_paired_donors": 33,
+        "mean_diff_LPS_minus_Basal": 0.05882572959531724,
+        "cohens_dz": null,
+        "t_stat": 1.2006404611028736,
+        "p_value": 0.23870325956154226
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "Control",
+        "module": "CONN01_NAD_SARM1_Bioenergetics",
+        "n_paired_donors": 32,
+        "mean_diff_LPS_minus_Basal": -0.12436870496260648,
+        "cohens_dz": null,
+        "t_stat": -2.552435175535485,
+        "p_value": 0.015842952073775594
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "MDD",
+        "module": "HIMS_Cytokines_Receptors",
+        "n_paired_donors": 33,
+        "mean_diff_LPS_minus_Basal": 0.9668972009009703,
+        "cohens_dz": null,
+        "t_stat": 17.96470354378084,
+        "p_value": 2.813621366822522e-18
+      },
+      {
+        "cohort": "GSE19738_ExVivo_LPS",
+        "group": "Control",
+        "module": "HIMS_Cytokines_Receptors",
+        "n_paired_donors": 32,
+        "mean_diff_LPS_minus_Basal": 0.8608431332109421,
+        "cohens_dz": null,
+        "t_stat": 13.145703691054331,
+        "p_value": 3.231328152147113e-14
+      }
+    ],
+    "bot_miss": []
+  }
+}

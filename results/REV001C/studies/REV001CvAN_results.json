@@ -1,0 +1,34 @@
+{
+  "study_id": "REV001CvAN",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track VIII",
+  "title": "Track VIII (REV001CvAN): LODO driver removal preserves >=85% of Rat DEN HCC module signs across NOC-PUBLIC48",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H076",
+      "statement": "LODO driver removal preserves >=85% of Rat DEN HCC module signs across NOC-PUBLIC48",
+      "metric_name": "vAN_rat_lodo",
+      "observed_value": "95.8",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H077",
+      "statement": "LODO driver removal preserves >=75% of Human HCC module signs across NOC-PUBLIC48",
+      "metric_name": "vAN_hum_lodo",
+      "observed_value": "81.2",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H079",
+      "statement": "Caco-2 GSEA pathway leave-one-driver-out stability exceeds 85%",
+      "metric_name": "caco2_lodo",
+      "observed_value": "91.06",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "bot_miss_tokens": [],
+  "track_summary_source": "results/track08_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

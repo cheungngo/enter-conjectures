@@ -1,0 +1,67 @@
+{
+  "study": "REV002BvC",
+  "title": "Appetite Direction & Symptom Polarity Genomics",
+  "track": "Track II",
+  "execution_grade": "E2",
+  "scientific_verdict": "SUPPORTED",
+  "status": "COMPLETED",
+  "primary_hypothesis": "Immunometabolic burden shows asymmetric polarity favoring weight gain/appetite increase over weight loss/appetite decrease.",
+  "metrics": {
+    "nhanes_weight_polarity_cycles": [
+      {
+        "cycle": "2015-2016",
+        "n": 373,
+        "beta_gain_10lb": 0.11187877898934608,
+        "p_gain_10lb": 7.892396714279623e-05,
+        "beta_loss_10lb": -0.025688669867249183,
+        "p_loss_10lb": 0.3674186378524975,
+        "delta_gain_minus_loss": 0.13756744885659525,
+        "z_polarity": 3.443991979367551,
+        "p_polarity": 0.0005731927058339968,
+        "beta_wt_change_lbs": 5.539479131434635,
+        "p_wt_change_lbs": 0.0001350239604393519
+      },
+      {
+        "cycle": "2017-2020",
+        "n": 674,
+        "beta_gain_10lb": 0.07424815678413275,
+        "p_gain_10lb": 0.0003513630547211331,
+        "beta_loss_10lb": -0.005391268552740339,
+        "p_loss_10lb": 0.8031372893474784,
+        "delta_gain_minus_loss": 0.0796394253368731,
+        "z_polarity": 2.662866195377065,
+        "p_polarity": 0.007747821577318768,
+        "beta_wt_change_lbs": 1.6907271318535244,
+        "p_wt_change_lbs": 0.0924268859385294
+      },
+      {
+        "cycle": "2021-2023",
+        "n": 569,
+        "beta_gain_10lb": 0.04809257449976435,
+        "p_gain_10lb": 0.02363247592298256,
+        "beta_loss_10lb": 0.07094038016934137,
+        "p_loss_10lb": 0.0017423976247438017,
+        "delta_gain_minus_loss": -0.022847805669577025,
+        "z_polarity": -0.7383188248019096,
+        "p_polarity": 0.46032072972865334,
+        "beta_wt_change_lbs": -0.17326801852769105,
+        "p_wt_change_lbs": 0.8881597032365227
+      }
+    ],
+    "n_cycles_significant_gain_over_loss": 2,
+    "opentargets_gene_polarity_n": 16,
+    "opentargets_genes_bmi_gt_anorexia": 8
+  },
+  "bot_miss": [
+    "Adams2024_MDD3a_MDD3b_bulk_sumstats:PUBLIC_FILE_UNAVAILABLE"
+  ],
+  "datasets_used": [
+    "NHANES WHQ 2015-2023",
+    "Open Targets Platform v4 GraphQL"
+  ],
+  "enter_packages_used": [
+    "enter_core"
+  ],
+  "notes": "Resolved NHANES DPQ050 directionality using BMI-independent CRP+Insulin score against 1-year weight gain (>=10 lb) vs weight loss (<=-10 lb) across 3 NHANES cycles plus Open Targets v4 genetic polarity.",
+  "timestamp_utc": "2026-12-24T05:56:24.543416+00:00"
+}

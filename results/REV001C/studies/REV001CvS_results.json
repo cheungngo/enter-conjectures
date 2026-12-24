@@ -1,0 +1,41 @@
+{
+  "study_id": "REV001CvS",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track IV",
+  "title": "Track IV (REV001CvS): At least 1 Original 12 NNK gene is among TCGA-LIHC top-200 mutated HCC genes",
+  "outcome_class": "MIXED_CONCORDANCE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H037",
+      "statement": "At least 1 Original 12 NNK gene is among TCGA-LIHC top-200 mutated HCC genes",
+      "metric_name": "vS_orig12_mut_n",
+      "observed_value": "0",
+      "verdict": "FALSIFIED"
+    },
+    {
+      "hypothesis_id": "REV001C-H038",
+      "statement": "At least 1 of the 48 candidates is among TCGA-LIHC top-200 mutated HCC genes",
+      "metric_name": "vS_cand48_mut_n",
+      "observed_value": "1",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H039",
+      "statement": "TCGA-LIHC top-200 mutated genes are enriched among GSE6764 Human HCC DEGs (OR>=1.3, p<0.05)",
+      "metric_name": "vS_or",
+      "observed_value": "1.812",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H040",
+      "statement": "TCGA-LIHC mutated gene DE rate exceeds genome-wide GSE6764 background DE rate",
+      "metric_name": "de_rate_diff",
+      "observed_value": "0.1083",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "bot_miss_tokens": [],
+  "track_summary_source": "results/track04_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

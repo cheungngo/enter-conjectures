@@ -1,0 +1,91 @@
+{
+  "study_id": "CONN01vB",
+  "suite": "CONN01",
+  "title": "Replicative/DNA-Damage Senescence vs. Quiescence Ribo-seq Decoupling (GSE227766)",
+  "datasets": [
+    "GSE227766 (27 STAR RNA/Ribo-seq libraries)",
+    "GSE132007/GSE132008"
+  ],
+  "n_shared_genes_noprolif": 2525,
+  "concordance_EIF5A_DOHH_vs_GSE227766": {
+    "senescence_mean_rho": 0.0962,
+    "senescence_mean_p": 1.2680165416596681e-06,
+    "quiescence_rho": 0.0785,
+    "quiescence_p": 7.78389985292944e-05,
+    "senescence_minus_quiescence_rho": 0.0043,
+    "senescence_minus_quiescence_p": 0.8298233990324465,
+    "r_sen_vs_qui_baseline": 0.5738
+  },
+  "enter_core_steiger_test": {
+    "z": 0.0,
+    "p_value": 0.33547411677916306
+  },
+  "module_senescence_dTE": {
+    "M1_POLYAMINE": {
+      "n_obs": 5,
+      "dTE_IR": 0.341,
+      "dTE_Etop": 0.1515,
+      "dTE_Qui": 0.0816,
+      "dTE_Sen_vs_Qui": 0.1646,
+      "dRNA_IR": 0.2005
+    },
+    "M2_HYPUSINATION": {
+      "n_obs": 2,
+      "dTE_IR": -0.1145,
+      "dTE_Etop": -0.2025,
+      "dTE_Qui": 0.322,
+      "dTE_Sen_vs_Qui": -0.4805,
+      "dRNA_IR": -0.0381
+    },
+    "M3_SOCE_CA2": {
+      "n_obs": 2,
+      "dTE_IR": -0.7374,
+      "dTE_Etop": -0.1164,
+      "dTE_Qui": -0.5028,
+      "dTE_Sen_vs_Qui": 0.0758,
+      "dRNA_IR": -0.9263
+    },
+    "M4_NUCLEAR_PORE": {
+      "n_obs": 4,
+      "dTE_IR": 0.0856,
+      "dTE_Etop": -0.0027,
+      "dTE_Qui": 0.0979,
+      "dTE_Sen_vs_Qui": -0.0564,
+      "dRNA_IR": -1.3605
+    },
+    "M5_SARM1_NAD": {
+      "n_obs": 4,
+      "dTE_IR": 0.1173,
+      "dTE_Etop": -0.0042,
+      "dTE_Qui": 0.1384,
+      "dTE_Sen_vs_Qui": -0.0818,
+      "dRNA_IR": 0.2795
+    },
+    "M6_CCT_NEGCTRL": {
+      "n_obs": 5,
+      "dTE_IR": 0.0727,
+      "dTE_Etop": -0.0472,
+      "dTE_Qui": 0.0027,
+      "dTE_Sen_vs_Qui": 0.01,
+      "dRNA_IR": -0.3649
+    },
+    "M7_ECM_COLLAGEN_POSCTRL": {
+      "n_obs": 4,
+      "dTE_IR": -0.3914,
+      "dTE_Etop": 0.094,
+      "dTE_Qui": -0.1632,
+      "dTE_Sen_vs_Qui": 0.0146,
+      "dRNA_IR": -0.7611
+    },
+    "M9_PROLIFERATION_CTRL": {
+      "n_obs": 5,
+      "dTE_IR": -0.0721,
+      "dTE_Etop": 0.0688,
+      "dTE_Qui": 0.1518,
+      "dTE_Sen_vs_Qui": -0.1535,
+      "dRNA_IR": -2.3691
+    }
+  },
+  "verdict": "REFUTED",
+  "bot_miss_count": 0
+}

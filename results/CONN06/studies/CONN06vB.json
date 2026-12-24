@@ -1,0 +1,133 @@
+{
+  "study_id": "CONN06vB",
+  "title": "Disentangling SENESCENCE <-> CCT_TRIC (CONN-00277, TENS-0021 & TENS-0028)",
+  "status": "SUPPORTED",
+  "tension_resolution": {
+    "tensions_addressed": [
+      "TENS-0021",
+      "TENS-0028",
+      "CONN-00277"
+    ],
+    "mitotic_fibroblast_prolif_cct_rho": 0.7909,
+    "postmitotic_pd_ba9_prolif_cct_rho": 0.1004,
+    "postmitotic_pd_snpc_prolif_cct_rho": 0.1549,
+    "gtex_brain13_arrest_cct_prolif_adj_rho": -0.568,
+    "gtex_brain13_sasp_cct_prolif_adj_rho": -0.2862,
+    "adjudication": "COMPARTMENT_SPLIT_MITOTIC_PROLIFERATION_VS_POSTMITOTIC_PROTEOSTASIS"
+  },
+  "cohort_comparisons": [
+    {
+      "cohort": "GTEx_All_54_Tissues",
+      "n": 54,
+      "rho_prolif_cct": 0.781,
+      "p_prolif_cct": 3.2654034888664626e-12,
+      "rho_arrest_cct_raw": 0.8273,
+      "p_arrest_cct_raw": 1.2457298071307291e-14,
+      "rho_arrest_cct_prolif_adj": 0.5797,
+      "p_arrest_cct_prolif_adj": 4.354428614672489e-06,
+      "rho_sasp_cct_raw": 0.3121,
+      "p_sasp_cct_raw": 0.021605547841074584,
+      "rho_sasp_cct_prolif_adj": 0.1453,
+      "p_sasp_cct_prolif_adj": 0.29432886767707483
+    },
+    {
+      "cohort": "GTEx_PostMitotic_Brain_13",
+      "n": 13,
+      "rho_prolif_cct": 0.9615,
+      "p_prolif_cct": 1.631768081069998e-07,
+      "rho_arrest_cct_raw": 0.8901,
+      "p_arrest_cct_raw": 4.565437440744702e-05,
+      "rho_arrest_cct_prolif_adj": -0.568,
+      "p_arrest_cct_prolif_adj": 0.04285504019054212,
+      "rho_sasp_cct_raw": -0.478,
+      "p_sasp_cct_raw": 0.0984901154163899,
+      "rho_sasp_cct_prolif_adj": -0.2862,
+      "p_sasp_cct_prolif_adj": 0.3432247647498878
+    },
+    {
+      "cohort": "GTEx_Peripheral_NonBrain_41",
+      "n": 41,
+      "rho_prolif_cct": 0.6134,
+      "p_prolif_cct": 2.0048240959013906e-05,
+      "rho_arrest_cct_raw": 0.7718,
+      "p_arrest_cct_raw": 3.476871423234615e-09,
+      "rho_arrest_cct_prolif_adj": 0.6397,
+      "p_arrest_cct_prolif_adj": 6.717596200099074e-06,
+      "rho_sasp_cct_raw": 0.0523,
+      "p_sasp_cct_raw": 0.7455363929964206,
+      "rho_sasp_cct_prolif_adj": 0.1676,
+      "p_sasp_cct_prolif_adj": 0.2949980877843993
+    },
+    {
+      "cohort": "GSE227766_Fibroblast_Senescence",
+      "n": 11,
+      "rho_prolif_cct": 0.7909,
+      "p_prolif_cct": 0.003746082953397406,
+      "rho_arrest_cct_raw": -0.8818,
+      "p_arrest_cct_raw": 0.0003301688021839005,
+      "rho_arrest_cct_prolif_adj": -0.648,
+      "p_arrest_cct_prolif_adj": 0.031072398299133944,
+      "rho_sasp_cct_raw": 0.1364,
+      "p_sasp_cct_raw": 0.6893090205863619,
+      "rho_sasp_cct_prolif_adj": 0.4784,
+      "p_sasp_cct_prolif_adj": 0.1366292836698945
+    },
+    {
+      "cohort": "GSE121212_Skin_AD_Pso",
+      "n": 146,
+      "rho_prolif_cct": 0.6594,
+      "p_prolif_cct": 1.4401169117663961e-19,
+      "rho_arrest_cct_raw": 0.1708,
+      "p_arrest_cct_raw": 0.03926210490895035,
+      "rho_arrest_cct_prolif_adj": 0.1333,
+      "p_arrest_cct_prolif_adj": 0.10860720569282896,
+      "rho_sasp_cct_raw": 0.4806,
+      "p_sasp_cct_raw": 8.305301929181358e-10,
+      "rho_sasp_cct_prolif_adj": 0.2511,
+      "p_sasp_cct_prolif_adj": 0.0022316434893596276
+    },
+    {
+      "cohort": "GSE98774_Skin_AK_Normal",
+      "n": 54,
+      "rho_prolif_cct": 0.8375,
+      "p_prolif_cct": 2.9483542181067073e-15,
+      "rho_arrest_cct_raw": 0.5138,
+      "p_arrest_cct_raw": 7.083018858950566e-05,
+      "rho_arrest_cct_prolif_adj": 0.2245,
+      "p_arrest_cct_prolif_adj": 0.10269479135949351,
+      "rho_sasp_cct_raw": 0.124,
+      "p_sasp_cct_raw": 0.3716939985207095,
+      "rho_sasp_cct_prolif_adj": 0.1097,
+      "p_sasp_cct_prolif_adj": 0.4295223164421942
+    },
+    {
+      "cohort": "GSE68719_Brain_PD_BA9",
+      "n": 73,
+      "rho_prolif_cct": 0.1004,
+      "p_prolif_cct": 0.397905069697416,
+      "rho_arrest_cct_raw": -0.3653,
+      "p_arrest_cct_raw": 0.0014853475543698121,
+      "rho_arrest_cct_prolif_adj": -0.3731,
+      "p_arrest_cct_prolif_adj": 0.0011489914742059864,
+      "rho_sasp_cct_raw": -0.1845,
+      "p_sasp_cct_raw": 0.11820813993246701,
+      "rho_sasp_cct_prolif_adj": -0.1813,
+      "p_sasp_cct_prolif_adj": 0.12476957049349328
+    },
+    {
+      "cohort": "GSE49036_Brain_PD_SNpc",
+      "n": 28,
+      "rho_prolif_cct": 0.1549,
+      "p_prolif_cct": 0.43125528483288955,
+      "rho_arrest_cct_raw": -0.549,
+      "p_arrest_cct_raw": 0.002483246218209008,
+      "rho_arrest_cct_prolif_adj": -0.5705,
+      "p_arrest_cct_prolif_adj": 0.0015247722167498737,
+      "rho_sasp_cct_raw": -0.2791,
+      "p_sasp_cct_raw": 0.1502819874431461,
+      "rho_sasp_cct_prolif_adj": -0.3303,
+      "p_sasp_cct_prolif_adj": 0.08604199349332316
+    }
+  ],
+  "bot_MISS_count": 0
+}

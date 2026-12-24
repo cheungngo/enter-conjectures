@@ -1,0 +1,27 @@
+{
+  "study_id": "REV001CvB",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track I",
+  "title": "Track I (REV001CvB): Empirical null calibration maintains max FPR <= 0.07 across models",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H005",
+      "statement": "Empirical null calibration maintains max FPR <= 0.07 across models",
+      "metric_name": "max_null_fpr",
+      "observed_value": "0.05956",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H006",
+      "statement": "Exact weighted-cov models exhibit zero calibration-drifting models",
+      "metric_name": "null_drift_models",
+      "observed_value": "0",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "bot_miss_tokens": [],
+  "track_summary_source": "results/track01_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

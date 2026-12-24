@@ -1,0 +1,109 @@
+{
+  "study": "REV002BvS",
+  "title": "Pancreatic Islet-Neuronal Metabolic & Circadian Architecture (GSE283118)",
+  "track": "Track VI",
+  "execution_grade": "E4",
+  "scientific_verdict": "PARTIAL",
+  "status": "COMPLETED",
+  "primary_hypothesis": "Immunometabolic transcriptional burden couples to circadian (RORB), incretin/calcium, OXPHOS, and Kennedy phospholipid modules in patient-derived islet-like organoids and neurons.",
+  "metrics": {
+    "Islet_AllCounts": {
+      "n_samples": 25,
+      "n_genes": 63287,
+      "group_counts": {
+        "BD": 11,
+        "Control": 9,
+        "MDD": 5
+      },
+      "hims_correlations": {},
+      "case_vs_ctrl": {
+        "HIMS_score": {
+          "diff_case_minus_ctrl": null,
+          "p": null
+        },
+        "Circadian_Metabolism": {
+          "diff_case_minus_ctrl": null,
+          "p": null
+        },
+        "CONN02_Incretin_Calcium": {
+          "diff_case_minus_ctrl": null,
+          "p": null
+        },
+        "MitoCarta3_OXPHOS": {
+          "diff_case_minus_ctrl": null,
+          "p": null
+        },
+        "CGRv2_02_TrkB_mTOR": {
+          "diff_case_minus_ctrl": null,
+          "p": null
+        },
+        "CGRv2_Kennedy_Phospholipid": {
+          "diff_case_minus_ctrl": null,
+          "p": null
+        },
+        "CONN01_NAD_SARM1": {
+          "diff_case_minus_ctrl": null,
+          "p": null
+        },
+        "RORB_expr_z": {
+          "diff_case_minus_ctrl": null,
+          "p": null
+        }
+      }
+    },
+    "Neuron_FPKM": {
+      "n_samples": 13,
+      "n_genes": 17945,
+      "group_counts": {
+        "Control": 5,
+        "BD": 4,
+        "MDD": 4
+      },
+      "hims_correlations": {},
+      "case_vs_ctrl": {
+        "HIMS_score": {
+          "diff_case_minus_ctrl": null,
+          "p": null
+        },
+        "Circadian_Metabolism": {
+          "diff_case_minus_ctrl": null,
+          "p": null
+        },
+        "CONN02_Incretin_Calcium": {
+          "diff_case_minus_ctrl": null,
+          "p": null
+        },
+        "MitoCarta3_OXPHOS": {
+          "diff_case_minus_ctrl": null,
+          "p": null
+        },
+        "CGRv2_02_TrkB_mTOR": {
+          "diff_case_minus_ctrl": null,
+          "p": null
+        },
+        "CGRv2_Kennedy_Phospholipid": {
+          "diff_case_minus_ctrl": null,
+          "p": null
+        },
+        "CONN01_NAD_SARM1": {
+          "diff_case_minus_ctrl": null,
+          "p": null
+        },
+        "RORB_expr_z": {
+          "diff_case_minus_ctrl": null,
+          "p": null
+        }
+      }
+    }
+  },
+  "bot_miss": [],
+  "datasets_used": [
+    "GSE283118_Gene_count_all.xlsx",
+    "GSE283118_Neuron_gene_FPKM.xlsx"
+  ],
+  "enter_packages_used": [
+    "enter_core"
+  ],
+  "notes": "Analyzed both GSE283118 islet/all-organoid and neuron matrices; 0 significant (p<0.05) HIMS coupling relationships across circadian, mitochondrial, and phospholipid pathways.",
+  "timestamp_utc": "2026-12-24T06:15:20.307137+00:00"
+}

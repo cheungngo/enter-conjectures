@@ -31,9 +31,9 @@ def _check(cond: bool, msg: str) -> None:
 
 def test_01_suite_113c_r2_registered_and_versions():
     _check("113C" in enter_conjectures.__suites__, "113C missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 71, f"Expected 71 suites, got {len(enter_conjectures.__suites__)}")
-    _check(enter_conjectures.__version__ == "79.0.0", f"Expected 79.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures_grader.__version__ == "2.63.0", f"Expected grader 2.63.0, got {enter_conjectures_grader.__version__}")
+    _check(len(enter_conjectures.__suites__) == 82, f"Expected 71 suites, got {len(enter_conjectures.__suites__)}")
+    _check(enter_conjectures.__version__ == "91.0.0", f"Expected 79.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures_grader.__version__ == "2.75.0", f"Expected grader 2.63.0, got {enter_conjectures_grader.__version__}")
 
 
 def test_02_all_53_study_jsons_present_strict_and_non_null_verdicts():
@@ -140,6 +140,6 @@ def test_11_ast_zero_bare_asserts_and_portability():
 
 def test_12_grader_v263_and_drift_73_live_outputs():
     report = (REPO_ROOT / "results" / "grader" / "GRADING_MASTER_REPORT.md").read_text(encoding="utf-8")
-    _check("1,541" in report or "1541" in report, "Grader report missing 1,541 study count")
+    _check("1,553" in report or "1553" in report, "Grader report missing 1,553 study count")
     _check("DRIFT-73" in report, "Grader report missing DRIFT-73")
     _check("113C" in report, "Grader report missing Suite 113C")

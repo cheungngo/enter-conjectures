@@ -190,8 +190,8 @@ def test_16_grader_v256_drift66_and_r2_upgrades():
     from enter_conjectures_grader.extractors import _extract_112d
     from enter_conjectures_grader.atlas_adjudicator import audit_legacy_drift
 
-    _must(ec.__version__ == "79.0.0", f"Expected v78.0.0, got {ec.__version__}")
-    _must(ecg.__version__ == "2.63.0", f"Expected grader v2.59.0, got {ecg.__version__}")
+    _must(ec.__version__ == "91.0.0", f"Expected v78.0.0, got {ec.__version__}")
+    _must(ecg.__version__ == "2.75.0", f"Expected grader v2.59.0, got {ecg.__version__}")
     _must("112D" in ec.__suites__, "112D missing from __suites__")
     recs = _extract_112d(REPO_ROOT)
     _must(len(recs) == 33, f"Expected 33 Suite 112D-R2 records, got {len(recs)}")

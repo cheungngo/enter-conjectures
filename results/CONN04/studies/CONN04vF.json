@@ -1,0 +1,127 @@
+{
+  "study_id": "CONN04vF",
+  "title": "Noncoding RNA (miRNA GSE72962 & lncRNA GSE124439) Regulation of the NMNAT2-SARM1-SIRT5 Axis",
+  "verdict": "SUPPORTED",
+  "gse72962_n_mirnas_tested": 909,
+  "gse72962_n_mirnas_fdr05": 125,
+  "gse72962_canonical_axon_mir_hits": [
+    {
+      "mirna": "hsa-miR-10b-5p",
+      "canonical_family": "miR-10b",
+      "effect": -0.56,
+      "padj": 0.0379
+    },
+    {
+      "mirna": "hsa-miR-124-5p",
+      "canonical_family": "miR-124",
+      "effect": -0.35,
+      "padj": 0.0162
+    },
+    {
+      "mirna": "hsa-miR-132-3p",
+      "canonical_family": "miR-132",
+      "effect": -0.53,
+      "padj": 0.00533
+    },
+    {
+      "mirna": "hsa-miR-132-5p",
+      "canonical_family": "miR-132",
+      "effect": -0.56,
+      "padj": 0.00199
+    },
+    {
+      "mirna": "hsa-miR-212-3p",
+      "canonical_family": "miR-212",
+      "effect": -0.46,
+      "padj": 0.0162
+    },
+    {
+      "mirna": "hsa-miR-212-5p",
+      "canonical_family": "miR-212",
+      "effect": -0.79,
+      "padj": 0.000719
+    },
+    {
+      "mirna": "hsa-miR-29a-3p",
+      "canonical_family": "miR-29a",
+      "effect": 0.21,
+      "padj": 0.0239
+    },
+    {
+      "mirna": "hsa-miR-29b-2-5p",
+      "canonical_family": "miR-29b",
+      "effect": -0.19,
+      "padj": 0.0437
+    },
+    {
+      "mirna": "hsa-miR-29c-5p",
+      "canonical_family": "miR-29c",
+      "effect": -0.34,
+      "padj": 0.00156
+    }
+  ],
+  "gse124439_n_samples": 176,
+  "gse124439_n_lncrna_target_pairs": 36,
+  "gse124439_n_pairs_fdr05": 22,
+  "obs_max_abs_rho": 0.597,
+  "perm_500_p": 0.001996007984031936,
+  "top_lncrna_pairs": [
+    {
+      "lncrna": "MEG3",
+      "target": "SARM1",
+      "spearman_rho": 0.597,
+      "p_value": 2.2465462456240993e-18,
+      "bh_fdr": 8.087566484246757e-17
+    },
+    {
+      "lncrna": "MALAT1",
+      "target": "NMNAT2",
+      "spearman_rho": -0.5857,
+      "p_value": 1.3657317655692701e-17,
+      "bh_fdr": 2.4583171780246863e-16
+    },
+    {
+      "lncrna": "GAS5",
+      "target": "SARM1",
+      "spearman_rho": -0.5652,
+      "p_value": 3.0299019353608857e-16,
+      "bh_fdr": 2.355054743191639e-15
+    },
+    {
+      "lncrna": "MIAT",
+      "target": "SARM1",
+      "spearman_rho": 0.5651,
+      "p_value": 3.0731106242464023e-16,
+      "bh_fdr": 2.355054743191639e-15
+    },
+    {
+      "lncrna": "NEAT1",
+      "target": "SIRT5",
+      "spearman_rho": -0.5647,
+      "p_value": 3.2709093655439434e-16,
+      "bh_fdr": 2.355054743191639e-15
+    },
+    {
+      "lncrna": "TUG1",
+      "target": "SARM1",
+      "spearman_rho": -0.5623,
+      "p_value": 4.609598312195307e-16,
+      "bh_fdr": 2.765758987317184e-15
+    },
+    {
+      "lncrna": "KCNQ1OT1",
+      "target": "NMNAT2",
+      "spearman_rho": -0.5503,
+      "p_value": 2.5591326294196746e-15,
+      "bh_fdr": 1.3161253522729755e-14
+    },
+    {
+      "lncrna": "SNHG1",
+      "target": "SARM1",
+      "spearman_rho": -0.5449,
+      "p_value": 5.343009381740812e-15,
+      "bh_fdr": 2.4043542217833653e-14
+    }
+  ],
+  "bot_miss_tokens": []
+}

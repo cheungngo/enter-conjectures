@@ -1,0 +1,43 @@
+{
+  "study_id": "REV001BvS",
+  "suite": "REV001B",
+  "revision": "REV001B-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "track": "Track III",
+  "title": "Orthogonal Pathology & Clinical Biochemistry Bridge (ALT FC & Repeat 29d bot_MISS)",
+  "outcome_class": "MIXED_CONCORDANCE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001B-H34",
+      "statement": "RLV Single 24h NDEA induces measurable histopathology findings (>=5) and ALT elevation (FC>1.2)",
+      "metric_name": "single24h_alt_fc",
+      "observed_value": "1.487",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001B-H48",
+      "statement": "RLV Repeat 29d ALT fold-change is directly estimable from TG-GATEs biochemistry",
+      "metric_name": "repeat29d_alt_fc",
+      "observed_value": "bot_MISS (NON_FINITE)",
+      "verdict": "INCONCLUSIVE_BOT_MISS"
+    }
+  ],
+  "metrics": {
+    "single24h_path_findings": 10,
+    "repeat29d_path_findings": 5,
+    "single24h_ALT_fc": 1.486772486772487,
+    "repeat29d_ALT_fc": {
+      "status": "bot_MISS",
+      "reasons": [
+        "NON_FINITE"
+      ]
+    }
+  },
+  "bot_miss_tokens": [
+    "bot_MISS [NON_FINITE]: TG-GATEs RLV Repeat 29d ALT FC"
+  ],
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0
+}

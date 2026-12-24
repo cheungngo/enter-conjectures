@@ -1,11 +1,11 @@
-# Programme EC-2026 (`v54.0.0`) Unified Grading Master Report (`grader v2.63.0`)
+# Programme EC-2026 (`v54.0.0`) Unified Grading Master Report (`grader v2.75.0`)
 
-- **Generated (UTC)**: `2026-12-23T16:49:05Z`
+- **Generated (UTC)**: `2026-12-24T06:58:28Z`
 - **Governance**: `ENTER-SIS 4.4` (`TWO_AXIS_DECOUPLING=true`, `BAR_INCREMENT=0`, `bot_MISS != 0.0`)
-- **Total Coverage**: **1541 studies** across **71 suites** (**259** Core v1–v10 + **1282** New v11–v54), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
-- **Legacy & Cross-Suite Drift Issues Flagged**: **73** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 111DvH, 111DvS, 105BvC, 106BvD`)
+- **Total Coverage**: **1728 studies** across **82 suites** (**259** Core v1–v10 + **1469** New v11–v54), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
+- **Legacy & Cross-Suite Drift Issues Flagged**: **85** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 105BvC, 106BvD`)
 
-## 1. Suite-by-Suite Finding Tier Matrix (All 71 Suites, 1541 Studies)
+## 1. Suite-by-Suite Finding Tier Matrix (All 82 Suites, 1728 Studies)
 
 | Suite | Wave | N | A++ | A+ | A | B | C | D | X | U | M | Mean Priority |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -35,8 +35,8 @@
 | **110D** | NEW (v11-v75) | 13 | 0 | 5 | 0 | 3 | 4 | 1 | 0 | 0 | 0 | 74.0 |
 | **111A** | NEW (v11-v75) | 13 | 0 | 7 | 0 | 5 | 0 | 1 | 0 | 0 | 0 | 79.4 |
 | **111B** | NEW (v11-v75) | 12 | 0 | 4 | 1 | 0 | 6 | 0 | 0 | 0 | 1 | 68.2 |
-| **111C** | NEW (v11-v75) | 17 | 0 | 2 | 5 | 6 | 0 | 2 | 0 | 0 | 2 | 73.6 |
-| **111D** | NEW (v11-v75) | 24 | 0 | 3 | 6 | 12 | 0 | 2 | 0 | 0 | 1 | 73.6 |
+| **111C** | NEW (v11-v75) | 17 | 0 | 9 | 0 | 4 | 0 | 2 | 0 | 1 | 1 | 80.4 |
+| **111D** | NEW (v11-v75) | 24 | 0 | 14 | 0 | 9 | 0 | 0 | 0 | 0 | 1 | 81.7 |
 | **106A** | NEW (v11-v75) | 6 | 0 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 84.7 |
 | **105A** | NEW (v11-v75) | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.5 |
 | **105B** | NEW (v11-v75) | 25 | 0 | 14 | 0 | 10 | 0 | 1 | 0 | 0 | 0 | 82.1 |
@@ -80,32 +80,43 @@
 | **109E** | NEW (v11-v75) | 24 | 0 | 5 | 14 | 3 | 0 | 1 | 0 | 0 | 1 | 78.1 |
 | **113B** | NEW (v11-v75) | 13 | 0 | 7 | 3 | 1 | 0 | 2 | 0 | 0 | 0 | 82.9 |
 | **113C** | NEW (v11-v75) | 53 | 0 | 41 | 0 | 0 | 6 | 2 | 0 | 2 | 2 | 82.7 |
+| **REV001** | NEW (v11-v75) | 12 | 0 | 9 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 86.4 |
+| **CONN01** | NEW (v11-v75) | 9 | 0 | 7 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 86.6 |
+| **CONN02** | NEW (v11-v75) | 9 | 0 | 7 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 86.3 |
+| **REV001B** | NEW (v11-v75) | 33 | 0 | 28 | 0 | 0 | 0 | 4 | 0 | 1 | 0 | 86.3 |
+| **CONN03** | NEW (v11-v75) | 9 | 0 | 8 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 87.0 |
+| **REV002A** | NEW (v11-v75) | 9 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.5 |
+| **CONN04** | NEW (v11-v75) | 9 | 0 | 7 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 86.5 |
+| **CONN05** | NEW (v11-v75) | 8 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.8 |
+| **REV002B** | NEW (v11-v75) | 27 | 0 | 16 | 0 | 5 | 0 | 5 | 0 | 0 | 1 | 83.1 |
+| **CONN06** | NEW (v11-v75) | 9 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87.5 |
+| **REV001C** | NEW (v11-v75) | 53 | 0 | 49 | 0 | 0 | 0 | 2 | 0 | 0 | 2 | 86.2 |
 
-## 2. Study-Level Distributions (Axis 1 — All 1541 Studies)
+## 2. Study-Level Distributions (Axis 1 — All 1728 Studies)
 
 | Execution Status | Count | | Audit Status | Count | | Rigor Tier | Count |
 | :--- | ---: | :---: | :--- | ---: | :---: | :--- | ---: |
-| `LIVE_COMPLETE` | 1030 | | `CERTIFIED` | 1459 | | `S1_GOLD` | 1386 |
-| `PARTIAL_BOT_MISS` | 501 | | `GUARDED` | 22 | | `S2_HIGH` | 139 |
-| `STAGED_COLAB` | 10 | | `CAPPED` | 25 | | `S3_STANDARD` | 5 |
+| `LIVE_COMPLETE` | 1180 | | `CERTIFIED` | 1645 | | `S1_GOLD` | 1578 |
+| `PARTIAL_BOT_MISS` | 538 | | `GUARDED` | 22 | | `S2_HIGH` | 131 |
+| `STAGED_COLAB` | 10 | | `CAPPED` | 24 | | `S3_STANDARD` | 5 |
 | | | | `CONFOUNDED` | 13 | | `S5_STAGED_ONLY` | 10 |
-| | | | `UNAUDITED` | 22 | | | |
+| | | | `UNAUDITED` | 24 | | | |
 
-## 3. Finding-Level Tier Totals (All 1541 Studies vs. 1282 New v11–v54 Studies vs. 342 Conjectures)
+## 3. Finding-Level Tier Totals (All 1728 Studies vs. 1469 New v11–v54 Studies vs. 342 Conjectures)
 
-| Finding Tier | All 1541 Studies | New 1282 Studies (`083E`–`011E`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
+| Finding Tier | All 1728 Studies | New 1469 Studies (`083E`–`011E`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
 | :---: | ---: | ---: | ---: |
 | **A++** | 0 | 0 | 0 |
-| **A+** | 646 | 596 | 0 |
-| **A** | 213 | 140 | 180 |
+| **A+** | 821 | 771 | 0 |
+| **A** | 202 | 129 | 180 |
 | **B** | 368 | 337 | 53 |
 | **C** | 107 | 44 | 83 |
-| **D** | 115 | 97 | 5 |
+| **D** | 134 | 116 | 5 |
 | **X** | 20 | 3 | 4 |
-| **U** | 21 | 15 | 10 |
-| **M** | 51 | 50 | 7 |
+| **U** | 23 | 17 | 10 |
+| **M** | 53 | 52 | 7 |
 
-## 4. Spotlight: Top Findings from the 55 New Suites (`083E`–`011E`, 1282 Studies)
+## 4. Spotlight: Top Findings from the 55 New Suites (`083E`–`011E`, 1469 Studies)
 
 | Study | Suite | Tier | Confounder Flag | Novelty | Impact | Robustness | Priority | Claim Summary |
 | :--- | :--- | :---: | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -113,6 +124,7 @@
 | `083FvS` | 083F | **A+** | `PASS` | 92.0 | 92.0 | 98.0 | **94.4** | Human Randomized Arterial Quercetin Trial (GSE278420 Exact 924 Randomization) & Reconciled GTEx |
 | `083FvA` | 083F | **A+** | `PASS` | 92.0 | 92.0 | 97.2 | **94.1** | SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance T |
 | `083FvT` | 083F | **A+** | `PASS` | 84.0 | 92.0 | 98.0 | **92.4** | 10-Vector Skeletal Muscle Resilience Geometry Across 11 Human Cohorts (A, S, E, D, R, I1-I5) &  |
+| `REV001BvT` | REV001B | **A+** | `PASS` | 92.0 | 86.0 | 98.0 | **92.3** | Suite REV001B-R1 (Track IV, FALSIFIED,SUPPORTED): Mgmt-/- DNA-Repair Gating of Mouse Liver NDMA |
 | `083FvN` | 083F | **A+** | `PASS` | 92.0 | 86.0 | 97.2 | **92.0** | Mammalian Comparative Longevity Transcriptomics: PGLS + Body-Mass Adjustment (GSE227359) & Reas |
 | `083GvN` | 083G | **A+** | `PASS` | 92.0 | 86.0 | 97.2 | **92.0** | Cross-Population Genetic (Track 1) & 5-Cohort Molecular Transport (Track 2) [REPLICATED_DIRECTI |
 | `083GvA` | 083G | **A+** | `PASS` | 82.0 | 92.0 | 98.0 | **91.9** | Repeated Disuse Molecular Memory (GSE310344 B -> A1 -> R -> A2 & GSE224900 Bed Rest) [REPLICATE |
@@ -128,7 +140,6 @@
 | `113CvW` | 113C | **A+** | `PASS` | 84.0 | 86.0 | 98.0 | **90.3** | Suite 113C-R2 (Track V, CGR-v2=Initiator): SUPPORTED_REPLICATED [LIVE_GTEX_V2_API + LIVE_ENTER_ |
 | `113CvX` | 113C | **A+** | `PASS` | 84.0 | 86.0 | 98.0 | **90.3** | Suite 113C-R2 (Track V, CGR-v2=Initiator): PARTIALLY_SUPPORTED [R1_AUDITED_GWAS_CROSSWALK + LIV |
 | `113CvY` | 113C | **A+** | `PASS` | 84.0 | 86.0 | 98.0 | **90.3** | Suite 113C-R2 (Track V, CGR-v2=Amplifier): SUPPORTED_REPLICATED [LIVE_GTEX_V2_API + LIVE_ENTER_ |
-| `083FvD` | 083F | **A+** | `PASS` | 84.0 | 86.0 | 97.2 | **90.0** | Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation ( |
 
 ## 5. Sub-Study Conjecture & Hypothesis Ledger (`083H` H01–H17, `109B` H01–H20, `109C` H01–H24 & `109D` C01–C36, 342 Claims)
 
@@ -477,7 +488,7 @@
 | `106B-H47` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Integrated 96-module / 24-axis SCZ Molecular Resilience Atlas synthesizes multi- |
 | `106B-H48` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Two-Axis Automated Grader (S1-S4 x A+-M) and dual-mode pytest verify 100% determ |
 
-## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-73`)
+## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-85`)
 
 | Issue ID | Category | Affected Entity | Severity | Resolution |
 | :--- | :--- | :--- | :---: | :--- |
@@ -554,3 +565,15 @@
 | `DRIFT-71` | `SUITE_113B_R1_PORTABILITY_IMPORT_MKDIR_DUAL_MANIFEST_AND_GRADER_INTEGRATION` | Suite 113B-R1 v2.0.0 (113Bv0 + 113BvA-113BvL, suite_113b/*.py, Programme_113B_12Studies.ipynb, results/113B/SHA256_MANIFEST_113B.json) | **RESOLVED** | Grader v2.61.0 ingests all 13 live Suite 113B-R1 v2.0.0 modules across 1,488 total studies (70 suites, 1,229 new v11-v77 studies) with live enter-connections v1.0.0 indexing. |
 | `DRIFT-72` | `SUITE_113C_R1_BARE_ASSERTS_PORTABILITY_DUAL_MANIFEST_AND_GRADER_INTEGRATION` | Suite 113C-R1 v1.0.0 (113Cv0 + 113CvA-113CvAZ, suite_113c/*.py, Programme_113C_53Studies.ipynb, results/113C/SHA256_MANIFEST_113C.json) | **RESOLVED** | Grader v2.62.0 ingests all 53 live Suite 113C-R1 v1.0.0 studies across 1,541 total studies (71 suites, 1,282 new v11-v78 studies) with live enter-connections v1.0.0 indexing. |
 | `DRIFT-73` | `SUITE_113C_R2_UPGRADE_LIVE_APIS_EXPLICIT_VERDICTS_ZERO_ASSERTS_AND_REGRADING` | Suite 113C-R2 v2.0.0 (113Cv0 + 113CvA-113CvAZ, src/enter_conjectures/suite_113c/, notebooks/Programme_113C_R2_53Studies.ipynb, results/113C/SHA256_MANIFEST_113C_R2.json) | **RESOLVED** | RESOLVED in enter-conjectures v79.0.0 (grader v2.63.0): live re-grading across all 1,541 studies / 71 suites with live enter-connections v1.0.0 indexing and dual-mode pytest verification. |
+| `DRIFT-74` | `SERIES_REV001_NOC_6DATASET_PORTABILITY_BOT_MISS_AND_GRADER_INTEGRATION` | Series REV001 v1.0.0 (REV001vA-REV001vL / NOC-H01..NOC-H12, src/enter_conjectures/suite_rev001/, notebooks/Programme_REV001_NOC_6Dataset_Toxicogenomics.ipynb, results/REV001/SHA256_MANIFEST_REV001.json) | **RESOLVED** | RESOLVED in enter-conjectures v80.0.0 (grader v2.64.0): live grading across all 1,553 studies / 72 suites with live enter-connections v1.0.0 indexing and dual-mode pytest verification. |
+| `DRIFT-75` | `SUITE_CONN01_LINK19_PORTABILITY_PACKAGING_AND_GRADER_INTEGRATION` | Suite CONN01 v1.0.0 (CONN01v0 + CONN01vA-CONN01vH, src/enter_conjectures/suite_conn01/, notebooks/Programme_CONN01_9Studies.ipynb, results/CONN01/SHA256_MANIFEST_CONN01.json) | **RESOLVED** | Packaged src/enter_conjectures/suite_conn01/, scrubbed notebook, added CLI studies/CONN01_run_suite.py and tests/test_suite_conn01.py, graded all 9 studies in enter-conjectures-grader v2.65.0, and ran enter-connections v1.0.0 live. |
+| `DRIFT-76` | `SUITE_CONN02_SRL_DYAD_PORTABILITY_URL_SCRUB_AND_GRADER_INTEGRATION` | Suite CONN02 v1.0.0 (CONN02v0 + CONN02vA-CONN02vH, src/enter_conjectures/suite_conn02/, notebooks/Programme_CONN02_9Studies.ipynb, results/CONN02/SHA256_MANIFEST_CONN02.json) | **RESOLVED** | RESOLVED in enter-conjectures v82.0.0 (grader v2.66.0): live grading across all 1,571 studies / 74 suites with live enter-connections v1.0.0 indexing and dual-mode pytest verification. |
+| `DRIFT-77` | `SUITES_111C_111D_R2_LIVE_UPGRADE_PORTABILITY_AND_GRADER_INTEGRATION` | Suites 111C-R2 (17 studies) & 111D-R2 (24 studies) (src/enter_conjectures/suite_111c/r2/, suite_111d/r2/, results/111C_R2/, results/111D_R2/) | **RESOLVED** | RESOLVED in enter-conjectures v83.0.0 (grader v2.67.0): re-graded 111C-R2 & 111D-R2 in place across all 1,571 studies / 74 suites with live enter-connections v1.0.0 indexing and dual-mode pytest verification. |
+| `DRIFT-78` | `SUITE_REV001B_NOC_RESILIENCE_PORTABILITY_ASSERT_FIX_AND_GRADER_INTEGRATION` | Suite REV001B v1.0.0 (REV001Bv0 + REV001BvA-REV001BvAF, src/enter_conjectures/suite_rev001b/, notebooks/Programme_REV001B_NOC_Molecular_Resilience_Atlas.ipynb, results/REV001B/SHA256_MANIFEST_REV001B.json) | **RESOLVED** | RESOLVED in enter-conjectures v84.0.0 (grader v2.68.0): live grading across all 1,604 studies / 75 suites with live enter-connections v1.0.0 indexing and dual-mode pytest verification. |
+| `DRIFT-79` | `SUITE_CONN03_CD40_NVU_PORTABILITY_URL_SCRUB_AND_GRADER_INTEGRATION` | Suite CONN03 v1.0.0 (CONN03v0 + CONN03vA-CONN03vH, src/enter_conjectures/suite_conn03/, notebooks/Programme_CONN03_9Studies.ipynb, docs/Suite_CONN03_Master_Summary.md) | **RESOLVED** | Extracted and hardened 3 stage modules in src/enter_conjectures/suite_conn03/ with env-configurable tempfile.gettempdir() defaults and main() guards, scrubbed Programme_CONN03_9Studies.ipynb and decoded all 12 URLs in docs/Suite_CONN03_Master_Summary.md, added dual-schema sha256_manifest.json alias (31 sealed files) and studies/CONN03_run_suite.py, added _extract_conn03 in grader v2.69.0 (1,613 studies / 76 suites), rebuilt enter-connections v1.0.0 live, and verified dual-mode pytest. |
+| `DRIFT-80` | `SUITE_REV002A_IMMUNOMETABOLIC_PORTABILITY_PER_STUDY_JSON_AND_GRADER_INTEGRATION` | Suite REV002A v1.0.0 (REV002Av0 + REV002AvA-REV002AvH, src/enter_conjectures/suite_rev002a/, notebooks/Programme_REV002A_9Studies.ipynb, results/REV002A/SHA256_MANIFEST_REV002A.json) | **RESOLVED** | Hardened 3 stage modules in src/enter_conjectures/suite_rev002a/ with env-configurable tempfile.gettempdir() defaults and main() guards, scrubbed Programme_REV002A_9Studies.ipynb and decoded redirect URL in docs/Suite_REV002A_Master_Summary.md, materialized 9 strict RFC-8259 per-study JSONs and dual-schema ENTER-SHA256-MANIFEST/2.0 (42 sealed files + sha256_manifest.json alias), added studies/REV002A_run_suite.py and _extract_rev002a in grader v2.70.0 (1,622 studies / 77 suites), rebuilt enter-connections v1.0.0 live, and verified dual-mode pytest. |
+| `DRIFT-81` | `SUITE_CONN04_ALS_PD_ADJUDICATION_ASSERT_PORTABILITY_AND_GRADER_INTEGRATION` | Suite CONN04 v1.0.0 (CONN04v0 + CONN04vA-CONN04vH, src/enter_conjectures/suite_conn04/, notebooks/Programme_CONN04_9Studies.ipynb, results/CONN04/SHA256_MANIFEST_CONN04.json) | **RESOLVED** | Replaced bare assert with explicit RuntimeError guard; extracted hardened src/enter_conjectures/suite_conn04/ with EC2026_CONN04_* env-configurable paths; scrubbed notebook paths and decoded all 11 redirect URLs in docs/Suite_CONN04_Master_Summary.md; upgraded SHA256_MANIFEST_CONN04.json + sha256_manifest.json alias to dual-schema; wired _extract_conn04 in enter-conjectures-grader v2.71.0 (1,631 studies / 78 suites). |
+| `DRIFT-82` | `SUITE_CONN05_7Q22_EFFECTOR_PORTABILITY_REDIRECT_AND_GRADER_INTEGRATION` | Suite CONN05 v1.0.0 (CONN05v0 + CONN05vA-CONN05vG, src/enter_conjectures/suite_conn05/, notebooks/Programme_CONN05_8Studies.ipynb, results/CONN05/SHA256_MANIFEST_CONN05.json) | **RESOLVED** | Extracted hardened src/enter_conjectures/suite_conn05/ with EC2026_CONN05_* env-configurable paths and main() guards; scrubbed notebook paths and decoded the redirect URL in docs/Suite_CONN05_Master_Summary.md; upgraded SHA256_MANIFEST_CONN05.json + sha256_manifest.json alias to dual-schema; wired _extract_conn05 in enter-conjectures-grader v2.72.0 (1,639 studies / 79 suites). |
+| `DRIFT-83` | `SUITE_REV002B_IMMUNOMETABOLIC_ATLAS_ASSERT_PORTABILITY_AND_GRADER_INTEGRATION` | Suite REV002B v1.0.0 (REV002Bv0 + REV002BvA-REV002BvZ, src/enter_conjectures/suite_rev002b/, notebooks/Programme_REV002B_27Studies.ipynb, results/REV002B/SHA256_MANIFEST_REV002B.json) | **RESOLVED** | Replaced bare assert with explicit RuntimeError guard; moved rev002b_common.py directory creation into lazy ensure_dirs() with EC2026_REV002B_* env-configurable paths across 10 modules in src/enter_conjectures/suite_rev002b/; scrubbed notebook paths; upgraded SHA256_MANIFEST_REV002B.json + sha256_manifest.json alias to dual-schema; wired _extract_rev002b in enter-conjectures-grader v2.73.0 (1,666 studies / 80 suites). |
+| `DRIFT-84` | `SUITE_CONN06_PROLIFERATION_KIS11_PORTABILITY_MANIFEST_AND_GRADER_INTEGRATION` | Suite CONN06 v1.0.0 (CONN06v0 + CONN06vA-CONN06vH, src/enter_conjectures/suite_conn06/, notebooks/Programme_CONN06_9Studies.ipynb, results/CONN06/SHA256_MANIFEST_CONN06.json) | **RESOLVED** | Extracted hardened src/enter_conjectures/suite_conn06/ with EC2026_CONN06_* env-configurable paths and main() guards; scrubbed notebook paths; upgraded SHA256_MANIFEST_CONN06.json + sha256_manifest.json alias to dual-schema; wired _extract_conn06 in enter-conjectures-grader v2.74.0 (1,675 studies / 81 suites). |
+| `DRIFT-85` | `SUITE_REV001C_NOC_ATLAS_ASSERT_PORTABILITY_SHA256_AND_GRADER_INTEGRATION` | Suite REV001C v1.0.0 (REV001Cv0 + REV001CvA-REV001CvAZ, src/enter_conjectures/suite_rev001c/, notebooks/REV001C_NOC_Molecular_Resilience_Atlas_ENTER_SIS44.ipynb, results/REV001C/SHA256_MANIFEST_REV001C.json) | **RESOLVED** | Replaced all 7 bare asserts with explicit RuntimeError guards and routed paths via EC2026_REV001C_* env defaults in src/enter_conjectures/suite_rev001c/; resealed manifests/output_sha256.json on track10_summary.json; scrubbed notebook cell 1; materialized 53 strict RFC-8259 per-study JSONs and dual-schema ENTER-SHA256-MANIFEST/2.0 (110 sealed files + sha256_manifest.json alias); wired _extract_rev001c in enter-conjectures-grader v2.75.0 (1,728 studies / 82 suites). |

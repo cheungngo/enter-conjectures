@@ -1,0 +1,268 @@
+{
+  "study_id": "CONN01vA",
+  "suite": "CONN01",
+  "title": "Codon-Stalling & Translation-Efficiency (dTE) Audit of ORAI1/STIM1 & NUP93 Under EIF5A/DOHH KO",
+  "datasets": [
+    "GSE132007 (RPF)",
+    "GSE132008 (RNA-seq)",
+    "Ensembl GRCh38 CDS"
+  ],
+  "n_expressed_transcripts": 8640,
+  "n_unique_genes": 5492,
+  "eif5a_vs_dohh_concordance": {
+    "pearson_r": 0.8068,
+    "pearson_p": 0.0,
+    "spearman_rho": 0.8004,
+    "spearman_p": 0.0
+  },
+  "polyproline_vs_dTE_panel": {
+    "n_genes": 22,
+    "spearman_rho": 0.0648,
+    "spearman_p": 0.7745084542463526
+  },
+  "module_dTE_summary": {
+    "M1_POLYAMINE": {
+      "n_obs": 3,
+      "dTE_mean": -0.0667,
+      "dTE_EIF5A": 0.0175,
+      "dTE_DOHH": -0.1508,
+      "z_vs_1000null": -0.17,
+      "p_perm_two_sided": 0.86913,
+      "genes_observed": [
+        "ODC1",
+        "SAT1",
+        "SMS"
+      ]
+    },
+    "M2_HYPUSINATION": {
+      "n_obs": 2,
+      "dTE_mean": -0.3175,
+      "dTE_EIF5A": 0.0301,
+      "dTE_DOHH": -0.6651,
+      "z_vs_1000null": -0.697,
+      "p_perm_two_sided": 0.4965,
+      "genes_observed": [
+        "EIF5A",
+        "EIF5A2"
+      ]
+    },
+    "M3_SOCE_CA2": {
+      "n_obs": 2,
+      "dTE_mean": 0.3168,
+      "dTE_EIF5A": 0.4446,
+      "dTE_DOHH": 0.189,
+      "z_vs_1000null": 0.762,
+      "p_perm_two_sided": 0.42857,
+      "genes_observed": [
+        "ATP2A2",
+        "STIM1"
+      ]
+    },
+    "M4_NUCLEAR_PORE": {
+      "n_obs": 5,
+      "dTE_mean": 0.7442,
+      "dTE_EIF5A": 0.7764,
+      "dTE_DOHH": 0.712,
+      "z_vs_1000null": 2.541,
+      "p_perm_two_sided": 0.01199,
+      "genes_observed": [
+        "LMNA",
+        "NUP107",
+        "NUP153",
+        "NUP205",
+        "NUP93"
+      ]
+    },
+    "M5_SARM1_NAD": {
+      "n_obs": 3,
+      "dTE_mean": 0.6602,
+      "dTE_EIF5A": 0.6114,
+      "dTE_DOHH": 0.7089,
+      "z_vs_1000null": 1.756,
+      "p_perm_two_sided": 0.08691,
+      "genes_observed": [
+        "PARP1",
+        "SIRT3",
+        "SIRT5"
+      ]
+    },
+    "M6_CCT_NEGCTRL": {
+      "n_obs": 6,
+      "dTE_mean": 0.3848,
+      "dTE_EIF5A": 0.337,
+      "dTE_DOHH": 0.4327,
+      "z_vs_1000null": 1.468,
+      "p_perm_two_sided": 0.14685,
+      "genes_observed": [
+        "CCT2",
+        "CCT4",
+        "CCT5",
+        "CCT6A",
+        "CCT7",
+        "TCP1"
+      ]
+    },
+    "M7_ECM_COLLAGEN_POSCTRL": {
+      "n_obs": 1,
+      "status": "bot_MISS[UNDERPOWERED_MODULE]"
+    },
+    "M8_CGR01_NMDA_AMPA": {
+      "n_obs": 3,
+      "dTE_mean": -0.4496,
+      "dTE_EIF5A": -0.436,
+      "dTE_DOHH": -0.4633,
+      "z_vs_1000null": -1.179,
+      "p_perm_two_sided": 0.23477,
+      "genes_observed": [
+        "GRIN1",
+        "GRIN2B",
+        "SYNGAP1"
+      ]
+    },
+    "M9_PROLIFERATION_CTRL": {
+      "n_obs": 4,
+      "dTE_mean": 0.6361,
+      "dTE_EIF5A": 0.5335,
+      "dTE_DOHH": 0.7387,
+      "z_vs_1000null": 1.962,
+      "p_perm_two_sided": 0.04496,
+      "genes_observed": [
+        "AURKB",
+        "CCNB1",
+        "PCNA",
+        "TOP2A"
+      ]
+    },
+    "MITOCARTA_OXPHOS": {
+      "n_obs": 73,
+      "dTE_mean": -0.5387,
+      "dTE_EIF5A": -0.5005,
+      "dTE_DOHH": -0.5768,
+      "z_vs_1000null": -7.015,
+      "p_perm_two_sided": 0.001,
+      "genes_observed": [
+        "ACAD9",
+        "AIFM1",
+        "ATP5F1A",
+        "ATP5IF1",
+        "ATP5MC1",
+        "ATP5ME",
+        "ATP5MG",
+        "ATP5PB",
+        "ATP5PD",
+        "ATP5PF",
+        "ATP5PO",
+        "ATPAF1",
+        "ATPSCKMT",
+        "BCS1L",
+        "CEP89",
+        "COA4",
+        "COA5",
+        "COA6",
+        "COA7",
+        "COX10",
+        "COX14",
+        "COX15",
+        "COX16",
+        "COX20",
+        "COX7A2",
+        "COX7C",
+        "COX8A",
+        "DMAC2",
+        "DMAC2L",
+        "ECSIT",
+        "HCCS",
+        "HIGD1A",
+        "HIGD2A",
+        "LYRM2",
+        "LYRM7",
+        "MT-ATP6",
+        "MT-CO2",
+        "MT-ND4L",
+        "NDUFA8",
+        "NDUFAB1",
+        "NDUFAF1",
+        "NDUFAF2",
+        "NDUFAF3",
+        "NDUFAF5",
+        "NDUFAF6",
+        "NDUFAF8",
+        "NDUFB1",
+        "NDUFB10",
+        "NDUFB4",
+        "NDUFB5",
+        "NDUFB6",
+        "NDUFB8",
+        "NDUFS2",
+        "NDUFS6",
+        "NDUFS8",
+        "NDUFV2",
+        "NUBPL",
+        "PET100",
+        "PET117",
+        "SCO1",
+        "SDHA",
+        "SDHAF1",
+        "SDHAF2",
+        "SDHAF4",
+        "SDHB",
+        "TIMM21",
+        "TMEM126A",
+        "TMEM126B",
+        "UQCC1",
+        "UQCC3",
+        "UQCR11",
+        "UQCRC2",
+        "UQCRH"
+      ]
+    }
+  },
+  "key_gene_dTE": {
+    "ODC1": {
+      "dTE_EIF5A": 0.4055,
+      "dTE_DOHH": 0.6954,
+      "dTE_mean": 0.5505,
+      "dRNA_mean": 0.0637,
+      "percentile_genome": 80.06
+    },
+    "DHPS": "bot_MISS[BELOW_EXPRESSION_THRESHOLD]",
+    "DOHH": "bot_MISS[BELOW_EXPRESSION_THRESHOLD]",
+    "EIF5A": {
+      "dTE_EIF5A": -0.3357,
+      "dTE_DOHH": -0.6752,
+      "dTE_mean": -0.5054,
+      "dRNA_mean": -0.8387,
+      "percentile_genome": 21.6
+    },
+    "ORAI1": "bot_MISS[BELOW_EXPRESSION_THRESHOLD]",
+    "ORAI2": "bot_MISS[BELOW_EXPRESSION_THRESHOLD]",
+    "STIM1": {
+      "dTE_EIF5A": 0.1338,
+      "dTE_DOHH": -0.524,
+      "dTE_mean": -0.1951,
+      "dRNA_mean": 0.6958,
+      "percentile_genome": 41.17
+    },
+    "STIM2": "bot_MISS[BELOW_EXPRESSION_THRESHOLD]",
+    "NUP93": {
+      "dTE_EIF5A": 0.4874,
+      "dTE_DOHH": 0.3534,
+      "dTE_mean": 0.4204,
+      "dRNA_mean": 0.4252,
+      "percentile_genome": 74.56
+    },
+    "NUP153": {
+      "dTE_EIF5A": 1.5221,
+      "dTE_DOHH": 1.3509,
+      "dTE_mean": 1.4365,
+      "dRNA_mean": -0.1361,
+      "percentile_genome": 97.78
+    },
+    "SARM1": "bot_MISS[BELOW_EXPRESSION_THRESHOLD]",
+    "NMNAT2": "bot_MISS[BELOW_EXPRESSION_THRESHOLD]",
+    "COL1A1": "bot_MISS[BELOW_EXPRESSION_THRESHOLD]",
+    "CCT3": "bot_MISS[BELOW_EXPRESSION_THRESHOLD]"
+  },
+  "verdict": "SUPPORTED",
+  "bot_miss_count": 9
+}

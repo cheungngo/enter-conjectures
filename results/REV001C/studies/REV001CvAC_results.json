@@ -1,0 +1,34 @@
+{
+  "study_id": "REV001CvAC",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track VI",
+  "title": "Track VI (REV001CvAC): Metabolic/zonation modules show strong spatial autocorrelation under NDMA (median I >= 0.30)",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H056",
+      "statement": "Metabolic/zonation modules show strong spatial autocorrelation under NDMA (median I >= 0.30)",
+      "metric_name": "vAC_zon_mi",
+      "observed_value": "0.5341",
+      "verdict": "EXPLORATORY_ONLY"
+    },
+    {
+      "hypothesis_id": "REV001C-H057",
+      "statement": "Injury/ECM remodeling modules show elevated spatial autocorrelation under NDMA (median I >= 0.20)",
+      "metric_name": "vAC_inj_mi",
+      "observed_value": "0.3364",
+      "verdict": "EXPLORATORY_ONLY"
+    },
+    {
+      "hypothesis_id": "REV001C-H058",
+      "statement": "Metabolic zonation Moran's I exceeds injury remodeling Moran's I (zonation baseline effect)",
+      "metric_name": "zon_minus_inj",
+      "observed_value": "0.1978",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "bot_miss_tokens": [],
+  "track_summary_source": "results/track06_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

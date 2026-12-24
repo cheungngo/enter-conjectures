@@ -1,0 +1,43 @@
+{
+  "study_id": "REV001CvY",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track V",
+  "title": "Track V (REV001CvY): Open TG-GATEs Single 24h NDEA shows concordant histopathology findings (>=5)",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H045",
+      "statement": "Open TG-GATEs Single 24h NDEA shows concordant histopathology findings (>=5)",
+      "metric_name": "vY_path",
+      "observed_value": "10",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H046",
+      "statement": "Open TG-GATEs Single 24h NDEA elevates serum ALT (FC > 1.2)",
+      "metric_name": "vY_alt",
+      "observed_value": "1.487",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H047",
+      "statement": "PHH cell viability correlates inversely with transcriptional DE burden (rho <= -0.5)",
+      "metric_name": "vY_viab_rho",
+      "observed_value": "-1",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H050",
+      "statement": "TG-GATEs Repeat 29d ALT fold-change is directly estimable from public biochemistry",
+      "metric_name": "rep29_alt",
+      "observed_value": "bot_MISS (MISSING)",
+      "verdict": "INCONCLUSIVE_BOT_MISS"
+    }
+  ],
+  "bot_miss_tokens": [
+    "bot_MISS[REV001C-H050:rep29_alt]"
+  ],
+  "track_summary_source": "results/track05_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

@@ -1,0 +1,107 @@
+{
+  "study_id": "CONN01vF",
+  "suite": "CONN01",
+  "title": "Human Skeletal Muscle NMN RCT (GSE157988) Paired Donor Contrast, TOST & Driver Removal",
+  "datasets": [
+    "GSE157988 (Human NMN RCT)",
+    "GSE255551 (Quarantined: Rat ENSRNOG)"
+  ],
+  "n_paired_nmn_basal": 23,
+  "n_paired_placebo_basal": 0,
+  "module_nmn_paired_results": {
+    "M1_POLYAMINE": {
+      "n_genes": 8,
+      "n_paired_nmn_donors": 23,
+      "mean_diff_post_minus_pre": 0.0578,
+      "cohen_dz": 0.1344,
+      "paired_p_enter_cell": 0.5258431674704709,
+      "tost_p_pm05SD": 0.0467,
+      "tost_null_equivalent": 1,
+      "top1_driver": "SAT1",
+      "mean_diff_after_top1_removal": 0.0018,
+      "p_after_top1_removal": 0.9840325525724771
+    },
+    "M2_HYPUSINATION": {
+      "n_genes": 4,
+      "n_paired_nmn_donors": 23,
+      "mean_diff_post_minus_pre": -0.0697,
+      "cohen_dz": -0.0967,
+      "paired_p_enter_cell": 0.6475140015183782,
+      "tost_p_pm05SD": 0.033,
+      "tost_null_equivalent": 1,
+      "top1_driver": "DHPS",
+      "mean_diff_after_top1_removal": 0.1151,
+      "p_after_top1_removal": 0.46559130197320353
+    },
+    "M3_SOCE_CA2": {
+      "n_genes": 7,
+      "n_paired_nmn_donors": 23,
+      "mean_diff_post_minus_pre": 0.2157,
+      "cohen_dz": 0.4364,
+      "paired_p_enter_cell": 0.048107544742827406,
+      "tost_p_pm05SD": 0.3816,
+      "tost_null_equivalent": 0,
+      "top1_driver": "ORAI2",
+      "mean_diff_after_top1_removal": 0.1489,
+      "p_after_top1_removal": 0.15001516477877383
+    },
+    "M4_NUCLEAR_PORE": {
+      "n_genes": 7,
+      "n_paired_nmn_donors": 23,
+      "mean_diff_post_minus_pre": 0.1359,
+      "cohen_dz": 0.1854,
+      "paired_p_enter_cell": 0.38349626390849734,
+      "tost_p_pm05SD": 0.0728,
+      "tost_null_equivalent": 0,
+      "top1_driver": "LMNB1",
+      "mean_diff_after_top1_removal": 0.0836,
+      "p_after_top1_removal": 0.6084652833527799
+    },
+    "M5_SARM1_NAD": {
+      "n_genes": 6,
+      "n_paired_nmn_donors": 23,
+      "mean_diff_post_minus_pre": 0.1667,
+      "cohen_dz": 0.3094,
+      "paired_p_enter_cell": 0.1520158663485851,
+      "tost_p_pm05SD": 0.1853,
+      "tost_null_equivalent": 0,
+      "top1_driver": "PARP1",
+      "mean_diff_after_top1_removal": 0.1075,
+      "p_after_top1_removal": 0.3753801476667109
+    },
+    "M6_CCT_NEGCTRL": {
+      "n_genes": 8,
+      "n_paired_nmn_donors": 23,
+      "mean_diff_post_minus_pre": -0.0669,
+      "cohen_dz": -0.0784,
+      "paired_p_enter_cell": 0.7106120994609157,
+      "tost_p_pm05SD": 0.0277,
+      "tost_null_equivalent": 1,
+      "top1_driver": "CCT7",
+      "mean_diff_after_top1_removal": -0.0384,
+      "p_after_top1_removal": 0.8320589447553949
+    },
+    "M7_ECM_COLLAGEN_POSCTRL": {
+      "n_genes": 7,
+      "n_paired_nmn_donors": 23,
+      "mean_diff_post_minus_pre": 0.9094,
+      "cohen_dz": 0.8251,
+      "paired_p_enter_cell": 0.0006698457223954181,
+      "tost_p_pm05SD": 0.9334,
+      "tost_null_equivalent": 0,
+      "top1_driver": "COL1A1",
+      "mean_diff_after_top1_removal": 0.8804,
+      "p_after_top1_removal": 0.0008551322682594047
+    }
+  },
+  "gse255551_species_quarantine": {
+    "first_gene_id": "ENSRNOG00000046319",
+    "detected_species": "Rattus norvegicus (ENSRNOG)",
+    "human_direct_use": 0,
+    "status": "bot_MISS[SPECIES_MISMATCH_RAT_ENSRNOG_QUARANTINED]"
+  },
+  "n_modules_surviving_driver_removal": 1,
+  "n_modules_tost_null_equivalent": 3,
+  "verdict": "REFUTED",
+  "bot_miss_count": 1
+}

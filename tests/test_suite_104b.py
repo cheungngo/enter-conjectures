@@ -122,9 +122,9 @@ def test_104b_cli_verify_and_summary() -> None:
 def test_104b_grader_v2_27_0_integration() -> None:
     from enter_conjectures_grader import __version__ as gver, audit_legacy_drift, extract_all_studies
 
-    _check(gver == "2.63.0", f"Expected grader v2.27.0, got {gver}")
+    _check(gver == "2.75.0", f"Expected grader v2.27.0, got {gver}")
     studies = extract_all_studies(REPO)
-    _check(len(studies) == 1541, f"Expected 1351 studies, got {len(studies)}")
+    _check(len(studies) == 1728, f"Expected 1351 studies, got {len(studies)}")
     s_104b = [s for s in studies if s.suite == "104B"]
     _check(len(s_104b) == 25, f"Expected 25 Suite 104B studies, got {len(s_104b)}")
     _check(all(s.has_live_data and s.has_sha256_manifest for s in s_104b), "All 25 104B studies must have live data & SHA-256 manifest")

@@ -1,0 +1,91 @@
+{
+  "study": "REV002BvH",
+  "title": "Cell-Type-Specific Regulatory Architecture (Dense DICE, OneK1K & Microglia eQTLs)",
+  "track": "Track III",
+  "execution_grade": "E4",
+  "scientific_verdict": "SUPPORTED",
+  "status": "COMPLETED",
+  "primary_hypothesis": "Primary immunometabolic-depression loci exhibit active cis-regulatory eQTLs within purified immune and microglia cell populations.",
+  "metrics": {
+    "n_gene_celltype_pairs": 17,
+    "n_hits_p_lt_1e4": 7,
+    "n_unique_loci_p_lt_1e4": 5,
+    "cell_types_queried": [
+      "OneK1K_CD4_TEM",
+      "OneK1K_pDC",
+      "Schmiedel_2018_CD4_T-cell_anti-CD3-CD28",
+      "Schmiedel_2018_Th2_memory",
+      "Sun_2018_plasma"
+    ],
+    "top_hits": [
+      {
+        "gene": "IL6ST",
+        "cell_type": "Sun_2018_plasma",
+        "min_p": 4.96597e-32,
+        "beta": 0.334895,
+        "rsid": "rs397959521"
+      },
+      {
+        "gene": "SLC25A12",
+        "cell_type": "Schmiedel_2018_CD4_T-cell_anti-CD3-CD28",
+        "min_p": 1.7841e-17,
+        "beta": -0.982653,
+        "rsid": "rs10201430"
+      },
+      {
+        "gene": "LIMD1",
+        "cell_type": "Schmiedel_2018_Th2_memory",
+        "min_p": 1.87163e-12,
+        "beta": -0.688956,
+        "rsid": "rs1318992"
+      },
+      {
+        "gene": "IRS1",
+        "cell_type": "Schmiedel_2018_Th2_memory",
+        "min_p": 1.40899e-08,
+        "beta": 1.57427,
+        "rsid": "rs35699614"
+      },
+      {
+        "gene": "LEPR",
+        "cell_type": "Schmiedel_2018_Th2_memory",
+        "min_p": 5.23919e-07,
+        "beta": -0.804691,
+        "rsid": "rs7534350"
+      },
+      {
+        "gene": "LIMD1",
+        "cell_type": "Schmiedel_2018_CD4_T-cell_anti-CD3-CD28",
+        "min_p": 9.75571e-06,
+        "beta": 0.656938,
+        "rsid": "rs397763942"
+      },
+      {
+        "gene": "SLC25A12",
+        "cell_type": "Schmiedel_2018_Th2_memory",
+        "min_p": 8.79006e-05,
+        "beta": -1.57113,
+        "rsid": "rs200201394"
+      },
+      {
+        "gene": "IL6ST",
+        "cell_type": "OneK1K_CD4_TEM",
+        "min_p": 0.000487696,
+        "beta": 0.165869,
+        "rsid": "rs318803"
+      }
+    ]
+  },
+  "bot_miss": [
+    "Bryois2022_Full_Dense_8CellType_Download:PUBLIC_FILE_UNAVAILABLE"
+  ],
+  "datasets_used": [
+    "eQTL Catalogue FTP Tabix (DICE, OneK1K, Young Microglia)"
+  ],
+  "enter_packages_used": [
+    "enter_core",
+    "enter_coloc"
+  ],
+  "notes": "Dense Tabix cell-type cis-eQTL scan across 5 purified cell populations confirmed p<1e-4 regulation in 5/7 primary loci.",
+  "timestamp_utc": "2026-12-24T06:02:33.650817+00:00"
+}

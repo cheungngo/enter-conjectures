@@ -1,0 +1,102 @@
+{
+  "study_id": "111DvW",
+  "suite_id": "111D-R2",
+  "version": "2.0.0",
+  "title": "Leakage-free external transfer & enter_prs stacking geometry audit",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "enter_genomics_packages_verified": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_twas": "3.1.0",
+    "enter_mr": "1.0.0",
+    "enter_fmap": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0",
+    "enter_prs": "0.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "cgr_enter": "8.1.0"
+  },
+  "r1_baseline_status": "RESULT_VALIDATED",
+  "r2_live_upgrades": {
+    "enter_prs_stacking_geometry": {
+      "condition_number": 2727.6936298540145,
+      "min_eigenvalue": 0.004118169069234671,
+      "bounded_loss_tv_bound": 0.15
+    },
+    "enter_prs_external_transfer": [
+      {
+        "train": "GSE53987_PFC",
+        "test": "GSE21138",
+        "auroc": 0.7011,
+        "n_test": 59
+      },
+      {
+        "train": "GSE53987_PFC",
+        "test": "GSE17612",
+        "auroc": 0.6149,
+        "n_test": 51
+      },
+      {
+        "train": "GSE53987_PFC",
+        "test": "GSE21935",
+        "auroc": 0.6705,
+        "n_test": 42
+      },
+      {
+        "train": "GSE21138",
+        "test": "GSE53987_PFC",
+        "auroc": 0.6877,
+        "n_test": 34
+      },
+      {
+        "train": "GSE21138",
+        "test": "GSE17612",
+        "auroc": 0.5186,
+        "n_test": 51
+      },
+      {
+        "train": "GSE21138",
+        "test": "GSE21935",
+        "auroc": 0.5881,
+        "n_test": 42
+      },
+      {
+        "train": "GSE17612",
+        "test": "GSE53987_PFC",
+        "auroc": 0.4737,
+        "n_test": 34
+      },
+      {
+        "train": "GSE17612",
+        "test": "GSE21138",
+        "auroc": 0.5126,
+        "n_test": 59
+      },
+      {
+        "train": "GSE17612",
+        "test": "GSE21935",
+        "auroc": 0.7895,
+        "n_test": 42
+      },
+      {
+        "train": "GSE21935",
+        "test": "GSE53987_PFC",
+        "auroc": 0.4947,
+        "n_test": 34
+      },
+      {
+        "train": "GSE21935",
+        "test": "GSE21138",
+        "auroc": 0.5517,
+        "n_test": 59
+      },
+      {
+        "train": "GSE21935",
+        "test": "GSE17612",
+        "auroc": 0.7407,
+        "n_test": 51
+      }
+    ]
+  }
+}

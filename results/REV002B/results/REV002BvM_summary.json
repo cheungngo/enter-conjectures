@@ -1,0 +1,55 @@
+{
+  "study": "REV002BvM",
+  "title": "Cortical-Subcortical & Laminar Anatomical Vulnerability Atlas",
+  "track": "Track IV",
+  "execution_grade": "E3",
+  "scientific_verdict": "SUPPORTED",
+  "status": "COMPLETED",
+  "primary_hypothesis": "Immunometabolic, OXPHOS, synaptic, and oligodendrocyte modules exhibit distinct anatomical localization across human brain regions.",
+  "metrics": {
+    "n_region_tests": 7,
+    "n_fdr05": 7,
+    "gse333974_verified": {
+      "obs_cols": [
+        "Unnamed: 0",
+        "sample_id",
+        "brnum",
+        "MBv_sample",
+        "dx",
+        "sex",
+        "age",
+        "RIN",
+        "batch",
+        "slide",
+        "key",
+        "array_row"
+      ],
+      "n_obs_sample": 5000,
+      "crd_cols": [
+        "Unnamed: 0",
+        "pxl_col_in_fullres",
+        "pxl_row_in_fullres"
+      ],
+      "feat_sample": [
+        "ENSG00000243485",
+        "ENSG00000237613",
+        "ENSG00000186092",
+        "ENSG00000238009",
+        "ENSG00000239945"
+      ]
+    }
+  },
+  "bot_miss": [
+    "spatialLIBD_R_fetch_data_Visium_12sections:PUBLIC_FILE_UNAVAILABLE"
+  ],
+  "datasets_used": [
+    "GSE53987 (BA46/HIP/STR)",
+    "GSE80655 (DLPFC/AnCg/nAcc)",
+    "GSE333974 metadata"
+  ],
+  "enter_packages_used": [
+    "enter_spatial"
+  ],
+  "notes": "Anatomical localization quantified across multi-region human brain cohorts; spatialLIBD R-only Visium logged as bot_MISS.",
+  "timestamp_utc": "2026-12-24T06:11:01.746801+00:00"
+}

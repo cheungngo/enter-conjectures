@@ -1,0 +1,176 @@
+{
+  "study_id": "CONN04vG",
+  "title": "Translational Tractability (Open Targets v4), ClinicalTrials.gov v2, OpenFDA FAERS True-PS & NMN RCT Audit",
+  "verdict": "SUPPORTED",
+  "opentargets_n_targets": 10,
+  "opentargets_n_small_molecule_tractable": 6,
+  "opentargets_targets": [
+    {
+      "symbol": "SARM1",
+      "ensembl_id": "ENSG00000004139",
+      "n_associated_diseases": 230,
+      "clinical_tractable": false,
+      "small_molecule_tractable": true,
+      "n_tractability_buckets": 5
+    },
+    {
+      "symbol": "NAMPT",
+      "ensembl_id": "ENSG00000105835",
+      "n_associated_diseases": 879,
+      "clinical_tractable": true,
+      "small_molecule_tractable": true,
+      "n_tractability_buckets": 10
+    },
+    {
+      "symbol": "NMNAT2",
+      "ensembl_id": "ENSG00000157064",
+      "n_associated_diseases": 583,
+      "clinical_tractable": false,
+      "small_molecule_tractable": false,
+      "n_tractability_buckets": 2
+    },
+    {
+      "symbol": "SIRT5",
+      "ensembl_id": "ENSG00000124523",
+      "n_associated_diseases": 473,
+      "clinical_tractable": false,
+      "small_molecule_tractable": true,
+      "n_tractability_buckets": 6
+    },
+    {
+      "symbol": "STMN2",
+      "ensembl_id": "ENSG00000104435",
+      "n_associated_diseases": 227,
+      "clinical_tractable": false,
+      "small_molecule_tractable": false,
+      "n_tractability_buckets": 4
+    },
+    {
+      "symbol": "UNC13A",
+      "ensembl_id": "ENSG00000130477",
+      "n_associated_diseases": 143,
+      "clinical_tractable": false,
+      "small_molecule_tractable": false,
+      "n_tractability_buckets": 4
+    },
+    {
+      "symbol": "C9orf72",
+      "ensembl_id": "ENSG00000147894",
+      "n_associated_diseases": 1057,
+      "clinical_tractable": false,
+      "small_molecule_tractable": true,
+      "n_tractability_buckets": 5
+    },
+    {
+      "symbol": "TARDBP",
+      "ensembl_id": "ENSG00000120948",
+      "n_associated_diseases": 2289,
+      "clinical_tractable": false,
+      "small_molecule_tractable": false,
+      "n_tractability_buckets": 4
+    },
+    {
+      "symbol": "SIRT3",
+      "ensembl_id": "ENSG00000142082",
+      "n_associated_diseases": 808,
+      "clinical_tractable": false,
+      "small_molecule_tractable": true,
+      "n_tractability_buckets": 6
+    },
+    {
+      "symbol": "NMNAT1",
+      "ensembl_id": "ENSG00000173614",
+      "n_associated_diseases": 1178,
+      "clinical_tractable": false,
+      "small_molecule_tractable": true,
+      "n_tractability_buckets": 4
+    }
+  ],
+  "clinicaltrials_v2": [
+    {
+      "query_key": "SARM1",
+      "total_trials": 0
+    },
+    {
+      "query_key": "nicotinamide_riboside_neuro",
+      "total_trials": 13
+    },
+    {
+      "query_key": "nicotinamide_mononucleotide",
+      "total_trials": 51
+    },
+    {
+      "query_key": "riluzole_ALS",
+      "total_trials": 96
+    },
+    {
+      "query_key": "edaravone_ALS",
+      "total_trials": 24
+    }
+  ],
+  "openfda_faers_true_ps": [
+    {
+      "drug": "riluzole",
+      "total_reports": 1902,
+      "sampled": 100,
+      "true_ps_n": 68,
+      "true_ps_rate": 0.68,
+      "target_ae_all": 6,
+      "target_ae_true_ps": 2,
+      "status": "AUDITED_TRUE_PS"
+    },
+    {
+      "drug": "edaravone",
+      "total_reports": 1051,
+      "sampled": 100,
+      "true_ps_n": 26,
+      "true_ps_rate": 0.26,
+      "target_ae_all": 7,
+      "target_ae_true_ps": 4,
+      "status": "AUDITED_TRUE_PS"
+    },
+    {
+      "drug": "nicotinamide",
+      "total_reports": 6280,
+      "sampled": 100,
+      "true_ps_n": 4,
+      "true_ps_rate": 0.04,
+      "target_ae_all": 12,
+      "target_ae_true_ps": 0,
+      "status": "AUDITED_TRUE_PS"
+    },
+    {
+      "drug": "levodopa",
+      "total_reports": 62984,
+      "sampled": 100,
+      "true_ps_n": 36,
+      "true_ps_rate": 0.36,
+      "target_ae_all": 12,
+      "target_ae_true_ps": 6,
+      "status": "AUDITED_TRUE_PS"
+    },
+    {
+      "drug": "sarm1",
+      "total_reports": 0,
+      "sampled": 0,
+      "true_ps_n": null,
+      "true_ps_rate": null,
+      "status": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:sarm1]"
+    }
+  ],
+  "gse157988_nmn_rct": {
+    "status": "SUMMARY_TABLE_PARSED",
+    "n_nad_genes": 8,
+    "cols_sample": [
+      "Symbol",
+      "NMN_11A_Basal_S91",
+      "NMN_11A_Insulin_S48",
+      "NMN_11C_Basal_S15",
+      "NMN_11C_Insulin_S44",
+      "NMN_12A_Basal_S49"
+    ]
+  },
+  "bot_miss_tokens": [
+    "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:sarm1]"
+  ]
+}

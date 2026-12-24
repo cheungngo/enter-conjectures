@@ -1,0 +1,34 @@
+{
+  "study_id": "REV001CvAK",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track VIII",
+  "title": "Track VIII (REV001CvAK): PHH MNU top-200 signature is NOC-specific (<50% overlap with APAP/Tunicamycin)",
+  "outcome_class": "MIXED_CONCORDANCE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H071",
+      "statement": "PHH MNU top-200 signature is NOC-specific (<50% overlap with APAP/Tunicamycin)",
+      "metric_name": "vAK_mimic",
+      "observed_value": "90.5",
+      "verdict": "FALSIFIED"
+    },
+    {
+      "hypothesis_id": "REV001C-H072",
+      "statement": "Tunicamycin ER stress alone mimics >50% of top-200 PHH MNU genes",
+      "metric_name": "tun_mimic",
+      "observed_value": "80.5",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H080",
+      "statement": "In vivo RLV NDEA vs Bone Marrow negative control shows near-zero concordance (r<0.10)",
+      "metric_name": "bm_neg_r",
+      "observed_value": "0.01358",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "bot_miss_tokens": [],
+  "track_summary_source": "results/track08_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

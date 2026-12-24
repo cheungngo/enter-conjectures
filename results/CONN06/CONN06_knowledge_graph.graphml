@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="edge" attr.name="relation" attr.type="string"/>
+<key id="d0" for="node" attr.name="node_type" attr.type="string"/>
+<graph edgedefault="directed"><node id="CONN06_SUITE">
+  <data key="d0">Suite</data>
+</node>
+<node id="CONN-00056">
+  <data key="d0">ConfounderBridge</data>
+</node>
+<node id="CONN-00277">
+  <data key="d0">BiologicalBridge</data>
+</node>
+<node id="CONN-00238">
+  <data key="d0">BiologicalBridge</data>
+</node>
+<node id="TENS-0021">
+  <data key="d0">Tension</data>
+</node>
+<node id="TENS-0028">
+  <data key="d0">Tension</data>
+</node>
+<node id="TENS-0027">
+  <data key="d0">Tension</data>
+</node>
+<node id="TENS-0007">
+  <data key="d0">Tension</data>
+</node>
+<node id="TENS-0008">
+  <data key="d0">Tension</data>
+</node>
+<node id="TENS-0013">
+  <data key="d0">Tension</data>
+</node>
+<node id="TENS-0005">
+  <data key="d0">Tension</data>
+</node>
+<node id="PROLIFERATION">
+  <data key="d0">ConfounderModule</data>
+</node>
+<node id="SENESCENCE_ARREST">
+  <data key="d0">Module</data>
+</node>
+<node id="SENESCENCE_SASP">
+  <data key="d0">Module</data>
+</node>
+<node id="CCT_TRIC">
+  <data key="d0">Module</data>
+</node>
+<node id="QUIESCENCE">
+  <data key="d0">Module</data>
+</node>
+<node id="BRCA1">
+  <data key="d0">Gene</data>
+</node>
+<node id="BARD1">
+  <data key="d0">Gene</data>
+</node>
+<node id="HDAC1">
+  <data key="d0">Gene</data>
+</node>
+<node id="ABAT">
+  <data key="d0">Gene</data>
+</node>
+<node id="LEUKOCYTE_FIREWALL">
+  <data key="d0">ConfounderModule</data>
+</node>
+<node id="ENTER_KIS_1_1">
+  <data key="d0">SchemaUpgrade</data>
+</node>
+<node id="BOT_MISS_BENCHMARK">
+  <data key="d0">GovernanceAudit</data>
+</node>
+<node id="GSE121212">
+  <data key="d0">Dataset</data>
+</node>
+<node id="GSE98774">
+  <data key="d0">Dataset</data>
+</node>
+<node id="GSE227766">
+  <data key="d0">Dataset</data>
+</node>
+<node id="GSE68719">
+  <data key="d0">Dataset</data>
+</node>
+<node id="GSE49036">
+  <data key="d0">Dataset</data>
+</node>
+<node id="GSE53987">
+  <data key="d0">Dataset</data>
+</node>
+<node id="GSE35069">
+  <data key="d0">Dataset</data>
+</node>
+<edge source="CONN06_SUITE" target="CONN-00056">
+  <data key="d1">AUDITS</data>
+</edge>
+<edge source="CONN06_SUITE" target="BOT_MISS_BENCHMARK">
+  <data key="d1">QUANTIFIES</data>
+</edge>
+<edge source="CONN06_SUITE" target="ENTER_KIS_1_1">
+  <data key="d1">DELIVERS</data>
+</edge>
+<edge source="CONN-00056" target="PROLIFERATION">
+  <data key="d1">DRIVEN_BY</data>
+</edge>
+<edge source="CONN-00277" target="SENESCENCE_ARREST">
+  <data key="d1">LINKS</data>
+</edge>
+<edge source="CONN-00277" target="CCT_TRIC">
+  <data key="d1">LINKS</data>
+</edge>
+<edge source="CONN-00238" target="BRCA1">
+  <data key="d1">LINKS</data>
+</edge>
+<edge source="CONN-00238" target="BARD1">
+  <data key="d1">LINKS</data>
+</edge>
+<edge source="TENS-0021" target="CCT_TRIC">
+  <data key="d1">RESOLVED_BY_COMPARTMENT_SPLIT</data>
+</edge>
+<edge source="TENS-0028" target="SENESCENCE_SASP">
+  <data key="d1">RESOLVED_BY_COMPARTMENT_SPLIT</data>
+</edge>
+<edge source="TENS-0027" target="QUIESCENCE">
+  <data key="d1">CONFIRMED_NON_REPLICATION</data>
+</edge>
+<edge source="TENS-0007" target="BRCA1">
+  <data key="d1">ADJUDICATED</data>
+</edge>
+<edge source="TENS-0008" target="BARD1">
+  <data key="d1">ADJUDICATED</data>
+</edge>
+<edge source="TENS-0013" target="HDAC1">
+  <data key="d1">BLOOD_COMPOSITION_VULNERABLE</data>
+</edge>
+<edge source="TENS-0005" target="ABAT">
+  <data key="d1">CNS_INTRINSIC_GABAERGIC</data>
+</edge>
+<edge source="PROLIFERATION" target="GSE121212">
+  <data key="d1">ATTENUATES_MITOTIC</data>
+</edge>
+<edge source="PROLIFERATION" target="GSE98774">
+  <data key="d1">ATTENUATES_MITOTIC</data>
+</edge>
+<edge source="PROLIFERATION" target="GSE227766">
+  <data key="d1">ATTENUATES_MITOTIC</data>
+</edge>
+<edge source="PROLIFERATION" target="GSE68719">
+  <data key="d1">NULL_IN_POSTMITOTIC</data>
+</edge>
+<edge source="PROLIFERATION" target="GSE49036">
+  <data key="d1">NULL_IN_POSTMITOTIC</data>
+</edge>
+<edge source="SENESCENCE_ARREST" target="CCT_TRIC">
+  <data key="d1">POSTMITOTIC_PROTEOSTASIS_COUPLED</data>
+</edge>
+<edge source="BRCA1" target="BARD1">
+  <data key="d1">POSTMITOTIC_COEXPRESSED_WITH_MITOTIC_SPILLOVER</data>
+</edge>
+<edge source="HDAC1" target="LEUKOCYTE_FIREWALL">
+  <data key="d1">CONFOUNDED_IN_BLOOD</data>
+</edge>
+<edge source="ABAT" target="GSE53987">
+  <data key="d1">TESTED_IN</data>
+</edge>
+<edge source="LEUKOCYTE_FIREWALL" target="GSE35069">
+  <data key="d1">CALIBRATED_BY</data>
+</edge>
+</graph></graphml>

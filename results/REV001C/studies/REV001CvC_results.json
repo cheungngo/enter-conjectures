@@ -1,0 +1,27 @@
+{
+  "study_id": "REV001CvC",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track I",
+  "title": "Track I (REV001CvC): Cohort independence audit identifies >=3 genuinely independent external pairs",
+  "outcome_class": "MIXED_CONCORDANCE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H007",
+      "statement": "Cohort independence audit identifies >=3 genuinely independent external pairs",
+      "metric_name": "indep_pairs",
+      "observed_value": "3",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H008",
+      "statement": "Caco-2 GSE20993 & GSE14284 represent independent external lab replication",
+      "metric_name": "shared_maastricht",
+      "observed_value": "True",
+      "verdict": "INVALIDATED_PROVENANCE"
+    }
+  ],
+  "bot_miss_tokens": [],
+  "track_summary_source": "results/track01_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

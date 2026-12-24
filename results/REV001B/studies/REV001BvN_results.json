@@ -1,0 +1,44 @@
+{
+  "study_id": "REV001BvN",
+  "suite": "REV001B",
+  "revision": "REV001B-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "track": "Track III",
+  "title": "Independent External Big Blue Rat RNA-seq (GSE304540) Liver vs Bone Marrow Replication",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001B-H27",
+      "statement": "Independent Big Blue rat liver RNA-seq (GSE304540) replicates TG-GATEs RLV NDEA at Hallmark level (r>=0.50)",
+      "metric_name": "tg_vs_gse304540_liver_pw_r",
+      "observed_value": "0.6196",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001B-H28",
+      "statement": "External GSE304540 replication is liver-specific (Liver r > Bone Marrow r + 0.15)",
+      "metric_name": "liver_minus_bm_r",
+      "observed_value": "0.177",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001B-H29",
+      "statement": "Repeat-dose TG-GATEs RLV NDEA correlates even more strongly with GSE304540 28d liver RNA-seq than Single-dose",
+      "metric_name": "repeat_minus_single_ext_r",
+      "observed_value": "0.1346",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "metrics": {
+    "liver_de_fdr05": 209,
+    "bm_de_fdr05": 53,
+    "liver_pw_r": 0.6195975654880093,
+    "repeat_liver_r": 0.32523603517125255,
+    "bm_r": 0.013575555930127825
+  },
+  "bot_miss_tokens": [],
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0
+}

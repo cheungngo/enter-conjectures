@@ -1,0 +1,30 @@
+{
+  "study_id": "REV001BvU",
+  "suite": "REV001B",
+  "revision": "REV001B-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "track": "Track IV",
+  "title": "Visium Spatial Transcriptomics Lobular Autocorrelation under NDMA (GSE332601, Descriptive n=1/arm)",
+  "outcome_class": "DESCRIPTIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001B-H38",
+      "statement": "NDMA increases spatial autocorrelation (Visium Moran's I) of NOC modules >=2x vs Saline (descriptive n=1/arm)",
+      "metric_name": "visium_morans_ratio",
+      "observed_value": "5.658",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "metrics": {
+    "spots_ndma": 3554,
+    "spots_saline": 3906,
+    "median_morans_I_ndma": 0.2013854488753741,
+    "median_morans_I_saline": 0.03559599474670676,
+    "max_morans_I_ndma": 0.5945433154772222
+  },
+  "bot_miss_tokens": [],
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0
+}

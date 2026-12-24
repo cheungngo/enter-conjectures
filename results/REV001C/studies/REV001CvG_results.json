@@ -1,0 +1,34 @@
+{
+  "study_id": "REV001CvG",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track II",
+  "title": "Track II (REV001CvG): Repair-competent WT mice resolve acute Day1 DEGs (>500) down to <=10 by Month10",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H015",
+      "statement": "Repair-competent WT mice resolve acute Day1 DEGs (>500) down to <=10 by Month10",
+      "metric_name": "vG_wt_m10_sig",
+      "observed_value": "0",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H016",
+      "statement": "Mgmt-/- mice retain >=300 DEGs at Month10 (DNA-repair gated molecular memory)",
+      "metric_name": "vG_mgmt_m10_sig",
+      "observed_value": "503",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H017",
+      "statement": "Mgmt-/- retains >=500 DEGs at Week10 intermediate recovery checkpoint",
+      "metric_name": "vG_mgmt_w10_sig",
+      "observed_value": "956",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "bot_miss_tokens": [],
+  "track_summary_source": "results/track02_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

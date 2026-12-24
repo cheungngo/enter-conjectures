@@ -1,0 +1,65 @@
+{
+  "study_id": "111DvV",
+  "suite_id": "111D-R2",
+  "version": "2.0.0",
+  "title": "Antipsychotic confounding (enter_core L1000 reversal) & CGR-v2 guards",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "enter_genomics_packages_verified": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_twas": "3.1.0",
+    "enter_mr": "1.0.0",
+    "enter_fmap": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0",
+    "enter_prs": "0.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "cgr_enter": "8.1.0"
+  },
+  "r1_baseline_status": "RESULT_VALIDATED",
+  "r2_live_upgrades": {
+    "antipsychotic_l1000_reversal_live": {
+      "Clozapine": {
+        "gse": "GSE6467",
+        "n_drug": 20,
+        "n_ctrl": 10,
+        "n_shared_genes": 11060,
+        "spearman_rho_vs_scz_pfc": 0.018766660399107914,
+        "p_value": 0.048430048217306516,
+        "enter_core_l1000_reversal": "Result(value=L1000Out(score=Lifted(_value=0.00039542694181555484, reasons=frozenset()), sign_convention=<L1000SignConvention.NEGATIVE_IS_REVERSAL: 'NEGATIVE_IS_REVERSAL'>, delta=2.0, n_aligned=11060, n_signature=11060, coverage=1.0, n_landmark=11060, n_inferred=0, p_compound_null=None, p_gene_vif_null=None, vif=None), flags=(), provenance=Provenance(claim_id='PERTURBATION.L1000', function='enter_core.perturbation.l1000.score_l1000_reversal', enter_core_version='2.1.0', params=mappingproxy({'delta': 2.0, 'sign_convention': 'NEGATIVE_IS_REVERSAL', 'min_n_obs': 10, 'min_coverage': 0.5, 'inter_gene_corr': 0.0}), seed_lineage=None, input_digests=mappingproxy({}), rubric=DocumentaryRubric(method_id='PERTURBATION.L1000', scope_code='ESTABLISHED_METHOD', scope_statement='Huber L1000 connectivity reversal (negative = reversal, delta = 2.0) with compound primary null and VIF gene-sampling null.', non_transfer_statement='Transcriptomic reversal in cell lines does not establish in vivo clinical efficacy.'), upstream_nodes=()), schema='enter_core/l1000@1')",
+        "cgr_v2_pillar": "Guard_Atypical_AP_Ctrl"
+      },
+      "Haloperidol": {
+        "gse": "GSE6511",
+        "n_drug": 6,
+        "n_ctrl": 3,
+        "n_shared_genes": 3,
+        "spearman_rho_vs_scz_pfc": -0.5,
+        "p_value": 0.6666666666666667,
+        "enter_core_l1000_reversal": "Result(value=L1000Out(score=Lifted(_value=None, reasons=frozenset({<MissingReason.LOW_COVERAGE: 'LOW_COVERAGE'>})), sign_convention=<L1000SignConvention.NEGATIVE_IS_REVERSAL: 'NEGATIVE_IS_REVERSAL'>, delta=2.0, n_aligned=3, n_signature=3, coverage=1.0, n_landmark=3, n_inferred=0, p_compound_null=None, p_gene_vif_null=None, vif=None), flags=(), provenance=Provenance(claim_id='PERTURBATION.L1000', function='enter_core.perturbation.l1000.score_l1000_reversal', enter_core_version='2.1.0', params=mappingproxy({'delta': 2.0, 'min_n_obs': 10, 'min_coverage': 0.5}), seed_lineage=None, input_digests=mappingproxy({}), rubric=DocumentaryRubric(method_id='PERTURBATION.L1000', scope_code='ESTABLISHED_METHOD', scope_statement='Huber L1000 connectivity reversal (negative = reversal, delta = 2.0) with compound primary null and VIF gene-sampling null.', non_transfer_statement='Transcriptomic reversal in cell lines does not establish in vivo clinical efficacy.'), upstream_nodes=()), schema='enter_core/l1000@1')",
+        "cgr_v2_pillar": "Guard_D2_AP_Ctrl"
+      }
+    },
+    "cgr_v2_pillar_map": {
+      "Memantine_NMDAR_Mod": "P1_Glutamate_NMDAR",
+      "Sarcosine_GlyT1i": "P1_Glutamate_NMDAR",
+      "Riluzole_Glu_Mod": "P1_Glutamate_NMDAR",
+      "NAC_N_Acetylcysteine": "P2_Redox_GSH_NRF2",
+      "Sulforaphane_NRF2_Act": "P2_Redox_GSH_NRF2",
+      "Parthenolide_NFkB_Inh": "P3_NVU_Microglia_NFkB",
+      "Minocycline_Microglia_Mod": "P3_NVU_Microglia_NFkB",
+      "Citicoline_CDP_Choline": "P4_Myelin_Membrane_Oligo",
+      "Lithium_GSK3b_Wnt_Stabilizer": "P4_Myelin_Membrane_Oligo",
+      "XAV939_TNKS_Inhibitor": "P4_Myelin_Membrane_Oligo",
+      "CGR_v2_Core_Memantine_NAC_Sarcosine": "P1+P2_CGRv2_Core",
+      "CGR_v2_Plus_Lithium_Minocycline": "P1+P2+P3+P4_CGRv2_Full",
+      "Sirolimus_Plus_Lithium_Rescue": "P4+Guard_Rescue_Ctrl",
+      "Sirolimus_mTOR_Inh_BackfireCtrl": "Guard_mTOR_LTP_BackfireCtrl",
+      "Haloperidol_D2_Antag_Ctrl": "Guard_D2_AP_Ctrl",
+      "Clozapine_Atypical_Ctrl": "Guard_Atypical_AP_Ctrl",
+      "Olanzapine_Atypical_Ctrl": "Guard_Atypical_AP_Ctrl",
+      "LPS_ProInflammatory_NegCtrl": "Guard_Inflam_NegCtrl"
+    }
+  }
+}

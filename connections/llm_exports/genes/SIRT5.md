@@ -1,5 +1,5 @@
 # Gene Context Pack: SIRT5 (`GENE:SIRT5`)
-- Studies: 5 | Suites: 5
+- Studies: 8 | Suites: 6
 
 ## Claims
 - `CLM-084CvA-000` (084CvA/084C): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=B+, bot_MISS=2)', 'title': 'Covariance-Corrected Subtype TWAS, LOO-SIRT5 Ablation & Ancestry Audit'}` [dir=NULL_OR_REFUTED, grade=D, ceiling=Observational public-cohort inference]
@@ -12,3 +12,9 @@
 - `CLM-113AvZ-001` (113AvZ/113A): IMPLICATED_IN_STUDY_FINDING `{'study_id': '113AvZ', 'summary': 'PASS (113A-R1, ENTER-SIS 4.4, Rigor=B, Evidence=E2, verdicts=PARTIALLY_SUPPORTED)'}` [dir=DIRECTION_UNSPECIFIED, grade=B, ceiling=Observational public-cohort inference]
 - `CLM-113CvAC-000` (113CvAC/113C): REPORTS_PRIMARY_FINDING `{'summary': 'Suite 113C-R2 (Track VI, CGR-v2=Permissive): CONTEXT_DEPENDENT [LIVE_GEO_FRESH_PARSE(GSE68719) + LIVE_GTEX_V2_54TISSUE]', 'title': 'SIRT5 & CCT/TRiC Chaperonin (C10) Stage- and Lineage-Dependent Remodeling'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
 - `CLM-113CvAC-001` (113CvAC/113C): IMPLICATED_IN_STUDY_FINDING `{'study_id': '113CvAC', 'summary': 'Suite 113C-R2 (Track VI, CGR-v2=Permissive): CONTEXT_DEPENDENT [LIVE_GEO_FRESH_PARSE(GSE68719) + LIVE_GTEX_V2_54TISSUE]'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-CONN04vC-000` (CONN04vC/CONN04): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN04 (CONN04vC, ALS-PD Bioenergetic Adjudication): SUPPORTED (bot_MISS=6)', 'title': 'Resolving TENS-0015 (SIRT5: 084DvA vs 084CvA): 54-Tissue Covariance Audit, LOO-SIRT5 & Bryois sc-eQTL'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-CONN04vC-001` (CONN04vC/CONN04): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN04vC', 'summary': 'Suite CONN04 (CONN04vC, ALS-PD Bioenergetic Adjudication): SUPPORTED (bot_MISS=6)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-CONN04vD-000` (CONN04vD/CONN04): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN04 (CONN04vD, ALS-PD Bioenergetic Adjudication): SUPPORTED (bot_MISS=0)', 'title': 'SIRT5 x CCT/TRiC Chaperonin Coupling Across PD Braak SNpc, BA9, ALS Cortex & Midbrain snRNA-seq'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-CONN04vD-001` (CONN04vD/CONN04): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN04vD', 'summary': 'Suite CONN04 (CONN04vD, ALS-PD Bioenergetic Adjudication): SUPPORTED (bot_MISS=0)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-CONN04vF-000` (CONN04vF/CONN04): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN04 (CONN04vF, ALS-PD Bioenergetic Adjudication): SUPPORTED (bot_MISS=0)', 'title': 'Noncoding RNA (miRNA GSE72962 & lncRNA GSE124439) Regulation of the NMNAT2-SARM1-SIRT5 Axis'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-CONN04vF-001` (CONN04vF/CONN04): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN04vF', 'summary': 'Suite CONN04 (CONN04vF, ALS-PD Bioenergetic Adjudication): SUPPORTED (bot_MISS=0)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

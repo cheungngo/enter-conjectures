@@ -1,0 +1,50 @@
+{
+  "study_id": "REV001BvB",
+  "suite": "REV001B",
+  "revision": "REV001B-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "track": "Track I",
+  "title": "Per-Fold Recomputed TMM+voom LOBO & True LORO Refitting Audit",
+  "outcome_class": "MIXED_CONCORDANCE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "NOC-H02",
+      "statement": "DDIT4 retains >=5/6 LOBO significance in SFL after per-fold TMM+voom refitting",
+      "metric_name": "ddit4_sfl_lobo_hits",
+      "observed_value": "0",
+      "verdict": "FALSIFIED"
+    },
+    {
+      "hypothesis_id": "NOC-H03",
+      "statement": "DDIT4 retains >=5/6 LOBO significance in 3'DGE after per-fold TMM+voom refitting",
+      "metric_name": "ddit4_dge_lobo_hits",
+      "observed_value": "0",
+      "verdict": "FALSIFIED"
+    },
+    {
+      "hypothesis_id": "REV001B-H14",
+      "statement": "Per-fold recomputed LOBO preserves >=95% directional sign stability across AALE genes",
+      "metric_name": "recomputed_lobo_sign_pct",
+      "observed_value": "98.61",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001B-H15",
+      "statement": "True LORO refitting reveals non-zero directional instability (<100% sign agreement)",
+      "metric_name": "loro_sign_pct",
+      "observed_value": "87.5",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "metrics": {
+    "recomputed_lobo_sign_pct": 98.61111111111111,
+    "ddit4_sfl_lobo": 0,
+    "ddit4_dge_lobo": 0,
+    "loro_sign_pct": 87.5
+  },
+  "bot_miss_tokens": [],
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0
+}

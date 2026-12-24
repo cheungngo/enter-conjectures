@@ -1,4 +1,4 @@
-# All Negative & Refuted Findings Context Pack (135 studies)
+# All Negative & Refuted Findings Context Pack (154 studies)
 
 - `108CvT` (108Cv, finding=X, rigor=S1_GOLD): Suite 108Cv Multi-Cohort Study (108CvT)
 - `108FvH` (108F, finding=D, rigor=S1_GOLD): Suite 108F Study (108FvH)
@@ -55,10 +55,8 @@
 - `110BvI` (110B, finding=D, rigor=S1_GOLD): Alzheimer's Epigenetic Remodelling and Subtelomeric Vulnerability
 - `110DvD` (110D, finding=D, rigor=S1_GOLD): ALS-Depression Shared Genetic Architecture and Locus-Level Colocalization
 - `111AvB` (111A, finding=D, rigor=S1_GOLD): Time-Dependent Estradiol Transcriptional Response and Equivalence in Human Cerebral Organoids
-- `111CvE` (111C, finding=D, rigor=S1_GOLD): Mitochondrial RNA Maintenance and Respiratory Coordination
-- `111CvH` (111C, finding=D, rigor=S1_GOLD): CCT/TRiC Chaperonin and Proteostasis Coordination
-- `111DvH` (111D, finding=D, rigor=S1_GOLD): Paired estradiol transcriptional dynamics and equivalence testing
-- `111DvS` (111D, finding=D, rigor=S2_HIGH): Transcriptome-wide association and enhancer RNA genetic architecture
+- `111CvE` (111C, finding=D, rigor=S1_GOLD): OXPHOS-Adjusted mitoRNA & CGR-v2 Pillar 2 Bioenergetic Re-Audit
+- `111CvH` (111C, finding=D, rigor=S1_GOLD): CCT/TRiC Proteostasis & chr6 HSPA1A–C4A 1 Mb LOLO Collision Audit
 - `105BvC` (105B, finding=D, rigor=S1_GOLD): Donor-Collapsed SLC7A11 x Astro_Glutamate_Cycle OLS-HC3 & Diagnosis-by-Sex Boundary Audit (GSE307403)
 - `106BvD` (106B, finding=D, rigor=S1_GOLD): Multi-Region Brain DNAm Meta-Analysis & Regional Heterogeneity Audit (dlPFC, PFC, BA8)
 - `084CvA` (084C, finding=D, rigor=S1_GOLD): Covariance-Corrected Subtype TWAS, LOO-SIRT5 Ablation & Ancestry Audit
@@ -135,3 +133,20 @@
 - `113BvJ` (113B, finding=D, rigor=S1_GOLD): Epigenetic Blood-Brain Quarantine & Sorted Leukocyte DNAm Confounding Audit (GSE35069)
 - `113CvF` (113C, finding=D, rigor=S1_GOLD): Perineuronal Oligodendrocyte Subtype Preservation & Remodeling in Human PD SNpc
 - `113CvN` (113C, finding=D, rigor=S1_GOLD): Epigenetic Dispersion & Chromatin Peak Heterogeneity Across 25 Valid ATAC BED Donors (GSE193688)
+- `REV001vB` (REV001, finding=D, rigor=S1_GOLD): NOC-H02 (Pillar 1): DDIT4 retains 6/6 LOBO dual-method significance when switching RNA-seq technology from SFL (GSE118797) to 3'DGE (GSE1187
+- `REV001vG` (REV001, finding=D, rigor=S1_GOLD): NOC-H07 (Pillar 3): Independent metabolically competent Human PHH NDEA (Open TG-GATEs) shows strong gene-level concordance (r >= 0.30) with 
+- `REV001vK` (REV001, finding=D, rigor=S1_GOLD): NOC-H11 (Pillar 4): At least one of the 12 AALE NNK candidates passes all 3 cross-system/multi-dose evidence tiers (Tier 1 Effect + Tier 2 C
+- `CONN01vB` (CONN01, finding=D, rigor=S1_GOLD): Replicative/DNA-Damage Senescence vs. Quiescence Ribo-seq Decoupling (GSE227766)
+- `CONN01vF` (CONN01, finding=D, rigor=S1_GOLD): Human Skeletal Muscle NMN RCT (GSE157988) Paired Donor Contrast, TOST & Driver Removal
+- `CONN02vD` (CONN02, finding=D, rigor=S1_GOLD): GLP1R <-> ORAI1/SRL Incretin Remodeling in MOTIVE-6 Six-Organ MPS (GSE330098, Semaglutide vs Western Diet)
+- `CONN02vF` (CONN02, finding=D, rigor=S1_GOLD): SRL <-> EIF5A Translational Efficiency Coupling Audit (GSE132007/GSE132008 x GSE116250 HF)
+- `REV001BvA` (REV001B, finding=D, rigor=S1_GOLD): AALE SFL vs 3'DGE Cross-Platform NNK Interaction Replication & Affymetrix bot_MISS Audit
+- `REV001BvJ` (REV001B, finding=D, rigor=S1_GOLD): Caco-2 GSE20993 vs GSE14284 Shared-Lab Provenance Audit
+- `REV001BvP` (REV001B, finding=D, rigor=S1_GOLD): Non-NOC Hepatotoxin Stress Mimic Challenge (Tunicamycin & Acetaminophen vs PHH MNU)
+- `REV001BvAC` (REV001B, finding=D, rigor=S1_GOLD): True 4-Tier Cross-System Re-Adjudication of Original 12 AALE NNK Candidates
+- `CONN03vD` (CONN03, finding=D, rigor=S1_GOLD): Pan-Psychiatric (GSE53987: SCZ/BD/MDD x PFC/HIP/STR) & PD BA9 (GSE68719) CD40-NVU Meta-Audit
+- `CONN04vA` (CONN04, finding=D, rigor=S1_GOLD): Adjudicating 113CvZ (U): Cell-Intrinsic NMNAT2-SARM1 Ratio in Human PD Midbrain snRNA-seq & Bulk SNpc
+- `CONN04vB` (CONN04, finding=D, rigor=S1_GOLD): Cross-Disease ALS (GSE124439) vs PD (GSE68719, GSE20168) Cortical Convergence & STMN2/UNC13A Power Audit
+- `REV002BvB` (REV002B, finding=D, rigor=S1_GOLD): Discrete Biotype vs Continuous Metabolic Burden
+- `REV002BvD` (REV002B, finding=D, rigor=S1_GOLD): Multivariable Metabolic Genetic Architecture (UVMR + MVMR via enter_mr)
+- `REV002BvP` (REV002B, finding=D, rigor=S1_GOLD): Longitudinal Placebo-Controlled Antidepressant Response (GSE146446)

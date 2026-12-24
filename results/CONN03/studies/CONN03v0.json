@@ -1,0 +1,123 @@
+{
+  "study_id": "CONN03v0",
+  "suite": "CONN03",
+  "title": "CD40 Isoform, Neurovascular Unit (NVU) & Myeloid Anchor Registry + CGR-v2 Crosswalk",
+  "governance": {
+    "spec": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+    "public_data_only": 1,
+    "missing_as_zero": 0,
+    "bar_increment": 0
+  },
+  "enter_genomics_packages": [
+    "enter_core==2.1.0",
+    "enter_coloc==3.1.0",
+    "enter_mr==1.0.0",
+    "enter_cell==0.1.0",
+    "enter_spatial==0.1.0"
+  ],
+  "n_panel_genes": 56,
+  "n_grch38_mapped": 56,
+  "n_mitocarta_oxphos_genes": 169,
+  "modules": {
+    "M1_CD40_AXIS": 8,
+    "M2_NVU_ENDOTHELIUM": 8,
+    "M3_NVU_PERICYTE": 6,
+    "M4_MYELOID_MICROGLIA": 8,
+    "M5_BCELL_LEUKOCYTE": 7,
+    "M6_CGR01_SYNAPSE": 7,
+    "M7_CCT_NEGCTRL": 8,
+    "M8_NEURON_CORE": 4
+  },
+  "core_isoform_architecture": {
+    "CD40": {
+      "ensembl_gene_id": "ENSG00000101017",
+      "chromosome": "20",
+      "start_grch38": 46118240,
+      "end_grch38": 46130378,
+      "canonical_transcript": "ENST00000372285.8",
+      "n_transcripts_total": 42,
+      "n_protein_coding": 21,
+      "n_nmd": 14,
+      "n_retained_intron": 5
+    },
+    "CD40LG": {
+      "ensembl_gene_id": "ENSG00000102245",
+      "chromosome": "X",
+      "start_grch38": 136648139,
+      "end_grch38": 136660390,
+      "canonical_transcript": "ENST00000370629.7",
+      "n_transcripts_total": 9,
+      "n_protein_coding": 5,
+      "n_nmd": 0,
+      "n_retained_intron": 3
+    },
+    "CLDN5": {
+      "ensembl_gene_id": "ENSG00000184113",
+      "chromosome": "22",
+      "start_grch38": 19517452,
+      "end_grch38": 19527545,
+      "canonical_transcript": "ENST00000618236.2",
+      "n_transcripts_total": 6,
+      "n_protein_coding": 4,
+      "n_nmd": 1,
+      "n_retained_intron": 0
+    },
+    "FLT1": {
+      "ensembl_gene_id": "ENSG00000102755",
+      "chromosome": "13",
+      "start_grch38": 28299540,
+      "end_grch38": 28495288,
+      "canonical_transcript": "ENST00000282397.9",
+      "n_transcripts_total": 17,
+      "n_protein_coding": 9,
+      "n_nmd": 3,
+      "n_retained_intron": 0
+    },
+    "TRAF2": {
+      "ensembl_gene_id": "ENSG00000127191",
+      "chromosome": "9",
+      "start_grch38": 136881903,
+      "end_grch38": 136929221,
+      "canonical_transcript": "ENST00000247668.7",
+      "n_transcripts_total": 66,
+      "n_protein_coding": 57,
+      "n_nmd": 5,
+      "n_retained_intron": 0
+    },
+    "TRAF3": {
+      "ensembl_gene_id": "ENSG00000131323",
+      "chromosome": "14",
+      "start_grch38": 102777326,
+      "end_grch38": 102911500,
+      "canonical_transcript": "ENST00000392745.8",
+      "n_transcripts_total": 28,
+      "n_protein_coding": 23,
+      "n_nmd": 1,
+      "n_retained_intron": 2
+    },
+    "TRAF6": {
+      "ensembl_gene_id": "ENSG00000175104",
+      "chromosome": "11",
+      "start_grch38": 36483769,
+      "end_grch38": 36510308,
+      "canonical_transcript": "ENST00000526995.6",
+      "n_transcripts_total": 13,
+      "n_protein_coding": 9,
+      "n_nmd": 3,
+      "n_retained_intron": 0
+    },
+    "TREM2": {
+      "ensembl_gene_id": "ENSG00000095970",
+      "chromosome": "6",
+      "start_grch38": 41158488,
+      "end_grch38": 41163203,
+      "canonical_transcript": "ENST00000373113.8",
+      "n_transcripts_total": 9,
+      "n_protein_coding": 7,
+      "n_nmd": 2,
+      "n_retained_intron": 0
+    }
+  },
+  "verdict": "SUPPORTED",
+  "bot_miss_count": 0
+}

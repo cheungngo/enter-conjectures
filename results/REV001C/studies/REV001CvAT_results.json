@@ -1,0 +1,50 @@
+{
+  "study_id": "REV001CvAT",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track IX",
+  "title": "Track IX (REV001CvAT): At least 20 of 48 candidates are significantly DE in GSE6764 Human HCC (FDR<0.05)",
+  "outcome_class": "MIXED_CONCORDANCE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H084",
+      "statement": "At least 20 of 48 candidates are significantly DE in GSE6764 Human HCC (FDR<0.05)",
+      "metric_name": "vAT_c48_hcc",
+      "observed_value": "21",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H085",
+      "statement": "At least 5 of Original 12 candidates are significantly DE in GSE6764 Human HCC (FDR<0.05)",
+      "metric_name": "vAT_o12_hcc",
+      "observed_value": "6",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H086",
+      "statement": "Direct human nitrosamine exposure cohort is available for causal human exposure validation",
+      "metric_name": "vAT_hum_exp",
+      "observed_value": "bot_MISS (NO_DIRECT_HUMAN_EXPOSURE_COHORT)",
+      "verdict": "INCONCLUSIVE_BOT_MISS"
+    },
+    {
+      "hypothesis_id": "REV001C-H089",
+      "statement": "At least 15 of 48 candidates pass Tier 6 Human Contextual Evidence",
+      "metric_name": "n_t6_pass",
+      "observed_value": "5",
+      "verdict": "FALSIFIED"
+    },
+    {
+      "hypothesis_id": "REV001C-H090",
+      "statement": "At least 3 of Original 12 candidates pass Tier 6 Human Contextual Evidence",
+      "metric_name": "o12_t6_pass",
+      "observed_value": "1",
+      "verdict": "PARTIALLY_SUPPORTED"
+    }
+  ],
+  "bot_miss_tokens": [
+    "bot_MISS[REV001C-H086:vAT_hum_exp]"
+  ],
+  "track_summary_source": "results/track09_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

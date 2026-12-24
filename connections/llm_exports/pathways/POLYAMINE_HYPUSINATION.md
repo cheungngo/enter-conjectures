@@ -6,5 +6,5 @@
 - `CLM-084CvN-001` (084CvN/084C): IMPLICATED_IN_STUDY_FINDING `{'study_id': '084CvN', 'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)'}`
 - `CLM-106BvQ-000` (106BvQ/106B): REPORTS_PRIMARY_FINDING `{'summary': 'NOMINAL_ONLY (106B-R2 v2.0.0, internal_grade=C, bot_MISS=0) — 8 Polyamine/Hypusination/CCT modules + subunit coordination audited in GSE53987', 'title': 'Polyamine, Hypusination & CCT/TRiC Subunit Coordination Audit (8 Modules in GSE53987)'}`
 - `CLM-106BvQ-001` (106BvQ/106B): IMPLICATED_IN_STUDY_FINDING `{'study_id': '106BvQ', 'summary': 'NOMINAL_ONLY (106B-R2 v2.0.0, internal_grade=C, bot_MISS=0) — 8 Polyamine/Hypusination/CCT modules + subunit coordination audited in GSE53987'}`
-- `CLM-111DvK-000` (111DvK/111D): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_INDEPENDENT_REPLICATION (outcomes=SUPPORTED_INDEPENDENT_REPLICATION,NOT_SUPPORTED)', 'title': 'Polyamine-hypusination specificity for synaptic translation'}`
-- `CLM-111DvK-001` (111DvK/111D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '111DvK', 'summary': 'SUPPORTED_INDEPENDENT_REPLICATION (outcomes=SUPPORTED_INDEPENDENT_REPLICATION,NOT_SUPPORTED)'}`
+- `CLM-111DvK-000` (111DvK/111D): REPORTS_PRIMARY_FINDING `{'summary': 'Suite 111D-R2 (111DvK, 11/11 enter-genomics): RESULT_VALIDATED [upgrades=0, claims=2]', 'title': 'Polyamine-hypusination specificity for synaptic translation'}`
+- `CLM-111DvK-001` (111DvK/111D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '111DvK', 'summary': 'Suite 111D-R2 (111DvK, 11/11 enter-genomics): RESULT_VALIDATED [upgrades=0, claims=2]'}`

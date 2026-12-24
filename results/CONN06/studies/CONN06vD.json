@@ -1,0 +1,84 @@
+{
+  "study_id": "CONN06vD",
+  "title": "BRCA1-BARD1 Non-Oncologic Somatic Resilience vs Mitotic Spillover (CONN-00238, TENS-0007/0008)",
+  "status": "SUPPORTED",
+  "gtex_54tissue_audit": {
+    "n_postmitotic_tissues": 16,
+    "n_mitotic_tissues": 10,
+    "brca1_postmitotic_median_tpm": 0.954,
+    "brca1_mitotic_median_tpm": 2.368,
+    "brca1_mitotic_to_postmitotic_ratio": 2.48,
+    "bard1_postmitotic_median_tpm": 0.932,
+    "bard1_mitotic_median_tpm": 5.343,
+    "bard1_mitotic_to_postmitotic_ratio": 5.73,
+    "rho_brca1_proliferation": 0.5667,
+    "p_brca1_proliferation": 0.00047559710394223597,
+    "rho_bard1_proliferation": 0.7064,
+    "p_bard1_proliferation": 2.3992745416313632e-09,
+    "rho_brca1_bard1_raw": 0.8218,
+    "rho_brca1_bard1_prolif_adj": 0.7343,
+    "p_brca1_bard1_prolif_adj": 7.710953768330104e-07,
+    "rho_brca1_bard1_postmitotic_only": 0.7393,
+    "p_brca1_bard1_postmitotic_only": 0.0016355111435407642
+  },
+  "postmitotic_brain_pd_ba9": {
+    "BRCA1": {
+      "d_pd_vs_ctrl": 0.3576,
+      "p_value": 0.14092899018612126,
+      "mean_log2_expr": 7.254
+    },
+    "BARD1": {
+      "d_pd_vs_ctrl": 0.4804,
+      "p_value": 0.0371236587308194,
+      "mean_log2_expr": 6.838
+    }
+  },
+  "gtex_v2_cis_eqtls": {
+    "BRCA1": {
+      "Brain_Frontal_Cortex_BA9": {
+        "n_eqtls": 0,
+        "min_p": null
+      },
+      "Heart_Left_Ventricle": {
+        "n_eqtls": 0,
+        "min_p": null
+      },
+      "Skin_Sun_Exposed_Lower_leg": {
+        "n_eqtls": 6,
+        "min_p": 6.39294e-05
+      },
+      "Whole_Blood": {
+        "n_eqtls": 0,
+        "min_p": null
+      }
+    },
+    "BARD1": {
+      "Brain_Frontal_Cortex_BA9": {
+        "n_eqtls": 115,
+        "min_p": 7.52547e-15
+      },
+      "Heart_Left_Ventricle": {
+        "n_eqtls": 250,
+        "min_p": 4.4551499999999996e-27
+      },
+      "Skin_Sun_Exposed_Lower_leg": {
+        "n_eqtls": 250,
+        "min_p": 1.23302e-15
+      },
+      "Whole_Blood": {
+        "n_eqtls": 250,
+        "min_p": 3.0116099999999997e-43
+      }
+    }
+  },
+  "opentargets_v4": {
+    "BRCA1": {
+      "error": "HTTP Error 400: Bad Request"
+    },
+    "BARD1": {
+      "error": "HTTP Error 400: Bad Request"
+    }
+  },
+  "adjudication": "MITOTIC_SPILLOVER_DOMINATES_BULK_EXPRESSION_WITH_RESIDUAL_POSTMITOTIC_EQTL_ACTIVITY",
+  "bot_MISS_count": 0
+}

@@ -1,0 +1,208 @@
+{
+  "study_id": "CONN01vC",
+  "suite": "CONN01",
+  "title": "54-Tissue GTEx v2 Expression & Covariance Firewall + HPA Subcellular Audit",
+  "datasets": [
+    "GTEx Portal API v2 (54 tissues)",
+    "Human Protein Atlas JSON",
+    "MitoCarta 3.0 OXPHOS"
+  ],
+  "n_tissues": 54,
+  "n_genes_queried": 44,
+  "enter_core_gavish_donoho_effective_rank": 2,
+  "link19_pairwise_firewall": {
+    "EIF5A__ODC1": {
+      "n_tissues": 54,
+      "spearman_raw": 0.6036,
+      "p_raw": 1.3563398204861017e-06,
+      "spearman_partial_oxphos": 0.5459,
+      "p_partial_oxphos": 1.961519111264476e-05,
+      "survives_firewall": 1
+    },
+    "DOHH__ODC1": {
+      "n_tissues": 54,
+      "spearman_raw": -0.0791,
+      "p_raw": 0.5696932930109773,
+      "spearman_partial_oxphos": -0.0924,
+      "p_partial_oxphos": 0.5061921415542202,
+      "survives_firewall": 0
+    },
+    "DOHH__NUP93": {
+      "n_tissues": 54,
+      "spearman_raw": 0.387,
+      "p_raw": 0.0038413687898572846,
+      "spearman_partial_oxphos": 0.4416,
+      "p_partial_oxphos": 0.0008297973863976829,
+      "survives_firewall": 1
+    },
+    "EIF5A__ORAI1": {
+      "n_tissues": 54,
+      "spearman_raw": 0.6456,
+      "p_raw": 1.3578030221936255e-07,
+      "spearman_partial_oxphos": 0.6912,
+      "p_partial_oxphos": 7.2320146400037146e-09,
+      "survives_firewall": 1
+    },
+    "DOHH__ORAI1": {
+      "n_tissues": 54,
+      "spearman_raw": -0.3249,
+      "p_raw": 0.016509510697511852,
+      "spearman_partial_oxphos": -0.3115,
+      "p_partial_oxphos": 0.021842510712737555,
+      "survives_firewall": 1
+    },
+    "ORAI1__SARM1": {
+      "n_tissues": 54,
+      "spearman_raw": -0.0024,
+      "p_raw": 0.9862503222740073,
+      "spearman_partial_oxphos": 0.0261,
+      "p_partial_oxphos": 0.8513375761971421,
+      "survives_firewall": 0
+    },
+    "EIF5A__DOHH": {
+      "n_tissues": 54,
+      "spearman_raw": -0.113,
+      "p_raw": 0.4158279484055928,
+      "spearman_partial_oxphos": -0.1553,
+      "p_partial_oxphos": 0.26206232920022243,
+      "survives_firewall": 0
+    },
+    "NUP93__NUP153": {
+      "n_tissues": 54,
+      "spearman_raw": 0.8097,
+      "p_raw": 1.2345600347598464e-13,
+      "spearman_partial_oxphos": 0.7501,
+      "p_partial_oxphos": 6.638195948561049e-11,
+      "survives_firewall": 1
+    }
+  },
+  "tissue_specificity_firewall": {
+    "ODC1": {
+      "tau_specificity": 0.8351,
+      "brain_median_tpm": 22.414,
+      "peripheral_median_tpm": 52.402,
+      "brain_to_peripheral_ratio": 0.428,
+      "flag": "MODERATE_SHARED"
+    },
+    "DHPS": {
+      "tau_specificity": 0.5738,
+      "brain_median_tpm": 44.342,
+      "peripheral_median_tpm": 68.262,
+      "brain_to_peripheral_ratio": 0.65,
+      "flag": "MODERATE_SHARED"
+    },
+    "DOHH": {
+      "tau_specificity": 0.718,
+      "brain_median_tpm": 20.549,
+      "peripheral_median_tpm": 13.401,
+      "brain_to_peripheral_ratio": 1.533,
+      "flag": "BRAIN_ENRICHED"
+    },
+    "EIF5A": {
+      "tau_specificity": 0.7072,
+      "brain_median_tpm": 96.593,
+      "peripheral_median_tpm": 184.118,
+      "brain_to_peripheral_ratio": 0.525,
+      "flag": "MODERATE_SHARED"
+    },
+    "ORAI1": {
+      "tau_specificity": 0.8049,
+      "brain_median_tpm": 3.687,
+      "peripheral_median_tpm": 16.742,
+      "brain_to_peripheral_ratio": 0.22,
+      "flag": "MODERATE_SHARED"
+    },
+    "STIM1": {
+      "tau_specificity": 0.4607,
+      "brain_median_tpm": 20.118,
+      "peripheral_median_tpm": 40.009,
+      "brain_to_peripheral_ratio": 0.503,
+      "flag": "MODERATE_SHARED"
+    },
+    "NUP93": {
+      "tau_specificity": 0.6569,
+      "brain_median_tpm": 5.495,
+      "peripheral_median_tpm": 7.115,
+      "brain_to_peripheral_ratio": 0.772,
+      "flag": "MODERATE_SHARED"
+    },
+    "NUP153": {
+      "tau_specificity": 0.7251,
+      "brain_median_tpm": 7.841,
+      "peripheral_median_tpm": 26.855,
+      "brain_to_peripheral_ratio": 0.292,
+      "flag": "MODERATE_SHARED"
+    },
+    "SARM1": {
+      "tau_specificity": 0.7252,
+      "brain_median_tpm": 3.721,
+      "peripheral_median_tpm": 4.381,
+      "brain_to_peripheral_ratio": 0.85,
+      "flag": "MODERATE_SHARED"
+    },
+    "NMNAT2": {
+      "tau_specificity": 0.9382,
+      "brain_median_tpm": 22.819,
+      "peripheral_median_tpm": 1.155,
+      "brain_to_peripheral_ratio": 19.759,
+      "flag": "BRAIN_ENRICHED"
+    },
+    "NAMPT": {
+      "tau_specificity": 0.9113,
+      "brain_median_tpm": 11.145,
+      "peripheral_median_tpm": 41.162,
+      "brain_to_peripheral_ratio": 0.271,
+      "flag": "MODERATE_SHARED"
+    },
+    "SIRT5": {
+      "tau_specificity": 0.4681,
+      "brain_median_tpm": 7.03,
+      "peripheral_median_tpm": 8.032,
+      "brain_to_peripheral_ratio": 0.875,
+      "flag": "MODERATE_SHARED"
+    }
+  },
+  "hpa_subcellular_audit": {
+    "ODC1": {
+      "rna_tissue_specificity": "Low tissue specificity",
+      "rna_brain_regional_specificity": "Low region specificity",
+      "subcellular_main": [
+        "Golgi apparatus"
+      ]
+    },
+    "DOHH": {
+      "rna_tissue_specificity": "Tissue enhanced",
+      "rna_brain_regional_specificity": "Low region specificity",
+      "subcellular_main": [
+        "Cytosol"
+      ]
+    },
+    "EIF5A": {
+      "rna_tissue_specificity": "Low tissue specificity",
+      "rna_brain_regional_specificity": "Low region specificity",
+      "subcellular_main": [
+        "Cytosol"
+      ]
+    },
+    "ORAI1": {
+      "rna_tissue_specificity": "Low tissue specificity",
+      "rna_brain_regional_specificity": "Low region specificity",
+      "subcellular_main": null
+    },
+    "NUP93": {
+      "rna_tissue_specificity": "Low tissue specificity",
+      "rna_brain_regional_specificity": "Low region specificity",
+      "subcellular_main": null
+    },
+    "SARM1": {
+      "rna_tissue_specificity": "Low tissue specificity",
+      "rna_brain_regional_specificity": "Low region specificity",
+      "subcellular_main": [
+        "Mitochondria"
+      ]
+    }
+  },
+  "n_pairs_surviving_firewall": 5,
+  "verdict": "SUPPORTED",
+  "bot_miss_count": 0
+}

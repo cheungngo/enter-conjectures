@@ -1,7 +1,7 @@
 # ENTER-KG Knowledge Graph Summary
 
-- **Nodes:** 2038
-- **Edges:** 3995
+- **Nodes:** 2272
+- **Edges:** 4653
 - **Entity Types:** {}
 - **Edge Relations:** {}
 - **Artifacts:** `databases/build/enter_kg.graphml`, `databases/build/enter_kg.sqlite`

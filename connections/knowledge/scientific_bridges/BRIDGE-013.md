@@ -1,19 +1,18 @@
-# BRIDGE-013: Data-Driven Bridge (LINK-01): Shared gene SARM1 converges across 6 suites (6 studies)
+# BRIDGE-013: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for NAMPT
 
-- **Source Connection:** `CONN-00023` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.08` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00386` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.88` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SARM1 across 6 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:NAMPT across 5 suites.
 
 ## Supporting Studies
-- `110AvJ` (110A)
+- `082AvD` (082A)
+- `108EvH` (108Ev)
 - `110EvAA` (110E)
-- `110FvW` (110F)
-- `110HvS` (110H)
-- `113AvY` (113A)
-- `113CvZ` (113C)
+- `111CvF` (111C)
+- `ATLAS_V9` (UNKNOWN)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

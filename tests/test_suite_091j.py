@@ -135,9 +135,9 @@ def test_091j_cli_verify_and_summary() -> None:
 def test_091j_grader_v2_29_0_integration() -> None:
     from enter_conjectures_grader import __version__ as gver, audit_legacy_drift, extract_all_studies
 
-    _check(gver == "2.63.0", f"Expected grader v2.29.0, got {gver}")
+    _check(gver == "2.75.0", f"Expected grader v2.29.0, got {gver}")
     studies = extract_all_studies(REPO)
-    _check(len(studies) == 1541, f"Expected 1351 studies, got {len(studies)}")
+    _check(len(studies) == 1728, f"Expected 1351 studies, got {len(studies)}")
     s_091j = [s for s in studies if s.suite == "091J"]
     _check(len(s_091j) == 25, f"Expected 25 Suite 091J studies, got {len(s_091j)}")
     _check(all(s.has_live_data and s.has_sha256_manifest for s in s_091j), "All 25 091J studies must have live data & SHA-256 manifest")

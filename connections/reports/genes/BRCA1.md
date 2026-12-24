@@ -1,7 +1,7 @@
 # GENE Dossier: BRCA1
 
 - **Canonical ID:** `GENE:BRCA1`
-- **Studies:** 12 | **Suites:** 8
+- **Studies:** 13 | **Suites:** 9
 
 ## Linked Atomic Claims
 - `CLM-083FvM-000` (`083FvM` / `083F`): REPORTS_PRIMARY_FINDING `{'summary': 'Amphibian BRCA1-BARD1 Comparative Genomic & Annotation Completeness Audit (Explicit Evidence Categories) — Live 083F v2.0 empirical execution (2 datasets, 1 bot_MISS witnesses)', 'title': 'Amphibian BRCA1-BARD1 Comparative Genomic & Annotation Completeness Audit (Explicit Evidence Categories)'}`

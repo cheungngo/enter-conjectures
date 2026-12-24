@@ -1,0 +1,107 @@
+{
+  "study_id": "CONN03vF",
+  "suite": "CONN03",
+  "title": "Blood-Brain Leukocyte Firewall Audit (GSE35069 450K DNAm & GTEx Whole Blood vs BA9 Power Bias)",
+  "datasets": [
+    "GSE35069 (Reinius 2012 Sorted Leukocyte 450K DNAm, N=60)",
+    "GTEx v2 Whole_Blood vs Brain_Frontal_Cortex_BA9"
+  ],
+  "n_cd40_cpgs_audited": 8,
+  "n_cpgs_delta_beta_gt_015": 4,
+  "max_leukocyte_delta_beta": 0.2184,
+  "gtex_blood_eqtl_count": 132,
+  "gtex_ba9_eqtl_count": 11,
+  "peripheral_confounded_flag": 1,
+  "cpg_lineage_audit": [
+    {
+      "cpg_id": "cg01485549",
+      "max_lineage": "CD19+ B cells",
+      "max_beta": 0.9261,
+      "min_lineage": "CD14+ Monocytes",
+      "min_beta": 0.7156,
+      "delta_beta": 0.2105,
+      "anova_F": 117.47,
+      "anova_p": 1.0667310917145911e-21,
+      "peripheral_confounded_gt015": 1
+    },
+    {
+      "cpg_id": "cg05158615",
+      "max_lineage": "CD8+ T cells",
+      "max_beta": 0.2195,
+      "min_lineage": "CD14+ Monocytes",
+      "min_beta": 0.1052,
+      "delta_beta": 0.1143,
+      "anova_F": 7.65,
+      "anova_p": 2.7120432188889814e-05,
+      "peripheral_confounded_gt015": 0
+    },
+    {
+      "cpg_id": "cg06571407",
+      "max_lineage": "CD8+ T cells",
+      "max_beta": 0.2693,
+      "min_lineage": "CD19+ B cells",
+      "min_beta": 0.0509,
+      "delta_beta": 0.2184,
+      "anova_F": 100.33,
+      "anova_p": 1.4411338657576254e-20,
+      "peripheral_confounded_gt015": 1
+    },
+    {
+      "cpg_id": "cg14992253",
+      "max_lineage": "CD8+ T cells",
+      "max_beta": 0.2235,
+      "min_lineage": "Eosinophils",
+      "min_beta": 0.1345,
+      "delta_beta": 0.0889,
+      "anova_F": 5.06,
+      "anova_p": 0.0007851151557897397,
+      "peripheral_confounded_gt015": 0
+    },
+    {
+      "cpg_id": "cg21601405",
+      "max_lineage": "CD8+ T cells",
+      "max_beta": 0.2232,
+      "min_lineage": "CD19+ B cells",
+      "min_beta": 0.0559,
+      "delta_beta": 0.1673,
+      "anova_F": 60.52,
+      "anova_p": 5.031934205981185e-17,
+      "peripheral_confounded_gt015": 1
+    },
+    {
+      "cpg_id": "cg22232207",
+      "max_lineage": "CD8+ T cells",
+      "max_beta": 0.2728,
+      "min_lineage": "CD19+ B cells",
+      "min_beta": 0.0663,
+      "delta_beta": 0.2065,
+      "anova_F": 85.87,
+      "anova_p": 1.838271060387235e-19,
+      "peripheral_confounded_gt015": 1
+    },
+    {
+      "cpg_id": "cg25239996",
+      "max_lineage": "CD8+ T cells",
+      "max_beta": 0.1228,
+      "min_lineage": "CD19+ B cells",
+      "min_beta": 0.0737,
+      "delta_beta": 0.0492,
+      "anova_F": 6.19,
+      "anova_p": 0.00016768178405363602,
+      "peripheral_confounded_gt015": 0
+    },
+    {
+      "cpg_id": "cg27320127",
+      "max_lineage": "CD8+ T cells",
+      "max_beta": 0.2725,
+      "min_lineage": "Eosinophils",
+      "min_beta": 0.1476,
+      "delta_beta": 0.1249,
+      "anova_F": 12.01,
+      "anova_p": 2.7298323187975994e-07,
+      "peripheral_confounded_gt015": 0
+    }
+  ],
+  "verdict": "SUPPORTED",
+  "bot_miss_count": 0
+}

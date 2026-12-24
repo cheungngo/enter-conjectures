@@ -15,7 +15,7 @@
 ## BRIDGE-003: Innate Immunity, OAS-RNase L-RTCB RNA Repair, and Neuro-Systemic Inflammation
 - Tier: `K1_CANONICAL_CONVERGENT` | Priority: `98.0` | Ceiling: `L3_GENETIC_CAUSAL`
 - Summary: Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic autoimmunity with microglial activation and neuroinflammatory cascades in neurodegenerative suites.
-- Studies (23): 011DvI, 104BvU, 105BvK, 113CvAE, 109EvB, 109EvU, 110HvQ, 011EvH, 104DvB, 109DvE
+- Studies (25): 011DvI, 104BvU, 105BvK, 113CvAE, CONN05vC, 109EvB, 109EvU, 110HvQ, 011EvH, 104DvB
 - Alternative explanations: MHC/HLA locus LD complexity confounding nearby immune gene signals; Shared viral exposure or medication status across autoimmune and CNS cohorts
 
 ## BRIDGE-004: Glutamatergic Excitotoxicity, ER Ca2+ Homeostasis, and Synaptic Resilience
@@ -60,62 +60,62 @@
 - Studies (30): 011CvI, 011CvL, 011DvAD, 011DvAF, 011EvAX, 011EvAZ, 011EvP, 074DvC, 082AvG, 083DvB
 - Alternative explanations: FAERS reporting bias, stimulated reporting, and indication confounding; Trial failure due to pharmacokinetics/BBB penetrance rather than invalid target biology
 
-## BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene CD40 converges across 9 suites (9 studies)
+## BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene NAMPT converges across 5 suites (5 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:CD40 across 9 suites.
-- Studies (9): 084EvAE, 086SvB, 087GvE, 091LvP, 094IvD, 106BvS, 111DvN, 113AvAI, 113CvQ
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:NAMPT across 5 suites.
+- Studies (5): 082AvD, 108EvH, 110EvAA, 111CvF, ATLAS_V9
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene SIRT5 converges across 5 suites (5 studies)
-- Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SIRT5 across 5 suites.
-- Studies (5): 084CvA, 084DvA, 110HvS, 113AvZ, 113CvAC
-- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
-
-## BRIDGE-013: Data-Driven Bridge (LINK-01): Shared gene SARM1 converges across 6 suites (6 studies)
-- Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SARM1 across 6 suites.
-- Studies (6): 110AvJ, 110EvAA, 110FvW, 110HvS, 113AvY, 113CvZ
-- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
-
-## BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene BRCA1 converges across 8 suites (12 studies)
-- Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:BRCA1 across 8 suites.
-- Studies (12): 083FvM, 084CvD, 084CvK, 084EvK, 108HvP, 108IvP, 109AvD, 109AvF, 109BvB, 109BvB-ortholog-entergeno
-- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
-
-## BRIDGE-015: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: SRL <-> EIF5A (Adamic-Adar=2.55)
-- Tier: `K1_ESTABLISHED` | Priority: `82.3` | Ceiling: `L1_EXPLORATORY`
-- Summary: Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:EIF5A, GENE:SRL across 11 suites.
-- Studies (19): 083FvA, 083FvD, 087GvE, 104CvV, 104DvU, 108BvA-entergeno, 108DvG, 108HvA, 108HvN, 108IvC
-- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
-
-## BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene SRL converges across 11 suites (17 studies)
-- Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SRL across 11 suites.
-- Studies (17): 083FvA, 087GvE, 104CvV, 104DvU, 108BvA-entergeno, 108DvG, 108HvA, 108IvC, 108JvA, 108JvB
-- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
-
-## BRIDGE-017: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: SRL <-> GENE:JPH2 (Adamic-Adar=3.58)
-- Tier: `K1_ESTABLISHED` | Priority: `82.3` | Ceiling: `L1_EXPLORATORY`
-- Summary: Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:JPH2, GENE:SRL across 11 suites.
-- Studies (17): 083FvA, 087GvE, 104CvV, 104DvU, 108BvA-entergeno, 108DvG, 108HvA, 108IvC, 108JvA, 108JvB
-- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
-
-## BRIDGE-018: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: SRL <-> GENE:IL7R (Adamic-Adar=3.23)
-- Tier: `K1_ESTABLISHED` | Priority: `82.3` | Ceiling: `L1_EXPLORATORY`
-- Summary: Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:IL7R, GENE:SRL across 11 suites.
-- Studies (17): 083FvA, 087GvE, 104CvV, 104DvU, 108BvA-entergeno, 108DvG, 108HvA, 108IvC, 108JvA, 108JvB
-- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
-
-## BRIDGE-019: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: SRL <-> GENE:GLP1R (Adamic-Adar=2.88)
-- Tier: `K1_ESTABLISHED` | Priority: `82.3` | Ceiling: `L1_EXPLORATORY`
-- Summary: Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:GLP1R, GENE:SRL across 11 suites.
-- Studies (17): 083FvA, 087GvE, 104CvV, 104DvU, 108BvA-entergeno, 108DvG, 108HvA, 108IvC, 108JvA, 108JvB
-- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
-
-## BRIDGE-020: Data-Driven Bridge (LINK-20): Atlas v9 target SRL (tier UNKNOWN) triangulated across 17 studies
+## BRIDGE-012: Data-Driven Bridge (LINK-20): Atlas v9 target NAMPT (tier UNKNOWN) triangulated across 5 studies
 - Tier: `K1_ESTABLISHED` | Priority: `79.55` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:SRL across 11 suites.
-- Studies (17): 083FvA, 087GvE, 104CvV, 104DvU, 108BvA-entergeno, 108DvG, 108HvA, 108IvC, 108JvA, 108JvB
+- Summary: Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:NAMPT across 5 suites.
+- Studies (5): 082AvD, 108EvH, 110EvAA, 111CvF, ATLAS_V9
+- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
+
+## BRIDGE-013: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for NAMPT
+- Tier: `K1_ESTABLISHED` | Priority: `78.95` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
+- Summary: Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:NAMPT across 5 suites.
+- Studies (5): 082AvD, 108EvH, 110EvAA, 111CvF, ATLAS_V9
+- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
+
+## BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene SIRT5 converges across 6 suites (8 studies)
+- Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SIRT5 across 6 suites.
+- Studies (8): 084CvA, 084DvA, 110HvS, 113AvZ, 113CvAC, CONN04vC, CONN04vD, CONN04vF
+- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
+
+## BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene SARM1 converges across 7 suites (8 studies)
+- Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SARM1 across 7 suites.
+- Studies (8): 110AvJ, 110EvAA, 110FvW, 110HvS, 113AvY, 113CvZ, CONN04vA, CONN04vF
+- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
+
+## BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene BRCA1 converges across 9 suites (13 studies)
+- Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:BRCA1 across 9 suites.
+- Studies (13): 083FvM, 084CvD, 084CvK, 084EvK, 108HvP, 108IvP, 109AvD, 109AvF, 109BvB, 109BvB-ortholog-entergeno
+- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
+
+## BRIDGE-017: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: CCDC71L <-> ORAI1 (Adamic-Adar=4.60)
+- Tier: `K1_ESTABLISHED` | Priority: `82.3` | Ceiling: `L1_EXPLORATORY`
+- Summary: Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:CCDC71L, GENE:ORAI1 across 7 suites.
+- Studies (9): 083DvA, 083EvA, 083FvO, ATLAS_V9, CONN01vA, CONN02vD, CONN05vC, CONN05vD, CONN05vE
+- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
+
+## BRIDGE-018: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: DOHH <-> ODC1 (Adamic-Adar=4.60)
+- Tier: `K1_ESTABLISHED` | Priority: `82.3` | Ceiling: `L1_EXPLORATORY`
+- Summary: Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:DOHH, GENE:ODC1 across 5 suites.
+- Studies (6): 083FvD, 108HvN, 108HvY, ATLAS_V9, CONN01vA, CONN05vE
+- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
+
+## BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene STMN2 converges across 5 suites (5 studies)
+- Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:STMN2 across 5 suites.
+- Studies (5): 110DvC, 110EvAA, 110FvJ, 110HvK, CONN04vB
+- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
+
+## BRIDGE-020: Data-Driven Bridge (LINK-01): Shared gene C9orf72 converges across 6 suites (12 studies)
+- Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:C9orf72 across 6 suites.
+- Studies (12): 110DvB, 110EvAA, 110EvF, 110EvG, 110EvH, 110EvI, 110EvJ, 110EvL, 110FvF, 110GvC
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant

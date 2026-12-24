@@ -1,0 +1,110 @@
+{
+  "study_id": "111CvD",
+  "suite_id": "111C-R2",
+  "version": "2.0.0",
+  "title": "Estrogen Receptor (GPER1/ESR1/ESR2), ER-Ca2+ Plasticity & GTEx v2 54-Tissue Specificity",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "r2_typed_verdict": "SUPPORTED_REPLICATED",
+  "enter_genomics_packages_verified": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_twas": "3.1.0",
+    "enter_mr": "1.0.0",
+    "enter_fmap": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0",
+    "enter_prs": "0.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "cgr_enter": "8.1.0"
+  },
+  "r1_baseline_summary": {
+    "source_file": "111CvD_estrogen_ca_plasticity.json",
+    "r1_keys": [
+      "brainspan_er_developmental",
+      "er_ca_mito_synaptic_coupling",
+      "gse355836_e2_n_valid",
+      "gse355836_e2_tost_mde",
+      "gtex_v10_brain_er",
+      "study_id",
+      "title"
+    ],
+    "r1_status": "R1_COMPLETED"
+  },
+  "r2_live_upgrades": {
+    "gtex_v2_54tissue_covariance_firewall_pairs": [
+      {
+        "gene_a": "NFE2L2",
+        "gene_b": "CD40",
+        "rho_54tissues": 0.7775,
+        "p_value": 4.708508134921267e-12
+      },
+      {
+        "gene_a": "GRIN1",
+        "gene_b": "GRIN2B",
+        "rho_54tissues": 0.7631,
+        "p_value": 1.967245722547415e-11
+      },
+      {
+        "gene_a": "DHPS",
+        "gene_b": "CCT2",
+        "rho_54tissues": 0.7619,
+        "p_value": 2.211547941080612e-11
+      },
+      {
+        "gene_a": "SIGMAR1",
+        "gene_b": "NFE2L2",
+        "rho_54tissues": 0.7605,
+        "p_value": 2.53907572878385e-11
+      },
+      {
+        "gene_a": "GRM3",
+        "gene_b": "SLC12A5",
+        "rho_54tissues": 0.76,
+        "p_value": 2.651729061778786e-11
+      }
+    ],
+    "cgr_v2_synapse_roles": {
+      "Initiator": [
+        "GRIN1",
+        "GRIN2A",
+        "GRIN2B",
+        "GRM3",
+        "DRD2",
+        "SIGMAR1",
+        "GPER1",
+        "C4A"
+      ],
+      "Amplifier": [
+        "ATP2A2",
+        "SLC1A2",
+        "GLUL",
+        "NAMPT",
+        "NFE2L2",
+        "GCLC",
+        "CD40",
+        "HSPA1A"
+      ],
+      "Structural": [
+        "PVALB",
+        "SLC12A5",
+        "SLC12A2",
+        "ABCA8",
+        "MBP",
+        "SHANK3",
+        "DISC1",
+        "CCT2"
+      ],
+      "Permissive": [
+        "ESR1",
+        "ESR2",
+        "NDUFS1",
+        "COX4I1",
+        "ATP5F1A",
+        "DHPS",
+        "EIF5A",
+        "NR4A2"
+      ]
+    }
+  }
+}

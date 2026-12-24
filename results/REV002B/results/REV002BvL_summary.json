@@ -1,0 +1,75 @@
+{
+  "study": "REV002BvL",
+  "title": "Glial Composition vs Intrinsic Transcriptional Dysregulation",
+  "track": "Track IV",
+  "execution_grade": "E4",
+  "scientific_verdict": "SUPPORTED",
+  "status": "COMPLETED",
+  "primary_hypothesis": "Bulk Astro_Glu_Redox and neuronal OXPHOS/synaptic shifts decompose into measurable composition vs intrinsic within-cell effects.",
+  "metrics": {
+    "decomposition": [
+      {
+        "module": "CGRv2_06_Astro_Glu_Redox",
+        "bulk_meta_beta": 1.3041027783311698,
+        "bulk_cell_adj_beta": 1.202140004038308,
+        "bulk_cell_adj_p": 5.174191796894689e-06,
+        "composition_attenuation_frac": 0.07818614911881511,
+        "snrna_target_celltype": "Astrocytes",
+        "snrna_within_cell_beta": 1.0828629280398383,
+        "snrna_within_cell_p": 8.17865824890769e-06
+      },
+      {
+        "module": "Astro_Redox_MarkerFree",
+        "bulk_meta_beta": 1.2379011205135868,
+        "bulk_cell_adj_beta": 0.5437545942806703,
+        "bulk_cell_adj_p": 7.665314921344331e-47,
+        "composition_attenuation_frac": 0.5607447272888204,
+        "snrna_target_celltype": "Astrocytes",
+        "snrna_within_cell_beta": 1.186090269582445,
+        "snrna_within_cell_p": 8.615499387322877e-06
+      },
+      {
+        "module": "MitoCarta3_OXPHOS",
+        "bulk_meta_beta": 0.48650742370967265,
+        "bulk_cell_adj_beta": 0.5128892368161426,
+        "bulk_cell_adj_p": 0.04317823941447697,
+        "composition_attenuation_frac": -0.05422694869752603,
+        "snrna_target_celltype": "Excitatory",
+        "snrna_within_cell_beta": 0.2031605106278354,
+        "snrna_within_cell_p": 0.45871667721767717
+      },
+      {
+        "module": "CGRv2_02_TrkB_mTOR",
+        "bulk_meta_beta": 0.58710276115492,
+        "bulk_cell_adj_beta": 0.45620371191637266,
+        "bulk_cell_adj_p": 0.23081002911281812,
+        "composition_attenuation_frac": 0.22295764540614507,
+        "snrna_target_celltype": "Excitatory",
+        "snrna_within_cell_beta": 0.7139163819981528,
+        "snrna_within_cell_p": 0.0002871103206454377
+      },
+      {
+        "module": "CGRv2_01_Activity_LTP",
+        "bulk_meta_beta": 0.4718621837398926,
+        "bulk_cell_adj_beta": 0.5504513955902014,
+        "bulk_cell_adj_p": 4.266398532378183e-25,
+        "composition_attenuation_frac": -0.16655119769807622,
+        "snrna_target_celltype": "Excitatory",
+        "snrna_within_cell_beta": -0.03402703908405753,
+        "snrna_within_cell_p": 0.8908064764998116
+      }
+    ]
+  },
+  "bot_miss": [],
+  "datasets_used": [
+    "GSE53987",
+    "GSE80655",
+    "GSE101521",
+    "GSE213982"
+  ],
+  "enter_packages_used": [
+    "enter_cell"
+  ],
+  "notes": "Explicitly separated composition-driven attenuation from marker-free intrinsic astrocytic redox and within-neuron snRNA-seq effects.",
+  "timestamp_utc": "2026-12-24T06:10:58.563631+00:00"
+}

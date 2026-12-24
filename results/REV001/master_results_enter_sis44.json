@@ -1,0 +1,254 @@
+{
+  "schema": "ENTER-NOC-TOXICOGENOMICS/1.0",
+  "governance": "ENTER-SIS 4.4",
+  "enter_core_version": "2.1.0",
+  "bar_increment": 0,
+  "synthetic_biological_observations": false,
+  "runtime_seconds": 91.88,
+  "pillar1_aale_triad": {
+    "n_genes_sfl": 20656,
+    "n_genes_3pdge": 16294,
+    "n_genes_affy": 25912,
+    "n_shared_sfl_3pdge": 14633,
+    "n_shared_3plat": 13537,
+    "sfl_nnk_omnibus_voom_sig": 36,
+    "sfl_nnk_omnibus_dual_sig": 4,
+    "dge3p_nnk_omnibus_voom_sig": 1812,
+    "dge3p_nnk_omnibus_dual_sig": 1,
+    "sfl_lobo_sign_agree_pct": 100.0,
+    "sfl_lobo_sign_match": "360/360",
+    "sfl_lobo_max_abs_lfc_diff": 0.0,
+    "dge3p_lobo_sign_agree_pct": 100.0,
+    "dge3p_lobo_sign_match": "360/360",
+    "ddit4_sfl_lobo_rounds": 5,
+    "ddit4_3pdge_lobo_rounds": 0,
+    "affy_nnk_coverage": {
+      "status": "bot_MISS",
+      "reasons": [
+        "NOT_PROFILED"
+      ]
+    },
+    "triad_hcred_bap_sfl_vs_affy_r": 0.3450181884395454,
+    "triad_hcred_csc_sfl_vs_affy_r": 0.34356876953976656,
+    "triad_nrf2_bap_sfl_vs_affy_r": 0.04574956936809942
+  },
+  "pillar2_caco2_pair": {
+    "n_shared_caco_genes": 10980,
+    "n_pathway_contrast_pairs": 350,
+    "ndma_24h_fdr05": 2616,
+    "ndma_24h_treat": 144,
+    "nitrosamine_r_min": 0.773223913054303,
+    "nitrosamine_r_max": 0.8439665037570356,
+    "pw_nes_concordant": 301,
+    "pw_gsea_both": 87,
+    "pw_dual_fry_both": 77,
+    "pw_dual_cam_rho001_both": 28,
+    "pw_dual_cam_rho005_both": 5,
+    "pw_dual_cam_est_both": 4,
+    "median_rho_hat_20993": 0.020830208449451347,
+    "median_rho_hat_14284": 0.020306062201914596
+  },
+  "pillar3_open_tggates": {
+    "rat_liver_invivo_status": {
+      "status": "bot_MISS",
+      "reasons": [
+        "PENDING_EXTERNAL"
+      ]
+    },
+    "external_concordance": [
+      {
+        "comparison": "Caco2_GSE20993_NDEA_vs_PHH_NDEA",
+        "n_shared_genes": 10173,
+        "gene_pearson_r": -0.03873206568726521,
+        "gene_spearman_rho": -0.05650189953368768,
+        "gene_sign_agree_pct": 47.694878600216256,
+        "n_shared_pathways": 50,
+        "pathway_nes_pearson_r": -0.17378598695017772,
+        "pathway_nes_sign_agree_pct": 32.0
+      },
+      {
+        "comparison": "Caco2_GSE14284_NDEA_vs_PHH_NDEA",
+        "n_shared_genes": 10173,
+        "gene_pearson_r": 0.036720075221462894,
+        "gene_spearman_rho": 0.020284751720411845,
+        "gene_sign_agree_pct": 50.162194043055145,
+        "n_shared_pathways": 50,
+        "pathway_nes_pearson_r": -0.13907815362348763,
+        "pathway_nes_sign_agree_pct": 36.0
+      },
+      {
+        "comparison": "Caco2_GSE20993_MNU_vs_PHH_MNU",
+        "n_shared_genes": 10173,
+        "gene_pearson_r": 0.01761456332113139,
+        "gene_spearman_rho": 0.017425285347267127,
+        "gene_sign_agree_pct": 50.61437137520889,
+        "n_shared_pathways": 50,
+        "pathway_nes_pearson_r": -0.29835670596066094,
+        "pathway_nes_sign_agree_pct": 52.0
+      },
+      {
+        "comparison": "PHH_NDEA_vs_PRH_NDEA_1to1_Orthologs",
+        "n_shared_genes": 12280,
+        "gene_pearson_r": 0.14329258924269656,
+        "gene_spearman_rho": 0.11821819136739957,
+        "gene_sign_agree_pct": 53.97394136807817,
+        "n_shared_pathways": 50,
+        "pathway_nes_pearson_r": 0.28474004136760034,
+        "pathway_nes_sign_agree_pct": 62.0
+      },
+      {
+        "comparison": "PHH_NDEA_vs_PHH_MNU_SameTissue",
+        "n_shared_genes": 22880,
+        "gene_pearson_r": 0.1695428659595857,
+        "gene_spearman_rho": 0.16934046834817315,
+        "gene_sign_agree_pct": 57.552447552447546,
+        "n_shared_pathways": 50,
+        "pathway_nes_pearson_r": 0.40977935213825845,
+        "pathway_nes_sign_agree_pct": 74.0
+      }
+    ],
+    "tpod_sensitivity": [
+      {
+        "series": "PHH_NDEA_24h",
+        "doses_uM": "[0, 2000, 10000]",
+        "n_genes_high_fdr05": 130,
+        "n_genes_high_treat": 0,
+        "n_gene_bmd_strict_fdr05": 0,
+        "gene_bmd_strict_p10_uM": {
+          "status": "bot_MISS",
+          "reason": "NON_FINITE"
+        },
+        "n_gene_bmd_relaxed": 42,
+        "gene_bmd_relaxed_p10_uM": 377.8048633666661,
+        "n_pw_tpod_strict": 0,
+        "min_pw_tpod_strict_uM": {
+          "status": "bot_MISS",
+          "reason": "NON_FINITE"
+        },
+        "n_pw_tpod_relaxed": 3,
+        "min_pw_tpod_relaxed_uM": 1522.34490849081
+      },
+      {
+        "series": "PHH_MNU_24h",
+        "doses_uM": "[0, 1200, 6000, 10000]",
+        "n_genes_high_fdr05": 9336,
+        "n_genes_high_treat": 1087,
+        "n_gene_bmd_strict_fdr05": 6624,
+        "gene_bmd_strict_p10_uM": 625.8692959326069,
+        "n_gene_bmd_relaxed": 2910,
+        "gene_bmd_relaxed_p10_uM": 425.6436220697426,
+        "n_pw_tpod_strict": 50,
+        "min_pw_tpod_strict_uM": 855.984677036511,
+        "n_pw_tpod_relaxed": 49,
+        "min_pw_tpod_relaxed_uM": 734.9759587392558
+      },
+      {
+        "series": "PRH_NDEA_24h",
+        "doses_uM": "[0, 400, 2000, 10000]",
+        "n_genes_high_fdr05": 2717,
+        "n_genes_high_treat": 98,
+        "n_gene_bmd_strict_fdr05": 2363,
+        "gene_bmd_strict_p10_uM": 146.8519482091515,
+        "n_gene_bmd_relaxed": 565,
+        "gene_bmd_relaxed_p10_uM": 84.99774757042977,
+        "n_pw_tpod_strict": 50,
+        "min_pw_tpod_strict_uM": 188.6375311290687,
+        "n_pw_tpod_relaxed": 45,
+        "min_pw_tpod_relaxed_uM": 96.69504205585953
+      }
+    ]
+  },
+  "pillar4_falsification_summary": {
+    "verdict_counts": {
+      "SUPPORTED": 8,
+      "FALSIFIED": 3,
+      "PARTIAL_OR_FALSIFIED": 1
+    },
+    "hypotheses": [
+      {
+        "id": "NOC-H01",
+        "pillar": "Pillar 1",
+        "claim": "GSE118797 (SFL) exhibits >=95% LOBO directional stability for the 12 NNK interaction candidates despite statistical candidate-set contraction.",
+        "observed": "Sign match = 360/360 (100.0%), max |dlog2FC| = 0.0",
+        "verdict": "SUPPORTED"
+      },
+      {
+        "id": "NOC-H02",
+        "pillar": "Pillar 1",
+        "claim": "DDIT4 retains 6/6 LOBO dual-method significance when switching RNA-seq technology from SFL (GSE118797) to 3'DGE (GSE118798).",
+        "observed": "DDIT4 LOBO rounds: SFL = 5/6, 3'DGE = 0/6; 3'DGE NNK omnibus dual-sig = 1",
+        "verdict": "FALSIFIED"
+      },
+      {
+        "id": "NOC-H03",
+        "pillar": "Pillar 1",
+        "claim": "AALE 3-platform triad (SFL, 3'DGE, Affymetrix GSE118799) preserves strong cross-platform vector-control exposure concordance (r >= 0.50) for BaP & CSC while auditing NNK on Affymetrix as bot_MISS.",
+        "observed": "SFL vs Affy: HCRED BaP r=0.345, HCRED CSC r=0.344, NRF2xBaP r=0.046; Affy NNK = bot_MISS",
+        "verdict": "PARTIAL_OR_FALSIFIED"
+      },
+      {
+        "id": "NOC-H04",
+        "pillar": "Pillar 2",
+        "claim": "In Caco-2 (GSE20993), TREAT minimum-effect testing (log2(1.5)) reduces NDMA 24 h discoveries by >=80% relative to conventional FDR < 0.05.",
+        "observed": "NDMA 24h: conventional FDR<0.05 = 2616 -> TREAT log2(1.5) = 144",
+        "verdict": "SUPPORTED"
+      },
+      {
+        "id": "NOC-H05",
+        "pillar": "Pillar 2",
+        "claim": "Caco-2 cross-dataset nitrosamine gene-level concordance exceeds r >= 0.75 while stringent GSEA+CAMERA(estimated rho_hat) pathway consensus collapses to near-zero.",
+        "observed": "Nitrosamine r = 0.773\u20130.844; GSEA both = 87/350; GSEA+CAMERA(est) = 4/350",
+        "verdict": "SUPPORTED"
+      },
+      {
+        "id": "NOC-H06",
+        "pillar": "Pillar 2",
+        "claim": "Relaxing CAMERA estimated inter-gene correlation (rho_hat) to fixed rho=0.01 or self-contained FRY rotation testing recovers >5x more cross-dataset consensus pathways, proving the 0/343 bottleneck is driven by variance-inflation/small-n power rather than total biological discordance.",
+        "observed": "GSEA+CAMERA(est)=4 vs GSEA+CAMERA(rho=0.01)=28 vs GSEA+FRY=77 (median rho_hat: GSE20993=0.0208, GSE14284=0.0203)",
+        "verdict": "SUPPORTED"
+      },
+      {
+        "id": "NOC-H07",
+        "pillar": "Pillar 3",
+        "claim": "Independent metabolically competent Human PHH NDEA (Open TG-GATEs) shows strong gene-level concordance (r >= 0.30) with Caco-2 NDEA at 24 h.",
+        "observed": "Caco2(GSE20993) vs PHH NDEA: gene r=-0.039, Hallmark NES r=-0.174",
+        "verdict": "FALSIFIED"
+      },
+      {
+        "id": "NOC-H08",
+        "pillar": "Pillar 3",
+        "claim": "Direct-acting nitrosamide MNU elicits a stronger transcriptional & multi-dose BMD response in Human PHH (up to 10 mM) than NDEA (up to 10 mM) at 24 h.",
+        "observed": "PHH MNU high-dose FDR<0.05=9336 (relaxed BMD genes=2910) vs PHH NDEA FDR<0.05=130 (relaxed BMD genes=42)",
+        "verdict": "SUPPORTED"
+      },
+      {
+        "id": "NOC-H09",
+        "pillar": "Pillar 3",
+        "claim": "Cross-species NDEA responses between Human PHH and Rat PRH (mapped via strict 1:1 NCBI orthologs) show positive pathway-level conservation (Hallmark NES r >= 0.25).",
+        "observed": "PHH NDEA vs PRH NDEA: gene r=0.143, Hallmark NES r=0.285",
+        "verdict": "SUPPORTED"
+      },
+      {
+        "id": "NOC-H10",
+        "pillar": "Pillar 3",
+        "claim": "Multi-dose transcriptomic potency (tPOD) estimates are sensitive to statistical stringency (strict FDR<0.05 vs relaxed P<0.05 & |log2FC|>=0.5), mirroring Bruns et al. (2026).",
+        "observed": "PHH MNU BMD genes: strict=6624 vs relaxed=2910; PRH NDEA: strict=2363 vs relaxed=565",
+        "verdict": "SUPPORTED"
+      },
+      {
+        "id": "NOC-H11",
+        "pillar": "Pillar 4",
+        "claim": "At least one of the 12 AALE NNK candidates passes all 3 cross-system/multi-dose evidence tiers (Tier 1 Effect + Tier 2 Cross-Platform Discovery + Tier 4 Multi-Dose tPOD).",
+        "observed": "Genes scoring 3/3: []; max score = 2/3",
+        "verdict": "FALSIFIED"
+      },
+      {
+        "id": "NOC-H12",
+        "pillar": "Governance",
+        "claim": "ENTER-SIS 4.4 invariants hold strictly: BAR_INCREMENT == 0, zero synthetic observations, explicit bot_MISS for unassayed slots (Affymetrix NNK, Rat Liver in vivo), and strict RFC 8259 JSON.",
+        "observed": "BAR_INCREMENT=0, affy_nnk=False, rat_invivo=False",
+        "verdict": "SUPPORTED"
+      }
+    ]
+  }
+}

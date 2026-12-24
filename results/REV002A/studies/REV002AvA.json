@@ -1,0 +1,216 @@
+{
+  "study_id": "REV002AvA",
+  "suite": "REV002A",
+  "revision": "REV002A-R1",
+  "version": "1.0.0",
+  "title": "CDC NHANES Population HIMS/LIMS Replication & Psychotropic-Free Cognition Sensitivity",
+  "governance": "ENTER-SIS 4.4 / ENTER-KIS 1.1",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "verdict": "PARTIAL",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    {
+      "study": "REV002AvA",
+      "entity": "NHANES_2013_2014_hsCRP",
+      "reason": "NOT_ASSAYED_IN_CYCLE_H"
+    }
+  ],
+  "master_record": {
+    "study": "REV002AvA",
+    "status": "PARTIAL",
+    "nhanes_2017_2020_depressed_n": 692,
+    "nhanes_2017_2020_hims_n": 333,
+    "nhanes_2017_2020_hims_pct": 48.12,
+    "nhanes_2017_2020_silhouette": 0.3602,
+    "nhanes_2017_2020_medfree_n": 515,
+    "dpq050_appetite_p": 0.005575592609180896,
+    "dpq050_appetite_medfree_p": 0.008258045564683323,
+    "nhanes_2013_2014_cog_n": 731,
+    "nhanes_2013_2014_silhouette": 0.4571,
+    "dsst_all_beta": -2.0223986594829952,
+    "dsst_all_p": 0.06512194286791063,
+    "dsst_medfree_beta": -2.3070266604709264,
+    "dsst_medfree_p": 0.06340541523445728,
+    "cognition_table": [
+      {
+        "subset": "All_Adults_60plus",
+        "n": 731,
+        "n_HIMS": 233,
+        "cognitive_test": "DSST_ProcessingSpeed_Exec",
+        "beta_HIMS": -2.0223986594829952,
+        "se_cr2": 1.0948427438594723,
+        "t_stat": -1.8472046975018164,
+        "p_value": 0.06512194286791063,
+        "mean_HIMS": 44.21030042918455,
+        "mean_LIMS": 45.941767068273094
+      },
+      {
+        "subset": "All_Adults_60plus",
+        "n": 731,
+        "n_HIMS": 233,
+        "cognitive_test": "AnimalFluency_ExecFlexibility",
+        "beta_HIMS": 0.16385128717089303,
+        "se_cr2": 0.39921046399236343,
+        "t_stat": 0.4104383575827997,
+        "p_value": 0.681604848421285,
+        "mean_HIMS": 16.879828326180256,
+        "mean_LIMS": 16.636546184738958
+      },
+      {
+        "subset": "All_Adults_60plus",
+        "n": 731,
+        "n_HIMS": 233,
+        "cognitive_test": "CERAD_DelayedRecall",
+        "beta_HIMS": -0.0350195167348607,
+        "se_cr2": 0.17288019910322508,
+        "t_stat": -0.20256522676695257,
+        "p_value": 0.8395313131423677,
+        "mean_HIMS": 6.2703862660944205,
+        "mean_LIMS": 6.206827309236948
+      },
+      {
+        "subset": "Medication_Free_60plus",
+        "n": 601,
+        "n_HIMS": 183,
+        "cognitive_test": "DSST_ProcessingSpeed_Exec",
+        "beta_HIMS": -2.3070266604709264,
+        "se_cr2": 1.240481608056093,
+        "t_stat": -1.8597830435278857,
+        "p_value": 0.06340541523445728,
+        "mean_HIMS": 43.62841530054645,
+        "mean_LIMS": 46.40191387559808
+      },
+      {
+        "subset": "Medication_Free_60plus",
+        "n": 601,
+        "n_HIMS": 183,
+        "cognitive_test": "AnimalFluency_ExecFlexibility",
+        "beta_HIMS": 0.04656193990996438,
+        "se_cr2": 0.4485843685576262,
+        "t_stat": 0.10379750872657285,
+        "p_value": 0.9173647283168913,
+        "mean_HIMS": 16.617486338797814,
+        "mean_LIMS": 16.698564593301434
+      },
+      {
+        "subset": "Medication_Free_60plus",
+        "n": 601,
+        "n_HIMS": 183,
+        "cognitive_test": "CERAD_DelayedRecall",
+        "beta_HIMS": -0.04622957963502883,
+        "se_cr2": 0.1884493378502782,
+        "t_stat": -0.24531569154017369,
+        "p_value": 0.8062958852334055,
+        "mean_HIMS": 6.213114754098361,
+        "mean_LIMS": 6.22488038277512
+      }
+    ],
+    "bot_miss": [
+      {
+        "study": "REV002AvA",
+        "entity": "NHANES_2013_2014_hsCRP",
+        "reason": "NOT_ASSAYED_IN_CYCLE_H"
+      }
+    ]
+  },
+  "stage_metrics": {
+    "study": "REV002AvA",
+    "status": "PARTIAL",
+    "nhanes_2017_2020_depressed_n": 692,
+    "nhanes_2017_2020_hims_n": 333,
+    "nhanes_2017_2020_hims_pct": 48.12,
+    "nhanes_2017_2020_silhouette": 0.3602,
+    "nhanes_2017_2020_medfree_n": 515,
+    "dpq050_appetite_p": 0.005575592609180896,
+    "dpq050_appetite_medfree_p": 0.008258045564683323,
+    "nhanes_2013_2014_cog_n": 731,
+    "nhanes_2013_2014_silhouette": 0.4571,
+    "dsst_all_beta": -2.0223986594829952,
+    "dsst_all_p": 0.06512194286791063,
+    "dsst_medfree_beta": -2.3070266604709264,
+    "dsst_medfree_p": 0.06340541523445728,
+    "cognition_table": [
+      {
+        "subset": "All_Adults_60plus",
+        "n": 731,
+        "n_HIMS": 233,
+        "cognitive_test": "DSST_ProcessingSpeed_Exec",
+        "beta_HIMS": -2.0223986594829952,
+        "se_cr2": 1.0948427438594723,
+        "t_stat": -1.8472046975018164,
+        "p_value": 0.06512194286791063,
+        "mean_HIMS": 44.21030042918455,
+        "mean_LIMS": 45.941767068273094
+      },
+      {
+        "subset": "All_Adults_60plus",
+        "n": 731,
+        "n_HIMS": 233,
+        "cognitive_test": "AnimalFluency_ExecFlexibility",
+        "beta_HIMS": 0.16385128717089303,
+        "se_cr2": 0.39921046399236343,
+        "t_stat": 0.4104383575827997,
+        "p_value": 0.681604848421285,
+        "mean_HIMS": 16.879828326180256,
+        "mean_LIMS": 16.636546184738958
+      },
+      {
+        "subset": "All_Adults_60plus",
+        "n": 731,
+        "n_HIMS": 233,
+        "cognitive_test": "CERAD_DelayedRecall",
+        "beta_HIMS": -0.0350195167348607,
+        "se_cr2": 0.17288019910322508,
+        "t_stat": -0.20256522676695257,
+        "p_value": 0.8395313131423677,
+        "mean_HIMS": 6.2703862660944205,
+        "mean_LIMS": 6.206827309236948
+      },
+      {
+        "subset": "Medication_Free_60plus",
+        "n": 601,
+        "n_HIMS": 183,
+        "cognitive_test": "DSST_ProcessingSpeed_Exec",
+        "beta_HIMS": -2.3070266604709264,
+        "se_cr2": 1.240481608056093,
+        "t_stat": -1.8597830435278857,
+        "p_value": 0.06340541523445728,
+        "mean_HIMS": 43.62841530054645,
+        "mean_LIMS": 46.40191387559808
+      },
+      {
+        "subset": "Medication_Free_60plus",
+        "n": 601,
+        "n_HIMS": 183,
+        "cognitive_test": "AnimalFluency_ExecFlexibility",
+        "beta_HIMS": 0.04656193990996438,
+        "se_cr2": 0.4485843685576262,
+        "t_stat": 0.10379750872657285,
+        "p_value": 0.9173647283168913,
+        "mean_HIMS": 16.617486338797814,
+        "mean_LIMS": 16.698564593301434
+      },
+      {
+        "subset": "Medication_Free_60plus",
+        "n": 601,
+        "n_HIMS": 183,
+        "cognitive_test": "CERAD_DelayedRecall",
+        "beta_HIMS": -0.04622957963502883,
+        "se_cr2": 0.1884493378502782,
+        "t_stat": -0.24531569154017369,
+        "p_value": 0.8062958852334055,
+        "mean_HIMS": 6.213114754098361,
+        "mean_LIMS": 6.22488038277512
+      }
+    ],
+    "bot_miss": [
+      {
+        "study": "REV002AvA",
+        "entity": "NHANES_2013_2014_hsCRP",
+        "reason": "NOT_ASSAYED_IN_CYCLE_H"
+      }
+    ]
+  }
+}

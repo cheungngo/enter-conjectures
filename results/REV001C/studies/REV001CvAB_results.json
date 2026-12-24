@@ -1,0 +1,34 @@
+{
+  "study_id": "REV001CvAB",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track VI",
+  "title": "Track VI (REV001CvAB): NDMA Visium section exhibits >=2x higher median Moran's I than Saline (descriptive)",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H053",
+      "statement": "NDMA Visium section exhibits >=2x higher median Moran's I than Saline (descriptive)",
+      "metric_name": "vAB_ratio",
+      "observed_value": "5.66",
+      "verdict": "EXPLORATORY_ONLY"
+    },
+    {
+      "hypothesis_id": "REV001C-H054",
+      "statement": "NDMA Visium section exhibits strong focal spatial clustering (max Moran's I >= 0.40)",
+      "metric_name": "vAB_max_mi",
+      "observed_value": "0.5945",
+      "verdict": "EXPLORATORY_ONLY"
+    },
+    {
+      "hypothesis_id": "REV001C-H055",
+      "statement": "Saline control Visium section remains spatially near-random (median Moran's I < 0.10)",
+      "metric_name": "vAB_sal_mi",
+      "observed_value": "0.0356",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "bot_miss_tokens": [],
+  "track_summary_source": "results/track06_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

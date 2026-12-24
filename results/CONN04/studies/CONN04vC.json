@@ -1,0 +1,304 @@
+{
+  "study_id": "CONN04vC",
+  "title": "Resolving TENS-0015 (SIRT5: 084DvA vs 084CvA): 54-Tissue Covariance Audit, LOO-SIRT5 & Bryois sc-eQTL",
+  "verdict": "SUPPORTED",
+  "tens_0015_resolution": "RESOLVED_COVARIATE_ATTENUATION",
+  "gtex54_gavish_donoho_rank": 13,
+  "sirt5_vs_oxphos_54tissue_rho": 0.3092,
+  "sirt5_vs_oxphos_54tissue_p": 0.022883082106329708,
+  "sirt5_vs_cct_raw_rho": 0.2952,
+  "sirt5_vs_cct_oxphos_partial_rho": 0.1856,
+  "sirt5_vs_cct_oxphos_partial_p": 0.1790755504612519,
+  "sirt5_cct_covariance_attenuation_pct": 37.13,
+  "loo_sirt5_ablation": {
+    "m1_full_vs_oxphos_rho": 0.2467,
+    "m1_loo_sirt5_vs_oxphos_rho": 0.242,
+    "delta_rho_on_sirt5_removal": 0.0047
+  },
+  "gtex_qtl_summary": {
+    "SIRT5": {
+      "Brain_Frontal_Cortex_BA9": {
+        "n_eqtl": 30,
+        "eqtl_pmin": 1.29397e-08,
+        "n_sqtl": 73,
+        "sqtl_pmin": 2.70964e-33
+      },
+      "Brain_Substantia_nigra": {
+        "n_eqtl": 0,
+        "eqtl_pmin": null,
+        "n_sqtl": 15,
+        "sqtl_pmin": 1.15965e-09
+      },
+      "Whole_Blood": {
+        "n_eqtl": 6,
+        "eqtl_pmin": 1.91827e-05,
+        "n_sqtl": 0,
+        "sqtl_pmin": null
+      },
+      "Heart_Left_Ventricle": {
+        "n_eqtl": 7,
+        "eqtl_pmin": 2.97374e-08,
+        "n_sqtl": 74,
+        "sqtl_pmin": 9.30553e-37
+      },
+      "Muscle_Skeletal": {
+        "n_eqtl": 23,
+        "eqtl_pmin": 3.80092e-08,
+        "n_sqtl": 191,
+        "sqtl_pmin": 6.417219999999999e-65
+      }
+    },
+    "SARM1": {
+      "Brain_Frontal_Cortex_BA9": {
+        "n_eqtl": 0,
+        "eqtl_pmin": null,
+        "n_sqtl": 0,
+        "sqtl_pmin": null
+      },
+      "Brain_Substantia_nigra": {
+        "n_eqtl": 0,
+        "eqtl_pmin": null,
+        "n_sqtl": 0,
+        "sqtl_pmin": null
+      },
+      "Whole_Blood": {
+        "n_eqtl": 43,
+        "eqtl_pmin": 8.74452e-09,
+        "n_sqtl": 0,
+        "sqtl_pmin": null
+      },
+      "Heart_Left_Ventricle": {
+        "n_eqtl": 29,
+        "eqtl_pmin": 3.6005e-05,
+        "n_sqtl": 0,
+        "sqtl_pmin": null
+      },
+      "Muscle_Skeletal": {
+        "n_eqtl": 0,
+        "eqtl_pmin": null,
+        "n_sqtl": 0,
+        "sqtl_pmin": null
+      }
+    },
+    "NMNAT2": {
+      "Brain_Frontal_Cortex_BA9": {
+        "n_eqtl": 0,
+        "eqtl_pmin": null,
+        "n_sqtl": 0,
+        "sqtl_pmin": null
+      },
+      "Brain_Substantia_nigra": {
+        "n_eqtl": 0,
+        "eqtl_pmin": null,
+        "n_sqtl": 0,
+        "sqtl_pmin": null
+      },
+      "Whole_Blood": {
+        "n_eqtl": 0,
+        "eqtl_pmin": null,
+        "n_sqtl": 0,
+        "sqtl_pmin": null
+      },
+      "Heart_Left_Ventricle": {
+        "n_eqtl": 4,
+        "eqtl_pmin": 1.56777e-05,
+        "n_sqtl": 0,
+        "sqtl_pmin": null
+      },
+      "Muscle_Skeletal": {
+        "n_eqtl": 151,
+        "eqtl_pmin": 1.01492e-07,
+        "n_sqtl": 0,
+        "sqtl_pmin": null
+      }
+    }
+  },
+  "coloc_abf_fieller": [
+    {
+      "pair": "SIRT5_eQTL:Brain_Frontal_Cortex_BA9<->Heart_Left_Ventricle",
+      "n_shared": 3,
+      "lead_variant": "chr6_13588487_TA_T_b38",
+      "PP_H3": 0.0189,
+      "PP_H4": 0.9703,
+      "PP_H4_p12_1e6": 0.7656,
+      "PP_H4_p12_1e4": 0.9969,
+      "prior_sensitive": true,
+      "wald_beta": 0.4954,
+      "fieller_lo": 0.2764,
+      "fieller_hi": 0.9055,
+      "fieller_status": "BOUNDED"
+    }
+  ],
+  "bryois_sc_eqtl_summary": [
+    {
+      "gene": "SARM1",
+      "cell_type": "Excitatory.neurons",
+      "n_variants": 2395,
+      "n_nominal_p05": 368,
+      "lead_snp": "rs2073867",
+      "lead_beta": -0.1551,
+      "lead_p": 9.53967e-05
+    },
+    {
+      "gene": "SARM1",
+      "cell_type": "Inhibitory.neurons",
+      "n_variants": 2395,
+      "n_nominal_p05": 143,
+      "lead_snp": "rs35144088",
+      "lead_beta": -0.4486,
+      "lead_p": 0.000741467
+    },
+    {
+      "gene": "SARM1",
+      "cell_type": "pb",
+      "n_variants": 2395,
+      "n_nominal_p05": 190,
+      "lead_snp": "rs2073867",
+      "lead_beta": -0.1091,
+      "lead_p": 0.000891906
+    },
+    {
+      "gene": "SARM1",
+      "cell_type": "Oligodendrocytes",
+      "n_variants": 2395,
+      "n_nominal_p05": 148,
+      "lead_snp": "rs149940587",
+      "lead_beta": -0.4384,
+      "lead_p": 0.000960206
+    },
+    {
+      "gene": "SARM1",
+      "cell_type": "Astrocytes",
+      "n_variants": 2395,
+      "n_nominal_p05": 116,
+      "lead_snp": "rs75581564",
+      "lead_beta": 0.2847,
+      "lead_p": 0.00106921
+    },
+    {
+      "gene": "SARM1",
+      "cell_type": "OPCs...COPs",
+      "n_variants": 2395,
+      "n_nominal_p05": 624,
+      "lead_snp": "rs241786",
+      "lead_beta": 0.2687,
+      "lead_p": 0.00114313
+    },
+    {
+      "gene": "SARM1",
+      "cell_type": "Microglia",
+      "n_variants": 2395,
+      "n_nominal_p05": 68,
+      "lead_snp": "rs4795477",
+      "lead_beta": -0.4778,
+      "lead_p": 0.00463598
+    },
+    {
+      "gene": "SARM1",
+      "cell_type": "Pericytes",
+      "n_variants": 0,
+      "n_nominal_p05": 0,
+      "lead_snp": null,
+      "lead_beta": null,
+      "lead_p": null
+    },
+    {
+      "gene": "SARM1",
+      "cell_type": "Endothelial.cells",
+      "n_variants": 0,
+      "n_nominal_p05": 0,
+      "lead_snp": null,
+      "lead_beta": null,
+      "lead_p": null
+    },
+    {
+      "gene": "SIRT5",
+      "cell_type": "pb",
+      "n_variants": 3701,
+      "n_nominal_p05": 272,
+      "lead_snp": "rs2804926",
+      "lead_beta": -0.2943,
+      "lead_p": 1.99706e-10
+    },
+    {
+      "gene": "SIRT5",
+      "cell_type": "Excitatory.neurons",
+      "n_variants": 3701,
+      "n_nominal_p05": 265,
+      "lead_snp": "rs4631285",
+      "lead_beta": -0.6838,
+      "lead_p": 1.4265e-06
+    },
+    {
+      "gene": "SIRT5",
+      "cell_type": "Oligodendrocytes",
+      "n_variants": 3701,
+      "n_nominal_p05": 422,
+      "lead_snp": "rs2804914",
+      "lead_beta": -0.3185,
+      "lead_p": 6.5125e-06
+    },
+    {
+      "gene": "SIRT5",
+      "cell_type": "OPCs...COPs",
+      "n_variants": 3701,
+      "n_nominal_p05": 463,
+      "lead_snp": "rs3864309",
+      "lead_beta": -0.4646,
+      "lead_p": 9.92193e-06
+    },
+    {
+      "gene": "SIRT5",
+      "cell_type": "Endothelial.cells",
+      "n_variants": 3701,
+      "n_nominal_p05": 66,
+      "lead_snp": "rs76205443",
+      "lead_beta": -0.6888,
+      "lead_p": 0.000343428
+    },
+    {
+      "gene": "SIRT5",
+      "cell_type": "Inhibitory.neurons",
+      "n_variants": 3701,
+      "n_nominal_p05": 205,
+      "lead_snp": "rs2804913",
+      "lead_beta": 0.2752,
+      "lead_p": 0.000483425
+    },
+    {
+      "gene": "SIRT5",
+      "cell_type": "Astrocytes",
+      "n_variants": 3701,
+      "n_nominal_p05": 164,
+      "lead_snp": "rs2841555",
+      "lead_beta": -0.2013,
+      "lead_p": 0.00235405
+    },
+    {
+      "gene": "SIRT5",
+      "cell_type": "Microglia",
+      "n_variants": 0,
+      "n_nominal_p05": 0,
+      "lead_snp": null,
+      "lead_beta": null,
+      "lead_p": null
+    },
+    {
+      "gene": "SIRT5",
+      "cell_type": "Pericytes",
+      "n_variants": 0,
+      "n_nominal_p05": 0,
+      "lead_snp": null,
+      "lead_beta": null,
+      "lead_p": null
+    }
+  ],
+  "bot_miss_tokens": [
+    "bot_MISS[GTEX_NO_SIGNIFICANT_QTL:NMNAT2:Brain_Frontal_Cortex_BA9]",
+    "bot_MISS[GTEX_NO_SIGNIFICANT_QTL:NMNAT2:Brain_Substantia_nigra]",
+    "bot_MISS[GTEX_NO_SIGNIFICANT_QTL:NMNAT2:Whole_Blood]",
+    "bot_MISS[GTEX_NO_SIGNIFICANT_QTL:SARM1:Brain_Frontal_Cortex_BA9]",
+    "bot_MISS[GTEX_NO_SIGNIFICANT_QTL:SARM1:Brain_Substantia_nigra]",
+    "bot_MISS[GTEX_NO_SIGNIFICANT_QTL:SARM1:Muscle_Skeletal]"
+  ]
+}

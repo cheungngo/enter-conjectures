@@ -1,0 +1,166 @@
+{
+  "study": "REV002BvB",
+  "title": "Discrete Biotype vs Continuous Metabolic Burden",
+  "track": "Track I",
+  "execution_grade": "E4",
+  "scientific_verdict": "CONTRADICTED",
+  "status": "COMPLETED",
+  "primary_hypothesis": "HIMS/LIMS represents a discrete two-cluster biological subtype superior to a continuous metabolic burden axis.",
+  "metrics": {
+    "gmm_selection": [
+      {
+        "K": 1,
+        "bic_2017_2020": 5496.6505374782555,
+        "heldout_ll_2021_2023": -3.950109965415505,
+        "uncertain_frac_lt_0.80": 0.0
+      },
+      {
+        "K": 2,
+        "bic_2017_2020": 5349.548444719404,
+        "heldout_ll_2021_2023": -3.8162343515815884,
+        "uncertain_frac_lt_0.80": 0.3218588640275387
+      },
+      {
+        "K": 3,
+        "bic_2017_2020": 5375.308000446726,
+        "heldout_ll_2021_2023": -3.791113094715567,
+        "uncertain_frac_lt_0.80": 0.40619621342512907
+      },
+      {
+        "K": 4,
+        "bic_2017_2020": 5393.539365944365,
+        "heldout_ll_2021_2023": -3.7712897530568337,
+        "uncertain_frac_lt_0.80": 0.5352839931153184
+      },
+      {
+        "K": 5,
+        "bic_2017_2020": 5435.9961935006195,
+        "heldout_ll_2021_2023": -3.741088684795365,
+        "uncertain_frac_lt_0.80": 0.5851979345955249
+      },
+      {
+        "K": 6,
+        "bic_2017_2020": 5480.063435884243,
+        "heldout_ll_2021_2023": -3.7584682450059943,
+        "uncertain_frac_lt_0.80": 0.6746987951807228
+      }
+    ],
+    "best_K_bic_2017_2020": 2,
+    "best_K_heldout_ll_2021_2023": 5,
+    "bootstrap_ARI_mean": 0.9364379453666529,
+    "bootstrap_ARI_iqr": [
+      0.8862105769439584,
+      0.9884560193648101
+    ],
+    "model_comparison_2021_2023": {
+      "DPQ050": {
+        "covariates_only": {
+          "r2": 0.09826037669452525,
+          "adj_r2": 0.09357195577612598,
+          "aic": 1561.6877606904081,
+          "bic": 1579.1467637178157
+        },
+        "bmi_only": {
+          "r2": 0.10291827013337151,
+          "adj_r2": 0.0966885358981866,
+          "aic": 1560.6788547401661,
+          "bic": 1582.5026085244256
+        },
+        "discrete_2cluster_HIMS": {
+          "r2": 0.1013684367116734,
+          "adj_r2": 0.09512793974439337,
+          "aic": 1561.6817469557784,
+          "bic": 1583.5055007400379
+        },
+        "continuous_metabolic_z": {
+          "r2": 0.1048997541176081,
+          "adj_r2": 0.09868378018786927,
+          "aic": 1559.3941161594678,
+          "bic": 1581.2178699437272
+        },
+        "continuous_PC1": {
+          "r2": 0.10488244003626312,
+          "adj_r2": 0.09866634586984835,
+          "aic": 1559.4053544358708,
+          "bic": 1581.2291082201302
+        },
+        "nonlinear_quadratic_z": {
+          "r2": 0.10552526106417148,
+          "adj_r2": 0.09774721985603385,
+          "aic": 1560.987964359363,
+          "bic": 1587.1764689004747
+        },
+        "continuous_plus_discrete": {
+          "r2": 0.10524926637751642,
+          "adj_r2": 0.09746882521558187,
+          "aic": 1561.16720718446,
+          "bic": 1587.3557117255716
+        },
+        "incremental_discrete_over_continuous": {
+          "F": 0.22460953860704616,
+          "p": 0.635729807354064
+        }
+      },
+      "hba1c": {
+        "covariates_only": {
+          "r2": 0.0869876663313961,
+          "adj_r2": 0.08382845410416906,
+          "aic": 1539.7969803232718,
+          "bic": 1552.8912325938275
+        },
+        "bmi_only": {
+          "r2": 0.10280849616937393,
+          "adj_r2": 0.09814372231930135,
+          "aic": 1531.641067497455,
+          "bic": 1549.1000705248625
+        },
+        "discrete_2cluster_HIMS": {
+          "r2": 0.10836689342008532,
+          "adj_r2": 0.10373101938240814,
+          "aic": 1528.030384619347,
+          "bic": 1545.4893876467545
+        },
+        "continuous_metabolic_z": {
+          "r2": 0.11870228942998395,
+          "adj_r2": 0.11412015228663908,
+          "aic": 1521.2563660873627,
+          "bic": 1538.7153691147703
+        },
+        "continuous_PC1": {
+          "r2": 0.11826277933323848,
+          "adj_r2": 0.11367835704207685,
+          "aic": 1521.5460431288946,
+          "bic": 1539.0050461563021
+        },
+        "nonlinear_quadratic_z": {
+          "r2": 0.11948258094882658,
+          "adj_r2": 0.11336787664986014,
+          "aic": 1522.7417270716483,
+          "bic": 1544.5654808559077
+        },
+        "continuous_plus_discrete": {
+          "r2": 0.11870397117179665,
+          "adj_r2": 0.11258385986048969,
+          "aic": 1523.2552573894577,
+          "bic": 1545.0790111737172
+        },
+        "incremental_discrete_over_continuous": {
+          "F": 0.0010991576637501554,
+          "p": 0.9735636270549821
+        }
+      }
+    },
+    "continuous_beats_discrete_appetite_AIC": true,
+    "continuous_beats_discrete_hba1c_AIC": true
+  },
+  "bot_miss": [],
+  "datasets_used": [
+    "NHANES 2017-2020",
+    "NHANES 2021-2023"
+  ],
+  "enter_packages_used": [
+    "enter_core"
+  ],
+  "notes": "Continuous immunometabolic burden axis outperforms or equals discrete 2-cluster HIMS/LIMS; discrete class adds no significant incremental variance.",
+  "timestamp_utc": "2026-12-24T05:53:15.987842+00:00"
+}

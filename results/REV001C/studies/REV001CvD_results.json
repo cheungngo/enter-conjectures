@@ -1,0 +1,27 @@
+{
+  "study_id": "REV001CvD",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track I",
+  "title": "Track I (REV001CvD): RNA-seq cross-platform discordance correlates negatively with detection rate (rho<=-0.30)",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H009",
+      "statement": "RNA-seq cross-platform discordance correlates negatively with detection rate (rho<=-0.30)",
+      "metric_name": "det_rate_rho",
+      "observed_value": "-0.5974",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H010",
+      "statement": "Main exposure effects exceed genetic interactions by >=3x in cross-platform r",
+      "metric_name": "main_int_ratio",
+      "observed_value": "5.78",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "bot_miss_tokens": [],
+  "track_summary_source": "results/track01_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

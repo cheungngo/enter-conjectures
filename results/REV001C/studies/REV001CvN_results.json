@@ -1,0 +1,48 @@
+{
+  "study_id": "REV001CvN",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track III",
+  "title": "Track III (REV001CvN): GSE6764 Human HCC exhibits >=2,000 DEGs vs Normal human liver",
+  "outcome_class": "MIXED_CONCORDANCE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H025",
+      "statement": "GSE6764 Human HCC exhibits >=2,000 DEGs vs Normal human liver",
+      "metric_name": "vN_hcc_de",
+      "observed_value": "4208",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H026",
+      "statement": "GSE6764 Human Cirrhosis exhibits measurable pre-neoplastic remodeling (>=200 DEGs)",
+      "metric_name": "vN_cirr_de",
+      "observed_value": "2807",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H027",
+      "statement": "Rat DEN HCC converges with Human HCC at NOC-PUBLIC48 module level (r>=0.40)",
+      "metric_name": "vN_rat_hum_r",
+      "observed_value": "0.5104",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H028",
+      "statement": "Mouse DEN AdvHCC converges with Human HCC at NOC-PUBLIC48 module level (r>=0.35)",
+      "metric_name": "vN_mouse_hum_r",
+      "observed_value": "0.3302",
+      "verdict": "PARTIALLY_SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H032",
+      "statement": "Apparent Rat->Human HCC module concordance disappears (r<0.20) after removing proliferation modules",
+      "metric_name": "vN_nonprolif_r",
+      "observed_value": "0.4287",
+      "verdict": "FALSIFIED"
+    }
+  ],
+  "bot_miss_tokens": [],
+  "track_summary_source": "results/track03_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

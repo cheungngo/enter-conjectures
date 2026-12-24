@@ -1,0 +1,121 @@
+{
+  "study_id": "CONN03vB",
+  "suite": "CONN03",
+  "title": "Single-Cell Brain eQTL Specificity of CD40 Across 8 Cell Types + Pseudobulk (Bryois 2022, Zenodo 7276971)",
+  "datasets": [
+    "Bryois 2022 Zenodo 7276971 (8 brain cell types + pseudobulk, chr20)"
+  ],
+  "cell_type_cd40_eqtl_summary": {
+    "Endothelial": {
+      "n_variants_tested": 3780,
+      "n_nominal_p05": 86,
+      "n_strong_p1e4": 0,
+      "lead_snp": "rs3091520",
+      "lead_dist_tss": 511728,
+      "lead_beta": 0.3966,
+      "lead_p": 0.00257088
+    },
+    "Microglia": {
+      "n_variants_tested": 3780,
+      "n_nominal_p05": 269,
+      "n_strong_p1e4": 0,
+      "lead_snp": "rs1888235",
+      "lead_dist_tss": -122945,
+      "lead_beta": 0.3174,
+      "lead_p": 0.00114323
+    },
+    "Pericytes": {
+      "n_variants_tested": 3780,
+      "n_nominal_p05": 444,
+      "n_strong_p1e4": 3,
+      "lead_snp": "rs467247",
+      "lead_dist_tss": 343628,
+      "lead_beta": -0.5492,
+      "lead_p": 3.49152e-05
+    },
+    "Astrocytes": {
+      "n_variants_tested": 3780,
+      "n_nominal_p05": 93,
+      "n_strong_p1e4": 0,
+      "lead_snp": "rs6074028",
+      "lead_dist_tss": 7946,
+      "lead_beta": 0.4422,
+      "lead_p": 0.000854276
+    },
+    "Oligodendrocytes": "bot_MISS[CD40_NOT_TESTED_IN_CELLTYPE]",
+    "OPCs_COPs": "bot_MISS[CD40_NOT_TESTED_IN_CELLTYPE]",
+    "Excitatory_neurons": "bot_MISS[CD40_NOT_TESTED_IN_CELLTYPE]",
+    "Inhibitory_neurons": "bot_MISS[CD40_NOT_TESTED_IN_CELLTYPE]",
+    "Pseudobulk": {
+      "n_variants_tested": 3780,
+      "n_nominal_p05": 129,
+      "n_strong_p1e4": 0,
+      "lead_snp": "rs4813019",
+      "lead_dist_tss": 198676,
+      "lead_beta": -0.1662,
+      "lead_p": 0.00445285
+    }
+  },
+  "cross_celltype_exact_abf_coloc": [
+    {
+      "pair": "Endothelial_vs_Microglia",
+      "n_shared_snps": 3780,
+      "beta_spearman_rho": 0.1857,
+      "beta_spearman_p": 1.1132749882140719e-30,
+      "pp_h3": 0.0544,
+      "pp_h4": 0.0178
+    },
+    {
+      "pair": "Endothelial_vs_Pseudobulk",
+      "n_shared_snps": 3780,
+      "beta_spearman_rho": 0.0465,
+      "beta_spearman_p": 0.004224687948062622,
+      "pp_h3": 0.0388,
+      "pp_h4": 0.0108
+    },
+    {
+      "pair": "Microglia_vs_Pseudobulk",
+      "n_shared_snps": 3780,
+      "beta_spearman_rho": 0.26,
+      "beta_spearman_p": 1.9738897062015218e-59,
+      "pp_h3": 0.0496,
+      "pp_h4": 0.0133
+    },
+    {
+      "pair": "Astrocytes_vs_Microglia",
+      "n_shared_snps": 3780,
+      "beta_spearman_rho": 0.0229,
+      "beta_spearman_p": 0.15843042192679002,
+      "pp_h3": 0.0637,
+      "pp_h4": 0.026
+    }
+  ],
+  "lineage_heterogeneity_test": {
+    "anchor_snp": "rs1888235",
+    "n_cell_types": 4,
+    "cell_types": [
+      "Endothelial",
+      "Microglia",
+      "Pericytes",
+      "Astrocytes"
+    ],
+    "per_celltype_beta": {
+      "Endothelial": 0.2332,
+      "Microglia": 0.3174,
+      "Pericytes": 0.2043,
+      "Astrocytes": 0.1847
+    },
+    "cochran_Q": 0.8964,
+    "df": 3,
+    "p_heterogeneity": 0.8263000212062577,
+    "I2_pct": 0.0
+  },
+  "bot_miss_tokens": [
+    "bot_MISS[CD40_NOT_TESTED_IN_CELLTYPE:Oligodendrocytes]",
+    "bot_MISS[CD40_NOT_TESTED_IN_CELLTYPE:OPCs_COPs]",
+    "bot_MISS[CD40_NOT_TESTED_IN_CELLTYPE:Excitatory_neurons]",
+    "bot_MISS[CD40_NOT_TESTED_IN_CELLTYPE:Inhibitory_neurons]"
+  ],
+  "bot_miss_count": 4,
+  "verdict": "SUPPORTED"
+}

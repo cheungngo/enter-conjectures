@@ -1,0 +1,62 @@
+{
+  "study": "REV002BvE",
+  "title": "Cognitive Architecture & Executive Processing-Speed Specificity",
+  "track": "Track II",
+  "execution_grade": "E3",
+  "scientific_verdict": "SUPPORTED",
+  "status": "COMPLETED",
+  "primary_hypothesis": "Metabolic burden preferentially impairs DSST processing speed relative to delayed memory, verbal fluency, and subjective concentration.",
+  "metrics": {
+    "pooled_n": 804,
+    "domains": {
+      "processing_speed_DSST": {
+        "n": 722,
+        "std_beta_metab_z": -0.14695689804231574,
+        "se": 0.05260860889446713,
+        "p": 0.005215712207133116,
+        "std_beta_nobmi_z": -0.14362339182269412,
+        "p_nobmi": 0.004195679472699793,
+        "fdr": 0.020862848828532465
+      },
+      "verbal_fluency_Animal": {
+        "n": 736,
+        "std_beta_metab_z": -0.050485210731555,
+        "se": 0.08790624641114816,
+        "p": 0.5657597800804883,
+        "std_beta_nobmi_z": -0.06766017245546613,
+        "p_nobmi": 0.38957739181056306,
+        "fdr": 0.597238971756738
+      },
+      "delayed_memory_CERAD": {
+        "n": 742,
+        "std_beta_metab_z": -0.037346678589659996,
+        "se": 0.0706821234610601,
+        "p": 0.597238971756738,
+        "std_beta_nobmi_z": -0.05211110164727232,
+        "p_nobmi": 0.37736045569568366,
+        "fdr": 0.597238971756738
+      },
+      "subjective_concentration_DPQ070": {
+        "n": 751,
+        "std_beta_metab_z": -0.04436606245062077,
+        "se": 0.06557771198466113,
+        "p": 0.49869672462276504,
+        "std_beta_nobmi_z": -0.017415829478789332,
+        "p_nobmi": 0.8009010732520083,
+        "fdr": 0.597238971756738
+      }
+    }
+  },
+  "bot_miss": [
+    "NHANES_2011_2014_hsCRP:NOT_ASSAYED_IN_CYCLE"
+  ],
+  "datasets_used": [
+    "NHANES 2011-2012 CFQ_G",
+    "NHANES 2013-2014 CFQ_H"
+  ],
+  "enter_packages_used": [
+    "enter_core"
+  ],
+  "notes": "DSST processing speed is a related but nonidentical construct to WCST perseverative errors and Go/No-Go inhibition; adjusted for age, sex, education, and PHQ-9 under survey WLS + PSU clustering.",
+  "timestamp_utc": "2026-12-24T05:56:27.005218+00:00"
+}

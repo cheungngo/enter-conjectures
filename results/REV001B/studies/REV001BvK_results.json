@@ -1,0 +1,28 @@
+{
+  "study_id": "REV001BvK",
+  "suite": "REV001B",
+  "revision": "REV001B-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "track": "Track II",
+  "title": "Differential Transcriptional Variance (Levene) vs Mean DE Atlas in Caco-2",
+  "outcome_class": "POSITIVE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001B-H23",
+      "statement": "Differential transcriptional variance (Levene) uncovers >=20 variance-only genes missed by mean DE",
+      "metric_name": "var_only_sig_n",
+      "observed_value": "35",
+      "verdict": "SUPPORTED"
+    }
+  ],
+  "metrics": {
+    "mean_sig_n": 6487,
+    "var_sig_n": 111,
+    "var_only_sig_n": 35
+  },
+  "bot_miss_tokens": [],
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0
+}

@@ -1,0 +1,37 @@
+{
+  "study_id": "REV001BvAF",
+  "suite": "REV001B",
+  "revision": "REV001B-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "track": "Track V",
+  "title": "Unified 864-Slot Evidence Atlas, 48-Hypothesis Automated Grader & SHA-256 Governance Seal",
+  "outcome_class": "METHODOLOGY",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001B-H47",
+      "statement": "Unified 864-slot Evidence Atlas populates >=90% slots with live observations while preserving bot_MISS integrity",
+      "metric_name": "atlas_observed_pct",
+      "observed_value": "88.54",
+      "verdict": "PARTIALLY_SUPPORTED"
+    }
+  ],
+  "metrics": {
+    "atlas_total_slots": 864,
+    "atlas_observed_slots": 765,
+    "bot_miss_not_profiled": 36,
+    "bot_miss_unmapped": 63,
+    "verdicts": {
+      "SUPPORTED": 37,
+      "FALSIFIED": 7,
+      "INCONCLUSIVE_BOT_MISS": 2,
+      "PARTIALLY_SUPPORTED": 2
+    }
+  },
+  "bot_miss_tokens": [
+    "bot_MISS [NOT_PROFILED]: 36 structurally unprofiled GSE118799 slots; 63 unmapped"
+  ],
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0
+}

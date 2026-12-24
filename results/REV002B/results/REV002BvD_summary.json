@@ -1,0 +1,107 @@
+{
+  "study": "REV002BvD",
+  "title": "Multivariable Metabolic Genetic Architecture (UVMR + MVMR via enter_mr)",
+  "track": "Track II",
+  "execution_grade": "E3",
+  "scientific_verdict": "NOT_SUPPORTED",
+  "status": "COMPLETED",
+  "primary_hypothesis": "Specific immunometabolic pathways (adiposity/appetite, insulin/glycemic, inflammatory) retain independent causal associations with MDD after multivariable adjustment.",
+  "metrics": {
+    "n_clumped_gene_instruments": 14,
+    "mr_results": {
+      "LO_MDD": {
+        "Adiposity_Appetite": {
+          "n_instruments": 5,
+          "mean_F": 60.94894426710522,
+          "beta_ivw": null,
+          "se_ivw": null,
+          "p_ivw": 0.02207157760000374
+        },
+        "Insulin_Glycemic": {
+          "n_instruments": 6,
+          "mean_F": 31.857210832390347,
+          "beta_ivw": null,
+          "se_ivw": null,
+          "p_ivw": 0.9703198451358919
+        },
+        "Inflammatory_CRP_IL6": {
+          "n_instruments": 3,
+          "mean_F": 36.39054230994329,
+          "beta_ivw": null,
+          "se_ivw": null,
+          "p_ivw": 0.7776742076806435
+        },
+        "MVMR_joint": {
+          "Adiposity_Appetite": {
+            "beta_mvmr": 0.05166337296699247,
+            "se_mvmr": 0.025390157609570262,
+            "p_mvmr": 0.06670044102276285
+          },
+          "Insulin_Glycemic": {
+            "beta_mvmr": 0.0016605438925340194,
+            "se_mvmr": 0.03610002736080078,
+            "p_mvmr": 0.9641359784539514
+          },
+          "Inflammatory_CRP_IL6": {
+            "beta_mvmr": -0.015647592822385467,
+            "se_mvmr": 0.07449138400929751,
+            "p_mvmr": 0.8374616720303814
+          }
+        }
+      },
+      "EO_MDD": {
+        "Adiposity_Appetite": {
+          "n_instruments": 5,
+          "mean_F": 60.94894426710522,
+          "beta_ivw": null,
+          "se_ivw": null,
+          "p_ivw": 0.41120242138995144
+        },
+        "Insulin_Glycemic": {
+          "n_instruments": 6,
+          "mean_F": 31.857210832390347,
+          "beta_ivw": null,
+          "se_ivw": null,
+          "p_ivw": 0.4736239330214239
+        },
+        "Inflammatory_CRP_IL6": {
+          "n_instruments": 3,
+          "mean_F": 36.39054230994329,
+          "beta_ivw": null,
+          "se_ivw": null,
+          "p_ivw": 0.3280001440347782
+        },
+        "MVMR_joint": {
+          "Adiposity_Appetite": {
+            "beta_mvmr": -0.027411367165593118,
+            "se_mvmr": 0.02511570426545533,
+            "p_mvmr": 0.29842393061567346
+          },
+          "Insulin_Glycemic": {
+            "beta_mvmr": -0.021933287598996612,
+            "se_mvmr": 0.03551795820974867,
+            "p_mvmr": 0.5494574027229828
+          },
+          "Inflammatory_CRP_IL6": {
+            "beta_mvmr": 0.05316905550985659,
+            "se_mvmr": 0.07208526352834671,
+            "p_mvmr": 0.4762061952882547
+          }
+        }
+      }
+    }
+  },
+  "bot_miss": [
+    "Full_GIANT_GLGC_MAGIC_GWAS_Sumstats:PUBLIC_FILE_UNAVAILABLE"
+  ],
+  "datasets_used": [
+    "GTEx Portal API v2 cis-eQTLs",
+    "Shorter 2025 Nordic_eoMDD",
+    "Shorter 2025 Nordic_loMDD"
+  ],
+  "enter_packages_used": [
+    "enter_mr"
+  ],
+  "notes": "Ran enter_mr.classical.ivw_estimate + joint WLS MVMR across 14 clumped metabolic gene instruments.",
+  "timestamp_utc": "2026-12-24T05:58:18.352438+00:00"
+}

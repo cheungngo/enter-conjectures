@@ -1,0 +1,261 @@
+{
+  "study_id": "CONN01vD",
+  "suite": "CONN01",
+  "title": "Multi-Tissue cis-eQTL/sQTL Exact ABF Colocalization & Fieller MR Audit (GTEx v2)",
+  "datasets": [
+    "GTEx Portal API v2 (singleTissueEqtl & singleTissueSqtl across 5 tissues)"
+  ],
+  "eqtl_sqtl_count_matrix": {
+    "ODC1": {
+      "eqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 0,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 2,
+        "Artery_Aorta": 0,
+        "Muscle_Skeletal": 238
+      },
+      "sqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 0,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 0,
+        "Artery_Aorta": 0,
+        "Muscle_Skeletal": 0
+      }
+    },
+    "DHPS": {
+      "eqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 0,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 69,
+        "Artery_Aorta": 38,
+        "Muscle_Skeletal": 119
+      },
+      "sqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 0,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 0,
+        "Artery_Aorta": 0,
+        "Muscle_Skeletal": 0
+      }
+    },
+    "DOHH": {
+      "eqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 17,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 0,
+        "Artery_Aorta": 0,
+        "Muscle_Skeletal": 132
+      },
+      "sqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 0,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 0,
+        "Artery_Aorta": 0,
+        "Muscle_Skeletal": 0
+      }
+    },
+    "EIF5A": {
+      "eqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 52,
+        "Brain_Substantia_nigra": 11,
+        "Whole_Blood": 58,
+        "Artery_Aorta": 70,
+        "Muscle_Skeletal": 72
+      },
+      "sqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 0,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 0,
+        "Artery_Aorta": 0,
+        "Muscle_Skeletal": 2
+      }
+    },
+    "ORAI1": {
+      "eqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 0,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 235,
+        "Artery_Aorta": 68,
+        "Muscle_Skeletal": 131
+      },
+      "sqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 0,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 0,
+        "Artery_Aorta": 0,
+        "Muscle_Skeletal": 0
+      }
+    },
+    "STIM1": {
+      "eqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 0,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 67,
+        "Artery_Aorta": 0,
+        "Muscle_Skeletal": 5
+      },
+      "sqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 0,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 0,
+        "Artery_Aorta": 154,
+        "Muscle_Skeletal": 230
+      }
+    },
+    "NUP93": {
+      "eqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 50,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 0,
+        "Artery_Aorta": 54,
+        "Muscle_Skeletal": 1
+      },
+      "sqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 0,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 0,
+        "Artery_Aorta": 0,
+        "Muscle_Skeletal": 0
+      }
+    },
+    "NUP153": {
+      "eqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 0,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 0,
+        "Artery_Aorta": 0,
+        "Muscle_Skeletal": 74
+      },
+      "sqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 0,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 0,
+        "Artery_Aorta": 0,
+        "Muscle_Skeletal": 0
+      }
+    },
+    "SARM1": {
+      "eqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 0,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 43,
+        "Artery_Aorta": 39,
+        "Muscle_Skeletal": 0
+      },
+      "sqtl_counts": {
+        "Brain_Frontal_Cortex_BA9": 0,
+        "Brain_Substantia_nigra": 0,
+        "Whole_Blood": 0,
+        "Artery_Aorta": 0,
+        "Muscle_Skeletal": 0
+      }
+    }
+  },
+  "enter_coloc_exact_abf_results": [
+    {
+      "gene": "DHPS",
+      "tissue_pair": "Whole_Blood_vs_Artery_Aorta",
+      "n_shared_eqtls": 36,
+      "pp_h3": 0.0306,
+      "pp_h4": 0.9429,
+      "prior_sensitive": 0,
+      "n_sqtl_5tissues": 0
+    },
+    {
+      "gene": "EIF5A",
+      "tissue_pair": "Whole_Blood_vs_Brain_Frontal_Cortex_BA9",
+      "n_shared_eqtls": 48,
+      "pp_h3": 0.0054,
+      "pp_h4": 0.9946,
+      "prior_sensitive": 0,
+      "n_sqtl_5tissues": 2
+    },
+    {
+      "gene": "EIF5A",
+      "tissue_pair": "Whole_Blood_vs_Artery_Aorta",
+      "n_shared_eqtls": 57,
+      "pp_h3": 0.005,
+      "pp_h4": 0.995,
+      "prior_sensitive": 0,
+      "n_sqtl_5tissues": 2
+    },
+    {
+      "gene": "ORAI1",
+      "tissue_pair": "Whole_Blood_vs_Artery_Aorta",
+      "n_shared_eqtls": 33,
+      "pp_h3": 0.0763,
+      "pp_h4": 0.9233,
+      "prior_sensitive": 0,
+      "n_sqtl_5tissues": 0
+    },
+    {
+      "gene": "SARM1",
+      "tissue_pair": "Whole_Blood_vs_Artery_Aorta",
+      "n_shared_eqtls": 32,
+      "pp_h3": 0.0217,
+      "pp_h4": 0.9783,
+      "prior_sensitive": 0,
+      "n_sqtl_5tissues": 0
+    }
+  ],
+  "enter_mr_fieller_results": [
+    {
+      "gene": "DHPS",
+      "tissue_pair": "Whole_Blood_to_Artery_Aorta",
+      "lead_variant": "chr19_12677648_A_T_b38",
+      "beta_wald": 1.3743,
+      "fieller_kind": "ConfidenceSetKind.BOUNDED",
+      "fieller_repr": "ConfidenceSet(kind=<ConfidenceSetKind.BOUNDED: 'bounded'>, intervals=((0.7739932977509882, 2.2899658624486174),), level="
+    },
+    {
+      "gene": "EIF5A",
+      "tissue_pair": "Whole_Blood_to_Brain_Frontal_Cortex_BA9",
+      "lead_variant": "chr17_7304645_A_C_b38",
+      "beta_wald": 3.1393,
+      "fieller_kind": "ConfidenceSetKind.BOUNDED",
+      "fieller_repr": "ConfidenceSet(kind=<ConfidenceSetKind.BOUNDED: 'bounded'>, intervals=((2.144699649307459, 4.642510253616389),), level=0."
+    },
+    {
+      "gene": "EIF5A",
+      "tissue_pair": "Whole_Blood_to_Artery_Aorta",
+      "lead_variant": "chr17_7304645_A_C_b38",
+      "beta_wald": 2.1652,
+      "fieller_kind": "ConfidenceSetKind.BOUNDED",
+      "fieller_repr": "ConfidenceSet(kind=<ConfidenceSetKind.BOUNDED: 'bounded'>, intervals=((1.6111509565859676, 3.0700348877002837),), level="
+    },
+    {
+      "gene": "ORAI1",
+      "tissue_pair": "Whole_Blood_to_Artery_Aorta",
+      "lead_variant": "chr12_121703175_C_T_b38",
+      "beta_wald": 0.8009,
+      "fieller_kind": "ConfidenceSetKind.BOUNDED",
+      "fieller_repr": "ConfidenceSet(kind=<ConfidenceSetKind.BOUNDED: 'bounded'>, intervals=((0.4539121496629399, 1.2976819494837466),), level="
+    },
+    {
+      "gene": "SARM1",
+      "tissue_pair": "Whole_Blood_to_Artery_Aorta",
+      "lead_variant": "chr17_28349109_C_T_b38",
+      "beta_wald": 1.8895,
+      "fieller_kind": "ConfidenceSetKind.BOUNDED",
+      "fieller_repr": "ConfidenceSet(kind=<ConfidenceSetKind.BOUNDED: 'bounded'>, intervals=((1.0884979511925188, 3.186567673118979),), level=0"
+    }
+  ],
+  "n_pairs_pph4_ge_080": 5,
+  "bot_miss_tokens": [
+    "bot_MISS[GTEX_SHARED_EQTL_LT3:ODC1:Whole_Blood_vs_Brain_Frontal_Cortex_BA9:n=0]",
+    "bot_MISS[GTEX_SHARED_EQTL_LT3:ODC1:Whole_Blood_vs_Artery_Aorta:n=0]",
+    "bot_MISS[GTEX_SHARED_EQTL_LT3:DHPS:Whole_Blood_vs_Brain_Frontal_Cortex_BA9:n=0]",
+    "bot_MISS[GTEX_SHARED_EQTL_LT3:DOHH:Whole_Blood_vs_Brain_Frontal_Cortex_BA9:n=0]",
+    "bot_MISS[GTEX_SHARED_EQTL_LT3:DOHH:Whole_Blood_vs_Artery_Aorta:n=0]",
+    "bot_MISS[GTEX_SHARED_EQTL_LT3:ORAI1:Whole_Blood_vs_Brain_Frontal_Cortex_BA9:n=0]",
+    "bot_MISS[GTEX_SHARED_EQTL_LT3:STIM1:Whole_Blood_vs_Brain_Frontal_Cortex_BA9:n=0]",
+    "bot_MISS[GTEX_SHARED_EQTL_LT3:STIM1:Whole_Blood_vs_Artery_Aorta:n=0]",
+    "bot_MISS[GTEX_SHARED_EQTL_LT3:NUP93:Whole_Blood_vs_Brain_Frontal_Cortex_BA9:n=0]",
+    "bot_MISS[GTEX_SHARED_EQTL_LT3:NUP93:Whole_Blood_vs_Artery_Aorta:n=0]",
+    "bot_MISS[GTEX_SHARED_EQTL_LT3:NUP153:Whole_Blood_vs_Brain_Frontal_Cortex_BA9:n=0]",
+    "bot_MISS[GTEX_SHARED_EQTL_LT3:NUP153:Whole_Blood_vs_Artery_Aorta:n=0]",
+    "bot_MISS[GTEX_SHARED_EQTL_LT3:SARM1:Whole_Blood_vs_Brain_Frontal_Cortex_BA9:n=0]"
+  ],
+  "bot_miss_count": 13,
+  "verdict": "SUPPORTED"
+}

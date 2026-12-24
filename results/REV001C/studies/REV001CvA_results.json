@@ -1,0 +1,34 @@
+{
+  "study_id": "REV001CvA",
+  "suite": "REV001C",
+  "revision": "REV001C-R1",
+  "track": "Track I",
+  "title": "Track I (REV001CvA): Exact weighted covariance keeps 3'DGE NNK DEGs <=20 (eliminating 1,812 artifact)",
+  "outcome_class": "MIXED_CONCORDANCE",
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001C-H002",
+      "statement": "Exact weighted covariance keeps 3'DGE NNK DEGs <=20 (eliminating 1,812 artifact)",
+      "metric_name": "vA_dge_exact_degs",
+      "observed_value": "9",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "hypothesis_id": "REV001C-H003",
+      "statement": "AALE SFL vs 3'DGE NNK interaction concordance exceeds r>=0.20",
+      "metric_name": "sfl_3pdge_r",
+      "observed_value": "0.005152",
+      "verdict": "FALSIFIED"
+    },
+    {
+      "hypothesis_id": "REV001C-H004",
+      "statement": "DDIT4 retains >=5/6 LOBO hits under per-fold recomputed TMM+voom",
+      "metric_name": "ddit4_lobo",
+      "observed_value": "0",
+      "verdict": "FALSIFIED"
+    }
+  ],
+  "bot_miss_tokens": [],
+  "track_summary_source": "results/track01_summary.json",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1"
+}

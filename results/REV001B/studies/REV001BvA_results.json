@@ -1,0 +1,41 @@
+{
+  "study_id": "REV001BvA",
+  "suite": "REV001B",
+  "revision": "REV001B-R1",
+  "version": "1.0.0",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+  "track": "Track I",
+  "title": "AALE SFL vs 3'DGE Cross-Platform NNK Interaction Replication & Affymetrix bot_MISS Audit",
+  "outcome_class": "NEGATIVE_REFUTED",
+  "hypotheses": [
+    {
+      "hypothesis_id": "NOC-H01",
+      "statement": "AALE NNK interaction candidates replicate across SFL and 3'DGE RNA-seq",
+      "metric_name": "mean_sfl_vs_3pdge_r",
+      "observed_value": "0.005152",
+      "verdict": "FALSIFIED"
+    },
+    {
+      "hypothesis_id": "NOC-H04",
+      "statement": "Affymetrix GSE118799 provides 3rd-platform replication of AALE NNK interactions",
+      "metric_name": "affy_nnk_status",
+      "observed_value": "bot_MISS (NOT_PROFILED)",
+      "verdict": "INCONCLUSIVE_BOT_MISS"
+    }
+  ],
+  "metrics": {
+    "sfl_vs_3pdge_mean_r": 0.005151711471224873,
+    "affy_nnk_status": {
+      "status": "bot_MISS",
+      "reasons": [
+        "NOT_PROFILED"
+      ]
+    }
+  },
+  "bot_miss_tokens": [
+    "bot_MISS [NOT_PROFILED]: Affymetrix GSE118799 NNK"
+  ],
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0
+}

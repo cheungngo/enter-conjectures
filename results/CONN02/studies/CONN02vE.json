@@ -1,0 +1,36 @@
+{
+  "study_id": "CONN02vE",
+  "suite": "CONN02",
+  "title": "SRL <-> IL7R Immune-Stromal Cross-Talk & T-Cell/Fibrosis Confounding Audit (GSE116250 & GSE141910)",
+  "datasets": [
+    "GSE116250 (N=64)",
+    "GSE141910 (N=366)"
+  ],
+  "GSE116250": {
+    "cohort": "GSE116250_Human_LV",
+    "n_samples": 64,
+    "spearman_raw": -0.2832,
+    "p_spearman_raw": 0.02335644413509264,
+    "beta_unadj_CR2": -0.24,
+    "p_unadj_CR2": 0.03099912210831625,
+    "beta_tcell_fib_adj_CR2": -0.0835,
+    "p_tcell_fib_adj_CR2": 0.6225426971530224,
+    "attenuation_pct": 65.21,
+    "stromal_immune_confounded_gt70pct": 1
+  },
+  "GSE141910": {
+    "cohort": "GSE141910_MAGNet_LV",
+    "n_samples": 366,
+    "spearman_raw": -0.0463,
+    "p_spearman_raw": 0.3775724001490406,
+    "beta_unadj_CR2": -0.1678,
+    "p_unadj_CR2": 0.03043679645972074,
+    "beta_tcell_fib_adj_CR2": 0.2996,
+    "p_tcell_fib_adj_CR2": 3.3263343844040135e-07,
+    "attenuation_pct": -78.5,
+    "stromal_immune_confounded_gt70pct": 0
+  },
+  "graph_hub_false_positive_confirmed": 0,
+  "verdict": "SUPPORTED",
+  "bot_miss_count": 0
+}

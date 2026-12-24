@@ -1,5 +1,5 @@
 # Gene Context Pack: C9orf72 (`GENE:C9orf72`)
-- Studies: 11 | Suites: 5
+- Studies: 12 | Suites: 6
 
 ## Claims
 - `CLM-110DvB-000` (110DvB/110D): REPORTS_PRIMARY_FINDING `{'summary': 'B_TRANSCRIPTIONAL_IMBALANCE_SUPPORTED_STAGE1 (Rigor=A, bot_MISS=3)', 'title': 'C9orf72 Neuron-Glia Divergence and Stress-Reserve Imbalance'}` [dir=DIRECTION_UNSPECIFIED, grade=C, ceiling=Observational public-cohort inference]
@@ -24,3 +24,5 @@
 - `CLM-110GvC-001` (110GvC/110G): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110GvC', 'summary': 'PASS (110G-R1, ENTER-SIS 4.4, verdict=PARTIALLY_SUPPORTED, bot_MISS=1)'}` [dir=DIRECTION_UNSPECIFIED, grade=B, ceiling=Observational public-cohort inference]
 - `CLM-110HvL-000` (110HvL/110H): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (110H-R1, ENTER-SIS 4.4, AxisA=93, E4/CONTEXT_DEPENDENT)', 'title': 'C9orf72 Gain-of-Function, Loss-of-Function and Human Chromatin Triangulation'}` [dir=DIRECTION_UNSPECIFIED, grade=B, ceiling=Observational public-cohort inference]
 - `CLM-110HvL-001` (110HvL/110H): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110HvL', 'summary': 'PASS (110H-R1, ENTER-SIS 4.4, AxisA=93, E4/CONTEXT_DEPENDENT)'}` [dir=DIRECTION_UNSPECIFIED, grade=B, ceiling=Observational public-cohort inference]
+- `CLM-CONN04vE-000` (CONN04vE/CONN04): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN04 (CONN04vE, ALS-PD Bioenergetic Adjudication): SUPPORTED (bot_MISS=0)', 'title': 'Mapping the C9orf72 Lineage & Maturation Boundary (Adjudicating TENS-0010 Across 5 iPSC Cohorts)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-CONN04vE-001` (CONN04vE/CONN04): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN04vE', 'summary': 'Suite CONN04 (CONN04vE, ALS-PD Bioenergetic Adjudication): SUPPORTED (bot_MISS=0)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

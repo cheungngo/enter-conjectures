@@ -1,0 +1,118 @@
+{
+  "study_id": "CONN02vF",
+  "suite": "CONN02",
+  "title": "SRL <-> EIF5A Translational Efficiency Coupling Audit (GSE132007/GSE132008 x GSE116250 HF)",
+  "datasets": [
+    "GSE132007 (Ribo-seq)",
+    "GSE132008 (RNA-seq)",
+    "GSE116250 (Human LV HF)"
+  ],
+  "n_shared_expressed_genes": 5072,
+  "genomewide_dTE_vs_HF_lfc": {
+    "spearman_rho": -0.0051,
+    "p_value": 0.7150532136455117
+  },
+  "genomewide_dRNA_vs_HF_lfc": {
+    "spearman_rho": 0.0929,
+    "p_value": 3.356560502261251e-11
+  },
+  "module_dTE_audit": {
+    "M1_SR_DYAD": {
+      "n_obs": 2,
+      "genes_observed": [
+        "ATP2A2",
+        "ASPH"
+      ],
+      "dTE_mean": 0.2541,
+      "z_vs_1000null": 0.645,
+      "p_perm_two_sided": 0.51449
+    },
+    "M2_NUCLEAR_LAMINA": {
+      "n_obs": 3,
+      "genes_observed": [
+        "LMNA",
+        "NUP93",
+        "NUP153"
+      ],
+      "dTE_mean": 1.0221,
+      "z_vs_1000null": 2.634,
+      "p_perm_two_sided": 0.00999
+    },
+    "M3_INCRETIN_SOCE": {
+      "n_obs": 1,
+      "genes_observed": [
+        "STIM1"
+      ],
+      "status": "bot_MISS[UNDERPOWERED_RIBOSEQ_MODULE:M3_INCRETIN_SOCE:n=1]"
+    },
+    "M6_FIBROSIS_STROMA": {
+      "n_obs": 0,
+      "genes_observed": [],
+      "status": "bot_MISS[UNDERPOWERED_RIBOSEQ_MODULE:M6_FIBROSIS_STROMA:n=0]"
+    },
+    "M7_CARDIOMYOCYTE_CORE": {
+      "n_obs": 1,
+      "genes_observed": [
+        "TNNI3"
+      ],
+      "status": "bot_MISS[UNDERPOWERED_RIBOSEQ_MODULE:M7_CARDIOMYOCYTE_CORE:n=1]"
+    },
+    "M8_CCT_NEGCTRL": {
+      "n_obs": 6,
+      "genes_observed": [
+        "CCT2",
+        "CCT4",
+        "CCT5",
+        "CCT6A",
+        "CCT7",
+        "TCP1"
+      ],
+      "dTE_mean": 0.3848,
+      "z_vs_1000null": 1.38,
+      "p_perm_two_sided": 0.17083
+    }
+  },
+  "core_gene_dTE_audit": {
+    "SRL": "bot_MISS[NOT_EXPRESSED_IN_NONMUSCLE_RIBOSEQ]",
+    "JPH2": "bot_MISS[NOT_EXPRESSED_IN_NONMUSCLE_RIBOSEQ]",
+    "ATP2A2": {
+      "dTE_mean": 0.8286,
+      "dTE_EIF5A": 0.7553,
+      "dTE_DOHH": 0.9019,
+      "hf_log2fc_GSE116250": -0.4395
+    },
+    "LMNA": {
+      "dTE_mean": 1.2093,
+      "dTE_EIF5A": 1.3374,
+      "dTE_DOHH": 1.0813,
+      "hf_log2fc_GSE116250": 0.2055
+    },
+    "RYR2": "bot_MISS[NOT_EXPRESSED_IN_NONMUSCLE_RIBOSEQ]",
+    "PLN": "bot_MISS[NOT_EXPRESSED_IN_NONMUSCLE_RIBOSEQ]",
+    "ORAI1": "bot_MISS[NOT_EXPRESSED_IN_NONMUSCLE_RIBOSEQ]",
+    "STIM1": {
+      "dTE_mean": -0.1951,
+      "dTE_EIF5A": 0.1338,
+      "dTE_DOHH": -0.524,
+      "hf_log2fc_GSE116250": 0.695
+    },
+    "EIF5A": {
+      "dTE_mean": -0.5054,
+      "dTE_EIF5A": -0.3357,
+      "dTE_DOHH": -0.6752,
+      "hf_log2fc_GSE116250": 0.0984
+    }
+  },
+  "bot_miss_tokens": [
+    "bot_MISS[UNDERPOWERED_RIBOSEQ_MODULE:M3_INCRETIN_SOCE:n=1]",
+    "bot_MISS[UNDERPOWERED_RIBOSEQ_MODULE:M6_FIBROSIS_STROMA:n=0]",
+    "bot_MISS[UNDERPOWERED_RIBOSEQ_MODULE:M7_CARDIOMYOCYTE_CORE:n=1]",
+    "bot_MISS[NOT_EXPRESSED_IN_NONMUSCLE_RIBOSEQ:SRL]",
+    "bot_MISS[NOT_EXPRESSED_IN_NONMUSCLE_RIBOSEQ:JPH2]",
+    "bot_MISS[NOT_EXPRESSED_IN_NONMUSCLE_RIBOSEQ:RYR2]",
+    "bot_MISS[NOT_EXPRESSED_IN_NONMUSCLE_RIBOSEQ:PLN]",
+    "bot_MISS[NOT_EXPRESSED_IN_NONMUSCLE_RIBOSEQ:ORAI1]"
+  ],
+  "bot_miss_count": 8,
+  "verdict": "REFUTED"
+}

@@ -1,7 +1,7 @@
 # GENE Dossier: UNC13A
 
 - **Canonical ID:** `GENE:UNC13A`
-- **Studies:** 3 | **Suites:** 2
+- **Studies:** 4 | **Suites:** 3
 
 ## Linked Atomic Claims
 - `CLM-110EvAA-000` (`110EvAA` / `110E`): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (110E-R2, ENTER-SIS 4.4, verdict=SUPPORTED, bot_MISS=0)', 'title': 'Priority translational targets (SIGMAR1, SARM1, NAMPT, NMNAT2, C9orf72, UNC13A, STMN2, SOD1) have human-verified Open Targets + ChEMBL v3...'}`
@@ -10,3 +10,5 @@
 - `CLM-110HvK-001` (`110HvK` / `110H`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110HvK', 'summary': 'PASS (110H-R1, ENTER-SIS 4.4, AxisA=91, E3/MISSING_PUBLIC_DATA)'}`
 - `CLM-110HvT-000` (`110HvT` / `110H`): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (110H-R1, ENTER-SIS 4.4, AxisA=91, E3/PARTIALLY_SUPPORTED)', 'title': 'UNC13A and RNA-Processing Genetic Convergence'}`
 - `CLM-110HvT-001` (`110HvT` / `110H`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110HvT', 'summary': 'PASS (110H-R1, ENTER-SIS 4.4, AxisA=91, E3/PARTIALLY_SUPPORTED)'}`
+- `CLM-CONN04vB-000` (`CONN04vB` / `CONN04`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN04 (CONN04vB, ALS-PD Bioenergetic Adjudication): REFUTED (bot_MISS=0)', 'title': 'Cross-Disease ALS (GSE124439) vs PD (GSE68719, GSE20168) Cortical Convergence & STMN2/UNC13A Power Audit'}`
+- `CLM-CONN04vB-001` (`CONN04vB` / `CONN04`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN04vB', 'summary': 'Suite CONN04 (CONN04vB, ALS-PD Bioenergetic Adjudication): REFUTED (bot_MISS=0)'}`

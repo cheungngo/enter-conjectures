@@ -1,0 +1,75 @@
+{
+  "study_id": "CONN04vH",
+  "title": "CONN04 Joint ALS-PD Adjudication Atlas, Predicate-Split Claims & Cryptographic Manifest",
+  "verdict": "SUPPORTED",
+  "studies_completed": 9,
+  "verdict_counts_v0_vG": {
+    "SUPPORTED": 6,
+    "REFUTED": 2
+  },
+  "verdict_counts_overall": {
+    "SUPPORTED": 7,
+    "REFUTED": 2
+  },
+  "tensions_adjudicated": [
+    {
+      "id": "113CvZ",
+      "entity": "NMNAT2-SARM1",
+      "resolution_class": "RESOLVED_COMPOSITION_ARTIFACT",
+      "study": "CONN04vA",
+      "summary": "81.11% compositional share in GSE243639 PD midbrain; within-DA-neuron CR2 p=0.0893"
+    },
+    {
+      "id": "TENS-0018",
+      "entity": "STMN2",
+      "resolution_class": "RESOLVED_INSUFFICIENT_POWER_TOTAL_MRNA",
+      "study": "CONN04vB",
+      "summary": "Bulk total-mRNA requires N=279/arm for 80% power; cryptic-exon splicing drives pathology"
+    },
+    {
+      "id": "TENS-0019",
+      "entity": "UNC13A",
+      "resolution_class": "RESOLVED_INSUFFICIENT_POWER_TOTAL_MRNA",
+      "study": "CONN04vB",
+      "summary": "Bulk total-mRNA requires N=1,602/arm for 80% power; cryptic-exon splicing drives pathology"
+    },
+    {
+      "id": "TENS-0015",
+      "entity": "SIRT5",
+      "resolution_class": "RESOLVED_COVARIATE_PLUS_CIS_SIGNAL_PRESERVED",
+      "study": "CONN04vC+CONN04vD",
+      "summary": "37.1% OXPHOS covariance attenuation in GTEx 54-tissue, yet SIRT5xCCT/TRiC survives top-3 driver removal in 4/7 brain cohorts including ALS cortex (p=1.72e-10) & PD DA neurons (p=5.69e-3)"
+    },
+    {
+      "id": "TENS-0010",
+      "entity": "C9orf72",
+      "resolution_class": "RESOLVED_SCOPE_LINEAGE_MATURATION_BOUNDARY",
+      "study": "CONN04vE",
+      "summary": "9 contrasts across 5 iPSC cohorts show consistent C9orf72 LOF (-0.56 to -0.38) attenuating at DIV21+ (-0.07) with explicit STMN2 sign heterogeneity across maturation stages"
+    }
+  ],
+  "bridges_mapped": [
+    "BRIDGE-012 (SIRT5, 5 suites)",
+    "BRIDGE-013 (SARM1, 6 suites)"
+  ],
+  "n_bot_miss_total": 7,
+  "bot_miss_tokens": [
+    "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:sarm1]",
+    "bot_MISS[GTEX_NO_SIGNIFICANT_QTL:NMNAT2:Brain_Frontal_Cortex_BA9]",
+    "bot_MISS[GTEX_NO_SIGNIFICANT_QTL:NMNAT2:Brain_Substantia_nigra]",
+    "bot_MISS[GTEX_NO_SIGNIFICANT_QTL:NMNAT2:Whole_Blood]",
+    "bot_MISS[GTEX_NO_SIGNIFICANT_QTL:SARM1:Brain_Frontal_Cortex_BA9]",
+    "bot_MISS[GTEX_NO_SIGNIFICANT_QTL:SARM1:Brain_Substantia_nigra]",
+    "bot_MISS[GTEX_NO_SIGNIFICANT_QTL:SARM1:Muscle_Skeletal]"
+  ],
+  "kg_nodes": 35,
+  "kg_edges": 27,
+  "n_figures_dual_format": 12,
+  "governance": {
+    "ENTER_SIS": "4.4",
+    "ENTER_KIS": "1.1",
+    "PUBLIC_DATA_ONLY": true,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0
+  }
+}
