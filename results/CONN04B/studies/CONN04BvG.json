@@ -1,0 +1,114 @@
+{
+  "study_id": "CONN04BvG",
+  "title": "ChEMBL v34 Medicinal Chemistry, ClinicalTrials.gov v2 & OpenFDA FAERS Element-Wise True-PS Safety Audit",
+  "status": "SUPPORTED",
+  "chembl_targets": [
+    {
+      "target": "SIRT5",
+      "target_chembl_id": "CHEMBL1293294",
+      "n_activities_pchembl_ge_6": 3383,
+      "max_pchembl_sampled": 7.5
+    },
+    {
+      "target": "SLC7A11",
+      "target_chembl_id": "CHEMBL2095182",
+      "n_activities_pchembl_ge_6": 365,
+      "max_pchembl_sampled": 8.52
+    },
+    {
+      "target": "SLC1A2",
+      "target_chembl_id": "CHEMBL5265",
+      "n_activities_pchembl_ge_6": 0,
+      "max_pchembl_sampled": "bot_MISS[NO_PCHEMBL_GE_6]"
+    },
+    {
+      "target": "GRIN2A",
+      "target_chembl_id": "CHEMBL1972",
+      "n_activities_pchembl_ge_6": 21,
+      "max_pchembl_sampled": 8.1
+    }
+  ],
+  "drugs_audited": [
+    {
+      "target": "SLC7A11",
+      "drug_name": "SULFASALAZINE",
+      "ctgov_total_trials": 123,
+      "ctgov_max_phase": "PHASE4",
+      "faers_true_ps_total": 37937,
+      "faers_any_role_total": 75940,
+      "bystander_inflation_ratio": 2.002,
+      "faers_hepatic_ps_events": 968,
+      "faers_hepatic_ps_pct": 2.552,
+      "faers_neuro_ps_events": 2063,
+      "faers_neuro_ps_pct": 5.438,
+      "faers_ae_breakdown": {
+        "HEPATOTOXICITY": 372,
+        "DRUG-INDUCED LIVER INJURY": 596,
+        "SEIZURE": 0,
+        "CONFUSIONAL STATE": 2063,
+        "FALL": 0
+      }
+    },
+    {
+      "target": "SLC7A11_GSH",
+      "drug_name": "ACETYLCYSTEINE",
+      "ctgov_total_trials": 687,
+      "ctgov_max_phase": "PHASE4",
+      "faers_true_ps_total": 4436,
+      "faers_any_role_total": 11163,
+      "bystander_inflation_ratio": 2.516,
+      "faers_hepatic_ps_events": 73,
+      "faers_hepatic_ps_pct": 1.646,
+      "faers_neuro_ps_events": 174,
+      "faers_neuro_ps_pct": 3.922,
+      "faers_ae_breakdown": {
+        "HEPATOTOXICITY": 42,
+        "DRUG-INDUCED LIVER INJURY": 31,
+        "SEIZURE": 43,
+        "CONFUSIONAL STATE": 45,
+        "FALL": 86
+      }
+    },
+    {
+      "target": "SLC1A2_GLU",
+      "drug_name": "RILUZOLE",
+      "ctgov_total_trials": 103,
+      "ctgov_max_phase": "PHASE4",
+      "faers_true_ps_total": 760,
+      "faers_any_role_total": 1902,
+      "bystander_inflation_ratio": 2.503,
+      "faers_hepatic_ps_events": 2,
+      "faers_hepatic_ps_pct": 0.263,
+      "faers_neuro_ps_events": 26,
+      "faers_neuro_ps_pct": 3.421,
+      "faers_ae_breakdown": {
+        "HEPATOTOXICITY": 1,
+        "DRUG-INDUCED LIVER INJURY": 1,
+        "SEIZURE": 2,
+        "CONFUSIONAL STATE": 4,
+        "FALL": 20
+      }
+    },
+    {
+      "target": "GRIN2A_NMDA",
+      "drug_name": "MEMANTINE",
+      "ctgov_total_trials": 271,
+      "ctgov_max_phase": "PHASE4",
+      "faers_true_ps_total": 3472,
+      "faers_any_role_total": "bot_MISS[OPENFDA_RATE_LIMIT]",
+      "bystander_inflation_ratio": "bot_MISS[OPENFDA_RATE_LIMIT]",
+      "faers_hepatic_ps_events": 17,
+      "faers_hepatic_ps_pct": 0.49,
+      "faers_neuro_ps_events": 500,
+      "faers_neuro_ps_pct": 14.401,
+      "faers_ae_breakdown": {
+        "HEPATOTOXICITY": 5,
+        "DRUG-INDUCED LIVER INJURY": 12,
+        "SEIZURE": 51,
+        "CONFUSIONAL STATE": 186,
+        "FALL": 263
+      }
+    }
+  ],
+  "bot_MISS_count": 1
+}

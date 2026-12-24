@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="edge" attr.name="study" attr.type="string"/>
+<key id="d1" for="edge" attr.name="relation" attr.type="string"/>
+<key id="d0" for="node" attr.name="node_type" attr.type="string"/>
+<graph edgedefault="directed"><node id="TARDBP">
+  <data key="d0">gene</data>
+</node>
+<node id="STMN2">
+  <data key="d0">gene</data>
+</node>
+<node id="UNC13A">
+  <data key="d0">gene</data>
+</node>
+<node id="SLC7A11">
+  <data key="d0">gene</data>
+</node>
+<node id="SLC1A2">
+  <data key="d0">gene</data>
+</node>
+<node id="GPX4">
+  <data key="d0">gene</data>
+</node>
+<node id="SIRT5">
+  <data key="d0">gene</data>
+</node>
+<node id="CCT_TRiC">
+  <data key="d0">module</data>
+</node>
+<node id="CGR01_NMDA_AMPA">
+  <data key="d0">module</data>
+</node>
+<node id="ER_CA2_AXIS">
+  <data key="d0">module</data>
+</node>
+<node id="Astrocyte_ASC">
+  <data key="d0">celltype</data>
+</node>
+<node id="Excitatory_EX">
+  <data key="d0">celltype</data>
+</node>
+<node id="HYP-EC-0004">
+  <data key="d0">hypothesis</data>
+</node>
+<node id="TENS-0022">
+  <data key="d0">tension</data>
+</node>
+<node id="TENS-0029">
+  <data key="d0">tension</data>
+</node>
+<node id="SULFASALAZINE">
+  <data key="d0">drug</data>
+</node>
+<node id="ACETYLCYSTEINE">
+  <data key="d0">drug</data>
+</node>
+<node id="RILUZOLE">
+  <data key="d0">drug</data>
+</node>
+<edge source="TARDBP" target="STMN2">
+  <data key="d1">cryptic_exon_loss_N3_vs_279</data>
+  <data key="d2">CONN04BvA</data>
+</edge>
+<edge source="TARDBP" target="UNC13A">
+  <data key="d1">cryptic_exon_kd_N4_vs_1602</data>
+  <data key="d2">CONN04BvA</data>
+</edge>
+<edge source="SLC7A11" target="SLC1A2">
+  <data key="d1">astrocytic_coexpression_rho088</data>
+  <data key="d2">CONN04BvC</data>
+</edge>
+<edge source="SIRT5" target="CCT_TRiC">
+  <data key="d1">postmitotic_proteostasis_rho059</data>
+  <data key="d2">CONN04BvD</data>
+</edge>
+<edge source="SIRT5" target="TENS-0029">
+  <data key="d1">brain_cis_eqtl_coloc_PPH4_0994</data>
+  <data key="d2">CONN04BvE</data>
+</edge>
+<edge source="CCT_TRiC" target="CGR01_NMDA_AMPA">
+  <data key="d1">synaptic_resilience_noTop3_rho054</data>
+  <data key="d2">CONN04BvD</data>
+</edge>
+<edge source="CGR01_NMDA_AMPA" target="ER_CA2_AXIS">
+  <data key="d1">neuronal_adj_coupling_p1e22</data>
+  <data key="d2">CONN04BvB</data>
+</edge>
+<edge source="CGR01_NMDA_AMPA" target="HYP-EC-0004">
+  <data key="d1">supported_3_of_4_cohorts</data>
+  <data key="d2">CONN04BvB</data>
+</edge>
+<edge source="Astrocyte_ASC" target="TENS-0022">
+  <data key="d1">resolves_via_60x_enrichment</data>
+  <data key="d2">CONN04BvC</data>
+</edge>
+<edge source="RILUZOLE" target="SLC1A2">
+  <data key="d1">faers_true_ps_hepatic_0p26pct</data>
+  <data key="d2">CONN04BvG</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,250 @@
+{
+  "study_id": "CONN04BvF",
+  "title": "cgr-v2.grok.me Synaptic Backfire Screen: SLC7A11 Ferroptosis Induction vs Glutamate Clearance & SIRT5-CCT Balance",
+  "status": "SUPPORTED",
+  "backfire_modules": [
+    {
+      "module": "FERROPTOSIS_STRESS",
+      "n_genes_mapped": 5,
+      "mean_Control": 4.8551,
+      "mean_Erastin": 6.1453,
+      "mean_Ferrostatin1": 4.5873,
+      "delta_Erastin_vs_Ctrl": 1.2902,
+      "p_Erastin_vs_Ctrl": 0.00020722562450713896,
+      "delta_Fer1_vs_Erastin": -1.558,
+      "p_Fer1_vs_Erastin": 6.305868076592751e-05
+    },
+    {
+      "module": "GLUTAMATE_CLEARANCE",
+      "n_genes_mapped": 3,
+      "mean_Control": 0.8083,
+      "mean_Erastin": 1.1261,
+      "mean_Ferrostatin1": 0.8061,
+      "delta_Erastin_vs_Ctrl": 0.3177,
+      "p_Erastin_vs_Ctrl": 6.629224800329346e-05,
+      "delta_Fer1_vs_Erastin": -0.32,
+      "p_Fer1_vs_Erastin": 0.016319276476131076
+    },
+    {
+      "module": "CGR01_NMDA_AMPA",
+      "n_genes_mapped": 9,
+      "mean_Control": 1.106,
+      "mean_Erastin": 1.0257,
+      "mean_Ferrostatin1": 1.0994,
+      "delta_Erastin_vs_Ctrl": -0.0803,
+      "p_Erastin_vs_Ctrl": 0.019388458718616632,
+      "delta_Fer1_vs_Erastin": 0.0737,
+      "p_Fer1_vs_Erastin": 0.017879243193498002
+    },
+    {
+      "module": "ER_CA2_HOMEOSTASIS",
+      "n_genes_mapped": 5,
+      "mean_Control": 4.3967,
+      "mean_Erastin": 4.918,
+      "mean_Ferrostatin1": 4.5388,
+      "delta_Erastin_vs_Ctrl": 0.5213,
+      "p_Erastin_vs_Ctrl": 0.0009470179529586095,
+      "delta_Fer1_vs_Erastin": -0.3792,
+      "p_Fer1_vs_Erastin": 0.0047667697072461155
+    },
+    {
+      "module": "SIRT5_CCT_PROTEOSTASIS",
+      "n_genes_mapped": 9,
+      "mean_Control": 7.3106,
+      "mean_Erastin": 6.7845,
+      "mean_Ferrostatin1": 7.2416,
+      "delta_Erastin_vs_Ctrl": -0.5261,
+      "p_Erastin_vs_Ctrl": 0.00013393117974243047,
+      "delta_Fer1_vs_Erastin": 0.4571,
+      "p_Fer1_vs_Erastin": 0.00685993252430043
+    }
+  ],
+  "excitotoxicity_gate_flag": "CLEARANCE_MATCHED",
+  "reactome_pathways_mapped": {
+    "SLC7A11": 11,
+    "SLC1A2": 7,
+    "SIRT5": 9,
+    "GRIN2A": 2,
+    "ATP2A2": 6,
+    "STMN2": 6
+  },
+  "reactome_top_pathways": {
+    "SLC7A11": [
+      {
+        "stId": "R-HSA-378515",
+        "name": "SLC7A11"
+      },
+      {
+        "stId": "R-DRE-378515",
+        "name": "slc7a11"
+      },
+      {
+        "stId": "R-RNO-378515",
+        "name": "Slc7a11"
+      },
+      {
+        "stId": "R-HSA-9761709",
+        "name": "SLC7A11 gene"
+      },
+      {
+        "stId": "R-DME-378515-5",
+        "name": "Homologues of SLC7A11"
+      },
+      {
+        "stId": "R-HSA-9761741",
+        "name": "SLC7A11 gene:p-AcK-NFE2L2:ATF4"
+      },
+      {
+        "stId": "R-HSA-378505",
+        "name": "SLC7A11:SLC3A2 heterodimer"
+      },
+      {
+        "stId": "R-CFA-378505",
+        "name": "SLC7A11:SLC3A2 heterodimer"
+      },
+      {
+        "stId": "R-HSA-9761841",
+        "name": "AcK-NFE2L2-dependent SLC7A11 expression"
+      },
+      {
+        "stId": "R-HSA-9761815",
+        "name": "AcK-NFE2L2 and ATF4 bind the SLC7A11 gene"
+      },
+      {
+        "stId": "R-HSA-378513",
+        "name": "SLC7A11-mediated exchange of extracellular cysteine and cytosolic glutamate"
+      }
+    ],
+    "SLC1A2": [
+      {
+        "stId": "R-HSA-210459",
+        "name": "SLC1A2"
+      },
+      {
+        "stId": "R-CFA-210459",
+        "name": "SLC1A2"
+      },
+      {
+        "stId": "R-GGA-210459",
+        "name": "SLC1A2"
+      },
+      {
+        "stId": "R-CEL-210459-5",
+        "name": "Homologues of SLC1A2"
+      },
+      {
+        "stId": "R-HSA-210439",
+        "name": "glutamate uptake by astrocytes"
+      },
+      {
+        "stId": "R-HSA-210404",
+        "name": "SLC1A1-3,6,7 exchange L-Glu, H+ and 3Na+ for K+"
+      },
+      {
+        "stId": "R-HSA-428015",
+        "name": "SLC1A1,2,3,6,7 cotransport L-Glu,L-Asp,D-Asp,H+,3Na+ from extracellular region to cytosol"
+      }
+    ],
+    "SIRT5": [
+      {
+        "stId": "R-HSA-5687778",
+        "name": "SIRT5"
+      },
+      {
+        "stId": "R-MMU-9955432",
+        "name": "Sirt5"
+      },
+      {
+        "stId": "R-RNO-5687778",
+        "name": "SIRT5"
+      },
+      {
+        "stId": "R-HSA-9955504",
+        "name": "SIRT5 deglutarylates CPS1"
+      },
+      {
+        "stId": "R-HSA-5688294",
+        "name": "SIRT5 deacetylates Cytochrome C"
+      },
+      {
+        "stId": "R-HSA-9955518",
+        "name": "SIRT5 desuccinylates CPS1"
+      },
+      {
+        "stId": "R-HSA-5688288",
+        "name": "SIRT5:Zn2+"
+      },
+      {
+        "stId": "R-DRE-5688288",
+        "name": "SIRT5:Zn2+"
+      },
+      {
+        "stId": "R-SSC-5688288",
+        "name": "SIRT5:Zn2+"
+      }
+    ],
+    "GRIN2A": [
+      {
+        "stId": "R-HSA-9022699",
+        "name": "MECP2 regulates neuronal receptors and channels"
+      },
+      {
+        "stId": "R-HSA-8986944",
+        "name": "Transcriptional Regulation by MECP2"
+      }
+    ],
+    "ATP2A2": [
+      {
+        "stId": "R-HSA-391962",
+        "name": "ATP2A2"
+      },
+      {
+        "stId": "R-HSA-427903",
+        "name": "ATP2A2"
+      },
+      {
+        "stId": "R-GGA-391962",
+        "name": "ATP2A2"
+      },
+      {
+        "stId": "P16615-1",
+        "name": "ATP2A2"
+      },
+      {
+        "stId": "R-HSA-5578777",
+        "name": "DMPK phosphorylates PLN"
+      },
+      {
+        "stId": "R-HSA-5617182",
+        "name": "PRKACA phosphorylates PLN"
+      }
+    ],
+    "STMN2": [
+      {
+        "stId": "R-HSA-9696513",
+        "name": "STMN2"
+      },
+      {
+        "stId": "R-RNO-9696513",
+        "name": "Stmn2"
+      },
+      {
+        "stId": "R-SSC-9696513",
+        "name": "STMN2"
+      },
+      {
+        "stId": "R-HSA-9696271",
+        "name": "RND1 binds effectors"
+      },
+      {
+        "stId": "R-HSA-9696268",
+        "name": "RND3 binds effectors"
+      },
+      {
+        "stId": "R-HSA-9696266",
+        "name": "RND2 binds effectors"
+      }
+    ]
+  },
+  "bot_MISS_count": 0
+}

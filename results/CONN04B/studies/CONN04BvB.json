@@ -1,0 +1,79 @@
+{
+  "study_id": "CONN04BvB",
+  "title": "Testing HYP-EC-0004 & TENS-0029 (GLUTAMATE_CYCLE / CGR01_NMDA_AMPA vs ER Ca2+) Across 4 Brain Cohorts",
+  "status": "SUPPORTED",
+  "hypothesis_tested": "HYP-EC-0004",
+  "tension_tested": "TENS-0029",
+  "cohorts": [
+    {
+      "cohort": "GSE80655_SCZ_BD_MDD_3Regions",
+      "n_samples": 281,
+      "rho_CGR01_ERCa2_raw": 0.6608,
+      "p_CGR01_ERCa2_raw": 1.2224968087962674e-36,
+      "rho_GluCycle_ERCa2_raw": 0.0925,
+      "p_GluCycle_ERCa2_raw": 0.12167244276576565,
+      "top3_drivers_removed": [
+        "GRIN2B",
+        "GRIA2",
+        "HOMER1"
+      ],
+      "rho_CGR01_ERCa2_noTop3": 0.4151,
+      "p_CGR01_ERCa2_noTop3": 3.9186240522090173e-13,
+      "beta_CGR01_ERCa2_neuronal_adj": 0.774,
+      "p_CGR01_ERCa2_neuronal_adj": 1.8660464350713268e-22
+    },
+    {
+      "cohort": "GSE101521_MDD_DLPFC_BA9",
+      "n_samples": 59,
+      "rho_CGR01_ERCa2_raw": 0.6364,
+      "p_CGR01_ERCa2_raw": 6.067930560649514e-08,
+      "rho_GluCycle_ERCa2_raw": -0.1302,
+      "p_GluCycle_ERCa2_raw": 0.3258250899169861,
+      "top3_drivers_removed": [
+        "GRIN2A",
+        "GRIA3",
+        "DLG4"
+      ],
+      "rho_CGR01_ERCa2_noTop3": 0.5276,
+      "p_CGR01_ERCa2_noTop3": 1.752547357097331e-05,
+      "beta_CGR01_ERCa2_neuronal_adj": 1.0751,
+      "p_CGR01_ERCa2_neuronal_adj": 2.5300040961886417e-08
+    },
+    {
+      "cohort": "GSE68719_PD_BA9_Cortex",
+      "n_samples": 73,
+      "rho_CGR01_ERCa2_raw": 0.865,
+      "p_CGR01_ERCa2_raw": 5.928989507995604e-23,
+      "rho_GluCycle_ERCa2_raw": -0.0073,
+      "p_GluCycle_ERCa2_raw": 0.9508365923798161,
+      "top3_drivers_removed": [
+        "GRIN2A",
+        "GRIN2B",
+        "HOMER1"
+      ],
+      "rho_CGR01_ERCa2_noTop3": 0.7757,
+      "p_CGR01_ERCa2_noTop3": 7.698419855971384e-16,
+      "beta_CGR01_ERCa2_neuronal_adj": 0.7968,
+      "p_CGR01_ERCa2_neuronal_adj": 1.4084947390807587e-06
+    },
+    {
+      "cohort": "GSE174367_AD_PFC_Excitatory_snRNA",
+      "n_samples": 18,
+      "rho_CGR01_ERCa2_raw": -0.0712,
+      "p_CGR01_ERCa2_raw": 0.7788829476841138,
+      "rho_GluCycle_ERCa2_raw": 0.1311,
+      "p_GluCycle_ERCa2_raw": 0.6041941281040613,
+      "top3_drivers_removed": [
+        "HOMER1",
+        "GRIA2",
+        "DLG4"
+      ],
+      "rho_CGR01_ERCa2_noTop3": -0.0609,
+      "p_CGR01_ERCa2_noTop3": 0.8103299008966292,
+      "beta_CGR01_ERCa2_neuronal_adj": -0.1886,
+      "p_CGR01_ERCa2_neuronal_adj": 0.4536372944479695
+    }
+  ],
+  "n_cohorts_surviving_adj_and_noTop3": 3,
+  "bot_MISS_count": 0
+}

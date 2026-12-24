@@ -1,0 +1,226 @@
+{
+  "study_id": "CONN03BvE",
+  "title": "Multi-Tissue Cis-eQTL & sQTL Wakefield ABF Colocalization (OAS1, CD40, C4A) Across Brain, Artery & Blood",
+  "status": "SUPPORTED",
+  "qtl_summary": [
+    {
+      "gene": "OAS1",
+      "tissue": "Whole_Blood",
+      "n_eqtl": 140,
+      "n_sqtl": 250,
+      "min_eqtl_p": 1.4643900000000001e-18,
+      "min_sqtl_p": 6.599499999999999e-227
+    },
+    {
+      "gene": "OAS1",
+      "tissue": "Artery_Aorta",
+      "n_eqtl": 0,
+      "n_sqtl": 250,
+      "min_eqtl_p": "bot_MISS[NO_EQTL]",
+      "min_sqtl_p": 5.852329999999999e-88
+    },
+    {
+      "gene": "OAS1",
+      "tissue": "Brain_Frontal_Cortex_BA9",
+      "n_eqtl": 0,
+      "n_sqtl": 206,
+      "min_eqtl_p": "bot_MISS[NO_EQTL]",
+      "min_sqtl_p": 4.7294e-37
+    },
+    {
+      "gene": "OAS1",
+      "tissue": "Brain_Cortex",
+      "n_eqtl": 0,
+      "n_sqtl": 229,
+      "min_eqtl_p": "bot_MISS[NO_EQTL]",
+      "min_sqtl_p": 5.21024e-34
+    },
+    {
+      "gene": "CD40",
+      "tissue": "Whole_Blood",
+      "n_eqtl": 132,
+      "n_sqtl": 0,
+      "min_eqtl_p": 6.4869e-50,
+      "min_sqtl_p": "bot_MISS[NO_SQTL]"
+    },
+    {
+      "gene": "CD40",
+      "tissue": "Artery_Aorta",
+      "n_eqtl": 98,
+      "n_sqtl": 44,
+      "min_eqtl_p": 6.32778e-15,
+      "min_sqtl_p": 3.84639e-46
+    },
+    {
+      "gene": "CD40",
+      "tissue": "Brain_Frontal_Cortex_BA9",
+      "n_eqtl": 11,
+      "n_sqtl": 0,
+      "min_eqtl_p": 7.39199e-06,
+      "min_sqtl_p": "bot_MISS[NO_SQTL]"
+    },
+    {
+      "gene": "CD40",
+      "tissue": "Brain_Cortex",
+      "n_eqtl": 40,
+      "n_sqtl": 0,
+      "min_eqtl_p": 5.55174e-07,
+      "min_sqtl_p": "bot_MISS[NO_SQTL]"
+    },
+    {
+      "gene": "C4A",
+      "tissue": "Whole_Blood",
+      "n_eqtl": 250,
+      "n_sqtl": 0,
+      "min_eqtl_p": 5.762050000000001e-18,
+      "min_sqtl_p": "bot_MISS[NO_SQTL]"
+    },
+    {
+      "gene": "C4A",
+      "tissue": "Artery_Aorta",
+      "n_eqtl": 250,
+      "n_sqtl": 0,
+      "min_eqtl_p": 2.2021200000000003e-18,
+      "min_sqtl_p": "bot_MISS[NO_SQTL]"
+    },
+    {
+      "gene": "C4A",
+      "tissue": "Brain_Frontal_Cortex_BA9",
+      "n_eqtl": 250,
+      "n_sqtl": 0,
+      "min_eqtl_p": 5.07621e-08,
+      "min_sqtl_p": "bot_MISS[NO_SQTL]"
+    },
+    {
+      "gene": "C4A",
+      "tissue": "Brain_Cortex",
+      "n_eqtl": 250,
+      "n_sqtl": 0,
+      "min_eqtl_p": 1.05561e-08,
+      "min_sqtl_p": "bot_MISS[NO_SQTL]"
+    }
+  ],
+  "coloc_results": [
+    {
+      "gene": "OAS1",
+      "qtl_type": "SQTL",
+      "tissue_1": "Whole_Blood",
+      "tissue_2": "Artery_Aorta",
+      "n_shared": 229,
+      "PP_H4": 1.0,
+      "PP_H3": 0.0,
+      "shared_causal": true
+    },
+    {
+      "gene": "OAS1",
+      "qtl_type": "SQTL",
+      "tissue_1": "Whole_Blood",
+      "tissue_2": "Brain_Cortex",
+      "n_shared": 180,
+      "PP_H4": 1.0,
+      "PP_H3": 0.0,
+      "shared_causal": true
+    },
+    {
+      "gene": "OAS1",
+      "qtl_type": "SQTL",
+      "tissue_1": "Artery_Aorta",
+      "tissue_2": "Brain_Cortex",
+      "n_shared": 198,
+      "PP_H4": 1.0,
+      "PP_H3": 0.0,
+      "shared_causal": true
+    },
+    {
+      "gene": "OAS1",
+      "qtl_type": "SQTL",
+      "tissue_1": "Brain_Frontal_Cortex_BA9",
+      "tissue_2": "Brain_Cortex",
+      "n_shared": 203,
+      "PP_H4": 1.0,
+      "PP_H3": 0.0,
+      "shared_causal": true
+    },
+    {
+      "gene": "CD40",
+      "qtl_type": "EQTL",
+      "tissue_1": "Whole_Blood",
+      "tissue_2": "Artery_Aorta",
+      "n_shared": 52,
+      "PP_H4": 0.9895,
+      "PP_H3": 0.0105,
+      "shared_causal": true
+    },
+    {
+      "gene": "CD40",
+      "qtl_type": "EQTL",
+      "tissue_1": "Whole_Blood",
+      "tissue_2": "Brain_Cortex",
+      "n_shared": 32,
+      "PP_H4": 0.9866,
+      "PP_H3": 0.0126,
+      "shared_causal": true
+    },
+    {
+      "gene": "CD40",
+      "qtl_type": "EQTL",
+      "tissue_1": "Artery_Aorta",
+      "tissue_2": "Brain_Cortex",
+      "n_shared": 32,
+      "PP_H4": 0.9906,
+      "PP_H3": 0.0088,
+      "shared_causal": true
+    },
+    {
+      "gene": "CD40",
+      "qtl_type": "EQTL",
+      "tissue_1": "Brain_Frontal_Cortex_BA9",
+      "tissue_2": "Brain_Cortex",
+      "n_shared": 11,
+      "PP_H4": 0.9847,
+      "PP_H3": 0.0089,
+      "shared_causal": true
+    },
+    {
+      "gene": "C4A",
+      "qtl_type": "EQTL",
+      "tissue_1": "Whole_Blood",
+      "tissue_2": "Artery_Aorta",
+      "n_shared": 137,
+      "PP_H4": 0.9886,
+      "PP_H3": 0.0114,
+      "shared_causal": true
+    },
+    {
+      "gene": "C4A",
+      "qtl_type": "EQTL",
+      "tissue_1": "Whole_Blood",
+      "tissue_2": "Brain_Cortex",
+      "n_shared": 114,
+      "PP_H4": 0.8093,
+      "PP_H3": 0.1874,
+      "shared_causal": true
+    },
+    {
+      "gene": "C4A",
+      "qtl_type": "EQTL",
+      "tissue_1": "Artery_Aorta",
+      "tissue_2": "Brain_Cortex",
+      "n_shared": 175,
+      "PP_H4": 0.197,
+      "PP_H3": 0.8023,
+      "shared_causal": false
+    },
+    {
+      "gene": "C4A",
+      "qtl_type": "EQTL",
+      "tissue_1": "Brain_Frontal_Cortex_BA9",
+      "tissue_2": "Brain_Cortex",
+      "n_shared": 208,
+      "PP_H4": 0.9527,
+      "PP_H3": 0.047,
+      "shared_causal": true
+    }
+  ],
+  "bot_MISS_count": 3
+}
