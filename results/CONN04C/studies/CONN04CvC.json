@@ -1,0 +1,69 @@
+{
+  "study_id": "CONN04CvC",
+  "title": "Testing CONN-00338 (DNA_REPAIR <-> OXPHOS) in Dividing Tumors (TCGA-BRCA/LIHC) vs Post-Mitotic Cortex",
+  "connection_id": "CONN-00338",
+  "hypothesis_id": "HYP-EC-0051",
+  "cohort_comparisons": [
+    {
+      "cohort": "TCGA-BRCA",
+      "compartment": "MITOTIC_TUMOR",
+      "n": 1082,
+      "dna_repair_vs_oxphos_raw_rho": -0.0304,
+      "raw_p": 0.3181,
+      "dna_repair_vs_oxphos_prolif_adj_rho": -0.2882,
+      "adj_p": 3.874e-22,
+      "brca1_vs_bard1_raw_rho": 0.4671,
+      "brca1_vs_bard1_prolif_adj_rho": 0.3276,
+      "brca1_vs_prolif_rho": 0.5177
+    },
+    {
+      "cohort": "TCGA-LIHC",
+      "compartment": "MITOTIC_TUMOR",
+      "n": 366,
+      "dna_repair_vs_oxphos_raw_rho": -0.4658,
+      "raw_p": 4.12e-21,
+      "dna_repair_vs_oxphos_prolif_adj_rho": -0.3497,
+      "adj_p": 5.773e-12,
+      "brca1_vs_bard1_raw_rho": 0.5486,
+      "brca1_vs_bard1_prolif_adj_rho": 0.3535,
+      "brca1_vs_prolif_rho": 0.7933
+    },
+    {
+      "cohort": "GSE127468_HIV_CD4",
+      "compartment": "MITOTIC_IMMUNE",
+      "n": 24,
+      "dna_repair_vs_oxphos_raw_rho": 0.6574,
+      "raw_p": 0.000482,
+      "dna_repair_vs_oxphos_prolif_adj_rho": 0.0542,
+      "adj_p": 0.8015,
+      "brca1_vs_bard1_raw_rho": 0.34,
+      "brca1_vs_bard1_prolif_adj_rho": -0.149,
+      "brca1_vs_prolif_rho": 0.9522
+    },
+    {
+      "cohort": "GSE80655_Cortex_Psych",
+      "compartment": "POSTMITOTIC_CORTEX",
+      "n": 281,
+      "dna_repair_vs_oxphos_raw_rho": -0.0395,
+      "raw_p": 0.5097,
+      "dna_repair_vs_oxphos_prolif_adj_rho": -0.2972,
+      "adj_p": 3.866e-07,
+      "brca1_vs_bard1_raw_rho": 0.4872,
+      "brca1_vs_bard1_prolif_adj_rho": 0.4654,
+      "brca1_vs_prolif_rho": 0.1634
+    },
+    {
+      "cohort": "GSE68719_Cortex_PD",
+      "compartment": "POSTMITOTIC_CORTEX",
+      "n": 73,
+      "dna_repair_vs_oxphos_raw_rho": -0.458,
+      "raw_p": 4.607e-05,
+      "dna_repair_vs_oxphos_prolif_adj_rho": -0.5092,
+      "adj_p": 4.21e-06,
+      "brca1_vs_bard1_raw_rho": 0.5563,
+      "brca1_vs_bard1_prolif_adj_rho": 0.5842,
+      "brca1_vs_prolif_rho": -0.0593
+    }
+  ],
+  "verdict": "SUPPORTED"
+}

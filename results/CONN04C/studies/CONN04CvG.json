@@ -1,0 +1,221 @@
+{
+  "study_id": "CONN04CvG",
+  "title": "Translational Pharmacology & True-PS Safety Audit: CCR5 (Maraviroc), PARP1 (Olaparib), PDCD1 (Pembrolizumab), Capsid (Lenacapavir)",
+  "chembl_v34": {
+    "CCR5": {
+      "target_chembl_id": "CHEMBL274",
+      "n_potent_activities_pchembl_ge6": 2720,
+      "n_approved_mechanisms": 12,
+      "sample_mechanisms": [
+        {
+          "molecule_chembl_id": "CHEMBL256907",
+          "action_type": "ANTAGONIST",
+          "mechanism": "C-C chemokine receptor type 5 antagonist"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL2110727",
+          "action_type": "ANTAGONIST",
+          "mechanism": "C-C chemokine receptor type 5 antagonist"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL5095029",
+          "action_type": "ANTAGONIST",
+          "mechanism": "C-C chemokine receptor type 5 antagonist"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL1951914",
+          "action_type": "ANTAGONIST",
+          "mechanism": "C-C chemokine receptor type 5 antagonist"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL1688243",
+          "action_type": "ANTAGONIST",
+          "mechanism": "C-C chemokine receptor type 5 antagonist"
+        }
+      ]
+    },
+    "PARP1": {
+      "target_chembl_id": "CHEMBL3105",
+      "n_potent_activities_pchembl_ge6": 5074,
+      "n_approved_mechanisms": 8,
+      "sample_mechanisms": [
+        {
+          "molecule_chembl_id": "CHEMBL3137320",
+          "action_type": "INHIBITOR",
+          "mechanism": "Poly [ADP-ribose] polymerase-1 inhibitor"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL3137318",
+          "action_type": "INHIBITOR",
+          "mechanism": "Poly [ADP-ribose] polymerase-1 inhibitor"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL1094636",
+          "action_type": "INHIBITOR",
+          "mechanism": "Poly [ADP-ribose] polymerase-1 inhibitor"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL3989922",
+          "action_type": "INHIBITOR",
+          "mechanism": "Poly [ADP-ribose] polymerase-1 inhibitor"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL3644587",
+          "action_type": "INHIBITOR",
+          "mechanism": "Poly [ADP-ribose] polymerase-1 inhibitor"
+        }
+      ]
+    },
+    "PDCD1": {
+      "target_chembl_id": "CHEMBL3706566",
+      "n_potent_activities_pchembl_ge6": 608,
+      "n_approved_mechanisms": 0,
+      "sample_mechanisms": []
+    }
+  },
+  "clinicaltrials_v2": {
+    "MARAVIROC": {
+      "total_trials": 171,
+      "focused_condition_query": "HIV OR cancer",
+      "focused_trials": 136
+    },
+    "OLAPARIB": {
+      "total_trials": 508,
+      "focused_condition_query": "cancer",
+      "focused_trials": 497
+    },
+    "PEMBROLIZUMAB": {
+      "total_trials": 3030,
+      "focused_condition_query": "HIV AND cancer",
+      "focused_trials": 1
+    },
+    "LENACAPAVIR": {
+      "total_trials": 44,
+      "focused_condition_query": "HIV",
+      "focused_trials": 26
+    }
+  },
+  "openfda_faers_true_ps": {
+    "MARAVIROC": {
+      "total_true_ps_reports": 2282,
+      "paginated_100_elementwise_ps_verified": 88,
+      "safety_clusters": {
+        "immune_related_AE": {
+          "n_reports": 8,
+          "pct_of_true_ps": 0.351
+        },
+        "hepatotoxicity": {
+          "n_reports": 66,
+          "pct_of_true_ps": 2.892
+        },
+        "myelosuppression": {
+          "n_reports": 104,
+          "pct_of_true_ps": 4.557
+        }
+      },
+      "top_10_reactions": {
+        "VIROLOGIC FAILURE": 141,
+        "VIRAL MUTATION IDENTIFIED": 128,
+        "PATHOGEN RESISTANCE": 125,
+        "OFF LABEL USE": 94,
+        "PAIN": 94,
+        "ANXIETY": 92,
+        "DRUG INEFFECTIVE": 92,
+        "DRUG RESISTANCE": 85,
+        "DRUG INTERACTION": 77,
+        "EMOTIONAL DISTRESS": 73
+      }
+    },
+    "OLAPARIB": {
+      "total_true_ps_reports": 21391,
+      "paginated_100_elementwise_ps_verified": 100,
+      "safety_clusters": {
+        "immune_related_AE": {
+          "n_reports": 222,
+          "pct_of_true_ps": 1.038
+        },
+        "hepatotoxicity": {
+          "n_reports": 208,
+          "pct_of_true_ps": 0.972
+        },
+        "myelosuppression": {
+          "n_reports": 2638,
+          "pct_of_true_ps": 12.332
+        }
+      },
+      "top_10_reactions": {
+        "DEATH": 4833,
+        "MALIGNANT NEOPLASM PROGRESSION": 2127,
+        "NAUSEA": 1901,
+        "FATIGUE": 1829,
+        "ANAEMIA": 1663,
+        "OFF LABEL USE": 967,
+        "VOMITING": 760,
+        "NEUROPATHY PERIPHERAL": 709,
+        "DRUG INEFFECTIVE": 687,
+        "ASTHENIA": 647
+      }
+    },
+    "PEMBROLIZUMAB": {
+      "total_true_ps_reports": 108396,
+      "paginated_100_elementwise_ps_verified": 100,
+      "safety_clusters": {
+        "immune_related_AE": {
+          "n_reports": 8771,
+          "pct_of_true_ps": 8.092
+        },
+        "hepatotoxicity": {
+          "n_reports": 3299,
+          "pct_of_true_ps": 3.043
+        },
+        "myelosuppression": {
+          "n_reports": 7918,
+          "pct_of_true_ps": 7.305
+        }
+      },
+      "top_10_reactions": {
+        "MALIGNANT NEOPLASM PROGRESSION": 12381,
+        "DEATH": 6043,
+        "DIARRHOEA": 5908,
+        "FATIGUE": 5236,
+        "OFF LABEL USE": 4861,
+        "PYREXIA": 4011,
+        "RASH": 3882,
+        "NAUSEA": 3665,
+        "PRODUCT USE IN UNAPPROVED INDICATION": 3593,
+        "DECREASED APPETITE": 3395
+      }
+    },
+    "LENACAPAVIR": {
+      "total_true_ps_reports": 506,
+      "paginated_100_elementwise_ps_verified": 99,
+      "safety_clusters": {
+        "immune_related_AE": {
+          "n_reports": 0,
+          "pct_of_true_ps": 0.0
+        },
+        "hepatotoxicity": {
+          "n_reports": 0,
+          "pct_of_true_ps": 0.0
+        },
+        "myelosuppression": {
+          "n_reports": 0,
+          "pct_of_true_ps": 0.0
+        }
+      },
+      "top_10_reactions": {
+        "INJECTION SITE DISCHARGE": 149,
+        "INJECTION SITE PAIN": 141,
+        "INJECTION SITE NODULE": 113,
+        "INJECTION SITE ERYTHEMA": 43,
+        "INJECTION SITE MASS": 37,
+        "INJECTION SITE SWELLING": 24,
+        "INJECTION SITE CELLULITIS": 17,
+        "LOSS OF CONSCIOUSNESS": 16,
+        "INJECTION SITE BRUISING": 15,
+        "INJECTION SITE REACTION": 14
+      }
+    }
+  },
+  "verdict": "VERIFIED_TRANSLATIONAL_SAFETY_PROFILE"
+}

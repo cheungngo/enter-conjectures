@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d2" for="edge" attr.name="relation" attr.type="string"/>
+<key id="d1" for="node" attr.name="description" attr.type="string"/>
+<key id="d0" for="node" attr.name="node_type" attr.type="string"/>
+<graph edgedefault="directed"><node id="HIV_RESTRICTION">
+  <data key="d0">module</data>
+  <data key="d1">APOBEC3G/SAMHD1/BST2/TRIM5/ISG15</data>
+</node>
+<node id="OAS_RTCB_AXIS">
+  <data key="d0">module</data>
+  <data key="d1">OAS1/2/3 -&gt; RTCB (RNASEL-independent)</data>
+</node>
+<node id="DNA_REPAIR">
+  <data key="d0">module</data>
+  <data key="d1">BRCA1/BARD1/ATM/ATR/PARP1</data>
+</node>
+<node id="OXPHOS">
+  <data key="d0">module</data>
+  <data key="d1">Broad MitoCarta 3.0 (169 genes)</data>
+</node>
+<node id="IMMUNE_EVASION">
+  <data key="d0">module</data>
+  <data key="d1">PDCD1/CD274 Checkpoint Axis</data>
+</node>
+<node id="HYP_EC_0024_BARD1">
+  <data key="d0">hypothesis</data>
+  <data key="d1">CLOSED_COMPARTMENT_BIFURCATED</data>
+</node>
+<node id="HYP_EC_0025_BRCA1">
+  <data key="d0">hypothesis</data>
+  <data key="d1">CLOSED_COMPARTMENT_BIFURCATED</data>
+</node>
+<node id="HYP_EC_0051_CONN00338">
+  <data key="d0">hypothesis</data>
+  <data key="d1">SUPPORTED_ANTAGONISTIC_MITOTIC_AND_CNS</data>
+</node>
+<node id="AFR_LD_DECAY_FIREWALL">
+  <data key="d0">governance</data>
+  <data key="d1">3/5 HIV loci (APOBEC3G/BST2/CCR5) AFR r2&lt;0.40</data>
+</node>
+<node id="MARAVIROC">
+  <data key="d0">drug</data>
+  <data key="d1">CCR5 antagonist; 2.89% hepatotoxicity</data>
+</node>
+<node id="OLAPARIB">
+  <data key="d0">drug</data>
+  <data key="d1">PARP1 inhibitor; 12.33% myelosuppression</data>
+</node>
+<node id="PEMBROLIZUMAB">
+  <data key="d0">drug</data>
+  <data key="d1">PDCD1 mAb; 8.09% irAE; 1 HIV+cancer trial</data>
+</node>
+<node id="LENACAPAVIR">
+  <data key="d0">drug</data>
+  <data key="d1">HIV capsid inhibitor; 0% systemic AE clusters</data>
+</node>
+<edge source="HIV_RESTRICTION" target="OAS_RTCB_AXIS">
+  <data key="d2">ACTIVATES_ACROSS_HIV_AND_SARS2</data>
+  <data key="d3">0.581</data>
+</edge>
+<edge source="HIV_RESTRICTION" target="IMMUNE_EVASION">
+  <data key="d2">ISG15_INTRINSIC_vs_A3G_LEUKO_ARTIFACT</data>
+  <data key="d3">0.219</data>
+</edge>
+<edge source="HIV_RESTRICTION" target="AFR_LD_DECAY_FIREWALL">
+  <data key="d2">EQTL_PORTABILITY_DECAY_3OF5</data>
+  <data key="d3">0.312</data>
+</edge>
+<edge source="DNA_REPAIR" target="OXPHOS">
+  <data key="d2">CONN_00338_PROLIF_ADJ_ANTAGONISM</data>
+  <data key="d3">-0.35</data>
+</edge>
+<edge source="DNA_REPAIR" target="HYP_EC_0024_BARD1">
+  <data key="d2">KIS20_6AXIS_CLOSED</data>
+  <data key="d3">0.522</data>
+</edge>
+<edge source="DNA_REPAIR" target="HYP_EC_0025_BRCA1">
+  <data key="d2">KIS20_6AXIS_CLOSED</data>
+  <data key="d3">0.653</data>
+</edge>
+<edge source="DNA_REPAIR" target="HYP_EC_0051_CONN00338">
+  <data key="d2">VERIFIED_5_COHORTS</data>
+  <data key="d3">-0.509</data>
+</edge>
+<edge source="MARAVIROC" target="HIV_RESTRICTION">
+  <data key="d2">TARGETS_CCR5</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="OLAPARIB" target="DNA_REPAIR">
+  <data key="d2">TARGETS_PARP1_MYELOSUPP_12PCT</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="PEMBROLIZUMAB" target="IMMUNE_EVASION">
+  <data key="d2">TARGETS_PDCD1_IRAE_8PCT</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="LENACAPAVIR" target="HIV_RESTRICTION">
+  <data key="d2">TARGETS_HIV_CAPSID_CLEAN_FAERS</data>
+  <data key="d3">1.0</data>
+</edge>
+</graph></graphml>

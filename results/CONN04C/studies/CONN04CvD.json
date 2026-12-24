@@ -1,0 +1,343 @@
+{
+  "study_id": "CONN04CvD",
+  "title": "Somatic Cancer-HIV Molecular Compensation: APOBEC3B/APOBEC3G/SAMHD1/ISG15 vs OXPHOS & PDCD1/CD274 Immune Evasion",
+  "cohorts": {
+    "TCGA-BRCA": {
+      "n_samples": 1082,
+      "oxphos_genes_used": [
+        "NDUFS1",
+        "NDUFV1",
+        "SDHB",
+        "UQCRC1",
+        "COX5A",
+        "ATP5F1A"
+      ],
+      "prolif_genes_used": [
+        "MKI67",
+        "TOP2A",
+        "CDK1"
+      ],
+      "leuko_genes_used": [
+        "PTPRC",
+        "CD8A",
+        "CD4"
+      ]
+    },
+    "TCGA-LIHC": {
+      "n_samples": 366,
+      "oxphos_genes_used": [
+        "NDUFS1",
+        "NDUFV1",
+        "SDHB",
+        "UQCRC1",
+        "COX5A",
+        "ATP5F1A"
+      ],
+      "prolif_genes_used": [
+        "MKI67",
+        "TOP2A",
+        "CDK1"
+      ],
+      "leuko_genes_used": [
+        "PTPRC",
+        "CD8A",
+        "CD4"
+      ]
+    }
+  },
+  "n_tests": 48,
+  "n_fdr_sig_raw": 38,
+  "n_fdr_sig_full_adj": 33,
+  "key_pairs": {
+    "TCGA-BRCA|APOBEC3B|OXPHOS_SCORE": {
+      "rho_raw": 0.2737,
+      "rho_prolif_adj": 0.2395,
+      "rho_prolif_leuko_adj": 0.2541,
+      "p_prolif_leuko_adj": 2.102518652190329e-17,
+      "q_prolif_leuko_adj": 0.0,
+      "gene_vs_prolif_rho": 0.5542,
+      "gene_vs_leuko_rho": 0.1168
+    },
+    "TCGA-BRCA|APOBEC3B|PDCD1": {
+      "rho_raw": 0.1815,
+      "rho_prolif_adj": 0.2097,
+      "rho_prolif_leuko_adj": 0.2,
+      "p_prolif_leuko_adj": 3.171433494744946e-11,
+      "q_prolif_leuko_adj": 0.0,
+      "gene_vs_prolif_rho": 0.5542,
+      "gene_vs_leuko_rho": 0.1168
+    },
+    "TCGA-BRCA|APOBEC3B|CD274": {
+      "rho_raw": 0.1303,
+      "rho_prolif_adj": 0.0554,
+      "rho_prolif_leuko_adj": -0.0463,
+      "p_prolif_leuko_adj": 0.12768292316062524,
+      "q_prolif_leuko_adj": 0.161284,
+      "gene_vs_prolif_rho": 0.5542,
+      "gene_vs_leuko_rho": 0.1168
+    },
+    "TCGA-BRCA|APOBEC3B|IMMUNE_EVASION": {
+      "rho_raw": 0.1794,
+      "rho_prolif_adj": 0.1562,
+      "rho_prolif_leuko_adj": 0.1014,
+      "p_prolif_leuko_adj": 0.0008408049732878613,
+      "q_prolif_leuko_adj": 0.001552,
+      "gene_vs_prolif_rho": 0.5542,
+      "gene_vs_leuko_rho": 0.1168
+    },
+    "TCGA-BRCA|APOBEC3G|OXPHOS_SCORE": {
+      "rho_raw": -0.0167,
+      "rho_prolif_adj": -0.0105,
+      "rho_prolif_leuko_adj": 0.1167,
+      "p_prolif_leuko_adj": 0.00011911736355921385,
+      "q_prolif_leuko_adj": 0.000249,
+      "gene_vs_prolif_rho": -0.0422,
+      "gene_vs_leuko_rho": 0.7898
+    },
+    "TCGA-BRCA|APOBEC3G|PDCD1": {
+      "rho_raw": 0.7459,
+      "rho_prolif_adj": 0.7529,
+      "rho_prolif_leuko_adj": 0.3306,
+      "p_prolif_leuko_adj": 5.168357469139275e-29,
+      "q_prolif_leuko_adj": 0.0,
+      "gene_vs_prolif_rho": -0.0422,
+      "gene_vs_leuko_rho": 0.7898
+    },
+    "TCGA-BRCA|APOBEC3G|CD274": {
+      "rho_raw": 0.5542,
+      "rho_prolif_adj": 0.5685,
+      "rho_prolif_leuko_adj": 0.1069,
+      "p_prolif_leuko_adj": 0.00042757083231999526,
+      "q_prolif_leuko_adj": 0.000832,
+      "gene_vs_prolif_rho": -0.0422,
+      "gene_vs_leuko_rho": 0.7898
+    },
+    "TCGA-BRCA|APOBEC3G|IMMUNE_EVASION": {
+      "rho_raw": 0.74,
+      "rho_prolif_adj": 0.7576,
+      "rho_prolif_leuko_adj": 0.31,
+      "p_prolif_leuko_adj": 1.5733250131646871e-25,
+      "q_prolif_leuko_adj": 0.0,
+      "gene_vs_prolif_rho": -0.0422,
+      "gene_vs_leuko_rho": 0.7898
+    },
+    "TCGA-BRCA|SAMHD1|OXPHOS_SCORE": {
+      "rho_raw": -0.1954,
+      "rho_prolif_adj": -0.2603,
+      "rho_prolif_leuko_adj": -0.2625,
+      "p_prolif_leuko_adj": 1.6503173376143685e-18,
+      "q_prolif_leuko_adj": 0.0,
+      "gene_vs_prolif_rho": 0.228,
+      "gene_vs_leuko_rho": 0.6881
+    },
+    "TCGA-BRCA|SAMHD1|PDCD1": {
+      "rho_raw": 0.4204,
+      "rho_prolif_adj": 0.4126,
+      "rho_prolif_leuko_adj": -0.4071,
+      "p_prolif_leuko_adj": 1.909310814306182e-44,
+      "q_prolif_leuko_adj": 0.0,
+      "gene_vs_prolif_rho": 0.228,
+      "gene_vs_leuko_rho": 0.6881
+    },
+    "TCGA-BRCA|SAMHD1|CD274": {
+      "rho_raw": 0.7275,
+      "rho_prolif_adj": 0.7176,
+      "rho_prolif_leuko_adj": 0.4478,
+      "p_prolif_leuko_adj": 1.728128571477001e-54,
+      "q_prolif_leuko_adj": 0.0,
+      "gene_vs_prolif_rho": 0.228,
+      "gene_vs_leuko_rho": 0.6881
+    },
+    "TCGA-BRCA|SAMHD1|IMMUNE_EVASION": {
+      "rho_raw": 0.6553,
+      "rho_prolif_adj": 0.644,
+      "rho_prolif_leuko_adj": 0.082,
+      "p_prolif_leuko_adj": 0.0069496644228210875,
+      "q_prolif_leuko_adj": 0.011914,
+      "gene_vs_prolif_rho": 0.228,
+      "gene_vs_leuko_rho": 0.6881
+    },
+    "TCGA-BRCA|ISG15|OXPHOS_SCORE": {
+      "rho_raw": 0.2607,
+      "rho_prolif_adj": 0.2322,
+      "rho_prolif_leuko_adj": 0.2569,
+      "p_prolif_leuko_adj": 9.102513978180946e-18,
+      "q_prolif_leuko_adj": 0.0,
+      "gene_vs_prolif_rho": 0.1197,
+      "gene_vs_leuko_rho": 0.2172
+    },
+    "TCGA-BRCA|ISG15|PDCD1": {
+      "rho_raw": 0.3424,
+      "rho_prolif_adj": 0.3345,
+      "rho_prolif_leuko_adj": 0.2925,
+      "p_prolif_leuko_adj": 8.665193673531343e-23,
+      "q_prolif_leuko_adj": 0.0,
+      "gene_vs_prolif_rho": 0.1197,
+      "gene_vs_leuko_rho": 0.2172
+    },
+    "TCGA-BRCA|ISG15|CD274": {
+      "rho_raw": 0.1879,
+      "rho_prolif_adj": 0.1603,
+      "rho_prolif_leuko_adj": 0.0402,
+      "p_prolif_leuko_adj": 0.18645966487169424,
+      "q_prolif_leuko_adj": 0.218294,
+      "gene_vs_prolif_rho": 0.1197,
+      "gene_vs_leuko_rho": 0.2172
+    },
+    "TCGA-BRCA|ISG15|IMMUNE_EVASION": {
+      "rho_raw": 0.2967,
+      "rho_prolif_adj": 0.2773,
+      "rho_prolif_leuko_adj": 0.2194,
+      "p_prolif_leuko_adj": 2.924513210055978e-13,
+      "q_prolif_leuko_adj": 0.0,
+      "gene_vs_prolif_rho": 0.1197,
+      "gene_vs_leuko_rho": 0.2172
+    },
+    "TCGA-LIHC|APOBEC3B|OXPHOS_SCORE": {
+      "rho_raw": -0.0549,
+      "rho_prolif_adj": 0.1101,
+      "rho_prolif_leuko_adj": 0.1092,
+      "p_prolif_leuko_adj": 0.03676514766849873,
+      "q_prolif_leuko_adj": 0.051904,
+      "gene_vs_prolif_rho": 0.3428,
+      "gene_vs_leuko_rho": 0.1294
+    },
+    "TCGA-LIHC|APOBEC3B|PDCD1": {
+      "rho_raw": 0.1055,
+      "rho_prolif_adj": 0.0216,
+      "rho_prolif_leuko_adj": -0.0599,
+      "p_prolif_leuko_adj": 0.2528628440983589,
+      "q_prolif_leuko_adj": 0.282266,
+      "gene_vs_prolif_rho": 0.3428,
+      "gene_vs_leuko_rho": 0.1294
+    },
+    "TCGA-LIHC|APOBEC3B|CD274": {
+      "rho_raw": 0.1269,
+      "rho_prolif_adj": 0.0945,
+      "rho_prolif_leuko_adj": 0.0755,
+      "p_prolif_leuko_adj": 0.14956877285602957,
+      "q_prolif_leuko_adj": 0.179483,
+      "gene_vs_prolif_rho": 0.3428,
+      "gene_vs_leuko_rho": 0.1294
+    },
+    "TCGA-LIHC|APOBEC3B|IMMUNE_EVASION": {
+      "rho_raw": 0.1276,
+      "rho_prolif_adj": 0.0508,
+      "rho_prolif_leuko_adj": 0.0196,
+      "p_prolif_leuko_adj": 0.7087622945574001,
+      "q_prolif_leuko_adj": 0.756013,
+      "gene_vs_prolif_rho": 0.3428,
+      "gene_vs_leuko_rho": 0.1294
+    },
+    "TCGA-LIHC|APOBEC3G|OXPHOS_SCORE": {
+      "rho_raw": -0.0722,
+      "rho_prolif_adj": 0.0016,
+      "rho_prolif_leuko_adj": 0.087,
+      "p_prolif_leuko_adj": 0.09653859971638329,
+      "q_prolif_leuko_adj": 0.128718,
+      "gene_vs_prolif_rho": 0.1505,
+      "gene_vs_leuko_rho": 0.7373
+    },
+    "TCGA-LIHC|APOBEC3G|PDCD1": {
+      "rho_raw": 0.6468,
+      "rho_prolif_adj": 0.6375,
+      "rho_prolif_leuko_adj": 0.2498,
+      "p_prolif_leuko_adj": 1.305071169366219e-06,
+      "q_prolif_leuko_adj": 3e-06,
+      "gene_vs_prolif_rho": 0.1505,
+      "gene_vs_leuko_rho": 0.7373
+    },
+    "TCGA-LIHC|APOBEC3G|CD274": {
+      "rho_raw": 0.3212,
+      "rho_prolif_adj": 0.3179,
+      "rho_prolif_leuko_adj": -0.1111,
+      "p_prolif_leuko_adj": 0.03364345614128063,
+      "q_prolif_leuko_adj": 0.048936,
+      "gene_vs_prolif_rho": 0.1505,
+      "gene_vs_leuko_rho": 0.7373
+    },
+    "TCGA-LIHC|APOBEC3G|IMMUNE_EVASION": {
+      "rho_raw": 0.5676,
+      "rho_prolif_adj": 0.5612,
+      "rho_prolif_leuko_adj": 0.0786,
+      "p_prolif_leuko_adj": 0.13362279458232246,
+      "q_prolif_leuko_adj": 0.164459,
+      "gene_vs_prolif_rho": 0.1505,
+      "gene_vs_leuko_rho": 0.7373
+    },
+    "TCGA-LIHC|SAMHD1|OXPHOS_SCORE": {
+      "rho_raw": -0.059,
+      "rho_prolif_adj": -0.0432,
+      "rho_prolif_leuko_adj": -0.0228,
+      "p_prolif_leuko_adj": 0.6634555979471424,
+      "q_prolif_leuko_adj": 0.72377,
+      "gene_vs_prolif_rho": 0.0423,
+      "gene_vs_leuko_rho": 0.3776
+    },
+    "TCGA-LIHC|SAMHD1|PDCD1": {
+      "rho_raw": 0.0394,
+      "rho_prolif_adj": 0.0352,
+      "rho_prolif_leuko_adj": -0.3826,
+      "p_prolif_leuko_adj": 3.3184724872785253e-14,
+      "q_prolif_leuko_adj": 0.0,
+      "gene_vs_prolif_rho": 0.0423,
+      "gene_vs_leuko_rho": 0.3776
+    },
+    "TCGA-LIHC|SAMHD1|CD274": {
+      "rho_raw": 0.4198,
+      "rho_prolif_adj": 0.4156,
+      "rho_prolif_leuko_adj": 0.3022,
+      "p_prolif_leuko_adj": 3.6377056245912674e-09,
+      "q_prolif_leuko_adj": 0.0,
+      "gene_vs_prolif_rho": 0.0423,
+      "gene_vs_leuko_rho": 0.3776
+    },
+    "TCGA-LIHC|SAMHD1|IMMUNE_EVASION": {
+      "rho_raw": 0.2501,
+      "rho_prolif_adj": 0.2466,
+      "rho_prolif_leuko_adj": -0.0083,
+      "p_prolif_leuko_adj": 0.8746667265941404,
+      "q_prolif_leuko_adj": 0.887134,
+      "gene_vs_prolif_rho": 0.0423,
+      "gene_vs_leuko_rho": 0.3776
+    },
+    "TCGA-LIHC|ISG15|OXPHOS_SCORE": {
+      "rho_raw": 0.2584,
+      "rho_prolif_adj": 0.2238,
+      "rho_prolif_leuko_adj": 0.2353,
+      "p_prolif_leuko_adj": 5.346306867013774e-06,
+      "q_prolif_leuko_adj": 1.2e-05,
+      "gene_vs_prolif_rho": -0.1231,
+      "gene_vs_leuko_rho": 0.1311
+    },
+    "TCGA-LIHC|ISG15|PDCD1": {
+      "rho_raw": 0.232,
+      "rho_prolif_adj": 0.2756,
+      "rho_prolif_leuko_adj": 0.261,
+      "p_prolif_leuko_adj": 4.0874265848179906e-07,
+      "q_prolif_leuko_adj": 1e-06,
+      "gene_vs_prolif_rho": -0.1231,
+      "gene_vs_leuko_rho": 0.1311
+    },
+    "TCGA-LIHC|ISG15|CD274": {
+      "rho_raw": 0.053,
+      "rho_prolif_adj": 0.0652,
+      "rho_prolif_leuko_adj": 0.0081,
+      "p_prolif_leuko_adj": 0.877631665417125,
+      "q_prolif_leuko_adj": 0.887134,
+      "gene_vs_prolif_rho": -0.1231,
+      "gene_vs_leuko_rho": 0.1311
+    },
+    "TCGA-LIHC|ISG15|IMMUNE_EVASION": {
+      "rho_raw": 0.1781,
+      "rho_prolif_adj": 0.2185,
+      "rho_prolif_leuko_adj": 0.1728,
+      "p_prolif_leuko_adj": 0.0008991587803940559,
+      "q_prolif_leuko_adj": 0.001599,
+      "gene_vs_prolif_rho": -0.1231,
+      "gene_vs_leuko_rho": 0.1311
+    }
+  },
+  "verdict": "VERIFIED_COMPENSATION_BIFURCATION",
+  "mechanistic_summary": "APOBEC3B (nuclear somatic mutator) is tightly proliferation-driven whereas APOBEC3G and SAMHD1 are strongly leukocyte-infiltration-driven; after dual proliferation + leukocyte adjustment, tumor-intrinsic APOBEC3B/ISG15 vs OXPHOS and CD274 immune-evasion coupling cleanly separates from infiltrating-leukocyte artifacts."
+}

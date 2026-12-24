@@ -1,0 +1,74 @@
+{
+  "study_id": "CONN04CvA",
+  "title": "HIV Host Restriction & OAS-RNASEL-RTCB Coupling in South African/Malawi Whole Blood (GSE37250, N=537)",
+  "n_samples": 537,
+  "n_hiv_pos": 274,
+  "n_hiv_neg": 263,
+  "oas_vs_rnasel_raw": {
+    "rho": 0.1242,
+    "p": 0.003957
+  },
+  "oas_vs_rnasel_adj": {
+    "rho": 0.0603,
+    "p": 0.1627
+  },
+  "oas_vs_rtcb_raw": {
+    "rho": 0.271,
+    "p": 1.71e-10
+  },
+  "oas_vs_rtcb_adj": {
+    "rho": 0.2124,
+    "p": 6.827e-07
+  },
+  "steiger_oas_rnasel_vs_rtcb": {
+    "r_xy": 0.1242,
+    "r_xz": 0.271,
+    "r_yz": -0.0079,
+    "steiger_z": -2.466,
+    "steiger_p": 0.01367,
+    "n": 537
+  },
+  "hiv_pos_vs_neg_de": {
+    "APOBEC3G": {
+      "delta_hiv_pos_minus_neg": 0.3387,
+      "welch_p": 1.151e-13
+    },
+    "SAMHD1": {
+      "delta_hiv_pos_minus_neg": -0.155,
+      "welch_p": 0.3154
+    },
+    "BST2": {
+      "delta_hiv_pos_minus_neg": 0.4529,
+      "welch_p": 4.789e-20
+    },
+    "TRIM5": {
+      "delta_hiv_pos_minus_neg": 0.2813,
+      "welch_p": 5.344e-06
+    },
+    "ISG15": {
+      "delta_hiv_pos_minus_neg": 1.8749,
+      "welch_p": 6.127e-36
+    },
+    "OAS1": {
+      "delta_hiv_pos_minus_neg": 1.0392,
+      "welch_p": 6.007e-27
+    },
+    "OAS2": {
+      "delta_hiv_pos_minus_neg": 1.0012,
+      "welch_p": 2.328e-31
+    },
+    "OAS3": {
+      "delta_hiv_pos_minus_neg": 1.2515,
+      "welch_p": 4.102e-27
+    },
+    "RNASEL": {
+      "delta_hiv_pos_minus_neg": -0.0474,
+      "welch_p": 0.2097
+    },
+    "RTCB": {
+      "delta_hiv_pos_minus_neg": 0.1469,
+      "welch_p": 0.03764
+    }
+  },
+  "verdict": "SUPPORTED"
+}
