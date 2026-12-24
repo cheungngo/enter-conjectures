@@ -1,5 +1,5 @@
 # Gene Context Pack: SARM1 (`GENE:SARM1`)
-- Studies: 5 | Suites: 5
+- Studies: 6 | Suites: 6
 
 ## Claims
 - `CLM-110AvJ-000` (110AvJ/110A): REPORTS_PRIMARY_FINDING `{'summary': 'Indirect transcriptional support; shared cohorts with 110AvI; no NAD+/Ca2+ flux', 'title': 'Orai Ca2+ Entry & NAD+-Cleaving TIR/SARM1 Transcriptional Axis in Microglia & Nerve'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
@@ -12,3 +12,5 @@
 - `CLM-110HvS-001` (110HvS/110H): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110HvS', 'summary': 'PASS (110H-R1, ENTER-SIS 4.4, AxisA=92, E3/PARTIALLY_SUPPORTED)'}` [dir=DIRECTION_UNSPECIFIED, grade=B, ceiling=Observational public-cohort inference]
 - `CLM-113AvY-000` (113AvY/113A): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (113A-R1, ENTER-SIS 4.4, Rigor=A+, Evidence=E4, verdicts=SUPPORTED)', 'title': 'NAD+-NMNAT2-SARM1 Axonal Degeneration Axis Under Nested M0-M4 Regression Models'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
 - `CLM-113AvY-001` (113AvY/113A): IMPLICATED_IN_STUDY_FINDING `{'study_id': '113AvY', 'summary': 'PASS (113A-R1, ENTER-SIS 4.4, Rigor=A+, Evidence=E4, verdicts=SUPPORTED)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-113CvZ-000` (113CvZ/113C): REPORTS_PRIMARY_FINDING `{'summary': 'Suite 113C-R2 (Track VI, CGR-v2=Initiator): UNRESOLVED [R1_AUDITED_DONOR_SUMMARY_REANALYZED + LIVE_GEO_FRESH_PARSE(GSE68719)]', 'title': 'Cell-Intrinsic NMNAT2-SARM1 Adjudication Across Human Midbrain Cohorts & BA9 Cortex'}` [dir=DIRECTION_UNSPECIFIED, grade=U, ceiling=Observational public-cohort inference]
+- `CLM-113CvZ-001` (113CvZ/113C): IMPLICATED_IN_STUDY_FINDING `{'study_id': '113CvZ', 'summary': 'Suite 113C-R2 (Track VI, CGR-v2=Initiator): UNRESOLVED [R1_AUDITED_DONOR_SUMMARY_REANALYZED + LIVE_GEO_FRESH_PARSE(GSE68719)]'}` [dir=DIRECTION_UNSPECIFIED, grade=U, ceiling=Observational public-cohort inference]

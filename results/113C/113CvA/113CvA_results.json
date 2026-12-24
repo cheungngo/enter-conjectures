@@ -1,0 +1,46 @@
+{
+  "title": "Single-Nucleus Braak-Stage Reconstruction Across Ordered Pathological Stages (GSE329625 + GSE49036 Live Cross-Check)",
+  "track": "Track I",
+  "cgr_v2_role": "Structural",
+  "provenance": "R1_AUDITED_DONOR_SUMMARY_REANALYZED + LIVE_GEO_FRESH_PARSE(GSE49036)",
+  "enter_genomics_algorithms": [
+    "enter_core.adjust_pvalues(BH)",
+    "enter_cell.donor_clustered_ols(CR2)",
+    "enter_cell.compute_gene_universe_certificate"
+  ],
+  "snrnaseq_gse329625_n_donors": 20,
+  "snrnaseq_gse329625_n_nuclei": 23034,
+  "snrnaseq_n_modules_fdr05": 0,
+  "snrnaseq_top_nominal_trends": {
+    "DaN_CGR12_rho": -0.439,
+    "DaN_CGR12_p": 0.0601,
+    "DaN_CGR07_rho": -0.427,
+    "DaN_CGR07_p": 0.0682,
+    "ODC_C04_rho": 0.395,
+    "ODC_C04_p": 0.0847,
+    "Microglia_C05_rho": 0.442,
+    "Microglia_C05_p": 0.051
+  },
+  "bulk_gse49036_live_n_samples": 28,
+  "bulk_gse49036_n_modules_fdr05": 18,
+  "bulk_gse49036_cr2_pd07_beta": -0.18982695,
+  "bulk_gse49036_cr2_pd07_p": 0.00101162,
+  "bulk_gse49036_cr2_pd01_beta": -0.09482651,
+  "bulk_gse49036_cr2_pd01_p": 0.1515785,
+  "verdict": "UNDERPOWERED_SNRNA_SUPPORTED_BULK_BRAAK",
+  "governance": {
+    "standard": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+    "suite": "113C",
+    "revision": "113C-R2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "STRICT_RFC8259_JSON": true,
+    "BAR_INCREMENT": 0,
+    "PRIMARY_INFERENCE_UNIT": "donor",
+    "cgr_v2_framework": "Synapse Ledger (Initiator / Amplifier / Structural / Permissive)"
+  },
+  "study_id": "113CvA",
+  "timestamp_utc": "2026-12-23T16:31:30Z"
+}

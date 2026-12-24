@@ -1,18 +1,18 @@
-# BRIDGE-012: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: EIF5A <-> PDCD1 (Adamic-Adar=2.88)
+# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene SIRT5 converges across 5 suites (5 studies)
 
-- **Source Connection:** `CONN-00273` (`LINK-19`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.44` | **Priority Score:** `82.3`
-- **Flags:** `HYPOTHESIS_ONLY_LINK_PREDICTION`
+- **Source Connection:** `CONN-00024` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.15` | **Priority Score:** `78.25`
+- **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:EIF5A, GENE:PDCD1 across 5 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SIRT5 across 5 suites.
 
 ## Supporting Studies
-- `083FvD` (083F)
-- `108HvN` (108Hv)
-- `108IvN` (108I)
-- `108JvS` (108J)
-- `ATLAS_V9` (UNKNOWN)
+- `084CvA` (084C)
+- `084DvA` (084D)
+- `110HvS` (110H)
+- `113AvZ` (113A)
+- `113CvAC` (113C)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

@@ -1,0 +1,103 @@
+{
+  "title": "Repository-Wide Inheritance, Dataset Provenance, 10/10 enter-genomics Audit & CGR-v2 Governance",
+  "track": "Track 0",
+  "cgr_v2_role": "Governance",
+  "enter_genomics_packages": {
+    "n_expected": 10,
+    "n_verified": 10,
+    "packages": {
+      "enter_core": "2.1.0",
+      "enter_coloc": "3.1.0",
+      "enter_twas": "3.1.0",
+      "enter_mr": "1.0.0",
+      "enter_fmap": "0.1.0",
+      "enter_ldsc": "3.0.0",
+      "enter_magma": "3.0.0",
+      "enter_cell": "0.1.0",
+      "enter_spatial": "0.1.0",
+      "enter_validate": "3.0.0"
+    },
+    "missing": [],
+    "all_verified": true
+  },
+  "upstream_enter_conjectures": {
+    "source_url": "https://raw.githubusercontent.com/cheungngo/enter-conjectures/main/results/grader/study_grades_1488.csv",
+    "sha256": "e0d9c3282fc58ca28f7720b3dfb9512016e7cd5a661d5fea83a73082fdc18e88",
+    "total_studies_audited": 1488,
+    "n_distinct_suites": 70,
+    "grade_column": "rigor_tier",
+    "classification_counts": {
+      "S1_GOLD": 1333,
+      "S2_HIGH": 139,
+      "S5_STAGED_ONLY": 10,
+      "S3_STANDARD": 5,
+      "S4_EXPLORATORY": 1
+    },
+    "n_pd_related_studies": 73
+  },
+  "ensembl_grch38_targets_verified": 160,
+  "n_modules_frozen": 72,
+  "n_targets_frozen": 160,
+  "n_hypotheses_preregistered": 100,
+  "cgr_v2_role_counts": {
+    "Permissive": 18,
+    "Initiator": 12,
+    "Structural": 19,
+    "Amplifier": 23
+  },
+  "live_geo_bulk_manifest": {
+    "GSE8397": {
+      "bytes": 5817139,
+      "sha256": "038da7ff82435d39297fc4406497d77325cc9b3d9f0073a0278e4ba57a6bc242"
+    },
+    "GSE49036": {
+      "bytes": 5329016,
+      "sha256": "e6bf21baf0eb248fef06a688105841b85ad8cc1c54e358af11bee3847221d850"
+    },
+    "GSE53987": {
+      "bytes": 27870898,
+      "sha256": "b49ad3a6d6a868fa808b595d904f055c613e6f8866a053df4f7775cdcf5d1a32"
+    },
+    "GSE156926": {
+      "bytes": 17722555,
+      "sha256": "c0be31accd8bde6057779632ede0dd711911572ddf693bb219257a17548e9cbf"
+    },
+    "GSE33855": {
+      "bytes": 15606631,
+      "sha256": "a3fb3eb2fb478dc0d674a37d6250bc5b2e787508e4df70c7ade52c242c39c361"
+    }
+  },
+  "live_geo_rnaseq_manifest": {
+    "GSE68719": {
+      "filename": "GSE68719_mlpd_DESeq2_diffexp_pmi_age_rin_default.txt.gz",
+      "bytes": 1031462,
+      "sha256": "cfc9b07bb78affffed89c2ca1acdb1b9963c7744137ad4a2ef1465e6fe38b085"
+    },
+    "GSE72962": {
+      "filename": "GSE72962_PD_miRNA_regression_results.csv.gz",
+      "bytes": 44210,
+      "sha256": "748c3d1ad46acfe8b2b6359663017b2eacc501c9d34c932c4329794d8da19ad0"
+    }
+  },
+  "explicit_bot_miss_gates": {
+    "zenodo_15656860": "bot_MISS[ZENODO_15656860_README_ONLY]",
+    "gse264549": "bot_MISS[GSE264549_26GB_ARCHIVE_STAGE2]",
+    "gse68719_proteomics_rdata": "bot_MISS[GSE68719_RDATA_REQUIRES_R_OR_PYREADR]"
+  },
+  "verdict": "GOVERNANCE_PASS",
+  "governance": {
+    "standard": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+    "suite": "113C",
+    "revision": "113C-R2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "STRICT_RFC8259_JSON": true,
+    "BAR_INCREMENT": 0,
+    "PRIMARY_INFERENCE_UNIT": "donor",
+    "cgr_v2_framework": "Synapse Ledger (Initiator / Amplifier / Structural / Permissive)"
+  },
+  "study_id": "113Cv0",
+  "timestamp_utc": "2026-12-23T16:31:30Z"
+}

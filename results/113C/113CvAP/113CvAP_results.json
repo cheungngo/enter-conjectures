@@ -1,0 +1,32 @@
+{
+  "title": "BA9 Prefrontal Cortex PD miRNA-seq Regulatory Convergence (Live GSE72962 + enter_core BH-FDR)",
+  "track": "Track IX",
+  "cgr_v2_role": "Amplifier",
+  "provenance": "LIVE_GEO_FRESH_PARSE(GSE72962)",
+  "enter_genomics_algorithms": [
+    "enter_core.adjust_pvalues(BH)"
+  ],
+  "gse72962_audit": {
+    "n_mirnas_tested": 909,
+    "p_column_used": "PdvC.AgeAdj.p-value",
+    "n_nominal_p05": 256,
+    "n_bh_fdr05_enter_core": 125,
+    "age_adjusted_vs_unadjusted_lfc_rho": 0.97645329
+  },
+  "verdict": "SUPPORTED_SINGLE_COHORT",
+  "governance": {
+    "standard": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+    "suite": "113C",
+    "revision": "113C-R2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "STRICT_RFC8259_JSON": true,
+    "BAR_INCREMENT": 0,
+    "PRIMARY_INFERENCE_UNIT": "donor",
+    "cgr_v2_framework": "Synapse Ledger (Initiator / Amplifier / Structural / Permissive)"
+  },
+  "study_id": "113CvAP",
+  "timestamp_utc": "2026-12-23T16:31:38Z"
+}

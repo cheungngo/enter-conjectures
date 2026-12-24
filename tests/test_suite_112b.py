@@ -140,8 +140,8 @@ def test_13_notebook_ast_dual_manifest_and_grader_v250():
     from enter_conjectures_grader.extractors import _extract_112b
     from enter_conjectures_grader.atlas_adjudicator import audit_legacy_drift
 
-    _check(ec.__version__ == "77.0.0", f"Expected v65.0.0, got {ec.__version__}")
-    _check(ecg.__version__ == "2.61.0", f"Expected grader v2.50.0, got {ecg.__version__}")
+    _check(ec.__version__ == "79.0.0", f"Expected v65.0.0, got {ec.__version__}")
+    _check(ecg.__version__ == "2.63.0", f"Expected grader v2.50.0, got {ecg.__version__}")
     _check("112B" in ec.__suites__, "112B missing from __suites__")
 
     nb = json.loads((REPO_ROOT / "notebooks" / "Programme_112B_17Studies.ipynb").read_text(encoding="utf-8"))

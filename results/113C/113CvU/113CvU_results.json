@@ -1,0 +1,43 @@
+{
+  "title": "RNA-Processing QTL Discovery-Bias Audit Across GTEx v10 (QTS000015) & Live GTEx v2 eQTL/sQTL",
+  "track": "Track V",
+  "cgr_v2_role": "Permissive",
+  "provenance": "LIVE_GTEX_V2_API + R1_GTEX_V10_QTS000015",
+  "enter_genomics_algorithms": [
+    "enter_coloc.wakefield_log_abf",
+    "enter_coloc.compute_cochran_q_het",
+    "enter_core.adjust_pvalues(BH)"
+  ],
+  "gtex_v10_qts000015_tracks_parsed": 12,
+  "live_gtex_v2_genes_mapped": 27,
+  "live_gtex_v2_tissue_eqtl_counts": {
+    "Brain_Substantia_nigra": 24,
+    "Brain_Frontal_Cortex_BA9": 87,
+    "Brain_Cortex": 98,
+    "Whole_Blood": 191
+  },
+  "live_gtex_v2_tissue_sqtl_counts": {
+    "Brain_Substantia_nigra": 35,
+    "Brain_Frontal_Cortex_BA9": 65,
+    "Brain_Cortex": 64,
+    "Whole_Blood": 60
+  },
+  "total_live_eqtl_rows": 400,
+  "total_live_sqtl_rows": 224,
+  "verdict": "SUPPORTED_REPLICATED",
+  "governance": {
+    "standard": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+    "suite": "113C",
+    "revision": "113C-R2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "STRICT_RFC8259_JSON": true,
+    "BAR_INCREMENT": 0,
+    "PRIMARY_INFERENCE_UNIT": "donor",
+    "cgr_v2_framework": "Synapse Ledger (Initiator / Amplifier / Structural / Permissive)"
+  },
+  "study_id": "113CvU",
+  "timestamp_utc": "2026-12-23T16:31:30Z"
+}

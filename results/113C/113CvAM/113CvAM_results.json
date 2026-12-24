@@ -1,0 +1,65 @@
+{
+  "title": "Rigorous 113BvK Challenge: Live GSE53987 PD-SCZ-BD-MDD Composition, Driver & Williams Controls",
+  "track": "Track VIII",
+  "cgr_v2_role": "Structural",
+  "provenance": "LIVE_GEO_FRESH_PARSE(GSE53987,GSE68719)",
+  "enter_genomics_algorithms": [
+    "williams_dependent_correlation",
+    "composition_pc_adjustment",
+    "driver_removal_sensitivity"
+  ],
+  "live_gse53987_audit": {
+    "n_samples_total": 205,
+    "n_modules_compared": 72,
+    "pfc_baseline": {
+      "pd_scz_rho": 0.63225931,
+      "pd_scz_p": 0.0,
+      "pd_bd_rho": 0.25300662,
+      "pd_bd_p": 0.0320105,
+      "pd_mdd_rho": -0.21470834,
+      "pd_mdd_p": 0.07011586
+    },
+    "williams_tests": {
+      "scz_vs_mdd_t": 6.79362125,
+      "scz_vs_mdd_p": 0.0,
+      "scz_vs_bd_t": 4.3662508,
+      "scz_vs_bd_p": 4.346e-05
+    },
+    "sensitivity_no_top3_drivers": {
+      "pd_scz_rho": 0.58867373,
+      "pd_scz_p": 1e-07
+    },
+    "sensitivity_composition_adjusted_pfc": {
+      "pd_scz_rho": 0.39944691,
+      "pd_scz_p": 0.00050896,
+      "pd_bd_rho": 0.05797801,
+      "pd_bd_p": 0.62855838,
+      "pd_mdd_rho": 0.20149206,
+      "pd_mdd_p": 0.08964944
+    },
+    "regional_triangulation_scz": {
+      "pfc_rho": 0.63225931,
+      "pfc_p": 0.0,
+      "striatum_rho": 0.48363239,
+      "striatum_p": 1.68e-05,
+      "hippocampus_rho": 0.42591163,
+      "hippocampus_p": 0.00019145
+    }
+  },
+  "verdict": "SUPPORTED_REPLICATED",
+  "governance": {
+    "standard": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+    "suite": "113C",
+    "revision": "113C-R2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "STRICT_RFC8259_JSON": true,
+    "BAR_INCREMENT": 0,
+    "PRIMARY_INFERENCE_UNIT": "donor",
+    "cgr_v2_framework": "Synapse Ledger (Initiator / Amplifier / Structural / Permissive)"
+  },
+  "study_id": "113CvAM",
+  "timestamp_utc": "2026-12-23T16:31:38Z"
+}

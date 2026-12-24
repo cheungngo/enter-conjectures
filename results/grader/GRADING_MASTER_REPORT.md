@@ -1,11 +1,11 @@
-# Programme EC-2026 (`v54.0.0`) Unified Grading Master Report (`grader v2.61.0`)
+# Programme EC-2026 (`v54.0.0`) Unified Grading Master Report (`grader v2.63.0`)
 
-- **Generated (UTC)**: `2026-12-23T10:25:10Z`
+- **Generated (UTC)**: `2026-12-23T16:49:05Z`
 - **Governance**: `ENTER-SIS 4.4` (`TWO_AXIS_DECOUPLING=true`, `BAR_INCREMENT=0`, `bot_MISS != 0.0`)
-- **Total Coverage**: **1488 studies** across **70 suites** (**259** Core v1–v10 + **1229** New v11–v54), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
-- **Legacy & Cross-Suite Drift Issues Flagged**: **71** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 111DvH, 111DvS, 105BvC, 106BvD`)
+- **Total Coverage**: **1541 studies** across **71 suites** (**259** Core v1–v10 + **1282** New v11–v54), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
+- **Legacy & Cross-Suite Drift Issues Flagged**: **73** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 111DvH, 111DvS, 105BvC, 106BvD`)
 
-## 1. Suite-by-Suite Finding Tier Matrix (All 70 Suites, 1488 Studies)
+## 1. Suite-by-Suite Finding Tier Matrix (All 71 Suites, 1541 Studies)
 
 | Suite | Wave | N | A++ | A+ | A | B | C | D | X | U | M | Mean Priority |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -79,32 +79,33 @@
 | **084E** | NEW (v11-v75) | 40 | 0 | 20 | 9 | 9 | 0 | 2 | 0 | 0 | 0 | 81.1 |
 | **109E** | NEW (v11-v75) | 24 | 0 | 5 | 14 | 3 | 0 | 1 | 0 | 0 | 1 | 78.1 |
 | **113B** | NEW (v11-v75) | 13 | 0 | 7 | 3 | 1 | 0 | 2 | 0 | 0 | 0 | 82.9 |
+| **113C** | NEW (v11-v75) | 53 | 0 | 41 | 0 | 0 | 6 | 2 | 0 | 2 | 2 | 82.7 |
 
-## 2. Study-Level Distributions (Axis 1 — All 1488 Studies)
+## 2. Study-Level Distributions (Axis 1 — All 1541 Studies)
 
 | Execution Status | Count | | Audit Status | Count | | Rigor Tier | Count |
 | :--- | ---: | :---: | :--- | ---: | :---: | :--- | ---: |
-| `LIVE_COMPLETE` | 981 | | `CERTIFIED` | 1408 | | `S1_GOLD` | 1333 |
-| `PARTIAL_BOT_MISS` | 497 | | `GUARDED` | 22 | | `S2_HIGH` | 139 |
+| `LIVE_COMPLETE` | 1030 | | `CERTIFIED` | 1459 | | `S1_GOLD` | 1386 |
+| `PARTIAL_BOT_MISS` | 501 | | `GUARDED` | 22 | | `S2_HIGH` | 139 |
 | `STAGED_COLAB` | 10 | | `CAPPED` | 25 | | `S3_STANDARD` | 5 |
 | | | | `CONFOUNDED` | 13 | | `S5_STAGED_ONLY` | 10 |
-| | | | `UNAUDITED` | 20 | | | |
+| | | | `UNAUDITED` | 22 | | | |
 
-## 3. Finding-Level Tier Totals (All 1488 Studies vs. 1229 New v11–v54 Studies vs. 342 Conjectures)
+## 3. Finding-Level Tier Totals (All 1541 Studies vs. 1282 New v11–v54 Studies vs. 342 Conjectures)
 
-| Finding Tier | All 1488 Studies | New 1229 Studies (`083E`–`011E`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
+| Finding Tier | All 1541 Studies | New 1282 Studies (`083E`–`011E`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
 | :---: | ---: | ---: | ---: |
 | **A++** | 0 | 0 | 0 |
-| **A+** | 605 | 555 | 0 |
+| **A+** | 646 | 596 | 0 |
 | **A** | 213 | 140 | 180 |
 | **B** | 368 | 337 | 53 |
-| **C** | 101 | 38 | 83 |
-| **D** | 113 | 95 | 5 |
+| **C** | 107 | 44 | 83 |
+| **D** | 115 | 97 | 5 |
 | **X** | 20 | 3 | 4 |
-| **U** | 19 | 13 | 10 |
-| **M** | 49 | 48 | 7 |
+| **U** | 21 | 15 | 10 |
+| **M** | 51 | 50 | 7 |
 
-## 4. Spotlight: Top Findings from the 55 New Suites (`083E`–`011E`, 1229 Studies)
+## 4. Spotlight: Top Findings from the 55 New Suites (`083E`–`011E`, 1282 Studies)
 
 | Study | Suite | Tier | Confounder Flag | Novelty | Impact | Robustness | Priority | Claim Summary |
 | :--- | :--- | :---: | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -122,12 +123,12 @@
 | `109BvD` | 109B | **A+** | `PASS` | 78.0 | 92.0 | 98.0 | **90.9** | Natural PD-1 Loss & Human Immunotherapy Toxicity [SUPPORTED, Legacy Grade A] |
 | `083HvQ` | 083H | **A+** | `PASS` | 82.0 | 92.0 | 95.0 | **90.7** | Independent External Validation of Molecular Resilience Score v2 — COMPLETED_EMPIRICAL |
 | `083FvB` | 083F | **A+** | `PASS` | 84.0 | 86.0 | 98.0 | **90.3** | DNA Repair & Replication Fidelity (M01-M04): Senescence vs Quiescence vs Proliferation & GESTAL |
+| `113CvU` | 113C | **A+** | `PASS` | 84.0 | 86.0 | 98.0 | **90.3** | Suite 113C-R2 (Track V, CGR-v2=Permissive): SUPPORTED_REPLICATED [LIVE_GTEX_V2_API + R1_GTEX_V1 |
+| `113CvV` | 113C | **A+** | `PASS` | 84.0 | 86.0 | 98.0 | **90.3** | Suite 113C-R2 (Track V, CGR-v2=Permissive): SUPPORTED_REPLICATED [LIVE_GTEX_V2_54TISSUE_EXPRESS |
+| `113CvW` | 113C | **A+** | `PASS` | 84.0 | 86.0 | 98.0 | **90.3** | Suite 113C-R2 (Track V, CGR-v2=Initiator): SUPPORTED_REPLICATED [LIVE_GTEX_V2_API + LIVE_ENTER_ |
+| `113CvX` | 113C | **A+** | `PASS` | 84.0 | 86.0 | 98.0 | **90.3** | Suite 113C-R2 (Track V, CGR-v2=Initiator): PARTIALLY_SUPPORTED [R1_AUDITED_GWAS_CROSSWALK + LIV |
+| `113CvY` | 113C | **A+** | `PASS` | 84.0 | 86.0 | 98.0 | **90.3** | Suite 113C-R2 (Track V, CGR-v2=Amplifier): SUPPORTED_REPLICATED [LIVE_GTEX_V2_API + LIVE_ENTER_ |
 | `083FvD` | 083F | **A+** | `PASS` | 84.0 | 86.0 | 97.2 | **90.0** | Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation ( |
-| `083FvF` | 083F | **A+** | `PASS` | 84.0 | 86.0 | 97.2 | **90.0** | Flagship MitoRNA Maintenance + OXPHOS Joint M0/M1/M2 Modeling (GSE164471 & GTEx v8 17,382) — Li |
-| `083FvJ` | 083F | **A+** | `PASS` | 84.0 | 86.0 | 97.2 | **90.0** | Muscle Calcium-Handling DNAm Reconstruction & Accession-Batch Confounding Audit — Live 083F v2. |
-| `083FvO` | 083F | **A+** | `PASS` | 84.0 | 86.0 | 97.2 | **90.0** | 7q22.3 (CCDC71L / PRKAR2B) Arterial cis-eQTL/sQTL & eQTL Catalogue Release 8 Audit — Live 083F  |
-| `109DvD` | 109D | **A+** | `PASS` | 84.0 | 86.0 | 97.2 | **90.0** | Pan-Tissue Splicing-Dominant Regulation and Isoform Ageing Atlas [REPLICATED, Legacy Grade A] |
-| `083GvT` | 083G | **A+** | `PASS` | 74.0 | 92.0 | 98.0 | **89.9** | Dynamic Molecular Resilience Atlas (24x12 Matrix, SVD Effective Dimensionality, 24-Ledger Audit |
 
 ## 5. Sub-Study Conjecture & Hypothesis Ledger (`083H` H01–H17, `109B` H01–H20, `109C` H01–H24 & `109D` C01–C36, 342 Claims)
 
@@ -476,7 +477,7 @@
 | `106B-H47` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Integrated 96-module / 24-axis SCZ Molecular Resilience Atlas synthesizes multi- |
 | `106B-H48` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Two-Axis Automated Grader (S1-S4 x A+-M) and dual-mode pytest verify 100% determ |
 
-## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-71`)
+## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-73`)
 
 | Issue ID | Category | Affected Entity | Severity | Resolution |
 | :--- | :--- | :--- | :---: | :--- |
@@ -551,3 +552,5 @@
 | `DRIFT-69` | `SUITE_084E_V1_PORTABILITY_IMPORT_MKDIR_DUAL_MANIFEST_AND_GRADER_INTEGRATION` | Suite 084E v1.0.0 (084EvA-084EvAN, suite_084e/*.py, Programme_084E_40Studies_v1.ipynb, results/084E/SHA256_MANIFEST_084E.json, tests/test_suite_084e.py) | **MEDIUM** | Grader v2.59.0 ingests all 40 live Suite 084E v1.0.0 studies across 1,451 total studies (68 suites, 1,192 new v11-v75 studies, 69 drift issues), resolving 084CvH CCT/TRiC 8/8 essentiality (084EvB), GSE69914 stochastic epigenetic dispersion (1,392 variance-only CpGs, 084EvH), GSE161529 streaming recovery (428,024 cells / 69 profiles, 084EvJ), brain metastasis admixture (d=3.0492, 084EvAB) & 228.72x Myeloid neuroimmune enrichment (084EvAE), PAM50 circularity (0.9599 vs random 0.8927, 084EvAK), zero-leakage external pCR validation (I-SPY2 Delta AUROC=+0.0001, 084EvAI), internal RPPA increment (+0.0125 p=0.0343, 084EvAJ), 30 prespecified hypotheses (20 SUPPORTED, 7 PARTIAL, 3 REFUTED), 8 300-DPI figures, and 084EvAN audit PASS. |
 | `DRIFT-70` | `SUITE_109E_V1_PORTABILITY_IMPORT_MKDIR_DUAL_MANIFEST_AND_GRADER_INTEGRATION` | Suite 109E v1.0.0 (109EvA-109EvX, suite_109e/run_programme_109e.py, Programme_109E_24Studies.ipynb, results/109E/SHA256_MANIFEST_109E.json) | **RESOLVED** | Grader v2.60.0 ingests all 24 live Suite 109E v1.0.0 studies (17 LIVE_COMPLETED, 7 PARTIAL_LIVE_WITH_BOT_MISS) across 1,475 total studies (69 suites, 1,216 new v11-v76 studies) with live enter-connections v1.0.0 indexing. |
 | `DRIFT-71` | `SUITE_113B_R1_PORTABILITY_IMPORT_MKDIR_DUAL_MANIFEST_AND_GRADER_INTEGRATION` | Suite 113B-R1 v2.0.0 (113Bv0 + 113BvA-113BvL, suite_113b/*.py, Programme_113B_12Studies.ipynb, results/113B/SHA256_MANIFEST_113B.json) | **RESOLVED** | Grader v2.61.0 ingests all 13 live Suite 113B-R1 v2.0.0 modules across 1,488 total studies (70 suites, 1,229 new v11-v77 studies) with live enter-connections v1.0.0 indexing. |
+| `DRIFT-72` | `SUITE_113C_R1_BARE_ASSERTS_PORTABILITY_DUAL_MANIFEST_AND_GRADER_INTEGRATION` | Suite 113C-R1 v1.0.0 (113Cv0 + 113CvA-113CvAZ, suite_113c/*.py, Programme_113C_53Studies.ipynb, results/113C/SHA256_MANIFEST_113C.json) | **RESOLVED** | Grader v2.62.0 ingests all 53 live Suite 113C-R1 v1.0.0 studies across 1,541 total studies (71 suites, 1,282 new v11-v78 studies) with live enter-connections v1.0.0 indexing. |
+| `DRIFT-73` | `SUITE_113C_R2_UPGRADE_LIVE_APIS_EXPLICIT_VERDICTS_ZERO_ASSERTS_AND_REGRADING` | Suite 113C-R2 v2.0.0 (113Cv0 + 113CvA-113CvAZ, src/enter_conjectures/suite_113c/, notebooks/Programme_113C_R2_53Studies.ipynb, results/113C/SHA256_MANIFEST_113C_R2.json) | **RESOLVED** | RESOLVED in enter-conjectures v79.0.0 (grader v2.63.0): live re-grading across all 1,541 studies / 71 suites with live enter-connections v1.0.0 indexing and dual-mode pytest verification. |

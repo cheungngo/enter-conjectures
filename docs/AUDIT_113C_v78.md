@@ -1,0 +1,12 @@
+# Forensic Audit & Integration Record — Suite `113C` (`113C-R1`, `v1.0.0`, Release `v78.0.0`)
+
+- **Release:** `cheungngo/enter-conjectures v78.0.0` (`enter-conjectures-grader v2.62.0`, `DRIFT-72`)
+- **Governance:** `ENTER-SIS 4.4` + `ENTER-KIS 1.1` (`PUBLIC_DATA_ONLY=True`, `MISSING_AS_ZERO=False`, `BAR_INCREMENT=0`, strict RFC-8259 JSON `allow_nan=False`)
+- **Scope:** 53 live open-access Parkinson's Disease Molecular Resilience, Spatial Neurogenomics, Isoform Architecture & CGR Mechanistic Falsification studies (`113Cv0` + `113CvA`–`113CvAZ` across `10` tracks), `72` modules (`113A-M48` + `C01`–`C24`), `160` priority targets, `100` preregistered hypotheses (`H001`–`H100`), `12` adjudicated paradoxes (`P01`–`P12`), `14,592`-slot Resilience Atlas v3.0 (`7,680` target-evidence + `6,912` module-cell-region), `830`-node / `1,320`-edge GraphML KG, `8` 300-DPI PNG figures, and `71/71` dual-schema SHA-256 verified artifacts.
+
+## Hardening & Upgrades Applied (`C113C-1`–`C113C-5` / `DRIFT-72`)
+1. **`C113C-1` (Zero-Bare-Assert & Portability Hardening):** Packaged all 5 `113C` modules into `src/enter_conjectures/suite_113c/`, replaced all **9 bare `assert` statements** in `stage4_track10_integration.py` with explicit `RuntimeError` guards (so invariants hold under `python3 -O`), scrubbed all hardcoded temporary paths across all 5 modules to `EC2026_113C_WORK` / `ENTER_GENOMICS_ROOT` / `tempfile.gettempdir()` defaults, and converted imports to package-qualified `enter_conjectures.suite_113c.common_113c`.
+2. **`C113C-2` (Notebook Scrubbing & AST Verification):** Scrubbed temporary paths in `notebooks/Programme_113C_53Studies.ipynb` and AST-verified all 12 cells with zero syntax errors.
+3. **`C113C-3` (Dual-Schema Cryptographic Manifest):** Verified all `71/71` on-disk SHA-256 hashes and upgraded `results/113C/SHA256_MANIFEST_113C.json` to full canonical `ENTER-SHA256-MANIFEST/2.0` (`files`, `entries`, `sha256`).
+4. **`C113C-4` (CLI & Dual-Mode Zero-Bare-Assert Tests):** Added portable CLI `studies/113C_run_suite.py` (`--verify`, `--summary`) and `10/10` zero-bare-assert dual-mode tests in `tests/test_suite_113c.py`.
+5. **`C113C-5` (Live Grader `v2.62.0` & `enter-connections v1.0.0` Integration):** Added `_extract_113c` (53 studies) and `DRIFT-72`, executed `enter-conjectures-grader v2.62.0` across all `1,541` studies (`71` suites), and executed the full 15-stage `enter-connections v1.0.0` pipeline + `10/10` benchmarks live.

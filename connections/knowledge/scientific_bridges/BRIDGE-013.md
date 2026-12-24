@@ -1,11 +1,11 @@
-# BRIDGE-013: Data-Driven Bridge (LINK-01): Shared gene SARM1 converges across 5 suites (5 studies)
+# BRIDGE-013: Data-Driven Bridge (LINK-01): Shared gene SARM1 converges across 6 suites (6 studies)
 
 - **Source Connection:** `CONN-00023` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.0` | **Priority Score:** `78.25`
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.08` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SARM1 across 5 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SARM1 across 6 suites.
 
 ## Supporting Studies
 - `110AvJ` (110A)
@@ -13,6 +13,7 @@ Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE
 - `110FvW` (110F)
 - `110HvS` (110H)
 - `113AvY` (113A)
+- `113CvZ` (113C)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

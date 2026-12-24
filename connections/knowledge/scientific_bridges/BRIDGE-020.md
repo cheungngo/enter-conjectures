@@ -1,11 +1,11 @@
-# BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for SRL
+# BRIDGE-020: Data-Driven Bridge (LINK-20): Atlas v9 target SRL (tier UNKNOWN) triangulated across 17 studies
 
-- **Source Connection:** `CONN-00323` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.86` | **Priority Score:** `78.95`
+- **Source Connection:** `CONN-00300` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.86` | **Priority Score:** `79.55`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:SRL across 11 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:SRL across 11 suites.
 
 ## Supporting Studies
 - `083FvA` (083F)

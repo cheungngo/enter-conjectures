@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L2_OBSERVATIONAL_ASSOCIATION`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 43 across 29 suites (011C, 011E, 091J, 091K, 091L, 104A, 104B, 104C, 104D, 105A, 105B, 107A)
+- **Matched Live Studies:** 44 across 30 suites (011C, 011E, 091J, 091K, 091L, 104A, 104B, 104C, 104D, 105A, 105B, 107A)
 
 ## Summary
 Integrates sex-stratified bioenergetic divergence, XCI escape genes, and estrogen receptor signaling across psychiatric and neuroimmune suites.
@@ -24,9 +24,9 @@ Integrates sex-stratified bioenergetic divergence, XCI escape genes, and estroge
 - `112AvJ` (112A, rigor=S1_GOLD/100.0, finding=A+): Live GSE50244 human islets (n=77 HbA1c, age/BMI/sex-adj)
 
 ## Contradictory / Opposing Evidence
-- `TENS-0050`
+- `TENS-0049`
+- `TENS-0075`
 - `TENS-0076`
-- `TENS-0077`
 
 ## Missing Evidence & Bottlenecks
 - 11 matched studies carry bot_MISS tokens requiring primary artifact resolution

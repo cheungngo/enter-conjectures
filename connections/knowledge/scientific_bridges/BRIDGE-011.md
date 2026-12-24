@@ -1,11 +1,11 @@
-# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene CD40 converges across 8 suites (8 studies)
+# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene CD40 converges across 9 suites (9 studies)
 
 - **Source Connection:** `CONN-00010` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.97` | **Priority Score:** `78.25`
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.06` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:CD40 across 8 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:CD40 across 9 suites.
 
 ## Supporting Studies
 - `084EvAE` (084E)
@@ -16,6 +16,7 @@ Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE
 - `106BvS` (106B)
 - `111DvN` (111D)
 - `113AvAI` (113A)
+- `113CvQ` (113C)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

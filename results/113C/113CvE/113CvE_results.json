@@ -1,0 +1,87 @@
+{
+  "title": "Medial-Lateral Nigral Vulnerability Gradient (Live GSE8397 GPL96 + GSE49036 GPL570)",
+  "track": "Track I",
+  "cgr_v2_role": "Structural",
+  "provenance": "LIVE_GEO_FRESH_PARSE(GSE8397,GSE49036)",
+  "enter_genomics_algorithms": [
+    "enter_cell.compute_gene_universe_certificate",
+    "enter_cell.donor_clustered_ols(CR2)",
+    "enter_core.adjust_pvalues(BH)"
+  ],
+  "gse8397_summary": {
+    "n_genes_mapped": 13101,
+    "n_medial_pd": 15,
+    "n_medial_ctrl": 8,
+    "n_lateral_pd": 9,
+    "n_lateral_ctrl": 7,
+    "n_modules_scored": 72,
+    "n_medial_fdr05": 6,
+    "n_lateral_fdr05": 0,
+    "medial_vs_lateral_spearman_rho": 0.77924625,
+    "medial_vs_lateral_p": 7.540325833939379e-16,
+    "cr2_pd07_pd_beta": -1.15194714,
+    "cr2_pd07_pd_se": 0.15599179,
+    "cr2_pd07_pd_p": 1e-08,
+    "cr2_pd07_region_beta": -0.24526522,
+    "gene_universe_coverage_mean": 0.87870922,
+    "n_modules_pass_coverage_50pct": 72
+  },
+  "gse8397_pd07_medial": {
+    "g": -2.59905768,
+    "se": 0.58182187,
+    "p": 1.849e-05,
+    "cgr_v2_role": "Structural",
+    "q_bh": 0.00133155
+  },
+  "gse8397_pd07_lateral": {
+    "g": -2.2220589,
+    "se": 0.6389574,
+    "p": 0.00128921,
+    "cgr_v2_role": "Structural",
+    "q_bh": 0.05038927
+  },
+  "gse8397_pd01_medial": {
+    "g": -0.94470431,
+    "se": 0.45942149,
+    "p": 0.05982383,
+    "cgr_v2_role": "Permissive",
+    "q_bh": 0.22627254
+  },
+  "gse8397_pd01_lateral": {
+    "g": -0.76483271,
+    "se": 0.52177441,
+    "p": 0.11014707,
+    "cgr_v2_role": "Permissive",
+    "q_bh": 0.34480823
+  },
+  "gse8397_c04_medial": {
+    "g": 0.5065166,
+    "se": 0.44412165,
+    "p": 0.27349721,
+    "cgr_v2_role": "Permissive",
+    "q_bh": 0.48764751
+  },
+  "gse8397_c04_lateral": {
+    "g": 0.28549153,
+    "se": 0.50647339,
+    "p": 0.52680521,
+    "cgr_v2_role": "Permissive",
+    "q_bh": 0.80024964
+  },
+  "verdict": "SUPPORTED_REPLICATED",
+  "governance": {
+    "standard": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+    "suite": "113C",
+    "revision": "113C-R2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "STRICT_RFC8259_JSON": true,
+    "BAR_INCREMENT": 0,
+    "PRIMARY_INFERENCE_UNIT": "donor",
+    "cgr_v2_framework": "Synapse Ledger (Initiator / Amplifier / Structural / Permissive)"
+  },
+  "study_id": "113CvE",
+  "timestamp_utc": "2026-12-23T16:31:30Z"
+}

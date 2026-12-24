@@ -1,0 +1,73 @@
+{
+  "title": "Random-Effects DerSimonian-Laird Meta-Analysis Across Midbrain snRNA-seq (3 Cohorts) & Live Bulk SNpc",
+  "track": "Track X",
+  "cgr_v2_role": "Governance",
+  "provenance": "R1_AUDITED_3COHORT_SNRNA + LIVE_GEO_FRESH_PARSE(GSE8397)",
+  "enter_genomics_algorithms": [
+    "dersimonian_laird_re",
+    "enter_core.adjust_pvalues(BH)"
+  ],
+  "snrnaseq_3cohort_n_modules_fdr05": 0,
+  "snrnaseq_3cohort_nominal_consistent": {
+    "ODC": [
+      "PD07",
+      "CGR18"
+    ],
+    "Microglia": [
+      "PD07",
+      "CGR03",
+      "CGR22"
+    ]
+  },
+  "live_gse8397_medial_lateral_dl_n_modules": 72,
+  "live_gse8397_medial_lateral_dl_n_fdr05": 18,
+  "live_dl_pd07": {
+    "k": 2,
+    "re_effect": -2.42816422,
+    "re_se": 0.43019431,
+    "z": -5.64434294,
+    "p": 2e-08,
+    "Q": 0.19032039,
+    "I2": 0.0,
+    "tau2": 0.0,
+    "q_bh": 1.19e-06
+  },
+  "live_dl_pd01": {
+    "k": 2,
+    "re_effect": -0.866153,
+    "re_se": 0.3448087,
+    "z": -2.5119813,
+    "p": 0.01200554,
+    "Q": 0.06694119,
+    "I2": 0.0,
+    "tau2": 0.0,
+    "q_bh": 0.04802218
+  },
+  "live_dl_c04": {
+    "k": 2,
+    "re_effect": 0.41043951,
+    "re_se": 0.33392258,
+    "z": 1.22914571,
+    "p": 0.21901718,
+    "Q": 0.10766078,
+    "I2": 0.0,
+    "tau2": 0.0,
+    "q_bh": 0.41497992
+  },
+  "verdict": "PARTIALLY_SUPPORTED",
+  "governance": {
+    "standard": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+    "suite": "113C",
+    "revision": "113C-R2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "STRICT_RFC8259_JSON": true,
+    "BAR_INCREMENT": 0,
+    "PRIMARY_INFERENCE_UNIT": "donor",
+    "cgr_v2_framework": "Synapse Ledger (Initiator / Amplifier / Structural / Permissive)"
+  },
+  "study_id": "113CvAW",
+  "timestamp_utc": "2026-12-23T16:31:38Z"
+}

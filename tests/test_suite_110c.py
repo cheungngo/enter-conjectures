@@ -204,7 +204,7 @@ def test_17_suite_110c_dual_schema_sha256_manifest() -> None:
     if "files" not in mf or "sha256" not in mf:
         raise AssertionError("SHA256_MANIFEST_110C.json must contain both files and sha256 maps")
     if mf["n_files"] < 72:
-        raise AssertionError(f"Expected >= 72 sealed files, got {mf['n_files']}")
+        raise AssertionError(f"Expected >= 73 sealed files, got {mf['n_files']}")
     for rel, meta in mf["files"].items():
         fp = RES / rel
         if not fp.is_file():

@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 22 across 14 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 110A, 110B, 110E)
+- **Matched Live Studies:** 23 across 15 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 110A, 110B, 110E)
 
 ## Summary
 Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic autoimmunity with microglial activation and neuroinflammatory cascades in neurodegenerative suites.
@@ -13,6 +13,7 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `011DvI` (011D, rigor=S1_GOLD/100.0, finding=D): Microglial Abundance (p=0.8588) & Within-Microglia R04 State (p=0.807) Donor-CR2 Audit (Refuted)
 - `104BvU` (104B, rigor=S1_GOLD/100.0, finding=A+): Acute Depression vs Remission State Markers (GSE38206 PBMC Core4 dz=-0.53 & GSE76826 Inflammatory g=+1.72->+0.06)
 - `105BvK` (105B, rigor=S1_GOLD/100.0, finding=A+): Microglial Mediation of Cortical Vulnerability (GSE314526 prop_mediated=0.1477)
+- `113CvAE` (113C, rigor=S1_GOLD/100.0, finding=A+): Independent 3-Cohort Microglial GPNMB-GBA1 Replication Across 147,953 Midbrain Nuclei / 60 Donors
 - `109EvB` (109E, rigor=S1_GOLD/96.0, finding=D): Allergy-Specific versus Generic Inflammatory Carcinogenesis
 - `109EvU` (109E, rigor=S1_GOLD/96.0, finding=A): Reversibility of Shared Inflammatory Signatures in AD Trials
 - `110HvQ` (110H, rigor=S1_GOLD/96.0, finding=A): Complement Activation: Microglial State or Changing Tissue Composition?
@@ -21,12 +22,11 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `109DvE` (109D, rigor=S1_GOLD/93.0, finding=A+): Host RNA-Processing Transcription and Autoimmune Composition Atlas
 - `109EvK` (109E, rigor=S1_GOLD/93.0, finding=A+): Spatial Comparison of Inflammatory and Neoplastic Skin
 - `110AvI` (110A, rigor=S1_GOLD/93.0, finding=A+): OAS-RNase L-RTCB & Microglial Interferonopathy Axis in Human Neurodegeneration
-- `110AvJ` (110A, rigor=S1_GOLD/93.0, finding=A+): Orai Ca2+ Entry & NAD+-Cleaving TIR/SARM1 Transcriptional Axis in Microglia & Nerve
 
 ## Contradictory / Opposing Evidence
-- `TENS-0044`
-- `TENS-0085`
-- `TENS-0092`
+- `TENS-0043`
+- `TENS-0084`
+- `TENS-0091`
 
 ## Missing Evidence & Bottlenecks
 - 12 matched studies carry bot_MISS tokens requiring primary artifact resolution

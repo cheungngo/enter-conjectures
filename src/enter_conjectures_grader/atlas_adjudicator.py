@@ -1516,4 +1516,38 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+    # DRIFT-72: Suite 113C-R1 v1.0.0 (v78.0.0, 53 Live PD Molecular Resilience & Spatial Neurogenomics Studies)
+    p_113c = repo / "results" / "113C" / "113CvAZ" / "113CvAZ_results.json"
+    if p_113c.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-72",
+                severity="RESOLVED",
+                category="SUITE_113C_R1_BARE_ASSERTS_PORTABILITY_DUAL_MANIFEST_AND_GRADER_INTEGRATION",
+                affected_entity="Suite 113C-R1 v1.0.0 (113Cv0 + 113CvA-113CvAZ, suite_113c/*.py, Programme_113C_53Studies.ipynb, results/113C/SHA256_MANIFEST_113C.json)",
+                source_artifact="results/113C/113CvAZ/113CvAZ_results.json",
+                reported_value="Raw Suite 113C-R1 v1.0.0 bundle contained 9 bare assert statements in stage4_track10_integration.py, hardcoded temporary paths across 5 modules and notebook cell 1, and a single-schema 71-file manifest.",
+                verified_value="Fixed in v78.0.0: packaged all 5 src/enter_conjectures/suite_113c/ modules with 0 bare asserts and 0 forbidden paths, scrubbed and AST-verified 12-cell Programme_113C_53Studies.ipynb, verified 71/71 SHA-256 hashes and upgraded SHA256_MANIFEST_113C.json to dual-schema ENTER-SHA256-MANIFEST/2.0, resolved Suite 113A GTEx v10 QTD000171 gap live, and added 10/10 dual-mode tests.",
+                resolution_in_grader="Grader v2.62.0 ingests all 53 live Suite 113C-R1 v1.0.0 studies across 1,541 total studies (71 suites, 1,282 new v11-v78 studies) with live enter-connections v1.0.0 indexing.",
+            )
+        )
+
+
+    # DRIFT-73: Suite 113C-R2 v2.0.0 In-Place Upgrade (v79.0.0, 53 Live PD Resilience & CGR-v2 Studies)
+    p_113c_r2 = repo / "results" / "113C" / "SHA256_MANIFEST_113C_R2.json"
+    if p_113c_r2.is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-73",
+                severity="RESOLVED",
+                category="SUITE_113C_R2_UPGRADE_LIVE_APIS_EXPLICIT_VERDICTS_ZERO_ASSERTS_AND_REGRADING",
+                affected_entity="Suite 113C-R2 v2.0.0 (113Cv0 + 113CvA-113CvAZ, src/enter_conjectures/suite_113c/, notebooks/Programme_113C_R2_53Studies.ipynb, results/113C/SHA256_MANIFEST_113C_R2.json)",
+                source_artifact="results/113C/SHA256_MANIFEST_113C_R2.json",
+                reported_value="113C-R1 carried 51/53 null per-study verdicts, partial 5/10 enter-genomics coverage, 8 PNG-only figures, and 789/7,680 measured target-evidence atlas slots; incoming 113C-R2 contained 2 bare asserts in stage4_track10_integration.py and 1 in notebook cell 2.",
+                verified_value="Upgraded Suite 113C in place to 113C-R2 v2.0.0: 53/53 explicit typed verdicts & CGR-v2 roles, 10/10 enter-genomics packages, live Ensembl GRCh38 (160/160), live GTEx v2 (27x54 tissues, 400 eQTLs, 224 sQTLs), live Open Targets v4 (26 targets), 2,505/7,680 measured target-evidence slots (+217%), 24 dual-format figures (12 PNG + 12 SVG), 0 bare asserts, dual-schema ENTER-SHA256-MANIFEST/2.0.",
+                resolution_in_grader="RESOLVED in enter-conjectures v79.0.0 (grader v2.63.0): live re-grading across all 1,541 studies / 71 suites with live enter-connections v1.0.0 indexing and dual-mode pytest verification.",
+            )
+        )
+
     return issues

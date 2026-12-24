@@ -1,5 +1,5 @@
 # Gene Context Pack: SIRT5 (`GENE:SIRT5`)
-- Studies: 4 | Suites: 4
+- Studies: 5 | Suites: 5
 
 ## Claims
 - `CLM-084CvA-000` (084CvA/084C): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=B+, bot_MISS=2)', 'title': 'Covariance-Corrected Subtype TWAS, LOO-SIRT5 Ablation & Ancestry Audit'}` [dir=NULL_OR_REFUTED, grade=D, ceiling=Observational public-cohort inference]
@@ -10,3 +10,5 @@
 - `CLM-110HvS-001` (110HvS/110H): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110HvS', 'summary': 'PASS (110H-R1, ENTER-SIS 4.4, AxisA=92, E3/PARTIALLY_SUPPORTED)'}` [dir=DIRECTION_UNSPECIFIED, grade=B, ceiling=Observational public-cohort inference]
 - `CLM-113AvZ-000` (113AvZ/113A): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (113A-R1, ENTER-SIS 4.4, Rigor=B, Evidence=E2, verdicts=PARTIALLY_SUPPORTED)', 'title': 'Mitochondrial Sirtuin (SIRT3-SIRT5) & PPARGC1A Biogenesis Coupling Audit'}` [dir=DIRECTION_UNSPECIFIED, grade=B, ceiling=Observational public-cohort inference]
 - `CLM-113AvZ-001` (113AvZ/113A): IMPLICATED_IN_STUDY_FINDING `{'study_id': '113AvZ', 'summary': 'PASS (113A-R1, ENTER-SIS 4.4, Rigor=B, Evidence=E2, verdicts=PARTIALLY_SUPPORTED)'}` [dir=DIRECTION_UNSPECIFIED, grade=B, ceiling=Observational public-cohort inference]
+- `CLM-113CvAC-000` (113CvAC/113C): REPORTS_PRIMARY_FINDING `{'summary': 'Suite 113C-R2 (Track VI, CGR-v2=Permissive): CONTEXT_DEPENDENT [LIVE_GEO_FRESH_PARSE(GSE68719) + LIVE_GTEX_V2_54TISSUE]', 'title': 'SIRT5 & CCT/TRiC Chaperonin (C10) Stage- and Lineage-Dependent Remodeling'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-113CvAC-001` (113CvAC/113C): IMPLICATED_IN_STUDY_FINDING `{'study_id': '113CvAC', 'summary': 'Suite 113C-R2 (Track VI, CGR-v2=Permissive): CONTEXT_DEPENDENT [LIVE_GEO_FRESH_PARSE(GSE68719) + LIVE_GTEX_V2_54TISSUE]'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

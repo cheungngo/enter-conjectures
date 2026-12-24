@@ -1,0 +1,316 @@
+{
+  "title": "CGR-v2 Driver-Removal, 1,000-Permutation Null & 54-Tissue GTEx Covariance Firewall",
+  "track": "Track IX",
+  "cgr_v2_role": "Governance",
+  "provenance": "LIVE_GEO_FRESH_PARSE(GSE68719) + LIVE_GTEX_V2_54TISSUE",
+  "enter_genomics_algorithms": [
+    "driver_removal_top1",
+    "size_matched_permutation_1000",
+    "cgr_v2_54tissue_gtex_firewall"
+  ],
+  "cgr_modules_total": 24,
+  "cgr_modules_sign_stable_no_driver": 20,
+  "cgr_modules_perm_p05": 8,
+  "gtex_54tissue_firewall": {
+    "n_genes": 27,
+    "n_tissues": 54,
+    "n_brain_tissues": 13,
+    "n_peripheral_tissues": 41,
+    "n_cns_enriched_genes": 10,
+    "n_ubiquitous_peripheral_risk": 12,
+    "n_high_covariance_pairs_ge_075": 6,
+    "top_covariance_pairs": [
+      {
+        "gene_a": "GPNMB",
+        "gene_b": "LAMP1",
+        "spearman_54t_rho": 0.83594435
+      },
+      {
+        "gene_a": "GBA1",
+        "gene_b": "LAMP1",
+        "spearman_54t_rho": 0.78555365
+      },
+      {
+        "gene_a": "BST1",
+        "gene_b": "LAMP1",
+        "spearman_54t_rho": 0.7728988
+      },
+      {
+        "gene_a": "SNCA",
+        "gene_b": "DLG4",
+        "spearman_54t_rho": 0.7554412
+      },
+      {
+        "gene_a": "LAMP1",
+        "gene_b": "CD40",
+        "spearman_54t_rho": 0.75528874
+      },
+      {
+        "gene_a": "NMNAT2",
+        "gene_b": "DLG4",
+        "spearman_54t_rho": 0.75079093
+      }
+    ],
+    "gene_metrics": {
+      "GBA1": {
+        "brain_median_tpm": 9.87815,
+        "peripheral_median_tpm": 16.7221,
+        "snpc_tpm": 8.78682,
+        "ba9_tpm": 13.1018,
+        "whole_blood_tpm": 33.131,
+        "brain_to_peripheral_ratio": 0.59315722,
+        "firewall_class": "UBIQUITOUS_PERIPHERAL_RISK"
+      },
+      "NMNAT2": {
+        "brain_median_tpm": 22.8186,
+        "peripheral_median_tpm": 1.15485,
+        "snpc_tpm": 6.92353,
+        "ba9_tpm": 60.3924,
+        "whole_blood_tpm": 0.197607,
+        "brain_to_peripheral_ratio": 18.26401562,
+        "firewall_class": "CNS_ENRICHED"
+      },
+      "SNCA": {
+        "brain_median_tpm": 38.2467,
+        "peripheral_median_tpm": 3.53206,
+        "snpc_tpm": 34.1163,
+        "ba9_tpm": 105.954,
+        "whole_blood_tpm": 33.4824,
+        "brain_to_peripheral_ratio": 10.5578377,
+        "firewall_class": "CNS_ENRICHED"
+      },
+      "GPNMB": {
+        "brain_median_tpm": 6.35236,
+        "peripheral_median_tpm": 56.5037,
+        "snpc_tpm": 4.93355,
+        "ba9_tpm": 10.4596,
+        "whole_blood_tpm": 0.550535,
+        "brain_to_peripheral_ratio": 0.11399184,
+        "firewall_class": "UBIQUITOUS_PERIPHERAL_RISK"
+      },
+      "SLC25A51": {
+        "brain_median_tpm": 3.50982,
+        "peripheral_median_tpm": 4.77823,
+        "snpc_tpm": 3.50982,
+        "ba9_tpm": 3.61003,
+        "whole_blood_tpm": 3.20519,
+        "brain_to_peripheral_ratio": 0.73998561,
+        "firewall_class": "LOW_OR_MIXED"
+      },
+      "TH": {
+        "brain_median_tpm": 0.693098,
+        "peripheral_median_tpm": 0.213098,
+        "snpc_tpm": 45.8158,
+        "ba9_tpm": 0.514561,
+        "whole_blood_tpm": 0.0,
+        "brain_to_peripheral_ratio": 2.53306632,
+        "firewall_class": "CNS_ENRICHED"
+      },
+      "SLC1A2": {
+        "brain_median_tpm": 301.296,
+        "peripheral_median_tpm": 0.403657,
+        "snpc_tpm": 62.9867,
+        "ba9_tpm": 347.174,
+        "whole_blood_tpm": 0.0872897,
+        "brain_to_peripheral_ratio": 598.41519129,
+        "firewall_class": "CNS_ENRICHED"
+      },
+      "LRRK2": {
+        "brain_median_tpm": 3.32959,
+        "peripheral_median_tpm": 6.60042,
+        "snpc_tpm": 3.32959,
+        "ba9_tpm": 4.8783,
+        "whole_blood_tpm": 21.6433,
+        "brain_to_peripheral_ratio": 0.51184702,
+        "firewall_class": "UBIQUITOUS_PERIPHERAL_RISK"
+      },
+      "SARM1": {
+        "brain_median_tpm": 3.7214,
+        "peripheral_median_tpm": 4.38057,
+        "snpc_tpm": 2.33044,
+        "ba9_tpm": 4.34608,
+        "whole_blood_tpm": 0.969026,
+        "brain_to_peripheral_ratio": 0.85288256,
+        "firewall_class": "LOW_OR_MIXED"
+      },
+      "MAPT": {
+        "brain_median_tpm": 74.5906,
+        "peripheral_median_tpm": 2.72121,
+        "snpc_tpm": 59.2277,
+        "ba9_tpm": 156.714,
+        "whole_blood_tpm": 0.142254,
+        "brain_to_peripheral_ratio": 26.47466867,
+        "firewall_class": "CNS_ENRICHED"
+      },
+      "PARK7": {
+        "brain_median_tpm": 182.992,
+        "peripheral_median_tpm": 185.634,
+        "snpc_tpm": 167.046,
+        "ba9_tpm": 224.484,
+        "whole_blood_tpm": 61.4826,
+        "brain_to_peripheral_ratio": 0.98577536,
+        "firewall_class": "UBIQUITOUS_PERIPHERAL_RISK"
+      },
+      "PINK1": {
+        "brain_median_tpm": 41.0024,
+        "peripheral_median_tpm": 24.7913,
+        "snpc_tpm": 47.2882,
+        "ba9_tpm": 68.5037,
+        "whole_blood_tpm": 26.8305,
+        "brain_to_peripheral_ratio": 1.65127575,
+        "firewall_class": "UBIQUITOUS_PERIPHERAL_RISK"
+      },
+      "TMEM175": {
+        "brain_median_tpm": 35.1996,
+        "peripheral_median_tpm": 34.4696,
+        "snpc_tpm": 27.192,
+        "ba9_tpm": 40.8616,
+        "whole_blood_tpm": 30.96,
+        "brain_to_peripheral_ratio": 1.02111682,
+        "firewall_class": "UBIQUITOUS_PERIPHERAL_RISK"
+      },
+      "BST1": {
+        "brain_median_tpm": 0.657716,
+        "peripheral_median_tpm": 4.48233,
+        "snpc_tpm": 0.779211,
+        "ba9_tpm": 0.449841,
+        "whole_blood_tpm": 61.0386,
+        "brain_to_peripheral_ratio": 0.16535605,
+        "firewall_class": "LOW_OR_MIXED"
+      },
+      "SCARB2": {
+        "brain_median_tpm": 39.7098,
+        "peripheral_median_tpm": 60.7887,
+        "snpc_tpm": 45.8469,
+        "ba9_tpm": 47.3685,
+        "whole_blood_tpm": 5.68896,
+        "brain_to_peripheral_ratio": 0.65381261,
+        "firewall_class": "UBIQUITOUS_PERIPHERAL_RISK"
+      },
+      "LAMP1": {
+        "brain_median_tpm": 82.1066,
+        "peripheral_median_tpm": 214.144,
+        "snpc_tpm": 91.3447,
+        "ba9_tpm": 83.2569,
+        "whole_blood_tpm": 116.828,
+        "brain_to_peripheral_ratio": 0.38370549,
+        "firewall_class": "UBIQUITOUS_PERIPHERAL_RISK"
+      },
+      "DLG4": {
+        "brain_median_tpm": 134.059,
+        "peripheral_median_tpm": 15.8298,
+        "snpc_tpm": 27.1171,
+        "ba9_tpm": 203.418,
+        "whole_blood_tpm": 4.91702,
+        "brain_to_peripheral_ratio": 8.42188854,
+        "firewall_class": "CNS_ENRICHED"
+      },
+      "MBP": {
+        "brain_median_tpm": 456.427,
+        "peripheral_median_tpm": 6.83723,
+        "snpc_tpm": 2840.47,
+        "ba9_tpm": 358.683,
+        "whole_blood_tpm": 16.2068,
+        "brain_to_peripheral_ratio": 65.80825488,
+        "firewall_class": "CNS_ENRICHED"
+      },
+      "CD40": {
+        "brain_median_tpm": 3.62281,
+        "peripheral_median_tpm": 20.0425,
+        "snpc_tpm": 4.33376,
+        "ba9_tpm": 2.55314,
+        "whole_blood_tpm": 4.95385,
+        "brain_to_peripheral_ratio": 0.18482363,
+        "firewall_class": "UBIQUITOUS_PERIPHERAL_RISK"
+      },
+      "PLP1": {
+        "brain_median_tpm": 699.009,
+        "peripheral_median_tpm": 4.12384,
+        "snpc_tpm": 1825.44,
+        "ba9_tpm": 371.521,
+        "whole_blood_tpm": 0.27408,
+        "brain_to_peripheral_ratio": 165.51502898,
+        "firewall_class": "CNS_ENRICHED"
+      },
+      "NR4A2": {
+        "brain_median_tpm": 4.5228,
+        "peripheral_median_tpm": 12.2225,
+        "snpc_tpm": 5.10188,
+        "ba9_tpm": 5.5238,
+        "whole_blood_tpm": 2.27495,
+        "brain_to_peripheral_ratio": 0.37515115,
+        "firewall_class": "UBIQUITOUS_PERIPHERAL_RISK"
+      },
+      "PPARGC1A": {
+        "brain_median_tpm": 2.72483,
+        "peripheral_median_tpm": 2.58835,
+        "snpc_tpm": 2.0156,
+        "ba9_tpm": 6.30843,
+        "whole_blood_tpm": 0.0223064,
+        "brain_to_peripheral_ratio": 1.0507672,
+        "firewall_class": "LOW_OR_MIXED"
+      },
+      "SLC6A3": {
+        "brain_median_tpm": 0.0160725,
+        "peripheral_median_tpm": 0.142733,
+        "snpc_tpm": 34.67,
+        "ba9_tpm": 0.0126803,
+        "whole_blood_tpm": 0.0122593,
+        "brain_to_peripheral_ratio": 0.47819003,
+        "firewall_class": "LOW_OR_MIXED"
+      },
+      "SIRT5": {
+        "brain_median_tpm": 7.03027,
+        "peripheral_median_tpm": 8.03158,
+        "snpc_tpm": 6.36676,
+        "ba9_tpm": 11.5406,
+        "whole_blood_tpm": 3.33654,
+        "brain_to_peripheral_ratio": 0.87686157,
+        "firewall_class": "UBIQUITOUS_PERIPHERAL_RISK"
+      },
+      "TREM2": {
+        "brain_median_tpm": 6.07757,
+        "peripheral_median_tpm": 1.11966,
+        "snpc_tpm": 20.1106,
+        "ba9_tpm": 4.5992,
+        "whole_blood_tpm": 0.462051,
+        "brain_to_peripheral_ratio": 5.06499352,
+        "firewall_class": "CNS_ENRICHED"
+      },
+      "NAMPT": {
+        "brain_median_tpm": 11.1454,
+        "peripheral_median_tpm": 41.162,
+        "snpc_tpm": 13.2751,
+        "ba9_tpm": 12.3658,
+        "whole_blood_tpm": 522.375,
+        "brain_to_peripheral_ratio": 0.27253647,
+        "firewall_class": "UBIQUITOUS_PERIPHERAL_RISK"
+      },
+      "APOE": {
+        "brain_median_tpm": 757.225,
+        "peripheral_median_tpm": 111.936,
+        "snpc_tpm": 1673.38,
+        "ba9_tpm": 624.094,
+        "whole_blood_tpm": 2.7653,
+        "brain_to_peripheral_ratio": 6.75965761,
+        "firewall_class": "CNS_ENRICHED"
+      }
+    }
+  },
+  "verdict": "SUPPORTED_REPLICATED",
+  "governance": {
+    "standard": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+    "suite": "113C",
+    "revision": "113C-R2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "STRICT_RFC8259_JSON": true,
+    "BAR_INCREMENT": 0,
+    "PRIMARY_INFERENCE_UNIT": "donor",
+    "cgr_v2_framework": "Synapse Ledger (Initiator / Amplifier / Structural / Permissive)"
+  },
+  "study_id": "113CvAS",
+  "timestamp_utc": "2026-12-23T16:31:38Z"
+}

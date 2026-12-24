@@ -1,0 +1,82 @@
+{
+  "title": "CNS QTL Specificity vs Peripheral Blood Detection Power & Cochran's Q Heterogeneity",
+  "track": "Track V",
+  "cgr_v2_role": "Amplifier",
+  "provenance": "LIVE_GTEX_V2_API + LIVE_ENTER_COLOC_COCHRAN_Q",
+  "enter_genomics_algorithms": [
+    "enter_coloc.compute_cochran_q_het",
+    "enter_core.adjust_pvalues(BH)"
+  ],
+  "whole_blood_eqtl_count": 191,
+  "substantia_nigra_eqtl_count": 24,
+  "blood_to_snpc_power_ratio": 7.958,
+  "n_cochran_het_tests": 4,
+  "cochran_het_results": [
+    {
+      "gene": "CD40",
+      "variant_id": "chr20_46101606_G_A_b38",
+      "tissues": [
+        "Brain_Frontal_Cortex_BA9",
+        "Brain_Cortex"
+      ],
+      "cochran_q": 0.01552651,
+      "df": 1,
+      "p_het": 0.90083595,
+      "q_het_bh": 0.90083595
+    },
+    {
+      "gene": "GPNMB",
+      "variant_id": "chr7_23076347_T_C_b38",
+      "tissues": [
+        "Brain_Frontal_Cortex_BA9",
+        "Brain_Cortex",
+        "Whole_Blood"
+      ],
+      "cochran_q": 52.54438913,
+      "df": 2,
+      "p_het": 0.0,
+      "q_het_bh": 0.0
+    },
+    {
+      "gene": "SIRT5",
+      "variant_id": "chr6_13568974_T_TTA_b38",
+      "tissues": [
+        "Brain_Frontal_Cortex_BA9",
+        "Brain_Cortex"
+      ],
+      "cochran_q": 1.98046782,
+      "df": 1,
+      "p_het": 0.15934113,
+      "q_het_bh": 0.21245484
+    },
+    {
+      "gene": "SLC25A51",
+      "variant_id": "chr9_37743617_A_C_b38",
+      "tissues": [
+        "Brain_Substantia_nigra",
+        "Brain_Frontal_Cortex_BA9",
+        "Whole_Blood"
+      ],
+      "cochran_q": 28.05710706,
+      "df": 2,
+      "p_het": 8.1e-07,
+      "q_het_bh": 1.62e-06
+    }
+  ],
+  "verdict": "SUPPORTED_REPLICATED",
+  "governance": {
+    "standard": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+    "suite": "113C",
+    "revision": "113C-R2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "STRICT_RFC8259_JSON": true,
+    "BAR_INCREMENT": 0,
+    "PRIMARY_INFERENCE_UNIT": "donor",
+    "cgr_v2_framework": "Synapse Ledger (Initiator / Amplifier / Structural / Permissive)"
+  },
+  "study_id": "113CvY",
+  "timestamp_utc": "2026-12-23T16:31:30Z"
+}

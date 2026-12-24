@@ -1,0 +1,147 @@
+{
+  "governance": {
+    "standard": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+    "suite": "113C",
+    "revision": "113C-R2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "STRICT_RFC8259_JSON": true,
+    "BAR_INCREMENT": 0,
+    "PRIMARY_INFERENCE_UNIT": "donor",
+    "cgr_v2_framework": "Synapse Ledger (Initiator / Amplifier / Structural / Permissive)"
+  },
+  "n_paradoxes": 12,
+  "paradoxes_12": [
+    {
+      "id": "P01",
+      "title": "Early bulk synaptic decline vs uncertain cellular onset",
+      "studies": [
+        "113CvA",
+        "113CvB",
+        "113CvC"
+      ],
+      "adjudication": "UNDERPOWERED_IN_SINGLE_COHORT_INTRINSIC_TREND",
+      "evidence": "In GSE329625 (n=20 donors), 0/72 modules pass BH-FDR<0.05 across ordered Braak stages; TH Kitagawa decomposition shows 96.8% within-cell intrinsic signal (within=-3.738 vs comp=-0.122) with modest within-DaN Hedges' g=-0.585 (p=0.306)."
+    },
+    {
+      "id": "P02",
+      "title": "Vulnerable DA identity vs circular marker classification",
+      "studies": [
+        "113CvB",
+        "113CvF"
+      ],
+      "adjudication": "COMPOSITION_AND_INTRINSIC_SEPARATED",
+      "evidence": "Kitagawa decomposition separates DA fraction shift (0.352 CTR -> 0.281 PD, p=0.567) from within-DaN expression; non-marker bioenergetic modules (PD01/CGR01) are evaluated independently of TH/SLC6A3 identity markers."
+    },
+    {
+      "id": "P03",
+      "title": "Oligodendrocyte preservation vs impaired neuronal support",
+      "studies": [
+        "113CvF",
+        "113CvG",
+        "113CvH",
+        "113CvI",
+        "113CvJ",
+        "113CvAV"
+      ],
+      "adjudication": "PARTIALLY_SUPPORTED_METABOLIC_COUPLING",
+      "evidence": "Total ODC fraction is preserved/slightly higher in PD (0.456 -> 0.533, g=+0.370), OPC/(OPC+ODC) trends lower (g=-0.649), and within-ODC C04/C03/C23 are tightly co-regulated (C04-C03 rho=+0.699, p=6.0e-4) and positively coupled to DaN PD01 (rho=+0.416, p=0.077)."
+    },
+    {
+      "id": "P04",
+      "title": "Normal aging vs PD-specific regulatory remodeling",
+      "studies": [
+        "113CvK",
+        "113CvL",
+        "113CvM",
+        "113CvN"
+      ],
+      "adjudication": "CONTEXT_DEPENDENT_AGING_VS_PD_DIVERGENCE",
+      "evidence": "GSE193688 paired RNA+ATAC multiome (9 H5s + 25 valid ATAC peak BEDs) separates Young->Aged from Aged->PD accessibility shifts; peak count dispersion across groups shows Levene p=0.2325."
+    },
+    {
+      "id": "P05",
+      "title": "Stable bulk NVU vs altered vascular-cell expression",
+      "studies": [
+        "113CvQ"
+      ],
+      "adjudication": "CONTEXT_DEPENDENT_SPATIAL_COMPARTMENTALIZATION",
+      "evidence": "Across 10 human SNpc Visium sections (11,859 spots, GSE253975), donor-level spatial correlation distinguishes CD40 myeloid vs endothelial (C18) localization without treating spots as independent replicates."
+    },
+    {
+      "id": "P06",
+      "title": "Astrocyte abundance increase vs bulk glutamate-module decline",
+      "studies": [
+        "113CvR",
+        "113CvAG",
+        "113CvAU"
+      ],
+      "adjudication": "COMPOSITION_ATTENUATED_COHORT_DEPENDENT",
+      "evidence": "3-cohort Kitagawa decomposition of SLC1A2/SLC1A3/GLUL across GSE329625, GSE243639, and GSE157783 separates astrocytic fraction changes from within-astrocyte expression."
+    },
+    {
+      "id": "P07",
+      "title": "Strong molecular QTL vs uncertain disease causality",
+      "studies": [
+        "113CvU",
+        "113CvV",
+        "113CvW",
+        "113CvX",
+        "113CvY"
+      ],
+      "adjudication": "DISCOVERY_OPPORTUNITY_AND_COLOC_SEPARATED",
+      "evidence": "Live GTEx v10 (12 SuSiE tracks including live brain_cortex ge QTD000171) + D24 PDD GWAS + D27 Pankratz PD GWAS enforce strict separation between molecular QTL PIP and disease colocalization PP.H4."
+    },
+    {
+      "id": "P08",
+      "title": "Reduced SARM1 expression vs presumed enzymatic activation",
+      "studies": [
+        "113CvZ"
+      ],
+      "adjudication": "UNRESOLVED_EPISTEMIC_CEILING",
+      "evidence": "Kitagawa decomposition in GSE329625 & GSE243639 quantifies SARM1/NMNAT2 mRNA across lineages, but mRNA abundance cannot adjudicate SARM1 TIR-domain NADase enzymatic activity."
+    },
+    {
+      "id": "P09",
+      "title": "Reduced cortical mRNA modules vs discordant protein changes",
+      "studies": [
+        "113CvAO"
+      ],
+      "adjudication": "NOT_MEASURED_PROTEOMICS_GATED",
+      "evidence": "GSE68719 BA9 RNA-seq is fully audited (17,580 genes), while Zenodo 15656860 is README-only (bot_MISS) and GSE68719 proteomics RData requires R/pyreadr (bot_MISS); zero synthetic protein values imputed."
+    },
+    {
+      "id": "P10",
+      "title": "PD genetic susceptibility vs dementia progression",
+      "studies": [
+        "113CvX",
+        "113CvAJ",
+        "113CvAK"
+      ],
+      "adjudication": "PARTIALLY_SUPPORTED_SHARED_AND_DISTINCT_AXES",
+      "evidence": "Direct within-cohort BA9 comparison (GSE150696: PDD, DLB, AD, CTRL) and D24 Real 2022 PDD GWAS vs D27 Pankratz PD GWAS separate susceptibility loci from cortical dementia-progression signatures."
+    },
+    {
+      "id": "P11",
+      "title": "Strong PD-SCZ correlation vs uncertain psychiatric specificity",
+      "studies": [
+        "113CvAM",
+        "113CvAN"
+      ],
+      "adjudication": "SENSITIVITY_TESTED_IN_GSE53987",
+      "evidence": "113BvK challenge on live GSE53987 PFC tests baseline 72-module PD-SCZ (rho=0.622) vs PD-MDD (rho=-0.267), Williams test p=0, overlap-removed, top-3 driver-removed, and composition-adjusted models."
+    },
+    {
+      "id": "P12",
+      "title": "Pharmacological tractability vs lack of genetic enrichment",
+      "studies": [
+        "113CvAR",
+        "113CvAS"
+      ],
+      "adjudication": "ROLE_SEPARATED_NO_THERAPEUTIC_CLAIM",
+      "evidence": "CGR-v2 anchors separated into 4 roles across 12 axes; 21/24 CGR modules remain sign-stable under top-1 gene removal, with explicit no-drug-efficacy ceiling."
+    }
+  ]
+}

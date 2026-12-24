@@ -1,11 +1,11 @@
-# BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target SRL (tier UNKNOWN) triangulated across 17 studies
+# BRIDGE-019: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: SRL <-> GENE:GLP1R (Adamic-Adar=2.88)
 
-- **Source Connection:** `CONN-00298` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.86` | **Priority Score:** `79.55`
-- **Flags:** `NONE`
+- **Source Connection:** `CONN-00272` (`LINK-19`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.86` | **Priority Score:** `82.3`
+- **Flags:** `HYPOTHESIS_ONLY_LINK_PREDICTION`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:SRL across 11 suites.
+Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:GLP1R, GENE:SRL across 11 suites.
 
 ## Supporting Studies
 - `083FvA` (083F)

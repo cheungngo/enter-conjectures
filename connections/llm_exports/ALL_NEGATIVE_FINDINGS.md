@@ -1,4 +1,4 @@
-# All Negative & Refuted Findings Context Pack (133 studies)
+# All Negative & Refuted Findings Context Pack (135 studies)
 
 - `108CvT` (108Cv, finding=X, rigor=S1_GOLD): Suite 108Cv Multi-Cohort Study (108CvT)
 - `108FvH` (108F, finding=D, rigor=S1_GOLD): Suite 108F Study (108FvH)
@@ -133,3 +133,5 @@
 - `109EvB` (109E, finding=D, rigor=S1_GOLD): Allergy-Specific versus Generic Inflammatory Carcinogenesis
 - `113BvD` (113B, finding=D, rigor=S1_GOLD): Astrocytic Glutamate Clearance, Cystine/Glutamate Transport & Kitagawa Composition Decomposition
 - `113BvJ` (113B, finding=D, rigor=S1_GOLD): Epigenetic Blood-Brain Quarantine & Sorted Leukocyte DNAm Confounding Audit (GSE35069)
+- `113CvF` (113C, finding=D, rigor=S1_GOLD): Perineuronal Oligodendrocyte Subtype Preservation & Remodeling in Human PD SNpc
+- `113CvN` (113C, finding=D, rigor=S1_GOLD): Epigenetic Dispersion & Chromatin Peak Heterogeneity Across 25 Valid ATAC BED Donors (GSE193688)

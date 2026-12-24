@@ -1,5 +1,5 @@
 # Pathway Context Pack: CCT_TRIC (`PATHWAY:CCT_TRIC`)
-- Studies: 13 | Suites: 13
+- Studies: 14 | Suites: 14
 
 ## Claims
 - `CLM-083FvG-000` (083FvG/083F): REPORTS_PRIMARY_FINDING `{'summary': 'CCT/TRiC Chaperonin 28-Pair Fisher-z Coordination (Donor Bootstrap CIs, Permutation Test & LOSO) — Live 083F v2.0 empirical execution (3 datasets, 0 bot_MISS witnesses)', 'title': 'CCT/TRiC Chaperonin 28-Pair Fisher-z Coordination (Donor Bootstrap CIs, Permutation Test & LOSO)'}`

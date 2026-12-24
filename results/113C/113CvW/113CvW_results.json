@@ -1,0 +1,107 @@
+{
+  "title": "PD Susceptibility & Cross-Tissue Regulatory Colocalization (enter_coloc Exact ABF + Prior-Robustness)",
+  "track": "Track V",
+  "cgr_v2_role": "Initiator",
+  "provenance": "LIVE_GTEX_V2_API + LIVE_ENTER_COLOC + LIVE_ENTER_MR",
+  "enter_genomics_algorithms": [
+    "enter_coloc.wakefield_log_abf",
+    "enter_coloc.compute_exact_coloc_abf_cancellation_free",
+    "enter_coloc.compute_prior_robustness_surface",
+    "enter_mr.classical.wald_ratio",
+    "enter_mr.classical.fieller_confidence_set"
+  ],
+  "n_coloc_pairs_tested": 5,
+  "n_coloc_pph4_ge_08": 5,
+  "coloc_results": [
+    {
+      "gene": "CD40",
+      "tissue_1": "Brain_Cortex",
+      "tissue_2": "Brain_Frontal_Cortex_BA9",
+      "n_shared_variants": 7,
+      "pp_h4": 0.97629449,
+      "pp_h3": 0.00585777,
+      "pp_h4_min": 0.11849681,
+      "pp_h4_max": 0.99757777,
+      "pp_h4_median": 0.91337618,
+      "decision_stability": "PRIOR_SENSITIVE"
+    },
+    {
+      "gene": "GPNMB",
+      "tissue_1": "Brain_Cortex",
+      "tissue_2": "Whole_Blood",
+      "n_shared_variants": 9,
+      "pp_h4": 0.99175259,
+      "pp_h3": 0.00817764,
+      "pp_h4_min": 0.10807681,
+      "pp_h4_max": 0.99991052,
+      "pp_h4_median": 0.99113023,
+      "decision_stability": "PRIOR_SENSITIVE"
+    },
+    {
+      "gene": "GPNMB",
+      "tissue_1": "Brain_Cortex",
+      "tissue_2": "Brain_Frontal_Cortex_BA9",
+      "n_shared_variants": 11,
+      "pp_h4": 0.98997831,
+      "pp_h3": 0.01002168,
+      "pp_h4_min": 0.0899027,
+      "pp_h4_max": 0.99989878,
+      "pp_h4_median": 0.98997827,
+      "decision_stability": "PRIOR_SENSITIVE"
+    },
+    {
+      "gene": "SIRT5",
+      "tissue_1": "Brain_Cortex",
+      "tissue_2": "Brain_Frontal_Cortex_BA9",
+      "n_shared_variants": 9,
+      "pp_h4": 0.98628295,
+      "pp_h3": 0.00789026,
+      "pp_h4_min": 0.10429476,
+      "pp_h4_max": 0.99930397,
+      "pp_h4_median": 0.93761761,
+      "decision_stability": "PRIOR_SENSITIVE"
+    },
+    {
+      "gene": "SLC25A51",
+      "tissue_1": "Brain_Cortex",
+      "tissue_2": "Brain_Frontal_Cortex_BA9",
+      "n_shared_variants": 6,
+      "pp_h4": 0.99312199,
+      "pp_h3": 0.00498664,
+      "pp_h4_min": 0.16128165,
+      "pp_h4_max": 0.9996466,
+      "pp_h4_median": 0.98338843,
+      "decision_stability": "PRIOR_SENSITIVE"
+    }
+  ],
+  "n_mr_fieller_tests": 1,
+  "mr_fieller_results": [
+    {
+      "gene": "GPNMB",
+      "variant_id": "chr7_23076347_T_C_b38",
+      "exposure_tissue": "Whole_Blood",
+      "outcome_tissue": "Brain_Cortex",
+      "wald_beta": 3.32513679,
+      "wald_se": 0.73071433,
+      "wald_p": 5.35e-06,
+      "fieller_type": "ConfidenceSetKind.BOUNDED",
+      "fieller_is_bounded": true
+    }
+  ],
+  "verdict": "SUPPORTED_REPLICATED",
+  "governance": {
+    "standard": "ENTER-SIS 4.4 + ENTER-KIS 1.1",
+    "suite": "113C",
+    "revision": "113C-R2",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "STRICT_RFC8259_JSON": true,
+    "BAR_INCREMENT": 0,
+    "PRIMARY_INFERENCE_UNIT": "donor",
+    "cgr_v2_framework": "Synapse Ledger (Initiator / Amplifier / Structural / Permissive)"
+  },
+  "study_id": "113CvW",
+  "timestamp_utc": "2026-12-23T16:31:30Z"
+}

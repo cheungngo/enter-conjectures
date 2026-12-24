@@ -180,8 +180,8 @@ def test_grader_v245_ingests_suite_110h_and_drift55() -> None:
     from enter_conjectures_grader.atlas_adjudicator import audit_legacy_drift
     from enter_conjectures_grader.extractors import _extract_110h
 
-    _check(ec.__version__ == "77.0.0", f"Expected ec version 60.0.0, got {ec.__version__}")
-    _check(ecg.__version__ == "2.61.0", f"Expected grader version 2.45.0, got {ecg.__version__}")
+    _check(ec.__version__ == "79.0.0", f"Expected ec version 60.0.0, got {ec.__version__}")
+    _check(ecg.__version__ == "2.63.0", f"Expected grader version 2.45.0, got {ecg.__version__}")
     _check("110H" in ec.__suites__, "110H missing from __suites__")
     recs = _extract_110h(ROOT)
     _check(len(recs) == 36, f"Expected 36 Suite 110H records, got {len(recs)}")
