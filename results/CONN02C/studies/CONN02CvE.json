@@ -1,0 +1,74 @@
+{
+  "study_id": "CONN02CvE",
+  "title": "Formal ENTER-KIS 2.0 6-Axis Closure of HYP-EC-0023 (ATP2A2) & HYP-EC-0029 (CD40) + Steiger Tests",
+  "resolutions": [
+    {
+      "hypothesis_id": "HYP-EC-0023",
+      "tension_id": "TENS-0005",
+      "gene": "ATP2A2",
+      "conflicting_claims": "CLM-084DvT-000 (CNS/immune dysregulation) vs CLM-CONN02vD-000 (cardiac dyad ER Ca2+ homeostasis)",
+      "axis_1_organ": "CNS White Matter (MS GSE118257/GSE138614) vs Cardiac Myocardium (HF/GTEx Heart_LV)",
+      "axis_2_lineage": "Oligodendrocyte (ODC: ATP2A2<->IL7R rho=-0.306) vs Immune/Microglia (IMMUNE_MG: rho=+0.670) vs Cardiomyocyte",
+      "axis_3_modality": "snRNA-seq pseudobulk + bulk lesion RNA-seq vs GTEx cis-eQTL/sQTL",
+      "axis_4_disease_context": "Demyelinating MS lesions vs Non-ischemic/Ischemic DCM & HF",
+      "axis_5_covariate_conditioning": "Bulk MS white matter (rho=+0.027 -> +0.119 adj) masks opposite ODC (-0.306) and IMMUNE (+0.670) signs",
+      "axis_6_resolution_verdict": "RESOLVED_CONTEXT_DEPENDENT_LINEAGE_SPLIT",
+      "steiger_evidence": {
+        "r_xy": -0.2453,
+        "r_xz": 0.0267,
+        "r_yz": -0.4089,
+        "steiger_z": -1.602,
+        "steiger_p": 0.1092,
+        "n": 98
+      }
+    },
+    {
+      "hypothesis_id": "HYP-EC-0029",
+      "tension_id": "TENS-0011",
+      "gene": "CD40",
+      "conflicting_claims": "CLM-084EvAE-000 (bulk immune/vascular activation) vs CLM-CONN03vD-000 (NVU endothelial/microglial specificity)",
+      "axis_1_organ": "MS White Matter (GSE138614) & AD PFC (GSE174367) vs Peripheral Whole Blood / Carotid Artery",
+      "axis_2_lineage": "AD PFC EX (+0.715, p=0.0043), OPC (+0.695, p=0.0138), ODC (+0.274, p=0.0187), MG (CD40+ OXPHOS -0.050%), PER.END (+0.351)",
+      "axis_3_modality": "61,472-nucleus AD snRNA-seq + 98-sample MS bulk RNA-seq",
+      "axis_4_disease_context": "Chronic AD neurodegeneration vs Active MS neuroinflammation",
+      "axis_5_covariate_conditioning": "CD40 tracks T-cell infiltration strongly in MS bulk (Steiger Z vs OXPHOS) while sparing pan-cellular OXPHOS in AD snRNA",
+      "axis_6_resolution_verdict": "RESOLVED_COMPARTMENT_SPECIFIC_IMMUNE_ACTIVATION",
+      "steiger_evidence": {
+        "r_xy": 0.6275,
+        "r_xz": -0.1865,
+        "r_yz": -0.123,
+        "steiger_z": 5.801,
+        "steiger_p": 6.574e-09,
+        "n": 98
+      }
+    }
+  ],
+  "steiger_tests": {
+    "GSE138614_ATP2A2_MYELIN_vs_IL7R": {
+      "r_xy": -0.2453,
+      "r_xz": 0.0267,
+      "r_yz": -0.4089,
+      "steiger_z": -1.602,
+      "steiger_p": 0.1092,
+      "n": 98
+    },
+    "GSE138614_CD40_TCELL_vs_OXPHOS": {
+      "r_xy": 0.6275,
+      "r_xz": -0.1865,
+      "r_yz": -0.123,
+      "steiger_z": 5.801,
+      "steiger_p": 6.574e-09,
+      "n": 98
+    },
+    "GSE174367_NVU_CD40_OXPHOS_vs_CGR01": {
+      "r_xy": -0.082,
+      "r_xz": 0.0692,
+      "r_yz": -0.3723,
+      "steiger_z": -0.509,
+      "steiger_p": 0.6108,
+      "n": 34
+    }
+  },
+  "n_hypotheses_closed": 2,
+  "verdict": "PASS_CLOSED"
+}

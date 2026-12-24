@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d7" for="edge" attr.name="status" attr.type="string"/>
+<key id="d6" for="edge" attr.name="effect" attr.type="double"/>
+<key id="d5" for="edge" attr.name="context" attr.type="string"/>
+<key id="d4" for="edge" attr.name="connection" attr.type="string"/>
+<key id="d3" for="edge" attr.name="study" attr.type="string"/>
+<key id="d2" for="node" attr.name="target" attr.type="string"/>
+<key id="d1" for="node" attr.name="panel" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="IL7R">
+  <data key="d0">gene</data>
+  <data key="d1">NEUROIMMUNE_SOCE_CORE</data>
+</node>
+<node id="ATP2A2">
+  <data key="d0">gene</data>
+  <data key="d1">NEUROIMMUNE_SOCE_CORE</data>
+</node>
+<node id="CD40">
+  <data key="d0">gene</data>
+  <data key="d1">NEUROIMMUNE_SOCE_CORE</data>
+</node>
+<node id="OAS1_sQTL">
+  <data key="d0">gene</data>
+  <data key="d1">BRIDGE001_SPLICING</data>
+</node>
+<node id="MAPT_sQTL">
+  <data key="d0">gene</data>
+  <data key="d1">BRIDGE001_SPLICING</data>
+</node>
+<node id="SRL_sQTL">
+  <data key="d0">gene</data>
+  <data key="d1">BRIDGE001_SPLICING</data>
+</node>
+<node id="OXPHOS_MITOCARTA3">
+  <data key="d0">module</data>
+  <data key="d1">OXPHOS</data>
+</node>
+<node id="MYELIN_ODC">
+  <data key="d0">module</data>
+  <data key="d1">MYELIN_OLIGO</data>
+</node>
+<node id="ISCALIMAB">
+  <data key="d0">drug</data>
+  <data key="d2">CD40</data>
+</node>
+<node id="OCRELIZUMAB">
+  <data key="d0">drug</data>
+  <data key="d2">MS4A1</data>
+</node>
+<node id="SIPONIMOD">
+  <data key="d0">drug</data>
+  <data key="d2">S1PR1/5</data>
+</node>
+<node id="LUSVERTIKIMAB">
+  <data key="d0">drug</data>
+  <data key="d2">IL7R</data>
+</node>
+<edge source="IL7R" target="ATP2A2">
+  <data key="d3">CONN02CvA</data>
+  <data key="d4">CONN-00292</data>
+  <data key="d5">MS_IMMUNE_+0.67_vs_ODC_-0.31</data>
+  <data key="d6">0.6702</data>
+  <data key="d7">OPPOSITE_SIGN_LINEAGE_SPLIT</data>
+</edge>
+<edge source="ATP2A2" target="MYELIN_ODC">
+  <data key="d3">CONN02CvB</data>
+  <data key="d4">HYP-EC-0023</data>
+  <data key="d5">GSE138614_CR2_-0.349</data>
+  <data key="d6">-0.349</data>
+  <data key="d7">CLOSED_ENTER_KIS_2.0</data>
+</edge>
+<edge source="CD40" target="OXPHOS_MITOCARTA3">
+  <data key="d3">CONN02CvC</data>
+  <data key="d4">CONN-00336</data>
+  <data key="d5">AD_MG_-0.28_PanNull</data>
+  <data key="d6">-0.2755</data>
+  <data key="d7">MG_MILD_PAN_CELLULAR_NULL</data>
+</edge>
+<edge source="OAS1_sQTL" target="CD40">
+  <data key="d3">CONN02CvD</data>
+  <data key="d4">BRIDGE-001</data>
+  <data key="d5">Blood_Brain_Heart_PP1.00</data>
+  <data key="d6">1.0</data>
+  <data key="d7">PASS_ROBUST_COLOC</data>
+</edge>
+<edge source="MAPT_sQTL" target="MYELIN_ODC">
+  <data key="d3">CONN02CvD</data>
+  <data key="d4">BRIDGE-001</data>
+  <data key="d5">Cortex_BA9_d0.482</data>
+  <data key="d6">0.912</data>
+  <data key="d7">DOWNGRADED_PRIOR_SENSITIVE</data>
+</edge>
+<edge source="SRL_sQTL" target="ATP2A2">
+  <data key="d3">CONN02CvD</data>
+  <data key="d4">BRIDGE-001</data>
+  <data key="d5">Heart_LV_Atrial_PP0.998</data>
+  <data key="d6">0.998</data>
+  <data key="d7">PASS_ROBUST_COLOC</data>
+</edge>
+<edge source="ISCALIMAB" target="CD40">
+  <data key="d3">CONN02CvG</data>
+  <data key="d4">FAERS_TruePS</data>
+  <data key="d5">0pct_Thrombo_22pct_Inf</data>
+  <data key="d6">0.0</data>
+  <data key="d7">FC_SILENCED_NO_THROMBO</data>
+</edge>
+<edge source="OCRELIZUMAB" target="MYELIN_ODC">
+  <data key="d3">CONN02CvG</data>
+  <data key="d4">FAERS_TruePS</data>
+  <data key="d5">38.2pct_Inf_PML</data>
+  <data key="d6">38.2</data>
+  <data key="d7">HIGH_INFECTION_PML</data>
+</edge>
+<edge source="SIPONIMOD" target="MYELIN_ODC">
+  <data key="d3">CONN02CvG</data>
+  <data key="d4">FAERS_TruePS</data>
+  <data key="d5">21.4pct_Inf_4.8pct_Thrombo</data>
+  <data key="d6">21.43</data>
+  <data key="d7">MODERATE_LIABILITY</data>
+</edge>
+<edge source="LUSVERTIKIMAB" target="IL7R">
+  <data key="d3">CONN02CvG</data>
+  <data key="d4">CTgov_FAERS</data>
+  <data key="d5">OSE127_2Trials_botMISS</data>
+  <data key="d6">2.0</data>
+  <data key="d7">PREMARKET_bot_MISS_FAERS</data>
+</edge>
+</graph></graphml>

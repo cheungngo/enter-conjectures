@@ -1,0 +1,131 @@
+{
+  "study_id": "CONN02CvA",
+  "title": "Testing CONN-00292 (ATP2A2 <-> IL7R) in Human MS White-Matter snRNA-seq (GSE118257, 17,799 Nuclei)",
+  "connection_id": "CONN-00292",
+  "n_nuclei": 17799,
+  "n_pseudobulk_groups": 89,
+  "n_donors": 9,
+  "lineage_expression_compartment": [
+    {
+      "lineage": "ASC",
+      "n_nuclei": 1242,
+      "pct_il7r_pos": 0.081,
+      "pct_atp2a2_pos": 11.836,
+      "pct_cd40_pos": 0.242,
+      "mean_il7r_umi": 0.00242,
+      "mean_atp2a2_umi": 0.13929
+    },
+    {
+      "lineage": "IMMUNE_MG",
+      "n_nuclei": 1219,
+      "pct_il7r_pos": 2.789,
+      "pct_atp2a2_pos": 5.086,
+      "pct_cd40_pos": 0.574,
+      "mean_il7r_umi": 0.04102,
+      "mean_atp2a2_umi": 0.06153
+    },
+    {
+      "lineage": "NEURON",
+      "n_nuclei": 5031,
+      "pct_il7r_pos": 0.139,
+      "pct_atp2a2_pos": 44.564,
+      "pct_cd40_pos": 0.02,
+      "mean_il7r_umi": 0.00139,
+      "mean_atp2a2_umi": 0.75889
+    },
+    {
+      "lineage": "ODC",
+      "n_nuclei": 7973,
+      "pct_il7r_pos": 0.025,
+      "pct_atp2a2_pos": 8.729,
+      "pct_cd40_pos": 0.013,
+      "mean_il7r_umi": 0.00025,
+      "mean_atp2a2_umi": 0.09745
+    },
+    {
+      "lineage": "OPC_COP",
+      "n_nuclei": 594,
+      "pct_il7r_pos": 0.168,
+      "pct_atp2a2_pos": 21.212,
+      "pct_cd40_pos": 0.168,
+      "mean_il7r_umi": 0.00168,
+      "mean_atp2a2_umi": 0.27104
+    },
+    {
+      "lineage": "OTHER",
+      "n_nuclei": 207,
+      "pct_il7r_pos": 0.0,
+      "pct_atp2a2_pos": 17.874,
+      "pct_cd40_pos": 0.483,
+      "mean_il7r_umi": 0.0,
+      "mean_atp2a2_umi": 0.23671
+    },
+    {
+      "lineage": "VASC_NVU",
+      "n_nuclei": 1533,
+      "pct_il7r_pos": 0.261,
+      "pct_atp2a2_pos": 11.742,
+      "pct_cd40_pos": 2.087,
+      "mean_il7r_umi": 0.00326,
+      "mean_atp2a2_umi": 0.13829
+    }
+  ],
+  "pseudobulk_all_il7r_vs_atp2a2": {
+    "rho": 0.0463,
+    "p": 0.6667,
+    "n": 89,
+    "status": "OK"
+  },
+  "pseudobulk_by_lineage_il7r_vs_atp2a2": {
+    "ODC": {
+      "rho": -0.3063,
+      "p": 0.2318,
+      "n": 17,
+      "status": "OK"
+    },
+    "IMMUNE_MG": {
+      "rho": 0.6702,
+      "p": 0.04823,
+      "n": 9,
+      "status": "OK"
+    },
+    "ASC": {
+      "rho": -0.1531,
+      "p": 0.5575,
+      "n": 17,
+      "status": "OK"
+    },
+    "NEURON": {
+      "rho": 0.1916,
+      "p": 0.4613,
+      "n": 17,
+      "status": "OK"
+    },
+    "OPC_COP": {
+      "rho": 0.0,
+      "p": 1.0,
+      "n": 7,
+      "status": "OK"
+    },
+    "VASC_NVU": {
+      "rho": 0.0906,
+      "p": 0.7386,
+      "n": 16,
+      "status": "OK"
+    }
+  },
+  "cr2_ols_atp2a2_on_il7r_plus_lineage_ms": {
+    "beta_il7r": 0.3024,
+    "p_il7r": 0.1791,
+    "beta_ms": -0.2839,
+    "p_ms": 0.1048,
+    "n_donors": 9
+  },
+  "odc_ms_vs_ctrl": {
+    "delta_atp2a2": -0.6588,
+    "p_atp2a2": 0.243,
+    "delta_myelin": 0.4969,
+    "p_myelin": 0.006333
+  },
+  "verdict": "SUPPORTED"
+}

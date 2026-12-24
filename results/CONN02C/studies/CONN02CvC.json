@@ -1,0 +1,124 @@
+{
+  "study_id": "CONN02CvC",
+  "title": "Testing CONN-00336 (CD40 <-> OXPHOS, HYP-EC-0049) in Human AD PFC snRNA-seq (GSE174367, 61,472 Nuclei)",
+  "connection_id": "CONN-00336",
+  "hypothesis_id": "HYP-EC-0049",
+  "n_nuclei": 61472,
+  "n_oxphos_genes_matched": 166,
+  "pseudobulk_by_celltype": [
+    {
+      "cell_type": "PER.END",
+      "n_donors": 16,
+      "mean_cd40_ad": 4.356,
+      "mean_cd40_ctrl": 4.005,
+      "delta_cd40_ad_vs_ctrl": 0.351,
+      "p_cd40_ad": 0.6341,
+      "delta_oxphos_ad_vs_ctrl": -0.206,
+      "p_oxphos_ad": 0.3502,
+      "cd40_vs_oxphos_rho": 0.1912,
+      "cd40_vs_oxphos_p": 0.4782
+    },
+    {
+      "cell_type": "MG",
+      "n_donors": 18,
+      "mean_cd40_ad": 4.541,
+      "mean_cd40_ctrl": 4.494,
+      "delta_cd40_ad_vs_ctrl": 0.048,
+      "p_cd40_ad": 0.8517,
+      "delta_oxphos_ad_vs_ctrl": -0.012,
+      "p_oxphos_ad": 0.9182,
+      "cd40_vs_oxphos_rho": -0.2755,
+      "cd40_vs_oxphos_p": 0.2684
+    },
+    {
+      "cell_type": "ASC",
+      "n_donors": 18,
+      "mean_cd40_ad": 2.75,
+      "mean_cd40_ctrl": 2.899,
+      "delta_cd40_ad_vs_ctrl": -0.149,
+      "p_cd40_ad": 0.6727,
+      "delta_oxphos_ad_vs_ctrl": 0.028,
+      "p_oxphos_ad": 0.8352,
+      "cd40_vs_oxphos_rho": -0.0114,
+      "cd40_vs_oxphos_p": 0.9643
+    },
+    {
+      "cell_type": "ODC",
+      "n_donors": 18,
+      "mean_cd40_ad": 0.544,
+      "mean_cd40_ctrl": 0.27,
+      "delta_cd40_ad_vs_ctrl": 0.274,
+      "p_cd40_ad": 0.01867,
+      "delta_oxphos_ad_vs_ctrl": 0.049,
+      "p_oxphos_ad": 0.7553,
+      "cd40_vs_oxphos_rho": -0.0258,
+      "cd40_vs_oxphos_p": 0.9191
+    },
+    {
+      "cell_type": "OPC",
+      "n_donors": 18,
+      "mean_cd40_ad": 0.814,
+      "mean_cd40_ctrl": 0.119,
+      "delta_cd40_ad_vs_ctrl": 0.695,
+      "p_cd40_ad": 0.0138,
+      "delta_oxphos_ad_vs_ctrl": -0.062,
+      "p_oxphos_ad": 0.5414,
+      "cd40_vs_oxphos_rho": 0.3804,
+      "cd40_vs_oxphos_p": 0.1194
+    },
+    {
+      "cell_type": "EX",
+      "n_donors": 18,
+      "mean_cd40_ad": 0.935,
+      "mean_cd40_ctrl": 0.219,
+      "delta_cd40_ad_vs_ctrl": 0.715,
+      "p_cd40_ad": 0.004308,
+      "delta_oxphos_ad_vs_ctrl": -0.148,
+      "p_oxphos_ad": 0.5463,
+      "cd40_vs_oxphos_rho": -0.1452,
+      "cd40_vs_oxphos_p": 0.5653
+    },
+    {
+      "cell_type": "INH",
+      "n_donors": 17,
+      "mean_cd40_ad": 0.977,
+      "mean_cd40_ctrl": 0.641,
+      "delta_cd40_ad_vs_ctrl": 0.336,
+      "p_cd40_ad": 0.2636,
+      "delta_oxphos_ad_vs_ctrl": -0.082,
+      "p_oxphos_ad": 0.798,
+      "cd40_vs_oxphos_rho": -0.1214,
+      "cd40_vs_oxphos_p": 0.6426
+    }
+  ],
+  "single_cell_cd40pos_vs_neg_oxphos": {
+    "PER.END": {
+      "n_cd40_pos": 40,
+      "n_cd40_neg": 427,
+      "pct_cd40_pos": 8.57,
+      "mean_oxphos_pct_cd40_pos": 0.6098,
+      "mean_oxphos_pct_cd40_neg": 0.6075,
+      "delta_oxphos_pct": 0.0024,
+      "mw_p": 0.3297
+    },
+    "MG": {
+      "n_cd40_pos": 332,
+      "n_cd40_neg": 3794,
+      "pct_cd40_pos": 8.05,
+      "mean_oxphos_pct_cd40_pos": 0.3783,
+      "mean_oxphos_pct_cd40_neg": 0.4279,
+      "delta_oxphos_pct": -0.0496,
+      "mw_p": 0.2959
+    },
+    "ASC": {
+      "n_cd40_pos": 255,
+      "n_cd40_neg": 4501,
+      "pct_cd40_pos": 5.36,
+      "mean_oxphos_pct_cd40_pos": 0.4056,
+      "mean_oxphos_pct_cd40_neg": 0.4253,
+      "delta_oxphos_pct": -0.0197,
+      "mw_p": 0.8456
+    }
+  },
+  "verdict": "SUPPORTED"
+}

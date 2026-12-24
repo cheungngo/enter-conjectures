@@ -1,0 +1,88 @@
+{
+  "study_id": "CONN02CvB",
+  "title": "IL7R & ATP2A2 ER Ca2+ Remodeling Across Human MS Lesion Stages (GSE138614, N=98)",
+  "n_samples": 98,
+  "n_donors": 15,
+  "il7r_vs_atp2a2_raw": {
+    "rho": 0.0267,
+    "p": 0.7943
+  },
+  "il7r_vs_atp2a2_tcell_myelin_adj": {
+    "rho": 0.1192,
+    "p": 0.2423
+  },
+  "tost_null_bound_020": {
+    "p_tost": 0.20943,
+    "bound": 0.2,
+    "is_tost_null": 0
+  },
+  "cr2_ols_atp2a2_model": {
+    "beta_il7r": 0.0646,
+    "p_il7r": 0.8375,
+    "beta_tcell": -0.2932,
+    "p_tcell": 0.3053,
+    "beta_myelin": -0.349,
+    "p_myelin": 0.001585
+  },
+  "cd40_vs_oxphos_raw": {
+    "rho": -0.1865,
+    "p": 0.06588
+  },
+  "lesion_stages": [
+    {
+      "lesion_type": "Active (AL)",
+      "n_samples": 16,
+      "mean_IL7R": 3.353,
+      "mean_ATP2A2": 8.323,
+      "mean_CD40": 2.874,
+      "mean_MYELIN_z": -0.531,
+      "mean_TCELL_z": 0.811
+    },
+    {
+      "lesion_type": "Chronic active (CA)",
+      "n_samples": 17,
+      "mean_IL7R": 2.428,
+      "mean_ATP2A2": 8.527,
+      "mean_CD40": 2.446,
+      "mean_MYELIN_z": -0.514,
+      "mean_TCELL_z": 0.079
+    },
+    {
+      "lesion_type": "Inactive (IL)",
+      "n_samples": 14,
+      "mean_IL7R": 3.2,
+      "mean_ATP2A2": 8.418,
+      "mean_CD40": 2.796,
+      "mean_MYELIN_z": -0.482,
+      "mean_TCELL_z": 0.23
+    },
+    {
+      "lesion_type": "Normal appearing white matter (NAWM)",
+      "n_samples": 21,
+      "mean_IL7R": 1.522,
+      "mean_ATP2A2": 8.319,
+      "mean_CD40": 2.183,
+      "mean_MYELIN_z": 0.493,
+      "mean_TCELL_z": -0.115
+    },
+    {
+      "lesion_type": "Remyelinating (RL)",
+      "n_samples": 5,
+      "mean_IL7R": 3.35,
+      "mean_ATP2A2": 8.279,
+      "mean_CD40": 2.626,
+      "mean_MYELIN_z": -0.648,
+      "mean_TCELL_z": 0.532
+    },
+    {
+      "lesion_type": "White matter (WM)",
+      "n_samples": 25,
+      "mean_IL7R": 1.017,
+      "mean_ATP2A2": 8.237,
+      "mean_CD40": 1.839,
+      "mean_MYELIN_z": 0.674,
+      "mean_TCELL_z": -0.711
+    }
+  ],
+  "verdict": "SUPPORTED"
+}

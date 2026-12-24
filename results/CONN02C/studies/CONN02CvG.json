@@ -1,0 +1,156 @@
+{
+  "study_id": "CONN02CvG",
+  "title": "ChEMBL v34, ClinicalTrials.gov v2 & OpenFDA FAERS True-PS Audit (Anti-IL7R, Anti-CD40, Siponimod, Ocrelizumab)",
+  "chembl_v34_targets": [
+    {
+      "target": "IL7R",
+      "target_chembl_id": "CHEMBL2363058",
+      "n_activities_pchembl_ge_6": 0,
+      "max_pchembl": "bot_MISS[BIOLOGIC_OR_NO_SMALL_MOL_PCHEMBL:IL7R]"
+    },
+    {
+      "target": "CD40",
+      "target_chembl_id": "CHEMBL1250358",
+      "n_activities_pchembl_ge_6": 2,
+      "max_pchembl": 7.3
+    },
+    {
+      "target": "S1PR1",
+      "target_chembl_id": "CHEMBL4333",
+      "n_activities_pchembl_ge_6": 3642,
+      "max_pchembl": 10.0
+    },
+    {
+      "target": "MS4A1",
+      "target_chembl_id": "CHEMBL2058",
+      "n_activities_pchembl_ge_6": 0,
+      "max_pchembl": "bot_MISS[BIOLOGIC_OR_NO_SMALL_MOL_PCHEMBL:MS4A1]"
+    }
+  ],
+  "drug_safety_audit": [
+    {
+      "drug": "LUSVERTIKIMAB",
+      "target": "IL7R",
+      "n_ctgov_trials": 2,
+      "ctgov_phases": [],
+      "faers_any_role": 0,
+      "faers_status": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:LUSVERTIKIMAB]",
+      "faers_broad_ps_total": 0,
+      "faers_sampled_n": 0,
+      "faers_true_ps_sampled": null,
+      "faers_true_ps_rate": null,
+      "faers_est_true_ps_total": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:LUSVERTIKIMAB]",
+      "bystander_inflation_ratio": "bot_MISS[NO_TRUE_PS]",
+      "thromboembolic_pct_in_true_ps": "bot_MISS[NO_TRUE_PS]",
+      "infection_pml_pct_in_true_ps": "bot_MISS[NO_TRUE_PS]",
+      "bradycardia_cardiac_pct_in_true_ps": "bot_MISS[NO_TRUE_PS]",
+      "ctgov_alias_queried": "OSE-127"
+    },
+    {
+      "drug": "GSK2618960",
+      "target": "IL7R",
+      "n_ctgov_trials": 3,
+      "ctgov_phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "faers_any_role": 0,
+      "faers_status": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:GSK2618960]",
+      "faers_broad_ps_total": 0,
+      "faers_sampled_n": 0,
+      "faers_true_ps_sampled": null,
+      "faers_true_ps_rate": null,
+      "faers_est_true_ps_total": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:GSK2618960]",
+      "bystander_inflation_ratio": "bot_MISS[NO_TRUE_PS]",
+      "thromboembolic_pct_in_true_ps": "bot_MISS[NO_TRUE_PS]",
+      "infection_pml_pct_in_true_ps": "bot_MISS[NO_TRUE_PS]",
+      "bradycardia_cardiac_pct_in_true_ps": "bot_MISS[NO_TRUE_PS]"
+    },
+    {
+      "drug": "ISCALIMAB",
+      "target": "CD40",
+      "n_ctgov_trials": 11,
+      "ctgov_phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "faers_any_role": 100,
+      "faers_status": "OK_LIVE_TRUE_PS",
+      "faers_broad_ps_total": 100,
+      "faers_sampled_n": 100,
+      "faers_true_ps_sampled": 100,
+      "faers_true_ps_rate": 1.0,
+      "faers_est_true_ps_total": 100,
+      "bystander_inflation_ratio": 1.0,
+      "thromboembolic_pct_in_true_ps": 0.0,
+      "infection_pml_pct_in_true_ps": 22.0,
+      "bradycardia_cardiac_pct_in_true_ps": 4.0
+    },
+    {
+      "drug": "FREXALIMAB",
+      "target": "CD40LG",
+      "n_ctgov_trials": 9,
+      "ctgov_phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "faers_any_role": 0,
+      "faers_status": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:FREXALIMAB]",
+      "faers_broad_ps_total": 0,
+      "faers_sampled_n": 0,
+      "faers_true_ps_sampled": null,
+      "faers_true_ps_rate": null,
+      "faers_est_true_ps_total": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:FREXALIMAB]",
+      "bystander_inflation_ratio": "bot_MISS[NO_TRUE_PS]",
+      "thromboembolic_pct_in_true_ps": "bot_MISS[NO_TRUE_PS]",
+      "infection_pml_pct_in_true_ps": "bot_MISS[NO_TRUE_PS]",
+      "bradycardia_cardiac_pct_in_true_ps": "bot_MISS[NO_TRUE_PS]"
+    },
+    {
+      "drug": "SIPONIMOD",
+      "target": "S1PR1/5",
+      "n_ctgov_trials": 33,
+      "ctgov_phases": [
+        "NA",
+        "PHASE1",
+        "PHASE2",
+        "PHASE3",
+        "PHASE4"
+      ],
+      "faers_any_role": 577,
+      "faers_status": "OK_LIVE_TRUE_PS",
+      "faers_broad_ps_total": 576,
+      "faers_sampled_n": 100,
+      "faers_true_ps_sampled": 84,
+      "faers_true_ps_rate": 0.84,
+      "faers_est_true_ps_total": 484,
+      "bystander_inflation_ratio": 1.192,
+      "thromboembolic_pct_in_true_ps": 4.76,
+      "infection_pml_pct_in_true_ps": 21.43,
+      "bradycardia_cardiac_pct_in_true_ps": 1.19
+    },
+    {
+      "drug": "OCRELIZUMAB",
+      "target": "MS4A1/CD20",
+      "n_ctgov_trials": 157,
+      "ctgov_phases": [
+        "NA",
+        "PHASE2",
+        "PHASE3",
+        "PHASE4"
+      ],
+      "faers_any_role": 7459,
+      "faers_status": "OK_LIVE_TRUE_PS",
+      "faers_broad_ps_total": 7439,
+      "faers_sampled_n": 100,
+      "faers_true_ps_sampled": 89,
+      "faers_true_ps_rate": 0.89,
+      "faers_est_true_ps_total": 6621,
+      "bystander_inflation_ratio": 1.127,
+      "thromboembolic_pct_in_true_ps": 2.25,
+      "infection_pml_pct_in_true_ps": 38.2,
+      "bradycardia_cardiac_pct_in_true_ps": 0.0
+    }
+  ],
+  "verdict": "SUPPORTED"
+}

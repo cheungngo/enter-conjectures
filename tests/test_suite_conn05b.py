@@ -71,12 +71,12 @@ def test_conn05b_04_figures_tables_claims_kg() -> None:
 def test_conn05b_05_notebook_docs_and_grader_integration() -> None:
     import enter_conjectures as ec
     import enter_conjectures_grader as ecg
-    _check(ec.__version__ == "101.0.0", f"Expected v98.0.0, got {ec.__version__}")
-    _check(ecg.__version__ == "2.85.0", f"Expected grader v2.82.0, got {ecg.__version__}")
+    _check(ec.__version__ == "102.0.0", f"Expected v98.0.0, got {ec.__version__}")
+    _check(ecg.__version__ == "2.86.0", f"Expected grader v2.82.0, got {ecg.__version__}")
     nb_txt = (REPO / "notebooks" / "Programme_CONN05B_9Studies.ipynb").read_text(encoding="utf-8")
     _check("/tmp/conn05b" not in nb_txt, "Hardcoded /tmp/conn05b in notebook")
     _check((REPO / "docs" / "Suite_CONN05B_Master_Summary.md").is_file(), "Missing master summary doc")
     _check((REPO / "docs" / "AUDIT_CONN05B_v98.md").is_file(), "Missing audit doc")
-    sg = json.loads((REPO / "results" / "grader" / "study_grades_1915.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO / "results" / "grader" / "study_grades_1924.json").read_text(encoding="utf-8"))
     c5b = [s for s in sg["studies"] if s["suite"] == "CONN05B"]
     _check(len(c5b) == 9, f"Expected 9 graded CONN05B studies, got {len(c5b)}")

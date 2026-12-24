@@ -105,8 +105,8 @@ def test_rev001d_07_25_bridges_and_notebook_and_docs() -> None:
 def test_rev001d_08_grader_and_release_integration() -> None:
     import enter_conjectures as ec
     import enter_conjectures_grader as ecg
-    _check(ec.__version__ == "101.0.0", f"Expected v97.0.0, got {ec.__version__}")
-    _check(ecg.__version__ == "2.85.0", f"Expected grader v2.81.0, got {ecg.__version__}")
-    sg = json.loads((REPO / "results" / "grader" / "study_grades_1915.json").read_text(encoding="utf-8"))
+    _check(ec.__version__ == "102.0.0", f"Expected v97.0.0, got {ec.__version__}")
+    _check(ecg.__version__ == "2.86.0", f"Expected grader v2.81.0, got {ecg.__version__}")
+    sg = json.loads((REPO / "results" / "grader" / "study_grades_1924.json").read_text(encoding="utf-8"))
     rev_studies = [s for s in sg["studies"] if s["suite"] == "REV001D"]
     _check(len(rev_studies) == 79, f"Expected 79 graded REV001D studies, got {len(rev_studies)}")
