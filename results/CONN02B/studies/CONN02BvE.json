@@ -1,0 +1,91 @@
+{
+  "study_id": "CONN02BvE",
+  "title": "54-Tissue GTEx v8 OXPHOS & Proliferation Dual-Firewall + Gavish-Donoho Rank on ATP2A2 Super-Cluster",
+  "status": "SUPPORTED",
+  "gavish_donoho_effective_rank": 2,
+  "matrix_shape": [
+    54,
+    8
+  ],
+  "n_edges_surviving_dual_firewall": 4,
+  "dual_firewall_edges": [
+    {
+      "edge": "ATP2A2<->LMNA",
+      "n_tissues": 34,
+      "rho_raw": 0.3137,
+      "p_raw": 0.020907652530888367,
+      "rho_oxphos_adj": 0.4189,
+      "rho_prolif_adj": 0.2649,
+      "rho_dual_adj": 0.4907,
+      "p_dual_adj": 0.0032112186779757962,
+      "firewall_flag": "SURVIVES_DUAL_FIREWALL"
+    },
+    {
+      "edge": "ATP2A2<->LMNB1",
+      "n_tissues": 34,
+      "rho_raw": 0.0337,
+      "p_raw": 0.8090815850961435,
+      "rho_oxphos_adj": 0.1116,
+      "rho_prolif_adj": -0.0656,
+      "rho_dual_adj": 0.1078,
+      "p_dual_adj": 0.5438527961074446,
+      "firewall_flag": "OXPHOS_OR_PROLIF_CONFOUNDED"
+    },
+    {
+      "edge": "ATP2A2<->NAMPT",
+      "n_tissues": 34,
+      "rho_raw": 0.1413,
+      "p_raw": 0.3081241957595774,
+      "rho_oxphos_adj": 0.3858,
+      "rho_prolif_adj": 0.2879,
+      "rho_dual_adj": 0.4589,
+      "p_dual_adj": 0.0063325767215764986,
+      "firewall_flag": "SURVIVES_DUAL_FIREWALL"
+    },
+    {
+      "edge": "ATP2A2<->NDUFS1",
+      "n_tissues": 34,
+      "rho_raw": 0.6461,
+      "p_raw": 1.315687887381506e-07,
+      "rho_oxphos_adj": 0.3083,
+      "rho_prolif_adj": 0.6719,
+      "rho_dual_adj": 0.3103,
+      "p_dual_adj": 0.07405629664021945,
+      "firewall_flag": "OXPHOS_OR_PROLIF_CONFOUNDED"
+    },
+    {
+      "edge": "ATP2A2<->NFKB1",
+      "n_tissues": 34,
+      "rho_raw": 0.232,
+      "p_raw": 0.09137120940004291,
+      "rho_oxphos_adj": 0.2748,
+      "rho_prolif_adj": 0.2768,
+      "rho_dual_adj": 0.35,
+      "p_dual_adj": 0.042449833967769274,
+      "firewall_flag": "SURVIVES_DUAL_FIREWALL"
+    },
+    {
+      "edge": "ATP2A2<->NUP153",
+      "n_tissues": 34,
+      "rho_raw": 0.3754,
+      "p_raw": 0.005153431973590244,
+      "rho_oxphos_adj": 0.2879,
+      "rho_prolif_adj": 0.4412,
+      "rho_dual_adj": 0.4284,
+      "p_dual_adj": 0.011473845949306635,
+      "firewall_flag": "SURVIVES_DUAL_FIREWALL"
+    },
+    {
+      "edge": "ATP2A2<->NUP93",
+      "n_tissues": 34,
+      "rho_raw": 0.3099,
+      "p_raw": 0.022601590886486927,
+      "rho_oxphos_adj": 0.2517,
+      "rho_prolif_adj": 0.2146,
+      "rho_dual_adj": 0.3113,
+      "p_dual_adj": 0.07307853680076615,
+      "firewall_flag": "OXPHOS_OR_PROLIF_CONFOUNDED"
+    }
+  ],
+  "bot_MISS_count": 0
+}

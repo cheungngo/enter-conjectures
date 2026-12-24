@@ -1,0 +1,49 @@
+# Programme EC-2026 — Suite CONN02B Master Summary (Revision CONN02B-R1)
+
+**Suite Focus:** The `ATP2A2`–Nuclear Lamina–Nuclear Pore Super-Cluster (`LMNA`, `LMNB1`, `NAMPT`, `NDUFS1`, `NFKB1`, `NUP153`, `NUP93`), Striated-Muscle Splicing Dominance (`SRL`, `ATP2A2`, `LMNA`), Resolution of `TENS-0013` (`GLP1R`) & `TENS-0030` (`NUCLEAR_LAMINA`), Post-Mitotic Brain vs. Heart Cross-Organ Check, and `ChEMBL v34` / `ClinicalTrials.gov v2` / OpenFDA FAERS True-PS Audit  
+**Governance:** `ENTER-SIS 4.4` + `ENTER-KIS 1.1` | `PUBLIC_DATA_ONLY = True` | `MISSING_AS_ZERO = False` | `BAR_INCREMENT = 0`  
+**Algorithms:** `cheungngo/enter-genomics` (`enter_core 2.1.0`, `enter_coloc 3.1.0`, `enter_cell 0.1.0`)  
+**Verification:** 9/9 Studies `SUPPORTED` | 12 Dual-Format 300-DPI Figures (PNG + SVG) | 47 Files Cryptographically Hashed (`ENTER-SHA256-MANIFEST/2.0`) | 6/6 Dual-Mode `pytest` PASS (`python3 -m pytest` & `python3 -O -m pytest`)
+
+## Executive Summary
+
+Suite `CONN02B` systematically dissects the 7-edge `ATP2A2` super-cluster (`LINK-19`) and closes both `TENS-0013` (`GLP1R` `DIRECT_CONTRADICTION`) and `TENS-0030` (`NUCLEAR_LAMINA`) across 100% live public cohorts (`GSE120836`, `GSE113957`, `GSE57338`, `GSE116250`, `GSE135055`, `GSE164416`, `GSE68719`, GTEx Portal v2/v8, Ensembl GRCh38, ChEMBL v34, ClinicalTrials.gov v2, and OpenFDA FAERS).
+
+Five headline findings establish a crisp mechanistic separation between cardiac-intrinsic bioenergetics, CNS post-mitotic ER–nuclear-pore coupling, and chronic pancreatic-islet incretin biology:
+
+1. **In Failing Human Myocardium ($N = 407$ LVs), ONLY `ATP2A2 <-> NAMPT` Survives Composition Control (`CONN02BvB`):** Across three independent human heart failure LV cohorts (`GSE57338` $N=313$, `GSE116250` $N=64$, `GSE135055` $N=30$), controlling for myocardial fibroblast (`COL1A1`/`POSTN`/`DCN`) and T-cell (`CD3D`/`CD3E`/`PTPRC`) infiltration eliminates 6 of the 7 `ATP2A2` super-cluster edges (`LMNA`, `LMNB1`, `NDUFS1`, `NFKB1`, `NUP153`, `NUP93`: all RE $p \ge 0.165$). Only **`ATP2A2 <-> NAMPT`** survives robustly (DerSimonian–Laird RE $\rho_{\text{raw}} = +0.367 \to \rho_{\text{comp-adj}} = +0.305$, $p = 3.50 \times 10^{-3}$), reinforced by significant co-downregulation of `ZMPSTE24` ($\text{logFC} = -1.328$, $\text{FDR} = 6.65 \times 10^{-4}$), `NAMPT` ($\text{logFC} = -1.296$, $\text{FDR} = 0.0110$), and `ATP2A2` ($\text{logFC} = -0.792$, $\text{FDR} = 0.00468$) in human DCM (`GSE120836`, `CONN02BvA`).
+2. **A Clean 6-vs-1 Orthogonal Split Between Post-Mitotic Brain and Failing Heart (`CONN02BvF`):** Comparing failing human LV ($N = 407$) against post-mitotic human prefrontal cortex (`GSE68719` PD BA9, $N = 73$, proliferation-adjusted) reveals an exact orthogonal bifurcation: **`ATP2A2 <-> NAMPT`** is strictly **`CARDIAC_MYOCARDIAL_SPECIFIC`** (Heart RE $\rho = +0.305, p = 3.50 \times 10^{-3}$ vs Brain $\rho = +0.014, p = 0.905$), whereas all **6 remaining edges** are dramatically **`CNS_POST_MITOTIC_SPECIFIC`** (`NDUFS1` $\rho = +0.865, p = 5.53 \times 10^{-23}$; `LMNA` $\rho = -0.746, p = 3.53 \times 10^{-14}$; `NFKB1` $\rho = -0.665, p = 1.41 \times 10^{-10}$; `NUP93` $\rho = +0.632, p = 2.00 \times 10^{-9}$; `NUP153` $\rho = +0.430, p = 1.45 \times 10^{-4}$; `LMNB1` $\rho = -0.271, p = 0.0202$).
+3. **Striated-Muscle Splicing Dominance (`CONN02BvC`):** Exact cancellation-free Wakefield ABF colocalization (`enter_coloc`) across GTEx v8 confirms overwhelming cis-sQTL dominance over cis-eQTLs for **`SRL`** (`Heart_Left_Ventricle`: 72 sQTLs vs 27 eQTLs; `Muscle_Skeletal`: 105 sQTLs vs 1 eQTL; cross-tissue sQTL $\text{PP.H4} = 0.9983$–$0.9994$) and **`LMNA`** (`Heart_Left_Ventricle`: 22 sQTLs vs 0 eQTLs; `Heart_Atrial_Appendage`: 31 sQTLs vs 0 eQTLs; LV–AA sQTL $\text{PP.H4} = 1.0000$), while `ATP2A2` itself carries 0 sQTLs and 0–1 eQTLs across striated muscle.
+4. **Resolution of `TENS-0013` (`GLP1R` `DIRECT_CONTRADICTION`, `CONN02BvD`):** In chronic human pancreatic islets (`GSE164416`, $N = 133$ donors), `GLP1R` is severely downregulated in T2D vs. non-diabetic donors (CR2 $\beta = -0.969\text{ SD}$, $p = 6.73 \times 10^{-5}$) alongside `PDX1` ($\beta = -0.703, p = 6.25 \times 10^{-3}$) and `INS` ($\beta = -0.476, p = 0.0433$), and couples strongly to `PDX1` ($\rho = +0.726, p = 5.13 \times 10^{-23}$), `INS` ($\rho = +0.541, p = 1.82 \times 10^{-11}$), and `ATP2A2` ($\rho = +0.375, p = 8.48 \times 10^{-6}$). In GTEx v8, `GLP1R` is expressed at `4.68 TPM` in `Pancreas` vs. `0.59 TPM` in `Heart_Left_Ventricle` and `0.00 TPM` in `Artery_Aorta`, closing `TENS-0013` via `ENTER-KIS 1.1` predicate separation (chronic islet biology vs. acute low-`GLP1R` peripheral organ-chip exposure).
+5. **Pharmacovigilance & Translational Ranking (`CONN02BvG`):** Element-wise `patient.drug[]` OpenFDA FAERS True-PS auditing across `328,887` primary-suspect GLP-1RA reports confirms ultra-low cardiac event shares (`Tirzepatide`: `101 / 177,843 = 0.057%`, `57` pancreatitis; `Semaglutide`: `296 / 96,654 = 0.306%`, `411` pancreatitis; `Liraglutide`: `272 / 54,390 = 0.500%`, `2,632` pancreatitis). Premarket/investigational `ATP2A2` (`Istaroxime`, Phase 3, 9 trials) and `NAMPT` (`Daporinad`, Phase 2; `P7C3`, preclinical) agents are preserved cleanly as `bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:...]`.
+
+## Complete 9-Study Scorecard (`CONN02Bv0`–`CONN02BvH`)
+
+| Study ID | Title & Scope | Primary Live Datasets | Headline Quantitative Result | Verdict |
+| :--- | :--- | :--- | :--- | :--- |
+| `CONN02Bv0` | Frozen `ATP2A2` Super-Cluster Registry (`CONN02B-LAM32`) | Ensembl GRCh38, GTEx v8 (54 tissues) | 51/51 Ensembl, 51/51 GTEx mapped (54 tissues), 0% core proliferation overlap (`bot_MISS = 0`) | `SUPPORTED` |
+| `CONN02BvA` | 7-Edge `ATP2A2` Super-Cluster in `LMNA`/DCM & Progeria (`TENS-0030`) | `GSE120836` (DCM), `GSE113957` (HGPS/Aging) | `ZMPSTE24` (-1.328), `NAMPT` (-1.296), `ATP2A2` (-0.792) co-collapse (FDR < 0.011); 4/7 fibroblast edges survive prolif control | `SUPPORTED` |
+| `CONN02BvB` | 3-Cohort Human Heart Failure LV Meta-Audit ($N = 407$) | `GSE57338` ($N=313$), `GSE116250` ($N=64$), `GSE135055` ($N=30$) | Only 1/7 (`ATP2A2 <-> NAMPT`, RE $\rho = +0.305, p = 3.50 \times 10^{-3}$) survives fibroblast+T-cell control | `SUPPORTED` |
+| `CONN02BvC` | Striated-Muscle Splicing Dominance (`SRL`, `ATP2A2`, `LMNA`) | GTEx Portal v2 (`LV`, `AA`, `SkM` sQTL vs eQTL) | `SRL` sQTL $\text{PP.H4}=0.9983$–$0.9994$; `LMNA` pure cardiac sQTL $\text{PP.H4}=1.0000$ (22/31 sQTLs vs 0 eQTLs) | `SUPPORTED` |
+| `CONN02BvD` | Adjudicating `TENS-0013` (`GLP1R` Chronic Islets vs Acute MPS) | `GSE164416` ($N=133$ islets), GTEx v8 | T2D islet `GLP1R` $\beta = -0.969$ ($p = 6.73 \times 10^{-5}$), `GLP1R-ATP2A2` $\rho = +0.375$; Aorta `0.00 TPM` | `SUPPORTED` |
+| `CONN02BvE` | 54-Tissue GTEx v8 OXPHOS & Proliferation Dual-Firewall | GTEx v8 (54 tissues), MitoCarta 3.0 | Gavish–Donoho effective rank = `2`; 4/7 survive dual firewall (`LMNA`, `NAMPT`, `NUP153`, `NFKB1`) | `SUPPORTED` |
+| `CONN02BvF` | Post-Mitotic Brain (`GSE68719`) vs Heart LV ($N = 407$) Check | `GSE68719` ($N=73$), `CONN02BvB` ($N=407$) | Exact 6-vs-1 split: `NAMPT` cardiac-specific; `NDUFS1`/`LMNA`/`NFKB1`/`NUP93`/`NUP153`/`LMNB1` CNS-specific | `SUPPORTED` |
+| `CONN02BvG` | `ChEMBL v34`, `ClinicalTrials.gov v2` & FAERS True-PS Audit | ChEMBL v34, CT.gov v2, OpenFDA FAERS | `Tirzepatide` lowest cardiac True-PS (`0.057%`), `Semaglutide` (`0.306%`), `Liraglutide` (`0.500%`); premarket `bot_MISS` | `SUPPORTED` |
+| `CONN02BvH` | Super-Cluster Ledger, `TENS-0013`/`0030` Closure, KG & Manifest | Upstream `CONN02Bv0`–`vG` | 19-node/12-edge GraphML KG, 8 KIS-1.1 claims, 12 dual-format figs, 47-file SHA256 manifest, 6/6 dual `pytest` | `SUPPORTED` |
+
+## Cross-Organ & Dual-Firewall Comparison Table (`CONN02BvB`, `vE`, `vF`)
+
+| Super-Cluster Edge | Heart LV Comp-Adj RE $\rho$ ($N=407$) | Heart LV $p$ | Post-Mitotic Brain BA9 $\rho$ ($N=73$) | Brain BA9 $p$ | GTEx 54-Tissue Dual-Adj $\rho$ | Organ Architecture Class |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| `ATP2A2 <-> NAMPT` | +0.305 | 3.50e-03 | +0.014 | 9.05e-01 | +0.459 (`PASS`) | **`CARDIAC_MYOCARDIAL_SPECIFIC`** |
+| `ATP2A2 <-> NDUFS1` | +0.117 | 1.65e-01 | +0.865 | 5.53e-23 | +0.310 (`CONFOUNDED`) | `CNS_POST_MITOTIC_SPECIFIC` |
+| `ATP2A2 <-> LMNA` | +0.109 | 2.72e-01 | -0.746 | 3.53e-14 | +0.491 (`PASS`) | `CNS_POST_MITOTIC_SPECIFIC` |
+| `ATP2A2 <-> NFKB1` | +0.006 | 9.43e-01 | -0.665 | 1.41e-10 | +0.350 (`PASS`) | `CNS_POST_MITOTIC_SPECIFIC` |
+| `ATP2A2 <-> NUP93` | -0.021 | 6.70e-01 | +0.632 | 2.00e-09 | +0.311 (`CONFOUNDED`) | `CNS_POST_MITOTIC_SPECIFIC` |
+| `ATP2A2 <-> NUP153` | +0.005 | 9.65e-01 | +0.430 | 1.45e-04 | +0.428 (`PASS`) | `CNS_POST_MITOTIC_SPECIFIC` |
+| `ATP2A2 <-> LMNB1` | +0.056 | 5.83e-01 | -0.271 | 2.02e-02 | +0.108 (`CONFOUNDED`) | `CNS_POST_MITOTIC_SPECIFIC` |
+
+## Figures & Archive Inventory (`CONN02B_R1_Results.zip`)
+
+- **12 Dual-Format 300-DPI Figures (`figures/Fig01`–`Fig12`, `.png` + `.svg`):** GTEx Super-Cluster Heatmap (`Fig01`), `GSE120836` DCM Collapse (`Fig02`), $N=407$ LV RE Meta-Analysis (`Fig03`), Striated-Muscle sQTL Dominance (`Fig04`), Chronic Islet T2D `GLP1R` CR2 (`Fig05`), `TENS-0013` Predicate Split (`Fig06`), GTEx 54-Tissue Dual-Firewall (`Fig07`), Brain vs Heart 6-vs-1 Split (`Fig08`), `GSE113957` Fibroblast `TENS-0030` (`Fig09`), `ChEMBL`/`CT.gov` Matrix (`Fig10`), OpenFDA FAERS True-PS Cardiac Safety (`Fig11`), and Suite `CONN02B` Executive Scorecard (`Fig12`).
+- **Structured Outputs:** 9 strict RFC-8259 study JSONs (`studies/CONN02Bv0.json`–`CONN02BvH.json`), 12 CSV data tables (`tables/`), `CONN02B_knowledge_graph.graphml`, `CONN02B_enter_connections_claims.jsonl`, dual-schema `SHA256_MANIFEST_CONN02B.json`, executable `Programme_CONN02B_9Studies.ipynb`, Stage 1–3 scripts, and `test_suite_conn02b.py` (6/6 dual-mode `pytest` PASS).

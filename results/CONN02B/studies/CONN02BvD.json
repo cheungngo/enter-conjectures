@@ -1,0 +1,147 @@
+{
+  "study_id": "CONN02BvD",
+  "title": "Adjudicating TENS-0013 (GLP1R DIRECT_CONTRADICTION) in Chronic Human Pancreatic Islets (GSE164416) vs Acute MPS",
+  "status": "SUPPORTED",
+  "tension_resolved": "TENS-0013",
+  "resolution_mechanism": "ENTER_KIS_1_1_PREDICATE_SEPARATION_CHRONIC_ISLET_VS_ACUTE_PERIPHERAL_MPS",
+  "gse164416_n_donors_total": 133,
+  "gse164416_status_counts": {
+    "IFG": 3,
+    "IGT": 38,
+    "ND": 18,
+    "T2D": 39,
+    "T3cD": 35
+  },
+  "t2d_vs_nd_cr2": [
+    {
+      "gene": "GLP1R",
+      "n_t2d": 39,
+      "n_nd": 18,
+      "t2d_vs_nd_beta_sd": -0.9686,
+      "se": 0.2249,
+      "p_value": 6.734748963137556e-05
+    },
+    {
+      "gene": "GIPR",
+      "n_t2d": 39,
+      "n_nd": 18,
+      "t2d_vs_nd_beta_sd": 0.2248,
+      "se": 0.2966,
+      "p_value": 0.4515933987724845
+    },
+    {
+      "gene": "INS",
+      "n_t2d": 39,
+      "n_nd": 18,
+      "t2d_vs_nd_beta_sd": -0.4764,
+      "se": 0.2304,
+      "p_value": 0.043267220286213826
+    },
+    {
+      "gene": "PDX1",
+      "n_t2d": 39,
+      "n_nd": 18,
+      "t2d_vs_nd_beta_sd": -0.7025,
+      "se": 0.2472,
+      "p_value": 0.006248947972262025
+    },
+    {
+      "gene": "ATP2A2",
+      "n_t2d": 39,
+      "n_nd": 18,
+      "t2d_vs_nd_beta_sd": -0.5081,
+      "se": 0.2735,
+      "p_value": 0.06849575665327952
+    },
+    {
+      "gene": "ORAI1",
+      "n_t2d": 39,
+      "n_nd": 18,
+      "t2d_vs_nd_beta_sd": 0.5125,
+      "se": 0.2947,
+      "p_value": 0.08752166981747797
+    },
+    {
+      "gene": "NAMPT",
+      "n_t2d": 39,
+      "n_nd": 18,
+      "t2d_vs_nd_beta_sd": -0.1286,
+      "se": 0.283,
+      "p_value": 0.6511711053511826
+    },
+    {
+      "gene": "LMNA",
+      "n_t2d": 39,
+      "n_nd": 18,
+      "t2d_vs_nd_beta_sd": 0.8044,
+      "se": 0.2608,
+      "p_value": 0.0031615564289905447
+    }
+  ],
+  "chronic_islet_glp1r_coexpression": [
+    {
+      "pair": "GLP1R<->INS",
+      "n_donors": 133,
+      "rho_raw": 0.5385,
+      "p_raw": 2.3116123883292695e-11,
+      "rho_prolif_adj": 0.5408,
+      "p_prolif_adj": 1.8150618894007143e-11
+    },
+    {
+      "pair": "GLP1R<->PDX1",
+      "n_donors": 133,
+      "rho_raw": 0.7252,
+      "p_raw": 5.63798061361442e-23,
+      "rho_prolif_adj": 0.7256,
+      "p_prolif_adj": 5.1332556141584976e-23
+    },
+    {
+      "pair": "GLP1R<->ATP2A2",
+      "n_donors": 133,
+      "rho_raw": 0.3641,
+      "p_raw": 1.645848092369668e-05,
+      "rho_prolif_adj": 0.3754,
+      "p_prolif_adj": 8.477017714792785e-06
+    },
+    {
+      "pair": "GLP1R<->ORAI1",
+      "n_donors": 133,
+      "rho_raw": -0.2166,
+      "p_raw": 0.012268407058540962,
+      "rho_prolif_adj": -0.1965,
+      "p_prolif_adj": 0.02337727171880257
+    },
+    {
+      "pair": "GLP1R<->STIM1",
+      "n_donors": 133,
+      "rho_raw": 0.3287,
+      "p_raw": 0.00011203276805934353,
+      "rho_prolif_adj": 0.3529,
+      "p_prolif_adj": 3.093687438318581e-05
+    },
+    {
+      "pair": "GLP1R<->NAMPT",
+      "n_donors": 133,
+      "rho_raw": 0.0211,
+      "p_raw": 0.8094800112149111,
+      "rho_prolif_adj": 0.0744,
+      "p_prolif_adj": 0.3946633837693552
+    },
+    {
+      "pair": "GLP1R<->LMNA",
+      "n_donors": 133,
+      "rho_raw": -0.023,
+      "p_raw": 0.7923143095430969,
+      "rho_prolif_adj": -0.0095,
+      "p_prolif_adj": 0.9139538613542936
+    }
+  ],
+  "gtex_glp1r_tissue_tpm": {
+    "Pancreas": 4.6802,
+    "Heart_Left_Ventricle": 0.5898,
+    "Heart_Atrial_Appendage": 1.7479,
+    "Artery_Aorta": 0.0,
+    "Brain_Hypothalamus": 0.3932
+  },
+  "bot_MISS_count": 0
+}

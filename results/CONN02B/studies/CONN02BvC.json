@@ -1,0 +1,167 @@
+{
+  "study_id": "CONN02BvC",
+  "title": "Striated-Muscle Splicing Dominance Audit (SRL, ATP2A2, LMNA) via GTEx v8 sQTL vs eQTL Wakefield ABF",
+  "status": "SUPPORTED",
+  "sqtl_vs_eqtl_summary": [
+    {
+      "gene": "SRL",
+      "tissue": "Heart_Left_Ventricle",
+      "n_eqtl": 27,
+      "n_sqtl": 72,
+      "sqtl_dominant": true,
+      "min_eqtl_p": 1.0114e-10,
+      "min_sqtl_p": 4.52242e-34
+    },
+    {
+      "gene": "SRL",
+      "tissue": "Heart_Atrial_Appendage",
+      "n_eqtl": 75,
+      "n_sqtl": 60,
+      "sqtl_dominant": false,
+      "min_eqtl_p": 2.89731e-07,
+      "min_sqtl_p": 9.71593e-59
+    },
+    {
+      "gene": "SRL",
+      "tissue": "Muscle_Skeletal",
+      "n_eqtl": 1,
+      "n_sqtl": 105,
+      "sqtl_dominant": true,
+      "min_eqtl_p": 4.61746e-08,
+      "min_sqtl_p": 9.264249999999999e-186
+    },
+    {
+      "gene": "ATP2A2",
+      "tissue": "Heart_Left_Ventricle",
+      "n_eqtl": 0,
+      "n_sqtl": 0,
+      "sqtl_dominant": false,
+      "min_eqtl_p": "bot_MISS[NO_EQTL]",
+      "min_sqtl_p": "bot_MISS[NO_SQTL]"
+    },
+    {
+      "gene": "ATP2A2",
+      "tissue": "Heart_Atrial_Appendage",
+      "n_eqtl": 1,
+      "n_sqtl": 0,
+      "sqtl_dominant": false,
+      "min_eqtl_p": 4.00586e-05,
+      "min_sqtl_p": "bot_MISS[NO_SQTL]"
+    },
+    {
+      "gene": "ATP2A2",
+      "tissue": "Muscle_Skeletal",
+      "n_eqtl": 0,
+      "n_sqtl": 0,
+      "sqtl_dominant": false,
+      "min_eqtl_p": "bot_MISS[NO_EQTL]",
+      "min_sqtl_p": "bot_MISS[NO_SQTL]"
+    },
+    {
+      "gene": "LMNA",
+      "tissue": "Heart_Left_Ventricle",
+      "n_eqtl": 0,
+      "n_sqtl": 22,
+      "sqtl_dominant": true,
+      "min_eqtl_p": "bot_MISS[NO_EQTL]",
+      "min_sqtl_p": 2.14954e-41
+    },
+    {
+      "gene": "LMNA",
+      "tissue": "Heart_Atrial_Appendage",
+      "n_eqtl": 0,
+      "n_sqtl": 31,
+      "sqtl_dominant": true,
+      "min_eqtl_p": "bot_MISS[NO_EQTL]",
+      "min_sqtl_p": 1.66932e-38
+    },
+    {
+      "gene": "LMNA",
+      "tissue": "Muscle_Skeletal",
+      "n_eqtl": 2,
+      "n_sqtl": 0,
+      "sqtl_dominant": false,
+      "min_eqtl_p": 5.66186e-06,
+      "min_sqtl_p": "bot_MISS[NO_SQTL]"
+    }
+  ],
+  "cross_tissue_sqtl_coloc": [
+    {
+      "gene": "SRL",
+      "tissue_1": "Heart_Left_Ventricle",
+      "tissue_2": "Heart_Atrial_Appendage",
+      "n_shared_sqtl": 57,
+      "PP_H4": 0.9983,
+      "PP_H3": 0.0017,
+      "shared_sqtl_signal": true
+    },
+    {
+      "gene": "SRL",
+      "tissue_1": "Heart_Left_Ventricle",
+      "tissue_2": "Muscle_Skeletal",
+      "n_shared_sqtl": 72,
+      "PP_H4": 0.9989,
+      "PP_H3": 0.0011,
+      "shared_sqtl_signal": true
+    },
+    {
+      "gene": "SRL",
+      "tissue_1": "Heart_Atrial_Appendage",
+      "tissue_2": "Muscle_Skeletal",
+      "n_shared_sqtl": 60,
+      "PP_H4": 0.9994,
+      "PP_H3": 0.0006,
+      "shared_sqtl_signal": true
+    },
+    {
+      "gene": "ATP2A2",
+      "tissue_1": "Heart_Left_Ventricle",
+      "tissue_2": "Heart_Atrial_Appendage",
+      "n_shared_sqtl": 0,
+      "PP_H4": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "PP_H3": "bot_MISS[INSUFFICIENT_OVERLAP]"
+    },
+    {
+      "gene": "ATP2A2",
+      "tissue_1": "Heart_Left_Ventricle",
+      "tissue_2": "Muscle_Skeletal",
+      "n_shared_sqtl": 0,
+      "PP_H4": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "PP_H3": "bot_MISS[INSUFFICIENT_OVERLAP]"
+    },
+    {
+      "gene": "ATP2A2",
+      "tissue_1": "Heart_Atrial_Appendage",
+      "tissue_2": "Muscle_Skeletal",
+      "n_shared_sqtl": 0,
+      "PP_H4": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "PP_H3": "bot_MISS[INSUFFICIENT_OVERLAP]"
+    },
+    {
+      "gene": "LMNA",
+      "tissue_1": "Heart_Left_Ventricle",
+      "tissue_2": "Heart_Atrial_Appendage",
+      "n_shared_sqtl": 19,
+      "PP_H4": 1.0,
+      "PP_H3": 0.0,
+      "shared_sqtl_signal": true
+    },
+    {
+      "gene": "LMNA",
+      "tissue_1": "Heart_Left_Ventricle",
+      "tissue_2": "Muscle_Skeletal",
+      "n_shared_sqtl": 0,
+      "PP_H4": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "PP_H3": "bot_MISS[INSUFFICIENT_OVERLAP]"
+    },
+    {
+      "gene": "LMNA",
+      "tissue_1": "Heart_Atrial_Appendage",
+      "tissue_2": "Muscle_Skeletal",
+      "n_shared_sqtl": 0,
+      "PP_H4": "bot_MISS[INSUFFICIENT_OVERLAP]",
+      "PP_H3": "bot_MISS[INSUFFICIENT_OVERLAP]"
+    }
+  ],
+  "bot_MISS_count": 4
+}

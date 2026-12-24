@@ -1,0 +1,12 @@
+# Gene Context Pack: GLP1R (`GENE:GLP1R`)
+- Studies: 4 | Suites: 3
+
+## Claims
+- `CLM-CONN02BvD-000` (CONN02BvD/CONN02B): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN02B (CONN02BvD, ATP2A2 Super-Cluster & Striated sQTL): SUPPORTED (bot_MISS=0)', 'title': 'Adjudicating TENS-0013 (GLP1R DIRECT_CONTRADICTION) in Chronic Human Pancreatic Islets (GSE164416) vs Acute MPS'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-CONN02BvD-001` (CONN02BvD/CONN02B): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN02BvD', 'summary': 'Suite CONN02B (CONN02BvD, ATP2A2 Super-Cluster & Striated sQTL): SUPPORTED (bot_MISS=0)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-CONN02v0-000` (CONN02v0/CONN02): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN02 (CONN02v0, SRL/ATP2A2 Dyad): SUPPORTED (bot_MISS=0)', 'title': 'Frozen CONN02-DYAD24 Registry, SRL/JPH2/ATP2A2/GLP1R Isoform Map & GRCh38 Manifest Lock'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-CONN02v0-001` (CONN02v0/CONN02): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN02v0', 'summary': 'Suite CONN02 (CONN02v0, SRL/ATP2A2 Dyad): SUPPORTED (bot_MISS=0)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-CONN02vD-000` (CONN02vD/CONN02): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN02 (CONN02vD, SRL/ATP2A2 Dyad): REFUTED (bot_MISS=1)', 'title': 'GLP1R <-> ORAI1/SRL Incretin Remodeling in MOTIVE-6 Six-Organ MPS (GSE330098, Semaglutide vs Western Diet)'}` [dir=NULL_OR_REFUTED, grade=D, ceiling=Observational public-cohort inference]
+- `CLM-CONN02vD-001` (CONN02vD/CONN02): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN02vD', 'summary': 'Suite CONN02 (CONN02vD, SRL/ATP2A2 Dyad): REFUTED (bot_MISS=1)'}` [dir=NULL_OR_REFUTED, grade=D, ceiling=Observational public-cohort inference]
+- `CLM-CONN05vE-000` (CONN05vE/CONN05): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN05 (CONN05vE, 7q22.3 Vascular Effector): SUPPORTED (bot_MISS=0)', 'title': 'Testing LINK-19 ODC1 <-> CCDC71L (AA=2.56): Polyamine Stiffening & GLP1R Remodeling (TOST)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-CONN05vE-001` (CONN05vE/CONN05): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN05vE', 'summary': 'Suite CONN05 (CONN05vE, 7q22.3 Vascular Effector): SUPPORTED (bot_MISS=0)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
