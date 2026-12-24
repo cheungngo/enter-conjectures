@@ -1,6 +1,6 @@
-# BRIDGE-017: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: GLP1R <-> PDCD1 (Adamic-Adar=3.43)
+# BRIDGE-017: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: GLP1R <-> PDCD1 (Adamic-Adar=3.40)
 
-- **Source Connection:** `CONN-00365` (`LINK-19`)
+- **Source Connection:** `CONN-00373` (`LINK-19`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.31` | **Priority Score:** `82.3`
 - **Flags:** `HYPOTHESIS_ONLY_LINK_PREDICTION`
 

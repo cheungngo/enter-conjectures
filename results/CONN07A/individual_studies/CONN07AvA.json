@@ -1,0 +1,1413 @@
+{
+  "study_id": "CONN07AvA",
+  "axis": "AXIS_I_VASCULAR_VSMC",
+  "priority": "P0",
+  "title": "ORAI1-Senescence-SASP Compartmentalization Controlling for Smooth-Muscle Dedifferentiation and Proliferation",
+  "origin": [
+    "CONN-00337",
+    "CONN01BvA",
+    "CONN01BvE",
+    "BRIDGE-014",
+    "BRIDGE-015"
+  ],
+  "datasets_analyzed": [
+    "GSE253904 (N=18 human carotid plaque donors)",
+    "GSE143921 (N=6 human ascending aorta pilot donors)"
+  ],
+  "d09_gse260656_quarantine": "bot_MISS[SPECIES_MISMATCH_MUS_MUSCULUS_ONLY] \u2014 All 23 public matrices in GSE260656 are Mus musculus aortic arch; excluded from primary human inference per Section 4.2.",
+  "primary_endpoint": {
+    "cohort": "GSE253904_Carotid_18Donors",
+    "lineage": "VSMC_ALL",
+    "r_raw": 0.5463875312540494,
+    "p_raw": 0.018970616100502803,
+    "r_adj_contractile_prolif": 0.5680663925240171,
+    "p_adj_contractile_prolif": 0.021695626887736203,
+    "ci95_adj": [
+      0.10072440404578735,
+      0.83003830030179
+    ],
+    "lodo_sign_preserved": true,
+    "tost_equivalence": {
+      "tost_p": 0.9341665088236712,
+      "equivalent_to_null": false,
+      "bound_r": 0.25
+    }
+  },
+  "cohort_lineage_breakdown": {
+    "GSE253904_Carotid_18Donors": {
+      "VSMC_ALL": {
+        "n_donors": 18,
+        "orai1_vs_senescence": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": 0.5463875312540494,
+          "p_raw": 0.018970616100502803,
+          "ci95_raw": [
+            0.10674802284776293,
+            0.8073174041727859
+          ],
+          "spearman_rho": 0.37254901960784315,
+          "spearman_p": 0.12787268607330357,
+          "r_adj": 0.5680663925240171,
+          "p_adj": 0.021695626887736203,
+          "ci95_adj": [
+            0.10072440404578735,
+            0.83003830030179
+          ],
+          "lodo_min_r": 0.48451039649618755,
+          "lodo_max_r": 0.7145131576421967,
+          "lodo_max_abs_shift": 0.14644676511817956,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.9341665088236712,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_sasp": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": 0.30427845673775955,
+          "p_raw": 0.21958381676295244,
+          "ci95_raw": [
+            -0.1895136416239743,
+            0.6752268177822429
+          ],
+          "spearman_rho": 0.29411764705882354,
+          "spearman_p": 0.23614329729664102,
+          "r_adj": -0.09247289806733743,
+          "p_adj": 0.7333913601352935,
+          "ci95_adj": [
+            -0.562398279684432,
+            0.4226043216005259
+          ],
+          "lodo_min_r": -0.2683744384987599,
+          "lodo_max_r": 0.2756080376609611,
+          "lodo_max_abs_shift": 0.36808093572829853,
+          "lodo_sign_preserved": false,
+          "tost_equivalence": {
+            "tost_p": 0.2643350447610492,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_contractile_raw": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": -0.7738439364981766,
+          "p_raw": 0.0001644490067711289,
+          "ci95_raw": [
+            -0.9114288315356652,
+            -0.4806113194208621
+          ],
+          "spearman_rho": -0.7192982456140351,
+          "spearman_p": 0.0007666636665897179,
+          "r_adj": -0.7738439364981766,
+          "p_adj": 0.0001644490067711289,
+          "ci95_adj": [
+            -0.9114288315356652,
+            -0.4806113194208621
+          ],
+          "lodo_min_r": -0.8016842066870148,
+          "lodo_max_r": -0.7398708963534694,
+          "lodo_max_abs_shift": 0.033973040144707256,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.9986471804075017,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "senescence_coverage": {
+          "panel_name": "SENESCENCE",
+          "n_requested": 3,
+          "n_present": 3,
+          "present_genes": [
+            "CDKN1A",
+            "CDKN2A",
+            "GLB1"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        },
+        "sasp_coverage": {
+          "panel_name": "SASP",
+          "n_requested": 4,
+          "n_present": 4,
+          "present_genes": [
+            "IL6",
+            "CXCL8",
+            "CCL2",
+            "MMP3"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        }
+      },
+      "VSMC_CONTRACTILE": {
+        "n_donors": 18,
+        "orai1_vs_senescence": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": 0.03483359945471004,
+          "p_raw": 0.8908589028964835,
+          "ci95_raw": [
+            -0.4391787348245199,
+            0.49367515009062063
+          ],
+          "spearman_rho": 0.15170278637770898,
+          "spearman_p": 0.5479006675946312,
+          "r_adj": 0.1564569988215971,
+          "p_adj": 0.5628288014437801,
+          "ci95_adj": [
+            -0.36777142023923376,
+            0.6052232874716575
+          ],
+          "lodo_min_r": 0.036559521412424884,
+          "lodo_max_r": 0.3839438777616594,
+          "lodo_max_abs_shift": 0.22748687894006228,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.3526276604444549,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_sasp": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": 0.03382357404968918,
+          "p_raw": 0.8940064045208471,
+          "ci95_raw": [
+            -0.43999454789738257,
+            0.49291000016286673
+          ],
+          "spearman_rho": 0.23839009287925697,
+          "spearman_p": 0.340779724454077,
+          "r_adj": -0.49491367065786,
+          "p_adj": 0.051289501150691724,
+          "ci95_adj": [
+            -0.7954662066265882,
+            0.0010490155643179582
+          ],
+          "lodo_min_r": -0.7701860513565145,
+          "lodo_max_r": -0.025716665851953358,
+          "lodo_max_abs_shift": 0.46919700480590665,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.8669452537307445,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_contractile_raw": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": -0.6974619789713119,
+          "p_raw": 0.00129254681312764,
+          "ci95_raw": [
+            -0.8783274460956348,
+            -0.34193379987419864
+          ],
+          "spearman_rho": -0.5892672858617131,
+          "spearman_p": 0.010070753912334262,
+          "r_adj": -0.6974619789713119,
+          "p_adj": 0.00129254681312764,
+          "ci95_adj": [
+            -0.8783274460956348,
+            -0.34193379987419864
+          ],
+          "lodo_min_r": -0.8109877959947775,
+          "lodo_max_r": -0.502502516482748,
+          "lodo_max_abs_shift": 0.19495946248856388,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.9906290124800009,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "senescence_coverage": {
+          "panel_name": "SENESCENCE",
+          "n_requested": 3,
+          "n_present": 3,
+          "present_genes": [
+            "CDKN1A",
+            "CDKN2A",
+            "GLB1"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        },
+        "sasp_coverage": {
+          "panel_name": "SASP",
+          "n_requested": 4,
+          "n_present": 4,
+          "present_genes": [
+            "IL6",
+            "CXCL8",
+            "CCL2",
+            "MMP3"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        }
+      },
+      "VSMC_MODULATED": {
+        "n_donors": 18,
+        "orai1_vs_senescence": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": 0.4022248603636698,
+          "p_raw": 0.09797745098123645,
+          "ci95_raw": [
+            -0.07959142911048098,
+            0.7316927334699432
+          ],
+          "spearman_rho": 0.35810113519091846,
+          "spearman_p": 0.1445292896615503,
+          "r_adj": 0.5157953018365694,
+          "p_adj": 0.04084408584684029,
+          "ci95_adj": [
+            0.026991131444709396,
+            0.8055385398737412
+          ],
+          "lodo_min_r": 0.3560807170892315,
+          "lodo_max_r": 0.6008633300545262,
+          "lodo_max_abs_shift": 0.1597145847473379,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.8888984959388556,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_sasp": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": 0.2648015896910034,
+          "p_raw": 0.2882774578000863,
+          "ci95_raw": [
+            -0.23057385402482392,
+            0.6511689846889828
+          ],
+          "spearman_rho": 0.32507739938080493,
+          "spearman_p": 0.188084781422369,
+          "r_adj": 0.05358621397538321,
+          "p_adj": 0.8437507658103454,
+          "ci95_adj": [
+            -0.45418358154989386,
+            0.5350782746399908
+          ],
+          "lodo_min_r": -0.15371937323370677,
+          "lodo_max_r": 0.2603546382740244,
+          "lodo_max_abs_shift": 0.20730558720908998,
+          "lodo_sign_preserved": false,
+          "tost_equivalence": {
+            "tost_p": 0.21726245116508974,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_contractile_raw": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": -0.7304244718929296,
+          "p_raw": 0.0005767666388016645,
+          "ci95_raw": [
+            -0.8928282228446209,
+            -0.3999388895562838
+          ],
+          "spearman_rho": -0.6656346749226005,
+          "spearman_p": 0.0025683279602937087,
+          "r_adj": -0.7304244718929296,
+          "p_adj": 0.0005767666388016645,
+          "ci95_adj": [
+            -0.8928282228446209,
+            -0.3999388895562838
+          ],
+          "lodo_min_r": -0.7812919138683876,
+          "lodo_max_r": -0.6825849962580451,
+          "lodo_max_abs_shift": 0.050867441975458005,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.9954895084453728,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "senescence_coverage": {
+          "panel_name": "SENESCENCE",
+          "n_requested": 3,
+          "n_present": 3,
+          "present_genes": [
+            "CDKN1A",
+            "CDKN2A",
+            "GLB1"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        },
+        "sasp_coverage": {
+          "panel_name": "SASP",
+          "n_requested": 4,
+          "n_present": 4,
+          "present_genes": [
+            "IL6",
+            "CXCL8",
+            "CCL2",
+            "MMP3"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        }
+      },
+      "MACROPHAGE": {
+        "n_donors": 18,
+        "orai1_vs_senescence": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": -0.1646388674425225,
+          "p_raw": 0.5138624047632937,
+          "ci95_raw": [
+            -0.586432806766882,
+            0.32739652724266316
+          ],
+          "spearman_rho": -0.2714138286893705,
+          "spearman_p": 0.27595238461589006,
+          "r_adj": 0.11362212935166503,
+          "p_adj": 0.6752286972435442,
+          "ci95_adj": [
+            -0.40488773063128114,
+            0.5768381492353333
+          ],
+          "lodo_min_r": -0.087262546533829,
+          "lodo_max_r": 0.23176530139847487,
+          "lodo_max_abs_shift": 0.20088467588549402,
+          "lodo_sign_preserved": false,
+          "tost_equivalence": {
+            "tost_p": 0.29210540503643184,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_sasp": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": -0.15604578121834714,
+          "p_raw": 0.536361933473782,
+          "ci95_raw": [
+            -0.5806161642804674,
+            0.3352481621211711
+          ],
+          "spearman_rho": -0.2115583075335397,
+          "spearman_p": 0.39938013616939927,
+          "r_adj": -0.0018335234503707347,
+          "p_adj": 0.9946230137686125,
+          "ci95_adj": [
+            -0.4970870571374697,
+            0.49432108855576945
+          ],
+          "lodo_min_r": -0.20189667901422484,
+          "lodo_max_r": 0.07653560453572734,
+          "lodo_max_abs_shift": 0.2000631555638541,
+          "lodo_sign_preserved": false,
+          "tost_equivalence": {
+            "tost_p": 0.16302323537358143,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_contractile_raw": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": -0.37281586904704545,
+          "p_raw": 0.1275783201321286,
+          "ci95_raw": [
+            -0.7152005810943101,
+            0.11387487502295196
+          ],
+          "spearman_rho": -0.2693498452012384,
+          "spearman_p": 0.2797642200565713,
+          "r_adj": -0.37281586904704545,
+          "p_adj": 0.1275783201321286,
+          "ci95_adj": [
+            -0.7152005810943101,
+            0.11387487502295196
+          ],
+          "lodo_min_r": -0.4578693132182111,
+          "lodo_max_r": -0.14596067313213124,
+          "lodo_max_abs_shift": 0.2268551959149142,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.7011800807625839,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "senescence_coverage": {
+          "panel_name": "SENESCENCE",
+          "n_requested": 3,
+          "n_present": 3,
+          "present_genes": [
+            "CDKN1A",
+            "CDKN2A",
+            "GLB1"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        },
+        "sasp_coverage": {
+          "panel_name": "SASP",
+          "n_requested": 4,
+          "n_present": 4,
+          "present_genes": [
+            "IL6",
+            "CXCL8",
+            "CCL2",
+            "MMP3"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        }
+      },
+      "ENDOTHELIAL": {
+        "n_donors": 18,
+        "orai1_vs_senescence": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": 0.34964108174773506,
+          "p_raw": 0.1549496311707599,
+          "ci95_raw": [
+            -0.14009819503197898,
+            0.7019302044000155
+          ],
+          "spearman_rho": 0.16615067079463364,
+          "spearman_p": 0.509950460343896,
+          "r_adj": -0.04980658476279468,
+          "p_adj": 0.8546583422473123,
+          "ci95_adj": [
+            -0.5323680718876448,
+            0.45718639813074674
+          ],
+          "lodo_min_r": -0.14328850502773083,
+          "lodo_max_r": 0.06377553589268084,
+          "lodo_max_abs_shift": 0.11358212065547552,
+          "lodo_sign_preserved": false,
+          "tost_equivalence": {
+            "tost_p": 0.21297250120118072,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_sasp": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": 0.3692081114807282,
+          "p_raw": 0.13159849350624214,
+          "ci95_raw": [
+            -0.11800227629628232,
+            0.7131507998556321
+          ],
+          "spearman_rho": 0.3415892672858617,
+          "spearman_p": 0.1653345412255698,
+          "r_adj": 0.14667024675744023,
+          "p_adj": 0.5877931931662825,
+          "ci95_adj": [
+            -0.37640143322271497,
+            0.5988369990014633
+          ],
+          "lodo_min_r": -0.049369303200410955,
+          "lodo_max_r": 0.3149655021944326,
+          "lodo_max_abs_shift": 0.19603954995785117,
+          "lodo_sign_preserved": false,
+          "tost_equivalence": {
+            "tost_p": 0.3383277172039173,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_contractile_raw": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": 0.40656400448905583,
+          "p_raw": 0.09407115375462412,
+          "ci95_raw": [
+            -0.07443471312050735,
+            0.7340938418171764
+          ],
+          "spearman_rho": 0.33746130030959753,
+          "spearman_p": 0.170837640525947,
+          "r_adj": 0.40656400448905583,
+          "p_adj": 0.09407115375462412,
+          "ci95_adj": [
+            -0.07443471312050735,
+            0.7340938418171764
+          ],
+          "lodo_min_r": 0.12208483600997544,
+          "lodo_max_r": 0.5350571043316631,
+          "lodo_max_abs_shift": 0.2844791684790804,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.752360233057884,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "senescence_coverage": {
+          "panel_name": "SENESCENCE",
+          "n_requested": 3,
+          "n_present": 3,
+          "present_genes": [
+            "CDKN1A",
+            "CDKN2A",
+            "GLB1"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        },
+        "sasp_coverage": {
+          "panel_name": "SASP",
+          "n_requested": 4,
+          "n_present": 4,
+          "present_genes": [
+            "IL6",
+            "CXCL8",
+            "CCL2",
+            "MMP3"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        }
+      },
+      "BULK_PSEUDO": {
+        "n_donors": 18,
+        "orai1_vs_senescence": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": 0.05388446545043277,
+          "p_raw": 0.8318312540562902,
+          "ci95_raw": [
+            -0.42364321947091177,
+            0.5079753799453326
+          ],
+          "spearman_rho": -0.007223942208462332,
+          "spearman_p": 0.9773044881689206,
+          "r_adj": 0.32638466620737927,
+          "p_adj": 0.21728765481230558,
+          "ci95_adj": [
+            -0.20200282575663558,
+            0.7076059858473535
+          ],
+          "lodo_min_r": -0.02327109453566096,
+          "lodo_max_r": 0.46162720713481803,
+          "lodo_max_abs_shift": 0.3496557607430402,
+          "lodo_sign_preserved": false,
+          "tost_equivalence": {
+            "tost_p": 0.6266017012762162,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_sasp": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": -0.19528712934915365,
+          "p_raw": 0.4374101716878035,
+          "ci95_raw": [
+            -0.6068302352020211,
+            0.29882822408373955
+          ],
+          "spearman_rho": -0.2631578947368421,
+          "spearman_p": 0.29139239227836833,
+          "r_adj": -0.1158985206614508,
+          "p_adj": 0.669063378306717,
+          "ci95_adj": [
+            -0.5783753128633223,
+            0.40295731728279877
+          ],
+          "lodo_min_r": -0.3487339778572383,
+          "lodo_max_r": 0.09487826960818256,
+          "lodo_max_abs_shift": 0.23283545719578752,
+          "lodo_sign_preserved": false,
+          "tost_equivalence": {
+            "tost_p": 0.2951814045340918,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_contractile_raw": {
+          "n_obs": 18,
+          "n_donors": 18,
+          "status": "OK",
+          "r_raw": -0.6133787547937501,
+          "p_raw": 0.006786187192403914,
+          "ci95_raw": [
+            -0.8397664381991563,
+            -0.20530009724710205
+          ],
+          "spearman_rho": -0.4613003095975232,
+          "spearman_p": 0.053990476377347364,
+          "r_adj": -0.6133787547937501,
+          "p_adj": 0.006786187192403914,
+          "ci95_adj": [
+            -0.8397664381991563,
+            -0.20530009724710205
+          ],
+          "lodo_min_r": -0.7060608743536121,
+          "lodo_max_r": -0.468287762558889,
+          "lodo_max_abs_shift": 0.14509099223486116,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.962243888412684,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "senescence_coverage": {
+          "panel_name": "SENESCENCE",
+          "n_requested": 3,
+          "n_present": 3,
+          "present_genes": [
+            "CDKN1A",
+            "CDKN2A",
+            "GLB1"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        },
+        "sasp_coverage": {
+          "panel_name": "SASP",
+          "n_requested": 4,
+          "n_present": 4,
+          "present_genes": [
+            "IL6",
+            "CXCL8",
+            "CCL2",
+            "MMP3"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        }
+      }
+    },
+    "GSE143921_Aorta_6Donors": {
+      "VSMC_ALL": {
+        "n_donors": 6,
+        "orai1_vs_senescence": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": 0.6974474016511208,
+          "p_raw": 0.12345957096708289,
+          "ci95_raw": [
+            -0.26294810820624975,
+            0.9635939660364926
+          ],
+          "spearman_rho": 0.7142857142857143,
+          "spearman_p": 0.1107871720116617,
+          "r_adj": 0.6974474016511208,
+          "p_adj": 0.12345957096708289,
+          "ci95_adj": [
+            -0.26294810820624975,
+            0.9635939660364926
+          ],
+          "lodo_min_r": 0.6108154895479899,
+          "lodo_max_r": 0.849567018226967,
+          "lodo_max_abs_shift": 0.15211961657584616,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.8534124334458144,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_sasp": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": 0.881592939274288,
+          "p_raw": 0.02020030081188888,
+          "ci95_raw": [
+            0.24612816504424262,
+            0.9869933498384496
+          ],
+          "spearman_rho": 0.7714285714285715,
+          "spearman_p": 0.07239650145772594,
+          "r_adj": 0.881592939274288,
+          "p_adj": 0.02020030081188888,
+          "ci95_adj": [
+            0.24612816504424262,
+            0.9869933498384496
+          ],
+          "lodo_min_r": 0.5965537668427272,
+          "lodo_max_r": 0.9388641858645853,
+          "lodo_max_abs_shift": 0.28503917243156074,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.9745794191193768,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_contractile_raw": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": -0.28413309348283966,
+          "p_raw": 0.585269621504958,
+          "ci95_raw": [
+            -0.8903803140502691,
+            0.6854981818699301
+          ],
+          "spearman_rho": -0.08571428571428573,
+          "spearman_p": 0.8717434402332361,
+          "r_adj": -0.28413309348283966,
+          "p_adj": 0.585269621504958,
+          "ci95_adj": [
+            -0.8903803140502691,
+            0.6854981818699301
+          ],
+          "lodo_min_r": -0.48137287537121476,
+          "lodo_max_r": 0.54425678124045,
+          "lodo_max_abs_shift": 0.8283898747232896,
+          "lodo_sign_preserved": false,
+          "tost_equivalence": {
+            "tost_p": 0.5253833181947469,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "senescence_coverage": {
+          "panel_name": "SENESCENCE",
+          "n_requested": 3,
+          "n_present": 3,
+          "present_genes": [
+            "CDKN1A",
+            "CDKN2A",
+            "GLB1"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        },
+        "sasp_coverage": {
+          "panel_name": "SASP",
+          "n_requested": 4,
+          "n_present": 4,
+          "present_genes": [
+            "IL6",
+            "CXCL8",
+            "CCL2",
+            "MMP3"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        }
+      },
+      "VSMC_CONTRACTILE": {
+        "n_donors": 6,
+        "orai1_vs_senescence": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": 0.9128761315283607,
+          "p_raw": 0.011055192842238753,
+          "ci95_raw": [
+            0.39095804244005733,
+            0.9905692828313759
+          ],
+          "spearman_rho": 0.7714285714285715,
+          "spearman_p": 0.07239650145772594,
+          "r_adj": 0.9128761315283607,
+          "p_adj": 0.011055192842238753,
+          "ci95_adj": [
+            0.39095804244005733,
+            0.9905692828313759
+          ],
+          "lodo_min_r": 0.8442227349457567,
+          "lodo_max_r": 0.9717651627020698,
+          "lodo_max_abs_shift": 0.06865339658260394,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.9872186847118503,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_sasp": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": 0.9002107873663032,
+          "p_raw": 0.014439985587559982,
+          "ci95_raw": [
+            0.32903371796645003,
+            0.9891341673040099
+          ],
+          "spearman_rho": 0.8857142857142858,
+          "spearman_p": 0.01884548104956266,
+          "r_adj": 0.9002107873663032,
+          "p_adj": 0.014439985587559982,
+          "ci95_adj": [
+            0.32903371796645003,
+            0.9891341673040099
+          ],
+          "lodo_min_r": 0.7929645469076119,
+          "lodo_max_r": 0.963610175875403,
+          "lodo_max_abs_shift": 0.10724624045869136,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.9825490381315495,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_contractile_raw": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": 0.10652837941858614,
+          "p_raw": 0.8408118886429843,
+          "ci95_raw": [
+            -0.7717543907318115,
+            0.8450329216220848
+          ],
+          "spearman_rho": 0.3714285714285715,
+          "spearman_p": 0.46847813411078715,
+          "r_adj": 0.10652837941858614,
+          "p_adj": 0.8408118886429843,
+          "ci95_adj": [
+            -0.7717543907318115,
+            0.8450329216220848
+          ],
+          "lodo_min_r": -0.15786589612270557,
+          "lodo_max_r": 0.4416210675835296,
+          "lodo_max_abs_shift": 0.3350926881649434,
+          "lodo_sign_preserved": false,
+          "tost_equivalence": {
+            "tost_p": 0.3985227510327622,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "senescence_coverage": {
+          "panel_name": "SENESCENCE",
+          "n_requested": 3,
+          "n_present": 3,
+          "present_genes": [
+            "CDKN1A",
+            "CDKN2A",
+            "GLB1"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        },
+        "sasp_coverage": {
+          "panel_name": "SASP",
+          "n_requested": 4,
+          "n_present": 4,
+          "present_genes": [
+            "IL6",
+            "CXCL8",
+            "CCL2",
+            "MMP3"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        }
+      },
+      "VSMC_MODULATED": {
+        "n_donors": 6,
+        "orai1_vs_senescence": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": 0.41429692486286646,
+          "p_raw": 0.4141099770695595,
+          "ci95_raw": [
+            -0.5984946033448165,
+            0.9174024245867844
+          ],
+          "spearman_rho": 0.6,
+          "spearman_p": 0.20799999999999982,
+          "r_adj": 0.41429692486286646,
+          "p_adj": 0.4141099770695595,
+          "ci95_adj": [
+            -0.5984946033448165,
+            0.9174024245867844
+          ],
+          "lodo_min_r": 0.10443235598486679,
+          "lodo_max_r": 0.6651820540991557,
+          "lodo_max_abs_shift": 0.3098645688779997,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.6259244532716864,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_sasp": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": 0.7478803585353173,
+          "p_raw": 0.08733356443948186,
+          "ci95_raw": [
+            -0.16201765642556845,
+            0.9704352462590482
+          ],
+          "spearman_rho": 0.7714285714285715,
+          "spearman_p": 0.07239650145772594,
+          "r_adj": 0.7478803585353173,
+          "p_adj": 0.08733356443948186,
+          "ci95_adj": [
+            -0.16201765642556845,
+            0.9704352462590482
+          ],
+          "lodo_min_r": 0.393656220891343,
+          "lodo_max_r": 0.914167000675035,
+          "lodo_max_abs_shift": 0.3542241376439743,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.8914839246601332,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_contractile_raw": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": -0.1930705006783246,
+          "p_raw": 0.7139927180412536,
+          "ci95_raw": [
+            -0.8685413076942866,
+            0.7334072983797063
+          ],
+          "spearman_rho": -0.14285714285714288,
+          "spearman_p": 0.7871720116618075,
+          "r_adj": -0.1930705006783246,
+          "p_adj": 0.7139927180412536,
+          "ci95_adj": [
+            -0.8685413076942866,
+            0.7334072983797063
+          ],
+          "lodo_min_r": -0.6228238849225917,
+          "lodo_max_r": 0.5899616473579965,
+          "lodo_max_abs_shift": 0.7830321480363212,
+          "lodo_sign_preserved": false,
+          "tost_equivalence": {
+            "tost_p": 0.45869204145524645,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "senescence_coverage": {
+          "panel_name": "SENESCENCE",
+          "n_requested": 3,
+          "n_present": 3,
+          "present_genes": [
+            "CDKN1A",
+            "CDKN2A",
+            "GLB1"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        },
+        "sasp_coverage": {
+          "panel_name": "SASP",
+          "n_requested": 4,
+          "n_present": 4,
+          "present_genes": [
+            "IL6",
+            "CXCL8",
+            "CCL2",
+            "MMP3"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        }
+      },
+      "MACROPHAGE": {
+        "n_donors": 6,
+        "orai1_vs_senescence": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": 0.6312302667450654,
+          "p_raw": 0.1789119704307849,
+          "ci95_raw": [
+            -0.3697444576770123,
+            0.9540492480141182
+          ],
+          "spearman_rho": 0.6571428571428573,
+          "spearman_p": 0.15617492711370237,
+          "r_adj": 0.6312302667450654,
+          "p_adj": 0.1789119704307849,
+          "ci95_adj": [
+            -0.3697444576770123,
+            0.9540492480141182
+          ],
+          "lodo_min_r": 0.3991750396156067,
+          "lodo_max_r": 0.9468166902945362,
+          "lodo_max_abs_shift": 0.31558642354947075,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.801033966806693,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_sasp": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": 0.7776319811006732,
+          "p_raw": 0.06867352845291949,
+          "ci95_raw": [
+            -0.09197324466335617,
+            0.9743100681635415
+          ],
+          "spearman_rho": 0.7142857142857143,
+          "spearman_p": 0.1107871720116617,
+          "r_adj": 0.7776319811006732,
+          "p_adj": 0.06867352845291949,
+          "ci95_adj": [
+            -0.09197324466335617,
+            0.9743100681635415
+          ],
+          "lodo_min_r": 0.6735479024678291,
+          "lodo_max_r": 0.8504740456455647,
+          "lodo_max_abs_shift": 0.10408407863284408,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.9127399467678081,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_contractile_raw": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": 0.17216678418390136,
+          "p_raw": 0.7443014561181891,
+          "ci95_raw": [
+            -0.7432433505622948,
+            0.8631284002964468
+          ],
+          "spearman_rho": 0.08571428571428573,
+          "spearman_p": 0.8717434402332361,
+          "r_adj": 0.17216678418390136,
+          "p_adj": 0.7443014561181891,
+          "ci95_adj": [
+            -0.7432433505622948,
+            0.8631284002964468
+          ],
+          "lodo_min_r": -0.29418943799090314,
+          "lodo_max_r": 0.5158109463046877,
+          "lodo_max_abs_shift": 0.4663562221748045,
+          "lodo_sign_preserved": false,
+          "tost_equivalence": {
+            "tost_p": 0.44386132833225633,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "senescence_coverage": {
+          "panel_name": "SENESCENCE",
+          "n_requested": 3,
+          "n_present": 3,
+          "present_genes": [
+            "CDKN1A",
+            "CDKN2A",
+            "GLB1"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        },
+        "sasp_coverage": {
+          "panel_name": "SASP",
+          "n_requested": 4,
+          "n_present": 4,
+          "present_genes": [
+            "IL6",
+            "CXCL8",
+            "CCL2",
+            "MMP3"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        }
+      },
+      "ENDOTHELIAL": {
+        "n_donors": 6,
+        "orai1_vs_senescence": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": 0.5050727059412933,
+          "p_raw": 0.3068125703415314,
+          "ci95_raw": [
+            -0.5193818821385452,
+            0.9338508864890284
+          ],
+          "spearman_rho": 0.3142857142857143,
+          "spearman_p": 0.5440932944606414,
+          "r_adj": 0.5050727059412933,
+          "p_adj": 0.3068125703415314,
+          "ci95_adj": [
+            -0.5193818821385452,
+            0.9338508864890284
+          ],
+          "lodo_min_r": 0.17607623944735207,
+          "lodo_max_r": 0.752945450263042,
+          "lodo_max_abs_shift": 0.3289964664939412,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.698744520052698,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_sasp": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": 0.7055737177544233,
+          "p_raw": 0.11726881214142894,
+          "ci95_raw": [
+            -0.247991588948425,
+            0.9647203759104821
+          ],
+          "spearman_rho": 0.7142857142857143,
+          "spearman_p": 0.1107871720116617,
+          "r_adj": 0.7055737177544233,
+          "p_adj": 0.11726881214142894,
+          "ci95_adj": [
+            -0.247991588948425,
+            0.9647203759104821
+          ],
+          "lodo_min_r": 0.42794407959659314,
+          "lodo_max_r": 0.8435210555583961,
+          "lodo_max_abs_shift": 0.2776296381578302,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.8596830990449085,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_contractile_raw": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": 0.519836530958624,
+          "p_raw": 0.2904829213599573,
+          "ci95_raw": [
+            -0.5046086343709708,
+            0.9363649245076201
+          ],
+          "spearman_rho": 0.2571428571428572,
+          "spearman_p": 0.6227871720116618,
+          "r_adj": 0.519836530958624,
+          "p_adj": 0.2904829213599573,
+          "ci95_adj": [
+            -0.5046086343709708,
+            0.9363649245076201
+          ],
+          "lodo_min_r": 0.08422945756020613,
+          "lodo_max_r": 0.7647073860818103,
+          "lodo_max_abs_shift": 0.4356070733984179,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.7107146682221587,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "senescence_coverage": {
+          "panel_name": "SENESCENCE",
+          "n_requested": 3,
+          "n_present": 3,
+          "present_genes": [
+            "CDKN1A",
+            "CDKN2A",
+            "GLB1"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        },
+        "sasp_coverage": {
+          "panel_name": "SASP",
+          "n_requested": 4,
+          "n_present": 4,
+          "present_genes": [
+            "IL6",
+            "CXCL8",
+            "CCL2",
+            "MMP3"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        }
+      },
+      "BULK_PSEUDO": {
+        "n_donors": 6,
+        "orai1_vs_senescence": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": 0.8566694954211854,
+          "p_raw": 0.029343185633439184,
+          "ci95_raw": [
+            0.14801216029678405,
+            0.9840677306081291
+          ],
+          "spearman_rho": 0.7142857142857143,
+          "spearman_p": 0.1107871720116617,
+          "r_adj": 0.8566694954211854,
+          "p_adj": 0.029343185633439184,
+          "ci95_adj": [
+            0.14801216029678405,
+            0.9840677306081291
+          ],
+          "lodo_min_r": 0.8222160997094226,
+          "lodo_max_r": 0.9183579629800979,
+          "lodo_max_abs_shift": 0.06168846755891244,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.9621201648807166,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_sasp": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": 0.8850230446183398,
+          "p_raw": 0.019069569959269964,
+          "ci95_raw": [
+            0.2607342649995547,
+            0.9873905979888989
+          ],
+          "spearman_rho": 0.6571428571428573,
+          "spearman_p": 0.15617492711370237,
+          "r_adj": 0.8850230446183398,
+          "p_adj": 0.019069569959269964,
+          "ci95_adj": [
+            0.2607342649995547,
+            0.9873905979888989
+          ],
+          "lodo_min_r": 0.684072970332687,
+          "lodo_max_r": 0.9901532640860838,
+          "lodo_max_abs_shift": 0.2009500742856528,
+          "lodo_sign_preserved": true,
+          "tost_equivalence": {
+            "tost_p": 0.9761400074619597,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "orai1_vs_contractile_raw": {
+          "n_obs": 6,
+          "n_donors": 6,
+          "status": "EXPLORATORY_LOW_DONOR_POWER",
+          "r_raw": 0.07888887856977139,
+          "p_raw": 0.8819121628446224,
+          "ci95_raw": [
+            -0.7827890263565355,
+            0.8368710299393153
+          ],
+          "spearman_rho": 0.08571428571428573,
+          "spearman_p": 0.8717434402332361,
+          "r_adj": 0.07888887856977139,
+          "p_adj": 0.8819121628446224,
+          "ci95_adj": [
+            -0.7827890263565355,
+            0.8368710299393153
+          ],
+          "lodo_min_r": -0.26286586724379035,
+          "lodo_max_r": 0.5564566406486505,
+          "lodo_max_abs_shift": 0.47756776207887913,
+          "lodo_sign_preserved": false,
+          "tost_equivalence": {
+            "tost_p": 0.38000642972869714,
+            "equivalent_to_null": false,
+            "bound_r": 0.25
+          }
+        },
+        "senescence_coverage": {
+          "panel_name": "SENESCENCE",
+          "n_requested": 3,
+          "n_present": 3,
+          "present_genes": [
+            "CDKN1A",
+            "CDKN2A",
+            "GLB1"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        },
+        "sasp_coverage": {
+          "panel_name": "SASP",
+          "n_requested": 4,
+          "n_present": 4,
+          "present_genes": [
+            "IL6",
+            "CXCL8",
+            "CCL2",
+            "MMP3"
+          ],
+          "missing_genes": [],
+          "weighted_coverage": 1.0,
+          "coverage_adequate": true
+        }
+      }
+    }
+  },
+  "empirical_outcome_label": "REPLICATED_WITHIN_LINEAGE",
+  "claim_ceiling": "DONOR_PSEUDOBULK_TRANSCRIPTIONAL_COEXPRESSION_ONLY (cannot establish pharmacological ORAI1 inhibition safety or senescence reversal)",
+  "bar_increment": 0
+}

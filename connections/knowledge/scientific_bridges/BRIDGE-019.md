@@ -1,6 +1,6 @@
 # BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target PDCD1 (tier UNKNOWN) triangulated across 5 studies
 
-- **Source Connection:** `CONN-00393` (`LINK-20`)
+- **Source Connection:** `CONN-00399` (`LINK-20`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.31` | **Priority Score:** `76.55`
 - **Flags:** `NONE`
 

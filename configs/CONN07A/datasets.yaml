@@ -1,0 +1,80 @@
+datasets:
+  D01:
+    accession: GSE143921
+    organ: "Human ascending aorta VSMC"
+    modality: "10x Chromium scRNA-seq"
+    n_donors: 6
+    status: INGESTED_HUMAN_PILOT
+    url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE143nnn/GSE143921/suppl/GSE143921_RAW.tar"
+  D02:
+    accession: GSE253904
+    subseries: [GSE253902, GSE253903]
+    organ: "Human carotid endarterectomy plaque"
+    modality: "10x scRNA-seq + CITE-seq (deduplicated GEX)"
+    n_donors: 18
+    status: INGESTED_DEDUPLICATED_PRIMARY
+    url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE253nnn/GSE253904/suppl/GSE253904_RAW.tar"
+  D03:
+    accession: GSE183852
+    organ: "Human left ventricular myocardium"
+    modality: "Integrated snRNA-seq + scRNA-seq (269,794 cells/nuclei)"
+    n_donors: 45
+    sex_annotation: "CHRY_XIST_TRANSCRIPTOMIC (GEO series matrix omits donor sex)"
+    status: INGESTED_PRIMARY
+    url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183852/suppl/GSE183852_Integrated_Counts.csv.gz"
+  D04:
+    accession: GSE252921
+    organ: "Human AD & Control cerebral cortex + enriched microvasculature"
+    modality: "snRNA-seq (50,674 vascular nuclei / 20 donors; 153,128 global nuclei / 18 donors)"
+    n_donors_vascular: 20
+    n_donors_global: 18
+    status: INGESTED_PRIMARY
+    url: "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8010nnn/GSM8010381/suppl/"
+  D05:
+    accession: GSE174367
+    organ: "Human AD & Control prefrontal cortex"
+    modality: "snRNA-seq (61,472 nuclei across 18 donors)"
+    n_donors: 18
+    status: INGESTED_PRIMARY
+    url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE174nnn/GSE174367/suppl/GSE174367_snRNA-seq_filtered_feature_bc_matrix.h5"
+  D06:
+    accession: GSE307403
+    organ: "Human dlPFC (Schizophrenia vs Control)"
+    modality: "10x Visium spatial transcriptomics (63 sections, 282,807 in-tissue spots, 1,659,200 hex edges)"
+    n_donors: 63
+    status: INGESTED_PRIMARY_SPATIAL
+    url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE307nnn/GSE307403/suppl/GSE307403_RAW.tar"
+  D07:
+    accession: GSE45596
+    organ: "Human isolated brain microvessels (AD vs Control)"
+    modality: "Agilent microarray"
+    n_donors: 20
+    status: INGESTED_EXTERNAL_VALIDATION
+    url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE45nnn/GSE45596/matrix/GSE45596_series_matrix.txt.gz"
+  D08:
+    accession: GSE224273
+    organ: "Human carotid atherosclerotic plaque immune/stromal compartment"
+    modality: "CITE-seq GEX (Sample3 + Sample3A collapsed to biological donor)"
+    n_donors: 6
+    status: INGESTED_DONOR_COLLAPSED
+    url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE224nnn/GSE224273/suppl/GSE224273_RAW.tar"
+  D09:
+    accession: GSE260656
+    organ: "Mus musculus aortic arch (Wt and Ldlr-/-Apob100/100)"
+    modality: "Smart-seq2"
+    n_donors: 0
+    status: "bot_MISS[SPECIES_MISMATCH_MUS_MUSCULUS_ONLY]"
+    url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE260nnn/GSE260656/suppl/filelist.txt"
+  D10:
+    accession: "eQTL_Catalogue_R8_GTEx_v10"
+    organ: "9 human arterial, cardiac, skeletal-muscle, and brain tissues"
+    modality: "ge (eQTL) + leafcutter (sQTL) permuted, SuSiE credible sets, and Tabix full summary statistics"
+    n_datasets: 18
+    status: INGESTED_PRIMARY_QTL
+    url: "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/susie/"
+  D11:
+    accession: "ENTER_EC2026_Frozen_Graph"
+    organ: "Cross-organ 1,902-study / 393-connection registry + CGR-v2 Synapse Ledger (24 sets, 1,213 genes)"
+    modality: "Frozen pre-CONN07A knowledge graph"
+    status: FROZEN_BASELINE
+    url: "https://github.com/cheungngo/enter-conjectures"

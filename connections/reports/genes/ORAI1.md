@@ -1,7 +1,7 @@
 # GENE Dossier: ORAI1
 
 - **Canonical ID:** `GENE:ORAI1`
-- **Studies:** 24 | **Suites:** 7
+- **Studies:** 26 | **Suites:** 8
 
 ## Linked Atomic Claims
 - `CLM-CONN01Bv0-000` (`CONN01Bv0` / `CONN01B`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN01B (CONN01Bv0, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=0)', 'title': 'Frozen Tri-Axis Registry (CONN01B-TRI30) & MitoCarta 3.0 Sub-Complex Lock'}`

@@ -1,0 +1,186 @@
+{
+  "study_id": "CONN07AvP",
+  "axis": "AXIS_IV_CGR_SPATIAL_GENOMICS",
+  "priority": "P1",
+  "title": "MAPK3 vs MAPK1 and Chromosome 16p11.2 Synaptic Plasticity-Translation Coordination Beyond Neuronal Abundance",
+  "origin": [
+    "CGR_MAPK3_16P",
+    "CGR_LTP_MTOR"
+  ],
+  "datasets_analyzed": [
+    "GSE174367 (18 PFC donors)",
+    "GSE252921 (18 cortical donors)",
+    "GSE307403 (63 Visium sections)"
+  ],
+  "mapk3_vs_mapk1_steiger_specificity": {
+    "GSE174367_PFC_18Donors_EX": {
+      "r_MAPK3_SynTrans": -0.3232107781167767,
+      "r_MAPK1_SynTrans": 0.042117064133465755,
+      "r_MAPK3_MAPK1": 0.014741718087231254,
+      "steiger_z": -0.9997791320488677,
+      "steiger_p": 0.31741740682320474
+    },
+    "GSE252921_Cortical_18Donors_Exc": {
+      "r_MAPK3_SynTrans": 0.33161513586885155,
+      "r_MAPK1_SynTrans": 0.6463884861811993,
+      "r_MAPK3_MAPK1": 0.549006239663749,
+      "steiger_z": -1.3289084261758466,
+      "steiger_p": 0.18387818354717034
+    },
+    "GSE307403_Visium_63Donors_L2_3": {
+      "r_MAPK3_SynTrans": 0.2625630868937731,
+      "r_MAPK1_SynTrans": 0.23538549266063508,
+      "r_MAPK3_MAPK1": 0.07093195258608413,
+      "steiger_z": 0.1568522775168718,
+      "steiger_p": 0.8753612712214818
+    }
+  },
+  "compartment_results": [
+    {
+      "cohort": "GSE174367_PFC_18Donors",
+      "compartment": "EX",
+      "n_donors": 18,
+      "r_MAPK3_SynTrans_raw": -0.32321077811677656,
+      "r_MAPK3_SynTrans_neur_adj": -0.6712974534546622,
+      "p_MAPK3_SynTrans_neur_adj": 0.0031724851583758034,
+      "r_MAPK1_SynTrans_neur_adj": -0.05800895255307757,
+      "r_MAPK3_16pNeighbors_neur_adj": -0.4384550960762464,
+      "p_MAPK3_16pNeighbors_neur_adj": 0.07832166884893196,
+      "r_after_top2_driver_removal": -0.36960173950285563,
+      "survives_driver_removal": false
+    },
+    {
+      "cohort": "GSE174367_PFC_18Donors",
+      "compartment": "INH",
+      "n_donors": 18,
+      "r_MAPK3_SynTrans_raw": 0.9072705000697108,
+      "r_MAPK3_SynTrans_neur_adj": 0.9302439487310501,
+      "p_MAPK3_SynTrans_neur_adj": 6.355095775857437e-08,
+      "r_MAPK1_SynTrans_neur_adj": 0.9515456077226909,
+      "r_MAPK3_16pNeighbors_neur_adj": 0.8951403660095052,
+      "p_MAPK3_16pNeighbors_neur_adj": 1.2175832543613187e-06,
+      "r_after_top2_driver_removal": 0.8300869088063672,
+      "survives_driver_removal": true
+    },
+    {
+      "cohort": "GSE174367_PFC_18Donors",
+      "compartment": "ASC",
+      "n_donors": 18,
+      "r_MAPK3_SynTrans_raw": 0.18892195338481033,
+      "r_MAPK3_SynTrans_neur_adj": 0.23602551970927566,
+      "p_MAPK3_SynTrans_neur_adj": 0.3617618557473743,
+      "r_MAPK1_SynTrans_neur_adj": 0.2965192277048778,
+      "r_MAPK3_16pNeighbors_neur_adj": 0.40593105504462546,
+      "p_MAPK3_16pNeighbors_neur_adj": 0.10593984204635513,
+      "r_after_top2_driver_removal": 0.14953985437674133,
+      "survives_driver_removal": false
+    },
+    {
+      "cohort": "GSE174367_PFC_18Donors",
+      "compartment": "ODC",
+      "n_donors": 18,
+      "r_MAPK3_SynTrans_raw": 0.07313658566566725,
+      "r_MAPK3_SynTrans_neur_adj": 0.2253870011709694,
+      "p_MAPK3_SynTrans_neur_adj": 0.38442009501566454,
+      "r_MAPK1_SynTrans_neur_adj": 0.46649152108508213,
+      "r_MAPK3_16pNeighbors_neur_adj": -0.1222766490453432,
+      "p_MAPK3_16pNeighbors_neur_adj": 0.6401286701687487,
+      "r_after_top2_driver_removal": 0.1114892169523505,
+      "survives_driver_removal": false
+    },
+    {
+      "cohort": "GSE252921_Cortical_18Donors",
+      "compartment": "Exc",
+      "n_donors": 18,
+      "r_MAPK3_SynTrans_raw": 0.33161513586885155,
+      "r_MAPK3_SynTrans_neur_adj": 0.011541665358362823,
+      "p_MAPK3_SynTrans_neur_adj": 0.9649332171633294,
+      "r_MAPK1_SynTrans_neur_adj": 0.49147427094584806,
+      "r_MAPK3_16pNeighbors_neur_adj": -0.1546836568507438,
+      "p_MAPK3_16pNeighbors_neur_adj": 0.5533258346285981,
+      "r_after_top2_driver_removal": 0.383580822202343,
+      "survives_driver_removal": false
+    },
+    {
+      "cohort": "GSE252921_Cortical_18Donors",
+      "compartment": "Inh",
+      "n_donors": 18,
+      "r_MAPK3_SynTrans_raw": 0.15135358983444785,
+      "r_MAPK3_SynTrans_neur_adj": 0.1277594788378251,
+      "p_MAPK3_SynTrans_neur_adj": 0.6250874729133511,
+      "r_MAPK1_SynTrans_neur_adj": 0.536784763561375,
+      "r_MAPK3_16pNeighbors_neur_adj": 0.7523012721832361,
+      "p_MAPK3_16pNeighbors_neur_adj": 0.0004941117342288487,
+      "r_after_top2_driver_removal": -0.2712897894645121,
+      "survives_driver_removal": false
+    },
+    {
+      "cohort": "GSE252921_Cortical_18Donors",
+      "compartment": "Astro",
+      "n_donors": 18,
+      "r_MAPK3_SynTrans_raw": 0.26144852249071837,
+      "r_MAPK3_SynTrans_neur_adj": 0.11345508997581226,
+      "p_MAPK3_SynTrans_neur_adj": 0.6646074934055186,
+      "r_MAPK1_SynTrans_neur_adj": 0.4819362952522153,
+      "r_MAPK3_16pNeighbors_neur_adj": 0.23012673690574595,
+      "p_MAPK3_16pNeighbors_neur_adj": 0.37423098000135235,
+      "r_after_top2_driver_removal": 0.3479557510862022,
+      "survives_driver_removal": false
+    },
+    {
+      "cohort": "GSE252921_Cortical_18Donors",
+      "compartment": "Oligo",
+      "n_donors": 18,
+      "r_MAPK3_SynTrans_raw": -0.194914212632604,
+      "r_MAPK3_SynTrans_neur_adj": -0.5497957666442693,
+      "p_MAPK3_SynTrans_neur_adj": 0.022232920164502,
+      "r_MAPK1_SynTrans_neur_adj": 0.46292268391947833,
+      "r_MAPK3_16pNeighbors_neur_adj": 0.5632545066288558,
+      "p_MAPK3_16pNeighbors_neur_adj": 0.01855448165712886,
+      "r_after_top2_driver_removal": -0.18768264081156005,
+      "survives_driver_removal": false
+    },
+    {
+      "cohort": "GSE307403_Visium_63Donors",
+      "compartment": "L2_3",
+      "n_donors": 63,
+      "r_MAPK3_SynTrans_raw": 0.26256308689377306,
+      "r_MAPK3_SynTrans_neur_adj": 0.024866568510774203,
+      "p_MAPK3_SynTrans_neur_adj": 0.8478640464121476,
+      "r_MAPK1_SynTrans_neur_adj": 0.0483038145891251,
+      "r_MAPK3_16pNeighbors_neur_adj": 0.5115629981862713,
+      "p_MAPK3_16pNeighbors_neur_adj": 2.1441126242147328e-05,
+      "r_after_top2_driver_removal": -0.0016996392910686798,
+      "survives_driver_removal": false
+    },
+    {
+      "cohort": "GSE307403_Visium_63Donors",
+      "compartment": "L5",
+      "n_donors": 63,
+      "r_MAPK3_SynTrans_raw": 0.25637475796500453,
+      "r_MAPK3_SynTrans_neur_adj": 0.13714642000282767,
+      "p_MAPK3_SynTrans_neur_adj": 0.28780569322751853,
+      "r_MAPK1_SynTrans_neur_adj": 0.23067331264850174,
+      "r_MAPK3_16pNeighbors_neur_adj": 0.45835595191710604,
+      "p_MAPK3_16pNeighbors_neur_adj": 0.0001794315733074993,
+      "r_after_top2_driver_removal": 0.06965972893413352,
+      "survives_driver_removal": false
+    },
+    {
+      "cohort": "GSE307403_Visium_63Donors",
+      "compartment": "WM",
+      "n_donors": 63,
+      "r_MAPK3_SynTrans_raw": 0.4041206618927106,
+      "r_MAPK3_SynTrans_neur_adj": 0.05198384120061237,
+      "p_MAPK3_SynTrans_neur_adj": 0.6882268123731552,
+      "r_MAPK1_SynTrans_neur_adj": 0.3633278164390644,
+      "r_MAPK3_16pNeighbors_neur_adj": 0.5147211592090228,
+      "p_MAPK3_16pNeighbors_neur_adj": 1.8686344668199618e-05,
+      "r_after_top2_driver_removal": 0.3033335247045483,
+      "survives_driver_removal": true
+    }
+  ],
+  "empirical_outcome_label": "REPLICATED_WITHIN_LINEAGE",
+  "claim_ceiling": "TRANSCRIPTIONAL_COORDINATION_ONLY (not ERK1/2 kinase phosphorylation or mTORC1 translational flux)",
+  "bar_increment": 0
+}

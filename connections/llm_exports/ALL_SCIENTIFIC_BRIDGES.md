@@ -15,7 +15,7 @@
 ## BRIDGE-003: Innate Immunity, OAS-RNase L-RTCB RNA Repair, and Neuro-Systemic Inflammation
 - Tier: `K1_CANONICAL_CONVERGENT` | Priority: `98.0` | Ceiling: `L3_GENETIC_CAUSAL`
 - Summary: Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic autoimmunity with microglial activation and neuroinflammatory cascades in neurodegenerative suites.
-- Studies (30): 011DvI, 104BvU, 105BvK, 113CvAE, CONN03BvC, CONN04CvA, CONN05CvA, CONN05vC, 109EvB, 109EvU
+- Studies (30): 011DvI, 104BvU, 105BvK, 113CvAE, CONN03BvC, CONN04CvA, CONN05CvA, CONN05vC, CONN07AvI, 109EvB
 - Alternative explanations: MHC/HLA locus LD complexity confounding nearby immune gene signals; Shared viral exposure or medication status across autoimmune and CNS cohorts
 
 ## BRIDGE-004: Glutamatergic Excitotoxicity, ER Ca2+ Homeostasis, and Synaptic Resilience
@@ -31,9 +31,9 @@
 - Alternative explanations: Unequal male/female case-control ratios across public GEO and PGC3 cohorts; Hormonal replacement or age-at-menopause confounders not captured in metadata
 
 ## BRIDGE-006: ER Protein Quality Control, FOXRED2/TXNDC16, and 6-BrTrp Metabolic Stress
-- Tier: `K1_CANONICAL_CONVERGENT` | Priority: `82.0` | Ceiling: `L3_GENETIC_CAUSAL`
+- Tier: `K1_CANONICAL_CONVERGENT` | Priority: `86.0` | Ceiling: `L3_GENETIC_CAUSAL`
 - Summary: Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp metabolomics with proteostasis stress across neurodegenerative and metabolic studies.
-- Studies (13): 082AvG, 112DvU, CONN03Cv0, CONN03CvA, CONN03CvB, CONN03CvC, CONN03CvD, CONN03CvF, 112AvX, 108JvK
+- Studies (14): 082AvG, 112DvU, CONN03Cv0, CONN03CvA, CONN03CvB, CONN03CvC, CONN03CvD, CONN03CvF, CONN07AvQ, 112AvX
 - Alternative explanations: Pleiotropic metabolite QTLs driven by dietary or microbiome variation; Cross-reactivity in untargeted metabolomics annotation
 
 ## BRIDGE-007: Host Immunogenomics, Viral Restriction, and Cancer-HIV Molecular Compensation
@@ -78,7 +78,7 @@
 - Studies (10): ATLAS_V9, CONN02CvA, CONN02CvB, CONN02CvD, CONN02CvF, CONN02CvG, CONN02vE, CONN05CvB, CONN05CvF, CONN06CvF
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-014: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: IL7R <-> PDCD1 (Adamic-Adar=4.66)
+## BRIDGE-014: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: IL7R <-> PDCD1 (Adamic-Adar=4.63)
 - Tier: `K1_ESTABLISHED` | Priority: `82.3` | Ceiling: `L1_EXPLORATORY`
 - Summary: Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:IL7R, GENE:PDCD1 across 8 suites.
 - Studies (14): 108IvN, 108JvS, ATLAS_V9, CONN02CvA, CONN02CvB, CONN02CvD, CONN02CvF, CONN02CvG, CONN02vE, CONN04CvD
@@ -96,7 +96,7 @@
 - Studies (5): 108IvN, 108JvS, ATLAS_V9, CONN04CvD, CONN04CvG
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-017: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: GLP1R <-> PDCD1 (Adamic-Adar=3.43)
+## BRIDGE-017: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: GLP1R <-> PDCD1 (Adamic-Adar=3.40)
 - Tier: `K1_ESTABLISHED` | Priority: `82.3` | Ceiling: `L1_EXPLORATORY`
 - Summary: Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:GLP1R, GENE:PDCD1 across 7 suites.
 - Studies (9): 108IvN, 108JvS, ATLAS_V9, CONN02BvD, CONN02v0, CONN02vD, CONN04CvD, CONN04CvG, CONN05vE

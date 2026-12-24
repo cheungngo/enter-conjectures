@@ -1,0 +1,93 @@
+{
+  "study_id": "CONN07AvR",
+  "axis": "AXIS_V_PROTEOSTASIS_MITO_MAINTENANCE",
+  "priority": "P0",
+  "title": "Cross-Lineage Specificity Audit of SIRT5-CCT/TRiC Chaperonin Coordination Controlling for Biosynthetic Activity",
+  "origin": [
+    "CONN-00296",
+    "CONN04BvD",
+    "HYP-CONN07A-006"
+  ],
+  "datasets_analyzed": [
+    "GSE174367 (5 brain lineages, 18 donors)",
+    "GSE183852 (cardiomyocytes, 45 donors)",
+    "GSE252921 (cerebral endothelial, 20 donors)"
+  ],
+  "n_lineages_raw_fdr_lt_0_05": 4,
+  "n_lineages_biosynthetic_adj_fdr_lt_0_05": 1,
+  "lineage_results": [
+    {
+      "lineage": "GSE174367_Excitatory",
+      "n_donors": 18,
+      "r_sirt5_cct_raw": -0.5803265126926658,
+      "p_sirt5_cct_raw": 0.011571800655048606,
+      "r_sirt5_cct_biosynthetic_adj": -0.6463587742036182,
+      "p_sirt5_cct_biosynthetic_adj": 0.016984231924276443,
+      "r_sirt5_housekeeping_negctrl": 0.06310526541750562,
+      "lodo_sign_preserved": true
+    },
+    {
+      "lineage": "GSE174367_Inhibitory",
+      "n_donors": 18,
+      "r_sirt5_cct_raw": 0.9521340402080993,
+      "p_sirt5_cct_raw": 1.1918882849922855e-09,
+      "r_sirt5_cct_biosynthetic_adj": 0.772721082061729,
+      "p_sirt5_cct_biosynthetic_adj": 0.001956593172217464,
+      "r_sirt5_housekeeping_negctrl": 0.7819353450300368,
+      "lodo_sign_preserved": false
+    },
+    {
+      "lineage": "GSE174367_Astrocytes",
+      "n_donors": 18,
+      "r_sirt5_cct_raw": -0.2517533066903014,
+      "p_sirt5_cct_raw": 0.3135640710177495,
+      "r_sirt5_cct_biosynthetic_adj": -0.19512887469264178,
+      "p_sirt5_cct_biosynthetic_adj": 0.5229238814883574,
+      "r_sirt5_housekeeping_negctrl": -0.1643879768209609,
+      "lodo_sign_preserved": true
+    },
+    {
+      "lineage": "GSE174367_OPC",
+      "n_donors": 18,
+      "r_sirt5_cct_raw": -0.5226057845681903,
+      "p_sirt5_cct_raw": 0.026073665447244515,
+      "r_sirt5_cct_biosynthetic_adj": -0.23337121446012274,
+      "p_sirt5_cct_biosynthetic_adj": 0.442880639564184,
+      "r_sirt5_housekeeping_negctrl": -0.35757995215803373,
+      "lodo_sign_preserved": false
+    },
+    {
+      "lineage": "GSE174367_MatureOligo",
+      "n_donors": 18,
+      "r_sirt5_cct_raw": -0.5218233890598353,
+      "p_sirt5_cct_raw": 0.026338275935975375,
+      "r_sirt5_cct_biosynthetic_adj": 0.5722799980879933,
+      "p_sirt5_cct_biosynthetic_adj": 0.04097163385647694,
+      "r_sirt5_housekeeping_negctrl": -0.22461950521326465,
+      "lodo_sign_preserved": true
+    },
+    {
+      "lineage": "GSE183852_Cardiomyocytes",
+      "n_donors": 38,
+      "r_sirt5_cct_raw": -0.09269922495793044,
+      "p_sirt5_cct_raw": 0.5798925264462846,
+      "r_sirt5_cct_biosynthetic_adj": 0.007937700197611915,
+      "p_sirt5_cct_biosynthetic_adj": 0.9650311308405002,
+      "r_sirt5_housekeeping_negctrl": -0.07680481211626677,
+      "lodo_sign_preserved": false
+    },
+    {
+      "lineage": "GSE252921_CerebralEndothelial",
+      "n_donors": 20,
+      "r_sirt5_cct_raw": -0.056581454452953775,
+      "p_sirt5_cct_raw": 0.8127063376154483,
+      "r_sirt5_cct_biosynthetic_adj": 0.2863291927069175,
+      "p_sirt5_cct_biosynthetic_adj": 0.30085114914178623,
+      "r_sirt5_housekeeping_negctrl": 0.00543480424430598,
+      "lodo_sign_preserved": true
+    }
+  ],
+  "empirical_outcome_label": "CONTEXT_SPECIFIC",
+  "claim_ceiling": "CHAPERONIN_TRANSCRIPTIONAL_SPECIFICITY_AUDIT_ONLY",
+  "bar_increment": 0
+}

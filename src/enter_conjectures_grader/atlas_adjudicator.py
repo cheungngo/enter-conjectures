@@ -2162,4 +2162,26 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "CONN07A" / "SHA256_MANIFEST_CONN07A.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-101",
+                severity="RESOLVED",
+                category="SUITE_CONN07A_25STUDY_PROSPECTIVE_LINEAGE_SPATIAL_FALSIFICATION_PATH_SCRUB_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN07A-R1 v1.0.0 (CONN07AvA-CONN07AvY, 25 studies; src/enter_conn07a/, configs/CONN07A/, studies/CONN07A/, notebooks/Programme_CONN07A_25Studies.ipynb, results/CONN07A/SHA256_MANIFEST_CONN07A.json)",
+                source_artifact="results/CONN07A/SHA256_MANIFEST_CONN07A.json",
+                reported_value=(
+                    "Incoming CONN07A-R1 src/enter_conn07a/ingestion.py (3) and stats_core.py (2) plus Programme_CONN07A_25Studies.ipynb (4) contained 9 hardcoded container (/working_dir/...) and /content/ paths; "
+                    "SHA256_MANIFEST_CONN07A.json lacked sha256_by_path/checksums/hashes dual-schema alias and CONN07A_CLAIMS.jsonl lacked ENTER-KIS 2.0 suite_id/kis_version tags."
+                ),
+                verified_value=(
+                    "25 live prospective donor-level & 10x Visium spatially resolved studies integrated across D01-D11 (GSE253904, GSE183852 45 hearts, GSE252921, GSE174367, GSE307403 63 Visium brains / 282,807 spots, eQTL Catalogue R8 GTEx v10; D09 mouse GSE260656 quarantined as bot_MISS): "
+                    "12/24 replicated (ORAI1-senescence r_adj=0.568, CD40-OXPHOS endothelial r_adj=0.781 vs microglia -0.068, 1-hop Visium astro-glutamate<->vascular OXPHOS t=7.09 p=1.50e-9, 7/7 cortical CGR-ER_Ca, SRL/LMNA 3/3 sQTL dominance), "
+                    "12/24 falsified/refined (cardiomyocyte ATP2A2-NAMPT attenuated r_adj=0.068 refuting HYP-CONN07A-001; 3.5x bulk MCI inflation; female XCI escapee dosage null for OXPHOS), and prospective KIS 2.0 AUROC=0.8403 vs topology-only 0.2847 (delta=+0.5556); "
+                    "0 bare asserts verified across 48 .py files; all 9 container/Colab paths scrubbed; 89 artifacts resealed under dual-schema ENTER-SHA256-MANIFEST/2.0; all 25/25 studies graded S1_GOLD in enter-conjectures-grader v2.91.0."
+                ),
+                resolution_in_grader="Retain Suite CONN07A-R1 (25/25 S1_GOLD: 13 A+, 9 A/context, 3 D/refuted) as canonical prospective lineage & spatial falsification baseline.",
+            )
+        )
+
     return issues

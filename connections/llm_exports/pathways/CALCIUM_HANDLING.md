@@ -1,5 +1,5 @@
 # Pathway Context Pack: CALCIUM_HANDLING (`PATHWAY:CALCIUM_HANDLING`)
-- Studies: 10 | Suites: 8
+- Studies: 11 | Suites: 9
 
 ## Claims
 - `CLM-083FvA-000` (083FvA/083F): REPORTS_PRIMARY_FINDING `{'summary': 'SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance Training — Live 083F v2.0 empirical execution (4 datasets, 1 bot_MISS witnesses)', 'title': 'SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance Training'}`
@@ -22,3 +22,5 @@
 - `CLM-109EvN-001` (109EvN/109E): IMPLICATED_IN_STUDY_FINDING `{'study_id': '109EvN', 'summary': 'PASS (109E v1.0.0, ENTER-SIS 4.4, SUPPORTED)'}`
 - `CLM-110DvH-000` (110DvH/110D): REPORTS_PRIMARY_FINDING `{'summary': 'B_EXPLORATORY_DISEASE_MUSCLE (Rigor=A, bot_MISS=1)', 'title': 'ALS Skeletal Muscle, Nuclear-Pore, Calcium Handling and Neuromuscular Resilience'}`
 - `CLM-110DvH-001` (110DvH/110D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110DvH', 'summary': 'B_EXPLORATORY_DISEASE_MUSCLE (Rigor=A, bot_MISS=1)'}`
+- `CLM-CONN07AvD-000` (CONN07AvD/CONN07A): REPORTS_PRIMARY_FINDING `{'summary': 'Controlling for mitotic proliferation attenuates ORAI1-ODC1 in VSMCs from r=0.237 to r_adj=-0.049 (p=0.852); only 1 calcium-polyamine pair survives within-lineage mitotic control.', 'title': 'Calcium Handling vs Cell-Cycle Proliferation Confounding Across Carotid and Aortic VSMC Pseudobulk'}`
+- `CLM-CONN07AvD-001` (CONN07AvD/CONN07A): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN07AvD', 'summary': 'Controlling for mitotic proliferation attenuates ORAI1-ODC1 in VSMCs from r=0.237 to r_adj=-0.049 (p=0.852); only 1 calcium-polyamine pair survives within-lineage mitotic control.'}`

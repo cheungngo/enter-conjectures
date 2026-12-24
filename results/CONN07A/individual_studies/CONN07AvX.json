@@ -1,0 +1,113 @@
+{
+  "study_id": "CONN07AvX",
+  "axis": "AXIS_VI_SEX_QTL_NETWORK_RESILIENCE",
+  "priority": "P0",
+  "title": "Cross-Disease Five-Organelle Molecular Network Rewiring and Donor-Bootstrapped Molecular Coordination Index (MCI)",
+  "datasets_analyzed": [
+    "GSE183852 (45 hearts)",
+    "GSE174367 (18 PFC)",
+    "GSE252921 (18 cortex)",
+    "GSE307403 (63 dlPFC Visium)",
+    "GSE253904 (18 carotid plaques)"
+  ],
+  "heart_cardiomyocyte_vs_bulk_discordance": {
+    "Delta_MCI_cardiomyocyte": -0.05658233109881916,
+    "Delta_MCI_bulk_pseudo": -0.19908867300155525,
+    "sign_discordant": false
+  },
+  "mci_contrasts": [
+    {
+      "contrast": "Heart_DCM_vs_NonFailing_Cardiomyocyte",
+      "compartment": "CARDIOMYOCYTE",
+      "disease_group": "DCM",
+      "n_disease": 13,
+      "control_group": "Non-Failing",
+      "n_control": 25,
+      "n_eligible_edges": 10,
+      "MCI_disease": 0.1493202443998221,
+      "MCI_control": 0.20590257549864127,
+      "Delta_MCI_disease_minus_control": -0.05658233109881916,
+      "boot_ci95_low": -0.3562245831653446,
+      "boot_ci95_high": 0.28330614487854333,
+      "boot_p_value": 0.7292744899491648
+    },
+    {
+      "contrast": "Heart_DCM_vs_NonFailing_BulkPseudo",
+      "compartment": "BULK_PSEUDO",
+      "disease_group": "DCM",
+      "n_disease": 18,
+      "control_group": "Non-Failing",
+      "n_control": 27,
+      "n_eligible_edges": 10,
+      "MCI_disease": 0.3294243161248685,
+      "MCI_control": 0.5285129891264237,
+      "Delta_MCI_disease_minus_control": -0.19908867300155525,
+      "boot_ci95_low": -0.48084904751946245,
+      "boot_ci95_high": 0.11949776080423502,
+      "boot_p_value": 0.15719103308843782
+    },
+    {
+      "contrast": "PFC_AD_vs_Control_Excitatory_D05",
+      "compartment": "EX",
+      "disease_group": "AD",
+      "n_disease": 11,
+      "control_group": "Control",
+      "n_control": 7,
+      "n_eligible_edges": 10,
+      "MCI_disease": 0.5520284468460351,
+      "MCI_control": 0.1637040711914231,
+      "Delta_MCI_disease_minus_control": 0.38832437565461203,
+      "boot_ci95_low": -0.4183926676339677,
+      "boot_ci95_high": 1.0055621260697452,
+      "boot_p_value": 0.27513784309519285
+    },
+    {
+      "contrast": "Cortex_AD_vs_Control_Excitatory_D04",
+      "compartment": "Exc",
+      "disease_group": "AD",
+      "n_disease": 9,
+      "control_group": "Control",
+      "n_control": 9,
+      "n_eligible_edges": 10,
+      "MCI_disease": 0.37820660503328984,
+      "MCI_control": 0.5890060992031544,
+      "Delta_MCI_disease_minus_control": -0.21079949416986454,
+      "boot_ci95_low": -0.713818666863848,
+      "boot_ci95_high": 0.47205314582700697,
+      "boot_p_value": 0.508445903038456
+    },
+    {
+      "contrast": "dlPFC_SCZ_vs_Control_Visium_L5_D06",
+      "compartment": "L5",
+      "disease_group": "SCZ",
+      "n_disease": 32,
+      "control_group": "Control",
+      "n_control": 31,
+      "n_eligible_edges": 10,
+      "MCI_disease": 0.2842166265261724,
+      "MCI_control": 0.2303013200420815,
+      "Delta_MCI_disease_minus_control": 0.0539153064840909,
+      "boot_ci95_low": -0.1243784351797746,
+      "boot_ci95_high": 0.3109597008469682,
+      "boot_p_value": 0.6191904228591975
+    },
+    {
+      "contrast": "Carotid_Symptomatic_vs_Asymptomatic_VSMC_D02",
+      "compartment": "VSMC_ALL",
+      "disease_group": "Symptomatic",
+      "n_disease": 11,
+      "control_group": "Asymptomatic",
+      "n_control": 7,
+      "n_eligible_edges": 10,
+      "MCI_disease": 0.5285822748835468,
+      "MCI_control": 0.3074492030379427,
+      "Delta_MCI_disease_minus_control": 0.2211330718456041,
+      "boot_ci95_low": -0.48751386930901264,
+      "boot_ci95_high": 0.7629835137196691,
+      "boot_p_value": 0.47600591807063486
+    }
+  ],
+  "empirical_outcome_label": "CONTEXT_SPECIFIC",
+  "claim_ceiling": "EXPLORATORY_RESEARCH_COORDINATION_INDEX_ONLY (not a validated biomarker of physiological resilience, biological age, or clinical prognosis)",
+  "bar_increment": 0
+}

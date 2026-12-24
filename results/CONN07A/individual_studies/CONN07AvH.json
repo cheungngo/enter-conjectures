@@ -1,0 +1,351 @@
+{
+  "study_id": "CONN07AvH",
+  "axis": "AXIS_II_CARDIAC_COORDINATION",
+  "priority": "P1",
+  "title": "NAD Salvage, Alternative Synthesis, Consumption and Sirtuin Transcription Across Human Cardiac Cell States",
+  "datasets_analyzed": [
+    "GSE183852 (45 human LV donors)"
+  ],
+  "cardiomyocyte_nampt_vs_nmnat_steiger": {
+    "r_ATP2A2_NAMPT": 0.31547479501570524,
+    "r_ATP2A2_NMNAT123": -0.09560359119365111,
+    "r_NAMPT_NMNAT123": -0.20009691656585588,
+    "steiger_z": 1.5527621151592417,
+    "steiger_p": 0.1204799766137035
+  },
+  "module_lineage_matrix": [
+    {
+      "cell_type": "CARDIOMYOCYTE",
+      "nad_component": "NAMPT_SINGLE",
+      "n_genes_present": 1,
+      "n_donors": 38,
+      "r_with_ATP2A2": 0.3154747950157054,
+      "p_with_ATP2A2": 0.05368818088736288,
+      "r_with_CaTransport_module": 0.24579955788253718,
+      "p_with_CaTransport_module": 0.13687663515991316,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "CARDIOMYOCYTE",
+      "nad_component": "NAD_SALVAGE_NO_NAMPT",
+      "n_genes_present": 3,
+      "n_donors": 38,
+      "r_with_ATP2A2": -0.09560359119365111,
+      "p_with_ATP2A2": 0.5680243214519084,
+      "r_with_CaTransport_module": -0.02462635549229827,
+      "p_with_CaTransport_module": 0.883323015387291,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "CARDIOMYOCYTE",
+      "nad_component": "NAD_ALT_SYNTH",
+      "n_genes_present": 2,
+      "n_donors": 38,
+      "r_with_ATP2A2": 0.12726815741075542,
+      "p_with_ATP2A2": 0.4464000561696429,
+      "r_with_CaTransport_module": 0.14160904987564624,
+      "p_with_CaTransport_module": 0.39640352621564445,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "CARDIOMYOCYTE",
+      "nad_component": "NAD_CONSUMERS",
+      "n_genes_present": 2,
+      "n_donors": 38,
+      "r_with_ATP2A2": 0.13402522091729147,
+      "p_with_ATP2A2": 0.4224274119594327,
+      "r_with_CaTransport_module": 0.19727012727724208,
+      "p_with_CaTransport_module": 0.2351718063394433,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "CARDIOMYOCYTE",
+      "nad_component": "SIRTUINS",
+      "n_genes_present": 3,
+      "n_donors": 38,
+      "r_with_ATP2A2": 0.04669103284476476,
+      "p_with_ATP2A2": 0.7807361081815728,
+      "r_with_CaTransport_module": -0.126598414133733,
+      "p_with_CaTransport_module": 0.4488158498179771,
+      "lodo_sign_preserved": false
+    },
+    {
+      "cell_type": "FIBROBLAST",
+      "nad_component": "NAMPT_SINGLE",
+      "n_genes_present": 1,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.6170872374660117,
+      "p_with_ATP2A2": 6.341952737254149e-06,
+      "r_with_CaTransport_module": 0.6027204290094722,
+      "p_with_CaTransport_module": 1.180325669208804e-05,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "FIBROBLAST",
+      "nad_component": "NAD_SALVAGE_NO_NAMPT",
+      "n_genes_present": 3,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.7892053476968159,
+      "p_with_ATP2A2": 1.1884978527636803e-10,
+      "r_with_CaTransport_module": 0.8181922780025592,
+      "p_with_CaTransport_module": 6.7468240344002e-12,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "FIBROBLAST",
+      "nad_component": "NAD_ALT_SYNTH",
+      "n_genes_present": 2,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.6894405177325165,
+      "p_with_ATP2A2": 1.6280864782431402e-07,
+      "r_with_CaTransport_module": 0.7217921268070564,
+      "p_with_CaTransport_module": 2.204541667572827e-08,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "FIBROBLAST",
+      "nad_component": "NAD_CONSUMERS",
+      "n_genes_present": 2,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.7470133141019092,
+      "p_with_ATP2A2": 3.784197425618506e-09,
+      "r_with_CaTransport_module": 0.8027247763169612,
+      "p_with_CaTransport_module": 3.307328931371078e-11,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "FIBROBLAST",
+      "nad_component": "SIRTUINS",
+      "n_genes_present": 3,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.8528416120154922,
+      "p_with_ATP2A2": 1.0331540464186626e-13,
+      "r_with_CaTransport_module": 0.8744417772189886,
+      "p_with_CaTransport_module": 4.265249733735461e-15,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "ENDOTHELIAL",
+      "nad_component": "NAMPT_SINGLE",
+      "n_genes_present": 1,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.533452515123007,
+      "p_with_ATP2A2": 0.0001611031984022727,
+      "r_with_CaTransport_module": 0.5246943817162631,
+      "p_with_CaTransport_module": 0.0002155535265451609,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "ENDOTHELIAL",
+      "nad_component": "NAD_SALVAGE_NO_NAMPT",
+      "n_genes_present": 3,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.797394749685576,
+      "p_with_ATP2A2": 5.5394024842530834e-11,
+      "r_with_CaTransport_module": 0.7843066786143339,
+      "p_with_CaTransport_module": 1.8468345386752622e-10,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "ENDOTHELIAL",
+      "nad_component": "NAD_ALT_SYNTH",
+      "n_genes_present": 2,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.6119748899198767,
+      "p_with_ATP2A2": 7.938601817714604e-06,
+      "r_with_CaTransport_module": 0.6137740551453947,
+      "p_with_CaTransport_module": 7.338699220157639e-06,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "ENDOTHELIAL",
+      "nad_component": "NAD_CONSUMERS",
+      "n_genes_present": 2,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.5350769691549647,
+      "p_with_ATP2A2": 0.00015249910600713412,
+      "r_with_CaTransport_module": 0.6201374070941059,
+      "p_with_CaTransport_module": 5.536245286889038e-06,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "ENDOTHELIAL",
+      "nad_component": "SIRTUINS",
+      "n_genes_present": 3,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.8988593894683684,
+      "p_with_ATP2A2": 5.250715219504398e-17,
+      "r_with_CaTransport_module": 0.9031274825949204,
+      "p_with_CaTransport_module": 2.1709411926048055e-17,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "PERICYTE",
+      "nad_component": "NAMPT_SINGLE",
+      "n_genes_present": 1,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.4284166072239475,
+      "p_with_ATP2A2": 0.0033242124549652512,
+      "r_with_CaTransport_module": 0.45422265878005524,
+      "p_with_CaTransport_module": 0.0017229699959927704,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "PERICYTE",
+      "nad_component": "NAD_SALVAGE_NO_NAMPT",
+      "n_genes_present": 3,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.7636677467139116,
+      "p_with_ATP2A2": 1.0515429159421928e-09,
+      "r_with_CaTransport_module": 0.7347111773920445,
+      "p_with_CaTransport_module": 9.162627091844579e-09,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "PERICYTE",
+      "nad_component": "NAD_ALT_SYNTH",
+      "n_genes_present": 2,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.4327499552043801,
+      "p_with_ATP2A2": 0.0029873546013709697,
+      "r_with_CaTransport_module": 0.4575877003752178,
+      "p_with_CaTransport_module": 0.0015754688502797073,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "PERICYTE",
+      "nad_component": "NAD_CONSUMERS",
+      "n_genes_present": 2,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.7404845557801182,
+      "p_with_ATP2A2": 6.087688733156761e-09,
+      "r_with_CaTransport_module": 0.7561107209118263,
+      "p_with_CaTransport_module": 1.903885169413873e-09,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "PERICYTE",
+      "nad_component": "SIRTUINS",
+      "n_genes_present": 3,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.8464005245118241,
+      "p_with_ATP2A2": 2.4252008218044153e-13,
+      "r_with_CaTransport_module": 0.8650527402325568,
+      "p_with_CaTransport_module": 1.8232020420425282e-14,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "MYELOID",
+      "nad_component": "NAMPT_SINGLE",
+      "n_genes_present": 1,
+      "n_donors": 45,
+      "r_with_ATP2A2": -0.21082488965028678,
+      "p_with_ATP2A2": 0.16448625026490293,
+      "r_with_CaTransport_module": -0.22769030199461107,
+      "p_with_CaTransport_module": 0.13251735602596668,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "MYELOID",
+      "nad_component": "NAD_SALVAGE_NO_NAMPT",
+      "n_genes_present": 3,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.8372411340070965,
+      "p_with_ATP2A2": 7.64865250872366e-13,
+      "r_with_CaTransport_module": 0.7901441763147,
+      "p_with_CaTransport_module": 1.090776567017603e-10,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "MYELOID",
+      "nad_component": "NAD_ALT_SYNTH",
+      "n_genes_present": 2,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.8472089402337483,
+      "p_with_ATP2A2": 2.1835926019761382e-13,
+      "r_with_CaTransport_module": 0.833554444285994,
+      "p_with_CaTransport_module": 1.1906152873968677e-12,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "MYELOID",
+      "nad_component": "NAD_CONSUMERS",
+      "n_genes_present": 2,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.8514410683672619,
+      "p_with_ATP2A2": 1.2480204418828797e-13,
+      "r_with_CaTransport_module": 0.8522539269359015,
+      "p_with_CaTransport_module": 1.118663914036446e-13,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "MYELOID",
+      "nad_component": "SIRTUINS",
+      "n_genes_present": 3,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.9158597146162081,
+      "p_with_ATP2A2": 1.1951463688252124e-18,
+      "r_with_CaTransport_module": 0.9253555553672536,
+      "p_with_CaTransport_module": 1.0027624674363729e-19,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "BULK_PSEUDO",
+      "nad_component": "NAMPT_SINGLE",
+      "n_genes_present": 1,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.1009232190137375,
+      "p_with_ATP2A2": 0.5094786628503188,
+      "r_with_CaTransport_module": 0.06527821342629199,
+      "p_with_CaTransport_module": 0.6700845876119595,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "BULK_PSEUDO",
+      "nad_component": "NAD_SALVAGE_NO_NAMPT",
+      "n_genes_present": 3,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.7655774476302107,
+      "p_with_ATP2A2": 9.019171854956715e-10,
+      "r_with_CaTransport_module": 0.8098066273019072,
+      "p_with_CaTransport_module": 1.6261471303405667e-11,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "BULK_PSEUDO",
+      "nad_component": "NAD_ALT_SYNTH",
+      "n_genes_present": 2,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.2851377836562307,
+      "p_with_ATP2A2": 0.05762240579337454,
+      "r_with_CaTransport_module": 0.33761812519898676,
+      "p_with_CaTransport_module": 0.023321157873557343,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "BULK_PSEUDO",
+      "nad_component": "NAD_CONSUMERS",
+      "n_genes_present": 2,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.5600865821039963,
+      "p_with_ATP2A2": 6.315770385243477e-05,
+      "r_with_CaTransport_module": 0.5819397527363971,
+      "p_with_CaTransport_module": 2.7530583285365797e-05,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cell_type": "BULK_PSEUDO",
+      "nad_component": "SIRTUINS",
+      "n_genes_present": 3,
+      "n_donors": 45,
+      "r_with_ATP2A2": 0.783136005867031,
+      "p_with_ATP2A2": 2.048545679582222e-10,
+      "r_with_CaTransport_module": 0.8166794848863822,
+      "p_with_CaTransport_module": 7.933285143304732e-12,
+      "lodo_sign_preserved": true
+    }
+  ],
+  "empirical_outcome_label": "CONTEXT_SPECIFIC",
+  "claim_ceiling": "NAD_ASSOCIATED_TRANSCRIPTION_ONLY (not measured intracellular NAD+ concentration or NAD+/NADH redox ratio)",
+  "bar_increment": 0
+}

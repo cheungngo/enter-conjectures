@@ -1,0 +1,112 @@
+{
+  "study_id": "CONN07AvK",
+  "axis": "AXIS_III_NEUROVASCULAR_ASTROCYTIC",
+  "priority": "P0",
+  "title": "Intrinsic Astrocytic Coordination of Cystine/Glutamate Antiporter SLC7A11 with EAAT2 (SLC1A2) and Glutamine Cycle vs GPX4",
+  "origin": [
+    "CONN04BvC",
+    "TENS-0022",
+    "HYP-CONN07A-002"
+  ],
+  "datasets_analyzed": [
+    "GSE252921 (18 donors, 27,083 Astro nuclei)",
+    "GSE174367 (18 donors, 4,756 ASC nuclei)",
+    "GSE307403 (63 Visium dlPFC sections)"
+  ],
+  "dependent_correlation_steiger_audits": {
+    "GSE252921_Astro_18Donors": {
+      "n_donors": 18,
+      "r_SLC7A11_SLC1A2": -0.6350275514315619,
+      "r_SLC7A11_GPX4": 0.2080378326009232,
+      "r_SLC1A2_GPX4": -0.20014046960189472,
+      "steiger_z": -2.0510836904061094,
+      "steiger_p": 0.0402587973265269,
+      "slc1a2_exceeds_gpx4": false,
+      "driver_removal_top2": {
+        "top_drivers_removed": [
+          {
+            "gene": "SLC1A2",
+            "r_indiv": -0.6350275514315619
+          },
+          {
+            "gene": "GSS",
+            "r_indiv": -0.5840091177608818
+          }
+        ],
+        "n_remaining_genes": 6,
+        "r_full": -0.5852649182495735,
+        "p_full": 0.010722093800869487,
+        "r_after_driver_removal": -0.320786496065024,
+        "p_after_driver_removal": 0.19432152919163606,
+        "attenuation_fraction": 0.45189522545714655,
+        "survives_driver_removal": false,
+        "driver_dependent": true
+      }
+    },
+    "GSE174367_ASC_18Donors": {
+      "n_donors": 18,
+      "r_SLC7A11_SLC1A2": -0.1592426065365366,
+      "r_SLC7A11_GPX4": 0.1831803510707662,
+      "r_SLC1A2_GPX4": 0.28318870998795576,
+      "steiger_z": -1.0918045338218583,
+      "steiger_p": 0.27491902582796046,
+      "slc1a2_exceeds_gpx4": false,
+      "driver_removal_top2": {
+        "top_drivers_removed": [
+          {
+            "gene": "SLC38A3",
+            "r_indiv": 0.5086510716168707
+          },
+          {
+            "gene": "GCLM",
+            "r_indiv": 0.48936200685527353
+          }
+        ],
+        "n_remaining_genes": 6,
+        "r_full": 0.29950353388716283,
+        "p_full": 0.2272693019754983,
+        "r_after_driver_removal": 0.07002114103428853,
+        "p_after_driver_removal": 0.7824821981076951,
+        "attenuation_fraction": 0.7662092993511429,
+        "survives_driver_removal": false,
+        "driver_dependent": false
+      }
+    },
+    "GSE307403_L1_Astro_63Donors": {
+      "n_donors": 63,
+      "r_SLC7A11_SLC1A2": 0.6714051691700431,
+      "r_SLC7A11_GPX4": -0.19282572676289084,
+      "r_SLC1A2_GPX4": -0.11013713882748738,
+      "steiger_z": 4.374941837701234,
+      "steiger_p": 1.2146486017466896e-05,
+      "slc1a2_exceeds_gpx4": true,
+      "driver_removal_top2": {
+        "top_drivers_removed": [
+          {
+            "gene": "SLC1A2",
+            "r_indiv": 0.6714051691700431
+          },
+          {
+            "gene": "SLC1A3",
+            "r_indiv": 0.623477833181712
+          }
+        ],
+        "n_remaining_genes": 6,
+        "r_full": 0.6458970733158773,
+        "p_full": 1.0886827569472651e-08,
+        "r_after_driver_removal": 0.465854428109642,
+        "p_after_driver_removal": 0.00011926731858862301,
+        "attenuation_fraction": 0.27874819788536964,
+        "survives_driver_removal": true,
+        "driver_dependent": false
+      }
+    }
+  },
+  "spatial_neuronal_proximity_contrast_d06": {
+    "r_SLC7A11_SLC1A2_L2_3_neuronal": 0.8643579265083277,
+    "r_SLC7A11_SLC1A2_WhiteMatter": 0.7217855550148723
+  },
+  "empirical_outcome_label": "CONTEXT_SPECIFIC",
+  "claim_ceiling": "WITHIN_ASTROCYTE_TRANSCRIPTIONAL_COORDINATION_ONLY (does not measure glutamate uptake kinetics or intracellular GSH concentration)",
+  "bar_increment": 0
+}

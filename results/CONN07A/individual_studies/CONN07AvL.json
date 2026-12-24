@@ -1,0 +1,40 @@
+{
+  "study_id": "CONN07AvL",
+  "axis": "AXIS_III_NEUROVASCULAR_ASTROCYTIC",
+  "priority": "P1",
+  "title": "1-Hop Hexagonal Spatial Adjacency Coupling Between Astrocytic Glutamate Transport and Vascular OXPHOS Across 63 Human dlPFC Sections",
+  "origin": [
+    "CGR_ONE_HOP_COUPLING",
+    "CGR_SPATIAL_NEIGHBORHOOD"
+  ],
+  "datasets_analyzed": [
+    "GSE307403 (63 human dlPFC Visium sections: 32 SCZ, 31 Control; Hexagonal 1-hop graph + enter_spatial layer-restricted permutations)"
+  ],
+  "n_sections": 63,
+  "total_spots_analyzed": 282807,
+  "total_hex_edges": 1659200,
+  "primary_1hop_coupling": {
+    "mean_partial_r_layer_depth_neuronal_adj": 0.048724114933693746,
+    "median_partial_r": 0.044708886473952734,
+    "ttest_vs_zero_t": 7.090233495746482,
+    "ttest_vs_zero_p": 1.500560940394763e-09,
+    "n_sections_layer_perm_p_lt_0_05": 45
+  },
+  "negative_controls": {
+    "mean_r_nonneighbor_matched_layer": -0.002256333305545397,
+    "paired_t_1hop_vs_nonneighbor": 6.898626949897705,
+    "paired_p_1hop_vs_nonneighbor": 3.219506103876932e-09,
+    "mean_r_housekeeping_1hop_negctrl": 0.06231820583818897,
+    "paired_t_1hop_vs_housekeeping": -1.8752246620113908,
+    "paired_p_1hop_vs_housekeeping": 0.0654730087281449
+  },
+  "scz_vs_control_contrast": {
+    "mean_partial_r_scz": 0.058931596876412154,
+    "mean_partial_r_control": 0.03818735937991988,
+    "welch_t_scz_vs_ctrl": 1.5345901125914514,
+    "p_scz_vs_ctrl": 0.1301098052107603
+  },
+  "empirical_outcome_label": "REPLICATED_SPATIALLY",
+  "claim_ceiling": "VISIUM_55UM_SPOT_NEIGHBORHOOD_ASSOCIATION_ONLY (does not demonstrate direct intercellular metabolite flux)",
+  "bar_increment": 0
+}

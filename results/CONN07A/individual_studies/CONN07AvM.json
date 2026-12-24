@@ -1,0 +1,263 @@
+{
+  "study_id": "CONN07AvM",
+  "axis": "AXIS_IV_CGR_SPATIAL_GENOMICS",
+  "priority": "P0",
+  "title": "Spatial Cortical-Layer Glutamatergic (NMDA/AMPA)-ER Calcium Transcriptional Coordination and Schizophrenia Diagnosis Interaction",
+  "origin": [
+    "CGR01_NMDA_AMPA",
+    "CONN04BvB",
+    "CONN04BvD",
+    "HYP-CONN07A-003"
+  ],
+  "datasets_analyzed": [
+    "GSE307403 (63 dlPFC Visium sections: 32 SCZ, 31 Control)",
+    "GSE174367 (18 PFC snRNA-seq donors)",
+    "GSE252921 (18 cortical snRNA-seq donors)"
+  ],
+  "cgr_v2_backbone_provenance": {
+    "imported_from": "cgr_v2_synapse_ledger.json (GO:0035235 + GO:0060291)",
+    "seed_panel_coverage": {
+      "panel_name": "CGR_NMDA_AMPA",
+      "n_requested": 9,
+      "n_present": 9,
+      "present_genes": [
+        "GRIN1",
+        "GRIN2A",
+        "GRIN2B",
+        "GRIN2C",
+        "GRIN2D",
+        "GRIA1",
+        "GRIA2",
+        "GRIA3",
+        "GRIA4"
+      ],
+      "missing_genes": [],
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "cgr_v2_panel_coverage": {
+      "panel_name": "CGRv2_GO0035235_0060291",
+      "n_requested": 27,
+      "n_present": 27,
+      "present_genes": [
+        "CDK5R1",
+        "CLN3",
+        "CPEB4",
+        "GRIA2",
+        "GRIN1",
+        "GRIN2A",
+        "GRIN2B",
+        "GRIN2C",
+        "GRIN2D",
+        "GRIN3A",
+        "GRIN3B",
+        "PTK2B",
+        "FOXM1",
+        "NFATC4",
+        "NOL3",
+        "NPTN",
+        "PLK2",
+        "PRKCZ",
+        "RGS14",
+        "SHANK2",
+        "SLC24A1",
+        "SLC24A2",
+        "SLC8A2",
+        "SLC8A3",
+        "STX4",
+        "TSHZ3",
+        "VAMP2"
+      ],
+      "missing_genes": [],
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    }
+  },
+  "primary_endpoint_beta3_cgr_x_diagnosis": {
+    "status": "OK",
+    "n_obs": 441,
+    "n_clusters": 63,
+    "beta_x": 0.5943282556816583,
+    "se_x": 0.12351267461401474,
+    "p_x": 9.952130582471723e-06,
+    "beta_group": -0.19135290347968648,
+    "p_group": 0.09254055648627729,
+    "beta_interaction": -0.024794377211288538,
+    "se_interaction": 0.08820887575402539,
+    "p_interaction": 0.7795795397815727,
+    "df_interaction_cr2": 62.0,
+    "variance_kind": "CR2",
+    "bar_increment": 0
+  },
+  "cgr_v2_backbone_beta3_cgr_x_diagnosis": {
+    "status": "OK",
+    "n_obs": 441,
+    "n_clusters": 63,
+    "beta_x": 0.5568445309017394,
+    "se_x": 0.11179647935777275,
+    "p_x": 5.357832977529534e-06,
+    "beta_group": -0.22329447998056415,
+    "p_group": 0.04671214355375464,
+    "beta_interaction": 0.015012241238383371,
+    "se_interaction": 0.08821494669088904,
+    "p_interaction": 0.8654242725848122,
+    "df_interaction_cr2": 62.0,
+    "variance_kind": "CR2",
+    "bar_increment": 0
+  },
+  "n_cortical_domains_fdr_lt_0_05_after_neuronal_adjustment": 7,
+  "cortical_domain_breakdown": [
+    {
+      "cortical_domain": "L1_ASTRO",
+      "n_donors": 63,
+      "r_raw": 0.7700284348698828,
+      "p_raw": 1.6249244703160524e-13,
+      "r_neuronal_dx_adj": 0.6022147945214467,
+      "p_neuronal_dx_adj": 2.831889901493562e-07,
+      "beta3_scz_interaction": -0.05617953697212566,
+      "p_beta3_scz_interaction": 0.7221175847513168,
+      "r_after_top3_driver_removal": 0.6342786981086999,
+      "p_after_top3_driver_removal": 2.3879747814066228e-08,
+      "survives_top3_driver_removal": true
+    },
+    {
+      "cortical_domain": "L2_3",
+      "n_donors": 63,
+      "r_raw": 0.801681742783431,
+      "p_raw": 2.934153159464545e-15,
+      "r_neuronal_dx_adj": 0.7354279181639474,
+      "p_neuronal_dx_adj": 1.478504697209646e-11,
+      "beta3_scz_interaction": -0.00034406193556350703,
+      "p_beta3_scz_interaction": 0.9982176791664628,
+      "r_after_top3_driver_removal": 0.6237278443211445,
+      "p_after_top3_driver_removal": 4.7394357751096347e-08,
+      "survives_top3_driver_removal": true
+    },
+    {
+      "cortical_domain": "L4",
+      "n_donors": 63,
+      "r_raw": 0.7983088468023892,
+      "p_raw": 4.6536370796412365e-15,
+      "r_neuronal_dx_adj": 0.6764631696384013,
+      "p_neuronal_dx_adj": 2.1813595486713232e-09,
+      "beta3_scz_interaction": -0.3137950082989875,
+      "p_beta3_scz_interaction": 0.034683507939492195,
+      "r_after_top3_driver_removal": 0.6099543818514169,
+      "p_after_top3_driver_removal": 1.1170369641878085e-07,
+      "survives_top3_driver_removal": true
+    },
+    {
+      "cortical_domain": "L5",
+      "n_donors": 63,
+      "r_raw": 0.7800052169399168,
+      "p_raw": 4.9259699225614617e-14,
+      "r_neuronal_dx_adj": 0.6279107768064741,
+      "p_neuronal_dx_adj": 6.076115937173304e-08,
+      "beta3_scz_interaction": 0.02658899650142011,
+      "p_beta3_scz_interaction": 0.8552342310477277,
+      "r_after_top3_driver_removal": 0.5439702691354162,
+      "p_after_top3_driver_removal": 4.069837276527054e-06,
+      "survives_top3_driver_removal": true
+    },
+    {
+      "cortical_domain": "L6",
+      "n_donors": 63,
+      "r_raw": 0.7030468831096043,
+      "p_raw": 1.3277211524357857e-10,
+      "r_neuronal_dx_adj": 0.5650253499265246,
+      "p_neuronal_dx_adj": 2.097004670015746e-06,
+      "beta3_scz_interaction": -0.01122022830015749,
+      "p_beta3_scz_interaction": 0.9456726222025635,
+      "r_after_top3_driver_removal": 0.4247549996006938,
+      "p_after_top3_driver_removal": 0.0005209608108519512,
+      "survives_top3_driver_removal": true
+    },
+    {
+      "cortical_domain": "GW_BOUNDARY",
+      "n_donors": 63,
+      "r_raw": 0.8802772869815926,
+      "p_raw": 2.037265743674938e-21,
+      "r_neuronal_dx_adj": 0.3713504289277994,
+      "p_neuronal_dx_adj": 0.0032140766752602103,
+      "beta3_scz_interaction": 0.060298070021301234,
+      "p_beta3_scz_interaction": 0.6315971387580811,
+      "r_after_top3_driver_removal": 0.8377406980103183,
+      "p_after_top3_driver_removal": 1.1312663801753054e-17,
+      "survives_top3_driver_removal": true
+    },
+    {
+      "cortical_domain": "WM",
+      "n_donors": 63,
+      "r_raw": 0.8222995118778029,
+      "p_raw": 1.4243867477612048e-16,
+      "r_neuronal_dx_adj": 0.3900603321110963,
+      "p_neuronal_dx_adj": 0.0018865197186258844,
+      "beta3_scz_interaction": 0.033839887538682716,
+      "p_beta3_scz_interaction": 0.8053503709485468,
+      "r_after_top3_driver_removal": 0.7477651477110746,
+      "p_after_top3_driver_removal": 1.902125938945173e-12,
+      "survives_top3_driver_removal": true
+    }
+  ],
+  "single_nucleus_excitatory_replication": {
+    "GSE174367_PFC_Excitatory_18Donors": {
+      "n_obs": 18,
+      "n_donors": 18,
+      "status": "OK",
+      "r_raw": -0.47068874022258766,
+      "p_raw": 0.048673993490785786,
+      "ci95_raw": [
+        -0.7686480341788671,
+        -0.004894160777024641
+      ],
+      "spearman_rho": -0.48606811145510836,
+      "spearman_p": 0.040833484782080216,
+      "r_adj": -0.47068874022258766,
+      "p_adj": 0.048673993490785786,
+      "ci95_adj": [
+        -0.7686480341788671,
+        -0.004894160777024641
+      ],
+      "lodo_min_r": -0.5353930007952138,
+      "lodo_max_r": -0.38169083346316657,
+      "lodo_max_abs_shift": 0.0889979067594211,
+      "lodo_sign_preserved": true,
+      "tost_equivalence": {
+        "tost_p": 0.838841952542226,
+        "equivalent_to_null": false,
+        "bound_r": 0.25
+      }
+    },
+    "GSE252921_Cortical_Excitatory_18Donors": {
+      "n_obs": 18,
+      "n_donors": 18,
+      "status": "OK",
+      "r_raw": -0.3693259190728982,
+      "p_raw": 0.13146583725786956,
+      "ci95_raw": [
+        -0.71321782636133,
+        0.11786776562785113
+      ],
+      "spearman_rho": -0.3353973168214654,
+      "spearman_p": 0.17363506116754215,
+      "r_adj": -0.3693259190728982,
+      "p_adj": 0.13146583725786956,
+      "ci95_adj": [
+        -0.71321782636133,
+        0.11786776562785113
+      ],
+      "lodo_min_r": -0.6310330121445432,
+      "lodo_max_r": -0.17310069756585364,
+      "lodo_max_abs_shift": 0.261707093071645,
+      "lodo_sign_preserved": true,
+      "tost_equivalence": {
+        "tost_p": 0.6957174320552961,
+        "equivalent_to_null": false,
+        "bound_r": 0.25
+      }
+    }
+  },
+  "empirical_outcome_label": "REPLICATED_SPATIALLY",
+  "claim_ceiling": "SPATIAL_AND_LINEAGE_TRANSCRIPTIONAL_COUPLING_ONLY (does not measure postsynaptic Ca2+ transients or NMDAR conductance)",
+  "bar_increment": 0
+}

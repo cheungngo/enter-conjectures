@@ -1,0 +1,140 @@
+{
+  "study_id": "CONN07AvB",
+  "axis": "AXIS_I_VASCULAR_VSMC",
+  "priority": "P0",
+  "title": "Cellular Dissection of the 7q22.3 Regulatory Locus (CCDC71L, PRKAR2B, PIK3CG) Across Carotid Plaque Lineages",
+  "origin": [
+    "CONN05BvA",
+    "CONN05BvF",
+    "BRIDGE-005"
+  ],
+  "datasets_analyzed": [
+    "GSE253904 (N=18 carotid patients)",
+    "GSE224273 (N=6 carotid patients)"
+  ],
+  "d09_gse260656_quarantine": "bot_MISS[SPECIES_MISMATCH_MUS_MUSCULUS_ONLY]",
+  "cell_type_specificity_indices": {
+    "GSE253904_Carotid_18Donors": {
+      "CCDC71L": {
+        "tau_specificity": 0.08248284766027383,
+        "dominant_lineage": "FIBROBLAST",
+        "lineage_means": {
+          "VSMC_CONTRACTILE": 5.52583524628662,
+          "VSMC_MODULATED": 5.353051329014866,
+          "FIBROBLAST": 5.749859329083446,
+          "ENDOTHELIAL": 5.3450897946724725,
+          "MACROPHAGE": 4.918466489510851,
+          "T_CELL": 5.235529930388449
+        }
+      },
+      "PRKAR2B": {
+        "tau_specificity": 0.26300741161871455,
+        "dominant_lineage": "MACROPHAGE",
+        "lineage_means": {
+          "VSMC_CONTRACTILE": 2.690727797361796,
+          "VSMC_MODULATED": 3.0565537780340084,
+          "FIBROBLAST": 2.6258078013493553,
+          "ENDOTHELIAL": 2.993515537418251,
+          "MACROPHAGE": 3.535636420808034,
+          "T_CELL": 1.6620842725688723
+        }
+      },
+      "PIK3CG": {
+        "tau_specificity": 0.39871923942162324,
+        "dominant_lineage": "MACROPHAGE",
+        "lineage_means": {
+          "VSMC_CONTRACTILE": 1.8836156935668658,
+          "VSMC_MODULATED": 4.04521279187102,
+          "FIBROBLAST": 1.4851393953931873,
+          "ENDOTHELIAL": 3.878942486137519,
+          "MACROPHAGE": 5.318037943020595,
+          "T_CELL": 4.695259128851858
+        }
+      },
+      "ORAI1": {
+        "tau_specificity": 0.29299347884099464,
+        "dominant_lineage": "T_CELL",
+        "lineage_means": {
+          "VSMC_CONTRACTILE": 3.0913665062150377,
+          "VSMC_MODULATED": 4.551742573260046,
+          "FIBROBLAST": 3.446909391485191,
+          "ENDOTHELIAL": 5.3471820346469805,
+          "MACROPHAGE": 5.223606395624504,
+          "T_CELL": 6.127470186759496
+        }
+      }
+    },
+    "GSE224273_Carotid_6Donors": {
+      "CCDC71L": {
+        "tau_specificity": 0.23682059480352535,
+        "dominant_lineage": "FIBROBLAST",
+        "lineage_means": {
+          "VSMC_CONTRACTILE": 2.825981673131457,
+          "VSMC_MODULATED": 3.2460055521977083,
+          "FIBROBLAST": 4.2799448074741235,
+          "ENDOTHELIAL": 3.892386345972378,
+          "MACROPHAGE": 3.0071251057276034,
+          "T_CELL": 3.360329985180062
+        }
+      },
+      "PRKAR2B": {
+        "tau_specificity": 0.6157515470417202,
+        "dominant_lineage": "MACROPHAGE",
+        "lineage_means": {
+          "VSMC_CONTRACTILE": 0.2562679498850528,
+          "VSMC_MODULATED": 0.9570421862703729,
+          "FIBROBLAST": 1.2571230658565893,
+          "ENDOTHELIAL": 2.4974594832015446,
+          "MACROPHAGE": 2.80837886046551,
+          "T_CELL": 0.4276834770594862
+        }
+      },
+      "PIK3CG": {
+        "tau_specificity": 0.2914271408712194,
+        "dominant_lineage": "T_CELL",
+        "lineage_means": {
+          "VSMC_CONTRACTILE": 2.893030671528914,
+          "VSMC_MODULATED": 2.2062269532074454,
+          "FIBROBLAST": 1.5511451170114559,
+          "ENDOTHELIAL": 2.3982968858304705,
+          "MACROPHAGE": 3.07222047498405,
+          "T_CELL": 3.421220541093122
+        }
+      },
+      "ORAI1": {
+        "tau_specificity": 0.22333793440088145,
+        "dominant_lineage": "T_CELL",
+        "lineage_means": {
+          "VSMC_CONTRACTILE": 4.4140924534441295,
+          "VSMC_MODULATED": 4.049613192652662,
+          "FIBROBLAST": 3.6039407484388932,
+          "ENDOTHELIAL": 4.591853622312419,
+          "MACROPHAGE": 4.7548895562906,
+          "T_CELL": 5.514467751587585
+        }
+      }
+    }
+  },
+  "disease_state_interactions": {
+    "CCDC71L_x_Symptomatic_on_ORAI1": {
+      "status": "OK_DONOR_LEVEL_OLS",
+      "n_obs": 18,
+      "n_clusters": 18,
+      "beta_x": -2.4038539013682207,
+      "se_x": 1.2280409619949713,
+      "p_x": 0.07053263530162548,
+      "beta_group": 0.6736403357007502,
+      "p_group": 0.3356730885527973,
+      "beta_interaction": 2.4052638969722477,
+      "se_interaction": 1.25363303079481,
+      "p_interaction": 0.07565352432848411,
+      "df_interaction_cr2": 14.0,
+      "variance_kind": "DONOR_LEVEL_EXACT",
+      "bar_increment": 0
+    }
+  },
+  "cellular_compartmentalization_confirmed": false,
+  "empirical_outcome_label": "CONTEXT_SPECIFIC",
+  "claim_ceiling": "CELLULAR_EXPRESSION_COMPARTMENTALIZATION_ONLY (does not establish causal genetic effector mediation at 7q22.3)",
+  "bar_increment": 0
+}

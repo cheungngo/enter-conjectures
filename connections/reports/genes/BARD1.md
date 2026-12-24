@@ -1,7 +1,7 @@
 # GENE Dossier: BARD1
 
 - **Canonical ID:** `GENE:BARD1`
-- **Studies:** 10 | **Suites:** 9
+- **Studies:** 11 | **Suites:** 10
 
 ## Linked Atomic Claims
 - `CLM-083FvM-000` (`083FvM` / `083F`): REPORTS_PRIMARY_FINDING `{'summary': 'Amphibian BRCA1-BARD1 Comparative Genomic & Annotation Completeness Audit (Explicit Evidence Categories) — Live 083F v2.0 empirical execution (2 datasets, 1 bot_MISS witnesses)', 'title': 'Amphibian BRCA1-BARD1 Comparative Genomic & Annotation Completeness Audit (Explicit Evidence Categories)'}`
@@ -22,5 +22,5 @@
 - `CLM-CONN04CvF-001` (`CONN04CvF` / `CONN04C`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN04CvF', 'summary': 'Formal 6-axis ENTER-KIS 2.0 closure of HYP-EC-0024 (BARD1) & HYP-EC-0025 (BRCA1): BRCA1 prolif rho drops +0.733 (mitotic) -> +0.079 (CNS, delta=+0.653) while preserving BRCA1<->BARD1 (+0.522) and negative OXPHOS (-0.517)'}`
 - `CLM-CONN06vD-000` (`CONN06vD` / `CONN06`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN06 (CONN06vD, Proliferation & KIS-1.1 Governance): SUPPORTED (bot_MISS=0)', 'title': 'BRCA1-BARD1 Non-Oncologic Somatic Resilience vs Mitotic Spillover (CONN-00238, TENS-0007/0008)'}`
 - `CLM-CONN06vD-001` (`CONN06vD` / `CONN06`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN06vD', 'summary': 'Suite CONN06 (CONN06vD, Proliferation & KIS-1.1 Governance): SUPPORTED (bot_MISS=0)'}`
-- `CLM-EGC-sci-v17-01-entergeno-000` (`EGC-sci-v17-01-entergeno` / `ENTERGENO3`): REPORTS_PRIMARY_FINDING `{'summary': 'Amphibian BRCA1/BARD1/NBR1 Homeolog + Synonym Re-Run (109A/109B/109CvS) [EMPIRICAL_DEPOSITED_REPLAY, R6]', 'title': 'Amphibian BRCA1/BARD1/NBR1 Homeolog + Synonym Re-Run (109A/109B/109CvS)'}`
-- `CLM-EGC-sci-v17-01-entergeno-001` (`EGC-sci-v17-01-entergeno` / `ENTERGENO3`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'EGC-sci-v17-01-entergeno', 'summary': 'Amphibian BRCA1/BARD1/NBR1 Homeolog + Synonym Re-Run (109A/109B/109CvS) [EMPIRICAL_DEPOSITED_REPLAY, R6]'}`
+- `CLM-CONN07AvS-000` (`CONN07AvS` / `CONN07A`): REPORTS_PRIMARY_FINDING `{'summary': 'Subdividing DNA repair resolves LINK-19 confounding: post-mitotic neurons and cardiomyocytes preserve BER/NER/mtDNA-OXPHOS coupling (5 hits; EX BER r_adj=0.558, p=0.0199), whereas BRCA1/BARD1/RAD51 HR tracks mitotic cycling.', 'title': 'Subtype-Resolved DNA Repair (BER, NER, Replication-Coupled HR, mtDNA Maintenance) Coupling with OXPHOS in Post-Mitotic vs Proliferative Cell'}`
+- `CLM-CONN07AvS-001` (`CONN07AvS` / `CONN07A`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN07AvS', 'summary': 'Subdividing DNA repair resolves LINK-19 confounding: post-mitotic neurons and cardiomyocytes preserve BER/NER/mtDNA-OXPHOS coupling (5 hits; EX BER r_adj=0.558, p=0.0199), whereas BRCA1/BARD1/RAD51 HR tracks mitotic cycl'}`

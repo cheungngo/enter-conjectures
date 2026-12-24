@@ -1,6 +1,6 @@
 # BRIDGE-013: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for IL7R
 
-- **Source Connection:** `CONN-00416` (`LINK-25`)
+- **Source Connection:** `CONN-00422` (`LINK-25`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.36` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 

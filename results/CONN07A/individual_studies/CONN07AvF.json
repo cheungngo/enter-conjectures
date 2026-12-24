@@ -1,0 +1,183 @@
+{
+  "study_id": "CONN07AvF",
+  "axis": "AXIS_II_CARDIAC_COORDINATION",
+  "priority": "P0",
+  "title": "SRL-LMNA Striated-Muscle Splicing vs Total Gene-Expression Regulatory Architecture (eQTL Catalogue R8 GTEx v10)",
+  "origin": [
+    "CONN02BvC",
+    "CONN01BvB",
+    "EC-001"
+  ],
+  "datasets_analyzed": [
+    "eQTL Catalogue R8 GTEx v10 (QTD000256/260 Heart LV, QTD000251/255 Heart AA, QTD000281/285 Skeletal Muscle)",
+    "GSE183852 (45 hearts 3' sn/scRNA-seq)"
+  ],
+  "single_nucleus_3prime_junction_audit": "bot_MISS[SPLICE_JUNCTION_NOT_RETAINED] \u2014 3' droplet sn/scRNA-seq in GSE183852 measures total gene UMI abundance only and is not treated as splice-junction evidence.",
+  "d03_cardiomyocyte_total_srl_lmna_coexpression": {
+    "n_obs": 38,
+    "n_donors": 38,
+    "status": "OK",
+    "r_raw": 0.27981192582393866,
+    "p_raw": 0.08886194432299124,
+    "ci95_raw": [
+      -0.04378835043962346,
+      0.5502727176196914
+    ],
+    "spearman_rho": 0.2710362184046395,
+    "spearman_p": 0.0997762466012304,
+    "r_adj": 0.27981192582393866,
+    "p_adj": 0.08886194432299124,
+    "ci95_adj": [
+      -0.04378835043962346,
+      0.5502727176196914
+    ],
+    "lodo_min_r": 0.2310711774214853,
+    "lodo_max_r": 0.3268019944969895,
+    "lodo_max_abs_shift": 0.04874074840245335,
+    "lodo_sign_preserved": true,
+    "tost_equivalence": {
+      "tost_p": 0.5752279968300049,
+      "equivalent_to_null": false,
+      "bound_r": 0.25
+    }
+  },
+  "cross_tissue_regulatory_sharing": [
+    {
+      "gene": "SRL",
+      "lv_dominance": "SPLICING_DOMINANT",
+      "aa_dominance": "SPLICING_DOMINANT",
+      "muscle_dominance": "SPLICING_DOMINANT",
+      "sqtl_cs_overlap_LV_vs_Muscle": 1,
+      "sqtl_cs_overlap_LV_vs_Atrial": 2,
+      "eqtl_cs_overlap_LV_vs_Muscle": 0
+    },
+    {
+      "gene": "LMNA",
+      "lv_dominance": "SPLICING_DOMINANT",
+      "aa_dominance": "SPLICING_DOMINANT",
+      "muscle_dominance": "SPLICING_DOMINANT",
+      "sqtl_cs_overlap_LV_vs_Muscle": 1,
+      "sqtl_cs_overlap_LV_vs_Atrial": 1,
+      "eqtl_cs_overlap_LV_vs_Muscle": 0
+    },
+    {
+      "gene": "ATP2A2",
+      "lv_dominance": "NO_SIGNIFICANT_CIS_QTL",
+      "aa_dominance": "NO_SIGNIFICANT_CIS_QTL",
+      "muscle_dominance": "bot_MISS[SPLICE_JUNCTION_NOT_RETAINED]",
+      "sqtl_cs_overlap_LV_vs_Muscle": 0,
+      "sqtl_cs_overlap_LV_vs_Atrial": 0,
+      "eqtl_cs_overlap_LV_vs_Muscle": 0
+    },
+    {
+      "gene": "PLN",
+      "lv_dominance": "NO_SIGNIFICANT_CIS_QTL",
+      "aa_dominance": "DUAL_REGULATED",
+      "muscle_dominance": "DUAL_REGULATED",
+      "sqtl_cs_overlap_LV_vs_Muscle": 0,
+      "sqtl_cs_overlap_LV_vs_Atrial": 0,
+      "eqtl_cs_overlap_LV_vs_Muscle": 0
+    },
+    {
+      "gene": "RYR2",
+      "lv_dominance": "DUAL_REGULATED",
+      "aa_dominance": "NO_SIGNIFICANT_CIS_QTL",
+      "muscle_dominance": "NO_SIGNIFICANT_CIS_QTL",
+      "sqtl_cs_overlap_LV_vs_Muscle": 0,
+      "sqtl_cs_overlap_LV_vs_Atrial": 0,
+      "eqtl_cs_overlap_LV_vs_Muscle": 0
+    },
+    {
+      "gene": "CASQ2",
+      "lv_dominance": "bot_MISS[SPLICE_JUNCTION_NOT_RETAINED]",
+      "aa_dominance": "bot_MISS[SPLICE_JUNCTION_NOT_RETAINED]",
+      "muscle_dominance": "bot_MISS[SPLICE_JUNCTION_NOT_RETAINED]",
+      "sqtl_cs_overlap_LV_vs_Muscle": 0,
+      "sqtl_cs_overlap_LV_vs_Atrial": 0,
+      "eqtl_cs_overlap_LV_vs_Muscle": 0
+    },
+    {
+      "gene": "ZMPSTE24",
+      "lv_dominance": "NO_SIGNIFICANT_CIS_QTL",
+      "aa_dominance": "NO_SIGNIFICANT_CIS_QTL",
+      "muscle_dominance": "SPLICING_DOMINANT",
+      "sqtl_cs_overlap_LV_vs_Muscle": 0,
+      "sqtl_cs_overlap_LV_vs_Atrial": 0,
+      "eqtl_cs_overlap_LV_vs_Muscle": 0
+    },
+    {
+      "gene": "NUP93",
+      "lv_dominance": "SPLICING_DOMINANT",
+      "aa_dominance": "SPLICING_DOMINANT",
+      "muscle_dominance": "SPLICING_DOMINANT",
+      "sqtl_cs_overlap_LV_vs_Muscle": 4,
+      "sqtl_cs_overlap_LV_vs_Atrial": 5,
+      "eqtl_cs_overlap_LV_vs_Muscle": 0
+    }
+  ],
+  "exact_wakefield_abf_colocalization": [
+    {
+      "comparison": "SRL_HeartLV_sQTL_vs_Muscle_sQTL",
+      "gene": "SRL",
+      "trait1": "16:4204634:4206727:clu_1869_-",
+      "trait2": "16:4204634:4206727:clu_1713_-",
+      "n_shared_variants": 2307,
+      "pp_h4_p12_1e5": 0.0,
+      "pp_h4_grid": {
+        "1e-06": 0.0,
+        "1e-05": 0.0,
+        "0.0001": 0.0
+      },
+      "max_delta_pp_h4": 0.0,
+      "prior_sensitive_hyp_ec_0009": false
+    },
+    {
+      "comparison": "SRL_HeartLV_sQTL_vs_HeartLV_eQTL",
+      "gene": "SRL",
+      "trait1": "16:4204634:4206727:clu_1869_-",
+      "trait2": "ENSG00000185739",
+      "n_shared_variants": 2331,
+      "pp_h4_p12_1e5": 0.0,
+      "pp_h4_grid": {
+        "1e-06": 0.0,
+        "1e-05": 0.0,
+        "0.0001": 0.0
+      },
+      "max_delta_pp_h4": 0.0,
+      "prior_sensitive_hyp_ec_0009": false
+    },
+    {
+      "comparison": "LMNA_HeartLV_sQTL_vs_Muscle_sQTL",
+      "gene": "LMNA",
+      "trait1": "1:156137743:156138488:clu_44670_+",
+      "trait2": "1:156137743:156138488:clu_41692_+",
+      "n_shared_variants": 1165,
+      "pp_h4_p12_1e5": 0.0,
+      "pp_h4_grid": {
+        "1e-06": 0.0,
+        "1e-05": 0.0,
+        "0.0001": 0.0
+      },
+      "max_delta_pp_h4": 0.0,
+      "prior_sensitive_hyp_ec_0009": false
+    },
+    {
+      "comparison": "LMNA_HeartLV_sQTL_vs_HeartLV_eQTL",
+      "gene": "LMNA",
+      "trait1": "1:156137743:156138488:clu_44670_+",
+      "trait2": "ENSG00000160789",
+      "n_shared_variants": 1175,
+      "pp_h4_p12_1e5": 0.0,
+      "pp_h4_grid": {
+        "1e-06": 0.0,
+        "1e-05": 0.0,
+        "0.0001": 0.0
+      },
+      "max_delta_pp_h4": 0.0,
+      "prior_sensitive_hyp_ec_0009": false
+    }
+  ],
+  "empirical_outcome_label": "SUPPORTED_REGULATORY_SHARING",
+  "claim_ceiling": "CIS_SQTL_EQTL_REGULATORY_ARCHITECTURE_ONLY (sQTL dominance does not establish disease mediation without disease GWAS colocalization and experimental isoform perturbation)",
+  "bar_increment": 0
+}

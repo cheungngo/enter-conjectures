@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L2_OBSERVATIONAL_ASSOCIATION`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 323 across 81 suites (011C, 011D, 011E, 074D, 082A, 083D, 083E, 083F, 083G, 083H, 084C, 084D)
+- **Matched Live Studies:** 332 across 82 suites (011C, 011D, 011E, 074D, 082A, 083D, 083E, 083F, 083G, 083H, 084C, 084D)
 
 ## Summary
 Links ER calcium buffering and glutamatergic signaling across schizophrenia, spatial neurogenomics, and ALS/FTLD vulnerability models.
@@ -24,16 +24,16 @@ Links ER calcium buffering and glutamatergic signaling across schizophrenia, spa
 - `084CvC` (084C, rigor=S1_GOLD/100.0, finding=D): MDD x Breast Cancer Cross-Trait Geometry, EO/LO & Formal TOST Equivalence
 
 ## Contradictory / Opposing Evidence
-- `TENS-0027`
-- `TENS-0030`
-- `TENS-0045`
-- `TENS-0057`
-- `TENS-0063`
-- `TENS-0072`
-- `TENS-0086`
-- `TENS-0090`
-- `TENS-0109`
-- `TENS-0115`
+- `TENS-0028`
+- `TENS-0031`
+- `TENS-0046`
+- `TENS-0058`
+- `TENS-0064`
+- `TENS-0073`
+- `TENS-0087`
+- `TENS-0091`
+- `TENS-0110`
+- `TENS-0116`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

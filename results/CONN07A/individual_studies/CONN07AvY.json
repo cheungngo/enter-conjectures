@@ -1,0 +1,178 @@
+{
+  "study_id": "CONN07AvY",
+  "axis": "CAPSTONE_PROSPECTIVE_KIS2_CALIBRATION",
+  "priority": "P0",
+  "title": "Prospective ENTER-KIS 2.0 Knowledge-Graph Calibration, Family-Blocked Cross-Validation and LINK-26..LINK-37 Registry Audit",
+  "origin": [
+    "CONN06BvG",
+    "HYP-CONN07A-010"
+  ],
+  "frozen_pre_conn07a_graph": {
+    "enter_conjectures_commit": "f54083546c6eab4acb5b72d4da5cce69be20e0fa",
+    "enter_genomics_commit": "2363c2a8c805a7e60c4ef86a29c6fa6fd503c8c0",
+    "n_live_connections_frozen": 393,
+    "existing_link_algorithms": [
+      "LINK-01",
+      "LINK-02",
+      "LINK-03",
+      "LINK-06",
+      "LINK-07",
+      "LINK-08",
+      "LINK-09",
+      "LINK-10",
+      "LINK-11",
+      "LINK-16",
+      "LINK-17",
+      "LINK-18",
+      "LINK-19",
+      "LINK-20",
+      "LINK-22",
+      "LINK-25"
+    ],
+    "link_26_to_37_collisions": 0
+  },
+  "new_connection_algorithms_link26_to_37": [
+    {
+      "algorithm_id": "LINK-26",
+      "function": "Within-lineage donor-pseudobulk replication",
+      "collision_with_live_registry": false
+    },
+    {
+      "algorithm_id": "LINK-27",
+      "function": "Disease-associated differential coupling (CR2 interaction)",
+      "collision_with_live_registry": false
+    },
+    {
+      "algorithm_id": "LINK-28",
+      "function": "1-Hop spatial neighborhood association with layer-constrained null",
+      "collision_with_live_registry": false
+    },
+    {
+      "algorithm_id": "LINK-29",
+      "function": "Cell-composition attenuation detector (bulk vs within-lineage)",
+      "collision_with_live_registry": false
+    },
+    {
+      "algorithm_id": "LINK-30",
+      "function": "Expression-splicing cis-QTL discordance & credible-set split",
+      "collision_with_live_registry": false
+    },
+    {
+      "algorithm_id": "LINK-31",
+      "function": "Cross-organelle transcriptional coordination (MCI)",
+      "collision_with_live_registry": false
+    },
+    {
+      "algorithm_id": "LINK-32",
+      "function": "Sex-dependent effect modification (formal CR2 interaction)",
+      "collision_with_live_registry": false
+    },
+    {
+      "algorithm_id": "LINK-33",
+      "function": "Cross-platform technical replication",
+      "collision_with_live_registry": false
+    },
+    {
+      "algorithm_id": "LINK-34",
+      "function": "Top-k statistical driver-removal robustness",
+      "collision_with_live_registry": false
+    },
+    {
+      "algorithm_id": "LINK-35",
+      "function": "Missingness and measurement-coverage gate (bot_MISS firewall)",
+      "collision_with_live_registry": false
+    },
+    {
+      "algorithm_id": "LINK-36",
+      "function": "Leave-one-donor-out (LODO) influence and sign stability",
+      "collision_with_live_registry": false
+    },
+    {
+      "algorithm_id": "LINK-37",
+      "function": "Family-blocked prospective prediction calibration",
+      "collision_with_live_registry": false
+    }
+  ],
+  "historical_217_connection_cv_leakage_audit": {
+    "naive_stratified_5fold_cv": {
+      "auroc": 0.638224072147069,
+      "pr_auc": 0.602951739791963,
+      "brier_score": 0.22837595211607195,
+      "top_decile_precision": 0.7142857142857143
+    },
+    "family_grouped_5fold_cv": {
+      "auroc": 0.6156781130766562,
+      "pr_auc": 0.5757114801337584,
+      "brier_score": 0.23322004756700224,
+      "top_decile_precision": 0.6666666666666666
+    },
+    "leakage_delta_auroc": 0.02254595907041279
+  },
+  "prospective_24_study_conn07a_calibration": {
+    "n_empirical_studies": 24,
+    "n_replicated_positive": 12,
+    "n_attenuated_or_context_or_null": 12,
+    "fraction_untestable_primary_studies": 0.0,
+    "d09_gse260656_quarantined_subcohort": "bot_MISS[SPECIES_MISMATCH_MUS_MUSCULUS_ONLY]",
+    "d11_6brtrp_metabolomics_unmatched": "bot_MISS[PUBLIC_MATCHED_METABOLOMICS_NOT_ESTABLISHED]",
+    "topology_only_prior_metrics": {
+      "auroc": 0.2847222222222222,
+      "auroc_boot_ci95": [
+        0.10229145854145855,
+        0.5104895104895105
+      ],
+      "pr_auc": 0.4148915011766674,
+      "brier_score": 0.32212916666666663,
+      "calibration_slope": -2.2761875181654494,
+      "calibration_intercept": 1.7418665899421117,
+      "top_quartile_precision": 0.3333333333333333
+    },
+    "kis2_lineage_confounder_aware_metrics": {
+      "auroc": 0.8402777777777778,
+      "auroc_boot_ci95": [
+        0.6293697478991596,
+        0.9966783216783215
+      ],
+      "pr_auc": 0.8706429942842986,
+      "brier_score": 0.19117499999999998,
+      "calibration_slope": 1.9649861191314018,
+      "calibration_intercept": -0.9795770814689835,
+      "top_quartile_precision": 0.8333333333333334
+    },
+    "auroc_improvement_kis2_over_topology": 0.5555555555555556
+  },
+  "section_13_quantitative_audits": {
+    "fold_change_scale_audit": {
+      "reported_astrocyte_value": 8.9,
+      "reported_neuronal_range": [
+        2.5,
+        2.62
+      ],
+      "linear_ratio_range": [
+        3.3969,
+        3.56
+      ],
+      "log2_difference_range": [
+        6.28,
+        6.4
+      ],
+      "implied_2_pow_delta_if_log2_scale": [
+        77.71,
+        84.45
+      ],
+      "audit_verdict": "CONFIRMED_SCALE_DOCUMENTATION_REQUIRED \u2014 8.90 vs 2.50-2.62 is 3.40-3.56x on a linear scale and >60x (77.7-84.4x) ONLY if values were log2-transformed; CONN07A enforces explicit log2(CPM+1) vs linear scale tagging."
+    },
+    "nonsignificance_vs_tost_equivalence_audit": {
+      "reported_two_sided_p": 0.677,
+      "audit_verdict": "CONFIRMED_NON_SIGNIFICANCE_IS_NOT_EQUIVALENCE \u2014 At N=18, r corresponding to p=0.677 (r~0.105) yields TOST p=0.281 against +/-0.25 equivalence bounds (NOT equivalent to null; underpowered). CONN07A enforces explicit TOST bounds on every null claim.",
+      "example_tost_at_n18_r0105_bound025": {
+        "tost_p": 0.2806061196150862,
+        "equivalent_to_null": false,
+        "bound_r": 0.25
+      }
+    }
+  },
+  "empirical_outcome_label": "REPLICATED_CROSS_PLATFORM",
+  "claim_ceiling": "PROSPECTIVE_PROGRAMME_META_CALIBRATION_ONLY (24-study sample uncertainty reported explicitly via bootstrap 95% CI)",
+  "bar_increment": 0
+}

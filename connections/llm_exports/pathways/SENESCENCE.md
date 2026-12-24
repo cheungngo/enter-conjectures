@@ -1,5 +1,5 @@
 # Pathway Context Pack: SENESCENCE (`PATHWAY:SENESCENCE`)
-- Studies: 34 | Suites: 18
+- Studies: 35 | Suites: 19
 
 ## Claims
 - `CLM-083EvE-000` (083EvE/083E): REPORTS_PRIMARY_FINDING `{'summary': 'MONOTONIC_OR_NULL_MUSCLE_SENESCENCE_NO_INFLECTION (A22/A23: Canonical SenMayo SHA-256; exported 11 empirical GTEx muscle slopes to 083EvF v3.0)', 'title': 'Suite 083E Empirical Reconciliation (083EvE: A22/A23: Canonical SenMayo SHA-256; exported 11 empirical GTEx muscle slopes to 083EvF v3.)'}`

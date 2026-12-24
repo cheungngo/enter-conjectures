@@ -1,5 +1,5 @@
 # Gene Context Pack: SRL (`GENE:SRL`)
-- Studies: 41 | Suites: 17
+- Studies: 43 | Suites: 18
 
 ## Claims
 - `CLM-083FvA-000` (083FvA/083F): REPORTS_PRIMARY_FINDING `{'summary': 'SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance Training — Live 083F v2.0 empirical execution (4 datasets, 1 bot_MISS witnesses)', 'title': 'SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance Training'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

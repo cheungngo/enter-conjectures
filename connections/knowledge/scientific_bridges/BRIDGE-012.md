@@ -1,6 +1,6 @@
 # BRIDGE-012: Data-Driven Bridge (LINK-20): Atlas v9 target IL7R (tier UNKNOWN) triangulated across 10 studies
 
-- **Source Connection:** `CONN-00391` (`LINK-20`)
+- **Source Connection:** `CONN-00397` (`LINK-20`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.36` | **Priority Score:** `79.55`
 - **Flags:** `NONE`
 

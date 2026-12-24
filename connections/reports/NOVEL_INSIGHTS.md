@@ -12,7 +12,7 @@
 - Tier: `K1_ESTABLISHED` | Priority: `78.95`
 - Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:IL7R across 5 suites.
 
-## BRIDGE-014: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: IL7R <-> PDCD1 (Adamic-Adar=4.66)
+## BRIDGE-014: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: IL7R <-> PDCD1 (Adamic-Adar=4.63)
 - Tier: `K1_ESTABLISHED` | Priority: `82.3`
 - Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:IL7R, GENE:PDCD1 across 8 suites.
 
@@ -24,7 +24,7 @@
 - Tier: `K1_ESTABLISHED` | Priority: `75.25`
 - Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:PDCD1 across 4 suites.
 
-## BRIDGE-017: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: GLP1R <-> PDCD1 (Adamic-Adar=3.43)
+## BRIDGE-017: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: GLP1R <-> PDCD1 (Adamic-Adar=3.40)
 - Tier: `K1_ESTABLISHED` | Priority: `82.3`
 - Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:GLP1R, GENE:PDCD1 across 7 suites.
 

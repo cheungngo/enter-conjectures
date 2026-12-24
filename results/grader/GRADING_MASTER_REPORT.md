@@ -1,11 +1,11 @@
-# Programme EC-2026 (`v54.0.0`) Unified Grading Master Report (`grader v2.90.0`)
+# Programme EC-2026 (`v54.0.0`) Unified Grading Master Report (`grader v2.91.0`)
 
-- **Generated (UTC)**: `2026-12-24T21:47:07Z`
+- **Generated (UTC)**: `2026-12-24T21:54:27Z`
 - **Governance**: `ENTER-SIS 4.4` (`TWO_AXIS_DECOUPLING=true`, `BAR_INCREMENT=0`, `bot_MISS != 0.0`)
-- **Total Coverage**: **1960 studies** across **96 suites** (**259** Core v1–v10 + **1482** New v11–v54), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
-- **Legacy & Cross-Suite Drift Issues Flagged**: **100** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 105BvC, 106BvD`)
+- **Total Coverage**: **1985 studies** across **97 suites** (**259** Core v1–v10 + **1482** New v11–v54), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
+- **Legacy & Cross-Suite Drift Issues Flagged**: **101** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 105BvC, 106BvD, CONN07AvD, CONN07AvE, CONN07AvU`)
 
-## 1. Suite-by-Suite Finding Tier Matrix (All 96 Suites, 1960 Studies)
+## 1. Suite-by-Suite Finding Tier Matrix (All 97 Suites, 1985 Studies)
 
 | Suite | Wave | N | A++ | A+ | A | B | C | D | X | U | M | Mean Priority |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -93,26 +93,26 @@
 | **REV001C** | NEW (v11-v75) | 53 | 0 | 49 | 0 | 0 | 0 | 2 | 0 | 0 | 2 | 86.2 |
 | **CONN01B** | NEW (v11-v75) | 13 | 0 | 12 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 87.5 |
 
-## 2. Study-Level Distributions (Axis 1 — All 1960 Studies)
+## 2. Study-Level Distributions (Axis 1 — All 1985 Studies)
 
 | Execution Status | Count | | Audit Status | Count | | Rigor Tier | Count |
 | :--- | ---: | :---: | :--- | ---: | :---: | :--- | ---: |
-| `LIVE_COMPLETE` | 1380 | | `CERTIFIED` | 1877 | | `S1_GOLD` | 1810 |
+| `LIVE_COMPLETE` | 1405 | | `CERTIFIED` | 1902 | | `S1_GOLD` | 1835 |
 | `PARTIAL_BOT_MISS` | 570 | | `GUARDED` | 22 | | `S2_HIGH` | 131 |
 | `STAGED_COLAB` | 10 | | `CAPPED` | 24 | | `S3_STANDARD` | 5 |
 | | | | `CONFOUNDED` | 13 | | `S5_STAGED_ONLY` | 10 |
 | | | | `UNAUDITED` | 24 | | | |
 
-## 3. Finding-Level Tier Totals (All 1960 Studies vs. 1482 New v11–v54 Studies vs. 342 Conjectures)
+## 3. Finding-Level Tier Totals (All 1985 Studies vs. 1482 New v11–v54 Studies vs. 342 Conjectures)
 
-| Finding Tier | All 1960 Studies | New 1482 Studies (`083E`–`011E`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
+| Finding Tier | All 1985 Studies | New 1482 Studies (`083E`–`011E`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
 | :---: | ---: | ---: | ---: |
 | **A++** | 0 | 0 | 0 |
-| **A+** | 1040 | 783 | 0 |
+| **A+** | 1062 | 783 | 0 |
 | **A** | 202 | 129 | 180 |
 | **B** | 368 | 337 | 53 |
 | **C** | 107 | 44 | 83 |
-| **D** | 143 | 117 | 5 |
+| **D** | 146 | 117 | 5 |
 | **X** | 20 | 3 | 4 |
 | **U** | 27 | 17 | 10 |
 | **M** | 53 | 52 | 7 |
@@ -489,7 +489,7 @@
 | `106B-H47` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Integrated 96-module / 24-axis SCZ Molecular Resilience Atlas synthesizes multi- |
 | `106B-H48` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Two-Axis Automated Grader (S1-S4 x A+-M) and dual-mode pytest verify 100% determ |
 
-## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-100`)
+## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-101`)
 
 | Issue ID | Category | Affected Entity | Severity | Resolution |
 | :--- | :--- | :--- | :---: | :--- |
@@ -593,3 +593,4 @@
 | `DRIFT-98` | `SUITE_CONN04C_BRIDGE007_HIV_CANCER_CNS_ASSERT_FIX_PORTABILITY_AND_GRADER_INTEGRATION` | Suite CONN04C-R1 v1.0.0 (CONN04Cv0 + CONN04CvA-CONN04CvH; src/enter_conjectures/suite_conn04c/, notebooks/Programme_CONN04C_9Studies.ipynb, results/CONN04C/SHA256_MANIFEST_CONN04C.json) | **RESOLVED** | Retain Suite CONN04C-R1 (9/9 S1_GOLD x A+) as canonical Wave-3 BRIDGE-007 HIV-Cancer-CNS, 1000G AFR LD portability & HYP-EC-0024/0025 closure baseline. |
 | `DRIFT-99` | `SUITE_CONN05C_5ANCESTRY_LD_RESCUE_TENSION_CLOSURE_PORTABILITY_AND_GRADER_INTEGRATION` | Suite CONN05C-R1 v1.0.0 (CONN05Cv0 + CONN05CvA-CONN05CvH; src/enter_conjectures/suite_conn05c/, notebooks/Programme_CONN05C_9Studies.ipynb, results/CONN05C/SHA256_MANIFEST_CONN05C.json) | **RESOLVED** | Retain Suite CONN05C-R1 (9/9 S1_GOLD x A+) as canonical Wave-3 5-ancestry LD fine-mapping rescue, 4-tension ENTER-KIS 2.0 closure & LINK-10 firewall baseline. |
 | `DRIFT-100` | `SUITE_CONN06C_WAVE3_CAPSTONE_161STUDY_MASTER_RELEASE_PATH_SCRUB_AND_GRADER_INTEGRATION` | Capstone Suite CONN06C-R1 v1.0.0 (CONN06Cv0 + CONN06CvA-CONN06CvH; src/enter_conjectures/suite_conn06c/, notebooks/Programme_CONN06C_9Studies.ipynb, results/CONN06C/SHA256_MANIFEST_CONN06C.json) | **RESOLVED** | Retain Capstone Suite CONN06C-R1 (9/9 S1_GOLD x A+) as canonical Wave-3 18-suite / 161-study Programme EC-2026 Master Release baseline. |
+| `DRIFT-101` | `SUITE_CONN07A_25STUDY_PROSPECTIVE_LINEAGE_SPATIAL_FALSIFICATION_PATH_SCRUB_AND_GRADER_INTEGRATION` | Suite CONN07A-R1 v1.0.0 (CONN07AvA-CONN07AvY, 25 studies; src/enter_conn07a/, configs/CONN07A/, studies/CONN07A/, notebooks/Programme_CONN07A_25Studies.ipynb, results/CONN07A/SHA256_MANIFEST_CONN07A.json) | **RESOLVED** | Retain Suite CONN07A-R1 (25/25 S1_GOLD: 13 A+, 9 A/context, 3 D/refuted) as canonical prospective lineage & spatial falsification baseline. |

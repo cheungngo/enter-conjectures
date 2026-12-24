@@ -1,0 +1,122 @@
+{
+  "study_id": "CONN07AvO",
+  "axis": "AXIS_IV_CGR_SPATIAL_GENOMICS",
+  "priority": "P1",
+  "title": "OPC vs Mature Oligodendrocyte Redox-Myelination Coordination and Gray-White Matter Boundary Architecture",
+  "origin": [
+    "CGR_OPC_REDOX",
+    "HYP-CONN07A-008"
+  ],
+  "datasets_analyzed": [
+    "GSE174367 (18 PFC donors)",
+    "GSE252921 (18 cortical donors)",
+    "GSE307403 (63 Visium dlPFC sections)"
+  ],
+  "paired_opc_vs_mature_oligo_redox_contrast": {
+    "GSE174367_AD_PFC_18Donors": {
+      "n_paired_donors": 18,
+      "mean_diff_opc_minus_oligo": -0.509982849849067,
+      "t_stat": -4.354503920771508,
+      "p_value": 0.00043133191293186446
+    },
+    "GSE252921_AD_Cortical_18Donors": {
+      "n_paired_donors": 18,
+      "mean_diff_opc_minus_oligo": -0.4211908786807456,
+      "t_stat": -3.35721183660142,
+      "p_value": 0.00373825702319012
+    }
+  },
+  "compartment_and_boundary_results": [
+    {
+      "cohort": "GSE174367_AD_PFC_18Donors",
+      "compartment": "OPC",
+      "n_donors": 18,
+      "r_redox_myelin_dx_adj": -0.02609833869355872,
+      "p_redox_myelin_dx_adj": 0.9208000375018487,
+      "disease_interaction_beta": 0.7965024723094224,
+      "disease_interaction_p": 0.08277957865655212,
+      "female_xci_vs_redox_r": 0.6063842128728381,
+      "female_xci_vs_redox_p": 0.11099558839048322
+    },
+    {
+      "cohort": "GSE174367_AD_PFC_18Donors",
+      "compartment": "ODC",
+      "n_donors": 18,
+      "r_redox_myelin_dx_adj": 0.07069200684141509,
+      "p_redox_myelin_dx_adj": 0.7874632350058057,
+      "disease_interaction_beta": 0.5042222937389926,
+      "disease_interaction_p": 0.2808627639548383,
+      "female_xci_vs_redox_r": 0.4037781409926946,
+      "female_xci_vs_redox_p": 0.3211795400485809
+    },
+    {
+      "cohort": "GSE252921_AD_Cortical_18Donors",
+      "compartment": "OPC",
+      "n_donors": 18,
+      "r_redox_myelin_dx_adj": 0.512028030704584,
+      "p_redox_myelin_dx_adj": 0.03562197796588455,
+      "disease_interaction_beta": -1.1146549324149075,
+      "disease_interaction_p": 0.0741190260422785,
+      "female_xci_vs_redox_r": 0.19154283910254635,
+      "female_xci_vs_redox_p": 0.6215261994711874
+    },
+    {
+      "cohort": "GSE252921_AD_Cortical_18Donors",
+      "compartment": "Oligo",
+      "n_donors": 18,
+      "r_redox_myelin_dx_adj": 0.14667370364054547,
+      "p_redox_myelin_dx_adj": 0.5742930553247206,
+      "disease_interaction_beta": -0.6496918411687352,
+      "disease_interaction_p": 0.23500346411277453,
+      "female_xci_vs_redox_r": -0.17281301744574248,
+      "female_xci_vs_redox_p": 0.6565923812336065
+    },
+    {
+      "cohort": "GSE307403_Visium_63Donors",
+      "compartment": "GW_BOUNDARY",
+      "n_donors": 63,
+      "r_redox_myelin_dx_adj": 0.08621500947358607,
+      "p_redox_myelin_dx_adj": 0.5052292765070405,
+      "disease_interaction_beta": -0.24847977708739813,
+      "disease_interaction_p": 0.35821934876758343,
+      "female_xci_vs_redox_r": 0.202652232393472,
+      "female_xci_vs_redox_p": 0.2917453966527914
+    },
+    {
+      "cohort": "GSE307403_Visium_63Donors",
+      "compartment": "WM",
+      "n_donors": 63,
+      "r_redox_myelin_dx_adj": 0.0594663022813538,
+      "p_redox_myelin_dx_adj": 0.6461510931238239,
+      "disease_interaction_beta": -0.05026856377547909,
+      "disease_interaction_p": 0.8498454597778689,
+      "female_xci_vs_redox_r": 0.3449551262172157,
+      "female_xci_vs_redox_p": 0.06685594922098509
+    },
+    {
+      "cohort": "GSE307403_Visium_63Donors",
+      "compartment": "L6",
+      "n_donors": 63,
+      "r_redox_myelin_dx_adj": 0.08639350905487868,
+      "p_redox_myelin_dx_adj": 0.5043448071467684,
+      "disease_interaction_beta": -0.17035871210026385,
+      "disease_interaction_p": 0.5238410219904486,
+      "female_xci_vs_redox_r": 0.3648578990263304,
+      "female_xci_vs_redox_p": 0.05164560133928135
+    },
+    {
+      "cohort": "GSE307403_Visium_63Donors",
+      "compartment": "L2_3",
+      "n_donors": 63,
+      "r_redox_myelin_dx_adj": 0.2762141516630346,
+      "p_redox_myelin_dx_adj": 0.029771273187717356,
+      "disease_interaction_beta": -0.09270230175341605,
+      "disease_interaction_p": 0.7138560783294814,
+      "female_xci_vs_redox_r": 0.31676893113389365,
+      "female_xci_vs_redox_p": 0.0940819043169512
+    }
+  ],
+  "empirical_outcome_label": "CONTEXT_SPECIFIC",
+  "claim_ceiling": "CROSS_SECTIONAL_TRANSCRIPTIONAL_STATE_ONLY (not measured lineage maturation kinetics or myelination velocity)",
+  "bar_increment": 0
+}

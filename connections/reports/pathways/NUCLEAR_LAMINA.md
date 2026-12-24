@@ -1,7 +1,7 @@
 # PATHWAY Dossier: NUCLEAR_LAMINA
 
 - **Canonical ID:** `PATHWAY:NUCLEAR_LAMINA`
-- **Studies:** 6 | **Suites:** 4
+- **Studies:** 7 | **Suites:** 5
 
 ## Linked Atomic Claims
 - `CLM-083HvI-000` (`083HvI` / `083H`): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability — COMPLETED_EMPIRICAL', 'title': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability'}`
@@ -14,5 +14,7 @@
 - `CLM-108HvE-001` (`108HvE` / `108Hv`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '108HvE', 'summary': 'Direct RepeatMasker TE quantification logged as bot_MISS (raw FASTQ required); host IFN/TE-sensor module is strongly activated in senescence (meta g=0.799, p=0.0626) concurrent with Nuclear Lamina A08 collapse (meta g=-7'}`
 - `CLM-108HvT-000` (`108HvT` / `108Hv`): REPORTS_PRIMARY_FINDING `{'summary': 'Programme EC-2026 Molecular Resilience Atlas 5.0 integrates all 118 empirical studies across 6 suites (26/26 Suite 108Hv studies executed; 11 explicit bot_MISS sentinels logged for multi-GB raw FASTQ/H5AD/Hi-C/protected GTEx boundaries). A16 OXPHOS upgraded to Grade A+ and A08 Nuclear Lamina upgrade', 'title': 'Suite 108Hv Study (108HvT)'}`
 - `CLM-108HvT-001` (`108HvT` / `108Hv`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '108HvT', 'summary': 'Programme EC-2026 Molecular Resilience Atlas 5.0 integrates all 118 empirical studies across 6 suites (26/26 Suite 108Hv studies executed; 11 explicit bot_MISS sentinels logged for multi-GB raw FASTQ/H5AD/Hi-C/protected '}`
+- `CLM-CONN07AvG-000` (`CONN07AvG` / `CONN07A`): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear-pore/lamina to mitochondrial coordination persists after mitotic adjustment across cardiac fibroblasts (r_adj=0.341, p=0.0235) and cortical lineages (top INH r_adj=0.874, p=4.627e-06).', 'title': 'Nuclear-Pore and Nuclear-Lamina Coordination with Mitochondrial Energetics in Cardiac vs Cortical Lineages'}`
+- `CLM-CONN07AvG-001` (`CONN07AvG` / `CONN07A`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN07AvG', 'summary': 'Nuclear-pore/lamina to mitochondrial coordination persists after mitotic adjustment across cardiac fibroblasts (r_adj=0.341, p=0.0235) and cortical lineages (top INH r_adj=0.874, p=4.627e-06).'}`
 - `CLM-EGC-sci-v17X-03-entergeno-000` (`EGC-sci-v17X-03-entergeno` / `ENTERGENO3`): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear Lamina Cohort-Deletion Stability Audit [EMPIRICAL_DEPOSITED_REPLAY, R6]', 'title': 'Nuclear Lamina Cohort-Deletion Stability Audit'}`
 - `CLM-EGC-sci-v17X-03-entergeno-001` (`EGC-sci-v17X-03-entergeno` / `ENTERGENO3`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'EGC-sci-v17X-03-entergeno', 'summary': 'Nuclear Lamina Cohort-Deletion Stability Audit [EMPIRICAL_DEPOSITED_REPLAY, R6]'}`

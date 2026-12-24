@@ -1,0 +1,726 @@
+{
+  "schema": "ENTER-SHA256-MANIFEST/2.0",
+  "suite_id": "CONN07A",
+  "suite_version": "1.0.0",
+  "file_count": 89,
+  "sha256_by_path": {
+    "CONN07A_CLAIMS.jsonl": "d87ec860112b245da12dfe1ae4a10bc1716f17068a24b9a50e36ff08607de31a",
+    "CONN07A_CONTRADICTIONS.csv": "cdcfb4f5a470280f86e0b929e123759aa53de1cac049317323d245db292520c1",
+    "CONN07A_EVIDENCE_MATRIX.csv": "4b7f18c71e1078509a8509747f885079d75c67178c548545ffa633c37d978f92",
+    "CONN07A_FINDINGS.csv": "19ad2ceaa9f6c8d39343477ea3673b2efd2260763b6d9f7c902ace9b78a60446",
+    "CONN07A_MASTER_SUMMARY.json": "f682f6b7493e0078ba7aadf17a489a2589591d1e4f3b479999175515356aa51d",
+    "CONN07A_MISSINGNESS_LEDGER.jsonl": "875960315c044b986c77d8442808d7b132972d5424b269be60e2ae099a6586ce",
+    "CONN07A_enter_connections_claims.jsonl": "80e395ff114e7d52e07d41e30261f296abe60e3aab224be6e45be10cb1cbdb03",
+    "figures/Fig01_AxisI_VSMC_ORAI1_Senescence_Proliferation.png": "54ec404bdb6fddf8b078342ac58239b1111213a6ec6cb49e9e7fb7fd84d3633c",
+    "figures/Fig01_AxisI_VSMC_ORAI1_Senescence_Proliferation.svg": "967db6a21b431d2cef236201fcf0ab5db8f02134f002dd472170ee90a370606c",
+    "figures/Fig02_AxisI_7q22_Compartments_and_Symptomatic_OXPHOS.png": "9a20abe35a5753dde53ae3c462667f227d4d99e4d8a3138c18789f1b0279b7db",
+    "figures/Fig02_AxisI_7q22_Compartments_and_Symptomatic_OXPHOS.svg": "a1120237a4108ca10617143dc230a9010f1b27d39e37cedb59ba91e4a977b433",
+    "figures/Fig03_AxisII_Cardiac_ATP2A2_Attenuation_and_NAD.png": "1b8fe640196b76ff1e183e14ad232e55505e52cf4368ed06af7a4ce8e18d51c7",
+    "figures/Fig03_AxisII_Cardiac_ATP2A2_Attenuation_and_NAD.svg": "ae7b537c6ec7e3d3d349ddb2c5b224dad946aa720fde22013e1da4be92178ea0",
+    "figures/Fig04_AxisII_Striated_sQTL_and_NuclearPore_Mito.png": "b4e5c43d849abc9216c38a920016acea622ce2741ed482f46f40624d68998a52",
+    "figures/Fig04_AxisII_Striated_sQTL_and_NuclearPore_Mito.svg": "730e6eccb3b6e70613eb7c86fc8dd79d2b6fb01d13162c411464ae68fca34cd7",
+    "figures/Fig05_AxisIII_Neurovascular_CD40_and_Pericyte_Split.png": "25d63f6b91ede004791455616eabc28970564b71100008434b398a8dc3067e4b",
+    "figures/Fig05_AxisIII_Neurovascular_CD40_and_Pericyte_Split.svg": "24289e012cb41250dc7700034c5019d49914d6b91aa19b5db01c12142da65b8f",
+    "figures/Fig06_AxisIII_Astro_Glutamate_and_Visium_1Hop.png": "281fbca416ad4b5b4b4f1960daa44de3157db57c43f9af977f088e84e6d87617",
+    "figures/Fig06_AxisIII_Astro_Glutamate_and_Visium_1Hop.svg": "3cff416aafa832ff20a420ead069254a3af095909db645d2eb5b59b0f1c1d180",
+    "figures/Fig07_AxisIV_Spatial_CGR_ERCa_and_KCC2_GABA.png": "08fcadcce9068e931140a93df01247c78399e36e78bfcd2e79a37a437fb30625",
+    "figures/Fig07_AxisIV_Spatial_CGR_ERCa_and_KCC2_GABA.svg": "8e4d72f7b22e445698aa26486c98e5b58dd81ec82e96286bb2a98d96ec194178",
+    "figures/Fig08_AxisIV_OPC_Redox_and_MAPK3_Translation.png": "2fa0d322a4c21b3f2bcbbbd650289232b10d08ffd6ce60ba675733b0e6dc126a",
+    "figures/Fig08_AxisIV_OPC_Redox_and_MAPK3_Translation.svg": "542f5e30a26d19a33edb17c096e8e34dbfb054f80bb380e0d6568800fba7d659",
+    "figures/Fig09_AxisV_Proteostasis_Chaperonin_DNARepair_Mitoribosome.png": "76ffa69f8569de27363d622a0820656f8eade10e4e978ab20e52fa384e9979e3",
+    "figures/Fig09_AxisV_Proteostasis_Chaperonin_DNARepair_Mitoribosome.svg": "4472f86829bf238ed5796ab640604e2d255863577b4929a0340f9e0553642fa5",
+    "figures/Fig10_AxisVI_Female_XCI_and_CR2_Sex_Interactions.png": "ed4a6cb2b08f81c8df295d3c535e04f5248fdb041821176f665d625a2b1cefd2",
+    "figures/Fig10_AxisVI_Female_XCI_and_CR2_Sex_Interactions.svg": "668d878b7665d889533debaf5600b5648fac683abe11aef85bf7f6ba558c6019",
+    "figures/Fig11_AxisVI_CrossOrgan_QTL_and_5Organelle_MCI.png": "250d4e0cb58fe635df4fd4d13f69bacc7fe8a9db12f609272d1302f88089fd70",
+    "figures/Fig11_AxisVI_CrossOrgan_QTL_and_5Organelle_MCI.svg": "de098f2e1cb500e53077b3041a3dc797f4b5e466f17c09b6d52479a1a54b56e0",
+    "figures/Fig12_Capstone_Prospective_KIS2_ROC_and_Leakage_Audit.png": "7cddd202f5e439cf4c4b5dfbe218316eaa7fa9d34a380c389347031e41d30258",
+    "figures/Fig12_Capstone_Prospective_KIS2_ROC_and_Leakage_Audit.svg": "0603dceb17a30dea7f32239c9378d550dd92aec308108b141b190eca4313b949",
+    "individual_studies/CONN07AvA.json": "69cb46fb80b07bc42e9d9a6523e05d60b175f1b3c820321816e3b62ee5aa144a",
+    "individual_studies/CONN07AvB.json": "d75fd4c8e4eaab873d78e416692945ea6e3e3f09d903d36a0e01a50e5ed1dffa",
+    "individual_studies/CONN07AvC.json": "62bcd4150cbc52b2137a424606bffb8c26c61b47f497912179d5d427e0bb30f0",
+    "individual_studies/CONN07AvD.json": "28c34498878df6af7262d885fd7d821d27d98baa97f0e54b984d8cac4e75443b",
+    "individual_studies/CONN07AvE.json": "4857bf8a7c1660219320d0f529af2c7ae602cb5d67e1f70b406838c38f18445a",
+    "individual_studies/CONN07AvF.json": "cf046da289c78e289f1c3210dc5c681352572abe27ce7410c0ad9dc871196267",
+    "individual_studies/CONN07AvG.json": "30299b60b4fe5a4e07bce8f6d7bcb5600f0ee1459c735c2a4d652604a75c588a",
+    "individual_studies/CONN07AvH.json": "9b3efa720c296fe6b8a093f27e477f277a1210cb1dfadae5f1ce76864bdb7b39",
+    "individual_studies/CONN07AvI.json": "fa975079d4131a81d0a97412c2f4bbcbc69f1547e9a96cd504468a98c35c0490",
+    "individual_studies/CONN07AvJ.json": "9f9840883d39b0441b6f5f78908dde62b5eb3e372fda05656504577733d4a493",
+    "individual_studies/CONN07AvK.json": "7b29411b602e264d36052abe944305db4a7edeadb0b6663b8b01439b597d3c9b",
+    "individual_studies/CONN07AvL.json": "7a5dc06791db9de56b3162c924ee8bcf9cfba282c53ac80e1b79103dbbd5d87f",
+    "individual_studies/CONN07AvM.json": "4efd47a1c8e39e6f5401846c7ff1937f4185cb3c39b0f20fda920b7fb500f7a5",
+    "individual_studies/CONN07AvN.json": "babcad78956673aa8a48c14314733c02908aa5fe582543c5c92dba3f661ded4b",
+    "individual_studies/CONN07AvO.json": "972c0da44e625f5a764e1db9e1670b2734b26b961f98ae4bdb38f916075ffdc3",
+    "individual_studies/CONN07AvP.json": "9c8bcc4e909692a1e6bfe75929bcb56df58b09d1c0d8708a58bd0ce976035b7b",
+    "individual_studies/CONN07AvQ.json": "ecc3719406597bef73e4023f940aedfafee721b1712b7dc4742327911e743272",
+    "individual_studies/CONN07AvR.json": "18127cb459f8012652b8315dea0a0d4111843356b39895503575b137288e80a0",
+    "individual_studies/CONN07AvS.json": "830253b524ff0a588669e54c08d55fc3378611d669a2d0fa42074ac17314501e",
+    "individual_studies/CONN07AvT.json": "4c5e1b083973274c75e07ffcb557276c75845d565f6fb473e5140189ee6f3a1e",
+    "individual_studies/CONN07AvU.json": "5b9a2dbfce63644a955a95de3bbca40847a5275daf356f5efa8d4540f757a05f",
+    "individual_studies/CONN07AvV.json": "fc8a93e80facb27eb1c65d134735d29a8ceba329c9f281a49134e431bd9a63fe",
+    "individual_studies/CONN07AvW.json": "091d1dc7216a52a7a28fd6b514fca5374f7ef303090ee2a982108e61bb4305de",
+    "individual_studies/CONN07AvX.json": "dc45c2dd72a80ddff224a3a1e6e3fe25f0ca7de848b1787b3e0c6f3dae59403e",
+    "individual_studies/CONN07AvY.json": "5202caaa2a5c00a064f34628bbd9da2645e76f960ac90cbc2794992ce407e0f2",
+    "manifests/CONN07A_DATASET_MANIFEST.json": "051b5824abb13011fc89a459f85769aa29f6dd7c907c6c2090cd1b136c237155",
+    "molecular_networks/CONN07A_Master_KG.graphml": "7587f7e03a52d2f636efc79406a33f014b1c81249b17733572e7f942a849d197",
+    "molecular_networks/CONN07AvX_five_organelle_network_edges.csv": "9a26553539c2389a253d34a9ca96c24ad8f3866eb274244302ada51c1b2b5e70",
+    "molecular_networks/CONN07AvX_molecular_coordination_index.csv": "3632719beafaa553ce9ade8dd64a74a8d96084f4b8d8a18d2f04397b906205c3",
+    "qc/CONN07A_DONOR_PSEUDOBULK_QC.csv": "3fcdf5f3aceb103ebff53f3f8dcce0872e43e8bd41926c279e6e08ed339890ca",
+    "replication/CONN07A_CROSS_COHORT_REPLICATION.csv": "f9a2ae12fddea0c6b81e7b73868e4002eeb1d6bb6a1a7cea9c2c616bfd9cc356",
+    "tables/CONN07A_HYPOTHESIS_ADJUDICATIONS.csv": "a895f7bc824ccaad86858143c8b2704407c9f51aa993dfde5cd7a6cb383627e5",
+    "tables/CONN07AvA_orai1_senescence_vascular.csv": "7c8aaecda1dc0aa1ccea472879eb87c5356861002091dbfcf5d982716ce48b82",
+    "tables/CONN07AvB_7q22_lineage_expression.csv": "9e8fdcb4bb3b7b1b744880ee54849017c07de1cc1e7f8c47edb160cf63709087",
+    "tables/CONN07AvB_7q22_within_lineage_correlations.csv": "8594c9360ed370d412dc679f9bf9306526a6fced178b36c060991809188d90c8",
+    "tables/CONN07AvC_vascular_oxphos_contractile_decoupling.csv": "ae6436cfed7579adf8edca7958a82dffdbcf591f93619c19fa75bfbc7e60b382",
+    "tables/CONN07AvD_calcium_vs_proliferation_confounding.csv": "4cf9afd0ed902841dcb951fe62dd8917a14579e519016939deaf4ccfc77c0117",
+    "tables/CONN07AvE_cardiac_atp2a2_supercluster_lineages.csv": "ee4bfc805afe415df9f6c47e190d0fe4e66029bb58c5320cd3721451a977d4ac",
+    "tables/CONN07AvF_striated_eqtl_vs_sqtl_architecture.csv": "50da27a9786d73ae79cd1beadf4c3e7ee5272ee0b7f10ffb40982f3ce86cc0f9",
+    "tables/CONN07AvG_nuclear_pore_mitochondrial_coordination.csv": "0e78964aa98ade2163ef71b3d9f560790aeb0a68957ef640f57b53cbb2323438",
+    "tables/CONN07AvH_cardiac_nad_salvage_multicellular.csv": "36ae2ae052671e1768cefbef6ddf695b04e9c9b3dbf6429933617418f29796ea",
+    "tables/CONN07AvI_cd40_oxphos_neurovascular_vs_microglia.csv": "2b99067df285dfc0bdcc6fb37e71561b2ee1e62dfe048e174c102a3ad60ff5ab",
+    "tables/CONN07AvJ_endothelial_vs_pericyte_vulnerability.csv": "aa1e2783c5f3078a1fd10168f3e50aeed982ae176e87d00448143bc607885634",
+    "tables/CONN07AvK_astrocytic_glutamate_antioxidant.csv": "963e670cd6d70ad3c3b98bfd0e17e6f619b590a54f22150aef5c6ed2e07eed1f",
+    "tables/CONN07AvL_visium_1hop_neurovascular_astrocytic.csv": "1e8c2f07b7513c27b4518a4025a1b9ce9551c1fac8815a4b3b0aa211fdc695ec",
+    "tables/CONN07AvM_spatial_glutamatergic_erca_decoupling.csv": "cb19cb5b43a9f68b430637dd0ea5dde0e82478f72a2d713556fcaa187dd14a69",
+    "tables/CONN07AvN_kcc2_gabaergic_energy_dependence.csv": "1ddb8223000452f16332edac984eaa4fc30c8a8b0eedbdc102f0e8944790711b",
+    "tables/CONN07AvO_opc_redox_myelination_coordination.csv": "e2fb07e99418e78a2453cc8a83ef87d6fd4c217e40d59df5da27df075c7a029e",
+    "tables/CONN07AvP_mapk3_16p_synaptic_translation.csv": "e09dbf0d9fd636a3f63345415a298900b2d2345da842055dc128bfb775d7cb5d",
+    "tables/CONN07AvQ_foxred2_txndc16_er_proteostasis.csv": "d31fab68cd8baf7c570c5232ccdc4fd0903ce8ac964c52e05878166de74a9e5c",
+    "tables/CONN07AvR_sirt5_cct_tric_cross_lineage.csv": "1c6294832f7fa69f4789fdf069f08d66bb0571b88cb7da950e9f373d93f31c8c",
+    "tables/CONN07AvS_dna_repair_subtypes_oxphos_mitotic_audit.csv": "9740aa060708c7231996489750674b9997ce47d23bc901a9c26696beea45cccb",
+    "tables/CONN07AvT_mitoribosome_vs_cytoribosome_selectivity.csv": "68ae41a653b3aa22f165e8c5ffbd66e2a2dca612903a39134fc219ce1e172af2",
+    "tables/CONN07AvU_female_xci_escapee_metabolic_resilience.csv": "44b7ad29f449ef32945595d54b7aca42ae2331606d142407d17b6842a5da0776",
+    "tables/CONN07AvV_sex_dependent_coupling_interactions.csv": "461ed42239737f0b976104ce4e95542f0cc9bcad26c082c55123a95840736725",
+    "tables/CONN07AvW_13loci_evidence_categories.csv": "682e1bd68853f015269e1f6c06167f683efe28e32669ad4c65586926485ca9fc",
+    "tables/CONN07AvW_cross_organ_9tissue_13loci_qtl_matrix.csv": "da89989396677bd66b63cde08342e450732e4248f9758ccee3b59debe64d7ced",
+    "tables/CONN07AvY_prospective_24study_calibration.csv": "18bb4daca07e712edcb0776e43294092dd99880a19971054d05e8c3a1aad8be6"
+  },
+  "checksums": {
+    "CONN07A_CLAIMS.jsonl": "d87ec860112b245da12dfe1ae4a10bc1716f17068a24b9a50e36ff08607de31a",
+    "CONN07A_CONTRADICTIONS.csv": "cdcfb4f5a470280f86e0b929e123759aa53de1cac049317323d245db292520c1",
+    "CONN07A_EVIDENCE_MATRIX.csv": "4b7f18c71e1078509a8509747f885079d75c67178c548545ffa633c37d978f92",
+    "CONN07A_FINDINGS.csv": "19ad2ceaa9f6c8d39343477ea3673b2efd2260763b6d9f7c902ace9b78a60446",
+    "CONN07A_MASTER_SUMMARY.json": "f682f6b7493e0078ba7aadf17a489a2589591d1e4f3b479999175515356aa51d",
+    "CONN07A_MISSINGNESS_LEDGER.jsonl": "875960315c044b986c77d8442808d7b132972d5424b269be60e2ae099a6586ce",
+    "CONN07A_enter_connections_claims.jsonl": "80e395ff114e7d52e07d41e30261f296abe60e3aab224be6e45be10cb1cbdb03",
+    "figures/Fig01_AxisI_VSMC_ORAI1_Senescence_Proliferation.png": "54ec404bdb6fddf8b078342ac58239b1111213a6ec6cb49e9e7fb7fd84d3633c",
+    "figures/Fig01_AxisI_VSMC_ORAI1_Senescence_Proliferation.svg": "967db6a21b431d2cef236201fcf0ab5db8f02134f002dd472170ee90a370606c",
+    "figures/Fig02_AxisI_7q22_Compartments_and_Symptomatic_OXPHOS.png": "9a20abe35a5753dde53ae3c462667f227d4d99e4d8a3138c18789f1b0279b7db",
+    "figures/Fig02_AxisI_7q22_Compartments_and_Symptomatic_OXPHOS.svg": "a1120237a4108ca10617143dc230a9010f1b27d39e37cedb59ba91e4a977b433",
+    "figures/Fig03_AxisII_Cardiac_ATP2A2_Attenuation_and_NAD.png": "1b8fe640196b76ff1e183e14ad232e55505e52cf4368ed06af7a4ce8e18d51c7",
+    "figures/Fig03_AxisII_Cardiac_ATP2A2_Attenuation_and_NAD.svg": "ae7b537c6ec7e3d3d349ddb2c5b224dad946aa720fde22013e1da4be92178ea0",
+    "figures/Fig04_AxisII_Striated_sQTL_and_NuclearPore_Mito.png": "b4e5c43d849abc9216c38a920016acea622ce2741ed482f46f40624d68998a52",
+    "figures/Fig04_AxisII_Striated_sQTL_and_NuclearPore_Mito.svg": "730e6eccb3b6e70613eb7c86fc8dd79d2b6fb01d13162c411464ae68fca34cd7",
+    "figures/Fig05_AxisIII_Neurovascular_CD40_and_Pericyte_Split.png": "25d63f6b91ede004791455616eabc28970564b71100008434b398a8dc3067e4b",
+    "figures/Fig05_AxisIII_Neurovascular_CD40_and_Pericyte_Split.svg": "24289e012cb41250dc7700034c5019d49914d6b91aa19b5db01c12142da65b8f",
+    "figures/Fig06_AxisIII_Astro_Glutamate_and_Visium_1Hop.png": "281fbca416ad4b5b4b4f1960daa44de3157db57c43f9af977f088e84e6d87617",
+    "figures/Fig06_AxisIII_Astro_Glutamate_and_Visium_1Hop.svg": "3cff416aafa832ff20a420ead069254a3af095909db645d2eb5b59b0f1c1d180",
+    "figures/Fig07_AxisIV_Spatial_CGR_ERCa_and_KCC2_GABA.png": "08fcadcce9068e931140a93df01247c78399e36e78bfcd2e79a37a437fb30625",
+    "figures/Fig07_AxisIV_Spatial_CGR_ERCa_and_KCC2_GABA.svg": "8e4d72f7b22e445698aa26486c98e5b58dd81ec82e96286bb2a98d96ec194178",
+    "figures/Fig08_AxisIV_OPC_Redox_and_MAPK3_Translation.png": "2fa0d322a4c21b3f2bcbbbd650289232b10d08ffd6ce60ba675733b0e6dc126a",
+    "figures/Fig08_AxisIV_OPC_Redox_and_MAPK3_Translation.svg": "542f5e30a26d19a33edb17c096e8e34dbfb054f80bb380e0d6568800fba7d659",
+    "figures/Fig09_AxisV_Proteostasis_Chaperonin_DNARepair_Mitoribosome.png": "76ffa69f8569de27363d622a0820656f8eade10e4e978ab20e52fa384e9979e3",
+    "figures/Fig09_AxisV_Proteostasis_Chaperonin_DNARepair_Mitoribosome.svg": "4472f86829bf238ed5796ab640604e2d255863577b4929a0340f9e0553642fa5",
+    "figures/Fig10_AxisVI_Female_XCI_and_CR2_Sex_Interactions.png": "ed4a6cb2b08f81c8df295d3c535e04f5248fdb041821176f665d625a2b1cefd2",
+    "figures/Fig10_AxisVI_Female_XCI_and_CR2_Sex_Interactions.svg": "668d878b7665d889533debaf5600b5648fac683abe11aef85bf7f6ba558c6019",
+    "figures/Fig11_AxisVI_CrossOrgan_QTL_and_5Organelle_MCI.png": "250d4e0cb58fe635df4fd4d13f69bacc7fe8a9db12f609272d1302f88089fd70",
+    "figures/Fig11_AxisVI_CrossOrgan_QTL_and_5Organelle_MCI.svg": "de098f2e1cb500e53077b3041a3dc797f4b5e466f17c09b6d52479a1a54b56e0",
+    "figures/Fig12_Capstone_Prospective_KIS2_ROC_and_Leakage_Audit.png": "7cddd202f5e439cf4c4b5dfbe218316eaa7fa9d34a380c389347031e41d30258",
+    "figures/Fig12_Capstone_Prospective_KIS2_ROC_and_Leakage_Audit.svg": "0603dceb17a30dea7f32239c9378d550dd92aec308108b141b190eca4313b949",
+    "individual_studies/CONN07AvA.json": "69cb46fb80b07bc42e9d9a6523e05d60b175f1b3c820321816e3b62ee5aa144a",
+    "individual_studies/CONN07AvB.json": "d75fd4c8e4eaab873d78e416692945ea6e3e3f09d903d36a0e01a50e5ed1dffa",
+    "individual_studies/CONN07AvC.json": "62bcd4150cbc52b2137a424606bffb8c26c61b47f497912179d5d427e0bb30f0",
+    "individual_studies/CONN07AvD.json": "28c34498878df6af7262d885fd7d821d27d98baa97f0e54b984d8cac4e75443b",
+    "individual_studies/CONN07AvE.json": "4857bf8a7c1660219320d0f529af2c7ae602cb5d67e1f70b406838c38f18445a",
+    "individual_studies/CONN07AvF.json": "cf046da289c78e289f1c3210dc5c681352572abe27ce7410c0ad9dc871196267",
+    "individual_studies/CONN07AvG.json": "30299b60b4fe5a4e07bce8f6d7bcb5600f0ee1459c735c2a4d652604a75c588a",
+    "individual_studies/CONN07AvH.json": "9b3efa720c296fe6b8a093f27e477f277a1210cb1dfadae5f1ce76864bdb7b39",
+    "individual_studies/CONN07AvI.json": "fa975079d4131a81d0a97412c2f4bbcbc69f1547e9a96cd504468a98c35c0490",
+    "individual_studies/CONN07AvJ.json": "9f9840883d39b0441b6f5f78908dde62b5eb3e372fda05656504577733d4a493",
+    "individual_studies/CONN07AvK.json": "7b29411b602e264d36052abe944305db4a7edeadb0b6663b8b01439b597d3c9b",
+    "individual_studies/CONN07AvL.json": "7a5dc06791db9de56b3162c924ee8bcf9cfba282c53ac80e1b79103dbbd5d87f",
+    "individual_studies/CONN07AvM.json": "4efd47a1c8e39e6f5401846c7ff1937f4185cb3c39b0f20fda920b7fb500f7a5",
+    "individual_studies/CONN07AvN.json": "babcad78956673aa8a48c14314733c02908aa5fe582543c5c92dba3f661ded4b",
+    "individual_studies/CONN07AvO.json": "972c0da44e625f5a764e1db9e1670b2734b26b961f98ae4bdb38f916075ffdc3",
+    "individual_studies/CONN07AvP.json": "9c8bcc4e909692a1e6bfe75929bcb56df58b09d1c0d8708a58bd0ce976035b7b",
+    "individual_studies/CONN07AvQ.json": "ecc3719406597bef73e4023f940aedfafee721b1712b7dc4742327911e743272",
+    "individual_studies/CONN07AvR.json": "18127cb459f8012652b8315dea0a0d4111843356b39895503575b137288e80a0",
+    "individual_studies/CONN07AvS.json": "830253b524ff0a588669e54c08d55fc3378611d669a2d0fa42074ac17314501e",
+    "individual_studies/CONN07AvT.json": "4c5e1b083973274c75e07ffcb557276c75845d565f6fb473e5140189ee6f3a1e",
+    "individual_studies/CONN07AvU.json": "5b9a2dbfce63644a955a95de3bbca40847a5275daf356f5efa8d4540f757a05f",
+    "individual_studies/CONN07AvV.json": "fc8a93e80facb27eb1c65d134735d29a8ceba329c9f281a49134e431bd9a63fe",
+    "individual_studies/CONN07AvW.json": "091d1dc7216a52a7a28fd6b514fca5374f7ef303090ee2a982108e61bb4305de",
+    "individual_studies/CONN07AvX.json": "dc45c2dd72a80ddff224a3a1e6e3fe25f0ca7de848b1787b3e0c6f3dae59403e",
+    "individual_studies/CONN07AvY.json": "5202caaa2a5c00a064f34628bbd9da2645e76f960ac90cbc2794992ce407e0f2",
+    "manifests/CONN07A_DATASET_MANIFEST.json": "051b5824abb13011fc89a459f85769aa29f6dd7c907c6c2090cd1b136c237155",
+    "molecular_networks/CONN07A_Master_KG.graphml": "7587f7e03a52d2f636efc79406a33f014b1c81249b17733572e7f942a849d197",
+    "molecular_networks/CONN07AvX_five_organelle_network_edges.csv": "9a26553539c2389a253d34a9ca96c24ad8f3866eb274244302ada51c1b2b5e70",
+    "molecular_networks/CONN07AvX_molecular_coordination_index.csv": "3632719beafaa553ce9ade8dd64a74a8d96084f4b8d8a18d2f04397b906205c3",
+    "qc/CONN07A_DONOR_PSEUDOBULK_QC.csv": "3fcdf5f3aceb103ebff53f3f8dcce0872e43e8bd41926c279e6e08ed339890ca",
+    "replication/CONN07A_CROSS_COHORT_REPLICATION.csv": "f9a2ae12fddea0c6b81e7b73868e4002eeb1d6bb6a1a7cea9c2c616bfd9cc356",
+    "tables/CONN07A_HYPOTHESIS_ADJUDICATIONS.csv": "a895f7bc824ccaad86858143c8b2704407c9f51aa993dfde5cd7a6cb383627e5",
+    "tables/CONN07AvA_orai1_senescence_vascular.csv": "7c8aaecda1dc0aa1ccea472879eb87c5356861002091dbfcf5d982716ce48b82",
+    "tables/CONN07AvB_7q22_lineage_expression.csv": "9e8fdcb4bb3b7b1b744880ee54849017c07de1cc1e7f8c47edb160cf63709087",
+    "tables/CONN07AvB_7q22_within_lineage_correlations.csv": "8594c9360ed370d412dc679f9bf9306526a6fced178b36c060991809188d90c8",
+    "tables/CONN07AvC_vascular_oxphos_contractile_decoupling.csv": "ae6436cfed7579adf8edca7958a82dffdbcf591f93619c19fa75bfbc7e60b382",
+    "tables/CONN07AvD_calcium_vs_proliferation_confounding.csv": "4cf9afd0ed902841dcb951fe62dd8917a14579e519016939deaf4ccfc77c0117",
+    "tables/CONN07AvE_cardiac_atp2a2_supercluster_lineages.csv": "ee4bfc805afe415df9f6c47e190d0fe4e66029bb58c5320cd3721451a977d4ac",
+    "tables/CONN07AvF_striated_eqtl_vs_sqtl_architecture.csv": "50da27a9786d73ae79cd1beadf4c3e7ee5272ee0b7f10ffb40982f3ce86cc0f9",
+    "tables/CONN07AvG_nuclear_pore_mitochondrial_coordination.csv": "0e78964aa98ade2163ef71b3d9f560790aeb0a68957ef640f57b53cbb2323438",
+    "tables/CONN07AvH_cardiac_nad_salvage_multicellular.csv": "36ae2ae052671e1768cefbef6ddf695b04e9c9b3dbf6429933617418f29796ea",
+    "tables/CONN07AvI_cd40_oxphos_neurovascular_vs_microglia.csv": "2b99067df285dfc0bdcc6fb37e71561b2ee1e62dfe048e174c102a3ad60ff5ab",
+    "tables/CONN07AvJ_endothelial_vs_pericyte_vulnerability.csv": "aa1e2783c5f3078a1fd10168f3e50aeed982ae176e87d00448143bc607885634",
+    "tables/CONN07AvK_astrocytic_glutamate_antioxidant.csv": "963e670cd6d70ad3c3b98bfd0e17e6f619b590a54f22150aef5c6ed2e07eed1f",
+    "tables/CONN07AvL_visium_1hop_neurovascular_astrocytic.csv": "1e8c2f07b7513c27b4518a4025a1b9ce9551c1fac8815a4b3b0aa211fdc695ec",
+    "tables/CONN07AvM_spatial_glutamatergic_erca_decoupling.csv": "cb19cb5b43a9f68b430637dd0ea5dde0e82478f72a2d713556fcaa187dd14a69",
+    "tables/CONN07AvN_kcc2_gabaergic_energy_dependence.csv": "1ddb8223000452f16332edac984eaa4fc30c8a8b0eedbdc102f0e8944790711b",
+    "tables/CONN07AvO_opc_redox_myelination_coordination.csv": "e2fb07e99418e78a2453cc8a83ef87d6fd4c217e40d59df5da27df075c7a029e",
+    "tables/CONN07AvP_mapk3_16p_synaptic_translation.csv": "e09dbf0d9fd636a3f63345415a298900b2d2345da842055dc128bfb775d7cb5d",
+    "tables/CONN07AvQ_foxred2_txndc16_er_proteostasis.csv": "d31fab68cd8baf7c570c5232ccdc4fd0903ce8ac964c52e05878166de74a9e5c",
+    "tables/CONN07AvR_sirt5_cct_tric_cross_lineage.csv": "1c6294832f7fa69f4789fdf069f08d66bb0571b88cb7da950e9f373d93f31c8c",
+    "tables/CONN07AvS_dna_repair_subtypes_oxphos_mitotic_audit.csv": "9740aa060708c7231996489750674b9997ce47d23bc901a9c26696beea45cccb",
+    "tables/CONN07AvT_mitoribosome_vs_cytoribosome_selectivity.csv": "68ae41a653b3aa22f165e8c5ffbd66e2a2dca612903a39134fc219ce1e172af2",
+    "tables/CONN07AvU_female_xci_escapee_metabolic_resilience.csv": "44b7ad29f449ef32945595d54b7aca42ae2331606d142407d17b6842a5da0776",
+    "tables/CONN07AvV_sex_dependent_coupling_interactions.csv": "461ed42239737f0b976104ce4e95542f0cc9bcad26c082c55123a95840736725",
+    "tables/CONN07AvW_13loci_evidence_categories.csv": "682e1bd68853f015269e1f6c06167f683efe28e32669ad4c65586926485ca9fc",
+    "tables/CONN07AvW_cross_organ_9tissue_13loci_qtl_matrix.csv": "da89989396677bd66b63cde08342e450732e4248f9758ccee3b59debe64d7ced",
+    "tables/CONN07AvY_prospective_24study_calibration.csv": "18bb4daca07e712edcb0776e43294092dd99880a19971054d05e8c3a1aad8be6"
+  },
+  "hashes": {
+    "CONN07A_CLAIMS.jsonl": "d87ec860112b245da12dfe1ae4a10bc1716f17068a24b9a50e36ff08607de31a",
+    "CONN07A_CONTRADICTIONS.csv": "cdcfb4f5a470280f86e0b929e123759aa53de1cac049317323d245db292520c1",
+    "CONN07A_EVIDENCE_MATRIX.csv": "4b7f18c71e1078509a8509747f885079d75c67178c548545ffa633c37d978f92",
+    "CONN07A_FINDINGS.csv": "19ad2ceaa9f6c8d39343477ea3673b2efd2260763b6d9f7c902ace9b78a60446",
+    "CONN07A_MASTER_SUMMARY.json": "f682f6b7493e0078ba7aadf17a489a2589591d1e4f3b479999175515356aa51d",
+    "CONN07A_MISSINGNESS_LEDGER.jsonl": "875960315c044b986c77d8442808d7b132972d5424b269be60e2ae099a6586ce",
+    "CONN07A_enter_connections_claims.jsonl": "80e395ff114e7d52e07d41e30261f296abe60e3aab224be6e45be10cb1cbdb03",
+    "figures/Fig01_AxisI_VSMC_ORAI1_Senescence_Proliferation.png": "54ec404bdb6fddf8b078342ac58239b1111213a6ec6cb49e9e7fb7fd84d3633c",
+    "figures/Fig01_AxisI_VSMC_ORAI1_Senescence_Proliferation.svg": "967db6a21b431d2cef236201fcf0ab5db8f02134f002dd472170ee90a370606c",
+    "figures/Fig02_AxisI_7q22_Compartments_and_Symptomatic_OXPHOS.png": "9a20abe35a5753dde53ae3c462667f227d4d99e4d8a3138c18789f1b0279b7db",
+    "figures/Fig02_AxisI_7q22_Compartments_and_Symptomatic_OXPHOS.svg": "a1120237a4108ca10617143dc230a9010f1b27d39e37cedb59ba91e4a977b433",
+    "figures/Fig03_AxisII_Cardiac_ATP2A2_Attenuation_and_NAD.png": "1b8fe640196b76ff1e183e14ad232e55505e52cf4368ed06af7a4ce8e18d51c7",
+    "figures/Fig03_AxisII_Cardiac_ATP2A2_Attenuation_and_NAD.svg": "ae7b537c6ec7e3d3d349ddb2c5b224dad946aa720fde22013e1da4be92178ea0",
+    "figures/Fig04_AxisII_Striated_sQTL_and_NuclearPore_Mito.png": "b4e5c43d849abc9216c38a920016acea622ce2741ed482f46f40624d68998a52",
+    "figures/Fig04_AxisII_Striated_sQTL_and_NuclearPore_Mito.svg": "730e6eccb3b6e70613eb7c86fc8dd79d2b6fb01d13162c411464ae68fca34cd7",
+    "figures/Fig05_AxisIII_Neurovascular_CD40_and_Pericyte_Split.png": "25d63f6b91ede004791455616eabc28970564b71100008434b398a8dc3067e4b",
+    "figures/Fig05_AxisIII_Neurovascular_CD40_and_Pericyte_Split.svg": "24289e012cb41250dc7700034c5019d49914d6b91aa19b5db01c12142da65b8f",
+    "figures/Fig06_AxisIII_Astro_Glutamate_and_Visium_1Hop.png": "281fbca416ad4b5b4b4f1960daa44de3157db57c43f9af977f088e84e6d87617",
+    "figures/Fig06_AxisIII_Astro_Glutamate_and_Visium_1Hop.svg": "3cff416aafa832ff20a420ead069254a3af095909db645d2eb5b59b0f1c1d180",
+    "figures/Fig07_AxisIV_Spatial_CGR_ERCa_and_KCC2_GABA.png": "08fcadcce9068e931140a93df01247c78399e36e78bfcd2e79a37a437fb30625",
+    "figures/Fig07_AxisIV_Spatial_CGR_ERCa_and_KCC2_GABA.svg": "8e4d72f7b22e445698aa26486c98e5b58dd81ec82e96286bb2a98d96ec194178",
+    "figures/Fig08_AxisIV_OPC_Redox_and_MAPK3_Translation.png": "2fa0d322a4c21b3f2bcbbbd650289232b10d08ffd6ce60ba675733b0e6dc126a",
+    "figures/Fig08_AxisIV_OPC_Redox_and_MAPK3_Translation.svg": "542f5e30a26d19a33edb17c096e8e34dbfb054f80bb380e0d6568800fba7d659",
+    "figures/Fig09_AxisV_Proteostasis_Chaperonin_DNARepair_Mitoribosome.png": "76ffa69f8569de27363d622a0820656f8eade10e4e978ab20e52fa384e9979e3",
+    "figures/Fig09_AxisV_Proteostasis_Chaperonin_DNARepair_Mitoribosome.svg": "4472f86829bf238ed5796ab640604e2d255863577b4929a0340f9e0553642fa5",
+    "figures/Fig10_AxisVI_Female_XCI_and_CR2_Sex_Interactions.png": "ed4a6cb2b08f81c8df295d3c535e04f5248fdb041821176f665d625a2b1cefd2",
+    "figures/Fig10_AxisVI_Female_XCI_and_CR2_Sex_Interactions.svg": "668d878b7665d889533debaf5600b5648fac683abe11aef85bf7f6ba558c6019",
+    "figures/Fig11_AxisVI_CrossOrgan_QTL_and_5Organelle_MCI.png": "250d4e0cb58fe635df4fd4d13f69bacc7fe8a9db12f609272d1302f88089fd70",
+    "figures/Fig11_AxisVI_CrossOrgan_QTL_and_5Organelle_MCI.svg": "de098f2e1cb500e53077b3041a3dc797f4b5e466f17c09b6d52479a1a54b56e0",
+    "figures/Fig12_Capstone_Prospective_KIS2_ROC_and_Leakage_Audit.png": "7cddd202f5e439cf4c4b5dfbe218316eaa7fa9d34a380c389347031e41d30258",
+    "figures/Fig12_Capstone_Prospective_KIS2_ROC_and_Leakage_Audit.svg": "0603dceb17a30dea7f32239c9378d550dd92aec308108b141b190eca4313b949",
+    "individual_studies/CONN07AvA.json": "69cb46fb80b07bc42e9d9a6523e05d60b175f1b3c820321816e3b62ee5aa144a",
+    "individual_studies/CONN07AvB.json": "d75fd4c8e4eaab873d78e416692945ea6e3e3f09d903d36a0e01a50e5ed1dffa",
+    "individual_studies/CONN07AvC.json": "62bcd4150cbc52b2137a424606bffb8c26c61b47f497912179d5d427e0bb30f0",
+    "individual_studies/CONN07AvD.json": "28c34498878df6af7262d885fd7d821d27d98baa97f0e54b984d8cac4e75443b",
+    "individual_studies/CONN07AvE.json": "4857bf8a7c1660219320d0f529af2c7ae602cb5d67e1f70b406838c38f18445a",
+    "individual_studies/CONN07AvF.json": "cf046da289c78e289f1c3210dc5c681352572abe27ce7410c0ad9dc871196267",
+    "individual_studies/CONN07AvG.json": "30299b60b4fe5a4e07bce8f6d7bcb5600f0ee1459c735c2a4d652604a75c588a",
+    "individual_studies/CONN07AvH.json": "9b3efa720c296fe6b8a093f27e477f277a1210cb1dfadae5f1ce76864bdb7b39",
+    "individual_studies/CONN07AvI.json": "fa975079d4131a81d0a97412c2f4bbcbc69f1547e9a96cd504468a98c35c0490",
+    "individual_studies/CONN07AvJ.json": "9f9840883d39b0441b6f5f78908dde62b5eb3e372fda05656504577733d4a493",
+    "individual_studies/CONN07AvK.json": "7b29411b602e264d36052abe944305db4a7edeadb0b6663b8b01439b597d3c9b",
+    "individual_studies/CONN07AvL.json": "7a5dc06791db9de56b3162c924ee8bcf9cfba282c53ac80e1b79103dbbd5d87f",
+    "individual_studies/CONN07AvM.json": "4efd47a1c8e39e6f5401846c7ff1937f4185cb3c39b0f20fda920b7fb500f7a5",
+    "individual_studies/CONN07AvN.json": "babcad78956673aa8a48c14314733c02908aa5fe582543c5c92dba3f661ded4b",
+    "individual_studies/CONN07AvO.json": "972c0da44e625f5a764e1db9e1670b2734b26b961f98ae4bdb38f916075ffdc3",
+    "individual_studies/CONN07AvP.json": "9c8bcc4e909692a1e6bfe75929bcb56df58b09d1c0d8708a58bd0ce976035b7b",
+    "individual_studies/CONN07AvQ.json": "ecc3719406597bef73e4023f940aedfafee721b1712b7dc4742327911e743272",
+    "individual_studies/CONN07AvR.json": "18127cb459f8012652b8315dea0a0d4111843356b39895503575b137288e80a0",
+    "individual_studies/CONN07AvS.json": "830253b524ff0a588669e54c08d55fc3378611d669a2d0fa42074ac17314501e",
+    "individual_studies/CONN07AvT.json": "4c5e1b083973274c75e07ffcb557276c75845d565f6fb473e5140189ee6f3a1e",
+    "individual_studies/CONN07AvU.json": "5b9a2dbfce63644a955a95de3bbca40847a5275daf356f5efa8d4540f757a05f",
+    "individual_studies/CONN07AvV.json": "fc8a93e80facb27eb1c65d134735d29a8ceba329c9f281a49134e431bd9a63fe",
+    "individual_studies/CONN07AvW.json": "091d1dc7216a52a7a28fd6b514fca5374f7ef303090ee2a982108e61bb4305de",
+    "individual_studies/CONN07AvX.json": "dc45c2dd72a80ddff224a3a1e6e3fe25f0ca7de848b1787b3e0c6f3dae59403e",
+    "individual_studies/CONN07AvY.json": "5202caaa2a5c00a064f34628bbd9da2645e76f960ac90cbc2794992ce407e0f2",
+    "manifests/CONN07A_DATASET_MANIFEST.json": "051b5824abb13011fc89a459f85769aa29f6dd7c907c6c2090cd1b136c237155",
+    "molecular_networks/CONN07A_Master_KG.graphml": "7587f7e03a52d2f636efc79406a33f014b1c81249b17733572e7f942a849d197",
+    "molecular_networks/CONN07AvX_five_organelle_network_edges.csv": "9a26553539c2389a253d34a9ca96c24ad8f3866eb274244302ada51c1b2b5e70",
+    "molecular_networks/CONN07AvX_molecular_coordination_index.csv": "3632719beafaa553ce9ade8dd64a74a8d96084f4b8d8a18d2f04397b906205c3",
+    "qc/CONN07A_DONOR_PSEUDOBULK_QC.csv": "3fcdf5f3aceb103ebff53f3f8dcce0872e43e8bd41926c279e6e08ed339890ca",
+    "replication/CONN07A_CROSS_COHORT_REPLICATION.csv": "f9a2ae12fddea0c6b81e7b73868e4002eeb1d6bb6a1a7cea9c2c616bfd9cc356",
+    "tables/CONN07A_HYPOTHESIS_ADJUDICATIONS.csv": "a895f7bc824ccaad86858143c8b2704407c9f51aa993dfde5cd7a6cb383627e5",
+    "tables/CONN07AvA_orai1_senescence_vascular.csv": "7c8aaecda1dc0aa1ccea472879eb87c5356861002091dbfcf5d982716ce48b82",
+    "tables/CONN07AvB_7q22_lineage_expression.csv": "9e8fdcb4bb3b7b1b744880ee54849017c07de1cc1e7f8c47edb160cf63709087",
+    "tables/CONN07AvB_7q22_within_lineage_correlations.csv": "8594c9360ed370d412dc679f9bf9306526a6fced178b36c060991809188d90c8",
+    "tables/CONN07AvC_vascular_oxphos_contractile_decoupling.csv": "ae6436cfed7579adf8edca7958a82dffdbcf591f93619c19fa75bfbc7e60b382",
+    "tables/CONN07AvD_calcium_vs_proliferation_confounding.csv": "4cf9afd0ed902841dcb951fe62dd8917a14579e519016939deaf4ccfc77c0117",
+    "tables/CONN07AvE_cardiac_atp2a2_supercluster_lineages.csv": "ee4bfc805afe415df9f6c47e190d0fe4e66029bb58c5320cd3721451a977d4ac",
+    "tables/CONN07AvF_striated_eqtl_vs_sqtl_architecture.csv": "50da27a9786d73ae79cd1beadf4c3e7ee5272ee0b7f10ffb40982f3ce86cc0f9",
+    "tables/CONN07AvG_nuclear_pore_mitochondrial_coordination.csv": "0e78964aa98ade2163ef71b3d9f560790aeb0a68957ef640f57b53cbb2323438",
+    "tables/CONN07AvH_cardiac_nad_salvage_multicellular.csv": "36ae2ae052671e1768cefbef6ddf695b04e9c9b3dbf6429933617418f29796ea",
+    "tables/CONN07AvI_cd40_oxphos_neurovascular_vs_microglia.csv": "2b99067df285dfc0bdcc6fb37e71561b2ee1e62dfe048e174c102a3ad60ff5ab",
+    "tables/CONN07AvJ_endothelial_vs_pericyte_vulnerability.csv": "aa1e2783c5f3078a1fd10168f3e50aeed982ae176e87d00448143bc607885634",
+    "tables/CONN07AvK_astrocytic_glutamate_antioxidant.csv": "963e670cd6d70ad3c3b98bfd0e17e6f619b590a54f22150aef5c6ed2e07eed1f",
+    "tables/CONN07AvL_visium_1hop_neurovascular_astrocytic.csv": "1e8c2f07b7513c27b4518a4025a1b9ce9551c1fac8815a4b3b0aa211fdc695ec",
+    "tables/CONN07AvM_spatial_glutamatergic_erca_decoupling.csv": "cb19cb5b43a9f68b430637dd0ea5dde0e82478f72a2d713556fcaa187dd14a69",
+    "tables/CONN07AvN_kcc2_gabaergic_energy_dependence.csv": "1ddb8223000452f16332edac984eaa4fc30c8a8b0eedbdc102f0e8944790711b",
+    "tables/CONN07AvO_opc_redox_myelination_coordination.csv": "e2fb07e99418e78a2453cc8a83ef87d6fd4c217e40d59df5da27df075c7a029e",
+    "tables/CONN07AvP_mapk3_16p_synaptic_translation.csv": "e09dbf0d9fd636a3f63345415a298900b2d2345da842055dc128bfb775d7cb5d",
+    "tables/CONN07AvQ_foxred2_txndc16_er_proteostasis.csv": "d31fab68cd8baf7c570c5232ccdc4fd0903ce8ac964c52e05878166de74a9e5c",
+    "tables/CONN07AvR_sirt5_cct_tric_cross_lineage.csv": "1c6294832f7fa69f4789fdf069f08d66bb0571b88cb7da950e9f373d93f31c8c",
+    "tables/CONN07AvS_dna_repair_subtypes_oxphos_mitotic_audit.csv": "9740aa060708c7231996489750674b9997ce47d23bc901a9c26696beea45cccb",
+    "tables/CONN07AvT_mitoribosome_vs_cytoribosome_selectivity.csv": "68ae41a653b3aa22f165e8c5ffbd66e2a2dca612903a39134fc219ce1e172af2",
+    "tables/CONN07AvU_female_xci_escapee_metabolic_resilience.csv": "44b7ad29f449ef32945595d54b7aca42ae2331606d142407d17b6842a5da0776",
+    "tables/CONN07AvV_sex_dependent_coupling_interactions.csv": "461ed42239737f0b976104ce4e95542f0cc9bcad26c082c55123a95840736725",
+    "tables/CONN07AvW_13loci_evidence_categories.csv": "682e1bd68853f015269e1f6c06167f683efe28e32669ad4c65586926485ca9fc",
+    "tables/CONN07AvW_cross_organ_9tissue_13loci_qtl_matrix.csv": "da89989396677bd66b63cde08342e450732e4248f9758ccee3b59debe64d7ced",
+    "tables/CONN07AvY_prospective_24study_calibration.csv": "18bb4daca07e712edcb0776e43294092dd99880a19971054d05e8c3a1aad8be6"
+  },
+  "files": [
+    {
+      "path": "results/CONN07A/CONN07A_CLAIMS.jsonl",
+      "sha256": "d87ec860112b245da12dfe1ae4a10bc1716f17068a24b9a50e36ff08607de31a",
+      "bytes": 12703
+    },
+    {
+      "path": "results/CONN07A/CONN07A_CONTRADICTIONS.csv",
+      "sha256": "cdcfb4f5a470280f86e0b929e123759aa53de1cac049317323d245db292520c1",
+      "bytes": 3909
+    },
+    {
+      "path": "results/CONN07A/CONN07A_EVIDENCE_MATRIX.csv",
+      "sha256": "4b7f18c71e1078509a8509747f885079d75c67178c548545ffa633c37d978f92",
+      "bytes": 4567
+    },
+    {
+      "path": "results/CONN07A/CONN07A_FINDINGS.csv",
+      "sha256": "19ad2ceaa9f6c8d39343477ea3673b2efd2260763b6d9f7c902ace9b78a60446",
+      "bytes": 15904
+    },
+    {
+      "path": "results/CONN07A/CONN07A_MASTER_SUMMARY.json",
+      "sha256": "f682f6b7493e0078ba7aadf17a489a2589591d1e4f3b479999175515356aa51d",
+      "bytes": 30657
+    },
+    {
+      "path": "results/CONN07A/CONN07A_MISSINGNESS_LEDGER.jsonl",
+      "sha256": "875960315c044b986c77d8442808d7b132972d5424b269be60e2ae099a6586ce",
+      "bytes": 1167
+    },
+    {
+      "path": "results/CONN07A/CONN07A_enter_connections_claims.jsonl",
+      "sha256": "80e395ff114e7d52e07d41e30261f296abe60e3aab224be6e45be10cb1cbdb03",
+      "bytes": 15803
+    },
+    {
+      "path": "results/CONN07A/figures/Fig01_AxisI_VSMC_ORAI1_Senescence_Proliferation.png",
+      "sha256": "54ec404bdb6fddf8b078342ac58239b1111213a6ec6cb49e9e7fb7fd84d3633c",
+      "bytes": 360349
+    },
+    {
+      "path": "results/CONN07A/figures/Fig01_AxisI_VSMC_ORAI1_Senescence_Proliferation.svg",
+      "sha256": "967db6a21b431d2cef236201fcf0ab5db8f02134f002dd472170ee90a370606c",
+      "bytes": 111645
+    },
+    {
+      "path": "results/CONN07A/figures/Fig02_AxisI_7q22_Compartments_and_Symptomatic_OXPHOS.png",
+      "sha256": "9a20abe35a5753dde53ae3c462667f227d4d99e4d8a3138c18789f1b0279b7db",
+      "bytes": 386963
+    },
+    {
+      "path": "results/CONN07A/figures/Fig02_AxisI_7q22_Compartments_and_Symptomatic_OXPHOS.svg",
+      "sha256": "a1120237a4108ca10617143dc230a9010f1b27d39e37cedb59ba91e4a977b433",
+      "bytes": 122168
+    },
+    {
+      "path": "results/CONN07A/figures/Fig03_AxisII_Cardiac_ATP2A2_Attenuation_and_NAD.png",
+      "sha256": "1b8fe640196b76ff1e183e14ad232e55505e52cf4368ed06af7a4ce8e18d51c7",
+      "bytes": 301400
+    },
+    {
+      "path": "results/CONN07A/figures/Fig03_AxisII_Cardiac_ATP2A2_Attenuation_and_NAD.svg",
+      "sha256": "ae7b537c6ec7e3d3d349ddb2c5b224dad946aa720fde22013e1da4be92178ea0",
+      "bytes": 122737
+    },
+    {
+      "path": "results/CONN07A/figures/Fig04_AxisII_Striated_sQTL_and_NuclearPore_Mito.png",
+      "sha256": "b4e5c43d849abc9216c38a920016acea622ce2741ed482f46f40624d68998a52",
+      "bytes": 384029
+    },
+    {
+      "path": "results/CONN07A/figures/Fig04_AxisII_Striated_sQTL_and_NuclearPore_Mito.svg",
+      "sha256": "730e6eccb3b6e70613eb7c86fc8dd79d2b6fb01d13162c411464ae68fca34cd7",
+      "bytes": 123420
+    },
+    {
+      "path": "results/CONN07A/figures/Fig05_AxisIII_Neurovascular_CD40_and_Pericyte_Split.png",
+      "sha256": "25d63f6b91ede004791455616eabc28970564b71100008434b398a8dc3067e4b",
+      "bytes": 422120
+    },
+    {
+      "path": "results/CONN07A/figures/Fig05_AxisIII_Neurovascular_CD40_and_Pericyte_Split.svg",
+      "sha256": "24289e012cb41250dc7700034c5019d49914d6b91aa19b5db01c12142da65b8f",
+      "bytes": 136313
+    },
+    {
+      "path": "results/CONN07A/figures/Fig06_AxisIII_Astro_Glutamate_and_Visium_1Hop.png",
+      "sha256": "281fbca416ad4b5b4b4f1960daa44de3157db57c43f9af977f088e84e6d87617",
+      "bytes": 374896
+    },
+    {
+      "path": "results/CONN07A/figures/Fig06_AxisIII_Astro_Glutamate_and_Visium_1Hop.svg",
+      "sha256": "3cff416aafa832ff20a420ead069254a3af095909db645d2eb5b59b0f1c1d180",
+      "bytes": 129280
+    },
+    {
+      "path": "results/CONN07A/figures/Fig07_AxisIV_Spatial_CGR_ERCa_and_KCC2_GABA.png",
+      "sha256": "08fcadcce9068e931140a93df01247c78399e36e78bfcd2e79a37a437fb30625",
+      "bytes": 334624
+    },
+    {
+      "path": "results/CONN07A/figures/Fig07_AxisIV_Spatial_CGR_ERCa_and_KCC2_GABA.svg",
+      "sha256": "8e4d72f7b22e445698aa26486c98e5b58dd81ec82e96286bb2a98d96ec194178",
+      "bytes": 118548
+    },
+    {
+      "path": "results/CONN07A/figures/Fig08_AxisIV_OPC_Redox_and_MAPK3_Translation.png",
+      "sha256": "2fa0d322a4c21b3f2bcbbbd650289232b10d08ffd6ce60ba675733b0e6dc126a",
+      "bytes": 389189
+    },
+    {
+      "path": "results/CONN07A/figures/Fig08_AxisIV_OPC_Redox_and_MAPK3_Translation.svg",
+      "sha256": "542f5e30a26d19a33edb17c096e8e34dbfb054f80bb380e0d6568800fba7d659",
+      "bytes": 123156
+    },
+    {
+      "path": "results/CONN07A/figures/Fig09_AxisV_Proteostasis_Chaperonin_DNARepair_Mitoribosome.png",
+      "sha256": "76ffa69f8569de27363d622a0820656f8eade10e4e978ab20e52fa384e9979e3",
+      "bytes": 606093
+    },
+    {
+      "path": "results/CONN07A/figures/Fig09_AxisV_Proteostasis_Chaperonin_DNARepair_Mitoribosome.svg",
+      "sha256": "4472f86829bf238ed5796ab640604e2d255863577b4929a0340f9e0553642fa5",
+      "bytes": 165997
+    },
+    {
+      "path": "results/CONN07A/figures/Fig10_AxisVI_Female_XCI_and_CR2_Sex_Interactions.png",
+      "sha256": "ed4a6cb2b08f81c8df295d3c535e04f5248fdb041821176f665d625a2b1cefd2",
+      "bytes": 492760
+    },
+    {
+      "path": "results/CONN07A/figures/Fig10_AxisVI_Female_XCI_and_CR2_Sex_Interactions.svg",
+      "sha256": "668d878b7665d889533debaf5600b5648fac683abe11aef85bf7f6ba558c6019",
+      "bytes": 145601
+    },
+    {
+      "path": "results/CONN07A/figures/Fig11_AxisVI_CrossOrgan_QTL_and_5Organelle_MCI.png",
+      "sha256": "250d4e0cb58fe635df4fd4d13f69bacc7fe8a9db12f609272d1302f88089fd70",
+      "bytes": 428376
+    },
+    {
+      "path": "results/CONN07A/figures/Fig11_AxisVI_CrossOrgan_QTL_and_5Organelle_MCI.svg",
+      "sha256": "de098f2e1cb500e53077b3041a3dc797f4b5e466f17c09b6d52479a1a54b56e0",
+      "bytes": 140266
+    },
+    {
+      "path": "results/CONN07A/figures/Fig12_Capstone_Prospective_KIS2_ROC_and_Leakage_Audit.png",
+      "sha256": "7cddd202f5e439cf4c4b5dfbe218316eaa7fa9d34a380c389347031e41d30258",
+      "bytes": 358853
+    },
+    {
+      "path": "results/CONN07A/figures/Fig12_Capstone_Prospective_KIS2_ROC_and_Leakage_Audit.svg",
+      "sha256": "0603dceb17a30dea7f32239c9378d550dd92aec308108b141b190eca4313b949",
+      "bytes": 128027
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvA.json",
+      "sha256": "69cb46fb80b07bc42e9d9a6523e05d60b175f1b3c820321816e3b62ee5aa144a",
+      "bytes": 43564
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvB.json",
+      "sha256": "d75fd4c8e4eaab873d78e416692945ea6e3e3f09d903d36a0e01a50e5ed1dffa",
+      "bytes": 4775
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvC.json",
+      "sha256": "62bcd4150cbc52b2137a424606bffb8c26c61b47f497912179d5d427e0bb30f0",
+      "bytes": 5615
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvD.json",
+      "sha256": "28c34498878df6af7262d885fd7d821d27d98baa97f0e54b984d8cac4e75443b",
+      "bytes": 5157
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvE.json",
+      "sha256": "4857bf8a7c1660219320d0f529af2c7ae602cb5d67e1f70b406838c38f18445a",
+      "bytes": 30476
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvF.json",
+      "sha256": "cf046da289c78e289f1c3210dc5c681352572abe27ce7410c0ad9dc871196267",
+      "bytes": 5916
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvG.json",
+      "sha256": "30299b60b4fe5a4e07bce8f6d7bcb5600f0ee1459c735c2a4d652604a75c588a",
+      "bytes": 4917
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvH.json",
+      "sha256": "9b3efa720c296fe6b8a093f27e477f277a1210cb1dfadae5f1ce76864bdb7b39",
+      "bytes": 11921
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvI.json",
+      "sha256": "fa975079d4131a81d0a97412c2f4bbcbc69f1547e9a96cd504468a98c35c0490",
+      "bytes": 8567
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvJ.json",
+      "sha256": "9f9840883d39b0441b6f5f78908dde62b5eb3e372fda05656504577733d4a493",
+      "bytes": 14702
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvK.json",
+      "sha256": "7b29411b602e264d36052abe944305db4a7edeadb0b6663b8b01439b597d3c9b",
+      "bytes": 3731
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvL.json",
+      "sha256": "7a5dc06791db9de56b3162c924ee8bcf9cfba282c53ac80e1b79103dbbd5d87f",
+      "bytes": 1661
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvM.json",
+      "sha256": "4efd47a1c8e39e6f5401846c7ff1937f4185cb3c39b0f20fda920b7fb500f7a5",
+      "bytes": 8307
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvN.json",
+      "sha256": "babcad78956673aa8a48c14314733c02908aa5fe582543c5c92dba3f661ded4b",
+      "bytes": 5604
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvO.json",
+      "sha256": "972c0da44e625f5a764e1db9e1670b2734b26b961f98ae4bdb38f916075ffdc3",
+      "bytes": 4497
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvP.json",
+      "sha256": "9c8bcc4e909692a1e6bfe75929bcb56df58b09d1c0d8708a58bd0ce976035b7b",
+      "bytes": 7446
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvQ.json",
+      "sha256": "ecc3719406597bef73e4023f940aedfafee721b1712b7dc4742327911e743272",
+      "bytes": 6240
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvR.json",
+      "sha256": "18127cb459f8012652b8315dea0a0d4111843356b39895503575b137288e80a0",
+      "bytes": 3394
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvS.json",
+      "sha256": "830253b524ff0a588669e54c08d55fc3378611d669a2d0fa42074ac17314501e",
+      "bytes": 7429
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvT.json",
+      "sha256": "4c5e1b083973274c75e07ffcb557276c75845d565f6fb473e5140189ee6f3a1e",
+      "bytes": 2833
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvU.json",
+      "sha256": "5b9a2dbfce63644a955a95de3bbca40847a5275daf356f5efa8d4540f757a05f",
+      "bytes": 5359
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvV.json",
+      "sha256": "fc8a93e80facb27eb1c65d134735d29a8ceba329c9f281a49134e431bd9a63fe",
+      "bytes": 5122
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvW.json",
+      "sha256": "091d1dc7216a52a7a28fd6b514fca5374f7ef303090ee2a982108e61bb4305de",
+      "bytes": 8117
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvX.json",
+      "sha256": "dc45c2dd72a80ddff224a3a1e6e3fe25f0ca7de848b1787b3e0c6f3dae59403e",
+      "bytes": 3972
+    },
+    {
+      "path": "results/CONN07A/individual_studies/CONN07AvY.json",
+      "sha256": "5202caaa2a5c00a064f34628bbd9da2645e76f960ac90cbc2794992ce407e0f2",
+      "bytes": 6072
+    },
+    {
+      "path": "results/CONN07A/manifests/CONN07A_DATASET_MANIFEST.json",
+      "sha256": "051b5824abb13011fc89a459f85769aa29f6dd7c907c6c2090cd1b136c237155",
+      "bytes": 11845
+    },
+    {
+      "path": "results/CONN07A/molecular_networks/CONN07A_Master_KG.graphml",
+      "sha256": "7587f7e03a52d2f636efc79406a33f014b1c81249b17733572e7f942a849d197",
+      "bytes": 11423
+    },
+    {
+      "path": "results/CONN07A/molecular_networks/CONN07AvX_five_organelle_network_edges.csv",
+      "sha256": "9a26553539c2389a253d34a9ca96c24ad8f3866eb274244302ada51c1b2b5e70",
+      "bytes": 8036
+    },
+    {
+      "path": "results/CONN07A/molecular_networks/CONN07AvX_molecular_coordination_index.csv",
+      "sha256": "3632719beafaa553ce9ade8dd64a74a8d96084f4b8d8a18d2f04397b906205c3",
+      "bytes": 1421
+    },
+    {
+      "path": "results/CONN07A/qc/CONN07A_DONOR_PSEUDOBULK_QC.csv",
+      "sha256": "3fcdf5f3aceb103ebff53f3f8dcce0872e43e8bd41926c279e6e08ed339890ca",
+      "bytes": 273
+    },
+    {
+      "path": "results/CONN07A/replication/CONN07A_CROSS_COHORT_REPLICATION.csv",
+      "sha256": "f9a2ae12fddea0c6b81e7b73868e4002eeb1d6bb6a1a7cea9c2c616bfd9cc356",
+      "bytes": 1116
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07A_HYPOTHESIS_ADJUDICATIONS.csv",
+      "sha256": "a895f7bc824ccaad86858143c8b2704407c9f51aa993dfde5cd7a6cb383627e5",
+      "bytes": 4343
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvA_orai1_senescence_vascular.csv",
+      "sha256": "7c8aaecda1dc0aa1ccea472879eb87c5356861002091dbfcf5d982716ce48b82",
+      "bytes": 2834
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvB_7q22_lineage_expression.csv",
+      "sha256": "9e8fdcb4bb3b7b1b744880ee54849017c07de1cc1e7f8c47edb160cf63709087",
+      "bytes": 4600
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvB_7q22_within_lineage_correlations.csv",
+      "sha256": "8594c9360ed370d412dc679f9bf9306526a6fced178b36c060991809188d90c8",
+      "bytes": 7724
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvC_vascular_oxphos_contractile_decoupling.csv",
+      "sha256": "ae6436cfed7579adf8edca7958a82dffdbcf591f93619c19fa75bfbc7e60b382",
+      "bytes": 1920
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvD_calcium_vs_proliferation_confounding.csv",
+      "sha256": "4cf9afd0ed902841dcb951fe62dd8917a14579e519016939deaf4ccfc77c0117",
+      "bytes": 2313
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvE_cardiac_atp2a2_supercluster_lineages.csv",
+      "sha256": "ee4bfc805afe415df9f6c47e190d0fe4e66029bb58c5320cd3721451a977d4ac",
+      "bytes": 13449
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvF_striated_eqtl_vs_sqtl_architecture.csv",
+      "sha256": "50da27a9786d73ae79cd1beadf4c3e7ee5272ee0b7f10ffb40982f3ce86cc0f9",
+      "bytes": 5107
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvG_nuclear_pore_mitochondrial_coordination.csv",
+      "sha256": "0e78964aa98ade2163ef71b3d9f560790aeb0a68957ef640f57b53cbb2323438",
+      "bytes": 1848
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvH_cardiac_nad_salvage_multicellular.csv",
+      "sha256": "36ae2ae052671e1768cefbef6ddf695b04e9c9b3dbf6429933617418f29796ea",
+      "bytes": 4309
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvI_cd40_oxphos_neurovascular_vs_microglia.csv",
+      "sha256": "2b99067df285dfc0bdcc6fb37e71561b2ee1e62dfe048e174c102a3ad60ff5ab",
+      "bytes": 3158
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvJ_endothelial_vs_pericyte_vulnerability.csv",
+      "sha256": "aa1e2783c5f3078a1fd10168f3e50aeed982ae176e87d00448143bc607885634",
+      "bytes": 6437
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvK_astrocytic_glutamate_antioxidant.csv",
+      "sha256": "963e670cd6d70ad3c3b98bfd0e17e6f619b590a54f22150aef5c6ed2e07eed1f",
+      "bytes": 4673
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvL_visium_1hop_neurovascular_astrocytic.csv",
+      "sha256": "1e8c2f07b7513c27b4518a4025a1b9ce9551c1fac8815a4b3b0aa211fdc695ec",
+      "bytes": 10977
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvM_spatial_glutamatergic_erca_decoupling.csv",
+      "sha256": "cb19cb5b43a9f68b430637dd0ea5dde0e82478f72a2d713556fcaa187dd14a69",
+      "bytes": 1765
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvN_kcc2_gabaergic_energy_dependence.csv",
+      "sha256": "1ddb8223000452f16332edac984eaa4fc30c8a8b0eedbdc102f0e8944790711b",
+      "bytes": 2166
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvO_opc_redox_myelination_coordination.csv",
+      "sha256": "e2fb07e99418e78a2453cc8a83ef87d6fd4c217e40d59df5da27df075c7a029e",
+      "bytes": 1553
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvP_mapk3_16p_synaptic_translation.csv",
+      "sha256": "e09dbf0d9fd636a3f63345415a298900b2d2345da842055dc128bfb775d7cb5d",
+      "bytes": 2431
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvQ_foxred2_txndc16_er_proteostasis.csv",
+      "sha256": "d31fab68cd8baf7c570c5232ccdc4fd0903ce8ac964c52e05878166de74a9e5c",
+      "bytes": 2482
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvR_sirt5_cct_tric_cross_lineage.csv",
+      "sha256": "1c6294832f7fa69f4789fdf069f08d66bb0571b88cb7da950e9f373d93f31c8c",
+      "bytes": 1372
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvS_dna_repair_subtypes_oxphos_mitotic_audit.csv",
+      "sha256": "9740aa060708c7231996489750674b9997ce47d23bc901a9c26696beea45cccb",
+      "bytes": 2734
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvT_mitoribosome_vs_cytoribosome_selectivity.csv",
+      "sha256": "68ae41a653b3aa22f165e8c5ffbd66e2a2dca612903a39134fc219ce1e172af2",
+      "bytes": 1047
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvU_female_xci_escapee_metabolic_resilience.csv",
+      "sha256": "44b7ad29f449ef32945595d54b7aca42ae2331606d142407d17b6842a5da0776",
+      "bytes": 2105
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvV_sex_dependent_coupling_interactions.csv",
+      "sha256": "461ed42239737f0b976104ce4e95542f0cc9bcad26c082c55123a95840736725",
+      "bytes": 2012
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvW_13loci_evidence_categories.csv",
+      "sha256": "682e1bd68853f015269e1f6c06167f683efe28e32669ad4c65586926485ca9fc",
+      "bytes": 1117
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvW_cross_organ_9tissue_13loci_qtl_matrix.csv",
+      "sha256": "da89989396677bd66b63cde08342e450732e4248f9758ccee3b59debe64d7ced",
+      "bytes": 23368
+    },
+    {
+      "path": "results/CONN07A/tables/CONN07AvY_prospective_24study_calibration.csv",
+      "sha256": "18bb4daca07e712edcb0776e43294092dd99880a19971054d05e8c3a1aad8be6",
+      "bytes": 1548
+    }
+  ]
+}

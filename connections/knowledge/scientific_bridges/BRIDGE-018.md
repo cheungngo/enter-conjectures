@@ -1,6 +1,6 @@
 # BRIDGE-018: Data-Driven Bridge (LINK-20): Atlas v9 target GLP1R (tier UNKNOWN) triangulated across 5 studies
 
-- **Source Connection:** `CONN-00375` (`LINK-20`)
+- **Source Connection:** `CONN-00381` (`LINK-20`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.31` | **Priority Score:** `76.55`
 - **Flags:** `NONE`
 

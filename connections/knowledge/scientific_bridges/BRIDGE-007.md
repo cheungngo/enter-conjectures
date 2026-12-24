@@ -24,9 +24,9 @@ Links somatic cancer dependency and immune-evasion signatures with HIV host rest
 - `109AvX` (109A, rigor=S1_GOLD/100.0, finding=A+): Integrated Cancer and Immune Resilience Atlas
 
 ## Contradictory / Opposing Evidence
-- `TENS-0051`
-- `TENS-0069`
-- `TENS-0096`
+- `TENS-0052`
+- `TENS-0070`
+- `TENS-0097`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

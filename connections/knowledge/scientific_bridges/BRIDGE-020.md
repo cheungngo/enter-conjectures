@@ -1,6 +1,6 @@
 # BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for GLP1R
 
-- **Source Connection:** `CONN-00415` (`LINK-25`)
+- **Source Connection:** `CONN-00421` (`LINK-25`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.31` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 

@@ -1,0 +1,70 @@
+{
+  "study_id": "CONN07AvT",
+  "axis": "AXIS_V_PROTEOSTASIS_MITO_MAINTENANCE",
+  "priority": "P1",
+  "title": "Mitoribosome (MRPL/MRPS) vs Cytosolic Ribosome (RPL/RPS) Transcriptional Selectivity for Nuclear-Encoded OXPHOS",
+  "origin": [
+    "CONN01BvC",
+    "EIF5A_OXPHOS"
+  ],
+  "datasets_analyzed": [
+    "GSE183852 (45 hearts)",
+    "GSE174367 (18 PFC)",
+    "GSE252921 (20 cerebral vascular)",
+    "GSE253904 (18 carotid)"
+  ],
+  "n_lineages_selective_fdr_lt_0_05": 2,
+  "lineage_results": [
+    {
+      "cohort_lineage": "GSE183852_Cardiomyocyte_45Donors",
+      "n_donors": 38,
+      "r_mitoribo_oxphos_raw": 0.8667982875139151,
+      "r_mitoribo_oxphos_cytoribo_er_adj": 0.8455354449287927,
+      "p_mitoribo_oxphos_cytoribo_er_adj": 8.616990437235739e-11,
+      "r_cytoribo_oxphos_raw": 0.5200670159549412,
+      "r_mitoribo_tca_cytoribo_adj": 0.7638118788180748,
+      "steiger_mitoribo_vs_cytoribo_z": 3.200748230250999,
+      "steiger_mitoribo_vs_cytoribo_p": 0.0013707124500607364,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cohort_lineage": "GSE174367_Excitatory_18Donors",
+      "n_donors": 18,
+      "r_mitoribo_oxphos_raw": 0.6835793729205006,
+      "r_mitoribo_oxphos_cytoribo_er_adj": 0.18732513410082813,
+      "p_mitoribo_oxphos_cytoribo_er_adj": 0.48723855291358475,
+      "r_cytoribo_oxphos_raw": 0.7705274440315412,
+      "r_mitoribo_tca_cytoribo_adj": 0.5049589354053924,
+      "steiger_mitoribo_vs_cytoribo_z": -0.4498903680653971,
+      "steiger_mitoribo_vs_cytoribo_p": 0.6527894930624103,
+      "lodo_sign_preserved": false
+    },
+    {
+      "cohort_lineage": "GSE252921_Endothelial_20Donors",
+      "n_donors": 20,
+      "r_mitoribo_oxphos_raw": 0.6336919992220503,
+      "r_mitoribo_oxphos_cytoribo_er_adj": -0.0011729722233745257,
+      "p_mitoribo_oxphos_cytoribo_er_adj": 0.9963144277219158,
+      "r_cytoribo_oxphos_raw": 0.4765710116281819,
+      "r_mitoribo_tca_cytoribo_adj": 0.5362788312871943,
+      "steiger_mitoribo_vs_cytoribo_z": 0.8837446499695779,
+      "steiger_mitoribo_vs_cytoribo_p": 0.3768340714709929,
+      "lodo_sign_preserved": false
+    },
+    {
+      "cohort_lineage": "GSE253904_CarotidVSMC_18Donors",
+      "n_donors": 18,
+      "r_mitoribo_oxphos_raw": 0.8964512078015747,
+      "r_mitoribo_oxphos_cytoribo_er_adj": 0.9165710500864589,
+      "p_mitoribo_oxphos_cytoribo_er_adj": 6.03690426546141e-07,
+      "r_cytoribo_oxphos_raw": 0.04488436338194463,
+      "r_mitoribo_tca_cytoribo_adj": 0.7864330066163632,
+      "steiger_mitoribo_vs_cytoribo_z": 3.078074578574915,
+      "steiger_mitoribo_vs_cytoribo_p": 0.0020834276762836355,
+      "lodo_sign_preserved": true
+    }
+  ],
+  "empirical_outcome_label": "REPLICATED_WITHIN_LINEAGE",
+  "claim_ceiling": "RNA_LEVEL_COORDINATION_ONLY (not ribosome-profiling translation efficiency dTE)",
+  "bar_increment": 0
+}

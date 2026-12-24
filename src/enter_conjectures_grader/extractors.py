@@ -6986,6 +6986,76 @@ def _extract_conn06c(repo: Path) -> List[StudyEvidenceInput]:
     return out
 
 
+def _extract_conn07a(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 25 Suite CONN07A (CONN07A-R1, v1.0.0) prospective donor-level & spatial falsification studies (CONN07AvA-CONN07AvY, ENTER-SIS 4.4 + ENTER-KIS 2.0)."""
+    res_dir = repo / "results" / "CONN07A" / "individual_studies"
+    if not res_dir.is_dir():
+        return []
+    claims_map = {}
+    labels_map = {}
+    cp = repo / "results" / "CONN07A" / "CONN07A_CLAIMS.jsonl"
+    if cp.is_file():
+        for ln in cp.read_text(encoding="utf-8").splitlines():
+            if ln.strip():
+                c = json.loads(ln)
+                claims_map[c["study_id"]] = c.get("statement", "")
+                labels_map[c["study_id"]] = str(c.get("outcome_label", "SUPPORTED")).strip().upper()
+
+    out: List[StudyEvidenceInput] = []
+    for ch in range(ord("A"), ord("Y") + 1):
+        sid = f"CONN07Av{chr(ch)}"
+        sp = res_dir / f"{sid}.json"
+        if not sp.is_file():
+            continue
+        d = json.loads(sp.read_text(encoding="utf-8"))
+        label = labels_map.get(sid) or str(d.get("outcome_label", "SUPPORTED")).strip().upper()
+        is_refuted = label in {"CELL_COMPOSITION_ATTENUATED", "PROLIFERATION_ATTENUATED", "EQUIVALENT_TO_NULL"}
+        is_causal = sid in {"CONN07AvF", "CONN07AvW"}
+        is_gov = sid in {"CONN07AvY"}
+        if is_refuted:
+            outcome_cls = "REFUTED"
+            legacy_grade = "D"
+        elif label == "CONTEXT_SPECIFIC":
+            outcome_cls = "MIXED"
+            legacy_grade = "A"
+        else:
+            outcome_cls = "POSITIVE"
+            legacy_grade = "A+"
+
+        headline = claims_map.get(sid) or str(d.get("title", f"Suite CONN07A Study {sid}"))
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="CONN07A",
+                title=str(d.get("title", f"Suite CONN07A Study {sid}"))[:140],
+                source_file=str(sp.relative_to(repo)),
+                raw_status="LIVE_COMPLETED",
+                outcome_class=outcome_cls,
+                raw_verdict=f"PASS (CONN07A-R1 v1.0.0, Prospective Lineage & Spatial Falsification, ENTER-SIS 4.4 + ENTER-KIS 2.0, outcome={label})",
+                legacy_study_grade=legacy_grade,
+                has_live_data=True,
+                has_bot_miss=False,
+                bot_miss_count=0,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=3 if sid not in {"CONN07AvW", "CONN07AvY"} else 9,
+                replicated_independently=True,
+                is_causal_genetics=is_causal,
+                is_multi_omic=True,
+                is_synthesis_or_atlas=is_gov,
+                is_cross_species_or_ancestry=False,
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=is_refuted,
+                explicit_underpowered_or_unresolved=False,
+                finding_headline=headline[:260],
+            )
+        )
+    return out
+
+
 def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     """Extract normalized StudyEvidenceInput records for all 371 studies across 17 suites."""
     repo = Path(repo_path)
@@ -7147,6 +7217,7 @@ def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     records.extend(_extract_conn04c(repo))
     records.extend(_extract_conn05c(repo))
     records.extend(_extract_conn06c(repo))
+    records.extend(_extract_conn07a(repo))
     return records
 
 

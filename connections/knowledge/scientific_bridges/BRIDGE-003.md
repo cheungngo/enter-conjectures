@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 30 across 20 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 110A, 110B, 110E)
+- **Matched Live Studies:** 31 across 21 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 110A, 110B, 110E)
 
 ## Summary
 Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic autoimmunity with microglial activation and neuroinflammatory cascades in neurodegenerative suites.
@@ -18,19 +18,19 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `CONN04CvA` (CONN04C, rigor=S1_GOLD/100.0, finding=A+): HIV Host Restriction & OAS-RNASEL-RTCB Coupling in South African/Malawi Whole Blood (GSE37250, N=537)
 - `CONN05CvA` (CONN05C, rigor=S1_GOLD/100.0, finding=A+): 5-Ancestry (EUR/EAS/AFR/AMR/SAS) LD Fine-Mapping Rescue of OAS1 (rs10774671) & SRL (rs6500589)
 - `CONN05vC` (CONN05, rigor=S1_GOLD/100.0, finding=A+): Testing LINK-19 NFKB1 <-> CCDC71L (AA=3.55): Arterial Inflammation vs VSMC Remodeling
+- `CONN07AvI` (CONN07A, rigor=S1_GOLD/100.0, finding=A+): CD40-OXPHOS Transcriptional Coupling Across Human Cerebral Endothelial Cells, Pericytes, Microvessels and Microglia
 - `109EvB` (109E, rigor=S1_GOLD/96.0, finding=D): Allergy-Specific versus Generic Inflammatory Carcinogenesis
 - `109EvU` (109E, rigor=S1_GOLD/96.0, finding=A): Reversibility of Shared Inflammatory Signatures in AD Trials
 - `110HvQ` (110H, rigor=S1_GOLD/96.0, finding=A): Complement Activation: Microglial State or Changing Tissue Composition?
-- `011EvH` (011E, rigor=S1_GOLD/93.0, finding=B): Microglial Homeostatic vs Reactive/Complement State Balance in ASD
 
 ## Contradictory / Opposing Evidence
-- `TENS-0050`
-- `TENS-0090`
-- `TENS-0097`
-- `TENS-0159`
+- `TENS-0051`
+- `TENS-0091`
+- `TENS-0098`
+- `TENS-0160`
 
 ## Missing Evidence & Bottlenecks
-- 15 matched studies carry bot_MISS tokens requiring primary artifact resolution
+- 14 matched studies carry bot_MISS tokens requiring primary artifact resolution
 
 ## Alternative Explanations
 - MHC/HLA locus LD complexity confounding nearby immune gene signals

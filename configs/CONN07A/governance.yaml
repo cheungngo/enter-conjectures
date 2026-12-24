@@ -1,0 +1,46 @@
+programme: EC-2026
+suite: CONN07A
+version: 1.0.0
+
+governance:
+  enter_sis: "4.4"
+  enter_kis: "2.0"
+
+data_policy:
+  public_data_only: true
+  controlled_access_data: false
+  synthetic_biological_observations: false
+  missing_as_zero: false
+  bar_increment: 0
+
+verification:
+  require_accession: true
+  require_source_url: true
+  require_file_checksum: true
+  require_download_timestamp: true
+  require_sample_manifest: true
+  require_donor_mapping: true
+  require_platform_annotation: true
+  require_duplicate_detection: true
+
+analysis:
+  inference_unit: donor
+  pseudobulk_primary: true
+  spatial_unit: donor_domain
+  effect_sizes_required: true
+  confidence_intervals_required: true
+  preregister_primary_endpoints: true
+  multiple_testing: BH_FDR
+  primary_fdr: 0.05
+  leave_one_donor_out: true
+  driver_removal: true
+  negative_controls: true
+  report_power_limitations: true
+
+interpretation:
+  correlation_is_causation: false
+  expression_is_activity: false
+  expression_is_metabolic_flux: false
+  colocalization_is_mediation: false
+  nonsignificance_is_equivalence: false
+  spatial_proximity_is_interaction: false

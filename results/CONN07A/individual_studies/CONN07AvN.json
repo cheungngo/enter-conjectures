@@ -1,0 +1,158 @@
+{
+  "study_id": "CONN07AvN",
+  "axis": "AXIS_IV_CGR_SPATIAL_GENOMICS",
+  "priority": "P0",
+  "title": "KCC2 (SLC12A5) Chloride-Transporter Coordination with Na+/K+-ATPase (ATP1A3) and OXPHOS Across Inhibitory vs Excitatory Environments",
+  "origin": [
+    "CGR_KCC2_CHLORIDE",
+    "CGR_EI_BALANCE"
+  ],
+  "datasets_analyzed": [
+    "GSE174367 (18 PFC snRNA donors)",
+    "GSE252921 (18 cortical snRNA donors)",
+    "GSE307403 (63 dlPFC Visium sections)"
+  ],
+  "inhibitory_vs_excitatory_contrast_d05": {
+    "r_INH_SLC12A5_OXPHOS": 0.9004369230945355,
+    "r_EX_SLC12A5_OXPHOS": 0.6034722311211526,
+    "fisher_z_inh_minus_ex": 2.1249815265427143,
+    "p_difference": 0.03358815438883191
+  },
+  "compartment_results": [
+    {
+      "cohort": "GSE174367_PFC_18Donors",
+      "compartment": "INH",
+      "n_donors": 18,
+      "r_SLC12A5_OXPHOS": 0.9004369230945355,
+      "p_SLC12A5_OXPHOS": 3.5381949036950656e-07,
+      "r_SLC12A5_ATP1A3": 0.21928253268164943,
+      "p_SLC12A5_ATP1A3": 0.3819776365290201,
+      "r_KCC2minusNKCC1_OXPHOS": 0.890421691941935,
+      "p_KCC2minusNKCC1_OXPHOS": 7.373198226051469e-07,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cohort": "GSE174367_PFC_18Donors",
+      "compartment": "EX",
+      "n_donors": 18,
+      "r_SLC12A5_OXPHOS": 0.6034722311211526,
+      "p_SLC12A5_OXPHOS": 0.008010482725274506,
+      "r_SLC12A5_ATP1A3": 0.21930098762004258,
+      "p_SLC12A5_ATP1A3": 0.38193656829648187,
+      "r_KCC2minusNKCC1_OXPHOS": 0.2943513340860369,
+      "p_KCC2minusNKCC1_OXPHOS": 0.23575374389146433,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cohort": "GSE252921_Cortical_18Donors",
+      "compartment": "Inh",
+      "n_donors": 18,
+      "r_SLC12A5_OXPHOS": 0.7485068538549322,
+      "p_SLC12A5_OXPHOS": 0.00035243129449800183,
+      "r_SLC12A5_ATP1A3": 0.4356488067842074,
+      "p_SLC12A5_ATP1A3": 0.07074328938087777,
+      "r_KCC2minusNKCC1_OXPHOS": 0.5271787025400463,
+      "p_KCC2minusNKCC1_OXPHOS": 0.02456824781680944,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cohort": "GSE252921_Cortical_18Donors",
+      "compartment": "Exc",
+      "n_donors": 18,
+      "r_SLC12A5_OXPHOS": 0.9260630330729478,
+      "p_SLC12A5_OXPHOS": 3.55457018296833e-08,
+      "r_SLC12A5_ATP1A3": 0.35354583383552235,
+      "p_SLC12A5_ATP1A3": 0.15007805608282812,
+      "r_KCC2minusNKCC1_OXPHOS": 0.8262993203901983,
+      "p_KCC2minusNKCC1_OXPHOS": 2.378582754671644e-05,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cohort": "GSE307403_Visium_63Donors",
+      "compartment": "L1_ASTRO",
+      "n_donors": 63,
+      "r_SLC12A5_OXPHOS": 0.6290139294790735,
+      "p_SLC12A5_OXPHOS": 3.372670436285501e-08,
+      "r_SLC12A5_ATP1A3": 0.6899617783031338,
+      "p_SLC12A5_ATP1A3": 3.9791350289173445e-10,
+      "r_KCC2minusNKCC1_OXPHOS": null,
+      "p_KCC2minusNKCC1_OXPHOS": null,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cohort": "GSE307403_Visium_63Donors",
+      "compartment": "L2_3",
+      "n_donors": 63,
+      "r_SLC12A5_OXPHOS": 0.5467964668791883,
+      "p_SLC12A5_OXPHOS": 3.5433179936413576e-06,
+      "r_SLC12A5_ATP1A3": 0.33339650340256055,
+      "p_SLC12A5_ATP1A3": 0.0075823245056929126,
+      "r_KCC2minusNKCC1_OXPHOS": null,
+      "p_KCC2minusNKCC1_OXPHOS": null,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cohort": "GSE307403_Visium_63Donors",
+      "compartment": "L4",
+      "n_donors": 63,
+      "r_SLC12A5_OXPHOS": 0.5505330682750027,
+      "p_SLC12A5_OXPHOS": 2.9445269252912176e-06,
+      "r_SLC12A5_ATP1A3": 0.4101223288392873,
+      "p_SLC12A5_ATP1A3": 0.0008431785397621784,
+      "r_KCC2minusNKCC1_OXPHOS": null,
+      "p_KCC2minusNKCC1_OXPHOS": null,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cohort": "GSE307403_Visium_63Donors",
+      "compartment": "L5",
+      "n_donors": 63,
+      "r_SLC12A5_OXPHOS": 0.601804311815297,
+      "p_SLC12A5_OXPHOS": 1.820372805756791e-07,
+      "r_SLC12A5_ATP1A3": 0.47126764516573827,
+      "p_SLC12A5_ATP1A3": 9.682477211417858e-05,
+      "r_KCC2minusNKCC1_OXPHOS": null,
+      "p_KCC2minusNKCC1_OXPHOS": null,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cohort": "GSE307403_Visium_63Donors",
+      "compartment": "L6",
+      "n_donors": 63,
+      "r_SLC12A5_OXPHOS": 0.5766604651624545,
+      "p_SLC12A5_OXPHOS": 7.562990508564281e-07,
+      "r_SLC12A5_ATP1A3": 0.44604991758786133,
+      "p_SLC12A5_ATP1A3": 0.00024840776199087764,
+      "r_KCC2minusNKCC1_OXPHOS": null,
+      "p_KCC2minusNKCC1_OXPHOS": null,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cohort": "GSE307403_Visium_63Donors",
+      "compartment": "GW_BOUNDARY",
+      "n_donors": 63,
+      "r_SLC12A5_OXPHOS": 0.7553850731543599,
+      "p_SLC12A5_OXPHOS": 8.440521803989279e-13,
+      "r_SLC12A5_ATP1A3": 0.9125133392537729,
+      "p_SLC12A5_ATP1A3": 2.3122987759712826e-25,
+      "r_KCC2minusNKCC1_OXPHOS": null,
+      "p_KCC2minusNKCC1_OXPHOS": null,
+      "lodo_sign_preserved": true
+    },
+    {
+      "cohort": "GSE307403_Visium_63Donors",
+      "compartment": "WM",
+      "n_donors": 63,
+      "r_SLC12A5_OXPHOS": 0.7672453451452547,
+      "p_SLC12A5_OXPHOS": 2.2429566916637546e-13,
+      "r_SLC12A5_ATP1A3": 0.8633120322497407,
+      "p_SLC12A5_ATP1A3": 8.963673337113813e-20,
+      "r_KCC2minusNKCC1_OXPHOS": null,
+      "p_KCC2minusNKCC1_OXPHOS": null,
+      "lodo_sign_preserved": true
+    }
+  ],
+  "empirical_outcome_label": "REPLICATED_WITHIN_LINEAGE",
+  "claim_ceiling": "MRNA_ABUNDANCE_COORDINATION_ONLY (cannot determine intracellular Cl- concentration, KCC2 phosphorylation, or GABAergic reversal potential)",
+  "bar_increment": 0
+}

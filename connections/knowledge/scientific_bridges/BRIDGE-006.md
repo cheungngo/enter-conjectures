@@ -3,8 +3,8 @@
 - **Category:** `MECHANISTIC_SYNTHESIS`
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
-- **Priority Score:** `82.0`
-- **Matched Live Studies:** 13 across 5 suites (082A, 108J, 112A, 112D, CONN03C)
+- **Priority Score:** `86.0`
+- **Matched Live Studies:** 14 across 6 suites (082A, 108J, 112A, 112D, CONN03C, CONN07A)
 
 ## Summary
 Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp metabolomics with proteostasis stress across neurodegenerative and metabolic studies.
@@ -18,10 +18,10 @@ Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp meta
 - `CONN03CvC` (CONN03C, rigor=S1_GOLD/100.0, finding=A+): Acute ER Stress / Ferroptosis Perturbation (GSE104462 Erastin vs Ferrostatin-1) of FOXRED2, TXNDC16 & UPR
 - `CONN03CvD` (CONN03C, rigor=S1_GOLD/100.0, finding=A+): GTEx v8 Wakefield ABF Colocalization & HYP-EC-0009 Firewall for FOXRED2, TXNDC16, KMO & IDO1
 - `CONN03CvF` (CONN03C, rigor=S1_GOLD/100.0, finding=A+): cgr-v2 Adaptive ERAD vs Maladaptive UPR Apoptosis Balance Across AD, Psych & PD Cortex
+- `CONN07AvQ` (CONN07A, rigor=S1_GOLD/100.0, finding=A+): FOXRED2 and TXNDC16 Coordination with ER Folding, ERAD and ER Calcium Homeostasis Across Cardiomyocytes and Cortical Neurons
 - `112AvX` (112A, rigor=S1_GOLD/96.0, finding=B): Reactome insulin/PI3K-Akt/UPR/adipogenesis matched-null audit
 - `108JvK` (108J, rigor=S1_GOLD/93.0, finding=A+): Exact FOXRED2-6-Bromotryptophan Predecessor Audit (EC-002 -> 108J)
 - `112DvC` (112D, rigor=S1_GOLD/93.0, finding=B): Intestinal ER Stress / UPR Activation (D09 high z=+0.7483, exact 20-perm p=0.10)
-- `108JvM` (108J, rigor=S1_GOLD/89.0, finding=B): Vascular & Cardiac Extension of the FOXRED2 Locus
 
 ## Contradictory / Opposing Evidence
 - No direct contradiction IDs linked; verify context-dependence manually.
