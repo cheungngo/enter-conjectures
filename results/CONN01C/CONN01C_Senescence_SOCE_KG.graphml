@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d11" for="edge" attr.name="status" attr.type="string"/>
+<key id="d10" for="edge" attr.name="p" attr.type="double"/>
+<key id="d9" for="edge" attr.name="effect" attr.type="double"/>
+<key id="d8" for="edge" attr.name="context" attr.type="string"/>
+<key id="d7" for="edge" attr.name="connection" attr.type="string"/>
+<key id="d6" for="edge" attr.name="study" attr.type="string"/>
+<key id="d5" for="node" attr.name="faers_status" attr.type="string"/>
+<key id="d4" for="node" attr.name="target" attr.type="string"/>
+<key id="d3" for="node" attr.name="n_genes" attr.type="long"/>
+<key id="d2" for="node" attr.name="gencode" attr.type="string"/>
+<key id="d1" for="node" attr.name="panel" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="ORAI1">
+  <data key="d0">gene</data>
+  <data key="d1">SOCE_VASCULAR_CARDIAC</data>
+  <data key="d2">ENSG00000276045.2</data>
+</node>
+<node id="SRL">
+  <data key="d0">gene</data>
+  <data key="d1">SOCE_VASCULAR_CARDIAC</data>
+  <data key="d2">ENSG00000185739.13</data>
+</node>
+<node id="CCDC71L">
+  <data key="d0">gene</data>
+  <data key="d1">SOCE_VASCULAR_CARDIAC</data>
+  <data key="d2">ENSG00000253276.6</data>
+</node>
+<node id="SASP_SENESCENCE">
+  <data key="d0">module</data>
+  <data key="d1">SASP_SECRETOME</data>
+  <data key="d3">7</data>
+</node>
+<node id="OXPHOS_MITOCARTA3">
+  <data key="d0">module</data>
+  <data key="d1">OXPHOS</data>
+  <data key="d3">169</data>
+</node>
+<node id="ATP2A2_SERCA2">
+  <data key="d0">gene</data>
+  <data key="d1">SOCE_VASCULAR_CARDIAC</data>
+  <data key="d2">ENSG00000174437.16</data>
+</node>
+<node id="NAMPT_NAD">
+  <data key="d0">gene</data>
+  <data key="d1">SOCE_VASCULAR_CARDIAC</data>
+  <data key="d2">ENSG00000105835.11</data>
+</node>
+<node id="ZEGOCRACTIN">
+  <data key="d0">drug</data>
+  <data key="d4">ORAI1</data>
+  <data key="d5">bot_MISS[PREMARKET]</data>
+</node>
+<node id="DASATINIB">
+  <data key="d0">drug</data>
+  <data key="d4">SRC/ABL</data>
+  <data key="d5">OK_LIVE_TRUE_PS</data>
+</node>
+<node id="NAVITOCLAX">
+  <data key="d0">drug</data>
+  <data key="d4">BCL2L1</data>
+  <data key="d5">OK_LIVE_TRUE_PS</data>
+</node>
+<node id="QUERCETIN">
+  <data key="d0">drug</data>
+  <data key="d4">PIK3CA</data>
+  <data key="d5">OK_LIVE_TRUE_PS</data>
+</node>
+<edge source="ORAI1" target="SASP_SENESCENCE">
+  <data key="d6">CONN01CvB</data>
+  <data key="d7">CONN-00337</data>
+  <data key="d8">GSE43292_Carotid_CR2</data>
+  <data key="d9">-0.5245</data>
+  <data key="d10">0.002123</data>
+  <data key="d11">INDEPENDENT_NEGATIVE_CR2</data>
+</edge>
+<edge source="ORAI1" target="ATP2A2_SERCA2">
+  <data key="d6">CONN01CvF</data>
+  <data key="d7">cgr-v2</data>
+  <data key="d8">GSE43292_Carotid</data>
+  <data key="d9">-0.5511</data>
+  <data key="d10">2.38e-06</data>
+  <data key="d11">STRONG_INVERSE_BACKFIRE_CHECK</data>
+</edge>
+<edge source="ORAI1" target="NAMPT_NAD">
+  <data key="d6">CONN01CvF</data>
+  <data key="d7">cgr-v2</data>
+  <data key="d8">GSE43292_Carotid</data>
+  <data key="d9">0.3432</data>
+  <data key="d10">0.005494</data>
+  <data key="d11">POSITIVE_COUPLING</data>
+</edge>
+<edge source="SRL" target="SASP_SENESCENCE">
+  <data key="d6">CONN01CvC</data>
+  <data key="d7">CONN-00329</data>
+  <data key="d8">GSE57338_LV_Adj</data>
+  <data key="d9">-0.1026</data>
+  <data key="d10">0.06983</data>
+  <data key="d11">TOST_NULL_BOUND_0.20</data>
+</edge>
+<edge source="CCDC71L" target="SASP_SENESCENCE">
+  <data key="d6">CONN01CvB</data>
+  <data key="d7">7q22.3</data>
+  <data key="d8">GSE43292_Carotid_CR2</data>
+  <data key="d9">0.5693</data>
+  <data key="d10">0.003699</data>
+  <data key="d11">POSITIVE_CR2</data>
+</edge>
+<edge source="SASP_SENESCENCE" target="OXPHOS_MITOCARTA3">
+  <data key="d6">CONN01CvE</data>
+  <data key="d7">GTEx54</data>
+  <data key="d8">Cross_Tissue_54</data>
+  <data key="d9">0.0237</data>
+  <data key="d10">0.8651</data>
+  <data key="d11">ORTHOGONAL</data>
+</edge>
+<edge source="ZEGOCRACTIN" target="ORAI1">
+  <data key="d6">CONN01CvG</data>
+  <data key="d7">ChEMBL/CTgov</data>
+  <data key="d8">Clinical_Phase1_2</data>
+  <data key="d9">7.0</data>
+  <data key="d10">0.0</data>
+  <data key="d11">PREMARKET_bot_MISS_FAERS</data>
+</edge>
+<edge source="DASATINIB" target="SASP_SENESCENCE">
+  <data key="d6">CONN01CvG</data>
+  <data key="d7">FAERS_TruePS</data>
+  <data key="d8">Cardiac_Pleural_26.1pct</data>
+  <data key="d9">26.14</data>
+  <data key="d10">0.0</data>
+  <data key="d11">HIGH_CARDIOPULMONARY_LIABILITY</data>
+</edge>
+<edge source="NAVITOCLAX" target="SASP_SENESCENCE">
+  <data key="d6">CONN01CvG</data>
+  <data key="d7">FAERS_TruePS</data>
+  <data key="d8">Thrombo_Heme_28.3pct</data>
+  <data key="d9">28.26</data>
+  <data key="d10">0.0</data>
+  <data key="d11">HIGH_HEMATOLOGIC_LIABILITY</data>
+</edge>
+<edge source="QUERCETIN" target="SASP_SENESCENCE">
+  <data key="d6">CONN01CvG</data>
+  <data key="d7">FAERS_TruePS</data>
+  <data key="d8">Bystander_103.3x</data>
+  <data key="d9">103.333</data>
+  <data key="d10">0.0</data>
+  <data key="d11">SEVERE_BYSTANDER_INFLATION</data>
+</edge>
+</graph></graphml>

@@ -84,8 +84,8 @@ def test_conn06b_05_notebook_docs_grader_and_connections_v2() -> None:
     import enter_conjectures_grader as ecg
     import enter_connections as econ
 
-    _check(ec.__version__ == "100.0.0", f"Expected v99.0.0, got {ec.__version__}")
-    _check(ecg.__version__ == "2.84.0", f"Expected grader v2.83.0, got {ecg.__version__}")
+    _check(ec.__version__ == "101.0.0", f"Expected v99.0.0, got {ec.__version__}")
+    _check(ecg.__version__ == "2.85.0", f"Expected grader v2.83.0, got {ecg.__version__}")
     _check(econ.__version__ == "2.0.0", f"Expected connections v2.0.0, got {econ.__version__}")
 
     nb_txt = (REPO / "notebooks" / "Programme_CONN06B_9Studies.ipynb").read_text(encoding="utf-8")
@@ -93,10 +93,10 @@ def test_conn06b_05_notebook_docs_grader_and_connections_v2() -> None:
     _check((REPO / "docs" / "Suite_CONN06B_Master_Summary.md").is_file(), "Missing master summary doc")
     _check((REPO / "docs" / "AUDIT_CONN06B_v99.md").is_file(), "Missing audit doc")
 
-    sg = json.loads((REPO / "results" / "grader" / "study_grades_1906.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO / "results" / "grader" / "study_grades_1915.json").read_text(encoding="utf-8"))
     c6b = [s for s in sg["studies"] if s["suite"] == "CONN06B"]
     _check(len(c6b) == 9, f"Expected 9 graded CONN06B studies, got {len(c6b)}")
-    _check(sg["n_legacy_drift_issues"] == 94, f"Expected 93 drift audits, got {sg['n_legacy_drift_issues']}")
+    _check(sg["n_legacy_drift_issues"] == 95, f"Expected 93 drift audits, got {sg['n_legacy_drift_issues']}")
 
     conns = [
         json.loads(l)

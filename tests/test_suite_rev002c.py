@@ -26,10 +26,10 @@ def test_rev002c_01_repo_versions_and_registry() -> None:
     import enter_conjectures
     from enter_conjectures_grader import __version__ as grader_version
 
-    _check(enter_conjectures.__version__ == "100.0.0", f"Expected repo v96.0.0, got {enter_conjectures.__version__}")
-    _check(grader_version == "2.84.0", f"Expected grader v2.80.0, got {grader_version}")
+    _check(enter_conjectures.__version__ == "101.0.0", f"Expected repo v96.0.0, got {enter_conjectures.__version__}")
+    _check(grader_version == "2.85.0", f"Expected grader v2.80.0, got {grader_version}")
     _check("REV002C" in enter_conjectures.__suites__, "REV002C missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 90, f"Expected 87 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 91, f"Expected 87 suites, got {len(enter_conjectures.__suites__)}")
 
 
 def test_rev002c_02_41_strict_rfc8259_study_jsons() -> None:
@@ -112,21 +112,21 @@ def test_rev002c_07_cli_verify() -> None:
 
 
 def test_rev002c_08_grader_v280_and_drift_90() -> None:
-    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_1906.csv")
-    _check(len(df_s) == 1906, f"Expected 1805 graded studies, got {len(df_s)}")
+    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_1915.csv")
+    _check(len(df_s) == 1915, f"Expected 1805 graded studies, got {len(df_s)}")
     r2c = df_s[df_s["suite"] == "REV002C"]
     _check(len(r2c) == 41, f"Expected 41 REV002C rows, got {len(r2c)}")
     _check((r2c["rigor_tier"] == "S1_GOLD").sum() >= 40, "Expected 40 S1_GOLD for REV002C")
     drifts = json.loads((REPO_ROOT / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))
     items = drifts if isinstance(drifts, list) else drifts.get("issues", drifts.get("drift_issues", []))
-    _check(len(items) == 94, f"Expected 90 drift records, got {len(items)}")
+    _check(len(items) == 95, f"Expected 90 drift records, got {len(items)}")
     _check(any(x.get("issue_id") == "DRIFT-90" for x in items), "DRIFT-90 missing from legacy_drift_audit.json")
 
 
 def test_rev002c_09_connections_v1_live_indexing() -> None:
     prov = json.loads((REPO_ROOT / "connections" / "knowledge" / "provenance.json").read_text(encoding="utf-8"))
-    _check(prov["counts"]["studies"] == 1906, f"Expected 1805 indexed studies, got {prov['counts']['studies']}")
-    _check(prov["counts"]["suites"] == 90, f"Expected 87 indexed suites, got {prov['counts']['suites']}")
+    _check(prov["counts"]["studies"] == 1915, f"Expected 1805 indexed studies, got {prov['counts']['studies']}")
+    _check(prov["counts"]["suites"] == 91, f"Expected 87 indexed suites, got {prov['counts']['suites']}")
     kis = json.loads((REPO_ROOT / "connections" / "knowledge" / "kis_validation_report.json").read_text(encoding="utf-8"))
     _check(kis.get("all_passed") is True and kis.get("passed_rules") == 30, f"ENTER-KIS 1.0 validation failed: {kis}")
 
@@ -135,8 +135,8 @@ def test_rev002c_10_docs_readme_and_lockfile_v96() -> None:
     _check((REPO_ROOT / "docs" / "Suite_REV002C_Master_Summary.md").is_file(), "Missing Suite_REV002C_Master_Summary.md")
     _check((REPO_ROOT / "docs" / "AUDIT_REV002C_v96.md").is_file(), "Missing AUDIT_REV002C_v96.md")
     lock = json.loads((REPO_ROOT / "integration" / "enter_ec.lock.json").read_text(encoding="utf-8"))
-    _check(lock.get("enter_conjectures_version") == "100.0.0", f"Lockfile version != 96.0.0: {lock.get('enter_conjectures_version')}")
-    _check(lock.get("total_studies") == 1906 and lock.get("total_suites") == 90, f"Lockfile counts mismatch: {lock}")
+    _check(lock.get("enter_conjectures_version") == "101.0.0", f"Lockfile version != 96.0.0: {lock.get('enter_conjectures_version')}")
+    _check(lock.get("total_studies") == 1915 and lock.get("total_suites") == 91, f"Lockfile counts mismatch: {lock}")
     rm = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
-    _check("version: 100.0.0" in rm and "total_studies: 1906" in rm and "total_suites: 90" in rm, "README frontmatter mismatch")
+    _check("version: 101.0.0" in rm and "total_studies: 1915" in rm and "total_suites: 91" in rm, "README frontmatter mismatch")
     _check("## Suite `REV002C`" in rm, "README missing Suite REV002C section")

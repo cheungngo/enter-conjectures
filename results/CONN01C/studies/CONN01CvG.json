@@ -1,0 +1,135 @@
+{
+  "study_id": "CONN01CvG",
+  "title": "ChEMBL v34 Potency, ClinicalTrials.gov v2 & Element-Wise OpenFDA FAERS True-PS Audit (ORAI1 vs Senolytics)",
+  "chembl_v34_targets": [
+    {
+      "target": "ORAI1",
+      "target_chembl_id": "CHEMBL2364675",
+      "n_activities_pchembl_ge_6": 20,
+      "max_pchembl": 8.92
+    },
+    {
+      "target": "BCL2L1",
+      "target_chembl_id": "CHEMBL4625",
+      "n_activities_pchembl_ge_6": 1506,
+      "max_pchembl": 11.0
+    },
+    {
+      "target": "SRC",
+      "target_chembl_id": "CHEMBL267",
+      "n_activities_pchembl_ge_6": 3938,
+      "max_pchembl": 10.8
+    },
+    {
+      "target": "PIK3CA",
+      "target_chembl_id": "CHEMBL4005",
+      "n_activities_pchembl_ge_6": 7190,
+      "max_pchembl": 10.8
+    }
+  ],
+  "drug_safety_audit": [
+    {
+      "drug": "ZEGOCRACTIN",
+      "target": "ORAI1",
+      "n_ctgov_trials": 7,
+      "ctgov_phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "faers_any_role": 0,
+      "faers_status": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:ZEGOCRACTIN]",
+      "faers_broad_ps_total": 0,
+      "faers_sampled_n": 0,
+      "faers_true_ps_sampled": null,
+      "faers_true_ps_rate": null,
+      "faers_est_true_ps_total": "bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:ZEGOCRACTIN]",
+      "bystander_inflation_ratio": "bot_MISS[NO_TRUE_PS]",
+      "cardiac_pleural_pct_in_true_ps": "bot_MISS[NO_TRUE_PS]",
+      "thrombocytopenia_heme_pct_in_true_ps": "bot_MISS[NO_TRUE_PS]"
+    },
+    {
+      "drug": "DASATINIB",
+      "target": "SRC/ABL",
+      "n_ctgov_trials": 413,
+      "ctgov_phases": [
+        "PHASE1",
+        "PHASE2",
+        "PHASE3"
+      ],
+      "faers_any_role": 9666,
+      "faers_status": "OK_LIVE_TRUE_PS",
+      "faers_broad_ps_total": 9644,
+      "faers_sampled_n": 100,
+      "faers_true_ps_sampled": 88,
+      "faers_true_ps_rate": 0.88,
+      "faers_est_true_ps_total": 8487,
+      "bystander_inflation_ratio": 1.139,
+      "cardiac_pleural_pct_in_true_ps": 26.14,
+      "thrombocytopenia_heme_pct_in_true_ps": 12.5
+    },
+    {
+      "drug": "QUERCETIN",
+      "target": "PIK3CA/Senolytic",
+      "n_ctgov_trials": 137,
+      "ctgov_phases": [
+        "EARLY_PHASE1",
+        "NA",
+        "PHASE1",
+        "PHASE2",
+        "PHASE4"
+      ],
+      "faers_any_role": 1550,
+      "faers_status": "OK_LIVE_TRUE_PS",
+      "faers_broad_ps_total": 1549,
+      "faers_sampled_n": 100,
+      "faers_true_ps_sampled": 1,
+      "faers_true_ps_rate": 0.01,
+      "faers_est_true_ps_total": 15,
+      "bystander_inflation_ratio": 103.333,
+      "cardiac_pleural_pct_in_true_ps": 0.0,
+      "thrombocytopenia_heme_pct_in_true_ps": 0.0
+    },
+    {
+      "drug": "NAVITOCLAX",
+      "target": "BCL2L1",
+      "n_ctgov_trials": 45,
+      "ctgov_phases": [
+        "PHASE1",
+        "PHASE2",
+        "PHASE3"
+      ],
+      "faers_any_role": 180,
+      "faers_status": "OK_LIVE_TRUE_PS",
+      "faers_broad_ps_total": 180,
+      "faers_sampled_n": 100,
+      "faers_true_ps_sampled": 92,
+      "faers_true_ps_rate": 0.92,
+      "faers_est_true_ps_total": 166,
+      "bystander_inflation_ratio": 1.084,
+      "cardiac_pleural_pct_in_true_ps": 9.78,
+      "thrombocytopenia_heme_pct_in_true_ps": 28.26
+    },
+    {
+      "drug": "FISETIN",
+      "target": "Senolytic",
+      "n_ctgov_trials": 39,
+      "ctgov_phases": [
+        "NA",
+        "PHASE2",
+        "PHASE3",
+        "PHASE4"
+      ],
+      "faers_any_role": 9,
+      "faers_status": "OK_LIVE_ZERO_TRUE_PS_BYSTANDER_ONLY",
+      "faers_broad_ps_total": 8,
+      "faers_sampled_n": 8,
+      "faers_true_ps_sampled": 0,
+      "faers_true_ps_rate": 0.0,
+      "faers_est_true_ps_total": 0,
+      "bystander_inflation_ratio": "bot_MISS[ZERO_TRUE_PS_IN_SAMPLE]",
+      "cardiac_pleural_pct_in_true_ps": "bot_MISS[ZERO_TRUE_PS_IN_SAMPLE]",
+      "thrombocytopenia_heme_pct_in_true_ps": "bot_MISS[ZERO_TRUE_PS_IN_SAMPLE]"
+    }
+  ],
+  "verdict": "SUPPORTED"
+}

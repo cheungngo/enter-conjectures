@@ -1,0 +1,82 @@
+{
+  "study_id": "CONN01CvD",
+  "title": "GTEx v8 Wakefield ABF Colocalization & HYP-EC-0009 Firewall for ORAI1, SRL, CCDC71L & Senescence Regulators",
+  "n_pairs_tested": 6,
+  "n_robust_coloc": 1,
+  "n_prior_sensitive": 2,
+  "pair_results": [
+    {
+      "gene": "ORAI1",
+      "gencode_id": "ENSG00000276045.2",
+      "tissue_a": "Whole_Blood",
+      "tissue_b": "Artery_Aorta",
+      "n_shared": 33,
+      "pp_h4_1e-6": 0.54611,
+      "pp_h4_1e-5": 0.92327,
+      "pp_h4_1e-4": 0.99176,
+      "delta_pp_h4": 0.44565,
+      "f_stat": 44.94,
+      "fieller_bounded": 1,
+      "sign_concordance": 1.0,
+      "firewall_status": "DOWNGRADED_PRIOR_SENSITIVE"
+    },
+    {
+      "gene": "ORAI1",
+      "gencode_id": "ENSG00000276045.2",
+      "tissue_a": "Whole_Blood",
+      "tissue_b": "Muscle_Skeletal",
+      "n_shared": 113,
+      "pp_h4_1e-6": 0.40929,
+      "pp_h4_1e-5": 0.87388,
+      "pp_h4_1e-4": 0.98577,
+      "delta_pp_h4": 0.57648,
+      "f_stat": 79.92,
+      "fieller_bounded": 1,
+      "sign_concordance": 1.0,
+      "firewall_status": "DOWNGRADED_PRIOR_SENSITIVE"
+    },
+    {
+      "gene": "SRL",
+      "gencode_id": "ENSG00000185739.13",
+      "tissue_a": "Heart_Left_Ventricle",
+      "tissue_b": "Heart_Atrial_Appendage",
+      "n_shared": 14,
+      "pp_h4_1e-6": 0.94344,
+      "pp_h4_1e-5": 0.99404,
+      "pp_h4_1e-4": 0.9994,
+      "delta_pp_h4": 0.05596,
+      "f_stat": 41.8,
+      "fieller_bounded": 1,
+      "sign_concordance": 1.0,
+      "firewall_status": "PASS_ROBUST_COLOC"
+    },
+    {
+      "gene": "CCDC71L",
+      "tissue_a": "Artery_Aorta",
+      "tissue_b": "Artery_Tibial",
+      "n_eqtl_a": 37,
+      "n_eqtl_b": 13,
+      "n_shared": 0,
+      "status": "bot_MISS[NO_SHARED_EQTL]"
+    },
+    {
+      "gene": "CDKN1A",
+      "tissue_a": "Whole_Blood",
+      "tissue_b": "Artery_Tibial",
+      "n_eqtl_a": 3,
+      "n_eqtl_b": 0,
+      "n_shared": 0,
+      "status": "bot_MISS[NO_SHARED_EQTL]"
+    },
+    {
+      "gene": "GDF15",
+      "tissue_a": "Whole_Blood",
+      "tissue_b": "Artery_Aorta",
+      "n_eqtl_a": 58,
+      "n_eqtl_b": 0,
+      "n_shared": 0,
+      "status": "bot_MISS[NO_SHARED_EQTL]"
+    }
+  ],
+  "verdict": "SUPPORTED"
+}

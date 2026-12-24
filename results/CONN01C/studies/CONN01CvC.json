@@ -1,0 +1,43 @@
+{
+  "study_id": "CONN01CvC",
+  "title": "Testing CONN-00329 (SRL <-> SENESCENCE) in Failing Human LV (GSE57338, N=313) & Aging Fibroblasts (GSE113957)",
+  "connection_id": "CONN-00329",
+  "hypothesis_id": "HYP-EC-0053",
+  "gse57338_lv": {
+    "n_samples": 313,
+    "srl_vs_sasp_raw": {
+      "rho": -0.191,
+      "p": 0.0006824
+    },
+    "srl_vs_sasp_fib_tcell_prolif_adj": {
+      "rho": -0.1026,
+      "p": 0.06983
+    },
+    "tost_null_bound_020": {
+      "p_tost": 0.03952,
+      "is_tost_null": 1
+    },
+    "srl_vs_cdkn1a_raw": {
+      "rho": -0.0477,
+      "p": 0.4003
+    },
+    "srl_vs_cdkn1a_adj": {
+      "rho": -0.0596,
+      "p": 0.2935
+    }
+  },
+  "gse113957_fibroblasts": {
+    "n_samples": 143,
+    "srl_median_fpkm": 0.009,
+    "srl_compartment_status": "bot_MISS[SRL_STRIATED_MUSCLE_RESTRICTED_UNEXPRESSED_IN_FIBROBLASTS]",
+    "orai1_vs_sasp_raw": {
+      "rho": -0.2536,
+      "p": 0.002242
+    },
+    "orai1_vs_sasp_prolif_adj": {
+      "rho": -0.1503,
+      "p": 0.07317
+    }
+  },
+  "verdict": "SUPPORTED"
+}

@@ -1,0 +1,45 @@
+{
+  "study_id": "CONN01CvE",
+  "title": "54-Tissue GTEx v8 Orthogonal Decomposition of SENESCENCE, QUIESCENCE, PROLIFERATION & OXPHOS + Gavish-Donoho Rank",
+  "n_tissues": 54,
+  "n_genes_in_matrix": 36,
+  "gavish_donoho_svht": {
+    "optimal_rank": 9,
+    "svht_threshold": 6.34,
+    "top_5_singular_values": [
+      26.507,
+      16.892,
+      16.517,
+      12.367,
+      9.457
+    ],
+    "var_explained_top3_pct": 66.08
+  },
+  "cross_tissue_correlations": {
+    "ORAI1_vs_SASP_raw": {
+      "rho": 0.4674,
+      "p": 0.0003658
+    },
+    "ORAI1_vs_SASP_prolif_oxphos_adj": {
+      "rho": 0.5031,
+      "p": 0.0001057
+    },
+    "SASP_vs_PROLIF": {
+      "rho": 0.3416,
+      "p": 0.01146
+    },
+    "SASP_vs_QUIESC": {
+      "rho": 0.4969,
+      "p": 0.0001326
+    },
+    "SASP_vs_OXPHOS": {
+      "rho": 0.0237,
+      "p": 0.8651
+    },
+    "SRL_vs_SASP": {
+      "rho": 0.512,
+      "p": 7.57e-05
+    }
+  },
+  "verdict": "SUPPORTED"
+}

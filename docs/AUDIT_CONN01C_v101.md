@@ -1,0 +1,19 @@
+# Audit Record — Suite `CONN01C-R1` (`v1.0.0`) Incorporation (`v101.0.0`, `DRIFT-95`)
+
+- **Release:** `enter-conjectures v101.0.0` (`Molecular Resilience Atlas 43.0`)
+- **Grader:** `enter-conjectures-grader v2.85.0` (`1,915` studies / `91` suites / `DRIFT-01`–`DRIFT-95`)
+- **Connections:** `enter-connections v2.0.0` (`ENTER-KIS 2.0`, `30/30` KIS PASS)
+- **Governance:** `ENTER-SIS 4.4` + `ENTER-KIS 2.0` (`PUBLIC_DATA_ONLY = True`, `MISSING_AS_ZERO = False`, `BAR_INCREMENT = 0`, strict RFC-8259 JSON, zero bare `assert`s)
+
+## 1. Debugging & Pipeline Upgrades Applied
+1. **Hardcoded `/tmp/` Path Scrubbing (25 Instances Eliminated):** Replaced all `9` hardcoded `/tmp/` paths across `stage1_v0_vA_vB_vC.py`, `stage2_vD_vE_vF_vG.py`, `stage3_vH_figs_manifest.py`, and `test_suite_conn01c.py`, plus all `16` hardcoded `/tmp/` paths in `notebooks/Programme_CONN01C_9Studies.ipynb`, with portable `os.environ.get(...)` and repo-relative defaults (`results/CONN01C/`, `artifacts/cache/conn01c`).
+2. **`ENTER-KIS 2.0` Claims Upgrade:** Added `results/CONN01C/CONN01C_enter_connections_claims.jsonl` upgrading all 8 empirical claims (`CLM-CONN01C-01`–`08`) with explicit `suite_id`, `study_id`, `predicate`, `verdict`, and `kis_version: "2.0"` fields while preserving the original `CONN01C_claims.jsonl`.
+3. **Dual-Schema Manifest Resealing:** Upgraded `SHA256_MANIFEST_CONN01C.json` and added canonical alias `sha256_manifest.json` under `ENTER-SHA256-MANIFEST/2.0` (`41` sealed files) exposing `files`, `hashes`, `sha256_by_path`, and `checksums`.
+4. **Offline Verification CLI & AST Audit:** Added `enter_conjectures.suite_conn01c.verify_artifacts()` and `studies/CONN01C_run_suite.py --verify --summary`; verified 0 bare `assert`s (`python3 -O` safe) and 9/9 strict RFC-8259 study JSONs.
+
+## 2. Empirical Highlights (`CONN01Cv0`–`CONN01CvH`)
+- **Multi-Scale Simpson's Paradox in `ORAI1 <-> SASP` (`CONN01CvA`, `CONN01CvB`, `CONN01CvE`):** Positive cross-tissue GTEx v8 (`+0.467 -> +0.503`, $p=1.06\times 10^{-4}$) and raw carotid atheroma (`+0.345`) correlations invert inside vascular endothelium (`GSE130727`, `HAEC`+`HUVEC` $n=11$, $\rho=-0.864$, $p=6.12\times 10^{-4}$) and donor-clustered CR2 carotid OLS (`GSE43292`, $N=64$/32 donors: $\beta_{\text{ORAI1}}=-0.524$, $p=2.12\times 10^{-3}$; $\beta_{\text{CCDC71L}}=+0.569$, $p=3.70\times 10^{-3}$; $\beta_{\text{MAC}}=+0.419$).
+- **`CONN-00329` (`SRL <-> SENESCENCE`) Bounded Null & Compartment Lock (`CONN01CvC`):** Failing human LV (`GSE57338`, $N=313$) attenuates to $\rho_{\text{adj}}=-0.103$ ($p=0.0698$, TOST equivalent to null at $\pm 0.20$, $p_{\text{TOST}}=0.0395$); aging/HGPS fibroblasts (`GSE113957`, $N=143$) lock `SRL` (median `0.009 FPKM`) as `bot_MISS[SRL_STRIATED_MUSCLE_RESTRICTED_UNEXPRESSED_IN_FIBROBLASTS]`.
+- **`HYP-EC-0009` Prior-Sensitivity Firewall (`CONN01CvD`):** Downgrades `ORAI1` Blood–Aorta ($\Delta\text{PP.H4}=0.446$) and Blood–Muscle ($\Delta=0.576$) to `DOWNGRADED_PRIOR_SENSITIVE`, while `SRL` Heart LV–Atrial passes `PASS_ROBUST_COLOC` ($\text{PP.H4}=[0.943, 0.994, 0.999], \Delta=0.056$).
+- **Orthogonal Bioenergetics & `cgr-v2` Backfire (`CONN01CvE`, `CONN01CvF`):** GTEx 54-tissue Gavish-Donoho SVHT rank $k=9$ (`66.1%` top-3 variance); `SASP <-> OXPHOS` strictly orthogonal ($\rho=+0.024, p=0.865$); `ORAI1 <-> ATP2A2` inverse in carotid atheroma ($\rho=-0.551, p=2.38\times 10^{-6}$) and `SRC <-> OXPHOS` inverse in failing LV ($\rho=-0.327, p=3.24\times 10^{-9}$).
+- **Live OpenFDA FAERS True-PS Audit (`CONN01CvG`):** `QUERCETIN` `103.3x` bystander inflation (`1%` True-PS), `FISETIN` `100%` bystander (`0/8`), `DASATINIB` `26.14%` cardiac/pleural/PAH + `12.50%` heme True-PS burden, `NAVITOCLAX` `28.26%` thrombocytopenia/heme True-PS burden, and `ZEGOCRACTIN` (`ORAI1`, 7 CT.gov trials) preserved as `bot_MISS[FAERS_PREMARKET_OR_ZERO_REPORTS:ZEGOCRACTIN]`.
