@@ -143,9 +143,9 @@ def test_integrated_connections_v68_portability_and_counts() -> None:
     import enter_conjectures as ec
     import enter_connections as econ
 
-    _check(ec.__version__ == "92.0.0", f"Expected enter-conjectures v68.0.0, got {ec.__version__}")
-    _check(ec.__connections_version__ == "1.0.0", f"Unexpected __connections_version__: {ec.__connections_version__}")
-    _check(econ.__version__ == "1.0.0", f"Unexpected enter_connections.__version__: {econ.__version__}")
+    _check(ec.__version__ == "106.0.0", f"Expected enter-conjectures v68.0.0, got {ec.__version__}")
+    _check(ec.__connections_version__ == "2.0.0", f"Unexpected __connections_version__: {ec.__connections_version__}")
+    _check(econ.__version__ == "2.0.0", f"Unexpected enter_connections.__version__: {econ.__version__}")
 
     # Zero bare asserts & zero forbidden paths in src/enter_connections/
     pkg_dir = REPO_ROOT / "src" / "enter_connections"
@@ -163,5 +163,5 @@ def test_integrated_connections_v68_portability_and_counts() -> None:
 
     # Verify live v68.0.0 study count (1,451 studies / 63 suites)
     prov = load_json_strict(ROOT / "knowledge" / "provenance.json")
-    _check(prov["counts"]["studies"] == 1737, f"Expected 1351 indexed studies, got {prov['counts']['studies']}")
-    _check(prov["counts"]["suites"] == 83, f"Expected 63 indexed suites, got {prov['counts']['suites']}")
+    _check(prov["counts"]["studies"] == 1960, f"Expected 1351 indexed studies, got {prov['counts']['studies']}")
+    _check(prov["counts"]["suites"] == 96, f"Expected 63 indexed suites, got {prov['counts']['suites']}")

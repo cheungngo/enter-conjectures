@@ -1,25 +1,18 @@
-# BRIDGE-016: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ORAI1
+# BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene PDCD1 converges across 4 suites (5 studies)
 
-- **Source Connection:** `CONN-00390` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.8` | **Priority Score:** `78.95`
+- **Source Connection:** `CONN-00032` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.31` | **Priority Score:** `75.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ORAI1 across 4 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:PDCD1 across 4 suites.
 
 ## Supporting Studies
+- `108IvN` (108I)
+- `108JvS` (108J)
 - `ATLAS_V9` (UNKNOWN)
-- `CONN01Bv0` (CONN01B)
-- `CONN01BvA` (CONN01B)
-- `CONN01BvB` (CONN01B)
-- `CONN01BvC` (CONN01B)
-- `CONN01BvD` (CONN01B)
-- `CONN01BvE` (CONN01B)
-- `CONN01BvF` (CONN01B)
-- `CONN01BvG` (CONN01B)
-- `CONN01BvH` (CONN01B)
-- `CONN01vA` (CONN01)
-- `CONN02vD` (CONN02)
+- `CONN04CvD` (CONN04C)
+- `CONN04CvG` (CONN04C)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

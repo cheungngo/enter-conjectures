@@ -1,21 +1,18 @@
-# BRIDGE-020: Data-Driven Bridge (LINK-01): Shared gene SIRT5 converges across 6 suites (8 studies)
+# BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for GLP1R
 
-- **Source Connection:** `CONN-00031` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.53` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00415` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.31` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SIRT5 across 6 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:GLP1R across 4 suites.
 
 ## Supporting Studies
-- `084CvA` (084C)
-- `084DvA` (084D)
-- `110HvS` (110H)
-- `113AvZ` (113A)
-- `113CvAC` (113C)
-- `CONN04vC` (CONN04)
-- `CONN04vD` (CONN04)
-- `CONN04vF` (CONN04)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN02BvD` (CONN02B)
+- `CONN02v0` (CONN02)
+- `CONN02vD` (CONN02)
+- `CONN05vE` (CONN05)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

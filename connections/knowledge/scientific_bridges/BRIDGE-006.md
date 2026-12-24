@@ -3,8 +3,8 @@
 - **Category:** `MECHANISTIC_SYNTHESIS`
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
-- **Priority Score:** `78.0`
-- **Matched Live Studies:** 7 across 4 suites (082A, 108J, 112A, 112D)
+- **Priority Score:** `82.0`
+- **Matched Live Studies:** 13 across 5 suites (082A, 108J, 112A, 112D, CONN03C)
 
 ## Summary
 Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp metabolomics with proteostasis stress across neurodegenerative and metabolic studies.
@@ -12,11 +12,16 @@ Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp meta
 ## Supporting Studies (Top Matched)
 - `082AvG` (082A, rigor=S1_GOLD/100.0, finding=A+): 6-Axis LINCS L1000 Repurposing (Bupropion+Riluzole Sole 6/6) & Live 8/8 OpenFDA FAERS True-PS Audit (v5.0)
 - `112DvU` (112D, rigor=S1_GOLD/100.0, finding=B): Live GSE50244 (77 Human Islet Donors, CR2) Continuous S1-S4 Insulin-UPR States (KW p=0.0218)
+- `CONN03Cv0` (CONN03C, rigor=S1_GOLD/100.0, finding=A+): Frozen ERAD-Kynurenine-Proteostasis Registry (CONN03C-ERAD40) & HPA Subcellular Lock
+- `CONN03CvA` (CONN03C, rigor=S1_GOLD/100.0, finding=A+): FOXRED2/TXNDC16 ERAD Coupling to CGR01-ER Ca2+ & SIRT5-CCT in AD Fusiform (GSE125583, N=289) & AD PFC snRNA (GSE174367)
+- `CONN03CvB` (CONN03C, rigor=S1_GOLD/100.0, finding=A+): Cross-Disorder Replication of FOXRED2/TXNDC16 ERAD vs Kynurenine Stress (GSE80655 N=281 & GSE68719 N=73)
+- `CONN03CvC` (CONN03C, rigor=S1_GOLD/100.0, finding=A+): Acute ER Stress / Ferroptosis Perturbation (GSE104462 Erastin vs Ferrostatin-1) of FOXRED2, TXNDC16 & UPR
+- `CONN03CvD` (CONN03C, rigor=S1_GOLD/100.0, finding=A+): GTEx v8 Wakefield ABF Colocalization & HYP-EC-0009 Firewall for FOXRED2, TXNDC16, KMO & IDO1
+- `CONN03CvF` (CONN03C, rigor=S1_GOLD/100.0, finding=A+): cgr-v2 Adaptive ERAD vs Maladaptive UPR Apoptosis Balance Across AD, Psych & PD Cortex
 - `112AvX` (112A, rigor=S1_GOLD/96.0, finding=B): Reactome insulin/PI3K-Akt/UPR/adipogenesis matched-null audit
 - `108JvK` (108J, rigor=S1_GOLD/93.0, finding=A+): Exact FOXRED2-6-Bromotryptophan Predecessor Audit (EC-002 -> 108J)
 - `112DvC` (112D, rigor=S1_GOLD/93.0, finding=B): Intestinal ER Stress / UPR Activation (D09 high z=+0.7483, exact 20-perm p=0.10)
 - `108JvM` (108J, rigor=S1_GOLD/89.0, finding=B): Vascular & Cardiac Extension of the FOXRED2 Locus
-- `108JvN` (108J, rigor=S1_GOLD/89.0, finding=A): Symmetric FOXRED2 vs TXNDC16 Competing-Locus Adjudication
 
 ## Contradictory / Opposing Evidence
 - No direct contradiction IDs linked; verify context-dependence manually.

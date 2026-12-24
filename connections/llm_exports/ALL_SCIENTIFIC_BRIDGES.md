@@ -15,7 +15,7 @@
 ## BRIDGE-003: Innate Immunity, OAS-RNase L-RTCB RNA Repair, and Neuro-Systemic Inflammation
 - Tier: `K1_CANONICAL_CONVERGENT` | Priority: `98.0` | Ceiling: `L3_GENETIC_CAUSAL`
 - Summary: Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic autoimmunity with microglial activation and neuroinflammatory cascades in neurodegenerative suites.
-- Studies (25): 011DvI, 104BvU, 105BvK, 113CvAE, CONN05vC, 109EvB, 109EvU, 110HvQ, 011EvH, 104DvB
+- Studies (30): 011DvI, 104BvU, 105BvK, 113CvAE, CONN03BvC, CONN04CvA, CONN05CvA, CONN05vC, 109EvB, 109EvU
 - Alternative explanations: MHC/HLA locus LD complexity confounding nearby immune gene signals; Shared viral exposure or medication status across autoimmune and CNS cohorts
 
 ## BRIDGE-004: Glutamatergic Excitotoxicity, ER Ca2+ Homeostasis, and Synaptic Resilience
@@ -31,9 +31,9 @@
 - Alternative explanations: Unequal male/female case-control ratios across public GEO and PGC3 cohorts; Hormonal replacement or age-at-menopause confounders not captured in metadata
 
 ## BRIDGE-006: ER Protein Quality Control, FOXRED2/TXNDC16, and 6-BrTrp Metabolic Stress
-- Tier: `K1_CANONICAL_CONVERGENT` | Priority: `78.0` | Ceiling: `L3_GENETIC_CAUSAL`
+- Tier: `K1_CANONICAL_CONVERGENT` | Priority: `82.0` | Ceiling: `L3_GENETIC_CAUSAL`
 - Summary: Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp metabolomics with proteostasis stress across neurodegenerative and metabolic studies.
-- Studies (7): 082AvG, 112DvU, 112AvX, 108JvK, 112DvC, 108JvM, 108JvN
+- Studies (13): 082AvG, 112DvU, CONN03Cv0, CONN03CvA, CONN03CvB, CONN03CvC, CONN03CvD, CONN03CvF, 112AvX, 108JvK
 - Alternative explanations: Pleiotropic metabolite QTLs driven by dietary or microbiome variation; Cross-reactivity in untargeted metabolomics annotation
 
 ## BRIDGE-007: Host Immunogenomics, Viral Restriction, and Cancer-HIV Molecular Compensation
@@ -60,62 +60,62 @@
 - Studies (30): 011CvI, 011CvL, 011DvAD, 011DvAF, 011EvAX, 011EvAZ, 011EvP, 074DvC, 082AvG, 083DvB
 - Alternative explanations: FAERS reporting bias, stimulated reporting, and indication confounding; Trial failure due to pharmacokinetics/BBB penetrance rather than invalid target biology
 
-## BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene NAMPT converges across 5 suites (5 studies)
+## BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene IL7R converges across 5 suites (10 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:NAMPT across 5 suites.
-- Studies (5): 082AvD, 108EvH, 110EvAA, 111CvF, ATLAS_V9
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:IL7R across 5 suites.
+- Studies (10): ATLAS_V9, CONN02CvA, CONN02CvB, CONN02CvD, CONN02CvF, CONN02CvG, CONN02vE, CONN05CvB, CONN05CvF, CONN06CvF
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-012: Data-Driven Bridge (LINK-20): Atlas v9 target NAMPT (tier UNKNOWN) triangulated across 5 studies
+## BRIDGE-012: Data-Driven Bridge (LINK-20): Atlas v9 target IL7R (tier UNKNOWN) triangulated across 10 studies
 - Tier: `K1_ESTABLISHED` | Priority: `79.55` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:NAMPT across 5 suites.
-- Studies (5): 082AvD, 108EvH, 110EvAA, 111CvF, ATLAS_V9
+- Summary: Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:IL7R across 5 suites.
+- Studies (10): ATLAS_V9, CONN02CvA, CONN02CvB, CONN02CvD, CONN02CvF, CONN02CvG, CONN02vE, CONN05CvB, CONN05CvF, CONN06CvF
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-013: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for NAMPT
+## BRIDGE-013: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for IL7R
 - Tier: `K1_ESTABLISHED` | Priority: `78.95` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:NAMPT across 5 suites.
-- Studies (5): 082AvD, 108EvH, 110EvAA, 111CvF, ATLAS_V9
+- Summary: Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:IL7R across 5 suites.
+- Studies (10): ATLAS_V9, CONN02CvA, CONN02CvB, CONN02CvD, CONN02CvF, CONN02CvG, CONN02vE, CONN05CvB, CONN05CvF, CONN06CvF
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene ORAI1 converges across 4 suites (12 studies)
+## BRIDGE-014: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: IL7R <-> PDCD1 (Adamic-Adar=4.66)
+- Tier: `K1_ESTABLISHED` | Priority: `82.3` | Ceiling: `L1_EXPLORATORY`
+- Summary: Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:IL7R, GENE:PDCD1 across 8 suites.
+- Studies (14): 108IvN, 108JvS, ATLAS_V9, CONN02CvA, CONN02CvB, CONN02CvD, CONN02CvF, CONN02CvG, CONN02vE, CONN04CvD
+- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
+
+## BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene GLP1R converges across 4 suites (5 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `75.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ORAI1 across 4 suites.
-- Studies (12): ATLAS_V9, CONN01Bv0, CONN01BvA, CONN01BvB, CONN01BvC, CONN01BvD, CONN01BvE, CONN01BvF, CONN01BvG, CONN01BvH
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:GLP1R across 4 suites.
+- Studies (5): ATLAS_V9, CONN02BvD, CONN02v0, CONN02vD, CONN05vE
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-015: Data-Driven Bridge (LINK-20): Atlas v9 target ORAI1 (tier UNKNOWN) triangulated across 12 studies
+## BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene PDCD1 converges across 4 suites (5 studies)
+- Tier: `K1_ESTABLISHED` | Priority: `75.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:PDCD1 across 4 suites.
+- Studies (5): 108IvN, 108JvS, ATLAS_V9, CONN04CvD, CONN04CvG
+- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
+
+## BRIDGE-017: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: GLP1R <-> PDCD1 (Adamic-Adar=3.43)
+- Tier: `K1_ESTABLISHED` | Priority: `82.3` | Ceiling: `L1_EXPLORATORY`
+- Summary: Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:GLP1R, GENE:PDCD1 across 7 suites.
+- Studies (9): 108IvN, 108JvS, ATLAS_V9, CONN02BvD, CONN02v0, CONN02vD, CONN04CvD, CONN04CvG, CONN05vE
+- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
+
+## BRIDGE-018: Data-Driven Bridge (LINK-20): Atlas v9 target GLP1R (tier UNKNOWN) triangulated across 5 studies
 - Tier: `K1_ESTABLISHED` | Priority: `76.55` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ORAI1 across 4 suites.
-- Studies (12): ATLAS_V9, CONN01Bv0, CONN01BvA, CONN01BvB, CONN01BvC, CONN01BvD, CONN01BvE, CONN01BvF, CONN01BvG, CONN01BvH
+- Summary: Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:GLP1R across 4 suites.
+- Studies (5): ATLAS_V9, CONN02BvD, CONN02v0, CONN02vD, CONN05vE
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-016: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ORAI1
+## BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target PDCD1 (tier UNKNOWN) triangulated across 5 studies
+- Tier: `K1_ESTABLISHED` | Priority: `76.55` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
+- Summary: Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:PDCD1 across 4 suites.
+- Studies (5): 108IvN, 108JvS, ATLAS_V9, CONN04CvD, CONN04CvG
+- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
+
+## BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for GLP1R
 - Tier: `K1_ESTABLISHED` | Priority: `78.95` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ORAI1 across 4 suites.
-- Studies (12): ATLAS_V9, CONN01Bv0, CONN01BvA, CONN01BvB, CONN01BvC, CONN01BvD, CONN01BvE, CONN01BvF, CONN01BvG, CONN01BvH
-- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
-
-## BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene DOHH converges across 5 suites (7 studies)
-- Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:DOHH across 5 suites.
-- Studies (7): 083FvD, 108HvN, ATLAS_V9, CONN01BvB, CONN01BvC, CONN01BvF, CONN01vA
-- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
-
-## BRIDGE-018: Data-Driven Bridge (LINK-20): Atlas v9 target DOHH (tier UNKNOWN) triangulated across 7 studies
-- Tier: `K1_ESTABLISHED` | Priority: `79.55` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:DOHH across 5 suites.
-- Studies (7): 083FvD, 108HvN, ATLAS_V9, CONN01BvB, CONN01BvC, CONN01BvF, CONN01vA
-- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
-
-## BRIDGE-019: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for DOHH
-- Tier: `K1_ESTABLISHED` | Priority: `78.95` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:DOHH across 5 suites.
-- Studies (7): 083FvD, 108HvN, ATLAS_V9, CONN01BvB, CONN01BvC, CONN01BvF, CONN01vA
-- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
-
-## BRIDGE-020: Data-Driven Bridge (LINK-01): Shared gene SIRT5 converges across 6 suites (8 studies)
-- Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SIRT5 across 6 suites.
-- Studies (8): 084CvA, 084DvA, 110HvS, 113AvZ, 113CvAC, CONN04vC, CONN04vD, CONN04vF
+- Summary: Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:GLP1R across 4 suites.
+- Studies (5): ATLAS_V9, CONN02BvD, CONN02v0, CONN02vD, CONN05vE
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant

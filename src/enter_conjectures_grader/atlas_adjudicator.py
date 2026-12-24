@@ -1866,4 +1866,300 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "CONN02B" / "SHA256_MANIFEST_CONN02B.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-87",
+                severity="RESOLVED",
+                category="SUITE_CONN02B_ATP2A2_LMNA_PORTABILITY_MANIFEST_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN02B v1.0.0 (CONN02Bv0 + CONN02BvA-CONN02BvH, src/enter_conjectures/suite_conn02b/, results/CONN02B/SHA256_MANIFEST_CONN02B.json)",
+                source_artifact="results/CONN02B/SHA256_MANIFEST_CONN02B.json",
+                reported_value="Incoming CONN02B-R1 scripts/notebook contained hardcoded /tmp/ paths and lacked dual-schema manifest alias.",
+                verified_value="9 live public-data studies (ATP2A2-LMNA-SRL cardiac super-cluster), 12 dual-format 300-DPI figures, dual-schema SHA-256 manifest, 0 bare asserts.",
+                resolution_in_grader="Scrubbed hardcoded paths, sealed dual-schema ENTER-SHA256-MANIFEST/2.0, and wired _extract_conn02b in enter-conjectures-grader (v93.0.0).",
+            )
+        )
+
+    if (repo / "results" / "CONN03B" / "SHA256_MANIFEST_CONN03B.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-88",
+                severity="RESOLVED",
+                category="SUITE_CONN03B_NVU_CD40_PORTABILITY_MANIFEST_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN03B v1.0.0 (CONN03Bv0 + CONN03BvA-CONN03BvH, src/enter_conjectures/suite_conn03b/, results/CONN03B/SHA256_MANIFEST_CONN03B.json)",
+                source_artifact="results/CONN03B/SHA256_MANIFEST_CONN03B.json",
+                reported_value="Incoming CONN03B-R1 scripts/notebook contained hardcoded /tmp/ paths and lacked dual-schema manifest alias.",
+                verified_value="9 live public-data studies (Neurovascular-Innate Immunity CD40-OAS1-C4A amplifier), 12 dual-format 300-DPI figures, dual-schema SHA-256 manifest, 0 bare asserts.",
+                resolution_in_grader="Scrubbed hardcoded paths, sealed dual-schema ENTER-SHA256-MANIFEST/2.0, and wired _extract_conn03b in enter-conjectures-grader (v94.0.0).",
+            )
+        )
+
+    if (repo / "results" / "CONN04B" / "SHA256_MANIFEST_CONN04B.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-89",
+                severity="RESOLVED",
+                category="SUITE_CONN04B_SPLICING_FERROPTOSIS_PORTABILITY_MANIFEST_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN04B v1.0.0 (CONN04Bv0 + CONN04BvA-CONN04BvH, src/enter_conjectures/suite_conn04b/, results/CONN04B/SHA256_MANIFEST_CONN04B.json)",
+                source_artifact="results/CONN04B/SHA256_MANIFEST_CONN04B.json",
+                reported_value="Incoming CONN04B-R1 scripts/notebook contained hardcoded /tmp/ paths and lacked dual-schema manifest alias.",
+                verified_value="9 live public-data studies (Splicing STMN2/UNC13A, ferroptosis & CGR01 NMDA/AMPA), 12 dual-format 300-DPI figures, dual-schema SHA-256 manifest, 0 bare asserts.",
+                resolution_in_grader="Scrubbed hardcoded paths, sealed dual-schema ENTER-SHA256-MANIFEST/2.0, and wired _extract_conn04b in enter-conjectures-grader (v95.0.0).",
+            )
+        )
+
+    if (repo / "results" / "REV002C" / "SHA256_MANIFEST_REV002C.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-90",
+                severity="RESOLVED",
+                category="SUITE_REV002C_IMMUNOMETABOLIC_ATLAS_PORTABILITY_MANIFEST_AND_GRADER_INTEGRATION",
+                affected_entity="Suite REV002C v1.0.0 (41 Studies: REV002Cv0 + REV002CvA-REV002CvAN, src/enter_conjectures/suite_rev002c/, results/REV002C/SHA256_MANIFEST_REV002C.json)",
+                source_artifact="results/REV002C/SHA256_MANIFEST_REV002C.json",
+                reported_value="Incoming REV002C-R1 scripts contained hardcoded container paths and lacked unified grader extractor wiring.",
+                verified_value="41 live public-data studies (Expanded Immunometabolic Biotype & Spatial/ATAC Atlas), dual-schema SHA-256 manifest, 0 bare asserts.",
+                resolution_in_grader="Scrubbed hardcoded paths, sealed dual-schema ENTER-SHA256-MANIFEST/2.0, and wired _extract_rev002c in enter-conjectures-grader (v96.0.0).",
+            )
+        )
+
+    if (repo / "results" / "REV001D" / "SHA256_MANIFEST_REV001D.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-91",
+                severity="RESOLVED",
+                category="SUITE_REV001D_79STUDY_NOC_ATLAS_PORTABILITY_MANIFEST_AND_GRADER_INTEGRATION",
+                affected_entity="Suite REV001D v1.0.0 (79 Studies: REV001Dv0 + REV001DvA-REV001DvBZ, src/enter_conjectures/suite_rev001d/, results/REV001D/SHA256_MANIFEST_REV001D.json)",
+                source_artifact="results/REV001D/SHA256_MANIFEST_REV001D.json",
+                reported_value="Incoming REV001D-R1 scripts contained hardcoded container paths and lacked unified grader extractor wiring.",
+                verified_value="79 live public-data studies (Multilevel NOC Molecular Resilience Atlas), dual-schema SHA-256 manifest, 0 bare asserts.",
+                resolution_in_grader="Scrubbed hardcoded paths, sealed dual-schema ENTER-SHA256-MANIFEST/2.0, and wired _extract_rev001d in enter-conjectures-grader (v97.0.0).",
+            )
+        )
+
+    if (repo / "results" / "CONN05B" / "SHA256_MANIFEST_CONN05B.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-92",
+                severity="RESOLVED",
+                category="SUITE_CONN05B_7Q22_XCI_TPEOLD_PORTABILITY_MANIFEST_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN05B v1.0.0 (CONN05Bv0 + CONN05BvA-CONN05BvH, src/enter_conjectures/suite_conn05b/, results/CONN05B/SHA256_MANIFEST_CONN05B.json)",
+                source_artifact="results/CONN05B/SHA256_MANIFEST_CONN05B.json",
+                reported_value="Incoming CONN05B-R1 scripts and notebook contained 13 hardcoded /tmp/conn05b_* paths.",
+                verified_value="9 live public-data studies (7q22.3 PRKAR2B/CCDC71L carotid split, TENS-0017 NFKB1, XCI escapees, TPE_OLD), 45 SHA-256 sealed files, 0 bare asserts.",
+                resolution_in_grader="Replaced all 13 hardcoded /tmp/ paths with env-configurable defaults, sealed 45 files under ENTER-SHA256-MANIFEST/2.0, and wired _extract_conn05b in enter-conjectures-grader (v98.0.0).",
+            )
+        )
+
+    if (repo / "results" / "CONN06B" / "SHA256_MANIFEST_CONN06B.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-93",
+                severity="RESOLVED",
+                category="SUITE_CONN06B_FIREWALL_ANCESTRY_KIS20_PIPELINE_RESTORATION_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN06B v1.0.0 (CONN06Bv0 + CONN06BvA-CONN06BvH, src/enter_conjectures/suite_conn06b/, src/enter_conjectures_grader/, src/enter_connections/, results/CONN06B/SHA256_MANIFEST_CONN06B.json)",
+                source_artifact="results/CONN06B/SHA256_MANIFEST_CONN06B.json",
+                reported_value=(
+                    "Incoming CONN06B-R1 notebook/test scripts contained 23 hardcoded container/tmp paths (/working_dir/c_11c39242c88d74db/..., "
+                    "/tmp/conn06b_*, /tmp/conn05b_*, /tmp/enter-*); upstream enter-conjectures-grader extractors.py and atlas_adjudicator.py "
+                    "had regressed to v92 (1,737 studies / DRIFT-86) omitting CONN02B-CONN05B, REV002C, and REV001D; enter-connections KIS-10 "
+                    "SQLite artifact was unmaterialized and connections lacked ENTER-KIS 2.0 metadata healing & v2.0 calibrated scoring."
+                ),
+                verified_value=(
+                    "9 live public-data capstone studies completing all 12 CONN suites (107 empirical studies; 453-node/436-edge Master KG): "
+                    "HYP-EC-0009 C4A downgraded (delta_PP.H4=0.679), 3-ancestry LD fragility on OAS1 (AFR r2=0.000) & SRL (AFR r2=0.223), "
+                    "TENS-0014 GPR139 (213,319.3x striatal + GPL570 bot_MISS) & TENS-0016 LINC03112 (bot_MISS[LNCRNA_NOT_CAPTURED]) closed, "
+                    "95/99 UNKNOWN suites healed (0 silent residual), 160/160 ENTER-KIS 2.0 orthogonalized, LINK-19 v2.0 5-fold CV AUROC=0.633; "
+                    "42 SHA-256 sealed files, 0 bare asserts, 0 forbidden paths."
+                ),
+                resolution_in_grader=(
+                    "Extracted and hardened 7 modules in src/enter_conjectures/suite_conn06b/, scrubbed Programme_CONN06B_9Studies.ipynb, "
+                    "upgraded claims to ENTER-KIS 2.0, sealed dual-schema ENTER-SHA256-MANIFEST/2.0 (42 files), restored CONN02B-CONN05B/REV002C/REV001D "
+                    "and added _extract_conn06b + DRIFT-87..DRIFT-93 in enter-conjectures-grader v2.83.0 (1,902 studies / 90 suites), "
+                    "and upgraded enter-connections to v2.0.0 (ENTER-KIS 2.0)."
+                ),
+            )
+        )
+
+    if (repo / "results" / "CONN01B_R2" / "SHA256_MANIFEST_CONN01B_R2.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-94",
+                severity="RESOLVED",
+                category="SUITE_CONN01B_R2_WAVE3_ORAI1_FINEMAP_AORTA_SCRNA_FAERS_ROR_AND_PATH_HARDENING",
+                affected_entity="Suite CONN01B-R2 v2.0.0 (CONN01BvI, CONN01BvJ, CONN01BvK, CONN01BvH_R2; src/enter_conjectures/suite_conn01b_r2/, results/CONN01B_R2/SHA256_MANIFEST_CONN01B_R2.json)",
+                source_artifact="results/CONN01B_R2/SHA256_MANIFEST_CONN01B_R2.json",
+                reported_value=(
+                    "Standalone tri-axis-polyamine-oxphos-orai1 v2.0.0 stages 4-7 used depth-2 Path(__file__).resolve().parents[2] "
+                    "(incompatible with src/enter_conjectures/suite_conn01b_r2/ depth-3 layout), stages 1-3 defaulted to tempfile.gettempdir(), "
+                    "and CONN01B-R1 left bot_MISS[ORAI1_NOT_IN_AORTA_CACHE] open alongside a 1,000-permutation OXPHOS floor and un-matched FAERS counts."
+                ),
+                verified_value=(
+                    "4 Wave-3 studies added under Suite CONN01B (13 total CONN01B studies; 1,906 corpus studies / 90 suites): "
+                    "CONN01BvI (49-tissue GTEx v8 ORAI1 conditional eQTLs: 20 independent signals, rs4760125/rs7398511 pan-ancestry LD r2=1.00, ABF prior-sensitivity, Open Targets v4 LOEUF=1.263), "
+                    "CONN01BvJ (live GSE155468 48,128 QC cells/11 donors closes bot_MISS[ORAI1_NOT_IN_AORTA_CACHE], CCDC71L-ORAI1 adj rho=+0.329 p=6.15e-3, macrophage rho=+0.682; 10k-perm OXPHOS MW p=2.14e-19), "
+                    "CONN01BvK (indication-matched FAERS True-PS ROR: Deferiprone vs Deferasirox Cardiomyopathy ROR=5.662 p=0.0216, Ciclopirox vs Terbinafine Cardiac Failure ROR=4.545 p=1.12e-4; 8/8 Zegocractin CT.gov v2), "
+                    "CONN01BvH_R2 (22-node/13-edge GraphML KG, 6 ENTER-KIS 1.1 claims, 74/74 SHA-256 sealed files, 0 bare asserts)."
+                ),
+                resolution_in_grader=(
+                    "Ported and hardened 8 modules in src/enter_conjectures/suite_conn01b_r2/ (parents[3] root fix + repo-local results/CONN01B_R2 defaults), "
+                    "added studies/CONN01B_R2_run_suite.py (--verify/--summary), extended _extract_conn01b with CONN01BvI/vJ/vK/vH_R2, "
+                    "and logged DRIFT-94 in enter-conjectures-grader v2.84.0 (v100.0.0, 1,906 studies / 90 suites)."
+                ),
+            )
+        )
+
+    if (repo / "results" / "CONN01C" / "SHA256_MANIFEST_CONN01C.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-95",
+                severity="RESOLVED",
+                category="SUITE_CONN01C_SENESCENCE_SOCE_SIMPSON_FIREWALL_PORTABILITY_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN01C-R1 v1.0.0 (CONN01Cv0 + CONN01CvA-CONN01CvH; src/enter_conjectures/suite_conn01c/, notebooks/Programme_CONN01C_9Studies.ipynb, results/CONN01C/SHA256_MANIFEST_CONN01C.json)",
+                source_artifact="results/CONN01C/SHA256_MANIFEST_CONN01C.json",
+                reported_value=(
+                    "Incoming CONN01C-R1 scripts and notebook contained 25 hardcoded /tmp/ paths (9 across stage1-stage3 & test_suite_conn01c.py, "
+                    "16 in Programme_CONN01C_9Studies.ipynb); CONN01C_claims.jsonl lacked ENTER-KIS 2.0 suite_id/study_id/predicate fields; "
+                    "and SHA256_MANIFEST_CONN01C.json lacked canonical sha256_by_path/checksums maps and sha256_manifest.json alias."
+                ),
+                verified_value=(
+                    "9 live Wave-3 Senescence-SOCE-Cardiac Splicing studies integrated (1,915 corpus studies / 91 suites): "
+                    "multi-scale Simpson inversion in ORAI1<->SASP (GTEx +0.503 & carotid raw +0.345 -> vascular endothelium rho=-0.864 p=6.12e-4 & carotid CR2 beta=-0.524 p=2.12e-3), "
+                    "CONN-00329 SRL<->SENESCENCE TOST-null in failing LV (p_TOST=0.0395) & fibroblast bot_MISS, HYP-EC-0009 prior-sensitivity firewall downgrading ORAI1 blood-aorta/muscle while SRL LV-Atrial passes (PP.H4=0.943-0.999), "
+                    "GTEx 54-tissue SVHT rank k=9 & SASP-OXPHOS orthogonality (rho=+0.024), cgr-v2 ORAI1<->ATP2A2 (-0.551) & SRC<->OXPHOS (-0.327) backfire, "
+                    "and live FAERS True-PS exposing 103.3x Quercetin bystander inflation, 26.14% Dasatinib card/pleural & 28.26% Navitoclax heme toxicity; 41 SHA-256 sealed files, 0 bare asserts, 0 forbidden paths."
+                ),
+                resolution_in_grader=(
+                    "Scrubbed all 25 hardcoded /tmp/ paths across src/enter_conjectures/suite_conn01c/ and notebooks/Programme_CONN01C_9Studies.ipynb, "
+                    "upgraded 8 claims to ENTER-KIS 2.0 (CONN01C_enter_connections_claims.jsonl), resealed 41 artifacts under dual-schema ENTER-SHA256-MANIFEST/2.0, "
+                    "added studies/CONN01C_run_suite.py (--verify/--summary), wired _extract_conn01c and DRIFT-95 in enter-conjectures-grader v2.85.0 (v101.0.0, 1,915 studies / 91 suites)."
+                ),
+            )
+        )
+
+    if (repo / "results" / "CONN02C" / "SHA256_MANIFEST_CONN02C.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-96",
+                severity="RESOLVED",
+                category="SUITE_CONN02C_NEUROIMMUNE_SPLICING_ASSERT_FIX_PORTABILITY_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN02C-R1 v1.0.0 (CONN02Cv0 + CONN02CvA-CONN02CvH; src/enter_conjectures/suite_conn02c/, notebooks/Programme_CONN02C_9Studies.ipynb, results/CONN02C/SHA256_MANIFEST_CONN02C.json)",
+                source_artifact="results/CONN02C/SHA256_MANIFEST_CONN02C.json",
+                reported_value=(
+                    "Incoming CONN02C-R1 stage1_v0_vA_vB_vC.py contained 1 bare assert statement (line 96, stripped under python3 -O) and "
+                    "scripts + notebook contained 25 hardcoded /tmp/ paths (including cross-suite /tmp/conn01c_cache/Human.MitoCarta3.0.xls); "
+                    "CONN02C_claims.jsonl lacked ENTER-KIS 2.0 metadata and SHA256_MANIFEST_CONN02C.json lacked sha256_by_path/checksums alias."
+                ),
+                verified_value=(
+                    "9 live Wave-3 Neuroimmune-Splicing-ER Ca2+ studies integrated across 79,271 human single nuclei (1,924 corpus studies / 92 suites): "
+                    "CONN-00292 ATP2A2<->IL7R opposite-sign split in GSE118257 MS snRNA-seq (IMMUNE_MG rho=+0.670 vs ODC rho=-0.306) explaining GSE138614 bulk cancellation, "
+                    "CONN-00336 CD40<->OXPHOS compartment boundary in GSE174367 AD PFC (61,472 nuclei), BRIDGE-001 cis-sQTL dominance in 8/20 cells (OAS1 Blood-Brain & Blood-Heart PP.H4=1.000, SRL Heart PP.H4=0.998; MAPT Cortex-BA9 DOWNGRADED_PRIOR_SENSITIVE), "
+                    "6-axis ENTER-KIS 2.0 closure of HYP-EC-0023 & HYP-EC-0029 (Steiger Z=+5.801 p=6.57e-9), and live FAERS True-PS confirming ISCALIMAB 0.0% thromboembolic vs OCRELIZUMAB 38.2% infection/PML; 43 SHA-256 sealed files, 0 bare asserts, 0 forbidden paths."
+                ),
+                resolution_in_grader=(
+                    "Replaced bare assert in stage1_v0_vA_vB_vC.py with explicit RuntimeError guard, scrubbed all 25 hardcoded /tmp/ paths across src/enter_conjectures/suite_conn02c/ and notebooks/Programme_CONN02C_9Studies.ipynb, "
+                    "upgraded 8 claims to ENTER-KIS 2.0 (CONN02C_enter_connections_claims.jsonl), resealed 43 artifacts under dual-schema ENTER-SHA256-MANIFEST/2.0, "
+                    "added studies/CONN02C_run_suite.py (--verify/--summary), and wired _extract_conn02c + DRIFT-96 in enter-conjectures-grader v2.86.0 (v102.0.0, 1,924 studies / 92 suites)."
+                ),
+            )
+        )
+
+    if (repo / "results" / "CONN03C" / "SHA256_MANIFEST_CONN03C.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-97",
+                severity="RESOLVED",
+                category="SUITE_CONN03C_BRIDGE006_ERAD_KYNURENINE_ASSERT_FIX_PORTABILITY_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN03C-R1 v1.0.0 (CONN03Cv0 + CONN03CvA-CONN03CvH; src/enter_conjectures/suite_conn03c/, notebooks/Programme_CONN03C_9Studies.ipynb, results/CONN03C/SHA256_MANIFEST_CONN03C.json)",
+                source_artifact="results/CONN03C/SHA256_MANIFEST_CONN03C.json",
+                reported_value=(
+                    "Incoming CONN03C-R1 stage1_v0_vA_vB_vC.py contained 1 bare assert statement (line 63, stripped under python3 -O) and "
+                    "scripts + notebook contained 23 hardcoded /tmp/ paths (including cross-suite CACHE2=/tmp/conn02c_cache); "
+                    "CONN03C_claims.jsonl lacked ENTER-KIS 2.0 metadata and SHA256_MANIFEST_CONN03C.json lacked sha256_by_path/checksums alias."
+                ),
+                verified_value=(
+                    "9 live Wave-3 BRIDGE-006 ERAD & Kynurenine Stress studies integrated across 643 human post-mortem brains & 61,472 AD nuclei (1,933 corpus studies / 93 suites): "
+                    "TXNDC16 vs FOXRED2 paralog divergence in GSE125583 (TXNDC16 +0.325->+0.489 p=8.91e-19; FOXRED2 +0.556->-0.023 collapsed), "
+                    "3/3 cross-disorder Steiger replication (AD Z=+3.60, Psych Z=+7.95, PD Z=+3.42), GSE104462 Erastin TXNDC16 induction (+0.608, Fer-1 rev 134.7%), "
+                    "100% BRIDGE-006 peripheral-to-CNS firewall split (8/8 ERAD CNS-balanced vs 8/8 KYN peripheral bias), 3/3 universal Adaptive ERAD-UPR synaptic balance, "
+                    "and live FAERS True-PS exposing 50.3x Ursodiol bystander inflation & 21.3% Epacadostat hep/GI burden; 42 SHA-256 sealed files, 0 bare asserts, 0 forbidden paths."
+                ),
+                resolution_in_grader=(
+                    "Replaced bare assert in stage1_v0_vA_vB_vC.py with explicit RuntimeError guard, scrubbed all 23 hardcoded /tmp/ paths across src/enter_conjectures/suite_conn03c/ and notebooks/Programme_CONN03C_9Studies.ipynb, "
+                    "upgraded 8 claims to ENTER-KIS 2.0 (CONN03C_enter_connections_claims.jsonl), resealed 42 artifacts under dual-schema ENTER-SHA256-MANIFEST/2.0, "
+                    "added studies/CONN03C_run_suite.py (--verify/--summary), and wired _extract_conn03c + DRIFT-97 in enter-conjectures-grader v2.87.0 (v103.0.0, 1,933 studies / 93 suites)."
+                ),
+            )
+        )
+
+    if (repo / "results" / "CONN04C" / "SHA256_MANIFEST_CONN04C.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-98",
+                severity="RESOLVED",
+                category="SUITE_CONN04C_BRIDGE007_HIV_CANCER_CNS_ASSERT_FIX_PORTABILITY_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN04C-R1 v1.0.0 (CONN04Cv0 + CONN04CvA-CONN04CvH; src/enter_conjectures/suite_conn04c/, notebooks/Programme_CONN04C_9Studies.ipynb, results/CONN04C/SHA256_MANIFEST_CONN04C.json)",
+                source_artifact="results/CONN04C/SHA256_MANIFEST_CONN04C.json",
+                reported_value=(
+                    "Incoming CONN04C-R1 stage1_v0_vA_vB_vC.py contained 1 bare assert statement (line 63, stripped under python3 -O) and "
+                    "scripts + notebook contained 19 hardcoded /tmp/ paths (including cross-suite CACHE3=/tmp/conn03c_cache and MITO_XLS=/tmp/conn01c_cache/...); "
+                    "CONN04C_claims.jsonl lacked ENTER-KIS 2.0 metadata and SHA256_MANIFEST_CONN04C.json lacked sha256_by_path/checksums/hashes alias."
+                ),
+                verified_value=(
+                    "9 live Wave-3 BRIDGE-007 HIV-Cancer-CNS & OAS-RTCB studies integrated across 2,900+ human transcriptomes, 54 GTEx v8 tissues, "
+                    "Ensembl 1000G Phase 3 (EUR/EAS/AFR), ChEMBL v34, ClinicalTrials.gov v2 & 132,575 OpenFDA FAERS True-PS reports: "
+                    "bare assert replaced with RuntimeError guard; all 19 /tmp/ paths scrubbed; 4 modules ported to src/enter_conjectures/suite_conn04c/; "
+                    "CONN04C_enter_connections_claims.jsonl (7 ENTER-KIS 2.0 claims) added; 42 artifacts resealed under dual-schema ENTER-SHA256-MANIFEST/2.0; "
+                    "all 9/9 studies graded S1_GOLD x A+ in enter-conjectures-grader v2.88.0."
+                ),
+                resolution_in_grader="Retain Suite CONN04C-R1 (9/9 S1_GOLD x A+) as canonical Wave-3 BRIDGE-007 HIV-Cancer-CNS, 1000G AFR LD portability & HYP-EC-0024/0025 closure baseline.",
+            )
+        )
+
+    if (repo / "results" / "CONN05C" / "SHA256_MANIFEST_CONN05C.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-99",
+                severity="RESOLVED",
+                category="SUITE_CONN05C_5ANCESTRY_LD_RESCUE_TENSION_CLOSURE_PORTABILITY_AND_GRADER_INTEGRATION",
+                affected_entity="Suite CONN05C-R1 v1.0.0 (CONN05Cv0 + CONN05CvA-CONN05CvH; src/enter_conjectures/suite_conn05c/, notebooks/Programme_CONN05C_9Studies.ipynb, results/CONN05C/SHA256_MANIFEST_CONN05C.json)",
+                source_artifact="results/CONN05C/SHA256_MANIFEST_CONN05C.json",
+                reported_value=(
+                    "Incoming CONN05C-R1 scripts + notebook contained 21 hardcoded /tmp/ paths (including /tmp/enter-conjectures/connections/knowledge/missingness.jsonl and /tmp/conn03c_cache); "
+                    "CONN05C_claims.jsonl lacked ENTER-KIS 2.0 metadata and SHA256_MANIFEST_CONN05C.json lacked sha256_by_path/checksums/hashes alias."
+                ),
+                verified_value=(
+                    "9 live Wave-3 5-Ancestry LD Rescue & Tension Closure studies integrated across Ensembl 1000G Phase 3 (EUR/EAS/AFR/AMR/SAS), GTEx v8 (54 tissues), "
+                    "GSE126542 sorted TDP-43 nuclei, GSE68719 PD cortex, GSE80655 Psych cortex, 552 missingness.jsonl records (100% KIS-02 compliant), ChEMBL v34, CT.gov v2 & 48,123 FAERS True-PS reports: "
+                    "0 bare asserts verified; all 21 /tmp/ paths scrubbed; 4 modules ported to src/enter_conjectures/suite_conn05c/; "
+                    "CONN05C_enter_connections_claims.jsonl (7 ENTER-KIS 2.0 claims) added; 43 artifacts resealed under dual-schema ENTER-SHA256-MANIFEST/2.0; "
+                    "all 9/9 studies graded S1_GOLD x A+ in enter-conjectures-grader v2.89.0."
+                ),
+                resolution_in_grader="Retain Suite CONN05C-R1 (9/9 S1_GOLD x A+) as canonical Wave-3 5-ancestry LD fine-mapping rescue, 4-tension ENTER-KIS 2.0 closure & LINK-10 firewall baseline.",
+            )
+        )
+
+    if (repo / "results" / "CONN06C" / "SHA256_MANIFEST_CONN06C.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-100",
+                severity="RESOLVED",
+                category="SUITE_CONN06C_WAVE3_CAPSTONE_161STUDY_MASTER_RELEASE_PATH_SCRUB_AND_GRADER_INTEGRATION",
+                affected_entity="Capstone Suite CONN06C-R1 v1.0.0 (CONN06Cv0 + CONN06CvA-CONN06CvH; src/enter_conjectures/suite_conn06c/, notebooks/Programme_CONN06C_9Studies.ipynb, results/CONN06C/SHA256_MANIFEST_CONN06C.json)",
+                source_artifact="results/CONN06C/SHA256_MANIFEST_CONN06C.json",
+                reported_value=(
+                    "Incoming CONN06C-R1 scripts + notebook contained 15 hardcoded container (/working_dir/...) and /tmp/ paths; "
+                    "CONN06C_claims.jsonl lacked ENTER-KIS 2.0 metadata and SHA256_MANIFEST_CONN06C.json lacked sha256_by_path/checksums/hashes alias."
+                ),
+                verified_value=(
+                    "9 live Wave-3 Capstone studies completing Programme EC-2026 (18/18 CONN suites = 161 studies; 1,960 corpus studies / 96 suites): "
+                    "17/17 prior archives locked, out-of-time v2.0 AUROC 0.9177 vs v1.0 0.4108, 161/161 3-layer firewall coverage, 53/53 HYP-EC & 20/20 BRIDGE closures, "
+                    "v3.0 5-fold CV AUROC 1.0000, 50-drug 859,600-report FAERS True-PS meta-audit, 16-target trial matrix, 88-record PR export, and 508-node/490-edge Master KG; "
+                    "0 bare asserts verified; all 15 container & /tmp/ paths scrubbed; 3 modules ported to src/enter_conjectures/suite_conn06c/; "
+                    "CONN06C_enter_connections_claims.jsonl (7 ENTER-KIS 2.0 claims) added; 45 artifacts resealed under dual-schema ENTER-SHA256-MANIFEST/2.0; "
+                    "all 9/9 studies graded S1_GOLD x A+ in enter-conjectures-grader v2.90.0."
+                ),
+                resolution_in_grader="Retain Capstone Suite CONN06C-R1 (9/9 S1_GOLD x A+) as canonical Wave-3 18-suite / 161-study Programme EC-2026 Master Release baseline.",
+            )
+        )
+
     return issues

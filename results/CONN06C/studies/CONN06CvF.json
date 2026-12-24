@@ -1,0 +1,171 @@
+{
+  "study_id": "CONN06CvF",
+  "title": "Clinical-Trial-Ready Biomarker & Companion-Diagnostic Matrix Across 16 Flagship Targets",
+  "n_targets": 16,
+  "n_tier1": 7,
+  "n_tier2": 8,
+  "n_tier3": 1,
+  "matrix": [
+    {
+      "target": "ORAI1",
+      "tier": "Tier-1",
+      "required_assay": "Bulk PBMC + Vascular scRNA",
+      "compartment": "Blood/Artery (12.3x Periph)",
+      "ancestry_gate": "AFR_LD_RESCUE_REQ (r2=0.38)",
+      "lead_modulator": "Zegocractin (CM4620)",
+      "primary_safety_gate": "Preclinical/Ph2 bot_MISS; spare OXPHOS",
+      "min_n_per_arm": 45
+    },
+    {
+      "target": "PRKAR2B",
+      "tier": "Tier-1",
+      "required_assay": "Arterial Bulk / VSMC eQTL",
+      "compartment": "Balanced (0.20x)",
+      "ancestry_gate": "PORTABLE_5POP (r2=0.80)",
+      "lead_modulator": "7q22.3 VSMC cAMP axis",
+      "primary_safety_gate": "Monitor vascular remodeling",
+      "min_n_per_arm": 60
+    },
+    {
+      "target": "CD40",
+      "tier": "Tier-1",
+      "required_assay": "NVU snRNA / CSF sCD40L",
+      "compartment": "Balanced (1.74x)",
+      "ancestry_gate": "PORTABLE_5POP (r2=0.82)",
+      "lead_modulator": "Frexalimab / Iscalimab (Fc-silent)",
+      "primary_safety_gate": "Zero thromboembolism (Fc-silenced)",
+      "min_n_per_arm": 50
+    },
+    {
+      "target": "OAS1",
+      "tier": "Tier-1",
+      "required_assay": "Exon-6/Splice ISOFORM sQTL (rs10774671)",
+      "compartment": "Blood (7.93x Periph)",
+      "ancestry_gate": "AFR_RESCUED_1_SNP (-99.2%)",
+      "lead_modulator": "p46-isoform stratified antiviral",
+      "primary_safety_gate": "Monitor RTCB/RNASEL balance",
+      "min_n_per_arm": 40
+    },
+    {
+      "target": "SRL",
+      "tier": "Tier-1",
+      "required_assay": "Cardiac/Muscle cis-sQTL (rs6500589)",
+      "compartment": "Heart/CNS Blood-Blind (0.14x)",
+      "ancestry_gate": "AFR_RESCUED_1_SNP (-92.9%)",
+      "lead_modulator": "ATP2A2/SERCA2a dyad stabilizer",
+      "primary_safety_gate": "Cardiac arrhythmia / QRS monitoring",
+      "min_n_per_arm": 55
+    },
+    {
+      "target": "IL7R",
+      "tier": "Tier-1",
+      "required_assay": "Exon-6 cis-sQTL (rs6897932) + PBMC",
+      "compartment": "Blood (148.5x Periph)",
+      "ancestry_gate": "sQTL_DOMINANT (eQTL bot_MISS)",
+      "lead_modulator": "Lusvertikimab (anti-IL7R)",
+      "primary_safety_gate": "Premarket bot_MISS; lymphopenia",
+      "min_n_per_arm": 50
+    },
+    {
+      "target": "SIRT5",
+      "tier": "Tier-1",
+      "required_assay": "CSF/Cortex Proteostasis (CCT/TRiC)",
+      "compartment": "Balanced (0.34x)",
+      "ancestry_gate": "PORTABLE_5POP (r2=0.62)",
+      "lead_modulator": "NAD+ / SIRT5 desuccinylase",
+      "primary_safety_gate": "Spare neuronal OXPHOS",
+      "min_n_per_arm": 65
+    },
+    {
+      "target": "FOXRED2",
+      "tier": "Tier-2",
+      "required_assay": "CSF/CNS ERAD + Kynurenine LC-MS",
+      "compartment": "CNS Blood-Blind (0.024x)",
+      "ancestry_gate": "AFR_LD_RESCUE_REQ (r2=0.08)",
+      "lead_modulator": "TUDCA / 4-PBA / KMOi",
+      "primary_safety_gate": "Adaptive ERAD vs DDIT3 apoptosis",
+      "min_n_per_arm": 70
+    },
+    {
+      "target": "TXNDC16",
+      "tier": "Tier-2",
+      "required_assay": "CSF/CNS ERAD Proteomics",
+      "compartment": "CNS Blood-Blind (0.20x)",
+      "ancestry_gate": "PORTABLE_5POP (r2=0.83)",
+      "lead_modulator": "ER Chemical Chaperones",
+      "primary_safety_gate": "Monitor UPR stress markers",
+      "min_n_per_arm": 70
+    },
+    {
+      "target": "C4A",
+      "tier": "Tier-2",
+      "required_assay": "CSF Complement C4A + Copy Number",
+      "compartment": "CNS Blood-Blind (0.14x)",
+      "ancestry_gate": "PORTABLE_5POP (r2=0.84)",
+      "lead_modulator": "Astrogliosis-stratified C4i",
+      "primary_safety_gate": "Encapsulated bacterial infection",
+      "min_n_per_arm": 80
+    },
+    {
+      "target": "APOBEC3G",
+      "tier": "Tier-2",
+      "required_assay": "Purified CD4+ T-cell RNA-seq",
+      "compartment": "Blood (22.1x Periph)",
+      "ancestry_gate": "AFR_LD_RESCUE_REQ (r2=0.37)",
+      "lead_modulator": "Lenacapavir / Maraviroc",
+      "primary_safety_gate": "Maraviroc 2.89% hepato; Lenacapavir 0%",
+      "min_n_per_arm": 45
+    },
+    {
+      "target": "SAMHD1",
+      "tier": "Tier-2",
+      "required_assay": "CD4+ / Tumor Purity-Adj RNA-seq",
+      "compartment": "Balanced (3.78x)",
+      "ancestry_gate": "PORTABLE_5POP (r2=0.81)",
+      "lead_modulator": "HIV/Oncology Checkpoint Combo",
+      "primary_safety_gate": "Pembrolizumab 8.09% irAE (1 HIV trial)",
+      "min_n_per_arm": 50
+    },
+    {
+      "target": "SARM1",
+      "tier": "Tier-2",
+      "required_assay": "CSF NfL + NMNAT2/SARM1 Ratio",
+      "compartment": "CNS Blood-Blind (0.18x)",
+      "ancestry_gate": "Constitutive Axonal Enzyme",
+      "lead_modulator": "DSRM-3716 (Preclinical)",
+      "primary_safety_gate": "Preclinical bot_MISS; axon protection",
+      "min_n_per_arm": 60
+    },
+    {
+      "target": "C9orf72",
+      "tier": "Tier-2",
+      "required_assay": "Sorted Nuclei + Poly-GP CSF",
+      "compartment": "Balanced (2.20x)",
+      "ancestry_gate": "Repeat-Expansion Genotyping",
+      "lead_modulator": "Allele-specific ASO",
+      "primary_safety_gate": "Glial/myeloid C9orf72 floor",
+      "min_n_per_arm": 50
+    },
+    {
+      "target": "ABAT",
+      "tier": "Tier-2",
+      "required_assay": "MRS GABA + CSF Metabolomics",
+      "compartment": "CNS Blood-Blind (0.040x)",
+      "ancestry_gate": "GABA/OXPHOS Neuronal Core",
+      "lead_modulator": "Vigabatrin (Reference)",
+      "primary_safety_gate": "2.53% visual-field/retinal toxicity",
+      "min_n_per_arm": 60
+    },
+    {
+      "target": "HDAC1",
+      "tier": "Tier-3",
+      "required_assay": "Astroglial GFAP-Adj Epigenetics",
+      "compartment": "Balanced (3.01x)",
+      "ancestry_gate": "40uM Valproate Boundary",
+      "lead_modulator": "Vorinostat (68 nM)",
+      "primary_safety_gate": "16.67% thrombocytopenia/myelo",
+      "min_n_per_arm": 55
+    }
+  ],
+  "verdict": "VERIFIED_CLINICAL_TRIAL_BLUEPRINT"
+}

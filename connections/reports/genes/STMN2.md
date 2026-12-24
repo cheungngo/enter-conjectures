@@ -1,7 +1,7 @@
 # GENE Dossier: STMN2
 
 - **Canonical ID:** `GENE:STMN2`
-- **Studies:** 5 | **Suites:** 5
+- **Studies:** 7 | **Suites:** 7
 
 ## Linked Atomic Claims
 - `CLM-110DvC-000` (`110DvC` / `110D`): REPORTS_PRIMARY_FINDING `{'summary': 'A- (Rigor=A, bot_MISS=2)', 'title': 'Multi-Region STMN2, TDP-43, Mitochondrial and Proteostasis Vulnerability Atlas'}`
@@ -12,5 +12,9 @@
 - `CLM-110FvJ-001` (`110FvJ` / `110F`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110FvJ', 'summary': 'PASS (110F-R1, ENTER-SIS 4.4, Rigor=A+, Finding=A, status=COMPLETED)'}`
 - `CLM-110HvK-000` (`110HvK` / `110H`): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (110H-R1, ENTER-SIS 4.4, AxisA=91, E3/MISSING_PUBLIC_DATA)', 'title': 'STMN2-UNC13A Shared and Independent Pathology Dimensions'}`
 - `CLM-110HvK-001` (`110HvK` / `110H`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110HvK', 'summary': 'PASS (110H-R1, ENTER-SIS 4.4, AxisA=91, E3/MISSING_PUBLIC_DATA)'}`
+- `CLM-CONN04BvA-000` (`CONN04BvA` / `CONN04B`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN04B (CONN04BvA, Splicing, Ferroptosis & CGR01 NMDA/AMPA Integration): SUPPORTED (bot_MISS=0)', 'title': 'Overcoming the Bulk Power Wall: STMN2 & UNC13A TDP-43 Depletion Effect Sizes & Power Curves (GSE126542, GSE122069)'}`
+- `CLM-CONN04BvA-001` (`CONN04BvA` / `CONN04B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN04BvA', 'summary': 'Suite CONN04B (CONN04BvA, Splicing, Ferroptosis & CGR01 NMDA/AMPA Integration): SUPPORTED (bot_MISS=0)'}`
 - `CLM-CONN04vB-000` (`CONN04vB` / `CONN04`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN04 (CONN04vB, ALS-PD Bioenergetic Adjudication): REFUTED (bot_MISS=0)', 'title': 'Cross-Disease ALS (GSE124439) vs PD (GSE68719, GSE20168) Cortical Convergence & STMN2/UNC13A Power Audit'}`
 - `CLM-CONN04vB-001` (`CONN04vB` / `CONN04`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN04vB', 'summary': 'Suite CONN04 (CONN04vB, ALS-PD Bioenergetic Adjudication): REFUTED (bot_MISS=0)'}`
+- `CLM-REV002CvW-000` (`REV002CvW` / `REV002C`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite REV002C (REV002CvW): SUPPORTED (bot_MISS=0)', 'title': 'NAD+ Salvage (NAMPT/NMNAT1-3) and SARM1/STMN2/SIRT3-5 Axonal Maintenance Beyond Generic OXPHOS'}`
+- `CLM-REV002CvW-001` (`REV002CvW` / `REV002C`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'REV002CvW', 'summary': 'Suite REV002C (REV002CvW): SUPPORTED (bot_MISS=0)'}`

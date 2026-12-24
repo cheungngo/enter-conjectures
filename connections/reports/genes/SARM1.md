@@ -1,7 +1,7 @@
 # GENE Dossier: SARM1
 
 - **Canonical ID:** `GENE:SARM1`
-- **Studies:** 8 | **Suites:** 7
+- **Studies:** 11 | **Suites:** 9
 
 ## Linked Atomic Claims
 - `CLM-110AvJ-000` (`110AvJ` / `110A`): REPORTS_PRIMARY_FINDING `{'summary': 'Indirect transcriptional support; shared cohorts with 110AvI; no NAD+/Ca2+ flux', 'title': 'Orai Ca2+ Entry & NAD+-Cleaving TIR/SARM1 Transcriptional Axis in Microglia & Nerve'}`
@@ -20,3 +20,7 @@
 - `CLM-CONN04vA-001` (`CONN04vA` / `CONN04`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN04vA', 'summary': 'Suite CONN04 (CONN04vA, ALS-PD Bioenergetic Adjudication): REFUTED (bot_MISS=0)'}`
 - `CLM-CONN04vF-000` (`CONN04vF` / `CONN04`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN04 (CONN04vF, ALS-PD Bioenergetic Adjudication): SUPPORTED (bot_MISS=0)', 'title': 'Noncoding RNA (miRNA GSE72962 & lncRNA GSE124439) Regulation of the NMNAT2-SARM1-SIRT5 Axis'}`
 - `CLM-CONN04vF-001` (`CONN04vF` / `CONN04`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN04vF', 'summary': 'Suite CONN04 (CONN04vF, ALS-PD Bioenergetic Adjudication): SUPPORTED (bot_MISS=0)'}`
+- `CLM-CONN05CvC-000` (`CONN05CvC` / `CONN05C`): REPORTS_PRIMARY_FINDING `{'summary': 'Formal ENTER-KIS 2.0 closure of HYP-EC-0038 (SARM1: constitutive neuronal PD delta=-0.155 p=0.124 vs NMNAT2 -0.921 p=0.0013) & HYP-EC-0027 (C9orf72: glial GFAP rho=-0.556 p=3.35e-7, RBFOX3 +0.001, TDP-43 nuclei FC=-0.048)', 'title': 'ENTER-KIS 2.0 Closure of HYP-EC-0038 (SARM1) & HYP-EC-0027 (C9orf72) in Sorted TDP-43 Nuclei & Cortex'}`
+- `CLM-CONN05CvC-001` (`CONN05CvC` / `CONN05C`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN05CvC', 'summary': 'Formal ENTER-KIS 2.0 closure of HYP-EC-0038 (SARM1: constitutive neuronal PD delta=-0.155 p=0.124 vs NMNAT2 -0.921 p=0.0013) & HYP-EC-0027 (C9orf72: glial GFAP rho=-0.556 p=3.35e-7, RBFOX3 +0.001, TDP-43 nuclei FC=-0.048'}`
+- `CLM-CONN05CvG-000` (`CONN05CvG` / `CONN05C`): REPORTS_PRIMARY_FINDING `{'summary': 'ChEMBL v34 + CT.gov v2 + OpenFDA FAERS True-PS (N=48,123): Valproate 9.23% enceph / 3.83% hepato, Vigabatrin 2.53% retinal, Vorinostat 16.67% thrombo; preclinical SARM1 inhibitor DSRM-3716 preserved as explicit bot_MISS', 'title': 'Translational Pharmacology & True-PS Safety Audit: Valproic Acid, Vigabatrin (ABAT), Vorinostat (HDAC1) & DSRM-3716 (SARM1)'}`
+- `CLM-CONN05CvG-001` (`CONN05CvG` / `CONN05C`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN05CvG', 'summary': 'ChEMBL v34 + CT.gov v2 + OpenFDA FAERS True-PS (N=48,123): Valproate 9.23% enceph / 3.83% hepato, Vigabatrin 2.53% retinal, Vorinostat 16.67% thrombo; preclinical SARM1 inhibitor DSRM-3716 preserved as explicit bot_MISS'}`

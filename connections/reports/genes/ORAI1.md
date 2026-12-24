@@ -1,7 +1,7 @@
 # GENE Dossier: ORAI1
 
 - **Canonical ID:** `GENE:ORAI1`
-- **Studies:** 11 | **Suites:** 3
+- **Studies:** 24 | **Suites:** 7
 
 ## Linked Atomic Claims
 - `CLM-CONN01Bv0-000` (`CONN01Bv0` / `CONN01B`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN01B (CONN01Bv0, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=0)', 'title': 'Frozen Tri-Axis Registry (CONN01B-TRI30) & MitoCarta 3.0 Sub-Complex Lock'}`
@@ -22,5 +22,5 @@
 - `CLM-CONN01BvG-001` (`CONN01BvG` / `CONN01B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01BvG', 'summary': 'Suite CONN01B (CONN01BvG, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=2)'}`
 - `CLM-CONN01BvH-000` (`CONN01BvH` / `CONN01B`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN01B (CONN01BvH, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=0)', 'title': 'Integrated Tri-Axis Synthesis Ledger, Knowledge Graph, Figures & Cryptographic Manifest'}`
 - `CLM-CONN01BvH-001` (`CONN01BvH` / `CONN01B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01BvH', 'summary': 'Suite CONN01B (CONN01BvH, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=0)'}`
-- `CLM-CONN01vA-000` (`CONN01vA` / `CONN01`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN01 (CONN01vA, LINK-19): SUPPORTED (bot_MISS=9)', 'title': 'Codon-Stalling & Translation-Efficiency (dTE) Audit of ORAI1/STIM1 & NUP93 Under EIF5A/DOHH KO'}`
-- `CLM-CONN01vA-001` (`CONN01vA` / `CONN01`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01vA', 'summary': 'Suite CONN01 (CONN01vA, LINK-19): SUPPORTED (bot_MISS=9)'}`
+- `CLM-CONN01BvH_R2-000` (`CONN01BvH_R2` / `CONN01B`): REPORTS_PRIMARY_FINDING `{'summary': 'CONN01B-R2 v2.0.0 12-study Tri-Axis Polyamine-OXPHOS-ORAI1 synthesis ledger, 22-node/13-edge GraphML KG, 6 ENTER-KIS 1.1 claims & 74-file dual-schema SHA-256 manifest', 'title': 'Upgraded 12-Study Tri-Axis Polyamine-OXPHOS-ORAI1 Synthesis Ledger (CONN01B-R2)'}`
+- `CLM-CONN01BvH_R2-001` (`CONN01BvH_R2` / `CONN01B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01BvH_R2', 'summary': 'CONN01B-R2 v2.0.0 12-study Tri-Axis Polyamine-OXPHOS-ORAI1 synthesis ledger, 22-node/13-edge GraphML KG, 6 ENTER-KIS 1.1 claims & 74-file dual-schema SHA-256 manifest'}`

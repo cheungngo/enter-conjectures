@@ -50,10 +50,10 @@ def test_conn01b_r2_repo_versions_and_registry() -> None:
     import enter_conjectures
     from enter_conjectures_grader import __version__ as grader_version
 
-    _check(enter_conjectures.__version__ == "105.0.0", f"Expected repo v100.0.0, got {enter_conjectures.__version__}")
-    _check(grader_version == "2.89.0", f"Expected grader v2.84.0, got {grader_version}")
+    _check(enter_conjectures.__version__ == "106.0.0", f"Expected repo v100.0.0, got {enter_conjectures.__version__}")
+    _check(grader_version == "2.90.0", f"Expected grader v2.84.0, got {grader_version}")
     _check("CONN01B" in enter_conjectures.__suites__, "CONN01B missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 95, f"Expected 90 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 96, f"Expected 90 suites, got {len(enter_conjectures.__suites__)}")
 
 
 def test_conn01b_r2_all_13_study_jsons_strict_rfc8259() -> None:
@@ -142,23 +142,23 @@ def test_conn01b_r2_tables_figures_claims_and_docs() -> None:
 
 
 def test_conn01b_r2_grader_v284_drift94_and_connections() -> None:
-    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_1951.csv")
-    _check(len(df_s) == 1951, f"Expected 1906 studies, got {len(df_s)}")
+    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_1960.csv")
+    _check(len(df_s) == 1960, f"Expected 1906 studies, got {len(df_s)}")
     c1b = df_s[df_s["suite"] == "CONN01B"]
     _check(len(c1b) == 13, f"Expected 13 CONN01B graded studies (9 R1 + 4 R2), got {len(c1b)}")
     _check((c1b["rigor_tier"] == "S1_GOLD").all(), "All 13 CONN01B studies must be S1_GOLD")
 
     drift = _load_strict_json(REPO_ROOT / "results" / "grader" / "legacy_drift_audit.json")
     items = drift.get("issues", [])
-    _check(len(items) == 99, f"Expected 94 drift records, got {len(items)}")
+    _check(len(items) == 100, f"Expected 94 drift records, got {len(items)}")
     d94 = [x for x in items if x.get("issue_id") == "DRIFT-94"]
     _check(len(d94) == 1 and d94[0].get("severity") == "RESOLVED", "DRIFT-94 missing or not RESOLVED")
 
     rm = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
-    _check("version: 105.0.0" in rm, "README.md YAML version != 100.0.0")
-    _check("total_studies: 1951" in rm, "README.md YAML total_studies != 1906")
-    _check("total_suites: 95" in rm, "README.md YAML total_suites != 90")
+    _check("version: 106.0.0" in rm, "README.md YAML version != 100.0.0")
+    _check("total_studies: 1960" in rm, "README.md YAML total_studies != 1906")
+    _check("total_suites: 96" in rm, "README.md YAML total_suites != 90")
     _check("## Suite `CONN01B`" in rm, "README.md missing Suite CONN01B section")
 
     prov = _load_strict_json(REPO_ROOT / "connections" / "knowledge" / "provenance.json")
-    _check(prov["counts"]["studies"] == 1951 and prov["counts"]["suites"] == 95, "Connections snapshot counts mismatch")
+    _check(prov["counts"]["studies"] == 1960 and prov["counts"]["suites"] == 96, "Connections snapshot counts mismatch")

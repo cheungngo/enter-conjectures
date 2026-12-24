@@ -1,25 +1,25 @@
-# BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene ORAI1 converges across 4 suites (12 studies)
+# BRIDGE-014: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: IL7R <-> PDCD1 (Adamic-Adar=4.66)
 
-- **Source Connection:** `CONN-00027` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.8` | **Priority Score:** `75.25`
-- **Flags:** `NONE`
+- **Source Connection:** `CONN-00358` (`LINK-19`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.35` | **Priority Score:** `82.3`
+- **Flags:** `HYPOTHESIS_ONLY_LINK_PREDICTION`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ORAI1 across 4 suites.
+Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:IL7R, GENE:PDCD1 across 8 suites.
 
 ## Supporting Studies
+- `108IvN` (108I)
+- `108JvS` (108J)
 - `ATLAS_V9` (UNKNOWN)
-- `CONN01Bv0` (CONN01B)
-- `CONN01BvA` (CONN01B)
-- `CONN01BvB` (CONN01B)
-- `CONN01BvC` (CONN01B)
-- `CONN01BvD` (CONN01B)
-- `CONN01BvE` (CONN01B)
-- `CONN01BvF` (CONN01B)
-- `CONN01BvG` (CONN01B)
-- `CONN01BvH` (CONN01B)
-- `CONN01vA` (CONN01)
-- `CONN02vD` (CONN02)
+- `CONN02CvA` (CONN02C)
+- `CONN02CvB` (CONN02C)
+- `CONN02CvD` (CONN02C)
+- `CONN02CvF` (CONN02C)
+- `CONN02CvG` (CONN02C)
+- `CONN02vE` (CONN02)
+- `CONN04CvD` (CONN04C)
+- `CONN04CvG` (CONN04C)
+- `CONN05CvB` (CONN05C)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

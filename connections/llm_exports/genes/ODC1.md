@@ -1,5 +1,5 @@
 # Gene Context Pack: ODC1 (`GENE:ODC1`)
-- Studies: 4 | Suites: 3
+- Studies: 5 | Suites: 4
 
 ## Claims
 - `CLM-108HvY-000` (108HvY/108Hv): REPORTS_PRIMARY_FINDING `{'summary': 'Live Open Targets v4 GraphQL query across 36 targets: A16 OXPHOS has 9/10 SM-tractable targets (7 clinical candidates), A28 Polyamine has 8/8 SM-tractable (2 clinical candidates, e.g. eflornithine/ODC1), A08 Lamina has 4/10 SM-tractable (0 candidates), vs CCT Grade D neg ctrl (0 clinical candidates)', 'title': 'Suite 108Hv Study (108HvY)'}` [dir=DIRECTION_UNSPECIFIED, grade=C, ceiling=Observational public-cohort inference]
@@ -10,3 +10,5 @@
 - `CLM-CONN01BvF-001` (CONN01BvF/CONN01B): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01BvF', 'summary': 'Suite CONN01B (CONN01BvF, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=1)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
 - `CLM-CONN05vE-000` (CONN05vE/CONN05): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN05 (CONN05vE, 7q22.3 Vascular Effector): SUPPORTED (bot_MISS=0)', 'title': 'Testing LINK-19 ODC1 <-> CCDC71L (AA=2.56): Polyamine Stiffening & GLP1R Remodeling (TOST)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
 - `CLM-CONN05vE-001` (CONN05vE/CONN05): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN05vE', 'summary': 'Suite CONN05 (CONN05vE, 7q22.3 Vascular Effector): SUPPORTED (bot_MISS=0)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-REV002CvY-000` (REV002CvY/REV002C): REPORTS_PRIMARY_FINDING `{'summary': 'Suite REV002C (REV002CvY): PARTIAL (bot_MISS=0)', 'title': 'Polyamine Metabolism (ODC1/AMD1/SRM/SMS) x Hypusine-Translation (EIF5A/DHPS/DOHH) Axis'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-REV002CvY-001` (REV002CvY/REV002C): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'REV002CvY', 'summary': 'Suite REV002C (REV002CvY): PARTIAL (bot_MISS=0)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

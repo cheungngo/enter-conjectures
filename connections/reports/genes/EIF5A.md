@@ -1,7 +1,7 @@
 # GENE Dossier: EIF5A
 
 - **Canonical ID:** `GENE:EIF5A`
-- **Studies:** 6 | **Suites:** 6
+- **Studies:** 8 | **Suites:** 7
 
 ## Linked Atomic Claims
 - `CLM-083FvD-000` (`083FvD` / `083F`): REPORTS_PRIMARY_FINDING `{'summary': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq) — Live 083F v2.0 empirical execution (4 datasets, 1 bot_MISS witnesses)', 'title': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq)'}`
@@ -12,7 +12,11 @@
 - `CLM-111CvG-001` (`111CvG` / `111C`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '111CvG', 'summary': 'Suite 111C-R2 (111CvG, 11/11 enter-genomics): SUPPORTED_REPLICATED [upgrades=0]'}`
 - `CLM-CONN01BvC-000` (`CONN01BvC` / `CONN01B`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN01B (CONN01BvC, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=0)', 'title': 'Dissecting the MITOCARTA_OXPHOS Translational Backfire Threshold (EIF5A vs DOHH KO Sub-Complexes)'}`
 - `CLM-CONN01BvC-001` (`CONN01BvC` / `CONN01B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01BvC', 'summary': 'Suite CONN01B (CONN01BvC, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=0)'}`
+- `CLM-CONN01BvJ-000` (`CONN01BvJ` / `CONN01B`): REPORTS_PRIMARY_FINDING `{'summary': 'Live GSE155468 human aorta scRNA-seq (48,128 QC cells, 11 donors) closes bot_MISS[ORAI1_NOT_IN_AORTA_CACHE] (CCDC71L-ORAI1 cell-type-adj rho=+0.329, macrophage rho=+0.682) + 10,000-perm GSE132007/GSE132008 OXPHOS collapse (p=2.14e-19, DOHH>EIF5A, TCA_Cycle up)', 'title': 'Live Human Aorta scRNA-seq Closure (GSE155468, 11 Donors) of bot_MISS[ORAI1_NOT_IN_AORTA_CACHE] & 10,000-Permutation OXPHOS Robustness Upgra'}`
+- `CLM-CONN01BvJ-001` (`CONN01BvJ` / `CONN01B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01BvJ', 'summary': 'Live GSE155468 human aorta scRNA-seq (48,128 QC cells, 11 donors) closes bot_MISS[ORAI1_NOT_IN_AORTA_CACHE] (CCDC71L-ORAI1 cell-type-adj rho=+0.329, macrophage rho=+0.682) + 10,000-perm GSE132007/GSE132008 OXPHOS collaps'}`
 - `CLM-CONN01vA-000` (`CONN01vA` / `CONN01`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN01 (CONN01vA, LINK-19): SUPPORTED (bot_MISS=9)', 'title': 'Codon-Stalling & Translation-Efficiency (dTE) Audit of ORAI1/STIM1 & NUP93 Under EIF5A/DOHH KO'}`
 - `CLM-CONN01vA-001` (`CONN01vA` / `CONN01`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01vA', 'summary': 'Suite CONN01 (CONN01vA, LINK-19): SUPPORTED (bot_MISS=9)'}`
 - `CLM-CONN02vF-000` (`CONN02vF` / `CONN02`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN02 (CONN02vF, SRL/ATP2A2 Dyad): REFUTED (bot_MISS=8)', 'title': 'SRL <-> EIF5A Translational Efficiency Coupling Audit (GSE132007/GSE132008 x GSE116250 HF)'}`
 - `CLM-CONN02vF-001` (`CONN02vF` / `CONN02`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN02vF', 'summary': 'Suite CONN02 (CONN02vF, SRL/ATP2A2 Dyad): REFUTED (bot_MISS=8)'}`
+- `CLM-REV002CvY-000` (`REV002CvY` / `REV002C`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite REV002C (REV002CvY): PARTIAL (bot_MISS=0)', 'title': 'Polyamine Metabolism (ODC1/AMD1/SRM/SMS) x Hypusine-Translation (EIF5A/DHPS/DOHH) Axis'}`
+- `CLM-REV002CvY-001` (`REV002CvY` / `REV002C`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'REV002CvY', 'summary': 'Suite REV002C (REV002CvY): PARTIAL (bot_MISS=0)'}`

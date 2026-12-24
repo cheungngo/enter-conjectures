@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L2_OBSERVATIONAL_ASSOCIATION`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 57 across 18 suites (083H, 084C, 084D, 084E, 104D, 108Ev, 109A, 109B, 109C, 109D, 109E, 110C)
+- **Matched Live Studies:** 71 across 23 suites (083H, 084C, 084D, 084E, 104D, 108Ev, 109A, 109B, 109C, 109D, 109E, 110C)
 
 ## Summary
 Links somatic cancer dependency and immune-evasion signatures with HIV host restriction and compensatory transcriptional resilience.
@@ -24,12 +24,12 @@ Links somatic cancer dependency and immune-evasion signatures with HIV host rest
 - `109AvX` (109A, rigor=S1_GOLD/100.0, finding=A+): Integrated Cancer and Immune Resilience Atlas
 
 ## Contradictory / Opposing Evidence
-- `TENS-0050`
-- `TENS-0068`
-- `TENS-0095`
+- `TENS-0051`
+- `TENS-0069`
+- `TENS-0096`
 
 ## Missing Evidence & Bottlenecks
-- 1 matched studies carry bot_MISS tokens requiring primary artifact resolution
+- Independent multi-ancestry replication cohort not yet verified across all matched suites
 
 ## Alternative Explanations
 - Tumor purity and immune-infiltrate fraction confounding TCGA bulk profiles

@@ -1,5 +1,5 @@
 # Pathway Context Pack: PROTEOSTASIS (`PATHWAY:PROTEOSTASIS`)
-- Studies: 13 | Suites: 12
+- Studies: 16 | Suites: 14
 
 ## Claims
 - `CLM-084CvO-000` (084CvO/084C): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)', 'title': 'Chaperonin CCT/TRiC Coordination & Proteostasis (M20)'}`

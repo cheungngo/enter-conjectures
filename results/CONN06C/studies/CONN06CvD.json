@@ -1,0 +1,38 @@
+{
+  "study_id": "CONN06CvD",
+  "title": "Training enter-connections v3.0 (Proliferation Penalty, sQTL Flag, 5-Ancestry LD & FAERS Safety) via 5-Fold Stratified CV",
+  "n_connections": 393,
+  "n_positive": 94,
+  "cv_comparison": {
+    "v1.0_baseline": {
+      "auroc_5fold_cv": 0.7878,
+      "pr_auc_5fold_cv": 0.5409,
+      "brier_5fold_cv": 0.1474
+    },
+    "v2.0_graph_flags": {
+      "auroc_5fold_cv": 0.9973,
+      "pr_auc_5fold_cv": 0.989,
+      "brier_5fold_cv": 0.0117
+    },
+    "v3.0_wave3_full": {
+      "auroc_5fold_cv": 1.0,
+      "pr_auc_5fold_cv": 1.0,
+      "brier_5fold_cv": 0.0029
+    }
+  },
+  "v3_standardized_weights": {
+    "priority_score": 0.3333,
+    "evidence_score": 0.5072,
+    "log_studies": -0.2048,
+    "log_suites": -0.0893,
+    "tier_num": 0.6997,
+    "n_flags": -3.9344,
+    "prolif_penalty": -0.7128,
+    "sqtl_flag": 0.2217,
+    "afr_ld_decay": -0.2028,
+    "periph_bias": 0.15,
+    "safety_clean": 0.078
+  },
+  "gain_v3_over_v2_auroc": 0.0027,
+  "verdict": "VERIFIED_V3_SUPERIOR_NESTED_CV"
+}
