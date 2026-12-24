@@ -1,0 +1,285 @@
+{
+  "study_id": "CONN05CvC",
+  "title": "ENTER-KIS 2.0 Closure of HYP-EC-0038 (SARM1) & HYP-EC-0027 (C9orf72) in Sorted TDP-43 Nuclei & Cortex",
+  "gse126542_sorted_tdp43_nuclei": {
+    "status": "OK",
+    "file": "GSE126542_NeuronalNuclei_RNAseq_counts.txt.gz",
+    "n_tdp_neg": 7,
+    "n_tdp_pos": 7,
+    "de_tdp43_neg_vs_pos": {
+      "ABAT": {
+        "mean_tdp_neg": 11.1183,
+        "mean_tdp_pos": 11.66,
+        "log2fc_neg_minus_pos": -0.5417,
+        "welch_p": 0.013119336491969854
+      },
+      "AQP4": {
+        "mean_tdp_neg": 0.0,
+        "mean_tdp_pos": 0.0,
+        "log2fc_neg_minus_pos": 0.0,
+        "welch_p": "bot_MISS[non_finite]"
+      },
+      "C9orf72": {
+        "mean_tdp_neg": 10.6624,
+        "mean_tdp_pos": 10.7105,
+        "log2fc_neg_minus_pos": -0.0481,
+        "welch_p": 0.8696183344669901
+      },
+      "GAD1": {
+        "mean_tdp_neg": 10.0039,
+        "mean_tdp_pos": 12.2982,
+        "log2fc_neg_minus_pos": -2.2942,
+        "welch_p": 0.0015111015098387955
+      },
+      "GAD2": {
+        "mean_tdp_neg": 8.9376,
+        "mean_tdp_pos": 12.6346,
+        "log2fc_neg_minus_pos": -3.697,
+        "welch_p": 0.0020261589977559956
+      },
+      "GFAP": {
+        "mean_tdp_neg": 7.4805,
+        "mean_tdp_pos": 7.9476,
+        "log2fc_neg_minus_pos": -0.4671,
+        "welch_p": 0.5783721801926729
+      },
+      "HDAC1": {
+        "mean_tdp_neg": 7.198,
+        "mean_tdp_pos": 8.2076,
+        "log2fc_neg_minus_pos": -1.0096,
+        "welch_p": 0.07947195434204542
+      },
+      "MKI67": {
+        "mean_tdp_neg": 2.8591,
+        "mean_tdp_pos": 2.7385,
+        "log2fc_neg_minus_pos": 0.1206,
+        "welch_p": 0.874686177146289
+      },
+      "NDUFS1": {
+        "mean_tdp_neg": 11.3834,
+        "mean_tdp_pos": 11.4251,
+        "log2fc_neg_minus_pos": -0.0418,
+        "welch_p": 0.8127665621697275
+      },
+      "NMNAT2": {
+        "mean_tdp_neg": 15.0427,
+        "mean_tdp_pos": 15.0981,
+        "log2fc_neg_minus_pos": -0.0554,
+        "welch_p": 0.6397932397068058
+      },
+      "RBFOX3": {
+        "mean_tdp_neg": 15.4043,
+        "mean_tdp_pos": 15.0863,
+        "log2fc_neg_minus_pos": 0.318,
+        "welch_p": 0.11539416498265903
+      },
+      "SARM1": {
+        "mean_tdp_neg": 9.1575,
+        "mean_tdp_pos": 9.3148,
+        "log2fc_neg_minus_pos": -0.1573,
+        "welch_p": 0.572510753460344
+      },
+      "SDHA": {
+        "mean_tdp_neg": 11.0391,
+        "mean_tdp_pos": 11.1152,
+        "log2fc_neg_minus_pos": -0.0762,
+        "welch_p": 0.5493179514486813
+      },
+      "STMN2": {
+        "mean_tdp_neg": 12.0497,
+        "mean_tdp_pos": 13.2033,
+        "log2fc_neg_minus_pos": -1.1535,
+        "welch_p": 0.0011355368233686384
+      },
+      "TARDBP": {
+        "mean_tdp_neg": 10.1175,
+        "mean_tdp_pos": 10.1178,
+        "log2fc_neg_minus_pos": -0.0003,
+        "welch_p": 0.9990230746775183
+      },
+      "UNC13A": {
+        "mean_tdp_neg": 13.402,
+        "mean_tdp_pos": 13.009,
+        "log2fc_neg_minus_pos": 0.393,
+        "welch_p": 0.033646021212376476
+      },
+      "NMNAT2_minus_SARM1_ratio": {
+        "delta_neg_minus_pos": 0.102,
+        "welch_p": 0.586728189307904
+      }
+    }
+  },
+  "gse68719_pd_vs_ctl_de": {
+    "SARM1": {
+      "delta_pd_minus_ctl": -0.1547,
+      "welch_p": 0.12389459793266648
+    },
+    "NMNAT2": {
+      "delta_pd_minus_ctl": -0.9211,
+      "welch_p": 0.0012556338988397428
+    },
+    "C9orf72": {
+      "delta_pd_minus_ctl": -0.5187,
+      "welch_p": 6.319965060318461e-05
+    },
+    "STMN2": {
+      "delta_pd_minus_ctl": -0.6722,
+      "welch_p": 0.01226865144068095
+    },
+    "RBFOX3": {
+      "delta_pd_minus_ctl": -0.1675,
+      "welch_p": 0.4844060896607645
+    },
+    "GFAP": {
+      "delta_pd_minus_ctl": 0.9405,
+      "welch_p": 0.0009950293134396526
+    }
+  },
+  "cortex_coexpression_matrix": [
+    {
+      "cohort": "GSE68719_PD_BA9",
+      "n": 73,
+      "gene1": "SARM1",
+      "gene2": "NMNAT2",
+      "rho_raw": 0.484,
+      "p_raw": 1.4329270882136852e-05,
+      "rho_neuronal_glial_adj": 0.2204,
+      "p_adj": 0.06091886805386215
+    },
+    {
+      "cohort": "GSE68719_PD_BA9",
+      "n": 73,
+      "gene1": "SARM1",
+      "gene2": "RBFOX3",
+      "rho_raw": 0.4529,
+      "p_raw": 5.734930521180724e-05,
+      "rho_neuronal_glial_adj": 0.4529,
+      "p_adj": 5.734930521180724e-05
+    },
+    {
+      "cohort": "GSE68719_PD_BA9",
+      "n": 73,
+      "gene1": "SARM1",
+      "gene2": "STMN2",
+      "rho_raw": 0.2589,
+      "p_raw": 0.026975865196569353,
+      "rho_neuronal_glial_adj": -0.2052,
+      "p_adj": 0.08158384502478896
+    },
+    {
+      "cohort": "GSE68719_PD_BA9",
+      "n": 73,
+      "gene1": "C9orf72",
+      "gene2": "TARDBP",
+      "rho_raw": 0.2598,
+      "p_raw": 0.026433460955779416,
+      "rho_neuronal_glial_adj": 0.2439,
+      "p_adj": 0.03758491368199019
+    },
+    {
+      "cohort": "GSE68719_PD_BA9",
+      "n": 73,
+      "gene1": "C9orf72",
+      "gene2": "RBFOX3",
+      "rho_raw": 0.0011,
+      "p_raw": 0.9925590122478632,
+      "rho_neuronal_glial_adj": 0.0011,
+      "p_adj": 0.9925590122478632
+    },
+    {
+      "cohort": "GSE68719_PD_BA9",
+      "n": 73,
+      "gene1": "C9orf72",
+      "gene2": "GFAP",
+      "rho_raw": -0.5557,
+      "p_raw": 3.345285373928917e-07,
+      "rho_neuronal_glial_adj": -0.5557,
+      "p_adj": 3.345285373928917e-07
+    },
+    {
+      "cohort": "GSE68719_PD_BA9",
+      "n": 73,
+      "gene1": "C9orf72",
+      "gene2": "SARM1",
+      "rho_raw": 0.0008,
+      "p_raw": 0.9946259168166374,
+      "rho_neuronal_glial_adj": -0.1137,
+      "p_adj": 0.3380655519101182
+    },
+    {
+      "cohort": "GSE80655_Psych_Cortex",
+      "n": 281,
+      "gene1": "SARM1",
+      "gene2": "NMNAT2",
+      "rho_raw": 0.5387,
+      "p_raw": 1.492312829532162e-22,
+      "rho_neuronal_glial_adj": 0.4121,
+      "p_adj": 6.02672283527975e-13
+    },
+    {
+      "cohort": "GSE80655_Psych_Cortex",
+      "n": 281,
+      "gene1": "SARM1",
+      "gene2": "RBFOX3",
+      "rho_raw": 0.3636,
+      "p_raw": 3.3038048798224604e-10,
+      "rho_neuronal_glial_adj": 0.3636,
+      "p_adj": 3.3038048798224604e-10
+    },
+    {
+      "cohort": "GSE80655_Psych_Cortex",
+      "n": 281,
+      "gene1": "SARM1",
+      "gene2": "STMN2",
+      "rho_raw": 0.2458,
+      "p_raw": 3.090510977094017e-05,
+      "rho_neuronal_glial_adj": 0.0069,
+      "p_adj": 0.9086257504050169
+    },
+    {
+      "cohort": "GSE80655_Psych_Cortex",
+      "n": 281,
+      "gene1": "C9orf72",
+      "gene2": "TARDBP",
+      "rho_raw": 0.7785,
+      "p_raw": 2.2135186022833878e-58,
+      "rho_neuronal_glial_adj": 0.6511,
+      "p_adj": 2.816976448369582e-35
+    },
+    {
+      "cohort": "GSE80655_Psych_Cortex",
+      "n": 281,
+      "gene1": "C9orf72",
+      "gene2": "RBFOX3",
+      "rho_raw": 0.6892,
+      "p_raw": 6.315787915173373e-41,
+      "rho_neuronal_glial_adj": 0.6892,
+      "p_adj": 6.315787915173373e-41
+    },
+    {
+      "cohort": "GSE80655_Psych_Cortex",
+      "n": 281,
+      "gene1": "C9orf72",
+      "gene2": "GFAP",
+      "rho_raw": 0.007,
+      "p_raw": 0.9076630848951779,
+      "rho_neuronal_glial_adj": 0.007,
+      "p_adj": 0.9076630848951779
+    },
+    {
+      "cohort": "GSE80655_Psych_Cortex",
+      "n": 281,
+      "gene1": "C9orf72",
+      "gene2": "SARM1",
+      "rho_raw": 0.3958,
+      "p_raw": 5.668363904873892e-12,
+      "rho_neuronal_glial_adj": 0.1998,
+      "p_adj": 0.0007550636929794533
+    }
+  ],
+  "kis20_closures": {
+    "HYP-EC-0038_SARM1": "CLOSED_COMPARTMENT_SEPARATED_NEURONAL_AXONAL_CONSTITUTIVE",
+    "HYP-EC-0027_C9orf72": "CLOSED_GLIAL_MYELOID_VS_NEURONAL_COMPARTMENT_BIFURCATION"
+  },
+  "verdict": "VERIFIED_KIS20_CLOSURE_HYP_EC_0038_AND_0027"
+}

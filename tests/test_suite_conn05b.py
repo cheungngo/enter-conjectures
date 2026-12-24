@@ -71,8 +71,8 @@ def test_conn05b_04_figures_tables_claims_kg() -> None:
 def test_conn05b_05_notebook_docs_and_grader_integration() -> None:
     import enter_conjectures as ec
     import enter_conjectures_grader as ecg
-    _check(ec.__version__ == "104.0.0", f"Expected v98.0.0, got {ec.__version__}")
-    _check(ecg.__version__ == "2.88.0", f"Expected grader v2.82.0, got {ecg.__version__}")
+    _check(ec.__version__ == "105.0.0", f"Expected v98.0.0, got {ec.__version__}")
+    _check(ecg.__version__ == "2.89.0", f"Expected grader v2.82.0, got {ecg.__version__}")
     nb_txt = (REPO / "notebooks" / "Programme_CONN05B_9Studies.ipynb").read_text(encoding="utf-8")
     _check("/tmp/conn05b" not in nb_txt, "Hardcoded /tmp/conn05b in notebook")
     _check((REPO / "docs" / "Suite_CONN05B_Master_Summary.md").is_file(), "Missing master summary doc")

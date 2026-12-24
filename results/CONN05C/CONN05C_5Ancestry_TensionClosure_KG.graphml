@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d2" for="edge" attr.name="relation" attr.type="string"/>
+<key id="d1" for="node" attr.name="description" attr.type="string"/>
+<key id="d0" for="node" attr.name="node_type" attr.type="string"/>
+<graph edgedefault="directed"><node id="OAS1_rs10774671">
+  <data key="d0">locus</data>
+  <data key="d1">EUR=131 -&gt; EUR∩AFR=1 (-99.24%)</data>
+</node>
+<node id="SRL_rs6500589">
+  <data key="d0">locus</data>
+  <data key="d1">EUR=14 -&gt; EUR∩AFR=1 (-92.86%); Fst=0.180</data>
+</node>
+<node id="AFR_LD_FIREWALL">
+  <data key="d0">governance</data>
+  <data key="d1">5/11 flagship loci AFR r2&lt;0.40</data>
+</node>
+<node id="PERIPHERAL_BIAS_FIREWALL">
+  <data key="d0">governance</data>
+  <data key="d1">4 Peripheral-Biased / 6 Balanced / 6 CNS-Blood-Blind</data>
+</node>
+<node id="LINK10_BOT_MISS">
+  <data key="d0">governance</data>
+  <data key="d1">552 records / 1036 tokens / 100% KIS-02 compliant</data>
+</node>
+<node id="HYP_EC_0038_SARM1">
+  <data key="d0">hypothesis</data>
+  <data key="d1">CLOSED_CONSTITUTIVE_NEURONAL_AXONAL</data>
+</node>
+<node id="HYP_EC_0027_C9orf72">
+  <data key="d0">hypothesis</data>
+  <data key="d1">CLOSED_GLIAL_MYELOID_VS_NEURONAL</data>
+</node>
+<node id="HYP_EC_0022_ABAT">
+  <data key="d0">hypothesis</data>
+  <data key="d1">CLOSED_GABA_OXPHOS_CNS_ENRICHED</data>
+</node>
+<node id="HYP_EC_0033_HDAC1">
+  <data key="d0">hypothesis</data>
+  <data key="d1">CLOSED_40uM_VALPROATE_ASTROGLIAL</data>
+</node>
+<node id="VALPROIC_ACID">
+  <data key="d0">drug</data>
+  <data key="d1">HDAC1 40uM; 9.23% enceph, 3.83% hepato</data>
+</node>
+<node id="VIGABATRIN">
+  <data key="d0">drug</data>
+  <data key="d1">ABAT; 2.53% visual-field/retinal</data>
+</node>
+<node id="VORINOSTAT">
+  <data key="d0">drug</data>
+  <data key="d1">HDAC1 68nM; 16.67% thrombocytopenia</data>
+</node>
+<node id="DSRM_3716">
+  <data key="d0">drug</data>
+  <data key="d1">SARM1 preclinical; bot_MISS[not_in_faers]</data>
+</node>
+<edge source="OAS1_rs10774671" target="AFR_LD_FIREWALL">
+  <data key="d2">RESCUED_99PCT_SINGLE_SNP</data>
+  <data key="d3">0.9924</data>
+</edge>
+<edge source="OAS1_rs10774671" target="PERIPHERAL_BIAS_FIREWALL">
+  <data key="d2">BLOOD_7.9X_CORTEX</data>
+  <data key="d3">7.934</data>
+</edge>
+<edge source="SRL_rs6500589" target="AFR_LD_FIREWALL">
+  <data key="d2">RESCUED_93PCT_SINGLE_SNP</data>
+  <data key="d3">0.9286</data>
+</edge>
+<edge source="SRL_rs6500589" target="PERIPHERAL_BIAS_FIREWALL">
+  <data key="d2">CNS_HEART_BLOOD_BLIND</data>
+  <data key="d3">0.137</data>
+</edge>
+<edge source="HYP_EC_0038_SARM1" target="PERIPHERAL_BIAS_FIREWALL">
+  <data key="d2">CNS_ENRICHED_0.18X</data>
+  <data key="d3">0.182</data>
+</edge>
+<edge source="HYP_EC_0022_ABAT" target="PERIPHERAL_BIAS_FIREWALL">
+  <data key="d2">CNS_ENRICHED_0.04X</data>
+  <data key="d3">0.04</data>
+</edge>
+<edge source="HYP_EC_0033_HDAC1" target="PERIPHERAL_BIAS_FIREWALL">
+  <data key="d2">BALANCED_3.0X</data>
+  <data key="d3">3.011</data>
+</edge>
+<edge source="VALPROIC_ACID" target="HYP_EC_0033_HDAC1">
+  <data key="d2">WEAK_40uM_BOUNDARY</data>
+  <data key="d3">4.4</data>
+</edge>
+<edge source="VIGABATRIN" target="HYP_EC_0022_ABAT">
+  <data key="d2">RETINAL_LIABILITY_2.5PCT</data>
+  <data key="d3">2.528</data>
+</edge>
+<edge source="VORINOSTAT" target="HYP_EC_0033_HDAC1">
+  <data key="d2">POTENT_68nM_THROMBO_17PCT</data>
+  <data key="d3">7.17</data>
+</edge>
+<edge source="DSRM_3716" target="HYP_EC_0038_SARM1">
+  <data key="d2">PRECLINICAL_BOT_MISS</data>
+  <data key="d3">0.0</data>
+</edge>
+<edge source="DSRM_3716" target="LINK10_BOT_MISS">
+  <data key="d2">KIS02_EXPLICIT_BOT_MISS</data>
+  <data key="d3">1.0</data>
+</edge>
+</graph></graphml>
