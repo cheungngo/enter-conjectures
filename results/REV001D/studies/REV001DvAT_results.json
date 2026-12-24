@@ -1,0 +1,41 @@
+{
+  "study_id": "REV001DvAT",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "GSE332601 provides >=3 biological animals per arm for population spatial inference",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H090",
+      "track": "Track VII",
+      "study": "vAT",
+      "statement": "GSE332601 provides >=3 biological animals per arm for population spatial inference",
+      "metric": "g33_n",
+      "observed_value": "1",
+      "decision_rule": ">=3 SUPPORTED; <3 INCONCLUSIVE_LOW_POWER",
+      "verdict": "INCONCLUSIVE_LOW_POWER",
+      "axis_a_rigor": "D",
+      "axis_b_evidence": "KM",
+      "evidence_source": "track07_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H091",
+      "track": "Track VII",
+      "study": "vAT",
+      "statement": "GSE332601 exposure spatial claims remain restricted to WITHIN_SECTION_DESCRIPTIVE_ONLY",
+      "metric": "sp_inf",
+      "observed_value": "WITHIN_SECTION_DESCRIPTIVE_ONLY",
+      "decision_rule": "WITHIN_SECTION_DESCRIPTIVE_ONLY SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track07_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

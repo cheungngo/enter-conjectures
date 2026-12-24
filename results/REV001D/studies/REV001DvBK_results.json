@@ -1,0 +1,41 @@
+{
+  "study_id": "REV001DvBK",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "PHH MNU top-200 mimic overlap (90.5%) exceeds genome-wide HCC-MASLD sign baseline",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "MIXED_CONCORDANCE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H130",
+      "track": "Track X",
+      "study": "vBK",
+      "statement": "PHH MNU top-200 mimic overlap (90.5%) exceeds genome-wide HCC-MASLD sign baseline",
+      "metric": "mim_gt_bg",
+      "observed_value": "31.49",
+      "decision_rule": ">0 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track10_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H131",
+      "track": "Track X",
+      "study": "vBK",
+      "statement": "PHH MNU signature is chemically NOC-specific (<50% overlap with APAP/Tunicamycin)",
+      "metric": "mim_spec",
+      "observed_value": "90.5",
+      "decision_rule": "<50 SUPPORTED; >=50 FALSIFIED",
+      "verdict": "FALSIFIED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "KX",
+      "evidence_source": "track10_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

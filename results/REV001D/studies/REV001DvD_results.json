@@ -1,0 +1,63 @@
+{
+  "study_id": "REV001DvD",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "TCGA-LIHC Track IV & Track IX intersection reconciles under unified GDC mapping (AUD-D02)",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "MIXED_CONCORDANCE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H002",
+      "track": "Track I",
+      "study": "vD",
+      "statement": "TCGA-LIHC Track IV & Track IX intersection reconciles under unified GDC mapping (AUD-D02)",
+      "metric": "tcga_cand48_n",
+      "observed_value": "1",
+      "decision_rule": ">=1 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track01_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H009",
+      "track": "Track I",
+      "study": "vD",
+      "statement": "Unified TCGA-LIHC top-200 includes >=2 Anchor72 genes (ATF6, LOXL2)",
+      "metric": "anch72_mut",
+      "observed_value": "2",
+      "decision_rule": ">=2 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track01_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H010",
+      "track": "Track I",
+      "study": "vD",
+      "statement": "Original 12 AALE NNK candidates contain >=1 TCGA-LIHC top-200 mutated gene",
+      "metric": "orig12_mut",
+      "observed_value": "0",
+      "decision_rule": ">=1 SUPPORTED; 0 FALSIFIED",
+      "verdict": "FALSIFIED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "KX",
+      "evidence_source": "track01_summary.json"
+    }
+  ],
+  "track_metrics": {
+    "vD_tcga_cand48_reconciled": [
+      "LOXL2"
+    ],
+    "vD_tcga_anchor72_reconciled": [
+      "ATF6",
+      "LOXL2"
+    ],
+    "vD_rev001c_track9_bug_confirmed": true
+  }
+}

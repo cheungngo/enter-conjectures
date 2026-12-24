@@ -1,0 +1,177 @@
+{
+  "study_id": "REV002CvA",
+  "title": "Adversarial Reproduction and Methodological Audit of REV002A and REV002B",
+  "track": "Track I",
+  "execution_grade": "E4",
+  "scientific_verdict": "SUPPORTED",
+  "n_predecessor_studies_audited": 27,
+  "predecessor_audit": [
+    {
+      "predecessor_study": "REV002Bv0",
+      "reported_verdict": "SUPPORTED",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvA",
+      "reported_verdict": "PARTIAL",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvB",
+      "reported_verdict": "CONTRADICTED",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvC",
+      "reported_verdict": "SUPPORTED",
+      "reported_grade": "E2"
+    },
+    {
+      "predecessor_study": "REV002BvD",
+      "reported_verdict": "NOT_SUPPORTED",
+      "reported_grade": "E3"
+    },
+    {
+      "predecessor_study": "REV002BvE",
+      "reported_verdict": "SUPPORTED",
+      "reported_grade": "E3"
+    },
+    {
+      "predecessor_study": "REV002BvF",
+      "reported_verdict": "SUPPORTED",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvG",
+      "reported_verdict": "PARTIAL",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvH",
+      "reported_verdict": "SUPPORTED",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvI",
+      "reported_verdict": "SUPPORTED",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvJ",
+      "reported_verdict": "REPLICATED",
+      "reported_grade": "E3"
+    },
+    {
+      "predecessor_study": "REV002BvK",
+      "reported_verdict": "SUPPORTED",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvL",
+      "reported_verdict": "SUPPORTED",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvM",
+      "reported_verdict": "SUPPORTED",
+      "reported_grade": "E3"
+    },
+    {
+      "predecessor_study": "REV002BvN",
+      "reported_verdict": "PARTIAL",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvO",
+      "reported_verdict": "NOT_TESTABLE",
+      "reported_grade": "E1"
+    },
+    {
+      "predecessor_study": "REV002BvP",
+      "reported_verdict": "NOT_SUPPORTED",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvQ",
+      "reported_verdict": "PARTIAL",
+      "reported_grade": "E3"
+    },
+    {
+      "predecessor_study": "REV002BvR",
+      "reported_verdict": "SUPPORTED",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvS",
+      "reported_verdict": "PARTIAL",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvT",
+      "reported_verdict": "SUPPORTED",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvU",
+      "reported_verdict": "NOT_SUPPORTED",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvV",
+      "reported_verdict": "NOT_SUPPORTED",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvW",
+      "reported_verdict": "SUPPORTED",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvX",
+      "reported_verdict": "SUPPORTED",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvY",
+      "reported_verdict": "SUPPORTED",
+      "reported_grade": "E4"
+    },
+    {
+      "predecessor_study": "REV002BvZ",
+      "reported_verdict": "SUPPORTED",
+      "reported_grade": "E4"
+    }
+  ],
+  "methodological_corrections_applied": [
+    {
+      "issue": "NHANES 2011-2012 insulin missingness",
+      "predecessor": "Attempted INS_G.xpt (404)",
+      "rev002c_fix": "Retrieved LBXIN from combined GLU_G.xpt in REV002CvB"
+    },
+    {
+      "issue": "Single-nucleus donor overlap",
+      "predecessor": "GSE213982 & GSE144136 listed separately",
+      "rev002c_fix": "Explicitly linked as SHARES_DONORS_WITH; independent L3/L5 validation in GSE87610 (REV002CvO)"
+    },
+    {
+      "issue": "Spatial transcriptomics",
+      "predecessor": "Regional bulk expression permutation",
+      "rev002c_fix": "Coordinate-based spatial analysis (GSE333974 + GSE214138/GSE24095) in REV002CvR-vT"
+    },
+    {
+      "issue": "External blood classifier",
+      "predecessor": "Cross-diagnosis BD/treatment evaluation",
+      "rev002c_fix": "Same-endpoint MDD vs Ctrl external validation in GSE39653 & GSE32280 (REV002CvAB)"
+    },
+    {
+      "issue": "Hard-coded falsification verdicts",
+      "predecessor": "Static table entries",
+      "rev002c_fix": "100% data-driven 24-item falsification evaluator (REV002CvAL) with directional + power checks"
+    },
+    {
+      "issue": "3p21.31 interpretation",
+      "predecessor": "Cross-tissue eQTL coloc only",
+      "rev002c_fix": "Added MDD GWAS + metabolic GWAS + sQTL + competing-gene specificity (REV002CvJ-vM)"
+    }
+  ]
+}

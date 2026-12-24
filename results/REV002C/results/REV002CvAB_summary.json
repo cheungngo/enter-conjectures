@@ -1,0 +1,56 @@
+{
+  "study_id": "REV002CvAB",
+  "title": "Same-Endpoint MDD vs Control External Classifier Validation (GSE98793 -> GSE39653 & GSE32280)",
+  "track": "Track VII",
+  "execution_grade": "E4",
+  "scientific_verdict": "NOT_SUPPORTED",
+  "falsification_id": "F22",
+  "metrics": {
+    "train_cohort": "GSE98793",
+    "features": [
+      "HIMS_Cytokine",
+      "Appetite_Metabolic",
+      "Insulin_Glycemic",
+      "Mito_OXPHOS_I_V",
+      "Astro_Redox_MarkerFree",
+      "TrkB_mTOR",
+      "EC_NAD_Salvage"
+    ],
+    "external_evaluations": {
+      "GSE39653": {
+        "n_mdd": 21,
+        "n_ctrl": 24,
+        "auroc": 0.5535714285714286,
+        "auroc_ci95": [
+          0.3836666666666667,
+          0.7048714080459768
+        ],
+        "pr_auc": 0.5470305760133747,
+        "brier": 0.3025858402252197,
+        "calibration_slope": 0.15361593725242606,
+        "calibration_intercept": -0.2494838768481218
+      },
+      "GSE32280": {
+        "n_mdd": 16,
+        "n_ctrl": 8,
+        "auroc": 0.65625,
+        "auroc_ci95": [
+          0.40875,
+          0.861111111111111
+        ],
+        "pr_auc": 0.8537131913171967,
+        "brier": 0.20858986675739288,
+        "calibration_slope": 0.9263418765977725,
+        "calibration_intercept": 0.09368457249892326
+      }
+    },
+    "train_in_sample": {
+      "n_mdd": 128,
+      "n_ctrl": 64,
+      "auroc": 0.707763671875,
+      "pr_auc": 0.8061402070143484,
+      "brier": 0.20171105861663818
+    }
+  },
+  "headline": "Frozen GSE98793 MDD classifier (in-sample AUROC=0.708) evaluated on same-endpoint MDD vs Ctrl cohorts: GSE39653 AUROC=0.554, GSE32280 AUROC=0.656 (verdict=NOT_SUPPORTED)."
+}

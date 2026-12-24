@@ -1,0 +1,124 @@
+{
+  "study_id": "REV002Cv0",
+  "title": "Expanded Gene Universe and Cross-Programme Provenance Lock",
+  "track": "Track I",
+  "execution_grade": "E4",
+  "scientific_verdict": "SUPPORTED",
+  "governance": {
+    "programme": "REV002C",
+    "revision": "REV002C-R1",
+    "governance_standards": [
+      "ENTER-SIS 4.4",
+      "ENTER-KIS 1.1"
+    ],
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false,
+    "HARD_CODED_EMPIRICAL_RESULTS": false,
+    "HARD_CODED_SCIENTIFIC_VERDICTS": false,
+    "ALLOW_AUTOMATIC_CAUSAL_EDGES": false,
+    "ALLOW_AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "random_seed": 20261224,
+    "pinned_enter_genomics_commit": "2363c2a8c805a7e60c4ef86a29c6fa6fd503c8c0"
+  },
+  "enter_genomics_commit_verified": true,
+  "enter_genomics_commit_actual": "2363c2a8c805a7e60c4ef86a29c6fa6fd503c8c0",
+  "n_locked_unique_genes": 332,
+  "n_ensembl_mapped_predecessor": 336,
+  "panel_summary": {
+    "Panel_A_Predecessor": {
+      "n_modules": 10,
+      "n_unique_genes": 136
+    },
+    "Panel_B_CGR_Inspired": {
+      "n_modules": 11,
+      "n_unique_genes": 88
+    },
+    "Panel_C_ENTER_Connections": {
+      "n_modules": 9,
+      "n_unique_genes": 61
+    },
+    "Panel_E_Controls": {
+      "n_modules": 3,
+      "n_unique_genes": 30
+    }
+  },
+  "n_mitocarta_pathways": 149,
+  "n_reactome_pathways": 2888,
+  "gene_universe_certificate": {
+    "panel_name": "REV002C_5Panel_Locked",
+    "scoring_method": "CURATED_PROGRAM_ENRICHMENT",
+    "n_gwas_genes": 332,
+    "n_assayed_genes": 471,
+    "n_matched_genes": 0,
+    "n_retained_genes": 0,
+    "weighted_coverage": 0.0,
+    "background_universe_size": 471,
+    "coverage_adequate": false,
+    "min_weighted_coverage": 0.5,
+    "bar_increment": 0,
+    "n_target_genes": 332
+  },
+  "cohort_independence_matrix": [
+    {
+      "cohort_a": "GSE213982",
+      "cohort_b": "GSE144136",
+      "independent": false,
+      "relationship": "SHARES_DONORS_WITH",
+      "note": "GSE213982 includes reprocessed male donors from GSE144136; NOT counted as independent replication."
+    },
+    {
+      "cohort_a": "GSE213982",
+      "cohort_b": "GSE246443",
+      "independent": false,
+      "relationship": "SHARES_DONORS_WITH",
+      "note": "Cross-modal snRNA/snATAC from overlapping subjects."
+    },
+    {
+      "cohort_a": "GSE213982",
+      "cohort_b": "GSE87610",
+      "independent": true,
+      "relationship": "INDEPENDENT",
+      "note": "Independent L3/L5 pyramidal neuron LCM cohort (76 donors)."
+    },
+    {
+      "cohort_a": "GSE213982",
+      "cohort_b": "GSE102556",
+      "independent": true,
+      "relationship": "INDEPENDENT",
+      "note": "Independent 6-region human MDD RNA-seq cohort."
+    },
+    {
+      "cohort_a": "GSE213982",
+      "cohort_b": "GSE149871",
+      "independent": true,
+      "relationship": "INDEPENDENT",
+      "note": "Independent OFC NeuN+/NeuN- ATAC-seq cohort (19 MDD / 18 Ctrl)."
+    },
+    {
+      "cohort_a": "GSE98793",
+      "cohort_b": "GSE39653",
+      "independent": true,
+      "relationship": "INDEPENDENT",
+      "note": "Independent PBMC MDD/BD/Ctrl validation cohort."
+    },
+    {
+      "cohort_a": "GSE98793",
+      "cohort_b": "GSE32280",
+      "independent": true,
+      "relationship": "INDEPENDENT",
+      "note": "Independent drug-free MDD cohort."
+    },
+    {
+      "cohort_a": "NHANES_2011_2012",
+      "cohort_b": "NHANES_2013_2014",
+      "independent": true,
+      "relationship": "INDEPENDENT",
+      "note": "Distinct 2-year NHANES sampling cycles; assay sensitivity noted for GLU_G vs INS_H."
+    }
+  ],
+  "cgr_v2_provenance_label": "CGR_INSPIRED (reconstructed from documented CGR-v2 Synapse Ledger pillars; not an exact unverified export)"
+}

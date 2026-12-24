@@ -1,0 +1,131 @@
+{
+  "study_id": "REV002CvV",
+  "title": "Mitochondrial 8-Process Translation Firewall (Controlling for OXPHOS, Cytosolic Ribosome & Housekeeping)",
+  "track": "Track VI",
+  "execution_grade": "E4",
+  "scientific_verdict": "NOT_SUPPORTED",
+  "falsification_id": "F16",
+  "metrics": {
+    "firewall_covariates": [
+      "Mito_OXPHOS_I_V",
+      "Cytosolic_Ribosome",
+      "Housekeeping"
+    ],
+    "cohorts": {
+      "GSE102556_Human6Reg": {
+        "Mito_Ribosome": {
+          "unadjusted": {
+            "beta": 0.9675386467309962,
+            "se": 0.015103094181793243,
+            "t": 64.06227989343816,
+            "p": 2.708849756347377e-169,
+            "r2": 0.9361310329180473,
+            "n": 282
+          },
+          "firewall_adjusted": {
+            "beta": 0.4631374039547978,
+            "se": 0.028580018706950778,
+            "t": 16.204937047230164,
+            "p": 5.327897552488344e-42,
+            "r2": 0.9772930357828143,
+            "n": 282
+          }
+        },
+        "Mito_aaRS": {
+          "unadjusted": {
+            "beta": 0.986006890351204,
+            "se": 0.009962503303449747,
+            "t": 98.97180059250533,
+            "p": 6.750682240095941e-220,
+            "r2": 0.9722095878200508,
+            "n": 282
+          },
+          "firewall_adjusted": {
+            "beta": 0.8480108210782699,
+            "se": 0.02648620522946975,
+            "t": 32.01707506724046,
+            "p": 4.3386435260819945e-95,
+            "r2": 0.9804982521048602,
+            "n": 282
+          }
+        },
+        "Mito_RNA_Processing": {
+          "unadjusted": {
+            "beta": 0.9621426849837277,
+            "se": 0.01628775325779462,
+            "t": 59.07154103794441,
+            "p": 4.148255991003693e-160,
+            "r2": 0.9257185462676962,
+            "n": 282
+          },
+          "firewall_adjusted": {
+            "beta": 0.5375333160776081,
+            "se": 0.025988804492658668,
+            "t": 20.683264450638767,
+            "p": 4.1139601990625986e-58,
+            "r2": 0.981223844980895,
+            "n": 282
+          }
+        },
+        "Mito_Protein_Import": {
+          "unadjusted": {
+            "beta": 0.9592269739040956,
+            "se": 0.01689078494906868,
+            "t": 56.789958358743135,
+            "p": 1.0964676152211117e-155,
+            "r2": 0.9201163874652082,
+            "n": 282
+          },
+          "firewall_adjusted": {
+            "beta": 0.44014493797710996,
+            "se": 0.023361324320096775,
+            "t": 18.840752859137854,
+            "p": 1.5522563305481468e-51,
+            "r2": 0.9848284841384259,
+            "n": 282
+          }
+        },
+        "Mito_Dynamics": {
+          "unadjusted": {
+            "beta": 0.9290442454232927,
+            "se": 0.02210985478774639,
+            "t": 42.01946391516704,
+            "p": 6.249807718948766e-123,
+            "r2": 0.863123209954135,
+            "n": 282
+          },
+          "firewall_adjusted": {
+            "beta": 0.20395007626644712,
+            "se": 0.026177463586317944,
+            "t": 7.791055676343096,
+            "p": 1.342580028100753e-13,
+            "r2": 0.9809502541296421,
+            "n": 282
+          }
+        },
+        "EC_Mito_Translation": {
+          "unadjusted": {
+            "beta": 0.9815212304628946,
+            "se": 0.011435545172619426,
+            "t": 85.83073352838389,
+            "p": 3.981659501309258e-203,
+            "r2": 0.9633839258493946,
+            "n": 282
+          },
+          "firewall_adjusted": {
+            "beta": 0.6422062833507155,
+            "se": 0.02154472586979059,
+            "t": 29.808050807051536,
+            "p": 2.0380809764602424e-88,
+            "r2": 0.9870962481289477,
+            "n": 282
+          }
+        }
+      },
+      "GSE213982_snRNA_All": {}
+    },
+    "submodules_surviving_firewall_ge2_cohorts": [],
+    "n_surviving": 0
+  },
+  "headline": "Mitochondrial translation firewall across 3 brain cohorts (controlling for OXPHOS, cytosolic ribosome, housekeeping): 0/6 submodules survive in >=2 cohorts (none)."
+}

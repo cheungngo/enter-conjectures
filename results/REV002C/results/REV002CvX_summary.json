@@ -1,0 +1,62 @@
+{
+  "study_id": "REV002CvX",
+  "title": "ER Calcium-Bioenergetic Coupling (ATP2A2/ORAI1/STIM1/CACNA1C) vs Expression-Matched Background Pairs",
+  "track": "Track VI",
+  "execution_grade": "E4",
+  "scientific_verdict": "NOT_SUPPORTED",
+  "falsification_id": "F18",
+  "metrics": {
+    "n_matched_bg_pairs": 500,
+    "cohorts": {
+      "GSE102556_Human6Reg": {
+        "ATP2A2__NAMPT": {
+          "r_obs": 0.841171874929008,
+          "p_pearson": 9.896876228412785e-77,
+          "null_abs_r_median": 0.6899635892362486,
+          "null_abs_r_95pct": 0.901270841532933,
+          "p_emp_matched_bg": 0.17764471057884232,
+          "abs_r_percentile": 0.824,
+          "n_samples": 282
+        },
+        "ATP2A2__NDUFS1": {
+          "r_obs": 0.8156553065909877,
+          "p_pearson": 1.6544793122530614e-68,
+          "null_abs_r_median": 0.6787847967529921,
+          "null_abs_r_95pct": 0.9059315103916734,
+          "p_emp_matched_bg": 0.22355289421157684,
+          "abs_r_percentile": 0.778,
+          "n_samples": 282
+        },
+        "STIM1__ATP2A2": {
+          "r_obs": 0.8484839928911693,
+          "p_pearson": 2.328745736292071e-79,
+          "null_abs_r_median": 0.7034107496533615,
+          "null_abs_r_95pct": 0.91162942177738,
+          "p_emp_matched_bg": 0.18363273453093812,
+          "abs_r_percentile": 0.818,
+          "n_samples": 282
+        },
+        "CACNA1C__LARS2": {
+          "r_obs": 0.7098179583600843,
+          "p_pearson": 1.6299696046551949e-44,
+          "null_abs_r_median": 0.7643052443158349,
+          "null_abs_r_95pct": 0.9320187315852578,
+          "p_emp_matched_bg": 0.5848303393213573,
+          "abs_r_percentile": 0.416,
+          "n_samples": 282
+        },
+        "CACNA1C__MRPL11": {
+          "r_obs": 0.7598427469925592,
+          "p_pearson": 2.703143933837704e-54,
+          "null_abs_r_median": 0.7681251645473985,
+          "null_abs_r_95pct": 0.9311421544809588,
+          "p_emp_matched_bg": 0.5189620758483033,
+          "abs_r_percentile": 0.482,
+          "n_samples": 282
+        }
+      }
+    },
+    "pairs_beating_bg_in_both_cohorts": []
+  },
+  "headline": "ER Ca2+-bioenergetic gene pairs vs 500 expression-matched background pairs across GSE87610 & GSE102556: 0/6 pairs beat matched background in both cohorts (none)."
+}

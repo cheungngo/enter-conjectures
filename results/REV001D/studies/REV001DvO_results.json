@@ -1,0 +1,54 @@
+{
+  "study_id": "REV001DvO",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "At least 80% of WT acute Day1 DEGs achieve formal TOST equivalence at Month10",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "MIXED_CONCORDANCE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H029",
+      "track": "Track III",
+      "study": "vO",
+      "statement": "At least 80% of WT acute Day1 DEGs achieve formal TOST equivalence at Month10",
+      "metric": "wt_eq_pct",
+      "observed_value": "38.47",
+      "decision_rule": ">=80 SUPPORTED; <80 FALSIFIED",
+      "verdict": "FALSIFIED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "KX",
+      "evidence_source": "track03_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H030",
+      "track": "Track III",
+      "study": "vO",
+      "statement": "More than 500 WT acute Day1 DEGs remain uncertain at Month10 under TOST (\u00b1log2(1.5))",
+      "metric": "wt_unc",
+      "observed_value": "643",
+      "decision_rule": ">500 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track03_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H042",
+      "track": "Track III",
+      "study": "vO",
+      "statement": "WT Month10 TOST-equivalent fraction exceeds 25% of acute DEGs",
+      "metric": "wt_eq2",
+      "observed_value": "38.47",
+      "decision_rule": ">=25 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track03_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

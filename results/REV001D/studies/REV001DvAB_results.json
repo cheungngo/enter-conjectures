@@ -1,0 +1,67 @@
+{
+  "study_id": "REV001DvAB",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "GSE60753 identifies >=50 primary HCC promoter differentially methylated genes (excl. cell lines)",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H061",
+      "track": "Track V",
+      "study": "vAB",
+      "statement": "GSE60753 identifies >=50 primary HCC promoter differentially methylated genes (excl. cell lines)",
+      "metric": "dm_n",
+      "observed_value": "134",
+      "decision_rule": ">=50 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track05_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H062",
+      "track": "Track V",
+      "study": "vAB",
+      "statement": "GSE60753 explicitly excludes HCC cell lines (n=8) from primary HCC contrasts",
+      "metric": "cl_n",
+      "observed_value": "8",
+      "decision_rule": ">=1 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track05_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H063",
+      "track": "Track V",
+      "study": "vAB",
+      "statement": "GPL13534 maps >=5,000 450K probes to the Anchor72 + NOC-PUBLIC72 universe",
+      "metric": "n_prb",
+      "observed_value": "8657",
+      "decision_rule": ">=5000 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track05_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H072",
+      "track": "Track V",
+      "study": "vAB",
+      "statement": "GSE60753 profiles >=150 human liver 450K samples total",
+      "metric": "n_60753",
+      "observed_value": "199",
+      "decision_rule": ">=150 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track05_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

@@ -1,0 +1,41 @@
+{
+  "study_id": "REV001DvQ",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Ordinary Saline aging does NOT positively drive Month10 Mgmt-/- persistence (r < 0.20)",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H038",
+      "track": "Track III",
+      "study": "vQ",
+      "statement": "Ordinary Saline aging does NOT positively drive Month10 Mgmt-/- persistence (r < 0.20)",
+      "metric": "age_r",
+      "observed_value": "-0.6717",
+      "decision_rule": "<0.20 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track03_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H039",
+      "track": "Track III",
+      "study": "vQ",
+      "statement": "Early (Day1) and late (Month10) Mgmt-/- NOC-PUBLIC72 modules correlate positively (r>=0.30)",
+      "metric": "el_r",
+      "observed_value": "0.5331",
+      "decision_rule": ">=0.30 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track03_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

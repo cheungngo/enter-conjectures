@@ -1,0 +1,216 @@
+{
+  "contradictions": [
+    {
+      "id": "CONTRA-01",
+      "topic": "Discrete HIMS Biotype",
+      "rev002a": "Supported (K-means)",
+      "rev002b": "Contradicted (zero incremental variance)",
+      "rev002c": "F01 NOT_SUPPORTED (5-fold cross-fitted dR2 = None)"
+    },
+    {
+      "id": "CONTRA-02",
+      "topic": "NHANES 2011-2014 DSST Processing Speed",
+      "rev002a": "Not tested",
+      "rev002b": "Supported (p=0.0052, single-cycle INS_H)",
+      "rev002c": "F04 NOT_SUPPORTED (2-cycle pooled GLU_G+INS_H, n=1344, p=0.1289)"
+    },
+    {
+      "id": "CONTRA-03",
+      "topic": "EO-MDD vs LO-MDD Genetic Divergence",
+      "rev002a": "Not tested",
+      "rev002b": "Apparent divergence on lead SNPs",
+      "rev002c": "F08 NOT_SUPPORTED (neutral allMDD loci: only 2.29% p_het<0.05; winner's curse)"
+    },
+    {
+      "id": "CONTRA-04",
+      "topic": "3p21.31 eQTL Coloc vs MDD GWAS Coloc",
+      "rev002a": "90.9% filtered coloc",
+      "rev002b": "26.3% unfiltered; LIMD1/LARS2 >0.98",
+      "rev002c": "F09/F10/F11: Adipose-BA9 >0.98, LIMD1!=LARS2 (0.0028), but eQTL<->MDD GWAS max PP.H4=0.0074"
+    },
+    {
+      "id": "CONTRA-05",
+      "topic": "Mitochondrial Translation Firewall",
+      "rev002a": "Assumed OXPHOS collapse",
+      "rev002b": "OXPHOS null in purified ExN",
+      "rev002c": "F16 NOT_SUPPORTED (0/6 submodules survive OXPHOS+cyto-ribo+HK firewall in >=2 cohorts)"
+    },
+    {
+      "id": "CONTRA-06",
+      "topic": "Blood MDD Classifier External Transfer",
+      "rev002a": "In-sample AUROC 0.64",
+      "rev002b": "Cross-endpoint fail (0.42-0.49)",
+      "rev002c": "F22 NOT_SUPPORTED (same-endpoint GSE39653=0.554, GSE32280=0.656; both CIs cross 0.50)"
+    }
+  ],
+  "falsification_matrix": [
+    {
+      "fid": "F01",
+      "study": "REV002CvC",
+      "claim": "Discrete HIMS outperforms continuous IM_burden",
+      "verdict": "NOT_SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F02",
+      "study": "REV002CvD",
+      "claim": "Leave-item-out PHQ8_no_appetite -> DPQ050 appetite coupling",
+      "verdict": "NOT_SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F03",
+      "study": "REV002CvD",
+      "claim": "Weight-gain (>=+10 lb) vs weight-loss (<=-10 lb) polarity",
+      "verdict": "NOT_SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F04",
+      "study": "REV002CvB",
+      "claim": "Corrected 2-cycle pooled NHANES 2011-2014 DSST impairment",
+      "verdict": "NOT_SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F05",
+      "study": "REV002CvE",
+      "claim": "Metabolic GWAS -> MDD genetic correlation / instrument alignment",
+      "verdict": "PARTIAL",
+      "grade": "E3"
+    },
+    {
+      "fid": "F06",
+      "study": "REV002CvG",
+      "claim": "Univariable BMI -> MDD MR causal effect (enter_mr)",
+      "verdict": "NOT_SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F07",
+      "study": "REV002CvH",
+      "claim": "Bidirectional MDD -> metabolic MR / Steiger directionality",
+      "verdict": "SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F08",
+      "study": "REV002CvF",
+      "claim": "Selection-corrected EO-MDD vs LO-MDD genetic heterogeneity",
+      "verdict": "NOT_SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F09",
+      "study": "REV002CvJ",
+      "claim": "3p21.31 LIMD1 & LARS2 Adipose-BA9 dense colocalization (PP.H4>=0.80)",
+      "verdict": "SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F10",
+      "study": "REV002CvJ",
+      "claim": "LIMD1 vs LARS2 distinct causal regulatory signals within BA9",
+      "verdict": "NOT_SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F11",
+      "study": "REV002CvK",
+      "claim": "3p21.31 eQTL <-> Nordic MDD GWAS colocalization",
+      "verdict": "NOT_SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F12",
+      "study": "REV002CvL",
+      "claim": "GTEx BA9 exon/splicing QTL independence beyond gene expression",
+      "verdict": "NOT_SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F13",
+      "study": "REV002CvN",
+      "claim": "Purified GSE213982 Astrocytic Glu-Redox + Excitatory TrkB_mTOR positive sign",
+      "verdict": "REPLICATED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F14",
+      "study": "REV002CvAK",
+      "claim": "Matched gene-set negative-control & LOGO robustness",
+      "verdict": "PARTIAL",
+      "grade": "E4"
+    },
+    {
+      "fid": "F15",
+      "study": "REV002CvR",
+      "claim": "2D spatial transcriptomics (GSE214138) survival under spatial-block permutation",
+      "verdict": "SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F16",
+      "study": "REV002CvV",
+      "claim": "Mitochondrial 8-process translation firewall (beyond OXPHOS/cyto-ribo/HK)",
+      "verdict": "NOT_SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F17",
+      "study": "REV002CvW",
+      "claim": "NAD+ salvage & SARM1/STMN2/SIRT3-5 axonal maintenance beyond OXPHOS",
+      "verdict": "SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F18",
+      "study": "REV002CvX",
+      "claim": "ER Ca2+-bioenergetic gene pairs beat expression-matched background",
+      "verdict": "NOT_SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F19",
+      "study": "REV002CvY",
+      "claim": "Polyamine x hypusine translation axis beyond housekeeping/cyto-ribo",
+      "verdict": "PARTIAL",
+      "grade": "E4"
+    },
+    {
+      "fid": "F20",
+      "study": "REV002CvZ",
+      "claim": "Kennedy phospholipid pathway x synaptic/myelin resilience",
+      "verdict": "SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F21",
+      "study": "REV002CvAA",
+      "claim": "Randomized lithium Treatment x Time interaction (GSE45484)",
+      "verdict": "SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F22",
+      "study": "REV002CvAB",
+      "claim": "Same-endpoint MDD vs Ctrl external blood classifier transfer",
+      "verdict": "NOT_SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F23",
+      "study": "REV002CvAC",
+      "claim": "Longitudinal treatment / remission trajectory shifts IM_burden",
+      "verdict": "SUPPORTED",
+      "grade": "E4"
+    },
+    {
+      "fid": "F24",
+      "study": "REV002CvAM",
+      "claim": "ENTER-CONNECTIONS held-out bridge enrichment vs degree-matched null",
+      "verdict": "SUPPORTED",
+      "grade": "E4"
+    }
+  ]
+}

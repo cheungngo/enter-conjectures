@@ -1,0 +1,41 @@
+{
+  "study_id": "REV001DvAV",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "PRJEB37808 WGS archive manifest is firewalled from analyzed somatic-variant claims (AUD-D14)",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H102",
+      "track": "Track VIII",
+      "study": "vAV",
+      "statement": "PRJEB37808 WGS archive manifest is firewalled from analyzed somatic-variant claims (AUD-D14)",
+      "metric": "wgs_fw",
+      "observed_value": "ARCHIVE_MANIFEST_ONLY_NOT_ANALYZED_VARIANTS",
+      "decision_rule": "ARCHIVE_MANIFEST_ONLY SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track08_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H108",
+      "track": "Track VIII",
+      "study": "vAV",
+      "statement": "PRJEB37808 exhibits multi-tumor within-animal clustering (>1.5 samples/animal)",
+      "metric": "clust",
+      "observed_value": "2.21",
+      "decision_rule": ">1.5 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track08_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

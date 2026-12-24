@@ -1,0 +1,41 @@
+{
+  "study_id": "REV001DvBB",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "ER protein quality control (NOC64) diverges from Generic Liver Injury (|r| < 0.50)",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H113",
+      "track": "Track IX",
+      "study": "vBB",
+      "statement": "ER protein quality control (NOC64) diverges from Generic Liver Injury (|r| < 0.50)",
+      "metric": "er_inj",
+      "observed_value": "0.1825",
+      "decision_rule": "<0.50 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track09_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H122",
+      "track": "Track IX",
+      "study": "vBB",
+      "statement": "NOC-PUBLIC72 includes dedicated Protein Quality Control (NOC64) module",
+      "metric": "er_inc",
+      "observed_value": "True",
+      "decision_rule": "True SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track09_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

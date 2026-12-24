@@ -1,0 +1,41 @@
+{
+  "study_id": "REV001DvY",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Rat DEN HCC -> GSE25097 Human HCC concordance survives MASLD adjustment (partial r>=0.25)",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H050",
+      "track": "Track IV",
+      "study": "vY",
+      "statement": "Rat DEN HCC -> GSE25097 Human HCC concordance survives MASLD adjustment (partial r>=0.25)",
+      "metric": "part_r",
+      "observed_value": "0.3592",
+      "decision_rule": ">=0.25 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track04_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H052",
+      "track": "Track IV",
+      "study": "vY",
+      "statement": "Rat DEN HCC correlates positively with independent GSE25097 Human HCC (r>=0.40)",
+      "metric": "rat_25",
+      "observed_value": "0.553",
+      "decision_rule": ">=0.40 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track04_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

@@ -1,0 +1,43 @@
+{
+  "study_id": "REV001DvAY",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Processed gene-level phosphoproteomic matrix is publicly available in PXD021142",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "NEGATIVE_REFUTED",
+  "bot_miss_tokens": [
+    "REV001D-H103:pxd"
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H103",
+      "track": "Track VIII",
+      "study": "vAY",
+      "statement": "Processed gene-level phosphoproteomic matrix is publicly available in PXD021142",
+      "metric": "pxd",
+      "observed_value": "bot_MISS (UNAVAILABLE_PUBLIC_FILE)",
+      "decision_rule": "bot_MISS -> INCONCLUSIVE_BOT_MISS",
+      "verdict": "INCONCLUSIVE_BOT_MISS",
+      "axis_a_rigor": "M",
+      "axis_b_evidence": "KM",
+      "evidence_source": "track08_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H109",
+      "track": "Track VIII",
+      "study": "vAY",
+      "statement": "PXD021142 establishes SAME_SPECIMEN linkage with GSE332646",
+      "metric": "pxd_lnk",
+      "observed_value": "RELATED_STUDY",
+      "decision_rule": "SAME_SPECIMEN SUPPORTED; else INVALIDATED_PROVENANCE",
+      "verdict": "INVALIDATED_PROVENANCE",
+      "axis_a_rigor": "X",
+      "axis_b_evidence": "KX",
+      "evidence_source": "track08_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

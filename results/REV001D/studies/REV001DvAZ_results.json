@@ -1,0 +1,54 @@
+{
+  "study_id": "REV001DvAZ",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Open TG-GATEs Single 24h NDEA shows >=5 concordant histopathology findings",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H105",
+      "track": "Track VIII",
+      "study": "vAZ",
+      "statement": "Open TG-GATEs Single 24h NDEA shows >=5 concordant histopathology findings",
+      "metric": "tg_p",
+      "observed_value": "10",
+      "decision_rule": ">=5 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track08_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H106",
+      "track": "Track VIII",
+      "study": "vAZ",
+      "statement": "Open TG-GATEs Single 24h NDEA elevates serum ALT (FC > 1.2)",
+      "metric": "tg_alt",
+      "observed_value": "1.487",
+      "decision_rule": ">1.2 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track08_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H110",
+      "track": "Track VIII",
+      "study": "vAZ",
+      "statement": "At least 15 Anchor72 candidates pass Tier 5 orthogonal evidence",
+      "metric": "t5_n",
+      "observed_value": "25",
+      "decision_rule": ">=15 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track08_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

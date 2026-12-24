@@ -1,0 +1,54 @@
+{
+  "study_id": "REV001DvH",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "GSE23919 human whole blood profiles >=25 participants cleanly",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H015",
+      "track": "Track II",
+      "study": "vH",
+      "statement": "GSE23919 human whole blood profiles >=25 participants cleanly",
+      "metric": "g23_n",
+      "observed_value": "30",
+      "decision_rule": ">=25 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track02_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H016",
+      "track": "Track II",
+      "study": "vH",
+      "statement": "GSE23919 covers >=90% of Anchor72 candidates in human whole blood",
+      "metric": "g23_a72",
+      "observed_value": "72",
+      "decision_rule": ">=65 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track02_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H017",
+      "track": "Track II",
+      "study": "vH",
+      "statement": "GSE23919 covers >=90% of NOC-PUBLIC72 modules in human whole blood",
+      "metric": "g23_m72",
+      "observed_value": "72",
+      "decision_rule": ">=65 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track02_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

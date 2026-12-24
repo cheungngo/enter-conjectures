@@ -1,0 +1,93 @@
+{
+  "study_id": "REV001DvL",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Survey-weighted urinary NNAL associates with WBC before smoking adjustment (p<0.05)",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "MIXED_CONCORDANCE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H021",
+      "track": "Track II",
+      "study": "vL",
+      "statement": "Survey-weighted urinary NNAL associates with WBC before smoking adjustment (p<0.05)",
+      "metric": "wbc_p0",
+      "observed_value": "4.322e-26",
+      "decision_rule": "<0.05 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track02_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H022",
+      "track": "Track II",
+      "study": "vL",
+      "statement": "Survey-weighted urinary NNAL associates with WBC AFTER smoking/age/sex/BMI adjustment (p<0.05)",
+      "metric": "wbc_p1",
+      "observed_value": "3.422e-05",
+      "decision_rule": "<0.05 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track02_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H023",
+      "track": "Track II",
+      "study": "vL",
+      "statement": "Survey-weighted urinary NNAL associates with GGT AFTER smoking adjustment (p<0.05)",
+      "metric": "ggt_p1",
+      "observed_value": "0.008352",
+      "decision_rule": "<0.05 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track02_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H024",
+      "track": "Track II",
+      "study": "vL",
+      "statement": "Survey-weighted urinary NNAL associates with ALT AFTER smoking adjustment (p<0.05)",
+      "metric": "alt_p1",
+      "observed_value": "0.283",
+      "decision_rule": "<0.05 SUPPORTED; >=0.05 FALSIFIED",
+      "verdict": "FALSIFIED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "KX",
+      "evidence_source": "track02_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H025",
+      "track": "Track II",
+      "study": "vL",
+      "statement": "NHANES NNAL->WBC direction is positive (beta > 0) after smoking adjustment",
+      "metric": "wbc_b1",
+      "observed_value": "0.01075",
+      "decision_rule": ">0 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track02_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H026",
+      "track": "Track II",
+      "study": "vL",
+      "statement": "NHANES NNAL->GGT direction is positive (beta > 0) after smoking adjustment",
+      "metric": "ggt_b1",
+      "observed_value": "0.018",
+      "decision_rule": ">0 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track02_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

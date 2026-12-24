@@ -1,0 +1,31 @@
+{
+  "study_id": "REV001Dv0",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Public data acquisition verifies >=20 live newly downloaded files",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "METHODOLOGY",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H003",
+      "track": "Track I",
+      "study": "v0",
+      "statement": "Public data acquisition verifies >=20 live newly downloaded files",
+      "metric": "n_files",
+      "observed_value": "30",
+      "decision_rule": ">=20 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track01_summary.json"
+    }
+  ],
+  "track_metrics": {
+    "v0_verified_new_files": 30,
+    "v0_total_new_mb": 323.74
+  }
+}

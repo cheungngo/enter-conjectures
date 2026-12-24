@@ -1,0 +1,54 @@
+{
+  "study_id": "REV001DvBE",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "NHANES urinary NNAL -> WBC association replicates across both Male & Female strata",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H116",
+      "track": "Track IX",
+      "study": "vBE",
+      "statement": "NHANES urinary NNAL -> WBC association replicates across both Male & Female strata",
+      "metric": "sex_c",
+      "observed_value": "True",
+      "decision_rule": "True SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track09_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H117",
+      "track": "Track IX",
+      "study": "vBE",
+      "statement": "NHANES NNAL->WBC Male beta is positive (>0)",
+      "metric": "sex_m",
+      "observed_value": "0.0105",
+      "decision_rule": ">0 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track09_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H118",
+      "track": "Track IX",
+      "study": "vBE",
+      "statement": "NHANES NNAL->WBC Female beta is positive (>0)",
+      "metric": "sex_f",
+      "observed_value": "0.0113",
+      "decision_rule": ">0 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track09_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

@@ -1,0 +1,41 @@
+{
+  "study_id": "REV001DvBI",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Leave-One-Module-Out (LOMO) keeps Rat->GSE25097 r >= 0.45 across all 72 exclusions",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H128",
+      "track": "Track X",
+      "study": "vBI",
+      "statement": "Leave-One-Module-Out (LOMO) keeps Rat->GSE25097 r >= 0.45 across all 72 exclusions",
+      "metric": "lomo_min",
+      "observed_value": "0.5146",
+      "decision_rule": ">=0.45 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track10_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H129",
+      "track": "Track X",
+      "study": "vBI",
+      "statement": "LOMO correlation spread (max - min) remains tight (< 0.15)",
+      "metric": "lomo_sp",
+      "observed_value": "0.0815",
+      "decision_rule": "<0.15 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track10_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

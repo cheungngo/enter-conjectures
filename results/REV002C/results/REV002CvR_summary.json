@@ -1,0 +1,901 @@
+{
+  "study_id": "REV002CvR",
+  "title": "Human DLPFC Laminar Resilience Atlas (Layer-Restricted Nulls in L3/L5 & spatialLIBD Audit)",
+  "track": "Track V",
+  "execution_grade": "E4",
+  "scientific_verdict": "SUPPORTED",
+  "dlpfc_layer_restricted_permutations": {
+    "Astrocytic_Glu_Redox_vs_TrkB_mTOR": {
+      "observed_corr": -0.15192617535616465,
+      "p_layer_restricted": 0.027,
+      "n_permutations": 999
+    },
+    "IM_burden_vs_TrkB_mTOR": {
+      "observed_corr": 0.13217924208187248,
+      "p_layer_restricted": 0.06,
+      "n_permutations": 999
+    },
+    "IM_burden_vs_MitoCarta_OXPHOS_Core": {
+      "observed_corr": -0.3252334306518943,
+      "p_layer_restricted": 0.001,
+      "n_permutations": 999
+    }
+  },
+  "spatialLIBD_status": "PUBLIC_FILE_UNAVAILABLE (R/Bioconductor not installed in sandbox; physical cortical layer L3/L5 restricted nulls executed via enter_spatial).",
+  "metrics": {
+    "gse214138_2d_spatial": {
+      "n_sections": 13,
+      "n_mdd_sections": 6,
+      "n_ctrl_sections": 7,
+      "total_spots": 32500,
+      "mean_morans_I_IM_burden": 0.22867618605791182,
+      "n_sections_morans_p_lt_005": 13,
+      "mean_r_IM_AstroMF": 0.44729257525048993,
+      "n_sections_block_perm_p_lt_005_AstroMF": 13,
+      "mean_r_IM_OXPHOS": 0.5831029640409804,
+      "mean_r_IM_TrkB": 0.5323143396385133,
+      "mdd_vs_ctrl_r_AstroMF_mwu_p": 0.13752913752913754,
+      "sections": [
+        {
+          "section": "GSM6600043_CTRL_1A",
+          "dx": "CTRL",
+          "n_spots": 2500,
+          "n_locked_genes": 318,
+          "morans": {
+            "IM_burden": {
+              "morans_I": 0.1889583015427519,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "Astro_Redox_MarkerFree": {
+              "morans_I": 0.15596237996299495,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "morans_I": 0.34781072695574733,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "CGR_TrkB_mTOR": {
+              "morans_I": 0.17115472860789696,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            }
+          },
+          "spatial_corrs": {
+            "Astro_Redox_MarkerFree": {
+              "r": 0.41978265696638234,
+              "p_naive": 2.686401995589872e-107,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "Astrocytic_Glu_Redox": {
+              "r": 0.41978265696638234,
+              "p_naive": 2.686401995589872e-107,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "r": 0.5898125421820635,
+              "p_naive": 3.37367142624208e-234,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "CGR_TrkB_mTOR": {
+              "r": 0.4720466501825573,
+              "p_naive": 6.0869315677681816e-139,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            }
+          },
+          "mean_scores": {
+            "IM_burden": 2.2737367544323207e-17,
+            "Astrocytic_Glu_Redox": -2.2737367544323207e-17,
+            "Astro_Redox_MarkerFree": -2.2737367544323207e-17,
+            "CGR_TrkB_mTOR": -3.126388037344441e-17,
+            "MitoCarta_OXPHOS_Core": 1.7053025658242403e-17,
+            "EC_NAD_Salvage": 2.842170943040401e-17
+          }
+        },
+        {
+          "section": "GSM6600044_CTRL_2A",
+          "dx": "CTRL",
+          "n_spots": 2500,
+          "n_locked_genes": 317,
+          "morans": {
+            "IM_burden": {
+              "morans_I": 0.19490785998929008,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "Astro_Redox_MarkerFree": {
+              "morans_I": 0.15234392962633123,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "morans_I": 0.3220520965652345,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "CGR_TrkB_mTOR": {
+              "morans_I": 0.1906767123972184,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            }
+          },
+          "spatial_corrs": {
+            "Astro_Redox_MarkerFree": {
+              "r": 0.4657586301717726,
+              "p_naive": 7.77112072891048e-135,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "Astrocytic_Glu_Redox": {
+              "r": 0.4657586301717726,
+              "p_naive": 7.77112072891048e-135,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "r": 0.6036049150620146,
+              "p_naive": 4.475781263347138e-248,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "CGR_TrkB_mTOR": {
+              "r": 0.5102952835460877,
+              "p_naive": 7.429881511999411e-166,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            }
+          },
+          "mean_scores": {
+            "IM_burden": 0.0,
+            "Astrocytic_Glu_Redox": 2.2737367544323207e-17,
+            "Astro_Redox_MarkerFree": 2.2737367544323207e-17,
+            "CGR_TrkB_mTOR": 0.0,
+            "MitoCarta_OXPHOS_Core": -1.1368683772161604e-17,
+            "EC_NAD_Salvage": 3.4106051316484806e-17
+          }
+        },
+        {
+          "section": "GSM6600045_CTRL_3A",
+          "dx": "CTRL",
+          "n_spots": 2500,
+          "n_locked_genes": 313,
+          "morans": {
+            "IM_burden": {
+              "morans_I": 0.2266408880062877,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "Astro_Redox_MarkerFree": {
+              "morans_I": 0.11465684274453315,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "morans_I": 0.24937574836932302,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "CGR_TrkB_mTOR": {
+              "morans_I": 0.1836284368299234,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            }
+          },
+          "spatial_corrs": {
+            "Astro_Redox_MarkerFree": {
+              "r": 0.3095735846620696,
+              "p_naive": 1.1577025105226996e-56,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "Astrocytic_Glu_Redox": {
+              "r": 0.3095735846620696,
+              "p_naive": 1.1577025105226996e-56,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "r": 0.49088477121950413,
+              "p_naive": 9.04739170506881e-152,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "CGR_TrkB_mTOR": {
+              "r": 0.40045130990906036,
+              "p_naive": 6.182214220581885e-97,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            }
+          },
+          "mean_scores": {
+            "IM_burden": 2.2737367544323207e-17,
+            "Astrocytic_Glu_Redox": 0.0,
+            "Astro_Redox_MarkerFree": 0.0,
+            "CGR_TrkB_mTOR": 4.5474735088646414e-17,
+            "MitoCarta_OXPHOS_Core": 4.5474735088646414e-17,
+            "EC_NAD_Salvage": 2.2737367544323207e-17
+          }
+        },
+        {
+          "section": "GSM6600046_CTRL_4A",
+          "dx": "CTRL",
+          "n_spots": 2500,
+          "n_locked_genes": 320,
+          "morans": {
+            "IM_burden": {
+              "morans_I": 0.17918159233512498,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "Astro_Redox_MarkerFree": {
+              "morans_I": 0.16530058253829233,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "morans_I": 0.326373788623919,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "CGR_TrkB_mTOR": {
+              "morans_I": 0.19082445145072446,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            }
+          },
+          "spatial_corrs": {
+            "Astro_Redox_MarkerFree": {
+              "r": 0.42063623657060406,
+              "p_naive": 9.030795386620787e-108,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "Astrocytic_Glu_Redox": {
+              "r": 0.42063623657060406,
+              "p_naive": 9.030795386620787e-108,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "r": 0.5676013291935087,
+              "p_naive": 3.292599578286221e-213,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "CGR_TrkB_mTOR": {
+              "r": 0.48288977895058327,
+              "p_naive": 3.1548822037400954e-146,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            }
+          },
+          "mean_scores": {
+            "IM_burden": 2.2737367544323207e-17,
+            "Astrocytic_Glu_Redox": 5.684341886080802e-17,
+            "Astro_Redox_MarkerFree": 5.684341886080802e-17,
+            "CGR_TrkB_mTOR": 2.2737367544323207e-17,
+            "MitoCarta_OXPHOS_Core": -2.2737367544323207e-17,
+            "EC_NAD_Salvage": 1.1368683772161604e-17
+          }
+        },
+        {
+          "section": "GSM6600047_CTRL_4B",
+          "dx": "CTRL",
+          "n_spots": 2500,
+          "n_locked_genes": 319,
+          "morans": {
+            "IM_burden": {
+              "morans_I": 0.2760827136652443,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "Astro_Redox_MarkerFree": {
+              "morans_I": 0.24179215782152147,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "morans_I": 0.39699064961443786,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "CGR_TrkB_mTOR": {
+              "morans_I": 0.2389927225857065,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            }
+          },
+          "spatial_corrs": {
+            "Astro_Redox_MarkerFree": {
+              "r": 0.5054774649450836,
+              "p_naive": 2.83443153818576e-162,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "Astrocytic_Glu_Redox": {
+              "r": 0.5054774649450836,
+              "p_naive": 2.83443153818576e-162,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "r": 0.6391948528608073,
+              "p_naive": 3.194812348897709e-287,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "CGR_TrkB_mTOR": {
+              "r": 0.5284062231692528,
+              "p_naive": 7.5937591253596115e-180,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            }
+          },
+          "mean_scores": {
+            "IM_burden": 2.2737367544323207e-17,
+            "Astrocytic_Glu_Redox": -2.2737367544323207e-17,
+            "Astro_Redox_MarkerFree": -2.2737367544323207e-17,
+            "CGR_TrkB_mTOR": 0.0,
+            "MitoCarta_OXPHOS_Core": -4.5474735088646414e-17,
+            "EC_NAD_Salvage": -4.5474735088646414e-17
+          }
+        },
+        {
+          "section": "GSM6600048_CTRL_5A",
+          "dx": "CTRL",
+          "n_spots": 2500,
+          "n_locked_genes": 323,
+          "morans": {
+            "IM_burden": {
+              "morans_I": 0.2164004456505414,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "Astro_Redox_MarkerFree": {
+              "morans_I": 0.18545698414237893,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "morans_I": 0.33675569423814716,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "CGR_TrkB_mTOR": {
+              "morans_I": 0.2540729831756176,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            }
+          },
+          "spatial_corrs": {
+            "Astro_Redox_MarkerFree": {
+              "r": 0.42499084959474764,
+              "p_naive": 3.303609958676612e-110,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "Astrocytic_Glu_Redox": {
+              "r": 0.42499084959474764,
+              "p_naive": 3.303609958676612e-110,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "r": 0.623535720000135,
+              "p_naive": 2.2584484148380195e-269,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "CGR_TrkB_mTOR": {
+              "r": 0.5630230593522506,
+              "p_naive": 4.4428132768563625e-209,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            }
+          },
+          "mean_scores": {
+            "IM_burden": 2.2737367544323207e-17,
+            "Astrocytic_Glu_Redox": -3.4106051316484806e-17,
+            "Astro_Redox_MarkerFree": -3.4106051316484806e-17,
+            "CGR_TrkB_mTOR": 3.4106051316484806e-17,
+            "MitoCarta_OXPHOS_Core": 2.2737367544323207e-17,
+            "EC_NAD_Salvage": -3.4106051316484806e-17
+          }
+        },
+        {
+          "section": "GSM6600049_CTRL_6A",
+          "dx": "CTRL",
+          "n_spots": 2500,
+          "n_locked_genes": 313,
+          "morans": {
+            "IM_burden": {
+              "morans_I": 0.13305173631815784,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "Astro_Redox_MarkerFree": {
+              "morans_I": 0.20884754119004806,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "morans_I": 0.18281690983481935,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "CGR_TrkB_mTOR": {
+              "morans_I": 0.15633757616468946,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            }
+          },
+          "spatial_corrs": {
+            "Astro_Redox_MarkerFree": {
+              "r": 0.3398326404458398,
+              "p_naive": 1.2722196962834388e-68,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "Astrocytic_Glu_Redox": {
+              "r": 0.3398326404458398,
+              "p_naive": 1.2722196962834388e-68,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "r": 0.33256689290745134,
+              "p_naive": 1.2638469099208687e-65,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "CGR_TrkB_mTOR": {
+              "r": 0.3447878250291174,
+              "p_naive": 1.0325087329008369e-70,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            }
+          },
+          "mean_scores": {
+            "IM_burden": 1.1368683772161604e-17,
+            "Astrocytic_Glu_Redox": 2.2737367544323207e-17,
+            "Astro_Redox_MarkerFree": 2.2737367544323207e-17,
+            "CGR_TrkB_mTOR": 1.7053025658242403e-17,
+            "MitoCarta_OXPHOS_Core": 3.4106051316484806e-17,
+            "EC_NAD_Salvage": 5.684341886080802e-18
+          }
+        },
+        {
+          "section": "GSM6600050_MDD_1A",
+          "dx": "MDD",
+          "n_spots": 2500,
+          "n_locked_genes": 318,
+          "morans": {
+            "IM_burden": {
+              "morans_I": 0.2150507451188879,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "Astro_Redox_MarkerFree": {
+              "morans_I": 0.1545208540734716,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "morans_I": 0.23339419780837506,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "CGR_TrkB_mTOR": {
+              "morans_I": 0.19715691852583384,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            }
+          },
+          "spatial_corrs": {
+            "Astro_Redox_MarkerFree": {
+              "r": 0.49293515255789305,
+              "p_naive": 3.2450880816238233e-153,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "Astrocytic_Glu_Redox": {
+              "r": 0.49293515255789305,
+              "p_naive": 3.2450880816238233e-153,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "r": 0.5937050802659585,
+              "p_naive": 4.782423443372579e-238,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "CGR_TrkB_mTOR": {
+              "r": 0.6070513887972228,
+              "p_naive": 1.19155891110508e-251,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            }
+          },
+          "mean_scores": {
+            "IM_burden": -2.2737367544323207e-17,
+            "Astrocytic_Glu_Redox": 3.4106051316484806e-17,
+            "Astro_Redox_MarkerFree": 3.4106051316484806e-17,
+            "CGR_TrkB_mTOR": -2.2737367544323207e-17,
+            "MitoCarta_OXPHOS_Core": 2.2737367544323207e-17,
+            "EC_NAD_Salvage": -2.2737367544323207e-17
+          }
+        },
+        {
+          "section": "GSM6600051_MDD_3A",
+          "dx": "MDD",
+          "n_spots": 2500,
+          "n_locked_genes": 319,
+          "morans": {
+            "IM_burden": {
+              "morans_I": 0.3975345872825502,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "Astro_Redox_MarkerFree": {
+              "morans_I": 0.29090361769624573,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "morans_I": 0.5135436804425217,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "CGR_TrkB_mTOR": {
+              "morans_I": 0.40219866545580296,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            }
+          },
+          "spatial_corrs": {
+            "Astro_Redox_MarkerFree": {
+              "r": 0.5498830490431588,
+              "p_naive": 1.4098628282728852e-197,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "Astrocytic_Glu_Redox": {
+              "r": 0.5498830490431588,
+              "p_naive": 1.4098628282728852e-197,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "r": 0.7296589299059617,
+              "p_naive": 0.0,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "CGR_TrkB_mTOR": {
+              "r": 0.6269673805112868,
+              "p_naive": 3.3847888794642346e-273,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            }
+          },
+          "mean_scores": {
+            "IM_burden": -2.2737367544323207e-17,
+            "Astrocytic_Glu_Redox": -4.5474735088646414e-17,
+            "Astro_Redox_MarkerFree": -4.5474735088646414e-17,
+            "CGR_TrkB_mTOR": 1.1368683772161604e-17,
+            "MitoCarta_OXPHOS_Core": 0.0,
+            "EC_NAD_Salvage": 7.958078640513122e-17
+          }
+        },
+        {
+          "section": "GSM6600052_MDD_3B",
+          "dx": "MDD",
+          "n_spots": 2500,
+          "n_locked_genes": 318,
+          "morans": {
+            "IM_burden": {
+              "morans_I": 0.26155890662782644,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "Astro_Redox_MarkerFree": {
+              "morans_I": 0.24237332246535617,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "morans_I": 0.3897374912492362,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "CGR_TrkB_mTOR": {
+              "morans_I": 0.26148871652242445,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            }
+          },
+          "spatial_corrs": {
+            "Astro_Redox_MarkerFree": {
+              "r": 0.4290715154992043,
+              "p_naive": 1.5950014471298349e-112,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "Astrocytic_Glu_Redox": {
+              "r": 0.4290715154992043,
+              "p_naive": 1.5950014471298349e-112,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "r": 0.6425563536978108,
+              "p_naive": 3.435895009585417e-291,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "CGR_TrkB_mTOR": {
+              "r": 0.4959279640234545,
+              "p_naive": 2.4202194165492664e-155,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            }
+          },
+          "mean_scores": {
+            "IM_burden": 1.1368683772161604e-17,
+            "Astrocytic_Glu_Redox": -1.1368683772161604e-17,
+            "Astro_Redox_MarkerFree": -1.1368683772161604e-17,
+            "CGR_TrkB_mTOR": -1.1368683772161604e-17,
+            "MitoCarta_OXPHOS_Core": 2.2737367544323207e-17,
+            "EC_NAD_Salvage": -4.5474735088646414e-17
+          }
+        },
+        {
+          "section": "GSM6600053_MDD_4A",
+          "dx": "MDD",
+          "n_spots": 2500,
+          "n_locked_genes": 320,
+          "morans": {
+            "IM_burden": {
+              "morans_I": 0.2766736880442443,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "Astro_Redox_MarkerFree": {
+              "morans_I": 0.20450807532526194,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "morans_I": 0.2278045143017428,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "CGR_TrkB_mTOR": {
+              "morans_I": 0.3115059191041794,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            }
+          },
+          "spatial_corrs": {
+            "Astro_Redox_MarkerFree": {
+              "r": 0.5484597457469318,
+              "p_naive": 2.3144488680063378e-196,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "Astrocytic_Glu_Redox": {
+              "r": 0.5484597457469318,
+              "p_naive": 2.3144488680063378e-196,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "r": 0.6336847562326164,
+              "p_naive": 7.998450168843034e-281,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "CGR_TrkB_mTOR": {
+              "r": 0.69063380408437,
+              "p_naive": 0.0,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            }
+          },
+          "mean_scores": {
+            "IM_burden": 3.4106051316484806e-17,
+            "Astrocytic_Glu_Redox": 3.4106051316484806e-17,
+            "Astro_Redox_MarkerFree": 3.4106051316484806e-17,
+            "CGR_TrkB_mTOR": 2.2737367544323207e-17,
+            "MitoCarta_OXPHOS_Core": 0.0,
+            "EC_NAD_Salvage": -2.2737367544323207e-17
+          }
+        },
+        {
+          "section": "GSM6600054_MDD_4B",
+          "dx": "MDD",
+          "n_spots": 2500,
+          "n_locked_genes": 318,
+          "morans": {
+            "IM_burden": {
+              "morans_I": 0.24571814795549288,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "Astro_Redox_MarkerFree": {
+              "morans_I": 0.17572951910564397,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "morans_I": 0.20003338650463134,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "CGR_TrkB_mTOR": {
+              "morans_I": 0.2807442536062525,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            }
+          },
+          "spatial_corrs": {
+            "Astro_Redox_MarkerFree": {
+              "r": 0.599350298418548,
+              "p_naive": 1.0090810297346545e-243,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "Astrocytic_Glu_Redox": {
+              "r": 0.599350298418548,
+              "p_naive": 1.0090810297346545e-243,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "r": 0.6678506199731616,
+              "p_naive": 1e-322,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "CGR_TrkB_mTOR": {
+              "r": 0.7163268644107602,
+              "p_naive": 0.0,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            }
+          },
+          "mean_scores": {
+            "IM_burden": 4.5474735088646414e-17,
+            "Astrocytic_Glu_Redox": 0.0,
+            "Astro_Redox_MarkerFree": 0.0,
+            "CGR_TrkB_mTOR": 2.2737367544323207e-17,
+            "MitoCarta_OXPHOS_Core": 0.0,
+            "EC_NAD_Salvage": 2.2737367544323207e-17
+          }
+        },
+        {
+          "section": "GSM6600055_MDD_5B",
+          "dx": "MDD",
+          "n_spots": 2500,
+          "n_locked_genes": 317,
+          "morans": {
+            "IM_burden": {
+              "morans_I": 0.16103080621645396,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "Astro_Redox_MarkerFree": {
+              "morans_I": 0.12478808163728422,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "morans_I": 0.25916875527594924,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            },
+            "CGR_TrkB_mTOR": {
+              "morans_I": 0.2041573517626312,
+              "p_perm": 0.01,
+              "n_spots": 2500,
+              "k": 6
+            }
+          },
+          "spatial_corrs": {
+            "Astro_Redox_MarkerFree": {
+              "r": 0.3090516536341337,
+              "p_naive": 1.8113147441289238e-56,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "Astrocytic_Glu_Redox": {
+              "r": 0.3090516536341337,
+              "p_naive": 1.8113147441289238e-56,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "MitoCarta_OXPHOS_Core": {
+              "r": 0.46568176903175174,
+              "p_naive": 8.712533557826593e-135,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            },
+            "CGR_TrkB_mTOR": {
+              "r": 0.4812788833346682,
+              "p_naive": 3.962855094442299e-145,
+              "p_spatial_block": 0.01,
+              "n_spots": 2500
+            }
+          },
+          "mean_scores": {
+            "IM_burden": 2.2737367544323207e-17,
+            "Astrocytic_Glu_Redox": 2.2737367544323207e-17,
+            "Astro_Redox_MarkerFree": 2.2737367544323207e-17,
+            "CGR_TrkB_mTOR": 5.684341886080802e-17,
+            "MitoCarta_OXPHOS_Core": -1.1368683772161604e-17,
+            "EC_NAD_Salvage": 2.842170943040401e-17
+          }
+        }
+      ]
+    }
+  },
+  "headline": "GSE214138 2D spatial transcriptomics (13 human cortical sections, 32500 spots): mean Moran's I=0.229 (13/13 p<0.05); IM_burden\u2194Astro_Redox_MarkerFree mean r=+0.447 (13/13 spatially blocked p<0.05); IM_burden\u2194OXPHOS mean r=+0.583, TrkB_mTOR mean r=+0.532."
+}

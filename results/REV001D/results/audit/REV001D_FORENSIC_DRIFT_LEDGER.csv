@@ -1,0 +1,6 @@
+audit_id,metric,rev001c_reported,rev001d_reconciled,cause
+AUD-D01,GSE6764 Sample Denominator,75 total (10+13+17+38=78),"75 exact GSMs ({'HCC': 35, 'Dysplasia': 17, 'Cirrhosis': 13, 'Normal': 10})",Non-mutually-exclusive substring match double-counted 3 cirrhosis-with-HCC descriptions
+AUD-D02,TCGA-LIHC Top-200 vs Cand48,Track IV=['LOXL2'] vs Track IX=0,"Unified join=['LOXL2'] (Anchor72=['ATF6', 'LOXL2'])",Track IX used unpopulated GDC field key when computing freq_pct while Track IV used symbol set
+AUD-D03,GSE332646 WT Month10 Recovery,0 DEGs -> complete recovery,TOST equivalence tested explicitly at ±log2(1.5),Absence of significance != statistical equivalence
+AUD-D11,Human Exposure Cohort,bot_MISS globally,GSE23919 (HE3) + NHANES TSNA_H (HE2),Public human exposure blood & biomonitoring cohorts newly acquired
+AUD-D16,KG Edge Count Verdict,FALSIFIED biological hypothesis,Reclassified as ENGINEERING_CHECK,Software acceptance criteria separated from scientific verdicts

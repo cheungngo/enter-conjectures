@@ -1,0 +1,54 @@
+{
+  "study_id": "REV001DvX",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Independent GSE135251 MASLD F3-F4 vs F0 RNA-seq identifies >=1,000 DEGs",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "MIXED_CONCORDANCE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H053",
+      "track": "Track IV",
+      "study": "vX",
+      "statement": "Independent GSE135251 MASLD F3-F4 vs F0 RNA-seq identifies >=1,000 DEGs",
+      "metric": "masld_de",
+      "observed_value": "1964",
+      "decision_rule": ">=1000 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track04_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H054",
+      "track": "Track IV",
+      "study": "vX",
+      "statement": "REV001C NASH-HCC overlap replicates in independent GSE135251 MASLD RNA-seq (r>=0.40)",
+      "metric": "hcc_masld",
+      "observed_value": "0.551",
+      "decision_rule": ">=0.40 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track04_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H055",
+      "track": "Track IV",
+      "study": "vX",
+      "statement": "Human HCC module signature is distinct from independent MASLD RNA-seq (r < 0.35)",
+      "metric": "hcc_masld_dist",
+      "observed_value": "0.551",
+      "decision_rule": "<0.35 SUPPORTED; >=0.35 FALSIFIED",
+      "verdict": "FALSIFIED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "KX",
+      "evidence_source": "track04_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

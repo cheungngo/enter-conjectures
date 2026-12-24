@@ -1,0 +1,41 @@
+{
+  "study_id": "REV001DvV",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "REV001C GSE6764 HCC modules replicate strongly in independent paired GSE45114 (r>=0.60)",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H047",
+      "track": "Track IV",
+      "study": "vV",
+      "statement": "REV001C GSE6764 HCC modules replicate strongly in independent paired GSE45114 (r>=0.60)",
+      "metric": "r_67_45",
+      "observed_value": "0.8041",
+      "decision_rule": ">=0.60 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track04_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H049",
+      "track": "Track IV",
+      "study": "vV",
+      "statement": "GSE45114 paired HCC vs Pericancer identifies >=1,000 DEGs",
+      "metric": "n_de45",
+      "observed_value": "3218",
+      "decision_rule": ">=1000 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track04_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

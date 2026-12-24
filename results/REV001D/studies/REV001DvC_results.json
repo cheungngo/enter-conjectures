@@ -1,0 +1,50 @@
+{
+  "study_id": "REV001DvC",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "GSE6764 exact GSM denominator reconciles to 75 mutually exclusive samples (AUD-D01)",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H001",
+      "track": "Track I",
+      "study": "vC",
+      "statement": "GSE6764 exact GSM denominator reconciles to 75 mutually exclusive samples (AUD-D01)",
+      "metric": "gse6764_gsm",
+      "observed_value": "75",
+      "decision_rule": "==75 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track01_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H004",
+      "track": "Track I",
+      "study": "vC",
+      "statement": "Raw substring matching explains the 75 vs 78 REV001C overlap",
+      "metric": "raw_sum",
+      "observed_value": "78",
+      "decision_rule": ">75 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track01_summary.json"
+    }
+  ],
+  "track_metrics": {
+    "vC_gse6764_exact_gsm": 75,
+    "vC_gse6764_mutually_exclusive_counts": {
+      "HCC": 35,
+      "Dysplasia": 17,
+      "Cirrhosis": 13,
+      "Normal": 10
+    },
+    "vC_gse6764_raw_substring_sum": 78
+  }
+}

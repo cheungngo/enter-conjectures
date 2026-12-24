@@ -1,0 +1,68 @@
+{
+  "study_id": "REV002CvAA",
+  "title": "Randomized Lithium Treatment x Time Interaction Audit (GSE45484)",
+  "track": "Track VII",
+  "execution_grade": "E4",
+  "scientific_verdict": "SUPPORTED",
+  "falsification_id": "F21",
+  "metrics": {
+    "n_samples": 120,
+    "n_rct_samples": 120,
+    "arm_counts": {
+      "OPT": 64,
+      "Lithium": 56
+    },
+    "time_counts": {
+      "0": 60,
+      "1": 60
+    },
+    "module_interactions": {
+      "Mito_OXPHOS_I_V": {
+        "beta_li_x_time": -0.6104466482231918,
+        "se_li_x_time": 0.2553621276761711,
+        "p_li_x_time": 0.01682482437421436,
+        "beta_time": 0.35640004824381244,
+        "p_time": 0.07517097803609012,
+        "n_obs": 120,
+        "n_subjects": 64
+      },
+      "Astro_Redox_MarkerFree": {
+        "beta_li_x_time": 0.08808935092279874,
+        "se_li_x_time": 0.30791531652796117,
+        "p_li_x_time": 0.7748145183074361,
+        "beta_time": -0.043613059126074064,
+        "p_time": 0.804304974855953,
+        "n_obs": 120,
+        "n_subjects": 64
+      },
+      "IM_burden": {
+        "beta_li_x_time": 0.45759715213041224,
+        "se_li_x_time": 0.29973063394327754,
+        "p_li_x_time": 0.1268369610032348,
+        "beta_time": -0.07062271656468495,
+        "p_time": 0.74728802003201,
+        "n_obs": 120,
+        "n_subjects": 64
+      },
+      "EC_NAD_Salvage": {
+        "beta_li_x_time": 0.03064461233485183,
+        "se_li_x_time": 0.29584582313999824,
+        "p_li_x_time": 0.9175002403913827,
+        "beta_time": 0.08100402062700583,
+        "p_time": 0.6876802153164587,
+        "n_obs": 120,
+        "n_subjects": 64
+      },
+      "TrkB_mTOR": {
+        "beta_li_x_time": -0.4211280848581477,
+        "se_li_x_time": 0.2964049928098013,
+        "p_li_x_time": 0.15537896156395634,
+        "beta_time": 0.36243331123841904,
+        "p_time": 0.029598816039322812,
+        "n_obs": 120,
+        "n_subjects": 64
+      }
+    }
+  },
+  "headline": "GSE45484 randomized lithium cohort (N=120, RCT=120): Treatment x Time interaction audited across OXPHOS, Astro_Redox, and IM_burden (verdict=SUPPORTED)."
+}

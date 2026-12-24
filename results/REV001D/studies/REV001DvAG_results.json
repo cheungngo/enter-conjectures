@@ -1,0 +1,41 @@
+{
+  "study_id": "REV001DvAG",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "At least 3 Anchor72 genes achieve DUAL_CONTEXTUAL inverse promoter methylation + RNA",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H069",
+      "track": "Track V",
+      "study": "vAG",
+      "statement": "At least 3 Anchor72 genes achieve DUAL_CONTEXTUAL inverse promoter methylation + RNA",
+      "metric": "dual_n",
+      "observed_value": "4",
+      "decision_rule": ">=3 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track05_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H070",
+      "track": "Track V",
+      "study": "vAG",
+      "statement": "Directionally discordant methylation-RNA pairs exist (>=5 Anchor72 genes)",
+      "metric": "disc_n",
+      "observed_value": "10",
+      "decision_rule": ">=5 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track05_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

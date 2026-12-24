@@ -1,0 +1,93 @@
+{
+  "study_id": "REV001DvP",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "At least 100 Mgmt-/- persistent-response genes survive uncertainty-aware reclassification",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H031",
+      "track": "Track III",
+      "study": "vP",
+      "statement": "At least 100 Mgmt-/- persistent-response genes survive uncertainty-aware reclassification",
+      "metric": "pers_n",
+      "observed_value": "146",
+      "decision_rule": ">=100 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track03_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H032",
+      "track": "Track III",
+      "study": "vP",
+      "statement": "At least 200 Mgmt-/- delayed-response genes survive uncertainty-aware reclassification",
+      "metric": "del_n",
+      "observed_value": "278",
+      "decision_rule": ">=200 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track03_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H033",
+      "track": "Track III",
+      "study": "vP",
+      "statement": "At least 300 Mgmt-/- transient genes achieve formal TOST equivalence at Month10",
+      "metric": "tr_eq",
+      "observed_value": "426",
+      "decision_rule": ">=300 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track03_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H035",
+      "track": "Track III",
+      "study": "vP",
+      "statement": "Biphasic sign-reversing genes form a small minority (<25 genes)",
+      "metric": "biph_n",
+      "observed_value": "9",
+      "decision_rule": "<25 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track03_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H036",
+      "track": "Track III",
+      "study": "vP",
+      "statement": "Non-responsive genes with high precision exceed 4,000 orthologs",
+      "metric": "nr_prec",
+      "observed_value": "5461",
+      "decision_rule": ">=4000 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track03_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H037",
+      "track": "Track III",
+      "study": "vP",
+      "statement": "Low-power inconclusive orthologs exceed 5,000 under strict TOST bounds",
+      "metric": "inc_lp",
+      "observed_value": "7328",
+      "decision_rule": ">=5000 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track03_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

@@ -1,0 +1,41 @@
+{
+  "study_id": "REV001DvB",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Inherited REV001B/C exact weighted covariance maintains 3'DGE DEGs <=20",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H005",
+      "track": "Track I",
+      "study": "vB",
+      "statement": "Inherited REV001B/C exact weighted covariance maintains 3'DGE DEGs <=20",
+      "metric": "dge_exact",
+      "observed_value": "9",
+      "decision_rule": "<=20 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track01_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H006",
+      "track": "Track I",
+      "study": "vB",
+      "statement": "Empirical null calibration maintains max FPR <= 0.07",
+      "metric": "max_fpr",
+      "observed_value": "0.05956",
+      "decision_rule": "<=0.07 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track01_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

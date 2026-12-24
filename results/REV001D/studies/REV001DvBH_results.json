@@ -1,0 +1,80 @@
+{
+  "study_id": "REV001DvBH",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "PHGDH Rat (+2.684) vs Human HCC sign reversal replicates across 3 independent human HCC cohorts",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H125",
+      "track": "Track X",
+      "study": "vBH",
+      "statement": "PHGDH Rat (+2.684) vs Human HCC sign reversal replicates across 3 independent human HCC cohorts",
+      "metric": "phgdh_h3",
+      "observed_value": "-1.998",
+      "decision_rule": "<=-0.50 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track10_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H126",
+      "track": "Track X",
+      "study": "vBH",
+      "statement": "At least 5 Anchor72 genes exhibit REPLICATED_SPECIES_REVERSAL between Rat and Human HCC",
+      "metric": "rev_n",
+      "observed_value": "8",
+      "decision_rule": ">=5 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track10_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H127",
+      "track": "Track X",
+      "study": "vBH",
+      "statement": "At least 5 Anchor72 genes exhibit CONSERVED_DIRECTION between Rat and Human HCC",
+      "metric": "cons_n",
+      "observed_value": "9",
+      "decision_rule": ">=5 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track10_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H135",
+      "track": "Track X",
+      "study": "vBH",
+      "statement": "COL1A1 shows conserved positive direction across Rat & 3 Human HCC cohorts",
+      "metric": "col_pos",
+      "observed_value": "CONSERVED_DIRECTION",
+      "decision_rule": "CONSERVED_DIRECTION SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track10_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H136",
+      "track": "Track X",
+      "study": "vBH",
+      "statement": "NQO1 shows conserved positive direction across Rat & 3 Human HCC cohorts",
+      "metric": "nqo_pos",
+      "observed_value": "CONSERVED_DIRECTION",
+      "decision_rule": "CONSERVED_DIRECTION SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track10_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

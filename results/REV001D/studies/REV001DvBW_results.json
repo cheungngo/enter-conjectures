@@ -1,0 +1,54 @@
+{
+  "study_id": "REV001DvBW",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "At least 1 Original 12 candidate satisfies all 8 tiers (including direct HE4 exposure)",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "MIXED_CONCORDANCE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H155",
+      "track": "Track XII",
+      "study": "vBW",
+      "statement": "At least 1 Original 12 candidate satisfies all 8 tiers (including direct HE4 exposure)",
+      "metric": "o12_8",
+      "observed_value": "0",
+      "decision_rule": ">=1 SUPPORTED; 0 FALSIFIED",
+      "verdict": "FALSIFIED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "KX",
+      "evidence_source": "track12_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H156",
+      "track": "Track XII",
+      "study": "vBW",
+      "statement": "At least 1 Anchor72 candidate satisfies all 8 tiers (including direct HE4 exposure)",
+      "metric": "a72_8",
+      "observed_value": "0",
+      "decision_rule": ">=1 SUPPORTED; 0 FALSIFIED",
+      "verdict": "FALSIFIED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "KX",
+      "evidence_source": "track12_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H157",
+      "track": "Track XII",
+      "study": "vBW",
+      "statement": "At least 10 Anchor72 candidates pass >=5 of 7 evaluable non-exposure tiers",
+      "metric": "a72_5",
+      "observed_value": "24",
+      "decision_rule": ">=10 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track12_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

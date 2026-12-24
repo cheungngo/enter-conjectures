@@ -1,0 +1,41 @@
+{
+  "study_id": "REV001DvBR",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Contradiction ledger preserves >=10 structured cross-study tensions",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H142",
+      "track": "Track XI",
+      "study": "vBR",
+      "statement": "Contradiction ledger preserves >=10 structured cross-study tensions",
+      "metric": "n_ten",
+      "observed_value": "10",
+      "decision_rule": ">=10 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track11_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H149",
+      "track": "Track XI",
+      "study": "vBR",
+      "statement": "No contradiction is silently deleted to inflate positive graph coherence",
+      "metric": "no_del",
+      "observed_value": "True",
+      "decision_rule": "True SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track11_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

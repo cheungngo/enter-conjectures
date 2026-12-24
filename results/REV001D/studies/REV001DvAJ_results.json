@@ -1,0 +1,41 @@
+{
+  "study_id": "REV001DvAJ",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Human Protein Atlas live API profiles all 72 Anchor72 candidates",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H077",
+      "track": "Track VI",
+      "study": "vAJ",
+      "statement": "Human Protein Atlas live API profiles all 72 Anchor72 candidates",
+      "metric": "hpa_72",
+      "observed_value": "72",
+      "decision_rule": "==72 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track06_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H083",
+      "track": "Track VI",
+      "study": "vAJ",
+      "statement": "At least 5 Anchor72 candidates are flagged as immune/stromal composition-sensitive",
+      "metric": "comp_n",
+      "observed_value": "10",
+      "decision_rule": ">=5 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track06_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

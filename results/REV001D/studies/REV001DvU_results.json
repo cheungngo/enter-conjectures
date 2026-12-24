@@ -1,0 +1,67 @@
+{
+  "study_id": "REV001DvU",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "REV001C GSE6764 HCC modules replicate strongly in independent GSE25097 (r>=0.60)",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H045",
+      "track": "Track IV",
+      "study": "vU",
+      "statement": "REV001C GSE6764 HCC modules replicate strongly in independent GSE25097 (r>=0.60)",
+      "metric": "r_67_25",
+      "observed_value": "0.8317",
+      "decision_rule": ">=0.60 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track04_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H048",
+      "track": "Track IV",
+      "study": "vU",
+      "statement": "GSE25097 HCC vs Adjacent identifies >=8,000 DEGs",
+      "metric": "n_de25",
+      "observed_value": "13078",
+      "decision_rule": ">=8000 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track04_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H058",
+      "track": "Track IV",
+      "study": "vU",
+      "statement": "GSE25097 contains >=250 primary HCC tumor samples",
+      "metric": "n_hcc25",
+      "observed_value": "268",
+      "decision_rule": ">=250 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track04_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H059",
+      "track": "Track IV",
+      "study": "vU",
+      "statement": "GSE25097 contains >=200 adjacent non-tumor liver samples",
+      "metric": "n_adj25",
+      "observed_value": "243",
+      "decision_rule": ">=200 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track04_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

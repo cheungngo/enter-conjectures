@@ -1,0 +1,153 @@
+{
+  "study_id": "REV002CvE",
+  "title": "Genome-Wide Metabolic-Depression Genetic Covariance",
+  "track": "Track II",
+  "execution_grade": "E3",
+  "scientific_verdict": "PARTIAL",
+  "nordic_gwas_summary": {
+    "eoMDD": {
+      "n_snps_total": 8848589,
+      "n_gws_5e8": 332
+    },
+    "loMDD": {
+      "n_snps_total": 8820060,
+      "n_gws_5e8": 46
+    },
+    "allMDD": {
+      "n_snps_total": 8910578,
+      "n_gws_5e8": 4570
+    }
+  },
+  "metabolic_vs_mdd_covariance": {
+    "Fasting_Insulin": {
+      "allMDD": null,
+      "eoMDD": null,
+      "loMDD": null
+    },
+    "Fasting_Glucose": {
+      "allMDD": null,
+      "eoMDD": null,
+      "loMDD": null
+    },
+    "HbA1c": {
+      "allMDD": {
+        "n_clumped_snps": 91,
+        "effect_corr_r": 0.1918081635019966,
+        "p_corr": 0.0685474952470072,
+        "mean_z_product": 0.4270765066743351
+      },
+      "eoMDD": {
+        "n_clumped_snps": 91,
+        "effect_corr_r": -0.059118875760275386,
+        "p_corr": 0.5777670798332167,
+        "mean_z_product": -0.28409995516059394
+      },
+      "loMDD": {
+        "n_clumped_snps": 90,
+        "effect_corr_r": 0.2095075978915661,
+        "p_corr": 0.04749786823608192,
+        "mean_z_product": 1.3317739382774878
+      }
+    },
+    "BMI": {
+      "allMDD": {
+        "n_clumped_snps": 117,
+        "effect_corr_r": -0.14783997661393525,
+        "p_corr": 0.11167288493316438,
+        "mean_z_product": -2.772679169281
+      },
+      "eoMDD": {
+        "n_clumped_snps": 117,
+        "effect_corr_r": -0.07446074340345794,
+        "p_corr": 0.4249418228144968,
+        "mean_z_product": -0.8526830336110428
+      },
+      "loMDD": {
+        "n_clumped_snps": 117,
+        "effect_corr_r": -0.21020569521885332,
+        "p_corr": 0.02291860069610597,
+        "mean_z_product": -2.715099799089545
+      }
+    },
+    "WHR": {
+      "allMDD": {
+        "n_snps": 2,
+        "status": "INSUFFICIENT_INSTRUMENTS"
+      },
+      "eoMDD": {
+        "n_snps": 2,
+        "status": "INSUFFICIENT_INSTRUMENTS"
+      },
+      "loMDD": {
+        "n_snps": 2,
+        "status": "INSUFFICIENT_INSTRUMENTS"
+      }
+    },
+    "Triglycerides": {
+      "allMDD": {
+        "n_clumped_snps": 55,
+        "effect_corr_r": 0.2857150280188163,
+        "p_corr": 0.0344684749341926,
+        "mean_z_product": 8.154313471967043
+      },
+      "eoMDD": {
+        "n_clumped_snps": 55,
+        "effect_corr_r": 0.19894239486578066,
+        "p_corr": 0.14536282392207753,
+        "mean_z_product": 7.0046348749694705
+      },
+      "loMDD": {
+        "n_clumped_snps": 55,
+        "effect_corr_r": 0.22392773186488282,
+        "p_corr": 0.10028100895520335,
+        "mean_z_product": 2.297745656238436
+      }
+    },
+    "HDL_Cholesterol": {
+      "allMDD": {
+        "n_clumped_snps": 112,
+        "effect_corr_r": -0.04496672117751143,
+        "p_corr": 0.6377959677009069,
+        "mean_z_product": -1.4256933642946283
+      },
+      "eoMDD": {
+        "n_clumped_snps": 112,
+        "effect_corr_r": 0.0915939032507371,
+        "p_corr": 0.3368110970147412,
+        "mean_z_product": 1.5588485925531035
+      },
+      "loMDD": {
+        "n_clumped_snps": 111,
+        "effect_corr_r": -0.05796767658802801,
+        "p_corr": 0.5456293135225216,
+        "mean_z_product": -0.7366229868155335
+      }
+    },
+    "LDL_Cholesterol": {
+      "allMDD": {
+        "n_clumped_snps": 43,
+        "effect_corr_r": -0.2390906921024569,
+        "p_corr": 0.1225605804866687,
+        "mean_z_product": -3.1177134173288326
+      },
+      "eoMDD": {
+        "n_clumped_snps": 43,
+        "effect_corr_r": -0.0731635449009343,
+        "p_corr": 0.6410337731166801,
+        "mean_z_product": -1.02559569212843
+      },
+      "loMDD": {
+        "n_clumped_snps": 43,
+        "effect_corr_r": -0.2482906001320546,
+        "p_corr": 0.10839992720588422,
+        "mean_z_product": 0.6140688035598235
+      }
+    }
+  },
+  "eo_vs_lo_genomewide_z_correlation": {
+    "n_shared_thinned_snps": 596,
+    "z_score_corr_r": 0.905891085547448,
+    "p": 8.224229069258443e-224
+  },
+  "note": "Instrument-level harmonized genetic effect covariance across 8 metabolic traits and Nordic EO/LO/all-MDD; full LDSC requires external LD scores."
+}

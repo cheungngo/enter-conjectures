@@ -1,0 +1,67 @@
+{
+  "study_id": "REV001DvBZ",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Unified 9,216-slot atlas achieves >=75% observed coverage with zero bot_MISS->0 coercion",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "METHODOLOGY",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H154",
+      "track": "Track XII",
+      "study": "vBZ",
+      "statement": "Unified 9,216-slot atlas achieves >=75% observed coverage with zero bot_MISS->0 coercion",
+      "metric": "obs_p",
+      "observed_value": "91.88",
+      "decision_rule": ">=75 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track12_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H158",
+      "track": "Track XII",
+      "study": "vBZ",
+      "statement": "Confirmatory atlas coverage is strictly lower than observed coverage (honest 5-metric grading)",
+      "metric": "c_lt_o",
+      "observed_value": "50",
+      "decision_rule": ">0 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track12_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H159",
+      "track": "Track XII",
+      "study": "vBZ",
+      "statement": "Two-axis grader separates methodological rigor (Axis A) from finding evidence (Axis B)",
+      "metric": "two_ax",
+      "observed_value": "True",
+      "decision_rule": "True SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track12_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H160",
+      "track": "Track XII",
+      "study": "vBZ",
+      "statement": "All 160 prospectively registered hypotheses evaluate programmatically with zero hard-coded verdicts",
+      "metric": "n160",
+      "observed_value": "160",
+      "decision_rule": "==160 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track12_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

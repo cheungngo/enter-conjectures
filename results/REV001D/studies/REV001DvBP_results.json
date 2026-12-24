@@ -1,0 +1,67 @@
+{
+  "study_id": "REV001DvBP",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Typed NOC-KG integrates >=150 canonical nodes",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "METHODOLOGY",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H140",
+      "track": "Track XI",
+      "study": "vBP",
+      "statement": "Typed NOC-KG integrates >=150 canonical nodes",
+      "metric": "kg_n",
+      "observed_value": "169",
+      "decision_rule": ">=150 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track11_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H141",
+      "track": "Track XI",
+      "study": "vBP",
+      "statement": "Typed NOC-KG preserves >=20 explicit contradiction/confounding/reversal edges (AUD-D15)",
+      "metric": "kg_ce",
+      "observed_value": "24",
+      "decision_rule": ">=20 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track11_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H145",
+      "track": "Track XI",
+      "study": "vBP",
+      "statement": "Explicit provenance firewall flags non-independent cohort pairs (Caco-2, GSE28127)",
+      "metric": "prov_fw",
+      "observed_value": "2",
+      "decision_rule": ">=2 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track11_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H147",
+      "track": "Track XI",
+      "study": "vBP",
+      "statement": "NOC-KG exports valid GraphML and explicit topology audit JSON",
+      "metric": "gml_ok",
+      "observed_value": "True",
+      "decision_rule": "True SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track11_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

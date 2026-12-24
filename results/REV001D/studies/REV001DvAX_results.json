@@ -1,0 +1,54 @@
+{
+  "study_id": "REV001DvAX",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "TCGA-LIHC mutation-DE enrichment in GSE25097 survives precision adjustment (p < 0.05) (AUD-D08)",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "MIXED_CONCORDANCE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H099",
+      "track": "Track VIII",
+      "study": "vAX",
+      "statement": "TCGA-LIHC mutation-DE enrichment in GSE25097 survives precision adjustment (p < 0.05) (AUD-D08)",
+      "metric": "p_adj",
+      "observed_value": "0.1215",
+      "decision_rule": "<0.05 SUPPORTED; >=0.05 FALSIFIED",
+      "verdict": "FALSIFIED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "KX",
+      "evidence_source": "track08_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H100",
+      "track": "Track VIII",
+      "study": "vAX",
+      "statement": "Unadjusted TCGA-LIHC mutation-DE enrichment is significant in GSE25097 (p < 0.05)",
+      "metric": "p_unadj",
+      "observed_value": "0.008856",
+      "decision_rule": "<0.05 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track08_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H101",
+      "track": "Track VIII",
+      "study": "vAX",
+      "statement": "Precision adjustment attenuates the TCGA-LIHC DE odds ratio (OR_adj < OR_unadj)",
+      "metric": "or_drop",
+      "observed_value": "0.299",
+      "decision_rule": ">0 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track08_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

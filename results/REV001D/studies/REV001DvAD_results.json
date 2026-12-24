@@ -1,0 +1,54 @@
+{
+  "study_id": "REV001DvAD",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Promoter and gene-body methylation shifts correlate positively but imperfectly (0.10 <= r <= 0.80)",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H066",
+      "track": "Track V",
+      "study": "vAD",
+      "statement": "Promoter and gene-body methylation shifts correlate positively but imperfectly (0.10 <= r <= 0.80)",
+      "metric": "pb_r",
+      "observed_value": "0.4109",
+      "decision_rule": "0.1..0.8 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track05_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H067",
+      "track": "Track V",
+      "study": "vAD",
+      "statement": "Region-dependent methylation (body without promoter shift) occurs in >=5 Anchor72 genes",
+      "metric": "reg_n",
+      "observed_value": "7",
+      "decision_rule": ">=5 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track05_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H068",
+      "track": "Track V",
+      "study": "vAD",
+      "statement": "Cell-line inclusion preserves >0.90 rank correlation with primary HCC methylation",
+      "metric": "cl_r",
+      "observed_value": "0.9678",
+      "decision_rule": ">=0.90 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track05_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

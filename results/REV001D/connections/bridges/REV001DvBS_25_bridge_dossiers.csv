@@ -1,0 +1,26 @@
+bridge_id,connection,competing_explanation,epistemic_status,live_evidence
+BRIDGE-001,DDIT4 across experimental systems,General stress response,CONSERVED_IN_RODENT_WEAK_IN_HUMAN,0/6 LOBO; stress marker
+BRIDGE-002,COL1A1 across fibrosis and HCC,Stromal abundance,STROMAL_COMPOSITION_SENSITIVE,10.82x NPC/HC ratio; replicated fibrosis
+BRIDGE-003,NQO1 across rat and human disease,Broad oxidative stress,CONSERVED_STRESS_RESPONSE,Up in Rat (+3.36) & Human HCC
+BRIDGE-004,TOP2A across tumor stages,General proliferation,PROLIFERATION_ASSOCIATED,Conserved tumor cycle driver
+BRIDGE-005,PHGDH rat-human polarity reversal,Species/stage dependence,REPLICATED_SPECIES_REVERSAL,Rat +2.684 vs Human3 -1.998
+BRIDGE-006,CCL2 vs cellular composition,Immune-cell abundance,IMMUNE_COMPOSITION_SENSITIVE,Opposite direction in Human HCC
+BRIDGE-007,Persistent mouse expression & human cirrhosis,Generic inflammation,PARTIALLY_SUPPORTED,Shared chronic remodeling core
+BRIDGE-008,Persistent mouse expression & human HCC,Tumor-associated expression,PARTIALLY_SUPPORTED,Rat->Human partial r=0.359 ctrl MASLD
+BRIDGE-009,Human blood (GSE23919) vs epithelial NOC expression,Blood-specific transcription,HE3_UNLINKED_EXPOSURE,72/72 coverage; no subject urinary link
+BRIDGE-010,NHANES urinary NNAL & liver/WBC outcomes,Smoking confounding,HE2_BIOMONITORING_SUPPORTED,WBC p=3.42e-5 & GGT p=8.35e-3 adj smoking
+BRIDGE-011,DNA methylation (GSE60753) & persistent RNA,Disease remodeling,DUAL_CONTEXTUAL_SUBSET,Prom vs RNA r=-0.240; 4 dual anchors
+BRIDGE-012,TCGA mutation enrichment & HCC DE,Measurement precision bias,ATTENUATED_AFTER_ADJUSTMENT,AUD-D08 OR 1.684 -> 1.385 (p=0.122)
+BRIDGE-013,Spatial injury vs hepatic zonation,Normal tissue architecture,NORMAL_LOBULAR_DOMINANT,Zonation I (0.534) > Injury I (0.336)
+BRIDGE-014,Fibrosis neighborhoods & collagen expression,Tissue sampling differences,EXPLORATORY_REFERENCE_ONLY,6 external spatial cohorts verified
+BRIDGE-015,Mitochondrial expression across liver stages,Loss of differentiated hepatocytes,LINEAGE_COUPLED,Mito vs Hepatocyte r=0.907
+BRIDGE-016,ER stress across injury contexts,General proteotoxic stress,DIVERGENT_FROM_INJURY,ER vs Generic Injury r=-0.183
+BRIDGE-017,Expression variance & late persistence,Low precision / outliers,PARTIALLY_SUPPORTED,Variance-only class separated from TOST
+BRIDGE-018,AALE technology disagreement & isoforms,Measurement architecture,INCOMPATIBLE_ASSAY,3'DGE/microarray cannot resolve isoforms
+BRIDGE-019,Human HCC vs MASLD/NASH module agreement,Shared chronic liver disease,REPLICATED_OVERLAP,GSE25097 vs GSE135251 r=0.551
+BRIDGE-020,Late WT recovery vs statistical power,Failure to prove equivalence,PARTIAL_EQUIVALENCE_ONLY,38.47% TOST-equivalent vs 61.53% uncertain
+BRIDGE-021,Sex-concordant NNAL->WBC immune shift (NHANES),Unmeasured smoke intensity,DATA_DRIVEN_REPLICATED,"Male beta=0.0105, Female beta=0.0113"
+BRIDGE-022,GSE149614 donor-level vs cell-level pseudoreplication,Cell-count inflation,DATA_DRIVEN_METHODOLOGICAL,Donor sig=2 vs naive cell sig=6
+BRIDGE-023,GSE60753 cell-line exclusion stability,In vitro hypermethylation,DATA_DRIVEN_ROBUST,Primary vs +CellLine r=0.9678
+BRIDGE-024,GSE25097 healthy vs adjacent reference shift,Field cancerization / cirrhosis,DATA_DRIVEN_ROBUST,Healthy vs Adj module r=0.9474
+BRIDGE-025,ATF6 & LOXL2 unified TCGA-LIHC Anchor72 hits,Somatic passenger burden,DATA_DRIVEN_RECONCILED,Resolved AUD-D02 Track IV vs IX mismatch

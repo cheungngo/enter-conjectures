@@ -1,0 +1,28 @@
+{
+  "study_id": "REV001DvAE",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Primary HCC promoter methylation correlates inversely with human HCC RNA (r <= -0.15)",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H065",
+      "track": "Track V",
+      "study": "vAE",
+      "statement": "Primary HCC promoter methylation correlates inversely with human HCC RNA (r <= -0.15)",
+      "metric": "rm_r",
+      "observed_value": "-0.2403",
+      "decision_rule": "<=-0.15 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track05_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

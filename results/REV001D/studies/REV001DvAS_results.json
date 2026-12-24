@@ -1,0 +1,67 @@
+{
+  "study_id": "REV001DvAS",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Healthy metabolic zonation Moran's I exceeds injury remodeling Moran's I (ratio > 1.2x)",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H087",
+      "track": "Track VII",
+      "study": "vAS",
+      "statement": "Healthy metabolic zonation Moran's I exceeds injury remodeling Moran's I (ratio > 1.2x)",
+      "metric": "zon_rat",
+      "observed_value": "1.59",
+      "decision_rule": ">1.2 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track07_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H096",
+      "track": "Track VII",
+      "study": "vAS",
+      "statement": "NDMA spatial Moran's I exceeds Saline Moran's I by >=2x (descriptive)",
+      "metric": "mi_rat",
+      "observed_value": "5.66",
+      "decision_rule": ">=2.0 EXPLORATORY_ONLY",
+      "verdict": "EXPLORATORY_ONLY",
+      "axis_a_rigor": "C",
+      "axis_b_evidence": "K4",
+      "evidence_source": "track07_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H097",
+      "track": "Track VII",
+      "study": "vAS",
+      "statement": "Metabolic zonation median Moran's I exceeds 0.40 under NDMA (descriptive)",
+      "metric": "zon_mi",
+      "observed_value": "0.5341",
+      "decision_rule": ">=0.40 EXPLORATORY_ONLY",
+      "verdict": "EXPLORATORY_ONLY",
+      "axis_a_rigor": "C",
+      "axis_b_evidence": "K4",
+      "evidence_source": "track07_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H098",
+      "track": "Track VII",
+      "study": "vAS",
+      "statement": "Injury remodeling median Moran's I exceeds 0.25 under NDMA (descriptive)",
+      "metric": "inj_mi",
+      "observed_value": "0.3364",
+      "decision_rule": ">=0.25 EXPLORATORY_ONLY",
+      "verdict": "EXPLORATORY_ONLY",
+      "axis_a_rigor": "C",
+      "axis_b_evidence": "K4",
+      "evidence_source": "track07_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

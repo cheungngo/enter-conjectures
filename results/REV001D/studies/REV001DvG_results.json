@@ -1,0 +1,44 @@
+{
+  "study_id": "REV001DvG",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Individual-level urinary nitrosamine values are publicly linked in GSE23919 GSM metadata",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "BOT_MISS",
+  "bot_miss_tokens": [
+    "REV001D-H013:g23_linked",
+    "REV001D-H014:g23_mn"
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H013",
+      "track": "Track II",
+      "study": "vG",
+      "statement": "Individual-level urinary nitrosamine values are publicly linked in GSE23919 GSM metadata",
+      "metric": "g23_linked",
+      "observed_value": "False",
+      "decision_rule": "True SUPPORTED; False INCONCLUSIVE_BOT_MISS",
+      "verdict": "INCONCLUSIVE_BOT_MISS",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track02_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H014",
+      "track": "Track II",
+      "study": "vG",
+      "statement": "Public micronucleus measurements are linked to individual GSE23919 GSMs",
+      "metric": "g23_mn",
+      "observed_value": "False",
+      "decision_rule": "True SUPPORTED; False INCONCLUSIVE_BOT_MISS",
+      "verdict": "INCONCLUSIVE_BOT_MISS",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track02_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

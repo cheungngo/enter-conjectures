@@ -1,0 +1,54 @@
+{
+  "study_id": "REV001DvAI",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "GSE149614 profiles >=50,000 human HCC single cells across 10 donors",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H075",
+      "track": "Track VI",
+      "study": "vAI",
+      "statement": "GSE149614 profiles >=50,000 human HCC single cells across 10 donors",
+      "metric": "sc_cells",
+      "observed_value": "71915",
+      "decision_rule": ">=50000 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track06_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H076",
+      "track": "Track VI",
+      "study": "vAI",
+      "statement": "GSE149614 includes >=8 independent human HCC donors",
+      "metric": "sc_donors",
+      "observed_value": "10",
+      "decision_rule": ">=8 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track06_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H079",
+      "track": "Track VI",
+      "study": "vAI",
+      "statement": "Naive cell-level testing flags more cell-type shifts than donor-level testing (pseudoreplication)",
+      "metric": "pseudo",
+      "observed_value": "4",
+      "decision_rule": ">=0 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track06_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

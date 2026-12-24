@@ -1,0 +1,54 @@
+{
+  "study_id": "REV001DvAK",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "COL1A1 shows >=5x stronger DEN induction in Non-Parenchymal/Stromal cells vs Hepatocytes",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "MIXED_CONCORDANCE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H073",
+      "track": "Track VI",
+      "study": "vAK",
+      "statement": "COL1A1 shows >=5x stronger DEN induction in Non-Parenchymal/Stromal cells vs Hepatocytes",
+      "metric": "col_rat",
+      "observed_value": "10.82",
+      "decision_rule": ">=5.0 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track06_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H074",
+      "track": "Track VI",
+      "study": "vAK",
+      "statement": "COL1A1 is primarily hepatocyte-intrinsic (NPC/HC ratio < 2.0)",
+      "metric": "col_hep",
+      "observed_value": "10.82",
+      "decision_rule": "<2.0 SUPPORTED; >=2.0 FALSIFIED",
+      "verdict": "FALSIFIED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "KX",
+      "evidence_source": "track06_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H081",
+      "track": "Track VI",
+      "study": "vAK",
+      "statement": "COL1A1 Hepatocyte log2FC in GSE63726 remains weak (<0.20)",
+      "metric": "col_hc",
+      "observed_value": "0.0814",
+      "decision_rule": "<0.20 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track06_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

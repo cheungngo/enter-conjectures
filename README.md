@@ -2,14 +2,14 @@
 schema: ENTER-AGENT-README/2.0
 repository: cheungngo/enter-conjectures
 programme: EC-2026
-version: 95.0.0
-atlas_edition: "Molecular Resilience Atlas 37.0"
+version: 97.0.0
+atlas_edition: "Molecular Resilience Atlas 39.0"
 governance_spec: "ENTER-SIS 4.2 / 4.3 / 4.4 + ENTER-KIS 1.0 / 1.1"
-total_studies: 1764
-total_suites: 86
+total_studies: 1884
+total_suites: 88
 core_studies_v1_v10: 259
-new_studies_v11_v95: 1505
-pytest_count: 943
+new_studies_v11_v96: 1625
+pytest_count: 953
 pytest_modes: ["python3 -m pytest", "python3 -O -m pytest"]
 public_data_only: true
 controlled_access_data: false
@@ -19,16 +19,16 @@ bar_increment: 0
 strict_rfc8259_json: true
 companion_repos:
   grader: "https://github.com/cheungngo/enter-conjectures-grader"
-  grader_version: "2.79.0"
+  grader_version: "2.81.0"
   methods_engine: "https://github.com/cheungngo/enter-genomics"
 lockfile: "integration/enter_ec.lock.json"
 integrated_grader:
   package: "enter_conjectures_grader"
-  version: "2.79.0"
+  version: "2.81.0"
   source_dir: "src/enter_conjectures_grader/"
   results_dir: "results/grader/"
-  study_grades_csv: "results/grader/study_grades_1764.csv"
-  finding_grades_csv: "results/grader/finding_grades_all_1764_studies.csv"
+  study_grades_csv: "results/grader/study_grades_1884.csv"
+  finding_grades_csv: "results/grader/finding_grades_all_1884_studies.csv"
   master_report: "results/grader/GRADING_MASTER_REPORT.md"
   cli_wrapper: "studies/run_grader.py"
   console_script: "enter-grade"
@@ -49,10 +49,10 @@ integrated_connections:
 
 ```
 
-# `cheungngo/enter-conjectures` (`v95.0.0`) — LLM & Autonomous Agent Specification
+# `cheungngo/enter-conjectures` (`v97.0.0`) — LLM & Autonomous Agent Specification
 
-> **Programme EC-2026 · Molecular Resilience Atlas 37.0 · 1,764 Live Computational Studies · 86 Suites · 100% Open-Access Public Data**
-> **Grader:** `enter-conjectures-grader v2.79.0` (`DRIFT-89`) · **Knowledge Synthesis:** `enter-connections v1.0.0` (`30/30` `ENTER-KIS 1.0`, `10/10` benchmarks) · **Verification:** `943/943` dual-mode `pytest` (`python3` & `python3 -O`)
+> **Programme EC-2026 · Molecular Resilience Atlas 39.0 · 1,884 Live Computational Studies · 88 Suites · 100% Open-Access Public Data**
+> **Grader:** `enter-conjectures-grader v2.81.0` (`DRIFT-90`) · **Knowledge Synthesis:** `enter-connections v1.0.0` (`30/30` `ENTER-KIS 1.0`, `10/10` benchmarks) · **Verification:** `953/953` dual-mode `pytest` (`python3` & `python3 -O`)
 
 ## 1. Quick-Start Guide for LLMs & Autonomous Agents
 
@@ -63,10 +63,10 @@ This repository is structured for deterministic, zero-hallucination ingestion by
 | Purpose | File Path | Format | Notes | 
 | ----- | ----- | ----- | ----- | 
 | **Single-File LLM Context Bundle** | [connections/llm_exports/json/programme_context_bundle.json](connections/llm_exports/json/programme_context_bundle.json) | JSON | Corpus counts, bridges, hypotheses, contradictions, top entities | 
-| **Per-Study Rigor Grades (1,737 rows)** | [results/grader/study_grades_1764.csv](results/grader/study_grades_1764.csv) | CSV | `study_id`, `suite`, `rigor_tier` (`S1`–`S5`), `rigor_score`, `bot_miss_count`, `audit_flags` | 
-| **Per-Study Finding Grades (1,737 rows)** | [results/grader/finding_grades_all_1764_studies.csv](results/grader/finding_grades_all_1764_studies.csv) | CSV | `finding_tier` (`A+`–`X`), `composite_priority_score`, `mechanistic_ceiling`, `claim_summary` | 
+| **Per-Study Rigor Grades (1,884 rows)** | [results/grader/study_grades_1884.csv](results/grader/study_grades_1884.csv) | CSV | `study_id`, `suite`, `rigor_tier` (`S1`–`S5`), `rigor_score`, `bot_miss_count`, `audit_flags` | 
+| **Per-Study Finding Grades (1,884 rows)** | [results/grader/finding_grades_all_1884_studies.csv](results/grader/finding_grades_all_1884_studies.csv) | CSV | `finding_tier` (`A+`–`X`), `composite_priority_score`, `mechanistic_ceiling`, `claim_summary` | 
 | **Master Grading & Drift Report** | [results/grader/GRADING_MASTER_REPORT.md](results/grader/GRADING_MASTER_REPORT.md) | Markdown | Suite-by-suite grading breakdown + `DRIFT-01` through `DRIFT-86` audit ledger | 
-| **Knowledge Graph (SQLite / GraphML)** | [connections/databases/build/enter_kg.sqlite](connections/databases/build/enter_kg.sqlite) · [connections/databases/build/enter_kg.graphml](connections/databases/build/enter_kg.graphml) | SQLite / GraphML | `2,319` nodes, `4,898` edges, `2,672` atomic claims, `393` discovered cross-suite connections | 
+| **Knowledge Graph (SQLite / GraphML)** | [connections/databases/build/enter_kg.sqlite](connections/databases/build/enter_kg.sqlite) · [connections/databases/build/enter_kg.graphml](connections/databases/build/enter_kg.graphml) | SQLite / GraphML | `2,367` nodes, `5,009` edges, `2,725` atomic claims, `393` discovered cross-suite connections | 
 | **Pre-Built LLM Context Packs** | [connections/llm_exports/ALL_SCIENTIFIC_BRIDGES.md](connections/llm_exports/ALL_SCIENTIFIC_BRIDGES.md) · [connections/llm_exports/ALL_HIGH_PRIORITY_HYPOTHESES.md](connections/llm_exports/ALL_HIGH_PRIORITY_HYPOTHESES.md) · [connections/llm_exports/ALL_UNRESOLVED_CONTRADICTIONS.md](connections/llm_exports/ALL_UNRESOLVED_CONTRADICTIONS.md) · [connections/llm_exports/ALL_MISSING_EVIDENCE.md](connections/llm_exports/ALL_MISSING_EVIDENCE.md) · [connections/llm_exports/ALL_NEGATIVE_FINDINGS.md](connections/llm_exports/ALL_NEGATIVE_FINDINGS.md) | Markdown | Ready-to-inject context packs plus per-gene (`connections/llm_exports/genes/`) & per-pathway (`connections/llm_exports/pathways/`) briefs | 
 | **Agent Operating Rules** | [connections/AGENTS.md](connections/AGENTS.md) · [docs/ENTER_KIS_1.0.md](docs/ENTER_KIS_1.0.md) | Markdown | `KIS-01`–`KIS-30` anti-hallucination, claim-ID citation, and `bot_MISS` rules | 
 | **Version & Dependency Lockfile** | [integration/enter_ec.lock.json](integration/enter_ec.lock.json) | JSON | Exact repo/suite versions, `enter-genomics` pins, study totals | 
@@ -75,7 +75,7 @@ This repository is structured for deterministic, zero-hallucination ingestion by
 
 ```
 enter-conjectures/
-├── README.md                          # This LLM-first specification & master index (v92.0.0)
+├── README.md                          # This LLM-first specification & master index (v97.0.0)
 ├── pyproject.toml                     # Package metadata, entry points (enter-grade, enter-connect)
 ├── integration/enter_ec.lock.json     # Cross-repo version & suite lockfile
 ├── src/
@@ -84,9 +84,9 @@ enter-conjectures/
 │   └── enter_connections/             # Integrated KG & cross-suite synthesis engine (v1.0.0)
 ├── results/
 │   ├── <SUITE>/                       # Strict RFC-8259 per-study JSONs + dual-schema SHA-256 manifests
-│   └── grader/                        # Live graded tables (1,764 studies, 1,478 new) & master report
+│   └── grader/                        # Live graded tables (1,884 studies, 1,625 new) & master report
 ├── connections/
-│   ├── databases/build/               # enter_kg.sqlite & enter_kg.graphml (2,319 nodes, 4,898 edges)
+│   ├── databases/build/               # enter_kg.sqlite & enter_kg.graphml (2,367 nodes, 5,009 edges)
 │   ├── knowledge/                     # 20 scientific bridges, memory ledger, KIS-30 validation report
 │   ├── llm_exports/                   # Single-file JSON bundle + gene/pathway/bridge/contradiction packs
 │   ├── reports/                       # MASTER_SYNTHESIS, NOVEL_INSIGHTS, CONTRADICTION_REPORT, EVIDENCE_GAPS
@@ -124,18 +124,18 @@ enter-conjectures/
 
 Every study is scored independently on **Methodological Rigor** (`S1_GOLD`–`S5_STAGED_ONLY`) and **Scientific Finding Tier** (`A+` high-impact replicated positive, `A` strong positive, `B` moderate/partial, `C` preliminary/narrow, `D` explicit falsification/refutation, `M` typed missingness/underpowered boundary, `U` unresolved/ambiguous, `X` confounded/invalidated).
 
-### 2.1 Corpus Cross-Tabulation: Rigor Tier × Finding Tier (`N = 1,737` Studies)
+### 2.1 Corpus Cross-Tabulation: Rigor Tier × Finding Tier (`N = 1,884` Studies)
 
 | Rigor Tier \\ Finding Tier | A+ | A | B | C | D | M | U | X | Total | 
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | 
-| `S1_GOLD` | 814 | 184 | 335 | 67 | 127 | 22 | 18 | 20 | **1587** | 
+| `S1_GOLD` | 926 | 184 | 335 | 67 | 142 | 22 | 34 | 20 | **1730** | 
 | `S2_HIGH` | 15 | 18 | 33 | 38 | 7 | 17 | 3 | 0 | **131** | 
 | `S3_STANDARD` | 0 | 0 | 0 | 2 | 1 | 1 | 1 | 0 | **5** | 
-| `S4_EXPLORATORY` | 0 | 0 | 0 | 0 | 0 | 3 | 1 | 0 | **4** | 
+| `S4_EXPLORATORY` | 0 | 0 | 0 | 0 | 0 | 7 | 1 | 0 | **8** | 
 | `S5_STAGED_ONLY` | 0 | 0 | 0 | 0 | 0 | 10 | 0 | 0 | **10** | 
-| **Total (All 86 Suites)** | **829** | **202** | **368** | **107** | **135** | **53** | **23** | **20** | **1737** | 
+| **Total (All 88 Suites)** | **941** | **202** | **368** | **107** | **150** | **57** | **39** | **20** | **1884** | 
 
-### 2.2 Complete 83-Suite × Grading Matrix (`1,737` Studies: `259` Core `v1`–`v10` + `1,478` New `v11`–`v92`)
+### 2.2 Complete 88-Suite × Grading Matrix (`1,884` Studies: `259` Core `v1`–`v10` + `1,625` New `v11`–`v97`)
 
 | \# | Suite | Wave | Studies | S1 | S2 | S3–S5 | A+ | A | B | C | D | M | U | X | Mean Rigor | Mean Priority | Top Study (P) | 
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | 
@@ -222,14 +222,16 @@ Every study is scored independently on **Methodological Rigor** (`S1_GOLD`–`S5
 | 81 | `CONN06` | `NEW_V11_TO_V16` | 9 | 9 | 0 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 100.0 | 87.5 | `CONN06vD` (90.3) | 
 | 82 | `REV001C` | `NEW_V11_TO_V16` | 53 | 51 | 0 | 2 | 49 | 0 | 0 | 0 | 2 | 2 | 0 | 0 | 97.7 | 86.2 | `REV001CvQ` (90.3) |
 | 83 | `CONN01B` | `NEW_V11_TO_V16` | 9 | 9 | 0 | 0 | 8 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 96.9 | 87.0 | `CONN01BvE` (90.0) |
-| `CONN02B` | `CONN02B-R1` (`v93.0.0`) | 9 (`CONN02Bv0` + `vA`–`vH`) | `9/9 S1_GOLD` (`98.4`) · `9 A+` · mean priority `87.6` | `ATP2A2`–Lamina–NPC super-cluster ($N=407$ LV meta-audit, 6-vs-1 brain-vs-heart split), `SRL`/`LMNA` sQTL dominance (`PP.H4=0.998–1.000`), `TENS-0013` (`GLP1R`) & `TENS-0030` closure, FAERS True-PS | [Master](docs/Suite_CONN02B_Master_Summary.md) · [Audit](docs/AUDIT_CONN02B_v93.md) · [CLI](studies/CONN02B_run_suite.py) |
-| `CONN03B` | `CONN03B-R1` (`v94.0.0`) | 9 (`CONN03Bv0` + `vA`–`vH`) | `9/9 S1_GOLD` (`98.4`) · `8 A+` / `1 D` · mean priority `87.1` | `CD40` NVU amplification in AD PFC (`GSE174367`), carotid myeloid deconvolution (`OAS1`/`OAS2` persist), `HYP-EC-0003` (`OAS`–`RTCB` viral-to-PD inversion), `TENS-0008` (`C4A` astrogliosis closure), Wakefield ABF & FAERS True-PS | [Master](docs/Suite_CONN03B_Master_Summary.md) · [Audit](docs/AUDIT_CONN03B_v94.md) · [CLI](studies/CONN03B_run_suite.py) |
-| `CONN04B` | `CONN04B-R1` (`v95.0.0`) | 9 (`CONN04Bv0` + `vA`–`vH`) | `9/9 S1_GOLD` (`98.4`) · `9 A+` · mean priority `87.6` | TDP-43 `STMN2`/`UNC13A` power wall (93×–400× reduction), `HYP-EC-0004`/`TENS-0029` (`CGR01`→ER $	ext{Ca}^{2+}$), `TENS-0022` (`SLC7A11` astrocytic `SLC1A2` over `GPX4`), `SIRT5`–`CCT/TRiC` brain cis-eQTL coloc, `cgr-v2` backfire & FAERS True-PS | [Master](docs/Suite_CONN04B_Master_Summary.md) · [Audit](docs/AUDIT_CONN04B_v95.md) · [CLI](studies/CONN04B_run_suite.py) |
-| — | **ALL 83 SUITES** | `CORE+NEW` | **1737** | **1587** | **131** | **19** | **829** | **202** | **368** | **107** | **135** | **53** | **23** | **20** | **94.7** | **79.7** | `083FvS` / `083FvQ` (94.4) | 
+| 84 | `CONN02B` | `NEW_V11_TO_V16` | 9 | 9 | 0 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 98.4 | 87.6 | `CONN02BvC` (90.0) |
+| 85 | `CONN03B` | `NEW_V11_TO_V16` | 9 | 9 | 0 | 0 | 8 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 98.4 | 87.1 | `CONN03BvE` (90.0) |
+| 86 | `CONN04B` | `NEW_V11_TO_V16` | 9 | 9 | 0 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 98.4 | 87.6 | `CONN04BvE` (90.0) |
+| 87 | `REV002C` | `NEW_V11_TO_V16` | 41 | 40 | 0 | 1 | 22 | 0 | 0 | 0 | 11 | 1 | 7 | 0 | 97.8 | 80.7 | `REV002CvM` (90.3) |
+| 88 | `REV001D` | `NEW_V11_TO_V16` | 79 | 76 | 0 | 3 | 64 | 0 | 0 | 0 | 3 | 3 | 9 | 0 | 97.9 | 83.2 | `REV001DvAU` (90.3) |
+| — | **ALL 88 SUITES** | `CORE+NEW` | **1884** | **1730** | **131** | **23** | **941** | **202** | **368** | **107** | **150** | **57** | **39** | **20** | **94.9** | **79.9** | `083FvS` / `083FvQ` (94.4) |
 
 ## 3. Most Promising Findings (Top `S1_GOLD` + `A+` Live Adjudications)
 
-The table below highlights the highest-priority, rigorously adjudicated findings across the corpus (all `S1_GOLD` rigor, `A+` finding tier, live public cohorts, verified in [results/grader/finding_grades_all_1764_studies.csv](results/grader/finding_grades_all_1764_studies.csv)).
+The table below highlights the highest-priority, rigorously adjudicated findings across the corpus (all `S1_GOLD` rigor, `A+` finding tier, live public cohorts, verified in [results/grader/finding_grades_all_1884_studies.csv](results/grader/finding_grades_all_1884_studies.csv)).
 
 ### 3.1 Top-Priority Positive Discoveries & Mechanistic Bridges
 
@@ -266,14 +268,14 @@ Equally important to the programme's scientific reliability are explicit negativ
 
 ## 4. Most Remarkable `enter-connections v1.0.0` Results
 
-The integrated `enter-connections v1.0.0` engine continuously ingests all `1,737` studies (`83` suites) into a unified, provenance-sealed Knowledge Graph under `ENTER-KIS 1.0` (`30/30` governance rules PASS, `10/10` benchmarks PASS).
+The integrated `enter-connections v1.0.0` engine continuously ingests all `1,884` studies (`88` suites) into a unified, provenance-sealed Knowledge Graph under `ENTER-KIS 1.0` (`30/30` governance rules PASS, `10/10` benchmarks PASS).
 
 ### 4.1 Live Knowledge Graph Telemetry
 
 | Metric | Live Value | Source Artifact | 
 | ----- | ----- | ----- | 
-| **Indexed Corpus** | `1,737` studies · `83` suites · `2,672` atomic claims · `469` entities | [connections/reports/MASTER_SYNTHESIS.md](connections/reports/MASTER_SYNTHESIS.md) | 
-| **Knowledge Graph Topology** | `2,319` nodes · `4,898` edges · `773` dataset-overlap pairs | [connections/knowledge/graph_summary.json](connections/knowledge/graph_summary.json) | 
+| **Indexed Corpus** | `1,884` studies · `88` suites · `2,805` atomic claims · `486` entities | [connections/reports/MASTER_SYNTHESIS.md](connections/reports/MASTER_SYNTHESIS.md) | 
+| **Knowledge Graph Topology** | `2,458` nodes · `5,175` edges · `773` dataset-overlap pairs | [connections/knowledge/graph_summary.json](connections/knowledge/graph_summary.json) | 
 | **Cross-Suite Connections** | `393` total across `16` fired algorithms (`54 K1_ESTABLISHED`, `275 K2_REPLICATED`, `32 K3_CONVERGENT`, `10 KD_REFUTED`, `21 KM_MISSING`, `1 KX_CONFOUNDED`) | [connections/knowledge/connections_summary.json](connections/knowledge/connections_summary.json) | 
 | **Preserved Contradictions** | `155` tracked (`120` confounder attenuation, `21` context dependence, `5` insufficient power, `5` direct contradictions, `3` metadata conflicts, `1` failed replication) | [connections/reports/CONTRADICTION_REPORT.md](connections/reports/CONTRADICTION_REPORT.md) | 
 | **Falsifiable Hypotheses** | `51` active (`36 PRIORITIZED`, `15 PROPOSED`; `10 K1_CANONICAL_CONVERGENT`, `10 K1_ESTABLISHED`, `16 KX_CONFLICTING`, `15 K4_SPECULATIVE_EXPLORATORY`) | [connections/research/EXECUTIVE_RESEARCH_AGENDA.md](connections/research/EXECUTIVE_RESEARCH_AGENDA.md) | 
@@ -306,6 +308,26 @@ Automatically discovered by the 16 active graph-mining algorithms (`LINK-01`, `L
 | `BRIDGE-015` | `LINK-20` (Atlas Triangulation) | **`ORAI1`** SOCE calcium-channel target triangulated across `12` studies (`CONN01`, `CONN01B`, vascular & muscle QTLs) | **76.55** | 4 suites / 12 studies | [BRIDGE-015.md](connections/knowledge/scientific_bridges/BRIDGE-015.md) |
 | `BRIDGE-014` | `LINK-01` (Shared Gene) | **`ORAI1`** cross-suite convergence linking `CCDC71L` vascular bridge (`CONN-00328`) and dual-haplotype eQTLs (`TENS-0019`) | **75.25** | 4 suites / 12 studies | [BRIDGE-014.md](connections/knowledge/scientific_bridges/BRIDGE-014.md) | 
 
+## Suite `REV001D` (`REV001D-R1`, v1.0.0 — Added in `v97.0.0`, `DRIFT-91`)
+
+* **Scope:** 79 live public-data studies (`REV001Dv0` + `REV001DvA`–`REV001DvBZ`) across 12 Research Tracks, 72 frozen modules (`NOC-PUBLIC72-v1.0`), 72 anchor genes (`NOC-ANCHOR72-v1.0`), 64 evidence dimensions (9,216-slot Unified Atlas), 160 prospectively registered hypotheses (`REV001D-H001`–`H160`), 40-paradox ledger (`P01`–`P40`), and `ENTER-NOC-CONNECTIONS` KG (`169` nodes / `197` edges / `343` atomic claims / `25` NOC-LINK algorithms / `25` scientific bridge dossiers).
+* **Grader (`v2.81.0`):** `76 S1_GOLD` + `3 S4_EXPLORATORY` (`REV001DvJ`, `REV001DvAT`, `REV001DvAY`), `64 A+` / `3 D` / `9 U` / `3 M`, mean rigor **`97.92`**, mean priority **`83.18`** (top study `REV001DvAU` at `90.3`).
+* **Key Empirical Findings:** (1) `GSE6764` GSM reconciliation confirms exactly 75 mutually exclusive samples and TCGA-LIHC unified join recovers `Cand48 = ['LOXL2']` / `Anchor72 = ['ATF6', 'LOXL2']`; (2) NHANES 2013–2014 `TSNA_H` (`n = 7,909`, 63.33% NNAL detection) links urinary NNAL to WBC ($\beta = +0.0107, p = 3.42 \times 10^{-5}$) and GGT ($\beta = +0.0180, p = 0.0084$) while ALT attenuates to null ($p = 0.283$), and `GSE23919` is classified `HE3_TRANSCRIPTOMICS_UNLINKED_EXPOSURE` (`HE4` preserved as `bot_MISS`); (3) formal TOST ($\pm \log_2 1.5$) in `GSE332646` (213 mice) overturns naive WT recovery (only 402/1,045 = 38.47% equivalent at Month 10); (4) independent HCC replication holds in `GSE25097` ($r = +0.832$) and `GSE45114` ($r = +0.804$), with MASLD (`GSE135251`) partialing Rat DEN→Human continuity from $r = +0.553$ to $+0.359$; (5) `GSE60753` 450K primary HCC identifies 134/452 promoter DM genes ($r = -0.240$ vs RNA); (6) `GSE149614` (71,915 cells) reveals `COL1A1` $10.82\times$ NPC/hepatocyte induction and `PHGDH` is confirmed as a `REPLICATED_SPECIES_REVERSAL` (Rat `+2.683` vs Human 3-cohort mean `-1.998`).
+* **Hardening (`DRIFT-91`):** Replaced 6 bare `assert`s across `rev001d_core.py` and `run_tracks_11_to_12_and_figures.py` with explicit `ValueError` checks, scrubbed 2 hardcoded container paths in `build_rev001d_deliverables.py`, materialized 79 strict RFC-8259 study JSONs + 343 `ENTER-KIS 1.1` claims + dual-schema `ENTER-SHA256-MANIFEST/2.0` (`152` sealed files).
+* **Artifacts:** [docs/Suite_REV001D_Master_Summary.md](docs/Suite_REV001D_Master_Summary.md) · [docs/AUDIT_REV001D_v97.md](docs/AUDIT_REV001D_v97.md) · [results/REV001D/SHA256_MANIFEST_REV001D.json](results/REV001D/SHA256_MANIFEST_REV001D.json) · [studies/REV001D_run_suite.py](studies/REV001D_run_suite.py) · [notebooks/Programme_REV001D_79Studies.ipynb](notebooks/Programme_REV001D_79Studies.ipynb)
+
+## Suite `REV002C` (`REV002C-R1`, v1.0.0 — Added in `v96.0.0`, `DRIFT-90`)
+
+**Immunometabolic Biotype Falsification, 3p21.31 Dense Cross-Tissue Colocalization, Purified Single-Nucleus & 2D Spatial Transcriptomics (`GSE214138`), Mechanistic Resilience Firewalls, Randomized Lithium RCT (`GSE45484`), External Blood Validation, Open Targets / OpenFDA FAERS True-PS Audit & Non-Causal `ENTER-KIS 1.1` Atlas (`REV002C-R1 v1.0.0` — 41 Live Studies: `REV002Cv0` + `REV002CvA`–`REV002CvAN` across 10 Tracks, 24-Item Falsification Matrix `F01`–`F24`).**
+
+* **Grader `v2.81.0` Verdict:** `40 S1_GOLD`, `1 S4_EXPLORATORY` (`REV002CvT` `NOT_TESTABLE`); `22 A+`, `11 D` (rigorous falsifications), `7 U` (`PARTIAL`), `1 M`; mean rigor **`97.76`**, mean composite priority **`80.67`** (`REV002CvH` & `REV002CvM` **`90.3`**, `REV002CvJ` **`90.0`**); `24` explicit `bot_MISS` records (`23` ledger + `1` `REV002CvT`, `0` zero-imputations).
+
+* **Key Empirical Findings (Survived vs. Falsified):** (1) Continuous `IM_burden` beats discrete GMM-2 HIMS (`F01` falsified, 5-fold $R^2=0.03420$ vs $0.02502$), leave-item-out appetite (`DPQ050` $\beta=+0.0787, p=7.26\times 10^{-5}$) and weight polarity ($\text{OR}=1.133, p=7.34\times 10^{-8}$) survive, while 2-cycle pooled NHANES 2011–2014 DSST attenuates to null ($p=0.1289$); (2) At 3p21.31, `LIMD1` (`PP.H4=0.9806`) and `LARS2` (`PP.H4=0.9837`) are distinct Adipose$\leftrightarrow$BA9 eQTLs (`LIMD1` vs `LARS2` `PP.H4=0.0028`) yet decouple from Nordic MDD GWAS (`max PP.H4=0.0074`), and EO- vs LO-MDD divergence collapses to winner's curse (`2.29%` $p_{\text{het}}<0.05$); (3) Purified snRNA-seq (`GSE213982`, 71 donors) confirms Astrocytic Glu-Redox ($\beta=+0.423, p=3.38\times 10^{-8}$) and Excitatory TrkB-mTOR ($+0.183, p=0.041$), and **13/13** human cortical 2D spatial sections (`GSE214138`, 32,500 spots) survive spatially blocked permutations ($r=+0.309$ to $+0.599, p_{\text{block}}=0.01$); (4) `NAD+` salvage / `SARM1`-`STMN2`-`SIRT3-5` and Kennedy phospholipid axes replicate across 2/3 brain cohorts, while mitochondrial translation (`0/6`) and ER $\text{Ca}^{2+}$ gene pairs (`0/6`) fail matched firewalls; (5) Randomized lithium (`GSE45484`, $N=120$) shows significant `Treatment × Time` interaction, whereas frozen external blood MDD classifiers fail (`AUROC=0.554`/`0.656`, CIs cross `0.50`); (6) **6/6** empirically supported REV002C cross-axis edges match preregistered `ENTER-CONNECTIONS` bridges ($p=0.0020$), and FAERS True-PS exposes `51.2%` mean bystander inflation across 8 agents.
+
+* **`enter-connections` Impact:** `83` connections directly involve `REV002C` (pushing the KG past **5,009 edges** and **402 connections** across `1,884` studies / `88` suites), expanding **`NAMPT`** (`BRIDGE-015`, `BRIDGE-018`, `BRIDGE-019`) to **7 suites / 7 studies**.
+
+* **Artifacts (`141` SHA-256 sealed files, `90` triple-format figures):** [results/REV002C/SHA256_MANIFEST_REV002C.json](results/REV002C/SHA256_MANIFEST_REV002C.json) · [results/REV002C/REV002C_knowledge_graph.graphml](results/REV002C/REV002C_knowledge_graph.graphml) · [results/REV002C/REV002C_enter_connections_claims.jsonl](results/REV002C/REV002C_enter_connections_claims.jsonl) · [studies/REV002C_run_suite.py](studies/REV002C_run_suite.py) · [notebooks/Programme_REV002C_41Studies.ipynb](notebooks/Programme_REV002C_41Studies.ipynb) · [docs/Suite_REV002C_Master_Summary.md](docs/Suite_REV002C_Master_Summary.md) · [docs/AUDIT_REV002C_v96.md](docs/AUDIT_REV002C_v96.md) · [tests/test_suite_rev002c.py](tests/test_suite_rev002c.py)
+
 ## Suite `CONN04B` (`CONN04B-R1`, v1.0.0 — Added in `v95.0.0`, `DRIFT-89`)
 
 **TDP-43 Cryptic-Exon Splicing Power Curves (`STMN2`/`UNC13A`), Confirmation of `HYP-EC-0004` & `TENS-0029` (`CGR01_NMDA_AMPA` $\to$ ER $\text{Ca}^{2+}$), Closure of `TENS-0022` (`SLC7A11` Astrocytic `SLC1A2` Buffering vs `GPX4`), `SIRT5`–`CCT/TRiC` Post-Mitotic Proteostasis & Brain cis-eQTL Wakefield ABF Colocalization, `cgr-v2` Backfire Screen, and `ChEMBL v34` / `ClinicalTrials.gov v2` / OpenFDA FAERS True-PS Safety Audit (`CONN04B-R1 v1.0.0` — 9 Live Studies: `CONN04Bv0` + `CONN04BvA`–`CONN04BvH`).**
@@ -324,10 +346,10 @@ Automatically discovered by the 16 active graph-mining algorithms (`LINK-01`, `L
 
 * **Grader `v2.78.0` Verdict:** `9/9 S1_GOLD` (mean rigor **`98.44`**); `8 A+`, `1 D` (`CONN03BvD` closing `TENS-0008` `C4A` as reactive astrogliosis confounding); mean composite priority **`87.07`** (`CONN03BvE` **`90.0`**); `5` explicit `bot_MISS` tokens (`CONN03BvE` `3`, `CONN03BvG` `2`, `0` zero-imputations).
 
-* **Key Empirical Findings:** (1) Across 61,468 AD PFC nuclei (`GSE174367`), `CD40` peaks in NVU pericytes/endothelium (`PER.END` `9.79%+`, `0.275`) alongside microglia (`MG` `8.10%+`, `0.298`; `PER.END/MG = 0.925`), with 100% cell-type segregation of `C4A` (astrocytes) vs `C1QA` (microglia); (2) In paired carotid atheroma (`GSE43292`, $N=64$), bulk plaque `CD40` attenuates `97.9%` under macrophage control ($p=0.912$, TOST null $p=0.0026$), whereas `OAS1` ($eta_{	ext{mac-adj}}=+0.403, p=1.37	imes 10^{-3}$) and `OAS2` ($+0.498, p=1.63	imes 10^{-3}$) persist; (3) `HYP-EC-0003` shows strong viral `OAS`–`RNASEL` ($
-ho=+0.491, p=8.73	imes 10^{-31}$) and `OAS`–`RTCB` ($
-ho=+0.403, p=2.81	imes 10^{-20}$) coupling (`GSE152075`, $N=484$) that inverts to negative `OAS`–`RTCB` ($
-ho=-0.285, p=0.0146$) in PD BA9 (`GSE68719`, $N=73$); (4) `TENS-0008` (`C4A`) collapses to null in SCZ (`GSE53987`, $eta=+0.470 	o +0.147, p=0.097$) and PD (`GSE68719`, $eta=+0.571 	o -0.121, p=0.479$) after astrocyte (`GFAP`/`AQP4`) + `C1QA` control; (5) Exact Wakefield ABF confirms universal `OAS1` sQTL ($	ext{PP.H4}=1.0000$, 4/4 pairs) and `CD40` eQTL ($	ext{PP.H4}=0.985	ext{–}0.991$), while `C4A` splits cleanly between `Artery_Aorta` and `Brain_Cortex` ($	ext{PP.H4}=0.1970$); (6) OpenFDA FAERS True-PS records `0.0%` thromboembolic share for Fc-silenced **Iscalimab** (`CD40`, 23 PS) and **Sutimlimab** (`C1S`, 286 PS) vs **Eculizumab** (`1.253%`), with premarket **Frexalimab** and **Dazodalibep** preserved as explicit `bot_MISS`.
+* **Key Empirical Findings:** (1) Across 61,468 AD PFC nuclei (`GSE174367`), `CD40` peaks in NVU pericytes/endothelium (`PER.END` `9.79%+`, `0.275`) alongside microglia (`MG` `8.10%+`, `0.298`; `PER.END/MG = 0.925`), with 100% cell-type segregation of `C4A` (astrocytes) vs `C1QA` (microglia); (2) In paired carotid atheroma (`GSE43292`, $N=64$), bulk plaque `CD40` attenuates `97.9%` under macrophage control ($p=0.912$, TOST null $p=0.0026$), whereas `OAS1` ($\beta_{\text{mac-adj}}=+0.403, p=1.37\times 10^{-3}$) and `OAS2` ($+0.498, p=1.63\times 10^{-3}$) persist; (3) `HYP-EC-0003` shows strong viral `OAS`–`RNASEL` ($
+ho=+0.491, p=8.73\times 10^{-31}$) and `OAS`–`RTCB` ($
+ho=+0.403, p=2.81\times 10^{-20}$) coupling (`GSE152075`, $N=484$) that inverts to negative `OAS`–`RTCB` ($
+ho=-0.285, p=0.0146$) in PD BA9 (`GSE68719`, $N=73$); (4) `TENS-0008` (`C4A`) collapses to null in SCZ (`GSE53987`, $\beta=+0.470 \to +0.147, p=0.097$) and PD (`GSE68719`, $\beta=+0.571 \to -0.121, p=0.479$) after astrocyte (`GFAP`/`AQP4`) + `C1QA` control; (5) Exact Wakefield ABF confirms universal `OAS1` sQTL ($\text{PP.H4}=1.0000$, 4/4 pairs) and `CD40` eQTL ($\text{PP.H4}=0.985\text{–}0.991$), while `C4A` splits cleanly between `Artery_Aorta` and `Brain_Cortex` ($\text{PP.H4}=0.1970$); (6) OpenFDA FAERS True-PS records `0.0%` thromboembolic share for Fc-silenced **Iscalimab** (`CD40`, 23 PS) and **Sutimlimab** (`C1S`, 286 PS) vs **Eculizumab** (`1.253%`), with premarket **Frexalimab** and **Dazodalibep** preserved as explicit `bot_MISS`.
 
 * **`enter-connections` Impact:** `30` connections directly involve `CONN03B`, reinforcing `BRIDGE-003` (*Innate Immunity, OAS-RNase L-RTCB RNA Repair, and Neuro-Systemic Inflammation*) across `1,755` studies and `85` suites.
 
@@ -340,7 +362,7 @@ ho=-0.285, p=0.0146$) in PD BA9 (`GSE68719`, $N=73$); (4) `TENS-0008` (`C4A`) co
 * **Grader `v2.77.0` Verdict:** `9/9 S1_GOLD` (mean rigor **`98.44`**); `9/9 A+`; mean composite priority **`87.57`** (`CONN02BvC` **`90.0`**); `7` explicit `bot_MISS` tokens (`CONN02BvC` `4`, `CONN02BvG` `3`, `0` zero-imputations).
 
 * **Key Empirical Findings:** (1) Across $N=407$ failing human LVs (`GSE57338`, `GSE116250`, `GSE135055`), fibroblast + T-cell composition control eliminates 6/7 `ATP2A2` super-cluster edges—only **`ATP2A2` $\leftrightarrow$ `NAMPT`** survives (RE $
-ho=+0.305, p=3.50	imes 10^{-3}$), reinforced by human DCM (`GSE120836`) co-collapse of `ZMPSTE24` ($	ext{logFC}=-1.328, 	ext{FDR}=6.65	imes 10^{-4}$), `NAMPT` ($-1.296, 	ext{FDR}=0.0110$), and `ATP2A2` ($-0.792, 	ext{FDR}=0.00468$); (2) Post-mitotic brain BA9 (`GSE68719`, $N=73$) vs. failing LV ($N=407$) shows an exact **6-vs-1 orthogonal split** (`ATP2A2` $\leftrightarrow$ `NAMPT` is `CARDIAC_MYOCARDIAL_SPECIFIC`, whereas `NDUFS1`/`LMNA`/`NFKB1`/`NUP93`/`NUP153`/`LMNB1` are `CNS_POST_MITOTIC_SPECIFIC`); (3) GTEx v8 Wakefield ABF colocalization confirms striated-muscle sQTL dominance for `SRL` (72 vs 27 in LV, 105 vs 1 in SkM; cross-tissue $	ext{PP.H4}=0.9983$–$0.9994$) and `LMNA` (22/31 sQTLs vs 0 eQTLs; LV–AA $	ext{PP.H4}=1.0000$); (4) `TENS-0013` (`GLP1R`) resolves via `ENTER-KIS 1.1` predicate separation—chronic T2D human islets (`GSE164416`, $N=133$) show severe `GLP1R` loss ($eta=-0.969, p=6.73	imes 10^{-5}$) and `GLP1R`–`ATP2A2` coupling ($
+ho=+0.305, p=3.50\times 10^{-3}$), reinforced by human DCM (`GSE120836`) co-collapse of `ZMPSTE24` ($\text{logFC}=-1.328, \text{FDR}=6.65\times 10^{-4}$), `NAMPT` ($-1.296, \text{FDR}=0.0110$), and `ATP2A2` ($-0.792, \text{FDR}=0.00468$); (2) Post-mitotic brain BA9 (`GSE68719`, $N=73$) vs. failing LV ($N=407$) shows an exact **6-vs-1 orthogonal split** (`ATP2A2` $\leftrightarrow$ `NAMPT` is `CARDIAC_MYOCARDIAL_SPECIFIC`, whereas `NDUFS1`/`LMNA`/`NFKB1`/`NUP93`/`NUP153`/`LMNB1` are `CNS_POST_MITOTIC_SPECIFIC`); (3) GTEx v8 Wakefield ABF colocalization confirms striated-muscle sQTL dominance for `SRL` (72 vs 27 in LV, 105 vs 1 in SkM; cross-tissue $\text{PP.H4}=0.9983$–$0.9994$) and `LMNA` (22/31 sQTLs vs 0 eQTLs; LV–AA $\text{PP.H4}=1.0000$); (4) `TENS-0013` (`GLP1R`) resolves via `ENTER-KIS 1.1` predicate separation—chronic T2D human islets (`GSE164416`, $N=133$) show severe `GLP1R` loss ($\beta=-0.969, p=6.73\times 10^{-5}$) and `GLP1R`–`ATP2A2` coupling ($
 ho=+0.375$), while GTEx `Artery_Aorta` is `0.00 TPM`; (5) OpenFDA FAERS True-PS across `328,887` GLP-1RA reports confirms ultra-low cardiac share (`Tirzepatide` `0.057%`, `Semaglutide` `0.306%`, `Liraglutide` `0.500%`), with premarket `Istaroxime`/`Daporinad`/`P7C3` preserved as explicit `bot_MISS`.
 
 * **`enter-connections` Impact:** `55` connections directly involve `CONN02B`, promoting **`GLP1R`** (`BRIDGE-011`–`BRIDGE-013`, 4 suites / 5 studies) and **`NAMPT`** (`BRIDGE-017`–`BRIDGE-019`, 6 suites / 6 studies) into the Top-10 data-driven bridges and reducing `DIRECT_CONTRADICTION` from 5 → 4.
@@ -411,7 +433,7 @@ Cross-Suite `enter-connections` ALS–PD `NMNAT2`–`SARM1`–`SIRT5`–`NAMPT`�
 | **108Cv** (`108CvA`–`108CvT`) | 20 | Cardiac, neuropsychiatric & metabolic conjecture battery | 
 | **108Dv** (`108DvA`–`108DvT`) | 20 | Extended cross-tissue colocalization & perturbation battery | 
 
-### 6.2 Programme Release Milestones (`v4.0.0`–`v95.0.0`)
+### 6.2 Programme Release Milestones (`v4.0.0`–`v97.0.0`)
 
 | Release | Atlas Edition | Scale | Suite(s) Added | Audit & Key Artifacts | 
 | ----- | ----- | ----- | ----- | ----- | 
@@ -430,11 +452,13 @@ Cross-Suite `enter-connections` ALS–PD `NMNAT2`–`SARM1`–`SIRT5`–`NAMPT`�
 | `v17.0.0` | Molecular Resilience Atlas 17.0 | 395 studies across 18 suites | `109C` | [studies/109C_run_suite.py](studies/109C_run_suite.py) · [docs/AUDIT_109C_v17.md](docs/AUDIT_109C_v17.md) · [docs/Programme_109C_Master_Summary.md](docs/Programme_109C_Master_Summary.md) | 
 | `v34.0.0`–`v54.0.0` | Atlas 18.0–25.0 | 407–1,069 studies | `103E` (`v34.0.0`), `082A` (`v35.0.0`), `074D` (`v36.0.0`), `104A` (`v37.0.0`), `084C` (`v38.0.0`), `087G` (`v39.0.0`), `094I` (`v40.0.0`), `107A` (`v41.0.0`), `104B` (`v42.0.0`), `011C` (`v43.0.0`), `091J` (`v44.0.0`), `104C` (`v45.0.0`), `091L` (`v46.0.0`), `091K` (`v47.0.0`), `104D` (`v48.0.0`), `102B` (`v49.0.0`), `102C` (`v50.0.0`), `107B` (`v51.0.0`), `102D` (`v52.0.0`), `084D` (`v53.0.0`), `102E` (`v54.0.0`) | [results/grader/GRADING_MASTER_REPORT.md](results/grader/GRADING_MASTER_REPORT.md) | 
 | `v84.0.0`–`v91.0.0` | Molecular Resilience Atlas 33.0 | 1,598–1,728 studies across 82 suites | `REV001B` (`v84.0.0`), `CONN03` (`v85.0.0`), `REV002A` (`v86.0.0`), `CONN04` (`v87.0.0`), `CONN05` (`v88.0.0`), `REV002B` (`v89.0.0`), `CONN06` (`v90.0.0`), `REV001C` (`v91.0.0`) | [docs/Suite_REV001C_Master_Summary.md](docs/Suite_REV001C_Master_Summary.md) · [docs/AUDIT_REV001C_v91.md](docs/AUDIT_REV001C_v91.md) |
-| `v95.0.0` | Molecular Resilience Atlas 37.0 | 1,764 studies across 86 suites | `CONN01B` (`v95.0.0`, `DRIFT-86`) | [docs/Suite_CONN01B_Master_Summary.md](docs/Suite_CONN01B_Master_Summary.md) · [docs/AUDIT_CONN01B_v92.md](docs/AUDIT_CONN01B_v92.md) | 
+| `v92.0.0`–`v95.0.0` | Molecular Resilience Atlas 34.0–37.0 | 1,737–1,764 studies across 83–86 suites | `CONN01B` (`v92.0.0`, `DRIFT-86`), `CONN02B` (`v93.0.0`, `DRIFT-87`), `CONN03B` (`v94.0.0`, `DRIFT-88`), `CONN04B` (`v95.0.0`, `DRIFT-89`) | [docs/Suite_CONN04B_Master_Summary.md](docs/Suite_CONN04B_Master_Summary.md) · [docs/AUDIT_CONN04B_v95.md](docs/AUDIT_CONN04B_v95.md) |
+| `v96.0.0` | Molecular Resilience Atlas 38.0 | 1,805 studies across 87 suites | `REV002C` (`v96.0.0`, `DRIFT-90`) | [docs/Suite_REV002C_Master_Summary.md](docs/Suite_REV002C_Master_Summary.md) · [docs/AUDIT_REV002C_v96.md](docs/AUDIT_REV002C_v96.md) |
+| `v97.0.0` | Molecular Resilience Atlas 39.0 | 1,884 studies across 88 suites | `REV001D` (`v97.0.0`, `DRIFT-91`) | [docs/Suite_REV001D_Master_Summary.md](docs/Suite_REV001D_Master_Summary.md) · [docs/AUDIT_REV001D_v97.md](docs/AUDIT_REV001D_v97.md) | 
 
 ### 6.3 Grader & Connections Key Files
 
-* Grader source & CLI: `src/enter_conjectures_grader/` · [studies/run_grader.py](studies/run_grader.py) · [docs/GRADER_v2.md](docs/GRADER_v2.md) · legacy snapshot alias `results/grader/study_grades_1541.json` (superseded by live [results/grader/study_grades_1764.csv](results/grader/study_grades_1764.csv) and [results/grader/study_grades_1737.json](results/grader/study_grades_1737.json))
+* Grader source & CLI: `src/enter_conjectures_grader/` · [studies/run_grader.py](studies/run_grader.py) · [docs/GRADER_v2.md](docs/GRADER_v2.md) · legacy snapshot alias `results/grader/study_grades_1541.json` (superseded by live [results/grader/study_grades_1884.csv](results/grader/study_grades_1884.csv) and [results/grader/study_grades_1884.json](results/grader/study_grades_1884.json))
 
 * Connections source & CLI: `src/enter_connections/` · [studies/run_connections.py](studies/run_connections.py) · [connections/dashboard/index.html](connections/dashboard/index.html)
 

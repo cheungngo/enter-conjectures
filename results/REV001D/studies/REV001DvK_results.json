@@ -1,0 +1,41 @@
+{
+  "study_id": "REV001DvK",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "NHANES 2013-2014 TSNA_H profiles >=5,000 participants with urinary NNAL",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H019",
+      "track": "Track II",
+      "study": "vK",
+      "statement": "NHANES 2013-2014 TSNA_H profiles >=5,000 participants with urinary NNAL",
+      "metric": "nh_n",
+      "observed_value": "7909",
+      "decision_rule": ">=5000 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track02_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H020",
+      "track": "Track II",
+      "study": "vK",
+      "statement": "Urinary NNAL detection rate exceeds 50% in NHANES TSNA_H",
+      "metric": "nnal_det",
+      "observed_value": "63.33",
+      "decision_rule": ">=50 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track02_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

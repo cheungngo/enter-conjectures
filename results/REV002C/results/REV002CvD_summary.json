@@ -1,0 +1,110 @@
+{
+  "study_id": "REV002CvD",
+  "title": "Symptom Polarity and Metabolic Phenotype Decomposition (NHANES 2015-2023)",
+  "track": "Track I",
+  "execution_grade": "E4",
+  "scientific_verdict": "SUPPORTED",
+  "symptom_associations_full_sample": {
+    "Anhedonia": {
+      "item": "DPQ010",
+      "beta": 0.06339406858608392,
+      "se": 0.006094874330206372,
+      "p": 2.448042781405216e-25,
+      "n": 18896
+    },
+    "Depressed_Mood": {
+      "item": "DPQ020",
+      "beta": 0.05567559959933164,
+      "se": 0.005863696811788707,
+      "p": 2.202840698414142e-21,
+      "n": 18921
+    },
+    "Sleep_Disturbance": {
+      "item": "DPQ030",
+      "beta": 0.09004465380411174,
+      "se": 0.007454182863283013,
+      "p": 1.3513252094669353e-33,
+      "n": 18923
+    },
+    "Fatigue": {
+      "item": "DPQ040",
+      "beta": 0.11568465087897944,
+      "se": 0.007044916323289851,
+      "p": 1.3529277760682275e-60,
+      "n": 18924
+    },
+    "Appetite_Change": {
+      "item": "DPQ050",
+      "beta": 0.11545791223557321,
+      "se": 0.006483616029109877,
+      "p": 6.165314793851797e-71,
+      "n": 18924
+    },
+    "Worthlessness": {
+      "item": "DPQ060",
+      "beta": 0.04673818819343097,
+      "se": 0.0055304274588331755,
+      "p": 2.885742176323852e-17,
+      "n": 18921
+    },
+    "Concentration": {
+      "item": "DPQ070",
+      "beta": 0.03491263627781995,
+      "se": 0.0057315980386304964,
+      "p": 1.1202758419639984e-09,
+      "n": 18928
+    },
+    "Psychomotor": {
+      "item": "DPQ080",
+      "beta": 0.03214691558195579,
+      "se": 0.004642210402777959,
+      "p": 4.362352948861932e-12,
+      "n": 18917
+    },
+    "Suicidal_Ideation": {
+      "item": "DPQ090",
+      "beta": 0.01234865128321083,
+      "se": 0.002702879687753411,
+      "p": 4.907544299436848e-06,
+      "n": 18920
+    }
+  },
+  "leave_item_out_appetite_F02": {
+    "eligibility": "PHQ8_no_appetite >= 8 (DPQ050 excluded from eligibility & adjusted for PHQ8_no_appetite)",
+    "beta": 0.07870879016159725,
+    "se": 0.019838584876328832,
+    "p": 7.264272695946393e-05,
+    "n": 2303,
+    "verdict": "SUPPORTED"
+  },
+  "weight_gain_vs_loss_polarity_F03": {
+    "threshold_lbs": 10.0,
+    "OR_gain_vs_loss_per_SD_IM": 1.1327609452501717,
+    "log_OR": 0.1246579670654791,
+    "se": 0.02315909410584568,
+    "p": 7.338538259490569e-08,
+    "n_gain": 3697,
+    "n_loss": 4098,
+    "cycle_consistency": {
+      "2015-2016": {
+        "OR_gain_vs_loss": 1.1462970489585944,
+        "beta": 0.1365367897296808,
+        "p": 0.0030995464594709946,
+        "n": 2103
+      },
+      "2017-2020": {
+        "OR_gain_vs_loss": 1.147540542780484,
+        "beta": 0.1376209937275385,
+        "p": 6.401725838541795e-05,
+        "n": 3538
+      },
+      "2021-2023": {
+        "OR_gain_vs_loss": 1.1047841193698447,
+        "beta": 0.09964994879696766,
+        "p": 0.019941175092494864,
+        "n": 2154
+      }
+    },
+    "note": "DPQ050 combines poor appetite and overeating; 1-year weight change is a distinct convergent proxy."
+  }
+}

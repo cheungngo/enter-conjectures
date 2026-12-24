@@ -1,0 +1,54 @@
+{
+  "study_id": "REV001DvAM",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Fractionated rat DEN Hepatocytes and NPCs correlate positively (r>=0.40)",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H078",
+      "track": "Track VI",
+      "study": "vAM",
+      "statement": "Fractionated rat DEN Hepatocytes and NPCs correlate positively (r>=0.40)",
+      "metric": "hc_npc",
+      "observed_value": "0.5934",
+      "decision_rule": ">=0.40 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track06_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H085",
+      "track": "Track VI",
+      "study": "vAM",
+      "statement": "GSE63726 fractionated rat DEN Hepatocytes show >=500 DEGs",
+      "metric": "hc_de",
+      "observed_value": "763",
+      "decision_rule": ">=500 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track06_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H086",
+      "track": "Track VI",
+      "study": "vAM",
+      "statement": "GSE63726 fractionated rat DEN NPCs show >=150 DEGs",
+      "metric": "npc_de",
+      "observed_value": "235",
+      "decision_rule": ">=150 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track06_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

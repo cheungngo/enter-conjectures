@@ -1,0 +1,54 @@
+{
+  "study_id": "REV001DvAO",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "At least 5 external spatial liver reference cohorts are metadata-verified",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "POSITIVE",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H088",
+      "track": "Track VII",
+      "study": "vAO",
+      "statement": "At least 5 external spatial liver reference cohorts are metadata-verified",
+      "metric": "sp_coh",
+      "observed_value": "6",
+      "decision_rule": ">=5 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track07_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H089",
+      "track": "Track VII",
+      "study": "vAO",
+      "statement": "External spatial liver references comprise >=25 deposited sections/samples",
+      "metric": "sp_n",
+      "observed_value": "38",
+      "decision_rule": ">=25 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track07_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H094",
+      "track": "Track VII",
+      "study": "vAO",
+      "statement": "GSE311383 provides healthy human Visium HD spatial zonation reference",
+      "metric": "g311_ok",
+      "observed_value": "1",
+      "decision_rule": "==1 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track07_summary.json"
+    }
+  ],
+  "track_metrics": {}
+}

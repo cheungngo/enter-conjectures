@@ -1,0 +1,44 @@
+{
+  "study_id": "REV001DvE",
+  "suite": "REV001D",
+  "revision": "REV001D-R1",
+  "track": "Track_01",
+  "title": "Independence audit identifies >=5 genuinely independent external cohort pairs",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 1.0 + EC-2026",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "outcome_class": "NEGATIVE_REFUTED",
+  "bot_miss_tokens": [],
+  "hypotheses": [
+    {
+      "hypothesis_id": "REV001D-H007",
+      "track": "Track I",
+      "study": "vE",
+      "statement": "Independence audit identifies >=5 genuinely independent external cohort pairs",
+      "metric": "indep_pairs",
+      "observed_value": "6",
+      "decision_rule": ">=5 SUPPORTED",
+      "verdict": "SUPPORTED",
+      "axis_a_rigor": "A",
+      "axis_b_evidence": "K2",
+      "evidence_source": "track01_summary.json"
+    },
+    {
+      "hypothesis_id": "REV001D-H008",
+      "track": "Track I",
+      "study": "vE",
+      "statement": "GSE28127 & GSE25097 represent independent human HCC expression cohorts",
+      "metric": "shared_prov",
+      "observed_value": "2",
+      "decision_rule": "INVALIDATED_PROVENANCE",
+      "verdict": "INVALIDATED_PROVENANCE",
+      "axis_a_rigor": "X",
+      "axis_b_evidence": "KX",
+      "evidence_source": "track01_summary.json"
+    }
+  ],
+  "track_metrics": {
+    "vE_independent_pairs": 6,
+    "vE_shared_provenance_pairs": 2
+  }
+}
