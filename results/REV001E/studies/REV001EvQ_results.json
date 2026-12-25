@@ -1,0 +1,109 @@
+{
+  "study_id": "REV001EvQ",
+  "track": "Track V",
+  "title": "Human HCC Tumor-Margin Spatial Niche (GSE238264, 4 Donor Slides)",
+  "n_donors": 4,
+  "slides": {
+    "HCC1R": {
+      "response": "Responder",
+      "n_spots": 3006,
+      "cross_moran_SAMac_vs_ISG": {
+        "cross_moran_I": 0.203,
+        "p_perm": 0.005,
+        "n_spots": 3006
+      },
+      "cross_moran_SAMac_vs_OXPHOS": {
+        "cross_moran_I": 0.3463,
+        "p_perm": 0.005,
+        "n_spots": 3006
+      },
+      "cross_moran_SAMac_vs_DSB": {
+        "cross_moran_I": 0.2132,
+        "p_perm": 0.005,
+        "n_spots": 3006
+      }
+    },
+    "HCC2R": {
+      "response": "Responder",
+      "n_spots": 2766,
+      "cross_moran_SAMac_vs_ISG": {
+        "cross_moran_I": 0.1034,
+        "p_perm": 0.005,
+        "n_spots": 2766
+      },
+      "cross_moran_SAMac_vs_OXPHOS": {
+        "cross_moran_I": 0.1865,
+        "p_perm": 0.005,
+        "n_spots": 2766
+      },
+      "cross_moran_SAMac_vs_DSB": {
+        "cross_moran_I": 0.0706,
+        "p_perm": 0.005,
+        "n_spots": 2766
+      }
+    },
+    "HCC5NR": {
+      "response": "NonResponder",
+      "n_spots": 1320,
+      "cross_moran_SAMac_vs_ISG": {
+        "cross_moran_I": 0.0746,
+        "p_perm": 0.005,
+        "n_spots": 1320
+      },
+      "cross_moran_SAMac_vs_OXPHOS": {
+        "cross_moran_I": 0.1383,
+        "p_perm": 0.005,
+        "n_spots": 1320
+      },
+      "cross_moran_SAMac_vs_DSB": {
+        "cross_moran_I": 0.0701,
+        "p_perm": 0.005,
+        "n_spots": 1320
+      }
+    },
+    "HCC7NR": {
+      "response": "NonResponder",
+      "n_spots": 2453,
+      "cross_moran_SAMac_vs_ISG": {
+        "cross_moran_I": -0.0171,
+        "p_perm": 0.1443,
+        "n_spots": 2453
+      },
+      "cross_moran_SAMac_vs_OXPHOS": {
+        "cross_moran_I": -0.1327,
+        "p_perm": 0.005,
+        "n_spots": 2453
+      },
+      "cross_moran_SAMac_vs_DSB": {
+        "cross_moran_I": -0.0611,
+        "p_perm": 0.005,
+        "n_spots": 2453
+      }
+    }
+  },
+  "donor_mean_cross_moran_SAMac_ISG": 0.091,
+  "donor_mean_cross_moran_SAMac_OXPHOS": 0.1346,
+  "hypotheses": {
+    "REV001E-H13": {
+      "supported": false,
+      "metric": {
+        "human_hcc_mean_I": 0.091,
+        "mouse_ndma_max_I": 0.1301
+      }
+    },
+    "REV001E-H23": {
+      "supported": false,
+      "metric": {
+        "human_hcc_mean_SAMac_OXPHOS_I": 0.1346
+      }
+    }
+  },
+  "grader_flags": {
+    "confounder_controlled": true,
+    "has_negative_control_or_tost": true,
+    "is_multi_omic": true,
+    "is_causal_genetics": false,
+    "n_cohorts_or_datasets": 2,
+    "replicated_independently": true
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "study_id": "REV001EvR",
+  "track": "Track VI",
+  "title": "GTEx v8 Liver cis-eQTL Wakefield ABF & HYP-EC-0009 Prior-Sensitivity Firewall",
+  "enter_coloc_priors": {
+    "p1": 0.0001,
+    "p2": 0.0001,
+    "p12_default": 1e-05
+  },
+  "eqtl_catalogue_liver_macrophage_datasets": 40,
+  "n_priority_loci_tested": 16,
+  "n_loci_with_gtex_liver_eqtl": 3,
+  "n_loci_bot_miss": 13,
+  "n_loci_strong_wakefield_logABF_gt10": 1,
+  "locus_audit": {
+    "MGMT": {
+      "n_sig_eqtls": 50,
+      "lead_variant_id": "chr10_129480146_G_T_b38",
+      "lead_snp_id": "rs1711667",
+      "nes": 0.4188,
+      "pValue": 1.41057e-21,
+      "se_implied": 0.0439,
+      "wakefield_log_abf": 41.886,
+      "prior_sensitivity_pp": {
+        "p12_1e-06": 1.0,
+        "p12_1e-05": 1.0,
+        "p12_1e-04": 1.0
+      },
+      "prior_sensitive_flip": false
+    },
+    "ABAT": {
+      "status": "bot_MISS_NO_GTEX_V8_LIVER_EQTL"
+    },
+    "NAXE": {
+      "n_sig_eqtls": 1,
+      "lead_variant_id": "chr1_155896605_G_A_b38",
+      "lead_snp_id": "rs116155758",
+      "nes": 0.9923,
+      "pValue": 8.32457e-06,
+      "se_implied": 0.2227,
+      "wakefield_log_abf": 4.139,
+      "prior_sensitivity_pp": {
+        "p12_1e-06": 6e-05,
+        "p12_1e-05": 0.00063,
+        "p12_1e-04": 0.00623
+      },
+      "prior_sensitive_flip": false
+    },
+    "XRCC6": {
+      "status": "bot_MISS_NO_GTEX_V8_LIVER_EQTL"
+    },
+    "PIK3CG": {
+      "status": "bot_MISS_NO_GTEX_V8_LIVER_EQTL"
+    },
+    "CCR2": {
+      "status": "bot_MISS_NO_GTEX_V8_LIVER_EQTL"
+    },
+    "ISG15": {
+      "status": "bot_MISS_NO_GTEX_V8_LIVER_EQTL"
+    },
+    "SLC7A11": {
+      "status": "bot_MISS_NO_GTEX_V8_LIVER_EQTL"
+    },
+    "GPX2": {
+      "status": "bot_MISS_NO_GTEX_V8_LIVER_EQTL"
+    },
+    "NDUFB8": {
+      "status": "bot_MISS_NO_GTEX_V8_LIVER_EQTL"
+    },
+    "COQ9": {
+      "status": "bot_MISS_NO_GTEX_V8_LIVER_EQTL"
+    },
+    "TREM2": {
+      "status": "bot_MISS_NO_GTEX_V8_LIVER_EQTL"
+    },
+    "GPNMB": {
+      "n_sig_eqtls": 50,
+      "lead_variant_id": "chr7_23231412_A_C_b38",
+      "lead_snp_id": "rs1728313",
+      "nes": -0.2795,
+      "pValue": 2.85233e-06,
+      "se_implied": 0.0597,
+      "wakefield_log_abf": 8.808,
+      "prior_sensitivity_pp": {
+        "p12_1e-06": 0.00665,
+        "p12_1e-05": 0.06271,
+        "p12_1e-04": 0.40087
+      },
+      "prior_sensitive_flip": false
+    },
+    "MMP12": {
+      "status": "bot_MISS_NO_GTEX_V8_LIVER_EQTL"
+    },
+    "CYP2E1": {
+      "status": "bot_MISS_NO_GTEX_V8_LIVER_EQTL"
+    },
+    "HDAC1": {
+      "status": "bot_MISS_NO_GTEX_V8_LIVER_EQTL"
+    }
+  },
+  "gwas_coloc_firewall": "Full GWAS summary-statistic pair colocalization (PP.H4) requires dense HCC GWAS VCFs; single-trait Liver cis-eQTL Wakefield ABF & prior-sensitivity grid computed live from GTEx v8.",
+  "hypotheses": {
+    "REV001E-H24": {
+      "supported": false,
+      "metric": {
+        "n_loci_with_eqtl": 3,
+        "n_strong_abf": 1,
+        "n_bot_miss": 13
+      }
+    }
+  },
+  "grader_flags": {
+    "confounder_controlled": true,
+    "has_negative_control_or_tost": true,
+    "is_multi_omic": true,
+    "is_causal_genetics": true,
+    "n_cohorts_or_datasets": 2,
+    "replicated_independently": true
+  }
+}

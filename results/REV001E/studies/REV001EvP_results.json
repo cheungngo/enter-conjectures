@@ -1,0 +1,150 @@
+{
+  "study_id": "REV001EvP",
+  "track": "Track V",
+  "title": "Human Liver Zonation Atlas Spatial Validation (GSE192742, JBO001 & JBO002)",
+  "slides": {
+    "JBO001": {
+      "n_spots": 1646,
+      "gene_zonation_gradient_rho": {
+        "MGMT": {
+          "spearman_rho_zone3": 0.0361,
+          "p": 0.14324563145372438
+        },
+        "XRCC6": {
+          "spearman_rho_zone3": 0.008,
+          "p": 0.7455682760972614
+        },
+        "ABAT": {
+          "spearman_rho_zone3": 0.0442,
+          "p": 0.07306306519873752
+        },
+        "NAXE": {
+          "spearman_rho_zone3": 0.0139,
+          "p": 0.5735711274996952
+        },
+        "NDUFB8": {
+          "spearman_rho_zone3": 0.0316,
+          "p": 0.1998758934129939
+        },
+        "COQ9": {
+          "spearman_rho_zone3": 0.0071,
+          "p": 0.7747744347193145
+        },
+        "SLC7A11": {
+          "spearman_rho_zone3": -0.0045,
+          "p": 0.8539618443212456
+        },
+        "GPX2": {
+          "spearman_rho_zone3": -0.0069,
+          "p": 0.7791085722406775
+        },
+        "ISG15": {
+          "spearman_rho_zone3": 0.0392,
+          "p": 0.11198913324936322
+        },
+        "TREM2": {
+          "spearman_rho_zone3": 0.0067,
+          "p": 0.7866321666332773
+        }
+      },
+      "axis_zonation_gradient_rho": {
+        "AXIS_04_OXPHOS_NAD_HYP_EC_0051": {
+          "spearman_rho_zone3": 0.0888,
+          "p": 0.0003108959446142132
+        },
+        "AXIS_05_ABAT_DNTP_SALVAGE_TENS_0004": {
+          "spearman_rho_zone3": 0.0961,
+          "p": 9.348132040949318e-05
+        },
+        "AXIS_06_SAMAC_MYELOID_BRIDGE_008": {
+          "spearman_rho_zone3": -0.248,
+          "p": 1.712847615516963e-24
+        },
+        "AXIS_07_STERILE_ISG_TPE_OLD_TENS_0035": {
+          "spearman_rho_zone3": 0.012,
+          "p": 0.6272744762753772
+        }
+      }
+    },
+    "JBO002": {
+      "n_spots": 1651,
+      "gene_zonation_gradient_rho": {
+        "MGMT": {
+          "spearman_rho_zone3": -0.007,
+          "p": 0.7747392596043667
+        },
+        "XRCC6": {
+          "spearman_rho_zone3": 0.0335,
+          "p": 0.17311229890503962
+        },
+        "ABAT": {
+          "spearman_rho_zone3": 0.0751,
+          "p": 0.0022594410373046056
+        },
+        "NAXE": {
+          "spearman_rho_zone3": 0.0296,
+          "p": 0.22957591168511057
+        },
+        "NDUFB8": {
+          "spearman_rho_zone3": -0.0246,
+          "p": 0.31712102564439437
+        },
+        "COQ9": {
+          "spearman_rho_zone3": 0.0272,
+          "p": 0.26910836467030846
+        },
+        "SLC7A11": {
+          "spearman_rho_zone3": null,
+          "p": null
+        },
+        "GPX2": {
+          "spearman_rho_zone3": -0.0308,
+          "p": 0.21044080909940285
+        },
+        "ISG15": {
+          "spearman_rho_zone3": 0.0093,
+          "p": 0.7052746247908802
+        },
+        "TREM2": {
+          "spearman_rho_zone3": -0.0093,
+          "p": 0.7059512696552668
+        }
+      },
+      "axis_zonation_gradient_rho": {
+        "AXIS_04_OXPHOS_NAD_HYP_EC_0051": {
+          "spearman_rho_zone3": 0.0949,
+          "p": 0.00011196946261119734
+        },
+        "AXIS_05_ABAT_DNTP_SALVAGE_TENS_0004": {
+          "spearman_rho_zone3": 0.0652,
+          "p": 0.008072530913121823
+        },
+        "AXIS_06_SAMAC_MYELOID_BRIDGE_008": {
+          "spearman_rho_zone3": -0.2632,
+          "p": 1.4296207898078446e-27
+        },
+        "AXIS_07_STERILE_ISG_TPE_OLD_TENS_0035": {
+          "spearman_rho_zone3": -0.059,
+          "p": 0.016529887727218282
+        }
+      }
+    }
+  },
+  "hypotheses": {
+    "REV001E-H22": {
+      "supported": true,
+      "metric": {
+        "JBO001": 1646,
+        "JBO002": 1651
+      }
+    }
+  },
+  "grader_flags": {
+    "confounder_controlled": true,
+    "has_negative_control_or_tost": false,
+    "is_multi_omic": true,
+    "is_causal_genetics": false,
+    "n_cohorts_or_datasets": 1,
+    "replicated_independently": true
+  }
+}

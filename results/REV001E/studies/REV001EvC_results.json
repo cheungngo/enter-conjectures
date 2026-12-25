@@ -1,0 +1,54 @@
+{
+  "study_id": "REV001EvC",
+  "track": "Track I",
+  "title": "Formal Fisher-z TOST Equivalence & Cross-System Transport Firewall (GSE332646 vs GSE20993 Caco-2)",
+  "caco2_ndma24_samples": [
+    "GSM524749",
+    "GSM524750"
+  ],
+  "n_shared_genes": 591,
+  "tost_mgmt_ndma_vs_caco2_24h": {
+    "r": 0.04512717344566858,
+    "n": 591,
+    "bound": 0.2,
+    "alpha": 0.05,
+    "ci90_low": -0.02267,
+    "ci90_high": 0.11251,
+    "p_lower": 9.217829194589991e-10,
+    "p_upper": 6.646023282120056e-05,
+    "p_tost": 6.646023282120056e-05,
+    "tost_equivalent": true
+  },
+  "tost_interaction_vs_caco2_24h": {
+    "r": 0.04453952886321143,
+    "n": 591,
+    "bound": 0.2,
+    "alpha": 0.05,
+    "ci90_low": -0.02326,
+    "ci90_high": 0.11193,
+    "p_lower": 1.0065628457695278e-09,
+    "p_upper": 6.27152643643102e-05,
+    "p_tost": 6.27152643643102e-05,
+    "tost_equivalent": true
+  },
+  "cyp2e1_caco2_expression_note": "Caco-2 colon cells lack pericentral CYP2E1 bioactivation, formally explaining cross-system non-transportability.",
+  "hypotheses": {
+    "REV001E-H05": {
+      "supported": true,
+      "metric": {
+        "r_mgmt_caco2": 0.04512717344566858,
+        "p_tost_mgmt": 6.646023282120056e-05,
+        "r_int_caco2": 0.04453952886321143,
+        "p_tost_int": 6.27152643643102e-05
+      }
+    }
+  },
+  "grader_flags": {
+    "confounder_controlled": true,
+    "has_negative_control_or_tost": true,
+    "is_multi_omic": false,
+    "is_causal_genetics": false,
+    "n_cohorts_or_datasets": 2,
+    "replicated_independently": true
+  }
+}

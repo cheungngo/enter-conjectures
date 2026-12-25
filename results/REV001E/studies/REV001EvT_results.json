@@ -1,0 +1,261 @@
+{
+  "study_id": "REV001EvT",
+  "track": "Track VI",
+  "title": "ChEMBL v34 Target Bioactivity & ClinicalTrials.gov v2 Liver/HCC Translation Landscape",
+  "n_targets_queried": 10,
+  "n_targets_chemically_tractable_ge50": 6,
+  "chembl_v34_targets": {
+    "PIK3CG": {
+      "target_chembl_id": "CHEMBL3267",
+      "n_potent_activities_pchembl_ge_6": 3380,
+      "n_approved_mechanisms": 6
+    },
+    "CCR2": {
+      "target_chembl_id": "CHEMBL4015",
+      "n_potent_activities_pchembl_ge_6": 2740,
+      "n_approved_mechanisms": 10
+    },
+    "HDAC1": {
+      "target_chembl_id": "CHEMBL325",
+      "n_potent_activities_pchembl_ge_6": 7500,
+      "n_approved_mechanisms": 2
+    },
+    "ABAT": {
+      "target_chembl_id": "CHEMBL2044",
+      "n_potent_activities_pchembl_ge_6": 1,
+      "n_approved_mechanisms": 1
+    },
+    "MMP12": {
+      "target_chembl_id": "CHEMBL4393",
+      "n_potent_activities_pchembl_ge_6": 594,
+      "n_approved_mechanisms": 3
+    },
+    "MGMT": {
+      "target_chembl_id": "CHEMBL2864",
+      "n_potent_activities_pchembl_ge_6": 54,
+      "n_approved_mechanisms": 0
+    },
+    "SLC7A11": {
+      "target_chembl_id": "CHEMBL1075149",
+      "n_potent_activities_pchembl_ge_6": 19,
+      "n_approved_mechanisms": 0
+    },
+    "PARP1": {
+      "target_chembl_id": "CHEMBL3105",
+      "n_potent_activities_pchembl_ge_6": 5074,
+      "n_approved_mechanisms": 8
+    },
+    "CYP2E1": {
+      "target_chembl_id": "CHEMBL5281",
+      "n_potent_activities_pchembl_ge_6": 16,
+      "n_approved_mechanisms": 0
+    },
+    "TREM2": {
+      "target_chembl_id": "CHEMBL6196124",
+      "n_potent_activities_pchembl_ge_6": 6,
+      "n_approved_mechanisms": 0
+    }
+  },
+  "clinicaltrials_v2_queries": {
+    "CCR2_liver_fibrosis": {
+      "query": "CCR2 AND (liver fibrosis OR cirrhosis OR NASH OR MASH OR hepatocellular)",
+      "total_count": 6,
+      "sample_ncts": [
+        "NCT03468556",
+        "NCT07419178",
+        "NCT00941655",
+        "NCT02330549",
+        "NCT03868566"
+      ],
+      "sample_phases": {
+        "PHASE2": 4,
+        "NA": 1,
+        "PHASE3": 1
+      },
+      "sample_statuses": {
+        "NOT_YET_RECRUITING": 1,
+        "RECRUITING": 1,
+        "COMPLETED": 2,
+        "TERMINATED": 1,
+        "ACTIVE_NOT_RECRUITING": 1
+      }
+    },
+    "PI3K_gamma_liver_HCC": {
+      "query": "(PI3K OR PIK3CG OR duvelisib OR eganelisib) AND (hepatocellular OR liver cancer)",
+      "total_count": 31,
+      "sample_ncts": [
+        "NCT02145559",
+        "NCT02465060",
+        "NCT01569295",
+        "NCT02718300",
+        "NCT01175096"
+      ],
+      "sample_phases": {
+        "PHASE1": 3,
+        "PHASE2": 6,
+        "PHASE3": 2,
+        "NA": 1
+      },
+      "sample_statuses": {
+        "COMPLETED": 2,
+        "ACTIVE_NOT_RECRUITING": 2,
+        "TERMINATED": 2,
+        "UNKNOWN": 2,
+        "RECRUITING": 2
+      }
+    },
+    "NAD_salvage_liver": {
+      "query": "(nicotinamide riboside OR nicotinamide mononucleotide OR NAD+) AND (liver OR NAFLD OR MASH OR cirrhosis)",
+      "total_count": 87,
+      "sample_ncts": [
+        "NCT01771809",
+        "NCT03838822",
+        "NCT07116967",
+        "NCT05361044",
+        "NCT04750616"
+      ],
+      "sample_phases": {
+        "PHASE2": 3,
+        "EARLY_PHASE1": 1,
+        "PHASE3": 3,
+        "NA": 2,
+        "PHASE1": 1
+      },
+      "sample_statuses": {
+        "COMPLETED": 7,
+        "RECRUITING": 2,
+        "ACTIVE_NOT_RECRUITING": 1
+      }
+    },
+    "HDAC_HCC_liver": {
+      "query": "(vorinostat OR entinostat OR panobinostat OR HDAC) AND (hepatocellular OR liver cancer)",
+      "total_count": 51,
+      "sample_ncts": [
+        "NCT05438706",
+        "NCT01075113",
+        "NCT06707233",
+        "NCT00642954",
+        "NCT00132028"
+      ],
+      "sample_phases": {
+        "PHASE2": 7,
+        "PHASE1": 4
+      },
+      "sample_statuses": {
+        "UNKNOWN": 2,
+        "COMPLETED": 5,
+        "RECRUITING": 1,
+        "ACTIVE_NOT_RECRUITING": 1,
+        "TERMINATED": 1
+      }
+    },
+    "PARP_HCC_liver": {
+      "query": "(olaparib OR niraparib OR rucaparib OR PARP) AND (hepatocellular OR liver cancer)",
+      "total_count": 23,
+      "sample_ncts": [
+        "NCT01419548",
+        "NCT04544995",
+        "NCT03486873",
+        "NCT03338790",
+        "NCT06135714"
+      ],
+      "sample_phases": {
+        "PHASE1": 3,
+        "PHASE3": 4,
+        "PHASE2": 2,
+        "NA": 1
+      },
+      "sample_statuses": {
+        "WITHDRAWN": 1,
+        "TERMINATED": 2,
+        "RECRUITING": 2,
+        "COMPLETED": 2,
+        "ACTIVE_NOT_RECRUITING": 3
+      }
+    },
+    "ferroptosis_SLC7A11_liver": {
+      "query": "(acetylcysteine OR ferroptosis OR SLC7A11 OR glutathione) AND (liver injury OR cirrhosis OR hepatocellular)",
+      "total_count": 85,
+      "sample_ncts": [
+        "NCT03838822",
+        "NCT01223326",
+        "NCT02686385",
+        "NCT03655223",
+        "NCT07898761"
+      ],
+      "sample_phases": {
+        "EARLY_PHASE1": 1,
+        "PHASE4": 1,
+        "NA": 3,
+        "PHASE3": 2,
+        "PHASE2": 4
+      },
+      "sample_statuses": {
+        "COMPLETED": 6,
+        "TERMINATED": 1,
+        "ACTIVE_NOT_RECRUITING": 1,
+        "RECRUITING": 1,
+        "UNKNOWN": 1
+      }
+    },
+    "metformin_HCC_chemoprevention": {
+      "query": "metformin AND (hepatocellular carcinoma OR cirrhosis)",
+      "total_count": 30,
+      "sample_ncts": [
+        "NCT02819869",
+        "NCT02319200",
+        "NCT06762223",
+        "NCT06244550",
+        "NCT06135584"
+      ],
+      "sample_phases": {
+        "PHASE2": 3,
+        "PHASE3": 2,
+        "PHASE4": 3,
+        "NA": 2
+      },
+      "sample_statuses": {
+        "TERMINATED": 2,
+        "NOT_YET_RECRUITING": 2,
+        "COMPLETED": 3,
+        "UNKNOWN": 3
+      }
+    },
+    "TREM2_liver_macrophage": {
+      "query": "TREM2 AND (liver OR fibrosis OR hepatocellular)",
+      "total_count": 3,
+      "sample_ncts": [
+        "NCT04880356",
+        "NCT08007077",
+        "NCT07852780"
+      ],
+      "sample_phases": {
+        "NA": 2,
+        "PHASE2": 1,
+        "PHASE3": 1
+      },
+      "sample_statuses": {
+        "RECRUITING": 1,
+        "NOT_YET_RECRUITING": 2
+      }
+    }
+  },
+  "total_clinical_trials_indexed": 316,
+  "hypotheses": {
+    "REV001E-H25": {
+      "supported": true,
+      "metric": {
+        "n_chembl_tractable": 6,
+        "total_ct_studies": 316
+      }
+    }
+  },
+  "grader_flags": {
+    "confounder_controlled": false,
+    "has_negative_control_or_tost": false,
+    "is_multi_omic": true,
+    "is_causal_genetics": false,
+    "n_cohorts_or_datasets": 2,
+    "replicated_independently": true
+  }
+}

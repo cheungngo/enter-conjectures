@@ -1,0 +1,326 @@
+{
+  "study_id": "REV001Ev0",
+  "track": "Track I",
+  "title": "Forensic GSE332646 Covariate-Adjusted Anchor & DRIFT-97 Benchmark",
+  "enter_genomics": {
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "BAR_INCREMENT": 0
+  },
+  "n_samples": 213,
+  "n_genes": 13062,
+  "covariates_in_model": [
+    "Intercept",
+    "Mgmt",
+    "NDMA",
+    "Mgmt_x_NDMA",
+    "Sex_M",
+    "Coll_Day2",
+    "Coll_Day5",
+    "Coll_Month10",
+    "Coll_Week10",
+    "Run_200710Eng",
+    "Run_200724Eng",
+    "Run_200803Eng",
+    "Run_210901Eng"
+  ],
+  "design_note": "Treatment_Time is strictly collinear with Treatment (P8P15NDMA vs P8P15Saline); longitudinal timepoints reside in Collection (Day1, Day2, Day5, Week10, Month10).",
+  "collection_counts": {
+    "Day1": 71,
+    "Month10": 48,
+    "Week10": 32,
+    "Day2": 31,
+    "Day5": 31
+  },
+  "run_counts": {
+    "200803Eng": 67,
+    "191212Eng": 63,
+    "200724Eng": 32,
+    "200710Eng": 30,
+    "210901Eng": 21
+  },
+  "sex_counts": {
+    "F": 111,
+    "M": 102
+  },
+  "n_int_degs_unadjusted": 339,
+  "n_int_degs_adjusted": 1670,
+  "n_wt_ndma_degs_adjusted": 2834,
+  "n_mgmt_ndma_degs_adjusted": 5195,
+  "mgmt_to_wt_deg_ratio_adjusted": 1.833,
+  "ols_slope_mgmt_vs_wt_adjusted": 1.3121,
+  "pearson_r_mgmt_vs_wt_adjusted": 0.7584,
+  "spearman_rho_mgmt_vs_wt_adjusted": 0.6336,
+  "retention_ratio_adj_vs_unadj": 4.9263,
+  "zone3_bioactivation_audit": {
+    "CYP2E1": {
+      "beta_int_adj": -0.8178,
+      "p_int_adj": 0.002856880711872359,
+      "fdr_int_adj": 0.028838157541326702,
+      "wt_ndma_beta": -1.4705,
+      "mgmt_ndma_beta": -2.3164,
+      "sig_fdr05": true
+    },
+    "GLUL": {
+      "beta_int_adj": -0.2893,
+      "p_int_adj": 0.13330130010769323,
+      "fdr_int_adj": 0.3588585288554594,
+      "wt_ndma_beta": -1.341,
+      "mgmt_ndma_beta": -1.6307,
+      "sig_fdr05": false
+    },
+    "CYP1A2": {
+      "beta_int_adj": 0.0844,
+      "p_int_adj": 0.7784149011085385,
+      "fdr_int_adj": 0.8989174642630828,
+      "wt_ndma_beta": -1.7042,
+      "mgmt_ndma_beta": -1.6477,
+      "sig_fdr05": false
+    }
+  },
+  "n_zone3_markers_int_sig": 1,
+  "sentinel_genes": {
+    "PMAIP1": {
+      "beta_unadj": 1.6172,
+      "fdr_unadj": 0.0008197099416982251,
+      "beta_adj": 1.5686,
+      "p_adj": 4.387597753320391e-09,
+      "fdr_adj": 9.395213418667368e-07,
+      "wt_beta_adj": 0.875,
+      "mgmt_beta_adj": 2.4811
+    },
+    "XRCC6": {
+      "beta_unadj": -0.4821,
+      "fdr_unadj": 0.027765841778430646,
+      "beta_adj": -0.4241,
+      "p_adj": 0.00022258531935962647,
+      "fdr_adj": 0.00453730420017832,
+      "wt_beta_adj": -0.0397,
+      "mgmt_beta_adj": -0.4682
+    },
+    "MMP12": {
+      "beta_unadj": 2.1802,
+      "fdr_unadj": 1.3665354037758376e-09,
+      "beta_adj": 2.0176,
+      "p_adj": 3.889165532272596e-13,
+      "fdr_adj": 3.1750175114090404e-10,
+      "wt_beta_adj": 1.2335,
+      "mgmt_beta_adj": 3.2432
+    },
+    "GPNMB": {
+      "beta_unadj": 1.8548,
+      "fdr_unadj": 1.3609324539231068e-07,
+      "beta_adj": 1.8965,
+      "p_adj": 1.24009172526759e-13,
+      "fdr_adj": 1.2460060088804048e-10,
+      "wt_beta_adj": 0.7581,
+      "mgmt_beta_adj": 2.6576
+    },
+    "CCR2": {
+      "beta_unadj": 1.825,
+      "fdr_unadj": 5.375026481937294e-07,
+      "beta_adj": 1.6279,
+      "p_adj": 6.554352836804117e-11,
+      "fdr_adj": 2.6754048985729806e-08,
+      "wt_beta_adj": 0.6224,
+      "mgmt_beta_adj": 2.2396
+    },
+    "TIMP1": {
+      "beta_unadj": 2.0085,
+      "fdr_unadj": 2.7523684647374037e-06,
+      "beta_adj": 2.0542,
+      "p_adj": 1.9537502512308586e-13,
+      "fdr_adj": 1.822848984398391e-10,
+      "wt_beta_adj": 0.6792,
+      "mgmt_beta_adj": 2.7509
+    },
+    "TREM2": {
+      "beta_unadj": 1.3517,
+      "fdr_unadj": 0.00037336009933842306,
+      "beta_adj": 1.2788,
+      "p_adj": 3.8553141603635305e-07,
+      "fdr_adj": 3.40257524072084e-05,
+      "wt_beta_adj": 0.5005,
+      "mgmt_beta_adj": 1.7984
+    },
+    "PIK3CG": {
+      "beta_unadj": 0.8468,
+      "fdr_unadj": 0.03224662622228201,
+      "beta_adj": 0.7491,
+      "p_adj": 0.0008089864816222014,
+      "fdr_adj": 0.011980704561166887,
+      "wt_beta_adj": -0.2692,
+      "mgmt_beta_adj": 0.5283
+    },
+    "IL1B": {
+      "beta_unadj": 1.0116,
+      "fdr_unadj": 0.028373640457800487,
+      "beta_adj": 1.009,
+      "p_adj": 0.0001386006155024847,
+      "fdr_adj": 0.0031485238951190525,
+      "wt_beta_adj": -0.1662,
+      "mgmt_beta_adj": 0.8124
+    },
+    "ISG15": {
+      "beta_unadj": 1.1694,
+      "fdr_unadj": 0.014353402859497748,
+      "beta_adj": 1.1752,
+      "p_adj": 2.794716718088115e-07,
+      "fdr_adj": 2.7242231172885794e-05,
+      "wt_beta_adj": 0.5989,
+      "mgmt_beta_adj": 1.7686
+    },
+    "OAS2": {
+      "beta_unadj": 0.7701,
+      "fdr_unadj": 0.029987208320587936,
+      "beta_adj": 0.8134,
+      "p_adj": 0.00013173966071486468,
+      "fdr_adj": 0.0030348914431350305,
+      "wt_beta_adj": -0.02,
+      "mgmt_beta_adj": 0.7797
+    },
+    "GPX2": {
+      "beta_unadj": 2.0058,
+      "fdr_unadj": 3.100188125528054e-11,
+      "beta_adj": 2.0165,
+      "p_adj": 8.563869983207025e-18,
+      "fdr_adj": 5.5930634860325084e-14,
+      "wt_beta_adj": 0.1014,
+      "mgmt_beta_adj": 2.1283
+    },
+    "GSTA1": {
+      "beta_unadj": 2.5158,
+      "fdr_unadj": 9.13990783821798e-06,
+      "beta_adj": 2.3926,
+      "p_adj": 2.6718990670011657e-12,
+      "fdr_adj": 1.5103366657894607e-09,
+      "wt_beta_adj": 2.307,
+      "mgmt_beta_adj": 4.6952
+    },
+    "LY6D": {
+      "beta_unadj": 2.8096,
+      "fdr_unadj": 8.220650931083829e-09,
+      "beta_adj": 2.5827,
+      "p_adj": 9.922442661903695e-17,
+      "fdr_adj": 3.596838999324275e-13,
+      "wt_beta_adj": 2.028,
+      "mgmt_beta_adj": 4.5878
+    },
+    "UBD": {
+      "beta_unadj": 2.7348,
+      "fdr_unadj": 8.464376562716492e-06,
+      "beta_adj": 2.731,
+      "p_adj": 1.3439163277419323e-14,
+      "fdr_adj": 2.2595577072744952e-11,
+      "wt_beta_adj": 2.54,
+      "mgmt_beta_adj": 5.2196
+    },
+    "NDUFB8": {
+      "beta_unadj": -0.407,
+      "fdr_unadj": 0.01678370765294621,
+      "beta_adj": -0.2923,
+      "p_adj": 9.154471194391962e-05,
+      "fdr_adj": 0.002331435796773927,
+      "wt_beta_adj": 0.0906,
+      "mgmt_beta_adj": -0.1975
+    },
+    "COQ9": {
+      "beta_unadj": -0.3729,
+      "fdr_unadj": 0.0321099385426348,
+      "beta_adj": -0.2698,
+      "p_adj": 0.004322890018104725,
+      "fdr_adj": 0.03815242528140805,
+      "wt_beta_adj": -0.2283,
+      "mgmt_beta_adj": -0.4993
+    },
+    "MTFP1": {
+      "beta_unadj": -0.5467,
+      "fdr_unadj": 0.012840584096644401,
+      "beta_adj": -0.4353,
+      "p_adj": 0.0003385462260293755,
+      "fdr_adj": 0.006176104475412993,
+      "wt_beta_adj": -0.2797,
+      "mgmt_beta_adj": -0.7069
+    },
+    "ECI1": {
+      "beta_unadj": -0.4493,
+      "fdr_unadj": 0.004171246930679143,
+      "beta_adj": -0.3768,
+      "p_adj": 3.9403586748673307e-07,
+      "fdr_adj": 3.454292953766247e-05,
+      "wt_beta_adj": -0.2119,
+      "mgmt_beta_adj": -0.595
+    },
+    "NAXE": {
+      "beta_unadj": -0.2804,
+      "fdr_unadj": 0.049244182194182154,
+      "beta_adj": -0.2048,
+      "p_adj": 0.005031211773962526,
+      "fdr_adj": 0.04224729610966183,
+      "wt_beta_adj": 0.0312,
+      "mgmt_beta_adj": -0.1656
+    },
+    "ABAT": {
+      "beta_unadj": -0.5519,
+      "fdr_unadj": 0.03572606575793512,
+      "beta_adj": -0.4923,
+      "p_adj": 3.686612780935515e-06,
+      "fdr_adj": 0.00019816681540979302,
+      "wt_beta_adj": -0.2365,
+      "mgmt_beta_adj": -0.7151
+    },
+    "BRCA1": {
+      "beta_unadj": 0.7433,
+      "fdr_unadj": 0.2127266119666023,
+      "beta_adj": 0.6434,
+      "p_adj": 0.002574070266508802,
+      "fdr_adj": 0.02664223916096511,
+      "wt_beta_adj": 0.0487,
+      "mgmt_beta_adj": 0.6846
+    },
+    "EXO1": {
+      "beta_unadj": 0.7238,
+      "fdr_unadj": 0.29770470814821887,
+      "beta_adj": 0.7103,
+      "p_adj": 0.00046439855841949216,
+      "fdr_adj": 0.007908701395143946,
+      "wt_beta_adj": -0.0419,
+      "mgmt_beta_adj": 0.7007
+    },
+    "MGMT": {
+      "beta_unadj": -0.6036,
+      "fdr_unadj": 0.1548246296424401,
+      "beta_adj": -0.5777,
+      "p_adj": 0.00816467457268259,
+      "fdr_adj": 0.05939364357690419,
+      "wt_beta_adj": 0.7961,
+      "mgmt_beta_adj": 0.2087
+    }
+  },
+  "hypotheses": {
+    "REV001E-H01": {
+      "supported": true,
+      "metric": {
+        "n_int_adj": 1670,
+        "slope_adj": 1.3121
+      }
+    },
+    "REV001E-H02": {
+      "supported": false,
+      "metric": {
+        "n_zone3_sig": 1
+      }
+    }
+  },
+  "grader_flags": {
+    "confounder_controlled": true,
+    "has_negative_control_or_tost": true,
+    "is_multi_omic": false,
+    "is_causal_genetics": false,
+    "n_cohorts_or_datasets": 1,
+    "replicated_independently": false
+  }
+}

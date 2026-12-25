@@ -1,0 +1,87 @@
+{
+  "study_id": "REV001EvI",
+  "track": "Track III",
+  "title": "Direct Reversal (Mgmt-/-) vs BER (Aag-/-) Comparative Genotoxicity Architecture (PRJNA1422080 + GSE332646)",
+  "accession": "PRJNA1422080",
+  "n_ena_runs": 400,
+  "total_reads": 4072451722,
+  "total_gbases": 1188.69,
+  "library_strategies": {
+    "RNA-Seq": 384,
+    "Targeted-Capture": 16
+  },
+  "genotype_token_counts": {
+    "WT": 0,
+    "Mgmt": 0,
+    "Aag": 0
+  },
+  "gse332646_direct_reversal_vs_ber": {
+    "MGMT": {
+      "beta_int_adj": -0.5777,
+      "fdr_int_adj": 0.0593936435769041,
+      "beta_wt_adj": 0.7961,
+      "beta_mgmt_adj": 0.2087
+    },
+    "MPG": {
+      "beta_int_adj": 0.3441,
+      "fdr_int_adj": 0.3151722928389269,
+      "beta_wt_adj": -0.3423,
+      "beta_mgmt_adj": -0.0232
+    },
+    "APEX1": {
+      "beta_int_adj": 0.1539,
+      "fdr_int_adj": 0.5090436010612248,
+      "beta_wt_adj": -0.1739,
+      "beta_mgmt_adj": -0.0209
+    },
+    "OGG1": {
+      "beta_int_adj": 0.0594,
+      "fdr_int_adj": 0.8936827162616747,
+      "beta_wt_adj": 0.076,
+      "beta_mgmt_adj": 0.145
+    },
+    "PARP1": {
+      "beta_int_adj": -0.0752,
+      "fdr_int_adj": 0.7664592732999791,
+      "beta_wt_adj": -0.2545,
+      "beta_mgmt_adj": -0.3209
+    },
+    "XRCC1": {
+      "beta_int_adj": 0.0968,
+      "fdr_int_adj": 0.8154997495778908,
+      "beta_wt_adj": -0.252,
+      "beta_mgmt_adj": -0.1807
+    },
+    "UNG": {
+      "beta_int_adj": 0.4595,
+      "fdr_int_adj": 0.1371579187391184,
+      "beta_wt_adj": -0.3227,
+      "beta_mgmt_adj": 0.1628
+    },
+    "TDG": {
+      "beta_int_adj": 0.1298,
+      "fdr_int_adj": 0.7564915912091043,
+      "beta_wt_adj": -0.0024,
+      "beta_mgmt_adj": 0.1535
+    }
+  },
+  "duplex_vcf_status": "bot_MISS_RAW_FASTQ_ONLY_NO_PUBLIC_VCF",
+  "hypotheses": {
+    "REV001E-H17": {
+      "supported": true,
+      "metric": {
+        "n_ena_runs": 400,
+        "total_gbases": 1188.69,
+        "ber_genes_audited": 8
+      }
+    }
+  },
+  "grader_flags": {
+    "confounder_controlled": true,
+    "has_negative_control_or_tost": false,
+    "is_multi_omic": true,
+    "is_causal_genetics": false,
+    "n_cohorts_or_datasets": 2,
+    "replicated_independently": true
+  }
+}

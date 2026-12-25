@@ -1,0 +1,69 @@
+{
+  "study_id": "REV001EvN",
+  "track": "Track IV",
+  "title": "Proliferation- & Myeloid-Controlled TENS-0035 ISG15-OAS2/3 Sterile-Interferon Audit",
+  "n_int_degs_myeloid_plus_prolif_ctrl": 29,
+  "core_isg_surviving_count_of_4": 1,
+  "hcc_hepatocyte_isg_pos_count_of_3": 3,
+  "isg_audit": {
+    "ISG15": {
+      "beta_int_myeloid_prolif_ctrl": 1.164,
+      "p_ctrl": 2.460244055096386e-05,
+      "fdr_ctrl": 0.02008481740479312,
+      "survives_ctrl_fdr05": true,
+      "hcc_hepatocyte_pb_lfc": 0.3405
+    },
+    "OAS2": {
+      "beta_int_myeloid_prolif_ctrl": 0.532,
+      "p_ctrl": 0.0385654617037746,
+      "fdr_ctrl": 0.38133388400810286,
+      "survives_ctrl_fdr05": false,
+      "hcc_hepatocyte_pb_lfc": 0.0066
+    },
+    "IFIT1": {
+      "beta_int_myeloid_prolif_ctrl": 0.1963,
+      "p_ctrl": 0.34818857623675226,
+      "fdr_ctrl": 0.7655408635288057,
+      "survives_ctrl_fdr05": false,
+      "hcc_hepatocyte_pb_lfc": null
+    },
+    "MX1": {
+      "beta_int_myeloid_prolif_ctrl": 0.3849,
+      "p_ctrl": 0.1609913222958735,
+      "fdr_ctrl": 0.6058295264705406,
+      "survives_ctrl_fdr05": false,
+      "hcc_hepatocyte_pb_lfc": null
+    },
+    "STAT1": {
+      "beta_int_myeloid_prolif_ctrl": -0.0975,
+      "p_ctrl": 0.698033218530097,
+      "fdr_ctrl": 0.9260309288024027,
+      "survives_ctrl_fdr05": false,
+      "hcc_hepatocyte_pb_lfc": null
+    },
+    "USP18": {
+      "beta_int_myeloid_prolif_ctrl": 0.2428,
+      "p_ctrl": 0.17812960000434241,
+      "fdr_ctrl": 0.6286757187940343,
+      "survives_ctrl_fdr05": false,
+      "hcc_hepatocyte_pb_lfc": null
+    }
+  },
+  "hypotheses": {
+    "REV001E-H12": {
+      "supported": false,
+      "metric": {
+        "core_isg_surviving": 1,
+        "hcc_hepatocyte_isg_pos": 3
+      }
+    }
+  },
+  "grader_flags": {
+    "confounder_controlled": true,
+    "has_negative_control_or_tost": false,
+    "is_multi_omic": false,
+    "is_causal_genetics": false,
+    "n_cohorts_or_datasets": 2,
+    "replicated_independently": true
+  }
+}

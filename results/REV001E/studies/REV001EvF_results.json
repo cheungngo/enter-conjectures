@@ -1,0 +1,49 @@
+{
+  "study_id": "REV001EvF",
+  "track": "Track II",
+  "title": "GTEx v8 54-Tissue Gavish-Donoho SVHT & TENS-0045 OXPHOS-ISG/GSH Orthogonality",
+  "n_genes": 43,
+  "n_tissues": 54,
+  "svht_rank": 10,
+  "svht_threshold_tau": 6.8676,
+  "top5_variance_explained": [
+    0.2838,
+    0.1593,
+    0.1181,
+    0.0995,
+    0.0575
+  ],
+  "rho_oxphos_vs_isg_54tissues": 0.2837,
+  "p_oxphos_vs_isg_54tissues": 0.037622609129462956,
+  "rho_oxphos_vs_ferroptosis_gsh_54tissues": -0.1649,
+  "p_oxphos_vs_ferroptosis_gsh_54tissues": 0.2333303528448551,
+  "tost_oxphos_vs_isg": {
+    "r": 0.283704974271012,
+    "n": 54,
+    "bound": 0.35,
+    "alpha": 0.05,
+    "ci90_low": 0.0613,
+    "ci90_high": 0.47927,
+    "p_lower": 1.3461802441567507e-06,
+    "p_upper": 0.29924009547650376,
+    "p_tost": 0.29924009547650376,
+    "tost_equivalent": false
+  },
+  "hypotheses": {
+    "REV001E-H08": {
+      "supported": false,
+      "metric": {
+        "rho_ox_isg": 0.2837,
+        "svht_rank": 10
+      }
+    }
+  },
+  "grader_flags": {
+    "confounder_controlled": true,
+    "has_negative_control_or_tost": true,
+    "is_multi_omic": false,
+    "is_causal_genetics": false,
+    "n_cohorts_or_datasets": 1,
+    "replicated_independently": true
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "study_id": "REV001EvG",
+  "track": "Track II",
+  "title": "Ferroptosis Defense & TENS-0022 SLC7A11-GPX2 vs GPX4 Rescue Audit (GSE104462)",
+  "gse104462_columns": [
+    "C1",
+    "C2",
+    "C3",
+    "E1",
+    "E2",
+    "E3",
+    "F1",
+    "F2",
+    "F3"
+  ],
+  "ctrl_cols": [
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "erastin_cols": [
+    "E1",
+    "E2",
+    "E3"
+  ],
+  "n_genes_tested_excl_gpx4": 9,
+  "n_direction_concordant": 4,
+  "directional_concordance_rate": 0.4444,
+  "gpx4_repair_invariant": true,
+  "ferroptosis_panel_audit": {
+    "GPX2": {
+      "erastin_logFC_gse104462": -0.1365,
+      "mgmt_ndma_int_beta_ctrl": 1.2794,
+      "mgmt_ndma_int_fdr_ctrl": 0.0010823570441521736,
+      "direction_concordant": false
+    },
+    "GPX4": {
+      "erastin_logFC_gse104462": -0.1463,
+      "mgmt_ndma_int_beta_ctrl": -0.2306,
+      "mgmt_ndma_int_fdr_ctrl": 0.7389982478408141,
+      "direction_concordant": true
+    },
+    "GSTA1": {
+      "erastin_logFC_gse104462": 0.0,
+      "mgmt_ndma_int_beta_ctrl": 1.5333,
+      "mgmt_ndma_int_fdr_ctrl": 0.05668925231760068,
+      "direction_concordant": false
+    },
+    "GCLC": {
+      "erastin_logFC_gse104462": 0.1955,
+      "mgmt_ndma_int_beta_ctrl": 0.4838,
+      "mgmt_ndma_int_fdr_ctrl": 0.2879424376159074,
+      "direction_concordant": true
+    },
+    "GCLM": {
+      "erastin_logFC_gse104462": 0.1537,
+      "mgmt_ndma_int_beta_ctrl": 0.1161,
+      "mgmt_ndma_int_fdr_ctrl": 0.8365213186316789,
+      "direction_concordant": true
+    },
+    "CBR3": {
+      "erastin_logFC_gse104462": -0.0296,
+      "mgmt_ndma_int_beta_ctrl": 0.9791,
+      "mgmt_ndma_int_fdr_ctrl": 0.20238044519733014,
+      "direction_concordant": false
+    },
+    "NQO1": {
+      "erastin_logFC_gse104462": 0.6178,
+      "mgmt_ndma_int_beta_ctrl": 0.0418,
+      "mgmt_ndma_int_fdr_ctrl": 0.9685148347119301,
+      "direction_concordant": true
+    },
+    "HMOX1": {
+      "erastin_logFC_gse104462": 0.2588,
+      "mgmt_ndma_int_beta_ctrl": -0.1524,
+      "mgmt_ndma_int_fdr_ctrl": 0.7970478236456574,
+      "direction_concordant": false
+    },
+    "FTH1": {
+      "erastin_logFC_gse104462": 0.0,
+      "mgmt_ndma_int_beta_ctrl": -0.1605,
+      "mgmt_ndma_int_fdr_ctrl": 0.6679705977850819,
+      "direction_concordant": false
+    },
+    "CHAC1": {
+      "erastin_logFC_gse104462": 3.6942,
+      "mgmt_ndma_int_beta_ctrl": 0.0859,
+      "mgmt_ndma_int_fdr_ctrl": 0.9588626817939634,
+      "direction_concordant": true
+    }
+  },
+  "hypotheses": {
+    "REV001E-H09": {
+      "supported": false,
+      "metric": {
+        "concordance_rate": 0.4444,
+        "gpx4_invariant": true
+      }
+    }
+  },
+  "grader_flags": {
+    "confounder_controlled": true,
+    "has_negative_control_or_tost": true,
+    "is_multi_omic": false,
+    "is_causal_genetics": false,
+    "n_cohorts_or_datasets": 2,
+    "replicated_independently": true
+  }
+}

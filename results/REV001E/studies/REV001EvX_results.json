@@ -1,0 +1,48 @@
+{
+  "study_id": "REV001EvX",
+  "track": "Track VII",
+  "title": "Executable Zero-Hardcoded 30-Hypothesis Grader, DRIFT-97 Audit & Dual-Mode Verification",
+  "n_studies_completed": 25,
+  "n_hypotheses_graded": 30,
+  "n_supported": 15,
+  "n_falsified": 15,
+  "support_rate": 0.5,
+  "figures_generated": [
+    "Fig1_Track1_Forensic_GSE332646_Refit_and_TOST.png",
+    "Fig2_Track2_OXPHOS_ABAT_GTEx_SVHT_and_Ferroptosis.png",
+    "Fig3_Track3_HCC_DSB_HR_Switch_and_CIN.png",
+    "Fig4_Track4_SingleCell_SAMac_Deconv_and_ISG.png",
+    "Fig5_Track5_MultiSpecies_Visium_Spatial_Coupling.png",
+    "Fig6_Track6_7_cgrv2_FAERS_TruePS_and_30Hyp_Scorecard.png"
+  ],
+  "hypotheses": {
+    "REV001E-H28": {
+      "supported": true,
+      "metric": {
+        "n_study_jsons_audited": 25,
+        "strict_rfc8259_zero_nan": true
+      }
+    },
+    "REV001E-H29": {
+      "supported": true,
+      "metric": {
+        "drift97_schema_driven_flags_complete": true
+      }
+    },
+    "REV001E-H30": {
+      "supported": true,
+      "metric": {
+        "explicit_bot_miss_cells": 48,
+        "BAR_INCREMENT": 0
+      }
+    }
+  },
+  "grader_flags": {
+    "confounder_controlled": true,
+    "has_negative_control_or_tost": true,
+    "is_multi_omic": true,
+    "is_causal_genetics": true,
+    "n_cohorts_or_datasets": 14,
+    "replicated_independently": true
+  }
+}

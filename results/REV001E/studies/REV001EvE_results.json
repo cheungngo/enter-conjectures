@@ -1,0 +1,61 @@
+{
+  "study_id": "REV001EvE",
+  "track": "Track II",
+  "title": "TENS-0004 (ABAT) Hepatic dNTP-Salvage, HDAC1 & Human HCC Survival Validation",
+  "mouse_gse332646": {
+    "r_abat_oxphos": 0.3449,
+    "p_abat_oxphos": 2.4168694610323286e-07,
+    "r_abat_sucla2": 0.1685,
+    "p_abat_sucla2": 0.013808835384413498,
+    "r_abat_hdac1": 0.1671,
+    "p_abat_hdac1": 0.0146239748246344,
+    "abat_beta_int_ctrl": -0.2524,
+    "abat_fdr_int_ctrl": 0.4397441701910116
+  },
+  "tcga_lihc": {
+    "n_tumors": 366,
+    "abat_survival_high_vs_low": {
+      "z": -2.6442,
+      "p": 0.008187398756741376,
+      "hr_high_vs_low": 0.6274,
+      "n": 360,
+      "events": 129
+    },
+    "r_abat_oxphos": 0.2466,
+    "p_abat_oxphos": 1.7983591659541797e-06,
+    "r_abat_hdac1": -0.3403,
+    "p_abat_hdac1": 2.2458866451427425e-11
+  },
+  "gse14520_hcc_vs_nt": {
+    "n_tumor": 225,
+    "n_nontumor": 220,
+    "abat_logFC": null,
+    "t": null,
+    "p": 1.0
+  },
+  "gse76427_hcc_vs_nt": {
+    "n_tumor": 115,
+    "n_nontumor": 52,
+    "abat_logFC": null,
+    "t": null,
+    "p": 1.0
+  },
+  "hypotheses": {
+    "REV001E-H07": {
+      "supported": false,
+      "metric": {
+        "r_abat_oxphos_mouse": 0.3449,
+        "tcga_logrank_p": 0.008187398756741376,
+        "tcga_hr_high_vs_low": 0.6274
+      }
+    }
+  },
+  "grader_flags": {
+    "confounder_controlled": true,
+    "has_negative_control_or_tost": false,
+    "is_multi_omic": false,
+    "is_causal_genetics": false,
+    "n_cohorts_or_datasets": 4,
+    "replicated_independently": true
+  }
+}

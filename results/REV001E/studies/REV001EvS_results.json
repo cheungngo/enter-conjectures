@@ -1,0 +1,109 @@
+{
+  "study_id": "REV001EvS",
+  "track": "Track VI",
+  "title": "cgr-v2 Adaptive - Maladaptive Polarity & Dual-Hazard Interception Backfire Screen",
+  "cgr_enter_version": "8.1.0",
+  "cgr_pillar_count": 18,
+  "n_candidates_screened": 8,
+  "n_safe_positive_polarity": 2,
+  "top_safe_interception": "NAD+ / OXPHOS Preservation (Nicotinamide / NR)",
+  "candidates_ranked": [
+    {
+      "mechanism": "NAD+ / OXPHOS Preservation (Nicotinamide / NR)",
+      "target_axis": "AXIS_04_OXPHOS_NAD_HYP_EC_0051",
+      "adaptive_benefit_score": 0.827,
+      "maladaptive_suppression_score": 0.45,
+      "apoptosis_escape_backfire_risk": 0.0,
+      "dual_hazard_flag": "SAFE_NO_APOPTOSIS_ESCAPE",
+      "rationale": "Restores repair-gated Complex I/CoQ9/NAXE bioenergetic deficit without blocking p53/PMAIP1 clearance of O6-MeG-damaged hepatocytes.",
+      "polarity_score": 1.277
+    },
+    {
+      "mechanism": "CCR2 / PIK3CG SAMac Barrier Blockade (Cenicriviroc / Eganelisib)",
+      "target_axis": "AXIS_06_SAMAC_MYELOID_BRIDGE_008",
+      "adaptive_benefit_score": 0.35,
+      "maladaptive_suppression_score": 0.792,
+      "apoptosis_escape_backfire_risk": 0.0,
+      "dual_hazard_flag": "SAFE_NO_APOPTOSIS_ESCAPE",
+      "rationale": "Attenuates myeloid-locked scar-associated macrophage infiltration (CCR2/MMP12/TREM2/PIK3CG) without impairing hepatocyte apoptosis.",
+      "polarity_score": 1.142
+    },
+    {
+      "mechanism": "AMPK / Metabolic Chemoprevention (Metformin)",
+      "target_axis": "AXIS_04_OXPHOS_NAD_HYP_EC_0051",
+      "adaptive_benefit_score": 0.4,
+      "maladaptive_suppression_score": 0.45,
+      "apoptosis_escape_backfire_risk": 0.1,
+      "dual_hazard_flag": "MIXED_COMPLEX_I_CAUTION",
+      "rationale": "Suppresses mTOR/proliferation and HCC risk epidemiologically, but partial Complex I inhibition may compound acute HYP-EC-0051 OXPHOS depression.",
+      "polarity_score": 0.7
+    },
+    {
+      "mechanism": "Mitochondrial / Bile-Acid Stabilizer (Ursodiol)",
+      "target_axis": "AXIS_04_OXPHOS_NAD_HYP_EC_0051",
+      "adaptive_benefit_score": 0.579,
+      "maladaptive_suppression_score": 0.3,
+      "apoptosis_escape_backfire_risk": 0.15,
+      "dual_hazard_flag": "LOW_BACKFIRE_MONITOR_APOPTOSIS",
+      "rationale": "Stabilizes mitochondrial membrane potential; mild anti-apoptotic effect warrants timing after acute DNA-damage clearance.",
+      "polarity_score": 0.654
+    },
+    {
+      "mechanism": "ABAT / dNTP-Salvage Preservation vs HDAC1 Inhibition (Vorinostat)",
+      "target_axis": "AXIS_05_ABAT_DNTP_SALVAGE_TENS_0004",
+      "adaptive_benefit_score": 0.373,
+      "maladaptive_suppression_score": 0.2,
+      "apoptosis_escape_backfire_risk": 0.35,
+      "dual_hazard_flag": "MODERATE_TOXICITY_OFF_TARGET",
+      "rationale": "High ABAT predicts superior TCGA-LIHC survival (HR=0.63), but pan-HDAC inhibition carries broad chromatin/hematologic toxicity.",
+      "polarity_score": 0.048
+    },
+    {
+      "mechanism": "GSH / Ferroptosis-Defense Boosting (N-Acetylcysteine)",
+      "target_axis": "AXIS_08_FERROPTOSIS_GSH_TENS_0022",
+      "adaptive_benefit_score": 0.3,
+      "maladaptive_suppression_score": 0.15,
+      "apoptosis_escape_backfire_risk": 0.4,
+      "dual_hazard_flag": "DUAL_HAZARD_FERROPTOSIS_ESCAPE_BACKFIRE",
+      "rationale": "Boosting GSH/SLC7A11 in Mgmt-/- liver risks rescuing O6-MeG-mutated preneoplastic clones from ferroptotic elimination.",
+      "polarity_score": -0.15
+    },
+    {
+      "mechanism": "PARP1 Inhibition (Olaparib)",
+      "target_axis": "AXIS_03_NHEJ_TO_HR_DSB_REWIRING",
+      "adaptive_benefit_score": 0.25,
+      "maladaptive_suppression_score": 0.15,
+      "apoptosis_escape_backfire_risk": 0.75,
+      "dual_hazard_flag": "DUAL_HAZARD_BER_TRAPPING_GENOTOXICITY",
+      "rationale": "While sparing NAD+, PARP1 trapping exacerbates alkylation-induced replication-fork collapse and DSB mutagenesis in Mgmt-/- liver.",
+      "polarity_score": -0.725
+    },
+    {
+      "mechanism": "Direct p53 / NOXA (PMAIP1) Blockade",
+      "target_axis": "AXIS_02_P53_NOXA_APOPTOSIS",
+      "adaptive_benefit_score": 0.1,
+      "maladaptive_suppression_score": 0.05,
+      "apoptosis_escape_backfire_risk": 1.0,
+      "dual_hazard_flag": "SEVERE_CARCINOGENIC_BACKFIRE",
+      "rationale": "Blocking acute PMAIP1 apoptosis allows O6-MeG-mutated hepatocytes to survive and clonally expand into HCC.",
+      "polarity_score": -1.35
+    }
+  ],
+  "hypotheses": {
+    "REV001E-H14": {
+      "supported": true,
+      "metric": {
+        "n_safe_positive": 2,
+        "top_polarity": 1.277
+      }
+    }
+  },
+  "grader_flags": {
+    "confounder_controlled": true,
+    "has_negative_control_or_tost": true,
+    "is_multi_omic": true,
+    "is_causal_genetics": false,
+    "n_cohorts_or_datasets": 2,
+    "replicated_independently": true
+  }
+}

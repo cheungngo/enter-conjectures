@@ -1,0 +1,965 @@
+{
+  "study_id": "REV001EvL",
+  "track": "Track IV",
+  "title": "Human HCC Single-Cell Compartmentalization & Donor-Level Pseudobulk Audit (GSE149614, 71,915 cells)",
+  "n_total_cells": 71915,
+  "celltype_counts": {
+    "T/NK": 25591,
+    "Hepatocyte": 20782,
+    "Myeloid": 15947,
+    "B": 3685,
+    "Endothelial": 3644,
+    "Fibroblast": 2266
+  },
+  "site_counts": {
+    "Tumor": 34414,
+    "Normal": 28687,
+    "PVTT": 5971,
+    "Lymph": 2843
+  },
+  "compartment_specificity": {
+    "TREM2": {
+      "mean_hepatocyte": 0.0366,
+      "mean_myeloid": 0.3541,
+      "ratio_myeloid_to_hep": 9.657
+    },
+    "GPNMB": {
+      "mean_hepatocyte": 0.2041,
+      "mean_myeloid": 0.9838,
+      "ratio_myeloid_to_hep": 4.819
+    },
+    "MMP12": {
+      "mean_hepatocyte": 0.0553,
+      "mean_myeloid": 0.2109,
+      "ratio_myeloid_to_hep": 3.812
+    },
+    "PIK3CG": {
+      "mean_hepatocyte": 0.0207,
+      "mean_myeloid": 0.0311,
+      "ratio_myeloid_to_hep": 1.501
+    },
+    "CCR2": {
+      "mean_hepatocyte": 0.0018,
+      "mean_myeloid": 0.0089,
+      "ratio_myeloid_to_hep": 4.823
+    },
+    "ISG15": {
+      "mean_hepatocyte": 0.8683,
+      "mean_myeloid": 0.7768,
+      "ratio_myeloid_to_hep": 0.895
+    },
+    "OAS2": {
+      "mean_hepatocyte": 0.0189,
+      "mean_myeloid": 0.0973,
+      "ratio_myeloid_to_hep": 5.122
+    },
+    "OAS3": {
+      "mean_hepatocyte": 0.0583,
+      "mean_myeloid": 0.0494,
+      "ratio_myeloid_to_hep": 0.847
+    },
+    "NDUFB8": {
+      "mean_hepatocyte": 1.422,
+      "mean_myeloid": 0.6488,
+      "ratio_myeloid_to_hep": 0.456
+    },
+    "ABAT": {
+      "mean_hepatocyte": 0.2195,
+      "mean_myeloid": 0.0228,
+      "ratio_myeloid_to_hep": 0.104
+    },
+    "SLC7A11": {
+      "mean_hepatocyte": 0.0572,
+      "mean_myeloid": 0.0161,
+      "ratio_myeloid_to_hep": 0.283
+    },
+    "GPX2": {
+      "mean_hepatocyte": 1.32,
+      "mean_myeloid": 0.1359,
+      "ratio_myeloid_to_hep": 0.103
+    },
+    "UBD": {
+      "mean_hepatocyte": 0.7737,
+      "mean_myeloid": 0.1194,
+      "ratio_myeloid_to_hep": 0.154
+    }
+  },
+  "donor_pseudobulk_tumor_vs_normal": {
+    "Hepatocyte": {
+      "n_cells": 20782,
+      "n_tumor_cells": 14202,
+      "n_normal_cells": 1788,
+      "genes": {
+        "ISG15": {
+          "mean_tumor_pb": 0.8247,
+          "mean_normal_pb": 0.4842,
+          "lfc_tumor_vs_normal": 0.3405,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.038351784884875305
+        },
+        "OAS2": {
+          "mean_tumor_pb": 0.0373,
+          "mean_normal_pb": 0.0307,
+          "lfc_tumor_vs_normal": 0.0066,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.720664567707884
+        },
+        "OAS3": {
+          "mean_tumor_pb": 0.0465,
+          "mean_normal_pb": 0.0256,
+          "lfc_tumor_vs_normal": 0.021,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.08332176682005722
+        },
+        "CH25H": {
+          "mean_tumor_pb": 0.0116,
+          "mean_normal_pb": 0.0152,
+          "lfc_tumor_vs_normal": -0.0036,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.6100286567084527
+        },
+        "TREM2": {
+          "mean_tumor_pb": 0.041,
+          "mean_normal_pb": 0.0023,
+          "lfc_tumor_vs_normal": 0.0387,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.0002600818578232498
+        },
+        "GPNMB": {
+          "mean_tumor_pb": 0.2583,
+          "mean_normal_pb": 0.0626,
+          "lfc_tumor_vs_normal": 0.1957,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.0008984942138553805
+        },
+        "MMP12": {
+          "mean_tumor_pb": 0.0608,
+          "mean_normal_pb": 0.0003,
+          "lfc_tumor_vs_normal": 0.0605,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.1325066498429066
+        },
+        "PIK3CG": {
+          "mean_tumor_pb": 0.0149,
+          "mean_normal_pb": 0.0181,
+          "lfc_tumor_vs_normal": -0.0033,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.7269378056839477
+        },
+        "NDUFB8": {
+          "mean_tumor_pb": 1.3119,
+          "mean_normal_pb": 0.774,
+          "lfc_tumor_vs_normal": 0.5379,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.0010054171281372488
+        },
+        "COQ9": {
+          "mean_tumor_pb": 0.3037,
+          "mean_normal_pb": 0.1405,
+          "lfc_tumor_vs_normal": 0.1632,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.012337887825114427
+        },
+        "ABAT": {
+          "mean_tumor_pb": 0.2345,
+          "mean_normal_pb": 0.2027,
+          "lfc_tumor_vs_normal": 0.0318,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.7137217508315559
+        },
+        "SLC7A11": {
+          "mean_tumor_pb": 0.0448,
+          "mean_normal_pb": 0.0041,
+          "lfc_tumor_vs_normal": 0.0407,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.08996958654500863
+        },
+        "GPX2": {
+          "mean_tumor_pb": 1.0428,
+          "mean_normal_pb": 0.4927,
+          "lfc_tumor_vs_normal": 0.5501,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.09414845182414068
+        },
+        "XRCC6": {
+          "mean_tumor_pb": 0.8377,
+          "mean_normal_pb": 0.4037,
+          "lfc_tumor_vs_normal": 0.434,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.0007983482982583342
+        },
+        "BRCA1": {
+          "mean_tumor_pb": 0.0766,
+          "mean_normal_pb": 0.0125,
+          "lfc_tumor_vs_normal": 0.0641,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.003085089134120605
+        },
+        "UBD": {
+          "mean_tumor_pb": 0.7746,
+          "mean_normal_pb": 0.4632,
+          "lfc_tumor_vs_normal": 0.3114,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.23049233384976822
+        },
+        "PMAIP1": {
+          "mean_tumor_pb": 0.1958,
+          "mean_normal_pb": 0.1741,
+          "lfc_tumor_vs_normal": 0.0218,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.7795324616526322
+        }
+      }
+    },
+    "Myeloid": {
+      "n_cells": 15947,
+      "n_tumor_cells": 8209,
+      "n_normal_cells": 5575,
+      "genes": {
+        "ISG15": {
+          "mean_tumor_pb": 0.7674,
+          "mean_normal_pb": 0.7183,
+          "lfc_tumor_vs_normal": 0.0492,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.7792125337597937
+        },
+        "OAS2": {
+          "mean_tumor_pb": 0.0783,
+          "mean_normal_pb": 0.1231,
+          "lfc_tumor_vs_normal": -0.0449,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.10199909848119847
+        },
+        "OAS3": {
+          "mean_tumor_pb": 0.0378,
+          "mean_normal_pb": 0.0554,
+          "lfc_tumor_vs_normal": -0.0176,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.2914587024929245
+        },
+        "CH25H": {
+          "mean_tumor_pb": 0.0933,
+          "mean_normal_pb": 0.1047,
+          "lfc_tumor_vs_normal": -0.0113,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.7396532383203835
+        },
+        "TREM2": {
+          "mean_tumor_pb": 0.5426,
+          "mean_normal_pb": 0.0739,
+          "lfc_tumor_vs_normal": 0.4687,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.00022158719772649463
+        },
+        "GPNMB": {
+          "mean_tumor_pb": 1.2707,
+          "mean_normal_pb": 0.5636,
+          "lfc_tumor_vs_normal": 0.707,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.00019222622923031841
+        },
+        "MMP12": {
+          "mean_tumor_pb": 0.2556,
+          "mean_normal_pb": 0.002,
+          "lfc_tumor_vs_normal": 0.2536,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.04400071664984686
+        },
+        "PIK3CG": {
+          "mean_tumor_pb": 0.0259,
+          "mean_normal_pb": 0.0333,
+          "lfc_tumor_vs_normal": -0.0074,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.1870188265356848
+        },
+        "NDUFB8": {
+          "mean_tumor_pb": 0.7264,
+          "mean_normal_pb": 0.5013,
+          "lfc_tumor_vs_normal": 0.2251,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.018584701897728036
+        },
+        "COQ9": {
+          "mean_tumor_pb": 0.0724,
+          "mean_normal_pb": 0.039,
+          "lfc_tumor_vs_normal": 0.0334,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.07875300387853126
+        },
+        "ABAT": {
+          "mean_tumor_pb": 0.0285,
+          "mean_normal_pb": 0.0182,
+          "lfc_tumor_vs_normal": 0.0103,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.21188636029874355
+        },
+        "SLC7A11": {
+          "mean_tumor_pb": 0.0116,
+          "mean_normal_pb": 0.0202,
+          "lfc_tumor_vs_normal": -0.0086,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.19715568183353668
+        },
+        "GPX2": {
+          "mean_tumor_pb": 0.2167,
+          "mean_normal_pb": 0.0178,
+          "lfc_tumor_vs_normal": 0.1988,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.1984438553264016
+        },
+        "XRCC6": {
+          "mean_tumor_pb": 0.4284,
+          "mean_normal_pb": 0.3617,
+          "lfc_tumor_vs_normal": 0.0667,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.3886224479946806
+        },
+        "BRCA1": {
+          "mean_tumor_pb": 0.0154,
+          "mean_normal_pb": 0.0044,
+          "lfc_tumor_vs_normal": 0.011,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.015472498010485152
+        },
+        "UBD": {
+          "mean_tumor_pb": 0.2156,
+          "mean_normal_pb": 0.0307,
+          "lfc_tumor_vs_normal": 0.1849,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.07325009781544342
+        },
+        "PMAIP1": {
+          "mean_tumor_pb": 0.3807,
+          "mean_normal_pb": 0.3836,
+          "lfc_tumor_vs_normal": -0.0029,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.9528254514515073
+        }
+      }
+    },
+    "Endothelial": {
+      "n_cells": 3644,
+      "n_tumor_cells": 1678,
+      "n_normal_cells": 1859,
+      "genes": {
+        "ISG15": {
+          "mean_tumor_pb": 0.9617,
+          "mean_normal_pb": 0.7933,
+          "lfc_tumor_vs_normal": 0.1684,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.2952134041816718
+        },
+        "OAS2": {
+          "mean_tumor_pb": 0.1099,
+          "mean_normal_pb": 0.1107,
+          "lfc_tumor_vs_normal": -0.0007,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.984897532547556
+        },
+        "OAS3": {
+          "mean_tumor_pb": 0.0717,
+          "mean_normal_pb": 0.0857,
+          "lfc_tumor_vs_normal": -0.014,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.6067646405584908
+        },
+        "CH25H": {
+          "mean_tumor_pb": 0.036,
+          "mean_normal_pb": 0.032,
+          "lfc_tumor_vs_normal": 0.004,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.7947439363635914
+        },
+        "TREM2": {
+          "mean_tumor_pb": 0.0241,
+          "mean_normal_pb": 0.0036,
+          "lfc_tumor_vs_normal": 0.0206,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.062248091238616875
+        },
+        "GPNMB": {
+          "mean_tumor_pb": 0.092,
+          "mean_normal_pb": 0.0451,
+          "lfc_tumor_vs_normal": 0.0469,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.1357089588839597
+        },
+        "MMP12": {
+          "mean_tumor_pb": 0.0119,
+          "mean_normal_pb": 0.0,
+          "lfc_tumor_vs_normal": 0.0119,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.3225146794786121
+        },
+        "PIK3CG": {
+          "mean_tumor_pb": 0.0151,
+          "mean_normal_pb": 0.0089,
+          "lfc_tumor_vs_normal": 0.0062,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.34480876089675183
+        },
+        "NDUFB8": {
+          "mean_tumor_pb": 0.8807,
+          "mean_normal_pb": 0.5227,
+          "lfc_tumor_vs_normal": 0.3579,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.024589289446672543
+        },
+        "COQ9": {
+          "mean_tumor_pb": 0.1332,
+          "mean_normal_pb": 0.0453,
+          "lfc_tumor_vs_normal": 0.0878,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.008643069795172759
+        },
+        "ABAT": {
+          "mean_tumor_pb": 0.0213,
+          "mean_normal_pb": 0.0068,
+          "lfc_tumor_vs_normal": 0.0146,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.12180713831670828
+        },
+        "SLC7A11": {
+          "mean_tumor_pb": 0.055,
+          "mean_normal_pb": 0.0023,
+          "lfc_tumor_vs_normal": 0.0527,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.068400886383125
+        },
+        "GPX2": {
+          "mean_tumor_pb": 0.2654,
+          "mean_normal_pb": 0.0148,
+          "lfc_tumor_vs_normal": 0.2506,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.15397795706709483
+        },
+        "XRCC6": {
+          "mean_tumor_pb": 0.5859,
+          "mean_normal_pb": 0.3089,
+          "lfc_tumor_vs_normal": 0.277,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.02368580373799999
+        },
+        "BRCA1": {
+          "mean_tumor_pb": 0.028,
+          "mean_normal_pb": 0.0071,
+          "lfc_tumor_vs_normal": 0.0208,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.08473070132434721
+        },
+        "UBD": {
+          "mean_tumor_pb": 0.2291,
+          "mean_normal_pb": 0.017,
+          "lfc_tumor_vs_normal": 0.2121,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.11156434985664859
+        },
+        "PMAIP1": {
+          "mean_tumor_pb": 0.2893,
+          "mean_normal_pb": 0.1942,
+          "lfc_tumor_vs_normal": 0.0951,
+          "n_pat_tumor": 9,
+          "n_pat_normal": 8,
+          "p": 0.08217883501300931
+        }
+      }
+    },
+    "Fibroblast": {
+      "n_cells": 2266,
+      "n_tumor_cells": 1593,
+      "n_normal_cells": 417,
+      "genes": {
+        "ISG15": {
+          "mean_tumor_pb": 0.9263,
+          "mean_normal_pb": 0.4631,
+          "lfc_tumor_vs_normal": 0.4633,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.024727030950656873
+        },
+        "OAS2": {
+          "mean_tumor_pb": 0.0441,
+          "mean_normal_pb": 0.0278,
+          "lfc_tumor_vs_normal": 0.0163,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.4086139528603392
+        },
+        "OAS3": {
+          "mean_tumor_pb": 0.0458,
+          "mean_normal_pb": 0.0253,
+          "lfc_tumor_vs_normal": 0.0205,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.19810175619912912
+        },
+        "CH25H": {
+          "mean_tumor_pb": 0.024,
+          "mean_normal_pb": 0.1233,
+          "lfc_tumor_vs_normal": -0.0993,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.012177262632081283
+        },
+        "TREM2": {
+          "mean_tumor_pb": 0.0222,
+          "mean_normal_pb": 0.0032,
+          "lfc_tumor_vs_normal": 0.019,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.025703822381537133
+        },
+        "GPNMB": {
+          "mean_tumor_pb": 0.2043,
+          "mean_normal_pb": 0.1319,
+          "lfc_tumor_vs_normal": 0.0724,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.07896771376299296
+        },
+        "MMP12": {
+          "mean_tumor_pb": 0.024,
+          "mean_normal_pb": 0.0013,
+          "lfc_tumor_vs_normal": 0.0227,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.22577508032588062
+        },
+        "PIK3CG": {
+          "mean_tumor_pb": 0.0134,
+          "mean_normal_pb": 0.0092,
+          "lfc_tumor_vs_normal": 0.0042,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.7338580397495165
+        },
+        "NDUFB8": {
+          "mean_tumor_pb": 0.9026,
+          "mean_normal_pb": 0.6178,
+          "lfc_tumor_vs_normal": 0.2847,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.032351021772925065
+        },
+        "COQ9": {
+          "mean_tumor_pb": 0.094,
+          "mean_normal_pb": 0.0496,
+          "lfc_tumor_vs_normal": 0.0444,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.04577476675111076
+        },
+        "ABAT": {
+          "mean_tumor_pb": 0.0136,
+          "mean_normal_pb": 0.0131,
+          "lfc_tumor_vs_normal": 0.0005,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.958414621404198
+        },
+        "SLC7A11": {
+          "mean_tumor_pb": 0.0042,
+          "mean_normal_pb": 0.0043,
+          "lfc_tumor_vs_normal": -0.0001,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.980832770913715
+        },
+        "GPX2": {
+          "mean_tumor_pb": 0.2298,
+          "mean_normal_pb": 0.013,
+          "lfc_tumor_vs_normal": 0.2168,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.14019827306529564
+        },
+        "XRCC6": {
+          "mean_tumor_pb": 0.6194,
+          "mean_normal_pb": 0.4263,
+          "lfc_tumor_vs_normal": 0.193,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.06932844675371776
+        },
+        "BRCA1": {
+          "mean_tumor_pb": 0.0096,
+          "mean_normal_pb": 0.0176,
+          "lfc_tumor_vs_normal": -0.0079,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.28528662157706997
+        },
+        "UBD": {
+          "mean_tumor_pb": 0.2,
+          "mean_normal_pb": 0.0257,
+          "lfc_tumor_vs_normal": 0.1743,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.09149540073135354
+        },
+        "PMAIP1": {
+          "mean_tumor_pb": 0.2543,
+          "mean_normal_pb": 0.1574,
+          "lfc_tumor_vs_normal": 0.097,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.09720234999788033
+        }
+      }
+    },
+    "T/NK": {
+      "n_cells": 25591,
+      "n_tumor_cells": 6831,
+      "n_normal_cells": 17691,
+      "genes": {
+        "ISG15": {
+          "mean_tumor_pb": 0.5965,
+          "mean_normal_pb": 0.3764,
+          "lfc_tumor_vs_normal": 0.2201,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.028638531699970923
+        },
+        "OAS2": {
+          "mean_tumor_pb": 0.0346,
+          "mean_normal_pb": 0.0211,
+          "lfc_tumor_vs_normal": 0.0135,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.043177672983146315
+        },
+        "OAS3": {
+          "mean_tumor_pb": 0.0378,
+          "mean_normal_pb": 0.0092,
+          "lfc_tumor_vs_normal": 0.0286,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.006580057073562761
+        },
+        "CH25H": {
+          "mean_tumor_pb": 0.0307,
+          "mean_normal_pb": 0.0141,
+          "lfc_tumor_vs_normal": 0.0166,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.1362603404074083
+        },
+        "TREM2": {
+          "mean_tumor_pb": 0.0529,
+          "mean_normal_pb": 0.0009,
+          "lfc_tumor_vs_normal": 0.052,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.12342991639828091
+        },
+        "GPNMB": {
+          "mean_tumor_pb": 0.124,
+          "mean_normal_pb": 0.0187,
+          "lfc_tumor_vs_normal": 0.1054,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.01622262948560586
+        },
+        "MMP12": {
+          "mean_tumor_pb": 0.0225,
+          "mean_normal_pb": 0.0001,
+          "lfc_tumor_vs_normal": 0.0225,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.12524221518444337
+        },
+        "PIK3CG": {
+          "mean_tumor_pb": 0.0359,
+          "mean_normal_pb": 0.0318,
+          "lfc_tumor_vs_normal": 0.0041,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.8104126874884563
+        },
+        "NDUFB8": {
+          "mean_tumor_pb": 0.7359,
+          "mean_normal_pb": 0.2841,
+          "lfc_tumor_vs_normal": 0.4518,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.005620718038939159
+        },
+        "COQ9": {
+          "mean_tumor_pb": 0.1149,
+          "mean_normal_pb": 0.0179,
+          "lfc_tumor_vs_normal": 0.097,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.0261005908804044
+        },
+        "ABAT": {
+          "mean_tumor_pb": 0.0614,
+          "mean_normal_pb": 0.0155,
+          "lfc_tumor_vs_normal": 0.046,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.03984518879535684
+        },
+        "SLC7A11": {
+          "mean_tumor_pb": 0.0178,
+          "mean_normal_pb": 0.0008,
+          "lfc_tumor_vs_normal": 0.017,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.15271459457537703
+        },
+        "GPX2": {
+          "mean_tumor_pb": 0.3228,
+          "mean_normal_pb": 0.0247,
+          "lfc_tumor_vs_normal": 0.2981,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.15740695992216872
+        },
+        "XRCC6": {
+          "mean_tumor_pb": 0.5263,
+          "mean_normal_pb": 0.2499,
+          "lfc_tumor_vs_normal": 0.2764,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.029631455304216788
+        },
+        "BRCA1": {
+          "mean_tumor_pb": 0.0628,
+          "mean_normal_pb": 0.0048,
+          "lfc_tumor_vs_normal": 0.0579,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.0412920048877256
+        },
+        "UBD": {
+          "mean_tumor_pb": 0.2807,
+          "mean_normal_pb": 0.0137,
+          "lfc_tumor_vs_normal": 0.267,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.11248440863717797
+        },
+        "PMAIP1": {
+          "mean_tumor_pb": 0.4954,
+          "mean_normal_pb": 0.2426,
+          "lfc_tumor_vs_normal": 0.2528,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.0007518089681849593
+        }
+      }
+    },
+    "B": {
+      "n_cells": 3685,
+      "n_tumor_cells": 1901,
+      "n_normal_cells": 1357,
+      "genes": {
+        "ISG15": {
+          "mean_tumor_pb": 0.4296,
+          "mean_normal_pb": 0.3061,
+          "lfc_tumor_vs_normal": 0.1235,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.2074724919839755
+        },
+        "OAS2": {
+          "mean_tumor_pb": 0.0296,
+          "mean_normal_pb": 0.0285,
+          "lfc_tumor_vs_normal": 0.0011,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.9144008014084491
+        },
+        "OAS3": {
+          "mean_tumor_pb": 0.0284,
+          "mean_normal_pb": 0.0106,
+          "lfc_tumor_vs_normal": 0.0178,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.23734021569627756
+        },
+        "CH25H": {
+          "mean_tumor_pb": 0.006,
+          "mean_normal_pb": 0.0101,
+          "lfc_tumor_vs_normal": -0.0041,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.4619700743428098
+        },
+        "TREM2": {
+          "mean_tumor_pb": 0.0424,
+          "mean_normal_pb": 0.0024,
+          "lfc_tumor_vs_normal": 0.04,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.007069769421256718
+        },
+        "GPNMB": {
+          "mean_tumor_pb": 0.1945,
+          "mean_normal_pb": 0.0351,
+          "lfc_tumor_vs_normal": 0.1595,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.01005333097062446
+        },
+        "MMP12": {
+          "mean_tumor_pb": 0.0666,
+          "mean_normal_pb": 0.0005,
+          "lfc_tumor_vs_normal": 0.0661,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.142562508630825
+        },
+        "PIK3CG": {
+          "mean_tumor_pb": 0.077,
+          "mean_normal_pb": 0.0652,
+          "lfc_tumor_vs_normal": 0.0118,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.6294442927284262
+        },
+        "NDUFB8": {
+          "mean_tumor_pb": 0.6809,
+          "mean_normal_pb": 0.3094,
+          "lfc_tumor_vs_normal": 0.3715,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.003150208327823721
+        },
+        "COQ9": {
+          "mean_tumor_pb": 0.1304,
+          "mean_normal_pb": 0.0263,
+          "lfc_tumor_vs_normal": 0.1041,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.04363058280594079
+        },
+        "ABAT": {
+          "mean_tumor_pb": 0.0734,
+          "mean_normal_pb": 0.0115,
+          "lfc_tumor_vs_normal": 0.0618,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.24916401509709815
+        },
+        "SLC7A11": {
+          "mean_tumor_pb": 0.0621,
+          "mean_normal_pb": 0.0022,
+          "lfc_tumor_vs_normal": 0.0599,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.17191926122261889
+        },
+        "GPX2": {
+          "mean_tumor_pb": 0.4778,
+          "mean_normal_pb": 0.0147,
+          "lfc_tumor_vs_normal": 0.4631,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.11689741212283859
+        },
+        "XRCC6": {
+          "mean_tumor_pb": 0.4436,
+          "mean_normal_pb": 0.2816,
+          "lfc_tumor_vs_normal": 0.162,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.0992609076493804
+        },
+        "BRCA1": {
+          "mean_tumor_pb": 0.0546,
+          "mean_normal_pb": 0.0064,
+          "lfc_tumor_vs_normal": 0.0482,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.21166637001934285
+        },
+        "UBD": {
+          "mean_tumor_pb": 0.2683,
+          "mean_normal_pb": 0.0062,
+          "lfc_tumor_vs_normal": 0.2621,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.18705240812037985
+        },
+        "PMAIP1": {
+          "mean_tumor_pb": 0.2401,
+          "mean_normal_pb": 0.3332,
+          "lfc_tumor_vs_normal": -0.0931,
+          "n_pat_tumor": 10,
+          "n_pat_normal": 8,
+          "p": 0.08382103565050289
+        }
+      }
+    }
+  },
+  "hypotheses": {
+    "REV001E-H20": {
+      "supported": false,
+      "metric": {
+        "TREM2_mye_to_hep": 9.657,
+        "PIK3CG_mye_to_hep": 1.501,
+        "GPNMB_mye_to_hep": 4.819
+      }
+    }
+  },
+  "grader_flags": {
+    "confounder_controlled": true,
+    "has_negative_control_or_tost": false,
+    "is_multi_omic": false,
+    "is_causal_genetics": false,
+    "n_cohorts_or_datasets": 1,
+    "replicated_independently": true
+  }
+}

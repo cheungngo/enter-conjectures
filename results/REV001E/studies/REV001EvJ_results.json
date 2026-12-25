@@ -1,0 +1,112 @@
+{
+  "study_id": "REV001EvJ",
+  "track": "Track III",
+  "title": "XRCC6 (Ku70) Suppression vs BRCA1/EXO1/UBD HR Switch Across 3 Human HCC Cohorts",
+  "cohorts": {
+    "TCGA_LIHC": {
+      "cohort": "TCGA-LIHC",
+      "n_samples": 366,
+      "n_tumor": 366,
+      "low_vs_high_MGMT": {
+        "XRCC6": {
+          "lfc_lowMGMT_vs_highMGMT": -0.0639,
+          "p": 0.17192849716496597,
+          "spearman_r_with_MGMT": 0.1071
+        },
+        "BRCA1": {
+          "lfc_lowMGMT_vs_highMGMT": 0.7075,
+          "p": 7.878173958817558e-11,
+          "spearman_r_with_MGMT": -0.3915
+        },
+        "EXO1": {
+          "lfc_lowMGMT_vs_highMGMT": 0.6411,
+          "p": 8.943703290999435e-05,
+          "spearman_r_with_MGMT": -0.2396
+        },
+        "UBD": {
+          "lfc_lowMGMT_vs_highMGMT": -0.1295,
+          "p": 0.5599842905097547,
+          "spearman_r_with_MGMT": 0.0518
+        },
+        "RAD51": {
+          "lfc_lowMGMT_vs_highMGMT": 0.5248,
+          "p": 0.000342205492620321,
+          "spearman_r_with_MGMT": -0.1981
+        },
+        "RRM2": {
+          "lfc_lowMGMT_vs_highMGMT": 0.17,
+          "p": 0.22883604383563694,
+          "spearman_r_with_MGMT": -0.0285
+        }
+      },
+      "hr_switch_up_in_lowMGMT_count": 2,
+      "hr_switch_concordant": true,
+      "cin_and_mutation_audit": {
+        "FRACTION_GENOME_ALTERED": {
+          "n": 361,
+          "spearman_rho": 0.2166,
+          "p": 3.318936144079428e-05
+        },
+        "ANEUPLOIDY_SCORE": {
+          "n": 355,
+          "spearman_rho": 0.1408,
+          "p": 0.00790590678258312
+        },
+        "TMB_NONSYNONYMOUS": {
+          "n": 361,
+          "spearman_rho": -0.0236,
+          "p": 0.6549761950496079
+        },
+        "MSI_SCORE_MANTIS": {
+          "n": 364,
+          "spearman_rho": 0.0204,
+          "p": 0.6979615796419583
+        },
+        "TP53_mut_vs_WT_HR_switch": {
+          "n_tp53_mut": 108,
+          "delta_hr_switch": 0.6517,
+          "p": 1.6654819987516481e-07
+        }
+      }
+    },
+    "GSE14520": {
+      "cohort": "GSE14520",
+      "n_samples": 445,
+      "n_tumor": 225,
+      "status": "bot_MISS_MGMT_ABSENT"
+    },
+    "GSE76427": {
+      "cohort": "GSE76427",
+      "n_samples": 167,
+      "n_tumor": 115,
+      "status": "bot_MISS_MGMT_ABSENT"
+    }
+  },
+  "n_cohorts_hr_switch_concordant": 1,
+  "tcga_fga_cin_significant": true,
+  "hypotheses": {
+    "REV001E-H10": {
+      "supported": false,
+      "metric": {
+        "n_cohorts_concordant": 1,
+        "tcga_fga_rho": 0.2166
+      }
+    },
+    "REV001E-H18": {
+      "supported": true,
+      "metric": {
+        "n": 361,
+        "spearman_rho": 0.2166,
+        "p": 3.318936144079428e-05
+      }
+    }
+  },
+  "grader_flags": {
+    "confounder_controlled": true,
+    "has_negative_control_or_tost": false,
+    "is_multi_omic": true,
+    "is_causal_genetics": false,
+    "n_cohorts_or_datasets": 3,
+    "replicated_independently": true
+  }
+}

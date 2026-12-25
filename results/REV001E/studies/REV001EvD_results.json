@@ -1,0 +1,99 @@
+{
+  "study_id": "REV001EvD",
+  "track": "Track II",
+  "title": "Nuclear-to-Mitochondrial HYP-EC-0051 (OXPHOS <-> DNA_REPAIR) Causal Cascade",
+  "oxphos_module_int_beta_ctrl": -0.4133,
+  "oxphos_module_int_se_ctrl": 0.1051,
+  "oxphos_module_int_t_ctrl": -3.932,
+  "oxphos_module_int_p_ctrl": 0.00011630054116525232,
+  "n_oxphos_genes_neg_fdr05_ctrl": 0,
+  "r_p53_vs_oxphos": 0.0002,
+  "p_p53_vs_oxphos": 0.9980716579009832,
+  "r_dsb_vs_oxphos": 0.3792,
+  "p_dsb_vs_oxphos": 1.0830076362891427e-08,
+  "gene_level_ctrl": {
+    "NDUFB8": {
+      "beta_int_ctrl": -0.2679,
+      "p_int_ctrl": 0.003279465065269062,
+      "fdr_int_ctrl": 0.20905041108567382
+    },
+    "NDUFS1": {
+      "beta_int_ctrl": -0.2643,
+      "p_int_ctrl": 0.011243460071149857,
+      "fdr_int_ctrl": 0.31082654624897954
+    },
+    "NDUFS2": {
+      "beta_int_ctrl": 0.1138,
+      "p_int_ctrl": 0.20559545520299938,
+      "fdr_int_ctrl": 0.6843750855916355
+    },
+    "NDUFV1": {
+      "beta_int_ctrl": -0.1445,
+      "p_int_ctrl": 0.12134159205869335,
+      "fdr_int_ctrl": 0.5940310749998736
+    },
+    "SDHB": {
+      "beta_int_ctrl": -0.19,
+      "p_int_ctrl": 0.06285721123372813,
+      "fdr_int_ctrl": 0.5021656838745914
+    },
+    "UQCRC2": {
+      "beta_int_ctrl": -0.1305,
+      "p_int_ctrl": 0.1391660655978715,
+      "fdr_int_ctrl": 0.6156569696252266
+    },
+    "COX4I1": {
+      "beta_int_ctrl": -0.0655,
+      "p_int_ctrl": 0.47816070277365785,
+      "fdr_int_ctrl": 0.8585546829725343
+    },
+    "COQ9": {
+      "beta_int_ctrl": -0.1763,
+      "p_int_ctrl": 0.12783383785294006,
+      "fdr_int_ctrl": 0.6034498461069455
+    },
+    "MTFP1": {
+      "beta_int_ctrl": -0.281,
+      "p_int_ctrl": 0.05611817703062228,
+      "fdr_int_ctrl": 0.47940852084629704
+    },
+    "ECI1": {
+      "beta_int_ctrl": -0.2582,
+      "p_int_ctrl": 0.003399680017022367,
+      "fdr_int_ctrl": 0.2091392560394029
+    },
+    "NAXE": {
+      "beta_int_ctrl": -0.1495,
+      "p_int_ctrl": 0.09199527237956019,
+      "fdr_int_ctrl": 0.5633406290280569
+    },
+    "NAMPT": {
+      "beta_int_ctrl": -0.0599,
+      "p_int_ctrl": 0.6846809938492195,
+      "fdr_int_ctrl": 0.9323656362783651
+    },
+    "SIRT3": {
+      "beta_int_ctrl": -0.1374,
+      "p_int_ctrl": 0.15364154790227266,
+      "fdr_int_ctrl": 0.6307609780593266
+    }
+  },
+  "hypotheses": {
+    "REV001E-H06": {
+      "supported": true,
+      "metric": {
+        "oxphos_beta_ctrl": -0.4133,
+        "oxphos_p_ctrl": 0.00011630054116525232,
+        "n_neg_sig": 0
+      }
+    }
+  },
+  "grader_flags": {
+    "confounder_controlled": true,
+    "has_negative_control_or_tost": false,
+    "is_multi_omic": false,
+    "is_causal_genetics": false,
+    "n_cohorts_or_datasets": 1,
+    "replicated_independently": false
+  }
+}
