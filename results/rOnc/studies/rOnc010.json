@@ -1,0 +1,58 @@
+{
+  "study_id": "rOnc010",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "The ADC Gold Rush Audit: Spatial Antigen Heterogeneity, Payload Sensitivity & OpenFDA FAERS True-PS Toxicity vs Trial Pipeline",
+  "track": "Track_C_Targeted_ADC_Plasticity",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_spatial"
+  ],
+  "datasets_used": [
+    "10x_Visium_6Tumor_Atlas",
+    "GDSC2_Release8.5",
+    "DepMap_24Q4_Expr",
+    "OpenFDA_FAERS_TruePS",
+    "ClinicalTrials_gov_v2"
+  ],
+  "bot_miss_tags": [
+    "bot_MISS[ADC_CLINICAL_POST_TDXD_RNASEQ_COHORT_ABSENT_TRIANGULATED_VIA_VISIUM_GDSC2_FAERS]"
+  ],
+  "verdict": "CONFIRMED ADC SPATIAL HETEROGENEITY & TRUE-PS ILD TOXICITY WALL: Across 6 10x Visium solid-tumor sections, 10 clinical ADC targets exhibit markedly higher intra-tumoral spatial Gini inequality than housekeeping controls (mean Gini 0.709 vs 0.263, d=1.56, MWU p=3.60e-11); GDSC2 confirms ABCB1 MDR1 efflux drives resistance to microtubule/Topo-I payloads independent of proliferation, and OpenFDA FAERS True-PS proves trastuzumab deruxtecan carries a primary-suspect ILD ROR=17.20 (97% PS purity) while stripping 20.0x co-medication bystander inflation on levothyroxine (True-PS ROR=1.10).",
+  "adc_targets_mean_spatial_gini": 0.709,
+  "housekeeping_mean_spatial_gini": 0.2628,
+  "spatial_gini_adc_vs_hk_d": 1.5583,
+  "spatial_gini_adc_vs_hk_mwu_p": 3.604124913291747e-11,
+  "spatial_cv_adc_vs_hk_d": 0.5826,
+  "spatial_cv_adc_vs_hk_p": 0.0014882635194898397,
+  "tdxd_ild_true_ps_ror": 17.1984,
+  "tdxd_ild_true_ps_purity": 0.97,
+  "levothyroxine_negctrl_true_ps_ror": 1.0988,
+  "levothyroxine_bystander_inflation_stripped": 20.0,
+  "ctgov_adc_domains_audited": 12,
+  "visium_breast_erbb2_trop2_perm": {
+    "null_kind": "LAYER_RESTRICTED_PERMUTATION",
+    "observed_stat": 0.27160015969980583,
+    "n_permutations": 999,
+    "p_value": 0.001,
+    "p_min_resolution": 0.001,
+    "bar_increment": 0
+  },
+  "cgr_adc_pareto": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ]
+}

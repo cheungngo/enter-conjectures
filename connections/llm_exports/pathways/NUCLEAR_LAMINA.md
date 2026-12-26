@@ -1,5 +1,5 @@
 # Pathway Context Pack: NUCLEAR_LAMINA (`PATHWAY:NUCLEAR_LAMINA`)
-- Studies: 8 | Suites: 6
+- Studies: 9 | Suites: 7
 
 ## Claims
 - `CLM-083HvI-000` (083HvI/083H): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability — COMPLETED_EMPIRICAL', 'title': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability'}`
@@ -18,3 +18,5 @@
 - `CLM-EGC-sci-v17X-03-entergeno-001` (EGC-sci-v17X-03-entergeno/ENTERGENO3): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'EGC-sci-v17X-03-entergeno', 'summary': 'Nuclear Lamina Cohort-Deletion Stability Audit [EMPIRICAL_DEPOSITED_REPLAY, R6]'}`
 - `CLM-rBH058-000` (rBH058/rBH): REPORTS_PRIMARY_FINDING `{'summary': 'Across N=143 human dermal fibroblasts spanning ages 1-94 yr + HGPS progeria (GSE113957), dual OXPHOS+proliferation QR firewall tests 4 LINK-19 bridges (ATP2A2<->NUP93 firewall r=+0.157, ATP2A2<->ODC1 r=-0.088, SENESCENCE<->LMNA r=+0.310); micro-dissected pure ', 'title': 'Nuclear Lamina Progerin (LMNA/NUP93/NUP153) x ATP2A2 Splicing & Lifelong Masters Athlete Single-Fiber (MHC I/IIa) Resilience'}`
 - `CLM-rBH058-001` (rBH058/rBH): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rBH058', 'summary': 'Across N=143 human dermal fibroblasts spanning ages 1-94 yr + HGPS progeria (GSE113957), dual OXPHOS+proliferation QR firewall tests 4 LINK-19 bridges (ATP2A2<->NUP93 firewall r=+0.157, ATP2A2<->ODC1 r=-0.088, SENESCENCE'}`
+- `CLM-rOnc012-000` (rOnc012/rOnc): REPORTS_PRIMARY_FINDING `{'summary': 'CONFIRMED NUCLEAR-LAMINA & ERAD REMODELING IN NEPC PLASTICITY (TENS-0017 / BRIDGE-006): In SU2C/PCF 2019 mCRPC (n=266 with RNA-seq + CNA), LMNA loss/remodeling remains coupled to neuroendocrine transdifferentiation even after controlling for RB1/TP53 copy-numb', 'title': 'Neuroendocrine Prostate Cancer (NEPC) Lineage Plasticity: LMNA Nuclear Lamina (TENS-0017) & FOXRED2/TXNDC16 ERAD (BRIDGE-006) Proteogenomics'}`
+- `CLM-rOnc012-001` (rOnc012/rOnc): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rOnc012', 'summary': 'CONFIRMED NUCLEAR-LAMINA & ERAD REMODELING IN NEPC PLASTICITY (TENS-0017 / BRIDGE-006): In SU2C/PCF 2019 mCRPC (n=266 with RNA-seq + CNA), LMNA loss/remodeling remains coupled to neuroendocrine transdifferentiation even '}`

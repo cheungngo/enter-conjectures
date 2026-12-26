@@ -1,0 +1,133 @@
+{
+  "study_id": "rOnc020",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Programme rOnc Capstone: Unified ENTER-KIS 2.0 Oncology KG Merge (CONN-RONC-*), LINK-19 Calibration & Dual-Mode Integrity Seal",
+  "track": "Track_E_Toxicities_Evolution_KG",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "enter_connections_v2.0.0",
+    "ClinicalTrials_gov_v2_12Domains",
+    "OpenFDA_FAERS_TruePS_24Drugs",
+    "rOnc000_rOnc019_Empirical_Outputs"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "CAPSTONE ENTER-KIS 2.0 CLOSURE SEALED: Integrated 21/21 S1_GOLD live public oncology studies across all 11/11 cheungngo/enter-genomics packages, merging 16 new CONN-RONC-* edges and 6 preserved TENS-RONC-* contradictions (automatic_resolution=False) against 452 frozen enter-connections v2.0.0 edges and 160 contradictions with 0 ID collisions (LINK-19 Precision@5=100.0%, Precision@10=100.0%, calibration Brier=0.0150), reconciled against 6,725 ClinicalTrials.gov v2 oncology registrations and 24 OpenFDA FAERS True-PS drug audits.",
+  "n_studies_integrated": 21,
+  "n_enter_genomics_packages_verified": 11,
+  "frozen_ec_connections_checked": 452,
+  "frozen_ec_contradictions_checked": 160,
+  "frozen_ec_claims_checked": 3165,
+  "id_collisions_detected": 0,
+  "new_conn_ronc_edges_n": 16,
+  "new_tens_ronc_contradictions_n": 6,
+  "link19_precision_at_5": 1.0,
+  "link19_precision_at_10": 1.0,
+  "kis2_calibration_brier": 0.014986,
+  "ctgov_total_oncology_trials_indexed": 6725,
+  "faers_drugs_audited_n": 24,
+  "prs_kg_geometry": {
+    "component_names": [
+      "KIS2_Prob",
+      "Evidence_Score",
+      "Priority_Score"
+    ],
+    "condition_number": 1612.6227958642999,
+    "min_eigenvalue": 0.0018336420487373504,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_ILL_CONDITIONED",
+    "bar_increment": 0
+  },
+  "fmap_kg_matrix_rep": {
+    "status": "passed",
+    "representation_status": "passed",
+    "symmetry_status": "passed",
+    "definiteness_status": "passed",
+    "rank_status": "passed",
+    "conditioning_status": "passed",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "sha256:9d0f3780eb1ee8c9",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 3,
+    "positive_rank": 3,
+    "n_positive": 3,
+    "n_negative": 0,
+    "n_zero": 0,
+    "dimension": 3,
+    "min_eigenvalue": 0.001833642049,
+    "condition_number": 1612.622796,
+    "limitations": [
+      "Numerical representation validity does not establish population/reference compatibility (FMAP-INV-022)."
+    ]
+  },
+  "cgr_kg_sign_audit": {
+    "value": {
+      "net_sum": 6.1345,
+      "l1_sum": 6.1345,
+      "cancellation_ratio": 0.0,
+      "n_positive": 16,
+      "n_negative": 0,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 16,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "magma_kg_witness": [
+    0.0001000000000000445,
+    {
+      "operation": "combine.acat",
+      "requested_backend": "enter-core",
+      "resolved_backend": "enter-core",
+      "implementation_version": "2.1.0",
+      "execution_status": "EXECUTED",
+      "fallback_used": false,
+      "input_digest": "sha256:8b5fcce9a456ece5f7c12977e8e6cc8a48f3c5ffb3deabbb1db322db6d9fa9d2",
+      "output_digest": "sha256:cda0767d4a2775e11b14c591601735681fdddb65f9ee436401fa68739535ce16",
+      "notes": {
+        "log_p_available": true
+      },
+      "capability_status": "study_executed"
+    }
+  ]
+}

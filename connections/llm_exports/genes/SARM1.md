@@ -1,5 +1,5 @@
 # Gene Context Pack: SARM1 (`GENE:SARM1`)
-- Studies: 14 | Suites: 12
+- Studies: 15 | Suites: 13
 
 ## Claims
 - `CLM-110AvJ-000` (110AvJ/110A): REPORTS_PRIMARY_FINDING `{'summary': 'Indirect transcriptional support; shared cohorts with 110AvI; no NAD+/Ca2+ flux', 'title': 'Orai Ca2+ Entry & NAD+-Cleaving TIR/SARM1 Transcriptional Axis in Microglia & Nerve'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

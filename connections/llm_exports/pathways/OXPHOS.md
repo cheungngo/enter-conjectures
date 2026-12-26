@@ -1,5 +1,5 @@
 # Pathway Context Pack: OXPHOS (`PATHWAY:OXPHOS`)
-- Studies: 114 | Suites: 49
+- Studies: 122 | Suites: 50
 
 ## Claims
 - `CLM-011CvQ-000` (011CvQ/011C): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (011C v2.0.0, ENTER-SIS 4.4, outcome=REPLICATED_MULTI_OMIC, bot_MISS=0)', 'title': 'Mitochondrial Functional Specificity & OXPHOS-Adjusted MitoRNA'}`

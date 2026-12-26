@@ -1,25 +1,17 @@
-# BRIDGE-020: Data-Driven Bridge (LINK-01): Shared gene PDCD1 converges across 8 suites (14 studies)
+# BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for NUP93
 
-- **Source Connection:** `CONN-00038` (`LINK-01`)
-- **Evidence Tier:** `K2_REPLICATED` | **Evidence Score:** `95.35` | **Priority Score:** `78.25`
-- **Flags:** `SHARED_DATASET`
+- **Source Connection:** `CONN-00499` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.42` | **Priority Score:** `78.95`
+- **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:PDCD1 across 8 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:NUP93 across 4 suites.
 
 ## Supporting Studies
-- `108IvN` (108I)
-- `108JvS` (108J)
-- `109FvO` (109F)
 - `ATLAS_V9` (UNKNOWN)
-- `CONN04CvD` (CONN04C)
-- `CONN04CvG` (CONN04C)
-- `rBH004` (rBH)
-- `rBH056` (rBH)
-- `rBH057` (rBH)
-- `rNutr071` (rNutr)
-- `rNutr097` (rNutr)
-- `rSup006` (rSup)
+- `CONN01vA` (CONN01)
+- `CONN05vD` (CONN05)
+- `rBH058` (rBH)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

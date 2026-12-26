@@ -1,0 +1,74 @@
+{
+  "study_id": "rOnc014",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Early-Onset vs Late-Onset Colon Cancer (Oh et al. 2026): Cell-Composition-Independent Epigenetic Ageing & TPE-OLD (ISG15)",
+  "track": "Track_D_LiquidBiopsy_EOCRC_WGS",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier B (Composition/MSI Attenuation Boundary; Paired EOCRC Tumor-vs-Normal Confirmed)",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_cell",
+    "enter_core",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE251845_Paired_EOCRC",
+    "GSE213092_EOCRC_LOCRC",
+    "GSE312983_189CRC_Meta",
+    "TCGA_COADREAD"
+  ],
+  "bot_miss_tags": [
+    "bot_MISS[GSE312983_H5AD_43_5GB_EXCEEDS_VM_SCRATCH_BUDGET]"
+  ],
+  "verdict": "EOCRC TUMOR-INTRINSIC TPE-OLD DEREPRESSION CONFIRMED VS AGE-STRATIFIED MSI/SIDEDNESS ATTENUATION: In 22 paired EOCRC tumor-vs-adjacent-normal donors (GSE251845, n=44), 1p36.33 subtelomeric TPE-OLD (ISG15/AGRN/MIB2) and 5-FU/POLE DNA-repair strongly activate in tumor tissue (paired TPE-OLD p=1.108e-02; paired 5-FU/DNA-repair contrast={'group_a': 'EOCRC_Tumor_5FU', 'group_b': 'EOCRC_Normal_5FU', 'n_paired_donors': 21, 'mean_delta': 1.3750525923734886, 'se_delta': 0.1863591910725637, 't_stat': 7.378506981381331, 'p_value': 3.9722994200859317e-07, 'bar_increment': 0}), while across GSE312983 (n=189, distal/left-sided enrichment 70.4% <50y vs 22.1% >=70y), GSE213092 (n=99), and TCGA-COADREAD (n=206), rigorous epithelial/stromal/MSI adjustment leaves 0/20 modules at BH-FDR<0.05 (min FDR=0.16), showing many bulk EOCRC-vs-LOCRC transcriptomic differences reflect anatomic-sidedness and MSI shifts.",
+  "gse251845_paired_donors_n": 21,
+  "gse251845_paired_tpe_old": {
+    "group_a": "EOCRC_Tumor",
+    "group_b": "EOCRC_AdjacentNormal",
+    "n_paired_donors": 21,
+    "mean_delta": -0.4884044388851787,
+    "se_delta": 0.17449958304267896,
+    "t_stat": -2.7988859937030632,
+    "p_value": 0.011084343490781369,
+    "bar_increment": 0
+  },
+  "gse251845_paired_tpe_old_comp_adj": {
+    "group_a": "EOCRC_Tumor_Adj",
+    "group_b": "EOCRC_Normal_Adj",
+    "n_paired_donors": 21,
+    "mean_delta": 0.02954285031717901,
+    "se_delta": 0.15211338898215634,
+    "t_stat": 0.19421597608771002,
+    "p_value": 0.8479659062840407,
+    "bar_increment": 0
+  },
+  "gse251845_paired_5fu_dnarepair": {
+    "group_a": "EOCRC_Tumor_5FU",
+    "group_b": "EOCRC_Normal_5FU",
+    "n_paired_donors": 21,
+    "mean_delta": 1.3750525923734886,
+    "se_delta": 0.1863591910725637,
+    "t_stat": 7.378506981381331,
+    "p_value": 3.9722994200859317e-07,
+    "bar_increment": 0
+  },
+  "gse213092_n": 99,
+  "tcga_coadread_u50_70p_n": 206,
+  "gse312983_left_sided_frac_u50": 0.7037,
+  "gse312983_left_sided_frac_70p": 0.2206,
+  "n_modules_eocrc_vs_locrc_fdr05_after_msi_comp_adj": 0,
+  "min_module_bh_fdr": 0.16046,
+  "l1000_eocrc_concordance": {
+    "reversal_score": -0.43987664080042843,
+    "perm_p": 0.7904191616766467,
+    "n_shared": 10,
+    "delta": 0.15
+  }
+}

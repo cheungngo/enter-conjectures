@@ -7,7 +7,7 @@ from typing import Any
 import re
 
 _SUITE_PREFIX_RE = re.compile(
-    r"^(rNutr|rDrugN|rSup|rBH|CONN0[1-9][A-Z]?|REV00[1-9][A-Z]?|ENTERGENO3|CROSSWALK_ENTERGENO|ENTERGENO|[0-9]{3}[A-Z][a-z]?)"
+    r"^(rOnc|rNutr|rDrugN|rSup|rBH|CONN0[1-9][A-Z]?|REV00[1-9][A-Z]?|ENTERGENO3|CROSSWALK_ENTERGENO|ENTERGENO|[0-9]{3}[A-Z][a-z]?)"
 )
 
 

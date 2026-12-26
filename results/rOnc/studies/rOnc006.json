@@ -1,0 +1,64 @@
+{
+  "study_id": "rOnc006",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Falsifying Strong Warburg-Only Models: MitoCarta 3.0 OXPHOS (TENS-0033), SIRT5 (CONN-00388) & NAMPT (TENS-0018) Dependency in AML vs Solid Tumors",
+  "track": "Track_B_Metabolism_Ageing",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_core",
+    "enter_magma",
+    "enter_spatial"
+  ],
+  "datasets_used": [
+    "DepMap_24Q4_CRISPR",
+    "MitoCarta_3.0",
+    "CPTAC_6Cancer_Proteomics",
+    "10x_Visium_Breast",
+    "GTEx_v8_500Controls"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "STRONG WARBURG-ONLY MODEL FALSIFIED (Tier A+): Across 1178 DepMap 24Q4 CRISPR cell lines (22 lineages), Complex I-V OXPHOS core subunits are strongly pan-essential (median Chronos=-0.492 vs -0.101 matched decile controls, 22/22 lineages FDR<0.01; Myeloid/AML even deeper than solid tumors, d=-0.60, p=4.49e-04) alongside essential NAMPT (median Chronos=-0.294), whereas single-gene SIRT5 knockout is non-essential under standard media (median Chronos=0.063, resolving CONN-00388 redundancy); 6 CPTAC proteomics cohorts (n=1,131) and 10x Visium confirm co-existing OXPHOS + glycolytic metabolic zones.",
+  "depmap_crispr_lines_n": 1178,
+  "n_lineages_tested": 22,
+  "n_lineages_oxphos_fdr01": 22,
+  "pan_depmap_median_oxphos_core_chronos": -0.4923,
+  "myeloid_aml_median_oxphos_core_chronos": -0.5638,
+  "aml_vs_solid_oxphos_d": -0.5968,
+  "aml_vs_solid_oxphos_p": 0.00044866497586194023,
+  "pan_depmap_median_nampt_chronos": -0.2941,
+  "pan_depmap_median_sirt5_chronos": 0.0628,
+  "acat_lineage_oxphos_witness": [
+    8.516272439448095e-42,
+    {
+      "operation": "combine.acat",
+      "requested_backend": "enter-core",
+      "resolved_backend": "enter-core",
+      "implementation_version": "2.1.0",
+      "execution_status": "EXECUTED",
+      "fallback_used": false,
+      "input_digest": "sha256:38889d2525bf24e0263048b5b52e6a7750bedf9177306d58a9a16367dfc912bc",
+      "output_digest": "sha256:2517e22fda1781beda7f29d42ed27620f690c598ec054b9755391d77ef9ef916",
+      "notes": {
+        "log_p_available": true
+      },
+      "capability_status": "study_executed"
+    }
+  ],
+  "visium_breast_oxphos_hypoxia_perm": {
+    "null_kind": "LAYER_RESTRICTED_PERMUTATION",
+    "observed_stat": 0.3976724996764966,
+    "n_permutations": 999,
+    "p_value": 0.001,
+    "p_min_resolution": 0.001,
+    "bar_increment": 0
+  }
+}

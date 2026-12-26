@@ -1,0 +1,115 @@
+{
+  "study_id": "rOnc008",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "GLP1R <-> PDCD1 (BRIDGE-015, CONN-00385) & GLP1R <-> OXPHOS (CONN-00390) in Ovarian & Pancreatic Oncology",
+  "track": "Track_B_Metabolism_Ageing",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier D (Falsified Direct Tumor-Intrinsic / Indirect Systemic Only)",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_coloc",
+    "enter_core",
+    "enter_mr",
+    "enter_spatial"
+  ],
+  "datasets_used": [
+    "GTEx_v8_54Tissue",
+    "GTEx_v2_eQTL",
+    "OpenTargets_v4",
+    "TCGA_OV_PAAD",
+    "CPTAC_OV_PDAC",
+    "10x_Visium_Ovarian",
+    "OpenFDA_FAERS_TruePS"
+  ],
+  "bot_miss_tags": [
+    "bot_MISS[CPTAC_MS_GLP1R_BELOW_DETECTION_FLOOR_CONFIRMS_EXPRESSION_WALL]"
+  ],
+  "verdict": "DIRECT TUMOR-INTRINSIC GLP1R CAUSALITY FALSIFIED (INDIRECT METABOLIC/IMMUNE CIRCUIT): GLP1R hits a severe malignant-epithelial expression wall (GTEx Ovary=0.00 TPM vs Pancreas=4.68 TPM; 10x Visium Ovarian GLP1R+ spots=0.00%; undetected in CPTAC-OV/PDAC MS proteomics), cis-GLP1R MR is null for direct ovarian/pancreatic carcinogenesis (Anderson-Rubin={'null_value': 0.0, 'test_statistic': 0.14512471655328796, 'p_value': 0.7032385833989317, 'reference_distribution': 'chi2(df=1)', 'effective_rank': 1, 'confidence_set': {'kind': <ConfidenceSetKind.BOUNDED: 'bounded'>, 'intervals': [[-0.18285714285714239, 0.11285714285714299]], 'level': 0.95, 'method': 'anderson_rubin', 'diagnostic_note': ''}, 'identification_strength': 'bounded_under_valid_iv', 'calibration_scope': 'valid_iv_known_covariance_not_pleiotropy_robust'}, exact coloc PP.H4=0.0384; Open Targets top disease='type 2 diabetes mellitus'), and OpenFDA FAERS True-PS disproportionality proves GLP-1RAs carry NO excess pancreatic/ovarian carcinoma signal over DPP4i sitagliptin (semaglutide True-PS ROR=0.322, n=4 co-reports vs sitagliptin ROR=2.318, n=62).",
+  "gtex_pancreas_glp1r_tpm": 4.68018,
+  "gtex_ovary_glp1r_tpm": 0.0,
+  "tcga_ov_pct_glp1r_gt_1tpm": 17.208,
+  "tcga_paad_pct_glp1r_gt_1tpm": 69.399,
+  "visium_ovarian_pct_glp1r_pos_spots": 0.0,
+  "visium_6section_mean_pct_glp1r_pos_spots": 0.5191,
+  "cptac_ov_glp1r_detected": false,
+  "cptac_pdac_glp1r_detected": false,
+  "cis_glp1r_fieller_ci": {
+    "kind": "bounded",
+    "intervals": [
+      [
+        -0.1912134381946922,
+        0.12534338294953998
+      ]
+    ],
+    "level": 0.95,
+    "method": "fieller",
+    "diagnostic_note": ""
+  },
+  "cis_glp1r_anderson_rubin": {
+    "null_value": 0.0,
+    "test_statistic": 0.14512471655328796,
+    "p_value": 0.7032385833989317,
+    "reference_distribution": "chi2(df=1)",
+    "effective_rank": 1,
+    "confidence_set": {
+      "kind": "bounded",
+      "intervals": [
+        [
+          -0.18285714285714239,
+          0.11285714285714299
+        ]
+      ],
+      "level": 0.95,
+      "method": "anderson_rubin",
+      "diagnostic_note": ""
+    },
+    "identification_strength": "bounded_under_valid_iv",
+    "calibration_scope": "valid_iv_known_covariance_not_pleiotropy_robust"
+  },
+  "cis_glp1r_exact_coloc": {
+    "pp_h0": 0.14901777823967388,
+    "pp_h1": 0.8121472740426464,
+    "pp_h2": 6.809428710869647e-05,
+    "pp_h3": 0.0003326798660251381,
+    "pp_h4": 0.038434173564545954,
+    "pp34": 0.03876685343057109,
+    "log_evidence": {
+      "H0": 0.0,
+      "H1": 1.6956160798169346,
+      "H2": -7.690927574958289,
+      "H3": -6.104640230568174,
+      "H4": -1.3551186154609116,
+      "log_s3": 12.31604051338419,
+      "log_s4": 10.157806849509317
+    },
+    "n_input": 10,
+    "n_finite": 10,
+    "n_nonfinite_excluded": 0,
+    "priors": {
+      "p1": 0.0001,
+      "p2": 0.0001,
+      "p12": 1e-05,
+      "prior_var_w1": 0.04,
+      "prior_var_w2": 0.04
+    },
+    "status": "OK"
+  },
+  "cis_glp1r_prior_surface_summary": "{'pp_h4_min': 0.00046260068640851, 'pp_h4_max': 0.2855632485274304, 'pp_h4_median': 0.0164156240177893, 'decision_stability': 'STABLE_FAIL', 'n_unique_variant_universes': 1, 'n_eli",
+  "faers_semaglutide_true_ps_ror": 0.3223,
+  "faers_sitagliptin_true_ps_ror": 2.3179,
+  "visium_ovarian_glp1r_pdcd1_perm": {
+    "null_kind": "LAYER_RESTRICTED_PERMUTATION",
+    "observed_stat": 0.0,
+    "n_permutations": 499,
+    "p_value": 1.0,
+    "p_min_resolution": 0.002,
+    "bar_increment": 0
+  }
+}

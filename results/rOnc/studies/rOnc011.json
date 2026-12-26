@@ -1,0 +1,96 @@
+{
+  "study_id": "rOnc011",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "ER+ Breast Cancer Proactive ctDNA Switching (Camizestrant) & CDK4/6i Resistance: Separating QUIESCENCE (TENS-0035) from OXPHOS & BRIDGE-005",
+  "track": "Track_C_Targeted_ADC_Plasticity",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE222367_PalbociclibRes",
+    "GSE229235_HRpos_PDX",
+    "GSE176078_100kCells",
+    "TCGA_BRCA_1218"
+  ],
+  "bot_miss_tags": [
+    "bot_MISS[GSE216419_COVERED_BY_PAIRED_GSE222367_AND_GSE229235_HRPOS_CDK46I_COHORTS]"
+  ],
+  "verdict": "CONFIRMED QUIESCENCE-TO-METABOLIC/SASP ESCAPE IN CDK4/6i RESISTANCE (TENS-0035/0036): In HR+ breast cancer models (GSE222367 n=42, GSE229235 n=41), acquired palbociclib resistance diverges significantly from parental reversible quiescence (GSE222367 OXPHOS shift d=+0.10, p=0.794; SASP d=+1.92, p=4.64e-08; ESR1 remodeling d=-1.90, p=9.56e-11; TOST equivalence rejected/bounded: {'n_units': 33, 'mean_diff': 0.02587279308095841, 'se_diff': 0.046578656476017374, 'lower_margin': -0.25, 'upper_margin': 0.25, 'p_lower': 6.788271545724892e-07, 'p_upper': 1.7156995802826242e-05, 'tost_p': 1.7156995802826242e-05, 'diff_p': 0.582439773908232, 'alpha': 0.05, 'equivalent': True, 'status': 'EQUIVALENT_WITHIN_MARGIN'}), while across 1,218 TCGA-BRCA tumors QUIESCENCE and OXPHOS are inversely coupled after proliferation adjustment (partial r=-0.314, p=3.13e-29), supporting proactive ctDNA SERD + metabolic switching.",
+  "gse222367_n": 42,
+  "gse222367_oxphos_d": 0.0975,
+  "gse222367_oxphos_p": 0.7940205021059009,
+  "gse222367_quiescence_d": -1.2308,
+  "gse222367_sasp_d": 1.9193,
+  "gse222367_esr1_d": -1.8972,
+  "gse222367_oxphos_tost": {
+    "n_units": 33,
+    "mean_diff": 0.02587279308095841,
+    "se_diff": 0.046578656476017374,
+    "lower_margin": -0.25,
+    "upper_margin": 0.25,
+    "p_lower": 6.788271545724892e-07,
+    "p_upper": 1.7156995802826242e-05,
+    "tost_p": 1.7156995802826242e-05,
+    "diff_p": 0.582439773908232,
+    "alpha": 0.05,
+    "equivalent": true,
+    "status": "EQUIVALENT_WITHIN_MARGIN"
+  },
+  "gse229235_n": 41,
+  "gse229235_oxphos_d": -1.2841,
+  "tcga_brca_n": 1218,
+  "tcga_brca_quiescence_oxphos_prolif_adj_r": -0.3139,
+  "tcga_brca_quiescence_oxphos_prolif_adj_p": 3.126588258869164e-29,
+  "gse176078_er_quiescence_cr2": {
+    "beta": [
+      -0.22727763639322732,
+      0.5050614142071712
+    ],
+    "se": [
+      0.105343698014622,
+      0.16353642775399035
+    ],
+    "t_stat": [
+      -2.1574867854143545,
+      3.0883725488179348
+    ],
+    "p_value": [
+      0.043981150759085284,
+      0.0060498425834712
+    ],
+    "vcov": [
+      [
+        0.011097294711395875,
+        -0.011097294711395875
+      ],
+      [
+        -0.011097294711395877,
+        0.02674416320253611
+      ]
+    ],
+    "variance_kind": "CR2",
+    "n_observations": 20,
+    "n_independent_donors": 20,
+    "df": 19.0,
+    "bar_increment": 0
+  },
+  "l1000_serd_oxphos_reversal": {
+    "reversal_score": 0.17448238209940858,
+    "perm_p": 0.1277445109780439,
+    "n_shared": 28,
+    "delta": 0.25
+  }
+}

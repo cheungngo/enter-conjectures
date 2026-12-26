@@ -1,17 +1,25 @@
-# BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene NUP93 converges across 4 suites (4 studies)
+# BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene C9orf72 converges across 8 suites (14 studies)
 
-- **Source Connection:** `CONN-00035` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.42` | **Priority Score:** `75.25`
+- **Source Connection:** `CONN-00008` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.05` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:NUP93 across 4 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:C9orf72 across 8 suites.
 
 ## Supporting Studies
-- `ATLAS_V9` (UNKNOWN)
-- `CONN01vA` (CONN01)
-- `CONN05vD` (CONN05)
-- `rBH058` (rBH)
+- `110DvB` (110D)
+- `110EvAA` (110E)
+- `110EvF` (110E)
+- `110EvG` (110E)
+- `110EvH` (110E)
+- `110EvI` (110E)
+- `110EvJ` (110E)
+- `110EvL` (110E)
+- `110FvF` (110F)
+- `110GvC` (110G)
+- `110HvL` (110H)
+- `CONN04vE` (CONN04)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

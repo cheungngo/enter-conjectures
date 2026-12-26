@@ -1,0 +1,76 @@
+{
+  "study_id": "rOnc007",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "HYP-EC-0051 / CONN-00338 (DNA_REPAIR <-> OXPHOS) Antagonism & BRCA1/BARD1 (TENS-0006/0007) PARP-Inhibitor Resistance",
+  "track": "Track_B_Metabolism_Ageing",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE235980_Isogenic_Olaparib",
+    "GSE314448_Metadata",
+    "DepMap_24Q4_CRISPR_Expr",
+    "GDSC2_Release8.5"
+  ],
+  "bot_miss_tags": [
+    "bot_MISS[GSE314448_CUTNRUN_BIGWIG_ONLY_NO_RNASEQ_MATRIX]"
+  ],
+  "verdict": "CONFIRMED PROLIFERATION-FIREWALLED DNA_REPAIR-OXPHOS REWIRING: Across 1673 DepMap 24Q4 lines, BRCA1-BARD1 heterodimer co-essentiality is extreme (r=0.544, p=9.51e-92) while raw DNA_REPAIR-OXPHOS co-expression (r=+0.582) undergoes CONN06vA attenuation/sign shift once S-phase proliferation is partialed out (r_adj=+0.258, p=8.54e-27); in isogenic BRCA1-deficient olaparib resistance (GSE235980) and GDSC2 PARPi curves (3470 drug-line pairs across 5 PARPi), proliferation-adjusted OXPHOS rewiring tracks acquired PARPi resistance (isogenic d_adj=-1.63).",
+  "depmap_brca1_bard1_crispr_r": 0.5441,
+  "depmap_brca1_bard1_crispr_p": 9.514424325318815e-92,
+  "depmap_ddr_oxphos_raw_r": 0.5817,
+  "depmap_ddr_oxphos_prolif_adj_r": 0.2578,
+  "depmap_ddr_oxphos_prolif_adj_p": 8.54107427078097e-27,
+  "gse235980_olres_oxphos_raw_d": -1.2455,
+  "gse235980_olres_oxphos_prolif_adj_d": -1.6341,
+  "gse235980_olres_oxphos_prolif_adj_p": 0.10001860886819662,
+  "gdsc2_parpi_matched_curves_n": 3470,
+  "sign_cancellation_audit": {
+    "value": {
+      "net_sum": 0.6966081623961146,
+      "l1_sum": 0.9824237996623452,
+      "cancellation_ratio": 0.29092906479308034,
+      "n_positive": 2,
+      "n_negative": 5,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 7,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "l1000_parp_reversal": {
+    "reversal_score": 0.11489407020409259,
+    "perm_p": 0.3413173652694611,
+    "n_shared": 29,
+    "delta": 0.2
+  }
+}

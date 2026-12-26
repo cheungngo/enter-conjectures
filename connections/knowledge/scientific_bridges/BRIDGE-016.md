@@ -1,25 +1,25 @@
-# BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene C9orf72 converges across 8 suites (14 studies)
+# BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene BRCA1 converges across 13 suites (17 studies)
 
-- **Source Connection:** `CONN-00008` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.05` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00006` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.29` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:C9orf72 across 8 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:BRCA1 across 13 suites.
 
 ## Supporting Studies
-- `110DvB` (110D)
-- `110EvAA` (110E)
-- `110EvF` (110E)
-- `110EvG` (110E)
-- `110EvH` (110E)
-- `110EvI` (110E)
-- `110EvJ` (110E)
-- `110EvL` (110E)
-- `110FvF` (110F)
-- `110GvC` (110G)
-- `110HvL` (110H)
-- `CONN04vE` (CONN04)
+- `083FvM` (083F)
+- `084CvD` (084C)
+- `084CvK` (084C)
+- `084EvK` (084E)
+- `108HvP` (108Hv)
+- `108IvP` (108I)
+- `109AvD` (109A)
+- `109AvF` (109A)
+- `109BvB` (109B)
+- `109BvB-ortholog-entergeno` (ENTERGENO3)
+- `CONN04CvF` (CONN04C)
+- `CONN06vD` (CONN06)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

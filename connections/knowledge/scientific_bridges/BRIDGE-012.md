@@ -1,25 +1,24 @@
-# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene SARM1 converges across 12 suites (14 studies)
+# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene ABAT converges across 8 suites (11 studies)
 
-- **Source Connection:** `CONN-00041` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.79` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00001` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.8` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SARM1 across 12 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ABAT across 8 suites.
 
 ## Supporting Studies
-- `110AvJ` (110A)
-- `110EvAA` (110E)
-- `110FvW` (110F)
-- `110HvS` (110H)
-- `113AvY` (113A)
-- `113CvZ` (113C)
-- `CONN04vA` (CONN04)
-- `CONN04vF` (CONN04)
-- `CONN05CvC` (CONN05C)
+- `107AvA` (107A)
+- `107BvV` (107B)
+- `107BvX` (107B)
+- `CONN05CvD` (CONN05C)
+- `CONN05CvF` (CONN05C)
 - `CONN05CvG` (CONN05C)
-- `REV002CvW` (REV002C)
-- `rBH052` (rBH)
+- `CONN06vE` (CONN06)
+- `REV001EvE` (REV001E)
+- `rBH038` (rBH)
+- `rNutr085` (rNutr)
+- `rSup041` (rSup)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

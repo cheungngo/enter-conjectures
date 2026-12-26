@@ -1,0 +1,53 @@
+{
+  "study_id": "rOnc003",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Solid-Tumor CAR-T, BiTE & mRNA Vaccine Failure Atlas: Spatial Exclusion, B2M/MHC-I Loss & Normal-Tissue Toxicity Firewall",
+  "track": "Track_A_ImmunoOncology",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core",
+    "enter_spatial"
+  ],
+  "datasets_used": [
+    "10x_Visium_6Tumor_Atlas",
+    "GTEx_v8_54Tissue",
+    "TCGA_LUAD_BRCA_LAML",
+    "OpenFDA_FAERS_TruePS"
+  ],
+  "bot_miss_tags": [
+    "bot_MISS[GD2_DISIALOGANGLIOSIDE_PROFILED_VIA_B4GALNT1_SYNTHASE]"
+  ],
+  "verdict": "CONFIRMED DUAL SOLID-TUMOR CAR-T FIREWALL: Solid-tumor CAR-T antigens exhibit 25.5x higher median GTEx v8 vital-organ ceiling expression than approved B-cell/BCMA targets (89.0 vs 3.49 TPM; 7/11 trigger cgr_enter vital-organ backfire flags), compounded across 6/6 10x Visium solid tumors by stromal-rim CD8A exclusion (mean rim-vs-core d=0.16) and core B2M-low cold zones, while OpenFDA FAERS confirms high True-PS CRS/neurotoxicity purity (95.8%) across 5 approved CAR-T/BiTE agents.",
+  "n_visium_sections": 6,
+  "mean_cd8a_rim_vs_core_d": 0.1615,
+  "heme_cart_median_max_vital_tpm": 3.49,
+  "solid_cart_median_max_vital_tpm": 89.0,
+  "solid_vs_heme_vital_tpm_fold": 25.5,
+  "n_vital_backfire_flagged_targets": 7,
+  "faers_cart_bite_mean_true_ps_purity": 0.958,
+  "faers_cart_bite_max_true_ps_ror": 562.87,
+  "cgr_pareto_summary": [
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ]
+}

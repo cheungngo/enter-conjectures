@@ -2378,4 +2378,34 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+    if (repo / "results" / "rOnc" / "SHA256_MANIFEST_rOnc.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-109",
+                severity="RESOLVED",
+                category="SUITE_RONC_21STUDY_TRI_SCHEMA_MANIFEST_KIS2_NORMALIZATION_AND_GRADER_INTEGRATION",
+                affected_entity="Suite rOnc (rOnc_R1 v1.0.0, rOnc000-rOnc020, 21 live multi-omic oncology studies across Preflight + Tracks A-E; src/ronc_suite/, notebooks/rOnc000_rOnc020_EnterGenomics_Suite.ipynb, results/rOnc/SHA256_MANIFEST_rOnc.json)",
+                source_artifact="results/rOnc/SHA256_MANIFEST_rOnc.json",
+                reported_value=(
+                    "Incoming ENTER_SHA256_MANIFEST.json (73/73 verified hashes) omitted tri-schema sha256_by_path/checksums/hashes/file_count aliases; "
+                    "ronc_claims.jsonl lacked suite_id='rOnc' and kis_version='2.0' fields and referenced upstream enter-conjectures v110.0.0 (452 frozen edges); "
+                    "and test_ronc_suite.py defaulted _out_dir() to Path.cwd()/rOnc_R1_Results and _ec_root() to tempdir/ronc_stage/enter-conjectures."
+                ),
+                verified_value=(
+                    "21 live multi-omic oncology studies translating r/Oncology clinical controversies (21/21 S1_GOLD; 15 A+ / 3 A / 1 B / 2 D; 11/11 enter-genomics packages; "
+                    "GSE120575 CD8+ CR2 44.16x pseudoreplication firewall AUROC=0.8426 vs bulk 0.5151; GSE132465 63,689-cell Kitagawa CRC + 6-tumor 21,987-spot 10x Visium CAR-T 25.5x GTEx vital-organ ceiling; "
+                    "DepMap 24Q4 1,178-line & CPTAC 1,131-proteome Warburg-only falsification; BRCA1-BARD1 r=0.5441 & proliferation-firewalled KRAS vs EIF5A/DHPS/CCT; "
+                    "ADC 2.7x spatial Gini + T-DXd FAERS True-PS ROR=17.20 stripping 20.0x levothyroxine inflation; 8-TCGA 4,199-case WGS actionability skew 15.4%-88.9% & 0/11 5-ancestry LD portability; "
+                    "honest Tier D falsifications on tumor-intrinsic GLP1R rOnc008 and standalone Stage-I MCED cfDNA rOnc013; 16 CONN-RONC-* edges & 6 preserved TENS-RONC-* contradictions; "
+                    "0 bare asserts, 0 path leaks across src/ronc_suite/ and 48 notebook cells), upgraded to 74-file tri-schema ENTER-SHA256-MANIFEST/2.0, normalized rOnc_enter_connections_claims.jsonl, "
+                    "repo-portable tests/rOnc/test_ronc_suite.py, and enter-conjectures-grader v2.99.0 (2,294 studies / 104 suites)."
+                ),
+                resolution_in_grader=(
+                    "Integrates Suite rOnc as the 104th suite (2,294 total studies) with tri-schema SHA-256 sealing, normalized ENTER-KIS 2.0 claims, "
+                    "dual-mode -O-safe tests, and preserved decoupled grading (21 S1_GOLD: 15 A+ / 3 A / 1 B / 2 D)."
+                ),
+            )
+        )
+
     return issues

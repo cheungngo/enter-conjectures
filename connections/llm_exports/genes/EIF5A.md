@@ -1,5 +1,5 @@
 # Gene Context Pack: EIF5A (`GENE:EIF5A`)
-- Studies: 15 | Suites: 11
+- Studies: 16 | Suites: 12
 
 ## Claims
 - `CLM-083FvD-000` (083FvD/083F): REPORTS_PRIMARY_FINDING `{'summary': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq) — Live 083F v2.0 empirical execution (4 datasets, 1 bot_MISS witnesses)', 'title': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
