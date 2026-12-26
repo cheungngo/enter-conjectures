@@ -7438,12 +7438,12 @@ def _extract_rnutr(repo: Path) -> List[StudyEvidenceInput]:
 
 
 def _extract_ronc(repo: Path) -> List[StudyEvidenceInput]:
-    """Extract all 21 Suite rOnc (rOnc_R1, v1.0.0) live multi-omic oncology studies (rOnc000-rOnc020, 11/11 enter-genomics packages, ENTER-SIS 4.4 + ENTER-KIS 2.0)."""
+    """Extract all 41 unified Suite rOnc (rOnc_R1 + rOnc_W2_R1, v2.0.0) live multi-omic oncology studies (rOnc000-rOnc040, 11/11 enter-genomics packages, ENTER-SIS 4.4 + ENTER-KIS 2.0)."""
     studies_dir = repo / "results" / "rOnc" / "studies"
     if not studies_dir.is_dir():
         return []
     out: List[StudyEvidenceInput] = []
-    for i in range(21):
+    for i in range(41):
         sid = f"rOnc{i:03d}"
         sp = studies_dir / f"{sid}.json"
         if not sp.is_file():
@@ -7454,9 +7454,9 @@ def _extract_ronc(repo: Path) -> List[StudyEvidenceInput]:
         ft_raw = str(s.get("finding_tier") or "Tier A+")
         finding = str(s.get("verdict") or title)[:260]
         pkgs = set(s.get("packages_used") or [])
-        bot_tokens = s.get("bot_miss_tokens") or s.get("missingness_sentinels") or []
-        is_anc = sid in {"rOnc015", "rOnc019"} or "ancestry" in title.lower()
-        is_atlas = sid in {"rOnc000", "rOnc020"}
+        bot_tokens = s.get("bot_miss_tokens") or s.get("bot_miss_tags") or s.get("missingness_sentinels") or []
+        is_anc = sid in {"rOnc015", "rOnc019", "rOnc038"} or "ancestry" in title.lower()
+        is_atlas = sid in {"rOnc000", "rOnc020", "rOnc040"}
 
         if ft_raw.startswith("Tier D"):
             outcome_class = "NULL"

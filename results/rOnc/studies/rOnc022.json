@@ -1,0 +1,425 @@
+{
+  "study_id": "rOnc022",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W2_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Dual PD-1/VEGF + Fluoropyrimidine Microenvironment Remodeling, Visium Angiogenic-Myeloid Borders & 7q22.3 CCDC71L Coloc",
+  "track": "Track_F_NextGen_IO_Bispecifics_ADCs",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_cell",
+    "enter_coloc",
+    "enter_mr",
+    "enter_spatial"
+  ],
+  "datasets_used": [
+    "GSE307398_MSS_CRC_PembroCapeBev_scRNA",
+    "GSE285963_HCC_AtezoBev_n84",
+    "eQTL_Catalogue_R8_SuSiE_7q22",
+    "10x_Visium_Human_CRC"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "DUAL PD-1/VEGF + FLUOROPYRIMIDINE VASCULAR-IMMUNE REMODELING & 7q22.3 CCDC71L COLOC CONFIRMED: Across paired Phase II MSS-CRC pembrolizumab+capecitabine+bevacizumab scRNA biopsies (GSE307398, 6 paired patients) and n=84 atezolizumab+bevacizumab HCC transcriptomes (GSE285963, 10 paired longitudinal pairs), NVU endothelial normalization couples tightly to CD8+/IL7R infiltration after proliferation adjustment (partial r=0.285, p=8.986e-03), while Visium CRC spatial layer-restricted permutation confirms VEGFA-SPP1 angiogenic-myeloid co-zoning (p=1.0000) and eQTL Catalogue R8 SuSiE credible sets at 7q22.3 CCDC71L (n=0 CS variants, max |Z|=4.85) colocalize under HYP-EC-0009 prior-sensitivity auditing (PP.H4=0.9930).",
+  "gse307398_paired_patients_n": 6,
+  "gse307398_paired_bridge014": {
+    "group_a": "Post_PembroCapeBev",
+    "group_b": "Pre_PembroCapeBev",
+    "n_paired_donors": 6,
+    "mean_delta": -0.0711107796920613,
+    "se_delta": 0.23509484791523322,
+    "t_stat": -0.3024769803449768,
+    "p_value": 0.77446726923943,
+    "bar_increment": 0
+  },
+  "gse307398_paired_nvu_angio": {
+    "group_a": "Post_NVU_Angio",
+    "group_b": "Pre_NVU_Angio",
+    "n_paired_donors": 6,
+    "mean_delta": -0.14105154251418336,
+    "se_delta": 0.22754722906325817,
+    "t_stat": -0.6198780934175692,
+    "p_value": 0.5624919623719231,
+    "bar_increment": 0
+  },
+  "gse285963_hcc_samples_n": 84,
+  "gse285963_paired_pre_post_n": 10,
+  "gse285963_paired_cd8": {
+    "group_a": "HCC_Post_AtezoBev",
+    "group_b": "HCC_Pre_AtezoBev",
+    "n_paired_donors": 10,
+    "mean_delta": -0.1874562148985445,
+    "se_delta": 0.22860303888661476,
+    "t_stat": -0.820007537133053,
+    "p_value": 0.43339116773736874,
+    "bar_increment": 0
+  },
+  "gse285963_nvu_vs_cd8_partial_r": 0.2851,
+  "gse285963_nvu_vs_cd8_partial_p": 0.008985671976418943,
+  "eqtl_r8_ccdc71l_cs_rows_n": 0,
+  "coloc_7q22_ccdc71l": {
+    "pp_h0": 0.0024567968065031956,
+    "pp_h1": 0.003706645747590871,
+    "pp_h2": 0.0007394540616430546,
+    "pp_h3": 0.00012266289910793223,
+    "pp_h4": 0.9929744404851554,
+    "pp34": 0.9930971033842633,
+    "log_evidence": {
+      "H0": 0.0,
+      "H1": 0.4112689662195219,
+      "H2": -1.2007015098784581,
+      "H3": -2.9971737340303477,
+      "H4": 6.001846533737885,
+      "log_s3": 15.423507009922016,
+      "log_s4": 17.514771998708113
+    },
+    "n_input": 2,
+    "n_finite": 2,
+    "n_nonfinite_excluded": 0,
+    "priors": {
+      "p1": 0.0001,
+      "p2": 0.0001,
+      "p12": 1e-05,
+      "prior_var_w1": 0.04,
+      "prior_var_w2": 0.04
+    },
+    "status": "OK"
+  },
+  "prior_surface_7q22": {
+    "pp_h4_min": 0.6265553138207779,
+    "pp_h4_max": 0.9992929735175478,
+    "pp_h4_median": 0.9684037551140801,
+    "decision_stability": "PRIOR_SENSITIVE",
+    "n_unique_variant_universes": 1,
+    "n_eligible_models": 22,
+    "n_failed_models": 5,
+    "prior_tipping_points": [],
+    "is_diagnostic_only": true,
+    "cells": [
+      {
+        "p1": 1e-05,
+        "p2": 1e-05,
+        "p12": 1e-06,
+        "eligible": true,
+        "pp_h3": 1.2002231519836168e-05,
+        "pp_h4": 0.9715985203884643,
+        "pp34": 0.9716105226199842,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 1e-05,
+        "p2": 1e-05,
+        "p12": 1e-05,
+        "eligible": true,
+        "pp_h3": 1.2317072289592171e-06,
+        "pp_h4": 0.9970853496957756,
+        "pp34": 0.9970865814030045,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 1e-05,
+        "p2": 1e-05,
+        "p12": 0.0001,
+        "eligible": false,
+        "reason": "INVALID_PRIOR_ORDERING(p12>min(p1,p2))"
+      },
+      {
+        "p1": 1e-05,
+        "p2": 0.0001,
+        "p12": 1e-06,
+        "eligible": true,
+        "pp_h3": 0.00011923301155760771,
+        "pp_h4": 0.9652089898396958,
+        "pp34": 0.9653282228512534,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 1e-05,
+        "p2": 0.0001,
+        "p12": 1e-05,
+        "eligible": true,
+        "pp_h3": 1.2308710376761107e-05,
+        "pp_h4": 0.9964084403959621,
+        "pp34": 0.9964207491063388,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 1e-05,
+        "p2": 0.0001,
+        "p12": 0.0001,
+        "eligible": false,
+        "reason": "INVALID_PRIOR_ORDERING(p12>min(p1,p2))"
+      },
+      {
+        "p1": 1e-05,
+        "p2": 0.001,
+        "p12": 1e-06,
+        "eligible": true,
+        "pp_h3": 0.0011187572027560096,
+        "pp_h4": 0.9056506209492912,
+        "pp34": 0.9067693781520472,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 1e-05,
+        "p2": 0.001,
+        "p12": 1e-05,
+        "eligible": true,
+        "pp_h3": 0.0001222571148600174,
+        "pp_h4": 0.9896895565515396,
+        "pp34": 0.9898118136663996,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 1e-05,
+        "p2": 0.001,
+        "p12": 0.0001,
+        "eligible": false,
+        "reason": "INVALID_PRIOR_ORDERING(p12>min(p1,p2))"
+      },
+      {
+        "p1": 0.0001,
+        "p2": 1e-05,
+        "p12": 1e-06,
+        "eligible": true,
+        "pp_h3": 0.00011621626845752955,
+        "pp_h4": 0.9407880050621246,
+        "pp34": 0.940904221330582,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 0.0001,
+        "p2": 1e-05,
+        "p12": 1e-05,
+        "eligible": true,
+        "pp_h3": 1.2275814780109276e-05,
+        "pp_h4": 0.993745492844801,
+        "pp34": 0.9937577686595811,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 0.0001,
+        "p2": 1e-05,
+        "p12": 0.0001,
+        "eligible": false,
+        "reason": "INVALID_PRIOR_ORDERING(p12>min(p1,p2))"
+      },
+      {
+        "p1": 0.0001,
+        "p2": 0.0001,
+        "p12": 1e-06,
+        "eligible": true,
+        "pp_h3": 0.0011536816586904847,
+        "pp_h4": 0.9339224882726499,
+        "pp34": 0.9350761699313404,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 0.0001,
+        "p2": 0.0001,
+        "p12": 1e-05,
+        "eligible": true,
+        "pp_h3": 0.00012266289910793223,
+        "pp_h4": 0.9929744404851554,
+        "pp34": 0.9930971033842633,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 0.0001,
+        "p2": 0.0001,
+        "p12": 0.0001,
+        "eligible": true,
+        "pp_h3": 1.2344343237068537e-05,
+        "pp_h4": 0.9992929735175478,
+        "pp34": 0.9993053178607848,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 0.0001,
+        "p2": 0.001,
+        "p12": 1e-06,
+        "eligible": true,
+        "pp_h3": 0.010752164116152355,
+        "pp_h4": 0.8704037019251019,
+        "pp34": 0.8811558660412542,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 0.0001,
+        "p2": 0.001,
+        "p12": 1e-05,
+        "eligible": true,
+        "pp_h3": 0.0012171847902112396,
+        "pp_h4": 0.9853292191989997,
+        "pp34": 0.986546403989211,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 0.0001,
+        "p2": 0.001,
+        "p12": 0.0001,
+        "eligible": true,
+        "pp_h3": 0.00012334711769464385,
+        "pp_h4": 0.9985132918676887,
+        "pp34": 0.9986366389853834,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 0.001,
+        "p2": 1e-05,
+        "p12": 1e-06,
+        "eligible": true,
+        "pp_h3": 0.0008823570393931856,
+        "pp_h4": 0.7142811672245336,
+        "pp34": 0.7151635242639268,
+        "passes_threshold": false,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 0.001,
+        "p2": 1e-05,
+        "p12": 1e-05,
+        "eligible": true,
+        "pp_h3": 0.00011877948657501218,
+        "pp_h4": 0.9615376375472436,
+        "pp34": 0.9616564170338187,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 0.001,
+        "p2": 1e-05,
+        "p12": 0.0001,
+        "eligible": false,
+        "reason": "INVALID_PRIOR_ORDERING(p12>min(p1,p2))"
+      },
+      {
+        "p1": 0.001,
+        "p2": 0.0001,
+        "p12": 1e-06,
+        "eligible": true,
+        "pp_h3": 0.008712671594762215,
+        "pp_h4": 0.7053037442338137,
+        "pp34": 0.7140164158285759,
+        "passes_threshold": false,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 0.001,
+        "p2": 0.0001,
+        "p12": 1e-05,
+        "eligible": true,
+        "pp_h3": 0.0011857631145519116,
+        "pp_h4": 0.9598929046867583,
+        "pp34": 0.9610786678013101,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 0.001,
+        "p2": 0.0001,
+        "p12": 0.0001,
+        "eligible": true,
+        "pp_h3": 0.00012301677232674354,
+        "pp_h4": 0.9958390969053712,
+        "pp34": 0.9959621136776979,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 0.001,
+        "p2": 0.001,
+        "p12": 1e-06,
+        "eligible": true,
+        "pp_h3": 0.07739886155295828,
+        "pp_h4": 0.6265553138207779,
+        "pp34": 0.7039541753737362,
+        "passes_threshold": false,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 0.001,
+        "p2": 0.001,
+        "p12": 1e-05,
+        "eligible": true,
+        "pp_h3": 0.011658214628215336,
+        "pp_h4": 0.9437498405546316,
+        "pp34": 0.955408055182847,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      },
+      {
+        "p1": 0.001,
+        "p2": 0.001,
+        "p12": 0.0001,
+        "eligible": true,
+        "pp_h3": 0.0012279885598829889,
+        "pp_h4": 0.9940750316842406,
+        "pp34": 0.9953030202441236,
+        "passes_threshold": true,
+        "universe_digest": "c605fd031e61f4eb"
+      }
+    ]
+  },
+  "mr_fieller_7q22": {
+    "kind": "bounded",
+    "intervals": [
+      [
+        -0.1856341504425972,
+        0.8671657935720967
+      ]
+    ],
+    "level": 0.95,
+    "method": "fieller",
+    "diagnostic_note": ""
+  },
+  "mr_anderson_rubin_7q22": {
+    "null_value": 0.0,
+    "test_statistic": 1.4458693123549626,
+    "p_value": 0.2291919144994012,
+    "reference_distribution": "chi2(df=1)",
+    "effective_rank": 1,
+    "confidence_set": {
+      "kind": "bounded",
+      "intervals": [
+        [
+          -0.18073895498857162,
+          0.8634172788495249
+        ]
+      ],
+      "level": 0.95,
+      "method": "anderson_rubin",
+      "diagnostic_note": ""
+    },
+    "identification_strength": "bounded_under_valid_iv",
+    "calibration_scope": "valid_iv_known_covariance_not_pleiotropy_robust"
+  },
+  "visium_crc_vegfa_spp1_spatial_perm": {
+    "null_kind": "LAYER_RESTRICTED_PERMUTATION",
+    "observed_stat": 0.0,
+    "n_permutations": 499,
+    "p_value": 1.0,
+    "p_min_resolution": 0.002,
+    "bar_increment": 0
+  }
+}

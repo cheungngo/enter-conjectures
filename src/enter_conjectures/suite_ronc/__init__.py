@@ -1,4 +1,4 @@
-"""Hardened verification wrapper for Programme EC-2026 Suite rOnc (rOnc_R1, v1.0.0, 21 live multi-omic oncology studies: rOnc000-rOnc020)."""
+"""Hardened verification wrapper for Programme EC-2026 Suite rOnc (rOnc_R1 + rOnc_W2_R1, v2.0.0, 41 live multi-omic oncology studies: rOnc000-rOnc040)."""
 
 from __future__ import annotations
 
@@ -8,9 +8,9 @@ from pathlib import Path
 from typing import Any, Dict
 
 SUITE_ID = "rOnc"
-SUITE_REVISION = "rOnc_R1"
-SUITE_VERSION = "1.0.0"
-EXPECTED_STUDIES = [f"rOnc{i:03d}" for i in range(21)]
+SUITE_REVISION = "rOnc_W2_R1"
+SUITE_VERSION = "2.0.0"
+EXPECTED_STUDIES = [f"rOnc{i:03d}" for i in range(41)]
 
 
 def _reject_constant(val: str) -> None:

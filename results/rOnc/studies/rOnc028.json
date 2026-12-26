@@ -1,0 +1,63 @@
+{
+  "study_id": "rOnc028",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W2_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Environmental Carcinogen/NOC Alkylating Damage Memory (MGMT/ALKBH) & BeatAML2 Therapy-Related TP53/PPM1D Selection",
+  "track": "Track_G_Biophysics_ecDNA_SexChrom_Mutagenesis",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_cell",
+    "enter_fmap",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE118797_Human_Carcinogen_NOC",
+    "GSE251845_Paired_EOCRC",
+    "BeatAML2_Waves1to4_WES_Clinical",
+    "MSK_IMPACT_2017_cBioPortal"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "CARCINOGEN ALKYLATING/PAH DAMAGE MEMORY & THERAPY-RELATED AML TP53/PPM1D SELECTION CONFIRMED: In human epithelial carcinogen exposure (GSE118797, n=48), nitrosamine/PAH condensate strongly induces the MGMT/ALKBH/APEX1/NFE2L2/PPM1D damage response (d=1.93, p=1.040e-07), while paired EOCRC mucosa (GSE251845) exhibits focal MGMT shifts ({}). Across BeatAML2 WES+clinical cohorts (n=785), therapy-related AML following a prior non-myeloid malignancy (n=140) displays 17.9% vs 8.2% TP53/PPM1D mutations (OR=2.43, p=1.515e-03) and shortened median OS (296 vs 356 days, p=9.503e-02), corroborated across MSK-IMPACT (n=10,945 tumors).",
+  "gse118797_samples_n": 48,
+  "gse118797_carcinogen_ddr_d": 1.9276,
+  "gse118797_carcinogen_ddr_p": 1.0401233100095309e-07,
+  "gse251845_paired_mgmt": {},
+  "beataml2_sequenced_patients_n": 785,
+  "beataml2_therapy_related_aml_n": 140,
+  "beataml2_tp53_ppm1d_taml_frac": 0.1786,
+  "beataml2_tp53_ppm1d_denovo_frac": 0.0822,
+  "beataml2_tp53_ppm1d_or": 2.4282,
+  "beataml2_tp53_ppm1d_fisher_p": 0.0015146609177624905,
+  "beataml2_taml_vs_denovo_os_mwu_p": 0.09502729683360064,
+  "msk_impact_top_ddr_mutation_counts": {
+    "EGFR": 799,
+    "ATM": 646,
+    "BRAF": 592,
+    "ATRX": 582,
+    "BRCA2": 513,
+    "CDKN2A": 504,
+    "ERBB2": 363,
+    "GATA3": 304,
+    "ASXL1": 276,
+    "ESR1": 249,
+    "BRCA1": 245,
+    "FOXA1": 231,
+    "FLT3": 204,
+    "DNMT3A": 176,
+    "CHEK2": 97
+  },
+  "l1000_carcinogen_vs_eocrc_audit": {
+    "reversal_score": 0.5,
+    "perm_p": 0.33915211970074816,
+    "n_shared": 4,
+    "delta": 0.1
+  }
+}

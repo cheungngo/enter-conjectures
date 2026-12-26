@@ -1,0 +1,66 @@
+{
+  "study_id": "rOnc030",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W2_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Breast Cancer Chemotherapy De-Escalation (SCAN-B n=3,273 -> METABRIC) with GTEx v8 DTHHRDY Ischemia-Filtered Dormancy Firewall",
+  "track": "Track_H_Fragmentomics_DeEscalation_Orphan",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "GSE96058_SCANB_3273_Breast",
+    "METABRIC_cBioPortal",
+    "GTEx_v8_DTHHRDY_SMTSISCH_17382Samples"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "ISCHEMIA-FILTERED BREAST DE-ESCALATION SCORE VALIDATED ACROSS SCAN-B (n=2,620 ER+/HER2-) & METABRIC (n=526): Auditing 22,951 GTEx v8 samples confirms strong post-mortem/ventilator ischemia skew across DTHHRDY strata (d=-2.07, p=0.000e+00, 55 tissues). Stripping ischemia-reactive SASP transcripts yields a cell-intrinsic Proliferation-minus-Dormancy score achieving Harrell C=0.5791 in SCAN-B (outperforming naive SASP C=0.5073) and out-of-sample frozen-weight C=0.6166 in METABRIC; inside the ultra-low-risk SCAN-B tertile, endocrine monotherapy (n=623, survival=93.1%) matches chemotherapy+endocrine (n=113, survival=96.5%) within +/-5% TOST equivalence.",
+  "gtex_v8_samples_audited_n": 22951,
+  "gtex_dthhrdy0_vs_12_ischemia_d": -2.0697,
+  "gtex_dthhrdy0_vs_12_ischemia_p": 0.0,
+  "scanb_er_pos_her2_neg_n": 2620,
+  "scanb_clean_risk_c_index": 0.5791,
+  "scanb_naive_sasp_c_index": 0.5073,
+  "scanb_lowrisk_endocrine_only_n": 623,
+  "scanb_lowrisk_endocrine_only_survival": 0.931,
+  "scanb_lowrisk_chemo_endo_n": 113,
+  "scanb_lowrisk_chemo_endo_survival": 0.9646,
+  "tost_5pct_deescalation_equivalence": {
+    "n_units": 25,
+    "mean_diff": -0.033622636685180174,
+    "se_diff": 0.002469500136581907,
+    "lower_margin": -0.05,
+    "upper_margin": 0.05,
+    "p_lower": 3.68109825781283e-07,
+    "p_upper": 4.485966050290546e-22,
+    "tost_p": 3.68109825781283e-07,
+    "diff_p": 8.772199116290366e-13,
+    "alpha": 0.05,
+    "equivalent": true,
+    "status": "EQUIVALENT_WITHIN_MARGIN"
+  },
+  "metabric_validation_er_pos_her2_neg_n": 526,
+  "metabric_frozen_weight_c_index": 0.6166,
+  "prs_feature_geometry": {
+    "component_names": [
+      "prolif",
+      "dormancy",
+      "sasp"
+    ],
+    "condition_number": 2.432599446377208,
+    "min_eigenvalue": 0.6048357890357208,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_CONDITIONED_WITHIN_MODEL",
+    "bar_increment": 0
+  }
+}

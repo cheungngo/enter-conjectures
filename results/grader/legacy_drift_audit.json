@@ -1,5 +1,5 @@
 {
-  "grader_version": "2.102.0",
+  "grader_version": "2.103.0",
   "governance": {
     "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": true,
@@ -11,13 +11,13 @@
     "TWO_AXIS_DECOUPLING": true,
     "TARGET_EC2026_RELEASE": "v19.0.0"
   },
-  "generated_utc": "2026-12-26T16:35:13Z",
-  "n_studies": 2506,
+  "generated_utc": "2026-12-26T16:45:34Z",
+  "n_studies": 2526,
   "n_new_v11_v16_studies": 1482,
-  "n_findings": 2506,
+  "n_findings": 2526,
   "n_conjecture_hypotheses": 342,
   "n_atlas_targets": 29,
-  "n_legacy_drift_issues": 112,
+  "n_legacy_drift_issues": 113,
   "issues": [
     {
       "issue_id": "DRIFT-01",
@@ -1138,6 +1138,16 @@
       "verified_value": "100 live herbal-genomics studies (rHerbs001-rHerbs100 across 10 tracks, 100/100 S1_GOLD rigor, 11/11 enter-genomics packages, 53/100 BH-FDR q<0.05, 31 explicit bot_MISS tokens): 16/22 live OpenFDA FAERS True-PS terms (Kratom 92%, Kava 25% vs Turmeric 0% & Valerian 50.0x bystander inflation), 20/20 live GWAS Catalog v2 genes, full-probe GSE43292 (33,297 probes, CR2 beta=+0.1376, p=1e-6), GSE67504 (27,561 probes, ACAT p=0.0018/0.0035), GSE74000 (54,613 probes, 39 DEGs), 4-method enter_mr x enter_coloc prior robustness x enter_twas correlated Stouffer across 15 priority targets, and OOF calibration (5-Wave LOWO-CV Brier=0.04447, 10-Track LODO-CV Brier=0.04160, AUROC=0.9983); all 5 forensic bugs fixed (0 bare asserts, 0 path leaks), 111-file tri-schema+Merkle manifest, 100 normalized ENTER-KIS 2.0 claims, and decoupled grading in enter-conjectures-grader v2.102.0 (2,506 studies / 106 suites).",
       "severity": "RESOLVED",
       "resolution_in_grader": "Integrates Suite rHerbs as the 106th suite (2,506 total graded studies) with 111-file tri-schema+Merkle SHA-256 sealing, 100 normalized ENTER-KIS 2.0 claims, dual-mode -O-safe tests, and decoupled two-axis grading separating 100/100 S1_GOLD rigor from empirical finding tiers (53 A+ / 4 C / 43 D)."
+    },
+    {
+      "issue_id": "DRIFT-113",
+      "category": "SUITE_RONC_W2_R1_UNIFIED_41STUDY_INTEGRATION_AND_DECOUPLED_GRADING",
+      "affected_entity": "Suite rOnc Wave-2 (rOnc_W2_R1 v2.0.0, 20 studies rOnc021-rOnc040 extending Suite rOnc in-place to 41 unified studies rOnc000-rOnc040; src/ronc_suite/, results/rOnc/ENTER_SHA256_MANIFEST.json)",
+      "source_artifact": "results/rOnc/rOnc_W2_Master_Summary.json",
+      "reported_value": "Incoming rOnc_W2_R1 bundle delivered 20 Wave-2 live oncology studies (rOnc021-rOnc040) across Tracks F-J with standalone 64-file manifest, ronc_w2_claims.jsonl lacking suite_id/kis_version normalization keys, and environment-gated W2 test paths.",
+      "verified_value": "Extended Suite rOnc in-place to 41 unified studies (rOnc000-rOnc040) across 152 deduplicated public dataset streams and 11/11 enter-genomics packages; normalized 41 ENTER-KIS 2.0 claims into results/rOnc/rOnc_enter_connections_claims.jsonl; sealed 138 unified artifacts under quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0; upgraded tests/rOnc/test_ronc_w2_suite.py for offline -O-safe execution (0 bare asserts, 0 path leaks); decoupled grading confirmed 41/41 S1_GOLD (33 A+, 4 A, 1 B, 3 D; Wave-2: 18 A+, 1 A [rOnc025], 1 D [rOnc039 falsification]) with 2-Wave LOWO-CV Brier=0.00410 and LINK-19 P@5=P@10=100%.",
+      "severity": "RESOLVED",
+      "resolution_in_grader": "Graded all 41 unified Suite rOnc studies (rOnc000-rOnc040) under decoupled two-axis rigor/finding rules: 41/41 S1_GOLD (33 A+, 4 A, 1 B, 3 D) with rOnc039 Tier D falsification and rOnc025/rOnc034 typed bot_MISS preserved."
     }
   ]
 }

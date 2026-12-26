@@ -20,8 +20,8 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_suite_rhmed_metadata_and_wrapper():
-    _check(enter_conjectures.__version__ == "118.0.0", f"Expected 117.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.102.0", f"Expected 2.101.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures.__version__ == "119.0.0", f"Expected 117.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.103.0", f"Expected 2.101.0, got {enter_conjectures.__grader_version__}")
     _check("rHMed" in enter_conjectures.__suites__, "rHMed missing from __suites__")
     _check(len(enter_conjectures.__suites__) == 106, f"Expected 105 suites, got {len(enter_conjectures.__suites__)}")
     _check(len(EXPECTED_STUDIES) == 100, f"Expected 100 rHMed studies, got {len(EXPECTED_STUDIES)}")
@@ -30,9 +30,9 @@ def test_suite_rhmed_metadata_and_wrapper():
 
 
 def test_suite_rhmed_grader_integration():
-    sg_p = REPO_ROOT / "results" / "grader" / "study_grades_2506.json"
-    fg_p = REPO_ROOT / "results" / "grader" / "finding_grades_all_2506_studies.json"
-    _check(sg_p.is_file() and fg_p.is_file(), "Missing v2.102.0 grader 2506-study outputs")
+    sg_p = REPO_ROOT / "results" / "grader" / "study_grades_2526.json"
+    fg_p = REPO_ROOT / "results" / "grader" / "finding_grades_all_2526_studies.json"
+    _check(sg_p.is_file() and fg_p.is_file(), "Missing v2.102.0 grader 2526-study outputs")
     sg = json.loads(sg_p.read_text(encoding="utf-8"))
     fg = json.loads(fg_p.read_text(encoding="utf-8"))
     rows_sg = sg["studies"] if isinstance(sg, dict) and "studies" in sg else sg

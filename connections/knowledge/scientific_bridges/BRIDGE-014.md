@@ -1,11 +1,11 @@
-# BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene ABAT converges across 10 suites (13 studies)
+# BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene ABAT converges across 11 suites (14 studies)
 
 - **Source Connection:** `CONN-00001` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.94` | **Priority Score:** `78.25`
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.88` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ABAT across 10 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ABAT across 11 suites.
 
 ## Supporting Studies
 - `107AvA` (107A)

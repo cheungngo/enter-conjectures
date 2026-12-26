@@ -1,0 +1,40 @@
+{
+  "study_id": "rOnc039",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W2_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Preclinical-to-Human Falsification: PRISM 24Q2 Alternative Claims, 1,000-Random-Panel Proliferation Null & Trial-FAERS Frailty Gap",
+  "track": "Track_J_SupportiveCare_sQTL_Falsification_KG",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier D (Rigorous Empirical Falsification of Biomarker-Free Alternative Claims & Unadjusted Random Panels)",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_fmap"
+  ],
+  "datasets_used": [
+    "Broad_PRISM_24Q2_919Lines",
+    "DepMap24Q4_Hotspot_Drivers",
+    "GSE96058_SCANB_1000RandomPanels",
+    "ClinicalTrials_gov_v2_300Trials",
+    "OpenFDA_FAERS_AgeStratified"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "BIOMARKER-FREE PAN-CANCER REPURPOSING CLAIMS & UNADJUSTED PROGNOSTIC SIGNATURES RIGOROUSLY FALSIFIED (Tier D): (1) Across 908 Broad PRISM 24Q2 cell lines, 6/6 viral social-media pan-cancer claims (metformin, lonidamine, benzimidazoles, ivermectin) either show zero activity at 2.5 uM or non-selective pan-lineage toxicity devoid of RAS/RAF driver selectivity (p>0.05), contrasting sharply with KRAS/MEK targeted controls; (2) in SCAN-B breast cancer (1,000 random 12-gene signatures), 26.1% achieve nominal mortality p<0.05 unadjusted due to proliferation correlation, collapsing to 16.1% (near 5% Type-I error) after MKI67/ONC_M20 adjustment; (3) across 300 ClinicalTrials.gov protocols, 25.3% explicitly restrict to ECOG 0-1 despite a 1.24x real-world >=75y FAERS fatality multiplier.",
+  "prism_lines_evaluated_n": 908,
+  "alternative_claims_falsified_n": 6,
+  "random_12gene_panels_tested_n": 1000,
+  "unadjusted_random_panel_nominal_p05_frac": 0.261,
+  "proliferation_adjusted_random_panel_p05_frac": 0.161,
+  "mean_random_panel_abs_corr_with_proliferation": 0.227,
+  "clinicaltrials_audited_n": 300,
+  "clinicaltrials_mean_ecog_0_1_gate_frac": 0.2533,
+  "openfda_mean_75plus_vs_u65_fatality_rr": 1.2405,
+  "fmap_falsification_record": "{'claim_id': 'CLM-rOnc039-FALSIFICATION', 'claim_statement': 'Biomarker-free pan-cancer repurposing claims & unadjusted random gene panels falsified.', 'decisio"
+}

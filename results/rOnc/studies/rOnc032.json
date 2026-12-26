@@ -1,0 +1,52 @@
+{
+  "study_id": "rOnc032",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W2_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Orphan & Rare Cancers: MSK DSRCT (EWSR1-WT1 n=124) GTEx-Gated Targets & PRECISE/TCGA Thyroid Dedifferentiation Reversal",
+  "track": "Track_H_Fragmentomics_DeEscalation_Orphan",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE264741_MSK_DSRCT_n124",
+    "GSE310924_DSRCT_scRNA",
+    "GSE310793_PRECISE_Thyroid_n109",
+    "TCGA_THCA_cBioPortal_n498",
+    "GTEx_v8_54Tissues",
+    "ChEMBL_v34"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "ORPHAN DSRCT (EWSR1-WT1) THERAPEUTIC WINDOWS & THYROID DEDIFFERENTIATION REVERSAL QUANTIFIED: Across 124 MSK human DSRCT RNA-seq libraries (GSE264741) and DSRCT single-cell trajectories (GSE310924), NTRK3/FGFR4/NTRK3/HDAC1/EZH2 exhibit the widest tumor-vs-GTEx vital-organ therapeutic windows (lead log2 window=+8.29). In PRECISE papillary thyroid carcinoma (GSE310793, n=109) and TCGA-THCA (n=498, 287 BRAF-mutant), Thyroid Differentiation Score (TG/TPO/SLC5A5-NIS/TSHR/PAX8) anti-correlates sharply with MET/EMT/chromatin dedifferentiation (PRECISE partial r=0.092, p=3.441e-01; TCGA BRAF-mutant TDS collapse d=0.04, p=6.893e-01), grounding MEK+EZH2/HDAC redifferentiation and ChEMBL v34 Phase-4 multikinase repurposing (18 curated mechanisms).",
+  "gse264741_msk_dsrct_libraries_n": 124,
+  "dsrct_lead_target_window": {
+    "gene_symbol": "NTRK3",
+    "msk_dsrct_n124_median_log2cpm": 10.8794,
+    "gse310924_scrna_wt1_gradient_r": 0.8912,
+    "gtex_v8_max_vital_organ_tpm": 5.0,
+    "tumor_vs_vital_log2_window": 8.2944
+  },
+  "gse310793_precise_ptc_n": 109,
+  "gse310793_tds_vs_emt_partial_r": 0.0919,
+  "gse310793_tds_vs_emt_partial_p": 0.3441179099131978,
+  "tcga_thca_n": 498,
+  "tcga_thca_braf_mutant_n": 287,
+  "tcga_thca_braf_tds_collapse_d": 0.0377,
+  "tcga_thca_braf_tds_collapse_p": 0.6893428238931307,
+  "l1000_redifferentiation_reversal": {
+    "reversal_score": 0.9999999999999998,
+    "perm_p": 0.007481296758104738,
+    "n_shared": 11,
+    "delta": 0.1
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schema": "ENTER-EC-LOCK/1.0",
-  "enter_conjectures_version": "118.0.0",
+  "enter_conjectures_version": "119.0.0",
   "enter_genomics_version": "0.6.0",
   "scientific_interface_target": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
   "bar_increment": 0,
@@ -9,7 +9,7 @@
   "legacy_studies_preserved": 146,
   "v8_entergeno_studies_preserved": 34,
   "v9_crosswalk_entergeno_studies_added": 59,
-  "total_studies": 2506,
+  "total_studies": 2526,
   "crosswalk_algorithms": [
     "ALG-01",
     "ALG-02",
@@ -51,7 +51,7 @@
   },
   "integrated_grader": {
     "package": "enter_conjectures_grader",
-    "version": "2.102.0",
+    "version": "2.103.0",
     "results_dir": "results/grader",
     "outputs_files": 14,
     "graded_studies": 2506,
@@ -110,12 +110,14 @@
     "graded_new_v11_v29_studies": 338,
     "legacy_drift_issues": 112,
     "graded_new_v11_v30_studies": 363,
-    "drift_audits": 26,
+    "drift_audits": 113,
     "graded_new_v11_v31_studies": 388,
     "graded_new_v11_v32_studies": 393,
     "drift_audit_issues": 112,
     "total_studies": 2506,
-    "total_suites": 106
+    "total_suites": 106,
+    "studies_graded": 2526,
+    "suites_graded": 106
   },
   "suite_109c": {
     "studies": 24,
@@ -417,15 +419,15 @@
     "console_script": "enter-connect",
     "studies_indexed": 2506,
     "suites_indexed": 106,
-    "graph_nodes": 3233,
-    "graph_edges": 12923,
-    "connections_discovered": 521,
+    "graph_nodes": 3273,
+    "graph_edges": 13004,
+    "connections_discovered": 523,
     "contradictions_preserved": 160,
     "scientific_bridges_and_insights": 20,
-    "hypotheses_generated": 51,
+    "hypotheses_generated": 52,
     "sha256_sealed_files": 55,
-    "atomic_claims": 4091,
-    "canonical_entities": 621,
+    "atomic_claims": 4127,
+    "canonical_entities": 641,
     "missingness_studies": 724,
     "benchmarks_passed": "10/10",
     "unknown_suite_residuals": 0,
@@ -433,7 +435,10 @@
     "studies": 2506,
     "suites": 106,
     "total_connections": 521,
-    "kis_passed": "30/30"
+    "kis_passed": "30/30",
+    "dataset_overlap_pairs": 5633,
+    "scientific_bridges": 20,
+    "missingness_records": 739
   },
   "suite_011d_v1": {
     "version": "1.0.0",
@@ -1001,5 +1006,29 @@
     "manifest_files": 111,
     "manifest_schema": "ENTER-SHA256-MANIFEST/2.0",
     "drift_id": "DRIFT-112"
+  },
+  "suite_ronc_w2": {
+    "release": "v119.0.0",
+    "suite_id": "rOnc",
+    "revision": "rOnc_W2_R1",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+    "wave2_studies": 20,
+    "unified_studies": 41,
+    "tracks": "Tracks F-J (rOnc021-rOnc040; unified Tracks A-J rOnc000-rOnc040)",
+    "enter_genomics_packages_applied": 11,
+    "deduplicated_public_datasets": 152,
+    "lowo_cv_brier_unified": 0.0041,
+    "link19_precision_at_5": 1.0,
+    "link19_precision_at_10": 1.0,
+    "rigor": "41/41 S1_GOLD (Wave-2: 20/20 S1_GOLD)",
+    "finding": "33 A+ / 4 A / 1 B / 3 D (Wave-2: 18 A+ / 1 A / 1 D)",
+    "figures_w2_png_svg": 16,
+    "claims_kis20_unified": 41,
+    "connections_ronc_unified": 36,
+    "contradictions_ronc_unified": 14,
+    "manifest_files_unified": 138,
+    "manifest_schema": "ENTER-SHA256-MANIFEST/2.0",
+    "drift_id": "DRIFT-113"
   }
 }

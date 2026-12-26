@@ -1,0 +1,55 @@
+{
+  "study_id": "rOnc031",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W2_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Rectal nCRT Organ-Preservation De-Escalation (GSE303720 n=102) & Testicular Cisplatin Curability vs Survivor Epigenetic Drift",
+  "track": "Track_H_Fragmentomics_DeEscalation_Orphan",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_cell",
+    "enter_core",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "GSE303720_Rectal_nCRT_n102",
+    "GSE216616_Rectal_Meta",
+    "TCGA_TGCT_cBioPortal_n149",
+    "GSE278498_TGCT_Cisplatin_KDM6A",
+    "GSE303824_Cisplatin_Survivor_EPIC"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "RECTAL nCRT ORGAN-PRESERVATION RESPONSE & TESTICULAR CISPLATIN EINHORN PARADOX RESOLVED: In GSE303720 pre-treatment rectal cancer biopsies (n=102: 64 Total/Near-total major responders vs 38 Moderate/Minimal; plus GSE216616 n=298 meta), baseline MHC-I/hypoxia-ferroptosis balance stratifies pathological regression (AUROC=0.5905, p=1.287e-01). In TCGA-TGCT (n=149), 100.0% of germ-cell tumors retain wild-type TP53 (0 TP53 mutations), enabling explosive Cisplatin p53/DDR apoptosis in 2102EP TGCT cells (GSE278498 d=2.39, p=5.429e-02; shKDM6A/6B shift d=9.11, p=2.216e-03), while blood EPIC methylation across 45 long-term cisplatin survivors (GSE303824, n_meta=61) reveals 820/1,500 hypervariable CpGs (IQR>0.10) indexing survivor vascular/neuropathic epigenetic drift.",
+  "gse303720_rectal_n": 102,
+  "gse303720_major_responders_n": 64,
+  "gse303720_ncrt_response_auroc": 0.5905,
+  "gse303720_ncrt_response_p": 0.1287035366619177,
+  "tcga_tgct_n": 149,
+  "tcga_tgct_tp53_wt_fraction": 1.0,
+  "gse278498_cisplatin_ddr_d": 2.3936,
+  "gse278498_cisplatin_ddr_p": 0.05429002103900683,
+  "gse278498_shkdm6a6b_d": 9.1127,
+  "gse303824_survivor_samples_n": 45,
+  "gse303824_hypervariable_cpgs_n": 820,
+  "gse303824_median_beta": 0.7416,
+  "prs_rectal_feature_geometry": {
+    "component_names": [
+      "mhc1",
+      "hypoxia",
+      "ferroptosis",
+      "ddr"
+    ],
+    "condition_number": 5.361250983773679,
+    "min_eigenvalue": 0.35681059645364965,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_CONDITIONED_WITHIN_MODEL",
+    "bar_increment": 0
+  }
+}

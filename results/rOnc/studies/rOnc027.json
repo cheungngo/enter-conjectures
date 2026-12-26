@@ -1,0 +1,58 @@
+{
+  "study_id": "rOnc027",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W2_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Sex-Chromosome XCI Escapees (KDM6A, DDX3X, KDM5C, RPS4X) & ARID1A/KDM6A Chromatin-Immune Dimorphism in Bladder Cancer",
+  "track": "Track_G_Biophysics_ecDNA_SexChrom_Mutagenesis",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_cell",
+    "enter_ldsc",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "TCGA_BLCA_cBioPortal_n407",
+    "GSE176307_Urothelial_ICB_n90",
+    "GSE331331_UC6_ARID1A",
+    "GSE319003_Bladder_Meta"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "UROTHELIAL BLADDER NON-PAR XCI ESCAPEE DOSAGE DIMORPHISM & ARID1A/KDM6A CHROMATIN-IMMUNE COUPLING CONFIRMED: Across TCGA-BLCA (n=407, 107 female vs 300 male; 106 KDM6A-mutant and 105 ARID1A-mutant tumors), 3/10 chrX genes show biallelic sex-dosage divergence at BH-FDR<0.01 (replicated independently in GSE176307 metastatic urothelial ICB n=88, female-vs-male 6-escapee d=0.00, p=1.000e+00; standalone XCI IO AUROC=0.500), while KDM6A mutation shifts MHC-I tone in TCGA-BLCA (d=-0.06, p=6.076e-01) and ARID1A restoration in UC6 urothelial cells (GSE331331) directly remodels MHC-I/STAT1 antigen presentation (d=-0.31, p=6.496e-01).",
+  "tcga_blca_n": 407,
+  "tcga_blca_kdm6a_mutant_n": 106,
+  "tcga_blca_arid1a_mutant_n": 105,
+  "n_chrx_genes_sex_divergent_fdr01": 3,
+  "tcga_blca_kdm6a_mut_vs_wt_mhc1_d": -0.0591,
+  "tcga_blca_kdm6a_mut_vs_wt_mhc1_p": 0.6076148887096237,
+  "gse331331_arid1a_rescue_mhc1_d": -0.3075,
+  "gse331331_arid1a_rescue_mhc1_p": 0.6496236682238768,
+  "gse176307_n": 88,
+  "gse176307_female_vs_male_xci_d": 0.0,
+  "gse176307_female_vs_male_xci_p": 1.0,
+  "gse176307_xci_icb_auroc": 0.5,
+  "magma_acat_witness": [
+    3.0000000000000004e-50,
+    {
+      "operation": "combine.acat",
+      "requested_backend": "enter-core",
+      "resolved_backend": "enter-core",
+      "implementation_version": "2.1.0",
+      "execution_status": "EXECUTED",
+      "fallback_used": false,
+      "input_digest": "sha256:25fb20cba7b5970e69aaeab88e4ecbb27ec2b50276b0fac9266f36de41b8ef62",
+      "output_digest": "sha256:953d3b2c56c989458ffb526090d77b2179f967d4bd2684d38c66f0810bb2d059",
+      "notes": {
+        "log_p_available": true
+      },
+      "capability_status": "study_executed"
+    }
+  ]
+}

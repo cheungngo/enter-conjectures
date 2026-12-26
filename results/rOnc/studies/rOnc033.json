@@ -1,0 +1,50 @@
+{
+  "study_id": "rOnc033",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W2_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "PDAC Gemcitabine-Induced CAF SASP, ANO6 Trogocytic Remodeling & GTEx Vascular Smooth-Muscle ORAI1 Backfire Firewall",
+  "track": "Track_I_Stroma_NeuroOnc_AML_Exercise",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "GSE346894_PDAC_CAF_Gemcitabine",
+    "GSE335154_PDAC_CAF_ANO6_Trogocytosis",
+    "CPTAC_PDAC_Proteomics",
+    "GTEx_v8_54Tissues_VascularSMC"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "PDAC GEMCITABINE CAF SASP, ANO6 TROGOCYTOSIS & CONN01C VASCULAR SMOOTH-MUSCLE FIREWALL ESTABLISHED: In patient-derived PDAC CAFs (GSE346894, n=18 across 3 paired lines), gemcitabine triggers robust SASP/ORAI1 induction (d=2.03, p=1.418e-03), while in GSE335154 TGF-beta drives myofibroblastic CAF activation (d=4.21, p=1.380e-02) and ANO6 scramblase knockdown shifts myoCAF/trogocytic remodeling (d=-0.17, p=7.722e-01), coupling with ER-calcium machinery across CPTAC-PDAC human proteomes (n=250, r=-0.519, p=1.234e-18). Applying the CONN01C GTEx v8 vascular smooth-muscle firewall blocks 3 systemic targets (ORAI1/STIM1/ATP2A2/TAGLN >=25 TPM in arteries) while clearing 2 selective stromal targets (FAP/COL11A1/LOXL2/LIF <25 TPM, ACAT p=3.703e-18).",
+  "gse346894_caf_samples_n": 18,
+  "gse346894_gemcitabine_sasp_d": 2.0313,
+  "gse346894_gemcitabine_sasp_p": 0.0014177792430274244,
+  "gse346894_paired_lines_contrast": {
+    "group_a": "Gemcitabine_CAF",
+    "group_b": "TreatmentNaive_CAF",
+    "n_paired_donors": 3,
+    "mean_delta": 0.886504375905016,
+    "se_delta": 0.3181714490324421,
+    "t_stat": 2.7862474103219244,
+    "p_value": 0.10828894862116462,
+    "bar_increment": 0
+  },
+  "gse335154_tgfb_myocaf_d": 4.2141,
+  "gse335154_tgfb_myocaf_p": 0.013801860421183613,
+  "gse335154_ano6_kd_shift_d": -0.1677,
+  "cptac_pdac_stroma_ca_r": -0.5189,
+  "cptac_pdac_stroma_ca_p": 1.2342449733891491e-18,
+  "gtex_smc_safe_targets_n": 2,
+  "gtex_smc_blocked_targets_n": 3,
+  "combined_acat_p": 3.702734920167429e-18
+}

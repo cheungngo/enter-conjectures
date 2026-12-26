@@ -1,0 +1,121 @@
+{
+  "study_id": "rOnc023",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W2_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "ADC Payload-Escape Atlas (T-DXd DSR3 & TROP2), PRISM 24Q2 SLFN11-Stratified Collateral Sensitivity & Thymic Expression",
+  "track": "Track_F_NextGen_IO_Bispecifics_ADCs",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE350378_TDXd_DSR3",
+    "GSE309804_TROP2_ADC",
+    "Broad_PRISM_24Q2_919Lines",
+    "TCGA_THYM_cBioPortal",
+    "ChEMBL_v34"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "T-DXd DSR3 PAYLOAD-ESCAPE MECHANISMS & PRISM 24Q2 SLFN11-INDEPENDENT COLLATERAL AGENTS QUANTIFIED: In genome-wide T-DXd-resistant H1781-DSR3 profiling (GSE350378, 19,525 genes) and TROP2-perturbed models (GSE309804, TACSTD2 d=0.83), acquired resistance couples target/trafficking remodeling with DDR/efflux shifts, while across 901 DepMap/PRISM 24Q2 cell lines, topoisomerase-I/DNA-damaging payload killing depends strongly on SLFN11 expression after MKI67 adjustment (lead XL647 partial r=0.176, p=4.416e-05, 4 drugs at BH-FDR<0.05), nominating SLFN11-independent microtubule/targeted agents and mapping high TACSTD2/CD276/EGFR expression in rare TCGA-THYM (n=119, log2 medians={'TACSTD2': 8.084, 'ERBB2': 0.048, 'ERBB3': 0.0, 'MET': 9.513, 'EGFR': 0.0, 'CD276': 0.229, 'SLFN11': 9.674}).",
+  "gse350378_genes_assayed_n": 19525,
+  "gse350378_adc_axis_log2fc": {
+    "ABCB1": 0.24,
+    "ABCG2": 3.64,
+    "ATR": -0.4,
+    "BRCA1": 0.91,
+    "CDKN1A": 0.23,
+    "CHEK1": 1.15,
+    "CTSB": 0.76,
+    "CTSL": 0.35,
+    "EGFR": -0.32,
+    "ERBB2": -1.22,
+    "ERBB3": 0.17,
+    "FN1": -3.76,
+    "LAMP1": 0.45,
+    "MET": 1.87,
+    "PARP1": 0.39,
+    "RAB7A": -0.17,
+    "RAD51": -1.91,
+    "SLC46A3": 2.06,
+    "SLFN11": -1.73,
+    "TACSTD2": -0.19,
+    "TOP1": -0.44,
+    "TOP2A": -0.47,
+    "TPCN1": 0.31,
+    "TPCN2": -0.75,
+    "VIM": -1.19
+  },
+  "gse309804_trop2_perturbation_d": 0.8253,
+  "gse309804_trop2_perturbation_p": 0.004477360881870613,
+  "prism_24q2_depmap_overlap_lines_n": 901,
+  "prism_24q2_drugs_evaluated_n": 187,
+  "prism_lead_slfn11_dependent_drug": "XL647",
+  "prism_lead_slfn11_partial_r": 0.176,
+  "prism_lead_slfn11_partial_p": 4.4161186179145864e-05,
+  "tcga_thym_n": 119,
+  "tcga_thym_adc_target_log2_medians": {
+    "TACSTD2": 8.084,
+    "ERBB2": 0.048,
+    "ERBB3": 0.0,
+    "MET": 9.513,
+    "EGFR": 0.0,
+    "CD276": 0.229,
+    "SLFN11": 9.674
+  },
+  "chembl_curated_drugs_n": 18,
+  "l1000_dsr3_reversal_audit": {
+    "reversal_score": 1.0000000000000002,
+    "perm_p": 0.0024937655860349127,
+    "n_shared": 25,
+    "delta": 0.1
+  },
+  "cgr_sign_cancellation_audit": {
+    "value": {
+      "net_sum": -0.01999999999999602,
+      "l1_sum": 25.08,
+      "cancellation_ratio": 0.999202551834131,
+      "n_positive": 13,
+      "n_negative": 12,
+      "cancellation_flagged": true
+    },
+    "flags": [
+      {
+        "code": "SIGN_CANCELLATION_DETECTED",
+        "detail": {
+          "cancellation_ratio": 0.999202551834131,
+          "n_positive": 13,
+          "n_negative": 12
+        }
+      }
+    ],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 25,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  }
+}

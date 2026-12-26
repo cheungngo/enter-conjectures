@@ -1,0 +1,90 @@
+{
+  "study_id": "rOnc038",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W2_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "eQTL Catalogue Release 8 LeafCutter/txrev cis-sQTL vs ge cis-eQTL SuSiE Fine-Mapping Dominance Across Oncology Loci",
+  "track": "Track_J_SupportiveCare_sQTL_Falsification_KG",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_coloc",
+    "enter_ldsc",
+    "enter_mr",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "eQTL_Catalogue_R8_SuSiE_ge_leafcutter_txrev",
+    "GTEx_v2_eQTL_sQTL_Anchors",
+    "Ensembl_1000G_5Ancestry_LD"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "CIS-sQTL SPLICING FINE-MAPPING DOMINANCE ESTABLISHED ACROSS eQTL CATALOGUE R8 ONCOLOGY LOCI: Auditing 1,361 SuSiE credible-set variant records across 8 oncology/immunometabolic genes (plus 45 GTEx v2 QTL anchors), 5/8 loci (62.5%) exhibit LeafCutter/txrev splicing dominance (higher fine-mapping PIP, higher |Z|, or splicing-exclusive credible sets missed by standard ge total-expression TWAS, max sQTL |Z|=32.84), while 5-ancestry 1000G LD decoupling (EUR mean r2=0.552 vs AFR r2=0.299) enables trans-ancestry credible-set narrowing.",
+  "eqtl_r8_susie_records_n": 1361,
+  "loci_evaluated_n": 8,
+  "sqtl_dominant_loci_n": 5,
+  "sqtl_dominant_fraction": 0.625,
+  "max_sqtl_abs_z": 32.841,
+  "seesaw_power_budget": {
+    "value": {
+      "n_gwas": 50000,
+      "n_eqtl": 670,
+      "r2_gwas": 0.002,
+      "r2_eqtl": 0.08,
+      "ncp_gwas": 100.0,
+      "ncp_eqtl": 53.6,
+      "bottleneck_arm": "EQTL",
+      "min_ncp": 53.6,
+      "seesaw_adequate": true
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "COLOC.SEESAW_POWER",
+      "function": "enter_core.coloc.power.seesaw_coloc_power_budget",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_gwas": 50000,
+        "n_eqtl": 670,
+        "min_ncp_threshold": 16.0
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "COLOC.SEESAW_POWER",
+        "scope_code": "ESTABLISHED_METHOD",
+        "scope_statement": "Seesaw colocalization power budget balancing GWAS vs. eQTL non-centrality parameters (P12-Seesaw-ST).",
+        "non_transfer_statement": "Adequate NCP seesaw power is necessary for colocalization sensitivity; it never upgrades GeneticTier."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/seesaw_power@1"
+  },
+  "afr_ld_decoupling": 0.4581,
+  "fieller_lead_sqtl_mr": {
+    "kind": "bounded",
+    "intervals": [
+      [
+        0.2736329881676939,
+        0.4288691488387149
+      ]
+    ],
+    "level": 0.95,
+    "method": "fieller",
+    "diagnostic_note": ""
+  },
+  "ldsc_domain_scope": {
+    "domain": "AUTOSOMAL",
+    "genomic_build": "GRCh38",
+    "sex_composition": "sex_combined",
+    "dosage_convention": "0_1_2_diploid",
+    "reference_panel_compatible": true,
+    "method_validated_for_domain": true,
+    "par_reference_available": false
+  }
+}

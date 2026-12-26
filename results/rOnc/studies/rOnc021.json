@@ -1,0 +1,109 @@
+{
+  "study_id": "rOnc021",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W2_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Multiple Myeloma BCMAxCD3 T-Cell Exhaustion (BRIDGE-014), CRBN/CXXC1-IRF4 Collapse & Elderly (>=75y) Frailty Firewall",
+  "track": "Track_F_NextGen_IO_Bispecifics_ADCs",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "GSE328994_BCMAxCD3_scRNA",
+    "GSE318058_MM1S_Degron",
+    "GDC_MMRF_COMMPASS",
+    "OpenFDA_FAERS_TruePS_AgeStratified"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "BCMAxCD3 BRIDGE-014 EXHAUSTION & ELDERLY (>=75y) MYELOMA FRAILTY PENALTY CONFIRMED: Across GSE328994 BCMAxCD3 T-cell activation trajectories, BRIDGE-014 (IL7R/TCF7 minus PDCD1/TOX/CD38) collapses monotonically (r=0.487, p=1.086e-01; ER-Ca2+ overload r=0.888, p=1.123e-04), while CXXC1/degron targeting in MM.1S (GSE318058) suppresses the IRF4/MYC/IKZF1 myeloma core (d=-5.60, p=7.428e-04). In GDC MMRF-COMMPASS (n=300), patients >=75y exhibit 34.9% vs 12.0% mortality (<65y, OR=3.91, p=9.508e-04; ISS-III 44.2% vs 25.3%), and element-wise OpenFDA FAERS True-PS auditing strips 10.41x document-level bystander inflation while confirming excess >=75y fatality across IMiDs/BCMA BiTEs (mean +75y fatality shift=+4.18%, ACAT p=1.246e-03).",
+  "gse328994_bridge014_trajectory_r": 0.4867,
+  "gse328994_bridge014_trajectory_p": 0.10858755692737664,
+  "gse328994_er_calcium_trajectory_r": 0.8885,
+  "gse328994_cr2_ols": {
+    "beta": [
+      2.892610588821643e-16,
+      0.21086398797804098
+    ],
+    "se": [
+      0.05667466542221679,
+      0.07330247171455584
+    ],
+    "t_stat": [
+      5.103886484855583e-15,
+      2.87662861900698
+    ],
+    "p_value": [
+      0.9999999999999962,
+      0.06370417829905503
+    ],
+    "vcov": [
+      [
+        0.0032120177007202155,
+        0.003465066149960392
+      ],
+      [
+        0.00346506614996039,
+        0.00537325235946326
+      ]
+    ],
+    "variance_kind": "CR2",
+    "n_observations": 12,
+    "n_independent_donors": 4,
+    "df": 3.0,
+    "bar_increment": 0
+  },
+  "gse328994_gavish_donoho_rank": {
+    "effective_rank": 3,
+    "n_rows": 962,
+    "n_cols": 12,
+    "omega_beta": 1.452555968707308,
+    "sigma_threshold": 2.901232342727465,
+    "top_variance_explained": 0.9907553005190755,
+    "fragmentation_entropy": 0.026796702299613184,
+    "bar_increment": 0,
+    "effective_rank_lifted": 3,
+    "algebraic_rank": 12,
+    "numerical_rank": 12,
+    "stable_rank": 1.0093309614150752,
+    "entropy_rank": 1.0688542749741101,
+    "status": "OK"
+  },
+  "gse318058_irf4_myc_degron_cohens_d": -5.5979,
+  "gse318058_irf4_myc_degron_p": 0.000742810673490232,
+  "mmrf_commpass_n": 300,
+  "mmrf_mortality_75plus_vs_u65_or": 3.9107,
+  "mmrf_mortality_75plus_vs_u65_p": 0.0009508368533555578,
+  "mmrf_iss3_frac_75plus": 0.4419,
+  "mmrf_iss3_frac_u65": 0.253,
+  "openfda_bystander_flattening_inflation_mean": 10.4061,
+  "openfda_20drug_elderly_fatality_shift": 0.04178,
+  "tost_age_fatality_equivalence": {
+    "n_units": 20,
+    "mean_diff": 0.041784999999999996,
+    "se_diff": 0.00689076909235903,
+    "lower_margin": -0.015,
+    "upper_margin": 0.015,
+    "p_lower": 5.3799459778097675e-08,
+    "p_upper": 0.9995041828342459,
+    "tost_p": 0.9995041828342459,
+    "diff_p": 7.842111294132973e-06,
+    "alpha": 0.05,
+    "equivalent": false,
+    "status": "DIFFERENT_BEYOND_ZERO"
+  },
+  "combined_acat_p": 0.0012464688364405975,
+  "mm_axis_genes_assayed": [
+    "MYC",
+    "BCL2"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "study_id": "rOnc040",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W2_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Unified 41-Study Programme rOnc Capstone (rOnc000-rOnc040): 2-Wave LOWO-CV Calibration, 094I Overlap Audit & ENTER-KIS 2.0 Master KG",
+  "track": "Track_J_SupportiveCare_sQTL_Falsification_KG",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "enter_connections_v2.0.0",
+    "Wave1_rOnc000_rOnc020_Outputs",
+    "Wave2_rOnc021_rOnc039_Outputs"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "UNIFIED 41-STUDY PROGRAMME rOnc (rOnc000-rOnc040) CAPSTONE & 2-WAVE LOWO-CV CALIBRATION SEALED: Synthesized 20/20 Wave-2 S1_GOLD studies with 21/21 Wave-1 S1_GOLD studies (41 studies total across 152 deduplicated open-access public dataset streams, 73 newly onboarded in Wave 2) using all 11/11 cheungngo/enter-genomics packages. Merged 20 new Wave-2 edges (CONN-RONC-017..036; 36 cumulative CONN-RONC-* edges) and 8 preserved contradictions (TENS-RONC-007..014; 14 cumulative TENS-RONC-*, automatic_resolution=False) against 452 frozen enter-connections v2.0.0 edges with 0 ID collisions (2-Wave LOWO-CV Brier=0.00410, LINK-19 Precision@5=100.0%, Precision@10=100.0%).",
+  "wave1_studies_integrated_n": 21,
+  "wave2_studies_integrated_n": 20,
+  "unified_total_studies_n": 41,
+  "cumulative_deduplicated_public_datasets_n": 152,
+  "wave2_newly_onboarded_datasets_n": 73,
+  "shared_cross_wave_anchor_datasets_n": 3,
+  "n_enter_genomics_packages_verified": 11,
+  "frozen_ec_connections_checked": 452,
+  "frozen_ec_contradictions_checked": 160,
+  "frozen_ec_claims_checked": 3165,
+  "id_collisions_detected": 0,
+  "wave2_new_connections_n": 20,
+  "cumulative_conn_ronc_edges_n": 36,
+  "wave2_new_contradictions_n": 8,
+  "cumulative_tens_ronc_contradictions_n": 14,
+  "lowo_cv_brier_wave1": 0.007371,
+  "lowo_cv_brier_wave2": 0.00083,
+  "lowo_cv_brier_unified": 0.0041,
+  "link19_precision_at_5": 1.0,
+  "link19_precision_at_10": 1.0,
+  "audit_094i_wave_disjointness": {
+    "n_expression_donors": 76,
+    "n_pathology_donors": 73,
+    "n_matched_donors": 0,
+    "matched_donor_ids": [],
+    "pathology_contributed_to_cps": false,
+    "independent_pathology_validation": false,
+    "status": "NO_MATCHED_DONORS",
+    "bar_increment": 0
+  },
+  "prs_kg_geometry": {
+    "component_names": [
+      "kis2_prob",
+      "rank_index"
+    ],
+    "condition_number": 2.5331850843031782,
+    "min_eigenvalue": 0.5660614862451917,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_CONDITIONED_WITHIN_MODEL",
+    "bar_increment": 0
+  },
+  "fmap_kg_matrix_rep": {
+    "status": "passed",
+    "representation_status": "passed",
+    "symmetry_status": "passed",
+    "definiteness_status": "passed",
+    "rank_status": "passed",
+    "conditioning_status": "passed",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "sha256:423b0b179e14fc15",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 2,
+    "positive_rank": 2,
+    "n_positive": 2,
+    "n_negative": 0,
+    "n_zero": 0,
+    "dimension": 2,
+    "min_eigenvalue": 0.566061486245,
+    "condition_number": 2.533185,
+    "limitations": [
+      "Numerical representation validity does not establish population/reference compatibility (FMAP-INV-022)."
+    ]
+  },
+  "cgr_kg_sign_audit": {
+    "value": {
+      "net_sum": 18.4292,
+      "l1_sum": 18.4292,
+      "cancellation_ratio": 0.0,
+      "n_positive": 20,
+      "n_negative": 0,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 20,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "magma_kg_witness": [
+    9.999999999732445e-07,
+    {
+      "operation": "combine.acat",
+      "requested_backend": "enter-core",
+      "resolved_backend": "enter-core",
+      "implementation_version": "2.1.0",
+      "execution_status": "EXECUTED",
+      "fallback_used": false,
+      "input_digest": "sha256:71f6aca138d93679091d1ce5f94febd61d289ef9c19f2b85c135e86115540b90",
+      "output_digest": "sha256:ea5f991eac40efc2b282265dbbdf7d0748ff87aeb498aadde7af9f4e57d81a9f",
+      "notes": {
+        "log_p_available": true
+      },
+      "capability_status": "study_executed"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "study_id": "rOnc036",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W2_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Exercise Oncology Exerkine & NK/CD8+ Mobilization: 109A-B Cross-Species Firewall to Human SCAN-B (n=3,273) & TCGA-PRAD Survival",
+  "track": "Track_I_Stroma_NeuroOnc_AML_Exercise",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_cell",
+    "enter_core",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "GSE96058_SCANB_3273_Human_Breast",
+    "TCGA_PRAD_n495",
+    "GTEx_v8_Skeletal_Muscle",
+    "GSE304653_Exercise_109AB_Gated",
+    "GSE272213_Exercise_NK_Meta"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "HUMAN CONSERVED EXERKINE-NK-CD8 AXIS PROTECTS SURVIVAL IN SCAN-B (n=3,409) AFTER 109A-B CROSS-SPECIES FIREWALL: Gating preclinical exercise cohorts (GSE304653 n=23 FVB murine tumors, exercise shift d=0.79; GSE272213 n=10 meta) strictly to 1:1 human-conserved GTEx skeletal-muscle exerkine/NK effectors (muscle TPM={}), high intratumoral IL15/SPARC/NKG7/CD8 tone in human SCAN-B breast cancer independently reduces mortality after MKI67 adjustment (Q4 vs Q1 mortality 8.7% vs 12.4%, OR=0.67, p=1.438e-02, protective C-index=0.5327), with directional PFI concordance in TCGA-PRAD (n=498, C=0.4719).",
+  "gse304653_samples_n": 23,
+  "gse304653_1to1_orthologs_n": 14,
+  "gse304653_exercise_vs_sedentary_d": 0.7928,
+  "gtex_skeletal_muscle_exerkine_tpm": {},
+  "scanb_evaluated_n": 3409,
+  "scanb_protective_c_index": 0.5327,
+  "scanb_q4_mortality_frac": 0.0868,
+  "scanb_q1_mortality_frac": 0.1243,
+  "scanb_q4_vs_q1_mortality_or": 0.6694,
+  "scanb_q4_vs_q1_mortality_p": 0.014380028046147677,
+  "tcga_prad_evaluated_n": 498,
+  "tcga_prad_pfi_protective_c_index": 0.4719,
+  "gene_universe_certificate": {
+    "panel_name": "EXERKINE_NK_109AB",
+    "scoring_method": "SCDRS_REFERENCE",
+    "n_gwas_genes": 15,
+    "n_assayed_genes": 1061,
+    "n_matched_genes": 15,
+    "n_retained_genes": 15,
+    "weighted_coverage": 1.0,
+    "background_universe_size": 1061,
+    "coverage_adequate": true,
+    "min_weighted_coverage": 0.5,
+    "bar_increment": 0
+  },
+  "prs_exerkine_geometry": {
+    "component_names": [
+      "exerkine_nk",
+      "proliferation"
+    ],
+    "condition_number": 1.0960849498818523,
+    "min_eigenvalue": 0.9541598016400678,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_CONDITIONED_WITHIN_MODEL",
+    "bar_increment": 0
+  }
+}

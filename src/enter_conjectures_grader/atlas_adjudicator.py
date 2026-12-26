@@ -2498,4 +2498,26 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "rOnc" / "rOnc_W2_Master_Summary.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-113",
+                severity="RESOLVED",
+                category="SUITE_RONC_W2_R1_UNIFIED_41STUDY_INTEGRATION_AND_DECOUPLED_GRADING",
+                affected_entity="Suite rOnc Wave-2 (rOnc_W2_R1 v2.0.0, 20 studies rOnc021-rOnc040 extending Suite rOnc in-place to 41 unified studies rOnc000-rOnc040; src/ronc_suite/, results/rOnc/ENTER_SHA256_MANIFEST.json)",
+                source_artifact="results/rOnc/rOnc_W2_Master_Summary.json",
+                reported_value=(
+                    "Incoming rOnc_W2_R1 bundle delivered 20 Wave-2 live oncology studies (rOnc021-rOnc040) across Tracks F-J with standalone 64-file manifest, "
+                    "ronc_w2_claims.jsonl lacking suite_id/kis_version normalization keys, and environment-gated W2 test paths."
+                ),
+                verified_value=(
+                    "Extended Suite rOnc in-place to 41 unified studies (rOnc000-rOnc040) across 152 deduplicated public dataset streams and 11/11 enter-genomics packages; "
+                    "normalized 41 ENTER-KIS 2.0 claims into results/rOnc/rOnc_enter_connections_claims.jsonl; sealed 138 unified artifacts under quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0; "
+                    "upgraded tests/rOnc/test_ronc_w2_suite.py for offline -O-safe execution (0 bare asserts, 0 path leaks); "
+                    "decoupled grading confirmed 41/41 S1_GOLD (33 A+, 4 A, 1 B, 3 D; Wave-2: 18 A+, 1 A [rOnc025], 1 D [rOnc039 falsification]) with 2-Wave LOWO-CV Brier=0.00410 and LINK-19 P@5=P@10=100%."
+                ),
+                resolution_in_grader="Graded all 41 unified Suite rOnc studies (rOnc000-rOnc040) under decoupled two-axis rigor/finding rules: 41/41 S1_GOLD (33 A+, 4 A, 1 B, 3 D) with rOnc039 Tier D falsification and rOnc025/rOnc034 typed bot_MISS preserved.",
+            )
+        )
+
     return issues

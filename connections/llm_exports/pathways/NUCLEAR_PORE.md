@@ -1,5 +1,5 @@
 # Pathway Context Pack: NUCLEAR_PORE (`PATHWAY:NUCLEAR_PORE`)
-- Studies: 6 | Suites: 6
+- Studies: 7 | Suites: 7
 
 ## Claims
 - `CLM-108EvA-000` (108EvA/108Ev): REPORTS_PRIMARY_FINDING `{'summary': 'Random-effects meta-analysis across 3 independent human muscle cohorts (GSE117525 n=126, GSE1428 n=22, GSE175495 n=24) shows consistent positive direction for A08_Nuclear_Lamina (RE g=+0.337, I2=73.2%) and Nuclear_Pore (RE g=+0.405, I2=82.5%) with substantial cross-cohort heterogeneity.', 'title': 'Independent transcriptional replication of nuclear-envelope ageing'}`
@@ -14,3 +14,5 @@
 - `CLM-CONN05vD-001` (CONN05vD/CONN05): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN05vD', 'summary': 'Suite CONN05 (CONN05vD, 7q22.3 Vascular Effector): SUPPORTED (bot_MISS=0)'}`
 - `CLM-CONN07AvG-000` (CONN07AvG/CONN07A): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear-pore/lamina to mitochondrial coordination persists after mitotic adjustment across cardiac fibroblasts (r_adj=0.341, p=0.0235) and cortical lineages (top INH r_adj=0.874, p=4.627e-06).', 'title': 'Nuclear-Pore and Nuclear-Lamina Coordination with Mitochondrial Energetics in Cardiac vs Cortical Lineages'}`
 - `CLM-CONN07AvG-001` (CONN07AvG/CONN07A): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN07AvG', 'summary': 'Nuclear-pore/lamina to mitochondrial coordination persists after mitotic adjustment across cardiac fibroblasts (r_adj=0.341, p=0.0235) and cortical lineages (top INH r_adj=0.874, p=4.627e-06).'}`
+- `CLM-rOnc025-000` (rOnc025/rOnc): REPORTS_PRIMARY_FINDING `{'summary': 'HIGH-COPY ecDNA-CLASS FOCAL AMPLICON VULNERABILITIES ADJUDICATED ACROSS 883 DEPMAP 24Q4 CELL LINES: Stratifying 273 extreme focal high-copy (max oncogene absolute CN>=8 across 12 ecDNA drivers) vs 167 near-diploid lines (plus GSE131956 n=20 ecDNA chromatin sam', 'title': 'Extrachromosomal DNA (ecDNA-Class CN>=8) x Nuclear-Pore Tethering (NUP153/NUP93, BANF1) & CHK1/ATR/BRD4 Synthetic Lethality'}`
+- `CLM-rOnc025-001` (rOnc025/rOnc): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rOnc025', 'summary': 'HIGH-COPY ecDNA-CLASS FOCAL AMPLICON VULNERABILITIES ADJUDICATED ACROSS 883 DEPMAP 24Q4 CELL LINES: Stratifying 273 extreme focal high-copy (max oncogene absolute CN>=8 across 12 ecDNA drivers) vs 167 near-diploid lines '}`
