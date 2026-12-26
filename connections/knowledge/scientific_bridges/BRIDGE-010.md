@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L2_OBSERVATIONAL_ASSOCIATION`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 283 across 85 suites (011C, 011D, 011E, 074D, 082A, 083D, 083E, 083F, 083G, 083H, 084C, 084D)
+- **Matched Live Studies:** 289 across 86 suites (011C, 011D, 011E, 074D, 082A, 083D, 083E, 083F, 083G, 083H, 084C, 084D)
 
 ## Summary
 Connects genetically prioritized Atlas v9 targets with openFDA FAERS disproportionality signals and ClinicalTrials.gov v2 pipeline evidence.

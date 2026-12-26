@@ -1,25 +1,19 @@
-# BRIDGE-014: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: IL7R <-> PDCD1 (Adamic-Adar=5.17)
+# BRIDGE-014: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for NFKB1
 
-- **Source Connection:** `CONN-00381` (`LINK-19`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.42` | **Priority Score:** `82.3`
-- **Flags:** `HYPOTHESIS_ONLY_LINK_PREDICTION`
+- **Source Connection:** `CONN-00452` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.3` | **Priority Score:** `74.45`
+- **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:IL7R, GENE:PDCD1 across 9 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:NFKB1 across 6 suites.
 
 ## Supporting Studies
-- `108IvN` (108I)
-- `108JvS` (108J)
-- `109FvE` (109F)
-- `109FvF` (109F)
-- `109FvO` (109F)
+- `108DvQ` (108Dv)
+- `109FvJ` (109F)
 - `ATLAS_V9` (UNKNOWN)
-- `CONN02CvA` (CONN02C)
-- `CONN02CvB` (CONN02C)
-- `CONN02CvD` (CONN02C)
-- `CONN02CvF` (CONN02C)
-- `CONN02CvG` (CONN02C)
-- `CONN02vE` (CONN02)
+- `CONN05BvB` (CONN05B)
+- `CONN05vC` (CONN05)
+- `rSup046` (rSup)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

@@ -1,7 +1,7 @@
 # GENE Dossier: HDAC1
 
 - **Canonical ID:** `GENE:HDAC1`
-- **Studies:** 8 | **Suites:** 6
+- **Studies:** 9 | **Suites:** 7
 
 ## Linked Atomic Claims
 - `CLM-107BvV-000` (`107BvV` / `107B`): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (107B-R2, ENTER-SIS 4.4, exec=A+, finding_grade=A, outcome=REPLICATED_MULTI_OMIC)', 'title': 'Live ChEMBL Multi-Compound Target Potency & HDAC1/ABAT Binding Audit'}`
@@ -20,3 +20,5 @@
 - `CLM-CONN06vE-001` (`CONN06vE` / `CONN06`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN06vE', 'summary': 'Suite CONN06 (CONN06vE, Proliferation & KIS-1.1 Governance): SUPPORTED (bot_MISS=0)'}`
 - `CLM-REV001EvE-000` (`REV001EvE` / `REV001E`): REPORTS_PRIMARY_FINDING `{'summary': '[Track II] TENS-0004 (ABAT) Hepatic dNTP-Salvage, HDAC1 & Human HCC Survival Validation — 0 SUPPORTED / 1 FALSIFIED (REV001E-H07)', 'title': 'TENS-0004 (ABAT) Hepatic dNTP-Salvage, HDAC1 & Human HCC Survival Validation'}`
 - `CLM-REV001EvE-001` (`REV001EvE` / `REV001E`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'REV001EvE', 'summary': '[Track II] TENS-0004 (ABAT) Hepatic dNTP-Salvage, HDAC1 & Human HCC Survival Validation — 0 SUPPORTED / 1 FALSIFIED (REV001E-H07)'}`
+- `CLM-rSup041-000` (`rSup041` / `rSup`): REPORTS_PRIMARY_FINDING `{'summary': 'CLOSES TENS-0004, TENS-0015 & TENS-0014: ABAT-HDAC1 flips from r=+0.111 (41 peripheral) to r=-0.465 (13 brain regions; Steiger Z=-4.476, p=8e-6), GSE53987 Striatum-vs-dlPFC ABAT t=+42.00 (p=2.79e-63), and live GTEx v8 proves GPR139 subcortical/striatal-hypotha', 'title': 'Maca/Luteal 30,932-Assay ChEMBL Atlas & Closure of TENS-0004 (ABAT), TENS-0015 (HDAC1) & TENS-0014 (Striatal GPR139)'}`
+- `CLM-rSup041-001` (`rSup041` / `rSup`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rSup041', 'summary': 'CLOSES TENS-0004, TENS-0015 & TENS-0014: ABAT-HDAC1 flips from r=+0.111 (41 peripheral) to r=-0.465 (13 brain regions; Steiger Z=-4.476, p=8e-6), GSE53987 Striatum-vs-dlPFC ABAT t=+42.00 (p=2.79e-63), and live GTEx v8 pr'}`

@@ -2262,4 +2262,33 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+
+    if (repo / "results" / "rSup" / "SHA256_MANIFEST_rSup.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-105",
+                severity="RESOLVED",
+                category="SUITE_RSUP_48STUDY_UNIFIED_R2_SYNTAX_PATH_SCRUB_AND_GRADER_INTEGRATION",
+                affected_entity="Suite rSup (rSup_ALL_R2 v2.0.0, rSup001-rSup048, 48 unified studies across Waves 1-3; src/suite_rsup/, notebooks/rSup001_rSup048_EnterGenomics_Unified_R2_Suite.ipynb, results/rSup/SHA256_MANIFEST_rSup.json)",
+                source_artifact="results/rSup/SHA256_MANIFEST_rSup.json",
+                reported_value=(
+                    "Incoming fetch_rsup_all_r2_live.py and test_rsup_all_r2_invariants.py placed `import os` before shebang and `from __future__ import annotations` (runtime SyntaxError); "
+                    "rsup_all_r2_tracks_1_2.py contained a hardcoded /working_dir/ path and /tmp/ docstring reference, fetch_rsup_all_r2_live.py hardcoded /tmp/rsup_r2_scratch, "
+                    "rSup001_rSup048_EnterGenomics_Unified_R2_Suite.ipynb referenced /tmp/enter-genomics and /tmp/enter-conjectures; "
+                    "ENTER_SHA256_MANIFEST.json lacked tri-schema sha256_by_path/checksums/hashes aliases and rSup_ALL_R2_enter_connections_claims.jsonl lacked suite_id/kis_version='2.0' fields."
+                ),
+                verified_value=(
+                    "48 unified Wave 1-3 nutritional & neuro-metabolic genomics studies (48/48 S1_GOLD, 11/11 enter-genomics packages, 48 deduplicated live public streams, "
+                    "22-cohort 9,422-CS EBI SuSiE, 28.7M-row 4-chr Bryois snRNA, 3,611-spot Maynard Visium hex Moran's I, 3,400-report FAERS active-comparator/DXM+CYP2D6i True-PS, "
+                    "3-Wave LOWO CV AUROC=0.6845 / W1+W2->W3=0.7727, 145-node/651-edge SQLite+GraphML KG) hardened in src/suite_rsup/ (0 SyntaxErrors, 0 bare asserts, 0 path leaks), "
+                    "scrubbed notebook, sealed 46 artifacts under tri-schema ENTER-SHA256-MANIFEST/2.0, normalized 48 ENTER-KIS 2.0 JSONL claims, and graded under enter-conjectures-grader v2.95.0 (2,104 studies / 101 suites)."
+                ),
+                resolution_in_grader=(
+                    "Integrates Suite rSup as the 101st suite (2,104 total studies) with full compile-checked Python 3 / -O safety, portable environment-variable path resolution, "
+                    "optional enter-genomics test guards in tests/rSup/test_rsup_all_r2_invariants.py, and 48/48 S1_GOLD x A+ grading."
+                ),
+            )
+        )
+
     return issues

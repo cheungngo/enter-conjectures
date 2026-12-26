@@ -1,25 +1,23 @@
-# BRIDGE-012: Data-Driven Bridge (LINK-20): Atlas v9 target IL7R (tier UNKNOWN) triangulated across 12 studies
+# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene SLC7A11 converges across 6 suites (10 studies)
 
-- **Source Connection:** `CONN-00414` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.43` | **Priority Score:** `79.55`
+- **Source Connection:** `CONN-00039` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.3` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:IL7R across 6 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SLC7A11 across 6 suites.
 
 ## Supporting Studies
-- `109FvE` (109F)
-- `109FvF` (109F)
-- `ATLAS_V9` (UNKNOWN)
-- `CONN02CvA` (CONN02C)
-- `CONN02CvB` (CONN02C)
-- `CONN02CvD` (CONN02C)
-- `CONN02CvF` (CONN02C)
-- `CONN02CvG` (CONN02C)
-- `CONN02vE` (CONN02)
-- `CONN05CvB` (CONN05C)
-- `CONN05CvF` (CONN05C)
-- `CONN06CvF` (CONN06C)
+- `074DvD` (074D)
+- `105BvC` (105B)
+- `CONN04BvC` (CONN04B)
+- `CONN04BvD` (CONN04B)
+- `CONN04BvE` (CONN04B)
+- `CONN04BvF` (CONN04B)
+- `CONN07AvK` (CONN07A)
+- `REV001EvG` (REV001E)
+- `rSup003` (rSup)
+- `rSup020` (rSup)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

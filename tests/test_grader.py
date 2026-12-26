@@ -224,7 +224,7 @@ class TestLiveV16GradedOutputsIntegrity:
         _check((df_c["suite"] == "111C").sum() == 30, "Expected 30 111C conjectures")
         _check((df_c["suite"] == "105B").sum() == 48, "Expected 48 105B hypotheses")
         _check((df_c["suite"] == "106B").sum() == 48, "Expected 48 106B hypotheses")
-        _check(len(df_d) == 100, f"Expected 10 drift audit records, got {len(df_d)}")
+        _check(len(df_d) == 101, f"Expected 10 drift audit records, got {len(df_d)}")
 
     def test_atlas_v9_has_29_targets_zero_nans_and_fixes_ndufs1_srl(self):
         df_a = pd.read_csv(OUTPUTS_DIR / "atlas_v9_target_grades_29.csv")

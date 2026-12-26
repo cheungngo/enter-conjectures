@@ -1,19 +1,25 @@
-# BRIDGE-018: Data-Driven Bridge (LINK-20): Atlas v9 target GLP1R (tier UNKNOWN) triangulated across 6 studies
+# BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene LMNA converges across 6 suites (15 studies)
 
-- **Source Connection:** `CONN-00398` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `79.55`
+- **Source Connection:** `CONN-00024` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.21` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:GLP1R across 5 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:LMNA across 6 suites.
 
 ## Supporting Studies
+- `108IvC` (108I)
 - `ATLAS_V9` (UNKNOWN)
+- `CONN02Bv0` (CONN02B)
+- `CONN02BvA` (CONN02B)
+- `CONN02BvB` (CONN02B)
+- `CONN02BvC` (CONN02B)
 - `CONN02BvD` (CONN02B)
-- `CONN02v0` (CONN02)
-- `CONN02vD` (CONN02)
-- `CONN05vE` (CONN05)
-- `rDrugN017` (rDrugN)
+- `CONN02BvE` (CONN02B)
+- `CONN02BvF` (CONN02B)
+- `CONN02BvG` (CONN02B)
+- `CONN02BvH` (CONN02B)
+- `CONN05BvF` (CONN05B)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

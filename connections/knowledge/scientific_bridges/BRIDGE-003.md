@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 33 across 23 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 109F, 110A, 110B)
+- **Matched Live Studies:** 35 across 24 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 109F, 110A, 110B)
 
 ## Summary
 Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic autoimmunity with microglial activation and neuroinflammatory cascades in neurodegenerative suites.
@@ -20,8 +20,8 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `CONN05CvA` (CONN05C, rigor=S1_GOLD/100.0, finding=A+): 5-Ancestry (EUR/EAS/AFR/AMR/SAS) LD Fine-Mapping Rescue of OAS1 (rs10774671) & SRL (rs6500589)
 - `CONN05vC` (CONN05, rigor=S1_GOLD/100.0, finding=A+): Testing LINK-19 NFKB1 <-> CCDC71L (AA=3.55): Arterial Inflammation vs VSMC Remodeling
 - `CONN07AvI` (CONN07A, rigor=S1_GOLD/100.0, finding=A+): CD40-OXPHOS Transcriptional Coupling Across Human Cerebral Endothelial Cells, Pericytes, Microvessels and Microglia
-- `109EvB` (109E, rigor=S1_GOLD/96.0, finding=D): Allergy-Specific versus Generic Inflammatory Carcinogenesis
-- `109EvU` (109E, rigor=S1_GOLD/96.0, finding=A): Reversibility of Shared Inflammatory Signatures in AD Trials
+- `rSup028` (rSup, rigor=S1_GOLD/100.0, finding=A+): Sorted Human Myeloid scRNA & Macrophage SuSiE + Bryois Brain Microglia Cis-eQTL Triangulation
+- `rSup029` (rSup, rigor=S1_GOLD/100.0, finding=A+): Striated-Muscle (Heart LV & Skeletal Muscle) + 4-Organ SRL/LMNA/OAS1 Cis-sQTL Molecular Attribution (BRIDGE-001)
 
 ## Contradictory / Opposing Evidence
 - `TENS-0051`
@@ -30,7 +30,7 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `TENS-0160`
 
 ## Missing Evidence & Bottlenecks
-- 12 matched studies carry bot_MISS tokens requiring primary artifact resolution
+- 11 matched studies carry bot_MISS tokens requiring primary artifact resolution
 
 ## Alternative Explanations
 - MHC/HLA locus LD complexity confounding nearby immune gene signals

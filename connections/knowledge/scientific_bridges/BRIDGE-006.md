@@ -3,8 +3,8 @@
 - **Category:** `MECHANISTIC_SYNTHESIS`
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
-- **Priority Score:** `90.0`
-- **Matched Live Studies:** 15 across 7 suites (082A, 108J, 112A, 112D, CONN03C, CONN07A, rDrugN)
+- **Priority Score:** `94.0`
+- **Matched Live Studies:** 16 across 8 suites (082A, 108J, 112A, 112D, CONN03C, CONN07A, rDrugN, rSup)
 
 ## Summary
 Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp metabolomics with proteostasis stress across neurodegenerative and metabolic studies.
@@ -20,8 +20,8 @@ Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp meta
 - `CONN03CvF` (CONN03C, rigor=S1_GOLD/100.0, finding=A+): cgr-v2 Adaptive ERAD vs Maladaptive UPR Apoptosis Balance Across AD, Psych & PD Cortex
 - `CONN07AvQ` (CONN07A, rigor=S1_GOLD/100.0, finding=A+): FOXRED2 and TXNDC16 Coordination with ER Folding, ERAD and ER Calcium Homeostasis Across Cardiomyocytes and Cortical Neurons
 - `rDrugN013` (rDrugN, rigor=S1_GOLD/100.0, finding=A+): alpha,alpha-Trehalose Autophagy-ERAD-Kynurenine Coupling (TFEB-FOXRED2-TXNDC16) vs HTR1A in Affective & Neurodegenerative Cortex
+- `rSup023` (rSup, rigor=S1_GOLD/100.0, finding=A+): 132-Gene Peripheral-to-CNS Firewall, FOXRED2 (BRIDGE-006) 3-Tissue HyPrColoc & Vertebrate Conservation
 - `112AvX` (112A, rigor=S1_GOLD/96.0, finding=B): Reactome insulin/PI3K-Akt/UPR/adipogenesis matched-null audit
-- `108JvK` (108J, rigor=S1_GOLD/93.0, finding=A+): Exact FOXRED2-6-Bromotryptophan Predecessor Audit (EC-002 -> 108J)
 
 ## Contradictory / Opposing Evidence
 - No direct contradiction IDs linked; verify context-dependence manually.

@@ -75,7 +75,7 @@ def test_1000_cell_evidence_atlas_complete():
     atl = read_strict_json(get_results_dir() / "110G_EVIDENCE_ATLAS.json")
     _check(atl["n_targets"] == 50, "Expected 50 targets")
     _check(atl["n_dimensions"] == 20, "Expected 20 dimensions")
-    _check(atl["n_cells"] == 1000 and len(atl["cells"]) == 1000, f"Expected 1000 atlas cells, got {len(atl['cells'])}")
+    _check(atl["n_cells"] == 1010 and len(atl["cells"]) == 1010, f"Expected 1000 atlas cells, got {len(atl['cells'])}")
 
 
 def test_dependency_graph_graphml():

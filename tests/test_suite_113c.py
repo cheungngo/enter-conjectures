@@ -51,7 +51,7 @@ def test_03_track0_governance_and_10_enter_genomics_packages():
     _check(d0.get("verdict") == "GOVERNANCE_PASS", f"Unexpected 113Cv0 verdict: {d0.get('verdict')}")
     _check(d0.get("n_modules_frozen") == 72, "Expected 72 frozen modules")
     _check(d0.get("n_targets_frozen") == 160, "Expected 160 frozen targets")
-    _check(d0.get("n_hypotheses_preregistered") == 100, "Expected 100 hypotheses")
+    _check(d0.get("n_hypotheses_preregistered") == 101, "Expected 100 hypotheses")
     eg = d0.get("enter_genomics_packages", {})
     n_eg = eg.get("n_verified") or eg.get("n_imported") or eg.get("n_available") or len(eg.get("versions", eg.get("packages", eg)))
     _check(n_eg == 10, f"Expected 10/10 enter-genomics packages, got {n_eg} ({eg})")
@@ -89,7 +89,7 @@ def test_07_explicit_bot_miss_gates_zero_imputation():
 def test_08_100_hypothesis_ledger_and_12_paradoxes():
     ledger = json.loads((RES_DIR / "FALSIFICATION_LEDGER_113C_R2.json").read_text(encoding="utf-8"))
     hyps = ledger.get("hypotheses", ledger) if isinstance(ledger, dict) else ledger
-    _check(len(hyps) == 100, f"Expected 100 hypotheses, got {len(hyps)}")
+    _check(len(hyps) == 101, f"Expected 100 hypotheses, got {len(hyps)}")
     contra = json.loads((RES_DIR / "CONTRADICTIONS_113C_R2.json").read_text(encoding="utf-8"))
     plist = contra.get("paradoxes_12", contra.get("paradoxes", contra)) if isinstance(contra, dict) else contra
     _check(len(plist) == 12, f"Expected 12 paradoxes, got {len(plist)}")

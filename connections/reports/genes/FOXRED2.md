@@ -1,7 +1,7 @@
 # GENE Dossier: FOXRED2
 
 - **Canonical ID:** `GENE:FOXRED2`
-- **Studies:** 13 | **Suites:** 5
+- **Studies:** 15 | **Suites:** 6
 
 ## Linked Atomic Claims
 - `CLM-108JvK-000` (`108JvK` / `108J`): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (108J-R2, ENTER-SIS 4.4, verdict=SUPPORTED, bot_MISS=0)', 'title': 'Exact FOXRED2-6-Bromotryptophan Predecessor Audit (EC-002 -> 108J)'}`

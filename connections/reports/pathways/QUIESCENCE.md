@@ -1,7 +1,7 @@
 # PATHWAY Dossier: QUIESCENCE
 
 - **Canonical ID:** `PATHWAY:QUIESCENCE`
-- **Studies:** 9 | **Suites:** 9
+- **Studies:** 12 | **Suites:** 10
 
 ## Linked Atomic Claims
 - `CLM-083FvB-000` (`083FvB` / `083F`): REPORTS_PRIMARY_FINDING `{'summary': 'DNA Repair & Replication Fidelity (M01-M04): Senescence vs Quiescence vs Proliferation & GESTALT Skin Fibroblasts (GSE226189) — Live 083F v2.0 empirical execution (5 datasets, 0 bot_MISS witnesses)', 'title': 'DNA Repair & Replication Fidelity (M01-M04): Senescence vs Quiescence vs Proliferation & GESTALT Skin Fibroblasts (GSE226189)'}`
@@ -22,3 +22,5 @@
 - `CLM-CONN01vB-001` (`CONN01vB` / `CONN01`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01vB', 'summary': 'Suite CONN01 (CONN01vB, LINK-19): REFUTED (bot_MISS=0)'}`
 - `CLM-CONN06vC-000` (`CONN06vC` / `CONN06`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN06 (CONN06vC, Proliferation & KIS-1.1 Governance): SUPPORTED (bot_MISS=0)', 'title': 'Resolving TENS-0027 (QUIESCENCE FAILED_REPLICATION: 083FvB vs 108HvK)'}`
 - `CLM-CONN06vC-001` (`CONN06vC` / `CONN06`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN06vC', 'summary': 'Suite CONN06 (CONN06vC, Proliferation & KIS-1.1 Governance): SUPPORTED (bot_MISS=0)'}`
+- `CLM-rSup002-000` (`rSup002` / `rSup`): REPORTS_PRIMARY_FINDING `{'summary': 'UPGRADED S2->S1_GOLD: Closed TENS-0012/0020 on live GSE268487 human Proliferation vs Quiescence vs Senescence (ODC1 Sen logFC=-2.857 vs Qui -5.646, Δ=+2.789) + GSE361068/GSE334981 METTL5-CHCHD2 + 8-vertebrate orthology (ODC1/METTL5 retained in Xenopus; EIF5A/D', 'title': 'Polyamine-Methylation-Hypusination Coupling: Senescence vs Quiescence & 8-Vertebrate Orthology'}`
+- `CLM-rSup002-001` (`rSup002` / `rSup`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rSup002', 'summary': 'UPGRADED S2->S1_GOLD: Closed TENS-0012/0020 on live GSE268487 human Proliferation vs Quiescence vs Senescence (ODC1 Sen logFC=-2.857 vs Qui -5.646, Δ=+2.789) + GSE361068/GSE334981 METTL5-CHCHD2 + 8-vertebrate orthology ('}`

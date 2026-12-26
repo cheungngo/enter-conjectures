@@ -1,5 +1,5 @@
 # Gene Context Pack: NAMPT (`GENE:NAMPT`)
-- Studies: 10 | Suites: 8
+- Studies: 11 | Suites: 9
 
 ## Claims
 - `CLM-082AvD-000` (082AvD/082A): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (v6.0-ENTER-SIS-4.4, enter_sis=4.4, gates=4/4, bot_MISS=0)', 'title': '182-Section Visium Spatial Cortical Coupling (MDD Purinergic -32.32%, NAMPT-SLC1A3 GLS, 12/12 LODO) (v6.0)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
@@ -22,3 +22,5 @@
 - `CLM-CONN07AvV-001` (CONN07AvV/CONN07A): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN07AvV', 'summary': 'Formal CR2 sex-interaction testing shows stratum p-value differences (e.g. cardiac ATP2A2-NAMPT male p=0.023 vs female p=0.410) fail interaction significance (p_CR2=0.212); only SIRT5-CCT_Visium_L5 reaches FDR<0.05 (beta'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
 - `CLM-REV002CvW-000` (REV002CvW/REV002C): REPORTS_PRIMARY_FINDING `{'summary': 'Suite REV002C (REV002CvW): SUPPORTED (bot_MISS=0)', 'title': 'NAD+ Salvage (NAMPT/NMNAT1-3) and SARM1/STMN2/SIRT3-5 Axonal Maintenance Beyond Generic OXPHOS'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
 - `CLM-REV002CvW-001` (REV002CvW/REV002C): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'REV002CvW', 'summary': 'Suite REV002C (REV002CvW): SUPPORTED (bot_MISS=0)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-rSup020-000` (rSup020/rSup): REPORTS_PRIMARY_FINDING `{'summary': 'BRIDGE-008 macrophage-confounder Huber IRLS across 32 paired human carotid plaques uncovers bulk sign inversions on PTK2B (+6.31 -> -1.46), TREM2 (+5.62 -> -2.53), and NAMPT (+3.16 -> -1.50; TENS-0018), while SLC7A11 (+3.66), HMOX1 (+3.25), FOXRED2 (+2.82), an', 'title': 'GSE43292 Carotid Atheroma dvd-cells Deconvolution & Huber IRLS Macrophage-Confounder Residualization'}` [dir=ATTENUATED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-rSup020-001` (rSup020/rSup): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rSup020', 'summary': 'BRIDGE-008 macrophage-confounder Huber IRLS across 32 paired human carotid plaques uncovers bulk sign inversions on PTK2B (+6.31 -> -1.46), TREM2 (+5.62 -> -2.53), and NAMPT (+3.16 -> -1.50; TENS-0018), while SLC7A11 (+3'}` [dir=ATTENUATED, grade=A+, ceiling=Observational public-cohort inference]

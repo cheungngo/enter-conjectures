@@ -1,7 +1,7 @@
 # GENE Dossier: EIF5A
 
 - **Canonical ID:** `GENE:EIF5A`
-- **Studies:** 9 | **Suites:** 8
+- **Studies:** 11 | **Suites:** 9
 
 ## Linked Atomic Claims
 - `CLM-083FvD-000` (`083FvD` / `083F`): REPORTS_PRIMARY_FINDING `{'summary': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq) — Live 083F v2.0 empirical execution (4 datasets, 1 bot_MISS witnesses)', 'title': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq)'}`
@@ -22,3 +22,5 @@
 - `CLM-CONN02vF-001` (`CONN02vF` / `CONN02`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN02vF', 'summary': 'Suite CONN02 (CONN02vF, SRL/ATP2A2 Dyad): REFUTED (bot_MISS=8)'}`
 - `CLM-REV002CvY-000` (`REV002CvY` / `REV002C`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite REV002C (REV002CvY): PARTIAL (bot_MISS=0)', 'title': 'Polyamine Metabolism (ODC1/AMD1/SRM/SMS) x Hypusine-Translation (EIF5A/DHPS/DOHH) Axis'}`
 - `CLM-REV002CvY-001` (`REV002CvY` / `REV002C`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'REV002CvY', 'summary': 'Suite REV002C (REV002CvY): PARTIAL (bot_MISS=0)'}`
+- `CLM-rSup002-000` (`rSup002` / `rSup`): REPORTS_PRIMARY_FINDING `{'summary': 'UPGRADED S2->S1_GOLD: Closed TENS-0012/0020 on live GSE268487 human Proliferation vs Quiescence vs Senescence (ODC1 Sen logFC=-2.857 vs Qui -5.646, Δ=+2.789) + GSE361068/GSE334981 METTL5-CHCHD2 + 8-vertebrate orthology (ODC1/METTL5 retained in Xenopus; EIF5A/D', 'title': 'Polyamine-Methylation-Hypusination Coupling: Senescence vs Quiescence & 8-Vertebrate Orthology'}`
+- `CLM-rSup002-001` (`rSup002` / `rSup`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rSup002', 'summary': 'UPGRADED S2->S1_GOLD: Closed TENS-0012/0020 on live GSE268487 human Proliferation vs Quiescence vs Senescence (ODC1 Sen logFC=-2.857 vs Qui -5.646, Δ=+2.789) + GSE361068/GSE334981 METTL5-CHCHD2 + 8-vertebrate orthology ('}`

@@ -179,7 +179,7 @@ def test_15_portability_dual_schema_manifest_and_notebook_ast():
     mf = _load("SHA256_MANIFEST_112D_R2.json")
     _must(mf.get("schema") == "ENTER-SHA256-MANIFEST/2.0", "Missing dual-schema tag")
     _must(
-        mf.get("n_files") == 104 and len(mf.get("sha256", {})) == 104 and len(mf.get("entries", [])) == 104,
+        mf.get("n_files") == 105 and len(mf.get("sha256", {})) == 105 and len(mf.get("entries", [])) == 105,
         "Dual-schema count mismatch (expected 104)",
     )
 

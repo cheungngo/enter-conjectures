@@ -1,19 +1,25 @@
-# BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target PDCD1 (tier UNKNOWN) triangulated across 6 studies
+# BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target LMNA (tier UNKNOWN) triangulated across 15 studies
 
-- **Source Connection:** `CONN-00416` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `79.55`
+- **Source Connection:** `CONN-00402` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.21` | **Priority Score:** `79.55`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:PDCD1 across 5 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:LMNA across 6 suites.
 
 ## Supporting Studies
-- `108IvN` (108I)
-- `108JvS` (108J)
-- `109FvO` (109F)
+- `108IvC` (108I)
 - `ATLAS_V9` (UNKNOWN)
-- `CONN04CvD` (CONN04C)
-- `CONN04CvG` (CONN04C)
+- `CONN02Bv0` (CONN02B)
+- `CONN02BvA` (CONN02B)
+- `CONN02BvB` (CONN02B)
+- `CONN02BvC` (CONN02B)
+- `CONN02BvD` (CONN02B)
+- `CONN02BvE` (CONN02B)
+- `CONN02BvF` (CONN02B)
+- `CONN02BvG` (CONN02B)
+- `CONN02BvH` (CONN02B)
+- `CONN05BvF` (CONN05B)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

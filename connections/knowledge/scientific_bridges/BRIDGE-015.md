@@ -1,19 +1,25 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene GLP1R converges across 5 suites (6 studies)
+# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene NAMPT converges across 10 suites (12 studies)
 
-- **Source Connection:** `CONN-00015` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00027` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.27` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:GLP1R across 5 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:NAMPT across 10 suites.
 
 ## Supporting Studies
+- `082AvD` (082A)
+- `108EvH` (108Ev)
+- `110EvAA` (110E)
+- `111CvF` (111C)
 - `ATLAS_V9` (UNKNOWN)
-- `CONN02BvD` (CONN02B)
-- `CONN02v0` (CONN02)
-- `CONN02vD` (CONN02)
-- `CONN05vE` (CONN05)
-- `rDrugN017` (rDrugN)
+- `CONN01CvF` (CONN01C)
+- `CONN02BvG` (CONN02B)
+- `CONN07AvE` (CONN07A)
+- `CONN07AvH` (CONN07A)
+- `CONN07AvV` (CONN07A)
+- `REV002CvW` (REV002C)
+- `rSup020` (rSup)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

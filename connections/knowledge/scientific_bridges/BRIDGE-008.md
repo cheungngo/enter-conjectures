@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L1_EXPLORATORY`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 135 across 62 suites (011C, 011D, 011E, 074D, 082A, 083D, 083G, 084C, 084D, 084E, 087G, 091J)
+- **Matched Live Studies:** 140 across 63 suites (011C, 011D, 011E, 074D, 082A, 083D, 083G, 084C, 084D, 084E, 087G, 091J)
 
 ## Summary
 Documents recurring bulk-tissue differential-expression signals that attenuate or invert upon single-nucleus deconvolution across neurodegenerative and psychiatric suites.

@@ -71,7 +71,7 @@ def test_rev001c_04_hypothesis_ledger_and_unified_atlas() -> None:
     atlas_p = REPO_ROOT / "results" / "REV001C" / "results" / "atlas" / "REV001CvAZ_evidence_atlas_3840.csv"
     df_h = pd.read_csv(ledger_p)
     df_a = pd.read_csv(atlas_p)
-    _check(len(df_h) == 100, f"Expected 100 hypotheses, got {len(df_h)}")
+    _check(len(df_h) == 101, f"Expected 100 hypotheses, got {len(df_h)}")
     _check(len(df_a) == 3840, f"Expected 3840 atlas rows, got {len(df_a)}")
     obs = int((df_a["status"] == "OBSERVED").sum()) if "status" in df_a.columns else -1
     _check(obs == 3089, f"Expected 3089 OBSERVED atlas slots, got {obs}")

@@ -37,10 +37,10 @@ def test_109f_repo_versions_and_registry() -> None:
     import enter_conjectures
     from enter_conjectures_grader import __version__ as grader_version
 
-    _check(enter_conjectures.__version__ == "110.0.0", f"Expected repo v110.0.0, got {enter_conjectures.__version__}")
-    _check(grader_version == "2.94.0", f"Expected grader v2.94.0, got {grader_version}")
+    _check(enter_conjectures.__version__ == "111.0.0", f"Expected repo v110.0.0, got {enter_conjectures.__version__}")
+    _check(grader_version == "2.95.0", f"Expected grader v2.94.0, got {grader_version}")
     _check("109F" in enter_conjectures.__suites__, "109F missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 100, f"Expected 100 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 101, f"Expected 100 suites, got {len(enter_conjectures.__suites__)}")
 
 
 def test_109f_all_25_study_jsons_strict_rfc8259() -> None:
@@ -126,32 +126,32 @@ def test_109f_tables_figures_claims_dashboard_and_docs() -> None:
 
 
 def test_109f_grader_v294_drift104_and_connections() -> None:
-    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_2056.csv")
-    _check(len(df_s) == 2056, f"Expected 2056 studies, got {len(df_s)}")
+    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_2104.csv")
+    _check(len(df_s) == 2104, f"Expected 2056 studies, got {len(df_s)}")
     s109f = df_s[df_s["suite"] == "109F"]
     _check(len(s109f) == 25, f"Expected 25 109F graded studies, got {len(s109f)}")
     _check((s109f["rigor_tier"] == "S1_GOLD").all(), "All 25 109F studies must be S1_GOLD")
 
-    df_f = pd.read_csv(REPO_ROOT / "results" / "grader" / "finding_grades_all_2056_studies.csv")
+    df_f = pd.read_csv(REPO_ROOT / "results" / "grader" / "finding_grades_all_2104_studies.csv")
     f109f = df_f[df_f["suite"] == "109F"]
     tier_counts = f109f["finding_tier"].value_counts().to_dict()
     _check(tier_counts == {"A+": 23, "D": 2}, f"Expected 109F 23 A+ / 2 D, got {tier_counts}")
 
     drift = _load_strict_json(REPO_ROOT / "results" / "grader" / "legacy_drift_audit.json")
     items = drift.get("issues", [])
-    _check(len(items) == 104, f"Expected 104 drift records, got {len(items)}")
+    _check(len(items) == 105, f"Expected 104 drift records, got {len(items)}")
     d104 = [x for x in items if x.get("issue_id") == "DRIFT-104"]
     _check(len(d104) == 1 and d104[0].get("severity") == "RESOLVED", "DRIFT-104 missing or not RESOLVED")
 
     rm = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
-    _check("version: 110.0.0" in rm, "README.md YAML version != 110.0.0")
-    _check("total_studies: 2056" in rm, "README.md YAML total_studies != 2056")
-    _check("total_suites: 100" in rm, "README.md YAML total_suites != 100")
+    _check("version: 111.0.0" in rm, "README.md YAML version != 110.0.0")
+    _check("total_studies: 2104" in rm, "README.md YAML total_studies != 2056")
+    _check("total_suites: 101" in rm, "README.md YAML total_suites != 100")
     _check("## Suite `109F`" in rm, "README.md missing Suite 109F section")
 
     lock = _load_strict_json(REPO_ROOT / "integration" / "enter_ec.lock.json")
-    _check(lock.get("enter_conjectures_version") == "110.0.0", "Lockfile version != 110.0.0")
-    _check(lock.get("total_studies") == 2056 and lock.get("total_suites") == 100, "Lockfile counts mismatch")
+    _check(lock.get("enter_conjectures_version") == "111.0.0", "Lockfile version != 110.0.0")
+    _check(lock.get("total_studies") == 2104 and lock.get("total_suites") == 101, "Lockfile counts mismatch")
 
     prov = _load_strict_json(REPO_ROOT / "connections" / "knowledge" / "provenance.json")
-    _check(prov["counts"]["studies"] == 2056 and prov["counts"]["suites"] == 100, "Connections snapshot counts mismatch")
+    _check(prov["counts"]["studies"] == 2104 and prov["counts"]["suites"] == 101, "Connections snapshot counts mismatch")
