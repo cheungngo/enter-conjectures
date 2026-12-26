@@ -1,7 +1,7 @@
 # GENE Dossier: EIF5A
 
 - **Canonical ID:** `GENE:EIF5A`
-- **Studies:** 14 | **Suites:** 10
+- **Studies:** 15 | **Suites:** 11
 
 ## Linked Atomic Claims
 - `CLM-083FvD-000` (`083FvD` / `083F`): REPORTS_PRIMARY_FINDING `{'summary': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq) — Live 083F v2.0 empirical execution (4 datasets, 1 bot_MISS witnesses)', 'title': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq)'}`

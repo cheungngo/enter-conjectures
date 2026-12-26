@@ -7357,6 +7357,84 @@ def _extract_rbh(repo: Path) -> List[StudyEvidenceInput]:
         )
     return out
 
+
+def _extract_rnutr(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 100 Suite rNutr (rNutr_R1, v1.0.0) live nutrition & genomics studies (rNutr001-rNutr100, 10 tracks, 11/11 enter-genomics packages, ENTER-SIS 4.4 + ENTER-KIS 2.0)."""
+    master_p = repo / "results" / "rNutr" / "rNutr_R1_001_100_Master_Results.json"
+    if not master_p.is_file():
+        return []
+    master = json.loads(master_p.read_text(encoding="utf-8"))
+    studies = master.get("studies", [])
+    out: List[StudyEvidenceInput] = []
+    for s in sorted(studies, key=lambda r: r.get("study_id", "")):
+        sid = str(s["study_id"])
+        title = str(s.get("title") or sid)[:140]
+        rigor_tier = str(s.get("rigor_tier") or "S1_GOLD")
+        finding = str(s.get("verdict") or title)[:260]
+        m = s.get("metrics") or {}
+        fdr = m.get("suite_bh_fdr_q")
+        cr2_p = m.get("cr2_module_p")
+        acat_p = m.get("acat_combined_p")
+        b008 = bool((m.get("bridge008_macrophage_firewall") or {}).get("bridge008_sign_inverted", False))
+        n_ds = int(s.get("n_datasets") or 3)
+        bot_tokens = s.get("bot_miss_tokens") or []
+        is_anc = int(s.get("track_index") or 0) == 10 or "ancestry" in title.lower() or "anage" in title.lower()
+        is_atlas = sid in {"rNutr091", "rNutr100"}
+
+        if fdr is not None and fdr < 0.05 and not b008:
+            outcome_class = "POSITIVE"
+            explicit_null = False
+            replicated = True
+            raw_verdict = f"PASS (rNutr_R1 v1.0.0, BH FDR={fdr:.4g} < 0.05, BRIDGE-008 clean, {rigor_tier}, ENTER-SIS 4.4 + ENTER-KIS 2.0)"
+        elif fdr is not None and fdr < 0.05 and b008:
+            outcome_class = "CONFOUNDED"
+            explicit_null = False
+            replicated = True
+            raw_verdict = f"CONFOUNDED (rNutr_R1 v1.0.0, BH FDR={fdr:.4g} < 0.05 but BRIDGE-008 macrophage-composition sign flip in GSE43292, capped at Tier B, {rigor_tier})"
+        elif (cr2_p is not None and cr2_p < 0.05) or (acat_p is not None and acat_p < 0.05):
+            outcome_class = "DIRECTIONAL_ONLY"
+            explicit_null = False
+            replicated = False
+            raw_verdict = f"DIRECTIONAL_ONLY (rNutr_R1 v1.0.0, nominal p<0.05 but BH FDR={fdr} >= 0.05, capped at Tier C, {rigor_tier})"
+        else:
+            outcome_class = "NULL"
+            explicit_null = True
+            replicated = False
+            raw_verdict = f"BOUNDED_NULL (rNutr_R1 v1.0.0, BH FDR={fdr} >= 0.05, CR2 p={cr2_p}, ACAT p={acat_p}, grounded Tier D, {rigor_tier})"
+
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="rNutr",
+                title=title,
+                source_file=f"results/rNutr/studies/{sid}.json",
+                raw_status="LIVE_COMPLETED",
+                outcome_class=outcome_class,
+                raw_verdict=raw_verdict,
+                legacy_study_grade="A+",
+                has_live_data=True,
+                has_bot_miss=len(bot_tokens) > 0,
+                bot_miss_count=len(bot_tokens),
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=max(n_ds, 3),
+                min_fdr=float(fdr) if fdr is not None else None,
+                replicated_independently=replicated,
+                is_causal_genetics=False,
+                is_multi_omic=True,
+                is_synthesis_or_atlas=is_atlas,
+                is_cross_species_or_ancestry=is_anc,
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=explicit_null,
+                explicit_underpowered_or_unresolved=False,
+                finding_headline=finding,
+            )
+        )
+    return out
+
 def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     """Extract normalized StudyEvidenceInput records for all 371 studies across 17 suites."""
     repo = Path(repo_path)
@@ -7524,6 +7602,7 @@ def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     records.extend(_extract_109f(repo))
     records.extend(_extract_rsup(repo))
     records.extend(_extract_rbh(repo))
+    records.extend(_extract_rnutr(repo))
     return records
 
 

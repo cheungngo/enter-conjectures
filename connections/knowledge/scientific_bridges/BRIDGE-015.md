@@ -1,25 +1,25 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene NAMPT converges across 11 suites (14 studies)
+# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene BRCA1 converges across 12 suites (16 studies)
 
-- **Source Connection:** `CONN-00029` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.35` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00006` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.2` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:NAMPT across 11 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:BRCA1 across 12 suites.
 
 ## Supporting Studies
-- `082AvD` (082A)
-- `108EvH` (108Ev)
-- `110EvAA` (110E)
-- `111CvF` (111C)
-- `ATLAS_V9` (UNKNOWN)
-- `CONN01CvF` (CONN01C)
-- `CONN02BvG` (CONN02B)
-- `CONN07AvE` (CONN07A)
-- `CONN07AvH` (CONN07A)
-- `CONN07AvV` (CONN07A)
-- `REV002CvW` (REV002C)
-- `rBH001` (rBH)
+- `083FvM` (083F)
+- `084CvD` (084C)
+- `084CvK` (084C)
+- `084EvK` (084E)
+- `108HvP` (108Hv)
+- `108IvP` (108I)
+- `109AvD` (109A)
+- `109AvF` (109A)
+- `109BvB` (109B)
+- `109BvB-ortholog-entergeno` (ENTERGENO3)
+- `CONN04CvF` (CONN04C)
+- `CONN06vD` (CONN06)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

@@ -1,5 +1,5 @@
 # Gene Context Pack: IL7R (`GENE:IL7R`)
-- Studies: 15 | Suites: 7
+- Studies: 17 | Suites: 8
 
 ## Claims
 - `CLM-109FvE-000` (109FvE/109F): REPORTS_PRIMARY_FINDING `{'summary': 'REPLICATED_DIRECTIONAL_ASSOCIATION: Single-Cell Structural Dissection of the CD4/CD8 Cliff & CD38hi/IL7R-/PD-1+ CD8+ T-Cell Axis', 'title': 'Single-Cell Structural Dissection of the CD4/CD8 Cliff & CD38hi/IL7R-/PD-1+ CD8+ T-Cell Axis'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

@@ -1,25 +1,17 @@
-# BRIDGE-017: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for NAMPT
+# BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene NUP93 converges across 4 suites (4 studies)
 
-- **Source Connection:** `CONN-00460` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.35` | **Priority Score:** `78.95`
+- **Source Connection:** `CONN-00035` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.42` | **Priority Score:** `75.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:NAMPT across 11 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:NUP93 across 4 suites.
 
 ## Supporting Studies
-- `082AvD` (082A)
-- `108EvH` (108Ev)
-- `110EvAA` (110E)
-- `111CvF` (111C)
 - `ATLAS_V9` (UNKNOWN)
-- `CONN01CvF` (CONN01C)
-- `CONN02BvG` (CONN02B)
-- `CONN07AvE` (CONN07A)
-- `CONN07AvH` (CONN07A)
-- `CONN07AvV` (CONN07A)
-- `REV002CvW` (REV002C)
-- `rBH001` (rBH)
+- `CONN01vA` (CONN01)
+- `CONN05vD` (CONN05)
+- `rBH058` (rBH)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

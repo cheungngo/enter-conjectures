@@ -1,21 +1,21 @@
-# BRIDGE-013: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for NFKB1
+# BRIDGE-013: Data-Driven Bridge (LINK-01): Shared gene STMN2 converges across 8 suites (8 studies)
 
-- **Source Connection:** `CONN-00462` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.43` | **Priority Score:** `74.45`
+- **Source Connection:** `CONN-00047` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.53` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:NFKB1 across 7 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:STMN2 across 8 suites.
 
 ## Supporting Studies
-- `108DvQ` (108Dv)
-- `109FvJ` (109F)
-- `ATLAS_V9` (UNKNOWN)
-- `CONN05BvB` (CONN05B)
-- `CONN05vC` (CONN05)
-- `rBH023` (rBH)
-- `rBH059` (rBH)
-- `rSup046` (rSup)
+- `110DvC` (110D)
+- `110EvAA` (110E)
+- `110FvJ` (110F)
+- `110HvK` (110H)
+- `CONN04BvA` (CONN04B)
+- `CONN04vB` (CONN04)
+- `REV002CvW` (REV002C)
+- `rBH052` (rBH)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

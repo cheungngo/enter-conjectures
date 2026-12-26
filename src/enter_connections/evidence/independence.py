@@ -4,6 +4,29 @@ from __future__ import annotations
 
 from typing import Any
 
+import re
+
+_SUITE_PREFIX_RE = re.compile(
+    r"^(rNutr|rDrugN|rSup|rBH|CONN0[1-9][A-Z]?|REV00[1-9][A-Z]?|ENTERGENO3|CROSSWALK_ENTERGENO|ENTERGENO|[0-9]{3}[A-Z][a-z]?)"
+)
+
+
+def resolve_suite_id(study_id: str, study_to_suite: dict[str, str]) -> str:
+    """Deterministically heal suite IDs per CONN06BvE (0 silent UNKNOWN tags)."""
+    sid = str(study_id or "").strip()
+    if sid in study_to_suite and study_to_suite[sid] and study_to_suite[sid] != "UNKNOWN":
+        return study_to_suite[sid]
+    su = sid.upper()
+    if su.startswith("ATLAS_") or su == "ATLAS_V9" or su.startswith("TARGET:"):
+        return "ATLAS_V9"
+    if su.startswith("SRC-DISC") or su.startswith("DRIFT-"):
+        return "GRADER_AUDIT"
+    m = _SUITE_PREFIX_RE.match(sid)
+    if m:
+        return m.group(1)
+    return "bot_MISS[UNMAPPED_ID]"
+
+
 
 def assess_independence(
     study_ids: list[str],
@@ -11,7 +34,7 @@ def assess_independence(
     study_to_datasets: dict[str, set[str]],
     study_to_cohorts: dict[str, set[str]],
 ) -> dict[str, Any]:
-    suites = sorted({study_to_suite.get(s, "UNKNOWN") for s in study_ids})
+    suites = sorted({resolve_suite_id(s, study_to_suite) for s in study_ids})
     ds_sets = [study_to_datasets.get(s, set()) for s in study_ids]
     coh_sets = [study_to_cohorts.get(s, set()) for s in study_ids]
 

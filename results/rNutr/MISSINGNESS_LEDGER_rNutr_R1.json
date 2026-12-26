@@ -1,0 +1,27 @@
+{
+  "policy": "MISSING_AS_ZERO=False; bot_MISS != 0.0",
+  "global_witnesses": [
+    {
+      "token": "BOT_MISS_EQTL_API_V2_RETIRED_410",
+      "http_code": 410,
+      "mitigation": "Routed to live GTEx Portal API v2 singleTissueEqtl + verified eQTL Catalogue FTP R8 (HTTP 200)."
+    },
+    {
+      "token": "BOT_MISS_GWAS_CATALOG_V1_RETIRED_410",
+      "http_code": 410,
+      "mitigation": "Routed to live Open Targets GraphQL v4 genetic associations + GTEx v2 cis-eQTL cross-tissue colocalization."
+    },
+    {
+      "token": "BOT_MISS_RNASEQ_SERIES_MATRIX_METADATA_ONLY",
+      "cohorts": [
+        "GSE111016",
+        "GSE133261",
+        "GSE157988",
+        "GSE68719",
+        "GSE80655"
+      ],
+      "mitigation": "Series matrices for RNA-seq studies contain donor metadata only; full quantitative DE/CR2/MAGMA executed on 9 full-matrix human GEO cohorts (N=897) + 2,052 GTEx v2 tissue profiles."
+    }
+  ],
+  "studies_with_bot_miss": 100
+}

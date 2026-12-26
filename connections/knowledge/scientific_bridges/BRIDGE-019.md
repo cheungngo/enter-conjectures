@@ -1,24 +1,17 @@
-# BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target ODC1 (tier UNKNOWN) triangulated across 11 studies
+# BRIDGE-019: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for NUP93
 
-- **Source Connection:** `CONN-00436` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.17` | **Priority Score:** `79.55`
+- **Source Connection:** `CONN-00493` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.42` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ODC1 across 8 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:NUP93 across 4 suites.
 
 ## Supporting Studies
-- `108HvY` (108Hv)
 - `ATLAS_V9` (UNKNOWN)
-- `CONN01BvD` (CONN01B)
-- `CONN01BvF` (CONN01B)
-- `CONN05vE` (CONN05)
-- `CONN07AvD` (CONN07A)
-- `REV002CvY` (REV002C)
-- `rBH024` (rBH)
+- `CONN01vA` (CONN01)
+- `CONN05vD` (CONN05)
 - `rBH058` (rBH)
-- `rSup002` (rSup)
-- `rSup036` (rSup)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

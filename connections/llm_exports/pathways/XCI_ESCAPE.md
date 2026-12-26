@@ -1,0 +1,10 @@
+# Pathway Context Pack: XCI_ESCAPE (`PATHWAY:XCI_ESCAPE`)
+- Studies: 3 | Suites: 3
+
+## Claims
+- `CLM-011CvM-000` (011CvM/011C): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (011C v2.0.0, ENTER-SIS 4.4, outcome=REFUTED_OR_NULL, bot_MISS=0)', 'title': 'Sex and Chromosome X Developmental Architecture (Expression Sex Differences != XCI Escape)'}`
+- `CLM-011CvM-001` (011CvM/011C): IMPLICATED_IN_STUDY_FINDING `{'study_id': '011CvM', 'summary': 'PASS (011C v2.0.0, ENTER-SIS 4.4, outcome=REFUTED_OR_NULL, bot_MISS=0)'}`
+- `CLM-rBH039-000` (rBH039/rBH): REPORTS_PRIMARY_FINDING `{'summary': 'UPGRADED W3-R2: Extracted all 167 MitoCarta 3.0 OXPHOS genes + XCI_ESCAPE across 61,472 PFC single nuclei (GSE174367: 7/7 female XCI elevation + Sex x AD bioenergetic CR2 audit) and added N=2,928 adult NHANES women (high [R3 Upgrade: MAGE 26-pop transport r=No', 'title': 'Female Perimenopause/HRT, Male TRT-SHBG Coupling & 61,770-Nucleus Cortical PATHWAY:XCI_ESCAPE (HYP-EC-0005)'}`
+- `CLM-rBH039-001` (rBH039/rBH): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rBH039', 'summary': 'UPGRADED W3-R2: Extracted all 167 MitoCarta 3.0 OXPHOS genes + XCI_ESCAPE across 61,472 PFC single nuclei (GSE174367: 7/7 female XCI elevation + Sex x AD bioenergetic CR2 audit) and added N=2,928 adult NHANES women (high'}`
+- `CLM-rNutr086-000` (rNutr086/rNutr): REPORTS_PRIMARY_FINDING `{'summary': 'Executed live across GSE75010 (N=157), GSE30528 (N=22), and GTEx v2 (ISG15 Whole_Blood vs Brain_Cortex): CR2 module beta=-0.030 (p=6.28e-01), ACAT p=6.07e-09, PP.H4=bot_MISS, FAERS Vitamin D3 True-PS=0.08 (bystander=0.92).', 'title': 'Sex-Stratified Brain `XCI_ESCAPE` & `OXPHOS` Resilience (`GSE174367`, 61,472 Nuclei): Nutrigenetic Vulnerability Across Menopause & Aging'}`
+- `CLM-rNutr086-001` (rNutr086/rNutr): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rNutr086', 'summary': 'Executed live across GSE75010 (N=157), GSE30528 (N=22), and GTEx v2 (ISG15 Whole_Blood vs Brain_Cortex): CR2 module beta=-0.030 (p=6.28e-01), ACAT p=6.07e-09, PP.H4=bot_MISS, FAERS Vitamin D3 True-PS=0.08 (bystander=0.92'}`

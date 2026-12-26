@@ -1,24 +1,25 @@
-# BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ODC1
+# BRIDGE-020: Data-Driven Bridge (LINK-01): Shared gene PDCD1 converges across 8 suites (14 studies)
 
-- **Source Connection:** `CONN-00465` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.17` | **Priority Score:** `78.95`
-- **Flags:** `NONE`
+- **Source Connection:** `CONN-00038` (`LINK-01`)
+- **Evidence Tier:** `K2_REPLICATED` | **Evidence Score:** `95.35` | **Priority Score:** `78.25`
+- **Flags:** `SHARED_DATASET`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ODC1 across 8 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:PDCD1 across 8 suites.
 
 ## Supporting Studies
-- `108HvY` (108Hv)
+- `108IvN` (108I)
+- `108JvS` (108J)
+- `109FvO` (109F)
 - `ATLAS_V9` (UNKNOWN)
-- `CONN01BvD` (CONN01B)
-- `CONN01BvF` (CONN01B)
-- `CONN05vE` (CONN05)
-- `CONN07AvD` (CONN07A)
-- `REV002CvY` (REV002C)
-- `rBH024` (rBH)
-- `rBH058` (rBH)
-- `rSup002` (rSup)
-- `rSup036` (rSup)
+- `CONN04CvD` (CONN04C)
+- `CONN04CvG` (CONN04C)
+- `rBH004` (rBH)
+- `rBH056` (rBH)
+- `rBH057` (rBH)
+- `rNutr071` (rNutr)
+- `rNutr097` (rNutr)
+- `rSup006` (rSup)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

@@ -1,25 +1,25 @@
-# BRIDGE-016: Data-Driven Bridge (LINK-20): Atlas v9 target NAMPT (tier UNKNOWN) triangulated across 14 studies
+# BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene C9orf72 converges across 8 suites (14 studies)
 
-- **Source Connection:** `CONN-00437` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.35` | **Priority Score:** `79.55`
+- **Source Connection:** `CONN-00008` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.05` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:NAMPT across 11 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:C9orf72 across 8 suites.
 
 ## Supporting Studies
-- `082AvD` (082A)
-- `108EvH` (108Ev)
+- `110DvB` (110D)
 - `110EvAA` (110E)
-- `111CvF` (111C)
-- `ATLAS_V9` (UNKNOWN)
-- `CONN01CvF` (CONN01C)
-- `CONN02BvG` (CONN02B)
-- `CONN07AvE` (CONN07A)
-- `CONN07AvH` (CONN07A)
-- `CONN07AvV` (CONN07A)
-- `REV002CvW` (REV002C)
-- `rBH001` (rBH)
+- `110EvF` (110E)
+- `110EvG` (110E)
+- `110EvH` (110E)
+- `110EvI` (110E)
+- `110EvJ` (110E)
+- `110EvL` (110E)
+- `110FvF` (110F)
+- `110GvC` (110G)
+- `110HvL` (110H)
+- `CONN04vE` (CONN04)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

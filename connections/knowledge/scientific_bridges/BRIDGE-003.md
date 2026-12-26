@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 36 across 25 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 109F, 110A, 110B)
+- **Matched Live Studies:** 42 across 26 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 109F, 110A, 110B)
 
 ## Summary
 Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic autoimmunity with microglial activation and neuroinflammatory cascades in neurodegenerative suites.
@@ -24,9 +24,9 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `rSup028` (rSup, rigor=S1_GOLD/100.0, finding=A+): Sorted Human Myeloid scRNA & Macrophage SuSiE + Bryois Brain Microglia Cis-eQTL Triangulation
 
 ## Contradictory / Opposing Evidence
-- `TENS-0052`
-- `TENS-0092`
-- `TENS-0099`
+- `TENS-0058`
+- `TENS-0098`
+- `TENS-0105`
 
 ## Missing Evidence & Bottlenecks
 - 10 matched studies carry bot_MISS tokens requiring primary artifact resolution

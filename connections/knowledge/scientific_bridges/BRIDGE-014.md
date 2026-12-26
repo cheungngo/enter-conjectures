@@ -1,25 +1,20 @@
-# BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene SLC7A11 converges across 7 suites (12 studies)
+# BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene UNC13A converges across 6 suites (7 studies)
 
-- **Source Connection:** `CONN-00042` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.38` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00050` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.46` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SLC7A11 across 7 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:UNC13A across 6 suites.
 
 ## Supporting Studies
-- `074DvD` (074D)
-- `105BvC` (105B)
-- `CONN04BvC` (CONN04B)
-- `CONN04BvD` (CONN04B)
-- `CONN04BvE` (CONN04B)
-- `CONN04BvF` (CONN04B)
-- `CONN07AvK` (CONN07A)
-- `REV001EvG` (REV001E)
-- `rBH034` (rBH)
-- `rBH049` (rBH)
-- `rSup003` (rSup)
-- `rSup020` (rSup)
+- `110EvAA` (110E)
+- `110HvK` (110H)
+- `110HvT` (110H)
+- `CONN04BvA` (CONN04B)
+- `CONN04vB` (CONN04)
+- `rBH052` (rBH)
+- `rSup045` (rSup)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

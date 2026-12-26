@@ -2348,4 +2348,34 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+    if (repo / "results" / "rNutr" / "SHA256_MANIFEST_rNutr_R1.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-108",
+                severity="RESOLVED",
+                category="SUITE_RNUTR_100STUDY_ASSERT_UNLIFT_ROUNDING_AND_EMPIRICAL_GRADING_INTEGRATION",
+                affected_entity="Suite rNutr (rNutr_R1 v1.0.0, rNutr001-rNutr100, 100 nutrition & genomics studies across 10 tracks; src/suite_rnutr/, notebooks/rNutr_R1_001_100_Pipeline.ipynb, results/rNutr/SHA256_MANIFEST_rNutr_R1.json)",
+                source_artifact="results/rNutr/SHA256_MANIFEST_rNutr_R1.json",
+                reported_value=(
+                    "Incoming run_rnutr_100.py:512 used a bare `assert len(catalog) == 100` (unsafe under python3 -O), created ./rnutr_pipeline directories at import time alongside fetch_live_data.py, "
+                    "and hardcoded EC_REPO=./artifacts/file_generation/ttl=63d/intermediate/repo/enter-conjectures; "
+                    "_unlift(obj, fallback=0.0) only checked `.value`, causing all 19 completed GTEx v2 cross-tissue coloc/MR runs (n_shared_variants>=2) to emit pp_h4=null and zero-imputed ivw_beta=0.0/ivw_se=0.0 (MISSING_AS_ZERO violation); "
+                    "sanitize_json() rounded all floats to 6 decimals, truncating p-values <5e-7 to 0.0; "
+                    "and incoming Master_Results self-labeled 100/100 studies Tier A+ despite 56/100 having BH FDR>=0.05 and 29/100 exhibiting BRIDGE-008 macrophage-composition sign flips in GSE43292."
+                ),
+                verified_value=(
+                    "100 live nutrition & genomics studies across 10 tracks (100/100 S1_GOLD rigor; 9 full-matrix human GEO cohorts N=897, 2,052 GTEx v2 tissue profiles, 2,000 GTEx v2 cis-eQTLs, "
+                    "149 MitoCarta 3.0 pathways, 1,023 AnAge mammals r=0.7058, 24 Open Targets v4, 18 ChEMBL v3, 14 FAERS True-PS audits N=1,400, 10 ClinicalTrials.gov v2 audits, 100-study/650-edge SQLite KG, "
+                    "10-track LOTO-CV Brier=0.24171 / AUROC=0.5138, 11/11 enter-genomics packages) hardened in src/suite_rnutr/ (0 bare asserts, 0 import-time side effects, 0 path leaks, non-zero-imputing _unlift, "
+                    "precision-preserving sanitize_json), sealed 112 artifacts under tri-schema ENTER-SHA256-MANIFEST/2.0, normalized 100 ENTER-KIS 2.0 JSONL claims, and graded empirically under "
+                    "enter-conjectures-grader v2.98.0 (2,273 studies / 103 suites): 29 A+ (FDR<0.05, BRIDGE-008 clean), 15 B (FDR<0.05, BRIDGE-008 composition-gated), 14 C (nominal directional), 42 D (bounded null)."
+                ),
+                resolution_in_grader=(
+                    "Integrates Suite rNutr as the 103rd suite (2,273 total studies) with full -O dual-mode safety, portable env-var paths, strict anti-inflation empirical grading (29 A+ / 15 B / 14 C / 42 D vs incoming 100/100 A+), "
+                    "and transparent logging of the 19 historical _unlift coloc/MR records without synthetic imputation."
+                ),
+            )
+        )
+
     return issues
