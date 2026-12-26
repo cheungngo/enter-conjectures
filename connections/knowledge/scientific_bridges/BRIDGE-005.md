@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L2_OBSERVATIONAL_ASSOCIATION`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 54 across 35 suites (011C, 011E, 091J, 091K, 091L, 104A, 104B, 104C, 104D, 105A, 105B, 107A)
+- **Matched Live Studies:** 57 across 37 suites (011C, 011E, 091J, 091K, 091L, 104A, 104B, 104C, 104D, 105A, 105B, 107A)
 
 ## Summary
 Integrates sex-stratified bioenergetic divergence, XCI escape genes, and estrogen receptor signaling across psychiatric and neuroimmune suites.

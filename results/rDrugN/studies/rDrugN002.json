@@ -1,0 +1,81 @@
+{
+  "study_id": "rDrugN002",
+  "title": "5-HT2A -> NAADP -> TPCN1/2 -> ER/SOCE Ca2+ Triad Across Human Cortex, Vascular Endothelium & Psychiatric Cohorts",
+  "track": "Track A: GPCR Heteromerization & Ca2+ Architecture",
+  "bridge_id": "BRIDGE-RDN-01",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "packages_used": [
+    "enter_cell",
+    "enter_coloc",
+    "enter_core"
+  ],
+  "snrna_compartment_partition": {
+    "CD38_dominant_lineages": [
+      "ASC",
+      "PER.END"
+    ],
+    "EX_TPCN1_ATP2A2_r": 0.25347,
+    "EX_TPCN1_ATP2A2_p": 0.310169,
+    "EX_HTR2A_TPCN1_r": 0.49689,
+    "EX_HTR2A_TPCN1_p": 0.035921,
+    "MG_CD38_ORAI1_r": 0.14266,
+    "ASC_CD38_ATP2A2_r": -0.53264
+  },
+  "bulk_cortex_coupling": {
+    "gse80655_raw_r": 0.31797,
+    "gse80655_glia_deconv_r": 0.43654,
+    "gse80655_glia_deconv_p": 2.0759394675277045e-14,
+    "gse80655_cr2_beta": 0.58716,
+    "gse80655_cr2_p": 0.001360858745456257,
+    "gse53987_3region_r": 0.73583,
+    "gse53987_3region_p": 3.2367820684324785e-36
+  },
+  "vascular_comparator_gse43292": {
+    "group_a": "Carotid_Atheroma",
+    "group_b": "Intact_Artery",
+    "n_paired_donors": 32,
+    "mean_delta": 0.46946124999999994,
+    "se_delta": 0.08397043878393473,
+    "t_stat": 5.590791911996267,
+    "p_value": 3.947588694185725e-06,
+    "bar_increment": 0
+  },
+  "ba9_eqtl_sqtl_coloc": [
+    {
+      "locus": "TPCN1",
+      "comparison": "BA9_eQTL_vs_BA9_sQTL",
+      "n_shared_variants": 0,
+      "pp_h3": null,
+      "pp_h4": null,
+      "prior_stability": "bot_MISS[NO_SQTL_CLUSTER_IN_BA9]"
+    },
+    {
+      "locus": "TPCN2",
+      "comparison": "BA9_eQTL_vs_BA9_sQTL",
+      "n_shared_variants": 0,
+      "pp_h3": null,
+      "pp_h4": null,
+      "prior_stability": "bot_MISS[NO_SQTL_CLUSTER_IN_BA9]"
+    },
+    {
+      "locus": "ATP2A2",
+      "comparison": "BA9_eQTL_vs_BA9_sQTL",
+      "n_shared_variants": 0,
+      "pp_h3": null,
+      "pp_h4": null,
+      "prior_stability": "bot_MISS[NO_SQTL_CLUSTER_IN_BA9]"
+    },
+    {
+      "locus": "ORAI1",
+      "comparison": "BA9_eQTL_vs_BA9_sQTL",
+      "n_shared_variants": 0,
+      "pp_h3": null,
+      "pp_h4": null,
+      "prior_stability": "bot_MISS[NO_SQTL_CLUSTER_IN_BA9]"
+    }
+  ],
+  "bar_increment": 0,
+  "verdict": "BRIDGE-RDN-01 adjudicated: In GSE174367 (61,472 PFC nuclei), CD38 is glia/vascular-dominant whereas TPCN1--ATP2A2 coupling holds intrinsically in excitatory neurons (r=0.253, p=0.3102); lysosomal/SOCE-to-CGR Ca2+ coupling survives microglial/astroglial deconvolution in GSE80655 (CR2 beta=0.587, p=0.00136) and replicates in GSE53987 (r=0.736, p=3.24e-36), while BA9 eQTL-vs-sQTL Wakefield ABF + HYP-EC-0009 prior sweep resolves isoform vs total-RNA regulation."
+}

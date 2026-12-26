@@ -1,5 +1,5 @@
 # Gene Context Pack: ABAT (`GENE:ABAT`)
-- Studies: 7 | Suites: 4
+- Studies: 8 | Suites: 5
 
 ## Claims
 - `CLM-107AvA-000` (107AvA/107A): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (107A vNext, ENTER-SIS 4.4, outcome=REPLICATED_MULTI_OMIC, bot_MISS=3)', 'title': 'Live GTEx v10 (eQTL Catalogue R8) Multi-Tissue cis-eQTL & sQTL (66 Signals, 17 Strong IVs; ABAT rs1273387 F=106.8)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
@@ -16,3 +16,5 @@
 - `CLM-CONN05CvG-001` (CONN05CvG/CONN05C): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN05CvG', 'summary': 'ChEMBL v34 + CT.gov v2 + OpenFDA FAERS True-PS (N=48,123): Valproate 9.23% enceph / 3.83% hepato, Vigabatrin 2.53% retinal, Vorinostat 16.67% thrombo; preclinical SARM1 inhibitor DSRM-3716 preserved as explicit bot_MISS'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
 - `CLM-CONN06vE-000` (CONN06vE/CONN06): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN06 (CONN06vE, Proliferation & KIS-1.1 Governance): SUPPORTED (bot_MISS=0)', 'title': 'Adjudicating the 107BvX Refutation Boundary (TENS-0013 HDAC1 & TENS-0005 ABAT)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
 - `CLM-CONN06vE-001` (CONN06vE/CONN06): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN06vE', 'summary': 'Suite CONN06 (CONN06vE, Proliferation & KIS-1.1 Governance): SUPPORTED (bot_MISS=0)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-REV001EvE-000` (REV001EvE/REV001E): REPORTS_PRIMARY_FINDING `{'summary': '[Track II] TENS-0004 (ABAT) Hepatic dNTP-Salvage, HDAC1 & Human HCC Survival Validation — 0 SUPPORTED / 1 FALSIFIED (REV001E-H07)', 'title': 'TENS-0004 (ABAT) Hepatic dNTP-Salvage, HDAC1 & Human HCC Survival Validation'}` [dir=NULL_OR_REFUTED, grade=D, ceiling=Observational public-cohort inference]
+- `CLM-REV001EvE-001` (REV001EvE/REV001E): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'REV001EvE', 'summary': '[Track II] TENS-0004 (ABAT) Hepatic dNTP-Salvage, HDAC1 & Human HCC Survival Validation — 0 SUPPORTED / 1 FALSIFIED (REV001E-H07)'}` [dir=NULL_OR_REFUTED, grade=D, ceiling=Observational public-cohort inference]

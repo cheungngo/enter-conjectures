@@ -1,6 +1,6 @@
 # ENTER-CONNECTIONS Executive Research Agenda
 
-Generated dynamically from `cheungngo/enter-conjectures` `v107.0.0` (1985 studies, 97 suites).
+Generated dynamically from `cheungngo/enter-conjectures` `v109.0.0` (2031 studies, 99 suites).
 
 ## Top 10 Prioritized Hypotheses
 1. **HYP-EC-0001** (P=98.0, K1_CANONICAL_CONVERGENT): Test cross-suite mechanistic bridge: Splicing & Isoform Architecture as a Cross-Organ Genetic Mechanism (SRL, MAPT, BIN1, OAS1)
@@ -12,4 +12,4 @@ Generated dynamically from `cheungngo/enter-conjectures` `v107.0.0` (1985 studie
 7. **HYP-EC-0008** (P=98.0, K1_CANONICAL_CONVERGENT): Test cross-suite mechanistic bridge: Cell-Type Composition Confounding as a Programme-Wide Epistemic Trap
 8. **HYP-EC-0009** (P=98.0, K1_CANONICAL_CONVERGENT): Test cross-suite mechanistic bridge: LD Proxy & Horizontal Pleiotropy Boundaries in MR/Colocalization Triangulation
 9. **HYP-EC-0010** (P=98.0, K1_CANONICAL_CONVERGENT): Test cross-suite mechanistic bridge: Pharmacovigilance (FAERS) & ClinicalTrials.gov Translational Triangulation
-10. **HYP-EC-0006** (P=86.0, K1_CANONICAL_CONVERGENT): Test cross-suite mechanistic bridge: ER Protein Quality Control, FOXRED2/TXNDC16, and 6-BrTrp Metabolic Stress
+10. **HYP-EC-0006** (P=90.0, K1_CANONICAL_CONVERGENT): Test cross-suite mechanistic bridge: ER Protein Quality Control, FOXRED2/TXNDC16, and 6-BrTrp Metabolic Stress

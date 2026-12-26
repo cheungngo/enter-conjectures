@@ -1,0 +1,13 @@
+# Forensic Audit Report — Suite `rDrugN_R1` (`enter-conjectures v109.0.0`, `DRIFT-103`)
+
+- **Release:** `v109.0.0` (`Molecular Resilience Atlas 51.0`)
+- **Suite:** `rDrugN` (`rDrugN_R1`, `v1.0.0`, `21` live multi-omic studies `rDrugN000`–`rDrugN020` across Preflight + Tracks A–F, applying all `11/11` `cheungngo/enter-genomics` packages across `46` live public data streams)
+- **Grader:** `enter-conjectures-grader v2.93.0` (`2,031` studies / `99` suites / `DRIFT-103`)
+- **Knowledge Engine:** `enter-connections v2.0.0` (`ENTER-KIS 2.0`, `30/30` KIS PASS)
+- **Governance:** `ENTER-SIS 4.4 + ENTER-KIS 2.0`, `PUBLIC_DATA_ONLY = True`, `MISSING_AS_ZERO = False`, `BAR_INCREMENT = 0`, RFC-8259 strict JSON
+
+## 1. Forensic Findings & Pipeline Upgrades
+1. **Colab Path Scrubbing:** Scrubbed `5` hardcoded `/content/` and `drive/MyDrive` Colab path references from `notebooks/rDrugN000_rDrugN020_EnterGenomics_Suite.ipynb` via env-configurable `COLAB_DRIVE_MOUNT` / `RDRUGN_DRIVE_OUT` defaults. Verified `0` hardcoded container/temp/Colab paths across all `6` Python modules in `src/rdrugn_suite/` and all JSON/JSONL/CSV artifacts.
+2. **Zero Bare `assert`s & Strict RFC-8259 Compliance:** AST-audited all `6` Python modules in `src/rdrugn_suite/` + `src/enter_conjectures/suite_rdrugn/__init__.py` + `tests/rDrugN/test_rdrugn_suite.py` (`0` bare `assert`s, `-O` safe) and verified all `21` study JSONs (`rDrugN000.json`–`rDrugN020.json`) plus `21` claims, `9` prospective `CONN-RDN` connections, and `8` missingness ledgers for strict RFC-8259 compliance (`0` `NaN`/`Infinity` tokens).
+3. **Tri-Schema Cryptographic Sealing:** Resealed all `80` artifacts in `results/rDrugN/` (`21` study JSONs, `37` CSV tables, `8` PNG + `8` SVG figures, `rDrugN_R1_Master_Summary.json`, `rdrugn_claims.jsonl`, `rDrugN_enter_connections_claims.jsonl`, `rdrugn_connections.jsonl`, `rdrugn_missingness.jsonl`, `rdrugn_master_kg.graphml`) under tri-schema `ENTER-SHA256-MANIFEST/2.0` (`SHA256_MANIFEST_rDrugN.json`, `sha256_manifest.json`, and `ENTER_SHA256_MANIFEST.json`, preserving `entries`, `files`, `sha256_by_path`, `checksums`, `hashes`, and `tree_digest_sha256`).
+4. **Calibrated Grader Integration (`DRIFT-103`):** Wired `_extract_rdrugn` in `src/enter_conjectures_grader/extractors.py` reading all `21` study JSONs (`21/21 S1_GOLD` rigor), faithfully adjudicating the `3` preregistered refutations/bounded nulls (`rDrugN009` composition-sensitive LSD anti-ageing reversal, `rDrugN010` `0/7`-lineage XCI-to-OXPHOS null boundary, and `rDrugN017` `0.023%` human SN `GLP1R` species/circuit wall) as **`D`** alongside **`18 A+`** studies.

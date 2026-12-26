@@ -1,0 +1,44 @@
+{
+  "study_id": "rDrugN000",
+  "title": "Master Preflight, Gene/Variant Harmonization, Dataset Checksum & bot_MISS Registry",
+  "track": "Preflight & Governance Lock",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "packages_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_fmap",
+    "cgr_enter"
+  ],
+  "n_universe_symbols": 818,
+  "n_ensembl_grch38_resolved": 811,
+  "n_core_targets": 64,
+  "n_mitocarta_oxphos_genes": 169,
+  "n_gtex_v10_tissues": 68,
+  "n_brain_decile_controls": 500,
+  "n_brain_gpcr_controls": 192,
+  "n_modules_certified": 18,
+  "n_modules_passing_coverage": 18,
+  "gtex_54tissue_fmap_status": "passed",
+  "gtex_54tissue_condition_number": 47115408.285,
+  "gtex_54tissue_svht_stable_rank": 1.0252,
+  "cgr_v2_live_status": {
+    "url": "https://cgr-v2.grok.me/",
+    "reachable": true,
+    "html_bytes": 59106,
+    "html_sha256": "e2fa8d891952b61d4a7ba741b79ca09d4ecb24f6c52da346335c77d123604b90"
+  },
+  "unmapped_symbols_quarantined": [
+    "AMPK",
+    "ARNTL",
+    "ATP5MD",
+    "ATP5MPL",
+    "GBA",
+    "NDUFA4",
+    "REDD1"
+  ],
+  "bar_increment": 0,
+  "missing_as_zero": false,
+  "verdict": "Locked 811/818 GRCh38 Ensembl mappings, 18/18 module coverage certificates (>=50% across GTEx v10, GSE174367, GSE80655), 12/12 Complex V legacy ATP5 aliases harmonized, and 500 brain-decile + 192 brain-GPCR controls sealed."
+}

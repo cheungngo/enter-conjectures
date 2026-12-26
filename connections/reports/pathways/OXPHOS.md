@@ -1,7 +1,7 @@
 # PATHWAY Dossier: OXPHOS
 
 - **Canonical ID:** `PATHWAY:OXPHOS`
-- **Studies:** 87 | **Suites:** 43
+- **Studies:** 92 | **Suites:** 45
 
 ## Linked Atomic Claims
 - `CLM-011CvQ-000` (`011CvQ` / `011C`): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (011C v2.0.0, ENTER-SIS 4.4, outcome=REPLICATED_MULTI_OMIC, bot_MISS=0)', 'title': 'Mitochondrial Functional Specificity & OXPHOS-Adjusted MitoRNA'}`

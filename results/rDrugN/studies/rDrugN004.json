@@ -1,0 +1,99 @@
+{
+  "study_id": "rDrugN004",
+  "title": "Evolutionary Constraint of HTR2A/Transporter Variants & Receptor-Blockade Transcriptomic Reversal",
+  "track": "Track A: GPCR Heteromerization & Ca2+ Architecture",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "packages_used": [
+    "enter_twas",
+    "enter_core"
+  ],
+  "gnomad_constraint_benchmark": {
+    "n_serotonergic_panel": 13,
+    "median_loeuf_serotonergic_panel": 0.5665,
+    "median_loeuf_brain_gpcr_controls": 1.0935,
+    "median_loeuf_brain_decile_controls": 0.8514,
+    "mwu_p_vs_brain_gpcr": 0.00014828911626621043,
+    "mwu_p_vs_brain_decile": 0.03394044397118926,
+    "htr2a_loeuf": 0.7062299847602844,
+    "slc6a4_loeuf": 0.4279600083827972,
+    "ntrk2_loeuf": 0.2188100069761276
+  },
+  "gse235175_ketanserin_blockade_reversal": {
+    "reversal_score": 0.5781324485165684,
+    "perm_p": 0.001996007984031936,
+    "n_shared": 733,
+    "delta": 0.8
+  },
+  "lincs_perturbation_coverage": [
+    {
+      "perturbation": "fluoxetine",
+      "gse70138_records": 1,
+      "gse92742_records": 1,
+      "sigcom_live_signatures": 8
+    },
+    {
+      "perturbation": "citalopram",
+      "gse70138_records": 1,
+      "gse92742_records": 1,
+      "sigcom_live_signatures": 0
+    },
+    {
+      "perturbation": "paroxetine",
+      "gse70138_records": 1,
+      "gse92742_records": 3,
+      "sigcom_live_signatures": 0
+    },
+    {
+      "perturbation": "sertraline",
+      "gse70138_records": 1,
+      "gse92742_records": 2,
+      "sigcom_live_signatures": 0
+    },
+    {
+      "perturbation": "ketanserin",
+      "gse70138_records": 1,
+      "gse92742_records": 1,
+      "sigcom_live_signatures": 0
+    },
+    {
+      "perturbation": "risperidone",
+      "gse70138_records": 1,
+      "gse92742_records": 1,
+      "sigcom_live_signatures": 8
+    },
+    {
+      "perturbation": "clozapine",
+      "gse70138_records": 1,
+      "gse92742_records": 1,
+      "sigcom_live_signatures": 8
+    },
+    {
+      "perturbation": "ibogaine",
+      "gse70138_records": 0,
+      "gse92742_records": 0,
+      "sigcom_live_signatures": 0
+    },
+    {
+      "perturbation": "HTR2A",
+      "gse70138_records": 0,
+      "gse92742_records": 0,
+      "sigcom_live_signatures": 0
+    },
+    {
+      "perturbation": "SLC6A4",
+      "gse70138_records": 0,
+      "gse92742_records": 0,
+      "sigcom_live_signatures": 8
+    },
+    {
+      "perturbation": "SLC18A2",
+      "gse70138_records": 0,
+      "gse92742_records": 0,
+      "sigcom_live_signatures": 0
+    }
+  ],
+  "bar_increment": 0,
+  "verdict": "Serotonergic/heteromer targets show stronger LoF constraint (median gnomAD LOEUF=0.566) than matched brain-GPCR controls (median=1.094, p=0.0001483) and brain-decile controls (median=0.851, p=0.03394), driven by NTRK2/GNAI1/GNAQ/GRM2 while HTR2A itself is moderately tolerant to missense polymorphism; in GSE235175 rat PFC, ketanserin 5-HT2A blockade reverses the psilocybin transcriptomic vector (enter_twas L1000 reversal=0.578, perm p=0.001996)."
+}

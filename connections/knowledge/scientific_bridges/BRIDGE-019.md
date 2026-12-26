@@ -1,11 +1,11 @@
-# BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target PDCD1 (tier UNKNOWN) triangulated across 5 studies
+# BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene PDCD1 converges across 4 suites (5 studies)
 
-- **Source Connection:** `CONN-00399` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.31` | **Priority Score:** `76.55`
+- **Source Connection:** `CONN-00032` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.31` | **Priority Score:** `75.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:PDCD1 across 4 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:PDCD1 across 4 suites.
 
 ## Supporting Studies
 - `108IvN` (108I)

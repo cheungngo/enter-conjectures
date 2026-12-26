@@ -1,0 +1,108 @@
+{
+  "study_id": "rDrugN019",
+  "title": "Five-Ancestry (EUR/EAS/AFR/AMR/SAS) LD Fine-Mapping Portability & 54-Tissue Peripheral-to-CNS Power Bias Firewall",
+  "track": "Track F: Structural Pharmacology, Trans-Ancestry Fine-Mapping & Pharmacovigilance",
+  "tension_id": "TENS-RDN-03",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "packages_used": [
+    "enter_twas",
+    "enter_ldsc",
+    "enter_prs",
+    "enter_core"
+  ],
+  "n_loci_audited_5ancestry": 14,
+  "n_ancestry_ld_fragile_loci": 3,
+  "mean_afr_ld_decoupling_index": 0.3367,
+  "enter_prs_ancestry_stacking_geometry": {
+    "component_names": [
+      "EAS",
+      "AMR",
+      "SAS",
+      "AFR"
+    ],
+    "condition_number": 10.735888756658104,
+    "min_eigenvalue": 0.17125194505862845,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_CONDITIONED_WITHIN_MODEL",
+    "bar_increment": 0
+  },
+  "cns_tissues_passing_ncp16_at_r2_004": "0/13",
+  "blood_vs_brain_power_audit": [
+    {
+      "gene_symbol": "HTR2A",
+      "ba9_min_p": 0.000979218,
+      "blood_min_p": null,
+      "ba9_per_sqrtN_effect": 0.25389,
+      "blood_per_sqrtN_effect": 0.0,
+      "raw_p_favors_blood_but_effect_favors_brain": false
+    },
+    {
+      "gene_symbol": "TPCN1",
+      "ba9_min_p": 0.00207236,
+      "blood_min_p": 8.41199e-05,
+      "ba9_per_sqrtN_effect": 0.23667,
+      "blood_per_sqrtN_effect": 0.15288,
+      "raw_p_favors_blood_but_effect_favors_brain": true
+    },
+    {
+      "gene_symbol": "TPCN2",
+      "ba9_min_p": 1.67332e-07,
+      "blood_min_p": 2.53786e-12,
+      "ba9_per_sqrtN_effect": 0.41376,
+      "blood_per_sqrtN_effect": 0.27573,
+      "raw_p_favors_blood_but_effect_favors_brain": true
+    },
+    {
+      "gene_symbol": "ORAI1",
+      "ba9_min_p": 0.00522285,
+      "blood_min_p": 4.94063e-08,
+      "ba9_per_sqrtN_effect": 0.21407,
+      "blood_per_sqrtN_effect": 0.21318,
+      "raw_p_favors_blood_but_effect_favors_brain": true
+    },
+    {
+      "gene_symbol": "ATP2A2",
+      "ba9_min_p": 0.00106746,
+      "blood_min_p": 0.0230875,
+      "ba9_per_sqrtN_effect": 0.25195,
+      "blood_per_sqrtN_effect": 0.08798,
+      "raw_p_favors_blood_but_effect_favors_brain": false
+    },
+    {
+      "gene_symbol": "ADORA2A",
+      "ba9_min_p": 0.00951126,
+      "blood_min_p": 0.000107026,
+      "ba9_per_sqrtN_effect": 0.19841,
+      "blood_per_sqrtN_effect": 0.15059,
+      "raw_p_favors_blood_but_effect_favors_brain": true
+    },
+    {
+      "gene_symbol": "SV2A",
+      "ba9_min_p": 0.0159131,
+      "blood_min_p": 0.00789611,
+      "ba9_per_sqrtN_effect": 0.18421,
+      "blood_per_sqrtN_effect": 0.10295,
+      "raw_p_favors_blood_but_effect_favors_brain": true
+    },
+    {
+      "gene_symbol": "DAGLA",
+      "ba9_min_p": 0.00419539,
+      "blood_min_p": 3.45663e-05,
+      "ba9_per_sqrtN_effect": 0.21958,
+      "blood_per_sqrtN_effect": 0.1611,
+      "raw_p_favors_blood_but_effect_favors_brain": true
+    },
+    {
+      "gene_symbol": "NFE2L2",
+      "ba9_min_p": 0.00551378,
+      "blood_min_p": 0.00017864,
+      "ba9_per_sqrtN_effect": 0.21269,
+      "blood_per_sqrtN_effect": 0.14561,
+      "raw_p_favors_blood_but_effect_favors_brain": true
+    }
+  ],
+  "bar_increment": 0,
+  "verdict": "Audited 14 pharmacogenetic rDrugN loci across EUR/EAS/AFR/AMR/SAS 1000G Phase 3 panels: 3/14 EUR lead tagsets are ANCESTRY_LD_FRAGILE in AFR (mean decoupling index=0.337, enabling trans-ancestry fine-mapping shrinkage), while GTEx seesaw power budgeting shows only 0/13 CNS regions reach NCP>=16 at r2=4% (vs Whole Blood N=670), preventing peripheral eQTL overshadowing."
+}

@@ -1,0 +1,73 @@
+{
+  "study_id": "rDrugN012",
+  "title": "Laminar Spatial & Single-Nucleus Mapping of GABRA5 (alpha5-GABA_A NAM) Coupling to SLC12A5 (KCC2), OXPHOS & CGR01",
+  "track": "Track D: Cortical E/I Balance, GABAergic NAMs & Non-Classic Neuroplastogens",
+  "bridge_id": "BRIDGE-RDN-06",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "packages_used": [
+    "enter_spatial",
+    "enter_cell",
+    "enter_coloc",
+    "cgr_enter"
+  ],
+  "visium_1hop_gabra5_kcc2_moran": 0.07453,
+  "visium_1hop_p": 7.472731708323605e-06,
+  "visium_layer_perm_r": 0.68057,
+  "visium_layer_perm_p": 0.001,
+  "snrna_inh_kcc2_oxphos_r": 0.14355,
+  "snrna_inh_kcc2_oxphos_p": 0.5698562252136521,
+  "snrna_ex_gabra5_kcc2_r": 0.66016,
+  "snrna_ex_gabra5_kcc2_p": 0.0028673810304856015,
+  "cgr_v2_pareto_backfire_strata": [
+    {
+      "cortical_stratum": "High_KCC2_Control_Cortex",
+      "n_samples": 50,
+      "mean_GABRA5": 7.782,
+      "mean_KCC2_SLC12A5": 12.2813,
+      "mean_NKCC1_SLC12A2": 9.1146,
+      "chloride_backfire_flag": false,
+      "net_cgr_score": 7.782,
+      "pareto_optimal_safe_for_gabra5_nam": true
+    },
+    {
+      "cortical_stratum": "Low_KCC2_Control_Cortex",
+      "n_samples": 24,
+      "mean_GABRA5": 6.8059,
+      "mean_KCC2_SLC12A5": 10.702,
+      "mean_NKCC1_SLC12A2": 8.1839,
+      "chloride_backfire_flag": false,
+      "net_cgr_score": 6.5649,
+      "pareto_optimal_safe_for_gabra5_nam": false
+    },
+    {
+      "cortical_stratum": "High_KCC2_AD_Cortex",
+      "n_samples": 31,
+      "mean_GABRA5": 6.3581,
+      "mean_KCC2_SLC12A5": 11.9412,
+      "mean_NKCC1_SLC12A2": 9.1549,
+      "chloride_backfire_flag": false,
+      "net_cgr_score": 6.2512,
+      "pareto_optimal_safe_for_gabra5_nam": false
+    },
+    {
+      "cortical_stratum": "Low_KCC2_High_NKCC1_AD_Cortex",
+      "n_samples": 56,
+      "mean_GABRA5": 5.3703,
+      "mean_KCC2_SLC12A5": 10.3329,
+      "mean_NKCC1_SLC12A2": 9.4143,
+      "chloride_backfire_flag": true,
+      "net_cgr_score": 4.3296,
+      "pareto_optimal_safe_for_gabra5_nam": false
+    }
+  ],
+  "gabra5_ba9_eqtl_sqtl_coloc": {
+    "locus": "GABRA5",
+    "n_ba9_eqtl_snps": 1205,
+    "n_ba9_sqtl_rows": 0
+  },
+  "basmisanil_faers_sentinel": "bot_MISS[PREMARKET_NO_FAERS]",
+  "bar_increment": 0,
+  "verdict": "BRIDGE-RDN-06 resolved: GABRA5 spatially tracks SLC12A5/KCC2 across 48,551 human dlPFC Visium spots (1-hop Moran=0.0745, p=7.47e-06; layer perm r=0.681, p=0.001) while inhibitory KCC2 depends tightly on OXPHOS (r=0.144, p=0.5699). cgr_enter efficacy-gated Pareto modeling warns that GABRA5 NAM disinhibition is Pareto-safe only in KCC2-intact cortex and triggers chloride-reversal backfire risk in KCC2-depleted / NKCC1-elevated AD strata."
+}

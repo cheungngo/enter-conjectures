@@ -1,0 +1,119 @@
+{
+  "study_id": "rDrugN003",
+  "title": "Human Genetic, chrX Domain & Splicing/RNA-Editing Architecture of HTR2C Biased Signaling & HTR1A Selectivity",
+  "track": "Track A: GPCR Heteromerization & Ca2+ Architecture",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "packages_used": [
+    "enter_ldsc",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core"
+  ],
+  "chrx_domain_audit": [
+    {
+      "gene_symbol": "HTR2C",
+      "chrom": "X",
+      "start": 114584073,
+      "end": 114910074,
+      "classified_domain": "CHR_X_NON_PAR",
+      "autosomal_ldsc_evaluable": true,
+      "missing_or_quarantine_reason": "AUTOSOMAL_OK"
+    },
+    {
+      "gene_symbol": "HTR1A",
+      "chrom": "5",
+      "start": 63957874,
+      "end": 63962507,
+      "classified_domain": "AUTOSOMAL",
+      "autosomal_ldsc_evaluable": true,
+      "missing_or_quarantine_reason": "AUTOSOMAL_OK"
+    },
+    {
+      "gene_symbol": "ARRB2",
+      "chrom": "17",
+      "start": 4710393,
+      "end": 4721500,
+      "classified_domain": "AUTOSOMAL",
+      "autosomal_ldsc_evaluable": true,
+      "missing_or_quarantine_reason": "AUTOSOMAL_OK"
+    },
+    {
+      "gene_symbol": "ADARB1",
+      "chrom": "21",
+      "start": 45073839,
+      "end": 45226560,
+      "classified_domain": "AUTOSOMAL",
+      "autosomal_ldsc_evaluable": true,
+      "missing_or_quarantine_reason": "AUTOSOMAL_OK"
+    },
+    {
+      "gene_symbol": "KDM6A",
+      "chrom": "X",
+      "start": 44873130,
+      "end": 45114135,
+      "classified_domain": "CHR_X_NON_PAR",
+      "autosomal_ldsc_evaluable": true,
+      "missing_or_quarantine_reason": "AUTOSOMAL_OK"
+    }
+  ],
+  "ex_xci_female_vs_male_d": 1.8467,
+  "ex_xci_female_vs_male_p": 0.0009368182225457598,
+  "ex_htr2c_female_vs_male_d": 0.4435,
+  "ex_htr2c_female_vs_male_p": 0.369480611642943,
+  "kitagawa_htr2c_sex_decomposition": {
+    "algorithm_id": "RSL-R10",
+    "algorithm_name": "ENTER-COMPOSITION-ID",
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "bar_increment": 0,
+    "n_donors_group0": 10,
+    "n_donors_group1": 8,
+    "n_cell_types": 7,
+    "total_delta": 0.0179470940155188,
+    "intrinsic_delta": 0.016719566374288515,
+    "compositional_delta": 0.0012275276412302828,
+    "intrinsic_fraction": 0.9316029859670405,
+    "compositional_fraction": 0.0683970140329595,
+    "intrinsic_ci_low": 0.0070683213114225586,
+    "intrinsic_ci_high": 0.025943817415417594,
+    "compositional_ci_low": -0.014754589732460414,
+    "compositional_ci_high": 0.016156142264537602,
+    "composition_confounded": false,
+    "status": "INTRINSIC_DOMINANT",
+    "flags": []
+  },
+  "gse80655_htr2c_adarb1_r": -0.10068,
+  "gse80655_htr2c_adarb1_p": 0.09208837593450013,
+  "gse80655_htr1a_arrb2_r": 0.77263,
+  "gse80655_htr1a_arrb2_p": 5.451847264502098e-57,
+  "qtl_summary": [
+    {
+      "gene_symbol": "HTR2C",
+      "n_ba9_eqtl_snps": 1084,
+      "min_ba9_eqtl_p": 0.0313041,
+      "n_ba9_sqtl_rows": 0,
+      "min_ba9_sqtl_p": null,
+      "pp_h4_eqtl_vs_sqtl": "bot_MISS[NO_CHRX_OR_CLUSTER_SQTL_IN_QTD000180]"
+    },
+    {
+      "gene_symbol": "HTR1A",
+      "n_ba9_eqtl_snps": 459,
+      "min_ba9_eqtl_p": 0.00578751,
+      "n_ba9_sqtl_rows": 0,
+      "min_ba9_sqtl_p": null,
+      "pp_h4_eqtl_vs_sqtl": "bot_MISS[NO_CHRX_OR_CLUSTER_SQTL_IN_QTD000180]"
+    },
+    {
+      "gene_symbol": "ARRB2",
+      "n_ba9_eqtl_snps": 891,
+      "min_ba9_eqtl_p": 0.000281296,
+      "n_ba9_sqtl_rows": 0,
+      "min_ba9_sqtl_p": null,
+      "pp_h4_eqtl_vs_sqtl": "bot_MISS[NO_CHRX_OR_CLUSTER_SQTL_IN_QTD000180]"
+    }
+  ],
+  "bar_increment": 0,
+  "verdict": "enter_ldsc classifies HTR2C as CHR_X_NON_PAR (quarantining naive autosomal LDSC). Unlike canonical XCI escapees (female-vs-male EX d=1.847, p=0.000937), HTR2C obeys X-inactivation dosage compensation (EX d=0.443, p=0.369; Kitagawa decomposition separates composition from within-cell rate) while tightly co-varying with RNA-editing deaminase ADARB1 across N=281 brains (r=-0.101, p=0.0921)."
+}

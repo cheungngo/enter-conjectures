@@ -1,15 +1,13 @@
-# BRIDGE-014: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: IL7R <-> PDCD1 (Adamic-Adar=4.63)
+# BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene IL7R converges across 5 suites (10 studies)
 
-- **Source Connection:** `CONN-00364` (`LINK-19`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.35` | **Priority Score:** `82.3`
-- **Flags:** `HYPOTHESIS_ONLY_LINK_PREDICTION`
+- **Source Connection:** `CONN-00018` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.36` | **Priority Score:** `78.25`
+- **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:IL7R, GENE:PDCD1 across 8 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:IL7R across 5 suites.
 
 ## Supporting Studies
-- `108IvN` (108I)
-- `108JvS` (108J)
 - `ATLAS_V9` (UNKNOWN)
 - `CONN02CvA` (CONN02C)
 - `CONN02CvB` (CONN02C)
@@ -17,9 +15,9 @@ Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:IL
 - `CONN02CvF` (CONN02C)
 - `CONN02CvG` (CONN02C)
 - `CONN02vE` (CONN02)
-- `CONN04CvD` (CONN04C)
-- `CONN04CvG` (CONN04C)
 - `CONN05CvB` (CONN05C)
+- `CONN05CvF` (CONN05C)
+- `CONN06CvF` (CONN06C)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

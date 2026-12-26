@@ -1,0 +1,63 @@
+{
+  "study_id": "rDrugN018",
+  "title": "RCSB PDB Structural Pocket Audit (HTR2A S5.46A & HTR2B Valvulopathy Firewall) + ChEMBL v34 Selectivity Atlas",
+  "track": "Track F: Structural Pharmacology, Trans-Ancestry Fine-Mapping & Pharmacovigilance",
+  "tension_id": "TENS-RDN-01",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "packages_used": [
+    "cgr_enter",
+    "enter_core"
+  ],
+  "n_rcsb_pdb_structures_verified": 27,
+  "pdb_6wgt_verified_ligand": "7LD:(8alpha)-N,N-diethyl-6-methyl-9,10-didehydroergoline-8-carboxamide; PEG:DI(HYDROXYETHYL)ETHER; 1PE:PENTAETHYLENE GLYCOL",
+  "pdb_6wha_verified_ligand": "U0G:4-(2-{[(2-hydroxyphenyl)methyl]amino}ethyl)-2,5-dimethoxybenzonitrile",
+  "uniprot_htr2a_5_46_orthosteric_divergence": {
+    "Homo_sapiens": {
+      "uniprot_id": "P28223",
+      "seq_len": 471,
+      "pos_5_50_proline_1based": 246,
+      "pos_5_46_1based": 242,
+      "residue_5_46": "S",
+      "tm5_pocket_window": "DDNFVLIGSFVSFFIPLTIMVITYF"
+    },
+    "Mus_musculus": {
+      "uniprot_id": "P35363",
+      "seq_len": 471,
+      "pos_5_50_proline_1based": 246,
+      "pos_5_46_1based": 242,
+      "residue_5_46": "A",
+      "tm5_pocket_window": "DDNFVLIGSFVAFFIPLTIMVITYF"
+    },
+    "Rattus_norvegicus": {
+      "uniprot_id": "P14842",
+      "seq_len": 471,
+      "pos_5_50_proline_1based": 246,
+      "pos_5_46_1based": 242,
+      "residue_5_46": "A",
+      "tm5_pocket_window": "DDNFVLIGSFVAFFIPLTIMVITYF"
+    },
+    "Sus_scrofa": {
+      "uniprot_id": "P50129",
+      "seq_len": 470,
+      "pos_5_50_proline_1based": 246,
+      "pos_5_46_1based": 242,
+      "residue_5_46": "S",
+      "tm5_pocket_window": "DDNFVLIGSFVSFFIPLTIMVITYF"
+    },
+    "Macaca_mulatta": {
+      "uniprot_id": "P50128",
+      "seq_len": 471,
+      "pos_5_50_proline_1based": 246,
+      "pos_5_46_1based": 242,
+      "residue_5_46": "S",
+      "tm5_pocket_window": "DDNFVLIGSFVSFFIPLTIMVITYF"
+    }
+  },
+  "n_chembl_serotonergic_ligands_profiled": 32,
+  "n_ligands_flagged_htr2b_valvulopathy_risk": 11,
+  "faers_true_ps_cabergoline_pergolide_valvulopathy_hits": 35,
+  "bar_increment": 0,
+  "verdict": "Verified 27 live RCSB PDB GPCR structures (catching 6WGT=7LD/LSD vs 6WHA=25-CN-NBOH), proved the exact TM5 position-242 (5.46) orthosteric pocket split between human/macaque/pig Ser242 and mouse/rat Ala242 (explaining RDN-16 rodent-to-human partial agonist drift), and flagged 11/32 ChEMBL v34 ligands for HTR2B valvulopathy liability (pChEMBL_2B>=7.5 & delta<1.0, validated by 35 True-PS cardiac valve events on cabergoline/pergolide)."
+}

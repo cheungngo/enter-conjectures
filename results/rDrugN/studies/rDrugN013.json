@@ -1,0 +1,65 @@
+{
+  "study_id": "rDrugN013",
+  "title": "alpha,alpha-Trehalose Autophagy-ERAD-Kynurenine Coupling (TFEB-FOXRED2-TXNDC16) vs HTR1A in Affective & Neurodegenerative Cortex",
+  "track": "Track D: Cortical E/I Balance, GABAergic NAMs & Non-Classic Neuroplastogens",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core"
+  ],
+  "n_pooled_human_cortical_samples": 413,
+  "cortical_cohort_results": [
+    {
+      "cohort": "GSE80655_Psych_3Region_N281",
+      "n_samples": 281,
+      "autophagy_erad_r": 0.83982,
+      "autophagy_erad_p": 5.411816795096179e-76,
+      "autophagy_ferroptosis_defense_r": 0.36242,
+      "autophagy_ferroptosis_defense_p": 3.790605958657584e-10,
+      "autophagy_htr1a_r": 0.35269,
+      "autophagy_htr1a_p": 1.1839712562775926e-09
+    },
+    {
+      "cohort": "GSE101521_MDD_Suicide_BA9_N59",
+      "n_samples": 59,
+      "autophagy_erad_r": 0.7331,
+      "autophagy_erad_p": 4.0561286044060905e-11,
+      "autophagy_ferroptosis_defense_r": 0.25764,
+      "autophagy_ferroptosis_defense_p": 0.048839790088389484,
+      "autophagy_htr1a_r": 0.25906,
+      "autophagy_htr1a_p": 0.04756261125334812
+    },
+    {
+      "cohort": "GSE68719_PD_BA9_N73",
+      "n_samples": 73,
+      "autophagy_erad_r": 0.52698,
+      "autophagy_erad_p": 1.671277469556259e-06,
+      "autophagy_ferroptosis_defense_r": 0.0543,
+      "autophagy_ferroptosis_defense_p": 0.6481801744457054,
+      "autophagy_htr1a_r": 0.1524,
+      "autophagy_htr1a_p": 0.19804403364773926
+    }
+  ],
+  "meta_acat_autophagy_erad_p": 1.623545038528914e-75,
+  "meta_acat_autophagy_htr1a_p": 3.551913662653265e-09,
+  "sign_cancellation_autophagy_erad": {
+    "net_sum": 2.0999,
+    "l1_sum": 2.0999,
+    "cancellation_ratio": 0.0,
+    "n_positive": 3,
+    "n_negative": 0,
+    "cancellation_flagged": false
+  },
+  "gse104462_ferroptosis_rescue": {
+    "slc7a11_erastin_vs_ctrl_log2fc": 0.8514,
+    "slc7a11_fer1_vs_erastin_log2fc": -1.611,
+    "tfeb_erastin_vs_ctrl_log2fc": -0.3183
+  },
+  "openfda_caers_trehalose_reports": 1,
+  "oral_cns_bioavailability_classification": "PROTEOSTATIC_TFEB_ERAD_SUPPORTED_ORAL_TREHALASE_BIOAVAILABILITY_PROXY_ONLY",
+  "bar_increment": 0,
+  "verdict": "Across 413 human cortical RNA-seq brains (GSE80655, GSE101521, GSE68719), TFEB-lysosomal autophagy couples robustly to FOXRED2/TXNDC16 ERAD (3/3 cohorts positive, ACAT p=1.62e-75) and ferroptosis defense rather than HTR1A; oral P. cubensis trehalose is classified PROXY_ONLY for direct CNS exposure due to brush-border trehalase cleavage."
+}

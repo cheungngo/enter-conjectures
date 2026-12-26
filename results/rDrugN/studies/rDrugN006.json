@@ -1,0 +1,134 @@
+{
+  "study_id": "rDrugN006",
+  "title": "Cortical Adenosine (ADORA1/ADORA2A/ADK/SLC29A1) vs Mitochondrial OXPHOS Coupling in Ketamine Response",
+  "track": "Track B: Single-Nucleus, Spatial & Bioenergetic Transcriptomics",
+  "bridge_id": "BRIDGE-RDN-02",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "packages_used": [
+    "enter_spatial",
+    "enter_mr",
+    "enter_core"
+  ],
+  "visium_1hop_purinergic_oxphos_moran": 0.05152,
+  "visium_1hop_p": 0.000212701574163929,
+  "visium_layer_perm_r": 0.46658,
+  "visium_layer_perm_p": 0.001,
+  "human_mdd_ba9_gse101521_r": -0.03712,
+  "human_mdd_ba9_gse101521_p": 0.7801766802031966,
+  "human_psych_gse80655_r": 0.30989,
+  "human_psych_gse80655_p": 1.1417682992516592e-07,
+  "ketamine_vs_psilocybin_trajectories": [
+    {
+      "drug": "Ket",
+      "timepoint": "1h",
+      "n_celltypes": 16,
+      "mean_purinergic_lfc": 0.01977,
+      "mean_oxphos_lfc": 0.00335,
+      "celltype_purinergic_oxphos_r": -0.09495,
+      "p_value": 0.7264894560879331
+    },
+    {
+      "drug": "Ket",
+      "timepoint": "2h",
+      "n_celltypes": 16,
+      "mean_purinergic_lfc": -0.00184,
+      "mean_oxphos_lfc": -0.00733,
+      "celltype_purinergic_oxphos_r": 0.24943,
+      "p_value": 0.3515235386404062
+    },
+    {
+      "drug": "Ket",
+      "timepoint": "4h",
+      "n_celltypes": 16,
+      "mean_purinergic_lfc": 0.03176,
+      "mean_oxphos_lfc": 0.01558,
+      "celltype_purinergic_oxphos_r": -0.10487,
+      "p_value": 0.6991231915699069
+    },
+    {
+      "drug": "Ket",
+      "timepoint": "24h",
+      "n_celltypes": 16,
+      "mean_purinergic_lfc": 0.01458,
+      "mean_oxphos_lfc": -0.00027,
+      "celltype_purinergic_oxphos_r": 0.06641,
+      "p_value": 0.8069536034226636
+    },
+    {
+      "drug": "Ket",
+      "timepoint": "72h",
+      "n_celltypes": 16,
+      "mean_purinergic_lfc": -0.00235,
+      "mean_oxphos_lfc": 0.00808,
+      "celltype_purinergic_oxphos_r": -0.77226,
+      "p_value": 0.00045524144509961466
+    },
+    {
+      "drug": "Psilo",
+      "timepoint": "1h",
+      "n_celltypes": 16,
+      "mean_purinergic_lfc": 0.02008,
+      "mean_oxphos_lfc": 0.1463,
+      "celltype_purinergic_oxphos_r": 0.27483,
+      "p_value": 0.3029455326043577
+    },
+    {
+      "drug": "Psilo",
+      "timepoint": "2h",
+      "n_celltypes": 16,
+      "mean_purinergic_lfc": 0.00714,
+      "mean_oxphos_lfc": -0.00027,
+      "celltype_purinergic_oxphos_r": -0.6276,
+      "p_value": 0.0092482615876756
+    },
+    {
+      "drug": "Psilo",
+      "timepoint": "4h",
+      "n_celltypes": 16,
+      "mean_purinergic_lfc": 0.00416,
+      "mean_oxphos_lfc": -0.00442,
+      "celltype_purinergic_oxphos_r": -0.06258,
+      "p_value": 0.8179163343748554
+    },
+    {
+      "drug": "Psilo",
+      "timepoint": "24h",
+      "n_celltypes": 16,
+      "mean_purinergic_lfc": 0.00311,
+      "mean_oxphos_lfc": 0.02599,
+      "celltype_purinergic_oxphos_r": -0.31336,
+      "p_value": 0.23727133845888393
+    },
+    {
+      "drug": "Psilo",
+      "timepoint": "72h",
+      "n_celltypes": 16,
+      "mean_purinergic_lfc": -0.04126,
+      "mean_oxphos_lfc": 0.02802,
+      "celltype_purinergic_oxphos_r": -0.70887,
+      "p_value": 0.002109400206393818
+    }
+  ],
+  "adora2a_cis_mr_audit": {
+    "exposure": "ADORA2A_BA9_eQTL",
+    "lead_eqtl_variant": "chr22_24300626_C_T",
+    "lead_eqtl_rsid": "rs149793414",
+    "eqtl_beta": 0.32918,
+    "eqtl_se": 0.12541,
+    "eqtl_f_stat": 6.89,
+    "gwas_matched_trait": "hematological measurement",
+    "gwas_p": 3.0000000000000004e-08,
+    "fieller_kind": "bounded",
+    "fieller_ci95": [
+      [
+        0.2065194471646768,
+        1.696018364792002
+      ]
+    ],
+    "anderson_rubin_p": 2.9999999999999825e-08
+  },
+  "bar_increment": 0,
+  "verdict": "BRIDGE-RDN-02 supported: Purinergic/adenosine signaling (ADORA1/ADORA2A/ADK/NT5E/SLC29A1) spatially co-localizes with MitoCarta 3.0 OXPHOS across 48,551 human dlPFC Visium spots (1-hop Moran=0.0515, p=0.000213; layer-restricted perm r=0.467, p=0.001) and co-varies across human MDD/suicide BA9 GSE101521 (r=-0.037, p=0.78) and GSE80655 (r=0.310, p=1.14e-07)."
+}

@@ -1,0 +1,111 @@
+{
+  "study_id": "rDrugN005",
+  "title": "Rigorous Donor/Animal-Clustered Re-Audit of the Kwan Lab Psilocybin vs Ketamine Cortex snRNA-seq Atlas",
+  "track": "Track B: Single-Nucleus, Spatial & Bioenergetic Transcriptomics",
+  "tension_id": "TENS-RDN-02",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "packages_used": [
+    "enter_cell",
+    "enter_core",
+    "cgr_enter"
+  ],
+  "gse283929_pseudoreplication_audit": {
+    "n_total_cells": 39435,
+    "n_subtypes_tested": 8,
+    "n_subtypes_naive_p_lt_005": 4,
+    "n_subtypes_animal_cr2_p_lt_005": 0,
+    "median_log10p_inflation_ratio": 5.78
+  },
+  "zenodo_19666128_peak_contrast": {
+    "celltype": "007 L2/3 IT CTX Glut",
+    "comparison_id": "1h_Psilo_vs_0h_none",
+    "control_time": "0h",
+    "control_drug": "none",
+    "treatment_time": "1h",
+    "treatment_drug": "Psilo",
+    "n_genes": 24420,
+    "n_fdr05": 2492,
+    "n_p05": 5389,
+    "n_tost_eq_025": 970,
+    "mean_abs_lfc": 0.1722667408821987
+  },
+  "zenodo_19666128_raw_droplet_note": "bot_MISS[STAGE2_13GB_H5AD_EXCEEDS_3_8GB_VM_DISK_PSEUDOBULK_SQLITE_1_7GB_EXTRACTED_LIVE]",
+  "psilo_vs_ket_concordance_top": [
+    {
+      "celltype": "022 L5 ET CTX Glut",
+      "timepoint": "1h",
+      "n_panel_genes": 1183,
+      "spearman_rho_psilo_vs_ket": 0.52584,
+      "p_value": 4.374034870517365e-85,
+      "mean_lfc_psilo": 0.06355,
+      "mean_lfc_ket": 0.01432
+    },
+    {
+      "celltype": "022 L5 ET CTX Glut",
+      "timepoint": "2h",
+      "n_panel_genes": 1185,
+      "spearman_rho_psilo_vs_ket": 0.62157,
+      "p_value": 1.334036782096197e-127,
+      "mean_lfc_psilo": 0.00857,
+      "mean_lfc_ket": 0.00369
+    },
+    {
+      "celltype": "022 L5 ET CTX Glut",
+      "timepoint": "4h",
+      "n_panel_genes": 1183,
+      "spearman_rho_psilo_vs_ket": 0.66363,
+      "p_value": 4.584307810670255e-151,
+      "mean_lfc_psilo": -0.00023,
+      "mean_lfc_ket": -0.01484
+    },
+    {
+      "celltype": "022 L5 ET CTX Glut",
+      "timepoint": "24h",
+      "n_panel_genes": 1186,
+      "spearman_rho_psilo_vs_ket": 0.43968,
+      "p_value": 3.0735422192797123e-57,
+      "mean_lfc_psilo": 0.00423,
+      "mean_lfc_ket": -0.00475
+    },
+    {
+      "celltype": "022 L5 ET CTX Glut",
+      "timepoint": "72h",
+      "n_panel_genes": 1183,
+      "spearman_rho_psilo_vs_ket": 0.62269,
+      "p_value": 5.664362402613749e-128,
+      "mean_lfc_psilo": 0.03054,
+      "mean_lfc_ket": 0.01335
+    },
+    {
+      "celltype": "005 L5 IT CTX Glut",
+      "timepoint": "1h",
+      "n_panel_genes": 1179,
+      "spearman_rho_psilo_vs_ket": 0.50459,
+      "p_value": 3.6170284501433515e-77,
+      "mean_lfc_psilo": 0.08977,
+      "mean_lfc_ket": 0.02377
+    },
+    {
+      "celltype": "005 L5 IT CTX Glut",
+      "timepoint": "2h",
+      "n_panel_genes": 1182,
+      "spearman_rho_psilo_vs_ket": 0.69036,
+      "p_value": 4.341661674241714e-168,
+      "mean_lfc_psilo": 0.00409,
+      "mean_lfc_ket": 0.00062
+    },
+    {
+      "celltype": "005 L5 IT CTX Glut",
+      "timepoint": "4h",
+      "n_panel_genes": 1185,
+      "spearman_rho_psilo_vs_ket": 0.64695,
+      "p_value": 1.8498001609701225e-141,
+      "mean_lfc_psilo": 0.00088,
+      "mean_lfc_ket": -0.01961
+    }
+  ],
+  "bar_increment": 0,
+  "verdict": "In GSE283929 (39,435 cells), naive cell-level testing flags 4/8 cortical subtypes at p<0.05 vs 0/8 under animal-clustered enter_cell CR2 OLS (median -log10p inflation=5.78x). In the live Kwan Lab Zenodo 19666128 pseudobulk SQLite atlas, DEG bursts peak acutely in L2/3 IT & L4/5 IT & L5 ET glutamatergic pyramidal neurons (007 L2/3 IT CTX Glut 1h Psilo: 2492 FDR<0.05 DEGs) with strong acute Psilocybin-vs-Ketamine convergence."
+}

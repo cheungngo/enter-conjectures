@@ -1,0 +1,100 @@
+{
+  "study_id": "rDrugN008",
+  "title": "Sensory-Context, Circadian & Glucocorticoid Deconvolution Firewall for Neuroplastogen Transcriptomics",
+  "track": "Track B: Single-Nucleus, Spatial & Bioenergetic Transcriptomics",
+  "tension_id": "TENS-RDN-02",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "packages_used": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "gse285605_2x2_contrasts": [
+    {
+      "contrast": "Light_Effect_in_PBS (PBS-Light vs PBS-Dark)",
+      "n_a": 6,
+      "n_b": 6,
+      "n_genes_tested": 14194,
+      "n_fdr_lt_005": 2282
+    },
+    {
+      "contrast": "Psilocybin_in_Dark (Psi-Dark vs PBS-Dark)",
+      "n_a": 6,
+      "n_b": 6,
+      "n_genes_tested": 14194,
+      "n_fdr_lt_005": 2
+    },
+    {
+      "contrast": "Psilocybin_in_Light (Psi-Light vs PBS-Light)",
+      "n_a": 6,
+      "n_b": 6,
+      "n_genes_tested": 14194,
+      "n_fdr_lt_005": 1238
+    },
+    {
+      "contrast": "Uncontrolled_PsiLight_vs_PBSDark",
+      "n_a": 6,
+      "n_b": 6,
+      "n_genes_tested": 14194,
+      "n_fdr_lt_005": 9
+    }
+  ],
+  "gse285605_svht_effective_rank": 7,
+  "gse285605_svht_stable_rank": 1.0022,
+  "ieg_variance_explained_by_x02_and_circadian": 0.3784,
+  "gse284065_5region_x02_audit": [
+    {
+      "region": "mPFC",
+      "n_fdr_lt_005_total": 4,
+      "x02_glucocorticoid_stouffer_z": 5.3514,
+      "x02_glucocorticoid_p": 8.728143209634055e-08,
+      "circadian_mean_stat": 0.2593,
+      "ieg_plasticity_mean_stat": 0.0842,
+      "x02_glucocorticoid_q_bh": 8.728143209634047e-08,
+      "stress_dominant_flag": true
+    },
+    {
+      "region": "Cingulate",
+      "n_fdr_lt_005_total": 4,
+      "x02_glucocorticoid_stouffer_z": 7.2206,
+      "x02_glucocorticoid_p": 5.174064978781679e-13,
+      "circadian_mean_stat": -0.1353,
+      "ieg_plasticity_mean_stat": 0.2845,
+      "x02_glucocorticoid_q_bh": 8.623441631302788e-13,
+      "stress_dominant_flag": true
+    },
+    {
+      "region": "Hippocampus",
+      "n_fdr_lt_005_total": 17,
+      "x02_glucocorticoid_stouffer_z": 10.4035,
+      "x02_glucocorticoid_p": 2.389738857312668e-25,
+      "circadian_mean_stat": 0.5483,
+      "ieg_plasticity_mean_stat": -0.3317,
+      "x02_glucocorticoid_q_bh": 1.1948694286563333e-24,
+      "stress_dominant_flag": true
+    },
+    {
+      "region": "Amygdala",
+      "n_fdr_lt_005_total": 4,
+      "x02_glucocorticoid_stouffer_z": 6.9187,
+      "x02_glucocorticoid_p": 4.559036994715113e-12,
+      "circadian_mean_stat": -0.0266,
+      "ieg_plasticity_mean_stat": -0.6082,
+      "x02_glucocorticoid_q_bh": 5.698796243393893e-12,
+      "stress_dominant_flag": true
+    },
+    {
+      "region": "Striatum",
+      "n_fdr_lt_005_total": 9,
+      "x02_glucocorticoid_stouffer_z": -9.0424,
+      "x02_glucocorticoid_p": 1.5321836927086476e-19,
+      "circadian_mean_stat": -0.3003,
+      "ieg_plasticity_mean_stat": -0.7218,
+      "x02_glucocorticoid_q_bh": 3.8304592317716096e-19,
+      "stress_dominant_flag": true
+    }
+  ],
+  "bar_increment": 0,
+  "verdict": "TENS-RDN-02 confirmed: In 2x2 GSE285605, sensory light exposure drives massive cortical remodeling whereas Psilocybin-in-Dark yields minimal bulk DEGs, with X02 glucocorticoid + circadian/light explaining 37.8% of IEG variance; across 5 rat brain regions in GSE284065, X02 glucocorticoid stress reaches BH-FDR<0.05 in 5/5 regions."
+}

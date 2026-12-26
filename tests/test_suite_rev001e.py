@@ -46,10 +46,10 @@ def test_rev001e_repo_versions_and_registry() -> None:
     import enter_conjectures
     from enter_conjectures_grader import __version__ as grader_version
 
-    _check(enter_conjectures.__version__ == "108.0.0", f"Expected repo v108.0.0, got {enter_conjectures.__version__}")
-    _check(grader_version == "2.92.0", f"Expected grader v2.92.0, got {grader_version}")
+    _check(enter_conjectures.__version__ == "109.0.0", f"Expected repo v108.0.0, got {enter_conjectures.__version__}")
+    _check(grader_version == "2.93.0", f"Expected grader v2.92.0, got {grader_version}")
     _check("REV001E" in enter_conjectures.__suites__, "REV001E missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 98, f"Expected 98 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 99, f"Expected 98 suites, got {len(enter_conjectures.__suites__)}")
 
 
 def test_rev001e_all_25_study_jsons_strict_rfc8259() -> None:
@@ -135,33 +135,33 @@ def test_rev001e_atlas_figures_kg_claims_and_docs() -> None:
 
 
 def test_rev001e_grader_v292_drift102_and_connections() -> None:
-    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_2010.csv")
-    _check(len(df_s) == 2010, f"Expected 2010 studies, got {len(df_s)}")
+    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_2031.csv")
+    _check(len(df_s) == 2031, f"Expected 2010 studies, got {len(df_s)}")
     r1e = df_s[df_s["suite"] == "REV001E"]
     _check(len(r1e) == 25, f"Expected 25 REV001E graded studies, got {len(r1e)}")
     rigor_counts = r1e["rigor_tier"].value_counts().to_dict()
     _check(rigor_counts == {"S1_GOLD": 15, "S2_HIGH": 9, "S3_STANDARD": 1}, f"Unexpected REV001E rigor split: {rigor_counts}")
 
-    df_f = pd.read_csv(REPO_ROOT / "results" / "grader" / "finding_grades_all_2010_studies.csv")
+    df_f = pd.read_csv(REPO_ROOT / "results" / "grader" / "finding_grades_all_2031_studies.csv")
     r1ef = df_f[df_f["suite"] == "REV001E"]
     tier_counts = r1ef["finding_tier"].value_counts().to_dict()
     _check(tier_counts == {"D": 12, "A+": 7, "C": 4, "A": 1, "B": 1}, f"Unexpected REV001E finding split: {tier_counts}")
 
     drift = _load_strict_json(REPO_ROOT / "results" / "grader" / "legacy_drift_audit.json")
     items = drift.get("issues", [])
-    _check(len(items) == 102, f"Expected 102 drift records, got {len(items)}")
+    _check(len(items) == 103, f"Expected 102 drift records, got {len(items)}")
     d102 = [x for x in items if x.get("issue_id") == "DRIFT-102"]
     _check(len(d102) == 1 and d102[0].get("severity") == "RESOLVED", "DRIFT-102 missing or not RESOLVED")
 
     rm = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
-    _check("version: 108.0.0" in rm, "README.md YAML version != 108.0.0")
-    _check("total_studies: 2010" in rm, "README.md YAML total_studies != 2010")
-    _check("total_suites: 98" in rm, "README.md YAML total_suites != 98")
+    _check("version: 109.0.0" in rm, "README.md YAML version != 108.0.0")
+    _check("total_studies: 2031" in rm, "README.md YAML total_studies != 2010")
+    _check("total_suites: 99" in rm, "README.md YAML total_suites != 98")
     _check("## Suite `REV001E`" in rm, "README.md missing Suite REV001E section")
 
     lock = _load_strict_json(REPO_ROOT / "integration" / "enter_ec.lock.json")
-    _check(lock.get("enter_conjectures_version") == "108.0.0", "Lockfile version != 108.0.0")
-    _check(lock.get("total_studies") == 2010 and lock.get("total_suites") == 98, "Lockfile counts mismatch")
+    _check(lock.get("enter_conjectures_version") == "109.0.0", "Lockfile version != 108.0.0")
+    _check(lock.get("total_studies") == 2031 and lock.get("total_suites") == 99, "Lockfile counts mismatch")
 
     prov = _load_strict_json(REPO_ROOT / "connections" / "knowledge" / "provenance.json")
-    _check(prov["counts"]["studies"] == 2010 and prov["counts"]["suites"] == 98, "Connections snapshot counts mismatch")
+    _check(prov["counts"]["studies"] == 2031 and prov["counts"]["suites"] == 99, "Connections snapshot counts mismatch")

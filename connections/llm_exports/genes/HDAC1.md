@@ -1,5 +1,5 @@
 # Gene Context Pack: HDAC1 (`GENE:HDAC1`)
-- Studies: 6 | Suites: 4
+- Studies: 7 | Suites: 5
 
 ## Claims
 - `CLM-107BvV-000` (107BvV/107B): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (107B-R2, ENTER-SIS 4.4, exec=A+, finding_grade=A, outcome=REPLICATED_MULTI_OMIC)', 'title': 'Live ChEMBL Multi-Compound Target Potency & HDAC1/ABAT Binding Audit'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
@@ -14,3 +14,5 @@
 - `CLM-CONN06CvF-001` (CONN06CvF/CONN06C): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN06CvF', 'summary': 'Clinical-trial biomarker & companion-diagnostic matrix across 16 targets (7 Tier-1: ORAI1, PRKAR2B, CD40, OAS1, SRL, IL7R, SIRT5; 8 Tier-2; 1 Tier-3 HDAC1) with exact assays, portability gates & min N/arm'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
 - `CLM-CONN06vE-000` (CONN06vE/CONN06): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN06 (CONN06vE, Proliferation & KIS-1.1 Governance): SUPPORTED (bot_MISS=0)', 'title': 'Adjudicating the 107BvX Refutation Boundary (TENS-0013 HDAC1 & TENS-0005 ABAT)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
 - `CLM-CONN06vE-001` (CONN06vE/CONN06): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN06vE', 'summary': 'Suite CONN06 (CONN06vE, Proliferation & KIS-1.1 Governance): SUPPORTED (bot_MISS=0)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-REV001EvE-000` (REV001EvE/REV001E): REPORTS_PRIMARY_FINDING `{'summary': '[Track II] TENS-0004 (ABAT) Hepatic dNTP-Salvage, HDAC1 & Human HCC Survival Validation — 0 SUPPORTED / 1 FALSIFIED (REV001E-H07)', 'title': 'TENS-0004 (ABAT) Hepatic dNTP-Salvage, HDAC1 & Human HCC Survival Validation'}` [dir=NULL_OR_REFUTED, grade=D, ceiling=Observational public-cohort inference]
+- `CLM-REV001EvE-001` (REV001EvE/REV001E): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'REV001EvE', 'summary': '[Track II] TENS-0004 (ABAT) Hepatic dNTP-Salvage, HDAC1 & Human HCC Survival Validation — 0 SUPPORTED / 1 FALSIFIED (REV001E-H07)'}` [dir=NULL_OR_REFUTED, grade=D, ceiling=Observational public-cohort inference]

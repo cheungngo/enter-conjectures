@@ -1,5 +1,5 @@
 # Pathway Context Pack: AUTOPHAGY (`PATHWAY:AUTOPHAGY`)
-- Studies: 5 | Suites: 5
+- Studies: 6 | Suites: 6
 
 ## Claims
 - `CLM-084CvN-000` (084CvN/084C): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)', 'title': 'Polyamine/Hypusination (M13), Autophagy (M14) & Senescence vs Quiescence'}`
@@ -12,3 +12,5 @@
 - `CLM-110BvF-001` (110BvF/110B): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110BvF', 'summary': 'REPLICATED_TRANSCRIPTIONAL_COUPLING (E=71.25, Grade=C)'}`
 - `CLM-110DvE-000` (110DvE/110D): REPORTS_PRIMARY_FINDING `{'summary': 'B_TARGETED_GENETIC_TRIANGULATION (Rigor=A, bot_MISS=1)', 'title': 'Genetic Evidence for Bioenergetic, Autophagy and Vesicle-Trafficking Drivers'}`
 - `CLM-110DvE-001` (110DvE/110D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110DvE', 'summary': 'B_TARGETED_GENETIC_TRIANGULATION (Rigor=A, bot_MISS=1)'}`
+- `CLM-rDrugN013-000` (rDrugN013/rDrugN): REPORTS_PRIMARY_FINDING `{'summary': 'Across 413 human cortical RNA-seq brains (GSE80655, GSE101521, GSE68719), TFEB-lysosomal autophagy couples robustly to FOXRED2/TXNDC16 ERAD (3/3 cohorts positive, ACAT p=1.62e-75) and ferroptosis defense rather than HTR1A; oral P. cubensis trehalose is classif', 'title': 'alpha,alpha-Trehalose Autophagy-ERAD-Kynurenine Coupling (TFEB-FOXRED2-TXNDC16) vs HTR1A in Affective & Neurodegenerative Cortex'}`
+- `CLM-rDrugN013-001` (rDrugN013/rDrugN): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rDrugN013', 'summary': 'Across 413 human cortical RNA-seq brains (GSE80655, GSE101521, GSE68719), TFEB-lysosomal autophagy couples robustly to FOXRED2/TXNDC16 ERAD (3/3 cohorts positive, ACAT p=1.62e-75) and ferroptosis defense rather than HTR1'}`

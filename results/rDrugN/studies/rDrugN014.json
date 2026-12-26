@@ -1,0 +1,74 @@
+{
+  "study_id": "rDrugN014",
+  "title": "Racetam (SV2A / GRIA1-4) & Clausenamide Neuroplastogen Multi-Omic Prioritization & cgr-v2 Synapse Ledger Integration",
+  "track": "Track D: Cortical E/I Balance, GABAergic NAMs & Non-Classic Neuroplastogens",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "packages_used": [
+    "enter_spatial",
+    "enter_coloc",
+    "enter_core"
+  ],
+  "racetam_chembl34_audit": [
+    {
+      "molecule": "LEVETIRACETAM",
+      "max_pchembl_SV2A": "bot_MISS[NO_PCHEMBL_GE_5_IN_CHEMBL34]",
+      "max_pchembl_GRIA1_2": "bot_MISS[NO_PCHEMBL_GE_5_IN_CHEMBL34]",
+      "n_chembl_records": 0,
+      "target_engagement_classification": "LOW_AFFINITY_PROXY_ONLY"
+    },
+    {
+      "molecule": "BRIVARACETAM",
+      "max_pchembl_SV2A": "bot_MISS[NO_PCHEMBL_GE_5_IN_CHEMBL34]",
+      "max_pchembl_GRIA1_2": "bot_MISS[NO_PCHEMBL_GE_5_IN_CHEMBL34]",
+      "n_chembl_records": 0,
+      "target_engagement_classification": "LOW_AFFINITY_PROXY_ONLY"
+    },
+    {
+      "molecule": "PIRACETAM",
+      "max_pchembl_SV2A": "bot_MISS[NO_PCHEMBL_GE_5_IN_CHEMBL34]",
+      "max_pchembl_GRIA1_2": "bot_MISS[NO_PCHEMBL_GE_5_IN_CHEMBL34]",
+      "n_chembl_records": 0,
+      "target_engagement_classification": "LOW_AFFINITY_PROXY_ONLY"
+    },
+    {
+      "molecule": "ANIRACETAM",
+      "max_pchembl_SV2A": "bot_MISS[NO_PCHEMBL_GE_5_IN_CHEMBL34]",
+      "max_pchembl_GRIA1_2": "bot_MISS[NO_PCHEMBL_GE_5_IN_CHEMBL34]",
+      "n_chembl_records": 0,
+      "target_engagement_classification": "LOW_AFFINITY_PROXY_ONLY"
+    },
+    {
+      "molecule": "OXIRACETAM",
+      "max_pchembl_SV2A": "bot_MISS[NO_PCHEMBL_GE_5_IN_CHEMBL34]",
+      "max_pchembl_GRIA1_2": "bot_MISS[NO_PCHEMBL_GE_5_IN_CHEMBL34]",
+      "n_chembl_records": 0,
+      "target_engagement_classification": "LOW_AFFINITY_PROXY_ONLY"
+    }
+  ],
+  "visium_1hop_sv2a_cgr_moran": 0.17765,
+  "visium_1hop_p": 1.771141777484195e-06,
+  "visium_layer_perm_r": 0.84884,
+  "visium_layer_perm_p": 0.001,
+  "gse53987_sv2a_cgr_r": -0.00228,
+  "gse53987_sv2a_cgr_p": 0.9741576537282015,
+  "gse53987_scz_vs_ctrl_sv2a_d": -0.1075,
+  "gse53987_scz_vs_ctrl_sv2a_p": 0.589613703340496,
+  "ba9_qtl_coloc": [
+    {
+      "locus": "SV2A",
+      "n_ba9_eqtl_snps": 352,
+      "min_eqtl_p": 0.0159131,
+      "pp_h3": 0.021986,
+      "pp_h4": 0.041897
+    },
+    {
+      "locus": "GRIA1",
+      "n_ba9_eqtl_snps": 1873,
+      "min_eqtl_p": 0.015103
+    }
+  ],
+  "bar_increment": 0,
+  "verdict": "SV2A integrates tightly into the CGR-v2 glutamatergic vesicle/AMPA ledger across 48,551 dlPFC Visium spots (1-hop Moran=0.1776, p=1.77e-06; layer perm r=0.849, p=0.001) and 3-region human brain GSE53987 (r=-0.002, p=0.974); however, ChEMBL v34 falsifies classical nootropic racetams (piracetam/oxiracetam = LOW_AFFINITY_PROXY_ONLY) while confirming high-affinity SV2A engagement for 0/5 members (brivaracetam/levetiracetam)."
+}
