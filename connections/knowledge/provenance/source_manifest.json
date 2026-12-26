@@ -1,73 +1,73 @@
 {
   "source_repository": "cheungngo/enter-conjectures",
-  "source_release": "v112.0.0",
+  "source_release": "v113.0.0",
   "source_commit": "2335aff066bd680611dbd6d2483b5f2d009164aa",
-  "grader_version": "v2.96.0",
-  "generated_utc": "2026-12-26T13:39:15Z",
+  "grader_version": "v2.97.0",
+  "generated_utc": "2026-12-26T14:21:45Z",
   "ingestion_mode": "full",
   "verification_status": "VERIFIED",
   "counts": {
-    "studies": 2165,
+    "studies": 2173,
     "suites": 102,
-    "drift_issues": 106
+    "drift_issues": 107
   },
   "artifacts": [
     {
       "role": "readme",
       "path": "README.md",
-      "sha256": "a29d705d4695b2226b82b914bcf3d74b08c1de81cbf272ff71c08dee16ca0cda",
-      "bytes": 94898
+      "sha256": "9c8686a768e6401f5576f0617e20a17c1390a9d4e3212a11f36c26711a3a4fca",
+      "bytes": 49914
     },
     {
       "role": "pyproject",
       "path": "pyproject.toml",
-      "sha256": "6936b46079d8eec959e4ff1261ce7258884d42ec88162fd90226c2a0ec0d90bf",
+      "sha256": "ec01baddd88aa7aade93b5692df0ff80d9a82b075c391a252176c62cfaa64e6c",
       "bytes": 1072
     },
     {
       "role": "study_grades",
-      "path": "results/grader/study_grades_2165.json",
-      "sha256": "dca4ba575d076d7eeded6eac57a0acba5577afbdfd076ec3d410f650bb968bd5",
-      "bytes": 2018329
+      "path": "results/grader/study_grades_2173.json",
+      "sha256": "0237e24f190d1c3fe89d92296aea52767460c4af8cc897acbf8b07f1153df145",
+      "bytes": 2025687
     },
     {
       "role": "finding_grades",
-      "path": "results/grader/finding_grades_all_2165_studies.json",
-      "sha256": "4b48c1fa0dbf16a954c923dd2ee57abc5378b3247ea41d40cf5fb02ac94063a8",
-      "bytes": 2133676
+      "path": "results/grader/finding_grades_all_2173_studies.json",
+      "sha256": "8407d10a094d626ab76a7876108f74f3471e388070502791fe2509e8ef842cc6",
+      "bytes": 2142808
     },
     {
       "role": "conjectures",
       "path": "results/grader/conjecture_hypothesis_grades_342.json",
-      "sha256": "5ce791f3d8f6fbd7d9cb386b6aff99e2834c6ba137b94408f64c6aef2c68c6a8",
+      "sha256": "be76823c58ae5929cf96b82ded356db87166b7bb9ba5fda43ca3d672f93c9fe1",
       "bytes": 274778
     },
     {
       "role": "atlas_targets",
       "path": "results/grader/atlas_v9_target_grades_29.json",
-      "sha256": "88699487c6378c139780985aebc98cd9be39e354c7218b46d121d4dd755be0d5",
+      "sha256": "f32a80220c8b46eef9e86e8d19e80122d3288ae1480a201b5e20d69caaa13967",
       "bytes": 30088
     },
     {
       "role": "drift_audit",
       "path": "results/grader/legacy_drift_audit.json",
-      "sha256": "b52ee2cf342e91a619734a59882b7b31bbaf32bb6b133db845be775d4fc21fd0",
-      "bytes": 151705
+      "sha256": "add4ce490bd18cf64a8a185d4c48f0085efe4c37337b485235cdaa1d4627b090",
+      "bytes": 153873
     },
     {
       "role": "grading_report",
       "path": "results/grader/GRADING_MASTER_REPORT.md",
-      "sha256": "9dde738919e52f2f7b90262775ec6241e56d40f56e5ce27e49bef436cee18b68",
-      "bytes": 118761
+      "sha256": "0eb70c3c35b4cdaad635a534c4e5fa81d5eb0586b33c7315f2c11becf45df00f",
+      "bytes": 119376
     }
   ],
   "discrepancies": [
     {
       "discrepancy_id": "SRC-DISC-002",
       "classification": "METADATA_CONFLICT",
-      "artifact": "study_grades_2165.json",
+      "artifact": "study_grades_2173.json",
       "reported": "TARGET_EC2026_RELEASE=v19.0.0",
-      "verified": "source_release=v112.0.0",
+      "verified": "source_release=v113.0.0",
       "severity": "LOW"
     },
     {

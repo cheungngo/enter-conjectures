@@ -1,17 +1,17 @@
 # ENTER-CONNECTIONS: Full Programme Overview Context Pack
 
 - **Upstream Repository:** `cheungngo/enter-conjectures`
-- **Upstream Release:** `v112.0.0`
+- **Upstream Release:** `v113.0.0`
 - **Upstream Commit:** `2335aff066bd680611dbd6d2483b5f2d009164aa`
-- **Grader Version:** `v2.96.0`
-- **Live Studies Indexed:** 2165 across 102 suites
-- **Atomic Claims:** 3427
-- **Canonical Entities:** 564
-- **Discovered Connections:** 465
+- **Grader Version:** `v2.97.0`
+- **Live Studies Indexed:** 2173 across 102 suites
+- **Atomic Claims:** 3439
+- **Canonical Entities:** 565
+- **Discovered Connections:** 468
 - **Detected Contradictions/Tensions:** 160
 - **Scientific Bridges & Insights:** 20
 - **Falsifiable Hypotheses:** 53
-- **Studies with Typed Missingness (`bot_MISS`):** 596
+- **Studies with Typed Missingness (`bot_MISS`):** 601
 
 ## Grounding Rules (ENTER-KIS 1.0)
 1. Cite exact `study_id`, `claim_id`, `connection_id`, or `tension_id` for every factual statement.

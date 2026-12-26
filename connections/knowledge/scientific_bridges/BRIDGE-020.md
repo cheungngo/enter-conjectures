@@ -1,6 +1,6 @@
 # BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ODC1
 
-- **Source Connection:** `CONN-00462` (`LINK-25`)
+- **Source Connection:** `CONN-00465` (`LINK-25`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.17` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 

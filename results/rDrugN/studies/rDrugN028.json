@@ -1,0 +1,106 @@
+{
+  "study_id": "rDrugN028",
+  "title": "SERT (SLC6A4) x HTR2A Genetic Epistasis & Pharmacogenomic Stratification for Psychedelic-Assisted Therapy",
+  "cluster": "Cluster C & D: Quarantined Pathway PRS (ADR-005), BIG40 Brain IDPs & PharmGKB Stratification",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "bar_increment": 0,
+  "quarantine_notice": "ADR-005 / INV-011: Pathway polygenic scores are strictly research-grade mechanistic instruments and do not certify individual clinical dosing.",
+  "packages_used": [
+    "enter_prs",
+    "enter_twas",
+    "enter_mr",
+    "enter_cell",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "EBI eQTL Catalogue R8 Brain cis-Regulatory Predictors (CommonMind DLPFC, GTEx BA9 & Hippocampus)",
+    "FinnGen R12 Severe/Hospitalized Mood Disorder & Broad MDD GWAS",
+    "Oxford BIG40 UK Biobank Brain Imaging GWAS: Right Frontal Medial Cortex (GCST90002500) & Brainstem Volume (GCST90002450, N=33,224)",
+    "PharmGKB Curated Clinical Pharmacogenomics Archive (5,186 clinical annotations; 258,539 relationships)",
+    "GSE80655 (N=281) & GSE53987 (N=205) Human Postmortem Brain Transcriptomic Epistasis Cohorts"
+  ],
+  "presynaptic_transport_prs_snps": 34,
+  "postsynaptic_receptor_prs_snps": 40,
+  "enter_prs_stacking_geometry": {
+    "component_names": [
+      "Presynaptic_Transport_PRS",
+      "Postsynaptic_5HT_Receptor_PRS",
+      "TrkB_Synaptic_Modifier"
+    ],
+    "condition_number": 3.8074174775956418,
+    "min_eigenvalue": 0.43996065954194846,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_CONDITIONED_WITHIN_MODEL",
+    "bar_increment": 0
+  },
+  "enter_prs_tv_loss_bound": 0.15,
+  "pharmgkb_serotonergic_receptor_transporter_annotations": 110,
+  "pharmgkb_extended_pgx_annotations": 558,
+  "top_pathway_prs_association": {
+    "pathway_prs_axis": "Presynaptic_Transport_SLC6A4_SLC18A2",
+    "quarantine_policy": "ADR-005_INV-011_PRE_CLINICAL_RESEARCH_ONLY",
+    "outcome_gwas": "BIG40_Brainstem_GCST90002450",
+    "n_matched_snps": 21,
+    "pathway_prs_z": 2.4556,
+    "pathway_prs_p": 0.014066217715705891,
+    "enter_mr_ivw_beta": 0.04649684008234787,
+    "enter_mr_ivw_p": 0.010233071534354656
+  },
+  "human_brain_epistasis_models": [
+    {
+      "cohort": "GSE80655_Human_CSTC_N281",
+      "n_samples": 281,
+      "n_donors": 281,
+      "interaction_pair": "SLC6A4_x_HTR2A",
+      "beta_SLC6A4": -0.0815,
+      "p_SLC6A4": 0.0026550237081720265,
+      "beta_receptor": 0.3969,
+      "p_receptor": 2.7601655985516102e-33,
+      "beta_epistasis_interaction": 0.0466,
+      "se_epistasis_interaction": 0.0343,
+      "p_epistasis_interaction": 0.17532614172398053
+    },
+    {
+      "cohort": "GSE80655_Human_CSTC_N281",
+      "n_samples": 281,
+      "n_donors": 281,
+      "interaction_pair": "SLC6A4_x_HTR1A",
+      "beta_SLC6A4": -0.0261,
+      "p_SLC6A4": 0.3806729641207859,
+      "beta_receptor": 0.3622,
+      "p_receptor": 8.259750268194922e-26,
+      "beta_epistasis_interaction": -0.0113,
+      "se_epistasis_interaction": 0.0531,
+      "p_epistasis_interaction": 0.8314533494112064
+    },
+    {
+      "cohort": "GSE53987_Human_Brain_N205",
+      "n_samples": 205,
+      "n_donors": 205,
+      "interaction_pair": "SLC6A4_x_HTR2A",
+      "beta_SLC6A4": 0.1333,
+      "p_SLC6A4": 1.3190201729024577e-08,
+      "beta_receptor": 0.0525,
+      "p_receptor": 0.08629950856549043,
+      "beta_epistasis_interaction": 0.0395,
+      "se_epistasis_interaction": 0.0401,
+      "p_epistasis_interaction": 0.3259731657431193
+    },
+    {
+      "cohort": "GSE53987_Human_Brain_N205",
+      "n_samples": 205,
+      "n_donors": 205,
+      "interaction_pair": "SLC6A4_x_HTR1A",
+      "beta_SLC6A4": -0.0519,
+      "p_SLC6A4": 0.6146345972497487,
+      "beta_receptor": 0.1018,
+      "p_receptor": 0.1957686223140711,
+      "beta_epistasis_interaction": 0.0875,
+      "se_epistasis_interaction": 0.0867,
+      "p_epistasis_interaction": 0.313771631854333
+    }
+  ],
+  "verdict": "Constructed ADR-005-quarantined Presynaptic Transport (34 cis-SNPs across SLC6A4/SLC18A2/TPH2) and Postsynaptic Receptor (40 cis-SNPs across HTR2A/HTR1A/HTR2C/HTR7) polygenic weight sets (enter_prs stacking geometry verified non-collinear; TV bound=0.150). Top pathway PRS association hits BIG40_Brainstem_GCST90002450 (Presynaptic_Transport_SLC6A4_SLC18A2, Z=2.4556, p=0.014066217715705891), complemented by 110 curated PharmGKB clinical annotations across SLC6A4/HTR2A/HTR1A/HTR2C/HTR7 (558 including CYP2D6/CYP2C19) explaining SERT-blockade attenuation of substituted tryptamines (DN-11)."
+}

@@ -7126,12 +7126,12 @@ def _extract_rev001e(repo: Path) -> List[StudyEvidenceInput]:
 
 
 def _extract_rdrugn(repo: Path) -> List[StudyEvidenceInput]:
-    """Extract all 21 Suite rDrugN (rDrugN_R1, v1.0.0) live multi-omic studies (rDrugN000-rDrugN020 across Preflight + Tracks A-F, ENTER-SIS 4.4 + ENTER-KIS 2.0)."""
+    """Extract all 29 Suite rDrugN (rDrugN_R1 + rDrugN_R2, v2.0.0) live multi-omic studies (rDrugN000-rDrugN028 across Wave-1 Preflight/Tracks A-F + Wave-2 Mechanistic Blueprint, ENTER-SIS 4.4 + ENTER-KIS 2.0)."""
     res_dir = repo / "results" / "rDrugN" / "studies"
     if not res_dir.is_dir():
         return []
     out: List[StudyEvidenceInput] = []
-    for i in range(21):
+    for i in range(29):
         sid = f"rDrugN{i:03d}"
         sp = res_dir / f"{sid}.json"
         if not sp.is_file():
@@ -7139,11 +7139,15 @@ def _extract_rdrugn(repo: Path) -> List[StudyEvidenceInput]:
         raw_txt = sp.read_text(encoding="utf-8")
         d = json.loads(raw_txt)
         verdict = str(d.get("verdict") or "")
-        # Grounded adjudication: preregistered refutations / bounded nulls
-        is_refuted = sid in {"rDrugN009", "rDrugN010", "rDrugN017"}
-        is_causal = sid in {"rDrugN002", "rDrugN003", "rDrugN006", "rDrugN016", "rDrugN017", "rDrugN019"}
+        rev_tag = "rDrugN_R2 v2.0.0" if i >= 21 else "rDrugN_R1 v1.0.0"
+        # Grounded adjudication: preregistered refutations / bounded nulls (R1: 009/010/017; R2: 022 0/100 constitutive coloc + null caffeine MR)
+        is_refuted = sid in {"rDrugN009", "rDrugN010", "rDrugN017", "rDrugN022"}
+        is_causal = sid in {
+            "rDrugN002", "rDrugN003", "rDrugN006", "rDrugN016", "rDrugN017", "rDrugN019",
+            "rDrugN021", "rDrugN022", "rDrugN023", "rDrugN024", "rDrugN026", "rDrugN027", "rDrugN028",
+        }
         is_gov = sid in {"rDrugN000", "rDrugN020"}
-        is_anc = sid in {"rDrugN011", "rDrugN018", "rDrugN019"}
+        is_anc = sid in {"rDrugN011", "rDrugN018", "rDrugN019", "rDrugN024", "rDrugN028"}
         bm_count = raw_txt.count("bot_MISS")
         has_bm = bm_count > 0
         title = str(d.get("title") or sid)[:140]
@@ -7157,7 +7161,7 @@ def _extract_rdrugn(repo: Path) -> List[StudyEvidenceInput]:
                 source_file=f"results/rDrugN/studies/{sid}.json",
                 raw_status="LIVE_COMPLETED",
                 outcome_class=outcome_cls,
-                raw_verdict=f"PASS (rDrugN_R1 v1.0.0, 11-Package enter-genomics Multi-Omic Suite, ENTER-SIS 4.4 + ENTER-KIS 2.0, outcome={outcome_cls})",
+                raw_verdict=f"PASS ({rev_tag}, 11-Package enter-genomics Multi-Omic Suite, ENTER-SIS 4.4 + ENTER-KIS 2.0, outcome={outcome_cls})",
                 legacy_study_grade=legacy_grade,
                 has_live_data=True,
                 has_bot_miss=has_bm,

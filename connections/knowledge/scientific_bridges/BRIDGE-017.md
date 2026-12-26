@@ -1,6 +1,6 @@
 # BRIDGE-017: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for NAMPT
 
-- **Source Connection:** `CONN-00457` (`LINK-25`)
+- **Source Connection:** `CONN-00460` (`LINK-25`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.35` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 

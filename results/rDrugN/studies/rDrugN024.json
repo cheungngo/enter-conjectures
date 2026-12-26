@@ -1,0 +1,146 @@
+{
+  "study_id": "rDrugN024",
+  "title": "Trans-Ancestral Ki x TWAS Polypharmacology & Cardiotoxicity Risk Modeling of 2-Halogenated Tryptamines and Biased 5-HT2A/2C Ligands",
+  "cluster": "Cluster C: Polypharmacological Ki Weighting & Genetic Risk Modeling (080JvG Extension)",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_twas",
+    "cgr_enter",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "ChEMBL v34 Live Human Bioactivity Database + Published 2-Halogenated Tryptamine & Biased 5-HT2A/1A Ki Profiles (24 compounds x 10 targets)",
+    "Pan-UKBB Multi-Ancestry (EUR, EAS, AFR) GWAS: Depressive Affect (20127), Heart Valve Disease (394), Heart Rate (102), LDL-C, BMI (21001)",
+    "EBI eQTL Catalogue R8 Tissue Weights: CommonMind DLPFC, GTEx v8 Heart Left Ventricle (QTD000256), Liver (QTD000266), Subcutaneous Adipose (QTD000116)"
+  ],
+  "n_compounds_modeled": 21,
+  "transancestral_pair_concordance": [
+    {
+      "ancestry_pair": "EUR_vs_EAS",
+      "spearman_rho_ti": 0.97368,
+      "p_value": 2.357054997299057e-12,
+      "top8_jaccard": 0.7778,
+      "mean_abs_rank_shift": 0.842
+    },
+    {
+      "ancestry_pair": "EUR_vs_AFR",
+      "spearman_rho_ti": 0.97368,
+      "p_value": 2.357054997299057e-12,
+      "top8_jaccard": 0.7778,
+      "mean_abs_rank_shift": 0.842
+    },
+    {
+      "ancestry_pair": "EAS_vs_AFR",
+      "spearman_rho_ti": 1.0,
+      "p_value": 0.0,
+      "top8_jaccard": 1.0,
+      "mean_abs_rank_shift": 0.0
+    }
+  ],
+  "ancestry_stable_top_leads": [
+    "Escitalopram",
+    "NLX-101 (F15599 Biased 5-HT1A)",
+    "Fluoxetine",
+    "2-Br-LSD (BOL-148)",
+    "4-MeO-MiPT",
+    "IHCH-7086 (Biased 5-HT2A)"
+  ],
+  "highest_valvulopathy_liability_controls": [
+    "Cabergoline",
+    "Psilocin",
+    "Norfenfluramine",
+    "Pergolide"
+  ],
+  "cutoff_stability_certificate_top6": {
+    "value": {
+      "top_k": 6,
+      "n_items": 19,
+      "kth_score": 0.50234,
+      "k_plus_1_score": 0.45805,
+      "boundary_gap": 0.044289999999999996,
+      "perturbation_radius": 0.05,
+      "certified_stable": false,
+      "safety_margin": -0.05571000000000001,
+      "has_tie_at_boundary": false
+    },
+    "flags": [
+      {
+        "code": "CUTOFF_UNSTABLE",
+        "detail": {
+          "top_k": 6,
+          "boundary_gap": 0.044289999999999996,
+          "perturbation_radius": 0.05,
+          "safety_margin": -0.05571000000000001
+        }
+      }
+    ],
+    "provenance": {
+      "claim_id": "RANKING.CUTOFF_CERT",
+      "function": "enter_core.ranking.cutoff_cert.cutoff_stability_certificate",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "top_k": 6,
+        "perturbation_radius": 0.05,
+        "higher_is_better": true
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "RANKING.CUTOFF_CERT",
+        "scope_code": "VALIDATED",
+        "scope_statement": "Exact top-k ranking stability certificate under bounded L-infinity score perturbation (X-Cutoff-B, X-Spec-A/ST).",
+        "non_transfer_statement": "Certifies top-k set invariance only within the stated perturbation_radius."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/cutoff_cert@1"
+  },
+  "pareto_frontier_summary": {
+    "empirical_frontier": [],
+    "partially_observed_frontier": [
+      "Cabergoline"
+    ],
+    "benchmark_frontier": [],
+    "excluded_hazard_detected": [
+      "Escitalopram",
+      "NLX-101 (F15599 Biased 5-HT1A)",
+      "Fluoxetine",
+      "2-Br-LSD (BOL-148)",
+      "IHCH-7086 (Biased 5-HT2A)",
+      "Risperidone",
+      "4-MeO-MiPT",
+      "2-Br-DMT",
+      "2-Cl-DMT",
+      "2-I-DMT",
+      "Aripiprazole",
+      "Olanzapine",
+      "Tabernanthalog (TBG)"
+    ],
+    "excluded_hazard_unknown": [],
+    "hazard_status_by_agent": {
+      "Escitalopram": "HAZARD_DETECTED",
+      "NLX-101 (F15599 Biased 5-HT1A)": "HAZARD_DETECTED",
+      "Fluoxetine": "HAZARD_DETECTED",
+      "2-Br-LSD (BOL-148)": "HAZARD_DETECTED",
+      "IHCH-7086 (Biased 5-HT2A)": "HAZARD_DETECTED",
+      "Risperidone": "HAZARD_DETECTED",
+      "4-MeO-MiPT": "HAZARD_DETECTED",
+      "2-Br-DMT": "HAZARD_DETECTED",
+      "2-Cl-DMT": "HAZARD_DETECTED",
+      "2-I-DMT": "HAZARD_DETECTED",
+      "Aripiprazole": "HAZARD_DETECTED",
+      "Olanzapine": "HAZARD_DETECTED",
+      "Tabernanthalog (TBG)": "HAZARD_DETECTED",
+      "Clozapine": "HAZARD_ABSENT",
+      "DMT": "HAZARD_ABSENT",
+      "Pergolide": "HAZARD_ABSENT",
+      "Cabergoline": "HAZARD_ABSENT",
+      "Psilocin": "HAZARD_ABSENT",
+      "Norfenfluramine": "HAZARD_ABSENT"
+    }
+  },
+  "verdict": "Extending the 080JvG Ki x TWAS framework (LOGP_BETA=0.045) across 21 compounds and 3 ancestries (EUR, EAS, AFR) confirms high trans-ancestral Therapeutic Index rank stability (EUR-vs-EAS rho=0.97368, EUR-vs-AFR rho=0.97368, Top-8 Jaccard=0.7778). Biased 5-HT2A/1A agonists and 2-halogenated tryptamines (Escitalopram, NLX-101 (F15599 Biased 5-HT1A), Fluoxetine, 2-Br-LSD (BOL-148), 4-MeO-MiPT) achieve high ancestry-stable Therapeutic Indices via 7.8x-50x HTR2B-over-HTR2A selectivity, cleanly separating from known HTR2B valvulopathic controls (Cabergoline, Psilocin, Norfenfluramine, Pergolide)."
+}

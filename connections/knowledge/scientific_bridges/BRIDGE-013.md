@@ -1,6 +1,6 @@
 # BRIDGE-013: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for NFKB1
 
-- **Source Connection:** `CONN-00459` (`LINK-25`)
+- **Source Connection:** `CONN-00462` (`LINK-25`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.43` | **Priority Score:** `74.45`
 - **Flags:** `NONE`
 

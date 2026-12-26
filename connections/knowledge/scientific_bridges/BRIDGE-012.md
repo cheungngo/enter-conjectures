@@ -1,6 +1,6 @@
 # BRIDGE-012: Data-Driven Bridge (LINK-20): Atlas v9 target NFKB1 (tier UNKNOWN) triangulated across 8 studies
 
-- **Source Connection:** `CONN-00417` (`LINK-20`)
+- **Source Connection:** `CONN-00420` (`LINK-20`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.43` | **Priority Score:** `75.05`
 - **Flags:** `NONE`
 

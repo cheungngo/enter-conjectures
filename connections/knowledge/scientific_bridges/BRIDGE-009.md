@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 138 across 73 suites (011C, 011D, 011E, 074D, 082A, 083D, 083E, 084C, 084D, 084E, 086S, 087G)
+- **Matched Live Studies:** 139 across 73 suites (011C, 011D, 011E, 074D, 082A, 083D, 083E, 084C, 084D, 084E, 086S, 087G)
 
 ## Summary
 Synthesizes cases where MR significance diverges from colocalization (PP.H3 vs PP.H4), establishing strict triangulation guardrails against LD-driven false causal claims.

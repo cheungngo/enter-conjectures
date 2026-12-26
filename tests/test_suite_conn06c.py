@@ -37,8 +37,8 @@ def test_conn06c_repo_versions_and_registry() -> None:
     import enter_conjectures
     from enter_conjectures_grader import __version__ as grader_version
 
-    _check(enter_conjectures.__version__ == "112.0.0", f"Expected repo v106.0.0, got {enter_conjectures.__version__}")
-    _check(grader_version == "2.96.0", f"Expected grader v2.90.0, got {grader_version}")
+    _check(enter_conjectures.__version__ == "113.0.0", f"Expected repo v106.0.0, got {enter_conjectures.__version__}")
+    _check(grader_version == "2.97.0", f"Expected grader v2.90.0, got {grader_version}")
     _check("CONN06C" in enter_conjectures.__suites__, "CONN06C missing from __suites__")
     _check(len(enter_conjectures.__suites__) == 102, f"Expected 96 suites, got {len(enter_conjectures.__suites__)}")
 
@@ -137,23 +137,23 @@ def test_conn06c_tables_figures_kg_claims_pr_and_docs() -> None:
 
 
 def test_conn06c_grader_v290_drift100_and_connections() -> None:
-    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_2165.csv")
-    _check(len(df_s) == 2165, f"Expected 1960 studies, got {len(df_s)}")
+    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_2173.csv")
+    _check(len(df_s) == 2173, f"Expected 1960 studies, got {len(df_s)}")
     c6c = df_s[df_s["suite"] == "CONN06C"]
     _check(len(c6c) == 9, f"Expected 9 CONN06C graded studies, got {len(c6c)}")
     _check((c6c["rigor_tier"] == "S1_GOLD").all(), "All 9 CONN06C studies must be S1_GOLD")
 
     drift = _load_strict_json(REPO_ROOT / "results" / "grader" / "legacy_drift_audit.json")
     items = drift.get("issues", [])
-    _check(len(items) == 106, f"Expected 100 drift records, got {len(items)}")
+    _check(len(items) == 107, f"Expected 100 drift records, got {len(items)}")
     d100 = [x for x in items if x.get("issue_id") == "DRIFT-100"]
     _check(len(d100) == 1 and d100[0].get("severity") == "RESOLVED", "DRIFT-100 missing or not RESOLVED")
 
     rm = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
-    _check("version: 112.0.0" in rm, "README.md YAML version != 106.0.0")
-    _check("total_studies: 2165" in rm, "README.md YAML total_studies != 1960")
+    _check("version: 113.0.0" in rm, "README.md YAML version != 106.0.0")
+    _check("total_studies: 2173" in rm, "README.md YAML total_studies != 1960")
     _check("total_suites: 102" in rm, "README.md YAML total_suites != 96")
     _check("## Suite `CONN06C`" in rm, "README.md missing Suite CONN06C section")
 
     prov = _load_strict_json(REPO_ROOT / "connections" / "knowledge" / "provenance.json")
-    _check(prov["counts"]["studies"] == 2165 and prov["counts"]["suites"] == 102, "Connections snapshot counts mismatch")
+    _check(prov["counts"]["studies"] == 2173 and prov["counts"]["suites"] == 102, "Connections snapshot counts mismatch")

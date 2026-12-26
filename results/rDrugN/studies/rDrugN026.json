@@ -1,0 +1,86 @@
+{
+  "study_id": "rDrugN026",
+  "title": "Lysosomal Ca2+ Signaling (TPCN1/TPCN2-NAADP Axis) as a Genetic Modifier of 5-HT2A-Mediated Neuroplasticity and Neurodegeneration",
+  "cluster": "Cluster B & D: Endolysosomal Ca2+ Channeling Across PD, AD, MDD, and SCZ",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_magma",
+    "enter_coloc",
+    "enter_mr",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "IPDGC Nalls et al. Parkinson's Disease GWAS (GCST009325, N=482,730) & FinnGen R12 PD (N=500,348)",
+    "FinnGen R12 Alzheimer's Disease & MDD GWAS + Pan-UKBB Schizophrenia GWAS",
+    "Multi-Cohort Brain Cortex & Substantia Nigra cis-eQTLs: CommonMind DLPFC (N=586), ROSMAP DLPFC (N=560), BrainSeq DLPFC (N=479), GTEx BA9 & Substantia Nigra (total N=1,914)"
+  ],
+  "metabrain_direct_download_status": "bot_MISS[METABRAIN_NL_HTTP_403_SUBSTITUTED_WITH_1914_DONOR_EBI_CORTEX_META]",
+  "gene_set_magma_enrichment": [
+    {
+      "disease_gwas": "IPDGC_Nalls2019_PD",
+      "n_genes_tested": 9,
+      "top_gene": "CD38",
+      "top_gene_min_p": 7.049e-14,
+      "enter_magma_naadp_set_acat_p": 3.1713520698417597e-13,
+      "enter_magma_leave_bst1_out_acat_p": 5.63882274207117e-13,
+      "enter_magma_witness_digest": "sha256:934e59efc85072923eba1462083cd9efeed66028666bc5aabdeb6e8a3ac28935"
+    },
+    {
+      "disease_gwas": "FinnGen_R12_PD",
+      "n_genes_tested": 9,
+      "top_gene": "HTR2A",
+      "top_gene_min_p": 5.13913e-05,
+      "enter_magma_naadp_set_acat_p": 0.0002310036131115134,
+      "enter_magma_leave_bst1_out_acat_p": 0.0002192548094332447,
+      "enter_magma_witness_digest": "sha256:e815921d78d1b1e0896aa8ca1f7cb1725557fd9c65a388ef9328f95580d60ed7"
+    },
+    {
+      "disease_gwas": "FinnGen_R12_AD",
+      "n_genes_tested": 9,
+      "top_gene": "LSM12",
+      "top_gene_min_p": 1.99761e-08,
+      "enter_magma_naadp_set_acat_p": 1.7787113082423645e-07,
+      "enter_magma_leave_bst1_out_acat_p": 1.5815966175614093e-07,
+      "enter_magma_witness_digest": "sha256:d3eac5a8b9ed140cd74b26b0efb2eff8c6a5770e787d9a0e1d2f2ccb892207af"
+    },
+    {
+      "disease_gwas": "FinnGen_R12_MDD",
+      "n_genes_tested": 9,
+      "top_gene": "LSM12",
+      "top_gene_min_p": 3.13964e-05,
+      "enter_magma_naadp_set_acat_p": 0.00011961116828146379,
+      "enter_magma_leave_bst1_out_acat_p": 0.00012575463891195682,
+      "enter_magma_witness_digest": "sha256:d36f4f90eca3486bdbfe4ea3aa509ae27ed634af9f6e083f8e432cc52fcd2ada"
+    },
+    {
+      "disease_gwas": "PanUKB_SCZ_295",
+      "n_genes_tested": 8,
+      "top_gene": "TPCN2",
+      "top_gene_min_p": 0.00019408858775927772,
+      "enter_magma_naadp_set_acat_p": 0.0004660722187184718,
+      "enter_magma_leave_bst1_out_acat_p": 0.0004288850763030094,
+      "enter_magma_witness_digest": "sha256:aa89fe04031d9c6a544da389ce57573a42a2d1b18e8676d845fae079905381cd"
+    }
+  ],
+  "n_coloc_evaluated": 176,
+  "n_coloc_pph4_ge_080": 4,
+  "n_coloc_pph4_ge_050": 5,
+  "top_coloc_hit": {
+    "gene_symbol": "CD38",
+    "brain_qtl_track": "CommonMind_DLPFC_ge",
+    "disease_gwas": "IPDGC_Nalls2019_PD",
+    "n_shared_snps": 1841,
+    "lead_rsid": "rs11724635",
+    "lead_qtl_f_stat": 42.63,
+    "pp_h3": 0.00405,
+    "pp_h4": 0.99595,
+    "wald_mr_beta": -0.39008,
+    "wald_mr_p": 1.2010471663734703e-13,
+    "wald_witness": "OK",
+    "tier": "H2_COLOC_ONLY"
+  },
+  "verdict": "The 9-gene NAADP-lysosomal Ca2+ axis (HTR2A, TPCN1, TPCN2, CD38, BST1, JPT2, LSM12, TFEB, MCOLN1) is overwhelmingly enriched for Parkinson's Disease heritability in both IPDGC Nalls 2019 (enter_magma ACAT p=3.1713520698417597e-13, driven by 4p15 BST1 min p=7.049e-14; leave-BST1-out ACAT p=5.63882274207117e-13) and FinnGen R12 PD (ACAT p=0.0002310036131115134). Across 176 cortical/nigral cis-eQTL colocalization pairs, top colocalization occurs at CD38 (CommonMind_DLPFC_ge x IPDGC_Nalls2019_PD, PP.H4=0.99595, Wald MR p=1.2010471663734703e-13)."
+}

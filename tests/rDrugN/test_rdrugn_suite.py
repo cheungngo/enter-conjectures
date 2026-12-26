@@ -173,8 +173,8 @@ def test_09_cross_species_s546a_and_human_sn_glp1r_walls() -> None:
 
 def test_10_figures_8_png_and_8_svg_valid() -> None:
     root = _results_root()
-    pngs = sorted((root / "figures").glob("Fig*.png"))
-    svgs = sorted((root / "figures").glob("Fig*.svg"))
+    pngs = sorted((root / "figures").glob("Fig*_Track*.png"))
+    svgs = sorted((root / "figures").glob("Fig*_Track*.svg"))
     _require(len(pngs) == 8, f"Expected 8 PNG figures, found {len(pngs)}")
     _require(len(svgs) == 8, f"Expected 8 SVG figures, found {len(svgs)}")
     for p in pngs:

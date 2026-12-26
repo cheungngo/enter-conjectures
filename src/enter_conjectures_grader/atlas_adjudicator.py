@@ -2320,4 +2320,32 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+    if (repo / "results" / "rDrugN" / "rDrugN_R2_Master_Summary.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-107",
+                severity="RESOLVED",
+                category="SUITE_RDRUGN_R2_WAVE2_8STUDY_EXTENSION_CACHE_STRIP_PATH_SCRUB_AND_GRADER_INTEGRATION",
+                affected_entity="Suite rDrugN Wave-2 (rDrugN_R2 v2.0.0, rDrugN021-rDrugN028 extending rDrugN000-rDrugN020 -> 29 unified studies; src/rdrugn2_suite/, notebooks/rDrugN021_rDrugN028_EnterGenomics_Suite.ipynb, results/rDrugN/SHA256_MANIFEST_rDrugN.json)",
+                source_artifact="results/rDrugN/SHA256_MANIFEST_rDrugN.json",
+                reported_value=(
+                    "Incoming rDrugN_R2_Results/ archive bundled a stale .pytest_cache/ directory (4 files); "
+                    "rDrugN021_rDrugN028_EnterGenomics_Suite.ipynb contained hardcoded /working_dir/c_6ac068ac5899e033/, /tmp/enter-conjectures, /tmp/rdrugn2_cache, /content/drive, and /content/work path leaks; "
+                    "rdrugn2_claims.jsonl lacked suite_id='rDrugN' and kis_version='2.0' fields and needed unification with R1 SHA256_MANIFEST_rDrugN.json."
+                ),
+                verified_value=(
+                    "8 Wave-2 mechanistic statistical-genomics studies (rDrugN021-rDrugN028: 799-gene LSD+NMN H3K27me3 synaptic regulon; 0/100 constitutive adenosine cis-eQTL PP.H4>=0.80 & null caffeine MR; "
+                    "4,986-spot dlPFC Visium HTR2A-GRM2 OR=2.325 vs HTR7-NTRK2 OR=6.173; EUR/EAS/AFR 080JvG Ki x TWAS rho=0.9737 with INV-001 HTR2B quarantine; 486-brain PFC WGCNA + LINCS L1000 neuroplastogen separation; "
+                    "4-cohort brain CD38 x IPDGC PD colocalization PP.H4=0.846-0.996; ENCODE AP-1/H3K27me3 + FOS Pain x MDD PP.H4=0.576; ADR-005 Presynaptic Transport PRS x BIG40 Brainstem Z=+2.46 & 110 PharmGKB annotations) "
+                    "merged cleanly with R1 into 29 unified Suite rDrugN studies (29/29 S1_GOLD, 25 A+ / 4 D with grounded D on rDrugN022), 131 tri-schema ENTER-SHA256-MANIFEST/2.0 sealed artifacts, 37 ENTER-KIS 2.0 claims, "
+                    "8 new CONN-RDN-010..017 edges, scrubbed notebook, and enter-conjectures-grader v2.97.0 (2,173 studies / 102 suites)."
+                ),
+                resolution_in_grader=(
+                    "Extends Suite rDrugN in-place from 21 to 29 studies (2,173 total studies across 102 suites) with stripped .pytest_cache, zero path leaks, -O-safe tests/rDrugN/test_rdrugn2_suite.py, "
+                    "and grounded S1_GOLD x D bounded-null adjudication on rDrugN022."
+                ),
+            )
+        )
+
     return issues

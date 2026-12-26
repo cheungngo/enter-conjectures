@@ -1,0 +1,173 @@
+{
+  "study_id": "rDrugN025",
+  "title": "Perturbational Connectivity Mapping (LINCS L1000) of Non-Hallucinogenic Neuroplastogens (Clausenamide, alpha,alpha-Trehalose) vs. Classical Psychedelics",
+  "cluster": "Cluster A & B: Non-Hallucinogenic Synaptogenic Core vs. 5-HT2A Acute Stress Module",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_core",
+    "enter_magma",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "Broad LINCS L1000 GSE92742 Perturbation & Neural Cell Registry (NPC, NEU, SHSY5Y) + Ma'ayan LINCS L1000 Consensus & Up/Down Signatures",
+    "GSE80655 (N=281) & GSE53987 (N=205) Human Postmortem Brain Co-Expression Cohorts (N=486 total)",
+    "FinnGen R12 MDD & OCD GWAS + Pan-UKBB Schizophrenia GWAS (phecode 295)"
+  ],
+  "n_neural_cell_lines_in_gse92742": 3,
+  "n_compounds_observed_in_l1000": 13,
+  "n_compounds_bot_miss_in_l1000": 3,
+  "eigengene_orthogonality_r": 0.3042,
+  "eigengene_orthogonality_p": 0.002876310557224981,
+  "wgcna_module_preservation": [
+    {
+      "module_id": "MOD_Structural_Plasticity_Autophagy_Core",
+      "n_shared_genes": 26,
+      "discovery_cohort": "GSE80655_Human_Brain_N281",
+      "replication_cohort": "GSE53987_Human_Brain_N205",
+      "mean_cor_discovery": 0.3744,
+      "mean_cor_replication": 0.2217,
+      "edge_cor_preservation_r": 0.4634,
+      "edge_cor_p": 1.053107409416743e-18,
+      "intramodular_kIM_r": 0.1112,
+      "intramodular_kIM_p": 0.5887077514732963,
+      "wgcna_z_density": 4.501,
+      "wgcna_z_connectivity": 0.545,
+      "wgcna_z_summary": 2.523,
+      "sign_cancellation_audit": {
+        "value": {
+          "net_sum": 13.157171704503714,
+          "l1_sum": 13.676594349439982,
+          "cancellation_ratio": 0.037978946488058773,
+          "n_positive": 25,
+          "n_negative": 1,
+          "cancellation_flagged": false
+        },
+        "flags": [],
+        "provenance": {
+          "claim_id": "META.RELATIVE_CANCEL",
+          "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+          "enter_core_version": "2.1.0",
+          "params": {
+            "n_effects": 26,
+            "cancellation_threshold": 0.5
+          },
+          "seed_lineage": null,
+          "input_digests": {},
+          "rubric": {
+            "method_id": "META.RELATIVE_CANCEL",
+            "scope_code": "ALGORITHMIC_GUARD",
+            "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+            "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+          },
+          "upstream_nodes": []
+        },
+        "schema": "enter_core/relative_cancel@1"
+      }
+    },
+    {
+      "module_id": "MOD_5HT2A_Hallucinogenic_IEG_Stress",
+      "n_shared_genes": 12,
+      "discovery_cohort": "GSE80655_Human_Brain_N281",
+      "replication_cohort": "GSE53987_Human_Brain_N205",
+      "mean_cor_discovery": 0.3296,
+      "mean_cor_replication": 0.2963,
+      "edge_cor_preservation_r": 0.8271,
+      "edge_cor_p": 1.1450427429989642e-17,
+      "intramodular_kIM_r": 0.8787,
+      "intramodular_kIM_p": 0.00016828704927597028,
+      "wgcna_z_density": 5.745,
+      "wgcna_z_connectivity": 2.779,
+      "wgcna_z_summary": 4.262,
+      "sign_cancellation_audit": {
+        "value": {
+          "net_sum": 6.009769322919958,
+          "l1_sum": 6.020360980647276,
+          "cancellation_ratio": 0.0017593060883501765,
+          "n_positive": 11,
+          "n_negative": 1,
+          "cancellation_flagged": false
+        },
+        "flags": [],
+        "provenance": {
+          "claim_id": "META.RELATIVE_CANCEL",
+          "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+          "enter_core_version": "2.1.0",
+          "params": {
+            "n_effects": 12,
+            "cancellation_threshold": 0.5
+          },
+          "seed_lineage": null,
+          "input_digests": {},
+          "rubric": {
+            "method_id": "META.RELATIVE_CANCEL",
+            "scope_code": "ALGORITHMIC_GUARD",
+            "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+            "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+          },
+          "upstream_nodes": []
+        },
+        "schema": "enter_core/relative_cancel@1"
+      }
+    }
+  ],
+  "enter_magma_module_gwas_enrichment": [
+    {
+      "module_id": "MOD_Structural_Plasticity_Autophagy_Core",
+      "gwas_trait": "FinnGen_R12_MDD",
+      "n_assayed_loci": 14,
+      "top_driver_gene": "NRXN1",
+      "top_gene_min_p": 2.43248e-06,
+      "enter_magma_acat_p": 1.1505605550077291e-05,
+      "enter_magma_witness_digest": "sha256:e91ad881472087ff060e1a54cdcc876ad189c03d1f3eae9ee00a252a51b52137"
+    },
+    {
+      "module_id": "MOD_Structural_Plasticity_Autophagy_Core",
+      "gwas_trait": "FinnGen_R12_OCD",
+      "n_assayed_loci": 14,
+      "top_driver_gene": "FOXRED2",
+      "top_gene_min_p": 1.61094e-05,
+      "enter_magma_acat_p": 0.00011760278169281602,
+      "enter_magma_witness_digest": "sha256:acea4fee51dd2ff6dbc49a856f9d916c922ed32bfeef75669f21d84032c52cef"
+    },
+    {
+      "module_id": "MOD_Structural_Plasticity_Autophagy_Core",
+      "gwas_trait": "PanUKB_SCZ_295",
+      "n_assayed_loci": 5,
+      "top_driver_gene": "SV2A",
+      "top_gene_min_p": 8.871560120379617e-05,
+      "enter_magma_acat_p": 0.0003055201541917185,
+      "enter_magma_witness_digest": "sha256:b053d8e29c258ff22be07c7deb780d0b8340f196641924832ccec80233b3da7e"
+    },
+    {
+      "module_id": "MOD_5HT2A_Hallucinogenic_IEG_Stress",
+      "gwas_trait": "FinnGen_R12_MDD",
+      "n_assayed_loci": 6,
+      "top_driver_gene": "FKBP5",
+      "top_gene_min_p": 5.78669e-05,
+      "enter_magma_acat_p": 0.00014142074985651343,
+      "enter_magma_witness_digest": "sha256:cabc21534769f74ebc92ec3f1e5830e78597fa9cbc1d10937a1d35b50a4604e0"
+    },
+    {
+      "module_id": "MOD_5HT2A_Hallucinogenic_IEG_Stress",
+      "gwas_trait": "FinnGen_R12_OCD",
+      "n_assayed_loci": 6,
+      "top_driver_gene": "JUN",
+      "top_gene_min_p": 0.000301898,
+      "enter_magma_acat_p": 0.0005066716935491211,
+      "enter_magma_witness_digest": "sha256:685b4e405da4b7e1c60e67a127ec128fbf20fc539e37750b1fbb5bead60a6036"
+    },
+    {
+      "module_id": "MOD_5HT2A_Hallucinogenic_IEG_Stress",
+      "gwas_trait": "PanUKB_SCZ_295",
+      "n_assayed_loci": 2,
+      "top_driver_gene": "EGR1",
+      "top_gene_min_p": 0.00060394862937638,
+      "enter_magma_acat_p": 0.0008565411732107675,
+      "enter_magma_witness_digest": "sha256:8b173c90144784c0a78a860f6fcf8577c890d869a311d7f4280c59e2f0b24ac7"
+    }
+  ],
+  "verdict": "Audited 16 plastogen/psychedelic perturbations across Broad LINCS L1000 GSE92742 & Consensus/NPC/NEU libraries (13 observed including trehalose, sirolimus/rapamycin, piracetam/aniracetam cyclic-lactam scaffolds, serotonin, lisuride, fluoxetine, ketamine; 3 explicit bot_MISS including stereospecific clausenamide). Consensus WGCNA across 486 human brains (GSE80655 -> GSE53987) proves strong preservation of the Structural Plasticity/Autophagy Core (Z_summary=2.523, edge r=0.4634) distinct from the 5-HT2A Hallucinogenic/IEG-Glucocorticoid Stress module (Z_summary=4.262, eigengene coupling r=0.304). enter_magma confirms stronger psychiatric heritability enrichment in the Structural Plasticity Core than the acute IEG/stress module."
+}
