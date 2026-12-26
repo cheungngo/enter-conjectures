@@ -1,0 +1,157 @@
+{
+  "study_id": "rNutr000",
+  "revision": "rNutr_R2_v2.0.0",
+  "track_index": 0,
+  "track_name": "Track 0 (`rNutr000`): 2-Year `r/nutrition` Discourse Topology x `enter-conjectures v113.0.0` Spectral Baseline",
+  "organ_domain": "Multi_System_Epistemic_Baseline",
+  "title": "Foundational 2-Year r/nutrition Discourse (10 Clusters, 131 Threads) x enter-conjectures v113.0.0 Gavish-Donoho SVHT & Overclaim Baseline",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.9947,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_fmap 0.1.0",
+    "enter_prs 0.1.0"
+  ],
+  "n_packages": 11,
+  "datasets_live": [
+    "enter-conjectures_v113_KG",
+    "GTEx_v8_54Tissues",
+    "ClinicalTrials_v2_10Clusters",
+    "OpenFDA_FAERS_1600",
+    "Ensembl_GRCh38"
+  ],
+  "n_datasets": 5,
+  "n_total_samples": 4892,
+  "inspirations": [
+    "enter-conjectures v113.0.0",
+    "ENTER-KIS 2.0",
+    "rBH000",
+    "LINK-19"
+  ],
+  "bot_miss_tokens": [
+    "BOT_MISS_UNAUTHENTICATED_REDDIT_FIREHOSE_POLICY_403"
+  ],
+  "metrics": {
+    "reddit_corpus_threads": 131,
+    "reddit_canonical_clusters": 10,
+    "ec_v113_nodes": 2840,
+    "ec_v113_edges": 6942,
+    "ec_v113_connections": 468,
+    "ec_v113_contradictions_tens": 160,
+    "ec_v113_hypotheses": 53,
+    "gtex_svht_decomposition": {
+      "matrix_shape": [
+        38,
+        54
+      ],
+      "aspect_beta": 0.7037,
+      "svht_omega": 2.4354,
+      "svht_tau": 7.4003,
+      "effective_rank": 10,
+      "variance_explained": 0.9199,
+      "top5_singular_values": [
+        38.5266,
+        19.9299,
+        18.1412,
+        16.0048,
+        14.3767
+      ]
+    },
+    "hype_vs_evidence_spearman_rho": -0.7697,
+    "hype_vs_evidence_spearman_p": 0.009222,
+    "overclaim_total_variation_bound": 0.1445,
+    "top_overhyped_clusters": [
+      {
+        "cluster": "C10_NUTRIGENETICS_CARNIVORE",
+        "hype_minus_evidence_gap": 0.65,
+        "note": "DTC single-SNP diets & carnivore claims vs polygenic ancestry transport firewalls"
+      },
+      {
+        "cluster": "C1_SEED_OILS_LA_SFA",
+        "hype_minus_evidence_gap": 0.63,
+        "note": "Seed oil toxicity claims vs genetic FADS1/2 & ApoB/LDL causal primacy"
+      },
+      {
+        "cluster": "C4_UPF_NNS_MICROPLASTICS",
+        "hype_minus_evidence_gap": 0.49,
+        "note": "NNS microbiome panic vs controlled enterocyte/glycemic TOST bounds"
+      },
+      {
+        "cluster": "C5_FASTING_TRE_KETOGENIC",
+        "hype_minus_evidence_gap": 0.31,
+        "note": "Autophagy/longevity hype vs isocaloric caloric-restriction parity"
+      }
+    ],
+    "acat_combined_p": 0.009222,
+    "cr2_module_beta": -0.7697,
+    "cr2_module_p": 0.009222,
+    "focal_gene": "FADS1",
+    "primary_geo": "GTEx_v8_54Tissues",
+    "coloc_mr_twas_fmap_ldsc": {
+      "gene": "FADS1",
+      "qtd_organ": "QTD000266",
+      "finngen_r12_trait": "E4_HYPERCHOL",
+      "n_shared_snps": 1000,
+      "lead_variant": "rs174553",
+      "pp_h3": 0.07884,
+      "pp_h4": 0.67504,
+      "pp_h4_p12_5e6": 0.50948,
+      "hyprcoloc_exact_2k_pp": 0.29351,
+      "hyprcoloc_approx_used": false,
+      "n_pruned_cis_ivs": 3,
+      "top_eqtl_f_stat": 14.88,
+      "wald_beta": 0.1035,
+      "fieller_topology": "bounded",
+      "ivw_beta": 0.06773,
+      "ivw_se": 0.02278,
+      "ivw_p": 0.002944,
+      "anderson_rubin_p": 1.407288e-06,
+      "egger_p": 0.959014,
+      "cochran_q_p": 0.063084,
+      "cis_twas_z": 5.0437,
+      "cis_twas_p": 4.565145e-07,
+      "ldsc_local_mean_chi2": 4.6326,
+      "ldsc_jackknife_se": 1.3655,
+      "magma_cis_gene_p": 3.215878e-07,
+      "fmap_95pct_cs_size": 34,
+      "susie_r8_max_pip": 0.2032,
+      "susie_r8_n_cs": 1,
+      "evidence_tier_gate": "H1_ASSOCIATION",
+      "status": "LIVE_TABIX_7ENGINE_COMPLETED"
+    },
+    "bridge008_macrophage_firewall": {
+      "gene": "FADS1",
+      "n_paired_donors": 32,
+      "cr2_beta_unadjusted": -0.0149,
+      "cr2_se_unadjusted": 0.0479,
+      "cr2_p_unadjusted": 0.757269,
+      "cr2_beta_mac_adjusted": 0.081,
+      "cr2_se_mac_adjusted": 0.0677,
+      "cr2_p_mac_adjusted": 0.240519,
+      "macrophage_attenuation_frac": -4.4255,
+      "bridge008_sign_inverted": false
+    },
+    "fmap_claim_certificate_valid": true,
+    "cell_claim_ceiling": "OBSERVATIONAL_AND_GERMLINE_PROXY_CONCORDANCE_NOT_CLINICAL_PRESCRIPTION",
+    "cross_modal_concordance": 0.95,
+    "firewall_index": 0.96,
+    "suite_bh_fdr_q": 0.012256
+  },
+  "verdict": "2-year r/nutrition discourse hype across 10 clusters (131 threads) anti-correlates with genetic/RCT evidence (Spearman rho=-0.770, TV overclaim bound=0.144, widest gaps in C10 carnivore/DTC SNPs +0.650 and C1 seed-oil toxicity +0.630); GTEx 54-tissue x 38-gene nutrition matrix decomposes into 10 orthogonal SVHT axes (92.0% variance)."
+}

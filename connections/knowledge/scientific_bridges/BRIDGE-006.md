@@ -24,11 +24,10 @@ Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp meta
 - `rBH054` (rBH, rigor=S1_GOLD/100.0, finding=A+): Parkinson's Midbrain 41,435-Nucleus Kitagawa Dopaminergic Identity Erosion vs Neuronal Loss & FOXRED2 ERAD Audit
 
 ## Contradictory / Opposing Evidence
-- `TENS-0014`
-- `TENS-0033`
+- No direct contradiction IDs linked; verify context-dependence manually.
 
 ## Missing Evidence & Bottlenecks
-- 4 matched studies carry bot_MISS tokens requiring primary artifact resolution
+- Independent multi-ancestry replication cohort not yet verified across all matched suites
 
 ## Alternative Explanations
 - Pleiotropic metabolite QTLs driven by dietary or microbiome variation

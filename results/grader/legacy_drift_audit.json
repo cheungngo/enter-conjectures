@@ -1,5 +1,5 @@
 {
-  "grader_version": "2.103.0",
+  "grader_version": "2.104.0",
   "governance": {
     "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": true,
@@ -11,13 +11,13 @@
     "TWO_AXIS_DECOUPLING": true,
     "TARGET_EC2026_RELEASE": "v19.0.0"
   },
-  "generated_utc": "2026-12-26T16:45:34Z",
-  "n_studies": 2526,
+  "generated_utc": "2026-12-26T17:02:34Z",
+  "n_studies": 2527,
   "n_new_v11_v16_studies": 1482,
-  "n_findings": 2526,
+  "n_findings": 2527,
   "n_conjecture_hypotheses": 342,
   "n_atlas_targets": 29,
-  "n_legacy_drift_issues": 113,
+  "n_legacy_drift_issues": 114,
   "issues": [
     {
       "issue_id": "DRIFT-01",
@@ -1148,6 +1148,16 @@
       "verified_value": "Extended Suite rOnc in-place to 41 unified studies (rOnc000-rOnc040) across 152 deduplicated public dataset streams and 11/11 enter-genomics packages; normalized 41 ENTER-KIS 2.0 claims into results/rOnc/rOnc_enter_connections_claims.jsonl; sealed 138 unified artifacts under quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0; upgraded tests/rOnc/test_ronc_w2_suite.py for offline -O-safe execution (0 bare asserts, 0 path leaks); decoupled grading confirmed 41/41 S1_GOLD (33 A+, 4 A, 1 B, 3 D; Wave-2: 18 A+, 1 A [rOnc025], 1 D [rOnc039 falsification]) with 2-Wave LOWO-CV Brier=0.00410 and LINK-19 P@5=P@10=100%.",
       "severity": "RESOLVED",
       "resolution_in_grader": "Graded all 41 unified Suite rOnc studies (rOnc000-rOnc040) under decoupled two-axis rigor/finding rules: 41/41 S1_GOLD (33 A+, 4 A, 1 B, 3 D) with rOnc039 Tier D falsification and rOnc025/rOnc034 typed bot_MISS preserved."
+    },
+    {
+      "issue_id": "DRIFT-114",
+      "category": "SUITE_RNUTR_R2_101STUDY_IN_PLACE_UPGRADE_AND_DECOUPLED_GRADING",
+      "affected_entity": "Suite rNutr (rNutr_R2 v2.0.0, 101 studies rNutr000-rNutr100 upgrading rNutr_R1 in-place; src/suite_rnutr/, results/rNutr/ENTER_SHA256_MANIFEST.json)",
+      "source_artifact": "results/rNutr/rNutr_R2_000_100_Master_Results.json",
+      "reported_value": "Incoming rNutr_R2 v2.0.0 bundle added foundational rNutr000 and upgraded rNutr001-rNutr100 with 21 fully hydrated human GEO cohorts (N=2,162 biopsies, 0 METADATA_ONLY), 51/51 live Tabix EBI eQTL Catalogue R8 x FinnGen R12 loci, 1,600 element-wise FAERS True-PS reports, 202-claim dual LOTO/LODO-CV (Brier=0.08371, AUROC=0.9749), and 20-bridge LINK-19 validation (P@10=100%), while self-labeling all 101/101 studies Tier A+.",
+      "verified_value": "Upgraded Suite rNutr in-place to 101 unified studies (rNutr000-rNutr100) across 11/11 enter-genomics packages; normalized 101 ENTER-KIS 2.0 claims into results/rNutr/rNutr_enter_connections_claims.jsonl; sealed 130 unified artifacts under quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0; and applied decoupled two-axis grading: 101/101 S1_GOLD methodological rigor, with empirical findings honestly calibrated to 57 Tier A+ (BH FDR<0.05 & BRIDGE-008 clean; up from 29 in R1), 32 Tier B (BH FDR<0.05 but BRIDGE-008 macrophage-composition sign flip in GSE43292), and 12 Tier D (BH FDR>=0.05 bounded nulls), with 9 live Tabix colocalized studies flagged is_causal_genetics=True (SORT1 PP.H4=0.9972, MCM6 PP.H4=0.9911).",
+      "severity": "RESOLVED",
+      "resolution_in_grader": "Upgraded _extract_rnutr in extractors.py to ingest rNutr_R2_000_100_Master_Results.json (101 studies rNutr000-rNutr100), preserving decoupled A+/B/D empirical calibration instead of rubber-stamping 101/101 A+, and logged DRIFT-114 in v2.104.0."
     }
   ]
 }

@@ -25,15 +25,15 @@ Synthesizes mitochondrial translation, OXPHOS reserve, and bioenergetic resilien
 
 ## Contradictory / Opposing Evidence
 - `TENS-0005`
-- `TENS-0041`
-- `TENS-0056`
-- `TENS-0057`
+- `TENS-0038`
+- `TENS-0053`
+- `TENS-0054`
+- `TENS-0058`
 - `TENS-0061`
-- `TENS-0064`
-- `TENS-0077`
-- `TENS-0084`
-- `TENS-0131`
-- `TENS-0145`
+- `TENS-0074`
+- `TENS-0081`
+- `TENS-0128`
+- `TENS-0142`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

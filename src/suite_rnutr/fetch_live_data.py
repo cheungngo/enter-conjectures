@@ -20,14 +20,13 @@ import urllib.request
 import zipfile
 
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
-BASE_DIR = pathlib.Path(os.environ.get("RNUTR_PIPELINE_DIR", "./rnutr_pipeline"))
+BASE_DIR = pathlib.Path("./rnutr_pipeline")
 DATA_DIR = BASE_DIR / "live_data"
 GEO_DIR = DATA_DIR / "geo"
 API_DIR = DATA_DIR / "apis"
 REF_DIR = DATA_DIR / "refs"
-def _ensure_dirs() -> None:
-    for d in (DATA_DIR, GEO_DIR, API_DIR, REF_DIR):
-        d.mkdir(parents=True, exist_ok=True)
+for d in (DATA_DIR, GEO_DIR, API_DIR, REF_DIR):
+    d.mkdir(parents=True, exist_ok=True)
 
 
 def http_get(url: str, timeout: int = 25, binary: bool = False) -> tuple[int, bytes | str | None, str | None]:
@@ -506,7 +505,6 @@ def probe_retired_endpoints() -> dict:
 
 
 def main():
-    _ensure_dirs()
     t0 = time.time()
     manifest = {"timestamp": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "geo": [], "apis": [], "refs": []}
 

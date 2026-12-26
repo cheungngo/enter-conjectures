@@ -1,7 +1,7 @@
 # BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene SLC1A3 converges across 5 suites (5 studies)
 
 - **Source Connection:** `CONN-00044` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.05` | **Priority Score:** `78.25`
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary

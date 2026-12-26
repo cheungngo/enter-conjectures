@@ -1,25 +1,25 @@
-# BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene ABAT converges across 11 suites (14 studies)
+# BRIDGE-014: Data-Driven Bridge (LINK-20): Atlas v9 target ORAI1 (tier UNKNOWN) triangulated across 36 studies
 
-- **Source Connection:** `CONN-00001` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.88` | **Priority Score:** `78.25`
-- **Flags:** `NONE`
+- **Source Connection:** `CONN-00475` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.2` | **Priority Score:** `79.55`
+- **Flags:** `HUB_PENALIZED`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ABAT across 11 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ORAI1 across 14 suites.
 
 ## Supporting Studies
-- `107AvA` (107A)
-- `107BvV` (107B)
-- `107BvX` (107B)
-- `CONN05CvD` (CONN05C)
-- `CONN05CvF` (CONN05C)
-- `CONN05CvG` (CONN05C)
-- `CONN06vE` (CONN06)
-- `REV001EvE` (REV001E)
-- `rBH038` (rBH)
-- `rHMed001` (rHMed)
-- `rHerbs011` (rHerbs)
-- `rNutr085` (rNutr)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN01Bv0` (CONN01B)
+- `CONN01BvA` (CONN01B)
+- `CONN01BvB` (CONN01B)
+- `CONN01BvC` (CONN01B)
+- `CONN01BvD` (CONN01B)
+- `CONN01BvE` (CONN01B)
+- `CONN01BvF` (CONN01B)
+- `CONN01BvG` (CONN01B)
+- `CONN01BvH` (CONN01B)
+- `CONN01BvH_R2` (CONN01B)
+- `CONN01BvI` (CONN01B)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

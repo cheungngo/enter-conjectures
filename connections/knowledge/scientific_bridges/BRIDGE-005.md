@@ -25,10 +25,10 @@ Integrates sex-stratified bioenergetic divergence, XCI escape genes, and estroge
 
 ## Contradictory / Opposing Evidence
 - `TENS-0013`
-- `TENS-0046`
-- `TENS-0066`
-- `TENS-0091`
-- `TENS-0092`
+- `TENS-0043`
+- `TENS-0063`
+- `TENS-0088`
+- `TENS-0089`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

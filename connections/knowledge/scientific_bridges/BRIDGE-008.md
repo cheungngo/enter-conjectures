@@ -24,16 +24,16 @@ Documents recurring bulk-tissue differential-expression signals that attenuate o
 - `087GvC` (087G, rigor=S1_GOLD/100.0, finding=A+): FTD-MDD Architecture, LTP Triad Decomposition (GSE13162) & Seven-Trait GenomicSEM Precision Gate
 
 ## Contradictory / Opposing Evidence
+- `TENS-0045`
+- `TENS-0046`
+- `TENS-0047`
 - `TENS-0048`
 - `TENS-0049`
-- `TENS-0050`
-- `TENS-0051`
-- `TENS-0052`
+- `TENS-0053`
+- `TENS-0054`
+- `TENS-0055`
 - `TENS-0056`
 - `TENS-0057`
-- `TENS-0058`
-- `TENS-0059`
-- `TENS-0060`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

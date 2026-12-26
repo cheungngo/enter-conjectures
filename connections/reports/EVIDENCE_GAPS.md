@@ -1,7 +1,7 @@
 # Evidence Gaps & Typed Missingness Report
 
-- **Studies with `bot_MISS` tokens:** 739
-- **Total `bot_MISS` tokens:** 1360
+- **Studies with `bot_MISS` tokens:** 642
+- **Total `bot_MISS` tokens:** 1247
 - **Zero-imputation count:** 0 (strictly prohibited by `KIS-02`)
 
 | Study ID | Suite | `bot_MISS` Count | Zero Imputed |

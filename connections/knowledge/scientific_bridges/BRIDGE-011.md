@@ -1,7 +1,7 @@
 # BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene ESR1 converges across 4 suites (7 studies)
 
 - **Source Connection:** `CONN-00015` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.25` | **Priority Score:** `75.25`
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.5` | **Priority Score:** `75.25`
 - **Flags:** `NONE`
 
 ## Summary

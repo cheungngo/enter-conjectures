@@ -24,16 +24,16 @@ Connects genetically prioritized Atlas v9 targets with openFDA FAERS disproporti
 - `083DvG` (083D, rigor=S1_GOLD/100.0, finding=A+): OpenFDA FAERS/CAERS/SPL, CT.gov v2 True-Denominator AEs, DDInter & Norén Omega DDI Audit
 
 ## Contradictory / Opposing Evidence
-- `TENS-0053`
-- `TENS-0060`
-- `TENS-0065`
+- `TENS-0050`
+- `TENS-0057`
+- `TENS-0062`
+- `TENS-0063`
 - `TENS-0066`
-- `TENS-0069`
-- `TENS-0084`
-- `TENS-0102`
-- `TENS-0108`
-- `TENS-0109`
-- `TENS-0114`
+- `TENS-0081`
+- `TENS-0099`
+- `TENS-0105`
+- `TENS-0106`
+- `TENS-0111`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

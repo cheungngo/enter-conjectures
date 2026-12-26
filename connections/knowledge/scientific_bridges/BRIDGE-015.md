@@ -1,23 +1,25 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene STMN2 converges across 10 suites (10 studies)
+# BRIDGE-015: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ORAI1
 
-- **Source Connection:** `CONN-00048` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.78` | **Priority Score:** `78.25`
-- **Flags:** `NONE`
+- **Source Connection:** `CONN-00520` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.2` | **Priority Score:** `78.95`
+- **Flags:** `HUB_PENALIZED`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:STMN2 across 10 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ORAI1 across 14 suites.
 
 ## Supporting Studies
-- `110DvC` (110D)
-- `110EvAA` (110E)
-- `110FvJ` (110F)
-- `110HvK` (110H)
-- `CONN04BvA` (CONN04B)
-- `CONN04vB` (CONN04)
-- `REV002CvW` (REV002C)
-- `rBH052` (rBH)
-- `rHMed012` (rHMed)
-- `rHerbs098` (rHerbs)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN01Bv0` (CONN01B)
+- `CONN01BvA` (CONN01B)
+- `CONN01BvB` (CONN01B)
+- `CONN01BvC` (CONN01B)
+- `CONN01BvD` (CONN01B)
+- `CONN01BvE` (CONN01B)
+- `CONN01BvF` (CONN01B)
+- `CONN01BvG` (CONN01B)
+- `CONN01BvH` (CONN01B)
+- `CONN01BvH_R2` (CONN01B)
+- `CONN01BvI` (CONN01B)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

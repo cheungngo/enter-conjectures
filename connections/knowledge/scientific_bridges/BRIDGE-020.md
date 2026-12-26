@@ -1,11 +1,11 @@
-# BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for NUP93
+# BRIDGE-020: Data-Driven Bridge (LINK-20): Atlas v9 target NUP93 (tier UNKNOWN) triangulated across 5 studies
 
-- **Source Connection:** `CONN-00519` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.62` | **Priority Score:** `78.95`
+- **Source Connection:** `CONN-00470` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.62` | **Priority Score:** `79.55`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:NUP93 across 5 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:NUP93 across 5 suites.
 
 ## Supporting Studies
 - `ATLAS_V9` (UNKNOWN)

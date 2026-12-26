@@ -24,12 +24,12 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `rHMed018` (rHMed, rigor=S1_GOLD/100.0, finding=A+): Tinnitus Auditory–Cortical Neuroinflammation & Microvascular Phytotherapy (*Ginkgo*, *Boswellia*, *Salvia*, Ginger)
 
 ## Contradictory / Opposing Evidence
-- `TENS-0060`
-- `TENS-0100`
-- `TENS-0107`
+- `TENS-0057`
+- `TENS-0097`
+- `TENS-0104`
 
 ## Missing Evidence & Bottlenecks
-- 2 matched studies carry bot_MISS tokens requiring primary artifact resolution
+- Independent multi-ancestry replication cohort not yet verified across all matched suites
 
 ## Alternative Explanations
 - MHC/HLA locus LD complexity confounding nearby immune gene signals

@@ -2520,4 +2520,31 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "rNutr" / "rNutr_R2_000_100_Master_Results.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-114",
+                severity="RESOLVED",
+                category="SUITE_RNUTR_R2_101STUDY_IN_PLACE_UPGRADE_AND_DECOUPLED_GRADING",
+                affected_entity="Suite rNutr (rNutr_R2 v2.0.0, 101 studies rNutr000-rNutr100 upgrading rNutr_R1 in-place; src/suite_rnutr/, results/rNutr/ENTER_SHA256_MANIFEST.json)",
+                source_artifact="results/rNutr/rNutr_R2_000_100_Master_Results.json",
+                reported_value=(
+                    "Incoming rNutr_R2 v2.0.0 bundle added foundational rNutr000 and upgraded rNutr001-rNutr100 with 21 fully hydrated human GEO cohorts "
+                    "(N=2,162 biopsies, 0 METADATA_ONLY), 51/51 live Tabix EBI eQTL Catalogue R8 x FinnGen R12 loci, 1,600 element-wise FAERS True-PS reports, "
+                    "202-claim dual LOTO/LODO-CV (Brier=0.08371, AUROC=0.9749), and 20-bridge LINK-19 validation (P@10=100%), while self-labeling all 101/101 studies Tier A+."
+                ),
+                verified_value=(
+                    "Upgraded Suite rNutr in-place to 101 unified studies (rNutr000-rNutr100) across 11/11 enter-genomics packages; normalized 101 ENTER-KIS 2.0 claims "
+                    "into results/rNutr/rNutr_enter_connections_claims.jsonl; sealed 130 unified artifacts under quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0; "
+                    "and applied decoupled two-axis grading: 101/101 S1_GOLD methodological rigor, with empirical findings honestly calibrated to 57 Tier A+ "
+                    "(BH FDR<0.05 & BRIDGE-008 clean; up from 29 in R1), 32 Tier B (BH FDR<0.05 but BRIDGE-008 macrophage-composition sign flip in GSE43292), "
+                    "and 12 Tier D (BH FDR>=0.05 bounded nulls), with 9 live Tabix colocalized studies flagged is_causal_genetics=True (SORT1 PP.H4=0.9972, MCM6 PP.H4=0.9911)."
+                ),
+                resolution_in_grader=(
+                    "Upgraded _extract_rnutr in extractors.py to ingest rNutr_R2_000_100_Master_Results.json (101 studies rNutr000-rNutr100), "
+                    "preserving decoupled A+/B/D empirical calibration instead of rubber-stamping 101/101 A+, and logged DRIFT-114 in v2.104.0."
+                ),
+            )
+        )
+
     return issues

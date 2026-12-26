@@ -24,16 +24,16 @@ Synthesizes cases where MR significance diverges from colocalization (PP.H3 vs P
 - `091JvJ` (091J, rigor=S1_GOLD/100.0, finding=A+): Experimental Receptor Structure & Pharmacological Evidence (RCSB PDB Live Audit: 6WGT=7LD LSD; 5 Structures Verified)
 
 ## Contradictory / Opposing Evidence
-- `TENS-0045`
-- `TENS-0047`
-- `TENS-0054`
+- `TENS-0042`
+- `TENS-0044`
+- `TENS-0051`
+- `TENS-0059`
 - `TENS-0062`
-- `TENS-0065`
-- `TENS-0069`
-- `TENS-0073`
-- `TENS-0074`
-- `TENS-0078`
-- `TENS-0080`
+- `TENS-0066`
+- `TENS-0070`
+- `TENS-0071`
+- `TENS-0075`
+- `TENS-0077`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

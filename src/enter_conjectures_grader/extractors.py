@@ -7360,11 +7360,15 @@ def _extract_rbh(repo: Path) -> List[StudyEvidenceInput]:
 
 
 def _extract_rnutr(repo: Path) -> List[StudyEvidenceInput]:
-    """Extract all 100 Suite rNutr (rNutr_R1, v1.0.0) live nutrition & genomics studies (rNutr001-rNutr100, 10 tracks, 11/11 enter-genomics packages, ENTER-SIS 4.4 + ENTER-KIS 2.0)."""
-    master_p = repo / "results" / "rNutr" / "rNutr_R1_001_100_Master_Results.json"
+    """Extract all 101 Suite rNutr (rNutr_R2, v2.0.0) live nutrition & genomics studies (rNutr000-rNutr100, 10 tracks + rNutr000 discourse/SVHT baseline, 11/11 enter-genomics packages, ENTER-SIS 4.4 + ENTER-KIS 2.0)."""
+    master_p = repo / "results" / "rNutr" / "rNutr_R2_000_100_Master_Results.json"
+    if not master_p.is_file():
+        master_p = repo / "results" / "rNutr" / "rNutr_R1_001_100_Master_Results.json"
     if not master_p.is_file():
         return []
     master = json.loads(master_p.read_text(encoding="utf-8"))
+    rev = str(master.get("revision") or "rNutr_R2")
+    ver = "2.0.0" if rev == "rNutr_R2" else "1.0.0"
     studies = master.get("studies", [])
     out: List[StudyEvidenceInput] = []
     for s in sorted(studies, key=lambda r: r.get("study_id", "")):
@@ -7377,31 +7381,34 @@ def _extract_rnutr(repo: Path) -> List[StudyEvidenceInput]:
         cr2_p = m.get("cr2_module_p")
         acat_p = m.get("acat_combined_p")
         b008 = bool((m.get("bridge008_macrophage_firewall") or {}).get("bridge008_sign_inverted", False))
+        coloc = m.get("coloc_mr_twas_fmap_ldsc") or {}
+        h4 = coloc.get("pp_h4")
+        is_causal = bool(h4 is not None and float(h4) >= 0.50)
         n_ds = int(s.get("n_datasets") or 3)
         bot_tokens = s.get("bot_miss_tokens") or []
         is_anc = int(s.get("track_index") or 0) == 10 or "ancestry" in title.lower() or "anage" in title.lower()
-        is_atlas = sid in {"rNutr091", "rNutr100"}
+        is_atlas = sid in {"rNutr000", "rNutr091", "rNutr100"}
 
         if fdr is not None and fdr < 0.05 and not b008:
             outcome_class = "POSITIVE"
             explicit_null = False
             replicated = True
-            raw_verdict = f"PASS (rNutr_R1 v1.0.0, BH FDR={fdr:.4g} < 0.05, BRIDGE-008 clean, {rigor_tier}, ENTER-SIS 4.4 + ENTER-KIS 2.0)"
+            raw_verdict = f"PASS ({rev} v{ver}, BH FDR={fdr:.4g} < 0.05, BRIDGE-008 clean, {rigor_tier}, ENTER-SIS 4.4 + ENTER-KIS 2.0)"
         elif fdr is not None and fdr < 0.05 and b008:
             outcome_class = "CONFOUNDED"
             explicit_null = False
             replicated = True
-            raw_verdict = f"CONFOUNDED (rNutr_R1 v1.0.0, BH FDR={fdr:.4g} < 0.05 but BRIDGE-008 macrophage-composition sign flip in GSE43292, capped at Tier B, {rigor_tier})"
+            raw_verdict = f"CONFOUNDED ({rev} v{ver}, BH FDR={fdr:.4g} < 0.05 but BRIDGE-008 macrophage-composition sign flip in GSE43292, capped at Tier B, {rigor_tier})"
         elif (cr2_p is not None and cr2_p < 0.05) or (acat_p is not None and acat_p < 0.05):
             outcome_class = "DIRECTIONAL_ONLY"
             explicit_null = False
             replicated = False
-            raw_verdict = f"DIRECTIONAL_ONLY (rNutr_R1 v1.0.0, nominal p<0.05 but BH FDR={fdr} >= 0.05, capped at Tier C, {rigor_tier})"
+            raw_verdict = f"DIRECTIONAL_ONLY ({rev} v{ver}, nominal p<0.05 but BH FDR={fdr} >= 0.05, capped at Tier C, {rigor_tier})"
         else:
             outcome_class = "NULL"
             explicit_null = True
             replicated = False
-            raw_verdict = f"BOUNDED_NULL (rNutr_R1 v1.0.0, BH FDR={fdr} >= 0.05, CR2 p={cr2_p}, ACAT p={acat_p}, grounded Tier D, {rigor_tier})"
+            raw_verdict = f"BOUNDED_NULL ({rev} v{ver}, BH FDR={fdr} >= 0.05, CR2 p={cr2_p}, ACAT p={acat_p}, grounded Tier D, {rigor_tier})"
 
         out.append(
             StudyEvidenceInput(
@@ -7424,7 +7431,7 @@ def _extract_rnutr(repo: Path) -> List[StudyEvidenceInput]:
                 n_cohorts_or_datasets=max(n_ds, 3),
                 min_fdr=float(fdr) if fdr is not None else None,
                 replicated_independently=replicated,
-                is_causal_genetics=False,
+                is_causal_genetics=is_causal,
                 is_multi_omic=True,
                 is_synthesis_or_atlas=is_atlas,
                 is_cross_species_or_ancestry=is_anc,
@@ -7435,6 +7442,7 @@ def _extract_rnutr(repo: Path) -> List[StudyEvidenceInput]:
             )
         )
     return out
+
 
 
 def _extract_ronc(repo: Path) -> List[StudyEvidenceInput]:

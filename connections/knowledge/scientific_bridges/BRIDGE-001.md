@@ -24,11 +24,11 @@ Connects cardiac sarcalumenin (SRL) isoform switching with neurodegenerative (MA
 - `110GvD` (110G, rigor=S1_GOLD/100.0, finding=A+): TDP-43 Cryptic Splicing, Full-Length Isoforms and Selective Motor-Neuron Vulnerability
 
 ## Contradictory / Opposing Evidence
-- `TENS-0031`
-- `TENS-0103`
-- `TENS-0104`
-- `TENS-0154`
-- `TENS-0159`
+- `TENS-0029`
+- `TENS-0100`
+- `TENS-0101`
+- `TENS-0151`
+- `TENS-0156`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites
