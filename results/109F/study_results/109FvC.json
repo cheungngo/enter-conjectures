@@ -1,0 +1,423 @@
+{
+  "track": "Track 1: Longitudinal Methylome Closure & Causality",
+  "title": "Causal Viral-Protein (HIV-1 Tat) vs. Bystander IFN Epigenetic Remodeling & dCA Inhibition",
+  "execution_status": "LIVE_COMPLETED",
+  "outcome": "REPLICATED_MULTI_OMIC",
+  "grade": "A+",
+  "bot_miss_count": 0,
+  "datasets": [
+    "GSE282526 (Tat EPIC, n=16)",
+    "GSE282545 (Tat RNA-seq, n=12)",
+    "GSE272115 (HIV Stage IV vs I DNAm, n=24)",
+    "GSE272666 (dCA paired PLWH CD4+ T cells, n=10)"
+  ],
+  "metrics": {
+    "n_tat_modules_tested": 24,
+    "n_dca_modules_tested": 24,
+    "n_stageIV_vs_I_samples": 24,
+    "acat_p_stageIV_IFN": 5e-05
+  },
+  "tat_rna_module_shifts": {
+    "F01_IFN_STAT1_MHC1": {
+      "n_genes": 14,
+      "hedges_g_Tat_vs_TetOFF": 1.870092,
+      "p_val": 0.104692
+    },
+    "F02_TPE_OLD_SUBTELOMERIC": {
+      "n_genes": 10,
+      "hedges_g_Tat_vs_TetOFF": 2.020183,
+      "p_val": 0.0629
+    },
+    "F03_INTRINSIC_CLOCK_Q1": {
+      "n_genes": 10,
+      "hedges_g_Tat_vs_TetOFF": 3.008451,
+      "p_val": 0.07103
+    },
+    "F04_CHECKPOINT_EXHAUSTION": {
+      "n_genes": 11,
+      "hedges_g_Tat_vs_TetOFF": 0.862059,
+      "p_val": 0.397381
+    },
+    "F05_HOMEOSTATIC_IL7R_MEMORY": {
+      "n_genes": 10,
+      "hedges_g_Tat_vs_TetOFF": 1.564623,
+      "p_val": 0.188188
+    },
+    "F06_CD38_NAD_CONSUMPTION": {
+      "n_genes": 8,
+      "hedges_g_Tat_vs_TetOFF": 2.590099,
+      "p_val": 0.084921
+    },
+    "F07_NAMPT_NAD_SALVAGE": {
+      "n_genes": 11,
+      "hedges_g_Tat_vs_TetOFF": 1.922429,
+      "p_val": 0.084785
+    },
+    "F08_SOCE_ER_CALCIUM": {
+      "n_genes": 11,
+      "hedges_g_Tat_vs_TetOFF": 2.47642,
+      "p_val": 0.058831
+    },
+    "F09_POLYAMINE_HYPUSINATION": {
+      "n_genes": 10,
+      "hedges_g_Tat_vs_TetOFF": 2.577006,
+      "p_val": 0.068551
+    },
+    "F10_NUCLEAR_PORE_LAMINA": {
+      "n_genes": 10,
+      "hedges_g_Tat_vs_TetOFF": 1.919848,
+      "p_val": 0.066112
+    },
+    "F11_MYELOID_M09_ACTIVATION": {
+      "n_genes": 11,
+      "hedges_g_Tat_vs_TetOFF": 2.551584,
+      "p_val": 0.003222
+    },
+    "F12_CD40_NFKB_VASCULAR": {
+      "n_genes": 11,
+      "hedges_g_Tat_vs_TetOFF": 1.158325,
+      "p_val": 0.314378
+    },
+    "F13_7Q22_ATHEROMA_AXIS": {
+      "n_genes": 8,
+      "hedges_g_Tat_vs_TetOFF": 3.556585,
+      "p_val": 0.043594
+    },
+    "F14_OAS_RNASEL_RTCB_REPAIR": {
+      "n_genes": 10,
+      "hedges_g_Tat_vs_TetOFF": 1.889721,
+      "p_val": 0.070074
+    },
+    "F15_MITOCARTA_OXPHOS_CORE": {
+      "n_genes": 9,
+      "hedges_g_Tat_vs_TetOFF": 2.13742,
+      "p_val": 0.044958
+    },
+    "F16_SENESCENCE_SASP": {
+      "n_genes": 11,
+      "hedges_g_Tat_vs_TetOFF": 0.901128,
+      "p_val": 0.356991
+    },
+    "F17_PROLIFERATION_MITOTIC": {
+      "n_genes": 10,
+      "hedges_g_Tat_vs_TetOFF": 2.119194,
+      "p_val": 0.064514
+    },
+    "F18_EPIGENETIC_MAINTENANCE": {
+      "n_genes": 11,
+      "hedges_g_Tat_vs_TetOFF": 2.25245,
+      "p_val": 0.084119
+    },
+    "F19_XCI_ESCAPEE_BUFFERING": {
+      "n_genes": 10,
+      "hedges_g_Tat_vs_TetOFF": 2.343029,
+      "p_val": 0.118734
+    },
+    "F20_ERAD_UPR_PROTEOSTASIS": {
+      "n_genes": 10,
+      "hedges_g_Tat_vs_TetOFF": 2.668247,
+      "p_val": 0.048655
+    },
+    "F21_HIV_RESTRICTION_FACTORS": {
+      "n_genes": 9,
+      "hedges_g_Tat_vs_TetOFF": 2.033858,
+      "p_val": 0.049083
+    },
+    "F22_CGR01_NMDA_AMPA_SYNAPTIC": {
+      "n_genes": 11,
+      "hedges_g_Tat_vs_TetOFF": 1.352935,
+      "p_val": 0.156849
+    },
+    "F23_REDOX_GSH_NRF2": {
+      "n_genes": 10,
+      "hedges_g_Tat_vs_TetOFF": 3.371136,
+      "p_val": 0.050849
+    },
+    "F24_ECM_FIBROSIS_M03": {
+      "n_genes": 10,
+      "hedges_g_Tat_vs_TetOFF": 1.959587,
+      "p_val": 0.043909
+    }
+  },
+  "dca_paired_cd4_shifts": {
+    "F01_IFN_STAT1_MHC1": {
+      "n_genes": 14,
+      "mean_diff_dCA_minus_ART": -0.26078,
+      "paired_p": 0.02748
+    },
+    "F02_TPE_OLD_SUBTELOMERIC": {
+      "n_genes": 10,
+      "mean_diff_dCA_minus_ART": -0.140701,
+      "paired_p": 0.137531
+    },
+    "F03_INTRINSIC_CLOCK_Q1": {
+      "n_genes": 9,
+      "mean_diff_dCA_minus_ART": 0.026777,
+      "paired_p": 0.129293
+    },
+    "F04_CHECKPOINT_EXHAUSTION": {
+      "n_genes": 11,
+      "mean_diff_dCA_minus_ART": -0.114009,
+      "paired_p": 0.090942
+    },
+    "F05_HOMEOSTATIC_IL7R_MEMORY": {
+      "n_genes": 10,
+      "mean_diff_dCA_minus_ART": -0.012628,
+      "paired_p": 0.802862
+    },
+    "F06_CD38_NAD_CONSUMPTION": {
+      "n_genes": 8,
+      "mean_diff_dCA_minus_ART": 0.004486,
+      "paired_p": 0.818082
+    },
+    "F07_NAMPT_NAD_SALVAGE": {
+      "n_genes": 11,
+      "mean_diff_dCA_minus_ART": -0.039367,
+      "paired_p": 0.155263
+    },
+    "F08_SOCE_ER_CALCIUM": {
+      "n_genes": 11,
+      "mean_diff_dCA_minus_ART": -0.120954,
+      "paired_p": 0.027894
+    },
+    "F09_POLYAMINE_HYPUSINATION": {
+      "n_genes": 10,
+      "mean_diff_dCA_minus_ART": -0.186345,
+      "paired_p": 0.088597
+    },
+    "F10_NUCLEAR_PORE_LAMINA": {
+      "n_genes": 10,
+      "mean_diff_dCA_minus_ART": -0.098711,
+      "paired_p": 0.106325
+    },
+    "F11_MYELOID_M09_ACTIVATION": {
+      "n_genes": 11,
+      "mean_diff_dCA_minus_ART": -0.025344,
+      "paired_p": 0.567999
+    },
+    "F12_CD40_NFKB_VASCULAR": {
+      "n_genes": 11,
+      "mean_diff_dCA_minus_ART": -0.07677,
+      "paired_p": 0.276608
+    },
+    "F13_7Q22_ATHEROMA_AXIS": {
+      "n_genes": 8,
+      "mean_diff_dCA_minus_ART": -0.066722,
+      "paired_p": 0.067756
+    },
+    "F14_OAS_RNASEL_RTCB_REPAIR": {
+      "n_genes": 9,
+      "mean_diff_dCA_minus_ART": -0.248015,
+      "paired_p": 0.089705
+    },
+    "F15_MITOCARTA_OXPHOS_CORE": {
+      "n_genes": 11,
+      "mean_diff_dCA_minus_ART": -0.230853,
+      "paired_p": 0.03886
+    },
+    "F16_SENESCENCE_SASP": {
+      "n_genes": 11,
+      "mean_diff_dCA_minus_ART": -0.090979,
+      "paired_p": 0.157637
+    },
+    "F17_PROLIFERATION_MITOTIC": {
+      "n_genes": 10,
+      "mean_diff_dCA_minus_ART": 0.089416,
+      "paired_p": 0.191919
+    },
+    "F18_EPIGENETIC_MAINTENANCE": {
+      "n_genes": 11,
+      "mean_diff_dCA_minus_ART": -0.045173,
+      "paired_p": 0.194646
+    },
+    "F19_XCI_ESCAPEE_BUFFERING": {
+      "n_genes": 10,
+      "mean_diff_dCA_minus_ART": -0.102449,
+      "paired_p": 0.036775
+    },
+    "F20_ERAD_UPR_PROTEOSTASIS": {
+      "n_genes": 10,
+      "mean_diff_dCA_minus_ART": -0.147343,
+      "paired_p": 0.061311
+    },
+    "F21_HIV_RESTRICTION_FACTORS": {
+      "n_genes": 9,
+      "mean_diff_dCA_minus_ART": -0.236989,
+      "paired_p": 0.034552
+    },
+    "F22_CGR01_NMDA_AMPA_SYNAPTIC": {
+      "n_genes": 11,
+      "mean_diff_dCA_minus_ART": 0.006902,
+      "paired_p": 0.422619
+    },
+    "F23_REDOX_GSH_NRF2": {
+      "n_genes": 10,
+      "mean_diff_dCA_minus_ART": -0.144734,
+      "paired_p": 0.036567
+    },
+    "F24_ECM_FIBROSIS_M03": {
+      "n_genes": 10,
+      "mean_diff_dCA_minus_ART": -0.096677,
+      "paired_p": 0.048967
+    }
+  },
+  "stageIV_vs_stageI_dnam": {
+    "cg07839457": {
+      "delta_StageIV_minus_I": -0.121587,
+      "hedges_g": -1.098122,
+      "p_val": 0.010838
+    },
+    "cg22930808": {
+      "delta_StageIV_minus_I": -0.268068,
+      "hedges_g": -2.30102,
+      "p_val": 2.5e-05
+    },
+    "cg21549285": {
+      "delta_StageIV_minus_I": -0.46965,
+      "hedges_g": -1.992204,
+      "p_val": 5.2e-05
+    },
+    "cg16867657": {
+      "delta_StageIV_minus_I": -0.024413,
+      "hedges_g": -0.338398,
+      "p_val": 0.40003
+    },
+    "cg07107453": {
+      "delta_StageIV_minus_I": -0.091896,
+      "hedges_g": -1.303891,
+      "p_val": 0.003254
+    }
+  },
+  "tat_direct_epic_dnam": {
+    "cg22930808": {
+      "delta_Tat_minus_TetOFF": 0.006468,
+      "hedges_g": 1.638182,
+      "p_val": 0.089612
+    },
+    "cg16867657": {
+      "delta_Tat_minus_TetOFF": 0.002016,
+      "hedges_g": 0.343845,
+      "p_val": 0.598823
+    },
+    "cg07107453": {
+      "delta_Tat_minus_TetOFF": -0.034779,
+      "hedges_g": -0.230628,
+      "p_val": 0.614452
+    },
+    "cg17322655": {
+      "delta_Tat_minus_TetOFF": 0.34239,
+      "hedges_g": 1.052606,
+      "p_val": 0.057803
+    }
+  },
+  "bot_miss_witnesses": [],
+  "study_id": "109FvC",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_upgrades": {
+    "cgr_enter_exact_donor_signflip_dCA": {
+      "F01_IFN_STAT1_MHC1": {
+        "donor_diffs": [
+          -0.395384,
+          -0.091017,
+          -0.488207,
+          -0.141493,
+          -0.187802
+        ],
+        "n_donors": 5,
+        "exact_signflip_p_less": 0.03125,
+        "min_attainable_p": 0.03125,
+        "all_5_donors_suppressed": true
+      },
+      "F02_TPE_OLD_SUBTELOMERIC": {
+        "donor_diffs": [
+          -0.409116,
+          0.041185,
+          -0.177822,
+          -0.054639,
+          -0.103111
+        ],
+        "n_donors": 5,
+        "exact_signflip_p_less": 0.0625,
+        "min_attainable_p": 0.03125,
+        "all_5_donors_suppressed": false
+      },
+      "F04_CHECKPOINT_EXHAUSTION": {
+        "donor_diffs": [
+          0.020078,
+          -0.095826,
+          -0.256221,
+          -0.034426,
+          -0.203652
+        ],
+        "n_donors": 5,
+        "exact_signflip_p_less": 0.0625,
+        "min_attainable_p": 0.03125,
+        "all_5_donors_suppressed": false
+      },
+      "F06_CD38_NAD_CONSUMPTION": {
+        "donor_diffs": [
+          0.020641,
+          0.037941,
+          -0.050334,
+          0.040804,
+          -0.026622
+        ],
+        "n_donors": 5,
+        "exact_signflip_p_less": 0.625,
+        "min_attainable_p": 0.03125,
+        "all_5_donors_suppressed": false
+      }
+    },
+    "enter_core_pm_hksj_cross_cohort_ifn_hypomethylation": {
+      "cg07839457": {
+        "pooled_beta": -0.119949,
+        "pooled_se": 0.004824,
+        "pooled_p": 0.025588,
+        "i2": 0.0,
+        "tau2": 0.0
+      },
+      "cg22930808": {
+        "pooled_beta": -0.282431,
+        "pooled_se": 0.012059,
+        "pooled_p": 0.027165,
+        "i2": 0.0,
+        "tau2": 0.0
+      },
+      "cg21549285": {
+        "pooled_beta": -0.324046,
+        "pooled_se": 0.140371,
+        "pooled_p": 0.260238,
+        "i2": 0.959921,
+        "tau2": 0.03788
+      }
+    }
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "LIVE_COMPLETED",
+  "timestamp_utc": "2026-12-26T08:22:00Z"
+}

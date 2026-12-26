@@ -1,0 +1,62 @@
+{
+  "target_repository": "cheungngo/enter-conjectures/connections",
+  "target_version": "v108+ / ENTER-KIS 2.0",
+  "source_suite": "109F-R2 (v2.0.0)",
+  "closed_bot_miss_from_109CvP_and_109F_R1": [
+    "GSE217633 (835,259 EPIC probes streamed live, n=183 pairs + 44 HIV-)",
+    "GSE332711 (20 PBMC 10x scRNA-seq libraries streamed live)",
+    "GSE299348 (13 colon mucosal CD3+ T-cell 10x scRNA-seq libraries streamed live)",
+    "GSE328561 (13 TARA longitudinal perinatal HIV 10x .h5 GEX+ADT libraries executed live)",
+    "GSE332837 (10 chronic HIV vs HC NK/PBMC 10x scRNA-seq donors streamed live)",
+    "GSE319646 (15 HIV+ vs Normal human lung 10x scRNA-seq donors executed live)",
+    "GSE298812 (245 Nigerian PLWH EPIC cfDNA 838,591 probes streamed live)",
+    "GSE304107 (30 TB-HIV EPICv2 886,005 probes streamed live) + GSE356640 (12 Cannabis-HIV snMultiome donors streamed live)"
+  ],
+  "new_mechanistic_and_guardrail_edges": [
+    {
+      "edge_id": "CONN-109F-01",
+      "nodes": [
+        "ISG15_1p36.33",
+        "STAT1_MX1"
+      ],
+      "relation": "TPE_OLD_POST_ART_DECOUPLING",
+      "steiger_z": 3.288161
+    },
+    {
+      "edge_id": "CONN-109F-02",
+      "nodes": [
+        "NAMPT_NAD_DEPLETION",
+        "DNAM_CLOCK_AGEING"
+      ],
+      "relation": "BOUNDED_NULL_NEGATIVE_CONTROL_CALIBRATED",
+      "fdr05_hits": 0
+    },
+    {
+      "edge_id": "CONN-109F-03",
+      "nodes": [
+        "CD38",
+        "F06_NAD_CONSUMPTION"
+      ],
+      "relation": "SINGULAR_JACKKNIFE_DRIVER",
+      "logo_sign_reversal": true
+    },
+    {
+      "edge_id": "CONN-109F-04",
+      "nodes": [
+        "EIF5A_DOHH",
+        "MITOCARTA_OXPHOS"
+      ],
+      "relation": "CGR_V2_BACKFIRE_COUPLING",
+      "pareto_gated": true
+    },
+    {
+      "edge_id": "CONN-109F-05",
+      "nodes": [
+        "MKI67_PROLIFERATION",
+        "F13_HDAC1_DNMT"
+      ],
+      "relation": "HUBER_IRLS_CONFOUNDER_ATTENUATION_83P7PCT",
+      "attenuation_pct": 83.723762
+    }
+  ]
+}

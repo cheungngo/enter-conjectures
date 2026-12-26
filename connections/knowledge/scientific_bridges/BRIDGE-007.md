@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L2_OBSERVATIONAL_ASSOCIATION`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 71 across 23 suites (083H, 084C, 084D, 084E, 104D, 108Ev, 109A, 109B, 109C, 109D, 109E, 110C)
+- **Matched Live Studies:** 79 across 24 suites (083H, 084C, 084D, 084E, 104D, 108Ev, 109A, 109B, 109C, 109D, 109E, 109F)
 
 ## Summary
 Links somatic cancer dependency and immune-evasion signatures with HIV host restriction and compensatory transcriptional resilience.

@@ -1,23 +1,19 @@
-# BRIDGE-016: Data-Driven Bridge (LINK-20): Atlas v9 target IL7R (tier UNKNOWN) triangulated across 10 studies
+# BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene PDCD1 converges across 5 suites (6 studies)
 
-- **Source Connection:** `CONN-00414` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.36` | **Priority Score:** `79.55`
+- **Source Connection:** `CONN-00032` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:IL7R across 5 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:PDCD1 across 5 suites.
 
 ## Supporting Studies
+- `108IvN` (108I)
+- `108JvS` (108J)
+- `109FvO` (109F)
 - `ATLAS_V9` (UNKNOWN)
-- `CONN02CvA` (CONN02C)
-- `CONN02CvB` (CONN02C)
-- `CONN02CvD` (CONN02C)
-- `CONN02CvF` (CONN02C)
-- `CONN02CvG` (CONN02C)
-- `CONN02vE` (CONN02)
-- `CONN05CvB` (CONN05C)
-- `CONN05CvF` (CONN05C)
-- `CONN06CvF` (CONN06C)
+- `CONN04CvD` (CONN04C)
+- `CONN04CvG` (CONN04C)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

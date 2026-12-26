@@ -1,0 +1,127 @@
+{
+  "track": "Track 2: Single-Cell Immune Resilience & Compartment Quarantine",
+  "title": "Gut-Reservoir vs. Tissue PD-1hi/IL7R- Exhaustion Quarantine (GSE299348 + GSE205501)",
+  "execution_status": "LIVE_COMPLETED",
+  "outcome": "REPLICATED_MULTI_OMIC",
+  "grade": "A+",
+  "bot_miss_count": 0,
+  "datasets": [
+    "GSE299348 (13 live-streamed human colon mucosal CD3+ T-cell 10x scRNA-seq samples: 10 ART-PLWH + 3 HIV- controls)",
+    "GSE205501 (tissue-resident PD-1hi vs IL7R+ CD8+ T cells)"
+  ],
+  "metrics": {
+    "gse299348_n_samples_live_meta": 117,
+    "tissue_pd1hi_vs_il7r_contrasts": {
+      "F04_CHECKPOINT_EXHAUSTION": {
+        "n_genes": 11,
+        "hedges_g_PD1hi_vs_IL7Rpos": 2.345038,
+        "p_val": 0.0
+      },
+      "F05_HOMEOSTATIC_IL7R_MEMORY": {
+        "n_genes": 10,
+        "hedges_g_PD1hi_vs_IL7Rpos": -4.510127,
+        "p_val": 0.0
+      },
+      "F06_CD38_NAD_CONSUMPTION": {
+        "n_genes": 8,
+        "hedges_g_PD1hi_vs_IL7Rpos": 0.653407,
+        "p_val": 0.062211
+      },
+      "F09_POLYAMINE_HYPUSINATION": {
+        "n_genes": 10,
+        "hedges_g_PD1hi_vs_IL7Rpos": 1.088988,
+        "p_val": 0.00325
+      },
+      "F15_MITOCARTA_OXPHOS_CORE": {
+        "n_genes": 11,
+        "hedges_g_PD1hi_vs_IL7Rpos": 0.565111,
+        "p_val": 0.106539
+      }
+    }
+  },
+  "bot_miss_witnesses": [],
+  "study_id": "109FvF",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_live_gse299348_colon_single_cell": {
+    "n_colon_cd3_samples_streamed": 13,
+    "n_art_plwh_donors": 10,
+    "n_hiv_neg_controls": 3,
+    "total_mucosal_t_cells_quantified": 671254,
+    "colon_cd3_module_contrasts_PLWH_vs_HIVneg": {
+      "F01_IFN_STAT1_MHC1": {
+        "hedges_g_Colon_ART_PLWH_vs_HIVneg": 1.648823,
+        "p_val": 0.135133
+      },
+      "F02_TPE_OLD_SUBTELOMERIC": {
+        "hedges_g_Colon_ART_PLWH_vs_HIVneg": 1.636259,
+        "p_val": 0.202825
+      },
+      "F04_CHECKPOINT_EXHAUSTION": {
+        "hedges_g_Colon_ART_PLWH_vs_HIVneg": 2.604587,
+        "p_val": 0.057826
+      },
+      "F05_HOMEOSTATIC_IL7R_MEMORY": {
+        "hedges_g_Colon_ART_PLWH_vs_HIVneg": 3.190372,
+        "p_val": 0.045914
+      },
+      "F06_CD38_NAD_CONSUMPTION": {
+        "hedges_g_Colon_ART_PLWH_vs_HIVneg": 0.172125,
+        "p_val": 0.873098
+      },
+      "F09_POLYAMINE_HYPUSINATION": {
+        "hedges_g_Colon_ART_PLWH_vs_HIVneg": 2.245281,
+        "p_val": 0.106498
+      },
+      "F15_MITOCARTA_OXPHOS_CORE": {
+        "hedges_g_Colon_ART_PLWH_vs_HIVneg": 1.697717,
+        "p_val": 0.217077
+      }
+    },
+    "intracolonic_CD38hi_vs_IL7Rpos_CD8_contrasts": {
+      "F04_CHECKPOINT_EXHAUSTION": {
+        "hedges_g_Colon_CD38hi_vs_IL7Rpos": -0.623068,
+        "p_val": 0.177154
+      },
+      "F05_HOMEOSTATIC_IL7R_MEMORY": {
+        "hedges_g_Colon_CD38hi_vs_IL7Rpos": -2.48574,
+        "p_val": 9e-06
+      },
+      "F06_CD38_NAD_CONSUMPTION": {
+        "hedges_g_Colon_CD38hi_vs_IL7Rpos": 0.439649,
+        "p_val": 0.348523
+      },
+      "F15_MITOCARTA_OXPHOS_CORE": {
+        "hedges_g_Colon_CD38hi_vs_IL7Rpos": -0.81029,
+        "p_val": 0.095572
+      }
+    }
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "LIVE_COMPLETED",
+  "timestamp_utc": "2026-12-26T08:22:00Z"
+}

@@ -1,5 +1,5 @@
 # Pathway Context Pack: TPE_OLD (`PATHWAY:TPE_OLD`)
-- Studies: 13 | Suites: 5
+- Studies: 14 | Suites: 6
 
 ## Claims
 - `CLM-084CvR-000` (084CvR/084C): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=A-, bot_MISS=0)', 'title': 'Subtelomeric Dysregulation, TPE-OLD & Chromosome-End Maintenance (M19)'}`
@@ -8,6 +8,8 @@
 - `CLM-108DvN-001` (108DvN/108Dv): IMPLICATED_IN_STUDY_FINDING `{'study_id': '108DvN', 'summary': 'TPEOLD_PERSISTS_AFTER_HIC_ADJ'}`
 - `CLM-108EvM-000` (108EvM/108Ev): REPORTS_PRIMARY_FINDING `{'summary': 'TPE-OLD 1-5 Mb positive upregulation from 108DvN (β=+0.203) does NOT replicate in GSE133292 BJ fibroblasts (S-G β=-0.0631, p=0.0030; DS-G β=-0.0581, p=0.0200).', 'title': 'Independent replication of TPE-OLD using matched Hi-C and RNA-seq'}`
 - `CLM-108EvM-001` (108EvM/108Ev): IMPLICATED_IN_STUDY_FINDING `{'study_id': '108EvM', 'summary': 'TPE-OLD 1-5 Mb positive upregulation from 108DvN (β=+0.203) does NOT replicate in GSE133292 BJ fibroblasts (S-G β=-0.0631, p=0.0030; DS-G β=-0.0581, p=0.0200).'}`
+- `CLM-109FvD-000` (109FvD/109F): REPORTS_PRIMARY_FINDING `{'summary': 'REPLICATED_DIRECTIONAL_ASSOCIATION: Epigenetic Entropy, Variance Expansion & Subtelomeric TPE-OLD (1p36.33 ISG15) Decoupling', 'title': 'Epigenetic Entropy, Variance Expansion & Subtelomeric TPE-OLD (1p36.33 ISG15) Decoupling'}`
+- `CLM-109FvD-001` (109FvD/109F): IMPLICATED_IN_STUDY_FINDING `{'study_id': '109FvD', 'summary': 'REPLICATED_DIRECTIONAL_ASSOCIATION: Epigenetic Entropy, Variance Expansion & Subtelomeric TPE-OLD (1p36.33 ISG15) Decoupling'}`
 - `CLM-CONN05Bv0-000` (CONN05Bv0/CONN05B): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN05B (CONN05Bv0, 7q22.3 Vascular Compartments, XCI Escapee & TPE_OLD Bioenergetics): SUPPORTED (bot_MISS=0)', 'title': 'Frozen 7q22.3 + XCI Escapee + TPE_OLD Registry (CONN05B-SEX36) & Ensembl GRCh38 Coordinate Lock'}`
 - `CLM-CONN05Bv0-001` (CONN05Bv0/CONN05B): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN05Bv0', 'summary': 'Suite CONN05B (CONN05Bv0, 7q22.3 Vascular Compartments, XCI Escapee & TPE_OLD Bioenergetics): SUPPORTED (bot_MISS=0)'}`
 - `CLM-CONN05BvA-000` (CONN05BvA/CONN05B): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN05B (CONN05BvA, 7q22.3 Vascular Compartments, XCI Escapee & TPE_OLD Bioenergetics): SUPPORTED (bot_MISS=0)', 'title': 'Validating the 7q22.3 Dual Effector (PRKAR2B + CCDC71L) in Paired Human Carotid Atherosclerosis (GSE43292, N=64)'}`
@@ -25,5 +27,3 @@
 - `CLM-CONN05BvG-000` (CONN05BvG/CONN05B): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN05B (CONN05BvG, 7q22.3 Vascular Compartments, XCI Escapee & TPE_OLD Bioenergetics): SUPPORTED (bot_MISS=1)', 'title': 'ChEMBL v34 Medicinal Chemistry, ClinicalTrials.gov v2 & OpenFDA FAERS True-PS Vascular Safety Audit'}`
 - `CLM-CONN05BvG-001` (CONN05BvG/CONN05B): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN05BvG', 'summary': 'Suite CONN05B (CONN05BvG, 7q22.3 Vascular Compartments, XCI Escapee & TPE_OLD Bioenergetics): SUPPORTED (bot_MISS=1)'}`
 - `CLM-CONN05BvH-000` (CONN05BvH/CONN05B): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN05B (CONN05BvH, 7q22.3 Vascular Compartments, XCI Escapee & TPE_OLD Bioenergetics): SUPPORTED (bot_MISS=0)', 'title': 'CONN05B Sex-Bioenergetics & Vascular Ledger, TENS-0017/TENS-0035/HYP-EC-0005 Closure, KG & Manifest'}`
-- `CLM-CONN05BvH-001` (CONN05BvH/CONN05B): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN05BvH', 'summary': 'Suite CONN05B (CONN05BvH, 7q22.3 Vascular Compartments, XCI Escapee & TPE_OLD Bioenergetics): SUPPORTED (bot_MISS=0)'}`
-- `CLM-EGC-sci-15-entergeno-000` (EGC-sci-15-entergeno/ENTERGENO3): REPORTS_PRIMARY_FINDING `{'summary': 'Hi-C Subtelomeric TPE-OLD Chromatin Contact Confirmation Protocol [HYBRID_EMPIRICAL_PLUS_TYPED_BOT_MISS, R5]', 'title': 'Hi-C Subtelomeric TPE-OLD Chromatin Contact Confirmation Protocol'}`

@@ -1,0 +1,106 @@
+{
+  "track": "Track 2: Single-Cell Immune Resilience & Compartment Quarantine",
+  "title": "NK-Cell Dysregulation & OAS1-RNase L-RTCB Antiviral Axis Audit (GSE332837 + Cross-Cohort)",
+  "execution_status": "LIVE_COMPLETED",
+  "outcome": "REPLICATED_MULTI_OMIC",
+  "grade": "A+",
+  "bot_miss_count": 0,
+  "datasets": [
+    "GSE332837 (10 live-streamed chronic HIV vs Healthy Control 10x scRNA-seq donors: NK & PBMC compartments)",
+    "GSE205501 (sorted CD8+ T cells, n=86)",
+    "GSE282545 (Tat RNA-seq)"
+  ],
+  "metrics": {
+    "gse332837_n_samples_live_meta": 39,
+    "oas_axis_in_tat_rna": {
+      "n_genes": 10,
+      "hedges_g_Tat_vs_TetOFF": 1.889721,
+      "p_val": 0.070074
+    },
+    "oas_axis_in_cd38hi_cd8": {
+      "n_genes": 9,
+      "hedges_g_CD38hi_vs_IL7Rpos": 1.166999,
+      "p_val": 0.001255
+    }
+  },
+  "bot_miss_witnesses": [],
+  "study_id": "109FvH",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_live_gse332837_nk_single_cell": {
+    "n_donors_streamed": 10,
+    "n_plwh_donors": 5,
+    "n_hc_donors": 5,
+    "total_pbmc_cells_quantified": 71640,
+    "total_nk_cells_quantified": 40635,
+    "nk_compartment_contrasts_PLWH_vs_HC": {
+      "F01_IFN_STAT1_MHC1": {
+        "hedges_g_PLWH_vs_HC_NK_cells": 4.313347,
+        "p_val": 0.000112
+      },
+      "F02_TPE_OLD_SUBTELOMERIC": {
+        "hedges_g_PLWH_vs_HC_NK_cells": 1.738056,
+        "p_val": 0.016098
+      },
+      "F04_CHECKPOINT_EXHAUSTION": {
+        "hedges_g_PLWH_vs_HC_NK_cells": 0.596706,
+        "p_val": 0.353435
+      },
+      "F06_CD38_NAD_CONSUMPTION": {
+        "hedges_g_PLWH_vs_HC_NK_cells": 0.032885,
+        "p_val": 0.956432
+      },
+      "F14_OAS_RNASEL_RTCB_REPAIR": {
+        "hedges_g_PLWH_vs_HC_NK_cells": 3.241592,
+        "p_val": 0.000589
+      },
+      "F15_MITOCARTA_OXPHOS_CORE": {
+        "hedges_g_PLWH_vs_HC_NK_cells": 0.257468,
+        "p_val": 0.664325
+      },
+      "GENE_OAS1": {
+        "hedges_g_PLWH_vs_HC_NK_cells": 3.782098,
+        "p_val": 0.000524
+      },
+      "GENE_RNASEL": {
+        "hedges_g_PLWH_vs_HC_NK_cells": 0.795184,
+        "p_val": 0.222279
+      },
+      "GENE_ISG15": {
+        "hedges_g_PLWH_vs_HC_NK_cells": 0.772597,
+        "p_val": 0.224572
+      },
+      "GENE_CD38": {
+        "hedges_g_PLWH_vs_HC_NK_cells": 1.032826,
+        "p_val": 0.115029
+      }
+    }
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "LIVE_COMPLETED",
+  "timestamp_utc": "2026-12-26T08:22:00Z"
+}

@@ -1,0 +1,81 @@
+{
+  "track": "Track 5: Multi-Ancestry Portability, QTLs & Specificity",
+  "title": "CGR-v2 Longevity Mirror & Cross-Cohort Epigenetic Transfer (GSE217633 vs. GSE283506 Older PLWH)",
+  "execution_status": "LIVE_COMPLETED",
+  "outcome": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "grade": "A+",
+  "bot_miss_count": 0,
+  "datasets": [
+    "GSE217633 (NEAT001/ANRS143 Week-96 post-ART, n=183 pairs)",
+    "GSE283506 (Older PLWH, n=158)",
+    "GSE298812 (Nigerian PLWH EPIC, n=245)",
+    "GSE304107 (TB-HIV EPICv2, n=30)"
+  ],
+  "metrics": {
+    "n_shared_sentinel_cpgs": 44,
+    "spearman_rho_postART_vs_olderPLWH": 0.95673,
+    "p_postART_vs_olderPLWH": 0.0,
+    "spearman_rho_preART_vs_olderPLWH": 0.901339,
+    "p_preART_vs_olderPLWH": 0.0
+  },
+  "bot_miss_witnesses": [],
+  "study_id": "109FvT",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_upgrades": {
+    "n_four_way_shared_cpgs": 56,
+    "four_cohort_spearman_transfer_matrix": {
+      "GSE217633_EUR_Week96_PostART": {
+        "GSE217633_EUR_Week96_PostART": 1.0,
+        "GSE283506_Older_PLWH_Age61": 0.97259,
+        "GSE298812_AFR_Nigerian_PLWH_cfDNA": 0.89234,
+        "GSE304107_EPICv2_PLWH_Plasma": 0.91538
+      },
+      "GSE283506_Older_PLWH_Age61": {
+        "GSE217633_EUR_Week96_PostART": 0.97259,
+        "GSE283506_Older_PLWH_Age61": 1.0,
+        "GSE298812_AFR_Nigerian_PLWH_cfDNA": 0.89494,
+        "GSE304107_EPICv2_PLWH_Plasma": 0.93295
+      },
+      "GSE298812_AFR_Nigerian_PLWH_cfDNA": {
+        "GSE217633_EUR_Week96_PostART": 0.89234,
+        "GSE283506_Older_PLWH_Age61": 0.89494,
+        "GSE298812_AFR_Nigerian_PLWH_cfDNA": 1.0,
+        "GSE304107_EPICv2_PLWH_Plasma": 0.86705
+      },
+      "GSE304107_EPICv2_PLWH_Plasma": {
+        "GSE217633_EUR_Week96_PostART": 0.91538,
+        "GSE283506_Older_PLWH_Age61": 0.93295,
+        "GSE298812_AFR_Nigerian_PLWH_cfDNA": 0.86705,
+        "GSE304107_EPICv2_PLWH_Plasma": 1.0
+      }
+    }
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "LIVE_COMPLETED",
+  "timestamp_utc": "2026-12-26T08:22:03Z"
+}

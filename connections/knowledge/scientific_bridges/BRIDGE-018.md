@@ -1,25 +1,19 @@
-# BRIDGE-018: Data-Driven Bridge (LINK-19): Predicted unexplored bridge: IL7R <-> PDCD1 (Adamic-Adar=4.62)
+# BRIDGE-018: Data-Driven Bridge (LINK-20): Atlas v9 target GLP1R (tier UNKNOWN) triangulated across 6 studies
 
-- **Source Connection:** `CONN-00381` (`LINK-19`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.35` | **Priority Score:** `82.3`
-- **Flags:** `HYPOTHESIS_ONLY_LINK_PREDICTION`
+- **Source Connection:** `CONN-00398` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `79.55`
+- **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-19 (PREDICTED_MISSING_LINK) connecting GENE:IL7R, GENE:PDCD1 across 8 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:GLP1R across 5 suites.
 
 ## Supporting Studies
-- `108IvN` (108I)
-- `108JvS` (108J)
 - `ATLAS_V9` (UNKNOWN)
-- `CONN02CvA` (CONN02C)
-- `CONN02CvB` (CONN02C)
-- `CONN02CvD` (CONN02C)
-- `CONN02CvF` (CONN02C)
-- `CONN02CvG` (CONN02C)
-- `CONN02vE` (CONN02)
-- `CONN04CvD` (CONN04C)
-- `CONN04CvG` (CONN04C)
-- `CONN05CvB` (CONN05C)
+- `CONN02BvD` (CONN02B)
+- `CONN02v0` (CONN02)
+- `CONN02vD` (CONN02)
+- `CONN05vE` (CONN05)
+- `rDrugN017` (rDrugN)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 32 across 22 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 110A, 110B, 110E)
+- **Matched Live Studies:** 33 across 23 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 109F, 110A, 110B)
 
 ## Summary
 Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic autoimmunity with microglial activation and neuroinflammatory cascades in neurodegenerative suites.
@@ -13,6 +13,7 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `011DvI` (011D, rigor=S1_GOLD/100.0, finding=D): Microglial Abundance (p=0.8588) & Within-Microglia R04 State (p=0.807) Donor-CR2 Audit (Refuted)
 - `104BvU` (104B, rigor=S1_GOLD/100.0, finding=A+): Acute Depression vs Remission State Markers (GSE38206 PBMC Core4 dz=-0.53 & GSE76826 Inflammatory g=+1.72->+0.06)
 - `105BvK` (105B, rigor=S1_GOLD/100.0, finding=A+): Microglial Mediation of Cortical Vulnerability (GSE314526 prop_mediated=0.1477)
+- `109FvH` (109F, rigor=S1_GOLD/100.0, finding=A+): NK-Cell Dysregulation & OAS1-RNase L-RTCB Antiviral Axis Audit (GSE332837 + Cross-Cohort)
 - `113CvAE` (113C, rigor=S1_GOLD/100.0, finding=A+): Independent 3-Cohort Microglial GPNMB-GBA1 Replication Across 147,953 Midbrain Nuclei / 60 Donors
 - `CONN03BvC` (CONN03B, rigor=S1_GOLD/100.0, finding=A+): Testing HYP-EC-0003 (OAS1-OAS3 / RNASEL / RTCB RNA-Repair Axis) Across Viral Stress & Neurodegeneration
 - `CONN04CvA` (CONN04C, rigor=S1_GOLD/100.0, finding=A+): HIV Host Restriction & OAS-RNASEL-RTCB Coupling in South African/Malawi Whole Blood (GSE37250, N=537)
@@ -21,7 +22,6 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `CONN07AvI` (CONN07A, rigor=S1_GOLD/100.0, finding=A+): CD40-OXPHOS Transcriptional Coupling Across Human Cerebral Endothelial Cells, Pericytes, Microvessels and Microglia
 - `109EvB` (109E, rigor=S1_GOLD/96.0, finding=D): Allergy-Specific versus Generic Inflammatory Carcinogenesis
 - `109EvU` (109E, rigor=S1_GOLD/96.0, finding=A): Reversibility of Shared Inflammatory Signatures in AD Trials
-- `110HvQ` (110H, rigor=S1_GOLD/96.0, finding=A): Complement Activation: Microglial State or Changing Tissue Composition?
 
 ## Contradictory / Opposing Evidence
 - `TENS-0051`
@@ -30,7 +30,7 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `TENS-0160`
 
 ## Missing Evidence & Bottlenecks
-- 13 matched studies carry bot_MISS tokens requiring primary artifact resolution
+- 12 matched studies carry bot_MISS tokens requiring primary artifact resolution
 
 ## Alternative Explanations
 - MHC/HLA locus LD complexity confounding nearby immune gene signals

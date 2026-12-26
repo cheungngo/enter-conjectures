@@ -1,0 +1,116 @@
+{
+  "track": "Track 4: Bioenergetic CD38-NAD-Polyamine & CGR-v2 Backfire",
+  "title": "Proliferation Confounding & HDAC1/DNMT Epigenetic-Maintenance Firewall (CONN06vA Protocol)",
+  "execution_status": "LIVE_COMPLETED",
+  "outcome": "ATTENUATED_CONFOUNDED",
+  "grade": "A+",
+  "bot_miss_count": 0,
+  "datasets": [
+    "GSE205501 (n=86)",
+    "GSE282545 (Tat RNA-seq)",
+    "GSE272666 (dCA paired CD4+)"
+  ],
+  "metrics": {
+    "rho_Proliferation_vs_EpiMaintenance": 0.864937,
+    "p_Proliferation_vs_EpiMaintenance": 0.0,
+    "g_EpiMaintenance_raw_CD38hi_vs_IL7Rpos": 4.056874,
+    "p_raw": 0.0,
+    "g_EpiMaintenance_prolif_adjusted": 0.660307,
+    "p_adjusted": 0.052652,
+    "proliferation_attenuation_pct": 83.723762
+  },
+  "bot_miss_witnesses": [],
+  "study_id": "109FvP",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_upgrades": {
+    "enter_core_huber_irls_confounder_residualization": {
+      "n_shared_genes": 136,
+      "estimator": "huber_irls",
+      "slope": 0.851652,
+      "corr_r_disease_vs_proliferation": 0.913332,
+      "corr_p": 0.0,
+      "f13_raw_z": {
+        "DNMT1": 3.9887,
+        "DNMT3A": 1.047,
+        "TET2": 3.769,
+        "TET3": 4.5937,
+        "HDAC1": 11.0795,
+        "HDAC2": 2.0076,
+        "EZH2": 8.8888,
+        "SUZ12": 4.5655
+      },
+      "f13_residualized_z": {
+        "DNMT1": 0.5765,
+        "DNMT3A": 1.9291,
+        "TET2": 1.0401,
+        "TET3": 2.4114,
+        "HDAC1": 4.9547,
+        "HDAC2": -0.1068,
+        "EZH2": 2.1026,
+        "SUZ12": 2.5547
+      },
+      "f13_boot_ci95": {
+        "DNMT1": [
+          0.268476,
+          0.884034
+        ],
+        "DNMT3A": [
+          1.640996,
+          2.228917
+        ],
+        "TET2": [
+          0.767045,
+          1.318587
+        ],
+        "TET3": [
+          2.174073,
+          2.675488
+        ],
+        "HDAC1": [
+          4.468863,
+          5.447103
+        ],
+        "HDAC2": [
+          -0.342775,
+          0.154748
+        ],
+        "EZH2": [
+          1.560398,
+          2.647276
+        ],
+        "SUZ12": [
+          2.320287,
+          2.811745
+        ]
+      }
+    }
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "LIVE_COMPLETED",
+  "timestamp_utc": "2026-12-26T08:22:03Z"
+}

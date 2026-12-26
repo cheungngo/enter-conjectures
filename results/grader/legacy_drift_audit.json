@@ -1,5 +1,5 @@
 {
-  "grader_version": "2.93.0",
+  "grader_version": "2.94.0",
   "governance": {
     "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": true,
@@ -11,13 +11,13 @@
     "TWO_AXIS_DECOUPLING": true,
     "TARGET_EC2026_RELEASE": "v19.0.0"
   },
-  "generated_utc": "2026-12-26T11:03:56Z",
-  "n_studies": 2031,
+  "generated_utc": "2026-12-26T11:21:19Z",
+  "n_studies": 2056,
   "n_new_v11_v16_studies": 1482,
-  "n_findings": 2031,
+  "n_findings": 2056,
   "n_conjecture_hypotheses": 342,
   "n_atlas_targets": 29,
-  "n_legacy_drift_issues": 103,
+  "n_legacy_drift_issues": 104,
   "issues": [
     {
       "issue_id": "DRIFT-01",
@@ -1048,6 +1048,16 @@
       "verified_value": "21 live multi-omic studies integrated across 46 public data streams applying all 11/11 cheungngo/enter-genomics packages (HTR2A-GRM2/GNAQ Visium+CR2, NAADP/TPCN1/CD38, chrX HTR2C, Kwan Lab 1.70GB SQLite Psilo vs Ket + 5.78x CR2 pseudoreplication firewall, cortical adenosine-OXPHOS, 1h-to-1m TOST decay, sensory-light/X02 firewall, LSD anti-ageing deconvolution, 7-lineage XCI null boundary, GABRA5-KCC2 Pareto backfire, Trehalose-ERAD ACAT p=1.62e-75, SV2A/racetam falsification, APAP-DAGLA 33.5x brain/liver split, 0.023% human SN GLP1R wall, PDB 6WGT/Ser242-Ala242 S5.46A + HTR2B firewall, 5-ancestry 1000G LD fragility, 28-drug OpenFDA True-PS + 8,059 CT.gov trials): 6 AST-clean modules (0 bare asserts, 0 hardcoded paths), 80 artifacts sealed under tri-schema ENTER-SHA256-MANIFEST/2.0, graded 21/21 S1_GOLD (18 A+ / 3 D: rDrugN009, rDrugN010, rDrugN017) in enter-conjectures-grader v2.93.0.",
       "severity": "RESOLVED",
       "resolution_in_grader": "Retain Suite rDrugN_R1 (21/21 S1_GOLD: 18 A+ / 3 D) with explicit preservation of the 3 falsification/null boundaries (rDrugN009, rDrugN010, rDrugN017)."
+    },
+    {
+      "issue_id": "DRIFT-104",
+      "category": "SUITE_109F_25STUDY_HIV_RESILIENCE_PATH_SCRUB_ASSERT_FIX_AND_GRADER_INTEGRATION",
+      "affected_entity": "Suite 109F-R2 v2.0.0 (109Fv0 + 109FvA-109FvX, 25 studies across Tracks 0-6; src/suite_109f/, notebooks/Programme_109F_25Studies.ipynb, results/109F/SHA256_MANIFEST_109F.json)",
+      "source_artifact": "results/109F/SHA256_MANIFEST_109F.json",
+      "reported_value": "Incoming stage3_figures_tests_notebook.py contained 1 bare assert statement (line 448); 6 pipeline scripts, Programme_109F_25Studies.ipynb, and provenance/pytest_dual_mode_log.txt contained 25 hardcoded container /working_dir/ paths; SHA256_MANIFEST_109F.json lacked sha256_by_path/checksums/hashes tri-schema aliases and 109F_enter_connections_claims.jsonl lacked suite_id/kis_version='2.0' fields.",
+      "verified_value": "25 HIV host epigenetic recovery & multi-organ single-cell resilience studies (22 LIVE_COMPLETED + 3 PARTIAL_LIVE_WITH_BOT_MISS with zero imputation, >1.08M live single cells/nuclei & >3.79M methylation probes across 9 enter-genomics packages) hardened in src/suite_109f/ (0 bare asserts, 0 hardcoded container paths), scrubbed Programme_109F_25Studies.ipynb & pytest_dual_mode_log.txt, sealed 54 artifacts under tri-schema ENTER-SHA256-MANIFEST/2.0, normalized 24 ENTER-KIS 2.0 JSONL claims, and graded under enter-conjectures-grader v2.94.0 (2,056 studies / 100 suites).",
+      "severity": "RESOLVED",
+      "resolution_in_grader": "Crosses the 100-suite milestone (2,056 studies) with full -O dual-mode safety, portable path resolution, grounded D grading for 109FvN (327K-CpG NAD+ depletion bounded null) and 109FvP (83.72% Huber-IRLS proliferation confounding), and typed bot_MISS provenance on 109FvG/109FvI/109FvQ without zero-imputation."
     }
   ]
 }

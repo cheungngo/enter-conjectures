@@ -1,0 +1,147 @@
+{
+  "track": "Track 3: Myeloid Trained Immunity & Vascular-Atheroma Coupling",
+  "title": "HIV-Associated Pulmonary Fibroblast Remodeling & M03 ECM-vs-Checkpoint Split (GSE319646)",
+  "execution_status": "LIVE_COMPLETED",
+  "outcome": "REPLICATED_MULTI_OMIC",
+  "grade": "A+",
+  "bot_miss_count": 0,
+  "datasets": [
+    "GSE319646 (15 live-executed human lung scRNA-seq 10x libraries: 7 HIV+ vs 8 HIV- Normal donors)",
+    "GSE205501",
+    "GSE282545"
+  ],
+  "metrics": {
+    "gse319646_n_samples_live_meta": 15,
+    "m03_ecm_in_cd38hi_cd8": {
+      "n_genes": 10,
+      "hedges_g_CD38hi_vs_IL7Rpos": 0.273681,
+      "p_val": 0.414307
+    },
+    "m03_ecm_in_tat_rna": {
+      "n_genes": 10,
+      "hedges_g_Tat_vs_TetOFF": 1.959587,
+      "p_val": 0.043909
+    }
+  },
+  "bot_miss_witnesses": [],
+  "study_id": "109FvL",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_live_gse319646_lung_single_cell": {
+    "n_lung_donors_executed": 15,
+    "n_hiv_pos_lungs": 7,
+    "n_normal_lungs": 8,
+    "total_lung_cells_quantified": 40397,
+    "total_lung_fibroblasts": 14604,
+    "total_lung_cd8_t_cells": 89,
+    "compartment_contrasts": {
+      "F01_IFN_STAT1_MHC1": {
+        "all_lung_g": 0.473473,
+        "all_lung_p": 0.37297,
+        "fibroblast_g": -0.52905,
+        "fibroblast_p": 0.34428,
+        "lung_cd8_g": 0.087288,
+        "lung_cd8_p": 0.902632,
+        "fibroblast_vs_lungCD8_g": -0.278468,
+        "fibroblast_vs_lungCD8_p": 0.594143
+      },
+      "F04_CHECKPOINT_EXHAUSTION": {
+        "all_lung_g": -0.265446,
+        "all_lung_p": 0.621839,
+        "fibroblast_g": -0.797307,
+        "fibroblast_p": 0.169319,
+        "lung_cd8_g": 0.085689,
+        "lung_cd8_p": 0.883041,
+        "fibroblast_vs_lungCD8_g": -0.530297,
+        "fibroblast_vs_lungCD8_p": 0.36933
+      },
+      "F24_ECM_FIBROSIS_M03": {
+        "all_lung_g": -1.178862,
+        "all_lung_p": 0.035753,
+        "fibroblast_g": -0.843635,
+        "fibroblast_p": 0.127298,
+        "lung_cd8_g": -5.454913,
+        "lung_cd8_p": 0.007404,
+        "fibroblast_vs_lungCD8_g": 2.837184,
+        "fibroblast_vs_lungCD8_p": 0.006836
+      },
+      "F15_MITOCARTA_OXPHOS_CORE": {
+        "all_lung_g": -0.860001,
+        "all_lung_p": 0.146529,
+        "fibroblast_g": -1.119,
+        "fibroblast_p": 0.075122,
+        "lung_cd8_g": -0.678177,
+        "lung_cd8_p": 0.462603,
+        "fibroblast_vs_lungCD8_g": 0.93867,
+        "fibroblast_vs_lungCD8_p": 0.120594
+      },
+      "GENE_COL1A1": {
+        "all_lung_g": -0.873037,
+        "all_lung_p": 0.108843,
+        "fibroblast_g": 0.708936,
+        "fibroblast_p": 0.194671,
+        "lung_cd8_g": -5.512303,
+        "lung_cd8_p": 0.008592,
+        "fibroblast_vs_lungCD8_g": 2.413527,
+        "fibroblast_vs_lungCD8_p": 0.044669
+      },
+      "GENE_COL1A2": {
+        "all_lung_g": -1.131029,
+        "all_lung_p": 0.05587,
+        "fibroblast_g": -0.234797,
+        "fibroblast_p": 0.662718,
+        "lung_cd8_g": -6.250336,
+        "lung_cd8_p": 0.006702,
+        "fibroblast_vs_lungCD8_g": 1.677804,
+        "fibroblast_vs_lungCD8_p": 0.087628
+      },
+      "GENE_DCN": {
+        "all_lung_g": -1.254809,
+        "all_lung_p": 0.027052,
+        "fibroblast_g": 0.14253,
+        "fibroblast_p": 0.779717,
+        "lung_cd8_g": -4.423653,
+        "lung_cd8_p": 0.013247,
+        "fibroblast_vs_lungCD8_g": 1.795517,
+        "fibroblast_vs_lungCD8_p": 0.096162
+      },
+      "GENE_PDCD1": {
+        "all_lung_g": -0.424687,
+        "all_lung_p": 0.407101,
+        "fibroblast_g": -1.10331,
+        "fibroblast_p": 0.039767,
+        "lung_cd8_g": -1.018256,
+        "lung_cd8_p": 0.186246,
+        "fibroblast_vs_lungCD8_g": -0.978114,
+        "fibroblast_vs_lungCD8_p": 0.306871
+      }
+    }
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "LIVE_COMPLETED",
+  "timestamp_utc": "2026-12-26T08:22:01Z"
+}

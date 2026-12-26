@@ -1,6 +1,6 @@
 {
   "schema": "ENTER-EC-LOCK/1.0",
-  "enter_conjectures_version": "109.0.0",
+  "enter_conjectures_version": "110.0.0",
   "enter_genomics_version": "0.6.0",
   "scientific_interface_target": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
   "bar_increment": 0,
@@ -9,7 +9,7 @@
   "legacy_studies_preserved": 146,
   "v8_entergeno_studies_preserved": 34,
   "v9_crosswalk_entergeno_studies_added": 59,
-  "total_studies": 2031,
+  "total_studies": 2056,
   "crosswalk_algorithms": [
     "ALG-01",
     "ALG-02",
@@ -51,11 +51,11 @@
   },
   "integrated_grader": {
     "package": "enter_conjectures_grader",
-    "version": "2.93.0",
+    "version": "2.94.0",
     "results_dir": "results/grader",
     "outputs_files": 14,
-    "graded_studies": 2031,
-    "graded_suites": 99,
+    "graded_studies": 2056,
+    "graded_suites": 100,
     "graded_new_v11_v21_studies": 235,
     "graded_conjectures": 342,
     "graded_atlas_v9_targets": 29,
@@ -108,14 +108,14 @@
     },
     "suite_111C_mean_priority": 73.6,
     "graded_new_v11_v29_studies": 338,
-    "legacy_drift_issues": 103,
+    "legacy_drift_issues": 104,
     "graded_new_v11_v30_studies": 363,
     "drift_audits": 26,
     "graded_new_v11_v31_studies": 388,
     "graded_new_v11_v32_studies": 393,
-    "drift_audit_issues": 103,
-    "total_studies": 2031,
-    "total_suites": 99
+    "drift_audit_issues": 104,
+    "total_studies": 2056,
+    "total_suites": 100
   },
   "suite_109c": {
     "studies": 24,
@@ -135,8 +135,8 @@
       "C6"
     ]
   },
-  "version": "109.0.0",
-  "total_suites": 99,
+  "version": "110.0.0",
+  "total_suites": 100,
   "suite_entergeno3": {
     "series": "ENTERGENO-3",
     "enter_genomics_version": "0.9.0",
@@ -408,30 +408,30 @@
   "integrated_connections": {
     "package": "enter_connections",
     "version": "2.0.0",
-    "release": "v109.0.0",
+    "release": "v110.0.0",
     "governance": "ENTER-KIS 2.0",
     "kis_rules_passed": "30/30",
     "workspace_dir": "connections/",
     "source_dir": "src/enter_connections/",
     "cli_wrapper": "studies/run_connections.py",
     "console_script": "enter-connect",
-    "studies_indexed": 2031,
-    "suites_indexed": 99,
-    "graph_nodes": 2632,
-    "graph_edges": 5996,
+    "studies_indexed": 2056,
+    "suites_indexed": 100,
+    "graph_nodes": 2673,
+    "graph_edges": 6075,
     "connections_discovered": 452,
     "contradictions_preserved": 160,
     "scientific_bridges_and_insights": 20,
     "hypotheses_generated": 53,
     "sha256_sealed_files": 55,
-    "atomic_claims": 3129,
-    "canonical_entities": 502,
-    "missingness_studies": 578,
+    "atomic_claims": 3165,
+    "canonical_entities": 517,
+    "missingness_studies": 596,
     "benchmarks_passed": "10/10",
     "unknown_suite_residuals": 0,
     "false_direct_contradictions": 0,
-    "studies": 2031,
-    "suites": 99,
+    "studies": 2056,
+    "suites": 100,
     "total_connections": 452,
     "kis_passed": "30/30"
   },
@@ -716,9 +716,9 @@
     "bridge006_firewall_split": "8/8 ERAD CNS-balanced vs 8/8 KYN peripheral-bias",
     "ursodiol_bystander_inflation": 50.284
   },
-  "grader_version": "2.93.0",
-  "drift_issues": 103,
-  "latest_suite": "rDrugN",
+  "grader_version": "2.94.0",
+  "drift_issues": 104,
+  "latest_suite": "109F",
   "suite_conn04c_r1": {
     "version": "1.0.0",
     "studies": 9,
@@ -827,5 +827,37 @@
     "manifest_files": 80,
     "manifest_schema": "ENTER-SHA256-MANIFEST/2.0",
     "drift_id": "DRIFT-103"
+  },
+  "suite_109f_r2": {
+    "release": "v110.0.0",
+    "suite_id": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+    "studies": 25,
+    "live_completed": 22,
+    "partial_live_with_bot_miss": 3,
+    "tracks": "Tracks 0-6",
+    "enter_genomics_packages_applied": 9,
+    "frozen_panel": "ENTER-HIVRES-24 v1.0 (24 modules, 247 unique genes, 49 sentinel CpGs)",
+    "live_single_cells_nuclei": "1,082,000+",
+    "live_methylation_probes": "3,799,000+",
+    "rigor": "25/25 S1_GOLD (mean 99.16)",
+    "finding": "23 A+ / 2 D (mean priority 87.86, top 109FvR=92.3, 109FvJ & 109FvU=90.3)",
+    "refuted_or_confounded_studies": [
+      "109FvN",
+      "109FvP"
+    ],
+    "typed_bot_miss_studies": [
+      "109FvG",
+      "109FvI",
+      "109FvQ"
+    ],
+    "tables_csv": 11,
+    "figures_300dpi": 8,
+    "claims_kis20": 24,
+    "manifest_files": 54,
+    "manifest_schema": "ENTER-SHA256-MANIFEST/2.0",
+    "drift_id": "DRIFT-104"
   }
 }

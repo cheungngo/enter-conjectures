@@ -1,0 +1,21 @@
+ledger_id,gate_name,status,evidence
+L01,PUBLIC_DATA_ONLY,PASS,100% live open-access GEO/GTEx/Ensembl/EBI/SigCom/OT/CTgov/FAERS datasets
+L02,ZERO_SYNTHETIC_OBSERVATIONS,PASS,SYNTHETIC_BIOLOGICAL_OBSERVATIONS=False across all 25 studies
+L03,TYPED_BOT_MISS_NO_ZERO_IMPUTE,PASS,3 remaining multi-GB witnesses typed; 5 R1 bot_MISS closed live in R2; zero_imputed=False
+L04,STRICT_RFC8259_JSON,PASS,All JSON artifacts serialized with allow_nan=False and parse_constant verified
+L05,FROZEN_PANEL_SHA256,PASS,ENTER-HIVRES-24 v1.0 SHA-256=5c130c9b0f11d775...
+L06,DONOR_LEVEL_PAIRED_INFERENCE,PASS,"enter_cell CR2, paired_donor_contrast, wild_cluster_bootstrap_paired, exact_donor_signflip_test"
+L07,LEUKOCYTE_COMPOSITION_CONTROL,PASS,EpiDISH PC CR2 adjustment in 109FvA retains 66-88% of IFN/MHC-I recovery
+L08,TOST_EQUIVALENCE_CALIBRATION,PASS,cgr_enter.tost_equivalence_test confirms Q1 clock stability (109FvA) & pure-NAD+ null (109FvN)
+L09,LEAVE_ONE_DRIVER_OUT_JACKKNIFE,PASS,enter_core.leave_one_gene_out_jackknife certifies CD38 singular driver in 109FvM
+L10,NEGATIVE_CONTROL_FALSIFICATION,PASS,"GSE282353 NAMPT-KO 0/16,363 FDR<0.05 vs 24.90% chronological ageing (109FvN)"
+L11,PROLIFERATION_CONFOUNDER_FIREWALL,PASS,enter_core.residualize_confounder_signature Huber-IRLS attenuates F13 by 83.72% (109FvP)
+L12,SIMPSON_POLARITY_AND_SIGN_CANCEL,PASS,enter_core.relative_sign_cancellation_audit & enter_spatial stratum permutation (109FvK)
+L13,TPE_OLD_SUBTELOMERIC_STEIGER,PASS,enter_core.steiger_dependent_r_test proves ISG15<->MX1 post-ART decoupling (109FvD)
+L14,WAKEFIELD_ABF_COLOC_PRIOR_SURFACE,PASS,enter_coloc Wakefield ABF & 27-cell prior robustness surface on GTEx v8 eQTLs (109FvJ)
+L15,CROSS_ANCESTRY_AFR_LD_FIREWALL,PASS,Live Ensembl 1000G CEU/YRI/CHB LD + enter_core decoupling index + Nigerian EPIC (109FvQ-R)
+L16,CIS_MR_FIELLER_CONFIDENCE_SETS,PASS,enter_mr Wald ratio & exact Fieller 95% confidence sets across 5 host modifiers (109FvR)
+L17,LIVE_SINGLE_CELL_MULTI_TISSUE_CLOSURE,PASS,"5 scRNA/snMultiome cohorts streamed live: PBMC, Colon CD3+, Perinatal, NK, Lung, Cannabis (109FvE-L,S)"
+L18,SIGCOM_LINCS_DUAL_BACKFIRE_PARETO,PASS,"enter_core.query_sigcom_dual_live (1,000 sigs) + score_dual_backfire_reversal + Pareto frontier"
+L19,OPENFDA_FAERS_TRUE_PS_ROR,PASS,7/7 ART+HDT co-admin profiles identifiable across 21.05M FAERS reports with ROR guardrails
+L20,DUAL_MODE_ZERO_BARE_ASSERT_PYTEST,PASS,Explicit pytest.fail checks pass identically under python3 and python3 -O + SHA256_MANIFEST/2.0

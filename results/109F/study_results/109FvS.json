@@ -1,0 +1,386 @@
+{
+  "track": "Track 5: Multi-Ancestry Portability, QTLs & Specificity",
+  "title": "Comorbidity Epigenetic Specificity Audit: TB Co-Infection (GSE304107) & Chronic Cannabis (GSE356640) in PLWH",
+  "execution_status": "LIVE_COMPLETED",
+  "outcome": "REPLICATED_MULTI_OMIC",
+  "grade": "A+",
+  "bot_miss_count": 0,
+  "datasets": [
+    "GSE304107 (30 PLWH EPICv2 886,005 probes streamed live via cgr_enter.collapse_epicv2_probe_id: ActiveTB vs LatentTB vs NoTB)",
+    "GSE356640 (12 PLWH snMultiome PBMC libraries streamed live: 6 Cannabis Users vs 6 Non-users)"
+  ],
+  "metrics": {
+    "gse304107_n_tb_hiv": 30,
+    "gse356640_n_cannabis_hiv_multiome": 44
+  },
+  "bot_miss_witnesses": [],
+  "study_id": "109FvS",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_live_comorbidity_specificity": {
+    "gse304107_epicv2": {
+      "n_collapsed_panel_cpgs": 2812,
+      "n_active_tb": 10,
+      "n_latent_tb": 10,
+      "n_no_tb": 10,
+      "sentinel_contrasts": {
+        "cg07839457": {
+          "category": "IFN_MHC1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.744355,
+          "p_ActiveTB_vs_NoTB": 0.100531,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.230276,
+          "p_LatentTB_vs_NoTB": 0.598707
+        },
+        "cg22930808": {
+          "category": "IFN_MHC1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.386667,
+          "p_ActiveTB_vs_NoTB": 0.378577,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.547521,
+          "p_LatentTB_vs_NoTB": 0.217396
+        },
+        "cg21549285": {
+          "category": "IFN_MHC1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.032238,
+          "p_ActiveTB_vs_NoTB": 0.940889,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.386579,
+          "p_LatentTB_vs_NoTB": 0.384599
+        },
+        "cg06872964": {
+          "category": "IFN_MHC1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.21998,
+          "p_ActiveTB_vs_NoTB": 0.616087,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.012625,
+          "p_LatentTB_vs_NoTB": 0.976811
+        },
+        "cg05552874": {
+          "category": "IFN_MHC1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.168532,
+          "p_ActiveTB_vs_NoTB": 0.700272,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.084925,
+          "p_LatentTB_vs_NoTB": 0.845173
+        },
+        "cg03607951": {
+          "category": "IFN_MHC1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.3125,
+          "p_ActiveTB_vs_NoTB": 0.476313,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.001383,
+          "p_LatentTB_vs_NoTB": 0.99746
+        },
+        "cg16411857": {
+          "category": "IFN_MHC1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.152036,
+          "p_ActiveTB_vs_NoTB": 0.729573,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.17938,
+          "p_LatentTB_vs_NoTB": 0.682064
+        },
+        "cg13452062": {
+          "category": "IFN_MHC1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.377425,
+          "p_ActiveTB_vs_NoTB": 0.389902,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.418295,
+          "p_LatentTB_vs_NoTB": 0.34208
+        },
+        "cg14864167": {
+          "category": "IFN_MHC1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.940659,
+          "p_ActiveTB_vs_NoTB": 0.041508,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.992158,
+          "p_LatentTB_vs_NoTB": 0.032554
+        },
+        "cg07107453": {
+          "category": "TPE_OLD_ISG15",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.089316,
+          "p_ActiveTB_vs_NoTB": 0.837374,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.125838,
+          "p_LatentTB_vs_NoTB": 0.772546
+        },
+        "cg13304609": {
+          "category": "TPE_OLD_ISG15",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.302745,
+          "p_ActiveTB_vs_NoTB": 0.488736,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.040799,
+          "p_LatentTB_vs_NoTB": 0.925296
+        },
+        "cg10549986": {
+          "category": "TPE_OLD_ISG15",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.463629,
+          "p_ActiveTB_vs_NoTB": 0.297216,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.571113,
+          "p_LatentTB_vs_NoTB": 0.199228
+        },
+        "cg16867657": {
+          "category": "INTRINSIC_CLOCK_Q1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.129125,
+          "p_ActiveTB_vs_NoTB": 0.766725,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.131379,
+          "p_LatentTB_vs_NoTB": 0.7626
+        },
+        "cg07553761": {
+          "category": "INTRINSIC_CLOCK_Q1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.619216,
+          "p_ActiveTB_vs_NoTB": 0.166631,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.33856,
+          "p_LatentTB_vs_NoTB": 0.439635
+        },
+        "cg06639320": {
+          "category": "INTRINSIC_CLOCK_Q1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.200902,
+          "p_ActiveTB_vs_NoTB": 0.644706,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.25118,
+          "p_LatentTB_vs_NoTB": 0.56487
+        },
+        "cg09809672": {
+          "category": "INTRINSIC_CLOCK_Q1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.006655,
+          "p_ActiveTB_vs_NoTB": 0.987823,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.342104,
+          "p_LatentTB_vs_NoTB": 0.434916
+        },
+        "cg22454769": {
+          "category": "INTRINSIC_CLOCK_Q1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.620333,
+          "p_ActiveTB_vs_NoTB": 0.167656,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.617166,
+          "p_LatentTB_vs_NoTB": 0.166809
+        },
+        "cg24079702": {
+          "category": "INTRINSIC_CLOCK_Q1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.52267,
+          "p_ActiveTB_vs_NoTB": 0.238192,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.492183,
+          "p_LatentTB_vs_NoTB": 0.266779
+        },
+        "cg06493994": {
+          "category": "INTRINSIC_CLOCK_Q1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.271848,
+          "p_ActiveTB_vs_NoTB": 0.533669,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.267739,
+          "p_LatentTB_vs_NoTB": 0.54059
+        },
+        "cg19283806": {
+          "category": "INTRINSIC_CLOCK_Q1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.072534,
+          "p_ActiveTB_vs_NoTB": 0.867414,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.350518,
+          "p_LatentTB_vs_NoTB": 0.423861
+        },
+        "cg10501210": {
+          "category": "INTRINSIC_CLOCK_Q1",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.357764,
+          "p_ActiveTB_vs_NoTB": 0.416668,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.560809,
+          "p_LatentTB_vs_NoTB": 0.211728
+        },
+        "cg00795812": {
+          "category": "CHECKPOINT_PDCD1_LAG3_IL7R",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.696071,
+          "p_ActiveTB_vs_NoTB": 0.122664,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.724643,
+          "p_LatentTB_vs_NoTB": 0.110332
+        },
+        "cg11429292": {
+          "category": "CHECKPOINT_PDCD1_LAG3_IL7R",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -1.277531,
+          "p_ActiveTB_vs_NoTB": 0.008375,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.927842,
+          "p_LatentTB_vs_NoTB": 0.043961
+        },
+        "cg27051683": {
+          "category": "CHECKPOINT_PDCD1_LAG3_IL7R",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.58614,
+          "p_ActiveTB_vs_NoTB": 0.189207,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.806706,
+          "p_LatentTB_vs_NoTB": 0.078041
+        },
+        "cg10557907": {
+          "category": "CHECKPOINT_PDCD1_LAG3_IL7R",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.313097,
+          "p_ActiveTB_vs_NoTB": 0.474209,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.185194,
+          "p_LatentTB_vs_NoTB": 0.672701
+        },
+        "cg01485549": {
+          "category": "CHECKPOINT_PDCD1_LAG3_IL7R",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.562012,
+          "p_ActiveTB_vs_NoTB": 0.206325,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.418831,
+          "p_LatentTB_vs_NoTB": 0.341632
+        },
+        "cg23071186": {
+          "category": "CHECKPOINT_PDCD1_LAG3_IL7R",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.782261,
+          "p_ActiveTB_vs_NoTB": 0.086021,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.429982,
+          "p_LatentTB_vs_NoTB": 0.328834
+        },
+        "cg01059398": {
+          "category": "CD38_NAD_METABOLIC",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.396749,
+          "p_ActiveTB_vs_NoTB": 0.367772,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.547819,
+          "p_LatentTB_vs_NoTB": 0.217181
+        },
+        "cg22796704": {
+          "category": "CD38_NAD_METABOLIC",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.668006,
+          "p_ActiveTB_vs_NoTB": 0.14148,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.799233,
+          "p_LatentTB_vs_NoTB": 0.081408
+        },
+        "cg05696877": {
+          "category": "CD38_NAD_METABOLIC",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.551393,
+          "p_ActiveTB_vs_NoTB": 0.214538,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.540373,
+          "p_LatentTB_vs_NoTB": 0.224274
+        },
+        "cg03546163": {
+          "category": "CD38_NAD_METABOLIC",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.415515,
+          "p_ActiveTB_vs_NoTB": 0.345427,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.56753,
+          "p_LatentTB_vs_NoTB": 0.201801
+        },
+        "cg19859270": {
+          "category": "CD38_NAD_METABOLIC",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.339962,
+          "p_ActiveTB_vs_NoTB": 0.437906,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.13403,
+          "p_LatentTB_vs_NoTB": 0.758097
+        },
+        "cg05575921": {
+          "category": "XCI_ESCAPEE_CHR_X",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.474584,
+          "p_ActiveTB_vs_NoTB": 0.294391,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.328655,
+          "p_LatentTB_vs_NoTB": 0.458162
+        },
+        "cg03636183": {
+          "category": "XCI_ESCAPEE_CHR_X",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.255029,
+          "p_ActiveTB_vs_NoTB": 0.559077,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.31876,
+          "p_LatentTB_vs_NoTB": 0.467893
+        },
+        "cg21566642": {
+          "category": "XCI_ESCAPEE_CHR_X",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.271786,
+          "p_ActiveTB_vs_NoTB": 0.535397,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.358964,
+          "p_LatentTB_vs_NoTB": 0.412981
+        },
+        "cg01940273": {
+          "category": "XCI_ESCAPEE_CHR_X",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.370181,
+          "p_ActiveTB_vs_NoTB": 0.402719,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.323744,
+          "p_LatentTB_vs_NoTB": 0.461669
+        },
+        "cg03707168": {
+          "category": "EPIDISH_LEUKOCYTE_PROXIES",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.447698,
+          "p_ActiveTB_vs_NoTB": 0.313138,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.044707,
+          "p_LatentTB_vs_NoTB": 0.918044
+        },
+        "cg25939861": {
+          "category": "EPIDISH_LEUKOCYTE_PROXIES",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 1.008488,
+          "p_ActiveTB_vs_NoTB": 0.03089,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.862514,
+          "p_LatentTB_vs_NoTB": 0.059331
+        },
+        "cg04208403": {
+          "category": "EPIDISH_LEUKOCYTE_PROXIES",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -1.207892,
+          "p_ActiveTB_vs_NoTB": 0.011479,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.782426,
+          "p_LatentTB_vs_NoTB": 0.087974
+        },
+        "cg15219145": {
+          "category": "EPIDISH_LEUKOCYTE_PROXIES",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.30105,
+          "p_ActiveTB_vs_NoTB": 0.49149,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.4644,
+          "p_LatentTB_vs_NoTB": 0.29322
+        },
+        "cg06690548": {
+          "category": "EPIDISH_LEUKOCYTE_PROXIES",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.157038,
+          "p_ActiveTB_vs_NoTB": 0.718164,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.064534,
+          "p_LatentTB_vs_NoTB": 0.881928
+        },
+        "cg17501210": {
+          "category": "EPIDISH_LEUKOCYTE_PROXIES",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": -0.473205,
+          "p_ActiveTB_vs_NoTB": 0.284289,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": -0.635744,
+          "p_LatentTB_vs_NoTB": 0.15666
+        },
+        "cg13250001": {
+          "category": "EPIDISH_LEUKOCYTE_PROXIES",
+          "hedges_g_ActiveTB_vs_NoTB_PLWH": 0.057761,
+          "p_ActiveTB_vs_NoTB": 0.89437,
+          "hedges_g_LatentTB_vs_NoTB_PLWH": 0.10719,
+          "p_LatentTB_vs_NoTB": 0.805568
+        }
+      }
+    },
+    "gse356640_cannabis_snmultiome": {
+      "n_donors_streamed": 12,
+      "n_users": 6,
+      "n_non_users": 6,
+      "total_nuclei_quantified": 93232,
+      "module_contrasts_User_vs_NonUser": {
+        "F01_IFN_STAT1_MHC1": {
+          "hedges_g_CannabisUser_vs_NonUser_PLWH": 0.035463,
+          "p_val": 0.948509
+        },
+        "F04_CHECKPOINT_EXHAUSTION": {
+          "hedges_g_CannabisUser_vs_NonUser_PLWH": 0.190035,
+          "p_val": 0.730377
+        },
+        "F06_CD38_NAD_CONSUMPTION": {
+          "hedges_g_CannabisUser_vs_NonUser_PLWH": -0.266427,
+          "p_val": 0.628961
+        },
+        "F12_CD40_NFKB_VASCULAR": {
+          "hedges_g_CannabisUser_vs_NonUser_PLWH": 0.176939,
+          "p_val": 0.746805
+        },
+        "F15_MITOCARTA_OXPHOS_CORE": {
+          "hedges_g_CannabisUser_vs_NonUser_PLWH": 0.201511,
+          "p_val": 0.713458
+        }
+      }
+    }
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "LIVE_COMPLETED",
+  "timestamp_utc": "2026-12-26T08:22:03Z"
+}

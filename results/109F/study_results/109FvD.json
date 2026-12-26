@@ -1,0 +1,79 @@
+{
+  "track": "Track 1: Longitudinal Methylome Closure & Causality",
+  "title": "Epigenetic Entropy, Variance Expansion & Subtelomeric TPE-OLD (1p36.33 ISG15) Decoupling",
+  "execution_status": "LIVE_COMPLETED",
+  "outcome": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "grade": "A+",
+  "bot_miss_count": 0,
+  "datasets": [
+    "GSE217633 (184 exact pairs, 3,385 streamed CpGs)",
+    "GSE53840"
+  ],
+  "metrics": {
+    "n_cpgs_variance_audited": 3385,
+    "pct_cpgs_sd_contracted_postART": 38.020679,
+    "pct_cpgs_sd_expanded_postART": 61.979321,
+    "median_sd_ratio_post_vs_pre": 1.032293,
+    "iqr_sd_ratio": [
+      0.960634,
+      1.105219
+    ],
+    "gavish_donoho_effective_rank_delta_beta": 19,
+    "tpe_old_isg15_decoupling": {
+      "preART": {
+        "rho_ISG15_MX1": 0.454046,
+        "p_ISG15_MX1": 0.0,
+        "rho_ISG15_NLRC5": 0.241711,
+        "p_ISG15_NLRC5": 0.000979
+      },
+      "postART": {
+        "rho_ISG15_MX1": 0.056536,
+        "p_ISG15_MX1": 0.447155,
+        "rho_ISG15_NLRC5": -0.003948,
+        "p_ISG15_NLRC5": 0.957703
+      }
+    }
+  },
+  "bot_miss_witnesses": [],
+  "study_id": "109FvD",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_upgrades": {
+    "enter_core_normalized_fragmentation_entropy_delta_beta": 0.703314,
+    "enter_core_steiger_tpe_old_decoupling_test": {
+      "n": 183,
+      "r_ISG15_MX1_pre": 0.454046,
+      "r_ISG15pre_MX1post": 0.268804,
+      "r_MX1pre_MX1post": 0.710189,
+      "steiger_z": 3.288161,
+      "steiger_p": 0.001008
+    }
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "LIVE_COMPLETED",
+  "timestamp_utc": "2026-12-26T08:22:00Z"
+}

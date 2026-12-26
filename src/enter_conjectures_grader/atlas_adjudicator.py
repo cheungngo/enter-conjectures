@@ -2235,4 +2235,31 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+
+    if (repo / "results" / "109F" / "SHA256_MANIFEST_109F.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-104",
+                severity="RESOLVED",
+                category="SUITE_109F_25STUDY_HIV_RESILIENCE_PATH_SCRUB_ASSERT_FIX_AND_GRADER_INTEGRATION",
+                affected_entity="Suite 109F-R2 v2.0.0 (109Fv0 + 109FvA-109FvX, 25 studies across Tracks 0-6; src/suite_109f/, notebooks/Programme_109F_25Studies.ipynb, results/109F/SHA256_MANIFEST_109F.json)",
+                source_artifact="results/109F/SHA256_MANIFEST_109F.json",
+                reported_value=(
+                    "Incoming stage3_figures_tests_notebook.py contained 1 bare assert statement (line 448); "
+                    "6 pipeline scripts, Programme_109F_25Studies.ipynb, and provenance/pytest_dual_mode_log.txt contained 25 hardcoded container /working_dir/ paths; "
+                    "SHA256_MANIFEST_109F.json lacked sha256_by_path/checksums/hashes tri-schema aliases and 109F_enter_connections_claims.jsonl lacked suite_id/kis_version='2.0' fields."
+                ),
+                verified_value=(
+                    "25 HIV host epigenetic recovery & multi-organ single-cell resilience studies (22 LIVE_COMPLETED + 3 PARTIAL_LIVE_WITH_BOT_MISS with zero imputation, >1.08M live single cells/nuclei & >3.79M methylation probes across 9 enter-genomics packages) "
+                    "hardened in src/suite_109f/ (0 bare asserts, 0 hardcoded container paths), scrubbed Programme_109F_25Studies.ipynb & pytest_dual_mode_log.txt, "
+                    "sealed 54 artifacts under tri-schema ENTER-SHA256-MANIFEST/2.0, normalized 24 ENTER-KIS 2.0 JSONL claims, and graded under enter-conjectures-grader v2.94.0 (2,056 studies / 100 suites)."
+                ),
+                resolution_in_grader=(
+                    "Crosses the 100-suite milestone (2,056 studies) with full -O dual-mode safety, portable path resolution, grounded D grading for 109FvN (327K-CpG NAD+ depletion bounded null) and 109FvP (83.72% Huber-IRLS proliferation confounding), "
+                    "and typed bot_MISS provenance on 109FvG/109FvI/109FvQ without zero-imputation."
+                ),
+            )
+        )
+
     return issues

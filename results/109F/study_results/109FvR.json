@@ -1,0 +1,205 @@
+{
+  "track": "Track 5: Multi-Ancestry Portability, QTLs & Specificity",
+  "title": "5-Ancestry Host-Modifier GWAS & AFR LD Decoupling Firewall (EBI GWAS Catalog v2 + enter_core)",
+  "execution_status": "LIVE_COMPLETED",
+  "outcome": "REPLICATED_MULTI_OMIC",
+  "grade": "A+",
+  "bot_miss_count": 0,
+  "datasets": [
+    "EBI GWAS Catalog REST v2 (live)",
+    "CONN05C 1000G EUR/AFR LD benchmark"
+  ],
+  "metrics": {
+    "gwas_catalog_v2_associations": {
+      "NLRC5": 371,
+      "CD38": 35,
+      "PDCD1": 15,
+      "IL7R": 265,
+      "OAS1": 32,
+      "APOBEC3G": 2,
+      "ORAI1": 12,
+      "CD40": 192,
+      "NFKB1": 137
+    },
+    "total_live_gwas_associations": 1061,
+    "afr_ld_decoupling_audit": {
+      "OAS1": {
+        "afr_r2_portability": 0.048,
+        "decoupling_index": 0.952,
+        "classification": "AFR_LD_PORTABILITY_DECAY_FLAG"
+      },
+      "FOXRED2": {
+        "afr_r2_portability": 0.077,
+        "decoupling_index": 0.923,
+        "classification": "AFR_LD_PORTABILITY_DECAY_FLAG"
+      },
+      "SRL": {
+        "afr_r2_portability": 0.244,
+        "decoupling_index": 0.756,
+        "classification": "AFR_LD_PORTABILITY_DECAY_FLAG"
+      },
+      "APOBEC3G": {
+        "afr_r2_portability": 0.367,
+        "decoupling_index": 0.633,
+        "classification": "AFR_LD_PORTABILITY_DECAY_FLAG"
+      },
+      "ORAI1": {
+        "afr_r2_portability": 0.381,
+        "decoupling_index": 0.619,
+        "classification": "AFR_LD_PORTABILITY_DECAY_FLAG"
+      }
+    }
+  },
+  "bot_miss_witnesses": [],
+  "study_id": "109FvR",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_upgrades": {
+    "live_ensembl_1000g_ceu_yri_chb_ld_decoupling": {
+      "OAS1": {
+        "lead_snp": "rs10774671",
+        "n_ceu_high_ld_tags_r2_ge_0p8": 114,
+        "n_tags_retained_in_YRI_window": 6,
+        "mean_ceu_r2": 0.873334,
+        "effective_yri_r2": 0.013834,
+        "enter_core_decoupling_index": 0.984159,
+        "classification": "HIGH_AFR_DECOUPLING"
+      },
+      "IL7R": {
+        "lead_snp": "rs6897932",
+        "n_ceu_high_ld_tags_r2_ge_0p8": 22,
+        "n_tags_retained_in_YRI_window": 22,
+        "mean_ceu_r2": 0.939103,
+        "effective_yri_r2": 0.440161,
+        "enter_core_decoupling_index": 0.531296,
+        "classification": "HIGH_AFR_DECOUPLING"
+      },
+      "CD40": {
+        "lead_snp": "rs1883832",
+        "n_ceu_high_ld_tags_r2_ge_0p8": 11,
+        "n_tags_retained_in_YRI_window": 11,
+        "mean_ceu_r2": 0.962848,
+        "effective_yri_r2": 0.84299,
+        "enter_core_decoupling_index": 0.124482,
+        "classification": "MODERATE_OR_CONCORDANT_LD"
+      },
+      "NLRC5": {
+        "lead_snp": "rs289749",
+        "n_ceu_high_ld_tags_r2_ge_0p8": 4,
+        "n_tags_retained_in_YRI_window": 4,
+        "mean_ceu_r2": 0.923524,
+        "effective_yri_r2": 0.679834,
+        "enter_core_decoupling_index": 0.26387,
+        "classification": "MODERATE_OR_CONCORDANT_LD"
+      },
+      "IFNL4_ISG": {
+        "lead_snp": "rs12979860",
+        "n_ceu_high_ld_tags_r2_ge_0p8": 21,
+        "n_tags_retained_in_YRI_window": 21,
+        "mean_ceu_r2": 0.931983,
+        "effective_yri_r2": 0.520413,
+        "enter_core_decoupling_index": 0.441607,
+        "classification": "HIGH_AFR_DECOUPLING"
+      }
+    },
+    "enter_mr_gtex_v8_cis_wald_and_fieller": {
+      "OAS1": {
+        "instrument_variant": "rs10744785",
+        "gtex_tissue": "Whole_Blood",
+        "gamma_eqtl_nes": -0.239936,
+        "se_gamma": 0.027289,
+        "wald_iv_estimate": 1.000267,
+        "fieller_kind": "ConfidenceSetKind.BOUNDED",
+        "fieller_95_intervals": [
+          [
+            0.572367,
+            1.532775
+          ]
+        ]
+      },
+      "IL7R": {
+        "instrument_variant": "rs36027172",
+        "gtex_tissue": "Cells_Cultured_fibroblasts",
+        "gamma_eqtl_nes": -0.190333,
+        "se_gamma": 0.033207,
+        "wald_iv_estimate": 0.99825,
+        "fieller_kind": "ConfidenceSetKind.BOUNDED",
+        "fieller_95_intervals": [
+          [
+            0.546008,
+            1.714859
+          ]
+        ]
+      },
+      "CD40": {
+        "instrument_variant": "rs745307",
+        "gtex_tissue": "Whole_Blood",
+        "gamma_eqtl_nes": 0.42016,
+        "se_gamma": 0.028285,
+        "wald_iv_estimate": 0.404608,
+        "fieller_kind": "ConfidenceSetKind.BOUNDED",
+        "fieller_95_intervals": [
+          [
+            0.215855,
+            0.607698
+          ]
+        ]
+      },
+      "NLRC5": {
+        "instrument_variant": "rs11644125",
+        "gtex_tissue": "Whole_Blood",
+        "gamma_eqtl_nes": -0.372301,
+        "se_gamma": 0.026081,
+        "wald_iv_estimate": -0.77894,
+        "fieller_kind": "ConfidenceSetKind.BOUNDED",
+        "fieller_95_intervals": [
+          [
+            -1.081134,
+            -0.506678
+          ]
+        ]
+      },
+      "CD38": {
+        "instrument_variant": "rs7659350",
+        "gtex_tissue": "Artery_Tibial",
+        "gamma_eqtl_nes": -0.243807,
+        "se_gamma": 0.030354,
+        "wald_iv_estimate": -0.902353,
+        "fieller_kind": "ConfidenceSetKind.BOUNDED",
+        "fieller_95_intervals": [
+          [
+            -1.435517,
+            -0.483449
+          ]
+        ]
+      }
+    }
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "LIVE_COMPLETED",
+  "timestamp_utc": "2026-12-26T08:22:03Z"
+}

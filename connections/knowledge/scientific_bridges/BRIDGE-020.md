@@ -1,18 +1,19 @@
-# BRIDGE-020: Data-Driven Bridge (LINK-20): Atlas v9 target PDCD1 (tier UNKNOWN) triangulated across 5 studies
+# BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for GLP1R
 
-- **Source Connection:** `CONN-00416` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.31` | **Priority Score:** `76.55`
+- **Source Connection:** `CONN-00438` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:PDCD1 across 4 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:GLP1R across 5 suites.
 
 ## Supporting Studies
-- `108IvN` (108I)
-- `108JvS` (108J)
 - `ATLAS_V9` (UNKNOWN)
-- `CONN04CvD` (CONN04C)
-- `CONN04CvG` (CONN04C)
+- `CONN02BvD` (CONN02B)
+- `CONN02v0` (CONN02)
+- `CONN02vD` (CONN02)
+- `CONN05vE` (CONN05)
+- `rDrugN017` (rDrugN)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

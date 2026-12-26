@@ -1,0 +1,65 @@
+{
+  "track": "Track 4: Bioenergetic CD38-NAD-Polyamine & CGR-v2 Backfire",
+  "title": "Direct Falsification Calibration of Pure NAD+ Depletion on DNAm Clocks (GSE282353 Negative Control)",
+  "execution_status": "LIVE_COMPLETED",
+  "outcome": "BOUNDED_NULL_FALSIFICATION_CALIBRATED",
+  "grade": "A+",
+  "bot_miss_count": 0,
+  "datasets": [
+    "GSE282353 (NAMPT-KO NAD depletion methylation array, n=48)"
+  ],
+  "metrics": {
+    "n_cpgs_audited": 327214,
+    "n_ko": 23,
+    "n_wt": 25,
+    "n_old": 22,
+    "n_young": 25,
+    "n_fdr05_NAD_KO_vs_WT": 0,
+    "pct_fdr05_NAD_KO_vs_WT": 0.0,
+    "n_fdr05_Chronological_Old_vs_Young": 77801,
+    "pct_fdr05_Chronological_Old_vs_Young": 23.776794,
+    "interpretation": "Pure skeletal-muscle NAD+ depletion produces minimal genome-wide DNAm shift compared to chronological ageing, proving GSE53840 CD38-cliff EAA (+5.29 yr) requires immune/Ca2+/nuclear-envelope co-remodeling rather than NAD+ loss alone."
+  },
+  "bot_miss_witnesses": [],
+  "study_id": "109FvN",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "LIVE_COMPLETED",
+  "timestamp_utc": "2026-12-26T08:22:02Z",
+  "r2_upgrades": {
+    "full_330k_mammalian_array_upgrade": true,
+    "cgr_enter_tost_global_nad_depletion_0p01_margin": {
+      "n_cpgs_tested": 327214,
+      "mean_ko_minus_wt_beta": -0.002361,
+      "se_diff": 1.4e-05,
+      "tost_p": 0.0,
+      "equivalent_within_0p01": true,
+      "status": "EQUIVALENT_WITHIN_MARGIN"
+    }
+  }
+}

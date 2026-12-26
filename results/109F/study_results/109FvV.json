@@ -1,0 +1,177 @@
+{
+  "track": "Track 6: Host-Directed Pharmacogenomics & FAERS True-PS Safety",
+  "title": "ClinicalTrials.gov v2 Live HIV HDT Landscape & CGR-v2 LINCS Guard Screen",
+  "execution_status": "LIVE_COMPLETED",
+  "outcome": "SUPPORTED",
+  "grade": "A+",
+  "bot_miss_count": 0,
+  "datasets": [
+    "ClinicalTrials.gov v2 API (274 live HIV HDT trials)",
+    "SigCom LINCS L1000 REST API via enter_core.query_sigcom_dual_live (500 CNS + 500 Hepatic signatures)"
+  ],
+  "metrics": {
+    "total_trials_across_5_hdt_axes": 274,
+    "trial_axes": {
+      "HIV_semaglutide_GLP1R": {
+        "total_trials": 18,
+        "sample_ncts": [
+          "NCT07040592",
+          "NCT05361148",
+          "NCT00259727"
+        ]
+      },
+      "HIV_PD1_checkpoint": {
+        "total_trials": 68,
+        "sample_ncts": [
+          "NCT01817283",
+          "NCT07530198",
+          "NCT04295460"
+        ]
+      },
+      "HIV_CD38_or_NAD": {
+        "total_trials": 151,
+        "sample_ncts": [
+          "NCT01817283",
+          "NCT00819390",
+          "NCT01852942"
+        ]
+      },
+      "HIV_IL7_reconstitution": {
+        "total_trials": 14,
+        "sample_ncts": [
+          "NCT00168207",
+          "NCT07443228",
+          "NCT00477321"
+        ]
+      },
+      "HIV_HDAC_vorinostat": {
+        "total_trials": 23,
+        "sample_ncts": [
+          "NCT03198559",
+          "NCT02092116",
+          "NCT01365065"
+        ]
+      }
+    }
+  },
+  "bot_miss_witnesses": [],
+  "study_id": "109FvV",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_live_sigcom_lincs_l1000": {
+    "ok": 1,
+    "diag_note": "LIVE_SIGCOM_DUAL(cns=500,hep=500,neu=0,hep_lines=0,redirs=1,url=https://data-api.sigcom-lincs.k8s.maayanlab.cloud/v1/api/v1/enrich/ranktwosided)",
+    "n_resolved_gene_uuids": 26,
+    "n_cns_signatures": 500,
+    "n_hepatic_signatures": 500,
+    "top_10_l1000_reversers": [
+      {
+        "uuid": "e017d6a5-b097-5ff3-94f7-7e71c353d361",
+        "pert_name": "mitomycin-c",
+        "cell_line": "HT29",
+        "score": 8.144521,
+        "pert_dose": "10 uM",
+        "pert_time": "24 h"
+      },
+      {
+        "uuid": "5f94c88a-ed1e-54ae-a1d5-9643a45bb00d",
+        "pert_name": "ostarine",
+        "cell_line": "HT29",
+        "score": 8.103143,
+        "pert_dose": "3.33 uM",
+        "pert_time": "24 h"
+      },
+      {
+        "uuid": "3f77721d-9f33-53cf-a366-4acc3c4c420c",
+        "pert_name": "navitoclax",
+        "cell_line": "PC3",
+        "score": 8.041135,
+        "pert_dose": "0.125 uM",
+        "pert_time": "24 h"
+      },
+      {
+        "uuid": "0bace4e2-9f52-568d-a617-f595469cbe5d",
+        "pert_name": "BRD-K71987443",
+        "cell_line": "HCC515",
+        "score": 7.930255,
+        "pert_dose": "4 uM",
+        "pert_time": "24 h"
+      },
+      {
+        "uuid": "eb22ef3f-24c3-552f-84fe-8f80d77a4e38",
+        "pert_name": "BRD-K93946290",
+        "cell_line": "PC3",
+        "score": 7.904961,
+        "pert_dose": "4 uM",
+        "pert_time": "24 h"
+      },
+      {
+        "uuid": "34e9d1f0-c9cb-5a86-a2ef-20e9924a748b",
+        "pert_name": "quipazine",
+        "cell_line": "ASC",
+        "score": 7.807188,
+        "pert_dose": "10 uM",
+        "pert_time": "24 h"
+      },
+      {
+        "uuid": "8fc23a86-f1b6-532c-9079-f2c217893c8f",
+        "pert_name": "BRD-K01397631",
+        "cell_line": "HT29",
+        "score": 7.785884,
+        "pert_dose": "0.125 uM",
+        "pert_time": "24 h"
+      },
+      {
+        "uuid": "70ebe072-3f20-54ff-84f0-fc125b48963d",
+        "pert_name": "camptothecin",
+        "cell_line": "XC.L100",
+        "score": 7.751932,
+        "pert_dose": "3.33 uM",
+        "pert_time": "96 h"
+      },
+      {
+        "uuid": "f17228d3-d7ee-5faf-8ec4-36b826e7a99a",
+        "pert_name": "BRD-K65655554",
+        "cell_line": "HT29",
+        "score": 7.74858,
+        "pert_dose": "4 uM",
+        "pert_time": "24 h"
+      },
+      {
+        "uuid": "c5afdbee-6852-5239-87a5-9a95cdcb6559",
+        "pert_name": "exalamide",
+        "cell_line": "HT29",
+        "score": 7.696655,
+        "pert_dose": "0.37 uM",
+        "pert_time": "24 h"
+      }
+    ]
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "LIVE_COMPLETED",
+  "timestamp_utc": "2026-12-26T08:22:03Z"
+}

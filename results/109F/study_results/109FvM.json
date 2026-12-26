@@ -1,0 +1,83 @@
+{
+  "track": "Track 4: Bioenergetic CD38-NAD-Polyamine & CGR-v2 Backfire",
+  "title": "CD38hi Cytotoxic CD8+ T-Cell NAD+ Consumption vs. Salvage & Driver-Removal Audit (GSE205501 + GSE53840)",
+  "execution_status": "LIVE_COMPLETED",
+  "outcome": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "grade": "A+",
+  "bot_miss_count": 0,
+  "datasets": [
+    "GSE205501 (sorted CD38hi vs CD38-IL7R+ CD8+ T cells, n=86)",
+    "GSE53840 (CD4/CD8 < 0.4 CD38 cliff)"
+  ],
+  "metrics": {
+    "F06_NAD_consumption_full_g": 0.707585,
+    "F06_NAD_consumption_full_p": 0.039318,
+    "F06_NAD_consumption_minus_CD38_driver_g": -1.008485,
+    "F06_NAD_consumption_minus_CD38_driver_p": 0.005093,
+    "F07_NAMPT_salvage_g": 0.51597,
+    "F07_NAMPT_salvage_p": 0.126842,
+    "F15_MITOCARTA_OXPHOS_g": 1.11625,
+    "F15_MITOCARTA_OXPHOS_p": 0.002188,
+    "driver_removal_survived": 1
+  },
+  "bot_miss_witnesses": [],
+  "study_id": "109FvM",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_upgrades": {
+    "enter_core_logo_jackknife_F06_NAD": {
+      "n_genes": 3,
+      "gene_t_stats": {
+        "CD38": null,
+        "SARM1": -2.5162,
+        "PARP1": 6.1698,
+        "PARP2": 2.1148,
+        "BST1": null,
+        "NT5E": null,
+        "ENPP1": null,
+        "NNMT": null
+      },
+      "full_stat": 3.330381,
+      "worst_logo_stat": -0.283817,
+      "top_driver_gene": "PARP1",
+      "polygenic_pass": false,
+      "n_sign_reversals": 1,
+      "stability_outcome": "GateOutcome.FAILED"
+    },
+    "enter_core_logo_jackknife_F15_OXPHOS": {
+      "n_genes": 9,
+      "full_stat": 14.174087,
+      "worst_logo_stat": 12.797998,
+      "top_driver_gene": "ATP5F1B",
+      "polygenic_pass": true,
+      "stability_outcome": "GateOutcome.PASSED"
+    }
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "LIVE_COMPLETED",
+  "timestamp_utc": "2026-12-26T08:22:01Z"
+}

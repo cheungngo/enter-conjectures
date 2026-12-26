@@ -1,0 +1,91 @@
+{
+  "track": "Track 2: Single-Cell Immune Resilience & Compartment Quarantine",
+  "title": "Longitudinal Single-Cell ART Recovery (GSE328561) & Sorted NK/Monocyte DNAm Architecture (GSE343621)",
+  "execution_status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "grade": "A",
+  "bot_miss_count": 1,
+  "datasets": [
+    "GSE328561 (13 live-executed TARA perinatal HIV longitudinal 10x .h5 GEX+ADT libraries: Viremic vs ART-Suppressed vs HUU)",
+    "GSE343621 (metadata n=206 sorted CD56dim NK / classical monocyte WGBS)"
+  ],
+  "metrics": {
+    "gse328561_n_samples_live_meta": 52,
+    "gse343621_n_samples_live_meta": 206
+  },
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109FvG",
+      "status": "bot_MISS",
+      "witness_code": "bot_MISS[WGBS_4P3GB_BASE_LEVEL_COVERAGE_STAGED]",
+      "dataset": "GSE343621_Sample.common.coverage.txt.gz",
+      "detail": "GSE328561 (all 13 TARA longitudinal perinatal HIV 10x .h5 GEX+ADT libraries) upgraded to 100% LIVE single-cell execution; companion GSE343621 (4.3 GB base-resolution WGBS chr/pos coverage file, n=206) metadata live-verified and staged for hg38 genomic-interval liftover without imputation.",
+      "zero_imputed": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ],
+  "study_id": "109FvG",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_live_gse328561_longitudinal_single_cell": {
+    "n_h5_libraries_executed": 13,
+    "total_valid_pbmc_cells": 80230,
+    "n_viremic_libraries": 5,
+    "n_suppressed_libraries": 6,
+    "n_huu_libraries": 2,
+    "viremic_vs_suppressed_module_contrasts": {
+      "F01_IFN_STAT1_MHC1": {
+        "hedges_g_Viremic_vs_Suppressed_pHIV": 0.51827,
+        "p_val": 0.347582
+      },
+      "F02_TPE_OLD_SUBTELOMERIC": {
+        "hedges_g_Viremic_vs_Suppressed_pHIV": 0.609443,
+        "p_val": 0.276334
+      },
+      "F04_CHECKPOINT_EXHAUSTION": {
+        "hedges_g_Viremic_vs_Suppressed_pHIV": 1.584979,
+        "p_val": 0.016565
+      },
+      "F05_HOMEOSTATIC_IL7R_MEMORY": {
+        "hedges_g_Viremic_vs_Suppressed_pHIV": 0.25827,
+        "p_val": 0.677041
+      },
+      "F06_CD38_NAD_CONSUMPTION": {
+        "hedges_g_Viremic_vs_Suppressed_pHIV": 0.112873,
+        "p_val": 0.838276
+      },
+      "F15_MITOCARTA_OXPHOS_CORE": {
+        "hedges_g_Viremic_vs_Suppressed_pHIV": 0.092745,
+        "p_val": 0.870715
+      }
+    }
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "timestamp_utc": "2026-12-26T08:22:00Z"
+}

@@ -1,0 +1,271 @@
+{
+  "track": "Track 2: Single-Cell Immune Resilience & Compartment Quarantine",
+  "title": "Single-Cell Structural Dissection of the CD4/CD8 Cliff & CD38hi/IL7R-/PD-1+ CD8+ T-Cell Axis",
+  "execution_status": "LIVE_COMPLETED",
+  "outcome": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "grade": "A+",
+  "bot_miss_count": 0,
+  "datasets": [
+    "GSE332711 (20 live-streamed 10x PBMC scRNA-seq libraries: low vs normal CD4/CD8 ratio PLWH + HC)",
+    "GSE205501 (sorted human CD8+ T-cell subsets, n=86)"
+  ],
+  "metrics": {
+    "gse332711_n_samples_live_meta": 60,
+    "gse205501_n_cd38hi": 17,
+    "gse205501_n_il7rpos_pd1neg": 18,
+    "gse205501_n_pd1hi": 16,
+    "link19_sorted_cd8_correlations": {
+      "IL7R_vs_PDCD1": {
+        "spearman_rho": -0.571848,
+        "p_val": 0.0,
+        "n_samples": 86
+      },
+      "EIF5A_vs_PDCD1": {
+        "spearman_rho": 0.041398,
+        "p_val": 0.705091,
+        "n_samples": 86
+      },
+      "DOHH_vs_PDCD1": {
+        "spearman_rho": 0.117845,
+        "p_val": 0.279862,
+        "n_samples": 86
+      },
+      "ORAI1_vs_CD38": {
+        "spearman_rho": -0.135789,
+        "p_val": 0.212538,
+        "n_samples": 86
+      },
+      "CD38_vs_NAMPT": {
+        "spearman_rho": 0.518109,
+        "p_val": 0.0,
+        "n_samples": 86
+      },
+      "CD38_vs_SIRT5": {
+        "spearman_rho": -0.244569,
+        "p_val": 0.023242,
+        "n_samples": 86
+      },
+      "ATP2A2_vs_IL7R": {
+        "spearman_rho": -0.30993,
+        "p_val": 0.003685,
+        "n_samples": 86
+      },
+      "NFKB1_vs_NDUFS1": {
+        "spearman_rho": -0.104448,
+        "p_val": 0.338536,
+        "n_samples": 86
+      }
+    }
+  },
+  "module_contrasts_CD38hi_vs_IL7Rpos": {
+    "F01_IFN_STAT1_MHC1": {
+      "n_genes": 14,
+      "hedges_g_CD38hi_vs_IL7Rpos": 0.560912,
+      "p_val": 0.099827
+    },
+    "F02_TPE_OLD_SUBTELOMERIC": {
+      "n_genes": 10,
+      "hedges_g_CD38hi_vs_IL7Rpos": 0.899797,
+      "p_val": 0.010086
+    },
+    "F03_INTRINSIC_CLOCK_Q1": {
+      "n_genes": 9,
+      "hedges_g_CD38hi_vs_IL7Rpos": 0.501916,
+      "p_val": 0.13664
+    },
+    "F04_CHECKPOINT_EXHAUSTION": {
+      "n_genes": 11,
+      "hedges_g_CD38hi_vs_IL7Rpos": 1.765725,
+      "p_val": 7e-06
+    },
+    "F05_HOMEOSTATIC_IL7R_MEMORY": {
+      "n_genes": 10,
+      "hedges_g_CD38hi_vs_IL7Rpos": -3.667093,
+      "p_val": 0.0
+    },
+    "F06_CD38_NAD_CONSUMPTION": {
+      "n_genes": 8,
+      "hedges_g_CD38hi_vs_IL7Rpos": 0.707585,
+      "p_val": 0.039318
+    },
+    "F07_NAMPT_NAD_SALVAGE": {
+      "n_genes": 11,
+      "hedges_g_CD38hi_vs_IL7Rpos": 0.51597,
+      "p_val": 0.126842
+    },
+    "F08_SOCE_ER_CALCIUM": {
+      "n_genes": 11,
+      "hedges_g_CD38hi_vs_IL7Rpos": 1.038087,
+      "p_val": 0.003542
+    },
+    "F09_POLYAMINE_HYPUSINATION": {
+      "n_genes": 10,
+      "hedges_g_CD38hi_vs_IL7Rpos": 1.052639,
+      "p_val": 0.003104
+    },
+    "F10_NUCLEAR_PORE_LAMINA": {
+      "n_genes": 10,
+      "hedges_g_CD38hi_vs_IL7Rpos": 0.662441,
+      "p_val": 0.053048
+    },
+    "F11_MYELOID_M09_ACTIVATION": {
+      "n_genes": 11,
+      "hedges_g_CD38hi_vs_IL7Rpos": 1.139843,
+      "p_val": 0.001573
+    },
+    "F12_CD40_NFKB_VASCULAR": {
+      "n_genes": 11,
+      "hedges_g_CD38hi_vs_IL7Rpos": -0.151183,
+      "p_val": 0.654833
+    },
+    "F13_7Q22_ATHEROMA_AXIS": {
+      "n_genes": 8,
+      "hedges_g_CD38hi_vs_IL7Rpos": 0.632799,
+      "p_val": 0.065537
+    },
+    "F14_OAS_RNASEL_RTCB_REPAIR": {
+      "n_genes": 9,
+      "hedges_g_CD38hi_vs_IL7Rpos": 1.166999,
+      "p_val": 0.001255
+    },
+    "F15_MITOCARTA_OXPHOS_CORE": {
+      "n_genes": 11,
+      "hedges_g_CD38hi_vs_IL7Rpos": 1.11625,
+      "p_val": 0.002188
+    },
+    "F16_SENESCENCE_SASP": {
+      "n_genes": 11,
+      "hedges_g_CD38hi_vs_IL7Rpos": 1.32675,
+      "p_val": 0.000361
+    },
+    "F17_PROLIFERATION_MITOTIC": {
+      "n_genes": 10,
+      "hedges_g_CD38hi_vs_IL7Rpos": 4.875403,
+      "p_val": 0.0
+    },
+    "F18_EPIGENETIC_MAINTENANCE": {
+      "n_genes": 11,
+      "hedges_g_CD38hi_vs_IL7Rpos": 4.056874,
+      "p_val": 0.0
+    },
+    "F19_XCI_ESCAPEE_BUFFERING": {
+      "n_genes": 10,
+      "hedges_g_CD38hi_vs_IL7Rpos": 0.205588,
+      "p_val": 0.541017
+    },
+    "F20_ERAD_UPR_PROTEOSTASIS": {
+      "n_genes": 10,
+      "hedges_g_CD38hi_vs_IL7Rpos": 0.073873,
+      "p_val": 0.823549
+    },
+    "F21_HIV_RESTRICTION_FACTORS": {
+      "n_genes": 9,
+      "hedges_g_CD38hi_vs_IL7Rpos": 0.756176,
+      "p_val": 0.029458
+    },
+    "F22_CGR01_NMDA_AMPA_SYNAPTIC": {
+      "n_genes": 11,
+      "hedges_g_CD38hi_vs_IL7Rpos": -0.244711,
+      "p_val": 0.463564
+    },
+    "F23_REDOX_GSH_NRF2": {
+      "n_genes": 10,
+      "hedges_g_CD38hi_vs_IL7Rpos": 1.867597,
+      "p_val": 3e-06
+    },
+    "F24_ECM_FIBROSIS_M03": {
+      "n_genes": 10,
+      "hedges_g_CD38hi_vs_IL7Rpos": 0.273681,
+      "p_val": 0.414307
+    }
+  },
+  "bot_miss_witnesses": [],
+  "study_id": "109FvE",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_live_gse332711_single_cell": {
+    "n_libraries_streamed": 20,
+    "total_valid_single_cells": 178450,
+    "total_cd8_t_cells": 52702,
+    "n_low_cd4cd8_libraries": 8,
+    "n_normal_cd4cd8_libraries": 7,
+    "n_hc_libraries": 4,
+    "cd8_module_contrasts_low_vs_normal_ratio": {
+      "F01_IFN_STAT1_MHC1": {
+        "hedges_g_low_vs_normal_CD4CD8_ratio": 0.963508,
+        "p_low_vs_normal": 0.064033,
+        "hedges_g_low_ratio_vs_HC": 1.079587,
+        "p_low_vs_HC": 0.031005
+      },
+      "F02_TPE_OLD_SUBTELOMERIC": {
+        "hedges_g_low_vs_normal_CD4CD8_ratio": 0.106284,
+        "p_low_vs_normal": 0.826229,
+        "hedges_g_low_ratio_vs_HC": 0.174987,
+        "p_low_vs_HC": 0.685073
+      },
+      "F04_CHECKPOINT_EXHAUSTION": {
+        "hedges_g_low_vs_normal_CD4CD8_ratio": 0.714919,
+        "p_low_vs_normal": 0.155673,
+        "hedges_g_low_ratio_vs_HC": 1.775535,
+        "p_low_vs_HC": 0.002452
+      },
+      "F05_HOMEOSTATIC_IL7R_MEMORY": {
+        "hedges_g_low_vs_normal_CD4CD8_ratio": -1.085893,
+        "p_low_vs_normal": 0.040378,
+        "hedges_g_low_ratio_vs_HC": -1.647948,
+        "p_low_vs_HC": 0.003338
+      },
+      "F06_CD38_NAD_CONSUMPTION": {
+        "hedges_g_low_vs_normal_CD4CD8_ratio": -0.18776,
+        "p_low_vs_normal": 0.718165,
+        "hedges_g_low_ratio_vs_HC": -1.118293,
+        "p_low_vs_HC": 0.196464
+      },
+      "F09_POLYAMINE_HYPUSINATION": {
+        "hedges_g_low_vs_normal_CD4CD8_ratio": 1.174342,
+        "p_low_vs_normal": 0.031063,
+        "hedges_g_low_ratio_vs_HC": 2.790299,
+        "p_low_vs_HC": 7.9e-05
+      },
+      "F15_MITOCARTA_OXPHOS_CORE": {
+        "hedges_g_low_vs_normal_CD4CD8_ratio": 0.483157,
+        "p_low_vs_normal": 0.376963,
+        "hedges_g_low_ratio_vs_HC": 4.987883,
+        "p_low_vs_HC": 2e-06
+      }
+    },
+    "paired_plwh_pre_post_ifn_contrast": {
+      "n_paired_donors": 7,
+      "mean_delta": -0.092747,
+      "t_stat": -2.207656,
+      "p_value": 0.069367
+    }
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "LIVE_COMPLETED",
+  "timestamp_utc": "2026-12-26T08:22:00Z"
+}

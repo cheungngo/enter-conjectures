@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L2_OBSERVATIONAL_ASSOCIATION`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 57 across 37 suites (011C, 011E, 091J, 091K, 091L, 104A, 104B, 104C, 104D, 105A, 105B, 107A)
+- **Matched Live Studies:** 58 across 38 suites (011C, 011E, 091J, 091K, 091L, 104A, 104B, 104C, 104D, 105A, 105B, 107A)
 
 ## Summary
 Integrates sex-stratified bioenergetic divergence, XCI escape genes, and estrogen receptor signaling across psychiatric and neuroimmune suites.
@@ -18,10 +18,10 @@ Integrates sex-stratified bioenergetic divergence, XCI escape genes, and estroge
 - `104BvB` (104B, rigor=S1_GOLD/100.0, finding=A+): ChrX, Sex & Neuroenergetic Expression in 269 PFC Donors (GSE30272: 0/8 Sex FDR vs 5/8 Adult Ageing FDR)
 - `108JvY` (108J, rigor=S1_GOLD/100.0, finding=A+): Mean-vs-Dispersion & Sex/Age-Stratified Myocardial Heterogeneity (GSE57338)
 - `109DvI` (109D, rigor=S1_GOLD/100.0, finding=A): X-Chromosome Inactivation Escape Specification Curve & XIST-Sex Collinearity Audit
+- `109FvB` (109F, rigor=S1_GOLD/100.0, finding=A+): Sex-Stratified Epigenetic Ageing & XCI Escapee Buffering in Older PLWH (GSE283506)
 - `110EvY` (110E, rigor=S1_GOLD/100.0, finding=B): ALS frontal cortex modules exhibit variance-vs-mean heterogeneity (Brown-Forsythe) and sex-stratified architecture alongside MitoCarta 3....
 - `110GvI` (110G, rigor=S1_GOLD/100.0, finding=B): Sex-Dependent Bioenergetics, ER-Mitochondrial Calcium and CNS-Muscle Divergence
 - `111CvD` (111C, rigor=S1_GOLD/100.0, finding=A+): Estrogen Receptor (GPER1/ESR1/ESR2), ER-Ca2+ Plasticity & GTEx v2 54-Tissue Specificity
-- `111DvB` (111D, rigor=S1_GOLD/100.0, finding=B): Platform, sex & universe audit of inverted ageing signature
 
 ## Contradictory / Opposing Evidence
 - `TENS-0057`

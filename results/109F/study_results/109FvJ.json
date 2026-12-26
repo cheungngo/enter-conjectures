@@ -1,0 +1,116 @@
+{
+  "track": "Track 3: Myeloid Trained Immunity & Vascular-Atheroma Coupling",
+  "title": "Cross-Organ CD40/NFKB1/7q22.3 Vascular-vs-Lymphoid Split (CGR-v2 CD40 Split Protocol)",
+  "execution_status": "LIVE_COMPLETED",
+  "outcome": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "grade": "A+",
+  "bot_miss_count": 0,
+  "datasets": [
+    "GSE43292 (32 paired atheromas)",
+    "GSE205501 (sorted CD8+ T cells)",
+    "GSE282545 (Tat T cells)"
+  ],
+  "metrics": {
+    "cd40_nfkb_7q22_in_cd38hi_cd8": {
+      "CD40": {
+        "hedges_g_CD38hi_vs_IL7Rpos": 0.353129,
+        "p_val": 0.293909
+      },
+      "CD40LG": {
+        "hedges_g_CD38hi_vs_IL7Rpos": -2.214445,
+        "p_val": 1e-06
+      },
+      "NFKB1": {
+        "hedges_g_CD38hi_vs_IL7Rpos": -0.967154,
+        "p_val": 0.006241
+      },
+      "RELA": {
+        "hedges_g_CD38hi_vs_IL7Rpos": -0.317749,
+        "p_val": 0.338417
+      },
+      "PIK3CG": {
+        "hedges_g_CD38hi_vs_IL7Rpos": 1.657252,
+        "p_val": 3e-05
+      },
+      "PRKAR2B": {
+        "hedges_g_CD38hi_vs_IL7Rpos": 0.182288,
+        "p_val": 0.588758
+      },
+      "CCDC71L": {
+        "hedges_g_CD38hi_vs_IL7Rpos": 0.454724,
+        "p_val": 0.176741
+      }
+    },
+    "f12_cd40_nfkb_in_tat_rna": {
+      "n_genes": 11,
+      "hedges_g_Tat_vs_TetOFF": 1.158325,
+      "p_val": 0.314378
+    },
+    "f13_7q22_in_tat_rna": {
+      "n_genes": 8,
+      "hedges_g_Tat_vs_TetOFF": 3.556585,
+      "p_val": 0.043594
+    },
+    "f12_cd40_nfkb_in_dca_cd4": {
+      "n_genes": 11,
+      "mean_diff_dCA_minus_ART": -0.07677,
+      "paired_p": 0.276608
+    }
+  },
+  "bot_miss_witnesses": [],
+  "study_id": "109FvJ",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_upgrades": {
+    "enter_coloc_gtex_v8_lymphoid_vs_vascular_abf": {
+      "CD40": {
+        "n_shared_cis_eqtls": 71,
+        "pp_h3_distinct": 1.0,
+        "pp_h4_shared": 0.0,
+        "prior_surface_pp_h4_median": 0.0,
+        "prior_surface_stability": "STABLE_FAIL"
+      },
+      "NFKB1": {
+        "n_shared_cis_eqtls": 3,
+        "pp_h3_distinct": 0.001404,
+        "pp_h4_shared": 0.76342,
+        "prior_surface_pp_h4_median": 0.470264,
+        "prior_surface_stability": "PRIOR_SENSITIVE"
+      },
+      "OAS1": {
+        "n_shared_cis_eqtls": 142,
+        "pp_h3_distinct": 0.29095,
+        "pp_h4_shared": 0.706035,
+        "prior_surface_pp_h4_median": 0.687381,
+        "prior_surface_stability": "PRIOR_SENSITIVE"
+      }
+    }
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "LIVE_COMPLETED",
+  "timestamp_utc": "2026-12-26T08:22:00Z"
+}

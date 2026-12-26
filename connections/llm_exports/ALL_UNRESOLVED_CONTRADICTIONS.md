@@ -18,7 +18,7 @@
 - **TENS-0016** [`INSUFFICIENT_POWER`] (GENE:LINC03112): LINC03112 is positive in 110BvA (110B) but null/indeterminate in 110AvA (110A). (Claims: `CLM-110BvA-000` vs `CLM-110AvA-000`)
 - **TENS-0017** [`CONTEXT_DEPENDENCE`] (GENE:LMNA): LMNA shows positive support in CONN02Bv0 (CONN02B, grade A+) but refuted/negative outcome in 108IvC (108I, grade D). (Claims: `CLM-CONN02Bv0-000` vs `CLM-108IvC-000`)
 - **TENS-0018** [`CONTEXT_DEPENDENCE`] (GENE:NAMPT): NAMPT shows positive support in 082AvD (082A, grade A+) but refuted/negative outcome in CONN07AvE (CONN07A, grade D). (Claims: `CLM-082AvD-000` vs `CLM-CONN07AvE-000`)
-- **TENS-0019** [`FAILED_REPLICATION`] (GENE:NFKB1): NFKB1 is positive in CONN05BvB (CONN05B) but null/indeterminate in 108DvQ (108Dv). (Claims: `CLM-CONN05BvB-000` vs `CLM-108DvQ-000`)
+- **TENS-0019** [`FAILED_REPLICATION`] (GENE:NFKB1): NFKB1 is positive in 109FvJ (109F) but null/indeterminate in 108DvQ (108Dv). (Claims: `CLM-109FvJ-000` vs `CLM-108DvQ-000`)
 - **TENS-0020** [`ORTHOGONAL_AXIS_TENSION`] (GENE:ODC1): ODC1 shows positive support in CONN01BvF (CONN01B, grade A+) but refuted/negative outcome in CONN01BvD (CONN01B, grade D). (Claims: `CLM-CONN01BvF-000` vs `CLM-CONN01BvD-000`)
 - **TENS-0021** [`ORTHOGONAL_AXIS_TENSION`] (GENE:ORAI1): ORAI1 shows positive support in CONN01Bv0 (CONN01B, grade A+) but refuted/negative outcome in CONN01BvD (CONN01B, grade D). (Claims: `CLM-CONN01Bv0-000` vs `CLM-CONN01BvD-000`)
 - **TENS-0022** [`CONTEXT_DEPENDENCE`] (GENE:SARM1): SARM1 shows positive support in 110AvJ (110A, grade A+) but refuted/negative outcome in CONN04vA (CONN04, grade D). (Claims: `CLM-110AvJ-000` vs `CLM-CONN04vA-000`)

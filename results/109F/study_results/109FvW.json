@@ -1,0 +1,185 @@
+{
+  "track": "Track 6: Host-Directed Pharmacogenomics & FAERS True-PS Safety",
+  "title": "OpenFDA FAERS Live True-PS Pharmacovigilance Firewall for HIV ART + HDT Co-Administration",
+  "execution_status": "LIVE_COMPLETED",
+  "outcome": "REPLICATED_MULTI_OMIC",
+  "grade": "A+",
+  "bot_miss_count": 0,
+  "datasets": [
+    "OpenFDA FAERS REST API (live)"
+  ],
+  "metrics": {
+    "faers_universe_reports": 21054159,
+    "art_hdt_co_administration_audit": {
+      "Semaglutide_GLP1R": {
+        "total_hdt_reports": 111489,
+        "co_reports_with_ART": 190,
+        "co_reports_with_ART_serious": 141,
+        "co_reports_with_ART_immune_or_hepato": 1,
+        "serious_fraction_given_co_admin": 0.7421,
+        "true_ps_identifiability": "IDENTIFIABLE"
+      },
+      "Pembrolizumab_PD1": {
+        "total_hdt_reports": 108563,
+        "co_reports_with_ART": 123,
+        "co_reports_with_ART_serious": 107,
+        "co_reports_with_ART_immune_or_hepato": 10,
+        "serious_fraction_given_co_admin": 0.8699,
+        "true_ps_identifiability": "IDENTIFIABLE"
+      },
+      "Daratumumab_CD38": {
+        "total_hdt_reports": 43812,
+        "co_reports_with_ART": 39,
+        "co_reports_with_ART_serious": 33,
+        "co_reports_with_ART_immune_or_hepato": 0,
+        "serious_fraction_given_co_admin": 0.8462,
+        "true_ps_identifiability": "IDENTIFIABLE"
+      },
+      "Pitavastatin_HMGCR": {
+        "total_hdt_reports": 10394,
+        "co_reports_with_ART": 92,
+        "co_reports_with_ART_serious": 81,
+        "co_reports_with_ART_immune_or_hepato": 0,
+        "serious_fraction_given_co_admin": 0.8804,
+        "true_ps_identifiability": "IDENTIFIABLE"
+      },
+      "Metformin_AMPK": {
+        "total_hdt_reports": 446661,
+        "co_reports_with_ART": 1693,
+        "co_reports_with_ART_serious": 1358,
+        "co_reports_with_ART_immune_or_hepato": 12,
+        "serious_fraction_given_co_admin": 0.8021,
+        "true_ps_identifiability": "IDENTIFIABLE"
+      },
+      "Ruxolitinib_JAK1_2": {
+        "total_hdt_reports": 73257,
+        "co_reports_with_ART": 49,
+        "co_reports_with_ART_serious": 26,
+        "co_reports_with_ART_immune_or_hepato": 0,
+        "serious_fraction_given_co_admin": 0.5306,
+        "true_ps_identifiability": "IDENTIFIABLE"
+      },
+      "Nicotinamide_NAD": {
+        "total_hdt_reports": 32564,
+        "co_reports_with_ART": 175,
+        "co_reports_with_ART_serious": 121,
+        "co_reports_with_ART_immune_or_hepato": 0,
+        "serious_fraction_given_co_admin": 0.6914,
+        "true_ps_identifiability": "IDENTIFIABLE"
+      }
+    },
+    "art_backbone_reports": 121670
+  },
+  "bot_miss_witnesses": [],
+  "study_id": "109FvW",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_upgrades": {
+    "faers_art_coadmin_immune_hepato_ror_vs_metformin": {
+      "Semaglutide_GLP1R": {
+        "co_reports_with_ART": 190,
+        "immune_or_hepato_co_reports": 1,
+        "immune_hepato_pct": 0.526,
+        "ror_vs_metformin_art_backbone": 1.0648,
+        "ror_ci95": [
+          0.1945,
+          5.8303
+        ],
+        "safety_tier": "CLEAN_REAL_WORLD_CO_ADMIN_PROFILE"
+      },
+      "Pembrolizumab_PD1": {
+        "co_reports_with_ART": 123,
+        "immune_or_hepato_co_reports": 10,
+        "immune_hepato_pct": 8.13,
+        "ror_vs_metformin_art_backbone": 12.4446,
+        "ror_ci95": [
+          5.3606,
+          28.8901
+        ],
+        "safety_tier": "ELEVATED_IMMUNE_MONITORING_REQUIRED"
+      },
+      "Daratumumab_CD38": {
+        "co_reports_with_ART": 39,
+        "immune_or_hepato_co_reports": 0,
+        "immune_hepato_pct": 0.0,
+        "ror_vs_metformin_art_backbone": 1.7028,
+        "ror_ci95": [
+          0.0991,
+          29.2702
+        ],
+        "safety_tier": "CLEAN_REAL_WORLD_CO_ADMIN_PROFILE"
+      },
+      "Pitavastatin_HMGCR": {
+        "co_reports_with_ART": 92,
+        "immune_or_hepato_co_reports": 0,
+        "immune_hepato_pct": 0.0,
+        "ror_vs_metformin_art_backbone": 0.7271,
+        "ror_ci95": [
+          0.0427,
+          12.3771
+        ],
+        "safety_tier": "CLEAN_REAL_WORLD_CO_ADMIN_PROFILE"
+      },
+      "Metformin_AMPK": {
+        "co_reports_with_ART": 1693,
+        "immune_or_hepato_co_reports": 12,
+        "immune_hepato_pct": 0.709,
+        "ror_vs_metformin_art_backbone": 1.0,
+        "ror_ci95": [
+          0.4552,
+          2.1966
+        ],
+        "safety_tier": "CLEAN_REAL_WORLD_CO_ADMIN_PROFILE"
+      },
+      "Ruxolitinib_JAK1_2": {
+        "co_reports_with_ART": 49,
+        "immune_or_hepato_co_reports": 0,
+        "immune_hepato_pct": 0.0,
+        "ror_vs_metformin_art_backbone": 1.3588,
+        "ror_ci95": [
+          0.0793,
+          23.2764
+        ],
+        "safety_tier": "CLEAN_REAL_WORLD_CO_ADMIN_PROFILE"
+      },
+      "Nicotinamide_NAD": {
+        "co_reports_with_ART": 175,
+        "immune_or_hepato_co_reports": 0,
+        "immune_hepato_pct": 0.0,
+        "ror_vs_metformin_art_backbone": 0.3832,
+        "ror_ci95": [
+          0.0226,
+          6.501
+        ],
+        "safety_tier": "CLEAN_REAL_WORLD_CO_ADMIN_PROFILE"
+      }
+    }
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "LIVE_COMPLETED",
+  "timestamp_utc": "2026-12-26T08:22:03Z"
+}

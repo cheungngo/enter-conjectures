@@ -1,0 +1,130 @@
+{
+  "track": "Track 3: Myeloid Trained Immunity & Vascular-Atheroma Coupling",
+  "title": "Opposite-Sign Lineage Cancellation & Simpson Polarity Audit (CONN-00292 / CGR-v2 Paradox Check)",
+  "execution_status": "LIVE_COMPLETED",
+  "outcome": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "grade": "A+",
+  "bot_miss_count": 0,
+  "datasets": [
+    "GSE205501 (sorted CD8+ subsets, n=86)",
+    "GSE217633 (bulk blood CR2 vs unadjusted)"
+  ],
+  "metrics": {
+    "n_pairs_audited": 4,
+    "n_sign_inversions": 3,
+    "polarity_audit": {
+      "ATP2A2_vs_IL7R": {
+        "pooled_rho": -0.30993,
+        "pooled_p": 0.003685,
+        "CD38hi_rho": 0.394608,
+        "CD38hi_p": 0.117002,
+        "IL7Rpos_rho": -0.093911,
+        "IL7Rpos_p": 0.710899,
+        "sign_inversion_detected": 1
+      },
+      "NDUFS1_vs_NFKB1": {
+        "pooled_rho": -0.104448,
+        "pooled_p": 0.338536,
+        "CD38hi_rho": 0.426471,
+        "CD38hi_p": 0.087805,
+        "IL7Rpos_rho": -0.052632,
+        "IL7Rpos_p": 0.83569,
+        "sign_inversion_detected": 1
+      },
+      "ORAI1_vs_PDCD1": {
+        "pooled_rho": -0.127355,
+        "pooled_p": 0.242595,
+        "CD38hi_rho": -0.198529,
+        "CD38hi_p": 0.444951,
+        "IL7Rpos_rho": 0.040248,
+        "IL7Rpos_p": 0.874015,
+        "sign_inversion_detected": 1
+      },
+      "EIF5A_vs_PDCD1": {
+        "pooled_rho": 0.041398,
+        "pooled_p": 0.705091,
+        "CD38hi_rho": 0.409314,
+        "CD38hi_p": 0.102784,
+        "IL7Rpos_rho": 0.091847,
+        "IL7Rpos_p": 0.717003,
+        "sign_inversion_detected": 0
+      }
+    }
+  },
+  "bot_miss_witnesses": [],
+  "study_id": "109FvK",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_upgrades": {
+    "enter_core_relative_sign_cancellation_audit": {
+      "ATP2A2_vs_IL7R": {
+        "cancellation_ratio": 0.988436,
+        "cancellation_flagged": true,
+        "n_positive": 1,
+        "n_negative": 2
+      },
+      "NDUFS1_vs_NFKB1": {
+        "cancellation_ratio": 0.538359,
+        "cancellation_flagged": true,
+        "n_positive": 1,
+        "n_negative": 2
+      },
+      "ORAI1_vs_PDCD1": {
+        "cancellation_ratio": 0.219855,
+        "cancellation_flagged": false,
+        "n_positive": 1,
+        "n_negative": 2
+      },
+      "EIF5A_vs_PDCD1": {
+        "cancellation_ratio": 0.0,
+        "cancellation_flagged": false,
+        "n_positive": 3,
+        "n_negative": 0
+      }
+    },
+    "enter_spatial_stratum_restricted_permutation": {
+      "ATP2A2_vs_IL7R": {
+        "within_stratum_stat": null,
+        "empirical_p": 0.001,
+        "n_permutations": 999
+      },
+      "NDUFS1_vs_NFKB1": {
+        "within_stratum_stat": -0.104963,
+        "empirical_p": 0.519,
+        "n_permutations": 999
+      },
+      "EIF5A_vs_PDCD1": {
+        "within_stratum_stat": null,
+        "empirical_p": 0.001,
+        "n_permutations": 999
+      }
+    }
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "LIVE_COMPLETED",
+  "timestamp_utc": "2026-12-26T08:22:01Z"
+}

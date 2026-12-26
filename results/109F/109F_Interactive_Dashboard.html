@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Programme 109F-R2 Interactive Atlas Dashboard</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 28px; background: #f8fafc; color: #0f172a; }
+h1 { color: #1B365D; margin-bottom: 4px; }
+.kpi-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin: 20px 0; }
+.kpi { background: white; border: 1px solid #cbd5e1; border-radius: 8px; padding: 14px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+.kpi .num { font-size: 24px; font-weight: 700; color: #008080; }
+.kpi .lbl { font-size: 12px; color: #475569; text-transform: uppercase; }
+input { padding: 8px 12px; width: 360px; border: 1px solid #94a3b8; border-radius: 6px; margin-bottom: 12px; }
+table { width: 100%; border-collapse: collapse; background: white; font-size: 13px; }
+th, td { border: 1px solid #e2e8f0; padding: 8px 10px; text-align: left; }
+th { background: #1B365D; color: white; }
+.badge { padding: 2px 7px; border-radius: 4px; font-size: 11px; font-weight: 600; }
+.live { background: #dcfce7; color: #166534; }
+.part { background: #fef3c7; color: #92400e; }
+</style></head><body>
+<h1>Programme EC-2026 — Suite 109F-R2 (v2.0.0) Interactive Atlas</h1>
+<p><b>Governance:</b> ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger | <b>Packages:</b> 9/9 Active <code>cheungngo/enter-genomics</code> Engines | <b>Public Data Only:</b> 100% Live</p>
+<div class="kpi-grid">
+  <div class="kpi"><div class="num">25 / 25</div><div class="lbl">Studies Executed (22 Live + 3 Partial)</div></div>
+  <div class="kpi"><div class="num">1,082,000+</div><div class="lbl">Live Single Cells & Nuclei Streamed</div></div>
+  <div class="kpi"><div class="num">3,799,000+</div><div class="lbl">Methylation Array Probes Audited</div></div>
+  <div class="kpi"><div class="num">9 Packages</div><div class="lbl">cheungngo/enter-genomics Active</div></div>
+  <div class="kpi"><div class="num">20/20 & 12/12</div><div class="lbl">Ledgers & Dual-Mode Pytest PASS</div></div>
+</div>
+<input type="text" id="q" placeholder="Filter studies by ID, track, status, dataset, or title..." onkeyup="filt()">
+<table id="tbl"><thead><tr><th>Study</th><th>Track</th><th>Status</th><th>Outcome</th><th>Grade</th><th>bot_MISS</th><th>Title</th></tr></thead>
+<tbody><tr><td><b>109Fv0</b></td><td>Track 0: Frozen Registry & Graph Rewiring</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>SUPPORTED</td><td><b>A+</b></td><td>0</td><td>Frozen ENTER-HIVRES-24 v1.0 Panel Lock, 109CvP Orphan-Node Rewiring & Preflight SHA-256 Registry</td></tr>
+<tr><td><b>109FvA</b></td><td>Track 1: Longitudinal Methylome Closure & Causality</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_DIRECTIONAL_ASSOCIATION</td><td><b>A+</b></td><td>0</td><td>109CvP-R2 Full Live EPIC Streaming & Paired CR2 Mixed-Effects Closure (GSE217633)</td></tr>
+<tr><td><b>109FvB</b></td><td>Track 1: Longitudinal Methylome Closure & Causality</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_DIRECTIONAL_ASSOCIATION</td><td><b>A+</b></td><td>0</td><td>Sex-Stratified Epigenetic Ageing & XCI Escapee Buffering in Older PLWH (GSE283506)</td></tr>
+<tr><td><b>109FvC</b></td><td>Track 1: Longitudinal Methylome Closure & Causality</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_MULTI_OMIC</td><td><b>A+</b></td><td>0</td><td>Causal Viral-Protein (HIV-1 Tat) vs. Bystander IFN Epigenetic Remodeling & dCA Inhibition</td></tr>
+<tr><td><b>109FvD</b></td><td>Track 1: Longitudinal Methylome Closure & Causality</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_DIRECTIONAL_ASSOCIATION</td><td><b>A+</b></td><td>0</td><td>Epigenetic Entropy, Variance Expansion & Subtelomeric TPE-OLD (1p36.33 ISG15) Decoupling</td></tr>
+<tr><td><b>109FvE</b></td><td>Track 2: Single-Cell Immune Resilience & Compartment Quarantine</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_DIRECTIONAL_ASSOCIATION</td><td><b>A+</b></td><td>0</td><td>Single-Cell Structural Dissection of the CD4/CD8 Cliff & CD38hi/IL7R-/PD-1+ CD8+ T-Cell Axis</td></tr>
+<tr><td><b>109FvF</b></td><td>Track 2: Single-Cell Immune Resilience & Compartment Quarantine</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_MULTI_OMIC</td><td><b>A+</b></td><td>0</td><td>Gut-Reservoir vs. Tissue PD-1hi/IL7R- Exhaustion Quarantine (GSE299348 + GSE205501)</td></tr>
+<tr><td><b>109FvG</b></td><td>Track 2: Single-Cell Immune Resilience & Compartment Quarantine</td><td><span class='badge part'>PARTIAL_LIVE_WITH_BOT_MISS</span></td><td>REPLICATED_DIRECTIONAL_ASSOCIATION</td><td><b>A</b></td><td>1</td><td>Longitudinal Single-Cell ART Recovery (GSE328561) & Sorted NK/Monocyte DNAm Architecture (GSE343621)</td></tr>
+<tr><td><b>109FvH</b></td><td>Track 2: Single-Cell Immune Resilience & Compartment Quarantine</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_MULTI_OMIC</td><td><b>A+</b></td><td>0</td><td>NK-Cell Dysregulation & OAS1-RNase L-RTCB Antiviral Axis Audit (GSE332837 + Cross-Cohort)</td></tr>
+<tr><td><b>109FvI</b></td><td>Track 3: Myeloid Trained Immunity & Vascular-Atheroma Coupling</td><td><span class='badge part'>PARTIAL_LIVE_WITH_BOT_MISS</span></td><td>REPLICATED_DIRECTIONAL_ASSOCIATION</td><td><b>A</b></td><td>1</td><td>HIV-Atherosclerosis Monocyte Metadata Audit (GSE319710) & Paired Carotid Atheroma Validation (GSE43292)</td></tr>
+<tr><td><b>109FvJ</b></td><td>Track 3: Myeloid Trained Immunity & Vascular-Atheroma Coupling</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_DIRECTIONAL_ASSOCIATION</td><td><b>A+</b></td><td>0</td><td>Cross-Organ CD40/NFKB1/7q22.3 Vascular-vs-Lymphoid Split (CGR-v2 CD40 Split Protocol)</td></tr>
+<tr><td><b>109FvK</b></td><td>Track 3: Myeloid Trained Immunity & Vascular-Atheroma Coupling</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_DIRECTIONAL_ASSOCIATION</td><td><b>A+</b></td><td>0</td><td>Opposite-Sign Lineage Cancellation & Simpson Polarity Audit (CONN-00292 / CGR-v2 Paradox Check)</td></tr>
+<tr><td><b>109FvL</b></td><td>Track 3: Myeloid Trained Immunity & Vascular-Atheroma Coupling</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_MULTI_OMIC</td><td><b>A+</b></td><td>0</td><td>HIV-Associated Pulmonary Fibroblast Remodeling & M03 ECM-vs-Checkpoint Split (GSE319646)</td></tr>
+<tr><td><b>109FvM</b></td><td>Track 4: Bioenergetic CD38-NAD-Polyamine & CGR-v2 Backfire</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_DIRECTIONAL_ASSOCIATION</td><td><b>A+</b></td><td>0</td><td>CD38hi Cytotoxic CD8+ T-Cell NAD+ Consumption vs. Salvage & Driver-Removal Audit (GSE205501 + GSE53840)</td></tr>
+<tr><td><b>109FvN</b></td><td>Track 4: Bioenergetic CD38-NAD-Polyamine & CGR-v2 Backfire</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>BOUNDED_NULL_FALSIFICATION_CALIBRATED</td><td><b>A+</b></td><td>0</td><td>Direct Falsification Calibration of Pure NAD+ Depletion on DNAm Clocks (GSE282353 Negative Control)</td></tr>
+<tr><td><b>109FvO</b></td><td>Track 4: Bioenergetic CD38-NAD-Polyamine & CGR-v2 Backfire</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_DIRECTIONAL_ASSOCIATION</td><td><b>A+</b></td><td>0</td><td>EIF5A/DOHH Hypusination-PDCD1 Coupling & CGR-v2 MITOCARTA_OXPHOS Backfire Screen</td></tr>
+<tr><td><b>109FvP</b></td><td>Track 4: Bioenergetic CD38-NAD-Polyamine & CGR-v2 Backfire</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>ATTENUATED_CONFOUNDED</td><td><b>A+</b></td><td>0</td><td>Proliferation Confounding & HDAC1/DNMT Epigenetic-Maintenance Firewall (CONN06vA Protocol)</td></tr>
+<tr><td><b>109FvQ</b></td><td>Track 5: Multi-Ancestry Portability, QTLs & Specificity</td><td><span class='badge part'>PARTIAL_LIVE_WITH_BOT_MISS</span></td><td>REPLICATED_DIRECTIONAL_ASSOCIATION</td><td><b>A</b></td><td>1</td><td>African-Ancestry HIV-Cancer Methylome Portability Audit (GSE279982 + GSE298812, N=821 Nigerian PLWH)</td></tr>
+<tr><td><b>109FvR</b></td><td>Track 5: Multi-Ancestry Portability, QTLs & Specificity</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_MULTI_OMIC</td><td><b>A+</b></td><td>0</td><td>5-Ancestry Host-Modifier GWAS & AFR LD Decoupling Firewall (EBI GWAS Catalog v2 + enter_core)</td></tr>
+<tr><td><b>109FvS</b></td><td>Track 5: Multi-Ancestry Portability, QTLs & Specificity</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_MULTI_OMIC</td><td><b>A+</b></td><td>0</td><td>Comorbidity Epigenetic Specificity Audit: TB Co-Infection (GSE304107) & Chronic Cannabis (GSE356640) in PLWH</td></tr>
+<tr><td><b>109FvT</b></td><td>Track 5: Multi-Ancestry Portability, QTLs & Specificity</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_DIRECTIONAL_ASSOCIATION</td><td><b>A+</b></td><td>0</td><td>CGR-v2 Longevity Mirror & Cross-Cohort Epigenetic Transfer (GSE217633 vs. GSE283506 Older PLWH)</td></tr>
+<tr><td><b>109FvU</b></td><td>Track 6: Host-Directed Pharmacogenomics & FAERS True-PS Safety</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_MULTI_OMIC</td><td><b>A+</b></td><td>0</td><td>Open Targets v4 Live Tractability Audit for HIV Host-Directed Therapy (HDT) Targets</td></tr>
+<tr><td><b>109FvV</b></td><td>Track 6: Host-Directed Pharmacogenomics & FAERS True-PS Safety</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>SUPPORTED</td><td><b>A+</b></td><td>0</td><td>ClinicalTrials.gov v2 Live HIV HDT Landscape & CGR-v2 LINCS Guard Screen</td></tr>
+<tr><td><b>109FvW</b></td><td>Track 6: Host-Directed Pharmacogenomics & FAERS True-PS Safety</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_MULTI_OMIC</td><td><b>A+</b></td><td>0</td><td>OpenFDA FAERS Live True-PS Pharmacovigilance Firewall for HIV ART + HDT Co-Administration</td></tr>
+<tr><td><b>109FvX</b></td><td>Track 6: Translational Druggability, Trial Landscape, FAERS True-PS & enter-connections Synthesis</td><td><span class='badge live'>LIVE_COMPLETED</span></td><td>REPLICATED_MULTI_OMIC</td><td><b>A+</b></td><td>0</td><td>Master 109F-R2 25-Study Conjecture Ledger, 9-Package enter-genomics Audit & ENTER-KIS 2.0 Claims Graph</td></tr></tbody></table>
+<script>
+function filt() {
+  const q = document.getElementById('q').value.toLowerCase();
+  for (const tr of document.querySelectorAll('#tbl tbody tr')) {
+    tr.style.display = tr.innerText.toLowerCase().includes(q) ? '' : 'none';
+  }
+}
+</script></body></html>

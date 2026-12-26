@@ -1,0 +1,334 @@
+{
+  "track": "Track 5: Multi-Ancestry Portability, QTLs & Specificity",
+  "title": "African-Ancestry HIV-Cancer Methylome Portability Audit (GSE279982 + GSE298812, N=821 Nigerian PLWH)",
+  "execution_status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "outcome": "REPLICATED_DIRECTIONAL_ASSOCIATION",
+  "grade": "A",
+  "bot_miss_count": 1,
+  "datasets": [
+    "GSE298812 (245 Nigerian HIV+/- HCC adults: 838,591 EPIC probes streamed live -> 3,279 panel CpGs)",
+    "GSE279982 (576 Nigerian HIV+/- cervical cancer women: metadata live-verified)"
+  ],
+  "metrics": {
+    "gse279982_n_nigerian_hiv_cervical": 576,
+    "gse298812_n_nigerian_hiv_hcc_cfdna": 245,
+    "total_african_ancestry_hiv_samples_verified": 821
+  },
+  "bot_miss_witnesses": [
+    {
+      "study_id": "109FvQ",
+      "status": "bot_MISS",
+      "witness_code": "bot_MISS[SECOND_NIGERIAN_COHORT_4P1GB_STAGED]",
+      "dataset": "GSE279982_average_beta.txt.gz",
+      "detail": "GSE298812 (n=245 Nigerian adults, 838,591 EPIC probes -> 3,279 panel CpGs) upgraded to 100% LIVE full-array streaming; companion Nigerian cervical cancer cohort GSE279982 (4.1 GB gzipped beta matrix, n=576 metadata live-verified) staged for cloud-bucket batch streaming without zero-imputation.",
+      "zero_imputed": false,
+      "biological_absence_inferred": false,
+      "eligible_for_primary_inference": false
+    }
+  ],
+  "study_id": "109FvQ",
+  "suite": "109F",
+  "governance": {
+    "protocol": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + CGR-v2 Synapse Ledger",
+    "suite": "109F",
+    "revision": "109F-R2",
+    "version": "2.0.0",
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "STRICT_RFC8259_JSON": true,
+    "ALLOW_NAN": false
+  },
+  "enter_genomics_versions": {
+    "enter_core": "2.1.0",
+    "enter_cell": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_spatial": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0"
+  },
+  "r2_live_nigerian_epic_gse298812": {
+    "n_samples_streamed": 245,
+    "n_panel_cpgs_quantified": 3279,
+    "group_breakdown": {
+      "HIV-Pos_HCC-Neg": 115,
+      "HIV-Pos_HCC-Pos": 31,
+      "HIV-Pos_HCC-Cir": 31,
+      "HIV-Pos_HCC-Fib": 68
+    },
+    "cross_ancestry_EUR_blood_to_AFR_Nigerian_cfDNA_transfer": {
+      "n_shared_cpgs": 3279,
+      "spearman_rho": 0.898233,
+      "p_value": 0.0
+    },
+    "sentinel_contrasts": {
+      "cg07839457": {
+        "category": "IFN_MHC1",
+        "mean_all_nigerian": 0.241126,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.64193,
+        "p_HIVpos_HCC": 0.000992
+      },
+      "cg22930808": {
+        "category": "IFN_MHC1",
+        "mean_all_nigerian": 0.333875,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.325899,
+        "p_HIVpos_HCC": 0.192763
+      },
+      "cg21549285": {
+        "category": "IFN_MHC1",
+        "mean_all_nigerian": 0.616759,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.944268,
+        "p_HIVpos_HCC": 0.000899
+      },
+      "cg05552874": {
+        "category": "IFN_MHC1",
+        "mean_all_nigerian": 0.552708,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -1.032157,
+        "p_HIVpos_HCC": 3.2e-05
+      },
+      "cg03607951": {
+        "category": "IFN_MHC1",
+        "mean_all_nigerian": 0.179253,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.165638,
+        "p_HIVpos_HCC": 0.501652
+      },
+      "cg16411857": {
+        "category": "IFN_MHC1",
+        "mean_all_nigerian": 0.044918,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.182025,
+        "p_HIVpos_HCC": 0.357596
+      },
+      "cg13452062": {
+        "category": "IFN_MHC1",
+        "mean_all_nigerian": 0.69697,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.694317,
+        "p_HIVpos_HCC": 0.005563
+      },
+      "cg14864167": {
+        "category": "IFN_MHC1",
+        "mean_all_nigerian": 0.633824,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.319951,
+        "p_HIVpos_HCC": 0.265013
+      },
+      "cg07107453": {
+        "category": "TPE_OLD_ISG15",
+        "mean_all_nigerian": 0.426893,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -1.547336,
+        "p_HIVpos_HCC": 0.0
+      },
+      "cg13304609": {
+        "category": "TPE_OLD_ISG15",
+        "mean_all_nigerian": 0.820543,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.252389,
+        "p_HIVpos_HCC": 0.352491
+      },
+      "cg10549986": {
+        "category": "TPE_OLD_ISG15",
+        "mean_all_nigerian": 0.154791,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": 0.313585,
+        "p_HIVpos_HCC": 0.200278
+      },
+      "cg16867657": {
+        "category": "INTRINSIC_CLOCK_Q1",
+        "mean_all_nigerian": 0.58189,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.347947,
+        "p_HIVpos_HCC": 0.168168
+      },
+      "cg07553761": {
+        "category": "INTRINSIC_CLOCK_Q1",
+        "mean_all_nigerian": 0.456938,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": 1.040052,
+        "p_HIVpos_HCC": 0.000449
+      },
+      "cg06639320": {
+        "category": "INTRINSIC_CLOCK_Q1",
+        "mean_all_nigerian": 0.437661,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": 0.475218,
+        "p_HIVpos_HCC": 0.048416
+      },
+      "cg09809672": {
+        "category": "INTRINSIC_CLOCK_Q1",
+        "mean_all_nigerian": 0.579378,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": 0.06559,
+        "p_HIVpos_HCC": 0.779675
+      },
+      "cg22454769": {
+        "category": "INTRINSIC_CLOCK_Q1",
+        "mean_all_nigerian": 0.501714,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": 0.157663,
+        "p_HIVpos_HCC": 0.535611
+      },
+      "cg06493994": {
+        "category": "INTRINSIC_CLOCK_Q1",
+        "mean_all_nigerian": 0.13084,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": 0.573215,
+        "p_HIVpos_HCC": 0.038338
+      },
+      "cg19283806": {
+        "category": "INTRINSIC_CLOCK_Q1",
+        "mean_all_nigerian": 0.274566,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": 0.07188,
+        "p_HIVpos_HCC": 0.784937
+      },
+      "cg10501210": {
+        "category": "INTRINSIC_CLOCK_Q1",
+        "mean_all_nigerian": 0.649532,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": 0.20886,
+        "p_HIVpos_HCC": 0.287228
+      },
+      "cg17322655": {
+        "category": "CHECKPOINT_PDCD1_LAG3_IL7R",
+        "mean_all_nigerian": 0.771633,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.764246,
+        "p_HIVpos_HCC": 0.001766
+      },
+      "cg00795812": {
+        "category": "CHECKPOINT_PDCD1_LAG3_IL7R",
+        "mean_all_nigerian": 0.579921,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": 0.139938,
+        "p_HIVpos_HCC": 0.56938
+      },
+      "cg11429292": {
+        "category": "CHECKPOINT_PDCD1_LAG3_IL7R",
+        "mean_all_nigerian": 0.05032,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.07758,
+        "p_HIVpos_HCC": 0.674036
+      },
+      "cg27051683": {
+        "category": "CHECKPOINT_PDCD1_LAG3_IL7R",
+        "mean_all_nigerian": 0.664902,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.543185,
+        "p_HIVpos_HCC": 0.02827
+      },
+      "cg10557907": {
+        "category": "CHECKPOINT_PDCD1_LAG3_IL7R",
+        "mean_all_nigerian": 0.959535,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -1.337825,
+        "p_HIVpos_HCC": 4.2e-05
+      },
+      "cg07587934": {
+        "category": "CHECKPOINT_PDCD1_LAG3_IL7R",
+        "mean_all_nigerian": 0.88377,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -1.133154,
+        "p_HIVpos_HCC": 9.6e-05
+      },
+      "cg01485549": {
+        "category": "CHECKPOINT_PDCD1_LAG3_IL7R",
+        "mean_all_nigerian": 0.922098,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.498138,
+        "p_HIVpos_HCC": 0.04032
+      },
+      "cg23071186": {
+        "category": "CHECKPOINT_PDCD1_LAG3_IL7R",
+        "mean_all_nigerian": 0.627221,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -1.476087,
+        "p_HIVpos_HCC": 1e-06
+      },
+      "cg01059398": {
+        "category": "CD38_NAD_METABOLIC",
+        "mean_all_nigerian": 0.583972,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.269696,
+        "p_HIVpos_HCC": 0.212457
+      },
+      "cg22796704": {
+        "category": "CD38_NAD_METABOLIC",
+        "mean_all_nigerian": 0.600427,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": 0.176308,
+        "p_HIVpos_HCC": 0.363309
+      },
+      "cg05696877": {
+        "category": "CD38_NAD_METABOLIC",
+        "mean_all_nigerian": 0.282766,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.124842,
+        "p_HIVpos_HCC": 0.579519
+      },
+      "cg03546163": {
+        "category": "CD38_NAD_METABOLIC",
+        "mean_all_nigerian": 0.372984,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.256418,
+        "p_HIVpos_HCC": 0.26083
+      },
+      "cg19859270": {
+        "category": "CD38_NAD_METABOLIC",
+        "mean_all_nigerian": 0.954943,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.755745,
+        "p_HIVpos_HCC": 0.004626
+      },
+      "cg05575921": {
+        "category": "XCI_ESCAPEE_CHR_X",
+        "mean_all_nigerian": 0.855895,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.729843,
+        "p_HIVpos_HCC": 0.007665
+      },
+      "cg03636183": {
+        "category": "XCI_ESCAPEE_CHR_X",
+        "mean_all_nigerian": 0.524905,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": 0.135977,
+        "p_HIVpos_HCC": 0.525772
+      },
+      "cg21566642": {
+        "category": "XCI_ESCAPEE_CHR_X",
+        "mean_all_nigerian": 0.553521,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.420928,
+        "p_HIVpos_HCC": 0.061293
+      },
+      "cg01940273": {
+        "category": "XCI_ESCAPEE_CHR_X",
+        "mean_all_nigerian": 0.593666,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.623788,
+        "p_HIVpos_HCC": 0.003556
+      },
+      "cg03707168": {
+        "category": "EPIDISH_LEUKOCYTE_PROXIES",
+        "mean_all_nigerian": 0.033491,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": 0.43002,
+        "p_HIVpos_HCC": 0.114918
+      },
+      "cg25939861": {
+        "category": "EPIDISH_LEUKOCYTE_PROXIES",
+        "mean_all_nigerian": 0.95249,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -0.209656,
+        "p_HIVpos_HCC": 0.299496
+      },
+      "cg04208403": {
+        "category": "EPIDISH_LEUKOCYTE_PROXIES",
+        "mean_all_nigerian": 0.517096,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -1.172572,
+        "p_HIVpos_HCC": 3.3e-05
+      },
+      "cg15219145": {
+        "category": "EPIDISH_LEUKOCYTE_PROXIES",
+        "mean_all_nigerian": 0.017477,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": 0.10756,
+        "p_HIVpos_HCC": 0.560884
+      },
+      "cg06690548": {
+        "category": "EPIDISH_LEUKOCYTE_PROXIES",
+        "mean_all_nigerian": 0.801085,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": 0.565734,
+        "p_HIVpos_HCC": 0.005413
+      },
+      "cg17501210": {
+        "category": "EPIDISH_LEUKOCYTE_PROXIES",
+        "mean_all_nigerian": 0.750892,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": -1.378384,
+        "p_HIVpos_HCC": 5e-06
+      },
+      "cg13250001": {
+        "category": "EPIDISH_LEUKOCYTE_PROXIES",
+        "mean_all_nigerian": 0.028793,
+        "hedges_g_HIVpos_HCCpos_vs_HCCneg": 0.385707,
+        "p_HIVpos_HCC": 0.051832
+      }
+    }
+  },
+  "revision": "109F-R2",
+  "version": "2.0.0",
+  "status": "PARTIAL_LIVE_WITH_BOT_MISS",
+  "timestamp_utc": "2026-12-26T08:22:03Z"
+}

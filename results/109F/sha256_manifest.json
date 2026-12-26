@@ -1,0 +1,723 @@
+{
+  "schema": "ENTER-SHA256-MANIFEST/2.0",
+  "programme": "EC-2026",
+  "suite_id": "109F",
+  "suite_version": "2.0.0",
+  "revision": "109F-R2",
+  "generated_utc": "2026-12-26T11:19:18Z",
+  "n_files": 54,
+  "sha256_by_path": {
+    "109F_Interactive_Dashboard.html": "75edc70156cf21a6d2d766fe1086a82c2f3ba1d27d2320da944cf8c9525c51ad",
+    "109F_MASTER_SUMMARY.json": "68d43bce4c7c3219c2c84970545044270baefe40f96dec00362e6cbf87f6fce0",
+    "109F_enter_connections_patch.json": "5c4d872db287b4bab714c5cc1c5ec508ae5c45214bac7f6154cb4a7e3fb2d5d6",
+    "bot_miss/109F_BOT_MISS_REGISTRY.csv": "b542ba08ee973c9800778efb357f6a227cbaf6c03bb8450bbf78b24561b1bf49",
+    "figures/Fig1_109F_R2_GSE217633_CR2_and_TOST.png": "87bfa9166d40c3f2b1f6a2ca2d925d355b0473d9473c77af9e90ccbd72a1db93",
+    "figures/Fig2_109F_R2_Tat_dCA_and_Steiger_TPE_OLD.png": "4b206cb01462e4389e212eb6825a171e3a83b660d5d2fe70be5f1944fef2f398",
+    "figures/Fig3_109F_R2_Live_MultiOrgan_SingleCell_Atlas.png": "783fc434f69d90d55ce677a1b40d34e61fa6c8e24cfb19d108b0534ee8c4335e",
+    "figures/Fig4_109F_R2_Wakefield_Coloc_and_Polarity.png": "0f6ec9e66e820b99b5e41ddeeeae5704840e550f6101b86c5a2c14d7efc94440",
+    "figures/Fig5_109F_R2_Jackknife_327K_NAD_and_Huber_Firewall.png": "c49e6ac4a2475cdfbfa63b82a86acddf501c35f3eb5c4bffe8129b5ce9ef6f0f",
+    "figures/Fig6_109F_R2_Ensembl_1000G_Fieller_MR_and_4Cohort_Mirror.png": "0e3b938f72df160c6e42fdcc9426a95a41251d7a8a69dfcf49081b9e6e6407ca",
+    "figures/Fig7_109F_R2_TB_EPICv2_and_Cannabis_snMultiome.png": "3e07e566f6591656a095aeafdffa9856c20bb5f98f55f15c8fd6807113a4f7a0",
+    "figures/Fig8_109F_R2_OpenTargets_SigCom_LINCS_and_FAERS_ROR.png": "7d2434bc3d784017407130b5926acf3ab9983dc9035548e4c264c1330a75181e",
+    "knowledge_graph/109F_enter_connections_claims.jsonl": "d483fec340700969540451a6bccf5dffa2d9d445a4f7fc6ad9239248924321d3",
+    "ledgers/109F_20LEDGER_AUDIT.csv": "ff5e08b69dbaf7a3b13580c21a3173d2a3b1ed8dd15221a183af0f022e4bf4b9",
+    "ledgers/109F_CONJECTURES_H01_H24.csv": "858dfb14981573f701a6bc9c7634b968cbc2a674d9d62474605bc8e9c1149fc8",
+    "ledgers/109F_MASTER_EVIDENCE_MATRIX.csv": "3d730980ea7b232de26b1adefb2ff2e7ce53cdc64c0ffc995a105afc23a99a9b",
+    "panel/ENTER_HIVRES_24_v1.0.json": "8fe7b6bc89ec2ae7e295f66a261d3cd081f5bd86e5144d54e263bf10d6f52b07",
+    "provenance/pytest_dual_mode_log.txt": "9cf5f9cc22f732cff41546b7c8d8f6bca15626fa9a74fd38b632647d69059c4e",
+    "study_results/109Fv0.json": "c8c7f4ea3ed494f38378234bf9a5cbfc7a134839533ae56e64d8b13d5673e718",
+    "study_results/109FvA.json": "758409e8e123275b07d7649a8f58cc03e22f1c436704e2b7ef9d9ac64f863ca5",
+    "study_results/109FvB.json": "fdbcad74ab031315bc7016c264b6c390f6f326d36fee0b69525bbc575ddc1dd4",
+    "study_results/109FvC.json": "6546ed128e9997fa1cfb14a5c5313ee09d13918918b16e5642d7324ab73b16c2",
+    "study_results/109FvD.json": "5da036b5c10360a57e2d6026c229e0841f1a233605e3b16431ec5b25edd34e11",
+    "study_results/109FvE.json": "f8a5a9da093d69355a80d16f1b72e7c164a16759e8d7de60f1e6328373e22130",
+    "study_results/109FvF.json": "1d5458ca9b57f117b5e1502e53e6fdc383b654fbfe225e619dfb7df6c0bcf8fb",
+    "study_results/109FvG.json": "645d48cb45e99a7e06c6bb5ea260f9d4ec3a46924c10cbee64e3264e9033ba1c",
+    "study_results/109FvH.json": "ba03c31b23389f5f94fde23bbf2dc3d0c21077bf27f4fb9486212da2741c494d",
+    "study_results/109FvI.json": "8eb5f3e463588c803a5fca984643875a674ad5192e8a71f1dd59b4182405af77",
+    "study_results/109FvJ.json": "00c0e79842ec6700c75e8c47eaa5d78eecb5e8b93bf49ad717c98b06b312b672",
+    "study_results/109FvK.json": "a210aa865afca8118cabe4f1e30cc36581c058990d66f436c4e9e88fff17ad5b",
+    "study_results/109FvL.json": "2c1a2fe399281d412b669d919ea5bb150987ef50741374de86d3d918fc6f7c21",
+    "study_results/109FvM.json": "eca42523029d6cbcc6c0a6a769b7d54b1c4bd26ae56478755314249df0dd702b",
+    "study_results/109FvN.json": "6b54250242058e41e46fb47bc9a1a1e9817b5d4b8cdcf0fb2e48bb64f3ea13db",
+    "study_results/109FvO.json": "4dd35a3053a892f50b858252c9715efb73c2a0755982e0d80075e26e9c5f21a1",
+    "study_results/109FvP.json": "d467751773a5854e58a125a505d23c559be756dc2b753a622c4456430cf0d2ab",
+    "study_results/109FvQ.json": "a018bbae45c9058ffc6e7afe4ccb78381bba326bff2279e1d8e1e34bf5227b6d",
+    "study_results/109FvR.json": "8871b4825c3f7f1660c51e423edc501bc32c8f31f48e33f5c297c1afd65d0668",
+    "study_results/109FvS.json": "5fbb5d439d70f3185536b5384ff8633a37eceb3c74d7e174a043c499aa523ad8",
+    "study_results/109FvT.json": "be42420f804ec2e2eae084e6587cd59c46b66b73a2b325bc98a678d128eed258",
+    "study_results/109FvU.json": "369dc13fdad42e61452b62563d2f1c00486775e46f9d0b408f59c8d4c194b3d3",
+    "study_results/109FvV.json": "7b502576515649cf62b606548dad70ccaeadc3d10eb184838ccd20b44aa6b432",
+    "study_results/109FvW.json": "4bf7155d278ad43fdf830723cdf71948dd263e87481a01382c462c379f916d2e",
+    "study_results/109FvX.json": "0fbff00029d38d9a352cc7ae23d63404e3a645ee39c1b021fe41588387bd0401",
+    "tables/109FvE_GSE332711_CD8_CD4CD8Ratio_Contrasts.csv": "0c2e61c0fe3b07c564891dceff92cbe122b7c3a1c6727f7fbdbdbbb5ee3f4818",
+    "tables/109FvF_GSE299348_Colon_Mucosal_Contrasts.csv": "46d812c11295fb73b22527bb1894f9d5acb28ac863cb1a07c958d805c23ddb32",
+    "tables/109FvG_GSE328561_TARA_Viremic_vs_Suppressed.csv": "5a2015fff4b78f44af917735091ac7ac57af02236b31463a0692e32b8cfb2ff1",
+    "tables/109FvH_GSE332837_NK_Compartment_Contrasts.csv": "f60842369c31819097556fa04819bcd205838b1bacc5797ff84fb681927ca00f",
+    "tables/109FvL_GSE319646_Human_Lung_Compartment_Contrasts.csv": "7f0dc3c3a0e1b75f4ad17253a71319c8bda9d54a9ff4f83e7c787c99a49b70f7",
+    "tables/109FvQ_GSE298812_Nigerian_EPIC_Sentinels.csv": "50118bf76c3e7187629ffbda3e8d5da9f97fc758e5d9bd70d81732321568e9b9",
+    "tables/109FvR_Ensembl_1000G_CEU_YRI_CHB_LD_Decoupling.csv": "501e0391d08e75b67f0f1736cd996355e5946fb82f659fd198ef44a5223b4a9a",
+    "tables/109FvS_GSE304107_TB_HIV_EPICv2_Sentinels.csv": "8fedd23f1a0da141495c23a335f6ebbf059f0dd5da5f5493d41a1098d158833a",
+    "tables/109FvT_FourCohort_Methylome_Transfer_Matrix.csv": "c624e2d32e5fa7b8815ad03f660ccbd7f379afaa31caec0da1bad024c9b5aa87",
+    "tables/109FvV_SigCom_LINCS_L1000_Top_Reversers.csv": "01bc327b619aad822cc0f4cb5963955362e98776e5309d6f5fc01dfed84ea40b",
+    "tables/109FvW_OpenFDA_FAERS_ART_CoAdmin_ROR.csv": "d3dd9c5ad0c1c1b48c46649cce570439db47b6be8acfb85aee7a255a33b844d7"
+  },
+  "sha256": {
+    "109F_Interactive_Dashboard.html": "75edc70156cf21a6d2d766fe1086a82c2f3ba1d27d2320da944cf8c9525c51ad",
+    "109F_MASTER_SUMMARY.json": "68d43bce4c7c3219c2c84970545044270baefe40f96dec00362e6cbf87f6fce0",
+    "109F_enter_connections_patch.json": "5c4d872db287b4bab714c5cc1c5ec508ae5c45214bac7f6154cb4a7e3fb2d5d6",
+    "bot_miss/109F_BOT_MISS_REGISTRY.csv": "b542ba08ee973c9800778efb357f6a227cbaf6c03bb8450bbf78b24561b1bf49",
+    "figures/Fig1_109F_R2_GSE217633_CR2_and_TOST.png": "87bfa9166d40c3f2b1f6a2ca2d925d355b0473d9473c77af9e90ccbd72a1db93",
+    "figures/Fig2_109F_R2_Tat_dCA_and_Steiger_TPE_OLD.png": "4b206cb01462e4389e212eb6825a171e3a83b660d5d2fe70be5f1944fef2f398",
+    "figures/Fig3_109F_R2_Live_MultiOrgan_SingleCell_Atlas.png": "783fc434f69d90d55ce677a1b40d34e61fa6c8e24cfb19d108b0534ee8c4335e",
+    "figures/Fig4_109F_R2_Wakefield_Coloc_and_Polarity.png": "0f6ec9e66e820b99b5e41ddeeeae5704840e550f6101b86c5a2c14d7efc94440",
+    "figures/Fig5_109F_R2_Jackknife_327K_NAD_and_Huber_Firewall.png": "c49e6ac4a2475cdfbfa63b82a86acddf501c35f3eb5c4bffe8129b5ce9ef6f0f",
+    "figures/Fig6_109F_R2_Ensembl_1000G_Fieller_MR_and_4Cohort_Mirror.png": "0e3b938f72df160c6e42fdcc9426a95a41251d7a8a69dfcf49081b9e6e6407ca",
+    "figures/Fig7_109F_R2_TB_EPICv2_and_Cannabis_snMultiome.png": "3e07e566f6591656a095aeafdffa9856c20bb5f98f55f15c8fd6807113a4f7a0",
+    "figures/Fig8_109F_R2_OpenTargets_SigCom_LINCS_and_FAERS_ROR.png": "7d2434bc3d784017407130b5926acf3ab9983dc9035548e4c264c1330a75181e",
+    "knowledge_graph/109F_enter_connections_claims.jsonl": "d483fec340700969540451a6bccf5dffa2d9d445a4f7fc6ad9239248924321d3",
+    "ledgers/109F_20LEDGER_AUDIT.csv": "ff5e08b69dbaf7a3b13580c21a3173d2a3b1ed8dd15221a183af0f022e4bf4b9",
+    "ledgers/109F_CONJECTURES_H01_H24.csv": "858dfb14981573f701a6bc9c7634b968cbc2a674d9d62474605bc8e9c1149fc8",
+    "ledgers/109F_MASTER_EVIDENCE_MATRIX.csv": "3d730980ea7b232de26b1adefb2ff2e7ce53cdc64c0ffc995a105afc23a99a9b",
+    "panel/ENTER_HIVRES_24_v1.0.json": "8fe7b6bc89ec2ae7e295f66a261d3cd081f5bd86e5144d54e263bf10d6f52b07",
+    "provenance/pytest_dual_mode_log.txt": "9cf5f9cc22f732cff41546b7c8d8f6bca15626fa9a74fd38b632647d69059c4e",
+    "study_results/109Fv0.json": "c8c7f4ea3ed494f38378234bf9a5cbfc7a134839533ae56e64d8b13d5673e718",
+    "study_results/109FvA.json": "758409e8e123275b07d7649a8f58cc03e22f1c436704e2b7ef9d9ac64f863ca5",
+    "study_results/109FvB.json": "fdbcad74ab031315bc7016c264b6c390f6f326d36fee0b69525bbc575ddc1dd4",
+    "study_results/109FvC.json": "6546ed128e9997fa1cfb14a5c5313ee09d13918918b16e5642d7324ab73b16c2",
+    "study_results/109FvD.json": "5da036b5c10360a57e2d6026c229e0841f1a233605e3b16431ec5b25edd34e11",
+    "study_results/109FvE.json": "f8a5a9da093d69355a80d16f1b72e7c164a16759e8d7de60f1e6328373e22130",
+    "study_results/109FvF.json": "1d5458ca9b57f117b5e1502e53e6fdc383b654fbfe225e619dfb7df6c0bcf8fb",
+    "study_results/109FvG.json": "645d48cb45e99a7e06c6bb5ea260f9d4ec3a46924c10cbee64e3264e9033ba1c",
+    "study_results/109FvH.json": "ba03c31b23389f5f94fde23bbf2dc3d0c21077bf27f4fb9486212da2741c494d",
+    "study_results/109FvI.json": "8eb5f3e463588c803a5fca984643875a674ad5192e8a71f1dd59b4182405af77",
+    "study_results/109FvJ.json": "00c0e79842ec6700c75e8c47eaa5d78eecb5e8b93bf49ad717c98b06b312b672",
+    "study_results/109FvK.json": "a210aa865afca8118cabe4f1e30cc36581c058990d66f436c4e9e88fff17ad5b",
+    "study_results/109FvL.json": "2c1a2fe399281d412b669d919ea5bb150987ef50741374de86d3d918fc6f7c21",
+    "study_results/109FvM.json": "eca42523029d6cbcc6c0a6a769b7d54b1c4bd26ae56478755314249df0dd702b",
+    "study_results/109FvN.json": "6b54250242058e41e46fb47bc9a1a1e9817b5d4b8cdcf0fb2e48bb64f3ea13db",
+    "study_results/109FvO.json": "4dd35a3053a892f50b858252c9715efb73c2a0755982e0d80075e26e9c5f21a1",
+    "study_results/109FvP.json": "d467751773a5854e58a125a505d23c559be756dc2b753a622c4456430cf0d2ab",
+    "study_results/109FvQ.json": "a018bbae45c9058ffc6e7afe4ccb78381bba326bff2279e1d8e1e34bf5227b6d",
+    "study_results/109FvR.json": "8871b4825c3f7f1660c51e423edc501bc32c8f31f48e33f5c297c1afd65d0668",
+    "study_results/109FvS.json": "5fbb5d439d70f3185536b5384ff8633a37eceb3c74d7e174a043c499aa523ad8",
+    "study_results/109FvT.json": "be42420f804ec2e2eae084e6587cd59c46b66b73a2b325bc98a678d128eed258",
+    "study_results/109FvU.json": "369dc13fdad42e61452b62563d2f1c00486775e46f9d0b408f59c8d4c194b3d3",
+    "study_results/109FvV.json": "7b502576515649cf62b606548dad70ccaeadc3d10eb184838ccd20b44aa6b432",
+    "study_results/109FvW.json": "4bf7155d278ad43fdf830723cdf71948dd263e87481a01382c462c379f916d2e",
+    "study_results/109FvX.json": "0fbff00029d38d9a352cc7ae23d63404e3a645ee39c1b021fe41588387bd0401",
+    "tables/109FvE_GSE332711_CD8_CD4CD8Ratio_Contrasts.csv": "0c2e61c0fe3b07c564891dceff92cbe122b7c3a1c6727f7fbdbdbbb5ee3f4818",
+    "tables/109FvF_GSE299348_Colon_Mucosal_Contrasts.csv": "46d812c11295fb73b22527bb1894f9d5acb28ac863cb1a07c958d805c23ddb32",
+    "tables/109FvG_GSE328561_TARA_Viremic_vs_Suppressed.csv": "5a2015fff4b78f44af917735091ac7ac57af02236b31463a0692e32b8cfb2ff1",
+    "tables/109FvH_GSE332837_NK_Compartment_Contrasts.csv": "f60842369c31819097556fa04819bcd205838b1bacc5797ff84fb681927ca00f",
+    "tables/109FvL_GSE319646_Human_Lung_Compartment_Contrasts.csv": "7f0dc3c3a0e1b75f4ad17253a71319c8bda9d54a9ff4f83e7c787c99a49b70f7",
+    "tables/109FvQ_GSE298812_Nigerian_EPIC_Sentinels.csv": "50118bf76c3e7187629ffbda3e8d5da9f97fc758e5d9bd70d81732321568e9b9",
+    "tables/109FvR_Ensembl_1000G_CEU_YRI_CHB_LD_Decoupling.csv": "501e0391d08e75b67f0f1736cd996355e5946fb82f659fd198ef44a5223b4a9a",
+    "tables/109FvS_GSE304107_TB_HIV_EPICv2_Sentinels.csv": "8fedd23f1a0da141495c23a335f6ebbf059f0dd5da5f5493d41a1098d158833a",
+    "tables/109FvT_FourCohort_Methylome_Transfer_Matrix.csv": "c624e2d32e5fa7b8815ad03f660ccbd7f379afaa31caec0da1bad024c9b5aa87",
+    "tables/109FvV_SigCom_LINCS_L1000_Top_Reversers.csv": "01bc327b619aad822cc0f4cb5963955362e98776e5309d6f5fc01dfed84ea40b",
+    "tables/109FvW_OpenFDA_FAERS_ART_CoAdmin_ROR.csv": "d3dd9c5ad0c1c1b48c46649cce570439db47b6be8acfb85aee7a255a33b844d7"
+  },
+  "checksums": {
+    "109F_Interactive_Dashboard.html": "75edc70156cf21a6d2d766fe1086a82c2f3ba1d27d2320da944cf8c9525c51ad",
+    "109F_MASTER_SUMMARY.json": "68d43bce4c7c3219c2c84970545044270baefe40f96dec00362e6cbf87f6fce0",
+    "109F_enter_connections_patch.json": "5c4d872db287b4bab714c5cc1c5ec508ae5c45214bac7f6154cb4a7e3fb2d5d6",
+    "bot_miss/109F_BOT_MISS_REGISTRY.csv": "b542ba08ee973c9800778efb357f6a227cbaf6c03bb8450bbf78b24561b1bf49",
+    "figures/Fig1_109F_R2_GSE217633_CR2_and_TOST.png": "87bfa9166d40c3f2b1f6a2ca2d925d355b0473d9473c77af9e90ccbd72a1db93",
+    "figures/Fig2_109F_R2_Tat_dCA_and_Steiger_TPE_OLD.png": "4b206cb01462e4389e212eb6825a171e3a83b660d5d2fe70be5f1944fef2f398",
+    "figures/Fig3_109F_R2_Live_MultiOrgan_SingleCell_Atlas.png": "783fc434f69d90d55ce677a1b40d34e61fa6c8e24cfb19d108b0534ee8c4335e",
+    "figures/Fig4_109F_R2_Wakefield_Coloc_and_Polarity.png": "0f6ec9e66e820b99b5e41ddeeeae5704840e550f6101b86c5a2c14d7efc94440",
+    "figures/Fig5_109F_R2_Jackknife_327K_NAD_and_Huber_Firewall.png": "c49e6ac4a2475cdfbfa63b82a86acddf501c35f3eb5c4bffe8129b5ce9ef6f0f",
+    "figures/Fig6_109F_R2_Ensembl_1000G_Fieller_MR_and_4Cohort_Mirror.png": "0e3b938f72df160c6e42fdcc9426a95a41251d7a8a69dfcf49081b9e6e6407ca",
+    "figures/Fig7_109F_R2_TB_EPICv2_and_Cannabis_snMultiome.png": "3e07e566f6591656a095aeafdffa9856c20bb5f98f55f15c8fd6807113a4f7a0",
+    "figures/Fig8_109F_R2_OpenTargets_SigCom_LINCS_and_FAERS_ROR.png": "7d2434bc3d784017407130b5926acf3ab9983dc9035548e4c264c1330a75181e",
+    "knowledge_graph/109F_enter_connections_claims.jsonl": "d483fec340700969540451a6bccf5dffa2d9d445a4f7fc6ad9239248924321d3",
+    "ledgers/109F_20LEDGER_AUDIT.csv": "ff5e08b69dbaf7a3b13580c21a3173d2a3b1ed8dd15221a183af0f022e4bf4b9",
+    "ledgers/109F_CONJECTURES_H01_H24.csv": "858dfb14981573f701a6bc9c7634b968cbc2a674d9d62474605bc8e9c1149fc8",
+    "ledgers/109F_MASTER_EVIDENCE_MATRIX.csv": "3d730980ea7b232de26b1adefb2ff2e7ce53cdc64c0ffc995a105afc23a99a9b",
+    "panel/ENTER_HIVRES_24_v1.0.json": "8fe7b6bc89ec2ae7e295f66a261d3cd081f5bd86e5144d54e263bf10d6f52b07",
+    "provenance/pytest_dual_mode_log.txt": "9cf5f9cc22f732cff41546b7c8d8f6bca15626fa9a74fd38b632647d69059c4e",
+    "study_results/109Fv0.json": "c8c7f4ea3ed494f38378234bf9a5cbfc7a134839533ae56e64d8b13d5673e718",
+    "study_results/109FvA.json": "758409e8e123275b07d7649a8f58cc03e22f1c436704e2b7ef9d9ac64f863ca5",
+    "study_results/109FvB.json": "fdbcad74ab031315bc7016c264b6c390f6f326d36fee0b69525bbc575ddc1dd4",
+    "study_results/109FvC.json": "6546ed128e9997fa1cfb14a5c5313ee09d13918918b16e5642d7324ab73b16c2",
+    "study_results/109FvD.json": "5da036b5c10360a57e2d6026c229e0841f1a233605e3b16431ec5b25edd34e11",
+    "study_results/109FvE.json": "f8a5a9da093d69355a80d16f1b72e7c164a16759e8d7de60f1e6328373e22130",
+    "study_results/109FvF.json": "1d5458ca9b57f117b5e1502e53e6fdc383b654fbfe225e619dfb7df6c0bcf8fb",
+    "study_results/109FvG.json": "645d48cb45e99a7e06c6bb5ea260f9d4ec3a46924c10cbee64e3264e9033ba1c",
+    "study_results/109FvH.json": "ba03c31b23389f5f94fde23bbf2dc3d0c21077bf27f4fb9486212da2741c494d",
+    "study_results/109FvI.json": "8eb5f3e463588c803a5fca984643875a674ad5192e8a71f1dd59b4182405af77",
+    "study_results/109FvJ.json": "00c0e79842ec6700c75e8c47eaa5d78eecb5e8b93bf49ad717c98b06b312b672",
+    "study_results/109FvK.json": "a210aa865afca8118cabe4f1e30cc36581c058990d66f436c4e9e88fff17ad5b",
+    "study_results/109FvL.json": "2c1a2fe399281d412b669d919ea5bb150987ef50741374de86d3d918fc6f7c21",
+    "study_results/109FvM.json": "eca42523029d6cbcc6c0a6a769b7d54b1c4bd26ae56478755314249df0dd702b",
+    "study_results/109FvN.json": "6b54250242058e41e46fb47bc9a1a1e9817b5d4b8cdcf0fb2e48bb64f3ea13db",
+    "study_results/109FvO.json": "4dd35a3053a892f50b858252c9715efb73c2a0755982e0d80075e26e9c5f21a1",
+    "study_results/109FvP.json": "d467751773a5854e58a125a505d23c559be756dc2b753a622c4456430cf0d2ab",
+    "study_results/109FvQ.json": "a018bbae45c9058ffc6e7afe4ccb78381bba326bff2279e1d8e1e34bf5227b6d",
+    "study_results/109FvR.json": "8871b4825c3f7f1660c51e423edc501bc32c8f31f48e33f5c297c1afd65d0668",
+    "study_results/109FvS.json": "5fbb5d439d70f3185536b5384ff8633a37eceb3c74d7e174a043c499aa523ad8",
+    "study_results/109FvT.json": "be42420f804ec2e2eae084e6587cd59c46b66b73a2b325bc98a678d128eed258",
+    "study_results/109FvU.json": "369dc13fdad42e61452b62563d2f1c00486775e46f9d0b408f59c8d4c194b3d3",
+    "study_results/109FvV.json": "7b502576515649cf62b606548dad70ccaeadc3d10eb184838ccd20b44aa6b432",
+    "study_results/109FvW.json": "4bf7155d278ad43fdf830723cdf71948dd263e87481a01382c462c379f916d2e",
+    "study_results/109FvX.json": "0fbff00029d38d9a352cc7ae23d63404e3a645ee39c1b021fe41588387bd0401",
+    "tables/109FvE_GSE332711_CD8_CD4CD8Ratio_Contrasts.csv": "0c2e61c0fe3b07c564891dceff92cbe122b7c3a1c6727f7fbdbdbbb5ee3f4818",
+    "tables/109FvF_GSE299348_Colon_Mucosal_Contrasts.csv": "46d812c11295fb73b22527bb1894f9d5acb28ac863cb1a07c958d805c23ddb32",
+    "tables/109FvG_GSE328561_TARA_Viremic_vs_Suppressed.csv": "5a2015fff4b78f44af917735091ac7ac57af02236b31463a0692e32b8cfb2ff1",
+    "tables/109FvH_GSE332837_NK_Compartment_Contrasts.csv": "f60842369c31819097556fa04819bcd205838b1bacc5797ff84fb681927ca00f",
+    "tables/109FvL_GSE319646_Human_Lung_Compartment_Contrasts.csv": "7f0dc3c3a0e1b75f4ad17253a71319c8bda9d54a9ff4f83e7c787c99a49b70f7",
+    "tables/109FvQ_GSE298812_Nigerian_EPIC_Sentinels.csv": "50118bf76c3e7187629ffbda3e8d5da9f97fc758e5d9bd70d81732321568e9b9",
+    "tables/109FvR_Ensembl_1000G_CEU_YRI_CHB_LD_Decoupling.csv": "501e0391d08e75b67f0f1736cd996355e5946fb82f659fd198ef44a5223b4a9a",
+    "tables/109FvS_GSE304107_TB_HIV_EPICv2_Sentinels.csv": "8fedd23f1a0da141495c23a335f6ebbf059f0dd5da5f5493d41a1098d158833a",
+    "tables/109FvT_FourCohort_Methylome_Transfer_Matrix.csv": "c624e2d32e5fa7b8815ad03f660ccbd7f379afaa31caec0da1bad024c9b5aa87",
+    "tables/109FvV_SigCom_LINCS_L1000_Top_Reversers.csv": "01bc327b619aad822cc0f4cb5963955362e98776e5309d6f5fc01dfed84ea40b",
+    "tables/109FvW_OpenFDA_FAERS_ART_CoAdmin_ROR.csv": "d3dd9c5ad0c1c1b48c46649cce570439db47b6be8acfb85aee7a255a33b844d7"
+  },
+  "hashes": {
+    "109F_Interactive_Dashboard.html": "75edc70156cf21a6d2d766fe1086a82c2f3ba1d27d2320da944cf8c9525c51ad",
+    "109F_MASTER_SUMMARY.json": "68d43bce4c7c3219c2c84970545044270baefe40f96dec00362e6cbf87f6fce0",
+    "109F_enter_connections_patch.json": "5c4d872db287b4bab714c5cc1c5ec508ae5c45214bac7f6154cb4a7e3fb2d5d6",
+    "bot_miss/109F_BOT_MISS_REGISTRY.csv": "b542ba08ee973c9800778efb357f6a227cbaf6c03bb8450bbf78b24561b1bf49",
+    "figures/Fig1_109F_R2_GSE217633_CR2_and_TOST.png": "87bfa9166d40c3f2b1f6a2ca2d925d355b0473d9473c77af9e90ccbd72a1db93",
+    "figures/Fig2_109F_R2_Tat_dCA_and_Steiger_TPE_OLD.png": "4b206cb01462e4389e212eb6825a171e3a83b660d5d2fe70be5f1944fef2f398",
+    "figures/Fig3_109F_R2_Live_MultiOrgan_SingleCell_Atlas.png": "783fc434f69d90d55ce677a1b40d34e61fa6c8e24cfb19d108b0534ee8c4335e",
+    "figures/Fig4_109F_R2_Wakefield_Coloc_and_Polarity.png": "0f6ec9e66e820b99b5e41ddeeeae5704840e550f6101b86c5a2c14d7efc94440",
+    "figures/Fig5_109F_R2_Jackknife_327K_NAD_and_Huber_Firewall.png": "c49e6ac4a2475cdfbfa63b82a86acddf501c35f3eb5c4bffe8129b5ce9ef6f0f",
+    "figures/Fig6_109F_R2_Ensembl_1000G_Fieller_MR_and_4Cohort_Mirror.png": "0e3b938f72df160c6e42fdcc9426a95a41251d7a8a69dfcf49081b9e6e6407ca",
+    "figures/Fig7_109F_R2_TB_EPICv2_and_Cannabis_snMultiome.png": "3e07e566f6591656a095aeafdffa9856c20bb5f98f55f15c8fd6807113a4f7a0",
+    "figures/Fig8_109F_R2_OpenTargets_SigCom_LINCS_and_FAERS_ROR.png": "7d2434bc3d784017407130b5926acf3ab9983dc9035548e4c264c1330a75181e",
+    "knowledge_graph/109F_enter_connections_claims.jsonl": "d483fec340700969540451a6bccf5dffa2d9d445a4f7fc6ad9239248924321d3",
+    "ledgers/109F_20LEDGER_AUDIT.csv": "ff5e08b69dbaf7a3b13580c21a3173d2a3b1ed8dd15221a183af0f022e4bf4b9",
+    "ledgers/109F_CONJECTURES_H01_H24.csv": "858dfb14981573f701a6bc9c7634b968cbc2a674d9d62474605bc8e9c1149fc8",
+    "ledgers/109F_MASTER_EVIDENCE_MATRIX.csv": "3d730980ea7b232de26b1adefb2ff2e7ce53cdc64c0ffc995a105afc23a99a9b",
+    "panel/ENTER_HIVRES_24_v1.0.json": "8fe7b6bc89ec2ae7e295f66a261d3cd081f5bd86e5144d54e263bf10d6f52b07",
+    "provenance/pytest_dual_mode_log.txt": "9cf5f9cc22f732cff41546b7c8d8f6bca15626fa9a74fd38b632647d69059c4e",
+    "study_results/109Fv0.json": "c8c7f4ea3ed494f38378234bf9a5cbfc7a134839533ae56e64d8b13d5673e718",
+    "study_results/109FvA.json": "758409e8e123275b07d7649a8f58cc03e22f1c436704e2b7ef9d9ac64f863ca5",
+    "study_results/109FvB.json": "fdbcad74ab031315bc7016c264b6c390f6f326d36fee0b69525bbc575ddc1dd4",
+    "study_results/109FvC.json": "6546ed128e9997fa1cfb14a5c5313ee09d13918918b16e5642d7324ab73b16c2",
+    "study_results/109FvD.json": "5da036b5c10360a57e2d6026c229e0841f1a233605e3b16431ec5b25edd34e11",
+    "study_results/109FvE.json": "f8a5a9da093d69355a80d16f1b72e7c164a16759e8d7de60f1e6328373e22130",
+    "study_results/109FvF.json": "1d5458ca9b57f117b5e1502e53e6fdc383b654fbfe225e619dfb7df6c0bcf8fb",
+    "study_results/109FvG.json": "645d48cb45e99a7e06c6bb5ea260f9d4ec3a46924c10cbee64e3264e9033ba1c",
+    "study_results/109FvH.json": "ba03c31b23389f5f94fde23bbf2dc3d0c21077bf27f4fb9486212da2741c494d",
+    "study_results/109FvI.json": "8eb5f3e463588c803a5fca984643875a674ad5192e8a71f1dd59b4182405af77",
+    "study_results/109FvJ.json": "00c0e79842ec6700c75e8c47eaa5d78eecb5e8b93bf49ad717c98b06b312b672",
+    "study_results/109FvK.json": "a210aa865afca8118cabe4f1e30cc36581c058990d66f436c4e9e88fff17ad5b",
+    "study_results/109FvL.json": "2c1a2fe399281d412b669d919ea5bb150987ef50741374de86d3d918fc6f7c21",
+    "study_results/109FvM.json": "eca42523029d6cbcc6c0a6a769b7d54b1c4bd26ae56478755314249df0dd702b",
+    "study_results/109FvN.json": "6b54250242058e41e46fb47bc9a1a1e9817b5d4b8cdcf0fb2e48bb64f3ea13db",
+    "study_results/109FvO.json": "4dd35a3053a892f50b858252c9715efb73c2a0755982e0d80075e26e9c5f21a1",
+    "study_results/109FvP.json": "d467751773a5854e58a125a505d23c559be756dc2b753a622c4456430cf0d2ab",
+    "study_results/109FvQ.json": "a018bbae45c9058ffc6e7afe4ccb78381bba326bff2279e1d8e1e34bf5227b6d",
+    "study_results/109FvR.json": "8871b4825c3f7f1660c51e423edc501bc32c8f31f48e33f5c297c1afd65d0668",
+    "study_results/109FvS.json": "5fbb5d439d70f3185536b5384ff8633a37eceb3c74d7e174a043c499aa523ad8",
+    "study_results/109FvT.json": "be42420f804ec2e2eae084e6587cd59c46b66b73a2b325bc98a678d128eed258",
+    "study_results/109FvU.json": "369dc13fdad42e61452b62563d2f1c00486775e46f9d0b408f59c8d4c194b3d3",
+    "study_results/109FvV.json": "7b502576515649cf62b606548dad70ccaeadc3d10eb184838ccd20b44aa6b432",
+    "study_results/109FvW.json": "4bf7155d278ad43fdf830723cdf71948dd263e87481a01382c462c379f916d2e",
+    "study_results/109FvX.json": "0fbff00029d38d9a352cc7ae23d63404e3a645ee39c1b021fe41588387bd0401",
+    "tables/109FvE_GSE332711_CD8_CD4CD8Ratio_Contrasts.csv": "0c2e61c0fe3b07c564891dceff92cbe122b7c3a1c6727f7fbdbdbbb5ee3f4818",
+    "tables/109FvF_GSE299348_Colon_Mucosal_Contrasts.csv": "46d812c11295fb73b22527bb1894f9d5acb28ac863cb1a07c958d805c23ddb32",
+    "tables/109FvG_GSE328561_TARA_Viremic_vs_Suppressed.csv": "5a2015fff4b78f44af917735091ac7ac57af02236b31463a0692e32b8cfb2ff1",
+    "tables/109FvH_GSE332837_NK_Compartment_Contrasts.csv": "f60842369c31819097556fa04819bcd205838b1bacc5797ff84fb681927ca00f",
+    "tables/109FvL_GSE319646_Human_Lung_Compartment_Contrasts.csv": "7f0dc3c3a0e1b75f4ad17253a71319c8bda9d54a9ff4f83e7c787c99a49b70f7",
+    "tables/109FvQ_GSE298812_Nigerian_EPIC_Sentinels.csv": "50118bf76c3e7187629ffbda3e8d5da9f97fc758e5d9bd70d81732321568e9b9",
+    "tables/109FvR_Ensembl_1000G_CEU_YRI_CHB_LD_Decoupling.csv": "501e0391d08e75b67f0f1736cd996355e5946fb82f659fd198ef44a5223b4a9a",
+    "tables/109FvS_GSE304107_TB_HIV_EPICv2_Sentinels.csv": "8fedd23f1a0da141495c23a335f6ebbf059f0dd5da5f5493d41a1098d158833a",
+    "tables/109FvT_FourCohort_Methylome_Transfer_Matrix.csv": "c624e2d32e5fa7b8815ad03f660ccbd7f379afaa31caec0da1bad024c9b5aa87",
+    "tables/109FvV_SigCom_LINCS_L1000_Top_Reversers.csv": "01bc327b619aad822cc0f4cb5963955362e98776e5309d6f5fc01dfed84ea40b",
+    "tables/109FvW_OpenFDA_FAERS_ART_CoAdmin_ROR.csv": "d3dd9c5ad0c1c1b48c46649cce570439db47b6be8acfb85aee7a255a33b844d7"
+  },
+  "files": {
+    "109F_Interactive_Dashboard.html": {
+      "sha256": "75edc70156cf21a6d2d766fe1086a82c2f3ba1d27d2320da944cf8c9525c51ad",
+      "bytes": 10628
+    },
+    "109F_MASTER_SUMMARY.json": {
+      "sha256": "68d43bce4c7c3219c2c84970545044270baefe40f96dec00362e6cbf87f6fce0",
+      "bytes": 167917
+    },
+    "109F_enter_connections_patch.json": {
+      "sha256": "5c4d872db287b4bab714c5cc1c5ec508ae5c45214bac7f6154cb4a7e3fb2d5d6",
+      "bytes": 1968
+    },
+    "bot_miss/109F_BOT_MISS_REGISTRY.csv": {
+      "sha256": "b542ba08ee973c9800778efb357f6a227cbaf6c03bb8450bbf78b24561b1bf49",
+      "bytes": 1475
+    },
+    "figures/Fig1_109F_R2_GSE217633_CR2_and_TOST.png": {
+      "sha256": "87bfa9166d40c3f2b1f6a2ca2d925d355b0473d9473c77af9e90ccbd72a1db93",
+      "bytes": 444055
+    },
+    "figures/Fig2_109F_R2_Tat_dCA_and_Steiger_TPE_OLD.png": {
+      "sha256": "4b206cb01462e4389e212eb6825a171e3a83b660d5d2fe70be5f1944fef2f398",
+      "bytes": 286799
+    },
+    "figures/Fig3_109F_R2_Live_MultiOrgan_SingleCell_Atlas.png": {
+      "sha256": "783fc434f69d90d55ce677a1b40d34e61fa6c8e24cfb19d108b0534ee8c4335e",
+      "bytes": 486234
+    },
+    "figures/Fig4_109F_R2_Wakefield_Coloc_and_Polarity.png": {
+      "sha256": "0f6ec9e66e820b99b5e41ddeeeae5704840e550f6101b86c5a2c14d7efc94440",
+      "bytes": 298836
+    },
+    "figures/Fig5_109F_R2_Jackknife_327K_NAD_and_Huber_Firewall.png": {
+      "sha256": "c49e6ac4a2475cdfbfa63b82a86acddf501c35f3eb5c4bffe8129b5ce9ef6f0f",
+      "bytes": 360232
+    },
+    "figures/Fig6_109F_R2_Ensembl_1000G_Fieller_MR_and_4Cohort_Mirror.png": {
+      "sha256": "0e3b938f72df160c6e42fdcc9426a95a41251d7a8a69dfcf49081b9e6e6407ca",
+      "bytes": 425823
+    },
+    "figures/Fig7_109F_R2_TB_EPICv2_and_Cannabis_snMultiome.png": {
+      "sha256": "3e07e566f6591656a095aeafdffa9856c20bb5f98f55f15c8fd6807113a4f7a0",
+      "bytes": 332368
+    },
+    "figures/Fig8_109F_R2_OpenTargets_SigCom_LINCS_and_FAERS_ROR.png": {
+      "sha256": "7d2434bc3d784017407130b5926acf3ab9983dc9035548e4c264c1330a75181e",
+      "bytes": 374344
+    },
+    "knowledge_graph/109F_enter_connections_claims.jsonl": {
+      "sha256": "d483fec340700969540451a6bccf5dffa2d9d445a4f7fc6ad9239248924321d3",
+      "bytes": 9793
+    },
+    "ledgers/109F_20LEDGER_AUDIT.csv": {
+      "sha256": "ff5e08b69dbaf7a3b13580c21a3173d2a3b1ed8dd15221a183af0f022e4bf4b9",
+      "bytes": 2504
+    },
+    "ledgers/109F_CONJECTURES_H01_H24.csv": {
+      "sha256": "858dfb14981573f701a6bc9c7634b968cbc2a674d9d62474605bc8e9c1149fc8",
+      "bytes": 3877
+    },
+    "ledgers/109F_MASTER_EVIDENCE_MATRIX.csv": {
+      "sha256": "3d730980ea7b232de26b1adefb2ff2e7ce53cdc64c0ffc995a105afc23a99a9b",
+      "bytes": 5296
+    },
+    "panel/ENTER_HIVRES_24_v1.0.json": {
+      "sha256": "8fe7b6bc89ec2ae7e295f66a261d3cd081f5bd86e5144d54e263bf10d6f52b07",
+      "bytes": 6640
+    },
+    "provenance/pytest_dual_mode_log.txt": {
+      "sha256": "9cf5f9cc22f732cff41546b7c8d8f6bca15626fa9a74fd38b632647d69059c4e",
+      "bytes": 4818
+    },
+    "study_results/109Fv0.json": {
+      "sha256": "c8c7f4ea3ed494f38378234bf9a5cbfc7a134839533ae56e64d8b13d5673e718",
+      "bytes": 3230
+    },
+    "study_results/109FvA.json": {
+      "sha256": "758409e8e123275b07d7649a8f58cc03e22f1c436704e2b7ef9d9ac64f863ca5",
+      "bytes": 25274
+    },
+    "study_results/109FvB.json": {
+      "sha256": "fdbcad74ab031315bc7016c264b6c390f6f326d36fee0b69525bbc575ddc1dd4",
+      "bytes": 10087
+    },
+    "study_results/109FvC.json": {
+      "sha256": "6546ed128e9997fa1cfb14a5c5313ee09d13918918b16e5642d7324ab73b16c2",
+      "bytes": 10876
+    },
+    "study_results/109FvD.json": {
+      "sha256": "5da036b5c10360a57e2d6026c229e0841f1a233605e3b16431ec5b25edd34e11",
+      "bytes": 2272
+    },
+    "study_results/109FvE.json": {
+      "sha256": "f8a5a9da093d69355a80d16f1b72e7c164a16759e8d7de60f1e6328373e22130",
+      "bytes": 7668
+    },
+    "study_results/109FvF.json": {
+      "sha256": "1d5458ca9b57f117b5e1502e53e6fdc383b654fbfe225e619dfb7df6c0bcf8fb",
+      "bytes": 3870
+    },
+    "study_results/109FvG.json": {
+      "sha256": "645d48cb45e99a7e06c6bb5ea260f9d4ec3a46924c10cbee64e3264e9033ba1c",
+      "bytes": 3208
+    },
+    "study_results/109FvH.json": {
+      "sha256": "ba03c31b23389f5f94fde23bbf2dc3d0c21077bf27f4fb9486212da2741c494d",
+      "bytes": 3090
+    },
+    "study_results/109FvI.json": {
+      "sha256": "8eb5f3e463588c803a5fca984643875a674ad5192e8a71f1dd59b4182405af77",
+      "bytes": 3213
+    },
+    "study_results/109FvJ.json": {
+      "sha256": "00c0e79842ec6700c75e8c47eaa5d78eecb5e8b93bf49ad717c98b06b312b672",
+      "bytes": 3202
+    },
+    "study_results/109FvK.json": {
+      "sha256": "a210aa865afca8118cabe4f1e30cc36581c058990d66f436c4e9e88fff17ad5b",
+      "bytes": 3636
+    },
+    "study_results/109FvL.json": {
+      "sha256": "2c1a2fe399281d412b669d919ea5bb150987ef50741374de86d3d918fc6f7c21",
+      "bytes": 4501
+    },
+    "study_results/109FvM.json": {
+      "sha256": "eca42523029d6cbcc6c0a6a769b7d54b1c4bd26ae56478755314249df0dd702b",
+      "bytes": 2498
+    },
+    "study_results/109FvN.json": {
+      "sha256": "6b54250242058e41e46fb47bc9a1a1e9817b5d4b8cdcf0fb2e48bb64f3ea13db",
+      "bytes": 2154
+    },
+    "study_results/109FvO.json": {
+      "sha256": "4dd35a3053a892f50b858252c9715efb73c2a0755982e0d80075e26e9c5f21a1",
+      "bytes": 4620
+    },
+    "study_results/109FvP.json": {
+      "sha256": "d467751773a5854e58a125a505d23c559be756dc2b753a622c4456430cf0d2ab",
+      "bytes": 2884
+    },
+    "study_results/109FvQ.json": {
+      "sha256": "a018bbae45c9058ffc6e7afe4ccb78381bba326bff2279e1d8e1e34bf5227b6d",
+      "bytes": 11223
+    },
+    "study_results/109FvR.json": {
+      "sha256": "8871b4825c3f7f1660c51e423edc501bc32c8f31f48e33f5c297c1afd65d0668",
+      "bytes": 5986
+    },
+    "study_results/109FvS.json": {
+      "sha256": "5fbb5d439d70f3185536b5384ff8633a37eceb3c74d7e174a043c499aa523ad8",
+      "bytes": 14253
+    },
+    "study_results/109FvT.json": {
+      "sha256": "be42420f804ec2e2eae084e6587cd59c46b66b73a2b325bc98a678d128eed258",
+      "bytes": 2690
+    },
+    "study_results/109FvU.json": {
+      "sha256": "369dc13fdad42e61452b62563d2f1c00486775e46f9d0b408f59c8d4c194b3d3",
+      "bytes": 4131
+    },
+    "study_results/109FvV.json": {
+      "sha256": "7b502576515649cf62b606548dad70ccaeadc3d10eb184838ccd20b44aa6b432",
+      "bytes": 4888
+    },
+    "study_results/109FvW.json": {
+      "sha256": "4bf7155d278ad43fdf830723cdf71948dd263e87481a01382c462c379f916d2e",
+      "bytes": 5879
+    },
+    "study_results/109FvX.json": {
+      "sha256": "0fbff00029d38d9a352cc7ae23d63404e3a645ee39c1b021fe41588387bd0401",
+      "bytes": 1609
+    },
+    "tables/109FvE_GSE332711_CD8_CD4CD8Ratio_Contrasts.csv": {
+      "sha256": "0c2e61c0fe3b07c564891dceff92cbe122b7c3a1c6727f7fbdbdbbb5ee3f4818",
+      "bytes": 822
+    },
+    "tables/109FvF_GSE299348_Colon_Mucosal_Contrasts.csv": {
+      "sha256": "46d812c11295fb73b22527bb1894f9d5acb28ac863cb1a07c958d805c23ddb32",
+      "bytes": 489
+    },
+    "tables/109FvG_GSE328561_TARA_Viremic_vs_Suppressed.csv": {
+      "sha256": "5a2015fff4b78f44af917735091ac7ac57af02236b31463a0692e32b8cfb2ff1",
+      "bytes": 426
+    },
+    "tables/109FvH_GSE332837_NK_Compartment_Contrasts.csv": {
+      "sha256": "f60842369c31819097556fa04819bcd205838b1bacc5797ff84fb681927ca00f",
+      "bytes": 619
+    },
+    "tables/109FvL_GSE319646_Human_Lung_Compartment_Contrasts.csv": {
+      "sha256": "7f0dc3c3a0e1b75f4ad17253a71319c8bda9d54a9ff4f83e7c787c99a49b70f7",
+      "bytes": 1519
+    },
+    "tables/109FvQ_GSE298812_Nigerian_EPIC_Sentinels.csv": {
+      "sha256": "50118bf76c3e7187629ffbda3e8d5da9f97fc758e5d9bd70d81732321568e9b9",
+      "bytes": 3932
+    },
+    "tables/109FvR_Ensembl_1000G_CEU_YRI_CHB_LD_Decoupling.csv": {
+      "sha256": "501e0391d08e75b67f0f1736cd996355e5946fb82f659fd198ef44a5223b4a9a",
+      "bytes": 584
+    },
+    "tables/109FvS_GSE304107_TB_HIV_EPICv2_Sentinels.csv": {
+      "sha256": "8fedd23f1a0da141495c23a335f6ebbf059f0dd5da5f5493d41a1098d158833a",
+      "bytes": 4760
+    },
+    "tables/109FvT_FourCohort_Methylome_Transfer_Matrix.csv": {
+      "sha256": "c624e2d32e5fa7b8815ad03f660ccbd7f379afaa31caec0da1bad024c9b5aa87",
+      "bytes": 351
+    },
+    "tables/109FvV_SigCom_LINCS_L1000_Top_Reversers.csv": {
+      "sha256": "01bc327b619aad822cc0f4cb5963955362e98776e5309d6f5fc01dfed84ea40b",
+      "bytes": 2171
+    },
+    "tables/109FvW_OpenFDA_FAERS_ART_CoAdmin_ROR.csv": {
+      "sha256": "d3dd9c5ad0c1c1b48c46649cce570439db47b6be8acfb85aee7a255a33b844d7",
+      "bytes": 739
+    }
+  },
+  "entries": [
+    {
+      "path": "109F_Interactive_Dashboard.html",
+      "sha256": "75edc70156cf21a6d2d766fe1086a82c2f3ba1d27d2320da944cf8c9525c51ad",
+      "bytes": 10628
+    },
+    {
+      "path": "109F_MASTER_SUMMARY.json",
+      "sha256": "68d43bce4c7c3219c2c84970545044270baefe40f96dec00362e6cbf87f6fce0",
+      "bytes": 167917
+    },
+    {
+      "path": "109F_enter_connections_patch.json",
+      "sha256": "5c4d872db287b4bab714c5cc1c5ec508ae5c45214bac7f6154cb4a7e3fb2d5d6",
+      "bytes": 1968
+    },
+    {
+      "path": "bot_miss/109F_BOT_MISS_REGISTRY.csv",
+      "sha256": "b542ba08ee973c9800778efb357f6a227cbaf6c03bb8450bbf78b24561b1bf49",
+      "bytes": 1475
+    },
+    {
+      "path": "figures/Fig1_109F_R2_GSE217633_CR2_and_TOST.png",
+      "sha256": "87bfa9166d40c3f2b1f6a2ca2d925d355b0473d9473c77af9e90ccbd72a1db93",
+      "bytes": 444055
+    },
+    {
+      "path": "figures/Fig2_109F_R2_Tat_dCA_and_Steiger_TPE_OLD.png",
+      "sha256": "4b206cb01462e4389e212eb6825a171e3a83b660d5d2fe70be5f1944fef2f398",
+      "bytes": 286799
+    },
+    {
+      "path": "figures/Fig3_109F_R2_Live_MultiOrgan_SingleCell_Atlas.png",
+      "sha256": "783fc434f69d90d55ce677a1b40d34e61fa6c8e24cfb19d108b0534ee8c4335e",
+      "bytes": 486234
+    },
+    {
+      "path": "figures/Fig4_109F_R2_Wakefield_Coloc_and_Polarity.png",
+      "sha256": "0f6ec9e66e820b99b5e41ddeeeae5704840e550f6101b86c5a2c14d7efc94440",
+      "bytes": 298836
+    },
+    {
+      "path": "figures/Fig5_109F_R2_Jackknife_327K_NAD_and_Huber_Firewall.png",
+      "sha256": "c49e6ac4a2475cdfbfa63b82a86acddf501c35f3eb5c4bffe8129b5ce9ef6f0f",
+      "bytes": 360232
+    },
+    {
+      "path": "figures/Fig6_109F_R2_Ensembl_1000G_Fieller_MR_and_4Cohort_Mirror.png",
+      "sha256": "0e3b938f72df160c6e42fdcc9426a95a41251d7a8a69dfcf49081b9e6e6407ca",
+      "bytes": 425823
+    },
+    {
+      "path": "figures/Fig7_109F_R2_TB_EPICv2_and_Cannabis_snMultiome.png",
+      "sha256": "3e07e566f6591656a095aeafdffa9856c20bb5f98f55f15c8fd6807113a4f7a0",
+      "bytes": 332368
+    },
+    {
+      "path": "figures/Fig8_109F_R2_OpenTargets_SigCom_LINCS_and_FAERS_ROR.png",
+      "sha256": "7d2434bc3d784017407130b5926acf3ab9983dc9035548e4c264c1330a75181e",
+      "bytes": 374344
+    },
+    {
+      "path": "knowledge_graph/109F_enter_connections_claims.jsonl",
+      "sha256": "d483fec340700969540451a6bccf5dffa2d9d445a4f7fc6ad9239248924321d3",
+      "bytes": 9793
+    },
+    {
+      "path": "ledgers/109F_20LEDGER_AUDIT.csv",
+      "sha256": "ff5e08b69dbaf7a3b13580c21a3173d2a3b1ed8dd15221a183af0f022e4bf4b9",
+      "bytes": 2504
+    },
+    {
+      "path": "ledgers/109F_CONJECTURES_H01_H24.csv",
+      "sha256": "858dfb14981573f701a6bc9c7634b968cbc2a674d9d62474605bc8e9c1149fc8",
+      "bytes": 3877
+    },
+    {
+      "path": "ledgers/109F_MASTER_EVIDENCE_MATRIX.csv",
+      "sha256": "3d730980ea7b232de26b1adefb2ff2e7ce53cdc64c0ffc995a105afc23a99a9b",
+      "bytes": 5296
+    },
+    {
+      "path": "panel/ENTER_HIVRES_24_v1.0.json",
+      "sha256": "8fe7b6bc89ec2ae7e295f66a261d3cd081f5bd86e5144d54e263bf10d6f52b07",
+      "bytes": 6640
+    },
+    {
+      "path": "provenance/pytest_dual_mode_log.txt",
+      "sha256": "9cf5f9cc22f732cff41546b7c8d8f6bca15626fa9a74fd38b632647d69059c4e",
+      "bytes": 4818
+    },
+    {
+      "path": "study_results/109Fv0.json",
+      "sha256": "c8c7f4ea3ed494f38378234bf9a5cbfc7a134839533ae56e64d8b13d5673e718",
+      "bytes": 3230
+    },
+    {
+      "path": "study_results/109FvA.json",
+      "sha256": "758409e8e123275b07d7649a8f58cc03e22f1c436704e2b7ef9d9ac64f863ca5",
+      "bytes": 25274
+    },
+    {
+      "path": "study_results/109FvB.json",
+      "sha256": "fdbcad74ab031315bc7016c264b6c390f6f326d36fee0b69525bbc575ddc1dd4",
+      "bytes": 10087
+    },
+    {
+      "path": "study_results/109FvC.json",
+      "sha256": "6546ed128e9997fa1cfb14a5c5313ee09d13918918b16e5642d7324ab73b16c2",
+      "bytes": 10876
+    },
+    {
+      "path": "study_results/109FvD.json",
+      "sha256": "5da036b5c10360a57e2d6026c229e0841f1a233605e3b16431ec5b25edd34e11",
+      "bytes": 2272
+    },
+    {
+      "path": "study_results/109FvE.json",
+      "sha256": "f8a5a9da093d69355a80d16f1b72e7c164a16759e8d7de60f1e6328373e22130",
+      "bytes": 7668
+    },
+    {
+      "path": "study_results/109FvF.json",
+      "sha256": "1d5458ca9b57f117b5e1502e53e6fdc383b654fbfe225e619dfb7df6c0bcf8fb",
+      "bytes": 3870
+    },
+    {
+      "path": "study_results/109FvG.json",
+      "sha256": "645d48cb45e99a7e06c6bb5ea260f9d4ec3a46924c10cbee64e3264e9033ba1c",
+      "bytes": 3208
+    },
+    {
+      "path": "study_results/109FvH.json",
+      "sha256": "ba03c31b23389f5f94fde23bbf2dc3d0c21077bf27f4fb9486212da2741c494d",
+      "bytes": 3090
+    },
+    {
+      "path": "study_results/109FvI.json",
+      "sha256": "8eb5f3e463588c803a5fca984643875a674ad5192e8a71f1dd59b4182405af77",
+      "bytes": 3213
+    },
+    {
+      "path": "study_results/109FvJ.json",
+      "sha256": "00c0e79842ec6700c75e8c47eaa5d78eecb5e8b93bf49ad717c98b06b312b672",
+      "bytes": 3202
+    },
+    {
+      "path": "study_results/109FvK.json",
+      "sha256": "a210aa865afca8118cabe4f1e30cc36581c058990d66f436c4e9e88fff17ad5b",
+      "bytes": 3636
+    },
+    {
+      "path": "study_results/109FvL.json",
+      "sha256": "2c1a2fe399281d412b669d919ea5bb150987ef50741374de86d3d918fc6f7c21",
+      "bytes": 4501
+    },
+    {
+      "path": "study_results/109FvM.json",
+      "sha256": "eca42523029d6cbcc6c0a6a769b7d54b1c4bd26ae56478755314249df0dd702b",
+      "bytes": 2498
+    },
+    {
+      "path": "study_results/109FvN.json",
+      "sha256": "6b54250242058e41e46fb47bc9a1a1e9817b5d4b8cdcf0fb2e48bb64f3ea13db",
+      "bytes": 2154
+    },
+    {
+      "path": "study_results/109FvO.json",
+      "sha256": "4dd35a3053a892f50b858252c9715efb73c2a0755982e0d80075e26e9c5f21a1",
+      "bytes": 4620
+    },
+    {
+      "path": "study_results/109FvP.json",
+      "sha256": "d467751773a5854e58a125a505d23c559be756dc2b753a622c4456430cf0d2ab",
+      "bytes": 2884
+    },
+    {
+      "path": "study_results/109FvQ.json",
+      "sha256": "a018bbae45c9058ffc6e7afe4ccb78381bba326bff2279e1d8e1e34bf5227b6d",
+      "bytes": 11223
+    },
+    {
+      "path": "study_results/109FvR.json",
+      "sha256": "8871b4825c3f7f1660c51e423edc501bc32c8f31f48e33f5c297c1afd65d0668",
+      "bytes": 5986
+    },
+    {
+      "path": "study_results/109FvS.json",
+      "sha256": "5fbb5d439d70f3185536b5384ff8633a37eceb3c74d7e174a043c499aa523ad8",
+      "bytes": 14253
+    },
+    {
+      "path": "study_results/109FvT.json",
+      "sha256": "be42420f804ec2e2eae084e6587cd59c46b66b73a2b325bc98a678d128eed258",
+      "bytes": 2690
+    },
+    {
+      "path": "study_results/109FvU.json",
+      "sha256": "369dc13fdad42e61452b62563d2f1c00486775e46f9d0b408f59c8d4c194b3d3",
+      "bytes": 4131
+    },
+    {
+      "path": "study_results/109FvV.json",
+      "sha256": "7b502576515649cf62b606548dad70ccaeadc3d10eb184838ccd20b44aa6b432",
+      "bytes": 4888
+    },
+    {
+      "path": "study_results/109FvW.json",
+      "sha256": "4bf7155d278ad43fdf830723cdf71948dd263e87481a01382c462c379f916d2e",
+      "bytes": 5879
+    },
+    {
+      "path": "study_results/109FvX.json",
+      "sha256": "0fbff00029d38d9a352cc7ae23d63404e3a645ee39c1b021fe41588387bd0401",
+      "bytes": 1609
+    },
+    {
+      "path": "tables/109FvE_GSE332711_CD8_CD4CD8Ratio_Contrasts.csv",
+      "sha256": "0c2e61c0fe3b07c564891dceff92cbe122b7c3a1c6727f7fbdbdbbb5ee3f4818",
+      "bytes": 822
+    },
+    {
+      "path": "tables/109FvF_GSE299348_Colon_Mucosal_Contrasts.csv",
+      "sha256": "46d812c11295fb73b22527bb1894f9d5acb28ac863cb1a07c958d805c23ddb32",
+      "bytes": 489
+    },
+    {
+      "path": "tables/109FvG_GSE328561_TARA_Viremic_vs_Suppressed.csv",
+      "sha256": "5a2015fff4b78f44af917735091ac7ac57af02236b31463a0692e32b8cfb2ff1",
+      "bytes": 426
+    },
+    {
+      "path": "tables/109FvH_GSE332837_NK_Compartment_Contrasts.csv",
+      "sha256": "f60842369c31819097556fa04819bcd205838b1bacc5797ff84fb681927ca00f",
+      "bytes": 619
+    },
+    {
+      "path": "tables/109FvL_GSE319646_Human_Lung_Compartment_Contrasts.csv",
+      "sha256": "7f0dc3c3a0e1b75f4ad17253a71319c8bda9d54a9ff4f83e7c787c99a49b70f7",
+      "bytes": 1519
+    },
+    {
+      "path": "tables/109FvQ_GSE298812_Nigerian_EPIC_Sentinels.csv",
+      "sha256": "50118bf76c3e7187629ffbda3e8d5da9f97fc758e5d9bd70d81732321568e9b9",
+      "bytes": 3932
+    },
+    {
+      "path": "tables/109FvR_Ensembl_1000G_CEU_YRI_CHB_LD_Decoupling.csv",
+      "sha256": "501e0391d08e75b67f0f1736cd996355e5946fb82f659fd198ef44a5223b4a9a",
+      "bytes": 584
+    },
+    {
+      "path": "tables/109FvS_GSE304107_TB_HIV_EPICv2_Sentinels.csv",
+      "sha256": "8fedd23f1a0da141495c23a335f6ebbf059f0dd5da5f5493d41a1098d158833a",
+      "bytes": 4760
+    },
+    {
+      "path": "tables/109FvT_FourCohort_Methylome_Transfer_Matrix.csv",
+      "sha256": "c624e2d32e5fa7b8815ad03f660ccbd7f379afaa31caec0da1bad024c9b5aa87",
+      "bytes": 351
+    },
+    {
+      "path": "tables/109FvV_SigCom_LINCS_L1000_Top_Reversers.csv",
+      "sha256": "01bc327b619aad822cc0f4cb5963955362e98776e5309d6f5fc01dfed84ea40b",
+      "bytes": 2171
+    },
+    {
+      "path": "tables/109FvW_OpenFDA_FAERS_ART_CoAdmin_ROR.csv",
+      "sha256": "d3dd9c5ad0c1c1b48c46649cce570439db47b6be8acfb85aee7a255a33b844d7",
+      "bytes": 739
+    }
+  ]
+}

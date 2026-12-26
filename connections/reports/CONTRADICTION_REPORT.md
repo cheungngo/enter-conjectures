@@ -22,7 +22,7 @@ All contradictions are preserved without automatic resolution (`ENTER-KIS 1.0` `
 | `TENS-0016` | `INSUFFICIENT_POWER` | `GENE:LINC03112` | LINC03112 is positive in 110BvA (110B) but null/indeterminate in 110AvA (110A). |
 | `TENS-0017` | `CONTEXT_DEPENDENCE` | `GENE:LMNA` | LMNA shows positive support in CONN02Bv0 (CONN02B, grade A+) but refuted/negative outcome in 108IvC (108I, grade D). |
 | `TENS-0018` | `CONTEXT_DEPENDENCE` | `GENE:NAMPT` | NAMPT shows positive support in 082AvD (082A, grade A+) but refuted/negative outcome in CONN07AvE (CONN07A, grade D). |
-| `TENS-0019` | `FAILED_REPLICATION` | `GENE:NFKB1` | NFKB1 is positive in CONN05BvB (CONN05B) but null/indeterminate in 108DvQ (108Dv). |
+| `TENS-0019` | `FAILED_REPLICATION` | `GENE:NFKB1` | NFKB1 is positive in 109FvJ (109F) but null/indeterminate in 108DvQ (108Dv). |
 | `TENS-0020` | `ORTHOGONAL_AXIS_TENSION` | `GENE:ODC1` | ODC1 shows positive support in CONN01BvF (CONN01B, grade A+) but refuted/negative outcome in CONN01BvD (CONN01B, grade D |
 | `TENS-0021` | `ORTHOGONAL_AXIS_TENSION` | `GENE:ORAI1` | ORAI1 shows positive support in CONN01Bv0 (CONN01B, grade A+) but refuted/negative outcome in CONN01BvD (CONN01B, grade  |
 | `TENS-0022` | `CONTEXT_DEPENDENCE` | `GENE:SARM1` | SARM1 shows positive support in 110AvJ (110A, grade A+) but refuted/negative outcome in CONN04vA (CONN04, grade D). |
