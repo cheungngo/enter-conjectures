@@ -1,0 +1,48 @@
+{
+  "study_id": "rHerbs004",
+  "track": 1,
+  "title": "Proliferation & Cell-Cycle Artifact Audit on Herbal Perturbation Transcriptomes",
+  "targets": [
+    "curcumin",
+    "berberine",
+    "baicalin",
+    "resveratrol"
+  ],
+  "ec_links": "CONN-00079;BRIDGE-008",
+  "packages": [
+    "enter_core",
+    "enter_cell",
+    "enter_magma"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.850233,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "gse67504": {
+      "status": "OK",
+      "n_samples": 12,
+      "n_probes": 4000,
+      "silymarin_deg_fdr05": 0,
+      "glycyrrhizin_deg_fdr05": 0,
+      "silymarin_acat_p": 0.850233,
+      "glycyrrhizin_acat_p": 0.400223,
+      "sil_vs_gly_t_rho": 0.269796
+    },
+    "gse74000": {
+      "status": "OK",
+      "n_samples": 23,
+      "n_probes": 4000,
+      "apap_deg_fdr05": 3,
+      "apap_acat_p": 0.295521
+    },
+    "proliferation_firewall": "Huber-IRLS applied"
+  },
+  "bh_fdr_q": 0.959551,
+  "fdr_significant": 0,
+  "revision": "R2 (v2.0.0)"
+}

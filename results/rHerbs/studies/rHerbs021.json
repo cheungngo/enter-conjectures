@@ -1,0 +1,46 @@
+{
+  "study_id": "rHerbs021",
+  "track": 3,
+  "title": "Ashwagandha (Withaferin A) FOXRED2/TXNDC16 ERAD vs. NR3C1 Glucocorticoid Anhedonia Axis",
+  "targets": [
+    "withaferin A"
+  ],
+  "ec_links": "BRIDGE-006;CONN-00351;CONN-00062",
+  "packages": [
+    "enter_core",
+    "enter_cell",
+    "cgr_enter"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.008,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "withaferin_a_pchembl": 7.49,
+    "foxred2_txndc16_perm": {
+      "status": "OK",
+      "spearman_r": 0.506308,
+      "raw_p": 9.4e-05,
+      "perm_p": 0.01,
+      "observed_stat": 0.556201,
+      "n_tissues": 54
+    },
+    "nr3c1_brain_tpm": 10.7239,
+    "foxred2_txndc16_spatial_perm_999": {
+      "status": "OK",
+      "spearman_r": 0.506308,
+      "raw_p": 9.4e-05,
+      "perm_p_999": 0.008,
+      "p_min_resolution": 0.001,
+      "observed_stat": 0.556201,
+      "n_tissues": 54
+    }
+  },
+  "bh_fdr_q": 0.017391,
+  "fdr_significant": 1,
+  "revision": "R2 (v2.0.0)"
+}

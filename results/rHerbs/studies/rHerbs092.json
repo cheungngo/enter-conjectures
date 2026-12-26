@@ -1,0 +1,59 @@
+{
+  "study_id": "rHerbs092",
+  "track": 10,
+  "title": "5-Ancestry PGx Portability (CYP2D6/CYP2C9/CYP3A4/UGT1A1/SLCO1B1) via CPIC & gnomAD Constraint",
+  "targets": [
+    "CYP3A4",
+    "CYP2D6",
+    "CYP2C9",
+    "UGT1A1",
+    "SLCO1B1"
+  ],
+  "ec_links": "BRIDGE-009;CONN-00379",
+  "packages": [
+    "enter_prs",
+    "enter_fmap",
+    "enter_coloc"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.0032,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "pgx_gnomad_constraint": {
+      "CYP3A4": {
+        "loeuf": 0.818,
+        "pLI": 0.0,
+        "mis_z": 1.7594
+      },
+      "CYP2D6": {
+        "loeuf": 1.706,
+        "pLI": 0.0,
+        "mis_z": -1.3217
+      },
+      "CYP2C9": {
+        "loeuf": 1.607,
+        "pLI": 0.0,
+        "mis_z": -1.9978
+      },
+      "UGT1A1": {
+        "loeuf": 1.04,
+        "pLI": 0.0,
+        "mis_z": 0.1863
+      },
+      "SLCO1B1": {
+        "loeuf": 1.425,
+        "pLI": 0.0,
+        "mis_z": -0.437
+      }
+    },
+    "cpic_total_guidelines": 29
+  },
+  "bh_fdr_q": 0.009412,
+  "fdr_significant": 1,
+  "revision": "R2 (v2.0.0)"
+}

@@ -1,0 +1,53 @@
+{
+  "study_id": "rHerbs076",
+  "track": 8,
+  "title": "Peppermint (Menthol) TRPM8 Visceral IBS Analgesia vs. Esophageal GERD Tissue Backfire",
+  "targets": [
+    "menthol"
+  ],
+  "ec_links": "BRIDGE-004;BRIDGE-009;CONN-00051",
+  "packages": [
+    "enter_coloc",
+    "enter_mr"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.718,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "chembl_pchembl": {
+      "menthol": 5.52
+    },
+    "representative_gene": "AHR",
+    "gtex_tau": 0.8764,
+    "coloc_abf": {
+      "status": "OK",
+      "gene": "AHR",
+      "ot_top_disease": "psoriasis",
+      "ot_score": 0.6084,
+      "tissue_tpm": 2.0808,
+      "pp_h3": 1e-06,
+      "pp_h4": 0.003311,
+      "mr_ivw_beta": 0.965883,
+      "mr_ivw_p": 0.000126,
+      "twas_acat_p": 0.000263
+    },
+    "tissue_coexpr_perm": {
+      "status": "OK",
+      "spearman_r": 0.193444,
+      "raw_p": 0.161055,
+      "perm_p": 0.718,
+      "observed_stat": -0.105516,
+      "n_tissues": 54
+    },
+    "ctgov_trials": 202,
+    "gnomad_loeuf": 0.606
+  },
+  "bh_fdr_q": 0.854762,
+  "fdr_significant": 0,
+  "revision": "R2 (v2.0.0)"
+}

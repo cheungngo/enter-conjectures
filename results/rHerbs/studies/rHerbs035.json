@@ -1,0 +1,82 @@
+{
+  "study_id": "rHerbs035",
+  "track": 4,
+  "title": "Ashwagandha & Turmeric+Piperine HILI Pharmacovigilance Audit (FAERS True-PS + CPIC)",
+  "targets": [
+    "withaferin A",
+    "curcumin",
+    "piperine"
+  ],
+  "ec_links": "BRIDGE-010;BRIDGE-007;CONN-00198",
+  "packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.012,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "chembl_pchembl": {
+      "withaferin A": 7.49,
+      "curcumin": 9.68,
+      "piperine": 5.0
+    },
+    "representative_gene": "HTR2B",
+    "gtex_tau": 0.8758,
+    "coloc_abf": {
+      "status": "OK",
+      "gene": "HTR2B",
+      "ot_top_disease": "schizophrenia",
+      "ot_score": 0.5909,
+      "tissue_tpm": 0.1228,
+      "pp_h3": 0.0,
+      "pp_h4": 0.000213,
+      "mr_ivw_beta": 2.437463,
+      "mr_ivw_p": 0.000197,
+      "twas_acat_p": 0.00049
+    },
+    "tissue_coexpr_perm": {
+      "status": "OK",
+      "spearman_r": -0.386773,
+      "raw_p": 0.003864,
+      "perm_p": 0.012,
+      "observed_stat": -0.240819,
+      "n_tissues": 54
+    },
+    "ctgov_trials": 90,
+    "gnomad_loeuf": 1.004,
+    "faers_ashwagandha": {
+      "status": "OK",
+      "raw_total": 334,
+      "sampled": 100,
+      "true_ps": 3,
+      "bystander_only": 97,
+      "bystander_inflation_ratio": 33.333,
+      "hepatic_all_in_sample": 3,
+      "hepatic_true_ps_in_sample": 1,
+      "psych_true_ps_in_sample": 0,
+      "female_in_sample": 64,
+      "male_in_sample": 30
+    },
+    "faers_turmeric": {
+      "status": "OK",
+      "raw_total": 17012,
+      "sampled": 100,
+      "true_ps": 0,
+      "bystander_only": 100,
+      "bystander_inflation_ratio": null,
+      "hepatic_all_in_sample": 2,
+      "hepatic_true_ps_in_sample": 0,
+      "psych_true_ps_in_sample": 0,
+      "female_in_true_ps": 0
+    }
+  },
+  "bh_fdr_q": 0.024,
+  "fdr_significant": 1,
+  "revision": "R2 (v2.0.0)"
+}

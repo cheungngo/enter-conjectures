@@ -1,0 +1,86 @@
+{
+  "study_id": "rHerbs097",
+  "track": 10,
+  "title": "Global Deconvolution Stress-Test Across Live GEO Cohorts (GSE67504, GSE74000, GSE43292)",
+  "targets": [
+    "GSE67504",
+    "GSE74000",
+    "GSE43292"
+  ],
+  "ec_links": "BRIDGE-008;CONN-00079",
+  "packages": [
+    "enter_cell",
+    "enter_core",
+    "cgr_enter"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.469283,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "gse67504": {
+      "status": "OK",
+      "n_samples": 12,
+      "n_probes": 4000,
+      "silymarin_deg_fdr05": 0,
+      "glycyrrhizin_deg_fdr05": 0,
+      "silymarin_acat_p": 0.850233,
+      "glycyrrhizin_acat_p": 0.400223,
+      "sil_vs_gly_t_rho": 0.269796
+    },
+    "gse74000": {
+      "status": "OK",
+      "n_samples": 23,
+      "n_probes": 4000,
+      "apap_deg_fdr05": 3,
+      "apap_acat_p": 0.295521
+    },
+    "gse43292_cr2": {
+      "status": "OK",
+      "n_samples": 64,
+      "n_probes": 4000,
+      "n_donors": 32,
+      "cr2_beta_plaque": -0.012703,
+      "cr2_se_plaque": 0.017338,
+      "cr2_p_plaque": 0.469283,
+      "paired_mean_diff": -0.012703,
+      "paired_p": 0.469283
+    },
+    "gse43292_full_probe_cr2_r2": {
+      "status": "OK",
+      "n_samples": 64,
+      "n_probes_full": 33297,
+      "n_donors": 32,
+      "cr2_beta_plaque": 0.137597,
+      "cr2_se_plaque": 0.02254,
+      "cr2_p_plaque": 1e-06,
+      "paired_mean_diff": 0.137597,
+      "paired_p": 1e-06,
+      "gene_universe_coverage": 1.0
+    },
+    "gse67504_full_probe_r2": {
+      "status": "OK",
+      "n_samples": 12,
+      "n_probes_full": 27561,
+      "silymarin_deg_fdr05": 0,
+      "glycyrrhizin_deg_fdr05": 0,
+      "silymarin_acat_p": 0.001807,
+      "glycyrrhizin_acat_p": 0.003453,
+      "sil_vs_gly_t_rho": 0.287578
+    },
+    "gse74000_full_probe_r2": {
+      "status": "OK",
+      "n_samples": 23,
+      "n_probes_full": 54613,
+      "apap_deg_fdr05": 39,
+      "apap_acat_p": 1e-06
+    }
+  },
+  "bh_fdr_q": 0.659459,
+  "fdr_significant": 0,
+  "revision": "R2 (v2.0.0)"
+}

@@ -1,25 +1,20 @@
-# BRIDGE-020: Data-Driven Bridge (LINK-01): Shared gene C9orf72 converges across 8 suites (14 studies)
+# BRIDGE-020: Data-Driven Bridge (LINK-20): Atlas v9 target STIM1 (tier UNKNOWN) triangulated across 7 studies
 
-- **Source Connection:** `CONN-00008` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.05` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00479` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.46` | **Priority Score:** `79.55`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:C9orf72 across 8 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:STIM1 across 7 suites.
 
 ## Supporting Studies
-- `110DvB` (110D)
-- `110EvAA` (110E)
-- `110EvF` (110E)
-- `110EvG` (110E)
-- `110EvH` (110E)
-- `110EvI` (110E)
-- `110EvJ` (110E)
-- `110EvL` (110E)
-- `110FvF` (110F)
-- `110GvC` (110G)
-- `110HvL` (110H)
-- `CONN04vE` (CONN04)
+- `108EvI` (108Ev)
+- `108IvM` (108I)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN01vA` (CONN01)
+- `REV002CvX` (REV002C)
+- `rHMed005` (rHMed)
+- `rSup036` (rSup)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

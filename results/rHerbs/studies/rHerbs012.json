@@ -1,0 +1,83 @@
+{
+  "study_id": "rHerbs012",
+  "track": 2,
+  "title": "Chamomile (Apigenin) Dual GABRA5-CD38-ORAI1 Axis & Chloride-Gradient Firewall",
+  "targets": [
+    "apigenin"
+  ],
+  "ec_links": "BRIDGE-004;BRIDGE-015;CONN-00035",
+  "packages": [
+    "enter_spatial",
+    "enter_cell",
+    "enter_coloc"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.692,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "gabra5_kcc2_perm": {
+      "status": "OK",
+      "spearman_r": 0.609966,
+      "raw_p": 1e-06,
+      "perm_p": 0.73,
+      "observed_stat": 0.287699,
+      "n_tissues": 54
+    },
+    "cd38_orai1_perm": {
+      "status": "OK",
+      "spearman_r": 0.011931,
+      "raw_p": 0.931766,
+      "perm_p": 0.026,
+      "observed_stat": 0.22591,
+      "n_tissues": 54
+    },
+    "apigenin_chembl_targets": 32,
+    "gabra5_kcc2_spatial_perm_999": {
+      "status": "OK",
+      "spearman_r": 0.609966,
+      "raw_p": 1e-06,
+      "perm_p_999": 0.692,
+      "p_min_resolution": 0.001,
+      "observed_stat": 0.287699,
+      "n_tissues": 54
+    },
+    "cd38_orai1_spatial_perm_999": {
+      "status": "OK",
+      "spearman_r": 0.011931,
+      "raw_p": 0.931766,
+      "perm_p_999": 0.036,
+      "p_min_resolution": 0.001,
+      "observed_stat": 0.22591,
+      "n_tissues": 54
+    },
+    "gabra5_deep_mr_coloc_twas": {
+      "status": "OK",
+      "gene": "GABRA5",
+      "ot_top_disease": "Seizure",
+      "ot_score": 0.6194,
+      "tissue_tpm": 21.6441,
+      "pp_h3": 5.7e-05,
+      "pp_h4": 0.665993,
+      "prior_robustness_category": "EVALUATED",
+      "seesaw_flagged": false,
+      "mr_ivw_beta": 0.59296,
+      "mr_ivw_p": 1e-06,
+      "mr_weighted_median_beta": 0.59312,
+      "mr_weighted_median_p": 0.001089,
+      "mr_egger_beta": 0.59311,
+      "mr_cochran_q": 0.02504,
+      "mr_ar_p": 0.000167,
+      "twas_stouffer_z": 0.0,
+      "twas_stouffer_p": 0.512787,
+      "twas_acat_p": 3e-06
+    }
+  },
+  "bh_fdr_q": 0.833735,
+  "fdr_significant": 0,
+  "revision": "R2 (v2.0.0)"
+}

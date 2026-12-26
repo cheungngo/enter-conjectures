@@ -1,0 +1,54 @@
+{
+  "study_id": "rHerbs066",
+  "track": 7,
+  "title": "Willow Bark (Salicin) vs. Aspirin (PTGS1/PTGS2) CAD vs. GI-Bleed Pharmacogenomic Split",
+  "targets": [
+    "salicin"
+  ],
+  "ec_links": "BRIDGE-009;BRIDGE-010;CONN-00198",
+  "packages": [
+    "enter_mr",
+    "enter_coloc",
+    "cgr_enter"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.014,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "chembl_pchembl": {
+      "salicin": 6.35
+    },
+    "representative_gene": "EIF5A",
+    "gtex_tau": 0.7072,
+    "coloc_abf": {
+      "status": "OK",
+      "gene": "EIF5A",
+      "ot_top_disease": "Faundes-Banka syndrome",
+      "ot_score": 0.7207,
+      "tissue_tpm": 102.3311,
+      "pp_h3": 6e-06,
+      "pp_h4": 0.970632,
+      "mr_ivw_beta": 0.56356,
+      "mr_ivw_p": 6e-06,
+      "twas_acat_p": 1.1e-05
+    },
+    "tissue_coexpr_perm": {
+      "status": "OK",
+      "spearman_r": -0.398209,
+      "raw_p": 0.002862,
+      "perm_p": 0.014,
+      "observed_stat": -0.067367,
+      "n_tissues": 54
+    },
+    "ctgov_trials": 7,
+    "gnomad_loeuf": 0.278
+  },
+  "bh_fdr_q": 0.027451,
+  "fdr_significant": 1,
+  "revision": "R2 (v2.0.0)"
+}

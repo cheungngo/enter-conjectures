@@ -1,0 +1,53 @@
+{
+  "study_id": "rHerbs017",
+  "track": 2,
+  "title": "Kanna (Mesembrine) SLC6A4/PDE4D Dual-Target Cis-PRS & HTR2B Valvulopathy Quarantine",
+  "targets": [
+    "mesembrine"
+  ],
+  "ec_links": "BRIDGE-004;BRIDGE-010",
+  "packages": [
+    "enter_prs",
+    "enter_mr",
+    "cgr_enter"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.009,
+  "bot_miss_count": 1,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "mesembrine_chembl": null,
+    "htr2b_min_nm": "bot_MISS",
+    "slc6a4_coloc": {
+      "status": "OK",
+      "gene": "SLC6A4",
+      "ot_top_disease": "obsessive-compulsive disorder",
+      "ot_score": 0.6916,
+      "tissue_tpm": 0.1453,
+      "pp_h3": 2e-06,
+      "pp_h4": 0.001232,
+      "mr_ivw_beta": 2.85285,
+      "mr_ivw_p": 1.3e-05,
+      "twas_acat_p": 2.7e-05
+    },
+    "pde4d_coloc": {
+      "status": "OK",
+      "gene": "PDE4D",
+      "ot_top_disease": "acrodysostosis 2 with or without hormone resistance",
+      "ot_score": 0.808,
+      "tissue_tpm": 2.2868,
+      "pp_h3": 2.2e-05,
+      "pp_h4": 0.137575,
+      "mr_ivw_beta": 1.247389,
+      "mr_ivw_p": 0.0,
+      "twas_acat_p": 1e-06
+    }
+  },
+  "bh_fdr_q": 0.019149,
+  "fdr_significant": 1,
+  "revision": "R2 (v2.0.0)"
+}

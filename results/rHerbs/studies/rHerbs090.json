@@ -1,0 +1,75 @@
+{
+  "study_id": "rHerbs090",
+  "track": 9,
+  "title": "Fatal Apiaceae Lookalike Genomics: Conium maculatum (Coniine) CHRNA1 Binding vs. Culinary Fennel",
+  "targets": [
+    "Conium_maculatum",
+    "coniine",
+    "anethole"
+  ],
+  "ec_links": "BRIDGE-004;BRIDGE-010;BRIDGE-RHRB-07",
+  "packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.003,
+  "bot_miss_count": 1,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "assemblies_verified": 2,
+    "plant_data": {
+      "Conium_maculatum": {
+        "status": "bot_MISS",
+        "taxid": 13447,
+        "n_assemblies": 0
+      },
+      "coniine_chembl": {
+        "status": "OK",
+        "chembl_id": "CHEMBL2287063",
+        "pref_name": "CONIINE",
+        "mw": "127.23",
+        "alogp": "1.93",
+        "psa": "12.03",
+        "ro5_violations": 0,
+        "n_human_pchembl_acts": 0,
+        "n_unique_human_targets": 0,
+        "max_pchembl": null,
+        "htr2b_min_nm": null,
+        "top_human_targets": []
+      },
+      "anethole_chembl": {
+        "status": "OK",
+        "chembl_id": "CHEMBL452630",
+        "pref_name": "ANETHOLE",
+        "mw": "148.20",
+        "alogp": "2.73",
+        "psa": "9.23",
+        "ro5_violations": 0,
+        "n_human_pchembl_acts": 2,
+        "n_unique_human_targets": 2,
+        "max_pchembl": 4.45,
+        "htr2b_min_nm": null,
+        "top_human_targets": [
+          [
+            "Lysine-specific demethylase 4E",
+            4.45,
+            1
+          ],
+          [
+            "Aldehyde dehydrogenase 1A1",
+            4.4,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "bh_fdr_q": 0.009091,
+  "fdr_significant": 1,
+  "revision": "R2 (v2.0.0)"
+}

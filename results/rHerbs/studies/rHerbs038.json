@@ -1,0 +1,71 @@
+{
+  "study_id": "rHerbs038",
+  "track": 4,
+  "title": "Green Tea (EGCG) Dose-Dependent NFE2L2 Hormesis vs. Concentrated Extract HILI (GSE74000)",
+  "targets": [
+    "epigallocatechin gallate"
+  ],
+  "ec_links": "BRIDGE-014;BRIDGE-010;CONN-00281",
+  "packages": [
+    "enter_core",
+    "enter_twas",
+    "cgr_enter"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 1e-06,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "chembl_pchembl": {
+      "epigallocatechin gallate": 7.4
+    },
+    "representative_gene": "PDE4D",
+    "gtex_tau": 0.8079,
+    "coloc_abf": {
+      "status": "OK",
+      "gene": "PDE4D",
+      "ot_top_disease": "acrodysostosis 2 with or without hormone resistance",
+      "ot_score": 0.808,
+      "tissue_tpm": 2.2868,
+      "pp_h3": 2.2e-05,
+      "pp_h4": 0.137575,
+      "mr_ivw_beta": 1.247389,
+      "mr_ivw_p": 0.0,
+      "twas_acat_p": 1e-06
+    },
+    "tissue_coexpr_perm": {
+      "status": "OK",
+      "spearman_r": -0.055993,
+      "raw_p": 0.687572,
+      "perm_p": 0.72,
+      "observed_stat": 0.551519,
+      "n_tissues": 54
+    },
+    "ctgov_trials": 297,
+    "gnomad_loeuf": 0.403,
+    "gse67504_full_probe_r2": {
+      "status": "OK",
+      "n_samples": 12,
+      "n_probes_full": 27561,
+      "silymarin_deg_fdr05": 0,
+      "glycyrrhizin_deg_fdr05": 0,
+      "silymarin_acat_p": 0.001807,
+      "glycyrrhizin_acat_p": 0.003453,
+      "sil_vs_gly_t_rho": 0.287578
+    },
+    "gse74000_full_probe_r2": {
+      "status": "OK",
+      "n_samples": 23,
+      "n_probes_full": 54613,
+      "apap_deg_fdr05": 39,
+      "apap_acat_p": 1e-06
+    }
+  },
+  "bh_fdr_q": 1.4e-05,
+  "fdr_significant": 1,
+  "revision": "R2 (v2.0.0)"
+}

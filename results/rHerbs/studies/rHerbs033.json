@@ -1,0 +1,52 @@
+{
+  "study_id": "rHerbs033",
+  "track": 4,
+  "title": "Kava Hepatotoxicity (HILI) Deconvolution: FAERS True-PS vs. Raw Bystander Inflation",
+  "targets": [
+    "kavain"
+  ],
+  "ec_links": "BRIDGE-010;BRIDGE-014;CONN-00198",
+  "packages": [
+    "enter_cell",
+    "enter_core",
+    "cgr_enter"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.289016,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "faers_kava": {
+      "status": "OK",
+      "raw_total": 106,
+      "sampled": 100,
+      "true_ps": 25,
+      "bystander_only": 75,
+      "bystander_inflation_ratio": 4.0,
+      "hepatic_all_in_sample": 12,
+      "hepatic_true_ps_in_sample": 7,
+      "psych_true_ps_in_sample": 8,
+      "female_in_true_ps": 10
+    },
+    "faers_apap_comparator": {
+      "status": "OK",
+      "raw_total": 497960,
+      "sampled": 100,
+      "true_ps": 25,
+      "bystander_only": 75,
+      "bystander_inflation_ratio": 4.0,
+      "hepatic_all_in_sample": 6,
+      "hepatic_true_ps_in_sample": 3,
+      "psych_true_ps_in_sample": 1,
+      "female_in_true_ps": 4
+    },
+    "kava_vs_apap_hepatic_true_ps_fisher_p": 0.289016
+  },
+  "bh_fdr_q": 0.44464,
+  "fdr_significant": 0,
+  "revision": "R2 (v2.0.0)"
+}

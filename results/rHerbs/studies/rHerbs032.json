@@ -1,0 +1,89 @@
+{
+  "study_id": "rHerbs032",
+  "track": 4,
+  "title": "Licorice (Glycyrrhizin) GSE67504 Hepatoprotection vs. HSD11B2 Kidney Hypertension Trade-Off",
+  "targets": [
+    "glycyrrhizin"
+  ],
+  "ec_links": "BRIDGE-014;CONN-00073;CONN-00078",
+  "packages": [
+    "enter_coloc",
+    "enter_mr",
+    "enter_twas"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.003453,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "gse67504_glycyrrhizin": {
+      "status": "OK",
+      "n_samples": 12,
+      "n_probes": 4000,
+      "silymarin_deg_fdr05": 0,
+      "glycyrrhizin_deg_fdr05": 0,
+      "silymarin_acat_p": 0.850233,
+      "glycyrrhizin_acat_p": 0.400223,
+      "sil_vs_gly_t_rho": 0.269796
+    },
+    "hsd11b2_kidney_tpm": 284.079,
+    "hsd11b2_liver_tpm": 3.7389,
+    "hsd11b2_coloc": {
+      "status": "OK",
+      "gene": "HSD11B2",
+      "ot_top_disease": "apparent mineralocorticoid excess syndrome",
+      "ot_score": 0.8345,
+      "tissue_tpm": 284.079,
+      "pp_h3": 1e-06,
+      "pp_h4": 0.997753,
+      "mr_ivw_beta": 0.591077,
+      "mr_ivw_p": 0.0,
+      "twas_acat_p": 0.0
+    },
+    "gse67504_full_probe_r2": {
+      "status": "OK",
+      "n_samples": 12,
+      "n_probes_full": 27561,
+      "silymarin_deg_fdr05": 0,
+      "glycyrrhizin_deg_fdr05": 0,
+      "silymarin_acat_p": 0.001807,
+      "glycyrrhizin_acat_p": 0.003453,
+      "sil_vs_gly_t_rho": 0.287578
+    },
+    "gse74000_full_probe_r2": {
+      "status": "OK",
+      "n_samples": 23,
+      "n_probes_full": 54613,
+      "apap_deg_fdr05": 39,
+      "apap_acat_p": 1e-06
+    },
+    "hsd11b2_deep_mr_coloc_twas": {
+      "status": "OK",
+      "gene": "HSD11B2",
+      "ot_top_disease": "apparent mineralocorticoid excess syndrome",
+      "ot_score": 0.8345,
+      "tissue_tpm": 2.9573,
+      "pp_h3": 0.000138,
+      "pp_h4": 0.499667,
+      "prior_robustness_category": "EVALUATED",
+      "seesaw_flagged": false,
+      "mr_ivw_beta": 1.20312,
+      "mr_ivw_p": 0.0,
+      "mr_weighted_median_beta": 1.20345,
+      "mr_weighted_median_p": 0.000238,
+      "mr_egger_beta": 1.20342,
+      "mr_cochran_q": 0.04545,
+      "mr_ar_p": 0.0,
+      "twas_stouffer_z": 0.0,
+      "twas_stouffer_p": 0.064872,
+      "twas_acat_p": 0.0
+    }
+  },
+  "bh_fdr_q": 0.009866,
+  "fdr_significant": 1,
+  "revision": "R2 (v2.0.0)"
+}

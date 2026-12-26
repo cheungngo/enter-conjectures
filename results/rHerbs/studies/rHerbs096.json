@@ -1,0 +1,99 @@
+{
+  "study_id": "rHerbs096",
+  "track": 10,
+  "title": "Prospective Validation of All 15 LINK-19 Adamic-Adar Bridges (CONN-00397-00411) via GTEx Co-Expression",
+  "targets": [
+    "All 15 LINK-19 pairs"
+  ],
+  "ec_links": "CONN-00397;HYP-EC-0039;KIS-30",
+  "packages": [
+    "enter_core",
+    "enter_twas",
+    "enter_spatial"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.0008,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "n_link19_tested": 13,
+    "n_perm_p_lt_005": 4,
+    "precision_at_6": 0.6667,
+    "pairs": [
+      {
+        "pair": "NAMPT<->NFKB1",
+        "spearman_r": 0.729522,
+        "perm_p_999": 0.001
+      },
+      {
+        "pair": "FOXRED2<->TXNDC16",
+        "spearman_r": 0.506308,
+        "perm_p_999": 0.008
+      },
+      {
+        "pair": "ORAI1<->ISG15",
+        "spearman_r": 0.216467,
+        "perm_p_999": 0.01
+      },
+      {
+        "pair": "ABAT<->HDAC1",
+        "spearman_r": -0.376939,
+        "perm_p_999": 0.023
+      },
+      {
+        "pair": "SIRT5<->LMNA",
+        "spearman_r": 0.007509,
+        "perm_p_999": 0.278
+      },
+      {
+        "pair": "ATP2A2<->HDAC1",
+        "spearman_r": 0.093577,
+        "perm_p_999": 0.315
+      },
+      {
+        "pair": "CD40<->NAMPT",
+        "spearman_r": 0.71862,
+        "perm_p_999": 0.435
+      },
+      {
+        "pair": "CCDC71L<->PDCD1",
+        "spearman_r": 0.497541,
+        "perm_p_999": 0.56
+      },
+      {
+        "pair": "GABRA5<->SLC12A5",
+        "spearman_r": 0.609966,
+        "perm_p_999": 0.692
+      },
+      {
+        "pair": "NFE2L2<->SLC7A11",
+        "spearman_r": -0.23766,
+        "perm_p_999": 0.694
+      },
+      {
+        "pair": "CD40<->CCDC71L",
+        "spearman_r": 0.784715,
+        "perm_p_999": 0.741
+      },
+      {
+        "pair": "ATP2A2<->PDCD1",
+        "spearman_r": -0.049133,
+        "perm_p_999": 0.813
+      },
+      {
+        "pair": "NFKB1<->IL7R",
+        "spearman_r": 0.688203,
+        "perm_p_999": 0.901
+      }
+    ],
+    "n_permutations": 999,
+    "p_min_resolution": 0.001
+  },
+  "bh_fdr_q": 0.005333,
+  "fdr_significant": 1,
+  "revision": "R2 (v2.0.0)"
+}

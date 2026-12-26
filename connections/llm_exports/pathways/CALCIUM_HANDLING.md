@@ -1,5 +1,5 @@
 # Pathway Context Pack: CALCIUM_HANDLING (`PATHWAY:CALCIUM_HANDLING`)
-- Studies: 11 | Suites: 9
+- Studies: 12 | Suites: 10
 
 ## Claims
 - `CLM-083FvA-000` (083FvA/083F): REPORTS_PRIMARY_FINDING `{'summary': 'SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance Training — Live 083F v2.0 empirical execution (4 datasets, 1 bot_MISS witnesses)', 'title': 'SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance Training'}`
@@ -24,3 +24,5 @@
 - `CLM-110DvH-001` (110DvH/110D): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110DvH', 'summary': 'B_EXPLORATORY_DISEASE_MUSCLE (Rigor=A, bot_MISS=1)'}`
 - `CLM-CONN07AvD-000` (CONN07AvD/CONN07A): REPORTS_PRIMARY_FINDING `{'summary': 'Controlling for mitotic proliferation attenuates ORAI1-ODC1 in VSMCs from r=0.237 to r_adj=-0.049 (p=0.852); only 1 calcium-polyamine pair survives within-lineage mitotic control.', 'title': 'Calcium Handling vs Cell-Cycle Proliferation Confounding Across Carotid and Aortic VSMC Pseudobulk'}`
 - `CLM-CONN07AvD-001` (CONN07AvD/CONN07A): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN07AvD', 'summary': 'Controlling for mitotic proliferation attenuates ORAI1-ODC1 in VSMCs from r=0.237 to r_adj=-0.049 (p=0.852); only 1 calcium-polyamine pair survives within-lineage mitotic control.'}`
+- `CLM-rHerbs015-000` (rHerbs015/rHerbs): REPORTS_PRIMARY_FINDING `{'summary': 'Lavender (Linalool) GRIN2B/CACNA1C Calcium-Handling & Anxiety Genetic Triangulation — p=0.003, BH q=0.009091, bot_MISS=0', 'title': 'Lavender (Linalool) GRIN2B/CACNA1C Calcium-Handling & Anxiety Genetic Triangulation'}`
+- `CLM-rHerbs015-001` (rHerbs015/rHerbs): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rHerbs015', 'summary': 'Lavender (Linalool) GRIN2B/CACNA1C Calcium-Handling & Anxiety Genetic Triangulation — p=0.003, BH q=0.009091, bot_MISS=0'}`

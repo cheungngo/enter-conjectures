@@ -1,0 +1,63 @@
+{
+  "study_id": "rHerbs031",
+  "track": 4,
+  "title": "Milk Thistle (Silibinin) NFE2L2-SLC7A11 Hepatoprotection (GSE67504) vs. APAP DILI (GSE74000)",
+  "targets": [
+    "silibinin"
+  ],
+  "ec_links": "BRIDGE-014;BRIDGE-006;CONN-00042",
+  "packages": [
+    "enter_core",
+    "enter_twas",
+    "cgr_enter"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.001807,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "gse67504_silymarin": {
+      "status": "OK",
+      "n_samples": 12,
+      "n_probes": 4000,
+      "silymarin_deg_fdr05": 0,
+      "glycyrrhizin_deg_fdr05": 0,
+      "silymarin_acat_p": 0.850233,
+      "glycyrrhizin_acat_p": 0.400223,
+      "sil_vs_gly_t_rho": 0.269796
+    },
+    "gse74000_apap_dili": {
+      "status": "OK",
+      "n_samples": 23,
+      "n_probes": 4000,
+      "apap_deg_fdr05": 3,
+      "apap_acat_p": 0.295521
+    },
+    "slc7a11_liver_tpm": 0.038,
+    "nfe2l2_liver_tpm": 24.0384,
+    "gse67504_full_probe_r2": {
+      "status": "OK",
+      "n_samples": 12,
+      "n_probes_full": 27561,
+      "silymarin_deg_fdr05": 0,
+      "glycyrrhizin_deg_fdr05": 0,
+      "silymarin_acat_p": 0.001807,
+      "glycyrrhizin_acat_p": 0.003453,
+      "sil_vs_gly_t_rho": 0.287578
+    },
+    "gse74000_full_probe_r2": {
+      "status": "OK",
+      "n_samples": 23,
+      "n_probes_full": 54613,
+      "apap_deg_fdr05": 39,
+      "apap_acat_p": 1e-06
+    }
+  },
+  "bh_fdr_q": 0.009091,
+  "fdr_significant": 1,
+  "revision": "R2 (v2.0.0)"
+}

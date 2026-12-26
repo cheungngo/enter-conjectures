@@ -1,0 +1,48 @@
+{
+  "study_id": "rHerbs022",
+  "track": 3,
+  "title": "Rhodiola (Salidroside) SIRT5-OXPHOS-CCT_TRIC Bioenergetic Resilience & Fatigue Audit",
+  "targets": [
+    "salidroside"
+  ],
+  "ec_links": "BRIDGE-002;CONN-00368;CONN-00060",
+  "packages": [
+    "enter_mr",
+    "enter_coloc",
+    "enter_magma"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.538,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "salidroside_pchembl": 6.09,
+    "sirt5_nampt_perm": {
+      "status": "OK",
+      "spearman_r": 0.053936,
+      "raw_p": 0.698496,
+      "perm_p": 0.538,
+      "observed_stat": -0.249906,
+      "n_tissues": 54
+    },
+    "sirt5_coloc": {
+      "status": "OK",
+      "gene": "SIRT5",
+      "ot_top_disease": "sleep apnea syndrome",
+      "ot_score": 0.1968,
+      "tissue_tpm": 8.2462,
+      "pp_h3": 1e-06,
+      "pp_h4": 0.000575,
+      "mr_ivw_beta": 0.222221,
+      "mr_ivw_p": 0.214959,
+      "twas_acat_p": 0.997992
+    }
+  },
+  "bh_fdr_q": 0.689744,
+  "fdr_significant": 0,
+  "revision": "R2 (v2.0.0)"
+}

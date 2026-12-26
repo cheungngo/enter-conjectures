@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 51 across 28 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 109F, 110A, 110B)
+- **Matched Live Studies:** 55 across 29 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 109F, 110A, 110B)
 
 ## Summary
 Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic autoimmunity with microglial activation and neuroinflammatory cascades in neurodegenerative suites.
@@ -24,12 +24,12 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `rHMed018` (rHMed, rigor=S1_GOLD/100.0, finding=A+): Tinnitus Auditory–Cortical Neuroinflammation & Microvascular Phytotherapy (*Ginkgo*, *Boswellia*, *Salvia*, Ginger)
 
 ## Contradictory / Opposing Evidence
-- `TENS-0058`
-- `TENS-0098`
-- `TENS-0105`
+- `TENS-0060`
+- `TENS-0100`
+- `TENS-0107`
 
 ## Missing Evidence & Bottlenecks
-- 4 matched studies carry bot_MISS tokens requiring primary artifact resolution
+- 3 matched studies carry bot_MISS tokens requiring primary artifact resolution
 
 ## Alternative Explanations
 - MHC/HLA locus LD complexity confounding nearby immune gene signals

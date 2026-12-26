@@ -2470,4 +2470,32 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "rHerbs" / "rherbs_r2_master_manifest.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-112",
+                severity="RESOLVED",
+                category="SUITE_RHERBS_R2_100STUDY_INTEGRATION_PORTABILITY_AND_DECOUPLED_GRADING",
+                affected_entity="Suite rHerbs (rHerbs_R2 v2.0.0, 100 studies rHerbs001-rHerbs100 across 10 tracks; src/rherbs_suite/, notebooks/rHerbs_R2_001_100_Colab.ipynb, results/rHerbs/SHA256_MANIFEST_rHerbs.json)",
+                source_artifact="results/rHerbs/rherbs_r2_master_manifest.json",
+                reported_value=(
+                    "Incoming rHerbs_R2 bundle contained a leaked container path in src/rherbs_r2_package.py:13 plus hardcoded scratch/Colab paths across all 5 src/*.py modules, "
+                    "Colab/scratch paths in notebook Cells 1-2, unguarded external enter-genomics imports and scratch paths in tests/test_rherbs_r2_suite.py, "
+                    "an f-string builtin typo ($p_<built-in function min>$) in the summary report, flat 100/100 Grade A+ self-grading despite 47/100 studies having BH-FDR q >= 0.05, "
+                    "and no normalized ENTER-KIS 2.0 claims JSONL."
+                ),
+                verified_value=(
+                    "100 live herbal-genomics studies (rHerbs001-rHerbs100 across 10 tracks, 100/100 S1_GOLD rigor, 11/11 enter-genomics packages, 53/100 BH-FDR q<0.05, 31 explicit bot_MISS tokens): "
+                    "16/22 live OpenFDA FAERS True-PS terms (Kratom 92%, Kava 25% vs Turmeric 0% & Valerian 50.0x bystander inflation), 20/20 live GWAS Catalog v2 genes, "
+                    "full-probe GSE43292 (33,297 probes, CR2 beta=+0.1376, p=1e-6), GSE67504 (27,561 probes, ACAT p=0.0018/0.0035), GSE74000 (54,613 probes, 39 DEGs), "
+                    "4-method enter_mr x enter_coloc prior robustness x enter_twas correlated Stouffer across 15 priority targets, and OOF calibration (5-Wave LOWO-CV Brier=0.04447, 10-Track LODO-CV Brier=0.04160, AUROC=0.9983); "
+                    "all 5 forensic bugs fixed (0 bare asserts, 0 path leaks), 111-file tri-schema+Merkle manifest, 100 normalized ENTER-KIS 2.0 claims, and decoupled grading in enter-conjectures-grader v2.102.0 (2,506 studies / 106 suites)."
+                ),
+                resolution_in_grader=(
+                    "Integrates Suite rHerbs as the 106th suite (2,506 total graded studies) with 111-file tri-schema+Merkle SHA-256 sealing, 100 normalized ENTER-KIS 2.0 claims, "
+                    "dual-mode -O-safe tests, and decoupled two-axis grading separating 100/100 S1_GOLD rigor from empirical finding tiers (53 A+ / 4 C / 43 D)."
+                ),
+            )
+        )
+
     return issues

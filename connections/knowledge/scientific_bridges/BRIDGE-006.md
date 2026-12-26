@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 28 across 12 suites (082A, 108J, 112A, 112D, CONN03C, CONN07A, rBH, rDrugN, rHMed, rNutr, rOnc, rSup)
+- **Matched Live Studies:** 29 across 13 suites (082A, 108J, 112A, 112D, CONN03C, CONN07A, rBH, rDrugN, rHMed, rHerbs, rNutr, rOnc)
 
 ## Summary
 Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp metabolomics with proteostasis stress across neurodegenerative and metabolic studies.
@@ -24,8 +24,8 @@ Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp meta
 - `rBH054` (rBH, rigor=S1_GOLD/100.0, finding=A+): Parkinson's Midbrain 41,435-Nucleus Kitagawa Dopaminergic Identity Erosion vs Neuronal Loss & FOXRED2 ERAD Audit
 
 ## Contradictory / Opposing Evidence
-- `TENS-0013`
-- `TENS-0032`
+- `TENS-0014`
+- `TENS-0033`
 
 ## Missing Evidence & Bottlenecks
 - 4 matched studies carry bot_MISS tokens requiring primary artifact resolution

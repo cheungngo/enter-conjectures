@@ -1,0 +1,53 @@
+{
+  "study_id": "rHerbs049",
+  "track": 5,
+  "title": "Mullein & Herbal Smoking Blends: AHR/CYP1A1 Combustion Confounding (CONN-00080) Audit",
+  "targets": [
+    "thujone"
+  ],
+  "ec_links": "CONN-00080;BRIDGE-008",
+  "packages": [
+    "enter_core",
+    "enter_cell"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.152,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "chembl_pchembl": {
+      "thujone": null
+    },
+    "representative_gene": "BRCA1",
+    "gtex_tau": 0.9113,
+    "coloc_abf": {
+      "status": "OK",
+      "gene": "BRCA1",
+      "ot_top_disease": "breast cancer",
+      "ot_score": 0.8437,
+      "tissue_tpm": 1.0421,
+      "pp_h3": 3.3e-05,
+      "pp_h4": 0.07788,
+      "mr_ivw_beta": 1.681488,
+      "mr_ivw_p": 0.0,
+      "twas_acat_p": 0.0
+    },
+    "tissue_coexpr_perm": {
+      "status": "OK",
+      "spearman_r": -0.250696,
+      "raw_p": 0.067483,
+      "perm_p": 0.152,
+      "observed_stat": -0.201661,
+      "n_tissues": 54
+    },
+    "ctgov_trials": 57,
+    "gnomad_loeuf": 0.885
+  },
+  "bh_fdr_q": 0.245161,
+  "fdr_significant": 0,
+  "revision": "R2 (v2.0.0)"
+}

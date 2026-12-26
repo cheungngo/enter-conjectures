@@ -1,0 +1,54 @@
+{
+  "study_id": "rHerbs094",
+  "track": 10,
+  "title": "Nursery Systemic Pesticide (Imidacloprid) Human CHRNA1/CYP Off-Target Safety Audit",
+  "targets": [
+    "imidacloprid"
+  ],
+  "ec_links": "BRIDGE-004;BRIDGE-010;CONN-00053",
+  "packages": [
+    "enter_core",
+    "enter_magma",
+    "cgr_enter"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.006,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "chembl_pchembl": {
+      "imidacloprid": 6.14
+    },
+    "representative_gene": "CYP3A4",
+    "gtex_tau": 0.9964,
+    "coloc_abf": {
+      "status": "OK",
+      "gene": "CYP3A4",
+      "ot_top_disease": "HIV infectious disease",
+      "ot_score": 0.6089,
+      "tissue_tpm": 0.0957,
+      "pp_h3": 0.0,
+      "pp_h4": 0.000286,
+      "mr_ivw_beta": 2.511712,
+      "mr_ivw_p": 0.000125,
+      "twas_acat_p": 0.000285
+    },
+    "tissue_coexpr_perm": {
+      "status": "OK",
+      "spearman_r": 0.486564,
+      "raw_p": 0.000191,
+      "perm_p": 0.006,
+      "observed_stat": 0.596828,
+      "n_tissues": 54
+    },
+    "ctgov_trials": "bot_MISS",
+    "gnomad_loeuf": 0.818
+  },
+  "bh_fdr_q": 0.013953,
+  "fdr_significant": 1,
+  "revision": "R2 (v2.0.0)"
+}

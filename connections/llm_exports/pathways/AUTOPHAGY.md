@@ -1,5 +1,5 @@
 # Pathway Context Pack: AUTOPHAGY (`PATHWAY:AUTOPHAGY`)
-- Studies: 8 | Suites: 7
+- Studies: 9 | Suites: 8
 
 ## Claims
 - `CLM-084CvN-000` (084CvN/084C): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)', 'title': 'Polyamine/Hypusination (M13), Autophagy (M14) & Senescence vs Quiescence'}`
@@ -18,3 +18,5 @@
 - `CLM-rDrugN033-001` (rDrugN033/rDrugN): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rDrugN033', 'summary': "Across 515 postmortem human PD, AD, and psychiatric brains (GSE68719, GSE80655, GSE5281), deconvolved TXNDC16->OXPHOS paralog dominance over FOXRED2 is strongly selective for Alzheimer's neurodegeneration (GSE5281 AD N=1"}`
 - `CLM-rHMed027-000` (rHMed027/rHMed): REPORTS_PRIMARY_FINDING `{'summary': 'Botanical Modulation of the `LINK-19` Cascade (`ODC1` → `DOHH`/`EIF5A` Hypusination → `ORAI1`/Autophagy) — K1_LIVE_GENOMIC_SUPPORT (p=5.3231460054170504e-11, BH q=2.6615730027085254e-10, GTEx eQTL=1000, sQTL=19)', 'title': 'Botanical Modulation of the `LINK-19` Cascade (`ODC1` → `DOHH`/`EIF5A` Hypusination → `ORAI1`/Autophagy)'}`
 - `CLM-rHMed027-001` (rHMed027/rHMed): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rHMed027', 'summary': 'Botanical Modulation of the `LINK-19` Cascade (`ODC1` → `DOHH`/`EIF5A` Hypusination → `ORAI1`/Autophagy) — K1_LIVE_GENOMIC_SUPPORT (p=5.3231460054170504e-11, BH q=2.6615730027085254e-10, GTEx eQTL=1000, sQTL=19)'}`
+- `CLM-rHerbs061-000` (rHerbs061/rHerbs): REPORTS_PRIMARY_FINDING `{'summary': 'Berberine LDLR/PCSK9 Lipid-Lowering vs. TFEB Autophagy & MitoCarta Complex I Toxicity — p=0.0, BH q=0.0, bot_MISS=0', 'title': 'Berberine LDLR/PCSK9 Lipid-Lowering vs. TFEB Autophagy & MitoCarta Complex I Toxicity'}`
+- `CLM-rHerbs061-001` (rHerbs061/rHerbs): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rHerbs061', 'summary': 'Berberine LDLR/PCSK9 Lipid-Lowering vs. TFEB Autophagy & MitoCarta Complex I Toxicity — p=0.0, BH q=0.0, bot_MISS=0'}`

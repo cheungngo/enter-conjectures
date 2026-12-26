@@ -1,0 +1,53 @@
+{
+  "study_id": "rHerbs062",
+  "track": 7,
+  "title": "Hibiscus & Aniseed Antihypertensive PRKAR2B Conduit (Aorta) vs. Muscular (Tibial) Artery Split",
+  "targets": [
+    "anethole"
+  ],
+  "ec_links": "BRIDGE-009;CONN-00076;CONN-00286",
+  "packages": [
+    "enter_coloc",
+    "enter_mr",
+    "enter_cell"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.004,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "prkar2b_aorta_tpm": 3.4387,
+    "prkar2b_tibial_tpm": 6.6488,
+    "aorta_coloc": {
+      "status": "OK",
+      "gene": "PRKAR2B",
+      "ot_top_disease": "Abnormality of the skeletal system",
+      "ot_score": 0.3722,
+      "tissue_tpm": 3.4387,
+      "pp_h3": 0.0,
+      "pp_h4": 0.00035,
+      "mr_ivw_beta": 0.513427,
+      "mr_ivw_p": 0.019014,
+      "twas_acat_p": 0.997889
+    },
+    "tibial_coloc": {
+      "status": "OK",
+      "gene": "PRKAR2B",
+      "ot_top_disease": "Abnormality of the skeletal system",
+      "ot_score": 0.3722,
+      "tissue_tpm": 6.6488,
+      "pp_h3": 1e-06,
+      "pp_h4": 0.001402,
+      "mr_ivw_beta": 0.439431,
+      "mr_ivw_p": 0.019014,
+      "twas_acat_p": 0.996973
+    }
+  },
+  "bh_fdr_q": 0.010425,
+  "fdr_significant": 1,
+  "revision": "R2 (v2.0.0)"
+}

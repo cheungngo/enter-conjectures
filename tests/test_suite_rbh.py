@@ -1,4 +1,4 @@
-"""Repo-level -O-safe pytest verification for Programme EC-2026 Suite rBH (rBH-ALL-R3, v3.0.0 -> enter-conjectures v117.0.0)."""
+"""Repo-level -O-safe pytest verification for Programme EC-2026 Suite rBH (rBH-ALL-R3, v3.0.0 -> enter-conjectures v118.0.0)."""
 
 from __future__ import annotations
 
@@ -24,10 +24,10 @@ def _reject_constant(val: str) -> None:
 
 
 def test_repo_and_grader_versions_v112():
-    _check(enter_conjectures.__version__ == "117.0.0", f"Unexpected version: {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.101.0", f"Unexpected grader version: {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.101.0", f"Unexpected grader pkg version: {enter_conjectures_grader.__version__}")
-    _check(len(enter_conjectures.__suites__) == 105, f"Expected 102 suites, got {len(enter_conjectures.__suites__)}")
+    _check(enter_conjectures.__version__ == "118.0.0", f"Unexpected version: {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.102.0", f"Unexpected grader version: {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.102.0", f"Unexpected grader pkg version: {enter_conjectures_grader.__version__}")
+    _check(len(enter_conjectures.__suites__) == 106, f"Expected 102 suites, got {len(enter_conjectures.__suites__)}")
     _check("rBH" in enter_conjectures.__suites__, "rBH missing from __suites__")
 
 
@@ -63,12 +63,12 @@ def test_suite_rbh_zero_path_leaks_and_zero_bare_asserts():
 
 
 def test_grader_outputs_and_drift106():
-    sg = json.loads((REPO_ROOT / "results" / "grader" / "study_grades_2406.json").read_text(encoding="utf-8"), parse_constant=_reject_constant)
-    fg = json.loads((REPO_ROOT / "results" / "grader" / "finding_grades_all_2406_studies.json").read_text(encoding="utf-8"), parse_constant=_reject_constant)
+    sg = json.loads((REPO_ROOT / "results" / "grader" / "study_grades_2506.json").read_text(encoding="utf-8"), parse_constant=_reject_constant)
+    fg = json.loads((REPO_ROOT / "results" / "grader" / "finding_grades_all_2506_studies.json").read_text(encoding="utf-8"), parse_constant=_reject_constant)
     da = json.loads((REPO_ROOT / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"), parse_constant=_reject_constant)
 
-    _check(len(sg["studies"]) == 2406, f"Expected 2406 studies, got {len(sg['studies'])}")
-    _check(len(fg["findings"]) == 2406, f"Expected 2406 findings, got {len(fg['findings'])}")
+    _check(len(sg["studies"]) == 2506, f"Expected 2506 studies, got {len(sg['studies'])}")
+    _check(len(fg["findings"]) == 2506, f"Expected 2506 findings, got {len(fg['findings'])}")
     rbh_s = [s for s in sg["studies"] if s["suite"] == "rBH"]
     rbh_f = [f for f in fg["findings"] if f["suite"] == "rBH"]
     _check(len(rbh_s) == 61, f"Expected 61 rBH studies, got {len(rbh_s)}")
@@ -77,7 +77,7 @@ def test_grader_outputs_and_drift106():
     _check(sum(1 for f in rbh_f if f["study_id"] == "rBH055" and f["finding_tier"] == "B") == 1, "Expected rBH055 grounded B")
 
     items = da.get("issues") or da.get("drift_issues") or da
-    _check(len(items) == 111, f"Expected 109 drift issues, got {len(items)}")
+    _check(len(items) == 112, f"Expected 109 drift issues, got {len(items)}")
     _check(any(x.get("issue_id") == "DRIFT-107" for x in items), "DRIFT-107 missing from legacy_drift_audit.json")
 
 

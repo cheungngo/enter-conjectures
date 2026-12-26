@@ -1,25 +1,20 @@
-# BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene BRCA1 converges across 14 suites (19 studies)
+# BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene STIM1 converges across 7 suites (7 studies)
 
-- **Source Connection:** `CONN-00006` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.45` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00047` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.46` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:BRCA1 across 14 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:STIM1 across 7 suites.
 
 ## Supporting Studies
-- `083FvM` (083F)
-- `084CvD` (084C)
-- `084CvK` (084C)
-- `084EvK` (084E)
-- `108HvP` (108Hv)
-- `108IvP` (108I)
-- `109AvD` (109A)
-- `109AvF` (109A)
-- `109BvB` (109B)
-- `109BvB-ortholog-entergeno` (ENTERGENO3)
-- `CONN04CvF` (CONN04C)
-- `CONN06vD` (CONN06)
+- `108EvI` (108Ev)
+- `108IvM` (108I)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN01vA` (CONN01)
+- `REV002CvX` (REV002C)
+- `rHMed005` (rHMed)
+- `rSup036` (rSup)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

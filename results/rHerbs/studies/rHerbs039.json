@@ -1,0 +1,54 @@
+{
+  "study_id": "rHerbs039",
+  "track": 4,
+  "title": "Piperine UGT1A1/CYP3A4/ABCB1 Bioavailability-Enhancer PGx Interaction Matrix",
+  "targets": [
+    "piperine"
+  ],
+  "ec_links": "BRIDGE-009;BRIDGE-010;CONN-00379",
+  "packages": [
+    "enter_coloc",
+    "enter_fmap",
+    "cgr_enter"
+  ],
+  "evidence_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "primary_p": 0.042,
+  "bot_miss_count": 0,
+  "public_data_only": 1,
+  "synthetic_observations": 0,
+  "missing_as_zero": 0,
+  "bar_increment": 0,
+  "metrics": {
+    "chembl_pchembl": {
+      "piperine": 5.0
+    },
+    "representative_gene": "DRD2",
+    "gtex_tau": 0.9557,
+    "coloc_abf": {
+      "status": "OK",
+      "gene": "DRD2",
+      "ot_top_disease": "schizophrenia",
+      "ot_score": 0.749,
+      "tissue_tpm": 12.4414,
+      "pp_h3": 8e-06,
+      "pp_h4": 0.658872,
+      "mr_ivw_beta": 0.782496,
+      "mr_ivw_p": 2e-06,
+      "twas_acat_p": 5e-06
+    },
+    "tissue_coexpr_perm": {
+      "status": "OK",
+      "spearman_r": -0.24879,
+      "raw_p": 0.069664,
+      "perm_p": 0.042,
+      "observed_stat": -0.127031,
+      "n_tissues": 54
+    },
+    "ctgov_trials": 297,
+    "gnomad_loeuf": 0.372
+  },
+  "bh_fdr_q": 0.075,
+  "fdr_significant": 0,
+  "revision": "R2 (v2.0.0)"
+}

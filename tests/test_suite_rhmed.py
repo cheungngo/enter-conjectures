@@ -1,4 +1,4 @@
-"""Dual-mode (-O safe) integration tests for Programme EC-2026 Suite rHMed (v117.0.0, DRIFT-111)."""
+"""Dual-mode (-O safe) integration tests for Programme EC-2026 Suite rHMed (v118.0.0, DRIFT-111)."""
 
 from __future__ import annotations
 
@@ -20,19 +20,19 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_suite_rhmed_metadata_and_wrapper():
-    _check(enter_conjectures.__version__ == "117.0.0", f"Expected 117.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.101.0", f"Expected 2.101.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures.__version__ == "118.0.0", f"Expected 117.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.102.0", f"Expected 2.101.0, got {enter_conjectures.__grader_version__}")
     _check("rHMed" in enter_conjectures.__suites__, "rHMed missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 105, f"Expected 105 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 106, f"Expected 105 suites, got {len(enter_conjectures.__suites__)}")
     _check(len(EXPECTED_STUDIES) == 100, f"Expected 100 rHMed studies, got {len(EXPECTED_STUDIES)}")
     res = verify_artifacts(REPO_ROOT)
     _check(res["status"] == "VERIFIED" and res["n_manifest_entries"] == 115, f"Unexpected verify_artifacts: {res}")
 
 
 def test_suite_rhmed_grader_integration():
-    sg_p = REPO_ROOT / "results" / "grader" / "study_grades_2406.json"
-    fg_p = REPO_ROOT / "results" / "grader" / "finding_grades_all_2406_studies.json"
-    _check(sg_p.is_file() and fg_p.is_file(), "Missing v2.101.0 grader 2406-study outputs")
+    sg_p = REPO_ROOT / "results" / "grader" / "study_grades_2506.json"
+    fg_p = REPO_ROOT / "results" / "grader" / "finding_grades_all_2506_studies.json"
+    _check(sg_p.is_file() and fg_p.is_file(), "Missing v2.102.0 grader 2506-study outputs")
     sg = json.loads(sg_p.read_text(encoding="utf-8"))
     fg = json.loads(fg_p.read_text(encoding="utf-8"))
     rows_sg = sg["studies"] if isinstance(sg, dict) and "studies" in sg else sg
