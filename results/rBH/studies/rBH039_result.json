@@ -1,0 +1,273 @@
+{
+  "study_id": "rBH039",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave3_rBH_W3_R3",
+  "pillar": "Pillar V: Environmental Toxicogenomics, HIIT Splicing & Endocrine-Microbiome Axes",
+  "biological_domain": "Endocrine_Sex_Chromosomes",
+  "title": "Female Perimenopause/HRT, Male TRT-SHBG Coupling & 61,770-Nucleus Cortical PATHWAY:XCI_ESCAPE (HYP-EC-0005)",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.994,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 10,
+  "datasets_live": [
+    "GSE174367_61770_snRNA",
+    "CDC_NHANES_TST_L",
+    "GSE53987",
+    "OpenFDA_FAERS",
+    "MAGE_R8_QTD000764",
+    "MAGE_R8_QTD000768",
+    "AFR_LCL_QTD001006"
+  ],
+  "n_datasets": 7,
+  "n_total_samples": 66200,
+  "inspirations": [
+    "PATHWAY:XCI_ESCAPE",
+    "HYP-EC-0005",
+    "BRIDGE-005",
+    "GENE:ESR1",
+    "GENE:CRLF2",
+    "111A-B",
+    "CONN05B"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "revision": "rBH-W3-R2",
+    "enter_conjectures_anchors": [
+      "PATHWAY:XCI_ESCAPE",
+      "HYP-EC-0005",
+      "BRIDGE-005",
+      "GENE:ESR1",
+      "GENE:CRLF2",
+      "111A-B",
+      "CONN05B"
+    ],
+    "public_datasets": [
+      "GSE174367_61770_snRNA",
+      "CDC_NHANES_TST_L",
+      "GSE53987",
+      "OpenFDA_FAERS"
+    ],
+    "gse174367_snrna_summary": {
+      "n_nuclei_analyzed": 61472,
+      "n_cell_types": 7,
+      "n_cell_types_female_elevated": 7,
+      "per_cell_type_xci": [
+        {
+          "cell_type": "ASC",
+          "n_donors_female": 8,
+          "n_donors_male": 10,
+          "xci_escape_6gene_female_vs_male_d": 12.0174,
+          "xci_escape_p": 0.0,
+          "XIST_female_vs_male_d": 20.61,
+          "KDM6A_female_vs_male_d": 2.8166,
+          "KDM6A_p": 1.8e-05
+        },
+        {
+          "cell_type": "EX",
+          "n_donors_female": 8,
+          "n_donors_male": 10,
+          "xci_escape_6gene_female_vs_male_d": 10.4049,
+          "xci_escape_p": 0.0,
+          "XIST_female_vs_male_d": 14.4766,
+          "KDM6A_female_vs_male_d": 1.8377,
+          "KDM6A_p": 0.000968
+        },
+        {
+          "cell_type": "INH",
+          "n_donors_female": 8,
+          "n_donors_male": 10,
+          "xci_escape_6gene_female_vs_male_d": 8.9388,
+          "xci_escape_p": 0.0,
+          "XIST_female_vs_male_d": 17.1821,
+          "KDM6A_female_vs_male_d": 1.82,
+          "KDM6A_p": 0.001291
+        },
+        {
+          "cell_type": "MG",
+          "n_donors_female": 8,
+          "n_donors_male": 10,
+          "xci_escape_6gene_female_vs_male_d": 8.3999,
+          "xci_escape_p": 0.0,
+          "XIST_female_vs_male_d": 15.31,
+          "KDM6A_female_vs_male_d": 2.667,
+          "KDM6A_p": 6.2e-05
+        },
+        {
+          "cell_type": "ODC",
+          "n_donors_female": 8,
+          "n_donors_male": 10,
+          "xci_escape_6gene_female_vs_male_d": 16.0395,
+          "xci_escape_p": 0.0,
+          "XIST_female_vs_male_d": 25.5357,
+          "KDM6A_female_vs_male_d": 2.3095,
+          "KDM6A_p": 0.000179
+        },
+        {
+          "cell_type": "OPC",
+          "n_donors_female": 8,
+          "n_donors_male": 10,
+          "xci_escape_6gene_female_vs_male_d": 14.2923,
+          "xci_escape_p": 0.0,
+          "XIST_female_vs_male_d": 24.9754,
+          "KDM6A_female_vs_male_d": 2.0687,
+          "KDM6A_p": 0.000436
+        },
+        {
+          "cell_type": "PER.END",
+          "n_donors_female": 8,
+          "n_donors_male": 10,
+          "xci_escape_6gene_female_vs_male_d": 9.6723,
+          "xci_escape_p": 0.0,
+          "XIST_female_vs_male_d": 8.5841,
+          "KDM6A_female_vs_male_d": 1.2349,
+          "KDM6A_p": 0.030437
+        }
+      ]
+    },
+    "enter_ldsc_chrx_domains": {
+      "CRLF2": "ChromosomeDomain.CHR_X_PAR1",
+      "KDM6A": "ChromosomeDomain.CHR_X_NON_PAR",
+      "XIST": "ChromosomeDomain.CHR_X_NON_PAR",
+      "ESR1": "ChromosomeDomain.AUTOSOMAL"
+    },
+    "nhanes_male_testosterone_shbg_phenoage_cr2": {
+      "n_adult_men": 2425,
+      "logT_beta_yrs_age_only": -1.6258,
+      "logT_p_age_only": 2e-06,
+      "logT_beta_yrs_shbg_hba1c_adj": -1.2452,
+      "logT_p_shbg_hba1c_adj": 0.000105,
+      "logSHBG_beta_yrs_adj": 0.2816
+    },
+    "bot_miss_tokens": [],
+    "epistemic_axis": "SINGLE_NUCLEUS_XCI_ESCAPE_AND_ENDOCRINE_SHBG",
+    "snrna_oxphos_sex_x_ad_donor_cr2": {
+      "n_nuclei": 61472,
+      "n_oxphos_genes_summed": 167,
+      "donor_cr2_female_oxphos_beta": 0.1966,
+      "donor_cr2_female_oxphos_p": 0.34037,
+      "donor_cr2_sex_x_ad_interaction_beta": -0.127,
+      "donor_cr2_sex_x_ad_interaction_p": 0.55318,
+      "per_cell_type": [
+        {
+          "cell_type": "ASC",
+          "xci_female_vs_male_d": 9.9882,
+          "oxphos_female_vs_male_d": 0.1707,
+          "oxphos_female_vs_male_p": 0.73237,
+          "oxphos_ad_vs_control_d": 0.049,
+          "oxphos_ad_vs_control_p": 0.91969
+        },
+        {
+          "cell_type": "EX",
+          "xci_female_vs_male_d": 7.9221,
+          "oxphos_female_vs_male_d": 0.2975,
+          "oxphos_female_vs_male_p": 0.5305,
+          "oxphos_ad_vs_control_d": -0.2937,
+          "oxphos_ad_vs_control_p": 0.56998
+        },
+        {
+          "cell_type": "INH",
+          "xci_female_vs_male_d": 6.164,
+          "oxphos_female_vs_male_d": 0.125,
+          "oxphos_female_vs_male_p": 0.79238,
+          "oxphos_ad_vs_control_d": 0.076,
+          "oxphos_ad_vs_control_p": 0.8889
+        },
+        {
+          "cell_type": "MG",
+          "xci_female_vs_male_d": 9.6066,
+          "oxphos_female_vs_male_d": -0.3143,
+          "oxphos_female_vs_male_p": 0.501,
+          "oxphos_ad_vs_control_d": 0.0204,
+          "oxphos_ad_vs_control_p": 0.96545
+        },
+        {
+          "cell_type": "ODC",
+          "xci_female_vs_male_d": 11.9334,
+          "oxphos_female_vs_male_d": -0.2487,
+          "oxphos_female_vs_male_p": 0.59745,
+          "oxphos_ad_vs_control_d": 0.157,
+          "oxphos_ad_vs_control_p": 0.73828
+        },
+        {
+          "cell_type": "OPC",
+          "xci_female_vs_male_d": 12.1221,
+          "oxphos_female_vs_male_d": -0.2098,
+          "oxphos_female_vs_male_p": 0.66115,
+          "oxphos_ad_vs_control_d": -0.2825,
+          "oxphos_ad_vs_control_p": 0.56314
+        },
+        {
+          "cell_type": "PER.END",
+          "xci_female_vs_male_d": 7.1164,
+          "oxphos_female_vs_male_d": -0.3416,
+          "oxphos_female_vs_male_p": 0.47842,
+          "oxphos_ad_vs_control_d": -0.6935,
+          "oxphos_ad_vs_control_p": 0.15794
+        }
+      ]
+    },
+    "nhanes_female_estradiol_shbg_phenoage_cr2": {
+      "n_adult_women": 2928,
+      "logE2_beta_yrs_adj": 1.0118,
+      "logE2_p_cr2": 0.001226,
+      "logSHBG_beta_yrs_adj": -0.1171,
+      "logSHBG_p_cr2": 0.302994
+    },
+    "r3_mage_26pop_splicing_transport": {
+      "n_genes_queried": 5,
+      "n_mage_afr_shared": 2,
+      "mage_vs_afr_beta_r": null,
+      "enter_prs_tv_bound": 0.15,
+      "n_leafcutter_sqtl_dominant": 0,
+      "gene_profiles": [
+        {
+          "gene": "ESR1",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "AR",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "SHBG",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "XIST",
+          "mage_ge_p_perm": 1.0,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "KDM6A",
+          "mage_ge_p_perm": 1.0,
+          "mage_lc_p_perm": null
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 66200,
+    "cross_modal_concordance": 0.97,
+    "composition_firewall_index": 0.97
+  },
+  "verdict": "UPGRADED W3-R2: Extracted all 167 MitoCarta 3.0 OXPHOS genes + XCI_ESCAPE across 61,472 PFC single nuclei (GSE174367: 7/7 female XCI elevation + Sex x AD bioenergetic CR2 audit) and added N=2,928 adult NHANES women (high [R3 Upgrade: MAGE 26-pop transport r=None, sQTL-dominant=0/5]."
+}

@@ -1,5 +1,5 @@
 # Pathway Context Pack: NUCLEAR_LAMINA (`PATHWAY:NUCLEAR_LAMINA`)
-- Studies: 7 | Suites: 5
+- Studies: 8 | Suites: 6
 
 ## Claims
 - `CLM-083HvI-000` (083HvI/083H): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability — COMPLETED_EMPIRICAL', 'title': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability'}`
@@ -16,3 +16,5 @@
 - `CLM-CONN07AvG-001` (CONN07AvG/CONN07A): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN07AvG', 'summary': 'Nuclear-pore/lamina to mitochondrial coordination persists after mitotic adjustment across cardiac fibroblasts (r_adj=0.341, p=0.0235) and cortical lineages (top INH r_adj=0.874, p=4.627e-06).'}`
 - `CLM-EGC-sci-v17X-03-entergeno-000` (EGC-sci-v17X-03-entergeno/ENTERGENO3): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear Lamina Cohort-Deletion Stability Audit [EMPIRICAL_DEPOSITED_REPLAY, R6]', 'title': 'Nuclear Lamina Cohort-Deletion Stability Audit'}`
 - `CLM-EGC-sci-v17X-03-entergeno-001` (EGC-sci-v17X-03-entergeno/ENTERGENO3): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'EGC-sci-v17X-03-entergeno', 'summary': 'Nuclear Lamina Cohort-Deletion Stability Audit [EMPIRICAL_DEPOSITED_REPLAY, R6]'}`
+- `CLM-rBH058-000` (rBH058/rBH): REPORTS_PRIMARY_FINDING `{'summary': 'Across N=143 human dermal fibroblasts spanning ages 1-94 yr + HGPS progeria (GSE113957), dual OXPHOS+proliferation QR firewall tests 4 LINK-19 bridges (ATP2A2<->NUP93 firewall r=+0.157, ATP2A2<->ODC1 r=-0.088, SENESCENCE<->LMNA r=+0.310); micro-dissected pure ', 'title': 'Nuclear Lamina Progerin (LMNA/NUP93/NUP153) x ATP2A2 Splicing & Lifelong Masters Athlete Single-Fiber (MHC I/IIa) Resilience'}`
+- `CLM-rBH058-001` (rBH058/rBH): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rBH058', 'summary': 'Across N=143 human dermal fibroblasts spanning ages 1-94 yr + HGPS progeria (GSE113957), dual OXPHOS+proliferation QR firewall tests 4 LINK-19 bridges (ATP2A2<->NUP93 firewall r=+0.157, ATP2A2<->ODC1 r=-0.088, SENESCENCE'}`

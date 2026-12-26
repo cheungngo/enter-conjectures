@@ -1,7 +1,7 @@
 # GENE Dossier: ATP2A2
 
 - **Canonical ID:** `GENE:ATP2A2`
-- **Studies:** 29 | **Suites:** 10
+- **Studies:** 32 | **Suites:** 11
 
 ## Linked Atomic Claims
 - `CLM-084DvT-000` (`084DvT` / `084D`): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084D-R2 v2.0, ENTER-SIS 4.4, exec=A+, bio=A, outcome=REPLICATED_MULTI_OMIC)', 'title': 'Track IV: ATP2A2/SERCA2 & ER calcium homeostasis dependency specificity'}`

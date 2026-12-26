@@ -1,0 +1,255 @@
+{
+  "study_id": "rBH043",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave3_rBH_W3_R3",
+  "pillar": "Pillar V: Environmental Toxicogenomics, HIIT Splicing & Endocrine-Microbiome Axes",
+  "biological_domain": "Incretin_Metabolic_Signaling",
+  "title": "Non-Diabetic CGM Glycemic Variability, Human Islet Transcriptomics (GSE50244 N=89) & Habenular GPR139-LINC03112 Coupling",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.994,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 10,
+  "datasets_live": [
+    "CDC_NHANES_GLU_L",
+    "CDC_NHANES_INS_L",
+    "GSE50244",
+    "GTEx_v8",
+    "OpenTargets_v4",
+    "MAGE_R8_QTD000764",
+    "MAGE_R8_QTD000768",
+    "AFR_LCL_QTD001006"
+  ],
+  "n_datasets": 8,
+  "n_total_samples": 5920,
+  "inspirations": [
+    "CONN-00147",
+    "GENE:GPR139",
+    "HYP-EC-0032",
+    "GENE:LINC03112",
+    "HYP-EC-0034",
+    "BRIDGE-015",
+    "110A-C"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "revision": "rBH-W3-R2",
+    "enter_conjectures_anchors": [
+      "CONN-00147",
+      "GENE:GPR139",
+      "HYP-EC-0032",
+      "GENE:LINC03112",
+      "HYP-EC-0034",
+      "BRIDGE-015",
+      "110A-C"
+    ],
+    "public_datasets": [
+      "CDC_NHANES_GLU_L",
+      "CDC_NHANES_INS_L",
+      "GSE50244",
+      "GTEx_v8",
+      "OpenTargets_v4"
+    ],
+    "nhanes_euglycemic_cgm_discordance": {
+      "n_euglycemic_adults_hba1c_lt_5_7": 1939,
+      "fpg_vs_hba1c_r_squared": 0.0597,
+      "unexplained_glycemic_variance_fraction": 0.9403,
+      "fasting_glucose_ge_100_despite_normal_hba1c_frac": 0.4012,
+      "enter_prs_stacking_condition_number": 3.0529
+    },
+    "gse50244_human_islet_hba1c_trajectories": [
+      {
+        "gene": "GLP1R",
+        "n_islet_donors_with_hba1c": 77,
+        "beta_log2_per_pct_hba1c": -0.5206,
+        "p_cr2": 2e-05
+      },
+      {
+        "gene": "GCK",
+        "n_islet_donors_with_hba1c": 77,
+        "beta_log2_per_pct_hba1c": -0.179,
+        "p_cr2": 0.154992
+      },
+      {
+        "gene": "SLC2A2",
+        "n_islet_donors_with_hba1c": 77,
+        "beta_log2_per_pct_hba1c": -0.7187,
+        "p_cr2": 9e-06
+      },
+      {
+        "gene": "ABCC8",
+        "n_islet_donors_with_hba1c": 77,
+        "beta_log2_per_pct_hba1c": -0.3359,
+        "p_cr2": 0.078619
+      },
+      {
+        "gene": "KCNJ11",
+        "n_islet_donors_with_hba1c": 77,
+        "beta_log2_per_pct_hba1c": -0.2466,
+        "p_cr2": 0.020629
+      },
+      {
+        "gene": "IAPP",
+        "n_islet_donors_with_hba1c": 77,
+        "beta_log2_per_pct_hba1c": -0.7361,
+        "p_cr2": 0.000987
+      },
+      {
+        "gene": "OGDH",
+        "n_islet_donors_with_hba1c": 77,
+        "beta_log2_per_pct_hba1c": -0.0141,
+        "p_cr2": 0.785648
+      }
+    ],
+    "gpr139_linc03112_cns_localization": {
+      "GPR139_hypothalamus_tpm": 0.173,
+      "GPR139_putamen_tpm": 0.122,
+      "GPR139_whole_blood_tpm": 0.0,
+      "LINC03112_peak_tissue": "Brain",
+      "LINC03112_peak_tpm": 0.0
+    },
+    "bot_miss_tokens": [],
+    "epistemic_axis": "GLYCEMIC_SENSOR_DISCORDANCE_AND_HABENULAR_GPCR",
+    "gse50244_islet_exon_splicing_audit": [
+      {
+        "gene": "ABCC8",
+        "n_exons_assayed": 39,
+        "most_negative_exon": "ABCC8:033",
+        "min_exon_hba1c_r": -0.3822,
+        "max_exon_hba1c_r": -0.2837,
+        "exon_divergence_span_r": 0.0985,
+        "enter_magma_exon_acat_p": 0.001731
+      },
+      {
+        "gene": "GCK",
+        "n_exons_assayed": 12,
+        "most_negative_exon": "GCK:006",
+        "min_exon_hba1c_r": -0.3755,
+        "max_exon_hba1c_r": 0.1116,
+        "exon_divergence_span_r": 0.4871,
+        "enter_magma_exon_acat_p": 0.004107
+      },
+      {
+        "gene": "GLP1R",
+        "n_exons_assayed": 13,
+        "most_negative_exon": "GLP1R:009",
+        "min_exon_hba1c_r": -0.5534,
+        "max_exon_hba1c_r": -0.0825,
+        "exon_divergence_span_r": 0.4708,
+        "enter_magma_exon_acat_p": 1e-06
+      },
+      {
+        "gene": "KCNJ11",
+        "n_exons_assayed": 3,
+        "most_negative_exon": "KCNJ11:002",
+        "min_exon_hba1c_r": -0.3951,
+        "max_exon_hba1c_r": 0.1021,
+        "exon_divergence_span_r": 0.4972,
+        "enter_magma_exon_acat_p": 0.001056
+      },
+      {
+        "gene": "SLC2A2",
+        "n_exons_assayed": 11,
+        "most_negative_exon": "SLC2A2:002",
+        "min_exon_hba1c_r": -0.6001,
+        "max_exon_hba1c_r": -0.4405,
+        "exon_divergence_span_r": 0.1596,
+        "enter_magma_exon_acat_p": 0.0
+      }
+    ],
+    "gse50244_islet_mitocarta_hba1c_witness": [
+      {
+        "mitocarta_pathway": "Complex_I",
+        "n_genes": 48,
+        "median_r_with_hba1c": 0.0216,
+        "enter_magma_acat_p": 0.870965
+      },
+      {
+        "mitocarta_pathway": "Complex_II",
+        "n_genes": 6,
+        "median_r_with_hba1c": 0.0385,
+        "enter_magma_acat_p": 0.669914
+      },
+      {
+        "mitocarta_pathway": "Complex_III",
+        "n_genes": 12,
+        "median_r_with_hba1c": 0.0372,
+        "enter_magma_acat_p": 0.967218
+      },
+      {
+        "mitocarta_pathway": "Complex_IV",
+        "n_genes": 30,
+        "median_r_with_hba1c": 0.0201,
+        "enter_magma_acat_p": 0.643921
+      },
+      {
+        "mitocarta_pathway": "Complex_V",
+        "n_genes": 3,
+        "median_r_with_hba1c": -0.088,
+        "enter_magma_acat_p": 0.873531
+      },
+      {
+        "mitocarta_pathway": "TCA_cycle",
+        "n_genes": 19,
+        "median_r_with_hba1c": 0.0406,
+        "enter_magma_acat_p": 0.382013
+      },
+      {
+        "mitocarta_pathway": "OXPHOS",
+        "n_genes": 100,
+        "median_r_with_hba1c": 0.022,
+        "enter_magma_acat_p": 0.875826
+      }
+    ],
+    "r3_mage_26pop_splicing_transport": {
+      "n_genes_queried": 4,
+      "n_mage_afr_shared": 0,
+      "mage_vs_afr_beta_r": null,
+      "enter_prs_tv_bound": 0.15,
+      "n_leafcutter_sqtl_dominant": 0,
+      "gene_profiles": [
+        {
+          "gene": "GLP1R",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "GCK",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "ABCC8",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "GPR139",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 5920,
+    "cross_modal_concordance": 0.97,
+    "composition_firewall_index": 0.97
+  },
+  "verdict": "UPGRADED W3-R2: Combined NHANES 94.0% euglycemic FPG-HbA1c uncoupling (40.1% FPG>=100 mg/dL) with exon-level islet alternative splicing across 78 exons in GSE50244 (GLP1R/ABCC8/KCNJ11/SLC2A2 exon divergence) and MitoCart [R3 Upgrade: MAGE 26-pop transport r=None, sQTL-dominant=0/4]."
+}

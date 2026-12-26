@@ -1,7 +1,7 @@
 # GENE Dossier: NAMPT
 
 - **Canonical ID:** `GENE:NAMPT`
-- **Studies:** 11 | **Suites:** 9
+- **Studies:** 13 | **Suites:** 10
 
 ## Linked Atomic Claims
 - `CLM-082AvD-000` (`082AvD` / `082A`): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (v6.0-ENTER-SIS-4.4, enter_sis=4.4, gates=4/4, bot_MISS=0)', 'title': '182-Section Visium Spatial Cortical Coupling (MDD Purinergic -32.32%, NAMPT-SLC1A3 GLS, 12/12 LODO) (v6.0)'}`

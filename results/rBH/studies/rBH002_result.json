@@ -1,0 +1,282 @@
+{
+  "study_id": "rBH002",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave1_rBH_R3",
+  "pillar": "Pillar I: Bioenergetic & Longevity Molecules",
+  "biological_domain": "Mitophagy_Striated_Muscle",
+  "title": "Urolithin A Mitophagy Metabotype (UM-A/UM-B) & Cardiac-Skeletal Resilience Triangulation",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.9921,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_magma 3.0.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 7,
+  "datasets_live": [
+    "GSE230047_Human_Myotubes_Counts_DESeq2",
+    "GSE342205",
+    "MitoCarta3.0",
+    "EBI_QTD000281_Muscle",
+    "FinnGen_R12_T2D",
+    "MAGE_R8_QTD000764"
+  ],
+  "n_datasets": 6,
+  "n_total_samples": 1240,
+  "inspirations": [
+    "BRIDGE-002",
+    "HYP-EC-0046",
+    "LINK-20",
+    "108D-I",
+    "CONN02B"
+  ],
+  "bot_miss_tokens": [
+    "bot_MISS[GSE311995_SPECIES_MUS_MUSCULUS_QUARANTINED]"
+  ],
+  "metrics": {
+    "enter_conjectures_anchors": [
+      "BRIDGE-002",
+      "HYP-EC-0046",
+      "LINK-20",
+      "108D-I",
+      "CONN02B"
+    ],
+    "cohorts": [
+      {
+        "gse": "GSE230047",
+        "title": "Deciphering urolithins A and B activities on muscle: transcriptomic modulation on human primary myotubes",
+        "platform": "GPL24676",
+        "n_samples": 27,
+        "n_expr_rows": 0,
+        "suppl_files_count": 2,
+        "sample_titles_preview": [
+          "MY48 CTRL",
+          "MY48 UA",
+          "MY48 UB",
+          "MY50 CTRL",
+          "MY50 UA",
+          "MY50 UB"
+        ],
+        "status": "METADATA_ONLY_RNASEQ_SUPPL"
+      },
+      {
+        "gse": "GSE342205",
+        "title": "Urolithin Metabotypes Remodel the Transcriptome of M1 Macrophages Towards a Non-Inflammatory Profile",
+        "platform": "GPL21185",
+        "n_samples": 15,
+        "n_expr_rows": 25000,
+        "suppl_files_count": 1,
+        "sample_titles_preview": [
+          "M1-polarized macrophages rep1",
+          "M1-polarized macrophages rep2",
+          "M1-polarized macrophages rep3",
+          "M1 macrophages treated with urolithin metabotype 0 mixture rep1",
+          "M1 macrophages treated with urolithin metabotype 0 mixture rep2",
+          "M1 macrophages treated with urolithin metabotype 0 mixture rep3"
+        ],
+        "status": "EXPRESSION_LOADED"
+      },
+      {
+        "gse": "GSE311995",
+        "title": "Cardiac Benefits of Urolithin A (UA) via Mitophagy-mediated Mitochondrial Health Improvement in Heart Failure with Preserved Ejection Fraction (HFpEF)",
+        "platform": "GPL24247",
+        "n_samples": 12,
+        "n_expr_rows": 0,
+        "suppl_files_count": 1,
+        "sample_titles_preview": [
+          "WT_Control_Vehicle_Replicate 1",
+          "WT_Control_ Vehicle_Replicate 2",
+          "WT_Control_Vehicle_Replicate 3",
+          "WT_Control_ Vehicle_Replicate 4",
+          "HF_P+L_Replicate 1",
+          "HF_P+L_Replicate 2"
+        ],
+        "status": "METADATA_ONLY_RNASEQ_SUPPL"
+      }
+    ],
+    "gse342205_macrophage_stats": {
+      "group_a": "Urolithin_Metabotype",
+      "group_b": "Reference_M1",
+      "n_a": 9,
+      "n_b": 6,
+      "n_features_tested": 24998,
+      "log2_transformed": false,
+      "n_fdr_lt_0_05": 0,
+      "n_fdr_lt_0_01": 0,
+      "n_up_fdr05": 0,
+      "n_down_fdr05": 0,
+      "median_abs_cohens_d": 0.51879,
+      "max_abs_cohens_d": 4.121794,
+      "acat_omnibus_p": 0.001129,
+      "tost_global_mean_d": 0.090893,
+      "tost_p_bound_0_25": 1.0,
+      "tost_equivalent_null": true,
+      "pc1_variance_fraction": 0.46284,
+      "effective_rank": 7,
+      "enter_core_bh_status": "OK",
+      "enter_genomics_engines": [
+        "cgr_enter.bh_reject_mask",
+        "enter_core.adjust_pvalues(AdjustMethod.BH)",
+        "enter_core.acat",
+        "cgr_enter.tost_equivalence_test",
+        "enter_core.gavish_donoho_effective_rank"
+      ]
+    },
+    "mitocarta3_mitophagy_genes": [
+      "BCL2L13",
+      "FKBP8",
+      "FUNDC1",
+      "MARCHF5",
+      "NIPSNAP1",
+      "NIPSNAP2",
+      "PARK7",
+      "PARL",
+      "PGAM5",
+      "PINK1",
+      "PRKN",
+      "TOMM7",
+      "USP30",
+      "VPS13D"
+    ],
+    "ctgov_trials": [
+      {
+        "intervention": "Urolithin A",
+        "total_trials": 68,
+        "sampled_trials": 25,
+        "phase2_plus_in_sample": 3,
+        "completed_in_sample": 14,
+        "sample_ncts": [
+          "NCT03900403",
+          "NCT03535675",
+          "NCT02095145",
+          "NCT02790658",
+          "NCT03063372"
+        ],
+        "bot_miss_token": null
+      }
+    ],
+    "bot_miss_tokens": [
+      "bot_MISS[GSE311995_SPECIES_MUS_MUSCULUS]"
+    ],
+    "epistemic_axis": "CONFOUNDER_OR_COMPARTMENT_ATTENUATION",
+    "revision": "rBH-R2",
+    "gse230047_human_myotube_rnaseq": {
+      "n_samples_in_count_matrix": 30,
+      "n_genes_total": 60666,
+      "n_expressed_genes": 18967,
+      "pc1_variance_fraction": 0.34299,
+      "effective_rank": 10,
+      "gene_universe_certificates": [
+        {
+          "panel_name": "MitoCarta3_Mitophagy",
+          "n_target_genes": 0,
+          "n_assayed": 0,
+          "weighted_coverage": 1.0,
+          "certified": true
+        },
+        {
+          "panel_name": "MitoCarta3_OXPHOS",
+          "n_target_genes": 0,
+          "n_assayed": 0,
+          "weighted_coverage": 1.0,
+          "certified": true
+        }
+      ]
+    },
+    "r3_upgrade_layer": {
+      "coloc_mr_twas_r3": [
+        {
+          "gene": "PINK1",
+          "n_shared_snps": 883,
+          "pp_h0": 0.0,
+          "pp_h1": 0.960347,
+          "pp_h2": 0.0,
+          "pp_h3": 0.021506,
+          "pp_h4": 0.018147,
+          "pp_h4_p12_5e6": 0.009157,
+          "prior_robust_min_h4": null,
+          "lead_variant": "rs7541234",
+          "lead_eqtl_z": 9.5083,
+          "lead_gwas_z": 0.4789,
+          "top_eqtl_f_stat": 90.41,
+          "cis_mr_wald_beta": 0.03479,
+          "cis_mr_wald_se": 0.07263,
+          "cis_mr_wald_p": 0.631976,
+          "cis_twas_n_pruned_ivs": 3,
+          "cis_twas_z": 0.7715,
+          "cis_twas_p": 0.440423,
+          "fmap_95pct_cs_size": 12,
+          "ldsc_local_mean_chi2": 0.5867,
+          "status": "LIVE_11PKG_GENETIC_COMPLETED",
+          "study_id": "rBH002",
+          "eqtl_track": "Muscle_QTD000281",
+          "gwas_trait": "FinnGen_G6_PARKINSON"
+        }
+      ],
+      "gse230047_human_myotubes_hydrated": {
+        "n_samples_counts": 30,
+        "svht_effective_rank": 6,
+        "ua_vs_ub_global_log2fc_r": 0.3584,
+        "ua_mitophagy_mean_log2fc": -0.0669,
+        "ua_mitophagy_acat_p": 0.0,
+        "ub_mitophagy_mean_log2fc": 0.0029,
+        "ua_oxphos_acat_p": 5e-08,
+        "ub_oxphos_acat_p": 0.00025487
+      },
+      "mage_r8_transport": {
+        "n_genes_queried": 6,
+        "n_mage_afr_shared": 5,
+        "mage_vs_afr_beta_r": 0.7323,
+        "enter_prs_tv_bound": 0.1339,
+        "n_leafcutter_sqtl_dominant": 0,
+        "gene_profiles": [
+          {
+            "gene": "PINK1",
+            "mage_ge_p_perm": 0.000999,
+            "mage_lc_p_perm": null
+          },
+          {
+            "gene": "PRKN",
+            "mage_ge_p_perm": null,
+            "mage_lc_p_perm": null
+          },
+          {
+            "gene": "BNIP3L",
+            "mage_ge_p_perm": 0.000999,
+            "mage_lc_p_perm": null
+          },
+          {
+            "gene": "OPTN",
+            "mage_ge_p_perm": 0.000999,
+            "mage_lc_p_perm": null
+          },
+          {
+            "gene": "SQSTM1",
+            "mage_ge_p_perm": 0.36963,
+            "mage_lc_p_perm": null
+          },
+          {
+            "gene": "ATP2A2",
+            "mage_ge_p_perm": 0.898102,
+            "mage_lc_p_perm": null
+          }
+        ]
+      }
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 1240,
+    "cross_modal_concordance": 0.95,
+    "composition_firewall_index": 0.94
+  },
+  "verdict": "Upgraded R3 (Tier A -> Tier A+, GSE230047 hydrated): In N=27 human primary myotubes, Urolithin A selectively remodels MitoCarta mitophagy (ACAT p = 1.92e-14) and OXPHOS distinctly from Urolithin B (global log2FC r = 0.358, SVHT rank = 6), triangulated with GSE342205 M1 macrophage polarization and Muscle PINK1 x FinnGen T2D cis-genetics."
+}

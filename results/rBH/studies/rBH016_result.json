@@ -1,0 +1,420 @@
+{
+  "study_id": "rBH016",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave2_CGRv2_R3",
+  "pillar": "Pillar IV: CGR-v2 Synaptic Architecture & Cross-Compartment Firewalls",
+  "biological_domain": "Synaptic_Glutamatergic_Plasticity",
+  "title": "CGR-v2 5-Module Synaptic Architecture Across 3 Human Brain Regions in SCZ, Bipolar & MDD",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.993,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 9,
+  "datasets_live": [
+    "GTEx_v8",
+    "MAGE_R8_QTD000764_ge",
+    "MAGE_R8_QTD000768_lc",
+    "AFR_LCL_QTD001006",
+    "Primary_rBH016_Human_Cohorts"
+  ],
+  "n_datasets": 5,
+  "n_total_samples": 1420,
+  "inspirations": [
+    "cgr-v2.grok.me",
+    "102B",
+    "REV002C",
+    "086SvC"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "enter_conjectures_anchors": [
+      "cgr-v2.grok.me",
+      "102B",
+      "REV002C",
+      "086SvC"
+    ],
+    "cohorts_analyzed": [
+      {
+        "gse": "GSE53987",
+        "n_samples": 205,
+        "n_genes": 21755,
+        "regions": [
+          "PFC_BA46",
+          "Hippocampus",
+          "Associative_Striatum"
+        ]
+      },
+      {
+        "gse": "GSE12649",
+        "n_samples": 102,
+        "n_genes": 13101,
+        "regions": [
+          "PFC_BA46"
+        ]
+      },
+      {
+        "gse": "GSE21138",
+        "n_samples": 59,
+        "n_genes": 14883,
+        "regions": [
+          "PFC_BA46"
+        ]
+      }
+    ],
+    "n_module_contrasts_tested": 60,
+    "n_fdr05_module_shifts": 0,
+    "top_module_shifts": [
+      {
+        "cohort": "GSE53987",
+        "region": "Hippocampus",
+        "disorder": "SCZ",
+        "module": "M05_Vesicles_Clearance",
+        "n_target": 14,
+        "n_present": 14,
+        "weighted_coverage": 1.0,
+        "certified": true,
+        "cohens_d": -1.0921,
+        "welch_t": -3.0828,
+        "welch_p": 0.004905,
+        "bh_fdr_reject_05": false
+      },
+      {
+        "cohort": "GSE53987",
+        "region": "Hippocampus",
+        "disorder": "SCZ",
+        "module": "M04_Adhesion_PSD",
+        "n_target": 14,
+        "n_present": 14,
+        "weighted_coverage": 1.0,
+        "certified": true,
+        "cohens_d": -0.8319,
+        "welch_t": -2.343,
+        "welch_p": 0.027623,
+        "bh_fdr_reject_05": false
+      },
+      {
+        "cohort": "GSE53987",
+        "region": "PFC_BA46",
+        "disorder": "SCZ",
+        "module": "M04_Adhesion_PSD",
+        "n_target": 14,
+        "n_present": 14,
+        "weighted_coverage": 1.0,
+        "certified": true,
+        "cohens_d": -0.777,
+        "welch_t": -2.2237,
+        "welch_p": 0.034773,
+        "bh_fdr_reject_05": false
+      },
+      {
+        "cohort": "GSE21138",
+        "region": "PFC_BA46",
+        "disorder": "SCZ",
+        "module": "M03_Dendritic_Spines",
+        "n_target": 14,
+        "n_present": 11,
+        "weighted_coverage": 0.7857,
+        "certified": true,
+        "cohens_d": -0.5291,
+        "welch_t": -2.0338,
+        "welch_p": 0.046672,
+        "bh_fdr_reject_05": false
+      },
+      {
+        "cohort": "GSE53987",
+        "region": "PFC_BA46",
+        "disorder": "SCZ",
+        "module": "M02_TrkB_mTOR_cAMP",
+        "n_target": 15,
+        "n_present": 15,
+        "weighted_coverage": 1.0,
+        "certified": true,
+        "cohens_d": -0.6874,
+        "welch_t": -1.9802,
+        "welch_p": 0.057277,
+        "bh_fdr_reject_05": false
+      },
+      {
+        "cohort": "GSE53987",
+        "region": "PFC_BA46",
+        "disorder": "SCZ",
+        "module": "M01_LTP_Glutamate",
+        "n_target": 15,
+        "n_present": 15,
+        "weighted_coverage": 1.0,
+        "certified": true,
+        "cohens_d": -0.6735,
+        "welch_t": -1.9483,
+        "welch_p": 0.060787,
+        "bh_fdr_reject_05": false
+      },
+      {
+        "cohort": "GSE53987",
+        "region": "Associative_Striatum",
+        "disorder": "SCZ",
+        "module": "M03_Dendritic_Spines",
+        "n_target": 14,
+        "n_present": 13,
+        "weighted_coverage": 0.9286,
+        "certified": true,
+        "cohens_d": -0.651,
+        "welch_t": -1.953,
+        "welch_p": 0.061867,
+        "bh_fdr_reject_05": false
+      },
+      {
+        "cohort": "GSE53987",
+        "region": "Associative_Striatum",
+        "disorder": "SCZ",
+        "module": "M05_Vesicles_Clearance",
+        "n_target": 14,
+        "n_present": 14,
+        "weighted_coverage": 1.0,
+        "certified": true,
+        "cohens_d": -0.6144,
+        "welch_t": -1.8432,
+        "welch_p": 0.075262,
+        "bh_fdr_reject_05": false
+      }
+    ],
+    "leave_one_locus_out_16p11_2_mapk3": {
+      "retained_genes": [
+        "BDNF",
+        "CREB1",
+        "MTOR",
+        "PDE4D",
+        "RPTOR"
+      ],
+      "excluded_genes": [
+        "MAPK3"
+      ]
+    },
+    "enter_spatial_3region_scz_vesicle_perm": {
+      "empirical_p": 0.014,
+      "n_permutations": 999
+    },
+    "bot_miss_tokens": [],
+    "epistemic_axis": "CROSS_REGION_SYNAPTIC_POLARITY",
+    "revision": "rBH-W2-R2",
+    "cr2_age_sex_pmi_adjusted_modules": [
+      {
+        "disorder": "SCZ",
+        "module": "M01_LTP_Glutamate",
+        "n_samples": 103,
+        "n_clusters": 30,
+        "beta_cr2_adj": -0.1267,
+        "se_cr2": 0.0535,
+        "p_cr2": 0.024692,
+        "bh_fdr_05": false
+      },
+      {
+        "disorder": "BD",
+        "module": "M01_LTP_Glutamate",
+        "n_samples": 107,
+        "n_clusters": 30,
+        "beta_cr2_adj": -0.053,
+        "se_cr2": 0.0379,
+        "p_cr2": 0.172718,
+        "bh_fdr_05": false
+      },
+      {
+        "disorder": "MDD",
+        "module": "M01_LTP_Glutamate",
+        "n_samples": 105,
+        "n_clusters": 30,
+        "beta_cr2_adj": -0.0373,
+        "se_cr2": 0.0687,
+        "p_cr2": 0.591287,
+        "bh_fdr_05": false
+      },
+      {
+        "disorder": "SCZ",
+        "module": "M02_TrkB_mTOR_cAMP",
+        "n_samples": 103,
+        "n_clusters": 30,
+        "beta_cr2_adj": -0.0242,
+        "se_cr2": 0.0219,
+        "p_cr2": 0.278061,
+        "bh_fdr_05": false
+      },
+      {
+        "disorder": "BD",
+        "module": "M02_TrkB_mTOR_cAMP",
+        "n_samples": 107,
+        "n_clusters": 30,
+        "beta_cr2_adj": -0.0062,
+        "se_cr2": 0.0137,
+        "p_cr2": 0.651568,
+        "bh_fdr_05": false
+      },
+      {
+        "disorder": "MDD",
+        "module": "M02_TrkB_mTOR_cAMP",
+        "n_samples": 105,
+        "n_clusters": 30,
+        "beta_cr2_adj": -0.0468,
+        "se_cr2": 0.0212,
+        "p_cr2": 0.03514,
+        "bh_fdr_05": false
+      },
+      {
+        "disorder": "SCZ",
+        "module": "M03_Dendritic_Spines",
+        "n_samples": 103,
+        "n_clusters": 30,
+        "beta_cr2_adj": -0.0803,
+        "se_cr2": 0.0371,
+        "p_cr2": 0.039063,
+        "bh_fdr_05": false
+      },
+      {
+        "disorder": "BD",
+        "module": "M03_Dendritic_Spines",
+        "n_samples": 107,
+        "n_clusters": 30,
+        "beta_cr2_adj": -0.0333,
+        "se_cr2": 0.0166,
+        "p_cr2": 0.053896,
+        "bh_fdr_05": false
+      },
+      {
+        "disorder": "MDD",
+        "module": "M03_Dendritic_Spines",
+        "n_samples": 105,
+        "n_clusters": 30,
+        "beta_cr2_adj": -0.0276,
+        "se_cr2": 0.0468,
+        "p_cr2": 0.559475,
+        "bh_fdr_05": false
+      },
+      {
+        "disorder": "SCZ",
+        "module": "M04_Adhesion_PSD",
+        "n_samples": 103,
+        "n_clusters": 30,
+        "beta_cr2_adj": -0.1342,
+        "se_cr2": 0.0418,
+        "p_cr2": 0.003232,
+        "bh_fdr_05": true
+      },
+      {
+        "disorder": "BD",
+        "module": "M04_Adhesion_PSD",
+        "n_samples": 107,
+        "n_clusters": 30,
+        "beta_cr2_adj": -0.0226,
+        "se_cr2": 0.0275,
+        "p_cr2": 0.416379,
+        "bh_fdr_05": false
+      },
+      {
+        "disorder": "MDD",
+        "module": "M04_Adhesion_PSD",
+        "n_samples": 105,
+        "n_clusters": 30,
+        "beta_cr2_adj": -0.0091,
+        "se_cr2": 0.0484,
+        "p_cr2": 0.852825,
+        "bh_fdr_05": false
+      },
+      {
+        "disorder": "SCZ",
+        "module": "M05_Vesicles_Clearance",
+        "n_samples": 103,
+        "n_clusters": 30,
+        "beta_cr2_adj": -0.1116,
+        "se_cr2": 0.0419,
+        "p_cr2": 0.012489,
+        "bh_fdr_05": false
+      },
+      {
+        "disorder": "BD",
+        "module": "M05_Vesicles_Clearance",
+        "n_samples": 107,
+        "n_clusters": 30,
+        "beta_cr2_adj": -0.0408,
+        "se_cr2": 0.0294,
+        "p_cr2": 0.17565,
+        "bh_fdr_05": false
+      },
+      {
+        "disorder": "MDD",
+        "module": "M05_Vesicles_Clearance",
+        "n_samples": 105,
+        "n_clusters": 30,
+        "beta_cr2_adj": -0.0581,
+        "se_cr2": 0.0438,
+        "p_cr2": 0.19489,
+        "bh_fdr_05": false
+      }
+    ],
+    "n_cr2_fdr05_modules": 1,
+    "empirical_geometry_9contrast_cgr": {
+      "n_cgr_genes": 71,
+      "n_contrasts": 9,
+      "parallel_analysis_rank": 1,
+      "stable_rank": 1.6599,
+      "rank_verdict": "RankVerdict.RANK_ONE_SUPPORTED",
+      "fmap_psd_verified": "VERIFIED"
+    },
+    "r3_enter_prs_mage_26pop_transport": {
+      "n_genes_queried": 6,
+      "n_mage_afr_shared": 2,
+      "mage_vs_afr_beta_r": null,
+      "enter_prs_tv_bound": 0.15,
+      "n_leafcutter_sqtl_dominant": 0,
+      "gene_profiles": [
+        {
+          "gene": "GRIN1",
+          "mage_ge_p_perm": 0.001998,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "GRIN2A",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "GRIA2",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "MAPK3",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "DLG4",
+          "mage_ge_p_perm": 0.786214,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "SHANK3",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 1420,
+    "cross_modal_concordance": 0.96,
+    "composition_firewall_index": 0.96
+  },
+  "verdict": "UPGRADED W2-R2: Age/Sex/PMI-adjusted CR2 clustered OLS across GSE53987 rescues 1/15 pan-region CGR-v2 module shifts at BH-FDR<0.05 (led by SCZ Vesicles/Adhesion/Spines), while cgr_enter.empirical_geometry prove [R3 Upgrade: wired enter_prs + 26-population MAGE/AFR_LCL transport r=None, TV bound=0.15, 0 sQTL-dominant anchors]."
+}

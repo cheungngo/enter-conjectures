@@ -1,5 +1,5 @@
 # Gene Context Pack: C9orf72 (`GENE:C9orf72`)
-- Studies: 13 | Suites: 7
+- Studies: 14 | Suites: 8
 
 ## Claims
 - `CLM-110DvB-000` (110DvB/110D): REPORTS_PRIMARY_FINDING `{'summary': 'B_TRANSCRIPTIONAL_IMBALANCE_SUPPORTED_STAGE1 (Rigor=A, bot_MISS=3)', 'title': 'C9orf72 Neuron-Glia Divergence and Stress-Reserve Imbalance'}` [dir=DIRECTION_UNSPECIFIED, grade=C, ceiling=Observational public-cohort inference]

@@ -1,7 +1,7 @@
 # GENE Dossier: CCDC71L
 
 - **Canonical ID:** `GENE:CCDC71L`
-- **Studies:** 14 | **Suites:** 8
+- **Studies:** 15 | **Suites:** 9
 
 ## Linked Atomic Claims
 - `CLM-083DvA-000` (`083DvA` / `083D`): REPORTS_PRIMARY_FINDING `{'summary': '24/24 unit tests PASS; Python 3.14 tarfile guard & strict RFC 8259 JSON applied; Colab-bound multi-GB GWAS/LD execution.', 'title': 'Causal Fine-Mapping, 7q22.3 rs12705390/CCDC71L Deep Battery, Multi-GWAS HyPrColoc & SMR-HEIDI'}`

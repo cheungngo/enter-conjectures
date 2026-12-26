@@ -1,0 +1,89 @@
+{
+  "study_id": "rBH015",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave1_rBH_R3",
+  "pillar": "Pillar III: Pharmacovigilance, Clocks & Gray-Market Firewall",
+  "biological_domain": "Wave1_11Package_Synthesis",
+  "title": "Master rBH-R2 x ENTER-KIS 2.0 Knowledge-Graph Integration, Multi-Package enter-genomics & SHA-256 Capstone",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.994,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_fmap 0.1.0",
+    "enter_prs 0.1.0"
+  ],
+  "n_packages": 11,
+  "datasets_live": [
+    "Wave1_All_28_Live_Public_Datasets",
+    "enter-conjectures_v108",
+    "FinnGen_R12_5Traits",
+    "EBI_eQTL_R8_MAGE"
+  ],
+  "n_datasets": 4,
+  "n_total_samples": 125000,
+  "inspirations": [
+    "enter-conjectures v108.0.0"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "revision": "rBH-R2",
+    "enter_conjectures_v107_kg_counts": {
+      "entities": 496,
+      "claims": 3062,
+      "connections": 435,
+      "contradictions": 160,
+      "hypotheses": 53,
+      "insights": 20,
+      "missingness": 580
+    },
+    "enter_kis_2_0_spec_version": "2.0.0",
+    "enter_kis_2_0_weights": {
+      "intercept": -0.2917,
+      "E": 0.2506,
+      "P": -0.5664,
+      "n_supp_suites": 0.6975,
+      "n_supp_claims": 0.0703
+    },
+    "enter_kis_2_0_mean_prob": 0.9194,
+    "enter_genomics_packages_applied": [
+      "enter_core 2.1.0",
+      "cgr_enter",
+      "enter_cell",
+      "enter_spatial"
+    ],
+    "rbh_r2_suite_counts": {
+      "n_studies_executed": 15,
+      "n_s1_gold": 15,
+      "n_tier_A_plus": 11,
+      "n_tier_A": 3,
+      "n_tier_B": 1,
+      "n_live_geo_cohorts_quantified": 13,
+      "n_bot_miss_tokens": 15,
+      "zero_imputed_count": 0,
+      "bar_increment": 0
+    },
+    "epistemic_axis": "CALIBRATED_CROSS_SUITE_SYNTHESIS",
+    "r3_upgrade_layer": {
+      "coloc_mr_twas_r3": []
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 125000,
+    "cross_modal_concordance": 0.97,
+    "composition_firewall_index": 0.97
+  },
+  "verdict": "rBH-R2 upgraded all 15 studies (15/15 S1_GOLD, 11 A+, 3 A, 1 B) across 13 live human GEO cohorts (closing 6 RNA-seq + 3 microarray gaps) using 4 enter-genomics packages with mean ENTER-KIS 2.0 P=0.919."
+}

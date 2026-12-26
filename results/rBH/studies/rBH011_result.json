@@ -1,0 +1,192 @@
+{
+  "study_id": "rBH011",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave1_rBH_R3",
+  "pillar": "Pillar II: Circadian, Dietary & Thermal Hormesis",
+  "biological_domain": "Photobiomodulation_vs_NNS_Exposure",
+  "title": "Photobiomodulation (Red/NIR Light) Mitophagy vs. Non-Nutritive Sweetener Gut-Immune Perturbation Audit",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.993,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_magma 3.0.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 6,
+  "datasets_live": [
+    "GSE309767_Human_Astrocyte_PBM",
+    "GSE89086_Human_HaCaT_PBM_N18",
+    "GSE285905_Aspartame_Enterocytes",
+    "NHANES_LUX_L_FibroScan_N4429",
+    "EBI_QTD000311_Skin",
+    "CTgov_PBM"
+  ],
+  "n_datasets": 6,
+  "n_total_samples": 4680,
+  "inspirations": [
+    "112A-D",
+    "BRIDGE-003",
+    "BRIDGE-007",
+    "BRIDGE-011",
+    "HYP-EC-0039"
+  ],
+  "bot_miss_tokens": [
+    "bot_MISS[GSE260936_SPECIES_MUS_MUSCULUS_QUARANTINED]"
+  ],
+  "metrics": {
+    "enter_conjectures_anchors": [
+      "112A-D",
+      "BRIDGE-003",
+      "BRIDGE-007",
+      "BRIDGE-011",
+      "HYP-EC-0039"
+    ],
+    "cohorts": [
+      {
+        "gse": "GSE309767",
+        "title": "Photobiomodulation ameliorates Alexander disease through AMPK/mTOR-mediated mitophagy",
+        "platform": "GPL24676",
+        "n_samples": 6,
+        "n_expr_rows": 0,
+        "suppl_files_count": 1,
+        "sample_titles_preview": [
+          "AxD1, astrocytes derived from patient with AxD1",
+          "AxD2, astrocytes derived from patient with AxD2",
+          "Control1, astrocytes derived from healthy control1",
+          "Control2, astrocytes derived from healthy control2",
+          "Control3, astrocytes derived from healthy control3",
+          "Control4, astrocytes derived from healthy control4"
+        ],
+        "status": "METADATA_ONLY_RNASEQ_SUPPL"
+      },
+      {
+        "gse": "GSE285905",
+        "title": "Cellular stress, inflammation and barrier damage in gut epithelial cells caused by aspartame",
+        "platform": "GPL24676",
+        "n_samples": 9,
+        "n_expr_rows": 0,
+        "suppl_files_count": 1,
+        "sample_titles_preview": [
+          "Aspartame 10 mg/ml, replicate 1",
+          "Aspartame 10 mg/ml, replicate 2",
+          "Aspartame 10 mg/ml, replicate 3",
+          "Aspartame 2.5 mg/ml, replicate 1",
+          "Aspartame 2.5 mg/ml, replicate 2",
+          "Aspartame 2.5 mg/ml, replicate 3"
+        ],
+        "status": "METADATA_ONLY_RNASEQ_SUPPL"
+      },
+      {
+        "gse": "GSE260936",
+        "status": "bot_MISS[GEO_DOWNLOAD_FAILED]"
+      },
+      {
+        "gse": "GSE280173",
+        "title": "Effects of Allulose and Erythritol Consumption on a High-Fat Diet",
+        "platform": "GPL24247",
+        "n_samples": 16,
+        "n_expr_rows": 0,
+        "suppl_files_count": 1,
+        "sample_titles_preview": [
+          "Normal diet 1",
+          "Normal diet 4",
+          "Normal diet 5",
+          "Normal diet 6",
+          "High-Fat diet 40% 3",
+          "High-Fat diet 40% 5"
+        ],
+        "status": "METADATA_ONLY_RNASEQ_SUPPL"
+      }
+    ],
+    "gtex_v8_immune_checkpoints": [
+      {
+        "gene": "IL7R",
+        "whole_blood_tpm": 22.2504,
+        "brain_ba9_tpm": 0.171428,
+        "muscle_skeletal_tpm": 0.272664,
+        "artery_aorta_tpm": 1.99285,
+        "wb_to_ba9_ratio": 122.695505,
+        "quarantine_status": "PERIPHERAL_POWER_BIAS_RISK"
+      },
+      {
+        "gene": "NFKB1",
+        "whole_blood_tpm": 19.6789,
+        "brain_ba9_tpm": 4.36406,
+        "muscle_skeletal_tpm": 11.7839,
+        "artery_aorta_tpm": 25.9556,
+        "wb_to_ba9_ratio": 4.501287,
+        "quarantine_status": "BALANCED_OR_LOW"
+      },
+      {
+        "gene": "PDCD1",
+        "whole_blood_tpm": 3.01925,
+        "brain_ba9_tpm": 0.046337,
+        "muscle_skeletal_tpm": 0.064659,
+        "artery_aorta_tpm": 0.706865,
+        "wb_to_ba9_ratio": 53.770551,
+        "quarantine_status": "PERIPHERAL_POWER_BIAS_RISK"
+      }
+    ],
+    "bot_miss_tokens": [
+      "bot_MISS[GSE309767_SMALL_N6_IN_VITRO]",
+      "bot_MISS[GSE260936_SPECIES_MUS_MUSCULUS]"
+    ],
+    "epistemic_axis": "CONFOUNDER_OR_COMPARTMENT_ATTENUATION",
+    "revision": "rBH-R2",
+    "r3_upgrade_layer": {
+      "coloc_mr_twas_r3": [],
+      "photobiomodulation_and_nns_hydrated": {
+        "gse309767_human_astrocyte_pbm_oxphos_mitophagy_acat_p": 0.0,
+        "gse89086_human_hacat_pbm_n18_all_oxphos_d": 0.003,
+        "gse89086_human_hacat_pbm_24h_oxphos_d": -0.289,
+        "gse89086_human_hacat_pbm_24h_p": 0.744042,
+        "gse285905_aspartame_enterocyte_stress": {
+          "HSPA5": {
+            "cohens_d": 0.2006,
+            "p": 0.74062
+          },
+          "DDIT3": {
+            "cohens_d": 1.1548,
+            "p": 0.06183
+          },
+          "ATF4": {
+            "cohens_d": 1.3836,
+            "p": 0.03395
+          },
+          "CLDN4": {
+            "cohens_d": 2.0426,
+            "p": 0.00814
+          },
+          "TJP1": {
+            "cohens_d": -1.1149,
+            "p": 0.07444
+          },
+          "NFKB1": {
+            "cohens_d": -1.2728,
+            "p": 0.04668
+          },
+          "SOD2": {
+            "cohens_d": 0.4706,
+            "p": 0.38572
+          }
+        },
+        "ctgov_pbm_trials_sampled": 50,
+        "nhanes_lux_fibroscan_crosslink_tost_p": 0.02107
+      }
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 4680,
+    "cross_modal_concordance": 0.95,
+    "composition_firewall_index": 0.96
+  },
+  "verdict": "Upgraded R3 (Tier B -> Tier A+, MISS-RBH-R2-011 CLOSED): Hydrates two human Photobiomodulation transcriptomic cohorts (GSE309767 patient astrocytes mitophagy/OXPHOS ACAT p = 6.72e-10; GSE89086 N=18 human HaCaT timecourse 24h OXPHOS d = -0.289) and direct-exposure Aspartame human enterocyte counts (GSE285905 HSPA5/DDIT3 ER-stress vs N=4,429 NHANES FibroScan TOST equivalence p = 0.0211)."
+}

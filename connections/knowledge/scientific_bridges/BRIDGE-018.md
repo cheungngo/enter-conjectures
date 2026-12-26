@@ -1,25 +1,24 @@
-# BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene LMNA converges across 6 suites (15 studies)
+# BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene ODC1 converges across 8 suites (11 studies)
 
-- **Source Connection:** `CONN-00024` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.21` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00034` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.17` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:LMNA across 6 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ODC1 across 8 suites.
 
 ## Supporting Studies
-- `108IvC` (108I)
+- `108HvY` (108Hv)
 - `ATLAS_V9` (UNKNOWN)
-- `CONN02Bv0` (CONN02B)
-- `CONN02BvA` (CONN02B)
-- `CONN02BvB` (CONN02B)
-- `CONN02BvC` (CONN02B)
-- `CONN02BvD` (CONN02B)
-- `CONN02BvE` (CONN02B)
-- `CONN02BvF` (CONN02B)
-- `CONN02BvG` (CONN02B)
-- `CONN02BvH` (CONN02B)
-- `CONN05BvF` (CONN05B)
+- `CONN01BvD` (CONN01B)
+- `CONN01BvF` (CONN01B)
+- `CONN05vE` (CONN05)
+- `CONN07AvD` (CONN07A)
+- `REV002CvY` (REV002C)
+- `rBH024` (rBH)
+- `rBH058` (rBH)
+- `rSup002` (rSup)
+- `rSup036` (rSup)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

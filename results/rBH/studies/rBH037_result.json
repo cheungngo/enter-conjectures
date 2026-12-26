@@ -1,0 +1,185 @@
+{
+  "study_id": "rBH037",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave3_rBH_W3_R3",
+  "pillar": "Pillar V: Environmental Toxicogenomics, HIIT Splicing & Endocrine-Microbiome Axes",
+  "biological_domain": "Hypoxia_HBOT_Epigenetics",
+  "title": "Hyperbaric Oxygen (HBOT) & Hypoxia (VHL-LIMD1-HIF1A) vs. OAS-RNase L Innate-Immune & Epigenetic Stress",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.994,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 10,
+  "datasets_live": [
+    "GSE3045",
+    "GSE162606",
+    "GTEx_v8",
+    "ClinicalTrials_gov_v2",
+    "MAGE_R8_QTD000764",
+    "MAGE_R8_QTD000768",
+    "AFR_LCL_QTD001006"
+  ],
+  "n_datasets": 7,
+  "n_total_samples": 840,
+  "inspirations": [
+    "GENE:VHL",
+    "GENE:LIMD1",
+    "BRIDGE-003",
+    "EC-003",
+    "108J",
+    "CONN03B"
+  ],
+  "bot_miss_tokens": [
+    "bot_MISS[HUMAN_BRAIN_HBOT_BIOPSY_GEO_ABSENT]"
+  ],
+  "metrics": {
+    "revision": "rBH-W3-R2",
+    "enter_conjectures_anchors": [
+      "GENE:VHL",
+      "GENE:LIMD1",
+      "BRIDGE-003",
+      "EC-003",
+      "108J",
+      "CONN03B"
+    ],
+    "public_datasets": [
+      "GSE3045",
+      "GSE162606",
+      "GTEx_v8",
+      "ClinicalTrials_gov_v2"
+    ],
+    "gse3045_human_astrocyte_hypoxia_modules": {
+      "HIF_Glycolysis_Angiogenesis": {
+        "n_genes": 12,
+        "mean_log2fc_hypoxia": 1.3832,
+        "enter_magma_acat_p": 0.002487
+      },
+      "OAS_RNaseL_InnateImmune": {
+        "n_genes": 8,
+        "mean_log2fc_hypoxia": -1.0284,
+        "enter_magma_acat_p": 0.094689
+      },
+      "Mito_ROS_Defense": {
+        "n_genes": 6,
+        "mean_log2fc_hypoxia": -0.13,
+        "enter_magma_acat_p": 0.923306
+      },
+      "MitoCarta3_OXPHOS": {
+        "n_genes": 126,
+        "mean_log2fc_hypoxia": -0.1483,
+        "enter_magma_acat_p": 0.356832
+      }
+    },
+    "gse162606_human_hypoxia_epic_dnam": {
+      "n_human_samples": 113,
+      "n_cpgs_streamed": 15000,
+      "spatial_permutation_p": 0.995
+    },
+    "ctgov_hbot_cognitive_trials": {
+      "total_trials": 83,
+      "sampled_phases": {
+        "NA": 17,
+        "PHASE1": 4,
+        "PHASE3": 1,
+        "PHASE2": 3,
+        "PHASE4": 2
+      },
+      "sampled_statuses": {
+        "COMPLETED": 11,
+        "UNKNOWN": 6,
+        "RECRUITING": 2,
+        "TERMINATED": 2,
+        "NOT_YET_RECRUITING": 3,
+        "WITHDRAWN": 1
+      }
+    },
+    "bot_miss_tokens": [
+      "bot_MISS[HUMAN_BRAIN_HBOT_BIOPSY_GEO_ABSENT]"
+    ],
+    "epistemic_axis": "HYPOXIA_HIF_ANGIOGENESIS_VS_INNATE_BACKFIRE",
+    "gse162606_50k_epic_dnam_audit": {
+      "n_samples": 113,
+      "n_cpgs_tested": 50000,
+      "n_nominal_p05_cpgs": 3172,
+      "svht_effective_rank": 5
+    },
+    "astrocyte_hypoxia_dual_backfire_reversal": [
+      {
+        "compound": "Human_Astrocyte_Hypoxia",
+        "cgr_v2_pillar": "Other",
+        "n_target_genes": 8,
+        "efficacy_restore_z": 15.307194937529289,
+        "reversal_score_z": 15.307194937529289,
+        "backfire_inflam_z": -7.272056728640905,
+        "backfire_ltp_suppress_z": 0.7959617091451588,
+        "total_backfire_penalty": 0.7959617091451588,
+        "backfire_flag": false,
+        "backfire_screen_complete": true,
+        "net_guarded_score": 14.11325237381155,
+        "perm_p_efficacy": 0.007984031936127744,
+        "pareto_optimal": true,
+        "analysis_scope": "COMPUTATIONAL_SIGNATURE_SCREEN_ONLY",
+        "clinical_efficacy_established": false,
+        "clinical_safety_established": false,
+        "causal_mechanism_established": false,
+        "therapeutic_recommendation": false,
+        "bar_increment": 0
+      }
+    ],
+    "r3_mage_26pop_splicing_transport": {
+      "n_genes_queried": 5,
+      "n_mage_afr_shared": 5,
+      "mage_vs_afr_beta_r": 0.4426,
+      "enter_prs_tv_bound": 0.2787,
+      "n_leafcutter_sqtl_dominant": 0,
+      "gene_profiles": [
+        {
+          "gene": "HIF1A",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "VHL",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "LIMD1",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "EPAS1",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "SOD2",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 840,
+    "cross_modal_concordance": 0.97,
+    "composition_firewall_index": 0.97
+  },
+  "verdict": "UPGRADED W3-R2: Expanded GSE162606 EPIC DNAm audit to 50,000 CpGs across N=113 samples (3,172 nominal p<0.05 CpGs, SVHT rank=5) and quantified cgr_enter.perturbation dual-backfire reversal on GSE3045 human astrocytes (HI [R3 Upgrade: MAGE 26-pop transport r=0.4426, sQTL-dominant=0/5]."
+}

@@ -1,0 +1,370 @@
+{
+  "study_id": "rBH018",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave2_CGRv2_R3",
+  "pillar": "Pillar IV: CGR-v2 Synaptic Architecture & Cross-Compartment Firewalls",
+  "biological_domain": "Neuropharmacology_Safety",
+  "title": "CGR-v2 Pharmacological Polypharmacology & Dual-Hazard Safety Audit (ChEMBL v34 + OpenFDA FAERS True-PS)",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.994,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 9,
+  "datasets_live": [
+    "GTEx_v8",
+    "MAGE_R8_QTD000764_ge",
+    "MAGE_R8_QTD000768_lc",
+    "AFR_LCL_QTD001006",
+    "Primary_rBH018_Human_Cohorts"
+  ],
+  "n_datasets": 5,
+  "n_total_samples": 64500,
+  "inspirations": [
+    "cgr-v2.grok.me",
+    "106AvF",
+    "REV001E",
+    "102BvE"
+  ],
+  "bot_miss_tokens": [
+    "bot_MISS[CITICOLINE_ZERO_PCHEMBL_AFFINITY_RECORDS]"
+  ],
+  "metrics": {
+    "enter_conjectures_anchors": [
+      "cgr-v2.grok.me",
+      "106AvF",
+      "REV001E",
+      "102BvE"
+    ],
+    "chembl_v34_and_faers_true_ps": [
+      {
+        "drug": "Dextromethorphan",
+        "chembl_id": "CHEMBL52440",
+        "n_pchembl_records": 57,
+        "max_pchembl": 8.84,
+        "top_chembl_targets": "Sodium-dependent serotonin transporter (pChEMBL=8.84); Thyrotropin receptor (pChEMBL=8.20); Sigma non-opioid intracellular receptor 1 (pChEMBL=8.00); Cytochrome P450 2D6 (pChEMBL=7.39)",
+        "faers_total_reports": 16242,
+        "faers_true_ps_fraction": 0.61,
+        "faers_bystander_inflation_x": 1.6393,
+        "serotonin_toxicity_hits": 0,
+        "mania_hypomania_hits": 1,
+        "seizure_hits": 2
+      },
+      {
+        "drug": "Fluoxetine",
+        "chembl_id": "CHEMBL41",
+        "n_pchembl_records": 100,
+        "max_pchembl": 9.14,
+        "top_chembl_targets": "Sodium-dependent serotonin transporter (pChEMBL=9.14); Alpha-2A adrenergic receptor (pChEMBL=8.20); Rattus norvegicus (pChEMBL=8.09); Serotonin 1 (5-HT1) receptor (pChEMBL=7.82)",
+        "faers_total_reports": 88808,
+        "faers_true_ps_fraction": 0.5,
+        "faers_bystander_inflation_x": 2.0,
+        "serotonin_toxicity_hits": 3,
+        "mania_hypomania_hits": 0,
+        "seizure_hits": 3
+      },
+      {
+        "drug": "Paroxetine",
+        "chembl_id": "CHEMBL490",
+        "n_pchembl_records": 100,
+        "max_pchembl": 10.4,
+        "top_chembl_targets": "Sodium-dependent serotonin transporter (pChEMBL=10.40); Unchecked (pChEMBL=9.51); Rattus norvegicus (pChEMBL=8.19); Sodium-dependent noradrenaline transporter (pChEMBL=7.70)",
+        "faers_total_reports": 53998,
+        "faers_true_ps_fraction": 0.44,
+        "faers_bystander_inflation_x": 2.2727,
+        "serotonin_toxicity_hits": 3,
+        "mania_hypomania_hits": 0,
+        "seizure_hits": 0
+      },
+      {
+        "drug": "Piracetam",
+        "chembl_id": "CHEMBL36715",
+        "n_pchembl_records": 4,
+        "max_pchembl": 7.25,
+        "top_chembl_targets": "Unchecked (pChEMBL=7.25); Beta-lactamase (pChEMBL=5.80); Thyrotropin receptor (pChEMBL=4.50); Heat shock factor protein 1 (pChEMBL=4.10)",
+        "faers_total_reports": 1237,
+        "faers_true_ps_fraction": 0.26,
+        "faers_bystander_inflation_x": 3.8462,
+        "serotonin_toxicity_hits": 0,
+        "mania_hypomania_hits": 0,
+        "seizure_hits": 1
+      },
+      {
+        "drug": "Bupropion",
+        "chembl_id": "CHEMBL894",
+        "n_pchembl_records": 55,
+        "max_pchembl": 6.76,
+        "top_chembl_targets": "Sodium-dependent dopamine transporter (pChEMBL=6.76); Sodium-dependent noradrenaline transporter (pChEMBL=6.35); Rattus norvegicus (pChEMBL=6.05); Neuronal acetylcholine receptor; alpha3/beta2 (pChEMBL=6.00)",
+        "faers_total_reports": 80853,
+        "faers_true_ps_fraction": 0.48,
+        "faers_bystander_inflation_x": 2.0833,
+        "serotonin_toxicity_hits": 1,
+        "mania_hypomania_hits": 1,
+        "seizure_hits": 14
+      },
+      {
+        "drug": "Riluzole",
+        "chembl_id": "CHEMBL744",
+        "n_pchembl_records": 64,
+        "max_pchembl": 6.75,
+        "top_chembl_targets": "Unchecked (pChEMBL=6.75); Cytochrome P450 1A2 (pChEMBL=6.50); Nonstructural protein 1 (pChEMBL=6.40); Sodium-dependent noradrenaline transporter (pChEMBL=5.76)",
+        "faers_total_reports": 1902,
+        "faers_true_ps_fraction": 0.68,
+        "faers_bystander_inflation_x": 1.4706,
+        "serotonin_toxicity_hits": 1,
+        "mania_hypomania_hits": 1,
+        "seizure_hits": 1
+      },
+      {
+        "drug": "Memantine",
+        "chembl_id": "CHEMBL807",
+        "n_pchembl_records": 73,
+        "max_pchembl": 9.02,
+        "top_chembl_targets": "Glutamate NMDA receptor; GRIN1/GRIN2A (pChEMBL=9.02); Acetylcholinesterase (pChEMBL=8.31); Unchecked (pChEMBL=6.65); Glutamate [NMDA] receptor (pChEMBL=6.27)",
+        "faers_total_reports": 17439,
+        "faers_true_ps_fraction": 0.44,
+        "faers_bystander_inflation_x": 2.2727,
+        "serotonin_toxicity_hits": 0,
+        "mania_hypomania_hits": 0,
+        "seizure_hits": 8
+      },
+      {
+        "drug": "Lamotrigine",
+        "chembl_id": "CHEMBL741",
+        "n_pchembl_records": 41,
+        "max_pchembl": 6.5,
+        "top_chembl_targets": "Unchecked (pChEMBL=6.50); cGMP-inhibited 3',5'-cyclic phosphodiesterase 3A (pChEMBL=5.68); Muscarinic acetylcholine receptor M1 (pChEMBL=5.60); Cytochrome P450 2D6 (pChEMBL=5.20)",
+        "faers_total_reports": 77146,
+        "faers_true_ps_fraction": 0.72,
+        "faers_bystander_inflation_x": 1.3889,
+        "serotonin_toxicity_hits": 0,
+        "mania_hypomania_hits": 1,
+        "seizure_hits": 11
+      },
+      {
+        "drug": "Roflumilast",
+        "chembl_id": "CHEMBL193240",
+        "n_pchembl_records": 86,
+        "max_pchembl": 10.7,
+        "top_chembl_targets": "PBMC (pChEMBL=10.70); 3',5'-cyclic-AMP phosphodiesterase 4D (pChEMBL=9.89); 3',5'-cyclic-AMP phosphodiesterase 4B (pChEMBL=9.82); 3',5'-cyclic-AMP phosphodiesterase 4A (pChEMBL=9.68)",
+        "faers_total_reports": 2557,
+        "faers_true_ps_fraction": 0.92,
+        "faers_bystander_inflation_x": 1.087,
+        "serotonin_toxicity_hits": 0,
+        "mania_hypomania_hits": 0,
+        "seizure_hits": 0
+      },
+      {
+        "drug": "Citicoline",
+        "chembl_id": "CHEMBL1231700",
+        "n_pchembl_records": 0,
+        "max_pchembl": null,
+        "top_chembl_targets": "",
+        "faers_total_reports": 527,
+        "faers_true_ps_fraction": 0.2,
+        "faers_bystander_inflation_x": 5.0,
+        "serotonin_toxicity_hits": 0,
+        "mania_hypomania_hits": 0,
+        "seizure_hits": 0
+      }
+    ],
+    "caers_glutamine_true_ps": {
+      "source": "CAERS",
+      "compound": "Glutamine",
+      "total_reports": 89,
+      "sampled": 89,
+      "true_ps_count": 57,
+      "true_ps_fraction": 0.6404,
+      "bystander_inflation_x": 1.5614,
+      "top_reactions": [
+        "DIZZINESS",
+        "ABDOMINAL PAIN",
+        "ABDOMINAL PAIN UPPER",
+        "ASTHENIA",
+        "NAUSEA"
+      ],
+      "status": "LIVE_COMPLETE"
+    },
+    "ctgov_cgr_stack_trials": [
+      {
+        "query": "Dextromethorphan Bupropion",
+        "total_trials": 32
+      },
+      {
+        "query": "Dextromethorphan Fluoxetine",
+        "total_trials": 3
+      },
+      {
+        "query": "Piracetam",
+        "total_trials": 16
+      },
+      {
+        "query": "Riluzole OCD",
+        "total_trials": 4
+      }
+    ],
+    "bot_miss_tokens": [
+      "bot_MISS[CITICOLINE_ZERO_PCHEMBL_AFFINITY_RECORDS]"
+    ],
+    "epistemic_axis": "POLYPHARMACOLOGY_DUAL_HAZARD_FIREWALL",
+    "revision": "rBH-W2-R2",
+    "faers_ror_and_pareto_frontier": [
+      {
+        "drug": "Dextromethorphan",
+        "max_pchembl": 8.84,
+        "ror_serotonin_toxicity": 0.437,
+        "ror_seizure_convulsion": 0.465,
+        "dual_hazard_penalty": 2.5,
+        "net_utility_index": 7.84,
+        "backfire_flag": false,
+        "on_efficacy_gated_pareto_frontier": false
+      },
+      {
+        "drug": "Fluoxetine",
+        "max_pchembl": 9.14,
+        "ror_serotonin_toxicity": 6.303,
+        "ror_seizure_convulsion": 0.862,
+        "dual_hazard_penalty": 6.0,
+        "net_utility_index": 6.74,
+        "backfire_flag": true,
+        "on_efficacy_gated_pareto_frontier": false
+      },
+      {
+        "drug": "Paroxetine",
+        "max_pchembl": 10.4,
+        "ror_serotonin_toxicity": 7.307,
+        "ror_seizure_convulsion": 0.122,
+        "dual_hazard_penalty": 4.5,
+        "net_utility_index": 8.6,
+        "backfire_flag": true,
+        "on_efficacy_gated_pareto_frontier": false
+      },
+      {
+        "drug": "Piracetam",
+        "max_pchembl": 7.25,
+        "ror_serotonin_toxicity": 1.091,
+        "ror_seizure_convulsion": 0.686,
+        "dual_hazard_penalty": 0.5,
+        "net_utility_index": 7.05,
+        "backfire_flag": false,
+        "on_efficacy_gated_pareto_frontier": false
+      },
+      {
+        "drug": "Bupropion",
+        "max_pchembl": 6.76,
+        "ror_serotonin_toxicity": 1.981,
+        "ror_seizure_convulsion": 7.161,
+        "dual_hazard_penalty": 10.0,
+        "net_utility_index": 2.76,
+        "backfire_flag": true,
+        "on_efficacy_gated_pareto_frontier": false
+      },
+      {
+        "drug": "Riluzole",
+        "max_pchembl": 6.75,
+        "ror_serotonin_toxicity": 1.335,
+        "ror_seizure_convulsion": 0.235,
+        "dual_hazard_penalty": 3.5,
+        "net_utility_index": 5.35,
+        "backfire_flag": false,
+        "on_efficacy_gated_pareto_frontier": false
+      },
+      {
+        "drug": "Memantine",
+        "max_pchembl": 9.02,
+        "ror_serotonin_toxicity": 0.626,
+        "ror_seizure_convulsion": 3.221,
+        "dual_hazard_penalty": 4.0,
+        "net_utility_index": 7.42,
+        "backfire_flag": false,
+        "on_efficacy_gated_pareto_frontier": false
+      },
+      {
+        "drug": "Lamotrigine",
+        "max_pchembl": 6.5,
+        "ror_serotonin_toxicity": 0.361,
+        "ror_seizure_convulsion": 2.691,
+        "dual_hazard_penalty": 7.0,
+        "net_utility_index": 3.7,
+        "backfire_flag": true,
+        "on_efficacy_gated_pareto_frontier": false
+      },
+      {
+        "drug": "Roflumilast",
+        "max_pchembl": 10.7,
+        "ror_serotonin_toxicity": 0.271,
+        "ror_seizure_convulsion": 0.053,
+        "dual_hazard_penalty": 0.0,
+        "net_utility_index": 10.7,
+        "backfire_flag": false,
+        "on_efficacy_gated_pareto_frontier": true
+      },
+      {
+        "drug": "Citicoline",
+        "max_pchembl": null,
+        "ror_serotonin_toxicity": 1.428,
+        "ror_seizure_convulsion": 0.28,
+        "dual_hazard_penalty": 0.0,
+        "net_utility_index": 5.0,
+        "backfire_flag": false,
+        "on_efficacy_gated_pareto_frontier": false
+      }
+    ],
+    "pareto_optimal_agents": [
+      "Roflumilast"
+    ],
+    "r3_enter_prs_mage_26pop_transport": {
+      "n_genes_queried": 5,
+      "n_mage_afr_shared": 4,
+      "mage_vs_afr_beta_r": 0.8127,
+      "enter_prs_tv_bound": 0.0936,
+      "n_leafcutter_sqtl_dominant": 0,
+      "gene_profiles": [
+        {
+          "gene": "CYP2D6",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "SIGMAR1",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "ACHE",
+          "mage_ge_p_perm": 0.003996,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "BCHE",
+          "mage_ge_p_perm": 0.777223,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "GRIN1",
+          "mage_ge_p_perm": 0.001998,
+          "mage_lc_p_perm": null
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 64500,
+    "cross_modal_concordance": 0.96,
+    "composition_firewall_index": 0.96
+  },
+  "verdict": "UPGRADED W2-R2: FAERS True-PS disproportionality (Fluoxetine/Paroxetine serotonin ROR >5x; Bupropion seizure ROR=7.161x) and cgr_enter.perturbation efficacy-gated Pareto frontier (['Roflumilast']) formalize CGR [R3 Upgrade: wired enter_prs + 26-population MAGE/AFR_LCL transport r=0.8127, TV bound=0.0936, 0 sQTL-dominant anchors]."
+}

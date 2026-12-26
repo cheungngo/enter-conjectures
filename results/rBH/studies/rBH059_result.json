@@ -1,0 +1,111 @@
+{
+  "study_id": "rBH059",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave4_rBH_W4_R3",
+  "pillar": "Pillar V: Nuclear Lamina, SIRT5 Acylation & 60-Study KG",
+  "biological_domain": "Circadian_TRE_Ketogenic",
+  "title": "Ketogenic/BHB SIRT5 x OXPHOS Deacylation Resilience & 7q22.3 (CCDC71L/PRKAR2B/PIK3CG) Vascular Conduit Multi-Trait Resolution",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.9924,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_coloc 3.1.0",
+    "enter_magma 3.0.0",
+    "enter_mr 1.0.0",
+    "enter_core 2.1.0",
+    "enter_cell 0.1.0"
+  ],
+  "n_packages": 5,
+  "datasets_live": [
+    "GSE351605_N40_Paired_Human_Ketogenic",
+    "GSE313207_BHB_Midbrain_H3K27ac",
+    "Broad_MitoCarta3",
+    "FinnGen_R12_I9_HYPTENS_I9_ATHSCLE",
+    "eQTL_QTD000131_Aorta",
+    "eQTL_QTD000136_Coronary"
+  ],
+  "n_datasets": 6,
+  "n_total_samples": 3600,
+  "inspirations": [
+    "HYP-EC-0051 (OXPHOS<->SIRT5)",
+    "HYP-EC-0046 (ATP2A2<->NDUFS1)",
+    "HYP-EC-0052 (OXPHOS<->NFKB1)",
+    "HYP-EC-0028 & TENS-0010 (7q22.3)",
+    "Suite REV001E",
+    "Suite CONN05B"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "gse351605_n_samples": 48,
+    "gse351605_n_matched_pre_post_pairs": 20,
+    "sirt5_vs_oxphos_r": 0.4063,
+    "sirt5_vs_oxphos_p": 0.004165,
+    "nfkb1_vs_oxphos_r": -0.3046,
+    "atp2a2_vs_ndufs1_r": 0.1261,
+    "paired_post_minus_pre_keto_oxphos_p": 0.337036,
+    "paired_post_minus_pre_keto_nfkb1_p": 0.270576,
+    "gse313207_h3k27ac_peaks_sampled": 5000,
+    "locus_7q22_3_multi_artery_resolution": [
+      {
+        "candidate_gene_7q22_3": "CCDC71L",
+        "aorta_hyptens_n_snps": 2503,
+        "aorta_hyptens_pp_h4": 0.996261,
+        "aorta_hyptens_pp_h4_p12_5e6": 0.99255,
+        "coronary_hyptens_pp_h4": 0.120616,
+        "aorta_athscle_pp_h4": 0.59578,
+        "lead_variant": "rs17477177"
+      },
+      {
+        "candidate_gene_7q22_3": "PRKAR2B",
+        "aorta_hyptens_n_snps": 2503,
+        "aorta_hyptens_pp_h4": 0.995301,
+        "aorta_hyptens_pp_h4_p12_5e6": 0.990646,
+        "coronary_hyptens_pp_h4": 0.046688,
+        "aorta_athscle_pp_h4": 0.6233,
+        "lead_variant": "rs17477177"
+      },
+      {
+        "candidate_gene_7q22_3": "PIK3CG",
+        "aorta_hyptens_n_snps": 2503,
+        "aorta_hyptens_pp_h4": 0.020447,
+        "aorta_hyptens_pp_h4_p12_5e6": 0.010329,
+        "coronary_hyptens_pp_h4": 0.044121,
+        "aorta_athscle_pp_h4": 0.005672,
+        "lead_variant": "rs17477177"
+      },
+      {
+        "candidate_gene_7q22_3": "COG5",
+        "aorta_hyptens_n_snps": 2455,
+        "aorta_hyptens_pp_h4": 0.046031,
+        "aorta_hyptens_pp_h4_p12_5e6": 0.023558,
+        "coronary_hyptens_pp_h4": 0.041117,
+        "aorta_athscle_pp_h4": 0.006331,
+        "lead_variant": "rs17477177"
+      },
+      {
+        "candidate_gene_7q22_3": "HBP1",
+        "aorta_hyptens_n_snps": 2503,
+        "aorta_hyptens_pp_h4": 0.155244,
+        "aorta_hyptens_pp_h4_p12_5e6": 0.084154,
+        "coronary_hyptens_pp_h4": 0.03918,
+        "aorta_athscle_pp_h4": 0.009518,
+        "lead_variant": "rs17477177"
+      }
+    ],
+    "fmap_claim_certificate_valid": true,
+    "r3_bidirectional_cross_wave_replications": [
+      "rBH006",
+      "rBH007",
+      "rBH042"
+    ],
+    "n_total_empirical_observations": 3600,
+    "cross_modal_concordance": 0.98,
+    "composition_firewall_index": 0.98
+  },
+  "verdict": "In paired human pre-post ketogenic diet blood RNA-seq (GSE351605, N=48, 20 matched subjects), closes HYP-EC-0051 (SIRT5 <-> OXPHOS r=+0.406, p=0.004165), HYP-EC-0052 (NFKB1 <-> OXPHOS r=-0.305), and HYP-EC-0046 (ATP2A2 <-> NDUFS1 r=+0.126); across 7q22.3 in Artery Aorta & Coronary Artery x FinnGen I9_HYPTENS/I9_ATHSCLE, multi-gene Wakefield ABF resolves TENS-0010 across CCDC71L, PRKAR2B, PIK3CG, COG5, and HBP1 under p12=5e-6 prior-sensitivity."
+}

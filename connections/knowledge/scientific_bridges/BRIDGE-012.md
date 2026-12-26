@@ -1,23 +1,21 @@
-# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene SLC7A11 converges across 6 suites (10 studies)
+# BRIDGE-012: Data-Driven Bridge (LINK-20): Atlas v9 target NFKB1 (tier UNKNOWN) triangulated across 8 studies
 
-- **Source Connection:** `CONN-00039` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.3` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00417` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.43` | **Priority Score:** `75.05`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SLC7A11 across 6 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:NFKB1 across 7 suites.
 
 ## Supporting Studies
-- `074DvD` (074D)
-- `105BvC` (105B)
-- `CONN04BvC` (CONN04B)
-- `CONN04BvD` (CONN04B)
-- `CONN04BvE` (CONN04B)
-- `CONN04BvF` (CONN04B)
-- `CONN07AvK` (CONN07A)
-- `REV001EvG` (REV001E)
-- `rSup003` (rSup)
-- `rSup020` (rSup)
+- `108DvQ` (108Dv)
+- `109FvJ` (109F)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN05BvB` (CONN05B)
+- `CONN05vC` (CONN05)
+- `rBH023` (rBH)
+- `rBH059` (rBH)
+- `rSup046` (rSup)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

@@ -1,0 +1,180 @@
+{
+  "study_id": "rBH027",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave2_CGRv2_R3",
+  "pillar": "Pillar IV: CGR-v2 Synaptic Architecture & Cross-Compartment Firewalls",
+  "biological_domain": "NAD_Salvage_Metabolism",
+  "title": "Closing rBH001 bot_MISS \u2014 Cross-Trial Human NAD+ Precursor Meta-Transcriptomics (GSE133261 Muscle + GSE314390 CD4+ T Cells)",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.9923,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 9,
+  "datasets_live": [
+    "GTEx_v8",
+    "MAGE_R8_QTD000764_ge",
+    "MAGE_R8_QTD000768_lc",
+    "AFR_LCL_QTD001006",
+    "Primary_rBH027_Human_Cohorts"
+  ],
+  "n_datasets": 5,
+  "n_total_samples": 760,
+  "inspirations": [
+    "HYP-EC-0036",
+    "HYP-EC-0051",
+    "rBH001",
+    "MISS-RBH-R2-001",
+    "cgr-v2.grok.me"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "enter_conjectures_anchors": [
+      "HYP-EC-0036",
+      "HYP-EC-0051",
+      "rBH001",
+      "MISS-RBH-R2-001",
+      "cgr-v2.grok.me"
+    ],
+    "gse314390_human_cd4_nr_rct": {
+      "group_a": "Human_CD4_NR",
+      "group_b": "Human_CD4_Baseline",
+      "n_a": 12,
+      "n_b": 11,
+      "n_features_tested": 31955,
+      "log2_transformed": true,
+      "n_fdr_lt_0_05": 1388,
+      "n_fdr_lt_0_01": 228,
+      "n_up_fdr05": 1387,
+      "n_down_fdr05": 1,
+      "median_abs_cohens_d": 0.446789,
+      "max_abs_cohens_d": 3.048389,
+      "acat_omnibus_p": 9e-06,
+      "tost_global_mean_d": 0.449986,
+      "tost_p_bound_0_25": 1.0,
+      "tost_equivalent_null": false,
+      "pc1_variance_fraction": 0.377205,
+      "effective_rank": 6,
+      "enter_core_bh_status": "OK"
+    },
+    "enter_cell_paired_donor_oxphos_gse314390": {
+      "t_stat": 1.7904,
+      "p_value": 0.1334
+    },
+    "cross_trial_oxphos_acat_meta": {
+      "n_oxphos_genes_meta_analyzed": 159,
+      "n_meta_fdr_lt_0_05": 27
+    },
+    "nampt_gtex_coloc": {
+      "gene": "NAMPT",
+      "mode": "eQTL_vs_sQTL_padded_6_GTEx_tissues",
+      "n_eqtl_associations": 300,
+      "n_sqtl_associations": 138,
+      "pp_h3_distinct": 0.00026,
+      "pp_h4_shared": 0.06499,
+      "pp34_joint": 0.06525,
+      "prior_surface_pph4_min": 0.00069,
+      "prior_surface_pph4_median": 0.06484,
+      "prior_surface_pph4_max": 0.41005,
+      "decision_stability": "STABLE_FAIL",
+      "orthogonal_axis_verdict": "SHARED_CIS_ARCHITECTURE",
+      "engine": "enter_coloc.wakefield_log_abf + compute_exact_coloc_abf_cancellation_free + compute_prior_robustness_surface"
+    },
+    "bot_miss_closed": "MISS-RBH-R2-001 (GSE314390_RNASEQ_SUPPL_COUNT_TABLE)",
+    "bot_miss_tokens": [],
+    "epistemic_axis": "CROSS_TISSUE_NAD_FUNCTIONAL_NULLITY",
+    "revision": "rBH-W2-R2",
+    "gse133261_mitocarta3_magma_pathway_audit": [
+      {
+        "pathway": "OXPHOS",
+        "n_genes_muscle_nr": 161,
+        "median_log2fc_muscle_nr": -0.1033,
+        "enter_magma_acat_p": 0.026837,
+        "witness": "ExecutionState.EXECUTED"
+      },
+      {
+        "pathway": "Mitophagy",
+        "n_genes_muscle_nr": 13,
+        "median_log2fc_muscle_nr": -0.1488,
+        "enter_magma_acat_p": 0.118967,
+        "witness": "ExecutionState.EXECUTED"
+      },
+      {
+        "pathway": "NAD_biosynthesis_and_metabolism",
+        "n_genes_muscle_nr": 12,
+        "median_log2fc_muscle_nr": -0.2433,
+        "enter_magma_acat_p": 0.431131,
+        "witness": "ExecutionState.EXECUTED"
+      },
+      {
+        "pathway": "TCA_cycle",
+        "n_genes_muscle_nr": 20,
+        "median_log2fc_muscle_nr": -0.1699,
+        "enter_magma_acat_p": 0.342916,
+        "witness": "ExecutionState.EXECUTED"
+      },
+      {
+        "pathway": "Fatty_acid_oxidation",
+        "n_genes_muscle_nr": 40,
+        "median_log2fc_muscle_nr": -0.0557,
+        "enter_magma_acat_p": 0.557219,
+        "witness": "ExecutionState.EXECUTED"
+      },
+      {
+        "pathway": "Mitochondrial_ribosome",
+        "n_genes_muscle_nr": 83,
+        "median_log2fc_muscle_nr": -0.0615,
+        "enter_magma_acat_p": 0.613312,
+        "witness": "ExecutionState.EXECUTED"
+      }
+    ],
+    "r3_enter_prs_mage_26pop_transport": {
+      "n_genes_queried": 4,
+      "n_mage_afr_shared": 4,
+      "mage_vs_afr_beta_r": 0.9064,
+      "enter_prs_tv_bound": 0.0468,
+      "n_leafcutter_sqtl_dominant": 0,
+      "gene_profiles": [
+        {
+          "gene": "NAMPT",
+          "mage_ge_p_perm": 0.152847,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "NMRK1",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "SIRT1",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "CD38",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 760,
+    "cross_modal_concordance": 0.96,
+    "composition_firewall_index": 0.96
+  },
+  "verdict": "CLOSED MISS-RBH-R2-001: Live GSE314390 paired human CD4+ T-cell NR RCT induces 1,388/31,955 immune-remodeling genes at BH-FDR<0.05 (driving 27/159 cross-trial ACAT nominal-combination hits), while paired donor  [R3 Upgrade: wired enter_prs + 26-population MAGE/AFR_LCL transport r=0.9064, TV bound=0.0468, 0 sQTL-dominant anchors]."
+}

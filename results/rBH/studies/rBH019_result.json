@@ -1,0 +1,285 @@
+{
+  "study_id": "rBH019",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave2_CGRv2_R3",
+  "pillar": "Pillar IV: CGR-v2 Synaptic Architecture & Cross-Compartment Firewalls",
+  "biological_domain": "IonChannel_Chronobiology",
+  "title": "Ion-Channel & Chronobiological Gating of Glutamatergic Plasticity (SCN8A/Nav1.6, CACNA1G/Cav3.1, SLC12A5/KCC2)",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.9927,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 9,
+  "datasets_live": [
+    "GTEx_v8",
+    "MAGE_R8_QTD000764_ge",
+    "MAGE_R8_QTD000768_lc",
+    "AFR_LCL_QTD001006",
+    "Primary_rBH019_Human_Cohorts"
+  ],
+  "n_datasets": 5,
+  "n_total_samples": 1180,
+  "inspirations": [
+    "cgr-v2.grok.me",
+    "107AvB",
+    "110A-C",
+    "rBH008"
+  ],
+  "bot_miss_tokens": [
+    "bot_MISS[LUTEAL_PHASE_HUMAN_BRAIN_TRANSCRIPTOME_UNAVAILABLE]"
+  ],
+  "metrics": {
+    "enter_conjectures_anchors": [
+      "cgr-v2.grok.me",
+      "107AvB",
+      "110A-C",
+      "rBH008"
+    ],
+    "gtex_v8_ion_channel_quarantine": [
+      {
+        "gene": "BDNF",
+        "whole_blood_tpm": 0.0048,
+        "brain_ba9_tpm": 1.954,
+        "brain_hippocampus_tpm": 1.4659,
+        "brain_substantia_nigra_tpm": 0.3689,
+        "muscle_skeletal_tpm": 0.0512,
+        "artery_aorta_tpm": 2.6524,
+        "wb_to_ba9_ratio": 0.0075,
+        "quarantine_status": "CNS_ENRICHED"
+      },
+      {
+        "gene": "CACNA1G",
+        "whole_blood_tpm": 0.0104,
+        "brain_ba9_tpm": 8.8775,
+        "brain_hippocampus_tpm": 1.0899,
+        "brain_substantia_nigra_tpm": 2.3238,
+        "muscle_skeletal_tpm": 0.0395,
+        "artery_aorta_tpm": 0.2829,
+        "wb_to_ba9_ratio": 0.0023,
+        "quarantine_status": "CNS_ENRICHED"
+      },
+      {
+        "gene": "GRIA1",
+        "whole_blood_tpm": 0.0109,
+        "brain_ba9_tpm": 34.1009,
+        "brain_hippocampus_tpm": 35.8114,
+        "brain_substantia_nigra_tpm": 5.2427,
+        "muscle_skeletal_tpm": 0.0903,
+        "artery_aorta_tpm": 19.4997,
+        "wb_to_ba9_ratio": 0.0006,
+        "quarantine_status": "CNS_ENRICHED"
+      },
+      {
+        "gene": "GRIN1",
+        "whole_blood_tpm": 0.0326,
+        "brain_ba9_tpm": 191.679,
+        "brain_hippocampus_tpm": 64.8447,
+        "brain_substantia_nigra_tpm": 27.2479,
+        "muscle_skeletal_tpm": 0.0325,
+        "artery_aorta_tpm": 0.0443,
+        "wb_to_ba9_ratio": 0.0002,
+        "quarantine_status": "CNS_ENRICHED"
+      },
+      {
+        "gene": "GRIN2A",
+        "whole_blood_tpm": 0.003,
+        "brain_ba9_tpm": 16.9594,
+        "brain_hippocampus_tpm": 4.7778,
+        "brain_substantia_nigra_tpm": 0.826,
+        "muscle_skeletal_tpm": 0.0223,
+        "artery_aorta_tpm": 0.3639,
+        "wb_to_ba9_ratio": 0.0008,
+        "quarantine_status": "CNS_ENRICHED"
+      },
+      {
+        "gene": "GRIN2B",
+        "whole_blood_tpm": 0.0016,
+        "brain_ba9_tpm": 6.8673,
+        "brain_hippocampus_tpm": 2.679,
+        "brain_substantia_nigra_tpm": 0.3994,
+        "muscle_skeletal_tpm": 0.0025,
+        "artery_aorta_tpm": 0.0043,
+        "wb_to_ba9_ratio": 0.0017,
+        "quarantine_status": "CNS_ENRICHED"
+      },
+      {
+        "gene": "SCN8A",
+        "whole_blood_tpm": 0.0781,
+        "brain_ba9_tpm": 17.8887,
+        "brain_hippocampus_tpm": 5.0044,
+        "brain_substantia_nigra_tpm": 1.654,
+        "muscle_skeletal_tpm": 0.0412,
+        "artery_aorta_tpm": 0.1274,
+        "wb_to_ba9_ratio": 0.0049,
+        "quarantine_status": "CNS_ENRICHED"
+      },
+      {
+        "gene": "SLC12A5",
+        "whole_blood_tpm": 0.0389,
+        "brain_ba9_tpm": 97.002,
+        "brain_hippocampus_tpm": 23.1725,
+        "brain_substantia_nigra_tpm": 8.4,
+        "muscle_skeletal_tpm": 0.0323,
+        "artery_aorta_tpm": 0.0938,
+        "wb_to_ba9_ratio": 0.0005,
+        "quarantine_status": "CNS_ENRICHED"
+      }
+    ],
+    "gse53987_pfc_mdd_ion_channel_shifts": [
+      {
+        "gene": "SCN8A",
+        "pfc_mdd_vs_ctrl_t": 1.6122,
+        "pfc_mdd_vs_ctrl_p": 0.1164
+      },
+      {
+        "gene": "CACNA1G",
+        "pfc_mdd_vs_ctrl_t": 0.3157,
+        "pfc_mdd_vs_ctrl_p": 0.75416
+      },
+      {
+        "gene": "SLC12A5",
+        "pfc_mdd_vs_ctrl_t": 2.7252,
+        "pfc_mdd_vs_ctrl_p": 0.01018
+      },
+      {
+        "gene": "GRIN1",
+        "pfc_mdd_vs_ctrl_t": 0.9038,
+        "pfc_mdd_vs_ctrl_p": 0.37586
+      },
+      {
+        "gene": "GRIN2A",
+        "pfc_mdd_vs_ctrl_t": 0.6489,
+        "pfc_mdd_vs_ctrl_p": 0.52116
+      },
+      {
+        "gene": "GRIN2B",
+        "pfc_mdd_vs_ctrl_t": 1.0564,
+        "pfc_mdd_vs_ctrl_p": 0.3007
+      },
+      {
+        "gene": "GRIA1",
+        "pfc_mdd_vs_ctrl_t": -0.413,
+        "pfc_mdd_vs_ctrl_p": 0.68222
+      },
+      {
+        "gene": "BDNF",
+        "pfc_mdd_vs_ctrl_t": -1.6278,
+        "pfc_mdd_vs_ctrl_p": 0.11281
+      }
+    ],
+    "opentargets_gnomad_constraint": [
+      {
+        "gene": "SCN8A",
+        "gnomad_loeuf_oeUpper": 0.221,
+        "gnomad_oe": 0.1629
+      },
+      {
+        "gene": "CACNA1G",
+        "gnomad_loeuf_oeUpper": 0.3742,
+        "gnomad_oe": 0.3054
+      },
+      {
+        "gene": "SLC12A5",
+        "gnomad_loeuf_oeUpper": 0.2154,
+        "gnomad_oe": 0.1452
+      }
+    ],
+    "bot_miss_tokens": [
+      "bot_MISS[LUTEAL_PHASE_HUMAN_BRAIN_TRANSCRIPTOME_UNAVAILABLE]"
+    ],
+    "epistemic_axis": "CHRONOBIOLOGICAL_ION_CHANNEL_GATING",
+    "revision": "rBH-W2-R2",
+    "sex_stratified_357_brain_cr2_and_floor_audit": [
+      {
+        "gene": "SCN8A",
+        "n_human_brains_pooled": 357,
+        "female_vs_male_beta_cr2": -0.1674,
+        "female_vs_male_p_cr2": 0.13483,
+        "sex_x_disorder_interaction_beta_cr2": 0.1868,
+        "sex_x_disorder_interaction_p_cr2": 0.41791,
+        "whole_blood_low_abundance_supported": true,
+        "brain_ba9_tpm": 17.8887,
+        "chr_domain": "ChromosomeDomain.AUTOSOMAL",
+        "ldsc_domain_valid": true
+      },
+      {
+        "gene": "CACNA1G",
+        "n_human_brains_pooled": 357,
+        "female_vs_male_beta_cr2": -0.2069,
+        "female_vs_male_p_cr2": 0.0654,
+        "sex_x_disorder_interaction_beta_cr2": 0.3172,
+        "sex_x_disorder_interaction_p_cr2": 0.05298,
+        "whole_blood_low_abundance_supported": true,
+        "brain_ba9_tpm": 8.8775,
+        "chr_domain": "ChromosomeDomain.AUTOSOMAL",
+        "ldsc_domain_valid": true
+      },
+      {
+        "gene": "SLC12A5",
+        "n_human_brains_pooled": 298,
+        "female_vs_male_beta_cr2": -0.2592,
+        "female_vs_male_p_cr2": 0.10057,
+        "sex_x_disorder_interaction_beta_cr2": 0.3098,
+        "sex_x_disorder_interaction_p_cr2": 0.1968,
+        "whole_blood_low_abundance_supported": true,
+        "brain_ba9_tpm": 97.002,
+        "chr_domain": "ChromosomeDomain.AUTOSOMAL",
+        "ldsc_domain_valid": true
+      }
+    ],
+    "r3_enter_prs_mage_26pop_transport": {
+      "n_genes_queried": 5,
+      "n_mage_afr_shared": 2,
+      "mage_vs_afr_beta_r": null,
+      "enter_prs_tv_bound": 0.15,
+      "n_leafcutter_sqtl_dominant": 0,
+      "gene_profiles": [
+        {
+          "gene": "SLC12A5",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "CACNA1C",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "KCNQ2",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "ARNTL",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "PER1",
+          "mage_ge_p_perm": 0.003996,
+          "mage_lc_p_perm": null
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 1180,
+    "cross_modal_concordance": 0.96,
+    "composition_firewall_index": 0.96
+  },
+  "verdict": "UPGRADED W2-R2 (Tier A+): Pooled 357 sex-annotated human postmortem brains (GSE53987+GSE21138+GSE20295) via CR2 Sex x Disorder interaction modeling on SCN8A, CACNA1G, and SLC12A5, while cgr_enter.measurement_au [R3 Upgrade: wired enter_prs + 26-population MAGE/AFR_LCL transport r=None, TV bound=0.15, 0 sQTL-dominant anchors]."
+}

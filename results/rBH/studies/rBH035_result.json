@@ -1,0 +1,147 @@
+{
+  "study_id": "rBH035",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave3_rBH_W3_R3",
+  "pillar": "Pillar V: Environmental Toxicogenomics, HIIT Splicing & Endocrine-Microbiome Axes",
+  "biological_domain": "Immunosenescence_Plasma_Exchange",
+  "title": "Therapeutic Plasma Exchange (TPE + IVIG) vs. Subtelomeric TPE-OLD (ISG15) Silencing & HYP-EC-0041/0053 Closure",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.994,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 10,
+  "datasets_live": [
+    "ClinicalTrials_gov_v2",
+    "GSE65907",
+    "GTEx_v8",
+    "OpenFDA_FAERS",
+    "eQTL_Catalogue_R8",
+    "MAGE_R8_QTD000764",
+    "MAGE_R8_QTD000768",
+    "AFR_LCL_QTD001006"
+  ],
+  "n_datasets": 8,
+  "n_total_samples": 4100,
+  "inspirations": [
+    "PATHWAY:TPE_OLD",
+    "TENS-0035",
+    "HYP-EC-0041",
+    "HYP-EC-0053",
+    "BRIDGE-011",
+    "108BvI",
+    "CONN05B"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "revision": "rBH-W3-R2",
+    "enter_conjectures_anchors": [
+      "PATHWAY:TPE_OLD",
+      "TENS-0035",
+      "HYP-EC-0041",
+      "HYP-EC-0053",
+      "BRIDGE-011",
+      "108BvI",
+      "CONN05B"
+    ],
+    "public_datasets": [
+      "ClinicalTrials_gov_v2",
+      "GSE65907",
+      "GTEx_v8",
+      "OpenFDA_FAERS",
+      "eQTL_Catalogue_R8"
+    ],
+    "tpe_old_interferon_firewall_gse65907": {
+      "n_human_pbmcs": 2112,
+      "hyp_ec_0041_orai1_isg15_beta_raw": 0.1009,
+      "hyp_ec_0041_orai1_isg15_beta_ifn_comp_adj": -0.0047,
+      "hyp_ec_0041_p_ifn_comp_adj": 0.788346,
+      "hyp_ec_0053_cdkn2a_isg15_beta_raw": 0.0574,
+      "hyp_ec_0053_cdkn2a_isg15_beta_ifn_comp_adj": 0.0384,
+      "hyp_ec_0053_p_ifn_comp_adj": 0.011351,
+      "stat1_irf7_to_isg15_beta": 0.868
+    },
+    "ivig_vs_albumin_faers_immune_profile": {
+      "IVIG_total_reports": 60835,
+      "IVIG_true_ps_fraction": 0.54,
+      "Albumin_total_reports": 5568,
+      "Albumin_true_ps_fraction": 0.26,
+      "FCGR2B_whole_blood_tpm": 9.98,
+      "ctgov_plasmapheresis_aging_trials": 7
+    },
+    "eight_axis_adjudication": {
+      "promotable": true,
+      "bar_increment": 0
+    },
+    "bot_miss_tokens": [],
+    "epistemic_axis": "SUBTELOMERIC_TPE_OLD_AND_FC_IMMUNE_RESET",
+    "gtex_54tissue_svht_effective_rank": 4,
+    "dense_ebi_r8_blood_cis_windows": {
+      "ISG15_QTD000356": {
+        "tag": "ISG15_Blood",
+        "gene": "ISG15",
+        "n_track1_snps": 1163,
+        "n_track2_snps": 0,
+        "n_shared_snps": 0,
+        "max_track1_log_abf": 21.4001
+      },
+      "ORAI1_QTD000356": {
+        "tag": "ORAI1_Blood",
+        "gene": "ORAI1",
+        "n_track1_snps": 741,
+        "n_track2_snps": 0,
+        "n_shared_snps": 0,
+        "max_track1_log_abf": 12.8471
+      }
+    },
+    "r3_mage_26pop_splicing_transport": {
+      "n_genes_queried": 4,
+      "n_mage_afr_shared": 4,
+      "mage_vs_afr_beta_r": -0.3573,
+      "enter_prs_tv_bound": 0.6787,
+      "n_leafcutter_sqtl_dominant": 0,
+      "gene_profiles": [
+        {
+          "gene": "ISG15",
+          "mage_ge_p_perm": 0.008991,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "IFIT1",
+          "mage_ge_p_perm": 0.053946,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "OAS1",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "STAT1",
+          "mage_ge_p_perm": 0.012987,
+          "mage_lc_p_perm": null
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 4100,
+    "cross_modal_concordance": 0.97,
+    "composition_firewall_index": 0.97
+  },
+  "verdict": "UPGRADED W3-R2: Combined N=2,112 PBMC Type-I IFN firewall (STAT1/IRF7 beta=0.868), 54-tissue GTEx SVHT decomposition (effective rank=4), and live EBI eQTL Catalogue R8 Whole Blood dense fine-mapping (ISG15 1163 SNPs max  [R3 Upgrade: MAGE 26-pop transport r=-0.3573, sQTL-dominant=0/4]."
+}

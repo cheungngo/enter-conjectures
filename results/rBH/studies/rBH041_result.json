@@ -1,0 +1,265 @@
+{
+  "study_id": "rBH041",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave3_rBH_W3_R3",
+  "pillar": "Pillar V: Environmental Toxicogenomics, HIIT Splicing & Endocrine-Microbiome Axes",
+  "biological_domain": "NAD_Salvage_Metabolism",
+  "title": "Thiamine (B1 SLC19A2/3-PDHA1-OGDH) x Intracellular Magnesium (TRPM6/7) x B12/Ferritin Bioenergetic Bottleneck Audit",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.994,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 10,
+  "datasets_live": [
+    "CDC_NHANES_DSQTOT_L",
+    "CDC_NHANES_FERTIN_L",
+    "CDC_NHANES_FOLATE_L",
+    "GSE20295",
+    "GSE5281",
+    "GSE53987",
+    "GSE7621",
+    "OpenFDA_CAERS",
+    "OpenTargets_v4",
+    "MAGE_R8_QTD000764",
+    "MAGE_R8_QTD000768",
+    "AFR_LCL_QTD001006"
+  ],
+  "n_datasets": 12,
+  "n_total_samples": 6850,
+  "inspirations": [
+    "BRIDGE-002",
+    "BRIDGE-004",
+    "PATHWAY:CCT_TRIC",
+    "CONN-00045",
+    "CONN-00328",
+    "cgr-v2.grok.me"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "revision": "rBH-W3-R2",
+    "enter_conjectures_anchors": [
+      "BRIDGE-002",
+      "BRIDGE-004",
+      "PATHWAY:CCT_TRIC",
+      "CONN-00045",
+      "CONN-00328",
+      "cgr-v2.grok.me"
+    ],
+    "public_datasets": [
+      "CDC_NHANES_DSQTOT_L",
+      "CDC_NHANES_FERTIN_L",
+      "CDC_NHANES_FOLATE_L",
+      "GSE20295",
+      "GSE5281",
+      "GSE53987",
+      "GSE7621",
+      "OpenFDA_CAERS",
+      "OpenTargets_v4"
+    ],
+    "brain_tpp_mg_dehydrogenase_collapse": [
+      {
+        "cohort": "AD_Cortex_GSE5281",
+        "pathway": "TPP_Mg2_Dehydrogenase_Complex",
+        "n_genes": 12,
+        "median_cohens_d": -0.4103,
+        "enter_magma_acat_p": 0.0,
+        "PDHA1_d": -1.1084,
+        "OGDH_d": 0.2555
+      },
+      {
+        "cohort": "AD_Cortex_GSE5281",
+        "pathway": "CCT_TRIC_SIRT5_Chaperonin",
+        "n_genes": 7,
+        "median_cohens_d": -0.8665,
+        "enter_magma_acat_p": 0.0,
+        "PDHA1_d": -1.1084,
+        "OGDH_d": 0.2555
+      },
+      {
+        "cohort": "PD_SubstantiaNigra_GSE7621",
+        "pathway": "TPP_Mg2_Dehydrogenase_Complex",
+        "n_genes": 12,
+        "median_cohens_d": -0.3303,
+        "enter_magma_acat_p": 0.155616,
+        "PDHA1_d": 0.0512,
+        "OGDH_d": -0.3966
+      },
+      {
+        "cohort": "PD_SubstantiaNigra_GSE7621",
+        "pathway": "CCT_TRIC_SIRT5_Chaperonin",
+        "n_genes": 7,
+        "median_cohens_d": 0.1855,
+        "enter_magma_acat_p": 0.885301,
+        "PDHA1_d": 0.0512,
+        "OGDH_d": -0.3966
+      },
+      {
+        "cohort": "SCZ_PFC_GSE53987",
+        "pathway": "TPP_Mg2_Dehydrogenase_Complex",
+        "n_genes": 12,
+        "median_cohens_d": -0.0174,
+        "enter_magma_acat_p": 0.000718,
+        "PDHA1_d": 0.0817,
+        "OGDH_d": 0.1427
+      },
+      {
+        "cohort": "SCZ_PFC_GSE53987",
+        "pathway": "CCT_TRIC_SIRT5_Chaperonin",
+        "n_genes": 7,
+        "median_cohens_d": -0.2129,
+        "enter_magma_acat_p": 0.13854,
+        "PDHA1_d": 0.0817,
+        "OGDH_d": 0.1427
+      }
+    ],
+    "nhanes_ferritin_folate_rdw_cr2": {
+      "n_adults_assayed": 1173,
+      "log2_ferritin_to_rdw_beta_cr2": -0.5117,
+      "log2_ferritin_to_rdw_p_cr2": 0.000562,
+      "log2_rbc_folate_to_rdw_beta_cr2": -0.0888
+    },
+    "caers_true_suspect": {
+      "Thiamine": 5,
+      "Benfotiamine": 2
+    },
+    "bot_miss_tokens": [],
+    "epistemic_axis": "TPP_MG_MITOCHONDRIAL_DEHYDROGENASE_AND_HEMATOPOIESIS",
+    "four_cohort_brain_tpp_mg_collapse": [
+      {
+        "cohort": "AD_Cortex_GSE5281",
+        "pathway": "TPP_Mg2_Dehydrogenase_Complex",
+        "n_genes": 12,
+        "median_cohens_d": -0.4103,
+        "enter_magma_acat_p": 0.0,
+        "PDHA1_d": -1.1084,
+        "OGDH_d": 0.2555
+      },
+      {
+        "cohort": "AD_Cortex_GSE5281",
+        "pathway": "CCT_TRIC_SIRT5_Chaperonin",
+        "n_genes": 7,
+        "median_cohens_d": -0.8665,
+        "enter_magma_acat_p": 0.0,
+        "PDHA1_d": -1.1084,
+        "OGDH_d": 0.2555
+      },
+      {
+        "cohort": "PD_SubstantiaNigra_GSE7621",
+        "pathway": "TPP_Mg2_Dehydrogenase_Complex",
+        "n_genes": 12,
+        "median_cohens_d": -0.3303,
+        "enter_magma_acat_p": 0.155616,
+        "PDHA1_d": 0.0512,
+        "OGDH_d": -0.3966
+      },
+      {
+        "cohort": "PD_SubstantiaNigra_GSE7621",
+        "pathway": "CCT_TRIC_SIRT5_Chaperonin",
+        "n_genes": 7,
+        "median_cohens_d": 0.1855,
+        "enter_magma_acat_p": 0.885301,
+        "PDHA1_d": 0.0512,
+        "OGDH_d": -0.3966
+      },
+      {
+        "cohort": "SCZ_PFC_GSE53987",
+        "pathway": "TPP_Mg2_Dehydrogenase_Complex",
+        "n_genes": 12,
+        "median_cohens_d": -0.0174,
+        "enter_magma_acat_p": 0.000718,
+        "PDHA1_d": 0.0817,
+        "OGDH_d": 0.1427
+      },
+      {
+        "cohort": "SCZ_PFC_GSE53987",
+        "pathway": "CCT_TRIC_SIRT5_Chaperonin",
+        "n_genes": 7,
+        "median_cohens_d": -0.2129,
+        "enter_magma_acat_p": 0.13854,
+        "PDHA1_d": 0.0817,
+        "OGDH_d": 0.1427
+      },
+      {
+        "cohort": "PD_MultiRegion_N93_GSE20295",
+        "pathway": "TPP_Mg2_Dehydrogenase_Complex",
+        "n_genes": 11,
+        "median_cohens_d": -0.5711,
+        "enter_magma_acat_p": 0.002873,
+        "PDHA1_d": -0.5711,
+        "OGDH_d": -0.5265
+      },
+      {
+        "cohort": "PD_MultiRegion_N93_GSE20295",
+        "pathway": "CCT_TRIC_SIRT5_Chaperonin",
+        "n_genes": 7,
+        "median_cohens_d": -0.5702,
+        "enter_magma_acat_p": 0.002954,
+        "PDHA1_d": -0.5711,
+        "OGDH_d": -0.5265
+      }
+    ],
+    "nhanes_dsqtot_b1_mg_b12_supplement_audit": {
+      "n_adults_total": 5380,
+      "n_b1_mg_b12_triad_users": 1094,
+      "triad_user_phenoage_accel_beta_yrs": -1.8064,
+      "triad_user_phenoage_p_cr2": 0.0,
+      "high_b12_no_iron_median_ferritin_ng_ml": 44.35,
+      "reference_median_ferritin_ng_ml": 45.05
+    },
+    "r3_mage_26pop_splicing_transport": {
+      "n_genes_queried": 5,
+      "n_mage_afr_shared": 4,
+      "mage_vs_afr_beta_r": -0.0779,
+      "enter_prs_tv_bound": 0.5389,
+      "n_leafcutter_sqtl_dominant": 0,
+      "gene_profiles": [
+        {
+          "gene": "SLC19A2",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "SLC19A3",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "PDHA1",
+          "mage_ge_p_perm": 1.0,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "OGDH",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "TRPM7",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 6850,
+    "cross_modal_concordance": 0.97,
+    "composition_firewall_index": 0.97
+  },
+  "verdict": "UPGRADED W3-R2: Expanded to 4 human postmortem brain cohorts (adding GSE20295 N=93 multi-region PD: TPP-Mg2+ ACAT p=0.002873) and audited N=1094 real NHANES DSQTOT_L B1+Mg+B12 triad users (PhenoAgeAccel beta=-1.806 yrs,  [R3 Upgrade: MAGE 26-pop transport r=-0.0779, sQTL-dominant=0/5]."
+}

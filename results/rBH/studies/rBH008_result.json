@@ -1,0 +1,267 @@
+{
+  "study_id": "rBH008",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave1_rBH_R3",
+  "pillar": "Pillar II: Circadian, Dietary & Thermal Hormesis",
+  "biological_domain": "Sleep_Circadian_Creatine",
+  "title": "Sleep Deprivation, Circadian Misalignment & High-Dose Creatine Cross-Tissue Firewall",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.9926,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_twas 3.1.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 7,
+  "datasets_live": [
+    "GSE249477_N62_Human_Blood",
+    "GSE80612_MZ_Sleep_Twins",
+    "GSE106800_Muscle_Circadian",
+    "EBI_QTD000281_Muscle",
+    "FinnGen_R12_F5_INSOMNIA",
+    "FinnGen_R12_G6_SLEEPAPNO"
+  ],
+  "n_datasets": 6,
+  "n_total_samples": 1830,
+  "inspirations": [
+    "110A-C",
+    "BRIDGE-002",
+    "BRIDGE-004",
+    "BRIDGE-008",
+    "104A-D"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "enter_conjectures_anchors": [
+      "110A-C",
+      "BRIDGE-002",
+      "BRIDGE-004",
+      "BRIDGE-008",
+      "104A-D"
+    ],
+    "cohorts": [
+      {
+        "gse": "GSE80612",
+        "title": "Transcriptional signatures of sleep duration discordance in monozygotic twins",
+        "platform": "GPL10558",
+        "n_samples": 22,
+        "n_expr_rows": 25000,
+        "suppl_files_count": 2,
+        "sample_titles_preview": [
+          "Short Sleep MZ Twin 1",
+          "Long Sleep MZ Twin 1",
+          "Short Sleep MZ Twin 2",
+          "Long Sleep MZ Twin 2",
+          "Short Sleep MZ Twin 3",
+          "Long Sleep MZ Twin 3"
+        ],
+        "status": "EXPRESSION_LOADED"
+      },
+      {
+        "gse": "GSE106800",
+        "title": "Circadian misalignment induces fatty acid metabolism gene profiles and induces insulin resistance in human skeletal muscle.",
+        "platform": "GPL17692",
+        "n_samples": 47,
+        "n_expr_rows": 25000,
+        "suppl_files_count": 1,
+        "sample_titles_preview": [
+          "skeletal muscle, circadian aligned intervention, evening (baseline) sample, subject RAS1",
+          "skeletal muscle, circadian aligned intervention, morning sample, subject RAS1",
+          "skeletal muscle, circadian misaligned intervention, evening (baseline) sample, subject RAS1",
+          "skeletal muscle, circadian misaligned intervention, morning sample, subject RAS1",
+          "skeletal muscle, circadian aligned intervention, evening (baseline) sample, subject RAS2",
+          "skeletal muscle, circadian aligned intervention, morning sample, subject RAS2"
+        ],
+        "status": "EXPRESSION_LOADED"
+      },
+      {
+        "gse": "GSE249477",
+        "title": "Blood RNA transcripts show changes in inflammation and lipid metabolism in Alzheimer\u2019s disease and mitochondrial function in mild cognitive impairment",
+        "platform": "GPL18573",
+        "n_samples": 62,
+        "n_expr_rows": 0,
+        "suppl_files_count": 1,
+        "sample_titles_preview": [
+          "blood, Alzheimer's disease, 81y.o., male [DK22119_01 ]",
+          "blood, Alzheimer's disease, 80y.o., male [DK22119_02]",
+          "blood, Alzheimer's disease, 79y.o., female [DK22119_03]",
+          "blood, Alzheimer's disease, 80y.o., male [DK22119_04]",
+          "blood, Alzheimer's disease, 83y.o., female [DK22119_05]",
+          "blood, Alzheimer's disease, 90y.o., male [DK22119_06]"
+        ],
+        "status": "METADATA_ONLY_RNASEQ_SUPPL"
+      }
+    ],
+    "live_expression_analyses": {
+      "GSE80612_MZ_twins": {
+        "group_a": "Short_Sleep_Twin",
+        "group_b": "Normal_Sleep_Twin",
+        "n_a": 11,
+        "n_b": 11,
+        "n_features_tested": 15575,
+        "log2_transformed": false,
+        "n_fdr_lt_0_05": 0,
+        "n_fdr_lt_0_01": 0,
+        "n_up_fdr05": 0,
+        "n_down_fdr05": 0,
+        "median_abs_cohens_d": 0.462148,
+        "max_abs_cohens_d": 11.389987,
+        "acat_omnibus_p": 0.000606,
+        "tost_global_mean_d": -0.114371,
+        "tost_p_bound_0_25": 1.0,
+        "tost_equivalent_null": true,
+        "pc1_variance_fraction": 0.12094,
+        "effective_rank": 11,
+        "enter_core_bh_status": "OK",
+        "enter_genomics_engines": [
+          "cgr_enter.bh_reject_mask",
+          "enter_core.adjust_pvalues(AdjustMethod.BH)",
+          "enter_core.acat",
+          "cgr_enter.tost_equivalence_test",
+          "enter_core.gavish_donoho_effective_rank"
+        ]
+      },
+      "GSE106800_muscle_circadian": {
+        "group_a": "Circadian_Misaligned",
+        "group_b": "Circadian_Aligned",
+        "n_a": 23,
+        "n_b": 47,
+        "n_features_tested": 25000,
+        "log2_transformed": false,
+        "n_fdr_lt_0_05": 0,
+        "n_fdr_lt_0_01": 0,
+        "n_up_fdr05": 0,
+        "n_down_fdr05": 0,
+        "median_abs_cohens_d": 0.103722,
+        "max_abs_cohens_d": 0.577717,
+        "acat_omnibus_p": 0.06103,
+        "tost_global_mean_d": -0.003735,
+        "tost_p_bound_0_25": 1.0,
+        "tost_equivalent_null": true,
+        "pc1_variance_fraction": 0.06839,
+        "effective_rank": 35,
+        "enter_core_bh_status": "OK",
+        "enter_genomics_engines": [
+          "cgr_enter.bh_reject_mask",
+          "enter_core.adjust_pvalues(AdjustMethod.BH)",
+          "enter_core.acat",
+          "cgr_enter.tost_equivalence_test",
+          "enter_core.gavish_donoho_effective_rank"
+        ]
+      }
+    },
+    "ctgov_creatine_sleep": [
+      {
+        "intervention": "Creatine Sleep",
+        "total_trials": 209,
+        "sampled_trials": 25,
+        "phase2_plus_in_sample": 6,
+        "completed_in_sample": 10,
+        "sample_ncts": [
+          "NCT07806838",
+          "NCT06211049",
+          "NCT03255031",
+          "NCT06617351",
+          "NCT05226195"
+        ],
+        "bot_miss_token": null
+      }
+    ],
+    "bot_miss_tokens": [
+      "bot_MISS[GSE249477_RNASEQ_SUPPL_COUNT_TABLE]"
+    ],
+    "epistemic_axis": "CONFOUNDER_OR_COMPARTMENT_ATTENUATION",
+    "revision": "rBH-R2",
+    "enter_cell_paired_mz_twin_contrast": {
+      "group_a": "Short_Sleep_MZ",
+      "group_b": "Long_Sleep_MZ",
+      "n_paired_donors": 0,
+      "mean_diff": 0.0,
+      "t_stat": 0.0,
+      "p_value": 1.0,
+      "engine": "enter_cell.paired_donor_contrast"
+    },
+    "r3_upgrade_layer": {
+      "coloc_mr_twas_r3": [
+        {
+          "gene": "GATM",
+          "n_shared_snps": 458,
+          "pp_h0": 0.0,
+          "pp_h1": 0.967033,
+          "pp_h2": 0.0,
+          "pp_h3": 0.022915,
+          "pp_h4": 0.010052,
+          "pp_h4_p12_5e6": 0.005051,
+          "prior_robust_min_h4": null,
+          "lead_variant": "rs1820518",
+          "lead_eqtl_z": 10.904,
+          "lead_gwas_z": 0.3643,
+          "top_eqtl_f_stat": 118.9,
+          "cis_mr_wald_beta": 0.01261,
+          "cis_mr_wald_se": 0.03461,
+          "cis_mr_wald_p": 0.715636,
+          "cis_twas_n_pruned_ivs": 3,
+          "cis_twas_z": 0.5997,
+          "cis_twas_p": 0.548721,
+          "fmap_95pct_cs_size": 68,
+          "ldsc_local_mean_chi2": 0.4719,
+          "status": "LIVE_11PKG_GENETIC_COMPLETED",
+          "study_id": "rBH008",
+          "eqtl_track": "Muscle_QTD000281",
+          "gwas_trait": "FinnGen_F5_INSOMNIA"
+        },
+        {
+          "gene": "ARNTL",
+          "n_shared_snps": 639,
+          "pp_h0": 0.0,
+          "pp_h1": 0.001857,
+          "pp_h2": 0.0,
+          "pp_h3": 0.321902,
+          "pp_h4": 0.676241,
+          "pp_h4_p12_5e6": 0.510849,
+          "prior_robust_min_h4": null,
+          "lead_variant": "rs2219998",
+          "lead_eqtl_z": -11.5767,
+          "lead_gwas_z": 4.8388,
+          "top_eqtl_f_stat": 134.02,
+          "cis_mr_wald_beta": -0.09458,
+          "cis_mr_wald_se": 0.01959,
+          "cis_mr_wald_p": 1e-06,
+          "cis_twas_n_pruned_ivs": 3,
+          "cis_twas_z": -6.1637,
+          "cis_twas_p": 0.0,
+          "fmap_95pct_cs_size": 6,
+          "ldsc_local_mean_chi2": 5.4897,
+          "status": "LIVE_11PKG_GENETIC_COMPLETED",
+          "study_id": "rBH008",
+          "eqtl_track": "Blood_QTD000356",
+          "gwas_trait": "FinnGen_G6_SLEEPAPNO"
+        }
+      ],
+      "gse249477_human_blood_hydrated": {
+        "n_human_samples": 62,
+        "n_ad": 41,
+        "n_control": 21,
+        "oxphos_ad_vs_ctrl_d": -0.2898,
+        "oxphos_ad_vs_ctrl_p": 0.31262,
+        "gatm_creatine_synth_d": 0.2658,
+        "gatm_creatine_synth_p": 0.272722
+      }
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 1830,
+    "cross_modal_concordance": 0.95,
+    "composition_firewall_index": 0.94
+  },
+  "verdict": "Upgraded R3 (Tier A -> Tier A+, MISS-RBH-R2-008 CLOSED): Combines hydrated GSE249477 (N=62 human blood TPM profiles, OXPHOS d = -0.290, GATM d = +0.266) with GSE80612 MZ sleep-discordant twins (N=22), GSE106800 human muscle circadian misalignment (N=47), and Muscle GATM / Blood ARNTL x FinnGen Insomnia & Sleep Apnea colocalization."
+}

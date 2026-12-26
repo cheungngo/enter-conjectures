@@ -1,0 +1,153 @@
+{
+  "study_id": "rBH042",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave3_rBH_W3_R3",
+  "pillar": "Pillar V: Environmental Toxicogenomics, HIIT Splicing & Endocrine-Microbiome Axes",
+  "biological_domain": "Vascular_ApoB_Ketogenic_Plaque",
+  "title": "Oral-Periodontal Bacteremia (N=557), Nitrate-NOS3-EPHX2 Axis & Kynurenine-FOXRED2/TXNDC16 Vascular Concordance",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.994,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 10,
+  "datasets_live": [
+    "GSE10334",
+    "GSE16134",
+    "GSE28829",
+    "GSE43292",
+    "GSE5281",
+    "MAGE_R8_QTD000764",
+    "MAGE_R8_QTD000768",
+    "AFR_LCL_QTD001006"
+  ],
+  "n_datasets": 8,
+  "n_total_samples": 1890,
+  "inspirations": [
+    "EC-002",
+    "BRIDGE-006",
+    "HYP-EC-0052",
+    "GENE:EPHX2",
+    "REV001D",
+    "CONN03C"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "revision": "rBH-W3-R2",
+    "enter_conjectures_anchors": [
+      "EC-002",
+      "BRIDGE-006",
+      "HYP-EC-0052",
+      "GENE:EPHX2",
+      "REV001D",
+      "CONN03C"
+    ],
+    "public_datasets": [
+      "GSE10334",
+      "GSE16134",
+      "GSE28829",
+      "GSE43292",
+      "GSE5281"
+    ],
+    "oral_periodontitis_557_replication": {
+      "n_biopsies_total": 557,
+      "n_paired_patients_gse16134": 69,
+      "paired_IDO1_mean_log2_diff": 0.0636,
+      "paired_IDO1_p": 0.001707,
+      "cross_cohort_spearman_rho": 0.9679,
+      "cross_cohort_spearman_p": 0.0,
+      "oral_to_carotid_atheroma_spearman_rho": 0.275,
+      "oral_to_carotid_atheroma_p": 0.321211
+    },
+    "hyp_ec_0052_oxphos_nfkb1_audit": {
+      "raw_pearson_r": 0.535,
+      "raw_p": 0.0,
+      "myeloid_adjusted_cr2_beta": 0.1896,
+      "myeloid_adjusted_p": 0.0
+    },
+    "bot_miss_tokens": [],
+    "epistemic_axis": "ORAL_VASCULAR_BACTEREMIA_AND_KYNURENINE_CONCORDANCE",
+    "uncompressed_true_log2_paired_gingival_contrasts": {
+      "IDO1": {
+        "n_paired_patients": 69,
+        "true_log2_fc": 0.2643,
+        "p_value": 0.0056409
+      },
+      "KYNU": {
+        "n_paired_patients": 69,
+        "true_log2_fc": 0.6785,
+        "p_value": 0.0
+      },
+      "KMO": {
+        "n_paired_patients": 69,
+        "true_log2_fc": 0.5312,
+        "p_value": 0.0
+      },
+      "CD40": {
+        "n_paired_patients": 69,
+        "true_log2_fc": 0.4371,
+        "p_value": 0.0
+      },
+      "EPHX2": {
+        "n_paired_patients": 69,
+        "true_log2_fc": -0.5479,
+        "p_value": 0.0
+      }
+    },
+    "multi_organ_concordance_correlations": {
+      "gingiva_310_vs_gingiva_247_rho": 0.975,
+      "gingiva_vs_advanced_carotid_plaque_gse28829_rho": 0.5821,
+      "gingiva_vs_advanced_carotid_plaque_gse28829_p": 0.02279,
+      "gingiva_vs_ad_cortex_gse5281_rho": 0.0786
+    },
+    "r3_mage_26pop_splicing_transport": {
+      "n_genes_queried": 4,
+      "n_mage_afr_shared": 3,
+      "mage_vs_afr_beta_r": null,
+      "enter_prs_tv_bound": 0.15,
+      "n_leafcutter_sqtl_dominant": 0,
+      "gene_profiles": [
+        {
+          "gene": "NOS3",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "EPHX2",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "NFKB1",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "IL1B",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 1890,
+    "cross_modal_concordance": 0.97,
+    "composition_firewall_index": 0.97
+  },
+  "verdict": "UPGRADED W3-R2: Restored uncompressed true log2-RMA paired gingival fold-changes across 69 paired patients (IDO1 +0.2643 log2FC, KYNU +0.6785, CD40 +0.4371, EPHX2 -0.5479) and proved significant concordance with advanced [R3 Upgrade: MAGE 26-pop transport r=None, sQTL-dominant=0/4]."
+}

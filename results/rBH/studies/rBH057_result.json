@@ -1,0 +1,166 @@
+{
+  "study_id": "rBH057",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave4_rBH_W4_R3",
+  "pillar": "Pillar IV: Barrier, Centenarian PD-1 & NNS Paralog",
+  "biological_domain": "Photobiomodulation_vs_NNS_Exposure",
+  "title": "Direct-Exposure Non-Nutritive Sweeteners, SLC22A6-SLC22A8 4.2-kb Paralog LD, NHANES FibroScan Steatosis & GLP1R<->PDCD1 Bridge",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.9927,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_fmap 0.1.0",
+    "enter_twas 3.1.0",
+    "enter_coloc 3.1.0",
+    "enter_core 2.1.0",
+    "enter_cell 0.1.0"
+  ],
+  "n_packages": 5,
+  "datasets_live": [
+    "GSE285905_Aspartame_Enterocytes",
+    "GSE164416_N133_Human_Islets",
+    "NHANES_LUX_L_FibroScan_DR1TOT_L",
+    "FinnGen_R12_T2D_I9_ATHSCLE",
+    "eQTL_QTD000261_Kidney",
+    "eQTL_QTD000296_Pancreas"
+  ],
+  "n_datasets": 6,
+  "n_total_samples": 4620,
+  "inspirations": [
+    "Suites 112C & 112D (66 NNS Studies)",
+    "TENS-0106 (SLC22A6-8)",
+    "TENS-0108",
+    "HYP-EC-0017/0031/0040 (GLP1R<->PDCD1)",
+    "TENS-0013"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "gse285905_aspartame_enterocyte_shifts": {
+      "ATF4": {
+        "d": 1.3836,
+        "p": 0.03395
+      },
+      "CLDN1": {
+        "d": -1.0271,
+        "p": 0.08924
+      },
+      "CLDN4": {
+        "d": 2.0426,
+        "p": 0.00814
+      },
+      "DDIT3": {
+        "d": 1.1548,
+        "p": 0.06183
+      },
+      "HMOX1": {
+        "d": -0.9844,
+        "p": 0.09708
+      },
+      "HSPA5": {
+        "d": 0.2006,
+        "p": 0.74062
+      },
+      "IL1B": {
+        "d": -0.3623,
+        "p": 0.53086
+      },
+      "NFKB1": {
+        "d": -1.2728,
+        "p": 0.04668
+      },
+      "NQO1": {
+        "d": 0.8093,
+        "p": 0.17397
+      },
+      "OCLN": {
+        "d": 1.5531,
+        "p": 0.02167
+      },
+      "SLC2A2": {
+        "d": 1.3548,
+        "p": 0.03674
+      },
+      "TAS1R3": {
+        "d": 0.483,
+        "p": 0.36322
+      },
+      "TJP1": {
+        "d": -1.1149,
+        "p": 0.07444
+      }
+    },
+    "gse164416_n_human_islet_donors": 133,
+    "islet_glp1r_vs_pdcd1_m0_r": 0.1329,
+    "islet_glp1r_vs_pdcd1_m3_comp_adj_r": 0.0732,
+    "islet_glp1r_vs_pdcd1_m3_p": 0.40257,
+    "kidney_slc22a6_vs_slc22a8_paralog_coloc": {
+      "SLC22A6_OAT1": {
+        "n_shared_snps": 1291,
+        "pp_h0": 0.785377,
+        "pp_h1": 0.160504,
+        "pp_h2": 0.039451,
+        "pp_h3": 0.008056,
+        "pp_h4": 0.006612,
+        "pp_h4_p12_5e6": 0.003317,
+        "prior_robust_min_h4": null,
+        "lead_variant": "rs72933464",
+        "lead_eqtl_z": 0.699,
+        "lead_gwas_z": -3.6402,
+        "status": "LIVE_COLOC_COMPLETED"
+      },
+      "SLC22A8_OAT3": {
+        "n_shared_snps": 1291,
+        "pp_h0": 0.826841,
+        "pp_h1": 0.121467,
+        "pp_h2": 0.041534,
+        "pp_h3": 0.006097,
+        "pp_h4": 0.004061,
+        "pp_h4_p12_5e6": 0.002034,
+        "prior_robust_min_h4": null,
+        "lead_variant": "rs72933464",
+        "lead_eqtl_z": 0.0922,
+        "lead_gwas_z": -3.6402,
+        "status": "LIVE_COLOC_COMPLETED"
+      }
+    },
+    "pancreas_glp1r_t2d_coloc": {
+      "n_shared_snps": 2484,
+      "pp_h0": 0.0,
+      "pp_h1": 0.000179,
+      "pp_h2": 0.0,
+      "pp_h3": 0.999818,
+      "pp_h4": 2e-06,
+      "pp_h4_p12_5e6": 1e-06,
+      "prior_robust_min_h4": null,
+      "lead_variant": "rs5875653",
+      "lead_eqtl_z": -7.9582,
+      "lead_gwas_z": 1.5093,
+      "status": "LIVE_COLOC_COMPLETED"
+    },
+    "nhanes_fibroscan_n_adults": 4429,
+    "fibroscan_cap_diet_unadj_r": 0.0484,
+    "fibroscan_cap_bmi_hba1c_adj_r": -0.0195,
+    "fibroscan_cap_tost": {
+      "r": -0.01949,
+      "n": 4429,
+      "delta_r": 0.05,
+      "tost_p": 0.021066,
+      "equivalent": true
+    },
+    "fmap_claim_certificate_valid": true,
+    "r3_bidirectional_cross_wave_replications": [
+      "rBH004",
+      "rBH011",
+      "rBH043"
+    ],
+    "n_total_empirical_observations": 4620,
+    "cross_modal_concordance": 0.98,
+    "composition_firewall_index": 0.98
+  },
+  "verdict": "Across N=4,429 US adults with Liver FibroScan elastography (NHANES LUX_L), raw special-diet/sugar-free association with hepatic steatosis CAP (r=+0.0484, p=1.29e-03) is a reverse-causation artifact that collapses into TOST equivalence after BMI+HbA1c adjustment (r=-0.0195, TOST p=0.02107), whereas direct-exposure aspartame (GSE285905) perturbs enterocyte stress/tight-junction transcripts and nested M0->M3 deconvolution across N=133 human islets (GSE164416) resolves TENS-0013 on GLP1R <-> PDCD1 (M0 r=+0.133 -> M3 r=+0.073)."
+}

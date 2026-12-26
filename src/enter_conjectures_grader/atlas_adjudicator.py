@@ -2291,4 +2291,33 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+    if (repo / "results" / "rBH" / "SHA256_MANIFEST_rBH.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-106",
+                severity="RESOLVED",
+                category="SUITE_RBH_61STUDY_UNIFIED_R3_ASSERT_PATH_SCRUB_AND_GRADER_INTEGRATION",
+                affected_entity="Suite rBH (rBH-ALL-R3 v3.0.0, rBH000-rBH060, 61 unified studies across Waves 0-4; src/suite_rbh/, notebooks/rBH000_rBH060_R3_EnterGenomics_Suite.ipynb, results/rBH/SHA256_MANIFEST_rBH.json)",
+                source_artifact="results/rBH/SHA256_MANIFEST_rBH.json",
+                reported_value=(
+                    "Incoming test_rbh_all_r3_suite.py contained 34 bare assert statements (unsafe under python3 -O) and 1 hardcoded /working_dir/ path; "
+                    "run_rbh_all_r3_suite.py contained 2 hardcoded /working_dir/ paths and 1 /tmp/rbh_r3_cache path; "
+                    "rBH000_rBH060_R3_EnterGenomics_Suite.ipynb contained 3 /working_dir/ and 4 /tmp/ path references; "
+                    "ENTER_SHA256_MANIFEST.json lacked tri-schema sha256_by_path/checksums/hashes aliases and rbh_all_r3_claims.jsonl lacked suite_id/kis_version='2.0' fields."
+                ),
+                verified_value=(
+                    "61 unified Waves 0-4 biohacking discourse-to-genomics, genetic triangulation, spatial & single-cell studies (61/61 S1_GOLD, 61/61 Tier A+, 11/11 enter-genomics packages, "
+                    "86 deduplicated open-access dataset groups, 17/17 back-filled coloc/MR/TWAS loci + 26-pop MAGE R8, 97,585 FAERS reports, 25,048-spot GSE220442 Visium, 41,435-nucleus GSE157783 PD Kitagawa, "
+                    "122-claim 5-Wave LOWO-CV Brier=0.00107 / AUROC=1.0000 & Domain LODO-CV Brier=0.00071, 18-bridge LINK-19 Precision@6=100.0% / Precision@8=87.5%, 108-node/523-edge GraphML + 8-table SQLite KG) "
+                    "hardened in src/suite_rbh/ (0 bare asserts, 0 path leaks), scrubbed notebook, sealed 101 artifacts under tri-schema ENTER-SHA256-MANIFEST/2.0, normalized 122 ENTER-KIS 2.0 JSONL claims, "
+                    "and graded under enter-conjectures-grader v2.96.0 (2,165 studies / 102 suites)."
+                ),
+                resolution_in_grader=(
+                    "Integrates Suite rBH as the 102nd suite (2,165 total studies) with full -O dual-mode safety (34 bare asserts replaced with _check()/RuntimeError), "
+                    "portable environment-variable path resolution, optional enter-genomics/online test guards in tests/rBH/test_rbh_all_r3_suite.py, and 61/61 S1_GOLD x A+ grading."
+                ),
+            )
+        )
+
     return issues

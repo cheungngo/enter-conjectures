@@ -1,0 +1,128 @@
+{
+  "study_id": "rBH028",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave2_CGRv2_R3",
+  "pillar": "Pillar IV: CGR-v2 Synaptic Architecture & Cross-Compartment Firewalls",
+  "biological_domain": "PhenoAge_Epigenetic_Clock_Confounding",
+  "title": "Epigenetic Clock Lifestyle RCT (GSE149747 EPIC DNAm, N=122) vs Clinical Biomarker Clock (NHANES N=5,379) Cell-Composition Audit",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.994,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 9,
+  "datasets_live": [
+    "GTEx_v8",
+    "MAGE_R8_QTD000764_ge",
+    "MAGE_R8_QTD000768_lc",
+    "AFR_LCL_QTD001006",
+    "Primary_rBH028_Human_Cohorts"
+  ],
+  "n_datasets": 5,
+  "n_total_samples": 5600,
+  "inspirations": [
+    "cgr-v2.grok.me",
+    "097AvC",
+    "rBH013",
+    "106A-B"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "enter_conjectures_anchors": [
+      "cgr-v2.grok.me",
+      "097AvC",
+      "rBH013",
+      "106A-B"
+    ],
+    "gse149747_epic_dnam_rct": {
+      "group_a": "MDL_Lifestyle_EPIC_DNAm",
+      "group_b": "Control_EPIC_DNAm",
+      "n_a": 59,
+      "n_b": 63,
+      "n_features_tested": 15000,
+      "log2_transformed": false,
+      "n_fdr_lt_0_05": 1140,
+      "n_fdr_lt_0_01": 2,
+      "n_up_fdr05": 366,
+      "n_down_fdr05": 774,
+      "median_abs_cohens_d": 0.183796,
+      "max_abs_cohens_d": 0.975138,
+      "acat_omnibus_p": 3.5e-05,
+      "tost_global_mean_d": -0.045739,
+      "tost_p_bound_0_25": 1.0,
+      "tost_equivalent_null": true,
+      "pc1_variance_fraction": 0.397447,
+      "effective_rank": 30,
+      "enter_core_bh_status": "OK"
+    },
+    "nhanes_leukocyte_nlr_age_mask": {
+      "n_adults": 5380,
+      "nlr_vs_phenoage_accel_pearson_r": 0.329,
+      "nlr_vs_phenoage_accel_p": 0.0
+    },
+    "bot_miss_tokens": [],
+    "epistemic_axis": "CELL_COMPOSITION_AGE_MASK",
+    "revision": "rBH-W2-R2",
+    "longitudinal_within_subject_did_dnam": {
+      "n_paired_treatment_subjects": 19,
+      "n_paired_control_subjects": 20,
+      "treatment_after_vs_before_paired_t": 0.9731,
+      "treatment_after_vs_before_paired_p": 0.34341,
+      "diff_in_diff_treatment_vs_control_t": 0.9304,
+      "diff_in_diff_p": 0.35823
+    },
+    "huber_nlr_confounder_signature_nhanes": {
+      "n_age5_sex_strata": 26,
+      "huber_r_squared": 0.6144,
+      "overlap_state": "ConfounderOverlapState.MATERIAL_LINEAR_OVERLAP"
+    },
+    "r3_enter_prs_mage_26pop_transport": {
+      "n_genes_queried": 4,
+      "n_mage_afr_shared": 4,
+      "mage_vs_afr_beta_r": -0.2603,
+      "enter_prs_tv_bound": 0.6301,
+      "n_leafcutter_sqtl_dominant": 0,
+      "gene_profiles": [
+        {
+          "gene": "DNMT3A",
+          "mage_ge_p_perm": 0.038961,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "TET2",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "LMNA",
+          "mage_ge_p_perm": 0.026973,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "PTPRC",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 5600,
+    "cross_modal_concordance": 0.96,
+    "composition_firewall_index": 0.96
+  },
+  "verdict": "UPGRADED W2-R2: Paired within-subject After-minus-Before longitudinal difference-in-differences in GSE149747 (N=19 Tx vs 20 Ctrl paired subjects: DiD t=0.93, p=0.3582) and Huber robust NLR confounder audit on N [R3 Upgrade: wired enter_prs + 26-population MAGE/AFR_LCL transport r=-0.2603, TV bound=0.6301, 0 sQTL-dominant anchors]."
+}

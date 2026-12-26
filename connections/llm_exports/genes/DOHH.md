@@ -1,5 +1,5 @@
 # Gene Context Pack: DOHH (`GENE:DOHH`)
-- Studies: 9 | Suites: 6
+- Studies: 10 | Suites: 7
 
 ## Claims
 - `CLM-083FvD-000` (083FvD/083F): REPORTS_PRIMARY_FINDING `{'summary': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq) — Live 083F v2.0 empirical execution (4 datasets, 1 bot_MISS witnesses)', 'title': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
@@ -20,3 +20,5 @@
 - `CLM-CONN01vA-001` (CONN01vA/CONN01): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01vA', 'summary': 'Suite CONN01 (CONN01vA, LINK-19): SUPPORTED (bot_MISS=9)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
 - `CLM-REV002CvY-000` (REV002CvY/REV002C): REPORTS_PRIMARY_FINDING `{'summary': 'Suite REV002C (REV002CvY): PARTIAL (bot_MISS=0)', 'title': 'Polyamine Metabolism (ODC1/AMD1/SRM/SMS) x Hypusine-Translation (EIF5A/DHPS/DOHH) Axis'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
 - `CLM-REV002CvY-001` (REV002CvY/REV002C): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'REV002CvY', 'summary': 'Suite REV002C (REV002CvY): PARTIAL (bot_MISS=0)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-rBH056-000` (rBH056/rBH): REPORTS_PRIMARY_FINDING `{'summary': 'Prospectively validates #1 LINK-19 predicted bridge HYP-EC-0014 (IL7R <-> PDCD1, Adamic-Adar=4.63) and HYP-EC-0043/0044 (EIF5A/DOHH <-> PDCD1) across 12,052 human single-cell T-cells (48 biopsies, GSE120575) under patient-clustered CR2 inference after MKI67/TO', 'title': 'Centenarian Immune Checkpoints, EIF5A-DOHH Hypusination x PDCD1/IL7R Exhaustion & Host Viral-Oncology Compensation'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-rBH056-001` (rBH056/rBH): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rBH056', 'summary': 'Prospectively validates #1 LINK-19 predicted bridge HYP-EC-0014 (IL7R <-> PDCD1, Adamic-Adar=4.63) and HYP-EC-0043/0044 (EIF5A/DOHH <-> PDCD1) across 12,052 human single-cell T-cells (48 biopsies, GSE120575) under patien'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

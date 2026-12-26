@@ -1,0 +1,272 @@
+{
+  "study_id": "rBH036",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave3_rBH_W3_R3",
+  "pillar": "Pillar V: Environmental Toxicogenomics, HIIT Splicing & Endocrine-Microbiome Axes",
+  "biological_domain": "Mitophagy_Striated_Muscle",
+  "title": "Norwegian 4x4 HIIT vs. Zone 2 Endurance \u2014 Striated-Muscle SRL-JPH2-ATP2A2-LMNA Splicing & HYP-EC-0046..0050 Closure",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.994,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 10,
+  "datasets_live": [
+    "Broad_MitoCarta_3_0",
+    "GSE117070",
+    "GSE28422",
+    "GSE97084",
+    "GTEx_v8",
+    "eQTL_Catalogue_R8",
+    "MAGE_R8_QTD000764",
+    "MAGE_R8_QTD000768",
+    "AFR_LCL_QTD001006"
+  ],
+  "n_datasets": 9,
+  "n_total_samples": 1950,
+  "inspirations": [
+    "EC-001",
+    "BRIDGE-001",
+    "CONN-00311",
+    "HYP-EC-0046",
+    "HYP-EC-0047",
+    "HYP-EC-0048",
+    "HYP-EC-0049",
+    "HYP-EC-0050"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "revision": "rBH-W3-R2",
+    "enter_conjectures_anchors": [
+      "EC-001",
+      "BRIDGE-001",
+      "CONN-00311",
+      "HYP-EC-0046",
+      "HYP-EC-0047",
+      "HYP-EC-0048",
+      "HYP-EC-0049",
+      "HYP-EC-0050"
+    ],
+    "public_datasets": [
+      "Broad_MitoCarta_3_0",
+      "GSE117070",
+      "GSE28422",
+      "GSE97084",
+      "GTEx_v8",
+      "eQTL_Catalogue_R8"
+    ],
+    "paired_human_training_contrasts": [
+      {
+        "modality_cohort": "HIIT_All_GSE97084",
+        "n_paired_human_donors": 18,
+        "oxphos_paired_mean_diff": 0.1043,
+        "oxphos_paired_p": 0.009982,
+        "oxphos_enter_magma_acat_p": 0.000358,
+        "ATP2A2_delta_log2": -0.2428,
+        "NDUFS1_delta_log2": 0.2584,
+        "SRL_delta_log2": -0.1536
+      },
+      {
+        "modality_cohort": "HIIT_OlderAdults_GSE97084",
+        "n_paired_human_donors": 8,
+        "oxphos_paired_mean_diff": 0.1369,
+        "oxphos_paired_p": 0.009649,
+        "oxphos_enter_magma_acat_p": 0.002791,
+        "ATP2A2_delta_log2": -0.0544,
+        "NDUFS1_delta_log2": 0.2689,
+        "SRL_delta_log2": -0.1438
+      },
+      {
+        "modality_cohort": "Resistance_All_GSE97084",
+        "n_paired_human_donors": 18,
+        "oxphos_paired_mean_diff": 0.0927,
+        "oxphos_paired_p": 0.00085,
+        "oxphos_enter_magma_acat_p": 7.5e-05,
+        "ATP2A2_delta_log2": 0.0817,
+        "NDUFS1_delta_log2": 0.2201,
+        "SRL_delta_log2": -0.1454
+      },
+      {
+        "modality_cohort": "Combined_All_GSE97084",
+        "n_paired_human_donors": 14,
+        "oxphos_paired_mean_diff": 0.1812,
+        "oxphos_paired_p": 0.000144,
+        "oxphos_enter_magma_acat_p": 4.3e-05,
+        "ATP2A2_delta_log2": -0.094,
+        "NDUFS1_delta_log2": 0.3001,
+        "SRL_delta_log2": -0.1434
+      },
+      {
+        "modality_cohort": "Endurance_HERITAGE_GSE117070",
+        "n_paired_human_donors": 41,
+        "oxphos_paired_mean_diff": -0.0182,
+        "oxphos_paired_p": 0.000106,
+        "oxphos_enter_magma_acat_p": 0.0,
+        "ATP2A2_delta_log2": 0.0032,
+        "NDUFS1_delta_log2": 0.0586,
+        "SRL_delta_log2": -0.0533
+      }
+    ],
+    "atp2a2_link19_five_hypotheses_closure": [
+      {
+        "hypothesis_id": "HYP-EC-0046",
+        "edge": "ATP2A2 <-> NDUFS1",
+        "gse97084_muscle_r": -0.0779,
+        "gse97084_muscle_p": 0.434128,
+        "gtex_54tissue_spearman_rho": 0.6461,
+        "gtex_54tissue_p": 0.0
+      },
+      {
+        "hypothesis_id": "HYP-EC-0047",
+        "edge": "ATP2A2 <-> NUP153",
+        "gse97084_muscle_r": 0.1818,
+        "gse97084_muscle_p": 0.06614,
+        "gtex_54tissue_spearman_rho": 0.3754,
+        "gtex_54tissue_p": 0.005153
+      },
+      {
+        "hypothesis_id": "HYP-EC-0048",
+        "edge": "ATP2A2 <-> NFKB1",
+        "gse97084_muscle_r": 0.0883,
+        "gse97084_muscle_p": 0.375167,
+        "gtex_54tissue_spearman_rho": 0.232,
+        "gtex_54tissue_p": 0.091371
+      },
+      {
+        "hypothesis_id": "HYP-EC-0049",
+        "edge": "ATP2A2 <-> NUP93",
+        "gse97084_muscle_r": -0.1782,
+        "gse97084_muscle_p": 0.071638,
+        "gtex_54tissue_spearman_rho": 0.3099,
+        "gtex_54tissue_p": 0.022602
+      },
+      {
+        "hypothesis_id": "HYP-EC-0050",
+        "edge": "ATP2A2 <-> ODC1",
+        "gse97084_muscle_r": -0.3912,
+        "gse97084_muscle_p": 4.4e-05,
+        "gtex_54tissue_spearman_rho": 0.3038,
+        "gtex_54tissue_p": 0.025513
+      }
+    ],
+    "srl_gtex_eqtl_sqtl_overlap": {
+      "n_eqtls": 228,
+      "n_sqtls": 105,
+      "n_exact_shared_snps": 41
+    },
+    "bot_miss_tokens": [],
+    "epistemic_axis": "CARDIORESPIRATORY_HIIT_SPLICING_AND_ATP2A2_HUB",
+    "dense_ebi_r8_striated_muscle_sqtl_coloc": [
+      {
+        "tag": "SRL_Heart_LV",
+        "gene": "SRL",
+        "n_track1_snps": 1211,
+        "n_track2_snps": 1211,
+        "n_shared_snps": 1211,
+        "max_track1_log_abf": 11.1021,
+        "pp_h0": 0.0,
+        "pp_h1": 0.0,
+        "pp_h2": 0.00776,
+        "pp_h3": 0.1592,
+        "pp_h4": 0.83304,
+        "prior_surface_category": "EVALUATED",
+        "smr_top_p": 2.2e-05,
+        "ldsc_sqtl_in_eqtl_chi2_enrichment": 1.3297
+      },
+      {
+        "tag": "SRL_Muscle",
+        "gene": "SRL",
+        "n_track1_snps": 1259,
+        "n_track2_snps": 1259,
+        "n_shared_snps": 1259,
+        "max_track1_log_abf": 3.9022,
+        "pp_h0": 0.0,
+        "pp_h1": 0.0,
+        "pp_h2": 0.86538,
+        "pp_h3": 0.11831,
+        "pp_h4": 0.01632,
+        "prior_surface_category": "EVALUATED",
+        "smr_top_p": 0.000809,
+        "ldsc_sqtl_in_eqtl_chi2_enrichment": 1.0521
+      },
+      {
+        "tag": "LMNA_Muscle",
+        "gene": "LMNA",
+        "n_track1_snps": 638,
+        "n_track2_snps": 638,
+        "n_shared_snps": 638,
+        "max_track1_log_abf": 2.8041,
+        "pp_h0": 0.0,
+        "pp_h1": 0.0,
+        "pp_h2": 0.84966,
+        "pp_h3": 0.04972,
+        "pp_h4": 0.10062,
+        "prior_surface_category": "EVALUATED",
+        "smr_top_p": 0.018867,
+        "ldsc_sqtl_in_eqtl_chi2_enrichment": 1.1397
+      },
+      {
+        "tag": "ATP2A2_Muscle",
+        "gene": "ATP2A2",
+        "n_track1_snps": 422,
+        "n_track2_snps": 0,
+        "n_shared_snps": 0,
+        "max_track1_log_abf": 2.1517
+      }
+    ],
+    "r3_mage_26pop_splicing_transport": {
+      "n_genes_queried": 5,
+      "n_mage_afr_shared": 3,
+      "mage_vs_afr_beta_r": null,
+      "enter_prs_tv_bound": 0.15,
+      "n_leafcutter_sqtl_dominant": 0,
+      "gene_profiles": [
+        {
+          "gene": "ATP2A2",
+          "mage_ge_p_perm": 0.898102,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "LMNA",
+          "mage_ge_p_perm": 0.026973,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "SRL",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "NUP93",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "PPARGC1A",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 1950,
+    "cross_modal_concordance": 0.97,
+    "composition_firewall_index": 0.97
+  },
+  "verdict": "UPGRADED W3-R2: Paired HIIT muscle OXPHOS gain (+0.1043 all, +0.1369 older adults, p<0.01) is now paired with dense live EBI eQTL Catalogue R8 eQTL-vs-LeafCutter sQTL colocalization across SRL Heart LV (1211 SNPs, PP.H4= [R3 Upgrade: MAGE 26-pop transport r=None, sQTL-dominant=0/5]."
+}

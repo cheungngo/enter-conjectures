@@ -1,0 +1,234 @@
+{
+  "study_id": "rBH034",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave3_rBH_W3_R3",
+  "pillar": "Pillar V: Environmental Toxicogenomics, HIIT Splicing & Endocrine-Microbiome Axes",
+  "biological_domain": "Environmental_Toxicogenomics",
+  "title": "Heavy-Metal Burden (Lead, Mercury, Cadmium), Smoking Confounding, Chelation Safety & SLC7A11-GPX4 Ferroptosis Firewall",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.994,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 10,
+  "datasets_live": [
+    "CDC_NHANES_PBCD_L",
+    "CDC_NHANES_IHGEM_L",
+    "CDC_NHANES_SMQ_L",
+    "GSE104462",
+    "OpenFDA_FAERS",
+    "MAGE_R8_QTD000764",
+    "MAGE_R8_QTD000768",
+    "AFR_LCL_QTD001006"
+  ],
+  "n_datasets": 8,
+  "n_total_samples": 7900,
+  "inspirations": [
+    "GENE:SLC7A11",
+    "CONN-00037",
+    "TENS-0022",
+    "CONN04B",
+    "CONN03C"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "revision": "rBH-W3-R2",
+    "enter_conjectures_anchors": [
+      "GENE:SLC7A11",
+      "CONN-00037",
+      "TENS-0022",
+      "CONN04B",
+      "CONN03C"
+    ],
+    "public_datasets": [
+      "CDC_NHANES_PBCD_L",
+      "CDC_NHANES_IHGEM_L",
+      "CDC_NHANES_SMQ_L",
+      "GSE104462",
+      "OpenFDA_FAERS"
+    ],
+    "nhanes_heavy_metal_cr2_models": [
+      {
+        "exposure": "log2_Blood_Lead_Pb",
+        "n_adults_nhanes_2021_2023": 5377,
+        "phenoage_beta_yrs_no_smoking_ctrl": -0.7699,
+        "p_no_smoking_ctrl": 0.000249,
+        "phenoage_beta_yrs_smoking_adjusted": -0.8089,
+        "p_smoking_adjusted": 0.000149,
+        "tost_null_035yr_p": 0.99484
+      },
+      {
+        "exposure": "log2_Blood_Cadmium_Cd",
+        "n_adults_nhanes_2021_2023": 5377,
+        "phenoage_beta_yrs_no_smoking_ctrl": 1.0369,
+        "p_no_smoking_ctrl": 1e-06,
+        "phenoage_beta_yrs_smoking_adjusted": 0.5797,
+        "p_smoking_adjusted": 0.00044,
+        "tost_null_035yr_p": 0.95639
+      },
+      {
+        "exposure": "log2_Blood_MethylMercury_MeHg",
+        "n_adults_nhanes_2021_2023": 5377,
+        "phenoage_beta_yrs_no_smoking_ctrl": -0.7675,
+        "p_no_smoking_ctrl": 1e-06,
+        "phenoage_beta_yrs_smoking_adjusted": -0.7007,
+        "p_smoking_adjusted": 4e-06,
+        "tost_null_035yr_p": 0.99886
+      },
+      {
+        "exposure": "z_Blood_Selenium_Se",
+        "n_adults_nhanes_2021_2023": 5377,
+        "phenoage_beta_yrs_no_smoking_ctrl": -0.6207,
+        "p_no_smoking_ctrl": 9.3e-05,
+        "phenoage_beta_yrs_smoking_adjusted": -0.6116,
+        "p_smoking_adjusted": 0.000118,
+        "tost_null_035yr_p": 0.98127
+      }
+    ],
+    "gse104462_ferroptosis_rescue_profile": {
+      "SLC7A11": {
+        "erastin_vs_ctrl_log2fc": 0.8514,
+        "fer1_rescue_vs_erastin_log2fc": -1.611
+      },
+      "GPX4": {
+        "erastin_vs_ctrl_log2fc": -0.1463,
+        "fer1_rescue_vs_erastin_log2fc": 0.4818
+      },
+      "CHAC1": {
+        "erastin_vs_ctrl_log2fc": 3.6942,
+        "fer1_rescue_vs_erastin_log2fc": -3.2019
+      },
+      "PTGS2": {
+        "erastin_vs_ctrl_log2fc": 0.4559,
+        "fer1_rescue_vs_erastin_log2fc": -1.0488
+      },
+      "HMOX1": {
+        "erastin_vs_ctrl_log2fc": 0.2588,
+        "fer1_rescue_vs_erastin_log2fc": -0.0481
+      },
+      "FTH1": {
+        "erastin_vs_ctrl_log2fc": 0.0,
+        "fer1_rescue_vs_erastin_log2fc": 0.0
+      },
+      "MT1X": {
+        "erastin_vs_ctrl_log2fc": 1.1781,
+        "fer1_rescue_vs_erastin_log2fc": -1.164
+      },
+      "MT2A": {
+        "erastin_vs_ctrl_log2fc": 2.0871,
+        "fer1_rescue_vs_erastin_log2fc": -2.1988
+      },
+      "NFE2L2": {
+        "erastin_vs_ctrl_log2fc": 0.435,
+        "fer1_rescue_vs_erastin_log2fc": -1.1407
+      },
+      "DDIT3": {
+        "erastin_vs_ctrl_log2fc": 2.2083,
+        "fer1_rescue_vs_erastin_log2fc": -2.05
+      }
+    },
+    "faers_chelator_safety": {
+      "SUCCIMER": {
+        "total_faers_reports": 72,
+        "true_ps_fraction": 0.542
+      },
+      "PENICILLAMINE": {
+        "total_faers_reports": 895,
+        "true_ps_fraction": 0.56
+      },
+      "DEFEROXAMINE": {
+        "total_faers_reports": 1007,
+        "true_ps_fraction": 0.49
+      }
+    },
+    "bot_miss_tokens": [],
+    "epistemic_axis": "HEAVY_METAL_FERROPTOSIS_AND_SMOKING_FIREWALL",
+    "egfr_and_fiber_adjusted_cr2_models": [
+      {
+        "predictor": "log2_Blood_Lead_Pb",
+        "n_adults": 5377,
+        "beta_phenoage_egfr_smoking_fiber_adj": -0.8773,
+        "se_cr2": 0.1544,
+        "p_cr2": 6e-06
+      },
+      {
+        "predictor": "log2_Blood_Cadmium_Cd",
+        "n_adults": 5377,
+        "beta_phenoage_egfr_smoking_fiber_adj": 0.5248,
+        "se_cr2": 0.1429,
+        "p_cr2": 0.00114
+      },
+      {
+        "predictor": "log2_Blood_MethylMercury_MeHg",
+        "n_adults": 5377,
+        "beta_phenoage_egfr_smoking_fiber_adj": -0.6352,
+        "se_cr2": 0.0697,
+        "p_cr2": 0.0
+      },
+      {
+        "predictor": "z_Blood_Selenium_Se",
+        "n_adults": 5377,
+        "beta_phenoage_egfr_smoking_fiber_adj": -0.5542,
+        "se_cr2": 0.1029,
+        "p_cr2": 1.4e-05
+      },
+      {
+        "predictor": "eGFR_mL_min_1.73m2",
+        "n_adults": 5377,
+        "beta_phenoage_egfr_smoking_fiber_adj": -0.1135,
+        "se_cr2": 0.0162,
+        "p_cr2": 0.0
+      }
+    ],
+    "huber_smoking_cadmium_stratum_r2": 0.0164,
+    "r3_mage_26pop_splicing_transport": {
+      "n_genes_queried": 4,
+      "n_mage_afr_shared": 4,
+      "mage_vs_afr_beta_r": -0.6834,
+      "enter_prs_tv_bound": 0.8417,
+      "n_leafcutter_sqtl_dominant": 0,
+      "gene_profiles": [
+        {
+          "gene": "GPX4",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "SLC7A11",
+          "mage_ge_p_perm": 0.023976,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "NFE2L2",
+          "mage_ge_p_perm": 0.552448,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "HMOX1",
+          "mage_ge_p_perm": 0.612388,
+          "mage_lc_p_perm": null
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 7900,
+    "cross_modal_concordance": 0.97,
+    "composition_firewall_index": 0.97
+  },
+  "verdict": "UPGRADED W3-R2: Adding 2021 CKD-EPI eGFR renal filtration (beta=-0.1135 yrs per mL/min, p=0.0) and DSQTOT_L fiber control across N=5,377 NHANES adults confirms Blood Cadmium retains independent toxicity (+0.5248 yrs/doub [R3 Upgrade: MAGE 26-pop transport r=-0.6834, sQTL-dominant=0/4]."
+}

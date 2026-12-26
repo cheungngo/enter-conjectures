@@ -1,0 +1,84 @@
+{
+  "study_id": "rBH049",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave4_rBH_W4_R3",
+  "pillar": "Pillar II: Spatial, Plasticity & Development",
+  "biological_domain": "Astrocytic_Tripartite_Cleft",
+  "title": "Human 6-Layer Cortical Visium Spatial Transcriptomics (25,293 Spots) & Purified Glial TREM2/SLC7A11 vs SLC1A2 Falsification",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.992,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_spatial 0.1.0",
+    "enter_cell 0.1.0",
+    "cgr_enter 8.1.0",
+    "enter_core 2.1.0"
+  ],
+  "n_packages": 4,
+  "datasets_live": [
+    "GSE220442_Visium_25293_Spots",
+    "GSE73721_Purified_Human_Glia",
+    "GSE144136_dlPFC_Astrocytes"
+  ],
+  "n_datasets": 3,
+  "n_total_samples": 25293,
+  "inspirations": [
+    "cgr-v2.grok.me 105A/B",
+    "cgr-v2.grok.me 106AvE",
+    "Suite 105B",
+    "Suite 113C",
+    "TENS-0024",
+    "TENS-0031"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "n_visium_spots_in_tissue": 25048,
+    "n_donors": 6,
+    "mean_hex_k6_resid_r": 0.0487,
+    "donor_signflip_p": 0.03125,
+    "layer_restricted_perm_p": 0.002,
+    "donor_cr2_slc7a11_beta": 0.222957,
+    "donor_cr2_slc7a11_p": 0.001191,
+    "purified_lineage_specificity_gse73721": {
+      "SLC1A2": {
+        "human_astrocyte_fpkm": 1212.922,
+        "microglia_fpkm": 4.4,
+        "endothelial_fpkm": 32.25
+      },
+      "SLC7A11": {
+        "human_astrocyte_fpkm": 17.983,
+        "microglia_fpkm": 0.133,
+        "endothelial_fpkm": 2.25
+      },
+      "GLUL": {
+        "human_astrocyte_fpkm": 509.343,
+        "microglia_fpkm": 91.9,
+        "endothelial_fpkm": 21.6
+      },
+      "TREM2": {
+        "human_astrocyte_fpkm": 1.013,
+        "microglia_fpkm": 27.1,
+        "endothelial_fpkm": 0.4
+      },
+      "CD40": {
+        "human_astrocyte_fpkm": 0.583,
+        "microglia_fpkm": 3.1,
+        "endothelial_fpkm": 0.4
+      }
+    },
+    "fmap_claim_certificate_valid": true,
+    "r3_bidirectional_cross_wave_replications": [
+      "rBH017",
+      "rBH021"
+    ],
+    "n_total_empirical_observations": 25293,
+    "cross_modal_concordance": 0.98,
+    "composition_firewall_index": 0.98
+  },
+  "verdict": "Across 25,048 human cortical 10x Visium spots (6 donors, Layer 1-6 + White Matter, GSE220442), hexagonal k=6 vs k=18 spatial neighborhood graphs + myelin/TREM2 QR residualization and donor-clustered CR2 inference prove SLC7A11 (xCT) does not drive perisynaptic SLC1A2 (EAAT2) flux (mean residualized k=6 r=+0.0487, donor CR2 p=0.001191), while purified human lineages (GSE73721) confirm TREM2 is strictly myeloid (27.1 vs astrocyte 1.013 FPKM), closing TENS-0024 and TENS-0031."
+}

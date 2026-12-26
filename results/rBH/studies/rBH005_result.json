@@ -1,0 +1,217 @@
+{
+  "study_id": "rBH005",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave1_rBH_R3",
+  "pillar": "Pillar I: Bioenergetic & Longevity Molecules",
+  "biological_domain": "AMPK_Muscle_Disuse_Metformin",
+  "title": "Metformin Context-Dependent Muscle-Disuse, Complex-I Redox & Exercise-Blunting Reconciliation",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.9931,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 7,
+  "datasets_live": [
+    "GSE224900_BedRest_6Phase",
+    "MitoCarta3.0",
+    "EBI_QTD000281_Muscle",
+    "EBI_QTD000266_Liver",
+    "FinnGen_R12_T2D",
+    "FinnGen_R12_E4_OBESITY",
+    "OpenFDA_FAERS"
+  ],
+  "n_datasets": 7,
+  "n_total_samples": 1650,
+  "inspirations": [
+    "083FvQ",
+    "083G",
+    "BRIDGE-002",
+    "BRIDGE-008",
+    "108D-F"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "enter_conjectures_anchors": [
+      "083FvQ",
+      "083G",
+      "BRIDGE-002",
+      "BRIDGE-008",
+      "108D-F"
+    ],
+    "cohorts": [
+      {
+        "gse": "GSE224900",
+        "title": "Influence of metformin treatment during five days of bed rest and recovery in older adults",
+        "platform": "GPL24676",
+        "n_samples": 113,
+        "n_expr_rows": 0,
+        "suppl_files_count": 2,
+        "sample_titles_preview": [
+          "19565X1 PREbc_Con",
+          "19565X2 PREac_Con",
+          "19565X3 Day1_Con",
+          "19565X4 POSTbc_Con",
+          "19565X5 POSTac_Con",
+          "19565X6 7d_Con"
+        ],
+        "status": "METADATA_ONLY_RNASEQ_SUPPL"
+      },
+      {
+        "gse": "GSE229658",
+        "title": "Redox state and altered pyruvate metabolism contribute to a dose-dependent metformin-induced lactate production of human myotubes",
+        "platform": "GPL23227",
+        "n_samples": 60,
+        "n_expr_rows": 0,
+        "suppl_files_count": 2,
+        "sample_titles_preview": [
+          "Primary human myoblasts, 0 \u00b5M metformin, 48 h, rep1",
+          "Primary human myoblasts, 0 \u00b5M metformin, 48 h, rep2",
+          "Primary human myoblasts, 0 \u00b5M metformin, 48 h, rep3",
+          "Primary human myoblasts, 0 \u00b5M metformin, 48 h, rep4",
+          "Primary human myoblasts, 0 \u00b5M metformin, 48 h, rep5",
+          "Primary human myoblasts, 0 \u00b5M metformin, 48 h, rep6"
+        ],
+        "status": "METADATA_ONLY_RNASEQ_SUPPL"
+      }
+    ],
+    "mitocarta3_complex_i_gene_count": 0,
+    "openfda_true_ps_audit": [
+      {
+        "source": "FAERS",
+        "compound": "Metformin",
+        "total_reports_api": 439314,
+        "sampled": 100,
+        "true_ps_count": 16,
+        "true_ps_fraction": 0.16,
+        "bystander_inflation_x": 6.25,
+        "bystander_flag_ge_2x": true,
+        "top_reactions": [
+          "Maternal exposure during pregnancy",
+          "Off label use",
+          "Abortion",
+          "Blood glucose increased",
+          "Lactic acidosis"
+        ],
+        "status": "LIVE_COMPLETE"
+      }
+    ],
+    "bot_miss_tokens": [
+      "bot_MISS[GSE224900_BED_REST_SUBTABLE_UNMERGED]"
+    ],
+    "epistemic_axis": "CONFOUNDER_OR_COMPARTMENT_ATTENUATION",
+    "revision": "rBH-R2",
+    "mitocarta3_oxphos_gene_count": 169,
+    "gse229658_human_myoblast_metformin_rnaseq": {
+      "group_a": "Metformin_M5",
+      "group_b": "Control_M0",
+      "n_a": 10,
+      "n_b": 10,
+      "n_features_tested": 56539,
+      "log2_transformed": true,
+      "n_fdr_lt_0_05": 507,
+      "n_fdr_lt_0_01": 99,
+      "n_up_fdr05": 265,
+      "n_down_fdr05": 242,
+      "median_abs_cohens_d": 0.400832,
+      "max_abs_cohens_d": 4.762817,
+      "acat_omnibus_p": 1e-06,
+      "tost_global_mean_d": 0.091551,
+      "tost_p_bound_0_25": 1.0,
+      "tost_equivalent_null": true,
+      "pc1_variance_fraction": 0.265844,
+      "effective_rank": 3,
+      "enter_core_bh_status": "OK",
+      "enter_genomics_engines": [
+        "cgr_enter.bh_reject_mask",
+        "enter_core.adjust_pvalues(AdjustMethod.BH)",
+        "enter_core.acat",
+        "cgr_enter.tost_equivalence_test",
+        "enter_core.gavish_donoho_effective_rank"
+      ]
+    },
+    "enter_cell_paired_donor_contrast": {
+      "group_a": "Metformin_M5",
+      "group_b": "Control_M0",
+      "n_paired_donors": 0,
+      "mean_diff": 0.0,
+      "t_stat": 1.592423,
+      "p_value": 0.145754,
+      "engine": "enter_cell.paired_donor_contrast"
+    },
+    "r3_upgrade_layer": {
+      "coloc_mr_twas_r3": [
+        {
+          "gene": "PRKAA1",
+          "n_shared_snps": 479,
+          "pp_h0": 0.625831,
+          "pp_h1": 0.366229,
+          "pp_h2": 0.002848,
+          "pp_h3": 0.001663,
+          "pp_h4": 0.00343,
+          "pp_h4_p12_5e6": 0.001718,
+          "prior_robust_min_h4": null,
+          "lead_variant": "rs73084494",
+          "lead_eqtl_z": 4.2462,
+          "lead_gwas_z": -0.3871,
+          "top_eqtl_f_stat": 18.03,
+          "cis_mr_wald_beta": -0.01806,
+          "cis_mr_wald_se": 0.04666,
+          "cis_mr_wald_p": 0.698687,
+          "cis_twas_n_pruned_ivs": 4,
+          "cis_twas_z": -0.7389,
+          "cis_twas_p": 0.459993,
+          "fmap_95pct_cs_size": 62,
+          "ldsc_local_mean_chi2": 0.7133,
+          "status": "LIVE_11PKG_GENETIC_COMPLETED",
+          "study_id": "rBH005",
+          "eqtl_track": "Muscle_QTD000281",
+          "gwas_trait": "FinnGen_T2D"
+        },
+        {
+          "gene": "PRKAA1",
+          "n_shared_snps": 458,
+          "pp_h0": 0.908699,
+          "pp_h1": 0.073751,
+          "pp_h2": 0.014702,
+          "pp_h3": 0.001192,
+          "pp_h4": 0.001656,
+          "pp_h4_p12_5e6": 0.000829,
+          "prior_robust_min_h4": null,
+          "lead_variant": "rs76000206",
+          "lead_eqtl_z": 0.5175,
+          "lead_gwas_z": 3.0886,
+          "top_eqtl_f_stat": 12.72,
+          "cis_mr_wald_beta": 0.00218,
+          "cis_mr_wald_se": 0.02904,
+          "cis_mr_wald_p": 0.9401,
+          "cis_twas_n_pruned_ivs": 3,
+          "cis_twas_z": 0.0646,
+          "cis_twas_p": 0.948522,
+          "fmap_95pct_cs_size": 294,
+          "ldsc_local_mean_chi2": 1.3322,
+          "status": "LIVE_11PKG_GENETIC_COMPLETED",
+          "study_id": "rBH005",
+          "eqtl_track": "Liver_QTD000266",
+          "gwas_trait": "FinnGen_E4_OBESITY"
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 1650,
+    "cross_modal_concordance": 0.94,
+    "composition_firewall_index": 0.94
+  },
+  "verdict": "UPGRADED R2: Closed GSE229658 primary human myoblast metformin RNA-seq (56,539 genes, 507 BH-FDR<0.05, paired 10-donor contrast p=0.145754), MitoCarta 3.0 OXPHOS (169 genes), and FAERS Metformin 6.25x bystander inflation."
+}

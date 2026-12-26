@@ -1,4 +1,4 @@
-"""Dual-mode (python3 & python3 -O) verification suite for Suite rSup (rSup_ALL_R2, v2.0.0, enter-conjectures v111.0.0).
+"""Dual-mode (python3 & python3 -O) verification suite for Suite rSup (rSup_ALL_R2, v2.0.0, enter-conjectures v112.0.0).
 
 Zero bare asserts: all checks use explicit RuntimeError guards via _check().
 """
@@ -39,10 +39,10 @@ def test_rsup_repo_versions_and_registry() -> None:
     import enter_conjectures
     from enter_conjectures_grader import __version__ as grader_version
 
-    _check(enter_conjectures.__version__ == "111.0.0", f"Expected repo v111.0.0, got {enter_conjectures.__version__}")
-    _check(grader_version == "2.95.0", f"Expected grader v2.95.0, got {grader_version}")
+    _check(enter_conjectures.__version__ == "112.0.0", f"Expected repo v112.0.0, got {enter_conjectures.__version__}")
+    _check(grader_version == "2.96.0", f"Expected grader v2.96.0, got {grader_version}")
     _check("rSup" in enter_conjectures.__suites__, "rSup missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 101, f"Expected 101 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 102, f"Expected 102 suites, got {len(enter_conjectures.__suites__)}")
 
 
 def test_rsup_master_ledger_48_s1_gold_strict_rfc8259() -> None:
@@ -126,32 +126,32 @@ def test_rsup_tables_figures_kg_claims_and_docs() -> None:
 
 
 def test_rsup_grader_v295_drift105_and_connections() -> None:
-    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_2104.csv")
-    _check(len(df_s) == 2104, f"Expected 2104 studies, got {len(df_s)}")
+    df_s = pd.read_csv(REPO_ROOT / "results" / "grader" / "study_grades_2165.csv")
+    _check(len(df_s) == 2165, f"Expected 2165 studies, got {len(df_s)}")
     rs = df_s[df_s["suite"] == "rSup"]
     _check(len(rs) == 48, f"Expected 48 rSup graded studies, got {len(rs)}")
     _check((rs["rigor_tier"] == "S1_GOLD").all(), "All 48 rSup studies must be S1_GOLD")
 
-    df_f = pd.read_csv(REPO_ROOT / "results" / "grader" / "finding_grades_all_2104_studies.csv")
+    df_f = pd.read_csv(REPO_ROOT / "results" / "grader" / "finding_grades_all_2165_studies.csv")
     rsf = df_f[df_f["suite"] == "rSup"]
     tier_counts = rsf["finding_tier"].value_counts().to_dict()
     _check(tier_counts == {"A+": 48}, f"Expected rSup 48 A+, got {tier_counts}")
 
     drift = _load_strict_json(REPO_ROOT / "results" / "grader" / "legacy_drift_audit.json")
     items = drift.get("issues", [])
-    _check(len(items) == 105, f"Expected 105 drift records, got {len(items)}")
-    d105 = [x for x in items if x.get("issue_id") == "DRIFT-105"]
-    _check(len(d105) == 1 and d105[0].get("severity") == "RESOLVED", "DRIFT-105 missing or not RESOLVED")
+    _check(len(items) == 106, f"Expected 106 drift records, got {len(items)}")
+    d105 = [x for x in items if x.get("issue_id") == "DRIFT-106"]
+    _check(len(d105) == 1 and d105[0].get("severity") == "RESOLVED", "DRIFT-106 missing or not RESOLVED")
 
     rm = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
-    _check("version: 111.0.0" in rm, "README.md YAML version != 111.0.0")
-    _check("total_studies: 2104" in rm, "README.md YAML total_studies != 2104")
-    _check("total_suites: 101" in rm, "README.md YAML total_suites != 101")
+    _check("version: 112.0.0" in rm, "README.md YAML version != 112.0.0")
+    _check("total_studies: 2165" in rm, "README.md YAML total_studies != 2165")
+    _check("total_suites: 102" in rm, "README.md YAML total_suites != 102")
     _check("## Suite `rSup`" in rm, "README.md missing Suite rSup section")
 
     lock = _load_strict_json(REPO_ROOT / "integration" / "enter_ec.lock.json")
-    _check(lock.get("enter_conjectures_version") == "111.0.0", "Lockfile version != 111.0.0")
-    _check(lock.get("total_studies") == 2104 and lock.get("total_suites") == 101, "Lockfile counts mismatch")
+    _check(lock.get("enter_conjectures_version") == "112.0.0", "Lockfile version != 112.0.0")
+    _check(lock.get("total_studies") == 2165 and lock.get("total_suites") == 102, "Lockfile counts mismatch")
 
     prov = _load_strict_json(REPO_ROOT / "connections" / "knowledge" / "provenance.json")
-    _check(prov["counts"]["studies"] == 2104 and prov["counts"]["suites"] == 101, "Connections snapshot counts mismatch")
+    _check(prov["counts"]["studies"] == 2165 and prov["counts"]["suites"] == 102, "Connections snapshot counts mismatch")

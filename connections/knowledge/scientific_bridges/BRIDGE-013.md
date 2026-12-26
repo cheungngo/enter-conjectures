@@ -1,11 +1,11 @@
-# BRIDGE-013: Data-Driven Bridge (LINK-20): Atlas v9 target NFKB1 (tier UNKNOWN) triangulated across 6 studies
+# BRIDGE-013: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for NFKB1
 
-- **Source Connection:** `CONN-00410` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.3` | **Priority Score:** `75.05`
+- **Source Connection:** `CONN-00459` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.43` | **Priority Score:** `74.45`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:NFKB1 across 6 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:NFKB1 across 7 suites.
 
 ## Supporting Studies
 - `108DvQ` (108Dv)
@@ -13,6 +13,8 @@ Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GEN
 - `ATLAS_V9` (UNKNOWN)
 - `CONN05BvB` (CONN05B)
 - `CONN05vC` (CONN05)
+- `rBH023` (rBH)
+- `rBH059` (rBH)
 - `rSup046` (rSup)
 
 ## Alternative Explanations

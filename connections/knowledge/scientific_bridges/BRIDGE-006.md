@@ -3,8 +3,8 @@
 - **Category:** `MECHANISTIC_SYNTHESIS`
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
-- **Priority Score:** `94.0`
-- **Matched Live Studies:** 16 across 8 suites (082A, 108J, 112A, 112D, CONN03C, CONN07A, rDrugN, rSup)
+- **Priority Score:** `98.0`
+- **Matched Live Studies:** 19 across 9 suites (082A, 108J, 112A, 112D, CONN03C, CONN07A, rBH, rDrugN, rSup)
 
 ## Summary
 Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp metabolomics with proteostasis stress across neurodegenerative and metabolic studies.
@@ -19,9 +19,9 @@ Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp meta
 - `CONN03CvD` (CONN03C, rigor=S1_GOLD/100.0, finding=A+): GTEx v8 Wakefield ABF Colocalization & HYP-EC-0009 Firewall for FOXRED2, TXNDC16, KMO & IDO1
 - `CONN03CvF` (CONN03C, rigor=S1_GOLD/100.0, finding=A+): cgr-v2 Adaptive ERAD vs Maladaptive UPR Apoptosis Balance Across AD, Psych & PD Cortex
 - `CONN07AvQ` (CONN07A, rigor=S1_GOLD/100.0, finding=A+): FOXRED2 and TXNDC16 Coordination with ER Folding, ERAD and ER Calcium Homeostasis Across Cardiomyocytes and Cortical Neurons
-- `rDrugN013` (rDrugN, rigor=S1_GOLD/100.0, finding=A+): alpha,alpha-Trehalose Autophagy-ERAD-Kynurenine Coupling (TFEB-FOXRED2-TXNDC16) vs HTR1A in Affective & Neurodegenerative Cortex
-- `rSup023` (rSup, rigor=S1_GOLD/100.0, finding=A+): 132-Gene Peripheral-to-CNS Firewall, FOXRED2 (BRIDGE-006) 3-Tissue HyPrColoc & Vertebrate Conservation
-- `112AvX` (112A, rigor=S1_GOLD/96.0, finding=B): Reactome insulin/PI3K-Akt/UPR/adipogenesis matched-null audit
+- `rBH031` (rBH, rigor=S1_GOLD/100.0, finding=A+): Sulforaphane (NRF2-KEAP1) & GlyNAC Glutathione Synthesis vs. Reductive-Stress & FOXRED2/TXNDC16 ERAD-UPR Balance
+- `rBH042` (rBH, rigor=S1_GOLD/100.0, finding=A+): Oral-Periodontal Bacteremia (N=557), Nitrate-NOS3-EPHX2 Axis & Kynurenine-FOXRED2/TXNDC16 Vascular Concordance
+- `rBH054` (rBH, rigor=S1_GOLD/100.0, finding=A+): Parkinson's Midbrain 41,435-Nucleus Kitagawa Dopaminergic Identity Erosion vs Neuronal Loss & FOXRED2 ERAD Audit
 
 ## Contradictory / Opposing Evidence
 - No direct contradiction IDs linked; verify context-dependence manually.

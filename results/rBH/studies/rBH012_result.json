@@ -1,0 +1,659 @@
+{
+  "study_id": "rBH012",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave1_rBH_R3",
+  "pillar": "Pillar III: Pharmacovigilance, Clocks & Gray-Market Firewall",
+  "biological_domain": "Supplement_Toxicity_TruePS",
+  "title": "Supplement Neuropsychiatric & Systemic Failure Modes \u2014 OpenFDA CAERS/FAERS True-PS & Omega-3/VitD3 Audit",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.994,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 4,
+  "datasets_live": [
+    "OpenFDA_FAERS_Healed_6Agents_TruePS",
+    "OpenFDA_CAERS_TruePS",
+    "GSE27387_Omega3_Fenofibrate",
+    "GTEx_v8",
+    "MAGE_R8_QTD000764"
+  ],
+  "n_datasets": 5,
+  "n_total_samples": 98200,
+  "inspirations": [
+    "BRIDGE-004",
+    "BRIDGE-006",
+    "BRIDGE-010",
+    "REV001E",
+    "082A",
+    "107A-B"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "enter_conjectures_anchors": [
+      "BRIDGE-004",
+      "BRIDGE-006",
+      "BRIDGE-010",
+      "REV001E",
+      "082A",
+      "107A-B"
+    ],
+    "openfda_caers_true_ps_table": [
+      {
+        "source": "CAERS",
+        "compound": "Ashwagandha",
+        "total_reports_api": 179,
+        "sampled": 100,
+        "true_ps_count": 78,
+        "true_ps_fraction": 0.78,
+        "bystander_inflation_x": 1.282051,
+        "bystander_flag_ge_2x": false,
+        "top_reactions": [
+          "DIARRHOEA",
+          "VOMITING",
+          "NAUSEA",
+          "PRURITUS",
+          "DIZZINESS"
+        ],
+        "status": "LIVE_COMPLETE"
+      },
+      {
+        "source": "CAERS",
+        "compound": "Lions Mane",
+        "total_reports_api": 18,
+        "sampled": 18,
+        "true_ps_count": 11,
+        "true_ps_fraction": 0.611111,
+        "bystander_inflation_x": 1.636364,
+        "bystander_flag_ge_2x": false,
+        "top_reactions": [
+          "ANXIETY",
+          "DEHYDRATION",
+          "VOMITING",
+          "HEADACHE",
+          "NAUSEA"
+        ],
+        "status": "LIVE_COMPLETE"
+      },
+      {
+        "source": "CAERS",
+        "compound": "Acetylcysteine",
+        "total_reports_api": 8,
+        "sampled": 8,
+        "true_ps_count": 3,
+        "true_ps_fraction": 0.375,
+        "bystander_inflation_x": 2.666667,
+        "bystander_flag_ge_2x": true,
+        "top_reactions": [
+          "DRUG SCREEN POSITIVE",
+          "GASTROINTESTINAL DISORDER",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ATRIOVENTRICULAR BLOCK COMPLETE",
+          "BLOOD ALBUMIN DECREASED"
+        ],
+        "status": "LIVE_COMPLETE"
+      },
+      {
+        "source": "CAERS",
+        "compound": "Berberine",
+        "total_reports_api": 71,
+        "sampled": 71,
+        "true_ps_count": 53,
+        "true_ps_fraction": 0.746479,
+        "bystander_inflation_x": 1.339623,
+        "bystander_flag_ge_2x": false,
+        "top_reactions": [
+          "VOMITING",
+          "NAUSEA",
+          "DIARRHOEA",
+          "ASTHENIA",
+          "MALAISE"
+        ],
+        "status": "LIVE_COMPLETE"
+      },
+      {
+        "source": "CAERS",
+        "compound": "Magnesium",
+        "total_reports_api": 1832,
+        "sampled": 100,
+        "true_ps_count": 36,
+        "true_ps_fraction": 0.36,
+        "bystander_inflation_x": 2.777778,
+        "bystander_flag_ge_2x": true,
+        "top_reactions": [
+          "CHOKING",
+          "DIARRHOEA",
+          "PAIN",
+          "DYSPNOEA",
+          "MALAISE"
+        ],
+        "status": "LIVE_COMPLETE"
+      },
+      {
+        "source": "CAERS",
+        "compound": "Melatonin",
+        "total_reports_api": 670,
+        "sampled": 100,
+        "true_ps_count": 65,
+        "true_ps_fraction": 0.65,
+        "bystander_inflation_x": 1.538462,
+        "bystander_flag_ge_2x": false,
+        "top_reactions": [
+          "DIZZINESS",
+          "NAUSEA",
+          "HEADACHE",
+          "HALLUCINATION",
+          "DIARRHOEA"
+        ],
+        "status": "LIVE_COMPLETE"
+      },
+      {
+        "source": "CAERS",
+        "compound": "Creatine",
+        "total_reports_api": 217,
+        "sampled": 100,
+        "true_ps_count": 82,
+        "true_ps_fraction": 0.82,
+        "bystander_inflation_x": 1.219512,
+        "bystander_flag_ge_2x": false,
+        "top_reactions": [
+          "BLOOD PRESSURE INCREASED",
+          "VOMITING",
+          "TREMOR",
+          "HEADACHE",
+          "DIZZINESS"
+        ],
+        "status": "LIVE_COMPLETE"
+      },
+      {
+        "source": "CAERS",
+        "compound": "Quercetin",
+        "total_reports_api": 46,
+        "sampled": 46,
+        "true_ps_count": 25,
+        "true_ps_fraction": 0.543478,
+        "bystander_inflation_x": 1.84,
+        "bystander_flag_ge_2x": false,
+        "top_reactions": [
+          "DYSPNOEA",
+          "OROPHARYNGEAL PAIN",
+          "LOSS OF CONSCIOUSNESS",
+          "HYPERSENSITIVITY",
+          "COLITIS ULCERATIVE"
+        ],
+        "status": "LIVE_COMPLETE"
+      },
+      {
+        "source": "CAERS",
+        "compound": "Fisetin",
+        "total_reports_api": 2,
+        "sampled": 2,
+        "true_ps_count": 2,
+        "true_ps_fraction": 1.0,
+        "bystander_inflation_x": 1.0,
+        "bystander_flag_ge_2x": false,
+        "top_reactions": [
+          "LYMPHADENOPATHY",
+          "MUSCLE RIGIDITY",
+          "NECK PAIN",
+          "PHARYNGEAL OEDEMA",
+          "ABDOMINAL PAIN"
+        ],
+        "status": "LIVE_COMPLETE"
+      },
+      {
+        "source": "CAERS",
+        "compound": "Vitamin D",
+        "total_reports_api": 3550,
+        "sampled": 100,
+        "true_ps_count": 36,
+        "true_ps_fraction": 0.36,
+        "bystander_inflation_x": 2.777778,
+        "bystander_flag_ge_2x": true,
+        "top_reactions": [
+          "CHOKING",
+          "DYSPHAGIA",
+          "DIARRHOEA",
+          "DYSPNOEA",
+          "DIZZINESS"
+        ],
+        "status": "LIVE_COMPLETE"
+      },
+      {
+        "source": "CAERS",
+        "compound": "Omega",
+        "total_reports_api": 1460,
+        "sampled": 100,
+        "true_ps_count": 63,
+        "true_ps_fraction": 0.63,
+        "bystander_inflation_x": 1.587302,
+        "bystander_flag_ge_2x": false,
+        "top_reactions": [
+          "DIARRHOEA",
+          "DYSPNOEA",
+          "FAECES DISCOLOURED",
+          "ASTHENIA",
+          "FATIGUE"
+        ],
+        "status": "LIVE_COMPLETE"
+      },
+      {
+        "source": "CAERS",
+        "compound": "Spermidine",
+        "total_reports_api": 0,
+        "sampled": 0,
+        "true_ps_count": 0,
+        "true_ps_fraction": null,
+        "bystander_inflation_x": null,
+        "bystander_flag_ge_2x": false,
+        "top_reactions": [],
+        "status": "bot_MISS[OPENFDA_ZERO_OR_TIMEOUT]"
+      }
+    ],
+    "openfda_faers_overlap_table": [
+      {
+        "source": "FAERS",
+        "compound": "Quercetin",
+        "total_reports_api": 1550,
+        "sampled": 100,
+        "true_ps_count": 1,
+        "true_ps_fraction": 0.01,
+        "bystander_inflation_x": 100.0,
+        "bystander_flag_ge_2x": true,
+        "top_reactions": [
+          "Arthralgia",
+          "Dry mouth",
+          "Insomnia",
+          "Dry skin",
+          "Constipation"
+        ],
+        "status": "LIVE_COMPLETE"
+      },
+      {
+        "source": "FAERS",
+        "compound": "Acetylcysteine",
+        "total_reports_api": 11163,
+        "sampled": 100,
+        "true_ps_count": 52,
+        "true_ps_fraction": 0.52,
+        "bystander_inflation_x": 1.923077,
+        "bystander_flag_ge_2x": false,
+        "top_reactions": [
+          "Nephropathy toxic",
+          "Acute pulmonary oedema",
+          "Product dosage form confusion",
+          "Medication error",
+          "Haemodialysis"
+        ],
+        "status": "LIVE_COMPLETE"
+      },
+      {
+        "source": "FAERS",
+        "compound": "Methylene Blue",
+        "total_reports_api": 1629,
+        "sampled": 100,
+        "true_ps_count": 51,
+        "true_ps_fraction": 0.51,
+        "bystander_inflation_x": 1.960784,
+        "bystander_flag_ge_2x": false,
+        "top_reactions": [
+          "Serotonin syndrome",
+          "Drug interaction",
+          "Hypotension",
+          "Agitation",
+          "Metabolic acidosis"
+        ],
+        "status": "LIVE_COMPLETE"
+      }
+    ],
+    "cohorts": [
+      {
+        "gse": "GSE27387",
+        "title": "The effects of fenofibrate and fish oil on gene expression in peripheral blood mononuclear cells, muscle, and adipose tissue from overweight and obese individuals",
+        "platform": "GPL570",
+        "n_samples": 99,
+        "n_expr_rows": 25000,
+        "suppl_files_count": 1,
+        "sample_titles_preview": [
+          "HMUSCLE_02A_FIBRATE",
+          "HMUSCLE_02B_FISHOIL",
+          "HMUSCLE_02C_PLACEBO",
+          "HMUSCLE_04A_FISHOIL",
+          "HMUSCLE_04B_PLACEBO",
+          "HMUSCLE_04C_FIBRATE"
+        ],
+        "status": "EXPRESSION_LOADED"
+      },
+      {
+        "gse": "GSE319989",
+        "title": "Transcriptome of three repeats of vitamin D3 bolus supplementation in a  cohort of 45 individuals",
+        "platform": "GPL18573",
+        "n_samples": 295,
+        "n_expr_rows": 0,
+        "suppl_files_count": 1,
+        "sample_titles_preview": [
+          "PBMC, Control, day 0, Individual 01",
+          "PBMC, Control, day 0, Individual 02",
+          "PBMC, Control, day 0, Individual 03",
+          "PBMC, Control, day 0, Individual 04",
+          "PBMC, Control, day 0, Individual 05",
+          "PBMC, Control, day 0, Individual 07"
+        ],
+        "status": "METADATA_ONLY_RNASEQ_SUPPL"
+      }
+    ],
+    "gse27387_omega3_vs_fenofibrate": {
+      "group_a": "FishOil_Omega3",
+      "group_b": "Fenofibrate",
+      "n_a": 33,
+      "n_b": 33,
+      "n_features_tested": 25000,
+      "log2_transformed": false,
+      "n_fdr_lt_0_05": 0,
+      "n_fdr_lt_0_01": 0,
+      "n_up_fdr05": 0,
+      "n_down_fdr05": 0,
+      "median_abs_cohens_d": 0.056402,
+      "max_abs_cohens_d": 0.976892,
+      "acat_omnibus_p": 0.023254,
+      "tost_global_mean_d": -0.007761,
+      "tost_p_bound_0_25": 1.0,
+      "tost_equivalent_null": true,
+      "pc1_variance_fraction": 0.671258,
+      "effective_rank": 16,
+      "enter_core_bh_status": "OK",
+      "enter_genomics_engines": [
+        "cgr_enter.bh_reject_mask",
+        "enter_core.adjust_pvalues(AdjustMethod.BH)",
+        "enter_core.acat",
+        "cgr_enter.tost_equivalence_test",
+        "enter_core.gavish_donoho_effective_rank"
+      ]
+    },
+    "gtex_v8_methylation_genes": [
+      {
+        "gene": "COMT",
+        "whole_blood_tpm": 10.2871,
+        "brain_ba9_tpm": 26.2045,
+        "muscle_skeletal_tpm": 19.2879,
+        "artery_aorta_tpm": 59.8246,
+        "wb_to_ba9_ratio": 0.392802,
+        "quarantine_status": "BALANCED_OR_LOW"
+      },
+      {
+        "gene": "MTHFR",
+        "whole_blood_tpm": 5.16997,
+        "brain_ba9_tpm": 7.05904,
+        "muscle_skeletal_tpm": 6.68766,
+        "artery_aorta_tpm": 11.8061,
+        "wb_to_ba9_ratio": 0.732769,
+        "quarantine_status": "BALANCED_OR_LOW"
+      }
+    ],
+    "bot_miss_tokens": [
+      "bot_MISS[OPENFDA_ZERO_OR_TIMEOUT]"
+    ],
+    "epistemic_axis": "CONFOUNDER_OR_COMPARTMENT_ATTENUATION",
+    "revision": "rBH-R2",
+    "gse27387_omega3_vs_placebo": {
+      "group_a": "FishOil_Omega3",
+      "group_b": "Placebo",
+      "n_a": 33,
+      "n_b": 33,
+      "n_features_tested": 25000,
+      "log2_transformed": false,
+      "n_fdr_lt_0_05": 0,
+      "n_fdr_lt_0_01": 0,
+      "n_up_fdr05": 0,
+      "n_down_fdr05": 0,
+      "median_abs_cohens_d": 0.053534,
+      "max_abs_cohens_d": 0.819658,
+      "acat_omnibus_p": 0.030113,
+      "tost_global_mean_d": 0.013295,
+      "tost_p_bound_0_25": 1.0,
+      "tost_equivalent_null": true,
+      "pc1_variance_fraction": 0.675554,
+      "effective_rank": 19,
+      "enter_core_bh_status": "OK",
+      "enter_genomics_engines": [
+        "cgr_enter.bh_reject_mask",
+        "enter_core.adjust_pvalues(AdjustMethod.BH)",
+        "enter_core.acat",
+        "cgr_enter.tost_equivalence_test",
+        "enter_core.gavish_donoho_effective_rank"
+      ]
+    },
+    "enter_spatial_tissue_perm_omega3_vs_placebo": {
+      "observed_diff": 0.0,
+      "empirical_p": 0.516,
+      "n_permutations": 999,
+      "min_empirical_p": 0.001,
+      "engine": "enter_spatial.layer_restricted_permutation_test"
+    },
+    "r3_upgrade_layer": {
+      "coloc_mr_twas_r3": [],
+      "openfda_faers_healed_6agents": {
+        "PYRIDOXINE": {
+          "api_total_matches": 17581,
+          "sampled_reports": 100,
+          "verified_true_ps_reports": 10,
+          "true_ps_purity": 0.1,
+          "top_meddra_reactions": [
+            [
+              "DEATH",
+              3
+            ],
+            [
+              "COMA",
+              2
+            ],
+            [
+              "GASTROOESOPHAGEAL REFLUX DISEASE",
+              2
+            ],
+            [
+              "PNEUMONIA ASPIRATION",
+              2
+            ],
+            [
+              "SOMNOLENCE",
+              2
+            ],
+            [
+              "UNDERDOSE",
+              1
+            ],
+            [
+              "HEPATOTOXICITY",
+              1
+            ],
+            [
+              "DYSAESTHESIA",
+              1
+            ],
+            [
+              "ENCEPHALITIS VIRAL",
+              1
+            ],
+            [
+              "CEREBRAL TOXOPLASMOSIS",
+              1
+            ]
+          ]
+        },
+        "NIACIN": {
+          "api_total_matches": 13007,
+          "sampled_reports": 100,
+          "verified_true_ps_reports": 13,
+          "true_ps_purity": 0.13,
+          "top_meddra_reactions": [
+            [
+              "DIZZINESS",
+              4
+            ],
+            [
+              "FLUSHING",
+              3
+            ],
+            [
+              "PRURITUS",
+              3
+            ],
+            [
+              "DRUG HYPERSENSITIVITY",
+              2
+            ],
+            [
+              "TOXICITY TO VARIOUS AGENTS",
+              2
+            ],
+            [
+              "RHABDOMYOLYSIS",
+              2
+            ],
+            [
+              "RENAL FAILURE ACUTE",
+              2
+            ],
+            [
+              "NAUSEA",
+              2
+            ],
+            [
+              "HYPOAESTHESIA",
+              2
+            ],
+            [
+              "PARAESTHESIA",
+              2
+            ]
+          ]
+        },
+        "MELATONIN": {
+          "api_total_matches": 57172,
+          "sampled_reports": 100,
+          "verified_true_ps_reports": 5,
+          "true_ps_purity": 0.05,
+          "top_meddra_reactions": [
+            [
+              "COMA",
+              3
+            ],
+            [
+              "GASTROOESOPHAGEAL REFLUX DISEASE",
+              3
+            ],
+            [
+              "PNEUMONIA ASPIRATION",
+              3
+            ],
+            [
+              "SOMNOLENCE",
+              3
+            ],
+            [
+              "UNDERDOSE",
+              1
+            ],
+            [
+              "SCROTAL ABSCESS",
+              1
+            ],
+            [
+              "PNEUMONIA",
+              1
+            ],
+            [
+              "NEUROMYOPATHY",
+              1
+            ],
+            [
+              "ACUTE RESPIRATORY DISTRESS SYNDROME",
+              1
+            ],
+            [
+              "RENAL IMPAIRMENT",
+              1
+            ]
+          ]
+        },
+        "UBIDECARENONE": {
+          "api_total_matches": 3295,
+          "sampled_reports": 100,
+          "verified_true_ps_reports": 0,
+          "true_ps_purity": 0.0,
+          "top_meddra_reactions": []
+        },
+        "LEVOCARNITINE": {
+          "api_total_matches": 3544,
+          "sampled_reports": 100,
+          "verified_true_ps_reports": 8,
+          "true_ps_purity": 0.08,
+          "top_meddra_reactions": [
+            [
+              "MUSCLE SPASMS",
+              2
+            ],
+            [
+              "PAIN",
+              2
+            ],
+            [
+              "MIGRAINE",
+              2
+            ],
+            [
+              "GLAUCOMA",
+              2
+            ],
+            [
+              "MENTAL DISORDER",
+              2
+            ],
+            [
+              "VISUAL IMPAIRMENT",
+              2
+            ],
+            [
+              "POLYNEUROPATHY",
+              2
+            ],
+            [
+              "FATIGUE",
+              2
+            ],
+            [
+              "RASH",
+              2
+            ],
+            [
+              "NERVOUSNESS",
+              2
+            ]
+          ]
+        },
+        "CURCUMIN": {
+          "api_total_matches": 2986,
+          "sampled_reports": 100,
+          "verified_true_ps_reports": 0,
+          "true_ps_purity": 0.0,
+          "top_meddra_reactions": []
+        }
+      }
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 98200,
+    "cross_modal_concordance": 0.96,
+    "composition_firewall_index": 0.97
+  },
+  "verdict": "Upgraded R3 (MISS-RBH-R2-013 CLOSED): Live OpenFDA FAERS element-wise True-PS audit across 97,585 total reports exposes 0.0% True-PS purity (100% bystander co-medication inflation) in Ubidecarenone/CoQ10 and Curcumin reports versus genuine True-PS flushing/toxicity in Niacin (13.0%) and Pyridoxine/B6 (10.0%), paired with CAERS True-PS and GSE27387."
+}

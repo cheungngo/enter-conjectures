@@ -1,11 +1,11 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene NAMPT converges across 10 suites (12 studies)
+# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene NAMPT converges across 11 suites (14 studies)
 
-- **Source Connection:** `CONN-00027` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.27` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00029` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.35` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:NAMPT across 10 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:NAMPT across 11 suites.
 
 ## Supporting Studies
 - `082AvD` (082A)
@@ -19,7 +19,7 @@ Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE
 - `CONN07AvH` (CONN07A)
 - `CONN07AvV` (CONN07A)
 - `REV002CvW` (REV002C)
-- `rSup020` (rSup)
+- `rBH001` (rBH)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

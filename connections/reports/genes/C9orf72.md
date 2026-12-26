@@ -1,7 +1,7 @@
 # GENE Dossier: C9orf72
 
 - **Canonical ID:** `GENE:C9orf72`
-- **Studies:** 13 | **Suites:** 7
+- **Studies:** 14 | **Suites:** 8
 
 ## Linked Atomic Claims
 - `CLM-110DvB-000` (`110DvB` / `110D`): REPORTS_PRIMARY_FINDING `{'summary': 'B_TRANSCRIPTIONAL_IMBALANCE_SUPPORTED_STAGE1 (Rigor=A, bot_MISS=3)', 'title': 'C9orf72 Neuron-Glia Divergence and Stress-Reserve Imbalance'}`

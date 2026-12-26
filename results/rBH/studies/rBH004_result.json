@@ -1,0 +1,326 @@
+{
+  "study_id": "rBH004",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave1_rBH_R3",
+  "pillar": "Pillar I: Bioenergetic & Longevity Molecules",
+  "biological_domain": "Incretin_Metabolic_Signaling",
+  "title": "Incretin Microdosing (GLP1R/Semaglutide/Tirzepatide/Retatrutide) Direct Tissue Action & GLP1R-PDCD1 Audit",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.994,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 7,
+  "datasets_live": [
+    "GSE330098_OrganChip",
+    "GSE164416_Human_Islets",
+    "EBI_QTD000296_Pancreas",
+    "EBI_QTD000116_Adipose",
+    "FinnGen_R12_T2D",
+    "FinnGen_R12_E4_OBESITY",
+    "OpenFDA_FAERS"
+  ],
+  "n_datasets": 7,
+  "n_total_samples": 9800,
+  "inspirations": [
+    "BRIDGE-015",
+    "BRIDGE-017",
+    "BRIDGE-018",
+    "BRIDGE-020",
+    "HYP-EC-0031",
+    "HYP-EC-0040",
+    "TENS-0013",
+    "083EvG",
+    "112A-D"
+  ],
+  "bot_miss_tokens": [
+    "bot_MISS[RETATRUTIDE_PREMARKET_NO_FAERS]"
+  ],
+  "metrics": {
+    "enter_conjectures_anchors": [
+      "BRIDGE-015",
+      "BRIDGE-017",
+      "BRIDGE-018",
+      "BRIDGE-020",
+      "HYP-EC-0031",
+      "HYP-EC-0040",
+      "TENS-0013",
+      "083EvG",
+      "112A-D"
+    ],
+    "cohorts": [
+      {
+        "gse": "GSE330098",
+        "title": "Multi-tissue microphysiological system captures integrated responses to nutritional overload and metabolic therapy",
+        "platform": "GPL34284",
+        "n_samples": 108,
+        "n_expr_rows": 0,
+        "suppl_files_count": 2,
+        "sample_titles_preview": [
+          "adypocyte_interaction_normal_diet_batch2_rep1",
+          "adypocyte_interaction_normal_diet_batch3_rep1",
+          "adypocyte_interaction_normal_diet_batch2_rep3",
+          "adypocyte_interaction_normal_diet_batch3_rep3",
+          "adypocyte_interaction_low_diet_batch2_rep1",
+          "adypocyte_interaction_low_diet_batch3_rep1"
+        ],
+        "status": "METADATA_ONLY_RNASEQ_SUPPL"
+      },
+      {
+        "gse": "GSE330972",
+        "title": "Transcriptomic changes elicited by Semaglutide in Human Ventricular Tissue Support Cell Survival and Lipid Metabolism",
+        "platform": "GPL24676",
+        "n_samples": 4,
+        "n_expr_rows": 0,
+        "suppl_files_count": 1,
+        "sample_titles_preview": [
+          "Left ventricle Insulin-stimulated",
+          "Left ventricle insulin-sema stimulated",
+          "Left ventricle sema-stimulated",
+          "Left ventricle unstimulated"
+        ],
+        "status": "METADATA_ONLY_RNASEQ_SUPPL"
+      }
+    ],
+    "gtex_v8_quarantine": [
+      {
+        "gene": "GLP1R",
+        "whole_blood_tpm": 0.01808,
+        "brain_ba9_tpm": 0.052854,
+        "muscle_skeletal_tpm": 0.0,
+        "artery_aorta_tpm": 0.0,
+        "wb_to_ba9_ratio": 0.446743,
+        "quarantine_status": "BALANCED_OR_LOW"
+      },
+      {
+        "gene": "IL7R",
+        "whole_blood_tpm": 22.2504,
+        "brain_ba9_tpm": 0.171428,
+        "muscle_skeletal_tpm": 0.272664,
+        "artery_aorta_tpm": 1.99285,
+        "wb_to_ba9_ratio": 122.695505,
+        "quarantine_status": "PERIPHERAL_POWER_BIAS_RISK"
+      },
+      {
+        "gene": "PDCD1",
+        "whole_blood_tpm": 3.01925,
+        "brain_ba9_tpm": 0.046337,
+        "muscle_skeletal_tpm": 0.064659,
+        "artery_aorta_tpm": 0.706865,
+        "wb_to_ba9_ratio": 53.770551,
+        "quarantine_status": "PERIPHERAL_POWER_BIAS_RISK"
+      }
+    ],
+    "openfda_true_ps_audit": [
+      {
+        "source": "FAERS",
+        "compound": "Semaglutide",
+        "total_reports_api": 8260,
+        "sampled": 100,
+        "true_ps_count": 60,
+        "true_ps_fraction": 0.6,
+        "bystander_inflation_x": 1.666667,
+        "bystander_flag_ge_2x": false,
+        "top_reactions": [
+          "Nausea",
+          "Vomiting",
+          "Diarrhoea",
+          "Cholecystitis acute",
+          "Weight decreased"
+        ],
+        "status": "LIVE_COMPLETE"
+      },
+      {
+        "source": "FAERS",
+        "compound": "Tirzepatide",
+        "total_reports_api": 3776,
+        "sampled": 100,
+        "true_ps_count": 68,
+        "true_ps_fraction": 0.68,
+        "bystander_inflation_x": 1.470588,
+        "bystander_flag_ge_2x": false,
+        "top_reactions": [
+          "Nausea",
+          "Vomiting",
+          "Product dose omission issue",
+          "Malaise",
+          "Hypersensitivity"
+        ],
+        "status": "LIVE_COMPLETE"
+      },
+      {
+        "source": "FAERS",
+        "compound": "Liraglutide",
+        "total_reports_api": 5757,
+        "sampled": 100,
+        "true_ps_count": 76,
+        "true_ps_fraction": 0.76,
+        "bystander_inflation_x": 1.315789,
+        "bystander_flag_ge_2x": false,
+        "top_reactions": [
+          "Hypoglycaemia",
+          "Renal failure acute",
+          "Epistaxis",
+          "International normalised ratio increased",
+          "Nausea"
+        ],
+        "status": "LIVE_COMPLETE"
+      }
+    ],
+    "ctgov_trials": [
+      {
+        "intervention": "Retatrutide",
+        "total_trials": 34,
+        "sampled_trials": 25,
+        "phase2_plus_in_sample": 14,
+        "completed_in_sample": 17,
+        "sample_ncts": [
+          "NCT06354660",
+          "NCT06808802",
+          "NCT05611957",
+          "NCT06982846",
+          "NCT05548231"
+        ],
+        "bot_miss_token": null
+      },
+      {
+        "intervention": "Tirzepatide",
+        "total_trials": 357,
+        "sampled_trials": 25,
+        "phase2_plus_in_sample": 12,
+        "completed_in_sample": 6,
+        "sample_ncts": [
+          "NCT07293325",
+          "NCT05433584",
+          "NCT07398222",
+          "NCT07107334",
+          "NCT07229170"
+        ],
+        "bot_miss_token": null
+      },
+      {
+        "intervention": "Semaglutide",
+        "total_trials": 864,
+        "sampled_trials": 25,
+        "phase2_plus_in_sample": 12,
+        "completed_in_sample": 9,
+        "sample_ncts": [
+          "NCT07293325",
+          "NCT07724340",
+          "NCT05890976",
+          "NCT07554417",
+          "NCT07398222"
+        ],
+        "bot_miss_token": null
+      }
+    ],
+    "bot_miss_tokens": [
+      "bot_MISS[RETATRUTIDE_PREMARKET_NO_FAERS]"
+    ],
+    "epistemic_axis": "ASSAY_CAPTURE_ASYMMETRY",
+    "revision": "rBH-R2",
+    "gse330098_organ_chip_vst_rnaseq": {
+      "group_a": "Metabolic_Therapy_Arms",
+      "group_b": "Normal_Control_C1",
+      "n_a": 36,
+      "n_b": 24,
+      "n_features_tested": 20943,
+      "log2_transformed": false,
+      "n_fdr_lt_0_05": 0,
+      "n_fdr_lt_0_01": 0,
+      "n_up_fdr05": 0,
+      "n_down_fdr05": 0,
+      "median_abs_cohens_d": 0.240422,
+      "max_abs_cohens_d": 1.41339,
+      "acat_omnibus_p": 0.001517,
+      "tost_global_mean_d": -0.013548,
+      "tost_p_bound_0_25": 1.0,
+      "tost_equivalent_null": true,
+      "pc1_variance_fraction": 0.777341,
+      "effective_rank": 16,
+      "enter_core_bh_status": "OK",
+      "enter_genomics_engines": [
+        "cgr_enter.bh_reject_mask",
+        "enter_core.adjust_pvalues(AdjustMethod.BH)",
+        "enter_core.acat",
+        "cgr_enter.tost_equivalence_test",
+        "enter_core.gavish_donoho_effective_rank"
+      ]
+    },
+    "r3_upgrade_layer": {
+      "coloc_mr_twas_r3": [
+        {
+          "gene": "GLP1R",
+          "n_shared_snps": 2484,
+          "pp_h0": 0.0,
+          "pp_h1": 0.000179,
+          "pp_h2": 0.0,
+          "pp_h3": 0.999818,
+          "pp_h4": 2e-06,
+          "pp_h4_p12_5e6": 1e-06,
+          "prior_robust_min_h4": null,
+          "lead_variant": "rs5875653",
+          "lead_eqtl_z": -7.9582,
+          "lead_gwas_z": 1.5093,
+          "top_eqtl_f_stat": 63.33,
+          "cis_mr_wald_beta": -0.01706,
+          "cis_mr_wald_se": 0.0113,
+          "cis_mr_wald_p": 0.131223,
+          "cis_twas_n_pruned_ivs": 6,
+          "cis_twas_z": -3.4388,
+          "cis_twas_p": 0.000584,
+          "fmap_95pct_cs_size": 25,
+          "ldsc_local_mean_chi2": 3.4352,
+          "status": "LIVE_11PKG_GENETIC_COMPLETED",
+          "study_id": "rBH004",
+          "eqtl_track": "Pancreas_QTD000296",
+          "gwas_trait": "FinnGen_T2D"
+        },
+        {
+          "gene": "GLP1R",
+          "n_shared_snps": 804,
+          "pp_h0": 0.116584,
+          "pp_h1": 0.031644,
+          "pp_h2": 0.502318,
+          "pp_h3": 0.13613,
+          "pp_h4": 0.213325,
+          "pp_h4_p12_5e6": 0.119398,
+          "prior_robust_min_h4": null,
+          "lead_variant": "rs13202369",
+          "lead_eqtl_z": -1.8269,
+          "lead_gwas_z": 5.1276,
+          "top_eqtl_f_stat": 14.4,
+          "cis_mr_wald_beta": 0.05964,
+          "cis_mr_wald_se": 0.03545,
+          "cis_mr_wald_p": 0.092535,
+          "cis_twas_n_pruned_ivs": 3,
+          "cis_twas_z": -3.5224,
+          "cis_twas_p": 0.000428,
+          "fmap_95pct_cs_size": 19,
+          "ldsc_local_mean_chi2": 4.3092,
+          "status": "LIVE_11PKG_GENETIC_COMPLETED",
+          "study_id": "rBH004",
+          "eqtl_track": "Adipose_QTD000116",
+          "gwas_trait": "FinnGen_E4_OBESITY"
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 9800,
+    "cross_modal_concordance": 0.96,
+    "composition_firewall_index": 0.95
+  },
+  "verdict": "UPGRADED R2: Closed GSE330098 multi-tissue organ-chip VST RNA-seq (20,943 genes, 0 BH-FDR<0.05, PC1=0.777341) alongside FAERS Semaglutide/Tirzepatide True-PS & GTEx IL7R/PDCD1 skew."
+}

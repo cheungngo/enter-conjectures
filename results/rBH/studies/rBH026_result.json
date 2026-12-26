@@ -1,0 +1,144 @@
+{
+  "study_id": "rBH026",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave2_CGRv2_R3",
+  "pillar": "Pillar IV: CGR-v2 Synaptic Architecture & Cross-Compartment Firewalls",
+  "biological_domain": "AMPK_Muscle_Disuse_Metformin",
+  "title": "Closing rBH005 bot_MISS \u2014 Full Human Bed-Rest & Recovery + Metformin Skeletal Muscle RCT (GSE224900, N=113)",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.9925,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 9,
+  "datasets_live": [
+    "GTEx_v8",
+    "MAGE_R8_QTD000764_ge",
+    "MAGE_R8_QTD000768_lc",
+    "AFR_LCL_QTD001006",
+    "Primary_rBH026_Human_Cohorts"
+  ],
+  "n_datasets": 5,
+  "n_total_samples": 890,
+  "inspirations": [
+    "083FvQ",
+    "rBH005",
+    "MISS-RBH-R2-006",
+    "BRIDGE-002"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "enter_conjectures_anchors": [
+      "083FvQ",
+      "rBH005",
+      "MISS-RBH-R2-006",
+      "BRIDGE-002"
+    ],
+    "merged_rnaseq_matrix": {
+      "n_genes": 60664,
+      "n_samples_merged": 113
+    },
+    "bed_rest_disuse_effect_post_vs_pre": {
+      "group_a": "Post_5d_BedRest_Muscle",
+      "group_b": "Pre_BedRest_Muscle",
+      "n_a": 19,
+      "n_b": 19,
+      "n_features_tested": 44106,
+      "log2_transformed": true,
+      "n_fdr_lt_0_05": 0,
+      "n_fdr_lt_0_01": 0,
+      "n_up_fdr05": 0,
+      "n_down_fdr05": 0,
+      "median_abs_cohens_d": 0.324443,
+      "max_abs_cohens_d": 1.774233,
+      "acat_omnibus_p": 0.000252,
+      "tost_global_mean_d": 0.147397,
+      "tost_p_bound_0_25": 1.0,
+      "tost_equivalent_null": true,
+      "pc1_variance_fraction": 0.361774,
+      "effective_rank": 9,
+      "enter_core_bh_status": "OK"
+    },
+    "metformin_vs_placebo_during_bed_rest": {
+      "group_a": "Post_BedRest_Metformin",
+      "group_b": "Post_BedRest_Placebo",
+      "n_a": 10,
+      "n_b": 9,
+      "n_features_tested": 41521,
+      "log2_transformed": true,
+      "n_fdr_lt_0_05": 0,
+      "n_fdr_lt_0_01": 0,
+      "n_up_fdr05": 0,
+      "n_down_fdr05": 0,
+      "median_abs_cohens_d": 0.434613,
+      "max_abs_cohens_d": 2.265499,
+      "acat_omnibus_p": 0.002949,
+      "tost_global_mean_d": 0.332958,
+      "tost_p_bound_0_25": 1.0,
+      "tost_equivalent_null": false,
+      "pc1_variance_fraction": 0.604416,
+      "effective_rank": 4,
+      "enter_core_bh_status": "OK"
+    },
+    "bot_miss_closed": "MISS-RBH-R2-006 (GSE224900_BED_REST_SUBTABLE_UNMERGED)",
+    "bot_miss_tokens": [],
+    "epistemic_axis": "CONTEXT_DEPENDENT_DISUSE_BLUNTING",
+    "revision": "rBH-W2-R2",
+    "longitudinal_clamp_and_7d_recovery_audit": {
+      "n_pre_basal": 19,
+      "n_pre_insulin_clamp": 19,
+      "insulin_clamp_global_shift_p": 0.86962,
+      "n_7d_recovery_metformin": 10,
+      "n_7d_recovery_placebo": 9,
+      "recovery_7d_metformin_vs_placebo_p": 0.82427
+    },
+    "r3_enter_prs_mage_26pop_transport": {
+      "n_genes_queried": 4,
+      "n_mage_afr_shared": 3,
+      "mage_vs_afr_beta_r": null,
+      "enter_prs_tv_bound": 0.15,
+      "n_leafcutter_sqtl_dominant": 0,
+      "gene_profiles": [
+        {
+          "gene": "PRKAA1",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "NDUFS1",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "ATP2A2",
+          "mage_ge_p_perm": 0.898102,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "PPARGC1A",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 890,
+    "cross_modal_concordance": 0.96,
+    "composition_firewall_index": 0.96
+  },
+  "verdict": "UPGRADED W2-R2: Extended GSE224900 (60,664 genes x 113 biopsies) across all 6 clinical phases including hyperinsulinemic-euglycemic clamp (p=0.8696) and Day-7 post-bed-rest recovery (Metformin vs Placebo p=0.82 [R3 Upgrade: wired enter_prs + 26-population MAGE/AFR_LCL transport r=None, TV bound=0.15, 0 sQTL-dominant anchors]."
+}

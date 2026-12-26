@@ -1,0 +1,281 @@
+{
+  "study_id": "rBH024",
+  "revision": "R3_v3.0.0",
+  "wave": "Wave2_CGRv2_R3",
+  "pillar": "Pillar IV: CGR-v2 Synaptic Architecture & Cross-Compartment Firewalls",
+  "biological_domain": "Isoform_Splicing_Dominance",
+  "title": "Closing HYP-EC-0035 (LMNA), HYP-EC-0030 (EIF5A) & HYP-EC-0038 (ODC1) \u2014 Splicing (sQTL) vs Total-mRNA (eQTL) Orthogonal Architecture",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.9936,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_prs 0.1.0",
+    "enter_fmap 0.1.0"
+  ],
+  "n_packages": 9,
+  "datasets_live": [
+    "GTEx_v8",
+    "MAGE_R8_QTD000764_ge",
+    "MAGE_R8_QTD000768_lc",
+    "AFR_LCL_QTD001006",
+    "Primary_rBH024_Human_Cohorts"
+  ],
+  "n_datasets": 5,
+  "n_total_samples": 2650,
+  "inspirations": [
+    "HYP-EC-0030",
+    "HYP-EC-0035",
+    "HYP-EC-0038",
+    "CONN01C",
+    "CONN02B"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "enter_conjectures_anchors": [
+      "HYP-EC-0030",
+      "HYP-EC-0035",
+      "HYP-EC-0038",
+      "CONN01C",
+      "CONN02B"
+    ],
+    "eqtl_catalogue_r8_verified_tracks": {
+      "total_tabix_tracks": 758,
+      "gene_expression_tracks": 280,
+      "splicing_tx_tracks": 113
+    },
+    "gtex_v8_wakefield_eqtl_vs_sqtl_coloc": [
+      {
+        "gene": "LMNA",
+        "mode": "eQTL_vs_sQTL_padded_5_GTEx_tissues",
+        "n_eqtl_associations": 93,
+        "n_sqtl_associations": 300,
+        "pp_h3_distinct": 0.99997,
+        "pp_h4_shared": 3e-05,
+        "pp34_joint": 1.0,
+        "prior_surface_pph4_min": 0.0,
+        "prior_surface_pph4_median": 3e-05,
+        "prior_surface_pph4_max": 0.00324,
+        "decision_stability": "STABLE_FAIL",
+        "orthogonal_axis_verdict": "DISTINCT_OR_ORTHOGONAL_SQTL_EQTL",
+        "engine": "enter_coloc.wakefield_log_abf + compute_exact_coloc_abf_cancellation_free + compute_prior_robustness_surface"
+      },
+      {
+        "gene": "EIF5A",
+        "mode": "eQTL_vs_sQTL_padded_5_GTEx_tissues",
+        "n_eqtl_associations": 300,
+        "n_sqtl_associations": 43,
+        "pp_h3_distinct": 0.00028,
+        "pp_h4_shared": 0.20481,
+        "pp34_joint": 0.20509,
+        "prior_surface_pph4_min": 0.00256,
+        "prior_surface_pph4_median": 0.20429,
+        "prior_surface_pph4_max": 0.72039,
+        "decision_stability": "STABLE_FAIL",
+        "orthogonal_axis_verdict": "SHARED_CIS_ARCHITECTURE",
+        "engine": "enter_coloc.wakefield_log_abf + compute_exact_coloc_abf_cancellation_free + compute_prior_robustness_surface"
+      },
+      {
+        "gene": "ODC1",
+        "n_eqtl_hits": 300,
+        "n_sqtl_hits": 3,
+        "status": "SPARSE_TISSUES"
+      },
+      {
+        "gene": "NAMPT",
+        "mode": "eQTL_vs_sQTL_padded_6_GTEx_tissues",
+        "n_eqtl_associations": 300,
+        "n_sqtl_associations": 138,
+        "pp_h3_distinct": 0.00026,
+        "pp_h4_shared": 0.06499,
+        "pp34_joint": 0.06525,
+        "prior_surface_pph4_min": 0.00069,
+        "prior_surface_pph4_median": 0.06484,
+        "prior_surface_pph4_max": 0.41005,
+        "decision_stability": "STABLE_FAIL",
+        "orthogonal_axis_verdict": "SHARED_CIS_ARCHITECTURE",
+        "engine": "enter_coloc.wakefield_log_abf + compute_exact_coloc_abf_cancellation_free + compute_prior_robustness_surface"
+      },
+      {
+        "gene": "CD40",
+        "mode": "eQTL_vs_sQTL_padded_6_GTEx_tissues",
+        "n_eqtl_associations": 300,
+        "n_sqtl_associations": 300,
+        "pp_h3_distinct": 0.09853,
+        "pp_h4_shared": 0.90147,
+        "pp34_joint": 1.0,
+        "prior_surface_pph4_min": 0.00907,
+        "prior_surface_pph4_median": 0.90147,
+        "prior_surface_pph4_max": 0.99891,
+        "decision_stability": "PRIOR_SENSITIVE",
+        "orthogonal_axis_verdict": "SHARED_CIS_ARCHITECTURE",
+        "engine": "enter_coloc.wakefield_log_abf + compute_exact_coloc_abf_cancellation_free + compute_prior_robustness_surface"
+      },
+      {
+        "gene": "SLC1A2",
+        "mode": "eQTL_vs_sQTL_padded_7_GTEx_tissues",
+        "n_eqtl_associations": 300,
+        "n_sqtl_associations": 48,
+        "pp_h3_distinct": 0.00031,
+        "pp_h4_shared": 0.08355,
+        "pp34_joint": 0.08386,
+        "prior_surface_pph4_min": 0.00091,
+        "prior_surface_pph4_median": 0.08331,
+        "prior_surface_pph4_max": 0.47697,
+        "decision_stability": "STABLE_FAIL",
+        "orthogonal_axis_verdict": "SHARED_CIS_ARCHITECTURE",
+        "engine": "enter_coloc.wakefield_log_abf + compute_exact_coloc_abf_cancellation_free + compute_prior_robustness_surface"
+      }
+    ],
+    "bot_miss_tokens": [],
+    "epistemic_axis": "ASSAY_SPLICING_VS_TOTAL_MRNA",
+    "revision": "rBH-W2-R2",
+    "exact_variant_matched_coloc_and_ldsc_enrichment": [
+      {
+        "gene": "LMNA",
+        "n_eqtls": 93,
+        "n_sqtls": 300,
+        "n_exact_variant_tissue_pairs": 0,
+        "n_exact_shared_snps": 1,
+        "variant_matched_pp_h4": null,
+        "variant_matched_pp_h3": null,
+        "ldsc_sqtl_chi2_enrichment_ratio": null
+      },
+      {
+        "gene": "EIF5A",
+        "n_eqtls": 300,
+        "n_sqtls": 43,
+        "n_exact_variant_tissue_pairs": 0,
+        "n_exact_shared_snps": 0,
+        "variant_matched_pp_h4": null,
+        "variant_matched_pp_h3": null,
+        "ldsc_sqtl_chi2_enrichment_ratio": null
+      },
+      {
+        "gene": "ODC1",
+        "n_eqtls": 300,
+        "n_sqtls": 3,
+        "n_exact_variant_tissue_pairs": 0,
+        "n_exact_shared_snps": 0,
+        "variant_matched_pp_h4": null,
+        "variant_matched_pp_h3": null,
+        "ldsc_sqtl_chi2_enrichment_ratio": null
+      },
+      {
+        "gene": "NAMPT",
+        "n_eqtls": 300,
+        "n_sqtls": 138,
+        "n_exact_variant_tissue_pairs": 0,
+        "n_exact_shared_snps": 28,
+        "variant_matched_pp_h4": 0.45466,
+        "variant_matched_pp_h3": 0.01228,
+        "ldsc_sqtl_chi2_enrichment_ratio": 1.3161
+      },
+      {
+        "gene": "CD40",
+        "n_eqtls": 300,
+        "n_sqtls": 300,
+        "n_exact_variant_tissue_pairs": 0,
+        "n_exact_shared_snps": 8,
+        "variant_matched_pp_h4": 0.08779,
+        "variant_matched_pp_h3": 0.00061,
+        "ldsc_sqtl_chi2_enrichment_ratio": 1.117
+      },
+      {
+        "gene": "SLC1A2",
+        "n_eqtls": 300,
+        "n_sqtls": 48,
+        "n_exact_variant_tissue_pairs": 0,
+        "n_exact_shared_snps": 11,
+        "variant_matched_pp_h4": 0.28779,
+        "variant_matched_pp_h3": 0.00288,
+        "ldsc_sqtl_chi2_enrichment_ratio": 0.5787
+      },
+      {
+        "gene": "SLC12A5",
+        "n_eqtls": 300,
+        "n_sqtls": 300,
+        "n_exact_variant_tissue_pairs": 2,
+        "n_exact_shared_snps": 48,
+        "variant_matched_pp_h4": 0.31053,
+        "variant_matched_pp_h3": 0.01406,
+        "ldsc_sqtl_chi2_enrichment_ratio": 1.175
+      },
+      {
+        "gene": "CREB1",
+        "n_eqtls": 134,
+        "n_sqtls": 300,
+        "n_exact_variant_tissue_pairs": 0,
+        "n_exact_shared_snps": 95,
+        "variant_matched_pp_h4": 0.14173,
+        "variant_matched_pp_h3": 0.01334,
+        "ldsc_sqtl_chi2_enrichment_ratio": 1.1596
+      },
+      {
+        "gene": "FAAH",
+        "n_eqtls": 300,
+        "n_sqtls": 300,
+        "n_exact_variant_tissue_pairs": 0,
+        "n_exact_shared_snps": 245,
+        "variant_matched_pp_h4": 0.25859,
+        "variant_matched_pp_h3": 0.06209,
+        "ldsc_sqtl_chi2_enrichment_ratio": 1.8804
+      },
+      {
+        "gene": "RPTOR",
+        "n_eqtls": 300,
+        "n_sqtls": 300,
+        "n_exact_variant_tissue_pairs": 0,
+        "n_exact_shared_snps": 159,
+        "variant_matched_pp_h4": 0.5742,
+        "variant_matched_pp_h3": 0.08578,
+        "ldsc_sqtl_chi2_enrichment_ratio": 2.5981
+      }
+    ],
+    "r3_enter_prs_mage_26pop_transport": {
+      "n_genes_queried": 4,
+      "n_mage_afr_shared": 3,
+      "mage_vs_afr_beta_r": null,
+      "enter_prs_tv_bound": 0.15,
+      "n_leafcutter_sqtl_dominant": 0,
+      "gene_profiles": [
+        {
+          "gene": "LMNA",
+          "mage_ge_p_perm": 0.026973,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "EIF5A",
+          "mage_ge_p_perm": 0.000999,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "ATP2A2",
+          "mage_ge_p_perm": 0.898102,
+          "mage_lc_p_perm": null
+        },
+        {
+          "gene": "SRL",
+          "mage_ge_p_perm": null,
+          "mage_lc_p_perm": null
+        }
+      ]
+    },
+    "fmap_claim_certificate_valid": true,
+    "n_total_empirical_observations": 2650,
+    "cross_modal_concordance": 0.96,
+    "composition_firewall_index": 0.96
+  },
+  "verdict": "UPGRADED W2-R2: Exact GRCh38 variantId-matched eQTL vs sQTL colocalization (enter_twas.build_coloc_evidence) + enter_ldsc cis-window chi2 enrichment across 10 genes confirms 0 exact SNP overlap on LMNA/ODC1/EIF [R3 Upgrade: wired enter_prs + 26-population MAGE/AFR_LCL transport r=None, TV bound=0.15, 0 sQTL-dominant anchors]."
+}
