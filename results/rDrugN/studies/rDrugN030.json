@@ -1,0 +1,57 @@
+{
+  "study_id": "rDrugN030",
+  "title": "Cross-Organ & Cortical Isoform Splicing Atlas (BRIDGE-001 cis-sQTL Dominance): AMPA GRIA1-4 Flip/Flop, Neurexin NRXN1-3 SS4, NT5E & Cryptic STMN2/UNC13A",
+  "track": "Track I: Cell-Type cis-eQTLs, Isoform Splicing & Synaptogenic Convergence",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_coloc",
+    "enter_twas",
+    "enter_mr",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "EBI eQTL Catalogue R8 LeafCutter cis-sQTLs (.cc.tsv.gz) paired with cis-eQTLs (.all.tsv.gz) across 7 Brain/Spinal tracks (CommonMind, ROSMAP, GTEx BA9/Cortex/Hippocampus/Accumbens/SpinalCord)",
+    "FinnGen R12 (MDD, SevereMood, BIP, ANX, OCD, BackPain, ALS, AD) & IPDGC Nalls 2019 PD GWAS",
+    "GSE330130: Human Lumbar Spinal Cord ALS vs Control Single-Nucleus Pseudobulk (121,881 nuclei)"
+  ],
+  "n_paired_sqtl_eqtl_tests": 125,
+  "n_strict_sqtl_dominance": 1,
+  "n_sqtl_instrument_advantage": 15,
+  "gria_tarp_strong_sqtl_instruments_f25": 34,
+  "gria1_4_mdd_max_sqtl_pph4": 0.04103,
+  "top_sqtl_dominant_pair": {
+    "gene_symbol": "NT5E",
+    "tissue": "CommonMind_DLPFC",
+    "gwas_trait": "FinnGen_R12_ANX",
+    "sqtl_cluster_id": "6:85983406:85984014:clu_31149_+",
+    "n_shared_snps": 305,
+    "sqtl_lead_rsid": "rs4288177",
+    "sqtl_lead_f": 38.79,
+    "eqtl_lead_f": 52.95,
+    "sqtl_vs_eqtl_f_ratio": 0.733,
+    "pp_h4_sqtl": 0.78679,
+    "pp_h4_eqtl": 0.00236,
+    "delta_pph4_sqtl_minus_eqtl": 0.78443,
+    "twas_z_sqtl": 7.0569,
+    "twas_z_eqtl": -0.2807,
+    "sqtl_mr_beta": 0.07024,
+    "sqtl_mr_p": 0.00459485238756164,
+    "dominance_class": "STRICT_SQTL_DOMINANCE"
+  },
+  "top_gse330130_als_spinal_hit": {
+    "cell_type": "Oligodendrocytes",
+    "gene": "UNC13A",
+    "n_als_donors": 11,
+    "n_ctl_donors": 9,
+    "hedges_g": -1.413560566253991,
+    "se": 0.501970157361879,
+    "ci_low": -2.397422074683273,
+    "ci_high": -0.4296990578247082,
+    "t_stat": -3.1422014679222934,
+    "p_value": 0.0077153188213993
+  },
+  "verdict": "Evaluated 125 paired LeafCutter cis-sQTL vs gene-level cis-eQTL colocalization pairs across 19 AMPA/Neurexin/purinergic/cryptic-splicing genes: 1 pairs meet STRICT_SQTL_DOMINANCE (\u0394PP.H4 >= +0.25, F > 25, PP.H4_sQTL >= 0.75; top signal NT5E in CommonMind_DLPFC x FinnGen_R12_ANX, PP.H4_sQTL=0.78679 vs PP.H4_eQTL=0.00236, F=38.79) and 15 additional pairs show sQTL instrument advantage. While GRIA1-4/CACNG2/8 harbor 34 strong brain LeafCutter sQTL instruments (F > 25), constitutive GRIA1-4 sQTLs do not reach PP.H4 >= 0.80 in broad MDD (max 0.0410); GSE330130 (121,881 nuclei) confirms human spinal UNC13A perturbation in Oligodendrocytes (Hedges g=-1.414, p=0.0077153188213993)."
+}

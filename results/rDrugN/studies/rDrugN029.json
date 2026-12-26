@@ -1,0 +1,47 @@
+{
+  "study_id": "rDrugN029",
+  "title": "8-Brain-Cell-Type cis-eQTL Disentanglement (Bryois 2022 & Zenodo 15528124) of Adenosine, Endolysosomal (CD38/BST1/TPCN1), and Complement Pruning Loci",
+  "track": "Track I: Cell-Type cis-eQTLs, Isoform Splicing & Synaptogenic Convergence",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_coloc",
+    "enter_mr",
+    "cgr_enter",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "Zenodo 7276971: Bryois et al. 2022 8-Human-Brain-Cell-Type cis-eQTLs (N=192 donors, 220,137 streamed target cis-SNP rows)",
+    "Zenodo 15528124: Expanded Brain Cell-Type eQTL Resource (18 archive manifests verified) + 086SvC/CONN03vB/CONN04vC reference audits",
+    "IPDGC Nalls 2019 Parkinson's GWAS (GCST009325, N=482,730) & FinnGen R12 (PD, AD, MDD, SevereMood, BIP, OCD)"
+  ],
+  "n_genes_sign_audited": 13,
+  "n_genes_cancellation_ge_025": 3,
+  "n_coloc_tests": 332,
+  "n_certified_celltype_coloc": 2,
+  "n_downgraded_prior_sensitive": 1,
+  "cd38_ipdgc_pd_top_lineage": {
+    "gene_symbol": "CD38",
+    "cell_type": "Astrocytes",
+    "gwas_trait": "IPDGC_Nalls2019_PD",
+    "n_shared_snps": 1149,
+    "lead_rsid": "rs6449168",
+    "lead_f_stat": 30.18,
+    "pp_h3": 0.37433,
+    "pp_h4": 0.61918,
+    "pp_h4_p12_1e6": 0.13985,
+    "pp_h4_p12_1e5": 0.61918,
+    "pp_h4_p12_1e4": 0.94206,
+    "delta_pph4_p12_grid": 0.80221,
+    "prior_sensitive_gt_035": true,
+    "wald_mr_beta": -0.33235,
+    "wald_mr_p": 2.669436979325243e-05,
+    "fieller_ci": "{'kind': 'bounded', 'intervals': [[-0.5537731841069097, -0.20787080319249202]], 'level': 0.95, 'method': 'fieller', 'diagnostic_note': ''}",
+    "mr_coloc_class": "{'relationship': 'unlocalized', 'mr_p': 2.669436979325243e-05, 'mr_beta': None, 'pp_h3': 0.3743348204614491, 'pp_h4': 0.6191831994061883, 'pp34': 0.9935180198676374, 'rho_4_given_34': 0.6232229179785583, 'weak_joint_posterior_guard_triggered': False, 'rationale': 'Regional joint support present (PP34=0.9935), but shared vs distinct localization is unresolved (PP.H3=0.3743, PP.H4=0.6192, rho_4|34=0.6232).', 'policy': {'mr_p_threshold': 0.05, 'strong_mr_p_threshold': 0.0001, 'pp34_min_support': 0.5, 'shared_pp_h4_threshold': 0.75, 'shared_rho_threshold': 0.75, 'distinct_pp_h3_threshold': 0.75, 'distinct_rho_max_threshold': 0.25, 'min_aligned_variants': 100}}",
+    "gate_status": "SUGGESTIVE_COLOC"
+  },
+  "adora1_adora2a_mdd_max_celltype_pph4": 0.00085,
+  "verdict": "Across 13 target neuroimmune/purinergic/endolysosomal loci in Bryois 2022 8-cell-type brain cis-eQTLs (220,137 cis-SNP rows), 3/13 genes show substantial cross-lineage sign cancellation (index >= 0.25). 4p15.32 CD38 x IPDGC PD colocalization resolves specifically to Astrocytes (PP.H4=0.61918, \u0394PP.H4=0.80221, status=SUGGESTIVE_COLOC), while ADORA1/ADORA2A x MDD remain <= 0.0008 across all 8 brain cell types, confirming DN-04 adenosine surges are acute state-evoked mediators."
+}

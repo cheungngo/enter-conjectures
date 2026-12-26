@@ -1,0 +1,65 @@
+{
+  "study_id": "rDrugN033",
+  "title": "Adaptive ERAD (TXNDC16/SEL1L/VCP) vs. Maladaptive UPR & Ferroptosis (GPX4/SLC7A11) Coupled to TFEB/Trehalose Autophagy Under the BRIDGE-006 Kynurenine Firewall",
+  "track": "Track II: 2D Spatial Neurobiology, Glial Redox-Glutamate & Neurovascular-Immune Gating",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_cell",
+    "enter_coloc",
+    "cgr_enter",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "GSE68719 (Human PD BA9 Cortex N=73), GSE80655 (Human Psychiatric Brain N=281) & GSE5281 (Human AD Cortex N=161)",
+    "GSE243639 & GSE184950 Human Substantia Nigra Single-Nucleus Pseudobulk + GSE174367 AD PFC snRNA (61,472 nuclei)",
+    "GSE104462: Live Erastin +/- Ferrostatin-1 Dynamic Ferroptosis Perturbation RNA-seq",
+    "GTEx v10 54-Tissue Median Gene TPM & Broad Human MitoCarta 3.0 OXPHOS Pathways"
+  ],
+  "steiger_cohort_results": [
+    {
+      "cohort": "GSE68719_Human_PD_BA9_N73",
+      "n_samples": 73,
+      "partial_r_TXNDC16_vs_OXPHOS": -0.2641,
+      "p_TXNDC16_vs_OXPHOS": 0.02605911943200858,
+      "partial_r_FOXRED2_vs_OXPHOS": -0.319,
+      "p_FOXRED2_vs_OXPHOS": 0.006694298939013739,
+      "steiger_TXNDC16_gt_FOXRED2_p": 0.778569202170059,
+      "partial_r_ERAD_TFEB_minus_UPR_vs_OXPHOS": -0.2529,
+      "p_ERAD_balance_vs_OXPHOS": 0.03338229376175442,
+      "partial_r_Kynurenine8_vs_OXPHOS": 0.2949,
+      "steiger_ERAD_gt_Kynurenine_p": 0.0037375587573672026
+    },
+    {
+      "cohort": "GSE80655_Human_Psych_Brain_N281",
+      "n_samples": 281,
+      "partial_r_TXNDC16_vs_OXPHOS": -0.0813,
+      "p_TXNDC16_vs_OXPHOS": 0.175916670449027,
+      "partial_r_FOXRED2_vs_OXPHOS": -0.1816,
+      "p_FOXRED2_vs_OXPHOS": 0.0023320045048195064,
+      "steiger_TXNDC16_gt_FOXRED2_p": 0.19189018198451124,
+      "partial_r_ERAD_TFEB_minus_UPR_vs_OXPHOS": -0.1194,
+      "p_ERAD_balance_vs_OXPHOS": 0.04629935586944263,
+      "partial_r_Kynurenine8_vs_OXPHOS": 0.1719,
+      "steiger_ERAD_gt_Kynurenine_p": 0.0028706798972104267
+    },
+    {
+      "cohort": "GSE5281_Human_AD_Cortex_N161",
+      "n_samples": 161,
+      "partial_r_TXNDC16_vs_OXPHOS": 0.4769,
+      "p_TXNDC16_vs_OXPHOS": 2.0824683765261976e-10,
+      "partial_r_FOXRED2_vs_OXPHOS": -0.1334,
+      "p_FOXRED2_vs_OXPHOS": 0.09359138699558861,
+      "steiger_TXNDC16_gt_FOXRED2_p": 1.9324690543701728e-06,
+      "partial_r_ERAD_TFEB_minus_UPR_vs_OXPHOS": 0.0773,
+      "p_ERAD_balance_vs_OXPHOS": 0.33257714966545515,
+      "partial_r_Kynurenine8_vs_OXPHOS": 0.0838,
+      "steiger_ERAD_gt_Kynurenine_p": 0.9548659621213219
+    }
+  ],
+  "kynurenine_peripheral_dominant_count_of_8": 7,
+  "gse104462_opposing_fer1_rescue_genes": 20,
+  "verdict": "Across 515 postmortem human PD, AD, and psychiatric brains (GSE68719, GSE80655, GSE5281), deconvolved TXNDC16->OXPHOS paralog dominance over FOXRED2 is strongly selective for Alzheimer's neurodegeneration (GSE5281 AD N=161: TXNDC16 partial r=0.4769 vs FOXRED2 r=-0.1334, Steiger p=1.932e-06) while attenuating after neuronal/glial adjustment in primary psychiatric and PD BA9 cortex (GSE80655 r=-0.0813, GSE68719 r=-0.2641). GTEx v10 (54 tissues) confirms 7/8 kynurenine enzymes are >=5x peripherally biased (Liver/Blood/Spleen/Kidney vs CNS), and Ferrostatin-1 reverses Erastin directionality across 20/22 ERAD/UPR/ferroptosis genes in GSE104462."
+}

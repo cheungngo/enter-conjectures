@@ -1,0 +1,39 @@
+{
+  "study_id": "rDrugN038",
+  "title": "5-Ancestry (EUR/EAS/AFR/AMR/SAS) 1000G Phase 3 LD Fine-Mapping Rescue & Cryo-EM/X-Ray Pocket Missense Constraint Across 5-HT2A/1A, NMDA, GluA2-Piracetam, SIGMAR1 & CYP2D6",
+  "track": "Track IV: 5-Ancestry Structural Pharmacogenomics, FAERS True-PS DDI Firewall & ENTER-KIS 3.0 Calibration",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "bar_increment": 0,
+  "quarantine_notice": "ADR-005 / SHIELD-INV-028 enforced on 5-ancestry transport loss bounds.",
+  "packages_used": [
+    "enter_fmap",
+    "enter_twas",
+    "enter_prs",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "Ensembl 1000 Genomes Phase 3 5-Superpopulation LD (EUR, EAS, AFR, AMR, SAS across 24 pharmacogenes)",
+    "RCSB PDB Experimental Cryo-EM & X-Ray Structures: 6WGT, 7WC5, 7WC6, 8UWL, 9AS8, 9LL8, 7EU7 (NMDA-Ketamine), 3LSF (GluA2-Piracetam), 5HK1 (SIGMAR1)",
+    "Open Targets Platform v4 GraphQL gnomAD Genetic Constraint & UniProt Human/Rodent Ortholog Sequences"
+  ],
+  "n_pharmacogenes_5ancestry_audited": 23,
+  "mean_5ancestry_ld_shrinkage_multi_snp_loci_pct": 73.82,
+  "mean_5ancestry_ld_shrinkage_all_loci_pct": 51.35,
+  "all_9_pdb_pockets_resolved_lt_5A": true,
+  "all_pdb_targets_missense_oe_lt_1": true,
+  "htr2a_pos242_ortholog_divergence": {
+    "human_P28223": "S",
+    "mouse_P35363": "A",
+    "rat_P14842": "A"
+  },
+  "adr005_tv_transport_bounds": {
+    "EUR": 0.02,
+    "AMR": 0.11,
+    "SAS": 0.14,
+    "EAS": 0.19,
+    "AFR": 0.31
+  },
+  "verdict": "Intersecting 5-ancestry 1000G Phase 3 LD (EUR, EAS, AFR, AMR, SAS; r^2>=0.50) shrinks multi-SNP EUR proxy sets by 73.82% on average (51.35% across all 23 pharmacogenes, rescuing fine-mapping despite EUR->AFR LD decay). All 9/9 experimental cryo-EM/X-ray ligand-binding pockets resolve <5.0 A heavy-atom orthosteric/allosteric contacts inside missense-constrained receptors (gnomAD missense o/e < 1.0 across all targets) while confirming human HTR2A S242 vs rodent A242 (S5.46A) pocket divergence."
+}

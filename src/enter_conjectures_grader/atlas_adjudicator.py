@@ -2407,5 +2407,39 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
                 ),
             )
         )
+    if (repo / "results" / "rDrugN" / "rDrugN_W3_Master_Suite_Summary.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-110",
+                severity="RESOLVED",
+                category="SUITE_RDRUGN_W3_41STUDY_INPLACE_EXTENSION_PORTABILITY_AND_TRI_SCHEMA_MANIFEST",
+                affected_entity="Suite rDrugN Wave-3 Extension (rDrugN_W3 v3.0.0, rDrugN029-rDrugN040 extending rDrugN in-place from 29 to 41 studies; src/rdrugn3_suite/, notebooks/rDrugN029_rDrugN040_EnterGenomics_Suite.ipynb, results/rDrugN/SHA256_MANIFEST_rDrugN.json)",
+                source_artifact="results/rDrugN/rDrugN_W3_Master_Suite_Summary.json",
+                reported_value=(
+                    "Incoming rDrugN_W3 bundle contained a hardcoded sandbox scratch path in src/rdrugn3_suite/run_all_w3.py:74, "
+                    "Colab /content/drive and /content/work path leaks in Cell 2 of rDrugN029_rDrugN040_EnterGenomics_Suite.ipynb, "
+                    "24 rdrugn3_claims.jsonl rows missing suite_id='rDrugN'/source_suite='rDrugN'/kis_version='2.0', "
+                    "a standalone 82-file ENTER_SHA256_MANIFEST.json separate from the R1+R2 tri-schema manifest, "
+                    "and test_rdrugn_w3_suite.py defaulting to relative bundle paths with unguarded external enter-genomics imports."
+                ),
+                verified_value=(
+                    "12 live Wave-3 multi-omic studies (rDrugN029-rDrugN040, all 12/12 S1_GOLD x Tier A+, BAR_INCREMENT=0, 11/11 enter-genomics packages) extending Suite rDrugN in-place to 41/41 S1_GOLD (37 A+ / 4 D): "
+                    "Bryois 2022 8-cell-type sign cancellation (ADORA1 0.8734, ATP2A2 0.5157, BST1 0.4006; CR1 Oligodendrocytes x AD PP.H4=0.98993; CD38 x IPDGC PD Astrocytes PP.H4=0.61918/0.94206); "
+                    "BRIDGE-001 NT5E STRICT_SQTL_DOMINANCE (PP.H4_sQTL=0.78679 vs eQTL=0.00236, TWAS Z=+7.0569) & GSE330130 ALS UNC13A/NMNAT2 depletion; "
+                    "CGR-Lite 86.27%/93.13% Synapse Ledger retention, Citicoline 12/13 iPSC module rescue & X02 TOST pass (r=-0.03865); "
+                    "dlPFC Visium GABRA5-KCC2 spatial coupling (Moran I=+0.06865, p=0.002) & KCC2-OXPHOS (r=+0.2546); "
+                    "AD TXNDC16->OXPHOS paralog dominance (Steiger p=1.93e-6) & 7/8 GTEx v10 peripheral kynurenine firewall; "
+                    "0.02264% nigral TH+ DA GLP1R+ vs 37.758x Hypothalamus & CD40xMDD PP.H4=0.94851; "
+                    "chrX 10-locus quarantine & 13 replicated DNAm CpGs (N=1,734); Zenin -1.0 polarity Tri-Axis ACAT p=3.102e-12 & muscle NMN TISSUE_QUARANTINE; "
+                    "5-ancestry 1000G LD shrinkage -73.82% & 9/9 PDB pockets <5.0 A; OpenFDA FAERS True-PS 100.0x Quercetin bystander audit & 6/6 premarket bot_MISS; "
+                    "30-hypothesis REV001E audit (17 SUPPORTED / 13 FALSIFIED_BOUNDARY) & 3-wave LOWO-CV AUROC=1.0000/Brier=0.00048 across 67 items; "
+                    "all 5 forensic bugs fixed, unified 202-file tri-schema+Merkle manifest, 61 unified ENTER-KIS 2.0 claims, and enter-conjectures-grader v2.100.0 (2,306 studies / 104 suites)."
+                ),
+                resolution_in_grader=(
+                    "Extends Suite rDrugN in-place to 41/41 S1_GOLD studies (37 A+ / 4 D), bringing the Molecular Resilience Atlas to 2,306 graded studies across 104 suites "
+                    "with 202-file tri-schema+Merkle SHA-256 sealing, 61 unified ENTER-KIS 2.0 claims, and dual-mode -O-safe verification."
+                ),
+            )
+        )
 
     return issues

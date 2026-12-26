@@ -1,11 +1,11 @@
-# Programme EC-2026 (`v54.0.0`) Unified Grading Master Report (`grader v2.99.0`)
+# Programme EC-2026 (`v54.0.0`) Unified Grading Master Report (`grader v2.100.0`)
 
-- **Generated (UTC)**: `2026-12-26T15:39:59Z`
+- **Generated (UTC)**: `2026-12-26T15:56:52Z`
 - **Governance**: `ENTER-SIS 4.4` (`TWO_AXIS_DECOUPLING=true`, `BAR_INCREMENT=0`, `bot_MISS != 0.0`)
-- **Total Coverage**: **2294 studies** across **104 suites** (**259** Core v1–v10 + **1482** New v11–v54), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
-- **Legacy & Cross-Suite Drift Issues Flagged**: **109** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 105BvC, 106BvD, CONN07AvD, CONN07AvE, CONN07AvU, REV001EvB, REV001EvE, REV001EvF, REV001EvG, REV001EvK, REV001EvL, REV001EvM, REV001EvN, REV001EvO, REV001EvQ, REV001EvR, REV001EvU, rDrugN009, rDrugN010, rDrugN017, rDrugN022, 109FvN, 109FvP, rOnc008, rOnc013`)
+- **Total Coverage**: **2306 studies** across **104 suites** (**259** Core v1–v10 + **1482** New v11–v54), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
+- **Legacy & Cross-Suite Drift Issues Flagged**: **110** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 105BvC, 106BvD, CONN07AvD, CONN07AvE, CONN07AvU, REV001EvB, REV001EvE, REV001EvF, REV001EvG, REV001EvK, REV001EvL, REV001EvM, REV001EvN, REV001EvO, REV001EvQ, REV001EvR, REV001EvU, rDrugN009, rDrugN010, rDrugN017, rDrugN022, 109FvN, 109FvP, rOnc008, rOnc013`)
 
-## 1. Suite-by-Suite Finding Tier Matrix (All 104 Suites, 2294 Studies)
+## 1. Suite-by-Suite Finding Tier Matrix (All 104 Suites, 2306 Studies)
 
 | Suite | Wave | N | A++ | A+ | A | B | C | D | X | U | M | Mean Priority |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -93,22 +93,22 @@
 | **REV001C** | NEW (v11-v75) | 53 | 0 | 49 | 0 | 0 | 0 | 2 | 0 | 0 | 2 | 86.2 |
 | **CONN01B** | NEW (v11-v75) | 13 | 0 | 12 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 87.5 |
 
-## 2. Study-Level Distributions (Axis 1 — All 2294 Studies)
+## 2. Study-Level Distributions (Axis 1 — All 2306 Studies)
 
 | Execution Status | Count | | Audit Status | Count | | Rigor Tier | Count |
 | :--- | ---: | :---: | :--- | ---: | :---: | :--- | ---: |
-| `LIVE_COMPLETE` | 1593 | | `CERTIFIED` | 2195 | | `S1_GOLD` | 2134 |
-| `PARTIAL_BOT_MISS` | 691 | | `GUARDED` | 22 | | `S2_HIGH` | 140 |
+| `LIVE_COMPLETE` | 1603 | | `CERTIFIED` | 2207 | | `S1_GOLD` | 2146 |
+| `PARTIAL_BOT_MISS` | 693 | | `GUARDED` | 22 | | `S2_HIGH` | 140 |
 | `STAGED_COLAB` | 10 | | `CAPPED` | 24 | | `S3_STANDARD` | 6 |
 | | | | `CONFOUNDED` | 29 | | `S5_STAGED_ONLY` | 10 |
 | | | | `UNAUDITED` | 24 | | | |
 
-## 3. Finding-Level Tier Totals (All 2294 Studies vs. 1482 New v11–v54 Studies vs. 342 Conjectures)
+## 3. Finding-Level Tier Totals (All 2306 Studies vs. 1482 New v11–v54 Studies vs. 342 Conjectures)
 
-| Finding Tier | All 2294 Studies | New 1482 Studies (`083E`–`011E`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
+| Finding Tier | All 2306 Studies | New 1482 Studies (`083E`–`011E`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
 | :---: | ---: | ---: | ---: |
 | **A++** | 0 | 0 | 0 |
-| **A+** | 1269 | 783 | 0 |
+| **A+** | 1281 | 783 | 0 |
 | **A** | 206 | 129 | 180 |
 | **B** | 386 | 337 | 53 |
 | **C** | 125 | 44 | 83 |
@@ -489,7 +489,7 @@
 | `106B-H47` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Integrated 96-module / 24-axis SCZ Molecular Resilience Atlas synthesizes multi- |
 | `106B-H48` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Two-Axis Automated Grader (S1-S4 x A+-M) and dual-mode pytest verify 100% determ |
 
-## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-109`)
+## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-110`)
 
 | Issue ID | Category | Affected Entity | Severity | Resolution |
 | :--- | :--- | :--- | :---: | :--- |
@@ -602,3 +602,4 @@
 | `DRIFT-107` | `SUITE_RDRUGN_R2_WAVE2_8STUDY_EXTENSION_CACHE_STRIP_PATH_SCRUB_AND_GRADER_INTEGRATION` | Suite rDrugN Wave-2 (rDrugN_R2 v2.0.0, rDrugN021-rDrugN028 extending rDrugN000-rDrugN020 -> 29 unified studies; src/rdrugn2_suite/, notebooks/rDrugN021_rDrugN028_EnterGenomics_Suite.ipynb, results/rDrugN/SHA256_MANIFEST_rDrugN.json) | **RESOLVED** | Extends Suite rDrugN in-place from 21 to 29 studies (2,173 total studies across 102 suites) with stripped .pytest_cache, zero path leaks, -O-safe tests/rDrugN/test_rdrugn2_suite.py, and grounded S1_GOLD x D bounded-null adjudication on rDrugN022. |
 | `DRIFT-108` | `SUITE_RNUTR_100STUDY_ASSERT_UNLIFT_ROUNDING_AND_EMPIRICAL_GRADING_INTEGRATION` | Suite rNutr (rNutr_R1 v1.0.0, rNutr001-rNutr100, 100 nutrition & genomics studies across 10 tracks; src/suite_rnutr/, notebooks/rNutr_R1_001_100_Pipeline.ipynb, results/rNutr/SHA256_MANIFEST_rNutr_R1.json) | **RESOLVED** | Integrates Suite rNutr as the 103rd suite (2,273 total studies) with full -O dual-mode safety, portable env-var paths, strict anti-inflation empirical grading (29 A+ / 15 B / 14 C / 42 D vs incoming 100/100 A+), and transparent logging of the 19 historical _unlift coloc/MR records without synthetic imputation. |
 | `DRIFT-109` | `SUITE_RONC_21STUDY_TRI_SCHEMA_MANIFEST_KIS2_NORMALIZATION_AND_GRADER_INTEGRATION` | Suite rOnc (rOnc_R1 v1.0.0, rOnc000-rOnc020, 21 live multi-omic oncology studies across Preflight + Tracks A-E; src/ronc_suite/, notebooks/rOnc000_rOnc020_EnterGenomics_Suite.ipynb, results/rOnc/SHA256_MANIFEST_rOnc.json) | **RESOLVED** | Integrates Suite rOnc as the 104th suite (2,294 total studies) with tri-schema SHA-256 sealing, normalized ENTER-KIS 2.0 claims, dual-mode -O-safe tests, and preserved decoupled grading (21 S1_GOLD: 15 A+ / 3 A / 1 B / 2 D). |
+| `DRIFT-110` | `SUITE_RDRUGN_W3_41STUDY_INPLACE_EXTENSION_PORTABILITY_AND_TRI_SCHEMA_MANIFEST` | Suite rDrugN Wave-3 Extension (rDrugN_W3 v3.0.0, rDrugN029-rDrugN040 extending rDrugN in-place from 29 to 41 studies; src/rdrugn3_suite/, notebooks/rDrugN029_rDrugN040_EnterGenomics_Suite.ipynb, results/rDrugN/SHA256_MANIFEST_rDrugN.json) | **RESOLVED** | Extends Suite rDrugN in-place to 41/41 S1_GOLD studies (37 A+ / 4 D), bringing the Molecular Resilience Atlas to 2,306 graded studies across 104 suites with 202-file tri-schema+Merkle SHA-256 sealing, 61 unified ENTER-KIS 2.0 claims, and dual-mode -O-safe verification. |

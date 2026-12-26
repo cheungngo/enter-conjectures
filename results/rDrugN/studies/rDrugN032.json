@@ -1,0 +1,55 @@
+{
+  "study_id": "rDrugN032",
+  "title": "Multimodal SEA-AD Single-Nucleus & 2D Visium Spatial Decoupling of GABRA5-SLC12A5 (KCC2) Chloride Reversal, Lamp5 Kennedy Phospholipids & 50-um Glial Niche Geometry",
+  "track": "Track II: 2D Spatial Neurobiology, Glial Redox-Glutamate & Neurovascular-Immune Gating",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_spatial",
+    "enter_cell",
+    "cgr_enter",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "SEA-AD 4-Region Single-Nucleus Braak Trajectory Atlas (102EvA_v3_seaad_4region_audit.csv, 116,142+ nuclei)",
+    "GSE307403: Live Human dlPFC 10x Visium Section Br2719 (4,986 spots, 6-neighbor hex graph & NNLS deconvolution)",
+    "GSE220442 + GSE226663: 14-Section Human AD MTG 10x Visium (excluding PD-confounded donor 144113/144114, 102EvB_v9)",
+    "SEA-AD MTG 26-Donor 2D MERFISH Multi-Radius (15-100 um) Toroidal-Shift Proximity Audit (102EvB_v9)"
+  ],
+  "seaad_gabaergic_min_stouffer_z": -1.3583,
+  "dlpfc_visium_gabra5_kcc2": {
+    "cohort": "GSE307403_dlPFC_Br2719",
+    "n_spots": 4986,
+    "spatial_pair": "GABRA5_vs_SLC12A5_KCC2",
+    "spot_pearson_r_raw": 0.0894,
+    "spot_p_raw": 2.535312641799839e-10,
+    "nnls_deconvolved_partial_r": 0.0689,
+    "nnls_deconvolved_p": 1.1276215278343476e-06,
+    "bivariate_moran_i_1hop": 0.06865,
+    "layer_restricted_perm_p": 0.002
+  },
+  "merfish_50um_toroidal_audit": {
+    "radius_um": 50.0,
+    "n_donors": 26,
+    "mean_prox_excess": 0.0218729222958897,
+    "mean_z_toroidal": 1.1014464106983373,
+    "beta_cps_ols": -0.0366194252307311,
+    "se_cps_ols": 0.017533171982043,
+    "r_cps": -0.3921762984631212,
+    "p_cps_ols": 0.0475279580740088,
+    "beta_cps_cov_adj": -0.0466261497392766,
+    "p_cps_cov_adj": 0.0159415579674263,
+    "beta_cps_huber": -0.0310383400806736,
+    "p_cps_huber": 0.0561430770716952,
+    "boot2000_ci_lo": -0.0737071511422489,
+    "boot2000_ci_hi": 0.001071061805088,
+    "boot2000_excludes_zero": false,
+    "lodo_sign_consistency_pct": 100.0,
+    "fdr_cps_ols": 0.1901118322960354,
+    "fdr_cps_huber": 0.2245723082867808
+  },
+  "n_pareto_optimal_regimens": 2,
+  "verdict": "SEA-AD 4-region snRNA-seq confirms severe Braak-progressive GABAergic (Lamp5/Pvalb) synaptogenic/phospholipid/bioenergetic collapse (min Stouffer Z=-1.36), while live human dlPFC Visium (4,986 spots) demonstrates positive spatial coupling of GABRA5 with chloride extruder SLC12A5/KCC2 (r=0.0894, 1-hop Moran I=0.06865) and OXPHOS. In 26-donor SEA-AD MERFISH (50 um), glial proximity CPS coupling is modest and FDR-attenuated (r_cps=-0.392, FDR_OLS=0.19), while cgr_enter Pareto gating excludes GABRA5/neurosteroid ligands in low-KCC2 AD strata in favor of CDP-Choline+NMN+NAC and CGR-Lite."
+}

@@ -1,0 +1,70 @@
+{
+  "study_id": "rDrugN036",
+  "title": "Sex-Stratified Psychedelic Chromatin Remodeling (H3K27ac/H3K27me3), chrX Non-PAR (HTR2C/NLGN3/NLGN4X/MAOB/KDM6A) XCI Firewall (BRIDGE-005), and the FEP Blood-to-Brain Kennedy Phospholipid DNAm Bridge",
+  "track": "Track III: Symptom-Dimension Biotypes, Sex/XCI Chromatin-Methylation & NAD+-Polyamine Longevity",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_ldsc",
+    "cgr_enter",
+    "enter_cell",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "GSE281878 (Sex-Specific PFC H3K27ac: 46 Male, 44 Female) & GSE161626 (DOI Cortical H3K27ac/RNA-seq, N=84)",
+    "ENCODE Human Brain H3K27ac x H3K27me3 Bivalent Chromatin + rDrugN021 799-Gene Polycomb Rescue Set",
+    "rDrugN010 7-Lineage Human PFC XCI-OXPHOS Audit & CONN05BvC Sex-Age Bioenergetic Firewall",
+    "GSE152026 (EU-GEI FEP EPIC) + GSE152027 (IoPPN FEP 450K) Cross-Cohort Blood DNAm Meta-Analysis (102CvG_v6)"
+  ],
+  "n_chrx_nonpar_quarantined": 10,
+  "max_within_female_xci_oxphos_abs_r": 0.36431,
+  "min_within_female_xci_oxphos_p": 0.22505,
+  "n_sig_within_female_lineages_of_7": 0,
+  "bivalent_h3k27ac_h3k27me3_actin_adhesion_genes": 7,
+  "fep_non_mhc_fdr05_same_sign_cpgs": 13,
+  "kennedy_glutamate_dnam_survivors": [
+    {
+      "cpg": "cg01357713",
+      "primary_gene": "PRKAG3",
+      "all_genes": "PRKAG3",
+      "beta_fe": 0.0121075990154516,
+      "p_fe": 6.435780290992997e-08,
+      "q_bh_fe": 0.0006798758299405
+    },
+    {
+      "cpg": "cg04017672",
+      "primary_gene": "GLUL",
+      "all_genes": "GLUL",
+      "beta_fe": -0.0050504671060975,
+      "p_fe": 5.302489448233123e-06,
+      "q_bh_fe": 0.0140038746327836
+    },
+    {
+      "cpg": "cg25815024",
+      "primary_gene": "PRKAG3",
+      "all_genes": "PRKAG3",
+      "beta_fe": 0.0138040329269509,
+      "p_fe": 1.6351749189581917e-05,
+      "q_bh_fe": 0.017779697758928
+    },
+    {
+      "cpg": "cg08260245",
+      "primary_gene": "CHKB-CPT1B",
+      "all_genes": "CHKB-CPT1B;CPT1B",
+      "beta_fe": 0.0167148225045852,
+      "p_fe": 1.683045982480881e-05,
+      "q_bh_fe": 0.017779697758928
+    },
+    {
+      "cpg": "cg19112186",
+      "primary_gene": "CHKB-CPT1B",
+      "all_genes": "CHKB-CPT1B;CPT1B",
+      "beta_fe": 0.0168184533891887,
+      "p_fe": 5.663083746510117e-05,
+      "q_bh_fe": 0.037390510436333
+    }
+  ],
+  "verdict": "enter_ldsc.classify_chrx_domain quarantines 10 chrX non-PAR genes (including HTR2C, NLGN3, NLGN4X, MAOA, MAOB, GPC3, and H3K27me3 demethylase KDM6A), while 7-lineage PFC snRNA confirms female XCI elevation is decoupled from within-female OXPHOS (0/7 lineages significant, min p=0.2250, mean |r|=0.3643). ENCODE brain H3K27ac x H3K27me3 bivalency marks 7 CGR-v2 Actin/Adhesion genes, and Leave-Headline-DMR-Out cross-cohort FEP blood DNAm (GSE152026 + GSE152027) validates 5 non-MHC Kennedy phospholipid / glutamate CpGs at q_BH < 0.05 (PRKAG3, GLUL, CHKB-CPT1B, SLC44A4)."
+}

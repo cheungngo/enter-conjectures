@@ -1,0 +1,67 @@
+{
+  "study_id": "rDrugN035",
+  "title": "Symptom-Dimension & Transdiagnostic Psychiatric Biotype TWAS (cgr-v2 102AvD/102AvH/102AvI x REV002C) Across 24 Synapse Ledger & 8 rDrugN_R2 Modules",
+  "track": "Track III: Symptom-Dimension Biotypes, Sex/XCI Chromatin-Methylation & NAD+-Polyamine Longevity",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_twas",
+    "enter_ldsc",
+    "enter_fmap",
+    "cgr_enter",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "EBI eQTL Catalogue R8 7-Region Brain cis-Predictors (CommonMind, ROSMAP, GTEx BA9/Accumbens/Hippocampus/Hypothalamus/SubstantiaNigra) + 086SvB SMR/TWAS",
+    "9 Psychiatric & Pain GWAS: FinnGen R12 (MDD, SevereMood, BIP, ANX, PTSD, OCD, BackPain) & Pan-UKBB (SCZ 295, DepAffect 20127)",
+    "cgr-v2.grok.me 24 Synapse Ledger Backbone Sets + 102BvD_v8 3-Cohort Pan-Brain + 102EvA_v3 6-Region Psychiatric Transcriptomics"
+  ],
+  "mean_inter_tissue_brain_correlation_r": 0.3993,
+  "gavish_donoho_and_svd_effective_dimensions": 3,
+  "svd_top4_singular_values": [
+    9.4121,
+    4.7654,
+    4.5771,
+    3.4219
+  ],
+  "enter_fmap_gram_audit": {
+    "status": "passed_rank_deficient",
+    "representation_status": "rank_deficient_valid",
+    "symmetry_status": "passed",
+    "definiteness_status": "rank_deficient_valid",
+    "rank_status": "rank_deficient_valid",
+    "conditioning_status": "rank_deficient_valid",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "rDrugN035_9x32_Biotype_Gram",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 7,
+    "positive_rank": 7,
+    "n_positive": 7,
+    "n_negative": 0,
+    "n_zero": 2,
+    "dimension": 9,
+    "min_eigenvalue": 0.0,
+    "condition_number": null,
+    "limitations": [
+      "Numerical representation validity does not establish population/reference compatibility (FMAP-INV-022).",
+      "Matrix is positive semidefinite and rank-deficient; singularity alone is not corruption."
+    ]
+  },
+  "unstratified_mdd_all_24sets_gt_2": false,
+  "top_competitive_module_hit": {
+    "gwas_trait": "FinnGen_R12_BackPain",
+    "module_id": "GO:0061001",
+    "module_origin": "CGR_v2_Synapse_Ledger",
+    "n_panel_genes": 30,
+    "n_assayed_cis_genes": 2,
+    "competitive_zc": -2.236,
+    "perm_10k_p": 0.033397,
+    "evidence_mode": "CIS_TWAS_MAHALANOBIS_10K_PERM",
+    "q_bh_competitive": 0.8268964666666666
+  },
+  "verdict": "Multi-region brain cis-TWAS exhibits substantial cross-tissue correlation (mean off-diagonal r=0.399), justifying Mahalanobis correlated-Stouffer decorrelation (Z_c). Across 9 psychiatric/pain traits x 32 (24 CGR-v2 + 8 rDrugN_R2) modules calibrated via 10,000 size-matched permutations, broad case-control MDD does NOT uniformly enrich all 24 sets (all Z_c > 2.0 = False), whereas the 9x32 Z_c matrix spans 3 orthogonal dimensions separating affective/compulsive synaptogenic modules from chronic pain (top hit: GO:0061001 in FinnGen_R12_BackPain, Z_c=-2.236, p_perm=0.033397)."
+}

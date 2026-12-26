@@ -1,7 +1,7 @@
 # GENE Dossier: IL7R
 
 - **Canonical ID:** `GENE:IL7R`
-- **Studies:** 18 | **Suites:** 9
+- **Studies:** 19 | **Suites:** 10
 
 ## Linked Atomic Claims
 - `CLM-109FvE-000` (`109FvE` / `109F`): REPORTS_PRIMARY_FINDING `{'summary': 'REPLICATED_DIRECTIONAL_ASSOCIATION: Single-Cell Structural Dissection of the CD4/CD8 Cliff & CD38hi/IL7R-/PD-1+ CD8+ T-Cell Axis', 'title': 'Single-Cell Structural Dissection of the CD4/CD8 Cliff & CD38hi/IL7R-/PD-1+ CD8+ T-Cell Axis'}`

@@ -95,8 +95,8 @@ def test_07_enter_conjectures_connections_no_collisions_and_valid_kis2() -> None
 
 def test_08_all_16_r2_publication_figures_non_empty() -> None:
     fig_dir = ROOT_OUT / "figures"
-    pngs = sorted(fig_dir.glob("Fig0*_rDrugN0*.png"))
-    svgs = sorted(fig_dir.glob("Fig0*_rDrugN0*.svg"))
+    pngs = sorted(fig_dir.glob("Fig0*_rDrugN02[1-8]_*.png"))
+    svgs = sorted(fig_dir.glob("Fig0*_rDrugN02[1-8]_*.svg"))
     _fail_if(len(pngs) != 8 or len(svgs) != 8, f"Expected 8 PNG + 8 SVG R2 figures, got {len(pngs)} PNG, {len(svgs)} SVG")
     for p in pngs + svgs:
         _fail_if(p.stat().st_size < 15000, f"Figure too small: {p.name}")

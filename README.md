@@ -2,17 +2,17 @@
 schema: ENTER-AGENT-README/2.2
 repository: cheungngo/enter-conjectures
 programme: EC-2026
-version: 115.0.0
-atlas_edition: "Molecular Resilience Atlas 57.0"
+version: 116.0.0
+atlas_edition: "Molecular Resilience Atlas 58.0"
 governance_spec: "ENTER-SIS 4.4 + ENTER-KIS 2.0"
-total_studies: 2294
+total_studies: 2306
 total_suites: 104
 core_studies_v1_v10: 424
-new_studies_v11_v115: 1870
-mean_rigor_score: 95.43
-mean_priority_score: 81.08
-s1_gold_studies: 2134
-tier_a_plus_findings: 1269
+new_studies_v11_v116: 1882
+mean_rigor_score: 95.45
+mean_priority_score: 81.12
+s1_gold_studies: 2146
+tier_a_plus_findings: 1281
 pytest_modes: ["python3 -m pytest", "python3 -O -m pytest"]
 public_data_only: true
 controlled_access_data: false
@@ -23,14 +23,14 @@ strict_rfc8259_json: true
 lockfile: "integration/enter_ec.lock.json"
 integrated_grader:
   package: "enter_conjectures_grader"
-  version: "2.99.0"
-  drift_audits_logged: 109
+  version: "2.100.0"
+  drift_audits_logged: 110
   source_dir: "src/enter_conjectures_grader/"
   results_dir: "results/grader/"
-  study_grades_csv: "results/grader/study_grades_2294.csv"
-  study_grades_json: "results/grader/study_grades_2294.json"
-  finding_grades_csv: "results/grader/finding_grades_all_2294_studies.csv"
-  finding_grades_json: "results/grader/finding_grades_all_2294_studies.json"
+  study_grades_csv: "results/grader/study_grades_2306.csv"
+  study_grades_json: "results/grader/study_grades_2306.json"
+  finding_grades_csv: "results/grader/finding_grades_all_2306_studies.csv"
+  finding_grades_json: "results/grader/finding_grades_all_2306_studies.json"
   conjecture_grades_json: "results/grader/conjecture_hypothesis_grades_342.json"
   atlas_targets_json: "results/grader/atlas_v9_target_grades_29.json"
   drift_audit_json: "results/grader/legacy_drift_audit.json"
@@ -47,30 +47,30 @@ integrated_connections:
   sqlite_kg: "connections/databases/build/enter_kg.sqlite"
   graphml_kg: "connections/databases/build/enter_kg.graphml"
   llm_bundle_json: "connections/llm_exports/json/programme_context_bundle.json"
-  graph_nodes: 3013
-  graph_edges: 12099
-  dataset_overlap_pairs: 5419
-  atomic_claims: 3735
+  graph_nodes: 3025
+  graph_edges: 12194
+  dataset_overlap_pairs: 5470
+  atomic_claims: 3757
   canonical_entities: 615
-  connections_discovered: 503
+  connections_discovered: 506
   algorithms_fired: 16
   unknown_suite_residuals: 0
   contradictions_preserved: 160
   false_direct_contradictions: 0
   scientific_bridges: 20
-  hypotheses_generated: 51
-  missingness_records: 701
+  hypotheses_generated: 53
+  missingness_records: 703
   upstream_discrepancies: 3
   cli_wrapper: "studies/run_connections.py"
   console_script: "enter-connect"
   dashboard: "connections/dashboard/index.html"
 ```
 
-# `cheungngo/enter-conjectures` (`v115.0.0`) — Master Specification & LLM Parsing Guide
+# `cheungngo/enter-conjectures` (`v116.0.0`) — Master Specification & LLM Parsing Guide
 
-> **Programme EC-2026 · Molecular Resilience Atlas 57.0 · `2,294` Live Public-Data Studies · `104` Suites**
-> **Grader:** `enter-conjectures-grader v2.99.0` (`DRIFT-01`–`DRIFT-109`, mean rigor `95.43`, mean priority `81.08`)
-> **Knowledge Engine:** `enter-connections v2.0.0` (`ENTER-KIS 2.0`, `3,013` nodes, `12,099` edges, `503` connections, `20` bridges, `51` hypotheses, `30/30` KIS PASS)
+> **Programme EC-2026 · Molecular Resilience Atlas 58.0 · `2,306` Live Public-Data Studies · `104` Suites**
+> **Grader:** `enter-conjectures-grader v2.100.0` (`DRIFT-01`–`DRIFT-110`, mean rigor `95.45`, mean priority `81.12`)
+> **Knowledge Engine:** `enter-connections v2.0.0` (`ENTER-KIS 2.0`, `3,025` nodes, `12,194` edges, `506` connections, `20` bridges, `53` hypotheses, `30/30` KIS PASS)
 > **Governance:** `PUBLIC_DATA_ONLY = True` · `MISSING_AS_ZERO = False` · `BAR_INCREMENT = 0` · Strict RFC-8259 JSON · Dual-Mode `-O`-Safe `pytest`
 
 ## 1. LLM & Autonomous Agent Parsing Guide
@@ -79,15 +79,15 @@ This repository is engineered for deterministic, zero-hallucination ingestion by
 
 ### 1.1 Canonical Machine-Readable Entry Points
 
-| Task / Query Need | Canonical File Path | Format | Live Scope (`v115.0.0`) |
+| Task / Query Need | Canonical File Path | Format | Live Scope (`v116.0.0`) |
 | :--- | :--- | :--- | :--- |
 | **Single-File LLM Context Bundle** | `connections/llm_exports/json/programme_context_bundle.json` | JSON | Corpus counts, `20` bridges, `51` hypotheses, `160` contradictions, top entities |
-| **Per-Study Rigor Grades** | `results/grader/study_grades_2294.json` · `.csv` | JSON / CSV | `2,294` studies (`104` suites): `rigor_tier` (`S1`–`S5`), `rigor_score`, `bot_miss_count`, `execution_status` |
-| **Per-Study Finding Grades** | `results/grader/finding_grades_all_2294_studies.json` · `.csv` | JSON / CSV | `2,294` findings: `finding_tier` (`A+`–`X`), `composite_priority_score`, `penalties_applied`, `mechanistic_ceiling` |
+| **Per-Study Rigor Grades** | `results/grader/study_grades_2306.json` · `.csv` | JSON / CSV | `2,306` studies (`104` suites): `rigor_tier` (`S1`–`S5`), `rigor_score`, `bot_miss_count`, `execution_status` |
+| **Per-Study Finding Grades** | `results/grader/finding_grades_all_2306_studies.json` · `.csv` | JSON / CSV | `2,306` findings: `finding_tier` (`A+`–`X`), `composite_priority_score`, `penalties_applied`, `mechanistic_ceiling` |
 | **Conjecture & Atlas v9 Ledgers** | `results/grader/conjecture_hypothesis_grades_342.json` · `atlas_v9_target_grades_29.json` | JSON | `342` adjudicated hypotheses + `29` core Atlas v9 targets |
-| **Forensic Drift Audit Ledger** | `results/grader/legacy_drift_audit.json` · `GRADING_MASTER_REPORT.md` | JSON / MD | `109` logged drift & hardening audits (`DRIFT-01`–`DRIFT-109`) |
-| **Knowledge Graph (Queryable)** | `connections/databases/build/enter_kg.sqlite` · `enter_kg.graphml` | SQLite / GraphML | `3,013` nodes, `12,099` edges, `5,419` dataset-overlap pairs, SQLite FTS5 (`claims_fts`) |
-| **Connections, Claims & Tensions** | `connections/knowledge/connections.jsonl` · `claims.jsonl` · `contradictions.jsonl` · `missingness.jsonl` | JSONL | `503` connections, `3,735` claims, `160` preserved tensions, `701` `bot_MISS` records |
+| **Forensic Drift Audit Ledger** | `results/grader/legacy_drift_audit.json` · `GRADING_MASTER_REPORT.md` | JSON / MD | `110` logged drift & hardening audits (`DRIFT-01`–`DRIFT-110`) |
+| **Knowledge Graph (Queryable)** | `connections/databases/build/enter_kg.sqlite` · `enter_kg.graphml` | SQLite / GraphML | `3,025` nodes, `12,194` edges, `5,470` dataset-overlap pairs, SQLite FTS5 (`claims_fts`) |
+| **Connections, Claims & Tensions** | `connections/knowledge/connections.jsonl` · `claims.jsonl` · `contradictions.jsonl` · `missingness.jsonl` | JSONL | `506` connections, `3,757` claims, `160` preserved tensions, `703` `bot_MISS` records |
 | **Token-Budgeted LLM Briefs** | `connections/llm_exports/FULL_PROGRAMME_OVERVIEW.md` · `ALL_SCIENTIFIC_BRIDGES.md` · `ALL_HIGH_PRIORITY_HYPOTHESES.md` · `ALL_UNRESOLVED_CONTRADICTIONS.md` · `ALL_NEGATIVE_FINDINGS.md` · `ALL_MISSING_EVIDENCE.md` | Markdown | Pre-distilled cross-corpus packs plus per-gene (`genes/`) and per-pathway (`pathways/`) briefs |
 | **Version & Integrity Lockfile** | `integration/enter_ec.lock.json` | JSON | Canonical release pins, study/suite counts, and per-suite SHA-256 manifest totals |
 | **KIS Governance Validation** | `connections/knowledge/kis_validation_report.json` | JSON | Machine-verifiable `30/30` `ENTER-KIS` compliance audit |
@@ -97,18 +97,18 @@ This repository is engineered for deterministic, zero-hallucination ingestion by
 ```text
 enter-conjectures/
 ├── README.md                                  # ENTER-AGENT-README/2.2 master specification (this file)
-├── pyproject.toml                             # Package metadata (enter-conjectures v113.0.0) & CLI scripts
+├── pyproject.toml                             # Package metadata (enter-conjectures v116.0.0) & CLI scripts
 ├── integration/enter_ec.lock.json             # Canonical version, study-count, and manifest lockfile
 ├── src/
-│   ├── enter_conjectures/                     # Top-level registry (__version__, __suites__[102]) & suite verifiers
-│   ├── enter_conjectures_grader/              # Two-axis deterministic grading engine (v2.97.0)
+│   ├── enter_conjectures/                     # Top-level registry (__version__, __suites__[104]) & suite verifiers
+│   ├── enter_conjectures_grader/              # Two-axis deterministic grading engine (v2.100.0)
 │   ├── enter_connections/                     # Knowledge graph & 25-algorithm discovery engine (v2.0.0)
 │   └── suite_<id>/                            # Hardened, -O-safe, path-scrubbed per-suite pipelines (e.g. suite_rbh/)
 ├── results/
-│   ├── grader/                                # Master study/finding/conjecture/target grades & drift audit (DRIFT-01..107)
+│   ├── grader/                                # Master study/finding/conjecture/target grades & drift audit (DRIFT-01..110)
 │   └── <SUITE>/                               # Per-suite sealed JSON/CSV/SQLite/GraphML/PNG + ENTER-SHA256-MANIFEST/2.0
 ├── connections/
-│   ├── databases/build/                       # enter_kg.sqlite (FTS5) + enter_kg.graphml (2,840 nodes / 6,942 edges)
+│   ├── databases/build/                       # enter_kg.sqlite (FTS5) + enter_kg.graphml (3,025 nodes / 12,194 edges)
 │   ├── knowledge/                             # JSONL tables (studies, claims, connections, contradictions, insights, hypotheses)
 │   ├── llm_exports/                           # Pre-built Markdown & JSON LLM context packs (42 files)
 │   ├── reports/                               # Master synthesis, gap, contradiction, and per-gene reports (34 files)
@@ -125,40 +125,40 @@ enter-conjectures/
 2. **Zero Silent Zero-Imputation (`MISSING_AS_ZERO = False`):** Any unassayed gene, absent probe, or unavailable modality is emitted explicitly as `bot_MISS[<REASON>]` (e.g., `bot_MISS[GPL570_PROBE_ABSENT]`, `bot_MISS[UNAUTHENTICATED_REDDIT_RAW_FIREHOSE_API]`). Never treat `bot_MISS` as `0.0` or biological nullity.
 3. **Contradiction Preservation (`KIS-03`):** Every contradiction carries `automatic_resolution: false` alongside its `ENTER-KIS 2.0` epistemic axis (`CONFOUNDER_OR_COMPARTMENT_ATTENUATION`, `ISOFORM_SPLICING_VS_TOTAL_MRNA`, `ASSAY_CAPTURE_ASYMMETRY`, or `METADATA_PRECEDENCE_ARTIFACT`).
 4. **Decoupled Connection Scoring (`KIS-02` / `KIS-21`):** Evidence strength (`E`) and translational priority (`P`) are stored separately on every connection; `LINK-19` link-prediction outputs are explicitly flagged `HYPOTHESIS_ONLY` (`KIS-30`).
-5. **Metadata Precedence:** Machine-readable grader JSON (`results/grader/study_grades_2294.json`) and SHA-256-sealed per-suite JSONs supersede prose summaries on any numerical conflict.
+5. **Metadata Precedence:** Machine-readable grader JSON (`results/grader/study_grades_2306.json`) and SHA-256-sealed per-suite JSONs supersede prose summaries on any numerical conflict.
 
 ### 1.4 Deterministic CLI & Verification Commands
 
 ```bash
-# Re-run full two-axis grading (2,173 studies, 102 suites, DRIFT-01..107)
+# Re-run full two-axis grading (2,306 studies, 104 suites, DRIFT-01..110)
 PYTHONPATH=src python3 studies/run_grader.py run
 
 # Rebuild and verify enter-connections v2.0.0 knowledge graph & 30/30 KIS rules
 PYTHONPATH=src python3 studies/run_connections.py rebuild
 PYTHONPATH=src python3 studies/run_connections.py verify
 
-# Verify latest Suite rBH (61 studies, 101 SHA-256 manifest entries)
-python3 studies/rBH_run_suite.py --verify --summary
+# Verify unified Suite rDrugN (41 studies rDrugN000-rDrugN040, 202 SHA-256 manifest entries)
+PYTHONPATH=src python3 studies/rDrugN_run_suite.py --verify --summary
 
-# Run dual-mode (-O-safe) pytest across active repo & suite verification suites (212 passed, 5 skipped)
-PYTHONPATH=src python3 -m pytest -q tests/test_suite_rbh.py tests/rBH/
-PYTHONPATH=src python3 -O -m pytest -q tests/test_suite_rbh.py tests/rBH/
+# Run dual-mode (-O-safe) pytest across active repo & Suite rDrugN verification suites
+PYTHONPATH=src python3 -m pytest -q tests/test_suite_rdrugn.py tests/rDrugN/
+PYTHONPATH=src python3 -O -m pytest -q tests/test_suite_rdrugn.py tests/rDrugN/
 ```
 
-## 2. Matrix of Studies vs. Gradings (`2,294` Studies × `104` Suites)
+## 2. Matrix of Studies vs. Gradings (`2,306` Studies × `104` Suites)
 
-All figures below are computed live from `results/grader/study_grades_2294.json` and `results/grader/finding_grades_all_2294_studies.json` (`enter-conjectures-grader v2.97.0`; corpus mean rigor = **`95.50`**, mean priority = **`81.15`**).
+All figures below are computed live from `results/grader/study_grades_2306.json` and `results/grader/finding_grades_all_2306_studies.json` (`enter-conjectures-grader v2.100.0`; corpus mean rigor = **`95.45`**, mean priority = **`81.12`**).
 
 ### 2.1 Programme-Wide Rigor Tier (`S1`–`S5`) × Finding Tier (`A+`–`X`) Matrix
 
 | Rigor Tier | `A+` | `A` | `B` | `C` | `D` | `M` | `U` | `X` | Total | Share |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`S1_GOLD`** | 1,208 | 185 | 336 | 68 | 152 | 22 | 22 | 20 | **2,013** | 92.6% |
-| **`S2_HIGH`** | 17 | 18 | 34 | 40 | 11 | 17 | 3 | 0 | **140** | 6.4% |
+| **`S1_GOLD`** | 1,264 | 188 | 352 | 82 | 196 | 22 | 22 | 20 | **2,146** | 93.1% |
+| **`S2_HIGH`** | 17 | 18 | 34 | 40 | 11 | 17 | 3 | 0 | **140** | 6.1% |
 | **`S3_STANDARD`** | 0 | 0 | 0 | 3 | 1 | 1 | 1 | 0 | **6** | 0.3% |
 | **`S4_EXPLORATORY`** | 0 | 0 | 0 | 0 | 0 | 3 | 1 | 0 | **4** | 0.2% |
-| **`S5_STAGED_ONLY`** | 0 | 0 | 0 | 0 | 0 | 10 | 0 | 0 | **10** | 0.5% |
-| **Total** | **1,225** | **203** | **370** | **111** | **164** | **53** | **27** | **20** | **2,173** | **100.0%** |
+| **`S5_STAGED_ONLY`** | 0 | 0 | 0 | 0 | 0 | 10 | 0 | 0 | **10** | 0.4% |
+| **Total** | **1,281** | **206** | **386** | **125** | **208** | **53** | **27** | **20** | **2,306** | **100.0%** |
 
 ### 2.2 Decoupled Two-Axis Grading Legend
 
@@ -274,14 +274,14 @@ All figures below are computed live from `results/grader/study_grades_2294.json`
 | **`REV002B`** | 27 | 26 | 16 | 0 | 5 | 0 | 5 | 1 | 0 | 0 | 96.3 | 83.1 | `REV002BvI` (90.3) |
 | **`REV002C`** | 41 | 41 | 41 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 100.0 | 87.8 | `REV002CvK` (90.3) |
 | **`rBH`** | 61 | 61 | 60 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 100.0 | 88.4 | `rBH053` (89.8) |
-| **`rDrugN`** | 29 | 29 | 25 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 96.9 | 88.3 | `rDrugN028` (92.3) |
+| **`rDrugN`** | 41 | 41 | 37 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 97.4 | 88.5 | `rDrugN038` (92.3) |
 | **`rNutr`** | 100 | 100 | 29 | 0 | 15 | 14 | 42 | 0 | 0 | 0 | 93.0 | 78.2 | `rNutr095` (89.5) |
 | **`rOnc`** | 21 | 21 | 15 | 3 | 1 | 0 | 2 | 0 | 0 | 0 | 99.4 | 86.5 | `rOnc015` (92.3) |
 | **`rSup`** | 48 | 48 | 48 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 100.0 | 89.1 | `rSup047` (92.3) |
 
 ## 3. Most Promising Findings (`S1_GOLD` × `A+` Flagship Discoveries)
 
-Every finding below is live-executed on open-access public data, graded **`S1_GOLD`** methodological rigor × **`A+`** finding tier (`results/grader/finding_grades_all_2294_studies.json`), and cryptographically sealed under `ENTER-SHA256-MANIFEST/2.0`.
+Every finding below is live-executed on open-access public data, graded **`S1_GOLD`** methodological rigor × **`A+`** finding tier (`results/grader/finding_grades_all_2306_studies.json`), and cryptographically sealed under `ENTER-SHA256-MANIFEST/2.0`.
 
 ### 3.1 Highest-Priority Studies Across the Corpus (`Top Composite Priority Scores`)
 
@@ -317,19 +317,19 @@ Programme EC-2026 treats rigorous falsification as a core scientific deliverable
 
 ## 4. Most Remarkable `enter-connections v2.0.0` Results
 
-`enter-connections v2.0.0` (`ENTER-KIS 2.0`, `30/30` KIS rules PASS) synthesizes all `2,173` studies across `102` suites into a single queryable knowledge graph (`connections/databases/build/enter_kg.sqlite` & `enter_kg.graphml`).
+`enter-connections v2.0.0` (`ENTER-KIS 2.0`, `30/30` KIS rules PASS) synthesizes all `2,306` studies across `104` suites into a single queryable knowledge graph (`connections/databases/build/enter_kg.sqlite` & `enter_kg.graphml`).
 
-### 4.1 Knowledge Graph & Discovery Engine Scale (`v115.0.0`)
+### 4.1 Knowledge Graph & Discovery Engine Scale (`v116.0.0`)
 
-| Metric | Live Value (`v115.0.0`) | Delta vs. `v111.0.0` | Governance / Verification |
+| Metric | Live Value (`v116.0.0`) | Delta vs. `v115.0.0` | Governance / Verification |
 | :--- | :---: | :---: | :--- |
-| **Graph Nodes / Edges** | **`2,840`** / **`6,942`** | `+96` / `+416` | SQLite FTS5 + GraphML (`KIS-10` PASS) |
-| **Atomic Claims / Canonical Entities** | **`3,439`** / **`565`** | `+150` / `+34` | `0` missing provenance (`KIS-01`), `0` ambiguous (`KIS-11`) |
-| **Discovered Connections** | **`468`** (`16` LINK algorithms) | `+7` | `73 K1_ESTABLISHED`, `329 K2_REPLICATED`, `35 K3_CONVERGENT`, `1 K4_SUGGESTIVE`, `10 KD_REFUTED`, `18 KM_MISSING`, `2 KX_CONFOUNDED` |
-| **Dataset-Overlap Pairs (`LINK-08`)** | **`1,458`** (`116` connections) | `+24` | Explicitly flagged `SHARED_DATASET` (`KIS-05` PASS) |
+| **Graph Nodes / Edges** | **`3,025`** / **`12,194`** | `+12` / `+95` | SQLite FTS5 + GraphML (`KIS-10` PASS) |
+| **Atomic Claims / Canonical Entities** | **`3,757`** / **`615`** | `+22` / `0` | `0` missing provenance (`KIS-01`), `0` ambiguous (`KIS-11`) |
+| **Discovered Connections** | **`506`** (`16` LINK algorithms) | `+3` | `53 K1_ESTABLISHED`, `378 K2_REPLICATED`, `46 K3_CONVERGENT`, `10 KD_REFUTED`, `17 KM_MISSING`, `2 KX_CONFOUNDED` |
+| **Dataset-Overlap Pairs (`LINK-08`)** | **`5,470`** (`125` connections) | `+51` | Explicitly flagged `SHARED_DATASET` (`KIS-05` PASS) |
 | **Preserved Contradictions** | **`160`** | `0` | `0` auto-resolved (`KIS-03` PASS), typed by 4 `ENTER-KIS 2.0` axes |
-| **Scientific Bridges / Hypotheses** | **`20`** / **`53`** | `0` / `0` | `10` seed + `10` data-driven bridges; `36` prioritized + `17` proposed |
-| **Explicit `bot_MISS` Records** | **`601`** | `0` | `0` zero-imputation violations (`KIS-02` PASS) |
+| **Scientific Bridges / Hypotheses** | **`20`** / **`53`** | `0` / `+2` | `10` seed + `10` data-driven bridges; `38` prioritized + `15` proposed |
+| **Explicit `bot_MISS` Records** | **`703`** | `+2` | `0` zero-imputation violations (`KIS-02` PASS) |
 | **Upstream Discrepancies / KIS Rules** | **`3`** / **`30/30` PASS** | `0` / `30/30` | `55` SHA-256-sealed connections artifacts (`KIS-27` PASS) |
 
 ### 4.2 Top `K1_ESTABLISHED` Multi-Suite Convergence Hubs
@@ -408,8 +408,13 @@ Programme EC-2026 treats rigorous falsification as a core scientific deliverable
 - **Empirical Grading (`enter-conjectures-grader v2.98.0`, `DRIFT-108`):** `100/100` **`S1_GOLD`** rigor paired with strict anti-inflation empirical finding tiers: **`29 A+`** (suite-wide BH `FDR < 0.05` & `BRIDGE-008` clean), **`15 B`** (`FDR < 0.05` but `BRIDGE-008` macrophage-composition sign inversion in paired carotid atheroma `GSE43292`, e.g. `CD36` `+1.8022` -> `-0.0141`, `APOB` `-0.5203` -> `+0.0113`, `TREM2` `+0.6460` -> `-0.0032`), **`14 C`** (nominal directional `p < 0.05`, `FDR >= 0.05`), and **`42 D`** (bounded null) — replacing the incoming summary's uncalibrated `100/100 Tier A+` self-label.
 - **Forensic Hardening (`DRIFT-108`):** Hardened `src/suite_rnutr/run_rnutr_100.py` and `fetch_live_data.py` (replaced bare `assert` at line 512 with `_require()` for `-O` safety, removed import-time `mkdir` side effects and hardcoded scratch path, upgraded `_unlift()` to prevent `MISSING_AS_ZERO` zero-imputation on the 19 completed GTEx v2 cross-tissue coloc/MR runs, fixed `sanitize_json()` `round(v, 6)` p-value underflow), sealed `112` artifacts in `results/rNutr/` under tri-schema `ENTER-SHA256-MANIFEST/2.0`, normalized `100` `ENTER-KIS 2.0` claims (`results/rNutr/rNutr_enter_connections_claims.jsonl`), and verified `100-study / 650-edge` SQLite KG (`results/rNutr/knowledge_graph/rNutr_R1_KG.sqlite`). See `docs/AUDIT_rNutr_R1_v114.md` and `docs/Suite_rNutr_R1_Master_Summary.md`.
 
-## Suite `rDrugN` (`rDrugN_R1` + `rDrugN_R2`, v2.0.0 — `v113.0.0`, `DRIFT-107` · 29-Study Unified Pharmacogenomics, Neuroplastogen & Serotonergic Firewall)
+## Suite `rDrugN` (`rDrugN_R1` + `rDrugN_R2` + `rDrugN_W3`, v3.0.0 — `v116.0.0`, `DRIFT-110` · 41-Study Unified Pharmacogenomics, Cell-Type/sQTL, Spatial, 5-Ancestry & FAERS Firewall)
 Unified 29-study live multi-omic programme (`rDrugN000`–`rDrugN028` in `results/rDrugN/`, `21` Wave-1 `rDrugN_R1` + `8` Wave-2 `rDrugN_R2` studies; `29/29 S1_GOLD`, `25 A+ / 4 D` with grounded `D` bounded nulls on `rDrugN009`, `rDrugN010`, `rDrugN017`, and `rDrugN022`; mean rigor `96.86`, mean priority `88.34`, top `92.3` on `rDrugN019`, `rDrugN024`, `rDrugN028`; `11/11` `enter-genomics` packages; `131` SHA-256-sealed artifacts under `ENTER-SHA256-MANIFEST/2.0`, `59` CSV tables, `32` PNG/SVG figures, `37` normalized `ENTER-KIS 2.0` claims):
+- **Wave-3 Breakthroughs (`rDrugN029`–`rDrugN040`, `12/12 S1_GOLD × A+`, `11/11` `enter-genomics` packages, `12` collision-free `CONN-RDN-018`–`029` edges, `238`-node/`265`-edge unified Master KG):**
+  - `rDrugN029`–`rDrugN031`: Bryois 2022 8-cell-type cis-eQTLs (`220,137` rows) expose `3/13` cross-lineage sign cancellations (`ADORA1` `0.8734`, `ATP2A2` `0.5157`, `BST1` `0.4006`), resolve `CR1` (Oligodendrocytes × AD `PP.H4 = 0.98993`) and `CD38` × IPDGC PD specifically to **Astrocytes** (`PP.H4 = 0.61918` / `0.94206`), certify `BRIDGE-001` `NT5E` `STRICT_SQTL_DOMINANCE` (`PP.H4_sQTL = 0.78679` vs `eQTL = 0.00236`, `TWAS Z = +7.0569`) alongside `GSE330130` ALS spinal `UNC13A`/`NMNAT2` depletion, and establish `CGR-Lite` ($k=3$: `86.27%` / `93.13%` `Synapse Ledger` retention, `X02` TOST pass $r = -0.03865$) + Citicoline `12/13` iPSC module rescue (`GSE299277`).
+  - `rDrugN032`–`rDrugN034`: dlPFC Visium (`Br2719`, `4,986` spots) confirms `GABRA5`–`KCC2` spatial coupling (Moran's $I = +0.06865$, $p = 0.002$) and `KCC2`–`OXPHOS` ($r = +0.2546$); AD `GSE5281` isolates `TXNDC16` → `OXPHOS` paralog dominance over `FOXRED2` (Steiger $p = 1.93 \times 10^{-6}$) with `7/8` GTEx v10 kynurenine enzymes $\ge 5\times$ peripheral (`TDO2` `414.3x`); and `GSE184950` confirms only `0.02264%` human `TH+` SN DA neurons express `GLP1R` (`37.758x` higher in GTEx Hypothalamus) while nigral `CD40` colocalizes with MDD (`PP.H4 = 0.94851`).
+  - `rDrugN035`–`rDrugN037`: 7-region cis-TWAS Mahalanobis biotype matrix spans `3` orthogonal axes (`MDD × SevereMood` $\phi = +0.8929$); `10` `chrX` non-PAR loci are quarantined while `13` non-MHC DNAm CpGs replicate across `N = 1,734` (`GSE152026 + GSE152027`); and polarity-harmonized (`-1.0` Zenin) Tri-Axis $\text{NAD}^+$/`eIF5A`/SOCE yields `enter_magma` ACAT $p = 3.102 \times 10^{-12}$ with `GSE157988` muscle NMN locked under `TISSUE_QUARANTINE` (`0/20` FDR `< 0.05`).
+  - `rDrugN038`–`rDrugN040`: 5-ancestry 1000G LD intersection shrinks EUR proxy blocks by `73.82%` (`OAS1 -98.86%`) alongside `9/9` PDB pockets `< 5.0 Å`; OpenFDA FAERS True-PS (`21,054,159` reports) exposes `100.0x` bystander inflation (`Quercetin`), locks `6/6` premarket ligands as `bot_MISS[PREMARKET_NO_FAERS]`, and separates Auvelity (`0` QTc in `3,569`) from `DXM+quinidine` (`ROR = 32.71`); and the `30`-hypothesis `REV001E` capstone calibrates `17/30 SUPPORTED` (`56.7%`) vs `13/30 FALSIFIED_BOUNDARY` (`43.3%`) with 3-wave `LOWO-CV` `AUROC = 1.0000` / `Brier = 0.00048` across `67` items.
 - **Wave-2 Breakthroughs (`rDrugN021`–`rDrugN028`, `30` deduplicated public streams, `8` new `CONN-RDN-010`..`017` edges at mean `ENTER-KIS 2.0` $P = 0.9240$):**
   - `rDrugN021`: `CONN-00056` deconvolution isolates a **`799`-gene Polycomb/H3K27me3 synaptic rescue regulon** co-upregulated by chronic LSD and `088EvA` NMN ($\rho = +0.1699, p = 3.61 \times 10^{-63}$), enriched for MDD (`ACAT` $p = 2.63 \times 10^{-5}$) and AD (`ACAT` $p = 1.53 \times 10^{-4}$).
   - `rDrugN022` (`S1_GOLD × D`): **`0/100` constitutive brain/liver adenosine cis-eQTL/sQTL pairs pass `PP.H4 >= 0.80`** and baseline caffeine IVW MR on MDD is null ($p = 0.245$), scoping `DN-04` adenosine surges to acute ketamine state transitions while isolating nominal `NT5E` DLPFC sQTL cis-MR ($p = 0.0286$).
@@ -500,10 +505,11 @@ Unified 29-study live multi-omic programme (`rDrugN000`–`rDrugN028` in `result
 - **Graded Inventory:** `9` studies (`9/9 S1_GOLD`, mean rigor `97.67`, `7 A+`, `2 D`, mean priority `86.53`).
 - **Key Contribution:** Core `CONN04` cross-suite discovery and evidence synthesis wave.
 
-## 5. Release History & Forensic Audit Trail (`v1.0.0`–`v115.0.0`)
+## 5. Release History & Forensic Audit Trail (`v1.0.0`–`v116.0.0`)
 
 | Release | Grader | Studies | Suites | Drift ID | Milestone Summary |
 | :--- | :---: | :---: | :---: | :---: | :--- |
+| **`v116.0.0`** | `2.100.0` | `2,306` | `104` | `DRIFT-110` | **Suite `rDrugN` Wave-3 (`rDrugN_W3`, `v3.0.0`, `12` studies `rDrugN029`–`rDrugN040` extending `rDrugN` in-place to `41` unified studies `rDrugN000`–`rDrugN040`):** `12/12 S1_GOLD × A+` (`41/41 S1_GOLD`, `37 A+ / 4 D`); Bryois 8-cell-type sign cancellation & glial `CD38`/`CR1` coloc, `BRIDGE-001` `NT5E` `STRICT_SQTL_DOMINANCE`, `CGR-Lite` + Citicoline + `X02` TOST, dlPFC Visium `GABRA5`–`KCC2` coupling, AD `TXNDC16`→`OXPHOS` & `7/8` peripheral kynurenine firewall, `0.02264%` nigral `TH+` `GLP1R+`, `chrX` 10-locus quarantine & 13 replicated DNAm CpGs, Zenin `-1.0` Tri-Axis ACAT $p = 3.102 \times 10^{-12}$, 5-ancestry LD shrinkage (`-73.82%`) & `9/9` PDB pockets, OpenFDA FAERS True-PS `100.0x` bystander audit & `6/6` premarket `bot_MISS`, `30`-hypothesis `REV001E` (`17` supported / `13` falsified) & 3-wave `LOWO-CV` `AUROC = 1.0000`; `202`-file tri-schema+Merkle manifest, `61` unified claims, `docs/AUDIT_rDrugN_W3_v116.md`. |
 | **`v115.0.0`** | `2.99.0` | `2,294` | `104` | `DRIFT-109` | **Suite `rOnc` (`rOnc_R1`, `v1.0.0`, `21` multi-omic oncology studies `rOnc000`–`rOnc020` across Preflight + Tracks A–E):** 11/11 `enter-genomics` packages, `6` `10x Visium` tumors (`21,987` spots), `DepMap 24Q4` + `CPTAC` Warburg falsification, `GSE120575` CD8⁺ `CR2` `44.16×` firewall, `ADC` spatial Gini & `T-DXd` True-PS `ROR=17.20`, `8`-TCGA WGS actionability & 5-ancestry LD, decoupled grading (`21 S1_GOLD`: `15 A+ / 3 A / 1 B / 2 D`), `74`-file tri-schema manifest, `16` `CONN-RONC-*` + `6` `TENS-RONC-*`, `enter-connections v2.0.0` (`3,013` nodes, `12,099` edges, `503` connections, `30/30` KIS PASS). |
 | **`v114.0.0`** | `2.98.0` | `2,273` | `103` | `DRIFT-108` | **Suite `rNutr` (`rNutr_R1`, `v1.0.0`, `100` nutrition & genomics studies `rNutr001`–`rNutr100` across `10` tracks):** 9 human GEO cohorts (`N=897`), `2,052` GTEx v2 tissue profiles, `149` MitoCarta 3.0 pathways, `1,023` AnAge mammals (`r=0.7058`), `14` FAERS True-PS audits (`1,400` reports), `BRIDGE-008` carotid atheroma macrophage firewall; hardened `src/suite_rnutr/` (`0` bare asserts, fixed `_unlift` zero-imputation & `sanitize_json` underflow), honest empirical grading (`100 S1_GOLD`: `29 A+ / 15 B / 14 C / 42 D`), `enter-connections v2.0.0` (`2,976` nodes, `11,988` edges, `497` connections, `30/30` KIS PASS). |
 | **`v113.0.0`** | `2.97.0` | `2,173` | `102` | `DRIFT-107` | **Suite `rDrugN` Wave-2 (`rDrugN_R2`, `v2.0.0`, `8` studies `rDrugN021`–`rDrugN028` extending `rDrugN` to `29` unified studies: `29/29 S1_GOLD`, `25 A+ / 4 D` with grounded `D` on `rDrugN022`, `11/11` `enter-genomics` packages, `4`-cohort `CD38` × PD coloc `PP.H4 = 0.846`–`0.996`, `080JvG` `EUR`/`EAS`/`AFR` $\rho = 0.9737$, `8` `CONN-RDN-010`..`017` edges; `.pytest_cache` stripped, notebook scrubbed, `131` sealed artifacts, `67` `rDrugN`-linked connections, `30/30` KIS PASS)** |

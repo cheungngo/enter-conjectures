@@ -1,0 +1,130 @@
+{
+  "study_id": "rDrugN037",
+  "title": "Tri-Axis NAD+ Homeostasis & Longevity Bridge (CONN01 + 083D + 088EvA + rDrugN026): Polyamine-eIF5A Hypusination <-> ORAI1 SOCE <-> CD38/BST1/SARM1/NMNAT2 Across Human Healthspan & Lifespan",
+  "track": "Track III: Symptom-Dimension Biotypes, Sex/XCI Chromatin-Methylation & NAD+-Polyamine Longevity",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "bar_increment": 0,
+  "tissue_quarantine": "TISSUE_QUARANTINE[GSE157988_SKELETAL_MUSCLE_ONLY_NOT_DIRECT_CNS]",
+  "zenin_2019_effect_polarity": -1.0,
+  "packages_used": [
+    "enter_coloc",
+    "enter_mr",
+    "enter_magma",
+    "enter_cell",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "Rosoff 2023 Multivariate Aging GWAS (N=1,958,000), Zenin 2019 UKB Healthspan (polarity=-1.0), Timmers 2019 Parental Lifespan & IPDGC PD",
+    "GSE132007/GSE132008 EIF5A & DOHH KO Ribosome Profiling (5,492 transcripts, CONN01vA)",
+    "GSE155468 Human Aorta scRNA-seq (48,128 cells across 11 donors) & EBI eQTL Catalogue R8 (DLPFC, Aorta, Skeletal Muscle, Substantia Nigra, Blood)",
+    "GSE157988 Human Skeletal Muscle Oral NMN RCT (N=92 RNA-seq; sheets=['all.gene_counts']) & AnAge Mammalian Longevity Database (1023 species)"
+  ],
+  "tri_axis_nad_pathway_acat_p": 3.1015190415928373e-12,
+  "tri_axis_acat_witness": "sha256:29f400e0e691226c8a6761ecb55e7d12bb027c6979b597bb450143cef266a6c5",
+  "lifespan_cis_coloc_results": [
+    {
+      "gene_symbol": "NAMPT",
+      "qtl_track": "CommonMind_DLPFC_ge",
+      "gwas_trait": "Timmers2019_Lifespan_GRCh38",
+      "n_shared_snps": 1749,
+      "pp_h4": 0.00234
+    },
+    {
+      "gene_symbol": "NAMPT",
+      "qtl_track": "GTEx_Artery_Aorta_ge",
+      "gwas_trait": "Timmers2019_Lifespan_GRCh38",
+      "n_shared_snps": 1446,
+      "pp_h4": 0.00163
+    },
+    {
+      "gene_symbol": "NAMPT",
+      "qtl_track": "GTEx_Muscle_Skeletal_ge",
+      "gwas_trait": "Timmers2019_Lifespan_GRCh38",
+      "n_shared_snps": 1449,
+      "pp_h4": 0.00149
+    },
+    {
+      "gene_symbol": "NAMPT",
+      "qtl_track": "GTEx_SubstantiaNigra_ge",
+      "gwas_trait": "Timmers2019_Lifespan_GRCh38",
+      "n_shared_snps": 1231,
+      "pp_h4": 0.00133
+    },
+    {
+      "gene_symbol": "NAMPT",
+      "qtl_track": "GTEx_Whole_Blood_ge",
+      "gwas_trait": "Timmers2019_Lifespan_GRCh38",
+      "n_shared_snps": 1446,
+      "pp_h4": 0.00144
+    },
+    {
+      "gene_symbol": "CCDC71L",
+      "qtl_track": "CommonMind_DLPFC_ge",
+      "gwas_trait": "Timmers2019_Lifespan_GRCh38",
+      "n_shared_snps": 1362,
+      "pp_h4": 0.04083
+    },
+    {
+      "gene_symbol": "CCDC71L",
+      "qtl_track": "GTEx_Artery_Aorta_ge",
+      "gwas_trait": "Timmers2019_Lifespan_GRCh38",
+      "n_shared_snps": 1362,
+      "pp_h4": 0.99237
+    },
+    {
+      "gene_symbol": "CCDC71L",
+      "qtl_track": "GTEx_SubstantiaNigra_ge",
+      "gwas_trait": "Timmers2019_Lifespan_GRCh38",
+      "n_shared_snps": 1115,
+      "pp_h4": 0.0267
+    },
+    {
+      "gene_symbol": "CCDC71L",
+      "qtl_track": "GTEx_Whole_Blood_ge",
+      "gwas_trait": "Timmers2019_Lifespan_GRCh38",
+      "n_shared_snps": 1365,
+      "pp_h4": 0.0101
+    },
+    {
+      "gene_symbol": "NMNAT2",
+      "qtl_track": "CommonMind_DLPFC_ge",
+      "gwas_trait": "Timmers2019_Lifespan_GRCh38",
+      "n_shared_snps": 1459,
+      "pp_h4": 0.00205
+    },
+    {
+      "gene_symbol": "NMNAT2",
+      "qtl_track": "GTEx_Artery_Aorta_ge",
+      "gwas_trait": "Timmers2019_Lifespan_GRCh38",
+      "n_shared_snps": 1425,
+      "pp_h4": 0.0023
+    },
+    {
+      "gene_symbol": "NMNAT2",
+      "qtl_track": "GTEx_Muscle_Skeletal_ge",
+      "gwas_trait": "Timmers2019_Lifespan_GRCh38",
+      "n_shared_snps": 1476,
+      "pp_h4": 0.00528
+    },
+    {
+      "gene_symbol": "NMNAT2",
+      "qtl_track": "GTEx_SubstantiaNigra_ge",
+      "gwas_trait": "Timmers2019_Lifespan_GRCh38",
+      "n_shared_snps": 1249,
+      "pp_h4": 0.00061
+    }
+  ],
+  "eif5a_vs_dohh_ribosome_dte_r": 0.8068,
+  "eif5a_vs_dohh_ribosome_n": 5492,
+  "aorta_eif5a_nampt_cr2_beta": 1.004,
+  "aorta_eif5a_nampt_cr2_p": 0.03144563532330991,
+  "gse157988_muscle_nmn_all_5_salvage_fdr05": false,
+  "anage_mammals_mass_longevity_allometry": {
+    "n_mammals": 1023,
+    "log10_r": 0.7058,
+    "p": 4.673477302635833e-155
+  },
+  "verdict": "With Zenin 2019 Cox log-HR polarity inverted (-1.0), the 22-gene Tri-Axis NAD+/Polyamine-eIF5A/SOCE network shows strong genetic enrichment across mvAge, Healthspan, Lifespan, and IPDGC PD (enter_magma ACAT p=3.102e-12). Ribosome profiling confirms coupled EIF5A-DOHH translation efficiency (r=0.8068, n=5492), human aortic scRNA-seq (48,128 cells) confirms donor-clustered EIF5A-NAMPT coupling (CR2 beta=1.004, p=3.145e-02), and TISSUE_QUARANTINE audit of human skeletal muscle NMN RCT (GSE157988) refutes uniform bulk-muscle upregulation of all 5 NAD+ salvage genes (all FDR<0.05 = False)."
+}

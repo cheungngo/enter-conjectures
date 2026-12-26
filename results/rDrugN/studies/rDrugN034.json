@@ -1,0 +1,50 @@
+{
+  "study_id": "rDrugN034",
+  "title": "Resolving the GLP1R Nigral Paradox (rDrugN017 / TENS-0013) and BRIDGE-015/018 (GLP1R<->PDCD1 & IL7R<->PDCD1) via Neurovascular Endothelial-Myeloid & Hypothalamic Gating",
+  "track": "Track II: 2D Spatial Neurobiology, Glial Redox-Glutamate & Neurovascular-Immune Gating",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_coloc",
+    "enter_mr",
+    "enter_cell",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "GSE184950 Human Substantia Nigra snRNA-seq (rDrugN017 audit) & GTEx v10 54-Tissue Subregion Expression",
+    "GSE118257 (17,799 MS/Control White-Matter Nuclei), GSE138614 (98 MS White-Matter Lesion Transcriptomes), GSE174367 AD PFC & GSE155468 Human Aorta",
+    "EBI eQTL Catalogue R8: OneK1K CD4_TEM (QTD000614, N=982), GTEx Hypothalamus (QTD000186), Accumbens (QTD000191), Substantia Nigra, Artery Aorta & Whole Blood",
+    "FinnGen R12 Alcohol Dependence, PD, MDD, AD & IPDGC Nalls 2019 PD GWAS"
+  ],
+  "human_sn_th_da_glp1r_positive_pct": 0.02264,
+  "gse118257_ms_nuclei_verified": 17799,
+  "glp1r_compartment_profile": {
+    "gene_symbol": "GLP1R",
+    "gtex_hypothalamus_tpm": 1.211,
+    "gtex_substantia_nigra_tpm": 0.022,
+    "gtex_nucleus_accumbens_tpm": 0.876,
+    "gtex_whole_blood_tpm": 0.031,
+    "gtex_artery_aorta_tpm": 0.015,
+    "hypothalamus_vs_nigra_ratio": 37.758,
+    "ms_active_lesion_logfc": null,
+    "ms_active_lesion_fdr": null,
+    "ms_chronic_active_logfc": null
+  },
+  "glp1r_pd_max_pph4": 0.00819,
+  "top_coloc_signal": {
+    "gene_symbol": "CD40",
+    "qtl_track": "GTEx_SubstantiaNigra_ge",
+    "gwas_trait": "FinnGen_R12_MDD",
+    "n_shared_snps": 789,
+    "lead_rsid": "rs4239702",
+    "lead_f_stat": 23.06,
+    "pp_h4": 0.94851,
+    "wald_mr_beta": -0.04368,
+    "wald_mr_p": 0.0048043889444616085,
+    "multi_cis_ivw_p": 1.4515554176173632e-05,
+    "fieller_ci": "{'kind': 'bounded', 'intervals': [[-0.08678787130684679, -0.018026688716269317]], 'level': 0.95, 'method': 'fieller', 'diagnostic_note': ''}"
+  },
+  "verdict": "Confirms the rDrugN017 nigral firewall (<0.03% [0.023%] GLP1R+ human TH+ SN DA neurons in GSE184950) while GTEx v10 reveals 37.758x higher GLP1R expression in Brain Hypothalamus (1.211 TPM) than Substantia Nigra (0.022 TPM), and GSE138614/GSE174367 localize the BRIDGE-015/018 IL7R-PDCD1-CD40 checkpoint triad to active neuroinflammatory lesions and neurovascular endothelia/microglia. Across 211 immune/hypothalamic/vascular cis-eQTL colocalization pairs, constitutive GLP1R cis-eQTLs do not colocalize directly with PD (max PP.H4=0.0082), whereas top neurovascular/reward colocalization hits CD40 (GTEx_SubstantiaNigra_ge x FinnGen_R12_MDD, PP.H4=0.94851)."
+}

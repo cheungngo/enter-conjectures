@@ -1,6 +1,6 @@
 # BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for NUP93
 
-- **Source Connection:** `CONN-00499` (`LINK-25`)
+- **Source Connection:** `CONN-00502` (`LINK-25`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.42` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 

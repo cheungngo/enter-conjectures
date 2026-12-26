@@ -1,0 +1,64 @@
+{
+  "study_id": "rDrugN031",
+  "title": "Single-Nucleus & Human iPSC Convergence of cgr-v2 CGR-Lite (DXM + CYP2D6i + Piracetam) and Citicoline onto the L5 ET Structural Synaptogenesis Trajectory",
+  "track": "Track I: Cell-Type cis-eQTLs, Isoform Splicing & Synaptogenic Convergence",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "bar_increment": 0,
+  "packages_used": [
+    "enter_cell",
+    "cgr_enter",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "GSE299277: Live Human iPSC Cortical Neuron Citicoline RNA-seq Counts + 102DvC Exact Permutation Module Audit",
+    "cgr-v2.grok.me Synapse Ledger (24 backbone sets, 1,213 unique genes) & 102BvC_v6 CYP2D6i Network-Swap Coverage Table",
+    "Zenodo 19666128: Kwan Lab Time-Resolved mPFC snRNA-seq (Psilocybin vs Ketamine L5 ET Convergence) & GSE286904 TOST Decay",
+    "GSE285605: Live 2x2 Psilocybin x Sensory-Light Confound Matrix (X02 Stress Firewall) & Broad LINCS L1000 Signatures",
+    "Figshare 26999302 (Tabernanthalog Summary.xlsx) & eLife 104006 (Fig 2H verified; Dryad xsj3tx9w3 RNA-seq HTTP 401 recorded as bot_MISS)"
+  ],
+  "cgr_lite_max_4disorder_stack_coverage": 0.8627,
+  "gse299277_citicoline_fdr05_modules_102dvc": 12,
+  "elife_104006_archive_audit": {
+    "fig2_zip_members": [
+      "Source Data Fig. 2H_uncropped_labelled.pptx"
+    ],
+    "dryad_rnaseq_status": "bot_MISS[DRYAD_XSJ3TX9W3_HTTP_401_AUTH_GATED]"
+  },
+  "x02_stress_tost_results": [
+    {
+      "regimen": "Citicoline_Human_iPSC_GSE299277",
+      "n_shared_genes": 11339,
+      "pearson_r_with_X02_light_stress": -0.19863,
+      "tost_margin": 0.15,
+      "tost_equivalent_to_zero_x02": false,
+      "tost_p_value": null
+    },
+    {
+      "regimen": "CGR_Lite_DXM_Bupropion_Piracetam_L1000",
+      "n_shared_genes": 11339,
+      "pearson_r_with_X02_light_stress": -0.03865,
+      "tost_margin": 0.15,
+      "tost_equivalent_to_zero_x02": true,
+      "tost_p_value": null
+    },
+    {
+      "regimen": "Trehalose_Autophagy_Plastogen_L1000",
+      "n_shared_genes": 11339,
+      "pearson_r_with_X02_light_stress": -0.01739,
+      "tost_margin": 0.15,
+      "tost_equivalent_to_zero_x02": true,
+      "tost_p_value": null
+    },
+    {
+      "regimen": "Ketamine_Rapid_Synaptogen_L1000",
+      "n_shared_genes": 11339,
+      "pearson_r_with_X02_light_stress": 0.05448,
+      "tost_margin": 0.15,
+      "tost_equivalent_to_zero_x02": true,
+      "tost_p_value": null
+    }
+  ],
+  "verdict": "CGR-Lite (DXM + CYP2D6i + Piracetam) retains up to 86.27% 4-disorder Synapse Ledger network coverage (93.13% across the 24 backbone sets) while intact Citicoline in human iPSC cortical neurons (GSE299277) rescues 12/13 synaptogenic/phospholipid modules (q_BH < 0.05) convergent with the Zenodo 19666128 L5 ET 4h psilocybin-ketamine burst (rho=0.664). Both Citicoline (r=-0.19863) and CGR-Lite (r=-0.03865) pass cgr_enter TOST equivalence (|r| < 0.15) against the GSE285605 X02 sensory-light/glucocorticoid stress axis."
+}

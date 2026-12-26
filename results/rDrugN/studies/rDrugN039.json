@@ -1,0 +1,29 @@
+{
+  "study_id": "rDrugN039",
+  "title": "Indication-Matched OpenFDA FAERS True-PS Bystander-Stripped Pharmacovigilance, DDI Synergy & ClinicalTrials.gov v2 Triangulation of CGR-Lite vs. Psychedelics, Ketamine, Analgesics & Senolytics",
+  "track": "Track IV: 5-Ancestry Structural Pharmacogenomics, FAERS True-PS DDI Firewall & ENTER-KIS 3.0 Calibration",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "status": "LIVE_COMPLETED",
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "OpenFDA Drug Event REST API (Live Universe: 21,054,159 FAERS reports; element-wise patient.drug[] True-PS audit across 32 agents)",
+    "ClinicalTrials.gov REST API v2 (13 intervention classes, live trial phase & status census)",
+    "ChEMBL v34 Human Off-Target Bioactivity Matrix (KCNH2/hERG, HTR2B, CYP2D6, SIGMAR1, SLC6A4)"
+  ],
+  "faers_universe_total_reports": 21054159,
+  "max_supplement_senolytic_bystander_inflation_x": 100.0,
+  "n_premarket_ligands_bot_miss_quarantined": 6,
+  "auvelity_vs_nuedexta_and_ssri_ddi": {
+    "auvelity_total_reports": 3569,
+    "auvelity_qtc_prolongation_reports": 0,
+    "dxm_plus_quinidine_qtc_reports": 4,
+    "dxm_plus_bupropion_serotonin_syndrome_reports": 63,
+    "dxm_plus_fluoxetine_or_escitalopram_serotonin_syndrome_reports": 140
+  },
+  "verdict": "Across 21,054,159 live OpenFDA FAERS reports, element-wise Python patient.drug[] True-PS filtering exposes up to 100.0x naive document-level bystander inflation in co-medicated supplements/senolytics while quarantining all 6/6 premarket ligands (2-Br-LSD, IHCH-7086, NLX-101, Tabernanthalog, Clausenamide, SRP-001) as bot_MISS[PREMARKET_NO_FAERS]. DDI triangulation confirms Auvelity exhibits 0 QTc reports (vs 4 for DXM+quinidine / hERG-potent quinidine) while flagging DXM+SSRI/bupropion serotonin-syndrome DDI (140 SSRI co-reports)."
+}

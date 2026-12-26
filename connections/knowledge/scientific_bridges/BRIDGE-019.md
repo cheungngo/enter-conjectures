@@ -1,6 +1,6 @@
 # BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target NUP93 (tier UNKNOWN) triangulated across 4 studies
 
-- **Source Connection:** `CONN-00451` (`LINK-20`)
+- **Source Connection:** `CONN-00454` (`LINK-20`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.42` | **Priority Score:** `76.55`
 - **Flags:** `NONE`
 
