@@ -1,0 +1,140 @@
+{
+  "study_id": "rHMed062",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "G",
+  "track_name": "Endocrine, Sex-Dependent Bioenergetics (`BRIDGE-005`), XCI, Menopause & Fertility",
+  "title": "Saw Palmetto (*Serenoa repens*) in Women: `SRD5A1`/`SRD5A2` 5\u03b1-Reductase Genetics in PCOS (`GCST90044902`) & Androgenic Alopecia",
+  "reddit_anchors": "`1rbf67x`, `1qfxap4`, `1x9309l`: *Saw palmetto for women*",
+  "enter_conjectures_links": "`BRIDGE-005`, `BRIDGE-009`; Suites `CONN05B`, `083D`",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "SRD5A2",
+    "AR",
+    "ESR1",
+    "ESR2",
+    "PGR",
+    "CYP19A1"
+  ],
+  "herbs_analyzed": [
+    "saw palmetto"
+  ],
+  "phytochemicals_analyzed": [
+    "sulforaphane",
+    "forskolin"
+  ],
+  "primary_p_value": 5.781181087569101e-05,
+  "n_gtex_eqtl_rows": 1000,
+  "n_gtex_sqtl_rows": 0,
+  "n_gtex_expressed_genes": 6,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 2,
+    "enter_core_pareto_phytos": [],
+    "enter_core_deattenuated_r": 0.3592,
+    "cgr_signflip_p": 0.03125,
+    "cgr_tost_equivalent": false,
+    "cgr_donor_ci_low": -1.3448,
+    "cgr_donor_ci_high": -0.3879,
+    "enter_cell_weighted_coverage": 1.0,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": -0.6464,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.025,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 32.67,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 4.0,
+    "enter_twas_eqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 0,
+    "enter_ldsc_chr_domains": {
+      "SRD5A2": "chr2:AUTOSOMAL",
+      "AR": "chrX:CHR_X_NON_PAR",
+      "ESR1": "chr6:AUTOSOMAL",
+      "ESR2": "chr14:AUTOSOMAL",
+      "PGR": "chr11:AUTOSOMAL",
+      "CYP19A1": "chr15:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 5.457803173514186e-05,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 82.407,
+    "enter_prs_tv_bound": 0.3567,
+    "open_targets": {
+      "SRD5A2": {
+        "top_score": 0.8352,
+        "n_diseases": 218,
+        "n_safety_liabilities": 0,
+        "top_disease": "46,XY disorder of sex development due to 5-alpha-reductase 2 deficiency"
+      },
+      "AR": {
+        "top_score": 0.8446,
+        "n_diseases": 2796,
+        "n_safety_liabilities": 40,
+        "top_disease": "androgen insensitivity syndrome"
+      },
+      "ESR1": {
+        "top_score": 0.7472,
+        "n_diseases": 3049,
+        "n_safety_liabilities": 39,
+        "top_disease": "breast cancer"
+      },
+      "ESR2": {
+        "top_score": 0.6208,
+        "n_diseases": 2493,
+        "n_safety_liabilities": 6,
+        "top_disease": "breast cancer"
+      },
+      "PGR": {
+        "top_score": 0.7001,
+        "n_diseases": 1958,
+        "n_safety_liabilities": 7,
+        "top_disease": "endometriosis"
+      },
+      "CYP19A1": {
+        "top_score": 0.7914,
+        "n_diseases": 1743,
+        "n_safety_liabilities": 15,
+        "top_disease": "aromatase deficiency"
+      }
+    },
+    "mean_ot_genetic_score": 0.7565,
+    "pharmacovigilance_and_trials": {
+      "saw palmetto": {
+        "caers_total": 181,
+        "caers_hosp": 64,
+        "caers_death": 4,
+        "faers_any_role": 4769,
+        "faers_true_ps_rate": 0.01,
+        "faers_bystander_inflation": 98.93,
+        "ctgov_total_trials": 30,
+        "ctgov_results_rate": 0.0667
+      }
+    },
+    "mitocarta3_overlap_genes": []
+  },
+  "global_bh_q_value": 6.352946250075935e-05
+}

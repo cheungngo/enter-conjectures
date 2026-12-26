@@ -1,0 +1,166 @@
+{
+  "study_id": "rHMed039",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "D",
+  "track_name": "Systemic Inflammation, `NFKB1`, Autoimmunity, Pain & Hepatotoxicity (`SLC7A11`)",
+  "title": "*Artemisia annua* (Artemisinin) & Withaferin A Pro-Ferroptotic `SLC7A11`/`GPX4` Selectivity: Cancer vs. Healthy Hepatocyte Firewall",
+  "reddit_anchors": "`1q5wad1`, `1xg0f2k`: *Sweet wormwood (Artemisia annua)* 12-yr use",
+  "enter_conjectures_links": "`BRIDGE-014`, `BRIDGE-007`, `TENS-0024`; Suites `CONN04B`, `109D`",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "SLC7A11",
+    "GPX4",
+    "NFKB1",
+    "NLRP3",
+    "IL1RL1",
+    "IL7R"
+  ],
+  "herbs_analyzed": [
+    "elderberry",
+    "echinacea",
+    "mullein"
+  ],
+  "phytochemicals_analyzed": [
+    "artemisinin"
+  ],
+  "primary_p_value": 6.096665519650263e-07,
+  "n_gtex_eqtl_rows": 1139,
+  "n_gtex_sqtl_rows": 300,
+  "n_gtex_expressed_genes": 6,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 1,
+    "enter_core_pareto_phytos": [
+      "artemisinin"
+    ],
+    "enter_core_deattenuated_r": 0.3212,
+    "cgr_signflip_p": 0.21875,
+    "cgr_tost_equivalent": false,
+    "cgr_donor_ci_low": -1.2181,
+    "cgr_donor_ci_high": 0.1811,
+    "enter_cell_weighted_coverage": 1.0,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": -0.8108,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.19,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 130.4,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 5.0,
+    "enter_twas_eqtl_acat_p": null,
+    "enter_twas_sqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 300,
+    "enter_ldsc_chr_domains": {
+      "SLC7A11": "chr4:AUTOSOMAL",
+      "GPX4": "chr19:AUTOSOMAL",
+      "NFKB1": "chr4:AUTOSOMAL",
+      "NLRP3": "chr1:AUTOSOMAL",
+      "IL1RL1": "chr2:AUTOSOMAL",
+      "IL7R": "chr5:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 4.881683014490434e-07,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 55.469,
+    "enter_prs_tv_bound": 0.3154,
+    "open_targets": {
+      "SLC7A11": {
+        "top_score": 0.3639,
+        "n_diseases": 1082,
+        "n_safety_liabilities": 0,
+        "top_disease": "neurotic disorder"
+      },
+      "GPX4": {
+        "top_score": 0.717,
+        "n_diseases": 834,
+        "n_safety_liabilities": 0,
+        "top_disease": "spondylometaphyseal dysplasia, Sedaghatian type"
+      },
+      "NFKB1": {
+        "top_score": 0.7373,
+        "n_diseases": 2820,
+        "n_safety_liabilities": 1,
+        "top_disease": "common variable immunodeficiency"
+      },
+      "NLRP3": {
+        "top_score": 0.8388,
+        "n_diseases": 2068,
+        "n_safety_liabilities": 0,
+        "top_disease": "CINCA syndrome"
+      },
+      "IL1RL1": {
+        "top_score": "bot_MISS",
+        "n_diseases": 0,
+        "n_safety_liabilities": 0,
+        "top_disease": null
+      },
+      "IL7R": {
+        "top_score": 0.7949,
+        "n_diseases": 852,
+        "n_safety_liabilities": 0,
+        "top_disease": "immunodeficiency 104"
+      }
+    },
+    "mean_ot_genetic_score": 0.6904,
+    "pharmacovigilance_and_trials": {
+      "elderberry": {
+        "caers_total": 120,
+        "caers_hosp": 29,
+        "caers_death": 1,
+        "faers_any_role": 894,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 27,
+        "ctgov_results_rate": 0.1481
+      },
+      "echinacea": {
+        "caers_total": 91,
+        "caers_hosp": 35,
+        "caers_death": 1,
+        "faers_any_role": 1876,
+        "faers_true_ps_rate": 0.03,
+        "faers_bystander_inflation": 33.21,
+        "ctgov_total_trials": 42,
+        "ctgov_results_rate": 0.119
+      },
+      "mullein": {
+        "caers_total": 3,
+        "caers_hosp": 1,
+        "caers_death": 0,
+        "faers_any_role": "bot_MISS",
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 3,
+        "ctgov_results_rate": 0.0
+      }
+    },
+    "mitocarta3_overlap_genes": [
+      "GPX4"
+    ]
+  },
+  "global_bh_q_value": 1.0161109199417105e-06
+}

@@ -1,4 +1,4 @@
-"""Dual-mode (-O safe) integration tests for Programme EC-2026 Suite rNutr (v116.0.0, DRIFT-108)."""
+"""Dual-mode (-O safe) integration tests for Programme EC-2026 Suite rNutr (v117.0.0, DRIFT-108)."""
 
 from __future__ import annotations
 
@@ -22,10 +22,10 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_suite_rnutr_metadata_and_wrapper():
-    _check(enter_conjectures.__version__ == "116.0.0", f"Expected 116.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.100.0", f"Expected 2.100.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures.__version__ == "117.0.0", f"Expected 116.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.101.0", f"Expected 2.100.0, got {enter_conjectures.__grader_version__}")
     _check("rNutr" in enter_conjectures.__suites__, "rNutr missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 104, f"Expected 103 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 105, f"Expected 103 suites, got {len(enter_conjectures.__suites__)}")
     _check(len(EXPECTED_STUDIES) == 100, f"Expected 100 rNutr studies, got {len(EXPECTED_STUDIES)}")
     res = verify_artifacts(REPO_ROOT)
     _check(res["status"] == "VERIFIED", f"Verification failed: {res}")
@@ -54,11 +54,11 @@ def test_suite_rnutr_claims_jsonl_and_grader_integration():
         _check(c.get("kis_version") == "2.0", f"Wrong kis_version: {c.get('kis_version')}")
 
     g_dir = REPO_ROOT / "results" / "grader"
-    s_raw = json.loads((g_dir / "study_grades_2306.json").read_text(encoding="utf-8"))
-    f_raw = json.loads((g_dir / "finding_grades_all_2306_studies.json").read_text(encoding="utf-8"))
+    s_raw = json.loads((g_dir / "study_grades_2406.json").read_text(encoding="utf-8"))
+    f_raw = json.loads((g_dir / "finding_grades_all_2406_studies.json").read_text(encoding="utf-8"))
     d_raw = json.loads((g_dir / "legacy_drift_audit.json").read_text(encoding="utf-8"))
-    studies = next(v for v in s_raw.values() if isinstance(v, list) and len(v) == 2306) if isinstance(s_raw, dict) else s_raw
-    findings = next(v for v in f_raw.values() if isinstance(v, list) and len(v) == 2306) if isinstance(f_raw, dict) else f_raw
+    studies = next(v for v in s_raw.values() if isinstance(v, list) and len(v) == 2406) if isinstance(s_raw, dict) else s_raw
+    findings = next(v for v in f_raw.values() if isinstance(v, list) and len(v) == 2406) if isinstance(f_raw, dict) else f_raw
     drifts = d_raw if isinstance(d_raw, list) else next(v for v in d_raw.values() if isinstance(v, list))
 
     rnutr_s = [s for s in studies if s["suite"] == "rNutr"]
@@ -73,9 +73,9 @@ def test_suite_rnutr_claims_jsonl_and_grader_integration():
 def test_suite_rnutr_readme_and_docs():
     readme = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
     _check("## Suite `rNutr`" in readme, "Missing ## Suite `rNutr` heading in README.md")
-    _check("version: 116.0.0" in readme, "Missing version: 116.0.0 in README.md")
-    _check("total_studies: 2306" in readme, "Missing total_studies: 2306 in README.md")
-    _check("total_suites: 104" in readme, "Missing total_suites: 104 in README.md")
+    _check("version: 117.0.0" in readme, "Missing version: 117.0.0 in README.md")
+    _check("total_studies: 2406" in readme, "Missing total_studies: 2406 in README.md")
+    _check("total_suites: 105" in readme, "Missing total_suites: 105 in README.md")
     _check((REPO_ROOT / "docs" / "AUDIT_rNutr_R1_v114.md").is_file(), "Missing docs/AUDIT_rNutr_R1_v114.md")
     _check((REPO_ROOT / "docs" / "Suite_rNutr_R1_Master_Summary.md").is_file(), "Missing docs/Suite_rNutr_R1_Master_Summary.md")
     _check((REPO_ROOT / "notebooks" / "rNutr_R1_001_100_Pipeline.ipynb").is_file(), "Missing notebook")

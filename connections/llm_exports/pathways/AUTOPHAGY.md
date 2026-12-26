@@ -1,5 +1,5 @@
 # Pathway Context Pack: AUTOPHAGY (`PATHWAY:AUTOPHAGY`)
-- Studies: 7 | Suites: 6
+- Studies: 8 | Suites: 7
 
 ## Claims
 - `CLM-084CvN-000` (084CvN/084C): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)', 'title': 'Polyamine/Hypusination (M13), Autophagy (M14) & Senescence vs Quiescence'}`
@@ -16,3 +16,5 @@
 - `CLM-rDrugN013-001` (rDrugN013/rDrugN): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rDrugN013', 'summary': 'Across 413 human cortical RNA-seq brains (GSE80655, GSE101521, GSE68719), TFEB-lysosomal autophagy couples robustly to FOXRED2/TXNDC16 ERAD (3/3 cohorts positive, ACAT p=1.62e-75) and ferroptosis defense rather than HTR1'}`
 - `CLM-rDrugN033-000` (rDrugN033/rDrugN): REPORTS_PRIMARY_FINDING `{'summary': "Across 515 postmortem human PD, AD, and psychiatric brains (GSE68719, GSE80655, GSE5281), deconvolved TXNDC16->OXPHOS paralog dominance over FOXRED2 is strongly selective for Alzheimer's neurodegeneration (GSE5281 AD N=161: TXNDC16 partial r=0.4769 vs FOXRED2 ", 'title': 'Adaptive ERAD (TXNDC16/SEL1L/VCP) vs. Maladaptive UPR & Ferroptosis (GPX4/SLC7A11) Coupled to TFEB/Trehalose Autophagy Under the BRIDGE-006 '}`
 - `CLM-rDrugN033-001` (rDrugN033/rDrugN): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rDrugN033', 'summary': "Across 515 postmortem human PD, AD, and psychiatric brains (GSE68719, GSE80655, GSE5281), deconvolved TXNDC16->OXPHOS paralog dominance over FOXRED2 is strongly selective for Alzheimer's neurodegeneration (GSE5281 AD N=1"}`
+- `CLM-rHMed027-000` (rHMed027/rHMed): REPORTS_PRIMARY_FINDING `{'summary': 'Botanical Modulation of the `LINK-19` Cascade (`ODC1` → `DOHH`/`EIF5A` Hypusination → `ORAI1`/Autophagy) — K1_LIVE_GENOMIC_SUPPORT (p=5.3231460054170504e-11, BH q=2.6615730027085254e-10, GTEx eQTL=1000, sQTL=19)', 'title': 'Botanical Modulation of the `LINK-19` Cascade (`ODC1` → `DOHH`/`EIF5A` Hypusination → `ORAI1`/Autophagy)'}`
+- `CLM-rHMed027-001` (rHMed027/rHMed): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rHMed027', 'summary': 'Botanical Modulation of the `LINK-19` Cascade (`ODC1` → `DOHH`/`EIF5A` Hypusination → `ORAI1`/Autophagy) — K1_LIVE_GENOMIC_SUPPORT (p=5.3231460054170504e-11, BH q=2.6615730027085254e-10, GTEx eQTL=1000, sQTL=19)'}`

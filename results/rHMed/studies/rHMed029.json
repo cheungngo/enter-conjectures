@@ -1,0 +1,143 @@
+{
+  "study_id": "rHMed029",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "C",
+  "track_name": "Adaptogens, Mitochondrial Bioenergetics, `NAMPT`, `ODC1` & Senescence",
+  "title": "Siberian Ginseng (*Eleutherococcus*) & *Panax* Ginsenosides on `SIRT5 <-> C4A` Bioenergetic-Complement Crosstalk",
+  "reddit_anchors": "`1klse9f`, `1qfxap4`: Siberian ginseng tea & *Ginseng Kianpi Pil*",
+  "enter_conjectures_links": "`HYP-EC-0045` (`SIRT5 <-> C4A`, AA=3.33), `TENS-0008`, `TENS-0023`; `CONN03B`",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "SIRT5",
+    "C4A",
+    "GLP1R",
+    "PCSK9",
+    "LDLR",
+    "HMGCR"
+  ],
+  "herbs_analyzed": [
+    "ginseng"
+  ],
+  "phytochemicals_analyzed": [
+    "galantamine",
+    "kaempferol"
+  ],
+  "primary_p_value": 7.902049680465117e-15,
+  "n_gtex_eqtl_rows": 1324,
+  "n_gtex_sqtl_rows": 16,
+  "n_gtex_expressed_genes": 6,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 1,
+    "enter_core_pareto_phytos": [],
+    "enter_core_deattenuated_r": 0.2866,
+    "cgr_signflip_p": 0.09375,
+    "cgr_tost_equivalent": false,
+    "cgr_donor_ci_low": -1.0921,
+    "cgr_donor_ci_high": -0.1914,
+    "enter_cell_weighted_coverage": 1.0,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": -0.6268,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.145,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 286.75,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 5.0,
+    "enter_twas_eqtl_acat_p": null,
+    "enter_twas_sqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 16,
+    "enter_ldsc_chr_domains": {
+      "SIRT5": "chr6:AUTOSOMAL",
+      "C4A": "chr6:AUTOSOMAL",
+      "GLP1R": "chr6:AUTOSOMAL",
+      "PCSK9": "chr1:AUTOSOMAL",
+      "LDLR": "chr19:AUTOSOMAL",
+      "HMGCR": "chr5:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 2.1639922131999612e-07,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 17.613,
+    "enter_prs_tv_bound": 0.2598,
+    "open_targets": {
+      "SIRT5": {
+        "top_score": 0.1968,
+        "n_diseases": 473,
+        "n_safety_liabilities": 0,
+        "top_disease": "sleep apnea syndrome"
+      },
+      "C4A": {
+        "top_score": 0.6025,
+        "n_diseases": 1132,
+        "n_safety_liabilities": 0,
+        "top_disease": "complement component 4a deficiency"
+      },
+      "GLP1R": {
+        "top_score": 0.7687,
+        "n_diseases": 1157,
+        "n_safety_liabilities": 2,
+        "top_disease": "type 2 diabetes mellitus"
+      },
+      "PCSK9": {
+        "top_score": 0.8557,
+        "n_diseases": 926,
+        "n_safety_liabilities": 0,
+        "top_disease": "familial hypercholesterolemia"
+      },
+      "LDLR": {
+        "top_score": 0.8769,
+        "n_diseases": 1562,
+        "n_safety_liabilities": 1,
+        "top_disease": "hypercholesterolemia, familial, 1"
+      },
+      "HMGCR": {
+        "top_score": 0.7488,
+        "n_diseases": 1043,
+        "n_safety_liabilities": 1,
+        "top_disease": "Hypercholesterolemia"
+      }
+    },
+    "mean_ot_genetic_score": 0.6749,
+    "pharmacovigilance_and_trials": {
+      "ginseng": {
+        "caers_total": 206,
+        "caers_hosp": 62,
+        "caers_death": 2,
+        "faers_any_role": 0,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 228,
+        "ctgov_results_rate": 0.1
+      }
+    },
+    "mitocarta3_overlap_genes": [
+      "SIRT5"
+    ]
+  },
+  "global_bh_q_value": 7.183681527695561e-14
+}

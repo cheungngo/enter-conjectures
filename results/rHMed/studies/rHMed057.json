@@ -1,0 +1,161 @@
+{
+  "study_id": "rHMed057",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "F",
+  "track_name": "Cardiometabolic, Glycemic Control, Vascular `7q22.3` (`CCDC71L`/`SRL`) & `GLP1R`",
+  "title": "Winter Weight-Loss Botanicals (Green Tea EGCG, *Garcinia*, Berberine, Ginger, Cayenne) `UCP1`/Thermogenesis vs. HILI Risk",
+  "reddit_anchors": "`1onywqy`, `1pooovx`: *5 Trusted Herbs for Healthy Winter Weight Loss*",
+  "enter_conjectures_links": "`BRIDGE-002`, `BRIDGE-010`; Suites `083DvG`, `rSup`",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "OPRM1",
+    "OPRK1",
+    "HTR2A",
+    "HTR2C",
+    "DRD2",
+    "ADRA2A"
+  ],
+  "herbs_analyzed": [
+    "berberine",
+    "green tea",
+    "ginger"
+  ],
+  "phytochemicals_analyzed": [
+    "berberine"
+  ],
+  "primary_p_value": 7.15096594421194e-06,
+  "n_gtex_eqtl_rows": 478,
+  "n_gtex_sqtl_rows": 0,
+  "n_gtex_expressed_genes": 6,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 2,
+    "enter_core_pareto_phytos": [],
+    "enter_core_deattenuated_r": 0.5344,
+    "cgr_signflip_p": 0.0625,
+    "cgr_tost_equivalent": true,
+    "cgr_donor_ci_low": 0.2016,
+    "cgr_donor_ci_high": 0.7968,
+    "enter_cell_weighted_coverage": 1.0,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": 0.3839,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.22,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 34.4,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 3.0,
+    "enter_twas_eqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 0,
+    "enter_ldsc_chr_domains": {
+      "OPRM1": "chr6:AUTOSOMAL",
+      "OPRK1": "chr8:AUTOSOMAL",
+      "HTR2A": "chr13:AUTOSOMAL",
+      "HTR2C": "chrX:CHR_X_NON_PAR",
+      "DRD2": "chr11:AUTOSOMAL",
+      "ADRA2A": "chr10:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 9.607011287826595e-06,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 272.807,
+    "enter_prs_tv_bound": 0.4521,
+    "open_targets": {
+      "OPRM1": {
+        "top_score": 0.6935,
+        "n_diseases": 748,
+        "n_safety_liabilities": 77,
+        "top_disease": "opiate dependence"
+      },
+      "OPRK1": {
+        "top_score": 0.6167,
+        "n_diseases": 426,
+        "n_safety_liabilities": 46,
+        "top_disease": "alcohol dependence"
+      },
+      "HTR2A": {
+        "top_score": 0.703,
+        "n_diseases": 601,
+        "n_safety_liabilities": 45,
+        "top_disease": "major depressive disorder"
+      },
+      "HTR2C": {
+        "top_score": 0.615,
+        "n_diseases": 614,
+        "n_safety_liabilities": 15,
+        "top_disease": "autism"
+      },
+      "DRD2": {
+        "top_score": 0.749,
+        "n_diseases": 1690,
+        "n_safety_liabilities": 47,
+        "top_disease": "schizophrenia"
+      },
+      "ADRA2A": {
+        "top_score": 0.6151,
+        "n_diseases": 562,
+        "n_safety_liabilities": 31,
+        "top_disease": "asthma"
+      }
+    },
+    "mean_ot_genetic_score": 0.6654,
+    "pharmacovigilance_and_trials": {
+      "berberine": {
+        "caers_total": 71,
+        "caers_hosp": 30,
+        "caers_death": 0,
+        "faers_any_role": 1021,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 129,
+        "ctgov_results_rate": 0.02
+      },
+      "green tea": {
+        "caers_total": 460,
+        "caers_hosp": 120,
+        "caers_death": 4,
+        "faers_any_role": 66294,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 966,
+        "ctgov_results_rate": 0.09
+      },
+      "ginger": {
+        "caers_total": 291,
+        "caers_hosp": 42,
+        "caers_death": 0,
+        "faers_any_role": 2805,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 238,
+        "ctgov_results_rate": 0.01
+      }
+    },
+    "mitocarta3_overlap_genes": []
+  },
+  "global_bh_q_value": 1.0834796885169607e-05
+}

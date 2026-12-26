@@ -1,0 +1,1627 @@
+{
+  "schema": "ENTER-SHA256-MANIFEST/2.0",
+  "suite_id": "rHMed",
+  "revision": "rHMed_ALL_R2",
+  "version": "2.0.0",
+  "generated_utc": "2026-12-26T16:24:02Z",
+  "n_files": 115,
+  "merkle_root_sha256": "b45d33fbe882e61cbe8b98d41b09e0cd385dc4faa15352a447fb7a32b2a7d019",
+  "sha256_by_path": {
+    "figures/fig1_r2_100_package_coverage.png": "51d364529f1df294a56099758922ddfcb971d1c1fa750bb6e2f9db7f85d84616",
+    "figures/fig2_r2_pharmacovigilance_true_ps.png": "e78f6f1b0a41ec9c104198c910130721f0e37b30fbcbc47370fb59528fd1b1ca",
+    "figures/fig3_r2_chembl_pareto_solvent.png": "d9ef7ffdebdf68484bd54ec89ff027fe9e748b19258e93a77b77e6dd794ed9b8",
+    "figures/fig4_r2_gtex_tissue_heatmap.png": "b06819c34d420a8c910b0a776db8f3bc68693a4cb10896d5478b1e244039fa45",
+    "figures/fig5_r2_gtex_eqtl_vs_sqtl.png": "fc0a0306a5f558543d6786d9ad1bed6a2bc2981b9ec37e55aec71eca55bc78b5",
+    "figures/fig6_r2_mitocarta_and_lotocv.png": "5d00db6134def2acd437a0e172d8e0fca79a31278b34f4aa73d5366d6311b1ec",
+    "rHMed_R2_100_master_table.csv": "7f30c6c7d555ebe682fdd61b4d9210aad54cbb68f470e46d384aef8f52bae13d",
+    "rHMed_R2_chembl_phytochemicals.csv": "6bfb6e1ca3c2000c3d7f5dd50dec7326961cea83415f56aea52c109c978a3391",
+    "rHMed_R2_gtex_tissue_matrix.csv": "b6d263b4b85637c2b68ecb9a4937784f97c38ff99c48c1edc6523950af7dade1",
+    "rHMed_R2_kg_merge_edges.json": "4a6624345631bb694e3c94f6de507d6fecc71832f1ba2ad0985d02c80fd497c0",
+    "rHMed_R2_loto_cv_calibration.json": "631eb119707aa67256e1a833dbb0de0d1469792eac19df1d57eebbb585b49327",
+    "rHMed_R2_mitocarta3_enrichment.json": "8cdfa0e43b3d1e743d5c431ebdace6629625f0fb119448f8d4eb59b7f38b9909",
+    "rHMed_R2_pharmacovigilance_true_ps.csv": "365e296f46f02a7e60b8169e25c95ba483dbb3c355c90348f730d2dd9578bffc",
+    "rHMed_R2_suite_summary.json": "ef01cfe2d832f77f84cd2a0d11856bdfcf6751eac6ebfd63828e0e1ad4ef0400",
+    "rHMed_enter_connections_claims.jsonl": "b47c467e8f395126d087e82fcd93cc53d63ab8d15e1c81fde47eb9fd9522da63",
+    "studies/rHMed001.json": "2e9ab4969e22f1d7b31eb0f5798f4030ba978714fd86fc2c1fecc154cc6e6090",
+    "studies/rHMed002.json": "169169746280932c3232042a02ccee8cf828d8152b9c81d7fdeedb47e5a7ff2e",
+    "studies/rHMed003.json": "c6d7b915d1789f810999edb47e3eec4a388ff096f619f3ee2669837b75473305",
+    "studies/rHMed004.json": "65c86cecc6ff09294fea9af5ab31d127287aeed04d6aa4eea97cf56dbbac97f6",
+    "studies/rHMed005.json": "4d53948f7ab9bb131747e63e97ac2a46314cc22c565d78b3464f15fb296c5e52",
+    "studies/rHMed006.json": "98d316869264ba56a614007421c858f7d25a0c09912dd655e5a48cda8d846d6d",
+    "studies/rHMed007.json": "a09fbafb83e11e8cd67a09d3ff3dcb5fa9be82e41ce807984b6243763cda4549",
+    "studies/rHMed008.json": "805de894c5b3e959b927cf61454e620888cee3bd16c7e52a05780bcd23ff7ba2",
+    "studies/rHMed009.json": "b2dc50c25195383ae073a7760fbed167f7bcabf12c81d7d1140a186afc008caa",
+    "studies/rHMed010.json": "bed104c3c29bc247f3403ed7ce3466808e917fe9afc9de065494212cca655d50",
+    "studies/rHMed011.json": "4da5d686f788f70dcfe8af996a13395e7b76ed71ac67676e323eaeb59b380144",
+    "studies/rHMed012.json": "2ee8d8ec3df23362381b423a7574ea1dd15c080efa5b4f7657a7f174f30ca0c8",
+    "studies/rHMed013.json": "f37247773e0e216a24fa0d8680dbcc91c2df0b277ef09b5cd42bdf88727b8d56",
+    "studies/rHMed014.json": "5c554acb0e65ee89707e523f9e4641e0d36f6631365623c20cb9ce8f56378819",
+    "studies/rHMed015.json": "955f8ab32d360d456aa8f72c911a575fe0f22e2d48ee2d45cf8fe727823da914",
+    "studies/rHMed016.json": "cc890d21f09903a0e326c64c86162f8f0d85e0774691034530f3ee05dd67e5a2",
+    "studies/rHMed017.json": "e964ac0da331a768ff2bfdf5a87237f9907726d9e3a8815ac8613b17dec0e1cd",
+    "studies/rHMed018.json": "4ec49d45329a525a06088f39b37aedcf02e57c1eec548d5905b9f5f1e4eb1479",
+    "studies/rHMed019.json": "63edd3a64c67907ee9a60360b009c136d3d5d60e5bcf75504158817216f40e85",
+    "studies/rHMed020.json": "937737d2b3d323212a615dc2496d1418f3f3f58b8c5970b42ff6a474bb872ad0",
+    "studies/rHMed021.json": "89bf96edfc68dbfeb227713cbdd3fd7e192ab74763edaca2df5ebf3b76b9042c",
+    "studies/rHMed022.json": "9ee28ffc29b73d50809206031ec2f5a915f3a7276bde448ae47451dbafe80f40",
+    "studies/rHMed023.json": "85c5bc4fb19e858312ab44ae37e460c853667c19ed7e995048d2042e2710b407",
+    "studies/rHMed024.json": "257ee00d1c6da35ffe475310d449df2fc74c741697ee586c9de27702aa1a7167",
+    "studies/rHMed025.json": "0694b71ec72983b9a099042b2bad68278fc758a1224b48feb5f10eda9c7ec60b",
+    "studies/rHMed026.json": "97ea0b206387adda7f6896f3652ed26c10125430d598b6cb3e733917e2718b9f",
+    "studies/rHMed027.json": "34f45fe19eaafb7129095a97ccc8c547ac0c9b0762b7ecb3c6d92ae80949b711",
+    "studies/rHMed028.json": "15fb0214ce214389068eec22d761a0536a7651f6fab29441a69941f10fdd8c7c",
+    "studies/rHMed029.json": "87ed02bffddf84db9d2d165aaf038cffb5a42af3054bc7b866f4d8247087ade4",
+    "studies/rHMed030.json": "5312ae1affabbeb15958dc303f0416b9cfaa1209e8cfb3d570c3b02a3c0c52bd",
+    "studies/rHMed031.json": "bbcf2e344f65e0e95e68ef70ccea045dcf62b3d9972bd7081a6d8fd6cabd98de",
+    "studies/rHMed032.json": "5ead89f08ec9d7d03c3794e98cc56634e2a0cf5146ca237431cb4a36e370e8cb",
+    "studies/rHMed033.json": "b4051e40f752b2f6036bd27e1db04581b5daac52c0b0b07a697500c421e4b0f8",
+    "studies/rHMed034.json": "753ce72aaaeab6b4d4275f375434f1cf588f4a6f21f09d1331b87c424aab246d",
+    "studies/rHMed035.json": "b4c84a3d61ef8e4573b9fb326ef7b4023d98fce518d337c8109a858545b3d9a9",
+    "studies/rHMed036.json": "5d8f6acfa214e8638c46c1b3759e642eb14d69d4317b215a8e8c75657817e89e",
+    "studies/rHMed037.json": "4836640e333203a918cea18ad909ec037f46848fae72e3e73cbc76c53daf42c3",
+    "studies/rHMed038.json": "66605444a065c688a5e08d42f8306da457b46d02341a11d8158d2b4fe1054a80",
+    "studies/rHMed039.json": "f2535ab306f9e89ad11826008e60eedd94c8f3d8422a566973d846c468b5439b",
+    "studies/rHMed040.json": "fcd9fec597e3be16f7484595bb10c9ff4d47fc95bc1c6d00727af82658a1c022",
+    "studies/rHMed041.json": "92206e2d7a63d1a6d50016de98e6fece874b113800ca46eee2c2dc6e5e350a8c",
+    "studies/rHMed042.json": "e5a39d2802efb2a94d1e9450925933c0229ecc310c4857ac4f6d755d0e8607b9",
+    "studies/rHMed043.json": "045d758cc3e5f0a4a54b7362872311076489219dd10e674e539ef259f6dfdf0d",
+    "studies/rHMed044.json": "c4f36f9fd0ea5fc1061f64b748eeeaf960441439bc29f4051f2cb667f9e98f5f",
+    "studies/rHMed045.json": "22743844234110d43e6da5ed55400cfc001b507d2276606acabcec286d5325cb",
+    "studies/rHMed046.json": "06f57445c8e3e7607c4c3ea3708bbb4a86a01e9ccc1905c34d1efbb908ef6735",
+    "studies/rHMed047.json": "4f5198ff14473529a2198de8544f892ee3a3a0fffdb0af44fb7290bded9b3135",
+    "studies/rHMed048.json": "ddd5f7f655841afb54b74a6ae448f74132357753a0b25e3f7c4f9f8b0bd0f40c",
+    "studies/rHMed049.json": "dc4f1195daa8d0167823933c8818bb89e79b878f1f417083ebbcf58d176418bf",
+    "studies/rHMed050.json": "133631a7b3474a8731016b50a06c0301448c04b421467341d10261f503ed44ea",
+    "studies/rHMed051.json": "193b096fd44126a96926feab66ce15782b6632d0e8126a6a04c3a74750a2bc4f",
+    "studies/rHMed052.json": "3c34e950be86f1c689a045c87d100ccab4e5d142081978744b9c95df1d9be566",
+    "studies/rHMed053.json": "65371f98308e4d4bdf9f4e8069d75442b2a450b6d08b924295b4e8d080af4bb6",
+    "studies/rHMed054.json": "55d5041cbf2419c3187975a44ea97ded63088632b68e7cfc806bbc3dea94ada6",
+    "studies/rHMed055.json": "e84d44fa30c7c014439814eb3b1e669e75724fadf2500fbe0b0a6ad5139c36ab",
+    "studies/rHMed056.json": "4c78d2aec7abe62850ad18b204d5a1ebc5b26e4e587e480d99baecd3df7b8fef",
+    "studies/rHMed057.json": "4691b244b774543e2c59eba6c7b81aed2a9a7857d782e4d329319637f29b6036",
+    "studies/rHMed058.json": "6165ce88ff3091221384be481e773ea4f675bb31b52b91953afc9045983238a7",
+    "studies/rHMed059.json": "e2eea377e638d465bd8c8f41c37394fec96eaf45f3b3414d5449ede85671f0a7",
+    "studies/rHMed060.json": "aa62be44e21a464fa200b5362d871524f0201110f5d377d0080bb4582a4f59dd",
+    "studies/rHMed061.json": "a220db588f80d053fe503700fc7695af551d6dc9c292d2d9aa58d9981faa36f8",
+    "studies/rHMed062.json": "89e24dbf78c4572603e0ceb625f497874088499f5aef5847eae3a3a667fbd475",
+    "studies/rHMed063.json": "c15bb5ad7f75bcd1a2d9cfa19eaa8c978cf18e65edf7be790007e96ddd96cbb5",
+    "studies/rHMed064.json": "3681c48cb8e96b1c323050f7937f77f69839b99725aa3e546f7e751d3f32f0e7",
+    "studies/rHMed065.json": "289623bbb96c1b9934f1485441ef2eef3c7a04f5ef49b187a368814192d61d94",
+    "studies/rHMed066.json": "0ad64101d32010fb66e93f892fdbdb4ac48fda1d200c544998d3bb1a59701645",
+    "studies/rHMed067.json": "f6329c92f41bda6ce4eb9f5059d95f5fa7bbb7996795aaae6ec9ed194894621d",
+    "studies/rHMed068.json": "ee29973ab96218584cfbbfb19e5636860320690332bcb89f92c6fb88934416f4",
+    "studies/rHMed069.json": "af89299041ca1d18fdd1aa3349e16b204511189b1aa9889011ff8c12704c3c9c",
+    "studies/rHMed070.json": "50a7d8a871d021566f2472e58729e8551ce35e3153428caafe811763f2f791f9",
+    "studies/rHMed071.json": "d9a91d8dc28d82b9bb9871124c68d68b7b0342ad692ada0648db40659f692f17",
+    "studies/rHMed072.json": "76d62e455808d9b4d106ffafb2a64432de1fd665abad74f87ace2a6e5c004205",
+    "studies/rHMed073.json": "497e98cee402074bfd92295d88f4224f46f4d3c420d974768369020ed996ceee",
+    "studies/rHMed074.json": "6e16adf9edd033319492c062f46616805b30776c9b37767d69114c5f3ea321fc",
+    "studies/rHMed075.json": "a8c81eb7079cbf82f4e3c11a984c3614f1983ee9daf38534f46e30ff68b076ce",
+    "studies/rHMed076.json": "77ca326d8ffe1c42f50b4cc2c93878bff78ab024e3167802c1acc6a6bc4937eb",
+    "studies/rHMed077.json": "5e4cce812e00cbf6378b7ffc771b4a6e792329482ece95dfd07c8552201ac89e",
+    "studies/rHMed078.json": "a34af7d1278c66aa6889fa96132f3f983082009450b55615730fab87afdfca7f",
+    "studies/rHMed079.json": "cd77c24210ed181bd6f2a0f883ff4edf3345f71704337640f2ecd8e5f7a5858d",
+    "studies/rHMed080.json": "3b1963e72ff2a9e4584a1527ce38f205c21addaffdc5feb049d822759083997b",
+    "studies/rHMed081.json": "acd53075dd1ef4c0b44d6584dfe40b958a9debeb562854134a95f82a81fa3692",
+    "studies/rHMed082.json": "438730a768bcc2ca064c8834dabeec8ae11b076be2a7edd209a311789604cad2",
+    "studies/rHMed083.json": "70650905d762bcbe6db87c2d892d57d12eb9a223dd2e371c6660ed35c648b1b5",
+    "studies/rHMed084.json": "6f53dc1cca2beaf3d0b69855fe311b9908ab1ef5c960044a65f3153a28a6b194",
+    "studies/rHMed085.json": "60a9ae9520120dff351473061eab8b5c38f5e6ba9eb2aa97291e01f9e1f819a8",
+    "studies/rHMed086.json": "4b869f38648c9075dab7b5fd3da67507afe34b45b8f9a3af25c9ac92145bbfc0",
+    "studies/rHMed087.json": "756e37ab656eb2dbb240b5d63d416846500cebde255482ea8a317328ffae2ce7",
+    "studies/rHMed088.json": "bd28ec8847cea1d4a1098c85f00b043844776b09606661a068b800255a7f5576",
+    "studies/rHMed089.json": "7cd8c023f54b1f7a152652f5c88616c5f6384deedaccdcbfee804eaf4944370e",
+    "studies/rHMed090.json": "8dd8b1a2030cde1a6705bbfd2f13f40d13228e77862e32f4e813661caa5b413e",
+    "studies/rHMed091.json": "fc5336880097f9ca5a9bf246479776dcd671df94e2146eb98171c9d09cfc8d7d",
+    "studies/rHMed092.json": "47bf6c26900a6c00293849a4cad3c03baddcf7307389c182e89303b2d4d61606",
+    "studies/rHMed093.json": "80035e8a5df084edff08741c56e218be2412652d6f17d5f8630a5682df96b884",
+    "studies/rHMed094.json": "fd2bf6d87ceec05f65398c26133e71166fc29a35fba232822899299c6d275ede",
+    "studies/rHMed095.json": "58a8d041714c6b69f033c4bdb66141559a402c57f3b0680751a3f9373dc26f76",
+    "studies/rHMed096.json": "b2ce7bd2eb50c2bc200ce4d68011934d0c7c1fa5c1a8978a8dc563798f2994bf",
+    "studies/rHMed097.json": "a5b96af73c43e2075e1b67823ff3c5df4ca3495630787d3206d1a0315afe79e3",
+    "studies/rHMed098.json": "c469f400015484ffd822d6189cc17c48436622b414cfff113f8df566fdc6b93e",
+    "studies/rHMed099.json": "f9309fc9f5dfb69d9669703e3d513db41a1bb704407e810f9295e0ce01e4f80e",
+    "studies/rHMed100.json": "f0278b020f25c9c1f28f732827a202bf1b0c2dcbbfeac6b398126192a1abeaed"
+  },
+  "checksums": {
+    "figures/fig1_r2_100_package_coverage.png": "51d364529f1df294a56099758922ddfcb971d1c1fa750bb6e2f9db7f85d84616",
+    "figures/fig2_r2_pharmacovigilance_true_ps.png": "e78f6f1b0a41ec9c104198c910130721f0e37b30fbcbc47370fb59528fd1b1ca",
+    "figures/fig3_r2_chembl_pareto_solvent.png": "d9ef7ffdebdf68484bd54ec89ff027fe9e748b19258e93a77b77e6dd794ed9b8",
+    "figures/fig4_r2_gtex_tissue_heatmap.png": "b06819c34d420a8c910b0a776db8f3bc68693a4cb10896d5478b1e244039fa45",
+    "figures/fig5_r2_gtex_eqtl_vs_sqtl.png": "fc0a0306a5f558543d6786d9ad1bed6a2bc2981b9ec37e55aec71eca55bc78b5",
+    "figures/fig6_r2_mitocarta_and_lotocv.png": "5d00db6134def2acd437a0e172d8e0fca79a31278b34f4aa73d5366d6311b1ec",
+    "rHMed_R2_100_master_table.csv": "7f30c6c7d555ebe682fdd61b4d9210aad54cbb68f470e46d384aef8f52bae13d",
+    "rHMed_R2_chembl_phytochemicals.csv": "6bfb6e1ca3c2000c3d7f5dd50dec7326961cea83415f56aea52c109c978a3391",
+    "rHMed_R2_gtex_tissue_matrix.csv": "b6d263b4b85637c2b68ecb9a4937784f97c38ff99c48c1edc6523950af7dade1",
+    "rHMed_R2_kg_merge_edges.json": "4a6624345631bb694e3c94f6de507d6fecc71832f1ba2ad0985d02c80fd497c0",
+    "rHMed_R2_loto_cv_calibration.json": "631eb119707aa67256e1a833dbb0de0d1469792eac19df1d57eebbb585b49327",
+    "rHMed_R2_mitocarta3_enrichment.json": "8cdfa0e43b3d1e743d5c431ebdace6629625f0fb119448f8d4eb59b7f38b9909",
+    "rHMed_R2_pharmacovigilance_true_ps.csv": "365e296f46f02a7e60b8169e25c95ba483dbb3c355c90348f730d2dd9578bffc",
+    "rHMed_R2_suite_summary.json": "ef01cfe2d832f77f84cd2a0d11856bdfcf6751eac6ebfd63828e0e1ad4ef0400",
+    "rHMed_enter_connections_claims.jsonl": "b47c467e8f395126d087e82fcd93cc53d63ab8d15e1c81fde47eb9fd9522da63",
+    "studies/rHMed001.json": "2e9ab4969e22f1d7b31eb0f5798f4030ba978714fd86fc2c1fecc154cc6e6090",
+    "studies/rHMed002.json": "169169746280932c3232042a02ccee8cf828d8152b9c81d7fdeedb47e5a7ff2e",
+    "studies/rHMed003.json": "c6d7b915d1789f810999edb47e3eec4a388ff096f619f3ee2669837b75473305",
+    "studies/rHMed004.json": "65c86cecc6ff09294fea9af5ab31d127287aeed04d6aa4eea97cf56dbbac97f6",
+    "studies/rHMed005.json": "4d53948f7ab9bb131747e63e97ac2a46314cc22c565d78b3464f15fb296c5e52",
+    "studies/rHMed006.json": "98d316869264ba56a614007421c858f7d25a0c09912dd655e5a48cda8d846d6d",
+    "studies/rHMed007.json": "a09fbafb83e11e8cd67a09d3ff3dcb5fa9be82e41ce807984b6243763cda4549",
+    "studies/rHMed008.json": "805de894c5b3e959b927cf61454e620888cee3bd16c7e52a05780bcd23ff7ba2",
+    "studies/rHMed009.json": "b2dc50c25195383ae073a7760fbed167f7bcabf12c81d7d1140a186afc008caa",
+    "studies/rHMed010.json": "bed104c3c29bc247f3403ed7ce3466808e917fe9afc9de065494212cca655d50",
+    "studies/rHMed011.json": "4da5d686f788f70dcfe8af996a13395e7b76ed71ac67676e323eaeb59b380144",
+    "studies/rHMed012.json": "2ee8d8ec3df23362381b423a7574ea1dd15c080efa5b4f7657a7f174f30ca0c8",
+    "studies/rHMed013.json": "f37247773e0e216a24fa0d8680dbcc91c2df0b277ef09b5cd42bdf88727b8d56",
+    "studies/rHMed014.json": "5c554acb0e65ee89707e523f9e4641e0d36f6631365623c20cb9ce8f56378819",
+    "studies/rHMed015.json": "955f8ab32d360d456aa8f72c911a575fe0f22e2d48ee2d45cf8fe727823da914",
+    "studies/rHMed016.json": "cc890d21f09903a0e326c64c86162f8f0d85e0774691034530f3ee05dd67e5a2",
+    "studies/rHMed017.json": "e964ac0da331a768ff2bfdf5a87237f9907726d9e3a8815ac8613b17dec0e1cd",
+    "studies/rHMed018.json": "4ec49d45329a525a06088f39b37aedcf02e57c1eec548d5905b9f5f1e4eb1479",
+    "studies/rHMed019.json": "63edd3a64c67907ee9a60360b009c136d3d5d60e5bcf75504158817216f40e85",
+    "studies/rHMed020.json": "937737d2b3d323212a615dc2496d1418f3f3f58b8c5970b42ff6a474bb872ad0",
+    "studies/rHMed021.json": "89bf96edfc68dbfeb227713cbdd3fd7e192ab74763edaca2df5ebf3b76b9042c",
+    "studies/rHMed022.json": "9ee28ffc29b73d50809206031ec2f5a915f3a7276bde448ae47451dbafe80f40",
+    "studies/rHMed023.json": "85c5bc4fb19e858312ab44ae37e460c853667c19ed7e995048d2042e2710b407",
+    "studies/rHMed024.json": "257ee00d1c6da35ffe475310d449df2fc74c741697ee586c9de27702aa1a7167",
+    "studies/rHMed025.json": "0694b71ec72983b9a099042b2bad68278fc758a1224b48feb5f10eda9c7ec60b",
+    "studies/rHMed026.json": "97ea0b206387adda7f6896f3652ed26c10125430d598b6cb3e733917e2718b9f",
+    "studies/rHMed027.json": "34f45fe19eaafb7129095a97ccc8c547ac0c9b0762b7ecb3c6d92ae80949b711",
+    "studies/rHMed028.json": "15fb0214ce214389068eec22d761a0536a7651f6fab29441a69941f10fdd8c7c",
+    "studies/rHMed029.json": "87ed02bffddf84db9d2d165aaf038cffb5a42af3054bc7b866f4d8247087ade4",
+    "studies/rHMed030.json": "5312ae1affabbeb15958dc303f0416b9cfaa1209e8cfb3d570c3b02a3c0c52bd",
+    "studies/rHMed031.json": "bbcf2e344f65e0e95e68ef70ccea045dcf62b3d9972bd7081a6d8fd6cabd98de",
+    "studies/rHMed032.json": "5ead89f08ec9d7d03c3794e98cc56634e2a0cf5146ca237431cb4a36e370e8cb",
+    "studies/rHMed033.json": "b4051e40f752b2f6036bd27e1db04581b5daac52c0b0b07a697500c421e4b0f8",
+    "studies/rHMed034.json": "753ce72aaaeab6b4d4275f375434f1cf588f4a6f21f09d1331b87c424aab246d",
+    "studies/rHMed035.json": "b4c84a3d61ef8e4573b9fb326ef7b4023d98fce518d337c8109a858545b3d9a9",
+    "studies/rHMed036.json": "5d8f6acfa214e8638c46c1b3759e642eb14d69d4317b215a8e8c75657817e89e",
+    "studies/rHMed037.json": "4836640e333203a918cea18ad909ec037f46848fae72e3e73cbc76c53daf42c3",
+    "studies/rHMed038.json": "66605444a065c688a5e08d42f8306da457b46d02341a11d8158d2b4fe1054a80",
+    "studies/rHMed039.json": "f2535ab306f9e89ad11826008e60eedd94c8f3d8422a566973d846c468b5439b",
+    "studies/rHMed040.json": "fcd9fec597e3be16f7484595bb10c9ff4d47fc95bc1c6d00727af82658a1c022",
+    "studies/rHMed041.json": "92206e2d7a63d1a6d50016de98e6fece874b113800ca46eee2c2dc6e5e350a8c",
+    "studies/rHMed042.json": "e5a39d2802efb2a94d1e9450925933c0229ecc310c4857ac4f6d755d0e8607b9",
+    "studies/rHMed043.json": "045d758cc3e5f0a4a54b7362872311076489219dd10e674e539ef259f6dfdf0d",
+    "studies/rHMed044.json": "c4f36f9fd0ea5fc1061f64b748eeeaf960441439bc29f4051f2cb667f9e98f5f",
+    "studies/rHMed045.json": "22743844234110d43e6da5ed55400cfc001b507d2276606acabcec286d5325cb",
+    "studies/rHMed046.json": "06f57445c8e3e7607c4c3ea3708bbb4a86a01e9ccc1905c34d1efbb908ef6735",
+    "studies/rHMed047.json": "4f5198ff14473529a2198de8544f892ee3a3a0fffdb0af44fb7290bded9b3135",
+    "studies/rHMed048.json": "ddd5f7f655841afb54b74a6ae448f74132357753a0b25e3f7c4f9f8b0bd0f40c",
+    "studies/rHMed049.json": "dc4f1195daa8d0167823933c8818bb89e79b878f1f417083ebbcf58d176418bf",
+    "studies/rHMed050.json": "133631a7b3474a8731016b50a06c0301448c04b421467341d10261f503ed44ea",
+    "studies/rHMed051.json": "193b096fd44126a96926feab66ce15782b6632d0e8126a6a04c3a74750a2bc4f",
+    "studies/rHMed052.json": "3c34e950be86f1c689a045c87d100ccab4e5d142081978744b9c95df1d9be566",
+    "studies/rHMed053.json": "65371f98308e4d4bdf9f4e8069d75442b2a450b6d08b924295b4e8d080af4bb6",
+    "studies/rHMed054.json": "55d5041cbf2419c3187975a44ea97ded63088632b68e7cfc806bbc3dea94ada6",
+    "studies/rHMed055.json": "e84d44fa30c7c014439814eb3b1e669e75724fadf2500fbe0b0a6ad5139c36ab",
+    "studies/rHMed056.json": "4c78d2aec7abe62850ad18b204d5a1ebc5b26e4e587e480d99baecd3df7b8fef",
+    "studies/rHMed057.json": "4691b244b774543e2c59eba6c7b81aed2a9a7857d782e4d329319637f29b6036",
+    "studies/rHMed058.json": "6165ce88ff3091221384be481e773ea4f675bb31b52b91953afc9045983238a7",
+    "studies/rHMed059.json": "e2eea377e638d465bd8c8f41c37394fec96eaf45f3b3414d5449ede85671f0a7",
+    "studies/rHMed060.json": "aa62be44e21a464fa200b5362d871524f0201110f5d377d0080bb4582a4f59dd",
+    "studies/rHMed061.json": "a220db588f80d053fe503700fc7695af551d6dc9c292d2d9aa58d9981faa36f8",
+    "studies/rHMed062.json": "89e24dbf78c4572603e0ceb625f497874088499f5aef5847eae3a3a667fbd475",
+    "studies/rHMed063.json": "c15bb5ad7f75bcd1a2d9cfa19eaa8c978cf18e65edf7be790007e96ddd96cbb5",
+    "studies/rHMed064.json": "3681c48cb8e96b1c323050f7937f77f69839b99725aa3e546f7e751d3f32f0e7",
+    "studies/rHMed065.json": "289623bbb96c1b9934f1485441ef2eef3c7a04f5ef49b187a368814192d61d94",
+    "studies/rHMed066.json": "0ad64101d32010fb66e93f892fdbdb4ac48fda1d200c544998d3bb1a59701645",
+    "studies/rHMed067.json": "f6329c92f41bda6ce4eb9f5059d95f5fa7bbb7996795aaae6ec9ed194894621d",
+    "studies/rHMed068.json": "ee29973ab96218584cfbbfb19e5636860320690332bcb89f92c6fb88934416f4",
+    "studies/rHMed069.json": "af89299041ca1d18fdd1aa3349e16b204511189b1aa9889011ff8c12704c3c9c",
+    "studies/rHMed070.json": "50a7d8a871d021566f2472e58729e8551ce35e3153428caafe811763f2f791f9",
+    "studies/rHMed071.json": "d9a91d8dc28d82b9bb9871124c68d68b7b0342ad692ada0648db40659f692f17",
+    "studies/rHMed072.json": "76d62e455808d9b4d106ffafb2a64432de1fd665abad74f87ace2a6e5c004205",
+    "studies/rHMed073.json": "497e98cee402074bfd92295d88f4224f46f4d3c420d974768369020ed996ceee",
+    "studies/rHMed074.json": "6e16adf9edd033319492c062f46616805b30776c9b37767d69114c5f3ea321fc",
+    "studies/rHMed075.json": "a8c81eb7079cbf82f4e3c11a984c3614f1983ee9daf38534f46e30ff68b076ce",
+    "studies/rHMed076.json": "77ca326d8ffe1c42f50b4cc2c93878bff78ab024e3167802c1acc6a6bc4937eb",
+    "studies/rHMed077.json": "5e4cce812e00cbf6378b7ffc771b4a6e792329482ece95dfd07c8552201ac89e",
+    "studies/rHMed078.json": "a34af7d1278c66aa6889fa96132f3f983082009450b55615730fab87afdfca7f",
+    "studies/rHMed079.json": "cd77c24210ed181bd6f2a0f883ff4edf3345f71704337640f2ecd8e5f7a5858d",
+    "studies/rHMed080.json": "3b1963e72ff2a9e4584a1527ce38f205c21addaffdc5feb049d822759083997b",
+    "studies/rHMed081.json": "acd53075dd1ef4c0b44d6584dfe40b958a9debeb562854134a95f82a81fa3692",
+    "studies/rHMed082.json": "438730a768bcc2ca064c8834dabeec8ae11b076be2a7edd209a311789604cad2",
+    "studies/rHMed083.json": "70650905d762bcbe6db87c2d892d57d12eb9a223dd2e371c6660ed35c648b1b5",
+    "studies/rHMed084.json": "6f53dc1cca2beaf3d0b69855fe311b9908ab1ef5c960044a65f3153a28a6b194",
+    "studies/rHMed085.json": "60a9ae9520120dff351473061eab8b5c38f5e6ba9eb2aa97291e01f9e1f819a8",
+    "studies/rHMed086.json": "4b869f38648c9075dab7b5fd3da67507afe34b45b8f9a3af25c9ac92145bbfc0",
+    "studies/rHMed087.json": "756e37ab656eb2dbb240b5d63d416846500cebde255482ea8a317328ffae2ce7",
+    "studies/rHMed088.json": "bd28ec8847cea1d4a1098c85f00b043844776b09606661a068b800255a7f5576",
+    "studies/rHMed089.json": "7cd8c023f54b1f7a152652f5c88616c5f6384deedaccdcbfee804eaf4944370e",
+    "studies/rHMed090.json": "8dd8b1a2030cde1a6705bbfd2f13f40d13228e77862e32f4e813661caa5b413e",
+    "studies/rHMed091.json": "fc5336880097f9ca5a9bf246479776dcd671df94e2146eb98171c9d09cfc8d7d",
+    "studies/rHMed092.json": "47bf6c26900a6c00293849a4cad3c03baddcf7307389c182e89303b2d4d61606",
+    "studies/rHMed093.json": "80035e8a5df084edff08741c56e218be2412652d6f17d5f8630a5682df96b884",
+    "studies/rHMed094.json": "fd2bf6d87ceec05f65398c26133e71166fc29a35fba232822899299c6d275ede",
+    "studies/rHMed095.json": "58a8d041714c6b69f033c4bdb66141559a402c57f3b0680751a3f9373dc26f76",
+    "studies/rHMed096.json": "b2ce7bd2eb50c2bc200ce4d68011934d0c7c1fa5c1a8978a8dc563798f2994bf",
+    "studies/rHMed097.json": "a5b96af73c43e2075e1b67823ff3c5df4ca3495630787d3206d1a0315afe79e3",
+    "studies/rHMed098.json": "c469f400015484ffd822d6189cc17c48436622b414cfff113f8df566fdc6b93e",
+    "studies/rHMed099.json": "f9309fc9f5dfb69d9669703e3d513db41a1bb704407e810f9295e0ce01e4f80e",
+    "studies/rHMed100.json": "f0278b020f25c9c1f28f732827a202bf1b0c2dcbbfeac6b398126192a1abeaed"
+  },
+  "files": [
+    {
+      "path": "figures/fig1_r2_100_package_coverage.png",
+      "sha256": "51d364529f1df294a56099758922ddfcb971d1c1fa750bb6e2f9db7f85d84616",
+      "bytes": 252676,
+      "size_bytes": 252676
+    },
+    {
+      "path": "figures/fig2_r2_pharmacovigilance_true_ps.png",
+      "sha256": "e78f6f1b0a41ec9c104198c910130721f0e37b30fbcbc47370fb59528fd1b1ca",
+      "bytes": 241767,
+      "size_bytes": 241767
+    },
+    {
+      "path": "figures/fig3_r2_chembl_pareto_solvent.png",
+      "sha256": "d9ef7ffdebdf68484bd54ec89ff027fe9e748b19258e93a77b77e6dd794ed9b8",
+      "bytes": 282904,
+      "size_bytes": 282904
+    },
+    {
+      "path": "figures/fig4_r2_gtex_tissue_heatmap.png",
+      "sha256": "b06819c34d420a8c910b0a776db8f3bc68693a4cb10896d5478b1e244039fa45",
+      "bytes": 263565,
+      "size_bytes": 263565
+    },
+    {
+      "path": "figures/fig5_r2_gtex_eqtl_vs_sqtl.png",
+      "sha256": "fc0a0306a5f558543d6786d9ad1bed6a2bc2981b9ec37e55aec71eca55bc78b5",
+      "bytes": 192306,
+      "size_bytes": 192306
+    },
+    {
+      "path": "figures/fig6_r2_mitocarta_and_lotocv.png",
+      "sha256": "5d00db6134def2acd437a0e172d8e0fca79a31278b34f4aa73d5366d6311b1ec",
+      "bytes": 275666,
+      "size_bytes": 275666
+    },
+    {
+      "path": "rHMed_R2_100_master_table.csv",
+      "sha256": "7f30c6c7d555ebe682fdd61b4d9210aad54cbb68f470e46d384aef8f52bae13d",
+      "bytes": 29803,
+      "size_bytes": 29803
+    },
+    {
+      "path": "rHMed_R2_chembl_phytochemicals.csv",
+      "sha256": "6bfb6e1ca3c2000c3d7f5dd50dec7326961cea83415f56aea52c109c978a3391",
+      "bytes": 3877,
+      "size_bytes": 3877
+    },
+    {
+      "path": "rHMed_R2_gtex_tissue_matrix.csv",
+      "sha256": "b6d263b4b85637c2b68ecb9a4937784f97c38ff99c48c1edc6523950af7dade1",
+      "bytes": 18647,
+      "size_bytes": 18647
+    },
+    {
+      "path": "rHMed_R2_kg_merge_edges.json",
+      "sha256": "4a6624345631bb694e3c94f6de507d6fecc71832f1ba2ad0985d02c80fd497c0",
+      "bytes": 37677,
+      "size_bytes": 37677
+    },
+    {
+      "path": "rHMed_R2_loto_cv_calibration.json",
+      "sha256": "631eb119707aa67256e1a833dbb0de0d1469792eac19df1d57eebbb585b49327",
+      "bytes": 275,
+      "size_bytes": 275
+    },
+    {
+      "path": "rHMed_R2_mitocarta3_enrichment.json",
+      "sha256": "8cdfa0e43b3d1e743d5c431ebdace6629625f0fb119448f8d4eb59b7f38b9909",
+      "bytes": 3745,
+      "size_bytes": 3745
+    },
+    {
+      "path": "rHMed_R2_pharmacovigilance_true_ps.csv",
+      "sha256": "365e296f46f02a7e60b8169e25c95ba483dbb3c355c90348f730d2dd9578bffc",
+      "bytes": 3342,
+      "size_bytes": 3342
+    },
+    {
+      "path": "rHMed_R2_suite_summary.json",
+      "sha256": "ef01cfe2d832f77f84cd2a0d11856bdfcf6751eac6ebfd63828e0e1ad4ef0400",
+      "bytes": 1495,
+      "size_bytes": 1495
+    },
+    {
+      "path": "rHMed_enter_connections_claims.jsonl",
+      "sha256": "b47c467e8f395126d087e82fcd93cc53d63ab8d15e1c81fde47eb9fd9522da63",
+      "bytes": 99441,
+      "size_bytes": 99441
+    },
+    {
+      "path": "studies/rHMed001.json",
+      "sha256": "2e9ab4969e22f1d7b31eb0f5798f4030ba978714fd86fc2c1fecc154cc6e6090",
+      "bytes": 4402,
+      "size_bytes": 4402
+    },
+    {
+      "path": "studies/rHMed002.json",
+      "sha256": "169169746280932c3232042a02ccee8cf828d8152b9c81d7fdeedb47e5a7ff2e",
+      "bytes": 4432,
+      "size_bytes": 4432
+    },
+    {
+      "path": "studies/rHMed003.json",
+      "sha256": "c6d7b915d1789f810999edb47e3eec4a388ff096f619f3ee2669837b75473305",
+      "bytes": 4769,
+      "size_bytes": 4769
+    },
+    {
+      "path": "studies/rHMed004.json",
+      "sha256": "65c86cecc6ff09294fea9af5ab31d127287aeed04d6aa4eea97cf56dbbac97f6",
+      "bytes": 4398,
+      "size_bytes": 4398
+    },
+    {
+      "path": "studies/rHMed005.json",
+      "sha256": "4d53948f7ab9bb131747e63e97ac2a46314cc22c565d78b3464f15fb296c5e52",
+      "bytes": 4433,
+      "size_bytes": 4433
+    },
+    {
+      "path": "studies/rHMed006.json",
+      "sha256": "98d316869264ba56a614007421c858f7d25a0c09912dd655e5a48cda8d846d6d",
+      "bytes": 4440,
+      "size_bytes": 4440
+    },
+    {
+      "path": "studies/rHMed007.json",
+      "sha256": "a09fbafb83e11e8cd67a09d3ff3dcb5fa9be82e41ce807984b6243763cda4549",
+      "bytes": 4407,
+      "size_bytes": 4407
+    },
+    {
+      "path": "studies/rHMed008.json",
+      "sha256": "805de894c5b3e959b927cf61454e620888cee3bd16c7e52a05780bcd23ff7ba2",
+      "bytes": 5069,
+      "size_bytes": 5069
+    },
+    {
+      "path": "studies/rHMed009.json",
+      "sha256": "b2dc50c25195383ae073a7760fbed167f7bcabf12c81d7d1140a186afc008caa",
+      "bytes": 5165,
+      "size_bytes": 5165
+    },
+    {
+      "path": "studies/rHMed010.json",
+      "sha256": "bed104c3c29bc247f3403ed7ce3466808e917fe9afc9de065494212cca655d50",
+      "bytes": 4370,
+      "size_bytes": 4370
+    },
+    {
+      "path": "studies/rHMed011.json",
+      "sha256": "4da5d686f788f70dcfe8af996a13395e7b76ed71ac67676e323eaeb59b380144",
+      "bytes": 5024,
+      "size_bytes": 5024
+    },
+    {
+      "path": "studies/rHMed012.json",
+      "sha256": "2ee8d8ec3df23362381b423a7574ea1dd15c080efa5b4f7657a7f174f30ca0c8",
+      "bytes": 4387,
+      "size_bytes": 4387
+    },
+    {
+      "path": "studies/rHMed013.json",
+      "sha256": "f37247773e0e216a24fa0d8680dbcc91c2df0b277ef09b5cd42bdf88727b8d56",
+      "bytes": 4335,
+      "size_bytes": 4335
+    },
+    {
+      "path": "studies/rHMed014.json",
+      "sha256": "5c554acb0e65ee89707e523f9e4641e0d36f6631365623c20cb9ce8f56378819",
+      "bytes": 4988,
+      "size_bytes": 4988
+    },
+    {
+      "path": "studies/rHMed015.json",
+      "sha256": "955f8ab32d360d456aa8f72c911a575fe0f22e2d48ee2d45cf8fe727823da914",
+      "bytes": 4984,
+      "size_bytes": 4984
+    },
+    {
+      "path": "studies/rHMed016.json",
+      "sha256": "cc890d21f09903a0e326c64c86162f8f0d85e0774691034530f3ee05dd67e5a2",
+      "bytes": 5046,
+      "size_bytes": 5046
+    },
+    {
+      "path": "studies/rHMed017.json",
+      "sha256": "e964ac0da331a768ff2bfdf5a87237f9907726d9e3a8815ac8613b17dec0e1cd",
+      "bytes": 5095,
+      "size_bytes": 5095
+    },
+    {
+      "path": "studies/rHMed018.json",
+      "sha256": "4ec49d45329a525a06088f39b37aedcf02e57c1eec548d5905b9f5f1e4eb1479",
+      "bytes": 4677,
+      "size_bytes": 4677
+    },
+    {
+      "path": "studies/rHMed019.json",
+      "sha256": "63edd3a64c67907ee9a60360b009c136d3d5d60e5bcf75504158817216f40e85",
+      "bytes": 5024,
+      "size_bytes": 5024
+    },
+    {
+      "path": "studies/rHMed020.json",
+      "sha256": "937737d2b3d323212a615dc2496d1418f3f3f58b8c5970b42ff6a474bb872ad0",
+      "bytes": 5007,
+      "size_bytes": 5007
+    },
+    {
+      "path": "studies/rHMed021.json",
+      "sha256": "89bf96edfc68dbfeb227713cbdd3fd7e192ab74763edaca2df5ebf3b76b9042c",
+      "bytes": 4373,
+      "size_bytes": 4373
+    },
+    {
+      "path": "studies/rHMed022.json",
+      "sha256": "9ee28ffc29b73d50809206031ec2f5a915f3a7276bde448ae47451dbafe80f40",
+      "bytes": 4981,
+      "size_bytes": 4981
+    },
+    {
+      "path": "studies/rHMed023.json",
+      "sha256": "85c5bc4fb19e858312ab44ae37e460c853667c19ed7e995048d2042e2710b407",
+      "bytes": 4371,
+      "size_bytes": 4371
+    },
+    {
+      "path": "studies/rHMed024.json",
+      "sha256": "257ee00d1c6da35ffe475310d449df2fc74c741697ee586c9de27702aa1a7167",
+      "bytes": 4332,
+      "size_bytes": 4332
+    },
+    {
+      "path": "studies/rHMed025.json",
+      "sha256": "0694b71ec72983b9a099042b2bad68278fc758a1224b48feb5f10eda9c7ec60b",
+      "bytes": 4401,
+      "size_bytes": 4401
+    },
+    {
+      "path": "studies/rHMed026.json",
+      "sha256": "97ea0b206387adda7f6896f3652ed26c10125430d598b6cb3e733917e2718b9f",
+      "bytes": 4397,
+      "size_bytes": 4397
+    },
+    {
+      "path": "studies/rHMed027.json",
+      "sha256": "34f45fe19eaafb7129095a97ccc8c547ac0c9b0762b7ecb3c6d92ae80949b711",
+      "bytes": 4783,
+      "size_bytes": 4783
+    },
+    {
+      "path": "studies/rHMed028.json",
+      "sha256": "15fb0214ce214389068eec22d761a0536a7651f6fab29441a69941f10fdd8c7c",
+      "bytes": 4968,
+      "size_bytes": 4968
+    },
+    {
+      "path": "studies/rHMed029.json",
+      "sha256": "87ed02bffddf84db9d2d165aaf038cffb5a42af3054bc7b866f4d8247087ade4",
+      "bytes": 4362,
+      "size_bytes": 4362
+    },
+    {
+      "path": "studies/rHMed030.json",
+      "sha256": "5312ae1affabbeb15958dc303f0416b9cfaa1209e8cfb3d570c3b02a3c0c52bd",
+      "bytes": 5067,
+      "size_bytes": 5067
+    },
+    {
+      "path": "studies/rHMed031.json",
+      "sha256": "bbcf2e344f65e0e95e68ef70ccea045dcf62b3d9972bd7081a6d8fd6cabd98de",
+      "bytes": 4310,
+      "size_bytes": 4310
+    },
+    {
+      "path": "studies/rHMed032.json",
+      "sha256": "5ead89f08ec9d7d03c3794e98cc56634e2a0cf5146ca237431cb4a36e370e8cb",
+      "bytes": 4286,
+      "size_bytes": 4286
+    },
+    {
+      "path": "studies/rHMed033.json",
+      "sha256": "b4051e40f752b2f6036bd27e1db04581b5daac52c0b0b07a697500c421e4b0f8",
+      "bytes": 4889,
+      "size_bytes": 4889
+    },
+    {
+      "path": "studies/rHMed034.json",
+      "sha256": "753ce72aaaeab6b4d4275f375434f1cf588f4a6f21f09d1331b87c424aab246d",
+      "bytes": 4939,
+      "size_bytes": 4939
+    },
+    {
+      "path": "studies/rHMed035.json",
+      "sha256": "b4c84a3d61ef8e4573b9fb326ef7b4023d98fce518d337c8109a858545b3d9a9",
+      "bytes": 4937,
+      "size_bytes": 4937
+    },
+    {
+      "path": "studies/rHMed036.json",
+      "sha256": "5d8f6acfa214e8638c46c1b3759e642eb14d69d4317b215a8e8c75657817e89e",
+      "bytes": 4987,
+      "size_bytes": 4987
+    },
+    {
+      "path": "studies/rHMed037.json",
+      "sha256": "4836640e333203a918cea18ad909ec037f46848fae72e3e73cbc76c53daf42c3",
+      "bytes": 4351,
+      "size_bytes": 4351
+    },
+    {
+      "path": "studies/rHMed038.json",
+      "sha256": "66605444a065c688a5e08d42f8306da457b46d02341a11d8158d2b4fe1054a80",
+      "bytes": 4393,
+      "size_bytes": 4393
+    },
+    {
+      "path": "studies/rHMed039.json",
+      "sha256": "f2535ab306f9e89ad11826008e60eedd94c8f3d8422a566973d846c468b5439b",
+      "bytes": 5003,
+      "size_bytes": 5003
+    },
+    {
+      "path": "studies/rHMed040.json",
+      "sha256": "fcd9fec597e3be16f7484595bb10c9ff4d47fc95bc1c6d00727af82658a1c022",
+      "bytes": 4936,
+      "size_bytes": 4936
+    },
+    {
+      "path": "studies/rHMed041.json",
+      "sha256": "92206e2d7a63d1a6d50016de98e6fece874b113800ca46eee2c2dc6e5e350a8c",
+      "bytes": 4965,
+      "size_bytes": 4965
+    },
+    {
+      "path": "studies/rHMed042.json",
+      "sha256": "e5a39d2802efb2a94d1e9450925933c0229ecc310c4857ac4f6d755d0e8607b9",
+      "bytes": 4311,
+      "size_bytes": 4311
+    },
+    {
+      "path": "studies/rHMed043.json",
+      "sha256": "045d758cc3e5f0a4a54b7362872311076489219dd10e674e539ef259f6dfdf0d",
+      "bytes": 4956,
+      "size_bytes": 4956
+    },
+    {
+      "path": "studies/rHMed044.json",
+      "sha256": "c4f36f9fd0ea5fc1061f64b748eeeaf960441439bc29f4051f2cb667f9e98f5f",
+      "bytes": 4308,
+      "size_bytes": 4308
+    },
+    {
+      "path": "studies/rHMed045.json",
+      "sha256": "22743844234110d43e6da5ed55400cfc001b507d2276606acabcec286d5325cb",
+      "bytes": 4963,
+      "size_bytes": 4963
+    },
+    {
+      "path": "studies/rHMed046.json",
+      "sha256": "06f57445c8e3e7607c4c3ea3708bbb4a86a01e9ccc1905c34d1efbb908ef6735",
+      "bytes": 4641,
+      "size_bytes": 4641
+    },
+    {
+      "path": "studies/rHMed047.json",
+      "sha256": "4f5198ff14473529a2198de8544f892ee3a3a0fffdb0af44fb7290bded9b3135",
+      "bytes": 4999,
+      "size_bytes": 4999
+    },
+    {
+      "path": "studies/rHMed048.json",
+      "sha256": "ddd5f7f655841afb54b74a6ae448f74132357753a0b25e3f7c4f9f8b0bd0f40c",
+      "bytes": 5001,
+      "size_bytes": 5001
+    },
+    {
+      "path": "studies/rHMed049.json",
+      "sha256": "dc4f1195daa8d0167823933c8818bb89e79b878f1f417083ebbcf58d176418bf",
+      "bytes": 4620,
+      "size_bytes": 4620
+    },
+    {
+      "path": "studies/rHMed050.json",
+      "sha256": "133631a7b3474a8731016b50a06c0301448c04b421467341d10261f503ed44ea",
+      "bytes": 4989,
+      "size_bytes": 4989
+    },
+    {
+      "path": "studies/rHMed051.json",
+      "sha256": "193b096fd44126a96926feab66ce15782b6632d0e8126a6a04c3a74750a2bc4f",
+      "bytes": 4336,
+      "size_bytes": 4336
+    },
+    {
+      "path": "studies/rHMed052.json",
+      "sha256": "3c34e950be86f1c689a045c87d100ccab4e5d142081978744b9c95df1d9be566",
+      "bytes": 4578,
+      "size_bytes": 4578
+    },
+    {
+      "path": "studies/rHMed053.json",
+      "sha256": "65371f98308e4d4bdf9f4e8069d75442b2a450b6d08b924295b4e8d080af4bb6",
+      "bytes": 4362,
+      "size_bytes": 4362
+    },
+    {
+      "path": "studies/rHMed054.json",
+      "sha256": "55d5041cbf2419c3187975a44ea97ded63088632b68e7cfc806bbc3dea94ada6",
+      "bytes": 4739,
+      "size_bytes": 4739
+    },
+    {
+      "path": "studies/rHMed055.json",
+      "sha256": "e84d44fa30c7c014439814eb3b1e669e75724fadf2500fbe0b0a6ad5139c36ab",
+      "bytes": 4761,
+      "size_bytes": 4761
+    },
+    {
+      "path": "studies/rHMed056.json",
+      "sha256": "4c78d2aec7abe62850ad18b204d5a1ebc5b26e4e587e480d99baecd3df7b8fef",
+      "bytes": 5006,
+      "size_bytes": 5006
+    },
+    {
+      "path": "studies/rHMed057.json",
+      "sha256": "4691b244b774543e2c59eba6c7b81aed2a9a7857d782e4d329319637f29b6036",
+      "bytes": 4858,
+      "size_bytes": 4858
+    },
+    {
+      "path": "studies/rHMed058.json",
+      "sha256": "6165ce88ff3091221384be481e773ea4f675bb31b52b91953afc9045983238a7",
+      "bytes": 5066,
+      "size_bytes": 5066
+    },
+    {
+      "path": "studies/rHMed059.json",
+      "sha256": "e2eea377e638d465bd8c8f41c37394fec96eaf45f3b3414d5449ede85671f0a7",
+      "bytes": 4845,
+      "size_bytes": 4845
+    },
+    {
+      "path": "studies/rHMed060.json",
+      "sha256": "aa62be44e21a464fa200b5362d871524f0201110f5d377d0080bb4582a4f59dd",
+      "bytes": 4886,
+      "size_bytes": 4886
+    },
+    {
+      "path": "studies/rHMed061.json",
+      "sha256": "a220db588f80d053fe503700fc7695af551d6dc9c292d2d9aa58d9981faa36f8",
+      "bytes": 4344,
+      "size_bytes": 4344
+    },
+    {
+      "path": "studies/rHMed062.json",
+      "sha256": "89e24dbf78c4572603e0ceb625f497874088499f5aef5847eae3a3a667fbd475",
+      "bytes": 4315,
+      "size_bytes": 4315
+    },
+    {
+      "path": "studies/rHMed063.json",
+      "sha256": "c15bb5ad7f75bcd1a2d9cfa19eaa8c978cf18e65edf7be790007e96ddd96cbb5",
+      "bytes": 4328,
+      "size_bytes": 4328
+    },
+    {
+      "path": "studies/rHMed064.json",
+      "sha256": "3681c48cb8e96b1c323050f7937f77f69839b99725aa3e546f7e751d3f32f0e7",
+      "bytes": 4929,
+      "size_bytes": 4929
+    },
+    {
+      "path": "studies/rHMed065.json",
+      "sha256": "289623bbb96c1b9934f1485441ef2eef3c7a04f5ef49b187a368814192d61d94",
+      "bytes": 4852,
+      "size_bytes": 4852
+    },
+    {
+      "path": "studies/rHMed066.json",
+      "sha256": "0ad64101d32010fb66e93f892fdbdb4ac48fda1d200c544998d3bb1a59701645",
+      "bytes": 4304,
+      "size_bytes": 4304
+    },
+    {
+      "path": "studies/rHMed067.json",
+      "sha256": "f6329c92f41bda6ce4eb9f5059d95f5fa7bbb7996795aaae6ec9ed194894621d",
+      "bytes": 4635,
+      "size_bytes": 4635
+    },
+    {
+      "path": "studies/rHMed068.json",
+      "sha256": "ee29973ab96218584cfbbfb19e5636860320690332bcb89f92c6fb88934416f4",
+      "bytes": 5000,
+      "size_bytes": 5000
+    },
+    {
+      "path": "studies/rHMed069.json",
+      "sha256": "af89299041ca1d18fdd1aa3349e16b204511189b1aa9889011ff8c12704c3c9c",
+      "bytes": 4937,
+      "size_bytes": 4937
+    },
+    {
+      "path": "studies/rHMed070.json",
+      "sha256": "50a7d8a871d021566f2472e58729e8551ce35e3153428caafe811763f2f791f9",
+      "bytes": 4297,
+      "size_bytes": 4297
+    },
+    {
+      "path": "studies/rHMed071.json",
+      "sha256": "d9a91d8dc28d82b9bb9871124c68d68b7b0342ad692ada0648db40659f692f17",
+      "bytes": 4600,
+      "size_bytes": 4600
+    },
+    {
+      "path": "studies/rHMed072.json",
+      "sha256": "76d62e455808d9b4d106ffafb2a64432de1fd665abad74f87ace2a6e5c004205",
+      "bytes": 4352,
+      "size_bytes": 4352
+    },
+    {
+      "path": "studies/rHMed073.json",
+      "sha256": "497e98cee402074bfd92295d88f4224f46f4d3c420d974768369020ed996ceee",
+      "bytes": 5003,
+      "size_bytes": 5003
+    },
+    {
+      "path": "studies/rHMed074.json",
+      "sha256": "6e16adf9edd033319492c062f46616805b30776c9b37767d69114c5f3ea321fc",
+      "bytes": 4301,
+      "size_bytes": 4301
+    },
+    {
+      "path": "studies/rHMed075.json",
+      "sha256": "a8c81eb7079cbf82f4e3c11a984c3614f1983ee9daf38534f46e30ff68b076ce",
+      "bytes": 4330,
+      "size_bytes": 4330
+    },
+    {
+      "path": "studies/rHMed076.json",
+      "sha256": "77ca326d8ffe1c42f50b4cc2c93878bff78ab024e3167802c1acc6a6bc4937eb",
+      "bytes": 4291,
+      "size_bytes": 4291
+    },
+    {
+      "path": "studies/rHMed077.json",
+      "sha256": "5e4cce812e00cbf6378b7ffc771b4a6e792329482ece95dfd07c8552201ac89e",
+      "bytes": 4655,
+      "size_bytes": 4655
+    },
+    {
+      "path": "studies/rHMed078.json",
+      "sha256": "a34af7d1278c66aa6889fa96132f3f983082009450b55615730fab87afdfca7f",
+      "bytes": 4291,
+      "size_bytes": 4291
+    },
+    {
+      "path": "studies/rHMed079.json",
+      "sha256": "cd77c24210ed181bd6f2a0f883ff4edf3345f71704337640f2ecd8e5f7a5858d",
+      "bytes": 4926,
+      "size_bytes": 4926
+    },
+    {
+      "path": "studies/rHMed080.json",
+      "sha256": "3b1963e72ff2a9e4584a1527ce38f205c21addaffdc5feb049d822759083997b",
+      "bytes": 4921,
+      "size_bytes": 4921
+    },
+    {
+      "path": "studies/rHMed081.json",
+      "sha256": "acd53075dd1ef4c0b44d6584dfe40b958a9debeb562854134a95f82a81fa3692",
+      "bytes": 4930,
+      "size_bytes": 4930
+    },
+    {
+      "path": "studies/rHMed082.json",
+      "sha256": "438730a768bcc2ca064c8834dabeec8ae11b076be2a7edd209a311789604cad2",
+      "bytes": 4940,
+      "size_bytes": 4940
+    },
+    {
+      "path": "studies/rHMed083.json",
+      "sha256": "70650905d762bcbe6db87c2d892d57d12eb9a223dd2e371c6660ed35c648b1b5",
+      "bytes": 4329,
+      "size_bytes": 4329
+    },
+    {
+      "path": "studies/rHMed084.json",
+      "sha256": "6f53dc1cca2beaf3d0b69855fe311b9908ab1ef5c960044a65f3153a28a6b194",
+      "bytes": 4422,
+      "size_bytes": 4422
+    },
+    {
+      "path": "studies/rHMed085.json",
+      "sha256": "60a9ae9520120dff351473061eab8b5c38f5e6ba9eb2aa97291e01f9e1f819a8",
+      "bytes": 5063,
+      "size_bytes": 5063
+    },
+    {
+      "path": "studies/rHMed086.json",
+      "sha256": "4b869f38648c9075dab7b5fd3da67507afe34b45b8f9a3af25c9ac92145bbfc0",
+      "bytes": 4344,
+      "size_bytes": 4344
+    },
+    {
+      "path": "studies/rHMed087.json",
+      "sha256": "756e37ab656eb2dbb240b5d63d416846500cebde255482ea8a317328ffae2ce7",
+      "bytes": 4952,
+      "size_bytes": 4952
+    },
+    {
+      "path": "studies/rHMed088.json",
+      "sha256": "bd28ec8847cea1d4a1098c85f00b043844776b09606661a068b800255a7f5576",
+      "bytes": 5016,
+      "size_bytes": 5016
+    },
+    {
+      "path": "studies/rHMed089.json",
+      "sha256": "7cd8c023f54b1f7a152652f5c88616c5f6384deedaccdcbfee804eaf4944370e",
+      "bytes": 4971,
+      "size_bytes": 4971
+    },
+    {
+      "path": "studies/rHMed090.json",
+      "sha256": "8dd8b1a2030cde1a6705bbfd2f13f40d13228e77862e32f4e813661caa5b413e",
+      "bytes": 4981,
+      "size_bytes": 4981
+    },
+    {
+      "path": "studies/rHMed091.json",
+      "sha256": "fc5336880097f9ca5a9bf246479776dcd671df94e2146eb98171c9d09cfc8d7d",
+      "bytes": 5073,
+      "size_bytes": 5073
+    },
+    {
+      "path": "studies/rHMed092.json",
+      "sha256": "47bf6c26900a6c00293849a4cad3c03baddcf7307389c182e89303b2d4d61606",
+      "bytes": 4949,
+      "size_bytes": 4949
+    },
+    {
+      "path": "studies/rHMed093.json",
+      "sha256": "80035e8a5df084edff08741c56e218be2412652d6f17d5f8630a5682df96b884",
+      "bytes": 5103,
+      "size_bytes": 5103
+    },
+    {
+      "path": "studies/rHMed094.json",
+      "sha256": "fd2bf6d87ceec05f65398c26133e71166fc29a35fba232822899299c6d275ede",
+      "bytes": 5056,
+      "size_bytes": 5056
+    },
+    {
+      "path": "studies/rHMed095.json",
+      "sha256": "58a8d041714c6b69f033c4bdb66141559a402c57f3b0680751a3f9373dc26f76",
+      "bytes": 5086,
+      "size_bytes": 5086
+    },
+    {
+      "path": "studies/rHMed096.json",
+      "sha256": "b2ce7bd2eb50c2bc200ce4d68011934d0c7c1fa5c1a8978a8dc563798f2994bf",
+      "bytes": 5094,
+      "size_bytes": 5094
+    },
+    {
+      "path": "studies/rHMed097.json",
+      "sha256": "a5b96af73c43e2075e1b67823ff3c5df4ca3495630787d3206d1a0315afe79e3",
+      "bytes": 5113,
+      "size_bytes": 5113
+    },
+    {
+      "path": "studies/rHMed098.json",
+      "sha256": "c469f400015484ffd822d6189cc17c48436622b414cfff113f8df566fdc6b93e",
+      "bytes": 5068,
+      "size_bytes": 5068
+    },
+    {
+      "path": "studies/rHMed099.json",
+      "sha256": "f9309fc9f5dfb69d9669703e3d513db41a1bb704407e810f9295e0ce01e4f80e",
+      "bytes": 5132,
+      "size_bytes": 5132
+    },
+    {
+      "path": "studies/rHMed100.json",
+      "sha256": "f0278b020f25c9c1f28f732827a202bf1b0c2dcbbfeac6b398126192a1abeaed",
+      "bytes": 5068,
+      "size_bytes": 5068
+    }
+  ],
+  "entries": [
+    {
+      "path": "figures/fig1_r2_100_package_coverage.png",
+      "sha256": "51d364529f1df294a56099758922ddfcb971d1c1fa750bb6e2f9db7f85d84616",
+      "bytes": 252676,
+      "size_bytes": 252676
+    },
+    {
+      "path": "figures/fig2_r2_pharmacovigilance_true_ps.png",
+      "sha256": "e78f6f1b0a41ec9c104198c910130721f0e37b30fbcbc47370fb59528fd1b1ca",
+      "bytes": 241767,
+      "size_bytes": 241767
+    },
+    {
+      "path": "figures/fig3_r2_chembl_pareto_solvent.png",
+      "sha256": "d9ef7ffdebdf68484bd54ec89ff027fe9e748b19258e93a77b77e6dd794ed9b8",
+      "bytes": 282904,
+      "size_bytes": 282904
+    },
+    {
+      "path": "figures/fig4_r2_gtex_tissue_heatmap.png",
+      "sha256": "b06819c34d420a8c910b0a776db8f3bc68693a4cb10896d5478b1e244039fa45",
+      "bytes": 263565,
+      "size_bytes": 263565
+    },
+    {
+      "path": "figures/fig5_r2_gtex_eqtl_vs_sqtl.png",
+      "sha256": "fc0a0306a5f558543d6786d9ad1bed6a2bc2981b9ec37e55aec71eca55bc78b5",
+      "bytes": 192306,
+      "size_bytes": 192306
+    },
+    {
+      "path": "figures/fig6_r2_mitocarta_and_lotocv.png",
+      "sha256": "5d00db6134def2acd437a0e172d8e0fca79a31278b34f4aa73d5366d6311b1ec",
+      "bytes": 275666,
+      "size_bytes": 275666
+    },
+    {
+      "path": "rHMed_R2_100_master_table.csv",
+      "sha256": "7f30c6c7d555ebe682fdd61b4d9210aad54cbb68f470e46d384aef8f52bae13d",
+      "bytes": 29803,
+      "size_bytes": 29803
+    },
+    {
+      "path": "rHMed_R2_chembl_phytochemicals.csv",
+      "sha256": "6bfb6e1ca3c2000c3d7f5dd50dec7326961cea83415f56aea52c109c978a3391",
+      "bytes": 3877,
+      "size_bytes": 3877
+    },
+    {
+      "path": "rHMed_R2_gtex_tissue_matrix.csv",
+      "sha256": "b6d263b4b85637c2b68ecb9a4937784f97c38ff99c48c1edc6523950af7dade1",
+      "bytes": 18647,
+      "size_bytes": 18647
+    },
+    {
+      "path": "rHMed_R2_kg_merge_edges.json",
+      "sha256": "4a6624345631bb694e3c94f6de507d6fecc71832f1ba2ad0985d02c80fd497c0",
+      "bytes": 37677,
+      "size_bytes": 37677
+    },
+    {
+      "path": "rHMed_R2_loto_cv_calibration.json",
+      "sha256": "631eb119707aa67256e1a833dbb0de0d1469792eac19df1d57eebbb585b49327",
+      "bytes": 275,
+      "size_bytes": 275
+    },
+    {
+      "path": "rHMed_R2_mitocarta3_enrichment.json",
+      "sha256": "8cdfa0e43b3d1e743d5c431ebdace6629625f0fb119448f8d4eb59b7f38b9909",
+      "bytes": 3745,
+      "size_bytes": 3745
+    },
+    {
+      "path": "rHMed_R2_pharmacovigilance_true_ps.csv",
+      "sha256": "365e296f46f02a7e60b8169e25c95ba483dbb3c355c90348f730d2dd9578bffc",
+      "bytes": 3342,
+      "size_bytes": 3342
+    },
+    {
+      "path": "rHMed_R2_suite_summary.json",
+      "sha256": "ef01cfe2d832f77f84cd2a0d11856bdfcf6751eac6ebfd63828e0e1ad4ef0400",
+      "bytes": 1495,
+      "size_bytes": 1495
+    },
+    {
+      "path": "rHMed_enter_connections_claims.jsonl",
+      "sha256": "b47c467e8f395126d087e82fcd93cc53d63ab8d15e1c81fde47eb9fd9522da63",
+      "bytes": 99441,
+      "size_bytes": 99441
+    },
+    {
+      "path": "studies/rHMed001.json",
+      "sha256": "2e9ab4969e22f1d7b31eb0f5798f4030ba978714fd86fc2c1fecc154cc6e6090",
+      "bytes": 4402,
+      "size_bytes": 4402
+    },
+    {
+      "path": "studies/rHMed002.json",
+      "sha256": "169169746280932c3232042a02ccee8cf828d8152b9c81d7fdeedb47e5a7ff2e",
+      "bytes": 4432,
+      "size_bytes": 4432
+    },
+    {
+      "path": "studies/rHMed003.json",
+      "sha256": "c6d7b915d1789f810999edb47e3eec4a388ff096f619f3ee2669837b75473305",
+      "bytes": 4769,
+      "size_bytes": 4769
+    },
+    {
+      "path": "studies/rHMed004.json",
+      "sha256": "65c86cecc6ff09294fea9af5ab31d127287aeed04d6aa4eea97cf56dbbac97f6",
+      "bytes": 4398,
+      "size_bytes": 4398
+    },
+    {
+      "path": "studies/rHMed005.json",
+      "sha256": "4d53948f7ab9bb131747e63e97ac2a46314cc22c565d78b3464f15fb296c5e52",
+      "bytes": 4433,
+      "size_bytes": 4433
+    },
+    {
+      "path": "studies/rHMed006.json",
+      "sha256": "98d316869264ba56a614007421c858f7d25a0c09912dd655e5a48cda8d846d6d",
+      "bytes": 4440,
+      "size_bytes": 4440
+    },
+    {
+      "path": "studies/rHMed007.json",
+      "sha256": "a09fbafb83e11e8cd67a09d3ff3dcb5fa9be82e41ce807984b6243763cda4549",
+      "bytes": 4407,
+      "size_bytes": 4407
+    },
+    {
+      "path": "studies/rHMed008.json",
+      "sha256": "805de894c5b3e959b927cf61454e620888cee3bd16c7e52a05780bcd23ff7ba2",
+      "bytes": 5069,
+      "size_bytes": 5069
+    },
+    {
+      "path": "studies/rHMed009.json",
+      "sha256": "b2dc50c25195383ae073a7760fbed167f7bcabf12c81d7d1140a186afc008caa",
+      "bytes": 5165,
+      "size_bytes": 5165
+    },
+    {
+      "path": "studies/rHMed010.json",
+      "sha256": "bed104c3c29bc247f3403ed7ce3466808e917fe9afc9de065494212cca655d50",
+      "bytes": 4370,
+      "size_bytes": 4370
+    },
+    {
+      "path": "studies/rHMed011.json",
+      "sha256": "4da5d686f788f70dcfe8af996a13395e7b76ed71ac67676e323eaeb59b380144",
+      "bytes": 5024,
+      "size_bytes": 5024
+    },
+    {
+      "path": "studies/rHMed012.json",
+      "sha256": "2ee8d8ec3df23362381b423a7574ea1dd15c080efa5b4f7657a7f174f30ca0c8",
+      "bytes": 4387,
+      "size_bytes": 4387
+    },
+    {
+      "path": "studies/rHMed013.json",
+      "sha256": "f37247773e0e216a24fa0d8680dbcc91c2df0b277ef09b5cd42bdf88727b8d56",
+      "bytes": 4335,
+      "size_bytes": 4335
+    },
+    {
+      "path": "studies/rHMed014.json",
+      "sha256": "5c554acb0e65ee89707e523f9e4641e0d36f6631365623c20cb9ce8f56378819",
+      "bytes": 4988,
+      "size_bytes": 4988
+    },
+    {
+      "path": "studies/rHMed015.json",
+      "sha256": "955f8ab32d360d456aa8f72c911a575fe0f22e2d48ee2d45cf8fe727823da914",
+      "bytes": 4984,
+      "size_bytes": 4984
+    },
+    {
+      "path": "studies/rHMed016.json",
+      "sha256": "cc890d21f09903a0e326c64c86162f8f0d85e0774691034530f3ee05dd67e5a2",
+      "bytes": 5046,
+      "size_bytes": 5046
+    },
+    {
+      "path": "studies/rHMed017.json",
+      "sha256": "e964ac0da331a768ff2bfdf5a87237f9907726d9e3a8815ac8613b17dec0e1cd",
+      "bytes": 5095,
+      "size_bytes": 5095
+    },
+    {
+      "path": "studies/rHMed018.json",
+      "sha256": "4ec49d45329a525a06088f39b37aedcf02e57c1eec548d5905b9f5f1e4eb1479",
+      "bytes": 4677,
+      "size_bytes": 4677
+    },
+    {
+      "path": "studies/rHMed019.json",
+      "sha256": "63edd3a64c67907ee9a60360b009c136d3d5d60e5bcf75504158817216f40e85",
+      "bytes": 5024,
+      "size_bytes": 5024
+    },
+    {
+      "path": "studies/rHMed020.json",
+      "sha256": "937737d2b3d323212a615dc2496d1418f3f3f58b8c5970b42ff6a474bb872ad0",
+      "bytes": 5007,
+      "size_bytes": 5007
+    },
+    {
+      "path": "studies/rHMed021.json",
+      "sha256": "89bf96edfc68dbfeb227713cbdd3fd7e192ab74763edaca2df5ebf3b76b9042c",
+      "bytes": 4373,
+      "size_bytes": 4373
+    },
+    {
+      "path": "studies/rHMed022.json",
+      "sha256": "9ee28ffc29b73d50809206031ec2f5a915f3a7276bde448ae47451dbafe80f40",
+      "bytes": 4981,
+      "size_bytes": 4981
+    },
+    {
+      "path": "studies/rHMed023.json",
+      "sha256": "85c5bc4fb19e858312ab44ae37e460c853667c19ed7e995048d2042e2710b407",
+      "bytes": 4371,
+      "size_bytes": 4371
+    },
+    {
+      "path": "studies/rHMed024.json",
+      "sha256": "257ee00d1c6da35ffe475310d449df2fc74c741697ee586c9de27702aa1a7167",
+      "bytes": 4332,
+      "size_bytes": 4332
+    },
+    {
+      "path": "studies/rHMed025.json",
+      "sha256": "0694b71ec72983b9a099042b2bad68278fc758a1224b48feb5f10eda9c7ec60b",
+      "bytes": 4401,
+      "size_bytes": 4401
+    },
+    {
+      "path": "studies/rHMed026.json",
+      "sha256": "97ea0b206387adda7f6896f3652ed26c10125430d598b6cb3e733917e2718b9f",
+      "bytes": 4397,
+      "size_bytes": 4397
+    },
+    {
+      "path": "studies/rHMed027.json",
+      "sha256": "34f45fe19eaafb7129095a97ccc8c547ac0c9b0762b7ecb3c6d92ae80949b711",
+      "bytes": 4783,
+      "size_bytes": 4783
+    },
+    {
+      "path": "studies/rHMed028.json",
+      "sha256": "15fb0214ce214389068eec22d761a0536a7651f6fab29441a69941f10fdd8c7c",
+      "bytes": 4968,
+      "size_bytes": 4968
+    },
+    {
+      "path": "studies/rHMed029.json",
+      "sha256": "87ed02bffddf84db9d2d165aaf038cffb5a42af3054bc7b866f4d8247087ade4",
+      "bytes": 4362,
+      "size_bytes": 4362
+    },
+    {
+      "path": "studies/rHMed030.json",
+      "sha256": "5312ae1affabbeb15958dc303f0416b9cfaa1209e8cfb3d570c3b02a3c0c52bd",
+      "bytes": 5067,
+      "size_bytes": 5067
+    },
+    {
+      "path": "studies/rHMed031.json",
+      "sha256": "bbcf2e344f65e0e95e68ef70ccea045dcf62b3d9972bd7081a6d8fd6cabd98de",
+      "bytes": 4310,
+      "size_bytes": 4310
+    },
+    {
+      "path": "studies/rHMed032.json",
+      "sha256": "5ead89f08ec9d7d03c3794e98cc56634e2a0cf5146ca237431cb4a36e370e8cb",
+      "bytes": 4286,
+      "size_bytes": 4286
+    },
+    {
+      "path": "studies/rHMed033.json",
+      "sha256": "b4051e40f752b2f6036bd27e1db04581b5daac52c0b0b07a697500c421e4b0f8",
+      "bytes": 4889,
+      "size_bytes": 4889
+    },
+    {
+      "path": "studies/rHMed034.json",
+      "sha256": "753ce72aaaeab6b4d4275f375434f1cf588f4a6f21f09d1331b87c424aab246d",
+      "bytes": 4939,
+      "size_bytes": 4939
+    },
+    {
+      "path": "studies/rHMed035.json",
+      "sha256": "b4c84a3d61ef8e4573b9fb326ef7b4023d98fce518d337c8109a858545b3d9a9",
+      "bytes": 4937,
+      "size_bytes": 4937
+    },
+    {
+      "path": "studies/rHMed036.json",
+      "sha256": "5d8f6acfa214e8638c46c1b3759e642eb14d69d4317b215a8e8c75657817e89e",
+      "bytes": 4987,
+      "size_bytes": 4987
+    },
+    {
+      "path": "studies/rHMed037.json",
+      "sha256": "4836640e333203a918cea18ad909ec037f46848fae72e3e73cbc76c53daf42c3",
+      "bytes": 4351,
+      "size_bytes": 4351
+    },
+    {
+      "path": "studies/rHMed038.json",
+      "sha256": "66605444a065c688a5e08d42f8306da457b46d02341a11d8158d2b4fe1054a80",
+      "bytes": 4393,
+      "size_bytes": 4393
+    },
+    {
+      "path": "studies/rHMed039.json",
+      "sha256": "f2535ab306f9e89ad11826008e60eedd94c8f3d8422a566973d846c468b5439b",
+      "bytes": 5003,
+      "size_bytes": 5003
+    },
+    {
+      "path": "studies/rHMed040.json",
+      "sha256": "fcd9fec597e3be16f7484595bb10c9ff4d47fc95bc1c6d00727af82658a1c022",
+      "bytes": 4936,
+      "size_bytes": 4936
+    },
+    {
+      "path": "studies/rHMed041.json",
+      "sha256": "92206e2d7a63d1a6d50016de98e6fece874b113800ca46eee2c2dc6e5e350a8c",
+      "bytes": 4965,
+      "size_bytes": 4965
+    },
+    {
+      "path": "studies/rHMed042.json",
+      "sha256": "e5a39d2802efb2a94d1e9450925933c0229ecc310c4857ac4f6d755d0e8607b9",
+      "bytes": 4311,
+      "size_bytes": 4311
+    },
+    {
+      "path": "studies/rHMed043.json",
+      "sha256": "045d758cc3e5f0a4a54b7362872311076489219dd10e674e539ef259f6dfdf0d",
+      "bytes": 4956,
+      "size_bytes": 4956
+    },
+    {
+      "path": "studies/rHMed044.json",
+      "sha256": "c4f36f9fd0ea5fc1061f64b748eeeaf960441439bc29f4051f2cb667f9e98f5f",
+      "bytes": 4308,
+      "size_bytes": 4308
+    },
+    {
+      "path": "studies/rHMed045.json",
+      "sha256": "22743844234110d43e6da5ed55400cfc001b507d2276606acabcec286d5325cb",
+      "bytes": 4963,
+      "size_bytes": 4963
+    },
+    {
+      "path": "studies/rHMed046.json",
+      "sha256": "06f57445c8e3e7607c4c3ea3708bbb4a86a01e9ccc1905c34d1efbb908ef6735",
+      "bytes": 4641,
+      "size_bytes": 4641
+    },
+    {
+      "path": "studies/rHMed047.json",
+      "sha256": "4f5198ff14473529a2198de8544f892ee3a3a0fffdb0af44fb7290bded9b3135",
+      "bytes": 4999,
+      "size_bytes": 4999
+    },
+    {
+      "path": "studies/rHMed048.json",
+      "sha256": "ddd5f7f655841afb54b74a6ae448f74132357753a0b25e3f7c4f9f8b0bd0f40c",
+      "bytes": 5001,
+      "size_bytes": 5001
+    },
+    {
+      "path": "studies/rHMed049.json",
+      "sha256": "dc4f1195daa8d0167823933c8818bb89e79b878f1f417083ebbcf58d176418bf",
+      "bytes": 4620,
+      "size_bytes": 4620
+    },
+    {
+      "path": "studies/rHMed050.json",
+      "sha256": "133631a7b3474a8731016b50a06c0301448c04b421467341d10261f503ed44ea",
+      "bytes": 4989,
+      "size_bytes": 4989
+    },
+    {
+      "path": "studies/rHMed051.json",
+      "sha256": "193b096fd44126a96926feab66ce15782b6632d0e8126a6a04c3a74750a2bc4f",
+      "bytes": 4336,
+      "size_bytes": 4336
+    },
+    {
+      "path": "studies/rHMed052.json",
+      "sha256": "3c34e950be86f1c689a045c87d100ccab4e5d142081978744b9c95df1d9be566",
+      "bytes": 4578,
+      "size_bytes": 4578
+    },
+    {
+      "path": "studies/rHMed053.json",
+      "sha256": "65371f98308e4d4bdf9f4e8069d75442b2a450b6d08b924295b4e8d080af4bb6",
+      "bytes": 4362,
+      "size_bytes": 4362
+    },
+    {
+      "path": "studies/rHMed054.json",
+      "sha256": "55d5041cbf2419c3187975a44ea97ded63088632b68e7cfc806bbc3dea94ada6",
+      "bytes": 4739,
+      "size_bytes": 4739
+    },
+    {
+      "path": "studies/rHMed055.json",
+      "sha256": "e84d44fa30c7c014439814eb3b1e669e75724fadf2500fbe0b0a6ad5139c36ab",
+      "bytes": 4761,
+      "size_bytes": 4761
+    },
+    {
+      "path": "studies/rHMed056.json",
+      "sha256": "4c78d2aec7abe62850ad18b204d5a1ebc5b26e4e587e480d99baecd3df7b8fef",
+      "bytes": 5006,
+      "size_bytes": 5006
+    },
+    {
+      "path": "studies/rHMed057.json",
+      "sha256": "4691b244b774543e2c59eba6c7b81aed2a9a7857d782e4d329319637f29b6036",
+      "bytes": 4858,
+      "size_bytes": 4858
+    },
+    {
+      "path": "studies/rHMed058.json",
+      "sha256": "6165ce88ff3091221384be481e773ea4f675bb31b52b91953afc9045983238a7",
+      "bytes": 5066,
+      "size_bytes": 5066
+    },
+    {
+      "path": "studies/rHMed059.json",
+      "sha256": "e2eea377e638d465bd8c8f41c37394fec96eaf45f3b3414d5449ede85671f0a7",
+      "bytes": 4845,
+      "size_bytes": 4845
+    },
+    {
+      "path": "studies/rHMed060.json",
+      "sha256": "aa62be44e21a464fa200b5362d871524f0201110f5d377d0080bb4582a4f59dd",
+      "bytes": 4886,
+      "size_bytes": 4886
+    },
+    {
+      "path": "studies/rHMed061.json",
+      "sha256": "a220db588f80d053fe503700fc7695af551d6dc9c292d2d9aa58d9981faa36f8",
+      "bytes": 4344,
+      "size_bytes": 4344
+    },
+    {
+      "path": "studies/rHMed062.json",
+      "sha256": "89e24dbf78c4572603e0ceb625f497874088499f5aef5847eae3a3a667fbd475",
+      "bytes": 4315,
+      "size_bytes": 4315
+    },
+    {
+      "path": "studies/rHMed063.json",
+      "sha256": "c15bb5ad7f75bcd1a2d9cfa19eaa8c978cf18e65edf7be790007e96ddd96cbb5",
+      "bytes": 4328,
+      "size_bytes": 4328
+    },
+    {
+      "path": "studies/rHMed064.json",
+      "sha256": "3681c48cb8e96b1c323050f7937f77f69839b99725aa3e546f7e751d3f32f0e7",
+      "bytes": 4929,
+      "size_bytes": 4929
+    },
+    {
+      "path": "studies/rHMed065.json",
+      "sha256": "289623bbb96c1b9934f1485441ef2eef3c7a04f5ef49b187a368814192d61d94",
+      "bytes": 4852,
+      "size_bytes": 4852
+    },
+    {
+      "path": "studies/rHMed066.json",
+      "sha256": "0ad64101d32010fb66e93f892fdbdb4ac48fda1d200c544998d3bb1a59701645",
+      "bytes": 4304,
+      "size_bytes": 4304
+    },
+    {
+      "path": "studies/rHMed067.json",
+      "sha256": "f6329c92f41bda6ce4eb9f5059d95f5fa7bbb7996795aaae6ec9ed194894621d",
+      "bytes": 4635,
+      "size_bytes": 4635
+    },
+    {
+      "path": "studies/rHMed068.json",
+      "sha256": "ee29973ab96218584cfbbfb19e5636860320690332bcb89f92c6fb88934416f4",
+      "bytes": 5000,
+      "size_bytes": 5000
+    },
+    {
+      "path": "studies/rHMed069.json",
+      "sha256": "af89299041ca1d18fdd1aa3349e16b204511189b1aa9889011ff8c12704c3c9c",
+      "bytes": 4937,
+      "size_bytes": 4937
+    },
+    {
+      "path": "studies/rHMed070.json",
+      "sha256": "50a7d8a871d021566f2472e58729e8551ce35e3153428caafe811763f2f791f9",
+      "bytes": 4297,
+      "size_bytes": 4297
+    },
+    {
+      "path": "studies/rHMed071.json",
+      "sha256": "d9a91d8dc28d82b9bb9871124c68d68b7b0342ad692ada0648db40659f692f17",
+      "bytes": 4600,
+      "size_bytes": 4600
+    },
+    {
+      "path": "studies/rHMed072.json",
+      "sha256": "76d62e455808d9b4d106ffafb2a64432de1fd665abad74f87ace2a6e5c004205",
+      "bytes": 4352,
+      "size_bytes": 4352
+    },
+    {
+      "path": "studies/rHMed073.json",
+      "sha256": "497e98cee402074bfd92295d88f4224f46f4d3c420d974768369020ed996ceee",
+      "bytes": 5003,
+      "size_bytes": 5003
+    },
+    {
+      "path": "studies/rHMed074.json",
+      "sha256": "6e16adf9edd033319492c062f46616805b30776c9b37767d69114c5f3ea321fc",
+      "bytes": 4301,
+      "size_bytes": 4301
+    },
+    {
+      "path": "studies/rHMed075.json",
+      "sha256": "a8c81eb7079cbf82f4e3c11a984c3614f1983ee9daf38534f46e30ff68b076ce",
+      "bytes": 4330,
+      "size_bytes": 4330
+    },
+    {
+      "path": "studies/rHMed076.json",
+      "sha256": "77ca326d8ffe1c42f50b4cc2c93878bff78ab024e3167802c1acc6a6bc4937eb",
+      "bytes": 4291,
+      "size_bytes": 4291
+    },
+    {
+      "path": "studies/rHMed077.json",
+      "sha256": "5e4cce812e00cbf6378b7ffc771b4a6e792329482ece95dfd07c8552201ac89e",
+      "bytes": 4655,
+      "size_bytes": 4655
+    },
+    {
+      "path": "studies/rHMed078.json",
+      "sha256": "a34af7d1278c66aa6889fa96132f3f983082009450b55615730fab87afdfca7f",
+      "bytes": 4291,
+      "size_bytes": 4291
+    },
+    {
+      "path": "studies/rHMed079.json",
+      "sha256": "cd77c24210ed181bd6f2a0f883ff4edf3345f71704337640f2ecd8e5f7a5858d",
+      "bytes": 4926,
+      "size_bytes": 4926
+    },
+    {
+      "path": "studies/rHMed080.json",
+      "sha256": "3b1963e72ff2a9e4584a1527ce38f205c21addaffdc5feb049d822759083997b",
+      "bytes": 4921,
+      "size_bytes": 4921
+    },
+    {
+      "path": "studies/rHMed081.json",
+      "sha256": "acd53075dd1ef4c0b44d6584dfe40b958a9debeb562854134a95f82a81fa3692",
+      "bytes": 4930,
+      "size_bytes": 4930
+    },
+    {
+      "path": "studies/rHMed082.json",
+      "sha256": "438730a768bcc2ca064c8834dabeec8ae11b076be2a7edd209a311789604cad2",
+      "bytes": 4940,
+      "size_bytes": 4940
+    },
+    {
+      "path": "studies/rHMed083.json",
+      "sha256": "70650905d762bcbe6db87c2d892d57d12eb9a223dd2e371c6660ed35c648b1b5",
+      "bytes": 4329,
+      "size_bytes": 4329
+    },
+    {
+      "path": "studies/rHMed084.json",
+      "sha256": "6f53dc1cca2beaf3d0b69855fe311b9908ab1ef5c960044a65f3153a28a6b194",
+      "bytes": 4422,
+      "size_bytes": 4422
+    },
+    {
+      "path": "studies/rHMed085.json",
+      "sha256": "60a9ae9520120dff351473061eab8b5c38f5e6ba9eb2aa97291e01f9e1f819a8",
+      "bytes": 5063,
+      "size_bytes": 5063
+    },
+    {
+      "path": "studies/rHMed086.json",
+      "sha256": "4b869f38648c9075dab7b5fd3da67507afe34b45b8f9a3af25c9ac92145bbfc0",
+      "bytes": 4344,
+      "size_bytes": 4344
+    },
+    {
+      "path": "studies/rHMed087.json",
+      "sha256": "756e37ab656eb2dbb240b5d63d416846500cebde255482ea8a317328ffae2ce7",
+      "bytes": 4952,
+      "size_bytes": 4952
+    },
+    {
+      "path": "studies/rHMed088.json",
+      "sha256": "bd28ec8847cea1d4a1098c85f00b043844776b09606661a068b800255a7f5576",
+      "bytes": 5016,
+      "size_bytes": 5016
+    },
+    {
+      "path": "studies/rHMed089.json",
+      "sha256": "7cd8c023f54b1f7a152652f5c88616c5f6384deedaccdcbfee804eaf4944370e",
+      "bytes": 4971,
+      "size_bytes": 4971
+    },
+    {
+      "path": "studies/rHMed090.json",
+      "sha256": "8dd8b1a2030cde1a6705bbfd2f13f40d13228e77862e32f4e813661caa5b413e",
+      "bytes": 4981,
+      "size_bytes": 4981
+    },
+    {
+      "path": "studies/rHMed091.json",
+      "sha256": "fc5336880097f9ca5a9bf246479776dcd671df94e2146eb98171c9d09cfc8d7d",
+      "bytes": 5073,
+      "size_bytes": 5073
+    },
+    {
+      "path": "studies/rHMed092.json",
+      "sha256": "47bf6c26900a6c00293849a4cad3c03baddcf7307389c182e89303b2d4d61606",
+      "bytes": 4949,
+      "size_bytes": 4949
+    },
+    {
+      "path": "studies/rHMed093.json",
+      "sha256": "80035e8a5df084edff08741c56e218be2412652d6f17d5f8630a5682df96b884",
+      "bytes": 5103,
+      "size_bytes": 5103
+    },
+    {
+      "path": "studies/rHMed094.json",
+      "sha256": "fd2bf6d87ceec05f65398c26133e71166fc29a35fba232822899299c6d275ede",
+      "bytes": 5056,
+      "size_bytes": 5056
+    },
+    {
+      "path": "studies/rHMed095.json",
+      "sha256": "58a8d041714c6b69f033c4bdb66141559a402c57f3b0680751a3f9373dc26f76",
+      "bytes": 5086,
+      "size_bytes": 5086
+    },
+    {
+      "path": "studies/rHMed096.json",
+      "sha256": "b2ce7bd2eb50c2bc200ce4d68011934d0c7c1fa5c1a8978a8dc563798f2994bf",
+      "bytes": 5094,
+      "size_bytes": 5094
+    },
+    {
+      "path": "studies/rHMed097.json",
+      "sha256": "a5b96af73c43e2075e1b67823ff3c5df4ca3495630787d3206d1a0315afe79e3",
+      "bytes": 5113,
+      "size_bytes": 5113
+    },
+    {
+      "path": "studies/rHMed098.json",
+      "sha256": "c469f400015484ffd822d6189cc17c48436622b414cfff113f8df566fdc6b93e",
+      "bytes": 5068,
+      "size_bytes": 5068
+    },
+    {
+      "path": "studies/rHMed099.json",
+      "sha256": "f9309fc9f5dfb69d9669703e3d513db41a1bb704407e810f9295e0ce01e4f80e",
+      "bytes": 5132,
+      "size_bytes": 5132
+    },
+    {
+      "path": "studies/rHMed100.json",
+      "sha256": "f0278b020f25c9c1f28f732827a202bf1b0c2dcbbfeac6b398126192a1abeaed",
+      "bytes": 5068,
+      "size_bytes": 5068
+    }
+  ]
+}

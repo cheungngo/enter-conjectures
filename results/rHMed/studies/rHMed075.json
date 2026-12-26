@@ -1,0 +1,143 @@
+{
+  "study_id": "rHMed075",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "H",
+  "track_name": "Respiratory, Antiviral (`OAS1`\u2013RNase L\u2013`RTCB`), Innate Immunity & Cancer\u2013Viral Restriction",
+  "title": "*Echinacea purpurea* (+ Papaya) & *Monarda* (Bee Balm) Innate-Immune `TLR4`/`CB2` Activation vs. Autoimmune Flare Risk",
+  "reddit_anchors": "`1rp494z`, `1rbf67x`: *Echinacea + papaya?*, *Bee balm*, *boost immunity*",
+  "enter_conjectures_links": "`BRIDGE-003`, `BRIDGE-011`; Suites `CONN03B`, `109F`",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "TLR4",
+    "CNR2",
+    "NFKB1",
+    "FLG",
+    "IL4R",
+    "IL13"
+  ],
+  "herbs_analyzed": [
+    "echinacea"
+  ],
+  "phytochemicals_analyzed": [
+    "artemisinin",
+    "carvacrol"
+  ],
+  "primary_p_value": 9.499790346924778e-15,
+  "n_gtex_eqtl_rows": 1000,
+  "n_gtex_sqtl_rows": 150,
+  "n_gtex_expressed_genes": 6,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 2,
+    "enter_core_pareto_phytos": [
+      "artemisinin"
+    ],
+    "enter_core_deattenuated_r": 0.2958,
+    "cgr_signflip_p": 0.0625,
+    "cgr_tost_equivalent": false,
+    "cgr_donor_ci_low": -1.4273,
+    "cgr_donor_ci_high": -0.1532,
+    "enter_cell_weighted_coverage": 1.0,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": -0.9686,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.25,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 128.66,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 5.0,
+    "enter_twas_eqtl_acat_p": null,
+    "enter_twas_sqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 150,
+    "enter_ldsc_chr_domains": {
+      "TLR4": "chr9:AUTOSOMAL",
+      "CNR2": "chr1:AUTOSOMAL",
+      "NFKB1": "chr4:AUTOSOMAL",
+      "FLG": "chr1:AUTOSOMAL",
+      "IL4R": "chr16:AUTOSOMAL",
+      "IL13": "chr5:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 1.2787948477921418e-10,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 34.221,
+    "enter_prs_tv_bound": 0.3033,
+    "open_targets": {
+      "TLR4": {
+        "top_score": 0.5296,
+        "n_diseases": 2457,
+        "n_safety_liabilities": 1,
+        "top_disease": "major depressive disorder"
+      },
+      "CNR2": {
+        "top_score": 0.2137,
+        "n_diseases": 757,
+        "n_safety_liabilities": 5,
+        "top_disease": "neurodegenerative disease"
+      },
+      "NFKB1": {
+        "top_score": 0.7373,
+        "n_diseases": 2820,
+        "n_safety_liabilities": 1,
+        "top_disease": "common variable immunodeficiency"
+      },
+      "FLG": {
+        "top_score": 0.8362,
+        "n_diseases": 870,
+        "n_safety_liabilities": 0,
+        "top_disease": "atopic eczema"
+      },
+      "IL4R": {
+        "top_score": 0.745,
+        "n_diseases": 736,
+        "n_safety_liabilities": 0,
+        "top_disease": "asthma"
+      },
+      "IL13": {
+        "top_score": 0.747,
+        "n_diseases": 1368,
+        "n_safety_liabilities": 1,
+        "top_disease": "atopic eczema"
+      }
+    },
+    "mean_ot_genetic_score": 0.6348,
+    "pharmacovigilance_and_trials": {
+      "echinacea": {
+        "caers_total": 91,
+        "caers_hosp": 35,
+        "caers_death": 1,
+        "faers_any_role": 1876,
+        "faers_true_ps_rate": 0.03,
+        "faers_bystander_inflation": 33.21,
+        "ctgov_total_trials": 42,
+        "ctgov_results_rate": 0.119
+      }
+    },
+    "mitocarta3_overlap_genes": []
+  },
+  "global_bh_q_value": 7.916491955770648e-14
+}

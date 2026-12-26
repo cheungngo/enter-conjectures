@@ -1,0 +1,165 @@
+{
+  "study_id": "rHMed088",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "I",
+  "track_name": "Dermatology, Atopic Dermatitis (`103E`), AD\u2013AK\u2013cSCC Continuum (`109E`) & Wound Healing",
+  "title": "Winter Xerosis, Cheilitis & Skin Aging (`ODC1`/`LMNA`/`TPE_OLD`) Modulation by Botanical Lipid Emollients & Polyphenols",
+  "reddit_anchors": "`1kjfonh`, `1lxwm0q`: *Winter and dry lips*",
+  "enter_conjectures_links": "`BRIDGE-018`, `HYP-EC-0043` (`SIRT5 <-> LMNA`); Suites `108Ev`, `103E`",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "LMNA",
+    "ODC1",
+    "FLG",
+    "SIRT5",
+    "FOXRED2",
+    "TXNDC16"
+  ],
+  "herbs_analyzed": [
+    "ginseng",
+    "rhodiola",
+    "cordyceps"
+  ],
+  "phytochemicals_analyzed": [
+    "luteolin",
+    "hyperforin"
+  ],
+  "primary_p_value": 3.34558116131468e-14,
+  "n_gtex_eqtl_rows": 1343,
+  "n_gtex_sqtl_rows": 153,
+  "n_gtex_expressed_genes": 6,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 2,
+    "enter_core_pareto_phytos": [],
+    "enter_core_deattenuated_r": 0.5093,
+    "cgr_signflip_p": 0.15625,
+    "cgr_tost_equivalent": false,
+    "cgr_donor_ci_low": -1.6999,
+    "cgr_donor_ci_high": -0.0158,
+    "enter_cell_weighted_coverage": 1.0,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": -0.9036,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.18,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 218.42,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 4.0,
+    "enter_twas_eqtl_acat_p": null,
+    "enter_twas_sqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 153,
+    "enter_ldsc_chr_domains": {
+      "LMNA": "chr1:AUTOSOMAL",
+      "ODC1": "chr2:AUTOSOMAL",
+      "FLG": "chr1:AUTOSOMAL",
+      "SIRT5": "chr6:AUTOSOMAL",
+      "FOXRED2": "chr22:AUTOSOMAL",
+      "TXNDC16": "chr14:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 2.6700863742235015e-14,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 90.295,
+    "enter_prs_tv_bound": 0.4245,
+    "open_targets": {
+      "LMNA": {
+        "top_score": 0.8586,
+        "n_diseases": 5423,
+        "n_safety_liabilities": 0,
+        "top_disease": "dilated cardiomyopathy"
+      },
+      "ODC1": {
+        "top_score": 0.7395,
+        "n_diseases": 506,
+        "n_safety_liabilities": 0,
+        "top_disease": "neurodevelopmental disorder with alopecia and brain abnormalities"
+      },
+      "FLG": {
+        "top_score": 0.8362,
+        "n_diseases": 870,
+        "n_safety_liabilities": 0,
+        "top_disease": "atopic eczema"
+      },
+      "SIRT5": {
+        "top_score": 0.1968,
+        "n_diseases": 473,
+        "n_safety_liabilities": 0,
+        "top_disease": "sleep apnea syndrome"
+      },
+      "FOXRED2": {
+        "top_score": 0.2734,
+        "n_diseases": 35,
+        "n_safety_liabilities": 0,
+        "top_disease": "Alzheimer disease"
+      },
+      "TXNDC16": {
+        "top_score": 0.0439,
+        "n_diseases": 53,
+        "n_safety_liabilities": 0,
+        "top_disease": "Obesity due to MC3R deficiency"
+      }
+    },
+    "mean_ot_genetic_score": 0.4914,
+    "pharmacovigilance_and_trials": {
+      "ginseng": {
+        "caers_total": 206,
+        "caers_hosp": 62,
+        "caers_death": 2,
+        "faers_any_role": 0,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 228,
+        "ctgov_results_rate": 0.1
+      },
+      "rhodiola": {
+        "caers_total": 65,
+        "caers_hosp": 19,
+        "caers_death": 2,
+        "faers_any_role": 191,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 44,
+        "ctgov_results_rate": 0.0455
+      },
+      "cordyceps": {
+        "caers_total": 38,
+        "caers_hosp": 15,
+        "caers_death": 0,
+        "faers_any_role": "bot_MISS",
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 36,
+        "ctgov_results_rate": 0.0
+      }
+    },
+    "mitocarta3_overlap_genes": [
+      "SIRT5"
+    ]
+  },
+  "global_bh_q_value": 2.389700829510486e-13
+}

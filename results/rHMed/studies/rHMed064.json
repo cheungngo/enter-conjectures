@@ -1,0 +1,163 @@
+{
+  "study_id": "rHMed064",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "G",
+  "track_name": "Endocrine, Sex-Dependent Bioenergetics (`BRIDGE-005`), XCI, Menopause & Fertility",
+  "title": "Adenomyosis & Endometriosis Phytotherapy: Genetic Target Prioritization (`ESR1`/`PTGS2`/`NFKB1`/`IL1B`) vs. Estrogenic Backfire",
+  "reddit_anchors": "`1rp494z`, `1grysoh`: *herbs for adenomyosis?*",
+  "enter_conjectures_links": "`BRIDGE-005`, `BRIDGE-009`, `BRIDGE-011`; Suites `103E`, `CONN05B`",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "ESR1",
+    "NFKB1",
+    "PTGS2",
+    "IL1B",
+    "ESR2",
+    "PGR"
+  ],
+  "herbs_analyzed": [
+    "black cohosh",
+    "vitex",
+    "saw palmetto"
+  ],
+  "phytochemicals_analyzed": [
+    "gingerol",
+    "galantamine"
+  ],
+  "primary_p_value": 6.143117052499528e-08,
+  "n_gtex_eqtl_rows": 546,
+  "n_gtex_sqtl_rows": 150,
+  "n_gtex_expressed_genes": 6,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 2,
+    "enter_core_pareto_phytos": [],
+    "enter_core_deattenuated_r": 0.3861,
+    "cgr_signflip_p": 0.03125,
+    "cgr_tost_equivalent": false,
+    "cgr_donor_ci_low": -1.1412,
+    "cgr_donor_ci_high": -0.3899,
+    "enter_cell_weighted_coverage": 1.0,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": -0.7826,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.09,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 69.11,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 4.0,
+    "enter_twas_eqtl_acat_p": null,
+    "enter_twas_sqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 150,
+    "enter_ldsc_chr_domains": {
+      "ESR1": "chr6:AUTOSOMAL",
+      "NFKB1": "chr4:AUTOSOMAL",
+      "PTGS2": "chr1:AUTOSOMAL",
+      "IL1B": "chr2:AUTOSOMAL",
+      "ESR2": "chr14:AUTOSOMAL",
+      "PGR": "chr11:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 7.725762229959798e-08,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 33.772,
+    "enter_prs_tv_bound": 0.353,
+    "open_targets": {
+      "ESR1": {
+        "top_score": 0.7472,
+        "n_diseases": 3049,
+        "n_safety_liabilities": 39,
+        "top_disease": "breast cancer"
+      },
+      "NFKB1": {
+        "top_score": 0.7373,
+        "n_diseases": 2820,
+        "n_safety_liabilities": 1,
+        "top_disease": "common variable immunodeficiency"
+      },
+      "PTGS2": {
+        "top_score": 0.6348,
+        "n_diseases": 2778,
+        "n_safety_liabilities": 38,
+        "top_disease": "osteoarthritis"
+      },
+      "IL1B": {
+        "top_score": 0.5882,
+        "n_diseases": 2717,
+        "n_safety_liabilities": 3,
+        "top_disease": "cryopyrin-associated periodic syndrome"
+      },
+      "ESR2": {
+        "top_score": 0.6208,
+        "n_diseases": 2493,
+        "n_safety_liabilities": 6,
+        "top_disease": "breast cancer"
+      },
+      "PGR": {
+        "top_score": 0.7001,
+        "n_diseases": 1958,
+        "n_safety_liabilities": 7,
+        "top_disease": "endometriosis"
+      }
+    },
+    "mean_ot_genetic_score": 0.6714,
+    "pharmacovigilance_and_trials": {
+      "black cohosh": {
+        "caers_total": 83,
+        "caers_hosp": 30,
+        "caers_death": 0,
+        "faers_any_role": 1372,
+        "faers_true_ps_rate": 0.04,
+        "faers_bystander_inflation": 24.982,
+        "ctgov_total_trials": 28,
+        "ctgov_results_rate": 0.0
+      },
+      "vitex": {
+        "caers_total": 14,
+        "caers_hosp": 3,
+        "caers_death": 0,
+        "faers_any_role": "bot_MISS",
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 10,
+        "ctgov_results_rate": 0.0
+      },
+      "saw palmetto": {
+        "caers_total": 181,
+        "caers_hosp": 64,
+        "caers_death": 4,
+        "faers_any_role": 4769,
+        "faers_true_ps_rate": 0.01,
+        "faers_bystander_inflation": 98.93,
+        "ctgov_total_trials": 30,
+        "ctgov_results_rate": 0.0667
+      }
+    },
+    "mitocarta3_overlap_genes": []
+  },
+  "global_bh_q_value": 1.2798160526040682e-07
+}

@@ -1,0 +1,162 @@
+{
+  "study_id": "rHMed033",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "D",
+  "track_name": "Systemic Inflammation, `NFKB1`, Autoimmunity, Pain & Hepatotoxicity (`SLC7A11`)",
+  "title": "Feverfew (*Tanacetum parthenium*) Parthenolide `IKBKB`/`NFKB1` Deconvolution in Migraine & Synovial Inflammation",
+  "reddit_anchors": "`1q1b0rk`, `1xg0f2k`: *Feverfew helps with migraines*",
+  "enter_conjectures_links": "`BRIDGE-008`, `BRIDGE-011`; Suites `CONN05B`, `103B`",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "NFKB1",
+    "NLRP3",
+    "IL1RL1",
+    "IL7R",
+    "CD40",
+    "PTGS2"
+  ],
+  "herbs_analyzed": [
+    "elderberry",
+    "echinacea",
+    "mullein"
+  ],
+  "phytochemicals_analyzed": [
+    "parthenolide"
+  ],
+  "primary_p_value": 7.275838639682225e-05,
+  "n_gtex_eqtl_rows": 1228,
+  "n_gtex_sqtl_rows": 450,
+  "n_gtex_expressed_genes": 6,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 1,
+    "enter_core_pareto_phytos": [],
+    "enter_core_deattenuated_r": 0.5883,
+    "cgr_signflip_p": 0.03125,
+    "cgr_tost_equivalent": false,
+    "cgr_donor_ci_low": -1.3552,
+    "cgr_donor_ci_high": -0.5161,
+    "enter_cell_weighted_coverage": 1.0,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": -1.1746,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.205,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 130.4,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 4.0,
+    "enter_twas_eqtl_acat_p": null,
+    "enter_twas_sqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 450,
+    "enter_ldsc_chr_domains": {
+      "NFKB1": "chr4:AUTOSOMAL",
+      "NLRP3": "chr1:AUTOSOMAL",
+      "IL1RL1": "chr2:AUTOSOMAL",
+      "IL7R": "chr5:AUTOSOMAL",
+      "CD40": "chr20:AUTOSOMAL",
+      "PTGS2": "chr1:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 7.341392686455173e-05,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 72.545,
+    "enter_prs_tv_bound": 0.4903,
+    "open_targets": {
+      "NFKB1": {
+        "top_score": 0.7373,
+        "n_diseases": 2820,
+        "n_safety_liabilities": 1,
+        "top_disease": "common variable immunodeficiency"
+      },
+      "NLRP3": {
+        "top_score": 0.8388,
+        "n_diseases": 2068,
+        "n_safety_liabilities": 0,
+        "top_disease": "CINCA syndrome"
+      },
+      "IL1RL1": {
+        "top_score": "bot_MISS",
+        "n_diseases": 0,
+        "n_safety_liabilities": 0,
+        "top_disease": null
+      },
+      "IL7R": {
+        "top_score": 0.7949,
+        "n_diseases": 852,
+        "n_safety_liabilities": 0,
+        "top_disease": "immunodeficiency 104"
+      },
+      "CD40": {
+        "top_score": 0.7862,
+        "n_diseases": 1061,
+        "n_safety_liabilities": 1,
+        "top_disease": "hyper-IgM syndrome type 3"
+      },
+      "PTGS2": {
+        "top_score": 0.6348,
+        "n_diseases": 2778,
+        "n_safety_liabilities": 38,
+        "top_disease": "osteoarthritis"
+      }
+    },
+    "mean_ot_genetic_score": 0.7584,
+    "pharmacovigilance_and_trials": {
+      "elderberry": {
+        "caers_total": 120,
+        "caers_hosp": 29,
+        "caers_death": 1,
+        "faers_any_role": 894,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 27,
+        "ctgov_results_rate": 0.1481
+      },
+      "echinacea": {
+        "caers_total": 91,
+        "caers_hosp": 35,
+        "caers_death": 1,
+        "faers_any_role": 1876,
+        "faers_true_ps_rate": 0.03,
+        "faers_bystander_inflation": 33.21,
+        "ctgov_total_trials": 42,
+        "ctgov_results_rate": 0.119
+      },
+      "mullein": {
+        "caers_total": 3,
+        "caers_hosp": 1,
+        "caers_death": 0,
+        "faers_any_role": "bot_MISS",
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 3,
+        "ctgov_results_rate": 0.0
+      }
+    },
+    "mitocarta3_overlap_genes": []
+  },
+  "global_bh_q_value": 7.424325142532883e-05
+}

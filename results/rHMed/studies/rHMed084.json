@@ -1,0 +1,142 @@
+{
+  "study_id": "rHMed084",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "I",
+  "track_name": "Dermatology, Atopic Dermatitis (`103E`), AD\u2013AK\u2013cSCC Continuum (`109E`) & Wound Healing",
+  "title": "Stinging Nettle (*Urtica dioica*) + Raw Honey Histamine (`HRH1`) & `NFKB1` Allergic-Inflammation Modulation",
+  "reddit_anchors": "`1rolzzv`, `1jdokf9`: *Stinging nettle and raw honey: a simple forest pairing*",
+  "enter_conjectures_links": "`BRIDGE-011`, `BRIDGE-003`; Suites `103E`, `CONN05B`",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "NFKB1",
+    "FOXRED2",
+    "TXNDC16",
+    "PDE4C",
+    "HDAC1",
+    "CCDC71L"
+  ],
+  "herbs_analyzed": [
+    "nettle"
+  ],
+  "phytochemicals_analyzed": [
+    "quercetin"
+  ],
+  "primary_p_value": 7.275838639682225e-05,
+  "n_gtex_eqtl_rows": 1107,
+  "n_gtex_sqtl_rows": 150,
+  "n_gtex_expressed_genes": 5,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 1,
+    "enter_core_pareto_phytos": [],
+    "enter_core_deattenuated_r": 0.6494,
+    "cgr_signflip_p": 0.1875,
+    "cgr_tost_equivalent": false,
+    "cgr_donor_ci_low": -1.4893,
+    "cgr_donor_ci_high": -0.0894,
+    "enter_cell_weighted_coverage": 0.8333,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": -0.9858,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.595,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 134.35,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 3.0,
+    "enter_twas_eqtl_acat_p": null,
+    "enter_twas_sqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 150,
+    "enter_ldsc_chr_domains": {
+      "NFKB1": "chr4:AUTOSOMAL",
+      "FOXRED2": "chr22:AUTOSOMAL",
+      "TXNDC16": "chr14:AUTOSOMAL",
+      "PDE4C": "chr19:AUTOSOMAL",
+      "HDAC1": "chr1:AUTOSOMAL",
+      "CCDC71L": "chr7:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 7.341392686455173e-05,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 56.331,
+    "enter_prs_tv_bound": 0.5,
+    "open_targets": {
+      "NFKB1": {
+        "top_score": 0.7373,
+        "n_diseases": 2820,
+        "n_safety_liabilities": 1,
+        "top_disease": "common variable immunodeficiency"
+      },
+      "FOXRED2": {
+        "top_score": 0.2734,
+        "n_diseases": 35,
+        "n_safety_liabilities": 0,
+        "top_disease": "Alzheimer disease"
+      },
+      "TXNDC16": {
+        "top_score": 0.0439,
+        "n_diseases": 53,
+        "n_safety_liabilities": 0,
+        "top_disease": "Obesity due to MC3R deficiency"
+      },
+      "PDE4C": {
+        "top_score": 0.2921,
+        "n_diseases": 67,
+        "n_safety_liabilities": 0,
+        "top_disease": "neurodegenerative disease"
+      },
+      "HDAC1": {
+        "top_score": 0.5732,
+        "n_diseases": 768,
+        "n_safety_liabilities": 5,
+        "top_disease": "neoplasm"
+      },
+      "CCDC71L": {
+        "top_score": 0.4992,
+        "n_diseases": 67,
+        "n_safety_liabilities": 0,
+        "top_disease": "neurodegenerative disease"
+      }
+    },
+    "mean_ot_genetic_score": 0.4032,
+    "pharmacovigilance_and_trials": {
+      "nettle": {
+        "caers_total": 14,
+        "caers_hosp": 4,
+        "caers_death": 0,
+        "faers_any_role": "bot_MISS",
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 18,
+        "ctgov_results_rate": 0.0556
+      }
+    },
+    "mitocarta3_overlap_genes": [],
+    "anage_mammalia_n": 1029,
+    "anage_mammalia_median_max_longevity_yrs": 17.0
+  },
+  "global_bh_q_value": 7.424325142532883e-05
+}

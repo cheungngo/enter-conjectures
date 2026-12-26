@@ -1,20 +1,22 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene UNC13A converges across 6 suites (7 studies)
+# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene STMN2 converges across 9 suites (9 studies)
 
-- **Source Connection:** `CONN-00051` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.46` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00048` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.67` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:UNC13A across 6 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:STMN2 across 9 suites.
 
 ## Supporting Studies
+- `110DvC` (110D)
 - `110EvAA` (110E)
+- `110FvJ` (110F)
 - `110HvK` (110H)
-- `110HvT` (110H)
 - `CONN04BvA` (CONN04B)
 - `CONN04vB` (CONN04)
+- `REV002CvW` (REV002C)
 - `rBH052` (rBH)
-- `rSup045` (rSup)
+- `rHMed012` (rHMed)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

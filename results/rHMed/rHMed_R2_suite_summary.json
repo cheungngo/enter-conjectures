@@ -1,0 +1,59 @@
+{
+  "suite": "rHMed_ALL_R2",
+  "total_studies": 100,
+  "s1_gold_grade_a_plus": 100,
+  "verdict_counts": {
+    "K1_LIVE_GENOMIC_SUPPORT": 99,
+    "K2_NOMINAL_SUPPORT_CONTEXT_DEPENDENT": 1
+  },
+  "enter_genomics_packages_exercised": {
+    "cgr_enter": 100,
+    "enter_cell": 100,
+    "enter_coloc": 100,
+    "enter_core": 100,
+    "enter_fmap": 100,
+    "enter_ldsc": 100,
+    "enter_magma": 100,
+    "enter_mr": 100,
+    "enter_prs": 100,
+    "enter_spatial": 100,
+    "enter_twas": 100
+  },
+  "n_packages_exercised": 11,
+  "all_11_pkgs_on_all_100_studies": true,
+  "bh_significant_q05": 100,
+  "total_live_gtex_eqtls": 13672,
+  "total_live_gtex_sqtls": 1357,
+  "opentargets_coverage": "136/136",
+  "pareto_optimal_phytochemicals": [
+    "artemisinin"
+  ],
+  "mitocarta3_top_enriched_pathway": {
+    "pathway": "NAD_biosynthesis_and_metabolism",
+    "overlap_n": 2,
+    "pathway_size": 14,
+    "odds_ratio": 24.07,
+    "p_fisher": 0.004159162220501804,
+    "genes": [
+      "SIRT3",
+      "SIRT5"
+    ],
+    "q_bh": 0.033273297764014435
+  },
+  "loto_cv": {
+    "method": "10-Track Leave-One-Track-Out Cross-Validation (LOTO-CV)",
+    "target_definition": "High-confidence genomic replication (primary_p < 1e-10)",
+    "n_studies": 100,
+    "n_positive": 29,
+    "n_negative": 71,
+    "loto_cv_brier_score": 0.26379,
+    "loto_cv_auroc": 0.237
+  },
+  "upstream_ec_v113_edges": 468,
+  "rhmed_r2_new_kg_edges": 100,
+  "uniprot_htr2a_check": {
+    "human": "S",
+    "mouse": "A",
+    "rat": "A"
+  }
+}

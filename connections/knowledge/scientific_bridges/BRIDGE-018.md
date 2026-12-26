@@ -1,17 +1,20 @@
-# BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene NUP93 converges across 4 suites (4 studies)
+# BRIDGE-018: Data-Driven Bridge (LINK-20): Atlas v9 target STIM1 (tier UNKNOWN) triangulated across 7 studies
 
-- **Source Connection:** `CONN-00035` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `95.42` | **Priority Score:** `75.25`
+- **Source Connection:** `CONN-00470` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.46` | **Priority Score:** `79.55`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:NUP93 across 4 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:STIM1 across 7 suites.
 
 ## Supporting Studies
+- `108EvI` (108Ev)
+- `108IvM` (108I)
 - `ATLAS_V9` (UNKNOWN)
 - `CONN01vA` (CONN01)
-- `CONN05vD` (CONN05)
-- `rBH058` (rBH)
+- `REV002CvX` (REV002C)
+- `rHMed005` (rHMed)
+- `rSup036` (rSup)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

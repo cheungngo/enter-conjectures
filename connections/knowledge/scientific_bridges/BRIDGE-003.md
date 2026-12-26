@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 43 across 27 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 109F, 110A, 110B)
+- **Matched Live Studies:** 51 across 28 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 109F, 110A, 110B)
 
 ## Summary
 Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic autoimmunity with microglial activation and neuroinflammatory cascades in neurodegenerative suites.
@@ -21,7 +21,7 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `CONN05vC` (CONN05, rigor=S1_GOLD/100.0, finding=A+): Testing LINK-19 NFKB1 <-> CCDC71L (AA=3.55): Arterial Inflammation vs VSMC Remodeling
 - `CONN07AvI` (CONN07A, rigor=S1_GOLD/100.0, finding=A+): CD40-OXPHOS Transcriptional Coupling Across Human Cerebral Endothelial Cells, Pericytes, Microvessels and Microglia
 - `rBH037` (rBH, rigor=S1_GOLD/100.0, finding=A+): Hyperbaric Oxygen (HBOT) & Hypoxia (VHL-LIMD1-HIF1A) vs. OAS-RNase L Innate-Immune & Epigenetic Stress
-- `rSup028` (rSup, rigor=S1_GOLD/100.0, finding=A+): Sorted Human Myeloid scRNA & Macrophage SuSiE + Bryois Brain Microglia Cis-eQTL Triangulation
+- `rHMed018` (rHMed, rigor=S1_GOLD/100.0, finding=A+): Tinnitus Auditory–Cortical Neuroinflammation & Microvascular Phytotherapy (*Ginkgo*, *Boswellia*, *Salvia*, Ginger)
 
 ## Contradictory / Opposing Evidence
 - `TENS-0058`
@@ -29,7 +29,7 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `TENS-0105`
 
 ## Missing Evidence & Bottlenecks
-- 9 matched studies carry bot_MISS tokens requiring primary artifact resolution
+- 4 matched studies carry bot_MISS tokens requiring primary artifact resolution
 
 ## Alternative Explanations
 - MHC/HLA locus LD complexity confounding nearby immune gene signals

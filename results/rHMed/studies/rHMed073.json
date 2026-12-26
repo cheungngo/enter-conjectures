@@ -1,0 +1,163 @@
+{
+  "study_id": "rHMed073",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "H",
+  "track_name": "Respiratory, Antiviral (`OAS1`\u2013RNase L\u2013`RTCB`), Innate Immunity & Cancer\u2013Viral Restriction",
+  "title": "Turkey Tail (*Trametes versicolor* PSK/PSP) & Ivan Chai (*Chamaenerion*) on `SENESCENCE <-> IL7R` / `PDCD1` Immune Checkpoints",
+  "reddit_anchors": "`1rbf67x`, `1wmhrdf`: *Turkey tail & Ivan chai tea*",
+  "enter_conjectures_links": "`BRIDGE-007`, `HYP-EC-0048` (`SENESCENCE <-> IL7R`, AA=3.56), `HYP-EC-0049` (`PDCD1`, AA=2.91); `108BvD`, `109B`",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "IL7R",
+    "PDCD1",
+    "FLG",
+    "IL4R",
+    "IL13",
+    "KRT14"
+  ],
+  "herbs_analyzed": [
+    "chamomile",
+    "lavender",
+    "nettle"
+  ],
+  "phytochemicals_analyzed": [
+    "ephedrine",
+    "honokiol"
+  ],
+  "primary_p_value": 3.613971915165015e-05,
+  "n_gtex_eqtl_rows": 1000,
+  "n_gtex_sqtl_rows": 150,
+  "n_gtex_expressed_genes": 6,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 2,
+    "enter_core_pareto_phytos": [],
+    "enter_core_deattenuated_r": 0.2727,
+    "cgr_signflip_p": 0.0625,
+    "cgr_tost_equivalent": false,
+    "cgr_donor_ci_low": -1.2647,
+    "cgr_donor_ci_high": -0.2178,
+    "enter_cell_weighted_coverage": 1.0,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": -1.1457,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.585,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 128.66,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 5.0,
+    "enter_twas_eqtl_acat_p": null,
+    "enter_twas_sqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 150,
+    "enter_ldsc_chr_domains": {
+      "IL7R": "chr5:AUTOSOMAL",
+      "PDCD1": "chr2:AUTOSOMAL",
+      "FLG": "chr1:AUTOSOMAL",
+      "IL4R": "chr16:AUTOSOMAL",
+      "IL13": "chr5:AUTOSOMAL",
+      "KRT14": "chr17:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 3.3570604549448824e-05,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 39.023,
+    "enter_prs_tv_bound": 0.2498,
+    "open_targets": {
+      "IL7R": {
+        "top_score": 0.7949,
+        "n_diseases": 852,
+        "n_safety_liabilities": 0,
+        "top_disease": "immunodeficiency 104"
+      },
+      "PDCD1": {
+        "top_score": 0.6282,
+        "n_diseases": 2030,
+        "n_safety_liabilities": 0,
+        "top_disease": "non-small cell lung carcinoma"
+      },
+      "FLG": {
+        "top_score": 0.8362,
+        "n_diseases": 870,
+        "n_safety_liabilities": 0,
+        "top_disease": "atopic eczema"
+      },
+      "IL4R": {
+        "top_score": 0.745,
+        "n_diseases": 736,
+        "n_safety_liabilities": 0,
+        "top_disease": "asthma"
+      },
+      "IL13": {
+        "top_score": 0.747,
+        "n_diseases": 1368,
+        "n_safety_liabilities": 1,
+        "top_disease": "atopic eczema"
+      },
+      "KRT14": {
+        "top_score": 0.8226,
+        "n_diseases": 1571,
+        "n_safety_liabilities": 0,
+        "top_disease": "epidermolysis bullosa simplex 1A, generalized severe"
+      }
+    },
+    "mean_ot_genetic_score": 0.7623,
+    "pharmacovigilance_and_trials": {
+      "chamomile": {
+        "caers_total": 32,
+        "caers_hosp": 5,
+        "caers_death": 0,
+        "faers_any_role": 0,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 70,
+        "ctgov_results_rate": 0.0714
+      },
+      "lavender": {
+        "caers_total": 170,
+        "caers_hosp": 7,
+        "caers_death": 0,
+        "faers_any_role": 326,
+        "faers_true_ps_rate": 0.13,
+        "faers_bystander_inflation": 7.409,
+        "ctgov_total_trials": 264,
+        "ctgov_results_rate": 0.05
+      },
+      "nettle": {
+        "caers_total": 14,
+        "caers_hosp": 4,
+        "caers_death": 0,
+        "faers_any_role": "bot_MISS",
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 18,
+        "ctgov_results_rate": 0.0556
+      }
+    },
+    "mitocarta3_overlap_genes": []
+  },
+  "global_bh_q_value": 4.01552435018335e-05
+}

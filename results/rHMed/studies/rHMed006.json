@@ -1,0 +1,143 @@
+{
+  "study_id": "rHMed006",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "A",
+  "track_name": "Nervines, Sleep, Anxiety & GABA\u2013Glutamate\u2013ER $\\text{Ca}^{2+}$ Homeostasis",
+  "title": "Kava (*Piper methysticum*) Kavalactone Multi-Target `GABRA`/`SLC6A2` Pharmacology vs. `CYP2D6`/`UGT` Hepatotoxicity Firewall",
+  "reddit_anchors": "`1p0tvhs`, `1yqcmfm`: Kava brand recommendations & anxiolysis",
+  "enter_conjectures_links": "`BRIDGE-004`, `BRIDGE-010`; Suites `102D`, `rDrugN015`",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "CYP2D6",
+    "NFE2L2",
+    "ABAT",
+    "GABRA1",
+    "GABRA2",
+    "SLC12A5"
+  ],
+  "herbs_analyzed": [
+    "kava"
+  ],
+  "phytochemicals_analyzed": [
+    "berberine",
+    "withaferin A"
+  ],
+  "primary_p_value": 1.1871118235836729e-05,
+  "n_gtex_eqtl_rows": 1289,
+  "n_gtex_sqtl_rows": 300,
+  "n_gtex_expressed_genes": 6,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 2,
+    "enter_core_pareto_phytos": [],
+    "enter_core_deattenuated_r": 0.3365,
+    "cgr_signflip_p": 0.34375,
+    "cgr_tost_equivalent": false,
+    "cgr_donor_ci_low": -0.3582,
+    "cgr_donor_ci_high": 1.9938,
+    "enter_cell_weighted_coverage": 1.0,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": 0.8592,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.515,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 56.55,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 4.0,
+    "enter_twas_eqtl_acat_p": null,
+    "enter_twas_sqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 300,
+    "enter_ldsc_chr_domains": {
+      "CYP2D6": "chr22:AUTOSOMAL",
+      "NFE2L2": "chr2:AUTOSOMAL",
+      "ABAT": "chr16:AUTOSOMAL",
+      "GABRA1": "chr5:AUTOSOMAL",
+      "GABRA2": "chr4:AUTOSOMAL",
+      "SLC12A5": "chr20:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 1.53095538779624e-05,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 246.507,
+    "enter_prs_tv_bound": 0.3556,
+    "open_targets": {
+      "CYP2D6": {
+        "top_score": 0.5456,
+        "n_diseases": 595,
+        "n_safety_liabilities": 16,
+        "top_disease": "response to tramadol"
+      },
+      "NFE2L2": {
+        "top_score": 0.7657,
+        "n_diseases": 2262,
+        "n_safety_liabilities": 2,
+        "top_disease": "immunodeficiency, developmental delay, and hypohomocysteinemia"
+      },
+      "ABAT": {
+        "top_score": 0.7953,
+        "n_diseases": 318,
+        "n_safety_liabilities": 0,
+        "top_disease": "GABA aminotransaminase deficiency"
+      },
+      "GABRA1": {
+        "top_score": 0.7598,
+        "n_diseases": 1218,
+        "n_safety_liabilities": 28,
+        "top_disease": "developmental and epileptic encephalopathy, 19"
+      },
+      "GABRA2": {
+        "top_score": 0.6945,
+        "n_diseases": 496,
+        "n_safety_liabilities": 18,
+        "top_disease": "alcohol dependence"
+      },
+      "SLC12A5": {
+        "top_score": 0.7055,
+        "n_diseases": 456,
+        "n_safety_liabilities": 0,
+        "top_disease": "malignant migrating partial seizures of infancy"
+      }
+    },
+    "mean_ot_genetic_score": 0.7111,
+    "pharmacovigilance_and_trials": {
+      "kava": {
+        "caers_total": 67,
+        "caers_hosp": 27,
+        "caers_death": 6,
+        "faers_any_role": 129,
+        "faers_true_ps_rate": 0.25,
+        "faers_bystander_inflation": 3.876,
+        "ctgov_total_trials": 19,
+        "ctgov_results_rate": 0.1579
+      }
+    },
+    "mitocarta3_overlap_genes": [
+      "ABAT"
+    ]
+  },
+  "global_bh_q_value": 1.7457526817406955e-05
+}

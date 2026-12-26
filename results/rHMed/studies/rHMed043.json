@@ -1,0 +1,162 @@
+{
+  "study_id": "rHMed043",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "E",
+  "track_name": "Pharmacovigilance (CAERS/FAERS), Herb\u2013Drug Interactions, Gut Microbiome & 6-BrTrp Axis",
+  "title": "Cassia (*Cinnamomum cassia*) vs. Ceylon (*C. verum*) Coumarin `CYP2A6` Pharmacogenomics & Multi-Ancestry Hepatotoxicity",
+  "reddit_anchors": "`1r2l41r`: *Cinnamon (Ceylon, not cassia)* for diabetes",
+  "enter_conjectures_links": "`BRIDGE-009`, `BRIDGE-010`; Suites `CONN05C`, `rDrugN018`",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "CYP3A4",
+    "CYP2D6",
+    "CYP2C9",
+    "CYP2C19",
+    "CYP1A2",
+    "UGT1A1"
+  ],
+  "herbs_analyzed": [
+    "st john's wort",
+    "kava",
+    "kratom"
+  ],
+  "phytochemicals_analyzed": [
+    "rosmarinic acid",
+    "epigallocatechin gallate"
+  ],
+  "primary_p_value": 3.2223837402546536e-05,
+  "n_gtex_eqtl_rows": 1113,
+  "n_gtex_sqtl_rows": 0,
+  "n_gtex_expressed_genes": 6,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 2,
+    "enter_core_pareto_phytos": [],
+    "enter_core_deattenuated_r": 0.9143,
+    "cgr_signflip_p": 0.03125,
+    "cgr_tost_equivalent": false,
+    "cgr_donor_ci_low": -1.3651,
+    "cgr_donor_ci_high": -0.8205,
+    "enter_cell_weighted_coverage": 1.0,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": -0.4694,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.12,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 73.51,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 2.0,
+    "enter_twas_eqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 0,
+    "enter_ldsc_chr_domains": {
+      "CYP3A4": "chr7:AUTOSOMAL",
+      "CYP2D6": "chr22:AUTOSOMAL",
+      "CYP2C9": "chr10:AUTOSOMAL",
+      "CYP2C19": "chr10:AUTOSOMAL",
+      "CYP1A2": "chr15:AUTOSOMAL",
+      "UGT1A1": "chr2:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 3.7076682520342796e-05,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 670.07,
+    "enter_prs_tv_bound": 0.5,
+    "open_targets": {
+      "CYP3A4": {
+        "top_score": 0.6089,
+        "n_diseases": 802,
+        "n_safety_liabilities": 18,
+        "top_disease": "HIV infectious disease"
+      },
+      "CYP2D6": {
+        "top_score": 0.5456,
+        "n_diseases": 595,
+        "n_safety_liabilities": 16,
+        "top_disease": "response to tramadol"
+      },
+      "CYP2C9": {
+        "top_score": 0.2521,
+        "n_diseases": 449,
+        "n_safety_liabilities": 14,
+        "top_disease": "response to anticoagulant"
+      },
+      "CYP2C19": {
+        "top_score": 0.4835,
+        "n_diseases": 536,
+        "n_safety_liabilities": 17,
+        "top_disease": "response to clopidogrel"
+      },
+      "CYP1A2": {
+        "top_score": 0.41,
+        "n_diseases": 570,
+        "n_safety_liabilities": 19,
+        "top_disease": "osteoarthritis"
+      },
+      "UGT1A1": {
+        "top_score": 0.842,
+        "n_diseases": 449,
+        "n_safety_liabilities": 9,
+        "top_disease": "Crigler-Najjar syndrome type 1"
+      }
+    },
+    "mean_ot_genetic_score": 0.5237,
+    "pharmacovigilance_and_trials": {
+      "st john's wort": {
+        "caers_total": 41,
+        "caers_hosp": 10,
+        "caers_death": 2,
+        "faers_any_role": 975,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 58,
+        "ctgov_results_rate": 0.2069
+      },
+      "kava": {
+        "caers_total": 67,
+        "caers_hosp": 27,
+        "caers_death": 6,
+        "faers_any_role": 129,
+        "faers_true_ps_rate": 0.25,
+        "faers_bystander_inflation": 3.876,
+        "ctgov_total_trials": 19,
+        "ctgov_results_rate": 0.1579
+      },
+      "kratom": {
+        "caers_total": 903,
+        "caers_hosp": 250,
+        "caers_death": 282,
+        "faers_any_role": 617,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 15,
+        "ctgov_results_rate": 0.1333
+      }
+    },
+    "mitocarta3_overlap_genes": []
+  },
+  "global_bh_q_value": 3.6617997048348335e-05
+}

@@ -2442,4 +2442,32 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "rHMed" / "rHMed_R2_suite_summary.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-111",
+                severity="RESOLVED",
+                category="SUITE_RHMED_R2_100STUDY_INTEGRATION_PORTABILITY_AND_TRI_SCHEMA_MANIFEST",
+                affected_entity="Suite rHMed (rHMed_ALL_R2 v2.0.0, 100 studies rHMed001-rHMed100 across 10 tracks; src/rhmed_suite/, notebooks/rHMed001_rHMed100_EnterGenomics_Pipeline_R2.ipynb, results/rHMed/SHA256_MANIFEST_rHMed.json)",
+                source_artifact="results/rHMed/rHMed_R2_suite_summary.json",
+                reported_value=(
+                    "Incoming rHMed_ALL_R2 bundle contained ENTER-SHA256-MANIFEST-R2.txt reporting total bytes (2173545) as Files-Sealed without JSON tri-schema manifests, "
+                    "hardcoded scratch/container paths in scripts/step1b_upgrade_r2_data.py, step1c_faers_retry.py, and step2_run_rhmed_100_r2.py (including a container path in GH_DIR and bare assert at line 632), "
+                    "22 bare asserts and hardcoded scratch RES_DIR in test_rhmed_r2_suite.py, Colab/scratch paths in notebook Cells 1-4, and no normalized ENTER-KIS 2.0 claims JSONL."
+                ),
+                verified_value=(
+                    "100 live herbal-medicine genomics studies (rHMed001-rHMed100 across 10 tracks A-J, 100/100 S1_GOLD rigor, 11/11 enter-genomics packages invoked on all 100 studies, BAR_INCREMENT=0): "
+                    "13,672 live GTEx v8 cis-eQTL rows (64 genes), 1,357 GTEx v8 sQTL rows (16 isoform genes), 136/136 Open Targets v4 coverage, "
+                    "8 live OpenFDA FAERS element-wise True-PS botanical audits (Saw Palmetto 98.93x, Echinacea 33.21x, Black Cohosh 24.98x, Ashwagandha 9.04x, Lavender 7.41x, Fenugreek 4.46x, Kava 3.88x, Curcumin 0% True-PS), "
+                    "Broad MitoCarta 3.0 exact Fisher enrichment (NAD_biosynthesis_and_metabolism OR=24.07 q=0.0333; Mitophagy OR=24.07 q=0.0333), "
+                    "artemisinin unique CNS-MPO 6.000 Pareto frontier, UniProt HTR2A residue 242 human S vs mouse/rat A divergence, and 10-track LOTO-CV (Brier=0.26379, AUROC=0.237); "
+                    "all 5 forensic bugs fixed (0 bare asserts, 0 path leaks), 115-file tri-schema+Merkle manifest, 100 normalized ENTER-KIS 2.0 claims, and enter-conjectures-grader v2.101.0 (2,406 studies / 105 suites)."
+                ),
+                resolution_in_grader=(
+                    "Integrates Suite rHMed as the 105th suite (2,406 total graded studies) with 115-file tri-schema+Merkle SHA-256 sealing, 100 normalized ENTER-KIS 2.0 claims, "
+                    "dual-mode -O-safe tests, and preserved decoupled grading (100/100 S1_GOLD)."
+                ),
+            )
+        )
+
     return issues

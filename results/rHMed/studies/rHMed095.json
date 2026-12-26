@@ -1,0 +1,163 @@
+{
+  "study_id": "rHMed095",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "J",
+  "track_name": "Extraction Chemistry, Pyrolysis/NOC Risk, Ethnobotany De-Orphaning & Master KG Integration",
+  "title": "Pan-Botanical Senolytic & Healthspan Atlas: Testing All 6 `SENESCENCE` Adamic-Adar Hubs (`HYP-EC-0048`\u2013`0053`) Across `mvAge` & `Healthspan`",
+  "reddit_anchors": "`1xg0f2k`, `1v85est`, `1rolzzv`: Quercetin, apigenin, curcumin, berberine, *Rhodiola*",
+  "enter_conjectures_links": "`HYP-EC-0048`\u2013`0053` (`IL7R`, `PDCD1`, `NAMPT`, `TPE_OLD`, `NFKB1`, `NDUFS1`); `083D`, `rSup`",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "IL7R",
+    "NAMPT",
+    "NFKB1",
+    "PDCD1",
+    "CYP3A4",
+    "ABCB1"
+  ],
+  "herbs_analyzed": [
+    "ashwagandha",
+    "turmeric",
+    "st john's wort"
+  ],
+  "phytochemicals_analyzed": [
+    "hyperforin",
+    "ibotenic acid"
+  ],
+  "primary_p_value": 3.613971915165015e-05,
+  "n_gtex_eqtl_rows": 1346,
+  "n_gtex_sqtl_rows": 438,
+  "n_gtex_expressed_genes": 6,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 1,
+    "enter_core_pareto_phytos": [],
+    "enter_core_deattenuated_r": 0.3044,
+    "cgr_signflip_p": 0.09375,
+    "cgr_tost_equivalent": false,
+    "cgr_donor_ci_low": -1.6199,
+    "cgr_donor_ci_high": -0.295,
+    "enter_cell_weighted_coverage": 1.0,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": -0.9847,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.29,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 133.07,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 4.0,
+    "enter_twas_eqtl_acat_p": null,
+    "enter_twas_sqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 438,
+    "enter_ldsc_chr_domains": {
+      "IL7R": "chr5:AUTOSOMAL",
+      "NAMPT": "chr7:AUTOSOMAL",
+      "NFKB1": "chr4:AUTOSOMAL",
+      "PDCD1": "chr2:AUTOSOMAL",
+      "CYP3A4": "chr7:AUTOSOMAL",
+      "ABCB1": "chr7:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 3.3570604549448824e-05,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 45.326,
+    "enter_prs_tv_bound": 0.2931,
+    "open_targets": {
+      "IL7R": {
+        "top_score": 0.7949,
+        "n_diseases": 852,
+        "n_safety_liabilities": 0,
+        "top_disease": "immunodeficiency 104"
+      },
+      "NAMPT": {
+        "top_score": 0.322,
+        "n_diseases": 879,
+        "n_safety_liabilities": 0,
+        "top_disease": "neurodegenerative disease"
+      },
+      "NFKB1": {
+        "top_score": 0.7373,
+        "n_diseases": 2820,
+        "n_safety_liabilities": 1,
+        "top_disease": "common variable immunodeficiency"
+      },
+      "PDCD1": {
+        "top_score": 0.6282,
+        "n_diseases": 2030,
+        "n_safety_liabilities": 0,
+        "top_disease": "non-small cell lung carcinoma"
+      },
+      "CYP3A4": {
+        "top_score": 0.6089,
+        "n_diseases": 802,
+        "n_safety_liabilities": 18,
+        "top_disease": "HIV infectious disease"
+      },
+      "ABCB1": {
+        "top_score": 0.5466,
+        "n_diseases": 1350,
+        "n_safety_liabilities": 72,
+        "top_disease": "response to tramadol"
+      }
+    },
+    "mean_ot_genetic_score": 0.6063,
+    "pharmacovigilance_and_trials": {
+      "ashwagandha": {
+        "caers_total": 179,
+        "caers_hosp": 52,
+        "caers_death": 1,
+        "faers_any_role": 1149,
+        "faers_true_ps_rate": 0.11,
+        "faers_bystander_inflation": 9.035,
+        "ctgov_total_trials": 90,
+        "ctgov_results_rate": 0.0889
+      },
+      "turmeric": {
+        "caers_total": 586,
+        "caers_hosp": 152,
+        "caers_death": 3,
+        "faers_any_role": 17418,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 260,
+        "ctgov_results_rate": 0.02
+      },
+      "st john's wort": {
+        "caers_total": 41,
+        "caers_hosp": 10,
+        "caers_death": 2,
+        "faers_any_role": 975,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 58,
+        "ctgov_results_rate": 0.2069
+      }
+    },
+    "mitocarta3_overlap_genes": []
+  },
+  "global_bh_q_value": 4.01552435018335e-05
+}

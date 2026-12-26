@@ -1,0 +1,141 @@
+{
+  "study_id": "rHMed053",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "F",
+  "track_name": "Cardiometabolic, Glycemic Control, Vascular `7q22.3` (`CCDC71L`/`SRL`) & `GLP1R`",
+  "title": "Hawthorn (*Crataegus*) Solid Extract Oligomeric Proanthocyanidins on Cardiac `SRL` Isoform Switching, `ATP2A2` & `7q22.3` `CCDC71L`",
+  "reddit_anchors": "`1rbf67x`, `1wmhrdf`: *Hawthorn Solid Extract*",
+  "enter_conjectures_links": "`BRIDGE-001`, `HYP-EC-0040`/`0041`/`0047` (`CCDC71L`/`ATP2A2`/`SRL`), `TENS-0025`; `083D`\u2013`083F`, `CONN02`",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "SRL",
+    "ATP2A2",
+    "CCDC71L",
+    "OPRM1",
+    "OPRK1",
+    "HTR2A"
+  ],
+  "herbs_analyzed": [
+    "hawthorn"
+  ],
+  "phytochemicals_analyzed": [
+    "hyperforin",
+    "ibotenic acid"
+  ],
+  "primary_p_value": 1.3328342609266848e-09,
+  "n_gtex_eqtl_rows": 1228,
+  "n_gtex_sqtl_rows": 150,
+  "n_gtex_expressed_genes": 6,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 2,
+    "enter_core_pareto_phytos": [],
+    "enter_core_deattenuated_r": 0.1756,
+    "cgr_signflip_p": 0.25,
+    "cgr_tost_equivalent": false,
+    "cgr_donor_ci_low": -1.3511,
+    "cgr_donor_ci_high": 0.2122,
+    "enter_cell_weighted_coverage": 1.0,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": -0.3255,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.105,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 52.67,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 5.0,
+    "enter_twas_eqtl_acat_p": null,
+    "enter_twas_sqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 150,
+    "enter_ldsc_chr_domains": {
+      "SRL": "chr16:AUTOSOMAL",
+      "ATP2A2": "chr12:AUTOSOMAL",
+      "CCDC71L": "chr7:AUTOSOMAL",
+      "OPRM1": "chr6:AUTOSOMAL",
+      "OPRK1": "chr8:AUTOSOMAL",
+      "HTR2A": "chr13:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 1.1400451693788227e-09,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 146.096,
+    "enter_prs_tv_bound": 0.268,
+    "open_targets": {
+      "SRL": {
+        "top_score": 0.3032,
+        "n_diseases": 193,
+        "n_safety_liabilities": 0,
+        "top_disease": "atrial fibrillation"
+      },
+      "ATP2A2": {
+        "top_score": 0.8233,
+        "n_diseases": 1366,
+        "n_safety_liabilities": 0,
+        "top_disease": "Darier disease"
+      },
+      "CCDC71L": {
+        "top_score": 0.4992,
+        "n_diseases": 67,
+        "n_safety_liabilities": 0,
+        "top_disease": "neurodegenerative disease"
+      },
+      "OPRM1": {
+        "top_score": 0.6935,
+        "n_diseases": 748,
+        "n_safety_liabilities": 77,
+        "top_disease": "opiate dependence"
+      },
+      "OPRK1": {
+        "top_score": 0.6167,
+        "n_diseases": 426,
+        "n_safety_liabilities": 46,
+        "top_disease": "alcohol dependence"
+      },
+      "HTR2A": {
+        "top_score": 0.703,
+        "n_diseases": 601,
+        "n_safety_liabilities": 45,
+        "top_disease": "major depressive disorder"
+      }
+    },
+    "mean_ot_genetic_score": 0.6065,
+    "pharmacovigilance_and_trials": {
+      "hawthorn": {
+        "caers_total": 33,
+        "caers_hosp": 10,
+        "caers_death": 1,
+        "faers_any_role": 0,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 37,
+        "ctgov_results_rate": 0.0541
+      }
+    },
+    "mitocarta3_overlap_genes": []
+  },
+  "global_bh_q_value": 3.9201007674314256e-09
+}

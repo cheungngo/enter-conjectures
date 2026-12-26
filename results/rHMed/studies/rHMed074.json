@@ -1,0 +1,140 @@
+{
+  "study_id": "rHMed074",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "H",
+  "track_name": "Respiratory, Antiviral (`OAS1`\u2013RNase L\u2013`RTCB`), Innate Immunity & Cancer\u2013Viral Restriction",
+  "title": "*Astragalus membranaceus* & *Reishi* (*Ganoderma*) Triterpenes on `ATP2A2 <-> PDCD1` & `CCDC71L <-> PDCD1` Immunometabolic Bridges",
+  "reddit_anchors": "`1v85est`, `1rbf67x`: Reishi stress/immune & medicinal mushrooms",
+  "enter_conjectures_links": "`HYP-EC-0040` (AA=4.53), `HYP-EC-0041` (AA=6.06), `BRIDGE-007`; `109A`/`109B`",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "ATP2A2",
+    "PDCD1",
+    "CCDC71L",
+    "FLG",
+    "IL4R",
+    "IL13"
+  ],
+  "herbs_analyzed": [
+    "reishi"
+  ],
+  "phytochemicals_analyzed": [
+    "lovastatin",
+    "magnolol"
+  ],
+  "primary_p_value": 3.8750079000459256e-07,
+  "n_gtex_eqtl_rows": 1250,
+  "n_gtex_sqtl_rows": 0,
+  "n_gtex_expressed_genes": 6,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 2,
+    "enter_core_pareto_phytos": [],
+    "enter_core_deattenuated_r": 0.245,
+    "cgr_signflip_p": 0.0625,
+    "cgr_tost_equivalent": false,
+    "cgr_donor_ci_low": -1.5975,
+    "cgr_donor_ci_high": -0.3186,
+    "enter_cell_weighted_coverage": 1.0,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": -0.9954,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.04,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 128.66,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 5.0,
+    "enter_twas_eqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 0,
+    "enter_ldsc_chr_domains": {
+      "ATP2A2": "chr12:AUTOSOMAL",
+      "PDCD1": "chr2:AUTOSOMAL",
+      "CCDC71L": "chr7:AUTOSOMAL",
+      "FLG": "chr1:AUTOSOMAL",
+      "IL4R": "chr16:AUTOSOMAL",
+      "IL13": "chr5:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 3.618608381272814e-07,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 46.015,
+    "enter_prs_tv_bound": 0.2246,
+    "open_targets": {
+      "ATP2A2": {
+        "top_score": 0.8233,
+        "n_diseases": 1366,
+        "n_safety_liabilities": 0,
+        "top_disease": "Darier disease"
+      },
+      "PDCD1": {
+        "top_score": 0.6282,
+        "n_diseases": 2030,
+        "n_safety_liabilities": 0,
+        "top_disease": "non-small cell lung carcinoma"
+      },
+      "CCDC71L": {
+        "top_score": 0.4992,
+        "n_diseases": 67,
+        "n_safety_liabilities": 0,
+        "top_disease": "neurodegenerative disease"
+      },
+      "FLG": {
+        "top_score": 0.8362,
+        "n_diseases": 870,
+        "n_safety_liabilities": 0,
+        "top_disease": "atopic eczema"
+      },
+      "IL4R": {
+        "top_score": 0.745,
+        "n_diseases": 736,
+        "n_safety_liabilities": 0,
+        "top_disease": "asthma"
+      },
+      "IL13": {
+        "top_score": 0.747,
+        "n_diseases": 1368,
+        "n_safety_liabilities": 1,
+        "top_disease": "atopic eczema"
+      }
+    },
+    "mean_ot_genetic_score": 0.7132,
+    "pharmacovigilance_and_trials": {
+      "reishi": {
+        "caers_total": 22,
+        "caers_hosp": 4,
+        "caers_death": 0,
+        "faers_any_role": "bot_MISS",
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 55,
+        "ctgov_results_rate": 0.0909
+      }
+    },
+    "mitocarta3_overlap_genes": []
+  },
+  "global_bh_q_value": 7.04546890917441e-07
+}

@@ -1,5 +1,5 @@
 # Pathway Context Pack: IMMUNE_CHECKPOINTS (`PATHWAY:IMMUNE_CHECKPOINTS`)
-- Studies: 3 | Suites: 2
+- Studies: 4 | Suites: 3
 
 ## Claims
 - `CLM-108HvH-000` (108HvH/108Hv): REPORTS_PRIMARY_FINDING `{'summary': 'Across 22,058 cells from 10 human muscle donors (GSE143704), M02 myofibrillar & A16 OXPHOS localize strongly to Myogenic_Myofiber while M03 fibrosis localizes to FAP_Fibroblast and Immune_Checkpoints to Immune_Infiltrate; paired with GSE167186 (70,394 nuclei) proving cell-intrinsic ageing within com', 'title': 'Suite 108Hv Study (108HvH)'}`
@@ -8,3 +8,5 @@
 - `CLM-108HvV-001` (108HvV/108Hv): IMPLICATED_IN_STUDY_FINDING `{'study_id': '108HvV', 'summary': 'In GSE143704 muscle scRNA-seq, Immune_Checkpoints localize overwhelmingly to Immune_Infiltrate (mean log2=0.141 vs Myogenic_Myofiber=0.011), confirming bulk muscle checkpoint ageing signals reflect immune infiltration; i'}`
 - `CLM-rBH056-000` (rBH056/rBH): REPORTS_PRIMARY_FINDING `{'summary': 'Prospectively validates #1 LINK-19 predicted bridge HYP-EC-0014 (IL7R <-> PDCD1, Adamic-Adar=4.63) and HYP-EC-0043/0044 (EIF5A/DOHH <-> PDCD1) across 12,052 human single-cell T-cells (48 biopsies, GSE120575) under patient-clustered CR2 inference after MKI67/TO', 'title': 'Centenarian Immune Checkpoints, EIF5A-DOHH Hypusination x PDCD1/IL7R Exhaustion & Host Viral-Oncology Compensation'}`
 - `CLM-rBH056-001` (rBH056/rBH): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rBH056', 'summary': 'Prospectively validates #1 LINK-19 predicted bridge HYP-EC-0014 (IL7R <-> PDCD1, Adamic-Adar=4.63) and HYP-EC-0043/0044 (EIF5A/DOHH <-> PDCD1) across 12,052 human single-cell T-cells (48 biopsies, GSE120575) under patien'}`
+- `CLM-rHMed073-000` (rHMed073/rHMed): REPORTS_PRIMARY_FINDING `{'summary': 'Turkey Tail (*Trametes versicolor* PSK/PSP) & Ivan Chai (*Chamaenerion*) on `SENESCENCE <-> IL7R` / `PDCD1` Immune Checkpoints — K1_LIVE_GENOMIC_SUPPORT (p=3.613971915165015e-05, BH q=4.01552435018335e-05, GTEx eQTL=1000, sQTL=150)', 'title': 'Turkey Tail (*Trametes versicolor* PSK/PSP) & Ivan Chai (*Chamaenerion*) on `SENESCENCE <-> IL7R` / `PDCD1` Immune Checkpoints'}`
+- `CLM-rHMed073-001` (rHMed073/rHMed): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rHMed073', 'summary': 'Turkey Tail (*Trametes versicolor* PSK/PSP) & Ivan Chai (*Chamaenerion*) on `SENESCENCE <-> IL7R` / `PDCD1` Immune Checkpoints — K1_LIVE_GENOMIC_SUPPORT (p=3.613971915165015e-05, BH q=4.01552435018335e-05, GTEx eQTL=1000'}`

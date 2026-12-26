@@ -1,0 +1,165 @@
+{
+  "study_id": "rHMed047",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "E",
+  "track_name": "Pharmacovigilance (CAERS/FAERS), Herb\u2013Drug Interactions, Gut Microbiome & 6-BrTrp Axis",
+  "title": "Triphala (*Emblica*, *Terminalia chebula/bellirica*) Tannin Biotransformation to Urolithins & `FOXRED2`/6-BrTrp Gut\u2013Brain Axis",
+  "reddit_anchors": "`1pooovx`: *Triphala for digestion, bowel regularity & mood*",
+  "enter_conjectures_links": "`BRIDGE-006`, `BRIDGE-002`; Suites `CONN03C`, `rSup001` (Urolithin A)",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "PINK1",
+    "PRKN",
+    "FOXRED2",
+    "CYP3A4",
+    "CYP2D6",
+    "CYP2C9"
+  ],
+  "herbs_analyzed": [
+    "st john's wort",
+    "kava",
+    "kratom"
+  ],
+  "phytochemicals_analyzed": [
+    "quercetin",
+    "hypericin"
+  ],
+  "primary_p_value": 2.0200415756332565e-19,
+  "n_gtex_eqtl_rows": 897,
+  "n_gtex_sqtl_rows": 0,
+  "n_gtex_expressed_genes": 5,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 2,
+    "enter_core_pareto_phytos": [],
+    "enter_core_deattenuated_r": 0.3077,
+    "cgr_signflip_p": 0.1875,
+    "cgr_tost_equivalent": false,
+    "cgr_donor_ci_low": -1.4024,
+    "cgr_donor_ci_high": -0.1096,
+    "enter_cell_weighted_coverage": 0.8333,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": -0.3771,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.09,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 134.35,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 4.0,
+    "enter_twas_eqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 0,
+    "enter_ldsc_chr_domains": {
+      "PINK1": "chr1:AUTOSOMAL",
+      "PRKN": "chr6:AUTOSOMAL",
+      "FOXRED2": "chr22:AUTOSOMAL",
+      "CYP3A4": "chr7:AUTOSOMAL",
+      "CYP2D6": "chr22:AUTOSOMAL",
+      "CYP2C9": "chr10:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 2.723234048638682e-19,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 77.564,
+    "enter_prs_tv_bound": 0.3244,
+    "open_targets": {
+      "PINK1": {
+        "top_score": 0.8176,
+        "n_diseases": 764,
+        "n_safety_liabilities": 0,
+        "top_disease": "young-onset Parkinson disease"
+      },
+      "PRKN": {
+        "top_score": 0.8361,
+        "n_diseases": 1167,
+        "n_safety_liabilities": 0,
+        "top_disease": "young-onset Parkinson disease"
+      },
+      "FOXRED2": {
+        "top_score": 0.2734,
+        "n_diseases": 35,
+        "n_safety_liabilities": 0,
+        "top_disease": "Alzheimer disease"
+      },
+      "CYP3A4": {
+        "top_score": 0.6089,
+        "n_diseases": 802,
+        "n_safety_liabilities": 18,
+        "top_disease": "HIV infectious disease"
+      },
+      "CYP2D6": {
+        "top_score": 0.5456,
+        "n_diseases": 595,
+        "n_safety_liabilities": 16,
+        "top_disease": "response to tramadol"
+      },
+      "CYP2C9": {
+        "top_score": 0.2521,
+        "n_diseases": 449,
+        "n_safety_liabilities": 14,
+        "top_disease": "response to anticoagulant"
+      }
+    },
+    "mean_ot_genetic_score": 0.5556,
+    "pharmacovigilance_and_trials": {
+      "st john's wort": {
+        "caers_total": 41,
+        "caers_hosp": 10,
+        "caers_death": 2,
+        "faers_any_role": 975,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 58,
+        "ctgov_results_rate": 0.2069
+      },
+      "kava": {
+        "caers_total": 67,
+        "caers_hosp": 27,
+        "caers_death": 6,
+        "faers_any_role": 129,
+        "faers_true_ps_rate": 0.25,
+        "faers_bystander_inflation": 3.876,
+        "ctgov_total_trials": 19,
+        "ctgov_results_rate": 0.1579
+      },
+      "kratom": {
+        "caers_total": 903,
+        "caers_hosp": 250,
+        "caers_death": 282,
+        "faers_any_role": 617,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 15,
+        "ctgov_results_rate": 0.1333
+      }
+    },
+    "mitocarta3_overlap_genes": [
+      "PINK1",
+      "PRKN"
+    ]
+  },
+  "global_bh_q_value": 2.244490639592507e-18
+}

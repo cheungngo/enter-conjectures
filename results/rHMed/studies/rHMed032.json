@@ -1,0 +1,140 @@
+{
+  "study_id": "rHMed032",
+  "revision": "R2",
+  "grade": "S1_GOLD_A+",
+  "track": "D",
+  "track_name": "Systemic Inflammation, `NFKB1`, Autoimmunity, Pain & Hepatotoxicity (`SLC7A11`)",
+  "title": "Ginger (*Zingiber officinale*) 6-Gingerol/6-Shogaol & Willow Bark Salicin `PTGS2`/`TRPV1` Causal MR in Osteoarthritis & Migraine",
+  "reddit_anchors": "`1r8rz6g`, `1q1b0rk`, `1ps888i`: Ginger, willow bark, migraines, joint pain",
+  "enter_conjectures_links": "`BRIDGE-009`, `BRIDGE-003`; Suites `074D`, `103E`",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "ALOX5",
+    "TRPV1",
+    "PTGS2",
+    "NFKB1",
+    "NLRP3",
+    "IL1RL1"
+  ],
+  "herbs_analyzed": [
+    "ginger"
+  ],
+  "phytochemicals_analyzed": [
+    "gingerol"
+  ],
+  "primary_p_value": 6.835675107924359e-10,
+  "n_gtex_eqtl_rows": 1228,
+  "n_gtex_sqtl_rows": 150,
+  "n_gtex_expressed_genes": 6,
+  "bot_miss_notes": [],
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_effective_rank": 1,
+    "enter_core_pareto_phytos": [],
+    "enter_core_deattenuated_r": 0.4517,
+    "cgr_signflip_p": 0.03125,
+    "cgr_tost_equivalent": false,
+    "cgr_donor_ci_low": -1.1692,
+    "cgr_donor_ci_high": -0.4706,
+    "enter_cell_weighted_coverage": 1.0,
+    "enter_cell_paired_diff": 0.0,
+    "enter_cell_cr2_brain_beta": -1.0247,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.285,
+    "enter_spatial_min_p_floor": 0.005,
+    "enter_coloc_nominal_pph4": 0.0,
+    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
+    "enter_mr_top_eqtl_f_stat": 130.4,
+    "enter_mr_pass_f10": true,
+    "enter_twas_liji_meff": 4.0,
+    "enter_twas_eqtl_acat_p": null,
+    "enter_twas_sqtl_acat_p": null,
+    "n_gtex_sqtl_rows": 150,
+    "enter_ldsc_chr_domains": {
+      "ALOX5": "chr10:AUTOSOMAL",
+      "TRPV1": "chr17:AUTOSOMAL",
+      "PTGS2": "chr1:AUTOSOMAL",
+      "NFKB1": "chr4:AUTOSOMAL",
+      "NLRP3": "chr1:AUTOSOMAL",
+      "IL1RL1": "chr2:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_enrich_ratio": null,
+    "enter_magma_acat_p": 9.007858348120124e-10,
+    "enter_magma_bh_sig_n": 40,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_decision": "Decision.CERTIFIED",
+    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
+    "enter_prs_stacking_cond": 56.791,
+    "enter_prs_tv_bound": 0.3971,
+    "open_targets": {
+      "ALOX5": {
+        "top_score": 0.6094,
+        "n_diseases": 639,
+        "n_safety_liabilities": 0,
+        "top_disease": "ulcerative colitis"
+      },
+      "TRPV1": {
+        "top_score": 0.6286,
+        "n_diseases": 1224,
+        "n_safety_liabilities": 1,
+        "top_disease": "migraine disorder"
+      },
+      "PTGS2": {
+        "top_score": 0.6348,
+        "n_diseases": 2778,
+        "n_safety_liabilities": 38,
+        "top_disease": "osteoarthritis"
+      },
+      "NFKB1": {
+        "top_score": 0.7373,
+        "n_diseases": 2820,
+        "n_safety_liabilities": 1,
+        "top_disease": "common variable immunodeficiency"
+      },
+      "NLRP3": {
+        "top_score": 0.8388,
+        "n_diseases": 2068,
+        "n_safety_liabilities": 0,
+        "top_disease": "CINCA syndrome"
+      },
+      "IL1RL1": {
+        "top_score": "bot_MISS",
+        "n_diseases": 0,
+        "n_safety_liabilities": 0,
+        "top_disease": null
+      }
+    },
+    "mean_ot_genetic_score": 0.6898,
+    "pharmacovigilance_and_trials": {
+      "ginger": {
+        "caers_total": 291,
+        "caers_hosp": 42,
+        "caers_death": 0,
+        "faers_any_role": 2805,
+        "faers_true_ps_rate": "bot_MISS",
+        "faers_bystander_inflation": "bot_MISS",
+        "ctgov_total_trials": 238,
+        "ctgov_results_rate": 0.01
+      }
+    },
+    "mitocarta3_overlap_genes": []
+  },
+  "global_bh_q_value": 2.2050564864272127e-09
+}
