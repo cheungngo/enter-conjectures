@@ -1,0 +1,58 @@
+{
+  "study_id": "EMOL09vL",
+  "suite": "EMOL09_R1",
+  "track": "Track C — DILIrank 2.0, TDC ADMET & Exposure",
+  "title": "DILIrank 2.0 Hepatic Liability Cross-Mapped Against enter-conjectures Mitochondrial OXPHOS Hubs (NDUFS1, ATP5F1A/B)",
+  "finding_tier": "B",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.safety",
+    "entermol.targets"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-094"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_magma",
+    "enter_coloc"
+  ],
+  "datasets_used": [
+    "openfda_emol09/dili_amiodarone_ps.json",
+    "openfda_emol09/dili_isoniazid_ps.json",
+    "alphafold_db/NDUFS1_P28331.json"
+  ],
+  "metrics": {
+    "amiodarone_hepatic_terms_top25": 0,
+    "isoniazid_hepatic_terms_top25": 3,
+    "metformin_hepatic_terms_top25": 0,
+    "mitochondrial_hub_plddt": {
+      "ATP2A2": 85.44,
+      "ATP5F1A": 88.19,
+      "ATP5F1B": 85.25,
+      "NDUFS1": 92.75
+    }
+  },
+  "open_obstructions": [],
+  "conclusion": "Live OpenFDA True-PS confirms concentrated hepatic toxicity for DILIrank vMost drugs (isoniazid: 3/25 top terms) vs vNo metformin (0/25), anchoring mitochondrial OXPHOS off-target risk screening.",
+  "generated_utc": "2026-12-27T14:39:00.308081+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "DILIrank 2.0 Hepatic Liability Cross-Mapped Against enter-conjectures Mitochondrial OXPHOS Hubs (NDUFS1, ATP5F1A/B)",
+  "audit_reconciliation": {
+    "reconciled_tier": "B",
+    "reason": "OpenFDA FAERS query used unnested top-level AND (patient.drug.medicinalproduct:\"X\" AND patient.drug.drugcharacterization:1), yielding 0/25 top hepatic terms for vMost DILIrank amiodarone. Grounded at Tier B pending element-level PS filtering."
+  }
+}

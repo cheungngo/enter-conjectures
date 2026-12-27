@@ -1,0 +1,66 @@
+{
+  "study_id": "EMOL09vY",
+  "suite": "EMOL09_R1",
+  "track": "Track G — Grand 9-Series Calibration & Closure",
+  "title": "Grand 9-Series (EMOL01-EMOL09, 241 Cumulative Studies) Cross-Suite Calibration, 100/100 RULE-SEP & 16/16 PROBLEM Audit",
+  "finding_tier": "A",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.calibration",
+    "entermol.registry"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-097"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-006",
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_ldsc"
+  ],
+  "datasets_used": [
+    "anchors/EMOL07_master_manifest.json",
+    "anchors/EMOL08_master_manifest.json",
+    "anchors/EMOL08_trace_2_0_certificates.json"
+  ],
+  "metrics": {
+    "cumulative_series": "EMOL01-EMOL09",
+    "cumulative_studies": 241,
+    "emol07_studies_and_merkle": {
+      "n": 27,
+      "merkle": "81512c5bbefd5f85a9c074358acc1cb0e41fd47df1a89376cdf3c8bb02075d62"
+    },
+    "emol08_studies_and_merkle": {
+      "n": 27,
+      "merkle": "46e6f187d03738f49f9d8e8d246a1b837f88f64b0950aa78fe6d2bf722ee3c63"
+    },
+    "emol09_studies_and_merkle": {
+      "n": 27,
+      "merkle": "7e76ce3f18aa7971ccdbf0a6649a79bc4bab7a048024d74453213a45bdae7773"
+    },
+    "enter_mol_v090_separation_rules_total": 100,
+    "enter_mol_open_problems_covered_in_emol09": 16,
+    "enter_mol_submodules_exercised_in_emol09": 28
+  },
+  "open_obstructions": [],
+  "conclusion": "Unified all 9 series (EMOL01-EMOL09: 241 cumulative studies) under enter-mol v0.9.0 (100/100 separation rules, 16 open problems audited in EMOL09 alone, 28 submodules exercised) with strict EMRL/1.0 vs EMRL/2.0 separation.",
+  "generated_utc": "2026-12-27T14:39:00.503173+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "Grand 9-Series (EMOL01-EMOL09, 241 Cumulative Studies) Cross-Suite Calibration, 100/100 RULE-SEP & 16/16 PROBLEM Audit",
+  "audit_reconciliation": {
+    "reconciled_tier": "A",
+    "reason": "Grand 9-series (EMOL01-EMOL09, 241 cumulative studies) EMRL/1.0 vs EMRL/2.0 calibration & Merkle lineage certification grounded at Tier A."
+  }
+}

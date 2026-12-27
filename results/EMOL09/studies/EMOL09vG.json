@@ -1,0 +1,51 @@
+{
+  "study_id": "EMOL09vG",
+  "suite": "EMOL09_R1",
+  "track": "Track B — OpenADMET Blind Benchmarks & Ionization",
+  "title": "OpenADMET pKa Modeling Data Microspecies Protonation-State Non-Identifiability Audit (PROBLEM-013/016)",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.chemistry"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-085",
+    "RULE-SEP-086"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-013",
+    "PROBLEM-016"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "openadmet/pka_modeling_rows100.json"
+  ],
+  "metrics": {
+    "live_pka_rows_audited": 100,
+    "valid_pka_values": 100,
+    "median_pka": 7.676545,
+    "in_physiological_ambiguity_window_6_4_to_8_4": 14,
+    "pct_in_phys_window": 14.0,
+    "assay_methods": {
+      "UV-metric": 100
+    }
+  },
+  "open_obstructions": [],
+  "conclusion": "Across 100 live OpenADMET experimental pKa measurements (median 7.68), 14 (14.0%) fall within pH 6.4-8.4 where neutral 2D SMILES collide across ionization states.",
+  "generated_utc": "2026-12-27T14:39:00.305527+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "OpenADMET pKa Modeling Data Microspecies Protonation-State Non-Identifiability Audit (PROBLEM-013/016)"
+}

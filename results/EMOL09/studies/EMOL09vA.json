@@ -1,0 +1,52 @@
+{
+  "study_id": "EMOL09vA",
+  "suite": "EMOL09_R1",
+  "track": "Track A — Quantum, FEP & Structural Physics",
+  "title": "SPICE 2.0.1 Quantum-Mechanical Conformational Energy & Force-Gradient Transferability Audit",
+  "finding_tier": "B",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.atomistic",
+    "entermol.physics"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-086",
+    "RULE-SEP-096"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-003",
+    "PROBLEM-008"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "datasets_used": [
+    "spice_2_0_1/zenodo_record_10975225.json"
+  ],
+  "metrics": {
+    "zenodo_doi": "10.5281/zenodo.10975225",
+    "version": "2.0.1",
+    "archive_files": 1,
+    "archive_total_gb": 37.48,
+    "out_of_domain_transfer_risk": "CHARGED_DIMERS_SOLVATED_SHELLS_AND_B_SI_ELEMENTS"
+  },
+  "open_obstructions": [],
+  "conclusion": "Verified SPICE 2.0.1 (10.5281/zenodo.10975225, 37.48 GB HDF5) quantum reference metadata, auditing MLIP transferability boundaries across solvated shells, charged amino-acid dimers, and boron/silicon elements (PROBLEM-003/008).",
+  "generated_utc": "2026-12-27T14:39:00.297416+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "SPICE 2.0.1 Quantum-Mechanical Conformational Energy & Force-Gradient Transferability Audit",
+  "audit_reconciliation": {
+    "reconciled_tier": "B",
+    "reason": "SPICE 2.0.1 (37.48 GB HDF5, 10.5281/zenodo.10975225) was audited at Zenodo record-metadata level only without local per-conformer quantum evaluation. Grounded at Tier B."
+  }
+}

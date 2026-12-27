@@ -1,0 +1,329 @@
+{
+  "study_id": "EMOL09vC",
+  "suite": "EMOL09_R1",
+  "track": "Track A — Quantum, FEP & Structural Physics",
+  "title": "AlphaFold DB (pLDDT) Confidence vs Physical Pocket Validity Across All 27 Protein-Coding Atlas v9 Targets",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.pockets",
+    "entermol.structure"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-082"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-002"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_coloc"
+  ],
+  "datasets_used": [
+    "alphafold_db/ATP2A1_O14983.json",
+    "alphafold_db/ATP2A2_P16615.json",
+    "alphafold_db/ATP5F1A_P25705.json",
+    "alphafold_db/ATP5F1B_P06576.json",
+    "alphafold_db/CACNA1S_Q13698.json",
+    "alphafold_db/CCDC71L_Q8N9Z2.json",
+    "alphafold_db/CD28_P10747.json",
+    "alphafold_db/DOHH_Q9BU89.json",
+    "alphafold_db/EIF5A_P63241.json",
+    "alphafold_db/GLP1R_P43220.json",
+    "alphafold_db/IL7R_P16871.json",
+    "alphafold_db/JPH2_Q9BR39.json",
+    "alphafold_db/LAG3_P18627.json",
+    "alphafold_db/LMNA_P02545.json",
+    "alphafold_db/LMNB1_P20700.json",
+    "alphafold_db/NAMPT_P43490.json",
+    "alphafold_db/NDUFS1_P28331.json",
+    "alphafold_db/NFKB1_P19838.json",
+    "alphafold_db/NUP153_P49790.json",
+    "alphafold_db/NUP93_Q8N1F7.json",
+    "alphafold_db/ODC1_P11926.json",
+    "alphafold_db/ORAI1_Q96D31.json",
+    "alphafold_db/PDCD1_Q15116.json",
+    "alphafold_db/SRL_Q86TD4.json",
+    "alphafold_db/STIM1_Q13586.json",
+    "alphafold_db/TCF7_P36402.json",
+    "alphafold_db/TCP1_P17987.json"
+  ],
+  "metrics": {
+    "atlas_v9_proteins_audited": 27,
+    "median_global_plddt": 81.31,
+    "min_global_plddt": 43.59,
+    "max_global_plddt": 96.06,
+    "high_disorder_targets_frac_vlow_ge25pct": [
+      "CCDC71L",
+      "IL7R",
+      "JPH2",
+      "LMNA",
+      "NFKB1",
+      "NUP153",
+      "ORAI1",
+      "STIM1",
+      "TCF7"
+    ],
+    "high_disorder_count": 9,
+    "per_target": [
+      {
+        "gene": "ATP2A1",
+        "uniprot": "O14983",
+        "seq_len": 1001,
+        "mean_plddt": 88.69,
+        "frac_very_low_lt50": 0.007,
+        "frac_very_high_gt90": 0.565,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "ATP2A2",
+        "uniprot": "P16615",
+        "seq_len": 1042,
+        "mean_plddt": 85.44,
+        "frac_very_low_lt50": 0.026,
+        "frac_very_high_gt90": 0.457,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "ATP5F1A",
+        "uniprot": "P25705",
+        "seq_len": 553,
+        "mean_plddt": 88.19,
+        "frac_very_low_lt50": 0.089,
+        "frac_very_high_gt90": 0.796,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "ATP5F1B",
+        "uniprot": "P06576",
+        "seq_len": 529,
+        "mean_plddt": 85.25,
+        "frac_very_low_lt50": 0.108,
+        "frac_very_high_gt90": 0.658,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "CACNA1S",
+        "uniprot": "Q13698",
+        "seq_len": 1873,
+        "mean_plddt": 71.81,
+        "frac_very_low_lt50": 0.224,
+        "frac_very_high_gt90": 0.222,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "CCDC71L",
+        "uniprot": "Q8N9Z2",
+        "seq_len": 235,
+        "mean_plddt": 59.97,
+        "frac_very_low_lt50": 0.311,
+        "frac_very_high_gt90": 0.0,
+        "high_disorder_flag": true
+      },
+      {
+        "gene": "CD28",
+        "uniprot": "P10747",
+        "seq_len": 220,
+        "mean_plddt": 81.31,
+        "frac_very_low_lt50": 0.018,
+        "frac_very_high_gt90": 0.505,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "DOHH",
+        "uniprot": "Q9BU89",
+        "seq_len": 302,
+        "mean_plddt": 96.06,
+        "frac_very_low_lt50": 0.007,
+        "frac_very_high_gt90": 0.907,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "EIF5A",
+        "uniprot": "P63241",
+        "seq_len": 154,
+        "mean_plddt": 88.62,
+        "frac_very_low_lt50": 0.052,
+        "frac_very_high_gt90": 0.799,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "GLP1R",
+        "uniprot": "P43220",
+        "seq_len": 463,
+        "mean_plddt": 81.5,
+        "frac_very_low_lt50": 0.114,
+        "frac_very_high_gt90": 0.471,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "IL7R",
+        "uniprot": "P16871",
+        "seq_len": 459,
+        "mean_plddt": 67.44,
+        "frac_very_low_lt50": 0.388,
+        "frac_very_high_gt90": 0.403,
+        "high_disorder_flag": true
+      },
+      {
+        "gene": "JPH2",
+        "uniprot": "Q9BR39",
+        "seq_len": 696,
+        "mean_plddt": 64.06,
+        "frac_very_low_lt50": 0.47,
+        "frac_very_high_gt90": 0.343,
+        "high_disorder_flag": true
+      },
+      {
+        "gene": "LAG3",
+        "uniprot": "P18627",
+        "seq_len": 525,
+        "mean_plddt": 78.38,
+        "frac_very_low_lt50": 0.173,
+        "frac_very_high_gt90": 0.474,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "LMNA",
+        "uniprot": "P02545",
+        "seq_len": 664,
+        "mean_plddt": 76.38,
+        "frac_very_low_lt50": 0.258,
+        "frac_very_high_gt90": 0.581,
+        "high_disorder_flag": true
+      },
+      {
+        "gene": "LMNB1",
+        "uniprot": "P20700",
+        "seq_len": 586,
+        "mean_plddt": 82.44,
+        "frac_very_low_lt50": 0.181,
+        "frac_very_high_gt90": 0.666,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "NAMPT",
+        "uniprot": "P43490",
+        "seq_len": 491,
+        "mean_plddt": 94.25,
+        "frac_very_low_lt50": 0.026,
+        "frac_very_high_gt90": 0.898,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "NDUFS1",
+        "uniprot": "P28331",
+        "seq_len": 727,
+        "mean_plddt": 92.75,
+        "frac_very_low_lt50": 0.044,
+        "frac_very_high_gt90": 0.897,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "NFKB1",
+        "uniprot": "P19838",
+        "seq_len": 968,
+        "mean_plddt": 73.19,
+        "frac_very_low_lt50": 0.276,
+        "frac_very_high_gt90": 0.44,
+        "high_disorder_flag": true
+      },
+      {
+        "gene": "NUP153",
+        "uniprot": "P49790",
+        "seq_len": 1475,
+        "mean_plddt": 43.59,
+        "frac_very_low_lt50": 0.845,
+        "frac_very_high_gt90": 0.065,
+        "high_disorder_flag": true
+      },
+      {
+        "gene": "NUP93",
+        "uniprot": "Q8N1F7",
+        "seq_len": 819,
+        "mean_plddt": 79.88,
+        "frac_very_low_lt50": 0.059,
+        "frac_very_high_gt90": 0.212,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "ODC1",
+        "uniprot": "P11926",
+        "seq_len": 461,
+        "mean_plddt": 88.0,
+        "frac_very_low_lt50": 0.111,
+        "frac_very_high_gt90": 0.772,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "ORAI1",
+        "uniprot": "Q96D31",
+        "seq_len": 301,
+        "mean_plddt": 71.31,
+        "frac_very_low_lt50": 0.252,
+        "frac_very_high_gt90": 0.209,
+        "high_disorder_flag": true
+      },
+      {
+        "gene": "PDCD1",
+        "uniprot": "Q15116",
+        "seq_len": 288,
+        "mean_plddt": 74.12,
+        "frac_very_low_lt50": 0.163,
+        "frac_very_high_gt90": 0.358,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "SRL",
+        "uniprot": "Q86TD4",
+        "seq_len": 473,
+        "mean_plddt": 84.19,
+        "frac_very_low_lt50": 0.108,
+        "frac_very_high_gt90": 0.596,
+        "high_disorder_flag": false
+      },
+      {
+        "gene": "STIM1",
+        "uniprot": "Q13586",
+        "seq_len": 685,
+        "mean_plddt": 67.81,
+        "frac_very_low_lt50": 0.343,
+        "frac_very_high_gt90": 0.218,
+        "high_disorder_flag": true
+      },
+      {
+        "gene": "TCF7",
+        "uniprot": "P36402",
+        "seq_len": 384,
+        "mean_plddt": 57.09,
+        "frac_very_low_lt50": 0.523,
+        "frac_very_high_gt90": 0.156,
+        "high_disorder_flag": true
+      },
+      {
+        "gene": "TCP1",
+        "uniprot": "P17987",
+        "seq_len": 556,
+        "mean_plddt": 89.0,
+        "frac_very_low_lt50": 0.013,
+        "frac_very_high_gt90": 0.644,
+        "high_disorder_flag": false
+      }
+    ]
+  },
+  "open_obstructions": [],
+  "conclusion": "Audited live AlphaFold DB predictions for all 27 protein-coding Atlas v9 targets (median global pLDDT 81.3; range 43.6-96.1): 9 targets (CCDC71L, IL7R, JPH2, LMNA, NFKB1, NUP153...) show >=25% very-low-confidence disordered residues, confirming PROBLEM-002.",
+  "generated_utc": "2026-12-27T14:39:00.302390+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "AlphaFold DB (pLDDT) Confidence vs Physical Pocket Validity Across All 27 Protein-Coding Atlas v9 Targets"
+}

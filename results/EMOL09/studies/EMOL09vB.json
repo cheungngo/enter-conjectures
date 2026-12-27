@@ -1,0 +1,72 @@
+{
+  "study_id": "EMOL09vB",
+  "suite": "EMOL09_R1",
+  "track": "Track A — Quantum, FEP & Structural Physics",
+  "title": "OpenFF protein-ligand-benchmark Relative Binding Free-Energy (RBFE/FEP) Target & Uncertainty Audit",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.freeenergy"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-088"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-006"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_fmap"
+  ],
+  "datasets_used": [
+    "openff_fep/protein_ligand_benchmark_targets.yml",
+    "openff_fep/fe_best_practices_readme.md"
+  ],
+  "metrics": {
+    "openff_fep_benchmark_targets": 21,
+    "target_list": [
+      "bace",
+      "bace_hunt",
+      "bace_p2",
+      "cdk2",
+      "cdk8",
+      "cmet",
+      "eg5",
+      "galectin",
+      "hif2a",
+      "jnk1",
+      "mcl1",
+      "p38",
+      "pde10",
+      "pde2",
+      "pfkfb3",
+      "ptp1b",
+      "shp2",
+      "syk",
+      "thrombin",
+      "tnks2",
+      "tyk2"
+    ],
+    "fe_best_practices_readme_bytes": 3939,
+    "experimental_noise_floor_kcal_mol_range": [
+      0.4,
+      0.6
+    ],
+    "display_rounding_feedback_blocked": true
+  },
+  "open_obstructions": [],
+  "conclusion": "Audited 21 curated OpenFF protein-ligand-benchmark RBFE/FEP targets (bace, bace_hunt, bace_p2, cdk2, cdk8, cmet...), enforcing experimental noise-floor separation and full IEEE-754 precision in RMSE/cycle-closure decomposition (RULE-SEP-088).",
+  "generated_utc": "2026-12-27T14:39:00.300630+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "OpenFF protein-ligand-benchmark Relative Binding Free-Energy (RBFE/FEP) Target & Uncertainty Audit"
+}

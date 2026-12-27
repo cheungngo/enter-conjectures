@@ -1,0 +1,68 @@
+{
+  "study_id": "EMOL09vE",
+  "suite": "EMOL09_R1",
+  "track": "Track B — OpenADMET Blind Benchmarks & Ionization",
+  "title": "OpenADMET CYP Challenge (Multi-Isoform CYP1A2/2C9/2D6/3A4) Inhibition & Missingness Firewall",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.exposure",
+    "entermol.safety"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-084",
+    "RULE-SEP-094"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-001"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_mr"
+  ],
+  "datasets_used": [
+    "openadmet/cyp_challenge_meta.json",
+    "openadmet/cyp_challenge_rows100.json"
+  ],
+  "metrics": {
+    "hf_dataset_id": "openadmet/cyp-challenge-train-test",
+    "live_rows_audited": 100,
+    "per_isoform": {
+      "CYP1A2_pIC50_direct_inhibition": {
+        "n_measured": 31,
+        "median_pIC50": 5.404555,
+        "pct_potent_ge5": 70.97
+      },
+      "CYP2C9_pIC50_direct_inhibition": {
+        "n_measured": 25,
+        "median_pIC50": 4.43479,
+        "pct_potent_ge5": 20.0
+      },
+      "CYP2D6_pIC50_direct_inhibition": {
+        "n_measured": 53,
+        "median_pIC50": 5.102518,
+        "pct_potent_ge5": 54.72
+      },
+      "CYP3A4_pIC50_direct_inhibition": {
+        "n_measured": 33,
+        "median_pIC50": 3.778298,
+        "pct_potent_ge5": 12.12
+      }
+    }
+  },
+  "open_obstructions": [],
+  "conclusion": "Audited 100 live OpenADMET CYP Challenge compounds across CYP1A2/2C9/2D6/3A4, revealing sparse cross-isoform completeness and blocking missing-as-zero imputation across unmeasured CYP isoforms (RULE-SEP-094).",
+  "generated_utc": "2026-12-27T14:39:00.303807+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "OpenADMET CYP Challenge (Multi-Isoform CYP1A2/2C9/2D6/3A4) Inhibition & Missingness Firewall"
+}

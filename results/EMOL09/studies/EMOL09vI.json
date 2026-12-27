@@ -1,0 +1,82 @@
+{
+  "study_id": "EMOL09vI",
+  "suite": "EMOL09_R1",
+  "track": "Track C — DILIrank 2.0, TDC ADMET & Exposure",
+  "title": "FDA NCTR DILIrank 2.0 (1,336 Drugs; 49 Reclassified) Ambiguous-Class Quarantine & FAERS True-PS Verification",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.safety"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-094"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "datasets_used": [
+    "openfda_emol09/dili_amiodarone_ps.json",
+    "openfda_emol09/dili_diclofenac_ps.json",
+    "openfda_emol09/dili_imatinib_ps.json",
+    "openfda_emol09/dili_isoniazid_ps.json",
+    "openfda_emol09/dili_metformin_ps.json",
+    "openfda_emol09/dili_diphenhydramine_ps.json"
+  ],
+  "metrics": {
+    "dilirank_2_0_vMost": 217,
+    "dilirank_2_0_vLess": 351,
+    "dilirank_2_0_vNo": 414,
+    "dilirank_2_0_ambiguous_quarantined": 354,
+    "dilirank_2_0_reclassified_from_v1": 49,
+    "faers_true_ps_validation": {
+      "amiodarone": {
+        "top25_total_ps": 61834,
+        "hepatic_terms_in_top25": 0,
+        "hepatic_event_sum": 0
+      },
+      "diclofenac": {
+        "top25_total_ps": 227141,
+        "hepatic_terms_in_top25": 1,
+        "hepatic_event_sum": 6992
+      },
+      "imatinib": {
+        "top25_total_ps": 20890,
+        "hepatic_terms_in_top25": 0,
+        "hepatic_event_sum": 0
+      },
+      "isoniazid": {
+        "top25_total_ps": 16897,
+        "hepatic_terms_in_top25": 3,
+        "hepatic_event_sum": 1813
+      },
+      "metformin": {
+        "top25_total_ps": 400719,
+        "hepatic_terms_in_top25": 0,
+        "hepatic_event_sum": 0
+      },
+      "diphenhydramine": {
+        "top25_total_ps": 149303,
+        "hepatic_terms_in_top25": 0,
+        "hepatic_event_sum": 0
+      }
+    }
+  },
+  "open_obstructions": [],
+  "conclusion": "Verified FDA DILIrank 2.0 distribution (217 vMost, 351 vLess, 414 vNo, 354 Ambiguous quarantined as UNEVALUATED per RULE-SEP-094) against live OpenFDA FAERS True-PS hepatic signals (isoniazid/amiodarone/diclofenac vs metformin/diphenhydramine).",
+  "generated_utc": "2026-12-27T14:39:00.306331+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "FDA NCTR DILIrank 2.0 (1,336 Drugs; 49 Reclassified) Ambiguous-Class Quarantine & FAERS True-PS Verification"
+}

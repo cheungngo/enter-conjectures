@@ -1,0 +1,92 @@
+{
+  "study_id": "EMOL09vR",
+  "suite": "EMOL09_R1",
+  "track": "Track E — RNA Probes, Oligonucleotides, ADCs & Agents",
+  "title": "Clinical Oligonucleotide (ASO/siRNA) Delivery, FAERS True-PS Safety & LINC03112/L1HS_TE Feasibility Firewall",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.modalities",
+    "entermol.therapeutics"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-094",
+    "RULE-SEP-099"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "openfda_emol09/oligo_nusinersen_ps.json",
+    "openfda_emol09/oligo_patisiran_ps.json",
+    "openfda_emol09/oligo_inclisiran_ps.json",
+    "openfda_emol09/oligo_tofersen_ps.json",
+    "clinicaltrials_emol09/oligo_nusinersen.json"
+  ],
+  "metrics": {
+    "oligonucleotide_required_axes": [
+      "knockdown_ec50",
+      "nuclease_stability",
+      "innate_immune_tlr_screen"
+    ],
+    "clinical_oligo_faers_true_ps": {
+      "nusinersen": {
+        "top25_true_ps_total": 369,
+        "top3_terms": [
+          "PYREXIA",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "ALANINE AMINOTRANSFERASE INCREASED"
+        ]
+      },
+      "patisiran": {
+        "top25_true_ps_total": 120,
+        "top3_terms": [
+          "DYSPNOEA",
+          "HYPOTENSION",
+          "WEIGHT INCREASED"
+        ]
+      },
+      "inclisiran": {
+        "top25_true_ps_total": 706,
+        "top3_terms": [
+          "MYALGIA",
+          "ARTHRALGIA",
+          "DYSPNOEA"
+        ]
+      },
+      "tofersen": {
+        "top25_true_ps_total": 155,
+        "top3_terms": [
+          "AMYOTROPHIC LATERAL SCLEROSIS",
+          "DEATH",
+          "PNEUMONIA"
+        ]
+      }
+    },
+    "clinicaltrials_v2_counts": {
+      "oligo_nusinersen": 50,
+      "oligo_inclisiran": 50,
+      "oligo_tofersen": 10
+    },
+    "linc03112_l1hs_te_delivery_gate": "CNS_INTRATHECAL_OR_LIVER_GALNAC_REQUIRED"
+  },
+  "open_obstructions": [],
+  "conclusion": "Audited 4 FDA-approved oligonucleotides (nusinersen, patisiran, inclisiran, tofersen) across live FAERS True-PS and ClinicalTrials.gov v2 (110 trials), anchoring tissue-delivery constraints for LINC03112 and L1HS_TE.",
+  "generated_utc": "2026-12-27T14:39:00.328094+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "Clinical Oligonucleotide (ASO/siRNA) Delivery, FAERS True-PS Safety & LINC03112/L1HS_TE Feasibility Firewall"
+}

@@ -1,0 +1,100 @@
+{
+  "study_id": "EMOL09vW",
+  "suite": "EMOL09_R1",
+  "track": "Track F — Patents, Economics & Literature Credibility",
+  "title": "ChEMBL v37 Document Concentration, Citation-Lineage Inflation & Effective Independent Paper Count (N_eff)",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.credibility",
+    "entermol.literature"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-091",
+    "RULE-SEP-092"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-014"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_ldsc"
+  ],
+  "datasets_used": [
+    "chembl_lit/EGFR_CHEMBL203_docs.json",
+    "chembl_lit/ESR1_CHEMBL206_docs.json",
+    "chembl_lit/GLP1R_CHEMBL1784_docs.json",
+    "chembl_lit/PARP1_CHEMBL3105_docs.json",
+    "chembl_lit/BCL2_CHEMBL4860_docs.json",
+    "chembl_lit/NAMPT_CHEMBL1744525_docs.json"
+  ],
+  "metrics": {
+    "targets_audited": 6,
+    "mean_effective_independent_docs": 4.59,
+    "per_target": [
+      {
+        "gene": "EGFR",
+        "n_activities": 200,
+        "unique_documents": 5,
+        "top1_doc_share_pct": 62.0,
+        "hhi_concentration": 0.4632,
+        "effective_independent_docs_neff": 2.16
+      },
+      {
+        "gene": "ESR1",
+        "n_activities": 200,
+        "unique_documents": 14,
+        "top1_doc_share_pct": 19.0,
+        "hhi_concentration": 0.1069,
+        "effective_independent_docs_neff": 9.36
+      },
+      {
+        "gene": "GLP1R",
+        "n_activities": 200,
+        "unique_documents": 9,
+        "top1_doc_share_pct": 43.0,
+        "hhi_concentration": 0.2717,
+        "effective_independent_docs_neff": 3.68
+      },
+      {
+        "gene": "PARP1",
+        "n_activities": 200,
+        "unique_documents": 4,
+        "top1_doc_share_pct": 39.5,
+        "hhi_concentration": 0.2899,
+        "effective_independent_docs_neff": 3.45
+      },
+      {
+        "gene": "BCL2",
+        "n_activities": 200,
+        "unique_documents": 10,
+        "top1_doc_share_pct": 20.0,
+        "hhi_concentration": 0.1504,
+        "effective_independent_docs_neff": 6.65
+      },
+      {
+        "gene": "NAMPT",
+        "n_activities": 200,
+        "unique_documents": 4,
+        "top1_doc_share_pct": 54.5,
+        "hhi_concentration": 0.4458,
+        "effective_independent_docs_neff": 2.24
+      }
+    ]
+  },
+  "open_obstructions": [],
+  "conclusion": "Across 6 live ChEMBL v37 200-record target panels, HHI-adjusted effective independent document counts (N_eff) average only 4.6 papers per 200 activities, enforcing PROBLEM-014 lineage discounting.",
+  "generated_utc": "2026-12-27T14:39:00.502390+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "ChEMBL v37 Document Concentration, Citation-Lineage Inflation & Effective Independent Paper Count (N_eff)"
+}

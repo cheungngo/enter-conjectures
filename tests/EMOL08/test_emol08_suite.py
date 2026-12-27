@@ -34,10 +34,10 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_emol08_metadata_and_manifest_verification():
-    _check(enter_conjectures.__version__ == "131.0.0", f"Expected 131.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.115.0", f"Expected 2.115.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures.__version__ == "132.0.0", f"Expected 132.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.116.0", f"Expected 2.116.0, got {enter_conjectures.__grader_version__}")
     _check("EMOL08" in enter_conjectures.__suites__, "EMOL08 missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 114, f"Expected 114 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 115, f"Expected 115 suites, got {len(enter_conjectures.__suites__)}")
     _check(len(EXPECTED_STUDIES) == 27, f"Expected 27 EMOL08 studies, got {len(EXPECTED_STUDIES)}")
     res = verify_artifacts(REPO_ROOT)
     _check(res["n_studies"] == 27, f"Expected 27 studies, got {res['n_studies']}")
@@ -62,9 +62,9 @@ def test_emol08_zero_bare_asserts_and_zero_path_leaks():
 
 
 def test_emol08_decoupled_grading_and_drift_125():
-    sg = json.loads((REPO_ROOT / "results/grader/study_grades_3313.json").read_text(encoding="utf-8"))
-    fg = json.loads((REPO_ROOT / "results/grader/finding_grades_all_3313_studies.json").read_text(encoding="utf-8"))
-    _check(sg["n_studies"] == 3313, f"Expected 3313 studies, got {sg['n_studies']}")
+    sg = json.loads((REPO_ROOT / "results/grader/study_grades_3340.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO_ROOT / "results/grader/finding_grades_all_3340_studies.json").read_text(encoding="utf-8"))
+    _check(sg["n_studies"] == 3340, f"Expected 3340 studies, got {sg['n_studies']}")
     em8_s = [s for s in sg["studies"] if s["suite"] == "EMOL08"]
     em8_f = [f for f in fg["findings"] if f["suite"] == "EMOL08"]
     _check(len(em8_s) == 27 and len(em8_f) == 27, "EMOL08 count != 27 in grader output")

@@ -1,0 +1,47 @@
+{
+  "study_id": "EMOL09vD",
+  "suite": "EMOL09_R1",
+  "track": "Track A — Quantum, FEP & Structural Physics",
+  "title": "Conformer-Ensemble Boltzmann Weighting & Single-Pose Calibration Firewall (PROBLEM-007 / RULE-SEP-096)",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.conformers",
+    "entermol.ensembles"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-096"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-007"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "spice_2_0_1/zenodo_record_10975225.json",
+    "alphafold_db/*"
+  ],
+  "metrics": {
+    "alphafold_single_static_models": 27,
+    "targets_with_disordered_loops": 9,
+    "single_conformer_certifies_boltzmann_ensemble": false,
+    "rule_sep_096_enforced": true
+  },
+  "open_obstructions": [],
+  "conclusion": "Across 27 static AlphaFold DB models (9 with >=25% disordered regions) and SPICE 2.0.1 50-conformer ensembles, single static coordinates cannot certify Boltzmann ensemble weights (PROBLEM-007, RULE-SEP-096).",
+  "generated_utc": "2026-12-27T14:39:00.302871+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "Conformer-Ensemble Boltzmann Weighting & Single-Pose Calibration Firewall (PROBLEM-007 / RULE-SEP-096)"
+}

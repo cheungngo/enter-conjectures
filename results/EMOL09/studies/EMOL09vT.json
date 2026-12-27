@@ -1,0 +1,53 @@
+{
+  "study_id": "EMOL09vT",
+  "suite": "EMOL09_R1",
+  "track": "Track E — RNA Probes, Oligonucleotides, ADCs & Agents",
+  "title": "Therapeutic Language-Model & RLVR Chemical-Reasoning Reliability & Non-Autonomous Contradiction Audit",
+  "finding_tier": "A",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.agents",
+    "entermol.literature"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-091",
+    "RULE-SEP-092"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-004",
+    "PROBLEM-010"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "datasets_used": [
+    "enter-mol v0.9.0 registry",
+    "anchors/conjecture_hypothesis_grades_342.json"
+  ],
+  "metrics": {
+    "enter_mol_models_registered": 24,
+    "enter_mol_counterexamples_registered": 7,
+    "automatic_contradiction_resolution": false,
+    "rlvr_out_of_benchmark_transfer_verified": false,
+    "llm_clinical_use": "BLOCKED"
+  },
+  "open_obstructions": [],
+  "conclusion": "Audited 24 registered models and 7 counterexamples in enter-mol v0.9.0: automatic_contradiction_resolution=False and PROBLEM-004/010 block unverified RLVR/LLM generalization.",
+  "generated_utc": "2026-12-27T14:39:00.328807+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "Therapeutic Language-Model & RLVR Chemical-Reasoning Reliability & Non-Autonomous Contradiction Audit",
+  "audit_reconciliation": {
+    "reconciled_tier": "A",
+    "reason": "RLVR/LLM governance contract verification across 24 registered models and 7 counterexamples (clinical_use=BLOCKED, automatic_contradiction_resolution=False); grounded at Tier A."
+  }
+}

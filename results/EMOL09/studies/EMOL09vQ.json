@@ -1,0 +1,60 @@
+{
+  "study_id": "EMOL09vQ",
+  "suite": "EMOL09_R1",
+  "track": "Track E — RNA Probes, Oligonucleotides, ADCs & Agents",
+  "title": "R-BIND v1.2 RNA-Targeted Chemical Probes vs Protein-Targeted Drug Space (rna Modality Contract)",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.modalities"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-087"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-016"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "rbind/pmc6925312_rbind_v1_2.html"
+  ],
+  "metrics": {
+    "rbind_pmc6925312_live_bytes": 198426,
+    "rna_modality_required_axes": [
+      "translation_or_editing_efficiency",
+      "lnp_tissue_biodistribution",
+      "reactogenicity_screen"
+    ],
+    "rna_partial_profile_audit": {
+      "modality": "rna",
+      "required_axes": [
+        "translation_or_editing_efficiency",
+        "lnp_tissue_biodistribution",
+        "reactogenicity_screen"
+      ],
+      "missing_axes": [
+        "lnp_tissue_biodistribution",
+        "reactogenicity_screen"
+      ],
+      "modality_contract_complete": false
+    }
+  },
+  "open_obstructions": [],
+  "conclusion": "Verified R-BIND v1.2 RNA chemical-probe archive (PMC6925312) and audited the enter-mol `rna` modality contract (3 required axes), blocking protein-centric Ro5 transfer to RNA-binding probes (PROBLEM-016).",
+  "generated_utc": "2026-12-27T14:39:00.327348+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "R-BIND v1.2 RNA-Targeted Chemical Probes vs Protein-Targeted Drug Space (rna Modality Contract)"
+}

@@ -1,0 +1,52 @@
+{
+  "study_id": "EMOL09vK",
+  "suite": "EMOL09_R1",
+  "track": "Track C — DILIrank 2.0, TDC ADMET & Exposure",
+  "title": "OpenADMET ExpansionRx Unbound Plasma Binding (MPPB), Human vs Mouse Microsomal Clearance & Caco-2 Efflux Audit",
+  "finding_tier": "B",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.exposure",
+    "entermol.transport"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-083"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-011"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_ldsc"
+  ],
+  "datasets_used": [
+    "openadmet/expansionrx_rows100.json"
+  ],
+  "metrics": {
+    "live_expansionrx_rows": 100,
+    "paired_hlm_mlm_compounds": 60,
+    "spearman_hlm_vs_mlm_clint": 0.205613,
+    "caco2_efflux_gt2_count": 0,
+    "caco2_efflux_measured": 2,
+    "median_mppb_pct_unbound": 6.1
+  },
+  "open_obstructions": [],
+  "conclusion": "Across 60 paired live ExpansionRx compounds, Human vs Mouse liver microsomal CLint correlation is rho=0.206 with 0/2 showing Caco-2 efflux >2, enforcing species & exposure firewalls.",
+  "generated_utc": "2026-12-27T14:39:00.307846+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "OpenADMET ExpansionRx Unbound Plasma Binding (MPPB), Human vs Mouse Microsomal Clearance & Caco-2 Efflux Audit",
+  "audit_reconciliation": {
+    "reconciled_tier": "B",
+    "reason": "Paired ExpansionRx HLM-vs-MLM CLint (n=60, rho=0.206) is well-powered, but the Caco-2 efflux sub-audit had only n=2 measured compounds (0/2 > 2), bounding cross-assay transportability inference. Grounded at Tier B."
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "study_id": "EMOL09vX",
+  "suite": "EMOL09_R1",
+  "track": "Track G — Grand 9-Series Calibration & Closure",
+  "title": "Full 29-Target enter-conjectures Atlas v9 Multi-Modality Tractability & Unresolved U/M/D/X Closure Ledger",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.targets",
+    "entermol.modalities"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-094",
+    "RULE-SEP-099"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_coloc",
+    "enter_mr",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "anchors/atlas_v9_target_grades_29.json",
+    "anchors/conjecture_hypothesis_grades_342.json",
+    "alphafold_db/*"
+  ],
+  "metrics": {
+    "atlas_v9_targets_mapped": 29,
+    "ec_v128_finding_tiers": {
+      "B": 53,
+      "C": 83,
+      "A": 180,
+      "U": 10,
+      "M": 7,
+      "D": 5,
+      "X": 4
+    },
+    "unresolved_u_m_d_x_preserved": 26,
+    "modality_class_breakdown": {
+      "degrader_or_oligonucleotide_disorder_gated": 9,
+      "antibody_peptide_or_biased_gpcr": 4,
+      "small_molecule_or_covalent_structural": 14,
+      "oligonucleotide_or_pathway_signature": 2
+    },
+    "target_ledger": [
+      {
+        "target": "LMNA",
+        "mean_plddt": 76.38,
+        "high_disorder_flag": true,
+        "recommended_modality_class": "degrader_or_oligonucleotide_disorder_gated"
+      },
+      {
+        "target": "CCDC71L",
+        "mean_plddt": 59.97,
+        "high_disorder_flag": true,
+        "recommended_modality_class": "degrader_or_oligonucleotide_disorder_gated"
+      },
+      {
+        "target": "GLP1R",
+        "mean_plddt": 81.5,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "antibody_peptide_or_biased_gpcr"
+      },
+      {
+        "target": "NUP153",
+        "mean_plddt": 43.59,
+        "high_disorder_flag": true,
+        "recommended_modality_class": "degrader_or_oligonucleotide_disorder_gated"
+      },
+      {
+        "target": "NUP93",
+        "mean_plddt": 79.88,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "small_molecule_or_covalent_structural"
+      },
+      {
+        "target": "ATP5F1A",
+        "mean_plddt": 88.19,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "small_molecule_or_covalent_structural"
+      },
+      {
+        "target": "ATP5F1B",
+        "mean_plddt": 85.25,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "small_molecule_or_covalent_structural"
+      },
+      {
+        "target": "LMNB1",
+        "mean_plddt": 82.44,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "small_molecule_or_covalent_structural"
+      },
+      {
+        "target": "NFKB1",
+        "mean_plddt": 73.19,
+        "high_disorder_flag": true,
+        "recommended_modality_class": "degrader_or_oligonucleotide_disorder_gated"
+      },
+      {
+        "target": "ORAI1",
+        "mean_plddt": 71.31,
+        "high_disorder_flag": true,
+        "recommended_modality_class": "degrader_or_oligonucleotide_disorder_gated"
+      },
+      {
+        "target": "NDUFS1",
+        "mean_plddt": 92.75,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "small_molecule_or_covalent_structural"
+      },
+      {
+        "target": "ATP2A2",
+        "mean_plddt": 85.44,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "small_molecule_or_covalent_structural"
+      },
+      {
+        "target": "CACNA1S",
+        "mean_plddt": 71.81,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "small_molecule_or_covalent_structural"
+      },
+      {
+        "target": "JPH2",
+        "mean_plddt": 64.06,
+        "high_disorder_flag": true,
+        "recommended_modality_class": "degrader_or_oligonucleotide_disorder_gated"
+      },
+      {
+        "target": "STIM1",
+        "mean_plddt": 67.81,
+        "high_disorder_flag": true,
+        "recommended_modality_class": "degrader_or_oligonucleotide_disorder_gated"
+      },
+      {
+        "target": "ATP2A1",
+        "mean_plddt": 88.69,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "small_molecule_or_covalent_structural"
+      },
+      {
+        "target": "EIF5A",
+        "mean_plddt": 88.62,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "small_molecule_or_covalent_structural"
+      },
+      {
+        "target": "SenMayo_125",
+        "mean_plddt": null,
+        "high_disorder_flag": null,
+        "recommended_modality_class": "oligonucleotide_or_pathway_signature"
+      },
+      {
+        "target": "L1HS_TE",
+        "mean_plddt": null,
+        "high_disorder_flag": null,
+        "recommended_modality_class": "oligonucleotide_or_pathway_signature"
+      },
+      {
+        "target": "CD28",
+        "mean_plddt": 81.31,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "antibody_peptide_or_biased_gpcr"
+      },
+      {
+        "target": "IL7R",
+        "mean_plddt": 67.44,
+        "high_disorder_flag": true,
+        "recommended_modality_class": "degrader_or_oligonucleotide_disorder_gated"
+      },
+      {
+        "target": "LAG3",
+        "mean_plddt": 78.38,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "antibody_peptide_or_biased_gpcr"
+      },
+      {
+        "target": "PDCD1",
+        "mean_plddt": 74.12,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "antibody_peptide_or_biased_gpcr"
+      },
+      {
+        "target": "TCF7",
+        "mean_plddt": 57.09,
+        "high_disorder_flag": true,
+        "recommended_modality_class": "degrader_or_oligonucleotide_disorder_gated"
+      },
+      {
+        "target": "SRL",
+        "mean_plddt": 84.19,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "small_molecule_or_covalent_structural"
+      },
+      {
+        "target": "DOHH",
+        "mean_plddt": 96.06,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "small_molecule_or_covalent_structural"
+      },
+      {
+        "target": "ODC1",
+        "mean_plddt": 88.0,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "small_molecule_or_covalent_structural"
+      },
+      {
+        "target": "NAMPT",
+        "mean_plddt": 94.25,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "small_molecule_or_covalent_structural"
+      },
+      {
+        "target": "TCP1",
+        "mean_plddt": 89.0,
+        "high_disorder_flag": false,
+        "recommended_modality_class": "small_molecule_or_covalent_structural"
+      }
+    ]
+  },
+  "open_obstructions": [],
+  "conclusion": "Mapped all 29 enter-conjectures Atlas v9 targets onto multi-modality tractability classes using live AlphaFold DB pLDDT while preserving all 26 unresolved U/M/D/X conjectures.",
+  "generated_utc": "2026-12-27T14:39:00.502852+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "Full 29-Target enter-conjectures Atlas v9 Multi-Modality Tractability & Unresolved U/M/D/X Closure Ledger"
+}

@@ -1,0 +1,48 @@
+{
+  "study_id": "EMOL09vF",
+  "suite": "EMOL09_R1",
+  "track": "Track B — OpenADMET Blind Benchmarks & Ionization",
+  "title": "OpenADMET PXR (pEC50 / Emax) & AhR Nuclear-Receptor Xenobiotic Induction Cross-Talk Audit (111A-H02)",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.pharmacology"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-089",
+    "RULE-SEP-090"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "openadmet/pxr_challenge_rows100.json",
+    "openadmet/ahr_induction_meta.json"
+  ],
+  "metrics": {
+    "pxr_live_rows_audited": 100,
+    "pxr_pec50_measured": 100,
+    "pxr_median_pec50": 4.945,
+    "pxr_median_emax_log2fc": 2.105,
+    "ahr_hf_dataset_id": "openadmet/ahr-induction"
+  },
+  "open_obstructions": [],
+  "conclusion": "Audited 100 live OpenADMET PXR induction profiles (median pEC50 4.95, median Emax 2.10 log2FC) alongside AhR induction metadata to separate xenobiotic induction from ESR1/ESR2 efficacy.",
+  "generated_utc": "2026-12-27T14:39:00.304797+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "OpenADMET PXR (pEC50 / Emax) & AhR Nuclear-Receptor Xenobiotic Induction Cross-Talk Audit (111A-H02)"
+}

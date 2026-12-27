@@ -1,0 +1,92 @@
+{
+  "study_id": "EMOL09vS",
+  "suite": "EMOL09_R1",
+  "track": "Track E — RNA Probes, Oligonucleotides, ADCs & Agents",
+  "title": "Clinical Antibody-Drug Conjugate (conjugate Modality) Payload-Class Toxicity & FAERS True-PS Audit",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.modalities",
+    "entermol.therapeutics"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-093"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-009",
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "datasets_used": [
+    "openfda_emol09/adc_trastuzumab_deruxtecan_ps.json",
+    "openfda_emol09/adc_enfortumab_vedotin_ps.json",
+    "openfda_emol09/adc_sacituzumab_govitecan_ps.json",
+    "openfda_emol09/adc_brentuximab_vedotin_ps.json",
+    "clinicaltrials_emol09/adc_enhertu.json",
+    "clinicaltrials_emol09/adc_trodelvy.json"
+  ],
+  "metrics": {
+    "conjugate_required_axes": [
+      "payload_potency",
+      "linker_plasma_stability",
+      "drug_to_antibody_or_ligand_ratio"
+    ],
+    "adc_faers_true_ps": {
+      "trastuzumab_deruxtecan": {
+        "top25_true_ps_total": 5041,
+        "payload_class_toxicity_terms_in_top25": 4,
+        "top3_terms": [
+          "MYELOSUPPRESSION",
+          "DEATH",
+          "OFF LABEL USE"
+        ]
+      },
+      "enfortumab_vedotin": {
+        "top25_true_ps_total": 3211,
+        "payload_class_toxicity_terms_in_top25": 4,
+        "top3_terms": [
+          "NEUROPATHY PERIPHERAL",
+          "MALIGNANT NEOPLASM PROGRESSION",
+          "RASH"
+        ]
+      },
+      "sacituzumab_govitecan": {
+        "top25_true_ps_total": 5014,
+        "payload_class_toxicity_terms_in_top25": 3,
+        "top3_terms": [
+          "DISEASE PROGRESSION",
+          "DEATH",
+          "DIARRHOEA"
+        ]
+      },
+      "brentuximab_vedotin": {
+        "top25_true_ps_total": 7001,
+        "payload_class_toxicity_terms_in_top25": 4,
+        "top3_terms": [
+          "OFF LABEL USE",
+          "FEBRILE NEUTROPENIA",
+          "PYREXIA"
+        ]
+      }
+    },
+    "clinicaltrials_v2_enhertu_sample": 50,
+    "clinicaltrials_v2_trodelvy_sample": 50
+  },
+  "open_obstructions": [],
+  "conclusion": "Audited 4 live clinical ADCs (DXd, MMAE, SN-38 payloads) in OpenFDA FAERS True-PS and ClinicalTrials.gov v2, confirming payload-specific ILD/neutropenia/neuropathy signatures under the enter-mol `conjugate` contract.",
+  "generated_utc": "2026-12-27T14:39:00.328668+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "Clinical Antibody-Drug Conjugate (conjugate Modality) Payload-Class Toxicity & FAERS True-PS Audit"
+}

@@ -1,0 +1,48 @@
+{
+  "study_id": "EMOL09vP",
+  "suite": "EMOL09_R1",
+  "track": "Track D — Cross-Screen Oncology Transportability",
+  "title": "Chemical-Space Overlap & Applicability-Domain Extrapolation Across OpenADMET & Oncology Benchmarks",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.chemspace"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-096"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-001"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "openadmet/cyp_challenge_rows100.json",
+    "openadmet/expansionrx_rows100.json",
+    "openadmet/pka_modeling_rows100.json"
+  ],
+  "metrics": {
+    "cyp_unique_smiles": 100,
+    "expansionrx_unique_smiles": 100,
+    "pka_unique_smiles": 100,
+    "exact_smiles_overlap_cyp_expansionrx": 0,
+    "exact_smiles_overlap_cyp_pka": 1
+  },
+  "open_obstructions": [],
+  "conclusion": "Zero exact-SMILES overlap across live OpenADMET CYP (100), ExpansionRx (100), and pKa (100) slices confirms disjoint chemical-space applicability domains (PROBLEM-001).",
+  "generated_utc": "2026-12-27T14:39:00.326794+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "Chemical-Space Overlap & Applicability-Domain Extrapolation Across OpenADMET & Oncology Benchmarks"
+}

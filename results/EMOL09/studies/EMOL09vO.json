@@ -1,0 +1,49 @@
+{
+  "study_id": "EMOL09vO",
+  "suite": "EMOL09_R1",
+  "track": "Track D — Cross-Screen Oncology Transportability",
+  "title": "Activating (GoF) vs Loss-of-Function (LoF) Cancer Driver Druggability Asymmetry Audit (109B-H06/H07)",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.perturbation"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-086"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-011"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_magma",
+    "enter_fmap"
+  ],
+  "datasets_used": [
+    "gdsc/driver_genes_20221018.csv",
+    "anchors/prism_24q2_compounds.csv"
+  ],
+  "metrics": {
+    "activating_gof_drivers": 268,
+    "activating_targeted_in_prism": 90,
+    "activating_druggable_pct": 33.58,
+    "lof_tsg_drivers": 257,
+    "lof_targeted_in_prism": 40,
+    "lof_druggable_pct": 15.56
+  },
+  "open_obstructions": [],
+  "conclusion": "PRISM 24Q2 directly targets 90/268 (33.6%) activating oncogenes vs 40/257 (15.6%) LoF tumor suppressors, quantifying synthetic-lethality gaps.",
+  "generated_utc": "2026-12-27T14:39:00.326550+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "Activating (GoF) vs Loss-of-Function (LoF) Cancer Driver Druggability Asymmetry Audit (109B-H06/H07)"
+}

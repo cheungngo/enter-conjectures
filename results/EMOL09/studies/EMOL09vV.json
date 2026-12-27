@@ -1,0 +1,69 @@
+{
+  "study_id": "EMOL09vV",
+  "suite": "EMOL09_R1",
+  "track": "Track F — Patents, Economics & Literature Credibility",
+  "title": "Translational Drug-Discovery Economics, Clinical Phase Distribution & EVOI Assay-Selection Audit",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.economics",
+    "entermol.design"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-093"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "orange_book/patent.txt",
+    "clinicaltrials_emol09/*"
+  ],
+  "metrics": {
+    "clinical_trials_audited": 210,
+    "phase_distribution": {
+      "PHASE2": 70,
+      "PHASE1": 25,
+      "NA": 70,
+      "PHASE3": 38,
+      "PHASE4": 17,
+      "EARLY_PHASE1": 1
+    },
+    "status_distribution": {
+      "RECRUITING": 69,
+      "ACTIVE_NOT_RECRUITING": 38,
+      "TERMINATED": 7,
+      "UNKNOWN": 14,
+      "NOT_YET_RECRUITING": 14,
+      "COMPLETED": 65,
+      "WITHDRAWN": 1,
+      "APPROVED_FOR_MARKETING": 1,
+      "ENROLLING_BY_INVITATION": 1
+    },
+    "evoi_priority_order": [
+      "PAINS_REDOX_COUNTERSCREEN",
+      "CYP_HERG_DILI_GATE",
+      "UNBOUND_EXPOSURE_FUP",
+      "CLINICAL_BIOMARKER"
+    ]
+  },
+  "open_obstructions": [],
+  "conclusion": "Audited 210 live ClinicalTrials.gov v2 ADC/oligonucleotide trials alongside FDA Orange Book patent density, quantifying late-phase attrition risk and high-EVOI early counterscreen prioritization.",
+  "generated_utc": "2026-12-27T14:39:00.493512+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "Translational Drug-Discovery Economics, Clinical Phase Distribution & EVOI Assay-Selection Audit"
+}

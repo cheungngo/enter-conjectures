@@ -1,0 +1,52 @@
+{
+  "study_id": "EMOL09vM",
+  "suite": "EMOL09_R1",
+  "track": "Track D — Cross-Screen Oncology Transportability",
+  "title": "Wellcome Sanger GDSC1 vs GDSC2 Assay-Platform Drift & Cancer Driver-Gene Actionability Audit",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_submodules": [
+    "entermol.assays",
+    "entermol.transport"
+  ],
+  "enter_mol_rules_audited": [
+    "RULE-SEP-083"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-011"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_cell"
+  ],
+  "datasets_used": [
+    "gdsc/sanger_gdsc_downloads.html",
+    "gdsc/driver_genes_20221018.csv"
+  ],
+  "metrics": {
+    "sanger_cancer_driver_genes": 783,
+    "driver_moa_distribution": {
+      "Act": 268,
+      "ambiguous": 201,
+      "LoF": 257,
+      "fusion": 57
+    },
+    "gdsc_portal_live": true,
+    "syto60_vs_celltiterglo_pooling_blocked": true
+  },
+  "open_obstructions": [],
+  "conclusion": "Audited 783 live Sanger Cell Model Passports cancer driver genes ({'Act': 268, 'ambiguous': 201, 'LoF': 257, 'fusion': 57}), enforcing assay-platform separation between legacy GDSC1 (Syto60) and GDSC2 (CellTiter-Glo) screens (RULE-SEP-083).",
+  "generated_utc": "2026-12-27T14:39:00.310089+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v132.0.0",
+  "drift_issue": "DRIFT-126",
+  "claim_summary": "Wellcome Sanger GDSC1 vs GDSC2 Assay-Platform Drift & Cancer Driver-Gene Actionability Audit"
+}
