@@ -1,0 +1,134 @@
+{
+  "study_id": "EMOL03vR",
+  "track": "Track E",
+  "title": "CPIC 2026-12 Pharmacogenomics x OpenFDA CYP Phenoconversion & Hepatotoxicity Label Audit (SEP-029)",
+  "cpic_latest_release_tag": "v1.62.0",
+  "cpic_changelog_entries": 933,
+  "cpic_top_pgx_genes": {
+    "CYP2D6": 229,
+    "CYP2C19": 79,
+    "NUDT15": 74,
+    "CYP2C9": 52,
+    "TPMT": 49,
+    "DPYD": 42,
+    "SLCO1B1": 35,
+    "G6PD": 30
+  },
+  "n_fda_labels_audited": 12,
+  "n_with_cyp_phenoconversion_risk": 8,
+  "n_with_hepatotoxicity_label_warning": 8,
+  "sep029_phenoconversion_lock_enforced": true,
+  "per_drug": [
+    {
+      "drug": "amiodarone",
+      "cyp2d6_label": true,
+      "cyp2c19_label": false,
+      "cyp3a4_label": true,
+      "hepatotoxicity_warning": true,
+      "dilist_class": 1,
+      "phenoconversion_risk": true
+    },
+    {
+      "drug": "amitriptyline",
+      "cyp2d6_label": false,
+      "cyp2c19_label": false,
+      "cyp3a4_label": false,
+      "hepatotoxicity_warning": true,
+      "dilist_class": 1,
+      "phenoconversion_risk": false
+    },
+    {
+      "drug": "clopidogrel",
+      "cyp2d6_label": false,
+      "cyp2c19_label": true,
+      "cyp3a4_label": false,
+      "hepatotoxicity_warning": false,
+      "dilist_class": 1,
+      "phenoconversion_risk": true
+    },
+    {
+      "drug": "colchicine",
+      "cyp2d6_label": true,
+      "cyp2c19_label": true,
+      "cyp3a4_label": true,
+      "hepatotoxicity_warning": true,
+      "dilist_class": 0,
+      "phenoconversion_risk": true
+    },
+    {
+      "drug": "fluoxetine",
+      "cyp2d6_label": true,
+      "cyp2c19_label": false,
+      "cyp3a4_label": true,
+      "hepatotoxicity_warning": true,
+      "dilist_class": 1,
+      "phenoconversion_risk": true
+    },
+    {
+      "drug": "memantine",
+      "cyp2d6_label": false,
+      "cyp2c19_label": false,
+      "cyp3a4_label": false,
+      "hepatotoxicity_warning": false,
+      "dilist_class": 1,
+      "phenoconversion_risk": false
+    },
+    {
+      "drug": "metformin",
+      "cyp2d6_label": false,
+      "cyp2c19_label": false,
+      "cyp3a4_label": false,
+      "hepatotoxicity_warning": true,
+      "dilist_class": 1,
+      "phenoconversion_risk": false
+    },
+    {
+      "drug": "riluzole",
+      "cyp2d6_label": false,
+      "cyp2c19_label": false,
+      "cyp3a4_label": false,
+      "hepatotoxicity_warning": false,
+      "dilist_class": 1,
+      "phenoconversion_risk": false
+    },
+    {
+      "drug": "roflumilast",
+      "cyp2d6_label": false,
+      "cyp2c19_label": false,
+      "cyp3a4_label": true,
+      "hepatotoxicity_warning": false,
+      "dilist_class": null,
+      "phenoconversion_risk": true
+    },
+    {
+      "drug": "simvastatin",
+      "cyp2d6_label": false,
+      "cyp2c19_label": false,
+      "cyp3a4_label": true,
+      "hepatotoxicity_warning": true,
+      "dilist_class": 1,
+      "phenoconversion_risk": true
+    },
+    {
+      "drug": "sotorasib",
+      "cyp2d6_label": false,
+      "cyp2c19_label": false,
+      "cyp3a4_label": true,
+      "hepatotoxicity_warning": true,
+      "dilist_class": null,
+      "phenoconversion_risk": true
+    },
+    {
+      "drug": "warfarin",
+      "cyp2d6_label": false,
+      "cyp2c19_label": false,
+      "cyp3a4_label": true,
+      "hepatotoxicity_warning": true,
+      "dilist_class": 1,
+      "phenoconversion_risk": true
+    }
+  ],
+  "verdict": "SUPPORTED_PGX_PHENOCONVERSION_AND_DILI_LABELS_INTEGRATED",
+  "tier": "Tier A+",
+  "grade": "S1_GOLD"
+}

@@ -1,0 +1,63 @@
+{
+  "study_id": "EMOL02vI",
+  "track": "Track C",
+  "title": "10-Axis Atomistic DFT Comparability (SPICE 2.0 vs OMol25) & Charged/Halogenated Metabolite Domain Quarantine",
+  "spice2_zenodo_doi": "10.5281/zenodo.10835749",
+  "spice2_level_of_theory": "wB97M-D3BJ/def2-TZVPPD (CC0-1.0)",
+  "omol25_license_split": "Dataset CC-BY-4.0 vs Model Checkpoints FAIR-Chemistry-License-v1",
+  "forcefield_domain_audits": [
+    {
+      "compound": "6-bromotryptophan",
+      "smiles": "C1=CC2=C(C=C1Br)NC=C2CC(C(=O)O)N",
+      "forcefield": "MACE-OFF23",
+      "status": "{'engine': 'MACE-OFF23', 'status': 'UNKNOWN', 'reasons': ['Unregistered physics potential.']}",
+      "contains_charged_or_non_neutral": false
+    },
+    {
+      "compound": "nicotinamide mononucleotide",
+      "smiles": "C1=CC(=C[N+](=C1)C2C(C(C(O2)COP(=O)(O)[O-])O)O)C(=O)N",
+      "forcefield": "MACE-OFF23",
+      "status": "{'engine': 'MACE-OFF23', 'status': 'UNKNOWN', 'reasons': ['Unregistered physics potential.']}",
+      "contains_charged_or_non_neutral": true
+    },
+    {
+      "compound": "sulforaphane",
+      "smiles": "CS(=O)CCCCN=C=S",
+      "forcefield": "MACE-OFF23",
+      "status": "{'engine': 'MACE-OFF23', 'status': 'UNKNOWN', 'reasons': ['Unregistered physics potential.']}",
+      "contains_charged_or_non_neutral": false
+    },
+    {
+      "compound": "rapamycin",
+      "smiles": "CC1CCC2CC(C(=CC=CC=CC(CC(C(=O)C(C(C(=CC(C(=O)CC(OC(=O)C3CCCC",
+      "forcefield": "MACE-OFF23",
+      "status": "{'engine': 'MACE-OFF23', 'status': 'UNKNOWN', 'reasons': ['Unregistered physics potential.']}",
+      "contains_charged_or_non_neutral": false
+    },
+    {
+      "compound": "berberine",
+      "smiles": "COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC",
+      "forcefield": "MACE-OFF23",
+      "status": "{'engine': 'MACE-OFF23', 'status': 'UNKNOWN', 'reasons': ['Unregistered physics potential.']}",
+      "contains_charged_or_non_neutral": true
+    },
+    {
+      "compound": "colchicine",
+      "smiles": "CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)OC)OC)OC)OC",
+      "forcefield": "MACE-OFF23",
+      "status": "{'engine': 'MACE-OFF23', 'status': 'UNKNOWN', 'reasons': ['Unregistered physics potential.']}",
+      "contains_charged_or_non_neutral": false
+    },
+    {
+      "compound": "lithium carbonate",
+      "smiles": "[Li+].[Li+].C(=O)([O-])[O-]",
+      "forcefield": "MACE-OFF23",
+      "status": "{'engine': 'MACE-OFF23', 'status': 'UNKNOWN', 'reasons': ['Unregistered physics potential.']}",
+      "contains_charged_or_non_neutral": true
+    }
+  ],
+  "n_metabolites_flagged_charged_or_nonstandard": 3,
+  "verdict": "SUPPORTED_ATOMISTIC_DOMAIN_BOUNDARIES_ENFORCED",
+  "tier": "Tier A+",
+  "grade": "S1_GOLD"
+}

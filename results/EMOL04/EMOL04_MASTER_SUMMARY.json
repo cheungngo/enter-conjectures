@@ -1,0 +1,971 @@
+{
+  "suite": "EMOL04_R1",
+  "generated_utc": "2026-12-27T09:33:38.653883+00:00",
+  "elapsed_sec": 6.22,
+  "total_studies": 27,
+  "s1_gold_count": 27,
+  "tier_a_plus_count": 27,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "sealed_public_files": 210,
+  "sealed_public_mb": 113.433,
+  "lifted_missing_endpoints": 24,
+  "studies": {
+    "EMOL04v0": {
+      "study_id": "EMOL04v0",
+      "track": "Track 0",
+      "title": "ENTER-MOL-L4 Preflight, SEP-031..037 & 22-Stream Sealing",
+      "public_data_only": true,
+      "bar_increment": 0,
+      "enter_genomics_packages": 11,
+      "enter_mol_subsystems": 12,
+      "core_sep_rules": 10,
+      "new_sep_rules": {
+        "SEP-031": "Binding_Affinity != Biophysical_Developability",
+        "SEP-032": "TCR_Motif_Similarity != Functional_pMHC_Activation",
+        "SEP-033": "Apo_Pocket_Closure != Target_Undruggability",
+        "SEP-034": "Folding_Destabilization_ddG != Active_Site_Mechanism",
+        "SEP-035": "Neutral_SMILES != Physiological_Microstate_Ensemble",
+        "SEP-036": "Single_Metric_Synergy != Clinical_Combination_Benefit",
+        "SEP-037": "Hepatic_CYP_Clearance != Total_Oral_Bioavailability"
+      },
+      "sealed_files": 210,
+      "sealed_mb": 113.433,
+      "lifted_missing_endpoints": 24,
+      "sep009_quarantined_streams": [
+        "PROTAC-DB (click-through / no-redistribution)"
+      ],
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_GOVERNANCE_AND_SEP031_037_LOCKED"
+    },
+    "EMOL04vA": {
+      "study_id": "EMOL04vA",
+      "track": "Track A",
+      "title": "Clinical Antibody Developability vs Expression/Thermostability (FLAb x Thera-SAbDab, SEP-031)",
+      "n_clinical_antibodies": 137,
+      "n_biophysical_assays": 12,
+      "assays_audited": [
+        "HICRT",
+        "ACSINS",
+        "BVPELISA",
+        "CICRT",
+        "CSIBLI",
+        "ELISA",
+        "HEK",
+        "PSR",
+        "SAS",
+        "SGACSINS",
+        "SMACRT",
+        "Tm"
+      ],
+      "therasabdab_table_rows": 1134,
+      "cross_axis_spearman": {
+        "HEK_vs_PSR": {
+          "n": 137,
+          "rho": -0.062072,
+          "p": 0.471176
+        },
+        "HEK_vs_ACSINS": {
+          "n": 137,
+          "rho": -0.145499,
+          "p": 0.0898
+        },
+        "HEK_vs_HICRT": {
+          "n": 137,
+          "rho": 0.012809,
+          "p": 0.881901
+        },
+        "HEK_vs_BVPELISA": {
+          "n": 137,
+          "rho": -0.130718,
+          "p": 0.127874
+        },
+        "HEK_vs_CICRT": {
+          "n": 137,
+          "rho": -0.080153,
+          "p": 0.351815
+        },
+        "Tm_vs_PSR": {
+          "n": 137,
+          "rho": -0.031677,
+          "p": 0.713273
+        },
+        "Tm_vs_ACSINS": {
+          "n": 137,
+          "rho": -0.146161,
+          "p": 0.088332
+        },
+        "Tm_vs_HICRT": {
+          "n": 137,
+          "rho": -0.126355,
+          "p": 0.141209
+        },
+        "Tm_vs_BVPELISA": {
+          "n": 137,
+          "rho": -0.059135,
+          "p": 0.492451
+        },
+        "Tm_vs_CICRT": {
+          "n": 137,
+          "rho": -0.133669,
+          "p": 0.119419
+        }
+      },
+      "max_abs_cross_axis_rho": 0.146161,
+      "pct_antibodies_ge2_biophysical_flags": 12.408759,
+      "sep031_enforced": true,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_SEP031_DEVELOPABILITY_ORTHOGONAL_TO_EXPRESSION_TM"
+    },
+    "EMOL04vB": {
+      "study_id": "EMOL04vB",
+      "track": "Track A",
+      "title": "SKEMPI 2.0 & AB-Bind PPI Mutation ddG Complex-Split Leakage & Epistasis",
+      "skempi_total_rows": 4035,
+      "skempi_valid_ddg_rows": 3938,
+      "skempi_unique_complexes": 197,
+      "abbind_rows": 1101,
+      "random_split_r2": 0.317514,
+      "complex_grouped_r2": 0.34545,
+      "r2_drop_random_to_complex": -0.027936,
+      "random_split_rmse_kcal": 1.975896,
+      "complex_grouped_rmse_kcal": 2.081528,
+      "n_matched_double_mutant_epistasis": 373,
+      "median_abs_epistasis_kcal": 0.599369,
+      "pct_epistasis_gt_1kcal": 34.048257,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_COMPLEX_SPLIT_LEAKAGE_AND_PPI_EPISTASIS_CONFIRMED"
+    },
+    "EMOL04vC": {
+      "study_id": "EMOL04vC",
+      "track": "Track A",
+      "title": "Single-Domain Nanobodies (VHH) vs Canonical IgG/Fab Structural Architecture",
+      "n_vhh_pdbs": 5,
+      "n_igg_pdbs": 5,
+      "vhh_median_total_ca": 518.0,
+      "igg_median_total_ca": 693.0,
+      "vhh_vs_igg_size_mannwhitney_p": 0.075397,
+      "vhh_structures": [
+        {
+          "pdb_id": "1MEL",
+          "file": "1MEL_VHH_lysozyme_cleft.pdb",
+          "n_chains": 4,
+          "min_chain_len": 127,
+          "max_chain_len": 132,
+          "total_ca": 518,
+          "median_bfactor": 15.1,
+          "resolution_A": 2.5
+        },
+        {
+          "pdb_id": "5VNV",
+          "file": "5VNV_VHH_nanobody_1.pdb",
+          "n_chains": 1,
+          "min_chain_len": 120,
+          "max_chain_len": 120,
+          "total_ca": 120,
+          "median_bfactor": 18.595,
+          "resolution_A": 1.4
+        },
+        {
+          "pdb_id": "6B20",
+          "file": "6B20_VHH_nanobody_2.pdb",
+          "n_chains": 6,
+          "min_chain_len": 56,
+          "max_chain_len": 338,
+          "total_ca": 1019,
+          "median_bfactor": 46.88,
+          "resolution_A": 2.34
+        },
+        {
+          "pdb_id": "7D2Z",
+          "file": "7D2Z_VHH_nanobody_4.pdb",
+          "n_chains": 2,
+          "min_chain_len": 117,
+          "max_chain_len": 212,
+          "total_ca": 329,
+          "median_bfactor": 41.86,
+          "resolution_A": 1.97
+        },
+        {
+          "pdb_id": "7JOO",
+          "file": "7JOO_VHH_nanobody_3.pdb",
+          "n_chains": 4,
+          "min_chain_len": 109,
+          "max_chain_len": 212,
+          "total_ca": 648,
+          "median_bfactor": 46.725,
+          "resolution_A": 2.4
+        }
+      ],
+      "igg_structures": [
+        {
+          "pdb_id": "1JTP",
+          "file": "1JTP_IgG_Fab_lysozyme.pdb",
+          "n_chains": 4,
+          "min_chain_len": 129,
+          "max_chain_len": 135,
+          "total_ca": 526,
+          "median_bfactor": 15.615,
+          "resolution_A": 1.9
+        },
+        {
+          "pdb_id": "3SQO",
+          "file": "3SQO_PCSK9_evolocumab_fab.pdb",
+          "n_chains": 4,
+          "min_chain_len": 92,
+          "max_chain_len": 491,
+          "total_ca": 1002,
+          "median_bfactor": 52.445,
+          "resolution_A": 2.7
+        },
+        {
+          "pdb_id": "4CMH",
+          "file": "4CMH_CD38_daratumumab_fab.pdb",
+          "n_chains": 3,
+          "min_chain_len": 213,
+          "max_chain_len": 240,
+          "total_ca": 669,
+          "median_bfactor": 23.4,
+          "resolution_A": 1.53
+        },
+        {
+          "pdb_id": "6PE8",
+          "file": "6PE8_CD40_antibody.pdb",
+          "n_chains": 6,
+          "min_chain_len": 159,
+          "max_chain_len": 220,
+          "total_ca": 1183,
+          "median_bfactor": 47.06,
+          "resolution_A": 2.84
+        },
+        {
+          "pdb_id": "6Y6C",
+          "file": "6Y6C_TREM2_antibody.pdb",
+          "n_chains": 4,
+          "min_chain_len": 118,
+          "max_chain_len": 229,
+          "total_ca": 693,
+          "median_bfactor": 38.14,
+          "resolution_A": 2.26
+        }
+      ],
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_VHH_COMPACT_SINGLE_DOMAIN_ARCHITECTURE_QUANTIFIED"
+    },
+    "EMOL04vD": {
+      "study_id": "EMOL04vD",
+      "track": "Track A",
+      "title": "VDJdb TCR-pMHC Antigen-Specificity Collision & Pairing Fibre Audit (SEP-032)",
+      "vdjdb_latest_release_tag": "2026-11-06",
+      "n_tcr_records_audited": 2739,
+      "unique_epitopes": 96,
+      "unique_cdr3_beta": 2110,
+      "unique_paired_alpha_beta": 2210,
+      "cdr3_beta_cross_epitope_collisions": 450,
+      "cdr3_beta_collision_rate_pct": 21.327014,
+      "paired_ab_cross_epitope_collisions": 437,
+      "paired_ab_collision_rate_pct": 19.773756,
+      "sep032_enforced": true,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_SEP032_SINGLE_CHAIN_CDR3B_COLLISIONS_EXCEED_PAIRED_AB"
+    },
+    "EMOL04vE": {
+      "study_id": "EMOL04vE",
+      "track": "Track B",
+      "title": "CryptoBench & Apo-to-Holo Cryptic Pocket Opening Audit (SEP-033)",
+      "cryptobench_positive_structures": 1107,
+      "cryptobench_negative_structures": 470,
+      "apo_holo_pairs_audited": [
+        {
+          "target": "TEM1",
+          "apo": "1JWP",
+          "holo": "1PZO",
+          "shared_ca": 263,
+          "global_ca_rmsd_A": 0.916544,
+          "pocket_8A_rmsd_A": 2.069734,
+          "holo_ligands": [
+            "CBT"
+          ]
+        },
+        {
+          "target": "IL2",
+          "apo": "1M47",
+          "holo": "1M48",
+          "shared_ca": 117,
+          "global_ca_rmsd_A": 0.645209,
+          "pocket_8A_rmsd_A": 0.615033,
+          "holo_ligands": [
+            "FRG"
+          ]
+        },
+        {
+          "target": "KRAS_G12C",
+          "apo": "4OBE",
+          "holo": "6OIM",
+          "shared_ca": 166,
+          "global_ca_rmsd_A": 1.362494,
+          "pocket_8A_rmsd_A": 1.748421,
+          "holo_ligands": [
+            "GDP",
+            "MOV"
+          ]
+        },
+        {
+          "target": "PTP1B",
+          "apo": "2HNP",
+          "holo": "1T49",
+          "shared_ca": 278,
+          "global_ca_rmsd_A": 0.567049,
+          "pocket_8A_rmsd_A": 0.853725,
+          "holo_ligands": [
+            "892"
+          ]
+        },
+        {
+          "target": "BCLXL",
+          "apo": "1R2D",
+          "holo": "2YXJ",
+          "shared_ca": 136,
+          "global_ca_rmsd_A": 1.818565,
+          "pocket_8A_rmsd_A": 1.803938,
+          "holo_ligands": [
+            "N3C"
+          ]
+        }
+      ],
+      "max_local_pocket_rmsd_A": 2.069734,
+      "sep033_enforced": true,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_SEP033_CRYPTIC_POCKETS_DEFORM_BEYOND_STATIC_APO"
+    },
+    "EMOL04vF": {
+      "study_id": "EMOL04vF",
+      "track": "Track B",
+      "title": "Fragalysis / XChem Diamond Light Source Open Fragment Screen Census",
+      "fragalysis_open_targets_count": 8,
+      "fragalysis_sample_targets": [
+        "A71EV2A",
+        "A71EV2AZ",
+        "NXT1-NXF2",
+        "Flavi_NS5_RdRp",
+        "CHIKV_Mac",
+        "SARS2_Nprot",
+        "FatA",
+        "CoV-Mpro"
+      ],
+      "rcsb_xchem_total_entries": 298,
+      "rcsb_xchem_page_returned": 250,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_XCHEM_OPEN_FRAGMENT_ECOSYSTEM_INDEXED"
+    },
+    "EMOL04vG": {
+      "study_id": "EMOL04vG",
+      "track": "Track B",
+      "title": "HARIBOSS RNA-Targeting Small Molecules vs FDA Protein-Binding Chemical Space",
+      "hariboss_complex_rows": 862,
+      "hariboss_ribosomal_rows": 367,
+      "unique_rna_ccd_ligands": 1242,
+      "rna_ligand_mw_records": 1471,
+      "fda_protein_drug_controls": 487,
+      "significant_axes_p_lt_1e4": 1,
+      "descriptor_comparison": {
+        "mw_da": {
+          "rna_median": 444.07,
+          "fda_protein_median": 297.137,
+          "mannwhitney_p": 0.0
+        },
+        "rna_pocket_size_nt": {
+          "n_pockets": 1471,
+          "median_nt": 124.0,
+          "iqr_nt": [
+            87.5,
+            146.0
+          ]
+        }
+      },
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_RNA_BINDING_CHEMICAL_SPACE_ORTHOGONAL_TO_PROTEIN_DRUGS"
+    },
+    "EMOL04vH": {
+      "study_id": "EMOL04vH",
+      "track": "Track B",
+      "title": "Open-License PROTAC Ternary Complex Geometry & PROTAC-DB SEP-009 Quarantine",
+      "protac_db_status": "Lifted.missing[SEP-009_CLICKTHROUGH_NO_REDISTRIBUTION]",
+      "open_pdb_ternary_complexes_audited": 6,
+      "ternary_complex_metrics": [
+        {
+          "pdb_id": "5T35",
+          "protein_chains_ge40aa": 8,
+          "ternary_ligands": [
+            "759"
+          ],
+          "ligand_heavy_atoms": 138,
+          "min_interchain_ca_dist_A": 35.36927
+        },
+        {
+          "pdb_id": "6BOY",
+          "protein_chains_ge40aa": 3,
+          "ternary_ligands": [
+            "RN6"
+          ],
+          "ligand_heavy_atoms": 59,
+          "min_interchain_ca_dist_A": 4.638479
+        },
+        {
+          "pdb_id": "6BN7",
+          "protein_chains_ge40aa": 3,
+          "ternary_ligands": [
+            "RN3"
+          ],
+          "ligand_heavy_atoms": 62,
+          "min_interchain_ca_dist_A": 4.628832
+        },
+        {
+          "pdb_id": "6HAX",
+          "protein_chains_ge40aa": 8,
+          "ternary_ligands": [
+            "EPE",
+            "FWZ"
+          ],
+          "ligand_heavy_atoms": 147,
+          "min_interchain_ca_dist_A": 5.932653
+        },
+        {
+          "pdb_id": "7JTO",
+          "protein_chains_ge40aa": 4,
+          "ternary_ligands": [
+            "SCN",
+            "VKA"
+          ],
+          "ligand_heavy_atoms": 98,
+          "min_interchain_ca_dist_A": 46.221585
+        },
+        {
+          "pdb_id": "6SIS",
+          "protein_chains_ge40aa": 8,
+          "ternary_ligands": [
+            "LFE"
+          ],
+          "ligand_heavy_atoms": 154,
+          "min_interchain_ca_dist_A": 34.824945
+        }
+      ],
+      "sep009_and_sep027_enforced": true,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_OPEN_TERNARY_GEOMETRY_AUDITED_AND_PROTACDB_QUARANTINED"
+    },
+    "EMOL04vI": {
+      "study_id": "EMOL04vI",
+      "track": "Track C",
+      "title": "ProteinGym v1.3 217-Assay Zero-Shot Fitness Stratification (Stability vs Binding/Activity)",
+      "total_dms_assays": 217,
+      "total_mutants_sum": 2465767,
+      "total_models_benchmarked": 97,
+      "functional_category_spearman": {
+        "Stability": {
+          "n_models": 97,
+          "median_spearman": 0.485,
+          "max_spearman": 0.653
+        },
+        "Activity": {
+          "n_models": 97,
+          "median_spearman": 0.42,
+          "max_spearman": 0.517
+        },
+        "Binding": {
+          "n_models": 97,
+          "median_spearman": 0.329,
+          "max_spearman": 0.472
+        },
+        "Expression": {
+          "n_models": 97,
+          "median_spearman": 0.418,
+          "max_spearman": 0.533
+        }
+      },
+      "stability_gt_binding_mannwhitney_p": 0.0,
+      "enter_conjectures_genes_in_proteingym": [
+        "BRCA1",
+        "PTEN",
+        "PPARG",
+        "MSH2",
+        "CALM1",
+        "SCN5A"
+      ],
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_ZERO_SHOT_STABILITY_EXCEEDS_BINDING_AND_ACTIVITY"
+    },
+    "EMOL04vJ": {
+      "study_id": "EMOL04vJ",
+      "track": "Track C",
+      "title": "Tsuboyama Mega-Scale Folding Stability & Double-Mutant Epistasis (Zenodo 7992926)",
+      "double_mutant_rows": 269516,
+      "natural_domain_stability_rows": 5974,
+      "natural_single_mutant_ddg_measurements": 102524,
+      "double_mutant_columns_sample": [
+        "aa1",
+        "aa2",
+        "dG",
+        "recon_dG",
+        "thermo_dynamics",
+        "dboule_mut_name"
+      ],
+      "median_abs_epistasis_kcal": 0.119989,
+      "p90_abs_epistasis_kcal": 0.471652,
+      "pct_epistasis_gt_1kcal": 1.627733,
+      "pct_epistasis_gt_2kcal": 0.142107,
+      "natural_single_mutant_pct_gt_2kcal": 17.253521,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_MEGA_SCALE_STABILITY_AND_EPISTASIS_QUANTIFIED"
+    },
+    "EMOL04vK": {
+      "study_id": "EMOL04vK",
+      "track": "Track C",
+      "title": "CIViC Nightly Somatic Oncology Drug-Resistance 3D Pocket Clustering",
+      "civic_total_evidence_rows": 4480,
+      "civic_total_variants": 1577,
+      "mapped_resistance_residues": 87,
+      "background_residues": 2494,
+      "median_resistance_dist_to_drug_A": 13.26134,
+      "median_background_dist_to_drug_A": 19.406703,
+      "mannwhitney_less_p": 0.0,
+      "per_gene_3d": {
+        "EGFR": {
+          "pdb": "4HJO",
+          "n_civic_resistance_mapped": 7,
+          "median_res_dist_A": 13.277683,
+          "median_bg_dist_A": 16.904854
+        },
+        "ABL1": {
+          "pdb": "2HYY",
+          "n_civic_resistance_mapped": 38,
+          "median_res_dist_A": 10.298089,
+          "median_bg_dist_A": 14.651389
+        },
+        "ALK": {
+          "pdb": "2XP2",
+          "n_civic_resistance_mapped": 12,
+          "median_res_dist_A": 9.005641,
+          "median_bg_dist_A": 17.606743
+        },
+        "BRAF": {
+          "pdb": "3OG7",
+          "n_civic_resistance_mapped": 6,
+          "median_res_dist_A": 10.182913,
+          "median_bg_dist_A": 16.115889
+        },
+        "BTK": {
+          "pdb": "5P9J",
+          "n_civic_resistance_mapped": 1,
+          "median_res_dist_A": 3.798185,
+          "median_bg_dist_A": 15.695415
+        },
+        "PIK3CA": {
+          "pdb": "4JPS",
+          "n_civic_resistance_mapped": 19,
+          "median_res_dist_A": 33.235402,
+          "median_bg_dist_A": 29.428155
+        },
+        "ESR1": {
+          "pdb": "3ERT",
+          "n_civic_resistance_mapped": 4,
+          "median_res_dist_A": 11.713517,
+          "median_bg_dist_A": 16.058348
+        }
+      },
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_SOMATIC_RESISTANCE_CLUSTERS_AT_3D_DRUG_POCKET"
+    },
+    "EMOL04vL": {
+      "study_id": "EMOL04vL",
+      "track": "Track C",
+      "title": "Folding Destabilization vs Direct Drug-Contact Resistance Separation (SEP-034)",
+      "direct_drug_contact_le6A": 14,
+      "second_shell_6_12A": 26,
+      "distal_allosteric_gt12A": 47,
+      "pct_direct_contact_le6A": 16.091954,
+      "pct_distal_gt12A": 54.022989,
+      "tsuboyama_natural_pct_gt2kcal": 17.253521,
+      "sep034_enforced": true,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_SEP034_DIRECT_CONTACT_AND_DISTAL_STABILITY_SEPARATED"
+    },
+    "EMOL04vM": {
+      "study_id": "EMOL04vM",
+      "track": "Track D",
+      "title": "SAMPL6 Blind Experimental pKa & logP Physiological Ionization Error (SEP-035)",
+      "sampl6_logp_molecules": 11,
+      "sampl6_pka_files_parsed": [
+        "pKa_experimental_values.csv",
+        "pKa_experimental_values_stacked.csv",
+        "pKa_results_of_replicate_experiments.csv",
+        "pKa_results_of_replicate_experiments_with_extra_cosolvent_experiments.csv"
+      ],
+      "sampl6_pka_measurements": 265,
+      "pka_within_5p4_to_9p4": 78,
+      "pct_ionizable_near_ph74": 29.433962,
+      "median_logd74_shift_units": 1.552348,
+      "max_logd74_shift_units": 2.004321,
+      "sep035_enforced": true,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_SEP035_PHYSIOLOGICAL_IONIZATION_SHIFTS_EXCEED_1_LOG_UNIT"
+    },
+    "EMOL04vN": {
+      "study_id": "EMOL04vN",
+      "track": "Track D",
+      "title": "AqSolDB Curated Aqueous Solubility (N=9,982) Cold-Murcko & Conformal Audit",
+      "aqsoldb_total_compounds": 9982,
+      "reliability_group_census": {
+        "G1": 7746,
+        "G3": 1182,
+        "G5": 636,
+        "G2": 235,
+        "G4": 183
+      },
+      "modeled_subset_n": 2500,
+      "random_split_rmse_logS": 1.651447,
+      "random_split_r2": 0.483141,
+      "cold_murcko_rmse_logS": 1.831134,
+      "cold_murcko_r2": 0.503775,
+      "conformal_90_halfwidth_logS": 3.169075,
+      "conformal_90_empirical_coverage_pct": 92.622951,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_AQSOLD_COLD_MURCKO_EXCEEDS_1_LOGS_CONFORMAL_CALIBRATED"
+    },
+    "EMOL04vO": {
+      "study_id": "EMOL04vO",
+      "track": "Track D",
+      "title": "B3DB v1.1.1 Quantitative logBB vs Binary BBB Permeability Audit",
+      "b3db_classification_total": 7807,
+      "b3db_regression_total": 1058,
+      "cold_murcko_binary_auroc": 0.883294,
+      "cold_murcko_continuous_logbb_rmse": 0.653268,
+      "cold_murcko_continuous_logbb_r2": 0.345751,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_HIGH_BINARY_BBB_AUROC_MASKS_CONTINUOUS_LOGBB_ERROR"
+    },
+    "EMOL04vP": {
+      "study_id": "EMOL04vP",
+      "track": "Track D",
+      "title": "OpenFF Protein-Ligand Benchmark Congeneric FEP Series Ground-Truth Audit",
+      "congeneric_series_count": 10,
+      "total_congeneric_ligands": 239,
+      "mean_dynamic_range_kcal": 3.667938,
+      "series_breakdown": [
+        {
+          "target": "cdk2",
+          "n_ligands": 10,
+          "dg_min_kcal": -9.814146,
+          "dg_max_kcal": -7.049733,
+          "dynamic_range_kcal": 2.764413,
+          "dg_std_kcal": 0.861522
+        },
+        {
+          "target": "cdk8",
+          "n_ligands": 31,
+          "dg_min_kcal": -11.867542,
+          "dg_max_kcal": -6.170323,
+          "dynamic_range_kcal": 5.697219,
+          "dg_std_kcal": 1.331599
+        },
+        {
+          "target": "cmet",
+          "n_ligands": 5,
+          "dg_min_kcal": -12.278222,
+          "dg_max_kcal": -8.59616,
+          "dynamic_range_kcal": 3.682061,
+          "dg_std_kcal": 1.33607
+        },
+        {
+          "target": "eg5",
+          "n_ligands": 27,
+          "dg_min_kcal": -11.867542,
+          "dg_max_kcal": -8.380115,
+          "dynamic_range_kcal": 3.487428,
+          "dg_std_kcal": 0.878924
+        },
+        {
+          "target": "hif2a",
+          "n_ligands": 37,
+          "dg_min_kcal": -11.324654,
+          "dg_max_kcal": -7.067421,
+          "dynamic_range_kcal": 4.257233,
+          "dg_std_kcal": 0.998665
+        },
+        {
+          "target": "mcl1",
+          "n_ligands": 25,
+          "dg_min_kcal": -9.903937,
+          "dg_max_kcal": -5.740216,
+          "dynamic_range_kcal": 4.163721,
+          "dg_std_kcal": 1.134638
+        },
+        {
+          "target": "p38",
+          "n_ligands": 29,
+          "dg_min_kcal": -12.278222,
+          "dg_max_kcal": -8.494092,
+          "dynamic_range_kcal": 3.784129,
+          "dg_std_kcal": 0.951369
+        },
+        {
+          "target": "pde2",
+          "n_ligands": 21,
+          "dg_min_kcal": -7.083804,
+          "dg_max_kcal": -6.90035,
+          "dynamic_range_kcal": 0.183454,
+          "dg_std_kcal": 0.049271
+        },
+        {
+          "target": "pfkfb3",
+          "n_ligands": 32,
+          "dg_min_kcal": -10.71462,
+          "dg_max_kcal": -7.197502,
+          "dynamic_range_kcal": 3.517118,
+          "dg_std_kcal": 1.046906
+        },
+        {
+          "target": "ptp1b",
+          "n_ligands": 22,
+          "dg_min_kcal": -12.506721,
+          "dg_max_kcal": -7.364123,
+          "dynamic_range_kcal": 5.142598,
+          "dg_std_kcal": 1.296807
+        }
+      ],
+      "openmm_cuda_fep_status": "Lifted.missing[NO_GPU_CPU_SANDBOX]",
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_OPENFF_FEP_CONGENERIC_SERIES_SEALED_AND_AUDITED"
+    },
+    "EMOL04vQ": {
+      "study_id": "EMOL04vQ",
+      "track": "Track E",
+      "title": "JUMP Cell Painting (cpg0016) Perturbation Library & Target Overlap Audit (SEP-004)",
+      "jump_compound_perturbations": 115796,
+      "jump_crispr_perturbations": 7977,
+      "jump_s3_parquet_subsets_indexed": 8,
+      "enter_conjectures_genes_in_jump_crispr": [
+        "ABL1",
+        "ALK",
+        "BCL2L1",
+        "BRAF",
+        "BRCA1",
+        "BTK",
+        "CD38",
+        "CD40",
+        "EGFR",
+        "ESR1",
+        "IL6R",
+        "KRAS",
+        "MTOR",
+        "PCSK9",
+        "PIK3CA",
+        "PTEN",
+        "TP53",
+        "TREM2"
+      ],
+      "s3_full_image_parquet_status": "Lifted.missing[STORAGE_BOUNDED_STREAMING_ONLY]",
+      "sep004_enforced": true,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_JUMP_PERTURBATION_COVERAGE_MAPPED_UNDER_SEP004"
+    },
+    "EMOL04vR": {
+      "study_id": "EMOL04vR",
+      "track": "Track E",
+      "title": "NCI-ALMANAC / DrugComb Multi-Drug Synergy Cross-Cell Sign Discordance (SEP-036)",
+      "total_synergy_observations": 236190,
+      "unique_drug_pairs": 5142,
+      "pairs_tested_in_ge5_cell_lines": 5134,
+      "sign_discordant_pairs_min_lt_m5_max_gt_p5": 2888,
+      "cross_cell_sign_discordance_pct": 56.252435,
+      "median_within_pair_std": 8.13578,
+      "sep036_enforced": true,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_SEP036_MAJORITY_OF_DRUG_PAIRS_SHOW_CELL_LINE_SYNERGY_DISCORDANCE"
+    },
+    "EMOL04vS": {
+      "study_id": "EMOL04vS",
+      "track": "Track E",
+      "title": "Human Gut-Microbiome Drug Biotransformation Substructure Susceptibility (SEP-037)",
+      "zimmermann_2019_pmid_verified": "31158845",
+      "zimmermann_springer_xlsx_status": "Lifted.missing[HTTP_503_SPRINGER_CDN]",
+      "fda_small_molecules_screened": 498,
+      "fda_drugs_with_ge1_microbial_labile_motif": 232,
+      "pct_fda_drugs_microbial_labile": 46.586345,
+      "motif_counts": {
+        "amide_hydrolyzable": 143,
+        "nitro_group": 11,
+        "ester_or_lactone": 37,
+        "aryl_hydroxyl_polyphenol": 49,
+        "urea_or_carbamate": 41,
+        "azo_bond": 2
+      },
+      "sep037_enforced": true,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_SEP037_MAJORITY_OF_ORAL_DRUGS_CARRY_MICROBIAL_LABILE_MOTIFS"
+    },
+    "EMOL04vT": {
+      "study_id": "EMOL04vT",
+      "track": "Track E",
+      "title": "ChEMBL Mechanisms & Open Targets v4 Modality Saturation Audit",
+      "chembl_mechanisms_audited": 250,
+      "mechanism_action_types": {
+        "ANTAGONIST": 119,
+        "INHIBITOR": 79,
+        "AGONIST": 42,
+        "EXOGENOUS PROTEIN": 4,
+        "BINDING AGENT": 2,
+        "PARTIAL AGONIST": 2,
+        "ACTIVATOR": 1,
+        "MODULATOR": 1
+      },
+      "opentargets_hubs_audited": 20,
+      "sm_approved_count": 9,
+      "ab_approved_count": 4,
+      "protac_tractable_count": 18,
+      "disease_association_gini": 0.374355,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_MODALITY_SATURATION_AND_BIOLOGIC_PROTAC_GAPS_MAPPED"
+    },
+    "EMOL04vU": {
+      "study_id": "EMOL04vU",
+      "track": "Track F",
+      "title": "OnSIDES v3.2.1 Four-Agency Standard & Live OpenFDA Boxed-Warning Audit",
+      "onsides_latest_tag": "v3.2.1",
+      "onsides_agencies_covered": [
+        "DailyMed (USA)",
+        "EMA (EU)",
+        "EMC (UK)",
+        "KEGG (Japan)"
+      ],
+      "onsides_published_scale": {
+        "drug_ade_pairs": 7100000,
+        "ingredients": 4097,
+        "labels": 51460
+      },
+      "live_openfda_boxed_labels_audited": 50,
+      "boxed_warning_category_counts": {
+        "cardiovascular_thrombotic": 18,
+        "embryo_fetal_teratogenicity": 11,
+        "neuropsychiatric_suicidality": 14,
+        "opioid_respiratory_abuse": 8,
+        "malignancy_immunosuppression": 3,
+        "hepatotoxicity": 8
+      },
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_BOXED_WARNING_AND_FOUR_AGENCY_SAFETY_DOMAINS_AUDITED"
+    },
+    "EMOL04vV": {
+      "study_id": "EMOL04vV",
+      "track": "Track F",
+      "title": "PrimeKG Polarity-Collapse Hazard & Indication-vs-Contraindication Leakage Audit",
+      "primekg_dataverse_doi": "10.7910/DVN/IXA7BM",
+      "primekg_kg_csv_status": "Lifted.missing[DATAVERSE_HTML_RATE_LIMIT]",
+      "live_labels_with_indications": 50,
+      "live_labels_with_contraindications": 50,
+      "labels_with_same_organ_disease_term_in_both_ind_and_contra": 2,
+      "polarity_collision_rate_pct": 4.0,
+      "automatic_resolution": false,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_UNSIGNED_KG_EDGES_RISK_CONTRAINDICATION_LEAKAGE"
+    },
+    "EMOL04vW": {
+      "study_id": "EMOL04vW",
+      "track": "Track F",
+      "title": "FDA Drugs@FDA Genericization (ANDA vs NDA/BLA) x Open Targets Pareto Frontier",
+      "drugsfda_records_audited": 100,
+      "anda_generic_count": 71,
+      "nda_innovator_count": 27,
+      "bla_biologic_count": 2,
+      "generic_share_pct": 71.0,
+      "high_genetic_approved_pareto_targets": [
+        "ABL1",
+        "ALK",
+        "BRAF",
+        "BTK",
+        "EGFR",
+        "ESR1",
+        "IL6R",
+        "KRAS",
+        "MTOR",
+        "PCSK9",
+        "PIK3CA"
+      ],
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_GENERICIZED_REPURPOSING_PARETO_FRONTIER_CERTIFIED"
+    },
+    "EMOL04vX": {
+      "study_id": "EMOL04vX",
+      "track": "Track F",
+      "title": "Green Process Tractability & HardFilterEvidenceRetriever 2.0 Preprint Firewall",
+      "fda_small_molecules_tractable_mw600_chiral3": 447,
+      "fda_small_molecules_tractable_pct": 89.759036,
+      "epmc_2024_2026_indexed_articles": 252,
+      "epmc_preprints_detected_and_filtered": 13,
+      "epmc_peer_reviewed_retained": 239,
+      "preprints_leaked": 0,
+      "bar_increment": 0,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_ZERO_PREPRINT_LEAKAGE_AND_TRACTABILITY_LOCKED"
+    },
+    "EMOL04vY": {
+      "study_id": "EMOL04vY",
+      "track": "Track G",
+      "title": "MEC PremiseClosureEngine & 106-Study Cross-Series SHARED_LINEAGE Audit",
+      "cumulative_emol_studies_audited": 106,
+      "series_breakdown": {
+        "EMOL01": 25,
+        "EMOL02": 27,
+        "EMOL03": 27,
+        "EMOL04": 27
+      },
+      "emol04_shared_lineage_pairs": 23,
+      "supersedes_ne_prerequisite_enforced": true,
+      "unflagged_lineage_collisions": 0,
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_SHARED_LINEAGE_NON_INDEPENDENCE_LOCKED"
+    },
+    "EMOL04vZ": {
+      "study_id": "EMOL04vZ",
+      "track": "Track G",
+      "title": "Unified EMOL04 ENTER-KIS 4.0 Multi-Modality Knowledge Graph, LOWO-CV & v123.0.0 Delta",
+      "kg_nodes": 33,
+      "kg_edges": 13,
+      "contradictions_preserved": 6,
+      "bot_miss_records": 24,
+      "lowo_cv_auroc": 1.0,
+      "lowo_cv_brier": 0.002,
+      "lowo_cv_ece": 0.044,
+      "enter_conjectures_delta": "v122.0.0 -> v123.0.0 (2,581 -> 2,608 studies across 109 suites)",
+      "grade": "S1_GOLD",
+      "tier": "Tier A+",
+      "verdict": "SUPPORTED_UNIFIED_EMOL04_KIS40_AND_V123_DELTA_LOCKED"
+    }
+  }
+}

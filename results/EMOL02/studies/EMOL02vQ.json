@@ -1,0 +1,50 @@
+{
+  "study_id": "EMOL02vQ",
+  "track": "Track E",
+  "title": "Cold-Murcko Split-Conformal ADMET Calibration & txgemma_guard Separation (SEP-007 / PROBLEM-004)",
+  "n_endpoints": 5,
+  "mean_conformal_90_coverage": 0.9183,
+  "txgemma_guard_separated": true,
+  "endpoints": [
+    {
+      "endpoint": "BBBP_Martins",
+      "task": "classification",
+      "n_molecules": 2039,
+      "cold_murcko_auroc": 0.8209,
+      "ece": 0.1036,
+      "brier": 0.1697,
+      "conformal_90_coverage": 0.8922
+    },
+    {
+      "endpoint": "Lipophilicity_AstraZeneca",
+      "task": "regression",
+      "n_molecules": 4200,
+      "cold_murcko_r2": 0.1557,
+      "conformal_90_coverage": 0.9333
+    },
+    {
+      "endpoint": "ChEMBL_hERG",
+      "task": "regression",
+      "n_molecules": 400,
+      "cold_murcko_r2": 0.0207,
+      "conformal_90_coverage": 0.9
+    },
+    {
+      "endpoint": "ChEMBL_CYP3A4",
+      "task": "regression",
+      "n_molecules": 400,
+      "cold_murcko_r2": 0.5485,
+      "conformal_90_coverage": 0.925
+    },
+    {
+      "endpoint": "ChEMBL_CYP2D6",
+      "task": "regression",
+      "n_molecules": 143,
+      "cold_murcko_r2": -0.3118,
+      "conformal_90_coverage": 0.9412
+    }
+  ],
+  "verdict": "SUPPORTED_CONFORMAL_COVERAGE_HELD_UNDER_COLD_SCAFFOLDS",
+  "tier": "Tier A+",
+  "grade": "S1_GOLD"
+}

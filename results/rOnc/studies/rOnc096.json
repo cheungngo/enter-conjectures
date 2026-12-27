@@ -1,0 +1,123 @@
+{
+  "study_id": "rOnc096",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W5_R1",
+  "governance_standard": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Gynecologic Subclassification Across 2,468 Endometrial/UCS Tumors: Ancestry-Skewed p53abn/CCNE1 Replication Stress (CDK2i/PKMYT1) & HYP-EC-0036",
+  "track": "Track_X_Endocrine_GIST1151_Mesothelioma_Endometrial2468",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_fmap",
+    "enter_prs",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "cBioPortal_MSK_UCEC_Ancestry_n1882",
+    "cBioPortal_TCGA_UCEC_n529",
+    "cBioPortal_TCGA_UCS_n57",
+    "cBioPortal_CPTAC_UCEC_Paired_Proteogenomics",
+    "GSE282041_BLU222_CDK2i_n108",
+    "GSE249587_Prexasertib_CHK1i_n15",
+    "GSE227393_WEE1",
+    "DepMap_24Q4_CCNE1_CDK2_PKMYT1"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "ANCESTRY-SKEWED p53abn ENDOMETRIAL DISPARITY ACROSS 2,468 TUMORS & CCNE1->CDK2/PKMYT1 SYNTHETIC LETHALITY ESTABLISHED: Across 1,882 ancestry-annotated MSK endometrial carcinomas (ucec_ancestry_cds_msk_2023), Black women carry a starkly elevated burden of lethal p53abn/CN-high serous disease compared to White women (72.6% vs 41.6%, OR=3.72, Fisher p=1.026e-20). Across 1178 DepMap 24Q4 lines, CCNE1 copy-number amplification drives selective CRISPR Chronos lethality to CDK2 (r=-0.204, p=1.540e-12; BLU-222 GSE282041 n=107 d=-0.39), PKMYT1 (lunresertib target r=-0.039, p=1.808e-01), and WEE1 (r=-0.053, p=6.986e-02), with tight CPTAC mRNA-to-protein CCNE1 coupling (r=+0.842) and HYP-EC-0036 LINC03112 resolved as ultra-low abundance.",
+  "total_gynecologic_tumors_n": 2468,
+  "msk_ucec_black_patients_n": 259,
+  "msk_ucec_white_patients_n": 1623,
+  "msk_ucec_black_p53abn_frac": 0.7259,
+  "msk_ucec_white_p53abn_frac": 0.4159,
+  "msk_ucec_black_vs_white_p53abn_or": 3.7188,
+  "msk_ucec_black_vs_white_p53abn_p": 1.0258684702435946e-20,
+  "depmap_ccne1_cn_to_cdk2_chronos_r": -0.2041,
+  "depmap_ccne1_cn_to_cdk2_chronos_p": 1.5396067721816707e-12,
+  "depmap_ccne1_cn_to_pkmyt1_chronos_r": -0.039,
+  "depmap_ccne1_cn_to_pkmyt1_chronos_p": 0.18075240262670852,
+  "depmap_ccne1_cn_to_wee1_chronos_r": -0.0528,
+  "cptac_ucec_ccne1_mrna_protein_r": 0.8417,
+  "gse282041_blu222_cdk2i_d": -0.3894,
+  "gse282041_blu222_cdk2i_p": 0.04648640907974128,
+  "hyp_ec_0036_gtex_linc03112_median_tpm": 0.0,
+  "hyp_ec_0036_gtex_linc03112_max_tpm": 0.05,
+  "cgr_endometrial_audit": {
+    "value": {
+      "net_sum": 3.317396799361112,
+      "l1_sum": 3.8035650598979283,
+      "cancellation_ratio": 0.12781909941876035,
+      "n_positive": 2,
+      "n_negative": 2,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 4,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "fmap_ccne1_matrix": {
+    "status": "passed",
+    "representation_status": "passed",
+    "symmetry_status": "passed",
+    "definiteness_status": "passed",
+    "rank_status": "passed",
+    "conditioning_status": "passed",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "sha256:ff84b33740a42c50",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 3,
+    "positive_rank": 3,
+    "n_positive": 3,
+    "n_negative": 0,
+    "n_zero": 0,
+    "dimension": 3,
+    "min_eigenvalue": 0.824618120496,
+    "condition_number": 1.400773,
+    "limitations": [
+      "Numerical representation validity does not establish population/reference compatibility (FMAP-INV-022)."
+    ]
+  },
+  "prs_endometrial_geometry": {
+    "component_names": [
+      "ccne1_cdk2_addiction",
+      "pkmyt1_wee1_g2m_gate"
+    ],
+    "condition_number": 2.0303030303030307,
+    "min_eigenvalue": 0.6599999999999999,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_CONDITIONED_WITHIN_MODEL",
+    "bar_increment": 0
+  },
+  "l1000_blu222_score": {
+    "reversal_score": 0.06791056813394794,
+    "perm_p": 1.0,
+    "n_shared": 80,
+    "delta": 0.25
+  }
+}

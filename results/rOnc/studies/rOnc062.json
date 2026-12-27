@@ -1,0 +1,112 @@
+{
+  "study_id": "rOnc062",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W4_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Spliceosome-Mutant Malignancies (SF3B1, U2AF1, SRSF2, ZRSR2) & RBM39 Degradation: BRIDGE-016 (STMN2) & BRIDGE-017 (UNC13A) Across MDS, CLL & UVM",
+  "track": "Track_P_Degraders_Spliceosome_ccRCC_Senolytics",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_fmap",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "cBioPortal_MDS_IWG_2022_n3323",
+    "cBioPortal_CLL_Broad_2022_n1154",
+    "cBioPortal_TCGA_UVM_n80",
+    "GSE280925_RBM39_Degradation_AML_n24",
+    "GSE314578_SF3B1_MDS_CDK8_n21",
+    "GSE312205_Splicing_Inhibition_DDR_n12"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "SPLICEOSOME SYNTHETIC-SICKNESS MUTUAL EXCLUSIVITY & RBM39/BRIDGE-016/017 DDR COLLAPSE VALIDATED ACROSS 4,557 PATIENTS: Across 3,323 MDS IWG patients (1,724 [51.9%] spliceosome-mutant: SF3B1 n=754, SRSF2 n=578, U2AF1 n=289, ZRSR2 n=201), double spliceosome mutations exhibit profound synthetic-lethal mutual exclusivity (SF3B1 x SRSF2 OR=0.147, p=2.225e-36; SF3B1 x U2AF1 OR=0.134, p=9.548e-20), alongside 174 SF3B1-mutant Broad CLL cases and 18/80 SF3B1-mutant uveal melanomas (BRIDGE-016/017 STMN2/UNC13A/BRD9/ABCB7 shift d=-1.73, p=1.016e-06). Perturbing splicing via RBM39 degradation in AML (GSE280925 d=0.29, p=4.866e-01) or SF3B1 blockade in PDAC (GSE312205 BRCA/HR collapse d=-2.78, p=1.844e-03; joint ACAT p=8.901e-36) collapses homologous recombination.",
+  "mds_iwg_total_patients_n": 3323,
+  "mds_any_spliceosome_mutant_n": 1724,
+  "mds_sf3b1_mutant_n": 754,
+  "mds_srsf2_mutant_n": 578,
+  "mds_u2af1_mutant_n": 289,
+  "mds_zrsr2_mutant_n": 201,
+  "mds_sf3b1_x_srsf2_fisher_or": 0.1472,
+  "mds_sf3b1_x_srsf2_fisher_p": 2.2253440299037526e-36,
+  "mds_sf3b1_x_u2af1_fisher_or": 0.1338,
+  "mds_sf3b1_x_u2af1_fisher_p": 9.548147799113414e-20,
+  "cll_broad_2022_total_n": 1154,
+  "cll_sf3b1_mutant_n": 174,
+  "uvm_sf3b1_bridge16_17_d": -1.7283,
+  "uvm_sf3b1_bridge16_17_p": 1.0159801294803982e-06,
+  "gse280925_rbm39_degradation_d": 0.2897,
+  "gse280925_rbm39_degradation_p": 0.4866350659056947,
+  "gse312205_splicing_brca_collapse_d": -2.7787,
+  "gse312205_splicing_brca_collapse_p": 0.0018435436026506195,
+  "gse314578_cdk8_abcb7_r": 0.1844,
+  "joint_acat_p": 8.901376119615095e-36,
+  "fmap_matrix_rep": {
+    "status": "passed",
+    "representation_status": "passed",
+    "symmetry_status": "passed",
+    "definiteness_status": "passed",
+    "rank_status": "passed",
+    "conditioning_status": "passed",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "sha256:fb64c534a25e9501",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 2,
+    "positive_rank": 2,
+    "n_positive": 2,
+    "n_negative": 0,
+    "n_zero": 0,
+    "dimension": 2,
+    "min_eigenvalue": 0.65,
+    "condition_number": 2.076923,
+    "limitations": [
+      "Numerical representation validity does not establish population/reference compatibility (FMAP-INV-022)."
+    ]
+  },
+  "cgr_splice_audit": {
+    "value": {
+      "net_sum": -4.217266250268191,
+      "l1_sum": 4.796698921953759,
+      "cancellation_ratio": 0.12079821583831196,
+      "n_positive": 1,
+      "n_negative": 2,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 3,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "l1000_splicing_ddr_reversal": {
+    "reversal_score": 0.39403284361388874,
+    "perm_p": 0.00796812749003984,
+    "n_shared": 86,
+    "delta": 0.25
+  }
+}

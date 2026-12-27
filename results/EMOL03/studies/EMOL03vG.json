@@ -1,0 +1,56 @@
+{
+  "study_id": "EMOL03vG",
+  "track": "Track B",
+  "title": "Right-Censored Binned-Affinity Coercion Bias Audit under SEP-025 (Cold-Murcko)",
+  "n_targets": 6,
+  "mean_exact_dG_rmse_kcal": 1.246019,
+  "mean_coerced_dG_rmse_kcal": 1.250672,
+  "sep025_censored_lock_enforced": true,
+  "per_target": [
+    {
+      "target": "CHEMBL204_Ki",
+      "censored_fraction": 0.20678,
+      "exact_dG_rmse_kcal": 1.181358,
+      "coerced_dG_rmse_kcal": 1.207238,
+      "delta_rmse_kcal": 0.02588
+    },
+    {
+      "target": "CHEMBL228_Ki",
+      "censored_fraction": 0.090837,
+      "exact_dG_rmse_kcal": 1.602079,
+      "coerced_dG_rmse_kcal": 1.553655,
+      "delta_rmse_kcal": -0.048424
+    },
+    {
+      "target": "CHEMBL234_Ki",
+      "censored_fraction": 0.066813,
+      "exact_dG_rmse_kcal": 1.084316,
+      "coerced_dG_rmse_kcal": 1.082182,
+      "delta_rmse_kcal": -0.002134
+    },
+    {
+      "target": "CHEMBL238_Ki",
+      "censored_fraction": 0.197183,
+      "exact_dG_rmse_kcal": 1.062425,
+      "coerced_dG_rmse_kcal": 1.077932,
+      "delta_rmse_kcal": 0.015507
+    },
+    {
+      "target": "CHEMBL244_Ki",
+      "censored_fraction": 0.174383,
+      "exact_dG_rmse_kcal": 1.312323,
+      "coerced_dG_rmse_kcal": 1.402516,
+      "delta_rmse_kcal": 0.090193
+    },
+    {
+      "target": "CHEMBL262_Ki",
+      "censored_fraction": 0.237049,
+      "exact_dG_rmse_kcal": 1.233611,
+      "coerced_dG_rmse_kcal": 1.180511,
+      "delta_rmse_kcal": -0.0531
+    }
+  ],
+  "verdict": "SUPPORTED_CENSORED_COERCION_DISTORTS_CONTINUOUS_DG",
+  "tier": "Tier A+",
+  "grade": "S1_GOLD"
+}

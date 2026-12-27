@@ -1,0 +1,52 @@
+{
+  "study_id": "EMOL03vD",
+  "track": "Track A",
+  "title": "Apo-to-Holo & Multi-State Conformational Drift Across GPCRs, HDAC1, SARM1 & KRAS",
+  "n_pairs": 5,
+  "n_exceeding_2p5A_gate": 3,
+  "pairs": [
+    {
+      "pair": "GLP1R_active_vs_inactive",
+      "pdb_1": "6X18",
+      "pdb_2": "6LN2",
+      "shared_ca": 417,
+      "kabsch_ca_rmsd_A": 34.14019,
+      "exceeds_2p5A_rigid_gate": true
+    },
+    {
+      "pair": "HTR2A_antagonist_vs_agonist",
+      "pdb_1": "6A93",
+      "pdb_2": "7RAN",
+      "shared_ca": 278,
+      "kabsch_ca_rmsd_A": 14.120052,
+      "exceeds_2p5A_rigid_gate": true
+    },
+    {
+      "pair": "SARM1_apo_vs_NAD",
+      "pdb_1": "7CM5",
+      "pdb_2": "7CM6",
+      "shared_ca": 610,
+      "kabsch_ca_rmsd_A": 0.482651,
+      "exceeds_2p5A_rigid_gate": false
+    },
+    {
+      "pair": "KRAS_G12C_sotorasib_vs_adagrasib",
+      "pdb_1": "6OIM",
+      "pdb_2": "6UT0",
+      "shared_ca": 167,
+      "kabsch_ca_rmsd_A": 3.185788,
+      "exceeds_2p5A_rigid_gate": true
+    },
+    {
+      "pair": "HDAC1_MTA1_vs_LMH",
+      "pdb_1": "4BKX",
+      "pdb_2": "5ICN",
+      "shared_ca": 369,
+      "kabsch_ca_rmsd_A": 1.787281,
+      "exceeds_2p5A_rigid_gate": false
+    }
+  ],
+  "verdict": "SUPPORTED_GPCR_STATES_EXCEED_2P5A_RIGID_DOCKING_GATE",
+  "tier": "Tier A+",
+  "grade": "S1_GOLD"
+}

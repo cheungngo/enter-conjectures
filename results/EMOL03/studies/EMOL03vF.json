@@ -1,0 +1,120 @@
+{
+  "study_id": "EMOL03vF",
+  "track": "Track B",
+  "title": "SIE O(n) Minimax Fibre Lower Bounds vs MoleculeACE Activity-Cliff RMSE Penalty (8 Live Targets)",
+  "n_targets_audited": 8,
+  "total_molecules": 15408,
+  "mean_rmse_cliff": 0.803067,
+  "mean_rmse_noncliff": 0.676859,
+  "mean_cliff_penalty_rmse": 0.126208,
+  "paired_bootstrap_cliff_vs_noncliff": {
+    "mean_a": 0.80307,
+    "mean_b": 0.67686,
+    "mean_delta_a_minus_b": 0.12621,
+    "ci95_lower": 0.07031,
+    "ci95_upper": 0.19519,
+    "paired_permutation_pvalue": 0.00999
+  },
+  "targets_with_positive_cliff_penalty": 8,
+  "per_target": [
+    {
+      "target": "CHEMBL204_Ki",
+      "n_molecules": 2754,
+      "cliff_fraction": 0.39724,
+      "n_2d_collision_fibres": 10,
+      "sie_minimax_lb_pKi": 0.478267,
+      "test_r2": 0.720762,
+      "test_rmse_all": 0.808429,
+      "test_rmse_cliff": 0.976785,
+      "test_rmse_noncliff": 0.674533,
+      "cliff_penalty_delta_rmse": 0.302252
+    },
+    {
+      "target": "CHEMBL228_Ki",
+      "n_molecules": 1704,
+      "cliff_fraction": 0.374413,
+      "n_2d_collision_fibres": 11,
+      "sie_minimax_lb_pKi": 1.215682,
+      "test_r2": 0.617727,
+      "test_rmse_all": 0.741154,
+      "test_rmse_cliff": 0.793957,
+      "test_rmse_noncliff": 0.708116,
+      "cliff_penalty_delta_rmse": 0.085841
+    },
+    {
+      "target": "CHEMBL234_Ki",
+      "n_molecules": 3657,
+      "cliff_fraction": 0.438611,
+      "n_2d_collision_fibres": 17,
+      "sie_minimax_lb_pKi": 1.01879,
+      "test_r2": 0.642234,
+      "test_rmse_all": 0.679147,
+      "test_rmse_cliff": 0.695223,
+      "test_rmse_noncliff": 0.666424,
+      "cliff_penalty_delta_rmse": 0.028799
+    },
+    {
+      "target": "CHEMBL238_Ki",
+      "n_molecules": 1052,
+      "cliff_fraction": 0.252852,
+      "n_2d_collision_fibres": 5,
+      "sie_minimax_lb_pKi": 0.355888,
+      "test_r2": 0.675772,
+      "test_rmse_all": 0.663135,
+      "test_rmse_cliff": 0.700628,
+      "test_rmse_noncliff": 0.649576,
+      "cliff_penalty_delta_rmse": 0.051051
+    },
+    {
+      "target": "CHEMBL244_Ki",
+      "n_molecules": 3097,
+      "cliff_fraction": 0.477236,
+      "n_2d_collision_fibres": 8,
+      "sie_minimax_lb_pKi": 0.288618,
+      "test_r2": 0.763658,
+      "test_rmse_all": 0.784773,
+      "test_rmse_cliff": 0.836878,
+      "test_rmse_noncliff": 0.734107,
+      "cliff_penalty_delta_rmse": 0.102772
+    },
+    {
+      "target": "CHEMBL262_Ki",
+      "n_molecules": 856,
+      "cliff_fraction": 0.186916,
+      "n_2d_collision_fibres": 0,
+      "sie_minimax_lb_pKi": 0.0,
+      "test_r2": 0.55218,
+      "test_rmse_all": 0.733878,
+      "test_rmse_cliff": 0.792241,
+      "test_rmse_noncliff": 0.719974,
+      "cliff_penalty_delta_rmse": 0.072268
+    },
+    {
+      "target": "CHEMBL287_Ki",
+      "n_molecules": 1328,
+      "cliff_fraction": 0.381777,
+      "n_2d_collision_fibres": 36,
+      "sie_minimax_lb_pKi": 0.795267,
+      "test_r2": 0.46373,
+      "test_rmse_all": 0.767341,
+      "test_rmse_cliff": 0.904134,
+      "test_rmse_noncliff": 0.667241,
+      "cliff_penalty_delta_rmse": 0.236894
+    },
+    {
+      "target": "CHEMBL4005_Ki",
+      "n_molecules": 960,
+      "cliff_fraction": 0.417708,
+      "n_2d_collision_fibres": 0,
+      "sie_minimax_lb_pKi": 0.0,
+      "test_r2": 0.634856,
+      "test_rmse_all": 0.652525,
+      "test_rmse_cliff": 0.72469,
+      "test_rmse_noncliff": 0.594904,
+      "cliff_penalty_delta_rmse": 0.129785
+    }
+  ],
+  "verdict": "SUPPORTED_ACTIVITY_CLIFFS_IMPOSE_SYSTEMATIC_RMSE_PENALTY",
+  "tier": "Tier A+",
+  "grade": "S1_GOLD"
+}

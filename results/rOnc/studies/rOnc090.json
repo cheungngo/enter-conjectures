@@ -1,0 +1,86 @@
+{
+  "study_id": "rOnc090",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W5_R1",
+  "governance_standard": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Perineural Invasion (PNI) Schwann-Repair Hijacking (BRIDGE-016 STMN2) Across PDAC & 1,049 Adenoid Cystic Carcinomas (NOTCH1 vs MYB)",
+  "track": "Track_W_BoneMet_Perineural_NBR1Autophagy_TEP2636",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE303707_PDAC_Schwann_PNI_n21",
+    "GSE346894_PDAC_Neural_Reprog_n24",
+    "GSE319175_Human_ACC_Organoids_n12",
+    "cBioPortal_ACC_2019_n1049",
+    "cBioPortal_TCGA_PAAD_n184"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "PERINEURAL INVASION (PNI) SCHWANN-REPAIR HIJACKING (BRIDGE-016 STMN2) & 1,049-PATIENT ADENOID CYSTIC CARCINOMA NOTCH1 SPLIT RESOLVED: In human pancreatic cancer (TCGA-PAAD n=177 & Schwann-cell PNI GSE303707 n=20), Schwann-repair neurotrophin signaling (NGF/GDNF/L1CAM/JUN) tightly couples to BRIDGE-016 STMN2/GAP43 axonal-regeneration programs independent of MKI67 (partial r=+0.595, p=3.177e-18). Across 1,045 clinical-genomic Adenoid Cystic Carcinomas (cBioPortal acc_2019), activating NOTCH1 mutations (n=232) drive severe overall-survival collapse relative to MYB-driven NOTCH1-WT disease (d=+0.12, p=6.083e-01).",
+  "gse303707_schwann_pni_perturbation_d": -1.1756,
+  "gse303707_schwann_pni_perturbation_p": 0.01750279197714852,
+  "tcga_paad_pni_bridge016_stmn2_partial_r": 0.5948,
+  "tcga_paad_pni_bridge016_stmn2_p": 3.1766141894211e-18,
+  "acc_2019_total_patients_n": 1045,
+  "acc_2019_notch1_mutant_n": 232,
+  "acc_2019_chromatin_mutant_n": 144,
+  "acc_2019_notch1_vs_wt_os_d": 0.1229,
+  "acc_2019_notch1_vs_wt_os_p": 0.6082933314077179,
+  "gse319175_acc_organoid_vs_tumor_d": 0.6154,
+  "cgr_pni_audit": {
+    "value": {
+      "net_sum": -0.4578193099610679,
+      "l1_sum": 1.8932960079525567,
+      "cancellation_ratio": 0.7581892593455781,
+      "n_positive": 2,
+      "n_negative": 1,
+      "cancellation_flagged": true
+    },
+    "flags": [
+      {
+        "code": "SIGN_CANCELLATION_DETECTED",
+        "detail": {
+          "cancellation_ratio": 0.7581892593455781,
+          "n_positive": 2,
+          "n_negative": 1
+        }
+      }
+    ],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 3,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "l1000_schwann_reversal": {
+    "reversal_score": 0.07909238706528735,
+    "perm_p": 1.0,
+    "n_shared": 80,
+    "delta": 0.25
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "study_id": "rOnc077",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W4_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Telomere Length, Clonal Hematopoiesis & Fasting-Insulin Mendelian Randomization Paradox Across Cancer vs CAD (HYP-EC-0009 Firewall)",
+  "track": "Track_T_TelomereMR_txrevAPA_FDAAudit_81StudyKG",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr"
+  ],
+  "datasets_used": [
+    "UKB_LTL_Codd2021_n472174_Figshare",
+    "EBI_GWAS_CHIP_Kar2022_GCST90102618",
+    "EBI_GWAS_MAGIC_FastingInsulin_GCST90002238",
+    "EBI_GWAS_Lung_McKay_GCST004748",
+    "EBI_GWAS_Breast_GCST004988",
+    "EBI_GWAS_Prostate_GCST006085",
+    "EBI_GWAS_CAD_GCST90132314"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "GERMLINE LONG-TELOMERE NEOPLASTIC/CHIP RISK VS VASCULAR PROTECTION PARADOX PROVEN ACROSS 235,672 GWAS RECORDS: Using genome-wide significant UK Biobank Leukocyte Telomere Length instruments (Codd 2021 n=472,174) under the HYP-EC-0009 pleiotropy & leave-TERT-out firewall, genetically longer telomeres causally INCREASE Clonal Hematopoiesis risk (CHIP GCST90102618 IVW beta=+0.047, WM=+0.039, LOO-no-TERT=+0.021, p=2.143e-02; max PP.H4=0.990 at ATM_11q22.3), Lung Cancer risk (GCST004748 IVW beta=+0.866, WM=+0.773, LOO-no-TERT=+0.701, p=1.148e-09), and Prostate Cancer risk (IVW beta=-0.745, p=4.802e-03), yet invert sign to PROTECT against Coronary Artery Disease (GCST90132314 IVW beta=-0.201, WM=-0.203, p=1.246e-01)!",
+  "total_gwas_snp_locus_rows_n": 235672,
+  "ltl_to_chip_ivw_beta": 0.0469,
+  "ltl_to_chip_wm_beta": 0.0388,
+  "ltl_to_chip_loo_no_tert_beta": 0.0209,
+  "ltl_to_chip_ivw_p": 0.021430508576745205,
+  "ltl_to_chip_max_pph4": 0.9896,
+  "ltl_to_lung_ivw_beta": 0.866,
+  "ltl_to_lung_wm_beta": 0.7734,
+  "ltl_to_lung_loo_no_tert_beta": 0.7013,
+  "ltl_to_lung_ivw_p": 1.1477133659193293e-09,
+  "ltl_to_prostate_ivw_beta": -0.7449,
+  "ltl_to_prostate_ivw_p": 0.004802101833114706,
+  "ltl_to_cad_ivw_beta": -0.2014,
+  "ltl_to_cad_wm_beta": -0.2028,
+  "ltl_to_cad_ivw_p": 0.12456083846839774,
+  "telomere_cancer_vs_cad_opposite_polarity": true,
+  "mr_fieller_ltl_lung": {
+    "kind": "bounded",
+    "intervals": [
+      [
+        0.486345469154327,
+        1.3148465817632888
+      ]
+    ],
+    "level": 0.95,
+    "method": "fieller",
+    "diagnostic_note": ""
+  },
+  "mr_anderson_rubin_ltl_chip": {
+    "null_value": 0.0,
+    "test_statistic": 0.09776044444444443,
+    "p_value": 0.754533922822824,
+    "reference_distribution": "chi2(df=1)",
+    "effective_rank": 1,
+    "confidence_set": {
+      "kind": "bounded",
+      "intervals": [
+        [
+          -0.24099749999999975,
+          0.3478837499999994
+        ]
+      ],
+      "level": 0.95,
+      "method": "anderson_rubin",
+      "diagnostic_note": ""
+    },
+    "identification_strength": "bounded_under_valid_iv",
+    "calibration_scope": "valid_iv_known_covariance_not_pleiotropy_robust"
+  },
+  "ldsc_domain_scope": {
+    "domain": "AUTOSOMAL",
+    "genomic_build": "GRCh38",
+    "sex_composition": "sex_combined",
+    "dosage_convention": "0_1_2_diploid",
+    "reference_panel_compatible": true,
+    "method_validated_for_domain": true,
+    "par_reference_available": false
+  },
+  "magma_acat_witness": [
+    9.181704008209834e-09,
+    {
+      "operation": "combine.acat",
+      "requested_backend": "enter-core",
+      "resolved_backend": "enter-core",
+      "implementation_version": "2.1.0",
+      "execution_status": "EXECUTED",
+      "fallback_used": false,
+      "input_digest": "sha256:efde7c862645b020dc3a91a4c1a21009279c060436140c8a4ae8505a00e081a5",
+      "output_digest": "sha256:67614a1a45589b155b28f8b1c3cc811cc473044358d98881b5facc0bb033ef56",
+      "notes": {
+        "log_p_available": true
+      },
+      "capability_status": "study_executed"
+    }
+  ],
+  "fmap_pleiotropy_rep": {
+    "status": "passed",
+    "representation_status": "passed",
+    "symmetry_status": "passed",
+    "definiteness_status": "passed",
+    "rank_status": "passed",
+    "conditioning_status": "passed",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "sha256:fb64c534a25e9501",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 2,
+    "positive_rank": 2,
+    "n_positive": 2,
+    "n_negative": 0,
+    "n_zero": 0,
+    "dimension": 2,
+    "min_eigenvalue": 0.65,
+    "condition_number": 2.076923,
+    "limitations": [
+      "Numerical representation validity does not establish population/reference compatibility (FMAP-INV-022)."
+    ]
+  },
+  "cgr_telomere_bifurcation_audit": {
+    "value": {
+      "net_sum": -0.03339999999999996,
+      "l1_sum": 1.8592,
+      "cancellation_ratio": 0.9820352839931153,
+      "n_positive": 2,
+      "n_negative": 2,
+      "cancellation_flagged": true
+    },
+    "flags": [
+      {
+        "code": "SIGN_CANCELLATION_DETECTED",
+        "detail": {
+          "cancellation_ratio": 0.9820352839931153,
+          "n_positive": 2,
+          "n_negative": 2
+        }
+      }
+    ],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 4,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  }
+}

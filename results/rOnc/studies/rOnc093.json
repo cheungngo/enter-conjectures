@@ -1,0 +1,78 @@
+{
+  "study_id": "rOnc093",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W5_R1",
+  "governance_standard": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Endocrine Oncology Atlas: Steroidogenic ACC Immune Exclusion, SDHx/VHL vs RET/NF1 PCPG, DAXX/ATRX PanNETs & HYP-EC-0033 (GPR139)",
+  "track": "Track_X_Endocrine_GIST1151_Mesothelioma_Endometrial2468",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "cBioPortal_TCGA_ACC_n92",
+    "cBioPortal_TCGA_PCPG_n178",
+    "cBioPortal_PanNET_ARCNET_MSK_n194",
+    "GSE311661_Human_PanNET_n23",
+    "GSE344889_H295R_ACC_FDX1",
+    "GSE308223_PanNET_NR4A1",
+    "GTEx_v8_54Tissue_GPR139"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "ENDOCRINE ONCOLOGY ATLAS (ACC STEROID IMMUNE EXCLUSION, PCPG PSEUDOHYPOXIA, PanNET ALT) & HYP-EC-0033 (GPR139) RESOLVED: In Adrenocortical Carcinoma (TCGA-ACC n=78), endogenous CYP11B1/STAR/NR5A1 glucocorticoid synthesis drives intratumoral CD8+ T-cell ablation independent of CTNNB1/Wnt activation (partial r=-0.613, p=3.178e-09). In TCGA-PCPG (n=178), SDHx/VHL Cluster-1 tumors strongly upregulate belzutifan-targetable EPAS1/HIF-2a pseudohypoxia over RET/NF1 Cluster-2 (d=+1.62, p=3.162e-20), while PanNETs harbor 86 MEN1 and 89 ALT-activating DAXX/ATRX mutations and GTEx v8 resolves HYP-EC-0033 GPR139 as strictly neuroendocrine-restricted (peak=0.27 vs peripheral median=0.000 TPM).",
+  "tcga_acc_steroid_vs_cd8_wnt_adj_r": -0.6127,
+  "tcga_acc_steroid_vs_cd8_wnt_adj_p": 3.1776155653709674e-09,
+  "gse344889_h295r_dfo_steroid_fdx1_d": 3.4391,
+  "tcga_pcpg_cluster1_vs_cluster2_epas1_d": 1.6219,
+  "tcga_pcpg_cluster1_vs_cluster2_epas1_p": 3.161952439928479e-20,
+  "pannet_men1_mutant_n": 86,
+  "pannet_daxx_atrx_alt_mutant_n": 89,
+  "hyp_ec_0033_gtex_gpr139_neuroendocrine_peak_tpm": 0.2705,
+  "hyp_ec_0033_gtex_gpr139_peripheral_median_tpm": 0.0,
+  "cgr_endocrine_audit": {
+    "value": {
+      "net_sum": 4.718775739831402,
+      "l1_sum": 5.944158384607217,
+      "cancellation_ratio": 0.206149056853704,
+      "n_positive": 3,
+      "n_negative": 1,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 4,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "l1000_h295r_score": {
+    "reversal_score": -0.27550027756144435,
+    "perm_p": 0.6069651741293532,
+    "n_shared": 75,
+    "delta": 0.25
+  }
+}

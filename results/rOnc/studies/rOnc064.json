@@ -1,0 +1,96 @@
+{
+  "study_id": "rOnc064",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W4_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Therapy-Induced Senescence (TIS) & One-Two-Punch Senolytics: Adjudicating HYP-EC-0051/0052/0053 & Megakaryocyte BCL2L1 Thrombocytopenia Firewall",
+  "track": "Track_P_Degraders_Spliceosome_ccRCC_Senolytics",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE287953_Reversible_TIS_Escape_n45",
+    "GSE316754_Prostate_Senolytics_n24",
+    "GSE292003_FASTIS_Lipid_TIS_n24",
+    "GTEx_v8_WholeBlood_Platelet_Ceiling",
+    "Broad_PRISM_24Q2",
+    "OpenFDA_FAERS_Navitoclax_vs_Venetoclax"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "SENESCENCE BRIDGES HYP-EC-0053 (TPE-OLD), HYP-EC-0052 (CD40) & HYP-EC-0051 (FOXRED2) ADJUDICATED WITH BCL2L1 PLATELET FIREWALL: Across 45 therapy-induced senescence & repopulation transcriptomes (GSE287953), TIS persisters strongly induce canonical SASP (d=+0.96, p=1.121e-02), subtelomeric TPE-OLD ISG15/C1S/DSP (HYP-EC-0053 d=+1.44, p=3.142e-04), and CD40/MHC-I antigen presentation (HYP-EC-0052 d=+0.87, p=2.046e-02; replicated in GSE316754 prostate senolytics d=+2.13 and GSE292003 FASTIS lipogenic senescence d=+6.10, p=8.266e-06), while FOXRED2/ERAD shifts modestly (HYP-EC-0051 d=+0.09) and post-TIS repopulating clones re-ignite mitotic escape (d=+0.65, p=7.532e-02). GTEx Whole Blood BCL2L1 dominance (176.3 TPM vs BCL2 1.8 TPM) directly explains OpenFDA FAERS True-PS thrombocytopenia enrichment on BCL-xL-inhibiting navitoclax (17.4% vs venetoclax 3.1%, RR=4.98x).",
+  "gse287953_tis_sasp_d": 0.9603,
+  "gse287953_tis_sasp_p": 0.011214887485683825,
+  "hyp_ec_0053_tpe_old_d": 1.4424,
+  "hyp_ec_0053_tpe_old_p": 0.00031416295345145927,
+  "hyp_ec_0051_foxred2_erad_d": 0.0934,
+  "hyp_ec_0051_foxred2_erad_p": 0.7933693961275889,
+  "hyp_ec_0052_cd40_mhci_d": 0.866,
+  "hyp_ec_0052_cd40_mhci_p": 0.020457697907820798,
+  "gse287953_repopulation_mitotic_escape_d": 0.6546,
+  "gse287953_repopulation_mitotic_escape_p": 0.07531585081032391,
+  "gse292003_fastis_lipogenic_d": 6.0985,
+  "gse292003_fastis_lipogenic_p": 8.265725753486088e-06,
+  "gse316754_prostate_senolytic_imm_d": 2.1332,
+  "gtex_whole_blood_bcl2l1_tpm": 176.29,
+  "gtex_whole_blood_bcl2_tpm": 1.83,
+  "faers_navitoclax_thrombocytopenia_rate": 0.1739,
+  "faers_venetoclax_thrombocytopenia_rate": 0.0309,
+  "faers_navitoclax_vs_venetoclax_thrombo_rr": 4.9798,
+  "paired_cellline_tis_contrast": {
+    "group_a": "TIS_Persisters",
+    "group_b": "Parental_Control",
+    "n_paired_donors": 4,
+    "mean_delta": 2.431270466550608,
+    "se_delta": 0.20422365913281104,
+    "t_stat": 11.904940283973174,
+    "p_value": 0.0012745774580319017,
+    "bar_increment": 0
+  },
+  "cgr_senescence_audit": {
+    "value": {
+      "net_sum": 4.016798983679686,
+      "l1_sum": 4.016798983679686,
+      "cancellation_ratio": 0.0,
+      "n_positive": 5,
+      "n_negative": 0,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 5,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "l1000_tis_repop_reversal": {
+    "reversal_score": 0.7226183938855955,
+    "perm_p": 0.00398406374501992,
+    "n_shared": 100,
+    "delta": 0.25
+  }
+}

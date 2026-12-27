@@ -1,0 +1,131 @@
+{
+  "study_id": "rOnc046",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W3_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "WRN Werner Helicase Synthetic Lethality in MSI-H / dMMR Cancers ((TA)n Repeat Cruciform Collapse) vs POLE-Ultramutated Independence",
+  "track": "Track_L_SyntheticLethality_ChromatinSwitches",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core",
+    "enter_fmap"
+  ],
+  "datasets_used": [
+    "DepMap_24Q4_WRN_BLM_RECQL",
+    "GSE314786_HRO761_VVD_WRNi_n24",
+    "GSE253197_TrAELseq_TA_Peaks",
+    "GSE216455_WRN_dMMR_RNAseq",
+    "cBioPortal_TCGA_UCEC_n527"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "WRN HELICASE SYNTHETIC LETHALITY IN MSI-H/dMMR vs PARALOG & POLE INDEPENDENCE VERIFIED: Across 1178 DepMap 24Q4 lines (22 canonical/annotated MSI-H), WRN knockout exhibits profound MSI-H-selective lethality (median MSI-H Chronos=-1.116 vs MSS=-0.052; d_raw=-3.92, d_MKI67_adj=-3.93, p=1.226e-04) whereas RecQ paralogs BLM (d=-0.07) and RECQL remain non-selective. Clinical WRN inhibitors HRO761 & VVD-133214 trigger acute p53/DSB signaling in MSI-H HCT116 (GSE314786 n=21, d=-0.54, p=2.117e-01; GSE216455 MSI-vs-MSS KD interaction delta=+1.866) mapped to 1,641 HCT116 and 4,876 KM12 covalent WRNi TrAEL-seq (TA)n cleavage peaks (GSE253197, median width=149 bp), while TCGA-UCEC (n=527) separates 131 MSI-H dMMR tumors from 81 POLE-ultramutated pMMR tumors.",
+  "depmap_evaluated_lines_n": 1178,
+  "depmap_msih_lines_n": 22,
+  "wrn_msih_median_chronos": -1.1162,
+  "wrn_mss_median_chronos": -0.0521,
+  "wrn_msih_vs_mss_d_raw": -3.9227,
+  "wrn_msih_vs_mss_d_mki67_adj": -3.9336,
+  "wrn_msih_vs_mss_p_adj": 0.00012263467597629983,
+  "blm_msih_vs_mss_d": -0.0719,
+  "gse314786_hro761_vvd_dsb_d": -0.5449,
+  "gse314786_hro761_vvd_dsb_p": 0.21168471425877863,
+  "gse216455_msi_vs_mss_kd_interaction": 1.8661,
+  "gse253197_traelseq_peaks_hct116_n": 1641,
+  "gse253197_traelseq_peaks_km12_n": 4876,
+  "gse253197_median_peak_width_bp": 149.0,
+  "tcga_ucec_n": 527,
+  "tcga_ucec_msih_n": 131,
+  "tcga_ucec_pole_pmmr_n": 81,
+  "tcga_ucec_wrn_mean_log2": 0.0,
+  "tost_recql_paralog_selectivity": {
+    "n_units": 22,
+    "mean_diff": -0.04835612251138608,
+    "se_diff": 0.024864564340973627,
+    "lower_margin": -0.2,
+    "upper_margin": 0.2,
+    "p_lower": 2.3642290972678625e-06,
+    "p_upper": 9.8867475035251e-10,
+    "tost_p": 2.3642290972678625e-06,
+    "diff_p": 0.06531544328015582,
+    "alpha": 0.05,
+    "equivalent": true,
+    "status": "EQUIVALENT_WITHIN_MARGIN"
+  },
+  "cr2_wrn_ols": {
+    "beta": [
+      -0.06678615509405518,
+      -1.066554790792797,
+      0.10498198835075777
+    ],
+    "se": [
+      0.012270298651281548,
+      0.24260118664585087,
+      0.05530160621244703
+    ],
+    "t_stat": [
+      -5.442911944696621,
+      -4.396329653365436,
+      1.8983533307777398
+    ],
+    "p_value": [
+      1.3159136278065976e-07,
+      1.6683510288869112e-05,
+      0.058874800230661294
+    ],
+    "vcov": [
+      [
+        0.00015056022899164178,
+        0.00028902040621323234,
+        0.0005127165950058602
+      ],
+      [
+        0.0002890204062132327,
+        0.058855335761974964,
+        0.00032747632300655184
+      ],
+      [
+        0.0005127165950058594,
+        0.0003274763230065653,
+        0.00305826764967656
+      ]
+    ],
+    "variance_kind": "CR2",
+    "n_observations": 1178,
+    "n_independent_donors": 236,
+    "df": 235.0,
+    "bar_increment": 0
+  },
+  "fmap_recq_family": {
+    "status": "passed",
+    "representation_status": "passed",
+    "symmetry_status": "passed",
+    "definiteness_status": "passed",
+    "rank_status": "passed",
+    "conditioning_status": "passed",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "sha256:772dc0ecd56c9f5c",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 4,
+    "positive_rank": 4,
+    "n_positive": 4,
+    "n_negative": 0,
+    "n_zero": 0,
+    "dimension": 4,
+    "min_eigenvalue": 0.892016623183,
+    "condition_number": 1.299653,
+    "limitations": [
+      "Numerical representation validity does not establish population/reference compatibility (FMAP-INV-022)."
+    ]
+  }
+}

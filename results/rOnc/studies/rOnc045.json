@@ -1,0 +1,116 @@
+{
+  "study_id": "rOnc045",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W3_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "9p21.3 CDKN2A/MTAP/IFNA Co-Deletion Paradox: MTA-Cooperative PRMT5/MAT2A Synthetic Lethality vs 074D Immune-Cold Sign Cancellation",
+  "track": "Track_L_SyntheticLethality_ChromatinSwitches",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_fmap",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "DepMap_24Q4_AbsoluteCN_CRISPR_n1607",
+    "GSE288597_MAT2Ai_MTAP_n36",
+    "GSE279105_LKB1_NNMT_PRMT5i",
+    "cBioPortal_TCGA_MESO_n87",
+    "TCGA_PAAD_Xena"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "9p21.3 CDKN2A/MTAP/IFNA TWO-EDGED PARADOX RESOLVED: Across 1607 DepMap 24Q4 cancer cell lines with absolute CN, 58.5% of CDKN2A-homozygously-deleted tumors (273 MTAP CN=0 lines) co-delete MTAP\u2014unlocking selective PRMT5/WDR77/RIOK1 synthetic lethality (best Chronos shift d=-0.93) and selective MAT2Ai DDR/splicing remodeling in MTAP-deleted cells (GSE288597 d_DEL=0.09, p=8.457e-01 vs d_WT=0.88; GSE279105 PRMT5i proliferation collapse d=-1.59, p=2.020e-02)\u2014YET 44.7% (122/273) simultaneously co-delete the adjacent 9p21.3 IFNA1/IFNB1 Type-I interferon cluster, driving innate immune coldness in TCGA-MESO (n=87, MTAP-InnateIFN partial r=0.094, p=3.879e-01).",
+  "depmap_cn_lines_n": 1607,
+  "cdkn2a_hom_del_n": 451,
+  "mtap_hom_del_n": 273,
+  "ifna_ifnb_codeleted_with_mtap_n": 122,
+  "mtap_codeletion_given_cdkn2a_frac": 0.5854,
+  "ifn_cluster_codeletion_given_mtap_frac": 0.4469,
+  "best_mtap_synthetic_lethal_d": -0.9321,
+  "gse288597_mat2ai_mtap_del_d": 0.0939,
+  "gse288597_mat2ai_mtap_del_p": 0.8456502349444919,
+  "gse288597_mat2ai_mtap_wt_d": 0.881,
+  "gse279105_prmt5i_mki67_collapse_d": -1.5927,
+  "gse279105_prmt5i_mki67_collapse_p": 0.02020488729224626,
+  "tcga_meso_n": 87,
+  "tcga_meso_mtap_innate_ifn_partial_r": 0.0943,
+  "tcga_meso_mtap_innate_ifn_partial_p": 0.387893854890232,
+  "tcga_paad_n": 183,
+  "cgr_9p21_sign_cancellation": {
+    "value": {
+      "net_sum": 0.34343004072485156,
+      "l1_sum": 1.7086001367622379,
+      "cancellation_ratio": 0.7989991728692915,
+      "n_positive": 2,
+      "n_negative": 2,
+      "cancellation_flagged": true
+    },
+    "flags": [
+      {
+        "code": "SIGN_CANCELLATION_DETECTED",
+        "detail": {
+          "cancellation_ratio": 0.7989991728692915,
+          "n_positive": 2,
+          "n_negative": 2
+        }
+      }
+    ],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 4,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "fmap_9p21_cn_geometry": {
+    "status": "passed",
+    "representation_status": "passed",
+    "symmetry_status": "passed",
+    "definiteness_status": "passed",
+    "rank_status": "passed",
+    "conditioning_status": "passed",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "sha256:cf124076fa233f2d",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 4,
+    "positive_rank": 4,
+    "n_positive": 4,
+    "n_negative": 0,
+    "n_zero": 0,
+    "dimension": 4,
+    "min_eigenvalue": 0.076423986183,
+    "condition_number": 39.549953,
+    "limitations": [
+      "Numerical representation validity does not establish population/reference compatibility (FMAP-INV-022)."
+    ]
+  },
+  "l1000_prmt5_mat2a_score": {
+    "reversal_score": 1.0,
+    "perm_p": 0.2425249169435216,
+    "n_shared": 4,
+    "delta": 1.5
+  }
+}

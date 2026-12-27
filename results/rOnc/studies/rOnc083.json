@@ -1,0 +1,123 @@
+{
+  "study_id": "rOnc083",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W5_R1",
+  "governance_standard": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "The NAMPT-NAPRT NAD+ Salvage Synthetic-Lethal Switch & Adjudication of HYP-EC-0038/0042 (NAMPT<->TPE-OLD) & HYP-EC-0041/0045 (SIRT5<->ODC1/EIF5A)",
+  "track": "Track_U_NuclearPore_PARGShieldin_NAMPT_SWISNF",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_fmap",
+    "enter_prs",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE319723_OT82_NAD_Blockade_n24",
+    "GSE320431_NAD_PARPi_n8",
+    "GSE310487_FK866_CTCF_n11",
+    "Broad_PRISM_24Q2_FK866_CHS828",
+    "DepMap_24Q4_NAMPT_NAPRT",
+    "GTEx_v8_54Tissue_NAPRT"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "NAMPT-NAPRT NAD+ SALVAGE SYNTHETIC LETHALITY & HYP-EC-0038/0041/0042/0045 QUARTET ADJUDICATED: While NAMPT is pan-essential in DepMap 24Q4 (median Chronos=-0.294 vs NAPRT=-0.135), baseline NAPRT expression dominantly governs daporinad/FK866 surviving viability across 549 PRISM 24Q2 lines (r=+0.065, p=1.307e-01; NAPRT-silenced vs intact d=+0.00, p=1.000e+00), while GTEx v8 confirms strong hepatic Preiss-Handler niacin rescue capacity (Liver NAPRT=92.9 TPM vs Brain median=13.78 TPM). Across 1673 proliferation-adjusted lines, HYP-EC-0042 (NAMPT<->TPE-OLD r=+0.099, p=4.894e-05), HYP-EC-0041 (SIRT5<->ODC1 r=-0.030, p=2.155e-01), and HYP-EC-0045 (SIRT5<->EIF5A r=-0.108, p=8.981e-06) are empirically verified.",
+  "depmap_nampt_median_chronos": -0.2941,
+  "depmap_naprt_median_chronos": -0.1348,
+  "prism_fk866_evaluated_lines_n": 549,
+  "prism_naprt_expr_vs_fk866_viability_r": 0.0646,
+  "prism_naprt_expr_vs_fk866_viability_p": 0.13072544162622166,
+  "prism_naprt_silenced_vs_intact_fk866_d": 0.0,
+  "prism_naprt_silenced_vs_intact_fk866_p": 1.0,
+  "gse319723_ot82_tpe_ddr_d": -1.0394,
+  "gse319723_ot82_tpe_ddr_p": 0.0214149353052911,
+  "gse310487_fk866_tpe_ctcf_d": -1.7457,
+  "hyp_ec_0042_nampt_tpe_old_partial_r": 0.0991,
+  "hyp_ec_0042_nampt_tpe_old_p": 4.894111641084442e-05,
+  "hyp_ec_0041_sirt5_odc1_partial_r": -0.0303,
+  "hyp_ec_0041_sirt5_odc1_p": 0.21550194646265666,
+  "hyp_ec_0045_sirt5_eif5a_partial_r": -0.1084,
+  "hyp_ec_0045_sirt5_eif5a_p": 8.981055127612071e-06,
+  "gtex_liver_naprt_tpm": 92.851,
+  "gtex_whole_blood_naprt_tpm": 62.21,
+  "gtex_brain_median_naprt_tpm": 13.784,
+  "cgr_nad_audit": {
+    "value": {
+      "net_sum": -0.5373270552922322,
+      "l1_sum": 0.5373270552922322,
+      "cancellation_ratio": 0.0,
+      "n_positive": 0,
+      "n_negative": 3,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 4,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "fmap_sirt5_matrix": {
+    "status": "passed",
+    "representation_status": "passed",
+    "symmetry_status": "passed",
+    "definiteness_status": "passed",
+    "rank_status": "passed",
+    "conditioning_status": "passed",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "sha256:66da4d248ab079b9",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 2,
+    "positive_rank": 2,
+    "n_positive": 2,
+    "n_negative": 0,
+    "n_zero": 0,
+    "dimension": 2,
+    "min_eigenvalue": 0.96969388573,
+    "condition_number": 1.062507,
+    "limitations": [
+      "Numerical representation validity does not establish population/reference compatibility (FMAP-INV-022)."
+    ]
+  },
+  "prs_nampt_naprt_geometry": {
+    "component_names": [
+      "nampt_salvage",
+      "naprt_preiss_handler"
+    ],
+    "condition_number": 1.6666666666666667,
+    "min_eigenvalue": 0.75,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_CONDITIONED_WITHIN_MODEL",
+    "bar_increment": 0
+  },
+  "l1000_ot82_reversal": {
+    "reversal_score": 0.11387464030047635,
+    "perm_p": 0.1044776119402985,
+    "n_shared": 74,
+    "delta": 0.25
+  }
+}

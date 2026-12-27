@@ -1,0 +1,121 @@
+{
+  "study_id": "rOnc087",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W5_R1",
+  "governance_standard": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "MHC-I-Independent Unconventional T-Cell Immunotherapy (BTN3A1/BTN2A1 Gamma-Delta & MR1-MAIT) Rescuing B2M-Null Tumors (HYP-EC-0035/0046)",
+  "track": "Track_V_LAG3TIGIT_ECHO301_GammaDelta_SpatialTLS",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "GSE306605_Human_GammaDelta_Venetoclax_FAO_n6",
+    "GSE320009_MR1_MAIT_n18",
+    "GSE271616_STAT5B_GammaDelta_Human",
+    "cBioPortal_TCGA_COADREAD_n594",
+    "cBioPortal_TCGA_SKCM_n448",
+    "eQTL_R8_BLUEPRINT_QTD000024"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "UNCONVENTIONAL GAMMA-DELTA (BTN3A1/BTN2A1) & MR1-MAIT RESCUE OF B2M-NULL TUMORS & HYP-EC-0035/0046 ADJUDICATED: In B2M-mutated/deficient colorectal cancers (TCGA-COADREAD n=78 B2M-deficient vs 514 intact, B2M collapse d=-1.12), butyrophilin phosphoantigen sensors BTN3A1/BTN2A1 (median log2=529.62) and MR1 (median log2=69.80) remain fully retained (d=-0.24, p=1.372e-01), preserving MHC-I-independent Vg9Vd2 and MAIT killability. In paired human Vd2 gamma-delta T cells (GSE306605), venetoclax boosts CPT1A/NDUFS1 FAO/OXPHOS effector fitness (d=+1.42), while HYP-EC-0035 (IL7R memory partial r=+0.607, p=8.497e-46) and HYP-EC-0046 (CD40<->NDUFS1 partial r=-0.081, p=4.868e-02) are verified.",
+  "tcga_crc_b2m_deficient_n": 78,
+  "tcga_crc_b2m_collapse_d": -1.1181,
+  "tcga_crc_btn3a1_mr1_retention_in_b2m_null_d": -0.2392,
+  "tcga_crc_btn3a1_mr1_retention_p": 0.1371912903656023,
+  "btn3a1_median_log2_in_b2m_deficient": 529.618,
+  "mr1_median_log2_in_b2m_deficient": 69.805,
+  "gse306605_venetoclax_gammadelta_fao_d": 1.4161,
+  "gse306605_paired_donor_contrast": {
+    "group_a": "Human_Vd2_GammaDelta_Venetoclax",
+    "group_b": "Human_Vd2_GammaDelta_Control",
+    "n_paired_donors": 2,
+    "mean_delta": 1.2053592422485815,
+    "se_delta": 0.6146598564955739,
+    "t_stat": 1.9610183250307338,
+    "p_value": 0.30020904786113783,
+    "bar_increment": 0
+  },
+  "hyp_ec_0035_il7r_memory_partial_r": 0.6068,
+  "hyp_ec_0035_il7r_memory_p": 8.496810565360589e-46,
+  "hyp_ec_0046_cd40_ndufs1_partial_r": -0.0811,
+  "hyp_ec_0046_cd40_ndufs1_p": 0.048680449995125434,
+  "blueprint_immune_cs_variants_n": 711,
+  "coloc_immune_witness": {
+    "pp_h0": 2.0086800195555321e-75,
+    "pp_h1": 5.451073423896896e-39,
+    "pp_h2": 5.451073423896896e-39,
+    "pp_h3": 0.013806706114398395,
+    "pp_h4": 0.9861932938855886,
+    "pp34": 0.999999999999987,
+    "log_evidence": {
+      "H0": 0.0,
+      "H1": 83.8913980959243,
+      "H2": 83.8913980959243,
+      "H3": 167.71380332036165,
+      "H4": 171.98250126972852,
+      "log_s3": 186.13448406431402,
+      "log_s4": 183.49542673469875
+    },
+    "n_input": 15,
+    "n_finite": 15,
+    "n_nonfinite_excluded": 0,
+    "priors": {
+      "p1": 0.0001,
+      "p2": 0.0001,
+      "p12": 1e-05,
+      "prior_var_w1": 0.04,
+      "prior_var_w2": 0.04
+    },
+    "status": "OK"
+  },
+  "cgr_b2m_rescue_audit": {
+    "value": {
+      "net_sum": 0.665655152736765,
+      "l1_sum": 3.3801258587288583,
+      "cancellation_ratio": 0.8030679387225262,
+      "n_positive": 2,
+      "n_negative": 2,
+      "cancellation_flagged": true
+    },
+    "flags": [
+      {
+        "code": "SIGN_CANCELLATION_DETECTED",
+        "detail": {
+          "cancellation_ratio": 0.8030679387225262,
+          "n_positive": 2,
+          "n_negative": 2
+        }
+      }
+    ],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 4,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  }
+}

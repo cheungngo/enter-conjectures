@@ -1,0 +1,126 @@
+{
+  "study_id": "rOnc041",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W3_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Radioligand Theranostics (177Lu-PSMA-617 & 177Lu-DOTATATE): Non-Neoplastic FOLH1/SSTR2 Dosimetry Firewall, NEPC Escape & DDR",
+  "track": "Track_K_Theranostics_PanRAS_BiTE_TIL",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core",
+    "enter_fmap"
+  ],
+  "datasets_used": [
+    "GSE316186_NonNeoplastic_PSMA",
+    "GSE306625_tNEPC",
+    "GSE304978_SSTR2_Conjugate",
+    "cBioPortal_SU2C_mCRPC",
+    "cBioPortal_ARC_NET_PanNET",
+    "GTEx_v8_54Tissue",
+    "OpenFDA_FAERS_TruePS"
+  ],
+  "bot_miss_tags": [
+    "bot_MISS[SU2C_FOLH1_PANEL_ABSENT_BRIDGED_VIA_GSE306625_AND_AR_AXIS]"
+  ],
+  "verdict": "RADIOLIGAND THERANOSTICS DOSIMETRY SINK & NEPC TARGET-LOSS FIREWALL ESTABLISHED: GTEx v8 54-tissue & GSE316186 non-neoplastic human PSMA profiling reveal massive renal/duodenal/salivary FOLH1 sinks (Kidney-Cortex=2.3 TPM, Ileum=0.8 TPM, Minor Salivary=13.9 TPM vs Prostate=51.0 TPM; non-neoplastic FOLH1-PECAM1 r=0.545), matching element-wise True-PS OpenFDA FAERS xerostomia/renal/marrow toxicity (13.1% of Lu-177-PSMA-617 True-PS reports vs 4.4% for Lu-177-DOTATATE). In SU2C mCRPC (n=266), neuroendocrine transdifferentiation collapses AR/PSMA-axis expression (d=-0.52, p=5.919e-03; partial r=-0.315), while 78.2% carry BRCA2/ATM/CDK12 CNA loss; SSTR2-targeted conjugate therapy induces potent DDR/IFN remodeling in GSE304978 (d=3.79, p=7.419e-04).",
+  "gtex_folh1_prostate_tpm": 50.961,
+  "gtex_folh1_kidney_cortex_tpm": 2.32,
+  "gtex_folh1_minor_salivary_tpm": 13.896,
+  "gtex_folh1_small_intestine_tpm": 0.799,
+  "gse316186_nonneoplastic_folh1_mean": 0.0997,
+  "gse316186_folh1_pecam1_r": 0.545,
+  "su2c_mcrpc_n": 266,
+  "su2c_nepc_target_suppression_d": -0.5178,
+  "su2c_nepc_target_suppression_p": 0.0059186772870513295,
+  "su2c_brca2_atm_cdk12_loss_frac": 0.7815,
+  "gse306625_tnepc_folh1_vs_syp": [
+    3.332,
+    0.124
+  ],
+  "gse304978_sstr2_conjugate_ddr_d": 3.792,
+  "gse304978_sstr2_conjugate_ddr_p": 0.0007418979124569013,
+  "panet_arcnet_n": 98,
+  "panet_men1_mutations_n": 0,
+  "faers_lu177_psma_xero_renal_marrow_frac": 0.1313,
+  "faers_lu177_dotatate_xero_renal_marrow_frac": 0.0444,
+  "pareto_optimal_targets": [
+    "KLK2"
+  ],
+  "cr2_nepc_ols": {
+    "beta": [
+      9.236985182229033,
+      -1.6069997517786303,
+      -0.9711831663853968
+    ],
+    "se": [
+      0.2092530387054977,
+      0.30451242997323164,
+      0.29882505556119504
+    ],
+    "t_stat": [
+      44.14265732708975,
+      -5.277287866114019,
+      -3.2500058087883885
+    ],
+    "p_value": [
+      8.006931282199783e-62,
+      9.326784704479512e-07,
+      0.0016356256329015946
+    ],
+    "vcov": [
+      [
+        0.04378683420748452,
+        0.00611347353338818,
+        -0.008163702317926218
+      ],
+      [
+        0.00611347353338822,
+        0.0927278200082023,
+        -0.02963503542748859
+      ],
+      [
+        -0.008163702317926262,
+        -0.029635035427488483,
+        0.08929641383115129
+      ]
+    ],
+    "variance_kind": "CR2",
+    "n_observations": 266,
+    "n_independent_donors": 89,
+    "df": 88.0,
+    "bar_increment": 0
+  },
+  "fmap_mcrpc_modules": {
+    "status": "failed",
+    "representation_status": "failed",
+    "symmetry_status": "failed",
+    "definiteness_status": "failed",
+    "rank_status": "failed",
+    "conditioning_status": "failed",
+    "modification_status": "unmodified",
+    "original_artifact_identity": null,
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": null,
+    "positive_rank": null,
+    "n_positive": null,
+    "n_negative": null,
+    "n_zero": null,
+    "dimension": 4,
+    "min_eigenvalue": null,
+    "condition_number": null,
+    "limitations": [
+      "Matrix contains non-finite (NaN/Inf) entries."
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "study_id": "rOnc059",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W3_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Operational Palliative Trial Survival-Gate Calibration (>=12-Week Criterion vs 90-Day Mortality Across 25,775 MSK-MET Patients)",
+  "track": "Track_O_Pleiotropy_MultiAncestry_MSKMET_MasterKG",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_fmap",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "cBioPortal_MSK_MET_2021_n25775",
+    "cBioPortal_MSK_MET_Driver_Mutations_n46931",
+    "ClinicalTrials_v2_435_Metastatic_Protocols",
+    "cBioPortal_MSK_IMPACT_2017_Anchor"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "OPERATIONAL >=12-WEEK PALLIATIVE TRIAL SURVIVAL GATE EMPIRICALLY CALIBRATED ACROSS 435 TRIALS & 25,775 MSK-MET PATIENTS: Across 435 live ClinicalTrials.gov v2 metastatic solid-tumor protocols (152 specifying explicit life-expectancy thresholds), the median required predicted survival is exactly 13.0 weeks (~3 months; 79.6% at 12-13 weeks, 17.1% >=24 weeks; 49.2% brain-met gates, 18.9% leptomeningeal exclusions). Across 23,872 outcome-evaluable MSK-MET metastatic patients (46,931 driver mutations; overall <=12-week mortality=5.50%), anatomic organotropism (liver/brain/multisite burden: 5-fold AUROC=0.6329, Brier=0.05134) decisively outperforms somatic driver genotype alone (AUROC=0.6283; Combined AUROC=0.6747, p=9.410e-101): oligometastatic TP53+KRAS patients without liver/brain involvement achieve 95.7% true >12-week survival (n=536), whereas concurrent liver+brain >=4-site disease carries 8.8% <=12-week mortality (n=1306).",
+  "ctgov_interventional_trials_n": 435,
+  "ctgov_explicit_life_expectancy_n": 152,
+  "ctgov_median_required_survival_weeks": 13.0,
+  "ctgov_12_to_13_week_gate_frac": 0.7961,
+  "ctgov_ge_24_week_gate_frac": 0.1711,
+  "ctgov_ecog_0_1_gate_frac": 0.4736,
+  "ctgov_brain_met_gate_frac": 0.492,
+  "ctgov_leptomeningeal_exclusion_frac": 0.1885,
+  "msk_met_total_patients_n": 25775,
+  "msk_met_evaluable_12wk_patients_n": 23872,
+  "msk_met_driver_mutations_n": 46931,
+  "msk_impact_2017_validation_n": 10945,
+  "msk_met_overall_12wk_mortality_rate": 0.05496,
+  "auroc_12wk_genotype_only": 0.6283,
+  "auroc_12wk_organotropism_only": 0.6329,
+  "auroc_12wk_combined_stack": 0.6747,
+  "brier_12wk_genotype_only": 0.051312,
+  "brier_12wk_organotropism_only": 0.05134,
+  "brier_12wk_combined_stack": 0.050781,
+  "oligomet_tp53_kras_no_liver_brain_n": 536,
+  "oligomet_tp53_kras_true_gt12wk_survival": 0.9571,
+  "liver_plus_brain_multisite_n": 1306,
+  "liver_plus_brain_multisite_12wk_mortality": 0.0881,
+  "prs_stacking_geometry": {
+    "component_names": [
+      "genotype_only",
+      "organotropism",
+      "combined"
+    ],
+    "condition_number": 200.2898301290077,
+    "min_eigenvalue": 0.010436026405232229,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_ILL_CONDITIONED",
+    "bar_increment": 0
+  },
+  "prs_tv_bound": 0.0005308257557669269,
+  "fmap_predictor_matrix": {
+    "status": "passed",
+    "representation_status": "passed",
+    "symmetry_status": "passed",
+    "definiteness_status": "passed",
+    "rank_status": "passed",
+    "conditioning_status": "passed",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "sha256:b8299314e28efe4f",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 3,
+    "positive_rank": 3,
+    "n_positive": 3,
+    "n_negative": 0,
+    "n_zero": 0,
+    "dimension": 3,
+    "min_eigenvalue": 0.010436026405,
+    "condition_number": 200.28983,
+    "limitations": [
+      "Numerical representation validity does not establish population/reference compatibility (FMAP-INV-022)."
+    ]
+  },
+  "cgr_model_gain_audit": {
+    "value": {
+      "net_sum": 0.3075666447738281,
+      "l1_sum": 0.3075666447738281,
+      "cancellation_ratio": 0.0,
+      "n_positive": 3,
+      "n_negative": 0,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 3,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  }
+}

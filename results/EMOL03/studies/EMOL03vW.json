@@ -1,0 +1,43 @@
+{
+  "study_id": "EMOL03vW",
+  "track": "Track F",
+  "title": "CLRE Non-Compensatory Context-of-Use Readiness Matrix 2.0 Across 18 EMOL03 Data Streams",
+  "policy_anchors": [
+    "POLICY-FDA-AI-DRAFT-2025-01",
+    "POLICY-EU-AI-001"
+  ],
+  "cou_tiers": [
+    {
+      "tier": "Academic_Discovery",
+      "req_commercial": false,
+      "req_no_sharealike": false,
+      "req_rct": false,
+      "eligible_streams": 18
+    },
+    {
+      "tier": "Preclinical_Lead_Opt",
+      "req_commercial": true,
+      "req_no_sharealike": false,
+      "req_rct": false,
+      "eligible_streams": 13
+    },
+    {
+      "tier": "Commercial_SaaS_Pipeline",
+      "req_commercial": true,
+      "req_no_sharealike": true,
+      "req_rct": false,
+      "eligible_streams": 12
+    },
+    {
+      "tier": "FDA_EU_Clinical_Decision_Support",
+      "req_commercial": true,
+      "req_no_sharealike": true,
+      "req_rct": true,
+      "eligible_streams": 0
+    }
+  ],
+  "clinical_cds_gate_blocked_correctly": true,
+  "verdict": "SUPPORTED_CLRE_4TIER_NON_COMPENSATORY_COU_ENFORCED",
+  "tier": "Tier A+",
+  "grade": "S1_GOLD"
+}

@@ -1,0 +1,141 @@
+{
+  "study_id": "rOnc057",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W3_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Cancer x Alzheimer's, Parkinson's & CAD Genetic Pleiotropy: 074D Bidirectional Local r_g Sign-Cancellation Across EBI GWAS",
+  "track": "Track_O_Pleiotropy_MultiAncestry_MSKMET_MasterKG",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_coloc",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr"
+  ],
+  "datasets_used": [
+    "EBI_GWAS_GCST004988_Breast",
+    "EBI_GWAS_GCST006085_Prostate",
+    "EBI_GWAS_GCST90027158_Alzheimers",
+    "EBI_GWAS_GCST009325_Parkinsons",
+    "EBI_GWAS_GCST90132314_CAD"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "074D BIDIRECTIONAL CANCER x ALZHEIMER'S/PARKINSON'S/CAD SIGN CANCELLATION PROVEN ACROSS 163,194 HARMONISED GWAS RECORDS: Across 148 allele-aligned Cancer (BCAC Breast, Schumacher Prostate) x Neurodegeneration/Vascular (Bellenguez AD, Nalls PD, Aragam CAD) locus pairs spanning 32 pre-registered genomic windows, strong opposite-sign antagonistic loci (15 inverse vs 9 concordant active pairs) cancel 81.2% of shared local genetic covariance (mean |r_local|=0.472 collapsing to naive signed mean r=-0.089)! Exact Wakefield ABF colocalization identifies 3 shared-causal locus pairs (PP.H4>=0.50; top locus SH2B3_12q24.12 PP.H4=0.989) while quarantining 4 distinct-variant LD bystanders (PP.H3>=0.70).",
+  "total_harmonised_gwas_snp_records_n": 163194,
+  "evaluated_aligned_locus_pairs_n": 148,
+  "mean_abs_local_z_corr": 0.4725,
+  "naive_signed_mean_local_z_corr": -0.0887,
+  "bidirectional_sign_cancellation_pct": 81.23,
+  "shared_causal_pph4_ge_050_n": 3,
+  "distinct_ld_bystander_pph3_ge_070_n": 4,
+  "active_inverse_antagonistic_pairs_n": 15,
+  "active_concordant_risk_pairs_n": 9,
+  "top_colocalized_locus": "SH2B3_12q24.12",
+  "top_colocalized_pph4": 0.9885,
+  "cgr_074d_cancellation_audit": {
+    "value": {
+      "net_sum": -2.1289,
+      "l1_sum": 11.3393,
+      "cancellation_ratio": 0.812254724718457,
+      "n_positive": 9,
+      "n_negative": 15,
+      "cancellation_flagged": true
+    },
+    "flags": [
+      {
+        "code": "SIGN_CANCELLATION_DETECTED",
+        "detail": {
+          "cancellation_ratio": 0.812254724718457,
+          "n_positive": 9,
+          "n_negative": 15
+        }
+      }
+    ],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 24,
+        "cancellation_threshold": 0.25
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "mr_fieller_top_locus": {
+    "kind": "bounded",
+    "intervals": [
+      [
+        -3.259407696564871,
+        -1.3844505990680775
+      ]
+    ],
+    "level": 0.95,
+    "method": "fieller",
+    "diagnostic_note": ""
+  },
+  "mr_anderson_rubin_top_locus": {
+    "null_value": 0.0,
+    "test_statistic": 115.627009,
+    "p_value": 5.736491836891453e-27,
+    "reference_distribution": "chi2(df=1)",
+    "effective_rank": 1,
+    "confidence_set": {
+      "kind": "bounded",
+      "intervals": [
+        [
+          -3.2519175764600288,
+          -1.4081657070216078
+        ]
+      ],
+      "level": 0.95,
+      "method": "anderson_rubin",
+      "diagnostic_note": ""
+    },
+    "identification_strength": "bounded_under_valid_iv",
+    "calibration_scope": "valid_iv_known_covariance_not_pleiotropy_robust"
+  },
+  "ldsc_domain_scope": {
+    "domain": "AUTOSOMAL",
+    "genomic_build": "GRCh38",
+    "sex_composition": "sex_combined",
+    "dosage_convention": "0_1_2_diploid",
+    "reference_panel_compatible": true,
+    "method_validated_for_domain": true,
+    "par_reference_available": false
+  },
+  "magma_acat_witness": [
+    1.887379141862766e-15,
+    {
+      "operation": "combine.acat",
+      "requested_backend": "enter-core",
+      "resolved_backend": "enter-core",
+      "implementation_version": "2.1.0",
+      "execution_status": "EXECUTED",
+      "fallback_used": false,
+      "input_digest": "sha256:e75da61a3a3aa843f661b2903945aa7ff3f9887e41cdf210766d531893374b14",
+      "output_digest": "sha256:7649d3439efe64c40563695f8893da769c78228c556830857b341b73d9bf159d",
+      "notes": {
+        "log_p_available": true
+      },
+      "capability_status": "study_executed"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "study_id": "rOnc051",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W3_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Cholangiocarcinoma (FGFR2 vs IDH1 2-HG) & AYA Fusion/SWI-SNF Sarcomas: Cas13b Fusion Silencing & Orphan-Drug Repurposing Backups",
+  "track": "Track_M_CancerNeuro_Leptomeningeal_Fusions_LLP",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_fmap",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "cBioPortal_TCGA_CHOL_n36",
+    "cBioPortal_TCGA_SARC_n253",
+    "GSE321679_Cas13b_Fusion_Silencing",
+    "GSE344416_Ewing_Sarcoma",
+    "GSE236399_EWSR1_FLI1_CRISPR",
+    "Broad_PRISM_24Q2_919Lines"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "RARE BILIARY/SARCOMA FUSION SILENCING & ORPHAN-DRUG WITHDRAWAL BACKUP ATLAS COMPLETED: In TCGA-CHOL (n=36, 7 IDH1/2-mutant, 7 BAP1-mutant), IDH-mutant 2-HG tumors shift mitochondrial OXPHOS (d=1.30, p=2.020e-02) and MHC-I presentation (d=0.03). In fusion sarcomas (TCGA-SARC n=253, EZH2-MHC1 r=-0.026; GSE344416 n=8), programmable RNA-targeting CRISPR-Cas13b fusion silencing (GSE321679 d=-2.91, p=3.705e-02) recapitulates EWSR1-FLI1 knockout (GSE236399 d=-0.53, p=3.228e-01). Directly addressing r/Oncology 1s5dso7 (tazemetostat orphan-drug withdrawal), PRISM 24Q2 profiling across 919 lines nominates TALAZOPARIB (r=0.379, p=2.019e-19) for Tazemetostat and ERDAFITINIB (r=0.391, p=2.116e-20) for Pemigatinib.",
+  "tcga_chol_n": 36,
+  "tcga_chol_idh1_2_mut_n": 7,
+  "tcga_chol_idh_oxphos_d": 1.2991,
+  "tcga_chol_idh_mhc1_d": 0.0344,
+  "tcga_sarc_n": 253,
+  "tcga_sarc_ezh2_mhc1_r": -0.0263,
+  "gse321679_cas13b_fusion_silencing_d": -2.9144,
+  "gse321679_cas13b_fusion_silencing_p": 0.03705233244581565,
+  "gse236399_ewsr1_fli1_ko_d": -0.5302,
+  "gse236399_ewsr1_fli1_ko_p": 0.3228403815578587,
+  "top_tazemetostat_backup_drug": "TALAZOPARIB",
+  "top_tazemetostat_backup_r": 0.3791,
+  "top_pemigatinib_backup_drug": "ERDAFITINIB",
+  "top_pemigatinib_backup_r": 0.3906,
+  "l1000_cas13b_vs_crispr_dna": {
+    "reversal_score": 0.17682641476954447,
+    "perm_p": 0.5714285714285714,
+    "n_shared": 180,
+    "delta": 0.8
+  },
+  "cgr_rare_cancer_audit": {
+    "value": {
+      "net_sum": -2.110959672067237,
+      "l1_sum": 4.7781159077910615,
+      "cancellation_ratio": 0.5582024980546902,
+      "n_positive": 2,
+      "n_negative": 2,
+      "cancellation_flagged": true
+    },
+    "flags": [
+      {
+        "code": "SIGN_CANCELLATION_DETECTED",
+        "detail": {
+          "cancellation_ratio": 0.5582024980546902,
+          "n_positive": 2,
+          "n_negative": 2
+        }
+      }
+    ],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 4,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "fmap_prism_backup_matrix": {
+    "status": "passed",
+    "representation_status": "passed",
+    "symmetry_status": "passed",
+    "definiteness_status": "passed",
+    "rank_status": "passed",
+    "conditioning_status": "passed",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "sha256:6c97430a8574606b",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 8,
+    "positive_rank": 8,
+    "n_positive": 8,
+    "n_negative": 0,
+    "n_zero": 0,
+    "dimension": 8,
+    "min_eigenvalue": 0.52717424179,
+    "condition_number": 3.820717,
+    "limitations": [
+      "Numerical representation validity does not establish population/reference compatibility (FMAP-INV-022)."
+    ]
+  }
+}

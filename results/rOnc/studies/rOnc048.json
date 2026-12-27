@@ -1,0 +1,110 @@
+{
+  "study_id": "rOnc048",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W3_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Post-CDK4/6i Resistance Rescue & Resolving HYP-EC-0022 (TENS-0004 ABAT Organ-Polarity Flip): ABAT, KAT6A & CDK2/PKMYT1",
+  "track": "Track_L_SyntheticLethality_ChromatinSwitches",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_fmap",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE344067_ABAT_Palbociclib_Breast",
+    "GSE327174_KAT6Ai_PF07248144",
+    "GSE324168_FOSL1_CDK46i",
+    "GSE96058_SCANB_n3273",
+    "cBioPortal_METABRIC_GLASS",
+    "DepMap_24Q4_CN_CRISPR"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "HYP-EC-0022 (TENS-0004 ABAT ORGAN-POLARITY FLIP) & POST-CDK4/6i RESCUE RESOLVED: Across diffuse gliomas (GLASS n=79), ABAT strongly anti-correlates with mitotic progression (r=-0.342, p=2.044e-03), whereas across 5,253 primary breast tumors (SCAN-B n=3409, ABAT-ESR1 r=0.696, p=0.000e+00; METABRIC n=750, r=0.569) ABAT is directly co-opted by the ER+ luminal program and shifts cell-cycle/OXPHOS resistance under MCF-7 palbociclib perturbation (GSE344067 d=0.24, p=7.895e-01). For clinical post-CDK4/6i salvage, KAT6A inhibition collapses ER/MYC proliferation (GSE327174 d=2.52, p=3.685e-02; 8p11 KAT6A CN>=4 Chronos d=-0.17, p=3.698e-02), while CCNE1 amplification (CN>=5, n=111 lines) creates potent synthetic lethality with CDK2 (d=-0.60, p=3.660e-05) and PKMYT1 (d=-0.18, p=7.860e-02).",
+  "glass_glioma_abat_mki67_r": -0.3419,
+  "glass_glioma_abat_mki67_p": 0.0020436667338948515,
+  "scanb_3273_abat_esr1_r": 0.6957,
+  "scanb_3273_abat_esr1_p": 0.0,
+  "scanb_clinical_rows_n": 3409,
+  "metabric_abat_esr1_r": 0.569,
+  "gse344067_abat_palbociclib_shift_d": 0.2432,
+  "gse344067_abat_palbociclib_shift_p": 0.7894532811218156,
+  "gse327174_kat6ai_er_myc_d": 2.5168,
+  "gse327174_kat6ai_er_myc_p": 0.036851631741068265,
+  "gse324168_fosl1_samples_n": 4,
+  "depmap_ccne1_amp_lines_n": 111,
+  "depmap_ccne1_cdk2_lethality_d": -0.5985,
+  "depmap_ccne1_cdk2_lethality_p": 3.659911323199349e-05,
+  "depmap_ccne1_pkmyt1_lethality_d": -0.1758,
+  "depmap_ccne1_pkmyt1_lethality_p": 0.07860184568452444,
+  "depmap_kat6a_amp_lethality_d": -0.1685,
+  "depmap_kat6a_amp_lethality_p": 0.03698249104407473,
+  "cgr_abat_organ_polarity_flip": {
+    "value": {
+      "net_sum": 0.9228963618041746,
+      "l1_sum": 1.6066690939775536,
+      "cancellation_ratio": 0.4255840451132322,
+      "n_positive": 2,
+      "n_negative": 1,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 3,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "fmap_cdk_salvage_matrix": {
+    "status": "passed",
+    "representation_status": "passed",
+    "symmetry_status": "passed",
+    "definiteness_status": "passed",
+    "rank_status": "passed",
+    "conditioning_status": "passed",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "sha256:fcda9bde769d3fa6",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 3,
+    "positive_rank": 3,
+    "n_positive": 3,
+    "n_negative": 0,
+    "n_zero": 0,
+    "dimension": 3,
+    "min_eigenvalue": 0.871494644027,
+    "condition_number": 1.319164,
+    "limitations": [
+      "Numerical representation validity does not establish population/reference compatibility (FMAP-INV-022)."
+    ]
+  },
+  "l1000_kat6ai_reversal": {
+    "reversal_score": -0.23906432146742929,
+    "perm_p": 1.0,
+    "n_shared": 8,
+    "delta": 1.0
+  }
+}

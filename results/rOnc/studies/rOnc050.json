@@ -1,0 +1,131 @@
+{
+  "study_id": "rOnc050",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W3_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Leptomeningeal Metastasis (LM) Human CSF Single-Cell Atlas: LCN2-SLC22A17 Iron Monopoly & CONN03B C3/C4A Complement Breakdown",
+  "track": "Track_M_CancerNeuro_Leptomeningeal_Fusions_LLP",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "GSE286518_Human_CSF_LM_Atlas",
+    "GSE354242_Human_LM_CSF_scRNA_VDJ"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "HUMAN LEPTOMENINGEAL METASTASIS CSF IRON MONOPOLY & COMPLEMENT BARRIER POLARITY VERIFIED: Across 15,000 annotated human CSF cells from 4 patients in GSE286518 and compartment-resolved LM CSF 10x single-cell + V(D)J profiles in GSE354242 (14 compartment pseudobulks, 121 CSF TCR contigs), malignant/myeloid/choroid-BBB compartments strongly polarize LCN2-SLC22A17-FTH1 iron scavenging and C3/C4A complement relative to CSF CD4+/CD8+ T cells (GSE354242 d=2.48, p=1.715e-02; GSE286518 d=1.09, p=8.696e-11; ACAT p=1.739e-10), accompanied by oligoclonal CSF T-cell restriction (top-10 clonotype share=25.6%).",
+  "gse286518_total_csf_cells_n": 15000,
+  "gse286518_csf_patients_n": 4,
+  "gse286518_disease_groups": {
+    "Inflammatory": 7880,
+    "Glioblastoma": 5514,
+    "Lymphoma": 1606
+  },
+  "gse286518_lv1_celltypes": {
+    "CD4 T cells": 7887,
+    "CD8 T cells": 2517,
+    "DC": 1345,
+    "Macrophages": 1048,
+    "Monocytes": 1037,
+    "NK cells": 648,
+    "B cells": 495,
+    "Plasma cells": 20
+  },
+  "gse354242_iron_complement_polarity_d": 2.4795,
+  "gse354242_iron_complement_polarity_p": 0.017147267575647284,
+  "gse286518_iron_complement_polarity_d": 1.0871,
+  "gse286518_iron_complement_polarity_p": 8.695560851605454e-11,
+  "gse354242_csf_tcr_contigs_n": 121,
+  "gse354242_top10_clonotype_share": 0.2562,
+  "magma_acat_witness": [
+    1.739111632481638e-10,
+    {
+      "operation": "combine.acat",
+      "requested_backend": "enter-core",
+      "resolved_backend": "enter-core",
+      "implementation_version": "2.1.0",
+      "execution_status": "EXECUTED",
+      "fallback_used": false,
+      "input_digest": "sha256:4c7415b6aece2f64789952afcd4694fa40a9411ca6c60fef8d9c9837a4fb14af",
+      "output_digest": "sha256:547f0bd1531f869484e2893b161c1712237968288075990ecbac6fc20481a242",
+      "notes": {
+        "log_p_available": true
+      },
+      "capability_status": "study_executed"
+    }
+  ],
+  "cgr_csf_replication": {
+    "value": {
+      "net_sum": 3.566628898198606,
+      "l1_sum": 3.566628898198606,
+      "cancellation_ratio": 0.0,
+      "n_positive": 2,
+      "n_negative": 0,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 2,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "cr2_csf_ols": {
+    "beta": [
+      -4.1623305256928436e-17,
+      0.24148784991704317
+    ],
+    "se": [
+      0.017379694687470717,
+      0.06337930738625118
+    ],
+    "t_stat": [
+      -2.394938806775202e-15,
+      3.8102002037565486
+    ],
+    "p_value": [
+      0.9999999999999982,
+      0.0041518489857544135
+    ],
+    "vcov": [
+      [
+        0.0003020537874296979,
+        0.00042886113818047065
+      ],
+      [
+        0.00042886113818047065,
+        0.004016936604760914
+      ]
+    ],
+    "variance_kind": "CR2",
+    "n_observations": 399,
+    "n_independent_donors": 10,
+    "df": 9.0,
+    "bar_increment": 0
+  }
+}

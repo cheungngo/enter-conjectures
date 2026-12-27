@@ -1,0 +1,100 @@
+{
+  "study_id": "rOnc067",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W4_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Radiation Dose-Fractionation, FLASH & Proton Window: TREX1 vs cGAS-STING Abscopal Priming, Iron Peroxidation & Cortical Organoid Neuroprotection",
+  "track": "Track_Q_CARNK_Ferroptosis_FLASH_ChronoICI",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE311001_Human_Cortical_Organoids_Photon_vs_Proton_n28",
+    "GSE295992_Systemic_STING_RT_ICI_n56",
+    "GSE275437_FLASH_Iron_Peroxidation",
+    "GSE306599_DNAPK_CRTC2_Irradiation"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "RADIATION STING-TREX1 ABSCOPAL WINDOW, FLASH IRON PEROXIDATION & PROTON CORTICAL ORGANOID SYNAPTIC DIVERGENCE QUANTIFIED: In 28 human cortical organoids (GSE311001), 7 Gy irradiation triggers robust CDKN1A/TREX1/ISG15 neuro-DDR signaling (d=+3.96, p=2.081e-04) while proton vs photon delivery differentially remodels BRIDGE-004 AMPA/NMDA/STMN2 synaptic architecture (d=-0.21, p=5.307e-01). Coupling radiotherapy with second-generation systemic STING agonism overcomes TREX1/ENPP1 dampening to drive OAS/ISG15/CXCL10 + CD8 abscopal priming (GSE295992 MP106 d=+2.01, p=2.545e-03; MP159 RT+STING+ICI d=+0.96, p=9.953e-02), while FLASH irradiation modulates tissue iron/ferroptosis peroxidation (GSE275437 d=-0.57, p=5.537e-01; joint ACAT p=9.603e-04).",
+  "gse311001_photon_ddr_trex1_d": 3.9627,
+  "gse311001_photon_ddr_trex1_p": 0.0002081274804805385,
+  "gse311001_proton_vs_photon_synaptic_d": -0.2087,
+  "gse311001_proton_vs_photon_synaptic_p": 0.5307229630778068,
+  "gse295992_mp106_sting_ifn_d": 2.0085,
+  "gse295992_mp106_sting_ifn_p": 0.002545217401806822,
+  "gse295992_mp159_rt_sting_ici_d": 0.9585,
+  "gse295992_mp159_rt_sting_ici_p": 0.09953098593422834,
+  "gse275437_flash_iron_perox_d": -0.5678,
+  "gse275437_flash_iron_perox_p": 0.553659239794319,
+  "gse306599_dnapk_dsb_d": 0.7989,
+  "joint_radiation_acat_p": 0.0009603331120903272,
+  "cgr_radiation_audit": {
+    "value": {
+      "net_sum": 2.1905339594492084,
+      "l1_sum": 3.7434607248403395,
+      "cancellation_ratio": 0.4148371999968997,
+      "n_positive": 2,
+      "n_negative": 2,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 4,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "l1000_proton_photon_comparison": {
+    "reversal_score": 0.22350848369982676,
+    "perm_p": 0.00398406374501992,
+    "n_shared": 95,
+    "delta": 0.25
+  },
+  "kitagawa_organoid_decomp": {
+    "algorithm_id": "RSL-R10",
+    "algorithm_name": "ENTER-COMPOSITION-ID",
+    "experimental": true,
+    "adr_005_quarantined": true,
+    "bar_increment": 0,
+    "n_donors_group0": 8,
+    "n_donors_group1": 16,
+    "n_cell_types": 2,
+    "total_delta": -0.03465817623712094,
+    "intrinsic_delta": -0.029666188767769407,
+    "compositional_delta": -0.004991987469351536,
+    "intrinsic_fraction": 0.8559650849716431,
+    "compositional_fraction": 0.144034915028357,
+    "intrinsic_ci_low": -0.21805495033623237,
+    "intrinsic_ci_high": 0.16981403920861132,
+    "compositional_ci_low": -0.01264930178725625,
+    "compositional_ci_high": 0.0034800505461830577,
+    "composition_confounded": false,
+    "status": "INTRINSIC_DOMINANT",
+    "flags": []
+  }
+}

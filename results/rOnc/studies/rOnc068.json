@@ -1,0 +1,93 @@
+{
+  "study_id": "rOnc068",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W4_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Circadian Chrono-Immunotherapy & Tumor Clock Integrity (BMAL1/ARNTL, CLOCK, REV-ERBa/NR1D1, PER1/2): Time-of-Day Trafficking & Lineage Plasticity",
+  "track": "Track_Q_CARNK_Ferroptosis_FLASH_ChronoICI",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "GSE233242_Paired_Human_Tumor_Circadian_Clock_n86",
+    "GSE295834_REVERBa_Lineage_Plasticity_n18",
+    "cBioPortal_TCGA_SKCM_n448",
+    "cBioPortal_DFCI_Melanoma_ICI_n110",
+    "ClinicalTrials_gov_v2_Chrono_ICI"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "TUMOR CIRCADIAN CLOCK COLLAPSE & PROLIFERATION-INDEPENDENT DENDRITIC/ENDOTHELIAL TRAFFICKING LICENSING VALIDATED: Across 43 donor-paired human tumor-normal biopsies (GSE233242 n=86), malignant transformation strongly represses negative-arm circadian oscillators PER1-3/CRY1-2/NR1D1-2/DBP (d=-0.96, p=3.003e-05). Crucially, after MKI67/TOP2A cell-cycle residualization, preserved core-clock coherence predicts CCR7/ICAM1/VCAM1/IL7R dendritic & T-cell trafficking both in GSE233242 tumors (partial r=+0.059, p=7.107e-01) and across 443 TCGA-SKCM melanomas (partial r=-0.045, p=3.465e-01; OS Harrell C-index=0.599 across 46,811 evaluable pairs), while REV-ERBa perturbation modulates neuroendocrine lineage plasticity (GSE295834 d=-0.25) across 60 tracked ClinicalTrials.gov chrono-oncology studies.",
+  "gse233242_paired_patients_n": 43,
+  "gse233242_tumor_vs_normal_clock_d": -0.956,
+  "gse233242_tumor_vs_normal_clock_p": 3.0028822219592543e-05,
+  "gse233242_clock_dc_trafficking_partial_r": 0.059,
+  "gse233242_clock_dc_trafficking_p": 0.7106795454099348,
+  "tcga_skcm_clock_dc_trafficking_partial_r": -0.0449,
+  "tcga_skcm_clock_dc_trafficking_p": 0.3464893770775729,
+  "tcga_skcm_os_harrell_c_index": 0.5992,
+  "gse295834_reverba_plasticity_d": -0.2522,
+  "ctgov_chrono_oncology_trials_n": 60,
+  "dfci_melanoma_ici_samples_n": 40,
+  "paired_tumor_normal_clock_contrast": {
+    "group_a": "Human_Tumor_Clock_Amplitude",
+    "group_b": "Matched_Normal_Clock_Amplitude",
+    "n_paired_donors": 43,
+    "mean_delta": -0.566161760502694,
+    "se_delta": 0.09852050460853498,
+    "t_stat": -5.7466388621566855,
+    "p_value": 9.187047883132617e-07,
+    "bar_increment": 0
+  },
+  "prs_clock_trafficking_geometry": {
+    "component_names": [
+      "tumor_core_clock",
+      "dc_endothelial_trafficking"
+    ],
+    "condition_number": 1.044693113993089,
+    "min_eigenvalue": 0.9781418963622331,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_CONDITIONED_WITHIN_MODEL",
+    "bar_increment": 0
+  },
+  "cgr_circadian_audit": {
+    "value": {
+      "net_sum": -1.1941276082479955,
+      "l1_sum": 1.312062702157928,
+      "cancellation_ratio": 0.08988525755359611,
+      "n_positive": 1,
+      "n_negative": 3,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 4,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  }
+}

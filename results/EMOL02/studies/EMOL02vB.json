@@ -1,0 +1,60 @@
+{
+  "study_id": "EMOL02vB",
+  "track": "Track A",
+  "title": "Equilibrium Pocket Breathing & Multi-State Cryo-EM/X-ray Conformational Drift (SEP-006 / BioEmu SEP-011..015)",
+  "multi_state_alignments": [
+    {
+      "pair": "GLP1R",
+      "pdb_1": "6X18",
+      "pdb_2": "6LN2",
+      "shared_ca": 377,
+      "kabsch_ca_rmsd_A": 11.983,
+      "tm_score": 0.0025,
+      "exceeds_2p5A_drift": true
+    },
+    {
+      "pair": "HTR2A",
+      "pdb_1": "6A93",
+      "pdb_2": "7RAN",
+      "shared_ca": 225,
+      "kabsch_ca_rmsd_A": 20.215,
+      "tm_score": 0.0012,
+      "exceeds_2p5A_drift": true
+    },
+    {
+      "pair": "SARM1_apo_NAD",
+      "pdb_1": "7CM5",
+      "pdb_2": "7CM6",
+      "shared_ca": 610,
+      "kabsch_ca_rmsd_A": 0.483,
+      "tm_score": 0.9968,
+      "exceeds_2p5A_drift": false
+    },
+    {
+      "pair": "SARM1_NAD_NMN",
+      "pdb_1": "7CM6",
+      "pdb_2": "7LD0",
+      "shared_ca": 588,
+      "kabsch_ca_rmsd_A": 1.364,
+      "tm_score": 0.0053,
+      "exceeds_2p5A_drift": false
+    },
+    {
+      "pair": "KRAS_G12C",
+      "pdb_1": "6OIM",
+      "pdb_2": "6UT0",
+      "shared_ca": 167,
+      "kabsch_ca_rmsd_A": 1.05,
+      "tm_score": 0.0232,
+      "exceeds_2p5A_drift": false
+    }
+  ],
+  "n_pairs_tested": 5,
+  "n_pairs_exceeding_2p5A": 2,
+  "bioemu_zenodo_doi": "10.5281/zenodo.15672282",
+  "bioemu_cuda_sampling_status": "Lifted.missing[OPTIONAL_BACKEND_UNAVAILABLE:NO_GPU]",
+  "sep011_sample_semantics_enforced": true,
+  "verdict": "SUPPORTED_MULTI_STATE_CONFORMATIONAL_DRIFT_QUANTIFIED",
+  "tier": "Tier A+",
+  "grade": "S1_GOLD"
+}

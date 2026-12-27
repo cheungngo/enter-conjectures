@@ -1,0 +1,92 @@
+{
+  "study_id": "rOnc084",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W5_R1",
+  "governance_standard": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "SWI/SNF (ARID1A, SMARCB1, SMARCA4) vs PRC2 (Tazemetostat & Dual EZH1/2 Valemetostat) & Resolution of HYP-EC-0034 (HDAC1)",
+  "track": "Track_U_NuclearPore_PARGShieldin_NAMPT_SWISNF",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_prs",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE285015_Tazemetostat_Entinostat_n34",
+    "GSE359002_Valemetostat_EZH12_n24",
+    "GSE335381_EZH2_ImmuneEvasion_n12",
+    "DepMap_24Q4_SWISNF_PRC2",
+    "OpenFDA_FAERS_Tazemetostat"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "SWI/SNF PARALOG SYNTHETIC LETHALITY, DUAL EZH1/2 ANTIGEN DEREPRESSION & HYP-EC-0034 (HDAC1 ORTHOGONAL TENSION) RESOLVED: Across 1178 DepMap 24Q4 lines, SMARCA4-damaging mutations confer selective SMARCA2 paralog lethality (n=59, d=-1.67, p=6.922e-07) and ARID1A mutations confer ARID1B lethality (n=118, d=-1.30, p=4.233e-11). Dual EZH1/2 blockade (valemetostat GSE359002 d=-5.92, p=3.245e-11) and EZH2 inhibition (GSE335381 d=-0.76) derepress MHC-I/GD2 machinery, while HYP-EC-0034 resolves as two orthogonal HDAC1 axes: positive mitotic coupling with MKI67 (r=+0.529) vs MKI67-adjusted MHC-I repression (partial r=+0.050, p=4.241e-02).",
+  "depmap_smarca4_mutant_lines_n": 59,
+  "depmap_smarca4_to_smarca2_chronos_d": -1.6664,
+  "depmap_smarca4_to_smarca2_chronos_p": 6.922460101922866e-07,
+  "depmap_arid1a_mutant_lines_n": 118,
+  "depmap_arid1a_to_arid1b_chronos_d": -1.3033,
+  "depmap_arid1a_to_arid1b_chronos_p": 4.2325011113521265e-11,
+  "gse359002_valemetostat_mhci_d": -5.9249,
+  "gse359002_valemetostat_mhci_p": 3.244862948080623e-11,
+  "gse335381_tazemetostat_mhci_d": -0.7586,
+  "hyp_ec_0034_hdac1_mki67_raw_r": 0.5291,
+  "hyp_ec_0034_hdac1_mhci_mki67_adj_r": 0.0496,
+  "hyp_ec_0034_hdac1_mhci_mki67_adj_p": 0.04241127093948131,
+  "gse285015_tazemetostat_entinostat_gd2_mhci_mean_lfc": 0.35,
+  "faers_tazemetostat_total_reports": 710,
+  "cgr_hdac1_orthogonal_audit": {
+    "value": {
+      "net_sum": -7.012538825926353,
+      "l1_sum": 8.170057290997006,
+      "cancellation_ratio": 0.14167813319328615,
+      "n_positive": 2,
+      "n_negative": 2,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 4,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "l1000_valemetostat_score": {
+    "reversal_score": 0.08729066122124123,
+    "perm_p": 0.4079601990049751,
+    "n_shared": 78,
+    "delta": 0.25
+  },
+  "prs_prc2_hdac_geometry": {
+    "component_names": [
+      "ezh12_prc2",
+      "hdac1_deacetylase"
+    ],
+    "condition_number": 1.8985507246376814,
+    "min_eigenvalue": 0.69,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_CONDITIONED_WITHIN_MODEL",
+    "bar_increment": 0
+  }
+}

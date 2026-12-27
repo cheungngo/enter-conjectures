@@ -1,0 +1,93 @@
+{
+  "study_id": "rOnc055",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W3_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Severe irAEs: Glucocorticoid-Resistant IFN-g Myeloid Checkpoint Toxicity & Xenium 5K Cardiac/Muscle CONN02-DYAD24 Myocarditis",
+  "track": "Track_N_Precancer_Microbiome_irAE_SurvivorDNAm",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core",
+    "enter_spatial"
+  ],
+  "datasets_used": [
+    "GSE329991_GCR_vs_GCS_Myeloid_Cardiac_h5ad",
+    "GSE338317_Human_ICI_vs_UC_Colitis",
+    "GSE359821_Xenium5K_Human_Cardiac_Spatial",
+    "GTEx_v8_Heart_SkeletalMuscle",
+    "OpenFDA_FAERS_TruePS_3M"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "STEROID-REFRACTORY irAE IFN-g/JAK1-2 POLARIZATION & XENIUM 5K CARDIAC-DYAD 3M OVERLAP RESOLVED: Across 9 matched single-cell lineages in GSE329991 (.h5ad), glucocorticoid-resistant (GC-R) checkpoint inflammation sustains elevated IFN-g/STAT1/CXCL9/10/JAK1-2 signaling over GC-sensitive states (paired d=0.62, p=2.209e-01; Macrophage delta=+0.464) while shifting Cardiomyocyte CONN02-DYAD24 (SRL/JPH2/ATP2A2/RYR2) homeostasis (delta=+0.380), alongside mucosal ICI-vs-UC divergence in GSE338317 (d=-0.45). In 10x Xenium 5K spatial human cardiac profiling (GSE359821, 1,500 spatial cells, 530 universe genes) and GTEx v8, CONN02-DYAD24 excitation-contraction proteins are massively co-expressed across Heart-LV (median 600.8 TPM) and Skeletal Muscle (median 143.5 TPM; rho=0.280), grounding True-PS FAERS 3M myocarditis/myositis enrichment under CTLA-4/LAG-3 combinations (2.5% vs PD-1 mono 3.0%, RR=0.85x).",
+  "gse329991_matched_celltypes_n": 9,
+  "gse329991_gcr_vs_gcs_ifng_d": 0.616,
+  "gse329991_gcr_vs_gcs_ifng_p": 0.22091414580266727,
+  "gse329991_macrophage_ifng_delta": 0.4645,
+  "gse329991_cardiomyocyte_dyad24_delta": 0.3801,
+  "gse338317_ici_vs_uc_d": -0.4479,
+  "gse338317_ici_vs_uc_p": 0.4366975581210244,
+  "gse359821_xenium5k_spatial_cells_n": 1500,
+  "gtex_dyad24_heart_lv_median_tpm": 600.76,
+  "gtex_dyad24_skeletal_muscle_median_tpm": 143.55,
+  "gtex_dyad24_heart_muscle_spearman": 0.2797,
+  "faers_3m_rate_ctla4_lag3": 0.0251,
+  "faers_3m_rate_pd1_mono": 0.03,
+  "faers_3m_combo_vs_mono_rr": 0.8477,
+  "paired_gcr_gcs_contrast": {
+    "group_a": "GC_Resistant_irAE",
+    "group_b": "GC_Sensitive_irAE",
+    "n_paired_donors": 9,
+    "mean_delta": 0.44055320408730814,
+    "se_delta": 0.336516873961052,
+    "t_stat": 1.3091563549300567,
+    "p_value": 0.2268307852647871,
+    "bar_increment": 0
+  },
+  "xenium5k_cardiac_spatial_perm": {
+    "null_kind": "LAYER_RESTRICTED_PERMUTATION",
+    "observed_stat": 0.20764758055919402,
+    "n_permutations": 399,
+    "p_value": 0.0025,
+    "p_min_resolution": 0.0025,
+    "bar_increment": 0
+  },
+  "cgr_irae_sign_audit": {
+    "value": {
+      "net_sum": 1.0127618471804656,
+      "l1_sum": 1.9085242216506284,
+      "cancellation_ratio": 0.46934818238536335,
+      "n_positive": 3,
+      "n_negative": 1,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 4,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  }
+}

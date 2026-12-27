@@ -1,0 +1,67 @@
+{
+  "study_id": "EMOL02vG",
+  "track": "Track B",
+  "title": "Continuous Delta-G Calibration vs Binary Binder AUROC Across Ki/Kd and IC50 Strata (SEP-003)",
+  "n_targets": 6,
+  "mean_continuous_dG_rmse_kcal": 1.2889,
+  "n_targets_exceeding_1kcal_bar": 4,
+  "per_target": [
+    {
+      "target": "HTR2A",
+      "n_rows": 150,
+      "ki_kd_fraction": 0.86,
+      "ic50_fraction": 0.02,
+      "binary_100nM_auroc": 0.4566,
+      "continuous_dG_rmse_kcal": 1.675,
+      "exceeds_1kcal_fep_bar": true
+    },
+    {
+      "target": "NAMPT",
+      "n_rows": 150,
+      "ki_kd_fraction": 0.0,
+      "ic50_fraction": 1.0,
+      "binary_100nM_auroc": 0.7958,
+      "continuous_dG_rmse_kcal": 1.3255,
+      "exceeds_1kcal_fep_bar": true
+    },
+    {
+      "target": "HDAC1",
+      "n_rows": 400,
+      "ki_kd_fraction": 0.005,
+      "ic50_fraction": 0.948,
+      "binary_100nM_auroc": 0.6234,
+      "continuous_dG_rmse_kcal": 1.4718,
+      "exceeds_1kcal_fep_bar": true
+    },
+    {
+      "target": "PIK3CG",
+      "n_rows": 400,
+      "ki_kd_fraction": 0.007,
+      "ic50_fraction": 0.993,
+      "binary_100nM_auroc": 0.5198,
+      "continuous_dG_rmse_kcal": 1.2986,
+      "exceeds_1kcal_fep_bar": true
+    },
+    {
+      "target": "CD38",
+      "n_rows": 150,
+      "ki_kd_fraction": 0.067,
+      "ic50_fraction": 0.933,
+      "binary_100nM_auroc": 0.8571,
+      "continuous_dG_rmse_kcal": 0.99,
+      "exceeds_1kcal_fep_bar": false
+    },
+    {
+      "target": "TBK1",
+      "n_rows": 400,
+      "ki_kd_fraction": 0.27,
+      "ic50_fraction": 0.677,
+      "binary_100nM_auroc": 0.8315,
+      "continuous_dG_rmse_kcal": 0.9727,
+      "exceeds_1kcal_fep_bar": false
+    }
+  ],
+  "verdict": "SUPPORTED_BINARY_AUROC_MASKS_GT_1KCAL_DG_ERROR",
+  "tier": "Tier A+",
+  "grade": "S1_GOLD"
+}

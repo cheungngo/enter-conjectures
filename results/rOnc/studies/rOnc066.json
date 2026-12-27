@@ -1,0 +1,113 @@
+{
+  "study_id": "rOnc066",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W4_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "The SLC7A11 Ferroptosis-Disulfidptosis Quartet (HYP-EC-0039/0044/0047/0049) & PMN-MDSC Neutrophil Ferroptosis Immunosuppression Paradox",
+  "track": "Track_Q_CARNK_Ferroptosis_FLASH_ChronoICI",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core",
+    "enter_prs",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE314096_PMN_Neutrophil_Ferroptosis_n20",
+    "GSE284280_CD8_SAT1_Ferroptosis",
+    "cBioPortal_TCGA_LUAD_n566_KEAP1_NFE2L2",
+    "DepMap_24Q4_GPX4_NCKAP1_Disulfidptosis",
+    "Broad_PRISM_24Q2_Erastin"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "SLC7A11 FERROPTOSIS QUARTET (HYP-EC-0039/0044/0047/0049) & PMN-MDSC FERROPTOSIS IMMUNOSUPPRESSION PARADOX RESOLVED: In TCGA-LUAD (n=510), KEAP1/NFE2L2 mutations massively hyper-induce SLC7A11 (n=107, d=+1.29, p=6.382e-37), while proliferation-adjusted partial correlations resolve 2/4 Adamic-Adar SLC7A11 bridges (ORAI1 r=+0.059, CD40 r=-0.153, NFKB1 r=+0.020, ATP2A2 r=+0.286)\u2014reflecting immune-excluded KEAP1/SLC7A11-high tumors suppressing CD40/ORAI1 T-cell costimulation while creating WAVE-complex disulfidptosis co-essentiality (DepMap NCKAP1-CYFIP1 r=+0.367, p=6.955e-39). Crucially, systemic ferroptosis induction triggers an immunosuppressive backfire in tumor neutrophils (GSE314096 n=20, PTGS2/HMOX1/PGE2 surge d=+1.98, p=8.140e-03).",
+  "tcga_luad_keap1_nfe2l2_mut_n": 107,
+  "tcga_luad_keap1_slc7a11_d": 1.2908,
+  "tcga_luad_keap1_slc7a11_p": 6.3822976380630435e-37,
+  "quartet_bridges_fdr05_n": 2,
+  "hyp_ec_0049_orai1_slc7a11_partial_r": 0.0589,
+  "hyp_ec_0047_cd40_slc7a11_partial_r": -0.1527,
+  "hyp_ec_0039_nfkb1_slc7a11_partial_r": 0.0202,
+  "hyp_ec_0044_atp2a2_slc7a11_partial_r": 0.2858,
+  "depmap_nckap1_cyfip1_disulfidptosis_r": 0.3671,
+  "depmap_nckap1_cyfip1_disulfidptosis_p": 6.955249346869875e-39,
+  "depmap_gpx4_acsl4_r": 0.0869,
+  "prism_erastin_gpx4_r": 0.2393,
+  "gse314096_pmn_ferroptosis_immsup_d": 1.9818,
+  "gse314096_pmn_ferroptosis_immsup_p": 0.008140183721911698,
+  "gse284280_shsat1_ferro_d": -1.7757,
+  "paired_pmn_ferroptosis_contrast": {
+    "group_a": "Ferroptotic_Tumor_PMN",
+    "group_b": "Control_PMN",
+    "n_paired_donors": 5,
+    "mean_delta": 0.5586434591769424,
+    "se_delta": 0.1354025294471362,
+    "t_stat": 4.125797807898763,
+    "p_value": 0.014543572788961085,
+    "bar_increment": 0
+  },
+  "cgr_ferroptosis_polarity_audit": {
+    "value": {
+      "net_sum": -0.11168377320102668,
+      "l1_sum": 4.1572617188528715,
+      "cancellation_ratio": 0.9731352556673184,
+      "n_positive": 5,
+      "n_negative": 2,
+      "cancellation_flagged": true
+    },
+    "flags": [
+      {
+        "code": "SIGN_CANCELLATION_DETECTED",
+        "detail": {
+          "cancellation_ratio": 0.9731352556673184,
+          "n_positive": 5,
+          "n_negative": 2
+        }
+      }
+    ],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 7,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "l1000_pmn_reversal": {
+    "reversal_score": -0.293145933150729,
+    "perm_p": 0.4900398406374502,
+    "n_shared": 99,
+    "delta": 0.25
+  },
+  "prs_ferro_geometry": {
+    "component_names": [
+      "tumor_ferroptosis_kill",
+      "pmn_ferroptosis_immsup"
+    ],
+    "condition_number": 1.8985507246376814,
+    "min_eigenvalue": 0.69,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_CONDITIONED_WITHIN_MODEL",
+    "bar_increment": 0
+  }
+}

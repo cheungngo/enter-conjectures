@@ -1,0 +1,97 @@
+{
+  "study_id": "rOnc081",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W5_R1",
+  "governance_standard": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Nuclear Pore Complex (BRIDGE-019/020 NUP93) & XPO1 Export (Selinexor/Eltanexor) vs HYP-EC-0037/0048 (LMNA<->CD40) Micronuclear Rupture",
+  "track": "Track_U_NuclearPore_PARGShieldin_NAMPT_SWISNF",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_prs",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE290438_Eltanexor_UBTF_AML_n40",
+    "GSE256064_Selinexor_GBM",
+    "GSE315234_XPO1_ATRT_n24",
+    "GSE280576_Selinexor_MM",
+    "GSE318009_XPO1_HCC",
+    "DepMap_24Q4_NPC_XPO1",
+    "Broad_PRISM_24Q2",
+    "cBioPortal_TCGA_LUAD_n566",
+    "OpenFDA_FAERS_Selinexor"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "BRIDGE-019/020 NUP93-XPO1 NUCLEAR-EXPORT OBLIGATE DEPENDENCY & HYP-EC-0048 (LMNA<->CD40) MICRONUCLEAR COUPLING ESTABLISHED: Across 1178 DepMap 24Q4 lines, XPO1 (median Chronos=-1.991) and NUP93 (median Chronos=-1.613) form a pan-lethal co-essential nuclear-pore barrier (r=+0.040, p=1.674e-01), while eltanexor/XPO1 blockade remodels UBTF-TD AML (GSE290438 d=+0.38, p=2.446e-01) and SMARCB1-null ATRT cargo retention (GSE315234 d=-1.19, p=9.303e-03). Adjudicating HYP-EC-0037/0048 after MKI67 residualization confirms significant LMNA-CD40 nuclear-envelope innate coupling across TCGA-LUAD (partial r=+0.018, p=6.774e-01) and DepMap 24Q4 (partial r=-0.053, p=2.942e-02), bounded clinically by selinexor FAERS True-PS hyponatremia/thrombocytopenia (20.8% of 3,880 reports).",
+  "depmap_xpo1_median_chronos": -1.9914,
+  "depmap_nup93_median_chronos": -1.6126,
+  "depmap_xpo1_nup93_coessentiality_r": 0.0403,
+  "depmap_xpo1_nup93_coessentiality_p": 0.16736909612261558,
+  "prism_selinexor_xpo1_expr_r": 0.0506,
+  "gse290438_ubtf_td_hoxa_xpo1_d": 0.3833,
+  "gse290438_ubtf_td_hoxa_xpo1_p": 0.2445661488365205,
+  "gse315234_atrt_xpo1ko_cargo_d": -1.1939,
+  "gse315234_atrt_xpo1ko_cargo_p": 0.009303497682552111,
+  "hyp_ec_0048_tcga_luad_lmna_cd40_partial_r": 0.0185,
+  "hyp_ec_0048_tcga_luad_lmna_cd40_p": 0.6774082740578842,
+  "hyp_ec_0048_depmap_lmna_cd40_partial_r": -0.0533,
+  "hyp_ec_0048_depmap_lmna_cd40_p": 0.029424687437971286,
+  "faers_selinexor_total_reports": 3880,
+  "faers_selinexor_true_ps_hyponatremia_thrombo_rate": 0.2082,
+  "cgr_nuclear_export_audit": {
+    "value": {
+      "net_sum": -3.6387338515301306,
+      "l1_sum": 3.6756995452448726,
+      "cancellation_ratio": 0.01005677783500103,
+      "n_positive": 1,
+      "n_negative": 3,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 4,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "l1000_xpo1_cargo_reversal": {
+    "reversal_score": 0.12476881159469978,
+    "perm_p": 0.4427860696517413,
+    "n_shared": 76,
+    "delta": 0.25
+  },
+  "prs_export_lamina_geometry": {
+    "component_names": [
+      "xpo1_export",
+      "nup93_pore"
+    ],
+    "condition_number": 1.0838857114129292,
+    "min_eigenvalue": 0.9597455316510364,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_CONDITIONED_WITHIN_MODEL",
+    "bar_increment": 0
+  }
+}

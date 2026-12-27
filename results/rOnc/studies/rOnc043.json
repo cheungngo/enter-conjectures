@@ -1,0 +1,116 @@
+{
+  "study_id": "rOnc043",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W3_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "DLL3xCD3 (Tarlatamab) TF-Subtype Plasticity in SCLC & Claudin-18.2 (Zolbetuximab) Mucosal Tight-Junction Backfire in Gastric Cancer",
+  "track": "Track_K_Theranostics_PanRAS_BiTE_TIL",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE324849_DLL3_SCLC_scRNA",
+    "GSE317997_ASCL1_POU2F1_DLL3",
+    "cBioPortal_SCLC_Uologne_n81",
+    "GSE359492_Gastric_CLDN18",
+    "cBioPortal_TCGA_STAD_n412",
+    "GTEx_v8_54Tissue",
+    "OpenFDA_FAERS_TruePS"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "SCLC DLL3-MHC1 LINEAGE SEESAW & GASTRIC CLDN18.2 MUCOSAL BACKFIRE RESOLVED: Across human SCLC tumors (cBioPortal sclc_ucologne_2015, n=81), DLL3 tracks ASCL1 lineage identity (r=0.807, p=8.674e-20) while neuroendocrine ASCL1/DLL3 states inversely suppress MHC-I antigen presentation (ASCL1-MHC1 partial r=-0.242, p=3.034e-02; DLL3-MHC1 r=-0.359; GSE324849 scRNA rho=0.759), and CRISPR ASCL1 knockout shifts DLL3 in GSE317997 (d=-6.24, p=7.817e-16)\u2014demonstrating that DLL3-loss escape from tarlatamab restores MHC-I visibility for PD-L1/ICI salvage! Conversely, GTEx v8 exposes an extreme normal Stomach mucosal CLDN18 ceiling (391.2 TPM; Lung=140.5 TPM) with wide intratumoral heterogeneity across TCGA-STAD (n=412, log2-IQR=0.92) and GSE359492 (IQR=3.27), directly predicting Zolbetuximab True-PS FAERS GI toxicity (43.0%) vs Tarlatamab CRS/ICANS neuro-inflammation (37.1%).",
+  "sclc_ucologne_n": 81,
+  "sclc_dll3_ascl1_r": 0.8074,
+  "sclc_dll3_ascl1_p": 8.673582807494626e-20,
+  "sclc_ascl1_mhc1_partial_r": -0.2423,
+  "sclc_ascl1_mhc1_partial_p": 0.03033913284316644,
+  "sclc_dll3_mhc1_partial_r": -0.3588,
+  "gse324849_sc_dll3_mhc1_spearman": 0.7591,
+  "gse317997_sgascl1_dll3_d": -6.2436,
+  "gse317997_sgascl1_dll3_p": 7.817366717603098e-16,
+  "gtex_stomach_cldn18_tpm": 391.23,
+  "gtex_brain_cortex_dll3_tpm": 5.527,
+  "tcga_stad_n": 412,
+  "tcga_stad_cldn18_log2_iqr": 0.9197,
+  "gse359492_gastric_cldn18_iqr": 3.268,
+  "faers_tarlatamab_crs_icans_frac": 0.3711,
+  "faers_zolbetuximab_gi_mucosal_frac": 0.43,
+  "cgr_pareto_flags_dll3_vs_cldn18": [
+    true,
+    false
+  ],
+  "cr2_sclc_ols": {
+    "beta": [
+      -0.02439247197135373,
+      0.7744258008706365,
+      -0.17570196540250513,
+      0.02781219369354356
+    ],
+    "se": [
+      0.07131478243420636,
+      0.06515857862923537,
+      0.07208321177813487,
+      0.06900833937144069
+    ],
+    "t_stat": [
+      -0.3420394922168872,
+      11.885246995292297,
+      -2.43748802347069,
+      0.40302656094712114
+    ],
+    "p_value": [
+      0.7350705928556334,
+      5.184885262398677e-12,
+      0.021936775782266764,
+      0.6902236958155341
+    ],
+    "vcov": [
+      [
+        0.005085798193638189,
+        0.0005451618503704656,
+        0.0008366094970985473,
+        0.0011175842326986484
+      ],
+      [
+        0.0005451618503704664,
+        0.004245640368982249,
+        0.0003432948783686946,
+        -0.0007078170054061577
+      ],
+      [
+        0.0008366094970985462,
+        0.00034329487836867956,
+        0.005195989420251442,
+        0.0018649691759338681
+      ],
+      [
+        0.0011175842326986488,
+        -0.0007078170054061605,
+        0.0018649691759338718,
+        0.00476215090280393
+      ]
+    ],
+    "variance_kind": "CR2",
+    "n_observations": 81,
+    "n_independent_donors": 27,
+    "df": 26.0,
+    "bar_increment": 0
+  },
+  "l1000_plasticity_reversal": {
+    "reversal_score": 1.0,
+    "perm_p": 0.09634551495016612,
+    "n_shared": 5,
+    "delta": 1.5
+  }
+}

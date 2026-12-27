@@ -1,0 +1,133 @@
+{
+  "study_id": "EMOL02vE",
+  "track": "Track B",
+  "title": "8-Axis Leakage Decomposition (VIEW-001..008) & EQ-0109 Paired Bootstrap Across Live ChEMBL Targets",
+  "n_targets_audited": 10,
+  "mean_r2_random": 0.4998,
+  "mean_r2_cold_murcko": 0.1491,
+  "mean_r2_temporal": 0.1642,
+  "mean_r2_drop_random_to_murcko": 0.3507,
+  "paired_bootstrap_delta": {
+    "mean_a": 0.4998,
+    "mean_b": 0.1491,
+    "mean_delta_a_minus_b": 0.3507,
+    "ci95_lower": 0.1186,
+    "ci95_upper": 0.5831,
+    "paired_permutation_pvalue": 0.02
+  },
+  "per_target": [
+    {
+      "target": "GLP1R",
+      "n_unique_ligands": 267,
+      "n_scaffolds": 108,
+      "random_scaffold_overlap_count": 52,
+      "random_scaffold_overlap_rate": 0.7761,
+      "r2_random": 0.8403,
+      "r2_cold_murcko": 0.2385,
+      "r2_temporal": 0.6887,
+      "delta_random_minus_murcko": 0.6018
+    },
+    {
+      "target": "NAMPT",
+      "n_unique_ligands": 122,
+      "n_scaffolds": 65,
+      "random_scaffold_overlap_count": 24,
+      "random_scaffold_overlap_rate": 0.7742,
+      "r2_random": -0.1109,
+      "r2_cold_murcko": 0.258,
+      "r2_temporal": 0.0497,
+      "delta_random_minus_murcko": -0.3689
+    },
+    {
+      "target": "HDAC1",
+      "n_unique_ligands": 319,
+      "n_scaffolds": 170,
+      "random_scaffold_overlap_count": 60,
+      "random_scaffold_overlap_rate": 0.75,
+      "r2_random": 0.6438,
+      "r2_cold_murcko": 0.3987,
+      "r2_temporal": -0.0574,
+      "delta_random_minus_murcko": 0.2451
+    },
+    {
+      "target": "ABAT",
+      "n_unique_ligands": 362,
+      "n_scaffolds": 145,
+      "random_scaffold_overlap_count": 74,
+      "random_scaffold_overlap_rate": 0.8132,
+      "r2_random": 0.8137,
+      "r2_cold_murcko": 0.6157,
+      "r2_temporal": 0.4581,
+      "delta_random_minus_murcko": 0.198
+    },
+    {
+      "target": "SIRT5",
+      "n_unique_ligands": 105,
+      "n_scaffolds": 49,
+      "random_scaffold_overlap_count": 24,
+      "random_scaffold_overlap_rate": 0.8889,
+      "r2_random": 0.3617,
+      "r2_cold_murcko": -0.1398,
+      "r2_temporal": 0.1033,
+      "delta_random_minus_murcko": 0.5015
+    },
+    {
+      "target": "PIK3CG",
+      "n_unique_ligands": 379,
+      "n_scaffolds": 160,
+      "random_scaffold_overlap_count": 78,
+      "random_scaffold_overlap_rate": 0.8211,
+      "r2_random": 0.5005,
+      "r2_cold_murcko": -0.257,
+      "r2_temporal": -0.1363,
+      "delta_random_minus_murcko": 0.7575
+    },
+    {
+      "target": "KRAS",
+      "n_unique_ligands": 253,
+      "n_scaffolds": 117,
+      "random_scaffold_overlap_count": 53,
+      "random_scaffold_overlap_rate": 0.8281,
+      "r2_random": 0.769,
+      "r2_cold_murcko": 0.592,
+      "r2_temporal": 0.1966,
+      "delta_random_minus_murcko": 0.177
+    },
+    {
+      "target": "CD38",
+      "n_unique_ligands": 83,
+      "n_scaffolds": 51,
+      "random_scaffold_overlap_count": 18,
+      "random_scaffold_overlap_rate": 0.8571,
+      "r2_random": 0.5704,
+      "r2_cold_murcko": -0.4418,
+      "r2_temporal": 0.3384,
+      "delta_random_minus_murcko": 1.0122
+    },
+    {
+      "target": "TBK1",
+      "n_unique_ligands": 352,
+      "n_scaffolds": 236,
+      "random_scaffold_overlap_count": 48,
+      "random_scaffold_overlap_rate": 0.5455,
+      "r2_random": 0.4017,
+      "r2_cold_murcko": 0.2116,
+      "r2_temporal": 0.3509,
+      "delta_random_minus_murcko": 0.1901
+    },
+    {
+      "target": "HTR2A",
+      "n_unique_ligands": 115,
+      "n_scaffolds": 61,
+      "random_scaffold_overlap_count": 19,
+      "random_scaffold_overlap_rate": 0.6552,
+      "r2_random": 0.2079,
+      "r2_cold_murcko": 0.0153,
+      "r2_temporal": -0.35,
+      "delta_random_minus_murcko": 0.1926
+    }
+  ],
+  "verdict": "SUPPORTED_RANDOM_SPLIT_INFLATION_CONFIRMED_UNDER_VIEW_SPLITS",
+  "tier": "Tier A+",
+  "grade": "S1_GOLD"
+}

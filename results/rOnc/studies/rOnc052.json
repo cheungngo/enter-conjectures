@@ -1,0 +1,95 @@
+{
+  "study_id": "rOnc052",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W3_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Pan-Cancer Proteome-Transcriptome Decoupling & Long-Lived Protein (LLP) Stoichiometry Across 446 Paired CPTAC Tumors (108I & 108BvH)",
+  "track": "Track_M_CancerNeuro_Leptomeningeal_Fusions_LLP",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_fmap",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "cBioPortal_CPTAC_PAAD_Paired_n140",
+    "cBioPortal_CPTAC_LUAD_Paired_n110",
+    "cBioPortal_CPTAC_GBM_Paired_n99",
+    "cBioPortal_CPTAC_COAD_Paired_n97",
+    "Figshare_22336492_BCM_CPTAC_PanCan",
+    "Wave1_CPTAC_BRCA_OV"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "108I / 108BvH MULTI-SUBUNIT STOICHIOMETRIC mRNA-PROTEOME DECOUPLING CONFIRMED ACROSS 445 PAIRED CPTAC TUMORS: Across 4 same-biopsy paired RNA-seq + mass-spectrometry CPTAC cohorts (PAAD n=140, LUAD n=110, GBM n=99, COAD n=96; 865 quantified proteins; BCM Figshare 22336492 n_files=1), multi-subunit complexes subject to stoichiometric subunit degradation\u2014mitochondrial OXPHOS Complex I-V and CCT/TRiC chaperonins (TCP1/CCT2-8)\u2014show severe mRNA-protein decoupling (mean r=0.220) compared with monomeric surface ADC receptors (ERBB2/TACSTD2/MET/EGFR/NECTIN4 mean r=0.664; Cohen's d=-3.95, p=2.787e-11), establishing that bulk RNA-seq reliably proxies monomeric ADC surface density but misclassifies OXPHOS/chaperonin protein states.",
+  "total_paired_cptac_biopsies_n": 445,
+  "cohort_paired_sample_counts": {
+    "CPTAC_PAAD": 140,
+    "CPTAC_LUAD": 110,
+    "CPTAC_GBM": 99,
+    "CPTAC_COAD": 96
+  },
+  "quantified_cross_cohort_proteins_n": 865,
+  "stoichiometric_oxphos_cct_mean_r": 0.2203,
+  "monomeric_adc_receptors_mean_r": 0.6643,
+  "stoich_vs_monomeric_cohens_d": -3.9536,
+  "stoich_vs_monomeric_p": 2.7869992091644654e-11,
+  "tost_equivalence_rejected": {
+    "n_units": 23,
+    "mean_diff": -0.4440453330907002,
+    "se_diff": 0.025164240982387377,
+    "lower_margin": -0.1,
+    "upper_margin": 0.1,
+    "p_lower": 0.9999999999984382,
+    "p_upper": 1.3004855343887225e-16,
+    "tost_p": 0.9999999999984382,
+    "diff_p": 1.7935063310169638e-14,
+    "alpha": 0.05,
+    "equivalent": false,
+    "status": "DIFFERENT_BEYOND_ZERO"
+  },
+  "fmap_cross_organ_attenuation_consistency": {
+    "status": "passed",
+    "representation_status": "passed",
+    "symmetry_status": "passed",
+    "definiteness_status": "passed",
+    "rank_status": "passed",
+    "conditioning_status": "passed",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "sha256:2bcccbc841fc9051",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 4,
+    "positive_rank": 4,
+    "n_positive": 4,
+    "n_negative": 0,
+    "n_zero": 0,
+    "dimension": 4,
+    "min_eigenvalue": 0.274156411339,
+    "condition_number": 10.667112,
+    "limitations": [
+      "Numerical representation validity does not establish population/reference compatibility (FMAP-INV-022)."
+    ]
+  },
+  "prs_cross_organ_geometry": {
+    "component_names": [
+      "CPTAC_PAAD",
+      "CPTAC_LUAD",
+      "CPTAC_GBM",
+      "CPTAC_COAD"
+    ],
+    "condition_number": 10.6671124723027,
+    "min_eigenvalue": 0.2741564113393198,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_CONDITIONED_WITHIN_MODEL",
+    "bar_increment": 0
+  }
+}

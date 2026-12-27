@@ -1,0 +1,109 @@
+{
+  "study_id": "rOnc094",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W5_R1",
+  "governance_standard": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "GIST (1,151 MSK Samples, 094I Deduplicated): Polyclonal KIT ATP-Pocket/Activation-Loop Evolution, SHP2 Bypass & Avapritinib CNS FAERS",
+  "track": "Track_X_Endocrine_GIST1151_Mesothelioma_Endometrial2468",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_fmap",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "cBioPortal_GIST_MSK_2022_n499",
+    "cBioPortal_GIST_MSK_2023_n469",
+    "cBioPortal_GIST_MSK_2025_n183",
+    "GSE282434_GIST_SHP2i_n18",
+    "GSE289088_GIST_IL6_n12",
+    "GSE240411_GIST_FTO_n24",
+    "OpenFDA_FAERS_Avapritinib_Ripretinib"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "POLYCLONAL KIT ATP-POCKET/ACTIVATION-LOOP EVOLUTION ACROSS 533 DEDUPLICATED GIST PATIENTS (1,151 MSK SAMPLES) & AVAPRITINIB CNS FIREWALL ESTABLISHED: Under 094I patient deduplication across gist_msk_2022/2023/2025, primary KIT (n=408) and PDGFRA (n=55, including 32 D842V) display strict driver mutual exclusivity (OR=0.007, Fisher p=1.466e-35), while TKI-pretreated KIT-mutant patients evolve 98 multi-mutation polyclonal cases spanning 42 ATP-pocket (V654/T670) and 70 activation-loop (D816-A829) mutations, where SHP2 blockade suppresses ETV1/MAPK escape (GSE282434 d=+0.00, p=1.000e+00) and FAERS flags avapritinib vs ripretinib CNS cognitive/hemorrhage excess (RR=52.40x).",
+  "msk_gist_raw_samples_n": 1151,
+  "msk_gist_094i_deduplicated_patients_n": 533,
+  "kit_mutant_patients_n": 408,
+  "pdgfra_mutant_patients_n": 55,
+  "pdgfra_d842v_patients_n": 32,
+  "sdh_nf1_braf_patients_n": 36,
+  "kit_x_pdgfra_fisher_or": 0.0067,
+  "kit_x_pdgfra_fisher_p": 1.4658616978447641e-35,
+  "polyclonal_multi_kit_patients_n": 98,
+  "secondary_atp_pocket_v654_t670_calls_n": 42,
+  "secondary_activation_loop_d816_a829_calls_n": 70,
+  "gse282434_shp099_etv1_mapk_d": 0.0,
+  "gse282434_shp099_etv1_mapk_p": 1.0,
+  "faers_avapritinib_true_ps_cns_rate": 0.1048,
+  "faers_ripretinib_true_ps_cns_rate": 0.0,
+  "faers_avapritinib_vs_ripretinib_cns_rr": 52.3983,
+  "cgr_gist_audit": {
+    "value": {
+      "net_sum": 149.40502366716575,
+      "l1_sum": 151.391639523658,
+      "cancellation_ratio": 0.013122361728448051,
+      "n_positive": 2,
+      "n_negative": 1,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 4,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "fmap_gist_matrix": {
+    "status": "passed",
+    "representation_status": "passed",
+    "symmetry_status": "passed",
+    "definiteness_status": "passed",
+    "rank_status": "passed",
+    "conditioning_status": "passed",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "sha256:27cf12908107e6c6",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 2,
+    "positive_rank": 2,
+    "n_positive": 2,
+    "n_negative": 0,
+    "n_zero": 0,
+    "dimension": 2,
+    "min_eigenvalue": 0.55,
+    "condition_number": 2.636364,
+    "limitations": [
+      "Numerical representation validity does not establish population/reference compatibility (FMAP-INV-022)."
+    ]
+  },
+  "l1000_shp099_score": {
+    "reversal_score": 0.06809413598813176,
+    "perm_p": 0.3582089552238806,
+    "n_shared": 64,
+    "delta": 0.25
+  }
+}

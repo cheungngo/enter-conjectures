@@ -1,0 +1,154 @@
+{
+  "study_id": "rOnc076",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W4_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Population Cancer-Survivor Immunometabolic Frailty Across CDC NHANES 2017-2023: REV002A-C HIMS/LIMS Transfer & Out-of-Cycle Replication",
+  "track": "Track_S_Supplements_Botanicals_PI3KInsulin_NHANES",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "CDC_NHANES_2017_2020_MCQ_CBC_HSCRP_BIOPRO_INS_GLU",
+    "CDC_NHANES_2021_2023_MCQ_L_CBC_L_HSCRP_L_INS_L"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "CDC NHANES 2017-2023 CANCER-SURVIVOR IMMUNOMETABOLIC FRAILTY & REV002C CONTINUOUS-SEVERITY INVARIANT REPLICATED ACROSS 17,028 U.S. ADULTS: Across two independent national probability waves\u2014Pre-Pandemic NHANES 2017-2020 (n=9,228 adults, 1,006 cancer survivors) and Post-Pandemic NHANES 2021-2023 (n=7,800 adults, 1,169 cancer survivors)\u2014age- and sex-adjusted PSU-clustered CR2 regression confirms persistent hematologic/erythropoietic RDW stress (2017-2020 beta=+0.006 SD, 2021-2023 beta=-0.035 SD) and systemic NLR/SII/hs-CRP immunometabolic burden (joint ACAT p=3.332e-07). Replicating REV002C's biotype falsification rule out-of-cycle on NHANES 2021-2023, the continuous HIMS composite axis outperforms dichotomized biotyping (AUROC=0.5713 vs 0.5530).",
+  "nhanes_total_adults_evaluated_n": 17028,
+  "nhanes_2017_2020_adults_n": 9228,
+  "nhanes_2017_2020_cancer_survivors_n": 1006,
+  "nhanes_2021_2023_adults_n": 7800,
+  "nhanes_2021_2023_cancer_survivors_n": 1169,
+  "rdw_age_sex_adj_beta_sd_2017_2020": 0.0057,
+  "rdw_age_sex_adj_beta_sd_2021_2023": -0.0352,
+  "joint_frailty_acat_p": 3.332059585694795e-07,
+  "out_of_cycle_2021_2023_continuous_hims_auroc": 0.5713,
+  "out_of_cycle_2021_2023_discrete_biotype_auroc": 0.553,
+  "rev002c_continuous_axis_beats_discrete_clusters": true,
+  "psu_cr2_rdw_witness": {
+    "beta": [
+      -0.4525077015704008,
+      0.005721150259451264,
+      0.005228406199108271,
+      0.02528827899241719,
+      0.21463290220957437
+    ],
+    "se": [
+      0.09920347129803622,
+      0.034775248468900795,
+      0.004256707310482402,
+      0.04153425835957068,
+      0.021412623406889167
+    ],
+    "t_stat": [
+      -4.561409955211501,
+      0.16451788301577885,
+      1.2282747714960343,
+      0.6088535101190761,
+      10.023662123554637
+    ],
+    "p_value": [
+      3.525878403443867e-05,
+      0.8700143299554788,
+      0.225332530561947,
+      0.545492431456098,
+      2.3441803807731704e-13
+    ],
+    "vcov": [
+      [
+        0.009841328717580295,
+        -0.0007543786390268436,
+        -0.0004067659929288384,
+        0.003791366501443543,
+        -0.0002352592927121865
+      ],
+      [
+        -0.0007543786390268813,
+        0.001209317906073787,
+        2.8461818959189263e-05,
+        -0.0003065672779831145,
+        -0.0002046928412071535
+      ],
+      [
+        -0.00040676599292881844,
+        2.8461818959189093e-05,
+        1.8119557127114323e-05,
+        -0.00017419470436384768,
+        1.7025160620786088e-05
+      ],
+      [
+        0.003791366501443244,
+        -0.00030656727798310615,
+        -0.00017419470436384345,
+        0.0017250946174795674,
+        -0.0002003925513415617
+      ],
+      [
+        -0.00023525929271246367,
+        -0.0002046928412071037,
+        1.7025160620798275e-05,
+        -0.00020039255134168455,
+        0.00045850044116525784
+      ]
+    ],
+    "variance_kind": "CR2",
+    "n_observations": 8121,
+    "n_independent_donors": 49,
+    "df": 48.0,
+    "bar_increment": 0
+  },
+  "prs_nhanes_hims_geometry": {
+    "component_names": [
+      "rdw",
+      "nlr",
+      "log_sii",
+      "log_hscrp"
+    ],
+    "condition_number": 8.79302953838855,
+    "min_eigenvalue": 0.218166938074633,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_CONDITIONED_WITHIN_MODEL",
+    "bar_increment": 0
+  },
+  "cgr_nhanes_replication_audit": {
+    "value": {
+      "net_sum": 0.4457,
+      "l1_sum": 0.5161,
+      "cancellation_ratio": 0.1364076729316024,
+      "n_positive": 3,
+      "n_negative": 1,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 4,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  }
+}

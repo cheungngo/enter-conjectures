@@ -1,0 +1,67 @@
+{
+  "study_id": "EMOL02vA",
+  "track": "Track A",
+  "title": "Multi-Seed Co-Folding Structural Agreement vs ipTM on 334,900 Runs N' Poses / CORE Score Poses",
+  "source_dataset": "Zenodo 25012062 (CORE_Score_poses.csv.gz) + RCSB PDB",
+  "n_poses_audited": 334900,
+  "n_ensembles": 13396,
+  "columns_detected": [
+    "model",
+    "ensemble_id",
+    "seed",
+    "sample",
+    "iptm",
+    "overall_confidence",
+    "posebusters_valid",
+    "ligand_rmsd",
+    "lddt_pli",
+    "correct"
+  ],
+  "overall_posebusters_pass_rate": 0.773,
+  "high_iptm_ge_080_count": 259711,
+  "high_iptm_posebusters_fail_rate": 0.1972,
+  "high_iptm_rmsd_ge_2A_fail_rate": 0.2611,
+  "auroc_iptm_predicting_correct": 0.713,
+  "auroc_overall_conf_predicting_correct": 0.684,
+  "experimental_pdb_posebusters_audits": [
+    {
+      "pdb_id": "6X18",
+      "n_atoms": 10381,
+      "passed": true,
+      "n_clashes": 0
+    },
+    {
+      "pdb_id": "6A93",
+      "n_atoms": 5889,
+      "passed": false,
+      "n_clashes": 6
+    },
+    {
+      "pdb_id": "7CM6",
+      "n_atoms": 38680,
+      "passed": true,
+      "n_clashes": 0
+    },
+    {
+      "pdb_id": "2GVJ",
+      "n_atoms": 8264,
+      "passed": false,
+      "n_clashes": 12
+    },
+    {
+      "pdb_id": "6OIM",
+      "n_atoms": 1613,
+      "passed": false,
+      "n_clashes": 2
+    },
+    {
+      "pdb_id": "1OHY",
+      "n_atoms": 14791,
+      "passed": false,
+      "n_clashes": 16
+    }
+  ],
+  "verdict": "SUPPORTED_HIGH_IPTM_STILL_FAILS_STERIC_AND_RMSD_GATES",
+  "tier": "Tier A+",
+  "grade": "S1_GOLD"
+}

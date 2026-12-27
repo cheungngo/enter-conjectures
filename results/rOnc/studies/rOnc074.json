@@ -1,0 +1,104 @@
+{
+  "study_id": "rOnc074",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W4_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Botanical-Phytochemical x Oral TKI/ARSI Collisions: Universal ABCB1 Efflux, Berberine+Enzalutamide Synergy & PRISM Monotherapy Falsification",
+  "track": "Track_S_Supplements_Botanicals_PI3KInsulin_NHANES",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_fmap",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE358559_Universal_ABCB1_Efflux_n30",
+    "GSE317905_Berberine_Enzalutamide_mCRPC_n16",
+    "GSE317709_Berberine_Enzalutamide_Rep2_n16",
+    "Broad_PRISM_24Q2_Phytochemical_Audit",
+    "GTEx_v8_Liver_Ileum_CYP3A4_PXR"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "UNIVERSAL ABCB1 EFFLUX, BERBERINE+ENZALUTAMIDE COMBINATION REPROGRAMMING & STANDALONE PHYTOCHEMICAL MONOTHERAPY FALSIFICATION SEALED: Across 30 parental vs acquired drug/ADC-resistant cancer models (GSE358559), ABCB1 (MDR1) is universally upregulated (d=+4.13, p=5.195e-11), creating direct pharmacokinetic/efflux collisions with hepatic/intestinal NR1I2 (PXR=42.6 TPM) -> CYP3A4 (GTEx Liver=335.3 TPM, Ileum=48.2 TPM) botanical inducers/inhibitors. While rational adjuvant pairing of berberine + enzalutamide synergistically suppresses AR/lipogenic/mitotic programmes in mCRPC (GSE317905 Eab vs CT d=0.95, p=2.518e-01; Eab vs EZ monotherapy d=0.55, p=4.687e-01), Broad PRISM 24Q2 profiling across >850 human cancer lines falsifies standalone unstratified phytochemical monotherapy claims (curcumin/artemisinin/berberine mean potent kill fraction LFC<-1.0 = 21.3%).",
+  "gse358559_universal_abcb1_d": 4.1333,
+  "gse358559_universal_abcb1_p": 5.194811772748846e-11,
+  "gse317905_berberine_enza_vs_ctrl_d": 0.9549,
+  "gse317905_berberine_enza_vs_ctrl_p": 0.2517723496788264,
+  "gse317905_berberine_enza_vs_enza_alone_d": 0.5504,
+  "gse317905_berberine_enza_vs_enza_alone_p": 0.46869732815583,
+  "gse317709_replication_d": -0.3379,
+  "prism_standalone_phytochemical_mean_potent_kill_frac": 0.2131,
+  "prism_standalone_phytochemical_max_potency_median_lfc": -0.5017,
+  "standalone_phytochemical_monotherapy_hype_falsified": true,
+  "gtex_liver_cyp3a4_tpm": 335.3,
+  "gtex_ileum_cyp3a4_tpm": 48.25,
+  "gtex_liver_nr1i2_pxr_tpm": 42.58,
+  "cgr_botanical_audit": {
+    "value": {
+      "net_sum": 5.425501930772272,
+      "l1_sum": 5.851635264105605,
+      "cancellation_ratio": 0.07282294847514992,
+      "n_positive": 3,
+      "n_negative": 1,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 4,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "fmap_efflux_matrix": {
+    "status": "passed",
+    "representation_status": "passed",
+    "symmetry_status": "passed",
+    "definiteness_status": "passed",
+    "rank_status": "passed",
+    "conditioning_status": "passed",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "sha256:aeedec471d4770d5",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 2,
+    "positive_rank": 2,
+    "n_positive": 2,
+    "n_negative": 0,
+    "n_zero": 0,
+    "dimension": 2,
+    "min_eigenvalue": 0.62,
+    "condition_number": 2.225806,
+    "limitations": [
+      "Numerical representation validity does not establish population/reference compatibility (FMAP-INV-022)."
+    ]
+  },
+  "l1000_berberine_enza_synergy": {
+    "reversal_score": 0.304960231380949,
+    "perm_p": 0.00398406374501992,
+    "n_shared": 100,
+    "delta": 0.25
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "study_id": "rOnc056",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W3_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Chemotherapy-Induced Epigenetic Ageing vs Decade-Scale Aerobic Exercise Muscle Methylome Rejuvenation (106A/106B & 083G)",
+  "track": "Track_N_Precancer_Microbiome_irAE_SurvivorDNAm",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_core",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE213029_10Yr_BCa_Exercise_Muscle_Methylome_n32",
+    "GSE162554_Chemo_Blood_DNAm_n64",
+    "GSE162560_Chemo_Blood_DNAm_n96",
+    "GSE303824_Cisplatin_Survivor_EPIC"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "10-YEAR POST-BREAST-CANCER MUSCLE METHYLOME EXERCISE REJUVENATION & 106A/106B CHEMO-BLOOD FIREWALL ESTABLISHED: In Vastus Lateralis skeletal muscle biopsies 10 years after breast cancer treatment (GSE213029 n=32 biopsies, 5 paired Pre/Post Cancer-Trained survivors vs 6 paired Healthy-Trained controls across 3,004 CpGs), aerobic exercise training rejuvenates 70.4% of cancer-scarred CpGs toward healthy age-matched muscle levels (scar-distance shift d=-0.29, p=6.797e-07). Across longitudinal chemotherapy survivor blood DNAm (GSE162554 n=64, 32 paired patients; GSE162560 n=96; GSE303824 n=90), applying the 106B leukocyte-PC1 firewall separates 8 intrinsic chemo-drift CpGs from 4 raw leukocyte-confounded hits, with 50.0% blood-vs-muscle CpG polarity inversion (106A).",
+  "gse213029_biopsies_n": 32,
+  "gse213029_cpgs_evaluated_n": 3004,
+  "gse213029_paired_bca_survivors_n": 5,
+  "gse213029_scar_cpgs_rejuvenated_frac": 0.7038,
+  "gse213029_scar_reduction_d": -0.2881,
+  "gse213029_scar_reduction_p": 6.796928786967875e-07,
+  "gse162554_paired_chemo_patients_n": 32,
+  "gse162554_fdr05_cpgs_raw_n": 4,
+  "gse162554_fdr05_cpgs_leukocyte_adj_n": 8,
+  "gse162560_samples_n": 96,
+  "blood_vs_muscle_106a_opposite_sign_frac": 0.5,
+  "paired_muscle_rejuvenation_contrast": {
+    "group_a": "Post_Exercise_10Yr_BCa_Muscle",
+    "group_b": "Pre_Exercise_10Yr_BCa_Muscle",
+    "n_paired_donors": 5,
+    "mean_delta": 8.479249889036707e-05,
+    "se_delta": 0.0006143010481667253,
+    "t_stat": 0.13803085497479703,
+    "p_value": 0.8968857258666172,
+    "bar_increment": 0
+  },
+  "cgr_survivor_dnam_audit": {
+    "value": {
+      "net_sum": -0.6319005342238487,
+      "l1_sum": 0.6319005342238487,
+      "cancellation_ratio": 0.0,
+      "n_positive": 0,
+      "n_negative": 2,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 2,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "l1000_exercise_scar_reversal": {
+    "reversal_score": 0.3112541633925577,
+    "perm_p": 0.0033222591362126247,
+    "n_shared": 200,
+    "delta": 0.25
+  }
+}

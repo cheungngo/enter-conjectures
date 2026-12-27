@@ -1,0 +1,47 @@
+{
+  "study_id": "EMOL03vA",
+  "track": "Track A",
+  "title": "Co-Folding Memorization vs Zero-Shot Generalization on Runs N' Poses 2025.01 (Zenodo 18366081) & PLINDER",
+  "source_dataset": "Zenodo 18366081 (runs_n_poses/annotations.csv) + PLINDER 2026-09",
+  "n_total_rows": 4235,
+  "n_proper_ligand_systems": 3026,
+  "n_unique_pdb_entries": 2565,
+  "novel_sucos_lt_30_fraction": 0.071051,
+  "memorized_sucos_ge_70_fraction": 0.441507,
+  "median_sucos_shape_pocket_qcov": 68.491244,
+  "core_score_cross_check_poses": 0,
+  "core_score_high_iptm_pb_fail": null,
+  "strata": [
+    {
+      "stratum": "Novel_SuCOS_lt_30",
+      "n_systems": 215,
+      "fraction": 0.071051,
+      "median_pocket_fident": 44.0,
+      "median_morgan_tanimoto": 12.523059,
+      "median_ligand_mw": 404.002197,
+      "median_rot_bonds": 5.0
+    },
+    {
+      "stratum": "Moderate_SuCOS_30_70",
+      "n_systems": 1264,
+      "fraction": 0.417713,
+      "median_pocket_fident": 96.0,
+      "median_morgan_tanimoto": 21.304965,
+      "median_ligand_mw": 392.714149,
+      "median_rot_bonds": 5.0
+    },
+    {
+      "stratum": "Memorized_SuCOS_ge_70",
+      "n_systems": 1336,
+      "fraction": 0.441507,
+      "median_pocket_fident": 100.0,
+      "median_morgan_tanimoto": 71.929825,
+      "median_ligand_mw": 384.121589,
+      "median_rot_bonds": 5.0
+    }
+  ],
+  "sep024_enforced": true,
+  "verdict": "SUPPORTED_MEMORIZATION_VS_NOVEL_POCKET_STRATA_QUANTIFIED",
+  "tier": "Tier A+",
+  "grade": "S1_GOLD"
+}

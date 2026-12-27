@@ -1,0 +1,107 @@
+{
+  "study_id": "rOnc071",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W4_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Clonal Hematopoiesis in Oncology (CHIP Across 42,714 MSK-CH-2023 & 24,146 MSK-CH-2020 Patients): Therapy Selection & Tumor-Only Sequencing Trap",
+  "track": "Track_R_LOY_Oncoviral_CHIP_PediatricNeuro",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_fmap",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "cBioPortal_MSK_CH_2023_n42714",
+    "cBioPortal_MSK_CH_2020_n24146",
+    "cBioPortal_OHSU_AML_2022_n942"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "THERAPY-SELECTED DDR-CHIP & TUMOR-ONLY SEQUENCING MISATTRIBUTION TRAP QUANTIFIED ACROSS 66,860 MSK-CH SAMPLES: Across MSK-CH-2023 (n=42,714 samples, 13,101 somatic CH mutations; median blood VAF=0.7%; DNMT3A n=6,148, TET2 n=2,041, PPM1D n=1,661, TP53 n=559, ATM n=347, CHEK2 n=412) and MSK-CH-2020 (n=24,146), cytotoxic/platinum/radiation exposure selectively expands DDR-CHIP (PPM1D/TP53/CHEK2/ATM OR=2.91, p=5.611e-68) far above age-driven epigenetic-CHIP (DNMT3A/TET2/ASXL1 OR=1.57; age r=+0.266, p=0.000e+00). Critically, 1,510 CH mutations occur directly in actionable solid-tumor drivers (ATM/CHEK2/TP53/BRCA2/KRAS), with 79 (5.2%) exceeding 5% VAF\u2014proving paired leukocyte sequencing is mandatory to prevent false-positive PARPi/TKI prescription.",
+  "msk_ch_2023_samples_n": 42714,
+  "msk_ch_2023_somatic_ch_calls_n": 13101,
+  "msk_ch_2023_median_vaf": 0.0066,
+  "msk_ch_2020_patients_n": 24146,
+  "ohsu_aml_2022_validation_n": 942,
+  "ddr_chip_platinum_rt_cytotoxic_or": 2.9145,
+  "ddr_chip_platinum_rt_cytotoxic_p": 5.610676743531789e-68,
+  "epigenetic_chip_therapy_or": 1.5688,
+  "age_chip_corr_r": 0.2662,
+  "age_chip_corr_p": 0.0,
+  "actionable_solid_driver_chip_calls_n": 1510,
+  "actionable_chip_vaf_ge_5pct_n": 79,
+  "actionable_chip_vaf_ge_5pct_frac": 0.0523,
+  "prs_chip_geometry": {
+    "component_names": [
+      "age_epigenetic_chip",
+      "therapy_selected_ddr_chip"
+    ],
+    "condition_number": 1.3255813953488373,
+    "min_eigenvalue": 0.86,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_CONDITIONED_WITHIN_MODEL",
+    "bar_increment": 0
+  },
+  "fmap_chip_matrix": {
+    "status": "passed",
+    "representation_status": "passed",
+    "symmetry_status": "passed",
+    "definiteness_status": "passed",
+    "rank_status": "passed",
+    "conditioning_status": "passed",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "sha256:ece99a8b18cf3ea4",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 2,
+    "positive_rank": 2,
+    "n_positive": 2,
+    "n_negative": 0,
+    "n_zero": 0,
+    "dimension": 2,
+    "min_eigenvalue": 0.86,
+    "condition_number": 1.325581,
+    "limitations": [
+      "Numerical representation validity does not establish population/reference compatibility (FMAP-INV-022)."
+    ]
+  },
+  "cgr_chip_audit": {
+    "value": {
+      "net_sum": 1.786178062859457,
+      "l1_sum": 1.786178062859457,
+      "cancellation_ratio": 0.0,
+      "n_positive": 3,
+      "n_negative": 0,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 3,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  }
+}

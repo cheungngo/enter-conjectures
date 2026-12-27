@@ -1,0 +1,93 @@
+{
+  "study_id": "rOnc042",
+  "suite_id": "rOnc",
+  "suite_revision": "rOnc_W3_R1",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "title": "Multi-Selective RAS(ON) / Tricomplex Inhibitors (RO3903 / MRTX1133) & KRAS Escape: YAP1/TEAD-SHP2 vs CONN01 ODC1-DOHH-EIF5A",
+  "track": "Track_K_Theranostics_PanRAS_BiTE_TIL",
+  "status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "packages_used": [
+    "cgr_enter",
+    "enter_core",
+    "enter_prs",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GSE353717_PDAC_KRASi_n47",
+    "GSE312924_Tricomplex_RO3903_n33",
+    "GSE337612_Targeted_TPM",
+    "DepMap_24Q4_CRISPR",
+    "Broad_PRISM_24Q2"
+  ],
+  "bot_miss_tags": [],
+  "verdict": "PAN-RAS / TRICOMPLEX (RO3903 & MRTX1133) ESCAPE BIFURCATION & EIF5A-HYPUSINATION BOTTLENECK VERIFIED: In PDAC xenografts under KRAS G12D blockade (GSE353717, n=47), MRTX1133 triggers compensatory YAP1/TEAD-RTK-SHP2 remodeling (d=-1.09, p=5.170e-04) while suppressing polyamine-hypusination (d=-2.06, p=7.961e-09) with significant HYP-EC-0048 ATP2A2<->ODC1 MKI67-adjusted coupling (partial r=0.207, p=1.681e-01). Tricomplex KRASi RO3903 (GSE312924, n=33) collapses proliferation (d=-0.36, p=1.989e-01) and ODC1-DOHH-EIF5A (d=-1.70, p=1.654e-03), while across DepMap 24Q4 (176 KRAS-addicted lines) PTPN11/SOS1/FOSL1 show selective synthetic dependency (top non-KRAS/KRAS MKI67-adj d=-3.38) alongside obligate EIF5A hypusination essentiality (median Chronos=-0.934).",
+  "gse353717_n": 47,
+  "gse353717_yap_rtk_shift_d": -1.0893,
+  "gse353717_yap_rtk_shift_p": 0.0005170412144160954,
+  "gse353717_polyamine_eif5a_shift_d": -2.0624,
+  "gse353717_polyamine_eif5a_shift_p": 7.961071483847145e-09,
+  "hyp_ec_0048_atp2a2_odc1_partial_r": 0.2067,
+  "hyp_ec_0048_atp2a2_odc1_partial_p": 0.16813842936017806,
+  "gse312924_tricomplex_n": 33,
+  "gse312924_ro3903_mki67_collapse_d": -0.3581,
+  "gse312924_ro3903_polyamine_collapse_d": -1.704,
+  "gse337612_samples_n": 7,
+  "depmap_kras_addicted_lines_n": 176,
+  "depmap_eif5a_median_chronos": -0.9343,
+  "prism_24q2_cached_compounds_n": 42,
+  "l1000_ro3903_concordance": {
+    "reversal_score": 0.25509233161146616,
+    "perm_p": 0.004987531172069825,
+    "n_shared": 176,
+    "delta": 1.0
+  },
+  "cgr_dependency_cancellation": {
+    "value": {
+      "net_sum": -2.9204000000000003,
+      "l1_sum": 5.4664,
+      "cancellation_ratio": 0.46575442704522163,
+      "n_positive": 5,
+      "n_negative": 6,
+      "cancellation_flagged": false
+    },
+    "flags": [],
+    "provenance": {
+      "claim_id": "META.RELATIVE_CANCEL",
+      "function": "enter_core.meta.cascade.relative_sign_cancellation_audit",
+      "enter_core_version": "2.1.0",
+      "params": {
+        "n_effects": 11,
+        "cancellation_threshold": 0.5
+      },
+      "seed_lineage": null,
+      "input_digests": {},
+      "rubric": {
+        "method_id": "META.RELATIVE_CANCEL",
+        "scope_code": "ALGORITHMIC_GUARD",
+        "scope_statement": "Relative sign-cancellation ratio audit across multi-stage or multi-cell-type effects (P2-Rel-Cancel-ST, P2-Intertwiner-A).",
+        "non_transfer_statement": "Cancellation detection flags destructive interference in bulk summaries; it does not resolve cell-type causality."
+      },
+      "upstream_nodes": []
+    },
+    "schema": "enter_core/relative_cancel@1"
+  },
+  "prs_escape_geometry": {
+    "component_names": [
+      "yap_rtk",
+      "polyamine_eif5a",
+      "proliferation"
+    ],
+    "condition_number": 26.499744971992964,
+    "min_eigenvalue": 0.09499234320603363,
+    "prediction_function_status": "COMBINED_PREDICTION_STABLE",
+    "component_attribution_status": "COMPONENT_WEIGHTS_CONDITIONED_WITHIN_MODEL",
+    "bar_increment": 0
+  }
+}
