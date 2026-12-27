@@ -1,0 +1,39 @@
+{
+  "study_id": "EMOL05vM",
+  "track": "Track D",
+  "title": "Beyond-Rule-of-5 (bRo5) Permeability Decoupling on CycPeptMPDB",
+  "enter_conjectures_anchors": [
+    "EMOL01vH_ADMET",
+    "rSup_rHMed_macrocycles",
+    "SEP-041"
+  ],
+  "public_streams": [
+    "S11_CycPeptMPDB"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "benchmarks"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-041"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_cycpeptmpdb_peptides": 8466,
+    "n_permeable_logPapp_ge_neg6": 5402,
+    "ro5_fail_ge2_rate_among_permeable": 0.43632,
+    "median_mw_permeable_Da": 856.122,
+    "median_tpsa_permeable_A2": 177.33,
+    "source_group_cv_auroc": 0.575999,
+    "conformal_empirical_coverage": 0.666758
+  },
+  "verdict": "SUPPORTED_SEP041_RO5_VIOLATION_DECOUPLED_FROM_PERMEABILITY",
+  "falsification_note": "In CycPeptMPDB (n=8466), 43.6% of experimentally permeable cyclic peptides (median MW=856 Da, TPSA=177 \u00c5\u00b2) violate >=2 Lipinski Ro5 criteria; source-grouped conformal AUROC = 0.576.",
+  "suite": "EMOL05"
+}

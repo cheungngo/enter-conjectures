@@ -1,0 +1,44 @@
+{
+  "study_id": "EMOL05vF",
+  "track": "Track B",
+  "title": "Lipid-Bilayer Hydrophobic Thickness, Tilt Geometry & Transmembrane Pocket Accessibility",
+  "enter_conjectures_anchors": [
+    "BRIDGE-004_Ca2_Channel",
+    "SEP-002",
+    "SEP-039"
+  ],
+  "public_streams": [
+    "S06_OPM_API",
+    "S04_GPCRdb",
+    "S01_RCSB_PDB"
+  ],
+  "enter_mol_subsystems": [
+    "structure",
+    "physics"
+  ],
+  "enter_genomics_packages": [
+    "enter_spatial"
+  ],
+  "separation_rules": [
+    "SEP-039",
+    "SEP-002"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_opm_membrane_structures": 250,
+    "median_bilayer_thickness_A": 31.4,
+    "iqr_bilayer_thickness_A": 2.2,
+    "median_tilt_deg": 6.0,
+    "median_deltaG_transfer_kcal_mol": -72.45,
+    "spearman_rho_thickness_vs_dG": -0.146865,
+    "spearman_p_thickness_vs_dG": 0.020173,
+    "adrb2_3SN6_vs_2RH1_shared_ca": 434,
+    "adrb2_active_vs_inactive_kabsch_rmsd_A": 26.872535
+  },
+  "verdict": "SUPPORTED_MEMBRANE_GEOMETRY_AND_TM_ACTIVATION_QUANTIFIED",
+  "falsification_note": "Across 250 live OPM membrane structures (median thickness 31.4 \u00c5, dG_transfer -72.5 kcal/mol, rho=-0.147, p=2.02e-02), ADRB2 3SN6 vs 2RH1 Kabsch RMSD = 26.87 \u00c5 across 434 shared C-alpha atoms.",
+  "suite": "EMOL05"
+}

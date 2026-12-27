@@ -1,0 +1,43 @@
+{
+  "study_id": "EMOL05vJ",
+  "track": "Track C",
+  "title": "Sequence Grammar, PTM Switching & Disease-Mutation Enrichment in PhaSePro LLPS Drivers",
+  "enter_conjectures_anchors": [
+    "REV002C",
+    "CONN07A",
+    "MAPT_FUS_TARDBP_SNCA"
+  ],
+  "public_streams": [
+    "S09_PhaSePro",
+    "S07_DisProt_v9.11",
+    "S03_UniProtKB"
+  ],
+  "enter_mol_subsystems": [
+    "physics"
+  ],
+  "enter_genomics_packages": [
+    "enter_cell",
+    "enter_spatial"
+  ],
+  "separation_rules": [
+    "SEP-040"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_phasepro_llps_drivers": 121,
+    "n_non_llps_disprot_idrs": 237,
+    "median_sticker_frac_llps": 0.385263,
+    "median_sticker_frac_non_llps": 0.360918,
+    "mannwhitney_p_sticker_enrichment": 0.0,
+    "median_gly_arg_frac_llps": 0.1261,
+    "median_gly_arg_frac_non_llps": 0.119048,
+    "mannwhitney_p_gly_arg_enrichment": 0.00868,
+    "n_phasepro_ptm_annotated": 0
+  },
+  "verdict": "SUPPORTED_LLPS_STICKER_SPACER_GRAMMAR_ENRICHED",
+  "falsification_note": "PhaSePro LLPS drivers (n=121) are significantly enriched in Y/F/R/W/G/Q/N/S sticker-spacer grammar vs non-LLPS DisProt IDRs (n=237, Mann-Whitney p=6.25e-08; Gly+Arg p=8.68e-03).",
+  "suite": "EMOL05"
+}

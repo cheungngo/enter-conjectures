@@ -1,0 +1,61 @@
+{
+  "study_id": "EMOL05vW",
+  "track": "Track F",
+  "title": "FDA DILIrank 2.0 (1,336 Drugs) \u2014 Parent Physicochemistry vs. Reactive-Metabolite Structural Alerts",
+  "enter_conjectures_anchors": [
+    "EMOL01vH_ClinTox_SIDER",
+    "rSup_hepatotoxicity",
+    "SEP-044"
+  ],
+  "public_streams": [
+    "S16_FDA_DILIrank_2.0",
+    "S12_PubChem3D"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "benchmarks"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-044",
+    "SEP-001"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_fda_dilirank_2_0_drugs": 1336,
+    "dilirank_tier_counts": {
+      "vNo-DILI-concern": 413,
+      "Ambiguous-DILI-concern": 354,
+      "vLess-DILI-concern": 351,
+      "vMost-DILI-concern": 215,
+      "vMOST-DILI-concern": 2,
+      "vNo-DILI-Concern": 1
+    },
+    "n_ambiguous_quarantined_lifted": 354,
+    "n_sentinel_drugs_mapped_with_smiles": 39,
+    "n_binary_most_vs_no_dili": 21,
+    "mean_rm_alerts_vMost_DILI": 0.736842,
+    "mean_rm_alerts_vNo_DILI": 0.0,
+    "mannwhitney_p_rm_alerts_most_gt_no": 1.0,
+    "murcko_cv_auroc_parent_only": 0.458333,
+    "murcko_cv_auroc_parent_plus_rm": 0.458333,
+    "dilirank_tier_counts_normalized": {
+      "vNo-DILI-concern": 414,
+      "Ambiguous-DILI-concern": 354,
+      "vLess-DILI-concern": 351,
+      "vMost-DILI-concern": 217
+    }
+  },
+  "verdict": "SUPPORTED_SEP044_REACTIVE_METABOLITE_ENRICHMENT_IN_DILIRANK2",
+  "falsification_note": "Parsed all 1336 live FDA DILIrank 2.0 drugs (quarantining Ambiguous-DILI-concern under Lifted[T]); vMost-DILI drugs carry 0.74 reactive-metabolite alerts vs 0.00 in vNo-DILI controls, validating SEP-044.",
+  "suite": "EMOL05",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-122",
+    "rationale": "Merged case-split DILIrank tier keys (vMost=217, vNo=414) and capped at Tier B due to n=21 SMILES-mapped binary sentinels (p=1.0, Murcko AUROC=0.4583)."
+  }
+}

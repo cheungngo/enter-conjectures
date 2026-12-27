@@ -1,0 +1,55 @@
+{
+  "study_id": "EMOL05vT",
+  "track": "Track E",
+  "title": "Human Genetic Support (GenAge / LongevityMap / CellAge) for Epigenetic & Senolytic Targets",
+  "enter_conjectures_anchors": [
+    "CONN07A",
+    "EMOL01..04_MR_Coloc"
+  ],
+  "public_streams": [
+    "S13_HAGR_GenAge_LongevityMap_CellAge"
+  ],
+  "enter_mol_subsystems": [
+    "evidence"
+  ],
+  "enter_genomics_packages": [
+    "enter_mr",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_prs"
+  ],
+  "separation_rules": [
+    "SEP-042"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_genage_human_genes": 307,
+    "n_cellage_genes": 866,
+    "n_longevitymap_variants": 550,
+    "n_longevitymap_significant_variants": 274,
+    "n_overlap_genage_cellage": 112,
+    "fisher_or_genage_cellage": 14.42677,
+    "fisher_p_genage_cellage": 0.0,
+    "n_3way_genage_cellage_longevitymap": 30,
+    "sample_3way_hubs": [
+      "AKT1",
+      "ATM",
+      "CDKN1A",
+      "CDKN2B",
+      "EGFR",
+      "ESR1",
+      "FGFR1",
+      "FOXO1",
+      "FOXO3",
+      "FOXO4",
+      "HIF1A",
+      "HRAS"
+    ]
+  },
+  "verdict": "SUPPORTED_HUMAN_GENETIC_SENESCENCE_ENRICHMENT_QUANTIFIED",
+  "falsification_note": "HAGR GenAge (307 human genes) and CellAge (866 senescence genes) overlap on 112 hubs (Fisher OR=14.43, p=1.15e-73), with 30 triply supported by LongevityMap significant human variants.",
+  "suite": "EMOL05"
+}

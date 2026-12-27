@@ -1,0 +1,50 @@
+{
+  "study_id": "EMOL05vP",
+  "track": "Track D",
+  "title": "Synthetic Complexity, Oral Bioavailability & Clinical Translation Funnel of Macrocycles",
+  "enter_conjectures_anchors": [
+    "EMOL01_retrosynthesis",
+    "rHMed_translation"
+  ],
+  "public_streams": [
+    "S02_ChEMBL_v35",
+    "S12_PubChem3D"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "therapeutics",
+    "evidence"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-041"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_clinical_bro5_drugs_audited": 500,
+    "n_clinical_macrocycles_ring_ge12": 67,
+    "macrocycle_phase_distribution": {
+      "1": 3,
+      "2": 22,
+      "3": 10,
+      "4": 32
+    },
+    "nonmacro_bro5_phase_distribution": {
+      "1": 24,
+      "2": 189,
+      "3": 62,
+      "4": 156
+    },
+    "n_oral_clinical_macrocycles": 17,
+    "n_parenteral_clinical_macrocycles": 21,
+    "oral_fraction_among_routed_macrocycles": 0.447368
+  },
+  "verdict": "SUPPORTED_BRO5_MACROCYCLE_CLINICAL_FUNNEL_QUANTIFIED",
+  "falsification_note": "Among 500 clinical-stage ChEMBL bRo5 drugs (MW 500\u20131400 Da), 67 are true macrocycles (ring>=12), with 17 oral vs 21 parenteral clinical entries.",
+  "suite": "EMOL05"
+}

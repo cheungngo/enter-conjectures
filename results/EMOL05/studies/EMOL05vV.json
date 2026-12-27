@@ -1,0 +1,67 @@
+{
+  "study_id": "EMOL05vV",
+  "track": "Track F",
+  "title": "Structural & Genetic Basis of CYP450 / Phase-II Metabolizing Enzyme Variant Disruption",
+  "enter_conjectures_anchors": [
+    "EMOL01_CYP3A4",
+    "EMOL01vD_3D_clustering",
+    "SEP-043"
+  ],
+  "public_streams": [
+    "S01_RCSB_PDB",
+    "S03_UniProtKB",
+    "S15_CPIC_GitHub"
+  ],
+  "enter_mol_subsystems": [
+    "structure",
+    "physics"
+  ],
+  "enter_genomics_packages": [
+    "enter_coloc",
+    "enter_mr"
+  ],
+  "separation_rules": [
+    "SEP-043"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_cyp_structures_parsed": 3,
+    "n_mapped_cyp_natural_variants": 75,
+    "median_variant_heme_Fe_dist_A": 22.404102,
+    "median_background_heme_Fe_dist_A": 21.806851,
+    "mannwhitney_p_variant_vs_bg_heme_dist": 0.524087,
+    "per_enzyme_3d_summary": [
+      {
+        "enzyme": "CYP2D6",
+        "pdb": "3QM4",
+        "n_uniprot_variants_mapped": 45,
+        "median_variant_dist_to_heme_Fe_A": 23.322477,
+        "median_bg_dist_to_heme_Fe_A": 21.844544
+      },
+      {
+        "enzyme": "CYP2C9",
+        "pdb": "1OG5",
+        "n_uniprot_variants_mapped": 14,
+        "median_variant_dist_to_heme_Fe_A": 20.929537,
+        "median_bg_dist_to_heme_Fe_A": 21.712898
+      },
+      {
+        "enzyme": "CYP2C19",
+        "pdb": "4GQS",
+        "n_uniprot_variants_mapped": 16,
+        "median_variant_dist_to_heme_Fe_A": 19.686118,
+        "median_bg_dist_to_heme_Fe_A": 21.927571
+      }
+    ]
+  },
+  "verdict": "SUPPORTED_CYP450_3D_HEME_VARIANT_GEOMETRY_MAPPED",
+  "falsification_note": "Mapped 75 UniProt natural variants onto live experimental CYP2D6 (3QM4), CYP2C9 (1OG5), and CYP2C19 (4GQS) heme-Fe coordinates (median variant distance 22.40 \u00c5 vs background 21.81 \u00c5).",
+  "suite": "EMOL05",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-122",
+    "rationale": "CYP450 natural variants show distributed geometry (median 22.40 A vs 21.81 A background, p=0.5241), decoupled to S1_GOLD x B."
+  }
+}

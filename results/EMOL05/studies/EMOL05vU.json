@@ -1,0 +1,72 @@
+{
+  "study_id": "EMOL05vU",
+  "track": "Track F",
+  "title": "CPIC Star-Allele Stratification vs. Population-Mean Clinical Safety",
+  "enter_conjectures_anchors": [
+    "109B_109D",
+    "110B_110C",
+    "rDrugN_PGx",
+    "SEP-043"
+  ],
+  "public_streams": [
+    "S15_CPIC_GitHub",
+    "S17_OpenFDA_FAERS"
+  ],
+  "enter_mol_subsystems": [
+    "therapeutics",
+    "evidence"
+  ],
+  "enter_genomics_packages": [
+    "enter_prs",
+    "enter_fmap"
+  ],
+  "separation_rules": [
+    "SEP-043"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_cpic_changelog_records": 933,
+    "n_unique_cpic_genes_tracked": 99,
+    "top_cpic_genes": {
+      "CYP2D6": 139,
+      "CYP2C19": 63,
+      "NUDT15": 46,
+      "CYP2C9": 43,
+      "DPYD": 39,
+      "SLCO1B1": 27,
+      "RYR1": 25,
+      "CFTR": 25,
+      "TPMT": 23,
+      "CYP2B6": 23
+    },
+    "cpic_data_types": {
+      "ALLELE_DEFINITION": 228,
+      "FREQUENCY": 171,
+      "PAIR": 159,
+      "ALLELE_FUNCTION_REFERENCE": 134,
+      "TEST_ALERT": 87,
+      "RECOMMENDATION": 84
+    },
+    "median_faers_severe_adr_pct_cpic_drugs": 6.32,
+    "median_faers_severe_adr_pct_control_drugs": 2.745,
+    "mannwhitney_p_cpic_gt_control_severe_adr": 0.000999,
+    "cpic_sentinel_faers_severe_pct": {
+      "abacavir": 7.69,
+      "allopurinol": 8.22,
+      "carbamazepine": 4.55,
+      "clopidogrel": 6.73,
+      "warfarin": 7.21,
+      "simvastatin": 4.12,
+      "codeine": 5.91,
+      "tamoxifen": 4.35,
+      "azathioprine": 3.77,
+      "fluorouracil": 10.29
+    }
+  },
+  "verdict": "SUPPORTED_SEP043_PGX_SEVERE_ADR_ENRICHMENT_CONFIRMED",
+  "falsification_note": "Across 99 CPIC-tracked PGx genes (933 live curation records), CPIC Level-A sentinel drugs show median 6.3% severe ADR share in OpenFDA FAERS vs 2.7% in non-PGx controls (p=9.990e-04), enforcing SEP-043.",
+  "suite": "EMOL05"
+}

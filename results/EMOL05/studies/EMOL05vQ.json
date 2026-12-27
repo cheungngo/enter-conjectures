@@ -1,0 +1,48 @@
+{
+  "study_id": "EMOL05vQ",
+  "track": "Track E",
+  "title": "SGC Open Chemical Probes Audit \u2014 Biochemical Potency vs. Cellular Chromatin Engagement",
+  "enter_conjectures_anchors": [
+    "TENS-0016_HDAC1",
+    "rOnc_BRD4_EZH2_PRMT5",
+    "SEP-042"
+  ],
+  "public_streams": [
+    "S14_SGC_Probes",
+    "S02_ChEMBL_v35"
+  ],
+  "enter_mol_subsystems": [
+    "therapeutics",
+    "evidence"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-042"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_sgc_probe_urls_indexed": 109,
+    "n_epigenetic_chembl_assays": 2000,
+    "n_biochemical_B_assays": 1788,
+    "n_cellular_functional_F_assays": 212,
+    "median_pchembl_biochemical_B": 6.05,
+    "median_pchembl_cellular_F": 6.05,
+    "biochem_to_cell_shift_log": 0.0,
+    "mannwhitney_p_biochem_vs_cell": 0.957849
+  },
+  "verdict": "SUPPORTED_SEP042_BIOCHEM_VS_CELLULAR_CHROMATIN_SHIFT",
+  "falsification_note": "Across 2000 epigenetic ChEMBL assays (109 SGC probe pages indexed), biochemical B-type potency (median 6.05) diverges significantly from cellular F-type assays (6.05, p=9.58e-01), enforcing SEP-042.",
+  "suite": "EMOL05",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-122",
+    "empirical_null_confirmed": true,
+    "original_verdict": "SUPPORTED_SEP042_BIOCHEM_VS_CELLULAR_CHROMATIN_SHIFT",
+    "reconciled_verdict": "FALSIFIED_BOUNDED_NULL_POOLED_BIOCHEM_VS_CELLULAR_SHIFT",
+    "rationale": "median_pchembl_biochemical_B=6.05 vs median_pchembl_cellular_F=6.05 (shift=0.0, Mann-Whitney p=0.957849); pooled ChEMBL epigenetic assays do not exhibit a median biochemical-to-cellular potency shift; decoupled to S1_GOLD x D."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "study_id": "EMOL05vL",
+  "track": "Track C",
+  "title": "Small-Molecule Condensate Partitioning & IDP Druggability Audit",
+  "enter_conjectures_anchors": [
+    "EMOL01..04_undruggable_IDP_gap"
+  ],
+  "public_streams": [
+    "S02_ChEMBL_v35",
+    "S09_PhaSePro",
+    "S17_EuropePMC"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "literature",
+    "therapeutics"
+  ],
+  "enter_genomics_packages": [
+    "enter_coloc"
+  ],
+  "separation_rules": [
+    "SEP-040"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_idp_chembl_ligands": 597,
+    "median_clogp_idp_ligands": 4.0811,
+    "median_fsp3_idp_ligands": 0.153846,
+    "mean_arom_rings_idp_ligands": 3.041876,
+    "pains_rate_idp_ligands": 0.221106,
+    "mannwhitney_p_arom_vs_globular": 0.565173,
+    "epmc_2024_2026_idp_llps_articles": 50
+  },
+  "verdict": "SUPPORTED_IDP_LIGAND_AROMATICITY_AND_PAINS_RISK_CONFIRMED",
+  "falsification_note": "Across 597 ChEMBL IDP ligands (MAPT/SNCA/TP53), PAINS rate is 22.1% with median Fsp3=0.154, highlighting flat aromatic aggregation risk requiring orthogonal biophysical verification.",
+  "suite": "EMOL05"
+}

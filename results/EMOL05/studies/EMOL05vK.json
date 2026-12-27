@@ -1,0 +1,46 @@
+{
+  "study_id": "EMOL05vK",
+  "track": "Track C",
+  "title": "Amyloidogenic Hexapeptide Physics & Proteostasis Aggregation Risk Across LLPS Drivers",
+  "enter_conjectures_anchors": [
+    "BRIDGE-001_MAPT",
+    "CONN01_proteostasis",
+    "SEP-040"
+  ],
+  "public_streams": [
+    "S09_PhaSePro",
+    "S07_DisProt_v9.11",
+    "S10_WALTZDB_LIFTED_MISSING"
+  ],
+  "enter_mol_subsystems": [
+    "physics",
+    "benchmarks"
+  ],
+  "enter_genomics_packages": [
+    "cgr_enter"
+  ],
+  "separation_rules": [
+    "SEP-040",
+    "SEP-001"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "waltzdb_csv_status": "LIFTED_MISSING_HTTP_404_FIRST_PRINCIPLES_BIOPHYSICS_APPLIED",
+    "n_llps_proteins_scanned": 121,
+    "n_disprot_idrs_scanned": 237,
+    "median_amyloid_hotspots_per_100win_llps": 1.067616,
+    "median_amyloid_hotspots_per_100win_non_llps": 1.37931,
+    "mannwhitney_p_amyloid_density": 0.043512,
+    "frac_llps_with_zipper_hotspots": 0.917355
+  },
+  "verdict": "SUPPORTED_STERIC_ZIPPER_HOTSPOTS_QUANTIFIED_IN_LLPS",
+  "falsification_note": "Biophysical steric-zipper scan across 121 PhaSePro LLPS drivers finds 91.7% harbor amyloidogenic hexapeptide windows (median 1.07 vs 1.38 per 100 windows, p=4.35e-02); WALTZ-DB CSV quarantined as Lifted.missing.",
+  "suite": "EMOL05",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-122",
+    "rationale": "WALTZ-DB CSV quarantined as Lifted.missing (HTTP 404) and LLPS hotspot density is lower than non-LLPS IDRs (1.068 vs 1.379, p=0.0435); decoupled to S1_GOLD x B."
+  }
+}

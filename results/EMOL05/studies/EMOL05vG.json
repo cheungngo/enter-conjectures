@@ -1,0 +1,73 @@
+{
+  "study_id": "EMOL05vG",
+  "track": "Track B",
+  "title": "Ion-Channel Conformational State Selectivity & Cardiac/CNS Off-Target Liability",
+  "enter_conjectures_anchors": [
+    "EMOL01_hERG",
+    "BRIDGE-004",
+    "rDrugN_ion_channels"
+  ],
+  "public_streams": [
+    "S02_ChEMBL_v35",
+    "S17_OpenFDA_FAERS"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "therapeutics",
+    "evidence"
+  ],
+  "enter_genomics_packages": [
+    "enter_mr"
+  ],
+  "separation_rules": [
+    "SEP-039"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_herg_ligands": 300,
+    "n_nav15_ligands": 250,
+    "herg_median_clogp": 4.4109,
+    "nav15_median_clogp": 4.06692,
+    "herg_frac_basic_amine": 0.886667,
+    "nav15_frac_basic_amine": 0.596,
+    "mannwhitney_p_clogp_herg_vs_nav15": 0.001845,
+    "faers_cardiac_arrhythmia_profile": {
+      "amiodarone": {
+        "cardiac_pct": 9.66,
+        "cardiac_cnt": 12821,
+        "top100_tot": 132704
+      },
+      "haloperidol": {
+        "cardiac_pct": 2.12,
+        "cardiac_cnt": 1219,
+        "top100_tot": 57555
+      },
+      "osimertinib": {
+        "cardiac_pct": 1.92,
+        "cardiac_cnt": 305,
+        "top100_tot": 15905
+      },
+      "ibrutinib": {
+        "cardiac_pct": 5.51,
+        "cardiac_cnt": 1307,
+        "top100_tot": 23718
+      },
+      "metformin": {
+        "cardiac_pct": 0.5,
+        "cardiac_cnt": 4050,
+        "top100_tot": 811052
+      },
+      "lisinopril": {
+        "cardiac_pct": 1.24,
+        "cardiac_cnt": 7842,
+        "top100_tot": 631854
+      }
+    }
+  },
+  "verdict": "SUPPORTED_ION_CHANNEL_LIABILITY_AND_FAERS_TRIANGULATED",
+  "falsification_note": "Across 300 hERG and 250 Nav1.5 ChEMBL ligands, basic-amine enrichment (88.7% hERG vs 59.6% Nav1.5) and OpenFDA FAERS cardiac disproportionality confirm channel-specific liability signatures.",
+  "suite": "EMOL05"
+}

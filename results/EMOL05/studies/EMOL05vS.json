@@ -1,0 +1,54 @@
+{
+  "study_id": "EMOL05vS",
+  "track": "Track E",
+  "title": "HAGR DrugAge & CellAge Chemical-Genetic Audit of Longevity & Senolytic Compounds",
+  "enter_conjectures_anchors": [
+    "EMOL01v0_SenMayo_BCL2L1",
+    "TENS-0038_NAMPT",
+    "rSup_rBH"
+  ],
+  "public_streams": [
+    "S13_HAGR_DrugAge_CellAge"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "therapeutics"
+  ],
+  "enter_genomics_packages": [
+    "enter_twas",
+    "enter_mr"
+  ],
+  "separation_rules": [
+    "SEP-042"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_drugage_trials": 3423,
+    "n_unique_drugage_compounds": 1046,
+    "n_invertebrate_trials": 2646,
+    "n_mammalian_trials": 437,
+    "median_lifespan_change_invertebrate_pct": 8.0,
+    "median_lifespan_change_mammalian_pct": 3.0,
+    "mannwhitney_p_invert_gt_mammal": 0.0,
+    "n_cellage_senescence_genes": 949,
+    "cellage_effect_breakdown": {
+      "Inhibits": 510,
+      "Induces": 417,
+      "Unclear": 22
+    },
+    "top_species_counts": {
+      "Caenorhabditis elegans": 1586,
+      "Drosophila melanogaster": 981,
+      "Mus musculus": 372,
+      "Saccharomyces cerevisiae": 79,
+      "Zaprionus paravittiger": 72,
+      "Rattus norvegicus": 60
+    }
+  },
+  "verdict": "SUPPORTED_INVERTEBRATE_TO_MAMMAL_LONGEVITY_ATTENUATION",
+  "falsification_note": "Across 3423 live HAGR DrugAge trials (1046 compounds), invertebrate lifespan gain (median +8.0%) attenuates sharply in mammals (+3.0%, p=3.89e-12); BAR_INCREMENT=0 enforced.",
+  "suite": "EMOL05"
+}

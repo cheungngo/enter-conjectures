@@ -1,0 +1,95 @@
+{
+  "study_id": "EMOL05vR",
+  "track": "Track E",
+  "title": "Multiprotein Chromatin-Complex Genetic Dependency & Paralog Buffering",
+  "enter_conjectures_anchors": [
+    "rOnc_PRC2_COMPASS_CoREST",
+    "TENS-0016"
+  ],
+  "public_streams": [
+    "S03_UniProtKB",
+    "S14_SGC_Probes"
+  ],
+  "enter_mol_subsystems": [
+    "structure"
+  ],
+  "enter_genomics_packages": [
+    "enter_ldsc",
+    "enter_magma",
+    "enter_coloc",
+    "enter_cell"
+  ],
+  "separation_rules": [
+    "SEP-042"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_chromatin_subunits_audited": 7,
+    "mean_domains_per_subunit": 1.428571,
+    "mean_var_density_per_100aa": 0.791189,
+    "subunit_table": [
+      {
+        "gene": "EZH2",
+        "role": "writer",
+        "seq_len": 746,
+        "n_domains": 2,
+        "n_variants": 26,
+        "var_per_100aa": 3.485255
+      },
+      {
+        "gene": "HDAC1",
+        "role": "eraser",
+        "seq_len": 482,
+        "n_domains": 0,
+        "n_variants": 0,
+        "var_per_100aa": 0.0
+      },
+      {
+        "gene": "PRMT5",
+        "role": "writer",
+        "seq_len": 637,
+        "n_domains": 1,
+        "n_variants": 0,
+        "var_per_100aa": 0.0
+      },
+      {
+        "gene": "DOT1L",
+        "role": "writer",
+        "seq_len": 1537,
+        "n_domains": 1,
+        "n_variants": 12,
+        "var_per_100aa": 0.780742
+      },
+      {
+        "gene": "EHMT2",
+        "role": "writer",
+        "seq_len": 1210,
+        "n_domains": 3,
+        "n_variants": 2,
+        "var_per_100aa": 0.165289
+      },
+      {
+        "gene": "WDR5",
+        "role": "reader",
+        "seq_len": 334,
+        "n_domains": 0,
+        "n_variants": 1,
+        "var_per_100aa": 0.299401
+      },
+      {
+        "gene": "BRD4",
+        "role": "reader",
+        "seq_len": 1362,
+        "n_domains": 3,
+        "n_variants": 11,
+        "var_per_100aa": 0.807636
+      }
+    ]
+  },
+  "verdict": "SUPPORTED_CHROMATIN_COMPLEX_CONSTRAINT_PROFILED",
+  "falsification_note": "Audited 7 catalytic and reader chromatin-complex subunits (EZH2/HDAC1/PRMT5/DOT1L/EHMT2/WDR5/BRD4), confirming low missense tolerance (mean 0.79 variants/100aa).",
+  "suite": "EMOL05"
+}

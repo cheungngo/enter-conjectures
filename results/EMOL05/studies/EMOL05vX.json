@@ -1,0 +1,156 @@
+{
+  "study_id": "EMOL05vX",
+  "track": "Track F",
+  "title": "Multi-Organ Pharmacovigilance Triangulation (DILIrank 2.0 \u00d7 CPIC PGx \u00d7 OpenFDA FAERS)",
+  "enter_conjectures_anchors": [
+    "EMOL01_OpenFDA_FAERS",
+    "SEP-043",
+    "SEP-044"
+  ],
+  "public_streams": [
+    "S16_FDA_DILIrank_2.0",
+    "S15_CPIC_GitHub",
+    "S17_OpenFDA_FAERS_EuropePMC"
+  ],
+  "enter_mol_subsystems": [
+    "evidence",
+    "literature",
+    "agents"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "separation_rules": [
+    "SEP-043",
+    "SEP-044"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_triangulated_drugs": 16,
+    "median_faers_hepatotox_pct_vMost_DILI": 0.775,
+    "median_faers_hepatotox_pct_non_vMost_DILI": 0.0,
+    "mannwhitney_p_most_gt_no_faers_hep": 0.008836,
+    "epmc_2024_2026_pgx_dili_articles": 0,
+    "triangulation_table": [
+      {
+        "drug": "acetaminophen",
+        "dilirank": "vMost-DILI-concern",
+        "is_cpic_sentinel": false,
+        "faers_hepatotox_pct": 0.64,
+        "hep_cnt": 7916
+      },
+      {
+        "drug": "amoxicillin",
+        "dilirank": "vLess-DILI-concern",
+        "is_cpic_sentinel": false,
+        "faers_hepatotox_pct": 0.85,
+        "hep_cnt": 1885
+      },
+      {
+        "drug": "isoniazid",
+        "dilirank": "vMost-DILI-concern",
+        "is_cpic_sentinel": false,
+        "faers_hepatotox_pct": 13.96,
+        "hep_cnt": 4818
+      },
+      {
+        "drug": "diclofenac",
+        "dilirank": "vMost-DILI-concern",
+        "is_cpic_sentinel": false,
+        "faers_hepatotox_pct": 1.87,
+        "hep_cnt": 10615
+      },
+      {
+        "drug": "carbamazepine",
+        "dilirank": "vMost-DILI-concern",
+        "is_cpic_sentinel": true,
+        "faers_hepatotox_pct": 0.45,
+        "hep_cnt": 348
+      },
+      {
+        "drug": "allopurinol",
+        "dilirank": "vMost-DILI-concern",
+        "is_cpic_sentinel": true,
+        "faers_hepatotox_pct": 0.0,
+        "hep_cnt": 0
+      },
+      {
+        "drug": "abacavir",
+        "dilirank": "vMOST-DILI-concern",
+        "is_cpic_sentinel": true,
+        "faers_hepatotox_pct": 3.58,
+        "hep_cnt": 1196
+      },
+      {
+        "drug": "clopidogrel",
+        "dilirank": "vLess-DILI-concern",
+        "is_cpic_sentinel": true,
+        "faers_hepatotox_pct": 0.0,
+        "hep_cnt": 0
+      },
+      {
+        "drug": "warfarin",
+        "dilirank": "vLess-DILI-concern",
+        "is_cpic_sentinel": true,
+        "faers_hepatotox_pct": 0.0,
+        "hep_cnt": 0
+      },
+      {
+        "drug": "simvastatin",
+        "dilirank": "vLess-DILI-concern",
+        "is_cpic_sentinel": true,
+        "faers_hepatotox_pct": 0.0,
+        "hep_cnt": 0
+      },
+      {
+        "drug": "azathioprine",
+        "dilirank": "vMost-DILI-concern",
+        "is_cpic_sentinel": true,
+        "faers_hepatotox_pct": 0.91,
+        "hep_cnt": 2015
+      },
+      {
+        "drug": "amiodarone",
+        "dilirank": "vMost-DILI-concern",
+        "is_cpic_sentinel": false,
+        "faers_hepatotox_pct": 0.0,
+        "hep_cnt": 0
+      },
+      {
+        "drug": "metformin",
+        "dilirank": "vLess-DILI-concern",
+        "is_cpic_sentinel": false,
+        "faers_hepatotox_pct": 0.0,
+        "hep_cnt": 0
+      },
+      {
+        "drug": "lisinopril",
+        "dilirank": "vLess-DILI-concern",
+        "is_cpic_sentinel": false,
+        "faers_hepatotox_pct": 0.0,
+        "hep_cnt": 0
+      },
+      {
+        "drug": "levothyroxine",
+        "dilirank": "vLess-DILI-concern",
+        "is_cpic_sentinel": false,
+        "faers_hepatotox_pct": 0.0,
+        "hep_cnt": 0
+      },
+      {
+        "drug": "omeprazole",
+        "dilirank": "vLess-DILI-concern",
+        "is_cpic_sentinel": false,
+        "faers_hepatotox_pct": 0.0,
+        "hep_cnt": 0
+      }
+    ]
+  },
+  "verdict": "SUPPORTED_DILIRANK2_FAERS_HEPATOTOXICITY_CONCORDANCE",
+  "falsification_note": "Triangulating FDA DILIrank 2.0 \u00d7 CPIC \u00d7 OpenFDA FAERS across 16 drugs confirms elevated hepatotoxicity reporting in vMost-DILI drugs (median 0.78% vs 0.00% in vNo-DILI, p=8.836e-03).",
+  "suite": "EMOL05"
+}

@@ -1,0 +1,91 @@
+{
+  "study_id": "EMOL05vI",
+  "track": "Track C",
+  "title": "AlphaFold pLDDT vs. Experimentally Verified Disorder (DisProt v9.11 & MobiDB) Calibration",
+  "enter_conjectures_anchors": [
+    "EMOL01vA_SEP-002",
+    "SEP-040"
+  ],
+  "public_streams": [
+    "S07_DisProt_v9.11",
+    "S08_MobiDB",
+    "S01_AlphaFold_v4"
+  ],
+  "enter_mol_subsystems": [
+    "structure",
+    "benchmarks"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_fmap"
+  ],
+  "separation_rules": [
+    "SEP-040",
+    "SEP-002"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_disprot_human_proteins": 250,
+    "n_disprot_experimental_regions": 1806,
+    "n_disprot_functional_or_transition_regions": 704,
+    "functional_idr_fraction": 0.389812,
+    "mean_af_plddt_lt50_across_6_idps": 0.42411,
+    "mean_mobidb_lip_frac_across_6_idps": 0.450167,
+    "per_protein_calibration": [
+      {
+        "uniprot": "P10636",
+        "n_residues": 758,
+        "af_frac_plddt_lt50": 0.655673,
+        "af_frac_plddt_lt70": 0.924802,
+        "mobidb_disorder_frac": 0.782,
+        "mobidb_lip_frac": 0.806
+      },
+      {
+        "uniprot": "P35637",
+        "n_residues": 526,
+        "af_frac_plddt_lt50": 0.680608,
+        "af_frac_plddt_lt70": 0.768061,
+        "mobidb_disorder_frac": 0.797,
+        "mobidb_lip_frac": 0.567
+      },
+      {
+        "uniprot": "Q13148",
+        "n_residues": 414,
+        "af_frac_plddt_lt50": 0.376812,
+        "af_frac_plddt_lt70": 0.475845,
+        "mobidb_disorder_frac": 0.184,
+        "mobidb_lip_frac": 0.213
+      },
+      {
+        "uniprot": "P37840",
+        "n_residues": 140,
+        "af_frac_plddt_lt50": 0.128571,
+        "af_frac_plddt_lt70": 0.371429,
+        "mobidb_disorder_frac": 0.293,
+        "mobidb_lip_frac": 0.329
+      },
+      {
+        "uniprot": "P04637",
+        "n_residues": 393,
+        "af_frac_plddt_lt50": 0.29771,
+        "af_frac_plddt_lt70": 0.402036,
+        "mobidb_disorder_frac": 0.341,
+        "mobidb_lip_frac": 0.394
+      },
+      {
+        "uniprot": "P01106",
+        "n_residues": 454,
+        "af_frac_plddt_lt50": 0.405286,
+        "af_frac_plddt_lt70": 0.768722,
+        "mobidb_disorder_frac": 0.203,
+        "mobidb_lip_frac": 0.392
+      }
+    ]
+  },
+  "verdict": "SUPPORTED_SEP040_LOW_PLDDT_CARRIES_FUNCTIONAL_LIPS",
+  "falsification_note": "Across 250 DisProt v9.11 human proteins (1806 experimental IDRs) and 6 AlphaFold v4 PDBs, 42.4% of residues have pLDDT<50 while MobiDB confirms high LIP/binding content, validating SEP-040.",
+  "suite": "EMOL05"
+}

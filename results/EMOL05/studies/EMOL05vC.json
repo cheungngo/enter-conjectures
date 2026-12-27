@@ -1,0 +1,39 @@
+{
+  "study_id": "EMOL05vC",
+  "track": "Track A",
+  "title": "Reversible-Covalent vs. Irreversible Warhead Selectivity & PAINS/Brenk False-Positive Separation",
+  "enter_conjectures_anchors": [
+    "EMOL01vH_Conformal_ADMET",
+    "rDrugN_off_target"
+  ],
+  "public_streams": [
+    "S02_ChEMBL_v35"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "evidence"
+  ],
+  "enter_genomics_packages": [
+    "cgr_enter"
+  ],
+  "separation_rules": [
+    "SEP-038"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_reversible_covalent": 101,
+    "n_irreversible_covalent": 446,
+    "reversible_brenk_flag_rate": 0.653465,
+    "irreversible_brenk_flag_rate": 0.991031,
+    "reversible_pains_flag_rate": 0.415842,
+    "irreversible_pains_flag_rate": 0.049327,
+    "mean_active_targets_reversible": 0.455446,
+    "mean_active_targets_irreversible": 0.798206
+  },
+  "verdict": "SUPPORTED_BRENK_OVERFLAGGING_VS_REVERSIBLE_SELECTIVITY",
+  "falsification_note": "Brenk filters flag 99.1% of irreversible vs 65.3% of reversible-covalent ChEMBL compounds, confirming blanket structural-alert exclusion discards approved warheads.",
+  "suite": "EMOL05"
+}

@@ -1,0 +1,51 @@
+{
+  "study_id": "EMOL05v0",
+  "track": "Track 0",
+  "title": "Suite EMOL05 Preflight, SEP-038\u2013SEP-044 Registration & Public Stream Sealing",
+  "enter_conjectures_anchors": [
+    "PROBLEM-001..006",
+    "v123.0.0_baseline",
+    "EMOL01..04_continuity"
+  ],
+  "public_streams": [
+    "S01..S18"
+  ],
+  "enter_mol_subsystems": [
+    "core",
+    "registry",
+    "adapters",
+    "evidence",
+    "therapeutics"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_twas"
+  ],
+  "separation_rules": [
+    "SEP-001..SEP-010",
+    "SEP-038..SEP-044"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_sealed_public_files": 234,
+    "total_sealed_mb": 65.87,
+    "n_lifted_missing_streams": 26,
+    "n_gpu_adapters_quarantined": 8,
+    "n_commercial_ok_adapters": 6,
+    "n_restricted_adapters": 2,
+    "n_new_separation_rules": 7,
+    "n_total_active_separation_rules": 44,
+    "ast_traps": 0,
+    "silent_coercions": 0,
+    "txgemma_guard_active": true,
+    "bar_ledger_bars_empty": 6,
+    "enter_genomics_packages_loaded": 11,
+    "enter_mol_subsystems_loaded": 12
+  },
+  "verdict": "SUPPORTED_GOVERNANCE_LOCKED",
+  "falsification_note": "All 44 separation rules (including SEP-038\u2013SEP-044), 12/12 enter-mol subsystems, 11/11 enter-genomics packages, and 0 AST/coercion traps verified on live sealed public data.",
+  "suite": "EMOL05"
+}

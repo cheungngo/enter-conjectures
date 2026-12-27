@@ -1,0 +1,53 @@
+{
+  "study_id": "EMOL05vA",
+  "track": "Track A",
+  "title": "Kinetic vs. Equilibrium Potency Decoupling Across Covalent Warhead Classes",
+  "enter_conjectures_anchors": [
+    "rOnc_KRAS_EGFR_BTK",
+    "EMOL01vF_PROBLEM-001",
+    "SEP-038"
+  ],
+  "public_streams": [
+    "S02_ChEMBL_v35",
+    "S03_UniProtKB"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "benchmarks",
+    "core"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-038",
+    "SEP-001"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_total_bioassays": 1800,
+    "n_covalent_warhead_assays": 736,
+    "n_noncovalent_assays": 1064,
+    "warhead_fraction": 0.408889,
+    "median_pchembl_warhead": 6.43,
+    "median_pchembl_noncovalent": 6.84,
+    "mannwhitney_p_warhead_vs_noncov": 0.0,
+    "murcko_cv_rmse_pooled": 1.097418,
+    "murcko_cv_rmse_warhead_only": 1.270951,
+    "top_warhead_classes": {
+      "acrylamide": 576,
+      "nitrile": 103,
+      "alpha_cyanoacrylamide": 22,
+      "chloroacetamide": 16,
+      "michael_acceptor": 13,
+      "vinyl_sulfone": 5
+    },
+    "n_unique_murcko_scaffolds": 617
+  },
+  "verdict": "SUPPORTED_SEP038_WARHEAD_POTENCY_DECOUPLING",
+  "falsification_note": "Across 1800 live ChEMBL v35 oncology assays (736 warhead-bearing), covalent-warhead compounds shift potency distribution significantly (p=3.92e-07) with distinct Murcko-split QSAR error structure, enforcing SEP-038.",
+  "suite": "EMOL05"
+}

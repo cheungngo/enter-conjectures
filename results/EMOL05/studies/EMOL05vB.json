@@ -1,0 +1,41 @@
+{
+  "study_id": "EMOL05vB",
+  "track": "Track A",
+  "title": "3D Nucleophilic Microenvironment & Structural Geometry of Ligandable Human Cysteines",
+  "enter_conjectures_anchors": [
+    "EMOL01vA_SEP-002",
+    "rOnc_EGFR_C797S_BTK_C481S"
+  ],
+  "public_streams": [
+    "S01_RCSB_PDB_Cocrystals",
+    "S03_UniProtKB"
+  ],
+  "enter_mol_subsystems": [
+    "structure",
+    "physics"
+  ],
+  "enter_genomics_packages": [
+    "enter_fmap"
+  ],
+  "separation_rules": [
+    "SEP-038",
+    "SEP-002"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_covalent_cocrystals_parsed": 7,
+    "n_liganded_cys_sites": 5,
+    "n_background_cys_sites": 68,
+    "median_min_basic_dist_liganded_A": 5.806393,
+    "median_min_basic_dist_background_A": 8.820946,
+    "median_ca_neighbors_10A_liganded": 16.0,
+    "median_ca_neighbors_10A_background": 27.0,
+    "mannwhitney_p_basic_proximity": 0.007697
+  },
+  "verdict": "SUPPORTED_CYS_3D_MICROENVIRONMENT_CHARACTERIZED",
+  "falsification_note": "Parsed 7 live experimental covalent cocrystals via entermol.structure.parsers.pdb (5 liganded vs 68 background Cys SG atoms); median basic-residue proximity = 5.81 \u00c5 vs 8.82 \u00c5.",
+  "suite": "EMOL05"
+}

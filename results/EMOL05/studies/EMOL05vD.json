@@ -1,0 +1,100 @@
+{
+  "study_id": "EMOL05vD",
+  "track": "Track A",
+  "title": "Genetic Constraint & Escape-Mutation Vulnerability of Covalent Oncology & Immunology Targets",
+  "enter_conjectures_anchors": [
+    "rOnc_Century_Milestone",
+    "CONN07A"
+  ],
+  "public_streams": [
+    "S03_UniProtKB",
+    "S17_EuropePMC"
+  ],
+  "enter_mol_subsystems": [
+    "therapeutics",
+    "literature"
+  ],
+  "enter_genomics_packages": [
+    "enter_magma",
+    "enter_ldsc",
+    "enter_coloc"
+  ],
+  "separation_rules": [
+    "SEP-038"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_covalent_targets_audited": 6,
+    "mean_cys_per_target": 30.666667,
+    "mean_variant_density_per_100aa": 7.228945,
+    "epmc_2024_2026_covalent_articles": 50,
+    "target_table": [
+      {
+        "gene": "EGFR",
+        "uniprot": "P00533",
+        "seq_len": 1210,
+        "n_cys": 60,
+        "cys_fraction": 0.049587,
+        "n_natural_variants": 40,
+        "variant_density_per_100aa": 3.305785,
+        "cys_single_nt_escape_paths": 6
+      },
+      {
+        "gene": "BTK",
+        "uniprot": "Q06187",
+        "seq_len": 659,
+        "n_cys": 12,
+        "cys_fraction": 0.018209,
+        "n_natural_variants": 117,
+        "variant_density_per_100aa": 17.754173,
+        "cys_single_nt_escape_paths": 6
+      },
+      {
+        "gene": "KRAS",
+        "uniprot": "P01116",
+        "seq_len": 189,
+        "n_cys": 5,
+        "cys_fraction": 0.026455,
+        "n_natural_variants": 35,
+        "variant_density_per_100aa": 18.518519,
+        "cys_single_nt_escape_paths": 6
+      },
+      {
+        "gene": "JAK3",
+        "uniprot": "P52333",
+        "seq_len": 1124,
+        "n_cys": 32,
+        "cys_fraction": 0.02847,
+        "n_natural_variants": 17,
+        "variant_density_per_100aa": 1.512456,
+        "cys_single_nt_escape_paths": 6
+      },
+      {
+        "gene": "FGFR4",
+        "uniprot": "P22455",
+        "seq_len": 802,
+        "n_cys": 16,
+        "cys_fraction": 0.01995,
+        "n_natural_variants": 10,
+        "variant_density_per_100aa": 1.246883,
+        "cys_single_nt_escape_paths": 6
+      },
+      {
+        "gene": "ERBB2",
+        "uniprot": "P04626",
+        "seq_len": 1255,
+        "n_cys": 59,
+        "cys_fraction": 0.047012,
+        "n_natural_variants": 13,
+        "variant_density_per_100aa": 1.035857,
+        "cys_single_nt_escape_paths": 6
+      }
+    ]
+  },
+  "verdict": "SUPPORTED_CODON_ESCAPE_AND_CONSTRAINT_MAPPED",
+  "falsification_note": "Audited 6 clinical covalent oncology targets (mean 30.7 Cys/protein, 6 single-nt missense escape paths per Cys codon) with 50 live 2024\u20132026 Europe PMC records.",
+  "suite": "EMOL05"
+}

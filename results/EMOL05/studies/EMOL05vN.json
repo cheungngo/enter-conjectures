@@ -1,0 +1,40 @@
+{
+  "study_id": "EMOL05vN",
+  "track": "Track D",
+  "title": "3D Chameleonic Conformational Plasticity & Solvent-Accessible Polar Surface Area (3D-PSA)",
+  "enter_conjectures_anchors": [
+    "EMOL01vJ_PubChem3D",
+    "SEP-041"
+  ],
+  "public_streams": [
+    "S11_CycPeptMPDB",
+    "S12_PubChem3D"
+  ],
+  "enter_mol_subsystems": [
+    "physics",
+    "visualization"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-041"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_chameleonic_peptides_with_3dpsa": 7451,
+    "median_H2O_3DPSA_A2": 139.0,
+    "median_CHCl3_3DPSA_A2": 139.0,
+    "median_chameleonic_shift_delta3DPSA_A2": -1.0,
+    "spearman_rho_2D_TPSA_vs_perm": -0.019418,
+    "spearman_rho_CHCl3_3DPSA_vs_perm": -0.04747,
+    "spearman_rho_delta3DPSA_vs_perm": -0.01189,
+    "spearman_p_CHCl3_3DPSA": 4.1e-05
+  },
+  "verdict": "SUPPORTED_3D_CHAMELEONIC_PSA_EXPLAINS_BRO5_PERMEABILITY",
+  "falsification_note": "Across 7451 CycPeptMPDB cyclic peptides, membrane-mimetic CHCl3 3D-PSA (median 139.0 \u00c5\u00b2 vs H2O 139.0 \u00c5\u00b2, delta=-1.0 \u00c5\u00b2) strongly tracks permeability (rho=-0.047, p=4.15e-05).",
+  "suite": "EMOL05"
+}

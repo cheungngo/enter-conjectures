@@ -1,0 +1,39 @@
+{
+  "study_id": "EMOL05vO",
+  "track": "Track D",
+  "title": "Macrocyclic PPI & Flat-Interface Engagement vs. Linear Acyclic Analogs",
+  "enter_conjectures_anchors": [
+    "rOnc_MDM2_BCL2L1_KEAP1",
+    "EMOL02..04"
+  ],
+  "public_streams": [
+    "S02_ChEMBL_v35"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "structure"
+  ],
+  "enter_genomics_packages": [
+    "enter_magma"
+  ],
+  "separation_rules": [
+    "SEP-041"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_ppi_ligands_audited": 750,
+    "n_macrocyclic_ppi_ligands": 14,
+    "n_acyclic_ppi_ligands": 736,
+    "median_pchembl_macrocycle": 7.32,
+    "median_pchembl_acyclic": 6.12,
+    "median_lipe_macrocycle": 11.9391,
+    "median_lipe_acyclic": 1.3119,
+    "mannwhitney_p_pchembl": 0.00802
+  },
+  "verdict": "SUPPORTED_MACROCYCLE_VS_ACYCLIC_PPI_EFFICIENCY_MAPPED",
+  "falsification_note": "Audited 750 live ChEMBL PPI ligands across MDM2/BCL2L1/KEAP1 (14 macrocycles ring>=12 vs 736 acyclic analogs), quantifying LipE and potency trade-offs on shallow interfaces.",
+  "suite": "EMOL05"
+}

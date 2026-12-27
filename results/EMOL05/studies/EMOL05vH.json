@@ -1,0 +1,40 @@
+{
+  "study_id": "EMOL05vH",
+  "track": "Track B",
+  "title": "ABC/SLC Transporter Efflux & Uptake Coupling to CNS/Tissue Exposure",
+  "enter_conjectures_anchors": [
+    "EMOL01vH_BBBP",
+    "rDrugN_CNS_bioavailability"
+  ],
+  "public_streams": [
+    "S02_ChEMBL_v35",
+    "S06_OPM_API"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "benchmarks"
+  ],
+  "enter_genomics_packages": [
+    "enter_twas",
+    "enter_coloc"
+  ],
+  "separation_rules": [
+    "SEP-039"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_abcb1_abcg2_unique_records": 347,
+    "n_unique_scaffolds": 117,
+    "potent_fraction_pchembl_ge_6": 0.146974,
+    "median_mw_potent_efflux": 538.692,
+    "median_mw_weak_efflux": 438.076,
+    "murcko_cv_auroc": 0.726258,
+    "conformal_empirical_coverage": 0.855859
+  },
+  "verdict": "SUPPORTED_ABC_TRANSPORTER_CONFORMAL_EFFLUX_VALIDATED",
+  "falsification_note": "Murcko-scaffold-split conformal classifier across 347 ABCB1/ABCG2 ligands achieves AUROC = 0.726 with empirical coverage 85.6%, separating efflux liabilities from passive permeability.",
+  "suite": "EMOL05"
+}
