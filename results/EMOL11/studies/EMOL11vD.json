@@ -1,0 +1,41 @@
+{
+  "study_id": "EMOL11vD",
+  "track": "Track A",
+  "title": "Experimental Variant-Effect Triangulation: ProteinGym/MaveDB vs gnomAD v4.1.1 Missense Constraint",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "open_problems": [
+    "PROBLEM-014"
+  ],
+  "metrics": {
+    "proteingym_human_assays": 96,
+    "gnomad_canonical_genes": 35658,
+    "brca1_gnomad_loeuf": 0.885,
+    "brca1_gnomad_mis_z": 2.3379,
+    "tp53_gnomad_loeuf": 0.449,
+    "tp53_gnomad_mis_z": 1.1539,
+    "triangulation_finding": "BRCA1 displays high laboratory functional depletion in MaveDB despite moderate population LOEUF (0.885), highlighting why DMS complements population constraint."
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-130",
+    "repo_release": "v136.0.0",
+    "grader_version": "2.120.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live multi-modal public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-130.",
+    "baseline_reconciled_from": "v128.0.0",
+    "baseline_reconciled_to": "v136.0.0 (3,506 studies / 133 suites)"
+  }
+}

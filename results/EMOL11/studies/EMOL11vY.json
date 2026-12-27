@@ -1,0 +1,84 @@
+{
+  "study_id": "EMOL11vY",
+  "track": "Track G",
+  "title": "SIE 2.1 Streaming vs Exact-Median Drift & Non-Degenerate Multi-Objective Pareto Frontier Closure",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "contracts": [
+    "CONTRACT-SIE-STREAMING",
+    "CONTRACT-SIE-EXACT-MEDIAN"
+  ],
+  "counterexamples": [
+    "CE-PARETO-CONST-AXIS"
+  ],
+  "metrics": {
+    "sie_21_skempi_ddg": {
+      "n": 6798,
+      "exact_median": 0.77211899,
+      "streaming_median": 0.61279618,
+      "abs_drift": 0.15932281,
+      "iqr": 2.09017205
+    },
+    "sie_21_b3db_logbb": {
+      "n": 1058,
+      "exact_median": -0.02,
+      "streaming_median": -0.04,
+      "abs_drift": 0.02,
+      "iqr": 0.955
+    },
+    "sie_21_drugage_lifespan": {
+      "n": 3372,
+      "exact_median": 7.1,
+      "streaming_median": 10.215,
+      "abs_drift": 3.115,
+      "iqr": 17.9175
+    },
+    "sie_21_mavedb_brca1": {
+      "n": 18108,
+      "exact_median": -0.00388201,
+      "streaming_median": -0.00157203,
+      "abs_drift": 0.00230998,
+      "iqr": 0.03105307
+    },
+    "pareto_axis_non_degenerate": true,
+    "pareto_frontier": [
+      {
+        "domain": "SKEMPI_ddG",
+        "n": 6798,
+        "abs_median": 0.77211899
+      },
+      {
+        "domain": "DrugAge_Lifespan",
+        "n": 3372,
+        "abs_median": 7.1
+      },
+      {
+        "domain": "MaveDB_BRCA1",
+        "n": 18108,
+        "abs_median": 0.00388201
+      }
+    ]
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-130",
+    "repo_release": "v136.0.0",
+    "grader_version": "2.120.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "basis": "Governance/invariance/SIE-2.1/TRACE-2.0 closure study decoupled from self-graded Tier A+ to Tier A under DRIFT-130.",
+    "baseline_reconciled_from": "v128.0.0",
+    "baseline_reconciled_to": "v136.0.0 (3,506 studies / 133 suites)"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "study_id": "EMOL11vQ",
+  "track": "Track E",
+  "title": "PrimeKG-Plus (July 2026, 7.68M Edges) vs Original PrimeKG (June 2021): 5-Year Temporal KG Drift Audit",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "open_problems": [
+    "PROBLEM-005",
+    "PROBLEM-012",
+    "PROBLEM-014"
+  ],
+  "contracts": [
+    "CONTRACT-MRD"
+  ],
+  "metrics": {
+    "primekg_plus_zenodo_id": 20796545,
+    "primekg_plus_doi": "10.5281/zenodo.20796545",
+    "primekg_plus_rd_nodes_reported": 129353,
+    "primekg_plus_rd_edges_reported": 7683756,
+    "temporal_span_years": 5.08,
+    "cutoff_shift": "2021-06 -> 2026-07",
+    "rare_neuro_disorders_enriched": [
+      "Canavan",
+      "Batten",
+      "Niemann-Pick C (NPC)",
+      "Tay-Sachs"
+    ]
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-130",
+    "repo_release": "v136.0.0",
+    "grader_version": "2.120.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live multi-modal public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-130.",
+    "baseline_reconciled_from": "v128.0.0",
+    "baseline_reconciled_to": "v136.0.0 (3,506 studies / 133 suites)"
+  }
+}

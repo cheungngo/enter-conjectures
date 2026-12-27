@@ -1,0 +1,52 @@
+{
+  "study_id": "EMOL11vF",
+  "track": "Track B",
+  "title": "B3DB v1.1.1 Blood–Brain Barrier Permeability (logBB Regression vs BBB+/BBB- Classification) & Uncertainty Audit",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "open_problems": [
+    "PROBLEM-001",
+    "PROBLEM-013"
+  ],
+  "metrics": {
+    "b3db_classification_compounds": 7807,
+    "b3db_regression_logbb_compounds": 1058,
+    "bbb_class_distribution": {
+      "BBB+": 4956,
+      "BBB-": 2851
+    },
+    "bbb_positive_fraction": 0.63481491,
+    "uncertainty_group_distribution": {
+      "B": 3621,
+      "C": 3077,
+      "A": 1058,
+      "D": 51
+    },
+    "logbb_median": -0.02,
+    "logbb_p10": -1.15,
+    "logbb_p90": 0.88,
+    "logbb_ge_neg1_fraction": 0.87901701
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-130",
+    "repo_release": "v136.0.0",
+    "grader_version": "2.120.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live multi-modal public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-130.",
+    "baseline_reconciled_from": "v128.0.0",
+    "baseline_reconciled_to": "v136.0.0 (3,506 studies / 133 suites)"
+  }
+}

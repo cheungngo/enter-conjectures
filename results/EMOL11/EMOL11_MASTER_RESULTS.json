@@ -1,0 +1,273 @@
+{
+  "schema": "ENTER-SUITE-MASTER-RESULTS/2.0",
+  "suite": "EMOL11",
+  "release": "EMOL11_R1",
+  "version": "1.0.0",
+  "repo_release": "v136.0.0",
+  "grader_version": "2.120.0",
+  "drift_id": "DRIFT-130",
+  "generated_utc": "2026-12-27T16:03:09Z",
+  "studies_count": 27,
+  "cumulative_emol01_to_emol11_studies": 295,
+  "incoming_merkle_root_sha256": "6c1c02f4eaeec96e9ded8820b238e4d4902858dc214bb89b75c955edb03be0fc",
+  "trace_v2_snapshot_id": "7c2e46a680b356c622ec27c4d75afee92ca9941b8ba1f8bf75bb4fc6bf931652",
+  "rigor_summary": {
+    "S1_GOLD": 27
+  },
+  "finding_tier_summary": {
+    "A+": 20,
+    "A": 4,
+    "B": 3
+  },
+  "open_obstructions_preserved": [
+    "MaveDB PTEN IncompleteRead -> EMOL11vB capped at Tier B",
+    "GtoPdb static CSV HTML gateway -> EMOL11vE capped at Tier B",
+    "FDA CiPA legacy CSV HTTP 404 -> EMOL11vG capped at Tier B"
+  ],
+  "path_leaks_scrubbed": 17,
+  "studies": [
+    {
+      "study_id": "EMOL11v0",
+      "track": "Track 0",
+      "title": "Series EMOL11 Continuation Lock, 268-to-295 Programme Reconciliation & ENTER-SHA256-MANIFEST/2.0 Initialization",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A",
+      "source_file": "results/EMOL11/studies/EMOL11v0.json"
+    },
+    {
+      "study_id": "EMOL11vA",
+      "track": "Track A",
+      "title": "ProteinGym v1.3 Substitution & Indel Benchmark Bias Audit: UniProt-Grouped vs Arithmetic Aggregation",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vA.json"
+    },
+    {
+      "study_id": "EMOL11vB",
+      "track": "Track A",
+      "title": "MaveDB Multiplex Assays of Variant Effect (MAVE) Cross-Assay Calibration on Druggable & Atlas v9 Targets",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "B",
+      "source_file": "results/EMOL11/studies/EMOL11vB.json"
+    },
+    {
+      "study_id": "EMOL11vC",
+      "track": "Track A",
+      "title": "SKEMPI 2.0 Experimental Mutant ddG & Kinetic Asymmetry Across PPI & Antibody Interfaces",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vC.json"
+    },
+    {
+      "study_id": "EMOL11vD",
+      "track": "Track A",
+      "title": "Experimental Variant-Effect Triangulation: ProteinGym/MaveDB vs gnomAD v4.1.1 Missense Constraint",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vD.json"
+    },
+    {
+      "study_id": "EMOL11vE",
+      "track": "Track B",
+      "title": "Quantitative Target-Family & Ion-Channel Pharmacology Audit (ChEMBL v37 Channels × Broad Repurposing Hub)",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "B",
+      "source_file": "results/EMOL11/studies/EMOL11vE.json"
+    },
+    {
+      "study_id": "EMOL11vF",
+      "track": "Track B",
+      "title": "B3DB v1.1.1 Blood–Brain Barrier Permeability (logBB Regression vs BBB+/BBB- Classification) & Uncertainty Audit",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vF.json"
+    },
+    {
+      "study_id": "EMOL11vG",
+      "track": "Track B",
+      "title": "FDA CiPA Multi-Channel Cardiac Ion-Channel Pharmacology (hERG / Nav1.5 / Cav1.2) & Proarrhythmia Audit",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "B",
+      "source_file": "results/EMOL11/studies/EMOL11vG.json"
+    },
+    {
+      "study_id": "EMOL11vH",
+      "track": "Track B",
+      "title": "CNS-vs-Cardiac Therapeutic Window Triangulation: B3DB BBB Permeability × Repurposing CNS Drugs × CiPA",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vH.json"
+    },
+    {
+      "study_id": "EMOL11vI",
+      "track": "Track C",
+      "title": "HAGR DrugAge Lifespan-Extension Corpus Audit: Cross-Species Attrition & ND/NS Non-Significance Control",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vI.json"
+    },
+    {
+      "study_id": "EMOL11vJ",
+      "track": "Track C",
+      "title": "HAGR CellAge & GenAge Senescence-Inducer vs Senescence-Inhibitor Bridge to enter-conjectures Atlas v9",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vJ.json"
+    },
+    {
+      "study_id": "EMOL11vK",
+      "track": "Track C",
+      "title": "LongevityMap Human Genetic Association Replication vs DrugAge Pharmacological Perturbation Bridge",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vK.json"
+    },
+    {
+      "study_id": "EMOL11vL",
+      "track": "Track C",
+      "title": "Senolytic & Geroprotector Translational Safety Audit: DrugAge Hits × SIDER 4.1 × gnomAD v4.1.1",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vL.json"
+    },
+    {
+      "study_id": "EMOL11vM",
+      "track": "Track D",
+      "title": "LOTUS Natural-Product Chemical Space & Taxonomic Provenance (Structure–Organism–Reference) Completeness Audit",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vM.json"
+    },
+    {
+      "study_id": "EMOL11vN",
+      "track": "Track D",
+      "title": "COCONUT & ChEMBL Natural Products vs Synthetic Drug Space: Beyond-Rule-of-5 & Dereplication Audit",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vN.json"
+    },
+    {
+      "study_id": "EMOL11vO",
+      "track": "Track D",
+      "title": "Natural-Product PAINS / Redox-Alert False-Positive Rate vs Orthogonal Counterscreen Survival Audit",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vO.json"
+    },
+    {
+      "study_id": "EMOL11vP",
+      "track": "Track D",
+      "title": "Natural-Product-to-Approved-Drug Lineage & Biosynthetic-Family Translational Yield Audit",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vP.json"
+    },
+    {
+      "study_id": "EMOL11vQ",
+      "track": "Track E",
+      "title": "PrimeKG-Plus (July 2026, 7.68M Edges) vs Original PrimeKG (June 2021): 5-Year Temporal KG Drift Audit",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vQ.json"
+    },
+    {
+      "study_id": "EMOL11vR",
+      "track": "Track E",
+      "title": "Orphadata (July 2026) Rare-Disease Gene–Phenotype Ontology & Druggability Gap Audit",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vR.json"
+    },
+    {
+      "study_id": "EMOL11vS",
+      "track": "Track E",
+      "title": "Broad Drug Repurposing Hub Clinical-Phase, MOA & Target-Redundancy Portfolio Audit",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vS.json"
+    },
+    {
+      "study_id": "EMOL11vT",
+      "track": "Track E",
+      "title": "Rare Neurological Disorder Repurposing Graph Audit (PrimeKG-Plus-RD) × B3DB BBB-Penetration Gate",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vT.json"
+    },
+    {
+      "study_id": "EMOL11vU",
+      "track": "Track F",
+      "title": "HARIBOSS Curated RNA–Small Molecule 3D Pocket Audit: Drug-Like Binders vs Ribosomal Artefacts",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vU.json"
+    },
+    {
+      "study_id": "EMOL11vV",
+      "track": "Track F",
+      "title": "RNA-Targeted Small-Molecule Modality Evidence Space vs Protein-Targeted Oral Drugs",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vV.json"
+    },
+    {
+      "study_id": "EMOL11vW",
+      "track": "Track F",
+      "title": "Structural RNA Pocket Druggability & enter-conjectures Non-Coding / L1HS_TE Axis Translation",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A+",
+      "source_file": "results/EMOL11/studies/EMOL11vW.json"
+    },
+    {
+      "study_id": "EMOL11vX",
+      "track": "Track G",
+      "title": "Cross-Modality Invariance & Aggregation Stability Audit (DMS × Pharmacology × Longevity × KG × RNA)",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A",
+      "source_file": "results/EMOL11/studies/EMOL11vX.json"
+    },
+    {
+      "study_id": "EMOL11vY",
+      "track": "Track G",
+      "title": "SIE 2.1 Streaming vs Exact-Median Drift & Non-Degenerate Multi-Objective Pareto Frontier Closure",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A",
+      "source_file": "results/EMOL11/studies/EMOL11vY.json"
+    },
+    {
+      "study_id": "EMOL11vZ",
+      "track": "Track G",
+      "title": "Series EMOL11 Phase III TRACE 2.0 Cryptographic Closure, 295-Study Cumulative Ledger & enter-conjectures Feedback",
+      "rigor_tier": "S1_GOLD",
+      "legacy_self_tier": "Tier A+",
+      "certified_finding_tier": "A",
+      "source_file": "results/EMOL11/studies/EMOL11vZ.json"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "ENTER-MOL-TRACE/2.0",
+  "suite": "EMOL11_R1",
+  "enter_mol_version": "0.9.0",
+  "studies_completed": 27,
+  "cumulative_programme_studies": 295,
+  "merkle_root": "6c1c02f4eaeec96e9ded8820b238e4d4902858dc214bb89b75c955edb03be0fc",
+  "sealed_files": 43,
+  "open_obstructions_count": 7,
+  "open_obstructions": [
+    {
+      "name": "cipa_drug_list",
+      "url": "https://raw.githubusercontent.com/FDA/CiPA/Model-Validation-2018/Hill_fitting/data/drug_list.csv",
+      "reason": "curl_rc=22 http=404"
+    },
+    {
+      "name": "gtopdb_peptides",
+      "url": "https://www.guidetopharmacology.org/DATA/peptides.csv",
+      "reason": "HTML_INSTEAD_OF_DATA (HTTP 200)"
+    },
+    {
+      "name": "gtopdb_ligands",
+      "url": "https://www.guidetopharmacology.org/DATA/ligands.csv",
+      "reason": "HTML_INSTEAD_OF_DATA (HTTP 200)"
+    },
+    {
+      "name": "gtopdb_targets",
+      "url": "https://www.guidetopharmacology.org/DATA/targets_and_families.csv",
+      "reason": "HTML_INSTEAD_OF_DATA (HTTP 200)"
+    },
+    {
+      "name": "gtopdb_interactions",
+      "url": "https://www.guidetopharmacology.org/DATA/interactions.csv",
+      "reason": "HTML_INSTEAD_OF_DATA (HTTP 200)"
+    },
+    {
+      "name": "cipa_ic50_data",
+      "url": "https://raw.githubusercontent.com/FDA/CiPA/Model-Validation-2018/AP_simulation/data/drug_IC50.csv",
+      "reason": "curl_rc=22 http=404"
+    },
+    {
+      "name": "mavedb_search_PTEN",
+      "url": "https://api.mavedb.org/api/v1/score-sets/search",
+      "reason": "IncompleteRead(122880 bytes read, 26398 more expected)"
+    }
+  ],
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "snapshot_id": "7c2e46a680b356c622ec27c4d75afee92ca9941b8ba1f8bf75bb4fc6bf931652"
+}

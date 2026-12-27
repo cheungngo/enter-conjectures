@@ -1,0 +1,44 @@
+{
+  "study_id": "EMOL11vN",
+  "track": "Track D",
+  "title": "COCONUT & ChEMBL Natural Products vs Synthetic Drug Space: Beyond-Rule-of-5 & Dereplication Audit",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "open_problems": [
+    "PROBLEM-001",
+    "PROBLEM-013"
+  ],
+  "counterexamples": [
+    "CE-SINGLETON-OVERFIT"
+  ],
+  "metrics": {
+    "np_audited_count": 500,
+    "np_median_mw": 298.405,
+    "np_median_alogp": 2.355,
+    "np_median_psa": 70.065,
+    "np_beyond_ro5_fraction_gt1_violation": 0.054,
+    "np_zero_ro5_violations_fraction": 0.814
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-130",
+    "repo_release": "v136.0.0",
+    "grader_version": "2.120.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live multi-modal public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-130.",
+    "baseline_reconciled_from": "v128.0.0",
+    "baseline_reconciled_to": "v136.0.0 (3,506 studies / 133 suites)"
+  }
+}

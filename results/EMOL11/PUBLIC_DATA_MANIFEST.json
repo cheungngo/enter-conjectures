@@ -1,0 +1,264 @@
+{
+  "schema": "ENTER-SHA256-MANIFEST/2.0",
+  "suite": "EMOL11_R1",
+  "generated_utc": "2026-12-27T15:55:07Z",
+  "file_count": 43,
+  "total_bytes": 22890304,
+  "total_mb": 21.83,
+  "merkle_root": "6c1c02f4eaeec96e9ded8820b238e4d4902858dc214bb89b75c955edb03be0fc",
+  "open_obstructions_count": 7,
+  "open_obstructions": [
+    {
+      "name": "cipa_drug_list",
+      "url": "https://raw.githubusercontent.com/FDA/CiPA/Model-Validation-2018/Hill_fitting/data/drug_list.csv",
+      "reason": "curl_rc=22 http=404"
+    },
+    {
+      "name": "gtopdb_peptides",
+      "url": "https://www.guidetopharmacology.org/DATA/peptides.csv",
+      "reason": "HTML_INSTEAD_OF_DATA (HTTP 200)"
+    },
+    {
+      "name": "gtopdb_ligands",
+      "url": "https://www.guidetopharmacology.org/DATA/ligands.csv",
+      "reason": "HTML_INSTEAD_OF_DATA (HTTP 200)"
+    },
+    {
+      "name": "gtopdb_targets",
+      "url": "https://www.guidetopharmacology.org/DATA/targets_and_families.csv",
+      "reason": "HTML_INSTEAD_OF_DATA (HTTP 200)"
+    },
+    {
+      "name": "gtopdb_interactions",
+      "url": "https://www.guidetopharmacology.org/DATA/interactions.csv",
+      "reason": "HTML_INSTEAD_OF_DATA (HTTP 200)"
+    },
+    {
+      "name": "cipa_ic50_data",
+      "url": "https://raw.githubusercontent.com/FDA/CiPA/Model-Validation-2018/AP_simulation/data/drug_IC50.csv",
+      "reason": "curl_rc=22 http=404"
+    },
+    {
+      "name": "mavedb_search_PTEN",
+      "url": "https://api.mavedb.org/api/v1/score-sets/search",
+      "reason": "IncompleteRead(122880 bytes read, 26398 more expected)"
+    }
+  ],
+  "files": [
+    {
+      "file": "b3db_classification.tsv",
+      "bytes": 2635683,
+      "sha256": "47a160aea1551423ead2aab70b301fb1646aea03cf151fd614eb37c78fa55b82"
+    },
+    {
+      "file": "b3db_regression.tsv",
+      "bytes": 378224,
+      "sha256": "1be4e33ab1fa1d99897541b6e0a9a00cd6061cf970a36dc838e640407735eba1"
+    },
+    {
+      "file": "broad_repurposing_drugs.txt",
+      "bytes": 530302,
+      "sha256": "9c3a08b9d4369fe4257dc9aa763d682fc5ef6b7dd0615534bb44f92b48bc287b"
+    },
+    {
+      "file": "broad_repurposing_samples.txt",
+      "bytes": 2459986,
+      "sha256": "3324dfac93d19ceaeafbe7d9e466127709328777cb2f6c5a465740cd327088e9"
+    },
+    {
+      "file": "chembl_cipa_cav12_ic50.json",
+      "bytes": 387819,
+      "sha256": "5419ca237bc3bf4911feb9d181bfe306bffc0a24c12d1314f1cd26d70d22159f"
+    },
+    {
+      "file": "chembl_cipa_herg_ic50.json",
+      "bytes": 375536,
+      "sha256": "47c992395052da8ea710de4cdb7e8e7ecd96464292d814da414e365535ff74e5"
+    },
+    {
+      "file": "chembl_cipa_nav15_ic50.json",
+      "bytes": 366961,
+      "sha256": "16836b7cb191d2f805f45553826e824915450be2623cd48fb19f394b9264a063"
+    },
+    {
+      "file": "chembl_natural_products_p1.json",
+      "bytes": 1059283,
+      "sha256": "054b30fa6c4a3eeb5350d4d6c760d83a4b0d499490702d6f08694e02ca85bfeb"
+    },
+    {
+      "file": "chembl_natural_products_p2.json",
+      "bytes": 1011631,
+      "sha256": "9d63a2352f8cbc9c5ff969e48c9c6accc80c9d759cc061bce07e39a4767129ee"
+    },
+    {
+      "file": "coconut_zenodo_meta.json",
+      "bytes": 8357,
+      "sha256": "4f66441a124dbca55b69087a6bf6a744f2b43558d21609b9d514c96c9fa2bcff"
+    },
+    {
+      "file": "fda_cipa_readme.md",
+      "bytes": 3808,
+      "sha256": "fc54ac50d3632c5072510ee809d4cfd8ec37517fa15eae6b185907193ed90695"
+    },
+    {
+      "file": "hagr_cellage.zip",
+      "bytes": 21540,
+      "sha256": "943506acb3715a8d507459d69bc9a64c3e7863c809c62457171de03dc0062845"
+    },
+    {
+      "file": "hagr_cellage_cellage3.tsv",
+      "bytes": 73627,
+      "sha256": "856dd87f201d8ddad363482ee1d5a374f9d8b0c1662410e60af3298721fa96f7"
+    },
+    {
+      "file": "hagr_drugage.zip",
+      "bytes": 45365,
+      "sha256": "d12f59717de60a207748f53bdbcdb484ed07e30d8608eb8e4a101e2a08d7fa80"
+    },
+    {
+      "file": "hagr_drugage_drugage.csv",
+      "bytes": 313202,
+      "sha256": "7ed9771440fa4e1e30be0d3c8e92d919254b572ab40c81e2440ba78c885401d4"
+    },
+    {
+      "file": "hagr_genage_human.zip",
+      "bytes": 9465,
+      "sha256": "cd4b1d63c9a3fb9574da8453487ad528622b2ae70b6afcde0c8b372b08c52c7b"
+    },
+    {
+      "file": "hagr_genage_human_genage_human.csv",
+      "bytes": 22778,
+      "sha256": "3515935b6c4d40cbccf35e129aa52206cc95c1fe2b426adec784c2e41927174d"
+    },
+    {
+      "file": "hagr_longevity.zip",
+      "bytes": 24769,
+      "sha256": "5226be2961140bf1b7776a23b7eb7aede4c7a5e896f3bc21f33e1ddd30625763"
+    },
+    {
+      "file": "hagr_longevity_longevity.csv",
+      "bytes": 66288,
+      "sha256": "1202393b6bc02c63115ef5b39fb7e438ef7252a9dbaf8721e101a2893abf013c"
+    },
+    {
+      "file": "hariboss_clean_rna_sm.csv",
+      "bytes": 12396,
+      "sha256": "c55ce0cf1455144b3b6a1ac7c5f3156e13bad43981b54d7a6638a58133a039b3"
+    },
+    {
+      "file": "hariboss_zenodo_meta.json",
+      "bytes": 13272,
+      "sha256": "0f004a2c20809a56ac9f44f59c5bc6a9dcc3593729aee36c92650d3aaedfb3dc"
+    },
+    {
+      "file": "lineage_emol10_trace_v2.json",
+      "bytes": 2200,
+      "sha256": "60ea91c7a49319433186912f44bb0a04654815a222ebd6ea4ca408bad873a176"
+    },
+    {
+      "file": "lineage_enter_conjectures_v128_readme.md",
+      "bytes": 67157,
+      "sha256": "4efe7ddd37f27af6d1eab20b90d4bfeb29ab0c6bc0763782a5d244dd6fdd2787"
+    },
+    {
+      "file": "lineage_gnomad_v4.1_canonical_constraint.tsv.gz",
+      "bytes": 3379236,
+      "sha256": "101bdb1aeae62f124b8bf8942a1b9b1a44ae25f4d53856f97d6ffcd0f4f6d73e"
+    },
+    {
+      "file": "lineage_manifest_emol10.json",
+      "bytes": 12025,
+      "sha256": "8cd9b6ddefe871e9a8a3fe9de323a339e02152a2c7f057e8429f42b7a66e4488"
+    },
+    {
+      "file": "lineage_sider_drug_names.tsv",
+      "bytes": 34759,
+      "sha256": "6427a3e3202c71a81dff97092957aacf0700b9c01f34b07e452a1ec47c92b007"
+    },
+    {
+      "file": "lineage_sider_meddra_freq.tsv.gz",
+      "bytes": 2058445,
+      "sha256": "fcdfbf479c6b568dfca557a3eb2cdbe49c4a3291090999c0de0bd7092feaec7f"
+    },
+    {
+      "file": "lotus_processor_datasets.csv",
+      "bytes": 16945,
+      "sha256": "21672c1330e24768b0fcc0f679a13ccaaac99540480afe844961619f5662bd36"
+    },
+    {
+      "file": "lotus_zenodo_meta.json",
+      "bytes": 8367,
+      "sha256": "1da5dc07d1dd509a177546fe9dde4d4d7a4e1207a967a1e1d2db7c8ab1ca1651"
+    },
+    {
+      "file": "mavedb_scores_BRCA1.csv",
+      "bytes": 5336587,
+      "sha256": "c3db0a827c86ad73967258745dd5d5263227a0c1fff62d243de450408962d20e"
+    },
+    {
+      "file": "mavedb_search_BRCA1.json",
+      "bytes": 118282,
+      "sha256": "543e91e06331f28b649ed31e8453f30c14d7b6c6eb113ae79eefacbba5185e4d"
+    },
+    {
+      "file": "mavedb_search_CYP2C9.json",
+      "bytes": 69358,
+      "sha256": "9c9a0ed112a7b4f661bbe1e0a38f39c93c5a87fc307800e1161f3f06d53bae37"
+    },
+    {
+      "file": "mavedb_search_TP53.json",
+      "bytes": 54435,
+      "sha256": "a7c14c886e0bf43b9846e571ff9cbd7c70385b2beafcd3e9aa42311630fb68d4"
+    },
+    {
+      "file": "mavedb_zenodo_meta.json",
+      "bytes": 4396,
+      "sha256": "ae9e60cd30e968c4beb0ac6dedd9cd9ec72b0a90e42ff51a4ad93237abb2275d"
+    },
+    {
+      "file": "orphadata_en_product6_parsed.json",
+      "bytes": 2374,
+      "sha256": "0634c6fc38e12fdf385640b2478f162a745b30899de5517413127ea1760f4e6d"
+    },
+    {
+      "file": "primekg_orig_readme.md",
+      "bytes": 18141,
+      "sha256": "c96ba7391a3ec935d01e757f8ea75ca01d30c1c90accacad930cd6ca51f82378"
+    },
+    {
+      "file": "primekg_plus_readme.md",
+      "bytes": 10735,
+      "sha256": "7d52b7dc65327b40b3d9f9edd40c642fea525827635b044f3c9dca93b318d6e8"
+    },
+    {
+      "file": "primekg_plus_zenodo_meta.json",
+      "bytes": 7013,
+      "sha256": "5347940524138da629cf4624756c650bd320004b9515345f97af8382aa1da70e"
+    },
+    {
+      "file": "proteingym_DMS_indels.csv",
+      "bytes": 44542,
+      "sha256": "09534e16eeeb80ce22243f6cada151db654c7330117f2a97980f6707da87c7cd"
+    },
+    {
+      "file": "proteingym_DMS_substitutions.csv",
+      "bytes": 208734,
+      "sha256": "a8f498011532a74aa9fe556a50555a75e928c5837d19c06a87592ae04049b308"
+    },
+    {
+      "file": "proteingym_zenodo_meta.json",
+      "bytes": 6144,
+      "sha256": "4bfce2955b2cab246714ec2db5e101f72b9aa5843f2f3ca977a6b17f32a30132"
+    },
+    {
+      "file": "rcsb_rna_small_mol.json",
+      "bytes": 7929,
+      "sha256": "6a13f228f2c321a5ea94d227f9d958741ce770594924736d2f87722415affe52"
+    },
+    {
+      "file": "skempi_v2.csv",
+      "bytes": 1602208,
+      "sha256": "76f8e60d09eaa4f05fb265063886859a86895c0b2fb225e31fe82928a883972d"
+    }
+  ]
+}

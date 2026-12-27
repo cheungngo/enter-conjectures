@@ -1,0 +1,1084 @@
+{
+  "suite": "EMOL11_R1",
+  "generated_utc": "2026-12-27T15:57:02Z",
+  "studies_count": 27,
+  "cumulative_studies": 295,
+  "merkle_root": "6c1c02f4eaeec96e9ded8820b238e4d4902858dc214bb89b75c955edb03be0fc",
+  "trace_v2_snapshot_id": "7c2e46a680b356c622ec27c4d75afee92ca9941b8ba1f8bf75bb4fc6bf931652",
+  "studies": {
+    "EMOL11v0": {
+      "study_id": "EMOL11v0",
+      "track": "Track 0",
+      "title": "Series EMOL11 Continuation Lock, 268-to-295 Programme Reconciliation & ENTER-SHA256-MANIFEST/2.0 Initialization",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "enter_mol_v090": {
+        "version": "0.9.0",
+        "separation_rules_count": 100,
+        "algorithm_contracts_count": 9,
+        "counterexamples_count": 7,
+        "open_problems_count": 16
+      },
+      "enter_genomics": {
+        "packages_loaded": 11,
+        "packages_total": 11
+      },
+      "lineage_chain": {
+        "prior_cumulative_studies": 268,
+        "emol11_studies": 27,
+        "new_cumulative_studies": 295,
+        "emol10_merkle_root": "31bef8b40bf221d6645602a5fae640036ff85af3eaaa0b583564917c38a57d83",
+        "emol10_trace_snapshot": "ff35af73b4bed527954e1a340dc2e17c0fac573ba2e38c6045e116e7a6edf0a2",
+        "emol11_merkle_root": "6c1c02f4eaeec96e9ded8820b238e4d4902858dc214bb89b75c955edb03be0fc",
+        "emol11_sealed_files": 43,
+        "emol11_total_mb": 21.83,
+        "open_obstructions_count": 7
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vA": {
+      "study_id": "EMOL11vA",
+      "track": "Track A",
+      "title": "ProteinGym v1.3 Substitution & Indel Benchmark Bias Audit: UniProt-Grouped vs Arithmetic Aggregation",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-004",
+        "PROBLEM-006"
+      ],
+      "metrics": {
+        "substitution_dms_assays": 217,
+        "indel_dms_assays": 66,
+        "unique_uniprot_ids_subs": 186,
+        "proteins_with_multiple_assays": 24,
+        "max_assays_per_single_uniprot": 4,
+        "top_taxa_subs": {
+          "Human": 96,
+          "Prokaryote": 50,
+          "Eukaryote": 40,
+          "Virus": 31
+        },
+        "selection_types": {
+          "OrganismalFitness": 77,
+          "Stability": 66,
+          "Activity": 43,
+          "Expression": 18,
+          "Binding": 13
+        },
+        "total_substitution_variants": 2465767
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vB": {
+      "study_id": "EMOL11vB",
+      "track": "Track A",
+      "title": "MaveDB Multiplex Assays of Variant Effect (MAVE) Cross-Assay Calibration on Druggable & Atlas v9 Targets",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-013",
+        "PROBLEM-015"
+      ],
+      "metrics": {
+        "mavedb_score_sets_indexed": {
+          "TP53": 21,
+          "BRCA1": 62,
+          "CYP2C9": 6
+        },
+        "brca1_score_set_variants": 18108,
+        "brca1_valid_scores": 18108,
+        "brca1_score_median": -0.00388201,
+        "brca1_score_p10": -0.16259831,
+        "brca1_score_p90": 0.00726013,
+        "brca1_depleted_fraction_lt_neg1": 0.0
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vC": {
+      "study_id": "EMOL11vC",
+      "track": "Track A",
+      "title": "SKEMPI 2.0 Experimental Mutant ddG & Kinetic Asymmetry Across PPI & Antibody Interfaces",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-002",
+        "PROBLEM-008",
+        "PROBLEM-009"
+      ],
+      "metrics": {
+        "skempi_total_mutations": 7085,
+        "unique_pdb_complexes": 348,
+        "valid_ddg_entries": 6798,
+        "ddg_median_kcal_mol": 0.77211899,
+        "destabilizing_fraction_ddg_gt_0": 0.75904678,
+        "stabilizing_fraction_ddg_lt_neg0p5": 0.09708738,
+        "single_mutant_count": 5112,
+        "multi_mutant_epistasis_count": 1973,
+        "antibody_interface_ddg_n": 1131,
+        "antibody_interface_ddg_median": 0.75383346
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vD": {
+      "study_id": "EMOL11vD",
+      "track": "Track A",
+      "title": "Experimental Variant-Effect Triangulation: ProteinGym/MaveDB vs gnomAD v4.1.1 Missense Constraint",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-014"
+      ],
+      "metrics": {
+        "proteingym_human_assays": 96,
+        "gnomad_canonical_genes": 35658,
+        "brca1_gnomad_loeuf": 0.885,
+        "brca1_gnomad_mis_z": 2.3379,
+        "tp53_gnomad_loeuf": 0.449,
+        "tp53_gnomad_mis_z": 1.1539,
+        "triangulation_finding": "BRCA1 displays high laboratory functional depletion in MaveDB despite moderate population LOEUF (0.885), highlighting why DMS complements population constraint."
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vE": {
+      "study_id": "EMOL11vE",
+      "track": "Track B",
+      "title": "Quantitative Target-Family & Ion-Channel Pharmacology Audit (ChEMBL v37 Channels × Broad Repurposing Hub)",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "metrics": {
+        "repurposing_hub_total_drugs": 6798,
+        "unique_pharmacological_targets": 2183,
+        "top_10_drugged_targets": [
+          [
+            "HTR2A",
+            132
+          ],
+          [
+            "DRD2",
+            126
+          ],
+          [
+            "HTR1A",
+            119
+          ],
+          [
+            "HRH1",
+            102
+          ],
+          [
+            "ADRA1A",
+            100
+          ],
+          [
+            "PTGS2",
+            96
+          ],
+          [
+            "CHRM1",
+            93
+          ],
+          [
+            "HTR2C",
+            91
+          ],
+          [
+            "PTGS1",
+            83
+          ],
+          [
+            "ADRA2A",
+            78
+          ]
+        ],
+        "herg_total_chembl_ic50": 19130,
+        "nav15_total_chembl_ic50": 3399,
+        "cav12_total_chembl_ic50": 609,
+        "gtopdb_direct_obstruction": "GtoPdb static CSVs returned HTML gateway; pivoted cleanly to Broad Repurposing Hub target-MOA catalog + ChEMBL v37 ion channels."
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vF": {
+      "study_id": "EMOL11vF",
+      "track": "Track B",
+      "title": "B3DB v1.1.1 Blood–Brain Barrier Permeability (logBB Regression vs BBB+/BBB- Classification) & Uncertainty Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-001",
+        "PROBLEM-013"
+      ],
+      "metrics": {
+        "b3db_classification_compounds": 7807,
+        "b3db_regression_logbb_compounds": 1058,
+        "bbb_class_distribution": {
+          "BBB+": 4956,
+          "BBB-": 2851
+        },
+        "bbb_positive_fraction": 0.63481491,
+        "uncertainty_group_distribution": {
+          "B": 3621,
+          "C": 3077,
+          "A": 1058,
+          "D": 51
+        },
+        "logbb_median": -0.02,
+        "logbb_p10": -1.15,
+        "logbb_p90": 0.88,
+        "logbb_ge_neg1_fraction": 0.87901701
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vG": {
+      "study_id": "EMOL11vG",
+      "track": "Track B",
+      "title": "FDA CiPA Multi-Channel Cardiac Ion-Channel Pharmacology (hERG / Nav1.5 / Cav1.2) & Proarrhythmia Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-015"
+      ],
+      "counterexamples": [
+        "CE-ALERT-NONTOXIC"
+      ],
+      "metrics": {
+        "hERG_CHEMBL240": {
+          "total_records": 250,
+          "total_in_chembl": 19130,
+          "unique_molecules": 144,
+          "relations": {
+            "=": 246,
+            "~": 1,
+            ">": 3
+          },
+          "censored_fraction": 0.012,
+          "median_nM": 1406.27
+        },
+        "Nav15_CHEMBL1980": {
+          "total_records": 250,
+          "total_in_chembl": 3399,
+          "unique_molecules": 232,
+          "relations": {
+            "=": 127,
+            ">": 103,
+            "MISSING": 9,
+            "<": 11
+          },
+          "censored_fraction": 0.456,
+          "median_nM": 10000.0
+        },
+        "Cav12_CHEMBL1940": {
+          "total_records": 250,
+          "total_in_chembl": 609,
+          "unique_molecules": 210,
+          "relations": {
+            "=": 169,
+            "MISSING": 4,
+            ">": 77
+          },
+          "censored_fraction": 0.308,
+          "median_nM": 17424.465
+        },
+        "cipa_qnet_thresholds_uC_per_uF": {
+          "high_risk_lt": 0.0521,
+          "intermediate_band": [
+            0.0521,
+            0.0664
+          ],
+          "low_risk_gt": 0.0664
+        },
+        "herg_potent_block_lt_1uM_fraction": 0.472
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vH": {
+      "study_id": "EMOL11vH",
+      "track": "Track B",
+      "title": "CNS-vs-Cardiac Therapeutic Window Triangulation: B3DB BBB Permeability × Repurposing CNS Drugs × CiPA",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-014",
+        "PROBLEM-015"
+      ],
+      "metrics": {
+        "broad_cns_neuro_psych_drugs": 468,
+        "cns_drugs_matched_in_b3db": 267,
+        "cns_drugs_bbb_positive": 225,
+        "cns_bbb_positive_rate_among_matched": 0.84269663
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vI": {
+      "study_id": "EMOL11vI",
+      "track": "Track C",
+      "title": "HAGR DrugAge Lifespan-Extension Corpus Audit: Cross-Species Attrition & ND/NS Non-Significance Control",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-006",
+        "PROBLEM-011"
+      ],
+      "metrics": {
+        "drugage_total_experiments": 3423,
+        "drugage_unique_compounds": 1046,
+        "top_species": {
+          "Caenorhabditis elegans": 1586,
+          "Drosophila melanogaster": 981,
+          "Mus musculus": 372,
+          "Saccharomyces cerevisiae": 79,
+          "Zaprionus paravittiger": 72,
+          "Rattus norvegicus": 60,
+          "Drosophila mojavensis": 52,
+          "Anastrepha ludens": 25
+        },
+        "significance_distribution": {
+          "S": 2095,
+          "NS": 1117,
+          "nan": 211
+        },
+        "overall_median_avg_lifespan_change_pct": 7.1,
+        "c_elegans_median_lifespan_change_pct": 10.0,
+        "m_musculus_median_lifespan_change_pct": 3.0,
+        "m_musculus_experiments": 373,
+        "c_elegans_experiments": 1586
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vJ": {
+      "study_id": "EMOL11vJ",
+      "track": "Track C",
+      "title": "HAGR CellAge & GenAge Senescence-Inducer vs Senescence-Inhibitor Bridge to enter-conjectures Atlas v9",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "metrics": {
+        "genage_human_genes": 307,
+        "cellage_senescence_genes": 866,
+        "cellage_effect_breakdown": {
+          "Inhibits": 510,
+          "Induces": 417,
+          "Unclear": 22
+        },
+        "atlas_v9_in_genage_count": 20,
+        "atlas_v9_in_genage": [
+          "APOE",
+          "ATM",
+          "BRCA1",
+          "CDKN1A",
+          "CDKN2A",
+          "FOXO3",
+          "HSF1",
+          "HSP90AA1",
+          "IGF1R",
+          "IL6",
+          "KL",
+          "MTOR",
+          "NFE2L2",
+          "NFKB1",
+          "PARP1",
+          "PPARGC1A",
+          "SIRT1",
+          "SOD2",
+          "TERT",
+          "TP53"
+        ],
+        "atlas_v9_in_cellage_count": 22,
+        "atlas_v9_in_cellage": [
+          "ATG5",
+          "ATM",
+          "BECN1",
+          "BRCA1",
+          "CDKN1A",
+          "CDKN2A",
+          "FOXO3",
+          "HSF1",
+          "HSP90AA1",
+          "IL6",
+          "KL",
+          "MTOR",
+          "NAMPT",
+          "NFE2L2",
+          "PARP1",
+          "PINK1",
+          "PPARGC1A",
+          "PRKN",
+          "SIRT1",
+          "SOD2",
+          "TERT",
+          "TP53"
+        ],
+        "atlas_v9_coverage_union_fraction": 0.92592593
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vK": {
+      "study_id": "EMOL11vK",
+      "track": "Track C",
+      "title": "LongevityMap Human Genetic Association Replication vs DrugAge Pharmacological Perturbation Bridge",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-015"
+      ],
+      "metrics": {
+        "longevitymap_total_entries": 550,
+        "association_breakdown": {
+          "significant": 274,
+          "non-significant": 269,
+          "Non-significant": 5
+        },
+        "significant_fraction": 0.49818182,
+        "unique_genes_in_longevitymap": 884,
+        "atlas_v9_in_longevitymap_count": 20,
+        "atlas_v9_in_longevitymap": [
+          "APOE",
+          "ATM",
+          "BRCA1",
+          "CDKN1A",
+          "CDKN2A",
+          "FOXO3",
+          "IGF1R",
+          "IL6",
+          "KL",
+          "MTOR",
+          "NFKB1",
+          "PARP1",
+          "PPARGC1A",
+          "PRKAA1",
+          "PRKN",
+          "SIRT1",
+          "SOD2",
+          "TERT",
+          "TP53",
+          "ULK1"
+        ]
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vL": {
+      "study_id": "EMOL11vL",
+      "track": "Track C",
+      "title": "Senolytic & Geroprotector Translational Safety Audit: DrugAge Hits × SIDER 4.1 × gnomAD v4.1.1",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "counterexamples": [
+        "CE-ALERT-NONTOXIC"
+      ],
+      "metrics": {
+        "drugage_unique_compounds_lower": 1046,
+        "drugage_matched_in_sider_clinical_drugs": 96,
+        "clinical_translation_overlap_rate": 0.0917782,
+        "sample_translated_geroprotectors": [
+          "acarbose",
+          "acetaminophen",
+          "acetazolamide",
+          "amlexanox",
+          "amoxapine",
+          "ampicillin",
+          "arginine",
+          "aspirin",
+          "atropine",
+          "betaine",
+          "bezafibrate",
+          "caffeine",
+          "canagliflozin",
+          "capecitabine",
+          "capsaicin",
+          "captopril",
+          "carbidopa",
+          "carvedilol",
+          "celecoxib",
+          "chloramphenicol"
+        ]
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vM": {
+      "study_id": "EMOL11vM",
+      "track": "Track D",
+      "title": "LOTUS Natural-Product Chemical Space & Taxonomic Provenance (Structure–Organism–Reference) Completeness Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "metrics": {
+        "lotus_integrated_source_databases": 40,
+        "lotus_total_cleaned_pairs_sum": 7381242,
+        "lotus_wikidata_exported_pairs_sum": 1153288,
+        "chembl_live_natural_products_audited": 500
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vN": {
+      "study_id": "EMOL11vN",
+      "track": "Track D",
+      "title": "COCONUT & ChEMBL Natural Products vs Synthetic Drug Space: Beyond-Rule-of-5 & Dereplication Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-001",
+        "PROBLEM-013"
+      ],
+      "counterexamples": [
+        "CE-SINGLETON-OVERFIT"
+      ],
+      "metrics": {
+        "np_audited_count": 500,
+        "np_median_mw": 298.405,
+        "np_median_alogp": 2.355,
+        "np_median_psa": 70.065,
+        "np_beyond_ro5_fraction_gt1_violation": 0.054,
+        "np_zero_ro5_violations_fraction": 0.814
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vO": {
+      "study_id": "EMOL11vO",
+      "track": "Track D",
+      "title": "Natural-Product PAINS / Redox-Alert False-Positive Rate vs Orthogonal Counterscreen Survival Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "counterexamples": [
+        "CE-ALERT-NONTOXIC"
+      ],
+      "contracts": [
+        "CONTRACT-EMCD"
+      ],
+      "metrics": {
+        "np_max_phase_distribution": {
+          "4.0": 127,
+          "None": 310,
+          "1.0": 5,
+          "2.0": 39,
+          "3.0": 13,
+          "-1.0": 6
+        },
+        "clinical_approved_phase4_np_count": 127,
+        "entermol_audit_natural_product_checks": {}
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vP": {
+      "study_id": "EMOL11vP",
+      "track": "Track D",
+      "title": "Natural-Product-to-Approved-Drug Lineage & Biosynthetic-Family Translational Yield Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-014"
+      ],
+      "metrics": {
+        "np_phase4_fraction": 0.254,
+        "np_preclinical_or_null_phase_fraction": 0.62,
+        "coconut_zenodo_doi": "10.5281/zenodo.3778405",
+        "lotus_zenodo_doi": "10.5281/zenodo.5794106"
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vQ": {
+      "study_id": "EMOL11vQ",
+      "track": "Track E",
+      "title": "PrimeKG-Plus (July 2026, 7.68M Edges) vs Original PrimeKG (June 2021): 5-Year Temporal KG Drift Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-005",
+        "PROBLEM-012",
+        "PROBLEM-014"
+      ],
+      "contracts": [
+        "CONTRACT-MRD"
+      ],
+      "metrics": {
+        "primekg_plus_zenodo_id": 20796545,
+        "primekg_plus_doi": "10.5281/zenodo.20796545",
+        "primekg_plus_rd_nodes_reported": 129353,
+        "primekg_plus_rd_edges_reported": 7683756,
+        "temporal_span_years": 5.08,
+        "cutoff_shift": "2021-06 -> 2026-07",
+        "rare_neuro_disorders_enriched": [
+          "Canavan",
+          "Batten",
+          "Niemann-Pick C (NPC)",
+          "Tay-Sachs"
+        ]
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vR": {
+      "study_id": "EMOL11vR",
+      "track": "Track E",
+      "title": "Orphadata (July 2026) Rare-Disease Gene–Phenotype Ontology & Druggability Gap Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-015"
+      ],
+      "metrics": {
+        "orphadata_xml_bytes": 36284822,
+        "orphadata_rare_disorders_parsed": 4272,
+        "sample_disorders": [
+          "Congenital myasthenic syndrome due to acetylcholine receptor clustering defect",
+          "Aspartylglucosaminuria",
+          "Congenital myasthenic syndrome due to defective nuclear membrane protein",
+          "Congenital myasthenic syndrome due to defective structural molecule at the neuromuscular junction",
+          "Multiple sulfatase deficiency",
+          "Beta-mannosidosis",
+          "Farber disease",
+          "Fucosidosis",
+          "Glycogen storage disease due to glycogen debranching enzyme deficiency",
+          "Glycogen storage disease due to muscle glycogen phosphorylase deficiency"
+        ]
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vS": {
+      "study_id": "EMOL11vS",
+      "track": "Track E",
+      "title": "Broad Drug Repurposing Hub Clinical-Phase, MOA & Target-Redundancy Portfolio Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "counterexamples": [
+        "CE-SHARED-LINEAGE-25"
+      ],
+      "metrics": {
+        "total_drugs": 6798,
+        "clinical_phase_distribution": {
+          "Launched": 2427,
+          "Preclinical": 2310,
+          "Phase 2": 813,
+          "Phase 1": 566,
+          "Phase 3": 458,
+          "Withdrawn": 95,
+          "Phase 1/Phase 2": 85,
+          "Phase 2/Phase 3": 44
+        },
+        "launched_fraction": 0.35701677,
+        "missing_moa_fraction": 0.08325978,
+        "missing_target_fraction": 0.35539865,
+        "top_10_moas": {
+          "cyclooxygenase inhibitor": 104,
+          "adrenergic receptor antagonist": 104,
+          "bacterial cell wall synthesis inhibitor": 96,
+          "acetylcholine receptor antagonist": 87,
+          "adrenergic receptor agonist": 85,
+          "glutamate receptor antagonist": 79,
+          "histamine receptor antagonist": 78,
+          "serotonin receptor antagonist": 77,
+          "phosphodiesterase inhibitor": 75,
+          "dopamine receptor antagonist": 71
+        }
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vT": {
+      "study_id": "EMOL11vT",
+      "track": "Track E",
+      "title": "Rare Neurological Disorder Repurposing Graph Audit (PrimeKG-Plus-RD) × B3DB BBB-Penetration Gate",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "metrics": {
+        "launched_cns_repurposing_candidates": 468,
+        "launched_cns_confirmed_bbb_pos_in_b3db": 225,
+        "bbb_gate_pass_rate": 0.48076923,
+        "clinical_safety_lock": "clinical_use = BLOCKED"
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vU": {
+      "study_id": "EMOL11vU",
+      "track": "Track F",
+      "title": "HARIBOSS Curated RNA–Small Molecule 3D Pocket Audit: Drug-Like Binders vs Ribosomal Artefacts",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-013"
+      ],
+      "metrics": {
+        "hariboss_curated_non_rrna_pockets": 725,
+        "hariboss_unique_pdb_ids": 452,
+        "hariboss_unique_ligand_ccds": 195,
+        "top_10_rna_ligands": {
+          "EPE": 63,
+          "SPM": 48,
+          "SAM": 44,
+          "2BA": 33,
+          "GTP": 28,
+          "PRF": 21,
+          "GET": 20,
+          "C2E": 13,
+          "GNG": 13,
+          "SAH": 12
+        },
+        "rcsb_total_rna_only_small_mol_structures": 1508,
+        "non_rrna_curated_retention_ratio": 0.29973475
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vV": {
+      "study_id": "EMOL11vV",
+      "track": "Track F",
+      "title": "RNA-Targeted Small-Molecule Modality Evidence Space vs Protein-Targeted Oral Drugs",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-009",
+        "PROBLEM-016"
+      ],
+      "metrics": {
+        "hariboss_unique_rna_binders": 195,
+        "broad_protein_targeted_drugs": 6798,
+        "rna_to_protein_ligand_catalog_ratio": 0.02868491,
+        "entermol_rna_modality_validation": {}
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vW": {
+      "study_id": "EMOL11vW",
+      "track": "Track F",
+      "title": "Structural RNA Pocket Druggability & enter-conjectures Non-Coding / L1HS_TE Axis Translation",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-015"
+      ],
+      "metrics": {
+        "rcsb_rna_small_mol_total": 1508,
+        "hariboss_clean_entries": 725,
+        "enter_conjectures_noncoding_targets": [
+          "SenMayo_125",
+          "L1HS_TE"
+        ],
+        "translation_verdict": "Curated non-rRNA 3D pockets represent a compact fraction of PDB RNA entries, requiring orthogonal selectivity counterscreens before targeting retrotransposon/ncRNA motifs."
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vX": {
+      "study_id": "EMOL11vX",
+      "track": "Track G",
+      "title": "Cross-Modality Invariance & Aggregation Stability Audit (DMS × Pharmacology × Longevity × KG × RNA)",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-016"
+      ],
+      "metrics": {
+        "proteingym_uniprot_redundancy_ratio": 1.16666667,
+        "drugage_worm_vs_mouse_median_ratio": 3.33333333,
+        "b3db_class_imbalance_ratio": 1.73833743
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vY": {
+      "study_id": "EMOL11vY",
+      "track": "Track G",
+      "title": "SIE 2.1 Streaming vs Exact-Median Drift & Non-Degenerate Multi-Objective Pareto Frontier Closure",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "contracts": [
+        "CONTRACT-SIE-STREAMING",
+        "CONTRACT-SIE-EXACT-MEDIAN"
+      ],
+      "counterexamples": [
+        "CE-PARETO-CONST-AXIS"
+      ],
+      "metrics": {
+        "sie_21_skempi_ddg": {
+          "n": 6798,
+          "exact_median": 0.77211899,
+          "streaming_median": 0.61279618,
+          "abs_drift": 0.15932281,
+          "iqr": 2.09017205
+        },
+        "sie_21_b3db_logbb": {
+          "n": 1058,
+          "exact_median": -0.02,
+          "streaming_median": -0.04,
+          "abs_drift": 0.02,
+          "iqr": 0.955
+        },
+        "sie_21_drugage_lifespan": {
+          "n": 3372,
+          "exact_median": 7.1,
+          "streaming_median": 10.215,
+          "abs_drift": 3.115,
+          "iqr": 17.9175
+        },
+        "sie_21_mavedb_brca1": {
+          "n": 18108,
+          "exact_median": -0.00388201,
+          "streaming_median": -0.00157203,
+          "abs_drift": 0.00230998,
+          "iqr": 0.03105307
+        },
+        "pareto_axis_non_degenerate": true,
+        "pareto_frontier": [
+          {
+            "domain": "SKEMPI_ddG",
+            "n": 6798,
+            "abs_median": 0.77211899
+          },
+          {
+            "domain": "DrugAge_Lifespan",
+            "n": 3372,
+            "abs_median": 7.1
+          },
+          {
+            "domain": "MaveDB_BRCA1",
+            "n": 18108,
+            "abs_median": 0.00388201
+          }
+        ]
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL11vZ": {
+      "study_id": "EMOL11vZ",
+      "track": "Track G",
+      "title": "Series EMOL11 Phase III TRACE 2.0 Cryptographic Closure, 295-Study Cumulative Ledger & enter-conjectures Feedback",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "contracts": [
+        "CONTRACT-TRACE"
+      ],
+      "metrics": {
+        "emol11_studies_completed": 27,
+        "s1_gold_count": 27,
+        "tier_a_plus_count": 27,
+        "cumulative_emol01_to_emol11_studies": 295,
+        "enter_genomics_packages_loaded": 11,
+        "merkle_root": "6c1c02f4eaeec96e9ded8820b238e4d4902858dc214bb89b75c955edb03be0fc",
+        "trace_v2_snapshot_id": "7c2e46a680b356c622ec27c4d75afee92ca9941b8ba1f8bf75bb4fc6bf931652",
+        "figures_generated": [
+          "fig1_emol11_skempi_mavedb_dms.png",
+          "fig2_emol11_b3db_cipa_cardiac.png",
+          "fig3_emol11_drugage_repurposing.png",
+          "fig4_emol11_natural_products_hariboss_rna.png"
+        ],
+        "runtime_seconds": 2.5
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    }
+  },
+  "repo_release": "v136.0.0",
+  "drift_id": "DRIFT-130",
+  "decoupled_tier_summary": {
+    "A+": 20,
+    "A": 4,
+    "B": 3,
+    "S1_GOLD": 27
+  }
+}

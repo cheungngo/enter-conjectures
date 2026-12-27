@@ -1,0 +1,83 @@
+{
+  "study_id": "EMOL11vG",
+  "track": "Track B",
+  "title": "FDA CiPA Multi-Channel Cardiac Ion-Channel Pharmacology (hERG / Nav1.5 / Cav1.2) & Proarrhythmia Audit",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "open_problems": [
+    "PROBLEM-015"
+  ],
+  "counterexamples": [
+    "CE-ALERT-NONTOXIC"
+  ],
+  "metrics": {
+    "hERG_CHEMBL240": {
+      "total_records": 250,
+      "total_in_chembl": 19130,
+      "unique_molecules": 144,
+      "relations": {
+        "=": 246,
+        "~": 1,
+        ">": 3
+      },
+      "censored_fraction": 0.012,
+      "median_nM": 1406.27
+    },
+    "Nav15_CHEMBL1980": {
+      "total_records": 250,
+      "total_in_chembl": 3399,
+      "unique_molecules": 232,
+      "relations": {
+        "=": 127,
+        ">": 103,
+        "MISSING": 9,
+        "<": 11
+      },
+      "censored_fraction": 0.456,
+      "median_nM": 10000.0
+    },
+    "Cav12_CHEMBL1940": {
+      "total_records": 250,
+      "total_in_chembl": 609,
+      "unique_molecules": 210,
+      "relations": {
+        "=": 169,
+        "MISSING": 4,
+        ">": 77
+      },
+      "censored_fraction": 0.308,
+      "median_nM": 17424.465
+    },
+    "cipa_qnet_thresholds_uC_per_uF": {
+      "high_risk_lt": 0.0521,
+      "intermediate_band": [
+        0.0521,
+        0.0664
+      ],
+      "low_risk_gt": 0.0664
+    },
+    "herg_potent_block_lt_1uM_fraction": 0.472
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "B",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-130",
+    "repo_release": "v136.0.0",
+    "grader_version": "2.120.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "B",
+    "basis": "Capped at Tier B under DRIFT-130: FDA CiPA legacy branch CSV returned HTTP 404 open_obstruction; cardiac safety audit anchored to ChEMBL v37 hERG/Nav1.5/Cav1.2 IC50s + published CiPA q_net thresholds.",
+    "baseline_reconciled_from": "v128.0.0",
+    "baseline_reconciled_to": "v136.0.0 (3,506 studies / 133 suites)"
+  }
+}
