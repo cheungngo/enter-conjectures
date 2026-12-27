@@ -1,0 +1,146 @@
+{
+  "study_id": "EMOL10vD",
+  "track": "Track A",
+  "title": "ATLAS MD & AlphaFold DB v9 pLDDT Conformational Flexibility Calibration on Atlas v9 Targets",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "open_problems": [
+    "PROBLEM-007",
+    "PROBLEM-008"
+  ],
+  "contracts": [
+    "CONTRACT-EMCE"
+  ],
+  "metrics": {
+    "atlas_v9_targets_profiled": 10,
+    "mean_global_plddt": 70.919,
+    "min_global_plddt": 50.66,
+    "max_global_plddt": 93.19,
+    "mean_disordered_fraction_lt50": 0.318,
+    "atlas_md_portal_sealed_bytes": 164593,
+    "target_profiles": {
+      "APOE": {
+        "uniprot": "P02649",
+        "global_plddt": 75.5,
+        "frac_very_high_gt90": 0.319,
+        "frac_confident_70_90": 0.42,
+        "frac_low_50_70": 0.101,
+        "frac_very_low_lt50": 0.161,
+        "seq_length": 317,
+        "latest_version": 6
+      },
+      "FOXO3": {
+        "uniprot": "O43524",
+        "global_plddt": 50.66,
+        "frac_very_high_gt90": 0.092,
+        "frac_confident_70_90": 0.042,
+        "frac_low_50_70": 0.175,
+        "frac_very_low_lt50": 0.691,
+        "seq_length": 673,
+        "latest_version": 6
+      },
+      "IL6": {
+        "uniprot": "P05231",
+        "global_plddt": 85.31,
+        "frac_very_high_gt90": 0.651,
+        "frac_confident_70_90": 0.132,
+        "frac_low_50_70": 0.179,
+        "frac_very_low_lt50": 0.038,
+        "seq_length": 212,
+        "latest_version": 6
+      },
+      "MTOR": {
+        "uniprot": "P42345",
+        "global_plddt": 78.0,
+        "frac_very_high_gt90": 0.107,
+        "frac_confident_70_90": 0.715,
+        "frac_low_50_70": 0.08,
+        "frac_very_low_lt50": 0.098,
+        "seq_length": 2549,
+        "latest_version": 6
+      },
+      "NFE2L2": {
+        "uniprot": "Q16236",
+        "global_plddt": 60.53,
+        "frac_very_high_gt90": 0.213,
+        "frac_confident_70_90": 0.175,
+        "frac_low_50_70": 0.129,
+        "frac_very_low_lt50": 0.483,
+        "seq_length": 605,
+        "latest_version": 6
+      },
+      "NFKB1": {
+        "uniprot": "P19838",
+        "global_plddt": 73.19,
+        "frac_very_high_gt90": 0.44,
+        "frac_confident_70_90": 0.241,
+        "frac_low_50_70": 0.043,
+        "frac_very_low_lt50": 0.276,
+        "seq_length": 968,
+        "latest_version": 6
+      },
+      "PPARGC1A": {
+        "uniprot": "Q9UBK2",
+        "global_plddt": 52.75,
+        "frac_very_high_gt90": 0.08,
+        "frac_confident_70_90": 0.129,
+        "frac_low_50_70": 0.172,
+        "frac_very_low_lt50": 0.619,
+        "seq_length": 798,
+        "latest_version": 6
+      },
+      "SIRT1": {
+        "uniprot": "Q96EB6",
+        "global_plddt": 65.0,
+        "frac_very_high_gt90": 0.369,
+        "frac_confident_70_90": 0.13,
+        "frac_low_50_70": 0.035,
+        "frac_very_low_lt50": 0.466,
+        "seq_length": 747,
+        "latest_version": 6
+      },
+      "SOD2": {
+        "uniprot": "P04179",
+        "global_plddt": 93.19,
+        "frac_very_high_gt90": 0.883,
+        "frac_confident_70_90": 0.014,
+        "frac_low_50_70": 0.054,
+        "frac_very_low_lt50": 0.05,
+        "seq_length": 222,
+        "latest_version": 6
+      },
+      "TP53": {
+        "uniprot": "P04637",
+        "global_plddt": 75.06,
+        "frac_very_high_gt90": 0.527,
+        "frac_confident_70_90": 0.071,
+        "frac_low_50_70": 0.104,
+        "frac_very_low_lt50": 0.298,
+        "seq_length": 393,
+        "latest_version": 6
+      }
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "B",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-128",
+    "repo_release": "v134.0.0",
+    "grader_version": "2.118.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "B",
+    "basis": "Capped at Tier B under DRIFT-128: HuggingFace ATLAS MD sample HTTP 401 open_obstruction; conformational audit bounded to AlphaFold DB v9 pLDDT on 10 Atlas v9 targets + portal seal.",
+    "baseline_reconciled_from": "v128.0.0 (3,232 studies / 111 suites)",
+    "baseline_reconciled_to": "v134.0.0 (3,423 studies / 124 suites)"
+  }
+}

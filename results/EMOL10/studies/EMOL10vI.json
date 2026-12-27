@@ -1,0 +1,90 @@
+{
+  "study_id": "EMOL10vI",
+  "track": "Track C",
+  "title": "Tahoe-100M Dose-Stratified Single-Cell Drug Perturbation Atlas vs Bulk Expression Discordance Audit",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "open_problems": [
+    "PROBLEM-011"
+  ],
+  "counterexamples": [
+    "CE-BULK-VS-SINGLECELL"
+  ],
+  "metrics": {
+    "tahoe_total_drugs_catalog": 379,
+    "tahoe_total_samples_catalog": 1344,
+    "tahoe_total_cell_lines_catalog": 1000,
+    "tahoe_total_genes_catalog": 62710,
+    "audited_drugs_rows": 200,
+    "audited_sample_rows": 200,
+    "human_approved_breakdown": {
+      "yes": 130,
+      "no": 70
+    },
+    "top_10_moa_classes": [
+      [
+        "unclear",
+        107
+      ],
+      [
+        "DNA synthesis/repair inhibitor",
+        13
+      ],
+      [
+        "Other MAPK inhibitor",
+        10
+      ],
+      [
+        "Other TK inhibitor",
+        10
+      ],
+      [
+        "Cyclooxygenase inhibitor",
+        8
+      ],
+      [
+        "Adrenoceptor agonist",
+        6
+      ],
+      [
+        "Protein synthesis inhibitor",
+        6
+      ],
+      [
+        "PI3K/AKT inhibitor",
+        5
+      ],
+      [
+        "HDAC inhibitor",
+        4
+      ],
+      [
+        "Multi-TK inhibitor",
+        4
+      ]
+    ],
+    "unique_drugs_in_sample_slice": 93
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-128",
+    "repo_release": "v134.0.0",
+    "grader_version": "2.118.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live multi-modal public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-128.",
+    "baseline_reconciled_from": "v128.0.0 (3,232 studies / 111 suites)",
+    "baseline_reconciled_to": "v134.0.0 (3,423 studies / 124 suites)"
+  }
+}

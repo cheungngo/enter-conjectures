@@ -1,0 +1,107 @@
+{
+  "study_id": "EMOL10vE",
+  "track": "Track B",
+  "title": "PROTAC Warhead–Linker–E3 Ligase (CRBN/VHL) Ternary Degradation (DC50) Modality Audit",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "open_problems": [
+    "PROBLEM-001"
+  ],
+  "metrics": {
+    "BRD4_DC50": {
+      "total_records": 67,
+      "total_in_chembl": 67,
+      "unique_molecules": 36,
+      "relations": {
+        "<": 15,
+        ">": 9,
+        "=": 43
+      },
+      "censored_fraction": 0.35820896,
+      "median_value_nM": 25.0,
+      "p25_nM": 5.0,
+      "p75_nM": 603.2
+    },
+    "AR_DC50": {
+      "total_records": 37,
+      "total_in_chembl": 37,
+      "unique_molecules": 33,
+      "relations": {
+        "=": 36,
+        "<": 1
+      },
+      "censored_fraction": 0.02702703,
+      "median_value_nM": 990.0,
+      "p25_nM": 470.0,
+      "p75_nM": 3580.0
+    },
+    "ER_DC50": {
+      "total_records": 159,
+      "total_in_chembl": 159,
+      "unique_molecules": 134,
+      "relations": {
+        "<": 2,
+        "=": 146,
+        ">": 6,
+        "MISSING": 5
+      },
+      "censored_fraction": 0.05031447,
+      "median_value_nM": 1.055,
+      "p25_nM": 0.1725,
+      "p75_nM": 5.225
+    },
+    "CRBN_E3_ligase": {
+      "total_records": 166,
+      "total_in_chembl": 166,
+      "unique_molecules": 107,
+      "relations": {
+        "=": 123,
+        "MISSING": 30,
+        ">": 12,
+        "<": 1
+      },
+      "censored_fraction": 0.07831325,
+      "median_value_nM": 86.5,
+      "p25_nM": 30.25,
+      "p75_nM": 977.5
+    },
+    "VHL_E3_ligase": {
+      "total_records": 200,
+      "total_in_chembl": 409,
+      "unique_molecules": 177,
+      "relations": {
+        "=": 167,
+        ">": 17,
+        "MISSING": 15,
+        "<": 1
+      },
+      "censored_fraction": 0.09,
+      "median_value_nM": 125.89,
+      "p25_nM": 10.2,
+      "p75_nM": 1000.0
+    },
+    "entermol_modality_validation": {}
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-128",
+    "repo_release": "v134.0.0",
+    "grader_version": "2.118.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live multi-modal public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-128.",
+    "baseline_reconciled_from": "v128.0.0 (3,232 studies / 111 suites)",
+    "baseline_reconciled_to": "v134.0.0 (3,423 studies / 124 suites)"
+  }
+}

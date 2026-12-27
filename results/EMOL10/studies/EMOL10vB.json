@@ -1,0 +1,152 @@
+{
+  "study_id": "EMOL10vB",
+  "track": "Track A",
+  "title": "PoseBusters Physical Validity, Stereochemical Fidelity & Steric-Clash Audit vs RMSD Calibration",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "open_problems": [
+    "PROBLEM-002"
+  ],
+  "contracts": [
+    "CONTRACT-EMOC"
+  ],
+  "metrics": {
+    "total_pose_evaluations": 7695,
+    "unique_pdb_ids": 513,
+    "datasets": {
+      "posebuster": 6420,
+      "astex": 1275
+    },
+    "rmsd_column": "rmsd_within_threshold",
+    "physical_check_columns_count": 18,
+    "method_breakdown": {
+      "crystal_structures (none)": {
+        "n_poses": 513,
+        "rmsd_le_2A_rate": 1.0,
+        "pb_all_valid_rate": 0.99220273,
+        "rmsd_le_2A_and_pb_valid_rate": 0.99220273,
+        "validity_gap": 0.00779727
+      },
+      "deepdock (energy minimization)": {
+        "n_poses": 513,
+        "rmsd_le_2A_rate": 0.9785575,
+        "pb_all_valid_rate": 0.0,
+        "rmsd_le_2A_and_pb_valid_rate": 0.0,
+        "validity_gap": 0.9785575
+      },
+      "deepdock (none)": {
+        "n_poses": 513,
+        "rmsd_le_2A_rate": 0.99610136,
+        "pb_all_valid_rate": 0.09161793,
+        "rmsd_le_2A_and_pb_valid_rate": 0.09161793,
+        "validity_gap": 0.90448343
+      },
+      "diffdock (energy minimization)": {
+        "n_poses": 513,
+        "rmsd_le_2A_rate": 0.9785575,
+        "pb_all_valid_rate": 0.0,
+        "rmsd_le_2A_and_pb_valid_rate": 0.0,
+        "validity_gap": 0.9785575
+      },
+      "diffdock (none)": {
+        "n_poses": 513,
+        "rmsd_le_2A_rate": 0.99610136,
+        "pb_all_valid_rate": 0.29239766,
+        "rmsd_le_2A_and_pb_valid_rate": 0.29239766,
+        "validity_gap": 0.7037037
+      },
+      "equibind (energy minimization)": {
+        "n_poses": 513,
+        "rmsd_le_2A_rate": 0.97660819,
+        "pb_all_valid_rate": 0.0,
+        "rmsd_le_2A_and_pb_valid_rate": 0.0,
+        "validity_gap": 0.97660819
+      },
+      "equibind (none)": {
+        "n_poses": 513,
+        "rmsd_le_2A_rate": 0.99610136,
+        "pb_all_valid_rate": 0.01559454,
+        "rmsd_le_2A_and_pb_valid_rate": 0.01559454,
+        "validity_gap": 0.98050682
+      },
+      "gold (energy minimization)": {
+        "n_poses": 513,
+        "rmsd_le_2A_rate": 0.97660819,
+        "pb_all_valid_rate": 0.0,
+        "rmsd_le_2A_and_pb_valid_rate": 0.0,
+        "validity_gap": 0.97660819
+      },
+      "gold (none)": {
+        "n_poses": 513,
+        "rmsd_le_2A_rate": 0.99415205,
+        "pb_all_valid_rate": 0.94346979,
+        "rmsd_le_2A_and_pb_valid_rate": 0.94346979,
+        "validity_gap": 0.05068226
+      },
+      "tankbind (energy minimization)": {
+        "n_poses": 513,
+        "rmsd_le_2A_rate": 0.98050682,
+        "pb_all_valid_rate": 0.0,
+        "rmsd_le_2A_and_pb_valid_rate": 0.0,
+        "validity_gap": 0.98050682
+      },
+      "tankbind (none)": {
+        "n_poses": 513,
+        "rmsd_le_2A_rate": 1.0,
+        "pb_all_valid_rate": 0.04873294,
+        "rmsd_le_2A_and_pb_valid_rate": 0.04873294,
+        "validity_gap": 0.95126706
+      },
+      "unimol (energy minimization)": {
+        "n_poses": 513,
+        "rmsd_le_2A_rate": 0.98050682,
+        "pb_all_valid_rate": 0.0,
+        "rmsd_le_2A_and_pb_valid_rate": 0.0,
+        "validity_gap": 0.98050682
+      },
+      "unimol (none)": {
+        "n_poses": 513,
+        "rmsd_le_2A_rate": 0.99805068,
+        "pb_all_valid_rate": 0.0662768,
+        "rmsd_le_2A_and_pb_valid_rate": 0.0662768,
+        "validity_gap": 0.93177388
+      },
+      "vina (energy minimization)": {
+        "n_poses": 513,
+        "rmsd_le_2A_rate": 0.98245614,
+        "pb_all_valid_rate": 0.0,
+        "rmsd_le_2A_and_pb_valid_rate": 0.0,
+        "validity_gap": 0.98245614
+      },
+      "vina (none)": {
+        "n_poses": 513,
+        "rmsd_le_2A_rate": 1.0,
+        "pb_all_valid_rate": 0.97660819,
+        "rmsd_le_2A_and_pb_valid_rate": 0.97660819,
+        "validity_gap": 0.02339181
+      }
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-128",
+    "repo_release": "v134.0.0",
+    "grader_version": "2.118.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live multi-modal public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-128.",
+    "baseline_reconciled_from": "v128.0.0 (3,232 studies / 111 suites)",
+    "baseline_reconciled_to": "v134.0.0 (3,423 studies / 124 suites)"
+  }
+}

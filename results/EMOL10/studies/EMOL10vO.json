@@ -1,0 +1,39 @@
+{
+  "study_id": "EMOL10vO",
+  "track": "Track D",
+  "title": "Open Reaction Database (ORD) Corpus Architecture, Shard Completeness & Schema Governance Audit",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "open_problems": [
+    "PROBLEM-010"
+  ],
+  "metrics": {
+    "ord_hf_top_level_entries": 77,
+    "ord_shard_directories": 77,
+    "ord_retired_id_mappings_total": 540,
+    "ord_unique_replacement_datasets": 42,
+    "license": "CC-BY-SA-4.0 (data) / Apache-2.0 (schema)"
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-128",
+    "repo_release": "v134.0.0",
+    "grader_version": "2.118.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "basis": "Governance/schema/SIE-audit/TRACE-closure study decoupled from self-graded Tier A+ to Tier A under DRIFT-128.",
+    "baseline_reconciled_from": "v128.0.0 (3,232 studies / 111 suites)",
+    "baseline_reconciled_to": "v134.0.0 (3,423 studies / 124 suites)"
+  }
+}

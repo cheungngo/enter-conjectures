@@ -1,0 +1,78 @@
+{
+  "study_id": "EMOL10vY",
+  "track": "Track G",
+  "title": "Streaming vs Exact-Median SIE 2.1 Scale Audit & Non-Degenerate Multi-Objective Pareto Frontier Closure",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "contracts": [
+    "CONTRACT-SIE-STREAMING",
+    "CONTRACT-SIE-EXACT-MEDIAN"
+  ],
+  "counterexamples": [
+    "CE-PARETO-CONST-AXIS"
+  ],
+  "metrics": {
+    "sie_21_gnomad_loeuf": {
+      "n": 35237,
+      "exact_median": 0.966,
+      "streaming_median": 0.878,
+      "abs_drift": 0.088,
+      "iqr": 0.636
+    },
+    "sie_21_sider_drug_adr_rates": {
+      "n": 253732,
+      "exact_median": 0.02,
+      "streaming_median": 0.025,
+      "abs_drift": 0.005,
+      "iqr": 0.079
+    },
+    "sie_21_moonshot_ic50": {
+      "n": 1450,
+      "exact_median": 1.805,
+      "streaming_median": 1.855,
+      "abs_drift": 0.05,
+      "iqr": 10.89275
+    },
+    "sie_21_protac_dc50": {
+      "n": 258,
+      "exact_median": 3.9,
+      "streaming_median": 1.7,
+      "abs_drift": 2.2,
+      "iqr": 227.065
+    },
+    "pareto_axis_non_degenerate": true,
+    "pareto_axis_std": {
+      "rmsd_le_2A_rate": 0.00943402,
+      "pb_all_valid_rate": 0.37827293
+    },
+    "pareto_frontier_methods": [
+      {
+        "method": "crystal_structures (none)",
+        "rmsd_le_2A_rate": 1.0,
+        "pb_all_valid_rate": 0.99220273
+      }
+    ]
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-128",
+    "repo_release": "v134.0.0",
+    "grader_version": "2.118.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "basis": "Governance/schema/SIE-audit/TRACE-closure study decoupled from self-graded Tier A+ to Tier A under DRIFT-128.",
+    "baseline_reconciled_from": "v128.0.0 (3,232 studies / 111 suites)",
+    "baseline_reconciled_to": "v134.0.0 (3,423 studies / 124 suites)"
+  }
+}

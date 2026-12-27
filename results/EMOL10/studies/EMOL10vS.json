@@ -1,0 +1,100 @@
+{
+  "study_id": "EMOL10vS",
+  "track": "Track E",
+  "title": "ClinPGx & CPIC Actionable Pharmacogenomic Dosing Guidelines & Clinical Translation Gap Audit",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "open_problems": [
+    "PROBLEM-015"
+  ],
+  "metrics": {
+    "cpic_pairs_sampled": 500,
+    "cpic_guidelines_total": 29,
+    "cpic_genes_total": 132,
+    "cpic_pairs_used_for_recommendation": 115,
+    "cpic_level_distribution": {
+      "A": 82,
+      "A/B": 8,
+      "B": 35,
+      "B/C": 53,
+      "C": 224,
+      "C/D": 15,
+      "D": 78,
+      "Retired": 5
+    },
+    "top_pgx_genes": [
+      [
+        "CYP2D6",
+        68
+      ],
+      [
+        "G6PD",
+        44
+      ],
+      [
+        "CYP2C19",
+        25
+      ],
+      [
+        "CYP2C9",
+        23
+      ],
+      [
+        "COMT",
+        16
+      ],
+      [
+        "OPRM1",
+        16
+      ],
+      [
+        "SLC6A4",
+        12
+      ],
+      [
+        "HTR2A",
+        12
+      ],
+      [
+        "MT-RNR1",
+        11
+      ],
+      [
+        "CYP3A5",
+        11
+      ],
+      [
+        "ABCB1",
+        11
+      ],
+      [
+        "SLCO1B1",
+        10
+      ]
+    ],
+    "clinpgx_v1_cyp2c19_annotations_count": 12,
+    "clinical_safety_lock": "clinical_use = BLOCKED; research-only PGx translation audit."
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-128",
+    "repo_release": "v134.0.0",
+    "grader_version": "2.118.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live multi-modal public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-128.",
+    "baseline_reconciled_from": "v128.0.0 (3,232 studies / 111 suites)",
+    "baseline_reconciled_to": "v134.0.0 (3,423 studies / 124 suites)"
+  }
+}

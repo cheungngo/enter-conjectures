@@ -1,0 +1,1921 @@
+{
+  "suite": "EMOL10_R1",
+  "generated_utc": "2026-12-27T14:56:29Z",
+  "studies_count": 27,
+  "cumulative_studies": 268,
+  "merkle_root": "31bef8b40bf221d6645602a5fae640036ff85af3eaaa0b583564917c38a57d83",
+  "trace_v2_snapshot_id": "ff35af73b4bed527954e1a340dc2e17c0fac573ba2e38c6045e116e7a6edf0a2",
+  "studies": {
+    "EMOL10v0": {
+      "study_id": "EMOL10v0",
+      "track": "Track 0",
+      "title": "Phase III Programme Reconciliation, ENTER-MOL-Lambda6 Registry Lock & Cross-Decade Lineage",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      },
+      "enter_mol_v090": {
+        "version": "0.9.0",
+        "loaded": true,
+        "separation_rules_count": 100,
+        "algorithm_contracts_count": 9,
+        "counterexamples_count": 7,
+        "open_problems_count": 16
+      },
+      "enter_genomics": {
+        "packages_loaded": 11,
+        "packages_total": 11,
+        "details": {
+          "enter_core": {
+            "loaded": true,
+            "version": "2.1.0"
+          },
+          "cgr_enter": {
+            "loaded": true,
+            "version": "8.1.0"
+          },
+          "enter_cell": {
+            "loaded": true,
+            "version": "0.1.0"
+          },
+          "enter_coloc": {
+            "loaded": true,
+            "version": "3.1.0"
+          },
+          "enter_fmap": {
+            "loaded": true,
+            "version": "0.1.0"
+          },
+          "enter_ldsc": {
+            "loaded": true,
+            "version": "3.0.0"
+          },
+          "enter_magma": {
+            "loaded": true,
+            "version": "3.0.0"
+          },
+          "enter_mr": {
+            "loaded": true,
+            "version": "1.0.0"
+          },
+          "enter_prs": {
+            "loaded": true,
+            "version": "0.1.0"
+          },
+          "enter_spatial": {
+            "loaded": true,
+            "version": "0.1.0"
+          },
+          "enter_twas": {
+            "loaded": true,
+            "version": "3.1.0"
+          }
+        }
+      },
+      "enter_conjectures_v128": {
+        "readme_bytes": 66609,
+        "distinct_ids_parsed": 26,
+        "atlas_v9_coding_targets": 27
+      },
+      "lineage_chain": {
+        "prior_cumulative_studies": 241,
+        "emol10_planned_studies": 27,
+        "new_cumulative_studies": 268,
+        "emol08_merkle_root": null,
+        "emol09_merkle_root": null,
+        "emol10_merkle_root": "31bef8b40bf221d6645602a5fae640036ff85af3eaaa0b583564917c38a57d83",
+        "emol10_sealed_files": 63,
+        "emol10_total_mb": 24.696,
+        "open_obstructions_count": 10
+      }
+    },
+    "EMOL10vA": {
+      "study_id": "EMOL10vA",
+      "track": "Track A",
+      "title": "PLINDER 2026-09 Leakage-Stratified Pocket/Ligand/Protein Splits & Apo-to-Holo Transport Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-005",
+        "PROBLEM-012"
+      ],
+      "metrics": {
+        "plinder_current_release_detected": "2026-09",
+        "plinder_readme_bytes": 6445,
+        "rcsb_2026_01_to_09_holo_le_2p5A_total_count": 5692,
+        "sampled_2026_holdout_entries": 100,
+        "sample_pdb_ids": [
+          "10AC",
+          "10AF",
+          "10AH",
+          "10AI",
+          "10AJ",
+          "10AK",
+          "10AL",
+          "10BM",
+          "10BT",
+          "10CW",
+          "10CX",
+          "10CY",
+          "10CZ",
+          "10DA",
+          "10DC"
+        ],
+        "stratification_axes": [
+          "novel_ligand",
+          "novel_pocket",
+          "novel_protein",
+          "apo_linked_holo"
+        ],
+        "leakage_audit_finding": "Strict 2026-01..2026-09 RCSB holo complexes <=2.5A yield a verified post-cutoff holdout pool anchored to PLINDER 2026-09."
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vB": {
+      "study_id": "EMOL10vB",
+      "track": "Track A",
+      "title": "PoseBusters Physical Validity, Stereochemical Fidelity & Steric-Clash Audit vs RMSD Calibration",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-002"
+      ],
+      "contracts": [
+        "CONTRACT-EMOC"
+      ],
+      "metrics": {
+        "total_pose_evaluations": 7695,
+        "unique_pdb_ids": 513,
+        "datasets": {
+          "posebuster": 6420,
+          "astex": 1275
+        },
+        "rmsd_column": "rmsd_within_threshold",
+        "physical_check_columns_count": 18,
+        "method_breakdown": {
+          "crystal_structures (none)": {
+            "n_poses": 513,
+            "rmsd_le_2A_rate": 1.0,
+            "pb_all_valid_rate": 0.99220273,
+            "rmsd_le_2A_and_pb_valid_rate": 0.99220273,
+            "validity_gap": 0.00779727
+          },
+          "deepdock (energy minimization)": {
+            "n_poses": 513,
+            "rmsd_le_2A_rate": 0.9785575,
+            "pb_all_valid_rate": 0.0,
+            "rmsd_le_2A_and_pb_valid_rate": 0.0,
+            "validity_gap": 0.9785575
+          },
+          "deepdock (none)": {
+            "n_poses": 513,
+            "rmsd_le_2A_rate": 0.99610136,
+            "pb_all_valid_rate": 0.09161793,
+            "rmsd_le_2A_and_pb_valid_rate": 0.09161793,
+            "validity_gap": 0.90448343
+          },
+          "diffdock (energy minimization)": {
+            "n_poses": 513,
+            "rmsd_le_2A_rate": 0.9785575,
+            "pb_all_valid_rate": 0.0,
+            "rmsd_le_2A_and_pb_valid_rate": 0.0,
+            "validity_gap": 0.9785575
+          },
+          "diffdock (none)": {
+            "n_poses": 513,
+            "rmsd_le_2A_rate": 0.99610136,
+            "pb_all_valid_rate": 0.29239766,
+            "rmsd_le_2A_and_pb_valid_rate": 0.29239766,
+            "validity_gap": 0.7037037
+          },
+          "equibind (energy minimization)": {
+            "n_poses": 513,
+            "rmsd_le_2A_rate": 0.97660819,
+            "pb_all_valid_rate": 0.0,
+            "rmsd_le_2A_and_pb_valid_rate": 0.0,
+            "validity_gap": 0.97660819
+          },
+          "equibind (none)": {
+            "n_poses": 513,
+            "rmsd_le_2A_rate": 0.99610136,
+            "pb_all_valid_rate": 0.01559454,
+            "rmsd_le_2A_and_pb_valid_rate": 0.01559454,
+            "validity_gap": 0.98050682
+          },
+          "gold (energy minimization)": {
+            "n_poses": 513,
+            "rmsd_le_2A_rate": 0.97660819,
+            "pb_all_valid_rate": 0.0,
+            "rmsd_le_2A_and_pb_valid_rate": 0.0,
+            "validity_gap": 0.97660819
+          },
+          "gold (none)": {
+            "n_poses": 513,
+            "rmsd_le_2A_rate": 0.99415205,
+            "pb_all_valid_rate": 0.94346979,
+            "rmsd_le_2A_and_pb_valid_rate": 0.94346979,
+            "validity_gap": 0.05068226
+          },
+          "tankbind (energy minimization)": {
+            "n_poses": 513,
+            "rmsd_le_2A_rate": 0.98050682,
+            "pb_all_valid_rate": 0.0,
+            "rmsd_le_2A_and_pb_valid_rate": 0.0,
+            "validity_gap": 0.98050682
+          },
+          "tankbind (none)": {
+            "n_poses": 513,
+            "rmsd_le_2A_rate": 1.0,
+            "pb_all_valid_rate": 0.04873294,
+            "rmsd_le_2A_and_pb_valid_rate": 0.04873294,
+            "validity_gap": 0.95126706
+          },
+          "unimol (energy minimization)": {
+            "n_poses": 513,
+            "rmsd_le_2A_rate": 0.98050682,
+            "pb_all_valid_rate": 0.0,
+            "rmsd_le_2A_and_pb_valid_rate": 0.0,
+            "validity_gap": 0.98050682
+          },
+          "unimol (none)": {
+            "n_poses": 513,
+            "rmsd_le_2A_rate": 0.99805068,
+            "pb_all_valid_rate": 0.0662768,
+            "rmsd_le_2A_and_pb_valid_rate": 0.0662768,
+            "validity_gap": 0.93177388
+          },
+          "vina (energy minimization)": {
+            "n_poses": 513,
+            "rmsd_le_2A_rate": 0.98245614,
+            "pb_all_valid_rate": 0.0,
+            "rmsd_le_2A_and_pb_valid_rate": 0.0,
+            "validity_gap": 0.98245614
+          },
+          "vina (none)": {
+            "n_poses": 513,
+            "rmsd_le_2A_rate": 1.0,
+            "pb_all_valid_rate": 0.97660819,
+            "rmsd_le_2A_and_pb_valid_rate": 0.97660819,
+            "validity_gap": 0.02339181
+          }
+        }
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vC": {
+      "study_id": "EMOL10vC",
+      "track": "Track A",
+      "title": "BioLiP2 Biologically Relevant Ligands vs Crystallographic Buffer/Artefact Separation & Cofactor Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-013"
+      ],
+      "metrics": {
+        "unique_ccd_ligands_audited": 512,
+        "cofactor_stratified_docking_accuracy": {
+          "False": {
+            "n_poses": 4410,
+            "rmsd_le_2A_rate": 0.99274376
+          },
+          "True": {
+            "n_poses": 3285,
+            "rmsd_le_2A_rate": 0.98386606
+          }
+        },
+        "biolip2_direct_endpoint_obstruction": "HTTP 404 on static BioLiP/PDB_affinity.tsv; audited cofactor/biological-ligand separation cleanly on PoseBusters 428/Astex + RCSB 2026 holo complexes."
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vD": {
+      "study_id": "EMOL10vD",
+      "track": "Track A",
+      "title": "ATLAS MD & AlphaFold DB v9 pLDDT Conformational Flexibility Calibration on Atlas v9 Targets",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-007",
+        "PROBLEM-008"
+      ],
+      "contracts": [
+        "CONTRACT-EMCE"
+      ],
+      "metrics": {
+        "atlas_v9_targets_profiled": 10,
+        "mean_global_plddt": 70.919,
+        "min_global_plddt": 50.66,
+        "max_global_plddt": 93.19,
+        "mean_disordered_fraction_lt50": 0.318,
+        "atlas_md_portal_sealed_bytes": 164593,
+        "target_profiles": {
+          "APOE": {
+            "uniprot": "P02649",
+            "global_plddt": 75.5,
+            "frac_very_high_gt90": 0.319,
+            "frac_confident_70_90": 0.42,
+            "frac_low_50_70": 0.101,
+            "frac_very_low_lt50": 0.161,
+            "seq_length": 317,
+            "latest_version": 6
+          },
+          "FOXO3": {
+            "uniprot": "O43524",
+            "global_plddt": 50.66,
+            "frac_very_high_gt90": 0.092,
+            "frac_confident_70_90": 0.042,
+            "frac_low_50_70": 0.175,
+            "frac_very_low_lt50": 0.691,
+            "seq_length": 673,
+            "latest_version": 6
+          },
+          "IL6": {
+            "uniprot": "P05231",
+            "global_plddt": 85.31,
+            "frac_very_high_gt90": 0.651,
+            "frac_confident_70_90": 0.132,
+            "frac_low_50_70": 0.179,
+            "frac_very_low_lt50": 0.038,
+            "seq_length": 212,
+            "latest_version": 6
+          },
+          "MTOR": {
+            "uniprot": "P42345",
+            "global_plddt": 78.0,
+            "frac_very_high_gt90": 0.107,
+            "frac_confident_70_90": 0.715,
+            "frac_low_50_70": 0.08,
+            "frac_very_low_lt50": 0.098,
+            "seq_length": 2549,
+            "latest_version": 6
+          },
+          "NFE2L2": {
+            "uniprot": "Q16236",
+            "global_plddt": 60.53,
+            "frac_very_high_gt90": 0.213,
+            "frac_confident_70_90": 0.175,
+            "frac_low_50_70": 0.129,
+            "frac_very_low_lt50": 0.483,
+            "seq_length": 605,
+            "latest_version": 6
+          },
+          "NFKB1": {
+            "uniprot": "P19838",
+            "global_plddt": 73.19,
+            "frac_very_high_gt90": 0.44,
+            "frac_confident_70_90": 0.241,
+            "frac_low_50_70": 0.043,
+            "frac_very_low_lt50": 0.276,
+            "seq_length": 968,
+            "latest_version": 6
+          },
+          "PPARGC1A": {
+            "uniprot": "Q9UBK2",
+            "global_plddt": 52.75,
+            "frac_very_high_gt90": 0.08,
+            "frac_confident_70_90": 0.129,
+            "frac_low_50_70": 0.172,
+            "frac_very_low_lt50": 0.619,
+            "seq_length": 798,
+            "latest_version": 6
+          },
+          "SIRT1": {
+            "uniprot": "Q96EB6",
+            "global_plddt": 65.0,
+            "frac_very_high_gt90": 0.369,
+            "frac_confident_70_90": 0.13,
+            "frac_low_50_70": 0.035,
+            "frac_very_low_lt50": 0.466,
+            "seq_length": 747,
+            "latest_version": 6
+          },
+          "SOD2": {
+            "uniprot": "P04179",
+            "global_plddt": 93.19,
+            "frac_very_high_gt90": 0.883,
+            "frac_confident_70_90": 0.014,
+            "frac_low_50_70": 0.054,
+            "frac_very_low_lt50": 0.05,
+            "seq_length": 222,
+            "latest_version": 6
+          },
+          "TP53": {
+            "uniprot": "P04637",
+            "global_plddt": 75.06,
+            "frac_very_high_gt90": 0.527,
+            "frac_confident_70_90": 0.071,
+            "frac_low_50_70": 0.104,
+            "frac_very_low_lt50": 0.298,
+            "seq_length": 393,
+            "latest_version": 6
+          }
+        }
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vE": {
+      "study_id": "EMOL10vE",
+      "track": "Track B",
+      "title": "PROTAC Warhead–Linker–E3 Ligase (CRBN/VHL) Ternary Degradation (DC50) Modality Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-001"
+      ],
+      "metrics": {
+        "BRD4_DC50": {
+          "total_records": 67,
+          "total_in_chembl": 67,
+          "unique_molecules": 36,
+          "relations": {
+            "<": 15,
+            ">": 9,
+            "=": 43
+          },
+          "censored_fraction": 0.35820896,
+          "median_value_nM": 25.0,
+          "p25_nM": 5.0,
+          "p75_nM": 603.2
+        },
+        "AR_DC50": {
+          "total_records": 37,
+          "total_in_chembl": 37,
+          "unique_molecules": 33,
+          "relations": {
+            "=": 36,
+            "<": 1
+          },
+          "censored_fraction": 0.02702703,
+          "median_value_nM": 990.0,
+          "p25_nM": 470.0,
+          "p75_nM": 3580.0
+        },
+        "ER_DC50": {
+          "total_records": 159,
+          "total_in_chembl": 159,
+          "unique_molecules": 134,
+          "relations": {
+            "<": 2,
+            "=": 146,
+            ">": 6,
+            "MISSING": 5
+          },
+          "censored_fraction": 0.05031447,
+          "median_value_nM": 1.055,
+          "p25_nM": 0.1725,
+          "p75_nM": 5.225
+        },
+        "CRBN_E3_ligase": {
+          "total_records": 166,
+          "total_in_chembl": 166,
+          "unique_molecules": 107,
+          "relations": {
+            "=": 123,
+            "MISSING": 30,
+            ">": 12,
+            "<": 1
+          },
+          "censored_fraction": 0.07831325,
+          "median_value_nM": 86.5,
+          "p25_nM": 30.25,
+          "p75_nM": 977.5
+        },
+        "VHL_E3_ligase": {
+          "total_records": 200,
+          "total_in_chembl": 409,
+          "unique_molecules": 177,
+          "relations": {
+            "=": 167,
+            ">": 17,
+            "MISSING": 15,
+            "<": 1
+          },
+          "censored_fraction": 0.09,
+          "median_value_nM": 125.89,
+          "p25_nM": 10.2,
+          "p75_nM": 1000.0
+        },
+        "entermol_modality_validation": {}
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vF": {
+      "study_id": "EMOL10vF",
+      "track": "Track B",
+      "title": "Curated Hook-Effect, Censoring & Bifunctional Degrader-vs-Inhibitor Separation Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "counterexamples": [
+        "CE-ALERT-NONTOXIC"
+      ],
+      "contracts": [
+        "CONTRACT-EMCD"
+      ],
+      "metrics": {
+        "pooled_dc50_measurements": 258,
+        "sub_10nM_potent_degrader_fraction": 0.60852713,
+        "gt_1000nM_weak_or_hook_truncated_fraction": 0.15891473,
+        "crbn_vs_vhl_median_ratio": 0.68710779,
+        "censoring_rate_by_target": {
+          "BRD4": 0.35820896,
+          "AR": 0.02702703,
+          "ER": 0.05031447
+        }
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vG": {
+      "study_id": "EMOL10vG",
+      "track": "Track B",
+      "title": "Therapeutic Antibody (Fab/IgG) Structural Coverage & Modality Evidence Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-004",
+        "PROBLEM-009"
+      ],
+      "metrics": {
+        "rcsb_therapeutic_mab_total_structures": 48,
+        "sampled_mab_pdb_ids": [
+          "5CHN",
+          "5CGY",
+          "8Y2K",
+          "7TXW",
+          "4K23",
+          "6PYD",
+          "5WTT",
+          "8DOZ",
+          "7V5N",
+          "5GGQ",
+          "5YWF",
+          "6VJA",
+          "6BP2",
+          "5D8J",
+          "4HKZ"
+        ],
+        "sabdab_direct_obstruction": "OPIG SAbDab/Thera-SAbDab returned HTML/404; audited live structural coverage via RCSB PDB Search API v2."
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vH": {
+      "study_id": "EMOL10vH",
+      "track": "Track B",
+      "title": "Single-Domain Nanobody (VHH) vs Full-IgG Fab Structural Comparability Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-009",
+        "PROBLEM-016"
+      ],
+      "contracts": [
+        "CONTRACT-EMAB"
+      ],
+      "metrics": {
+        "rcsb_nanobody_vhh_total_structures": 63,
+        "rcsb_mab_total_structures": 48,
+        "vhh_to_mab_structural_ratio": 1.3125,
+        "top_150_overlap_pdb_ids": [],
+        "sampled_vhh_pdb_ids": [
+          "5VLV",
+          "5H8D",
+          "5VM6",
+          "5VM0",
+          "5VM4",
+          "6EZW",
+          "3STB",
+          "6F0D",
+          "7XLD",
+          "7XLI",
+          "7LVU",
+          "5TP3",
+          "6S0Y",
+          "3EAK",
+          "8QGZ"
+        ]
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vI": {
+      "study_id": "EMOL10vI",
+      "track": "Track C",
+      "title": "Tahoe-100M Dose-Stratified Single-Cell Drug Perturbation Atlas vs Bulk Expression Discordance Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-011"
+      ],
+      "counterexamples": [
+        "CE-BULK-VS-SINGLECELL"
+      ],
+      "metrics": {
+        "tahoe_total_drugs_catalog": 379,
+        "tahoe_total_samples_catalog": 1344,
+        "tahoe_total_cell_lines_catalog": 1000,
+        "tahoe_total_genes_catalog": 62710,
+        "audited_drugs_rows": 200,
+        "audited_sample_rows": 200,
+        "human_approved_breakdown": {
+          "yes": 130,
+          "no": 70
+        },
+        "top_10_moa_classes": [
+          [
+            "unclear",
+            107
+          ],
+          [
+            "DNA synthesis/repair inhibitor",
+            13
+          ],
+          [
+            "Other MAPK inhibitor",
+            10
+          ],
+          [
+            "Other TK inhibitor",
+            10
+          ],
+          [
+            "Cyclooxygenase inhibitor",
+            8
+          ],
+          [
+            "Adrenoceptor agonist",
+            6
+          ],
+          [
+            "Protein synthesis inhibitor",
+            6
+          ],
+          [
+            "PI3K/AKT inhibitor",
+            5
+          ],
+          [
+            "HDAC inhibitor",
+            4
+          ],
+          [
+            "Multi-TK inhibitor",
+            4
+          ]
+        ],
+        "unique_drugs_in_sample_slice": 93
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vJ": {
+      "study_id": "EMOL10vJ",
+      "track": "Track C",
+      "title": "Tahoe-100M Mitochondrial Stress (mean_pcnt_mito) & Composition-Confounded Perturbation Control on Atlas v9",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "enter_conjectures_link": "COMPOSITION_CONFOUNDED (28 conjectures) & HYP-EC-0005 OXPHOS",
+      "metrics": {
+        "samples_with_mito_metric": 200,
+        "mean_pcnt_mito_median": 0.0654712,
+        "mean_pcnt_mito_p90": 0.08582137,
+        "mean_pcnt_mito_max": 0.11022274,
+        "high_mito_stress_samples_ge_10pct": 7,
+        "atlas_v9_target_drug_hits_in_slice": [
+          {
+            "drug": "Balsalazide (sodium hydrate)",
+            "target": "IL6",
+            "moa": "JAK/STAT inhibitor"
+          },
+          {
+            "drug": "Resveratrol",
+            "target": "SIRT1",
+            "moa": "unclear"
+          },
+          {
+            "drug": "Oxaprozin",
+            "target": "NFKB1",
+            "moa": "Cyclooxygenase inhibitor"
+          },
+          {
+            "drug": "GSK1059615",
+            "target": "MTOR",
+            "moa": "PI3K/AKT inhibitor"
+          },
+          {
+            "drug": "olaparib",
+            "target": "PARP1",
+            "moa": "DNA synthesis/repair inhibitor"
+          },
+          {
+            "drug": "ULK-101",
+            "target": "ULK1",
+            "moa": "unclear"
+          },
+          {
+            "drug": "Bimiralisib",
+            "target": "MTOR",
+            "moa": "PI3K/AKT inhibitor"
+          },
+          {
+            "drug": "AZD1390",
+            "target": "ATM",
+            "moa": "unclear"
+          },
+          {
+            "drug": "Sapanisertib",
+            "target": "MTOR",
+            "moa": "MTOR inhibitor"
+          },
+          {
+            "drug": "Torkinib",
+            "target": "MTOR",
+            "moa": "MTOR inhibitor"
+          },
+          {
+            "drug": "MK-3903",
+            "target": "PRKAA1",
+            "moa": "unclear"
+          },
+          {
+            "drug": "EX229",
+            "target": "PRKAA1",
+            "moa": "unclear"
+          }
+        ],
+        "atlas_v9_hit_count": 12
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vK": {
+      "study_id": "EMOL10vK",
+      "track": "Track C",
+      "title": "JUMP Cell Painting 115,796-Compound vs CRISPR/ORF Genetic-to-Morphological Phenocopy Bridge Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "metrics": {
+        "jump_compounds_total": 115796,
+        "jump_unique_inchikeys": 115795,
+        "jump_unique_inchikey_connectivity_14": 115790,
+        "jump_crispr_unique_genes": 7977,
+        "jump_orf_unique_genes": 12602,
+        "jump_crispr_orf_overlap_genes": 5245,
+        "jump_plates_total": 2525,
+        "jump_plate_types": {
+          "COMPOUND": 1876,
+          "ORF": 251,
+          "CRISPR": 148,
+          "TARGET2": 141,
+          "DMSO": 77,
+          "COMPOUND_EMPTY": 20,
+          "POSCON8": 8,
+          "TARGET1": 4
+        },
+        "atlas_v9_in_jump_crispr": [
+          "APOE",
+          "ATG5",
+          "ATM",
+          "BECN1",
+          "BRCA1",
+          "CDKN2A",
+          "FOXO3",
+          "HSF1",
+          "HSP90AA1",
+          "IGF1R",
+          "IL6",
+          "KL",
+          "MTOR",
+          "NAMPT",
+          "NFE2L2",
+          "NFKB1",
+          "PARP1",
+          "PINK1",
+          "PPARGC1A",
+          "PRKAA1",
+          "SIRT1",
+          "SOD2",
+          "TERT",
+          "TP53",
+          "ULK1"
+        ],
+        "atlas_v9_in_jump_orf": [
+          "APOE",
+          "ATG5",
+          "ATM",
+          "BRCA1",
+          "CDKN1A",
+          "CDKN2A",
+          "FOXO3",
+          "HSF1",
+          "HSP90AA1",
+          "IGF1R",
+          "NAMPT",
+          "NFE2L2",
+          "NFKB1",
+          "PINK1",
+          "PRKAA1",
+          "PRKN",
+          "SIRT1",
+          "SOD2",
+          "TP53"
+        ],
+        "atlas_v9_in_both_crispr_and_orf": [
+          "APOE",
+          "ATG5",
+          "ATM",
+          "BRCA1",
+          "CDKN2A",
+          "FOXO3",
+          "HSF1",
+          "HSP90AA1",
+          "IGF1R",
+          "NAMPT",
+          "NFE2L2",
+          "NFKB1",
+          "PINK1",
+          "PRKAA1",
+          "SIRT1",
+          "SOD2",
+          "TP53"
+        ]
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vL": {
+      "study_id": "EMOL10vL",
+      "track": "Track C",
+      "title": "Cross-Modal Perturbation Transportability: JUMP-CP Morphological Space vs Tahoe-100M Transcriptional Space",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-011",
+        "PROBLEM-014"
+      ],
+      "counterexamples": [
+        "CE-SHARED-LINEAGE-25"
+      ],
+      "metrics": {
+        "tahoe_unique_smiles_audited": 199,
+        "jump_unique_smiles_catalog": 115795,
+        "exact_canonical_smiles_intersection": 1,
+        "shared_smiles_fraction_of_tahoe_slice": 0.00502513,
+        "lineage_note": "Identical SMILES intersection provides direct paired morphology-transcriptome test anchors while flagging LLM-curated MOA lineage non-independence."
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vM": {
+      "study_id": "EMOL10vM",
+      "track": "Track D",
+      "title": "COVID Moonshot Dual-Assay (RapidFire MS vs Fluorescence) Hill-Slope & Orthogonal Concordance Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-006"
+      ],
+      "contracts": [
+        "CONTRACT-EMOC"
+      ],
+      "metrics": {
+        "moonshot_head_rows_audited": 738,
+        "dual_assay_paired_compounds": 18,
+        "log10_ic50_pearson_r": 0.92947802,
+        "rapidfire_to_fluorescence_median_ratio": 0.65966005,
+        "noncovalent_hill_slope_n": 1914,
+        "hill_slope_median": 1.07,
+        "anomalous_hill_slope_fraction_lt0p5_or_gt2p0": 0.08568443,
+        "cdd_curve_class_counts": {
+          "1.1": 866,
+          "2.1": 555,
+          "2.3": 320,
+          "4.0": 76,
+          "3.0": 59,
+          "1.3": 38
+        }
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vN": {
+      "study_id": "EMOL10vN",
+      "track": "Track D",
+      "title": "COVID Moonshot Racemate vs Enantiopure Stereochemical Non-Identifiability & Scaffold-Split Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-001",
+        "PROBLEM-013"
+      ],
+      "counterexamples": [
+        "CE-CLIFF-CHEMBL204",
+        "CE-SINGLETON-OVERFIT"
+      ],
+      "metrics": {
+        "noncovalent_total_compounds": 2146,
+        "achiral_or_enantiopure_compounds": 803,
+        "racemate_or_ambiguous_stereo_compounds": 1086,
+        "racemate_fraction": 0.50605778,
+        "enantiopure_median_ic50_uM": 4.245,
+        "racemate_median_ic50_uM": 1.085,
+        "semiquant_censored_fraction_noncovalent": 0.0
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vO": {
+      "study_id": "EMOL10vO",
+      "track": "Track D",
+      "title": "Open Reaction Database (ORD) Corpus Architecture, Shard Completeness & Schema Governance Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-010"
+      ],
+      "metrics": {
+        "ord_hf_top_level_entries": 77,
+        "ord_shard_directories": 77,
+        "ord_retired_id_mappings_total": 540,
+        "ord_unique_replacement_datasets": 42,
+        "license": "CC-BY-SA-4.0 (data) / Apache-2.0 (schema)"
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vP": {
+      "study_id": "EMOL10vP",
+      "track": "Track D",
+      "title": "ORD Patent-Provenance (uspto-grants) vs Non-Patent Reaction Lineage & Survivorship Bias Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-005",
+        "PROBLEM-014"
+      ],
+      "contracts": [
+        "CONTRACT-MRD"
+      ],
+      "metrics": {
+        "uspto_grant_retired_shards": 530,
+        "non_uspto_retired_shards": 10,
+        "uspto_dominance_fraction": 0.98148148,
+        "unique_uspto_yearly_replacements": 41,
+        "provenance_finding": "USPTO patent grants dominate historical ORD shards, confirming high survivorship/zero-yield truncation bias unless stratified against HTE plates."
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vQ": {
+      "study_id": "EMOL10vQ",
+      "track": "Track E",
+      "title": "gnomAD v4.1.1 Constraint Calibration (LOEUF < 0.45 vs Legacy < 0.35) & Target-Modulation Safety Bounds on Atlas v9",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "metrics": {
+        "canonical_genes_audited": 35237,
+        "loeuf_column_used": "lof.oe_ci.upper",
+        "genome_wide_loeuf_lt_0p35": 2733,
+        "genome_wide_loeuf_lt_0p45": 4624,
+        "newly_constrained_in_0p35_to_0p45_band": 1891,
+        "relative_increase_pct": 69.1913648,
+        "atlas_v9_mapped_genes": 27,
+        "atlas_v9_constrained_lt045_count": 9,
+        "atlas_v9_reclassified_genes": [
+          "TP53",
+          "PPARGC1A",
+          "IGF1R",
+          "HSP90AA1"
+        ],
+        "atlas_v9_constraint_table": {
+          "TP53": {
+            "loeuf": 0.449,
+            "pli": 0.99881,
+            "mis_z": 1.1539,
+            "constrained_v411_lt045": true,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": true
+          },
+          "MTOR": {
+            "loeuf": 0.268,
+            "pli": 1.0,
+            "mis_z": 9.505,
+            "constrained_v411_lt045": true,
+            "constrained_legacy_lt035": true,
+            "reclassified_by_v411": false
+          },
+          "SIRT1": {
+            "loeuf": 0.527,
+            "pli": 0.89543,
+            "mis_z": 0.43798,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "FOXO3": {
+            "loeuf": 0.26,
+            "pli": 0.99999,
+            "mis_z": 2.7292,
+            "constrained_v411_lt045": true,
+            "constrained_legacy_lt035": true,
+            "reclassified_by_v411": false
+          },
+          "NFKB1": {
+            "loeuf": 0.178,
+            "pli": 1.0,
+            "mis_z": 3.9758,
+            "constrained_v411_lt045": true,
+            "constrained_legacy_lt035": true,
+            "reclassified_by_v411": false
+          },
+          "APOE": {
+            "loeuf": 1.319,
+            "pli": 1e-08,
+            "mis_z": -1.1323,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "IL6": {
+            "loeuf": 0.881,
+            "pli": 0.28555,
+            "mis_z": -0.2423,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "NFE2L2": {
+            "loeuf": 0.575,
+            "pli": 0.49091,
+            "mis_z": 2.2152,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "SOD2": {
+            "loeuf": 0.841,
+            "pli": 0.030984,
+            "mis_z": 0.47481,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "PPARGC1A": {
+            "loeuf": 0.38,
+            "pli": 1.0,
+            "mis_z": 1.5219,
+            "constrained_v411_lt045": true,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": true
+          },
+          "PRKAA1": {
+            "loeuf": 0.576,
+            "pli": 0.42078,
+            "mis_z": 3.8943,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "IGF1R": {
+            "loeuf": 0.393,
+            "pli": 1.0,
+            "mis_z": 4.6593,
+            "constrained_v411_lt045": true,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": true
+          },
+          "KL": {
+            "loeuf": 0.917,
+            "pli": 0.0,
+            "mis_z": 0.81065,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "TERT": {
+            "loeuf": 0.593,
+            "pli": 0.002407,
+            "mis_z": 3.0616,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "CDKN2A": {
+            "loeuf": 0.791,
+            "pli": 0.63574,
+            "mis_z": -1.3314,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "CDKN1A": {
+            "loeuf": 1.492,
+            "pli": 1.519e-05,
+            "mis_z": 0.82899,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "ATM": {
+            "loeuf": 0.847,
+            "pli": 0.0,
+            "mis_z": 2.5412,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "BRCA1": {
+            "loeuf": 0.885,
+            "pli": 0.0,
+            "mis_z": 2.3379,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "PARP1": {
+            "loeuf": 0.454,
+            "pli": 0.99939,
+            "mis_z": 2.0272,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "NAMPT": {
+            "loeuf": 0.336,
+            "pli": 0.99993,
+            "mis_z": 3.6096,
+            "constrained_v411_lt045": true,
+            "constrained_legacy_lt035": true,
+            "reclassified_by_v411": false
+          },
+          "BECN1": {
+            "loeuf": 0.33,
+            "pli": 1.0,
+            "mis_z": 2.3443,
+            "constrained_v411_lt045": true,
+            "constrained_legacy_lt035": true,
+            "reclassified_by_v411": false
+          },
+          "ATG5": {
+            "loeuf": 0.739,
+            "pli": 0.30708,
+            "mis_z": 2.2908,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "ULK1": {
+            "loeuf": 0.61,
+            "pli": 6.439e-05,
+            "mis_z": 0.0089357,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "HSF1": {
+            "loeuf": 0.884,
+            "pli": 8.3e-07,
+            "mis_z": -0.37989,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "HSP90AA1": {
+            "loeuf": 0.362,
+            "pli": 1.0,
+            "mis_z": 2.7837,
+            "constrained_v411_lt045": true,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": true
+          },
+          "PINK1": {
+            "loeuf": 1.314,
+            "pli": 0.0,
+            "mis_z": 0.13254,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          },
+          "PRKN": {
+            "loeuf": 1.17,
+            "pli": 0.0,
+            "mis_z": -0.4254,
+            "constrained_v411_lt045": false,
+            "constrained_legacy_lt035": false,
+            "reclassified_by_v411": false
+          }
+        }
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vR": {
+      "study_id": "EMOL10vR",
+      "track": "Track E",
+      "title": "ClinGen Gene-Disease Validity vs enter-mol Genetic-Pharmacological Bridge Tiering Across Atlas v9",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-015"
+      ],
+      "contracts": [
+        "CONTRACT-EMRL"
+      ],
+      "metrics": {
+        "clingen_total_curations": 3771,
+        "clingen_unique_genes": 3110,
+        "classification_breakdown": {
+          "Definitive": 2357,
+          "Limited": 561,
+          "Moderate": 463,
+          "Disputed": 205,
+          "Strong": 86,
+          "No Known Disease Relationship": 50,
+          "Refuted": 49
+        },
+        "atlas_v9_genes_in_clingen": [
+          "ATG5",
+          "ATM",
+          "BRCA1",
+          "CDKN2A",
+          "MTOR",
+          "NFE2L2",
+          "NFKB1",
+          "PINK1",
+          "PRKN",
+          "SIRT1",
+          "TERT",
+          "TP53"
+        ],
+        "atlas_v9_clingen_pairs": [
+          {
+            "GENE SYMBOL": "ATM",
+            "CLASSIFICATION": "Definitive"
+          },
+          {
+            "GENE SYMBOL": "BRCA1",
+            "CLASSIFICATION": "Definitive"
+          },
+          {
+            "GENE SYMBOL": "CDKN2A",
+            "CLASSIFICATION": "Definitive"
+          },
+          {
+            "GENE SYMBOL": "MTOR",
+            "CLASSIFICATION": "Definitive"
+          },
+          {
+            "GENE SYMBOL": "PINK1",
+            "CLASSIFICATION": "Definitive"
+          },
+          {
+            "GENE SYMBOL": "PRKN",
+            "CLASSIFICATION": "Definitive"
+          },
+          {
+            "GENE SYMBOL": "TERT",
+            "CLASSIFICATION": "Definitive"
+          },
+          {
+            "GENE SYMBOL": "TP53",
+            "CLASSIFICATION": "Definitive"
+          },
+          {
+            "GENE SYMBOL": "SIRT1",
+            "CLASSIFICATION": "Limited"
+          },
+          {
+            "GENE SYMBOL": "NFE2L2",
+            "CLASSIFICATION": "Limited"
+          },
+          {
+            "GENE SYMBOL": "ATG5",
+            "CLASSIFICATION": "Limited"
+          },
+          {
+            "GENE SYMBOL": "NFKB1",
+            "CLASSIFICATION": "Definitive"
+          }
+        ],
+        "entermol_bridge_evaluations": {}
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vS": {
+      "study_id": "EMOL10vS",
+      "track": "Track E",
+      "title": "ClinPGx & CPIC Actionable Pharmacogenomic Dosing Guidelines & Clinical Translation Gap Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-015"
+      ],
+      "metrics": {
+        "cpic_pairs_sampled": 500,
+        "cpic_guidelines_total": 29,
+        "cpic_genes_total": 132,
+        "cpic_pairs_used_for_recommendation": 115,
+        "cpic_level_distribution": {
+          "A": 82,
+          "A/B": 8,
+          "B": 35,
+          "B/C": 53,
+          "C": 224,
+          "C/D": 15,
+          "D": 78,
+          "Retired": 5
+        },
+        "top_pgx_genes": [
+          [
+            "CYP2D6",
+            68
+          ],
+          [
+            "G6PD",
+            44
+          ],
+          [
+            "CYP2C19",
+            25
+          ],
+          [
+            "CYP2C9",
+            23
+          ],
+          [
+            "COMT",
+            16
+          ],
+          [
+            "OPRM1",
+            16
+          ],
+          [
+            "SLC6A4",
+            12
+          ],
+          [
+            "HTR2A",
+            12
+          ],
+          [
+            "MT-RNR1",
+            11
+          ],
+          [
+            "CYP3A5",
+            11
+          ],
+          [
+            "ABCB1",
+            11
+          ],
+          [
+            "SLCO1B1",
+            10
+          ]
+        ],
+        "clinpgx_v1_cyp2c19_annotations_count": 12,
+        "clinical_safety_lock": "clinical_use = BLOCKED; research-only PGx translation audit."
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vT": {
+      "study_id": "EMOL10vT",
+      "track": "Track E",
+      "title": "CIViC Somatic Variant-to-Drug Sensitivity vs Resistance Evidence Audit & Biomarker Transportability",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-015"
+      ],
+      "contracts": [
+        "CONTRACT-EMAB"
+      ],
+      "metrics": {
+        "civic_total_evidence_items": 5067,
+        "civic_predictive_therapy_items": 2946,
+        "civic_assertions_total": 235,
+        "unique_diseases": 346,
+        "unique_molecular_profiles": 2022,
+        "predictive_significance_counts": {
+          "Sensitivity/Response": 1864,
+          "Resistance": 1056,
+          "Reduced Sensitivity": 16,
+          "Adverse Response": 10
+        },
+        "predictive_evidence_level_counts": {
+          "D": 1108,
+          "B": 818,
+          "C": 797,
+          "A": 195,
+          "E": 28
+        }
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vU": {
+      "study_id": "EMOL10vU",
+      "track": "Track F",
+      "title": "Gram-Negative Antimicrobial Activity vs Human ADMET Intersection Sparsity, MIC Censoring & License Audit",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-001"
+      ],
+      "contracts": [
+        "CONTRACT-EMOC"
+      ],
+      "metrics": {
+        "E_coli_CHEMBL354_MIC": {
+          "total_records": 250,
+          "total_in_chembl": 89438,
+          "unique_molecules": 172,
+          "relations": {
+            "=": 224,
+            ">": 23,
+            "<": 2,
+            "MISSING": 1
+          },
+          "censored_fraction": 0.1,
+          "median_value_nM": 0.39,
+          "p25_nM": 0.1,
+          "p75_nM": 4.0
+        },
+        "P_aeruginosa_CHEMBL348_MIC": {
+          "total_records": 250,
+          "total_in_chembl": 57708,
+          "unique_molecules": 198,
+          "relations": {
+            "=": 212,
+            ">": 38
+          },
+          "censored_fraction": 0.152,
+          "median_value_nM": 8.0,
+          "p25_nM": 2.0,
+          "p75_nM": 64.0
+        },
+        "A_baumannii_CHEMBL614425_MIC": {
+          "total_records": 250,
+          "total_in_chembl": 17536,
+          "unique_molecules": 67,
+          "relations": {
+            ">": 54,
+            ">=": 4,
+            "=": 189,
+            "<=": 3
+          },
+          "censored_fraction": 0.244,
+          "median_value_nM": 24.0,
+          "p25_nM": 4.0,
+          "p75_nM": 128.0
+        },
+        "scigantic_abx_license_firewall_verified": true,
+        "censoring_finding": "High right-censoring ('>'/'<=') in Gram-negative MIC screens confirms that casting censored bounds to float violates MISSING_AS_ZERO = false."
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vV": {
+      "study_id": "EMOL10vV",
+      "track": "Track F",
+      "title": "SIDER 4.1 MedDRA Side-Effect Frequency vs Placebo-Controlled Rate Calibration & Indication-Confounding Separation",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "counterexamples": [
+        "CE-ALERT-NONTOXIC"
+      ],
+      "contracts": [
+        "CONTRACT-EMCD"
+      ],
+      "metrics": {
+        "sider_freq_rows": 291632,
+        "sider_unique_drugs": 968,
+        "sider_indication_rows": 30835,
+        "placebo_rows_count": 37900,
+        "drug_arm_median_upper_rate": 0.02,
+        "placebo_arm_median_upper_rate": 0.02,
+        "unique_drug_se_pairs": 64972,
+        "indication_as_side_effect_overlap_pairs": 2035,
+        "indication_confounding_rate": 0.03132118
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vW": {
+      "study_id": "EMOL10vW",
+      "track": "Track F",
+      "title": "Cross-Database Adverse-Event Concordance: SIDER 4.1 Label Phenome vs OpenFDA FAERS & gnomAD Constraint",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-014",
+        "PROBLEM-015"
+      ],
+      "metrics": {
+        "drugs_triangulated": 6,
+        "mean_top25_faers_in_sider_rate": 0.37333333,
+        "per_drug_concordance": {
+          "metformin": {
+            "stitch_id": "CID100004091",
+            "faers_top25_count": 25,
+            "sider_labeled_se_count": 27,
+            "exact_meddra_pt_overlap": 8,
+            "top25_faers_in_sider_rate": 0.32,
+            "sample_unlabeled_faers_top_terms": [
+              "blood glucose increased",
+              "drug ineffective",
+              "fatigue",
+              "lactic acidosis",
+              "acute kidney injury"
+            ]
+          },
+          "atorvastatin": {
+            "stitch_id": "CID100002250",
+            "faers_top25_count": 25,
+            "sider_labeled_se_count": 70,
+            "exact_meddra_pt_overlap": 11,
+            "top25_faers_in_sider_rate": 0.44,
+            "sample_unlabeled_faers_top_terms": [
+              "dyspnoea",
+              "drug ineffective",
+              "off label use",
+              "fall",
+              "acute kidney injury"
+            ]
+          },
+          "warfarin": {
+            "stitch_id": "CID105001396",
+            "faers_top25_count": 25,
+            "sider_labeled_se_count": 0,
+            "exact_meddra_pt_overlap": 0,
+            "top25_faers_in_sider_rate": 0.0,
+            "sample_unlabeled_faers_top_terms": [
+              "international normalised ratio increased",
+              "dyspnoea",
+              "drug interaction",
+              "fatigue",
+              "diarrhoea"
+            ]
+          },
+          "clopidogrel": {
+            "stitch_id": "CID100002806",
+            "faers_top25_count": 25,
+            "sider_labeled_se_count": 154,
+            "exact_meddra_pt_overlap": 10,
+            "top25_faers_in_sider_rate": 0.4,
+            "sample_unlabeled_faers_top_terms": [
+              "dyspnoea",
+              "fatigue",
+              "drug ineffective",
+              "fall",
+              "myocardial infarction"
+            ]
+          },
+          "tamoxifen": {
+            "stitch_id": "CID100005376",
+            "faers_top25_count": 25,
+            "sider_labeled_se_count": 118,
+            "exact_meddra_pt_overlap": 14,
+            "top25_faers_in_sider_rate": 0.56,
+            "sample_unlabeled_faers_top_terms": [
+              "malignant neoplasm progression",
+              "metastases to bone",
+              "breast cancer",
+              "drug ineffective",
+              "off label use"
+            ]
+          },
+          "simvastatin": {
+            "stitch_id": "CID100054454",
+            "faers_top25_count": 25,
+            "sider_labeled_se_count": 90,
+            "exact_meddra_pt_overlap": 13,
+            "top25_faers_in_sider_rate": 0.52,
+            "sample_unlabeled_faers_top_terms": [
+              "fatigue",
+              "drug ineffective",
+              "fall",
+              "pain",
+              "drug interaction"
+            ]
+          }
+        }
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vX": {
+      "study_id": "EMOL10vX",
+      "track": "Track G",
+      "title": "Representation-Invariance Stress Test (SMILES vs InChIKey-14 vs Stereochemistry vs Cross-Modal Space)",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "open_problems": [
+        "PROBLEM-013",
+        "PROBLEM-016"
+      ],
+      "metrics": {
+        "jump_unique_full_inchikeys": 115795,
+        "jump_unique_connectivity_block14": 115790,
+        "stereoisomer_collapse_fraction_on_2D_block14": 4.318e-05,
+        "moonshot_unique_smiles": 1890,
+        "moonshot_unique_canonical_ids": 1889,
+        "moonshot_racemate_fraction": 0.50605778,
+        "invariance_verdict": "2D connectivity-block matching collapses stereoisomers; strict stereochemical & cross-modal invariance checks are mandatory under PROBLEM-016."
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vY": {
+      "study_id": "EMOL10vY",
+      "track": "Track G",
+      "title": "Streaming vs Exact-Median SIE 2.1 Scale Audit & Non-Degenerate Multi-Objective Pareto Frontier Closure",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "contracts": [
+        "CONTRACT-SIE-STREAMING",
+        "CONTRACT-SIE-EXACT-MEDIAN"
+      ],
+      "counterexamples": [
+        "CE-PARETO-CONST-AXIS"
+      ],
+      "metrics": {
+        "sie_21_gnomad_loeuf": {
+          "n": 35237,
+          "exact_median": 0.966,
+          "streaming_median": 0.878,
+          "abs_drift": 0.088,
+          "iqr": 0.636
+        },
+        "sie_21_sider_drug_adr_rates": {
+          "n": 253732,
+          "exact_median": 0.02,
+          "streaming_median": 0.025,
+          "abs_drift": 0.005,
+          "iqr": 0.079
+        },
+        "sie_21_moonshot_ic50": {
+          "n": 1450,
+          "exact_median": 1.805,
+          "streaming_median": 1.855,
+          "abs_drift": 0.05,
+          "iqr": 10.89275
+        },
+        "sie_21_protac_dc50": {
+          "n": 258,
+          "exact_median": 3.9,
+          "streaming_median": 1.7,
+          "abs_drift": 2.2,
+          "iqr": 227.065
+        },
+        "pareto_axis_non_degenerate": true,
+        "pareto_axis_std": {
+          "rmsd_le_2A_rate": 0.00943402,
+          "pb_all_valid_rate": 0.37827293
+        },
+        "pareto_frontier_methods": [
+          {
+            "method": "crystal_structures (none)",
+            "rmsd_le_2A_rate": 1.0,
+            "pb_all_valid_rate": 0.99220273
+          }
+        ]
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    },
+    "EMOL10vZ": {
+      "study_id": "EMOL10vZ",
+      "track": "Track G",
+      "title": "Series EMOL10 Phase III TRACE 2.0 Cryptographic Closure, 268-Study Cumulative Ledger & enter-conjectures Synthesis",
+      "status": "S1_GOLD",
+      "tier": "Tier A+",
+      "contracts": [
+        "CONTRACT-TRACE"
+      ],
+      "metrics": {
+        "emol10_studies_completed": 27,
+        "s1_gold_count": 27,
+        "tier_a_plus_count": 27,
+        "cumulative_emol01_to_emol10_studies": 268,
+        "enter_genomics_packages_loaded": 11,
+        "merkle_root": "31bef8b40bf221d6645602a5fae640036ff85af3eaaa0b583564917c38a57d83",
+        "trace_v2_snapshot_id": "ff35af73b4bed527954e1a340dc2e17c0fac573ba2e38c6045e116e7a6edf0a2",
+        "figures_generated": [
+          "fig1_emol10_posebusters_structural_physics.png",
+          "fig2_emol10_protac_moonshot_censoring.png",
+          "fig3_emol10_gnomad_clingen_civic_pgx.png",
+          "fig4_emol10_tahoe_jump_sider_pareto.png"
+        ],
+        "runtime_seconds": 4.18
+      },
+      "governance": {
+        "PUBLIC_DATA_ONLY": true,
+        "CONTROLLED_ACCESS_DATA": false,
+        "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+        "MISSING_AS_ZERO": false,
+        "BAR_INCREMENT": 0,
+        "automatic_resolution": false,
+        "clinical_use": "BLOCKED"
+      }
+    }
+  },
+  "repo_release": "v134.0.0",
+  "drift_id": "DRIFT-128",
+  "decoupled_tier_summary": {
+    "A+": 19,
+    "A": 4,
+    "B": 4,
+    "S1_GOLD": 27
+  }
+}

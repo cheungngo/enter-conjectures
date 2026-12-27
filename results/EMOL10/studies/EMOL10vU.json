@@ -1,0 +1,82 @@
+{
+  "study_id": "EMOL10vU",
+  "track": "Track F",
+  "title": "Gram-Negative Antimicrobial Activity vs Human ADMET Intersection Sparsity, MIC Censoring & License Audit",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "open_problems": [
+    "PROBLEM-001"
+  ],
+  "contracts": [
+    "CONTRACT-EMOC"
+  ],
+  "metrics": {
+    "E_coli_CHEMBL354_MIC": {
+      "total_records": 250,
+      "total_in_chembl": 89438,
+      "unique_molecules": 172,
+      "relations": {
+        "=": 224,
+        ">": 23,
+        "<": 2,
+        "MISSING": 1
+      },
+      "censored_fraction": 0.1,
+      "median_value_nM": 0.39,
+      "p25_nM": 0.1,
+      "p75_nM": 4.0
+    },
+    "P_aeruginosa_CHEMBL348_MIC": {
+      "total_records": 250,
+      "total_in_chembl": 57708,
+      "unique_molecules": 198,
+      "relations": {
+        "=": 212,
+        ">": 38
+      },
+      "censored_fraction": 0.152,
+      "median_value_nM": 8.0,
+      "p25_nM": 2.0,
+      "p75_nM": 64.0
+    },
+    "A_baumannii_CHEMBL614425_MIC": {
+      "total_records": 250,
+      "total_in_chembl": 17536,
+      "unique_molecules": 67,
+      "relations": {
+        ">": 54,
+        ">=": 4,
+        "=": 189,
+        "<=": 3
+      },
+      "censored_fraction": 0.244,
+      "median_value_nM": 24.0,
+      "p25_nM": 4.0,
+      "p75_nM": 128.0
+    },
+    "scigantic_abx_license_firewall_verified": true,
+    "censoring_finding": "High right-censoring ('>'/'<=') in Gram-negative MIC screens confirms that casting censored bounds to float violates MISSING_AS_ZERO = false."
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-128",
+    "repo_release": "v134.0.0",
+    "grader_version": "2.118.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live multi-modal public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-128.",
+    "baseline_reconciled_from": "v128.0.0 (3,232 studies / 111 suites)",
+    "baseline_reconciled_to": "v134.0.0 (3,423 studies / 124 suites)"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "study_id": "EMOL10vL",
+  "track": "Track C",
+  "title": "Cross-Modal Perturbation Transportability: JUMP-CP Morphological Space vs Tahoe-100M Transcriptional Space",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "open_problems": [
+    "PROBLEM-011",
+    "PROBLEM-014"
+  ],
+  "counterexamples": [
+    "CE-SHARED-LINEAGE-25"
+  ],
+  "metrics": {
+    "tahoe_unique_smiles_audited": 199,
+    "jump_unique_smiles_catalog": 115795,
+    "exact_canonical_smiles_intersection": 1,
+    "shared_smiles_fraction_of_tahoe_slice": 0.00502513,
+    "lineage_note": "Identical SMILES intersection provides direct paired morphology-transcriptome test anchors while flagging LLM-curated MOA lineage non-independence."
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "B",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-128",
+    "repo_release": "v134.0.0",
+    "grader_version": "2.118.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "B",
+    "basis": "Capped at Tier B under DRIFT-128: Tahoe-100M x JUMP-CP exact canonical SMILES intersection is 1/199 (0.50%); sparse cross-modal overlap caps transportability tier.",
+    "baseline_reconciled_from": "v128.0.0 (3,232 studies / 111 suites)",
+    "baseline_reconciled_to": "v134.0.0 (3,423 studies / 124 suites)"
+  }
+}

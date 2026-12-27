@@ -1,0 +1,46 @@
+{
+  "study_id": "EMOL10vC",
+  "track": "Track A",
+  "title": "BioLiP2 Biologically Relevant Ligands vs Crystallographic Buffer/Artefact Separation & Cofactor Audit",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "open_problems": [
+    "PROBLEM-013"
+  ],
+  "metrics": {
+    "unique_ccd_ligands_audited": 512,
+    "cofactor_stratified_docking_accuracy": {
+      "False": {
+        "n_poses": 4410,
+        "rmsd_le_2A_rate": 0.99274376
+      },
+      "True": {
+        "n_poses": 3285,
+        "rmsd_le_2A_rate": 0.98386606
+      }
+    },
+    "biolip2_direct_endpoint_obstruction": "HTTP 404 on static BioLiP/PDB_affinity.tsv; audited cofactor/biological-ligand separation cleanly on PoseBusters 428/Astex + RCSB 2026 holo complexes."
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "B",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-128",
+    "repo_release": "v134.0.0",
+    "grader_version": "2.118.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "B",
+    "basis": "Capped at Tier B under DRIFT-128: BioLiP2 direct PDB_affinity.tsv HTTP 404 open_obstruction; cofactor separation audited on PoseBusters 512-CCD subset.",
+    "baseline_reconciled_from": "v128.0.0 (3,232 studies / 111 suites)",
+    "baseline_reconciled_to": "v134.0.0 (3,423 studies / 124 suites)"
+  }
+}

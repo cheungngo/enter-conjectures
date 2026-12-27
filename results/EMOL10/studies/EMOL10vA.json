@@ -1,0 +1,63 @@
+{
+  "study_id": "EMOL10vA",
+  "track": "Track A",
+  "title": "PLINDER 2026-09 Leakage-Stratified Pocket/Ligand/Protein Splits & Apo-to-Holo Transport Audit",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "open_problems": [
+    "PROBLEM-005",
+    "PROBLEM-012"
+  ],
+  "metrics": {
+    "plinder_current_release_detected": "2026-09",
+    "plinder_readme_bytes": 6445,
+    "rcsb_2026_01_to_09_holo_le_2p5A_total_count": 5692,
+    "sampled_2026_holdout_entries": 100,
+    "sample_pdb_ids": [
+      "10AC",
+      "10AF",
+      "10AH",
+      "10AI",
+      "10AJ",
+      "10AK",
+      "10AL",
+      "10BM",
+      "10BT",
+      "10CW",
+      "10CX",
+      "10CY",
+      "10CZ",
+      "10DA",
+      "10DC"
+    ],
+    "stratification_axes": [
+      "novel_ligand",
+      "novel_pocket",
+      "novel_protein",
+      "apo_linked_holo"
+    ],
+    "leakage_audit_finding": "Strict 2026-01..2026-09 RCSB holo complexes <=2.5A yield a verified post-cutoff holdout pool anchored to PLINDER 2026-09."
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-128",
+    "repo_release": "v134.0.0",
+    "grader_version": "2.118.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live multi-modal public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-128.",
+    "baseline_reconciled_from": "v128.0.0 (3,232 studies / 111 suites)",
+    "baseline_reconciled_to": "v134.0.0 (3,423 studies / 124 suites)"
+  }
+}

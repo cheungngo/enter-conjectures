@@ -1,0 +1,42 @@
+{
+  "study_id": "EMOL10vX",
+  "track": "Track G",
+  "title": "Representation-Invariance Stress Test (SMILES vs InChIKey-14 vs Stereochemistry vs Cross-Modal Space)",
+  "status": "S1_GOLD",
+  "tier": "Tier A+",
+  "open_problems": [
+    "PROBLEM-013",
+    "PROBLEM-016"
+  ],
+  "metrics": {
+    "jump_unique_full_inchikeys": 115795,
+    "jump_unique_connectivity_block14": 115790,
+    "stereoisomer_collapse_fraction_on_2D_block14": 4.318e-05,
+    "moonshot_unique_smiles": 1890,
+    "moonshot_unique_canonical_ids": 1889,
+    "moonshot_racemate_fraction": 0.50605778,
+    "invariance_verdict": "2D connectivity-block matching collapses stereoisomers; strict stereochemical & cross-modal invariance checks are mandatory under PROBLEM-016."
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "automatic_resolution": false,
+    "clinical_use": "BLOCKED"
+  },
+  "rigor_tier": "S1_GOLD",
+  "decoupled_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-128",
+    "repo_release": "v134.0.0",
+    "grader_version": "2.118.0",
+    "legacy_self_grade": "Tier A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live multi-modal public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-128.",
+    "baseline_reconciled_from": "v128.0.0 (3,232 studies / 111 suites)",
+    "baseline_reconciled_to": "v134.0.0 (3,423 studies / 124 suites)"
+  }
+}
