@@ -1,0 +1,56 @@
+{
+  "study_id": "EMOL08vS",
+  "suite": "EMOL08_R1",
+  "track": "Track E — bRo5 Macrocycles, Antibodies & PROTACs",
+  "title": "PROTAC Ternary-Complex Cooperativity vs Binary VHL Affinity Non-Equivalence Audit (BRIDGE-012 / RULE-SEP-087)",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-087"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_fmap"
+  ],
+  "datasets_used": [
+    "chembl_censored/VHL_CHEMBL2364675_exact.json",
+    "protac/tack_dataset_readme.md"
+  ],
+  "metrics": {
+    "vhl_chembl_exact_binders": 44,
+    "vhl_median_pAct": 5.880225,
+    "tack_mentions_protac_db": true,
+    "tack_mentions_protacpedia": true,
+    "protac_modality_contract": {
+      "modality": "degrader",
+      "required_axes": [
+        "binary_warhead_affinity",
+        "ternary_complex_cooperativity_alpha",
+        "dc50_dmax_degradation"
+      ],
+      "missing_axes": [
+        "ternary_complex_cooperativity_alpha",
+        "dc50_dmax_degradation"
+      ],
+      "modality_contract_complete": false
+    }
+  },
+  "open_obstructions": [],
+  "conclusion": "Audited 44 live ChEMBL v37 VHL binders (median pAct 5.88) alongside TACK/PROTAC-DB contracts via entermol.modalities, confirming binary E3 affinity cannot substitute for ternary cooperativity alpha and cellular DC50/Dmax.",
+  "generated_utc": "2026-12-27T14:28:17.990829+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "PROTAC Ternary-Complex Cooperativity vs Binary VHL Affinity Non-Equivalence Audit (BRIDGE-012 / RULE-SEP-087)"
+}

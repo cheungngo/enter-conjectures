@@ -1,0 +1,246 @@
+{
+  "study_id": "EMOL08vU",
+  "suite": "EMOL08_R1",
+  "track": "Track F — Natural Products, Provenance & Counterexamples",
+  "title": "COCONUT (Dec 2026 CC0) & PubChem 20-Compound Natural-Product vs Synthetic Drug Scaffold & PAINS Firewall",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-085",
+    "RULE-SEP-094"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-001",
+    "PROBLEM-014"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "pubchem_natprod/quercetin.json",
+    "pubchem_natprod/curcumin.json",
+    "pubchem_natprod/berberine.json",
+    "pubchem_natprod/resveratrol.json",
+    "pubchem_natprod/spermidine.json",
+    "pubchem_natprod/fisetin.json",
+    "pubchem_natprod/luteolin.json",
+    "pubchem_natprod/apigenin.json",
+    "pubchem_natprod/sulforaphane.json",
+    "pubchem_natprod/urolithin_a.json",
+    "pubchem_natprod/nicotinamide_riboside.json",
+    "pubchem_natprod/metformin.json",
+    "pubchem_natprod/sirolimus.json",
+    "pubchem_natprod/dasatinib.json",
+    "pubchem_natprod/venetoclax.json",
+    "pubchem_natprod/olaparib.json",
+    "pubchem_natprod/semaglutide.json",
+    "pubchem_natprod/estradiol.json",
+    "pubchem_natprod/eflornithine.json",
+    "pubchem_natprod/ciclopirox.json",
+    "coconut/coconut_dec2026_download.html"
+  ],
+  "metrics": {
+    "compounds_audited": 20,
+    "pains_redox_flagged_count": 6,
+    "coconut_dec2026_cc0_portal_live": true,
+    "bro5_compounds_gt500da": 3,
+    "compound_profiles": [
+      {
+        "compound": "quercetin",
+        "mw": 302.23,
+        "xlogp": 1.5,
+        "tpsa": 127.0,
+        "complexity": 488.0,
+        "pains_redox_alert": true,
+        "entermol_audit_status": "{'record_id': 'quercetin', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': True, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "curcumin",
+        "mw": 368.4,
+        "xlogp": 3.2,
+        "tpsa": 93.1,
+        "complexity": 507.0,
+        "pains_redox_alert": true,
+        "entermol_audit_status": "{'record_id': 'curcumin', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': True, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "berberine",
+        "mw": 336.4,
+        "xlogp": 3.6,
+        "tpsa": 40.8,
+        "complexity": 488.0,
+        "pains_redox_alert": false,
+        "entermol_audit_status": "{'record_id': 'berberine', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': False, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "resveratrol",
+        "mw": 228.24,
+        "xlogp": 3.1,
+        "tpsa": 60.7,
+        "complexity": 246.0,
+        "pains_redox_alert": true,
+        "entermol_audit_status": "{'record_id': 'resveratrol', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': True, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "spermidine",
+        "mw": 145.25,
+        "xlogp": -1.0,
+        "tpsa": 64.1,
+        "complexity": 56.0,
+        "pains_redox_alert": false,
+        "entermol_audit_status": "{'record_id': 'spermidine', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': False, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "fisetin",
+        "mw": 286.24,
+        "xlogp": 2.0,
+        "tpsa": 107.0,
+        "complexity": 459.0,
+        "pains_redox_alert": true,
+        "entermol_audit_status": "{'record_id': 'fisetin', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': True, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "luteolin",
+        "mw": 286.24,
+        "xlogp": 1.4,
+        "tpsa": 107.0,
+        "complexity": 447.0,
+        "pains_redox_alert": true,
+        "entermol_audit_status": "{'record_id': 'luteolin', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': True, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "apigenin",
+        "mw": 270.24,
+        "xlogp": 1.7,
+        "tpsa": 87.0,
+        "complexity": 410.0,
+        "pains_redox_alert": true,
+        "entermol_audit_status": "{'record_id': 'apigenin', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': True, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "sulforaphane",
+        "mw": 177.3,
+        "xlogp": 1.4,
+        "tpsa": 80.7,
+        "complexity": 152.0,
+        "pains_redox_alert": false,
+        "entermol_audit_status": "{'record_id': 'sulforaphane', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': False, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "urolithin_a",
+        "mw": 228.2,
+        "xlogp": 2.3,
+        "tpsa": 66.8,
+        "complexity": 317.0,
+        "pains_redox_alert": false,
+        "entermol_audit_status": "{'record_id': 'urolithin_a', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': False, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "nicotinamide_riboside",
+        "mw": 255.25,
+        "xlogp": -1.8,
+        "tpsa": 117.0,
+        "complexity": 314.0,
+        "pains_redox_alert": false,
+        "entermol_audit_status": "{'record_id': 'nicotinamide_riboside', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': False, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "metformin",
+        "mw": 129.16,
+        "xlogp": -1.3,
+        "tpsa": 91.5,
+        "complexity": 132.0,
+        "pains_redox_alert": false,
+        "entermol_audit_status": "{'record_id': 'metformin', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': False, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "sirolimus",
+        "mw": 914.2,
+        "xlogp": 6.0,
+        "tpsa": 195.0,
+        "complexity": 1760.0,
+        "pains_redox_alert": false,
+        "entermol_audit_status": "{'record_id': 'sirolimus', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': False, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "dasatinib",
+        "mw": 488.0,
+        "xlogp": 3.6,
+        "tpsa": 135.0,
+        "complexity": 642.0,
+        "pains_redox_alert": false,
+        "entermol_audit_status": "{'record_id': 'dasatinib', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': False, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "venetoclax",
+        "mw": 868.4,
+        "xlogp": 8.2,
+        "tpsa": 183.0,
+        "complexity": 1640.0,
+        "pains_redox_alert": false,
+        "entermol_audit_status": "{'record_id': 'venetoclax', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': False, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "olaparib",
+        "mw": 434.5,
+        "xlogp": 1.9,
+        "tpsa": 82.1,
+        "complexity": 790.0,
+        "pains_redox_alert": false,
+        "entermol_audit_status": "{'record_id': 'olaparib', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': False, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "semaglutide",
+        "mw": 4114.0,
+        "xlogp": -5.8,
+        "tpsa": 1650.0,
+        "complexity": 9590.0,
+        "pains_redox_alert": false,
+        "entermol_audit_status": "{'record_id': 'semaglutide', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': False, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "estradiol",
+        "mw": 272.4,
+        "xlogp": 4.0,
+        "tpsa": 40.5,
+        "complexity": 382.0,
+        "pains_redox_alert": false,
+        "entermol_audit_status": "{'record_id': 'estradiol', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': False, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "eflornithine",
+        "mw": 182.17,
+        "xlogp": -2.9,
+        "tpsa": 89.3,
+        "complexity": 166.0,
+        "pains_redox_alert": false,
+        "entermol_audit_status": "{'record_id': 'eflornithine', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': False, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      },
+      {
+        "compound": "ciclopirox",
+        "mw": 207.27,
+        "xlogp": 2.0,
+        "tpsa": 40.5,
+        "complexity": 325.0,
+        "pains_redox_alert": false,
+        "entermol_audit_status": "{'record_id': 'ciclopirox', 'material_type': 'pure_compound', 'single_constituent_mechanism_attributable': False, 'interference_risk_flagged': False, 'applicable_rules': ['SEP-055', 'SEP-077']}"
+      }
+    ]
+  },
+  "open_obstructions": [],
+  "conclusion": "Audited 20 live PubChem natural-product and translational compounds against entermol.natural_products (M28) and COCONUT CC0: 6/20 polyphenol/redox compounds triggered PAINS counterscreen firewalls.",
+  "generated_utc": "2026-12-27T14:28:17.992651+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "COCONUT (Dec 2026 CC0) & PubChem 20-Compound Natural-Product vs Synthetic Drug Scaffold & PAINS Firewall"
+}

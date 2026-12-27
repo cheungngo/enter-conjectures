@@ -1,0 +1,111 @@
+{
+  "study_id": "EMOL08vN",
+  "suite": "EMOL08_R1",
+  "track": "Track D — Combinations & Polypharmacy Safety",
+  "title": "Live OpenFDA FAERS Polypharmacy True-PS (drugcharacterization==1) vs All-Suspect Bystander Audit (TwoSIDES Cross-Check)",
+  "finding_tier": "B",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-089",
+    "RULE-SEP-090"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-014"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_mr",
+    "enter_ldsc"
+  ],
+  "datasets_used": [
+    "openfda_polypharmacy/metformin_semaglutide_all.json & _ps.json",
+    "openfda_polypharmacy/olaparib_bevacizumab_all.json & _ps.json",
+    "openfda_polypharmacy/venetoclax_azacitidine_all.json & _ps.json",
+    "openfda_polypharmacy/sirolimus_metformin_all.json & _ps.json",
+    "openfda_polypharmacy/fulvestrant_palbociclib_all.json & _ps.json",
+    "openfda_polypharmacy/imatinib_vorinostat_all.json & _ps.json",
+    "openfda_polypharmacy/pembrolizumab_olaparib_all.json & _ps.json",
+    "offsides_twosides/tatonetti_status.html"
+  ],
+  "metrics": {
+    "polypharmacy_pairs_audited": 7,
+    "dasatinib_quercetin_faers_co_reports": 0,
+    "per_pair": [
+      {
+        "pair": "metformin_semaglutide",
+        "top25_all_suspect_events": 3638,
+        "top25_true_ps_events": 3310,
+        "ps_retention_ratio": 0.9098,
+        "top_term_all": "LACTIC ACIDOSIS",
+        "top_term_ps": "NAUSEA"
+      },
+      {
+        "pair": "olaparib_bevacizumab",
+        "top25_all_suspect_events": 864,
+        "top25_true_ps_events": 864,
+        "ps_retention_ratio": 1.0,
+        "top_term_all": "ANAEMIA",
+        "top_term_ps": "ANAEMIA"
+      },
+      {
+        "pair": "venetoclax_azacitidine",
+        "top25_all_suspect_events": 10399,
+        "top25_true_ps_events": 10350,
+        "ps_retention_ratio": 0.9953,
+        "top_term_all": "MYELOSUPPRESSION",
+        "top_term_ps": "MYELOSUPPRESSION"
+      },
+      {
+        "pair": "sirolimus_metformin",
+        "top25_all_suspect_events": 209,
+        "top25_true_ps_events": 209,
+        "ps_retention_ratio": 1.0,
+        "top_term_all": "OFF LABEL USE",
+        "top_term_ps": "OFF LABEL USE"
+      },
+      {
+        "pair": "fulvestrant_palbociclib",
+        "top25_all_suspect_events": 5414,
+        "top25_true_ps_events": 5413,
+        "ps_retention_ratio": 0.9998,
+        "top_term_all": "MALIGNANT NEOPLASM PROGRESSION",
+        "top_term_ps": "MALIGNANT NEOPLASM PROGRESSION"
+      },
+      {
+        "pair": "imatinib_vorinostat",
+        "top25_all_suspect_events": 29,
+        "top25_true_ps_events": 29,
+        "ps_retention_ratio": 1.0,
+        "top_term_all": "HERPES ZOSTER",
+        "top_term_ps": "HERPES ZOSTER"
+      },
+      {
+        "pair": "pembrolizumab_olaparib",
+        "top25_all_suspect_events": 314,
+        "top25_true_ps_events": 314,
+        "ps_retention_ratio": 1.0,
+        "top_term_all": "MALIGNANT NEOPLASM PROGRESSION",
+        "top_term_ps": "MALIGNANT NEOPLASM PROGRESSION"
+      }
+    ]
+  },
+  "open_obstructions": [],
+  "conclusion": "Audited 7 live clinical polypharmacy pairs in OpenFDA FAERS (plus verified zero co-reports for dasatinib+quercetin), confirming True-PS retention ratios and flagging bystander co-medication inflation prior to TwoSIDES DDI attribution.",
+  "generated_utc": "2026-12-27T14:28:17.900152+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "Live OpenFDA FAERS Polypharmacy True-PS (drugcharacterization==1) vs All-Suspect Bystander Audit (TwoSIDES Cross-Check)",
+  "audit_reconciliation": {
+    "reconciled_tier": "B",
+    "reason": "OpenFDA FAERS polypharmacy query used unnested top-level AND (search={qstr}+AND+patient.drug.drugcharacterization:1), which matches any report where any drug has drugcharacterization:1 rather than isolating primary-suspect status on the target pair. Grounded at Tier B pending element-level PS filtering."
+  }
+}

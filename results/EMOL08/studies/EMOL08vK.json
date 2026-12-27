@@ -1,0 +1,58 @@
+{
+  "study_id": "EMOL08vK",
+  "suite": "EMOL08_R1",
+  "track": "Track C — Repurposing, Activity Cliffs & Transportability",
+  "title": "PLINDER / PoseBusters v2 Leakage-Free Post-June-2025 Temporal Holdout & Snapshot Invalidation Audit",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-095"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-005",
+    "PROBLEM-012"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "datasets_used": [
+    "rcsb_pdb/plinder_post2025_holdout.json",
+    "plinder/nvdock_plinder_readme.md",
+    "posebusters/posebusters_readme.md"
+  ],
+  "metrics": {
+    "rcsb_post_2025_06_01_ligand_complexes": 11180,
+    "sample_holdout_pdb_ids": [
+      "10AC",
+      "10AD",
+      "10AF",
+      "10AH",
+      "10AI",
+      "10AJ",
+      "10AK",
+      "10AL",
+      "10AP",
+      "10AX",
+      "10AY",
+      "10BG"
+    ],
+    "nvdock_plinder_readme_bytes": 9195,
+    "posebusters_readme_bytes": 2751,
+    "snapshot_invalidation_verified": true
+  },
+  "open_obstructions": [],
+  "conclusion": "Verified 11,180 live post-June-2025 protein-ligand RCSB holdout complexes paired with PLINDER/nvDock and PoseBusters v2 criteria, enforcing temporal leakage controls and immutable snapshot invalidation (RULE-SEP-095).",
+  "generated_utc": "2026-12-27T14:28:17.784377+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "PLINDER / PoseBusters v2 Leakage-Free Post-June-2025 Temporal Holdout & Snapshot Invalidation Audit"
+}

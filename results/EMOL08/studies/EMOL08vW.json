@@ -1,0 +1,52 @@
+{
+  "study_id": "EMOL08vW",
+  "suite": "EMOL08_R1",
+  "track": "Track F — Natural Products, Provenance & Counterexamples",
+  "title": "Finite-Registry Counterexample Completeness & 1-Minimal Delta-Debugging Witness Audit (RULE-SEP-091/092/098)",
+  "finding_tier": "A",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-091",
+    "RULE-SEP-092",
+    "RULE-SEP-098"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-006",
+    "PROBLEM-014"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "datasets_used": [
+    "enter-mol v0.9.0 counterexample registry",
+    "chembl_censored/*"
+  ],
+  "metrics": {
+    "enter_mol_registered_counterexamples": 7,
+    "targets_triggering_sep084_bias": 7,
+    "one_minimal_witness_subset": [
+      "GLP1R"
+    ],
+    "guarantees_global_cardinality_minimality": false,
+    "finite_registry_absence_proves_universality": false
+  },
+  "open_obstructions": [],
+  "conclusion": "Verified 7 registered enter-mol v0.9.0 counterexamples and extracted 1-minimal delta-debugging witness ['GLP1R'] from 7 biased panels, enforcing RULE-SEP-092 and RULE-SEP-098.",
+  "generated_utc": "2026-12-27T14:28:17.995512+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "Finite-Registry Counterexample Completeness & 1-Minimal Delta-Debugging Witness Audit (RULE-SEP-091/092/098)",
+  "audit_reconciliation": {
+    "reconciled_tier": "A",
+    "reason": "Registered enter-mol v0.9.0 counterexample audit (7 counterexamples) & 1-minimal delta-debugging witness ['GLP1R'] grounded at Tier A (contract verification)."
+  }
+}

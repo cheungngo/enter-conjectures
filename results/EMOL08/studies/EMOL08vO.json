@@ -1,0 +1,59 @@
+{
+  "study_id": "EMOL08vO",
+  "suite": "EMOL08_R1",
+  "track": "Track D — Combinations & Polypharmacy Safety",
+  "title": "OffSIDES Unlabeled Side-Effect Counterexample Gate & 109B-H08 Baseline Immune Toxicity Audit",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-091",
+    "RULE-SEP-092"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "openfda_polypharmacy/pembrolizumab_olaparib_ps.json",
+    "offsides_twosides/tatonetti_status.html",
+    "enter_conjectures/conjecture_hypothesis_grades_342.json"
+  ],
+  "metrics": {
+    "conjecture_109B_H08": "EVALUATED_LIVE",
+    "pembrolizumab_olaparib_top25_ps_terms": 25,
+    "immune_or_hematologic_terms_in_top25": 3,
+    "top_immune_hematologic_terms": [
+      {
+        "term": "ANAEMIA",
+        "count": 13
+      },
+      {
+        "term": "NEUTROPENIA",
+        "count": 10
+      },
+      {
+        "term": "PYREXIA",
+        "count": 10
+      }
+    ],
+    "counterexample_status": "CANDIDATE_REQUIRES_DOMAIN_ADJUDICATION"
+  },
+  "open_obstructions": [],
+  "conclusion": "Identified 3/25 top True-PS adverse events in live pembrolizumab+olaparib FAERS reports as immune/hematologic toxicities aligned with 109B-H08, enforcing RULE-SEP-091/092 candidate-counterexample gating.",
+  "generated_utc": "2026-12-27T14:28:17.900487+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "OffSIDES Unlabeled Side-Effect Counterexample Gate & 109B-H08 Baseline Immune Toxicity Audit"
+}

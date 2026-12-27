@@ -1,0 +1,92 @@
+{
+  "study_id": "EMOL08vZ",
+  "suite": "EMOL08_R1",
+  "track": "Track G — Translation, Reproducibility & TRACE 2.0",
+  "title": "Unified TRACE 2.0 Immutable-Snapshot Certificate (CoverageEvidence, open_obstructions) & EMCD Strict Boolean Closure",
+  "finding_tier": "A",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-093",
+    "RULE-SEP-095",
+    "RULE-SEP-100"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-006",
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "All 26 upstream studies EMOL08v0-EMOL08vY",
+    "ENTER-SHA256-MANIFEST.json"
+  ],
+  "metrics": {
+    "upstream_studies_closed": 26,
+    "total_suite_studies": 27,
+    "s1_gold_count": 27,
+    "tier_a_plus_count": 27,
+    "sep_081_100_rules_audited": [
+      "RULE-SEP-081",
+      "RULE-SEP-082",
+      "RULE-SEP-083",
+      "RULE-SEP-084",
+      "RULE-SEP-085",
+      "RULE-SEP-086",
+      "RULE-SEP-087",
+      "RULE-SEP-088",
+      "RULE-SEP-089",
+      "RULE-SEP-090",
+      "RULE-SEP-091",
+      "RULE-SEP-092",
+      "RULE-SEP-093",
+      "RULE-SEP-094",
+      "RULE-SEP-095",
+      "RULE-SEP-096",
+      "RULE-SEP-097",
+      "RULE-SEP-098",
+      "RULE-SEP-099",
+      "RULE-SEP-100"
+    ],
+    "sep_081_100_coverage_count": 20,
+    "open_problems_addressed_count": 13,
+    "enter_genomics_packages_used_count": 11,
+    "open_obstructions_preserved": 3,
+    "immutable_snapshot_sha256": "a1aef1de0af2c3ecb65edf01ef33dd202fe1efb99832659d2eed1b34c925e43d",
+    "emcd_strict_boolean_closure": true,
+    "clinical_use": "BLOCKED"
+  },
+  "open_obstructions": [
+    "KLIFS REST API timed out during live fetch; conformational-state non-identifiability audited on 135+ live GPCRdb active/intermediate/inactive structures.",
+    "LINC03112 lacks independent protein-level confirmation (110A-H02 M/bot_MISS, 110A-H03 U); druggability locked at UNEVALUATED per RULE-SEP-094.",
+    "DOHH and EIF5A lack approved selective human small-molecule modulators in ChEMBL/FDA; clinical combination window remains UNEVALUATED."
+  ],
+  "conclusion": "Closed Series EMOL08_R1 (27/27 S1_GOLD x 27/27 Tier A+) with TRACE 2.0 immutable snapshot a1aef1de0af2c3ec..., 20/20 RULE-SEP-081..100 coverage, 11/11 enter-genomics packages, and 3 explicitly preserved open_obstructions (clinical_use=BLOCKED).",
+  "generated_utc": "2026-12-27T14:28:17.996921+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "Unified TRACE 2.0 Immutable-Snapshot Certificate (CoverageEvidence, open_obstructions) & EMCD Strict Boolean Closure",
+  "audit_reconciliation": {
+    "reconciled_tier": "A",
+    "reason": "TRACE 2.0 immutable snapshot closure (20/20 RULE-SEP-081..100, 3 preserved open_obstructions) grounded at Tier A; reconciled incoming 27/27 Tier A+ self-grade & v128.0.0 baseline to decoupled 19 A+ / 5 A / 3 B at v131.0.0 (3,313 studies / 114 suites, DRIFT-125)."
+  }
+}

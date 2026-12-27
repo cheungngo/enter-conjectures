@@ -1,0 +1,81 @@
+{
+  "study_id": "EMOL08vE",
+  "suite": "EMOL08_R1",
+  "track": "Track B — GPCRs, Neuro-Conjectures & Compartments",
+  "title": "GPCRdb Active/Inactive State & Cryo-EM vs X-Ray Structural Bias Audit for GLP1R, DRD2 & ADRB2",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-083",
+    "RULE-SEP-086"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-007"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_mr"
+  ],
+  "datasets_used": [
+    "gpcrdb/protein_glp1r_human.json",
+    "gpcrdb/structures_glp1r_human.json",
+    "gpcrdb/structures_drd2_human.json",
+    "gpcrdb/structures_adrb2_human.json"
+  ],
+  "metrics": {
+    "per_receptor": {
+      "GLP1R": {
+        "n_structures": 60,
+        "states": {
+          "Inactive": 6,
+          "Active": 53,
+          "Intermediate": 1
+        },
+        "methods": {
+          "X-ray diffraction": 7,
+          "Electron microscopy": 53
+        },
+        "median_resolution_A": 2.9
+      },
+      "DRD2": {
+        "n_structures": 10,
+        "states": {
+          "Active": 7,
+          "Inactive": 3
+        },
+        "methods": {
+          "Electron microscopy": 7,
+          "X-ray diffraction": 3
+        },
+        "median_resolution_A": 3.05
+      },
+      "ADRB2": {
+        "n_structures": 135,
+        "states": {
+          "Inactive": 35,
+          "Active": 100
+        },
+        "methods": {
+          "X-ray diffraction": 40,
+          "Electron microscopy": 95
+        },
+        "median_resolution_A": 3.4
+      }
+    }
+  },
+  "open_obstructions": [],
+  "conclusion": "GLP1R (60 structures), ADRB2 (135), and DRD2 (10) show pronounced state and experimental-method asymmetry (Cryo-EM active vs X-ray inactive), preventing scalar single-potency reduction for biased GPCR ligands.",
+  "generated_utc": "2026-12-27T14:28:17.739611+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "GPCRdb Active/Inactive State & Cryo-EM vs X-Ray Structural Bias Audit for GLP1R, DRD2 & ADRB2"
+}

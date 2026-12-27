@@ -1,0 +1,65 @@
+{
+  "study_id": "EMOL08vI",
+  "suite": "EMOL08_R1",
+  "track": "Track C — Repurposing, Activity Cliffs & Transportability",
+  "title": "Broad DepMap PRISM Repurposing Public 24Q2 (6,790 Compounds x 1,898 Cell Lines) MoA Completeness & Cytotoxicity Firewall",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-083",
+    "RULE-SEP-094"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-011"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_cell",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "prism_24q2/Repurposing_Public_24Q2_Extended_Primary_Compound_List.csv",
+    "prism_24q2/Repurposing_Public_24Q2_Cell_Line_Meta_Data.csv"
+  ],
+  "metrics": {
+    "total_prism_compounds": 6790,
+    "total_prism_cell_lines": 1898,
+    "compounds_by_screen": {
+      "REP.300": 241,
+      "REP.PRIMARY": 5271,
+      "REP.1M": 1278
+    },
+    "compounds_missing_moa": 675,
+    "pct_missing_moa": 9.94,
+    "compounds_missing_target": 2376,
+    "pct_missing_target": 34.99,
+    "cell_line_culture_types": {
+      "PR500A": 985,
+      "PR500B": 913
+    },
+    "atlas_v9_targets_hit_in_prism": {
+      "CACNA1S": 19,
+      "ATP2A1": 2,
+      "ATP2A2": 1,
+      "NFKB1": 8,
+      "ODC1": 3,
+      "NAMPT": 6,
+      "GLP1R": 4
+    }
+  },
+  "open_obstructions": [],
+  "conclusion": "Audited 6,790 live PRISM 24Q2 compounds across 1,898 cell-line records: 9.9% lack MoA and 35.0% lack target annotations, requiring strict separation of cytotoxicity screens from mechanism-attributed repurposing (PROBLEM-011).",
+  "generated_utc": "2026-12-27T14:28:17.763538+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "Broad DepMap PRISM Repurposing Public 24Q2 (6,790 Compounds x 1,898 Cell Lines) MoA Completeness & Cytotoxicity Firewall"
+}

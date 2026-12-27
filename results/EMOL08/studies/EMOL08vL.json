@@ -1,0 +1,56 @@
+{
+  "study_id": "EMOL08vL",
+  "suite": "EMOL08_R1",
+  "track": "Track C — Repurposing, Activity Cliffs & Transportability",
+  "title": "Full IEEE-754 Precision, Display-Rounding Feedback & Exact-Median vs Streaming SIE 2.1 Audit (RULE-SEP-088)",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-088"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-006"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "datasets_used": [
+    "ChEMBL v37 12 exact panels",
+    "MoleculeACE 5 live CSVs"
+  ],
+  "metrics": {
+    "chembl_exact_panel_sie_2_1": {
+      "n": 1574,
+      "exact_median": 6.774721,
+      "streaming_approx_median": 6.79133,
+      "abs_drift": 0.016608,
+      "exact_var_ieee754": 2.705053,
+      "display_rounded_1dp_var": 2.706924,
+      "var_rounding_drift_pct": 0.069141
+    },
+    "moleculeace_panel_sie_2_1": {
+      "n": 7921,
+      "exact_median": 7.29243,
+      "streaming_approx_median": 7.294648,
+      "abs_drift": 0.002219,
+      "exact_var_ieee754": 2.187546,
+      "display_rounded_1dp_var": 2.188466,
+      "var_rounding_drift_pct": 0.042065
+    }
+  },
+  "open_obstructions": [],
+  "conclusion": "SIE 2.1 exact-median vs 64-bin streaming drift measured at 0.01661 pAct (ChEMBL, n=1574) and 0.00222 pAct (MoleculeACE, n=7921); 1-decimal display-rounding feedback introduces 0.069% / 0.042% variance drift, confirming RULE-SEP-088.",
+  "generated_utc": "2026-12-27T14:28:17.785552+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "Full IEEE-754 Precision, Display-Rounding Feedback & Exact-Median vs Streaming SIE 2.1 Audit (RULE-SEP-088)"
+}

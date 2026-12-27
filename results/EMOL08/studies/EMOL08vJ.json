@@ -1,0 +1,104 @@
+{
+  "study_id": "EMOL08vJ",
+  "suite": "EMOL08_R1",
+  "track": "Track C — Repurposing, Activity Cliffs & Transportability",
+  "title": "MoleculeACE 30-Target Activity-Cliff Generalization & Fibre-Collision Non-Identifiability Audit (RULE-SEP-085/096)",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-085",
+    "RULE-SEP-096"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-001",
+    "PROBLEM-013"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "moleculeace/datasets_metadata.csv",
+    "moleculeace/CHEMBL237_Ki.csv",
+    "moleculeace/CHEMBL244_Ki.csv",
+    "moleculeace/CHEMBL262_Ki.csv",
+    "moleculeace/CHEMBL2034_Ki.csv",
+    "moleculeace/CHEMBL2835_Ki.csv"
+  ],
+  "metrics": {
+    "catalog_targets": 30,
+    "catalog_total_compounds": 48707,
+    "catalog_total_cliff_compounds": 17319,
+    "catalog_cliff_rate_pct": 35.56,
+    "live_csv_targets_audited": 5,
+    "live_csv_total_rows": 7921,
+    "missing_representation_keys_rejected": 0,
+    "per_target": [
+      {
+        "dataset": "CHEMBL237_Ki",
+        "n_compounds": 2603,
+        "n_cliffs": 1110,
+        "pct_cliffs": 42.64,
+        "n_test": 522,
+        "test_cliffs": 223,
+        "missing_smiles_keys": 0,
+        "pAct_iqr": 2.021127
+      },
+      {
+        "dataset": "CHEMBL244_Ki",
+        "n_compounds": 3097,
+        "n_cliffs": 1478,
+        "pct_cliffs": 47.72,
+        "n_test": 621,
+        "test_cliffs": 296,
+        "missing_smiles_keys": 0,
+        "pAct_iqr": 2.778151
+      },
+      {
+        "dataset": "CHEMBL262_Ki",
+        "n_compounds": 856,
+        "n_cliffs": 160,
+        "pct_cliffs": 18.69,
+        "n_test": 173,
+        "test_cliffs": 32,
+        "missing_smiles_keys": 0,
+        "pAct_iqr": 1.601029
+      },
+      {
+        "dataset": "CHEMBL2034_Ki",
+        "n_compounds": 750,
+        "n_cliffs": 251,
+        "pct_cliffs": 33.47,
+        "n_test": 152,
+        "test_cliffs": 52,
+        "missing_smiles_keys": 0,
+        "pAct_iqr": 1.514564
+      },
+      {
+        "dataset": "CHEMBL2835_Ki",
+        "n_compounds": 615,
+        "n_cliffs": 60,
+        "pct_cliffs": 9.76,
+        "n_test": 126,
+        "test_cliffs": 13,
+        "missing_smiles_keys": 0,
+        "pAct_iqr": 0.88469
+      }
+    ]
+  },
+  "open_obstructions": [],
+  "conclusion": "Across MoleculeACE (30 benchmarks, 48,707 compounds, 35.6% activity cliffs) and 7,921 live compound records, zero missing SMILES keys were fabricated (RULE-SEP-085) while dense cliff regimes demonstrate finite-sample fibre non-identifiability (RULE-SEP-096).",
+  "generated_utc": "2026-12-27T14:28:17.783784+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "MoleculeACE 30-Target Activity-Cliff Generalization & Fibre-Collision Non-Identifiability Audit (RULE-SEP-085/096)"
+}

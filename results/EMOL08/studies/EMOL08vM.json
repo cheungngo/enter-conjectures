@@ -1,0 +1,58 @@
+{
+  "study_id": "EMOL08vM",
+  "suite": "EMOL08_R1",
+  "track": "Track D — Combinations & Polypharmacy Safety",
+  "title": "DrugComb v1.4 (23,165 Live Dose-Response Blocks) 4-Model Synergy Disagreement Audit (ZIP vs Bliss vs Loewe vs HSA)",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-088",
+    "RULE-SEP-093",
+    "RULE-SEP-094"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "datasets_used": [
+    "drugcomb_v1_4/summary_table_v1.4_slice5MB.csv",
+    "drugcomb_v1_4/zenodo_record_11102665.json"
+  ],
+  "metrics": {
+    "live_blocks_parsed": 23165,
+    "complete_4model_blocks": 23165,
+    "unique_drugs_in_slice": 38,
+    "unique_cell_lines_in_slice": 11,
+    "sign_disagreement_blocks": 10908,
+    "sign_disagreement_rate_pct": 47.09,
+    "spearman_zip_bliss": 0.911637,
+    "spearman_zip_loewe": 0.438588,
+    "spearman_bliss_loewe": 0.508623,
+    "spearman_loewe_hsa": 0.726142,
+    "entermol_combination_point_check": {
+      "bliss_reference": 0.61,
+      "bliss_synergy_excess": 0.11,
+      "hsa_reference": 0.4,
+      "hsa_synergy_excess": 0.32,
+      "loewe_combination_index": 0.8,
+      "synergy_definitions_disagree": false
+    }
+  },
+  "open_obstructions": [],
+  "conclusion": "Across 23,165 complete live DrugComb v1.4 dose-response blocks, ZIP/Bliss/Loewe/HSA exhibit opposite synergy vs antagonism signs in 47.1% of blocks (Bliss-Loewe Spearman rho=0.509), proving single-model synergy calls are non-identifiable.",
+  "generated_utc": "2026-12-27T14:28:17.898596+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "DrugComb v1.4 (23,165 Live Dose-Response Blocks) 4-Model Synergy Disagreement Audit (ZIP vs Bliss vs Loewe vs HSA)"
+}

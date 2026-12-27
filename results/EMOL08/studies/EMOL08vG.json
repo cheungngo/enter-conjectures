@@ -1,0 +1,71 @@
+{
+  "study_id": "EMOL08vG",
+  "suite": "EMOL08_R1",
+  "track": "Track B — GPCRs, Neuro-Conjectures & Compartments",
+  "title": "RNA-Protein Genetic Disconnection & Noncanonical Translation Druggability Audit (083H-H14, 109B-H14, LINC03112)",
+  "finding_tier": "B",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-094"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_coloc",
+    "enter_ldsc"
+  ],
+  "datasets_used": [
+    "enter_conjectures/conjecture_hypothesis_grades_342.json",
+    "string/hub_network_human.json"
+  ],
+  "metrics": {
+    "conjectures_audited": [
+      {
+        "id": "083H-H14",
+        "tier": "C",
+        "status": "CATALOGUE_AND_API_VERIFIED"
+      },
+      {
+        "id": "109B-H14",
+        "tier": "M",
+        "status": "NOT_MEASURED"
+      },
+      {
+        "id": "110A-H02",
+        "tier": "M",
+        "status": "bot_MISS"
+      },
+      {
+        "id": "110A-H03",
+        "tier": "U",
+        "status": "NOT_IDENTIFIABLE"
+      }
+    ],
+    "linc03112_in_string_v12_hubs": false,
+    "string_v12_hub_nodes_count": 24,
+    "druggability_status_without_protein_confirmation": "UNEVALUATED"
+  },
+  "open_obstructions": [
+    "LINC03112 lacks independent protein-level confirmation (110A-H02 M/bot_MISS, 110A-H03 U); druggability locked at UNEVALUATED per RULE-SEP-094."
+  ],
+  "conclusion": "Enforced RULE-SEP-094 across 083H-H14, 109B-H14, and LINC03112 (110A-H02/H03): absent independent protein confirmation in STRING v12 / proteomics, druggability remains strictly UNEVALUATED rather than defaulting to pass or zero.",
+  "generated_utc": "2026-12-27T14:28:17.741606+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "RNA-Protein Genetic Disconnection & Noncanonical Translation Druggability Audit (083H-H14, 109B-H14, LINC03112)",
+  "audit_reconciliation": {
+    "reconciled_tier": "B",
+    "reason": "Preserved TRACE 2.0 open_obstruction: LINC03112 lacks independent protein-level confirmation (110A-H02 bot_MISS, 110A-H03 U) and 109B-H14 is NOT_MEASURED; druggability remains UNEVALUATED per RULE-SEP-094. Grounded at Tier B."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "study_id": "EMOL08vP",
+  "suite": "EMOL08_R1",
+  "track": "Track D — Combinations & Polypharmacy Safety",
+  "title": "Polyamine-eIF5A-SOCE-NAD+ (LINK-19) Multi-Agent Potency Dispersion & Clinical Polypharmacy Window Audit",
+  "finding_tier": "B",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-084",
+    "RULE-SEP-094"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_coloc",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "chembl_censored/ODC1_CHEMBL1869_exact.json",
+    "chembl_censored/NAMPT_CHEMBL1744525_exact.json",
+    "openfda_polypharmacy/sirolimus_metformin_ps.json"
+  ],
+  "metrics": {
+    "link19_chembl_potency": {
+      "ODC1": {
+        "n_exact": 34,
+        "median_pAct": 5.818194
+      },
+      "NAMPT": {
+        "n_exact": 150,
+        "median_pAct": 7.560739
+      },
+      "VHL": {
+        "n_exact": 44,
+        "median_pAct": 5.880225
+      },
+      "MTOR": {
+        "n_exact": 150,
+        "median_pAct": 6.988168
+      }
+    },
+    "sirolimus_metformin_ps_top25_total": 209,
+    "sirolimus_metformin_top3_terms": [
+      "OFF LABEL USE",
+      "MELAS SYNDROME",
+      "FATIGUE"
+    ],
+    "dohh_eif5a_direct_approved_inhibitors": 0
+  },
+  "open_obstructions": [
+    "DOHH and EIF5A lack approved selective human small-molecule modulators in ChEMBL/FDA; clinical combination window remains UNEVALUATED."
+  ],
+  "conclusion": "Cross-mapped LINK-19 targets (ODC1, NAMPT, MTOR) against live ChEMBL v37 exact potency and sirolimus+metformin FAERS True-PS profiles, confirming wide potency gaps and unmeasured DOHH/EIF5A human safety windows.",
+  "generated_utc": "2026-12-27T14:28:17.904697+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "Polyamine-eIF5A-SOCE-NAD+ (LINK-19) Multi-Agent Potency Dispersion & Clinical Polypharmacy Window Audit",
+  "audit_reconciliation": {
+    "reconciled_tier": "B",
+    "reason": "Preserved TRACE 2.0 open_obstruction: DOHH and EIF5A lack approved selective human small-molecule modulators in ChEMBL/FDA (clinical combination window UNEVALUATED), and sirolimus+metformin FAERS query used unnested top-level AND. Grounded at Tier B."
+  }
+}

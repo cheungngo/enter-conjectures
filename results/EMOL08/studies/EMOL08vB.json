@@ -1,0 +1,61 @@
+{
+  "study_id": "EMOL08vB",
+  "suite": "EMOL08_R1",
+  "track": "Track A — Bioactivity & Pocket Physics",
+  "title": "CovPDB 2.0 + RCSB PDB Human Covalent Cysteine Warhead & Irreversible Kinetics Firewall (083H-H01)",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-082",
+    "RULE-SEP-083"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-002"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "rcsb_pdb/covalent_cysteine_human.json",
+    "covpdb/covpdb_v2_status.html",
+    "enter_conjectures/conjecture_hypothesis_grades_342.json"
+  ],
+  "metrics": {
+    "rcsb_human_covalent_cysteine_total": 1693,
+    "rcsb_sample_entries_retrieved": 100,
+    "covpdb_v2_portal_live": true,
+    "covpdb_mentions_cysdb": true,
+    "covpdb_mentions_af3": true,
+    "sample_pdb_ids": [
+      "7PK4",
+      "4DMX",
+      "4DMY",
+      "8GT0",
+      "7QGW",
+      "8GT7",
+      "13CV",
+      "13DF",
+      "35YH",
+      "8HE9",
+      "1GMY",
+      "7ZM0"
+    ],
+    "kinetics_firewall": "SEPARATED_kinact_KI_vs_reversible_Ki"
+  },
+  "open_obstructions": [],
+  "conclusion": "Verified 1,693 live human covalent cysteine inhibitor entries in RCSB PDB alongside live CovPDB 2.0 (CysDB + AF3 integration), enforcing strict separation between time-dependent k_inact/K_I warheads and equilibrium Ki (RULE-SEP-082/083).",
+  "generated_utc": "2026-12-27T14:28:17.736230+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "CovPDB 2.0 + RCSB PDB Human Covalent Cysteine Warhead & Irreversible Kinetics Firewall (083H-H01)"
+}

@@ -1,0 +1,179 @@
+{
+  "study_id": "EMOL08vA",
+  "suite": "EMOL08_R1",
+  "track": "Track A — Bioactivity & Pocket Physics",
+  "title": "ChEMBL v37 Exact (=) vs Censored (<,>,<=,>=) Bioactivity Separation Audit (RULE-SEP-084 / BindingDB Split Analog)",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-084"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-013"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "chembl_censored/GLP1R_CHEMBL1784_exact.json & _censored.json",
+    "chembl_censored/ESR1_CHEMBL206_exact.json & _censored.json",
+    "chembl_censored/ESR2_CHEMBL242_exact.json & _censored.json",
+    "chembl_censored/EGFR_CHEMBL203_exact.json & _censored.json",
+    "chembl_censored/CDK4_CHEMBL331_exact.json & _censored.json",
+    "chembl_censored/PARP1_CHEMBL3105_exact.json & _censored.json",
+    "chembl_censored/BCL2_CHEMBL4860_exact.json & _censored.json",
+    "chembl_censored/VHL_CHEMBL2364675_exact.json & _censored.json",
+    "chembl_censored/NAMPT_CHEMBL1744525_exact.json & _censored.json",
+    "chembl_censored/ODC1_CHEMBL1869_exact.json & _censored.json",
+    "chembl_censored/SLC1A2_CHEMBL4105_exact.json & _censored.json",
+    "chembl_censored/MTOR_CHEMBL2842_exact.json & _censored.json"
+  ],
+  "metrics": {
+    "targets_audited": 12,
+    "total_exact_records": 1574,
+    "total_censored_records": 1392,
+    "exact_global_median_pAct": 6.774721,
+    "censored_global_median_pAct": 5.0,
+    "mean_naive_pooling_bias_pAct": 0.897194,
+    "max_naive_pooling_bias_pAct": 1.816012,
+    "targets_exceeding_0_5_log_bias": 7,
+    "per_target": [
+      {
+        "gene": "GLP1R",
+        "chembl_id": "CHEMBL1784",
+        "n_exact": 150,
+        "n_censored": 150,
+        "exact_median_pAct": 7.786582,
+        "censored_median_pAct": 6.0,
+        "naive_pooled_median_pAct": 6.0,
+        "pooling_bias_pAct": 1.786582
+      },
+      {
+        "gene": "ESR1",
+        "chembl_id": "CHEMBL206",
+        "n_exact": 150,
+        "n_censored": 150,
+        "exact_median_pAct": 7.62903,
+        "censored_median_pAct": 5.0,
+        "naive_pooled_median_pAct": 6.0,
+        "pooling_bias_pAct": 1.62903
+      },
+      {
+        "gene": "ESR2",
+        "chembl_id": "CHEMBL242",
+        "n_exact": 150,
+        "n_censored": 150,
+        "exact_median_pAct": 7.022879,
+        "censored_median_pAct": 5.0,
+        "naive_pooled_median_pAct": 6.0,
+        "pooling_bias_pAct": 1.022879
+      },
+      {
+        "gene": "EGFR",
+        "chembl_id": "CHEMBL203",
+        "n_exact": 150,
+        "n_censored": 150,
+        "exact_median_pAct": 4.979304,
+        "censored_median_pAct": 4.30103,
+        "naive_pooled_median_pAct": 4.60206,
+        "pooling_bias_pAct": 0.377244
+      },
+      {
+        "gene": "CDK4",
+        "chembl_id": "CHEMBL331",
+        "n_exact": 150,
+        "n_censored": 150,
+        "exact_median_pAct": 5.782716,
+        "censored_median_pAct": 5.0,
+        "naive_pooled_median_pAct": 5.048184,
+        "pooling_bias_pAct": 0.734532
+      },
+      {
+        "gene": "PARP1",
+        "chembl_id": "CHEMBL3105",
+        "n_exact": 150,
+        "n_censored": 150,
+        "exact_median_pAct": 7.154902,
+        "censored_median_pAct": 5.0,
+        "naive_pooled_median_pAct": 6.48852,
+        "pooling_bias_pAct": 0.666382
+      },
+      {
+        "gene": "BCL2",
+        "chembl_id": "CHEMBL4860",
+        "n_exact": 150,
+        "n_censored": 150,
+        "exact_median_pAct": 6.30103,
+        "censored_median_pAct": 5.0,
+        "naive_pooled_median_pAct": 6.024574,
+        "pooling_bias_pAct": 0.276456
+      },
+      {
+        "gene": "VHL",
+        "chembl_id": "CHEMBL2364675",
+        "n_exact": 44,
+        "n_censored": 11,
+        "exact_median_pAct": 5.880225,
+        "censored_median_pAct": 4.30103,
+        "naive_pooled_median_pAct": 5.744727,
+        "pooling_bias_pAct": 0.135498
+      },
+      {
+        "gene": "NAMPT",
+        "chembl_id": "CHEMBL1744525",
+        "n_exact": 150,
+        "n_censored": 150,
+        "exact_median_pAct": 7.560739,
+        "censored_median_pAct": 5.0,
+        "naive_pooled_median_pAct": 5.744727,
+        "pooling_bias_pAct": 1.816012
+      },
+      {
+        "gene": "ODC1",
+        "chembl_id": "CHEMBL1869",
+        "n_exact": 34,
+        "n_censored": 1,
+        "exact_median_pAct": 5.818194,
+        "censored_median_pAct": 4.522879,
+        "naive_pooled_median_pAct": 5.677781,
+        "pooling_bias_pAct": 0.140413
+      },
+      {
+        "gene": "SLC1A2",
+        "chembl_id": "CHEMBL4105",
+        "n_exact": 146,
+        "n_censored": 30,
+        "exact_median_pAct": 7.199971,
+        "censored_median_pAct": 4.0,
+        "naive_pooled_median_pAct": 6.78499,
+        "pooling_bias_pAct": 0.414981
+      },
+      {
+        "gene": "MTOR",
+        "chembl_id": "CHEMBL2842",
+        "n_exact": 150,
+        "n_censored": 150,
+        "exact_median_pAct": 6.988168,
+        "censored_median_pAct": 5.0,
+        "naive_pooled_median_pAct": 5.221849,
+        "pooling_bias_pAct": 1.766319
+      }
+    ]
+  },
+  "open_obstructions": [],
+  "conclusion": "Across 12 ChEMBL v37 panels (1574 exact vs 1392 censored records), naive pooling distorts median pActivity by up to 1.82 log units (7/12 targets >= 0.5 log bias), empirically enforcing RULE-SEP-084.",
+  "generated_utc": "2026-12-27T14:28:17.735565+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "ChEMBL v37 Exact (=) vs Censored (<,>,<=,>=) Bioactivity Separation Audit (RULE-SEP-084 / BindingDB Split Analog)"
+}

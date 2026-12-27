@@ -1,0 +1,172 @@
+{
+  "study_id": "EMOL08vV",
+  "suite": "EMOL08_R1",
+  "track": "Track F — Natural Products, Provenance & Counterexamples",
+  "title": "DGIdb 5.0 Multi-Source Drug-Gene Lineage Deconvolution (20 Atlas v9 Targets) & MEC 2.0 Effective Evidence Size",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-091"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-014"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "dgidb/dgidb_batch1.json",
+    "dgidb/dgidb_batch2.json"
+  ],
+  "metrics": {
+    "targets_returned_by_dgidb_v5": 19,
+    "total_drug_gene_interactions": 904,
+    "approved_drug_interactions": 340,
+    "multi_source_corroborated_interactions": 144,
+    "multi_source_corroboration_ratio": 0.1593,
+    "top_claim_sources": {
+      "Drug Target Commons": 349,
+      "The ChEMBL Bioactivity Database": 172,
+      "Drug Repurposing Hub": 150,
+      "Guide to Pharmacology": 142,
+      "Therapeutic Target Database": 103,
+      "ClinPGx": 87,
+      "The Druggable Genome: Evaluation of Drug Targets in Clinical Trials Suggests Major Shifts in Molecular Class and Indication (Rask-Andersen, Masuram, Schioth 2014)": 81,
+      "Trends in the exploitation of novel drug targets (Rask-Andersen, et al., 2011)": 31,
+      "FDA Pharmacogenomic Biomarkers": 21,
+      "Systemic viability profiling of anti-cancer drugs (Corsello, et al., 2020)": 15
+    },
+    "per_gene": [
+      {
+        "gene": "ATP2A2",
+        "interactions": 6,
+        "approved_drugs": 3,
+        "multi_source_corroborated": 1
+      },
+      {
+        "gene": "ODC1",
+        "interactions": 9,
+        "approved_drugs": 5,
+        "multi_source_corroborated": 1
+      },
+      {
+        "gene": "SLC1A2",
+        "interactions": 11,
+        "approved_drugs": 2,
+        "multi_source_corroborated": 3
+      },
+      {
+        "gene": "ESR1",
+        "interactions": 271,
+        "approved_drugs": 131,
+        "multi_source_corroborated": 72
+      },
+      {
+        "gene": "ESR2",
+        "interactions": 107,
+        "approved_drugs": 64,
+        "multi_source_corroborated": 30
+      },
+      {
+        "gene": "STIM1",
+        "interactions": 4,
+        "approved_drugs": 2,
+        "multi_source_corroborated": 0
+      },
+      {
+        "gene": "ORAI1",
+        "interactions": 9,
+        "approved_drugs": 1,
+        "multi_source_corroborated": 0
+      },
+      {
+        "gene": "GLP1R",
+        "interactions": 195,
+        "approved_drugs": 28,
+        "multi_source_corroborated": 14
+      },
+      {
+        "gene": "NFKB1",
+        "interactions": 106,
+        "approved_drugs": 32,
+        "multi_source_corroborated": 3
+      },
+      {
+        "gene": "CACNA1S",
+        "interactions": 62,
+        "approved_drugs": 49,
+        "multi_source_corroborated": 10
+      },
+      {
+        "gene": "LMNA",
+        "interactions": 4,
+        "approved_drugs": 2,
+        "multi_source_corroborated": 0
+      },
+      {
+        "gene": "PDCD1",
+        "interactions": 69,
+        "approved_drugs": 12,
+        "multi_source_corroborated": 7
+      },
+      {
+        "gene": "EIF5A",
+        "interactions": 7,
+        "approved_drugs": 2,
+        "multi_source_corroborated": 0
+      },
+      {
+        "gene": "IL7R",
+        "interactions": 5,
+        "approved_drugs": 1,
+        "multi_source_corroborated": 0
+      },
+      {
+        "gene": "CD28",
+        "interactions": 16,
+        "approved_drugs": 2,
+        "multi_source_corroborated": 0
+      },
+      {
+        "gene": "NUP153",
+        "interactions": 1,
+        "approved_drugs": 1,
+        "multi_source_corroborated": 0
+      },
+      {
+        "gene": "NAMPT",
+        "interactions": 11,
+        "approved_drugs": 1,
+        "multi_source_corroborated": 3
+      },
+      {
+        "gene": "LAG3",
+        "interactions": 11,
+        "approved_drugs": 2,
+        "multi_source_corroborated": 0
+      },
+      {
+        "gene": "TCF7",
+        "interactions": 0,
+        "approved_drugs": 0,
+        "multi_source_corroborated": 0
+      }
+    ]
+  },
+  "open_obstructions": [],
+  "conclusion": "Deconvolved 904 live DGIdb 5.0 drug-gene interactions across 19 Atlas v9 / LINK-19 targets: only 144 (15.9%) are corroborated by >=2 independent sources, enforcing MEC 2.0 lineage discounting.",
+  "generated_utc": "2026-12-27T14:28:17.995145+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "DGIdb 5.0 Multi-Source Drug-Gene Lineage Deconvolution (20 Atlas v9 Targets) & MEC 2.0 Effective Evidence Size"
+}

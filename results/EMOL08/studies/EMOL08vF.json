@@ -1,0 +1,84 @@
+{
+  "study_id": "EMOL08vF",
+  "suite": "EMOL08_R1",
+  "track": "Track B — GPCRs, Neuro-Conjectures & Compartments",
+  "title": "Ion-Channel & Glutamatergic/K+ Excitability Target Pharmacological Identifiability (110A-H07, 110B-H03, 106B-H21/H25)",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-094"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-011",
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "chembl_censored/SLC1A2_CHEMBL4105_exact.json",
+    "gtex/median_expression_v8.json",
+    "enter_conjectures/conjecture_hypothesis_grades_342.json"
+  ],
+  "metrics": {
+    "slc1a2_chembl_exact_n": 146,
+    "slc1a2_chembl_censored_n": 30,
+    "unresolved_excitability_conjectures": [
+      {
+        "id": "110A-H07",
+        "tier": "U",
+        "status": "NOT_IDENTIFIABLE"
+      },
+      {
+        "id": "110B-H03",
+        "tier": "D",
+        "status": "DIVERGENT_OR_NULL_WITHIN_PATIENT"
+      },
+      {
+        "id": "106B-H21",
+        "tier": "U",
+        "status": "UNDERPOWERED"
+      },
+      {
+        "id": "106B-H25",
+        "tier": "U",
+        "status": "UNDERPOWERED"
+      }
+    ],
+    "gpbc_bridge_audit": {
+      "algorithm": "GPBC",
+      "emc_branch": "EMC-V",
+      "gene_symbol": "SLC1A2",
+      "disease_id": "EPILEPSY_SCZ",
+      "enter_genomics_packages_linked": 11,
+      "genetic_status": "GENETIC_EVIDENCE_LIMITED",
+      "direction_status": "PHARMACOLOGICAL_DIRECTION_UNRESOLVED",
+      "translation_status": "TRANSLATION_INCOMPLETE",
+      "scalar_target_score_collapsed": false,
+      "applicable_rules": [
+        "SEP-029",
+        "SEP-030",
+        "SEP-074"
+      ],
+      "bar_increment": 0
+    },
+    "gtex_v8_records_checked": 18
+  },
+  "open_obstructions": [],
+  "conclusion": "Live ChEMBL v37 SLC1A2 bioactivity (146 exact, 30 censored) paired with entermol.targets GPBC blocks translational promotion while 110A-H07 (U), 110B-H03 (D), and 106B-H21/H25 (U) remain unverified in directionality.",
+  "generated_utc": "2026-12-27T14:28:17.741096+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "Ion-Channel & Glutamatergic/K+ Excitability Target Pharmacological Identifiability (110A-H07, 110B-H03, 106B-H21/H25)"
+}

@@ -1,0 +1,68 @@
+{
+  "study_id": "EMOL08vQ",
+  "suite": "EMOL08_R1",
+  "track": "Track E — bRo5 Macrocycles, Antibodies & PROTACs",
+  "title": "CycPeptMPDB v1.2 (2,593 Live Cyclic Peptides) Multi-Assay Permeability (PAMPA/Caco-2/MDCK/RRCK) & bRo5 Firewall",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-086",
+    "RULE-SEP-087"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-007",
+    "PROBLEM-016"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "cycpeptmpdb/CycPeptMPDB_Peptide_All.csv"
+  ],
+  "metrics": {
+    "live_cyclic_peptides_parsed": 2593,
+    "multi_assay_overlap_peptides": 262,
+    "per_assay_stats": {
+      "PAMPA": {
+        "n_valid": 2090,
+        "median_logPapp": -5.32,
+        "pct_high_perm_gt_minus6": 71.87
+      },
+      "Caco2": {
+        "n_valid": 563,
+        "median_logPapp": -5.82,
+        "pct_high_perm_gt_minus6": 70.34
+      },
+      "MDCK": {
+        "n_valid": 31,
+        "median_logPapp": -5.19,
+        "pct_high_perm_gt_minus6": 70.97
+      },
+      "RRCK": {
+        "n_valid": 171,
+        "median_logPapp": -5.56,
+        "pct_high_perm_gt_minus6": 71.35
+      }
+    },
+    "median_mw_da": 851.618,
+    "median_2d_tpsa": 186.04,
+    "spearman_pampa_vs_2d_tpsa": 0.346649,
+    "spearman_pampa_vs_mw": 0.346973
+  },
+  "open_obstructions": [],
+  "conclusion": "Audited 2,593 live CycPeptMPDB v1.2 cyclic peptides (median MW 852 Da, 2D TPSA 186 A^2): weak 2D-TPSA correlation with PAMPA (rho=0.347) and sparse cross-assay overlap (262 multi-assay peptides) enforce bRo5 chameleonicity and assay-separation rules.",
+  "generated_utc": "2026-12-27T14:28:17.987813+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "CycPeptMPDB v1.2 (2,593 Live Cyclic Peptides) Multi-Assay Permeability (PAMPA/Caco-2/MDCK/RRCK) & bRo5 Firewall"
+}

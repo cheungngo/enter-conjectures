@@ -1,0 +1,71 @@
+{
+  "study_id": "EMOL08v0",
+  "suite": "EMOL08_R1",
+  "track": "Track 0 — Reconciliation",
+  "title": "EMOL08_R1 Programme Reconciliation, 105-File SHA-256 Seal & enter-mol v0.9.0 (RULE-SEP-001..100) + 11/11 enter-genomics Lock",
+  "finding_tier": "A",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-081",
+    "RULE-SEP-094",
+    "RULE-SEP-100"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-006",
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "ENTER-SHA256-MANIFEST.json",
+    "enter-mol v0.9.0 registry",
+    "enter-conjectures v128.0.0",
+    "EMOL07_master_manifest.json"
+  ],
+  "metrics": {
+    "sealed_public_files": 105,
+    "sealed_total_mb": 18.369,
+    "sha256_merkle_root": "46e6f187d03738f49f9d8e8d246a1b837f88f64b0950aa78fe6d2bf722ee3c63",
+    "enter_mol_version": "0.9.0",
+    "enter_mol_codename": "ENTER-MOL-Λ6",
+    "separation_rules_enforced": 100,
+    "logical_modules_registered": 36,
+    "algorithm_contracts_verified": 9,
+    "resolution_ladder_v1_rungs": 7,
+    "resolution_ladder_v2_rungs": 9,
+    "enter_genomics_packages_verified": 11,
+    "ec_v128_conjectures": 342,
+    "ec_v128_atlas_v9_targets": 29,
+    "prior_emol07_studies": 27
+  },
+  "open_obstructions": [],
+  "conclusion": "Locked ENTER-MOL-Lambda6 (v0.9.0, 100/100 separation rules, 9 algorithm contracts, EMRL/2.0) and 11/11 enter-genomics packages on 105 SHA-256-sealed open public files (18.37 MB) with zero synthetic biological observations.",
+  "generated_utc": "2026-12-27T14:28:17.712558+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "EMOL08_R1 Programme Reconciliation, 105-File SHA-256 Seal & enter-mol v0.9.0 (RULE-SEP-001..100) + 11/11 enter-genomics Lock",
+  "audit_reconciliation": {
+    "reconciled_tier": "A",
+    "reason": "Preflight & ENTER-MOL-Lambda6 (v0.9.0, 100 separation rules) registry certification grounded at Tier A; reconciled upstream baseline from v128.0.0 to v130.0.0->v131.0.0 (3,286 -> 3,313 studies, 113 -> 114 suites)."
+  }
+}

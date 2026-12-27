@@ -1,0 +1,54 @@
+{
+  "study_id": "EMOL08vC",
+  "suite": "EMOL08_R1",
+  "track": "Track A — Bioactivity & Pocket Physics",
+  "title": "BioLiP (Nov 2026) & RCSB PDB Metalloenzyme vs Organic-Ligand Binding Comparability Audit",
+  "finding_tier": "A+",
+  "rigor_tier": "S1_GOLD",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "clinical_use": "BLOCKED",
+  "enter_mol_version": "0.9.0",
+  "enter_mol_rules_audited": [
+    "RULE-SEP-096"
+  ],
+  "enter_mol_open_problems": [
+    "PROBLEM-008"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_coloc"
+  ],
+  "datasets_used": [
+    "biolip/biolip_status_2026.html",
+    "rcsb_pdb/metalloenzyme_human_ligands.json",
+    "enter_conjectures/atlas_v9_target_grades_29.json"
+  ],
+  "metrics": {
+    "rcsb_human_metalloenzyme_ligands_total": 58,
+    "biolip_portal_live": true,
+    "biolip_reported_total_entries": 1735673,
+    "biolip_reported_regular_ligands": 575809,
+    "biolip_reported_metal_ligands": 238223,
+    "atlas_v9_metal_or_nucleotide_targets": [
+      "ATP5F1A",
+      "ATP5F1B",
+      "ATP2A2",
+      "ATP2A1",
+      "NDUFS1",
+      "DOHH"
+    ],
+    "cross_class_unbridged_ranking": "BLOCKED"
+  },
+  "open_obstructions": [],
+  "conclusion": "Verified BioLiP (1,735,673 entries; 238,223 metal ligands vs 575,809 regular ligands) and 58 human metalloenzyme RCSB complexes, blocking unbridged scoring comparisons between coordination-chemistry metal pockets and organic pockets (PROBLEM-008).",
+  "generated_utc": "2026-12-27T14:28:17.737598+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v131.0.0",
+  "drift_issue": "DRIFT-125",
+  "claim_summary": "BioLiP (Nov 2026) & RCSB PDB Metalloenzyme vs Organic-Ligand Binding Comparability Audit"
+}
