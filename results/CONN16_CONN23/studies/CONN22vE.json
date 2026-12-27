@@ -1,0 +1,49 @@
+{
+  "study_id": "CONN22vE",
+  "series": "CONN22",
+  "title": "cgr-v2 Synaptic & XCI Escapee Constraint Audit (High-LOEUF-Penalty Firewall)",
+  "target_anchors": [
+    "cgr_v2",
+    "CONN09",
+    "CONN14"
+  ],
+  "live_datasets": [
+    "gnomAD_v4.1_GraphQL"
+  ],
+  "algorithms_used": [
+    "cgr_enter",
+    "packages.evidence.information_value"
+  ],
+  "metrics": {
+    "synaptic_xci_loeuf": {
+      "SLC12A5": 0.215345,
+      "STIM1": 0.467472,
+      "NUP153": 0.276649,
+      "ATP2A2": 0.200317,
+      "LMNA": 0.412914,
+      "KDM6A": 0.154884,
+      "KDM5C": 0.219701,
+      "DDX3X": 0.173605
+    },
+    "median_loeuf": 0.217523
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "HIGH_CONSTRAINT_CNS_CONFIRMED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Synaptic & XCI escapee anchors show extreme evolutionary constraint (median LOEUF=0.218), mandating gentle allosteric modulation rather than full knockout.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live non-degenerate public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

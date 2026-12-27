@@ -1,0 +1,57 @@
+{
+  "study_id": "CONN19vE",
+  "series": "CONN19",
+  "title": "Post-Mitotic vs. Proliferative Transport Penalty: BRCA1/BARD1 vs. BER/SSBR (OGG1/PARP1)",
+  "target_anchors": [
+    "CONN11vC",
+    "REV001E",
+    "CONN06"
+  ],
+  "live_datasets": [
+    "GTEx_v8_54_Tissues"
+  ],
+  "algorithms_used": [
+    "packages.transport.transport_penalty.compute_transport_penalty",
+    "packages.evidence.claims.separation"
+  ],
+  "metrics": {
+    "brain_mean_log2tpm": {
+      "BRCA1": 1.003724,
+      "BARD1": 0.927467,
+      "OGG1": 3.257465,
+      "PARP1": 5.088789
+    },
+    "non_brain_mean_log2tpm": {
+      "BRCA1": 1.506184,
+      "BARD1": 2.129797,
+      "OGG1": 3.609212,
+      "PARP1": 4.957972
+    },
+    "transport_penalty": {
+      "risk_a_to_b": 0.852394,
+      "risk_b_to_b": 0.241282,
+      "transport_penalty": 0.611113,
+      "relative_transport_inflation": 2.532778,
+      "degrades_under_transport": true
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "POST_MITOTIC_TRANSPORT_PENALTY_CONFIRMED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Quantifies exact brain-vs-body expression divergence separating post-mitotic BER/SSBR (OGG1/PARP1) from proliferative BRCA1/BARD1.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live non-degenerate public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

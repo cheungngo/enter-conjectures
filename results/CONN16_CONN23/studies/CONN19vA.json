@@ -1,0 +1,75 @@
+{
+  "study_id": "CONN19vA",
+  "series": "CONN19",
+  "title": "Immunometabolic Oncology Target Profile & Proliferation-Adjusted Dependency Baseline",
+  "target_anchors": [
+    "rOnc000_rOnc100",
+    "CONN08vE"
+  ],
+  "live_datasets": [
+    "OpenTargets_v4_26.12",
+    "HPA_v26_Cancer",
+    "GTEx_v8_54_Tissues"
+  ],
+  "algorithms_used": [
+    "packages.perturbation.context_audit",
+    "packages.statistics.multiplicity"
+  ],
+  "metrics": {
+    "oncology_profiles": {
+      "SLC7A11": {
+        "ot_diseases": 1082,
+        "hpa_cancer_spec": "Low cancer specificity"
+      },
+      "GPX4": {
+        "ot_diseases": 0,
+        "hpa_cancer_spec": null
+      },
+      "NDUFS1": {
+        "ot_diseases": 655,
+        "hpa_cancer_spec": "Low cancer specificity"
+      },
+      "FOXRED2": {
+        "ot_diseases": 35,
+        "hpa_cancer_spec": "Low cancer specificity"
+      },
+      "SIRT5": {
+        "ot_diseases": 473,
+        "hpa_cancer_spec": "Low cancer specificity"
+      },
+      "ODC1": {
+        "ot_diseases": 506,
+        "hpa_cancer_spec": "Low cancer specificity"
+      },
+      "PDCD1": {
+        "ot_diseases": 2030,
+        "hpa_cancer_spec": "Low cancer specificity"
+      },
+      "CD274": {
+        "ot_diseases": 1931,
+        "hpa_cancer_spec": "Low cancer specificity"
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "SUPPORTED_ONCOLOGY_BASELINE",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[COLAB_REQUIRED_28GB_DEPMAP_FIGSHARE:27993248]"
+  ],
+  "summary": "Maps live Open Targets 26.12 + HPA v26.0 cancer specificity across all 8 SLC7A11-NDUFS1-SIRT5-PDCD1 oncology targets while deferring 28.7 GB DepMap CRISPR CSV to Colab.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "basis": "Baseline/MR/governance/series-closure study decoupled to Tier A under DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

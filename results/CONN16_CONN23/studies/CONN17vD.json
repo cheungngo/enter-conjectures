@@ -1,0 +1,62 @@
+{
+  "study_id": "CONN17vD",
+  "series": "CONN17",
+  "title": "Conformational State-Quotient Stratification: Ordered Pockets vs. Disordered Targets",
+  "target_anchors": [
+    "EMOL07",
+    "EMOL09"
+  ],
+  "live_datasets": [
+    "AlphaFold_DB_v4_API",
+    "RCSB_PDB_Search_v2"
+  ],
+  "algorithms_used": [
+    "packages.physics.conformers.boltzmann",
+    "packages.ensembles.state_quotient"
+  ],
+  "metrics": {
+    "ordered_targets_plddt_ge75": [
+      "SRL",
+      "SLC7A11",
+      "SLC12A5",
+      "FOXRED2",
+      "SIRT5",
+      "TXNDC16",
+      "TRIM63",
+      "FBXO32",
+      "ATP2A2",
+      "KLHL40",
+      "NAMPT",
+      "LMNA"
+    ],
+    "disordered_targets_plddt_lt75": [
+      "ORAI1",
+      "STIM1",
+      "NUP153",
+      "ESR2",
+      "LIMD1",
+      "ESR1"
+    ],
+    "n_ordered": 12,
+    "n_disordered": 6
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "STRATIFIED_CONFORMATIONAL_REGIMES",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Separates 12/18 structurally ordered druggable targets (pLDDT>=75) from 6/18 intrinsically disordered / flexible targets (ORAI1, STIM1, NUP153, ESR2, LIMD1, ESR1) requiring ensemble or degrader modalities.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live non-degenerate public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

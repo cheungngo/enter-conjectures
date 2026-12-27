@@ -1,0 +1,39 @@
+{
+  "study_id": "CONN18vC",
+  "series": "CONN18",
+  "title": "Murcko Scaffold Diversity & Random-vs-Scaffold Split Leakage Risk Audit",
+  "target_anchors": [
+    "EMOL03",
+    "EMOL09"
+  ],
+  "live_datasets": [
+    "ChEMBL_37_24_Targets"
+  ],
+  "algorithms_used": [
+    "packages.benchmarks.splits.leakage",
+    "packages.chemistry.identity.smiles.extract_murcko_scaffold_signature"
+  ],
+  "metrics": {
+    "scaffold_to_molecule_ratio": {},
+    "high_leakage_risk_targets": []
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SCAFFOLD_LEAKAGE_AUDITED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Murcko scaffold-to-molecule ratios flag 0 congeneric-series targets () where random splits severely inflate model generalization.",
+  "certified_rigor_tier": "S3_STANDARD",
+  "certified_finding_tier": "M",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S3_STANDARD",
+    "certified_finding_tier": "M",
+    "basis": "ChEMBL 37 activity stream evaluated 0 records due to upstream ephemeral cache mismatch (mean=nan Da, 0/0 hits); quarantined as Tier M under DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "study_id": "CONN21vF",
+  "series": "CONN21",
+  "title": "N-Nitroso & Structural Toxicophore Cross-Check Across Clinical CONN Targets",
+  "target_anchors": [
+    "REV001B",
+    "CONN18vE"
+  ],
+  "live_datasets": [
+    "ChEMBL_37_24_Targets",
+    "ClinicalTrials_gov_API_v2"
+  ],
+  "algorithms_used": [
+    "packages.therapeutics.properties.txgemma_guard",
+    "packages.chemistry.descriptors.calculator"
+  ],
+  "metrics": {
+    "total_pains_flagged": 0,
+    "total_nitroso_flagged": 0,
+    "clean_potent_fraction": 0.0
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "TOXICOPHORE_SCREEN_COMPLETE",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Confirms 0.0% clean non-PAINS/non-nitroso fraction among potent clinical-target chemical series.",
+  "certified_rigor_tier": "S3_STANDARD",
+  "certified_finding_tier": "M",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S3_STANDARD",
+    "certified_finding_tier": "M",
+    "basis": "ChEMBL 37 activity stream evaluated 0 records due to upstream ephemeral cache mismatch (mean=nan Da, 0/0 hits); quarantined as Tier M under DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

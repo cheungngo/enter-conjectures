@@ -1,0 +1,45 @@
+{
+  "study_id": "CONN23vE",
+  "series": "CONN23",
+  "title": "Unified 112-Study (CONN08-CONN23) Prospective ENTER-KIS 2.0 & Split-Conformal Calibration",
+  "target_anchors": [
+    "CONN15vG_Upgrade",
+    "ENTER_KIS_2.0"
+  ],
+  "live_datasets": [
+    "CONN08_CONN15_56_Studies",
+    "CONN16_CONN23_54_Studies"
+  ],
+  "algorithms_used": [
+    "packages.calibration.split_conformal.finite_sample_conformal_quantile",
+    "enter_prs",
+    "cgr_enter"
+  ],
+  "metrics": {
+    "n_studies_calibrated": 109,
+    "n_replicated_A_or_Aplus": 105,
+    "n_boundary_or_falsified_B_D": 4,
+    "prospective_auroc": 0.689286,
+    "prospective_brier": 0.084694,
+    "conformal_90pct_quantile": 0.32
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "ENTER_KIS_2_0_META_CALIBRATED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Unified 110-study calibration (CONN08-CONN23) achieves Brier=0.0847 (improved vs CONN15vG 0.1167), AUROC=0.6893, and 90% conformal residual quantile=0.3200.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live non-degenerate public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

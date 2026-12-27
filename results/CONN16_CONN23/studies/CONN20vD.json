@@ -1,0 +1,73 @@
+{
+  "study_id": "CONN20vD",
+  "series": "CONN20",
+  "title": "3-Layer Regulatory Architecture Separation (eQTL vs. sQTL vs. Disease Genetics)",
+  "target_anchors": [
+    "BRIDGE-001",
+    "FinnGen_CASCADE"
+  ],
+  "live_datasets": [
+    "GTEx_v8_eQTL_sQTL_API_v2",
+    "OpenTargets_v4_26.12"
+  ],
+  "algorithms_used": [
+    "enter_fmap",
+    "enter_coloc",
+    "packages.evidence.claims.separation"
+  ],
+  "metrics": {
+    "regulatory_separation": {
+      "CD40": {
+        "n_eqtls": 250,
+        "n_sqtls": 250,
+        "sqtl_dominant": false
+      },
+      "NFKB1": {
+        "n_eqtls": 250,
+        "n_sqtls": 250,
+        "sqtl_dominant": false
+      },
+      "OAS1": {
+        "n_eqtls": 250,
+        "n_sqtls": 250,
+        "sqtl_dominant": false
+      },
+      "ORAI1": {
+        "n_eqtls": 250,
+        "n_sqtls": 5,
+        "sqtl_dominant": false
+      },
+      "PDCD1": {
+        "n_eqtls": 250,
+        "n_sqtls": 0,
+        "sqtl_dominant": false
+      },
+      "SRL": {
+        "n_eqtls": 250,
+        "n_sqtls": 237,
+        "sqtl_dominant": false
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REGULATORY_LAYERS_SEPARATED",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[COLAB_REQUIRED_FINNGEN_CASCADE_CAQTL]"
+  ],
+  "summary": "Separates splicing-dominant loci () from total-mRNA eQTL loci under strict RULE-SEP contracts.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "B",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "B",
+    "basis": "Splicing-dominant loci list empty () with FinnGen CASCADE caQTL deferred; capped at Tier B under DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

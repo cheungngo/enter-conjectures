@@ -1,0 +1,50 @@
+{
+  "study_id": "CONN16vB",
+  "series": "CONN16",
+  "title": "Substantia Nigra STIM1-NUP153-SLC12A5 Expression & GLP1R Zero-Expression Control",
+  "target_anchors": [
+    "BRIDGE-012",
+    "BRIDGE-018",
+    "CONN09vC",
+    "CONN15vB"
+  ],
+  "live_datasets": [
+    "GTEx_v8_Brain_Substantia_nigra",
+    "HPA_v26"
+  ],
+  "algorithms_used": [
+    "enter_cell.paired_donor_contrast",
+    "packages.statistics.equivalence"
+  ],
+  "metrics": {
+    "substantia_nigra_tpm": {
+      "SLC12A5": 8.39995,
+      "STIM1": 8.79302,
+      "NUP153": 5.97558,
+      "GLP1R": 0.0,
+      "GPR139": 0.0
+    },
+    "glp1r_zero_confirmed": true
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_SN_BOUNDARY",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[COLAB_REQUIRED_SNRNA_MTX:GSE157783]"
+  ],
+  "summary": "GTEx Substantia Nigra confirms robust SLC12A5 (8.4 TPM), STIM1 (8.8), and NUP153 (6.0) alongside exact zero GLP1R (0.0 TPM).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live non-degenerate public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

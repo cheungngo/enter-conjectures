@@ -1,0 +1,39 @@
+{
+  "study_id": "CONN21vG",
+  "series": "CONN21",
+  "title": "Series CONN21 Translational Safety & Clinical Readiness Scorecard",
+  "target_anchors": [
+    "CONN21vA..vF"
+  ],
+  "live_datasets": [
+    "CONN21_Live_Outputs"
+  ],
+  "algorithms_used": [
+    "packages.credibility.readiness_v3",
+    "packages.calibration.selective_risk"
+  ],
+  "metrics": {
+    "live_faers_drugs": 13,
+    "live_ctgov_targets": 13,
+    "total_trials_audited": 2413
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SERIES_COMPLETE",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "CONN21 integrates live ClinicalTrials.gov v2 attrition, OpenFDA FAERS selective-risk curves, and gnomAD genetic safety constraints.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "basis": "Baseline/MR/governance/series-closure study decoupled to Tier A under DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

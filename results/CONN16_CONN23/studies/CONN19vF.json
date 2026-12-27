@@ -1,0 +1,45 @@
+{
+  "study_id": "CONN19vF",
+  "series": "CONN19",
+  "title": "MitoCarta 3.0 OXPHOS × cgr-v2 Synaptic (SLC12A5) Brain Coupling & Backfire Check",
+  "target_anchors": [
+    "cgr_v2",
+    "CONN09",
+    "HYP-EC-0051"
+  ],
+  "live_datasets": [
+    "MitoCarta_3.0_149_Pathways",
+    "GTEx_v8_13_Brain_Tissues"
+  ],
+  "algorithms_used": [
+    "cgr_enter",
+    "packages.calculus.noncommutativity"
+  ],
+  "metrics": {
+    "mitocarta_pathways_ge2_core_hits": 1,
+    "ndufs1_vs_slc12a5_brain": {
+      "n": 13,
+      "r": 0.838561,
+      "p": 0.000341
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "OXPHOS_SYNAPTIC_COUPLING_MAPPED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Maps 1 MitoCarta 3.0 pathways intersecting CONN core genes and confirms positive brain NDUFS1-SLC12A5 co-architecture (r=0.839, p=3.414e-04).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live non-degenerate public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

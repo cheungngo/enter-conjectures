@@ -1,0 +1,65 @@
+{
+  "study_id": "CONN20vC",
+  "series": "CONN20",
+  "title": "Sex-Stratified XCI Escapee × ESR1/ESR2 × LIMD1 Effect-Size Audit in Live Human Sepsis",
+  "target_anchors": [
+    "HYP-EC-0005",
+    "HYP-EC-0011",
+    "HYP-EC-0020",
+    "CONN14vC"
+  ],
+  "live_datasets": [
+    "GSE185263_Sepsis_N392",
+    "GTEx_v8_eQTL_API_v2"
+  ],
+  "algorithms_used": [
+    "packages.statistics.effect_size.hedges_g_independent",
+    "enter_coloc"
+  ],
+  "metrics": {
+    "xist_stratified_hedges_g": {
+      "KDM6A": {
+        "female_vs_male_hedges_g": 0.428786
+      },
+      "KDM5C": {
+        "female_vs_male_hedges_g": 0.099658
+      },
+      "DDX3X": {
+        "female_vs_male_hedges_g": 0.199092
+      },
+      "ESR1": {
+        "female_vs_male_hedges_g": 0.116159
+      },
+      "ESR2": {
+        "female_vs_male_hedges_g": 0.077472
+      },
+      "LIMD1": {
+        "female_vs_male_hedges_g": -0.064565
+      },
+      "NDUFS1": {
+        "female_vs_male_hedges_g": -0.027512
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_SEX_ESCAPE_GRADIENT",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[COLAB_REQUIRED_FINNGEN_DF13_CHRX_SUMSTATS]"
+  ],
+  "summary": "XIST-stratified sepsis (N=392) confirms elevated female XCI escapees (KDM6A g=0.43, KDM5C g=0.10) alongside balanced autosomal LIMD1.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live non-degenerate public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

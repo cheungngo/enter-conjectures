@@ -1,0 +1,60 @@
+{
+  "study_id": "CONN17vF",
+  "series": "CONN17",
+  "title": "Force-Field Applicability & Membrane/Disorder Domain Audit",
+  "target_anchors": [
+    "EMOL06",
+    "EMOL08"
+  ],
+  "live_datasets": [
+    "AlphaFold_DB_v4_API",
+    "HPA_v26_Subcellular"
+  ],
+  "algorithms_used": [
+    "packages.physics.forcefields.applicability",
+    "packages.atomistic.domain_audit"
+  ],
+  "metrics": {
+    "membrane_or_disordered_restricted": [
+      "SRL",
+      "SLC7A11",
+      "ORAI1",
+      "SLC12A5",
+      "STIM1",
+      "NUP153",
+      "LIMD1",
+      "ATP2A2"
+    ],
+    "standard_ff_applicable": [
+      "FOXRED2",
+      "SIRT5",
+      "ESR2",
+      "TXNDC16",
+      "TRIM63",
+      "ESR1",
+      "FBXO32",
+      "KLHL40",
+      "NAMPT",
+      "LMNA"
+    ]
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "APPLICABILITY_DOMAIN_BOUNDED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Partitions 10/18 soluble folded targets eligible for standard MM force fields vs 8/18 transmembrane/disordered targets requiring explicit bilayer or ensemble contracts.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "basis": "Baseline/MR/governance/series-closure study decoupled to Tier A under DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

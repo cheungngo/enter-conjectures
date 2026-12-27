@@ -1,0 +1,43 @@
+{
+  "study_id": "CONN19vB",
+  "series": "CONN19",
+  "title": "TOST Paired Equivalence Audit Separating Active vs. Null Tissue Perturbations",
+  "target_anchors": [
+    "CONN08vF",
+    "CONN10vF",
+    "TENS-0024"
+  ],
+  "live_datasets": [
+    "GSE121212_Paired_Skin_N48"
+  ],
+  "algorithms_used": [
+    "packages.statistics.equivalence.tost_paired_equivalence",
+    "packages.perturbation.evidence_records"
+  ],
+  "metrics": {
+    "tost_results": {},
+    "n_tost_null": 0,
+    "n_tested": 0
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "TOST_PERTURBATION_SEPARATED",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[COLAB_REQUIRED_19GB_LINCS_L1000:GSE92742_GSE70138]"
+  ],
+  "summary": "TOST equivalence (margin=0.25) across 11 CONN targets in paired human skin separates 0 formally null genes from active inflammatory/metabolic responders.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "B",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "B",
+    "basis": "TOST perturbation separation yielded 0 formally null genes with 19.9 GB LINCS L1000 deferred to Colab; capped at Tier B under DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

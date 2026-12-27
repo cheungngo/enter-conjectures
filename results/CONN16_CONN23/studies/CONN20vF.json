@@ -1,0 +1,93 @@
+{
+  "study_id": "CONN20vF",
+  "series": "CONN20",
+  "title": "Peripheral-to-CNS Power Bias & Whole-Blood Expression Blindspot Firewall",
+  "target_anchors": [
+    "CONN05C",
+    "CONN15vB"
+  ],
+  "live_datasets": [
+    "GTEx_v8_Whole_Blood_vs_Brain"
+  ],
+  "algorithms_used": [
+    "enter_twas",
+    "packages.transport.transport_penalty"
+  ],
+  "metrics": {
+    "blood_vs_brain_tpm": {
+      "SLC7A11": {
+        "whole_blood_tpm": 0.158056,
+        "brain_cortex_tpm": 10.245,
+        "log2_fc_brain_vs_blood": 5.33
+      },
+      "CD40": {
+        "whole_blood_tpm": 4.95385,
+        "brain_cortex_tpm": 2.84866,
+        "log2_fc_brain_vs_blood": -0.78
+      },
+      "NFKB1": {
+        "whole_blood_tpm": 19.6789,
+        "brain_cortex_tpm": 4.68583,
+        "log2_fc_brain_vs_blood": -2.05
+      },
+      "NDUFS1": {
+        "whole_blood_tpm": 3.43826,
+        "brain_cortex_tpm": 17.1455,
+        "log2_fc_brain_vs_blood": 2.29
+      },
+      "SLC12A5": {
+        "whole_blood_tpm": 0.03889,
+        "brain_cortex_tpm": 73.2985,
+        "log2_fc_brain_vs_blood": 9.05
+      },
+      "STIM1": {
+        "whole_blood_tpm": 26.1301,
+        "brain_cortex_tpm": 26.4986,
+        "log2_fc_brain_vs_blood": 0.02
+      },
+      "SRL": {
+        "whole_blood_tpm": 0.062354,
+        "brain_cortex_tpm": 0.518937,
+        "log2_fc_brain_vs_blood": 1.93
+      },
+      "ORAI1": {
+        "whole_blood_tpm": 45.468,
+        "brain_cortex_tpm": 3.68749,
+        "log2_fc_brain_vs_blood": -3.59
+      },
+      "GLP1R": {
+        "whole_blood_tpm": 0.01808,
+        "brain_cortex_tpm": 0.129315,
+        "log2_fc_brain_vs_blood": 0.96
+      },
+      "GPR139": {
+        "whole_blood_tpm": 0.0,
+        "brain_cortex_tpm": 0.0,
+        "log2_fc_brain_vs_blood": 0.0
+      }
+    },
+    "blood_blindspot_cns_genes": [
+      "SLC7A11",
+      "SLC12A5"
+    ]
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "PERIPHERAL_BLINDSPOT_MAPPED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Flags 2 CNS-active genes (SLC7A11, SLC12A5) with Whole_Blood TPM<1.0 where blood eQTL/pQTL studies suffer severe peripheral-to-CNS blindspots.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live non-degenerate public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

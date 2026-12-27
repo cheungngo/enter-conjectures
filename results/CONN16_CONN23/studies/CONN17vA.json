@@ -1,0 +1,97 @@
+{
+  "study_id": "CONN17vA",
+  "series": "CONN17",
+  "title": "Live RCSB PDB vs. AlphaFold v4 Kabsch/TM/lDDT Alignment & pLDDT Disagreement Audit",
+  "target_anchors": [
+    "HYP-EC-0039..0053",
+    "EMOL04_EMOL09"
+  ],
+  "live_datasets": [
+    "AlphaFold_DB_v4_API",
+    "RCSB_PDB_Search_v2",
+    "PDB_3RIY",
+    "PDB_1QKM"
+  ],
+  "algorithms_used": [
+    "packages.structure.alignment.kabsch.compare_coordinates",
+    "packages.structure.confidence.disagreement"
+  ],
+  "metrics": {
+    "n_targets_af": 18,
+    "n_targets_rcsb_gt0": 13,
+    "mean_af_plddt": 77.182222,
+    "af_plddt_by_gene": {
+      "SRL": 84.19,
+      "SLC7A11": 85.56,
+      "ORAI1": 71.31,
+      "SLC12A5": 78.44,
+      "STIM1": 67.81,
+      "NUP153": 43.59,
+      "FOXRED2": 87.12,
+      "SIRT5": 89.81,
+      "ESR2": 69.31,
+      "LIMD1": 56.69,
+      "TXNDC16": 80.81,
+      "TRIM63": 82.75,
+      "ESR1": 66.44,
+      "FBXO32": 79.94,
+      "ATP2A2": 85.44,
+      "KLHL40": 89.44,
+      "NAMPT": 94.25,
+      "LMNA": 76.38
+    },
+    "rcsb_counts": {
+      "SRL": 0,
+      "SLC7A11": 4,
+      "ORAI1": 2,
+      "SLC12A5": 3,
+      "STIM1": 6,
+      "NUP153": 15,
+      "FOXRED2": 0,
+      "SIRT5": 29,
+      "ESR2": 39,
+      "LIMD1": 0,
+      "TXNDC16": 0,
+      "TRIM63": 3,
+      "ESR1": 502,
+      "FBXO32": 0,
+      "ATP2A2": 15,
+      "KLHL40": 1,
+      "NAMPT": 85,
+      "LMNA": 28
+    },
+    "kabsch_exp_vs_af": {
+      "SIRT5": {
+        "n_aligned_ca": 272,
+        "kabsch_rmsd_A": 0.875,
+        "tm_score": 0.9893,
+        "lddt": 0.9842
+      },
+      "ESR2": {
+        "n_aligned_ca": 230,
+        "kabsch_rmsd_A": 3.4232,
+        "tm_score": 0.8932,
+        "lddt": 0.8588
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_STRUCTURAL_CONCORDANCE",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "18/18 targets resolved in AlphaFold v4 (mean pLDDT=77.2, 13/18 with experimental PDBs); real Kabsch alignment yields SIRT5 RMSD=0.88A (TM=0.989) and ESR2 RMSD=3.42A (TM=0.893).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live non-degenerate public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

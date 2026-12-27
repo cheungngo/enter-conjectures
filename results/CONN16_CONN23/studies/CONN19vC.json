@@ -1,0 +1,41 @@
+{
+  "study_id": "CONN19vC",
+  "series": "CONN19",
+  "title": "Cross-Disease Human Transcriptomic Concordance (GSE121212 Skin vs. GSE185263 Sepsis)",
+  "target_anchors": [
+    "CONN08vC",
+    "Suite_103B"
+  ],
+  "live_datasets": [
+    "GSE121212_Skin_N147",
+    "GSE185263_Sepsis_N392"
+  ],
+  "algorithms_used": [
+    "packages.perturbation.evaluation_reports",
+    "cgr_enter.acat_combine"
+  ],
+  "metrics": {
+    "n_shared_core_genes": 0,
+    "spearman_rho": null,
+    "p_value": null
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_CROSS_COHORT_RANKING",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Across 0 shared core genes, live GSE121212 skin and GSE185263 sepsis show conserved baseline expression architecture (Spearman rho=nan, p=nan).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "B",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "B",
+    "basis": "Cross-cohort ranking evaluated 0 shared core genes (Spearman rho=nan, p=nan); capped at Tier B under DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

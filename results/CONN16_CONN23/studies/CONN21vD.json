@@ -1,0 +1,45 @@
+{
+  "study_id": "CONN21vD",
+  "series": "CONN21",
+  "title": "Polypharmacy Bystander Inflation Firewall vs. Levothyroxine Control",
+  "target_anchors": [
+    "rDrugN",
+    "rSup",
+    "CONN13vE"
+  ],
+  "live_datasets": [
+    "OpenFDA_FAERS_Live_API"
+  ],
+  "algorithms_used": [
+    "packages.benchmarks.exposure_graph",
+    "packages.evidence.contradictions.detector"
+  ],
+  "metrics": {
+    "levothyroxine_inflation_ratio": 1.0,
+    "high_bystander_drugs_ge2p5x": [
+      "AMIODARONE",
+      "COLCHICINE",
+      "QUERCETIN",
+      "RALOXIFENE"
+    ]
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "BYSTANDER_FIREWALL_CONFIRMED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Flags 4 drugs with >=2.5x bystander inflation (AMIODARONE, COLCHICINE, QUERCETIN, RALOXIFENE), anchored against LEVOTHYROXINE (1.00x).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live non-degenerate public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

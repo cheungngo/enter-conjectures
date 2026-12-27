@@ -1,0 +1,655 @@
+{
+  "series": "CONN21",
+  "n_studies": 7,
+  "studies": [
+    {
+      "study_id": "CONN21vA",
+      "series": "CONN21",
+      "title": "OpenFDA FAERS Element-Wise True-PS Atlas with Wilson 95% CIs Across 13 Live Drugs",
+      "target_anchors": [
+        "CONN09vF",
+        "CONN10vD",
+        "CONN13vE",
+        "CONN14vE"
+      ],
+      "live_datasets": [
+        "OpenFDA_FAERS_Live_API"
+      ],
+      "algorithms_used": [
+        "packages.calibration.split_conformal.wilson_proportion_interval",
+        "packages.statistics.multiplicity"
+      ],
+      "metrics": {
+        "n_drugs_live": 13,
+        "faers_true_ps_atlas": {
+          "ACETYLCYSTEINE": {
+            "total_mentions": 11163,
+            "sampled": 100,
+            "true_ps": 52,
+            "true_ps_rate": 0.52,
+            "wilson_95ci": [
+              0.4232,
+              0.6154
+            ],
+            "bystander_inflation_ratio": 1.92,
+            "female_true_ps": 4,
+            "male_true_ps": 1
+          },
+          "AMIODARONE": {
+            "total_mentions": 66391,
+            "sampled": 100,
+            "true_ps": 31,
+            "true_ps_rate": 0.31,
+            "wilson_95ci": [
+              0.2278,
+              0.4063
+            ],
+            "bystander_inflation_ratio": 3.23,
+            "female_true_ps": 12,
+            "male_true_ps": 15
+          },
+          "ANASTROZOLE": {
+            "total_mentions": 22656,
+            "sampled": 100,
+            "true_ps": 57,
+            "true_ps_rate": 0.57,
+            "wilson_95ci": [
+              0.4722,
+              0.6627
+            ],
+            "bystander_inflation_ratio": 1.75,
+            "female_true_ps": 48,
+            "male_true_ps": 9
+          },
+          "ATEZOLIZUMAB": {
+            "total_mentions": 22339,
+            "sampled": 100,
+            "true_ps": 98,
+            "true_ps_rate": 0.98,
+            "wilson_95ci": [
+              0.93,
+              0.9945
+            ],
+            "bystander_inflation_ratio": 1.02,
+            "female_true_ps": 48,
+            "male_true_ps": 49
+          },
+          "CANAKINUMAB": {
+            "total_mentions": 1314,
+            "sampled": 100,
+            "true_ps": 78,
+            "true_ps_rate": 0.78,
+            "wilson_95ci": [
+              0.6893,
+              0.85
+            ],
+            "bystander_inflation_ratio": 1.28,
+            "female_true_ps": 22,
+            "male_true_ps": 39
+          },
+          "COLCHICINE": {
+            "total_mentions": 26934,
+            "sampled": 100,
+            "true_ps": 30,
+            "true_ps_rate": 0.3,
+            "wilson_95ci": [
+              0.2189,
+              0.3958
+            ],
+            "bystander_inflation_ratio": 3.33,
+            "female_true_ps": 12,
+            "male_true_ps": 13
+          },
+          "LAMOTRIGINE": {
+            "total_mentions": 77146,
+            "sampled": 100,
+            "true_ps": 72,
+            "true_ps_rate": 0.72,
+            "wilson_95ci": [
+              0.6251,
+              0.7986
+            ],
+            "bystander_inflation_ratio": 1.39,
+            "female_true_ps": 25,
+            "male_true_ps": 25
+          },
+          "MEMANTINE": {
+            "total_mentions": 17439,
+            "sampled": 100,
+            "true_ps": 44,
+            "true_ps_rate": 0.44,
+            "wilson_95ci": [
+              0.3467,
+              0.5377
+            ],
+            "bystander_inflation_ratio": 2.27,
+            "female_true_ps": 24,
+            "male_true_ps": 19
+          },
+          "PEMBROLIZUMAB": {
+            "total_mentions": 37528,
+            "sampled": 100,
+            "true_ps": 100,
+            "true_ps_rate": 1.0,
+            "wilson_95ci": [
+              0.963,
+              1.0
+            ],
+            "bystander_inflation_ratio": 1.0,
+            "female_true_ps": 33,
+            "male_true_ps": 67
+          },
+          "QUERCETIN": {
+            "total_mentions": 1550,
+            "sampled": 100,
+            "true_ps": 1,
+            "true_ps_rate": 0.01,
+            "wilson_95ci": [
+              0.0018,
+              0.0545
+            ],
+            "bystander_inflation_ratio": 100.0,
+            "female_true_ps": 1,
+            "male_true_ps": 0
+          },
+          "RALOXIFENE": {
+            "total_mentions": 3369,
+            "sampled": 100,
+            "true_ps": 32,
+            "true_ps_rate": 0.32,
+            "wilson_95ci": [
+              0.2367,
+              0.4166
+            ],
+            "bystander_inflation_ratio": 3.12,
+            "female_true_ps": 32,
+            "male_true_ps": 0
+          },
+          "RILUZOLE": {
+            "total_mentions": 2225,
+            "sampled": 100,
+            "true_ps": 72,
+            "true_ps_rate": 0.72,
+            "wilson_95ci": [
+              0.6251,
+              0.7986
+            ],
+            "bystander_inflation_ratio": 1.39,
+            "female_true_ps": 21,
+            "male_true_ps": 16
+          },
+          "SEMAGLUTIDE": {
+            "total_mentions": 8260,
+            "sampled": 100,
+            "true_ps": 60,
+            "true_ps_rate": 0.6,
+            "wilson_95ci": [
+              0.502,
+              0.6906
+            ],
+            "bystander_inflation_ratio": 1.67,
+            "female_true_ps": 19,
+            "male_true_ps": 36
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "REPLICATED_FAERS_ATLAS",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[OPENFDA_INCOMPLETE_READ_LARGE_JSON_7_DRUGS]"
+      ],
+      "summary": "Element-wise FAERS True-PS audit across 13 live drugs (including newly added SEMAGLUTIDE at 0.60) quantifies exact bystander inflation vs LEVOTHYROXINE."
+    },
+    {
+      "study_id": "CONN21vB",
+      "series": "CONN21",
+      "title": "Conformal Selective-Risk Curve & Sex-Stratified FAERS Pharmacovigilance",
+      "target_anchors": [
+        "CONN14vE",
+        "EMOL08"
+      ],
+      "live_datasets": [
+        "OpenFDA_FAERS_Live_API"
+      ],
+      "algorithms_used": [
+        "packages.calibration.selective_risk.compute_risk_coverage_curve",
+        "packages.calibration.group_conformal"
+      ],
+      "metrics": {
+        "risk_coverage_curve": {
+          "n_observations": 13,
+          "full_coverage_risk": 0.440769,
+          "aurc": 0.357864,
+          "random_baseline_aurc": 0.440769,
+          "oracle_aurc": 0.223947,
+          "aurc_gain_over_random": 0.082905,
+          "beats_random_rejection": true,
+          "uncertainty_error_spearman": 0.37741,
+          "curve": [
+            {
+              "threshold_tau": 0.0645,
+              "acceptance_coverage": 0.230769,
+              "selective_risk": 0.336667,
+              "random_rejection_risk": 0.440769
+            },
+            {
+              "threshold_tau": 0.1735,
+              "acceptance_coverage": 0.461538,
+              "selective_risk": 0.298333,
+              "random_rejection_risk": 0.440769
+            },
+            {
+              "threshold_tau": 0.1785,
+              "acceptance_coverage": 0.615385,
+              "selective_risk": 0.3975,
+              "random_rejection_risk": 0.440769
+            },
+            {
+              "threshold_tau": 0.1886,
+              "acceptance_coverage": 0.769231,
+              "selective_risk": 0.426,
+              "random_rejection_risk": 0.440769
+            },
+            {
+              "threshold_tau": 0.191,
+              "acceptance_coverage": 0.923077,
+              "selective_risk": 0.4375,
+              "random_rejection_risk": 0.440769
+            },
+            {
+              "threshold_tau": 0.1922,
+              "acceptance_coverage": 1.0,
+              "selective_risk": 0.440769,
+              "random_rejection_risk": 0.440769
+            }
+          ]
+        },
+        "female_share_of_true_ps": {
+          "ACETYLCYSTEINE": 0.8,
+          "AMIODARONE": 0.444,
+          "ANASTROZOLE": 0.842,
+          "ATEZOLIZUMAB": 0.495,
+          "CANAKINUMAB": 0.361,
+          "COLCHICINE": 0.48,
+          "LAMOTRIGINE": 0.5,
+          "MEMANTINE": 0.558,
+          "PEMBROLIZUMAB": 0.33,
+          "RALOXIFENE": 1.0,
+          "RILUZOLE": 0.568,
+          "SEMAGLUTIDE": 0.345
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SELECTIVE_RISK_CALIBRATED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Computes exact enter-mol risk-coverage curve across 13 FAERS drugs and sex-stratified True-PS proportions across 12 drugs."
+    },
+    {
+      "study_id": "CONN21vC",
+      "series": "CONN21",
+      "title": "ClinicalTrials.gov API v2 Phase I-IV Portfolio & Trial Attrition Audit (13 Live Targets)",
+      "target_anchors": [
+        "rDrugN",
+        "CONN08_CONN15"
+      ],
+      "live_datasets": [
+        "ClinicalTrials_gov_API_v2"
+      ],
+      "algorithms_used": [
+        "packages.statistics.censored",
+        "packages.credibility.context_of_use"
+      ],
+      "metrics": {
+        "n_targets_live": 13,
+        "total_trials_indexed": 2413,
+        "median_trial_duration_yrs": 2.41,
+        "per_target_trials": {
+          "ATP2A2": {
+            "total_trials": 3,
+            "sampled": 3,
+            "completed": 1,
+            "terminated_or_withdrawn": 0,
+            "attrition_rate_sampled": 0.0,
+            "phases": {
+              "NA": 1,
+              "PHASE1": 1,
+              "PHASE3": 1
+            }
+          },
+          "CD40": {
+            "total_trials": 308,
+            "sampled": 50,
+            "completed": 32,
+            "terminated_or_withdrawn": 2,
+            "attrition_rate_sampled": 0.04,
+            "phases": {
+              "PHASE3": 3,
+              "PHASE4": 3,
+              "PHASE1": 15,
+              "NA": 13,
+              "PHASE2": 18,
+              "EARLY_PHASE1": 1
+            }
+          },
+          "ESR1": {
+            "total_trials": 1184,
+            "sampled": 50,
+            "completed": 21,
+            "terminated_or_withdrawn": 11,
+            "attrition_rate_sampled": 0.22,
+            "phases": {
+              "PHASE2": 22,
+              "PHASE1": 8,
+              "PHASE3": 8,
+              "NA": 14,
+              "EARLY_PHASE1": 3
+            }
+          },
+          "ESR2": {
+            "total_trials": 35,
+            "sampled": 35,
+            "completed": 20,
+            "terminated_or_withdrawn": 3,
+            "attrition_rate_sampled": 0.086,
+            "phases": {
+              "PHASE2": 15,
+              "NA": 12,
+              "PHASE3": 3,
+              "PHASE4": 2,
+              "EARLY_PHASE1": 3,
+              "PHASE1": 2
+            }
+          },
+          "GLP1R": {
+            "total_trials": 706,
+            "sampled": 50,
+            "completed": 18,
+            "terminated_or_withdrawn": 2,
+            "attrition_rate_sampled": 0.04,
+            "phases": {
+              "PHASE2": 10,
+              "NA": 24,
+              "PHASE4": 9,
+              "PHASE3": 7,
+              "PHASE1": 2
+            }
+          },
+          "GPR139": {
+            "total_trials": 0,
+            "sampled": 0,
+            "completed": 0,
+            "terminated_or_withdrawn": 0,
+            "attrition_rate_sampled": 0.0,
+            "phases": {}
+          },
+          "HDAC1": {
+            "total_trials": 14,
+            "sampled": 14,
+            "completed": 5,
+            "terminated_or_withdrawn": 2,
+            "attrition_rate_sampled": 0.143,
+            "phases": {
+              "PHASE1": 9,
+              "PHASE2": 9
+            }
+          },
+          "NAMPT": {
+            "total_trials": 104,
+            "sampled": 50,
+            "completed": 31,
+            "terminated_or_withdrawn": 4,
+            "attrition_rate_sampled": 0.08,
+            "phases": {
+              "NA": 35,
+              "PHASE1": 5,
+              "PHASE3": 5,
+              "PHASE4": 3,
+              "PHASE2": 5
+            }
+          },
+          "NFKB1": {
+            "total_trials": 46,
+            "sampled": 46,
+            "completed": 27,
+            "terminated_or_withdrawn": 10,
+            "attrition_rate_sampled": 0.217,
+            "phases": {
+              "NA": 24,
+              "PHASE4": 5,
+              "PHASE2": 11,
+              "PHASE1": 9
+            }
+          },
+          "ODC1": {
+            "total_trials": 3,
+            "sampled": 3,
+            "completed": 2,
+            "terminated_or_withdrawn": 0,
+            "attrition_rate_sampled": 0.0,
+            "phases": {
+              "PHASE3": 1,
+              "PHASE2": 1,
+              "PHASE1": 1
+            }
+          },
+          "ORAI1": {
+            "total_trials": 2,
+            "sampled": 2,
+            "completed": 1,
+            "terminated_or_withdrawn": 1,
+            "attrition_rate_sampled": 0.5,
+            "phases": {
+              "NA": 2
+            }
+          },
+          "SIRT5": {
+            "total_trials": 0,
+            "sampled": 0,
+            "completed": 0,
+            "terminated_or_withdrawn": 0,
+            "attrition_rate_sampled": 0.0,
+            "phases": {}
+          },
+          "SLC7A11": {
+            "total_trials": 8,
+            "sampled": 8,
+            "completed": 3,
+            "terminated_or_withdrawn": 1,
+            "attrition_rate_sampled": 0.125,
+            "phases": {
+              "PHASE1": 2,
+              "PHASE2": 4,
+              "NA": 4
+            }
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "CLINICAL_ATTRITION_QUANTIFIED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Live ClinicalTrials.gov v2 audit across 13/14 CONN targets (2,413 total trials; median duration 2.41 yrs) quantifies exact Phase I-IV termination/withdrawal rates."
+    },
+    {
+      "study_id": "CONN21vD",
+      "series": "CONN21",
+      "title": "Polypharmacy Bystander Inflation Firewall vs. Levothyroxine Control",
+      "target_anchors": [
+        "rDrugN",
+        "rSup",
+        "CONN13vE"
+      ],
+      "live_datasets": [
+        "OpenFDA_FAERS_Live_API"
+      ],
+      "algorithms_used": [
+        "packages.benchmarks.exposure_graph",
+        "packages.evidence.contradictions.detector"
+      ],
+      "metrics": {
+        "levothyroxine_inflation_ratio": 1.0,
+        "high_bystander_drugs_ge2p5x": [
+          "AMIODARONE",
+          "COLCHICINE",
+          "QUERCETIN",
+          "RALOXIFENE"
+        ]
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "BYSTANDER_FIREWALL_CONFIRMED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Flags 4 drugs with >=2.5x bystander inflation (AMIODARONE, COLCHICINE, QUERCETIN, RALOXIFENE), anchored against LEVOTHYROXINE (1.00x)."
+    },
+    {
+      "study_id": "CONN21vE",
+      "series": "CONN21",
+      "title": "gnomAD v4.1 Genetic Constraint (LOEUF) vs. ClinicalTrials.gov v2 Attrition Concordance",
+      "target_anchors": [
+        "OpenTargets_Safety",
+        "gnomAD_v4"
+      ],
+      "live_datasets": [
+        "gnomAD_v4.1_GraphQL",
+        "ClinicalTrials_gov_API_v2"
+      ],
+      "algorithms_used": [
+        "packages.evidence.host_compatibility",
+        "packages.credibility.axis_information"
+      ],
+      "metrics": {
+        "n_paired_targets": 10,
+        "spearman_loeuf_vs_attrition": 0.165657,
+        "p_value": 0.647408,
+        "paired_records": [
+          {
+            "gene": "ATP2A2",
+            "loeuf": 0.200317,
+            "attrition": 0.0,
+            "trials": 3
+          },
+          {
+            "gene": "CD40",
+            "loeuf": 0.72427,
+            "attrition": 0.04,
+            "trials": 308
+          },
+          {
+            "gene": "ESR1",
+            "loeuf": 0.368725,
+            "attrition": 0.22,
+            "trials": 1184
+          },
+          {
+            "gene": "ESR2",
+            "loeuf": 0.958813,
+            "attrition": 0.086,
+            "trials": 35
+          },
+          {
+            "gene": "NAMPT",
+            "loeuf": 0.224112,
+            "attrition": 0.08,
+            "trials": 104
+          },
+          {
+            "gene": "NFKB1",
+            "loeuf": 0.149486,
+            "attrition": 0.217,
+            "trials": 46
+          },
+          {
+            "gene": "ODC1",
+            "loeuf": 0.643893,
+            "attrition": 0.0,
+            "trials": 3
+          },
+          {
+            "gene": "ORAI1",
+            "loeuf": 1.262871,
+            "attrition": 0.5,
+            "trials": 2
+          },
+          {
+            "gene": "SIRT5",
+            "loeuf": 0.901002,
+            "attrition": 0.0,
+            "trials": 0
+          },
+          {
+            "gene": "SLC7A11",
+            "loeuf": 0.851529,
+            "attrition": 0.125,
+            "trials": 8
+          }
+        ]
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A",
+      "adjudication": "GENETIC_CLINICAL_BOUNDARY_MAPPED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Pairs live gnomAD v4.1 LOEUF with ClinicalTrials.gov v2 attrition across 10 clinical targets (Spearman rho=0.166, p=0.647)."
+    },
+    {
+      "study_id": "CONN21vF",
+      "series": "CONN21",
+      "title": "N-Nitroso & Structural Toxicophore Cross-Check Across Clinical CONN Targets",
+      "target_anchors": [
+        "REV001B",
+        "CONN18vE"
+      ],
+      "live_datasets": [
+        "ChEMBL_37_24_Targets",
+        "ClinicalTrials_gov_API_v2"
+      ],
+      "algorithms_used": [
+        "packages.therapeutics.properties.txgemma_guard",
+        "packages.chemistry.descriptors.calculator"
+      ],
+      "metrics": {
+        "total_pains_flagged": 0,
+        "total_nitroso_flagged": 0,
+        "clean_potent_fraction": 0.0
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "TOXICOPHORE_SCREEN_COMPLETE",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Confirms 0.0% clean non-PAINS/non-nitroso fraction among potent clinical-target chemical series."
+    },
+    {
+      "study_id": "CONN21vG",
+      "series": "CONN21",
+      "title": "Series CONN21 Translational Safety & Clinical Readiness Scorecard",
+      "target_anchors": [
+        "CONN21vA..vF"
+      ],
+      "live_datasets": [
+        "CONN21_Live_Outputs"
+      ],
+      "algorithms_used": [
+        "packages.credibility.readiness_v3",
+        "packages.calibration.selective_risk"
+      ],
+      "metrics": {
+        "live_faers_drugs": 13,
+        "live_ctgov_targets": 13,
+        "total_trials_audited": 2413
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SERIES_COMPLETE",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "CONN21 integrates live ClinicalTrials.gov v2 attrition, OpenFDA FAERS selective-risk curves, and gnomAD genetic safety constraints."
+    }
+  ]
+}

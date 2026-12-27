@@ -1,0 +1,98 @@
+{
+  "study_id": "CONN20vA",
+  "series": "CONN20",
+  "title": "Plasma-Detectable Target Feasibility & HPA Blood/Secretome Concordance Audit",
+  "target_anchors": [
+    "HYP-EC-0039..0053",
+    "UKB_PPP"
+  ],
+  "live_datasets": [
+    "HPA_v26",
+    "OpenTargets_v4_26.12"
+  ],
+  "algorithms_used": [
+    "enter_coloc",
+    "packages.identifiability.ambiguity"
+  ],
+  "metrics": {
+    "plasma_target_feasibility": {
+      "CD40": {
+        "hpa_blood_rna": null,
+        "hpa_subcell": [
+          "Vesicles",
+          "Plasma membrane"
+        ],
+        "ot_diseases": 1061
+      },
+      "ISG15": {
+        "hpa_blood_rna": null,
+        "hpa_subcell": null,
+        "ot_diseases": 564
+      },
+      "NAMPT": {
+        "hpa_blood_rna": null,
+        "hpa_subcell": [
+          "Nuclear speckles",
+          "Cell Junctions"
+        ],
+        "ot_diseases": 879
+      },
+      "GLP1R": {
+        "hpa_blood_rna": null,
+        "hpa_subcell": [
+          "Nuclear bodies",
+          "Golgi apparatus",
+          "Plasma membrane",
+          "Centrosome"
+        ],
+        "ot_diseases": 1157
+      },
+      "PDCD1": {
+        "hpa_blood_rna": null,
+        "hpa_subcell": null,
+        "ot_diseases": 2030
+      },
+      "OAS1": {
+        "hpa_blood_rna": null,
+        "hpa_subcell": [
+          "Nucleoplasm",
+          "Cytosol"
+        ],
+        "ot_diseases": 377
+      },
+      "SLC7A11": {
+        "hpa_blood_rna": null,
+        "hpa_subcell": [
+          "Vesicles"
+        ],
+        "ot_diseases": 1082
+      },
+      "SRL": {
+        "hpa_blood_rna": null,
+        "hpa_subcell": null,
+        "ot_diseases": 193
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "SUPPORTED_PLASMA_FEASIBILITY",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[COLAB_REQUIRED_UKB_PPP_SYNAPSE:syn51364943_DECODE_PQTL]"
+  ],
+  "summary": "HPA v26.0 + Open Targets 26.12 delineates plasma-accessible immune/metabolic proteins (CD40, NAMPT, ISG15, PDCD1) vs intracellular-restricted targets.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "basis": "Baseline/MR/governance/series-closure study decoupled to Tier A under DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "study_id": "CONN23vC",
+  "series": "CONN23",
+  "title": "Immutable TRACE 2.0 CoverageEvidence & Typed bot_MISS Witness Snapshot",
+  "target_anchors": [
+    "TRACE_2.0",
+    "ENTER_SIS_4.4"
+  ],
+  "live_datasets": [
+    "CONN08_CONN23_Master_Ledgers"
+  ],
+  "algorithms_used": [
+    "packages.calculus.trace.CoverageEvidence",
+    "packages.core.lifted_v2"
+  ],
+  "metrics": {
+    "total_studies_audited": 107,
+    "zero_bot_miss_studies": 77,
+    "typed_deferred_studies": 30,
+    "missing_as_zero": false
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "TRACE_2_0_SNAPSHOT_SEALED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "TRACE 2.0 witness snapshot certifies 77/107 zero-missingness studies and 30 transparently typed bot_MISS studies.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "basis": "Baseline/MR/governance/series-closure study decoupled to Tier A under DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

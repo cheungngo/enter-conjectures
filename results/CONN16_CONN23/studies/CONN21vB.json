@@ -1,0 +1,99 @@
+{
+  "study_id": "CONN21vB",
+  "series": "CONN21",
+  "title": "Conformal Selective-Risk Curve & Sex-Stratified FAERS Pharmacovigilance",
+  "target_anchors": [
+    "CONN14vE",
+    "EMOL08"
+  ],
+  "live_datasets": [
+    "OpenFDA_FAERS_Live_API"
+  ],
+  "algorithms_used": [
+    "packages.calibration.selective_risk.compute_risk_coverage_curve",
+    "packages.calibration.group_conformal"
+  ],
+  "metrics": {
+    "risk_coverage_curve": {
+      "n_observations": 13,
+      "full_coverage_risk": 0.440769,
+      "aurc": 0.357864,
+      "random_baseline_aurc": 0.440769,
+      "oracle_aurc": 0.223947,
+      "aurc_gain_over_random": 0.082905,
+      "beats_random_rejection": true,
+      "uncertainty_error_spearman": 0.37741,
+      "curve": [
+        {
+          "threshold_tau": 0.0645,
+          "acceptance_coverage": 0.230769,
+          "selective_risk": 0.336667,
+          "random_rejection_risk": 0.440769
+        },
+        {
+          "threshold_tau": 0.1735,
+          "acceptance_coverage": 0.461538,
+          "selective_risk": 0.298333,
+          "random_rejection_risk": 0.440769
+        },
+        {
+          "threshold_tau": 0.1785,
+          "acceptance_coverage": 0.615385,
+          "selective_risk": 0.3975,
+          "random_rejection_risk": 0.440769
+        },
+        {
+          "threshold_tau": 0.1886,
+          "acceptance_coverage": 0.769231,
+          "selective_risk": 0.426,
+          "random_rejection_risk": 0.440769
+        },
+        {
+          "threshold_tau": 0.191,
+          "acceptance_coverage": 0.923077,
+          "selective_risk": 0.4375,
+          "random_rejection_risk": 0.440769
+        },
+        {
+          "threshold_tau": 0.1922,
+          "acceptance_coverage": 1.0,
+          "selective_risk": 0.440769,
+          "random_rejection_risk": 0.440769
+        }
+      ]
+    },
+    "female_share_of_true_ps": {
+      "ACETYLCYSTEINE": 0.8,
+      "AMIODARONE": 0.444,
+      "ANASTROZOLE": 0.842,
+      "ATEZOLIZUMAB": 0.495,
+      "CANAKINUMAB": 0.361,
+      "COLCHICINE": 0.48,
+      "LAMOTRIGINE": 0.5,
+      "MEMANTINE": 0.558,
+      "PEMBROLIZUMAB": 0.33,
+      "RALOXIFENE": 1.0,
+      "RILUZOLE": 0.568,
+      "SEMAGLUTIDE": 0.345
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SELECTIVE_RISK_CALIBRATED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Computes exact enter-mol risk-coverage curve across 13 FAERS drugs and sex-stratified True-PS proportions across 12 drugs.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live non-degenerate public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

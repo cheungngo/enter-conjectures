@@ -1,0 +1,48 @@
+{
+  "study_id": "CONN22vF",
+  "series": "CONN22",
+  "title": "ER-Mitochondrial Ca2+ Contact (ATP2A2-NDUFS1) Excitable vs. Non-Excitable Invariance",
+  "target_anchors": [
+    "LINK-19",
+    "CONN13"
+  ],
+  "live_datasets": [
+    "GTEx_v8_54_Tissues",
+    "MitoCarta_3.0_149_Pathways"
+  ],
+  "algorithms_used": [
+    "packages.calculus.invariance",
+    "packages.statistics.equivalence"
+  ],
+  "metrics": {
+    "excitable_tissues": {
+      "n": 16,
+      "r": 0.957043,
+      "p": 0.0
+    },
+    "non_excitable_tissues": {
+      "n": 38,
+      "r": 0.685051,
+      "p": 2e-06
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "EXCITABLE_COUPLING_DIFFERENTIATED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "ATP2A2-NDUFS1 ER-mitochondrial coupling holds across both excitable tissues (r=0.957, n=16) and non-excitable tissues (r=0.685, n=38).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live non-degenerate public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

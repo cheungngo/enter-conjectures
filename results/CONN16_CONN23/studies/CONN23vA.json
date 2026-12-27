@@ -1,0 +1,41 @@
+{
+  "study_id": "CONN23vA",
+  "series": "CONN23",
+  "title": "Live enter-mol v0.9.0 100-Rule Separation Engine (RULE-SEP-001..100) Audit",
+  "target_anchors": [
+    "ENTER_MOL_v0.9.0",
+    "EMOL08",
+    "EMOL09"
+  ],
+  "live_datasets": [
+    "enter_mol_v0.9.0_Rule_Registry",
+    "CONN08_CONN22_Ledgers"
+  ],
+  "algorithms_used": [
+    "packages.evidence.claims.separation.SeparationRuleEngine"
+  ],
+  "metrics": {
+    "total_executable_separation_rules": 100,
+    "sample_prose_violations": 0,
+    "bar_increment": 0
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SEPARATION_RULES_CERTIFIED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Live SeparationRuleEngine verified all 100 executable separation rules (RULE-SEP-001..100) with 0 boundary violations and BAR_INCREMENT=0.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "basis": "Baseline/MR/governance/series-closure study decoupled to Tier A under DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

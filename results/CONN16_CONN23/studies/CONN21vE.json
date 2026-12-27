@@ -1,0 +1,103 @@
+{
+  "study_id": "CONN21vE",
+  "series": "CONN21",
+  "title": "gnomAD v4.1 Genetic Constraint (LOEUF) vs. ClinicalTrials.gov v2 Attrition Concordance",
+  "target_anchors": [
+    "OpenTargets_Safety",
+    "gnomAD_v4"
+  ],
+  "live_datasets": [
+    "gnomAD_v4.1_GraphQL",
+    "ClinicalTrials_gov_API_v2"
+  ],
+  "algorithms_used": [
+    "packages.evidence.host_compatibility",
+    "packages.credibility.axis_information"
+  ],
+  "metrics": {
+    "n_paired_targets": 10,
+    "spearman_loeuf_vs_attrition": 0.165657,
+    "p_value": 0.647408,
+    "paired_records": [
+      {
+        "gene": "ATP2A2",
+        "loeuf": 0.200317,
+        "attrition": 0.0,
+        "trials": 3
+      },
+      {
+        "gene": "CD40",
+        "loeuf": 0.72427,
+        "attrition": 0.04,
+        "trials": 308
+      },
+      {
+        "gene": "ESR1",
+        "loeuf": 0.368725,
+        "attrition": 0.22,
+        "trials": 1184
+      },
+      {
+        "gene": "ESR2",
+        "loeuf": 0.958813,
+        "attrition": 0.086,
+        "trials": 35
+      },
+      {
+        "gene": "NAMPT",
+        "loeuf": 0.224112,
+        "attrition": 0.08,
+        "trials": 104
+      },
+      {
+        "gene": "NFKB1",
+        "loeuf": 0.149486,
+        "attrition": 0.217,
+        "trials": 46
+      },
+      {
+        "gene": "ODC1",
+        "loeuf": 0.643893,
+        "attrition": 0.0,
+        "trials": 3
+      },
+      {
+        "gene": "ORAI1",
+        "loeuf": 1.262871,
+        "attrition": 0.5,
+        "trials": 2
+      },
+      {
+        "gene": "SIRT5",
+        "loeuf": 0.901002,
+        "attrition": 0.0,
+        "trials": 0
+      },
+      {
+        "gene": "SLC7A11",
+        "loeuf": 0.851529,
+        "attrition": 0.125,
+        "trials": 8
+      }
+    ]
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "GENETIC_CLINICAL_BOUNDARY_MAPPED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Pairs live gnomAD v4.1 LOEUF with ClinicalTrials.gov v2 attrition across 10 clinical targets (Spearman rho=0.166, p=0.647).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "basis": "Baseline/MR/governance/series-closure study decoupled to Tier A under DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

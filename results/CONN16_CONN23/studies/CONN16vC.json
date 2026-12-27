@@ -1,0 +1,66 @@
+{
+  "study_id": "CONN16vC",
+  "series": "CONN16",
+  "title": "Heart LV vs. Brain Cortex Transportability of LMNA-ATP2A2-SRL-NAMPT",
+  "target_anchors": [
+    "HYP-EC-0047",
+    "HYP-EC-0051",
+    "CONN11vA"
+  ],
+  "live_datasets": [
+    "GTEx_v8_Heart_LV_vs_Cortex",
+    "HPA_v26"
+  ],
+  "algorithms_used": [
+    "packages.transport.transport_penalty.compute_transport_penalty",
+    "packages.statistics.multiplicity"
+  ],
+  "metrics": {
+    "heart_lv_vs_cortex": {
+      "LMNA": {
+        "heart_lv_tpm": 50.4412,
+        "cortex_tpm": 11.031
+      },
+      "ATP2A2": {
+        "heart_lv_tpm": 397.236,
+        "cortex_tpm": 70.6266
+      },
+      "SRL": {
+        "heart_lv_tpm": 168.796,
+        "cortex_tpm": 0.518937
+      },
+      "NAMPT": {
+        "heart_lv_tpm": 25.904,
+        "cortex_tpm": 9.71585
+      }
+    },
+    "transport_penalty": {
+      "risk_a_to_b": 3.175974,
+      "risk_b_to_b": 0.25,
+      "transport_penalty": 2.925974,
+      "relative_transport_inflation": 11.703895,
+      "degrades_under_transport": true
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "HEART_BRAIN_SPLIT_QUANTIFIED",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[COLAB_REQUIRED_465MB_HEART_SNRNA:GSE183852]"
+  ],
+  "summary": "Heart LV exhibits dramatic SRL (168.8 vs 0.52 TPM) and ATP2A2 (397.2) enrichment over cortex.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live non-degenerate public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

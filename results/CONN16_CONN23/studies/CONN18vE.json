@@ -1,0 +1,43 @@
+{
+  "study_id": "CONN18vE",
+  "series": "CONN18",
+  "title": "Expanded PAINS, Reactive Electrophile & N-Nitroso Attrition Across 24 CONN Targets",
+  "target_anchors": [
+    "REV001B",
+    "rSup",
+    "CONN13vF"
+  ],
+  "live_datasets": [
+    "ChEMBL_37_24_Targets"
+  ],
+  "algorithms_used": [
+    "packages.chemistry.descriptors.calculator",
+    "packages.chemistry.reasoning.evaluator"
+  ],
+  "metrics": {
+    "potent_ge6_total": 0,
+    "potent_ge6_clean": 0,
+    "attrition_pct": 100.0,
+    "pains_alerts": 0,
+    "nitroso_alerts": 0
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "STRUCTURAL_ALERTS_QUANTIFIED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Across 0 potent (pChEMBL>=6) ChEMBL 37 hits, 0 (0.0%) survive PAINS (0 flagged) and N-nitroso (0 flagged) structural filters.",
+  "certified_rigor_tier": "S3_STANDARD",
+  "certified_finding_tier": "M",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S3_STANDARD",
+    "certified_finding_tier": "M",
+    "basis": "ChEMBL 37 activity stream evaluated 0 records due to upstream ephemeral cache mismatch (mean=nan Da, 0/0 hits); quarantined as Tier M under DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "study_id": "CONN22vC",
+  "series": "CONN22",
+  "title": "MitoCarta 3.0 Complex I-V Stoichiometric Coupling Across 54 Tissues vs. Acute Sepsis",
+  "target_anchors": [
+    "HYP-EC-0051",
+    "CONN15vA"
+  ],
+  "live_datasets": [
+    "MitoCarta_3.0_149_Pathways",
+    "GTEx_v8_54_Tissues",
+    "GSE185263_Sepsis_N392"
+  ],
+  "algorithms_used": [
+    "packages.calculus.noncommutativity",
+    "cgr_enter.acat_combine"
+  ],
+  "metrics": {
+    "ndufs1_atp5f1b_54t": {
+      "n": 54,
+      "r": 0.831807,
+      "p": 0.0
+    },
+    "ndufs1_atp5f1b_sepsis": {
+      "n": 392,
+      "r": 0.717611,
+      "p": 0.0
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "STOICHIOMETRY_CONSERVED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "NDUFS1-ATP5F1B OXPHOS stoichiometry holds tightly across 54 GTEx tissues (r=0.832, p=6.67e-15) and persists in live sepsis blood (r=0.718).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live non-degenerate public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

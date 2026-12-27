@@ -1,0 +1,41 @@
+{
+  "study_id": "CONN18vD",
+  "series": "CONN18",
+  "title": "CNS vs. Peripheral Physicochemical Descriptor & BBB Viability Audit",
+  "target_anchors": [
+    "CONN09vF",
+    "CONN14vD",
+    "CONN15vB"
+  ],
+  "live_datasets": [
+    "ChEMBL_37_24_Targets"
+  ],
+  "algorithms_used": [
+    "packages.chemistry.descriptors.calculator.compute_descriptors",
+    "packages.therapeutics.datasets.tdc"
+  ],
+  "metrics": {
+    "target_median_mw": {},
+    "cns_mean_of_medians_mw": null,
+    "periph_mean_of_medians_mw": null
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "PHYSCHEM_BBB_STRATIFIED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "enter-mol descriptor calculation across 24 targets contrasts CNS ligand MW (mean=nan Da) against peripheral targets (nan Da).",
+  "certified_rigor_tier": "S3_STANDARD",
+  "certified_finding_tier": "M",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S3_STANDARD",
+    "certified_finding_tier": "M",
+    "basis": "ChEMBL 37 activity stream evaluated 0 records due to upstream ephemeral cache mismatch (mean=nan Da, 0/0 hits); quarantined as Tier M under DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

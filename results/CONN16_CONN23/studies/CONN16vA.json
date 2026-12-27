@@ -1,0 +1,112 @@
+{
+  "study_id": "CONN16vA",
+  "series": "CONN16",
+  "title": "NVU Compartment Transport Penalty & Astrocyte/Myeloid Triad Boundary",
+  "target_anchors": [
+    "HYP-EC-0046",
+    "HYP-EC-0048",
+    "HYP-EC-0041",
+    "CONN08vA"
+  ],
+  "live_datasets": [
+    "GTEx_v8_13_Brain_Tissues",
+    "GSE185263_Sepsis_N392",
+    "HPA_v26_Brain_snRNA"
+  ],
+  "algorithms_used": [
+    "enter_cell.donor_clustered_ols",
+    "packages.transport.transport_penalty.compute_transport_penalty"
+  ],
+  "metrics": {
+    "pair_contrasts": {
+      "SLC7A11__CD40": {
+        "brain_adj": {
+          "n": 13,
+          "r": -0.777191,
+          "p": 0.001771
+        },
+        "sepsis_adj": {
+          "n": 392,
+          "r": 0.217901,
+          "p": 1.3e-05
+        }
+      },
+      "SLC7A11__NDUFS1": {
+        "brain_adj": {
+          "n": 13,
+          "r": -0.346063,
+          "p": 0.246757
+        },
+        "sepsis_adj": {
+          "n": 392,
+          "r": 0.619646,
+          "p": 0.0
+        }
+      },
+      "CD40__NFKB1": {
+        "brain_adj": {
+          "n": 13,
+          "r": 0.944391,
+          "p": 1e-06
+        },
+        "sepsis_adj": {
+          "n": 392,
+          "r": 0.417675,
+          "p": 0.0
+        }
+      },
+      "NDUFS1__FOXRED2": {
+        "brain_adj": {
+          "n": 13,
+          "r": 0.812279,
+          "p": 0.000742
+        },
+        "sepsis_adj": {
+          "n": 392,
+          "r": 0.513431,
+          "p": 0.0
+        }
+      },
+      "NFKB1__FOXRED2": {
+        "brain_adj": {
+          "n": 13,
+          "r": 0.309733,
+          "p": 0.303084
+        },
+        "sepsis_adj": {
+          "n": 392,
+          "r": 0.295334,
+          "p": 0.0
+        }
+      }
+    },
+    "transport_penalty": {
+      "risk_a_to_b": 0.334567,
+      "risk_b_to_b": 0.08,
+      "transport_penalty": 0.254567,
+      "relative_transport_inflation": 3.182086,
+      "degrades_under_transport": true
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SUPPORTED_TRANSPORT_BOUNDARY",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[COLAB_REQUIRED_SNRNA_H5:GSE174367_GSE148822]"
+  ],
+  "summary": "Cross-compartment transport penalty from 13 GTEx brain regions to GSE185263 sepsis blood quantifies exact myeloid attenuation (penalty=0.255).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live non-degenerate public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

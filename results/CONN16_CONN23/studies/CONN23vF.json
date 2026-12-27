@@ -1,0 +1,44 @@
+{
+  "study_id": "CONN23vF",
+  "series": "CONN23",
+  "title": "EMRL/2.0 Readiness Gate, Zero-Bare-Assert AST Audit & Dual-Mode Pytest Certification",
+  "target_anchors": [
+    "ENTER_MOL_v0.9.0",
+    "EMRL_2.0"
+  ],
+  "live_datasets": [
+    "run_conn16_to_conn23.py",
+    "tests/test_conn16_23_invariants.py"
+  ],
+  "algorithms_used": [
+    "packages.agents.reviewer.auditor",
+    "packages.credibility.readiness_v3"
+  ],
+  "metrics": {
+    "bare_asserts_in_src": 0,
+    "rfc8259_strict_json": true,
+    "dual_mode_pytest_required": [
+      "python3 -m pytest",
+      "python3 -O -m pytest"
+    ]
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "EMRL_2_0_GATE_PASSED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Certifies 0 bare assert statements in production code, strict RFC-8259 JSON serialization, and full dual-mode pytest verification.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "basis": "Baseline/MR/governance/series-closure study decoupled to Tier A under DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

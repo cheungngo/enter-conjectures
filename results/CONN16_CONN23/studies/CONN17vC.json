@@ -1,0 +1,53 @@
+{
+  "study_id": "CONN17vC",
+  "series": "CONN17",
+  "title": "Experimental Holo-Structure Backbone Geometry & PoseBusters-Like Validity Audit",
+  "target_anchors": [
+    "CONN08vF",
+    "CONN10vF",
+    "CONN14vD"
+  ],
+  "live_datasets": [
+    "PDB_3RIY",
+    "PDB_1QKM"
+  ],
+  "algorithms_used": [
+    "packages.structure.validation.posebusters_like",
+    "packages.physics.energy.errors"
+  ],
+  "metrics": {
+    "backbone_geometry": {
+      "SIRT5": {
+        "n_consecutive_ca": 271,
+        "median_ca_dist_A": 3.813266,
+        "steric_clashes_lt2p8A": 0,
+        "chain_breaks_gt4p2A": 0
+      },
+      "ESR2": {
+        "n_consecutive_ca": 227,
+        "median_ca_dist_A": 3.8117,
+        "steric_clashes_lt2p8A": 0,
+        "chain_breaks_gt4p2A": 0
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "VALIDATED_CO_CRYSTAL_GEOMETRY",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "SIRT5 (3RIY) and ESR2 (1QKM) experimental chains pass physical backbone validity with 0 C-alpha steric clashes (<2.8A) and canonical ~3.8A consecutive spacing.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "basis": "Full live non-degenerate public-data empirical study certified Tier A+ under ENTER-SIS 4.4 / DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}

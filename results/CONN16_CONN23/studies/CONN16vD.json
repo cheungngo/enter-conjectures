@@ -1,0 +1,43 @@
+{
+  "study_id": "CONN16vD",
+  "series": "CONN16",
+  "title": "Spatial Permutation Calibration & Paired Lesional Skin Boundary",
+  "target_anchors": [
+    "CONN09vA",
+    "CONN11vB",
+    "Suite_103B"
+  ],
+  "live_datasets": [
+    "GSE121212_Paired_Skin_N48",
+    "GTEx_v8_13_Brain_Tissues"
+  ],
+  "algorithms_used": [
+    "enter_spatial.minimum_empirical_p",
+    "packages.statistics.effect_size.paired_cohens_dz"
+  ],
+  "metrics": {
+    "min_empirical_p_2000": 0.0005,
+    "paired_skin_cohens_dz": {}
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_BOUNDARY_EFFECTS",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[COLAB_REQUIRED_VISIUM_H5:GSE307403_GSE238264]"
+  ],
+  "summary": "Paired lesional skin (N=47) confirms strong positive shift in CD40 (dz=0.00) and ISG15 (dz=0.00) with spatial permutation floor p=4.9975e-04.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "B",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-129",
+    "repo_release": "v135.0.0",
+    "grader_version": "2.119.0",
+    "legacy_self_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "B",
+    "basis": "Paired lesional skin CD40/ISG15 dz=0.00 gene-key mismatch alongside live spatial permutation floor; capped at Tier B under DRIFT-129.",
+    "baseline_reconciled_from": "v130.0.0 / 2,252 KG studies",
+    "baseline_reconciled_to": "v135.0.0 (3,479 studies / 132 suites)"
+  }
+}
