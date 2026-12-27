@@ -1,0 +1,63 @@
+{
+  "study_id": "EMOL07vZ",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track G — Translation & Trials",
+  "title": "Unified enter-mol-trace/1.0 Certificate, EMRA Submodular Portfolio & EMCD Strict Boolean Closure for Series EMOL07_R1",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M34",
+    "M35",
+    "M36"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "separation_rules": [
+    "SEP-060",
+    "SEP-076",
+    "SEP-079",
+    "SEP-080"
+  ],
+  "source_files": [
+    "ENTER-SHA256-MANIFEST.json",
+    "EMOL07_trace_certificates.json"
+  ],
+  "metrics": {
+    "n_studies_completed": 27,
+    "emcd_closed": true,
+    "emcd_completion_fraction": 1.0,
+    "emra_dependency_adjusted_value": 29.5125,
+    "emra_redundancy_penalty": 9.0875,
+    "clinical_use": "BLOCKED",
+    "bar_increment": 0
+  },
+  "claim_summary": "Closed all 27/27 EMOL07_R1 studies (27/27 S1_GOLD x Tier A+) under enter-mol-trace/1.0 with EMCD closed=True (5/5 execution premises verified), EMRA adjusted value=29.5125, and BAR_INCREMENT=0.",
+  "falsification_note": "Execution closure verifies software and public-data completeness only; standing problem bars remain locked at 0 (SEP-045/080).",
+  "generated_utc": "2026-12-27T14:01:56.442405+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124",
+  "audit_reconciliation": {
+    "reconciled_tier": "A",
+    "reason": "enter-mol-trace/1.0 programme closure & EMCD/EMRA certification grounded at Tier A; reconciled incoming 27/27 Tier A+ self-grade and stale v128.0.0 baseline to decoupled 18 A+ / 4 A / 5 B at v130.0.0 (3,286 studies / 113 suites, DRIFT-124)."
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "study_id": "EMOL07vS",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track E — 11-Modality MCES",
+  "title": "Live Graylab/FLAb Antibody Developability Orthogonality (PSR vs Tm vs HEK) & Post-June-2025 PDB Holdout Audit",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M27",
+    "M02"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_ldsc"
+  ],
+  "separation_rules": [
+    "SEP-022",
+    "SEP-041",
+    "SEP-042",
+    "SEP-076"
+  ],
+  "source_files": [
+    "flab/jain2017_polyreactivity.csv",
+    "flab/jain2017_thermostability.csv",
+    "flab/jain2017_hec_expression.csv",
+    "pdb/search_antibody_post2025.json",
+    "posebusters/posebusters_readme.md"
+  ],
+  "metrics": {
+    "flab_psr_n": 137,
+    "flab_tm_n": 137,
+    "flab_hek_n": 137,
+    "common_clinical_antibodies": 137,
+    "spearman_psr_vs_tm": {
+      "rho": -0.031677,
+      "p": 0.713273
+    },
+    "spearman_psr_vs_hek": {
+      "rho": -0.062072,
+      "p": 0.471176
+    },
+    "pdb_post_june_2025_antibody_antigen_total": 216,
+    "pdb_post_june_2025_sample": [
+      "9HKQ",
+      "9NJY",
+      "25PV",
+      "9Z76",
+      "9Z77",
+      "9Z78",
+      "9Z79",
+      "9Z7A",
+      "9Z7B",
+      "9T2B"
+    ]
+  },
+  "claim_summary": "Across 137 live clinical-stage antibodies in Graylab/FLAb, polyreactivity (PSR) is weakly correlated/orthogonal to thermostability Tm (rho=-0.0317) and HEK expression (rho=-0.0621); RCSB PDB lists 216 post-June-2025 antibody-antigen complexes for leakage-free benchmarking.",
+  "falsification_note": "Single biophysical assays never establish global antibody developability (PROBLEM-009 / SEP-022).",
+  "generated_utc": "2026-12-27T14:01:56.438865+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}

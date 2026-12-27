@@ -1,0 +1,65 @@
+{
+  "study_id": "EMOL07vR",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track E — 11-Modality MCES",
+  "title": "Live RCSB PDB PROTAC Ternary Complex Inventory (VHL vs CRBN) & ChEMBL v37 VHL Binder Audit (BRIDGE-012)",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M27",
+    "M06",
+    "M11"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_fmap"
+  ],
+  "separation_rules": [
+    "SEP-062",
+    "SEP-069",
+    "SEP-076"
+  ],
+  "source_files": [
+    "pdb/search_protac_vhl_ternary.json",
+    "pdb/search_protac_crbn_ternary.json",
+    "chembl/activities_VHL_CHEMBL4523680.json"
+  ],
+  "metrics": {
+    "pdb_vhl_protac_total": 28,
+    "pdb_vhl_sample_ids": [
+      "8C13",
+      "7Q2J",
+      "8BB4",
+      "8BB5",
+      "8BDT",
+      "8BDX",
+      "9RK8",
+      "9RKC",
+      "9RKE",
+      "9RKJ"
+    ],
+    "pdb_crbn_protac_total": 2,
+    "pdb_crbn_sample_ids": [
+      "9SAI",
+      "9SAF"
+    ],
+    "chembl_vhl_records": 10,
+    "chembl_vhl_exact": 6,
+    "chembl_vhl_censored": 4,
+    "chembl_vhl_median_pchembl": 7.96
+  },
+  "claim_summary": "Live RCSB PDB holds 28 VHL and 2 CRBN PROTAC ternary hits alongside 10 live ChEMBL VHL records (median pChEMBL=7.96), enforcing SEP-062/076 separation of binary binding from ternary degradation.",
+  "falsification_note": "Unmeasured CRBN off-target degradation remains Lifted.missing (SEP-062), never inactive.",
+  "generated_utc": "2026-12-27T14:01:56.437339+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}

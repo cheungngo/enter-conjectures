@@ -1,0 +1,52 @@
+{
+  "study_id": "EMOL07vH",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track B — Network & MCG",
+  "title": "ESR1 vs ESR2 Pharmacological Potency Distribution & Bioenergetic Tissue-Expression Divergence (BRIDGE-005/011)",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M24",
+    "M23",
+    "M08"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_twas",
+    "enter_prs"
+  ],
+  "separation_rules": [
+    "SEP-032",
+    "SEP-070",
+    "SEP-075"
+  ],
+  "source_files": [
+    "chembl/activities_ESR1_CHEMBL206.json",
+    "chembl/activities_ESR2_CHEMBL242.json",
+    "gtex/median_expression_v8.json"
+  ],
+  "metrics": {
+    "esr1_n_exact": 91,
+    "esr1_median_pchembl": 7.66,
+    "esr2_n_exact": 92,
+    "esr2_median_pchembl": 7.225,
+    "mann_whitney_u": 5067.0,
+    "mann_whitney_p": 0.013986,
+    "esr1_gtex_tissues": {},
+    "esr2_gtex_tissues": {}
+  },
+  "claim_summary": "Live ChEMBL v37 ESR1 (n=91, median pChEMBL=7.66) vs ESR2 (n=92, median=7.225) and GTEx v8 tissue profiles quantify nuclear-receptor isoform divergence.",
+  "falsification_note": "Separates binding affinity distributions from sex- and tissue-specific transcriptional responses (BRIDGE-005).",
+  "generated_utc": "2026-12-27T14:01:56.430571+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}

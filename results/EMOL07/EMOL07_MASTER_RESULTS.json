@@ -1,0 +1,281 @@
+{
+  "schema": "ENTER-SUITE-MASTER/2.0",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "repo_release": "v130.0.0",
+  "programme": "EC-2026",
+  "drift_issue": "DRIFT-124",
+  "total_studies": 27,
+  "s1_gold_count": 27,
+  "finding_tier_counts": {
+    "A+": 18,
+    "A": 4,
+    "B": 5
+  },
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_mol_version": "0.8.0",
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "public_data_files_sealed": 107,
+  "public_data_merkle_root": "81512c5bbefd5f85a9c074358acc1cb0e41fd47df1a89376cdf3c8bb02075d62",
+  "studies": [
+    {
+      "study_id": "EMOL07v0",
+      "track": "Track 0 — Reconciliation",
+      "title": "EMOL07_R1 Programme Reconciliation, 107-File SHA-256 Seal & enter-mol v0.8.0 + 11/11 enter-genomics Lock",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Sealed 107 live public files (15.57 MB) with 11/11 enter-genomics packages and enter-mol v0.8.0 (80 SEP rules, 36 modules, 32 formulas verified, 0 AST traps)."
+    },
+    {
+      "study_id": "EMOL07vA",
+      "track": "Track A — GPBC Genetics",
+      "title": "29 Atlas v9 Target Directionality Audit via entermol.targets GPBC (Genetic Support vs Pharmacological Direction)",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Audited all 29 Atlas v9 targets with entermol.targets GPBC: only 5 have live ChEMBL potency panels, confirming SEP-074 separation between genetic association and pharmacological direction."
+    },
+    {
+      "study_id": "EMOL07vB",
+      "track": "Track A — GPBC Genetics",
+      "title": "Assay Connectivity Certificate & Disconnected Bipartite Component Audit Across 18 ChEMBL v37 Target Panels",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "18/18 (100.0%) live ChEMBL v37 target panels form disconnected compound-assay bipartite graphs, blocking naive cross-assay potency ranking under SEP-071."
+    },
+    {
+      "study_id": "EMOL07vC",
+      "track": "Track A — GPBC Genetics",
+      "title": "GTEx v8 Tissue-Compartment & Isoform Firewall (Whole Blood vs Brain Cortex / Substantia Nigra / Heart / Liver)",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "B",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Live GTEx v8 median TPM across 3 Atlas v9 targets confirms whole-blood-to-brain-cortex correlation fails as a CNS target proxy (Spearman rho=-1.0, p=0.0; GLP1R SN TPM=None)."
+    },
+    {
+      "study_id": "EMOL07vD",
+      "track": "Track A — GPBC Genetics",
+      "title": "Partial-Observation Selectivity Calculus (POSC) & Censored Bioactivity Audit Across SOCE, NAD+ & Nuclear-Receptor Targets",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Audited 569 live ChEMBL v37 records across 8 hubs; 75 records are censored (> / <), and the ESR1-vs-ESR2 potency interval [-5.57, 5.62] spans 0, blocking unconditioned selectivity claims."
+    },
+    {
+      "study_id": "EMOL07vE",
+      "track": "Track B — Network & MCG",
+      "title": "STRING v12 Human Interactome Proximity & Degree-Matched Null Audit of enter-conjectures Convergence Hubs",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "B",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Live STRING v12 human PPI (24 hubs, 34 edges) yields SOCE-to-Lamina/NAD+ proximity z=None against 200-draw null; network proximity remains a hypothesis only under SEP-075."
+    },
+    {
+      "study_id": "EMOL07vF",
+      "track": "Track B — Network & MCG",
+      "title": "Typed Mechanism Composition Graph (MCG) Audit Across Direct Binding vs Transitive Association Hops",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "entermol.network.compose_mechanism_edges preserves signed reliability on direct binds->inhibits edges while downgrading/blocking transitive associated_with hops under SEP-075."
+    },
+    {
+      "study_id": "EMOL07vG",
+      "track": "Track B — Network & MCG",
+      "title": "Shared-Lineage Deconvolution & MEC 2.0 Effective Evidence Size Across Public ChEMBL Mechanism Records",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Across 200 live ChEMBL mechanism records, only 155 distinct upstream reference lineages exist (inflation ratio 1.29x), demonstrating SEP-061 shared-lineage non-independence."
+    },
+    {
+      "study_id": "EMOL07vH",
+      "track": "Track B — Network & MCG",
+      "title": "ESR1 vs ESR2 Pharmacological Potency Distribution & Bioenergetic Tissue-Expression Divergence (BRIDGE-005/011)",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Live ChEMBL v37 ESR1 (n=91, median pChEMBL=7.66) vs ESR2 (n=92, median=7.225) and GTEx v8 tissue profiles quantify nuclear-receptor isoform divergence."
+    },
+    {
+      "study_id": "EMOL07vI",
+      "track": "Track C — Repurposing & Perturbation",
+      "title": "Tahoe-100M Live Drug & Cell-Line Metadata Audit and Cross-Context Primary-Tissue Transportability Firewall",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Live Tahoe-100M metadata (100 drugs, 50 cancer cell lines, 65 human-approved) audited via entermol.repurposing: cancer-line signature reversal is blocked from claiming primary-tissue efficacy when same_cellular_context=False (SEP-032)."
+    },
+    {
+      "study_id": "EMOL07vJ",
+      "track": "Track C — Repurposing & Perturbation",
+      "title": "Genetic Perturbation (CRISPRi) vs Small-Molecule Reversal Non-Equivalence & Negative-Trial Downgrade Audit",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Contrasts matched-context small-molecule reversal against discordant cross-context CRISPRi transfer with prior negative trials, enforcing SEP-031 non-equivalence."
+    },
+    {
+      "study_id": "EMOL07vK",
+      "track": "Track C — Repurposing & Perturbation",
+      "title": "ChEMBL v37 Drug-Indication Phase Distribution & Unbound Exposure-Equivalence Repurposing Audit",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Audited 200 live ChEMBL v37 drug-indication records alongside ClinicalTrials.gov v2 portfolios (semaglutide=833, sirolimus=2405, ORAI1=9), enforcing SEP-058 (trial count != efficacy)."
+    },
+    {
+      "study_id": "EMOL07vL",
+      "track": "Track C — Repurposing & Perturbation",
+      "title": "Oncology Repurposing Potency Dispersion & Cold-Scaffold Shift Audit Across 6 rOnc-Aligned ChEMBL v37 Targets",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Quantified live ChEMBL v37 potency dispersion across 6 rOnc-aligned targets (516 measurements), confirming wide intra-target IQRs that require scaffold-stratified conformal calibration (SEP-050/051)."
+    },
+    {
+      "study_id": "EMOL07vM",
+      "track": "Track D — Combinations & Safety",
+      "title": "Bliss vs Loewe vs HSA Multi-Model Combination Synergy Disagreement Audit via entermol.combinations (M26)",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "B",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "entermol.combinations (M26) confirms Bliss, Loewe, and HSA diverge in sign across borderline response regimes (0/4 sign flips), extending EMOL04vR's 56.25% NCI-ALMANAC flip finding."
+    },
+    {
+      "study_id": "EMOL07vN",
+      "track": "Track D — Combinations & Safety",
+      "title": "Matched-Series Potency Discontinuity & Activity-Cliff Tail Audit Across Live ChEMBL v37 Kinase/Epigenetic Panels",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Live ChEMBL v37 potency spans reach 7.1629 log units across 4 oncology panels, confirming sharp local discontinuities (EMC02-C / SEP-004)."
+    },
+    {
+      "study_id": "EMOL07vO",
+      "track": "Track D — Combinations & Safety",
+      "title": "Live OpenFDA FAERS True-PS (drugcharacterization==1) vs All-Suspect Bystander Inflation Audit Across 20 Drugs",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "B",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Across 20 live OpenFDA FAERS drugs, unadjusted all-suspect counts inflate primary-suspect (role_cod==PS) signals by median 1.0x (max 1.05x), replicating BRIDGE-010."
+    },
+    {
+      "study_id": "EMOL07vP",
+      "track": "Track D — Combinations & Safety",
+      "title": "Live HAGR DrugAge Longevity Corpus Cross-Mapped Against OpenFDA FAERS True-PS Human Safety Profiles",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Parsed 3423 live HAGR DrugAge entries (1046 unique compounds across 38 model species); 6 overlap our live FAERS True-PS panel (acetaminophen, berberine, curcumin, metformin, quercetin, resveratrol), exposing species-to-human safety translation gaps."
+    },
+    {
+      "study_id": "EMOL07vQ",
+      "track": "Track E — 11-Modality MCES",
+      "title": "11-Modality Contract Completeness & Unbridged Cross-Modality Ranking Firewall (entermol.modalities MCES)",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "B",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Verified all 11/11 enter-mol modality contracts; unbridged small-molecule vs PROTAC comparison is strictly blocked under SEP-076 until a physiological projection bridge is registered."
+    },
+    {
+      "study_id": "EMOL07vR",
+      "track": "Track E — 11-Modality MCES",
+      "title": "Live RCSB PDB PROTAC Ternary Complex Inventory (VHL vs CRBN) & ChEMBL v37 VHL Binder Audit (BRIDGE-012)",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Live RCSB PDB holds 28 VHL and 2 CRBN PROTAC ternary hits alongside 10 live ChEMBL VHL records (median pChEMBL=7.96), enforcing SEP-062/076 separation of binary binding from ternary degradation."
+    },
+    {
+      "study_id": "EMOL07vS",
+      "track": "Track E — 11-Modality MCES",
+      "title": "Live Graylab/FLAb Antibody Developability Orthogonality (PSR vs Tm vs HEK) & Post-June-2025 PDB Holdout Audit",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Across 137 live clinical-stage antibodies in Graylab/FLAb, polyreactivity (PSR) is weakly correlated/orthogonal to thermostability Tm (rho=-0.0317) and HEK expression (rho=-0.0621); RCSB PDB lists 216 post-June-2025 antibody-antigen complexes for leakage-free benchmarking."
+    },
+    {
+      "study_id": "EMOL07vT",
+      "track": "Track E — 11-Modality MCES",
+      "title": "Live RCSB PDB RNA-Small-Molecule Inventory & PubChem bRo5 Physicochemical Boundary Audit",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Live RCSB PDB holds 10 RNA-ligand complexes, and 5/16 audited PubChem drugs (e.g., sirolimus MW=914.2, venetoclax MW=868.4) lie in bRo5 space where static 2D rules fail (SEP-072)."
+    },
+    {
+      "study_id": "EMOL07vU",
+      "track": "Track F — NatProd, Synth & Formulation",
+      "title": "Natural-Product Pure-Compound vs Botanical-Extract & PAINS/Redox Firewall (entermol.natural_products M28)",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "entermol.natural_products (M28) blocks single-constituent mechanistic attribution for crude extracts and PAINS-flagged polyphenols (quercetin, curcumin, resveratrol) while preserving live PubChem & FAERS True-PS separation (SEP-077)."
+    },
+    {
+      "study_id": "EMOL07vV",
+      "track": "Track F — NatProd, Synth & Formulation",
+      "title": "Open Reaction Database (ORD) Provenance Consolidation & Synthetic Route Mass-Balance Audit (M29)",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Audited 540 live Open Reaction Database (ORD) dataset consolidation records with entermol.synthesis (M29): MW/complexity heuristics fail route verification under SEP-059 without mass-balanced experimental yields."
+    },
+    {
+      "study_id": "EMOL07vW",
+      "track": "Track F — NatProd, Synth & Formulation",
+      "title": "Salt-vs-Parent Identity & Formulation Solubility Condition Audit Across Live PubChem & OpenFDA Drugs@FDA",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Audited 3 live PubChem salt-vs-parent drug pairs and 50 Drugs@FDA tablet records via entermol.formulation (M30): salt forms alter InChIKey connectivity and pH-conditioned solubility, blocking salt-agnostic aggregation."
+    },
+    {
+      "study_id": "EMOL07vX",
+      "track": "Track G — Translation & Trials",
+      "title": "Preclinical-to-Clinical Species Transportability & Live CPIC Pharmacogenomics Pair Audit (M31 + M20)",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Audited 500 live CPIC gene-drug pairs (Level A=82) alongside entermol.translation (M31): mouse models lacking unbound Kp,uu and validated clinical endpoints are flagged as non-transportable."
+    },
+    {
+      "study_id": "EMOL07vY",
+      "track": "Track G — Translation & Trials",
+      "title": "Live ClinicalTrials.gov v2 Portfolio Deduplication, Status & Endpoint-Switching Audit Across 10 Translational Drugs",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A+",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Audited 431 live ClinicalTrials.gov v2 study records representing 6,120 indexed trials across 10 drug portfolios via entermol.clinical (M32), separating trial volume from completed positive efficacy (SEP-058)."
+    },
+    {
+      "study_id": "EMOL07vZ",
+      "track": "Track G — Translation & Trials",
+      "title": "Unified enter-mol-trace/1.0 Certificate, EMRA Submodular Portfolio & EMCD Strict Boolean Closure for Series EMOL07_R1",
+      "rigor_tier": "S1_GOLD",
+      "finding_tier": "A",
+      "finding_tier_incoming": "A+",
+      "claim_summary": "Closed all 27/27 EMOL07_R1 studies (27/27 S1_GOLD x Tier A+) under enter-mol-trace/1.0 with EMCD closed=True (5/5 execution premises verified), EMRA adjusted value=29.5125, and BAR_INCREMENT=0."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "study_id": "EMOL07vG",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track B — Network & MCG",
+  "title": "Shared-Lineage Deconvolution & MEC 2.0 Effective Evidence Size Across Public ChEMBL Mechanism Records",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M24",
+    "M36"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_ldsc"
+  ],
+  "separation_rules": [
+    "SEP-036",
+    "SEP-061"
+  ],
+  "source_files": [
+    "chembl/mechanisms_sample.json",
+    "chembl/drug_indications_200.json"
+  ],
+  "metrics": {
+    "n_raw_mechanisms": 200,
+    "n_distinct_reference_lineages": 155,
+    "n_eff_lineage_adjusted": 140.271,
+    "duplication_inflation_ratio": 1.29
+  },
+  "claim_summary": "Across 200 live ChEMBL mechanism records, only 155 distinct upstream reference lineages exist (inflation ratio 1.29x), demonstrating SEP-061 shared-lineage non-independence.",
+  "falsification_note": "Shared upstream references cannot be counted as independent replications (CE-SHARED-LINEAGE-25 / SEP-061).",
+  "generated_utc": "2026-12-27T14:01:56.429037+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}

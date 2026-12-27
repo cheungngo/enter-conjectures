@@ -1,0 +1,53 @@
+{
+  "study_id": "EMOL07vK",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track C — Repurposing & Perturbation",
+  "title": "ChEMBL v37 Drug-Indication Phase Distribution & Unbound Exposure-Equivalence Repurposing Audit",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M25",
+    "M15",
+    "M18"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_twas"
+  ],
+  "separation_rules": [
+    "SEP-058",
+    "SEP-070",
+    "SEP-064"
+  ],
+  "source_files": [
+    "chembl/drug_indications_200.json",
+    "clinicaltrials/ct_semaglutide_glp1r.json",
+    "clinicaltrials/ct_sirolimus_mtor.json"
+  ],
+  "metrics": {
+    "n_indications_audited": 200,
+    "max_phase_distribution": {
+      "2.0": 31,
+      "4.0": 114,
+      "3.0": 50,
+      "1.0": 5
+    },
+    "semaglutide_total_trials": 833,
+    "sirolimus_total_trials": 2405,
+    "auxora_orai1_total_trials": 9
+  },
+  "claim_summary": "Audited 200 live ChEMBL v37 drug-indication records alongside ClinicalTrials.gov v2 portfolios (semaglutide=833, sirolimus=2405, ORAI1=9), enforcing SEP-058 (trial count != efficacy).",
+  "falsification_note": "Repurposing hits without clinically achievable unbound exposure Cmax,u/IC50 are blocked from translational promotion.",
+  "generated_utc": "2026-12-27T14:01:56.433218+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}

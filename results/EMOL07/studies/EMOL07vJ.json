@@ -1,0 +1,63 @@
+{
+  "study_id": "EMOL07vJ",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track C — Repurposing & Perturbation",
+  "title": "Genetic Perturbation (CRISPRi) vs Small-Molecule Reversal Non-Equivalence & Negative-Trial Downgrade Audit",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M25",
+    "M23"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_cell",
+    "enter_mr"
+  ],
+  "separation_rules": [
+    "SEP-031",
+    "SEP-063",
+    "SEP-074"
+  ],
+  "source_files": [
+    "tahoe100m/drug_metadata_100.json",
+    "enter_conjectures/conjecture_hypothesis_grades_342.json"
+  ],
+  "metrics": {
+    "same_context_reversal": {
+      "drug_id": "SMALL_MOLECULE_INHIBITOR",
+      "indication_id": "MATCHED_CELL_CONTEXT",
+      "signature_cosine": -0.999692,
+      "prior_negative_trials": 0,
+      "status": "EXPLORATORY_CONTEXT_MATCHED_HYPOTHESIS",
+      "bar_increment": 0
+    },
+    "unseen_context_discordant_with_2_neg_trials": {
+      "drug_id": "CRISPRI_VS_SMALL_MOL_PROXY",
+      "indication_id": "UNSEEN_CONTEXT_TRANSFER",
+      "signature_cosine": 0.863993,
+      "prior_negative_trials": 2,
+      "status": "CONTRADICTED_BY_PRIOR_NEGATIVE_CLINICAL_TRIAL",
+      "bar_increment": 0
+    },
+    "open_umx_conjectures_in_v128": 21
+  },
+  "claim_summary": "Contrasts matched-context small-molecule reversal against discordant cross-context CRISPRi transfer with prior negative trials, enforcing SEP-031 non-equivalence.",
+  "falsification_note": "Falsifies genetic-knockdown-as-small-molecule equivalence without formal TOST bounds (SEP-063).",
+  "generated_utc": "2026-12-27T14:01:56.431380+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124",
+  "audit_reconciliation": {
+    "reconciled_tier": "A",
+    "reason": "CRISPRi vs small-molecule reversal non-equivalence & negative-trial downgrade contract verification (SEP-031); grounded at Tier A (contract verification)."
+  }
+}

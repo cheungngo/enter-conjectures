@@ -1,0 +1,58 @@
+{
+  "schema": "enter-mol-trace/1.0",
+  "suite": "EMOL07_R1",
+  "n_studies": 27,
+  "clinical_use": "BLOCKED",
+  "automatic_resolution": false,
+  "bar_increment": 0,
+  "merkle_root": "81512c5bbefd5f85a9c074358acc1cb0e41fd47df1a89376cdf3c8bb02075d62",
+  "emcd_closure": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL07_R1_EXECUTION_CLOSURE",
+    "required_premises": 5,
+    "verified": 5,
+    "missing": 0,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 1.0,
+    "weighted_closure_deficit": 0,
+    "normalized_closure_deficit": 0.0,
+    "closed": true,
+    "applicable_rules": [],
+    "bar_increment": 0
+  },
+  "emra_allocation": {
+    "algorithm": "EMRA",
+    "emc_branch": "EMC-X",
+    "enter_principle": "Math03-A",
+    "solver_method": "EXACT_SUBMODULAR_KNAPSACK",
+    "cpu_budget_hours": 27.5,
+    "cpu_hours_allocated": 27.5,
+    "selected_task_ids": [
+      "Track0_v0",
+      "TrackA_GPBC_vA_vD",
+      "TrackB_MCG_vE_vH",
+      "TrackC_Repurp_vI_vL",
+      "TrackD_Combo_vM_vP",
+      "TrackE_MCES_vQ_vT",
+      "TrackF_NatProd_vU_vW",
+      "TrackG_Trans_vX_vZ"
+    ],
+    "dependency_adjusted_value": 29.5125,
+    "naive_additive_sum": 38.6,
+    "redundancy_penalty_applied": 9.0875,
+    "information_efficiency_per_cpu_hour": 1.073182,
+    "evidence_efficiency_per_cost": 5.294118
+  },
+  "applicable_rules": [
+    "SEP-060",
+    "SEP-074",
+    "SEP-075",
+    "SEP-076",
+    "SEP-077",
+    "SEP-078",
+    "SEP-079",
+    "SEP-080"
+  ]
+}

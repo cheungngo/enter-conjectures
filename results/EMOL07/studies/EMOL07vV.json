@@ -1,0 +1,60 @@
+{
+  "study_id": "EMOL07vV",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track F — NatProd, Synth & Formulation",
+  "title": "Open Reaction Database (ORD) Provenance Consolidation & Synthetic Route Mass-Balance Audit (M29)",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M29",
+    "M33"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-024",
+    "SEP-059",
+    "SEP-078"
+  ],
+  "source_files": [
+    "ord/ord_retired_datasets.csv",
+    "pubchem/prop_sirolimus.json",
+    "pubchem/prop_berberine.json"
+  ],
+  "metrics": {
+    "ord_consolidated_retired_datasets": 540,
+    "verified_mass_balanced_route": {
+      "n_steps": 3,
+      "documented_yield_steps": 3,
+      "mass_balanced": true,
+      "atom_imbalance": {},
+      "cumulative_documented_yield": 0.608608,
+      "route_status": "EVIDENCE_COMPLETE_REPORTED_ROUTE"
+    },
+    "heuristic_mw_only_unbalanced_route": {
+      "route_status": "COMPLEXITY_PROXY_ONLY_NOT_SYNTHETIC_PROOF",
+      "mass_balanced": null,
+      "applicable_rules": [
+        "SEP-010",
+        "SEP-059"
+      ]
+    },
+    "pubchem_complexity_sirolimus": 1760,
+    "pubchem_complexity_berberine": 488
+  },
+  "claim_summary": "Audited 540 live Open Reaction Database (ORD) dataset consolidation records with entermol.synthesis (M29): MW/complexity heuristics fail route verification under SEP-059 without mass-balanced experimental yields.",
+  "falsification_note": "Public patent/ORD overlap provides prior-art provenance only, never legal FTO clearance (SEP-078).",
+  "generated_utc": "2026-12-27T14:01:56.439643+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}

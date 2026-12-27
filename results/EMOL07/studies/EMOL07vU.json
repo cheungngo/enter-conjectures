@@ -1,0 +1,176 @@
+{
+  "study_id": "EMOL07vU",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track F — NatProd, Synth & Formulation",
+  "title": "Natural-Product Pure-Compound vs Botanical-Extract & PAINS/Redox Firewall (entermol.natural_products M28)",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M28",
+    "M01",
+    "M22"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_magma"
+  ],
+  "separation_rules": [
+    "SEP-055",
+    "SEP-056",
+    "SEP-077"
+  ],
+  "source_files": [
+    "pubchem/prop_quercetin.json",
+    "pubchem/prop_curcumin.json",
+    "pubchem/prop_berberine.json",
+    "pubchem/prop_resveratrol.json",
+    "openfda/faers_ps_quercetin.json",
+    "openfda/faers_ps_curcumin.json"
+  ],
+  "metrics": {
+    "natural_product_audits": {
+      "quercetin_pure_pains": {
+        "record_id": "QUERCETIN_PURE",
+        "material_type": "pure_compound",
+        "single_constituent_mechanism_attributable": false,
+        "interference_risk_flagged": true,
+        "applicable_rules": [
+          "SEP-055",
+          "SEP-077"
+        ]
+      },
+      "curcumin_extract_pains": {
+        "record_id": "CURCUMIN_EXTRACT",
+        "material_type": "crude_extract",
+        "single_constituent_mechanism_attributable": false,
+        "interference_risk_flagged": true,
+        "applicable_rules": [
+          "SEP-055",
+          "SEP-077"
+        ]
+      },
+      "berberine_pure_screened": {
+        "record_id": "BERBERINE_PURE",
+        "material_type": "pure_compound",
+        "single_constituent_mechanism_attributable": false,
+        "interference_risk_flagged": false,
+        "applicable_rules": [
+          "SEP-055",
+          "SEP-077"
+        ]
+      },
+      "resveratrol_extract": {
+        "record_id": "RESVERATROL_EXTRACT",
+        "material_type": "crude_extract",
+        "single_constituent_mechanism_attributable": false,
+        "interference_risk_flagged": true,
+        "applicable_rules": [
+          "SEP-055",
+          "SEP-077"
+        ]
+      }
+    },
+    "pubchem_natural_product_props": {
+      "quercetin": {
+        "CID": 5280343,
+        "MolecularFormula": "C15H10O7",
+        "MolecularWeight": "302.23",
+        "SMILES": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O",
+        "ConnectivitySMILES": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O",
+        "InChIKey": "REFJWTPEDVJJIY-UHFFFAOYSA-N",
+        "XLogP": 1.5,
+        "TPSA": 127,
+        "Complexity": 488,
+        "HBondDonorCount": 5,
+        "HBondAcceptorCount": 7,
+        "RotatableBondCount": 1,
+        "HeavyAtomCount": 22
+      },
+      "curcumin": {
+        "CID": 969516,
+        "MolecularFormula": "C21H20O6",
+        "MolecularWeight": "368.4",
+        "SMILES": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O",
+        "ConnectivitySMILES": "COC1=C(C=CC(=C1)C=CC(=O)CC(=O)C=CC2=CC(=C(C=C2)O)OC)O",
+        "InChIKey": "VFLDPWHFBUODDF-FCXRPNKRSA-N",
+        "XLogP": 3.2,
+        "TPSA": 93.1,
+        "Complexity": 507,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 6,
+        "RotatableBondCount": 8,
+        "HeavyAtomCount": 27
+      },
+      "berberine": {
+        "CID": 2353,
+        "MolecularFormula": "C20H18NO4+",
+        "MolecularWeight": "336.4",
+        "SMILES": "COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC",
+        "ConnectivitySMILES": "COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC",
+        "InChIKey": "YBHILYKTIRIUTE-UHFFFAOYSA-N",
+        "XLogP": 3.6,
+        "TPSA": 40.8,
+        "Complexity": 488,
+        "HBondDonorCount": 0,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 2,
+        "HeavyAtomCount": 25
+      },
+      "resveratrol": {
+        "CID": 445154,
+        "MolecularFormula": "C14H12O3",
+        "MolecularWeight": "228.24",
+        "SMILES": "C1=CC(=CC=C1/C=C/C2=CC(=CC(=C2)O)O)O",
+        "ConnectivitySMILES": "C1=CC(=CC=C1C=CC2=CC(=CC(=C2)O)O)O",
+        "InChIKey": "LUKBXSAWLPMMSZ-OWOJBTEDSA-N",
+        "XLogP": 3.1,
+        "TPSA": 60.7,
+        "Complexity": 246,
+        "HBondDonorCount": 3,
+        "HBondAcceptorCount": 3,
+        "RotatableBondCount": 2,
+        "HeavyAtomCount": 17
+      }
+    },
+    "faers_bystander_inflation": {
+      "quercetin": {
+        "top10_all_count": 1119,
+        "top10_ps_count": 1119,
+        "bystander_inflation_ratio": 1.0,
+        "top_ps_reaction": "FATIGUE"
+      },
+      "curcumin": {
+        "top10_all_count": 2100,
+        "top10_ps_count": 2097,
+        "bystander_inflation_ratio": 1.001,
+        "top_ps_reaction": "FATIGUE"
+      },
+      "berberine": {
+        "top10_all_count": 741,
+        "top10_ps_count": 737,
+        "bystander_inflation_ratio": 1.005,
+        "top_ps_reaction": "DIARRHOEA"
+      },
+      "resveratrol": {
+        "top10_all_count": 878,
+        "top10_ps_count": 873,
+        "bystander_inflation_ratio": 1.006,
+        "top_ps_reaction": "FATIGUE"
+      }
+    }
+  },
+  "claim_summary": "entermol.natural_products (M28) blocks single-constituent mechanistic attribution for crude extracts and PAINS-flagged polyphenols (quercetin, curcumin, resveratrol) while preserving live PubChem & FAERS True-PS separation (SEP-077).",
+  "falsification_note": "Crude botanical extract activity never establishes pure-compound pharmacology (SEP-077).",
+  "generated_utc": "2026-12-27T14:01:56.439345+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}

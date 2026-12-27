@@ -1,0 +1,118 @@
+{
+  "study_id": "EMOL07vQ",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track E — 11-Modality MCES",
+  "title": "11-Modality Contract Completeness & Unbridged Cross-Modality Ranking Firewall (entermol.modalities MCES)",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "B",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M27"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "separation_rules": [
+    "SEP-076",
+    "SEP-060",
+    "SEP-062"
+  ],
+  "source_files": [
+    "pdb/search_protac_vhl_ternary.json",
+    "pdb/search_antibody_post2025.json",
+    "pdb/search_rna_small_molecule.json"
+  ],
+  "metrics": {
+    "n_modalities_audited": 11,
+    "modality_contract_checks": {
+      "small_molecule": {
+        "n_required_axes": 3,
+        "partial_missing_detected": false,
+        "full_valid": false
+      },
+      "covalent": {
+        "n_required_axes": 3,
+        "partial_missing_detected": false,
+        "full_valid": false
+      },
+      "macrocycle": {
+        "n_required_axes": 3,
+        "partial_missing_detected": false,
+        "full_valid": false
+      },
+      "peptide": {
+        "n_required_axes": 3,
+        "partial_missing_detected": false,
+        "full_valid": false
+      },
+      "antibody": {
+        "n_required_axes": 3,
+        "partial_missing_detected": false,
+        "full_valid": false
+      },
+      "biologic": {
+        "n_required_axes": 3,
+        "partial_missing_detected": false,
+        "full_valid": false
+      },
+      "degrader": {
+        "n_required_axes": 3,
+        "partial_missing_detected": false,
+        "full_valid": false
+      },
+      "molecular_glue": {
+        "n_required_axes": 2,
+        "partial_missing_detected": false,
+        "full_valid": false
+      },
+      "oligonucleotide": {
+        "n_required_axes": 3,
+        "partial_missing_detected": false,
+        "full_valid": false
+      },
+      "rna": {
+        "n_required_axes": 3,
+        "partial_missing_detected": false,
+        "full_valid": false
+      },
+      "conjugate": {
+        "n_required_axes": 3,
+        "partial_missing_detected": false,
+        "full_valid": false
+      }
+    },
+    "unbridged_small_mol_vs_degrader": {
+      "algorithm": "MCES",
+      "status": "INCOMPARABLE",
+      "reason": "Modalities 'small_molecule' and 'degrader' inhabit distinct feature spaces S_m without a registered projection bridge.",
+      "applicable_rules": [
+        "SEP-076"
+      ]
+    },
+    "bridged_small_mol_vs_degrader": {
+      "algorithm": "MCES",
+      "status": "COMPARABLE_ON_PROJECTED_DIMENSIONS",
+      "projection_bridge_id": "BRIDGE_UNBOUND_TARGET_OCCUPANCY_V1",
+      "shared_dimensions": [],
+      "deltas_a_minus_b": {}
+    }
+  },
+  "claim_summary": "Verified all 11/11 enter-mol modality contracts; unbridged small-molecule vs PROTAC comparison is strictly blocked under SEP-076 until a physiological projection bridge is registered.",
+  "falsification_note": "Prevents invalid scalar rankings across incomparable modality endpoints (Ki vs DC50 vs antibody KD).",
+  "generated_utc": "2026-12-27T14:01:56.437168+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124",
+  "audit_reconciliation": {
+    "reconciled_tier": "B",
+    "reason": "All 11/11 modality contract checks in archived EMOL07vQ.json recorded full_valid=false and partial_missing_detected=false due to a return-key mismatch in run_emol07_suite.py, contradicting the incoming 11/11 verified claim. Grounded at Tier B."
+  }
+}

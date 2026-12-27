@@ -1,0 +1,89 @@
+{
+  "study_id": "EMOL07vW",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track F — NatProd, Synth & Formulation",
+  "title": "Salt-vs-Parent Identity & Formulation Solubility Condition Audit Across Live PubChem & OpenFDA Drugs@FDA",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M30",
+    "M14",
+    "M01"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-018",
+    "SEP-070",
+    "SEP-079"
+  ],
+  "source_files": [
+    "pubchem/prop_metformin.json",
+    "pubchem/prop_metformin_hydrochloride.json",
+    "pubchem/prop_tamoxifen.json",
+    "pubchem/prop_tamoxifen_citrate.json",
+    "pubchem/prop_imatinib.json",
+    "pubchem/prop_imatinib_mesylate.json",
+    "openfda/drugsfda_50.json"
+  ],
+  "metrics": {
+    "n_salt_parent_pairs_audited": 3,
+    "drugsfda_tablet_records_sampled": 50,
+    "salt_parent_audits": {
+      "metformin_vs_metformin_hydrochloride": {
+        "parent_mw": 129.16,
+        "salt_mw": 165.62,
+        "parent_inchikey": "XZWYZXLIPXDOLR-UHFFFAOYSA-N",
+        "salt_inchikey": "OETHQSJEHLVLGH-UHFFFAOYSA-N",
+        "inchikey_layer1_match": false,
+        "formulation_comparison": {
+          "directly_comparable": false,
+          "condition_mismatches": [
+            "ph"
+          ]
+        }
+      },
+      "tamoxifen_vs_tamoxifen_citrate": {
+        "parent_mw": 371.5,
+        "salt_mw": 563.6,
+        "parent_inchikey": "NKANXQFJJICGDU-QPLCGJKRSA-N",
+        "salt_inchikey": "FQZYTYWMLGAPFJ-OQKDUQJOSA-N",
+        "inchikey_layer1_match": false,
+        "formulation_comparison": {
+          "directly_comparable": false,
+          "condition_mismatches": [
+            "ph"
+          ]
+        }
+      },
+      "imatinib_vs_imatinib_mesylate": {
+        "parent_mw": 493.6,
+        "salt_mw": 589.7,
+        "parent_inchikey": "KTUFNOKKBVMGRW-UHFFFAOYSA-N",
+        "salt_inchikey": "YLMAHDNUQAMNNX-UHFFFAOYSA-N",
+        "inchikey_layer1_match": false,
+        "formulation_comparison": {
+          "directly_comparable": false,
+          "condition_mismatches": [
+            "ph"
+          ]
+        }
+      }
+    }
+  },
+  "claim_summary": "Audited 3 live PubChem salt-vs-parent drug pairs and 50 Drugs@FDA tablet records via entermol.formulation (M30): salt forms alter InChIKey connectivity and pH-conditioned solubility, blocking salt-agnostic aggregation.",
+  "falsification_note": "Formulation and pH mismatches prevent direct solubility pooling (SEP-018 / SEP-079).",
+  "generated_utc": "2026-12-27T14:01:56.440638+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}

@@ -1,0 +1,182 @@
+{
+  "study_id": "EMOL07vA",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track A — GPBC Genetics",
+  "title": "29 Atlas v9 Target Directionality Audit via entermol.targets GPBC (Genetic Support vs Pharmacological Direction)",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M23"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_coloc",
+    "enter_mr",
+    "enter_twas"
+  ],
+  "separation_rules": [
+    "SEP-074",
+    "SEP-062",
+    "SEP-069"
+  ],
+  "source_files": [
+    "enter_conjectures/atlas_v9_target_grades_29.json",
+    "chembl/activities_*.json",
+    "gtex/median_expression_v8.json"
+  ],
+  "metrics": {
+    "n_atlas_v9_targets": 29,
+    "n_targets_with_live_chembl_ligands": 5,
+    "n_genetic_causal_mr_or_coloc": 9,
+    "n_ld_bystander_flagged": 2,
+    "n_intervention_reversed": 5,
+    "sample_gpbc_outputs": [
+      {
+        "target": "LMNA",
+        "tier_v9": "A+",
+        "has_chembl": false,
+        "gpbc": {
+          "algorithm": "GPBC",
+          "emc_branch": "EMC-V",
+          "gene_symbol": "LMNA",
+          "disease_id": "A08_Nuclear_Lamina",
+          "enter_genomics_packages_linked": 11,
+          "genetic_status": "GENETIC_EVIDENCE_MODERATE",
+          "direction_status": "PHARMACOLOGICAL_DIRECTION_UNRESOLVED",
+          "translation_status": "TRANSLATION_INCOMPLETE",
+          "scalar_target_score_collapsed": false,
+          "applicable_rules": [
+            "SEP-029",
+            "SEP-030",
+            "SEP-074"
+          ],
+          "bar_increment": 0
+        }
+      },
+      {
+        "target": "CCDC71L",
+        "tier_v9": "A+",
+        "has_chembl": false,
+        "gpbc": {
+          "algorithm": "GPBC",
+          "emc_branch": "EMC-V",
+          "gene_symbol": "CCDC71L",
+          "disease_id": "083DvA_7q22.3_Vascular_Longevity",
+          "enter_genomics_packages_linked": 11,
+          "genetic_status": "GENETIC_EVIDENCE_MODERATE",
+          "direction_status": "PHARMACOLOGICAL_DIRECTION_UNRESOLVED",
+          "translation_status": "TRANSLATION_INCOMPLETE",
+          "scalar_target_score_collapsed": false,
+          "applicable_rules": [
+            "SEP-029",
+            "SEP-030",
+            "SEP-074"
+          ],
+          "bar_increment": 0
+        }
+      },
+      {
+        "target": "GLP1R",
+        "tier_v9": "A+",
+        "has_chembl": true,
+        "gpbc": {
+          "algorithm": "GPBC",
+          "emc_branch": "EMC-V",
+          "gene_symbol": "GLP1R",
+          "disease_id": "083DvC_Metabolic_GSIS_MR",
+          "enter_genomics_packages_linked": 11,
+          "genetic_status": "GENETIC_EVIDENCE_MODERATE",
+          "direction_status": "PHARMACOLOGICAL_DIRECTION_UNRESOLVED",
+          "translation_status": "TRANSLATION_INCOMPLETE",
+          "scalar_target_score_collapsed": false,
+          "applicable_rules": [
+            "SEP-029",
+            "SEP-030",
+            "SEP-074"
+          ],
+          "bar_increment": 0
+        }
+      },
+      {
+        "target": "NUP153",
+        "tier_v9": "A",
+        "has_chembl": false,
+        "gpbc": {
+          "algorithm": "GPBC",
+          "emc_branch": "EMC-V",
+          "gene_symbol": "NUP153",
+          "disease_id": "A08_Nuclear_Pore",
+          "enter_genomics_packages_linked": 11,
+          "genetic_status": "GENETIC_EVIDENCE_LIMITED",
+          "direction_status": "PHARMACOLOGICAL_DIRECTION_UNRESOLVED",
+          "translation_status": "TRANSLATION_INCOMPLETE",
+          "scalar_target_score_collapsed": false,
+          "applicable_rules": [
+            "SEP-029",
+            "SEP-030",
+            "SEP-074"
+          ],
+          "bar_increment": 0
+        }
+      },
+      {
+        "target": "NUP93",
+        "tier_v9": "A",
+        "has_chembl": false,
+        "gpbc": {
+          "algorithm": "GPBC",
+          "emc_branch": "EMC-V",
+          "gene_symbol": "NUP93",
+          "disease_id": "A08_Nuclear_Pore",
+          "enter_genomics_packages_linked": 11,
+          "genetic_status": "GENETIC_EVIDENCE_LIMITED",
+          "direction_status": "PHARMACOLOGICAL_DIRECTION_UNRESOLVED",
+          "translation_status": "TRANSLATION_INCOMPLETE",
+          "scalar_target_score_collapsed": false,
+          "applicable_rules": [
+            "SEP-029",
+            "SEP-030",
+            "SEP-074"
+          ],
+          "bar_increment": 0
+        }
+      },
+      {
+        "target": "ATP5F1A",
+        "tier_v9": "A",
+        "has_chembl": false,
+        "gpbc": {
+          "algorithm": "GPBC",
+          "emc_branch": "EMC-V",
+          "gene_symbol": "ATP5F1A",
+          "disease_id": "A16_OXPHOS",
+          "enter_genomics_packages_linked": 11,
+          "genetic_status": "GENETIC_EVIDENCE_LIMITED",
+          "direction_status": "PHARMACOLOGICAL_DIRECTION_UNRESOLVED",
+          "translation_status": "TRANSLATION_INCOMPLETE",
+          "scalar_target_score_collapsed": false,
+          "applicable_rules": [
+            "SEP-029",
+            "SEP-030",
+            "SEP-074"
+          ],
+          "bar_increment": 0
+        }
+      }
+    ]
+  },
+  "claim_summary": "Audited all 29 Atlas v9 targets with entermol.targets GPBC: only 5 have live ChEMBL potency panels, confirming SEP-074 separation between genetic association and pharmacological direction.",
+  "falsification_note": "Unmeasured targets remain Lifted.missing (SEP-062/069); LD_BYSTANDER_H3 targets (e.g. NDUFS1) blocked from causal promotion.",
+  "generated_utc": "2026-12-27T14:01:56.416945+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}

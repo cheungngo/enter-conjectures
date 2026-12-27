@@ -1,0 +1,66 @@
+{
+  "study_id": "EMOL07vN",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track D — Combinations & Safety",
+  "title": "Matched-Series Potency Discontinuity & Activity-Cliff Tail Audit Across Live ChEMBL v37 Kinase/Epigenetic Panels",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M04",
+    "M05",
+    "M26"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_fmap"
+  ],
+  "separation_rules": [
+    "SEP-004",
+    "SEP-046",
+    "SEP-064"
+  ],
+  "source_files": [
+    "chembl/activities_EGFR_CHEMBL203.json",
+    "chembl/activities_HDAC1_CHEMBL325.json",
+    "chembl/activities_PARP1_CHEMBL3105.json",
+    "chembl/activities_CDK4_CHEMBL331.json"
+  ],
+  "metrics": {
+    "cliff_spread_by_target": {
+      "EGFR": {
+        "n_exact": 78,
+        "span_pchembl": 7.1629,
+        "frac_delta_ge_1_5": 0.3506
+      },
+      "HDAC1": {
+        "n_exact": 88,
+        "span_pchembl": 4.34,
+        "frac_delta_ge_1_5": 0.3448
+      },
+      "PARP1": {
+        "n_exact": 78,
+        "span_pchembl": 5.4124,
+        "frac_delta_ge_1_5": 0.2338
+      },
+      "CDK4": {
+        "n_exact": 73,
+        "span_pchembl": 4.0,
+        "frac_delta_ge_1_5": 0.1944
+      }
+    }
+  },
+  "claim_summary": "Live ChEMBL v37 potency spans reach 7.1629 log units across 4 oncology panels, confirming sharp local discontinuities (EMC02-C / SEP-004).",
+  "falsification_note": "Smooth fingerprint similarity never guarantees small potency differences (CE-CLIFF-CHEMBL204).",
+  "generated_utc": "2026-12-27T14:01:56.434895+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}

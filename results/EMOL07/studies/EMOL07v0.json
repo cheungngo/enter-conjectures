@@ -1,0 +1,67 @@
+{
+  "study_id": "EMOL07v0",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track 0 — Reconciliation",
+  "title": "EMOL07_R1 Programme Reconciliation, 107-File SHA-256 Seal & enter-mol v0.8.0 + 11/11 enter-genomics Lock",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M01",
+    "M35",
+    "M36"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "separation_rules": [
+    "SEP-043",
+    "SEP-044",
+    "SEP-066",
+    "SEP-080"
+  ],
+  "source_files": [
+    "ENTER-SHA256-MANIFEST.json",
+    "enter_conjectures/atlas_v9_target_grades_29.json"
+  ],
+  "metrics": {
+    "sealed_public_files": 107,
+    "sealed_total_mb": 15.573,
+    "merkle_root": "81512c5bbefd5f85a9c074358acc1cb0e41fd47df1a89376cdf3c8bb02075d62",
+    "enter_mol_registry_verified": true,
+    "separation_rules_enforced": 100,
+    "logical_modules_registered": 36,
+    "executable_formulas_verified": 32,
+    "enter_genomics_packages_loaded": 11,
+    "so3_invariance_passed": true,
+    "atlas_v9_targets": 29,
+    "conjectures_audited": 342
+  },
+  "claim_summary": "Sealed 107 live public files (15.57 MB) with 11/11 enter-genomics packages and enter-mol v0.8.0 (80 SEP rules, 36 modules, 32 formulas verified, 0 AST traps).",
+  "falsification_note": "H0 metadata checks strictly separated from H3 empirical execution (SEP-043); BAR_INCREMENT locked at 0.",
+  "generated_utc": "2026-12-27T14:01:56.416340+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124",
+  "audit_reconciliation": {
+    "reconciled_tier": "A",
+    "reason": "Preflight & registry reconciliation study grounded at Tier A (governance/certification); reconciled prose '80 SEP rules' vs metrics 'separation_rules_enforced=100' and upstream baseline v128.0.0 (3,232 studies) -> v129.0.0/v130.0.0 (3,259 -> 3,286 studies, 112 -> 113 suites)."
+  }
+}

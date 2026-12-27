@@ -1,0 +1,82 @@
+{
+  "study_id": "EMOL07vX",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track G — Translation & Trials",
+  "title": "Preclinical-to-Clinical Species Transportability & Live CPIC Pharmacogenomics Pair Audit (M31 + M20)",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M31",
+    "M20"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_prs",
+    "enter_mr"
+  ],
+  "separation_rules": [
+    "SEP-038",
+    "SEP-039",
+    "SEP-067",
+    "SEP-073"
+  ],
+  "source_files": [
+    "cpic/cpic_pairs_live.json",
+    "clinicaltrials/ct_olaparib_parp1.json"
+  ],
+  "metrics": {
+    "cpic_live_pairs_count": 500,
+    "cpic_level_distribution": {
+      "A": 82,
+      "A/B": 8,
+      "B": 35,
+      "B/C": 53,
+      "C": 224,
+      "C/D": 15,
+      "D": 78,
+      "Retired": 5
+    },
+    "top_cpic_genes": {
+      "CYP2D6": 68,
+      "G6PD": 44,
+      "CYP2C19": 25,
+      "CYP2C9": 23,
+      "COMT": 16,
+      "OPRM1": 16,
+      "SLC6A4": 12,
+      "HTR2A": 12,
+      "MT-RNR1": 11,
+      "CYP3A5": 11
+    },
+    "mouse_unvalidated_surrogate_audit": {
+      "preclinical_species": "mouse",
+      "translation_gaps": [
+        "LOW_ORTHOLOG_POCKET_SEQUENCE_IDENTITY",
+        "MISSING_UNBOUND_TARGET_TISSUE_EXPOSURE_KPUU",
+        "UNVALIDATED_SURROGATE_BIOMARKER"
+      ],
+      "clinical_efficacy_established": false,
+      "readiness": "BRIDGE_GAPS_IDENTIFIED"
+    },
+    "nhp_measured_kpuu_audit": {
+      "preclinical_species": "cynomolgus_monkey",
+      "translation_gaps": [],
+      "clinical_efficacy_established": false,
+      "readiness": "PRECLINICAL_PACKAGE_COHERENT_PENDING_TRIAL"
+    }
+  },
+  "claim_summary": "Audited 500 live CPIC gene-drug pairs (Level A=82) alongside entermol.translation (M31): mouse models lacking unbound Kp,uu and validated clinical endpoints are flagged as non-transportable.",
+  "falsification_note": "Research-COU preclinical transportability never substitutes for clinical or regulatory validation (SEP-038/039).",
+  "generated_utc": "2026-12-27T14:01:56.441128+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}

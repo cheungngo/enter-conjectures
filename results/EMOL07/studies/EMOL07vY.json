@@ -1,0 +1,289 @@
+{
+  "study_id": "EMOL07vY",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track G — Translation & Trials",
+  "title": "Live ClinicalTrials.gov v2 Portfolio Deduplication, Status & Endpoint-Switching Audit Across 10 Translational Drugs",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M32",
+    "M22"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_coloc"
+  ],
+  "separation_rules": [
+    "SEP-058",
+    "SEP-061",
+    "SEP-062"
+  ],
+  "source_files": [
+    "clinicaltrials/ct_auxora_orai1.json",
+    "clinicaltrials/ct_berberine_metabolic.json",
+    "clinicaltrials/ct_curcumin_botanical.json",
+    "clinicaltrials/ct_dasatinib_quercetin_senolytic.json",
+    "clinicaltrials/ct_fulvestrant_esr1.json",
+    "clinicaltrials/ct_olaparib_parp1.json",
+    "clinicaltrials/ct_semaglutide_glp1r.json",
+    "clinicaltrials/ct_sirolimus_mtor.json",
+    "clinicaltrials/ct_venetoclax_bcl2.json",
+    "clinicaltrials/ct_vorinostat_hdac.json"
+  ],
+  "metrics": {
+    "n_portfolios_audited": 10,
+    "total_trials_indexed_ctgov": 6120,
+    "total_trials_sampled_live": 431,
+    "per_drug_portfolio_audits": {
+      "auxora_orai1": {
+        "total_count": 9,
+        "sampled": 9,
+        "audit": {
+          "unique_trial_count": 9,
+          "duplicate_nct_records_removed": [],
+          "primary_endpoint_discrepancies": [],
+          "positive_primary_outcome_trials": [],
+          "negative_or_terminated_trials": [],
+          "trial_count_establishes_efficacy": false,
+          "applicable_rules": [
+            "SEP-058"
+          ]
+        },
+        "statuses": {
+          "TERMINATED": 3,
+          "RECRUITING": 1,
+          "COMPLETED": 4,
+          "WITHDRAWN": 1
+        }
+      },
+      "berberine_metabolic": {
+        "total_count": 129,
+        "sampled": 50,
+        "audit": {
+          "unique_trial_count": 50,
+          "duplicate_nct_records_removed": [],
+          "primary_endpoint_discrepancies": [],
+          "positive_primary_outcome_trials": [],
+          "negative_or_terminated_trials": [],
+          "trial_count_establishes_efficacy": false,
+          "applicable_rules": [
+            "SEP-058"
+          ]
+        },
+        "statuses": {
+          "UNKNOWN": 14,
+          "COMPLETED": 29,
+          "WITHDRAWN": 1,
+          "ACTIVE_NOT_RECRUITING": 1,
+          "RECRUITING": 2,
+          "ENROLLING_BY_INVITATION": 1,
+          "NOT_YET_RECRUITING": 2
+        }
+      },
+      "curcumin_botanical": {
+        "total_count": 407,
+        "sampled": 50,
+        "audit": {
+          "unique_trial_count": 50,
+          "duplicate_nct_records_removed": [],
+          "primary_endpoint_discrepancies": [],
+          "positive_primary_outcome_trials": [],
+          "negative_or_terminated_trials": [],
+          "trial_count_establishes_efficacy": false,
+          "applicable_rules": [
+            "SEP-058"
+          ]
+        },
+        "statuses": {
+          "RECRUITING": 6,
+          "NOT_YET_RECRUITING": 6,
+          "COMPLETED": 30,
+          "UNKNOWN": 5,
+          "WITHDRAWN": 2,
+          "TERMINATED": 1
+        }
+      },
+      "dasatinib_quercetin_senolytic": {
+        "total_count": 22,
+        "sampled": 22,
+        "audit": {
+          "unique_trial_count": 22,
+          "duplicate_nct_records_removed": [],
+          "primary_endpoint_discrepancies": [],
+          "positive_primary_outcome_trials": [],
+          "negative_or_terminated_trials": [],
+          "trial_count_establishes_efficacy": false,
+          "applicable_rules": [
+            "SEP-058"
+          ]
+        },
+        "statuses": {
+          "ACTIVE_NOT_RECRUITING": 5,
+          "UNKNOWN": 2,
+          "ENROLLING_BY_INVITATION": 1,
+          "COMPLETED": 9,
+          "WITHDRAWN": 1,
+          "RECRUITING": 3,
+          "NOT_YET_RECRUITING": 1
+        }
+      },
+      "fulvestrant_esr1": {
+        "total_count": 619,
+        "sampled": 50,
+        "audit": {
+          "unique_trial_count": 50,
+          "duplicate_nct_records_removed": [],
+          "primary_endpoint_discrepancies": [],
+          "positive_primary_outcome_trials": [],
+          "negative_or_terminated_trials": [],
+          "trial_count_establishes_efficacy": false,
+          "applicable_rules": [
+            "SEP-058"
+          ]
+        },
+        "statuses": {
+          "ACTIVE_NOT_RECRUITING": 5,
+          "COMPLETED": 21,
+          "TERMINATED": 8,
+          "RECRUITING": 11,
+          "UNKNOWN": 3,
+          "WITHDRAWN": 2
+        }
+      },
+      "olaparib_parp1": {
+        "total_count": 508,
+        "sampled": 50,
+        "audit": {
+          "unique_trial_count": 50,
+          "duplicate_nct_records_removed": [],
+          "primary_endpoint_discrepancies": [],
+          "positive_primary_outcome_trials": [],
+          "negative_or_terminated_trials": [],
+          "trial_count_establishes_efficacy": false,
+          "applicable_rules": [
+            "SEP-058"
+          ]
+        },
+        "statuses": {
+          "UNKNOWN": 6,
+          "COMPLETED": 21,
+          "RECRUITING": 10,
+          "ACTIVE_NOT_RECRUITING": 6,
+          "TERMINATED": 6,
+          "NO_LONGER_AVAILABLE": 1
+        }
+      },
+      "semaglutide_glp1r": {
+        "total_count": 833,
+        "sampled": 50,
+        "audit": {
+          "unique_trial_count": 50,
+          "duplicate_nct_records_removed": [],
+          "primary_endpoint_discrepancies": [],
+          "positive_primary_outcome_trials": [],
+          "negative_or_terminated_trials": [],
+          "trial_count_establishes_efficacy": false,
+          "applicable_rules": [
+            "SEP-058"
+          ]
+        },
+        "statuses": {
+          "RECRUITING": 11,
+          "ACTIVE_NOT_RECRUITING": 6,
+          "COMPLETED": 17,
+          "NOT_YET_RECRUITING": 11,
+          "TERMINATED": 1,
+          "WITHDRAWN": 1,
+          "UNKNOWN": 2,
+          "ENROLLING_BY_INVITATION": 1
+        }
+      },
+      "sirolimus_mtor": {
+        "total_count": 2405,
+        "sampled": 50,
+        "audit": {
+          "unique_trial_count": 50,
+          "duplicate_nct_records_removed": [],
+          "primary_endpoint_discrepancies": [],
+          "positive_primary_outcome_trials": [],
+          "negative_or_terminated_trials": [],
+          "trial_count_establishes_efficacy": false,
+          "applicable_rules": [
+            "SEP-058"
+          ]
+        },
+        "statuses": {
+          "RECRUITING": 7,
+          "COMPLETED": 32,
+          "UNKNOWN": 3,
+          "TERMINATED": 1,
+          "NOT_YET_RECRUITING": 2,
+          "ACTIVE_NOT_RECRUITING": 4,
+          "WITHDRAWN": 1
+        }
+      },
+      "venetoclax_bcl2": {
+        "total_count": 904,
+        "sampled": 50,
+        "audit": {
+          "unique_trial_count": 50,
+          "duplicate_nct_records_removed": [],
+          "primary_endpoint_discrepancies": [],
+          "positive_primary_outcome_trials": [],
+          "negative_or_terminated_trials": [],
+          "trial_count_establishes_efficacy": false,
+          "applicable_rules": [
+            "SEP-058"
+          ]
+        },
+        "statuses": {
+          "ACTIVE_NOT_RECRUITING": 7,
+          "NOT_YET_RECRUITING": 2,
+          "RECRUITING": 20,
+          "TERMINATED": 8,
+          "UNKNOWN": 3,
+          "COMPLETED": 5,
+          "WITHDRAWN": 3,
+          "SUSPENDED": 2
+        }
+      },
+      "vorinostat_hdac": {
+        "total_count": 284,
+        "sampled": 50,
+        "audit": {
+          "unique_trial_count": 50,
+          "duplicate_nct_records_removed": [],
+          "primary_endpoint_discrepancies": [],
+          "positive_primary_outcome_trials": [],
+          "negative_or_terminated_trials": [],
+          "trial_count_establishes_efficacy": false,
+          "applicable_rules": [
+            "SEP-058"
+          ]
+        },
+        "statuses": {
+          "TERMINATED": 16,
+          "COMPLETED": 25,
+          "ACTIVE_NOT_RECRUITING": 3,
+          "NO_LONGER_AVAILABLE": 1,
+          "WITHDRAWN": 4,
+          "UNKNOWN": 1
+        }
+      }
+    }
+  },
+  "claim_summary": "Audited 431 live ClinicalTrials.gov v2 study records representing 6,120 indexed trials across 10 drug portfolios via entermol.clinical (M32), separating trial volume from completed positive efficacy (SEP-058).",
+  "falsification_note": "Registered trial count measures translational activity only, not demonstrated clinical efficacy (SEP-058).",
+  "generated_utc": "2026-12-27T14:01:56.441317+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}

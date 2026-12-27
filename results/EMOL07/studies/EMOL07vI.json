@@ -1,0 +1,69 @@
+{
+  "study_id": "EMOL07vI",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track C — Repurposing & Perturbation",
+  "title": "Tahoe-100M Live Drug & Cell-Line Metadata Audit and Cross-Context Primary-Tissue Transportability Firewall",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M25"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_cell",
+    "enter_spatial"
+  ],
+  "separation_rules": [
+    "SEP-032",
+    "SEP-050",
+    "SEP-051"
+  ],
+  "source_files": [
+    "tahoe100m/drug_metadata_100.json",
+    "tahoe100m/cell_line_metadata_50.json"
+  ],
+  "metrics": {
+    "tahoe_drugs_sampled": 100,
+    "tahoe_human_approved_in_sample": 65,
+    "tahoe_cell_lines_sampled": 50,
+    "top_moa_categories": {
+      "unclear": 47,
+      "DNA synthesis/repair inhibitor": 12,
+      "Adrenoceptor agonist": 5,
+      "Cyclooxygenase inhibitor": 5,
+      "Other MAPK inhibitor": 5,
+      "PI3K/AKT inhibitor": 4,
+      "Proteasome inhibitor": 3,
+      "HDAC inhibitor": 3
+    },
+    "cell_line_organ_distribution": {
+      "Skin": 20,
+      "Lung": 11,
+      "Bowel": 7,
+      "Vulva/Vagina": 6,
+      "Breast": 6
+    },
+    "cross_context_repurposing_audit": {
+      "drug_id": "TAHOE_APPROVED_REPURP_CANDIDATE",
+      "indication_id": "PRIMARY_HUMAN_CNS_TISSUE",
+      "signature_cosine": -0.999508,
+      "prior_negative_trials": 1,
+      "status": "CONTRADICTED_BY_PRIOR_NEGATIVE_CLINICAL_TRIAL",
+      "bar_increment": 0
+    }
+  },
+  "claim_summary": "Live Tahoe-100M metadata (100 drugs, 50 cancer cell lines, 65 human-approved) audited via entermol.repurposing: cancer-line signature reversal is blocked from claiming primary-tissue efficacy when same_cellular_context=False (SEP-032).",
+  "falsification_note": "Enforces PROBLEM-011 / SEP-032 firewall against uncalibrated cancer-line-to-normal-tissue extrapolation.",
+  "generated_utc": "2026-12-27T14:01:56.431030+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}

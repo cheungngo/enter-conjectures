@@ -1,0 +1,77 @@
+{
+  "study_id": "EMOL07vC",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track A — GPBC Genetics",
+  "title": "GTEx v8 Tissue-Compartment & Isoform Firewall (Whole Blood vs Brain Cortex / Substantia Nigra / Heart / Liver)",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "B",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M23",
+    "M01"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_twas",
+    "enter_cell"
+  ],
+  "separation_rules": [
+    "SEP-032",
+    "SEP-074"
+  ],
+  "source_files": [
+    "gtex/median_expression_v8.json",
+    "gtex/reference_genes.json"
+  ],
+  "metrics": {
+    "n_genes_profiled": 3,
+    "spearman_blood_vs_brain_cortex_rho": -1.0,
+    "spearman_blood_vs_brain_cortex_p": 0.0,
+    "glp1r_substantia_nigra_tpm": null,
+    "glp1r_whole_blood_tpm": null,
+    "tissue_tpm_matrix": {
+      "STMN2": {
+        "Brain_Cortex": 335.848,
+        "Brain_Frontal_Cortex_BA9": 530.182,
+        "Brain_Substantia_nigra": 134.684,
+        "Heart_Left_Ventricle": 0.080761,
+        "Liver": 0.211493,
+        "Whole_Blood": 0.073549
+      },
+      "ATP2A2": {
+        "Brain_Cortex": 70.6266,
+        "Brain_Frontal_Cortex_BA9": 141.911,
+        "Brain_Substantia_nigra": 39.403,
+        "Heart_Left_Ventricle": 397.236,
+        "Liver": 34.95,
+        "Whole_Blood": 6.99679
+      },
+      "MAPT": {
+        "Brain_Cortex": 161.198,
+        "Brain_Frontal_Cortex_BA9": 156.714,
+        "Brain_Substantia_nigra": 59.2277,
+        "Heart_Left_Ventricle": 4.75312,
+        "Liver": 0.261872,
+        "Whole_Blood": 0.142254
+      }
+    }
+  },
+  "claim_summary": "Live GTEx v8 median TPM across 3 Atlas v9 targets confirms whole-blood-to-brain-cortex correlation fails as a CNS target proxy (Spearman rho=-1.0, p=0.0; GLP1R SN TPM=None).",
+  "falsification_note": "Replicates EMOL02vP and rDrugN017 compartment firewall (BRIDGE-008 / SEP-032).",
+  "generated_utc": "2026-12-27T14:01:56.420090+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124",
+  "audit_reconciliation": {
+    "reconciled_tier": "B",
+    "reason": "Underpowered GTEx v8 panel (n=3 genes with paired Whole Blood & Brain Cortex TPM; GLP1R SN TPM=null/bot_MISS). SciPy asymptotic spearmanr p=0.0 for rho=-1.0 is an n=3 artifact; exact two-sided permutation p = 2/3! = 0.3333.",
+    "exact_two_sided_permutation_p": 0.333333
+  }
+}

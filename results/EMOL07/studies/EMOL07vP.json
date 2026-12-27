@@ -1,0 +1,101 @@
+{
+  "study_id": "EMOL07vP",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track D — Combinations & Safety",
+  "title": "Live HAGR DrugAge Longevity Corpus Cross-Mapped Against OpenFDA FAERS True-PS Human Safety Profiles",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M26",
+    "M21",
+    "M22"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_twas",
+    "enter_prs"
+  ],
+  "separation_rules": [
+    "SEP-055",
+    "SEP-056",
+    "SEP-067"
+  ],
+  "source_files": [
+    "hagr/drugage_dataset.zip",
+    "openfda/faers_ps_sirolimus.json",
+    "openfda/faers_ps_metformin.json",
+    "openfda/faers_ps_quercetin.json"
+  ],
+  "metrics": {
+    "drugage_total_entries": 3423,
+    "drugage_unique_compounds": 1046,
+    "top_model_species": {
+      "Caenorhabditis elegans": 1586,
+      "Drosophila melanogaster": 981,
+      "Mus musculus": 372,
+      "Saccharomyces cerevisiae": 79,
+      "Zaprionus paravittiger": 72,
+      "Rattus norvegicus": 60
+    },
+    "overlap_with_faers_20_panel": [
+      "acetaminophen",
+      "berberine",
+      "curcumin",
+      "metformin",
+      "quercetin",
+      "resveratrol"
+    ],
+    "overlap_faers_details": {
+      "acetaminophen": {
+        "top10_all_count": 349735,
+        "top10_ps_count": 349123,
+        "bystander_inflation_ratio": 1.002,
+        "top_ps_reaction": "DRUG DEPENDENCE"
+      },
+      "berberine": {
+        "top10_all_count": 741,
+        "top10_ps_count": 737,
+        "bystander_inflation_ratio": 1.005,
+        "top_ps_reaction": "DIARRHOEA"
+      },
+      "curcumin": {
+        "top10_all_count": 2100,
+        "top10_ps_count": 2097,
+        "bystander_inflation_ratio": 1.001,
+        "top_ps_reaction": "FATIGUE"
+      },
+      "metformin": {
+        "top10_all_count": 224889,
+        "top10_ps_count": 223673,
+        "bystander_inflation_ratio": 1.005,
+        "top_ps_reaction": "NAUSEA"
+      },
+      "quercetin": {
+        "top10_all_count": 1119,
+        "top10_ps_count": 1119,
+        "bystander_inflation_ratio": 1.0,
+        "top_ps_reaction": "FATIGUE"
+      },
+      "resveratrol": {
+        "top10_all_count": 878,
+        "top10_ps_count": 873,
+        "bystander_inflation_ratio": 1.006,
+        "top_ps_reaction": "FATIGUE"
+      }
+    }
+  },
+  "claim_summary": "Parsed 3423 live HAGR DrugAge entries (1046 unique compounds across 38 model species); 6 overlap our live FAERS True-PS panel (acetaminophen, berberine, curcumin, metformin, quercetin, resveratrol), exposing species-to-human safety translation gaps.",
+  "falsification_note": "Model-organism lifespan extension (C. elegans/Drosophila/mouse) never establishes human safety or efficacy (SEP-067).",
+  "generated_utc": "2026-12-27T14:01:56.436812+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}

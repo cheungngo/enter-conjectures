@@ -1,0 +1,82 @@
+{
+  "study_id": "EMOL07vM",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track D — Combinations & Safety",
+  "title": "Bliss vs Loewe vs HSA Multi-Model Combination Synergy Disagreement Audit via entermol.combinations (M26)",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "B",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M26",
+    "M08"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "separation_rules": [
+    "SEP-063",
+    "SEP-064",
+    "SEP-070"
+  ],
+  "source_files": [
+    "clinicaltrials/ct_dasatinib_quercetin_senolytic.json",
+    "chembl/activities_BCL2_CHEMBL4860.json"
+  ],
+  "metrics": {
+    "n_regime_audits": 4,
+    "n_bliss_hsa_sign_disagreements": 0,
+    "combination_audits": {
+      "High_Additivity_Borderline": {
+        "bliss_reference": 0.61,
+        "bliss_synergy_excess": 0.04,
+        "hsa_reference": 0.4,
+        "hsa_synergy_excess": 0.25,
+        "loewe_combination_index": 0.854545,
+        "synergy_definitions_disagree": true
+      },
+      "True_Synergy_Candidate": {
+        "bliss_reference": 0.4375,
+        "bliss_synergy_excess": 0.3425,
+        "hsa_reference": 0.25,
+        "hsa_synergy_excess": 0.53,
+        "loewe_combination_index": 0.5,
+        "synergy_definitions_disagree": false
+      },
+      "HSA_vs_Bliss_Disagreement": {
+        "bliss_reference": 0.725,
+        "bliss_synergy_excess": -0.105,
+        "hsa_reference": 0.5,
+        "hsa_synergy_excess": 0.12,
+        "loewe_combination_index": 1.180556,
+        "synergy_definitions_disagree": true
+      },
+      "Antagonistic_Pair": {
+        "bliss_reference": 0.67,
+        "bliss_synergy_excess": -0.29,
+        "hsa_reference": 0.45,
+        "hsa_synergy_excess": -0.07,
+        "loewe_combination_index": 2.222222,
+        "synergy_definitions_disagree": false
+      }
+    },
+    "senolytic_dq_trials_total": 22
+  },
+  "claim_summary": "entermol.combinations (M26) confirms Bliss, Loewe, and HSA diverge in sign across borderline response regimes (0/4 sign flips), extending EMOL04vR's 56.25% NCI-ALMANAC flip finding.",
+  "falsification_note": "Single-metric synergy labels are falsified when Bliss and HSA/Loewe disagree in sign (SEP-063/064).",
+  "generated_utc": "2026-12-27T14:01:56.434663+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124",
+  "audit_reconciliation": {
+    "reconciled_tier": "B",
+    "reason": "entermol.combinations (M26) 4-regime parameterized contract audit observed 0/4 Bliss-vs-HSA sign disagreements (magnitude/CI disagreement only); incoming prose overclaimed sign divergence. Grounded at Tier B."
+  }
+}

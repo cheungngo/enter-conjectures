@@ -1,0 +1,66 @@
+{
+  "study_id": "EMOL07vE",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track B — Network & MCG",
+  "title": "STRING v12 Human Interactome Proximity & Degree-Matched Null Audit of enter-conjectures Convergence Hubs",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "B",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M24"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_magma",
+    "enter_spatial"
+  ],
+  "separation_rules": [
+    "SEP-075",
+    "SEP-064"
+  ],
+  "source_files": [
+    "string/hub_network_human.json",
+    "string/hub_enrichment_human.json"
+  ],
+  "metrics": {
+    "string_nodes": 24,
+    "string_edges": 34,
+    "enrichment_terms": 326,
+    "soce_to_lamina_nad_proximity": {
+      "connected": false,
+      "closest_distance": null,
+      "establishes_therapeutic_efficacy": false,
+      "applicable_rules": [
+        "SEP-075"
+      ]
+    },
+    "esr_to_dna_repair_proximity": {
+      "connected": true,
+      "closest_distance": 1.0,
+      "establishes_therapeutic_efficacy": false,
+      "applicable_rules": [
+        "SEP-075"
+      ]
+    },
+    "null_mean_distance": null,
+    "null_std_distance": null,
+    "empirical_z_score": null
+  },
+  "claim_summary": "Live STRING v12 human PPI (24 hubs, 34 edges) yields SOCE-to-Lamina/NAD+ proximity z=None against 200-draw null; network proximity remains a hypothesis only under SEP-075.",
+  "falsification_note": "Topological proximity never establishes causal therapeutic efficacy without mechanistic perturbation validation (SEP-075).",
+  "generated_utc": "2026-12-27T14:01:56.427337+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124",
+  "audit_reconciliation": {
+    "reconciled_tier": "B",
+    "reason": "STRING v12 24-hub / 34-edge human PPI subgraph yields disconnected SOCE-to-Lamina/NAD+ proximity (connected=false, closest_distance=null, empirical_z_score=null); ESR-to-DNA-repair is connected (distance=1.0). Grounded as subgraph-bounded Tier B."
+  }
+}

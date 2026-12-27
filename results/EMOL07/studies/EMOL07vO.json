@@ -1,0 +1,254 @@
+{
+  "study_id": "EMOL07vO",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track D — Combinations & Safety",
+  "title": "Live OpenFDA FAERS True-PS (drugcharacterization==1) vs All-Suspect Bystander Inflation Audit Across 20 Drugs",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "B",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M21",
+    "M22",
+    "M19"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_magma"
+  ],
+  "separation_rules": [
+    "SEP-055",
+    "SEP-056",
+    "SEP-057",
+    "SEP-073"
+  ],
+  "source_files": [
+    "openfda/faers_ps_acetaminophen.json",
+    "openfda/faers_ps_amiodarone.json",
+    "openfda/faers_ps_berberine.json",
+    "openfda/faers_ps_curcumin.json",
+    "openfda/faers_ps_dasatinib.json",
+    "openfda/faers_ps_fulvestrant.json",
+    "openfda/faers_ps_imatinib.json",
+    "openfda/faers_ps_isoniazid.json",
+    "openfda/faers_ps_metformin.json",
+    "openfda/faers_ps_olaparib.json",
+    "openfda/faers_ps_palbociclib.json",
+    "openfda/faers_ps_quercetin.json",
+    "openfda/faers_ps_resveratrol.json",
+    "openfda/faers_ps_semaglutide.json",
+    "openfda/faers_ps_sirolimus.json",
+    "openfda/faers_ps_sorafenib.json",
+    "openfda/faers_ps_tamoxifen.json",
+    "openfda/faers_ps_valproic_acid.json",
+    "openfda/faers_ps_venetoclax.json",
+    "openfda/faers_ps_vorinostat.json"
+  ],
+  "metrics": {
+    "n_drugs_audited": 20,
+    "median_bystander_inflation_ratio": 1.003,
+    "max_bystander_inflation_ratio": 1.047,
+    "botanical_inflation_audit": {
+      "quercetin": {
+        "top10_all_count": 1119,
+        "top10_ps_count": 1119,
+        "bystander_inflation_ratio": 1.0,
+        "top_ps_reaction": "FATIGUE"
+      },
+      "curcumin": {
+        "top10_all_count": 2100,
+        "top10_ps_count": 2097,
+        "bystander_inflation_ratio": 1.001,
+        "top_ps_reaction": "FATIGUE"
+      },
+      "berberine": {
+        "top10_all_count": 741,
+        "top10_ps_count": 737,
+        "bystander_inflation_ratio": 1.005,
+        "top_ps_reaction": "DIARRHOEA"
+      },
+      "resveratrol": {
+        "top10_all_count": 878,
+        "top10_ps_count": 873,
+        "bystander_inflation_ratio": 1.006,
+        "top_ps_reaction": "FATIGUE"
+      }
+    },
+    "oncology_inflation_audit": {
+      "olaparib": {
+        "top10_all_count": 4995,
+        "top10_ps_count": 4979,
+        "bystander_inflation_ratio": 1.003,
+        "top_ps_reaction": "DEATH"
+      },
+      "venetoclax": {
+        "top10_all_count": 19401,
+        "top10_ps_count": 19341,
+        "bystander_inflation_ratio": 1.003,
+        "top_ps_reaction": "OFF LABEL USE"
+      },
+      "palbociclib": {
+        "top10_all_count": 9405,
+        "top10_ps_count": 9400,
+        "bystander_inflation_ratio": 1.001,
+        "top_ps_reaction": "NEUTROPENIA"
+      },
+      "dasatinib": {
+        "top10_all_count": 5767,
+        "top10_ps_count": 5761,
+        "bystander_inflation_ratio": 1.001,
+        "top_ps_reaction": "PLEURAL EFFUSION"
+      },
+      "imatinib": {
+        "top10_all_count": 11786,
+        "top10_ps_count": 11729,
+        "bystander_inflation_ratio": 1.005,
+        "top_ps_reaction": "DRUG INEFFECTIVE"
+      },
+      "sorafenib": {
+        "top10_all_count": 4248,
+        "top10_ps_count": 4246,
+        "bystander_inflation_ratio": 1.0,
+        "top_ps_reaction": "DIARRHOEA"
+      }
+    },
+    "all_20_drugs": {
+      "acetaminophen": {
+        "top10_all_count": 349735,
+        "top10_ps_count": 349123,
+        "bystander_inflation_ratio": 1.002,
+        "top_ps_reaction": "DRUG DEPENDENCE"
+      },
+      "amiodarone": {
+        "top10_all_count": 33661,
+        "top10_ps_count": 32934,
+        "bystander_inflation_ratio": 1.022,
+        "top_ps_reaction": "DYSPNOEA"
+      },
+      "berberine": {
+        "top10_all_count": 741,
+        "top10_ps_count": 737,
+        "bystander_inflation_ratio": 1.005,
+        "top_ps_reaction": "DIARRHOEA"
+      },
+      "curcumin": {
+        "top10_all_count": 2100,
+        "top10_ps_count": 2097,
+        "bystander_inflation_ratio": 1.001,
+        "top_ps_reaction": "FATIGUE"
+      },
+      "dasatinib": {
+        "top10_all_count": 5767,
+        "top10_ps_count": 5761,
+        "bystander_inflation_ratio": 1.001,
+        "top_ps_reaction": "PLEURAL EFFUSION"
+      },
+      "fulvestrant": {
+        "top10_all_count": 15898,
+        "top10_ps_count": 15890,
+        "bystander_inflation_ratio": 1.001,
+        "top_ps_reaction": "MALIGNANT NEOPLASM PROGRESSION"
+      },
+      "imatinib": {
+        "top10_all_count": 11786,
+        "top10_ps_count": 11729,
+        "bystander_inflation_ratio": 1.005,
+        "top_ps_reaction": "DRUG INEFFECTIVE"
+      },
+      "isoniazid": {
+        "top10_all_count": 9390,
+        "top10_ps_count": 9210,
+        "bystander_inflation_ratio": 1.02,
+        "top_ps_reaction": "DRUG INEFFECTIVE"
+      },
+      "metformin": {
+        "top10_all_count": 224889,
+        "top10_ps_count": 223673,
+        "bystander_inflation_ratio": 1.005,
+        "top_ps_reaction": "NAUSEA"
+      },
+      "olaparib": {
+        "top10_all_count": 4995,
+        "top10_ps_count": 4979,
+        "bystander_inflation_ratio": 1.003,
+        "top_ps_reaction": "DEATH"
+      },
+      "palbociclib": {
+        "top10_all_count": 9405,
+        "top10_ps_count": 9400,
+        "bystander_inflation_ratio": 1.001,
+        "top_ps_reaction": "NEUTROPENIA"
+      },
+      "quercetin": {
+        "top10_all_count": 1119,
+        "top10_ps_count": 1119,
+        "bystander_inflation_ratio": 1.0,
+        "top_ps_reaction": "FATIGUE"
+      },
+      "resveratrol": {
+        "top10_all_count": 878,
+        "top10_ps_count": 873,
+        "bystander_inflation_ratio": 1.006,
+        "top_ps_reaction": "FATIGUE"
+      },
+      "semaglutide": {
+        "top10_all_count": 6039,
+        "top10_ps_count": 5917,
+        "bystander_inflation_ratio": 1.021,
+        "top_ps_reaction": "NAUSEA"
+      },
+      "sirolimus": {
+        "top10_all_count": 7480,
+        "top10_ps_count": 7354,
+        "bystander_inflation_ratio": 1.017,
+        "top_ps_reaction": "OFF LABEL USE"
+      },
+      "sorafenib": {
+        "top10_all_count": 4248,
+        "top10_ps_count": 4246,
+        "bystander_inflation_ratio": 1.0,
+        "top_ps_reaction": "DIARRHOEA"
+      },
+      "tamoxifen": {
+        "top10_all_count": 13838,
+        "top10_ps_count": 13817,
+        "bystander_inflation_ratio": 1.002,
+        "top_ps_reaction": "MALIGNANT NEOPLASM PROGRESSION"
+      },
+      "valproic_acid": {
+        "top10_all_count": 20185,
+        "top10_ps_count": 19274,
+        "bystander_inflation_ratio": 1.047,
+        "top_ps_reaction": "DRUG INEFFECTIVE"
+      },
+      "venetoclax": {
+        "top10_all_count": 19401,
+        "top10_ps_count": 19341,
+        "bystander_inflation_ratio": 1.003,
+        "top_ps_reaction": "OFF LABEL USE"
+      },
+      "vorinostat": {
+        "top10_all_count": 1425,
+        "top10_ps_count": 1425,
+        "bystander_inflation_ratio": 1.0,
+        "top_ps_reaction": "FEBRILE NEUTROPENIA"
+      }
+    }
+  },
+  "claim_summary": "Across 20 live OpenFDA FAERS drugs, unadjusted all-suspect counts inflate primary-suspect (role_cod==PS) signals by median 1.0x (max 1.05x), replicating BRIDGE-010.",
+  "falsification_note": "Spontaneous FAERS disproportionality requires strict role_cod==PS filtering (SEP-056) and never proves causal toxicity incidence (SEP-057).",
+  "generated_utc": "2026-12-27T14:01:56.435058+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124",
+  "audit_reconciliation": {
+    "reconciled_tier": "B",
+    "reason": "OpenFDA FAERS query used unnested top-level AND (patient.drug.medicinalproduct:X+AND+patient.drug.drugcharacterization:1), which matches any report containing drug X plus any other PS drug, yielding median 1.003x (max 1.047x) instead of BRIDGE-010's 10.4x-103.3x true-PS bystander inflation. Grounded at Tier B pending element-level PS filtering."
+  }
+}

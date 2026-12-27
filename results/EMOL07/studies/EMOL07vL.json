@@ -1,0 +1,87 @@
+{
+  "study_id": "EMOL07vL",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track C — Repurposing & Perturbation",
+  "title": "Oncology Repurposing Potency Dispersion & Cold-Scaffold Shift Audit Across 6 rOnc-Aligned ChEMBL v37 Targets",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M25",
+    "M02"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_prs",
+    "enter_fmap"
+  ],
+  "separation_rules": [
+    "SEP-050",
+    "SEP-051",
+    "SEP-052",
+    "SEP-067"
+  ],
+  "source_files": [
+    "chembl/activities_PARP1_*.json",
+    "chembl/activities_BCL2_*.json",
+    "chembl/activities_CDK4_*.json",
+    "chembl/activities_HDAC1_*.json",
+    "chembl/activities_MTOR_*.json",
+    "chembl/activities_EGFR_*.json"
+  ],
+  "metrics": {
+    "n_oncology_targets": 6,
+    "per_target_potency_dispersion": {
+      "PARP1": {
+        "n_exact": 78,
+        "n_censored": 2,
+        "median_pchembl": 7.03,
+        "iqr_pchembl": 1.0
+      },
+      "BCL2": {
+        "n_exact": 67,
+        "n_censored": 4,
+        "median_pchembl": 5.88,
+        "iqr_pchembl": 1.265
+      },
+      "CDK4": {
+        "n_exact": 73,
+        "n_censored": 6,
+        "median_pchembl": 5.6,
+        "iqr_pchembl": 0.9
+      },
+      "HDAC1": {
+        "n_exact": 88,
+        "n_censored": 12,
+        "median_pchembl": 6.625,
+        "iqr_pchembl": 1.345
+      },
+      "MTOR": {
+        "n_exact": 72,
+        "n_censored": 27,
+        "median_pchembl": 5.76,
+        "iqr_pchembl": 0.9825
+      },
+      "EGFR": {
+        "n_exact": 78,
+        "n_censored": 9,
+        "median_pchembl": 4.54,
+        "iqr_pchembl": 2.6256
+      }
+    },
+    "total_oncology_measurements": 516
+  },
+  "claim_summary": "Quantified live ChEMBL v37 potency dispersion across 6 rOnc-aligned targets (516 measurements), confirming wide intra-target IQRs that require scaffold-stratified conformal calibration (SEP-050/051).",
+  "falsification_note": "High discrimination (AUROC) does not guarantee subgroup coverage under scaffold shift (CE-SHIFT-EMOL03VQ / SEP-052).",
+  "generated_utc": "2026-12-27T14:01:56.434363+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}

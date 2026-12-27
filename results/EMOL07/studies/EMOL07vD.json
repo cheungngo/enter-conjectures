@@ -1,0 +1,144 @@
+{
+  "study_id": "EMOL07vD",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track A — GPBC Genetics",
+  "title": "Partial-Observation Selectivity Calculus (POSC) & Censored Bioactivity Audit Across SOCE, NAD+ & Nuclear-Receptor Targets",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M06",
+    "M23"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "separation_rules": [
+    "SEP-069",
+    "SEP-062",
+    "SEP-070"
+  ],
+  "source_files": [
+    "chembl/activities_ORAI1_*.json",
+    "chembl/activities_ATP2A2_*.json",
+    "chembl/activities_SIRT5_*.json",
+    "chembl/activities_NAMPT_*.json",
+    "chembl/activities_ODC1_*.json",
+    "chembl/activities_NFKB1_*.json",
+    "chembl/activities_ESR1_*.json",
+    "chembl/activities_ESR2_*.json"
+  ],
+  "metrics": {
+    "targets_audited": {
+      "ORAI1": {
+        "n_records": 13,
+        "n_exact": 0,
+        "n_censored": 13,
+        "censored_fraction": 1.0,
+        "median_pchembl": null,
+        "range_pchembl": [
+          null,
+          null
+        ]
+      },
+      "ATP2A2": {
+        "n_records": 19,
+        "n_exact": 18,
+        "n_censored": 1,
+        "censored_fraction": 0.0526,
+        "median_pchembl": 5.46,
+        "range_pchembl": [
+          5.02,
+          6.16
+        ]
+      },
+      "SIRT5": {
+        "n_records": 100,
+        "n_exact": 92,
+        "n_censored": 8,
+        "censored_fraction": 0.08,
+        "median_pchembl": 5.45,
+        "range_pchembl": [
+          3.9547,
+          7.92
+        ]
+      },
+      "NAMPT": {
+        "n_records": 100,
+        "n_exact": 94,
+        "n_censored": 6,
+        "censored_fraction": 0.06,
+        "median_pchembl": 7.35,
+        "range_pchembl": [
+          4.69,
+          9.52
+        ]
+      },
+      "ODC1": {
+        "n_records": 37,
+        "n_exact": 32,
+        "n_censored": 1,
+        "censored_fraction": 0.027,
+        "median_pchembl": 5.67,
+        "range_pchembl": [
+          2.6021,
+          7.52
+        ]
+      },
+      "NFKB1": {
+        "n_records": 100,
+        "n_exact": 67,
+        "n_censored": 29,
+        "censored_fraction": 0.29,
+        "median_pchembl": 4.45,
+        "range_pchembl": [
+          2.5229,
+          7.3
+        ]
+      },
+      "ESR1": {
+        "n_records": 100,
+        "n_exact": 91,
+        "n_censored": 9,
+        "censored_fraction": 0.09,
+        "median_pchembl": 7.66,
+        "range_pchembl": [
+          5.13,
+          10.7
+        ]
+      },
+      "ESR2": {
+        "n_records": 100,
+        "n_exact": 92,
+        "n_censored": 8,
+        "censored_fraction": 0.08,
+        "median_pchembl": 7.225,
+        "range_pchembl": [
+          5.08,
+          10.7
+        ]
+      }
+    },
+    "total_records_audited": 569,
+    "total_censored_records": 75,
+    "esr1_vs_esr2_pchembl_interval": [
+      -5.57,
+      5.62
+    ],
+    "zero_in_esr1_esr2_interval": true
+  },
+  "claim_summary": "Audited 569 live ChEMBL v37 records across 8 hubs; 75 records are censored (> / <), and the ESR1-vs-ESR2 potency interval [-5.57, 5.62] spans 0, blocking unconditioned selectivity claims.",
+  "falsification_note": "Right/left censored values are preserved as partial-identification intervals (EMC02-B), never dropped or imputed as zero.",
+  "generated_utc": "2026-12-27T14:01:56.420442+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}

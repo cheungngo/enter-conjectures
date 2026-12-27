@@ -1,0 +1,61 @@
+{
+  "study_id": "EMOL07vF",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track B — Network & MCG",
+  "title": "Typed Mechanism Composition Graph (MCG) Audit Across Direct Binding vs Transitive Association Hops",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M24",
+    "M35"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_magma"
+  ],
+  "separation_rules": [
+    "SEP-075",
+    "SEP-080"
+  ],
+  "source_files": [
+    "string/hub_network_human.json",
+    "chembl/mechanisms_sample.json"
+  ],
+  "metrics": {
+    "chembl_mechanisms_sampled": 200,
+    "binds_plus_inhibits_composition": {
+      "composable": true,
+      "source": "Ligand_ORAI1",
+      "target": "SOCE_Ca2_influx",
+      "composed_relation": "physical_pathway_candidate",
+      "establishes_causal_chain": false,
+      "composed_sign": -1,
+      "weakest_bridge_reliability": 0.85,
+      "applicable_rules": [
+        "SEP-075"
+      ]
+    },
+    "inhibits_plus_associated_composition": {
+      "composable": false,
+      "reason": "BIOLOGICAL_CONTEXT_MISMATCH"
+    }
+  },
+  "claim_summary": "entermol.network.compose_mechanism_edges preserves signed reliability on direct binds->inhibits edges while downgrading/blocking transitive associated_with hops under SEP-075.",
+  "falsification_note": "Falsifies naive transitive closure over mixed-type biomedical knowledge graphs.",
+  "generated_utc": "2026-12-27T14:01:56.428251+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124",
+  "audit_reconciliation": {
+    "reconciled_tier": "A",
+    "reason": "Typed Mechanism Composition Graph (MCG) contract verification on entermol.network.compose_mechanism_edges; grounded at Tier A (contract verification)."
+  }
+}

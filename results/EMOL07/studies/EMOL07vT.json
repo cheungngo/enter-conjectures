@@ -1,0 +1,96 @@
+{
+  "study_id": "EMOL07vT",
+  "suite": "EMOL07",
+  "release": "EMOL07_R1",
+  "track": "Track E — 11-Modality MCES",
+  "title": "Live RCSB PDB RNA-Small-Molecule Inventory & PubChem bRo5 Physicochemical Boundary Audit",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "automatic_resolution": false,
+  "enter_mol_version": "0.8.0",
+  "enter_mol_modules": [
+    "M27",
+    "M14",
+    "M10"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_spatial"
+  ],
+  "separation_rules": [
+    "SEP-054",
+    "SEP-072",
+    "SEP-076"
+  ],
+  "source_files": [
+    "pdb/search_rna_small_molecule.json",
+    "pubchem/prop_sirolimus.json",
+    "pubchem/prop_venetoclax.json",
+    "pubchem/prop_fulvestrant.json"
+  ],
+  "metrics": {
+    "pdb_rna_small_molecule_total": 10,
+    "pdb_rna_sample_ids": [
+      "5KX9",
+      "5KPY",
+      "8F3C",
+      "8G2W",
+      "8G1S",
+      "8G7E",
+      "8G4W",
+      "8G8Z",
+      "8G00",
+      "9DR1"
+    ],
+    "pubchem_compounds_audited": 16,
+    "n_bro5_mw_gt_500": 5,
+    "bro5_profiles": {
+      "fulvestrant": {
+        "mw": 606.8,
+        "tpsa": 76.7,
+        "xlogp": 9.2,
+        "hbd": 2,
+        "is_bro5": true
+      },
+      "imatinib_mesylate": {
+        "mw": 589.7,
+        "tpsa": 149.0,
+        "xlogp": null,
+        "hbd": 3,
+        "is_bro5": true
+      },
+      "sirolimus": {
+        "mw": 914.2,
+        "tpsa": 195.0,
+        "xlogp": 6.0,
+        "hbd": 3,
+        "is_bro5": true
+      },
+      "tamoxifen_citrate": {
+        "mw": 563.6,
+        "tpsa": 145.0,
+        "xlogp": null,
+        "hbd": 4,
+        "is_bro5": true
+      },
+      "venetoclax": {
+        "mw": 868.4,
+        "tpsa": 183.0,
+        "xlogp": 8.2,
+        "hbd": 3,
+        "is_bro5": true
+      }
+    }
+  },
+  "claim_summary": "Live RCSB PDB holds 10 RNA-ligand complexes, and 5/16 audited PubChem drugs (e.g., sirolimus MW=914.2, venetoclax MW=868.4) lie in bRo5 space where static 2D rules fail (SEP-072).",
+  "falsification_note": "Ensemble mean or 2D Lipinski rules cannot recover bRo5 chameleonic conformational states (SEP-072).",
+  "generated_utc": "2026-12-27T14:01:56.439139+00:00",
+  "finding_tier_incoming": "A+",
+  "repo_release": "v130.0.0",
+  "drift_issue": "DRIFT-124"
+}
