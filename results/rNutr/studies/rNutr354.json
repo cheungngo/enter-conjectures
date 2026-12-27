@@ -1,0 +1,65 @@
+{
+  "study_id": "rNutr354",
+  "wave": "Wave-4",
+  "revision": "rNutr_W4_R1_v1.0.0",
+  "track_index": 36,
+  "track_name": "Osteo-Articular, Vitamin K2 (VKORC1/GGCX/MGP), Ascorbate Collagen Hydroxylation & OA Ferroptosis",
+  "organ_domain": "Bone_DXA_Epidemiology",
+  "focal_gene": "VDR",
+  "primary_cohort": "NHANES_J",
+  "title": "NHANES Femoral-Neck DXA BMD x Protein/Calcium Intake: Acid-Ash Myth Falsification",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier_A+",
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_fmap 0.1.0",
+    "enter_prs 0.1.0"
+  ],
+  "n_packages": 11,
+  "datasets_live": [
+    "CDC_NHANES:NHANES_J"
+  ],
+  "n_datasets": 1,
+  "n_total_samples": 2125,
+  "inspirations": [
+    "cheungngo/enter-conjectures v120.0.0",
+    "cheungngo/enter-genomics (11/11 packages)"
+  ],
+  "bot_miss_tokens": [
+    "tabix_cis_coloc_not_applicable_or_non_autosomal"
+  ],
+  "metrics": {
+    "n_dxa_J": 2125,
+    "n_ca_ge800": 1004,
+    "r_protein_gkg_femoral_bmd": -0.0612,
+    "r_protein_gkg_bmd_ca_ge800": -0.0853,
+    "acid_ash_falsified": false,
+    "beta": -0.0853,
+    "p_val": 0.006858154586724771,
+    "cr2_module_beta": -0.0853,
+    "cr2_module_se": 0.0315,
+    "cr2_module_p": 0.006858154586724771,
+    "cell_claim_ceiling_verified": true,
+    "fmap_claim_certificate_valid": true,
+    "acat_combined_p": 0.006858154586724785,
+    "bh_fdr_q": 0.009939354473514182,
+    "fdr_sig_0_05": true
+  },
+  "enter_kis_2_0_prob": 0.9965,
+  "verdict": "SUPPORTED_BH_FDR_LT_0_05 (ACAT p=6.86e-03, q=9.94e-03, CR2 beta=-0.0853)"
+}

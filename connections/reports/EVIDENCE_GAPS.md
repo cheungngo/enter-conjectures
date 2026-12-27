@@ -1,13 +1,14 @@
 # Evidence Gaps & Typed Missingness Report
 
-- **Studies with `bot_MISS` tokens:** 655
-- **Total `bot_MISS` tokens:** 1289
+- **Studies with `bot_MISS` tokens:** 707
+- **Total `bot_MISS` tokens:** 1384
 - **Zero-imputation count:** 0 (strictly prohibited by `KIS-02`)
 
 | Study ID | Suite | `bot_MISS` Count | Zero Imputed |
 |---|---|---:|---|
 | `CONN02vH` | `CONN02` | 43 | `False` |
 | `CONN02vC` | `CONN02` | 34 | `False` |
+| `rDrugN042` | `rDrugN` | 31 | `False` |
 | `091KvX` | `091K` | 29 | `False` |
 | `CONN01vH` | `CONN01` | 23 | `False` |
 | `091JvX` | `091J` | 21 | `False` |
@@ -40,10 +41,12 @@
 | `107BvAG` | `107B` | 7 | `False` |
 | `CONN04vH` | `CONN04` | 7 | `False` |
 | `REV001EvU` | `REV001E` | 7 | `False` |
+| `rDrugN051` | `rDrugN` | 7 | `False` |
 | `110Cv0` | `110C` | 6 | `False` |
 | `CONN03vA` | `CONN03` | 6 | `False` |
 | `CONN04vC` | `CONN04` | 6 | `False` |
 | `rHerbs091` | `rHerbs` | 6 | `False` |
+| `rDrugN048` | `rDrugN` | 5 | `False` |
 | `rHerbs002` | `rHerbs` | 5 | `False` |
 | `108FvT` | `108F` | 4 | `False` |
 | `108EvP` | `108Ev` | 4 | `False` |
@@ -64,6 +67,7 @@
 | `CONN03vB` | `CONN03` | 4 | `False` |
 | `CONN02BvC` | `CONN02B` | 4 | `False` |
 | `rDrugN002` | `rDrugN` | 4 | `False` |
+| `rDrugN041` | `rDrugN` | 4 | `False` |
 | `EMOL01vF` | `EMOL01` | 4 | `False` |
 | `109BvG` | `109B` | 3 | `False` |
 | `110CvB` | `110C` | 3 | `False` |
@@ -102,7 +106,3 @@
 | `rDrugN003` | `rDrugN` | 3 | `False` |
 | `rOnc000` | `rOnc` | 3 | `False` |
 | `EMOL01vR` | `EMOL01` | 3 | `False` |
-| `108FvJ` | `108F` | 2 | `False` |
-| `108GvA` | `108G` | 2 | `False` |
-| `108GvO` | `108G` | 2 | `False` |
-| `083HvB` | `083H` | 2 | `False` |

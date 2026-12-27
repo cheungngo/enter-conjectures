@@ -1,25 +1,25 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-20): Atlas v9 target ORAI1 (tier UNKNOWN) triangulated across 41 studies
+# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene BARD1 converges across 14 suites (19 studies)
 
-- **Source Connection:** `CONN-00481` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.22` | **Priority Score:** `79.55`
-- **Flags:** `HUB_PENALIZED`
+- **Source Connection:** `CONN-00005` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.92` | **Priority Score:** `78.25`
+- **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ORAI1 across 15 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:BARD1 across 14 suites.
 
 ## Supporting Studies
-- `ATLAS_V9` (UNKNOWN)
-- `CONN01Bv0` (CONN01B)
-- `CONN01BvA` (CONN01B)
-- `CONN01BvB` (CONN01B)
-- `CONN01BvC` (CONN01B)
-- `CONN01BvD` (CONN01B)
-- `CONN01BvE` (CONN01B)
-- `CONN01BvF` (CONN01B)
-- `CONN01BvG` (CONN01B)
-- `CONN01BvH` (CONN01B)
-- `CONN01BvH_R2` (CONN01B)
-- `CONN01BvI` (CONN01B)
+- `083FvM` (083F)
+- `084CvK` (084C)
+- `108HvP` (108Hv)
+- `108IvP` (108I)
+- `109AvE` (109A)
+- `109BvB` (109B)
+- `109BvB-ortholog-entergeno` (ENTERGENO3)
+- `CONN04CvF` (CONN04C)
+- `CONN06vD` (CONN06)
+- `CONN07AvS` (CONN07A)
+- `EGC-sci-v17-01-entergeno` (ENTERGENO3)
+- `rHMed016` (rHMed)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

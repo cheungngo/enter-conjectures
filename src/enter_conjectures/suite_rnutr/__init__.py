@@ -1,4 +1,4 @@
-"""Hardened verification wrapper for Programme EC-2026 Suite rNutr (rNutr_R2, v2.0.0, 101 live multi-omic nutrition & genomics studies: rNutr000-rNutr100)."""
+"""Hardened verification wrapper for Programme EC-2026 Suite rNutr (rNutr_W4_Unified_401, v4.0.0, 401 live multi-omic nutrition & genomics studies: rNutr000-rNutr400)."""
 
 from __future__ import annotations
 
@@ -8,9 +8,9 @@ from pathlib import Path
 from typing import Any, Dict
 
 SUITE_ID = "rNutr"
-SUITE_REVISION = "rNutr_R2"
-SUITE_VERSION = "2.0.0"
-EXPECTED_STUDIES = [f"rNutr{i:03d}" for i in range(0, 101)]
+SUITE_REVISION = "rNutr_W4_Unified_401"
+SUITE_VERSION = "4.0.0"
+EXPECTED_STUDIES = [f"rNutr{i:03d}" for i in range(0, 401)]
 
 
 def _reject_constant(val: str) -> None:
@@ -22,7 +22,9 @@ def verify_artifacts(repo_root: Path | None = None) -> Dict[str, Any]:
     if not (root / "results" / "rNutr").is_dir():
         root = Path(__file__).resolve().parents[2]
     res_dir = root / "results" / "rNutr"
-    manifest_path = res_dir / "SHA256_MANIFEST_rNutr_R2.json"
+    manifest_path = res_dir / "SHA256_MANIFEST_rNutr_W4.json"
+    if not manifest_path.is_file():
+        manifest_path = res_dir / "ENTER_SHA256_MANIFEST.json"
     if not manifest_path.is_file():
         raise FileNotFoundError(f"Missing manifest: {manifest_path}")
 
@@ -54,5 +56,6 @@ def verify_artifacts(repo_root: Path | None = None) -> Dict[str, Any]:
         "n_studies": len(EXPECTED_STUDIES),
         "n_manifest_entries": len(sha_map),
         "schema": manifest["schema"],
+        "merkle_root_sha256": manifest.get("merkle_root_sha256"),
         "status": "VERIFIED",
     }

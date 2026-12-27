@@ -1,23 +1,22 @@
-# BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene STMN2 converges across 10 suites (10 studies)
+# BRIDGE-018: Data-Driven Bridge (LINK-20): Atlas v9 target STIM1 (tier UNKNOWN) triangulated across 9 studies
 
-- **Source Connection:** `CONN-00049` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.78` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00539` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.56` | **Priority Score:** `79.55`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:STMN2 across 10 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:STIM1 across 8 suites.
 
 ## Supporting Studies
-- `110DvC` (110D)
-- `110EvAA` (110E)
-- `110FvJ` (110F)
-- `110HvK` (110H)
-- `CONN04BvA` (CONN04B)
-- `CONN04vB` (CONN04)
-- `REV002CvW` (REV002C)
-- `rBH052` (rBH)
-- `rHMed012` (rHMed)
-- `rHerbs098` (rHerbs)
+- `108EvI` (108Ev)
+- `108IvM` (108I)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN01vA` (CONN01)
+- `EMOL01vD` (EMOL01)
+- `REV002CvX` (REV002C)
+- `rHMed005` (rHMed)
+- `rHMed171` (rHMed)
+- `rSup036` (rSup)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

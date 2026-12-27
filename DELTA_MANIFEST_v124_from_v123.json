@@ -1,0 +1,2686 @@
+{
+  "schema": "ENTER-DELTA-MANIFEST/1.0",
+  "repository": "cheungngo/enter-conjectures",
+  "from_version": "123.0.0",
+  "to_version": "124.0.0",
+  "grader_version": "2.108.0",
+  "drift_id": "DRIFT-118",
+  "milestone": "Suite rNutr Waves 2-4 Unified 401-Study Expansion (rNutr_W4_Unified_401 v4.0.0, rNutr000-rNutr400)",
+  "generated_at_utc": "2026-12-27T08:58:28Z",
+  "counts": {
+    "added": 385,
+    "modified": 148,
+    "removed": 0,
+    "total_delta_files": 533
+  },
+  "added": [
+    {
+      "path": "connections/llm_exports/pathways/NEUROSTEROID_WITHDRAWAL.md",
+      "sha256": "d26664ead99aa97f520e4663f7bbac3335427c452ba6158ef2dcfe4d46005651",
+      "bytes": 3100
+    },
+    {
+      "path": "docs/AUDIT_rNutr_W2_W3_W4_v124.md",
+      "sha256": "d4b723c0b3b832201e9f2084ce74283bfb06f8974afef3c6b859d221e8658635",
+      "bytes": 4490
+    },
+    {
+      "path": "docs/Suite_rNutr_W2_Master_Summary.md",
+      "sha256": "902c298e8b8efb60fb23cb731b71ebd129897e913ad381838c5b3b2b3590b112",
+      "bytes": 49667
+    },
+    {
+      "path": "docs/Suite_rNutr_W3_Master_Summary.md",
+      "sha256": "c677aed53c427c3399b6bed12d124604146c2a40576b0d78c5670172a7f9083a",
+      "bytes": 52325
+    },
+    {
+      "path": "docs/Suite_rNutr_W4_Master_Summary.md",
+      "sha256": "c8aa67822847122cd42fe48aa63e7579de91b3ca0238917ffe392acbc72f84c3",
+      "bytes": 11228
+    },
+    {
+      "path": "notebooks/rNutr_W2_101_200_Pipeline.ipynb",
+      "sha256": "6aacb448fd68571450d73572421171cc2362820b4dd0d822fa9fdab9d92a676d",
+      "bytes": 59037
+    },
+    {
+      "path": "notebooks/rNutr_W3_201_300_Pipeline.ipynb",
+      "sha256": "2b9169fe09582067ab65251e4ce079090f1d10c29279c42fb64427f709f20a00",
+      "bytes": 61249
+    },
+    {
+      "path": "notebooks/rNutr_W4_301_400_Pipeline.ipynb",
+      "sha256": "88c399177995508e7e7a7e3c96cde880331bd75ecb93a242b52f6a8a027e6109",
+      "bytes": 2125954
+    },
+    {
+      "path": "results/grader/finding_grades_all_3064_studies.csv",
+      "sha256": "d0783b02affc1f48a4cd4df9d688e7ca3c315fdb0d7c90adde8335c34fb130cb",
+      "bytes": 1388372
+    },
+    {
+      "path": "results/grader/finding_grades_all_3064_studies.json",
+      "sha256": "208d054e1455dc73c6f704a5722bd5d8373ba31775c839de1eee2c41f2e2ff77",
+      "bytes": 3127537
+    },
+    {
+      "path": "results/grader/study_grades_3064.csv",
+      "sha256": "2a541766dc826d07f8fb2d5886fc4179875b0673707cee190be9739eadd16c56",
+      "bytes": 1477430
+    },
+    {
+      "path": "results/grader/study_grades_3064.json",
+      "sha256": "bc2e291b4f80e09cfad62912278a7d8f4cde0ff086332bc159ed05971e8776e5",
+      "bytes": 2835191
+    },
+    {
+      "path": "results/rNutr/MISSINGNESS_LEDGER_rNutr_W2.json",
+      "sha256": "0485fa5cd248ef6bd70a35b4414b3ff82697d5e669e2fd602305dba6977cfe7a",
+      "bytes": 796
+    },
+    {
+      "path": "results/rNutr/MISSINGNESS_LEDGER_rNutr_W3.json",
+      "sha256": "d100592a02833340c69fe06776ce618313c8b46a81a978fb7be5c457b8385baa",
+      "bytes": 442
+    },
+    {
+      "path": "results/rNutr/MISSINGNESS_LEDGER_rNutr_W4.json",
+      "sha256": "c884c3d98cbe23bec116d081ce52a21d682622a6134b79f99c2cf52826b8d8b7",
+      "bytes": 6086
+    },
+    {
+      "path": "results/rNutr/SHA256_MANIFEST_rNutr_W2.json",
+      "sha256": "c70ebc16407d882c408a72c4ebdad87b2196aec31035d20333e49b41faae7689",
+      "bytes": 365187
+    },
+    {
+      "path": "results/rNutr/SHA256_MANIFEST_rNutr_W3.json",
+      "sha256": "c70ebc16407d882c408a72c4ebdad87b2196aec31035d20333e49b41faae7689",
+      "bytes": 365187
+    },
+    {
+      "path": "results/rNutr/SHA256_MANIFEST_rNutr_W4.json",
+      "sha256": "c70ebc16407d882c408a72c4ebdad87b2196aec31035d20333e49b41faae7689",
+      "bytes": 365187
+    },
+    {
+      "path": "results/rNutr/figures/Fig1_W2_Tracks11_20_CR2_and_ACAT_FDR.png",
+      "sha256": "bb4610f007dc638d5f958d1acbfa4428d4aeadb9ea8eb769c2f3437ff865595e",
+      "bytes": 229230
+    },
+    {
+      "path": "results/rNutr/figures/Fig1_W3_Tracks21_30_CR2_and_ACAT_FDR.png",
+      "sha256": "ce761b620c3323f8b2a1056385ee46c261fd354a1165bee93244f67d62cf8e6c",
+      "bytes": 235268
+    },
+    {
+      "path": "results/rNutr/figures/Fig1_W4_Tracks31_40_CR2_and_ACAT_FDR.png",
+      "sha256": "8db7752c1712db432d35437614bf5ad6b8df5f37c38b6c86e47b67d80cd6678c",
+      "bytes": 154951
+    },
+    {
+      "path": "results/rNutr/figures/Fig2_W2_eQTL_vs_sQTL_3UTR_and_78Triplets.png",
+      "sha256": "a84100f59b970096510c301dc1fd651670900eda4c9030c0f770869a1f3e3dd7",
+      "bytes": 310279
+    },
+    {
+      "path": "results/rNutr/figures/Fig2_W3_Colon_ATAC_vs_RNA_and_14Organ_Coloc.png",
+      "sha256": "044621232107ea64aded0eabb301be7f4da2bdd9de27fee634881498fd65915b",
+      "bytes": 409026
+    },
+    {
+      "path": "results/rNutr/figures/Fig2_W4_NHANES_Biotype_BRINDA_DXA.png",
+      "sha256": "022a9fdb442287f6438d09dce899f8bdf6a8e74c7737693441b1256b1d338cf8",
+      "bytes": 221516
+    },
+    {
+      "path": "results/rNutr/figures/Fig3_W2_RSL_R11_2233_Methylomes_Clock_Audit.png",
+      "sha256": "eecedc7c6048ec15f8703f199c0ce1f20b329dc8d03bcc5d2b24d15ad0c924b0",
+      "bytes": 403902
+    },
+    {
+      "path": "results/rNutr/figures/Fig3_W3_Structural_AlphaFold4_and_RCSB_PDB.png",
+      "sha256": "ca3d293f3ad80ec10fce5ecb0725a97344c1e071fcc937c2c85ee222f8a5dcd9",
+      "bytes": 237006
+    },
+    {
+      "path": "results/rNutr/figures/Fig3_W4_Structural_AlphaFold6_PDB_Pockets.png",
+      "sha256": "4e42b77d916c8e52e91ead5b530cf3d9ecc5b8c7cc0f791e0411800e71953e24",
+      "bytes": 175854
+    },
+    {
+      "path": "results/rNutr/figures/Fig4_W2_MAGE_26Pop_SuSiE_and_gnomAD_LOEUF.png",
+      "sha256": "d8adc625ee17514317b0f71e5f428fed8a1d01c0347637e706a336a4b8c0b5c6",
+      "bytes": 236371
+    },
+    {
+      "path": "results/rNutr/figures/Fig4_W3_Muscle_RepeatedDisuse_Memory_and_6Cohorts.png",
+      "sha256": "8c4a4a83ffacc3fff4e3446e03e6bd554e8f214d69e1831514a685cfa0d3ca2d",
+      "bytes": 196738
+    },
+    {
+      "path": "results/rNutr/figures/Fig4_W4_Evolutionary_1000G_5Ancestry_Heatmap.png",
+      "sha256": "134343a81711d071ba978eb4dc546419a1f56967e1264e58b71335f75778f592",
+      "bytes": 223274
+    },
+    {
+      "path": "results/rNutr/figures/Fig5_W2_DualBackfire_Pareto_and_30Agent_FAERS.png",
+      "sha256": "25019143bb0b49bd2d9a061486afe018d3d5f4d5909e993aa2a5e2c4d27a5dab",
+      "bytes": 252300
+    },
+    {
+      "path": "results/rNutr/figures/Fig5_W3_24h_Human_Circadian_Cosinor_GSE113883.png",
+      "sha256": "ec556b762b50dd04f6a40ead1720bad3fd8bf138329c1977b195a0e8e90eecda",
+      "bytes": 307576
+    },
+    {
+      "path": "results/rNutr/figures/Fig5_W4_Tabix_Coloc_and_100_CrossChr_Nulls.png",
+      "sha256": "b3f50d54ddf79f4c868d5a28688af4bfa9bb72a6998f5f28c222cc1adc314228",
+      "bytes": 220047
+    },
+    {
+      "path": "results/rNutr/figures/Fig6_W2_Paired_BAT_WAT_and_10Organ_scRNA_Atlas.png",
+      "sha256": "66e36e73fa1c52772355d89109061006a6c22bdcb389f9d54e8224e0a915235d",
+      "bytes": 201178
+    },
+    {
+      "path": "results/rNutr/figures/Fig6_W3_Dual_CAERS_vs_FAERS_and_Pareto_Frontier.png",
+      "sha256": "064243ade58af89794c5f7335d61e55453e3d2ca84c50979ea9f69ad9b8fa12c",
+      "bytes": 270054
+    },
+    {
+      "path": "results/rNutr/figures/Fig6_W4_OpenFDA_Surveillance_and_Pareto.png",
+      "sha256": "fd57c1845579b87c036272f2ff96a0bf45c39620d432513555e24db4ae1eb427",
+      "bytes": 218242
+    },
+    {
+      "path": "results/rNutr/figures/Fig7_W2_BA9_RNA_vs_Proteomics_3506_and_VPVNP_Null.png",
+      "sha256": "36592d8216c35405abe3e6952ad937cad889e560b26ca4703414d3c53f670244",
+      "bytes": 484082
+    },
+    {
+      "path": "results/rNutr/figures/Fig7_W3_50_CrossChr_Nulls_and_LongRead_Isoforms.png",
+      "sha256": "b16a64fdb9f86145904dce26a1737259a60c7d2b722ad0730af659c725fe5f97",
+      "bytes": 206914
+    },
+    {
+      "path": "results/rNutr/figures/Fig7_W4_40Bridge_Prospective_LINK19.png",
+      "sha256": "ec1b125b92f74ecd2ee2ef78ed7aeaaa6ac2e6d103c96fc365d17834f91ef01a",
+      "bytes": 114597
+    },
+    {
+      "path": "results/rNutr/figures/Fig8_Unified_201Study_402Claim_CV_and_25Bridges.png",
+      "sha256": "4e42ab401e7818c3b5504d5be450c78be815af17c6900267f00d8cea8d108472",
+      "bytes": 186857
+    },
+    {
+      "path": "results/rNutr/figures/Fig8_Unified_301Study_602Claim_3Wave_CV_and_30Bridges.png",
+      "sha256": "b7d60e7722e0bafa6dae74c74449add34571ca54fd56d28b9e43faa5f749336f",
+      "bytes": 199424
+    },
+    {
+      "path": "results/rNutr/figures/Fig8_Unified_401Study_802Claim_4Wave_CV_and_KG.png",
+      "sha256": "bde43ac20ef36cd315956d2b93d4662294911fdf5964dfb11fa1ffb485d02ef4",
+      "bytes": 179315
+    },
+    {
+      "path": "results/rNutr/knowledge_graph/rNutr_Unified_201_KG.graphml",
+      "sha256": "bac786b3bae48ddb3bf7ff8c8d6733830ddf6d9a36900fde9df799c402eded65",
+      "bytes": 122581
+    },
+    {
+      "path": "results/rNutr/knowledge_graph/rNutr_Unified_201_KG.sqlite",
+      "sha256": "0e2449b6d9f31944c27c8e57f0085f86818b3852a64c980135cf4af94f77f5a1",
+      "bytes": 450560
+    },
+    {
+      "path": "results/rNutr/knowledge_graph/rNutr_Unified_301_KG.graphml",
+      "sha256": "61bf8216edc41109c3df4f7fbec5719f2e9c69b94a7434cc8491b215df0edd4a",
+      "bytes": 185224
+    },
+    {
+      "path": "results/rNutr/knowledge_graph/rNutr_Unified_301_KG.sqlite",
+      "sha256": "73882bb7b4e9908ca46d672104beb9fb7ca72f1c42d682dc3b129def820948dd",
+      "bytes": 679936
+    },
+    {
+      "path": "results/rNutr/knowledge_graph/rNutr_Unified_401_KG.graphml",
+      "sha256": "c0687574aa53e9194ac0dfd9dbef340b87740b9c908900a34838d7351d6f7855",
+      "bytes": 244299
+    },
+    {
+      "path": "results/rNutr/knowledge_graph/rNutr_Unified_401_KG.sqlite",
+      "sha256": "18f0d4765330f83e4a3f52ffc7dd6c1855988f756ca92106ac2db35f19c2be96",
+      "bytes": 798720
+    },
+    {
+      "path": "results/rNutr/rNutr_W2_101_200_Master_Results.json",
+      "sha256": "a6810f79117bc173cd423e37764e7931ec598b62c576e8789203646cbe782848",
+      "bytes": 638784
+    },
+    {
+      "path": "results/rNutr/rNutr_W3_201_300_Master_Results.json",
+      "sha256": "ecccba61935a19981d066b1fb3dc3b0cf2687dc1bc1627f3ad0c3863b8bdf9fd",
+      "bytes": 2259
+    },
+    {
+      "path": "results/rNutr/rNutr_W4_301_400_Master_Results.json",
+      "sha256": "1b7da2ac9ac2febb98fb8a338b6cca247f10601b1ac019f2ac3257980f9b7677",
+      "bytes": 5087
+    },
+    {
+      "path": "results/rNutr/sha256_manifest.json",
+      "sha256": "c70ebc16407d882c408a72c4ebdad87b2196aec31035d20333e49b41faae7689",
+      "bytes": 365187
+    },
+    {
+      "path": "results/rNutr/studies/rNutr101.json",
+      "sha256": "f58a4a12bf30167be405364ae19f4961a862b7d1a9d9d123717da675cf2812b5",
+      "bytes": 5550
+    },
+    {
+      "path": "results/rNutr/studies/rNutr102.json",
+      "sha256": "0a7e1996ca2eed72921bcb6c76d73b81230cc48b9388c80d4a0281257500fc7a",
+      "bytes": 5563
+    },
+    {
+      "path": "results/rNutr/studies/rNutr103.json",
+      "sha256": "5e49fac6f7d0600da0df8b51f2e7039557a7d33a59e2ae85ccb2265f6b06df86",
+      "bytes": 5530
+    },
+    {
+      "path": "results/rNutr/studies/rNutr104.json",
+      "sha256": "22225ef850ac2e54e68fbe251692d209c32d7727424282003462728606247cfa",
+      "bytes": 5565
+    },
+    {
+      "path": "results/rNutr/studies/rNutr105.json",
+      "sha256": "81bc9e92bbad6cef015b927da7ff77c4c8a54e95c508256316191c7f777e7995",
+      "bytes": 5603
+    },
+    {
+      "path": "results/rNutr/studies/rNutr106.json",
+      "sha256": "3047e465664d3c57124f0f0a9d299e8278f76f9109d3a61f4cd1f04be343174f",
+      "bytes": 5547
+    },
+    {
+      "path": "results/rNutr/studies/rNutr107.json",
+      "sha256": "e1510256fca41cbb2e3c38c487a9229f1b8bd44a1efffba53383b3568d8c6407",
+      "bytes": 5549
+    },
+    {
+      "path": "results/rNutr/studies/rNutr108.json",
+      "sha256": "461d4948d33f104301b4dd804a765defca1638e4193e0f9ca841f7cf8f19d9b0",
+      "bytes": 5680
+    },
+    {
+      "path": "results/rNutr/studies/rNutr109.json",
+      "sha256": "a789e7cdd985a6fcb8a5430e2020c7bbc1481e79707a79828360be32e2f89a58",
+      "bytes": 5577
+    },
+    {
+      "path": "results/rNutr/studies/rNutr110.json",
+      "sha256": "e25a34b3018516b3faec2bc92a451148e9ae28b8f0a8e774a6001e15531597c7",
+      "bytes": 5596
+    },
+    {
+      "path": "results/rNutr/studies/rNutr111.json",
+      "sha256": "ba6937e7dab2c41abe3c721449279b9c5172a03ada9e6520e784850e858dadbe",
+      "bytes": 5605
+    },
+    {
+      "path": "results/rNutr/studies/rNutr112.json",
+      "sha256": "1479cad0c90f7a9bc941715033f7a0b0b499bffd9bb875241a838bc8007c97de",
+      "bytes": 5552
+    },
+    {
+      "path": "results/rNutr/studies/rNutr113.json",
+      "sha256": "fa748bb2a1f959083f9bf485502aed388ab88d047bc77ccd386e671806efb183",
+      "bytes": 5548
+    },
+    {
+      "path": "results/rNutr/studies/rNutr114.json",
+      "sha256": "fc107673a963467a1a82f32462a8b1b836ba9e25777f717ee37eb75b4386ac87",
+      "bytes": 5536
+    },
+    {
+      "path": "results/rNutr/studies/rNutr115.json",
+      "sha256": "7ff84897cb1d575326779cdce85b4b37470be5dd09cc48dcd645871e4bb2f94c",
+      "bytes": 5706
+    },
+    {
+      "path": "results/rNutr/studies/rNutr116.json",
+      "sha256": "880b04af6a29c6e72305632d779ab8924e33193484fd6b442078de6b30860777",
+      "bytes": 5606
+    },
+    {
+      "path": "results/rNutr/studies/rNutr117.json",
+      "sha256": "bcbdd5ac21123acf2390eee3c47f41321958c060f101d97aa1321b67ab6da44c",
+      "bytes": 5801
+    },
+    {
+      "path": "results/rNutr/studies/rNutr118.json",
+      "sha256": "77b238d93a4632a8e7628e85fcc614553b4b71b2f2f3e863770bb8642e1af0c7",
+      "bytes": 5471
+    },
+    {
+      "path": "results/rNutr/studies/rNutr119.json",
+      "sha256": "de70e8c6991644493fd248e1829bc8d3a670476c41c0bc90bb8569a6719d7a40",
+      "bytes": 5536
+    },
+    {
+      "path": "results/rNutr/studies/rNutr120.json",
+      "sha256": "901607cec67b051d2677d8f886847643edbb532f46914354547b32bfe74d141a",
+      "bytes": 5600
+    },
+    {
+      "path": "results/rNutr/studies/rNutr121.json",
+      "sha256": "bea56004e2f4bfc5f55549fab003cb83d1769ac8fbcc3a7d2aad054162761488",
+      "bytes": 5692
+    },
+    {
+      "path": "results/rNutr/studies/rNutr122.json",
+      "sha256": "b642fef7dc8240ed38fdb9cc60d81dec1e2fa483f82a92d77f3c0c1b48eb198e",
+      "bytes": 5591
+    },
+    {
+      "path": "results/rNutr/studies/rNutr123.json",
+      "sha256": "25afc2c24681a79f55526b1f23bb3c8903bb42fe511b30edca060f1f0c9b8190",
+      "bytes": 5672
+    },
+    {
+      "path": "results/rNutr/studies/rNutr124.json",
+      "sha256": "6a389b78556e8dfb1359146c01b6843a4bea0948555e276108574d1fb5e5ffc0",
+      "bytes": 5557
+    },
+    {
+      "path": "results/rNutr/studies/rNutr125.json",
+      "sha256": "46b480931e98bb12e19de845a1bd30d56b7da6b4d96b12217d50b36576bc738f",
+      "bytes": 5553
+    },
+    {
+      "path": "results/rNutr/studies/rNutr126.json",
+      "sha256": "029421ae3950b902b5b805378582e2e6b41ab0d47988f514f771637e383cd4cd",
+      "bytes": 5615
+    },
+    {
+      "path": "results/rNutr/studies/rNutr127.json",
+      "sha256": "dd9cb25b9c5fbf4be09cb6ee15a826088292a43f2b6af7ca6628186a6afafa7e",
+      "bytes": 5673
+    },
+    {
+      "path": "results/rNutr/studies/rNutr128.json",
+      "sha256": "9e8391bc8230795f13949bd4d09104f7bb32b74a37c40ca97287df36fa7f1edf",
+      "bytes": 5713
+    },
+    {
+      "path": "results/rNutr/studies/rNutr129.json",
+      "sha256": "518d027fff33056a92591a80e4208151e2a3e157d65ebe107313aa752babc07a",
+      "bytes": 5566
+    },
+    {
+      "path": "results/rNutr/studies/rNutr130.json",
+      "sha256": "bdf61b4663bfc92ee7f5461dd4359096f665443816cc4cfd63612d988bfb2014",
+      "bytes": 5615
+    },
+    {
+      "path": "results/rNutr/studies/rNutr131.json",
+      "sha256": "6570c172a284a2f1d275637b014dd1af72dafe66bacd505d02ece0936e8c133f",
+      "bytes": 5666
+    },
+    {
+      "path": "results/rNutr/studies/rNutr132.json",
+      "sha256": "3306a1c53f7500c9f267d701cb6ead89af2dc759030dfcdc8bbd4f83503454a9",
+      "bytes": 5544
+    },
+    {
+      "path": "results/rNutr/studies/rNutr133.json",
+      "sha256": "9be7c0f69ad457e8f970056f777bbd66e5f20128eab2d8f8d1fcd155ea35244e",
+      "bytes": 5458
+    },
+    {
+      "path": "results/rNutr/studies/rNutr134.json",
+      "sha256": "15f6da8db09cc5cb7702b6ecc129cd9ccc52b685f909bd06007669ba5cea396a",
+      "bytes": 5494
+    },
+    {
+      "path": "results/rNutr/studies/rNutr135.json",
+      "sha256": "5d91d43aaf0cac793d42576ab428eaa9f79ee810218331b90ba076d60ddd5f7d",
+      "bytes": 5693
+    },
+    {
+      "path": "results/rNutr/studies/rNutr136.json",
+      "sha256": "3bba5887f4d44fa9089fcbe7ac0179c10a295eb17c6a6b02ec44515137230ded",
+      "bytes": 5577
+    },
+    {
+      "path": "results/rNutr/studies/rNutr137.json",
+      "sha256": "fc6d3605d9f03979f4f2f771b56b1b31a081a6d522d13d45e94e631a4cc49b5a",
+      "bytes": 5465
+    },
+    {
+      "path": "results/rNutr/studies/rNutr138.json",
+      "sha256": "ddafc47211aaa314b1b2a4b0c74c23b4af93f85362c23b30d07e4533c847fc2a",
+      "bytes": 5414
+    },
+    {
+      "path": "results/rNutr/studies/rNutr139.json",
+      "sha256": "df1182515db6bdf589587a23a050f16a14da6d8cf480254671ff8facd4af0d26",
+      "bytes": 5512
+    },
+    {
+      "path": "results/rNutr/studies/rNutr140.json",
+      "sha256": "46ace74896ebe386b78aaa209b898d1905173ce889a866f88dabf5a882e73e3f",
+      "bytes": 5679
+    },
+    {
+      "path": "results/rNutr/studies/rNutr141.json",
+      "sha256": "3dc5554d93577a26b3a10288b3b251250d06f5d719c992ee1c4a1d24f3d3003d",
+      "bytes": 5635
+    },
+    {
+      "path": "results/rNutr/studies/rNutr142.json",
+      "sha256": "a54bc9abb755f7fa16f42474d03811fe9b635e4b3ed4061229aee544eb5fa9b4",
+      "bytes": 5722
+    },
+    {
+      "path": "results/rNutr/studies/rNutr143.json",
+      "sha256": "39f81862ca91f1738f1131532185b58f3f95f0bf2db5a7af165df3b3ef63ae50",
+      "bytes": 5522
+    },
+    {
+      "path": "results/rNutr/studies/rNutr144.json",
+      "sha256": "57f0ea5fc0f679b1ac0635ce48ebfc6aa4e6dabdb21fa1d326d498ec9815d270",
+      "bytes": 5626
+    },
+    {
+      "path": "results/rNutr/studies/rNutr145.json",
+      "sha256": "d349b5fb981f59d415353095020060898fd6ed68c96374888d3da5819edd4254",
+      "bytes": 5573
+    },
+    {
+      "path": "results/rNutr/studies/rNutr146.json",
+      "sha256": "11de57f2ef56105e5b7884c453a08696869b4766256aafd332cb62d4cd732c4d",
+      "bytes": 5683
+    },
+    {
+      "path": "results/rNutr/studies/rNutr147.json",
+      "sha256": "4dbf98e215126b5190e950759b040b3362ec166da54597281ed234f21c7af1d3",
+      "bytes": 5549
+    },
+    {
+      "path": "results/rNutr/studies/rNutr148.json",
+      "sha256": "0b80ff2ceadbfae2db9b0521ed527bc03e2f5b02ab0a5f9e8bd59f5477c9d9ae",
+      "bytes": 5578
+    },
+    {
+      "path": "results/rNutr/studies/rNutr149.json",
+      "sha256": "ad99c6f828925e903bb95771431260ad8b55d2d618ed175eea68b228cf809ff5",
+      "bytes": 5650
+    },
+    {
+      "path": "results/rNutr/studies/rNutr150.json",
+      "sha256": "72040d1899a3a6cbb32cd6e4fd3f8bec9155355d97b25bc5e620e80b8093b818",
+      "bytes": 5722
+    },
+    {
+      "path": "results/rNutr/studies/rNutr151.json",
+      "sha256": "e36e2501de6ecd961728c4af8d4c217cb3668467c434b2a15297aebf34bd76c3",
+      "bytes": 5585
+    },
+    {
+      "path": "results/rNutr/studies/rNutr152.json",
+      "sha256": "1330b79e02aef53df0f429fa69d9f8be8fbf67c6323a408a742ce8084a8ec9e7",
+      "bytes": 5631
+    },
+    {
+      "path": "results/rNutr/studies/rNutr153.json",
+      "sha256": "a619c3c50be07bd38b6985f68abcb4b3d6c26356ff7f83e243789e3e09a68f2f",
+      "bytes": 5691
+    },
+    {
+      "path": "results/rNutr/studies/rNutr154.json",
+      "sha256": "cb41312287a1b4f6713c31218f8cdec37adc8f26a0dc76eaf3a739fb9309e8cd",
+      "bytes": 5621
+    },
+    {
+      "path": "results/rNutr/studies/rNutr155.json",
+      "sha256": "764ff252e2a53b50d5332099e819976df31fcc5c224598953d3067e48efd799c",
+      "bytes": 5840
+    },
+    {
+      "path": "results/rNutr/studies/rNutr156.json",
+      "sha256": "b3514d35ddd33bb03d214dd5717ab6ddb6a6585444e787485cf7cf2d73a9371a",
+      "bytes": 5714
+    },
+    {
+      "path": "results/rNutr/studies/rNutr157.json",
+      "sha256": "507c62c4ef33cd079cfc9b8c9123309c0de246765680bb7be657f55decba17a5",
+      "bytes": 5580
+    },
+    {
+      "path": "results/rNutr/studies/rNutr158.json",
+      "sha256": "b27f2ecdbbec105b8488586610d89183de3ea2779cf5915b1749bfbf4ceaf885",
+      "bytes": 5806
+    },
+    {
+      "path": "results/rNutr/studies/rNutr159.json",
+      "sha256": "c47aac992a0f2575f4d9be11a67fa9d27d80727e182375cb3ea669c29e09365e",
+      "bytes": 5641
+    },
+    {
+      "path": "results/rNutr/studies/rNutr160.json",
+      "sha256": "86f19d4e3b1f50fbad65be53814a40b8f23559ddb857a8aabb8774bf93786248",
+      "bytes": 5631
+    },
+    {
+      "path": "results/rNutr/studies/rNutr161.json",
+      "sha256": "05af7b26a72ec951026eb9f37f446feaeafe38517acd39a3d8f5b86360680dfa",
+      "bytes": 5619
+    },
+    {
+      "path": "results/rNutr/studies/rNutr162.json",
+      "sha256": "12b7a3899245ce9239781427f5e7499ad068bd917262bd8d6e7d90338aa99b89",
+      "bytes": 5569
+    },
+    {
+      "path": "results/rNutr/studies/rNutr163.json",
+      "sha256": "7d43f75ff95d7758d5f07d7e321a462f40f64af492470ddbf03da7e626788be4",
+      "bytes": 5611
+    },
+    {
+      "path": "results/rNutr/studies/rNutr164.json",
+      "sha256": "84287f863fac7f6d951156bf74a73a95acbf0d51509f2f92a0a955c5ab3fb163",
+      "bytes": 5550
+    },
+    {
+      "path": "results/rNutr/studies/rNutr165.json",
+      "sha256": "6e5cb5080c9d8a0eaf7bc1a806bc5146decf4e90a1ebc55867bcbfa117126ba3",
+      "bytes": 5610
+    },
+    {
+      "path": "results/rNutr/studies/rNutr166.json",
+      "sha256": "b050b3d0e3b19f1cb8586f4edb2bdf1d84d4d48643071859dba7f6cd60444cb4",
+      "bytes": 5576
+    },
+    {
+      "path": "results/rNutr/studies/rNutr167.json",
+      "sha256": "f71a5e8895b6a7d8c40a119664e1bb6e82016812381808a2a89394bc1867f84a",
+      "bytes": 5510
+    },
+    {
+      "path": "results/rNutr/studies/rNutr168.json",
+      "sha256": "d84d4d467c07ebb8d3e9cb95f3481379bf6facc366074054f6cc339058f6060a",
+      "bytes": 5539
+    },
+    {
+      "path": "results/rNutr/studies/rNutr169.json",
+      "sha256": "e2c36d069d57e76721c8348e49340867c65e4ef421caab69514e3e5110fbe4bf",
+      "bytes": 5484
+    },
+    {
+      "path": "results/rNutr/studies/rNutr170.json",
+      "sha256": "95bf74c22c12481350fd79c9f16c532f560be9d070dabd6785fc9118d89775ae",
+      "bytes": 10595
+    },
+    {
+      "path": "results/rNutr/studies/rNutr171.json",
+      "sha256": "16e5942a6722890994e19235d54ac28fb3727380aea8f5f72980ed111845455c",
+      "bytes": 5721
+    },
+    {
+      "path": "results/rNutr/studies/rNutr172.json",
+      "sha256": "b36845dc55e75398f8084a3974f1ef6db775f9632f30894ea2baab631c762545",
+      "bytes": 5626
+    },
+    {
+      "path": "results/rNutr/studies/rNutr173.json",
+      "sha256": "ece03fdb06eb85e878c47693d58f77d1e0db3e87e60e0dc9a67fcbbbaa537d5f",
+      "bytes": 5818
+    },
+    {
+      "path": "results/rNutr/studies/rNutr174.json",
+      "sha256": "985064200d0214ccda85259230d8a5397270eb2ad949cdca69069391922a2143",
+      "bytes": 5636
+    },
+    {
+      "path": "results/rNutr/studies/rNutr175.json",
+      "sha256": "bc70d55b65155363f83bac2d73bb463cd4b397802ac56a82fb99519e2c7469cb",
+      "bytes": 5556
+    },
+    {
+      "path": "results/rNutr/studies/rNutr176.json",
+      "sha256": "c06b62458a279680fe5437dd50bc5a0828a7b3dac60d9886920b133ef507d326",
+      "bytes": 5660
+    },
+    {
+      "path": "results/rNutr/studies/rNutr177.json",
+      "sha256": "f65318286449aa634dba3da5520abe0c2c83112c755a014356dec1a570c13aa0",
+      "bytes": 5578
+    },
+    {
+      "path": "results/rNutr/studies/rNutr178.json",
+      "sha256": "66751a603a6226bea1c244700a25d30fd1643fe101fd771c4e65c4f0f6cbefb9",
+      "bytes": 5564
+    },
+    {
+      "path": "results/rNutr/studies/rNutr179.json",
+      "sha256": "59d2ac3147c2e02a7c00044727b79214ef1caa043919c2f64136dd3de0d0025b",
+      "bytes": 5646
+    },
+    {
+      "path": "results/rNutr/studies/rNutr180.json",
+      "sha256": "3205fbbee5793ea7070dbdc818ffd4ce8cb6989526c3fbcd9bb0c9c653b57e17",
+      "bytes": 5524
+    },
+    {
+      "path": "results/rNutr/studies/rNutr181.json",
+      "sha256": "97db4ebb6e85f2433e089183e34d99d7807c8e009b45bd21298c33ffd398caba",
+      "bytes": 5623
+    },
+    {
+      "path": "results/rNutr/studies/rNutr182.json",
+      "sha256": "101abe60feafa62df5b7f0e64a9d65484b6e935e6a611a768707db18340026cb",
+      "bytes": 5556
+    },
+    {
+      "path": "results/rNutr/studies/rNutr183.json",
+      "sha256": "cf064fae50a01d0645dfb573b22aadb1cf2446d87ee9ae71840899c38705b6df",
+      "bytes": 5768
+    },
+    {
+      "path": "results/rNutr/studies/rNutr184.json",
+      "sha256": "28250113cd946023605f0b51cbe2e62e53fb0ca5cd31b81f85b8e02c00bf44ee",
+      "bytes": 5771
+    },
+    {
+      "path": "results/rNutr/studies/rNutr185.json",
+      "sha256": "fef9a23a14817ab99a99727212796547252ffab8ac70466226e3d237775acc9d",
+      "bytes": 5789
+    },
+    {
+      "path": "results/rNutr/studies/rNutr186.json",
+      "sha256": "89f300d60c9497bda20ce31ec6e2e384f8338a2c130df6bbcd0e4ff86ff25d33",
+      "bytes": 5551
+    },
+    {
+      "path": "results/rNutr/studies/rNutr187.json",
+      "sha256": "869fec806329e854a82c98e1a5f1bd12fb41a4db7f6cafd777fa088a3a5324fe",
+      "bytes": 5637
+    },
+    {
+      "path": "results/rNutr/studies/rNutr188.json",
+      "sha256": "268d56550a2da935785f9423bffd3051b1d28aac2115c40e84dd7da1e3319385",
+      "bytes": 5590
+    },
+    {
+      "path": "results/rNutr/studies/rNutr189.json",
+      "sha256": "b685272bff96c6e943f4e0ae4b63dbbcf02c37a78d2269a5b8bbe811b4f5c281",
+      "bytes": 5581
+    },
+    {
+      "path": "results/rNutr/studies/rNutr190.json",
+      "sha256": "d069238fc7347d710b1e70529b8812bdecf67d944f53d682a64389c32787c4e2",
+      "bytes": 5608
+    },
+    {
+      "path": "results/rNutr/studies/rNutr191.json",
+      "sha256": "47bb6c31339eeb34e8d9f4e5c350eddce581d3078bd87ccc5541db1690df9c97",
+      "bytes": 5780
+    },
+    {
+      "path": "results/rNutr/studies/rNutr192.json",
+      "sha256": "0fc9af350b4f6824f774e6f6edd06c6a2a658c72bbd598cffe622f1c9e991cad",
+      "bytes": 5592
+    },
+    {
+      "path": "results/rNutr/studies/rNutr193.json",
+      "sha256": "bcd7cce3d7509cef50b20957064fe6ed24b81869639b45640e15baac860fcbcb",
+      "bytes": 5618
+    },
+    {
+      "path": "results/rNutr/studies/rNutr194.json",
+      "sha256": "1f1315a593df98d492a29f63d54ce49e624d0d3fd3c33d50dace7ff331492aa6",
+      "bytes": 5636
+    },
+    {
+      "path": "results/rNutr/studies/rNutr195.json",
+      "sha256": "8199a5a1c18b67467cf9ec90e733ff36b2ca6f5af54d75a028a33792bef50ea7",
+      "bytes": 5891
+    },
+    {
+      "path": "results/rNutr/studies/rNutr196.json",
+      "sha256": "725f26e0143b0de6f019a2cfe9b59cafa11232f428bc2a1048de3feaa60b0d30",
+      "bytes": 6481
+    },
+    {
+      "path": "results/rNutr/studies/rNutr197.json",
+      "sha256": "15b7a5cb0291b65e1e32b8aacb130e2afcbbac162261cd0155f10a6521fc0260",
+      "bytes": 5709
+    },
+    {
+      "path": "results/rNutr/studies/rNutr198.json",
+      "sha256": "834453e12b04cddc9a71a237f26e0a56b606ffdc29bc2afc191cc1c65748e5ab",
+      "bytes": 5839
+    },
+    {
+      "path": "results/rNutr/studies/rNutr199.json",
+      "sha256": "9fc3e8e3f7db379f76e2b3df4e22aace74cb0902a01a0ff30c3e89b2f8c1bfb9",
+      "bytes": 5850
+    },
+    {
+      "path": "results/rNutr/studies/rNutr200.json",
+      "sha256": "8b84b49bb913d11f2c3af2bf8a52c8bd2304345667350d7134cd43aeffba2e46",
+      "bytes": 5880
+    },
+    {
+      "path": "results/rNutr/studies/rNutr201.json",
+      "sha256": "dff7cba5350bd0c1a0b78182f00f44586dacdd5f387998c4c94dc05020206836",
+      "bytes": 5990
+    },
+    {
+      "path": "results/rNutr/studies/rNutr202.json",
+      "sha256": "6cda8ac5fb80da9e5d13478dd94a84008d69f209bfacd09169fb694f29fe874b",
+      "bytes": 6118
+    },
+    {
+      "path": "results/rNutr/studies/rNutr203.json",
+      "sha256": "f8d5ec01a6301c9e6737a06506a00d54da596379412d58ed445401e4d1f3aa15",
+      "bytes": 5889
+    },
+    {
+      "path": "results/rNutr/studies/rNutr204.json",
+      "sha256": "18e59a785c6104958e78b227c8092e5f971e8f57c0c3e544d51e633478462693",
+      "bytes": 5850
+    },
+    {
+      "path": "results/rNutr/studies/rNutr205.json",
+      "sha256": "f1556fa7399ed8a9c1309f8da1a099cf0985e06c3331c8699b6e87e89b2b1ef5",
+      "bytes": 5814
+    },
+    {
+      "path": "results/rNutr/studies/rNutr206.json",
+      "sha256": "b450fb6762a266f6c84de216adb1cbcde42f4b98a00325c1a22f0dea11967ef6",
+      "bytes": 5884
+    },
+    {
+      "path": "results/rNutr/studies/rNutr207.json",
+      "sha256": "00b5e3f9ad8d0fb97c9aacb8ba27a26a2080a4dc0816f3d14c7928f0d794a152",
+      "bytes": 5795
+    },
+    {
+      "path": "results/rNutr/studies/rNutr208.json",
+      "sha256": "e95c201bf70b4f28a246a808c138d89ae9a6daf727c7faab78645c257a2d975c",
+      "bytes": 5772
+    },
+    {
+      "path": "results/rNutr/studies/rNutr209.json",
+      "sha256": "3119729d97b9f52e4006066349bf7fe6ad8b01f45d9037511d01ddee147f69f7",
+      "bytes": 5694
+    },
+    {
+      "path": "results/rNutr/studies/rNutr210.json",
+      "sha256": "e6200a71d680c415a7ef46aa90c819c9cd4e01f480b15e423ab6d070b9c87464",
+      "bytes": 5752
+    },
+    {
+      "path": "results/rNutr/studies/rNutr211.json",
+      "sha256": "3f5123caf68a0362ca45114dafc37d57784ea59fa32a712ec4e5d24605264a55",
+      "bytes": 5883
+    },
+    {
+      "path": "results/rNutr/studies/rNutr212.json",
+      "sha256": "d0fa0843fee44d50d21ca47b1252339d2a620e99130ea317e1f0f95b632f0837",
+      "bytes": 5915
+    },
+    {
+      "path": "results/rNutr/studies/rNutr213.json",
+      "sha256": "1d51793831dd7df74f9cd42f8ba60cf61deaf45e28a1aba2fec138904cdea93f",
+      "bytes": 5819
+    },
+    {
+      "path": "results/rNutr/studies/rNutr214.json",
+      "sha256": "0f3854d2eb29cbe42ee744da97f46cd9f2ae8266bcda164dc594f966734d5ee3",
+      "bytes": 5821
+    },
+    {
+      "path": "results/rNutr/studies/rNutr215.json",
+      "sha256": "b2d95cd81bd008754e94eaaa4edd6e9d2512fd3bdd400526ba764a2d7b0e1cd1",
+      "bytes": 5824
+    },
+    {
+      "path": "results/rNutr/studies/rNutr216.json",
+      "sha256": "67844bbd5d97e32b9a119ab2321a34bffba66d128913f20b69a17cac7e0bdab2",
+      "bytes": 5911
+    },
+    {
+      "path": "results/rNutr/studies/rNutr217.json",
+      "sha256": "4d66f0d8c42c442416d58bcea137b51dcd180866be46ef06eab58fdd10f317e4",
+      "bytes": 5936
+    },
+    {
+      "path": "results/rNutr/studies/rNutr218.json",
+      "sha256": "25bbbf1863f0d0026cc8f222f0066bb2a357ebc6195d1b524f9029a86a19a65a",
+      "bytes": 5784
+    },
+    {
+      "path": "results/rNutr/studies/rNutr219.json",
+      "sha256": "08761eb8acbb2cb647d5b706aaedf9b37d3874dd9bf95300d5ce659a21a2ca3c",
+      "bytes": 5870
+    },
+    {
+      "path": "results/rNutr/studies/rNutr220.json",
+      "sha256": "5e59d8a746928c57fc2149672b9e7d199beae0e52e7d0ed6a1b7af1852337053",
+      "bytes": 5842
+    },
+    {
+      "path": "results/rNutr/studies/rNutr221.json",
+      "sha256": "21cca604652239db00034061253294430ed721bf760f1ae075ee0137cabfe392",
+      "bytes": 5786
+    },
+    {
+      "path": "results/rNutr/studies/rNutr222.json",
+      "sha256": "6afea6e17efaeab85cba4acc1d38975f04c15df95d88f47b66c7fdaed5763dbe",
+      "bytes": 5797
+    },
+    {
+      "path": "results/rNutr/studies/rNutr223.json",
+      "sha256": "ad2023b1789aa34d36b2375ef4145a4ece97d3b454b0187abb18ae9efd6f5f3a",
+      "bytes": 5735
+    },
+    {
+      "path": "results/rNutr/studies/rNutr224.json",
+      "sha256": "8f3fc3031a5a6495f4a0ea764b7eaf2497fbe0c13c98f65f6fa05e19a5ba83a2",
+      "bytes": 5867
+    },
+    {
+      "path": "results/rNutr/studies/rNutr225.json",
+      "sha256": "b2fd8a2a05fc3a430d3323369769270c4531efc82643799ff2b80a6a5643d7f5",
+      "bytes": 5787
+    },
+    {
+      "path": "results/rNutr/studies/rNutr226.json",
+      "sha256": "b1566043a410aa6722522c38b64c3c1464dcb3683d3084add43f791b06b2c33a",
+      "bytes": 5905
+    },
+    {
+      "path": "results/rNutr/studies/rNutr227.json",
+      "sha256": "1f23ae6a97d686b96ed79a8680e56776ad090a3f7d059dcf7bfbd266dd676d88",
+      "bytes": 5661
+    },
+    {
+      "path": "results/rNutr/studies/rNutr228.json",
+      "sha256": "750a6287d261e56d8dc845b8ff308766004c08a11f6db59a1677f663d3fa32f2",
+      "bytes": 5836
+    },
+    {
+      "path": "results/rNutr/studies/rNutr229.json",
+      "sha256": "73def5ec1f193bcc7021aa83a9c32a28e27235c111119b6bb48a1bbcdd637314",
+      "bytes": 5889
+    },
+    {
+      "path": "results/rNutr/studies/rNutr230.json",
+      "sha256": "42634421b336ff5919e5c0a530b393e8eed2dc7a921b24080f27d122ccd90c98",
+      "bytes": 5700
+    },
+    {
+      "path": "results/rNutr/studies/rNutr231.json",
+      "sha256": "db2071ba4656296d21f68f43058d0dce14dc9172793864aac23fc74c4f1033dc",
+      "bytes": 6226
+    },
+    {
+      "path": "results/rNutr/studies/rNutr232.json",
+      "sha256": "e9a65a792a6423fd5e0c3bd508d8517fd6e5ebee554b702668102a1d4261fc59",
+      "bytes": 5997
+    },
+    {
+      "path": "results/rNutr/studies/rNutr233.json",
+      "sha256": "395bc2570e57a87c366dcdebfea36bee718be0b93d16e3333a5810368e9da2e1",
+      "bytes": 6148
+    },
+    {
+      "path": "results/rNutr/studies/rNutr234.json",
+      "sha256": "44d011b3d52343de85c195f5e2881cb18d5d359000f4ebd863dbf6f3ba3d6d71",
+      "bytes": 5989
+    },
+    {
+      "path": "results/rNutr/studies/rNutr235.json",
+      "sha256": "1ae2388dfa8fc82c77860e553c74488cf6a5602359a35cd3be455fc4757d1526",
+      "bytes": 6102
+    },
+    {
+      "path": "results/rNutr/studies/rNutr236.json",
+      "sha256": "99b3926c25fcc01e7ec71c2260d045d96c9843376e2897e6a3f4713c31a0999a",
+      "bytes": 5782
+    },
+    {
+      "path": "results/rNutr/studies/rNutr237.json",
+      "sha256": "c4167031a82f021a83e5931aeef04744a631ccd8cb3babc0c496989a15cab541",
+      "bytes": 5773
+    },
+    {
+      "path": "results/rNutr/studies/rNutr238.json",
+      "sha256": "b74d5fbdc7accb913625cfc2f3e7ff39816af5400d2fcab2acc5e322d1494be1",
+      "bytes": 5848
+    },
+    {
+      "path": "results/rNutr/studies/rNutr239.json",
+      "sha256": "3850c38c4866300f60c2fe26dd0b065378a08d0cc27e44421099191bb82c0f88",
+      "bytes": 6026
+    },
+    {
+      "path": "results/rNutr/studies/rNutr240.json",
+      "sha256": "a3e3ee05ce7192a044fcf4b94ff5e231a113e287dbca95491bb90300d897b594",
+      "bytes": 6134
+    },
+    {
+      "path": "results/rNutr/studies/rNutr241.json",
+      "sha256": "fc7868182e056de075c433b5c77a412f189243d1d55c85f743f2ee87edd32379",
+      "bytes": 6069
+    },
+    {
+      "path": "results/rNutr/studies/rNutr242.json",
+      "sha256": "4d5583cbe3e3219191844eaee9f3a70e5de5c7eab9c46c2e8530e7abf378cae5",
+      "bytes": 5847
+    },
+    {
+      "path": "results/rNutr/studies/rNutr243.json",
+      "sha256": "d09c878ff524baee5c426280a748c0907fe8c5ac490187143e6042f05f9aa081",
+      "bytes": 5839
+    },
+    {
+      "path": "results/rNutr/studies/rNutr244.json",
+      "sha256": "d658e31627b3b9ea5f0591f2553ffd6d672ddfe7bbcb64bf47f3f387011eb834",
+      "bytes": 5870
+    },
+    {
+      "path": "results/rNutr/studies/rNutr245.json",
+      "sha256": "2c7cd98b87f7e2dcdee28f8b24d37fee8f81d96bb48e941ea93df37cf8aacb03",
+      "bytes": 5691
+    },
+    {
+      "path": "results/rNutr/studies/rNutr246.json",
+      "sha256": "a5091644c9b74e662e25bbd9b14bfe8b03b9a48983c167f625212a0632785c2b",
+      "bytes": 5893
+    },
+    {
+      "path": "results/rNutr/studies/rNutr247.json",
+      "sha256": "812391b1b22b900db2097969258c4c016522d127f44d426b606824bce90d20cd",
+      "bytes": 5760
+    },
+    {
+      "path": "results/rNutr/studies/rNutr248.json",
+      "sha256": "5f951df52676feecbad6ce635b9f514cd5da65263216452ed6baae38e34fdfd0",
+      "bytes": 5878
+    },
+    {
+      "path": "results/rNutr/studies/rNutr249.json",
+      "sha256": "0595169417fc368c3f4915e7bacbe30ab2284a3fd2402239e67c2131e3a62d0d",
+      "bytes": 5873
+    },
+    {
+      "path": "results/rNutr/studies/rNutr250.json",
+      "sha256": "55f97bb69007751e68b5686ce0f54250272bc4995825d489a02c18ac8b75e5af",
+      "bytes": 5797
+    },
+    {
+      "path": "results/rNutr/studies/rNutr251.json",
+      "sha256": "f8b20e54a6efa9d52bbdda29c3c72fbef7b479be5bf1b066986d54f25206d71d",
+      "bytes": 5845
+    },
+    {
+      "path": "results/rNutr/studies/rNutr252.json",
+      "sha256": "83cf00bd753ec2df8b2423a8e26c293c33b24b40dd54a5ec3bea4ec75adcbdec",
+      "bytes": 5857
+    },
+    {
+      "path": "results/rNutr/studies/rNutr253.json",
+      "sha256": "72225b337ccc7209396d03eb80b81fedc9399ea8ace7f76df2fc19ea3c05bb61",
+      "bytes": 5859
+    },
+    {
+      "path": "results/rNutr/studies/rNutr254.json",
+      "sha256": "2ea241fe743f7a275d14370b31558ebc2fdb5a029fa277a3dbf2c6734562dcef",
+      "bytes": 5784
+    },
+    {
+      "path": "results/rNutr/studies/rNutr255.json",
+      "sha256": "ccc5f0f79e814615128f98156a2e5f1317e89714de2a768bed2d5772bdb9459b",
+      "bytes": 5779
+    },
+    {
+      "path": "results/rNutr/studies/rNutr256.json",
+      "sha256": "7afc5feee3c9138f5b112e9d18962603dffe0624e7c3bc5aedf5ba56e9451289",
+      "bytes": 5670
+    },
+    {
+      "path": "results/rNutr/studies/rNutr257.json",
+      "sha256": "be58a4590aa044202330602e414fe32d6dcc34a092c6c82e0d34d4ccdf2a4ce7",
+      "bytes": 5808
+    },
+    {
+      "path": "results/rNutr/studies/rNutr258.json",
+      "sha256": "f88ccac87c6511e621b0d21b9aaa996db5af3f37f1bc22fcb04a281e8ea3e452",
+      "bytes": 5784
+    },
+    {
+      "path": "results/rNutr/studies/rNutr259.json",
+      "sha256": "721cc69063849c9068a6ebf53e56040f0a0496046045aa10f62ed1b6d98d597e",
+      "bytes": 5792
+    },
+    {
+      "path": "results/rNutr/studies/rNutr260.json",
+      "sha256": "624ad0cb8825f1dfe06b2b43613ed0303c585044dfee371b8282bf98f6d0073b",
+      "bytes": 5799
+    },
+    {
+      "path": "results/rNutr/studies/rNutr261.json",
+      "sha256": "920c121f91ac996d992b2b0466fdced7f96cf3cff14ff673316f631b03f0708a",
+      "bytes": 5998
+    },
+    {
+      "path": "results/rNutr/studies/rNutr262.json",
+      "sha256": "f6a3fd9a99caaba00aff4caa12dc4d6485798b3e40e08d479898fcb743484657",
+      "bytes": 5834
+    },
+    {
+      "path": "results/rNutr/studies/rNutr263.json",
+      "sha256": "cbca1e04ade169aa2e7743700b3bab15533294d22ceae614089b677682f7e376",
+      "bytes": 5902
+    },
+    {
+      "path": "results/rNutr/studies/rNutr264.json",
+      "sha256": "faaf87928b2907643fe476bc7c99c28941fcb0d5f05e8b54da459dda6f5988b3",
+      "bytes": 5774
+    },
+    {
+      "path": "results/rNutr/studies/rNutr265.json",
+      "sha256": "a5d8c535a96800805e67357e765a5d342900459e03f77361366488784fb6c3a3",
+      "bytes": 5798
+    },
+    {
+      "path": "results/rNutr/studies/rNutr266.json",
+      "sha256": "58a72b6e41bc3bf4d7917c7e3a01dac2ea38f8f88863a98d372a53949d66cb1c",
+      "bytes": 5823
+    },
+    {
+      "path": "results/rNutr/studies/rNutr267.json",
+      "sha256": "9e54640812772dad4c03ec5b6ed1accd88d367f0b6126edcf250354d0f75deb1",
+      "bytes": 5833
+    },
+    {
+      "path": "results/rNutr/studies/rNutr268.json",
+      "sha256": "9b4f9e894de6b100054dc1e4b3d0c5665156ed104542c15f4a329e8b9c23dd59",
+      "bytes": 5905
+    },
+    {
+      "path": "results/rNutr/studies/rNutr269.json",
+      "sha256": "069c844bea5b339c80c715ab2bed1ca5c327a0e754ecd38372df499e069aeca6",
+      "bytes": 5857
+    },
+    {
+      "path": "results/rNutr/studies/rNutr270.json",
+      "sha256": "3134a20ac7fe64fab4ef0dd4fa5ee63d3a8447f75b021a3d84cd5c968858f2f6",
+      "bytes": 6037
+    },
+    {
+      "path": "results/rNutr/studies/rNutr271.json",
+      "sha256": "70553ec67e208de52174020c1e75d21ef85d52a11932043550b5ae9b306e3a45",
+      "bytes": 5868
+    },
+    {
+      "path": "results/rNutr/studies/rNutr272.json",
+      "sha256": "c0f6da49a600c36eb8b83f0cd3f2465a7064b54338a25c0d401ba69459544600",
+      "bytes": 5945
+    },
+    {
+      "path": "results/rNutr/studies/rNutr273.json",
+      "sha256": "292c5b7ec1c08f3eaaaee1a6b251a8c8adcf035fa5ac4126257ed03cdeeb16b6",
+      "bytes": 8058
+    },
+    {
+      "path": "results/rNutr/studies/rNutr274.json",
+      "sha256": "ef9611cdabbd943aa3c378e7b72e8222bf03edec5294b8c546bdf83d8b090ecd",
+      "bytes": 5837
+    },
+    {
+      "path": "results/rNutr/studies/rNutr275.json",
+      "sha256": "0fa6c6f673ce0a7caf92c8001e4cec5b5c43573cd9df25f4817030646bc1c1d8",
+      "bytes": 5893
+    },
+    {
+      "path": "results/rNutr/studies/rNutr276.json",
+      "sha256": "5dc0762d15d843bf3258389b55ed91aa4c9ae17e73f57013364f68c7279dba1b",
+      "bytes": 5929
+    },
+    {
+      "path": "results/rNutr/studies/rNutr277.json",
+      "sha256": "d672defeb88fd51eb34a75cbfd241d394f4cd7bcd6fab3ccafb4d7d9c36a0ffa",
+      "bytes": 5999
+    },
+    {
+      "path": "results/rNutr/studies/rNutr278.json",
+      "sha256": "4ec6af9d841a2c64b97005f25e74b5e44943996df48a66069cac0734387a853b",
+      "bytes": 5867
+    },
+    {
+      "path": "results/rNutr/studies/rNutr279.json",
+      "sha256": "2c6fae35bbdb724f07a0ceec40ede0050c5decb0a7dd6b0c1596d30f3e0cd066",
+      "bytes": 5809
+    },
+    {
+      "path": "results/rNutr/studies/rNutr280.json",
+      "sha256": "c8a6bc6c3c2db93f20edaf5e7cb98ed42b06bec4a21e4e6b0211c6b1cf28b798",
+      "bytes": 5884
+    },
+    {
+      "path": "results/rNutr/studies/rNutr281.json",
+      "sha256": "d2067b93a6ac3971cbf16e15744e9828cbf3c7d6cb3e293fc2766a57be1af1f0",
+      "bytes": 6074
+    },
+    {
+      "path": "results/rNutr/studies/rNutr282.json",
+      "sha256": "cf0498320f3274925942d612a92a57f725ce6e646e0119839dba5b263a000cdb",
+      "bytes": 6143
+    },
+    {
+      "path": "results/rNutr/studies/rNutr283.json",
+      "sha256": "f757201ee7ab967622674dcf7ab6fbe75e85403014b9e571e2ddcdfe4c4e2124",
+      "bytes": 5797
+    },
+    {
+      "path": "results/rNutr/studies/rNutr284.json",
+      "sha256": "1d38a8123b66ef9516413645c01fb52024eb67882eb27f05e8272b84290c424c",
+      "bytes": 5854
+    },
+    {
+      "path": "results/rNutr/studies/rNutr285.json",
+      "sha256": "96bf7d28d16af885bfd604a003b9c04d6648d4de4de46cc9e7c4762801294814",
+      "bytes": 6080
+    },
+    {
+      "path": "results/rNutr/studies/rNutr286.json",
+      "sha256": "49958f3cda8a939886756af7170a8ca80754c44a84d9335c2eb85a64832b4748",
+      "bytes": 5784
+    },
+    {
+      "path": "results/rNutr/studies/rNutr287.json",
+      "sha256": "f3d75991ef9e347ad41e29f3c8d33fe596f205dd1c431c4c537c09813d69e348",
+      "bytes": 5806
+    },
+    {
+      "path": "results/rNutr/studies/rNutr288.json",
+      "sha256": "be28cdeb7b10b3c39fe644e020eedf857e26adb05bcc870bccb1e8b530382f0c",
+      "bytes": 5971
+    },
+    {
+      "path": "results/rNutr/studies/rNutr289.json",
+      "sha256": "67d91ce6fb935fa1d1cc2b91b862187250c04a6a35c30640e8af6021bf8b9199",
+      "bytes": 10410
+    },
+    {
+      "path": "results/rNutr/studies/rNutr290.json",
+      "sha256": "d145c56bdef705de174d5d5e4cc9249156373c1c621415a67b0ad5e294c2a4fe",
+      "bytes": 5984
+    },
+    {
+      "path": "results/rNutr/studies/rNutr291.json",
+      "sha256": "b69b8f0a7a6d7576ea11bdce01aca7011436fc18c0ab39eda3fb81df1a96c0c3",
+      "bytes": 5940
+    },
+    {
+      "path": "results/rNutr/studies/rNutr292.json",
+      "sha256": "f2ced20e31bb3fa86f2a8149a22b872ad630e42927a5f8fd0ef45852175d9dc4",
+      "bytes": 5928
+    },
+    {
+      "path": "results/rNutr/studies/rNutr293.json",
+      "sha256": "df24188a0c4faa83fd28f4377b0325cd6afaf0424d983100f5d859ea671cc767",
+      "bytes": 5753
+    },
+    {
+      "path": "results/rNutr/studies/rNutr294.json",
+      "sha256": "a1392b16e19fbdc19b93bad02598ed662869e32368a7893550c416fb3cf8cf7c",
+      "bytes": 6317
+    },
+    {
+      "path": "results/rNutr/studies/rNutr295.json",
+      "sha256": "f13405c35b3a2a77fb2f069d64a2d8811588ba15e01393f6f1b7f451e181563e",
+      "bytes": 6160
+    },
+    {
+      "path": "results/rNutr/studies/rNutr296.json",
+      "sha256": "7d045dc68a07cdefaa751f8360efaaf5640d8bab1323ef92bdcc9eccd63c7384",
+      "bytes": 5856
+    },
+    {
+      "path": "results/rNutr/studies/rNutr297.json",
+      "sha256": "0a18ede9962e8dda9ea9581a122c73b00f8273552457b0fe296878ae62b820aa",
+      "bytes": 6155
+    },
+    {
+      "path": "results/rNutr/studies/rNutr298.json",
+      "sha256": "f11b514bdf6a935effd0d99b5bdc74d17c8f309a8c8061a8fcb4ff516955f387",
+      "bytes": 6381
+    },
+    {
+      "path": "results/rNutr/studies/rNutr299.json",
+      "sha256": "628185ac4f13eb73f85ef265bf9e295b8b6ab8d7ea25dfd5cbc4963f839ba3ab",
+      "bytes": 6376
+    },
+    {
+      "path": "results/rNutr/studies/rNutr300.json",
+      "sha256": "aa1292e501313a9abeefe3bdbea07a3228761659bcb23b650b74f00f29423a19",
+      "bytes": 6388
+    },
+    {
+      "path": "results/rNutr/studies/rNutr301.json",
+      "sha256": "3cc2365fe0350d642d57fa5091d656e5ffc54e940eff7ee6a7d741b641a32385",
+      "bytes": 2191
+    },
+    {
+      "path": "results/rNutr/studies/rNutr302.json",
+      "sha256": "c3762f92d25bddfc897ce2f88bf8e2d1655a2b777a137ab3b35938ed7693e5d6",
+      "bytes": 2209
+    },
+    {
+      "path": "results/rNutr/studies/rNutr303.json",
+      "sha256": "e01587aef14c6d9c1fdd602fd96ebcca6172ff983a8447e8579ea27fe186a589",
+      "bytes": 1761
+    },
+    {
+      "path": "results/rNutr/studies/rNutr304.json",
+      "sha256": "4b4fbdb91ad87770ccecdde6c4318facfe9ccc824354b1d6c07406f8e058aabe",
+      "bytes": 1976
+    },
+    {
+      "path": "results/rNutr/studies/rNutr305.json",
+      "sha256": "f648d6a3f8fa5a4aa83f2eca703e60739514b3a98e423715877c76c2e39fada3",
+      "bytes": 1760
+    },
+    {
+      "path": "results/rNutr/studies/rNutr306.json",
+      "sha256": "ce0482e8e92dbf71eab6a663b3caad727a896bbcb770dc9352777f660ba0bcca",
+      "bytes": 2219
+    },
+    {
+      "path": "results/rNutr/studies/rNutr307.json",
+      "sha256": "7bf34c3276a7191d531b9673f9037022828a1d3682a974480b66414194677e06",
+      "bytes": 1752
+    },
+    {
+      "path": "results/rNutr/studies/rNutr308.json",
+      "sha256": "d33fc6ac2fa13a49b69c0b8de62d6a42e200a881915c7c35ea85acc20ee527bb",
+      "bytes": 2224
+    },
+    {
+      "path": "results/rNutr/studies/rNutr309.json",
+      "sha256": "2c0a845e80a3007e381974a870d332c6db419f7ea95e788374a3a5c77051075d",
+      "bytes": 2214
+    },
+    {
+      "path": "results/rNutr/studies/rNutr310.json",
+      "sha256": "88e38aac1d649d430dd15434ce61c3ef69688cebf726b3007600ed45461e48f3",
+      "bytes": 2237
+    },
+    {
+      "path": "results/rNutr/studies/rNutr311.json",
+      "sha256": "e8e2739ec9c4e02d5a3f7b749fd005672382d05febb9a3e487136ad43cb7cf41",
+      "bytes": 1789
+    },
+    {
+      "path": "results/rNutr/studies/rNutr312.json",
+      "sha256": "b6e4a7d32e051703a675d7961c136eeba5aa4b7db867b4f9baee99e5406ec610",
+      "bytes": 2225
+    },
+    {
+      "path": "results/rNutr/studies/rNutr313.json",
+      "sha256": "4b95830cd2fcfac5d3d61d04f54e6182a26b86c0b7bb14909ca5341ad2791360",
+      "bytes": 2119
+    },
+    {
+      "path": "results/rNutr/studies/rNutr314.json",
+      "sha256": "9bbdec138b77c48d3dc1723e389b4dc6434824b36419864412fedc7393c6842e",
+      "bytes": 2553
+    },
+    {
+      "path": "results/rNutr/studies/rNutr315.json",
+      "sha256": "9fbdcf162aeb83b2d70e660f6ace6e2cfad598b7cc87dd60f284f0f4a515a86f",
+      "bytes": 2227
+    },
+    {
+      "path": "results/rNutr/studies/rNutr316.json",
+      "sha256": "62075f1050c396d126199d9af7b5510a82085931505a127031f344cafd0910e2",
+      "bytes": 2207
+    },
+    {
+      "path": "results/rNutr/studies/rNutr317.json",
+      "sha256": "bae723657fb010025864c728ab1e8950be70c2bdc20f53aa5c3b61725e0f7e39",
+      "bytes": 2207
+    },
+    {
+      "path": "results/rNutr/studies/rNutr318.json",
+      "sha256": "ee2e06a65ffaa2a237858d029af92856ad113046d001225ce5a9d217493846e4",
+      "bytes": 2236
+    },
+    {
+      "path": "results/rNutr/studies/rNutr319.json",
+      "sha256": "630ac702d056a30c7eca6324081d0ac01a305418a626694f5bd78c034db29218",
+      "bytes": 2310
+    },
+    {
+      "path": "results/rNutr/studies/rNutr320.json",
+      "sha256": "5afd12dbf079575637393da93475b7ad98623de03d65913883d4ce940429c247",
+      "bytes": 1902
+    },
+    {
+      "path": "results/rNutr/studies/rNutr321.json",
+      "sha256": "eeec2ed011cad011fba55e23618f33a85c01c529ff61ceacf34ba7c69849ead6",
+      "bytes": 2027
+    },
+    {
+      "path": "results/rNutr/studies/rNutr322.json",
+      "sha256": "ead11d88e7b502b0ef8acf1bbcc198a8558e0ddf50d7333135241e214e1fdcfd",
+      "bytes": 1965
+    },
+    {
+      "path": "results/rNutr/studies/rNutr323.json",
+      "sha256": "e036c5ff382d706e4f1cae17036f4b48388ffd9f53eadd1c821636cfec2491fe",
+      "bytes": 2464
+    },
+    {
+      "path": "results/rNutr/studies/rNutr324.json",
+      "sha256": "92ef07a60b94c5791ea37e41423b0b02308443b11e6878105b4ab831dabf5250",
+      "bytes": 2428
+    },
+    {
+      "path": "results/rNutr/studies/rNutr325.json",
+      "sha256": "1637d6cbf5cf24c09cc63b9d76d697899025f54058d697938031ce54eb48d345",
+      "bytes": 2806
+    },
+    {
+      "path": "results/rNutr/studies/rNutr326.json",
+      "sha256": "a7177d364b51d5aab8f388a00e2d466e2e473345dad694008d073b5aae9cfe21",
+      "bytes": 2338
+    },
+    {
+      "path": "results/rNutr/studies/rNutr327.json",
+      "sha256": "8af5c64d69d907a1c55fda2970cbd7abf7696c948d79f0c445f508df54df0e04",
+      "bytes": 2362
+    },
+    {
+      "path": "results/rNutr/studies/rNutr328.json",
+      "sha256": "d96f5c307dcdc907c34c707ac89e55ca12f2b1c5d063676a0d6ee77a541041df",
+      "bytes": 1920
+    },
+    {
+      "path": "results/rNutr/studies/rNutr329.json",
+      "sha256": "cd041302d97c96e9db08349ca78c6ddfee4e9c4acd6e03f9b0e44a6796cfd9b2",
+      "bytes": 2399
+    },
+    {
+      "path": "results/rNutr/studies/rNutr330.json",
+      "sha256": "0a285c9ad2bc3ce63af72710d2dfd5e6ad595adb28e52a479b77a0565c9fcea9",
+      "bytes": 1919
+    },
+    {
+      "path": "results/rNutr/studies/rNutr331.json",
+      "sha256": "6c5f7bf6bd194a248c606e5c98a3bdca301540eb318eb749a9ed185eee64fd10",
+      "bytes": 2438
+    },
+    {
+      "path": "results/rNutr/studies/rNutr332.json",
+      "sha256": "f3ebea5f61f14dcb73405c83437ba7de6a1d26e7eb7f941158c682328173ec94",
+      "bytes": 2427
+    },
+    {
+      "path": "results/rNutr/studies/rNutr333.json",
+      "sha256": "6bb0223ac3004e4c3a744953135b9071eb5fc4bd5fd67364635fee526576a05d",
+      "bytes": 2233
+    },
+    {
+      "path": "results/rNutr/studies/rNutr334.json",
+      "sha256": "e04f65a3111ee7dbb9672ecca01206c15d317ef3c7abeef916f6a4d083ca77de",
+      "bytes": 2219
+    },
+    {
+      "path": "results/rNutr/studies/rNutr335.json",
+      "sha256": "acbd8cf0568d38dbb19ce00b9b61546da27878932fdd366d239e8d0e79144f47",
+      "bytes": 2254
+    },
+    {
+      "path": "results/rNutr/studies/rNutr336.json",
+      "sha256": "6c5ab474b82afe49af07572677499554a2fbd09a14715d579a254161402bde2f",
+      "bytes": 2224
+    },
+    {
+      "path": "results/rNutr/studies/rNutr337.json",
+      "sha256": "21e7b78a9428503059f07e2becfa8aa323ca5db416738a61a4b253d7de275bf4",
+      "bytes": 2237
+    },
+    {
+      "path": "results/rNutr/studies/rNutr338.json",
+      "sha256": "8793819dc0cce44b67417ee4d0e8e7f4757ced25cebf3edced7100f862b09a03",
+      "bytes": 2243
+    },
+    {
+      "path": "results/rNutr/studies/rNutr339.json",
+      "sha256": "e12a00fa8d2b13c579be5dd1ca221641b809b5956994e9cf49f4d7efe38e6400",
+      "bytes": 2220
+    },
+    {
+      "path": "results/rNutr/studies/rNutr340.json",
+      "sha256": "525995221933b4d0021086269f0d9e1e45271053fbc4f204dc1170c9190d3634",
+      "bytes": 1788
+    },
+    {
+      "path": "results/rNutr/studies/rNutr341.json",
+      "sha256": "9454856a01309d2f833d90f42a85069ba0091f8e2f5cb75520a2c43c6650eaca",
+      "bytes": 2596
+    },
+    {
+      "path": "results/rNutr/studies/rNutr342.json",
+      "sha256": "1af2065e3e78f627f00129fbae285d487da0e162f2beb739ea61803bbc85e2f4",
+      "bytes": 2254
+    },
+    {
+      "path": "results/rNutr/studies/rNutr343.json",
+      "sha256": "d7e7221d747db55e7e7f240f8a2bae849e31160160f35e4fa52a423a7e0f4183",
+      "bytes": 1788
+    },
+    {
+      "path": "results/rNutr/studies/rNutr344.json",
+      "sha256": "6ce517f630392ad437ac3eec584fa9894118eaf640d62f4c592ca7e7168d1830",
+      "bytes": 2236
+    },
+    {
+      "path": "results/rNutr/studies/rNutr345.json",
+      "sha256": "13bb7f224bb58180baf9108253aadf4bfeba90c078c3ed56a91a13c25115d9f1",
+      "bytes": 2235
+    },
+    {
+      "path": "results/rNutr/studies/rNutr346.json",
+      "sha256": "817576e79e2c557d675f9a0db57f3e019ba7d8ab95c276cb69f333587801612a",
+      "bytes": 1784
+    },
+    {
+      "path": "results/rNutr/studies/rNutr347.json",
+      "sha256": "53ad9608e03f4de5e98c942f9363cbb09dfae4f699d1d2564f06e1586438ac07",
+      "bytes": 1783
+    },
+    {
+      "path": "results/rNutr/studies/rNutr348.json",
+      "sha256": "0dcadc129cb520ebe5ea7d33514c3a55f547116f78832863e25c8889b8a43d81",
+      "bytes": 2249
+    },
+    {
+      "path": "results/rNutr/studies/rNutr349.json",
+      "sha256": "a8fa430a1124f66d7b13dfc43827a238597735425bc69eaaf84633e5a64efd3b",
+      "bytes": 2246
+    },
+    {
+      "path": "results/rNutr/studies/rNutr350.json",
+      "sha256": "989a2ff85e037d307434b1cbfc9f270a10ed01cc6eb24861929c3a19c6bd857c",
+      "bytes": 2250
+    },
+    {
+      "path": "results/rNutr/studies/rNutr351.json",
+      "sha256": "d5814f258ea91809232a08eed10fdd746cc76e23454fcf23575b29dd15b932b1",
+      "bytes": 2483
+    },
+    {
+      "path": "results/rNutr/studies/rNutr352.json",
+      "sha256": "09f2041f8102e71c9a298be41b781d08eb5e52f69648584fc0e0c6b0d2d0c9df",
+      "bytes": 2244
+    },
+    {
+      "path": "results/rNutr/studies/rNutr353.json",
+      "sha256": "6d6cc447bebbc0c84030b517437c212048e3d2b94191af779d5d1b43d5c8a7df",
+      "bytes": 2243
+    },
+    {
+      "path": "results/rNutr/studies/rNutr354.json",
+      "sha256": "884ab398f2065ea9b66f34c23d7815b60a5fb1908506fda93defe2288fc3e2aa",
+      "bytes": 1965
+    },
+    {
+      "path": "results/rNutr/studies/rNutr355.json",
+      "sha256": "2a3ab1b5a4fb7b147319f20091f33df5127208a444ff2fd3b30e4e4b2f2c1ed5",
+      "bytes": 2235
+    },
+    {
+      "path": "results/rNutr/studies/rNutr356.json",
+      "sha256": "f320b2470e2f075cf1b4c6ec678a04243f801fa5ccc81d20d44152eb0ae59eba",
+      "bytes": 1788
+    },
+    {
+      "path": "results/rNutr/studies/rNutr357.json",
+      "sha256": "1bea2234db65621eeb5ba0089bdf08341bd3cbe2f85c8e3333f4931d8b5e7572",
+      "bytes": 1795
+    },
+    {
+      "path": "results/rNutr/studies/rNutr358.json",
+      "sha256": "720db5fbe1555a0b1e6d12adafca4902492ef3a735d874aa0a2c4e8430b507d9",
+      "bytes": 2238
+    },
+    {
+      "path": "results/rNutr/studies/rNutr359.json",
+      "sha256": "48d4d9772e2b4393ac1a60cbdac12fe84ee844294b8d7b6074603fe7878bdd8f",
+      "bytes": 2249
+    },
+    {
+      "path": "results/rNutr/studies/rNutr360.json",
+      "sha256": "abf257c7cf1b2b601cb488e6aa938dae027dfd0b859bba6f5374f9f22208301c",
+      "bytes": 1797
+    },
+    {
+      "path": "results/rNutr/studies/rNutr361.json",
+      "sha256": "6bbd4c72371a029b8be4e79cc7c3b015fcfebce296e4c21697d8cd07d3803d08",
+      "bytes": 2445
+    },
+    {
+      "path": "results/rNutr/studies/rNutr362.json",
+      "sha256": "30b59f0c117ca17403cee0aadc930d620785d18f425312fe83861f6c8c09887c",
+      "bytes": 2239
+    },
+    {
+      "path": "results/rNutr/studies/rNutr363.json",
+      "sha256": "4591aa43a2d0c7876f9cd8c0b1c3f6276733857c47ec41a0241716b2b18bdfb7",
+      "bytes": 2354
+    },
+    {
+      "path": "results/rNutr/studies/rNutr364.json",
+      "sha256": "3d32f45ddc6f64e29577f3bae49f6fa087f3b154d67d2de0f617d36e1f15dd35",
+      "bytes": 2207
+    },
+    {
+      "path": "results/rNutr/studies/rNutr365.json",
+      "sha256": "0be778d8f2dc51de768bb93c56d0909e3f5541b97bbdac39957048a801c4f990",
+      "bytes": 2241
+    },
+    {
+      "path": "results/rNutr/studies/rNutr366.json",
+      "sha256": "9a61d5a9ff3b13caaf85da209964c79c79b3d3373a9daaf83fff615382193ed0",
+      "bytes": 2217
+    },
+    {
+      "path": "results/rNutr/studies/rNutr367.json",
+      "sha256": "33063b2f0718a8daf5d83004a7e30f19b8a4e372501c9bad0582956bb38a8f2a",
+      "bytes": 1786
+    },
+    {
+      "path": "results/rNutr/studies/rNutr368.json",
+      "sha256": "8e62b4a2b4df1a8247a2448008292cf68d1890719bd34c0fb192f1914d188be1",
+      "bytes": 1779
+    },
+    {
+      "path": "results/rNutr/studies/rNutr369.json",
+      "sha256": "02c95e3cc71e3cc671cbb7688f81daba40606b9e61b141c9df8759ba3a4d40bd",
+      "bytes": 2238
+    },
+    {
+      "path": "results/rNutr/studies/rNutr370.json",
+      "sha256": "c14e7e45eaa94774c5696d76aab1dbcfbed6bda22336fb545cce85259fdd0939",
+      "bytes": 1955
+    },
+    {
+      "path": "results/rNutr/studies/rNutr371.json",
+      "sha256": "bbebe9dda2405096dc7a3c3a87986cec5f5628ce67c18213939316848403f918",
+      "bytes": 2428
+    },
+    {
+      "path": "results/rNutr/studies/rNutr372.json",
+      "sha256": "836357672697ca4ff45a3c36d64bf44a2ee97ea777a7f3a21c884b1bb4a0fe67",
+      "bytes": 2234
+    },
+    {
+      "path": "results/rNutr/studies/rNutr373.json",
+      "sha256": "91bd32a4d5fe71436cb3065119be35409c934a71839b93b69f46d24b5d9b450a",
+      "bytes": 1835
+    },
+    {
+      "path": "results/rNutr/studies/rNutr374.json",
+      "sha256": "ebe59a50a471bbbb4af470e2c470e51e23553ac838fefd74834be366e811fab7",
+      "bytes": 1784
+    },
+    {
+      "path": "results/rNutr/studies/rNutr375.json",
+      "sha256": "e0f4f1278f386a41a3727fa5d4a02df5f2612d5e8a77a19f47201cea601c07de",
+      "bytes": 2224
+    },
+    {
+      "path": "results/rNutr/studies/rNutr376.json",
+      "sha256": "ee2ceb90f44cd34a0af3c1f0c482b0128d53d9ea5ad47c8e648811482821378a",
+      "bytes": 1787
+    },
+    {
+      "path": "results/rNutr/studies/rNutr377.json",
+      "sha256": "6a2245bea5b6085c3d8ade3b8dcbb3767f4e66e82f72e7ecff164bc2b4c89977",
+      "bytes": 1798
+    },
+    {
+      "path": "results/rNutr/studies/rNutr378.json",
+      "sha256": "f0225e27920edda5a7d724fc175d0623273481faf3949d03cb1400e9ef442e1d",
+      "bytes": 2231
+    },
+    {
+      "path": "results/rNutr/studies/rNutr379.json",
+      "sha256": "2887d9d1dbf31e2855c56345ef1d9b27cff2d4213e6eb8a0ba3436f3ad416748",
+      "bytes": 1789
+    },
+    {
+      "path": "results/rNutr/studies/rNutr380.json",
+      "sha256": "93d2a99eab3581c6f797697ac9220f24e148860f1610e4b585a089ac319b2ad1",
+      "bytes": 1779
+    },
+    {
+      "path": "results/rNutr/studies/rNutr381.json",
+      "sha256": "d19772217109159302e9406c2924977262a4a572e501e3c541d0daa330bd2570",
+      "bytes": 2482
+    },
+    {
+      "path": "results/rNutr/studies/rNutr382.json",
+      "sha256": "0bfc46a5875c53ecbf73a7a8fdd4d08259556e3d5442f0c902929feaf688b2d0",
+      "bytes": 1790
+    },
+    {
+      "path": "results/rNutr/studies/rNutr383.json",
+      "sha256": "67348f0dc574d513f734dd5093d7bae770165b972a0a496a79dbfc184ab10a36",
+      "bytes": 2590
+    },
+    {
+      "path": "results/rNutr/studies/rNutr384.json",
+      "sha256": "7e90b34c9ac85226b67e04e8c60f605ea6071e44863c6ba5a4eb3f5cfaf0034e",
+      "bytes": 2258
+    },
+    {
+      "path": "results/rNutr/studies/rNutr385.json",
+      "sha256": "612504db047bebd54804b20ffa1f904bb4ffcd0420710bba6239cd67d68cace3",
+      "bytes": 1912
+    },
+    {
+      "path": "results/rNutr/studies/rNutr386.json",
+      "sha256": "46c15acdaa5e68e80ee26cf6173e6eb7339a8fdeaa4a40d0b507abe737411952",
+      "bytes": 2246
+    },
+    {
+      "path": "results/rNutr/studies/rNutr387.json",
+      "sha256": "94eef826d90e1a5895d3ceb86f02aa6e2ad074012b93ce8a9dddc415d94255dc",
+      "bytes": 1794
+    },
+    {
+      "path": "results/rNutr/studies/rNutr388.json",
+      "sha256": "61eb1241cb33410c2de2abc9d27e971122cb0f44c5edf9461da9ef5dfbf1f3f6",
+      "bytes": 1770
+    },
+    {
+      "path": "results/rNutr/studies/rNutr389.json",
+      "sha256": "7056e3a6178bd66059b9fbadf204c6d87158036ceb17b160d8c3f66ce448c08c",
+      "bytes": 1788
+    },
+    {
+      "path": "results/rNutr/studies/rNutr390.json",
+      "sha256": "08dcdd8458a54e847350ef8758a50a0d5a7306fa96a4c3ba3085685fc5e590af",
+      "bytes": 1932
+    },
+    {
+      "path": "results/rNutr/studies/rNutr391.json",
+      "sha256": "ad4c92cf3ffc7442333a4137cc7497efbf81f14484d66a2588f49fa2c795ee30",
+      "bytes": 1801
+    },
+    {
+      "path": "results/rNutr/studies/rNutr392.json",
+      "sha256": "501cc1e27fa626a902a1335ce4fb4334af7d2ababd1c653560927cb0408fe7a9",
+      "bytes": 1800
+    },
+    {
+      "path": "results/rNutr/studies/rNutr393.json",
+      "sha256": "4631714a3b808479e76250d8465eb22e31534f7fac7d8b10786c97ae1aec9755",
+      "bytes": 1795
+    },
+    {
+      "path": "results/rNutr/studies/rNutr394.json",
+      "sha256": "73024e730a369623c76c9c9f9fc558dd839917108895d73449e2a7d857cb54de",
+      "bytes": 1792
+    },
+    {
+      "path": "results/rNutr/studies/rNutr395.json",
+      "sha256": "5b0a4df00435ac5f79f5d48a2f331ec576de165e3c04dbdf47b1c7c71c39c2df",
+      "bytes": 1828
+    },
+    {
+      "path": "results/rNutr/studies/rNutr396.json",
+      "sha256": "95b35a24c40bfd71af37f640ff6127eb821787edb443afe551f3f451db803551",
+      "bytes": 1746
+    },
+    {
+      "path": "results/rNutr/studies/rNutr397.json",
+      "sha256": "74cda9284161e87bfe12c9b5457f1507d6aa9339289b0fee010243279efd7468",
+      "bytes": 1740
+    },
+    {
+      "path": "results/rNutr/studies/rNutr398.json",
+      "sha256": "7fee09f19cd428dfc1ef9beb81521860725fad9e2af82a688bbe690069969f69",
+      "bytes": 1745
+    },
+    {
+      "path": "results/rNutr/studies/rNutr399.json",
+      "sha256": "1ef01519ce09f3b025ac3ce45a97ea29cda557582fa00c398c9f77a0f72304b9",
+      "bytes": 1745
+    },
+    {
+      "path": "results/rNutr/studies/rNutr400.json",
+      "sha256": "e36c2bc3e3d69c77483336c07148e6491cf2da6bb75d71b90a2daa68fca73648",
+      "bytes": 1751
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_Unified_201Study_402Claim_LOWO_LOTO_LOGFO_CV.csv",
+      "sha256": "c6a1178c8e4a58fb58bcc4b11d3c3be881acc623f5236b9b12b758fac29507cd",
+      "bytes": 62987
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_Unified_301Study_602Claim_3Wave_LOWO_30Track_LOTO_CV.csv",
+      "sha256": "ac98753a48b6dbe78b3bd0a8abf6e4aa113ac40f55118f949f5f66dd78eb876e",
+      "bytes": 97433
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_Unified_401Study_802Claim_4Wave_LOWO_40Track_LOTO_CV.csv",
+      "sha256": "b587d5dc602ead689c63eed970a4dc13373c625eb04c33f1aec860d9a7d07109",
+      "bytes": 227
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W2_101_200_Master_Summary.csv",
+      "sha256": "867f01dc8f97980bc769b4db5d7f0bf2573bedec67deb93d183e95b57eaa2caa",
+      "bytes": 29010
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W2_12Contradictions_KIS20_Ledger.csv",
+      "sha256": "8427b61c1f9216fa0791069ebd8609e60e678bc0c300866a7fc3fea5fc5d9659",
+      "bytes": 3181
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W2_78Triplets_eQTL_sQTL_txrev_FinnGenR12.csv",
+      "sha256": "1890046b894c98f0d049bfe882a181d728f07dea1c106528d6158777dcdf18a7",
+      "bytes": 30566
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W2_DualBackfire_Pareto_Frontier.csv",
+      "sha256": "c84afd4757a8dafac956b96f4d8076ba881c445e4097e70025af6d3270d07e48",
+      "bytes": 1922
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W2_FAERS_30Agents_2600_WoolfCI.csv",
+      "sha256": "3442f0decd0fa3776643e6d90a20f1f2baaaa0ca11de40448d034f11ec204461",
+      "bytes": 4139
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W2_Prospective_25Bridge_LINK19_Benchmark.csv",
+      "sha256": "aa355cd2c78c5c8f422f80ad0cd42cb43627b910269450e52f2a7e68ded737d3",
+      "bytes": 3478
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W2_eQTL_vs_sQTL_3UTR_Disagreement_Atlas.csv",
+      "sha256": "ee8297ba9f125a610732cecc50dd5ca309e30a8ad45cba24b191f89bce4b5d80",
+      "bytes": 1602
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W3_15Contradictions_KIS20_Ledger.csv",
+      "sha256": "a357c00f6d7fdb8328bd99b4779cb2d3d55ee10c69b572b52093f41dfe1fdb17",
+      "bytes": 4137
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W3_201_300_Master_Summary.csv",
+      "sha256": "f5e96da55b19464515b149a6578491477e701cc1e6029ac8ea3ffb17f6f96a4f",
+      "bytes": 31886
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W3_24h_Human_Circadian_Cosinor_GSE113883.csv",
+      "sha256": "72e12b57547e307b1d7c06e67d4aba9c74723652d784c8a7e1ec82f08b5b9724",
+      "bytes": 544
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W3_50_CrossChromosome_Empirical_Negative_Controls.csv",
+      "sha256": "51bf385f1bb7017dc3189cea79049585b1c8ead8a8d2c9b10ceef9b6bee2ee2b",
+      "bytes": 3792
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W3_DualBackfire_Barrier_Disuse_PFAS_Pareto.csv",
+      "sha256": "02b6a799e2492dfd9752551271e43304bcb8bd03e09106bfcd70fa5f9541cf8b",
+      "bytes": 1984
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W3_Dual_CAERS_vs_FAERS_40Agents_Surveillance.csv",
+      "sha256": "ec56597c23f475d1c274c931387ff4453f19a51df06d2163bbc8aa719f2a5ae3",
+      "bytes": 5453
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W3_MultiOrgan_Tabix_Coloc_MR_TWAS.csv",
+      "sha256": "d18b59820f58d381c46a07f8a4b84083568c086eaa59c00ad7125ce75625f871",
+      "bytes": 34836
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W3_Prospective_30Bridge_LINK19_Benchmark.csv",
+      "sha256": "127a1142e53ff00e52ba4f2e76bb500e6e302394def5051bc18bd3e808a72828",
+      "bytes": 4251
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W3_Structural_AlphaFold4_PDB_CofactorPocket_Atlas.csv",
+      "sha256": "e9394463cf23ffac0df6c4fa5c28838e69d44b3036a6f82c59c6ac08e8c1810b",
+      "bytes": 633
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W4_100_CrossChromosome_Empirical_Negative_Controls.csv",
+      "sha256": "9158e6c2991ff8da8abaeb8455f0da05ee723e4d133233516653902053c97004",
+      "bytes": 12133
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W4_20Contradictions_KIS20_Ledger.csv",
+      "sha256": "e5cecb7a328cc20160a055415bd1161d1fadb13b58ab85216072c5b2de074a73",
+      "bytes": 3614
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W4_301_400_Master_Summary.csv",
+      "sha256": "5cddfe107afc54cd037bbb43d4bea96dc7da953807e19415c11184565fc8318d",
+      "bytes": 23977
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W4_DualBackfire_Pareto_Frontier.csv",
+      "sha256": "b01884b5d63fc0bf5626e9f2df0d76bd798991fb6eead1ad7584b613aadc7bd8",
+      "bytes": 539
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W4_Dual_CAERS_FAERS_Surveillance.csv",
+      "sha256": "d83f1c4309c2c611c9cbb7c0e8828053525c08a7033ff0bb3de36229ddad4dc7",
+      "bytes": 802
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W4_Evolutionary_1000G_5Ancestry_Fst_Atlas.csv",
+      "sha256": "057730e4d7148025c37ad918aa4af0319c5389fcfbe439f64f85ec232deb64b6",
+      "bytes": 1124
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W4_MultiOrgan_Tabix_Coloc_MR_TWAS.csv",
+      "sha256": "9034885caaa6c8737cce75e8b6074c44a92534c348b3f3be9b95f0e2258ec70a",
+      "bytes": 17996
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W4_NHANES_2017_2023_Survey_Phenomics.csv",
+      "sha256": "4f2b37f091baef4961661f6c7d8b5d8436f16eade0233c7785b6acbbb94fc51d",
+      "bytes": 2391
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W4_Prospective_40Bridge_LINK19_Benchmark.csv",
+      "sha256": "d2bd31f41b1b5fb3051b488622caaed279edf9436f21f1a0cd0879f4607ec285",
+      "bytes": 2512
+    },
+    {
+      "path": "results/rNutr/tables/rNutr_W4_Structural_AlphaFold6_PDB_Pocket_Atlas.csv",
+      "sha256": "c701f15a5155e4dc9c1140d21837e0e1884a5e0cb00a7c984f2040a4875197bf",
+      "bytes": 2117
+    },
+    {
+      "path": "src/suite_rnutr/run_rnutr_w2_101_200.py",
+      "sha256": "e83d63d20c386d72aacf706890a9183d48fa696295b38013458dda64ba1ceaff",
+      "bytes": 119191
+    },
+    {
+      "path": "src/suite_rnutr/run_rnutr_w3_201_300.py",
+      "sha256": "0b4d6cdedbc194ce212c8c80bea8fc5b99e4b553fb8566d4e6e19259d88fdafa",
+      "bytes": 123449
+    },
+    {
+      "path": "src/suite_rnutr/run_rnutr_w4_301_400.py",
+      "sha256": "2a8937d6eb11d6e1fdd92373c10a54c8c4486f57fea28422071fe9bf068368fa",
+      "bytes": 110139
+    },
+    {
+      "path": "tests/rNutr/test_rnutr_w2_w3_w4_unified_401_suite.py",
+      "sha256": "8cb13471b6d8b69f14dbf2df08fa165ca282549d2e537e4600d76ba4ba8f28a5",
+      "bytes": 6798
+    }
+  ],
+  "modified": [
+    {
+      "path": "README.md",
+      "sha256": "7ec2d070b0b451f6b7bfe09f23414787eb3e9e8c6747dc0d24f35738da427eec",
+      "bytes": 85127
+    },
+    {
+      "path": "connections/dashboard/index.html",
+      "sha256": "3e21c7650d5557c59e2c584b00a07200ef98be71dab76edeedf967432bfac06b",
+      "bytes": 161479
+    },
+    {
+      "path": "connections/databases/build/enter_kg.graphml",
+      "sha256": "dc33c466d58c2c356c3c1c0e8ea6e82289b48f544583318f89b734f48bff1580",
+      "bytes": 3677206
+    },
+    {
+      "path": "connections/databases/build/enter_kg.sqlite",
+      "sha256": "0160dca0d90ac32a93e6066102c91368edf6260a0ff101e9288a6425db5ebe23",
+      "bytes": 2994176
+    },
+    {
+      "path": "connections/knowledge/claims.jsonl",
+      "sha256": "e5ec7e59d22e9762af43ff20f58782c61e1d338f17581ab1e78413d5290249f7",
+      "bytes": 5223824
+    },
+    {
+      "path": "connections/knowledge/connections.jsonl",
+      "sha256": "a5e17ff02dc73229a4089d757aaf02c2bdd696795512bbe429379eca4b162d86",
+      "bytes": 623873
+    },
+    {
+      "path": "connections/knowledge/connections_summary.json",
+      "sha256": "59ff86566e9d52e07b4b899ca67a128119970aeb5120a95d176875d35c4aa9c1",
+      "bytes": 604
+    },
+    {
+      "path": "connections/knowledge/contradictions.jsonl",
+      "sha256": "99e3f394f7ded682d835494834760423d2dd47eca87feffc83ada9c2dfbc7d56",
+      "bytes": 99780
+    },
+    {
+      "path": "connections/knowledge/contradictions_summary.json",
+      "sha256": "086bda117a8eefa9d00bed75acc1d8a619aee91e05cb3162d733616506a96b68",
+      "bytes": 468
+    },
+    {
+      "path": "connections/knowledge/entities.jsonl",
+      "sha256": "fa6a71c71348680d20fbd41803395ebb9b310a8df006c2cf6494a43f13a975cf",
+      "bytes": 314762
+    },
+    {
+      "path": "connections/knowledge/evidence.jsonl",
+      "sha256": "50923ffdb7f77a897402f451a3dc6c9b0271f91ff458f3f093ca0d75855665c2",
+      "bytes": 1855914
+    },
+    {
+      "path": "connections/knowledge/graph_summary.json",
+      "sha256": "39c1b6b620865a686e440e2b046c82f68ac91bd51be91aa5987d3e43032d130c",
+      "bytes": 211
+    },
+    {
+      "path": "connections/knowledge/hypotheses.jsonl",
+      "sha256": "7d987c867ebeabb62a999a0bef87deb578a78f804a98c6e6d19757d50c03e096",
+      "bytes": 46821
+    },
+    {
+      "path": "connections/knowledge/hypotheses_summary.json",
+      "sha256": "49026af022da2fe7c765dfcd818f8988829c60514257eb6dcb6c44e79445b7c3",
+      "bytes": 237
+    },
+    {
+      "path": "connections/knowledge/insights.jsonl",
+      "sha256": "8740fc83921a5d1b29db2a6b7d5db3c28f75951f1871471bdbeadaad920f05f3",
+      "bytes": 33723
+    },
+    {
+      "path": "connections/knowledge/kis_validation_report.json",
+      "sha256": "f774044b899ed9e157d5358a92d2def6e1e9d69f3f4be69b28e181ed62ceb242",
+      "bytes": 3863
+    },
+    {
+      "path": "connections/knowledge/memory_ledger.json",
+      "sha256": "7317067a1b22f5ea85915916f793e898584efe8da427ec6485e745806d0a2f52",
+      "bytes": 2229195
+    },
+    {
+      "path": "connections/knowledge/missingness.jsonl",
+      "sha256": "862815e163de5ecc7fd2fc8042d6063c4ae2ae5937389299f3be6cb6b8a43d76",
+      "bytes": 182001
+    },
+    {
+      "path": "connections/knowledge/provenance/source_manifest.json",
+      "sha256": "83d1a7bb2e0dcd37430a87f626031e70101951082b56250d7704b0bf9d2bbd5f",
+      "bytes": 3258
+    },
+    {
+      "path": "connections/knowledge/provenance.json",
+      "sha256": "83d1a7bb2e0dcd37430a87f626031e70101951082b56250d7704b0bf9d2bbd5f",
+      "bytes": 3258
+    },
+    {
+      "path": "connections/knowledge/provenance.jsonl",
+      "sha256": "22110a10e9d5e0c4d6b00030f3f8e5a1c132caa4a22e326f299a0e5ea314e77b",
+      "bytes": 2802
+    },
+    {
+      "path": "connections/knowledge/registries/drift_audits.jsonl",
+      "sha256": "11095f39d2178ad810722266aa7511b94afb2a4a5498cd830d9c70da8921270f",
+      "bytes": 168627
+    },
+    {
+      "path": "connections/knowledge/relationships.jsonl",
+      "sha256": "0738a71ed988226ec19759a1a76ad2fb801b49c4bb71d3c2c63b2a18fdca97a9",
+      "bytes": 3028902
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-001.md",
+      "sha256": "7154f061c7e844b3d545b2cb5544d029a054f7253ec6f347fbb99b5d06933b2f",
+      "bytes": 2672
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-002.md",
+      "sha256": "225f79dcf8e0f3a26e174c3fbc7b4760c17072f77881c8f1c83a1ee501cb44d4",
+      "bytes": 2779
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-003.md",
+      "sha256": "935deff8a9b81b9f22c43164af834c7a14b539c711e137af860bd25a5389af8d",
+      "bytes": 2838
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-004.md",
+      "sha256": "592bfa245fef53c62c4a400d4150e66347bdad42ddc69401d8201de47abc6438",
+      "bytes": 2729
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-005.md",
+      "sha256": "8f29d22faf18f1e5eaaecace6e9ff1e3ad1712ead5d46b7b5d7cefde139e42dc",
+      "bytes": 2779
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-006.md",
+      "sha256": "2d06b8879e16d3056dad4cd1200096cb2eae6c3700cf217705d938b23157cdf3",
+      "bytes": 2906
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-007.md",
+      "sha256": "48c3a76132cb4856ee3c15139c472017e39d62e32b479b464a69da575a655d29",
+      "bytes": 2407
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-008.md",
+      "sha256": "491b89e5271f6c21951719fa1509a09fef37a89c67ef96ab71da49db1074f976",
+      "bytes": 2779
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-009.md",
+      "sha256": "609724da0e4adebb421436428b3ce01b17babd855ddc9edef3b3ef35c87e7ad5",
+      "bytes": 2852
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-010.md",
+      "sha256": "085c2024d1d68613e3ccc779f6d76d57f7089b96db07c9866e2bd8f58d931316",
+      "bytes": 2717
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-011.md",
+      "sha256": "022683968519249824af972cb6da5e380657e0e7fca8812f3cf830c1bf0a872b",
+      "bytes": 732
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-012.md",
+      "sha256": "e12a18f9be0aba3e2bffed2751223f4e09b5f8d3ba88293bfd461e3732bed7e7",
+      "bytes": 693
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-013.md",
+      "sha256": "f96f8efc5cd399c7f87ff2832cb54af6f92bfb626d87756dfa8e6a4d29318e9b",
+      "bytes": 705
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-014.md",
+      "sha256": "3d86815be71fee29974cf97446b7219e5c654b903a022c1bfab4fac32875fcfe",
+      "bytes": 715
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-015.md",
+      "sha256": "8b8b248f2bea8b4476e51868641a7252501e0d69cb51491daede3d00968df7e2",
+      "bytes": 855
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-016.md",
+      "sha256": "17ed6889d28c72ba4233594da862bb3085ad3ca752e80543bdd2d8a65c036857",
+      "bytes": 822
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-017.md",
+      "sha256": "769ef1d53f9a64d892817605713f4eb3b9c6ec2c8c7e009e046d99d645666612",
+      "bytes": 756
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-018.md",
+      "sha256": "9558267d5c035895330cb86dca701255f146eb2bed8eff49ab40cead20863007",
+      "bytes": 768
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-019.md",
+      "sha256": "8169b395171338487455006c3ee2d5bba052b3a78cc1432dff97d0bd061073f9",
+      "bytes": 793
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-020.md",
+      "sha256": "6d26cd8fd443ecdd2e9c03907d79096e475359b12822c49c3c360d46c5815830",
+      "bytes": 646
+    },
+    {
+      "path": "connections/knowledge/studies.jsonl",
+      "sha256": "364d171c4383b4f470fb96104118932fe355145ab6c8be7bc7b0ae9559ef20e5",
+      "bytes": 1405243
+    },
+    {
+      "path": "connections/llm_exports/ALL_HIGH_PRIORITY_HYPOTHESES.md",
+      "sha256": "d8edb3447e84dce8fcb72d60afe705906975346241d21001f61de2d68db4d43e",
+      "bytes": 17765
+    },
+    {
+      "path": "connections/llm_exports/ALL_MISSING_EVIDENCE.md",
+      "sha256": "a6783e1a0db250ed457f07989e710189a96ce363731b05e4b7778134c42433b7",
+      "bytes": 9312
+    },
+    {
+      "path": "connections/llm_exports/ALL_NEGATIVE_FINDINGS.md",
+      "sha256": "525a9bc1c6cd66a0f0319b4a20dc33339e97bb721692b29d9af72cac66bd31c7",
+      "bytes": 19190
+    },
+    {
+      "path": "connections/llm_exports/ALL_SCIENTIFIC_BRIDGES.md",
+      "sha256": "800406ece6674446b0c6e7af45ed42ce970d5fc2f21bb02c185782c6ad550a11",
+      "bytes": 11859
+    },
+    {
+      "path": "connections/llm_exports/ALL_UNRESOLVED_CONTRADICTIONS.md",
+      "sha256": "be8b05709dd759065c96c27c110a2a180812a1c8ad13b628fad607449f46bdef",
+      "bytes": 41867
+    },
+    {
+      "path": "connections/llm_exports/FULL_PROGRAMME_OVERVIEW.md",
+      "sha256": "ce8cba4d66f106a7ec682a8c02d51f6222c8061482bc9c3ce336b7a91396b908",
+      "bytes": 868
+    },
+    {
+      "path": "connections/llm_exports/genes/ABAT.md",
+      "sha256": "11a61743a6c1bff3dd7b7bb0b0dce3654313fd499527818fd5c85d59e1bc282c",
+      "bytes": 10502
+    },
+    {
+      "path": "connections/llm_exports/genes/ATP2A2.md",
+      "sha256": "c2a596b267b5ae6ad9c8fb705883d31ed4f6b890aab518f9934448f86eb86ffd",
+      "bytes": 9070
+    },
+    {
+      "path": "connections/llm_exports/genes/BARD1.md",
+      "sha256": "1894a2fefedf84e5c892a7c7655cf0dc68a4103a7b7e864d37eb773ef717f7d0",
+      "bytes": 9836
+    },
+    {
+      "path": "connections/llm_exports/genes/BRCA1.md",
+      "sha256": "eebe0b1b8cd610f973295f83fa17737d4c7410c11ef771ba6403b12f41636973",
+      "bytes": 8905
+    },
+    {
+      "path": "connections/llm_exports/genes/CD40.md",
+      "sha256": "e7a22e17a9b36408aee0313a82f1502476b22c2d97fad80b2a1d808456a69948",
+      "bytes": 8284
+    },
+    {
+      "path": "connections/llm_exports/genes/EIF5A.md",
+      "sha256": "917f0a6fe46ba260a09ee38cf1fa04e3d4e1b27ccaebe2f0f62e2cbb7964acce",
+      "bytes": 9676
+    },
+    {
+      "path": "connections/llm_exports/genes/FOXRED2.md",
+      "sha256": "baf58769a29c50a237d80680c902acba0df0a203247cb614a71dd068f493cc01",
+      "bytes": 10504
+    },
+    {
+      "path": "connections/llm_exports/genes/GLP1R.md",
+      "sha256": "a34c13f3d37d94b80ea51201ee20a34436983d7ca999ee5f442bcb4a8c05e264",
+      "bytes": 10709
+    },
+    {
+      "path": "connections/llm_exports/genes/HDAC1.md",
+      "sha256": "2cd84787dc0024950c9cf600c961f079a7b40334f01bc9a50108dedd07ca5442",
+      "bytes": 10457
+    },
+    {
+      "path": "connections/llm_exports/genes/IL7R.md",
+      "sha256": "c0c40c3f457c6369f433dec073db05351fd216d591b336c819f294b0e5d1e5a2",
+      "bytes": 10428
+    },
+    {
+      "path": "connections/llm_exports/genes/LMNA.md",
+      "sha256": "685b755cb0441741fbb702d3499262ae44e985dee150839256f16d707db9edb5",
+      "bytes": 9299
+    },
+    {
+      "path": "connections/llm_exports/genes/NAMPT.md",
+      "sha256": "894456c80230f02f8d5060aeecb07aa05c21a00bb607ea2b187a779a5cef6b59",
+      "bytes": 10048
+    },
+    {
+      "path": "connections/llm_exports/genes/ODC1.md",
+      "sha256": "a71127188e2d6fd53b4f113a1a772bd59ffa27ff5ea5edf336d38664b97b2504",
+      "bytes": 10626
+    },
+    {
+      "path": "connections/llm_exports/genes/ORAI1.md",
+      "sha256": "33c3e7d0246d065fca56bedc3694eb1c00cabcf23c8a591905c4ed4e0dff93f4",
+      "bytes": 9060
+    },
+    {
+      "path": "connections/llm_exports/genes/PDCD1.md",
+      "sha256": "5eae6446a520430e44a0966f1712ca2c945fe9ce79b00b7d86eb2cec0694d9da",
+      "bytes": 11245
+    },
+    {
+      "path": "connections/llm_exports/genes/SARM1.md",
+      "sha256": "fcd75b00b99b9c98ec9f8e4c6a9ca86b9571685e6c1b7af2c8fb0ce86d8a3765",
+      "bytes": 8723
+    },
+    {
+      "path": "connections/llm_exports/genes/SIRT5.md",
+      "sha256": "ff797c48a71708e41de32dcd34bae2a502227b9bd38855b3f1c93219e8430d48",
+      "bytes": 8409
+    },
+    {
+      "path": "connections/llm_exports/genes/SLC7A11.md",
+      "sha256": "559a24030c42b9d3b5e1bb13455294f2742fcfdae448f138f45c50a17e55ef8a",
+      "bytes": 10142
+    },
+    {
+      "path": "connections/llm_exports/genes/SRL.md",
+      "sha256": "a157eb6e2931e5bf373429f4c62b33891de592a84372f65caea639c8ec12d3bf",
+      "bytes": 8041
+    },
+    {
+      "path": "connections/llm_exports/json/programme_context_bundle.json",
+      "sha256": "a8f3e42328c8185923dfe01a105eeb8ec51b911fffb1438a2f80a73f7a715902",
+      "bytes": 86609
+    },
+    {
+      "path": "connections/llm_exports/pathways/AUTOPHAGY.md",
+      "sha256": "ac5570a8e9ec00eb812611cf88e640f1fed9373c31b628f80449925e012ca2b7",
+      "bytes": 7967
+    },
+    {
+      "path": "connections/llm_exports/pathways/CCT_TRIC.md",
+      "sha256": "ceaffcf245b2b965fd745eca9c6e67a38c2599c9856369f15bf683a858d0c87d",
+      "bytes": 5988
+    },
+    {
+      "path": "connections/llm_exports/pathways/DNA_REPAIR.md",
+      "sha256": "a0cd797897c0819a63ba1463ad228ffaff642438125ad1e8bb856a2f6e703c51",
+      "bytes": 6036
+    },
+    {
+      "path": "connections/llm_exports/pathways/NUCLEAR_LAMINA.md",
+      "sha256": "f2257de3be2226d895eaf33320ebad142990fe8f6996d917982da01a55940e25",
+      "bytes": 8753
+    },
+    {
+      "path": "connections/llm_exports/pathways/NUCLEAR_PORE.md",
+      "sha256": "2a12a3f0fcac9e1fc1ac56e210ecd0aac8e17b16f3509672c178d3c223664ead",
+      "bytes": 5724
+    },
+    {
+      "path": "connections/llm_exports/pathways/OXPHOS.md",
+      "sha256": "8fa29d9fe673c4b5f3f026960d9600c90726e5d0888f3536376b855d8afb9e04",
+      "bytes": 6091
+    },
+    {
+      "path": "connections/llm_exports/pathways/PROTEOSTASIS.md",
+      "sha256": "d42e55f846fc056a61c48a4a151dd0a113f722f07917b67c270cbaa2c236edfd",
+      "bytes": 5374
+    },
+    {
+      "path": "connections/llm_exports/pathways/QUIESCENCE.md",
+      "sha256": "c8fc523608605be7c56563736dc5d91268e23f5729de0b68fe33113327c440d4",
+      "bytes": 8151
+    },
+    {
+      "path": "connections/llm_exports/pathways/SENESCENCE.md",
+      "sha256": "bb66fb58d8a3bd98acd3f7345352bcccc9d0670b1e08d731c2fdc785340cfffb",
+      "bytes": 7456
+    },
+    {
+      "path": "connections/llm_exports/pathways/TPE_OLD.md",
+      "sha256": "f69ea87167682282ad149590041b459070005996f2b8a3ff73e87142890da9a2",
+      "bytes": 6613
+    },
+    {
+      "path": "connections/manifests/SHA256_MANIFEST.json",
+      "sha256": "9ca58b6195ba546d79d8db47d99ef5c1aafa5046e02b1069d94cc38769202ec1",
+      "bytes": 15547
+    },
+    {
+      "path": "connections/reports/CONNECTIONS_INDEX.md",
+      "sha256": "6edbfcb6bdf7a5c66a38c7c15b683cca15e7de49dbaa9ad5bbc9501d60783cdc",
+      "bytes": 17880
+    },
+    {
+      "path": "connections/reports/CONTRADICTION_REPORT.md",
+      "sha256": "54ec38af15bc1700a2cd11452b51f384bf3e848372f24b6beb8026c36e2b9049",
+      "bytes": 21546
+    },
+    {
+      "path": "connections/reports/EVIDENCE_GAPS.md",
+      "sha256": "88c88dfcf74790dd9e03cf7fbcfebfcd0cc20f9ecc08bfdea3e09aa0d4339f66",
+      "bytes": 4110
+    },
+    {
+      "path": "connections/reports/KNOWLEDGE_GRAPH_SUMMARY.md",
+      "sha256": "fb75e76a036f37494c92d2f0cf6412e4ec1e7453da197c3ca69171dc2fca26f1",
+      "bytes": 208
+    },
+    {
+      "path": "connections/reports/MASTER_SYNTHESIS.md",
+      "sha256": "40061b8560813dd419c993c8008bfec96e989d9adbd07e41b40ffb95e3badc17",
+      "bytes": 3531
+    },
+    {
+      "path": "connections/reports/NOVEL_INSIGHTS.md",
+      "sha256": "87fe4d5f3acbd2a67f13d02746f57460efc14a1bc2b5bd9608e764012d572e96",
+      "bytes": 2632
+    },
+    {
+      "path": "connections/reports/RESEARCH_PRIORITIES.md",
+      "sha256": "22571249d47dc1bebf41856c201dedf97e4ac7776d7b2b604323cef9b2e4dabe",
+      "bytes": 8840
+    },
+    {
+      "path": "connections/reports/genes/ATP2A2.md",
+      "sha256": "45acac0d83de4ea7921e830892129b8adb1a0a5f8b81e3850d6245c1f29456b2",
+      "bytes": 5715
+    },
+    {
+      "path": "connections/reports/genes/BARD1.md",
+      "sha256": "481d76e8517d5890ffc57d086c08326549417fe3312aefa165191b17fb3e77a9",
+      "bytes": 6019
+    },
+    {
+      "path": "connections/reports/genes/BRCA1.md",
+      "sha256": "7181dbb35122e94f876c30817c04de1754175797643a06154a852190ab9346d3",
+      "bytes": 5297
+    },
+    {
+      "path": "connections/reports/genes/CD40.md",
+      "sha256": "b7b1ace8b283ec83194551b441b205f21c7b6d0cf5a7f56d121d19bbcd6a08e7",
+      "bytes": 4670
+    },
+    {
+      "path": "connections/reports/genes/EIF5A.md",
+      "sha256": "28586ab0b42808cf29e26244d304a2ac8b122bc6c2046d3bc2e1393e98c9f207",
+      "bytes": 5847
+    },
+    {
+      "path": "connections/reports/genes/HDAC1.md",
+      "sha256": "d297b21c05665eb685a09aafd27a4314dcec08817333c91a11b0a3f672d81eca",
+      "bytes": 6453
+    },
+    {
+      "path": "connections/reports/genes/IL7R.md",
+      "sha256": "2b4d57d732634c888cd583535bf7a274a223b12a3d71f8a5bdb7fdc1fa5c5dbe",
+      "bytes": 6654
+    },
+    {
+      "path": "connections/reports/genes/NAMPT.md",
+      "sha256": "212b0aa3d8d3fdd68e0dd09b0402dd8e20d3acbc622cdb680dc304b577a84f43",
+      "bytes": 6542
+    },
+    {
+      "path": "connections/reports/genes/ODC1.md",
+      "sha256": "0c888124f99f18697f6450de55d237b43e1a8f9465e71dee058b796206f2546b",
+      "bytes": 6588
+    },
+    {
+      "path": "connections/reports/genes/ORAI1.md",
+      "sha256": "d6e7916ef2eac2d75a040d7fead00db9bea4419062b7a223354bb5a049f1ff13",
+      "bytes": 5108
+    },
+    {
+      "path": "connections/reports/genes/SARM1.md",
+      "sha256": "3bea8ea898a24aaefc64c81e7db5378b6bf608f34bef1ec5680f5033839e2f98",
+      "bytes": 5268
+    },
+    {
+      "path": "connections/reports/genes/SIRT5.md",
+      "sha256": "538a29f4fc99ecea8d72cf9b28e3f603b7b8600b0306937d33d328f52d62bf7c",
+      "bytes": 5171
+    },
+    {
+      "path": "connections/reports/genes/SLC7A11.md",
+      "sha256": "4315c0c3dc2ca1c4f636081d3d0690b92dd574f9b57ebb93d7eb26ca7a4d882f",
+      "bytes": 6131
+    },
+    {
+      "path": "connections/reports/genes/SRL.md",
+      "sha256": "7c34a9ec023c6577ecbd873bb20d8b791c213f8f2e914f0d54188a385079f0b6",
+      "bytes": 5157
+    },
+    {
+      "path": "connections/reports/pathways/AUTOPHAGY.md",
+      "sha256": "ccee651193eabc617b30e21ee177f1c6654e71831d5fe1b3cbd93b2b9950f3b6",
+      "bytes": 6224
+    },
+    {
+      "path": "connections/reports/pathways/CCT_TRIC.md",
+      "sha256": "7776b071e970a5cc36725eda31143d63fa688389967139de50a554c967be1398",
+      "bytes": 5020
+    },
+    {
+      "path": "connections/reports/pathways/DNA_REPAIR.md",
+      "sha256": "100682ade7d4ebc523a0d4125d96d5b7e2ece6cb447b53346900fa4311206789",
+      "bytes": 5219
+    },
+    {
+      "path": "connections/reports/pathways/NUCLEAR_LAMINA.md",
+      "sha256": "85b80f5b4b7df17eb0cb20f9fbdde860d09b9669250142b89f2f5e84e1d4c359",
+      "bytes": 7270
+    },
+    {
+      "path": "connections/reports/pathways/OXPHOS.md",
+      "sha256": "d3c8fcae238c55ea392cc68d337e9f01d4d490d85fd3f4f90de03b910f34ab26",
+      "bytes": 5131
+    },
+    {
+      "path": "connections/reports/pathways/PROTEOSTASIS.md",
+      "sha256": "ffbc90969b8b8efd42e0c6ba69d151f971caafc6b059a3531dbaa6321842a4c0",
+      "bytes": 4447
+    },
+    {
+      "path": "connections/reports/pathways/QUIESCENCE.md",
+      "sha256": "90f031b89eb94984661ed2bd50dd9006656b185f7c74d80660e8b9e3b4ec3c4e",
+      "bytes": 6167
+    },
+    {
+      "path": "connections/reports/pathways/SENESCENCE.md",
+      "sha256": "d900983b96f2ba0112201484100284095c1c80b332f990b8c8b91acc600c76bc",
+      "bytes": 6060
+    },
+    {
+      "path": "connections/reports/pathways/TPE_OLD.md",
+      "sha256": "d21ff9187a220fe3c8bf74c75d0f26bb80d588426bd72c4e8e7393aef2fee99b",
+      "bytes": 5353
+    },
+    {
+      "path": "connections/research/EXECUTIVE_RESEARCH_AGENDA.md",
+      "sha256": "c212c3da686a3427726ed388bbe3049c1db5dd5e0ca681b3e11dd2ddf413e30b",
+      "bytes": 1875
+    },
+    {
+      "path": "integration/enter_ec.lock.json",
+      "sha256": "cf6240ec65e2d4bc957edad783b65474acb4696a45c23b7000e7afe91b12d430",
+      "bytes": 33885
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "e3863026212ac41f89827696af301030c6d07e2385aa0bdb8dafd85263a65f5f",
+      "bytes": 1073
+    },
+    {
+      "path": "results/grader/GRADING_MASTER_REPORT.md",
+      "sha256": "d2ac9d49dcd9e07c1e8dd24e18a931899a1e001d00c4b312cf2926672247e2e4",
+      "bytes": 125747
+    },
+    {
+      "path": "results/grader/SHA256_MANIFEST.json",
+      "sha256": "ea09588c48c064802f1bcd1c005f32cdf641dd8a221d5d08eaaf1ea691d3dcb3",
+      "bytes": 33452
+    },
+    {
+      "path": "results/grader/atlas_v9_target_grades_29.json",
+      "sha256": "2c3595dc2c3053afc9dcc3d917bcc3fb9608b7a7df3acbde05bf5fbc8a86d0b5",
+      "bytes": 30089
+    },
+    {
+      "path": "results/grader/conjecture_hypothesis_grades_342.json",
+      "sha256": "5612b6b2260285f07c9d17da5d92180d29cb400d92e8cd1b6ef063393bd82c04",
+      "bytes": 274779
+    },
+    {
+      "path": "results/grader/legacy_drift_audit.csv",
+      "sha256": "39bf332543459baa9eb6210af01066b6856ba79270208172e5d2bbe6e0a8b2f7",
+      "bytes": 150757
+    },
+    {
+      "path": "results/grader/legacy_drift_audit.json",
+      "sha256": "6e8f7a52c0292d37a30faf045204cfb4d5aa2155765b1d39878c12c58f5546bc",
+      "bytes": 176184
+    },
+    {
+      "path": "results/grader/new_suites_1482_findings.json",
+      "sha256": "ef50411dff5e2b3c171ce026857251430871213557621de89732c80c488da2ae",
+      "bytes": 1434277
+    },
+    {
+      "path": "results/rNutr/ENTER_SHA256_MANIFEST.json",
+      "sha256": "c70ebc16407d882c408a72c4ebdad87b2196aec31035d20333e49b41faae7689",
+      "bytes": 365187
+    },
+    {
+      "path": "results/rNutr/SHA256_MANIFEST_rNutr.json",
+      "sha256": "c70ebc16407d882c408a72c4ebdad87b2196aec31035d20333e49b41faae7689",
+      "bytes": 365187
+    },
+    {
+      "path": "results/rNutr/SHA256_MANIFEST_rNutr_R2.json",
+      "sha256": "c70ebc16407d882c408a72c4ebdad87b2196aec31035d20333e49b41faae7689",
+      "bytes": 365187
+    },
+    {
+      "path": "results/rNutr/rNutr_enter_connections_claims.jsonl",
+      "sha256": "d1f660ef0773c024e3c2278d12480a08e66bf8539b985fe02f60451d167db211",
+      "bytes": 336700
+    },
+    {
+      "path": "src/enter_conjectures/__init__.py",
+      "sha256": "c86e450be4762b6ba088c530a880a16a030d9280b4b41698e3e138e8f6baad42",
+      "bytes": 1900
+    },
+    {
+      "path": "src/enter_conjectures/suite_rnutr/__init__.py",
+      "sha256": "7d797a549d30524bbd58eb457964adcbcf4fb84fb55b56f2fd8af27396da53c1",
+      "bytes": 2496
+    },
+    {
+      "path": "src/enter_conjectures_grader/__init__.py",
+      "sha256": "d084d1a02e5978f10cf5dd4b8c8cf96455af8af00a29a8d6928b35963ad94275",
+      "bytes": 1261
+    },
+    {
+      "path": "src/enter_conjectures_grader/atlas_adjudicator.py",
+      "sha256": "26510c2f0534568f4383240750e24cef7670553280c7d73052d7c48ab787f709",
+      "bytes": 238526
+    },
+    {
+      "path": "src/enter_conjectures_grader/extractors.py",
+      "sha256": "66dafb80731bf3217a479df2708c93ac7cdb5ef68a4de2072aed941a7c04d493",
+      "bytes": 433393
+    },
+    {
+      "path": "studies/rNutr_run_suite.py",
+      "sha256": "f798228a2e7ff4328e63a3e468648c4327b77c1b1459331e0bc869516271ef50",
+      "bytes": 1179
+    },
+    {
+      "path": "tests/EMOL01/test_emol01_suite.py",
+      "sha256": "a819913e305c141ff44be0f3bf356e3d8c652bc8dda88cfcbad76673a1e94283",
+      "bytes": 4783
+    },
+    {
+      "path": "tests/rDrugN/test_rdrugn_w4_suite.py",
+      "sha256": "02a47aa2feb227bd734b85b348e1cc415f0788d805c533200653598baf7bed68",
+      "bytes": 4127
+    },
+    {
+      "path": "tests/rHMed/test_rhmed_w3_unified_300_suite.py",
+      "sha256": "ec5f80e4809469b8c922b2b7e1bdd524060e9d66aff5978b1b61ce5bcd3c9a8f",
+      "bytes": 5586
+    },
+    {
+      "path": "tests/test_enter_connections_integrated.py",
+      "sha256": "9f96446d72f3b65fa535a0d053626d7a88d55f56c095f2634d9c446c8f805fa4",
+      "bytes": 7735
+    },
+    {
+      "path": "tests/test_suite_109f.py",
+      "sha256": "f74c25b70df431f42ee43fdaf72d514a0ec6b5537ed5959eaf1f491344f1be6b",
+      "bytes": 7831
+    },
+    {
+      "path": "tests/test_suite_conn01b_r2.py",
+      "sha256": "08c06ec674a88af066c6645466cd5d90207359b6a7dbea274c2992190061bda2",
+      "bytes": 8385
+    },
+    {
+      "path": "tests/test_suite_conn01c.py",
+      "sha256": "e4739fa7dc133caef79dcf9f6366a9296de5027001792323f2b25cb5c0217ab5",
+      "bytes": 8203
+    },
+    {
+      "path": "tests/test_suite_conn07a.py",
+      "sha256": "acc7075daba4e3ecf40f02d2df5799c3f874657198944535af3ac7cc4661f791",
+      "bytes": 8678
+    },
+    {
+      "path": "tests/test_suite_rbh.py",
+      "sha256": "4914dcab73a32d12a62a048439f5c8cbed5081e6f83cbc5de5023be37202ed19",
+      "bytes": 5483
+    },
+    {
+      "path": "tests/test_suite_rdrugn.py",
+      "sha256": "982cfaf6dca2f8aa2f158b64f73daa3bcf2381fbd3c664702f1af4c6bedc1e02",
+      "bytes": 7891
+    },
+    {
+      "path": "tests/test_suite_rev001e.py",
+      "sha256": "6485f188ac6439127c29c67139456a5baeee8faa5fe4e56fec7351b7f2ddf89e",
+      "bytes": 8697
+    },
+    {
+      "path": "tests/test_suite_rev002c.py",
+      "sha256": "e5cb418f9e626fb7b7d918ab52e7176c302eaa4dbe2bab7e12dd80eaf16bd53e",
+      "bytes": 7656
+    },
+    {
+      "path": "tests/test_suite_rherbs.py",
+      "sha256": "b54b0d339c3812b9c802ef3da80847008be855cec468e8e8f88879b2dacc3920",
+      "bytes": 2568
+    },
+    {
+      "path": "tests/test_suite_rhmed.py",
+      "sha256": "87d4782c129428cd4b64e325ff1b98b453ca6777c15d223bc139faa21368b3d6",
+      "bytes": 2730
+    },
+    {
+      "path": "tests/test_suite_rnutr.py",
+      "sha256": "3c6eeaee1e3150d2665e644631268f074d7ec9cc83a6654ddda7160a5e34a3e5",
+      "bytes": 4763
+    },
+    {
+      "path": "tests/test_suite_ronc.py",
+      "sha256": "1ee01a71ecb38755356b2065cf4df04a915fc38b2c7f0e93b55c0f4bb266ea9e",
+      "bytes": 5193
+    },
+    {
+      "path": "tests/test_suite_rsup.py",
+      "sha256": "08ac0f7c617609cfb4ef9026f9f64d351fe18d748514e4423412686acd2c76aa",
+      "bytes": 7872
+    }
+  ],
+  "removed": []
+}

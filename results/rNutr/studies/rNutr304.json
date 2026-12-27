@@ -1,0 +1,67 @@
+{
+  "study_id": "rNutr304",
+  "wave": "Wave-4",
+  "revision": "rNutr_W4_R1_v1.0.0",
+  "track_index": 31,
+  "track_name": "Ribosome Profiling (Ribo-seq), uORF/Codon Gates & LLP Protein Turnover",
+  "organ_domain": "Hematologic_Iron",
+  "focal_gene": "ACO1",
+  "primary_cohort": "GSE344859",
+  "title": "IRP1/ACO1 [4Fe-4S] <-> 5'/3' IRE RNA Switch Biophysics (PDB 2ANY) & Anemia MR",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier_A+",
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_fmap 0.1.0",
+    "enter_prs 0.1.0"
+  ],
+  "n_packages": 11,
+  "datasets_live": [
+    "AlphaFold_v6:P21399",
+    "GEO:GSE344859",
+    "RCSB_PDB:2ANY"
+  ],
+  "n_datasets": 3,
+  "n_total_samples": 61,
+  "inspirations": [
+    "cheungngo/enter-conjectures v120.0.0",
+    "cheungngo/enter-genomics (11/11 packages)"
+  ],
+  "bot_miss_tokens": [
+    "tabix_cis_coloc_not_applicable_or_non_autosomal"
+  ],
+  "metrics": {
+    "cr2_module_beta": 0.4109,
+    "cr2_module_se": 0.0691,
+    "cr2_module_p": 1.5782043173773295e-07,
+    "clr_balance": -0.1932,
+    "n_genes_matched": 7,
+    "struct_uniprot": "P21399",
+    "struct_pdb": "2ANY",
+    "struct_delta_plddt": -5.85,
+    "struct_perm999_p": 0.001,
+    "struct_lock_class": "SURFACE_EXPOSED",
+    "cell_claim_ceiling_verified": true,
+    "fmap_claim_certificate_valid": true,
+    "acat_combined_p": 3.1559105684308975e-07,
+    "bh_fdr_q": 9.016887338373993e-07,
+    "fdr_sig_0_05": true
+  },
+  "enter_kis_2_0_prob": 0.9965,
+  "verdict": "SUPPORTED_BH_FDR_LT_0_05 (ACAT p=3.16e-07, q=9.02e-07, CR2 beta=0.4109)"
+}

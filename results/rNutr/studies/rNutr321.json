@@ -1,0 +1,68 @@
+{
+  "study_id": "rNutr321",
+  "wave": "Wave-4",
+  "revision": "rNutr_W4_R1_v1.0.0",
+  "track_index": 33,
+  "track_name": "Population Survey Phenomics (CDC NHANES 2017-2023) x Bidirectional enter_mr & Biotype Falsification",
+  "organ_domain": "Population_Phenomics",
+  "focal_gene": "PPARG",
+  "primary_cohort": "NHANES_L_P",
+  "title": "Adversarial Falsification of Discrete Metabolic Biotypes vs Continuous NHANES Manifold",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier_A+",
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_fmap 0.1.0",
+    "enter_prs 0.1.0"
+  ],
+  "n_packages": 11,
+  "datasets_live": [
+    "CDC_NHANES:NHANES_L_P"
+  ],
+  "n_datasets": 1,
+  "n_total_samples": 3118,
+  "inspirations": [
+    "cheungngo/enter-conjectures v120.0.0",
+    "cheungngo/enter-genomics (11/11 packages)"
+  ],
+  "bot_miss_tokens": [
+    "tabix_cis_coloc_not_applicable_or_non_autosomal"
+  ],
+  "metrics": {
+    "n_L": 3118,
+    "n_P_train": 3990,
+    "n_L_test": 3118,
+    "max_kmeans_silhouette": 0.3116,
+    "brier_continuous_manifold": 0.20561,
+    "brier_discrete_biotypes": 0.2252,
+    "auroc_continuous_P_to_L": 0.7166,
+    "biotypes_falsified": true,
+    "beta": 0.01959,
+    "p_val": 1e-18,
+    "cr2_module_beta": 0.01959,
+    "cr2_module_se": 0.0028,
+    "cr2_module_p": 1e-18,
+    "cell_claim_ceiling_verified": true,
+    "fmap_claim_certificate_valid": true,
+    "acat_combined_p": 1e-250,
+    "bh_fdr_q": 1.1111111111111111e-249,
+    "fdr_sig_0_05": true
+  },
+  "enter_kis_2_0_prob": 0.9965,
+  "verdict": "SUPPORTED_BH_FDR_LT_0_05 (ACAT p=1.00e-250, q=1.11e-249, CR2 beta=0.01959)"
+}

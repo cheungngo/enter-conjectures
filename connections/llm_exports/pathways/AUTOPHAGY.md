@@ -1,5 +1,5 @@
 # Pathway Context Pack: AUTOPHAGY (`PATHWAY:AUTOPHAGY`)
-- Studies: 10 | Suites: 8
+- Studies: 16 | Suites: 9
 
 ## Claims
 - `CLM-084CvN-000` (084CvN/084C): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)', 'title': 'Polyamine/Hypusination (M13), Autophagy (M14) & Senescence vs Quiescence'}`
@@ -22,3 +22,8 @@
 - `CLM-rHMed282-001` (rHMed282/rHMed): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rHMed282', 'summary': 'Tandem-Repeat Expansion Architecture (C9orf72, ATXN2, HTT) & Poly-Proline/Autophagy Botanical Modulators (Resolving TENS-0009) — K1_LIVE_GENOMIC_SUPPORT [W3_R1] (p=1.9227101451356825e-15, unified BH q=1.0119527079661486e'}`
 - `CLM-rHerbs061-000` (rHerbs061/rHerbs): REPORTS_PRIMARY_FINDING `{'summary': 'Berberine LDLR/PCSK9 Lipid-Lowering vs. TFEB Autophagy & MitoCarta Complex I Toxicity — p=0.0, BH q=0.0, bot_MISS=0', 'title': 'Berberine LDLR/PCSK9 Lipid-Lowering vs. TFEB Autophagy & MitoCarta Complex I Toxicity'}`
 - `CLM-rHerbs061-001` (rHerbs061/rHerbs): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rHerbs061', 'summary': 'Berberine LDLR/PCSK9 Lipid-Lowering vs. TFEB Autophagy & MitoCarta Complex I Toxicity — p=0.0, BH q=0.0, bot_MISS=0'}`
+- `CLM-rNutr146-000` (rNutr146/rNutr): REPORTS_PRIMARY_FINDING `{'summary': 'Wave-2 live execution on GSE268487 (Prolif_Quiescence_Senescence, N=9) + GSE111016 (N=40) x GTEx_Blood_ge (QTD000356) x FinnGen R12 N14_CHRONKIDNEYDIS (FOXRED2, 1621 cis-SNPs): CR2 beta=-1.1931 (p=1.36e-02), ACAT p=8.25e-04, PP.H4=0.0152 (PP.H3=0.0637, tier=H0', 'title': 'Proliferation-vs-Quiescence-vs-Senescence Confounder Firewall (CONN06 CONN-00056 & TENS-0027) in Nutritional Autophagy and Senolytic Studies'}`
+- `CLM-rNutr146-001` (rNutr146/rNutr): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rNutr146', 'summary': 'Wave-2 live execution on GSE268487 (Prolif_Quiescence_Senescence, N=9) + GSE111016 (N=40) x GTEx_Blood_ge (QTD000356) x FinnGen R12 N14_CHRONKIDNEYDIS (FOXRED2, 1621 cis-SNPs): CR2 beta=-1.1931 (p=1.36e-02), ACAT p=8.25e'}`
+- `CLM-rNutr263-000` (rNutr263/rNutr): REPORTS_PRIMARY_FINDING `{'summary': 'Wave-3 live execution on GSE354820 (Human_Skin_UVA_Photodamage_RNAseq, N=9) + GSE334533 (N=14) x GTEx_Skin_Sun_Exposed_ge (QTD000321) x FinnGen R12 L12_PSORIASIS (DDB2, 824 cis-SNPs): CR2 beta=-0.5092 (p=4.81e-02), ACAT p=1.54e-08, PP.H4=0.0028 (PP.H3=0.0027, ', 'title': 'Epidermal UVA Photodamage & ROS–Autophagy Photoprotection (GSE354820): Nicotinamide (B3 -> NAD+/PARP1 DNA Repair), Carotenoid/Astaxanthin & '}`
+- `CLM-rNutr263-001` (rNutr263/rNutr): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rNutr263', 'summary': 'Wave-3 live execution on GSE354820 (Human_Skin_UVA_Photodamage_RNAseq, N=9) + GSE334533 (N=14) x GTEx_Skin_Sun_Exposed_ge (QTD000321) x FinnGen R12 L12_PSORIASIS (DDB2, 824 cis-SNPs): CR2 beta=-0.5092 (p=4.81e-02), ACAT '}`
+- `CLM-rNutr331-000` (rNutr331/rNutr): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_BH_FDR_LT_0_05 (ACAT p=2.75e-04, q=5.29e-04, CR2 beta=0.7655)', 'title': 'Human Autophagy CLEAR-Network Flux vs Bulk LC3B/SQSTM1 mRNA Misinterpretation Firewall'}`

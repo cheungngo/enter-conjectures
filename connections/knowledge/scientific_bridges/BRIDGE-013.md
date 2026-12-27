@@ -1,18 +1,19 @@
-# BRIDGE-013: Data-Driven Bridge (LINK-01): Shared gene SLC1A3 converges across 5 suites (5 studies)
+# BRIDGE-013: Data-Driven Bridge (LINK-20): Atlas v9 target NUP153 (tier UNKNOWN) triangulated across 6 studies
 
-- **Source Connection:** `CONN-00045` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00528` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.2` | **Priority Score:** `79.55`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SLC1A3 across 5 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:NUP153 across 6 suites.
 
 ## Supporting Studies
-- `082AvD` (082A)
-- `102BvBp2` (102B)
-- `113CvAG` (113C)
-- `rHMed008` (rHMed)
-- `rNutr088` (rNutr)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN05vD` (CONN05)
+- `rBH058` (rBH)
+- `rDrugN049` (rDrugN)
+- `rNutr149` (rNutr)
+- `rOnc025` (rOnc)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

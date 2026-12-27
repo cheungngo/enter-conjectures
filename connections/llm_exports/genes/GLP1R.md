@@ -1,5 +1,5 @@
 # Gene Context Pack: GLP1R (`GENE:GLP1R`)
-- Studies: 26 | Suites: 11
+- Studies: 33 | Suites: 11
 
 ## Claims
 - `CLM-CONN02BvD-000` (CONN02BvD/CONN02B): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN02B (CONN02BvD, ATP2A2-LMNA-SRL Cardiac Super-Cluster & Nuclear Envelope): SUPPORTED (bot_MISS=0)', 'title': 'Adjudicating TENS-0013 (GLP1R DIRECT_CONTRADICTION) in Chronic Human Pancreatic Islets (GSE164416) vs Acute MPS'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

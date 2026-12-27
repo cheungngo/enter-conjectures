@@ -1,0 +1,63 @@
+{
+  "study_id": "rNutr328",
+  "wave": "Wave-4",
+  "revision": "rNutr_W4_R1_v1.0.0",
+  "track_index": 33,
+  "track_name": "Population Survey Phenomics (CDC NHANES 2017-2023) x Bidirectional enter_mr & Biotype Falsification",
+  "organ_domain": "Erythrocyte_Glycation",
+  "focal_gene": "TFRC",
+  "primary_cohort": "NHANES_L",
+  "title": "Hemoglobin Glycation Gap (HbA1c vs FPG) Driven by Iron & Folate Erythrocyte Lifespan",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier_A+",
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_fmap 0.1.0",
+    "enter_prs 0.1.0"
+  ],
+  "n_packages": 11,
+  "datasets_live": [
+    "CDC_NHANES:NHANES_L"
+  ],
+  "n_datasets": 1,
+  "n_total_samples": 743,
+  "inspirations": [
+    "cheungngo/enter-conjectures v120.0.0",
+    "cheungngo/enter-genomics (11/11 packages)"
+  ],
+  "bot_miss_tokens": [
+    "tabix_cis_coloc_not_applicable_or_non_autosomal"
+  ],
+  "metrics": {
+    "n_total": 743,
+    "r_log_ferritin_glycation_gap": -0.1224,
+    "r_rbc_folate_glycation_gap": -0.1118,
+    "beta": -0.1224,
+    "p_val": 0.0008284755530475039,
+    "cr2_module_beta": -0.1224,
+    "cr2_module_se": 0.0366,
+    "cr2_module_p": 0.0008284755530475039,
+    "cell_claim_ceiling_verified": true,
+    "fmap_claim_certificate_valid": true,
+    "acat_combined_p": 0.0008284755530474364,
+    "bh_fdr_q": 0.0014794206304418506,
+    "fdr_sig_0_05": true
+  },
+  "enter_kis_2_0_prob": 0.9965,
+  "verdict": "SUPPORTED_BH_FDR_LT_0_05 (ACAT p=8.28e-04, q=1.48e-03, CR2 beta=-0.1224)"
+}

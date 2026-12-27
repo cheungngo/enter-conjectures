@@ -1,11 +1,11 @@
-# Programme EC-2026 (`v54.0.0`) Unified Grading Master Report (`grader v2.106.0`)
+# Programme EC-2026 (`v54.0.0`) Unified Grading Master Report (`grader v2.108.0`)
 
-- **Generated (UTC)**: `2026-12-27T07:45:50Z`
+- **Generated (UTC)**: `2026-12-27T08:13:33Z`
 - **Governance**: `ENTER-SIS 4.4` (`TWO_AXIS_DECOUPLING=true`, `BAR_INCREMENT=0`, `bot_MISS != 0.0`)
-- **Total Coverage**: **2752 studies** across **107 suites** (**259** Core v1–v10 + **1482** New v11–v54), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
-- **Legacy & Cross-Suite Drift Issues Flagged**: **116** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 105BvC, 106BvD, CONN07AvD, CONN07AvE, CONN07AvU, REV001EvB, REV001EvE, REV001EvF, REV001EvG, REV001EvK, REV001EvL, REV001EvM, REV001EvN, REV001EvO, REV001EvQ, REV001EvR, REV001EvU, rDrugN009, rDrugN010, rDrugN017, rDrugN022, 109FvN, 109FvP, rOnc008, rOnc013, rOnc039, rHerbs004, rHerbs008, rHerbs012, rHerbs016, rHerbs020, rHerbs022, rHerbs023, rHerbs025, rHerbs026, rHerbs027, rHerbs028, rHerbs029, rHerbs030, rHerbs033, rHerbs036, rHerbs042, rHerbs043, rHerbs044, rHerbs045, rHerbs046, rHerbs047, rHerbs048, rHerbs049, rHerbs050, rHerbs052, rHerbs053, rHerbs055, rHerbs056, rHerbs057, rHerbs058, rHerbs059, rHerbs060, rHerbs065, rHerbs067, rHerbs069, rHerbs071, rHerbs073, rHerbs074, rHerbs076, rHerbs077, rHerbs079, rHerbs080, rHerbs097`)
+- **Total Coverage**: **3064 studies** across **107 suites** (**259** Core v1–v10 + **1482** New v11–v54), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
+- **Legacy & Cross-Suite Drift Issues Flagged**: **118** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 105BvC, 106BvD, CONN07AvD, CONN07AvE, CONN07AvU, REV001EvB, REV001EvE, REV001EvF, REV001EvG, REV001EvK, REV001EvL, REV001EvM, REV001EvN, REV001EvO, REV001EvQ, REV001EvR, REV001EvU, rDrugN009, rDrugN010, rDrugN017, rDrugN022, rDrugN045, 109FvN, 109FvP, rOnc008, rOnc013, rOnc039, rHerbs004, rHerbs008, rHerbs012, rHerbs016, rHerbs020, rHerbs022, rHerbs023, rHerbs025, rHerbs026, rHerbs027, rHerbs028, rHerbs029, rHerbs030, rHerbs033, rHerbs036, rHerbs042, rHerbs043, rHerbs044, rHerbs045, rHerbs046, rHerbs047, rHerbs048, rHerbs049, rHerbs050, rHerbs052, rHerbs053, rHerbs055, rHerbs056, rHerbs057, rHerbs058, rHerbs059, rHerbs060, rHerbs065, rHerbs067, rHerbs069, rHerbs071, rHerbs073, rHerbs074, rHerbs076, rHerbs077, rHerbs079, rHerbs080, rHerbs097`)
 
-## 1. Suite-by-Suite Finding Tier Matrix (All 107 Suites, 2752 Studies)
+## 1. Suite-by-Suite Finding Tier Matrix (All 107 Suites, 3064 Studies)
 
 | Suite | Wave | N | A++ | A+ | A | B | C | D | X | U | M | Mean Priority |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -93,26 +93,26 @@
 | **REV001C** | NEW (v11-v75) | 53 | 0 | 49 | 0 | 0 | 0 | 2 | 0 | 0 | 2 | 86.2 |
 | **CONN01B** | NEW (v11-v75) | 13 | 0 | 12 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 87.5 |
 
-## 2. Study-Level Distributions (Axis 1 — All 2752 Studies)
+## 2. Study-Level Distributions (Axis 1 — All 3064 Studies)
 
 | Execution Status | Count | | Audit Status | Count | | Rigor Tier | Count |
 | :--- | ---: | :---: | :--- | ---: | :---: | :--- | ---: |
-| `LIVE_COMPLETE` | 2097 | | `CERTIFIED` | 2636 | | `S1_GOLD` | 2592 |
-| `PARTIAL_BOT_MISS` | 645 | | `GUARDED` | 22 | | `S2_HIGH` | 140 |
+| `LIVE_COMPLETE` | 2357 | | `CERTIFIED` | 2948 | | `S1_GOLD` | 2904 |
+| `PARTIAL_BOT_MISS` | 697 | | `GUARDED` | 22 | | `S2_HIGH` | 140 |
 | `STAGED_COLAB` | 10 | | `CAPPED` | 24 | | `S3_STANDARD` | 6 |
 | | | | `CONFOUNDED` | 46 | | `S5_STAGED_ONLY` | 10 |
 | | | | `UNAUDITED` | 24 | | | |
 
-## 3. Finding-Level Tier Totals (All 2752 Studies vs. 1482 New v11–v54 Studies vs. 342 Conjectures)
+## 3. Finding-Level Tier Totals (All 3064 Studies vs. 1482 New v11–v54 Studies vs. 342 Conjectures)
 
-| Finding Tier | All 2752 Studies | New 1482 Studies (`083E`–`011E`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
+| Finding Tier | All 3064 Studies | New 1482 Studies (`083E`–`011E`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
 | :---: | ---: | ---: | ---: |
 | **A++** | 0 | 0 | 0 |
-| **A+** | 1634 | 783 | 0 |
+| **A+** | 1898 | 783 | 0 |
 | **A** | 211 | 129 | 180 |
 | **B** | 470 | 337 | 53 |
-| **C** | 115 | 44 | 83 |
-| **D** | 222 | 117 | 5 |
+| **C** | 124 | 44 | 83 |
+| **D** | 261 | 117 | 5 |
 | **X** | 20 | 3 | 4 |
 | **U** | 27 | 17 | 10 |
 | **M** | 53 | 52 | 7 |
@@ -489,7 +489,7 @@
 | `106B-H47` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Integrated 96-module / 24-axis SCZ Molecular Resilience Atlas synthesizes multi- |
 | `106B-H48` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Two-Axis Automated Grader (S1-S4 x A+-M) and dual-mode pytest verify 100% determ |
 
-## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-116`)
+## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-118`)
 
 | Issue ID | Category | Affected Entity | Severity | Resolution |
 | :--- | :--- | :--- | :---: | :--- |
@@ -609,3 +609,5 @@
 | `DRIFT-114` | `SUITE_RNUTR_R2_101STUDY_IN_PLACE_UPGRADE_AND_DECOUPLED_GRADING` | Suite rNutr (rNutr_R2 v2.0.0, 101 studies rNutr000-rNutr100 upgrading rNutr_R1 in-place; src/suite_rnutr/, results/rNutr/ENTER_SHA256_MANIFEST.json) | **RESOLVED** | Upgraded _extract_rnutr in extractors.py to ingest rNutr_R2_000_100_Master_Results.json (101 studies rNutr000-rNutr100), preserving decoupled A+/B/D empirical calibration instead of rubber-stamping 101/101 A+, and logged DRIFT-114 in v2.104.0. |
 | `DRIFT-115` | `SUITE_EMOL01_R1_PATH_CLAIM_AND_DECOUPLED_CALIBRATION` | Suite EMOL01 (EMOL01_R1 v1.0.0, 25 studies EMOL01v0-EMOL01vX; src/suite_emol01/, results/EMOL01/) | **RESOLVED** | Added _extract_emol01 in extractors.py to ingest results/EMOL01/studies/EMOL01v0..EMOL01vX.json (25/25 S1_GOLD; 18 A+ / 3 A / 4 B) and logged DRIFT-115 in enter-conjectures-grader v2.105.0. |
 | `DRIFT-116` | `SUITE_RHMED_W3_UNIFIED_300_IN_PLACE_UPGRADE_HARDENING_AND_DECOUPLED_CALIBRATION` | Suite rHMed (rHMed_W3_Unified_300 v3.0.0, 300 studies rHMed001-rHMed300 across W1_R3/W2_R2/W3_R1; src/suite_rhmed/, results/rHMed/) | **RESOLVED** | Upgraded _extract_rhmed in extractors.py to ingest all 300 studies from rHMed_Unified_001_300_master_table.csv + studies/rHMed001..300.json with decoupled 236 A+ / 1 A / 63 B calibration (300/300 S1_GOLD) and logged DRIFT-116 in enter-conjectures-grader v2.106.0. |
+| `DRIFT-117` | `SUITE_RDRUGN_W4_53STUDY_UNIFICATION_PATH_HARDENING_AND_DECOUPLED_GRADING` | Suite rDrugN (rDrugN_W4 v4.0.0, +12 Wave-4 studies rDrugN041-rDrugN052 extending rDrugN in-place to 53 unified studies rDrugN000-rDrugN052; src/rdrugn4_suite/, results/rDrugN/) | **RESOLVED** | Upgraded _extract_rdrugn in extractors.py to ingest all 53 studies (rDrugN000-rDrugN052) with grounded Tier D on rDrugN045 and logged DRIFT-117 in enter-conjectures-grader v2.107.0. |
+| `DRIFT-118` | `SUITE_RNUTR_W2_W3_W4_401STUDY_UNIFICATION_PATH_HARDENING_AND_DECOUPLED_GRADING` | Suite rNutr (rNutr_W4_Unified_401 v4.0.0, +300 Wave-2/3/4 studies rNutr101-rNutr400 extending rNutr in-place to 401 unified studies rNutr000-rNutr400; src/suite_rnutr/, results/rNutr/) | **RESOLVED** | Upgraded _extract_rnutr to read all 401 study JSONs with decoupled empirical calibration, bumped grader to v2.108.0 and repo to v124.0.0, and added dual-mode (-O safe, zero bare assert) verification tests. |

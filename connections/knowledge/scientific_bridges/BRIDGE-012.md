@@ -1,23 +1,19 @@
-# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene ESR1 converges across 4 suites (10 studies)
+# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene NUP153 converges across 6 suites (6 studies)
 
-- **Source Connection:** `CONN-00016` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.58` | **Priority Score:** `75.25`
+- **Source Connection:** `CONN-00036` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.2` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ESR1 across 4 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:NUP153 across 6 suites.
 
 ## Supporting Studies
-- `111CvD` (111C)
-- `rHMed061` (rHMed)
-- `rHMed064` (rHMed)
-- `rHMed068` (rHMed)
-- `rHMed117` (rHMed)
-- `rHMed153` (rHMed)
-- `rHMed227` (rHMed)
-- `rHerbs051` (rHerbs)
-- `rHerbs056` (rHerbs)
-- `rNutr092` (rNutr)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN05vD` (CONN05)
+- `rBH058` (rBH)
+- `rDrugN049` (rDrugN)
+- `rNutr149` (rNutr)
+- `rOnc025` (rOnc)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

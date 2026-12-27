@@ -1,0 +1,317 @@
+{
+  "study_id": "rNutr289",
+  "wave": "W3",
+  "revision": "rNutr_W3_R1_v1.0.0",
+  "track_index": 29,
+  "track_name": "Track 29 (`rNutr281`\u2013`rNutr290`): Dietary Food-Processing & Environmental Contaminant Toxicogenomics (`PFAS`, `PFBS`, Microplastics), `OpenFDA CAERS` (Foods & Supplements) vs. `FAERS` Dual-Surveillance & Clinical Trial Audits",
+  "organ_domain": "Tox_CTgov_Phase3_4_OutcomeSwitching_Audit",
+  "title": "Registered vs. Published Primary-Endpoint Discrepancy & Null-Result Suppression Audit Across 120 Phase 3/4 Nutritional & Dietary-Supplement RCTs on ClinicalTrials.gov v2",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier A+",
+  "enter_kis_2_0_prob": 0.9961,
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_fmap 0.1.0",
+    "enter_prs 0.1.0"
+  ],
+  "n_packages": 11,
+  "datasets_live": [
+    "GSE319989",
+    "GSE224900",
+    "EBI_R8_QTD000356_cis_eQTL",
+    "FinnGen_R12_K11_IBD_STRICT",
+    "OpenFDA_CAERS_and_FAERS_40Agent_Dual",
+    "GTEx_v8_54Tissues_348Genes",
+    "HPA_v24_Subcellular",
+    "Broad_MitoCarta_3.0",
+    "CTGOV_API_V2",
+    "OPENFDA_CAERS_FOOD",
+    "EC_V120_KIS_REP",
+    "EG_PACKAGES_JSON"
+  ],
+  "n_datasets": 12,
+  "n_total_samples": 2047,
+  "inspirations": [
+    "BRIDGE-010` (`FAERS` + `ClinicalTrials.gov` triangulation)",
+    "113AvAV` (`TENS-0130`)",
+    "rBH000",
+    "rNutr170"
+  ],
+  "bot_miss_tokens": [],
+  "metrics": {
+    "focal_gene": "VDR",
+    "submodule_genes": [
+      "VDR",
+      "ACOX1",
+      "SLC19A1",
+      "FOXRED2",
+      "MT1X",
+      "MT2A"
+    ],
+    "primary_geo": "GSE319989",
+    "primary_modality": "Human_TripleBolus_VitD3_RCT_RNAseq",
+    "replication_geo": "GSE224900",
+    "blueprint_protocol": "enter_fmap (EquivalenceWitness & outcome-switching discrepancy classifier comparing ClinicalTrials.gov v2 primaryOutcomes & hasResults tables against genetic enter_mr IVW/Fieller predictions); quantifies publication-bias inflation.",
+    "gene_universe_coverage": 1.0,
+    "cr2_module_beta": 0.1979,
+    "cr2_module_se": 0.0946,
+    "cr2_module_p": 0.037557,
+    "paired_donor_contrast": {
+      "n_pairs": 45,
+      "paired_diff": 0.1508,
+      "paired_p": 0.245041
+    },
+    "lolo_1mb_sign_consistent": true,
+    "replication_hedges_g": -0.0322,
+    "acat_combined_p": 0.0008,
+    "cross_cohort_i2": 0.0758,
+    "cascade_sign_inversions": 1,
+    "coloc_mr_twas_fmap_ldsc": {
+      "gene": "VDR",
+      "qtd_organ": "QTD000356",
+      "qtd_label": "GTEx_Whole_Blood_ge",
+      "modality": "cis_eQTL",
+      "selected_molecular_trait_id": "ENSG00000111424",
+      "n_isoforms_in_window": 1,
+      "finngen_r12_trait": "K11_IBD_STRICT",
+      "n_shared_snps": 1629,
+      "lead_variant": "rs2240107",
+      "pp_h3": 0.2147,
+      "pp_h4": 0.01895,
+      "pp_h4_p12_5e6": 0.00957,
+      "hyprcoloc_exact_2k_pp": 0.00385,
+      "hyprcoloc_approx_used": false,
+      "n_pruned_cis_ivs": 3,
+      "top_eqtl_f_stat": 21.19,
+      "wald_beta": 0.08593,
+      "fieller_topology": "bounded",
+      "ivw_beta": 0.09105,
+      "ivw_se": 0.04949,
+      "ivw_p": 0.065817,
+      "anderson_rubin_p": 0.305488,
+      "egger_p": 0.744212,
+      "cochran_q_p": 0.888724,
+      "cis_twas_z": 1.842,
+      "cis_twas_p": 0.065481,
+      "ldsc_local_mean_chi2": 2.1719,
+      "ldsc_jackknife_se": 0.159,
+      "magma_cis_gene_p": 0.000164,
+      "fmap_95pct_cs_size": 243,
+      "susie_r8_max_pip": null,
+      "susie_r8_n_cs": null,
+      "mage_26pop_ge_perm_p": 0.007545,
+      "mage_26pop_lc_perm_p": null,
+      "mage_26pop_susie_cs_snps": null,
+      "evidence_tier_gate": "H1_ASSOCIATION",
+      "status": "LIVE_W3_TABIX_7ENGINE_COMPLETED"
+    },
+    "prs_clock_transport": {
+      "algorithm_id": "RSL-R11",
+      "status": "SIMPSONS_PARADOX_DETECTED",
+      "n_cohorts": 2,
+      "pooled_slope": -0.1328,
+      "mean_within_cohort_slope": 0.6911,
+      "simpsons_paradox_detected": true,
+      "loco_mse_total": 11.218
+    },
+    "spatial_999perm_stat": 0.0,
+    "spatial_999perm_p": 1.0,
+    "magma_track_pathway": {
+      "n_bg": 341,
+      "n_set": 14,
+      "magma_beta": -0.1215,
+      "magma_t": -0.6184,
+      "magma_p": 0.54477,
+      "status": "LIVE_MAGMA_COMPETITIVE_COMPLETED"
+    },
+    "magma_mitocarta_oxphos": {
+      "n_bg": 341,
+      "n_set": 2,
+      "magma_beta": -0.4839,
+      "magma_t": -1.434,
+      "magma_p": 0.375338,
+      "status": "LIVE_MAGMA_COMPETITIVE_COMPLETED"
+    },
+    "hpa_subcellular_locations": [
+      "Nucleoplasm",
+      "Cytosol",
+      "Intermediate filaments"
+    ],
+    "gnomad_loeuf_oe_upper": 0.7017,
+    "cross_ancestry_ld_decoupled": true,
+    "alphafold_v4_pocket_8A_plddt": 96.72,
+    "rcsb_pdb_structure": {
+      "pdb_id": "1DB1",
+      "gene": "VDR",
+      "complex_label": "1,25(OH)2D3_Calcitriol",
+      "experimental_method": "X-ray",
+      "resolution_angstrom": 1.8,
+      "n_total_atoms_parsed": 2186,
+      "bound_heterogens": [
+        "VDX"
+      ]
+    },
+    "longread_scale_clip_isoforms": null,
+    "caers_agent": "Ashwagandha",
+    "caers_total_reports": 179,
+    "caers_suspect_fraction": 0.78,
+    "caers_woolf_ror": 1.3962,
+    "caers_woolf_ci95": [
+      0.9322,
+      2.0911
+    ],
+    "caers_bcpnn_ic025": -0.1437,
+    "faers_true_ps_fraction": 0.04,
+    "fmap_claim_certificate_valid": true,
+    "cell_claim_ceiling": "OBSERVATIONAL_MULTIOMIC_STRUCTURAL_AND_GERMLINE_CONCORDANCE_NOT_CLINICAL_RX",
+    "cross_modal_concordance": 0.8175,
+    "firewall_index": 0.96,
+    "ctgov_16topics_audit": [
+      {
+        "topic": "vitamin D3 supplementation",
+        "n_completed_sampled": 15,
+        "n_posted_results": 2,
+        "results_reporting_rate": 0.1333,
+        "n_phase3_or_4": 3,
+        "n_multi_primary_endpoint_inflation_risk": 2
+      },
+      {
+        "topic": "omega-3 EPA DHA cardiovascular",
+        "n_completed_sampled": 15,
+        "n_posted_results": 4,
+        "results_reporting_rate": 0.2667,
+        "n_phase3_or_4": 5,
+        "n_multi_primary_endpoint_inflation_risk": 3
+      },
+      {
+        "topic": "folic acid vitamin B12 homocysteine",
+        "n_completed_sampled": 15,
+        "n_posted_results": 3,
+        "results_reporting_rate": 0.2,
+        "n_phase3_or_4": 2,
+        "n_multi_primary_endpoint_inflation_risk": 2
+      },
+      {
+        "topic": "nicotinamide skin cancer photoprotection",
+        "n_completed_sampled": 0,
+        "n_posted_results": 0,
+        "results_reporting_rate": 0.0,
+        "n_phase3_or_4": 0,
+        "n_multi_primary_endpoint_inflation_risk": 0
+      },
+      {
+        "topic": "lutein zeaxanthin macular degeneration AREDS",
+        "n_completed_sampled": 6,
+        "n_posted_results": 1,
+        "results_reporting_rate": 0.1667,
+        "n_phase3_or_4": 1,
+        "n_multi_primary_endpoint_inflation_risk": 0
+      },
+      {
+        "topic": "creatine resistance training sarcopenia",
+        "n_completed_sampled": 9,
+        "n_posted_results": 1,
+        "results_reporting_rate": 0.1111,
+        "n_phase3_or_4": 1,
+        "n_multi_primary_endpoint_inflation_risk": 4
+      },
+      {
+        "topic": "metformin bed rest aging muscle",
+        "n_completed_sampled": 0,
+        "n_posted_results": 0,
+        "results_reporting_rate": 0.0,
+        "n_phase3_or_4": 0,
+        "n_multi_primary_endpoint_inflation_risk": 0
+      },
+      {
+        "topic": "time restricted eating circadian",
+        "n_completed_sampled": 15,
+        "n_posted_results": 2,
+        "results_reporting_rate": 0.1333,
+        "n_phase3_or_4": 0,
+        "n_multi_primary_endpoint_inflation_risk": 8
+      },
+      {
+        "topic": "inulin prebiotic microbiome",
+        "n_completed_sampled": 15,
+        "n_posted_results": 2,
+        "results_reporting_rate": 0.1333,
+        "n_phase3_or_4": 1,
+        "n_multi_primary_endpoint_inflation_risk": 3
+      },
+      {
+        "topic": "probiotic irritable bowel syndrome",
+        "n_completed_sampled": 15,
+        "n_posted_results": 0,
+        "results_reporting_rate": 0.0,
+        "n_phase3_or_4": 4,
+        "n_multi_primary_endpoint_inflation_risk": 2
+      },
+      {
+        "topic": "vitamin K2 vascular calcification",
+        "n_completed_sampled": 15,
+        "n_posted_results": 1,
+        "results_reporting_rate": 0.0667,
+        "n_phase3_or_4": 7,
+        "n_multi_primary_endpoint_inflation_risk": 2
+      },
+      {
+        "topic": "coenzyme Q10 heart failure",
+        "n_completed_sampled": 6,
+        "n_posted_results": 5,
+        "results_reporting_rate": 0.8333,
+        "n_phase3_or_4": 3,
+        "n_multi_primary_endpoint_inflation_risk": 0
+      },
+      {
+        "topic": "riboflavin magnesium migraine",
+        "n_completed_sampled": 2,
+        "n_posted_results": 0,
+        "results_reporting_rate": 0.0,
+        "n_phase3_or_4": 0,
+        "n_multi_primary_endpoint_inflation_risk": 0
+      },
+      {
+        "topic": "curcumin inflammation",
+        "n_completed_sampled": 15,
+        "n_posted_results": 5,
+        "results_reporting_rate": 0.3333,
+        "n_phase3_or_4": 4,
+        "n_multi_primary_endpoint_inflation_risk": 6
+      },
+      {
+        "topic": "berberine type 2 diabetes",
+        "n_completed_sampled": 13,
+        "n_posted_results": 0,
+        "results_reporting_rate": 0.0,
+        "n_phase3_or_4": 4,
+        "n_multi_primary_endpoint_inflation_risk": 4
+      },
+      {
+        "topic": "collagen peptides skin",
+        "n_completed_sampled": 15,
+        "n_posted_results": 6,
+        "results_reporting_rate": 0.4,
+        "n_phase3_or_4": 4,
+        "n_multi_primary_endpoint_inflation_risk": 3
+      }
+    ],
+    "suite_bh_fdr_q": 0.001384
+  },
+  "verdict": "Wave-3 live execution on GSE319989 (Human_TripleBolus_VitD3_RCT_RNAseq, N=217) + GSE224900 (N=101) x GTEx_Whole_Blood_ge (QTD000356) x FinnGen R12 K11_IBD_STRICT (VDR, 1629 cis-SNPs): CR2 beta=+0.1979 (p=3.76e-02), ACAT p=8.00e-04, PP.H4=0.0190 (PP.H3=0.2147, tier=H1_ASSOCIATION), IVW beta=+0.0911 (p=6.58e-02, Fieller=bounded), CAERS Ashwagandha Suspect=78.0% (ROR=1.40)."
+}

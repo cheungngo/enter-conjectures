@@ -1,5 +1,5 @@
 {
-  "grader_version": "2.106.0",
+  "grader_version": "2.108.0",
   "governance": {
     "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": true,
@@ -11,13 +11,13 @@
     "TWO_AXIS_DECOUPLING": true,
     "TARGET_EC2026_RELEASE": "v19.0.0"
   },
-  "generated_utc": "2026-12-27T07:45:50Z",
-  "n_studies": 2752,
+  "generated_utc": "2026-12-27T08:13:33Z",
+  "n_studies": 3064,
   "n_new_v11_v16_studies": 1482,
-  "n_findings": 2752,
+  "n_findings": 3064,
   "n_conjecture_hypotheses": 342,
   "n_atlas_targets": 29,
-  "n_legacy_drift_issues": 116,
+  "n_legacy_drift_issues": 118,
   "issues": [
     {
       "issue_id": "DRIFT-01",
@@ -1178,6 +1178,26 @@
       "verified_value": "Upgraded Suite rHMed in-place from 100 to 300 unified studies (rHMed001-rHMed300, 30 Tracks A-AD, 11/11 enter-genomics packages = 3,300 executions), replaced all 3 bare asserts with explicit RuntimeError guards (-O-safe), scrubbed all 39 hardcoded paths to portable repo-root/env paths, normalized 300 ENTER-KIS 2.0 claims into results/rHMed/rHMed_enter_connections_claims.jsonl, sealed 365 files under quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0, and applied honest decoupled calibration using exact variantId-aligned cross-tissue coloc PP.H4: 300/300 S1_GOLD rigor; 237 Tier A+ (coloc PP.H4 >= 0.50: 224 >= 0.80 + 13 in 0.50-0.80), 62 Tier B (CONTEXT_DEPENDENT organ-restricted coloc PP.H4 < 0.50 despite passing cis-eQTL & cis-MR), and 1 Tier A (rHMed255, coloc PP.H4 = bot_MISS with 1 shared SNP).",
       "severity": "RESOLVED",
       "resolution_in_grader": "Upgraded _extract_rhmed in extractors.py to ingest all 300 studies from rHMed_Unified_001_300_master_table.csv + studies/rHMed001..300.json with decoupled 236 A+ / 1 A / 63 B calibration (300/300 S1_GOLD) and logged DRIFT-116 in enter-conjectures-grader v2.106.0."
+    },
+    {
+      "issue_id": "DRIFT-117",
+      "category": "SUITE_RDRUGN_W4_53STUDY_UNIFICATION_PATH_HARDENING_AND_DECOUPLED_GRADING",
+      "affected_entity": "Suite rDrugN (rDrugN_W4 v4.0.0, +12 Wave-4 studies rDrugN041-rDrugN052 extending rDrugN in-place to 53 unified studies rDrugN000-rDrugN052; src/rdrugn4_suite/, results/rDrugN/)",
+      "source_artifact": "results/rDrugN/rDrugN_W4_Master_Suite_Summary.json",
+      "reported_value": "Incoming rDrugN_W4 v4.0.0 bundle (47 deduplicated open-access datasets, 11/11 enter-genomics packages, 36 preregistered REV001E hypotheses: 15 SUPPORTED / 21 FALSIFIED_BOUNDARY) self-labeled 12/12 studies S1_GOLD x Tier A+, contained hardcoded /working_dir/ container paths in core_w4.py and test_rdrugn_w4.py, and had 5 auto-formatted NA/0 prose strings in the narrative summary.",
+      "verified_value": "Extended Suite rDrugN in-place to 53 unified studies (rDrugN000-rDrugN052), scrubbed container paths in src/rdrugn4_suite/core_w4.py and tests/rDrugN/test_rdrugn_w4_suite.py (0 bare asserts, 0 path leaks), reconciled narrative summary figures with verified JSON/Table-4 values, expanded normalized ENTER-KIS 2.0 claims from 61 to 97, sealed 245 unified artifacts under quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0, and applied honest decoupled grading: 53/53 S1_GOLD (Wave-4: 11 Tier A+ / 1 Tier D on rDrugN045 where 0/3 preregistered hypotheses were supported; unified 48 A+ / 5 D).",
+      "severity": "RESOLVED",
+      "resolution_in_grader": "Upgraded _extract_rdrugn in extractors.py to ingest all 53 studies (rDrugN000-rDrugN052) with grounded Tier D on rDrugN045 and logged DRIFT-117 in enter-conjectures-grader v2.107.0."
+    },
+    {
+      "issue_id": "DRIFT-118",
+      "category": "SUITE_RNUTR_W2_W3_W4_401STUDY_UNIFICATION_PATH_HARDENING_AND_DECOUPLED_GRADING",
+      "affected_entity": "Suite rNutr (rNutr_W4_Unified_401 v4.0.0, +300 Wave-2/3/4 studies rNutr101-rNutr400 extending rNutr in-place to 401 unified studies rNutr000-rNutr400; src/suite_rnutr/, results/rNutr/)",
+      "source_artifact": "results/rNutr/rNutr_W4_301_400_Master_Results.json",
+      "reported_value": "Incoming W2/W3/W4 rNutr bundles (rNutr101-rNutr400 across Tracks 11-40, 166 cumulative human cohorts, 296 Tabix triplets, 28 CDC NHANES 2017-2023 XPT files, 150 cross-chromosome empirical pure nulls, 24 AlphaFold + 13 RCSB PDB co-structures) self-labeled 300/300 new studies S1_GOLD x Tier A+ and contained 3 hardcoded /tmp/rnutr_w4/ path leaks in W4 script, test, and notebook.",
+      "verified_value": "Extended Suite rNutr in-place to 401 unified studies (rNutr000-rNutr400, crossing 3,064 total repository studies across 107 suites), scrubbed all 3 /tmp/rnutr_w4/ path leaks to portable env/repo-relative resolution, normalized 401 ENTER-KIS 2.0 claims, sealed all 495 artifacts under quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0, and applied honest decoupled calibration across all 401 studies (310 A+ BH FDR<0.05 clean, 32 B BRIDGE-008 sign-inverted, 9 C nominal-only, 50 D grounded empirical nulls).",
+      "severity": "RESOLVED",
+      "resolution_in_grader": "Upgraded _extract_rnutr to read all 401 study JSONs with decoupled empirical calibration, bumped grader to v2.108.0 and repo to v124.0.0, and added dual-mode (-O safe, zero bare assert) verification tests."
     }
   ]
 }

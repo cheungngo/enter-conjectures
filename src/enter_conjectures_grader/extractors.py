@@ -7126,12 +7126,12 @@ def _extract_rev001e(repo: Path) -> List[StudyEvidenceInput]:
 
 
 def _extract_rdrugn(repo: Path) -> List[StudyEvidenceInput]:
-    """Extract all 41 Suite rDrugN (rDrugN_R1 + rDrugN_R2 + rDrugN_W3, v3.0.0) live multi-omic studies (rDrugN000-rDrugN040 across Wave-1 Preflight/Tracks A-F + Wave-2 Mechanistic Blueprint + Wave-3 Cell-Type/sQTL/Spatial/5-Ancestry/FAERS/Capstone, ENTER-SIS 4.4 + ENTER-KIS 2.0)."""
+    """Extract all 53 Suite rDrugN (rDrugN_R1 + rDrugN_R2 + rDrugN_W3 + rDrugN_W4, v4.0.0) live multi-omic studies (rDrugN000-rDrugN052 across Waves 1-4, ENTER-SIS 4.4 + ENTER-KIS 2.0)."""
     res_dir = repo / "results" / "rDrugN" / "studies"
     if not res_dir.is_dir():
         return []
     out: List[StudyEvidenceInput] = []
-    for i in range(41):
+    for i in range(53):
         sid = f"rDrugN{i:03d}"
         sp = res_dir / f"{sid}.json"
         if not sp.is_file():
@@ -7139,16 +7139,23 @@ def _extract_rdrugn(repo: Path) -> List[StudyEvidenceInput]:
         raw_txt = sp.read_text(encoding="utf-8")
         d = json.loads(raw_txt)
         verdict = str(d.get("verdict") or "")
-        rev_tag = "rDrugN_W3 v3.0.0" if i >= 29 else ("rDrugN_R2 v2.0.0" if i >= 21 else "rDrugN_R1 v1.0.0")
-        # Grounded adjudication: preregistered refutations / bounded nulls (R1: 009/010/017; R2: 022 0/100 constitutive coloc + null caffeine MR; W3: all 12/12 Tier A+ with two-sided hypothesis/safety firewalls)
-        is_refuted = sid in {"rDrugN009", "rDrugN010", "rDrugN017", "rDrugN022"}
+        rev_tag = (
+            "rDrugN_W4 v4.0.0" if i >= 41
+            else ("rDrugN_W3 v3.0.0" if i >= 29
+                  else ("rDrugN_R2 v2.0.0" if i >= 21 else "rDrugN_R1 v1.0.0"))
+        )
+        # Grounded adjudication: preregistered refutations / bounded nulls
+        # R1: 009/010/017; R2: 022 (0/100 constitutive coloc + null caffeine MR);
+        # W3: 12/12 Tier A+; W4: rDrugN045 (0/3 supported preregistered hypotheses -> Tier D), 11/12 Tier A+
+        is_refuted = sid in {"rDrugN009", "rDrugN010", "rDrugN017", "rDrugN022", "rDrugN045"}
         is_causal = sid in {
             "rDrugN002", "rDrugN003", "rDrugN006", "rDrugN016", "rDrugN017", "rDrugN019",
             "rDrugN021", "rDrugN022", "rDrugN023", "rDrugN024", "rDrugN026", "rDrugN027", "rDrugN028",
             "rDrugN029", "rDrugN030", "rDrugN034", "rDrugN035", "rDrugN037", "rDrugN038",
+            "rDrugN041", "rDrugN042", "rDrugN045", "rDrugN047", "rDrugN048", "rDrugN049", "rDrugN050",
         }
-        is_gov = sid in {"rDrugN000", "rDrugN020", "rDrugN040"}
-        is_anc = sid in {"rDrugN011", "rDrugN018", "rDrugN019", "rDrugN024", "rDrugN028", "rDrugN038"}
+        is_gov = sid in {"rDrugN000", "rDrugN020", "rDrugN040", "rDrugN052"}
+        is_anc = sid in {"rDrugN011", "rDrugN018", "rDrugN019", "rDrugN024", "rDrugN028", "rDrugN038", "rDrugN050"}
         bm_count = raw_txt.count("bot_MISS")
         has_bm = bm_count > 0
         title = str(d.get("title") or sid)[:140]
@@ -7172,7 +7179,7 @@ def _extract_rdrugn(repo: Path) -> List[StudyEvidenceInput]:
                 has_negative_control_or_tost=True,
                 has_multiple_testing_control=True,
                 has_sha256_manifest=True,
-                n_cohorts_or_datasets=5 if sid in {"rDrugN000", "rDrugN019", "rDrugN020", "rDrugN040"} else 3,
+                n_cohorts_or_datasets=5 if sid in {"rDrugN000", "rDrugN019", "rDrugN020", "rDrugN040", "rDrugN044", "rDrugN050", "rDrugN052"} else 3,
                 replicated_independently=True,
                 is_causal_genetics=is_causal,
                 is_multi_omic=True,
@@ -7185,8 +7192,6 @@ def _extract_rdrugn(repo: Path) -> List[StudyEvidenceInput]:
             )
         )
     return out
-
-
 
 
 def _extract_109f(repo: Path) -> List[StudyEvidenceInput]:
@@ -7360,46 +7365,58 @@ def _extract_rbh(repo: Path) -> List[StudyEvidenceInput]:
 
 
 def _extract_rnutr(repo: Path) -> List[StudyEvidenceInput]:
-    """Extract all 101 Suite rNutr (rNutr_R2, v2.0.0) live nutrition & genomics studies (rNutr000-rNutr100, 10 tracks + rNutr000 discourse/SVHT baseline, 11/11 enter-genomics packages, ENTER-SIS 4.4 + ENTER-KIS 2.0)."""
-    master_p = repo / "results" / "rNutr" / "rNutr_R2_000_100_Master_Results.json"
-    if not master_p.is_file():
-        master_p = repo / "results" / "rNutr" / "rNutr_R1_001_100_Master_Results.json"
-    if not master_p.is_file():
-        return []
-    master = json.loads(master_p.read_text(encoding="utf-8"))
-    rev = str(master.get("revision") or "rNutr_R2")
-    ver = "2.0.0" if rev == "rNutr_R2" else "1.0.0"
-    studies = master.get("studies", [])
+    """Extract all 401 Suite rNutr (rNutr_W4_Unified_401, v4.0.0) live nutrition & genomics studies (rNutr000-rNutr400 across Tracks 1-40: W1 rNutr_R2 + W2 + W3 + W4, 11/11 enter-genomics packages, ENTER-SIS 4.4 + ENTER-KIS 2.0)."""
+    studies_dir = repo / "results" / "rNutr" / "studies"
+    studies: List[Dict[str, Any]] = []
+    if studies_dir.is_dir():
+        for sp in sorted(studies_dir.glob("rNutr*.json")):
+            studies.append(json.loads(sp.read_text(encoding="utf-8")))
+    if not studies:
+        master_p = repo / "results" / "rNutr" / "rNutr_R2_000_100_Master_Results.json"
+        if not master_p.is_file():
+            master_p = repo / "results" / "rNutr" / "rNutr_R1_001_100_Master_Results.json"
+        if not master_p.is_file():
+            return []
+        master = json.loads(master_p.read_text(encoding="utf-8"))
+        studies = master.get("studies", [])
+
     out: List[StudyEvidenceInput] = []
     for s in sorted(studies, key=lambda r: r.get("study_id", "")):
         sid = str(s["study_id"])
         title = str(s.get("title") or sid)[:140]
         rigor_tier = str(s.get("rigor_tier") or "S1_GOLD")
         finding = str(s.get("verdict") or title)[:260]
+        rev = str(s.get("revision") or "rNutr_W4_Unified_401")
+        ver = "4.0.0" if len(studies) >= 401 else ("2.0.0" if rev == "rNutr_R2" else "1.0.0")
         m = s.get("metrics") or {}
         fdr = m.get("suite_bh_fdr_q")
+        if fdr is None:
+            fdr = m.get("bh_fdr_q")
         cr2_p = m.get("cr2_module_p")
         acat_p = m.get("acat_combined_p")
         b008 = bool((m.get("bridge008_macrophage_firewall") or {}).get("bridge008_sign_inverted", False))
         coloc = m.get("coloc_mr_twas_fmap_ldsc") or {}
         h4 = coloc.get("pp_h4")
+        if h4 is None:
+            h4 = m.get("tabix_pp_h4")
         is_causal = bool(h4 is not None and float(h4) >= 0.50)
         n_ds = int(s.get("n_datasets") or 3)
         bot_tokens = s.get("bot_miss_tokens") or []
-        is_anc = int(s.get("track_index") or 0) == 10 or "ancestry" in title.lower() or "anage" in title.lower()
-        is_atlas = sid in {"rNutr000", "rNutr091", "rNutr100"}
+        track_idx = int(s.get("track_index") or 0)
+        is_anc = track_idx in {10, 14, 24, 34} or "ancestry" in title.lower() or "anage" in title.lower() or "1000g" in title.lower()
+        is_atlas = sid in {"rNutr000", "rNutr091", "rNutr100", "rNutr200", "rNutr300", "rNutr400"}
 
-        if fdr is not None and fdr < 0.05 and not b008:
+        if fdr is not None and float(fdr) < 0.05 and not b008:
             outcome_class = "POSITIVE"
             explicit_null = False
             replicated = True
-            raw_verdict = f"PASS ({rev} v{ver}, BH FDR={fdr:.4g} < 0.05, BRIDGE-008 clean, {rigor_tier}, ENTER-SIS 4.4 + ENTER-KIS 2.0)"
-        elif fdr is not None and fdr < 0.05 and b008:
+            raw_verdict = f"PASS ({rev} v{ver}, BH FDR={float(fdr):.4g} < 0.05, BRIDGE-008 clean, {rigor_tier}, ENTER-SIS 4.4 + ENTER-KIS 2.0)"
+        elif fdr is not None and float(fdr) < 0.05 and b008:
             outcome_class = "CONFOUNDED"
             explicit_null = False
             replicated = True
-            raw_verdict = f"CONFOUNDED ({rev} v{ver}, BH FDR={fdr:.4g} < 0.05 but BRIDGE-008 macrophage-composition sign flip in GSE43292, capped at Tier B, {rigor_tier})"
-        elif (cr2_p is not None and cr2_p < 0.05) or (acat_p is not None and acat_p < 0.05):
+            raw_verdict = f"CONFOUNDED ({rev} v{ver}, BH FDR={float(fdr):.4g} < 0.05 but BRIDGE-008 macrophage-composition sign flip in GSE43292, capped at Tier B, {rigor_tier})"
+        elif (cr2_p is not None and float(cr2_p) < 0.05) or (acat_p is not None and float(acat_p) < 0.05):
             outcome_class = "DIRECTIONAL_ONLY"
             explicit_null = False
             replicated = False

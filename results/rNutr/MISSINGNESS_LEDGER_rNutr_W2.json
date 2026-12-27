@@ -1,0 +1,19 @@
+{
+  "schema": "ENTER-SIS-4.4-TYPED-MISSINGNESS-LEDGER/2.0",
+  "suite": "rNutr_W2_R1",
+  "missing_as_zero": false,
+  "zero_imputed_count": 0,
+  "hydrated_full_matrix_cohorts_w2": 52,
+  "metadata_only_cohorts_remaining": 0,
+  "quarantined_records": [
+    {
+      "token": "METADATA_CONFLICT_GSE114292_MOUSE_CHIPSEQ_QUARANTINED",
+      "affected_studies": [
+        "rNutr158",
+        "rNutr183"
+      ],
+      "reason": "Live GEO SOFT inspection verified GSE114292 is GPL17021 Mus musculus kidney repair ChIP-seq (.bedGraph.gz), not human Metformin muscle/adipose RNA-seq.",
+      "action_taken": "Refused zero/synthetic substitution (BAR_INCREMENT=0); logged TENS-RNUTR-W2-011 METADATA_CONFLICT and hydrated genuine N=100 human MILES Metformin crossover muscle/adipose RCT GSE107894."
+    }
+  ]
+}

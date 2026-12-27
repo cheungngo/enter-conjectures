@@ -1,4 +1,4 @@
-"""Dual-mode (-O safe) verification tests for Suite rHMed Wave-3 Unified 300 (rHMed001-rHMed300, v3.0.0, DRIFT-116)."""
+"""Dual-mode (-O safe) verification tests for Suite rHMed Wave-3 Unified 300 (rHMed001-rHMed300, v3.0.0, DRIFT-117)."""
 
 from __future__ import annotations
 
@@ -96,8 +96,8 @@ def test_05_src_suite_rhmed_hardening_zero_asserts_zero_path_leaks():
 
 
 def test_06_w3_decoupled_grader_calibration_and_drift_116():
-    sg = json.loads((REPO_ROOT / "results" / "grader" / "study_grades_2752.json").read_text(encoding="utf-8"))
-    fg = json.loads((REPO_ROOT / "results" / "grader" / "finding_grades_all_2752_studies.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO_ROOT / "results" / "grader" / "study_grades_3064.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO_ROOT / "results" / "grader" / "finding_grades_all_3064_studies.json").read_text(encoding="utf-8"))
     rows_sg = sg["studies"] if isinstance(sg, dict) and "studies" in sg else sg
     rows_fg = fg["findings"] if isinstance(fg, dict) and "findings" in fg else fg
     rh_sg = [r for r in rows_sg if r.get("suite") == "rHMed"]

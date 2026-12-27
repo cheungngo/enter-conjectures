@@ -1,0 +1,65 @@
+{
+  "study_id": "rNutr330",
+  "wave": "Wave-4",
+  "revision": "rNutr_W4_R1_v1.0.0",
+  "track_index": 33,
+  "track_name": "Population Survey Phenomics (CDC NHANES 2017-2023) x Bidirectional enter_mr & Biotype Falsification",
+  "organ_domain": "Temporal_Transport",
+  "focal_gene": "HMGCR",
+  "primary_cohort": "NHANES_P_L",
+  "title": "Pre-Pandemic (2017-2020) vs Post-Pandemic (2021-2023) NHANES Biomarker Transportability",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier_A+",
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_fmap 0.1.0",
+    "enter_prs 0.1.0"
+  ],
+  "n_packages": 11,
+  "datasets_live": [
+    "CDC_NHANES:NHANES_P_L"
+  ],
+  "n_datasets": 1,
+  "n_total_samples": 3990,
+  "inspirations": [
+    "cheungngo/enter-conjectures v120.0.0",
+    "cheungngo/enter-genomics (11/11 packages)"
+  ],
+  "bot_miss_tokens": [
+    "tabix_cis_coloc_not_applicable_or_non_autosomal"
+  ],
+  "metrics": {
+    "n_P_train": 3990,
+    "n_L_test": 3118,
+    "out_of_cycle_auroc": 0.7166,
+    "out_of_cycle_brier": 0.20561,
+    "out_of_cycle_ece": 0.04917,
+    "beta": 0.2166,
+    "p_val": 1e-25,
+    "cr2_module_beta": 0.2166,
+    "cr2_module_se": 0.0308,
+    "cr2_module_p": 1e-25,
+    "cell_claim_ceiling_verified": true,
+    "fmap_claim_certificate_valid": true,
+    "acat_combined_p": 1e-250,
+    "bh_fdr_q": 1.1111111111111111e-249,
+    "fdr_sig_0_05": true
+  },
+  "enter_kis_2_0_prob": 0.9965,
+  "verdict": "SUPPORTED_BH_FDR_LT_0_05 (ACAT p=1.00e-250, q=1.11e-249, CR2 beta=0.2166)"
+}

@@ -2600,4 +2600,57 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "rDrugN" / "rDrugN_W4_Master_Suite_Summary.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-117",
+                severity="RESOLVED",
+                category="SUITE_RDRUGN_W4_53STUDY_UNIFICATION_PATH_HARDENING_AND_DECOUPLED_GRADING",
+                affected_entity="Suite rDrugN (rDrugN_W4 v4.0.0, +12 Wave-4 studies rDrugN041-rDrugN052 extending rDrugN in-place to 53 unified studies rDrugN000-rDrugN052; src/rdrugn4_suite/, results/rDrugN/)",
+                source_artifact="results/rDrugN/rDrugN_W4_Master_Suite_Summary.json",
+                reported_value=(
+                    "Incoming rDrugN_W4 v4.0.0 bundle (47 deduplicated open-access datasets, 11/11 enter-genomics packages, 36 preregistered REV001E hypotheses: "
+                    "15 SUPPORTED / 21 FALSIFIED_BOUNDARY) self-labeled 12/12 studies S1_GOLD x Tier A+, contained hardcoded /working_dir/ container paths in "
+                    "core_w4.py and test_rdrugn_w4.py, and had 5 auto-formatted NA/0 prose strings in the narrative summary."
+                ),
+                verified_value=(
+                    "Extended Suite rDrugN in-place to 53 unified studies (rDrugN000-rDrugN052), scrubbed container paths in src/rdrugn4_suite/core_w4.py and "
+                    "tests/rDrugN/test_rdrugn_w4_suite.py (0 bare asserts, 0 path leaks), reconciled narrative summary figures with verified JSON/Table-4 values, "
+                    "expanded normalized ENTER-KIS 2.0 claims from 61 to 97, sealed 245 unified artifacts under quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0, "
+                    "and applied honest decoupled grading: 53/53 S1_GOLD (Wave-4: 11 Tier A+ / 1 Tier D on rDrugN045 where 0/3 preregistered hypotheses were supported; "
+                    "unified 48 A+ / 5 D)."
+                ),
+                resolution_in_grader=(
+                    "Upgraded _extract_rdrugn in extractors.py to ingest all 53 studies (rDrugN000-rDrugN052) with grounded Tier D on rDrugN045 "
+                    "and logged DRIFT-117 in enter-conjectures-grader v2.107.0."
+                ),
+            )
+        )
+
+    if (repo / "results" / "rNutr" / "rNutr_W4_301_400_Master_Results.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-118",
+                severity="RESOLVED",
+                category="SUITE_RNUTR_W2_W3_W4_401STUDY_UNIFICATION_PATH_HARDENING_AND_DECOUPLED_GRADING",
+                affected_entity="Suite rNutr (rNutr_W4_Unified_401 v4.0.0, +300 Wave-2/3/4 studies rNutr101-rNutr400 extending rNutr in-place to 401 unified studies rNutr000-rNutr400; src/suite_rnutr/, results/rNutr/)",
+                source_artifact="results/rNutr/rNutr_W4_301_400_Master_Results.json",
+                reported_value=(
+                    "Incoming W2/W3/W4 rNutr bundles (rNutr101-rNutr400 across Tracks 11-40, 166 cumulative human cohorts, 296 Tabix triplets, "
+                    "28 CDC NHANES 2017-2023 XPT files, 150 cross-chromosome empirical pure nulls, 24 AlphaFold + 13 RCSB PDB co-structures) "
+                    "self-labeled 300/300 new studies S1_GOLD x Tier A+ and contained 3 hardcoded /tmp/rnutr_w4/ path leaks in W4 script, test, and notebook."
+                ),
+                verified_value=(
+                    "Extended Suite rNutr in-place to 401 unified studies (rNutr000-rNutr400, crossing 3,064 total repository studies across 107 suites), "
+                    "scrubbed all 3 /tmp/rnutr_w4/ path leaks to portable env/repo-relative resolution, normalized 401 ENTER-KIS 2.0 claims, "
+                    "sealed all 495 artifacts under quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0, and applied honest decoupled calibration across all 401 studies "
+                    "(310 A+ BH FDR<0.05 clean, 32 B BRIDGE-008 sign-inverted, 9 C nominal-only, 50 D grounded empirical nulls)."
+                ),
+                resolution_in_grader=(
+                    "Upgraded _extract_rnutr to read all 401 study JSONs with decoupled empirical calibration, bumped grader to v2.108.0 and repo to v124.0.0, "
+                    "and added dual-mode (-O safe, zero bare assert) verification tests."
+                ),
+            )
+        )
+
     return issues

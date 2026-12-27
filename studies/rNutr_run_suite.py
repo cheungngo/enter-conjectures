@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CLI verification and summary entrypoint for Programme EC-2026 Suite rNutr (rNutr_R2, v2.0.0, 101 studies: rNutr000-rNutr100 across 10 tracks)."""
+"""CLI verification and summary entrypoint for Programme EC-2026 Suite rNutr (rNutr_W4_Unified_401, v4.0.0, 401 studies: rNutr000-rNutr400 across 40 tracks)."""
 
 from __future__ import annotations
 
@@ -16,8 +16,8 @@ from enter_conjectures.suite_rnutr import verify_artifacts
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Verify and summarize Suite rNutr_R2 artifacts.")
-    parser.add_argument("--verify", action="store_true", help="Verify all 101 study JSONs and SHA-256 manifest entries.")
+    parser = argparse.ArgumentParser(description="Verify and summarize Suite rNutr_W4_Unified_401 artifacts.")
+    parser.add_argument("--verify", action="store_true", help="Verify all 401 study JSONs and SHA-256 manifest entries.")
     parser.add_argument("--summary", action="store_true", help="Print JSON summary.")
     args = parser.parse_args()
 

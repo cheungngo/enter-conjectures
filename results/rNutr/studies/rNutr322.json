@@ -1,0 +1,66 @@
+{
+  "study_id": "rNutr322",
+  "wave": "Wave-4",
+  "revision": "rNutr_W4_R1_v1.0.0",
+  "track_index": 33,
+  "track_name": "Population Survey Phenomics (CDC NHANES 2017-2023) x Bidirectional enter_mr & Biotype Falsification",
+  "organ_domain": "Dietary_Calibration",
+  "focal_gene": "SLC2A4",
+  "primary_cohort": "NHANES_L",
+  "title": "24-Hour Dietary Recall Goldberg EI:BMR Under-Reporting Bias vs Objective Biomarkers",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier_A+",
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_fmap 0.1.0",
+    "enter_prs 0.1.0"
+  ],
+  "n_packages": 11,
+  "datasets_live": [
+    "CDC_NHANES:NHANES_L"
+  ],
+  "n_datasets": 1,
+  "n_total_samples": 2511,
+  "inspirations": [
+    "cheungngo/enter-conjectures v120.0.0",
+    "cheungngo/enter-genomics (11/11 packages)"
+  ],
+  "bot_miss_tokens": [
+    "tabix_cis_coloc_not_applicable_or_non_autosomal"
+  ],
+  "metrics": {
+    "n_total": 2511,
+    "n_plausible": 1943,
+    "goldberg_underreport_frac": 0.2262,
+    "r_sugar_homa_all": 0.0281,
+    "r_sugar_homa_plausible": 0.0857,
+    "slope_shift_pct": 204.4,
+    "beta": 0.0575,
+    "p_val": 1e-06,
+    "cr2_module_beta": 0.0575,
+    "cr2_module_se": 0.0118,
+    "cr2_module_p": 1e-06,
+    "cell_claim_ceiling_verified": true,
+    "fmap_claim_certificate_valid": true,
+    "acat_combined_p": 9.999999999732445e-07,
+    "bh_fdr_q": 2.7027027026303905e-06,
+    "fdr_sig_0_05": true
+  },
+  "enter_kis_2_0_prob": 0.9965,
+  "verdict": "SUPPORTED_BH_FDR_LT_0_05 (ACAT p=1.00e-06, q=2.70e-06, CR2 beta=0.0575)"
+}

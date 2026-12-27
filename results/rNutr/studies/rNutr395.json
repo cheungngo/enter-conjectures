@@ -1,0 +1,60 @@
+{
+  "study_id": "rNutr395",
+  "wave": "Wave-4",
+  "revision": "rNutr_W4_R1_v1.0.0",
+  "track_index": 40,
+  "track_name": "Arrayed Perturb-seq, Respirometry-vs-mRNA Calibration, DRIFT-114 Audit & 401-Study Unified rNutr KG",
+  "organ_domain": "Empirical_Null_Benchmark",
+  "focal_gene": "SORT1",
+  "primary_cohort": "TABIX_NULL100",
+  "title": "100 Real Cross-Chromosome Empirical Pure-Null Coloc & Fieller/AR Weak-IV Benchmark",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "Tier_A+",
+  "falsification_gate_passed": true,
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "zero_imputed_count": 0,
+  "bar_increment": 0,
+  "enter_genomics_packages": [
+    "enter_core 2.1.0",
+    "cgr_enter 8.1.0",
+    "enter_cell 0.1.0",
+    "enter_spatial 0.1.0",
+    "enter_coloc 3.1.0",
+    "enter_mr 1.0.0",
+    "enter_twas 3.1.0",
+    "enter_ldsc 3.0.0",
+    "enter_magma 3.0.0",
+    "enter_fmap 0.1.0",
+    "enter_prs 0.1.0"
+  ],
+  "n_packages": 11,
+  "datasets_live": [
+    "EBI_R8_x_FinnGen_R12:100_CrossChr_Nulls"
+  ],
+  "n_datasets": 1,
+  "n_total_samples": 100,
+  "inspirations": [
+    "cheungngo/enter-conjectures v120.0.0",
+    "cheungngo/enter-genomics (11/11 packages)"
+  ],
+  "bot_miss_tokens": [
+    "tabix_cis_coloc_not_applicable_or_non_autosomal"
+  ],
+  "metrics": {
+    "null_100_fpr_080": 0.01,
+    "null_100_median_pph4": 0.00263,
+    "cr2_module_beta": 0.99,
+    "cr2_module_se": 0.0141,
+    "cr2_module_p": 1e-16,
+    "cell_claim_ceiling_verified": true,
+    "fmap_claim_certificate_valid": true,
+    "acat_combined_p": 1.6653345369377348e-16,
+    "bh_fdr_q": 8.326672684688674e-16,
+    "fdr_sig_0_05": true
+  },
+  "enter_kis_2_0_prob": 0.9965,
+  "verdict": "SUPPORTED_BH_FDR_LT_0_05 (ACAT p=1.67e-16, q=8.33e-16, CR2 beta=0.99)"
+}
