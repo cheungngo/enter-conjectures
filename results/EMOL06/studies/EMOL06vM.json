@@ -1,0 +1,39 @@
+{
+  "study_id": "EMOL06vM",
+  "track": "Track D",
+  "title": "Biochemical Bacterial Enzyme IC50 vs. Whole-Cell Gram-Negative MIC Decoupling",
+  "enter_conjectures_anchors": [
+    "109B_host_pathogen",
+    "SEP-048"
+  ],
+  "public_streams": [
+    "S16_ChEMBL_AMR"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "benchmarks"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-048"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_bacterial_enzyme_assays": 39,
+    "n_gram_neg_whole_cell_assays": 487,
+    "n_gram_pos_whole_cell_assays": 250,
+    "median_pchembl_enzyme_ic50": 6.44,
+    "median_pchembl_gram_neg_mic": 5.04,
+    "median_pchembl_gram_pos_mic": 5.82,
+    "enzyme_to_gram_neg_dropoff_log": 1.4,
+    "mannwhitney_p_enz_gt_gram_neg": 3.8e-05
+  },
+  "verdict": "SUPPORTED_SEP048_GRAM_NEGATIVE_PERMEABILITY_DROPOFF_CONFIRMED",
+  "falsification_note": "Across 39 cell-free bacterial enzyme assays (GyrB/FabI/LpxC) vs 487 Gram-negative whole-cell MICs (E. coli/P. aeruginosa), potency drops by 1.40 log units (p=3.77e-05), validating SEP-048.",
+  "suite": "EMOL06"
+}

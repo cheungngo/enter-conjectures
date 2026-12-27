@@ -1,0 +1,79 @@
+{
+  "study_id": "EMOL06vB",
+  "track": "Track A",
+  "title": "Ternary Complex Interface Geometry & Cooperativity Structural Audit",
+  "enter_conjectures_anchors": [
+    "EMOL01vA_SEP-002",
+    "SEP-045"
+  ],
+  "public_streams": [
+    "S16_RCSB_PDB_Ternary"
+  ],
+  "enter_mol_subsystems": [
+    "structure",
+    "physics"
+  ],
+  "enter_genomics_packages": [
+    "enter_spatial"
+  ],
+  "separation_rules": [
+    "SEP-045",
+    "SEP-002"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_ternary_cocrystals_parsed": 7,
+    "median_interchain_ca_contacts_8A": 229.0,
+    "max_interchain_ca_contacts_8A": 579,
+    "ternary_table": [
+      {
+        "pdb": "5T35",
+        "n_chains": 8,
+        "interchain_ca_contacts_8A": 229,
+        "n_ligand_hetatoms": 138
+      },
+      {
+        "pdb": "6BOY",
+        "n_chains": 3,
+        "interchain_ca_contacts_8A": 83,
+        "n_ligand_hetatoms": 59
+      },
+      {
+        "pdb": "6BN7",
+        "n_chains": 3,
+        "interchain_ca_contacts_8A": 82,
+        "n_ligand_hetatoms": 62
+      },
+      {
+        "pdb": "6HAX",
+        "n_chains": 8,
+        "interchain_ca_contacts_8A": 284,
+        "n_ligand_hetatoms": 203
+      },
+      {
+        "pdb": "6SIS",
+        "n_chains": 8,
+        "interchain_ca_contacts_8A": 295,
+        "n_ligand_hetatoms": 154
+      },
+      {
+        "pdb": "7KHH",
+        "n_chains": 4,
+        "interchain_ca_contacts_8A": 122,
+        "n_ligand_hetatoms": 88
+      },
+      {
+        "pdb": "6H0F",
+        "n_chains": 12,
+        "interchain_ca_contacts_8A": 579,
+        "n_ligand_hetatoms": 124
+      }
+    ]
+  },
+  "verdict": "SUPPORTED_DE_NOVO_POI_E3_INTERFACE_CONTACTS_QUANTIFIED",
+  "falsification_note": "Parsed 7 live experimental PROTAC/molecular-glue ternary PDB cocrystals via entermol.structure.parsers.pdb (median 229 inter-chain C-alpha contacts <8 \u00c5).",
+  "suite": "EMOL06"
+}

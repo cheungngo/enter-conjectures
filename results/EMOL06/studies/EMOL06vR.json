@@ -1,0 +1,40 @@
+{
+  "study_id": "EMOL06vR",
+  "track": "Track E",
+  "title": "Hansen Ames Mutagenicity Benchmark (6,512 Compounds) \u2014 Murcko-Split Conformal Audit",
+  "enter_conjectures_anchors": [
+    "REV001B_NOC",
+    "EMOL01vF_PROBLEM-001",
+    "SEP-049"
+  ],
+  "public_streams": [
+    "S11_Hansen_Ames_6512"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "benchmarks"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-049",
+    "SEP-001"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_hansen_compounds_parsed": 6506,
+    "n_ames_positive": 3497,
+    "n_unique_murcko_scaffolds": 1533,
+    "random_cv5_auroc": 0.818493,
+    "murcko_cv5_auroc": 0.758045,
+    "scaffold_leakage_auroc_drop": 0.060448,
+    "conformal_empirical_coverage": 0.763762
+  },
+  "verdict": "SUPPORTED_HANSEN_AMES_MURCKO_LEAKAGE_AND_CONFORMAL_VERIFIED",
+  "falsification_note": "Across 6506 live Hansen Ames compounds (1533 Murcko scaffolds), removing random-split scaffold leakage drops AUROC from 0.818 to 0.758 with 76.4% conformal coverage.",
+  "suite": "EMOL06"
+}

@@ -1,0 +1,41 @@
+{
+  "study_id": "EMOL06vC",
+  "track": "Track A",
+  "title": "Beyond-Rule-of-5 Physicochemical Space & Oral Bioavailability of PROTACs vs. Molecular Glues",
+  "enter_conjectures_anchors": [
+    "EMOL05_TrackD_SEP-041",
+    "SEP-045"
+  ],
+  "public_streams": [
+    "S01_PubChem_Degraders"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "therapeutics"
+  ],
+  "enter_genomics_packages": [
+    "cgr_enter"
+  ],
+  "separation_rules": [
+    "SEP-045",
+    "SEP-041"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_clinical_molecular_glues": 5,
+    "n_clinical_protacs": 6,
+    "median_mw_glues_Da": 273.24,
+    "median_mw_protacs_Da": 826.85,
+    "median_tpsa_glues_A2": 92.5,
+    "median_tpsa_protacs_A2": 222.0,
+    "median_rotb_glues": 1.0,
+    "median_rotb_protacs": 14.0,
+    "mannwhitney_p_mw_protac_gt_glue": 0.002165
+  },
+  "verdict": "SUPPORTED_PROTAC_VS_GLUE_BRO5_CLIFF_QUANTIFIED",
+  "falsification_note": "Clinical PROTACs (median MW 827 Da, TPSA 222 \u00c5\u00b2, RotB 14) sit far outside molecular-glue Ro5 space (MW 273 Da, p=0.0022).",
+  "suite": "EMOL06"
+}

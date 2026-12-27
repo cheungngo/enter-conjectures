@@ -1,0 +1,82 @@
+{
+  "study_id": "EMOL06vE",
+  "track": "Track B",
+  "title": "3D RNA Binding-Cavity Geometry vs. Globular Protein Pockets (HARIBOSS / PDB)",
+  "enter_conjectures_anchors": [
+    "EMOL01vA",
+    "110H_RNA_biology",
+    "SEP-046"
+  ],
+  "public_streams": [
+    "S03_HARIBOSS_Zenodo",
+    "S16_RCSB_PDB_RNA"
+  ],
+  "enter_mol_subsystems": [
+    "structure",
+    "physics"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-046"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_rna_ligand_pdbs_parsed": 9,
+    "median_backbone_phosphates_within_8A": 20.0,
+    "rna_complex_table": [
+      {
+        "pdb": "1F27",
+        "n_rna_phosphates": 28,
+        "phosphates_within_8A_of_ligand": 9
+      },
+      {
+        "pdb": "1Y26",
+        "n_rna_phosphates": 70,
+        "phosphates_within_8A_of_ligand": 3
+      },
+      {
+        "pdb": "2GDI",
+        "n_rna_phosphates": 156,
+        "phosphates_within_8A_of_ligand": 40
+      },
+      {
+        "pdb": "3Q50",
+        "n_rna_phosphates": 32,
+        "phosphates_within_8A_of_ligand": 10
+      },
+      {
+        "pdb": "4FE5",
+        "n_rna_phosphates": 66,
+        "phosphates_within_8A_of_ligand": 32
+      },
+      {
+        "pdb": "4LVV",
+        "n_rna_phosphates": 89,
+        "phosphates_within_8A_of_ligand": 10
+      },
+      {
+        "pdb": "1QD3",
+        "n_rna_phosphates": 476,
+        "phosphates_within_8A_of_ligand": 221
+      },
+      {
+        "pdb": "1UTS",
+        "n_rna_phosphates": 448,
+        "phosphates_within_8A_of_ligand": 132
+      },
+      {
+        "pdb": "5BTP",
+        "n_rna_phosphates": 122,
+        "phosphates_within_8A_of_ligand": 20
+      }
+    ]
+  },
+  "verdict": "SUPPORTED_RNA_PHOSPHATE_BACKBONE_POCKET_POLARITY_QUANTIFIED",
+  "falsification_note": "Parsed 9 live experimental RNA-ligand PDB complexes; ligands contact a median of 20.0 negatively charged RNA backbone phosphates within 8 \u00c5.",
+  "suite": "EMOL06"
+}

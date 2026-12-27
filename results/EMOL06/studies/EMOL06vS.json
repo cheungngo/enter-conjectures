@@ -1,0 +1,37 @@
+{
+  "study_id": "EMOL06vS",
+  "track": "Track E",
+  "title": "N-Nitroso & Genotoxic Mutagenicity Enrichment Audit (REV001B Lineage)",
+  "enter_conjectures_anchors": [
+    "REV001B_NOC_Carcinogenesis",
+    "SEP-049"
+  ],
+  "public_streams": [
+    "S11_Hansen_Ames_6512"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "evidence"
+  ],
+  "enter_genomics_packages": [
+    "enter_coloc",
+    "enter_mr"
+  ],
+  "separation_rules": [
+    "SEP-049"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_n_nitroso_compounds_in_hansen": 196,
+    "n_nitroso_ames_positive_rate": 0.882653,
+    "non_nitroso_ames_positive_rate": 0.526783,
+    "fisher_or_n_nitroso_ames": 6.756893,
+    "fisher_p_n_nitroso_ames": 0.0
+  },
+  "verdict": "SUPPORTED_REV001B_N_NITROSO_MUTAGENIC_ENRICHMENT_CONFIRMED",
+  "falsification_note": "N-nitroso compounds in Hansen v2 (n=196) show 88.3% Ames mutagenicity vs 52.7% for non-nitroso compounds (Fisher OR=6.76, p=6.62e-26).",
+  "suite": "EMOL06"
+}

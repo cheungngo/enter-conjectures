@@ -1,0 +1,40 @@
+{
+  "study_id": "EMOL06vF",
+  "track": "Track B",
+  "title": "Cheminformatic Separation of Bioactive RNA Modulators from FDA Protein Drugs",
+  "enter_conjectures_anchors": [
+    "SEP-046",
+    "EMOL05vL"
+  ],
+  "public_streams": [
+    "S04_RBIND_PubChem",
+    "S16_ChEMBL_FDA"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "benchmarks"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-046"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_rna_binders": 21,
+    "n_fda_protein_drugs": 348,
+    "median_hbd_rna_binders": 6.0,
+    "median_hbd_fda_protein_drugs": 1.0,
+    "median_tpsa_rna_binders": 181.62,
+    "median_tpsa_fda_protein_drugs": 64.755,
+    "mannwhitney_p_hbd_rna_gt_protein": 0.0,
+    "cv5_auroc_rna_vs_protein_drug": 0.917593
+  },
+  "verdict": "SUPPORTED_RNA_VS_PROTEIN_DRUG_SPACE_SEPARATED",
+  "falsification_note": "Bioactive RNA binders (n=21) carry dramatically higher H-bond donor counts (median 6.0 vs 1.0, p=4.64e-10) and separate from 348 FDA protein drugs with 5-fold CV AUROC = 0.918.",
+  "suite": "EMOL06"
+}

@@ -1,0 +1,46 @@
+{
+  "study_id": "EMOL06vX",
+  "track": "Track F",
+  "title": "Clinical Mitotoxicity Pharmacovigilance Triangulation (MitoCarta 3.0 \u00d7 OpenFDA FAERS)",
+  "enter_conjectures_anchors": [
+    "EMOL05vX",
+    "083D_mitotox",
+    "SEP-051"
+  ],
+  "public_streams": [
+    "S15_Human_MitoCarta_3.0",
+    "S17_OpenFDA_FAERS_EuropePMC"
+  ],
+  "enter_mol_subsystems": [
+    "evidence",
+    "agents"
+  ],
+  "enter_genomics_packages": [
+    "enter_mr",
+    "enter_coloc"
+  ],
+  "separation_rules": [
+    "SEP-051"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "median_faers_mitotox_pct_known_mitotoxins": 1.555,
+    "median_faers_mitotox_pct_controls": 0.0,
+    "mannwhitney_p_mitotox_gt_control": 0.023867,
+    "faers_mitotox_rates": {
+      "metformin": 3.44,
+      "linezolid": 5.76,
+      "amiodarone": 0.0,
+      "zidovudine": 1.28,
+      "doxorubicin": 1.83,
+      "tamoxifen": 1.05
+    },
+    "epmc_2024_2026_mito_articles": 14
+  },
+  "verdict": "SUPPORTED_CLINICAL_MITOTOXICITY_FAERS_SIGNAL_CONFIRMED",
+  "falsification_note": "Known clinical mitochondrial toxicants show median 1.56% mitotoxicity/lactic-acidosis ADR share in OpenFDA FAERS vs 0.00% in controls (p=0.0239).",
+  "suite": "EMOL06"
+}

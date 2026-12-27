@@ -1,0 +1,38 @@
+{
+  "study_id": "EMOL06vN",
+  "track": "Track D",
+  "title": "eNTRy Rules & Conformal Prediction of Gram-Negative Outer-Membrane Accumulation",
+  "enter_conjectures_anchors": [
+    "EMOL05vM_permeability",
+    "SEP-048"
+  ],
+  "public_streams": [
+    "S16_ChEMBL_AMR"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "benchmarks",
+    "physics"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-048"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_gram_neg_vs_gram_pos_compounds": 737,
+    "gram_neg_median_clogp": 2.1739,
+    "gram_pos_median_clogp": 2.5703,
+    "gram_neg_median_tpsa": 104.15,
+    "gram_pos_median_tpsa": 97.99,
+    "murcko_cv_auroc_gn_vs_gp": 0.845713
+  },
+  "verdict": "SUPPORTED_ENTRY_PHYSICOCHEMICAL_GRAM_NEG_SEPARATION",
+  "falsification_note": "Gram-negative actives (median cLogP 2.17, TPSA 104 \u00c5\u00b2) separate from Gram-positive actives (cLogP 2.57, TPSA 98 \u00c5\u00b2) under Murcko-CV (AUROC=0.846).",
+  "suite": "EMOL06"
+}

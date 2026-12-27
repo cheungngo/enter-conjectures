@@ -1,0 +1,38 @@
+{
+  "study_id": "EMOL06vK",
+  "track": "Track C",
+  "title": "Clinical Herb-Drug & Drug-Drug Interaction Network Audit (ChEMBL CYP3A4/2D6/2C9/1A2)",
+  "enter_conjectures_anchors": [
+    "083D_DDInter",
+    "rHerbs",
+    "SEP-047"
+  ],
+  "public_streams": [
+    "S16_ChEMBL_CYP",
+    "S07_DDInter_Ref"
+  ],
+  "enter_mol_subsystems": [
+    "therapeutics",
+    "benchmarks"
+  ],
+  "enter_genomics_packages": [
+    "enter_twas",
+    "enter_prs"
+  ],
+  "separation_rules": [
+    "SEP-047"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_cyp_inhibition_records": 881,
+    "n_unique_murcko_scaffolds": 341,
+    "potent_cyp_inh_fraction": 0.219069,
+    "murcko_cv_auroc_cyp_inhibition": 0.645169
+  },
+  "verdict": "SUPPORTED_CYP_HDI_SCAFFOLD_MODEL_VALIDATED",
+  "falsification_note": "Across 881 live ChEMBL CYP3A4/2D6/2C9/1A2 records (341 Murcko scaffolds), potent CYP inhibition (pChEMBL>=6) is predicted with Murcko-CV AUROC = 0.645.",
+  "suite": "EMOL06"
+}

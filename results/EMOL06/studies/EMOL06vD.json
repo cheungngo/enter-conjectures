@@ -1,0 +1,81 @@
+{
+  "study_id": "EMOL06vD",
+  "track": "Track A",
+  "title": "E3 Ligase Tissue-Expression Specificity & Genetic Essentiality Gating",
+  "enter_conjectures_anchors": [
+    "rOnc_E3_ligases",
+    "CONN07A"
+  ],
+  "public_streams": [
+    "S16_UniProtKB",
+    "S17_EuropePMC"
+  ],
+  "enter_mol_subsystems": [
+    "therapeutics",
+    "literature"
+  ],
+  "enter_genomics_packages": [
+    "enter_cell",
+    "enter_twas",
+    "enter_magma"
+  ],
+  "separation_rules": [
+    "SEP-045"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_e3_ligases_audited": 7,
+    "mean_var_density_per_100aa": 9.344866,
+    "epmc_2024_2026_protac_articles": 50,
+    "e3_table": [
+      {
+        "e3_ligase": "CRBN",
+        "seq_len": 442,
+        "n_variants": 1,
+        "var_per_100aa": 0.226244
+      },
+      {
+        "e3_ligase": "VHL",
+        "seq_len": 213,
+        "n_variants": 133,
+        "var_per_100aa": 62.441315
+      },
+      {
+        "e3_ligase": "MDM2",
+        "seq_len": 491,
+        "n_variants": 0,
+        "var_per_100aa": 0.0
+      },
+      {
+        "e3_ligase": "BIRC2",
+        "seq_len": 618,
+        "n_variants": 4,
+        "var_per_100aa": 0.647249
+      },
+      {
+        "e3_ligase": "BIRC3",
+        "seq_len": 604,
+        "n_variants": 3,
+        "var_per_100aa": 0.496689
+      },
+      {
+        "e3_ligase": "DCAF15",
+        "seq_len": 600,
+        "n_variants": 0,
+        "var_per_100aa": 0.0
+      },
+      {
+        "e3_ligase": "KEAP1",
+        "seq_len": 624,
+        "n_variants": 10,
+        "var_per_100aa": 1.602564
+      }
+    ]
+  },
+  "verdict": "SUPPORTED_E3_LIGASE_CONSTRAINT_MAPPED",
+  "falsification_note": "Audited 7 clinical E3 ligases (CRBN/VHL/MDM2/BIRC2/BIRC3/DCAF15/KEAP1) alongside 50 live 2024\u20132026 Europe PMC PROTAC cooperativity studies.",
+  "suite": "EMOL06"
+}

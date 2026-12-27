@@ -1,0 +1,37 @@
+{
+  "study_id": "EMOL06vG",
+  "track": "Track B",
+  "title": "Electrostatic Polycationic Non-Specificity vs. Motif-Selective RNA Recognition",
+  "enter_conjectures_anchors": [
+    "SEP-046"
+  ],
+  "public_streams": [
+    "S04_RBIND_PubChem"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "evidence"
+  ],
+  "enter_genomics_packages": [
+    "enter_fmap"
+  ],
+  "separation_rules": [
+    "SEP-046"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_polycationic_aminoglycosides_ge3_amines": 10,
+    "n_low_charge_motif_modulators_le2_amines": 11,
+    "median_tpsa_polycationic_A2": 275.39,
+    "median_tpsa_selective_A2": 112.7,
+    "median_clogp_polycationic": -6.7936,
+    "median_clogp_selective": 0.909,
+    "mannwhitney_p_tpsa_polycat_gt_selective": 0.000675
+  },
+  "verdict": "SUPPORTED_SEP046_POLYCATIONIC_VS_SELECTIVE_RNA_SEPARATED",
+  "falsification_note": "Polycationic RNA binders (>=3 basic amines, median TPSA 275 \u00c5\u00b2, cLogP -6.79) separate cleanly from neutral/monobasic motif modulators (TPSA 113 \u00c5\u00b2, p=0.0007), validating SEP-046.",
+  "suite": "EMOL06"
+}

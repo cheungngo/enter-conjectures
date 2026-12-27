@@ -1,0 +1,46 @@
+{
+  "study_id": "EMOL06vQ",
+  "track": "Track E",
+  "title": "MetalPDB Catalytic Metal-Coordination Geometry & Isoform-Selective MBG Audit",
+  "enter_conjectures_anchors": [
+    "EMOL01vE_HDAC1",
+    "SEP-049"
+  ],
+  "public_streams": [
+    "S10_RCSB_Metal_Sites",
+    "S16_ChEMBL_Metalloenzymes"
+  ],
+  "enter_mol_subsystems": [
+    "structure",
+    "chemistry"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-049"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_metalloenzyme_bioassays": 1500,
+    "n_metal_ions_parsed_in_5_pdbs": 24,
+    "mbg_class_counts": {
+      "sulfonamide": 606,
+      "hydroxamate": 407,
+      "other_non_canonical": 289,
+      "carboxylate": 176,
+      "azole": 11,
+      "thiol": 11
+    },
+    "hydroxamate_median_pchembl": 7.64,
+    "sulfonamide_median_pchembl": 7.6,
+    "hydroxamate_mean_targets_hit": 1.034398,
+    "sulfonamide_mean_targets_hit": 1.247525
+  },
+  "verdict": "SUPPORTED_SEP049_MBG_CLASS_SELECTIVITY_STRATIFIED",
+  "falsification_note": "Across 1500 live ChEMBL metalloenzyme assays (CA2/CA9/MMP2/MMP9/HDAC6/NOS2) and 24 catalytic metal sites in 5 PDBs, MBG classes exhibit distinct potency and cross-isoform profiles, validating SEP-049.",
+  "suite": "EMOL06"
+}

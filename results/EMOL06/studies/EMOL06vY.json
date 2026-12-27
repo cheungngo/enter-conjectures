@@ -1,0 +1,47 @@
+{
+  "study_id": "EMOL06vY",
+  "track": "Track G",
+  "title": "160-Study Cross-Series SHARED_LINEAGE Audit (EMOL01\u2013EMOL06) & SEP-001\u2013SEP-051 Integrity",
+  "enter_conjectures_anchors": [
+    "EMOL01..05_continuity",
+    "v124.0.0"
+  ],
+  "public_streams": [
+    "S18_Programme_EC2026_Manifests"
+  ],
+  "enter_mol_subsystems": [
+    "registry",
+    "core"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "separation_rules": [
+    "SEP-001..SEP-051"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "series_study_counts": {
+      "EMOL01": 25,
+      "EMOL02": 27,
+      "EMOL03": 27,
+      "EMOL04": 27,
+      "EMOL05": 27,
+      "EMOL06": 27
+    },
+    "cumulative_emol_studies": 160,
+    "unique_emol06_study_ids": 27,
+    "duplicate_study_ids": 0,
+    "active_separation_rules_total": 51,
+    "ast_traps_total": 0,
+    "silent_coercions_total": 0,
+    "shared_lineage_leakage_violations": 0
+  },
+  "verdict": "SUPPORTED_160_STUDY_ZERO_LEAKAGE_AUDIT_PASSED",
+  "falsification_note": "Verified 160 cumulative EMOL studies across EMOL01\u2013EMOL06, 0 duplicate IDs, 51/51 active separation rules, and 0 SHARED_LINEAGE split leakage violations.",
+  "suite": "EMOL06"
+}

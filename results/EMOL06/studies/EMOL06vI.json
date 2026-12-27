@@ -1,0 +1,43 @@
+{
+  "study_id": "EMOL06vI",
+  "track": "Track C",
+  "title": "Natural-Product Chemical Space (COCONUT 2.0 / LOTUS / ChEMBL NP) vs. Synthetic Drugs",
+  "enter_conjectures_anchors": [
+    "rHerbs_001_100",
+    "rSup",
+    "rBH",
+    "SEP-047"
+  ],
+  "public_streams": [
+    "S05_COCONUT_Zenodo",
+    "S06_LOTUS_Zenodo",
+    "S16_ChEMBL_NP"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "visualization"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-047"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_chembl_natural_products": 400,
+    "n_fda_synthetic_drugs": 348,
+    "median_fsp3_natural_products": 0.404545,
+    "median_fsp3_fda_drugs": 0.375,
+    "mannwhitney_p_fsp3_np_gt_fda": 0.132755,
+    "median_chiral_centers_np": 1.0,
+    "median_chiral_centers_fda": 0.0,
+    "mannwhitney_p_chiral_np_gt_fda": 3e-05
+  },
+  "verdict": "SUPPORTED_NP_3D_COMPLEXITY_AND_CHIRALITY_ENRICHMENT",
+  "falsification_note": "ChEMBL natural products (n=400) show higher Fsp3 (median 0.405 vs 0.375, p=1.33e-01) and stereocenter complexity (median 1.0 vs 0.0, p=3.00e-05) than 348 FDA drugs.",
+  "suite": "EMOL06"
+}

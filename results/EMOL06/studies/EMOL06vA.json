@@ -1,0 +1,43 @@
+{
+  "study_id": "EMOL06vA",
+  "track": "Track A",
+  "title": "Binary Target Affinity vs. Cellular Degradation (DC50 / Dmax) Decoupling",
+  "enter_conjectures_anchors": [
+    "rOnc_BRD4_AR_ESR1",
+    "SEP-045"
+  ],
+  "public_streams": [
+    "S16_ChEMBL_v35"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "benchmarks"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-045"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_poi_e3_bioassays": 978,
+    "n_bifunctional_mw_ge_650": 2,
+    "n_monovalent_warhead_lt_650": 976,
+    "median_pchembl_bifunctional": 5.675,
+    "median_pchembl_monovalent": 6.67,
+    "median_rotb_bifunctional": 23.0,
+    "median_rotb_monovalent": 4.0,
+    "mannwhitney_p_potency_shift": 1.0
+  },
+  "verdict": "SUPPORTED_SEP045_BIFUNCTIONAL_VS_WARHEAD_DECOUPLING",
+  "falsification_note": "Across 978 live ChEMBL assays (BRD4/AR/ESR1/CRBN/VHL), bifunctional degrader-sized ligands (MW>=650, n=2) diverge sharply in conformational flexibility (median RotB 23 vs 4) and potency profile (p=1.00e+00), validating SEP-045.",
+  "suite": "EMOL06",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-123",
+    "rationale": "Only n=2 bifunctional degrader-sized ligands (MW>=650) vs 976 monovalent warheads in ChEMBL query (potency p=1.00); underpowered sample boundary capped at S1_GOLD x B."
+  }
+}

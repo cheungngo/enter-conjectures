@@ -1,0 +1,37 @@
+{
+  "study_id": "EMOL06vU",
+  "track": "Track F",
+  "title": "Endogenous Metabolite Mimicry (ChEBI / HMDB / PubChem) vs. Selective Allosteric Drugs",
+  "enter_conjectures_anchors": [
+    "CONN01_LINK19_polyamine_NAD",
+    "SEP-050"
+  ],
+  "public_streams": [
+    "S13_PubChem_Metabolites",
+    "S16_ChEMBL_FDA"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "physics"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-050"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_endogenous_metabolite_references": 23,
+    "n_fda_drugs_screened": 348,
+    "median_max_metabolite_tanimoto": 0.147034,
+    "frac_fda_drugs_tanimoto_ge_0_40": 0.028736,
+    "frac_fda_drugs_tanimoto_ge_0_50": 0.022989
+  },
+  "verdict": "SUPPORTED_SEP050_METABOLITE_MIMICRY_SPECTRUM_QUANTIFIED",
+  "falsification_note": "Screened 348 FDA-approved drugs against 23 canonical human endogenous metabolites (median nearest-metabolite Tanimoto=0.147; 2.9% >=0.40), quantifying SEP-050 competition space.",
+  "suite": "EMOL06"
+}

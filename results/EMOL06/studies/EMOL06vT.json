@@ -1,0 +1,72 @@
+{
+  "study_id": "EMOL06vT",
+  "track": "Track E",
+  "title": "Metalloenzyme Genetic Constraint & Environmental Toxicant Interaction Mapping",
+  "enter_conjectures_anchors": [
+    "REV001B",
+    "111A_SOD1_redox"
+  ],
+  "public_streams": [
+    "S16_UniProtKB",
+    "S17_EuropePMC"
+  ],
+  "enter_mol_subsystems": [
+    "literature"
+  ],
+  "enter_genomics_packages": [
+    "enter_ldsc",
+    "enter_magma",
+    "enter_fmap"
+  ],
+  "separation_rules": [
+    "SEP-049"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_metalloenzymes_profiled": 5,
+    "total_annotated_binding_sites": 49,
+    "epmc_2024_2026_metallo_ames_articles": 0,
+    "metallo_table": [
+      {
+        "gene": "CA2",
+        "seq_len": 260,
+        "n_binding_sites": 4,
+        "n_variants": 7
+      },
+      {
+        "gene": "CA9",
+        "seq_len": 459,
+        "n_binding_sites": 4,
+        "n_variants": 2
+      },
+      {
+        "gene": "MMP9",
+        "seq_len": 707,
+        "n_binding_sites": 21,
+        "n_variants": 9
+      },
+      {
+        "gene": "HDAC6",
+        "seq_len": 1215,
+        "n_binding_sites": 12,
+        "n_variants": 2
+      },
+      {
+        "gene": "SOD1",
+        "seq_len": 154,
+        "n_binding_sites": 8,
+        "n_variants": 81
+      }
+    ]
+  },
+  "verdict": "SUPPORTED_METALLOENZYME_BINDING_SITE_CONSTRAINT_MAPPED",
+  "falsification_note": "Mapped 49 annotated catalytic/metal binding sites across 5 human metalloenzymes alongside 0 live 2024\u20132026 Europe PMC articles.",
+  "suite": "EMOL06",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-123",
+    "rationale": "Zero live 2024-2026 Europe PMC articles returned (epmc_2024_2026_metallo_ames_articles=0) alongside 5 metalloenzymes; partial-stream boundary capped at S1_GOLD x B."
+  }
+}

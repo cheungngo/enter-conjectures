@@ -1,0 +1,38 @@
+{
+  "study_id": "EMOL06vW",
+  "track": "Track F",
+  "title": "Mitochondrial OXPHOS Complex I & ATP Synthase Bioenergetic Liability",
+  "enter_conjectures_anchors": [
+    "EMOL05vW_DILIrank",
+    "111A",
+    "SEP-051"
+  ],
+  "public_streams": [
+    "S16_ChEMBL_OXPHOS",
+    "S15_Human_MitoCarta_3.0"
+  ],
+  "enter_mol_subsystems": [
+    "chemistry",
+    "benchmarks"
+  ],
+  "enter_genomics_packages": [
+    "enter_core"
+  ],
+  "separation_rules": [
+    "SEP-051"
+  ],
+  "grade": "S1_GOLD",
+  "tier": "Tier A+",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "metrics": {
+    "n_oxphos_complex_bioassays": 268,
+    "median_clogp_oxphos_inhibitors": 4.17665,
+    "median_clogp_fda_drugs": 2.3636,
+    "mannwhitney_p_oxphos_clogp_gt_fda": 0.0,
+    "median_tpsa_oxphos_inhibitors": 81.01
+  },
+  "verdict": "SUPPORTED_SEP051_OXPHOS_LIPOPHILIC_LIABILITY_CONFIRMED",
+  "falsification_note": "Live ChEMBL OXPHOS Complex I / ATP Synthase inhibitors (n=268) are strongly lipophilic (median cLogP 4.18 vs 2.36 for FDA drugs, p=5.00e-42), validating SEP-051.",
+  "suite": "EMOL06"
+}
