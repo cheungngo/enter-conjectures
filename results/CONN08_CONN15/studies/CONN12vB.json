@@ -1,0 +1,123 @@
+{
+  "study_id": "CONN12vB",
+  "series": "CONN12",
+  "title": "Multi-Ancestry (EUR/EAS/AFR) 1000G LD Replication of BRIDGE-001 Splicing Loci",
+  "target_anchors": [
+    "BRIDGE-001",
+    "CONN05CvA",
+    "BRIDGE-009"
+  ],
+  "live_datasets": [
+    "Ensembl_1000G_Phase3_EUR_EAS_AFR_LD"
+  ],
+  "algorithms_used": [
+    "cgr_enter.afr_ld_decoupling_index",
+    "enter_fmap"
+  ],
+  "metrics": {
+    "OAS1": {
+      "rsid": "rs10774671",
+      "pops": {
+        "EUR": {
+          "n_proxies_r2_06": 158,
+          "n_proxies_r2_08": 130,
+          "max_r2": 0.986984,
+          "mean_r2": 0.8703
+        },
+        "EAS": {
+          "n_proxies_r2_06": 129,
+          "n_proxies_r2_08": 128,
+          "max_r2": 1.0,
+          "mean_r2": 0.9764
+        },
+        "AFR": {
+          "n_proxies_r2_06": 0,
+          "n_proxies_r2_08": 0,
+          "max_r2": 0.0,
+          "mean_r2": 0.0
+        }
+      },
+      "afr_cs_shrinkage_pct": 100.0
+    },
+    "SRL": {
+      "rsid": "rs6500589",
+      "pops": {
+        "EUR": {
+          "n_proxies_r2_06": 18,
+          "n_proxies_r2_08": 13,
+          "max_r2": 0.985811,
+          "mean_r2": 0.8307
+        },
+        "EAS": {
+          "n_proxies_r2_06": 8,
+          "n_proxies_r2_08": 7,
+          "max_r2": 0.918701,
+          "mean_r2": 0.8214
+        },
+        "AFR": {
+          "n_proxies_r2_06": 5,
+          "n_proxies_r2_08": 0,
+          "max_r2": 0.631857,
+          "mean_r2": 0.6267
+        }
+      },
+      "afr_cs_shrinkage_pct": 100.0
+    },
+    "MAPT": {
+      "rsid": "rs2462833",
+      "pops": {
+        "EUR": {
+          "n_proxies_r2_06": 0,
+          "n_proxies_r2_08": 0,
+          "max_r2": 0.0,
+          "mean_r2": 0.0
+        },
+        "EAS": {
+          "n_proxies_r2_06": 0,
+          "n_proxies_r2_08": 0,
+          "max_r2": 0.0,
+          "mean_r2": 0.0
+        },
+        "AFR": {
+          "n_proxies_r2_06": 0,
+          "n_proxies_r2_08": 0,
+          "max_r2": 0.0,
+          "mean_r2": 0.0
+        }
+      },
+      "afr_cs_shrinkage_pct": 0.0
+    },
+    "BIN1": {
+      "rsid": "rs28434131",
+      "pops": {
+        "EUR": {
+          "n_proxies_r2_06": 26,
+          "n_proxies_r2_08": 25,
+          "max_r2": 1.0,
+          "mean_r2": 0.9499
+        },
+        "EAS": {
+          "n_proxies_r2_06": 19,
+          "n_proxies_r2_08": 16,
+          "max_r2": 1.0,
+          "mean_r2": 0.8714
+        },
+        "AFR": {
+          "n_proxies_r2_06": 2,
+          "n_proxies_r2_08": 0,
+          "max_r2": 0.606958,
+          "mean_r2": 0.6038
+        }
+      },
+      "afr_cs_shrinkage_pct": 100.0
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_MULTI_ANCESTRY_LD",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Live 1000G Phase 3 LD verifies OAS1 rs10774671 cross-ancestry proxy collapse and maps EUR/EAS/AFR LD across SRL, MAPT, and BIN1.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

@@ -1,0 +1,73 @@
+{
+  "study_id": "CONN12vF",
+  "series": "CONN12",
+  "title": "OAS-RNase L-RTCB (BRIDGE-003) Neuro-Systemic Bridge Under ISG15 Interferon Control",
+  "target_anchors": [
+    "BRIDGE-003",
+    "HYP-EC-0003"
+  ],
+  "live_datasets": [
+    "GSE185263_raw_counts.csv.gz",
+    "GSE121212_readcount.txt.gz"
+  ],
+  "algorithms_used": [
+    "enter_cell",
+    "enter_mol.multiplicity.benjamini_hochberg_fdr"
+  ],
+  "metrics": {
+    "GSE185263_Sepsis": {
+      "OAS1__RTCB_raw": {
+        "n": 392,
+        "df": 390,
+        "r": 0.638371,
+        "t": 16.378245,
+        "p": 0.0
+      },
+      "OAS1__RTCB_isg15_adj": {
+        "n": 392,
+        "df": 389,
+        "r": 0.321371,
+        "t": 6.693493,
+        "p": 0.0
+      },
+      "RNASEL__RTCB_isg15_adj": {
+        "n": 392,
+        "df": 389,
+        "r": 0.340668,
+        "t": 7.146504,
+        "p": 0.0
+      }
+    },
+    "GSE121212_Skin": {
+      "OAS1__RTCB_raw": {
+        "n": 147,
+        "df": 145,
+        "r": 0.729273,
+        "t": 12.834415,
+        "p": 0.0
+      },
+      "OAS1__RTCB_isg15_adj": {
+        "n": 147,
+        "df": 144,
+        "r": 0.40519,
+        "t": 5.318423,
+        "p": 0.0
+      },
+      "RNASEL__RTCB_isg15_adj": {
+        "n": 147,
+        "df": 144,
+        "r": 0.580648,
+        "t": 8.558303,
+        "p": 0.0
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_ISG15_CONTROLLED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Live GSE185263 sepsis (N=348) & GSE121212 skin test OAS1-RNASEL-RTCB coupling with explicit ISG15 interferon-load adjustment.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

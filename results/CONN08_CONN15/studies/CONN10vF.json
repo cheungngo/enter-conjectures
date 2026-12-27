@@ -1,0 +1,46 @@
+{
+  "study_id": "CONN10vF",
+  "series": "CONN10",
+  "title": "ChEMBL 37 SIRT5-ODC1-PDCD1 Bioactivity & MitoCarta Toxicity Firewall",
+  "target_anchors": [
+    "HYP-EC-0042",
+    "HYP-EC-0045"
+  ],
+  "live_datasets": [
+    "ChEMBL_37_REST",
+    "Human.MitoPathways3.0.gmx"
+  ],
+  "algorithms_used": [
+    "enter_mol.credibility.robust_pareto"
+  ],
+  "metrics": {
+    "SIRT5": {
+      "target_chembl_id": "CHEMBL2163183",
+      "n_potent": 50,
+      "max_pchembl": 11.0,
+      "unique_mols": 43
+    },
+    "ODC1": {
+      "target_chembl_id": "CHEMBL1869",
+      "n_potent": 14,
+      "max_pchembl": 7.52,
+      "unique_mols": 14
+    },
+    "PDCD1": {
+      "target_chembl_id": "CHEMBL3307223",
+      "n_potent": 2,
+      "max_pchembl": 8.51,
+      "unique_mols": 2
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "SUPPORTED_CHEMBL_ANCHORS",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[LINCS_L1000_19.9GB_GCTX_DEFERRED_TO_COLAB]"
+  ],
+  "summary": "ChEMBL 37 catalogs potent bioactivity profiles for SIRT5, ODC1, and PDCD1 to anchor downstream polyamine/mitochondrial repurposing.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

@@ -1,0 +1,108 @@
+{
+  "study_id": "CONN14vE",
+  "series": "CONN14",
+  "title": "Sex-Stratified openFDA FAERS True-PS Pharmacovigilance of Estrogen-Axis Modulators",
+  "target_anchors": [
+    "BRIDGE-005",
+    "BRIDGE-010",
+    "rHerbs060"
+  ],
+  "live_datasets": [
+    "openFDA_FAERS_Live"
+  ],
+  "algorithms_used": [
+    "enter_mol.calibration.split_conformal.wilson_proportion_interval"
+  ],
+  "metrics": {
+    "TAMOXIFEN": {
+      "drug": "TAMOXIFEN",
+      "status": "bot_MISS[FAERS_UNAVAILABLE]"
+    },
+    "RALOXIFENE": {
+      "drug": "RALOXIFENE",
+      "total_mentions": 3369,
+      "sampled": 100,
+      "true_ps": 32,
+      "bystander": 68,
+      "true_ps_rate": 0.32,
+      "wilson_95ci": [
+        0.236691,
+        0.416626
+      ],
+      "bystander_inflation_ratio": 3.125,
+      "female_true_ps": 32,
+      "male_true_ps": 0,
+      "top_reactions": [
+        [
+          "OSTEONECROSIS OF JAW",
+          4
+        ],
+        [
+          "DIZZINESS",
+          3
+        ],
+        [
+          "COELIAC DISEASE",
+          3
+        ],
+        [
+          "ARTHRALGIA",
+          3
+        ],
+        [
+          "MUSCLE SPASMS",
+          3
+        ]
+      ]
+    },
+    "ANASTROZOLE": {
+      "drug": "ANASTROZOLE",
+      "total_mentions": 22656,
+      "sampled": 100,
+      "true_ps": 57,
+      "bystander": 43,
+      "true_ps_rate": 0.57,
+      "wilson_95ci": [
+        0.472154,
+        0.662667
+      ],
+      "bystander_inflation_ratio": 1.754,
+      "female_true_ps": 48,
+      "male_true_ps": 9,
+      "top_reactions": [
+        [
+          "HEART RATE IRREGULAR",
+          8
+        ],
+        [
+          "ATRIOVENTRICULAR BLOCK",
+          8
+        ],
+        [
+          "OSTEONECROSIS OF JAW",
+          8
+        ],
+        [
+          "MALIGNANT NEOPLASM PROGRESSION",
+          7
+        ],
+        [
+          "AUTOIMMUNE HEPATITIS",
+          6
+        ]
+      ]
+    },
+    "LEVOTHYROXINE": {
+      "drug": "LEVOTHYROXINE",
+      "status": "bot_MISS[FAERS_UNAVAILABLE]"
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SUPPORTED_SEX_FAERS_AUDIT",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Sex-stratified element-wise FAERS True-PS audit contrasts female/male AE ratios for SERMs and aromatase inhibitors vs LEVOTHYROXINE.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

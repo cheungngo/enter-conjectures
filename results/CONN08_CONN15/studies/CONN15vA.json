@@ -1,0 +1,53 @@
+{
+  "study_id": "CONN15vA",
+  "series": "CONN15",
+  "title": "Atlas v9 KM_MISSING Target Rescue: ATP5F1B (ATP5B Alias), ATP2A1 & CD28",
+  "target_anchors": [
+    "CONN-00531",
+    "CONN-00540",
+    "CONN-00542"
+  ],
+  "live_datasets": [
+    "GTEx_v8_eQTL_sQTL_API_v2",
+    "OpenTargets_v4_26.12",
+    "HPA_v26"
+  ],
+  "algorithms_used": [
+    "enter_coloc",
+    "enter_core"
+  ],
+  "metrics": {
+    "ATP5F1B": {
+      "gencodeId": "ENSG00000110955.8",
+      "n_eqtls": 250,
+      "n_sqtls": 58,
+      "yanai_tau": 0.655802,
+      "ot_diseases": 302,
+      "hpa_antibodies": 3
+    },
+    "ATP2A1": {
+      "gencodeId": "ENSG00000196296.13",
+      "n_eqtls": 250,
+      "n_sqtls": 14,
+      "yanai_tau": 0.998933,
+      "ot_diseases": 580,
+      "hpa_antibodies": 3
+    },
+    "CD28": {
+      "gencodeId": "ENSG00000178562.17",
+      "n_eqtls": 132,
+      "n_sqtls": 0,
+      "yanai_tau": 0.888505,
+      "ot_diseases": 968,
+      "hpa_antibodies": 2
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "KM_MISSING_RESCUED_3_OF_3",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Harmonizing legacy GENCODE v26 ATP5B->ATP5F1B rescues all 3 KM_MISSING Atlas v9 targets (ATP5F1B, ATP2A1, CD28) with live QTL+OT+HPA evidence.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

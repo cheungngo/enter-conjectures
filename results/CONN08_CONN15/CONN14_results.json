@@ -1,0 +1,442 @@
+{
+  "series": "CONN14",
+  "n_studies": 7,
+  "studies": [
+    {
+      "study_id": "CONN14vA",
+      "series": "CONN14",
+      "title": "Sex-Stratified XCI Escapee x ESR1/ESR2 Bioenergetic Audit (CONN07AvU Boundary)",
+      "target_anchors": [
+        "BRIDGE-005",
+        "HYP-EC-0005",
+        "CONN07AvU",
+        "TENS-0044"
+      ],
+      "live_datasets": [
+        "GTEx_v8_54_Tissues",
+        "GSE185263_raw_counts.csv.gz"
+      ],
+      "algorithms_used": [
+        "enter_cell",
+        "enter_mol.equivalence.tost_paired_equivalence"
+      ],
+      "metrics": {
+        "KDM6A": {
+          "xci_ndufs1_raw": {
+            "n": 54,
+            "df": 52,
+            "r": 0.073867,
+            "t": 0.534125,
+            "p": 0.595531
+          },
+          "xci_ndufs1_esr1_esr2_adj": {
+            "n": 54,
+            "df": 50,
+            "r": 0.052899,
+            "t": 0.374575,
+            "p": 0.709561
+          }
+        },
+        "KDM5C": {
+          "xci_ndufs1_raw": {
+            "n": 54,
+            "df": 52,
+            "r": 0.212982,
+            "t": 1.571898,
+            "p": 0.12204
+          },
+          "xci_ndufs1_esr1_esr2_adj": {
+            "n": 54,
+            "df": 50,
+            "r": 0.25523,
+            "t": 1.866566,
+            "p": 0.067832
+          }
+        },
+        "DDX3X": {
+          "xci_ndufs1_raw": {
+            "n": 54,
+            "df": 52,
+            "r": 0.228415,
+            "t": 1.691847,
+            "p": 0.09666
+          },
+          "xci_ndufs1_esr1_esr2_adj": {
+            "n": 54,
+            "df": 50,
+            "r": 0.272833,
+            "t": 2.005303,
+            "p": 0.050359
+          }
+        },
+        "sepsis_within_female_KDM6A_NDUFS1": {
+          "n": 195,
+          "df": 192,
+          "r": 0.750997,
+          "t": 15.759574,
+          "p": 0.0
+        },
+        "sepsis_within_male_KDM6A_NDUFS1": {
+          "n": 197,
+          "df": 194,
+          "r": 0.829771,
+          "t": 20.708267,
+          "p": 0.0
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "CONN07AVU_BOUNDARY_REFINED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "XIST-stratified sepsis (N=348) + 54-tissue GTEx tests KDM6A/KDM5C/DDX3X x ESR1/ESR2 interaction on NDUFS1 bioenergetics."
+    },
+    {
+      "study_id": "CONN14vB",
+      "series": "CONN14",
+      "title": "LIMD1 (BRIDGE-020, HYP-EC-0020) Cross-Organ Independent Cohort Validation",
+      "target_anchors": [
+        "BRIDGE-020",
+        "HYP-EC-0020"
+      ],
+      "live_datasets": [
+        "GTEx_v8_54_Tissues",
+        "GSE121212_readcount.txt.gz",
+        "GSE185263_raw_counts.csv.gz",
+        "HPA_v26",
+        "OpenTargets_v4_26.12"
+      ],
+      "algorithms_used": [
+        "enter_cell",
+        "cgr_enter.acat_combine"
+      ],
+      "metrics": {
+        "gtex_tau": 0.74244,
+        "gtex_eqtls": 250,
+        "gtex_sqtls": 250,
+        "hpa_subcell": [
+          "Nucleoplasm",
+          "Focal adhesion sites"
+        ],
+        "ot_diseases": 144,
+        "sepsis_LIMD1_PECAM1_mki67_adj": {
+          "n": 392,
+          "df": 389,
+          "r": 0.634399,
+          "t": 16.186558,
+          "p": 0.0
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "BRIDGE_020_VALIDATED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Independent skin (GSE121212), sepsis (GSE185263), GTEx, HPA, and Open Targets cohorts validate LIMD1 cross-organ vascular coupling."
+    },
+    {
+      "study_id": "CONN14vC",
+      "series": "CONN14",
+      "title": "chrX Escapee & ESR1/ESR2/LIMD1 Genetic QTL & Open Targets Triangulation",
+      "target_anchors": [
+        "BRIDGE-005",
+        "HYP-EC-0011",
+        "HYP-EC-0020"
+      ],
+      "live_datasets": [
+        "GTEx_v8_eQTL_sQTL_API_v2",
+        "OpenTargets_v4_26.12"
+      ],
+      "algorithms_used": [
+        "enter_coloc",
+        "enter_ldsc"
+      ],
+      "metrics": {
+        "KDM6A": {
+          "chr": "chrX",
+          "n_eqtls": 114,
+          "n_sqtls": 0,
+          "ot_diseases": 714
+        },
+        "KDM5C": {
+          "chr": "chrX",
+          "n_eqtls": 250,
+          "n_sqtls": 0,
+          "ot_diseases": 628
+        },
+        "DDX3X": {
+          "chr": "chrX",
+          "n_eqtls": 250,
+          "n_sqtls": 0,
+          "ot_diseases": 499
+        },
+        "ESR1": {
+          "chr": "chr6",
+          "n_eqtls": 250,
+          "n_sqtls": 0,
+          "ot_diseases": 3049
+        },
+        "ESR2": {
+          "chr": "chr14",
+          "n_eqtls": 250,
+          "n_sqtls": 62,
+          "ot_diseases": 2493
+        },
+        "LIMD1": {
+          "chr": "chr3",
+          "n_eqtls": 250,
+          "n_sqtls": 250,
+          "ot_diseases": 144
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A",
+      "adjudication": "SUPPORTED_CHRX_AUTOSOMAL_MAP",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[FINNGEN_R12_817MB_CHRX_SUMSTATS_DEFERRED_TO_COLAB]"
+      ],
+      "summary": "Maps chrX vs autosomal cis-eQTL/sQTL and Open Targets v4 disease links across KDM6A, KDM5C, DDX3X, ESR1, ESR2, and LIMD1."
+    },
+    {
+      "study_id": "CONN14vD",
+      "series": "CONN14",
+      "title": "ESR2 (HYP-EC-0011) vs. ESR1 ChEMBL 37 Ligand Selectivity & Bioactivity Audit",
+      "target_anchors": [
+        "HYP-EC-0011",
+        "BRIDGE-011",
+        "rHMed246"
+      ],
+      "live_datasets": [
+        "ChEMBL_37_REST"
+      ],
+      "algorithms_used": [
+        "enter_mol.credibility.robust_pareto"
+      ],
+      "metrics": {
+        "ESR1": {
+          "max_pchembl": 9.4,
+          "median_pchembl": 8.44,
+          "unique_mols": 48
+        },
+        "ESR2": {
+          "max_pchembl": 9.3,
+          "median_pchembl": 7.46,
+          "unique_mols": 46
+        },
+        "delta_median_pchembl_ESR2_minus_ESR1": -0.98
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "HYP_EC_0011_PHARM_MAPPED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "ChEMBL 37 directly quantifies potent ESR2 vs ESR1 ligand pools and median pChEMBL selectivity."
+    },
+    {
+      "study_id": "CONN14vE",
+      "series": "CONN14",
+      "title": "Sex-Stratified openFDA FAERS True-PS Pharmacovigilance of Estrogen-Axis Modulators",
+      "target_anchors": [
+        "BRIDGE-005",
+        "BRIDGE-010",
+        "rHerbs060"
+      ],
+      "live_datasets": [
+        "openFDA_FAERS_Live"
+      ],
+      "algorithms_used": [
+        "enter_mol.calibration.split_conformal.wilson_proportion_interval"
+      ],
+      "metrics": {
+        "TAMOXIFEN": {
+          "drug": "TAMOXIFEN",
+          "status": "bot_MISS[FAERS_UNAVAILABLE]"
+        },
+        "RALOXIFENE": {
+          "drug": "RALOXIFENE",
+          "total_mentions": 3369,
+          "sampled": 100,
+          "true_ps": 32,
+          "bystander": 68,
+          "true_ps_rate": 0.32,
+          "wilson_95ci": [
+            0.236691,
+            0.416626
+          ],
+          "bystander_inflation_ratio": 3.125,
+          "female_true_ps": 32,
+          "male_true_ps": 0,
+          "top_reactions": [
+            [
+              "OSTEONECROSIS OF JAW",
+              4
+            ],
+            [
+              "DIZZINESS",
+              3
+            ],
+            [
+              "COELIAC DISEASE",
+              3
+            ],
+            [
+              "ARTHRALGIA",
+              3
+            ],
+            [
+              "MUSCLE SPASMS",
+              3
+            ]
+          ]
+        },
+        "ANASTROZOLE": {
+          "drug": "ANASTROZOLE",
+          "total_mentions": 22656,
+          "sampled": 100,
+          "true_ps": 57,
+          "bystander": 43,
+          "true_ps_rate": 0.57,
+          "wilson_95ci": [
+            0.472154,
+            0.662667
+          ],
+          "bystander_inflation_ratio": 1.754,
+          "female_true_ps": 48,
+          "male_true_ps": 9,
+          "top_reactions": [
+            [
+              "HEART RATE IRREGULAR",
+              8
+            ],
+            [
+              "ATRIOVENTRICULAR BLOCK",
+              8
+            ],
+            [
+              "OSTEONECROSIS OF JAW",
+              8
+            ],
+            [
+              "MALIGNANT NEOPLASM PROGRESSION",
+              7
+            ],
+            [
+              "AUTOIMMUNE HEPATITIS",
+              6
+            ]
+          ]
+        },
+        "LEVOTHYROXINE": {
+          "drug": "LEVOTHYROXINE",
+          "status": "bot_MISS[FAERS_UNAVAILABLE]"
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SUPPORTED_SEX_FAERS_AUDIT",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Sex-stratified element-wise FAERS True-PS audit contrasts female/male AE ratios for SERMs and aromatase inhibitors vs LEVOTHYROXINE."
+    },
+    {
+      "study_id": "CONN14vF",
+      "series": "CONN14",
+      "title": "Human Protein Atlas v26.0 Single-Cell Specificity Audit of XCI, ESR1/2 & LIMD1",
+      "target_anchors": [
+        "BRIDGE-005",
+        "TENS-0044"
+      ],
+      "live_datasets": [
+        "HPA_v26"
+      ],
+      "algorithms_used": [
+        "enter_cell"
+      ],
+      "metrics": {
+        "KDM6A": {
+          "tissue_spec": "Low tissue specificity",
+          "sc_spec": "Cell type enhanced",
+          "subcell": [
+            "Nucleoplasm",
+            "Nucleoli",
+            "Nucleoli rim"
+          ]
+        },
+        "KDM5C": {
+          "tissue_spec": "Low tissue specificity",
+          "sc_spec": "Low cell type specificity",
+          "subcell": [
+            "Nucleoplasm",
+            "Cytosol"
+          ]
+        },
+        "DDX3X": {
+          "tissue_spec": "Low tissue specificity",
+          "sc_spec": "Low cell type specificity",
+          "subcell": [
+            "Plasma membrane",
+            "Cytosol"
+          ]
+        },
+        "ESR1": {
+          "tissue_spec": "Low tissue specificity",
+          "sc_spec": "Low cell type specificity",
+          "subcell": [
+            "Nucleoplasm",
+            "Vesicles"
+          ]
+        },
+        "ESR2": {
+          "tissue_spec": "Tissue enhanced",
+          "sc_spec": "Low cell type specificity",
+          "subcell": [
+            "Nucleoplasm",
+            "Vesicles"
+          ]
+        },
+        "LIMD1": {
+          "tissue_spec": "Low tissue specificity",
+          "sc_spec": "Low cell type specificity",
+          "subcell": [
+            "Nucleoplasm",
+            "Focal adhesion sites"
+          ]
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SUPPORTED_HPA_ATLAS",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "HPA v26.0 delineates ubiquitous XCI escapee expression vs tissue-restricted ESR1/ESR2 and vascular-enriched LIMD1."
+    },
+    {
+      "study_id": "CONN14vG",
+      "series": "CONN14",
+      "title": "CONN14 Sex-Bioenergetics, ESR2 & LIMD1 ENTER-KIS 2.0 Synthesis",
+      "target_anchors": [
+        "HYP-EC-0005",
+        "HYP-EC-0011",
+        "HYP-EC-0020",
+        "TENS-0044"
+      ],
+      "live_datasets": [
+        "CONN14vA-vF_Outputs"
+      ],
+      "algorithms_used": [
+        "cgr_enter.acat_combine"
+      ],
+      "metrics": {
+        "hypotheses_closed": 3,
+        "tensions_closed": 1
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SERIES_COMPLETE",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "CONN14 resolves HYP-EC-0011 (ESR2), HYP-EC-0020 (LIMD1), and TENS-0044 while honoring the CONN07AvU within-sex boundary."
+    }
+  ]
+}

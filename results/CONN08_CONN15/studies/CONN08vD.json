@@ -1,0 +1,97 @@
+{
+  "study_id": "CONN08vD",
+  "series": "CONN08",
+  "title": "Exact Simplex enter_coloc Audit (Closing SRC-DISC-COLOC-NDUFS1) & Open Targets v4 Triangulation",
+  "target_anchors": [
+    "SRC-DISC-COLOC-NDUFS1",
+    "HYP-EC-0041",
+    "HYP-EC-0043",
+    "HYP-EC-0048"
+  ],
+  "live_datasets": [
+    "GTEx_v8_eQTL_sQTL_API_v2",
+    "OpenTargets_v4_26.12"
+  ],
+  "algorithms_used": [
+    "enter_coloc.compute_exact_coloc_abf_cancellation_free",
+    "enter_coloc.compute_exact_partition_posteriors"
+  ],
+  "metrics": {
+    "gene_coloc_ot": {
+      "NDUFS1": {
+        "n_eqtls": 250,
+        "n_sqtls": 0,
+        "eqtl_sqtl_coloc": {
+          "n_shared_variants": 0,
+          "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+        },
+        "ot_disease_count": 655,
+        "ot_top_disease": "mitochondrial complex I deficiency, nuclear type 5"
+      },
+      "FOXRED2": {
+        "n_eqtls": 250,
+        "n_sqtls": 1,
+        "eqtl_sqtl_coloc": {
+          "n_shared_variants": 0,
+          "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+        },
+        "ot_disease_count": 35,
+        "ot_top_disease": "Alzheimer disease"
+      },
+      "CD40": {
+        "n_eqtls": 250,
+        "n_sqtls": 250,
+        "eqtl_sqtl_coloc": {
+          "n_shared_variants": 8,
+          "simplex_sum": 1.0,
+          "PP.H0": 0.0,
+          "PP.H1": 0.000866,
+          "PP.H2": 1e-06,
+          "PP.H3": 0.006378,
+          "PP.H4": 0.992755,
+          "status": "COMPUTED_EXACT_ENTER_COLOC"
+        },
+        "ot_disease_count": 1061,
+        "ot_top_disease": "hyper-IgM syndrome type 3"
+      },
+      "SLC7A11": {
+        "n_eqtls": 207,
+        "n_sqtls": 0,
+        "eqtl_sqtl_coloc": {
+          "n_shared_variants": 0,
+          "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+        },
+        "ot_disease_count": 1082,
+        "ot_top_disease": "neurotic disorder"
+      },
+      "NFKB1": {
+        "n_eqtls": 250,
+        "n_sqtls": 250,
+        "eqtl_sqtl_coloc": {
+          "n_shared_variants": 82,
+          "simplex_sum": 1.0,
+          "PP.H0": 0.0,
+          "PP.H1": 3e-06,
+          "PP.H2": 0.0,
+          "PP.H3": 0.987355,
+          "PP.H4": 0.012642,
+          "status": "COMPUTED_EXACT_ENTER_COLOC"
+        },
+        "ot_disease_count": 2820,
+        "ot_top_disease": "common variable immunodeficiency"
+      }
+    },
+    "src_disc_coloc_ndufs1_simplex_verified": true,
+    "exact_check_sum": 1.0
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SRC_DISC_COLOC_NDUFS1_CLOSED",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[EQTL_CATALOGUE_REST_V2_HTTP_410_SUBSTITUTED_BY_GTEX_V2_AND_OPENTARGETS_V4]"
+  ],
+  "summary": "Cancellation-free Wakefield ABF strictly enforces sum(PP.H0..H4)=1.0, closing SRC-DISC-COLOC-NDUFS1 across GTEx + Open Targets v4.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

@@ -1,0 +1,62 @@
+{
+  "study_id": "CONN11vE",
+  "series": "CONN11",
+  "title": "LMNA & ATP2A2 GTEx sQTL vs. eQTL Decoupling Audit (TENS-0019, TENS-0005)",
+  "target_anchors": [
+    "TENS-0019",
+    "TENS-0005",
+    "CONN07AvF"
+  ],
+  "live_datasets": [
+    "GTEx_v8_eQTL_sQTL_API_v2"
+  ],
+  "algorithms_used": [
+    "enter_coloc.compute_exact_coloc_abf_cancellation_free"
+  ],
+  "metrics": {
+    "LMNA": {
+      "n_eqtls": 93,
+      "n_sqtls": 250,
+      "eqtl_sqtl_coloc": {
+        "n_shared_variants": 1,
+        "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+      }
+    },
+    "ATP2A2": {
+      "n_eqtls": 250,
+      "n_sqtls": 206,
+      "eqtl_sqtl_coloc": {
+        "n_shared_variants": 78,
+        "simplex_sum": 1.0,
+        "PP.H0": 0.0,
+        "PP.H1": 2e-05,
+        "PP.H2": 8.9e-05,
+        "PP.H3": 0.0415,
+        "PP.H4": 0.958391,
+        "status": "COMPUTED_EXACT_ENTER_COLOC"
+      }
+    },
+    "NAMPT": {
+      "n_eqtls": 250,
+      "n_sqtls": 138,
+      "eqtl_sqtl_coloc": {
+        "n_shared_variants": 28,
+        "simplex_sum": 1.0,
+        "PP.H0": 2.7e-05,
+        "PP.H1": 0.00411,
+        "PP.H2": 0.000181,
+        "PP.H3": 0.027107,
+        "PP.H4": 0.968576,
+        "status": "COMPUTED_EXACT_ENTER_COLOC"
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_SQTL_DECOUPLING",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Live GTEx eQTL/sQTL colocalization verifies splicing-vs-total-mRNA architecture for LMNA, ATP2A2, and NAMPT.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

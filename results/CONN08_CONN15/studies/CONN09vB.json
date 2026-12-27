@@ -1,0 +1,88 @@
+{
+  "study_id": "CONN09vB",
+  "series": "CONN09",
+  "title": "CGR-v2 Driver-Removal & Tissue-Covariance Genetic Matrix Across 11 Core Synaptic Anchors",
+  "target_anchors": [
+    "CGR-v2_4_Disorder_TWAS",
+    "BRIDGE-004"
+  ],
+  "live_datasets": [
+    "OpenTargets_v4_26.12",
+    "GTEx_v8_54_Tissues"
+  ],
+  "algorithms_used": [
+    "enter_twas",
+    "enter_magma",
+    "cgr_enter.bh_reject_mask"
+  ],
+  "metrics": {
+    "anchor_scores": {
+      "STIM1": {
+        "total_disease_links": 2326,
+        "top_score": 0.79258,
+        "top_disease": "myopathy, tubular aggregate, 1"
+      },
+      "NUP153": {
+        "total_disease_links": 154,
+        "top_score": 0.543188,
+        "top_disease": "HIV infectious disease"
+      },
+      "SLC12A5": {
+        "total_disease_links": 456,
+        "top_score": 0.70555,
+        "top_disease": "malignant migrating partial seizures of infancy"
+      },
+      "MAPK3": {
+        "total_disease_links": 1436,
+        "top_score": 0.623974,
+        "top_disease": "cancer"
+      },
+      "GRIN1": {
+        "total_disease_links": 1152,
+        "top_score": 0.845294,
+        "top_disease": "neurodevelopmental disorder with or without hyperkinetic movements and seizures, autosomal dominant"
+      },
+      "GRIN2A": {
+        "total_disease_links": 961,
+        "top_score": 0.839633,
+        "top_disease": "Landau-Kleffner syndrome"
+      },
+      "GRIA1": {
+        "total_disease_links": 439,
+        "top_score": 0.726559,
+        "top_disease": "intellectual developmental disorder, autosomal dominant 67"
+      },
+      "ADORA1": {
+        "total_disease_links": 618,
+        "top_score": 0.732871,
+        "top_disease": "asthma"
+      },
+      "ADORA2A": {
+        "total_disease_links": 943,
+        "top_score": 0.609936,
+        "top_disease": "Parkinson disease"
+      },
+      "ADK": {
+        "total_disease_links": 420,
+        "top_score": 0.779778,
+        "top_disease": "adenosine kinase deficiency"
+      },
+      "NT5E": {
+        "total_disease_links": 1168,
+        "top_score": 0.720989,
+        "top_disease": "hereditary arterial and articular multiple calcification syndrome"
+      }
+    },
+    "mean_score_full": 0.720032,
+    "lodo_min_mean": 0.707506,
+    "lodo_max_mean": 0.737716
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SUPPORTED_DRIVER_REMOVAL_ROBUST",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Leave-one-driver-out stability across 11 CGR-v2 anchors stays tight (mean=0.720, LODO range [0.708, 0.738]).",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

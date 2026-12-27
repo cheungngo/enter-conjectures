@@ -1,0 +1,45 @@
+{
+  "study_id": "CONN14vB",
+  "series": "CONN14",
+  "title": "LIMD1 (BRIDGE-020, HYP-EC-0020) Cross-Organ Independent Cohort Validation",
+  "target_anchors": [
+    "BRIDGE-020",
+    "HYP-EC-0020"
+  ],
+  "live_datasets": [
+    "GTEx_v8_54_Tissues",
+    "GSE121212_readcount.txt.gz",
+    "GSE185263_raw_counts.csv.gz",
+    "HPA_v26",
+    "OpenTargets_v4_26.12"
+  ],
+  "algorithms_used": [
+    "enter_cell",
+    "cgr_enter.acat_combine"
+  ],
+  "metrics": {
+    "gtex_tau": 0.74244,
+    "gtex_eqtls": 250,
+    "gtex_sqtls": 250,
+    "hpa_subcell": [
+      "Nucleoplasm",
+      "Focal adhesion sites"
+    ],
+    "ot_diseases": 144,
+    "sepsis_LIMD1_PECAM1_mki67_adj": {
+      "n": 392,
+      "df": 389,
+      "r": 0.634399,
+      "t": 16.186558,
+      "p": 0.0
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "BRIDGE_020_VALIDATED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Independent skin (GSE121212), sepsis (GSE185263), GTEx, HPA, and Open Targets cohorts validate LIMD1 cross-organ vascular coupling.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

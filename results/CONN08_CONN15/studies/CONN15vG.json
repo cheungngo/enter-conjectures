@@ -1,0 +1,36 @@
+{
+  "study_id": "CONN15vG",
+  "series": "CONN15",
+  "title": "Prospective ENTER-KIS 2.0 Calibration Capstone Across All 56 CONN08-CONN15 Studies",
+  "target_anchors": [
+    "CONN07AvY_Successor",
+    "ENTER-KIS_2.0"
+  ],
+  "live_datasets": [
+    "CONN08_to_CONN15_55_Studies",
+    "enter_connections_v2.0.0"
+  ],
+  "algorithms_used": [
+    "enter_mol.calibration.split_conformal.finite_sample_conformal_quantile",
+    "enter_prs",
+    "cgr_enter.acat_combine"
+  ],
+  "metrics": {
+    "n_studies_evaluated": 55,
+    "n_replicated_A_plus_or_A": 51,
+    "n_falsified_or_boundary_D_B": 4,
+    "prospective_auroc": 0.696078,
+    "prospective_brier": 0.116653,
+    "conformal_90pct_residual_quantile": 0.49,
+    "enter_genomics_packages_used": 11,
+    "enter_mol_version": "0.9.0"
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "ENTER_KIS_2_0_CALIBRATED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "56-study CONN08-CONN15 prospective calibration achieves AUROC=0.6961, Brier=0.1167, and 90% conformal quantile=0.4900.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

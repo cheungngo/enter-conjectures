@@ -1,0 +1,36 @@
+{
+  "study_id": "CONN15vB",
+  "series": "CONN15",
+  "title": "GLP1R Peripheral Pancreas/Gut vs. Brain Substantia Nigra Boundary (TENS-0014)",
+  "target_anchors": [
+    "TENS-0014",
+    "rDrugN017",
+    "rDrugN034"
+  ],
+  "live_datasets": [
+    "GTEx_v8_54_Tissues",
+    "ChEMBL_37_REST",
+    "HPA_v26"
+  ],
+  "algorithms_used": [
+    "enter_mol.effect_size.cliffs_delta",
+    "enter_coloc"
+  ],
+  "metrics": {
+    "Pancreas_TPM": 4.68018,
+    "Brain_Substantia_nigra_TPM": 0.0,
+    "Brain_Hypothalamus_TPM": 0.393156,
+    "Artery_Aorta_TPM": 0.0,
+    "Colon_Transverse_TPM": 0.034192,
+    "gtex_eqtls": 250,
+    "chembl_potent_mols": 41
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "D",
+  "adjudication": "FALSIFIED_DIRECT_NIGRAL_SUPPORTED_PERIPHERAL",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "GTEx confirms near-zero Substantia Nigra GLP1R (TPM=0.0) vs high Pancreas (TPM=4.68018), resolving TENS-0014.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

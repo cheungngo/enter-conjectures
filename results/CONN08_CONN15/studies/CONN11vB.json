@@ -1,0 +1,131 @@
+{
+  "study_id": "CONN11vB",
+  "series": "CONN11",
+  "title": "SENESCENCE-SLC7A11-CD40 & LMNA-Quiescence Coupling in Live Skin & Sepsis Cohorts",
+  "target_anchors": [
+    "HYP-EC-0051",
+    "HYP-EC-0053",
+    "HYP-EC-0047"
+  ],
+  "live_datasets": [
+    "GSE121212_readcount.txt.gz",
+    "GSE185263_raw_counts.csv.gz"
+  ],
+  "algorithms_used": [
+    "enter_spatial",
+    "enter_cell",
+    "enter_mol.multiplicity.benjamini_hochberg_fdr"
+  ],
+  "metrics": {
+    "GSE121212_Skin": {
+      "SLC7A11__CDKN1B": {
+        "raw": {
+          "n": 147,
+          "df": 145,
+          "r": 0.085732,
+          "t": 1.036167,
+          "p": 0.301849
+        },
+        "adj_MKI67_C1QA": {
+          "n": 147,
+          "df": 143,
+          "r": -0.087112,
+          "t": -1.045687,
+          "p": 0.29747
+        }
+      },
+      "CD40__CDKN1B": {
+        "raw": {
+          "n": 147,
+          "df": 145,
+          "r": 0.556255,
+          "t": 8.060302,
+          "p": 0.0
+        },
+        "adj_MKI67_C1QA": {
+          "n": 147,
+          "df": 143,
+          "r": 0.491615,
+          "t": 6.751005,
+          "p": 0.0
+        }
+      },
+      "LMNA__FOXO3": {
+        "raw": {
+          "n": 147,
+          "df": 145,
+          "r": 0.646432,
+          "t": 10.20232,
+          "p": 0.0
+        },
+        "adj_MKI67_C1QA": {
+          "n": 147,
+          "df": 143,
+          "r": 0.44786,
+          "t": 5.989941,
+          "p": 0.0
+        }
+      }
+    },
+    "GSE185263_Sepsis": {
+      "SLC7A11__CDKN1B": {
+        "raw": {
+          "n": 392,
+          "df": 390,
+          "r": 0.72892,
+          "t": 21.026923,
+          "p": 0.0
+        },
+        "adj_MKI67_C1QA": {
+          "n": 392,
+          "df": 388,
+          "r": 0.658574,
+          "t": 17.238689,
+          "p": 0.0
+        }
+      },
+      "CD40__CDKN1B": {
+        "raw": {
+          "n": 392,
+          "df": 390,
+          "r": 0.430615,
+          "t": 9.422306,
+          "p": 0.0
+        },
+        "adj_MKI67_C1QA": {
+          "n": 392,
+          "df": 388,
+          "r": 0.400218,
+          "t": 8.602373,
+          "p": 0.0
+        }
+      },
+      "LMNA__FOXO3": {
+        "raw": {
+          "n": 392,
+          "df": 390,
+          "r": 0.528951,
+          "t": 12.308849,
+          "p": 0.0
+        },
+        "adj_MKI67_C1QA": {
+          "n": 392,
+          "df": 388,
+          "r": 0.481184,
+          "t": 10.812257,
+          "p": 0.0
+        }
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SUPPORTED_CONFOUNDER_ADJUSTED",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[GSE238264_HCC_VISIUM_DEFERRED_TO_COLAB]"
+  ],
+  "summary": "Live GSE121212 and GSE185263 cohorts directly test SENESCENCE-SLC7A11-CD40 after MKI67 and C1QA residualization.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

@@ -1,0 +1,58 @@
+{
+  "study_id": "CONN15vF",
+  "series": "CONN15",
+  "title": "Suite 103B Unblocking: PDE4C & IL1RL1 Live Skin Paired DE (GSE121212) + GTEx Skin QTLs",
+  "target_anchors": [
+    "Suite_103B",
+    "103EvA"
+  ],
+  "live_datasets": [
+    "GSE121212_readcount.txt.gz",
+    "GTEx_v8_Skin_eQTL_sQTL",
+    "ChEMBL_37_REST"
+  ],
+  "algorithms_used": [
+    "enter_cell.paired_donor_contrast",
+    "enter_coloc"
+  ],
+  "metrics": {
+    "PDE4C": {
+      "skin_eqtls": 56,
+      "skin_sqtls": 0,
+      "gse121212_paired_AD": {
+        "n_pairs": 48,
+        "mean_log2fc": -0.336105,
+        "t": -1.893484,
+        "p": 0.064459
+      }
+    },
+    "IL1RL1": {
+      "skin_eqtls": 0,
+      "skin_sqtls": 13,
+      "gse121212_paired_AD": {
+        "n_pairs": 48,
+        "mean_log2fc": 0.19981,
+        "t": 1.087343,
+        "p": 0.28243
+      }
+    },
+    "NFKB1": {
+      "skin_eqtls": 146,
+      "skin_sqtls": 0,
+      "gse121212_paired_AD": {
+        "n_pairs": 48,
+        "mean_log2fc": 0.448349,
+        "t": 4.781623,
+        "p": 1.8e-05
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SUITE_103B_UNBLOCKED_LIVE",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Live GSE121212 paired AD lesional vs non-lesional skin + GTEx Skin eQTL/sQTLs unblock Suite 103B from S2_HIGHxM to live S1_GOLD.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

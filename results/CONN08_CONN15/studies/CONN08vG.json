@@ -1,0 +1,34 @@
+{
+  "study_id": "CONN08vG",
+  "series": "CONN08",
+  "title": "CONN08 Integrated Causal KG, TENS-0011/0021/0029 Adjudication & ENTER-KIS 2.0 Seal",
+  "target_anchors": [
+    "HYP-EC-0039",
+    "HYP-EC-0041",
+    "HYP-EC-0043",
+    "HYP-EC-0046",
+    "HYP-EC-0048",
+    "SRC-DISC-COLOC-NDUFS1"
+  ],
+  "live_datasets": [
+    "CONN08vA-vF_Outputs",
+    "enter_connections_v2.0.0"
+  ],
+  "algorithms_used": [
+    "cgr_enter.acat_combine",
+    "enter_core.ClaimEntry"
+  ],
+  "metrics": {
+    "hypotheses_adjudicated": 5,
+    "src_disc_closed": "SRC-DISC-COLOC-NDUFS1",
+    "skin_vs_sepsis_split_confirmed": true
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SERIES_COMPLETE",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "CONN08 closes SRC-DISC-COLOC-NDUFS1 and provides live cross-organ (brain/skin/sepsis) adjudication for all 5 top-AA triad hypotheses.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

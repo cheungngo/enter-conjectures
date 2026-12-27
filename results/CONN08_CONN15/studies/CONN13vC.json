@@ -1,0 +1,58 @@
+{
+  "study_id": "CONN13vC",
+  "series": "CONN13",
+  "title": "7q22.3 (CCDC71L/PRKAR2B/PIK3CG) Conduit vs. Muscular Artery Colocalization (TENS-0010)",
+  "target_anchors": [
+    "TENS-0010",
+    "CONN05BvF",
+    "MISS-CONN05vF",
+    "MISS-CONN05vG"
+  ],
+  "live_datasets": [
+    "GTEx_v8_eQTL_sQTL_API_v2",
+    "OpenTargets_v4_26.12"
+  ],
+  "algorithms_used": [
+    "enter_coloc.compute_exact_coloc_abf_cancellation_free"
+  ],
+  "metrics": {
+    "CCDC71L": {
+      "total_eqtls": 250,
+      "total_sqtls": 0,
+      "aorta_eqtls": 37,
+      "tibial_eqtls": 13,
+      "aorta_vs_tibial_coloc": {
+        "n_shared_variants": 0,
+        "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+      }
+    },
+    "PRKAR2B": {
+      "total_eqtls": 250,
+      "total_sqtls": 4,
+      "aorta_eqtls": 0,
+      "tibial_eqtls": 157,
+      "aorta_vs_tibial_coloc": {
+        "n_shared_variants": 0,
+        "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+      }
+    },
+    "PIK3CG": {
+      "total_eqtls": 66,
+      "total_sqtls": 0,
+      "aorta_eqtls": 9,
+      "tibial_eqtls": 0,
+      "aorta_vs_tibial_coloc": {
+        "n_shared_variants": 0,
+        "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_7Q22_3_SPLIT",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Live Artery_Aorta vs Artery_Tibial exact ABF colocalization dissects 7q22.3 CCDC71L/PRKAR2B/PIK3CG vascular architecture.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

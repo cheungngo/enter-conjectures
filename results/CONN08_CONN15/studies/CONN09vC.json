@@ -1,0 +1,51 @@
+{
+  "study_id": "CONN09vC",
+  "series": "CONN09",
+  "title": "STIM1-NUP153-SLC12A5 (KCC2) Brain-Enrichment & Cross-Organ Bridge Audit",
+  "target_anchors": [
+    "BRIDGE-012",
+    "BRIDGE-013",
+    "BRIDGE-014",
+    "BRIDGE-017",
+    "BRIDGE-018",
+    "CONN07AvN"
+  ],
+  "live_datasets": [
+    "GTEx_v8_54_Tissues",
+    "HPA_v26"
+  ],
+  "algorithms_used": [
+    "enter_mol.effect_size.hedges_g_independent",
+    "enter_cell"
+  ],
+  "metrics": {
+    "STIM1": {
+      "brain_mean_log2tpm": 4.287635,
+      "non_brain_mean_log2tpm": 5.112823,
+      "hedges_g_brain_vs_body": -1.082764,
+      "hpa_brain_spec": "Low region specificity"
+    },
+    "NUP153": {
+      "brain_mean_log2tpm": 3.383068,
+      "non_brain_mean_log2tpm": 4.627294,
+      "hedges_g_brain_vs_body": -1.755053,
+      "hpa_brain_spec": "Low region specificity"
+    },
+    "SLC12A5": {
+      "brain_mean_log2tpm": 5.362807,
+      "non_brain_mean_log2tpm": 0.263849,
+      "hedges_g_brain_vs_body": 5.9711,
+      "hpa_brain_spec": "Low region specificity"
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_BRAIN_ENRICHMENT",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[GSE157783_MIDBRAIN_SNRNA_DEFERRED_TO_COLAB]"
+  ],
+  "summary": "SLC12A5 shows massive brain enrichment (Hedges g=5.97), co-expressed with ubiquitous STIM1/NUP153.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

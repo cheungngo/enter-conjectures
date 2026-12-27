@@ -1,0 +1,119 @@
+{
+  "study_id": "CONN08vE",
+  "series": "CONN08",
+  "title": "Functional Tractability, Safety Liability & HPA v26 Subcellular Audit of SLC7A11-NDUFS1-FOXRED2",
+  "target_anchors": [
+    "HYP-EC-0041",
+    "HYP-EC-0043",
+    "HYP-EC-0046"
+  ],
+  "live_datasets": [
+    "OpenTargets_v4_26.12",
+    "HPA_v26"
+  ],
+  "algorithms_used": [
+    "enter_mol.credibility.robust_pareto.evaluate_interval_pareto_frontier"
+  ],
+  "metrics": {
+    "target_profiles": {
+      "SLC7A11": {
+        "sm_tractable": [
+          "Structure with Ligand",
+          "High-Quality Ligand"
+        ],
+        "ab_tractable": [
+          "UniProt loc high conf",
+          "GO CC high conf",
+          "UniProt SigP or TMHMM"
+        ],
+        "safety_liabilities": [],
+        "hpa_subcellular": [
+          "Vesicles"
+        ],
+        "hpa_cancer_spec": "Low cancer specificity"
+      },
+      "CD40": {
+        "sm_tractable": [],
+        "ab_tractable": [
+          "Advanced Clinical",
+          "GO CC high conf",
+          "UniProt loc med conf",
+          "UniProt SigP or TMHMM"
+        ],
+        "safety_liabilities": [
+          "regulation of gene expression"
+        ],
+        "hpa_subcellular": [
+          "Vesicles",
+          "Plasma membrane"
+        ],
+        "hpa_cancer_spec": "Low cancer specificity"
+      },
+      "NDUFS1": {
+        "sm_tractable": [
+          "Approved Drug",
+          "Structure with Ligand"
+        ],
+        "ab_tractable": [
+          "UniProt loc med conf"
+        ],
+        "safety_liabilities": [],
+        "hpa_subcellular": [
+          "Mitochondria"
+        ],
+        "hpa_cancer_spec": "Low cancer specificity"
+      },
+      "FOXRED2": {
+        "sm_tractable": [],
+        "ab_tractable": [
+          "UniProt SigP or TMHMM"
+        ],
+        "safety_liabilities": [],
+        "hpa_subcellular": null,
+        "hpa_cancer_spec": "Low cancer specificity"
+      },
+      "TXNDC16": {
+        "sm_tractable": [],
+        "ab_tractable": [
+          "UniProt loc high conf",
+          "UniProt SigP or TMHMM",
+          "GO CC med conf"
+        ],
+        "safety_liabilities": [],
+        "hpa_subcellular": [
+          "Mitochondria"
+        ],
+        "hpa_cancer_spec": "Cancer enhanced"
+      },
+      "NFKB1": {
+        "sm_tractable": [
+          "Advanced Clinical",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "Druggable Family"
+        ],
+        "ab_tractable": [
+          "GO CC high conf"
+        ],
+        "safety_liabilities": [
+          "regulation of transcription factor activity"
+        ],
+        "hpa_subcellular": [
+          "Nucleoplasm",
+          "Cytosol"
+        ],
+        "hpa_cancer_spec": "Low cancer specificity"
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "SUPPORTED_TARGET_PROFILES",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[DEPMAP_26Q3_CSV_BULK_DEFERRED_TO_COLAB]"
+  ],
+  "summary": "Open Targets v4 + HPA v26.0 establish small-molecule/antibody tractability and subcellular localization across all 6 triad genes.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

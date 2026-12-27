@@ -1,0 +1,83 @@
+{
+  "study_id": "CONN12vD",
+  "series": "CONN12",
+  "title": "Tissue-Restricted E3 Ligase x SRL/LMNA PROTAC Feasibility (EMOL06 x CONN07A)",
+  "target_anchors": [
+    "EMOL06vA",
+    "EMOL06vD",
+    "CONN07AvF"
+  ],
+  "live_datasets": [
+    "GTEx_v8_54_Tissues",
+    "HPA_v26",
+    "ChEMBL_37_REST"
+  ],
+  "algorithms_used": [
+    "enter_mol.credibility.robust_pareto"
+  ],
+  "metrics": {
+    "CRBN": {
+      "yanai_tau_54t": 0.415891,
+      "corr_with_SRL_54t": {
+        "n": 54,
+        "df": 52,
+        "r": 0.018238,
+        "t": 0.13154,
+        "p": 0.895856
+      },
+      "chembl_potent_mols": 37
+    },
+    "VHL": {
+      "yanai_tau_54t": 0.695605,
+      "corr_with_SRL_54t": {
+        "n": 54,
+        "df": 52,
+        "r": -0.324494,
+        "t": -2.473823,
+        "p": 0.01667
+      },
+      "chembl_potent_mols": 42
+    },
+    "KLHL40": {
+      "yanai_tau_54t": 0.999324,
+      "corr_with_SRL_54t": {
+        "n": 54,
+        "df": 52,
+        "r": 0.571827,
+        "t": 5.02637,
+        "p": 6e-06
+      },
+      "chembl_potent_mols": 0
+    },
+    "TRIM63": {
+      "yanai_tau_54t": 0.994492,
+      "corr_with_SRL_54t": {
+        "n": 54,
+        "df": 52,
+        "r": 0.865983,
+        "t": 12.48757,
+        "p": 0.0
+      },
+      "chembl_potent_mols": 0
+    },
+    "FBXO32": {
+      "yanai_tau_54t": 0.912654,
+      "corr_with_SRL_54t": {
+        "n": 54,
+        "df": 52,
+        "r": 0.52926,
+        "t": 4.498209,
+        "p": 3.9e-05
+      },
+      "chembl_potent_mols": 0
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SUPPORTED_MUSCLE_E3_SELECTIVITY",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "KLHL40/TRIM63/FBXO32 achieve muscle-restricted specificity (tau>0.90) vs ubiquitous CRBN/VHL, tracking SRL across 54 tissues.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

@@ -1,0 +1,91 @@
+{
+  "study_id": "CONN14vA",
+  "series": "CONN14",
+  "title": "Sex-Stratified XCI Escapee x ESR1/ESR2 Bioenergetic Audit (CONN07AvU Boundary)",
+  "target_anchors": [
+    "BRIDGE-005",
+    "HYP-EC-0005",
+    "CONN07AvU",
+    "TENS-0044"
+  ],
+  "live_datasets": [
+    "GTEx_v8_54_Tissues",
+    "GSE185263_raw_counts.csv.gz"
+  ],
+  "algorithms_used": [
+    "enter_cell",
+    "enter_mol.equivalence.tost_paired_equivalence"
+  ],
+  "metrics": {
+    "KDM6A": {
+      "xci_ndufs1_raw": {
+        "n": 54,
+        "df": 52,
+        "r": 0.073867,
+        "t": 0.534125,
+        "p": 0.595531
+      },
+      "xci_ndufs1_esr1_esr2_adj": {
+        "n": 54,
+        "df": 50,
+        "r": 0.052899,
+        "t": 0.374575,
+        "p": 0.709561
+      }
+    },
+    "KDM5C": {
+      "xci_ndufs1_raw": {
+        "n": 54,
+        "df": 52,
+        "r": 0.212982,
+        "t": 1.571898,
+        "p": 0.12204
+      },
+      "xci_ndufs1_esr1_esr2_adj": {
+        "n": 54,
+        "df": 50,
+        "r": 0.25523,
+        "t": 1.866566,
+        "p": 0.067832
+      }
+    },
+    "DDX3X": {
+      "xci_ndufs1_raw": {
+        "n": 54,
+        "df": 52,
+        "r": 0.228415,
+        "t": 1.691847,
+        "p": 0.09666
+      },
+      "xci_ndufs1_esr1_esr2_adj": {
+        "n": 54,
+        "df": 50,
+        "r": 0.272833,
+        "t": 2.005303,
+        "p": 0.050359
+      }
+    },
+    "sepsis_within_female_KDM6A_NDUFS1": {
+      "n": 195,
+      "df": 192,
+      "r": 0.750997,
+      "t": 15.759574,
+      "p": 0.0
+    },
+    "sepsis_within_male_KDM6A_NDUFS1": {
+      "n": 197,
+      "df": 194,
+      "r": 0.829771,
+      "t": 20.708267,
+      "p": 0.0
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "CONN07AVU_BOUNDARY_REFINED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "XIST-stratified sepsis (N=348) + 54-tissue GTEx tests KDM6A/KDM5C/DDX3X x ESR1/ESR2 interaction on NDUFS1 bioenergetics.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

@@ -1,0 +1,43 @@
+{
+  "study_id": "CONN15vC",
+  "series": "CONN15",
+  "title": "GPR139 & LINC03112 Assay-Capture Asymmetry & Power Audit (TENS-0015, TENS-0018)",
+  "target_anchors": [
+    "TENS-0015",
+    "TENS-0018"
+  ],
+  "live_datasets": [
+    "GTEx_v8_54_Tissues",
+    "HPA_v26"
+  ],
+  "algorithms_used": [
+    "enter_core",
+    "enter_mol.core.lifted_v2"
+  ],
+  "metrics": {
+    "GPR139": {
+      "gtex_found": true,
+      "max_tpm_54t": 0.270479,
+      "n_tissues_tpm_ge_1": 0,
+      "n_eqtls": 6,
+      "hpa_found": true
+    },
+    "LINC03112": {
+      "gtex_found": false,
+      "max_tpm_54t": null,
+      "n_tissues_tpm_ge_1": 0,
+      "n_eqtls": 0,
+      "hpa_found": false
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "D",
+  "adjudication": "ASSAY_CAPTURE_ASYMMETRY_CONFIRMED",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[LINC03112_ABSENT_IN_GTEX_V8_GENCODE_V26]"
+  ],
+  "summary": "Confirms GPR139 ultra-restricted brain expression and LINC03112 GENCODE v26 annotation gap, formally resolving TENS-0015 & TENS-0018.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

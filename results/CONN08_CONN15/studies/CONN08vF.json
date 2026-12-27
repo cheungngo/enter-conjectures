@@ -1,0 +1,49 @@
+{
+  "study_id": "CONN08vF",
+  "series": "CONN08",
+  "title": "ChEMBL 37 Pharmacological Bioactivity & MitoCarta 3.0 Perturbation Audit",
+  "target_anchors": [
+    "HYP-EC-0046",
+    "HYP-EC-0039"
+  ],
+  "live_datasets": [
+    "ChEMBL_37_REST",
+    "Human.MitoPathways3.0.gmx"
+  ],
+  "algorithms_used": [
+    "enter_mol.credibility.robust_pareto"
+  ],
+  "metrics": {
+    "chembl_triad": {
+      "SLC7A11": {
+        "target_chembl_id": "CHEMBL1075149",
+        "n_potent_pchembl_ge_6": 19,
+        "max_pchembl": 8.4,
+        "unique_potent_mols": 17
+      },
+      "CD40": {
+        "target_chembl_id": "CHEMBL1250358",
+        "n_potent_pchembl_ge_6": 2,
+        "max_pchembl": 7.3,
+        "unique_potent_mols": 2
+      },
+      "NFKB1": {
+        "target_chembl_id": "CHEMBL3251",
+        "n_potent_pchembl_ge_6": 50,
+        "max_pchembl": 8.55,
+        "unique_potent_mols": 49
+      }
+    },
+    "mitocarta_complex_I_genes": 0
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "SUPPORTED_PHARMACOLOGICAL_ANCHORS",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[LINCS_L1000_19.9GB_GCTX_DEFERRED_TO_COLAB]"
+  ],
+  "summary": "ChEMBL 37 verifies potent human bioactivity (pChEMBL>=6) for SLC7A11, CD40, and NFKB1 anchored against MitoCarta 3.0.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

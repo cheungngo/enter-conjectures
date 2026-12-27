@@ -1,0 +1,92 @@
+{
+  "study_id": "CONN11vC",
+  "series": "CONN11",
+  "title": "Post-Mitotic Brain Audit of BRCA1/BARD1, NAMPT & ODC1 DNA-Repair Coupling",
+  "target_anchors": [
+    "HYP-EC-0049",
+    "HYP-EC-0052",
+    "BRIDGE-015",
+    "BRIDGE-016"
+  ],
+  "live_datasets": [
+    "GTEx_v8_13_Brain_Tissues"
+  ],
+  "algorithms_used": [
+    "enter_cell",
+    "enter_mol.equivalence.tost_paired_equivalence"
+  ],
+  "metrics": {
+    "BRCA1__BARD1": {
+      "raw_brain": {
+        "n": 13,
+        "df": 11,
+        "r": 0.895086,
+        "t": 6.657791,
+        "p": 3.6e-05
+      },
+      "mki67_adj_brain": {
+        "n": 13,
+        "df": 10,
+        "r": 0.763392,
+        "t": 3.737304,
+        "p": 0.003864
+      }
+    },
+    "NAMPT__PARP1": {
+      "raw_brain": {
+        "n": 13,
+        "df": 11,
+        "r": 0.827687,
+        "t": 4.891627,
+        "p": 0.000478
+      },
+      "mki67_adj_brain": {
+        "n": 13,
+        "df": 10,
+        "r": 0.811938,
+        "t": 4.398466,
+        "p": 0.001338
+      }
+    },
+    "ODC1__OGG1": {
+      "raw_brain": {
+        "n": 13,
+        "df": 11,
+        "r": 0.517523,
+        "t": 2.005949,
+        "p": 0.070086
+      },
+      "mki67_adj_brain": {
+        "n": 13,
+        "df": 10,
+        "r": 0.626121,
+        "t": 2.539311,
+        "p": 0.029398
+      }
+    },
+    "BRCA1__OGG1": {
+      "raw_brain": {
+        "n": 13,
+        "df": 11,
+        "r": -0.318333,
+        "t": -1.113729,
+        "p": 0.28914
+      },
+      "mki67_adj_brain": {
+        "n": 13,
+        "df": 10,
+        "r": 0.034703,
+        "t": 0.109808,
+        "p": 0.914734
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "POST_MITOTIC_BOUNDARY_MAPPED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Brain 13-region MKI67-controlled regressions separate post-mitotic BER/SSBR coupling from mitotic BRCA1/BARD1 confounding.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

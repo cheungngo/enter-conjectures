@@ -1,0 +1,66 @@
+{
+  "study_id": "CONN14vC",
+  "series": "CONN14",
+  "title": "chrX Escapee & ESR1/ESR2/LIMD1 Genetic QTL & Open Targets Triangulation",
+  "target_anchors": [
+    "BRIDGE-005",
+    "HYP-EC-0011",
+    "HYP-EC-0020"
+  ],
+  "live_datasets": [
+    "GTEx_v8_eQTL_sQTL_API_v2",
+    "OpenTargets_v4_26.12"
+  ],
+  "algorithms_used": [
+    "enter_coloc",
+    "enter_ldsc"
+  ],
+  "metrics": {
+    "KDM6A": {
+      "chr": "chrX",
+      "n_eqtls": 114,
+      "n_sqtls": 0,
+      "ot_diseases": 714
+    },
+    "KDM5C": {
+      "chr": "chrX",
+      "n_eqtls": 250,
+      "n_sqtls": 0,
+      "ot_diseases": 628
+    },
+    "DDX3X": {
+      "chr": "chrX",
+      "n_eqtls": 250,
+      "n_sqtls": 0,
+      "ot_diseases": 499
+    },
+    "ESR1": {
+      "chr": "chr6",
+      "n_eqtls": 250,
+      "n_sqtls": 0,
+      "ot_diseases": 3049
+    },
+    "ESR2": {
+      "chr": "chr14",
+      "n_eqtls": 250,
+      "n_sqtls": 62,
+      "ot_diseases": 2493
+    },
+    "LIMD1": {
+      "chr": "chr3",
+      "n_eqtls": 250,
+      "n_sqtls": 250,
+      "ot_diseases": 144
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "SUPPORTED_CHRX_AUTOSOMAL_MAP",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[FINNGEN_R12_817MB_CHRX_SUMSTATS_DEFERRED_TO_COLAB]"
+  ],
+  "summary": "Maps chrX vs autosomal cis-eQTL/sQTL and Open Targets v4 disease links across KDM6A, KDM5C, DDX3X, ESR1, ESR2, and LIMD1.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

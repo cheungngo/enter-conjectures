@@ -1,0 +1,58 @@
+{
+  "study_id": "CONN13vA",
+  "series": "CONN13",
+  "title": "ORAI1 Vascular-Endothelial vs. VSMC/Myeloid Compartment Deconvolution (TENS-0025)",
+  "target_anchors": [
+    "TENS-0025",
+    "BRIDGE-008",
+    "CONN01C"
+  ],
+  "live_datasets": [
+    "GTEx_v8_54_Tissues",
+    "GSE185263_raw_counts.csv.gz"
+  ],
+  "algorithms_used": [
+    "enter_cell",
+    "enter_mol.equivalence.tost_paired_equivalence"
+  ],
+  "metrics": {
+    "gtex_54t_raw": {
+      "n": 54,
+      "df": 52,
+      "r": -0.068542,
+      "t": -0.495432,
+      "p": 0.622383
+    },
+    "gtex_54t_endo_vsmc_adj": {
+      "n": 54,
+      "df": 50,
+      "r": -0.075391,
+      "t": -0.534614,
+      "p": 0.595287
+    },
+    "sepsis_raw": {
+      "n": 392,
+      "df": 390,
+      "r": 0.561672,
+      "t": 13.40665,
+      "p": 0.0
+    },
+    "sepsis_endo_adj": {
+      "n": 392,
+      "df": 389,
+      "r": 0.227303,
+      "t": 4.60363,
+      "p": 6e-06
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "TENS_0025_COMPARTMENT_RESOLVED",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[GSE253904_GSE163577_SCRNA_DEFERRED_TO_COLAB]"
+  ],
+  "summary": "Quantifies ORAI1-NDUFS1 slope shift under PECAM1 endothelial + MYH11 VSMC adjustment across 54 GTEx tissues and sepsis blood.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

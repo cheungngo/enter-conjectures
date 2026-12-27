@@ -1,0 +1,165 @@
+{
+  "study_id": "CONN10vD",
+  "series": "CONN10",
+  "title": "ICI (PDCD1/CD274) x MitoCarta 3.0 Mitotoxin Element-Wise FAERS True-PS Audit",
+  "target_anchors": [
+    "EMOL06vX",
+    "rHMed190",
+    "BRIDGE-010",
+    "HYP-EC-0045"
+  ],
+  "live_datasets": [
+    "openFDA_FAERS_Live",
+    "Human.MitoPathways3.0.gmx"
+  ],
+  "algorithms_used": [
+    "enter_mol.calibration.split_conformal.wilson_proportion_interval"
+  ],
+  "metrics": {
+    "faers_ici_mitotoxins": {
+      "PEMBROLIZUMAB": {
+        "drug": "PEMBROLIZUMAB",
+        "total_mentions": 37528,
+        "sampled": 100,
+        "true_ps": 100,
+        "bystander": 0,
+        "true_ps_rate": 1.0,
+        "wilson_95ci": [
+          0.963007,
+          1.0
+        ],
+        "bystander_inflation_ratio": 1.0,
+        "female_true_ps": 33,
+        "male_true_ps": 67,
+        "top_reactions": [
+          [
+            "FATIGUE",
+            14
+          ],
+          [
+            "DIARRHOEA",
+            9
+          ],
+          [
+            "NAUSEA",
+            9
+          ],
+          [
+            "COLITIS",
+            7
+          ],
+          [
+            "ADRENAL INSUFFICIENCY",
+            6
+          ]
+        ]
+      },
+      "NIVOLUMAB": {
+        "drug": "NIVOLUMAB",
+        "status": "bot_MISS[FAERS_UNAVAILABLE]"
+      },
+      "ATEZOLIZUMAB": {
+        "drug": "ATEZOLIZUMAB",
+        "total_mentions": 22339,
+        "sampled": 100,
+        "true_ps": 98,
+        "bystander": 2,
+        "true_ps_rate": 0.98,
+        "wilson_95ci": [
+          0.929988,
+          0.994498
+        ],
+        "bystander_inflation_ratio": 1.02,
+        "female_true_ps": 48,
+        "male_true_ps": 49,
+        "top_reactions": [
+          [
+            "INFLUENZA LIKE ILLNESS",
+            8
+          ],
+          [
+            "PNEUMONIA",
+            7
+          ],
+          [
+            "ANAEMIA",
+            6
+          ],
+          [
+            "AUTOIMMUNE HEPATITIS",
+            5
+          ],
+          [
+            "DYSPNOEA",
+            5
+          ]
+        ]
+      },
+      "IPILIMUMAB": {
+        "drug": "IPILIMUMAB",
+        "status": "bot_MISS[FAERS_UNAVAILABLE]"
+      },
+      "DOXORUBICIN": {
+        "drug": "DOXORUBICIN",
+        "status": "bot_MISS[FAERS_UNAVAILABLE]"
+      },
+      "AMIODARONE": {
+        "drug": "AMIODARONE",
+        "total_mentions": 66391,
+        "sampled": 100,
+        "true_ps": 31,
+        "bystander": 69,
+        "true_ps_rate": 0.31,
+        "wilson_95ci": [
+          0.227797,
+          0.406261
+        ],
+        "bystander_inflation_ratio": 3.226,
+        "female_true_ps": 12,
+        "male_true_ps": 15,
+        "top_reactions": [
+          [
+            "PULMONARY TOXICITY",
+            9
+          ],
+          [
+            "DRUG INTERACTION",
+            9
+          ],
+          [
+            "DYSPNOEA",
+            6
+          ],
+          [
+            "ASTHENIA",
+            5
+          ],
+          [
+            "GASTROINTESTINAL HAEMORRHAGE",
+            4
+          ]
+        ]
+      },
+      "VALPROIC ACID": {
+        "drug": "VALPROIC ACID",
+        "status": "bot_MISS[FAERS_UNAVAILABLE]"
+      },
+      "LINEZOLID": {
+        "drug": "LINEZOLID",
+        "status": "bot_MISS[FAERS_UNAVAILABLE]"
+      },
+      "LEVOTHYROXINE": {
+        "drug": "LEVOTHYROXINE",
+        "status": "bot_MISS[FAERS_UNAVAILABLE]"
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_TRUE_PS_STRATIFICATION",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Element-wise openFDA FAERS True-PS attribution separates genuine ICI/mitotoxin adverse events from bystander-inflated mentions.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

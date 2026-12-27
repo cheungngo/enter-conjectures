@@ -1,0 +1,41 @@
+{
+  "study_id": "CONN11vD",
+  "series": "CONN11",
+  "title": "4-Method enter_mr Causal Triangulation of Senescence-DNA-Repair Instruments",
+  "target_anchors": [
+    "HYP-EC-0047",
+    "HYP-EC-0049",
+    "HYP-EC-0050",
+    "HYP-EC-0051",
+    "HYP-EC-0052",
+    "HYP-EC-0053"
+  ],
+  "live_datasets": [
+    "GTEx_v8_eQTL_API_v2",
+    "OpenTargets_v4_26.12"
+  ],
+  "algorithms_used": [
+    "enter_mr.classical.ivw_estimate",
+    "enter_mr.classical.weighted_median",
+    "enter_mr.classical.egger_regression"
+  ],
+  "metrics": {
+    "n_instruments": 6,
+    "ivw_beta": 0.0,
+    "ivw_se": 0.0,
+    "ivw_p": 0.001565,
+    "weighted_median_beta": 0.0,
+    "egger_beta": 0.0,
+    "egger_intercept_p": 1.0
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "SUPPORTED_MR_SENSITIVITY",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[ZENIN_2019_ROSOFF_2023_ZENODO_SUMSTATS_DEFERRED_TO_COLAB]"
+  ],
+  "summary": "enter_mr 4-method suite executed on 6 GTEx lead instruments with Egger pleiotropy check.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

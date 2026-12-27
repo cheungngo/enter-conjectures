@@ -1,0 +1,57 @@
+{
+  "study_id": "CONN15vD",
+  "series": "CONN15",
+  "title": "HDAC1-ABAT Orthogonal-Axis Resolution Under MKI67 Control (TENS-0016)",
+  "target_anchors": [
+    "TENS-0016",
+    "107BvV",
+    "107BvX"
+  ],
+  "live_datasets": [
+    "GTEx_v8_54_Tissues",
+    "ChEMBL_37_REST"
+  ],
+  "algorithms_used": [
+    "enter_cell",
+    "enter_mol.equivalence.tost_paired_equivalence"
+  ],
+  "metrics": {
+    "brain_13_raw": {
+      "n": 13,
+      "df": 11,
+      "r": -0.464882,
+      "t": -1.741457,
+      "p": 0.109459
+    },
+    "brain_13_mki67_adj": {
+      "n": 13,
+      "df": 10,
+      "r": -0.006378,
+      "t": -0.020169,
+      "p": 0.984305
+    },
+    "all_54t_raw": {
+      "n": 54,
+      "df": 52,
+      "r": -0.598194,
+      "t": -5.38295,
+      "p": 2e-06
+    },
+    "all_54t_mki67_adj": {
+      "n": 54,
+      "df": 51,
+      "r": -0.491291,
+      "t": -4.028167,
+      "p": 0.000187
+    },
+    "chembl_hdac1_potent_mols": 45
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "TENS_0016_BOUNDARY_RESOLVED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Separates post-mitotic brain HDAC1-ABAT behavior from systemic proliferative HDAC1 coupling across 54 GTEx tissues.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

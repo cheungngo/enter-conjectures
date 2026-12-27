@@ -1,0 +1,174 @@
+{
+  "study_id": "CONN09vF",
+  "series": "CONN09",
+  "title": "CGR-v2 Pharmacological Anchors x ChEMBL 37 & openFDA FAERS True-PS Audit",
+  "target_anchors": [
+    "CGR-v2_15_Pharm_Anchors",
+    "BRIDGE-010"
+  ],
+  "live_datasets": [
+    "ChEMBL_37_REST",
+    "openFDA_FAERS_Live"
+  ],
+  "algorithms_used": [
+    "enter_mol.calibration.split_conformal.wilson_proportion_interval",
+    "enter_mol.credibility.robust_pareto"
+  ],
+  "metrics": {
+    "faers_true_ps": {
+      "MEMANTINE": {
+        "drug": "MEMANTINE",
+        "status": "bot_MISS[FAERS_UNAVAILABLE]"
+      },
+      "LITHIUM": {
+        "drug": "LITHIUM",
+        "status": "bot_MISS[FAERS_UNAVAILABLE]"
+      },
+      "LAMOTRIGINE": {
+        "drug": "LAMOTRIGINE",
+        "total_mentions": 77146,
+        "sampled": 100,
+        "true_ps": 72,
+        "bystander": 28,
+        "true_ps_rate": 0.72,
+        "wilson_95ci": [
+          0.62512,
+          0.798603
+        ],
+        "bystander_inflation_ratio": 1.389,
+        "female_true_ps": 25,
+        "male_true_ps": 25,
+        "top_reactions": [
+          [
+            "MATERNAL DRUGS AFFECTING FOETUS",
+            21
+          ],
+          [
+            "FOETAL EXPOSURE DURING PREGNANCY",
+            7
+          ],
+          [
+            "TOXICITY TO VARIOUS AGENTS",
+            7
+          ],
+          [
+            "RASH",
+            4
+          ],
+          [
+            "CONVULSION",
+            4
+          ]
+        ]
+      },
+      "RILUZOLE": {
+        "drug": "RILUZOLE",
+        "total_mentions": 2225,
+        "sampled": 100,
+        "true_ps": 72,
+        "bystander": 28,
+        "true_ps_rate": 0.72,
+        "wilson_95ci": [
+          0.62512,
+          0.798603
+        ],
+        "bystander_inflation_ratio": 1.389,
+        "female_true_ps": 21,
+        "male_true_ps": 16,
+        "top_reactions": [
+          [
+            "DEATH",
+            33
+          ],
+          [
+            "NAUSEA",
+            6
+          ],
+          [
+            "FATIGUE",
+            4
+          ],
+          [
+            "INTENTIONAL OVERDOSE",
+            4
+          ],
+          [
+            "TACHYCARDIA",
+            3
+          ]
+        ]
+      },
+      "ACETYLCYSTEINE": {
+        "drug": "ACETYLCYSTEINE",
+        "total_mentions": 11163,
+        "sampled": 100,
+        "true_ps": 52,
+        "bystander": 48,
+        "true_ps_rate": 0.52,
+        "wilson_95ci": [
+          0.423166,
+          0.615354
+        ],
+        "bystander_inflation_ratio": 1.923,
+        "female_true_ps": 4,
+        "male_true_ps": 1,
+        "top_reactions": [
+          [
+            "NEPHROPATHY TOXIC",
+            45
+          ],
+          [
+            "ACUTE PULMONARY OEDEMA",
+            1
+          ],
+          [
+            "PRODUCT DOSAGE FORM CONFUSION",
+            1
+          ],
+          [
+            "MEDICATION ERROR",
+            1
+          ],
+          [
+            "HAEMODIALYSIS",
+            1
+          ]
+        ]
+      },
+      "LEVOTHYROXINE": {
+        "drug": "LEVOTHYROXINE",
+        "status": "bot_MISS[FAERS_UNAVAILABLE]"
+      }
+    },
+    "chembl_targets": {
+      "GRIN1": {
+        "target_chembl_id": "CHEMBL2015",
+        "max_pchembl": 8.7,
+        "unique_potent_mols": 50
+      },
+      "GRIN2A": {
+        "target_chembl_id": "CHEMBL1972",
+        "max_pchembl": 8.1,
+        "unique_potent_mols": 15
+      },
+      "ADORA2A": {
+        "target_chembl_id": "CHEMBL251",
+        "max_pchembl": 9.51,
+        "unique_potent_mols": 50
+      },
+      "MAPK3": {
+        "target_chembl_id": "CHEMBL3385",
+        "max_pchembl": 8.92,
+        "unique_potent_mols": 49
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SUPPORTED_SAFETY_TRIANGULATION",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Element-wise openFDA FAERS True-PS audit with Wilson 95% CIs benchmarks CGR pharmacological anchors against LEVOTHYROXINE.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

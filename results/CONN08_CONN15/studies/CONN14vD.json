@@ -1,0 +1,37 @@
+{
+  "study_id": "CONN14vD",
+  "series": "CONN14",
+  "title": "ESR2 (HYP-EC-0011) vs. ESR1 ChEMBL 37 Ligand Selectivity & Bioactivity Audit",
+  "target_anchors": [
+    "HYP-EC-0011",
+    "BRIDGE-011",
+    "rHMed246"
+  ],
+  "live_datasets": [
+    "ChEMBL_37_REST"
+  ],
+  "algorithms_used": [
+    "enter_mol.credibility.robust_pareto"
+  ],
+  "metrics": {
+    "ESR1": {
+      "max_pchembl": 9.4,
+      "median_pchembl": 8.44,
+      "unique_mols": 48
+    },
+    "ESR2": {
+      "max_pchembl": 9.3,
+      "median_pchembl": 7.46,
+      "unique_mols": 46
+    },
+    "delta_median_pchembl_ESR2_minus_ESR1": -0.98
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "HYP_EC_0011_PHARM_MAPPED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "ChEMBL 37 directly quantifies potent ESR2 vs ESR1 ligand pools and median pChEMBL selectivity.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

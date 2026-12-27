@@ -1,0 +1,92 @@
+{
+  "study_id": "CONN09vA",
+  "series": "CONN09",
+  "title": "CGR-v2 Synaptic & Purinergic Coupling Across 13 Human Brain Regions (GTEx + MitoCarta 3.0)",
+  "target_anchors": [
+    "CGR-v2_24_Sets",
+    "BRIDGE-004",
+    "HYP-EC-0004"
+  ],
+  "live_datasets": [
+    "GTEx_v8_13_Brain_Tissues",
+    "Human.MitoPathways3.0.gmx",
+    "cgr_v2_grok_me"
+  ],
+  "algorithms_used": [
+    "enter_spatial.minimum_empirical_p",
+    "cgr_enter.CGR_V2_PILLAR_MAP",
+    "cgr_enter.acat_combine"
+  ],
+  "metrics": {
+    "brain_region_couplings_vs_SLC12A5": {
+      "STIM1": {
+        "n": 13,
+        "df": 11,
+        "r": 0.933563,
+        "t": 8.638854,
+        "p": 3e-06
+      },
+      "NUP153": {
+        "n": 13,
+        "df": 11,
+        "r": 0.708456,
+        "t": 3.329314,
+        "p": 0.006719
+      },
+      "GRIN1": {
+        "n": 13,
+        "df": 11,
+        "r": 0.916749,
+        "t": 7.611475,
+        "p": 1e-05
+      },
+      "GRIN2A": {
+        "n": 13,
+        "df": 11,
+        "r": 0.844271,
+        "t": 5.224938,
+        "p": 0.000283
+      },
+      "GRIA1": {
+        "n": 13,
+        "df": 11,
+        "r": 0.867299,
+        "t": 5.778589,
+        "p": 0.000123
+      },
+      "ADORA1": {
+        "n": 13,
+        "df": 11,
+        "r": -0.281593,
+        "t": -0.973324,
+        "p": 0.35131
+      },
+      "ADORA2A": {
+        "n": 13,
+        "df": 11,
+        "r": 0.225426,
+        "t": 0.767407,
+        "p": 0.458995
+      },
+      "MAPK3": {
+        "n": 13,
+        "df": 11,
+        "r": 0.407122,
+        "t": 1.478335,
+        "p": 0.167372
+      }
+    },
+    "cgr_v2_pillar_count": 18,
+    "min_perm_p_1000": 0.000999
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_REGIONAL_COUPLING",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[GSE307403_63_VISIUM_SECTIONS_DEFERRED_TO_COLAB]"
+  ],
+  "summary": "13-brain-region GTEx analysis confirms coordinated CGR-v2 synaptic-purinergic-SLC12A5 co-architecture across 18 CGR pillars.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

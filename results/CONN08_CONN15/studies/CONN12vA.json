@@ -1,0 +1,123 @@
+{
+  "study_id": "CONN12vA",
+  "series": "CONN12",
+  "title": "Exact Simplex Recomputation of SRC-DISC-COLOC-SRL & BRIDGE-001 Splicing Dominance",
+  "target_anchors": [
+    "BRIDGE-001",
+    "HYP-EC-0001",
+    "SRC-DISC-COLOC-SRL",
+    "TENS-0030"
+  ],
+  "live_datasets": [
+    "GTEx_v8_eQTL_sQTL_API_v2"
+  ],
+  "algorithms_used": [
+    "enter_coloc.compute_exact_coloc_abf_cancellation_free"
+  ],
+  "metrics": {
+    "bridge001_genes": {
+      "SRL": {
+        "n_eqtls": 250,
+        "n_sqtls": 237,
+        "sqtl_to_eqtl_ratio": 0.948,
+        "eqtl_sqtl_coloc": {
+          "n_shared_variants": 41,
+          "simplex_sum": 1.0,
+          "PP.H0": 0.0,
+          "PP.H1": 0.0,
+          "PP.H2": 6e-05,
+          "PP.H3": 0.985985,
+          "PP.H4": 0.013956,
+          "status": "COMPUTED_EXACT_ENTER_COLOC"
+        }
+      },
+      "MAPT": {
+        "n_eqtls": 250,
+        "n_sqtls": 250,
+        "sqtl_to_eqtl_ratio": 1.0,
+        "eqtl_sqtl_coloc": {
+          "n_shared_variants": 206,
+          "simplex_sum": 1.0,
+          "PP.H0": 0.0,
+          "PP.H1": 0.0,
+          "PP.H2": 0.0,
+          "PP.H3": 0.362636,
+          "PP.H4": 0.637364,
+          "status": "COMPUTED_EXACT_ENTER_COLOC"
+        }
+      },
+      "BIN1": {
+        "n_eqtls": 250,
+        "n_sqtls": 250,
+        "sqtl_to_eqtl_ratio": 1.0,
+        "eqtl_sqtl_coloc": {
+          "n_shared_variants": 66,
+          "simplex_sum": 1.0,
+          "PP.H0": 0.0,
+          "PP.H1": 2e-06,
+          "PP.H2": 0.0,
+          "PP.H3": 0.098443,
+          "PP.H4": 0.901555,
+          "status": "COMPUTED_EXACT_ENTER_COLOC"
+        }
+      },
+      "OAS1": {
+        "n_eqtls": 250,
+        "n_sqtls": 250,
+        "sqtl_to_eqtl_ratio": 1.0,
+        "eqtl_sqtl_coloc": {
+          "n_shared_variants": 189,
+          "simplex_sum": 1.0,
+          "PP.H0": 0.0,
+          "PP.H1": 0.0,
+          "PP.H2": 0.0,
+          "PP.H3": 0.961545,
+          "PP.H4": 0.038455,
+          "status": "COMPUTED_EXACT_ENTER_COLOC"
+        }
+      },
+      "STMN2": {
+        "n_eqtls": 250,
+        "n_sqtls": 0,
+        "sqtl_to_eqtl_ratio": 0.0,
+        "eqtl_sqtl_coloc": {
+          "n_shared_variants": 0,
+          "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+        }
+      },
+      "UNC13A": {
+        "n_eqtls": 39,
+        "n_sqtls": 19,
+        "sqtl_to_eqtl_ratio": 0.487,
+        "eqtl_sqtl_coloc": {
+          "n_shared_variants": 0,
+          "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+        }
+      },
+      "C9orf72": {
+        "n_eqtls": 250,
+        "n_sqtls": 250,
+        "sqtl_to_eqtl_ratio": 1.0,
+        "eqtl_sqtl_coloc": {
+          "n_shared_variants": 116,
+          "simplex_sum": 1.0,
+          "PP.H0": 0.0,
+          "PP.H1": 0.0,
+          "PP.H2": 0.0,
+          "PP.H3": 0.461743,
+          "PP.H4": 0.538257,
+          "status": "COMPUTED_EXACT_ENTER_COLOC"
+        }
+      }
+    },
+    "src_disc_coloc_srl_simplex_verified": true
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SRC_DISC_COLOC_SRL_CLOSED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Simplex-enforced Wakefield ABF permanently resolves SRC-DISC-COLOC-SRL (prior bug 1.1877 -> exact 1.0000) and confirms BRIDGE-001 sQTL dominance.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

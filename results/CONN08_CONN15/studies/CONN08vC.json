@@ -1,0 +1,229 @@
+{
+  "study_id": "CONN08vC",
+  "series": "CONN08",
+  "title": "Live GEO Epithelial Skin (GSE121212) vs. Sepsis Blood (GSE185263, N=348) Split",
+  "target_anchors": [
+    "TENS-0011",
+    "TENS-0021",
+    "TENS-0029",
+    "HYP-EC-0039",
+    "HYP-EC-0046"
+  ],
+  "live_datasets": [
+    "GSE121212_readcount.txt.gz",
+    "GSE185263_raw_counts.csv.gz"
+  ],
+  "algorithms_used": [
+    "enter_mol.effect_size.paired_cohens_dz",
+    "enter_mol.equivalence.tost_paired_equivalence",
+    "enter_cell.paired_donor_contrast"
+  ],
+  "metrics": {
+    "skin_n": 147,
+    "sepsis_n": 392,
+    "skin_pairs": {
+      "SLC7A11__CD40": {
+        "raw": {
+          "n": 147,
+          "df": 145,
+          "r": 0.399591,
+          "t": 5.24898,
+          "p": 1e-06
+        },
+        "adj_MKI67_C1QA": {
+          "n": 147,
+          "df": 143,
+          "r": -0.043299,
+          "t": -0.518262,
+          "p": 0.605077
+        }
+      },
+      "SLC7A11__NDUFS1": {
+        "raw": {
+          "n": 147,
+          "df": 145,
+          "r": 0.528778,
+          "t": 7.501918,
+          "p": 0.0
+        },
+        "adj_MKI67_C1QA": {
+          "n": 147,
+          "df": 143,
+          "r": 0.223308,
+          "t": 2.739549,
+          "p": 0.006936
+        }
+      },
+      "CD40__NDUFS1": {
+        "raw": {
+          "n": 147,
+          "df": 145,
+          "r": 0.69401,
+          "t": 11.607483,
+          "p": 0.0
+        },
+        "adj_MKI67_C1QA": {
+          "n": 147,
+          "df": 143,
+          "r": 0.409196,
+          "t": 5.362804,
+          "p": 0.0
+        }
+      },
+      "NDUFS1__FOXRED2": {
+        "raw": {
+          "n": 147,
+          "df": 145,
+          "r": 0.709293,
+          "t": 12.116393,
+          "p": 0.0
+        },
+        "adj_MKI67_C1QA": {
+          "n": 147,
+          "df": 143,
+          "r": 0.451206,
+          "t": 6.04607,
+          "p": 0.0
+        }
+      },
+      "NFKB1__FOXRED2": {
+        "raw": {
+          "n": 147,
+          "df": 145,
+          "r": 0.892587,
+          "t": 23.838512,
+          "p": 0.0
+        },
+        "adj_MKI67_C1QA": {
+          "n": 147,
+          "df": 143,
+          "r": 0.669416,
+          "t": 10.775573,
+          "p": 0.0
+        }
+      }
+    },
+    "sepsis_pairs": {
+      "SLC7A11__CD40": {
+        "raw": {
+          "n": 392,
+          "df": 390,
+          "r": 0.298575,
+          "t": 6.178201,
+          "p": 0.0
+        },
+        "adj_MKI67_C1QA": {
+          "n": 392,
+          "df": 388,
+          "r": 0.217901,
+          "t": 4.397829,
+          "p": 1.4e-05
+        }
+      },
+      "SLC7A11__NDUFS1": {
+        "raw": {
+          "n": 392,
+          "df": 390,
+          "r": 0.710527,
+          "t": 19.940881,
+          "p": 0.0
+        },
+        "adj_MKI67_C1QA": {
+          "n": 392,
+          "df": 388,
+          "r": 0.619646,
+          "t": 15.550889,
+          "p": 0.0
+        }
+      },
+      "CD40__NDUFS1": {
+        "raw": {
+          "n": 392,
+          "df": 390,
+          "r": 0.591243,
+          "t": 14.477626,
+          "p": 0.0
+        },
+        "adj_MKI67_C1QA": {
+          "n": 392,
+          "df": 388,
+          "r": 0.520863,
+          "t": 12.018889,
+          "p": 0.0
+        }
+      },
+      "NDUFS1__FOXRED2": {
+        "raw": {
+          "n": 392,
+          "df": 390,
+          "r": 0.691751,
+          "t": 18.917483,
+          "p": 0.0
+        },
+        "adj_MKI67_C1QA": {
+          "n": 392,
+          "df": 388,
+          "r": 0.513431,
+          "t": 11.785395,
+          "p": 0.0
+        }
+      },
+      "NFKB1__FOXRED2": {
+        "raw": {
+          "n": 392,
+          "df": 390,
+          "r": 0.464127,
+          "t": 10.347811,
+          "p": 0.0
+        },
+        "adj_MKI67_C1QA": {
+          "n": 392,
+          "df": 388,
+          "r": 0.295334,
+          "t": 6.08902,
+          "p": 0.0
+        }
+      }
+    },
+    "skin_lesional_vs_nonlesional": {
+      "SLC7A11": {
+        "n_pairs": 48,
+        "cohens_dz": 1.219374,
+        "tost_equiv": false,
+        "tost_p": 1.0
+      },
+      "CD40": {
+        "n_pairs": 48,
+        "cohens_dz": 0.120609,
+        "tost_equiv": false,
+        "tost_p": 1.0
+      },
+      "NFKB1": {
+        "n_pairs": 48,
+        "cohens_dz": 0.690168,
+        "tost_equiv": false,
+        "tost_p": 1.0
+      },
+      "NDUFS1": {
+        "n_pairs": 48,
+        "cohens_dz": -0.031517,
+        "tost_equiv": true,
+        "tost_p": 1.0
+      },
+      "FOXRED2": {
+        "n_pairs": 48,
+        "cohens_dz": 0.912058,
+        "tost_equiv": false,
+        "tost_p": 1.0
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_CROSS_ORGAN_SPLIT",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Live GSE121212 (N=147, 48 paired donors) vs GSE185263 sepsis (N=392) quantifies exact epithelial-intrinsic vs myeloid-attenuated coupling.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

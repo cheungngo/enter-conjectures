@@ -1,0 +1,99 @@
+{
+  "study_id": "CONN10vA",
+  "series": "CONN10",
+  "title": "SIRT5-EIF5A-PDCD1-FOXRED2 Cross-Tissue Coupling Under CONN-00087 Mitotic Control",
+  "target_anchors": [
+    "HYP-EC-0042",
+    "HYP-EC-0045",
+    "HYP-EC-0044",
+    "CONN-00087",
+    "TENS-0012",
+    "TENS-0028"
+  ],
+  "live_datasets": [
+    "GTEx_v8_54_Tissues",
+    "GSE185263_raw_counts.csv.gz"
+  ],
+  "algorithms_used": [
+    "enter_cell.donor_clustered_ols",
+    "enter_mol.multiplicity.benjamini_hochberg_fdr"
+  ],
+  "metrics": {
+    "gt_54t_pairs": {
+      "SIRT5__EIF5A": {
+        "raw_54t": {
+          "n": 54,
+          "df": 52,
+          "r": 0.203444,
+          "t": 1.498395,
+          "p": 0.140077
+        },
+        "mitotic_adj_54t": {
+          "n": 54,
+          "df": 50,
+          "r": 0.332186,
+          "t": 2.490325,
+          "p": 0.01613
+        }
+      },
+      "SIRT5__PDCD1": {
+        "raw_54t": {
+          "n": 54,
+          "df": 52,
+          "r": 0.142693,
+          "t": 1.039612,
+          "p": 0.30333
+        },
+        "mitotic_adj_54t": {
+          "n": 54,
+          "df": 50,
+          "r": 0.224962,
+          "t": 1.632567,
+          "p": 0.108843
+        }
+      },
+      "SLC7A11__ODC1": {
+        "raw_54t": {
+          "n": 54,
+          "df": 52,
+          "r": -0.334343,
+          "t": -2.5582,
+          "p": 0.013474
+        },
+        "mitotic_adj_54t": {
+          "n": 54,
+          "df": 50,
+          "r": -0.383864,
+          "t": -2.939523,
+          "p": 0.004965
+        }
+      },
+      "PDCD1__FOXRED2": {
+        "raw_54t": {
+          "n": 54,
+          "df": 52,
+          "r": -0.243977,
+          "t": -1.814165,
+          "p": 0.075423
+        },
+        "mitotic_adj_54t": {
+          "n": 54,
+          "df": 50,
+          "r": -0.283655,
+          "t": -2.091656,
+          "p": 0.041569
+        }
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_MITOTIC_CONTROLLED",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[GSE120575_MELANOMA_SCRNA_DEFERRED_TO_COLAB]"
+  ],
+  "summary": "54-tissue GTEx regression with MKI67+TOP2A mitotic firewall separates intrinsic SIRT5-EIF5A coupling from proliferative PDCD1 confounding.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

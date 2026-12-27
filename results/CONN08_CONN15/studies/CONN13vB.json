@@ -1,0 +1,50 @@
+{
+  "study_id": "CONN13vB",
+  "series": "CONN13",
+  "title": "Arterial Quercetin Trial (GSE278420) Staging & 3-Artery GTEx Baseline Deconvolution",
+  "target_anchors": [
+    "083FvS",
+    "BRIDGE-008"
+  ],
+  "live_datasets": [
+    "GSE278420_RAW.tar",
+    "GTEx_v8_3_Arteries"
+  ],
+  "algorithms_used": [
+    "enter_cell",
+    "enter_mol.effect_size"
+  ],
+  "metrics": {
+    "gse278420_tar_bytes": 151533296,
+    "gtex_3_artery_baseline_tpm": {
+      "ORAI1": {
+        "Artery_Aorta": 9.52661,
+        "Artery_Coronary": 13.1275,
+        "Artery_Tibial": 8.19019
+      },
+      "PRKAR2B": {
+        "Artery_Aorta": 3.43872,
+        "Artery_Coronary": 8.41398,
+        "Artery_Tibial": 6.64879
+      },
+      "CCDC71L": {
+        "Artery_Aorta": 15.9548,
+        "Artery_Coronary": 25.6627,
+        "Artery_Tibial": 27.0949
+      },
+      "ATP2A2": {
+        "Artery_Aorta": 147.123,
+        "Artery_Coronary": 128.81,
+        "Artery_Tibial": 152.435
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "SUPPORTED_ARTERIAL_BASELINE",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Stages live GSE278420_RAW.tar (151.5 MB) and establishes 3-artery GTEx baseline TPM for ORAI1, PRKAR2B, CCDC71L, and ATP2A2.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

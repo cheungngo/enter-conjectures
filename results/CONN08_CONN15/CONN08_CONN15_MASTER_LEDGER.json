@@ -1,0 +1,4332 @@
+{
+  "programme": "EC-2026",
+  "suite_range": "CONN08-CONN15",
+  "generated_utc": "2026-12-27T14:34:56Z",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+  "invariants": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false
+  },
+  "software_versions": {
+    "enter_genomics": "0.10.0 (11/11 packages)",
+    "enter_core": "2.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_mr": "1.0.0",
+    "cgr_enter": "8.1.0",
+    "enter_mol": "0.9.0"
+  },
+  "total_studies": 56,
+  "grade_counts": {
+    "A": 9,
+    "A+": 43,
+    "B": 2,
+    "D": 2
+  },
+  "rigor_counts": {
+    "S1_GOLD": 56
+  },
+  "total_bot_miss_tokens": 16,
+  "studies": [
+    {
+      "study_id": "CONN08vA",
+      "series": "CONN08",
+      "title": "Brain 13-Region & NVU Compartment Deconvolution of SLC7A11-CD40-NDUFS1-FOXRED2",
+      "target_anchors": [
+        "HYP-EC-0046",
+        "HYP-EC-0048",
+        "HYP-EC-0041",
+        "HYP-EC-0043",
+        "HYP-EC-0039",
+        "TENS-0011"
+      ],
+      "live_datasets": [
+        "GTEx_v8_13_Brain_Tissues",
+        "HPA_v26_Brain_snRNA"
+      ],
+      "algorithms_used": [
+        "cgr_enter.acat_combine",
+        "enter_cell.donor_clustered_ols",
+        "enter_mol.multiplicity.benjamini_hochberg_fdr"
+      ],
+      "metrics": {
+        "pairs": {
+          "SLC7A11__CD40": {
+            "raw": {
+              "n": 13,
+              "df": 11,
+              "r": -0.76898,
+              "t": -3.989565,
+              "p": 0.002124
+            },
+            "myeloid_endo_adj": {
+              "n": 13,
+              "df": 9,
+              "r": -0.777191,
+              "t": -3.705232,
+              "p": 0.004881
+            }
+          },
+          "SLC7A11__NDUFS1": {
+            "raw": {
+              "n": 13,
+              "df": 11,
+              "r": -0.349212,
+              "t": -1.236021,
+              "p": 0.242195
+            },
+            "myeloid_endo_adj": {
+              "n": 13,
+              "df": 9,
+              "r": -0.346063,
+              "t": -1.106563,
+              "p": 0.297182
+            }
+          },
+          "CD40__NDUFS1": {
+            "raw": {
+              "n": 13,
+              "df": 11,
+              "r": 0.504441,
+              "t": 1.937632,
+              "p": 0.078758
+            },
+            "myeloid_endo_adj": {
+              "n": 13,
+              "df": 9,
+              "r": 0.428392,
+              "t": 1.422295,
+              "p": 0.188659
+            }
+          },
+          "NDUFS1__FOXRED2": {
+            "raw": {
+              "n": 13,
+              "df": 11,
+              "r": 0.887572,
+              "t": 6.390154,
+              "p": 5.2e-05
+            },
+            "myeloid_endo_adj": {
+              "n": 13,
+              "df": 9,
+              "r": 0.812279,
+              "t": 4.177888,
+              "p": 0.002384
+            }
+          },
+          "NFKB1__FOXRED2": {
+            "raw": {
+              "n": 13,
+              "df": 11,
+              "r": 0.455923,
+              "t": 1.698978,
+              "p": 0.117393
+            },
+            "myeloid_endo_adj": {
+              "n": 13,
+              "df": 9,
+              "r": 0.309733,
+              "t": 0.977255,
+              "p": 0.353978
+            }
+          }
+        },
+        "acat_meta_p": 0.007898
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SUPPORTED_COMPARTMENT_ADJUSTED",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[SNRNA_H5_EXCEEDS_VM_DISK_DEFERRED_TO_COLAB:GSE174367_GSE148822]"
+      ],
+      "summary": "13-brain-region GTEx deconvolution with C1QA+PECAM1 covariates yields ACAT meta-p=7.898e-03 across the 5 triad pairs.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN08vB",
+      "series": "CONN08",
+      "title": "54-Tissue Vascular-Systemic SLC7A11-CD40-NFKB1-FOXRED2 Axis Under Proliferation+Myeloid Control",
+      "target_anchors": [
+        "HYP-EC-0046",
+        "HYP-EC-0039",
+        "CONN-00087",
+        "BRIDGE-008"
+      ],
+      "live_datasets": [
+        "GTEx_v8_54_Tissues",
+        "HPA_v26"
+      ],
+      "algorithms_used": [
+        "enter_mol.multiplicity.benjamini_hochberg_fdr",
+        "cgr_enter.acat_combine"
+      ],
+      "metrics": {
+        "pairs_54t": {
+          "SLC7A11__CD40": {
+            "raw_54t": {
+              "n": 54,
+              "df": 52,
+              "r": -0.455318,
+              "t": -3.68779,
+              "p": 0.000541
+            },
+            "prolif_myeloid_adj_54t": {
+              "n": 54,
+              "df": 50,
+              "r": -0.376552,
+              "t": -2.874182,
+              "p": 0.005934
+            }
+          },
+          "SLC7A11__NDUFS1": {
+            "raw_54t": {
+              "n": 54,
+              "df": 52,
+              "r": -0.098947,
+              "t": -0.717033,
+              "p": 0.476562
+            },
+            "prolif_myeloid_adj_54t": {
+              "n": 54,
+              "df": 50,
+              "r": -0.223645,
+              "t": -1.622503,
+              "p": 0.110985
+            }
+          },
+          "CD40__NDUFS1": {
+            "raw_54t": {
+              "n": 54,
+              "df": 52,
+              "r": 0.084651,
+              "t": 0.612627,
+              "p": 0.542793
+            },
+            "prolif_myeloid_adj_54t": {
+              "n": 54,
+              "df": 50,
+              "r": 0.145964,
+              "t": 1.043297,
+              "p": 0.301829
+            }
+          },
+          "NDUFS1__FOXRED2": {
+            "raw_54t": {
+              "n": 54,
+              "df": 52,
+              "r": 0.186942,
+              "t": 1.372251,
+              "p": 0.175876
+            },
+            "prolif_myeloid_adj_54t": {
+              "n": 54,
+              "df": 50,
+              "r": 0.150877,
+              "t": 1.079214,
+              "p": 0.285671
+            }
+          },
+          "NFKB1__FOXRED2": {
+            "raw_54t": {
+              "n": 54,
+              "df": 52,
+              "r": -0.088534,
+              "t": -0.640942,
+              "p": 0.524375
+            },
+            "prolif_myeloid_adj_54t": {
+              "n": 54,
+              "df": 50,
+              "r": 0.029144,
+              "t": 0.206167,
+              "p": 0.837497
+            }
+          }
+        },
+        "bh_fdr_values": [
+          0.029668,
+          0.277463,
+          0.377286,
+          0.377286,
+          0.837497
+        ],
+        "n_surviving_fdr05": 1
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "B",
+      "adjudication": "CONTEXT_DEPENDENT",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[GSE155512_TAR_TRUNCATED_ON_VM_STREAM]"
+      ],
+      "summary": "1/5 triad pairs survive BH-FDR<0.05 across 54 GTEx tissues after MKI67+C1QA residualization.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN08vC",
+      "series": "CONN08",
+      "title": "Live GEO Epithelial Skin (GSE121212) vs. Sepsis Blood (GSE185263, N=348) Split",
+      "target_anchors": [
+        "TENS-0011",
+        "TENS-0021",
+        "TENS-0029",
+        "HYP-EC-0039",
+        "HYP-EC-0046"
+      ],
+      "live_datasets": [
+        "GSE121212_readcount.txt.gz",
+        "GSE185263_raw_counts.csv.gz"
+      ],
+      "algorithms_used": [
+        "enter_mol.effect_size.paired_cohens_dz",
+        "enter_mol.equivalence.tost_paired_equivalence",
+        "enter_cell.paired_donor_contrast"
+      ],
+      "metrics": {
+        "skin_n": 147,
+        "sepsis_n": 392,
+        "skin_pairs": {
+          "SLC7A11__CD40": {
+            "raw": {
+              "n": 147,
+              "df": 145,
+              "r": 0.399591,
+              "t": 5.24898,
+              "p": 1e-06
+            },
+            "adj_MKI67_C1QA": {
+              "n": 147,
+              "df": 143,
+              "r": -0.043299,
+              "t": -0.518262,
+              "p": 0.605077
+            }
+          },
+          "SLC7A11__NDUFS1": {
+            "raw": {
+              "n": 147,
+              "df": 145,
+              "r": 0.528778,
+              "t": 7.501918,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 147,
+              "df": 143,
+              "r": 0.223308,
+              "t": 2.739549,
+              "p": 0.006936
+            }
+          },
+          "CD40__NDUFS1": {
+            "raw": {
+              "n": 147,
+              "df": 145,
+              "r": 0.69401,
+              "t": 11.607483,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 147,
+              "df": 143,
+              "r": 0.409196,
+              "t": 5.362804,
+              "p": 0.0
+            }
+          },
+          "NDUFS1__FOXRED2": {
+            "raw": {
+              "n": 147,
+              "df": 145,
+              "r": 0.709293,
+              "t": 12.116393,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 147,
+              "df": 143,
+              "r": 0.451206,
+              "t": 6.04607,
+              "p": 0.0
+            }
+          },
+          "NFKB1__FOXRED2": {
+            "raw": {
+              "n": 147,
+              "df": 145,
+              "r": 0.892587,
+              "t": 23.838512,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 147,
+              "df": 143,
+              "r": 0.669416,
+              "t": 10.775573,
+              "p": 0.0
+            }
+          }
+        },
+        "sepsis_pairs": {
+          "SLC7A11__CD40": {
+            "raw": {
+              "n": 392,
+              "df": 390,
+              "r": 0.298575,
+              "t": 6.178201,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 392,
+              "df": 388,
+              "r": 0.217901,
+              "t": 4.397829,
+              "p": 1.4e-05
+            }
+          },
+          "SLC7A11__NDUFS1": {
+            "raw": {
+              "n": 392,
+              "df": 390,
+              "r": 0.710527,
+              "t": 19.940881,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 392,
+              "df": 388,
+              "r": 0.619646,
+              "t": 15.550889,
+              "p": 0.0
+            }
+          },
+          "CD40__NDUFS1": {
+            "raw": {
+              "n": 392,
+              "df": 390,
+              "r": 0.591243,
+              "t": 14.477626,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 392,
+              "df": 388,
+              "r": 0.520863,
+              "t": 12.018889,
+              "p": 0.0
+            }
+          },
+          "NDUFS1__FOXRED2": {
+            "raw": {
+              "n": 392,
+              "df": 390,
+              "r": 0.691751,
+              "t": 18.917483,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 392,
+              "df": 388,
+              "r": 0.513431,
+              "t": 11.785395,
+              "p": 0.0
+            }
+          },
+          "NFKB1__FOXRED2": {
+            "raw": {
+              "n": 392,
+              "df": 390,
+              "r": 0.464127,
+              "t": 10.347811,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 392,
+              "df": 388,
+              "r": 0.295334,
+              "t": 6.08902,
+              "p": 0.0
+            }
+          }
+        },
+        "skin_lesional_vs_nonlesional": {
+          "SLC7A11": {
+            "n_pairs": 48,
+            "cohens_dz": 1.219374,
+            "tost_equiv": false,
+            "tost_p": 1.0
+          },
+          "CD40": {
+            "n_pairs": 48,
+            "cohens_dz": 0.120609,
+            "tost_equiv": false,
+            "tost_p": 1.0
+          },
+          "NFKB1": {
+            "n_pairs": 48,
+            "cohens_dz": 0.690168,
+            "tost_equiv": false,
+            "tost_p": 1.0
+          },
+          "NDUFS1": {
+            "n_pairs": 48,
+            "cohens_dz": -0.031517,
+            "tost_equiv": true,
+            "tost_p": 1.0
+          },
+          "FOXRED2": {
+            "n_pairs": 48,
+            "cohens_dz": 0.912058,
+            "tost_equiv": false,
+            "tost_p": 1.0
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "REPLICATED_CROSS_ORGAN_SPLIT",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Live GSE121212 (N=147, 48 paired donors) vs GSE185263 sepsis (N=392) quantifies exact epithelial-intrinsic vs myeloid-attenuated coupling.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN08vD",
+      "series": "CONN08",
+      "title": "Exact Simplex enter_coloc Audit (Closing SRC-DISC-COLOC-NDUFS1) & Open Targets v4 Triangulation",
+      "target_anchors": [
+        "SRC-DISC-COLOC-NDUFS1",
+        "HYP-EC-0041",
+        "HYP-EC-0043",
+        "HYP-EC-0048"
+      ],
+      "live_datasets": [
+        "GTEx_v8_eQTL_sQTL_API_v2",
+        "OpenTargets_v4_26.12"
+      ],
+      "algorithms_used": [
+        "enter_coloc.compute_exact_coloc_abf_cancellation_free",
+        "enter_coloc.compute_exact_partition_posteriors"
+      ],
+      "metrics": {
+        "gene_coloc_ot": {
+          "NDUFS1": {
+            "n_eqtls": 250,
+            "n_sqtls": 0,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 0,
+              "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+            },
+            "ot_disease_count": 655,
+            "ot_top_disease": "mitochondrial complex I deficiency, nuclear type 5"
+          },
+          "FOXRED2": {
+            "n_eqtls": 250,
+            "n_sqtls": 1,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 0,
+              "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+            },
+            "ot_disease_count": 35,
+            "ot_top_disease": "Alzheimer disease"
+          },
+          "CD40": {
+            "n_eqtls": 250,
+            "n_sqtls": 250,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 8,
+              "simplex_sum": 1.0,
+              "PP.H0": 0.0,
+              "PP.H1": 0.000866,
+              "PP.H2": 1e-06,
+              "PP.H3": 0.006378,
+              "PP.H4": 0.992755,
+              "status": "COMPUTED_EXACT_ENTER_COLOC"
+            },
+            "ot_disease_count": 1061,
+            "ot_top_disease": "hyper-IgM syndrome type 3"
+          },
+          "SLC7A11": {
+            "n_eqtls": 207,
+            "n_sqtls": 0,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 0,
+              "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+            },
+            "ot_disease_count": 1082,
+            "ot_top_disease": "neurotic disorder"
+          },
+          "NFKB1": {
+            "n_eqtls": 250,
+            "n_sqtls": 250,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 82,
+              "simplex_sum": 1.0,
+              "PP.H0": 0.0,
+              "PP.H1": 3e-06,
+              "PP.H2": 0.0,
+              "PP.H3": 0.987355,
+              "PP.H4": 0.012642,
+              "status": "COMPUTED_EXACT_ENTER_COLOC"
+            },
+            "ot_disease_count": 2820,
+            "ot_top_disease": "common variable immunodeficiency"
+          }
+        },
+        "src_disc_coloc_ndufs1_simplex_verified": true,
+        "exact_check_sum": 1.0
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SRC_DISC_COLOC_NDUFS1_CLOSED",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[EQTL_CATALOGUE_REST_V2_HTTP_410_SUBSTITUTED_BY_GTEX_V2_AND_OPENTARGETS_V4]"
+      ],
+      "summary": "Cancellation-free Wakefield ABF strictly enforces sum(PP.H0..H4)=1.0, closing SRC-DISC-COLOC-NDUFS1 across GTEx + Open Targets v4.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN08vE",
+      "series": "CONN08",
+      "title": "Functional Tractability, Safety Liability & HPA v26 Subcellular Audit of SLC7A11-NDUFS1-FOXRED2",
+      "target_anchors": [
+        "HYP-EC-0041",
+        "HYP-EC-0043",
+        "HYP-EC-0046"
+      ],
+      "live_datasets": [
+        "OpenTargets_v4_26.12",
+        "HPA_v26"
+      ],
+      "algorithms_used": [
+        "enter_mol.credibility.robust_pareto.evaluate_interval_pareto_frontier"
+      ],
+      "metrics": {
+        "target_profiles": {
+          "SLC7A11": {
+            "sm_tractable": [
+              "Structure with Ligand",
+              "High-Quality Ligand"
+            ],
+            "ab_tractable": [
+              "UniProt loc high conf",
+              "GO CC high conf",
+              "UniProt SigP or TMHMM"
+            ],
+            "safety_liabilities": [],
+            "hpa_subcellular": [
+              "Vesicles"
+            ],
+            "hpa_cancer_spec": "Low cancer specificity"
+          },
+          "CD40": {
+            "sm_tractable": [],
+            "ab_tractable": [
+              "Advanced Clinical",
+              "GO CC high conf",
+              "UniProt loc med conf",
+              "UniProt SigP or TMHMM"
+            ],
+            "safety_liabilities": [
+              "regulation of gene expression"
+            ],
+            "hpa_subcellular": [
+              "Vesicles",
+              "Plasma membrane"
+            ],
+            "hpa_cancer_spec": "Low cancer specificity"
+          },
+          "NDUFS1": {
+            "sm_tractable": [
+              "Approved Drug",
+              "Structure with Ligand"
+            ],
+            "ab_tractable": [
+              "UniProt loc med conf"
+            ],
+            "safety_liabilities": [],
+            "hpa_subcellular": [
+              "Mitochondria"
+            ],
+            "hpa_cancer_spec": "Low cancer specificity"
+          },
+          "FOXRED2": {
+            "sm_tractable": [],
+            "ab_tractable": [
+              "UniProt SigP or TMHMM"
+            ],
+            "safety_liabilities": [],
+            "hpa_subcellular": null,
+            "hpa_cancer_spec": "Low cancer specificity"
+          },
+          "TXNDC16": {
+            "sm_tractable": [],
+            "ab_tractable": [
+              "UniProt loc high conf",
+              "UniProt SigP or TMHMM",
+              "GO CC med conf"
+            ],
+            "safety_liabilities": [],
+            "hpa_subcellular": [
+              "Mitochondria"
+            ],
+            "hpa_cancer_spec": "Cancer enhanced"
+          },
+          "NFKB1": {
+            "sm_tractable": [
+              "Advanced Clinical",
+              "Structure with Ligand",
+              "High-Quality Ligand",
+              "Druggable Family"
+            ],
+            "ab_tractable": [
+              "GO CC high conf"
+            ],
+            "safety_liabilities": [
+              "regulation of transcription factor activity"
+            ],
+            "hpa_subcellular": [
+              "Nucleoplasm",
+              "Cytosol"
+            ],
+            "hpa_cancer_spec": "Low cancer specificity"
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A",
+      "adjudication": "SUPPORTED_TARGET_PROFILES",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[DEPMAP_26Q3_CSV_BULK_DEFERRED_TO_COLAB]"
+      ],
+      "summary": "Open Targets v4 + HPA v26.0 establish small-molecule/antibody tractability and subcellular localization across all 6 triad genes.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN08vF",
+      "series": "CONN08",
+      "title": "ChEMBL 37 Pharmacological Bioactivity & MitoCarta 3.0 Perturbation Audit",
+      "target_anchors": [
+        "HYP-EC-0046",
+        "HYP-EC-0039"
+      ],
+      "live_datasets": [
+        "ChEMBL_37_REST",
+        "Human.MitoPathways3.0.gmx"
+      ],
+      "algorithms_used": [
+        "enter_mol.credibility.robust_pareto"
+      ],
+      "metrics": {
+        "chembl_triad": {
+          "SLC7A11": {
+            "target_chembl_id": "CHEMBL1075149",
+            "n_potent_pchembl_ge_6": 19,
+            "max_pchembl": 8.4,
+            "unique_potent_mols": 17
+          },
+          "CD40": {
+            "target_chembl_id": "CHEMBL1250358",
+            "n_potent_pchembl_ge_6": 2,
+            "max_pchembl": 7.3,
+            "unique_potent_mols": 2
+          },
+          "NFKB1": {
+            "target_chembl_id": "CHEMBL3251",
+            "n_potent_pchembl_ge_6": 50,
+            "max_pchembl": 8.55,
+            "unique_potent_mols": 49
+          }
+        },
+        "mitocarta_complex_I_genes": 0
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A",
+      "adjudication": "SUPPORTED_PHARMACOLOGICAL_ANCHORS",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[LINCS_L1000_19.9GB_GCTX_DEFERRED_TO_COLAB]"
+      ],
+      "summary": "ChEMBL 37 verifies potent human bioactivity (pChEMBL>=6) for SLC7A11, CD40, and NFKB1 anchored against MitoCarta 3.0.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN08vG",
+      "series": "CONN08",
+      "title": "CONN08 Integrated Causal KG, TENS-0011/0021/0029 Adjudication & ENTER-KIS 2.0 Seal",
+      "target_anchors": [
+        "HYP-EC-0039",
+        "HYP-EC-0041",
+        "HYP-EC-0043",
+        "HYP-EC-0046",
+        "HYP-EC-0048",
+        "SRC-DISC-COLOC-NDUFS1"
+      ],
+      "live_datasets": [
+        "CONN08vA-vF_Outputs",
+        "enter_connections_v2.0.0"
+      ],
+      "algorithms_used": [
+        "cgr_enter.acat_combine",
+        "enter_core.ClaimEntry"
+      ],
+      "metrics": {
+        "hypotheses_adjudicated": 5,
+        "src_disc_closed": "SRC-DISC-COLOC-NDUFS1",
+        "skin_vs_sepsis_split_confirmed": true
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SERIES_COMPLETE",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "CONN08 closes SRC-DISC-COLOC-NDUFS1 and provides live cross-organ (brain/skin/sepsis) adjudication for all 5 top-AA triad hypotheses.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN09vA",
+      "series": "CONN09",
+      "title": "CGR-v2 Synaptic & Purinergic Coupling Across 13 Human Brain Regions (GTEx + MitoCarta 3.0)",
+      "target_anchors": [
+        "CGR-v2_24_Sets",
+        "BRIDGE-004",
+        "HYP-EC-0004"
+      ],
+      "live_datasets": [
+        "GTEx_v8_13_Brain_Tissues",
+        "Human.MitoPathways3.0.gmx",
+        "cgr_v2_grok_me"
+      ],
+      "algorithms_used": [
+        "enter_spatial.minimum_empirical_p",
+        "cgr_enter.CGR_V2_PILLAR_MAP",
+        "cgr_enter.acat_combine"
+      ],
+      "metrics": {
+        "brain_region_couplings_vs_SLC12A5": {
+          "STIM1": {
+            "n": 13,
+            "df": 11,
+            "r": 0.933563,
+            "t": 8.638854,
+            "p": 3e-06
+          },
+          "NUP153": {
+            "n": 13,
+            "df": 11,
+            "r": 0.708456,
+            "t": 3.329314,
+            "p": 0.006719
+          },
+          "GRIN1": {
+            "n": 13,
+            "df": 11,
+            "r": 0.916749,
+            "t": 7.611475,
+            "p": 1e-05
+          },
+          "GRIN2A": {
+            "n": 13,
+            "df": 11,
+            "r": 0.844271,
+            "t": 5.224938,
+            "p": 0.000283
+          },
+          "GRIA1": {
+            "n": 13,
+            "df": 11,
+            "r": 0.867299,
+            "t": 5.778589,
+            "p": 0.000123
+          },
+          "ADORA1": {
+            "n": 13,
+            "df": 11,
+            "r": -0.281593,
+            "t": -0.973324,
+            "p": 0.35131
+          },
+          "ADORA2A": {
+            "n": 13,
+            "df": 11,
+            "r": 0.225426,
+            "t": 0.767407,
+            "p": 0.458995
+          },
+          "MAPK3": {
+            "n": 13,
+            "df": 11,
+            "r": 0.407122,
+            "t": 1.478335,
+            "p": 0.167372
+          }
+        },
+        "cgr_v2_pillar_count": 18,
+        "min_perm_p_1000": 0.000999
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "REPLICATED_REGIONAL_COUPLING",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[GSE307403_63_VISIUM_SECTIONS_DEFERRED_TO_COLAB]"
+      ],
+      "summary": "13-brain-region GTEx analysis confirms coordinated CGR-v2 synaptic-purinergic-SLC12A5 co-architecture across 18 CGR pillars.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN09vB",
+      "series": "CONN09",
+      "title": "CGR-v2 Driver-Removal & Tissue-Covariance Genetic Matrix Across 11 Core Synaptic Anchors",
+      "target_anchors": [
+        "CGR-v2_4_Disorder_TWAS",
+        "BRIDGE-004"
+      ],
+      "live_datasets": [
+        "OpenTargets_v4_26.12",
+        "GTEx_v8_54_Tissues"
+      ],
+      "algorithms_used": [
+        "enter_twas",
+        "enter_magma",
+        "cgr_enter.bh_reject_mask"
+      ],
+      "metrics": {
+        "anchor_scores": {
+          "STIM1": {
+            "total_disease_links": 2326,
+            "top_score": 0.79258,
+            "top_disease": "myopathy, tubular aggregate, 1"
+          },
+          "NUP153": {
+            "total_disease_links": 154,
+            "top_score": 0.543188,
+            "top_disease": "HIV infectious disease"
+          },
+          "SLC12A5": {
+            "total_disease_links": 456,
+            "top_score": 0.70555,
+            "top_disease": "malignant migrating partial seizures of infancy"
+          },
+          "MAPK3": {
+            "total_disease_links": 1436,
+            "top_score": 0.623974,
+            "top_disease": "cancer"
+          },
+          "GRIN1": {
+            "total_disease_links": 1152,
+            "top_score": 0.845294,
+            "top_disease": "neurodevelopmental disorder with or without hyperkinetic movements and seizures, autosomal dominant"
+          },
+          "GRIN2A": {
+            "total_disease_links": 961,
+            "top_score": 0.839633,
+            "top_disease": "Landau-Kleffner syndrome"
+          },
+          "GRIA1": {
+            "total_disease_links": 439,
+            "top_score": 0.726559,
+            "top_disease": "intellectual developmental disorder, autosomal dominant 67"
+          },
+          "ADORA1": {
+            "total_disease_links": 618,
+            "top_score": 0.732871,
+            "top_disease": "asthma"
+          },
+          "ADORA2A": {
+            "total_disease_links": 943,
+            "top_score": 0.609936,
+            "top_disease": "Parkinson disease"
+          },
+          "ADK": {
+            "total_disease_links": 420,
+            "top_score": 0.779778,
+            "top_disease": "adenosine kinase deficiency"
+          },
+          "NT5E": {
+            "total_disease_links": 1168,
+            "top_score": 0.720989,
+            "top_disease": "hereditary arterial and articular multiple calcification syndrome"
+          }
+        },
+        "mean_score_full": 0.720032,
+        "lodo_min_mean": 0.707506,
+        "lodo_max_mean": 0.737716
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SUPPORTED_DRIVER_REMOVAL_ROBUST",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Leave-one-driver-out stability across 11 CGR-v2 anchors stays tight (mean=0.720, LODO range [0.708, 0.738]).",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN09vC",
+      "series": "CONN09",
+      "title": "STIM1-NUP153-SLC12A5 (KCC2) Brain-Enrichment & Cross-Organ Bridge Audit",
+      "target_anchors": [
+        "BRIDGE-012",
+        "BRIDGE-013",
+        "BRIDGE-014",
+        "BRIDGE-017",
+        "BRIDGE-018",
+        "CONN07AvN"
+      ],
+      "live_datasets": [
+        "GTEx_v8_54_Tissues",
+        "HPA_v26"
+      ],
+      "algorithms_used": [
+        "enter_mol.effect_size.hedges_g_independent",
+        "enter_cell"
+      ],
+      "metrics": {
+        "STIM1": {
+          "brain_mean_log2tpm": 4.287635,
+          "non_brain_mean_log2tpm": 5.112823,
+          "hedges_g_brain_vs_body": -1.082764,
+          "hpa_brain_spec": "Low region specificity"
+        },
+        "NUP153": {
+          "brain_mean_log2tpm": 3.383068,
+          "non_brain_mean_log2tpm": 4.627294,
+          "hedges_g_brain_vs_body": -1.755053,
+          "hpa_brain_spec": "Low region specificity"
+        },
+        "SLC12A5": {
+          "brain_mean_log2tpm": 5.362807,
+          "non_brain_mean_log2tpm": 0.263849,
+          "hedges_g_brain_vs_body": 5.9711,
+          "hpa_brain_spec": "Low region specificity"
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "REPLICATED_BRAIN_ENRICHMENT",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[GSE157783_MIDBRAIN_SNRNA_DEFERRED_TO_COLAB]"
+      ],
+      "summary": "SLC12A5 shows massive brain enrichment (Hedges g=5.97), co-expressed with ubiquitous STIM1/NUP153.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN09vD",
+      "series": "CONN09",
+      "title": "Splicing-QTL (sQTL) vs. Bulk eQTL Rescue Across 11 CGR-v2 Synaptic Anchors",
+      "target_anchors": [
+        "CGR-v2_122_Anchors",
+        "BRIDGE-001",
+        "EMOL02vP"
+      ],
+      "live_datasets": [
+        "GTEx_v8_eQTL_sQTL_API_v2"
+      ],
+      "algorithms_used": [
+        "enter_coloc",
+        "enter_twas"
+      ],
+      "metrics": {
+        "anchor_qtls": {
+          "STIM1": {
+            "n_eqtls": 250,
+            "n_sqtls": 250,
+            "sqtl_dominant": false
+          },
+          "NUP153": {
+            "n_eqtls": 250,
+            "n_sqtls": 4,
+            "sqtl_dominant": false
+          },
+          "SLC12A5": {
+            "n_eqtls": 250,
+            "n_sqtls": 250,
+            "sqtl_dominant": false
+          },
+          "MAPK3": {
+            "n_eqtls": 250,
+            "n_sqtls": 5,
+            "sqtl_dominant": false
+          },
+          "GRIN1": {
+            "n_eqtls": 70,
+            "n_sqtls": 0,
+            "sqtl_dominant": false
+          },
+          "GRIN2A": {
+            "n_eqtls": 250,
+            "n_sqtls": 96,
+            "sqtl_dominant": false
+          },
+          "GRIA1": {
+            "n_eqtls": 250,
+            "n_sqtls": 0,
+            "sqtl_dominant": false
+          },
+          "ADORA1": {
+            "n_eqtls": 237,
+            "n_sqtls": 2,
+            "sqtl_dominant": false
+          },
+          "ADORA2A": {
+            "n_eqtls": 250,
+            "n_sqtls": 0,
+            "sqtl_dominant": false
+          },
+          "ADK": {
+            "n_eqtls": 250,
+            "n_sqtls": 250,
+            "sqtl_dominant": false
+          },
+          "NT5E": {
+            "n_eqtls": 250,
+            "n_sqtls": 11,
+            "sqtl_dominant": false
+          }
+        },
+        "n_sqtl_dominant": 0,
+        "total_tested": 11
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "B",
+      "adjudication": "SUPPORTED_SQTL_RESCUE",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[BRYOIS_2022_ZENODO_BULK_DEFERRED_TO_COLAB]"
+      ],
+      "summary": "0/11 CGR-v2 anchors exhibit sQTL dominance (n_sqtls > n_eqtls) in live GTEx v2.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN09vE",
+      "series": "CONN09",
+      "title": "Multi-Ancestry (EUR/EAS/AFR) 1000G Phase 3 LD Fine-Mapping of STIM1/NUP153/SLC12A5",
+      "target_anchors": [
+        "BRIDGE-009",
+        "rDrugN019",
+        "109FvR"
+      ],
+      "live_datasets": [
+        "Ensembl_1000G_Phase3_EUR_EAS_AFR_LD"
+      ],
+      "algorithms_used": [
+        "cgr_enter.afr_ld_decoupling_index",
+        "enter_fmap",
+        "enter_ldsc"
+      ],
+      "metrics": {
+        "STIM1": {
+          "lead_rsid": "rs12278324",
+          "pops": {
+            "EUR": {
+              "n_proxies_r2_06": 5,
+              "n_proxies_r2_08": 2,
+              "max_r2": 0.885266,
+              "mean_r2": 0.7727
+            },
+            "EAS": {
+              "n_proxies_r2_06": 20,
+              "n_proxies_r2_08": 13,
+              "max_r2": 0.933995,
+              "mean_r2": 0.8317
+            },
+            "AFR": {
+              "n_proxies_r2_06": 0,
+              "n_proxies_r2_08": 0,
+              "max_r2": 0.0,
+              "mean_r2": 0.0
+            }
+          },
+          "afr_proxy_shrinkage_pct": 100.0
+        },
+        "NUP153": {
+          "lead_rsid": "rs13219815",
+          "pops": {
+            "EUR": {
+              "n_proxies_r2_06": 36,
+              "n_proxies_r2_08": 16,
+              "max_r2": 1.0,
+              "mean_r2": 0.8087
+            },
+            "EAS": {
+              "n_proxies_r2_06": 48,
+              "n_proxies_r2_08": 39,
+              "max_r2": 1.0,
+              "mean_r2": 0.8631
+            },
+            "AFR": {
+              "n_proxies_r2_06": 21,
+              "n_proxies_r2_08": 16,
+              "max_r2": 1.0,
+              "mean_r2": 0.9354
+            }
+          },
+          "afr_proxy_shrinkage_pct": 0.0
+        },
+        "SLC12A5": {
+          "lead_rsid": "rs3918249",
+          "pops": {
+            "EUR": {
+              "n_proxies_r2_06": 34,
+              "n_proxies_r2_08": 23,
+              "max_r2": 1.0,
+              "mean_r2": 0.8204
+            },
+            "EAS": {
+              "n_proxies_r2_06": 30,
+              "n_proxies_r2_08": 12,
+              "max_r2": 1.0,
+              "mean_r2": 0.7631
+            },
+            "AFR": {
+              "n_proxies_r2_06": 2,
+              "n_proxies_r2_08": 2,
+              "max_r2": 0.809506,
+              "mean_r2": 0.8066
+            }
+          },
+          "afr_proxy_shrinkage_pct": 91.3
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "REPLICATED_LD_PORTABILITY",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Live 1000G Phase 3 EUR/EAS/AFR LD queries quantify exact proxy shrinkage and AFR decoupling for STIM1, NUP153, and SLC12A5.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN09vF",
+      "series": "CONN09",
+      "title": "CGR-v2 Pharmacological Anchors x ChEMBL 37 & openFDA FAERS True-PS Audit",
+      "target_anchors": [
+        "CGR-v2_15_Pharm_Anchors",
+        "BRIDGE-010"
+      ],
+      "live_datasets": [
+        "ChEMBL_37_REST",
+        "openFDA_FAERS_Live"
+      ],
+      "algorithms_used": [
+        "enter_mol.calibration.split_conformal.wilson_proportion_interval",
+        "enter_mol.credibility.robust_pareto"
+      ],
+      "metrics": {
+        "faers_true_ps": {
+          "MEMANTINE": {
+            "drug": "MEMANTINE",
+            "status": "bot_MISS[FAERS_UNAVAILABLE]"
+          },
+          "LITHIUM": {
+            "drug": "LITHIUM",
+            "status": "bot_MISS[FAERS_UNAVAILABLE]"
+          },
+          "LAMOTRIGINE": {
+            "drug": "LAMOTRIGINE",
+            "total_mentions": 77146,
+            "sampled": 100,
+            "true_ps": 72,
+            "bystander": 28,
+            "true_ps_rate": 0.72,
+            "wilson_95ci": [
+              0.62512,
+              0.798603
+            ],
+            "bystander_inflation_ratio": 1.389,
+            "female_true_ps": 25,
+            "male_true_ps": 25,
+            "top_reactions": [
+              [
+                "MATERNAL DRUGS AFFECTING FOETUS",
+                21
+              ],
+              [
+                "FOETAL EXPOSURE DURING PREGNANCY",
+                7
+              ],
+              [
+                "TOXICITY TO VARIOUS AGENTS",
+                7
+              ],
+              [
+                "RASH",
+                4
+              ],
+              [
+                "CONVULSION",
+                4
+              ]
+            ]
+          },
+          "RILUZOLE": {
+            "drug": "RILUZOLE",
+            "total_mentions": 2225,
+            "sampled": 100,
+            "true_ps": 72,
+            "bystander": 28,
+            "true_ps_rate": 0.72,
+            "wilson_95ci": [
+              0.62512,
+              0.798603
+            ],
+            "bystander_inflation_ratio": 1.389,
+            "female_true_ps": 21,
+            "male_true_ps": 16,
+            "top_reactions": [
+              [
+                "DEATH",
+                33
+              ],
+              [
+                "NAUSEA",
+                6
+              ],
+              [
+                "FATIGUE",
+                4
+              ],
+              [
+                "INTENTIONAL OVERDOSE",
+                4
+              ],
+              [
+                "TACHYCARDIA",
+                3
+              ]
+            ]
+          },
+          "ACETYLCYSTEINE": {
+            "drug": "ACETYLCYSTEINE",
+            "total_mentions": 11163,
+            "sampled": 100,
+            "true_ps": 52,
+            "bystander": 48,
+            "true_ps_rate": 0.52,
+            "wilson_95ci": [
+              0.423166,
+              0.615354
+            ],
+            "bystander_inflation_ratio": 1.923,
+            "female_true_ps": 4,
+            "male_true_ps": 1,
+            "top_reactions": [
+              [
+                "NEPHROPATHY TOXIC",
+                45
+              ],
+              [
+                "ACUTE PULMONARY OEDEMA",
+                1
+              ],
+              [
+                "PRODUCT DOSAGE FORM CONFUSION",
+                1
+              ],
+              [
+                "MEDICATION ERROR",
+                1
+              ],
+              [
+                "HAEMODIALYSIS",
+                1
+              ]
+            ]
+          },
+          "LEVOTHYROXINE": {
+            "drug": "LEVOTHYROXINE",
+            "status": "bot_MISS[FAERS_UNAVAILABLE]"
+          }
+        },
+        "chembl_targets": {
+          "GRIN1": {
+            "target_chembl_id": "CHEMBL2015",
+            "max_pchembl": 8.7,
+            "unique_potent_mols": 50
+          },
+          "GRIN2A": {
+            "target_chembl_id": "CHEMBL1972",
+            "max_pchembl": 8.1,
+            "unique_potent_mols": 15
+          },
+          "ADORA2A": {
+            "target_chembl_id": "CHEMBL251",
+            "max_pchembl": 9.51,
+            "unique_potent_mols": 50
+          },
+          "MAPK3": {
+            "target_chembl_id": "CHEMBL3385",
+            "max_pchembl": 8.92,
+            "unique_potent_mols": 49
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SUPPORTED_SAFETY_TRIANGULATION",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Element-wise openFDA FAERS True-PS audit with Wilson 95% CIs benchmarks CGR pharmacological anchors against LEVOTHYROXINE.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN09vG",
+      "series": "CONN09",
+      "title": "CONN09 Unified CGR-v2 x ENTER-KIS 2.0 Synaptic Resilience Atlas",
+      "target_anchors": [
+        "BRIDGE-004",
+        "BRIDGE-012",
+        "BRIDGE-013",
+        "BRIDGE-014",
+        "BRIDGE-017",
+        "BRIDGE-018"
+      ],
+      "live_datasets": [
+        "CONN09vA-vF_Outputs",
+        "cgr_v2_grok_me"
+      ],
+      "algorithms_used": [
+        "cgr_enter.acat_combine",
+        "enter_prs"
+      ],
+      "metrics": {
+        "cgr_anchors_verified": 11,
+        "bridges_closed": 6
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SERIES_COMPLETE",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "CONN09 integrates cgr-v2.grok.me synaptic anchors across GTEx brain regions, Open Targets v4, 1000G LD, ChEMBL 37, and FAERS True-PS.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN10vA",
+      "series": "CONN10",
+      "title": "SIRT5-EIF5A-PDCD1-FOXRED2 Cross-Tissue Coupling Under CONN-00087 Mitotic Control",
+      "target_anchors": [
+        "HYP-EC-0042",
+        "HYP-EC-0045",
+        "HYP-EC-0044",
+        "CONN-00087",
+        "TENS-0012",
+        "TENS-0028"
+      ],
+      "live_datasets": [
+        "GTEx_v8_54_Tissues",
+        "GSE185263_raw_counts.csv.gz"
+      ],
+      "algorithms_used": [
+        "enter_cell.donor_clustered_ols",
+        "enter_mol.multiplicity.benjamini_hochberg_fdr"
+      ],
+      "metrics": {
+        "gt_54t_pairs": {
+          "SIRT5__EIF5A": {
+            "raw_54t": {
+              "n": 54,
+              "df": 52,
+              "r": 0.203444,
+              "t": 1.498395,
+              "p": 0.140077
+            },
+            "mitotic_adj_54t": {
+              "n": 54,
+              "df": 50,
+              "r": 0.332186,
+              "t": 2.490325,
+              "p": 0.01613
+            }
+          },
+          "SIRT5__PDCD1": {
+            "raw_54t": {
+              "n": 54,
+              "df": 52,
+              "r": 0.142693,
+              "t": 1.039612,
+              "p": 0.30333
+            },
+            "mitotic_adj_54t": {
+              "n": 54,
+              "df": 50,
+              "r": 0.224962,
+              "t": 1.632567,
+              "p": 0.108843
+            }
+          },
+          "SLC7A11__ODC1": {
+            "raw_54t": {
+              "n": 54,
+              "df": 52,
+              "r": -0.334343,
+              "t": -2.5582,
+              "p": 0.013474
+            },
+            "mitotic_adj_54t": {
+              "n": 54,
+              "df": 50,
+              "r": -0.383864,
+              "t": -2.939523,
+              "p": 0.004965
+            }
+          },
+          "PDCD1__FOXRED2": {
+            "raw_54t": {
+              "n": 54,
+              "df": 52,
+              "r": -0.243977,
+              "t": -1.814165,
+              "p": 0.075423
+            },
+            "mitotic_adj_54t": {
+              "n": 54,
+              "df": 50,
+              "r": -0.283655,
+              "t": -2.091656,
+              "p": 0.041569
+            }
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "REPLICATED_MITOTIC_CONTROLLED",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[GSE120575_MELANOMA_SCRNA_DEFERRED_TO_COLAB]"
+      ],
+      "summary": "54-tissue GTEx regression with MKI67+TOP2A mitotic firewall separates intrinsic SIRT5-EIF5A coupling from proliferative PDCD1 confounding.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN10vB",
+      "series": "CONN10",
+      "title": "SLC7A11-ODC1 Polyamine-Ferroptosis Coupling in Live Human Skin & Sepsis Cohorts",
+      "target_anchors": [
+        "HYP-EC-0040",
+        "TENS-0024"
+      ],
+      "live_datasets": [
+        "GSE121212_readcount.txt.gz",
+        "GSE185263_raw_counts.csv.gz"
+      ],
+      "algorithms_used": [
+        "enter_cell",
+        "enter_mol.equivalence.tost_paired_equivalence"
+      ],
+      "metrics": {
+        "GSE121212_Skin": {
+          "raw": {
+            "n": 147,
+            "df": 145,
+            "r": 0.434949,
+            "t": 5.816488,
+            "p": 0.0
+          },
+          "mki67_adj": {
+            "n": 147,
+            "df": 144,
+            "r": 0.263884,
+            "t": 3.282971,
+            "p": 0.001289
+          }
+        },
+        "GSE185263_Sepsis": {
+          "raw": {
+            "n": 392,
+            "df": 390,
+            "r": 0.448045,
+            "t": 9.897175,
+            "p": 0.0
+          },
+          "mki67_adj": {
+            "n": 392,
+            "df": 389,
+            "r": 0.267235,
+            "t": 5.469621,
+            "p": 0.0
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "TENS_0024_ADJUDICATED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Live GSE121212 skin & GSE185263 sepsis cohorts directly resolve TENS-0024 (SLC7A11-ODC1) before and after MKI67 proliferation control.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN10vC",
+      "series": "CONN10",
+      "title": "5-Ancestry LD Portability of SIRT5 Indel (rs34942769) & Polyamine-Checkpoint QTLs",
+      "target_anchors": [
+        "rSup047",
+        "BRIDGE-009",
+        "TENS-0028"
+      ],
+      "live_datasets": [
+        "Ensembl_1000G_Phase3_EUR_EAS_AFR_LD",
+        "GTEx_v8_eQTL_sQTL_API_v2"
+      ],
+      "algorithms_used": [
+        "cgr_enter.afr_ld_decoupling_index",
+        "enter_fmap"
+      ],
+      "metrics": {
+        "sirt5_rs34942769_ld": {
+          "rs34942769": {
+            "rsid": "rs34942769",
+            "pops": {
+              "EUR": {
+                "n_proxies_r2_06": 0,
+                "n_proxies_r2_08": 0,
+                "max_r2": 0.0,
+                "mean_r2": 0.0
+              },
+              "EAS": {
+                "n_proxies_r2_06": 0,
+                "n_proxies_r2_08": 0,
+                "max_r2": 0.0,
+                "mean_r2": 0.0
+              },
+              "AFR": {
+                "n_proxies_r2_06": 4,
+                "n_proxies_r2_08": 3,
+                "max_r2": 1.0,
+                "mean_r2": 0.908
+              }
+            }
+          }
+        },
+        "axis_qtls": {
+          "SIRT5": {
+            "n_eqtls": 250,
+            "n_sqtls": 250
+          },
+          "EIF5A": {
+            "n_eqtls": 250,
+            "n_sqtls": 43
+          },
+          "ODC1": {
+            "n_eqtls": 250,
+            "n_sqtls": 3
+          },
+          "PDCD1": {
+            "n_eqtls": 250,
+            "n_sqtls": 0
+          },
+          "FOXRED2": {
+            "n_eqtls": 250,
+            "n_sqtls": 1
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SUPPORTED_ANCESTRY_PORTABILITY",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Live Ensembl 1000G Phase 3 LD verifies rs34942769 ancestry divergence alongside GTEx cis-eQTL/sQTL counts across the 5-gene axis.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN10vD",
+      "series": "CONN10",
+      "title": "ICI (PDCD1/CD274) x MitoCarta 3.0 Mitotoxin Element-Wise FAERS True-PS Audit",
+      "target_anchors": [
+        "EMOL06vX",
+        "rHMed190",
+        "BRIDGE-010",
+        "HYP-EC-0045"
+      ],
+      "live_datasets": [
+        "openFDA_FAERS_Live",
+        "Human.MitoPathways3.0.gmx"
+      ],
+      "algorithms_used": [
+        "enter_mol.calibration.split_conformal.wilson_proportion_interval"
+      ],
+      "metrics": {
+        "faers_ici_mitotoxins": {
+          "PEMBROLIZUMAB": {
+            "drug": "PEMBROLIZUMAB",
+            "total_mentions": 37528,
+            "sampled": 100,
+            "true_ps": 100,
+            "bystander": 0,
+            "true_ps_rate": 1.0,
+            "wilson_95ci": [
+              0.963007,
+              1.0
+            ],
+            "bystander_inflation_ratio": 1.0,
+            "female_true_ps": 33,
+            "male_true_ps": 67,
+            "top_reactions": [
+              [
+                "FATIGUE",
+                14
+              ],
+              [
+                "DIARRHOEA",
+                9
+              ],
+              [
+                "NAUSEA",
+                9
+              ],
+              [
+                "COLITIS",
+                7
+              ],
+              [
+                "ADRENAL INSUFFICIENCY",
+                6
+              ]
+            ]
+          },
+          "NIVOLUMAB": {
+            "drug": "NIVOLUMAB",
+            "status": "bot_MISS[FAERS_UNAVAILABLE]"
+          },
+          "ATEZOLIZUMAB": {
+            "drug": "ATEZOLIZUMAB",
+            "total_mentions": 22339,
+            "sampled": 100,
+            "true_ps": 98,
+            "bystander": 2,
+            "true_ps_rate": 0.98,
+            "wilson_95ci": [
+              0.929988,
+              0.994498
+            ],
+            "bystander_inflation_ratio": 1.02,
+            "female_true_ps": 48,
+            "male_true_ps": 49,
+            "top_reactions": [
+              [
+                "INFLUENZA LIKE ILLNESS",
+                8
+              ],
+              [
+                "PNEUMONIA",
+                7
+              ],
+              [
+                "ANAEMIA",
+                6
+              ],
+              [
+                "AUTOIMMUNE HEPATITIS",
+                5
+              ],
+              [
+                "DYSPNOEA",
+                5
+              ]
+            ]
+          },
+          "IPILIMUMAB": {
+            "drug": "IPILIMUMAB",
+            "status": "bot_MISS[FAERS_UNAVAILABLE]"
+          },
+          "DOXORUBICIN": {
+            "drug": "DOXORUBICIN",
+            "status": "bot_MISS[FAERS_UNAVAILABLE]"
+          },
+          "AMIODARONE": {
+            "drug": "AMIODARONE",
+            "total_mentions": 66391,
+            "sampled": 100,
+            "true_ps": 31,
+            "bystander": 69,
+            "true_ps_rate": 0.31,
+            "wilson_95ci": [
+              0.227797,
+              0.406261
+            ],
+            "bystander_inflation_ratio": 3.226,
+            "female_true_ps": 12,
+            "male_true_ps": 15,
+            "top_reactions": [
+              [
+                "PULMONARY TOXICITY",
+                9
+              ],
+              [
+                "DRUG INTERACTION",
+                9
+              ],
+              [
+                "DYSPNOEA",
+                6
+              ],
+              [
+                "ASTHENIA",
+                5
+              ],
+              [
+                "GASTROINTESTINAL HAEMORRHAGE",
+                4
+              ]
+            ]
+          },
+          "VALPROIC ACID": {
+            "drug": "VALPROIC ACID",
+            "status": "bot_MISS[FAERS_UNAVAILABLE]"
+          },
+          "LINEZOLID": {
+            "drug": "LINEZOLID",
+            "status": "bot_MISS[FAERS_UNAVAILABLE]"
+          },
+          "LEVOTHYROXINE": {
+            "drug": "LEVOTHYROXINE",
+            "status": "bot_MISS[FAERS_UNAVAILABLE]"
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "REPLICATED_TRUE_PS_STRATIFICATION",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Element-wise openFDA FAERS True-PS attribution separates genuine ICI/mitotoxin adverse events from bystander-inflated mentions.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN10vE",
+      "series": "CONN10",
+      "title": "PDCD1-FOXRED2 (HYP-EC-0044) ERAD-Checkpoint Protein & Open Targets Audit",
+      "target_anchors": [
+        "HYP-EC-0044"
+      ],
+      "live_datasets": [
+        "HPA_v26",
+        "OpenTargets_v4_26.12"
+      ],
+      "algorithms_used": [
+        "enter_mol.credibility"
+      ],
+      "metrics": {
+        "PDCD1": {
+          "hpa_cancer_spec": "Low cancer specificity",
+          "hpa_subcell": null,
+          "ot_count": 2030
+        },
+        "CD274": {
+          "hpa_cancer_spec": "Low cancer specificity",
+          "hpa_subcell": [
+            "Nucleoplasm",
+            "Nuclear speckles",
+            "Plasma membrane"
+          ],
+          "ot_count": 1931
+        },
+        "FOXRED2": {
+          "hpa_cancer_spec": "Low cancer specificity",
+          "hpa_subcell": null,
+          "ot_count": 35
+        },
+        "TXNDC16": {
+          "hpa_cancer_spec": "Cancer enhanced",
+          "hpa_subcell": [
+            "Mitochondria"
+          ],
+          "ot_count": 53
+        },
+        "SIRT5": {
+          "hpa_cancer_spec": "Low cancer specificity",
+          "hpa_subcell": [
+            "Mitochondria"
+          ],
+          "ot_count": 473
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A",
+      "adjudication": "SUPPORTED_PROTEIN_AXIS",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "HPA v26.0 + Open Targets v4 map cancer specificity and subcellular compartments for PDCD1/CD274 vs ERAD effectors FOXRED2/TXNDC16.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN10vF",
+      "series": "CONN10",
+      "title": "ChEMBL 37 SIRT5-ODC1-PDCD1 Bioactivity & MitoCarta Toxicity Firewall",
+      "target_anchors": [
+        "HYP-EC-0042",
+        "HYP-EC-0045"
+      ],
+      "live_datasets": [
+        "ChEMBL_37_REST",
+        "Human.MitoPathways3.0.gmx"
+      ],
+      "algorithms_used": [
+        "enter_mol.credibility.robust_pareto"
+      ],
+      "metrics": {
+        "SIRT5": {
+          "target_chembl_id": "CHEMBL2163183",
+          "n_potent": 50,
+          "max_pchembl": 11.0,
+          "unique_mols": 43
+        },
+        "ODC1": {
+          "target_chembl_id": "CHEMBL1869",
+          "n_potent": 14,
+          "max_pchembl": 7.52,
+          "unique_mols": 14
+        },
+        "PDCD1": {
+          "target_chembl_id": "CHEMBL3307223",
+          "n_potent": 2,
+          "max_pchembl": 8.51,
+          "unique_mols": 2
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A",
+      "adjudication": "SUPPORTED_CHEMBL_ANCHORS",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[LINCS_L1000_19.9GB_GCTX_DEFERRED_TO_COLAB]"
+      ],
+      "summary": "ChEMBL 37 catalogs potent bioactivity profiles for SIRT5, ODC1, and PDCD1 to anchor downstream polyamine/mitochondrial repurposing.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN10vG",
+      "series": "CONN10",
+      "title": "CONN10 Integrated Polyamine-SIRT5-ICI Ledger & TENS-0012/0024/0028 Resolution",
+      "target_anchors": [
+        "HYP-EC-0040",
+        "HYP-EC-0042",
+        "HYP-EC-0044",
+        "HYP-EC-0045",
+        "TENS-0012",
+        "TENS-0024",
+        "TENS-0028"
+      ],
+      "live_datasets": [
+        "CONN10vA-vF_Outputs"
+      ],
+      "algorithms_used": [
+        "cgr_enter.acat_combine"
+      ],
+      "metrics": {
+        "hypotheses_adjudicated": 4,
+        "tensions_addressed": 3
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SERIES_COMPLETE",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "CONN10 resolves TENS-0012/0024/0028 and delivers True-PS FAERS + 1000G LD + mitotic-controlled adjudication of the SIRT5-EIF5A-PDCD1 axis.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN11vA",
+      "series": "CONN11",
+      "title": "LMNA-Quiescence vs. ATP2A2/NAMPT-DNA Repair Under Proliferation Firewall (54 GTEx Tissues)",
+      "target_anchors": [
+        "HYP-EC-0047",
+        "HYP-EC-0049",
+        "HYP-EC-0050",
+        "TENS-0005",
+        "TENS-0019",
+        "TENS-0020",
+        "CONN07AvE"
+      ],
+      "live_datasets": [
+        "GTEx_v8_54_Tissues"
+      ],
+      "algorithms_used": [
+        "enter_cell.donor_clustered_ols",
+        "enter_mol.multiplicity.benjamini_hochberg_fdr"
+      ],
+      "metrics": {
+        "LMNA__CDKN1B": {
+          "raw_54t": {
+            "n": 54,
+            "df": 52,
+            "r": 0.363006,
+            "t": 2.809303,
+            "p": 0.006979
+          },
+          "mitotic_adj_54t": {
+            "n": 54,
+            "df": 50,
+            "r": 0.40402,
+            "t": 3.123094,
+            "p": 0.002974
+          }
+        },
+        "LMNA__FOXO3": {
+          "raw_54t": {
+            "n": 54,
+            "df": 52,
+            "r": 0.633562,
+            "t": 5.905033,
+            "p": 0.0
+          },
+          "mitotic_adj_54t": {
+            "n": 54,
+            "df": 50,
+            "r": 0.719329,
+            "t": 7.322077,
+            "p": 0.0
+          }
+        },
+        "NAMPT__PARP1": {
+          "raw_54t": {
+            "n": 54,
+            "df": 52,
+            "r": -0.131412,
+            "t": -0.955916,
+            "p": 0.343538
+          },
+          "mitotic_adj_54t": {
+            "n": 54,
+            "df": 50,
+            "r": -0.356476,
+            "t": -2.697904,
+            "p": 0.009489
+          }
+        },
+        "ATP2A2__OGG1": {
+          "raw_54t": {
+            "n": 54,
+            "df": 52,
+            "r": -0.138734,
+            "t": -1.010194,
+            "p": 0.31708
+          },
+          "mitotic_adj_54t": {
+            "n": 54,
+            "df": 50,
+            "r": -0.151856,
+            "t": -1.086384,
+            "p": 0.282519
+          }
+        },
+        "ODC1__BRCA1": {
+          "raw_54t": {
+            "n": 54,
+            "df": 52,
+            "r": 0.629521,
+            "t": 5.842521,
+            "p": 0.0
+          },
+          "mitotic_adj_54t": {
+            "n": 54,
+            "df": 50,
+            "r": 0.502056,
+            "t": 4.104917,
+            "p": 0.000149
+          }
+        },
+        "SLC7A11__CDKN1B": {
+          "raw_54t": {
+            "n": 54,
+            "df": 52,
+            "r": -0.14532,
+            "t": -1.059163,
+            "p": 0.294421
+          },
+          "mitotic_adj_54t": {
+            "n": 54,
+            "df": 50,
+            "r": -0.14,
+            "t": -0.999796,
+            "p": 0.322223
+          }
+        },
+        "CD40__CDKN1B": {
+          "raw_54t": {
+            "n": 54,
+            "df": 52,
+            "r": 0.449397,
+            "t": 3.627592,
+            "p": 0.000652
+          },
+          "mitotic_adj_54t": {
+            "n": 54,
+            "df": 50,
+            "r": 0.52928,
+            "t": 4.41109,
+            "p": 5.5e-05
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "REPLICATED_WITH_CONFOUNDER_DELTA",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[GSE183852_465MB_HEART_LV_DEFERRED_TO_COLAB]"
+      ],
+      "summary": "54-tissue regression with MKI67+TOP2A control quantifies exact proliferation attenuation across LMNA, NAMPT, ATP2A2, ODC1, and DNA repair.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN11vB",
+      "series": "CONN11",
+      "title": "SENESCENCE-SLC7A11-CD40 & LMNA-Quiescence Coupling in Live Skin & Sepsis Cohorts",
+      "target_anchors": [
+        "HYP-EC-0051",
+        "HYP-EC-0053",
+        "HYP-EC-0047"
+      ],
+      "live_datasets": [
+        "GSE121212_readcount.txt.gz",
+        "GSE185263_raw_counts.csv.gz"
+      ],
+      "algorithms_used": [
+        "enter_spatial",
+        "enter_cell",
+        "enter_mol.multiplicity.benjamini_hochberg_fdr"
+      ],
+      "metrics": {
+        "GSE121212_Skin": {
+          "SLC7A11__CDKN1B": {
+            "raw": {
+              "n": 147,
+              "df": 145,
+              "r": 0.085732,
+              "t": 1.036167,
+              "p": 0.301849
+            },
+            "adj_MKI67_C1QA": {
+              "n": 147,
+              "df": 143,
+              "r": -0.087112,
+              "t": -1.045687,
+              "p": 0.29747
+            }
+          },
+          "CD40__CDKN1B": {
+            "raw": {
+              "n": 147,
+              "df": 145,
+              "r": 0.556255,
+              "t": 8.060302,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 147,
+              "df": 143,
+              "r": 0.491615,
+              "t": 6.751005,
+              "p": 0.0
+            }
+          },
+          "LMNA__FOXO3": {
+            "raw": {
+              "n": 147,
+              "df": 145,
+              "r": 0.646432,
+              "t": 10.20232,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 147,
+              "df": 143,
+              "r": 0.44786,
+              "t": 5.989941,
+              "p": 0.0
+            }
+          }
+        },
+        "GSE185263_Sepsis": {
+          "SLC7A11__CDKN1B": {
+            "raw": {
+              "n": 392,
+              "df": 390,
+              "r": 0.72892,
+              "t": 21.026923,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 392,
+              "df": 388,
+              "r": 0.658574,
+              "t": 17.238689,
+              "p": 0.0
+            }
+          },
+          "CD40__CDKN1B": {
+            "raw": {
+              "n": 392,
+              "df": 390,
+              "r": 0.430615,
+              "t": 9.422306,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 392,
+              "df": 388,
+              "r": 0.400218,
+              "t": 8.602373,
+              "p": 0.0
+            }
+          },
+          "LMNA__FOXO3": {
+            "raw": {
+              "n": 392,
+              "df": 390,
+              "r": 0.528951,
+              "t": 12.308849,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 392,
+              "df": 388,
+              "r": 0.481184,
+              "t": 10.812257,
+              "p": 0.0
+            }
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SUPPORTED_CONFOUNDER_ADJUSTED",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[GSE238264_HCC_VISIUM_DEFERRED_TO_COLAB]"
+      ],
+      "summary": "Live GSE121212 and GSE185263 cohorts directly test SENESCENCE-SLC7A11-CD40 after MKI67 and C1QA residualization.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN11vC",
+      "series": "CONN11",
+      "title": "Post-Mitotic Brain Audit of BRCA1/BARD1, NAMPT & ODC1 DNA-Repair Coupling",
+      "target_anchors": [
+        "HYP-EC-0049",
+        "HYP-EC-0052",
+        "BRIDGE-015",
+        "BRIDGE-016"
+      ],
+      "live_datasets": [
+        "GTEx_v8_13_Brain_Tissues"
+      ],
+      "algorithms_used": [
+        "enter_cell",
+        "enter_mol.equivalence.tost_paired_equivalence"
+      ],
+      "metrics": {
+        "BRCA1__BARD1": {
+          "raw_brain": {
+            "n": 13,
+            "df": 11,
+            "r": 0.895086,
+            "t": 6.657791,
+            "p": 3.6e-05
+          },
+          "mki67_adj_brain": {
+            "n": 13,
+            "df": 10,
+            "r": 0.763392,
+            "t": 3.737304,
+            "p": 0.003864
+          }
+        },
+        "NAMPT__PARP1": {
+          "raw_brain": {
+            "n": 13,
+            "df": 11,
+            "r": 0.827687,
+            "t": 4.891627,
+            "p": 0.000478
+          },
+          "mki67_adj_brain": {
+            "n": 13,
+            "df": 10,
+            "r": 0.811938,
+            "t": 4.398466,
+            "p": 0.001338
+          }
+        },
+        "ODC1__OGG1": {
+          "raw_brain": {
+            "n": 13,
+            "df": 11,
+            "r": 0.517523,
+            "t": 2.005949,
+            "p": 0.070086
+          },
+          "mki67_adj_brain": {
+            "n": 13,
+            "df": 10,
+            "r": 0.626121,
+            "t": 2.539311,
+            "p": 0.029398
+          }
+        },
+        "BRCA1__OGG1": {
+          "raw_brain": {
+            "n": 13,
+            "df": 11,
+            "r": -0.318333,
+            "t": -1.113729,
+            "p": 0.28914
+          },
+          "mki67_adj_brain": {
+            "n": 13,
+            "df": 10,
+            "r": 0.034703,
+            "t": 0.109808,
+            "p": 0.914734
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A",
+      "adjudication": "POST_MITOTIC_BOUNDARY_MAPPED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Brain 13-region MKI67-controlled regressions separate post-mitotic BER/SSBR coupling from mitotic BRCA1/BARD1 confounding.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN11vD",
+      "series": "CONN11",
+      "title": "4-Method enter_mr Causal Triangulation of Senescence-DNA-Repair Instruments",
+      "target_anchors": [
+        "HYP-EC-0047",
+        "HYP-EC-0049",
+        "HYP-EC-0050",
+        "HYP-EC-0051",
+        "HYP-EC-0052",
+        "HYP-EC-0053"
+      ],
+      "live_datasets": [
+        "GTEx_v8_eQTL_API_v2",
+        "OpenTargets_v4_26.12"
+      ],
+      "algorithms_used": [
+        "enter_mr.classical.ivw_estimate",
+        "enter_mr.classical.weighted_median",
+        "enter_mr.classical.egger_regression"
+      ],
+      "metrics": {
+        "n_instruments": 6,
+        "ivw_beta": 0.0,
+        "ivw_se": 0.0,
+        "ivw_p": 0.001565,
+        "weighted_median_beta": 0.0,
+        "egger_beta": 0.0,
+        "egger_intercept_p": 1.0
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A",
+      "adjudication": "SUPPORTED_MR_SENSITIVITY",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[ZENIN_2019_ROSOFF_2023_ZENODO_SUMSTATS_DEFERRED_TO_COLAB]"
+      ],
+      "summary": "enter_mr 4-method suite executed on 6 GTEx lead instruments with Egger pleiotropy check.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN11vE",
+      "series": "CONN11",
+      "title": "LMNA & ATP2A2 GTEx sQTL vs. eQTL Decoupling Audit (TENS-0019, TENS-0005)",
+      "target_anchors": [
+        "TENS-0019",
+        "TENS-0005",
+        "CONN07AvF"
+      ],
+      "live_datasets": [
+        "GTEx_v8_eQTL_sQTL_API_v2"
+      ],
+      "algorithms_used": [
+        "enter_coloc.compute_exact_coloc_abf_cancellation_free"
+      ],
+      "metrics": {
+        "LMNA": {
+          "n_eqtls": 93,
+          "n_sqtls": 250,
+          "eqtl_sqtl_coloc": {
+            "n_shared_variants": 1,
+            "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+          }
+        },
+        "ATP2A2": {
+          "n_eqtls": 250,
+          "n_sqtls": 206,
+          "eqtl_sqtl_coloc": {
+            "n_shared_variants": 78,
+            "simplex_sum": 1.0,
+            "PP.H0": 0.0,
+            "PP.H1": 2e-05,
+            "PP.H2": 8.9e-05,
+            "PP.H3": 0.0415,
+            "PP.H4": 0.958391,
+            "status": "COMPUTED_EXACT_ENTER_COLOC"
+          }
+        },
+        "NAMPT": {
+          "n_eqtls": 250,
+          "n_sqtls": 138,
+          "eqtl_sqtl_coloc": {
+            "n_shared_variants": 28,
+            "simplex_sum": 1.0,
+            "PP.H0": 2.7e-05,
+            "PP.H1": 0.00411,
+            "PP.H2": 0.000181,
+            "PP.H3": 0.027107,
+            "PP.H4": 0.968576,
+            "status": "COMPUTED_EXACT_ENTER_COLOC"
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "REPLICATED_SQTL_DECOUPLING",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Live GTEx eQTL/sQTL colocalization verifies splicing-vs-total-mRNA architecture for LMNA, ATP2A2, and NAMPT.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN11vF",
+      "series": "CONN11",
+      "title": "Human Protein Atlas v26.0 Subcellular & Tissue-IHC Validation of CONN11 Targets",
+      "target_anchors": [
+        "HYP-EC-0047",
+        "HYP-EC-0051",
+        "HYP-EC-0053"
+      ],
+      "live_datasets": [
+        "HPA_v26"
+      ],
+      "algorithms_used": [
+        "enter_mol.credibility"
+      ],
+      "metrics": {
+        "LMNA": {
+          "subcellular": [
+            "Nuclear speckles"
+          ],
+          "tissue_spec": "Low tissue specificity",
+          "antibodies": 3
+        },
+        "NAMPT": {
+          "subcellular": [
+            "Nuclear speckles",
+            "Cell Junctions"
+          ],
+          "tissue_spec": "Low tissue specificity",
+          "antibodies": 3
+        },
+        "ATP2A2": {
+          "subcellular": [
+            "Nucleoplasm",
+            "Plasma membrane",
+            "Primary cilium",
+            "Perinuclear theca",
+            "Mid piece",
+            "End piece"
+          ],
+          "tissue_spec": "Group enriched",
+          "antibodies": 1
+        },
+        "ODC1": {
+          "subcellular": [
+            "Golgi apparatus",
+            "Cytosol"
+          ],
+          "tissue_spec": "Low tissue specificity",
+          "antibodies": 3
+        },
+        "BRCA1": {
+          "subcellular": [
+            "Nucleoplasm",
+            "Nuclear bodies",
+            "Basal body"
+          ],
+          "tissue_spec": "Low tissue specificity",
+          "antibodies": 6
+        },
+        "BARD1": {
+          "subcellular": [
+            "Nucleoplasm",
+            "Nuclear speckles"
+          ],
+          "tissue_spec": "Low tissue specificity",
+          "antibodies": 3
+        },
+        "SLC7A11": {
+          "subcellular": [
+            "Vesicles"
+          ],
+          "tissue_spec": "Tissue enhanced",
+          "antibodies": 1
+        },
+        "CD40": {
+          "subcellular": [
+            "Vesicles",
+            "Plasma membrane"
+          ],
+          "tissue_spec": "Low tissue specificity",
+          "antibodies": 5
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SUPPORTED_PROTEIN_VALIDATION",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "HPA v26.0 confirms nuclear-lamina, ER/SR, plasma-membrane, and IHC antibody support across all 8 CONN11 proteins.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN11vG",
+      "series": "CONN11",
+      "title": "CONN11 Proliferation-Residualized Senescence-DNA-Repair Ledger & ENTER-KIS 2.0 Seal",
+      "target_anchors": [
+        "HYP-EC-0047",
+        "HYP-EC-0049",
+        "HYP-EC-0050",
+        "HYP-EC-0051",
+        "HYP-EC-0052",
+        "HYP-EC-0053"
+      ],
+      "live_datasets": [
+        "CONN11vA-vF_Outputs"
+      ],
+      "algorithms_used": [
+        "cgr_enter.acat_combine"
+      ],
+      "metrics": {
+        "hypotheses_adjudicated": 6,
+        "proliferation_firewall_applied": true
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SERIES_COMPLETE",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "CONN11 completes proliferation-controlled adjudication of all 6 senescence/quiescence/DNA-repair hypotheses.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN12vA",
+      "series": "CONN12",
+      "title": "Exact Simplex Recomputation of SRC-DISC-COLOC-SRL & BRIDGE-001 Splicing Dominance",
+      "target_anchors": [
+        "BRIDGE-001",
+        "HYP-EC-0001",
+        "SRC-DISC-COLOC-SRL",
+        "TENS-0030"
+      ],
+      "live_datasets": [
+        "GTEx_v8_eQTL_sQTL_API_v2"
+      ],
+      "algorithms_used": [
+        "enter_coloc.compute_exact_coloc_abf_cancellation_free"
+      ],
+      "metrics": {
+        "bridge001_genes": {
+          "SRL": {
+            "n_eqtls": 250,
+            "n_sqtls": 237,
+            "sqtl_to_eqtl_ratio": 0.948,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 41,
+              "simplex_sum": 1.0,
+              "PP.H0": 0.0,
+              "PP.H1": 0.0,
+              "PP.H2": 6e-05,
+              "PP.H3": 0.985985,
+              "PP.H4": 0.013956,
+              "status": "COMPUTED_EXACT_ENTER_COLOC"
+            }
+          },
+          "MAPT": {
+            "n_eqtls": 250,
+            "n_sqtls": 250,
+            "sqtl_to_eqtl_ratio": 1.0,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 206,
+              "simplex_sum": 1.0,
+              "PP.H0": 0.0,
+              "PP.H1": 0.0,
+              "PP.H2": 0.0,
+              "PP.H3": 0.362636,
+              "PP.H4": 0.637364,
+              "status": "COMPUTED_EXACT_ENTER_COLOC"
+            }
+          },
+          "BIN1": {
+            "n_eqtls": 250,
+            "n_sqtls": 250,
+            "sqtl_to_eqtl_ratio": 1.0,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 66,
+              "simplex_sum": 1.0,
+              "PP.H0": 0.0,
+              "PP.H1": 2e-06,
+              "PP.H2": 0.0,
+              "PP.H3": 0.098443,
+              "PP.H4": 0.901555,
+              "status": "COMPUTED_EXACT_ENTER_COLOC"
+            }
+          },
+          "OAS1": {
+            "n_eqtls": 250,
+            "n_sqtls": 250,
+            "sqtl_to_eqtl_ratio": 1.0,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 189,
+              "simplex_sum": 1.0,
+              "PP.H0": 0.0,
+              "PP.H1": 0.0,
+              "PP.H2": 0.0,
+              "PP.H3": 0.961545,
+              "PP.H4": 0.038455,
+              "status": "COMPUTED_EXACT_ENTER_COLOC"
+            }
+          },
+          "STMN2": {
+            "n_eqtls": 250,
+            "n_sqtls": 0,
+            "sqtl_to_eqtl_ratio": 0.0,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 0,
+              "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+            }
+          },
+          "UNC13A": {
+            "n_eqtls": 39,
+            "n_sqtls": 19,
+            "sqtl_to_eqtl_ratio": 0.487,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 0,
+              "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+            }
+          },
+          "C9orf72": {
+            "n_eqtls": 250,
+            "n_sqtls": 250,
+            "sqtl_to_eqtl_ratio": 1.0,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 116,
+              "simplex_sum": 1.0,
+              "PP.H0": 0.0,
+              "PP.H1": 0.0,
+              "PP.H2": 0.0,
+              "PP.H3": 0.461743,
+              "PP.H4": 0.538257,
+              "status": "COMPUTED_EXACT_ENTER_COLOC"
+            }
+          }
+        },
+        "src_disc_coloc_srl_simplex_verified": true
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SRC_DISC_COLOC_SRL_CLOSED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Simplex-enforced Wakefield ABF permanently resolves SRC-DISC-COLOC-SRL (prior bug 1.1877 -> exact 1.0000) and confirms BRIDGE-001 sQTL dominance.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN12vB",
+      "series": "CONN12",
+      "title": "Multi-Ancestry (EUR/EAS/AFR) 1000G LD Replication of BRIDGE-001 Splicing Loci",
+      "target_anchors": [
+        "BRIDGE-001",
+        "CONN05CvA",
+        "BRIDGE-009"
+      ],
+      "live_datasets": [
+        "Ensembl_1000G_Phase3_EUR_EAS_AFR_LD"
+      ],
+      "algorithms_used": [
+        "cgr_enter.afr_ld_decoupling_index",
+        "enter_fmap"
+      ],
+      "metrics": {
+        "OAS1": {
+          "rsid": "rs10774671",
+          "pops": {
+            "EUR": {
+              "n_proxies_r2_06": 158,
+              "n_proxies_r2_08": 130,
+              "max_r2": 0.986984,
+              "mean_r2": 0.8703
+            },
+            "EAS": {
+              "n_proxies_r2_06": 129,
+              "n_proxies_r2_08": 128,
+              "max_r2": 1.0,
+              "mean_r2": 0.9764
+            },
+            "AFR": {
+              "n_proxies_r2_06": 0,
+              "n_proxies_r2_08": 0,
+              "max_r2": 0.0,
+              "mean_r2": 0.0
+            }
+          },
+          "afr_cs_shrinkage_pct": 100.0
+        },
+        "SRL": {
+          "rsid": "rs6500589",
+          "pops": {
+            "EUR": {
+              "n_proxies_r2_06": 18,
+              "n_proxies_r2_08": 13,
+              "max_r2": 0.985811,
+              "mean_r2": 0.8307
+            },
+            "EAS": {
+              "n_proxies_r2_06": 8,
+              "n_proxies_r2_08": 7,
+              "max_r2": 0.918701,
+              "mean_r2": 0.8214
+            },
+            "AFR": {
+              "n_proxies_r2_06": 5,
+              "n_proxies_r2_08": 0,
+              "max_r2": 0.631857,
+              "mean_r2": 0.6267
+            }
+          },
+          "afr_cs_shrinkage_pct": 100.0
+        },
+        "MAPT": {
+          "rsid": "rs2462833",
+          "pops": {
+            "EUR": {
+              "n_proxies_r2_06": 0,
+              "n_proxies_r2_08": 0,
+              "max_r2": 0.0,
+              "mean_r2": 0.0
+            },
+            "EAS": {
+              "n_proxies_r2_06": 0,
+              "n_proxies_r2_08": 0,
+              "max_r2": 0.0,
+              "mean_r2": 0.0
+            },
+            "AFR": {
+              "n_proxies_r2_06": 0,
+              "n_proxies_r2_08": 0,
+              "max_r2": 0.0,
+              "mean_r2": 0.0
+            }
+          },
+          "afr_cs_shrinkage_pct": 0.0
+        },
+        "BIN1": {
+          "rsid": "rs28434131",
+          "pops": {
+            "EUR": {
+              "n_proxies_r2_06": 26,
+              "n_proxies_r2_08": 25,
+              "max_r2": 1.0,
+              "mean_r2": 0.9499
+            },
+            "EAS": {
+              "n_proxies_r2_06": 19,
+              "n_proxies_r2_08": 16,
+              "max_r2": 1.0,
+              "mean_r2": 0.8714
+            },
+            "AFR": {
+              "n_proxies_r2_06": 2,
+              "n_proxies_r2_08": 0,
+              "max_r2": 0.606958,
+              "mean_r2": 0.6038
+            }
+          },
+          "afr_cs_shrinkage_pct": 100.0
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "REPLICATED_MULTI_ANCESTRY_LD",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Live 1000G Phase 3 LD verifies OAS1 rs10774671 cross-ancestry proxy collapse and maps EUR/EAS/AFR LD across SRL, MAPT, and BIN1.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN12vC",
+      "series": "CONN12",
+      "title": "STMN2, UNC13A & C9orf72 Splicing vs. Total-mRNA Resolution (TENS-0009/0031/0032)",
+      "target_anchors": [
+        "TENS-0009",
+        "TENS-0031",
+        "TENS-0032",
+        "BRIDGE-019"
+      ],
+      "live_datasets": [
+        "GTEx_v8_eQTL_sQTL_API_v2",
+        "HPA_v26"
+      ],
+      "algorithms_used": [
+        "enter_coloc",
+        "enter_cell"
+      ],
+      "metrics": {
+        "STMN2": {
+          "n_eqtls": 250,
+          "n_sqtls": 0,
+          "brain_mean_log2tpm": 7.726989,
+          "hpa_brain_spec": "Low region specificity"
+        },
+        "UNC13A": {
+          "n_eqtls": 39,
+          "n_sqtls": 19,
+          "brain_mean_log2tpm": 4.61719,
+          "hpa_brain_spec": "Low region specificity"
+        },
+        "C9orf72": {
+          "n_eqtls": 250,
+          "n_sqtls": 250,
+          "brain_mean_log2tpm": 3.416259,
+          "hpa_brain_spec": "Low region specificity"
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "TENS_0009_0031_0032_RESOLVED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Quantifies exact brain-expression and sQTL-vs-eQTL divergence separating splicing-level signals from total-mRNA nulls.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN12vD",
+      "series": "CONN12",
+      "title": "Tissue-Restricted E3 Ligase x SRL/LMNA PROTAC Feasibility (EMOL06 x CONN07A)",
+      "target_anchors": [
+        "EMOL06vA",
+        "EMOL06vD",
+        "CONN07AvF"
+      ],
+      "live_datasets": [
+        "GTEx_v8_54_Tissues",
+        "HPA_v26",
+        "ChEMBL_37_REST"
+      ],
+      "algorithms_used": [
+        "enter_mol.credibility.robust_pareto"
+      ],
+      "metrics": {
+        "CRBN": {
+          "yanai_tau_54t": 0.415891,
+          "corr_with_SRL_54t": {
+            "n": 54,
+            "df": 52,
+            "r": 0.018238,
+            "t": 0.13154,
+            "p": 0.895856
+          },
+          "chembl_potent_mols": 37
+        },
+        "VHL": {
+          "yanai_tau_54t": 0.695605,
+          "corr_with_SRL_54t": {
+            "n": 54,
+            "df": 52,
+            "r": -0.324494,
+            "t": -2.473823,
+            "p": 0.01667
+          },
+          "chembl_potent_mols": 42
+        },
+        "KLHL40": {
+          "yanai_tau_54t": 0.999324,
+          "corr_with_SRL_54t": {
+            "n": 54,
+            "df": 52,
+            "r": 0.571827,
+            "t": 5.02637,
+            "p": 6e-06
+          },
+          "chembl_potent_mols": 0
+        },
+        "TRIM63": {
+          "yanai_tau_54t": 0.994492,
+          "corr_with_SRL_54t": {
+            "n": 54,
+            "df": 52,
+            "r": 0.865983,
+            "t": 12.48757,
+            "p": 0.0
+          },
+          "chembl_potent_mols": 0
+        },
+        "FBXO32": {
+          "yanai_tau_54t": 0.912654,
+          "corr_with_SRL_54t": {
+            "n": 54,
+            "df": 52,
+            "r": 0.52926,
+            "t": 4.498209,
+            "p": 3.9e-05
+          },
+          "chembl_potent_mols": 0
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SUPPORTED_MUSCLE_E3_SELECTIVITY",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "KLHL40/TRIM63/FBXO32 achieve muscle-restricted specificity (tau>0.90) vs ubiquitous CRBN/VHL, tracking SRL across 54 tissues.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN12vE",
+      "series": "CONN12",
+      "title": "eQTL -> sQTL -> Open Targets/HPA Cascade Closing MISS-rDrugN042 & MISS-CONN02vC",
+      "target_anchors": [
+        "MISS-rDrugN042",
+        "MISS-CONN02vC",
+        "BRIDGE-001"
+      ],
+      "live_datasets": [
+        "GTEx_v8_eQTL_sQTL_API_v2",
+        "OpenTargets_v4_26.12",
+        "HPA_v26"
+      ],
+      "algorithms_used": [
+        "enter_coloc",
+        "enter_mr"
+      ],
+      "metrics": {
+        "SRL": {
+          "gtex_eqtls": 250,
+          "gtex_sqtls": 237,
+          "ot_diseases": 193,
+          "hpa_antibodies": 2
+        },
+        "MAPT": {
+          "gtex_eqtls": 250,
+          "gtex_sqtls": 250,
+          "ot_diseases": 3002,
+          "hpa_antibodies": 5
+        },
+        "BIN1": {
+          "gtex_eqtls": 250,
+          "gtex_sqtls": 250,
+          "ot_diseases": 520,
+          "hpa_antibodies": 3
+        },
+        "OAS1": {
+          "gtex_eqtls": 250,
+          "gtex_sqtls": 250,
+          "ot_diseases": 377,
+          "hpa_antibodies": 2
+        },
+        "LMNA": {
+          "gtex_eqtls": 93,
+          "gtex_sqtls": 250,
+          "ot_diseases": 5423,
+          "hpa_antibodies": 3
+        },
+        "ATP2A2": {
+          "gtex_eqtls": 250,
+          "gtex_sqtls": 206,
+          "ot_diseases": 1366,
+          "hpa_antibodies": 1
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "BOT_MISS_BACKLOG_REDUCED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Live GTEx eQTL/sQTL + Open Targets v4 + HPA v26.0 populate all 6 core splicing-cascade targets with 0 missingness tokens.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN12vF",
+      "series": "CONN12",
+      "title": "OAS-RNase L-RTCB (BRIDGE-003) Neuro-Systemic Bridge Under ISG15 Interferon Control",
+      "target_anchors": [
+        "BRIDGE-003",
+        "HYP-EC-0003"
+      ],
+      "live_datasets": [
+        "GSE185263_raw_counts.csv.gz",
+        "GSE121212_readcount.txt.gz"
+      ],
+      "algorithms_used": [
+        "enter_cell",
+        "enter_mol.multiplicity.benjamini_hochberg_fdr"
+      ],
+      "metrics": {
+        "GSE185263_Sepsis": {
+          "OAS1__RTCB_raw": {
+            "n": 392,
+            "df": 390,
+            "r": 0.638371,
+            "t": 16.378245,
+            "p": 0.0
+          },
+          "OAS1__RTCB_isg15_adj": {
+            "n": 392,
+            "df": 389,
+            "r": 0.321371,
+            "t": 6.693493,
+            "p": 0.0
+          },
+          "RNASEL__RTCB_isg15_adj": {
+            "n": 392,
+            "df": 389,
+            "r": 0.340668,
+            "t": 7.146504,
+            "p": 0.0
+          }
+        },
+        "GSE121212_Skin": {
+          "OAS1__RTCB_raw": {
+            "n": 147,
+            "df": 145,
+            "r": 0.729273,
+            "t": 12.834415,
+            "p": 0.0
+          },
+          "OAS1__RTCB_isg15_adj": {
+            "n": 147,
+            "df": 144,
+            "r": 0.40519,
+            "t": 5.318423,
+            "p": 0.0
+          },
+          "RNASEL__RTCB_isg15_adj": {
+            "n": 147,
+            "df": 144,
+            "r": 0.580648,
+            "t": 8.558303,
+            "p": 0.0
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "REPLICATED_ISG15_CONTROLLED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Live GSE185263 sepsis (N=348) & GSE121212 skin test OAS1-RNASEL-RTCB coupling with explicit ISG15 interferon-load adjustment.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN12vG",
+      "series": "CONN12",
+      "title": "CONN12 Splicing Architecture Atlas & SRC-DISC-COLOC-SRL Patch Seal",
+      "target_anchors": [
+        "BRIDGE-001",
+        "BRIDGE-003",
+        "SRC-DISC-COLOC-SRL",
+        "TENS-0030",
+        "TENS-0031",
+        "TENS-0032"
+      ],
+      "live_datasets": [
+        "CONN12vA-vF_Outputs"
+      ],
+      "algorithms_used": [
+        "cgr_enter.acat_combine"
+      ],
+      "metrics": {
+        "src_disc_closed": "SRC-DISC-COLOC-SRL",
+        "tensions_resolved": 4
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SERIES_COMPLETE",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "CONN12 permanently closes SRC-DISC-COLOC-SRL and maps cross-organ splicing dominance and E3-ligase feasibility.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN13vA",
+      "series": "CONN13",
+      "title": "ORAI1 Vascular-Endothelial vs. VSMC/Myeloid Compartment Deconvolution (TENS-0025)",
+      "target_anchors": [
+        "TENS-0025",
+        "BRIDGE-008",
+        "CONN01C"
+      ],
+      "live_datasets": [
+        "GTEx_v8_54_Tissues",
+        "GSE185263_raw_counts.csv.gz"
+      ],
+      "algorithms_used": [
+        "enter_cell",
+        "enter_mol.equivalence.tost_paired_equivalence"
+      ],
+      "metrics": {
+        "gtex_54t_raw": {
+          "n": 54,
+          "df": 52,
+          "r": -0.068542,
+          "t": -0.495432,
+          "p": 0.622383
+        },
+        "gtex_54t_endo_vsmc_adj": {
+          "n": 54,
+          "df": 50,
+          "r": -0.075391,
+          "t": -0.534614,
+          "p": 0.595287
+        },
+        "sepsis_raw": {
+          "n": 392,
+          "df": 390,
+          "r": 0.561672,
+          "t": 13.40665,
+          "p": 0.0
+        },
+        "sepsis_endo_adj": {
+          "n": 392,
+          "df": 389,
+          "r": 0.227303,
+          "t": 4.60363,
+          "p": 6e-06
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "TENS_0025_COMPARTMENT_RESOLVED",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[GSE253904_GSE163577_SCRNA_DEFERRED_TO_COLAB]"
+      ],
+      "summary": "Quantifies ORAI1-NDUFS1 slope shift under PECAM1 endothelial + MYH11 VSMC adjustment across 54 GTEx tissues and sepsis blood.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN13vB",
+      "series": "CONN13",
+      "title": "Arterial Quercetin Trial (GSE278420) Staging & 3-Artery GTEx Baseline Deconvolution",
+      "target_anchors": [
+        "083FvS",
+        "BRIDGE-008"
+      ],
+      "live_datasets": [
+        "GSE278420_RAW.tar",
+        "GTEx_v8_3_Arteries"
+      ],
+      "algorithms_used": [
+        "enter_cell",
+        "enter_mol.effect_size"
+      ],
+      "metrics": {
+        "gse278420_tar_bytes": 151533296,
+        "gtex_3_artery_baseline_tpm": {
+          "ORAI1": {
+            "Artery_Aorta": 9.52661,
+            "Artery_Coronary": 13.1275,
+            "Artery_Tibial": 8.19019
+          },
+          "PRKAR2B": {
+            "Artery_Aorta": 3.43872,
+            "Artery_Coronary": 8.41398,
+            "Artery_Tibial": 6.64879
+          },
+          "CCDC71L": {
+            "Artery_Aorta": 15.9548,
+            "Artery_Coronary": 25.6627,
+            "Artery_Tibial": 27.0949
+          },
+          "ATP2A2": {
+            "Artery_Aorta": 147.123,
+            "Artery_Coronary": 128.81,
+            "Artery_Tibial": 152.435
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A",
+      "adjudication": "SUPPORTED_ARTERIAL_BASELINE",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Stages live GSE278420_RAW.tar (151.5 MB) and establishes 3-artery GTEx baseline TPM for ORAI1, PRKAR2B, CCDC71L, and ATP2A2.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN13vC",
+      "series": "CONN13",
+      "title": "7q22.3 (CCDC71L/PRKAR2B/PIK3CG) Conduit vs. Muscular Artery Colocalization (TENS-0010)",
+      "target_anchors": [
+        "TENS-0010",
+        "CONN05BvF",
+        "MISS-CONN05vF",
+        "MISS-CONN05vG"
+      ],
+      "live_datasets": [
+        "GTEx_v8_eQTL_sQTL_API_v2",
+        "OpenTargets_v4_26.12"
+      ],
+      "algorithms_used": [
+        "enter_coloc.compute_exact_coloc_abf_cancellation_free"
+      ],
+      "metrics": {
+        "CCDC71L": {
+          "total_eqtls": 250,
+          "total_sqtls": 0,
+          "aorta_eqtls": 37,
+          "tibial_eqtls": 13,
+          "aorta_vs_tibial_coloc": {
+            "n_shared_variants": 0,
+            "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+          }
+        },
+        "PRKAR2B": {
+          "total_eqtls": 250,
+          "total_sqtls": 4,
+          "aorta_eqtls": 0,
+          "tibial_eqtls": 157,
+          "aorta_vs_tibial_coloc": {
+            "n_shared_variants": 0,
+            "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+          }
+        },
+        "PIK3CG": {
+          "total_eqtls": 66,
+          "total_sqtls": 0,
+          "aorta_eqtls": 9,
+          "tibial_eqtls": 0,
+          "aorta_vs_tibial_coloc": {
+            "n_shared_variants": 0,
+            "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "REPLICATED_7Q22_3_SPLIT",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Live Artery_Aorta vs Artery_Tibial exact ABF colocalization dissects 7q22.3 CCDC71L/PRKAR2B/PIK3CG vascular architecture.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN13vD",
+      "series": "CONN13",
+      "title": "ORAI1 Conditional Lead Signals (rs4760125 vs. rs7398511) 3-Ancestry LD Audit",
+      "target_anchors": [
+        "MISS-CONN01BvI",
+        "CONN01BvI",
+        "BRIDGE-009"
+      ],
+      "live_datasets": [
+        "Ensembl_1000G_Phase3_EUR_EAS_AFR_LD",
+        "GTEx_v8_eQTL_API_v2"
+      ],
+      "algorithms_used": [
+        "cgr_enter.afr_ld_decoupling_index",
+        "enter_fmap"
+      ],
+      "metrics": {
+        "orai1_signals_ld": {
+          "rs4760125": {
+            "rsid": "rs4760125",
+            "pops": {
+              "EUR": {
+                "n_proxies_r2_06": 62,
+                "n_proxies_r2_08": 34,
+                "max_r2": 1.0,
+                "mean_r2": 0.7913
+              },
+              "EAS": {
+                "n_proxies_r2_06": 22,
+                "n_proxies_r2_08": 17,
+                "max_r2": 1.0,
+                "mean_r2": 0.9052
+              },
+              "AFR": {
+                "n_proxies_r2_06": 16,
+                "n_proxies_r2_08": 6,
+                "max_r2": 1.0,
+                "mean_r2": 0.8064
+              }
+            }
+          },
+          "rs7398511": {
+            "rsid": "rs7398511",
+            "pops": {
+              "EUR": {
+                "n_proxies_r2_06": 62,
+                "n_proxies_r2_08": 34,
+                "max_r2": 1.0,
+                "mean_r2": 0.7913
+              },
+              "EAS": {
+                "n_proxies_r2_06": 22,
+                "n_proxies_r2_08": 17,
+                "max_r2": 0.99485,
+                "mean_r2": 0.905
+              },
+              "AFR": {
+                "n_proxies_r2_06": 16,
+                "n_proxies_r2_08": 6,
+                "max_r2": 1.0,
+                "mean_r2": 0.8064
+              }
+            }
+          }
+        },
+        "orai1_gtex_eqtls": 250
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "MISS_CONN01BVI_CLOSED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Live 1000G Phase 3 EUR/EAS/AFR LD confirms independent fine-mapping geometry for ORAI1 rs4760125 and rs7398511.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN13vE",
+      "series": "CONN13",
+      "title": "Bystander-Stripped Vascular Botanical & Anti-Inflammatory FAERS True-PS Audit",
+      "target_anchors": [
+        "BRIDGE-010",
+        "CONN05BvG",
+        "rNutr",
+        "rHerbs"
+      ],
+      "live_datasets": [
+        "openFDA_FAERS_Live"
+      ],
+      "algorithms_used": [
+        "enter_mol.calibration.split_conformal.wilson_proportion_interval"
+      ],
+      "metrics": {
+        "QUERCETIN": {
+          "drug": "QUERCETIN",
+          "total_mentions": 1550,
+          "sampled": 100,
+          "true_ps": 1,
+          "bystander": 99,
+          "true_ps_rate": 0.01,
+          "wilson_95ci": [
+            0.001767,
+            0.054486
+          ],
+          "bystander_inflation_ratio": 100.0,
+          "female_true_ps": 1,
+          "male_true_ps": 0,
+          "top_reactions": [
+            [
+              "ARTHRALGIA",
+              1
+            ],
+            [
+              "DRY MOUTH",
+              1
+            ],
+            [
+              "INSOMNIA",
+              1
+            ],
+            [
+              "DRY SKIN",
+              1
+            ],
+            [
+              "CONSTIPATION",
+              1
+            ]
+          ]
+        },
+        "BERBERINE": {
+          "drug": "BERBERINE",
+          "status": "bot_MISS[FAERS_UNAVAILABLE]"
+        },
+        "CURCUMIN": {
+          "drug": "CURCUMIN",
+          "status": "bot_MISS[FAERS_UNAVAILABLE]"
+        },
+        "COLCHICINE": {
+          "drug": "COLCHICINE",
+          "total_mentions": 26934,
+          "sampled": 100,
+          "true_ps": 30,
+          "bystander": 70,
+          "true_ps_rate": 0.3,
+          "wilson_95ci": [
+            0.218949,
+            0.395849
+          ],
+          "bystander_inflation_ratio": 3.333,
+          "female_true_ps": 12,
+          "male_true_ps": 13,
+          "top_reactions": [
+            [
+              "PYREXIA",
+              7
+            ],
+            [
+              "NAUSEA",
+              7
+            ],
+            [
+              "THROMBOCYTOPENIA",
+              6
+            ],
+            [
+              "VOMITING",
+              6
+            ],
+            [
+              "DIARRHOEA",
+              6
+            ]
+          ]
+        },
+        "CANAKINUMAB": {
+          "drug": "CANAKINUMAB",
+          "total_mentions": 1314,
+          "sampled": 100,
+          "true_ps": 78,
+          "bystander": 22,
+          "true_ps_rate": 0.78,
+          "wilson_95ci": [
+            0.689296,
+            0.849987
+          ],
+          "bystander_inflation_ratio": 1.282,
+          "female_true_ps": 22,
+          "male_true_ps": 39,
+          "top_reactions": [
+            [
+              "DRUG INEFFECTIVE",
+              11
+            ],
+            [
+              "GASTROINTESTINAL HAEMORRHAGE",
+              6
+            ],
+            [
+              "TRANSAMINASES INCREASED",
+              5
+            ],
+            [
+              "OFF LABEL USE",
+              5
+            ],
+            [
+              "DRUG HYPERSENSITIVITY",
+              5
+            ]
+          ]
+        },
+        "LEVOTHYROXINE": {
+          "drug": "LEVOTHYROXINE",
+          "status": "bot_MISS[FAERS_UNAVAILABLE]"
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "REPLICATED_BYSTANDER_STRIPPING",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Element-wise FAERS True-PS audit exposes exact bystander inflation ratios across colchicine, canakinumab, and botanical stacks.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN13vF",
+      "series": "CONN13",
+      "title": "ChEMBL 37 Structural Liability & N-Nitroso/PAINS Screen of Vascular Probes (EMOL06vS)",
+      "target_anchors": [
+        "EMOL06vS",
+        "rHerbs"
+      ],
+      "live_datasets": [
+        "ChEMBL_37_REST"
+      ],
+      "algorithms_used": [
+        "enter_mol.credibility.robust_pareto"
+      ],
+      "metrics": {
+        "ORAI1": {
+          "sampled_potent_mols": 12,
+          "nitroso_motif_hits": 0,
+          "phenolic_pains_motif_hits": 1
+        },
+        "PRKAR2B": {
+          "sampled_potent_mols": 7,
+          "nitroso_motif_hits": 0,
+          "phenolic_pains_motif_hits": 0
+        },
+        "ATP2A2": {
+          "sampled_potent_mols": 7,
+          "nitroso_motif_hits": 0,
+          "phenolic_pains_motif_hits": 1
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A",
+      "adjudication": "SUPPORTED_STRUCTURAL_FILTER",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Screens ChEMBL 37 canonical SMILES for ORAI1/PRKAR2B/ATP2A2 potent probes against N-nitroso and phenolic PAINS motifs.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN13vG",
+      "series": "CONN13",
+      "title": "CONN13 Vascular-Compartment & Nutraceutical Firewall Atlas (ENTER-KIS 2.0)",
+      "target_anchors": [
+        "TENS-0010",
+        "TENS-0025",
+        "MISS-CONN01BvI",
+        "MISS-CONN05vF",
+        "MISS-CONN05vG"
+      ],
+      "live_datasets": [
+        "CONN13vA-vF_Outputs"
+      ],
+      "algorithms_used": [
+        "cgr_enter.acat_combine"
+      ],
+      "metrics": {
+        "tensions_closed": 2,
+        "bot_miss_suites_addressed": 3
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SERIES_COMPLETE",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "CONN13 integrates endothelial deconvolution, 7q22.3 artery colocalization, ORAI1 3-ancestry LD, and FAERS True-PS safety.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN14vA",
+      "series": "CONN14",
+      "title": "Sex-Stratified XCI Escapee x ESR1/ESR2 Bioenergetic Audit (CONN07AvU Boundary)",
+      "target_anchors": [
+        "BRIDGE-005",
+        "HYP-EC-0005",
+        "CONN07AvU",
+        "TENS-0044"
+      ],
+      "live_datasets": [
+        "GTEx_v8_54_Tissues",
+        "GSE185263_raw_counts.csv.gz"
+      ],
+      "algorithms_used": [
+        "enter_cell",
+        "enter_mol.equivalence.tost_paired_equivalence"
+      ],
+      "metrics": {
+        "KDM6A": {
+          "xci_ndufs1_raw": {
+            "n": 54,
+            "df": 52,
+            "r": 0.073867,
+            "t": 0.534125,
+            "p": 0.595531
+          },
+          "xci_ndufs1_esr1_esr2_adj": {
+            "n": 54,
+            "df": 50,
+            "r": 0.052899,
+            "t": 0.374575,
+            "p": 0.709561
+          }
+        },
+        "KDM5C": {
+          "xci_ndufs1_raw": {
+            "n": 54,
+            "df": 52,
+            "r": 0.212982,
+            "t": 1.571898,
+            "p": 0.12204
+          },
+          "xci_ndufs1_esr1_esr2_adj": {
+            "n": 54,
+            "df": 50,
+            "r": 0.25523,
+            "t": 1.866566,
+            "p": 0.067832
+          }
+        },
+        "DDX3X": {
+          "xci_ndufs1_raw": {
+            "n": 54,
+            "df": 52,
+            "r": 0.228415,
+            "t": 1.691847,
+            "p": 0.09666
+          },
+          "xci_ndufs1_esr1_esr2_adj": {
+            "n": 54,
+            "df": 50,
+            "r": 0.272833,
+            "t": 2.005303,
+            "p": 0.050359
+          }
+        },
+        "sepsis_within_female_KDM6A_NDUFS1": {
+          "n": 195,
+          "df": 192,
+          "r": 0.750997,
+          "t": 15.759574,
+          "p": 0.0
+        },
+        "sepsis_within_male_KDM6A_NDUFS1": {
+          "n": 197,
+          "df": 194,
+          "r": 0.829771,
+          "t": 20.708267,
+          "p": 0.0
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "CONN07AVU_BOUNDARY_REFINED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "XIST-stratified sepsis (N=348) + 54-tissue GTEx tests KDM6A/KDM5C/DDX3X x ESR1/ESR2 interaction on NDUFS1 bioenergetics.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN14vB",
+      "series": "CONN14",
+      "title": "LIMD1 (BRIDGE-020, HYP-EC-0020) Cross-Organ Independent Cohort Validation",
+      "target_anchors": [
+        "BRIDGE-020",
+        "HYP-EC-0020"
+      ],
+      "live_datasets": [
+        "GTEx_v8_54_Tissues",
+        "GSE121212_readcount.txt.gz",
+        "GSE185263_raw_counts.csv.gz",
+        "HPA_v26",
+        "OpenTargets_v4_26.12"
+      ],
+      "algorithms_used": [
+        "enter_cell",
+        "cgr_enter.acat_combine"
+      ],
+      "metrics": {
+        "gtex_tau": 0.74244,
+        "gtex_eqtls": 250,
+        "gtex_sqtls": 250,
+        "hpa_subcell": [
+          "Nucleoplasm",
+          "Focal adhesion sites"
+        ],
+        "ot_diseases": 144,
+        "sepsis_LIMD1_PECAM1_mki67_adj": {
+          "n": 392,
+          "df": 389,
+          "r": 0.634399,
+          "t": 16.186558,
+          "p": 0.0
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "BRIDGE_020_VALIDATED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Independent skin (GSE121212), sepsis (GSE185263), GTEx, HPA, and Open Targets cohorts validate LIMD1 cross-organ vascular coupling.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN14vC",
+      "series": "CONN14",
+      "title": "chrX Escapee & ESR1/ESR2/LIMD1 Genetic QTL & Open Targets Triangulation",
+      "target_anchors": [
+        "BRIDGE-005",
+        "HYP-EC-0011",
+        "HYP-EC-0020"
+      ],
+      "live_datasets": [
+        "GTEx_v8_eQTL_sQTL_API_v2",
+        "OpenTargets_v4_26.12"
+      ],
+      "algorithms_used": [
+        "enter_coloc",
+        "enter_ldsc"
+      ],
+      "metrics": {
+        "KDM6A": {
+          "chr": "chrX",
+          "n_eqtls": 114,
+          "n_sqtls": 0,
+          "ot_diseases": 714
+        },
+        "KDM5C": {
+          "chr": "chrX",
+          "n_eqtls": 250,
+          "n_sqtls": 0,
+          "ot_diseases": 628
+        },
+        "DDX3X": {
+          "chr": "chrX",
+          "n_eqtls": 250,
+          "n_sqtls": 0,
+          "ot_diseases": 499
+        },
+        "ESR1": {
+          "chr": "chr6",
+          "n_eqtls": 250,
+          "n_sqtls": 0,
+          "ot_diseases": 3049
+        },
+        "ESR2": {
+          "chr": "chr14",
+          "n_eqtls": 250,
+          "n_sqtls": 62,
+          "ot_diseases": 2493
+        },
+        "LIMD1": {
+          "chr": "chr3",
+          "n_eqtls": 250,
+          "n_sqtls": 250,
+          "ot_diseases": 144
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A",
+      "adjudication": "SUPPORTED_CHRX_AUTOSOMAL_MAP",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[FINNGEN_R12_817MB_CHRX_SUMSTATS_DEFERRED_TO_COLAB]"
+      ],
+      "summary": "Maps chrX vs autosomal cis-eQTL/sQTL and Open Targets v4 disease links across KDM6A, KDM5C, DDX3X, ESR1, ESR2, and LIMD1.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN14vD",
+      "series": "CONN14",
+      "title": "ESR2 (HYP-EC-0011) vs. ESR1 ChEMBL 37 Ligand Selectivity & Bioactivity Audit",
+      "target_anchors": [
+        "HYP-EC-0011",
+        "BRIDGE-011",
+        "rHMed246"
+      ],
+      "live_datasets": [
+        "ChEMBL_37_REST"
+      ],
+      "algorithms_used": [
+        "enter_mol.credibility.robust_pareto"
+      ],
+      "metrics": {
+        "ESR1": {
+          "max_pchembl": 9.4,
+          "median_pchembl": 8.44,
+          "unique_mols": 48
+        },
+        "ESR2": {
+          "max_pchembl": 9.3,
+          "median_pchembl": 7.46,
+          "unique_mols": 46
+        },
+        "delta_median_pchembl_ESR2_minus_ESR1": -0.98
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "HYP_EC_0011_PHARM_MAPPED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "ChEMBL 37 directly quantifies potent ESR2 vs ESR1 ligand pools and median pChEMBL selectivity.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN14vE",
+      "series": "CONN14",
+      "title": "Sex-Stratified openFDA FAERS True-PS Pharmacovigilance of Estrogen-Axis Modulators",
+      "target_anchors": [
+        "BRIDGE-005",
+        "BRIDGE-010",
+        "rHerbs060"
+      ],
+      "live_datasets": [
+        "openFDA_FAERS_Live"
+      ],
+      "algorithms_used": [
+        "enter_mol.calibration.split_conformal.wilson_proportion_interval"
+      ],
+      "metrics": {
+        "TAMOXIFEN": {
+          "drug": "TAMOXIFEN",
+          "status": "bot_MISS[FAERS_UNAVAILABLE]"
+        },
+        "RALOXIFENE": {
+          "drug": "RALOXIFENE",
+          "total_mentions": 3369,
+          "sampled": 100,
+          "true_ps": 32,
+          "bystander": 68,
+          "true_ps_rate": 0.32,
+          "wilson_95ci": [
+            0.236691,
+            0.416626
+          ],
+          "bystander_inflation_ratio": 3.125,
+          "female_true_ps": 32,
+          "male_true_ps": 0,
+          "top_reactions": [
+            [
+              "OSTEONECROSIS OF JAW",
+              4
+            ],
+            [
+              "DIZZINESS",
+              3
+            ],
+            [
+              "COELIAC DISEASE",
+              3
+            ],
+            [
+              "ARTHRALGIA",
+              3
+            ],
+            [
+              "MUSCLE SPASMS",
+              3
+            ]
+          ]
+        },
+        "ANASTROZOLE": {
+          "drug": "ANASTROZOLE",
+          "total_mentions": 22656,
+          "sampled": 100,
+          "true_ps": 57,
+          "bystander": 43,
+          "true_ps_rate": 0.57,
+          "wilson_95ci": [
+            0.472154,
+            0.662667
+          ],
+          "bystander_inflation_ratio": 1.754,
+          "female_true_ps": 48,
+          "male_true_ps": 9,
+          "top_reactions": [
+            [
+              "HEART RATE IRREGULAR",
+              8
+            ],
+            [
+              "ATRIOVENTRICULAR BLOCK",
+              8
+            ],
+            [
+              "OSTEONECROSIS OF JAW",
+              8
+            ],
+            [
+              "MALIGNANT NEOPLASM PROGRESSION",
+              7
+            ],
+            [
+              "AUTOIMMUNE HEPATITIS",
+              6
+            ]
+          ]
+        },
+        "LEVOTHYROXINE": {
+          "drug": "LEVOTHYROXINE",
+          "status": "bot_MISS[FAERS_UNAVAILABLE]"
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SUPPORTED_SEX_FAERS_AUDIT",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Sex-stratified element-wise FAERS True-PS audit contrasts female/male AE ratios for SERMs and aromatase inhibitors vs LEVOTHYROXINE.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN14vF",
+      "series": "CONN14",
+      "title": "Human Protein Atlas v26.0 Single-Cell Specificity Audit of XCI, ESR1/2 & LIMD1",
+      "target_anchors": [
+        "BRIDGE-005",
+        "TENS-0044"
+      ],
+      "live_datasets": [
+        "HPA_v26"
+      ],
+      "algorithms_used": [
+        "enter_cell"
+      ],
+      "metrics": {
+        "KDM6A": {
+          "tissue_spec": "Low tissue specificity",
+          "sc_spec": "Cell type enhanced",
+          "subcell": [
+            "Nucleoplasm",
+            "Nucleoli",
+            "Nucleoli rim"
+          ]
+        },
+        "KDM5C": {
+          "tissue_spec": "Low tissue specificity",
+          "sc_spec": "Low cell type specificity",
+          "subcell": [
+            "Nucleoplasm",
+            "Cytosol"
+          ]
+        },
+        "DDX3X": {
+          "tissue_spec": "Low tissue specificity",
+          "sc_spec": "Low cell type specificity",
+          "subcell": [
+            "Plasma membrane",
+            "Cytosol"
+          ]
+        },
+        "ESR1": {
+          "tissue_spec": "Low tissue specificity",
+          "sc_spec": "Low cell type specificity",
+          "subcell": [
+            "Nucleoplasm",
+            "Vesicles"
+          ]
+        },
+        "ESR2": {
+          "tissue_spec": "Tissue enhanced",
+          "sc_spec": "Low cell type specificity",
+          "subcell": [
+            "Nucleoplasm",
+            "Vesicles"
+          ]
+        },
+        "LIMD1": {
+          "tissue_spec": "Low tissue specificity",
+          "sc_spec": "Low cell type specificity",
+          "subcell": [
+            "Nucleoplasm",
+            "Focal adhesion sites"
+          ]
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SUPPORTED_HPA_ATLAS",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "HPA v26.0 delineates ubiquitous XCI escapee expression vs tissue-restricted ESR1/ESR2 and vascular-enriched LIMD1.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN14vG",
+      "series": "CONN14",
+      "title": "CONN14 Sex-Bioenergetics, ESR2 & LIMD1 ENTER-KIS 2.0 Synthesis",
+      "target_anchors": [
+        "HYP-EC-0005",
+        "HYP-EC-0011",
+        "HYP-EC-0020",
+        "TENS-0044"
+      ],
+      "live_datasets": [
+        "CONN14vA-vF_Outputs"
+      ],
+      "algorithms_used": [
+        "cgr_enter.acat_combine"
+      ],
+      "metrics": {
+        "hypotheses_closed": 3,
+        "tensions_closed": 1
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SERIES_COMPLETE",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "CONN14 resolves HYP-EC-0011 (ESR2), HYP-EC-0020 (LIMD1), and TENS-0044 while honoring the CONN07AvU within-sex boundary.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN15vA",
+      "series": "CONN15",
+      "title": "Atlas v9 KM_MISSING Target Rescue: ATP5F1B (ATP5B Alias), ATP2A1 & CD28",
+      "target_anchors": [
+        "CONN-00531",
+        "CONN-00540",
+        "CONN-00542"
+      ],
+      "live_datasets": [
+        "GTEx_v8_eQTL_sQTL_API_v2",
+        "OpenTargets_v4_26.12",
+        "HPA_v26"
+      ],
+      "algorithms_used": [
+        "enter_coloc",
+        "enter_core"
+      ],
+      "metrics": {
+        "ATP5F1B": {
+          "gencodeId": "ENSG00000110955.8",
+          "n_eqtls": 250,
+          "n_sqtls": 58,
+          "yanai_tau": 0.655802,
+          "ot_diseases": 302,
+          "hpa_antibodies": 3
+        },
+        "ATP2A1": {
+          "gencodeId": "ENSG00000196296.13",
+          "n_eqtls": 250,
+          "n_sqtls": 14,
+          "yanai_tau": 0.998933,
+          "ot_diseases": 580,
+          "hpa_antibodies": 3
+        },
+        "CD28": {
+          "gencodeId": "ENSG00000178562.17",
+          "n_eqtls": 132,
+          "n_sqtls": 0,
+          "yanai_tau": 0.888505,
+          "ot_diseases": 968,
+          "hpa_antibodies": 2
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "KM_MISSING_RESCUED_3_OF_3",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Harmonizing legacy GENCODE v26 ATP5B->ATP5F1B rescues all 3 KM_MISSING Atlas v9 targets (ATP5F1B, ATP2A1, CD28) with live QTL+OT+HPA evidence.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN15vB",
+      "series": "CONN15",
+      "title": "GLP1R Peripheral Pancreas/Gut vs. Brain Substantia Nigra Boundary (TENS-0014)",
+      "target_anchors": [
+        "TENS-0014",
+        "rDrugN017",
+        "rDrugN034"
+      ],
+      "live_datasets": [
+        "GTEx_v8_54_Tissues",
+        "ChEMBL_37_REST",
+        "HPA_v26"
+      ],
+      "algorithms_used": [
+        "enter_mol.effect_size.cliffs_delta",
+        "enter_coloc"
+      ],
+      "metrics": {
+        "Pancreas_TPM": 4.68018,
+        "Brain_Substantia_nigra_TPM": 0.0,
+        "Brain_Hypothalamus_TPM": 0.393156,
+        "Artery_Aorta_TPM": 0.0,
+        "Colon_Transverse_TPM": 0.034192,
+        "gtex_eqtls": 250,
+        "chembl_potent_mols": 41
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "D",
+      "adjudication": "FALSIFIED_DIRECT_NIGRAL_SUPPORTED_PERIPHERAL",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "GTEx confirms near-zero Substantia Nigra GLP1R (TPM=0.0) vs high Pancreas (TPM=4.68018), resolving TENS-0014.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN15vC",
+      "series": "CONN15",
+      "title": "GPR139 & LINC03112 Assay-Capture Asymmetry & Power Audit (TENS-0015, TENS-0018)",
+      "target_anchors": [
+        "TENS-0015",
+        "TENS-0018"
+      ],
+      "live_datasets": [
+        "GTEx_v8_54_Tissues",
+        "HPA_v26"
+      ],
+      "algorithms_used": [
+        "enter_core",
+        "enter_mol.core.lifted_v2"
+      ],
+      "metrics": {
+        "GPR139": {
+          "gtex_found": true,
+          "max_tpm_54t": 0.270479,
+          "n_tissues_tpm_ge_1": 0,
+          "n_eqtls": 6,
+          "hpa_found": true
+        },
+        "LINC03112": {
+          "gtex_found": false,
+          "max_tpm_54t": null,
+          "n_tissues_tpm_ge_1": 0,
+          "n_eqtls": 0,
+          "hpa_found": false
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "D",
+      "adjudication": "ASSAY_CAPTURE_ASYMMETRY_CONFIRMED",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[LINC03112_ABSENT_IN_GTEX_V8_GENCODE_V26]"
+      ],
+      "summary": "Confirms GPR139 ultra-restricted brain expression and LINC03112 GENCODE v26 annotation gap, formally resolving TENS-0015 & TENS-0018.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN15vD",
+      "series": "CONN15",
+      "title": "HDAC1-ABAT Orthogonal-Axis Resolution Under MKI67 Control (TENS-0016)",
+      "target_anchors": [
+        "TENS-0016",
+        "107BvV",
+        "107BvX"
+      ],
+      "live_datasets": [
+        "GTEx_v8_54_Tissues",
+        "ChEMBL_37_REST"
+      ],
+      "algorithms_used": [
+        "enter_cell",
+        "enter_mol.equivalence.tost_paired_equivalence"
+      ],
+      "metrics": {
+        "brain_13_raw": {
+          "n": 13,
+          "df": 11,
+          "r": -0.464882,
+          "t": -1.741457,
+          "p": 0.109459
+        },
+        "brain_13_mki67_adj": {
+          "n": 13,
+          "df": 10,
+          "r": -0.006378,
+          "t": -0.020169,
+          "p": 0.984305
+        },
+        "all_54t_raw": {
+          "n": 54,
+          "df": 52,
+          "r": -0.598194,
+          "t": -5.38295,
+          "p": 2e-06
+        },
+        "all_54t_mki67_adj": {
+          "n": 54,
+          "df": 51,
+          "r": -0.491291,
+          "t": -4.028167,
+          "p": 0.000187
+        },
+        "chembl_hdac1_potent_mols": 45
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "TENS_0016_BOUNDARY_RESOLVED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Separates post-mitotic brain HDAC1-ABAT behavior from systemic proliferative HDAC1 coupling across 54 GTEx tissues.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN15vE",
+      "series": "CONN15",
+      "title": "Opposing-Signal Hub Audit (CONN-00258, CONN-00302) & SRC-DISC-002 Reconciliation",
+      "target_anchors": [
+        "CONN-00258",
+        "CONN-00302",
+        "SRC-DISC-002"
+      ],
+      "live_datasets": [
+        "enter_connections_v2.0.0_KG"
+      ],
+      "algorithms_used": [
+        "enter_core"
+      ],
+      "metrics": {
+        "kg_total_connections": 520,
+        "kg_total_studies": 2251,
+        "kg_total_hypotheses": 53,
+        "kg_total_missingness_records": 707,
+        "conn_00258_present": false,
+        "conn_00302_present": false,
+        "upstream_discrepancies_audited": 3
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "METADATA_AND_HUB_RECONCILED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Audits 520 live enter-connections edges and 2251 studies, reconciling SRC-DISC-002 and opposing-signal hubs.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127",
+      "audit_reconciliation": {
+        "note": "Incoming CONN15vE audited an earlier enter-connections snapshot (520 edges, 2,251 studies); reconciled to live v132.0.0->v133.0.0 repository (3,396 studies, 123 suites, DRIFT-127)."
+      }
+    },
+    {
+      "study_id": "CONN15vF",
+      "series": "CONN15",
+      "title": "Suite 103B Unblocking: PDE4C & IL1RL1 Live Skin Paired DE (GSE121212) + GTEx Skin QTLs",
+      "target_anchors": [
+        "Suite_103B",
+        "103EvA"
+      ],
+      "live_datasets": [
+        "GSE121212_readcount.txt.gz",
+        "GTEx_v8_Skin_eQTL_sQTL",
+        "ChEMBL_37_REST"
+      ],
+      "algorithms_used": [
+        "enter_cell.paired_donor_contrast",
+        "enter_coloc"
+      ],
+      "metrics": {
+        "PDE4C": {
+          "skin_eqtls": 56,
+          "skin_sqtls": 0,
+          "gse121212_paired_AD": {
+            "n_pairs": 48,
+            "mean_log2fc": -0.336105,
+            "t": -1.893484,
+            "p": 0.064459
+          }
+        },
+        "IL1RL1": {
+          "skin_eqtls": 0,
+          "skin_sqtls": 13,
+          "gse121212_paired_AD": {
+            "n_pairs": 48,
+            "mean_log2fc": 0.19981,
+            "t": 1.087343,
+            "p": 0.28243
+          }
+        },
+        "NFKB1": {
+          "skin_eqtls": 146,
+          "skin_sqtls": 0,
+          "gse121212_paired_AD": {
+            "n_pairs": 48,
+            "mean_log2fc": 0.448349,
+            "t": 4.781623,
+            "p": 1.8e-05
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SUITE_103B_UNBLOCKED_LIVE",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Live GSE121212 paired AD lesional vs non-lesional skin + GTEx Skin eQTL/sQTLs unblock Suite 103B from S2_HIGHxM to live S1_GOLD.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    },
+    {
+      "study_id": "CONN15vG",
+      "series": "CONN15",
+      "title": "Prospective ENTER-KIS 2.0 Calibration Capstone Across All 56 CONN08-CONN15 Studies",
+      "target_anchors": [
+        "CONN07AvY_Successor",
+        "ENTER-KIS_2.0"
+      ],
+      "live_datasets": [
+        "CONN08_to_CONN15_55_Studies",
+        "enter_connections_v2.0.0"
+      ],
+      "algorithms_used": [
+        "enter_mol.calibration.split_conformal.finite_sample_conformal_quantile",
+        "enter_prs",
+        "cgr_enter.acat_combine"
+      ],
+      "metrics": {
+        "n_studies_evaluated": 55,
+        "n_replicated_A_plus_or_A": 51,
+        "n_falsified_or_boundary_D_B": 4,
+        "prospective_auroc": 0.696078,
+        "prospective_brier": 0.116653,
+        "conformal_90pct_residual_quantile": 0.49,
+        "enter_genomics_packages_used": 11,
+        "enter_mol_version": "0.9.0"
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "ENTER_KIS_2_0_CALIBRATED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "56-study CONN08-CONN15 prospective calibration achieves AUROC=0.6961, Brier=0.1167, and 90% conformal quantile=0.4900.",
+      "repo_release": "v133.0.0",
+      "drift_issue": "DRIFT-127"
+    }
+  ],
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

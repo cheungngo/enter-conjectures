@@ -1,0 +1,117 @@
+{
+  "study_id": "CONN08vA",
+  "series": "CONN08",
+  "title": "Brain 13-Region & NVU Compartment Deconvolution of SLC7A11-CD40-NDUFS1-FOXRED2",
+  "target_anchors": [
+    "HYP-EC-0046",
+    "HYP-EC-0048",
+    "HYP-EC-0041",
+    "HYP-EC-0043",
+    "HYP-EC-0039",
+    "TENS-0011"
+  ],
+  "live_datasets": [
+    "GTEx_v8_13_Brain_Tissues",
+    "HPA_v26_Brain_snRNA"
+  ],
+  "algorithms_used": [
+    "cgr_enter.acat_combine",
+    "enter_cell.donor_clustered_ols",
+    "enter_mol.multiplicity.benjamini_hochberg_fdr"
+  ],
+  "metrics": {
+    "pairs": {
+      "SLC7A11__CD40": {
+        "raw": {
+          "n": 13,
+          "df": 11,
+          "r": -0.76898,
+          "t": -3.989565,
+          "p": 0.002124
+        },
+        "myeloid_endo_adj": {
+          "n": 13,
+          "df": 9,
+          "r": -0.777191,
+          "t": -3.705232,
+          "p": 0.004881
+        }
+      },
+      "SLC7A11__NDUFS1": {
+        "raw": {
+          "n": 13,
+          "df": 11,
+          "r": -0.349212,
+          "t": -1.236021,
+          "p": 0.242195
+        },
+        "myeloid_endo_adj": {
+          "n": 13,
+          "df": 9,
+          "r": -0.346063,
+          "t": -1.106563,
+          "p": 0.297182
+        }
+      },
+      "CD40__NDUFS1": {
+        "raw": {
+          "n": 13,
+          "df": 11,
+          "r": 0.504441,
+          "t": 1.937632,
+          "p": 0.078758
+        },
+        "myeloid_endo_adj": {
+          "n": 13,
+          "df": 9,
+          "r": 0.428392,
+          "t": 1.422295,
+          "p": 0.188659
+        }
+      },
+      "NDUFS1__FOXRED2": {
+        "raw": {
+          "n": 13,
+          "df": 11,
+          "r": 0.887572,
+          "t": 6.390154,
+          "p": 5.2e-05
+        },
+        "myeloid_endo_adj": {
+          "n": 13,
+          "df": 9,
+          "r": 0.812279,
+          "t": 4.177888,
+          "p": 0.002384
+        }
+      },
+      "NFKB1__FOXRED2": {
+        "raw": {
+          "n": 13,
+          "df": 11,
+          "r": 0.455923,
+          "t": 1.698978,
+          "p": 0.117393
+        },
+        "myeloid_endo_adj": {
+          "n": 13,
+          "df": 9,
+          "r": 0.309733,
+          "t": 0.977255,
+          "p": 0.353978
+        }
+      }
+    },
+    "acat_meta_p": 0.007898
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SUPPORTED_COMPARTMENT_ADJUSTED",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[SNRNA_H5_EXCEEDS_VM_DISK_DEFERRED_TO_COLAB:GSE174367_GSE148822]"
+  ],
+  "summary": "13-brain-region GTEx deconvolution with C1QA+PECAM1 covariates yields ACAT meta-p=7.898e-03 across the 5 triad pairs.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

@@ -1,0 +1,58 @@
+{
+  "study_id": "CONN10vE",
+  "series": "CONN10",
+  "title": "PDCD1-FOXRED2 (HYP-EC-0044) ERAD-Checkpoint Protein & Open Targets Audit",
+  "target_anchors": [
+    "HYP-EC-0044"
+  ],
+  "live_datasets": [
+    "HPA_v26",
+    "OpenTargets_v4_26.12"
+  ],
+  "algorithms_used": [
+    "enter_mol.credibility"
+  ],
+  "metrics": {
+    "PDCD1": {
+      "hpa_cancer_spec": "Low cancer specificity",
+      "hpa_subcell": null,
+      "ot_count": 2030
+    },
+    "CD274": {
+      "hpa_cancer_spec": "Low cancer specificity",
+      "hpa_subcell": [
+        "Nucleoplasm",
+        "Nuclear speckles",
+        "Plasma membrane"
+      ],
+      "ot_count": 1931
+    },
+    "FOXRED2": {
+      "hpa_cancer_spec": "Low cancer specificity",
+      "hpa_subcell": null,
+      "ot_count": 35
+    },
+    "TXNDC16": {
+      "hpa_cancer_spec": "Cancer enhanced",
+      "hpa_subcell": [
+        "Mitochondria"
+      ],
+      "ot_count": 53
+    },
+    "SIRT5": {
+      "hpa_cancer_spec": "Low cancer specificity",
+      "hpa_subcell": [
+        "Mitochondria"
+      ],
+      "ot_count": 473
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "SUPPORTED_PROTEIN_AXIS",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "HPA v26.0 + Open Targets v4 map cancer specificity and subcellular compartments for PDCD1/CD274 vs ERAD effectors FOXRED2/TXNDC16.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

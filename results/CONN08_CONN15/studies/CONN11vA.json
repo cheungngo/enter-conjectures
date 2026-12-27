@@ -1,0 +1,145 @@
+{
+  "study_id": "CONN11vA",
+  "series": "CONN11",
+  "title": "LMNA-Quiescence vs. ATP2A2/NAMPT-DNA Repair Under Proliferation Firewall (54 GTEx Tissues)",
+  "target_anchors": [
+    "HYP-EC-0047",
+    "HYP-EC-0049",
+    "HYP-EC-0050",
+    "TENS-0005",
+    "TENS-0019",
+    "TENS-0020",
+    "CONN07AvE"
+  ],
+  "live_datasets": [
+    "GTEx_v8_54_Tissues"
+  ],
+  "algorithms_used": [
+    "enter_cell.donor_clustered_ols",
+    "enter_mol.multiplicity.benjamini_hochberg_fdr"
+  ],
+  "metrics": {
+    "LMNA__CDKN1B": {
+      "raw_54t": {
+        "n": 54,
+        "df": 52,
+        "r": 0.363006,
+        "t": 2.809303,
+        "p": 0.006979
+      },
+      "mitotic_adj_54t": {
+        "n": 54,
+        "df": 50,
+        "r": 0.40402,
+        "t": 3.123094,
+        "p": 0.002974
+      }
+    },
+    "LMNA__FOXO3": {
+      "raw_54t": {
+        "n": 54,
+        "df": 52,
+        "r": 0.633562,
+        "t": 5.905033,
+        "p": 0.0
+      },
+      "mitotic_adj_54t": {
+        "n": 54,
+        "df": 50,
+        "r": 0.719329,
+        "t": 7.322077,
+        "p": 0.0
+      }
+    },
+    "NAMPT__PARP1": {
+      "raw_54t": {
+        "n": 54,
+        "df": 52,
+        "r": -0.131412,
+        "t": -0.955916,
+        "p": 0.343538
+      },
+      "mitotic_adj_54t": {
+        "n": 54,
+        "df": 50,
+        "r": -0.356476,
+        "t": -2.697904,
+        "p": 0.009489
+      }
+    },
+    "ATP2A2__OGG1": {
+      "raw_54t": {
+        "n": 54,
+        "df": 52,
+        "r": -0.138734,
+        "t": -1.010194,
+        "p": 0.31708
+      },
+      "mitotic_adj_54t": {
+        "n": 54,
+        "df": 50,
+        "r": -0.151856,
+        "t": -1.086384,
+        "p": 0.282519
+      }
+    },
+    "ODC1__BRCA1": {
+      "raw_54t": {
+        "n": 54,
+        "df": 52,
+        "r": 0.629521,
+        "t": 5.842521,
+        "p": 0.0
+      },
+      "mitotic_adj_54t": {
+        "n": 54,
+        "df": 50,
+        "r": 0.502056,
+        "t": 4.104917,
+        "p": 0.000149
+      }
+    },
+    "SLC7A11__CDKN1B": {
+      "raw_54t": {
+        "n": 54,
+        "df": 52,
+        "r": -0.14532,
+        "t": -1.059163,
+        "p": 0.294421
+      },
+      "mitotic_adj_54t": {
+        "n": 54,
+        "df": 50,
+        "r": -0.14,
+        "t": -0.999796,
+        "p": 0.322223
+      }
+    },
+    "CD40__CDKN1B": {
+      "raw_54t": {
+        "n": 54,
+        "df": 52,
+        "r": 0.449397,
+        "t": 3.627592,
+        "p": 0.000652
+      },
+      "mitotic_adj_54t": {
+        "n": 54,
+        "df": 50,
+        "r": 0.52928,
+        "t": 4.41109,
+        "p": 5.5e-05
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_WITH_CONFOUNDER_DELTA",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[GSE183852_465MB_HEART_LV_DEFERRED_TO_COLAB]"
+  ],
+  "summary": "54-tissue regression with MKI67+TOP2A control quantifies exact proliferation attenuation across LMNA, NAMPT, ATP2A2, ODC1, and DNA repair.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

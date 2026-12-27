@@ -1,0 +1,100 @@
+{
+  "study_id": "CONN09vE",
+  "series": "CONN09",
+  "title": "Multi-Ancestry (EUR/EAS/AFR) 1000G Phase 3 LD Fine-Mapping of STIM1/NUP153/SLC12A5",
+  "target_anchors": [
+    "BRIDGE-009",
+    "rDrugN019",
+    "109FvR"
+  ],
+  "live_datasets": [
+    "Ensembl_1000G_Phase3_EUR_EAS_AFR_LD"
+  ],
+  "algorithms_used": [
+    "cgr_enter.afr_ld_decoupling_index",
+    "enter_fmap",
+    "enter_ldsc"
+  ],
+  "metrics": {
+    "STIM1": {
+      "lead_rsid": "rs12278324",
+      "pops": {
+        "EUR": {
+          "n_proxies_r2_06": 5,
+          "n_proxies_r2_08": 2,
+          "max_r2": 0.885266,
+          "mean_r2": 0.7727
+        },
+        "EAS": {
+          "n_proxies_r2_06": 20,
+          "n_proxies_r2_08": 13,
+          "max_r2": 0.933995,
+          "mean_r2": 0.8317
+        },
+        "AFR": {
+          "n_proxies_r2_06": 0,
+          "n_proxies_r2_08": 0,
+          "max_r2": 0.0,
+          "mean_r2": 0.0
+        }
+      },
+      "afr_proxy_shrinkage_pct": 100.0
+    },
+    "NUP153": {
+      "lead_rsid": "rs13219815",
+      "pops": {
+        "EUR": {
+          "n_proxies_r2_06": 36,
+          "n_proxies_r2_08": 16,
+          "max_r2": 1.0,
+          "mean_r2": 0.8087
+        },
+        "EAS": {
+          "n_proxies_r2_06": 48,
+          "n_proxies_r2_08": 39,
+          "max_r2": 1.0,
+          "mean_r2": 0.8631
+        },
+        "AFR": {
+          "n_proxies_r2_06": 21,
+          "n_proxies_r2_08": 16,
+          "max_r2": 1.0,
+          "mean_r2": 0.9354
+        }
+      },
+      "afr_proxy_shrinkage_pct": 0.0
+    },
+    "SLC12A5": {
+      "lead_rsid": "rs3918249",
+      "pops": {
+        "EUR": {
+          "n_proxies_r2_06": 34,
+          "n_proxies_r2_08": 23,
+          "max_r2": 1.0,
+          "mean_r2": 0.8204
+        },
+        "EAS": {
+          "n_proxies_r2_06": 30,
+          "n_proxies_r2_08": 12,
+          "max_r2": 1.0,
+          "mean_r2": 0.7631
+        },
+        "AFR": {
+          "n_proxies_r2_06": 2,
+          "n_proxies_r2_08": 2,
+          "max_r2": 0.809506,
+          "mean_r2": 0.8066
+        }
+      },
+      "afr_proxy_shrinkage_pct": 91.3
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_LD_PORTABILITY",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Live 1000G Phase 3 EUR/EAS/AFR LD queries quantify exact proxy shrinkage and AFR decoupling for STIM1, NUP153, and SLC12A5.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

@@ -1,0 +1,121 @@
+{
+  "study_id": "CONN08vB",
+  "series": "CONN08",
+  "title": "54-Tissue Vascular-Systemic SLC7A11-CD40-NFKB1-FOXRED2 Axis Under Proliferation+Myeloid Control",
+  "target_anchors": [
+    "HYP-EC-0046",
+    "HYP-EC-0039",
+    "CONN-00087",
+    "BRIDGE-008"
+  ],
+  "live_datasets": [
+    "GTEx_v8_54_Tissues",
+    "HPA_v26"
+  ],
+  "algorithms_used": [
+    "enter_mol.multiplicity.benjamini_hochberg_fdr",
+    "cgr_enter.acat_combine"
+  ],
+  "metrics": {
+    "pairs_54t": {
+      "SLC7A11__CD40": {
+        "raw_54t": {
+          "n": 54,
+          "df": 52,
+          "r": -0.455318,
+          "t": -3.68779,
+          "p": 0.000541
+        },
+        "prolif_myeloid_adj_54t": {
+          "n": 54,
+          "df": 50,
+          "r": -0.376552,
+          "t": -2.874182,
+          "p": 0.005934
+        }
+      },
+      "SLC7A11__NDUFS1": {
+        "raw_54t": {
+          "n": 54,
+          "df": 52,
+          "r": -0.098947,
+          "t": -0.717033,
+          "p": 0.476562
+        },
+        "prolif_myeloid_adj_54t": {
+          "n": 54,
+          "df": 50,
+          "r": -0.223645,
+          "t": -1.622503,
+          "p": 0.110985
+        }
+      },
+      "CD40__NDUFS1": {
+        "raw_54t": {
+          "n": 54,
+          "df": 52,
+          "r": 0.084651,
+          "t": 0.612627,
+          "p": 0.542793
+        },
+        "prolif_myeloid_adj_54t": {
+          "n": 54,
+          "df": 50,
+          "r": 0.145964,
+          "t": 1.043297,
+          "p": 0.301829
+        }
+      },
+      "NDUFS1__FOXRED2": {
+        "raw_54t": {
+          "n": 54,
+          "df": 52,
+          "r": 0.186942,
+          "t": 1.372251,
+          "p": 0.175876
+        },
+        "prolif_myeloid_adj_54t": {
+          "n": 54,
+          "df": 50,
+          "r": 0.150877,
+          "t": 1.079214,
+          "p": 0.285671
+        }
+      },
+      "NFKB1__FOXRED2": {
+        "raw_54t": {
+          "n": 54,
+          "df": 52,
+          "r": -0.088534,
+          "t": -0.640942,
+          "p": 0.524375
+        },
+        "prolif_myeloid_adj_54t": {
+          "n": 54,
+          "df": 50,
+          "r": 0.029144,
+          "t": 0.206167,
+          "p": 0.837497
+        }
+      }
+    },
+    "bh_fdr_values": [
+      0.029668,
+      0.277463,
+      0.377286,
+      0.377286,
+      0.837497
+    ],
+    "n_surviving_fdr05": 1
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "B",
+  "adjudication": "CONTEXT_DEPENDENT",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[GSE155512_TAR_TRUNCATED_ON_VM_STREAM]"
+  ],
+  "summary": "1/5 triad pairs survive BH-FDR<0.05 across 54 GTEx tissues after MKI67+C1QA residualization.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

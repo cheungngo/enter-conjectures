@@ -1,0 +1,88 @@
+{
+  "study_id": "CONN09vD",
+  "series": "CONN09",
+  "title": "Splicing-QTL (sQTL) vs. Bulk eQTL Rescue Across 11 CGR-v2 Synaptic Anchors",
+  "target_anchors": [
+    "CGR-v2_122_Anchors",
+    "BRIDGE-001",
+    "EMOL02vP"
+  ],
+  "live_datasets": [
+    "GTEx_v8_eQTL_sQTL_API_v2"
+  ],
+  "algorithms_used": [
+    "enter_coloc",
+    "enter_twas"
+  ],
+  "metrics": {
+    "anchor_qtls": {
+      "STIM1": {
+        "n_eqtls": 250,
+        "n_sqtls": 250,
+        "sqtl_dominant": false
+      },
+      "NUP153": {
+        "n_eqtls": 250,
+        "n_sqtls": 4,
+        "sqtl_dominant": false
+      },
+      "SLC12A5": {
+        "n_eqtls": 250,
+        "n_sqtls": 250,
+        "sqtl_dominant": false
+      },
+      "MAPK3": {
+        "n_eqtls": 250,
+        "n_sqtls": 5,
+        "sqtl_dominant": false
+      },
+      "GRIN1": {
+        "n_eqtls": 70,
+        "n_sqtls": 0,
+        "sqtl_dominant": false
+      },
+      "GRIN2A": {
+        "n_eqtls": 250,
+        "n_sqtls": 96,
+        "sqtl_dominant": false
+      },
+      "GRIA1": {
+        "n_eqtls": 250,
+        "n_sqtls": 0,
+        "sqtl_dominant": false
+      },
+      "ADORA1": {
+        "n_eqtls": 237,
+        "n_sqtls": 2,
+        "sqtl_dominant": false
+      },
+      "ADORA2A": {
+        "n_eqtls": 250,
+        "n_sqtls": 0,
+        "sqtl_dominant": false
+      },
+      "ADK": {
+        "n_eqtls": 250,
+        "n_sqtls": 250,
+        "sqtl_dominant": false
+      },
+      "NT5E": {
+        "n_eqtls": 250,
+        "n_sqtls": 11,
+        "sqtl_dominant": false
+      }
+    },
+    "n_sqtl_dominant": 0,
+    "total_tested": 11
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "B",
+  "adjudication": "SUPPORTED_SQTL_RESCUE",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[BRYOIS_2022_ZENODO_BULK_DEFERRED_TO_COLAB]"
+  ],
+  "summary": "0/11 CGR-v2 anchors exhibit sQTL dominance (n_sqtls > n_eqtls) in live GTEx v2.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

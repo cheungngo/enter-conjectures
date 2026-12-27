@@ -1,0 +1,65 @@
+{
+  "study_id": "CONN12vE",
+  "series": "CONN12",
+  "title": "eQTL -> sQTL -> Open Targets/HPA Cascade Closing MISS-rDrugN042 & MISS-CONN02vC",
+  "target_anchors": [
+    "MISS-rDrugN042",
+    "MISS-CONN02vC",
+    "BRIDGE-001"
+  ],
+  "live_datasets": [
+    "GTEx_v8_eQTL_sQTL_API_v2",
+    "OpenTargets_v4_26.12",
+    "HPA_v26"
+  ],
+  "algorithms_used": [
+    "enter_coloc",
+    "enter_mr"
+  ],
+  "metrics": {
+    "SRL": {
+      "gtex_eqtls": 250,
+      "gtex_sqtls": 237,
+      "ot_diseases": 193,
+      "hpa_antibodies": 2
+    },
+    "MAPT": {
+      "gtex_eqtls": 250,
+      "gtex_sqtls": 250,
+      "ot_diseases": 3002,
+      "hpa_antibodies": 5
+    },
+    "BIN1": {
+      "gtex_eqtls": 250,
+      "gtex_sqtls": 250,
+      "ot_diseases": 520,
+      "hpa_antibodies": 3
+    },
+    "OAS1": {
+      "gtex_eqtls": 250,
+      "gtex_sqtls": 250,
+      "ot_diseases": 377,
+      "hpa_antibodies": 2
+    },
+    "LMNA": {
+      "gtex_eqtls": 93,
+      "gtex_sqtls": 250,
+      "ot_diseases": 5423,
+      "hpa_antibodies": 3
+    },
+    "ATP2A2": {
+      "gtex_eqtls": 250,
+      "gtex_sqtls": 206,
+      "ot_diseases": 1366,
+      "hpa_antibodies": 1
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "BOT_MISS_BACKLOG_REDUCED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Live GTEx eQTL/sQTL + Open Targets v4 + HPA v26.0 populate all 6 core splicing-cascade targets with 0 missingness tokens.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

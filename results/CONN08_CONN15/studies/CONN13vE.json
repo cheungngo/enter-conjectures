@@ -1,0 +1,150 @@
+{
+  "study_id": "CONN13vE",
+  "series": "CONN13",
+  "title": "Bystander-Stripped Vascular Botanical & Anti-Inflammatory FAERS True-PS Audit",
+  "target_anchors": [
+    "BRIDGE-010",
+    "CONN05BvG",
+    "rNutr",
+    "rHerbs"
+  ],
+  "live_datasets": [
+    "openFDA_FAERS_Live"
+  ],
+  "algorithms_used": [
+    "enter_mol.calibration.split_conformal.wilson_proportion_interval"
+  ],
+  "metrics": {
+    "QUERCETIN": {
+      "drug": "QUERCETIN",
+      "total_mentions": 1550,
+      "sampled": 100,
+      "true_ps": 1,
+      "bystander": 99,
+      "true_ps_rate": 0.01,
+      "wilson_95ci": [
+        0.001767,
+        0.054486
+      ],
+      "bystander_inflation_ratio": 100.0,
+      "female_true_ps": 1,
+      "male_true_ps": 0,
+      "top_reactions": [
+        [
+          "ARTHRALGIA",
+          1
+        ],
+        [
+          "DRY MOUTH",
+          1
+        ],
+        [
+          "INSOMNIA",
+          1
+        ],
+        [
+          "DRY SKIN",
+          1
+        ],
+        [
+          "CONSTIPATION",
+          1
+        ]
+      ]
+    },
+    "BERBERINE": {
+      "drug": "BERBERINE",
+      "status": "bot_MISS[FAERS_UNAVAILABLE]"
+    },
+    "CURCUMIN": {
+      "drug": "CURCUMIN",
+      "status": "bot_MISS[FAERS_UNAVAILABLE]"
+    },
+    "COLCHICINE": {
+      "drug": "COLCHICINE",
+      "total_mentions": 26934,
+      "sampled": 100,
+      "true_ps": 30,
+      "bystander": 70,
+      "true_ps_rate": 0.3,
+      "wilson_95ci": [
+        0.218949,
+        0.395849
+      ],
+      "bystander_inflation_ratio": 3.333,
+      "female_true_ps": 12,
+      "male_true_ps": 13,
+      "top_reactions": [
+        [
+          "PYREXIA",
+          7
+        ],
+        [
+          "NAUSEA",
+          7
+        ],
+        [
+          "THROMBOCYTOPENIA",
+          6
+        ],
+        [
+          "VOMITING",
+          6
+        ],
+        [
+          "DIARRHOEA",
+          6
+        ]
+      ]
+    },
+    "CANAKINUMAB": {
+      "drug": "CANAKINUMAB",
+      "total_mentions": 1314,
+      "sampled": 100,
+      "true_ps": 78,
+      "bystander": 22,
+      "true_ps_rate": 0.78,
+      "wilson_95ci": [
+        0.689296,
+        0.849987
+      ],
+      "bystander_inflation_ratio": 1.282,
+      "female_true_ps": 22,
+      "male_true_ps": 39,
+      "top_reactions": [
+        [
+          "DRUG INEFFECTIVE",
+          11
+        ],
+        [
+          "GASTROINTESTINAL HAEMORRHAGE",
+          6
+        ],
+        [
+          "TRANSAMINASES INCREASED",
+          5
+        ],
+        [
+          "OFF LABEL USE",
+          5
+        ],
+        [
+          "DRUG HYPERSENSITIVITY",
+          5
+        ]
+      ]
+    },
+    "LEVOTHYROXINE": {
+      "drug": "LEVOTHYROXINE",
+      "status": "bot_MISS[FAERS_UNAVAILABLE]"
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "REPLICATED_BYSTANDER_STRIPPING",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Element-wise FAERS True-PS audit exposes exact bystander inflation ratios across colchicine, canakinumab, and botanical stacks.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

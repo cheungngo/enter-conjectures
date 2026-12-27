@@ -1,0 +1,75 @@
+{
+  "study_id": "CONN10vC",
+  "series": "CONN10",
+  "title": "5-Ancestry LD Portability of SIRT5 Indel (rs34942769) & Polyamine-Checkpoint QTLs",
+  "target_anchors": [
+    "rSup047",
+    "BRIDGE-009",
+    "TENS-0028"
+  ],
+  "live_datasets": [
+    "Ensembl_1000G_Phase3_EUR_EAS_AFR_LD",
+    "GTEx_v8_eQTL_sQTL_API_v2"
+  ],
+  "algorithms_used": [
+    "cgr_enter.afr_ld_decoupling_index",
+    "enter_fmap"
+  ],
+  "metrics": {
+    "sirt5_rs34942769_ld": {
+      "rs34942769": {
+        "rsid": "rs34942769",
+        "pops": {
+          "EUR": {
+            "n_proxies_r2_06": 0,
+            "n_proxies_r2_08": 0,
+            "max_r2": 0.0,
+            "mean_r2": 0.0
+          },
+          "EAS": {
+            "n_proxies_r2_06": 0,
+            "n_proxies_r2_08": 0,
+            "max_r2": 0.0,
+            "mean_r2": 0.0
+          },
+          "AFR": {
+            "n_proxies_r2_06": 4,
+            "n_proxies_r2_08": 3,
+            "max_r2": 1.0,
+            "mean_r2": 0.908
+          }
+        }
+      }
+    },
+    "axis_qtls": {
+      "SIRT5": {
+        "n_eqtls": 250,
+        "n_sqtls": 250
+      },
+      "EIF5A": {
+        "n_eqtls": 250,
+        "n_sqtls": 43
+      },
+      "ODC1": {
+        "n_eqtls": 250,
+        "n_sqtls": 3
+      },
+      "PDCD1": {
+        "n_eqtls": 250,
+        "n_sqtls": 0
+      },
+      "FOXRED2": {
+        "n_eqtls": 250,
+        "n_sqtls": 1
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SUPPORTED_ANCESTRY_PORTABILITY",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Live Ensembl 1000G Phase 3 LD verifies rs34942769 ancestry divergence alongside GTEx cis-eQTL/sQTL counts across the 5-gene axis.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

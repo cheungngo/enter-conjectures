@@ -1,0 +1,74 @@
+{
+  "study_id": "CONN14vF",
+  "series": "CONN14",
+  "title": "Human Protein Atlas v26.0 Single-Cell Specificity Audit of XCI, ESR1/2 & LIMD1",
+  "target_anchors": [
+    "BRIDGE-005",
+    "TENS-0044"
+  ],
+  "live_datasets": [
+    "HPA_v26"
+  ],
+  "algorithms_used": [
+    "enter_cell"
+  ],
+  "metrics": {
+    "KDM6A": {
+      "tissue_spec": "Low tissue specificity",
+      "sc_spec": "Cell type enhanced",
+      "subcell": [
+        "Nucleoplasm",
+        "Nucleoli",
+        "Nucleoli rim"
+      ]
+    },
+    "KDM5C": {
+      "tissue_spec": "Low tissue specificity",
+      "sc_spec": "Low cell type specificity",
+      "subcell": [
+        "Nucleoplasm",
+        "Cytosol"
+      ]
+    },
+    "DDX3X": {
+      "tissue_spec": "Low tissue specificity",
+      "sc_spec": "Low cell type specificity",
+      "subcell": [
+        "Plasma membrane",
+        "Cytosol"
+      ]
+    },
+    "ESR1": {
+      "tissue_spec": "Low tissue specificity",
+      "sc_spec": "Low cell type specificity",
+      "subcell": [
+        "Nucleoplasm",
+        "Vesicles"
+      ]
+    },
+    "ESR2": {
+      "tissue_spec": "Tissue enhanced",
+      "sc_spec": "Low cell type specificity",
+      "subcell": [
+        "Nucleoplasm",
+        "Vesicles"
+      ]
+    },
+    "LIMD1": {
+      "tissue_spec": "Low tissue specificity",
+      "sc_spec": "Low cell type specificity",
+      "subcell": [
+        "Nucleoplasm",
+        "Focal adhesion sites"
+      ]
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SUPPORTED_HPA_ATLAS",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "HPA v26.0 delineates ubiquitous XCI escapee expression vs tissue-restricted ESR1/ESR2 and vascular-enriched LIMD1.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

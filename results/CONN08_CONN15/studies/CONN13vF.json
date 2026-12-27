@@ -1,0 +1,40 @@
+{
+  "study_id": "CONN13vF",
+  "series": "CONN13",
+  "title": "ChEMBL 37 Structural Liability & N-Nitroso/PAINS Screen of Vascular Probes (EMOL06vS)",
+  "target_anchors": [
+    "EMOL06vS",
+    "rHerbs"
+  ],
+  "live_datasets": [
+    "ChEMBL_37_REST"
+  ],
+  "algorithms_used": [
+    "enter_mol.credibility.robust_pareto"
+  ],
+  "metrics": {
+    "ORAI1": {
+      "sampled_potent_mols": 12,
+      "nitroso_motif_hits": 0,
+      "phenolic_pains_motif_hits": 1
+    },
+    "PRKAR2B": {
+      "sampled_potent_mols": 7,
+      "nitroso_motif_hits": 0,
+      "phenolic_pains_motif_hits": 0
+    },
+    "ATP2A2": {
+      "sampled_potent_mols": 7,
+      "nitroso_motif_hits": 0,
+      "phenolic_pains_motif_hits": 1
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "SUPPORTED_STRUCTURAL_FILTER",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Screens ChEMBL 37 canonical SMILES for ORAI1/PRKAR2B/ATP2A2 potent probes against N-nitroso and phenolic PAINS motifs.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

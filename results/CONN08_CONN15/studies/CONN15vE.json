@@ -1,0 +1,36 @@
+{
+  "study_id": "CONN15vE",
+  "series": "CONN15",
+  "title": "Opposing-Signal Hub Audit (CONN-00258, CONN-00302) & SRC-DISC-002 Reconciliation",
+  "target_anchors": [
+    "CONN-00258",
+    "CONN-00302",
+    "SRC-DISC-002"
+  ],
+  "live_datasets": [
+    "enter_connections_v2.0.0_KG"
+  ],
+  "algorithms_used": [
+    "enter_core"
+  ],
+  "metrics": {
+    "kg_total_connections": 520,
+    "kg_total_studies": 2251,
+    "kg_total_hypotheses": 53,
+    "kg_total_missingness_records": 707,
+    "conn_00258_present": false,
+    "conn_00302_present": false,
+    "upstream_discrepancies_audited": 3
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "METADATA_AND_HUB_RECONCILED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Audits 520 live enter-connections edges and 2251 studies, reconciling SRC-DISC-002 and opposing-signal hubs.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127",
+  "audit_reconciliation": {
+    "note": "Incoming CONN15vE audited an earlier enter-connections snapshot (520 edges, 2,251 studies); reconciled to live v132.0.0->v133.0.0 repository (3,396 studies, 123 suites, DRIFT-127)."
+  }
+}

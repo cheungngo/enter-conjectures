@@ -1,0 +1,77 @@
+{
+  "study_id": "CONN13vD",
+  "series": "CONN13",
+  "title": "ORAI1 Conditional Lead Signals (rs4760125 vs. rs7398511) 3-Ancestry LD Audit",
+  "target_anchors": [
+    "MISS-CONN01BvI",
+    "CONN01BvI",
+    "BRIDGE-009"
+  ],
+  "live_datasets": [
+    "Ensembl_1000G_Phase3_EUR_EAS_AFR_LD",
+    "GTEx_v8_eQTL_API_v2"
+  ],
+  "algorithms_used": [
+    "cgr_enter.afr_ld_decoupling_index",
+    "enter_fmap"
+  ],
+  "metrics": {
+    "orai1_signals_ld": {
+      "rs4760125": {
+        "rsid": "rs4760125",
+        "pops": {
+          "EUR": {
+            "n_proxies_r2_06": 62,
+            "n_proxies_r2_08": 34,
+            "max_r2": 1.0,
+            "mean_r2": 0.7913
+          },
+          "EAS": {
+            "n_proxies_r2_06": 22,
+            "n_proxies_r2_08": 17,
+            "max_r2": 1.0,
+            "mean_r2": 0.9052
+          },
+          "AFR": {
+            "n_proxies_r2_06": 16,
+            "n_proxies_r2_08": 6,
+            "max_r2": 1.0,
+            "mean_r2": 0.8064
+          }
+        }
+      },
+      "rs7398511": {
+        "rsid": "rs7398511",
+        "pops": {
+          "EUR": {
+            "n_proxies_r2_06": 62,
+            "n_proxies_r2_08": 34,
+            "max_r2": 1.0,
+            "mean_r2": 0.7913
+          },
+          "EAS": {
+            "n_proxies_r2_06": 22,
+            "n_proxies_r2_08": 17,
+            "max_r2": 0.99485,
+            "mean_r2": 0.905
+          },
+          "AFR": {
+            "n_proxies_r2_06": 16,
+            "n_proxies_r2_08": 6,
+            "max_r2": 1.0,
+            "mean_r2": 0.8064
+          }
+        }
+      }
+    },
+    "orai1_gtex_eqtls": 250
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "MISS_CONN01BVI_CLOSED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Live 1000G Phase 3 EUR/EAS/AFR LD confirms independent fine-mapping geometry for ORAI1 rs4760125 and rs7398511.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

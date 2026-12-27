@@ -1,0 +1,59 @@
+{
+  "study_id": "CONN10vB",
+  "series": "CONN10",
+  "title": "SLC7A11-ODC1 Polyamine-Ferroptosis Coupling in Live Human Skin & Sepsis Cohorts",
+  "target_anchors": [
+    "HYP-EC-0040",
+    "TENS-0024"
+  ],
+  "live_datasets": [
+    "GSE121212_readcount.txt.gz",
+    "GSE185263_raw_counts.csv.gz"
+  ],
+  "algorithms_used": [
+    "enter_cell",
+    "enter_mol.equivalence.tost_paired_equivalence"
+  ],
+  "metrics": {
+    "GSE121212_Skin": {
+      "raw": {
+        "n": 147,
+        "df": 145,
+        "r": 0.434949,
+        "t": 5.816488,
+        "p": 0.0
+      },
+      "mki67_adj": {
+        "n": 147,
+        "df": 144,
+        "r": 0.263884,
+        "t": 3.282971,
+        "p": 0.001289
+      }
+    },
+    "GSE185263_Sepsis": {
+      "raw": {
+        "n": 392,
+        "df": 390,
+        "r": 0.448045,
+        "t": 9.897175,
+        "p": 0.0
+      },
+      "mki67_adj": {
+        "n": 392,
+        "df": 389,
+        "r": 0.267235,
+        "t": 5.469621,
+        "p": 0.0
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "TENS_0024_ADJUDICATED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Live GSE121212 skin & GSE185263 sepsis cohorts directly resolve TENS-0024 (SLC7A11-ODC1) before and after MKI67 proliferation control.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

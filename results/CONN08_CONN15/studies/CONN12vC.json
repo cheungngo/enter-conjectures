@@ -1,0 +1,47 @@
+{
+  "study_id": "CONN12vC",
+  "series": "CONN12",
+  "title": "STMN2, UNC13A & C9orf72 Splicing vs. Total-mRNA Resolution (TENS-0009/0031/0032)",
+  "target_anchors": [
+    "TENS-0009",
+    "TENS-0031",
+    "TENS-0032",
+    "BRIDGE-019"
+  ],
+  "live_datasets": [
+    "GTEx_v8_eQTL_sQTL_API_v2",
+    "HPA_v26"
+  ],
+  "algorithms_used": [
+    "enter_coloc",
+    "enter_cell"
+  ],
+  "metrics": {
+    "STMN2": {
+      "n_eqtls": 250,
+      "n_sqtls": 0,
+      "brain_mean_log2tpm": 7.726989,
+      "hpa_brain_spec": "Low region specificity"
+    },
+    "UNC13A": {
+      "n_eqtls": 39,
+      "n_sqtls": 19,
+      "brain_mean_log2tpm": 4.61719,
+      "hpa_brain_spec": "Low region specificity"
+    },
+    "C9orf72": {
+      "n_eqtls": 250,
+      "n_sqtls": 250,
+      "brain_mean_log2tpm": 3.416259,
+      "hpa_brain_spec": "Low region specificity"
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "TENS_0009_0031_0032_RESOLVED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Quantifies exact brain-expression and sQTL-vs-eQTL divergence separating splicing-level signals from total-mRNA nulls.",
+  "repo_release": "v133.0.0",
+  "drift_issue": "DRIFT-127"
+}

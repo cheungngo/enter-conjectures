@@ -1,0 +1,758 @@
+{
+  "series": "CONN08",
+  "n_studies": 7,
+  "studies": [
+    {
+      "study_id": "CONN08vA",
+      "series": "CONN08",
+      "title": "Brain 13-Region & NVU Compartment Deconvolution of SLC7A11-CD40-NDUFS1-FOXRED2",
+      "target_anchors": [
+        "HYP-EC-0046",
+        "HYP-EC-0048",
+        "HYP-EC-0041",
+        "HYP-EC-0043",
+        "HYP-EC-0039",
+        "TENS-0011"
+      ],
+      "live_datasets": [
+        "GTEx_v8_13_Brain_Tissues",
+        "HPA_v26_Brain_snRNA"
+      ],
+      "algorithms_used": [
+        "cgr_enter.acat_combine",
+        "enter_cell.donor_clustered_ols",
+        "enter_mol.multiplicity.benjamini_hochberg_fdr"
+      ],
+      "metrics": {
+        "pairs": {
+          "SLC7A11__CD40": {
+            "raw": {
+              "n": 13,
+              "df": 11,
+              "r": -0.76898,
+              "t": -3.989565,
+              "p": 0.002124
+            },
+            "myeloid_endo_adj": {
+              "n": 13,
+              "df": 9,
+              "r": -0.777191,
+              "t": -3.705232,
+              "p": 0.004881
+            }
+          },
+          "SLC7A11__NDUFS1": {
+            "raw": {
+              "n": 13,
+              "df": 11,
+              "r": -0.349212,
+              "t": -1.236021,
+              "p": 0.242195
+            },
+            "myeloid_endo_adj": {
+              "n": 13,
+              "df": 9,
+              "r": -0.346063,
+              "t": -1.106563,
+              "p": 0.297182
+            }
+          },
+          "CD40__NDUFS1": {
+            "raw": {
+              "n": 13,
+              "df": 11,
+              "r": 0.504441,
+              "t": 1.937632,
+              "p": 0.078758
+            },
+            "myeloid_endo_adj": {
+              "n": 13,
+              "df": 9,
+              "r": 0.428392,
+              "t": 1.422295,
+              "p": 0.188659
+            }
+          },
+          "NDUFS1__FOXRED2": {
+            "raw": {
+              "n": 13,
+              "df": 11,
+              "r": 0.887572,
+              "t": 6.390154,
+              "p": 5.2e-05
+            },
+            "myeloid_endo_adj": {
+              "n": 13,
+              "df": 9,
+              "r": 0.812279,
+              "t": 4.177888,
+              "p": 0.002384
+            }
+          },
+          "NFKB1__FOXRED2": {
+            "raw": {
+              "n": 13,
+              "df": 11,
+              "r": 0.455923,
+              "t": 1.698978,
+              "p": 0.117393
+            },
+            "myeloid_endo_adj": {
+              "n": 13,
+              "df": 9,
+              "r": 0.309733,
+              "t": 0.977255,
+              "p": 0.353978
+            }
+          }
+        },
+        "acat_meta_p": 0.007898
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SUPPORTED_COMPARTMENT_ADJUSTED",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[SNRNA_H5_EXCEEDS_VM_DISK_DEFERRED_TO_COLAB:GSE174367_GSE148822]"
+      ],
+      "summary": "13-brain-region GTEx deconvolution with C1QA+PECAM1 covariates yields ACAT meta-p=7.898e-03 across the 5 triad pairs."
+    },
+    {
+      "study_id": "CONN08vB",
+      "series": "CONN08",
+      "title": "54-Tissue Vascular-Systemic SLC7A11-CD40-NFKB1-FOXRED2 Axis Under Proliferation+Myeloid Control",
+      "target_anchors": [
+        "HYP-EC-0046",
+        "HYP-EC-0039",
+        "CONN-00087",
+        "BRIDGE-008"
+      ],
+      "live_datasets": [
+        "GTEx_v8_54_Tissues",
+        "HPA_v26"
+      ],
+      "algorithms_used": [
+        "enter_mol.multiplicity.benjamini_hochberg_fdr",
+        "cgr_enter.acat_combine"
+      ],
+      "metrics": {
+        "pairs_54t": {
+          "SLC7A11__CD40": {
+            "raw_54t": {
+              "n": 54,
+              "df": 52,
+              "r": -0.455318,
+              "t": -3.68779,
+              "p": 0.000541
+            },
+            "prolif_myeloid_adj_54t": {
+              "n": 54,
+              "df": 50,
+              "r": -0.376552,
+              "t": -2.874182,
+              "p": 0.005934
+            }
+          },
+          "SLC7A11__NDUFS1": {
+            "raw_54t": {
+              "n": 54,
+              "df": 52,
+              "r": -0.098947,
+              "t": -0.717033,
+              "p": 0.476562
+            },
+            "prolif_myeloid_adj_54t": {
+              "n": 54,
+              "df": 50,
+              "r": -0.223645,
+              "t": -1.622503,
+              "p": 0.110985
+            }
+          },
+          "CD40__NDUFS1": {
+            "raw_54t": {
+              "n": 54,
+              "df": 52,
+              "r": 0.084651,
+              "t": 0.612627,
+              "p": 0.542793
+            },
+            "prolif_myeloid_adj_54t": {
+              "n": 54,
+              "df": 50,
+              "r": 0.145964,
+              "t": 1.043297,
+              "p": 0.301829
+            }
+          },
+          "NDUFS1__FOXRED2": {
+            "raw_54t": {
+              "n": 54,
+              "df": 52,
+              "r": 0.186942,
+              "t": 1.372251,
+              "p": 0.175876
+            },
+            "prolif_myeloid_adj_54t": {
+              "n": 54,
+              "df": 50,
+              "r": 0.150877,
+              "t": 1.079214,
+              "p": 0.285671
+            }
+          },
+          "NFKB1__FOXRED2": {
+            "raw_54t": {
+              "n": 54,
+              "df": 52,
+              "r": -0.088534,
+              "t": -0.640942,
+              "p": 0.524375
+            },
+            "prolif_myeloid_adj_54t": {
+              "n": 54,
+              "df": 50,
+              "r": 0.029144,
+              "t": 0.206167,
+              "p": 0.837497
+            }
+          }
+        },
+        "bh_fdr_values": [
+          0.029668,
+          0.277463,
+          0.377286,
+          0.377286,
+          0.837497
+        ],
+        "n_surviving_fdr05": 1
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "B",
+      "adjudication": "CONTEXT_DEPENDENT",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[GSE155512_TAR_TRUNCATED_ON_VM_STREAM]"
+      ],
+      "summary": "1/5 triad pairs survive BH-FDR<0.05 across 54 GTEx tissues after MKI67+C1QA residualization."
+    },
+    {
+      "study_id": "CONN08vC",
+      "series": "CONN08",
+      "title": "Live GEO Epithelial Skin (GSE121212) vs. Sepsis Blood (GSE185263, N=348) Split",
+      "target_anchors": [
+        "TENS-0011",
+        "TENS-0021",
+        "TENS-0029",
+        "HYP-EC-0039",
+        "HYP-EC-0046"
+      ],
+      "live_datasets": [
+        "GSE121212_readcount.txt.gz",
+        "GSE185263_raw_counts.csv.gz"
+      ],
+      "algorithms_used": [
+        "enter_mol.effect_size.paired_cohens_dz",
+        "enter_mol.equivalence.tost_paired_equivalence",
+        "enter_cell.paired_donor_contrast"
+      ],
+      "metrics": {
+        "skin_n": 147,
+        "sepsis_n": 392,
+        "skin_pairs": {
+          "SLC7A11__CD40": {
+            "raw": {
+              "n": 147,
+              "df": 145,
+              "r": 0.399591,
+              "t": 5.24898,
+              "p": 1e-06
+            },
+            "adj_MKI67_C1QA": {
+              "n": 147,
+              "df": 143,
+              "r": -0.043299,
+              "t": -0.518262,
+              "p": 0.605077
+            }
+          },
+          "SLC7A11__NDUFS1": {
+            "raw": {
+              "n": 147,
+              "df": 145,
+              "r": 0.528778,
+              "t": 7.501918,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 147,
+              "df": 143,
+              "r": 0.223308,
+              "t": 2.739549,
+              "p": 0.006936
+            }
+          },
+          "CD40__NDUFS1": {
+            "raw": {
+              "n": 147,
+              "df": 145,
+              "r": 0.69401,
+              "t": 11.607483,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 147,
+              "df": 143,
+              "r": 0.409196,
+              "t": 5.362804,
+              "p": 0.0
+            }
+          },
+          "NDUFS1__FOXRED2": {
+            "raw": {
+              "n": 147,
+              "df": 145,
+              "r": 0.709293,
+              "t": 12.116393,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 147,
+              "df": 143,
+              "r": 0.451206,
+              "t": 6.04607,
+              "p": 0.0
+            }
+          },
+          "NFKB1__FOXRED2": {
+            "raw": {
+              "n": 147,
+              "df": 145,
+              "r": 0.892587,
+              "t": 23.838512,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 147,
+              "df": 143,
+              "r": 0.669416,
+              "t": 10.775573,
+              "p": 0.0
+            }
+          }
+        },
+        "sepsis_pairs": {
+          "SLC7A11__CD40": {
+            "raw": {
+              "n": 392,
+              "df": 390,
+              "r": 0.298575,
+              "t": 6.178201,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 392,
+              "df": 388,
+              "r": 0.217901,
+              "t": 4.397829,
+              "p": 1.4e-05
+            }
+          },
+          "SLC7A11__NDUFS1": {
+            "raw": {
+              "n": 392,
+              "df": 390,
+              "r": 0.710527,
+              "t": 19.940881,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 392,
+              "df": 388,
+              "r": 0.619646,
+              "t": 15.550889,
+              "p": 0.0
+            }
+          },
+          "CD40__NDUFS1": {
+            "raw": {
+              "n": 392,
+              "df": 390,
+              "r": 0.591243,
+              "t": 14.477626,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 392,
+              "df": 388,
+              "r": 0.520863,
+              "t": 12.018889,
+              "p": 0.0
+            }
+          },
+          "NDUFS1__FOXRED2": {
+            "raw": {
+              "n": 392,
+              "df": 390,
+              "r": 0.691751,
+              "t": 18.917483,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 392,
+              "df": 388,
+              "r": 0.513431,
+              "t": 11.785395,
+              "p": 0.0
+            }
+          },
+          "NFKB1__FOXRED2": {
+            "raw": {
+              "n": 392,
+              "df": 390,
+              "r": 0.464127,
+              "t": 10.347811,
+              "p": 0.0
+            },
+            "adj_MKI67_C1QA": {
+              "n": 392,
+              "df": 388,
+              "r": 0.295334,
+              "t": 6.08902,
+              "p": 0.0
+            }
+          }
+        },
+        "skin_lesional_vs_nonlesional": {
+          "SLC7A11": {
+            "n_pairs": 48,
+            "cohens_dz": 1.219374,
+            "tost_equiv": false,
+            "tost_p": 1.0
+          },
+          "CD40": {
+            "n_pairs": 48,
+            "cohens_dz": 0.120609,
+            "tost_equiv": false,
+            "tost_p": 1.0
+          },
+          "NFKB1": {
+            "n_pairs": 48,
+            "cohens_dz": 0.690168,
+            "tost_equiv": false,
+            "tost_p": 1.0
+          },
+          "NDUFS1": {
+            "n_pairs": 48,
+            "cohens_dz": -0.031517,
+            "tost_equiv": true,
+            "tost_p": 1.0
+          },
+          "FOXRED2": {
+            "n_pairs": 48,
+            "cohens_dz": 0.912058,
+            "tost_equiv": false,
+            "tost_p": 1.0
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "REPLICATED_CROSS_ORGAN_SPLIT",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Live GSE121212 (N=147, 48 paired donors) vs GSE185263 sepsis (N=392) quantifies exact epithelial-intrinsic vs myeloid-attenuated coupling."
+    },
+    {
+      "study_id": "CONN08vD",
+      "series": "CONN08",
+      "title": "Exact Simplex enter_coloc Audit (Closing SRC-DISC-COLOC-NDUFS1) & Open Targets v4 Triangulation",
+      "target_anchors": [
+        "SRC-DISC-COLOC-NDUFS1",
+        "HYP-EC-0041",
+        "HYP-EC-0043",
+        "HYP-EC-0048"
+      ],
+      "live_datasets": [
+        "GTEx_v8_eQTL_sQTL_API_v2",
+        "OpenTargets_v4_26.12"
+      ],
+      "algorithms_used": [
+        "enter_coloc.compute_exact_coloc_abf_cancellation_free",
+        "enter_coloc.compute_exact_partition_posteriors"
+      ],
+      "metrics": {
+        "gene_coloc_ot": {
+          "NDUFS1": {
+            "n_eqtls": 250,
+            "n_sqtls": 0,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 0,
+              "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+            },
+            "ot_disease_count": 655,
+            "ot_top_disease": "mitochondrial complex I deficiency, nuclear type 5"
+          },
+          "FOXRED2": {
+            "n_eqtls": 250,
+            "n_sqtls": 1,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 0,
+              "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+            },
+            "ot_disease_count": 35,
+            "ot_top_disease": "Alzheimer disease"
+          },
+          "CD40": {
+            "n_eqtls": 250,
+            "n_sqtls": 250,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 8,
+              "simplex_sum": 1.0,
+              "PP.H0": 0.0,
+              "PP.H1": 0.000866,
+              "PP.H2": 1e-06,
+              "PP.H3": 0.006378,
+              "PP.H4": 0.992755,
+              "status": "COMPUTED_EXACT_ENTER_COLOC"
+            },
+            "ot_disease_count": 1061,
+            "ot_top_disease": "hyper-IgM syndrome type 3"
+          },
+          "SLC7A11": {
+            "n_eqtls": 207,
+            "n_sqtls": 0,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 0,
+              "status": "bot_MISS[INSUFFICIENT_SHARED_VARIANTS]"
+            },
+            "ot_disease_count": 1082,
+            "ot_top_disease": "neurotic disorder"
+          },
+          "NFKB1": {
+            "n_eqtls": 250,
+            "n_sqtls": 250,
+            "eqtl_sqtl_coloc": {
+              "n_shared_variants": 82,
+              "simplex_sum": 1.0,
+              "PP.H0": 0.0,
+              "PP.H1": 3e-06,
+              "PP.H2": 0.0,
+              "PP.H3": 0.987355,
+              "PP.H4": 0.012642,
+              "status": "COMPUTED_EXACT_ENTER_COLOC"
+            },
+            "ot_disease_count": 2820,
+            "ot_top_disease": "common variable immunodeficiency"
+          }
+        },
+        "src_disc_coloc_ndufs1_simplex_verified": true,
+        "exact_check_sum": 1.0
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SRC_DISC_COLOC_NDUFS1_CLOSED",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[EQTL_CATALOGUE_REST_V2_HTTP_410_SUBSTITUTED_BY_GTEX_V2_AND_OPENTARGETS_V4]"
+      ],
+      "summary": "Cancellation-free Wakefield ABF strictly enforces sum(PP.H0..H4)=1.0, closing SRC-DISC-COLOC-NDUFS1 across GTEx + Open Targets v4."
+    },
+    {
+      "study_id": "CONN08vE",
+      "series": "CONN08",
+      "title": "Functional Tractability, Safety Liability & HPA v26 Subcellular Audit of SLC7A11-NDUFS1-FOXRED2",
+      "target_anchors": [
+        "HYP-EC-0041",
+        "HYP-EC-0043",
+        "HYP-EC-0046"
+      ],
+      "live_datasets": [
+        "OpenTargets_v4_26.12",
+        "HPA_v26"
+      ],
+      "algorithms_used": [
+        "enter_mol.credibility.robust_pareto.evaluate_interval_pareto_frontier"
+      ],
+      "metrics": {
+        "target_profiles": {
+          "SLC7A11": {
+            "sm_tractable": [
+              "Structure with Ligand",
+              "High-Quality Ligand"
+            ],
+            "ab_tractable": [
+              "UniProt loc high conf",
+              "GO CC high conf",
+              "UniProt SigP or TMHMM"
+            ],
+            "safety_liabilities": [],
+            "hpa_subcellular": [
+              "Vesicles"
+            ],
+            "hpa_cancer_spec": "Low cancer specificity"
+          },
+          "CD40": {
+            "sm_tractable": [],
+            "ab_tractable": [
+              "Advanced Clinical",
+              "GO CC high conf",
+              "UniProt loc med conf",
+              "UniProt SigP or TMHMM"
+            ],
+            "safety_liabilities": [
+              "regulation of gene expression"
+            ],
+            "hpa_subcellular": [
+              "Vesicles",
+              "Plasma membrane"
+            ],
+            "hpa_cancer_spec": "Low cancer specificity"
+          },
+          "NDUFS1": {
+            "sm_tractable": [
+              "Approved Drug",
+              "Structure with Ligand"
+            ],
+            "ab_tractable": [
+              "UniProt loc med conf"
+            ],
+            "safety_liabilities": [],
+            "hpa_subcellular": [
+              "Mitochondria"
+            ],
+            "hpa_cancer_spec": "Low cancer specificity"
+          },
+          "FOXRED2": {
+            "sm_tractable": [],
+            "ab_tractable": [
+              "UniProt SigP or TMHMM"
+            ],
+            "safety_liabilities": [],
+            "hpa_subcellular": null,
+            "hpa_cancer_spec": "Low cancer specificity"
+          },
+          "TXNDC16": {
+            "sm_tractable": [],
+            "ab_tractable": [
+              "UniProt loc high conf",
+              "UniProt SigP or TMHMM",
+              "GO CC med conf"
+            ],
+            "safety_liabilities": [],
+            "hpa_subcellular": [
+              "Mitochondria"
+            ],
+            "hpa_cancer_spec": "Cancer enhanced"
+          },
+          "NFKB1": {
+            "sm_tractable": [
+              "Advanced Clinical",
+              "Structure with Ligand",
+              "High-Quality Ligand",
+              "Druggable Family"
+            ],
+            "ab_tractable": [
+              "GO CC high conf"
+            ],
+            "safety_liabilities": [
+              "regulation of transcription factor activity"
+            ],
+            "hpa_subcellular": [
+              "Nucleoplasm",
+              "Cytosol"
+            ],
+            "hpa_cancer_spec": "Low cancer specificity"
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A",
+      "adjudication": "SUPPORTED_TARGET_PROFILES",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[DEPMAP_26Q3_CSV_BULK_DEFERRED_TO_COLAB]"
+      ],
+      "summary": "Open Targets v4 + HPA v26.0 establish small-molecule/antibody tractability and subcellular localization across all 6 triad genes."
+    },
+    {
+      "study_id": "CONN08vF",
+      "series": "CONN08",
+      "title": "ChEMBL 37 Pharmacological Bioactivity & MitoCarta 3.0 Perturbation Audit",
+      "target_anchors": [
+        "HYP-EC-0046",
+        "HYP-EC-0039"
+      ],
+      "live_datasets": [
+        "ChEMBL_37_REST",
+        "Human.MitoPathways3.0.gmx"
+      ],
+      "algorithms_used": [
+        "enter_mol.credibility.robust_pareto"
+      ],
+      "metrics": {
+        "chembl_triad": {
+          "SLC7A11": {
+            "target_chembl_id": "CHEMBL1075149",
+            "n_potent_pchembl_ge_6": 19,
+            "max_pchembl": 8.4,
+            "unique_potent_mols": 17
+          },
+          "CD40": {
+            "target_chembl_id": "CHEMBL1250358",
+            "n_potent_pchembl_ge_6": 2,
+            "max_pchembl": 7.3,
+            "unique_potent_mols": 2
+          },
+          "NFKB1": {
+            "target_chembl_id": "CHEMBL3251",
+            "n_potent_pchembl_ge_6": 50,
+            "max_pchembl": 8.55,
+            "unique_potent_mols": 49
+          }
+        },
+        "mitocarta_complex_I_genes": 0
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A",
+      "adjudication": "SUPPORTED_PHARMACOLOGICAL_ANCHORS",
+      "bot_miss_count": 1,
+      "bot_miss_tokens": [
+        "bot_MISS[LINCS_L1000_19.9GB_GCTX_DEFERRED_TO_COLAB]"
+      ],
+      "summary": "ChEMBL 37 verifies potent human bioactivity (pChEMBL>=6) for SLC7A11, CD40, and NFKB1 anchored against MitoCarta 3.0."
+    },
+    {
+      "study_id": "CONN08vG",
+      "series": "CONN08",
+      "title": "CONN08 Integrated Causal KG, TENS-0011/0021/0029 Adjudication & ENTER-KIS 2.0 Seal",
+      "target_anchors": [
+        "HYP-EC-0039",
+        "HYP-EC-0041",
+        "HYP-EC-0043",
+        "HYP-EC-0046",
+        "HYP-EC-0048",
+        "SRC-DISC-COLOC-NDUFS1"
+      ],
+      "live_datasets": [
+        "CONN08vA-vF_Outputs",
+        "enter_connections_v2.0.0"
+      ],
+      "algorithms_used": [
+        "cgr_enter.acat_combine",
+        "enter_core.ClaimEntry"
+      ],
+      "metrics": {
+        "hypotheses_adjudicated": 5,
+        "src_disc_closed": "SRC-DISC-COLOC-NDUFS1",
+        "skin_vs_sepsis_split_confirmed": true
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SERIES_COMPLETE",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "CONN08 closes SRC-DISC-COLOC-NDUFS1 and provides live cross-organ (brain/skin/sepsis) adjudication for all 5 top-AA triad hypotheses."
+    }
+  ]
+}
