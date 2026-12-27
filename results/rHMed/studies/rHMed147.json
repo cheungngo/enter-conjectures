@@ -1,0 +1,158 @@
+{
+  "study_id": "rHMed147",
+  "wave": "W2_R2",
+  "grade": "S1_GOLD_A+",
+  "track": "O",
+  "track_name": "Rare-Variant Burden, LoF Intolerance & Mendelian Phenocopy Triangulation",
+  "title": "TCGA PanCancer Atlas Survival & Expression Audit of Herbal Immune-Checkpoint & Ferroptosis Modulators (`PDCD1`, `CD274`, `SLC7A11`, `GPX4`, `ACSL4`)",
+  "enter_conjectures_links": "109B; 110C; BRIDGE-007",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "ACSL4",
+    "CD274",
+    "GPX4",
+    "PDCD1",
+    "SLC7A11",
+    "BARD1",
+    "BRCA1"
+  ],
+  "primary_p_value": 7.91218416345805e-09,
+  "n_gtex_eqtl_rows": 1607,
+  "n_gtex_sqtl_rows": 116,
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_eff_rank": 1,
+    "enter_core_simes_p": 1.1620000000000009e-08,
+    "enter_core_deattenuated_r": "0.3186793457359019",
+    "enter_core_logo_polygenic_pass": true,
+    "enter_core_logo_top_driver": "GPX4",
+    "enter_core_gls_z": 0.0,
+    "enter_core_hyprcoloc_pp": "bot_MISS",
+    "enter_core_hyprcoloc_snps": 0,
+    "cgr_signflip_p": 0.9375,
+    "cgr_tost_equivalent": true,
+    "cgr_ci_low": -0.3655,
+    "cgr_ci_high": 0.6584,
+    "cgr_parallel_rank": 1,
+    "enter_cell_coverage": 1.0,
+    "enter_cell_cr2_beta": -0.0329,
+    "enter_cell_cr2_p": 0.73638,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.054,
+    "enter_spatial_bridge_status": "MATCHED_INDEPENDENT_PATHOLOGY",
+    "enter_coloc_mode": "CNS_vs_PERIPHERAL_EXACT_VARIANT",
+    "enter_coloc_n_shared_variants": 27,
+    "enter_coloc_pph4": 0.8879,
+    "enter_coloc_pph3": 0.1119,
+    "enter_coloc_prior_stability": "PRIOR_SENSITIVE",
+    "enter_coloc_gate": "pass",
+    "enter_coloc_eqtl_sqtl_shared_n": 50,
+    "enter_coloc_eqtl_sqtl_pph4": 0.8443,
+    "enter_mr_n_instruments": 27,
+    "enter_mr_mean_f": 21.71,
+    "enter_mr_pass_f10": true,
+    "enter_mr_primary_method": "ivw_plus_divw_ar",
+    "enter_mr_divw_beta": 0.9061,
+    "enter_mr_ar_p": 0.0,
+    "enter_mr_pleiotropy_min_null_budget": 0.3843,
+    "enter_mr_cochran_q_p": 0.0,
+    "enter_mr_wmedian_beta": 0.7808,
+    "enter_mr_egger_beta": 0.1595,
+    "enter_mr_beta": 0.8653,
+    "enter_mr_p": 5.540109265459642e-36,
+    "enter_mr_coloc_relationship": "coverage_limited",
+    "enter_twas_liji_meff": 5.0,
+    "enter_twas_sqtl_acat_p": 2.6537327318729925e-08,
+    "enter_twas_multitissue_z": 1.5925,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
+    "enter_ldsc_chr_domains": {
+      "ACSL4": "chrX:CHR_X_NON_PAR",
+      "CD274": "chr9:AUTOSOMAL",
+      "GPX4": "chr19:AUTOSOMAL",
+      "PDCD1": "chr2:AUTOSOMAL",
+      "SLC7A11": "chr4:AUTOSOMAL",
+      "BARD1": "chr2:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_ratio": 1.513,
+    "mean_cis_chi2": 22.549,
+    "enter_magma_acat_p": 5.934481628333543e-09,
+    "enter_magma_bh_sig_n": 60,
+    "enter_magma_witness_digest": "sha256:00826a4c1",
+    "enter_fmap_decision": "certified",
+    "enter_fmap_verified": true,
+    "enter_fmap_matrix_rank": 7,
+    "enter_prs_cond": 47.456,
+    "enter_prs_tv_bound": 0.2635,
+    "enter_prs_transfer_status": "CONDITIONAL_RELATIONSHIP_UNVERIFIED",
+    "mean_ot_score": 0.6656,
+    "gnomad_loeuf": {
+      "ACSL4": 0.3197949356917943,
+      "CD274": 0.47988349883170694,
+      "GPX4": 1.3821859880837477,
+      "PDCD1": 0.7191506693283767,
+      "SLC7A11": 0.8515285129438112,
+      "BARD1": 1.1522620659698466,
+      "BRCA1": 0.927589724465447
+    },
+    "alphafold_plddt": {
+      "ACSL4": 90.38,
+      "CD274": 88.25,
+      "PDCD1": 74.12,
+      "SLC7A11": 85.56,
+      "BARD1": 64.19,
+      "BRCA1": 41.59
+    },
+    "hpa_secretome": {
+      "PDCD1": "intracellular",
+      "SLC7A11": "intracellular"
+    },
+    "encode_ccres_100kb": {
+      "BARD1": 28,
+      "BRCA1": 30
+    },
+    "phylop100way_tss": {},
+    "circadian_clock_amplitude": {
+      "SLC7A11": 0.3749
+    },
+    "rmsk_retroelements": {
+      "PDCD1": {
+        "herv_ltr": 23,
+        "line1": 23,
+        "alu": 18
+      },
+      "SLC7A11": {
+        "herv_ltr": 15,
+        "line1": 37,
+        "alu": 29
+      }
+    },
+    "polyproline_stalling_per_1000aa": {
+      "SLC7A11": 1.996
+    },
+    "ahba_brain_gradient": {},
+    "string_v12_hub_degree": {
+      "GPX4": 6,
+      "PDCD1": 3,
+      "SLC7A11": 4
+    }
+  },
+  "unified_300_bh_q_value": 1.492864936501519e-08,
+  "global_bh_q_value": 1.492864936501519e-08
+}

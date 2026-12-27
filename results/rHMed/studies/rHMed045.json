@@ -1,12 +1,11 @@
 {
   "study_id": "rHMed045",
-  "revision": "R2",
+  "wave": "W1_R3",
   "grade": "S1_GOLD_A+",
   "track": "E",
   "track_name": "Pharmacovigilance (CAERS/FAERS), Herb\u2013Drug Interactions, Gut Microbiome & 6-BrTrp Axis",
   "title": "*Artemisia absinthium* (Thujone) vs. *Artemisia annua* (Artemisinin): `GABRA` Seizure Liability & Gut Dysbiosis Firewall",
-  "reddit_anchors": "`1q5wad1`: *Wormwood parasite cleansing causes SIBO/candida & neurotoxicity*",
-  "enter_conjectures_links": "`BRIDGE-004`, `BRIDGE-014`; Suites `102D`, `rDrugN004`",
+  "enter_conjectures_links": "`1q5wad1`: *Wormwood parasite cleansing causes SIBO/candida & neurotoxicity*",
   "execution_status": "LIVE_COMPLETED",
   "verdict": "K1_LIVE_GENOMIC_SUPPORT",
   "public_data_only": true,
@@ -28,136 +27,116 @@
   "genes_analyzed": [
     "CYP3A4",
     "CYP2D6",
-    "CYP2C9",
     "CYP2C19",
-    "CYP1A2",
+    "CYP2C9",
+    "ABCB1",
+    "NR1I2",
     "UGT1A1"
   ],
-  "herbs_analyzed": [
-    "st john's wort",
-    "kava",
-    "kratom"
-  ],
-  "phytochemicals_analyzed": [
-    "artemisinin"
-  ],
-  "primary_p_value": 3.2223837402546536e-05,
-  "n_gtex_eqtl_rows": 1113,
-  "n_gtex_sqtl_rows": 0,
-  "n_gtex_expressed_genes": 6,
-  "bot_miss_notes": [],
+  "primary_p_value": 2.8876136945640526e-05,
+  "n_gtex_eqtl_rows": 1501,
+  "n_gtex_sqtl_rows": 1012,
   "metrics": {
     "bar_increment": 0,
-    "enter_core_effective_rank": 2,
-    "enter_core_pareto_phytos": [
-      "artemisinin"
-    ],
-    "enter_core_deattenuated_r": 0.9143,
-    "cgr_signflip_p": 0.03125,
+    "enter_core_eff_rank": 2,
+    "enter_core_simes_p": 5.126152380952376e-05,
+    "enter_core_deattenuated_r": "0.8147847079958919",
+    "enter_core_logo_polygenic_pass": true,
+    "enter_core_logo_top_driver": "ABCB1",
+    "enter_core_gls_z": 0.0,
+    "enter_core_hyprcoloc_pp": "bot_MISS",
+    "enter_core_hyprcoloc_snps": 0,
+    "cgr_signflip_p": 0.09375,
     "cgr_tost_equivalent": false,
-    "cgr_donor_ci_low": -1.3386,
-    "cgr_donor_ci_high": -0.835,
-    "enter_cell_weighted_coverage": 1.0,
-    "enter_cell_paired_diff": 0.0,
-    "enter_cell_cr2_brain_beta": -0.4694,
+    "cgr_ci_low": -1.1774,
+    "cgr_ci_high": -0.0952,
+    "cgr_parallel_rank": 1,
+    "enter_cell_coverage": 1.0,
+    "enter_cell_cr2_beta": -0.1975,
+    "enter_cell_cr2_p": 0.42676,
     "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
-    "enter_spatial_perm_p": 0.14,
-    "enter_spatial_min_p_floor": 0.005,
-    "enter_coloc_nominal_pph4": 0.0,
-    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
-    "enter_mr_top_eqtl_f_stat": 73.51,
+    "enter_spatial_perm_p": 0.306,
+    "enter_spatial_bridge_status": "MATCHED_INDEPENDENT_PATHOLOGY",
+    "enter_coloc_mode": "CNS_vs_PERIPHERAL_EXACT_VARIANT",
+    "enter_coloc_n_shared_variants": 34,
+    "enter_coloc_pph4": 0.9622,
+    "enter_coloc_pph3": 0.0298,
+    "enter_coloc_prior_stability": "PRIOR_SENSITIVE",
+    "enter_coloc_gate": "pass",
+    "enter_coloc_eqtl_sqtl_shared_n": 60,
+    "enter_coloc_eqtl_sqtl_pph4": 0.9995,
+    "enter_mr_n_instruments": 34,
+    "enter_mr_mean_f": 18.02,
     "enter_mr_pass_f10": true,
-    "enter_twas_liji_meff": 2.0,
-    "enter_twas_eqtl_acat_p": null,
-    "n_gtex_sqtl_rows": 0,
+    "enter_mr_primary_method": "ivw_plus_divw_ar",
+    "enter_mr_divw_beta": 0.4673,
+    "enter_mr_ar_p": 0.0,
+    "enter_mr_pleiotropy_min_null_budget": 0.3146,
+    "enter_mr_cochran_q_p": 2e-05,
+    "enter_mr_wmedian_beta": 0.431,
+    "enter_mr_egger_beta": -0.144,
+    "enter_mr_beta": 0.4417,
+    "enter_mr_p": 5.476009636308189e-64,
+    "enter_mr_coloc_relationship": "coverage_limited",
+    "enter_twas_liji_meff": 3.0,
+    "enter_twas_sqtl_acat_p": 2.6633494878406036e-09,
+    "enter_twas_multitissue_z": 2.5099,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
     "enter_ldsc_chr_domains": {
       "CYP3A4": "chr7:AUTOSOMAL",
       "CYP2D6": "chr22:AUTOSOMAL",
-      "CYP2C9": "chr10:AUTOSOMAL",
       "CYP2C19": "chr10:AUTOSOMAL",
-      "CYP1A2": "chr15:AUTOSOMAL",
-      "UGT1A1": "chr2:AUTOSOMAL"
+      "CYP2C9": "chr10:AUTOSOMAL",
+      "ABCB1": "chr7:AUTOSOMAL",
+      "NR1I2": "chr3:AUTOSOMAL"
     },
-    "enter_ldsc_chi2_enrich_ratio": null,
-    "enter_magma_acat_p": 3.7076682520342796e-05,
-    "enter_magma_bh_sig_n": 40,
-    "enter_fmap_matrix_status": "passed",
-    "enter_fmap_decision": "Decision.CERTIFIED",
-    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
-    "enter_prs_stacking_cond": 670.07,
+    "enter_ldsc_chi2_ratio": 0.895,
+    "mean_cis_chi2": 16.753,
+    "enter_magma_acat_p": 2.943729964938191e-05,
+    "enter_magma_bh_sig_n": 60,
+    "enter_magma_witness_digest": "sha256:4a3ff599f",
+    "enter_fmap_decision": "certified",
+    "enter_fmap_verified": true,
+    "enter_fmap_matrix_rank": 7,
+    "enter_prs_cond": 469.985,
     "enter_prs_tv_bound": 0.5,
-    "open_targets": {
-      "CYP3A4": {
-        "top_score": 0.6089,
-        "n_diseases": 802,
-        "n_safety_liabilities": 18,
-        "top_disease": "HIV infectious disease"
-      },
-      "CYP2D6": {
-        "top_score": 0.5456,
-        "n_diseases": 595,
-        "n_safety_liabilities": 16,
-        "top_disease": "response to tramadol"
-      },
-      "CYP2C9": {
-        "top_score": 0.2521,
-        "n_diseases": 449,
-        "n_safety_liabilities": 14,
-        "top_disease": "response to anticoagulant"
-      },
-      "CYP2C19": {
-        "top_score": 0.4835,
-        "n_diseases": 536,
-        "n_safety_liabilities": 17,
-        "top_disease": "response to clopidogrel"
-      },
-      "CYP1A2": {
-        "top_score": 0.41,
-        "n_diseases": 570,
-        "n_safety_liabilities": 19,
-        "top_disease": "osteoarthritis"
-      },
-      "UGT1A1": {
-        "top_score": 0.842,
-        "n_diseases": 449,
-        "n_safety_liabilities": 9,
-        "top_disease": "Crigler-Najjar syndrome type 1"
-      }
+    "enter_prs_transfer_status": "CONDITIONAL_RELATIONSHIP_UNVERIFIED",
+    "mean_ot_score": 0.5004,
+    "gnomad_loeuf": {
+      "CYP3A4": 0.9685698435327982,
+      "CYP2D6": 1.4809840538374945,
+      "CYP2C19": 1.7936723070559686,
+      "CYP2C9": 1.614565168801593,
+      "ABCB1": 0.5935366398128773,
+      "NR1I2": 1.255593079548804,
+      "UGT1A1": 1.0867658625527121
     },
-    "mean_ot_genetic_score": 0.5237,
-    "pharmacovigilance_and_trials": {
-      "st john's wort": {
-        "caers_total": 41,
-        "caers_hosp": 10,
-        "caers_death": 2,
-        "faers_any_role": 975,
-        "faers_true_ps_rate": "bot_MISS",
-        "faers_bystander_inflation": "bot_MISS",
-        "ctgov_total_trials": 58,
-        "ctgov_results_rate": 0.2069
-      },
-      "kava": {
-        "caers_total": 67,
-        "caers_hosp": 27,
-        "caers_death": 6,
-        "faers_any_role": 129,
-        "faers_true_ps_rate": 0.25,
-        "faers_bystander_inflation": 3.876,
-        "ctgov_total_trials": 19,
-        "ctgov_results_rate": 0.1579
-      },
-      "kratom": {
-        "caers_total": 903,
-        "caers_hosp": 250,
-        "caers_death": 282,
-        "faers_any_role": 617,
-        "faers_true_ps_rate": "bot_MISS",
-        "faers_bystander_inflation": "bot_MISS",
-        "ctgov_total_trials": 15,
-        "ctgov_results_rate": 0.1333
-      }
+    "alphafold_plddt": {
+      "CYP3A4": 92.38,
+      "CYP2D6": 94.44,
+      "CYP2C19": 94.19,
+      "CYP2C9": 92.94,
+      "ABCB1": 84.56,
+      "NR1I2": 85.5,
+      "UGT1A1": 91.0
     },
-    "mitocarta3_overlap_genes": []
+    "hpa_secretome": {},
+    "encode_ccres_100kb": {},
+    "phylop100way_tss": {
+      "CYP3A4": -0.4907,
+      "CYP2D6": -0.2776,
+      "CYP2C19": -0.6909,
+      "UGT1A1": 0.319
+    },
+    "circadian_clock_amplitude": {
+      "CYP3A4": 0.0404,
+      "UGT1A1": 0.0512
+    },
+    "rmsk_retroelements": {},
+    "polyproline_stalling_per_1000aa": {},
+    "ahba_brain_gradient": {},
+    "string_v12_hub_degree": {}
   },
-  "global_bh_q_value": 3.6617997048348335e-05
+  "unified_300_bh_q_value": 3.104960961896831e-05,
+  "global_bh_q_value": 3.104960961896831e-05
 }

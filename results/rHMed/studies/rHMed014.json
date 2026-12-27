@@ -1,12 +1,11 @@
 {
   "study_id": "rHMed014",
-  "revision": "R2",
+  "wave": "W1_R3",
   "grade": "S1_GOLD_A+",
   "track": "B",
   "track_name": "Neuroplasticity, Cognition, Neurodegeneration & Plant ADEs",
   "title": "St. John's Wort (*Hypericum perforatum*) Hyperforin `TRPC6` Antidepressant Mechanism vs. `NR1I2` (PXR) `CYP3A4` Induction",
-  "reddit_anchors": "`1v85est`, `1klse9f`, `1xg0f2k`: SJW depression studies & drug interactions",
-  "enter_conjectures_links": "`BRIDGE-004`, `BRIDGE-010`; Suites `082A`, `102D`",
+  "enter_conjectures_links": "`1v85est`, `1klse9f`, `1xg0f2k`: SJW depression studies & drug interactions",
   "execution_status": "LIVE_COMPLETED",
   "verdict": "K1_LIVE_GENOMIC_SUPPORT",
   "public_data_only": true,
@@ -26,137 +25,124 @@
     "enter_twas"
   ],
   "genes_analyzed": [
-    "CYP3A4",
-    "TRPC6",
     "ABCB1",
+    "CYP3A4",
     "NR1I2",
-    "NAMPT",
-    "SARM1"
+    "TRPC6",
+    "BDNF",
+    "NTRK2",
+    "MAPT"
   ],
-  "herbs_analyzed": [
-    "lion's mane",
-    "reishi",
-    "ginkgo"
-  ],
-  "phytochemicals_analyzed": [
-    "hyperforin"
-  ],
-  "primary_p_value": 3.2223837402546536e-05,
-  "n_gtex_eqtl_rows": 846,
-  "n_gtex_sqtl_rows": 138,
-  "n_gtex_expressed_genes": 6,
-  "bot_miss_notes": [],
+  "primary_p_value": 5.622134620342964e-29,
+  "n_gtex_eqtl_rows": 1535,
+  "n_gtex_sqtl_rows": 393,
   "metrics": {
     "bar_increment": 0,
-    "enter_core_effective_rank": 1,
-    "enter_core_pareto_phytos": [],
-    "enter_core_deattenuated_r": 0.2166,
-    "cgr_signflip_p": 0.125,
+    "enter_core_eff_rank": 2,
+    "enter_core_simes_p": 6.969767999999968e-29,
+    "enter_core_deattenuated_r": "0.07915743370210265",
+    "enter_core_logo_polygenic_pass": true,
+    "enter_core_logo_top_driver": "ABCB1",
+    "enter_core_gls_z": 0.0,
+    "enter_core_hyprcoloc_pp": "bot_MISS",
+    "enter_core_hyprcoloc_snps": 0,
+    "cgr_signflip_p": 0.34375,
     "cgr_tost_equivalent": false,
-    "cgr_donor_ci_low": -1.409,
-    "cgr_donor_ci_high": -0.1562,
-    "enter_cell_weighted_coverage": 1.0,
-    "enter_cell_paired_diff": 0.0,
-    "enter_cell_cr2_brain_beta": -0.619,
+    "cgr_ci_low": -0.4594,
+    "cgr_ci_high": 2.0012,
+    "cgr_parallel_rank": 2,
+    "enter_cell_coverage": 1.0,
+    "enter_cell_cr2_beta": 0.7875,
+    "enter_cell_cr2_p": 0.0,
     "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
-    "enter_spatial_perm_p": 0.225,
-    "enter_spatial_min_p_floor": 0.005,
-    "enter_coloc_nominal_pph4": 0.0,
-    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
-    "enter_mr_top_eqtl_f_stat": 133.07,
+    "enter_spatial_perm_p": 0.012,
+    "enter_spatial_bridge_status": "MATCHED_INDEPENDENT_PATHOLOGY",
+    "enter_coloc_mode": "CNS_vs_PERIPHERAL_EXACT_VARIANT",
+    "enter_coloc_n_shared_variants": 34,
+    "enter_coloc_pph4": 0.9622,
+    "enter_coloc_pph3": 0.0298,
+    "enter_coloc_prior_stability": "PRIOR_SENSITIVE",
+    "enter_coloc_gate": "pass",
+    "enter_coloc_eqtl_sqtl_shared_n": 60,
+    "enter_coloc_eqtl_sqtl_pph4": 0.9995,
+    "enter_mr_n_instruments": 34,
+    "enter_mr_mean_f": 18.02,
     "enter_mr_pass_f10": true,
-    "enter_twas_liji_meff": 5.0,
-    "enter_twas_eqtl_acat_p": null,
-    "enter_twas_sqtl_acat_p": null,
-    "n_gtex_sqtl_rows": 138,
+    "enter_mr_primary_method": "ivw_plus_divw_ar",
+    "enter_mr_divw_beta": 0.4673,
+    "enter_mr_ar_p": 0.0,
+    "enter_mr_pleiotropy_min_null_budget": 0.3146,
+    "enter_mr_cochran_q_p": 2e-05,
+    "enter_mr_wmedian_beta": 0.431,
+    "enter_mr_egger_beta": -0.144,
+    "enter_mr_beta": 0.4417,
+    "enter_mr_p": 5.476009636308189e-64,
+    "enter_mr_coloc_relationship": "coverage_limited",
+    "enter_twas_liji_meff": 6.0,
+    "enter_twas_sqtl_acat_p": 6.46905844009313e-63,
+    "enter_twas_multitissue_z": 4.5622,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
     "enter_ldsc_chr_domains": {
-      "CYP3A4": "chr7:AUTOSOMAL",
-      "TRPC6": "chr11:AUTOSOMAL",
       "ABCB1": "chr7:AUTOSOMAL",
+      "CYP3A4": "chr7:AUTOSOMAL",
       "NR1I2": "chr3:AUTOSOMAL",
-      "NAMPT": "chr7:AUTOSOMAL",
-      "SARM1": "chr17:AUTOSOMAL"
+      "TRPC6": "chr11:AUTOSOMAL",
+      "BDNF": "chr11:AUTOSOMAL",
+      "NTRK2": "chr9:AUTOSOMAL"
     },
-    "enter_ldsc_chi2_enrich_ratio": null,
-    "enter_magma_acat_p": 3.7076682520342796e-05,
-    "enter_magma_bh_sig_n": 40,
-    "enter_fmap_matrix_status": "passed",
-    "enter_fmap_decision": "Decision.CERTIFIED",
-    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
-    "enter_prs_stacking_cond": 13.053,
-    "enter_prs_tv_bound": 0.2348,
-    "open_targets": {
-      "CYP3A4": {
-        "top_score": 0.6089,
-        "n_diseases": 802,
-        "n_safety_liabilities": 18,
-        "top_disease": "HIV infectious disease"
-      },
-      "TRPC6": {
-        "top_score": 0.8161,
-        "n_diseases": 541,
-        "n_safety_liabilities": 0,
-        "top_disease": "familial idiopathic steroid-resistant nephrotic syndrome"
-      },
-      "ABCB1": {
-        "top_score": 0.5466,
-        "n_diseases": 1350,
-        "n_safety_liabilities": 72,
-        "top_disease": "response to tramadol"
-      },
-      "NR1I2": {
-        "top_score": 0.2242,
-        "n_diseases": 436,
-        "n_safety_liabilities": 17,
-        "top_disease": "adolescent idiopathic scoliosis"
-      },
-      "NAMPT": {
-        "top_score": 0.322,
-        "n_diseases": 879,
-        "n_safety_liabilities": 0,
-        "top_disease": "neurodegenerative disease"
-      },
-      "SARM1": {
-        "top_score": 0.5283,
-        "n_diseases": 230,
-        "n_safety_liabilities": 0,
-        "top_disease": "hereditary folate malabsorption"
-      }
+    "enter_ldsc_chi2_ratio": 0.561,
+    "mean_cis_chi2": 28.469,
+    "enter_magma_acat_p": 5.844075219862965e-07,
+    "enter_magma_bh_sig_n": 60,
+    "enter_magma_witness_digest": "sha256:dab4bc900",
+    "enter_fmap_decision": "certified",
+    "enter_fmap_verified": true,
+    "enter_fmap_matrix_rank": 7,
+    "enter_prs_cond": 18.079,
+    "enter_prs_tv_bound": 0.267,
+    "enter_prs_transfer_status": "CONDITIONAL_RELATIONSHIP_UNVERIFIED",
+    "mean_ot_score": 0.6126,
+    "gnomad_loeuf": {
+      "ABCB1": 0.5935366398128773,
+      "CYP3A4": 0.9685698435327982,
+      "NR1I2": 1.255593079548804,
+      "TRPC6": 0.7593624940629972,
+      "BDNF": 0.24388533993122305,
+      "NTRK2": 0.21880834532009488,
+      "MAPT": 0.6663140018008595
     },
-    "mean_ot_genetic_score": 0.5077,
-    "pharmacovigilance_and_trials": {
-      "lion's mane": {
-        "caers_total": 28,
-        "caers_hosp": 11,
-        "caers_death": 1,
-        "faers_any_role": "bot_MISS",
-        "faers_true_ps_rate": "bot_MISS",
-        "faers_bystander_inflation": "bot_MISS",
-        "ctgov_total_trials": 12,
-        "ctgov_results_rate": 0.0
-      },
-      "reishi": {
-        "caers_total": 22,
-        "caers_hosp": 4,
-        "caers_death": 0,
-        "faers_any_role": "bot_MISS",
-        "faers_true_ps_rate": "bot_MISS",
-        "faers_bystander_inflation": "bot_MISS",
-        "ctgov_total_trials": 55,
-        "ctgov_results_rate": 0.0909
-      },
-      "ginkgo": {
-        "caers_total": 187,
-        "caers_hosp": 73,
-        "caers_death": 5,
-        "faers_any_role": 4320,
-        "faers_true_ps_rate": "bot_MISS",
-        "faers_bystander_inflation": "bot_MISS",
-        "ctgov_total_trials": 134,
-        "ctgov_results_rate": 0.06
-      }
+    "alphafold_plddt": {
+      "ABCB1": 84.56,
+      "CYP3A4": 92.38,
+      "NR1I2": 85.5,
+      "TRPC6": 76.69,
+      "BDNF": 71.0,
+      "NTRK2": 77.0,
+      "MAPT": 49.22
     },
-    "mitocarta3_overlap_genes": []
+    "hpa_secretome": {
+      "BDNF": "Secreted to blood"
+    },
+    "encode_ccres_100kb": {},
+    "phylop100way_tss": {
+      "CYP3A4": -0.4907,
+      "BDNF": 1.3214
+    },
+    "circadian_clock_amplitude": {
+      "CYP3A4": 0.0404,
+      "BDNF": 0.1876
+    },
+    "rmsk_retroelements": {},
+    "polyproline_stalling_per_1000aa": {
+      "BDNF": 0.0
+    },
+    "ahba_brain_gradient": {
+      "BDNF": 1.0622
+    },
+    "string_v12_hub_degree": {
+      "BDNF": 7
+    }
   },
-  "global_bh_q_value": 3.6617997048348335e-05
+  "unified_300_bh_q_value": 4.2166009652572234e-27,
+  "global_bh_q_value": 4.2166009652572234e-27
 }

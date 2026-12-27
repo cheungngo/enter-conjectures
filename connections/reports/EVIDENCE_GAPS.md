@@ -1,7 +1,7 @@
 # Evidence Gaps & Typed Missingness Report
 
-- **Studies with `bot_MISS` tokens:** 642
-- **Total `bot_MISS` tokens:** 1247
+- **Studies with `bot_MISS` tokens:** 655
+- **Total `bot_MISS` tokens:** 1289
 - **Zero-imputation count:** 0 (strictly prohibited by `KIS-02`)
 
 | Study ID | Suite | `bot_MISS` Count | Zero Imputed |
@@ -27,8 +27,11 @@
 | `rDrugN014` | `rDrugN` | 10 | `False` |
 | `CONN01vA` | `CONN01` | 9 | `False` |
 | `CONN06BvD` | `CONN06B` | 9 | `False` |
+| `EMOL01vT` | `EMOL01` | 9 | `False` |
 | `CONN02vF` | `CONN02` | 8 | `False` |
 | `REV002BvZ` | `REV002B` | 8 | `False` |
+| `EMOL01vA` | `EMOL01` | 8 | `False` |
+| `EMOL01vV` | `EMOL01` | 8 | `False` |
 | `111AvK` | `111A` | 7 | `False` |
 | `107BvC` | `107B` | 7 | `False` |
 | `107BvN` | `107B` | 7 | `False` |
@@ -61,6 +64,7 @@
 | `CONN03vB` | `CONN03` | 4 | `False` |
 | `CONN02BvC` | `CONN02B` | 4 | `False` |
 | `rDrugN002` | `rDrugN` | 4 | `False` |
+| `EMOL01vF` | `EMOL01` | 4 | `False` |
 | `109BvG` | `109B` | 3 | `False` |
 | `110CvB` | `110C` | 3 | `False` |
 | `110CvJ` | `110C` | 3 | `False` |
@@ -97,12 +101,8 @@
 | `REV001EvH` | `REV001E` | 3 | `False` |
 | `rDrugN003` | `rDrugN` | 3 | `False` |
 | `rOnc000` | `rOnc` | 3 | `False` |
+| `EMOL01vR` | `EMOL01` | 3 | `False` |
 | `108FvJ` | `108F` | 2 | `False` |
 | `108GvA` | `108G` | 2 | `False` |
 | `108GvO` | `108G` | 2 | `False` |
 | `083HvB` | `083H` | 2 | `False` |
-| `109AvA` | `109A` | 2 | `False` |
-| `109BvA` | `109B` | 2 | `False` |
-| `109BvB` | `109B` | 2 | `False` |
-| `109BvI` | `109B` | 2 | `False` |
-| `109CvP` | `109C` | 2 | `False` |

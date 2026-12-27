@@ -1,12 +1,11 @@
 {
   "study_id": "rHMed084",
-  "revision": "R2",
+  "wave": "W1_R3",
   "grade": "S1_GOLD_A+",
   "track": "I",
   "track_name": "Dermatology, Atopic Dermatitis (`103E`), AD\u2013AK\u2013cSCC Continuum (`109E`) & Wound Healing",
   "title": "Stinging Nettle (*Urtica dioica*) + Raw Honey Histamine (`HRH1`) & `NFKB1` Allergic-Inflammation Modulation",
-  "reddit_anchors": "`1rolzzv`, `1jdokf9`: *Stinging nettle and raw honey: a simple forest pairing*",
-  "enter_conjectures_links": "`BRIDGE-011`, `BRIDGE-003`; Suites `103E`, `CONN05B`",
+  "enter_conjectures_links": "`1rolzzv`, `1jdokf9`: *Stinging nettle and raw honey: a simple forest pairing*",
   "execution_status": "LIVE_COMPLETED",
   "verdict": "K1_LIVE_GENOMIC_SUPPORT",
   "public_data_only": true,
@@ -27,116 +26,125 @@
   ],
   "genes_analyzed": [
     "NFKB1",
-    "FOXRED2",
-    "TXNDC16",
-    "PDE4C",
-    "HDAC1",
-    "CCDC71L"
+    "FLG",
+    "IL4R",
+    "IL13",
+    "TSLP",
+    "STAT3",
+    "KRT14"
   ],
-  "herbs_analyzed": [
-    "nettle"
-  ],
-  "phytochemicals_analyzed": [
-    "quercetin"
-  ],
-  "primary_p_value": 7.275838639682225e-05,
-  "n_gtex_eqtl_rows": 1107,
-  "n_gtex_sqtl_rows": 150,
-  "n_gtex_expressed_genes": 5,
-  "bot_miss_notes": [],
+  "primary_p_value": 5.094524850505537e-05,
+  "n_gtex_eqtl_rows": 1531,
+  "n_gtex_sqtl_rows": 608,
   "metrics": {
     "bar_increment": 0,
-    "enter_core_effective_rank": 1,
-    "enter_core_pareto_phytos": [],
-    "enter_core_deattenuated_r": 0.6494,
-    "cgr_signflip_p": 0.1875,
+    "enter_core_eff_rank": 2,
+    "enter_core_simes_p": 0.00011428076190476188,
+    "enter_core_deattenuated_r": "0.39878540813660257",
+    "enter_core_logo_polygenic_pass": true,
+    "enter_core_logo_top_driver": "TSLP",
+    "enter_core_gls_z": 0.0,
+    "enter_core_hyprcoloc_pp": "bot_MISS",
+    "enter_core_hyprcoloc_snps": 0,
+    "cgr_signflip_p": 0.03125,
     "cgr_tost_equivalent": false,
-    "cgr_donor_ci_low": -1.4893,
-    "cgr_donor_ci_high": -0.0894,
-    "enter_cell_weighted_coverage": 0.8333,
-    "enter_cell_paired_diff": 0.0,
-    "enter_cell_cr2_brain_beta": -0.9858,
+    "cgr_ci_low": -1.2611,
+    "cgr_ci_high": -0.4128,
+    "cgr_parallel_rank": 2,
+    "enter_cell_coverage": 1.0,
+    "enter_cell_cr2_beta": -1.0883,
+    "enter_cell_cr2_p": 0.00056,
     "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
-    "enter_spatial_perm_p": 0.595,
-    "enter_spatial_min_p_floor": 0.005,
-    "enter_coloc_nominal_pph4": 0.0,
-    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
-    "enter_mr_top_eqtl_f_stat": 134.35,
+    "enter_spatial_perm_p": 0.789,
+    "enter_spatial_bridge_status": "MATCHED_INDEPENDENT_PATHOLOGY",
+    "enter_coloc_mode": "CNS_vs_PERIPHERAL_EXACT_VARIANT",
+    "enter_coloc_n_shared_variants": 60,
+    "enter_coloc_pph4": 0.9982,
+    "enter_coloc_pph3": 0.0018,
+    "enter_coloc_prior_stability": "PRIOR_SENSITIVE",
+    "enter_coloc_gate": "pass",
+    "enter_coloc_eqtl_sqtl_shared_n": 60,
+    "enter_coloc_eqtl_sqtl_pph4": 0.9696,
+    "enter_mr_n_instruments": 60,
+    "enter_mr_mean_f": 22.01,
     "enter_mr_pass_f10": true,
-    "enter_twas_liji_meff": 3.0,
-    "enter_twas_eqtl_acat_p": null,
-    "enter_twas_sqtl_acat_p": null,
-    "n_gtex_sqtl_rows": 150,
+    "enter_mr_primary_method": "ivw_plus_divw_ar",
+    "enter_mr_divw_beta": 0.4404,
+    "enter_mr_ar_p": 0.0,
+    "enter_mr_pleiotropy_min_null_budget": 0.5866,
+    "enter_mr_cochran_q_p": 0.0,
+    "enter_mr_wmedian_beta": 0.3337,
+    "enter_mr_egger_beta": 1.2933,
+    "enter_mr_beta": 0.4174,
+    "enter_mr_p": 1.4839549435013886e-73,
+    "enter_mr_coloc_relationship": "coverage_limited",
+    "enter_twas_liji_meff": 5.0,
+    "enter_twas_sqtl_acat_p": 7.932753922565695e-11,
+    "enter_twas_multitissue_z": -1.1782,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
     "enter_ldsc_chr_domains": {
       "NFKB1": "chr4:AUTOSOMAL",
-      "FOXRED2": "chr22:AUTOSOMAL",
-      "TXNDC16": "chr14:AUTOSOMAL",
-      "PDE4C": "chr19:AUTOSOMAL",
-      "HDAC1": "chr1:AUTOSOMAL",
-      "CCDC71L": "chr7:AUTOSOMAL"
+      "FLG": "chr1:AUTOSOMAL",
+      "IL4R": "chr16:AUTOSOMAL",
+      "IL13": "chr5:AUTOSOMAL",
+      "TSLP": "chr5:AUTOSOMAL",
+      "STAT3": "chr17:AUTOSOMAL"
     },
-    "enter_ldsc_chi2_enrich_ratio": null,
-    "enter_magma_acat_p": 7.341392686455173e-05,
-    "enter_magma_bh_sig_n": 40,
-    "enter_fmap_matrix_status": "passed",
-    "enter_fmap_decision": "Decision.CERTIFIED",
-    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
-    "enter_prs_stacking_cond": 56.331,
-    "enter_prs_tv_bound": 0.5,
-    "open_targets": {
+    "enter_ldsc_chi2_ratio": 0.986,
+    "mean_cis_chi2": 15.595,
+    "enter_magma_acat_p": 7.388283106340987e-05,
+    "enter_magma_bh_sig_n": 60,
+    "enter_magma_witness_digest": "sha256:e24a109ed",
+    "enter_fmap_decision": "certified",
+    "enter_fmap_verified": true,
+    "enter_fmap_matrix_rank": 7,
+    "enter_prs_cond": 105.351,
+    "enter_prs_tv_bound": 0.2977,
+    "enter_prs_transfer_status": "CONDITIONAL_RELATIONSHIP_UNVERIFIED",
+    "mean_ot_score": 0.7716,
+    "gnomad_loeuf": {
+      "NFKB1": 0.14948584454025313,
+      "FLG": 3.1507591000309985,
+      "IL4R": 0.6146853218068525,
+      "IL13": 1.4160538464572168,
+      "TSLP": 1.5664521476402535,
+      "STAT3": 0.11497649885837354,
+      "KRT14": 0.9152938671152147
+    },
+    "alphafold_plddt": {
+      "NFKB1": 73.19,
+      "FLG": 73.88,
+      "IL4R": 54.75,
+      "IL13": 85.62,
+      "TSLP": 79.06,
+      "STAT3": 84.88,
+      "KRT14": 73.25
+    },
+    "hpa_secretome": {
+      "NFKB1": "intracellular"
+    },
+    "encode_ccres_100kb": {
+      "NFKB1": 55
+    },
+    "phylop100way_tss": {},
+    "circadian_clock_amplitude": {
+      "NFKB1": 0.6679
+    },
+    "rmsk_retroelements": {
       "NFKB1": {
-        "top_score": 0.7373,
-        "n_diseases": 2820,
-        "n_safety_liabilities": 1,
-        "top_disease": "common variable immunodeficiency"
-      },
-      "FOXRED2": {
-        "top_score": 0.2734,
-        "n_diseases": 35,
-        "n_safety_liabilities": 0,
-        "top_disease": "Alzheimer disease"
-      },
-      "TXNDC16": {
-        "top_score": 0.0439,
-        "n_diseases": 53,
-        "n_safety_liabilities": 0,
-        "top_disease": "Obesity due to MC3R deficiency"
-      },
-      "PDE4C": {
-        "top_score": 0.2921,
-        "n_diseases": 67,
-        "n_safety_liabilities": 0,
-        "top_disease": "neurodegenerative disease"
-      },
-      "HDAC1": {
-        "top_score": 0.5732,
-        "n_diseases": 768,
-        "n_safety_liabilities": 5,
-        "top_disease": "neoplasm"
-      },
-      "CCDC71L": {
-        "top_score": 0.4992,
-        "n_diseases": 67,
-        "n_safety_liabilities": 0,
-        "top_disease": "neurodegenerative disease"
+        "herv_ltr": 15,
+        "line1": 36,
+        "alu": 18
       }
     },
-    "mean_ot_genetic_score": 0.4032,
-    "pharmacovigilance_and_trials": {
-      "nettle": {
-        "caers_total": 14,
-        "caers_hosp": 4,
-        "caers_death": 0,
-        "faers_any_role": "bot_MISS",
-        "faers_true_ps_rate": "bot_MISS",
-        "faers_bystander_inflation": "bot_MISS",
-        "ctgov_total_trials": 18,
-        "ctgov_results_rate": 0.0556
-      }
+    "polyproline_stalling_per_1000aa": {
+      "NFKB1": 0.0
     },
-    "mitocarta3_overlap_genes": [],
-    "anage_mammalia_n": 1029,
-    "anage_mammalia_median_max_longevity_yrs": 17.0
+    "ahba_brain_gradient": {},
+    "string_v12_hub_degree": {
+      "NFKB1": 14
+    }
   },
-  "global_bh_q_value": 7.424325142532883e-05
+  "unified_300_bh_q_value": 5.14598469748034e-05,
+  "global_bh_q_value": 5.14598469748034e-05
 }

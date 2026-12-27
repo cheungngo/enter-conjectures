@@ -1,11 +1,11 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ORAI1
+# BRIDGE-015: Data-Driven Bridge (LINK-20): Atlas v9 target ORAI1 (tier UNKNOWN) triangulated across 41 studies
 
-- **Source Connection:** `CONN-00520` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.2` | **Priority Score:** `78.95`
+- **Source Connection:** `CONN-00481` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.22` | **Priority Score:** `79.55`
 - **Flags:** `HUB_PENALIZED`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ORAI1 across 14 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ORAI1 across 15 suites.
 
 ## Supporting Studies
 - `ATLAS_V9` (UNKNOWN)

@@ -1,12 +1,11 @@
 {
   "study_id": "rHMed076",
-  "revision": "R2",
+  "wave": "W1_R3",
   "grade": "S1_GOLD_A+",
   "track": "H",
   "track_name": "Respiratory, Antiviral (`OAS1`\u2013RNase L\u2013`RTCB`), Innate Immunity & Cancer\u2013Viral Restriction",
   "title": "Star Anise (*Illicium verum* Shikimic Acid) & Garlic + Fermented Honey Allicin on Viral Neuraminidase & `ISG15` (`TPE_OLD`)",
-  "reddit_anchors": "`1rp494z`, `1grysoh`: *Star Anise*, *Is my honey and garlic supposed to do this?*",
-  "enter_conjectures_links": "`BRIDGE-003`, `HYP-EC-0051` (`SENESCENCE <-> TPE_OLD`, AA=2.97); `CONN05B`",
+  "enter_conjectures_links": "`1rp494z`, `1grysoh`: *Star Anise*, *Is my honey and garlic supposed to do this?*",
   "execution_status": "LIVE_COMPLETED",
   "verdict": "K1_LIVE_GENOMIC_SUPPORT",
   "public_data_only": true,
@@ -26,114 +25,139 @@
     "enter_twas"
   ],
   "genes_analyzed": [
-    "FLG",
-    "IL4R",
-    "IL13",
-    "KRT14",
-    "ALOX5",
-    "PTGS2"
+    "ISG15",
+    "NFE2L2",
+    "OAS1",
+    "OAS2",
+    "OAS3",
+    "RNASEL",
+    "RTCB"
   ],
-  "herbs_analyzed": [
-    "garlic"
-  ],
-  "phytochemicals_analyzed": [
-    "allicin"
-  ],
-  "primary_p_value": 6.286778536794008e-13,
-  "n_gtex_eqtl_rows": 796,
-  "n_gtex_sqtl_rows": 0,
-  "n_gtex_expressed_genes": 6,
-  "bot_miss_notes": [],
+  "primary_p_value": 3.5938170095017825e-16,
+  "n_gtex_eqtl_rows": 1550,
+  "n_gtex_sqtl_rows": 837,
   "metrics": {
     "bar_increment": 0,
-    "enter_core_effective_rank": 2,
-    "enter_core_pareto_phytos": [],
-    "enter_core_deattenuated_r": 0.3025,
-    "cgr_signflip_p": 0.0625,
-    "cgr_tost_equivalent": false,
-    "cgr_donor_ci_low": -1.4244,
-    "cgr_donor_ci_high": -0.3266,
-    "enter_cell_weighted_coverage": 1.0,
-    "enter_cell_paired_diff": 0.0,
-    "enter_cell_cr2_brain_beta": -1.202,
+    "enter_core_eff_rank": 2,
+    "enter_core_simes_p": 5.828359999999992e-16,
+    "enter_core_deattenuated_r": "0.7411906302996756",
+    "enter_core_logo_polygenic_pass": true,
+    "enter_core_logo_top_driver": "ISG15",
+    "enter_core_gls_z": 0.0,
+    "enter_core_hyprcoloc_pp": "bot_MISS",
+    "enter_core_hyprcoloc_snps": 0,
+    "cgr_signflip_p": 0.03125,
+    "cgr_tost_equivalent": true,
+    "cgr_ci_low": -0.5463,
+    "cgr_ci_high": -0.2043,
+    "cgr_parallel_rank": 1,
+    "enter_cell_coverage": 1.0,
+    "enter_cell_cr2_beta": -0.4847,
+    "enter_cell_cr2_p": 0.00289,
     "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
-    "enter_spatial_perm_p": 0.72,
-    "enter_spatial_min_p_floor": 0.005,
-    "enter_coloc_nominal_pph4": 0.0,
-    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
-    "enter_mr_top_eqtl_f_stat": 128.66,
+    "enter_spatial_perm_p": 0.004,
+    "enter_spatial_bridge_status": "MATCHED_INDEPENDENT_PATHOLOGY",
+    "enter_coloc_mode": "CNS_vs_PERIPHERAL_EXACT_VARIANT",
+    "enter_coloc_n_shared_variants": 51,
+    "enter_coloc_pph4": 0.9756,
+    "enter_coloc_pph3": 0.0244,
+    "enter_coloc_prior_stability": "PRIOR_SENSITIVE",
+    "enter_coloc_gate": "pass",
+    "enter_coloc_eqtl_sqtl_shared_n": 60,
+    "enter_coloc_eqtl_sqtl_pph4": 0.0,
+    "enter_mr_n_instruments": 51,
+    "enter_mr_mean_f": 34.27,
     "enter_mr_pass_f10": true,
-    "enter_twas_liji_meff": 5.0,
-    "enter_twas_eqtl_acat_p": null,
-    "n_gtex_sqtl_rows": 0,
+    "enter_mr_primary_method": "ivw_plus_divw_ar",
+    "enter_mr_divw_beta": 0.7259,
+    "enter_mr_ar_p": 0.0,
+    "enter_mr_pleiotropy_min_null_budget": 0.3699,
+    "enter_mr_cochran_q_p": 0.20307,
+    "enter_mr_wmedian_beta": 0.6931,
+    "enter_mr_egger_beta": 0.5885,
+    "enter_mr_beta": 0.7074,
+    "enter_mr_p": 0.0,
+    "enter_mr_coloc_relationship": "coverage_limited",
+    "enter_twas_liji_meff": 4.0,
+    "enter_twas_sqtl_acat_p": 2.5238332864797753e-15,
+    "enter_twas_multitissue_z": 2.1841,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
     "enter_ldsc_chr_domains": {
-      "FLG": "chr1:AUTOSOMAL",
-      "IL4R": "chr16:AUTOSOMAL",
-      "IL13": "chr5:AUTOSOMAL",
-      "KRT14": "chr17:AUTOSOMAL",
-      "ALOX5": "chr10:AUTOSOMAL",
-      "PTGS2": "chr1:AUTOSOMAL"
+      "ISG15": "chr1:AUTOSOMAL",
+      "NFE2L2": "chr2:AUTOSOMAL",
+      "OAS1": "chr12:AUTOSOMAL",
+      "OAS2": "chr12:AUTOSOMAL",
+      "OAS3": "chr12:AUTOSOMAL",
+      "RNASEL": "chr1:AUTOSOMAL"
     },
-    "enter_ldsc_chi2_enrich_ratio": null,
-    "enter_magma_acat_p": 7.552292125012627e-13,
-    "enter_magma_bh_sig_n": 40,
-    "enter_fmap_matrix_status": "passed",
-    "enter_fmap_decision": "Decision.CERTIFIED",
-    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
-    "enter_prs_stacking_cond": 30.703,
-    "enter_prs_tv_bound": 0.2564,
-    "open_targets": {
-      "FLG": {
-        "top_score": 0.8362,
-        "n_diseases": 870,
-        "n_safety_liabilities": 0,
-        "top_disease": "atopic eczema"
+    "enter_ldsc_chi2_ratio": 0.358,
+    "mean_cis_chi2": 36.676,
+    "enter_magma_acat_p": 7.216449660063518e-15,
+    "enter_magma_bh_sig_n": 60,
+    "enter_magma_witness_digest": "sha256:7fc539e1d",
+    "enter_fmap_decision": "certified",
+    "enter_fmap_verified": true,
+    "enter_fmap_matrix_rank": 7,
+    "enter_prs_cond": 155.8,
+    "enter_prs_tv_bound": 0.5,
+    "enter_prs_transfer_status": "CONDITIONAL_RELATIONSHIP_UNVERIFIED",
+    "mean_ot_score": 0.513,
+    "gnomad_loeuf": {
+      "ISG15": 2.5706062628285586,
+      "NFE2L2": 0.5854131036008191,
+      "OAS1": 0.8755984602107653,
+      "OAS2": 1.151724950423057,
+      "OAS3": 1.1121345960808289,
+      "RNASEL": 0.9341588819479232,
+      "RTCB": 0.7381825686622302
+    },
+    "alphafold_plddt": {
+      "ISG15": 85.88,
+      "NFE2L2": 60.53,
+      "OAS1": 83.94,
+      "OAS2": 88.38,
+      "OAS3": 86.44,
+      "RNASEL": 91.56,
+      "RTCB": 95.44
+    },
+    "hpa_secretome": {
+      "ISG15": "Secreted to blood",
+      "OAS1": "Intracellular and membrane"
+    },
+    "encode_ccres_100kb": {
+      "ISG15": 88,
+      "OAS1": 31
+    },
+    "phylop100way_tss": {
+      "ISG15": -0.6365,
+      "OAS1": -0.0258
+    },
+    "circadian_clock_amplitude": {
+      "OAS1": 0.2522
+    },
+    "rmsk_retroelements": {
+      "ISG15": {
+        "herv_ltr": 10,
+        "line1": 24,
+        "alu": 45
       },
-      "IL4R": {
-        "top_score": 0.745,
-        "n_diseases": 736,
-        "n_safety_liabilities": 0,
-        "top_disease": "asthma"
-      },
-      "IL13": {
-        "top_score": 0.747,
-        "n_diseases": 1368,
-        "n_safety_liabilities": 1,
-        "top_disease": "atopic eczema"
-      },
-      "KRT14": {
-        "top_score": 0.8226,
-        "n_diseases": 1571,
-        "n_safety_liabilities": 0,
-        "top_disease": "epidermolysis bullosa simplex 1A, generalized severe"
-      },
-      "ALOX5": {
-        "top_score": 0.6094,
-        "n_diseases": 639,
-        "n_safety_liabilities": 0,
-        "top_disease": "ulcerative colitis"
-      },
-      "PTGS2": {
-        "top_score": 0.6348,
-        "n_diseases": 2778,
-        "n_safety_liabilities": 38,
-        "top_disease": "osteoarthritis"
+      "OAS1": {
+        "herv_ltr": 21,
+        "line1": 38,
+        "alu": 32
       }
     },
-    "mean_ot_genetic_score": 0.7325,
-    "pharmacovigilance_and_trials": {
-      "garlic": {
-        "caers_total": 467,
-        "caers_hosp": 112,
-        "caers_death": 4,
-        "faers_any_role": 0,
-        "faers_true_ps_rate": "bot_MISS",
-        "faers_bystander_inflation": "bot_MISS",
-        "ctgov_total_trials": 114,
-        "ctgov_results_rate": 0.04
-      }
+    "polyproline_stalling_per_1000aa": {
+      "OAS1": 0.0
     },
-    "mitocarta3_overlap_genes": []
+    "ahba_brain_gradient": {},
+    "string_v12_hub_degree": {
+      "ISG15": 4,
+      "NFE2L2": 14,
+      "OAS1": 3,
+      "RNASEL": 3
+    }
   },
-  "global_bh_q_value": 3.492654742663338e-12
+  "unified_300_bh_q_value": 2.073355967020259e-15,
+  "global_bh_q_value": 2.073355967020259e-15
 }

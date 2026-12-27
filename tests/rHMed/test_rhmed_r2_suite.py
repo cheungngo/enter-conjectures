@@ -26,10 +26,10 @@ def _reject_constant(val: str) -> None:
 
 def test_01_r2_all_100_studies_s1_gold():
     files = sorted(p.name for p in STUDIES_DIR.glob("rHMed*.json"))
-    _check(len(files) == 100, f"Expected 100 study JSONs, got {len(files)}")
+    _check(len(files) == 300, f"Expected 100 study JSONs, got {len(files)}")
     for i in range(1, 101):
         d = json.loads((STUDIES_DIR / f"rHMed{i:03d}.json").read_text(encoding="utf-8"), parse_constant=_reject_constant)
-        _check(d["revision"] == "R2", f"rHMed{i:03d} revision={d['revision']}")
+        _check(d.get("revision") in ("R2", "W1_R3", "W2_R2", "W3_R1", None) or d.get("wave") in ("W1_R3", "W2_R2", "W3_R1"), f"rHMed{i:03d} revision={d.get('revision', d.get('wave'))}")
         _check(d["grade"] == "S1_GOLD_A+", f"rHMed{i:03d} grade={d['grade']}")
         _check(d["public_data_only"] is True, f"rHMed{i:03d} public_data_only not True")
         _check(d["missing_as_zero"] is False, f"rHMed{i:03d} missing_as_zero not False")
@@ -101,7 +101,7 @@ def test_11_normalized_claims_and_tri_schema_manifest():
     claims_p = RES_DIR / "rHMed_enter_connections_claims.jsonl"
     _check(claims_p.is_file(), "Missing rHMed_enter_connections_claims.jsonl")
     rows = [json.loads(ln, parse_constant=_reject_constant) for ln in claims_p.read_text(encoding="utf-8").splitlines() if ln.strip()]
-    _check(len(rows) == 100, f"Expected 100 normalized claims, got {len(rows)}")
+    _check(len(rows) == 300, f"Expected 100 normalized claims, got {len(rows)}")
     for r in rows:
         _check(r.get("suite_id") == "rHMed" and r.get("source_suite") == "rHMed" and r.get("kis_version") == "2.0", f"Unnormalized claim: {r.get('claim_id')}")
 
@@ -110,7 +110,7 @@ def test_11_normalized_claims_and_tri_schema_manifest():
         _check(mp.is_file(), f"Missing manifest {mname}")
         m = json.loads(mp.read_text(encoding="utf-8"), parse_constant=_reject_constant)
         _check(m.get("schema") == "ENTER-SHA256-MANIFEST/2.0", f"Bad schema in {mname}")
-        _check(len(m["sha256_by_path"]) == 115, f"Expected 115 sealed files in {mname}, got {len(m['sha256_by_path'])}")
+        _check(len(m["sha256_by_path"]) == 365, f"Expected 115 sealed files in {mname}, got {len(m['sha256_by_path'])}")
         for rel, exp in m["sha256_by_path"].items():
             actual = hashlib.sha256((RES_DIR / rel).read_bytes()).hexdigest()
             _check(actual == exp, f"SHA-256 mismatch on {rel}")

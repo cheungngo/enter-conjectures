@@ -1,0 +1,47 @@
+{
+  "wave2_10track_loto_cv": {
+    "benchmark": "Wave-2 Upgraded 10-Track LOTO-CV (Tracks K-T, rHMed101-200)",
+    "n_studies": 100,
+    "n_positive": 10,
+    "n_negative": 90,
+    "brier_score": 0.12548,
+    "auroc": 0.6989,
+    "ece_5bin": 0.07917
+  },
+  "unified_20track_loto_cv": {
+    "benchmark": "Unified 200-Study 20-Track LOTO-CV (Tracks A-T, rHMed001-200)",
+    "n_studies": 200,
+    "n_positive": 23,
+    "n_negative": 177,
+    "brier_score": 0.08999,
+    "auroc": 0.8443,
+    "ece_5bin": 0.03684
+  },
+  "bidirectional_2wave_lowo_cv": {
+    "benchmark": "Bidirectional 2-Wave LOWO-CV (Wave 1 <-> Wave 2, n=200)",
+    "n_studies": 200,
+    "n_positive": 23,
+    "n_negative": 177,
+    "brier_score": 0.07767,
+    "auroc": 0.8818,
+    "ece_5bin": 0.01891
+  },
+  "link19_cross_wave_prediction": {
+    "algorithm": "LINK-19 Two-Hop & Multi-Modal Hub Prediction (Wave-1 -> Wave-2 Core Effectors)",
+    "precision_at_5": 1.0,
+    "precision_at_10": 0.7,
+    "precision_at_20": 0.7,
+    "top_10_predicted_hubs": [
+      "NFKB1",
+      "ABAT",
+      "HMGCR",
+      "MAPT",
+      "NAMPT",
+      "ABCB1",
+      "NQO1",
+      "BIN1",
+      "APOE",
+      "ESR1"
+    ]
+  }
+}

@@ -1,12 +1,11 @@
 {
   "study_id": "rHMed007",
-  "revision": "R2",
+  "wave": "W1_R3",
   "grade": "S1_GOLD_A+",
   "track": "A",
   "track_name": "Nervines, Sleep, Anxiety & GABA\u2013Glutamate\u2013ER $\\text{Ca}^{2+}$ Homeostasis",
   "title": "Lavender (*Lavandula angustifolia*) Linalool & Hops (*Humulus lupulus*) Humulone Voltage-Gated $\\text{Ca}^{2+}$ (`CACNA1C`) & Circadian Genetics",
-  "reddit_anchors": "`1klse9f`, `1ovcclh`, `1x9309l`: Lavender harvest & hops night tea",
-  "enter_conjectures_links": "`BRIDGE-004`, `BRIDGE-009`; Suites `082A`, `102B`",
+  "enter_conjectures_links": "`1klse9f`, `1ovcclh`, `1x9309l`: Lavender harvest & hops night tea",
   "execution_status": "LIVE_COMPLETED",
   "verdict": "K1_LIVE_GENOMIC_SUPPORT",
   "public_data_only": true,
@@ -26,118 +25,124 @@
     "enter_twas"
   ],
   "genes_analyzed": [
-    "MTNR1A",
     "GABRA2",
+    "MTNR1A",
     "ABAT",
     "GABRA1",
-    "SLC12A5",
-    "ATP2A2"
+    "GABRB2",
+    "GRIN2A",
+    "SLC12A5"
   ],
-  "herbs_analyzed": [
-    "lavender"
-  ],
-  "phytochemicals_analyzed": [
-    "curcumin",
-    "ginkgolide B"
-  ],
-  "primary_p_value": 1.7950769972033555e-07,
-  "n_gtex_eqtl_rows": 1039,
-  "n_gtex_sqtl_rows": 300,
-  "n_gtex_expressed_genes": 6,
-  "bot_miss_notes": [],
+  "primary_p_value": 2.551312625742222e-07,
+  "n_gtex_eqtl_rows": 1289,
+  "n_gtex_sqtl_rows": 512,
   "metrics": {
     "bar_increment": 0,
-    "enter_core_effective_rank": 2,
-    "enter_core_pareto_phytos": [],
-    "enter_core_deattenuated_r": 0.3447,
-    "cgr_signflip_p": 0.21875,
+    "enter_core_eff_rank": 2,
+    "enter_core_simes_p": 3.37238222222222e-07,
+    "enter_core_deattenuated_r": "0.7114509045880785",
+    "enter_core_logo_polygenic_pass": true,
+    "enter_core_logo_top_driver": "GRIN2A",
+    "enter_core_gls_z": 0.0,
+    "enter_core_hyprcoloc_pp": "bot_MISS",
+    "enter_core_hyprcoloc_snps": 0,
+    "cgr_signflip_p": 0.015625,
     "cgr_tost_equivalent": false,
-    "cgr_donor_ci_low": -0.3167,
-    "cgr_donor_ci_high": 1.9702,
-    "enter_cell_weighted_coverage": 1.0,
-    "enter_cell_paired_diff": 0.0,
-    "enter_cell_cr2_brain_beta": 1.0349,
+    "cgr_ci_low": 1.1655,
+    "cgr_ci_high": 2.7303,
+    "cgr_parallel_rank": 1,
+    "enter_cell_coverage": 1.0,
+    "enter_cell_cr2_beta": 2.0634,
+    "enter_cell_cr2_p": 0.0,
     "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
-    "enter_spatial_perm_p": 0.225,
-    "enter_spatial_min_p_floor": 0.005,
-    "enter_coloc_nominal_pph4": 0.0,
-    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
-    "enter_mr_top_eqtl_f_stat": 56.55,
+    "enter_spatial_perm_p": 0.192,
+    "enter_spatial_bridge_status": "MATCHED_INDEPENDENT_PATHOLOGY",
+    "enter_coloc_mode": "CNS_vs_PERIPHERAL_EXACT_VARIANT",
+    "enter_coloc_n_shared_variants": 36,
+    "enter_coloc_pph4": 0.3376,
+    "enter_coloc_pph3": 0.6621,
+    "enter_coloc_prior_stability": "PRIOR_SENSITIVE",
+    "enter_coloc_gate": "fail",
+    "enter_coloc_eqtl_sqtl_shared_n": 60,
+    "enter_coloc_eqtl_sqtl_pph4": 0.1125,
+    "enter_mr_n_instruments": 36,
+    "enter_mr_mean_f": 23.43,
     "enter_mr_pass_f10": true,
-    "enter_twas_liji_meff": 4.0,
-    "enter_twas_eqtl_acat_p": null,
-    "enter_twas_sqtl_acat_p": null,
-    "n_gtex_sqtl_rows": 300,
+    "enter_mr_primary_method": "ivw_plus_divw_ar",
+    "enter_mr_divw_beta": 1.4174,
+    "enter_mr_ar_p": 0.0,
+    "enter_mr_pleiotropy_min_null_budget": 0.8143,
+    "enter_mr_cochran_q_p": 0.00043,
+    "enter_mr_wmedian_beta": 1.5152,
+    "enter_mr_egger_beta": 1.3774,
+    "enter_mr_beta": 1.3472,
+    "enter_mr_p": 1.6620817307063862e-132,
+    "enter_mr_coloc_relationship": "coverage_limited",
+    "enter_twas_liji_meff": 3.0,
+    "enter_twas_sqtl_acat_p": 4.6195463278746604e-45,
+    "enter_twas_multitissue_z": 1.9247,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
     "enter_ldsc_chr_domains": {
-      "MTNR1A": "chr4:AUTOSOMAL",
       "GABRA2": "chr4:AUTOSOMAL",
+      "MTNR1A": "chr4:AUTOSOMAL",
       "ABAT": "chr16:AUTOSOMAL",
       "GABRA1": "chr5:AUTOSOMAL",
-      "SLC12A5": "chr20:AUTOSOMAL",
-      "ATP2A2": "chr12:AUTOSOMAL"
+      "GABRB2": "chr5:AUTOSOMAL",
+      "GRIN2A": "chr16:AUTOSOMAL"
     },
-    "enter_ldsc_chi2_enrich_ratio": null,
-    "enter_magma_acat_p": 4.898220992144431e-07,
-    "enter_magma_bh_sig_n": 40,
-    "enter_fmap_matrix_status": "passed",
-    "enter_fmap_decision": "Decision.CERTIFIED",
-    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
-    "enter_prs_stacking_cond": 239.355,
-    "enter_prs_tv_bound": 0.3208,
-    "open_targets": {
-      "MTNR1A": {
-        "top_score": 0.6005,
-        "n_diseases": 587,
-        "n_safety_liabilities": 0,
-        "top_disease": "insomnia"
-      },
-      "GABRA2": {
-        "top_score": 0.6945,
-        "n_diseases": 496,
-        "n_safety_liabilities": 18,
-        "top_disease": "alcohol dependence"
-      },
-      "ABAT": {
-        "top_score": 0.7953,
-        "n_diseases": 318,
-        "n_safety_liabilities": 0,
-        "top_disease": "GABA aminotransaminase deficiency"
-      },
-      "GABRA1": {
-        "top_score": 0.7598,
-        "n_diseases": 1218,
-        "n_safety_liabilities": 28,
-        "top_disease": "developmental and epileptic encephalopathy, 19"
-      },
-      "SLC12A5": {
-        "top_score": 0.7055,
-        "n_diseases": 456,
-        "n_safety_liabilities": 0,
-        "top_disease": "malignant migrating partial seizures of infancy"
-      },
-      "ATP2A2": {
-        "top_score": 0.8233,
-        "n_diseases": 1366,
-        "n_safety_liabilities": 0,
-        "top_disease": "Darier disease"
-      }
+    "enter_ldsc_chi2_ratio": 0.992,
+    "mean_cis_chi2": 18.416,
+    "enter_magma_acat_p": 1.920380227615759e-07,
+    "enter_magma_bh_sig_n": 60,
+    "enter_magma_witness_digest": "sha256:15e41e4c6",
+    "enter_fmap_decision": "certified",
+    "enter_fmap_verified": true,
+    "enter_fmap_matrix_rank": 7,
+    "enter_prs_cond": 1432.049,
+    "enter_prs_tv_bound": 0.5,
+    "enter_prs_transfer_status": "CONDITIONAL_RELATIONSHIP_UNVERIFIED",
+    "mean_ot_score": 0.7388,
+    "gnomad_loeuf": {
+      "GABRA2": 0.49909295054729047,
+      "MTNR1A": 2.3959913824108696,
+      "ABAT": 0.892525125087546,
+      "GABRA1": 0.3211586413970552,
+      "GABRB2": 0.44406567207012937,
+      "GRIN2A": 0.277069250351326,
+      "SLC12A5": 0.21534526240173446
     },
-    "mean_ot_genetic_score": 0.7298,
-    "pharmacovigilance_and_trials": {
-      "lavender": {
-        "caers_total": 170,
-        "caers_hosp": 7,
-        "caers_death": 0,
-        "faers_any_role": 326,
-        "faers_true_ps_rate": 0.13,
-        "faers_bystander_inflation": 7.409,
-        "ctgov_total_trials": 264,
-        "ctgov_results_rate": 0.05
-      }
+    "alphafold_plddt": {
+      "GABRA2": 83.25,
+      "MTNR1A": 85.75,
+      "ABAT": 93.75,
+      "GABRA1": 81.69,
+      "GABRB2": 76.5,
+      "GRIN2A": 60.84,
+      "SLC12A5": 78.44
     },
-    "mitocarta3_overlap_genes": [
-      "ABAT"
-    ]
+    "hpa_secretome": {
+      "ABAT": "intracellular"
+    },
+    "encode_ccres_100kb": {
+      "ABAT": 39
+    },
+    "phylop100way_tss": {
+      "ABAT": 0.6394
+    },
+    "circadian_clock_amplitude": {
+      "ABAT": 0.2944
+    },
+    "rmsk_retroelements": {},
+    "polyproline_stalling_per_1000aa": {
+      "ABAT": 0.0
+    },
+    "ahba_brain_gradient": {
+      "ABAT": 0.4405
+    },
+    "string_v12_hub_degree": {
+      "ABAT": 1
+    }
   },
-  "global_bh_q_value": 3.4520711484679913e-07
+  "unified_300_bh_q_value": 3.411109092631893e-07,
+  "global_bh_q_value": 3.411109092631893e-07
 }

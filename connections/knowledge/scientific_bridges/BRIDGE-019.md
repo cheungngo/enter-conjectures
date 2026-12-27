@@ -1,18 +1,22 @@
-# BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene NUP93 converges across 5 suites (5 studies)
+# BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene UNC13A converges across 8 suites (9 studies)
 
-- **Source Connection:** `CONN-00036` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.62` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00055` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.75` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:NUP93 across 5 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:UNC13A across 8 suites.
 
 ## Supporting Studies
-- `ATLAS_V9` (UNKNOWN)
-- `CONN01vA` (CONN01)
-- `CONN05vD` (CONN05)
-- `rBH058` (rBH)
-- `rOnc025` (rOnc)
+- `110EvAA` (110E)
+- `110HvK` (110H)
+- `110HvT` (110H)
+- `CONN04BvA` (CONN04B)
+- `CONN04vB` (CONN04)
+- `rBH052` (rBH)
+- `rHMed019` (rHMed)
+- `rHerbs098` (rHerbs)
+- `rSup045` (rSup)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

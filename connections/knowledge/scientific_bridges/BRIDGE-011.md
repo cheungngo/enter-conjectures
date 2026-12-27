@@ -1,19 +1,19 @@
-# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene ESR1 converges across 4 suites (7 studies)
+# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene ESR2 converges across 4 suites (7 studies)
 
-- **Source Connection:** `CONN-00015` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.5` | **Priority Score:** `75.25`
+- **Source Connection:** `CONN-00017` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.75` | **Priority Score:** `70.75`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ESR1 across 4 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ESR2 across 4 suites.
 
 ## Supporting Studies
 - `111CvD` (111C)
 - `rHMed061` (rHMed)
-- `rHMed064` (rHMed)
-- `rHMed068` (rHMed)
+- `rHMed117` (rHMed)
+- `rHMed132` (rHMed)
+- `rHMed153` (rHMed)
 - `rHerbs051` (rHerbs)
-- `rHerbs056` (rHerbs)
 - `rNutr092` (rNutr)
 
 ## Alternative Explanations

@@ -1,11 +1,11 @@
-# BRIDGE-014: Data-Driven Bridge (LINK-20): Atlas v9 target ORAI1 (tier UNKNOWN) triangulated across 36 studies
+# BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene ORAI1 converges across 15 suites (41 studies)
 
-- **Source Connection:** `CONN-00475` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.2` | **Priority Score:** `79.55`
+- **Source Connection:** `CONN-00039` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.22` | **Priority Score:** `78.25`
 - **Flags:** `HUB_PENALIZED`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ORAI1 across 14 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ORAI1 across 15 suites.
 
 ## Supporting Studies
 - `ATLAS_V9` (UNKNOWN)

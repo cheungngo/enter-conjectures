@@ -1,12 +1,11 @@
 {
   "study_id": "rHMed088",
-  "revision": "R2",
+  "wave": "W1_R3",
   "grade": "S1_GOLD_A+",
   "track": "I",
   "track_name": "Dermatology, Atopic Dermatitis (`103E`), AD\u2013AK\u2013cSCC Continuum (`109E`) & Wound Healing",
   "title": "Winter Xerosis, Cheilitis & Skin Aging (`ODC1`/`LMNA`/`TPE_OLD`) Modulation by Botanical Lipid Emollients & Polyphenols",
-  "reddit_anchors": "`1kjfonh`, `1lxwm0q`: *Winter and dry lips*",
-  "enter_conjectures_links": "`BRIDGE-018`, `HYP-EC-0043` (`SIRT5 <-> LMNA`); Suites `108Ev`, `103E`",
+  "enter_conjectures_links": "`1kjfonh`, `1lxwm0q`: *Winter and dry lips*",
   "execution_status": "LIVE_COMPLETED",
   "verdict": "K1_LIVE_GENOMIC_SUPPORT",
   "public_data_only": true,
@@ -26,140 +25,131 @@
     "enter_twas"
   ],
   "genes_analyzed": [
+    "FLG",
     "LMNA",
     "ODC1",
-    "FLG",
     "SIRT5",
-    "FOXRED2",
-    "TXNDC16"
+    "IL4R",
+    "IL13",
+    "TSLP"
   ],
-  "herbs_analyzed": [
-    "ginseng",
-    "rhodiola",
-    "cordyceps"
-  ],
-  "phytochemicals_analyzed": [
-    "luteolin",
-    "hyperforin"
-  ],
-  "primary_p_value": 3.34558116131468e-14,
-  "n_gtex_eqtl_rows": 1343,
-  "n_gtex_sqtl_rows": 153,
-  "n_gtex_expressed_genes": 6,
-  "bot_miss_notes": [],
+  "primary_p_value": 6.035307788910709e-13,
+  "n_gtex_eqtl_rows": 1543,
+  "n_gtex_sqtl_rows": 753,
   "metrics": {
     "bar_increment": 0,
-    "enter_core_effective_rank": 2,
-    "enter_core_pareto_phytos": [],
-    "enter_core_deattenuated_r": 0.5093,
-    "cgr_signflip_p": 0.15625,
+    "enter_core_eff_rank": 2,
+    "enter_core_simes_p": 6.035312000000008e-13,
+    "enter_core_deattenuated_r": "0.27918765021758424",
+    "enter_core_logo_polygenic_pass": true,
+    "enter_core_logo_top_driver": "TSLP",
+    "enter_core_gls_z": 0.0,
+    "enter_core_hyprcoloc_pp": "bot_MISS",
+    "enter_core_hyprcoloc_snps": 0,
+    "cgr_signflip_p": 0.03125,
     "cgr_tost_equivalent": false,
-    "cgr_donor_ci_low": -1.6999,
-    "cgr_donor_ci_high": -0.0158,
-    "enter_cell_weighted_coverage": 1.0,
-    "enter_cell_paired_diff": 0.0,
-    "enter_cell_cr2_brain_beta": -0.9036,
+    "cgr_ci_low": -1.3474,
+    "cgr_ci_high": -0.2447,
+    "cgr_parallel_rank": 1,
+    "enter_cell_coverage": 1.0,
+    "enter_cell_cr2_beta": -0.8057,
+    "enter_cell_cr2_p": 2e-05,
     "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
-    "enter_spatial_perm_p": 0.18,
-    "enter_spatial_min_p_floor": 0.005,
-    "enter_coloc_nominal_pph4": 0.0,
-    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
-    "enter_mr_top_eqtl_f_stat": 218.42,
+    "enter_spatial_perm_p": 0.526,
+    "enter_spatial_bridge_status": "MATCHED_INDEPENDENT_PATHOLOGY",
+    "enter_coloc_mode": "CNS_vs_PERIPHERAL_EXACT_VARIANT",
+    "enter_coloc_n_shared_variants": 60,
+    "enter_coloc_pph4": 0.9942,
+    "enter_coloc_pph3": 0.0057,
+    "enter_coloc_prior_stability": "PRIOR_SENSITIVE",
+    "enter_coloc_gate": "pass",
+    "enter_coloc_eqtl_sqtl_shared_n": 60,
+    "enter_coloc_eqtl_sqtl_pph4": 0.9696,
+    "enter_mr_n_instruments": 60,
+    "enter_mr_mean_f": 18.61,
     "enter_mr_pass_f10": true,
-    "enter_twas_liji_meff": 4.0,
-    "enter_twas_eqtl_acat_p": null,
-    "enter_twas_sqtl_acat_p": null,
-    "n_gtex_sqtl_rows": 153,
+    "enter_mr_primary_method": "ivw_plus_divw_ar",
+    "enter_mr_divw_beta": 0.4757,
+    "enter_mr_ar_p": 0.0,
+    "enter_mr_pleiotropy_min_null_budget": 0.5224,
+    "enter_mr_cochran_q_p": 0.0,
+    "enter_mr_wmedian_beta": 0.3285,
+    "enter_mr_egger_beta": -3.5969,
+    "enter_mr_beta": 0.4476,
+    "enter_mr_p": 1.5413450346867656e-23,
+    "enter_mr_coloc_relationship": "coverage_limited",
+    "enter_twas_liji_meff": 6.0,
+    "enter_twas_sqtl_acat_p": 5.348969999998192e-31,
+    "enter_twas_multitissue_z": -2.7571,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
     "enter_ldsc_chr_domains": {
+      "FLG": "chr1:AUTOSOMAL",
       "LMNA": "chr1:AUTOSOMAL",
       "ODC1": "chr2:AUTOSOMAL",
-      "FLG": "chr1:AUTOSOMAL",
       "SIRT5": "chr6:AUTOSOMAL",
-      "FOXRED2": "chr22:AUTOSOMAL",
-      "TXNDC16": "chr14:AUTOSOMAL"
+      "IL4R": "chr16:AUTOSOMAL",
+      "IL13": "chr5:AUTOSOMAL"
     },
-    "enter_ldsc_chi2_enrich_ratio": null,
-    "enter_magma_acat_p": 2.6700863742235015e-14,
-    "enter_magma_bh_sig_n": 40,
-    "enter_fmap_matrix_status": "passed",
-    "enter_fmap_decision": "Decision.CERTIFIED",
-    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
-    "enter_prs_stacking_cond": 90.295,
-    "enter_prs_tv_bound": 0.4245,
-    "open_targets": {
-      "LMNA": {
-        "top_score": 0.8586,
-        "n_diseases": 5423,
-        "n_safety_liabilities": 0,
-        "top_disease": "dilated cardiomyopathy"
-      },
-      "ODC1": {
-        "top_score": 0.7395,
-        "n_diseases": 506,
-        "n_safety_liabilities": 0,
-        "top_disease": "neurodevelopmental disorder with alopecia and brain abnormalities"
-      },
-      "FLG": {
-        "top_score": 0.8362,
-        "n_diseases": 870,
-        "n_safety_liabilities": 0,
-        "top_disease": "atopic eczema"
-      },
-      "SIRT5": {
-        "top_score": 0.1968,
-        "n_diseases": 473,
-        "n_safety_liabilities": 0,
-        "top_disease": "sleep apnea syndrome"
-      },
-      "FOXRED2": {
-        "top_score": 0.2734,
-        "n_diseases": 35,
-        "n_safety_liabilities": 0,
-        "top_disease": "Alzheimer disease"
-      },
-      "TXNDC16": {
-        "top_score": 0.0439,
-        "n_diseases": 53,
-        "n_safety_liabilities": 0,
-        "top_disease": "Obesity due to MC3R deficiency"
-      }
+    "enter_ldsc_chi2_ratio": 0.977,
+    "mean_cis_chi2": 24.827,
+    "enter_magma_acat_p": 7.552292125012627e-13,
+    "enter_magma_bh_sig_n": 60,
+    "enter_magma_witness_digest": "sha256:c88f95885",
+    "enter_fmap_decision": "certified",
+    "enter_fmap_verified": true,
+    "enter_fmap_matrix_rank": 7,
+    "enter_prs_cond": 29.155,
+    "enter_prs_tv_bound": 0.2455,
+    "enter_prs_transfer_status": "CONDITIONAL_RELATIONSHIP_UNVERIFIED",
+    "mean_ot_score": 0.6942,
+    "gnomad_loeuf": {
+      "FLG": 3.1507591000309985,
+      "LMNA": 0.4129139916756422,
+      "ODC1": 0.6438933980782254,
+      "SIRT5": 0.9010017846277929,
+      "IL4R": 0.6146853218068525,
+      "IL13": 1.4160538464572168,
+      "TSLP": 1.5664521476402535
     },
-    "mean_ot_genetic_score": 0.4914,
-    "pharmacovigilance_and_trials": {
-      "ginseng": {
-        "caers_total": 206,
-        "caers_hosp": 62,
-        "caers_death": 2,
-        "faers_any_role": 0,
-        "faers_true_ps_rate": "bot_MISS",
-        "faers_bystander_inflation": "bot_MISS",
-        "ctgov_total_trials": 228,
-        "ctgov_results_rate": 0.1
-      },
-      "rhodiola": {
-        "caers_total": 65,
-        "caers_hosp": 19,
-        "caers_death": 2,
-        "faers_any_role": 191,
-        "faers_true_ps_rate": "bot_MISS",
-        "faers_bystander_inflation": "bot_MISS",
-        "ctgov_total_trials": 44,
-        "ctgov_results_rate": 0.0455
-      },
-      "cordyceps": {
-        "caers_total": 38,
-        "caers_hosp": 15,
-        "caers_death": 0,
-        "faers_any_role": "bot_MISS",
-        "faers_true_ps_rate": "bot_MISS",
-        "faers_bystander_inflation": "bot_MISS",
-        "ctgov_total_trials": 36,
-        "ctgov_results_rate": 0.0
-      }
+    "alphafold_plddt": {
+      "FLG": 73.88,
+      "LMNA": 76.38,
+      "ODC1": 88.0,
+      "SIRT5": 89.81,
+      "IL4R": 54.75,
+      "IL13": 85.62,
+      "TSLP": 79.06
     },
-    "mitocarta3_overlap_genes": [
-      "SIRT5"
-    ]
+    "hpa_secretome": {
+      "LMNA": "intracellular",
+      "ODC1": "intracellular",
+      "SIRT5": "intracellular"
+    },
+    "encode_ccres_100kb": {
+      "LMNA": 126
+    },
+    "phylop100way_tss": {
+      "LMNA": 0.976,
+      "SIRT5": -0.28
+    },
+    "circadian_clock_amplitude": {
+      "ODC1": 0.4118,
+      "SIRT5": 0.3846
+    },
+    "rmsk_retroelements": {},
+    "polyproline_stalling_per_1000aa": {
+      "LMNA": 0.0,
+      "ODC1": 0.0
+    },
+    "ahba_brain_gradient": {
+      "SIRT5": 0.6234
+    },
+    "string_v12_hub_degree": {
+      "LMNA": 3,
+      "ODC1": 3,
+      "SIRT5": 7
+    }
   },
-  "global_bh_q_value": 2.389700829510486e-13
+  "unified_300_bh_q_value": 2.446746400909747e-12,
+  "global_bh_q_value": 2.446746400909747e-12
 }

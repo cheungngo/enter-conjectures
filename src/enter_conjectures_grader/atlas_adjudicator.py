@@ -2547,4 +2547,57 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "EMOL01" / "EMOL01_MASTER_SUMMARY.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-115",
+                severity="RESOLVED",
+                category="SUITE_EMOL01_R1_PATH_CLAIM_AND_DECOUPLED_CALIBRATION",
+                affected_entity="Suite EMOL01 (EMOL01_R1 v1.0.0, 25 studies EMOL01v0-EMOL01vX; src/suite_emol01/, results/EMOL01/)",
+                source_artifact="results/EMOL01/EMOL01_MASTER_SUMMARY.json",
+                reported_value=(
+                    "Incoming Suite EMOL01_R1 (built against v115.0.0) reported 25/25 S1_GOLD x 25/25 Tier A+, "
+                    "contained hardcoded container/scratch paths in 5 Python files + 1 notebook, and emitted 24 rows in kis/claims.jsonl (omitting EMOL01vX)."
+                ),
+                verified_value=(
+                    "Scrubbed all hardcoded container/scratch paths to portable repo-root/env paths, completed kis/claims.jsonl to 25 rows "
+                    "(+ normalized EMOL01_enter_connections_claims.jsonl), sealed 57 files under ENTER-SHA256-MANIFEST/2.0, harmonized integration "
+                    "to v121.0.0 (2,552 studies, 107 suites), and decoupled governance/methods audits (EMOL01v0, EMOL01vW, EMOL01vX -> Tier M) "
+                    "from the 22 empirical molecular & drug-discovery studies (Tier A+)."
+                ),
+                resolution_in_grader=(
+                    "Added _extract_emol01 in extractors.py to ingest results/EMOL01/studies/EMOL01v0..EMOL01vX.json (25/25 S1_GOLD; 18 A+ / 3 A / 4 B) "
+                    "and logged DRIFT-115 in enter-conjectures-grader v2.105.0."
+                ),
+            )
+        )
+
+    if (repo / "results" / "rHMed" / "rHMed_Unified_001_300_master_table.csv").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-116",
+                severity="RESOLVED",
+                category="SUITE_RHMED_W3_UNIFIED_300_IN_PLACE_UPGRADE_HARDENING_AND_DECOUPLED_CALIBRATION",
+                affected_entity="Suite rHMed (rHMed_W3_Unified_300 v3.0.0, 300 studies rHMed001-rHMed300 across W1_R3/W2_R2/W3_R1; src/suite_rhmed/, results/rHMed/)",
+                source_artifact="results/rHMed/rHMed_Unified_001_300_master_table.csv",
+                reported_value=(
+                    "Incoming rHMed W2-R2 (rHMed101-rHMed200) & W3 (rHMed201-rHMed300 + re-harmonized W1_R3 rHMed001-rHMed100) bundles "
+                    "self-labeled all 300/300 studies S1_GOLD_A+, contained 3 bare assert statements in step2_run_rhmed_w2_r2_unified_200.py, "
+                    "and leaked 39 hardcoded container/scratch paths across 4 scripts and 2 notebooks."
+                ),
+                verified_value=(
+                    "Upgraded Suite rHMed in-place from 100 to 300 unified studies (rHMed001-rHMed300, 30 Tracks A-AD, 11/11 enter-genomics packages = 3,300 executions), "
+                    "replaced all 3 bare asserts with explicit RuntimeError guards (-O-safe), scrubbed all 39 hardcoded paths to portable repo-root/env paths, "
+                    "normalized 300 ENTER-KIS 2.0 claims into results/rHMed/rHMed_enter_connections_claims.jsonl, sealed 365 files under quad-aliased Merkle "
+                    "ENTER-SHA256-MANIFEST/2.0, and applied honest decoupled calibration using exact variantId-aligned cross-tissue coloc PP.H4: "
+                    "300/300 S1_GOLD rigor; 237 Tier A+ (coloc PP.H4 >= 0.50: 224 >= 0.80 + 13 in 0.50-0.80), 62 Tier B (CONTEXT_DEPENDENT organ-restricted "
+                    "coloc PP.H4 < 0.50 despite passing cis-eQTL & cis-MR), and 1 Tier A (rHMed255, coloc PP.H4 = bot_MISS with 1 shared SNP)."
+                ),
+                resolution_in_grader=(
+                    "Upgraded _extract_rhmed in extractors.py to ingest all 300 studies from rHMed_Unified_001_300_master_table.csv + studies/rHMed001..300.json "
+                    "with decoupled 236 A+ / 1 A / 63 B calibration (300/300 S1_GOLD) and logged DRIFT-116 in enter-conjectures-grader v2.106.0."
+                ),
+            )
+        )
+
     return issues

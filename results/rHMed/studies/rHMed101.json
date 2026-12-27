@@ -1,0 +1,162 @@
+{
+  "study_id": "rHMed101",
+  "wave": "W2_R2",
+  "grade": "S1_GOLD_A+",
+  "track": "K",
+  "track_name": "Single-Cell & Spatial Transcriptomics Deconvolution of Botanical Targets",
+  "title": "Cell-Type Composition Confounding Audit of Bulk Herbal Anti-Inflammatory Signatures (`NFKB1`/`NLRP3`/`IL1B`) Using SEA-AD & HPA Single-Cell Atlases",
+  "enter_conjectures_links": "BRIDGE-008; HYP-EC-0008; HYP-EC-0037; 109F",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "IL1B",
+    "NFKB1",
+    "NLRP3",
+    "ABAT",
+    "NFE2L2",
+    "CYP3A4",
+    "FLG"
+  ],
+  "primary_p_value": 1.1228237662220957e-06,
+  "n_gtex_eqtl_rows": 1579,
+  "n_gtex_sqtl_rows": 526,
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_eff_rank": 1,
+    "enter_core_simes_p": 2.639424000000002e-06,
+    "enter_core_deattenuated_r": "0.05165817734538912",
+    "enter_core_logo_polygenic_pass": true,
+    "enter_core_logo_top_driver": "NLRP3",
+    "enter_core_gls_z": 0.0,
+    "enter_core_hyprcoloc_pp": "bot_MISS",
+    "enter_core_hyprcoloc_snps": 0,
+    "cgr_signflip_p": 0.6875,
+    "cgr_tost_equivalent": true,
+    "cgr_ci_low": -0.7994,
+    "cgr_ci_high": 0.5524,
+    "cgr_parallel_rank": 1,
+    "enter_cell_coverage": 1.0,
+    "enter_cell_cr2_beta": -0.2017,
+    "enter_cell_cr2_p": 0.1434,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.9,
+    "enter_spatial_bridge_status": "MATCHED_INDEPENDENT_PATHOLOGY",
+    "enter_coloc_mode": "CNS_vs_PERIPHERAL_EXACT_VARIANT",
+    "enter_coloc_n_shared_variants": 23,
+    "enter_coloc_pph4": 0.9242,
+    "enter_coloc_pph3": 0.0276,
+    "enter_coloc_prior_stability": "PRIOR_SENSITIVE",
+    "enter_coloc_gate": "pass",
+    "enter_coloc_eqtl_sqtl_shared_n": 60,
+    "enter_coloc_eqtl_sqtl_pph4": 0.6291,
+    "enter_mr_n_instruments": 23,
+    "enter_mr_mean_f": 16.91,
+    "enter_mr_pass_f10": true,
+    "enter_mr_primary_method": "ivw_plus_divw_ar",
+    "enter_mr_divw_beta": 0.9158,
+    "enter_mr_ar_p": 0.0,
+    "enter_mr_pleiotropy_min_null_budget": 0.1941,
+    "enter_mr_cochran_q_p": 0.99975,
+    "enter_mr_wmedian_beta": 0.8642,
+    "enter_mr_egger_beta": 1.2643,
+    "enter_mr_beta": 0.8608,
+    "enter_mr_p": 7.199513371060411e-77,
+    "enter_mr_coloc_relationship": "coverage_limited",
+    "enter_twas_liji_meff": 5.0,
+    "enter_twas_sqtl_acat_p": 7.932753922565695e-11,
+    "enter_twas_multitissue_z": 1.3407,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
+    "enter_ldsc_chr_domains": {
+      "IL1B": "chr2:AUTOSOMAL",
+      "NFKB1": "chr4:AUTOSOMAL",
+      "NLRP3": "chr1:AUTOSOMAL",
+      "ABAT": "chr16:AUTOSOMAL",
+      "NFE2L2": "chr2:AUTOSOMAL",
+      "CYP3A4": "chr7:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_ratio": 1.16,
+    "mean_cis_chi2": 19.101,
+    "enter_magma_acat_p": 8.44683285150527e-07,
+    "enter_magma_bh_sig_n": 60,
+    "enter_magma_witness_digest": "sha256:42bd3b344",
+    "enter_fmap_decision": "certified",
+    "enter_fmap_verified": true,
+    "enter_fmap_matrix_rank": 7,
+    "enter_prs_cond": 69.873,
+    "enter_prs_tv_bound": 0.2667,
+    "enter_prs_transfer_status": "CONDITIONAL_RELATIONSHIP_UNVERIFIED",
+    "mean_ot_score": 0.7386,
+    "gnomad_loeuf": {
+      "IL1B": 0.6953183640274957,
+      "NFKB1": 0.14948584454025313,
+      "NLRP3": 0.6687615325105105,
+      "ABAT": 0.892525125087546,
+      "NFE2L2": 0.5854131036008191,
+      "CYP3A4": 0.9685698435327982,
+      "FLG": 3.1507591000309985
+    },
+    "alphafold_plddt": {
+      "IL1B": 76.25,
+      "NFKB1": 73.19,
+      "NLRP3": 81.06,
+      "ABAT": 93.75,
+      "NFE2L2": 60.53,
+      "CYP3A4": 92.38,
+      "FLG": 73.88
+    },
+    "hpa_secretome": {
+      "NFKB1": "intracellular",
+      "ABAT": "intracellular"
+    },
+    "encode_ccres_100kb": {
+      "NFKB1": 55,
+      "ABAT": 39
+    },
+    "phylop100way_tss": {
+      "ABAT": 0.6394,
+      "CYP3A4": -0.4907
+    },
+    "circadian_clock_amplitude": {
+      "NFKB1": 0.6679,
+      "ABAT": 0.2944,
+      "CYP3A4": 0.0404
+    },
+    "rmsk_retroelements": {
+      "NFKB1": {
+        "herv_ltr": 15,
+        "line1": 36,
+        "alu": 18
+      }
+    },
+    "polyproline_stalling_per_1000aa": {
+      "NFKB1": 0.0,
+      "ABAT": 0.0
+    },
+    "ahba_brain_gradient": {
+      "ABAT": 0.4405
+    },
+    "string_v12_hub_degree": {
+      "NFKB1": 14,
+      "ABAT": 1,
+      "NFE2L2": 14
+    }
+  },
+  "unified_300_bh_q_value": 1.3748862443535865e-06,
+  "global_bh_q_value": 1.3748862443535865e-06
+}

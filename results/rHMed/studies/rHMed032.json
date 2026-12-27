@@ -1,12 +1,11 @@
 {
   "study_id": "rHMed032",
-  "revision": "R2",
+  "wave": "W1_R3",
   "grade": "S1_GOLD_A+",
   "track": "D",
   "track_name": "Systemic Inflammation, `NFKB1`, Autoimmunity, Pain & Hepatotoxicity (`SLC7A11`)",
   "title": "Ginger (*Zingiber officinale*) 6-Gingerol/6-Shogaol & Willow Bark Salicin `PTGS2`/`TRPV1` Causal MR in Osteoarthritis & Migraine",
-  "reddit_anchors": "`1r8rz6g`, `1q1b0rk`, `1ps888i`: Ginger, willow bark, migraines, joint pain",
-  "enter_conjectures_links": "`BRIDGE-009`, `BRIDGE-003`; Suites `074D`, `103E`",
+  "enter_conjectures_links": "`1r8rz6g`, `1q1b0rk`, `1ps888i`: Ginger, willow bark, migraines, joint pain",
   "execution_status": "LIVE_COMPLETED",
   "verdict": "K1_LIVE_GENOMIC_SUPPORT",
   "public_data_only": true,
@@ -27,114 +26,140 @@
   ],
   "genes_analyzed": [
     "ALOX5",
-    "TRPV1",
     "PTGS2",
+    "TRPV1",
     "NFKB1",
-    "NLRP3",
-    "IL1RL1"
+    "IL6",
+    "TNF",
+    "SLC7A11"
   ],
-  "herbs_analyzed": [
-    "ginger"
-  ],
-  "phytochemicals_analyzed": [
-    "gingerol"
-  ],
-  "primary_p_value": 6.835675107924359e-10,
-  "n_gtex_eqtl_rows": 1228,
-  "n_gtex_sqtl_rows": 150,
-  "n_gtex_expressed_genes": 6,
-  "bot_miss_notes": [],
+  "primary_p_value": 1.370430454780843e-10,
+  "n_gtex_eqtl_rows": 1195,
+  "n_gtex_sqtl_rows": 551,
   "metrics": {
     "bar_increment": 0,
-    "enter_core_effective_rank": 1,
-    "enter_core_pareto_phytos": [],
-    "enter_core_deattenuated_r": 0.4517,
-    "cgr_signflip_p": 0.03125,
+    "enter_core_eff_rank": 1,
+    "enter_core_simes_p": 2.934586666666665e-10,
+    "enter_core_deattenuated_r": "0.2352183635205478",
+    "enter_core_logo_polygenic_pass": true,
+    "enter_core_logo_top_driver": "NFKB1",
+    "enter_core_gls_z": 0.0,
+    "enter_core_hyprcoloc_pp": "bot_MISS",
+    "enter_core_hyprcoloc_snps": 0,
+    "cgr_signflip_p": 0.46875,
     "cgr_tost_equivalent": false,
-    "cgr_donor_ci_low": -1.1692,
-    "cgr_donor_ci_high": -0.4706,
-    "enter_cell_weighted_coverage": 1.0,
-    "enter_cell_paired_diff": 0.0,
-    "enter_cell_cr2_brain_beta": -1.0247,
+    "cgr_ci_low": -0.8429,
+    "cgr_ci_high": 0.4103,
+    "cgr_parallel_rank": 1,
+    "enter_cell_coverage": 1.0,
+    "enter_cell_cr2_beta": -0.4196,
+    "enter_cell_cr2_p": 0.0049,
     "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
-    "enter_spatial_perm_p": 0.285,
-    "enter_spatial_min_p_floor": 0.005,
-    "enter_coloc_nominal_pph4": 0.0,
-    "enter_coloc_gate": "GateDecision(gate_id='COLOC_POSTERIOR', state=<DecisionState.FAIL: 'fail'>, reason_codes=('BELOW_COLOC_THRESHOLD',), evidence_refs=('stage2.global_lattice.pp_shared',))",
-    "enter_mr_top_eqtl_f_stat": 130.4,
+    "enter_spatial_perm_p": 0.525,
+    "enter_spatial_bridge_status": "MATCHED_INDEPENDENT_PATHOLOGY",
+    "enter_coloc_mode": "CNS_vs_PERIPHERAL_EXACT_VARIANT",
+    "enter_coloc_n_shared_variants": 4,
+    "enter_coloc_pph4": 0.9873,
+    "enter_coloc_pph3": 0.0064,
+    "enter_coloc_prior_stability": "PRIOR_SENSITIVE",
+    "enter_coloc_gate": "pass",
+    "enter_coloc_eqtl_sqtl_shared_n": 60,
+    "enter_coloc_eqtl_sqtl_pph4": 0.0038,
+    "enter_mr_n_instruments": 4,
+    "enter_mr_mean_f": 19.42,
     "enter_mr_pass_f10": true,
-    "enter_twas_liji_meff": 4.0,
-    "enter_twas_eqtl_acat_p": null,
-    "enter_twas_sqtl_acat_p": null,
-    "n_gtex_sqtl_rows": 150,
+    "enter_mr_primary_method": "ivw_plus_divw_ar",
+    "enter_mr_divw_beta": -1.0403,
+    "enter_mr_ar_p": 0.0,
+    "enter_mr_pleiotropy_min_null_budget": 0.3016,
+    "enter_mr_cochran_q_p": 0.7164,
+    "enter_mr_wmedian_beta": -0.9943,
+    "enter_mr_egger_beta": -1.2815,
+    "enter_mr_beta": -0.9865,
+    "enter_mr_p": 1.9561230443086023e-45,
+    "enter_mr_coloc_relationship": "coverage_limited",
+    "enter_twas_liji_meff": 5.0,
+    "enter_twas_sqtl_acat_p": 2.9505903903819875e-13,
+    "enter_twas_multitissue_z": -0.5321,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
     "enter_ldsc_chr_domains": {
       "ALOX5": "chr10:AUTOSOMAL",
-      "TRPV1": "chr17:AUTOSOMAL",
       "PTGS2": "chr1:AUTOSOMAL",
+      "TRPV1": "chr17:AUTOSOMAL",
       "NFKB1": "chr4:AUTOSOMAL",
-      "NLRP3": "chr1:AUTOSOMAL",
-      "IL1RL1": "chr2:AUTOSOMAL"
+      "IL6": "chr7:AUTOSOMAL",
+      "TNF": "chr6:AUTOSOMAL"
     },
-    "enter_ldsc_chi2_enrich_ratio": null,
-    "enter_magma_acat_p": 9.007858348120124e-10,
-    "enter_magma_bh_sig_n": 40,
-    "enter_fmap_matrix_status": "passed",
-    "enter_fmap_decision": "Decision.CERTIFIED",
-    "enter_fmap_calibration": "CalibrationStatus.NOT_ASSESSED",
-    "enter_prs_stacking_cond": 56.791,
-    "enter_prs_tv_bound": 0.3971,
-    "open_targets": {
-      "ALOX5": {
-        "top_score": 0.6094,
-        "n_diseases": 639,
-        "n_safety_liabilities": 0,
-        "top_disease": "ulcerative colitis"
-      },
-      "TRPV1": {
-        "top_score": 0.6286,
-        "n_diseases": 1224,
-        "n_safety_liabilities": 1,
-        "top_disease": "migraine disorder"
-      },
-      "PTGS2": {
-        "top_score": 0.6348,
-        "n_diseases": 2778,
-        "n_safety_liabilities": 38,
-        "top_disease": "osteoarthritis"
-      },
+    "enter_ldsc_chi2_ratio": 0.757,
+    "mean_cis_chi2": 28.633,
+    "enter_magma_acat_p": 2.511689745077206e-10,
+    "enter_magma_bh_sig_n": 60,
+    "enter_magma_witness_digest": "sha256:e1d9f7664",
+    "enter_fmap_decision": "certified",
+    "enter_fmap_verified": true,
+    "enter_fmap_matrix_rank": 7,
+    "enter_prs_cond": 31.134,
+    "enter_prs_tv_bound": 0.3278,
+    "enter_prs_transfer_status": "CONDITIONAL_RELATIONSHIP_UNVERIFIED",
+    "mean_ot_score": 0.6097,
+    "gnomad_loeuf": {
+      "ALOX5": 0.8965421924674865,
+      "PTGS2": 0.34315564910283225,
+      "TRPV1": 1.196992575393509,
+      "NFKB1": 0.14948584454025313,
+      "IL6": 0.5836851120136678,
+      "TNF": 0.6031986625713975,
+      "SLC7A11": 0.8515285129438112
+    },
+    "alphafold_plddt": {
+      "ALOX5": 97.25,
+      "PTGS2": 93.0,
+      "TRPV1": 71.94,
+      "NFKB1": 73.19,
+      "IL6": 85.31,
+      "TNF": 84.56,
+      "SLC7A11": 85.56
+    },
+    "hpa_secretome": {
+      "NFKB1": "intracellular",
+      "IL6": "Secreted to blood",
+      "TNF": "Secreted to blood",
+      "SLC7A11": "intracellular"
+    },
+    "encode_ccres_100kb": {
+      "NFKB1": 55
+    },
+    "phylop100way_tss": {
+      "TRPV1": -0.1255
+    },
+    "circadian_clock_amplitude": {
+      "NFKB1": 0.6679,
+      "SLC7A11": 0.3749
+    },
+    "rmsk_retroelements": {
       "NFKB1": {
-        "top_score": 0.7373,
-        "n_diseases": 2820,
-        "n_safety_liabilities": 1,
-        "top_disease": "common variable immunodeficiency"
+        "herv_ltr": 15,
+        "line1": 36,
+        "alu": 18
       },
-      "NLRP3": {
-        "top_score": 0.8388,
-        "n_diseases": 2068,
-        "n_safety_liabilities": 0,
-        "top_disease": "CINCA syndrome"
-      },
-      "IL1RL1": {
-        "top_score": "bot_MISS",
-        "n_diseases": 0,
-        "n_safety_liabilities": 0,
-        "top_disease": null
+      "SLC7A11": {
+        "herv_ltr": 15,
+        "line1": 37,
+        "alu": 29
       }
     },
-    "mean_ot_genetic_score": 0.6898,
-    "pharmacovigilance_and_trials": {
-      "ginger": {
-        "caers_total": 291,
-        "caers_hosp": 42,
-        "caers_death": 0,
-        "faers_any_role": 2805,
-        "faers_true_ps_rate": "bot_MISS",
-        "faers_bystander_inflation": "bot_MISS",
-        "ctgov_total_trials": 238,
-        "ctgov_results_rate": 0.01
-      }
+    "polyproline_stalling_per_1000aa": {
+      "NFKB1": 0.0,
+      "SLC7A11": 1.996
     },
-    "mitocarta3_overlap_genes": []
+    "ahba_brain_gradient": {
+      "TRPV1": 0.0346
+    },
+    "string_v12_hub_degree": {
+      "NFKB1": 14,
+      "SLC7A11": 4
+    }
   },
-  "global_bh_q_value": 2.2050564864272127e-09
+  "unified_300_bh_q_value": 2.9577635714694457e-10,
+  "global_bh_q_value": 2.9577635714694457e-10
 }

@@ -20,18 +20,18 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_suite_rherbs_metadata_and_wrapper():
-    _check(enter_conjectures.__version__ == "120.0.0", f"Expected 118.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.104.0", f"Expected 2.102.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures.__version__ == "122.0.0", f"Expected 118.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.106.0", f"Expected 2.102.0, got {enter_conjectures.__grader_version__}")
     _check("rHerbs" in enter_conjectures.__suites__, "rHerbs missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 106, f"Expected 106 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 107, f"Expected 106 suites, got {len(enter_conjectures.__suites__)}")
     _check(len(EXPECTED_STUDIES) == 100, f"Expected 100 rHerbs studies, got {len(EXPECTED_STUDIES)}")
     res = verify_artifacts(REPO_ROOT)
     _check(res["status"] == "VERIFIED" and res["n_manifest_entries"] == 111, f"Unexpected verify_artifacts: {res}")
 
 
 def test_suite_rherbs_grader_integration():
-    sg_p = REPO_ROOT / "results" / "grader" / "study_grades_2527.json"
-    fg_p = REPO_ROOT / "results" / "grader" / "finding_grades_all_2527_studies.json"
+    sg_p = REPO_ROOT / "results" / "grader" / "study_grades_2752.json"
+    fg_p = REPO_ROOT / "results" / "grader" / "finding_grades_all_2752_studies.json"
     _check(sg_p.is_file() and fg_p.is_file(), "Missing v2.102.0 grader 2527-study outputs")
     sg = json.loads(sg_p.read_text(encoding="utf-8"))
     fg = json.loads(fg_p.read_text(encoding="utf-8"))

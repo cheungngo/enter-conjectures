@@ -1,25 +1,18 @@
-# BRIDGE-013: Data-Driven Bridge (LINK-01): Shared gene ORAI1 converges across 14 suites (36 studies)
+# BRIDGE-013: Data-Driven Bridge (LINK-01): Shared gene SLC1A3 converges across 5 suites (5 studies)
 
-- **Source Connection:** `CONN-00038` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.2` | **Priority Score:** `78.25`
-- **Flags:** `HUB_PENALIZED`
+- **Source Connection:** `CONN-00045` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `78.25`
+- **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ORAI1 across 14 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SLC1A3 across 5 suites.
 
 ## Supporting Studies
-- `ATLAS_V9` (UNKNOWN)
-- `CONN01Bv0` (CONN01B)
-- `CONN01BvA` (CONN01B)
-- `CONN01BvB` (CONN01B)
-- `CONN01BvC` (CONN01B)
-- `CONN01BvD` (CONN01B)
-- `CONN01BvE` (CONN01B)
-- `CONN01BvF` (CONN01B)
-- `CONN01BvG` (CONN01B)
-- `CONN01BvH` (CONN01B)
-- `CONN01BvH_R2` (CONN01B)
-- `CONN01BvI` (CONN01B)
+- `082AvD` (082A)
+- `102BvBp2` (102B)
+- `113CvAG` (113C)
+- `rHMed008` (rHMed)
+- `rNutr088` (rNutr)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

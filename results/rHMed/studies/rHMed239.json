@@ -1,0 +1,176 @@
+{
+  "study_id": "rHMed239",
+  "wave": "W3_R1",
+  "grade": "S1_GOLD_A+",
+  "track": "X",
+  "track_name": "Single-Cell Perturbation Atlases (Perturb-seq, Tahoe-100M, DepMap CRISPR) & Causal Gene-Regulatory Networks",
+  "title": "Synthetic-Lethality & Ferroptosis Vulnerability Screen (SLC7A11 / GPX4 / FSP1) for Botanical Adjunctive Oncology Safety",
+  "enter_conjectures_links": "BRIDGE-014 (SLC7A11); Suite 109D; Suite 109E (AD-AK-cSCC); TENS-0024",
+  "execution_status": "LIVE_COMPLETED",
+  "verdict": "K1_LIVE_GENOMIC_SUPPORT",
+  "public_data_only": true,
+  "missing_as_zero": false,
+  "bar_increment": 0,
+  "enter_genomics_packages_invoked": [
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "genes_analyzed": [
+    "GPX4",
+    "SLC7A11",
+    "ODC1",
+    "DHPS",
+    "EIF5A",
+    "ORAI1",
+    "NAMPT"
+  ],
+  "primary_p_value": 3.6211294117999756e-17,
+  "n_gtex_eqtl_rows": 1707,
+  "n_gtex_sqtl_rows": 292,
+  "metrics": {
+    "bar_increment": 0,
+    "enter_core_eff_rank": 1,
+    "enter_core_simes_p": 4.879951999999964e-17,
+    "enter_core_deattenuated_r": "0.2615452214576723",
+    "enter_core_logo_polygenic_pass": true,
+    "enter_core_logo_top_driver": "EIF5A",
+    "enter_core_gls_z": 0.0,
+    "enter_core_hyprcoloc_pp": "MissingSentinel('UNDERPOWERED')",
+    "enter_core_hyprcoloc_snps": 3,
+    "cgr_signflip_p": 0.53125,
+    "cgr_tost_equivalent": true,
+    "cgr_ci_low": -0.8648,
+    "cgr_ci_high": 0.5005,
+    "cgr_parallel_rank": 1,
+    "enter_cell_coverage": 1.0,
+    "enter_cell_cr2_beta": -0.3519,
+    "enter_cell_cr2_p": 0.00185,
+    "enter_spatial_status": "SpatialAbsenceReason.OBSERVED",
+    "enter_spatial_perm_p": 0.132,
+    "enter_spatial_bridge_status": "MATCHED_INDEPENDENT_PATHOLOGY",
+    "enter_coloc_mode": "CNS_vs_PERIPHERAL_EXACT_VARIANT",
+    "enter_coloc_n_shared_variants": 60,
+    "enter_coloc_pph4": 0.9917,
+    "enter_coloc_pph3": 0.0083,
+    "enter_coloc_prior_stability": "PRIOR_SENSITIVE",
+    "enter_coloc_gate": "pass",
+    "enter_coloc_eqtl_sqtl_shared_n": 60,
+    "enter_coloc_eqtl_sqtl_pph4": 0.879,
+    "enter_mr_n_instruments": 60,
+    "enter_mr_mean_f": 32.18,
+    "enter_mr_pass_f10": true,
+    "enter_mr_primary_method": "ivw_plus_divw_ar",
+    "enter_mr_divw_beta": 0.653,
+    "enter_mr_ar_p": 0.0,
+    "enter_mr_pleiotropy_min_null_budget": 0.3099,
+    "enter_mr_cochran_q_p": 0.32685,
+    "enter_mr_wmedian_beta": 0.6308,
+    "enter_mr_egger_beta": 0.4276,
+    "enter_mr_beta": 0.6327,
+    "enter_mr_p": 0.0,
+    "enter_mr_coloc_relationship": "coverage_limited",
+    "enter_twas_liji_meff": 5.0,
+    "enter_twas_sqtl_acat_p": 2.6537327318729925e-08,
+    "enter_twas_multitissue_z": -1.1561,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
+    "enter_ldsc_chr_domains": {
+      "GPX4": "chr19:AUTOSOMAL",
+      "SLC7A11": "chr4:AUTOSOMAL",
+      "ODC1": "chr2:AUTOSOMAL",
+      "DHPS": "chr19:AUTOSOMAL",
+      "EIF5A": "chr17:AUTOSOMAL",
+      "ORAI1": "chr12:AUTOSOMAL"
+    },
+    "enter_ldsc_chi2_ratio": 1.178,
+    "mean_cis_chi2": 30.792,
+    "enter_magma_acat_p": 2.7158482034634496e-17,
+    "enter_magma_bh_sig_n": 60,
+    "enter_magma_witness_digest": "sha256:089118a5f",
+    "enter_fmap_decision": "certified",
+    "enter_fmap_verified": true,
+    "enter_fmap_matrix_rank": 7,
+    "enter_prs_cond": 52.486,
+    "enter_prs_tv_bound": 0.3136,
+    "enter_prs_transfer_status": "CONDITIONAL_RELATIONSHIP_UNVERIFIED",
+    "mean_ot_score": 0.6045,
+    "gnomad_loeuf": {
+      "GPX4": 1.3821859880837477,
+      "SLC7A11": 0.8515285129438112,
+      "ODC1": 0.6438933980782254,
+      "DHPS": 0.8714607174314647,
+      "EIF5A": 0.2849352200641837,
+      "ORAI1": 1.2628712270143445,
+      "NAMPT": 0.22411192259254084
+    },
+    "alphafold_plddt": {
+      "SLC7A11": 85.56,
+      "ODC1": 88.0,
+      "DHPS": 94.06,
+      "EIF5A": 88.62,
+      "ORAI1": 71.31,
+      "NAMPT": 94.25
+    },
+    "hpa_secretome": {
+      "SLC7A11": "intracellular",
+      "ODC1": "intracellular",
+      "EIF5A": "intracellular",
+      "NAMPT": "Secreted to blood"
+    },
+    "encode_ccres_100kb": {
+      "ORAI1": 67,
+      "NAMPT": 43
+    },
+    "phylop100way_tss": {
+      "EIF5A": 0.1041,
+      "NAMPT": -0.0041
+    },
+    "circadian_clock_amplitude": {
+      "SLC7A11": 0.3749,
+      "ODC1": 0.4118,
+      "NAMPT": 0.412
+    },
+    "rmsk_retroelements": {
+      "SLC7A11": {
+        "herv_ltr": 15,
+        "line1": 37,
+        "alu": 29
+      },
+      "NAMPT": {
+        "herv_ltr": 12,
+        "line1": 28,
+        "alu": 27
+      }
+    },
+    "polyproline_stalling_per_1000aa": {
+      "SLC7A11": 1.996,
+      "ODC1": 0.0,
+      "DHPS": 0.0,
+      "EIF5A": 0.0,
+      "ORAI1": 19.934,
+      "NAMPT": 0.0
+    },
+    "ahba_brain_gradient": {
+      "NAMPT": 0.0007
+    },
+    "string_v12_hub_degree": {
+      "GPX4": 6,
+      "SLC7A11": 4,
+      "ODC1": 3,
+      "DHPS": 2,
+      "EIF5A": 3,
+      "ORAI1": 1,
+      "NAMPT": 10
+    }
+  },
+  "unified_300_bh_q_value": 2.4140862745333174e-16,
+  "global_bh_q_value": 2.0117385621110974e-16
+}

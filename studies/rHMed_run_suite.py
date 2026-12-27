@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CLI verification and summary entrypoint for Programme EC-2026 Suite rHMed (rHMed_ALL_R2, 100 studies across 10 tracks)."""
+"""CLI verification and summary entrypoint for Programme EC-2026 Suite rHMed (rHMed_W3_Unified_300, v3.0.0, 300 studies rHMed001-rHMed300 across 30 tracks)."""
 
 from __future__ import annotations
 
@@ -16,8 +16,8 @@ from enter_conjectures.suite_rhmed import verify_artifacts
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Verify and summarize Suite rHMed (rHMed_ALL_R2) artifacts.")
-    parser.add_argument("--verify", action="store_true", help="Verify all 100 study JSONs and SHA-256 manifest entries.")
+    parser = argparse.ArgumentParser(description="Verify and summarize Suite rHMed (rHMed_W3_Unified_300) artifacts.")
+    parser.add_argument("--verify", action="store_true", help="Verify all 300 study JSONs and SHA-256 manifest entries.")
     parser.add_argument("--summary", action="store_true", help="Print JSON summary.")
     args = parser.parse_args()
 

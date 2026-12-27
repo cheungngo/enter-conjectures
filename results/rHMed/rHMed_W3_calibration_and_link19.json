@@ -1,0 +1,47 @@
+{
+  "wave3_10track_loto_cv": {
+    "benchmark": "Wave-3 10-Track LOTO-CV (Tracks U-AD, rHMed201-300)",
+    "n_studies": 100,
+    "n_positive": 17,
+    "n_negative": 83,
+    "brier_score": 0.10588,
+    "auroc": 0.747,
+    "ece_5bin": 0.09907
+  },
+  "unified_30track_loto_cv": {
+    "benchmark": "Unified 300-Study 30-Track LOTO-CV (Tracks A-AD, rHMed001-300)",
+    "n_studies": 300,
+    "n_positive": 40,
+    "n_negative": 260,
+    "brier_score": 0.08961,
+    "auroc": 0.8383,
+    "ece_5bin": 0.01594
+  },
+  "three_wave_lowo_cv": {
+    "benchmark": "3-Wave Leave-One-Wave-Out CV (W1 <-> W2 <-> W3, n=300)",
+    "n_studies": 300,
+    "n_positive": 40,
+    "n_negative": 260,
+    "brier_score": 0.08101,
+    "auroc": 0.8581,
+    "ece_5bin": 0.01381
+  },
+  "link19_prospective_w3_prediction": {
+    "algorithm": "LINK-19 Multi-Modal Hub Prediction (Waves 1+2 -> Held-Out Wave 3 Frontier Hubs)",
+    "precision_at_5": 0.8,
+    "precision_at_10": 0.7,
+    "precision_at_20": 0.8,
+    "top_10_predicted_hubs": [
+      "NFKB1",
+      "NFE2L2",
+      "NAMPT",
+      "ABAT",
+      "SIRT3",
+      "SIRT1",
+      "OAS1",
+      "MAPT",
+      "ABCB1",
+      "KEAP1"
+    ]
+  }
+}

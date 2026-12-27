@@ -1,4 +1,4 @@
-"""Dual-mode (-O safe) integration tests for Programme EC-2026 Suite rNutr (rNutr_R2, v120.0.0, DRIFT-114)."""
+"""Dual-mode (-O safe) integration tests for Programme EC-2026 Suite rNutr (rNutr_R2, v120.0.0, DRIFT-116)."""
 
 from __future__ import annotations
 
@@ -22,10 +22,10 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_suite_rnutr_metadata_and_wrapper():
-    _check(enter_conjectures.__version__ == "120.0.0", f"Expected 120.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.104.0", f"Expected 2.104.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures.__version__ == "122.0.0", f"Expected 120.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.106.0", f"Expected 2.104.0, got {enter_conjectures.__grader_version__}")
     _check("rNutr" in enter_conjectures.__suites__, "rNutr missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 106, f"Expected 106 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 107, f"Expected 106 suites, got {len(enter_conjectures.__suites__)}")
     _check(len(EXPECTED_STUDIES) == 101, f"Expected 101 rNutr studies, got {len(EXPECTED_STUDIES)}")
     res = verify_artifacts(REPO_ROOT)
     _check(res["status"] == "VERIFIED", f"Verification failed: {res}")
@@ -54,11 +54,11 @@ def test_suite_rnutr_claims_jsonl_and_grader_integration():
         _check(c.get("kis_version") == "2.0", f"Wrong kis_version: {c.get('kis_version')}")
 
     g_dir = REPO_ROOT / "results" / "grader"
-    s_raw = json.loads((g_dir / "study_grades_2527.json").read_text(encoding="utf-8"))
-    f_raw = json.loads((g_dir / "finding_grades_all_2527_studies.json").read_text(encoding="utf-8"))
+    s_raw = json.loads((g_dir / "study_grades_2752.json").read_text(encoding="utf-8"))
+    f_raw = json.loads((g_dir / "finding_grades_all_2752_studies.json").read_text(encoding="utf-8"))
     d_raw = json.loads((g_dir / "legacy_drift_audit.json").read_text(encoding="utf-8"))
-    studies = next(v for v in s_raw.values() if isinstance(v, list) and len(v) == 2527) if isinstance(s_raw, dict) else s_raw
-    findings = next(v for v in f_raw.values() if isinstance(v, list) and len(v) == 2527) if isinstance(f_raw, dict) else f_raw
+    studies = next(v for v in s_raw.values() if isinstance(v, list) and len(v) == 2752) if isinstance(s_raw, dict) else s_raw
+    findings = next(v for v in f_raw.values() if isinstance(v, list) and len(v) == 2752) if isinstance(f_raw, dict) else f_raw
     drifts = d_raw if isinstance(d_raw, list) else next(v for v in d_raw.values() if isinstance(v, list))
 
     rnutr_s = [s for s in studies if s["suite"] == "rNutr"]
@@ -67,15 +67,15 @@ def test_suite_rnutr_claims_jsonl_and_grader_integration():
     _check(all(s["rigor_tier"] == "S1_GOLD" for s in rnutr_s), "Expected 101/101 S1_GOLD on rNutr")
     fc = Counter(f["finding_tier"] for f in rnutr_f)
     _check(fc == {"A+": 57, "B": 32, "D": 12}, f"Unexpected rNutr_R2 empirical tier distribution: {dict(fc)}")
-    _check(any(d.get("issue_id") == "DRIFT-114" for d in drifts), "DRIFT-114 missing from legacy_drift_audit.json")
+    _check(any(d.get("issue_id") == "DRIFT-116" for d in drifts), "DRIFT-116 missing from legacy_drift_audit.json")
 
 
 def test_suite_rnutr_readme_and_docs():
     readme = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
     _check("## Suite `rNutr`" in readme, "Missing ## Suite `rNutr` heading in README.md")
-    _check("version: 120.0.0" in readme, "Missing version: 120.0.0 in README.md")
-    _check("total_studies: 2527" in readme, "Missing total_studies: 2527 in README.md")
-    _check("total_suites: 106" in readme, "Missing total_suites: 106 in README.md")
+    _check("version: 122.0.0" in readme, "Missing version: 122.0.0 in README.md")
+    _check("total_studies: 2752" in readme, "Missing total_studies: 2752 in README.md")
+    _check("total_suites: 107" in readme, "Missing total_suites: 107 in README.md")
     _check((REPO_ROOT / "docs" / "AUDIT_rNutr_R2_v120.md").is_file(), "Missing docs/AUDIT_rNutr_R2_v120.md")
     _check((REPO_ROOT / "docs" / "Suite_rNutr_R2_Master_Summary.md").is_file(), "Missing docs/Suite_rNutr_R2_Master_Summary.md")
     _check((REPO_ROOT / "notebooks" / "rNutr_R2_000_100_Pipeline.ipynb").is_file(), "Missing R2 notebook")
