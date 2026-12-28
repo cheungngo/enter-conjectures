@@ -1,11 +1,11 @@
-# BRIDGE-018: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for LMNB1
+# BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene LMNB1 converges across 8 suites (14 studies)
 
-- **Source Connection:** `CONN-00743` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `78.95`
+- **Source Connection:** `CONN-00038` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:LMNB1 across 8 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:LMNB1 across 8 suites.
 
 ## Supporting Studies
 - `ASD054` (ASD)

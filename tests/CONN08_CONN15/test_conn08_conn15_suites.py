@@ -1,4 +1,4 @@
-"""Dual-mode (-O safe) verification tests for Programme EC-2026 Suites CONN08-CONN15 (56 studies, v145.0.0, DRIFT-127)."""
+"""Dual-mode (-O safe) verification tests for Programme EC-2026 Suites CONN08-CONN15 (56 studies, v146.0.0, DRIFT-127)."""
 
 from __future__ import annotations
 
@@ -33,8 +33,8 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_conn08_conn15_metadata_and_manifest_verification():
-    _check(enter_conjectures.__version__ == "145.0.0", f"Expected 145.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.129.0", f"Expected 2.129.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures.__version__ == "146.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.130.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
     for s in SUITES:
         _check(s in enter_conjectures.__suites__, f"{s} missing from __suites__")
     _check(len(enter_conjectures.__suites__) == 147, f"Expected 132 suites, got {len(enter_conjectures.__suites__)}")

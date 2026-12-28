@@ -3188,6 +3188,33 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "jMolPSY" / "jMolPSY_001_500_R2_master_ledger.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-140",
+                severity="RESOLVED",
+                category="SUITE_JMOLPSY_ALL_500_R2_HOMOGENIZATION_PATH_SCRUB_AND_DECOUPLED_GRADING",
+                affected_entity="Suite jMolPSY (jMolPSY_ALL_500_R2, v2.0.0, in-place Revision-2 upgrade of all 500 Molecular Psychiatry studies jMolPSY001-jMolPSY500 across 5 waves / 50 tracks; enter-conjectures v146.0.0, 6,562 studies / 147 suites; src/suite_jmolpsy/, results/jMolPSY/)",
+                source_artifact="results/jMolPSY/jMolPSY_001_500_R2_master_ledger.json",
+                reported_value=(
+                    "Incoming Suite jMolPSY_ALL_500_R2 in-place upgrade (homogenizing all 500 studies across 1,013 genes: 1,012/1,013 Ensembl GRCh38, "
+                    "1,011/1,013 Open Targets + gnomAD v4 LOEUF, 1,001/1,013 GTEx v8 54-tissue CNS-vs-peripheral, 4,026 STRING v12.5 PPI edges, "
+                    "uniform 11/11 enter-genomics v0.10.0 [0 cgr_enter.lint_file AST violations] + enter-mol v0.9.0, 8-cohort live GEO brain DL meta-analysis, "
+                    "500-pair cross-chr firewall Raw 0.486 -> Tissue-PC6 0.014 -> Permuted Null 0.0, LINK-19 P@5/@10=1.0 / AUROC 0.8825, "
+                    "5-Wave LOWO-CV AUROC 0.8559 / Brier 0.07336, 50-Track LOTO-CV AUROC 0.8727 / Brier 0.07138, SQLite FTS5 KG) "
+                    "contained 16 hardcoded /tmp/ path leaks across 2 R2 Python scripts and the R2 notebook, and self-graded 10 CV-calibration/KG/capstone studies as Tier A+."
+                ),
+                verified_value=(
+                    "Scrubbed all 16 /tmp/ path leaks across src/suite_jmolpsy/stage*_r2*.py and notebooks/jMolPSY_001_500_R2_Complete_Pipeline.ipynb "
+                    "(0 bare asserts, 0 RFC-8259 JSON errors across 517 JSONs, py_compile clean); upgraded all 500 study JSONs, jMolPSY_500_unified_ledger.json, "
+                    "500 ENTER-KIS-CLAIM/2.0 claims, and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (543 sealed files); honest decoupled grading certifies "
+                    "500/500 S1_GOLD with 430 A+ / 14 A / 2 B / 54 D, decoupling 10 CV/KG/capstone studies (jMolPSY100/190/200/299/300/399/400/498/499/500) to Tier A "
+                    "while preserving all 54 honest Tier D firewall falsifications (10.8%)."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-140 jMolPSY_ALL_500_R2 in-place upgrade applied in enter-conjectures-grader v2.130.0.",
+            )
+        )
+
     return issues
 
 

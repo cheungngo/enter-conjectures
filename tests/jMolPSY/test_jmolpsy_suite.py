@@ -1,4 +1,4 @@
-"""End-to-end -O-safe verification suite for Suite jMolPSY (Complete W1-W5 500 studies, v145.0.0, DRIFT-134)."""
+"""End-to-end -O-safe verification suite for Suite jMolPSY (Complete W1-W5 500 studies, v146.0.0, DRIFT-134)."""
 from __future__ import annotations
 
 import ast
@@ -22,9 +22,9 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_jmolpsy_repo_and_grader_versions() -> None:
-    _check(enter_conjectures.__version__ == "145.0.0", f"Expected 145.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.129.0", f"Expected 2.129.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.129.0", f"Expected grader 2.129.0, got {enter_conjectures_grader.__version__}")
+    _check(enter_conjectures.__version__ == "146.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.130.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.130.0", f"Expected grader 2.130.0, got {enter_conjectures_grader.__version__}")
     _check(len(enter_conjectures.__suites__) == 147, f"Expected 147 suites, got {len(enter_conjectures.__suites__)}")
     _check("jMolPSY" in enter_conjectures.__suites__, "jMolPSY missing from __suites__")
 
@@ -46,6 +46,7 @@ def test_jmolpsy_zero_path_leaks_and_zero_bare_asserts() -> None:
         NB_DIR / "jMolPSY_201_300_Complete_Pipeline.ipynb",
         NB_DIR / "jMolPSY_301_400_Complete_Pipeline.ipynb",
         NB_DIR / "jMolPSY_401_500_Complete_Pipeline.ipynb",
+        NB_DIR / "jMolPSY_001_500_R2_Complete_Pipeline.ipynb",
     ]
     for nbp in nbs:
         _check(nbp.is_file(), f"Missing notebook {nbp}")
@@ -92,8 +93,8 @@ def test_jmolpsy_grader_and_drift134_decoupled_tiers() -> None:
 
     _check(len(sg) == 6562, f"Expected 6562 graded studies, got {len(sg)}")
     _check(len(fg) == 6562, f"Expected 6562 graded findings, got {len(fg)}")
-    _check(len(dr) == 139, f"Expected 139 drift issues, got {len(dr)}")
-    for did in ("DRIFT-132", "DRIFT-133", "DRIFT-134"):
+    _check(len(dr) == 140, f"Expected 140 drift issues, got {len(dr)}")
+    for did in ("DRIFT-132", "DRIFT-133", "DRIFT-134", "DRIFT-140"):
         _check(any(x["issue_id"] == did for x in dr), f"{did} missing from legacy_drift_audit.json")
 
     sj = [r for r in sg if r["suite"] == "jMolPSY"]
@@ -101,14 +102,14 @@ def test_jmolpsy_grader_and_drift134_decoupled_tiers() -> None:
     _check(len(sj) == 500, f"Expected 500 jMolPSY graded studies, got {len(sj)}")
     _check(dict(Counter(r["rigor_tier"] for r in sj)) == {"S1_GOLD": 500}, "Unexpected jMolPSY rigor split")
     _check(
-        dict(Counter(r["finding_tier"] for r in fj)) == {"A+": 377, "A": 63, "B": 6, "D": 54},
+        dict(Counter(r["finding_tier"] for r in fj)) == {'A+': 430, 'D': 54, 'A': 14, 'B': 2},
         f"Unexpected jMolPSY finding tier split: {Counter(r['finding_tier'] for r in fj)}",
     )
 
 
 def test_jmolpsy_readme_and_connections_anchors() -> None:
     readme = (REPO / "README.md").read_text(encoding="utf-8")
-    for anchor in ["version: 145.0.0", "total_studies: 6562", "total_suites: 147", "## Suite `jMolPSY`"]:
+    for anchor in ["version: 146.0.0", "total_studies: 6562", "total_suites: 147", "## Suite `jMolPSY`"]:
         _check(anchor in readme, f"README missing anchor: {anchor}")
     kis = json.loads((REPO / "connections" / "knowledge" / "kis_validation_report.json").read_text(encoding="utf-8"))
     _check(kis.get("passed_rules") == 30 and kis.get("total_rules") == 30, f"KIS validation not 30/30: {kis}")

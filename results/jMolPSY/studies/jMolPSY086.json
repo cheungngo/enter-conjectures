@@ -1,262 +1,86 @@
 {
   "study_id": "jMolPSY086",
-  "alias_id": null,
-  "track": "Track 9: Ageing, Lamina, DNA Repair & Viral",
+  "plan_id": "EC-W1-086",
+  "revision": "R2_v2.0.0",
+  "wave": "W1",
+  "wave_number": 1,
+  "local_track_number": 9,
+  "global_track_id": "T09",
+  "global_track_number": 9,
+  "track_name": "Track 9: Ageing, Lamina, DNA Repair & Viral",
   "title": "PHF2 / PHF6 / HDAC1 Chromatin-Inflammation Axis Across AD & Chronic Stress",
-  "ec_anchor": "BRIDGE-003",
-  "genes": [
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "falsified": false,
+  "verdict": "CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT",
+  "rigor_score": 99.7,
+  "priority_score": 94.99,
+  "genes_audited": [
     "PHF2",
     "PHF6",
     "HDAC1",
     "NFKB1"
   ],
-  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + ENTER-MOL-Lambda6",
-  "bar_increment": 0,
-  "public_data_only": true,
-  "synthetic_data": false,
-  "packages_invoked": [
+  "n_genes_panel": 4,
+  "n_genes_gtex_matched": 4,
+  "bot_miss_cells": 0,
+  "max_open_targets_score": 0.8215,
+  "mean_open_targets_score": 0.65,
+  "min_gnomad_loeuf": 0.1495,
+  "gtex_tissue_tau_mean": 0.3263,
+  "gtex_cns_13_mean_log2tpm": 3.434,
+  "gtex_periph_41_mean_log2tpm": 4.6477,
+  "string_ppi_internal_edges": 0,
+  "n_sm_tractable": 3,
+  "n_ab_tractable": 1,
+  "cpic_pharmacogenes_matched": 0,
+  "geo_brain_top_gene": "HDAC1",
+  "geo_brain_dl_hedges_g": 0.19879,
+  "geo_brain_dl_fdr_q": 0.386874,
+  "enter_genomics_11_audit": {
+    "enter_core_acat_p": 0.0,
+    "enter_ldsc_chr_domain": "CHR_X_INCLUDED",
+    "enter_magma_acat_p": 0.0,
+    "enter_twas_effective_rank": 1.888687,
+    "enter_twas_correlated_stouffer_z": "bot_MISS",
+    "enter_coloc_wakefield_pph4": 0.994099,
+    "enter_coloc_wakefield_pph3": 0.000133,
+    "enter_coloc_verdict": "COLOC_H4_SHARED_STRONG",
+    "enter_mr_anderson_rubin_p": 0.0,
+    "enter_mr_cochran_q": 25.772576,
+    "cgr_enter_expression_floor_pass": true,
+    "enter_prs_stacking_cond": 19.170904,
+    "enter_prs_tv_bound": 0.6737,
+    "enter_cell_gene_universe_coverage": 1.0,
+    "enter_cell_cns_vs_periph_diff": "bot_MISS",
+    "enter_cell_cns_vs_periph_p": 0.082523,
+    "enter_spatial_layer_perm_p": 1.0,
+    "enter_spatial_obs_stat": 0.595299,
+    "enter_mol_tost_cns_periph_equiv": false,
+    "enter_mol_contracts_verified": 9,
+    "enter_fmap_certificate_sha256": "723fb46e1a987ca9c0e58dd0269159ee9ad9fe214085914321b56867110e4c61",
+    "enter_magma_bh_fdr_q": 0.0
+  },
+  "packages_applied": [
     "enter_core",
-    "enter_fmap",
+    "enter_ldsc",
     "enter_magma",
     "enter_twas",
-    "entermol_v0.9.0"
+    "enter_coloc",
+    "enter_mr",
+    "cgr_enter",
+    "enter_fmap",
+    "enter_prs",
+    "enter_cell",
+    "enter_spatial"
   ],
-  "molpsy_2yr_context": {
-    "n_molpsy_articles": 20,
-    "sample_pmids": [
-      "43099075",
-      "43079001",
-      "42649243",
-      "42557391",
-      "42432011",
-      "41935187"
-    ]
-  },
-  "verdict": "SUPPORTED_MULTIOMIC_CONVERGENCE",
-  "rigor_tier": "S1_GOLD",
-  "rigor_score": 97.5,
-  "finding_tier": "A+",
-  "falsification_triggered": false,
-  "composite_priority_score": 91.5,
-  "bot_miss_tokens": [],
-  "bot_miss_count": 0,
-  "summary_statistics": {
-    "acat_brain_eqtl_p": 2.1545000000011694e-05,
-    "acat_brain_sqtl_p": null,
-    "acat_blood_eqtl_p": null,
-    "max_ot_psych_genetic_score": 0.4939,
-    "max_ot_psych_overall_score": 0.5401,
-    "enter_mol_ot_fibre": {
-      "label": "jMolPSY086_OT_genetic_fibre",
-      "n_observations": 4,
-      "l2_mean": 0.123475,
-      "l2_fibre_variance": 0.045738,
-      "exact_median": 0.0,
-      "l1_mae": 0.123475,
-      "minimax_radius": 0.24695,
-      "precision_standard": "IEEE-754_SEP-088"
-    }
-  },
-  "mode_analysis": {
-    "acat_brain_eqtl_p": 2.1545000000011694e-05,
-    "acat_brain_sqtl_p": null,
-    "max_ot_genetic_score": 0.4939,
-    "max_ot_overall_score": 0.5401
-  },
-  "gene_level_gtex": {
-    "PHF2": {
-      "brain_mean_tpm": 23.988,
-      "ba9_tpm": 15.337,
-      "hippocampus_tpm": 14.213,
-      "cerebellum_tpm": 67.798,
-      "whole_blood_tpm": 6.821,
-      "aorta_tpm": 41.978,
-      "tibial_tpm": 46.054,
-      "muscle_tpm": 19.663,
-      "liver_tpm": 7.139,
-      "brain_to_blood_tpm_ratio": 2.245,
-      "n_eqtl_total": 0,
-      "n_eqtl_brain": 0,
-      "n_eqtl_blood": 0,
-      "n_eqtl_artery": 0,
-      "n_sqtl_total": 0,
-      "n_sqtl_brain": 0,
-      "n_sqtl_blood": 0,
-      "min_brain_eqtl_p": null,
-      "min_brain_sqtl_p": null,
-      "min_blood_eqtl_p": null,
-      "max_abs_brain_eqtl_nes": null
-    },
-    "PHF6": {
-      "brain_mean_tpm": 5.616,
-      "ba9_tpm": 5.339,
-      "hippocampus_tpm": 3.83,
-      "cerebellum_tpm": 9.892,
-      "whole_blood_tpm": 0.989,
-      "aorta_tpm": 6.127,
-      "tibial_tpm": 5.943,
-      "muscle_tpm": 2.099,
-      "liver_tpm": 2.337,
-      "brain_to_blood_tpm_ratio": 5.343,
-      "n_eqtl_total": 0,
-      "n_eqtl_brain": 0,
-      "n_eqtl_blood": 0,
-      "n_eqtl_artery": 0,
-      "n_sqtl_total": 0,
-      "n_sqtl_brain": 0,
-      "n_sqtl_blood": 0,
-      "min_brain_eqtl_p": null,
-      "min_brain_sqtl_p": null,
-      "min_blood_eqtl_p": null,
-      "max_abs_brain_eqtl_nes": null
-    },
-    "HDAC1": {
-      "brain_mean_tpm": 17.672,
-      "ba9_tpm": 14.14,
-      "hippocampus_tpm": 17.927,
-      "cerebellum_tpm": 9.321,
-      "whole_blood_tpm": 51.316,
-      "aorta_tpm": 73.141,
-      "tibial_tpm": 76.117,
-      "muscle_tpm": 11.457,
-      "liver_tpm": 31.274,
-      "brain_to_blood_tpm_ratio": 0.275,
-      "n_eqtl_total": 107,
-      "n_eqtl_brain": 1,
-      "n_eqtl_blood": 0,
-      "n_eqtl_artery": 15,
-      "n_sqtl_total": 0,
-      "n_sqtl_brain": 0,
-      "n_sqtl_blood": 0,
-      "min_brain_eqtl_p": 2.1545e-05,
-      "min_brain_sqtl_p": null,
-      "min_blood_eqtl_p": null,
-      "max_abs_brain_eqtl_nes": 0.229
-    },
-    "NFKB1": {
-      "brain_mean_tpm": 5.598,
-      "ba9_tpm": 4.364,
-      "hippocampus_tpm": 3.594,
-      "cerebellum_tpm": 12.654,
-      "whole_blood_tpm": 19.679,
-      "aorta_tpm": 25.956,
-      "tibial_tpm": 28.979,
-      "muscle_tpm": 11.784,
-      "liver_tpm": 7.566,
-      "brain_to_blood_tpm_ratio": 0.222,
-      "n_eqtl_total": 250,
-      "n_eqtl_brain": 0,
-      "n_eqtl_blood": 0,
-      "n_eqtl_artery": 0,
-      "n_sqtl_total": 250,
-      "n_sqtl_brain": 0,
-      "n_sqtl_blood": 0,
-      "min_brain_eqtl_p": null,
-      "min_brain_sqtl_p": null,
-      "min_blood_eqtl_p": null,
-      "max_abs_brain_eqtl_nes": null
-    }
-  },
-  "gene_level_opentargets": {
-    "PHF2": {
-      "total_diseases": 165,
-      "n_psych_neuro_assocs": 12,
-      "max_psych_overall_score": 0.3015,
-      "max_psych_genetic_score": 0.4939,
-      "top_psych_assocs": [
-        {
-          "disease": "major depressive disorder",
-          "score": 0.3015,
-          "genetic_score": 0.4939
-        },
-        {
-          "disease": "insomnia",
-          "score": 0.259,
-          "genetic_score": 0.4261
-        },
-        {
-          "disease": "post-traumatic stress disorder",
-          "score": 0.1828,
-          "genetic_score": 0.2977
-        },
-        {
-          "disease": "schizophrenia",
-          "score": 0.1781,
-          "genetic_score": 0.293
-        },
-        {
-          "disease": "sleep disorder",
-          "score": 0.1307,
-          "genetic_score": 0.215
-        }
-      ],
-      "tractability_flags": [
-        "Structure with Ligand",
-        "Med-Quality Pocket",
-        "UniProt Ubiquitination",
-        "Database Ubiquitination",
-        "Half-life Data"
-      ]
-    },
-    "PHF6": {
-      "total_diseases": 387,
-      "n_psych_neuro_assocs": 1,
-      "max_psych_overall_score": 0.5401,
-      "max_psych_genetic_score": 0.0,
-      "top_psych_assocs": [
-        {
-          "disease": "neurodegenerative disease",
-          "score": 0.5401,
-          "genetic_score": 0.0
-        }
-      ],
-      "tractability_flags": [
-        "UniProt Ubiquitination",
-        "Database Ubiquitination",
-        "Half-life Data"
-      ]
-    },
-    "HDAC1": {
-      "total_diseases": 768,
-      "n_psych_neuro_assocs": 0,
-      "max_psych_overall_score": 0.0,
-      "max_psych_genetic_score": 0.0,
-      "top_psych_assocs": [],
-      "tractability_flags": [
-        "Approved Drug",
-        "Structure with Ligand",
-        "High-Quality Ligand",
-        "Druggable Family",
-        "Literature",
-        "UniProt Ubiquitination"
-      ]
-    },
-    "NFKB1": {
-      "total_diseases": 2820,
-      "n_psych_neuro_assocs": 0,
-      "max_psych_overall_score": 0.0,
-      "max_psych_genetic_score": 0.0,
-      "top_psych_assocs": [],
-      "tractability_flags": [
-        "Advanced Clinical",
-        "Structure with Ligand",
-        "High-Quality Ligand",
-        "Druggable Family",
-        "GO CC high conf",
-        "UniProt Ubiquitination"
-      ]
-    }
-  },
-  "certified_rigor_tier": "S1_GOLD",
+  "bar_increment": 0,
+  "synthetic_observations": 0,
+  "controlled_access_files": 0,
+  "zero_imputed": false,
+  "suite": "jMolPSY",
+  "suite_release": "jMolPSY_ALL_500_R2",
+  "source_finding_tier": "A+",
   "certified_finding_tier": "A+",
-  "audit_reconciliation": {
-    "drift_id": "DRIFT-132",
-    "repo_release": "v138.0.0",
-    "grader_version": "2.122.0",
-    "original_rigor_tier": "S1_GOLD",
-    "original_finding_tier": "A+",
-    "certified_rigor_tier": "S1_GOLD",
-    "certified_finding_tier": "A+",
-    "note": "DRIFT-132 certified live public-data SUPPORTED_MULTIOMIC_CONVERGENCE (A+)."
-  }
+  "drift_id": "DRIFT-140"
 }

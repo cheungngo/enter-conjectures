@@ -1,4 +1,4 @@
-"""Dual-mode (-O safe) verification tests for Programme EC-2026 Suite EMOL02 (EMOL02_R1, v145.0.0, DRIFT-120)."""
+"""Dual-mode (-O safe) verification tests for Programme EC-2026 Suite EMOL02 (EMOL02_R1, v146.0.0, DRIFT-120)."""
 
 from __future__ import annotations
 
@@ -33,8 +33,8 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_emol02_metadata_and_manifest_verification():
-    _check(enter_conjectures.__version__ == "145.0.0", f"Expected 145.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.129.0", f"Expected 2.129.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures.__version__ == "146.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.130.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
     _check("EMOL02" in enter_conjectures.__suites__, "EMOL02 missing from __suites__")
     _check(len(enter_conjectures.__suites__) == 147, f"Expected 109 suites, got {len(enter_conjectures.__suites__)}")
     _check(len(EXPECTED_STUDIES) == 27, f"Expected 27 EMOL02 studies, got {len(EXPECTED_STUDIES)}")

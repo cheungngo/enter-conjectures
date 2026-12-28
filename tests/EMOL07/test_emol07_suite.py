@@ -34,8 +34,8 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_emol07_metadata_and_manifest_verification():
-    _check(enter_conjectures.__version__ == "145.0.0", f"Expected 145.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.129.0", f"Expected 2.129.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures.__version__ == "146.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.130.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
     _check("EMOL07" in enter_conjectures.__suites__, "EMOL07 missing from __suites__")
     _check(len(enter_conjectures.__suites__) == 147, f"Expected 132 suites, got {len(enter_conjectures.__suites__)}")
     _check(len(EXPECTED_STUDIES) == 27, f"Expected 27 EMOL07 studies, got {len(EXPECTED_STUDIES)}")

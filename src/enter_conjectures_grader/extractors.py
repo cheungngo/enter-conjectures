@@ -8893,7 +8893,7 @@ def _extract_jnpjponco(repo: Path) -> List[StudyEvidenceInput]:
 
 
 def _extract_jmolpsy(repo: Path) -> List[StudyEvidenceInput]:
-    """Extract all 400 integrated Suite jMolPSY studies (W1 001-100 + W3-W5 201-500, DRIFT-132/133: 306 A+ / 49 A / 3 B / 42 D, 400/400 S1_GOLD)."""
+    """Extract all 500 Revision-2 Suite jMolPSY studies (jMolPSY_ALL_500_R2, W1-W5 001-500, DRIFT-140: 430 A+ / 14 A / 2 B / 54 D, 500/500 S1_GOLD)."""
     unified_path = repo / "results" / "jMolPSY" / "jMolPSY_500_unified_ledger.json"
     if not unified_path.is_file():
         unified_path = repo / "results" / "jMolPSY" / "jMolPSY_400_unified_ledger.json"
@@ -8909,7 +8909,7 @@ def _extract_jmolpsy(repo: Path) -> List[StudyEvidenceInput]:
     }
     atlas_sids = {
         "jMolPSY010", "jMolPSY059", "jMolPSY061", "jMolPSY069", "jMolPSY070", "jMolPSY100",
-        "jMolPSY190", "jMolPSY200", "jMolPSY299", "jMolPSY300", "jMolPSY399", "jMolPSY400", "jMolPSY499", "jMolPSY500",
+        "jMolPSY190", "jMolPSY200", "jMolPSY299", "jMolPSY300", "jMolPSY399", "jMolPSY400", "jMolPSY498", "jMolPSY499", "jMolPSY500",
     }
     cross_sids = {
         "jMolPSY019", "jMolPSY042", "jMolPSY071", "jMolPSY072", "jMolPSY080",
@@ -8969,7 +8969,7 @@ def _extract_jmolpsy(repo: Path) -> List[StudyEvidenceInput]:
                 has_negative_control_or_tost=True,
                 has_multiple_testing_control=True,
                 has_sha256_manifest=True,
-                n_cohorts_or_datasets=6,
+                n_cohorts_or_datasets=8,
                 min_fdr=min_fdr,
                 replicated_independently=True,
                 is_causal_genetics=(track in causal_tracks) or (max_ot >= 0.5),

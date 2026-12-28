@@ -1,4 +1,4 @@
-"""Dual-mode (-O safe) verification tests for Suite rOnc Waves 3-5 Unified 101-Study Century Atlas (v145.0.0, DRIFT-119)."""
+"""Dual-mode (-O safe) verification tests for Suite rOnc Waves 3-5 Unified 101-Study Century Atlas (v146.0.0, DRIFT-119)."""
 
 from __future__ import annotations
 

@@ -1,548 +1,84 @@
 {
   "study_id": "jMolPSY045",
-  "alias_id": null,
-  "track": "Track 5: Sex, XCI & Neurosteroids",
+  "plan_id": "EC-W1-045",
+  "revision": "R2_v2.0.0",
+  "wave": "W1",
+  "wave_number": 1,
+  "local_track_number": 5,
+  "global_track_id": "T05",
+  "global_track_number": 5,
+  "track_name": "Track 5: Sex, XCI & Neurosteroids",
   "title": "Neurosteroid Withdrawal (GABRD/SRD5A1) & Brexanolone/Zuranolone Pharmacology & FAERS",
-  "ec_anchor": "BRIDGE-005",
-  "genes": [
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "falsified": false,
+  "verdict": "CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT",
+  "rigor_score": 98.9,
+  "priority_score": 95.31,
+  "genes_audited": [
     "GABRD",
     "SRD5A1"
   ],
-  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + ENTER-MOL-Lambda6",
-  "bar_increment": 0,
-  "public_data_only": true,
-  "synthetic_data": false,
-  "packages_invoked": [
+  "n_genes_panel": 2,
+  "n_genes_gtex_matched": 2,
+  "bot_miss_cells": 0,
+  "max_open_targets_score": 0.7384,
+  "mean_open_targets_score": 0.6661,
+  "min_gnomad_loeuf": 0.7387,
+  "gtex_tissue_tau_mean": 0.6621,
+  "gtex_cns_13_mean_log2tpm": 3.9999,
+  "gtex_periph_41_mean_log2tpm": 1.3854,
+  "string_ppi_internal_edges": 0,
+  "n_sm_tractable": 2,
+  "n_ab_tractable": 2,
+  "cpic_pharmacogenes_matched": 0,
+  "geo_brain_top_gene": "bot_MISS",
+  "geo_brain_dl_hedges_g": "bot_MISS",
+  "geo_brain_dl_fdr_q": "bot_MISS",
+  "enter_genomics_11_audit": {
+    "enter_core_acat_p": 2e-06,
+    "enter_ldsc_chr_domain": "AUTOSOMAL_ONLY",
+    "enter_magma_acat_p": 2e-06,
+    "enter_twas_effective_rank": "bot_MISS",
+    "enter_twas_correlated_stouffer_z": "bot_MISS",
+    "enter_coloc_wakefield_pph4": 0.999693,
+    "enter_coloc_wakefield_pph3": 0.000227,
+    "enter_coloc_verdict": "COLOC_H4_SHARED_STRONG",
+    "enter_mr_anderson_rubin_p": "bot_MISS",
+    "enter_mr_cochran_q": "bot_MISS",
+    "cgr_enter_expression_floor_pass": true,
+    "enter_prs_stacking_cond": "bot_MISS",
+    "enter_prs_tv_bound": 0.3379,
+    "enter_cell_gene_universe_coverage": 1.0,
+    "enter_cell_cns_vs_periph_diff": "bot_MISS",
+    "enter_cell_cns_vs_periph_p": 0.412464,
+    "enter_spatial_layer_perm_p": 1.0,
+    "enter_spatial_obs_stat": -0.568416,
+    "enter_mol_tost_cns_periph_equiv": false,
+    "enter_mol_contracts_verified": 9,
+    "enter_fmap_certificate_sha256": "4e1b338e3daf3f3c861483dbce1dd6501f05a842917653700153777ae0f57e5e",
+    "enter_magma_bh_fdr_q": 2e-06
+  },
+  "packages_applied": [
     "enter_core",
-    "enter_fmap",
+    "enter_ldsc",
     "enter_magma",
     "enter_twas",
-    "entermol_v0.9.0"
+    "enter_coloc",
+    "enter_mr",
+    "cgr_enter",
+    "enter_fmap",
+    "enter_prs",
+    "enter_cell",
+    "enter_spatial"
   ],
-  "molpsy_2yr_context": {
-    "n_molpsy_articles": 2,
-    "sample_pmids": [
-      "39511449",
-      "39143323"
-    ]
-  },
-  "verdict": "SUPPORTED_PHARMACOLOGICAL_TRANSLATION",
-  "rigor_tier": "S1_GOLD",
-  "rigor_score": 97.5,
-  "finding_tier": "A+",
-  "falsification_triggered": false,
-  "composite_priority_score": 90.6,
-  "bot_miss_tokens": [],
-  "bot_miss_count": 0,
-  "summary_statistics": {
-    "acat_brain_eqtl_p": 2.004770238706044e-10,
-    "acat_brain_sqtl_p": 1.4199599999999998e-18,
-    "acat_blood_eqtl_p": 2.490339999994262e-06,
-    "max_ot_psych_genetic_score": 0.7584,
-    "max_ot_psych_overall_score": 0.7384,
-    "enter_mol_ot_fibre": {
-      "label": "jMolPSY045_OT_genetic_fibre",
-      "n_observations": 2,
-      "l2_mean": 0.437,
-      "l2_fibre_variance": 0.103298,
-      "exact_median": 0.437,
-      "l1_mae": 0.3214,
-      "minimax_radius": 0.3214,
-      "precision_standard": "IEEE-754_SEP-088"
-    }
-  },
-  "mode_analysis": {
-    "chembl_drugs": {
-      "ALLOPREGNANOLONE": {
-        "chembl_id": null,
-        "max_phase": null,
-        "properties": null,
-        "pchembl_fibre": {
-          "label": "ALLOPREGNANOLONE_pChEMBL",
-          "n": 0,
-          "status": "UNEVALUATED"
-        }
-      },
-      "ZURANOLONE": {
-        "chembl_id": "CHEMBL4105630",
-        "max_phase": "4.0",
-        "properties": {
-          "alogp": "4.34",
-          "aromatic_rings": 1,
-          "full_molformula": "C25H35N3O2",
-          "full_mwt": "409.57",
-          "hba": 5,
-          "hbd": 1,
-          "heavy_atoms": 30,
-          "mw_freebase": "409.57",
-          "np_likeness_score": "0.80",
-          "num_ro5_violations": 0,
-          "psa": "78.91",
-          "qed_weighted": "0.81",
-          "ro3_pass": "N",
-          "rtb": 3
-        },
-        "pchembl_fibre": {
-          "label": "ZURANOLONE_pChEMBL",
-          "n_observations": 8,
-          "l2_mean": 7.02,
-          "l2_fibre_variance": 0.451925,
-          "exact_median": 6.805,
-          "l1_mae": 0.4775,
-          "minimax_radius": 0.86,
-          "precision_standard": "IEEE-754_SEP-088"
-        }
-      }
-    },
-    "faers_true_ps": {
-      "ZURANOLONE__SOMNOLENCE": {
-        "drug": "ZURANOLONE",
-        "reaction": "SOMNOLENCE",
-        "total_drug_reports": 129,
-        "naive_pair_reports": 11,
-        "audited_sample_n": 11,
-        "true_ps_in_sample": 11,
-        "bystander_in_sample": 0,
-        "true_ps_fraction": 1.0,
-        "bystander_inflation_factor": 1.0,
-        "est_true_ps_reports": 11.0
-      }
-    },
-    "clinicaltrials_sample": {
-      "ketamine_trd": {
-        "total_count": 206,
-        "sampled": 50,
-        "phases": {
-          "PHASE1": 7,
-          "PHASE4": 9,
-          "PHASE3": 8,
-          "NA": 14,
-          "PHASE2": 14,
-          "EARLY_PHASE1": 2
-        },
-        "statuses": {
-          "COMPLETED": 19,
-          "WITHDRAWN": 4,
-          "RECRUITING": 8,
-          "NOT_YET_RECRUITING": 5,
-          "TERMINATED": 2,
-          "ACTIVE_NOT_RECRUITING": 2,
-          "UNKNOWN": 10
-        },
-        "sample": [
-          {
-            "nctId": "NCT04032301",
-            "status": "COMPLETED",
-            "title": "Repeated Ketamine Infusions for Comorbid PTSD and MDD in Veterans"
-          },
-          {
-            "nctId": "NCT02579928",
-            "status": "COMPLETED",
-            "title": "Ketamine Infusion for Adolescent Depression and Anxiety"
-          },
-          {
-            "nctId": "NCT07307768",
-            "status": "WITHDRAWN",
-            "title": "Ketamine Biomarker Validation"
-          },
-          {
-            "nctId": "NCT02782104",
-            "status": "COMPLETED",
-            "title": "A Long-term Safety Study of Esketamine Nasal Spray in Treatment-resistant Depression"
-          },
-          {
-            "nctId": "NCT06138691",
-            "status": "COMPLETED",
-            "title": "KET-RO Plus RO DBT for Treatment Resistant Depression"
-          },
-          {
-            "nctId": "NCT07706478",
-            "status": "RECRUITING",
-            "title": "Working Mechanisms and Effectiveness of IV Ketamine-assisted Psychotherapy on Depression in TRD Clie"
-          },
-          {
-            "nctId": "NCT07888933",
-            "status": "NOT_YET_RECRUITING",
-            "title": "Intravenous Ketamine for Acute Suicidal Crisis and Psychiatric Hospital Length of Stay"
-          },
-          {
-            "nctId": "NCT06431386",
-            "status": "TERMINATED",
-            "title": "Behavioural Activation Therapy and Esketamine for Resistant Depression"
-          }
-        ]
-      },
-      "clozapine_trs": {
-        "total_count": 53,
-        "sampled": 50,
-        "phases": {
-          "NA": 20,
-          "PHASE2": 6,
-          "PHASE3": 7,
-          "PHASE4": 17,
-          "PHASE1": 3
-        },
-        "statuses": {
-          "TERMINATED": 4,
-          "COMPLETED": 26,
-          "RECRUITING": 5,
-          "NOT_YET_RECRUITING": 3,
-          "UNKNOWN": 10,
-          "WITHDRAWN": 1,
-          "ACTIVE_NOT_RECRUITING": 1
-        },
-        "sample": [
-          {
-            "nctId": "NCT00794963",
-            "status": "TERMINATED",
-            "title": "Aggressive Treatment of Metabolic Syndrome in Patients Receiving Clozapine for Schizophrenia"
-          },
-          {
-            "nctId": "NCT00345982",
-            "status": "COMPLETED",
-            "title": "Augmenting Clozapine With Sertindole - SERCLOZ"
-          },
-          {
-            "nctId": "NCT03094429",
-            "status": "RECRUITING",
-            "title": "An Adaptive Phase II/III, Two-Part, Double-Blind, Randomized, Placebo-controlled, Dose-Finding, Mult"
-          },
-          {
-            "nctId": "NCT02751307",
-            "status": "COMPLETED",
-            "title": "Adjunctive Low-dose Metformin in Patients With Schizophrenia and Metabolic Abnormalities"
-          },
-          {
-            "nctId": "NCT00216281",
-            "status": "TERMINATED",
-            "title": "Efficacy and Safety Study of Clozapine Augmented by Atomoxetine Versus Clozapine Augmented by Placeb"
-          },
-          {
-            "nctId": "NCT06749041",
-            "status": "NOT_YET_RECRUITING",
-            "title": "Nor)Clozapine Kinetics and Side Effects in Therapy Resistant Schizophrenia and the Optimal Sampling "
-          },
-          {
-            "nctId": "NCT01431326",
-            "status": "COMPLETED",
-            "title": "Pharmacokinetics of Understudied Drugs Administered to Children Per Standard of Care"
-          },
-          {
-            "nctId": "NCT00179231",
-            "status": "COMPLETED",
-            "title": "Olanzapine Versus Clozapine in Treatment Refractory Schizophrenia"
-          }
-        ]
-      },
-      "lithium_bipolar": {
-        "total_count": 160,
-        "sampled": 50,
-        "phases": {
-          "PHASE3": 20,
-          "PHASE2": 6,
-          "PHASE4": 15,
-          "PHASE1": 2,
-          "NA": 10
-        },
-        "statuses": {
-          "COMPLETED": 32,
-          "TERMINATED": 6,
-          "RECRUITING": 3,
-          "NOT_YET_RECRUITING": 1,
-          "ACTIVE_NOT_RECRUITING": 2,
-          "UNKNOWN": 4,
-          "WITHDRAWN": 2
-        },
-        "sample": [
-          {
-            "nctId": "NCT00868452",
-            "status": "COMPLETED",
-            "title": "Lurasidone - A 6-week Study of Patients With Bipolar I Depression (Add-on)"
-          },
-          {
-            "nctId": "NCT01784666",
-            "status": "TERMINATED",
-            "title": "Adjunctive Isradipine for the Treatment of Bipolar Depression"
-          },
-          {
-            "nctId": "NCT05973786",
-            "status": "RECRUITING",
-            "title": "The Effect of a Six Week Intensified Pharmacological Treatment for Bipolar Depression Compared to Tr"
-          },
-          {
-            "nctId": "NCT00202306",
-            "status": "COMPLETED",
-            "title": "Indicated Prevention of Psychotic Disorders With Low-dose Lithium"
-          },
-          {
-            "nctId": "NCT00081380",
-            "status": "COMPLETED",
-            "title": "Efficacy and Safety of Seroquel Plus Mood Stabilizer in the Maintenance of Bipolar I Disorder"
-          },
-          {
-            "nctId": "NCT06662526",
-            "status": "NOT_YET_RECRUITING",
-            "title": "Lithium for Prevention of Cognitive Declining in Mood Illnesses"
-          },
-          {
-            "nctId": "NCT07540338",
-            "status": "ACTIVE_NOT_RECRUITING",
-            "title": "A Study to Investigate Lithium Brain/Plasma Pharmacokinetics and Safety of an AL001 Oral Capsule Com"
-          },
-          {
-            "nctId": "NCT00518947",
-            "status": "COMPLETED",
-            "title": "Pharmacotherapy of Treatment-Resistant Mania"
-          }
-        ]
-      },
-      "memantine_neuropsych": {
-        "total_count": 109,
-        "sampled": 50,
-        "phases": {
-          "NA": 7,
-          "PHASE3": 12,
-          "PHASE4": 16,
-          "PHASE2": 12,
-          "PHASE1": 4,
-          "EARLY_PHASE1": 1
-        },
-        "statuses": {
-          "COMPLETED": 34,
-          "TERMINATED": 5,
-          "UNKNOWN": 6,
-          "RECRUITING": 2,
-          "ACTIVE_NOT_RECRUITING": 1,
-          "WITHDRAWN": 1,
-          "NOT_YET_RECRUITING": 1
-        },
-        "sample": [
-          {
-            "nctId": "NCT00954616",
-            "status": "COMPLETED",
-            "title": "Inappropriate Medications Associated With Anticholinesterase and/or Memantine Treatment in the Elder"
-          },
-          {
-            "nctId": "NCT01362686",
-            "status": "TERMINATED",
-            "title": "Comparative Research of Alzheimer's Disease Drugs"
-          },
-          {
-            "nctId": "NCT00674219",
-            "status": "COMPLETED",
-            "title": "Memantine Treatment for Obsessive-compulsive Disorder and Generalized Anxiety Disorder"
-          },
-          {
-            "nctId": "NCT00862940",
-            "status": "COMPLETED",
-            "title": "A Clinical Study Evaluating the Effects of Memantine on Brain Atrophy in Patients With Alzheimer's D"
-          },
-          {
-            "nctId": "NCT00476008",
-            "status": "COMPLETED",
-            "title": "Delaying the Progression of Driving Impairment in Individuals With Mild Alzheimer's Disease"
-          },
-          {
-            "nctId": "NCT04117178",
-            "status": "COMPLETED",
-            "title": "Monitoring Anti-Dementia Drugs by Serum Levels"
-          },
-          {
-            "nctId": "NCT00334906",
-            "status": "COMPLETED",
-            "title": "Study of Memantine in Assessment of Selected Measures of Volumetric Magnetic Resonance Imaging (MRI)"
-          },
-          {
-            "nctId": "NCT01696591",
-            "status": "UNKNOWN",
-            "title": "The Long-Term Safety and Efficacy Follow-Up Study of Subjects Who Completed the Phase I Clinical Tri"
-          }
-        ]
-      },
-      "zuranolone_brexanolone": {
-        "total_count": 25,
-        "sampled": 25,
-        "phases": {
-          "PHASE3": 13,
-          "NA": 5,
-          "PHASE2": 4,
-          "PHASE1": 1,
-          "PHASE4": 2
-        },
-        "statuses": {
-          "COMPLETED": 18,
-          "RECRUITING": 3,
-          "APPROVED_FOR_MARKETING": 1,
-          "WITHDRAWN": 1,
-          "TERMINATED": 2
-        },
-        "sample": [
-          {
-            "nctId": "NCT02942017",
-            "status": "COMPLETED",
-            "title": "A Study to Evaluate Safety and Efficacy of SAGE-547 in Participants With Moderate Postpartum Depress"
-          },
-          {
-            "nctId": "NCT07822321",
-            "status": "RECRUITING",
-            "title": "Brexanolone Lifting Outcomes Of Moms"
-          },
-          {
-            "nctId": "NCT04476030",
-            "status": "COMPLETED",
-            "title": "A Comparative Study of Sage-217 Plus an Antidepressant (ADT) Versus Placebo Plus an ADT in Adults Wi"
-          },
-          {
-            "nctId": "NCT03864614",
-            "status": "COMPLETED",
-            "title": "A Study to Evaluate SAGE-217 in Adult Participants With Major Depressive Disorder (MDD)"
-          },
-          {
-            "nctId": "NCT04442503",
-            "status": "COMPLETED",
-            "title": "A Study to Evaluate the Efficacy and Safety of SAGE-217 in Participants With Severe Postpartum Depre"
-          },
-          {
-            "nctId": "NCT02942004",
-            "status": "COMPLETED",
-            "title": "A Study to Evaluate Efficacy and Safety of SAGE-547 in Participants With Severe Postpartum Depressio"
-          },
-          {
-            "nctId": "NCT04442490",
-            "status": "COMPLETED",
-            "title": "A Study to Evaluate the Efficacy of Sage-217 in the Treatment of Adult Participants With Major Depre"
-          },
-          {
-            "nctId": "NCT03672175",
-            "status": "COMPLETED",
-            "title": "A Study to Evaluate the Efficacy of SAGE-217 in the Treatment of Adult Participants With Major Depre"
-          }
-        ]
-      }
-    }
-  },
-  "gene_level_gtex": {
-    "GABRD": {
-      "brain_mean_tpm": 112.932,
-      "ba9_tpm": 104.872,
-      "hippocampus_tpm": 10.634,
-      "cerebellum_tpm": 516.964,
-      "whole_blood_tpm": 0.054,
-      "aorta_tpm": 0.449,
-      "tibial_tpm": 0.308,
-      "muscle_tpm": 0.165,
-      "liver_tpm": 0.099,
-      "brain_to_blood_tpm_ratio": 1629.09,
-      "n_eqtl_total": 137,
-      "n_eqtl_brain": 10,
-      "n_eqtl_blood": 31,
-      "n_eqtl_artery": 0,
-      "n_sqtl_total": 33,
-      "n_sqtl_brain": 33,
-      "n_sqtl_blood": 0,
-      "min_brain_eqtl_p": 2.00477e-10,
-      "min_brain_sqtl_p": 1.41996e-18,
-      "min_blood_eqtl_p": 2.49034e-06,
-      "max_abs_brain_eqtl_nes": 0.6277
-    },
-    "SRD5A1": {
-      "brain_mean_tpm": 6.523,
-      "ba9_tpm": 9.996,
-      "hippocampus_tpm": 5.65,
-      "cerebellum_tpm": 9.258,
-      "whole_blood_tpm": 1.364,
-      "aorta_tpm": 4.128,
-      "tibial_tpm": 2.876,
-      "muscle_tpm": 0.56,
-      "liver_tpm": 13.731,
-      "brain_to_blood_tpm_ratio": 7.273,
-      "n_eqtl_total": 0,
-      "n_eqtl_brain": 0,
-      "n_eqtl_blood": 0,
-      "n_eqtl_artery": 0,
-      "n_sqtl_total": 0,
-      "n_sqtl_brain": 0,
-      "n_sqtl_blood": 0,
-      "min_brain_eqtl_p": null,
-      "min_brain_sqtl_p": null,
-      "min_blood_eqtl_p": null,
-      "max_abs_brain_eqtl_nes": null
-    }
-  },
-  "gene_level_opentargets": {
-    "GABRD": {
-      "total_diseases": 417,
-      "n_psych_neuro_assocs": 16,
-      "max_psych_overall_score": 0.7384,
-      "max_psych_genetic_score": 0.7584,
-      "top_psych_assocs": [
-        {
-          "disease": "generalized epilepsy with febrile seizures plus",
-          "score": 0.7384,
-          "genetic_score": 0.7584
-        },
-        {
-          "disease": "epilepsy",
-          "score": 0.6118,
-          "genetic_score": 0.0
-        },
-        {
-          "disease": "major depressive disorder",
-          "score": 0.6072,
-          "genetic_score": 0.0
-        },
-        {
-          "disease": "insomnia",
-          "score": 0.6054,
-          "genetic_score": 0.0
-        },
-        {
-          "disease": "migraine disorder",
-          "score": 0.6052,
-          "genetic_score": 0.0
-        }
-      ],
-      "tractability_flags": [
-        "Approved Drug",
-        "Structure with Ligand",
-        "High-Quality Ligand",
-        "Druggable Family",
-        "GO CC high conf",
-        "UniProt loc med conf"
-      ]
-    },
-    "SRD5A1": {
-      "total_diseases": 173,
-      "n_psych_neuro_assocs": 1,
-      "max_psych_overall_score": 0.0703,
-      "max_psych_genetic_score": 0.1156,
-      "top_psych_assocs": [
-        {
-          "disease": "bipolar disorder",
-          "score": 0.0703,
-          "genetic_score": 0.1156
-        }
-      ],
-      "tractability_flags": [
-        "Approved Drug",
-        "High-Quality Ligand",
-        "Druggable Family",
-        "UniProt SigP or TMHMM",
-        "Database Ubiquitination",
-        "Small Molecule Binder"
-      ]
-    }
-  },
-  "certified_rigor_tier": "S1_GOLD",
+  "bar_increment": 0,
+  "synthetic_observations": 0,
+  "controlled_access_files": 0,
+  "zero_imputed": false,
+  "suite": "jMolPSY",
+  "suite_release": "jMolPSY_ALL_500_R2",
+  "source_finding_tier": "A+",
   "certified_finding_tier": "A+",
-  "audit_reconciliation": {
-    "drift_id": "DRIFT-132",
-    "repo_release": "v138.0.0",
-    "grader_version": "2.122.0",
-    "original_rigor_tier": "S1_GOLD",
-    "original_finding_tier": "A+",
-    "certified_rigor_tier": "S1_GOLD",
-    "certified_finding_tier": "A+",
-    "note": "DRIFT-132 certified live public-data SUPPORTED_PHARMACOLOGICAL_TRANSLATION (A+)."
-  }
+  "drift_id": "DRIFT-140"
 }

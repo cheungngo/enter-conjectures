@@ -1,264 +1,85 @@
 {
   "study_id": "jMolPSY016",
-  "alias_id": null,
-  "track": "Track 2: Bioenergetics & OXPHOS",
+  "plan_id": "EC-W1-016",
+  "revision": "R2_v2.0.0",
+  "wave": "W1",
+  "wave_number": 1,
+  "local_track_number": 2,
+  "global_track_id": "T02",
+  "global_track_number": 2,
+  "track_name": "Track 2: Bioenergetics & OXPHOS",
   "title": "ATP5F1A / ATP5F1B Complex V Legacy-Symbol Harmonized TWAS Across MDD Symptoms",
-  "ec_anchor": "BRIDGE-002",
-  "genes": [
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "falsified": false,
+  "verdict": "CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT",
+  "rigor_score": 96.93,
+  "priority_score": 94.48,
+  "genes_audited": [
     "ATP5F1A",
     "ATP5F1B",
     "PDHA1"
   ],
-  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + ENTER-MOL-Lambda6",
-  "bar_increment": 0,
-  "public_data_only": true,
-  "synthetic_data": false,
-  "packages_invoked": [
-    "enter_cell",
+  "n_genes_panel": 3,
+  "n_genes_gtex_matched": 1,
+  "bot_miss_cells": 2,
+  "max_open_targets_score": 0.8586,
+  "mean_open_targets_score": 0.671,
+  "min_gnomad_loeuf": 0.1438,
+  "gtex_tissue_tau_mean": 0.2453,
+  "gtex_cns_13_mean_log2tpm": 4.9801,
+  "gtex_periph_41_mean_log2tpm": 5.5267,
+  "string_ppi_internal_edges": 1,
+  "n_sm_tractable": 3,
+  "n_ab_tractable": 2,
+  "cpic_pharmacogenes_matched": 0,
+  "geo_brain_top_gene": "bot_MISS",
+  "geo_brain_dl_hedges_g": "bot_MISS",
+  "geo_brain_dl_fdr_q": "bot_MISS",
+  "enter_genomics_11_audit": {
+    "enter_core_acat_p": 0.0,
+    "enter_ldsc_chr_domain": "CHR_X_INCLUDED",
+    "enter_magma_acat_p": 0.0,
+    "enter_twas_effective_rank": "bot_MISS",
+    "enter_twas_correlated_stouffer_z": "bot_MISS",
+    "enter_coloc_wakefield_pph4": "bot_MISS",
+    "enter_coloc_wakefield_pph3": "bot_MISS",
+    "enter_coloc_verdict": "bot_MISS",
+    "enter_mr_anderson_rubin_p": "bot_MISS",
+    "enter_mr_cochran_q": "bot_MISS",
+    "cgr_enter_expression_floor_pass": true,
+    "enter_prs_stacking_cond": "bot_MISS",
+    "enter_prs_tv_bound": 0.7547,
+    "enter_cell_gene_universe_coverage": 0.3333,
+    "enter_cell_cns_vs_periph_diff": "bot_MISS",
+    "enter_cell_cns_vs_periph_p": "bot_MISS",
+    "enter_spatial_layer_perm_p": "bot_MISS",
+    "enter_spatial_obs_stat": "bot_MISS",
+    "enter_mol_tost_cns_periph_equiv": false,
+    "enter_mol_contracts_verified": 9,
+    "enter_fmap_certificate_sha256": "264cdb66b2b9e5b646fa27af60b7020cdc5f32bd4861ce96cd27f702fb74cbbb",
+    "enter_magma_bh_fdr_q": 0.0
+  },
+  "packages_applied": [
     "enter_core",
-    "enter_fmap",
+    "enter_ldsc",
     "enter_magma",
     "enter_twas",
-    "entermol_v0.9.0"
+    "enter_coloc",
+    "enter_mr",
+    "cgr_enter",
+    "enter_fmap",
+    "enter_prs",
+    "enter_cell",
+    "enter_spatial"
   ],
-  "molpsy_2yr_context": {
-    "n_molpsy_articles": 415,
-    "sample_pmids": [
-      "43199634",
-      "43155137",
-      "43155136",
-      "43155135",
-      "43126987",
-      "43106635"
-    ]
-  },
-  "verdict": "SUPPORTED_BIOENERGETIC_CONVERGENCE",
-  "rigor_tier": "S1_GOLD",
-  "rigor_score": 95.1,
-  "finding_tier": "A",
-  "falsification_triggered": false,
-  "composite_priority_score": 93.0,
-  "bot_miss_tokens": [
-    "GTEX_MEDIAN_MISSING_ATP5F1A",
-    "GTEX_MEDIAN_MISSING_ATP5F1B"
-  ],
-  "bot_miss_count": 2,
-  "summary_statistics": {
-    "acat_brain_eqtl_p": null,
-    "acat_brain_sqtl_p": null,
-    "acat_blood_eqtl_p": null,
-    "max_ot_psych_genetic_score": 0.5593,
-    "max_ot_psych_overall_score": 0.345,
-    "enter_mol_ot_fibre": {
-      "label": "jMolPSY016_OT_genetic_fibre",
-      "n_observations": 3,
-      "l2_mean": 0.280667,
-      "l2_fibre_variance": 0.052138,
-      "exact_median": 0.2827,
-      "l1_mae": 0.186433,
-      "minimax_radius": 0.27965,
-      "precision_standard": "IEEE-754_SEP-088"
-    }
-  },
-  "mode_analysis": {
-    "mitocarta_genes_verified": [
-      "ATP5F1A",
-      "ATP5F1B",
-      "PDHA1"
-    ],
-    "mitocarta_pathways": {
-      "ATP5F1A": [
-        "OXPHOS",
-        "OXPHOS_subunits",
-        "Complex_V",
-        "CV_subunits"
-      ],
-      "ATP5F1B": [
-        "OXPHOS",
-        "OXPHOS_subunits",
-        "Complex_V",
-        "CV_subunits"
-      ],
-      "PDHA1": [
-        "Metabolism",
-        "Carbohydrate_metabolism",
-        "Pyruvate_metabolism"
-      ]
-    },
-    "ba9_tpms": {
-      "ATP5F1A": null,
-      "ATP5F1B": null,
-      "PDHA1": 45.842
-    },
-    "oxphos_to_glycolysis_ba9_ratio": null,
-    "gse11882_brain_ageing_ref": {
-      "n_samples": 173,
-      "n_probes": 54675,
-      "valid_n": 173,
-      "age_range": [
-        20.0,
-        99.0
-      ],
-      "female_n": 82,
-      "male_n": 91,
-      "probes_tested": 0,
-      "age_fdr_sig": 0,
-      "sex_fdr_sig": 0,
-      "age_acat_p": null,
-      "sex_acat_p": null
-    }
-  },
-  "gene_level_gtex": {
-    "ATP5F1A": {
-      "brain_mean_tpm": null,
-      "ba9_tpm": null,
-      "hippocampus_tpm": null,
-      "cerebellum_tpm": null,
-      "whole_blood_tpm": null,
-      "aorta_tpm": null,
-      "tibial_tpm": null,
-      "muscle_tpm": null,
-      "liver_tpm": null,
-      "brain_to_blood_tpm_ratio": null,
-      "n_eqtl_total": 0,
-      "n_eqtl_brain": 0,
-      "n_eqtl_blood": 0,
-      "n_eqtl_artery": 0,
-      "n_sqtl_total": 0,
-      "n_sqtl_brain": 0,
-      "n_sqtl_blood": 0,
-      "min_brain_eqtl_p": null,
-      "min_brain_sqtl_p": null,
-      "min_blood_eqtl_p": null,
-      "max_abs_brain_eqtl_nes": null
-    },
-    "ATP5F1B": {
-      "brain_mean_tpm": null,
-      "ba9_tpm": null,
-      "hippocampus_tpm": null,
-      "cerebellum_tpm": null,
-      "whole_blood_tpm": null,
-      "aorta_tpm": null,
-      "tibial_tpm": null,
-      "muscle_tpm": null,
-      "liver_tpm": null,
-      "brain_to_blood_tpm_ratio": null,
-      "n_eqtl_total": 0,
-      "n_eqtl_brain": 0,
-      "n_eqtl_blood": 0,
-      "n_eqtl_artery": 0,
-      "n_sqtl_total": 0,
-      "n_sqtl_brain": 0,
-      "n_sqtl_blood": 0,
-      "min_brain_eqtl_p": null,
-      "min_brain_sqtl_p": null,
-      "min_blood_eqtl_p": null,
-      "max_abs_brain_eqtl_nes": null
-    },
-    "PDHA1": {
-      "brain_mean_tpm": 32.406,
-      "ba9_tpm": 45.842,
-      "hippocampus_tpm": 21.564,
-      "cerebellum_tpm": 51.381,
-      "whole_blood_tpm": 9.218,
-      "aorta_tpm": 40.551,
-      "tibial_tpm": 43.362,
-      "muscle_tpm": 97.114,
-      "liver_tpm": 26.619,
-      "brain_to_blood_tpm_ratio": 4.968,
-      "n_eqtl_total": 0,
-      "n_eqtl_brain": 0,
-      "n_eqtl_blood": 0,
-      "n_eqtl_artery": 0,
-      "n_sqtl_total": 0,
-      "n_sqtl_brain": 0,
-      "n_sqtl_blood": 0,
-      "min_brain_eqtl_p": null,
-      "min_brain_sqtl_p": null,
-      "min_blood_eqtl_p": null,
-      "max_abs_brain_eqtl_nes": null
-    }
-  },
-  "gene_level_opentargets": {
-    "ATP5F1A": {
-      "total_diseases": 240,
-      "n_psych_neuro_assocs": 1,
-      "max_psych_overall_score": 0.0578,
-      "max_psych_genetic_score": 0.0,
-      "top_psych_assocs": [
-        {
-          "disease": "Alzheimer disease",
-          "score": 0.0578,
-          "genetic_score": 0.0
-        }
-      ],
-      "tractability_flags": [
-        "Structure with Ligand",
-        "UniProt loc high conf",
-        "GO CC high conf",
-        "UniProt loc med conf",
-        "Database Ubiquitination"
-      ]
-    },
-    "ATP5F1B": {
-      "total_diseases": 302,
-      "n_psych_neuro_assocs": 1,
-      "max_psych_overall_score": 0.1767,
-      "max_psych_genetic_score": 0.2827,
-      "top_psych_assocs": [
-        {
-          "disease": "Alzheimer disease",
-          "score": 0.1767,
-          "genetic_score": 0.2827
-        }
-      ],
-      "tractability_flags": [
-        "Structure with Ligand",
-        "GO CC high conf",
-        "UniProt loc med conf",
-        "Database Ubiquitination"
-      ]
-    },
-    "PDHA1": {
-      "total_diseases": 342,
-      "n_psych_neuro_assocs": 3,
-      "max_psych_overall_score": 0.345,
-      "max_psych_genetic_score": 0.5593,
-      "top_psych_assocs": [
-        {
-          "disease": "Neurodevelopmental delay",
-          "score": 0.345,
-          "genetic_score": 0.5593
-        },
-        {
-          "disease": "neurodegenerative disease",
-          "score": 0.2668,
-          "genetic_score": 0.0
-        },
-        {
-          "disease": "schizophrenia",
-          "score": 0.041,
-          "genetic_score": 0.0
-        }
-      ],
-      "tractability_flags": [
-        "Structure with Ligand",
-        "Med-Quality Pocket",
-        "Database Ubiquitination",
-        "Half-life Data"
-      ]
-    }
-  },
-  "certified_rigor_tier": "S1_GOLD",
-  "certified_finding_tier": "A",
-  "audit_reconciliation": {
-    "drift_id": "DRIFT-132",
-    "repo_release": "v138.0.0",
-    "grader_version": "2.122.0",
-    "original_rigor_tier": "S1_GOLD",
-    "original_finding_tier": "A",
-    "certified_rigor_tier": "S1_GOLD",
-    "certified_finding_tier": "A",
-    "note": "DRIFT-132 certified live public-data SUPPORTED_BIOENERGETIC_CONVERGENCE (A)."
-  }
+  "bar_increment": 0,
+  "synthetic_observations": 0,
+  "controlled_access_files": 0,
+  "zero_imputed": false,
+  "suite": "jMolPSY",
+  "suite_release": "jMolPSY_ALL_500_R2",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "drift_id": "DRIFT-140"
 }

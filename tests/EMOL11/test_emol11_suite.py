@@ -1,4 +1,4 @@
-"""End-to-end -O-safe verification suite for Suite EMOL11 (EMOL11_R1, v145.0.0, DRIFT-130)."""
+"""End-to-end -O-safe verification suite for Suite EMOL11 (EMOL11_R1, v146.0.0, DRIFT-130)."""
 from __future__ import annotations
 
 import ast
@@ -22,9 +22,9 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_emol11_repo_and_grader_versions() -> None:
-    _check(enter_conjectures.__version__ == "145.0.0", f"Expected 145.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.129.0", f"Expected 2.129.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.129.0", f"Expected grader 2.129.0, got {enter_conjectures_grader.__version__}")
+    _check(enter_conjectures.__version__ == "146.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.130.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.130.0", f"Expected grader 2.130.0, got {enter_conjectures_grader.__version__}")
     _check(len(enter_conjectures.__suites__) == 147, f"Expected 147 suites, got {len(enter_conjectures.__suites__)}")
     _check("EMOL11" in enter_conjectures.__suites__, "EMOL11 missing from __suites__")
 
@@ -85,7 +85,7 @@ def test_emol11_grader_and_drift130_decoupled_tiers() -> None:
 
     _check(len(sg) == 6562, f"Expected 6562 graded studies, got {len(sg)}")
     _check(len(fg) == 6562, f"Expected 6562 graded findings, got {len(fg)}")
-    _check(len(dr) == 139, f"Expected 130 drift issues, got {len(dr)}")
+    _check(len(dr) == 140, f"Expected 130 drift issues, got {len(dr)}")
     _check(any(x["issue_id"] == "DRIFT-130" for x in dr), "DRIFT-130 missing from legacy_drift_audit.json")
 
     e11_s = [r for r in sg if r["suite"] == "EMOL11"]
@@ -96,5 +96,5 @@ def test_emol11_grader_and_drift130_decoupled_tiers() -> None:
 
 def test_emol11_readme_anchors() -> None:
     readme = (REPO / "README.md").read_text(encoding="utf-8")
-    for anchor in ["version: 145.0.0", "total_studies: 6562", "total_suites: 147", "## Suite `EMOL11`"]:
+    for anchor in ["version: 146.0.0", "total_studies: 6562", "total_suites: 147", "## Suite `EMOL11`"]:
         _check(anchor in readme, f"README missing anchor: {anchor}")

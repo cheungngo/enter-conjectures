@@ -1,4 +1,4 @@
-"""End-to-end -O-safe verification suite for Suite ASD (ASD_Suite_2026_ALL_500_R3, 500 studies, v145.0.0, DRIFT-136)."""
+"""End-to-end -O-safe verification suite for Suite ASD (ASD_Suite_2026_ALL_500_R3, 500 studies, v146.0.0, DRIFT-136)."""
 from __future__ import annotations
 
 import ast
@@ -23,9 +23,9 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_asd_repo_and_grader_versions() -> None:
-    _check(enter_conjectures.__version__ == "145.0.0", f"Expected 145.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.129.0", f"Expected 2.129.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.129.0", f"Expected grader 2.129.0, got {enter_conjectures_grader.__version__}")
+    _check(enter_conjectures.__version__ == "146.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.130.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.130.0", f"Expected grader 2.130.0, got {enter_conjectures_grader.__version__}")
     _check(len(enter_conjectures.__suites__) == 147, f"Expected 147 suites, got {len(enter_conjectures.__suites__)}")
     _check("ASD" in enter_conjectures.__suites__, "ASD missing from __suites__")
 
@@ -100,7 +100,7 @@ def test_asd_grader_and_drift136_decoupled_tiers() -> None:
 
     _check(len(sg) == 6562, f"Expected 6562 graded studies, got {len(sg)}")
     _check(len(fg) == 6562, f"Expected 6562 graded findings, got {len(fg)}")
-    _check(len(dr) == 139, f"Expected 139 drift issues, got {len(dr)}")
+    _check(len(dr) == 140, f"Expected 140 drift issues, got {len(dr)}")
     _check(any(x["issue_id"] == "DRIFT-136" for x in dr), "DRIFT-136 missing from legacy_drift_audit.json")
 
     sa = [r for r in sg if r["suite"] == "ASD"]
@@ -128,12 +128,12 @@ def test_asd_grader_and_drift136_decoupled_tiers() -> None:
 def test_asd_readme_and_connections_converged() -> None:
     readme = (REPO / "README.md").read_text(encoding="utf-8")
     for anchor in (
-        "version: 145.0.0",
-        "2.129.0",
+        "version: 146.0.0",
+        "2.130.0",
         "total_studies: 6562",
         "total_suites: 147",
         "s1_gold_studies: 6388",
-        "tier_a_plus_findings: 4169",
+        "tier_a_plus_findings: 4222",
         "## Suite `ASD`",
         "DRIFT-136",
     ):

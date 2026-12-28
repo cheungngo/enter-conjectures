@@ -1,7 +1,7 @@
 # GENE Dossier: GLP1R
 
 - **Canonical ID:** `GENE:GLP1R`
-- **Studies:** 61 | **Suites:** 22
+- **Studies:** 60 | **Suites:** 22
 
 ## Linked Atomic Claims
 - `CLM-ASD187-000` (`ASD187` / `ASD`): REPORTS_PRIMARY_FINDING `{'summary': 'Sweet/Bitter Taste & Non-Nutritive Sweetener (`TAS1R2/3`, `TAS2R`, `GLP1R`, `GIP`, `FFAR1`) Gut–Brain Neuroendocrine Axis (Wave 3, Autonomic/Vagal Interoception, HPA/Endocrine-NNS Stress Axis & Sensory Processing; p=1.29e-02, q_BH500=1.33e-02; native enter-gen', 'title': 'Sweet/Bitter Taste & Non-Nutritive Sweetener (`TAS1R2/3`, `TAS2R`, `GLP1R`, `GIP`, `FFAR1`) Gut–Brain Neuroendocrine Axis'}`

@@ -1,500 +1,86 @@
 {
   "study_id": "jMolPSY099",
-  "alias_id": null,
-  "track": "Track 10: Pharmacology, FAERS & EMOL",
+  "plan_id": "EC-W1-099",
+  "revision": "R2_v2.0.0",
+  "wave": "W1",
+  "wave_number": 1,
+  "local_track_number": 10,
+  "global_track_id": "T10",
+  "global_track_number": 10,
+  "track_name": "Track 10: Pharmacology, FAERS & EMOL",
   "title": "Geroprotector Repurposing (Rapamycin/Metformin/Sulforaphane/Captopril) in Psychiatric Ageing",
-  "ec_anchor": "BRIDGE-010",
-  "genes": [
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "falsified": false,
+  "verdict": "CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT",
+  "rigor_score": 99.7,
+  "priority_score": 95.86,
+  "genes_audited": [
     "MTOR",
     "ACE",
     "NFE2L2",
     "NAMPT"
   ],
-  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + ENTER-MOL-Lambda6",
-  "bar_increment": 0,
-  "public_data_only": true,
-  "synthetic_data": false,
-  "packages_invoked": [
+  "n_genes_panel": 4,
+  "n_genes_gtex_matched": 4,
+  "bot_miss_cells": 0,
+  "max_open_targets_score": 0.8288,
+  "mean_open_targets_score": 0.6667,
+  "min_gnomad_loeuf": 0.2241,
+  "gtex_tissue_tau_mean": 0.3985,
+  "gtex_cns_13_mean_log2tpm": 3.456,
+  "gtex_periph_41_mean_log2tpm": 4.5608,
+  "string_ppi_internal_edges": 3,
+  "n_sm_tractable": 4,
+  "n_ab_tractable": 4,
+  "cpic_pharmacogenes_matched": 1,
+  "geo_brain_top_gene": "NAMPT",
+  "geo_brain_dl_hedges_g": 0.21693,
+  "geo_brain_dl_fdr_q": 0.574421,
+  "enter_genomics_11_audit": {
+    "enter_core_acat_p": 0.0,
+    "enter_ldsc_chr_domain": "AUTOSOMAL_ONLY",
+    "enter_magma_acat_p": 0.0,
+    "enter_twas_effective_rank": 2.73311,
+    "enter_twas_correlated_stouffer_z": "bot_MISS",
+    "enter_coloc_wakefield_pph4": 0.984061,
+    "enter_coloc_wakefield_pph3": 6.6e-05,
+    "enter_coloc_verdict": "COLOC_H4_SHARED_STRONG",
+    "enter_mr_anderson_rubin_p": 0.0,
+    "enter_mr_cochran_q": 35.967486,
+    "cgr_enter_expression_floor_pass": true,
+    "enter_prs_stacking_cond": 7.998452,
+    "enter_prs_tv_bound": 0.6015,
+    "enter_cell_gene_universe_coverage": 1.0,
+    "enter_cell_cns_vs_periph_diff": "bot_MISS",
+    "enter_cell_cns_vs_periph_p": 0.040459,
+    "enter_spatial_layer_perm_p": 1.0,
+    "enter_spatial_obs_stat": 0.823052,
+    "enter_mol_tost_cns_periph_equiv": false,
+    "enter_mol_contracts_verified": 9,
+    "enter_fmap_certificate_sha256": "6bc6cb4a66b1c22ef29cf47bd459ff6126b9b82fafc6289c0dd6d68301dc10cb",
+    "enter_magma_bh_fdr_q": 0.0
+  },
+  "packages_applied": [
     "enter_core",
-    "enter_fmap",
+    "enter_ldsc",
     "enter_magma",
     "enter_twas",
-    "entermol_v0.9.0"
+    "enter_coloc",
+    "enter_mr",
+    "cgr_enter",
+    "enter_fmap",
+    "enter_prs",
+    "enter_cell",
+    "enter_spatial"
   ],
-  "molpsy_2yr_context": {
-    "n_molpsy_articles": 12,
-    "sample_pmids": [
-      "42304067",
-      "42297935",
-      "41741707",
-      "41254322",
-      "41131280",
-      "40346285"
-    ]
-  },
-  "verdict": "SUPPORTED_GEROPROTECTOR_REPURPOSING",
-  "rigor_tier": "S1_GOLD",
-  "rigor_score": 97.5,
-  "finding_tier": "A+",
-  "falsification_triggered": false,
-  "composite_priority_score": 91.1,
-  "bot_miss_tokens": [],
-  "bot_miss_count": 0,
-  "summary_statistics": {
-    "acat_brain_eqtl_p": 3.7517899999506277e-06,
-    "acat_brain_sqtl_p": null,
-    "acat_blood_eqtl_p": 2.76560999999953e-05,
-    "max_ot_psych_genetic_score": 0.9121,
-    "max_ot_psych_overall_score": 0.8288,
-    "enter_mol_ot_fibre": {
-      "label": "jMolPSY099_OT_genetic_fibre",
-      "n_observations": 4,
-      "l2_mean": 0.449575,
-      "l2_fibre_variance": 0.202202,
-      "exact_median": 0.4431,
-      "l1_mae": 0.449575,
-      "minimax_radius": 0.45605,
-      "precision_standard": "IEEE-754_SEP-088"
-    }
-  },
-  "mode_analysis": {
-    "geroprotectors": {
-      "SIROLIMUS": {
-        "chembl_id": "CHEMBL413",
-        "max_phase": "4.0",
-        "pchembl_fibre": {
-          "label": "SIROLIMUS_pChEMBL",
-          "n_observations": 60,
-          "l2_mean": 7.525833,
-          "l2_fibre_variance": 3.043261,
-          "exact_median": 7.615,
-          "l1_mae": 1.5905,
-          "minimax_radius": 3.11,
-          "precision_standard": "IEEE-754_SEP-088"
-        }
-      },
-      "METFORMIN": {
-        "chembl_id": "CHEMBL1431",
-        "max_phase": "4.0",
-        "pchembl_fibre": {
-          "label": "METFORMIN_pChEMBL",
-          "n_observations": 7,
-          "l2_mean": 6.377143,
-          "l2_fibre_variance": 1.914763,
-          "exact_median": 6.57,
-          "l1_mae": 1.184286,
-          "minimax_radius": 1.96,
-          "precision_standard": "IEEE-754_SEP-088"
-        }
-      },
-      "SULFORAPHANE": {
-        "chembl_id": "CHEMBL48802",
-        "max_phase": "3.0",
-        "pchembl_fibre": {
-          "label": "SULFORAPHANE_pChEMBL",
-          "n_observations": 60,
-          "l2_mean": 5.003,
-          "l2_fibre_variance": 0.258404,
-          "exact_median": 4.925,
-          "l1_mae": 0.353667,
-          "minimax_radius": 1.19,
-          "precision_standard": "IEEE-754_SEP-088"
-        }
-      },
-      "CAPTOPRIL": {
-        "chembl_id": "CHEMBL1560",
-        "max_phase": "4.0",
-        "pchembl_fibre": {
-          "label": "CAPTOPRIL_pChEMBL",
-          "n_observations": 60,
-          "l2_mean": 7.483,
-          "l2_fibre_variance": 0.800014,
-          "exact_median": 7.68,
-          "l1_mae": 0.550667,
-          "minimax_radius": 2.05,
-          "precision_standard": "IEEE-754_SEP-088"
-        }
-      }
-    },
-    "faers_safety": {
-      "SIROLIMUS__PNEUMONITIS": {
-        "drug": "SIROLIMUS",
-        "reaction": "PNEUMONITIS",
-        "bot_MISS": "IncompleteRead(5981068 bytes read, 270872 more expected)"
-      },
-      "METFORMIN__LACTIC ACIDOSIS": {
-        "drug": "METFORMIN",
-        "reaction": "LACTIC ACIDOSIS",
-        "total_drug_reports": 439314,
-        "naive_pair_reports": 20647,
-        "audited_sample_n": 100,
-        "true_ps_in_sample": 91,
-        "bystander_in_sample": 9,
-        "true_ps_fraction": 0.91,
-        "bystander_inflation_factor": 1.098901098901099,
-        "est_true_ps_reports": 18788.8
-      },
-      "CAPTOPRIL__COUGH": {
-        "drug": "CAPTOPRIL",
-        "reaction": "COUGH",
-        "bot_MISS": "IncompleteRead(10004311 bytes read, 397939 more expected)"
-      }
-    },
-    "clinicaltrials": {
-      "rapamycin_ageing_neuro": {
-        "total_count": 32,
-        "sampled": 32,
-        "phases": {
-          "PHASE1": 10,
-          "NA": 2,
-          "PHASE2": 18,
-          "EARLY_PHASE1": 5,
-          "PHASE3": 2
-        },
-        "statuses": {
-          "COMPLETED": 15,
-          "ACTIVE_NOT_RECRUITING": 5,
-          "RECRUITING": 8,
-          "WITHDRAWN": 1,
-          "NOT_YET_RECRUITING": 2,
-          "TERMINATED": 1
-        },
-        "sample": [
-          {
-            "nctId": "NCT00891696",
-            "status": "COMPLETED",
-            "title": "Nutritional and Contractile Regulation of Muscle Growth"
-          },
-          {
-            "nctId": "NCT06550271",
-            "status": "COMPLETED",
-            "title": "The Bioavailability of Compounded and Generic Rapamycin in Normative Aging Individuals"
-          },
-          {
-            "nctId": "NCT04629495",
-            "status": "ACTIVE_NOT_RECRUITING",
-            "title": "Rapamycin - Effects on Alzheimer's and Cognitive Health"
-          },
-          {
-            "nctId": "NCT07443826",
-            "status": "RECRUITING",
-            "title": "CALM-AF-AI: Counteracting Age-related Loss of Muscle With AAV-Follistatin Combined With Angiogenesis"
-          },
-          {
-            "nctId": "NCT02874924",
-            "status": "COMPLETED",
-            "title": "Effect of mTOR Inhibition and Other Metabolism Modulating Interventions on the Elderly"
-          },
-          {
-            "nctId": "NCT07354620",
-            "status": "ACTIVE_NOT_RECRUITING",
-            "title": "A Pilot Study on Reverse Aging (The REVERSE Study)"
-          },
-          {
-            "nctId": "NCT04742777",
-            "status": "ACTIVE_NOT_RECRUITING",
-            "title": "Effect of mTOR Inhibition & Other Metabolism Modulating Interventions on the Elderly [SubStudy Rapa "
-          },
-          {
-            "nctId": "NCT05836025",
-            "status": "COMPLETED",
-            "title": "Effect of Rapamycin in Ovarian Aging"
-          }
-        ]
-      },
-      "sulforaphane_neuropsych": {
-        "total_count": 17,
-        "sampled": 17,
-        "phases": {
-          "PHASE4": 2,
-          "PHASE2": 9,
-          "NA": 5,
-          "PHASE1": 1,
-          "PHASE3": 1
-        },
-        "statuses": {
-          "UNKNOWN": 3,
-          "COMPLETED": 10,
-          "ACTIVE_NOT_RECRUITING": 1,
-          "NOT_YET_RECRUITING": 1,
-          "ENROLLING_BY_INVITATION": 1,
-          "WITHDRAWN": 1
-        },
-        "sample": [
-          {
-            "nctId": "NCT05145270",
-            "status": "UNKNOWN",
-            "title": "A Comparative Study on Efficacy and Safety of add-on Sulforaphane or rTMS to Escitalopram for Major "
-          },
-          {
-            "nctId": "NCT01474993",
-            "status": "COMPLETED",
-            "title": "Sulforaphane-rich Broccoli Sprout Extract for Autism"
-          },
-          {
-            "nctId": "NCT02677051",
-            "status": "ACTIVE_NOT_RECRUITING",
-            "title": "Sulforaphane in a New Jersey (NJ) Population of Individuals With Autism"
-          },
-          {
-            "nctId": "NCT02909959",
-            "status": "COMPLETED",
-            "title": "Sulforaphane for the Treatment of Young Men With Autism Spectrum Disorder"
-          },
-          {
-            "nctId": "NCT07652866",
-            "status": "NOT_YET_RECRUITING",
-            "title": "Mechanisms of Sulforaphane Supplementation in Alleviating Negative Symptoms and Cognitive Impairment"
-          },
-          {
-            "nctId": "NCT04521868",
-            "status": "COMPLETED",
-            "title": "A 6-month Study to Evaluate Sulforaphane Effects in Schizophrenia Patients"
-          },
-          {
-            "nctId": "NCT01716858",
-            "status": "COMPLETED",
-            "title": "An Open Study of Sulforaphane-rich Broccoli Sprout Extract in Patients With Schizophrenia"
-          },
-          {
-            "nctId": "NCT02810964",
-            "status": "COMPLETED",
-            "title": "Sulforaphane to Reduce Symptoms of Schizophrenia"
-          }
-        ]
-      }
-    }
-  },
-  "gene_level_gtex": {
-    "MTOR": {
-      "brain_mean_tpm": 11.706,
-      "ba9_tpm": 12.492,
-      "hippocampus_tpm": 6.605,
-      "cerebellum_tpm": 27.076,
-      "whole_blood_tpm": 3.035,
-      "aorta_tpm": 16.079,
-      "tibial_tpm": 17.619,
-      "muscle_tpm": 15.05,
-      "liver_tpm": 7.471,
-      "brain_to_blood_tpm_ratio": 4.103,
-      "n_eqtl_total": 0,
-      "n_eqtl_brain": 0,
-      "n_eqtl_blood": 0,
-      "n_eqtl_artery": 0,
-      "n_sqtl_total": 0,
-      "n_sqtl_brain": 0,
-      "n_sqtl_blood": 0,
-      "min_brain_eqtl_p": null,
-      "min_brain_sqtl_p": null,
-      "min_blood_eqtl_p": null,
-      "max_abs_brain_eqtl_nes": null
-    },
-    "ACE": {
-      "brain_mean_tpm": 2.889,
-      "ba9_tpm": 2.73,
-      "hippocampus_tpm": 1.103,
-      "cerebellum_tpm": 2.022,
-      "whole_blood_tpm": 0.311,
-      "aorta_tpm": 2.807,
-      "tibial_tpm": 1.951,
-      "muscle_tpm": 1.425,
-      "liver_tpm": 0.52,
-      "brain_to_blood_tpm_ratio": 8.496,
-      "n_eqtl_total": 0,
-      "n_eqtl_brain": 0,
-      "n_eqtl_blood": 0,
-      "n_eqtl_artery": 0,
-      "n_sqtl_total": 0,
-      "n_sqtl_brain": 0,
-      "n_sqtl_blood": 0,
-      "min_brain_eqtl_p": null,
-      "min_brain_sqtl_p": null,
-      "min_blood_eqtl_p": null,
-      "max_abs_brain_eqtl_nes": null
-    },
-    "NFE2L2": {
-      "brain_mean_tpm": 28.151,
-      "ba9_tpm": 22.732,
-      "hippocampus_tpm": 21.227,
-      "cerebellum_tpm": 36.327,
-      "whole_blood_tpm": 30.819,
-      "aorta_tpm": 97.394,
-      "tibial_tpm": 80.231,
-      "muscle_tpm": 29.77,
-      "liver_tpm": 24.038,
-      "brain_to_blood_tpm_ratio": 0.737,
-      "n_eqtl_total": 0,
-      "n_eqtl_brain": 0,
-      "n_eqtl_blood": 0,
-      "n_eqtl_artery": 0,
-      "n_sqtl_total": 0,
-      "n_sqtl_brain": 0,
-      "n_sqtl_blood": 0,
-      "min_brain_eqtl_p": null,
-      "min_brain_sqtl_p": null,
-      "min_blood_eqtl_p": null,
-      "max_abs_brain_eqtl_nes": null
-    },
-    "NAMPT": {
-      "brain_mean_tpm": 12.924,
-      "ba9_tpm": 12.366,
-      "hippocampus_tpm": 11.145,
-      "cerebellum_tpm": 14.51,
-      "whole_blood_tpm": 522.375,
-      "aorta_tpm": 59.105,
-      "tibial_tpm": 75.805,
-      "muscle_tpm": 27.327,
-      "liver_tpm": 107.264,
-      "brain_to_blood_tpm_ratio": 0.024,
-      "n_eqtl_total": 250,
-      "n_eqtl_brain": 2,
-      "n_eqtl_blood": 12,
-      "n_eqtl_artery": 29,
-      "n_sqtl_total": 138,
-      "n_sqtl_brain": 0,
-      "n_sqtl_blood": 0,
-      "min_brain_eqtl_p": 3.75179e-06,
-      "min_brain_sqtl_p": null,
-      "min_blood_eqtl_p": 2.76561e-05,
-      "max_abs_brain_eqtl_nes": 1.5136
-    }
-  },
-  "gene_level_opentargets": {
-    "MTOR": {
-      "total_diseases": 2545,
-      "n_psych_neuro_assocs": 4,
-      "max_psych_overall_score": 0.8288,
-      "max_psych_genetic_score": 0.9121,
-      "top_psych_assocs": [
-        {
-          "disease": "Macrocephaly-intellectual disability-neurodevelopmental disorder-small thorax syndrome",
-          "score": 0.8288,
-          "genetic_score": 0.9121
-        },
-        {
-          "disease": "neurodegenerative disease",
-          "score": 0.5611,
-          "genetic_score": 0.0
-        },
-        {
-          "disease": "Alzheimer disease",
-          "score": 0.495,
-          "genetic_score": 0.0
-        },
-        {
-          "disease": "Parkinson disease",
-          "score": 0.4897,
-          "genetic_score": 0.0
-        }
-      ],
-      "tractability_flags": [
-        "Approved Drug",
-        "Structure with Ligand",
-        "High-Quality Ligand",
-        "Druggable Family",
-        "UniProt loc high conf",
-        "GO CC high conf"
-      ]
-    },
-    "ACE": {
-      "total_diseases": 2447,
-      "n_psych_neuro_assocs": 7,
-      "max_psych_overall_score": 0.5767,
-      "max_psych_genetic_score": 0.8862,
-      "top_psych_assocs": [
-        {
-          "disease": "Alzheimer disease",
-          "score": 0.5767,
-          "genetic_score": 0.8862
-        },
-        {
-          "disease": "neurodegenerative disease",
-          "score": 0.5581,
-          "genetic_score": 0.4627
-        },
-        {
-          "disease": "dementia",
-          "score": 0.5372,
-          "genetic_score": 0.8607
-        },
-        {
-          "disease": "schizophrenia",
-          "score": 0.4136,
-          "genetic_score": 0.6379
-        },
-        {
-          "disease": "alcohol drinking",
-          "score": 0.3824,
-          "genetic_score": 0.6263
-        }
-      ],
-      "tractability_flags": [
-        "Approved Drug",
-        "Structure with Ligand",
-        "High-Quality Ligand",
-        "High-Quality Pocket",
-        "Druggable Family",
-        "UniProt loc high conf"
-      ]
-    },
-    "NFE2L2": {
-      "total_diseases": 2262,
-      "n_psych_neuro_assocs": 1,
-      "max_psych_overall_score": 0.3543,
-      "max_psych_genetic_score": 0.0,
-      "top_psych_assocs": [
-        {
-          "disease": "neurodegenerative disease",
-          "score": 0.3543,
-          "genetic_score": 0.0
-        }
-      ],
-      "tractability_flags": [
-        "Approved Drug",
-        "High-Quality Ligand",
-        "GO CC high conf",
-        "UniProt Ubiquitination",
-        "Database Ubiquitination",
-        "Small Molecule Binder"
-      ]
-    },
-    "NAMPT": {
-      "total_diseases": 879,
-      "n_psych_neuro_assocs": 2,
-      "max_psych_overall_score": 0.322,
-      "max_psych_genetic_score": 0.0,
-      "top_psych_assocs": [
-        {
-          "disease": "neurodegenerative disease",
-          "score": 0.322,
-          "genetic_score": 0.0
-        },
-        {
-          "disease": "non-alcoholic fatty liver",
-          "score": 0.1056,
-          "genetic_score": 0.0
-        }
-      ],
-      "tractability_flags": [
-        "Advanced Clinical",
-        "Structure with Ligand",
-        "High-Quality Ligand",
-        "High-Quality Pocket",
-        "Druggable Family",
-        "UniProt loc high conf"
-      ]
-    }
-  },
-  "certified_rigor_tier": "S1_GOLD",
+  "bar_increment": 0,
+  "synthetic_observations": 0,
+  "controlled_access_files": 0,
+  "zero_imputed": false,
+  "suite": "jMolPSY",
+  "suite_release": "jMolPSY_ALL_500_R2",
+  "source_finding_tier": "A+",
   "certified_finding_tier": "A+",
-  "audit_reconciliation": {
-    "drift_id": "DRIFT-132",
-    "repo_release": "v138.0.0",
-    "grader_version": "2.122.0",
-    "original_rigor_tier": "S1_GOLD",
-    "original_finding_tier": "A+",
-    "certified_rigor_tier": "S1_GOLD",
-    "certified_finding_tier": "A+",
-    "note": "DRIFT-132 certified live public-data SUPPORTED_GEROPROTECTOR_REPURPOSING (A+)."
-  }
+  "drift_id": "DRIFT-140"
 }
