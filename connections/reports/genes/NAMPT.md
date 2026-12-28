@@ -1,7 +1,7 @@
 # GENE Dossier: NAMPT
 
 - **Canonical ID:** `GENE:NAMPT`
-- **Studies:** 47 | **Suites:** 15
+- **Studies:** 57 | **Suites:** 21
 
 ## Linked Atomic Claims
 - `CLM-082AvD-000` (`082AvD` / `082A`): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (v6.0-ENTER-SIS-4.4, enter_sis=4.4, gates=4/4, bot_MISS=0)', 'title': '182-Section Visium Spatial Cortical Coupling (MDD Purinergic -32.32%, NAMPT-SLC1A3 GLS, 12/12 LODO) (v6.0)'}`
@@ -22,5 +22,5 @@
 - `CLM-CONN07AvH-001` (`CONN07AvH` / `CONN07A`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN07AvH', 'summary': 'NAD salvage and consumer (SIRT/PARP/CD38) transcription partition heterogeneously across cardiac macrophages, endothelial cells, fibroblasts, and cardiomyocytes rather than acting as a single cardiomyocyte NAMPT axis.'}`
 - `CLM-CONN07AvV-000` (`CONN07AvV` / `CONN07A`): REPORTS_PRIMARY_FINDING `{'summary': 'Formal CR2 sex-interaction testing shows stratum p-value differences (e.g. cardiac ATP2A2-NAMPT male p=0.023 vs female p=0.410) fail interaction significance (p_CR2=0.212); only SIRT5-CCT_Visium_L5 reaches FDR<0.05 (beta_3=-0.785, p=0.001982).', 'title': 'Formal Donor-Clustered CR2 Sex-Interaction Testing Across Five Flagship Molecular Maintenance Relationships'}`
 - `CLM-CONN07AvV-001` (`CONN07AvV` / `CONN07A`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN07AvV', 'summary': 'Formal CR2 sex-interaction testing shows stratum p-value differences (e.g. cardiac ATP2A2-NAMPT male p=0.023 vs female p=0.410) fail interaction significance (p_CR2=0.212); only SIRT5-CCT_Visium_L5 reaches FDR<0.05 (beta'}`
-- `CLM-EMOL01vE-000` (`EMOL01vE` / `EMOL01`): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_ORTHOGONAL_CATALYTIC_VS_MRNA_AXIS_ESTABLISHED: Test whether unresolved KIS-2.0 mRNA tensions arise from active-site structural plasticity or compartment/multiprotein-complex decoupling (automatic_resolution=False preserved)', 'title': 'Mechanistic Deconstruction of Unresolved Tensions TENS-0004 (ABAT), TENS-0016 (HDAC1) & TENS-0038 (NAMPT): Rigid Catalytic Pockets vs Compar'}`
-- `CLM-EMOL01vE-001` (`EMOL01vE` / `EMOL01`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'EMOL01vE', 'summary': 'SUPPORTED_ORTHOGONAL_CATALYTIC_VS_MRNA_AXIS_ESTABLISHED: Test whether unresolved KIS-2.0 mRNA tensions arise from active-site structural plasticity or compartment/multiprotein-complex decoupling (automatic_resolution=Fal'}`
+- `CLM-CONN11vA-000` (`CONN11vA` / `CONN11`): REPORTS_PRIMARY_FINDING `{'summary': 'REPLICATED_WITH_CONFOUNDER_DELTA: 54-tissue regression with MKI67+TOP2A control quantifies exact proliferation attenuation across LMNA, NAMPT, ATP2A2, ODC1, and DNA repair.', 'title': 'LMNA-Quiescence vs. ATP2A2/NAMPT-DNA Repair Under Proliferation Firewall (54 GTEx Tissues)'}`
+- `CLM-CONN11vA-001` (`CONN11vA` / `CONN11`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN11vA', 'summary': 'REPLICATED_WITH_CONFOUNDER_DELTA: 54-tissue regression with MKI67+TOP2A control quantifies exact proliferation attenuation across LMNA, NAMPT, ATP2A2, ODC1, and DNA repair.'}`

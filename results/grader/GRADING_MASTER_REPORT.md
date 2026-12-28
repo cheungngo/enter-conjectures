@@ -1,11 +1,11 @@
-# Programme EC-2026 (`v54.0.0`) Unified Grading Master Report (`grader v2.108.0`)
+# Programme EC-2026 (`v54.0.0`) Unified Grading Master Report (`grader v2.122.0`)
 
-- **Generated (UTC)**: `2026-12-27T08:13:33Z`
+- **Generated (UTC)**: `2026-12-28T06:31:16Z`
 - **Governance**: `ENTER-SIS 4.4` (`TWO_AXIS_DECOUPLING=true`, `BAR_INCREMENT=0`, `bot_MISS != 0.0`)
-- **Total Coverage**: **3064 studies** across **107 suites** (**259** Core v1–v10 + **1482** New v11–v54), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
-- **Legacy & Cross-Suite Drift Issues Flagged**: **118** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 105BvC, 106BvD, CONN07AvD, CONN07AvE, CONN07AvU, REV001EvB, REV001EvE, REV001EvF, REV001EvG, REV001EvK, REV001EvL, REV001EvM, REV001EvN, REV001EvO, REV001EvQ, REV001EvR, REV001EvU, rDrugN009, rDrugN010, rDrugN017, rDrugN022, rDrugN045, 109FvN, 109FvP, rOnc008, rOnc013, rOnc039, rHerbs004, rHerbs008, rHerbs012, rHerbs016, rHerbs020, rHerbs022, rHerbs023, rHerbs025, rHerbs026, rHerbs027, rHerbs028, rHerbs029, rHerbs030, rHerbs033, rHerbs036, rHerbs042, rHerbs043, rHerbs044, rHerbs045, rHerbs046, rHerbs047, rHerbs048, rHerbs049, rHerbs050, rHerbs052, rHerbs053, rHerbs055, rHerbs056, rHerbs057, rHerbs058, rHerbs059, rHerbs060, rHerbs065, rHerbs067, rHerbs069, rHerbs071, rHerbs073, rHerbs074, rHerbs076, rHerbs077, rHerbs079, rHerbs080, rHerbs097`)
+- **Total Coverage**: **3662 studies** across **142 suites** (**259** Core v1–v10 + **1482** New v11–v54), **342 sub-study conjectures/hypotheses** (`083H` H01–H17 + `109B` H01–H20 + `109C` H01–H24 + `109D` C01–C36 + `110A` H01–H11 + `110C` H01–H12 + `110B` H01–H12 + `110D` H01–H12 + `111A` H01–H12 + `111B` H01–H12 + `111C` H01–H30 + `111D` H01–H48 + `105B` H01–H48 + `106B` H01–H48), and **29 Atlas v9.0 targets/modules**
+- **Legacy & Cross-Suite Drift Issues Flagged**: **132** (Study/Finding Conflations Fixed: `108EvI, 108EvM, 110BvC, 110BvG, 110BvH, 105BvC, 106BvD, CONN07AvD, CONN07AvE, CONN07AvU, REV001EvB, REV001EvE, REV001EvF, REV001EvG, REV001EvK, REV001EvL, REV001EvM, REV001EvN, REV001EvO, REV001EvQ, REV001EvR, REV001EvU, rDrugN009, rDrugN010, rDrugN017, rDrugN022, rDrugN045, 109FvN, 109FvP, rOnc008, rOnc013, rOnc039, rOnc059, rOnc074, rOnc092, rHerbs004, rHerbs008, rHerbs012, rHerbs016, rHerbs020, rHerbs022, rHerbs023, rHerbs025, rHerbs026, rHerbs027, rHerbs028, rHerbs029, rHerbs030, rHerbs033, rHerbs036, rHerbs042, rHerbs043, rHerbs044, rHerbs045, rHerbs046, rHerbs047, rHerbs048, rHerbs049, rHerbs050, rHerbs052, rHerbs053, rHerbs055, rHerbs056, rHerbs057, rHerbs058, rHerbs059, rHerbs060, rHerbs065, rHerbs067, rHerbs069, rHerbs071, rHerbs073, rHerbs074, rHerbs076, rHerbs077, rHerbs079, rHerbs080, rHerbs097, CONN15vB, CONN15vC, jMolPSY013, jMolPSY015, jMolPSY020, jMolPSY021, jMolPSY023, jMolPSY026, jMolPSY052, jMolPSY053, jMolPSY056, jMolPSY081, jMolPSY085`)
 
-## 1. Suite-by-Suite Finding Tier Matrix (All 107 Suites, 3064 Studies)
+## 1. Suite-by-Suite Finding Tier Matrix (All 142 Suites, 3662 Studies)
 
 | Suite | Wave | N | A++ | A+ | A | B | C | D | X | U | M | Mean Priority |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -93,29 +93,29 @@
 | **REV001C** | NEW (v11-v75) | 53 | 0 | 49 | 0 | 0 | 0 | 2 | 0 | 0 | 2 | 86.2 |
 | **CONN01B** | NEW (v11-v75) | 13 | 0 | 12 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 87.5 |
 
-## 2. Study-Level Distributions (Axis 1 — All 3064 Studies)
+## 2. Study-Level Distributions (Axis 1 — All 3662 Studies)
 
 | Execution Status | Count | | Audit Status | Count | | Rigor Tier | Count |
 | :--- | ---: | :---: | :--- | ---: | :---: | :--- | ---: |
-| `LIVE_COMPLETE` | 2357 | | `CERTIFIED` | 2948 | | `S1_GOLD` | 2904 |
-| `PARTIAL_BOT_MISS` | 697 | | `GUARDED` | 22 | | `S2_HIGH` | 140 |
-| `STAGED_COLAB` | 10 | | `CAPPED` | 24 | | `S3_STANDARD` | 6 |
-| | | | `CONFOUNDED` | 46 | | `S5_STAGED_ONLY` | 10 |
-| | | | `UNAUDITED` | 24 | | | |
+| `LIVE_COMPLETE` | 2858 | | `CERTIFIED` | 3532 | | `S1_GOLD` | 3488 |
+| `PARTIAL_BOT_MISS` | 788 | | `GUARDED` | 22 | | `S2_HIGH` | 140 |
+| `STAGED_COLAB` | 16 | | `CAPPED` | 24 | | `S3_STANDARD` | 6 |
+| | | | `CONFOUNDED` | 46 | | `S5_STAGED_ONLY` | 16 |
+| | | | `UNAUDITED` | 38 | | | |
 
-## 3. Finding-Level Tier Totals (All 3064 Studies vs. 1482 New v11–v54 Studies vs. 342 Conjectures)
+## 3. Finding-Level Tier Totals (All 3662 Studies vs. 1482 New v11–v54 Studies vs. 342 Conjectures)
 
-| Finding Tier | All 3064 Studies | New 1482 Studies (`083E`–`011E`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
+| Finding Tier | All 3662 Studies | New 1482 Studies (`083E`–`011E`) | 342 Sub-Study Conjectures (`083H`+`109B`+`109C`+`109D`+`110A`+`110C`+`110B`+`110D`+`111A`+`111B`+`111C`+`111D`+`105B`+`106B`) |
 | :---: | ---: | ---: | ---: |
 | **A++** | 0 | 0 | 0 |
-| **A+** | 1898 | 783 | 0 |
-| **A** | 211 | 129 | 180 |
-| **B** | 470 | 337 | 53 |
+| **A+** | 2321 | 783 | 0 |
+| **A** | 311 | 129 | 180 |
+| **B** | 513 | 337 | 53 |
 | **C** | 124 | 44 | 83 |
-| **D** | 261 | 117 | 5 |
+| **D** | 279 | 117 | 5 |
 | **X** | 20 | 3 | 4 |
 | **U** | 27 | 17 | 10 |
-| **M** | 53 | 52 | 7 |
+| **M** | 67 | 52 | 7 |
 
 ## 4. Spotlight: Top Findings from the 55 New Suites (`083E`–`011E`, 1482 Studies)
 
@@ -489,7 +489,7 @@
 | `106B-H47` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Integrated 96-module / 24-axis SCZ Molecular Resilience Atlas synthesizes multi- |
 | `106B-H48` | 106B | `106BvX` | `SUPPORTED_INDEPENDENT_REPLICATION` | **A** | `PASS` | 78.4 | Two-Axis Automated Grader (S1-S4 x A+-M) and dual-mode pytest verify 100% determ |
 
-## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-118`)
+## 6. Legacy & Cross-Suite Drift Audit (`DRIFT-01`–`DRIFT-132`)
 
 | Issue ID | Category | Affected Entity | Severity | Resolution |
 | :--- | :--- | :--- | :---: | :--- |
@@ -611,3 +611,17 @@
 | `DRIFT-116` | `SUITE_RHMED_W3_UNIFIED_300_IN_PLACE_UPGRADE_HARDENING_AND_DECOUPLED_CALIBRATION` | Suite rHMed (rHMed_W3_Unified_300 v3.0.0, 300 studies rHMed001-rHMed300 across W1_R3/W2_R2/W3_R1; src/suite_rhmed/, results/rHMed/) | **RESOLVED** | Upgraded _extract_rhmed in extractors.py to ingest all 300 studies from rHMed_Unified_001_300_master_table.csv + studies/rHMed001..300.json with decoupled 236 A+ / 1 A / 63 B calibration (300/300 S1_GOLD) and logged DRIFT-116 in enter-conjectures-grader v2.106.0. |
 | `DRIFT-117` | `SUITE_RDRUGN_W4_53STUDY_UNIFICATION_PATH_HARDENING_AND_DECOUPLED_GRADING` | Suite rDrugN (rDrugN_W4 v4.0.0, +12 Wave-4 studies rDrugN041-rDrugN052 extending rDrugN in-place to 53 unified studies rDrugN000-rDrugN052; src/rdrugn4_suite/, results/rDrugN/) | **RESOLVED** | Upgraded _extract_rdrugn in extractors.py to ingest all 53 studies (rDrugN000-rDrugN052) with grounded Tier D on rDrugN045 and logged DRIFT-117 in enter-conjectures-grader v2.107.0. |
 | `DRIFT-118` | `SUITE_RNUTR_W2_W3_W4_401STUDY_UNIFICATION_PATH_HARDENING_AND_DECOUPLED_GRADING` | Suite rNutr (rNutr_W4_Unified_401 v4.0.0, +300 Wave-2/3/4 studies rNutr101-rNutr400 extending rNutr in-place to 401 unified studies rNutr000-rNutr400; src/suite_rnutr/, results/rNutr/) | **RESOLVED** | Upgraded _extract_rnutr to read all 401 study JSONs with decoupled empirical calibration, bumped grader to v2.108.0 and repo to v124.0.0, and added dual-mode (-O safe, zero bare assert) verification tests. |
+| `DRIFT-119` | `SUITE_RONC_W3_W4_W5_101STUDY_CENTURY_UNIFICATION_PATH_HARDENING_AND_DECOUPLED_GRADING` | Suite rOnc (rOnc_W5_Unified_101 v5.0.0, +60 Wave-3/4/5 studies rOnc041-rOnc100 extending rOnc in-place to 101 unified studies rOnc000-rOnc100; src/ronc_suite/, results/rOnc/) | **RESOLVED** | Upgraded _extract_ronc to ingest all 101 studies with grounded Tier D on all 6 falsified hype boundaries, bumped grader to v2.109.0 and repo to v125.0.0, and added dual-mode (-O safe, zero bare assert) verification tests. |
+| `DRIFT-120` | `SUITES_EMOL02_EMOL03_R1_PATH_HARDENING_CLAIMS_REPAIR_AND_DECOUPLED_GRADING` | Suites EMOL02 & EMOL03 (EMOL02_R1 + EMOL03_R1 v1.0.0, +54 studies EMOL02v0-vZ & EMOL03v0-vZ extending enter-conjectures to 3,178 studies across 109 suites; src/suite_emol02/, src/suite_emol03/, results/EMOL02/, results/EMOL03/) | **RESOLVED** | Integrated _extract_emol02 and _extract_emol03 into enter-conjectures-grader v2.110.0 (3,178 studies across 109 suites, DRIFT-01..120) with strict decoupled Tier A/B/D calibration and dual-mode -O-safe tests in tests/EMOL02/ and tests/EMOL03/. |
+| `DRIFT-121` | `SUITE_EMOL04_R1_PATH_HARDENING_LAYOUT_NORMALIZATION_AND_DECOUPLED_GRADING` | Suite EMOL04 (EMOL04_R1 v1.0.0, +27 studies EMOL04v0-EMOL04vZ extending enter-conjectures to 3,205 studies across 110 suites; src/suite_emol04/, results/EMOL04/) | **RESOLVED** | Integrated _extract_emol04 into enter-conjectures-grader v2.111.0 (3,205 studies across 110 suites, DRIFT-01..121) with decoupled Tier A/B calibration and dual-mode -O-safe tests in tests/EMOL04/. |
+| `DRIFT-122` | `SUITE_EMOL05_R1_PATH_HARDENING_BASELINE_RECONCILIATION_AND_DECOUPLED_GRADING` | Suite EMOL05 (EMOL05_R1 v1.0.0, +27 studies EMOL05v0-EMOL05vZ extending enter-conjectures to 3,232 studies across 111 suites; src/suite_emol05/, results/EMOL05/) | **RESOLVED** | ENTER-SIS 4.4 decoupled grading & DRIFT-122 reconciliation applied in enter-conjectures-grader v2.112.0. |
+| `DRIFT-123` | `SUITE_EMOL06_R1_PATH_HARDENING_BASELINE_RECONCILIATION_AND_DECOUPLED_GRADING` | Suite EMOL06 (EMOL06_R1 v1.0.0, +27 studies EMOL06v0-EMOL06vZ extending enter-conjectures to 3,259 studies across 112 suites; src/suite_emol06/, results/EMOL06/) | **RESOLVED** | ENTER-SIS 4.4 decoupled grading & DRIFT-123 reconciliation applied in enter-conjectures-grader v2.113.0. |
+| `DRIFT-124` | `SUITE_EMOL07_R1_PATH_HARDENING_STATISTICAL_QUERY_RECONCILIATION_AND_DECOUPLED_GRADING` | Suite EMOL07 (EMOL07_R1 v1.0.0, +27 studies EMOL07v0-EMOL07vZ extending enter-conjectures to 3,286 studies across 113 suites; src/suite_emol07/, results/EMOL07/) | **RESOLVED** | ENTER-SIS 4.4 decoupled grading & DRIFT-124 reconciliation applied in enter-conjectures-grader v2.114.0. |
+| `DRIFT-125` | `SUITE_EMOL08_R1_PATH_HARDENING_OPEN_OBSTRUCTION_AND_DECOUPLED_GRADING` | Suite EMOL08 (EMOL08_R1 v1.0.0, +27 studies EMOL08v0-EMOL08vZ extending enter-conjectures to 3,313 studies across 114 suites; src/suite_emol08/, results/EMOL08/) | **RESOLVED** | ENTER-SIS 4.4 decoupled grading & DRIFT-125 reconciliation applied in enter-conjectures-grader v2.115.0. |
+| `DRIFT-126` | `SUITE_EMOL09_R1_CAPSTONE_PATH_HARDENING_AND_DECOUPLED_GRADING` | Suite EMOL09 (EMOL09_R1 v1.0.0 Capstone, +27 studies EMOL09v0-EMOL09vZ extending enter-conjectures to 3,340 studies across 115 suites; 241 cumulative EMOL01-EMOL09 studies; src/suite_emol09/, results/EMOL09/) | **RESOLVED** | ENTER-SIS 4.4 decoupled grading & DRIFT-126 reconciliation applied in enter-conjectures-grader v2.116.0. |
+| `DRIFT-127` | `SUITES_CONN08_CONN15_PATH_HARDENING_BARE_ASSERT_FIX_AND_COLOC_CLOSURE` | Suites CONN08-CONN15 (+8 suites, +56 studies CONN08vA-CONN15vG extending enter-conjectures to 3,396 studies across 123 suites; src/suite_conn08_conn15/, results/CONN08_CONN15/) | **RESOLVED** | ENTER-SIS 4.4 decoupled grading & DRIFT-127 reconciliation applied in enter-conjectures-grader v2.117.0. |
+| `DRIFT-128` | `SUITE_EMOL10_R1_PHASE3_PATH_HARDENING_OPEN_OBSTRUCTION_AND_DECOUPLED_GRADING` | Suite EMOL10 (EMOL10_R1 v1.0.0 Phase III Opening, +27 studies EMOL10v0-EMOL10vZ extending enter-conjectures to 3,423 studies across 124 suites; 268 cumulative EMOL01-EMOL10 studies; src/suite_emol10/, results/EMOL10/) | **RESOLVED** | ENTER-SIS 4.4 decoupled grading & DRIFT-128 reconciliation applied in enter-conjectures-grader v2.118.0. |
+| `DRIFT-129` | `SUITES_CONN16_CONN23_PATH_HARDENING_EMPTY_STREAM_QUARANTINE_AND_DECOUPLED_GRADING` | Suites CONN16-CONN23 (8 suites, +56 studies CONN16vA-CONN23vG extending enter-conjectures to 3,479 studies across 132 suites; src/suite_conn16_conn23/, results/CONN16_CONN23/) | **RESOLVED** | ENTER-SIS 4.4 decoupled grading & DRIFT-129 empty-stream quarantine applied in enter-conjectures-grader v2.119.0. |
+| `DRIFT-130` | `SUITE_EMOL11_R1_PHASE3_PATH_HARDENING_OPEN_OBSTRUCTION_AND_DECOUPLED_GRADING` | Suite EMOL11 (EMOL11_R1 v1.0.0 Phase III Second Suite, +27 studies EMOL11v0-EMOL11vZ extending enter-conjectures to 3,506 studies across 133 suites; 295 cumulative EMOL01-EMOL11 studies; src/suite_emol11/, results/EMOL11/) | **RESOLVED** | ENTER-SIS 4.4 decoupled grading & DRIFT-130 reconciliation applied in enter-conjectures-grader v2.120.0. |
+| `DRIFT-131` | `SUITES_CONN24_CONN31_PATH_HARDENING_COLAB_CONTRACT_QUARANTINE_AND_DECOUPLED_GRADING` | Suites CONN24-CONN31 (Wave 3, 8 suites, +56 studies CONN24vA-CONN31vG extending enter-conjectures to 3,562 studies across 141 suites; 168 cumulative CONN08-CONN31 studies; src/suite_conn24_conn31/, results/CONN24_CONN31/) | **RESOLVED** | ENTER-SIS 4.4 decoupled grading & DRIFT-131 Colab contract quarantine applied in enter-conjectures-grader v2.121.0. |
+| `DRIFT-132` | `SUITE_JMOLPSY_R1_PATH_HARDENING_PYCACHE_STRIP_AND_DECOUPLED_GRADING` | Suite jMolPSY (jMolPSY_R1 v1.0.0, +100 Molecular Psychiatry 2025-2026 studies jMolPSY001-jMolPSY100 extending enter-conjectures to 3,662 studies across 142 suites; src/suite_jmolpsy/, results/jMolPSY/) | **RESOLVED** | ENTER-SIS 4.4 decoupled grading & DRIFT-132 path hardening applied in enter-conjectures-grader v2.122.0. |

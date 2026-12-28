@@ -1,0 +1,252 @@
+{
+  "study_id": "jMolPSY071",
+  "alias_id": null,
+  "track": "Track 8: Fine-Mapping & Imaging Genetics",
+  "title": "Dense 3p21.31 Multi-Trait Colocalization & LIMD1 (BRIDGE-020) Resolution Across SCZ/BD/MDD",
+  "ec_anchor": "BRIDGE-020",
+  "genes": [
+    "LIMD1",
+    "CACNA1C",
+    "NRGN"
+  ],
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + ENTER-MOL-Lambda6",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_data": false,
+  "packages_invoked": [
+    "enter_coloc",
+    "enter_core",
+    "enter_fmap",
+    "enter_magma",
+    "enter_prs",
+    "enter_twas",
+    "entermol_v0.9.0"
+  ],
+  "molpsy_2yr_context": {
+    "n_molpsy_articles": 11,
+    "sample_pmids": [
+      "43155137",
+      "42749774",
+      "42675179",
+      "42387103",
+      "42277229",
+      "40931165"
+    ]
+  },
+  "verdict": "SUPPORTED_FINEMAP_PLEIOTROPY",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 97.5,
+  "finding_tier": "A+",
+  "falsification_triggered": false,
+  "composite_priority_score": 91.05,
+  "bot_miss_tokens": [],
+  "bot_miss_count": 0,
+  "summary_statistics": {
+    "acat_brain_eqtl_p": 5.420574544778844e-10,
+    "acat_brain_sqtl_p": null,
+    "acat_blood_eqtl_p": null,
+    "max_ot_psych_genetic_score": 0.8683,
+    "max_ot_psych_overall_score": 0.7009,
+    "enter_mol_ot_fibre": {
+      "label": "jMolPSY071_OT_genetic_fibre",
+      "n_observations": 3,
+      "l2_mean": 0.686733,
+      "l2_fibre_variance": 0.030529,
+      "exact_median": 0.7411,
+      "l1_mae": 0.139167,
+      "minimax_radius": 0.20875,
+      "precision_standard": "IEEE-754_SEP-088"
+    }
+  },
+  "mode_analysis": {
+    "prs_tv_transfer_bound_d015": 0.15,
+    "acat_brain_eqtl_p": 5.420574544778844e-10,
+    "acat_brain_sqtl_p": null,
+    "max_ot_genetic_score": 0.8683
+  },
+  "gene_level_gtex": {
+    "LIMD1": {
+      "brain_mean_tpm": 1.521,
+      "ba9_tpm": 1.214,
+      "hippocampus_tpm": 1.382,
+      "cerebellum_tpm": 1.53,
+      "whole_blood_tpm": 2.441,
+      "aorta_tpm": 11.269,
+      "tibial_tpm": 13.054,
+      "muscle_tpm": 8.474,
+      "liver_tpm": 6.002,
+      "brain_to_blood_tpm_ratio": 0.495,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 51,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 250,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": 1.80696e-10,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": 0.4882
+    },
+    "CACNA1C": {
+      "brain_mean_tpm": 3.671,
+      "ba9_tpm": 5.606,
+      "hippocampus_tpm": 1.826,
+      "cerebellum_tpm": 7.967,
+      "whole_blood_tpm": 0.025,
+      "aorta_tpm": 23.031,
+      "tibial_tpm": 23.208,
+      "muscle_tpm": 0.506,
+      "liver_tpm": 0.203,
+      "brain_to_blood_tpm_ratio": 160.48,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 2,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 31,
+      "n_sqtl_total": 250,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": 5.56853e-06,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": 2.7153
+    },
+    "NRGN": {
+      "brain_mean_tpm": 877.862,
+      "ba9_tpm": 2788.4,
+      "hippocampus_tpm": 565.599,
+      "cerebellum_tpm": 2.457,
+      "whole_blood_tpm": 239.053,
+      "aorta_tpm": 68.043,
+      "tibial_tpm": 79.508,
+      "muscle_tpm": 2.036,
+      "liver_tpm": 3.297,
+      "brain_to_blood_tpm_ratio": 11.664,
+      "n_eqtl_total": 201,
+      "n_eqtl_brain": 26,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 68,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": 7.52835e-06,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": 0.714
+    }
+  },
+  "gene_level_opentargets": {
+    "LIMD1": {
+      "total_diseases": 144,
+      "n_psych_neuro_assocs": 2,
+      "max_psych_overall_score": 0.274,
+      "max_psych_genetic_score": 0.4508,
+      "top_psych_assocs": [
+        {
+          "disease": "alcohol drinking",
+          "score": 0.274,
+          "genetic_score": 0.4508
+        },
+        {
+          "disease": "Wolff-Parkinson-White syndrome",
+          "score": 0.0571,
+          "genetic_score": 0.0
+        }
+      ],
+      "tractability_flags": [
+        "GO CC high conf",
+        "Database Ubiquitination",
+        "Half-life Data"
+      ]
+    },
+    "CACNA1C": {
+      "total_diseases": 1193,
+      "n_psych_neuro_assocs": 11,
+      "max_psych_overall_score": 0.7009,
+      "max_psych_genetic_score": 0.8683,
+      "top_psych_assocs": [
+        {
+          "disease": "neurodevelopmental disorder with hypotonia, language delay, and skeletal defects with or without seizures",
+          "score": 0.7009,
+          "genetic_score": 0.8683
+        },
+        {
+          "disease": "epilepsy",
+          "score": 0.6447,
+          "genetic_score": 0.2401
+        },
+        {
+          "disease": "bipolar disorder",
+          "score": 0.5936,
+          "genetic_score": 0.8469
+        },
+        {
+          "disease": "anxiety disorder",
+          "score": 0.5712,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "schizophrenia",
+          "score": 0.5512,
+          "genetic_score": 0.8615
+        }
+      ],
+      "tractability_flags": [
+        "Approved Drug",
+        "Structure with Ligand",
+        "High-Quality Ligand",
+        "Druggable Family",
+        "UniProt loc high conf",
+        "GO CC high conf"
+      ]
+    },
+    "NRGN": {
+      "total_diseases": 269,
+      "n_psych_neuro_assocs": 18,
+      "max_psych_overall_score": 0.4719,
+      "max_psych_genetic_score": 0.7411,
+      "top_psych_assocs": [
+        {
+          "disease": "schizophrenia",
+          "score": 0.4719,
+          "genetic_score": 0.7411
+        },
+        {
+          "disease": "neurodegenerative disease",
+          "score": 0.4388,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "autism spectrum disorder",
+          "score": 0.3504,
+          "genetic_score": 0.5753
+        },
+        {
+          "disease": "attention deficit-hyperactivity disorder",
+          "score": 0.3455,
+          "genetic_score": 0.5629
+        },
+        {
+          "disease": "major depressive disorder",
+          "score": 0.2973,
+          "genetic_score": 0.4676
+        }
+      ],
+      "tractability_flags": [
+        "Half-life Data"
+      ]
+    }
+  },
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-132",
+    "repo_release": "v138.0.0",
+    "grader_version": "2.122.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_tier": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-132 certified live public-data SUPPORTED_FINEMAP_PLEIOTROPY (A+)."
+  }
+}

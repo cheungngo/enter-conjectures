@@ -1,7 +1,7 @@
 # PATHWAY Dossier: QUIESCENCE
 
 - **Canonical ID:** `PATHWAY:QUIESCENCE`
-- **Studies:** 20 | **Suites:** 12
+- **Studies:** 24 | **Suites:** 14
 
 ## Linked Atomic Claims
 - `CLM-083FvB-000` (`083FvB` / `083F`): REPORTS_PRIMARY_FINDING `{'summary': 'DNA Repair & Replication Fidelity (M01-M04): Senescence vs Quiescence vs Proliferation & GESTALT Skin Fibroblasts (GSE226189) — Live 083F v2.0 empirical execution (5 datasets, 0 bot_MISS witnesses)', 'title': 'DNA Repair & Replication Fidelity (M01-M04): Senescence vs Quiescence vs Proliferation & GESTALT Skin Fibroblasts (GSE226189)'}`
@@ -22,5 +22,5 @@
 - `CLM-CONN01vB-001` (`CONN01vB` / `CONN01`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01vB', 'summary': 'Suite CONN01 (CONN01vB, LINK-19): REFUTED (bot_MISS=0)'}`
 - `CLM-CONN06vC-000` (`CONN06vC` / `CONN06`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN06 (CONN06vC, Proliferation & KIS-1.1 Governance): SUPPORTED (bot_MISS=0)', 'title': 'Resolving TENS-0027 (QUIESCENCE FAILED_REPLICATION: 083FvB vs 108HvK)'}`
 - `CLM-CONN06vC-001` (`CONN06vC` / `CONN06`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN06vC', 'summary': 'Suite CONN06 (CONN06vC, Proliferation & KIS-1.1 Governance): SUPPORTED (bot_MISS=0)'}`
-- `CLM-rNutr043-000` (`rNutr043` / `rNutr`): REPORTS_PRIMARY_FINDING `{'summary': 'Live R2 execution on GSE28422 (N=110) + GSE38012 (N=25) x Tabix QTD000281xI9_CHD (SIRT5, 1353 cis-SNPs): CR2 sub-module beta=-0.3080 (p=5.98e-07), ACAT p=9.04e-09, PP.H4=0.0048 (tier=H1_ASSOCIATION), IVW beta=-0.0612 (p=3.13e-01), FAERS Metformin True-PS=16.0%', 'title': 'Fasting-Induced Ketone Bodies in Muscle Stem Cells (`GSE184821`): Separating True Quiescence (`CONN-00063`) from Senescence (`CONN-00064`) &'}`
-- `CLM-rNutr043-001` (`rNutr043` / `rNutr`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rNutr043', 'summary': 'Live R2 execution on GSE28422 (N=110) + GSE38012 (N=25) x Tabix QTD000281xI9_CHD (SIRT5, 1353 cis-SNPs): CR2 sub-module beta=-0.3080 (p=5.98e-07), ACAT p=9.04e-09, PP.H4=0.0048 (tier=H1_ASSOCIATION), IVW beta=-0.0612 (p='}`
+- `CLM-CONN11vA-000` (`CONN11vA` / `CONN11`): REPORTS_PRIMARY_FINDING `{'summary': 'REPLICATED_WITH_CONFOUNDER_DELTA: 54-tissue regression with MKI67+TOP2A control quantifies exact proliferation attenuation across LMNA, NAMPT, ATP2A2, ODC1, and DNA repair.', 'title': 'LMNA-Quiescence vs. ATP2A2/NAMPT-DNA Repair Under Proliferation Firewall (54 GTEx Tissues)'}`
+- `CLM-CONN11vA-001` (`CONN11vA` / `CONN11`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN11vA', 'summary': 'REPLICATED_WITH_CONFOUNDER_DELTA: 54-tissue regression with MKI67+TOP2A control quantifies exact proliferation attenuation across LMNA, NAMPT, ATP2A2, ODC1, and DNA repair.'}`

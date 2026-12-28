@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 39 across 13 suites (082A, 108J, 112A, 112D, CONN03C, CONN07A, rBH, rDrugN, rHMed, rHerbs, rNutr, rOnc)
+- **Matched Live Studies:** 54 across 20 suites (082A, 108J, 112A, 112D, CONN03C, CONN07A, CONN08, CONN10, CONN25, EMOL02, EMOL03, EMOL04)
 
 ## Summary
 Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp metabolomics with proteostasis stress across neurodegenerative and metabolic studies.
@@ -19,12 +19,12 @@ Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp meta
 - `CONN03CvD` (CONN03C, rigor=S1_GOLD/100.0, finding=A+): GTEx v8 Wakefield ABF Colocalization & HYP-EC-0009 Firewall for FOXRED2, TXNDC16, KMO & IDO1
 - `CONN03CvF` (CONN03C, rigor=S1_GOLD/100.0, finding=A+): cgr-v2 Adaptive ERAD vs Maladaptive UPR Apoptosis Balance Across AD, Psych & PD Cortex
 - `CONN07AvQ` (CONN07A, rigor=S1_GOLD/100.0, finding=A+): FOXRED2 and TXNDC16 Coordination with ER Folding, ERAD and ER Calcium Homeostasis Across Cardiomyocytes and Cortical Neurons
-- `rBH031` (rBH, rigor=S1_GOLD/100.0, finding=A+): Sulforaphane (NRF2-KEAP1) & GlyNAC Glutathione Synthesis vs. Reductive-Stress & FOXRED2/TXNDC16 ERAD-UPR Balance
-- `rBH042` (rBH, rigor=S1_GOLD/100.0, finding=A+): Oral-Periodontal Bacteremia (N=557), Nitrate-NOS3-EPHX2 Axis & Kynurenine-FOXRED2/TXNDC16 Vascular Concordance
-- `rBH054` (rBH, rigor=S1_GOLD/100.0, finding=A+): Parkinson's Midbrain 41,435-Nucleus Kitagawa Dopaminergic Identity Erosion vs Neuronal Loss & FOXRED2 ERAD Audit
+- `EMOL02vA` (EMOL02, rigor=S1_GOLD/100.0, finding=A+): Multi-Seed Co-Folding Structural Agreement vs ipTM on 334,900 Runs N' Poses / CORE Score Poses
+- `EMOL03vA` (EMOL03, rigor=S1_GOLD/100.0, finding=A+): Co-Folding Memorization vs Zero-Shot Generalization on Runs N' Poses 2025.01 (Zenodo 18366081) & PLINDER
+- `EMOL04vJ` (EMOL04, rigor=S1_GOLD/100.0, finding=A+): Tsuboyama Mega-Scale Folding Stability & Double-Mutant Epistasis (Zenodo 7992926)
 
 ## Contradictory / Opposing Evidence
-- No direct contradiction IDs linked; verify context-dependence manually.
+- `TENS-0015`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

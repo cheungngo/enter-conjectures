@@ -1,22 +1,18 @@
-# BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene STIM1 converges across 8 suites (9 studies)
+# BRIDGE-017: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 5 studies
 
-- **Source Connection:** `CONN-00048` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.56` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00547` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.06` | **Priority Score:** `79.55`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:STIM1 across 8 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ATP5F1A across 5 suites.
 
 ## Supporting Studies
-- `108EvI` (108Ev)
-- `108IvM` (108I)
 - `ATLAS_V9` (UNKNOWN)
-- `CONN01vA` (CONN01)
-- `EMOL01vD` (EMOL01)
-- `REV002CvX` (REV002C)
-- `rHMed005` (rHMed)
-- `rHMed171` (rHMed)
-- `rSup036` (rSup)
+- `CONN02Cv0` (CONN02C)
+- `CONN04Cv0` (CONN04C)
+- `EMOL09vL` (EMOL09)
+- `jMolPSY016` (jMolPSY)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

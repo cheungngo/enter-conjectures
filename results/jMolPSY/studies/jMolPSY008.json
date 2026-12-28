@@ -1,0 +1,249 @@
+{
+  "study_id": "jMolPSY008",
+  "alias_id": null,
+  "track": "Track 1: Splicing & Isoforms",
+  "title": "OAS1 p46/p42 Protective Splice Isoform in Neuropsychiatric Post-Viral, Long COVID & AD",
+  "ec_anchor": "BRIDGE-001",
+  "genes": [
+    "OAS1",
+    "RNASEL",
+    "RTCB"
+  ],
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + ENTER-MOL-Lambda6",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_data": false,
+  "packages_invoked": [
+    "enter_core",
+    "enter_fmap",
+    "enter_magma",
+    "enter_twas",
+    "entermol_v0.9.0"
+  ],
+  "molpsy_2yr_context": {
+    "n_molpsy_articles": 10,
+    "sample_pmids": [
+      "42844313",
+      "42521762",
+      "42297936",
+      "41741704",
+      "41654652",
+      "41388145"
+    ]
+  },
+  "verdict": "SUPPORTED_ISOFORM_ARCHITECTURE",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 97.5,
+  "finding_tier": "A+",
+  "falsification_triggered": false,
+  "composite_priority_score": 88.5,
+  "bot_miss_tokens": [],
+  "bot_miss_count": 0,
+  "summary_statistics": {
+    "acat_brain_eqtl_p": null,
+    "acat_brain_sqtl_p": 6.567310000000001e-26,
+    "acat_blood_eqtl_p": null,
+    "max_ot_psych_genetic_score": 0.2147,
+    "max_ot_psych_overall_score": 0.4482,
+    "enter_mol_ot_fibre": {
+      "label": "jMolPSY008_OT_genetic_fibre",
+      "n_observations": 3,
+      "l2_mean": 0.088233,
+      "l2_fibre_variance": 0.008414,
+      "exact_median": 0.05,
+      "l1_mae": 0.071567,
+      "minimax_radius": 0.10735,
+      "precision_standard": "IEEE-754_SEP-088"
+    }
+  },
+  "mode_analysis": {
+    "total_brain_sqtls": 186,
+    "total_brain_eqtls": 0,
+    "sqtl_to_eqtl_ratio": 186.0,
+    "acat_brain_sqtl_p": 6.567310000000001e-26,
+    "acat_brain_eqtl_p": null
+  },
+  "gene_level_gtex": {
+    "OAS1": {
+      "brain_mean_tpm": 1.612,
+      "ba9_tpm": 1.235,
+      "hippocampus_tpm": 1.435,
+      "cerebellum_tpm": 0.968,
+      "whole_blood_tpm": 10.097,
+      "aorta_tpm": 3.421,
+      "tibial_tpm": 2.059,
+      "muscle_tpm": 0.416,
+      "liver_tpm": 7.164,
+      "brain_to_blood_tpm_ratio": 0.122,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 0,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 13,
+      "n_sqtl_total": 250,
+      "n_sqtl_brain": 186,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": null,
+      "min_brain_sqtl_p": 6.56731e-26,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": null
+    },
+    "RNASEL": {
+      "brain_mean_tpm": 1.955,
+      "ba9_tpm": 2.427,
+      "hippocampus_tpm": 1.373,
+      "cerebellum_tpm": 1.278,
+      "whole_blood_tpm": 6.546,
+      "aorta_tpm": 7.511,
+      "tibial_tpm": 5.8,
+      "muscle_tpm": 1.002,
+      "liver_tpm": 1.055,
+      "brain_to_blood_tpm_ratio": 0.37,
+      "n_eqtl_total": 0,
+      "n_eqtl_brain": 0,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 0,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": null,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": null
+    },
+    "RTCB": {
+      "brain_mean_tpm": 37.613,
+      "ba9_tpm": 44.695,
+      "hippocampus_tpm": 23.362,
+      "cerebellum_tpm": 59.211,
+      "whole_blood_tpm": 21.705,
+      "aorta_tpm": 87.723,
+      "tibial_tpm": 89.57,
+      "muscle_tpm": 50.049,
+      "liver_tpm": 34.13,
+      "brain_to_blood_tpm_ratio": 2.058,
+      "n_eqtl_total": 0,
+      "n_eqtl_brain": 0,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 0,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": null,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": null
+    }
+  },
+  "gene_level_opentargets": {
+    "OAS1": {
+      "total_diseases": 377,
+      "n_psych_neuro_assocs": 6,
+      "max_psych_overall_score": 0.3198,
+      "max_psych_genetic_score": 0.2147,
+      "top_psych_assocs": [
+        {
+          "disease": "neurodegenerative disease",
+          "score": 0.3198,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "alcoholic liver disease",
+          "score": 0.1306,
+          "genetic_score": 0.2147
+        },
+        {
+          "disease": "Alzheimer disease",
+          "score": 0.0928,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "early-onset autosomal dominant Alzheimer disease",
+          "score": 0.0811,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "major depressive disorder",
+          "score": 0.0696,
+          "genetic_score": 0.1084
+        }
+      ],
+      "tractability_flags": [
+        "Structure with Ligand",
+        "UniProt loc med conf",
+        "GO CC med conf",
+        "Database Ubiquitination",
+        "Half-life Data"
+      ]
+    },
+    "RNASEL": {
+      "total_diseases": 215,
+      "n_psych_neuro_assocs": 2,
+      "max_psych_overall_score": 0.0335,
+      "max_psych_genetic_score": 0.05,
+      "top_psych_assocs": [
+        {
+          "disease": "Parkinson disease",
+          "score": 0.0335,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "insomnia",
+          "score": 0.0304,
+          "genetic_score": 0.05
+        }
+      ],
+      "tractability_flags": [
+        "Structure with Ligand",
+        "Database Ubiquitination",
+        "Half-life Data",
+        "Small Molecule Binder"
+      ]
+    },
+    "RTCB": {
+      "total_diseases": 52,
+      "n_psych_neuro_assocs": 4,
+      "max_psych_overall_score": 0.4482,
+      "max_psych_genetic_score": 0.0,
+      "top_psych_assocs": [
+        {
+          "disease": "neurodegenerative disease",
+          "score": 0.4482,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "Alzheimer disease",
+          "score": 0.0037,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "bipolar disorder",
+          "score": 0.0015,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "autism",
+          "score": 0.0015,
+          "genetic_score": 0.0
+        }
+      ],
+      "tractability_flags": [
+        "Structure with Ligand",
+        "UniProt Ubiquitination",
+        "Database Ubiquitination",
+        "Half-life Data"
+      ]
+    }
+  },
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-132",
+    "repo_release": "v138.0.0",
+    "grader_version": "2.122.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_tier": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-132 certified live public-data SUPPORTED_ISOFORM_ARCHITECTURE (A+)."
+  }
+}

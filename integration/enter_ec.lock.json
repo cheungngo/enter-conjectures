@@ -1,6 +1,6 @@
 {
   "schema": "ENTER-EC-LOCK/1.0",
-  "enter_conjectures_version": "124.0.0",
+  "enter_conjectures_version": "138.0.0",
   "enter_genomics_version": "0.6.0",
   "scientific_interface_target": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
   "bar_increment": 0,
@@ -9,7 +9,7 @@
   "legacy_studies_preserved": 146,
   "v8_entergeno_studies_preserved": 34,
   "v9_crosswalk_entergeno_studies_added": 59,
-  "total_studies": 3064,
+  "total_studies": 3662,
   "crosswalk_algorithms": [
     "ALG-01",
     "ALG-02",
@@ -51,11 +51,11 @@
   },
   "integrated_grader": {
     "package": "enter_conjectures_grader",
-    "version": "2.107.0",
+    "version": "2.113.0",
     "results_dir": "results/grader",
     "outputs_files": 14,
-    "graded_studies": 2764,
-    "graded_suites": 107,
+    "graded_studies": 3259,
+    "graded_suites": 112,
     "graded_new_v11_v21_studies": 235,
     "graded_conjectures": 342,
     "graded_atlas_v9_targets": 29,
@@ -137,8 +137,8 @@
       "C6"
     ]
   },
-  "version": "121.0.0",
-  "total_suites": 107,
+  "version": "136.0.0",
+  "total_suites": 142,
   "suite_entergeno3": {
     "series": "ENTERGENO-3",
     "enter_genomics_version": "0.9.0",
@@ -721,9 +721,9 @@
     "bridge006_firewall_split": "8/8 ERAD CNS-balanced vs 8/8 KYN peripheral-bias",
     "ursodiol_bystander_inflation": 50.284
   },
-  "grader_version": "2.105.0",
-  "drift_issues": 115,
-  "latest_suite": "EMOL01 (EMOL01_R1, 25 studies)",
+  "grader_version": "2.122.0",
+  "drift_issues": 130,
+  "latest_suite": "EMOL11 (Phase III Second Suite, 27 studies)",
   "suite_conn04c_r1": {
     "version": "1.0.0",
     "studies": 9,
@@ -1166,5 +1166,256 @@
     "loto_40track_802claim_auroc": 0.9582,
     "grader_version": "2.108.0",
     "drift_id": "DRIFT-118"
+  },
+  "suite_ronc_w5_unified_101": {
+    "suite_id": "rOnc",
+    "revision": "rOnc_W5_Unified_101",
+    "version": "5.0.0",
+    "n_studies": 101,
+    "study_range": "rOnc000-rOnc100",
+    "tracks": "Tracks A-Y (W1 21 + W2 20 + W3 20 + W4 20 + W5 20)",
+    "deduplicated_public_datasets": 457,
+    "conn_ronc_edges": 96,
+    "tens_ronc_contradictions": 38,
+    "hyp_ec_closed": "53/53",
+    "bridges_closed": "20/20",
+    "lowo_5wave_brier": 0.001029,
+    "lowo_5wave_auroc": 1.0,
+    "loto_25track_brier": 0.000964,
+    "decoupled_finding_tiers": {
+      "A+": 90,
+      "A": 4,
+      "B": 1,
+      "D": 6
+    },
+    "grader_version": "2.109.0",
+    "drift_id": "DRIFT-119"
+  },
+  "suite_emol05_r1": {
+    "suite_id": "EMOL05",
+    "revision": "EMOL05_R1",
+    "version": "1.0.0",
+    "studies": 27,
+    "study_range": "EMOL05v0-EMOL05vZ",
+    "tracks": 8,
+    "enter_mol_subsystems": 12,
+    "enter_genomics_packages": 11,
+    "separation_rules": 44,
+    "decoupled_finding_tiers": {
+      "A+": 20,
+      "A": 3,
+      "B": 3,
+      "D": 1
+    },
+    "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+    "grader_version": "2.112.0",
+    "drift_id": "DRIFT-122",
+    "bar_increment": 0,
+    "public_data_only": true
+  },
+  "suite_emol06_r1": {
+    "suite_id": "EMOL06",
+    "revision": "EMOL06_R1",
+    "version": "1.0.0",
+    "studies": 27,
+    "study_range": "EMOL06v0-EMOL06vZ",
+    "tracks": 8,
+    "enter_mol_subsystems": 12,
+    "enter_genomics_packages": 11,
+    "separation_rules": 51,
+    "decoupled_finding_tiers": {
+      "A+": 21,
+      "A": 4,
+      "B": 2
+    },
+    "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
+    "grader_version": "2.113.0",
+    "drift_id": "DRIFT-123",
+    "bar_increment": 0,
+    "public_data_only": true
+  },
+  "suite_emol07_r1": {
+    "suite_id": "EMOL07",
+    "revision": "EMOL07_R1",
+    "version": "1.0.0",
+    "repo_release": "v130.0.0",
+    "study_range": "EMOL07v0-EMOL07vZ",
+    "n_studies": 27,
+    "s1_gold": 27,
+    "finding_tiers": {
+      "A+": 18,
+      "A": 4,
+      "B": 5
+    },
+    "enter_mol_version": "0.8.0",
+    "public_data_files": 107,
+    "sealed_files": 31,
+    "merkle_root_sha256": "cdae4bc0ce18003507b2ba7b3b30a3d1ca07ab775b9a85c8020fb89b934ccf4d",
+    "drift_id": "DRIFT-124"
+  },
+  "suite_emol08_r1": {
+    "suite_id": "EMOL08",
+    "revision": "EMOL08_R1",
+    "version": "1.0.0",
+    "repo_release": "v131.0.0",
+    "study_range": "EMOL08v0-EMOL08vZ",
+    "n_studies": 27,
+    "s1_gold": 27,
+    "finding_tiers": {
+      "A+": 18,
+      "A": 5,
+      "B": 4
+    },
+    "enter_mol_version": "0.9.0",
+    "public_data_files": 105,
+    "sealed_files": 31,
+    "merkle_root_sha256": "5130ccb6f1ba8ede16dda631dcbd8e274543afd7a53d98291fd437ad7b1b2144",
+    "trace_2_0_snapshot_sha256": "a1aef1de0af2c3ecb65edf01ef33dd202fe1efb99832659d2eed1b34c925e43d",
+    "drift_id": "DRIFT-125"
+  },
+  "suite_emol09_r1": {
+    "suite_id": "EMOL09",
+    "revision": "EMOL09_R1",
+    "version": "1.0.0",
+    "repo_release": "v132.0.0",
+    "study_range": "EMOL09v0-EMOL09vZ",
+    "n_studies": 27,
+    "cumulative_emol_studies": 241,
+    "s1_gold": 27,
+    "finding_tiers": {
+      "A+": 20,
+      "A": 4,
+      "B": 3
+    },
+    "enter_mol_version": "0.9.0",
+    "public_data_files": 84,
+    "sealed_files": 31,
+    "merkle_root_sha256": "5c60ea2d655eb194a426575132ad55141c549a1c792067ab1321a4c35c30ccf6",
+    "trace_2_0_snapshot_sha256": "94099957f4e6be0e21d5d2cd6f7849212d50e8920abbbf6bb42ea408ae570722",
+    "drift_id": "DRIFT-126"
+  },
+  "suites_conn08_conn15_r1": {
+    "suites": [
+      "CONN08",
+      "CONN09",
+      "CONN10",
+      "CONN11",
+      "CONN12",
+      "CONN13",
+      "CONN14",
+      "CONN15"
+    ],
+    "repo_release": "v133.0.0",
+    "study_range": "CONN08vA-CONN15vG",
+    "n_suites": 8,
+    "n_studies": 56,
+    "s1_gold": 56,
+    "bot_miss_tokens": 16,
+    "sealed_files": 74,
+    "merkle_root_sha256": "6e05e29a31744c1c2d7f9d3e2cccc0c616a41dd30c5389718bfd973209b497c2",
+    "drift_id": "DRIFT-127"
+  },
+  "suite_emol10_r1": {
+    "suite": "EMOL10",
+    "release": "EMOL10_R1",
+    "repo_release": "v134.0.0",
+    "study_range": "EMOL10v0-EMOL10vZ",
+    "n_studies": 27,
+    "cumulative_emol01_to_emol10_studies": 268,
+    "s1_gold": 27,
+    "finding_tiers": {
+      "A+": 19,
+      "A": 4,
+      "B": 4
+    },
+    "sealed_files": 37,
+    "merkle_root_sha256": "92dd1b75929b3a41c14c72bd40452af89cbe14a248bd0eb65e9478894dcef1cf",
+    "incoming_raw_merkle_root_sha256": "31bef8b40bf221d6645602a5fae640036ff85af3eaaa0b583564917c38a57d83",
+    "trace_v2_snapshot_id": "ff35af73b4bed527954e1a340dc2e17c0fac573ba2e38c6045e116e7a6edf0a2",
+    "drift_id": "DRIFT-128"
+  },
+  "suites_conn16_conn23_r1": {
+    "suites": [
+      "CONN16",
+      "CONN17",
+      "CONN18",
+      "CONN19",
+      "CONN20",
+      "CONN21",
+      "CONN22",
+      "CONN23"
+    ],
+    "repo_release": "v135.0.0",
+    "study_range": "CONN16vA-CONN23vG",
+    "n_suites": 8,
+    "n_studies": 56,
+    "finding_tiers": {
+      "A+": 23,
+      "A": 19,
+      "B": 6,
+      "M": 8
+    },
+    "bot_miss_tokens": 15,
+    "sealed_files": 73,
+    "merkle_root_sha256": "63284ab7b699236de088cec805c3ff4928e4a1925405b040695bdb265b49dfca",
+    "drift_id": "DRIFT-129"
+  },
+  "suite_emol11_r1": {
+    "suite": "EMOL11",
+    "release": "EMOL11_R1",
+    "repo_release": "v136.0.0",
+    "study_range": "EMOL11v0-EMOL11vZ",
+    "n_studies": 27,
+    "cumulative_emol01_to_emol11_studies": 295,
+    "s1_gold": 27,
+    "finding_tiers": {
+      "A+": 20,
+      "A": 4,
+      "B": 3
+    },
+    "sealed_files": 37,
+    "merkle_root_sha256": "901673bc9b7af7dc334db84afb97bc8ae0f3365fb6d7bfb512b7dfb1917601bd",
+    "incoming_raw_merkle_root_sha256": "6c1c02f4eaeec96e9ded8820b238e4d4902858dc214bb89b75c955edb03be0fc",
+    "trace_v2_snapshot_id": "7c2e46a680b356c622ec27c4d75afee92ca9941b8ba1f8bf75bb4fc6bf931652",
+    "drift_id": "DRIFT-130"
+  },
+  "suites_conn24_conn31_r1": {
+    "suite_range": "CONN24-CONN31",
+    "release": "CONN24_CONN31_R1",
+    "repo_release": "v137.0.0",
+    "study_range": "CONN24vA-CONN31vG",
+    "n_suites": 8,
+    "n_studies": 56,
+    "cumulative_conn08_to_conn31_studies": 168,
+    "s1_gold": 50,
+    "finding_tiers": {
+      "A+": 31,
+      "A": 16,
+      "B": 3,
+      "M": 6
+    },
+    "bot_miss_tokens": 9,
+    "sealed_files": 76,
+    "merkle_root_sha256": "eb32bf6b41f9204fc31a7369e0ed1c0412ab145e698d7a8323a846f87639b4df",
+    "drift_id": "DRIFT-131",
+    "s5_staged_only": 6
+  },
+  "suite_jmolpsy_r1": {
+    "suite": "jMolPSY",
+    "release": "jMolPSY_R1",
+    "repo_release": "v138.0.0",
+    "study_range": "jMolPSY001-jMolPSY100",
+    "n_studies": 100,
+    "s1_gold": 100,
+    "finding_tiers": {
+      "A+": 72,
+      "A": 14,
+      "B": 3,
+      "D": 11
+    },
+    "bot_miss_tokens": 15,
+    "sealed_files": 106,
+    "merkle_root_sha256": "3fa6a98b5d57f91f951c29fa62d37906f734d803c00add2062e27195e409e779",
+    "drift_id": "DRIFT-132"
   }
 }

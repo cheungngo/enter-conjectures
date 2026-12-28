@@ -1,0 +1,218 @@
+{
+  "study_id": "jMolPSY015",
+  "alias_id": null,
+  "track": "Track 2: Bioenergetics & OXPHOS",
+  "title": "HYP-EC-0048 Empirical Test: CD40 Immune Costimulation x NDUFS1 Mitochondrial Crosstalk in MDD & Psychosis",
+  "ec_anchor": "HYP-EC-0048",
+  "genes": [
+    "CD40",
+    "NDUFS1"
+  ],
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + ENTER-MOL-Lambda6",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_data": false,
+  "packages_invoked": [
+    "cgr_enter",
+    "enter_core",
+    "enter_fmap",
+    "enter_magma",
+    "enter_twas",
+    "entermol_v0.9.0"
+  ],
+  "molpsy_2yr_context": {
+    "n_molpsy_articles": 159,
+    "sample_pmids": [
+      "43193571",
+      "43173216",
+      "43155136",
+      "43155135",
+      "43113774",
+      "43113773"
+    ]
+  },
+  "verdict": "FALSIFIED_NO_PPI_OR_COEXPRESSION_BRIDGE",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 97.5,
+  "finding_tier": "D",
+  "falsification_triggered": true,
+  "composite_priority_score": 91.0,
+  "bot_miss_tokens": [],
+  "bot_miss_count": 0,
+  "summary_statistics": {
+    "acat_brain_eqtl_p": 1.2617684674864904e-12,
+    "acat_brain_sqtl_p": null,
+    "acat_blood_eqtl_p": null,
+    "max_ot_psych_genetic_score": 0.7649,
+    "max_ot_psych_overall_score": 0.6026,
+    "enter_mol_ot_fibre": {
+      "label": "jMolPSY015_OT_genetic_fibre",
+      "n_observations": 2,
+      "l2_mean": 0.38245,
+      "l2_fibre_variance": 0.146268,
+      "exact_median": 0.38245,
+      "l1_mae": 0.38245,
+      "minimax_radius": 0.38245,
+      "precision_standard": "IEEE-754_SEP-088"
+    }
+  },
+  "mode_analysis": {
+    "string_pairs": [
+      {
+        "pair": "CD40<->NDUFS1",
+        "direct_string_score": null,
+        "shared_neighbors_n": 0,
+        "shared_neighbors_sample": [],
+        "live_string_adamic_adar": 0
+      }
+    ],
+    "max_direct_string_score": 0.0,
+    "max_live_string_aa": 0,
+    "gtex_54tissue_spearman_rho": 0.0994,
+    "gtex_54tissue_spearman_p": 0.4743233600089266,
+    "n_shared_gtex_tissues": 54
+  },
+  "gene_level_gtex": {
+    "CD40": {
+      "brain_mean_tpm": 4.661,
+      "ba9_tpm": 2.553,
+      "hippocampus_tpm": 2.719,
+      "cerebellum_tpm": 10.873,
+      "whole_blood_tpm": 4.954,
+      "aorta_tpm": 37.403,
+      "tibial_tpm": 20.043,
+      "muscle_tpm": 5.185,
+      "liver_tpm": 7.676,
+      "brain_to_blood_tpm_ratio": 0.514,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 2,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 250,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": 1.2391e-05,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": 0.3598
+    },
+    "NDUFS1": {
+      "brain_mean_tpm": 15.552,
+      "ba9_tpm": 22.579,
+      "hippocampus_tpm": 10.714,
+      "cerebellum_tpm": 20.677,
+      "whole_blood_tpm": 3.438,
+      "aorta_tpm": 16.46,
+      "tibial_tpm": 20.511,
+      "muscle_tpm": 50.582,
+      "liver_tpm": 13.1,
+      "brain_to_blood_tpm_ratio": 6.548,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 66,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 0,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": 6.30861e-13,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": 0.3288
+    }
+  },
+  "gene_level_opentargets": {
+    "CD40": {
+      "total_diseases": 1061,
+      "n_psych_neuro_assocs": 8,
+      "max_psych_overall_score": 0.4681,
+      "max_psych_genetic_score": 0.7649,
+      "top_psych_assocs": [
+        {
+          "disease": "bipolar disorder",
+          "score": 0.4681,
+          "genetic_score": 0.7649
+        },
+        {
+          "disease": "post-traumatic stress disorder",
+          "score": 0.4127,
+          "genetic_score": 0.6769
+        },
+        {
+          "disease": "insomnia",
+          "score": 0.3604,
+          "genetic_score": 0.5894
+        },
+        {
+          "disease": "attention deficit-hyperactivity disorder",
+          "score": 0.3177,
+          "genetic_score": 0.4898
+        },
+        {
+          "disease": "major depressive disorder",
+          "score": 0.2838,
+          "genetic_score": 0.453
+        }
+      ],
+      "tractability_flags": [
+        "Advanced Clinical",
+        "GO CC high conf",
+        "UniProt loc med conf",
+        "UniProt SigP or TMHMM",
+        "Half-life Data",
+        "Small Molecule Binder"
+      ]
+    },
+    "NDUFS1": {
+      "total_diseases": 655,
+      "n_psych_neuro_assocs": 6,
+      "max_psych_overall_score": 0.6026,
+      "max_psych_genetic_score": 0.0,
+      "top_psych_assocs": [
+        {
+          "disease": "Parkinson disease",
+          "score": 0.6026,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "neurodegenerative disease",
+          "score": 0.5667,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "Alzheimer disease",
+          "score": 0.5273,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "non-alcoholic fatty liver",
+          "score": 0.3723,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "aging",
+          "score": 0.2813,
+          "genetic_score": 0.0
+        }
+      ],
+      "tractability_flags": [
+        "Approved Drug",
+        "Structure with Ligand",
+        "UniProt loc med conf",
+        "Database Ubiquitination",
+        "Half-life Data"
+      ]
+    }
+  },
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "D",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-132",
+    "repo_release": "v138.0.0",
+    "grader_version": "2.122.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_tier": "D",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "D",
+    "note": "DRIFT-132 certified live public-data FALSIFIED_NO_PPI_OR_COEXPRESSION_BRIDGE (D)."
+  }
+}

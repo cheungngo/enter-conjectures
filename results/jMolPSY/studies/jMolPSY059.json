@@ -1,0 +1,215 @@
+{
+  "study_id": "jMolPSY059",
+  "alias_id": null,
+  "track": "Track 6: ERAD, Kynurenine & Ferroptosis",
+  "title": "CCT/TRiC Chaperonin (TCP1) Negative-Control Benchmark vs Proteostasis in Psychiatric GWAS",
+  "ec_anchor": "BRIDGE-006",
+  "genes": [
+    "TCP1",
+    "BECN1",
+    "FOXRED2"
+  ],
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + ENTER-MOL-Lambda6",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_data": false,
+  "packages_invoked": [
+    "enter_core",
+    "enter_fmap",
+    "enter_magma",
+    "enter_twas",
+    "entermol_v0.9.0"
+  ],
+  "molpsy_2yr_context": {
+    "n_molpsy_articles": 2,
+    "sample_pmids": [
+      "42457857",
+      "40181190"
+    ]
+  },
+  "verdict": "SUPPORTED_NEGATIVE_CONTROL_CALIBRATED",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 97.5,
+  "finding_tier": "A+",
+  "falsification_triggered": false,
+  "composite_priority_score": 88.1,
+  "bot_miss_tokens": [],
+  "bot_miss_count": 0,
+  "summary_statistics": {
+    "acat_brain_eqtl_p": null,
+    "acat_brain_sqtl_p": null,
+    "acat_blood_eqtl_p": null,
+    "max_ot_psych_genetic_score": 0.0,
+    "max_ot_psych_overall_score": 0.5523,
+    "enter_mol_ot_fibre": {
+      "label": "jMolPSY059_OT_genetic_fibre",
+      "n_observations": 3,
+      "l2_mean": 0.0,
+      "l2_fibre_variance": 0.0,
+      "exact_median": 0.0,
+      "l1_mae": 0.0,
+      "minimax_radius": 0.0,
+      "precision_standard": "IEEE-754_SEP-088"
+    }
+  },
+  "mode_analysis": {
+    "tcp1_negative_control_ot_genetic": 0.0,
+    "tcp1_ba9_eqtls": 0,
+    "calibration_pass": true
+  },
+  "gene_level_gtex": {
+    "TCP1": {
+      "brain_mean_tpm": 66.348,
+      "ba9_tpm": 83.294,
+      "hippocampus_tpm": 49.93,
+      "cerebellum_tpm": 90.386,
+      "whole_blood_tpm": 34.926,
+      "aorta_tpm": 108.128,
+      "tibial_tpm": 130.839,
+      "muscle_tpm": 83.162,
+      "liver_tpm": 36.922,
+      "brain_to_blood_tpm_ratio": 2.384,
+      "n_eqtl_total": 0,
+      "n_eqtl_brain": 0,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 0,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": null,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": null
+    },
+    "BECN1": {
+      "brain_mean_tpm": 22.568,
+      "ba9_tpm": 31.221,
+      "hippocampus_tpm": 15.002,
+      "cerebellum_tpm": 30.089,
+      "whole_blood_tpm": 25.696,
+      "aorta_tpm": 49.106,
+      "tibial_tpm": 65.77,
+      "muscle_tpm": 45.092,
+      "liver_tpm": 9.442,
+      "brain_to_blood_tpm_ratio": 1.215,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 0,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 2,
+      "n_sqtl_total": 46,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": null,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": null
+    },
+    "FOXRED2": {
+      "brain_mean_tpm": 12.927,
+      "ba9_tpm": 19.269,
+      "hippocampus_tpm": 9.123,
+      "cerebellum_tpm": 19.197,
+      "whole_blood_tpm": 0.392,
+      "aorta_tpm": 4.759,
+      "tibial_tpm": 4.757,
+      "muscle_tpm": 4.036,
+      "liver_tpm": 3.159,
+      "brain_to_blood_tpm_ratio": 47.879,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 0,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 1,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": null,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": null
+    }
+  },
+  "gene_level_opentargets": {
+    "TCP1": {
+      "total_diseases": 176,
+      "n_psych_neuro_assocs": 0,
+      "max_psych_overall_score": 0.0,
+      "max_psych_genetic_score": 0.0,
+      "top_psych_assocs": [],
+      "tractability_flags": [
+        "Structure with Ligand",
+        "Database Ubiquitination",
+        "Half-life Data"
+      ]
+    },
+    "BECN1": {
+      "total_diseases": 913,
+      "n_psych_neuro_assocs": 3,
+      "max_psych_overall_score": 0.5523,
+      "max_psych_genetic_score": 0.0,
+      "top_psych_assocs": [
+        {
+          "disease": "neurodegenerative disease",
+          "score": 0.5523,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "Alzheimer disease",
+          "score": 0.1004,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "schizophrenia",
+          "score": 0.0931,
+          "genetic_score": 0.0
+        }
+      ],
+      "tractability_flags": [
+        "Structure with Ligand",
+        "UniProt loc high conf",
+        "UniProt Ubiquitination",
+        "Database Ubiquitination",
+        "Half-life Data"
+      ]
+    },
+    "FOXRED2": {
+      "total_diseases": 35,
+      "n_psych_neuro_assocs": 3,
+      "max_psych_overall_score": 0.2734,
+      "max_psych_genetic_score": 0.0,
+      "top_psych_assocs": [
+        {
+          "disease": "Alzheimer disease",
+          "score": 0.2734,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "neurodegenerative disease",
+          "score": 0.2727,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "Parkinson disease",
+          "score": 0.2727,
+          "genetic_score": 0.0
+        }
+      ],
+      "tractability_flags": [
+        "UniProt SigP or TMHMM",
+        "Database Ubiquitination",
+        "Half-life Data"
+      ]
+    }
+  },
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-132",
+    "repo_release": "v138.0.0",
+    "grader_version": "2.122.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_tier": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "note": "DRIFT-132 decoupled grading: negative-control calibration / capstone governance study decoupled from A+ to S1_GOLD x Tier A (REPLICATED)."
+  }
+}

@@ -1,19 +1,24 @@
-# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene NUP153 converges across 6 suites (6 studies)
+# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene LIMD1 converges across 8 suites (11 studies)
 
-- **Source Connection:** `CONN-00036` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.2` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00031` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.34` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:NUP153 across 6 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:LIMD1 across 8 suites.
 
 ## Supporting Studies
-- `ATLAS_V9` (UNKNOWN)
-- `CONN05vD` (CONN05)
-- `rBH058` (rBH)
-- `rDrugN049` (rDrugN)
-- `rNutr149` (rNutr)
-- `rOnc025` (rOnc)
+- `082AvB` (082A)
+- `CONN14vB` (CONN14)
+- `CONN14vC` (CONN14)
+- `CONN14vF` (CONN14)
+- `CONN14vG` (CONN14)
+- `CONN17vD` (CONN17)
+- `CONN20vC` (CONN20)
+- `REV002CvJ` (REV002C)
+- `jMolPSY071` (jMolPSY)
+- `rBH037` (rBH)
+- `rHMed224` (rHMed)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

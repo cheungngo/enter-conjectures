@@ -1,0 +1,208 @@
+{
+  "study_id": "jMolPSY013",
+  "alias_id": null,
+  "track": "Track 2: Bioenergetics & OXPHOS",
+  "title": "HYP-EC-0041 Empirical Test: SLC7A11-NDUFS1 Redox-OXPHOS Coupling Across MDD, SCZ & AD",
+  "ec_anchor": "HYP-EC-0041",
+  "genes": [
+    "SLC7A11",
+    "NDUFS1"
+  ],
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + ENTER-MOL-Lambda6",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_data": false,
+  "packages_invoked": [
+    "cgr_enter",
+    "enter_core",
+    "enter_fmap",
+    "enter_magma",
+    "enter_twas",
+    "entermol_v0.9.0"
+  ],
+  "molpsy_2yr_context": {
+    "n_molpsy_articles": 60,
+    "sample_pmids": [
+      "43167374",
+      "43113774",
+      "43113773",
+      "43079001",
+      "42963367",
+      "42928374"
+    ]
+  },
+  "verdict": "FALSIFIED_NO_PPI_OR_COEXPRESSION_BRIDGE",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 97.5,
+  "finding_tier": "D",
+  "falsification_triggered": true,
+  "composite_priority_score": 89.0,
+  "bot_miss_tokens": [],
+  "bot_miss_count": 0,
+  "summary_statistics": {
+    "acat_brain_eqtl_p": 1.2617684674864904e-12,
+    "acat_brain_sqtl_p": null,
+    "acat_blood_eqtl_p": null,
+    "max_ot_psych_genetic_score": 0.563,
+    "max_ot_psych_overall_score": 0.6026,
+    "enter_mol_ot_fibre": {
+      "label": "jMolPSY013_OT_genetic_fibre",
+      "n_observations": 2,
+      "l2_mean": 0.2815,
+      "l2_fibre_variance": 0.079242,
+      "exact_median": 0.2815,
+      "l1_mae": 0.2815,
+      "minimax_radius": 0.2815,
+      "precision_standard": "IEEE-754_SEP-088"
+    }
+  },
+  "mode_analysis": {
+    "string_pairs": [
+      {
+        "pair": "SLC7A11<->NDUFS1",
+        "direct_string_score": null,
+        "shared_neighbors_n": 0,
+        "shared_neighbors_sample": [],
+        "live_string_adamic_adar": 0
+      }
+    ],
+    "max_direct_string_score": 0.0,
+    "max_live_string_aa": 0,
+    "gtex_54tissue_spearman_rho": -0.2049,
+    "gtex_54tissue_spearman_p": 0.13724367648030034,
+    "n_shared_gtex_tissues": 54
+  },
+  "gene_level_gtex": {
+    "SLC7A11": {
+      "brain_mean_tpm": 8.141,
+      "ba9_tpm": 8.454,
+      "hippocampus_tpm": 6.157,
+      "cerebellum_tpm": 5.419,
+      "whole_blood_tpm": 0.158,
+      "aorta_tpm": 1.18,
+      "tibial_tpm": 0.165,
+      "muscle_tpm": 0.046,
+      "liver_tpm": 0.038,
+      "brain_to_blood_tpm_ratio": 50.303,
+      "n_eqtl_total": 207,
+      "n_eqtl_brain": 10,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 0,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": 2.346e-08,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": 0.6921
+    },
+    "NDUFS1": {
+      "brain_mean_tpm": 15.552,
+      "ba9_tpm": 22.579,
+      "hippocampus_tpm": 10.714,
+      "cerebellum_tpm": 20.677,
+      "whole_blood_tpm": 3.438,
+      "aorta_tpm": 16.46,
+      "tibial_tpm": 20.511,
+      "muscle_tpm": 50.582,
+      "liver_tpm": 13.1,
+      "brain_to_blood_tpm_ratio": 6.548,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 66,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 0,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": 6.30861e-13,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": 0.3288
+    }
+  },
+  "gene_level_opentargets": {
+    "SLC7A11": {
+      "total_diseases": 1082,
+      "n_psych_neuro_assocs": 3,
+      "max_psych_overall_score": 0.3432,
+      "max_psych_genetic_score": 0.563,
+      "top_psych_assocs": [
+        {
+          "disease": "alcohol drinking",
+          "score": 0.3432,
+          "genetic_score": 0.563
+        },
+        {
+          "disease": "schizophrenia",
+          "score": 0.3336,
+          "genetic_score": 0.5347
+        },
+        {
+          "disease": "Parkinson disease",
+          "score": 0.0936,
+          "genetic_score": 0.0
+        }
+      ],
+      "tractability_flags": [
+        "Structure with Ligand",
+        "High-Quality Ligand",
+        "UniProt loc high conf",
+        "GO CC high conf",
+        "UniProt SigP or TMHMM",
+        "UniProt Ubiquitination"
+      ]
+    },
+    "NDUFS1": {
+      "total_diseases": 655,
+      "n_psych_neuro_assocs": 6,
+      "max_psych_overall_score": 0.6026,
+      "max_psych_genetic_score": 0.0,
+      "top_psych_assocs": [
+        {
+          "disease": "Parkinson disease",
+          "score": 0.6026,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "neurodegenerative disease",
+          "score": 0.5667,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "Alzheimer disease",
+          "score": 0.5273,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "non-alcoholic fatty liver",
+          "score": 0.3723,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "aging",
+          "score": 0.2813,
+          "genetic_score": 0.0
+        }
+      ],
+      "tractability_flags": [
+        "Approved Drug",
+        "Structure with Ligand",
+        "UniProt loc med conf",
+        "Database Ubiquitination",
+        "Half-life Data"
+      ]
+    }
+  },
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "D",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-132",
+    "repo_release": "v138.0.0",
+    "grader_version": "2.122.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_tier": "D",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "D",
+    "note": "DRIFT-132 certified live public-data FALSIFIED_NO_PPI_OR_COEXPRESSION_BRIDGE (D)."
+  }
+}

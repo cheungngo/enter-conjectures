@@ -1,0 +1,223 @@
+{
+  "study_id": "jMolPSY041",
+  "alias_id": null,
+  "track": "Track 5: Sex, XCI & Neurosteroids",
+  "title": "Human Habenula & Prefrontal ESR2 Genetic-Transcriptomic Validation (BRIDGE-011)",
+  "ec_anchor": "BRIDGE-011",
+  "genes": [
+    "ESR2",
+    "ESR1"
+  ],
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + ENTER-MOL-Lambda6",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_data": false,
+  "packages_invoked": [
+    "enter_core",
+    "enter_fmap",
+    "enter_magma",
+    "enter_twas",
+    "entermol_v0.9.0"
+  ],
+  "molpsy_2yr_context": {
+    "n_molpsy_articles": 20,
+    "sample_pmids": [
+      "42711407",
+      "42624902",
+      "42552418",
+      "42135523",
+      "41986742",
+      "41872515"
+    ]
+  },
+  "verdict": "SUPPORTED_STRUCTURAL_GENETIC",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 97.5,
+  "finding_tier": "A+",
+  "falsification_triggered": false,
+  "composite_priority_score": 91.5,
+  "bot_miss_tokens": [],
+  "bot_miss_count": 0,
+  "summary_statistics": {
+    "acat_brain_eqtl_p": 8.540969997916648e-08,
+    "acat_brain_sqtl_p": null,
+    "acat_blood_eqtl_p": null,
+    "max_ot_psych_genetic_score": 0.7576,
+    "max_ot_psych_overall_score": 0.4926,
+    "enter_mol_ot_fibre": {
+      "label": "jMolPSY041_OT_genetic_fibre",
+      "n_observations": 2,
+      "l2_mean": 0.72755,
+      "l2_fibre_variance": 0.000903,
+      "exact_median": 0.72755,
+      "l1_mae": 0.03005,
+      "minimax_radius": 0.03005,
+      "precision_standard": "IEEE-754_SEP-088"
+    }
+  },
+  "mode_analysis": {
+    "alphafold_structures": {
+      "ESR2": {
+        "uniprot": "Q92731",
+        "entryId": "AF-Q92731-F1",
+        "globalMetricValue": 69.31,
+        "fractionPlddtVeryHigh": 0.455,
+        "fractionPlddtConfident": 0.104,
+        "fractionPlddtLow": 0.038,
+        "fractionPlddtVeryLow": 0.404,
+        "uniprotEnd": 530
+      }
+    },
+    "alphafold_plddt_fibre": {
+      "label": "jMolPSY041_AlphaFold_pLDDT",
+      "n": 1,
+      "status": "UNEVALUATED"
+    },
+    "acat_brain_eqtl_p": 8.540969997916648e-08,
+    "max_ot_genetic_score": 0.7576
+  },
+  "gene_level_gtex": {
+    "ESR2": {
+      "brain_mean_tpm": 0.167,
+      "ba9_tpm": 0.087,
+      "hippocampus_tpm": 0.058,
+      "cerebellum_tpm": 0.661,
+      "whole_blood_tpm": 0.262,
+      "aorta_tpm": 0.243,
+      "tibial_tpm": 0.145,
+      "muscle_tpm": 0.384,
+      "liver_tpm": 0.161,
+      "brain_to_blood_tpm_ratio": 0.319,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 0,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 62,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": null,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": null
+    },
+    "ESR1": {
+      "brain_mean_tpm": 0.317,
+      "ba9_tpm": 0.15,
+      "hippocampus_tpm": 0.12,
+      "cerebellum_tpm": 1.334,
+      "whole_blood_tpm": 0.11,
+      "aorta_tpm": 2.719,
+      "tibial_tpm": 2.774,
+      "muscle_tpm": 0.599,
+      "liver_tpm": 3.527,
+      "brain_to_blood_tpm_ratio": 1.252,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 7,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 148,
+      "n_sqtl_total": 0,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": 8.54097e-08,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": 4.5448
+    }
+  },
+  "gene_level_opentargets": {
+    "ESR2": {
+      "total_diseases": 2493,
+      "n_psych_neuro_assocs": 5,
+      "max_psych_overall_score": 0.4497,
+      "max_psych_genetic_score": 0.6975,
+      "top_psych_assocs": [
+        {
+          "disease": "major depressive disorder",
+          "score": 0.4497,
+          "genetic_score": 0.6975
+        },
+        {
+          "disease": "schizophrenia",
+          "score": 0.4442,
+          "genetic_score": 0.5886
+        },
+        {
+          "disease": "Alzheimer disease",
+          "score": 0.3774,
+          "genetic_score": 0.2753
+        },
+        {
+          "disease": "attention deficit-hyperactivity disorder",
+          "score": 0.2624,
+          "genetic_score": 0.4164
+        },
+        {
+          "disease": "autism spectrum disorder",
+          "score": 0.2571,
+          "genetic_score": 0.4164
+        }
+      ],
+      "tractability_flags": [
+        "Approved Drug",
+        "Structure with Ligand",
+        "High-Quality Ligand",
+        "High-Quality Pocket",
+        "Druggable Family",
+        "Small Molecule Binder"
+      ]
+    },
+    "ESR1": {
+      "total_diseases": 3049,
+      "n_psych_neuro_assocs": 5,
+      "max_psych_overall_score": 0.4926,
+      "max_psych_genetic_score": 0.7576,
+      "top_psych_assocs": [
+        {
+          "disease": "major depressive disorder",
+          "score": 0.4926,
+          "genetic_score": 0.7576
+        },
+        {
+          "disease": "post-traumatic stress disorder",
+          "score": 0.4591,
+          "genetic_score": 0.6424
+        },
+        {
+          "disease": "anxiety disorder",
+          "score": 0.4221,
+          "genetic_score": 0.6883
+        },
+        {
+          "disease": "depressive disorder",
+          "score": 0.4047,
+          "genetic_score": 0.6146
+        },
+        {
+          "disease": "schizophrenia",
+          "score": 0.4018,
+          "genetic_score": 0.0516
+        }
+      ],
+      "tractability_flags": [
+        "Approved Drug",
+        "Structure with Ligand",
+        "High-Quality Ligand",
+        "High-Quality Pocket",
+        "Druggable Family",
+        "UniProt loc high conf"
+      ]
+    }
+  },
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-132",
+    "repo_release": "v138.0.0",
+    "grader_version": "2.122.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_tier": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-132 certified live public-data SUPPORTED_STRUCTURAL_GENETIC (A+)."
+  }
+}

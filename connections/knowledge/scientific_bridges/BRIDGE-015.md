@@ -1,25 +1,25 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene BARD1 converges across 14 suites (19 studies)
+# BRIDGE-015: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for NUP153
 
-- **Source Connection:** `CONN-00005` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.92` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00598` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.23` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:BARD1 across 14 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:NUP153 across 11 suites.
 
 ## Supporting Studies
-- `083FvM` (083F)
-- `084CvK` (084C)
-- `108HvP` (108Hv)
-- `108IvP` (108I)
-- `109AvE` (109A)
-- `109BvB` (109B)
-- `109BvB-ortholog-entergeno` (ENTERGENO3)
-- `CONN04CvF` (CONN04C)
-- `CONN06vD` (CONN06)
-- `CONN07AvS` (CONN07A)
-- `EGC-sci-v17-01-entergeno` (ENTERGENO3)
-- `rHMed016` (rHMed)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN05vD` (CONN05)
+- `CONN09vC` (CONN09)
+- `CONN09vE` (CONN09)
+- `CONN16vB` (CONN16)
+- `CONN17vD` (CONN17)
+- `CONN24vB` (CONN24)
+- `CONN24vF` (CONN24)
+- `jMolPSY082` (jMolPSY)
+- `rBH058` (rBH)
+- `rDrugN049` (rDrugN)
+- `rNutr149` (rNutr)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

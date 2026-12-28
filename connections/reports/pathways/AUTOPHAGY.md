@@ -1,7 +1,7 @@
 # PATHWAY Dossier: AUTOPHAGY
 
 - **Canonical ID:** `PATHWAY:AUTOPHAGY`
-- **Studies:** 16 | **Suites:** 9
+- **Studies:** 18 | **Suites:** 11
 
 ## Linked Atomic Claims
 - `CLM-084CvN-000` (`084CvN` / `084C`): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)', 'title': 'Polyamine/Hypusination (M13), Autophagy (M14) & Senescence vs Quiescence'}`
@@ -14,6 +14,8 @@
 - `CLM-110BvF-001` (`110BvF` / `110B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110BvF', 'summary': 'REPLICATED_TRANSCRIPTIONAL_COUPLING (E=71.25, Grade=C)'}`
 - `CLM-110DvE-000` (`110DvE` / `110D`): REPORTS_PRIMARY_FINDING `{'summary': 'B_TARGETED_GENETIC_TRIANGULATION (Rigor=A, bot_MISS=1)', 'title': 'Genetic Evidence for Bioenergetic, Autophagy and Vesicle-Trafficking Drivers'}`
 - `CLM-110DvE-001` (`110DvE` / `110D`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '110DvE', 'summary': 'B_TARGETED_GENETIC_TRIANGULATION (Rigor=A, bot_MISS=1)'}`
+- `CLM-jMolPSY057-000` (`jMolPSY057` / `jMolPSY`): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_MULTIOMIC_CONVERGENCE: BECN1 Autophagy & Postsynaptic Proteostasis Across ASD, Fragile X & SCZ (anchor=BRIDGE-006)', 'title': 'BECN1 Autophagy & Postsynaptic Proteostasis Across ASD, Fragile X & SCZ'}`
+- `CLM-jMolPSY057-001` (`jMolPSY057` / `jMolPSY`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jMolPSY057', 'summary': 'SUPPORTED_MULTIOMIC_CONVERGENCE: BECN1 Autophagy & Postsynaptic Proteostasis Across ASD, Fragile X & SCZ (anchor=BRIDGE-006)'}`
 - `CLM-rDrugN013-000` (`rDrugN013` / `rDrugN`): REPORTS_PRIMARY_FINDING `{'summary': 'Across 413 human cortical RNA-seq brains (GSE80655, GSE101521, GSE68719), TFEB-lysosomal autophagy couples robustly to FOXRED2/TXNDC16 ERAD (3/3 cohorts positive, ACAT p=1.62e-75) and ferroptosis defense rather than HTR1A; oral P. cubensis trehalose is classif', 'title': 'alpha,alpha-Trehalose Autophagy-ERAD-Kynurenine Coupling (TFEB-FOXRED2-TXNDC16) vs HTR1A in Affective & Neurodegenerative Cortex'}`
 - `CLM-rDrugN013-001` (`rDrugN013` / `rDrugN`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rDrugN013', 'summary': 'Across 413 human cortical RNA-seq brains (GSE80655, GSE101521, GSE68719), TFEB-lysosomal autophagy couples robustly to FOXRED2/TXNDC16 ERAD (3/3 cohorts positive, ACAT p=1.62e-75) and ferroptosis defense rather than HTR1'}`
 - `CLM-rDrugN033-000` (`rDrugN033` / `rDrugN`): REPORTS_PRIMARY_FINDING `{'summary': "Across 515 postmortem human PD, AD, and psychiatric brains (GSE68719, GSE80655, GSE5281), deconvolved TXNDC16->OXPHOS paralog dominance over FOXRED2 is strongly selective for Alzheimer's neurodegeneration (GSE5281 AD N=161: TXNDC16 partial r=0.4769 vs FOXRED2 ", 'title': 'Adaptive ERAD (TXNDC16/SEL1L/VCP) vs. Maladaptive UPR & Ferroptosis (GPX4/SLC7A11) Coupled to TFEB/Trehalose Autophagy Under the BRIDGE-006 '}`
@@ -22,5 +24,3 @@
 - `CLM-rHMed027-001` (`rHMed027` / `rHMed`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rHMed027', 'summary': 'Botanical Modulation of the `LINK-19` Cascade (`ODC1` → `DOHH`/`EIF5A` Hypusination → `ORAI1`/Autophagy) — K1_LIVE_GENOMIC_SUPPORT [W1_R3] (p=7.281278432186604e-15, unified BH q=3.702344965518612e-14, coloc PP.H4=0.2358,'}`
 - `CLM-rHMed282-000` (`rHMed282` / `rHMed`): REPORTS_PRIMARY_FINDING `{'summary': 'Tandem-Repeat Expansion Architecture (C9orf72, ATXN2, HTT) & Poly-Proline/Autophagy Botanical Modulators (Resolving TENS-0009) — K1_LIVE_GENOMIC_SUPPORT [W3_R1] (p=1.9227101451356825e-15, unified BH q=1.0119527079661486e-14, coloc PP.H4=0.9796, GTEx eQTL=1700,', 'title': 'Tandem-Repeat Expansion Architecture (C9orf72, ATXN2, HTT) & Poly-Proline/Autophagy Botanical Modulators (Resolving TENS-0009)'}`
 - `CLM-rHMed282-001` (`rHMed282` / `rHMed`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rHMed282', 'summary': 'Tandem-Repeat Expansion Architecture (C9orf72, ATXN2, HTT) & Poly-Proline/Autophagy Botanical Modulators (Resolving TENS-0009) — K1_LIVE_GENOMIC_SUPPORT [W3_R1] (p=1.9227101451356825e-15, unified BH q=1.0119527079661486e'}`
-- `CLM-rHerbs061-000` (`rHerbs061` / `rHerbs`): REPORTS_PRIMARY_FINDING `{'summary': 'Berberine LDLR/PCSK9 Lipid-Lowering vs. TFEB Autophagy & MitoCarta Complex I Toxicity — p=0.0, BH q=0.0, bot_MISS=0', 'title': 'Berberine LDLR/PCSK9 Lipid-Lowering vs. TFEB Autophagy & MitoCarta Complex I Toxicity'}`
-- `CLM-rHerbs061-001` (`rHerbs061` / `rHerbs`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rHerbs061', 'summary': 'Berberine LDLR/PCSK9 Lipid-Lowering vs. TFEB Autophagy & MitoCarta Complex I Toxicity — p=0.0, BH q=0.0, bot_MISS=0'}`

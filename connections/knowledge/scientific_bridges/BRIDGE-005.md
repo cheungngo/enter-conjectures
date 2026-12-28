@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L2_OBSERVATIONAL_ASSOCIATION`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 100 across 44 suites (011C, 011E, 091J, 091K, 091L, 104A, 104B, 104C, 104D, 105A, 105B, 107A)
+- **Matched Live Studies:** 125 across 54 suites (011C, 011E, 091J, 091K, 091L, 104A, 104B, 104C, 104D, 105A, 105B, 107A)
 
 ## Summary
 Integrates sex-stratified bioenergetic divergence, XCI escape genes, and estrogen receptor signaling across psychiatric and neuroimmune suites.
@@ -25,10 +25,11 @@ Integrates sex-stratified bioenergetic divergence, XCI escape genes, and estroge
 
 ## Contradictory / Opposing Evidence
 - `TENS-0013`
-- `TENS-0044`
-- `TENS-0064`
-- `TENS-0089`
-- `TENS-0090`
+- `TENS-0014`
+- `TENS-0047`
+- `TENS-0067`
+- `TENS-0092`
+- `TENS-0093`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

@@ -1,0 +1,191 @@
+{
+  "study_id": "jMolPSY081",
+  "alias_id": null,
+  "track": "Track 9: Ageing, Lamina, DNA Repair & Viral",
+  "title": "LMNA / LMNB1 Nuclear Lamina & HYP-EC-0047 (LMNA-Quiescence) Audit in Brain Ageing",
+  "ec_anchor": "HYP-EC-0047",
+  "genes": [
+    "LMNA",
+    "LMNB1"
+  ],
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + ENTER-MOL-Lambda6",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_data": false,
+  "packages_invoked": [
+    "enter_core",
+    "enter_fmap",
+    "enter_magma",
+    "enter_twas",
+    "entermol_v0.9.0"
+  ],
+  "molpsy_2yr_context": {
+    "n_molpsy_articles": 305,
+    "sample_pmids": [
+      "43155136",
+      "43132851",
+      "43104009",
+      "43099075",
+      "43086325",
+      "43073515"
+    ]
+  },
+  "verdict": "FALSIFIED_WEAK_GENETIC_SUPPORT",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 97.5,
+  "finding_tier": "D",
+  "falsification_triggered": true,
+  "composite_priority_score": 88.5,
+  "bot_miss_tokens": [],
+  "bot_miss_count": 0,
+  "summary_statistics": {
+    "acat_brain_eqtl_p": null,
+    "acat_brain_sqtl_p": 8.182787780697254e-12,
+    "acat_blood_eqtl_p": 1.8318679906315083e-15,
+    "max_ot_psych_genetic_score": 0.0,
+    "max_ot_psych_overall_score": 0.3887,
+    "enter_mol_ot_fibre": {
+      "label": "jMolPSY081_OT_genetic_fibre",
+      "n_observations": 2,
+      "l2_mean": 0.0,
+      "l2_fibre_variance": 0.0,
+      "exact_median": 0.0,
+      "l1_mae": 0.0,
+      "minimax_radius": 0.0,
+      "precision_standard": "IEEE-754_SEP-088"
+    }
+  },
+  "mode_analysis": {
+    "alphafold_structures": {
+      "LMNA": {
+        "uniprot": "P02545",
+        "entryId": "AF-P02545-F1",
+        "globalMetricValue": 76.38,
+        "fractionPlddtVeryHigh": 0.581,
+        "fractionPlddtConfident": 0.113,
+        "fractionPlddtLow": 0.048,
+        "fractionPlddtVeryLow": 0.258,
+        "uniprotEnd": 664
+      }
+    },
+    "alphafold_plddt_fibre": {
+      "label": "jMolPSY081_AlphaFold_pLDDT",
+      "n": 1,
+      "status": "UNEVALUATED"
+    },
+    "acat_brain_eqtl_p": null,
+    "max_ot_genetic_score": 0.0
+  },
+  "gene_level_gtex": {
+    "LMNA": {
+      "brain_mean_tpm": 14.076,
+      "ba9_tpm": 9.623,
+      "hippocampus_tpm": 11.886,
+      "cerebellum_tpm": 23.422,
+      "whole_blood_tpm": 6.029,
+      "aorta_tpm": 300.598,
+      "tibial_tpm": 242.363,
+      "muscle_tpm": 60.223,
+      "liver_tpm": 27.029,
+      "brain_to_blood_tpm_ratio": 1.593,
+      "n_eqtl_total": 93,
+      "n_eqtl_brain": 0,
+      "n_eqtl_blood": 78,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 250,
+      "n_sqtl_brain": 21,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": null,
+      "min_brain_sqtl_p": 8.18278e-12,
+      "min_blood_eqtl_p": 9.45731e-16,
+      "max_abs_brain_eqtl_nes": null
+    },
+    "LMNB1": {
+      "brain_mean_tpm": 4.078,
+      "ba9_tpm": 2.024,
+      "hippocampus_tpm": 1.237,
+      "cerebellum_tpm": 16.084,
+      "whole_blood_tpm": 37.696,
+      "aorta_tpm": 2.407,
+      "tibial_tpm": 1.267,
+      "muscle_tpm": 0.472,
+      "liver_tpm": 2.514,
+      "brain_to_blood_tpm_ratio": 0.054,
+      "n_eqtl_total": 93,
+      "n_eqtl_brain": 0,
+      "n_eqtl_blood": 74,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 129,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 129,
+      "min_brain_eqtl_p": null,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": 4.22846e-10,
+      "max_abs_brain_eqtl_nes": null
+    }
+  },
+  "gene_level_opentargets": {
+    "LMNA": {
+      "total_diseases": 5423,
+      "n_psych_neuro_assocs": 1,
+      "max_psych_overall_score": 0.3887,
+      "max_psych_genetic_score": 0.0,
+      "top_psych_assocs": [
+        {
+          "disease": "Alzheimer disease",
+          "score": 0.3887,
+          "genetic_score": 0.0
+        }
+      ],
+      "tractability_flags": [
+        "Structure with Ligand",
+        "Druggable Family",
+        "UniProt Ubiquitination",
+        "Database Ubiquitination",
+        "Half-life Data",
+        "Small Molecule Binder"
+      ]
+    },
+    "LMNB1": {
+      "total_diseases": 682,
+      "n_psych_neuro_assocs": 3,
+      "max_psych_overall_score": 0.3738,
+      "max_psych_genetic_score": 0.0,
+      "top_psych_assocs": [
+        {
+          "disease": "Alzheimer disease",
+          "score": 0.3738,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "neurodegenerative disease",
+          "score": 0.3726,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "Parkinson disease",
+          "score": 0.0588,
+          "genetic_score": 0.0
+        }
+      ],
+      "tractability_flags": [
+        "Structure with Ligand",
+        "UniProt Ubiquitination",
+        "Database Ubiquitination",
+        "Half-life Data"
+      ]
+    }
+  },
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "D",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-132",
+    "repo_release": "v138.0.0",
+    "grader_version": "2.122.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_tier": "D",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "D",
+    "note": "DRIFT-132 certified live public-data FALSIFIED_WEAK_GENETIC_SUPPORT (D)."
+  }
+}

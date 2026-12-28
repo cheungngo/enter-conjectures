@@ -1,0 +1,393 @@
+{
+  "study_id": "jMolPSY034",
+  "alias_id": null,
+  "track": "Track 4: Glutamate & Synaptic Resilience",
+  "title": "GRIA1 / AMPA Receptor Trafficking & Rapid-Acting Ketamine Signature Overlap",
+  "ec_anchor": "BRIDGE-004",
+  "genes": [
+    "GRIA1",
+    "BDNF",
+    "NTRK2",
+    "MTOR"
+  ],
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + ENTER-MOL-Lambda6",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_data": false,
+  "packages_invoked": [
+    "enter_core",
+    "enter_fmap",
+    "enter_magma",
+    "enter_twas",
+    "entermol_v0.9.0"
+  ],
+  "molpsy_2yr_context": {
+    "n_molpsy_articles": 48,
+    "sample_pmids": [
+      "43086324",
+      "43058178",
+      "42763341",
+      "42706419",
+      "42706418",
+      "42697901"
+    ]
+  },
+  "verdict": "SUPPORTED_PHARMACOLOGICAL_TRANSLATION",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 97.5,
+  "finding_tier": "A+",
+  "falsification_triggered": false,
+  "composite_priority_score": 92.9,
+  "bot_miss_tokens": [],
+  "bot_miss_count": 0,
+  "summary_statistics": {
+    "acat_brain_eqtl_p": null,
+    "acat_brain_sqtl_p": null,
+    "acat_blood_eqtl_p": null,
+    "max_ot_psych_genetic_score": 0.9121,
+    "max_ot_psych_overall_score": 0.8288,
+    "enter_mol_ot_fibre": {
+      "label": "jMolPSY034_OT_genetic_fibre",
+      "n_observations": 4,
+      "l2_mean": 0.6792,
+      "l2_fibre_variance": 0.019328,
+      "exact_median": 0.61815,
+      "l1_mae": 0.10635,
+      "minimax_radius": 0.17185,
+      "precision_standard": "IEEE-754_SEP-088"
+    }
+  },
+  "mode_analysis": {
+    "chembl_drugs": {
+      "KETAMINE": {
+        "chembl_id": "CHEMBL742",
+        "max_phase": "4.0",
+        "properties": {
+          "alogp": "2.90",
+          "aromatic_rings": 1,
+          "full_molformula": "C13H16ClNO",
+          "full_mwt": "237.73",
+          "hba": 2,
+          "hbd": 1,
+          "heavy_atoms": 16,
+          "mw_freebase": "237.73",
+          "np_likeness_score": "0.02",
+          "num_ro5_violations": 0,
+          "psa": "29.10",
+          "qed_weighted": "0.86",
+          "ro3_pass": "Y",
+          "rtb": 2
+        },
+        "pchembl_fibre": {
+          "label": "KETAMINE_pChEMBL",
+          "n_observations": 53,
+          "l2_mean": 5.982075,
+          "l2_fibre_variance": 0.662541,
+          "exact_median": 6.21,
+          "l1_mae": 0.689057,
+          "minimax_radius": 1.335,
+          "precision_standard": "IEEE-754_SEP-088"
+        }
+      },
+      "ESKETAMINE": {
+        "chembl_id": "CHEMBL395091",
+        "max_phase": "4.0",
+        "properties": {
+          "alogp": "2.90",
+          "aromatic_rings": 1,
+          "full_molformula": "C13H16ClNO",
+          "full_mwt": "237.73",
+          "hba": 2,
+          "hbd": 1,
+          "heavy_atoms": 16,
+          "mw_freebase": "237.73",
+          "np_likeness_score": "0.02",
+          "num_ro5_violations": 0,
+          "psa": "29.10",
+          "qed_weighted": "0.86",
+          "ro3_pass": "Y",
+          "rtb": 2
+        },
+        "pchembl_fibre": {
+          "label": "ESKETAMINE_pChEMBL",
+          "n_observations": 11,
+          "l2_mean": 6.196364,
+          "l2_fibre_variance": 0.747332,
+          "exact_median": 6.19,
+          "l1_mae": 0.59,
+          "minimax_radius": 1.685,
+          "precision_standard": "IEEE-754_SEP-088"
+        }
+      }
+    },
+    "faers_true_ps": {
+      "KETAMINE__DISSOCIATION": {
+        "drug": "KETAMINE",
+        "reaction": "DISSOCIATION",
+        "bot_MISS": "IncompleteRead(4812283 bytes read, 428599 more expected)"
+      },
+      "ESKETAMINE__SUICIDAL IDEATION": {
+        "drug": "ESKETAMINE",
+        "reaction": "SUICIDAL IDEATION",
+        "bot_MISS": "IncompleteRead(5857601 bytes read, 115697 more expected)"
+      }
+    },
+    "clinicaltrials_sample": {}
+  },
+  "gene_level_gtex": {
+    "GRIA1": {
+      "brain_mean_tpm": 28.986,
+      "ba9_tpm": 34.101,
+      "hippocampus_tpm": 35.811,
+      "cerebellum_tpm": 76.671,
+      "whole_blood_tpm": 0.011,
+      "aorta_tpm": 19.5,
+      "tibial_tpm": 1.306,
+      "muscle_tpm": 0.09,
+      "liver_tpm": 0.022,
+      "brain_to_blood_tpm_ratio": 1635.276,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 0,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 0,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": null,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": null
+    },
+    "BDNF": {
+      "brain_mean_tpm": 1.416,
+      "ba9_tpm": 1.954,
+      "hippocampus_tpm": 1.466,
+      "cerebellum_tpm": 3.522,
+      "whole_blood_tpm": 0.005,
+      "aorta_tpm": 2.652,
+      "tibial_tpm": 2.251,
+      "muscle_tpm": 0.051,
+      "liver_tpm": 0.043,
+      "brain_to_blood_tpm_ratio": 132.36,
+      "n_eqtl_total": 0,
+      "n_eqtl_brain": 0,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 0,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": null,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": null
+    },
+    "NTRK2": {
+      "brain_mean_tpm": 51.907,
+      "ba9_tpm": 75.024,
+      "hippocampus_tpm": 40.269,
+      "cerebellum_tpm": 20.299,
+      "whole_blood_tpm": 0.034,
+      "aorta_tpm": 4.356,
+      "tibial_tpm": 37.531,
+      "muscle_tpm": 0.561,
+      "liver_tpm": 0.167,
+      "brain_to_blood_tpm_ratio": 1688.165,
+      "n_eqtl_total": 0,
+      "n_eqtl_brain": 0,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 0,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": null,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": null
+    },
+    "MTOR": {
+      "brain_mean_tpm": 11.706,
+      "ba9_tpm": 12.492,
+      "hippocampus_tpm": 6.605,
+      "cerebellum_tpm": 27.076,
+      "whole_blood_tpm": 3.035,
+      "aorta_tpm": 16.079,
+      "tibial_tpm": 17.619,
+      "muscle_tpm": 15.05,
+      "liver_tpm": 7.471,
+      "brain_to_blood_tpm_ratio": 4.103,
+      "n_eqtl_total": 0,
+      "n_eqtl_brain": 0,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 0,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": null,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": null
+    }
+  },
+  "gene_level_opentargets": {
+    "GRIA1": {
+      "total_diseases": 439,
+      "n_psych_neuro_assocs": 16,
+      "max_psych_overall_score": 0.6203,
+      "max_psych_genetic_score": 0.659,
+      "top_psych_assocs": [
+        {
+          "disease": "epilepsy",
+          "score": 0.6203,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "migraine disorder",
+          "score": 0.6051,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "alcohol dependence",
+          "score": 0.5641,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "focal epilepsy",
+          "score": 0.4537,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "post-traumatic stress disorder",
+          "score": 0.4189,
+          "genetic_score": 0.5365
+        }
+      ],
+      "tractability_flags": [
+        "Approved Drug",
+        "High-Quality Ligand",
+        "Druggable Family",
+        "UniProt loc high conf",
+        "GO CC high conf",
+        "UniProt SigP or TMHMM"
+      ]
+    },
+    "BDNF": {
+      "total_diseases": 2549,
+      "n_psych_neuro_assocs": 12,
+      "max_psych_overall_score": 0.3596,
+      "max_psych_genetic_score": 0.5773,
+      "top_psych_assocs": [
+        {
+          "disease": "non-alcoholic fatty liver",
+          "score": 0.3596,
+          "genetic_score": 0.5773
+        },
+        {
+          "disease": "sleep disorder",
+          "score": 0.3381,
+          "genetic_score": 0.5409
+        },
+        {
+          "disease": "sleep apnea syndrome",
+          "score": 0.2788,
+          "genetic_score": 0.4336
+        },
+        {
+          "disease": "attention deficit-hyperactivity disorder",
+          "score": 0.2757,
+          "genetic_score": 0.4063
+        },
+        {
+          "disease": "anxiety",
+          "score": 0.267,
+          "genetic_score": 0.392
+        }
+      ],
+      "tractability_flags": [
+        "UniProt loc high conf",
+        "GO CC high conf",
+        "UniProt SigP or TMHMM",
+        "Database Ubiquitination",
+        "Small Molecule Binder"
+      ]
+    },
+    "NTRK2": {
+      "total_diseases": 2014,
+      "n_psych_neuro_assocs": 3,
+      "max_psych_overall_score": 0.4993,
+      "max_psych_genetic_score": 0.5684,
+      "top_psych_assocs": [
+        {
+          "disease": "neurodegenerative disease",
+          "score": 0.4993,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "major depressive disorder",
+          "score": 0.3702,
+          "genetic_score": 0.5684
+        },
+        {
+          "disease": "anxiety disorder",
+          "score": 0.3429,
+          "genetic_score": 0.5609
+        }
+      ],
+      "tractability_flags": [
+        "Approved Drug",
+        "Structure with Ligand",
+        "High-Quality Ligand",
+        "Druggable Family",
+        "UniProt loc high conf",
+        "GO CC high conf"
+      ]
+    },
+    "MTOR": {
+      "total_diseases": 2545,
+      "n_psych_neuro_assocs": 4,
+      "max_psych_overall_score": 0.8288,
+      "max_psych_genetic_score": 0.9121,
+      "top_psych_assocs": [
+        {
+          "disease": "Macrocephaly-intellectual disability-neurodevelopmental disorder-small thorax syndrome",
+          "score": 0.8288,
+          "genetic_score": 0.9121
+        },
+        {
+          "disease": "neurodegenerative disease",
+          "score": 0.5611,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "Alzheimer disease",
+          "score": 0.495,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "Parkinson disease",
+          "score": 0.4897,
+          "genetic_score": 0.0
+        }
+      ],
+      "tractability_flags": [
+        "Approved Drug",
+        "Structure with Ligand",
+        "High-Quality Ligand",
+        "Druggable Family",
+        "UniProt loc high conf",
+        "GO CC high conf"
+      ]
+    }
+  },
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-132",
+    "repo_release": "v138.0.0",
+    "grader_version": "2.122.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_tier": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-132 certified live public-data SUPPORTED_PHARMACOLOGICAL_TRANSLATION (A+)."
+  }
+}

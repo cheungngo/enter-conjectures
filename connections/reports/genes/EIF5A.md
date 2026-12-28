@@ -1,7 +1,7 @@
 # GENE Dossier: EIF5A
 
 - **Canonical ID:** `GENE:EIF5A`
-- **Studies:** 27 | **Suites:** 15
+- **Studies:** 35 | **Suites:** 20
 
 ## Linked Atomic Claims
 - `CLM-083FvD-000` (`083FvD` / `083F`): REPORTS_PRIMARY_FINDING `{'summary': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq) — Live 083F v2.0 empirical execution (4 datasets, 1 bot_MISS witnesses)', 'title': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq)'}`
@@ -20,7 +20,7 @@
 - `CLM-CONN01vA-001` (`CONN01vA` / `CONN01`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01vA', 'summary': 'Suite CONN01 (CONN01vA, LINK-19): SUPPORTED (bot_MISS=9)'}`
 - `CLM-CONN02vF-000` (`CONN02vF` / `CONN02`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN02 (CONN02vF, SRL/ATP2A2 Dyad): REFUTED (bot_MISS=8)', 'title': 'SRL <-> EIF5A Translational Efficiency Coupling Audit (GSE132007/GSE132008 x GSE116250 HF)'}`
 - `CLM-CONN02vF-001` (`CONN02vF` / `CONN02`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN02vF', 'summary': 'Suite CONN02 (CONN02vF, SRL/ATP2A2 Dyad): REFUTED (bot_MISS=8)'}`
-- `CLM-REV002CvY-000` (`REV002CvY` / `REV002C`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite REV002C (REV002CvY): PARTIAL (bot_MISS=0)', 'title': 'Polyamine Metabolism (ODC1/AMD1/SRM/SMS) x Hypusine-Translation (EIF5A/DHPS/DOHH) Axis'}`
-- `CLM-REV002CvY-001` (`REV002CvY` / `REV002C`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'REV002CvY', 'summary': 'Suite REV002C (REV002CvY): PARTIAL (bot_MISS=0)'}`
-- `CLM-rBH003-000` (`rBH003` / `rBH`): REPORTS_PRIMARY_FINDING `{'summary': 'Upgraded R3 (MISS-RBH-R2-003 CLOSED): Hydrated N=230 human fibroblast RNA-seq profiles (GSE329184) separating Bleomycin CDKN1A induction (d = +2.449), Navitoclax senolysis (d = -1.631), and Rapamycin EIF5A coupling (d = -1.035), cross-validated with Blood EIF5', 'title': 'Polyamine-Spermidine-eIF5A Hypusination & Senolytic (Fisetin/Quercetin/Rapamycin) Proliferation Firewall'}`
-- `CLM-rBH003-001` (`rBH003` / `rBH`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rBH003', 'summary': 'Upgraded R3 (MISS-RBH-R2-003 CLOSED): Hydrated N=230 human fibroblast RNA-seq profiles (GSE329184) separating Bleomycin CDKN1A induction (d = +2.449), Navitoclax senolysis (d = -1.631), and Rapamycin EIF5A coupling (d = '}`
+- `CLM-CONN10vA-000` (`CONN10vA` / `CONN10`): REPORTS_PRIMARY_FINDING `{'summary': 'REPLICATED_MITOTIC_CONTROLLED: 54-tissue GTEx regression with MKI67+TOP2A mitotic firewall separates intrinsic SIRT5-EIF5A coupling from proliferative PDCD1 confounding.', 'title': 'SIRT5-EIF5A-PDCD1-FOXRED2 Cross-Tissue Coupling Under CONN-00087 Mitotic Control'}`
+- `CLM-CONN10vA-001` (`CONN10vA` / `CONN10`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN10vA', 'summary': 'REPLICATED_MITOTIC_CONTROLLED: 54-tissue GTEx regression with MKI67+TOP2A mitotic firewall separates intrinsic SIRT5-EIF5A coupling from proliferative PDCD1 confounding.'}`
+- `CLM-CONN10vG-000` (`CONN10vG` / `CONN10`): REPORTS_PRIMARY_FINDING `{'summary': 'SERIES_COMPLETE: CONN10 resolves TENS-0012/0024/0028 and delivers True-PS FAERS + 1000G LD + mitotic-controlled adjudication of the SIRT5-EIF5A-PDCD1 axis.', 'title': 'CONN10 Integrated Polyamine-SIRT5-ICI Ledger & TENS-0012/0024/0028 Resolution'}`
+- `CLM-CONN10vG-001` (`CONN10vG` / `CONN10`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN10vG', 'summary': 'SERIES_COMPLETE: CONN10 resolves TENS-0012/0024/0028 and delivers True-PS FAERS + 1000G LD + mitotic-controlled adjudication of the SIRT5-EIF5A-PDCD1 axis.'}`

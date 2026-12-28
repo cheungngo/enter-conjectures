@@ -1,0 +1,301 @@
+{
+  "study_id": "jMolPSY005",
+  "alias_id": null,
+  "track": "Track 1: Splicing & Isoforms",
+  "title": "Multi-Ancestry MR & Colocalization Audit of Schizophrenia Risk Enhancer RNAs",
+  "ec_anchor": "BRIDGE-009",
+  "genes": [
+    "NRGN",
+    "CACNA1C",
+    "MAPK3",
+    "C4A"
+  ],
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + ENTER-MOL-Lambda6",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_data": false,
+  "packages_invoked": [
+    "enter_core",
+    "enter_fmap",
+    "enter_magma",
+    "enter_twas",
+    "entermol_v0.9.0"
+  ],
+  "molpsy_2yr_context": {
+    "n_molpsy_articles": 352,
+    "sample_pmids": [
+      "43193571",
+      "43173216",
+      "43139821",
+      "43113774",
+      "43106635",
+      "43086321"
+    ]
+  },
+  "verdict": "SUPPORTED_MULTIOMIC_CONVERGENCE",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 97.5,
+  "finding_tier": "A+",
+  "falsification_triggered": false,
+  "composite_priority_score": 95.5,
+  "bot_miss_tokens": [],
+  "bot_miss_count": 0,
+  "summary_statistics": {
+    "acat_brain_eqtl_p": 6.401806052380721e-06,
+    "acat_brain_sqtl_p": 7.363549997529972e-08,
+    "acat_blood_eqtl_p": null,
+    "max_ot_psych_genetic_score": 0.8683,
+    "max_ot_psych_overall_score": 0.7009,
+    "enter_mol_ot_fibre": {
+      "label": "jMolPSY005_OT_genetic_fibre",
+      "n_observations": 4,
+      "l2_mean": 0.424875,
+      "l2_fibre_variance": 0.147304,
+      "exact_median": 0.4156,
+      "l1_mae": 0.379825,
+      "minimax_radius": 0.43415,
+      "precision_standard": "IEEE-754_SEP-088"
+    }
+  },
+  "mode_analysis": {
+    "acat_brain_eqtl_p": 6.401806052380721e-06,
+    "acat_brain_sqtl_p": 7.363549997529972e-08,
+    "max_ot_genetic_score": 0.8683,
+    "max_ot_overall_score": 0.7009
+  },
+  "gene_level_gtex": {
+    "NRGN": {
+      "brain_mean_tpm": 877.862,
+      "ba9_tpm": 2788.4,
+      "hippocampus_tpm": 565.599,
+      "cerebellum_tpm": 2.457,
+      "whole_blood_tpm": 239.053,
+      "aorta_tpm": 68.043,
+      "tibial_tpm": 79.508,
+      "muscle_tpm": 2.036,
+      "liver_tpm": 3.297,
+      "brain_to_blood_tpm_ratio": 11.664,
+      "n_eqtl_total": 201,
+      "n_eqtl_brain": 26,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 68,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": 7.52835e-06,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": 0.714
+    },
+    "CACNA1C": {
+      "brain_mean_tpm": 3.671,
+      "ba9_tpm": 5.606,
+      "hippocampus_tpm": 1.826,
+      "cerebellum_tpm": 7.967,
+      "whole_blood_tpm": 0.025,
+      "aorta_tpm": 23.031,
+      "tibial_tpm": 23.208,
+      "muscle_tpm": 0.506,
+      "liver_tpm": 0.203,
+      "brain_to_blood_tpm_ratio": 160.48,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 2,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 31,
+      "n_sqtl_total": 250,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": 5.56853e-06,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": 2.7153
+    },
+    "MAPK3": {
+      "brain_mean_tpm": 85.281,
+      "ba9_tpm": 117.808,
+      "hippocampus_tpm": 62.618,
+      "cerebellum_tpm": 81.092,
+      "whole_blood_tpm": 73.519,
+      "aorta_tpm": 75.192,
+      "tibial_tpm": 69.217,
+      "muscle_tpm": 18.335,
+      "liver_tpm": 7.587,
+      "brain_to_blood_tpm_ratio": 1.602,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 0,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 5,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 5,
+      "min_brain_eqtl_p": null,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": null
+    },
+    "C4A": {
+      "brain_mean_tpm": 1.581,
+      "ba9_tpm": 1.075,
+      "hippocampus_tpm": 1.227,
+      "cerebellum_tpm": 1.77,
+      "whole_blood_tpm": 0.22,
+      "aorta_tpm": 5.531,
+      "tibial_tpm": 3.796,
+      "muscle_tpm": 0.207,
+      "liver_tpm": 43.405,
+      "brain_to_blood_tpm_ratio": 4.674,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 0,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 250,
+      "n_sqtl_brain": 3,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": null,
+      "min_brain_sqtl_p": 7.36355e-08,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": null
+    }
+  },
+  "gene_level_opentargets": {
+    "NRGN": {
+      "total_diseases": 269,
+      "n_psych_neuro_assocs": 18,
+      "max_psych_overall_score": 0.4719,
+      "max_psych_genetic_score": 0.7411,
+      "top_psych_assocs": [
+        {
+          "disease": "schizophrenia",
+          "score": 0.4719,
+          "genetic_score": 0.7411
+        },
+        {
+          "disease": "neurodegenerative disease",
+          "score": 0.4388,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "autism spectrum disorder",
+          "score": 0.3504,
+          "genetic_score": 0.5753
+        },
+        {
+          "disease": "attention deficit-hyperactivity disorder",
+          "score": 0.3455,
+          "genetic_score": 0.5629
+        },
+        {
+          "disease": "major depressive disorder",
+          "score": 0.2973,
+          "genetic_score": 0.4676
+        }
+      ],
+      "tractability_flags": [
+        "Half-life Data"
+      ]
+    },
+    "CACNA1C": {
+      "total_diseases": 1193,
+      "n_psych_neuro_assocs": 11,
+      "max_psych_overall_score": 0.7009,
+      "max_psych_genetic_score": 0.8683,
+      "top_psych_assocs": [
+        {
+          "disease": "neurodevelopmental disorder with hypotonia, language delay, and skeletal defects with or without seizures",
+          "score": 0.7009,
+          "genetic_score": 0.8683
+        },
+        {
+          "disease": "epilepsy",
+          "score": 0.6447,
+          "genetic_score": 0.2401
+        },
+        {
+          "disease": "bipolar disorder",
+          "score": 0.5936,
+          "genetic_score": 0.8469
+        },
+        {
+          "disease": "anxiety disorder",
+          "score": 0.5712,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "schizophrenia",
+          "score": 0.5512,
+          "genetic_score": 0.8615
+        }
+      ],
+      "tractability_flags": [
+        "Approved Drug",
+        "Structure with Ligand",
+        "High-Quality Ligand",
+        "Druggable Family",
+        "UniProt loc high conf",
+        "GO CC high conf"
+      ]
+    },
+    "MAPK3": {
+      "total_diseases": 1436,
+      "n_psych_neuro_assocs": 1,
+      "max_psych_overall_score": 0.1098,
+      "max_psych_genetic_score": 0.0901,
+      "top_psych_assocs": [
+        {
+          "disease": "Alzheimer disease",
+          "score": 0.1098,
+          "genetic_score": 0.0901
+        }
+      ],
+      "tractability_flags": [
+        "Advanced Clinical",
+        "Structure with Ligand",
+        "High-Quality Ligand",
+        "Druggable Family",
+        "GO CC med conf",
+        "Literature"
+      ]
+    },
+    "C4A": {
+      "total_diseases": 1132,
+      "n_psych_neuro_assocs": 3,
+      "max_psych_overall_score": 0.108,
+      "max_psych_genetic_score": 0.0,
+      "top_psych_assocs": [
+        {
+          "disease": "schizophrenia",
+          "score": 0.108,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "Alzheimer disease",
+          "score": 0.0969,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "major depressive disorder",
+          "score": 0.0561,
+          "genetic_score": 0.0
+        }
+      ],
+      "tractability_flags": [
+        "UniProt loc high conf",
+        "GO CC high conf",
+        "UniProt SigP or TMHMM",
+        "Half-life Data"
+      ]
+    }
+  },
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-132",
+    "repo_release": "v138.0.0",
+    "grader_version": "2.122.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_tier": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-132 certified live public-data SUPPORTED_MULTIOMIC_CONVERGENCE (A+)."
+  }
+}

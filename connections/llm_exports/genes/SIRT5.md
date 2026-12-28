@@ -1,5 +1,5 @@
 # Gene Context Pack: SIRT5 (`GENE:SIRT5`)
-- Studies: 43 | Suites: 18
+- Studies: 56 | Suites: 24
 
 ## Claims
 - `CLM-084CvA-000` (084CvA/084C): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=B+, bot_MISS=2)', 'title': 'Covariance-Corrected Subtype TWAS, LOO-SIRT5 Ablation & Ancestry Audit'}` [dir=NULL_OR_REFUTED, grade=D, ceiling=Observational public-cohort inference]

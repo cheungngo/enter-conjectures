@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 95 across 31 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 109F, 110A, 110B)
+- **Matched Live Studies:** 113 across 36 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 109F, 110A, 110B)
 
 ## Summary
 Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic autoimmunity with microglial activation and neuroinflammatory cascades in neurodegenerative suites.
@@ -20,13 +20,13 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `CONN05CvA` (CONN05C, rigor=S1_GOLD/100.0, finding=A+): 5-Ancestry (EUR/EAS/AFR/AMR/SAS) LD Fine-Mapping Rescue of OAS1 (rs10774671) & SRL (rs6500589)
 - `CONN05vC` (CONN05, rigor=S1_GOLD/100.0, finding=A+): Testing LINK-19 NFKB1 <-> CCDC71L (AA=3.55): Arterial Inflammation vs VSMC Remodeling
 - `CONN07AvI` (CONN07A, rigor=S1_GOLD/100.0, finding=A+): CD40-OXPHOS Transcriptional Coupling Across Human Cerebral Endothelial Cells, Pericytes, Microvessels and Microglia
-- `rBH037` (rBH, rigor=S1_GOLD/100.0, finding=A+): Hyperbaric Oxygen (HBOT) & Hypoxia (VHL-LIMD1-HIF1A) vs. OAS-RNase L Innate-Immune & Epigenetic Stress
-- `rHMed018` (rHMed, rigor=S1_GOLD/100.0, finding=A+): Tinnitus Auditory–Cortical Neuroinflammation & Microvascular Phytotherapy (*Ginkgo*, *Boswellia*, *Salvia*, Ginger)
+- `CONN12vF` (CONN12, rigor=S1_GOLD/100.0, finding=A+): OAS-RNase L-RTCB (BRIDGE-003) Neuro-Systemic Bridge Under ISG15 Interferon Control
+- `CONN13vE` (CONN13, rigor=S1_GOLD/100.0, finding=A+): Bystander-Stripped Vascular Botanical & Anti-Inflammatory FAERS True-PS Audit
 
 ## Contradictory / Opposing Evidence
-- `TENS-0058`
-- `TENS-0098`
-- `TENS-0105`
+- `TENS-0061`
+- `TENS-0101`
+- `TENS-0108`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

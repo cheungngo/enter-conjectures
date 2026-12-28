@@ -2653,4 +2653,355 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "rOnc" / "rOnc_W5_Master_Summary.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-119",
+                severity="RESOLVED",
+                category="SUITE_RONC_W3_W4_W5_101STUDY_CENTURY_UNIFICATION_PATH_HARDENING_AND_DECOUPLED_GRADING",
+                affected_entity="Suite rOnc (rOnc_W5_Unified_101 v5.0.0, +60 Wave-3/4/5 studies rOnc041-rOnc100 extending rOnc in-place to 101 unified studies rOnc000-rOnc100; src/ronc_suite/, results/rOnc/)",
+                source_artifact="results/rOnc/rOnc_W5_Master_Summary.json",
+                reported_value=(
+                    "Incoming W3/W4/W5 rOnc bundles (rOnc041-rOnc100 across Tracks K-Y, 457 cumulative deduplicated open-access datasets, 11/11 enter-genomics packages, "
+                    "96 CONN-RONC edges, 38 TENS-RONC contradictions, 53/53 HYP-EC & 20/20 BRIDGE closure, 5-Wave LOWO-CV Brier=0.001029) "
+                    "self-labeled 60/60 new studies S1_GOLD x Tier A+ and contained 2 hardcoded /tmp/ronc_w4_build/ronc_pkg cell-output path leaks in the W5 notebook."
+                ),
+                verified_value=(
+                    "Extended Suite rOnc in-place to 101 unified studies (rOnc000-rOnc100, reaching 3,124 total repository studies across 107 suites), "
+                    "scrubbed both /tmp/ path leaks in notebooks/rOnc081_rOnc100_EnterGenomics_Suite.ipynb, normalized 101 ENTER-KIS 2.0 claims, "
+                    "sealed all 331 unified artifacts under tri-aliased Merkle ENTER-SHA256-MANIFEST/2.0, and applied honest decoupled calibration across all 101 studies "
+                    "(90 A+, 4 A, 1 B, 6 D — grounding the 3 new empirically falsified hype-boundary studies rOnc059, rOnc074, and rOnc092 at Tier D alongside rOnc008, rOnc013, rOnc039)."
+                ),
+                resolution_in_grader=(
+                    "Upgraded _extract_ronc to ingest all 101 studies with grounded Tier D on all 6 falsified hype boundaries, bumped grader to v2.109.0 and repo to v125.0.0, "
+                    "and added dual-mode (-O safe, zero bare assert) verification tests."
+                ),
+            )
+        )
+
+
+    if (repo / "results" / "EMOL02" / "EMOL02_MASTER_SUMMARY.json").is_file() and (repo / "results" / "EMOL03" / "EMOL03_MASTER_SUMMARY.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-120",
+                severity="RESOLVED",
+                category="SUITES_EMOL02_EMOL03_R1_PATH_HARDENING_CLAIMS_REPAIR_AND_DECOUPLED_GRADING",
+                affected_entity="Suites EMOL02 & EMOL03 (EMOL02_R1 + EMOL03_R1 v1.0.0, +54 studies EMOL02v0-vZ & EMOL03v0-vZ extending enter-conjectures to 3,178 studies across 109 suites; src/suite_emol02/, src/suite_emol03/, results/EMOL02/, results/EMOL03/)",
+                source_artifact="results/EMOL03/EMOL03_MASTER_SUMMARY.json",
+                reported_value=(
+                    "Incoming EMOL02_R1 & EMOL03_R1 bundles (54 studies across 12/12 enter-mol subsystems, 8/8 adapters, 11/11 enter-genomics packages, "
+                    "SEP-001..030, 526 sealed public data files) self-labeled 27/27 S1_GOLD x Tier A+ on both suites, contained hardcoded /tmp/emol02_work, "
+                    "/tmp/emol03_work, and /tmp/pydeps scratch paths across 6 scripts + 2 notebooks, and omitted EMOL03vZ from EMOL03 kis/claims.jsonl (26/27)."
+                ),
+                verified_value=(
+                    "Scrubbed all hardcoded /tmp/ paths across src/suite_emol02/, src/suite_emol03/, and both notebooks (0 bare asserts, 0 path leaks, "
+                    "0 RFC-8259 JSON errors); repaired EMOL03 claims to 27/27 and emitted normalized ENTER-KIS 2.0 claims for both suites (27 + 27); "
+                    "sealed 58 + 58 artifacts under quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (BAR_INCREMENT=0); applied honest decoupled grading: "
+                    "EMOL02 27/27 S1_GOLD (20 A+ / 5 A governance audits v0,vW,vX,vY,vZ / 1 B EMOL02vN CONTEXT_DEPENDENT / 1 D EMOL02vP blood-to-brain TPM falsification rho=0.100 p=0.873); "
+                    "EMOL03 27/27 S1_GOLD (21 A+ / 5 A governance audits v0,vW,vX,vY,vZ / 1 B EMOL03vP CONTEXT_DEPENDENT)."
+                ),
+                resolution_in_grader=(
+                    "Integrated _extract_emol02 and _extract_emol03 into enter-conjectures-grader v2.110.0 (3,178 studies across 109 suites, DRIFT-01..120) "
+                    "with strict decoupled Tier A/B/D calibration and dual-mode -O-safe tests in tests/EMOL02/ and tests/EMOL03/."
+                ),
+            )
+        )
+
+
+    if (repo / "results" / "EMOL04" / "EMOL04_MASTER_SUMMARY.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-121",
+                severity="RESOLVED",
+                category="SUITE_EMOL04_R1_PATH_HARDENING_LAYOUT_NORMALIZATION_AND_DECOUPLED_GRADING",
+                affected_entity="Suite EMOL04 (EMOL04_R1 v1.0.0, +27 studies EMOL04v0-EMOL04vZ extending enter-conjectures to 3,205 studies across 110 suites; src/suite_emol04/, results/EMOL04/)",
+                source_artifact="results/EMOL04/EMOL04_MASTER_SUMMARY.json",
+                reported_value=(
+                    "Incoming EMOL04_R1 bundle (27 studies across biologics FLAb/SKEMPI/VDJdb, CryptoBench/HARIBOSS/PROTAC, ProteinGym v1.3/Tsuboyama/CIViC, "
+                    "SAMPL6/AqSolDB/B3DB/OpenFF, JUMP/NCI-ALMANAC/Microbiome, OnSIDES/OpenFDA/Europe PMC; SEP-031..037) self-labeled 27/27 S1_GOLD x Tier A+, "
+                    "contained 14 hardcoded container/scratch path leaks across 5 scripts + 1 notebook, and stored study JSONs directly under results/."
+                ),
+                verified_value=(
+                    "Scrubbed all 14 path leaks across src/suite_emol04/ and notebooks/EMOL04v0_EMOL04vZ_EnterMol_EnterGenomics_Suite.ipynb (0 bare asserts, "
+                    "0 path leaks, 0 RFC-8259 errors); normalized study JSONs into results/EMOL04/studies/ and emitted 27 normalized ENTER-KIS 2.0 claims; "
+                    "sealed 44 artifacts under quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (BAR_INCREMENT=0); applied honest decoupled grading: "
+                    "EMOL04 27/27 S1_GOLD (20 A+ / 4 A governance audits v0,vX,vY,vZ / 3 B partial-stream/quarantined boundaries vP,vQ,vV)."
+                ),
+                resolution_in_grader=(
+                    "Integrated _extract_emol04 into enter-conjectures-grader v2.111.0 (3,205 studies across 110 suites, DRIFT-01..121) "
+                    "with decoupled Tier A/B calibration and dual-mode -O-safe tests in tests/EMOL04/."
+                ),
+            )
+        )
+
+
+    if (repo / "results" / "EMOL05" / "EMOL05_MASTER_RESULTS.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-122",
+                severity="RESOLVED",
+                category="SUITE_EMOL05_R1_PATH_HARDENING_BASELINE_RECONCILIATION_AND_DECOUPLED_GRADING",
+                affected_entity="Suite EMOL05 (EMOL05_R1 v1.0.0, +27 studies EMOL05v0-EMOL05vZ extending enter-conjectures to 3,232 studies across 111 suites; src/suite_emol05/, results/EMOL05/)",
+                source_artifact="results/EMOL05/EMOL05_MASTER_RESULTS.json",
+                reported_value=(
+                    "Incoming EMOL05_R1 bundle (27 studies across covalent warheads, GPCRdb/OPM/ion-channels/ABC, DisProt/PhaSePro IDPs/LLPS, "
+                    "CycPeptMPDB macrocycles, SGC/HAGR DrugAge/GenAge/CellAge, CPIC PGx & FDA DILIrank 2.0; SEP-038..044) targeted stale v123.0.0->v124.0.0 "
+                    "(2,635 studies / 110 suites), self-labeled 27/27 S1_GOLD x A+ despite EMOL05vQ pooled B-vs-F null (6.05 vs 6.05, p=0.9578), "
+                    "EMOL05vW n=21 sentinel boundary (p=1.0, AUROC=0.458) with case-split DILIrank keys, and contained 17 container/scratch path leaks."
+                ),
+                verified_value=(
+                    "Scrubbed all 17 path leaks across src/suite_emol05/ and notebooks/EMOL05v0_EMOL05vZ_EnterMol_EnterGenomics_Suite.ipynb (0 bare asserts, "
+                    "0 path leaks, 0 RFC-8259 errors); reconciled EMOL05vZ baseline to v127.0.0->v128.0.0 (3,232 studies / 111 suites); normalized 27 study JSONs "
+                    "and 27 ENTER-KIS 2.0 claims; sealed 42 artifacts under quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0; applied honest decoupled grading: "
+                    "EMOL05 27/27 S1_GOLD (20 A+ / 3 A governance v0/vY/vZ / 3 B partial-stream/distributed/sentinel vK/vV/vW / 1 D empirical null vQ)."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-122 reconciliation applied in enter-conjectures-grader v2.112.0.",
+            )
+        )
+
+    if (repo / "results" / "EMOL06" / "EMOL06_MASTER_RESULTS.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-123",
+                severity="RESOLVED",
+                category="SUITE_EMOL06_R1_PATH_HARDENING_BASELINE_RECONCILIATION_AND_DECOUPLED_GRADING",
+                affected_entity="Suite EMOL06 (EMOL06_R1 v1.0.0, +27 studies EMOL06v0-EMOL06vZ extending enter-conjectures to 3,259 studies across 112 suites; src/suite_emol06/, results/EMOL06/)",
+                source_artifact="results/EMOL06/EMOL06_MASTER_RESULTS.json",
+                reported_value=(
+                    "Incoming EMOL06_R1 bundle (27 studies across PROTACs/glues, RNA-targeting, natural-product/HDI, AMR/CARD ARO, "
+                    "metalloenzymes/Hansen Ames, MitoCarta 3.0 & FAERS; SEP-045..051) targeted stale v124.0.0->v125.0.0 (2,662 studies / 111 suites), "
+                    "self-labeled 27/27 S1_GOLD x A+ despite EMOL06vA n=2 bifunctional sample (p=1.00) and EMOL06vT 0 Europe PMC hits, "
+                    "contained 10 script path leaks, and shipped 52 bare asserts in tests/test_emol06_suite.py."
+                ),
+                verified_value=(
+                    "Scrubbed all 10 path leaks in src/suite_emol06/ (0 bare asserts, 0 RFC-8259 errors) and replaced tests with -O-safe tests/EMOL06/test_emol06_suite.py; "
+                    "reconciled EMOL06vZ baseline to v128.0.0->v129.0.0 (3,259 studies / 112 suites); normalized 27 study JSONs and 27 ENTER-KIS 2.0 claims; "
+                    "sealed 42 artifacts under quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0; applied honest decoupled grading: "
+                    "EMOL06 27/27 S1_GOLD (21 A+ / 4 A governance/literature v0/vH/vY/vZ / 2 B underpowered/partial-stream vA/vT)."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-123 reconciliation applied in enter-conjectures-grader v2.113.0.",
+            )
+        )
+    if (repo / "results" / "EMOL07" / "EMOL07_MASTER_RESULTS.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-124",
+                severity="RESOLVED",
+                category="SUITE_EMOL07_R1_PATH_HARDENING_STATISTICAL_QUERY_RECONCILIATION_AND_DECOUPLED_GRADING",
+                affected_entity="Suite EMOL07 (EMOL07_R1 v1.0.0, +27 studies EMOL07v0-EMOL07vZ extending enter-conjectures to 3,286 studies across 113 suites; src/suite_emol07/, results/EMOL07/)",
+                source_artifact="results/EMOL07/EMOL07_MASTER_RESULTS.json",
+                reported_value=(
+                    "Incoming EMOL07_R1 bundle (27 studies across GPBC/ChEMBL v37, STRING v12, Tahoe-100M, combinations/OpenFDA FAERS/DrugAge, "
+                    "11-modality MCES/FLAb/PDB, ORD/PubChem, CPIC/ClinicalTrials.gov v2 & enter-mol-trace/1.0) referenced stale v128.0.0 (3,232 studies), "
+                    "self-labeled 27/27 S1_GOLD x A+ despite EMOL07vC n=3 asymptotic p=0.0 (exact p=0.3333), EMOL07vE disconnected STRING subgraph (z=None), "
+                    "EMOL07vM 0/4 Bliss-vs-HSA sign flips, EMOL07vO unnested OpenFDA AND query artifact (median 1.003x), EMOL07vQ 11/11 full_valid=false key mismatch, "
+                    "and contained 14 hardcoded /tmp/ path leaks across scripts, tests, and notebook."
+                ),
+                verified_value=(
+                    "Scrubbed all 14 /tmp/ path leaks in src/suite_emol07/, tests/EMOL07/test_emol07_suite.py, and notebook (0 bare asserts, 0 RFC-8259 errors); "
+                    "reconciled EMOL07v0/vZ baseline to v129.0.0->v130.0.0 (3,286 studies / 113 suites); normalized 27 study JSONs with explicit audit_reconciliation blocks "
+                    "and 27 ENTER-KIS 2.0 claims; quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (31 sealed files); decoupled grading certifies "
+                    "EMOL07 27/27 S1_GOLD (18 A+ / 4 A governance-contract v0/vF/vJ/vZ / 5 B bounded-caveated vC/vE/vM/vO/vQ)."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-124 reconciliation applied in enter-conjectures-grader v2.114.0.",
+            )
+        )
+
+    if (repo / "results" / "EMOL08" / "EMOL08_MASTER_RESULTS.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-125",
+                severity="RESOLVED",
+                category="SUITE_EMOL08_R1_PATH_HARDENING_OPEN_OBSTRUCTION_AND_DECOUPLED_GRADING",
+                affected_entity="Suite EMOL08 (EMOL08_R1 v1.0.0, +27 studies EMOL08v0-EMOL08vZ extending enter-conjectures to 3,313 studies across 114 suites; src/suite_emol08/, results/EMOL08/)",
+                source_artifact="results/EMOL08/EMOL08_MASTER_RESULTS.json",
+                reported_value=(
+                    "Incoming EMOL08_R1 bundle (27 studies across ENTER-MOL-Lambda6 v0.9.0, 100 separation rules, ChEMBL v37 censored bioactivity, "
+                    "CovPDB/BioLiP, GPCRdb, PRISM 24Q2, MoleculeACE, SIE 2.1, DrugComb v1.4, CycPeptMPDB v1.2, FLAb, DGIdb 5.0 & TRACE 2.0) "
+                    "referenced stale v128.0.0 (3,232 studies), self-labeled 27/27 S1_GOLD x A+ despite preserved open_obstructions in EMOL08vG/vP "
+                    "and unnested OpenFDA FAERS top-level AND query in EMOL08vN/vP, and contained 15 hardcoded /tmp/ & /working_dir/ path leaks."
+                ),
+                verified_value=(
+                    "Scrubbed all 15 path leaks in src/suite_emol08/, tests/EMOL08/test_emol08_suite.py, and notebook (0 bare asserts, 0 RFC-8259 errors); "
+                    "reconciled baseline to v130.0.0->v131.0.0 (3,313 studies / 114 suites); normalized 27 study JSONs with explicit audit_reconciliation blocks "
+                    "and 27 ENTER-KIS 2.0 claims; quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (31 sealed files); decoupled grading certifies "
+                    "EMOL08 27/27 S1_GOLD (18 A+ / 5 A governance-contract v0/vT/vW/vY/vZ / 4 B open-obstruction/FAERS-query/confounder-quarantine vG/vN/vP/vX)."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-125 reconciliation applied in enter-conjectures-grader v2.115.0.",
+            )
+        )
+
+    if (repo / "results" / "EMOL09" / "EMOL09_MASTER_RESULTS.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-126",
+                severity="RESOLVED",
+                category="SUITE_EMOL09_R1_CAPSTONE_PATH_HARDENING_AND_DECOUPLED_GRADING",
+                affected_entity="Suite EMOL09 (EMOL09_R1 v1.0.0 Capstone, +27 studies EMOL09v0-EMOL09vZ extending enter-conjectures to 3,340 studies across 115 suites; 241 cumulative EMOL01-EMOL09 studies; src/suite_emol09/, results/EMOL09/)",
+                source_artifact="results/EMOL09/EMOL09_MASTER_RESULTS.json",
+                reported_value=(
+                    "Incoming Capstone EMOL09_R1 bundle (27 studies across AlphaFold DB, OpenFF FEP, OpenADMET, FDA DILIrank 2.0, TDC, "
+                    "Sanger GDSC x PRISM 24Q2, R-BIND/Oligo/ADC, FDA Orange Book, ChEMBL HHI & 9-Series TRACE 2.0) referenced stale v128.0.0, "
+                    "self-labeled 27/27 S1_GOLD x A+ despite metadata-only SPICE 2.0.1 (EMOL09vA), n=2 Caco-2 efflux (EMOL09vK), and unnested OpenFDA AND query (EMOL09vL), "
+                    "and contained 17 hardcoded /tmp/ & /working_dir/ path leaks."
+                ),
+                verified_value=(
+                    "Scrubbed all 17 path leaks in src/suite_emol09/, tests/EMOL09/test_emol09_suite.py, and notebook (0 bare asserts, 0 RFC-8259 errors); "
+                    "reconciled baseline to v131.0.0->v132.0.0 (3,340 studies / 115 suites); normalized 27 study JSONs with explicit audit_reconciliation blocks "
+                    "and 27 ENTER-KIS 2.0 claims; quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (31 sealed files); decoupled grading certifies "
+                    "EMOL09 27/27 S1_GOLD (20 A+ / 4 A capstone-governance v0/vT/vY/vZ / 3 B metadata/underpowered/FAERS-query vA/vK/vL)."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-126 reconciliation applied in enter-conjectures-grader v2.116.0.",
+            )
+        )
+
+    if (repo / "results" / "CONN08_CONN15" / "CONN08_CONN15_MASTER_LEDGER.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-127",
+                severity="RESOLVED",
+                category="SUITES_CONN08_CONN15_PATH_HARDENING_BARE_ASSERT_FIX_AND_COLOC_CLOSURE",
+                affected_entity="Suites CONN08-CONN15 (+8 suites, +56 studies CONN08vA-CONN15vG extending enter-conjectures to 3,396 studies across 123 suites; src/suite_conn08_conn15/, results/CONN08_CONN15/)",
+                source_artifact="results/CONN08_CONN15/CONN08_CONN15_MASTER_LEDGER.json",
+                reported_value=(
+                    "Incoming Programme_CONN08_CONN15 bundle (56 live studies across 8 suites closing SRC-DISC-COLOC-NDUFS1 & SRC-DISC-COLOC-SRL, "
+                    "rescuing 3/3 KM_MISSING Atlas v9 targets, executing element-wise OpenFDA FAERS True-PS, and falsifying direct nigral GLP1R in CONN15vB) "
+                    "contained 13 hardcoded /tmp/ & /content/ path leaks across scripts/tests/notebook, 28 bare asserts in incoming tests/test_conn08_15_invariants.py, "
+                    "and an earlier enter-connections snapshot count (520 edges / 2,251 studies) in CONN15vE."
+                ),
+                verified_value=(
+                    "Scrubbed all 13 path leaks in src/suite_conn08_conn15/ and notebook (0 bare asserts, 0 RFC-8259 errors); replaced incoming test file with "
+                    "-O-safe tests/CONN08_CONN15/test_conn08_conn15_suites.py; reconciled CONN15vE snapshot baseline to v132.0.0->v133.0.0 (3,396 studies / 123 suites); "
+                    "normalized 56 study JSONs, 56 ENTER-KIS 2.0 claims, and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0; decoupled grading certifies "
+                    "56/56 S1_GOLD preserving 16 typed bot_MISS tokens and Tier D falsifications (CONN15vB, CONN15vC)."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-127 reconciliation applied in enter-conjectures-grader v2.117.0.",
+            )
+        )
+
+    if (repo / "results" / "EMOL10" / "EMOL10_MASTER_RESULTS.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-128",
+                severity="RESOLVED",
+                category="SUITE_EMOL10_R1_PHASE3_PATH_HARDENING_OPEN_OBSTRUCTION_AND_DECOUPLED_GRADING",
+                affected_entity="Suite EMOL10 (EMOL10_R1 v1.0.0 Phase III Opening, +27 studies EMOL10v0-EMOL10vZ extending enter-conjectures to 3,423 studies across 124 suites; 268 cumulative EMOL01-EMOL10 studies; src/suite_emol10/, results/EMOL10/)",
+                source_artifact="results/EMOL10/EMOL10_MASTER_RESULTS.json",
+                reported_value=(
+                    "Incoming EMOL10_R1 bundle (27 live studies across PLINDER 2026-09, PoseBusters, AlphaFold DB v9, ChEMBL v37 PROTAC DC50 & Gram-negative MIC, "
+                    "Tahoe-100M, JUMP-CP, COVID Moonshot, ORD, gnomAD v4.1.1, ClinGen, CPIC/ClinPGx, CIViC, SIDER 4.1, OpenFDA FAERS & TRACE 2.0) "
+                    "referenced stale v128.0.0 (3,232 studies / 111 suites), self-labeled 27/27 S1_GOLD x Tier A+ despite 4 preserved open_obstructions "
+                    "(BioLiP2 404, ATLAS MD HF 401, OPIG SAbDab 404, RCSB PROTAC 204) and 1/199 (0.50%) Tahoe x JUMP-CP SMILES overlap, "
+                    "and contained 15 hardcoded /tmp/ & /working_dir/ path leaks across scripts, test, and notebook."
+                ),
+                verified_value=(
+                    "Scrubbed all 15 path leaks in src/suite_emol10/, tests/EMOL10/test_emol10_suite.py, and notebook (0 bare asserts, 0 RFC-8259 errors); "
+                    "reconciled baseline to v133.0.0->v134.0.0 (3,423 studies / 124 suites); normalized 27 study JSONs with explicit audit_reconciliation blocks "
+                    "and 27 ENTER-KIS 2.0 claims; quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (37 sealed files); decoupled grading certifies "
+                    "EMOL10 27/27 S1_GOLD (19 A+ / 4 A governance-contract v0/vO/vY/vZ / 4 B open-obstruction/sparse-overlap vC/vD/vG/vL)."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-128 reconciliation applied in enter-conjectures-grader v2.118.0.",
+            )
+        )
+
+    if (repo / "results" / "CONN16_CONN23" / "CONN16_CONN23_MASTER_LEDGER.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-129",
+                severity="RESOLVED",
+                category="SUITES_CONN16_CONN23_PATH_HARDENING_EMPTY_STREAM_QUARANTINE_AND_DECOUPLED_GRADING",
+                affected_entity="Suites CONN16-CONN23 (8 suites, +56 studies CONN16vA-CONN23vG extending enter-conjectures to 3,479 studies across 132 suites; src/suite_conn16_conn23/, results/CONN16_CONN23/)",
+                source_artifact="results/CONN16_CONN23/CONN16_CONN23_MASTER_LEDGER.json",
+                reported_value=(
+                    "Incoming CONN16-CONN23 bundle (56 studies across AlphaFold v4/RCSB PDB Kabsch, ChEMBL 37, GSE121212/GSE185263, 1000G 5-pop LD, "
+                    "ClinicalTrials.gov v2, OpenFDA FAERS True-PS, gnomAD v4.1, AnAge 14, MitoCarta 3.0 & TRACE 2.0) self-labeled 56/56 S1_GOLD (49 A+ / 7 A) "
+                    "despite 0 ChEMBL 37 records across CONN18vA-vG & CONN21vF (mean=nan Da, 0/0 hits), empty/degenerate cache reads in CONN16vD/17vE/19vB/19vC/20vD/20vE, "
+                    "14 hardcoded /tmp/ & /content/ path leaks, 29 bare asserts in incoming tests, and stale v130.0.0 / 2,252-study references in CONN23vB."
+                ),
+                verified_value=(
+                    "Scrubbed all 14 path leaks in src/suite_conn16_conn23/ and notebook (0 bare asserts, 0 RFC-8259 errors); replaced incoming test file with "
+                    "-O-safe tests/CONN16_CONN23/test_conn16_conn23_suites.py; normalized 56 study JSONs, 56 ENTER-KIS 2.0 claims, and quad-aliased Merkle "
+                    "ENTER-SHA256-MANIFEST/2.0 (73 sealed files); honest decoupled grading quarantines 8 empty-ChEMBL studies (CONN18vA-vG, CONN21vF) as Tier M, "
+                    "caps 6 partial-stream/cache-mismatch studies at Tier B, decouples 19 baseline/governance studies to Tier A, and certifies 23 live empirical studies Tier A+."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-129 empty-stream quarantine applied in enter-conjectures-grader v2.119.0.",
+            )
+        )
+
+    if (repo / "results" / "EMOL11" / "EMOL11_MASTER_RESULTS.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-130",
+                severity="RESOLVED",
+                category="SUITE_EMOL11_R1_PHASE3_PATH_HARDENING_OPEN_OBSTRUCTION_AND_DECOUPLED_GRADING",
+                affected_entity="Suite EMOL11 (EMOL11_R1 v1.0.0 Phase III Second Suite, +27 studies EMOL11v0-EMOL11vZ extending enter-conjectures to 3,506 studies across 133 suites; 295 cumulative EMOL01-EMOL11 studies; src/suite_emol11/, results/EMOL11/)",
+                source_artifact="results/EMOL11/EMOL11_MASTER_RESULTS.json",
+                reported_value=(
+                    "Incoming EMOL11_R1 bundle (27 live studies across ProteinGym v1.3, MaveDB, SKEMPI 2.0, B3DB v1.1.1, ChEMBL v37 CiPA, "
+                    "HAGR DrugAge/GenAge/CellAge/LongevityMap, LOTUS/COCONUT, PrimeKG-Plus July 2026, Orphadata, Broad Repurposing Hub, HARIBOSS & TRACE 2.0) "
+                    "referenced stale v128.0.0, self-labeled 27/27 S1_GOLD x Tier A+ despite 3 upstream open_obstructions (MaveDB PTEN IncompleteRead, "
+                    "GtoPdb HTML gateway, FDA CiPA CSV 404), and contained 17 hardcoded /tmp/ & /working_dir/ path leaks."
+                ),
+                verified_value=(
+                    "Scrubbed all 17 path leaks in src/suite_emol11/, tests/EMOL11/test_emol11_suite.py, and notebook (0 bare asserts, 0 RFC-8259 errors); "
+                    "reconciled baseline to v135.0.0->v136.0.0 (3,506 studies / 133 suites); normalized 27 study JSONs with explicit audit_reconciliation blocks "
+                    "and 27 ENTER-KIS 2.0 claims; quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (37 sealed files); decoupled grading certifies "
+                    "EMOL11 27/27 S1_GOLD (20 A+ / 4 A governance-contract v0/vX/vY/vZ / 3 B open-obstruction pivots vB/vE/vG)."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-130 reconciliation applied in enter-conjectures-grader v2.120.0.",
+            )
+        )
+
+    if (repo / "results" / "CONN24_CONN31" / "CONN24_CONN31_MASTER_LEDGER.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-131",
+                severity="RESOLVED",
+                category="SUITES_CONN24_CONN31_PATH_HARDENING_COLAB_CONTRACT_QUARANTINE_AND_DECOUPLED_GRADING",
+                affected_entity="Suites CONN24-CONN31 (Wave 3, 8 suites, +56 studies CONN24vA-CONN31vG extending enter-conjectures to 3,562 studies across 141 suites; 168 cumulative CONN08-CONN31 studies; src/suite_conn24_conn31/, results/CONN24_CONN31/)",
+                source_artifact="results/CONN24_CONN31/CONN24_CONN31_MASTER_LEDGER.json",
+                reported_value=(
+                    "Incoming Wave 3 CONN24-CONN31 bundle (56 studies across STRING v12.5 physical PPI, Reactome 2026, NIH Metabolomics Workbench, "
+                    "NCBI ClinVar/IMPC, PGS Catalog v1.8.6/Open Targets 26.12, ChEMBL 37 endpoint potency, PRIDE Archive v2/HPA v26.0, Colab High-RAM contracts, "
+                    "and Europe PMC / ENTER-KIS 2.0 165-study Brier=0.0600) self-labeled 56/56 S1_GOLD (47 A+ / 9 A) despite 6 deferred zero-data Colab High-RAM "
+                    "streaming contracts (CONN30vA-vF), carry-forward CONN20vE AFR=0 LD artifact in CONN27vD, 0 ChEMBL activity cliffs from CONN18 in CONN28vF, "
+                    "HPA v26.0 {'Unknown': 76} antibody schema mismatch in CONN29vA, 15 hardcoded /tmp/ & /content/ path leaks, and stale v130.0.0 references."
+                ),
+                verified_value=(
+                    "Scrubbed all 15 path leaks in src/suite_conn24_conn31/ and notebook (0 bare asserts, 0 RFC-8259 errors); replaced incoming test file with "
+                    "-O-safe tests/CONN24_CONN31/test_conn24_conn31_suites.py; normalized 56 study JSONs, 56 ENTER-KIS 2.0 claims, and quad-aliased Merkle "
+                    "ENTER-SHA256-MANIFEST/2.0 (76 sealed files); reconciled baseline to v136.0.0->v137.0.0 (3,562 studies / 141 suites); honest decoupled grading "
+                    "quarantines 6 deferred Colab High-RAM contracts (CONN30vA-vF) as S5_STAGED_ONLY/Tier M, caps 3 carry-forward/schema-mismatch studies "
+                    "(CONN27vD, CONN28vF, CONN29vA) at Tier B, decouples 16 baseline/closure/governance studies to Tier A, and certifies 31 live empirical studies Tier A+."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-131 Colab contract quarantine applied in enter-conjectures-grader v2.121.0.",
+            )
+        )
+
+    if (repo / "results" / "jMolPSY" / "jMolPSY_100_master_ledger.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-132",
+                severity="RESOLVED",
+                category="SUITE_JMOLPSY_R1_PATH_HARDENING_PYCACHE_STRIP_AND_DECOUPLED_GRADING",
+                affected_entity="Suite jMolPSY (jMolPSY_R1 v1.0.0, +100 Molecular Psychiatry 2025-2026 studies jMolPSY001-jMolPSY100 extending enter-conjectures to 3,662 studies across 142 suites; src/suite_jmolpsy/, results/jMolPSY/)",
+                source_artifact="results/jMolPSY/jMolPSY_100_master_ledger.json",
+                reported_value=(
+                    "Incoming jMolPSY_R1 bundle (100 studies across 16 live public streams: GTEx v8, Open Targets, ChEMBL v34, FAERS True-PS, "
+                    "ClinicalTrials.gov v2, STRING v12.5, GPCRdb, AlphaFold DB, Ensembl, MitoCarta 3.0, Metabolomics Workbench, GEO GSE43292/11882/80655/104462/157988; "
+                    "15 typed bot_MISS tokens, 11 honest Tier D falsifications/whole-blood quarantines) contained 17 hardcoded /tmp/, /content/, and container /working_dir/ "
+                    "path leaks, packaged __pycache__ .pyc/.pyo binaries, and self-graded 3 calibration/capstone governance studies (jMolPSY010, jMolPSY059, jMolPSY100) as A+."
+                ),
+                verified_value=(
+                    "Scrubbed all 17 path leaks across src/suite_jmolpsy/ and notebook (0 bare asserts, 0 RFC-8259 errors); stripped __pycache__ binaries; "
+                    "replaced incoming test script with -O-safe tests/jMolPSY/test_jmolpsy_suite.py; normalized 100 study JSONs, 100 ENTER-KIS-CLAIM/2.0 claims, "
+                    "and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (106 sealed files); honest decoupled grading certifies 100/100 S1_GOLD "
+                    "(72 A+ / 14 A / 3 B / 11 D), decoupling jMolPSY010/059/100 to Tier A while preserving all 11 Tier D empirical falsifications and blood-compartment firewalls."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-132 path hardening applied in enter-conjectures-grader v2.122.0.",
+            )
+        )
+
     return issues
+
+

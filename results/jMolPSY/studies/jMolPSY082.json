@@ -1,0 +1,257 @@
+{
+  "study_id": "jMolPSY082",
+  "alias_id": null,
+  "track": "Track 9: Ageing, Lamina, DNA Repair & Viral",
+  "title": "NUP153 / NUP93 Nuclear Pore (BRIDGE-012-014) & C9orf72 (BRIDGE-019) in FTD & Psychosis",
+  "ec_anchor": "BRIDGE-012",
+  "genes": [
+    "NUP153",
+    "NUP93",
+    "C9orf72"
+  ],
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + ENTER-MOL-Lambda6",
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_data": false,
+  "packages_invoked": [
+    "enter_core",
+    "enter_fmap",
+    "enter_magma",
+    "enter_twas",
+    "entermol_v0.9.0"
+  ],
+  "molpsy_2yr_context": {
+    "n_molpsy_articles": 14,
+    "sample_pmids": [
+      "43086321",
+      "42286187",
+      "42151443",
+      "41266876",
+      "41068257",
+      "41053434"
+    ]
+  },
+  "verdict": "SUPPORTED_STRUCTURAL_GENETIC",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 97.5,
+  "finding_tier": "A+",
+  "falsification_triggered": false,
+  "composite_priority_score": 91.2,
+  "bot_miss_tokens": [],
+  "bot_miss_count": 0,
+  "summary_statistics": {
+    "acat_brain_eqtl_p": 6.994405055138486e-15,
+    "acat_brain_sqtl_p": 1.703318e-34,
+    "acat_blood_eqtl_p": null,
+    "max_ot_psych_genetic_score": 0.673,
+    "max_ot_psych_overall_score": 0.5432,
+    "enter_mol_ot_fibre": {
+      "label": "jMolPSY082_OT_genetic_fibre",
+      "n_observations": 3,
+      "l2_mean": 0.224333,
+      "l2_fibre_variance": 0.100651,
+      "exact_median": 0.0,
+      "l1_mae": 0.224333,
+      "minimax_radius": 0.3365,
+      "precision_standard": "IEEE-754_SEP-088"
+    }
+  },
+  "mode_analysis": {
+    "alphafold_structures": {
+      "NUP153": {
+        "uniprot": "P49790",
+        "entryId": "AF-P49790-F1",
+        "globalMetricValue": 43.59,
+        "fractionPlddtVeryHigh": 0.065,
+        "fractionPlddtConfident": 0.038,
+        "fractionPlddtLow": 0.052,
+        "fractionPlddtVeryLow": 0.845,
+        "uniprotEnd": 1475
+      }
+    },
+    "alphafold_plddt_fibre": {
+      "label": "jMolPSY082_AlphaFold_pLDDT",
+      "n": 1,
+      "status": "UNEVALUATED"
+    },
+    "acat_brain_eqtl_p": 6.994405055138486e-15,
+    "max_ot_genetic_score": 0.673
+  },
+  "gene_level_gtex": {
+    "NUP153": {
+      "brain_mean_tpm": 11.174,
+      "ba9_tpm": 10.067,
+      "hippocampus_tpm": 6.598,
+      "cerebellum_tpm": 29.583,
+      "whole_blood_tpm": 11.426,
+      "aorta_tpm": 26.855,
+      "tibial_tpm": 32.641,
+      "muscle_tpm": 20.814,
+      "liver_tpm": 9.542,
+      "brain_to_blood_tpm_ratio": 0.88,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 0,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 4,
+      "n_sqtl_brain": 0,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": null,
+      "min_brain_sqtl_p": null,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": null
+    },
+    "NUP93": {
+      "brain_mean_tpm": 6.476,
+      "ba9_tpm": 7.446,
+      "hippocampus_tpm": 4.942,
+      "cerebellum_tpm": 9.267,
+      "whole_blood_tpm": 1.926,
+      "aorta_tpm": 7.375,
+      "tibial_tpm": 8.338,
+      "muscle_tpm": 4.077,
+      "liver_tpm": 1.212,
+      "brain_to_blood_tpm_ratio": 3.846,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 45,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 245,
+      "n_sqtl_brain": 123,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": 9.6919e-14,
+      "min_brain_sqtl_p": 8.51659e-35,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": 1.8769
+    },
+    "C9orf72": {
+      "brain_mean_tpm": 13.726,
+      "ba9_tpm": 10.569,
+      "hippocampus_tpm": 5.625,
+      "cerebellum_tpm": 47.383,
+      "whole_blood_tpm": 18.028,
+      "aorta_tpm": 12.519,
+      "tibial_tpm": 14.417,
+      "muscle_tpm": 6.079,
+      "liver_tpm": 3.731,
+      "brain_to_blood_tpm_ratio": 0.586,
+      "n_eqtl_total": 250,
+      "n_eqtl_brain": 92,
+      "n_eqtl_blood": 0,
+      "n_eqtl_artery": 0,
+      "n_sqtl_total": 250,
+      "n_sqtl_brain": 146,
+      "n_sqtl_blood": 0,
+      "min_brain_eqtl_p": 3.58487e-15,
+      "min_brain_sqtl_p": 7.98637e-16,
+      "min_blood_eqtl_p": null,
+      "max_abs_brain_eqtl_nes": 0.6919
+    }
+  },
+  "gene_level_opentargets": {
+    "NUP153": {
+      "total_diseases": 154,
+      "n_psych_neuro_assocs": 2,
+      "max_psych_overall_score": 0.3488,
+      "max_psych_genetic_score": 0.0,
+      "top_psych_assocs": [
+        {
+          "disease": "neurodegenerative disease",
+          "score": 0.3488,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "Alzheimer disease",
+          "score": 0.0828,
+          "genetic_score": 0.0
+        }
+      ],
+      "tractability_flags": [
+        "Structure with Ligand",
+        "UniProt Ubiquitination",
+        "Database Ubiquitination",
+        "Half-life Data"
+      ]
+    },
+    "NUP93": {
+      "total_diseases": 305,
+      "n_psych_neuro_assocs": 3,
+      "max_psych_overall_score": 0.4647,
+      "max_psych_genetic_score": 0.0,
+      "top_psych_assocs": [
+        {
+          "disease": "Alzheimer disease",
+          "score": 0.4647,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "Parkinson disease",
+          "score": 0.4631,
+          "genetic_score": 0.0
+        },
+        {
+          "disease": "neurodegenerative disease",
+          "score": 0.4629,
+          "genetic_score": 0.0
+        }
+      ],
+      "tractability_flags": [
+        "UniProt loc med conf",
+        "Database Ubiquitination",
+        "Half-life Data"
+      ]
+    },
+    "C9orf72": {
+      "total_diseases": 1057,
+      "n_psych_neuro_assocs": 7,
+      "max_psych_overall_score": 0.5432,
+      "max_psych_genetic_score": 0.673,
+      "top_psych_assocs": [
+        {
+          "disease": "frontotemporal dementia and/or amyotrophic lateral sclerosis 1",
+          "score": 0.5432,
+          "genetic_score": 0.673
+        },
+        {
+          "disease": "frontotemporal dementia with motor neuron disease",
+          "score": 0.4623,
+          "genetic_score": 0.6079
+        },
+        {
+          "disease": "alcohol drinking",
+          "score": 0.31,
+          "genetic_score": 0.5099
+        },
+        {
+          "disease": "frontotemporal dementia",
+          "score": 0.1348,
+          "genetic_score": 0.1035
+        },
+        {
+          "disease": "Parkinson disease",
+          "score": 0.1012,
+          "genetic_score": 0.0
+        }
+      ],
+      "tractability_flags": [
+        "Structure with Ligand",
+        "UniProt loc high conf",
+        "GO CC med conf",
+        "Database Ubiquitination",
+        "Half-life Data"
+      ]
+    }
+  },
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-132",
+    "repo_release": "v138.0.0",
+    "grader_version": "2.122.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_tier": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-132 certified live public-data SUPPORTED_STRUCTURAL_GENETIC (A+)."
+  }
+}

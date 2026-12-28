@@ -1,21 +1,23 @@
-# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene ESR2 converges across 4 suites (8 studies)
+# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene VHL converges across 9 suites (10 studies)
 
-- **Source Connection:** `CONN-00017` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.75` | **Priority Score:** `70.75`
+- **Source Connection:** `CONN-00061` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ESR2 across 4 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:VHL across 9 suites.
 
 ## Supporting Studies
-- `111CvD` (111C)
-- `rHMed061` (rHMed)
-- `rHMed117` (rHMed)
-- `rHMed132` (rHMed)
-- `rHMed153` (rHMed)
-- `rHerbs051` (rHerbs)
-- `rNutr092` (rNutr)
-- `rNutr152` (rNutr)
+- `109DvC` (109D)
+- `CONN12vD` (CONN12)
+- `CONN17vE` (CONN17)
+- `EMOL03vK` (EMOL03)
+- `EMOL07vR` (EMOL07)
+- `EMOL08vS` (EMOL08)
+- `EMOL10vE` (EMOL10)
+- `rBH037` (rBH)
+- `rOnc063` (rOnc)
+- `rOnc093` (rOnc)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

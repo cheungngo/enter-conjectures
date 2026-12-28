@@ -45,8 +45,8 @@ def test_02_r2_all_11_packages_on_all_100_studies():
 
 def test_03_r2_expanded_gtex_eqtls_and_sqtls():
     s = json.loads((RES_DIR / "rHMed_R2_suite_summary.json").read_text(encoding="utf-8"), parse_constant=_reject_constant)
-    _check(s["total_live_gtex_eqtls"] >= 13000, f"total_live_gtex_eqtls={s['total_live_gtex_eqtls']}")
-    _check(s["total_live_gtex_sqtls"] >= 1300, f"total_live_gtex_sqtls={s['total_live_gtex_sqtls']}")
+    _check(s["total_live_gtex_eqtls"] >= 13200, f"total_live_gtex_eqtls={s['total_live_gtex_eqtls']}")
+    _check(s["total_live_gtex_sqtls"] >= 1320, f"total_live_gtex_sqtls={s['total_live_gtex_sqtls']}")
 
 
 def test_04_r2_opentargets_100pct_coverage():

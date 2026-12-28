@@ -106,7 +106,7 @@ def test_09_sha256_manifest_integrity() -> None:
     man = json.loads((ROOT_OUT / "ENTER_SHA256_MANIFEST.json").read_text(encoding="utf-8"), parse_constant=_reject_constant)
     _fail_if(man["schema"] != "ENTER-SHA256-MANIFEST/2.0", "Wrong manifest schema")
     sha_map = man["sha256_by_path"]
-    _fail_if(len(sha_map) < 130, f"Expected >= 130 sealed files (R1+R2), got {len(sha_map)}")
+    _fail_if(len(sha_map) < 130, f"Expected >= 132 sealed files (R1+R2), got {len(sha_map)}")
     for rel, expected in sha_map.items():
         fp = ROOT_OUT / rel
         _fail_if(not fp.exists(), f"Manifest file missing: {rel}")
