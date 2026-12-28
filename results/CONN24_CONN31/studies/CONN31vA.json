@@ -1,0 +1,49 @@
+{
+  "study_id": "CONN31vA",
+  "series": "CONN31",
+  "title": "Live Europe PMC SQLite Literature Witness Index Across 8 Core CONN Axes",
+  "target_anchors": [
+    "EuropePMC_Live",
+    "CONN08_CONN30"
+  ],
+  "live_datasets": [
+    "Europe_PMC_REST_API"
+  ],
+  "algorithms_used": [
+    "packages.literature.indexing.sqlite_index",
+    "packages.literature.citations.witness"
+  ],
+  "metrics": {
+    "axes_indexed": 8,
+    "total_literature_hits": 22796,
+    "primary_pmids_stored_sqlite": 35,
+    "hits_by_axis": {
+      "SLC7A11_ferroptosis": 13954,
+      "SLC12A5_KCC2_neuro": 442,
+      "SIRT5_mitochondria": 2925,
+      "OAS1_rs10774671_splicing": 133,
+      "ORAI1_STIM1_SOCE": 4776,
+      "GLP1R_Parkinson": 78,
+      "ESR2_neuroprotection": 287,
+      "KLHL40_myopathy": 201
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SQLITE_WITNESS_INDEX_BUILT",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Live Europe PMC API indexed 22,796 open-access hits and stored 35 verified primary PMIDs into conn31_literature_witnesses.sqlite.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "note": "DRIFT-131 decoupled grading: baseline/assay-bounded/series-closure/governance study certified S1_GOLD x Tier A (REPLICATED)."
+  }
+}

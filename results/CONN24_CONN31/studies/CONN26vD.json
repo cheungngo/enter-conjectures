@@ -1,0 +1,82 @@
+{
+  "study_id": "CONN26vD",
+  "series": "CONN26",
+  "title": "Composite ClinVar + gnomAD LOEUF Safety Firewall vs. ClinicalTrials.gov v2 Attrition",
+  "target_anchors": [
+    "CONN21vC",
+    "CONN21vE"
+  ],
+  "live_datasets": [
+    "NCBI_ClinVar_Live_API",
+    "gnomAD_v4.1_GraphQL",
+    "ClinicalTrials_gov_API_v2"
+  ],
+  "algorithms_used": [
+    "packages.credibility.axis_information",
+    "packages.calibration.selective_risk"
+  ],
+  "metrics": {
+    "paired_clinical_mendelian_targets": [
+      {
+        "gene": "ATP2A2",
+        "clinvar_plp": 161,
+        "loeuf": 0.200317,
+        "ct_trials": 3,
+        "ct_terminated": 0
+      },
+      {
+        "gene": "ORAI1",
+        "clinvar_plp": 68,
+        "loeuf": 1.262871,
+        "ct_trials": 2,
+        "ct_terminated": 1
+      },
+      {
+        "gene": "SLC7A11",
+        "clinvar_plp": 35,
+        "loeuf": 0.851529,
+        "ct_trials": 8,
+        "ct_terminated": 1
+      },
+      {
+        "gene": "SIRT5",
+        "clinvar_plp": 26,
+        "loeuf": 0.901002,
+        "ct_trials": 0,
+        "ct_terminated": 0
+      },
+      {
+        "gene": "ESR1",
+        "clinvar_plp": 47,
+        "loeuf": 0.368725,
+        "ct_trials": 1184,
+        "ct_terminated": 11
+      },
+      {
+        "gene": "ESR2",
+        "clinvar_plp": 23,
+        "loeuf": 0.958813,
+        "ct_trials": 35,
+        "ct_terminated": 3
+      }
+    ]
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "COMPOSITE_SAFETY_TRIANGULATED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Triangulates ClinVar P/LP burden, gnomAD LOEUF, and ClinicalTrials.gov v2 attrition across 6 overlapping clinical targets.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

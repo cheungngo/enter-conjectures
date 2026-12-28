@@ -1,0 +1,44 @@
+{
+  "study_id": "CONN24vF",
+  "series": "CONN24",
+  "title": "LINK-19 Polyamine-eIF5A-SOCE-NAD+ Interactome Edge Verification",
+  "target_anchors": [
+    "LINK-19",
+    "CONN01"
+  ],
+  "live_datasets": [
+    "STRING_v12.5_Functional_API",
+    "Reactome_2026_ContentService"
+  ],
+  "algorithms_used": [
+    "packages.calculus.noncommutativity",
+    "packages.calculus.invariance"
+  ],
+  "metrics": {
+    "link19_edges_found": [
+      "NAMPT-SIRT5(0.95)",
+      "ODC1-EIF5A(0.61)",
+      "EIF5A-NUP153(0.52)",
+      "STIM1-ORAI1(1.00)"
+    ],
+    "n_link19_edges": 4
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "LINK19_INTERACTOME_VERIFIED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Verifies 4 direct STRING v12.5 edges within the LINK-19 axis (NAMPT-SIRT5(0.95), ODC1-EIF5A(0.61), EIF5A-NUP153(0.52), STIM1-ORAI1(1.00)).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

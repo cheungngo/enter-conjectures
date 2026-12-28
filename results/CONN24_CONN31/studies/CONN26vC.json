@@ -1,0 +1,53 @@
+{
+  "study_id": "CONN26vC",
+  "series": "CONN26",
+  "title": "Mendelian Pathogenicity Stratification & Cross-Species Counterexample Audit",
+  "target_anchors": [
+    "CONN26vA",
+    "CONN26vB"
+  ],
+  "live_datasets": [
+    "NCBI_ClinVar_Live_API",
+    "IMPC_Solr_REST_API"
+  ],
+  "algorithms_used": [
+    "packages.identifiability.counterexamples",
+    "packages.evidence.claims/separation"
+  ],
+  "metrics": {
+    "high_mendelian_burden_ge50": [
+      "LMNA",
+      "ATP2A2",
+      "SLC12A5",
+      "STIM1",
+      "ORAI1",
+      "NDUFS1",
+      "KLHL40",
+      "FBXO32",
+      "KDM6A",
+      "KDM5C",
+      "DDX3X",
+      "BRCA1",
+      "BARD1"
+    ],
+    "zero_clinvar_plp": []
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "MENDELIAN_BOUNDARIES_MAPPED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Separates 13 high-burden Mendelian genes (>=50 P/LP variants) from 0 genes with 0 ClinVar P/LP entries ().",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

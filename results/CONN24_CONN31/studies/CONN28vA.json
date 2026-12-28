@@ -1,0 +1,42 @@
+{
+  "study_id": "CONN28vA",
+  "series": "CONN28",
+  "title": "ChEMBL 37 Potency Regime Audit (pChEMBL >= 7.0 vs. 6.0-7.0) Across 24 CONN Targets",
+  "target_anchors": [
+    "rOnc",
+    "CONN18"
+  ],
+  "live_datasets": [
+    "ChEMBL_37_24_Targets"
+  ],
+  "algorithms_used": [
+    "packages.therapeutics.evaluation.metrics",
+    "packages.statistics.effect_size"
+  ],
+  "metrics": {
+    "n_sub100nm_ge7": 134,
+    "n_mod_6_to_7": 113,
+    "median_high": 7.625,
+    "median_mod": 6.51
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "POTENCY_REGIME_AUDITED",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[COLAB_REQUIRED_GDSC_BULK_XLSX]"
+  ],
+  "summary": "Audits 134 sub-100nM (pChEMBL>=7.0, median 7.62) vs 113 moderate-potency (6.0-7.0, median 6.51) ChEMBL 37 ligands while flagging bulk GDSC XLSX for Colab.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "note": "DRIFT-131 decoupled grading: baseline/assay-bounded/series-closure/governance study certified S1_GOLD x Tier A (REPLICATED)."
+  }
+}

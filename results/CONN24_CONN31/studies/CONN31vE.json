@@ -1,0 +1,41 @@
+{
+  "study_id": "CONN31vE",
+  "series": "CONN31",
+  "title": "Unified Multi-Layer Cytoscape Knowledge Graph Export (Gene × Physical × Mendelian)",
+  "target_anchors": [
+    "CONN24",
+    "CONN26",
+    "enter_connections"
+  ],
+  "live_datasets": [
+    "STRING_v12.5_Physical_API",
+    "NCBI_ClinVar_Live_API",
+    "IMPC_Solr_REST_API"
+  ],
+  "algorithms_used": [
+    "packages.visualization.graphs.cytoscape",
+    "packages.visualization.charts.modulus_svg"
+  ],
+  "metrics": {
+    "cytoscape_nodes": 33,
+    "cytoscape_physical_edges": 37
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "CYTOSCAPE_ATLAS_EXPORTED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Exported CONN24_CONN31_CYTOSCAPE_KG.json (33 annotated gene nodes × 37 verified physical edges).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "note": "DRIFT-131 decoupled grading: baseline/assay-bounded/series-closure/governance study certified S1_GOLD x Tier A (REPLICATED)."
+  }
+}

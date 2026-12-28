@@ -1,0 +1,58 @@
+{
+  "study_id": "CONN27vB",
+  "series": "CONN27",
+  "title": "Open Targets 26.12 Genome-Wide Genetic Pleiotropy Audit Across 16 Core CONN Loci",
+  "target_anchors": [
+    "HYP-EC-0009",
+    "CONN27vA"
+  ],
+  "live_datasets": [
+    "OpenTargets_v4_26.12"
+  ],
+  "algorithms_used": [
+    "enter_magma",
+    "enter_ldsc",
+    "packages.statistics.multiplicity"
+  ],
+  "metrics": {
+    "ot_associated_diseases_by_gene": {
+      "SLC7A11": 1082,
+      "CD40": 1061,
+      "NFKB1": 2820,
+      "NDUFS1": 655,
+      "SLC12A5": 456,
+      "STIM1": 2326,
+      "SIRT5": 473,
+      "LMNA": 5423,
+      "ATP2A2": 1366,
+      "SRL": 193,
+      "OAS1": 377,
+      "ORAI1": 1224,
+      "PRKAR2B": 352,
+      "ESR1": 3049,
+      "ESR2": 2493,
+      "LIMD1": 144
+    },
+    "median_disease_pleiotropy": 1071.5
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "PLEIOTROPY_MAPPED",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[GWAS_CATALOG_FIND_BY_GENE_HTTP_404_SUBSTITUTED_BY_OPENTARGETS_V4]"
+  ],
+  "summary": "Open Targets 26.12 quantifies genetic disease pleiotropy across 16 core loci (median=1072 diseases; highest: ESR1, NFKB1, CD40).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "note": "DRIFT-131 decoupled grading: baseline/assay-bounded/series-closure/governance study certified S1_GOLD x Tier A (REPLICATED)."
+  }
+}

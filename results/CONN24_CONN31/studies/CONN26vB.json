@@ -1,0 +1,67 @@
+{
+  "study_id": "CONN26vB",
+  "series": "CONN26",
+  "title": "Live IMPC Mammalian Knockout Phenotype Matrix (24 Orthologs) vs. Human gnomAD v4.1 LOEUF",
+  "target_anchors": [
+    "CONN22vA",
+    "IMPC_Live"
+  ],
+  "live_datasets": [
+    "IMPC_Solr_REST_API",
+    "gnomAD_v4.1_GraphQL"
+  ],
+  "algorithms_used": [
+    "packages.evidence.host_compatibility",
+    "packages.statistics.effect_size"
+  ],
+  "metrics": {
+    "n_orthologs_live": 24,
+    "n_with_sig_ko_phenotypes": 14,
+    "impc_counts": {
+      "SLC7A11": 10,
+      "CD40": 0,
+      "NFKB1": 17,
+      "NDUFS1": 34,
+      "FOXRED2": 4,
+      "TXNDC16": 2,
+      "SLC12A5": 22,
+      "STIM1": 35,
+      "NUP153": 8,
+      "SIRT5": 3,
+      "EIF5A": 0,
+      "ODC1": 3,
+      "PDCD1": 0,
+      "CD274": 0,
+      "LMNA": 6,
+      "NAMPT": 4,
+      "ATP2A2": 7,
+      "BRCA1": 0,
+      "BARD1": 0,
+      "OGG1": 0,
+      "PARP1": 29,
+      "SRL": 0,
+      "OAS1": 0,
+      "RNASEL": 0
+    },
+    "spearman_impc_vs_loeuf": -0.505209,
+    "p_value": 0.011797
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "IMPC_KO_TRIANGULATED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Live IMPC Solr resolves 24/24 mouse orthologs (14 with significant KO phenotypes; total=184 MP hits; Spearman vs human LOEUF rho=-0.505).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

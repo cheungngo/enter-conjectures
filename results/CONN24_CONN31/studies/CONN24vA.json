@@ -1,0 +1,41 @@
+{
+  "study_id": "CONN24vA",
+  "series": "CONN24",
+  "title": "STRING v12.5 Physical vs. Functional Edge Decomposition Across 48 Core CONN Genes",
+  "target_anchors": [
+    "CONN08_CONN23",
+    "STRING_v12.5"
+  ],
+  "live_datasets": [
+    "STRING_v12.5_Functional_API",
+    "STRING_v12.5_Physical_API"
+  ],
+  "algorithms_used": [
+    "packages.evidence.claims.separation",
+    "enter_core"
+  ],
+  "metrics": {
+    "functional_edges": 106,
+    "physical_edges": 37,
+    "high_conf_physical_ge0p7": 22,
+    "physical_to_functional_ratio": 0.3491
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "PHYSICAL_VS_FUNCTIONAL_SEPARATED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "STRING v12.5 resolves 106 functional vs 37 direct physical edges (34.9% physical; 22 with score>=0.7), separating direct complexes from indirect co-regulation.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

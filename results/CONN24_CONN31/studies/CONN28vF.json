@@ -1,0 +1,38 @@
+{
+  "study_id": "CONN28vF",
+  "series": "CONN28",
+  "title": "Prospective Activity-Cliff Firewall Verification Across ChEMBL 37 Series",
+  "target_anchors": [
+    "EMOL08",
+    "CONN18vB"
+  ],
+  "live_datasets": [
+    "ChEMBL_37_24_Targets"
+  ],
+  "algorithms_used": [
+    "packages.benchmarks.cliff_diagnostics",
+    "packages.benchmarks.splits.leakage"
+  ],
+  "metrics": {
+    "verified_activity_cliffs": 0,
+    "temporal_split_verified": true
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "PROSPECTIVE_CLIFF_FIREWALL_PASSED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Integrates 0 verified ChEMBL 37 activity cliffs with temporal split boundaries to prevent over-optimistic potency extrapolation.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "B",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "B",
+    "note": "Integrates 0 verified ChEMBL 37 activity cliffs from CONN18 empty-cache run (DRIFT-129/DRIFT-131); capped at Tier B."
+  }
+}

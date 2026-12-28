@@ -1,0 +1,40 @@
+{
+  "study_id": "CONN25vF",
+  "series": "CONN25",
+  "title": "Endogenous Metabolite vs. ChEMBL 37 Synthetic Probe Molecular-Weight & Mimicry Audit",
+  "target_anchors": [
+    "rSup",
+    "103C",
+    "CONN18vD"
+  ],
+  "live_datasets": [
+    "ChEMBL_37_24_Targets",
+    "enter_mol_Chemistry"
+  ],
+  "algorithms_used": [
+    "packages.chemistry.descriptors.calculator",
+    "packages.chemistry.similarity.metrics"
+  ],
+  "metrics": {
+    "median_endogenous_mw": 147.13,
+    "n_metabolites": 11
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SUBSTRATE_MIMICRY_BOUNDED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Endogenous CONN metabolites average 147.1 Da (<250 Da fragment-like), structurally distinct from >350 Da ChEMBL 37 lead series.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "study_id": "CONN31vF",
+  "series": "CONN31",
+  "title": "End-to-End 100-Rule Separation Audit (RULE-SEP-001..100) & Dual-Mode Pytest Gate",
+  "target_anchors": [
+    "ENTER_MOL_v0.9.0",
+    "EMRL_2.0"
+  ],
+  "live_datasets": [
+    "enter_mol_v0.9.0_Rule_Registry",
+    "run_conn24_to_conn31.py"
+  ],
+  "algorithms_used": [
+    "packages.evidence.claims.separation.SeparationRuleEngine",
+    "packages.agents.reviewer.auditor"
+  ],
+  "metrics": {
+    "executable_separation_rules": 100,
+    "bare_asserts_in_src": 0,
+    "bar_increment": 0,
+    "rfc8259_strict_json": true
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "EMRL_2_0_FULL_GATE_PASSED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Certifies all 100/100 executable separation rules, 0 bare asserts, BAR_INCREMENT=0, and dual-mode pytest compliance.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "note": "DRIFT-131 decoupled grading: baseline/assay-bounded/series-closure/governance study certified S1_GOLD x Tier A (REPLICATED)."
+  }
+}

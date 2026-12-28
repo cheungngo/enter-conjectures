@@ -1,4 +1,4 @@
-"""End-to-end -O-safe verification suite for Suite EMOL11 (EMOL11_R1, v136.0.0, DRIFT-130)."""
+"""End-to-end -O-safe verification suite for Suite EMOL11 (EMOL11_R1, v137.0.0, DRIFT-130)."""
 from __future__ import annotations
 
 import ast
@@ -22,10 +22,10 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_emol11_repo_and_grader_versions() -> None:
-    _check(enter_conjectures.__version__ == "136.0.0", f"Expected 136.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.120.0", f"Expected 2.120.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.120.0", f"Expected grader 2.120.0, got {enter_conjectures_grader.__version__}")
-    _check(len(enter_conjectures.__suites__) == 133, f"Expected 133 suites, got {len(enter_conjectures.__suites__)}")
+    _check(enter_conjectures.__version__ == "137.0.0", f"Expected 137.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.121.0", f"Expected 2.121.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.121.0", f"Expected grader 2.121.0, got {enter_conjectures_grader.__version__}")
+    _check(len(enter_conjectures.__suites__) == 141, f"Expected 141 suites, got {len(enter_conjectures.__suites__)}")
     _check("EMOL11" in enter_conjectures.__suites__, "EMOL11 missing from __suites__")
 
 
@@ -79,13 +79,13 @@ def test_emol11_merkle_manifest_and_27_studies() -> None:
 
 
 def test_emol11_grader_and_drift130_decoupled_tiers() -> None:
-    sg = json.loads((REPO / "results" / "grader" / "study_grades_3506.json").read_text(encoding="utf-8"))["studies"]
-    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_3506_studies.json").read_text(encoding="utf-8"))["findings"]
+    sg = json.loads((REPO / "results" / "grader" / "study_grades_3562.json").read_text(encoding="utf-8"))["studies"]
+    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_3562_studies.json").read_text(encoding="utf-8"))["findings"]
     dr = json.loads((REPO / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))["issues"]
 
-    _check(len(sg) == 3506, f"Expected 3506 graded studies, got {len(sg)}")
-    _check(len(fg) == 3506, f"Expected 3506 graded findings, got {len(fg)}")
-    _check(len(dr) == 130, f"Expected 130 drift issues, got {len(dr)}")
+    _check(len(sg) == 3562, f"Expected 3562 graded studies, got {len(sg)}")
+    _check(len(fg) == 3562, f"Expected 3562 graded findings, got {len(fg)}")
+    _check(len(dr) == 131, f"Expected 130 drift issues, got {len(dr)}")
     _check(any(x["issue_id"] == "DRIFT-130" for x in dr), "DRIFT-130 missing from legacy_drift_audit.json")
 
     e11_s = [r for r in sg if r["suite"] == "EMOL11"]
@@ -96,5 +96,5 @@ def test_emol11_grader_and_drift130_decoupled_tiers() -> None:
 
 def test_emol11_readme_anchors() -> None:
     readme = (REPO / "README.md").read_text(encoding="utf-8")
-    for anchor in ["version: 136.0.0", "total_studies: 3506", "total_suites: 133", "## Suite `EMOL11`"]:
+    for anchor in ["version: 137.0.0", "total_studies: 3562", "total_suites: 141", "## Suite `EMOL11`"]:
         _check(anchor in readme, f"README missing anchor: {anchor}")

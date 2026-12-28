@@ -1,0 +1,56 @@
+{
+  "study_id": "CONN26vE",
+  "series": "CONN26",
+  "title": "Gain-of-Function vs. Loss-of-Function Directional Therapeutic Polarity Firewall",
+  "target_anchors": [
+    "CONN09",
+    "CONN13",
+    "TENS-0029"
+  ],
+  "live_datasets": [
+    "NCBI_ClinVar_Live_API",
+    "OpenTargets_v4_26.12"
+  ],
+  "algorithms_used": [
+    "packages.evidence.claims.separation",
+    "packages.evidence.contradictions.detector"
+  ],
+  "metrics": {
+    "polarity_constraints": {
+      "SLC12A5": {
+        "human_lof": "Epilepsy (ClinVar P/LP=85)",
+        "safe_modality": "KCC2_ACTIVATOR_ONLY"
+      },
+      "STIM1": {
+        "human_lof": "Immunodeficiency / GoF Stormorken (125)",
+        "safe_modality": "NARROW_HOMEOTYPIC_MODULATOR"
+      },
+      "ORAI1": {
+        "human_lof": "CRAC Immunodeficiency (68)",
+        "safe_modality": "PERIPHERAL_PARTIAL_INHIBITOR"
+      },
+      "ATP2A2": {
+        "human_lof": "Darier Disease (161)",
+        "safe_modality": "SERCA2_ACTIVATOR_ONLY"
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "THERAPEUTIC_POLARITY_CERTIFIED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Enforces strict modality polarity: SLC12A5 and ATP2A2 Mendelian LoF syndromes prohibit inhibition (activation only), while STIM1/ORAI1 require narrow homeostatic windows.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

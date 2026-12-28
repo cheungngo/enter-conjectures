@@ -1,0 +1,40 @@
+{
+  "study_id": "CONN27vF",
+  "series": "CONN27",
+  "title": "BRIDGE-001 Splicing-QTL vs. Total-Expression QTL Density in Polygenic Loci",
+  "target_anchors": [
+    "BRIDGE-001",
+    "CONN12"
+  ],
+  "live_datasets": [
+    "GTEx_v8_eQTL_sQTL_API_v2",
+    "PGS_Catalog_REST_v1.8.6"
+  ],
+  "algorithms_used": [
+    "enter_coloc",
+    "packages.evidence.claims.separation"
+  ],
+  "metrics": {
+    "total_sqtls_6_loci": 1198,
+    "total_eqtls_6_loci": 1343,
+    "sqtl_share": 0.4715
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SQTL_POLYGENIC_SHARE_QUANTIFIED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Across 6 BRIDGE-001 loci, cis-sQTLs (1,198) represent 47.1% of cis-regulatory signals, confirming splicing-level polygenic mechanisms.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

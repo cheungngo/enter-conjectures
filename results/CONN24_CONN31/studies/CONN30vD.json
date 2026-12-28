@@ -1,0 +1,41 @@
+{
+  "study_id": "CONN30vD",
+  "series": "CONN30",
+  "title": "DepMap 24Q4/26Q3 (28.7 GB) & LINCS L1000 (19.9 GB) Perturbation Streaming Contract",
+  "target_anchors": [
+    "CONN19vA",
+    "CONN19vB"
+  ],
+  "live_datasets": [
+    "Colab_HighRAM_Streaming_Spec"
+  ],
+  "algorithms_used": [
+    "packages.calculus.trace",
+    "packages.perturbation.dataset_cards",
+    "enter_cell"
+  ],
+  "metrics": {
+    "colab_streaming_contract_ready": true,
+    "zero_synthetic_enforced": true
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "COLAB_STREAMING_CONTRACT_SEALED",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[COLAB_HIGH_RAM_REQUIRED:DEPMAP_28GB_LINCS_19GB]"
+  ],
+  "summary": "Seals zero-leakage Colab High-RAM streaming contract and gene-subset extraction manifest with explicit typed deferral (bot_MISS[COLAB_HIGH_RAM_REQUIRED:DEPMAP_28GB_LINCS_19GB]).",
+  "certified_rigor_tier": "S5_STAGED_ONLY",
+  "certified_finding_tier": "M",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A",
+    "certified_rigor_tier": "S5_STAGED_ONLY",
+    "certified_finding_tier": "M",
+    "note": "DRIFT-131 Colab High-RAM deferred streaming contract quarantine: bot_MISS[COLAB_HIGH_RAM_REQUIRED:...] with zero executed biological data; decoupled from self-graded S1_GOLD/A to S5_STAGED_ONLY/Tier M."
+  }
+}

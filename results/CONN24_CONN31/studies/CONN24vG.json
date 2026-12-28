@@ -1,0 +1,38 @@
+{
+  "study_id": "CONN24vG",
+  "series": "CONN24",
+  "title": "Series CONN24 Typed Interactome & Reaction-Graph Synthesis",
+  "target_anchors": [
+    "CONN24vA..vF"
+  ],
+  "live_datasets": [
+    "CONN24_Live_Outputs"
+  ],
+  "algorithms_used": [
+    "packages.visualization.graphs.cytoscape",
+    "packages.credibility.dossier"
+  ],
+  "metrics": {
+    "functional_edges": 106,
+    "physical_edges": 37,
+    "reactome_targets": 14
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SERIES_COMPLETE",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "CONN24 cleanly separates direct physical complexes (37 edges) from broader functional interactome links (106 edges) across Reactome 2026.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "note": "DRIFT-131 decoupled grading: baseline/assay-bounded/series-closure/governance study certified S1_GOLD x Tier A (REPLICATED)."
+  }
+}

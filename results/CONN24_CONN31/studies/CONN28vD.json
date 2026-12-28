@@ -1,0 +1,37 @@
+{
+  "study_id": "CONN28vD",
+  "series": "CONN28",
+  "title": "Applicability-Domain Covariate Shift Audit Across CNS vs. Peripheral Chemical Series",
+  "target_anchors": [
+    "CONN18vD"
+  ],
+  "live_datasets": [
+    "ChEMBL_37_24_Targets"
+  ],
+  "algorithms_used": [
+    "packages.calibration.shift_diagnostics",
+    "packages.core.applicability"
+  ],
+  "metrics": {
+    "targets_screened": 24,
+    "cns_mw_ceiling_Da": 450.0
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "APPLICABILITY_SHIFT_AUDITED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Establishes explicit Ro3/CNS-MPO applicability-domain ceilings separating brain-penetrant CNS series from bulky peripheral/PROTAC scaffolds.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

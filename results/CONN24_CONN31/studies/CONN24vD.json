@@ -1,0 +1,47 @@
+{
+  "study_id": "CONN24vD",
+  "series": "CONN24",
+  "title": "Interactome Degree Centrality & Inflammatory/Mitotic Hub Confounding Audit",
+  "target_anchors": [
+    "CONN06",
+    "CONN15vE"
+  ],
+  "live_datasets": [
+    "STRING_v12.5_Functional_API"
+  ],
+  "algorithms_used": [
+    "packages.statistics.permutation",
+    "packages.benchmarks.denominator_audit"
+  ],
+  "metrics": {
+    "n_connected_nodes": 44,
+    "top_8_hubs": {
+      "PIK3CG": 16,
+      "NFKB1": 16,
+      "BRCA1": 13,
+      "PARP1": 11,
+      "ESR1": 10,
+      "HDAC1": 9,
+      "PDCD1": 8,
+      "CD274": 8
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "HUB_CENTRALITY_QUANTIFIED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Identifies top STRING v12.5 degree hubs (PIK3CG:16, NFKB1:16, BRCA1:13, PARP1:11, ESR1:10) to control for hub-bias in KG enrichment.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

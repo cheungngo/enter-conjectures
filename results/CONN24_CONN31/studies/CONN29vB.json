@@ -1,0 +1,88 @@
+{
+  "study_id": "CONN29vB",
+  "series": "CONN29",
+  "title": "Live PRIDE / ProteomeXchange v2 Open Human Disease Proteomics Inventory (6 Diseases)",
+  "target_anchors": [
+    "CONN08_CONN15",
+    "PRIDE_v2"
+  ],
+  "live_datasets": [
+    "PRIDE_Archive_v2_REST"
+  ],
+  "algorithms_used": [
+    "packages.registry.datasets.loader",
+    "packages.benchmarks.denominator_audit"
+  ],
+  "metrics": {
+    "pride_sampled_by_disease": {
+      "Alzheimer": 10,
+      "Parkinson": 10,
+      "Heart failure": 10,
+      "Atherosclerosis": 10,
+      "Sepsis": 10,
+      "Atopic dermatitis": 10
+    },
+    "sample_pxd_accessions": {
+      "Alzheimer": [
+        "PXD087665",
+        "PXD086304",
+        "PXD086067",
+        "PXD085820",
+        "PXD085690"
+      ],
+      "Parkinson": [
+        "PXD085751",
+        "PXD085777",
+        "PXD085146",
+        "PXD083225",
+        "PXD082007"
+      ],
+      "Heart failure": [
+        "PXD087356",
+        "PXD086105",
+        "PXD082534",
+        "PXD082496",
+        "PXD080411"
+      ],
+      "Atherosclerosis": [
+        "PXD086902",
+        "PXD085726",
+        "PXD085763",
+        "PXD084238",
+        "PXD083369"
+      ],
+      "Sepsis": [
+        "PXD087013",
+        "PXD084238",
+        "PXD082539",
+        "PXD080484",
+        "PXD079237"
+      ],
+      "Atopic dermatitis": [
+        "PXD078430",
+        "PXD062742",
+        "PXD059218",
+        "PXD057615",
+        "PXD055561"
+      ]
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "PRIDE_V2_INVENTORY_MAPPED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Live PRIDE Archive v2 confirms active open human PXD proteomics cohorts across all 6 CONN disease axes (sampled 60 top projects across AD, PD, HF, Atherosclerosis, Sepsis, AD-skin).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

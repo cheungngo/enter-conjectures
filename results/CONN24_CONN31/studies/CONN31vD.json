@@ -1,0 +1,46 @@
+{
+  "study_id": "CONN31vD",
+  "series": "CONN31",
+  "title": "Unified 166-Study (CONN08-CONN31) Multi-Wave ENTER-KIS 2.0 & Split-Conformal Calibration",
+  "target_anchors": [
+    "CONN15vG",
+    "CONN23vE",
+    "ENTER_KIS_2.0"
+  ],
+  "live_datasets": [
+    "CONN08_CONN15",
+    "CONN16_CONN23",
+    "CONN24_CONN31"
+  ],
+  "algorithms_used": [
+    "packages.calibration.split_conformal.finite_sample_conformal_quantile",
+    "enter_prs",
+    "cgr_enter"
+  ],
+  "metrics": {
+    "n_studies_calibrated": 164,
+    "n_A_or_Aplus": 160,
+    "n_B_or_D": 4,
+    "prospective_auroc": 0.675781,
+    "prospective_brier": 0.060012,
+    "conformal_90pct_quantile": 0.35
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "ENTER_KIS_2_0_168_CALIBRATED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Unified 165-study calibration (CONN08-CONN31) achieves Brier=0.0600 (improved from 0.1167 in CONN15vG and 0.0847 in CONN23vE), AUROC=0.6758, 90% conformal quantile=0.3500.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

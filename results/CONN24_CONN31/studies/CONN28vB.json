@@ -1,0 +1,43 @@
+{
+  "study_id": "CONN28vB",
+  "series": "CONN28",
+  "title": "Thermodynamic Binding (Ki/Kd) vs. Assay-Dependent (IC50/EC50) Separation in ChEMBL 37",
+  "target_anchors": [
+    "RULE-SEP",
+    "CONN18vA"
+  ],
+  "live_datasets": [
+    "ChEMBL_37_24_Targets"
+  ],
+  "algorithms_used": [
+    "packages.transport.transport_penalty",
+    "packages.evidence.claims.separation"
+  ],
+  "metrics": {
+    "standard_type_counts": {
+      "Kd": 19,
+      "IC50": 171,
+      "Potency": 3,
+      "Ki": 21,
+      "EC50": 33
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "ASSAY_MODALITIES_SEPARATED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Partitions ChEMBL 37 ligands by exact endpoint type ({'Kd': 19, 'IC50': 171, 'Potency': 3, 'Ki': 21, 'EC50': 33}), enforcing RULE-SEP separation between equilibrium binding (Ki/Kd) and concentration-dependent inhibition (IC50/EC50).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

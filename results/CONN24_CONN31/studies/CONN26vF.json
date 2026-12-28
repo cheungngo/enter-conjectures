@@ -1,0 +1,42 @@
+{
+  "study_id": "CONN26vF",
+  "series": "CONN26",
+  "title": "Muscle-Specific E3 Ligase Mendelian Myopathy Liability (KLHL40 vs. TRIM63 vs. FBXO32)",
+  "target_anchors": [
+    "CONN12vD",
+    "CONN17vE"
+  ],
+  "live_datasets": [
+    "NCBI_ClinVar_Live_API",
+    "GTEx_v8_54_Tissues"
+  ],
+  "algorithms_used": [
+    "packages.identifiability.interval_bounds",
+    "packages.credibility.context_of_use"
+  ],
+  "metrics": {
+    "e3_clinvar_plp": {
+      "KLHL40": 106,
+      "TRIM63": 30,
+      "FBXO32": 51
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "E3_SAFETY_MARGIN_RESOLVED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "ClinVar confirms KLHL40 carries heavy nemaline myopathy burden (106 P/LP variants) vs TRIM63 (30) and FBXO32 (51), favoring FBXO32/TRIM63 for muscle-selective PROTAC recruitment.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

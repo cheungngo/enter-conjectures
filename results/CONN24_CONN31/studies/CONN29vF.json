@@ -1,0 +1,46 @@
+{
+  "study_id": "CONN29vF",
+  "series": "CONN29",
+  "title": "BRIDGE-001 Splice-Isoform Proteotypic Identifiability Audit (SRL, OAS1, LMNA)",
+  "target_anchors": [
+    "BRIDGE-001",
+    "CONN12",
+    "CONN17vB"
+  ],
+  "live_datasets": [
+    "HPA_v26",
+    "GTEx_v8_sQTL_API_v2"
+  ],
+  "algorithms_used": [
+    "packages.identifiability.fibres",
+    "packages.identifiability.modulus"
+  ],
+  "metrics": {
+    "isoform_targets": [
+      "SRL",
+      "OAS1",
+      "LMNA",
+      "SLC12A5"
+    ],
+    "srl_sqtls": 237,
+    "oas1_sqtls": 250
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "ISOFORM_PROTEOTYPIC_AUDITED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Documents proteotypic junction-peptide requirements to confirm SRL, OAS1 (p42/p46), and LMNA (A/C) sQTL shifts at the protein level.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

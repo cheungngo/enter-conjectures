@@ -1,0 +1,51 @@
+{
+  "study_id": "CONN29vC",
+  "series": "CONN29",
+  "title": "HPA v26.0 Subcellular Multi-Localization & Trafficking Ambiguity Audit",
+  "target_anchors": [
+    "CONN17",
+    "CONN29vA"
+  ],
+  "live_datasets": [
+    "HPA_v26_Subcellular"
+  ],
+  "algorithms_used": [
+    "packages.identifiability.ambiguity",
+    "packages.structure.confidence.disagreement"
+  ],
+  "metrics": {
+    "n_multi_localized_genes": 43,
+    "sample_multi_loc": [
+      "ADK",
+      "ADORA1",
+      "ADORA2A",
+      "ATP2A2",
+      "BARD1",
+      "BRCA1",
+      "C9orf72",
+      "CCDC71L",
+      "CD274",
+      "CD40",
+      "CDKN1B",
+      "DDX3X"
+    ]
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SUBCELLULAR_AMBIGUITY_MAPPED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Identifies 43/76 multi-localized CONN proteins where bulk whole-cell abundance masks nuclear/mitochondrial/ER translocation.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

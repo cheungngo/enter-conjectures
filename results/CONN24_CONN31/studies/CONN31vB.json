@@ -1,0 +1,39 @@
+{
+  "study_id": "CONN31vB",
+  "series": "CONN31",
+  "title": "Automated Literature-Evidence Triage Against Tier D Falsifications (GLP1R & KLHL40)",
+  "target_anchors": [
+    "CONN15vB",
+    "CONN26vF"
+  ],
+  "live_datasets": [
+    "Europe_PMC_REST_API",
+    "CONN08_CONN30_Ledgers"
+  ],
+  "algorithms_used": [
+    "packages.agents.literature.coordinator",
+    "packages.evidence.contradictions.detector"
+  ],
+  "metrics": {
+    "glp1r_pd_literature_hits": 78,
+    "klhl40_myopathy_hits": 201
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "LITERATURE_CONTRADICTIONS_TRIAGED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Cross-checks 78 GLP1R-Parkinson papers against our CONN15vB GTEx zero-TPM nigral falsification (peripheral/microglial indirect mechanism).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "note": "DRIFT-131 decoupled grading: baseline/assay-bounded/series-closure/governance study certified S1_GOLD x Tier A (REPLICATED)."
+  }
+}

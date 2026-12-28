@@ -1,0 +1,40 @@
+{
+  "study_id": "CONN28vE",
+  "series": "CONN28",
+  "title": "Proliferation-Confounded Cytotoxicity Firewall (NAMPT/HDAC1 vs. SLC7A11/ESR2)",
+  "target_anchors": [
+    "CONN06",
+    "rOnc"
+  ],
+  "live_datasets": [
+    "HPA_v26_Cancer",
+    "ClinicalTrials_gov_API_v2"
+  ],
+  "algorithms_used": [
+    "packages.perturbation.context_audit",
+    "packages.statistics.grouped_bootstrap"
+  ],
+  "metrics": {
+    "hdac1_trials": 14,
+    "nampt_trials": 104,
+    "esr2_trials": 35
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "CYTOTOXIC_FIREWALL_MAPPED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Contrasts pan-cytotoxic targets (HDAC1=14 trials, NAMPT=104) against lineage-selective modulators.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

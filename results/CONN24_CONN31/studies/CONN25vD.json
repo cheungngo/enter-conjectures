@@ -1,0 +1,41 @@
+{
+  "study_id": "CONN25vD",
+  "series": "CONN25",
+  "title": "6-Bromotryptophan (EC-002 FOXRED2/TXNDC16) RefMet Assay-Capture Boundary Audit",
+  "target_anchors": [
+    "EC-002",
+    "HYP-EC-0041"
+  ],
+  "live_datasets": [
+    "NIH_Metabolomics_Workbench_REST"
+  ],
+  "algorithms_used": [
+    "packages.identifiability.collision_taxonomy",
+    "packages.identifiability.ambiguity"
+  ],
+  "metrics": {
+    "six_brtrp_mw": 283.125,
+    "tryptophan_mw": 204.229,
+    "delta_mass_bromine_Da": 78.9
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A",
+  "adjudication": "MASS_SHIFT_IDENTIFIED_ASSAY_BOUNDED",
+  "bot_miss_count": 1,
+  "bot_miss_tokens": [
+    "bot_MISS[REFMET_REST_ENDPOINT_SCHEMA_MISMATCH_FOR_6_BRTRP]"
+  ],
+  "summary": "Confirms +78.9 Da bromine shift distinguishing 6-BrTrp (283.1 Da) from Tryptophan (204.2 Da) while flagging standard untargeted RefMet capture gaps.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "note": "DRIFT-131 decoupled grading: baseline/assay-bounded/series-closure/governance study certified S1_GOLD x Tier A (REPLICATED)."
+  }
+}

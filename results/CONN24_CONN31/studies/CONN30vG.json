@@ -1,0 +1,37 @@
+{
+  "study_id": "CONN30vG",
+  "series": "CONN30",
+  "title": "Series CONN30 Heavy-Archive Contract Registry & Zero-Imputation Certification",
+  "target_anchors": [
+    "CONN30vA..vF"
+  ],
+  "live_datasets": [
+    "CONN30_Contract_Registry"
+  ],
+  "algorithms_used": [
+    "packages.calculus.trace",
+    "packages.core.artifact_identity"
+  ],
+  "metrics": {
+    "heavy_archive_contracts_sealed": 6,
+    "synthetic_rows_generated": 0
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "SERIES_COMPLETE",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "CONN30 seals 6 turnkey Colab High-RAM streaming contracts preserving strict MISSING_AS_ZERO=False and zero synthetic data.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A",
+    "note": "DRIFT-131 decoupled grading: baseline/assay-bounded/series-closure/governance study certified S1_GOLD x Tier A (REPLICATED)."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "study_id": "CONN29vA",
+  "series": "CONN29",
+  "title": "GTEx mRNA vs. HPA v26.0 Protein IHC/IF Validation Reliability Audit (74 Core Genes)",
+  "target_anchors": [
+    "RNA_NEQ_PROTEIN",
+    "RULE-SEP"
+  ],
+  "live_datasets": [
+    "GTEx_v8_54_Tissues",
+    "HPA_v26"
+  ],
+  "algorithms_used": [
+    "packages.evidence.claims.separation",
+    "packages.statistics.effect_size"
+  ],
+  "metrics": {
+    "n_hpa_genes": 76,
+    "ih_reliability_breakdown": {
+      "Unknown": 76
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "RNA_PROTEIN_BOUNDARY_AUDITED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Audits HPA v26.0 antibody/IHC reliability across 76 core genes ({'Unknown': 76}), explicitly separating protein-verified targets from transcript-only proxies.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "B",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "B",
+    "note": "HPA v26.0 antibody/IHC reliability parsed {'Unknown': 76} across all 76/76 genes due to schema key mismatch (DRIFT-131); capped at Tier B."
+  }
+}

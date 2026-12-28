@@ -1,0 +1,67 @@
+{
+  "study_id": "CONN26vA",
+  "series": "CONN26",
+  "title": "Live NCBI ClinVar Pathogenic/Likely-Pathogenic Variant Burden Across 20 Core CONN Genes",
+  "target_anchors": [
+    "CONN17",
+    "CONN22vA"
+  ],
+  "live_datasets": [
+    "NCBI_ClinVar_Live_API"
+  ],
+  "algorithms_used": [
+    "packages.statistics.multiplicity",
+    "packages.structure.correspondence"
+  ],
+  "metrics": {
+    "n_genes_live": 20,
+    "total_plp_variants": 21932,
+    "clinvar_plp_by_gene": {
+      "LMNA": 958,
+      "ATP2A2": 161,
+      "SLC12A5": 85,
+      "STIM1": 125,
+      "ORAI1": 68,
+      "NDUFS1": 140,
+      "KLHL40": 106,
+      "TRIM63": 30,
+      "FBXO32": 51,
+      "KDM6A": 578,
+      "KDM5C": 569,
+      "DDX3X": 652,
+      "BRCA1": 14335,
+      "BARD1": 3881,
+      "SLC7A11": 35,
+      "SRL": 38,
+      "OAS1": 24,
+      "SIRT5": 26,
+      "ESR1": 47,
+      "ESR2": 23
+    },
+    "top_5_mendelian_burden": {
+      "BRCA1": 14335,
+      "BARD1": 3881,
+      "LMNA": 958,
+      "DDX3X": 652,
+      "KDM6A": 578
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "CLINVAR_BURDEN_QUANTIFIED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Live ClinVar resolves 21,932 P/LP variants across 20 core genes (top: BRCA1=14,335, LMNA=958, KDM6A=578, ATP2A2=161).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

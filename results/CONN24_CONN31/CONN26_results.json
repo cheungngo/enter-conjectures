@@ -1,0 +1,326 @@
+{
+  "series": "CONN26",
+  "n_studies": 7,
+  "studies": [
+    {
+      "study_id": "CONN26vA",
+      "series": "CONN26",
+      "title": "Live NCBI ClinVar Pathogenic/Likely-Pathogenic Variant Burden Across 20 Core CONN Genes",
+      "target_anchors": [
+        "CONN17",
+        "CONN22vA"
+      ],
+      "live_datasets": [
+        "NCBI_ClinVar_Live_API"
+      ],
+      "algorithms_used": [
+        "packages.statistics.multiplicity",
+        "packages.structure.correspondence"
+      ],
+      "metrics": {
+        "n_genes_live": 20,
+        "total_plp_variants": 21932,
+        "clinvar_plp_by_gene": {
+          "LMNA": 958,
+          "ATP2A2": 161,
+          "SLC12A5": 85,
+          "STIM1": 125,
+          "ORAI1": 68,
+          "NDUFS1": 140,
+          "KLHL40": 106,
+          "TRIM63": 30,
+          "FBXO32": 51,
+          "KDM6A": 578,
+          "KDM5C": 569,
+          "DDX3X": 652,
+          "BRCA1": 14335,
+          "BARD1": 3881,
+          "SLC7A11": 35,
+          "SRL": 38,
+          "OAS1": 24,
+          "SIRT5": 26,
+          "ESR1": 47,
+          "ESR2": 23
+        },
+        "top_5_mendelian_burden": {
+          "BRCA1": 14335,
+          "BARD1": 3881,
+          "LMNA": 958,
+          "DDX3X": 652,
+          "KDM6A": 578
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "CLINVAR_BURDEN_QUANTIFIED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Live ClinVar resolves 21,932 P/LP variants across 20 core genes (top: BRCA1=14,335, LMNA=958, KDM6A=578, ATP2A2=161)."
+    },
+    {
+      "study_id": "CONN26vB",
+      "series": "CONN26",
+      "title": "Live IMPC Mammalian Knockout Phenotype Matrix (24 Orthologs) vs. Human gnomAD v4.1 LOEUF",
+      "target_anchors": [
+        "CONN22vA",
+        "IMPC_Live"
+      ],
+      "live_datasets": [
+        "IMPC_Solr_REST_API",
+        "gnomAD_v4.1_GraphQL"
+      ],
+      "algorithms_used": [
+        "packages.evidence.host_compatibility",
+        "packages.statistics.effect_size"
+      ],
+      "metrics": {
+        "n_orthologs_live": 24,
+        "n_with_sig_ko_phenotypes": 14,
+        "impc_counts": {
+          "SLC7A11": 10,
+          "CD40": 0,
+          "NFKB1": 17,
+          "NDUFS1": 34,
+          "FOXRED2": 4,
+          "TXNDC16": 2,
+          "SLC12A5": 22,
+          "STIM1": 35,
+          "NUP153": 8,
+          "SIRT5": 3,
+          "EIF5A": 0,
+          "ODC1": 3,
+          "PDCD1": 0,
+          "CD274": 0,
+          "LMNA": 6,
+          "NAMPT": 4,
+          "ATP2A2": 7,
+          "BRCA1": 0,
+          "BARD1": 0,
+          "OGG1": 0,
+          "PARP1": 29,
+          "SRL": 0,
+          "OAS1": 0,
+          "RNASEL": 0
+        },
+        "spearman_impc_vs_loeuf": -0.505209,
+        "p_value": 0.011797
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "IMPC_KO_TRIANGULATED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Live IMPC Solr resolves 24/24 mouse orthologs (14 with significant KO phenotypes; total=184 MP hits; Spearman vs human LOEUF rho=-0.505)."
+    },
+    {
+      "study_id": "CONN26vC",
+      "series": "CONN26",
+      "title": "Mendelian Pathogenicity Stratification & Cross-Species Counterexample Audit",
+      "target_anchors": [
+        "CONN26vA",
+        "CONN26vB"
+      ],
+      "live_datasets": [
+        "NCBI_ClinVar_Live_API",
+        "IMPC_Solr_REST_API"
+      ],
+      "algorithms_used": [
+        "packages.identifiability.counterexamples",
+        "packages.evidence.claims/separation"
+      ],
+      "metrics": {
+        "high_mendelian_burden_ge50": [
+          "LMNA",
+          "ATP2A2",
+          "SLC12A5",
+          "STIM1",
+          "ORAI1",
+          "NDUFS1",
+          "KLHL40",
+          "FBXO32",
+          "KDM6A",
+          "KDM5C",
+          "DDX3X",
+          "BRCA1",
+          "BARD1"
+        ],
+        "zero_clinvar_plp": []
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "MENDELIAN_BOUNDARIES_MAPPED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Separates 13 high-burden Mendelian genes (>=50 P/LP variants) from 0 genes with 0 ClinVar P/LP entries ()."
+    },
+    {
+      "study_id": "CONN26vD",
+      "series": "CONN26",
+      "title": "Composite ClinVar + gnomAD LOEUF Safety Firewall vs. ClinicalTrials.gov v2 Attrition",
+      "target_anchors": [
+        "CONN21vC",
+        "CONN21vE"
+      ],
+      "live_datasets": [
+        "NCBI_ClinVar_Live_API",
+        "gnomAD_v4.1_GraphQL",
+        "ClinicalTrials_gov_API_v2"
+      ],
+      "algorithms_used": [
+        "packages.credibility.axis_information",
+        "packages.calibration.selective_risk"
+      ],
+      "metrics": {
+        "paired_clinical_mendelian_targets": [
+          {
+            "gene": "ATP2A2",
+            "clinvar_plp": 161,
+            "loeuf": 0.200317,
+            "ct_trials": 3,
+            "ct_terminated": 0
+          },
+          {
+            "gene": "ORAI1",
+            "clinvar_plp": 68,
+            "loeuf": 1.262871,
+            "ct_trials": 2,
+            "ct_terminated": 1
+          },
+          {
+            "gene": "SLC7A11",
+            "clinvar_plp": 35,
+            "loeuf": 0.851529,
+            "ct_trials": 8,
+            "ct_terminated": 1
+          },
+          {
+            "gene": "SIRT5",
+            "clinvar_plp": 26,
+            "loeuf": 0.901002,
+            "ct_trials": 0,
+            "ct_terminated": 0
+          },
+          {
+            "gene": "ESR1",
+            "clinvar_plp": 47,
+            "loeuf": 0.368725,
+            "ct_trials": 1184,
+            "ct_terminated": 11
+          },
+          {
+            "gene": "ESR2",
+            "clinvar_plp": 23,
+            "loeuf": 0.958813,
+            "ct_trials": 35,
+            "ct_terminated": 3
+          }
+        ]
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "COMPOSITE_SAFETY_TRIANGULATED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Triangulates ClinVar P/LP burden, gnomAD LOEUF, and ClinicalTrials.gov v2 attrition across 6 overlapping clinical targets."
+    },
+    {
+      "study_id": "CONN26vE",
+      "series": "CONN26",
+      "title": "Gain-of-Function vs. Loss-of-Function Directional Therapeutic Polarity Firewall",
+      "target_anchors": [
+        "CONN09",
+        "CONN13",
+        "TENS-0029"
+      ],
+      "live_datasets": [
+        "NCBI_ClinVar_Live_API",
+        "OpenTargets_v4_26.12"
+      ],
+      "algorithms_used": [
+        "packages.evidence.claims.separation",
+        "packages.evidence.contradictions.detector"
+      ],
+      "metrics": {
+        "polarity_constraints": {
+          "SLC12A5": {
+            "human_lof": "Epilepsy (ClinVar P/LP=85)",
+            "safe_modality": "KCC2_ACTIVATOR_ONLY"
+          },
+          "STIM1": {
+            "human_lof": "Immunodeficiency / GoF Stormorken (125)",
+            "safe_modality": "NARROW_HOMEOTYPIC_MODULATOR"
+          },
+          "ORAI1": {
+            "human_lof": "CRAC Immunodeficiency (68)",
+            "safe_modality": "PERIPHERAL_PARTIAL_INHIBITOR"
+          },
+          "ATP2A2": {
+            "human_lof": "Darier Disease (161)",
+            "safe_modality": "SERCA2_ACTIVATOR_ONLY"
+          }
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "THERAPEUTIC_POLARITY_CERTIFIED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Enforces strict modality polarity: SLC12A5 and ATP2A2 Mendelian LoF syndromes prohibit inhibition (activation only), while STIM1/ORAI1 require narrow homeostatic windows."
+    },
+    {
+      "study_id": "CONN26vF",
+      "series": "CONN26",
+      "title": "Muscle-Specific E3 Ligase Mendelian Myopathy Liability (KLHL40 vs. TRIM63 vs. FBXO32)",
+      "target_anchors": [
+        "CONN12vD",
+        "CONN17vE"
+      ],
+      "live_datasets": [
+        "NCBI_ClinVar_Live_API",
+        "GTEx_v8_54_Tissues"
+      ],
+      "algorithms_used": [
+        "packages.identifiability.interval_bounds",
+        "packages.credibility.context_of_use"
+      ],
+      "metrics": {
+        "e3_clinvar_plp": {
+          "KLHL40": 106,
+          "TRIM63": 30,
+          "FBXO32": 51
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "E3_SAFETY_MARGIN_RESOLVED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "ClinVar confirms KLHL40 carries heavy nemaline myopathy burden (106 P/LP variants) vs TRIM63 (30) and FBXO32 (51), favoring FBXO32/TRIM63 for muscle-selective PROTAC recruitment."
+    },
+    {
+      "study_id": "CONN26vG",
+      "series": "CONN26",
+      "title": "Series CONN26 Mendelian \u00d7 IMPC Knockout Translational Safety Atlas",
+      "target_anchors": [
+        "CONN26vA..vF"
+      ],
+      "live_datasets": [
+        "CONN26_Live_Outputs"
+      ],
+      "algorithms_used": [
+        "packages.credibility.readiness_v3",
+        "packages.agents.reporting.observatory"
+      ],
+      "metrics": {
+        "clinvar_genes": 20,
+        "impc_orthologs": 24
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SERIES_COMPLETE",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "CONN26 delivers live ClinVar P/LP \u00d7 IMPC mouse KO \u00d7 directional-polarity safety guardrails across core CONN targets."
+    }
+  ]
+}

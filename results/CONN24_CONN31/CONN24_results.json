@@ -1,0 +1,262 @@
+{
+  "series": "CONN24",
+  "n_studies": 7,
+  "studies": [
+    {
+      "study_id": "CONN24vA",
+      "series": "CONN24",
+      "title": "STRING v12.5 Physical vs. Functional Edge Decomposition Across 48 Core CONN Genes",
+      "target_anchors": [
+        "CONN08_CONN23",
+        "STRING_v12.5"
+      ],
+      "live_datasets": [
+        "STRING_v12.5_Functional_API",
+        "STRING_v12.5_Physical_API"
+      ],
+      "algorithms_used": [
+        "packages.evidence.claims.separation",
+        "enter_core"
+      ],
+      "metrics": {
+        "functional_edges": 106,
+        "physical_edges": 37,
+        "high_conf_physical_ge0p7": 22,
+        "physical_to_functional_ratio": 0.3491
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "PHYSICAL_VS_FUNCTIONAL_SEPARATED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "STRING v12.5 resolves 106 functional vs 37 direct physical edges (34.9% physical; 22 with score>=0.7), separating direct complexes from indirect co-regulation."
+    },
+    {
+      "study_id": "CONN24vB",
+      "series": "CONN24",
+      "title": "Reactome 2026 Knowledgebase Pathway & Disease-Reaction Mapping (18 Core Targets)",
+      "target_anchors": [
+        "LINK-19",
+        "BRIDGE-001..020"
+      ],
+      "live_datasets": [
+        "Reactome_2026_ContentService"
+      ],
+      "algorithms_used": [
+        "packages.calculus.noncommutativity",
+        "enter_magma"
+      ],
+      "metrics": {
+        "targets_mapped": 14,
+        "total_pathway_memberships": 89,
+        "per_target_pathways": {
+          "SLC7A11": 3,
+          "ORAI1": 3,
+          "STIM1": 3,
+          "NUP153": 31,
+          "SLC12A5": 1,
+          "SIRT5": 2,
+          "ESR1": 17,
+          "ESR2": 6,
+          "LIMD1": 1,
+          "TRIM63": 2,
+          "FBXO32": 3,
+          "ATP2A2": 5,
+          "NAMPT": 4,
+          "LMNA": 8
+        },
+        "disease_pathways": {
+          "SLC7A11": 0,
+          "ORAI1": 0,
+          "STIM1": 0,
+          "NUP153": 11,
+          "SLC12A5": 0,
+          "SIRT5": 0,
+          "ESR1": 1,
+          "ESR2": 1,
+          "LIMD1": 0,
+          "TRIM63": 0,
+          "FBXO32": 0,
+          "ATP2A2": 0,
+          "NAMPT": 0,
+          "LMNA": 2
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "REACTOME_2026_MAPPED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Reactome 2026 maps 14/18 targets across 89 human pathway memberships (top: LMNA=8, ESR1=17, NUP153=31)."
+    },
+    {
+      "study_id": "CONN24vC",
+      "series": "CONN24",
+      "title": "3D Structural Interface Feasibility of High-Confidence Physical STRING Complexes",
+      "target_anchors": [
+        "CONN17vA",
+        "CONN24vA"
+      ],
+      "live_datasets": [
+        "STRING_v12.5_Physical_API",
+        "AlphaFold_DB_v4_API"
+      ],
+      "algorithms_used": [
+        "packages.structure.correspondence",
+        "packages.structure.confidence.disagreement"
+      ],
+      "metrics": {
+        "high_conf_physical_pairs_total": 22,
+        "pairs_with_both_af_plddt": [
+          {
+            "pair": "TXNDC16-FOXRED2",
+            "string_score": 0.975,
+            "min_plddt": 80.81
+          },
+          {
+            "pair": "ESR2-ESR1",
+            "string_score": 0.999,
+            "min_plddt": 66.44
+          },
+          {
+            "pair": "LMNA-NUP153",
+            "string_score": 0.96,
+            "min_plddt": 43.59
+          },
+          {
+            "pair": "STIM1-ORAI1",
+            "string_score": 0.999,
+            "min_plddt": 67.81
+          }
+        ]
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "PHYSICAL_INTERFACE_AUDITED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Cross-checks 22 high-confidence STRING physical pairs against AlphaFold v4 order boundaries (4 core-18 pairs directly paired)."
+    },
+    {
+      "study_id": "CONN24vD",
+      "series": "CONN24",
+      "title": "Interactome Degree Centrality & Inflammatory/Mitotic Hub Confounding Audit",
+      "target_anchors": [
+        "CONN06",
+        "CONN15vE"
+      ],
+      "live_datasets": [
+        "STRING_v12.5_Functional_API"
+      ],
+      "algorithms_used": [
+        "packages.statistics.permutation",
+        "packages.benchmarks.denominator_audit"
+      ],
+      "metrics": {
+        "n_connected_nodes": 44,
+        "top_8_hubs": {
+          "PIK3CG": 16,
+          "NFKB1": 16,
+          "BRCA1": 13,
+          "PARP1": 11,
+          "ESR1": 10,
+          "HDAC1": 9,
+          "PDCD1": 8,
+          "CD274": 8
+        }
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "HUB_CENTRALITY_QUANTIFIED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Identifies top STRING v12.5 degree hubs (PIK3CG:16, NFKB1:16, BRCA1:13, PARP1:11, ESR1:10) to control for hub-bias in KG enrichment."
+    },
+    {
+      "study_id": "CONN24vE",
+      "series": "CONN24",
+      "title": "Reactome 2026 Pathway Breadth vs. Open Targets 26.12 Genetic Disease Pleiotropy",
+      "target_anchors": [
+        "CONN24vB",
+        "OpenTargets_26.12"
+      ],
+      "live_datasets": [
+        "Reactome_2026_ContentService",
+        "OpenTargets_v4_26.12"
+      ],
+      "algorithms_used": [
+        "packages.statistics.multiplicity",
+        "enter_cell"
+      ],
+      "metrics": {
+        "n_targets": 14,
+        "spearman_rho": 0.534569,
+        "p_value": 0.048906
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "PATHWAY_PLEIOTROPY_QUANTIFIED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Across 14 targets, Reactome 2026 pathway breadth correlates with Open Targets disease pleiotropy (Spearman rho=0.535, p=0.049)."
+    },
+    {
+      "study_id": "CONN24vF",
+      "series": "CONN24",
+      "title": "LINK-19 Polyamine-eIF5A-SOCE-NAD+ Interactome Edge Verification",
+      "target_anchors": [
+        "LINK-19",
+        "CONN01"
+      ],
+      "live_datasets": [
+        "STRING_v12.5_Functional_API",
+        "Reactome_2026_ContentService"
+      ],
+      "algorithms_used": [
+        "packages.calculus.noncommutativity",
+        "packages.calculus.invariance"
+      ],
+      "metrics": {
+        "link19_edges_found": [
+          "NAMPT-SIRT5(0.95)",
+          "ODC1-EIF5A(0.61)",
+          "EIF5A-NUP153(0.52)",
+          "STIM1-ORAI1(1.00)"
+        ],
+        "n_link19_edges": 4
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "LINK19_INTERACTOME_VERIFIED",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "Verifies 4 direct STRING v12.5 edges within the LINK-19 axis (NAMPT-SIRT5(0.95), ODC1-EIF5A(0.61), EIF5A-NUP153(0.52), STIM1-ORAI1(1.00))."
+    },
+    {
+      "study_id": "CONN24vG",
+      "series": "CONN24",
+      "title": "Series CONN24 Typed Interactome & Reaction-Graph Synthesis",
+      "target_anchors": [
+        "CONN24vA..vF"
+      ],
+      "live_datasets": [
+        "CONN24_Live_Outputs"
+      ],
+      "algorithms_used": [
+        "packages.visualization.graphs.cytoscape",
+        "packages.credibility.dossier"
+      ],
+      "metrics": {
+        "functional_edges": 106,
+        "physical_edges": 37,
+        "reactome_targets": 14
+      },
+      "rigor_tier": "S1_GOLD",
+      "finding_grade": "A+",
+      "adjudication": "SERIES_COMPLETE",
+      "bot_miss_count": 0,
+      "bot_miss_tokens": [],
+      "summary": "CONN24 cleanly separates direct physical complexes (37 edges) from broader functional interactome links (106 edges) across Reactome 2026."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "study_id": "CONN24vE",
+  "series": "CONN24",
+  "title": "Reactome 2026 Pathway Breadth vs. Open Targets 26.12 Genetic Disease Pleiotropy",
+  "target_anchors": [
+    "CONN24vB",
+    "OpenTargets_26.12"
+  ],
+  "live_datasets": [
+    "Reactome_2026_ContentService",
+    "OpenTargets_v4_26.12"
+  ],
+  "algorithms_used": [
+    "packages.statistics.multiplicity",
+    "enter_cell"
+  ],
+  "metrics": {
+    "n_targets": 14,
+    "spearman_rho": 0.534569,
+    "p_value": 0.048906
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "PATHWAY_PLEIOTROPY_QUANTIFIED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Across 14 targets, Reactome 2026 pathway breadth correlates with Open Targets disease pleiotropy (Spearman rho=0.535, p=0.049).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

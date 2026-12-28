@@ -1,0 +1,40 @@
+{
+  "study_id": "CONN27vD",
+  "series": "CONN27",
+  "title": "PGS Training Ancestry Denominator Audit × 5-Ancestry LD Shrinkage Penalty",
+  "target_anchors": [
+    "CONN20vE",
+    "CONN05C"
+  ],
+  "live_datasets": [
+    "PGS_Catalog_REST_v1.8.6",
+    "Ensembl_1000G_Phase3_5Pop_REST"
+  ],
+  "algorithms_used": [
+    "packages.transport.transport_penalty",
+    "packages.calibration.weighted_conformal"
+  ],
+  "metrics": {
+    "sampled_pgs_with_ancestry": 23,
+    "eur_ge90pct_count": 18,
+    "mean_afr_ld_shrinkage_pct": 100.0
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "ANCESTRY_SHIFT_BOUNDED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "18/23 sampled PGS Catalog models train on >=90% EUR cohorts despite 100.0% mean AFR LD proxy shrinkage, mandating weighted conformal recalibration.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "B",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "B",
+    "note": "Carry-forward 100.0% mean AFR LD proxy shrinkage artifact from CONN20vE EUR=0/AFR=0 cache bug (DRIFT-129/DRIFT-131); capped at Tier B."
+  }
+}

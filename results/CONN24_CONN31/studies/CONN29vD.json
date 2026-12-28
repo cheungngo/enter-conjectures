@@ -1,0 +1,119 @@
+{
+  "study_id": "CONN29vD",
+  "series": "CONN29",
+  "title": "Transmembrane & GPCR Mass-Spec Blindspot Audit (SLC7A11, ORAI1, SLC12A5, GLP1R, GPR139)",
+  "target_anchors": [
+    "CONN15vB",
+    "CONN15vC",
+    "CONN17vF"
+  ],
+  "live_datasets": [
+    "HPA_v26",
+    "AlphaFold_DB_v4_API"
+  ],
+  "algorithms_used": [
+    "packages.identifiability.collision_taxonomy",
+    "packages.core.lifted_v2"
+  ],
+  "metrics": {
+    "transmembrane_blindspot_panel": {
+      "SLC7A11": {
+        "hpa_class": [
+          "FDA approved drug targets",
+          "Metabolic proteins",
+          "Plasma proteins",
+          "Predicted membrane proteins",
+          "Transporters"
+        ],
+        "af_plddt": 85.56
+      },
+      "ORAI1": {
+        "hpa_class": [
+          "Disease related genes",
+          "Human disease related genes",
+          "Metabolic proteins",
+          "Potential drug targets",
+          "Predicted membrane proteins",
+          "Transporters"
+        ],
+        "af_plddt": 71.31
+      },
+      "SLC12A5": {
+        "hpa_class": [
+          "Disease related genes",
+          "FDA approved drug targets",
+          "Human disease related genes",
+          "Metabolic proteins",
+          "Predicted intracellular proteins",
+          "Predicted membrane proteins",
+          "Transporters"
+        ],
+        "af_plddt": 78.44
+      },
+      "GLP1R": {
+        "hpa_class": [
+          "FDA approved drug targets",
+          "G-protein coupled receptors",
+          "Predicted membrane proteins",
+          "Transporters"
+        ],
+        "af_plddt": null
+      },
+      "GPR139": {
+        "hpa_class": [
+          "G-protein coupled receptors",
+          "Predicted membrane proteins",
+          "Transporters"
+        ],
+        "af_plddt": null
+      },
+      "ATP2A2": {
+        "hpa_class": [
+          "Disease related genes",
+          "Enzymes",
+          "Essential proteins",
+          "FDA approved drug targets",
+          "Housekeeping proteins",
+          "Human disease related genes",
+          "Metabolic proteins",
+          "Plasma proteins",
+          "Predicted intracellular proteins",
+          "Predicted membrane proteins",
+          "Transporters"
+        ],
+        "af_plddt": 85.44
+      },
+      "STIM1": {
+        "hpa_class": [
+          "Disease related genes",
+          "Housekeeping proteins",
+          "Human disease related genes",
+          "Plasma proteins",
+          "Potential drug targets",
+          "Predicted intracellular proteins",
+          "Predicted membrane proteins",
+          "Transporters"
+        ],
+        "af_plddt": 67.81
+      }
+    }
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "MEMBRANE_MS_BLINDSPOT_FLAGGED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Flags 7 multi-pass membrane/GPCR targets requiring detergent-optimized or targeted PRM/SRM proteomics rather than standard whole-lysate DDA.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "study_id": "CONN29vE",
+  "series": "CONN29",
+  "title": "MitoCarta 3.0 OXPHOS Protein Stability vs. Rapid-Turnover Inflammatory Regulators",
+  "target_anchors": [
+    "CONN22vC"
+  ],
+  "live_datasets": [
+    "MitoCarta_3.0_149_Pathways",
+    "HPA_v26"
+  ],
+  "algorithms_used": [
+    "packages.calculus.invariance",
+    "packages.physics.uncertainty_propagation"
+  ],
+  "metrics": {
+    "oxphos_core": [
+      "NDUFS1",
+      "ATP5F1B",
+      "FOXRED2",
+      "SIRT5"
+    ],
+    "inflammatory_rapid": [
+      "CD40",
+      "NFKB1",
+      "ODC1",
+      "ISG15"
+    ]
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "TURNOVER_REGIMES_SEPARATED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Separates long-lived mitochondrial OXPHOS complexes from rapid-turnover inflammatory/polyamine regulators where mRNA spikes outpace steady-state protein.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

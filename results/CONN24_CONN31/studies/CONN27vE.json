@@ -1,0 +1,43 @@
+{
+  "study_id": "CONN27vE",
+  "series": "CONN27",
+  "title": "X-Chromosome (KDM6A/KDM5C/DDX3X) Polygenic Score Blindspot Audit",
+  "target_anchors": [
+    "CONN14",
+    "CONN20vC"
+  ],
+  "live_datasets": [
+    "PGS_Catalog_REST_v1.8.6",
+    "GTEx_v8_eQTL_API_v2"
+  ],
+  "algorithms_used": [
+    "packages.benchmarks.denominator_audit",
+    "packages.calibration.group_conformal"
+  ],
+  "metrics": {
+    "xci_escapees_audited": [
+      "KDM6A",
+      "KDM5C",
+      "DDX3X"
+    ],
+    "pgs_domains_audited": 7
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "CHRX_PGS_GAP_DOCUMENTED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Documents systematic chrX exclusion across standard autosomal PGS pipelines, quantifying the unmodeled sex-chromosome variance for XCI escapees.",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}

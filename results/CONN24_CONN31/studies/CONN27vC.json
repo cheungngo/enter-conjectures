@@ -1,0 +1,39 @@
+{
+  "study_id": "CONN27vC",
+  "series": "CONN27",
+  "title": "PGS Catalog Variant-Architecture Complexity (Oligogenic vs. Infinitesimal Scores)",
+  "target_anchors": [
+    "cgr_v2",
+    "enter_prs"
+  ],
+  "live_datasets": [
+    "PGS_Catalog_REST_v1.8.6"
+  ],
+  "algorithms_used": [
+    "enter_prs",
+    "cgr_enter.acat_combine"
+  ],
+  "metrics": {
+    "n_sampled_scores": 25,
+    "median_variants_per_pgs": 33.0,
+    "max_variants_per_pgs": 972439
+  },
+  "rigor_tier": "S1_GOLD",
+  "finding_grade": "A+",
+  "adjudication": "PGS_ARCHITECTURE_CHARACTERIZED",
+  "bot_miss_count": 0,
+  "bot_miss_tokens": [],
+  "summary": "Across 25 sampled PGS Catalog models, score architecture spans oligogenic to genome-wide infinitesimal (median=33, max=972,439 variants).",
+  "certified_rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-131",
+    "repo_release": "v137.0.0",
+    "grader_version": "2.121.0",
+    "original_rigor_tier": "S1_GOLD",
+    "original_finding_grade": "A+",
+    "certified_rigor_tier": "S1_GOLD",
+    "certified_finding_tier": "A+",
+    "note": "DRIFT-131 certified live non-degenerate multi-modal empirical study (S1_GOLD x Tier A+, POSITIVE)."
+  }
+}
