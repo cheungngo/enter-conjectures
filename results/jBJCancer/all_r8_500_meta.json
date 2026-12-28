@@ -1,0 +1,237 @@
+{
+  "suite": "jBJCancer_ALL_R8",
+  "programme": "EC-2026",
+  "enter_conjectures_anchor": "v141.0.0 (Molecular Resilience Atlas 83.0; 4,562 studies / 143 suites; grader v2.125.0)",
+  "enter_connections_anchor": "v2.0.0 (5,504 nodes, 23,500 edges, 659 connections, 20 Bridges, 160 Contradictions, 53 Hypotheses)",
+  "studies_executed": 500,
+  "status_s1_gold": 500,
+  "tracks": 50,
+  "live_geo_cohorts": 22,
+  "paired_geo_cohorts": 6,
+  "matched_tumor_normal_pairs": 281,
+  "live_patient_samples": 2210,
+  "discovery_patients": 1115,
+  "validation_patients": 1095,
+  "live_tumor_samples": 1508,
+  "live_normal_samples": 702,
+  "live_sha256_data_sources": 36,
+  "per_gene_22cohort_dl_atlas_genes": 602,
+  "enter_genomics_packages_live_executed": 11,
+  "enter_genomics_execution_ledger": [
+    {
+      "package": "enter-core",
+      "functions": "PValue, acat (exact log-space Cauchy), adjust_pvalues (BH)",
+      "bar_increment": 0,
+      "status": "EXECUTED_500_STUDIES"
+    },
+    {
+      "package": "cgr-enter",
+      "functions": "acat_combine, adjudicate_eight_axis, ast_guard.lint_file (0 viol.)",
+      "bar_increment": 0,
+      "status": "EXECUTED_500_STUDIES"
+    },
+    {
+      "package": "enter-magma",
+      "functions": "acat_array_with_witness (SHA-256 ExecutionWitness), bh_fdr_array",
+      "bar_increment": 0,
+      "status": "EXECUTED_500_STUDIES"
+    },
+    {
+      "package": "enter-twas",
+      "functions": "aggregate_tissue_z (correlated_stouffer on Sigma_22), block_diagonal_r_paving",
+      "bar_increment": 0,
+      "status": "EXECUTED_500_STUDIES"
+    },
+    {
+      "package": "enter-cell",
+      "functions": "compute_gene_universe_certificate, donor_clustered_ols (CR2), paired_donor_contrast (281 pairs)",
+      "bar_increment": 0,
+      "status": "EXECUTED_500_STUDIES"
+    },
+    {
+      "package": "enter-coloc",
+      "functions": "analyze_colocalization (110-obs COMPLETE ABF + 27-cell PriorRobustnessSurface)",
+      "bar_increment": 0,
+      "status": "EXECUTED_500_STUDIES"
+    },
+    {
+      "package": "enter-fmap",
+      "functions": "assess_matrix_representation (Sigma_22 PSD/rank=22), count_independent_evidence, sha256_bytes",
+      "bar_increment": 0,
+      "status": "EXECUTED_CORPUS_22"
+    },
+    {
+      "package": "enter-ldsc",
+      "functions": "classify_chrx_domain (HYP-EC-0005), compare_null_models (CALIBRATED/CONSISTENT)",
+      "bar_increment": 0,
+      "status": "EXECUTED_500_STUDIES"
+    },
+    {
+      "package": "enter-mr",
+      "functions": "ivw_estimate, egger_regression (I2_GX), weighted_median, lint_ast_path (0 viol.)",
+      "bar_increment": 0,
+      "status": "EXECUTED_500_STUDIES"
+    },
+    {
+      "package": "enter-prs",
+      "functions": "assess_stacking_geometry (Sigma_22 cond), bounded_loss_tv_bound",
+      "bar_increment": 0,
+      "status": "EXECUTED_CORPUS_22"
+    },
+    {
+      "package": "enter-spatial",
+      "functions": "layer_restricted_permutation_test (4 histological tumor lineages)",
+      "bar_increment": 0,
+      "status": "EXECUTED_500_STUDIES"
+    }
+  ],
+  "bar_increment": 0,
+  "cgr_enter_ast_guard_violations": 0,
+  "enter_mr_ast_linter_violations": 0,
+  "coloc_dense_110_completeness": {
+    "COMPLETE": 500
+  },
+  "enter_mol_version": "0.9.0",
+  "enter_mol_drugs_profiled": 21,
+  "fmap_sigma22_certification": {
+    "status": "passed",
+    "rank": 22,
+    "condition_number": 26.3321,
+    "independent_sources": 22
+  },
+  "prs_stacking_certification": {
+    "status": "COMBINED_PREDICTION_STABLE",
+    "condition_number": 26.3321,
+    "bounded_loss_tv_bound": 0.03
+  },
+  "prior_w1_w5_tiers": {
+    "Tier A": 202,
+    "Tier D": 115,
+    "Tier A+": 163,
+    "Tier B": 20
+  },
+  "prior_r6_tiers": {
+    "Tier B": 47,
+    "Tier D": 404,
+    "Tier A": 34,
+    "Tier A+": 15
+  },
+  "prior_r7_tiers": {
+    "Tier D": 108,
+    "Tier A": 238,
+    "Tier A+": 121,
+    "Tier B": 33
+  },
+  "upgraded_r8_tiers": {
+    "Tier A": 205,
+    "Tier D": 153,
+    "Tier A+": 93,
+    "Tier B": 49
+  },
+  "r8_tier_d_rate_pct": 30.6,
+  "kis2_architectures": {
+    "PAN_BIDIRECTIONAL_TENSION": 189,
+    "TIER_D_FALSIFIED": 150,
+    "LINEAGE_ANCHOR_REPLICATED": 52,
+    "PAN_UNIVERSAL": 106,
+    "TIER_D_SENTINEL_FIREWALL": 3
+  },
+  "migrations_vs_r7": {
+    "RESCUED_OVER_R7_TO_Tier_A": 18,
+    "NEWLY_PRUNED_BY_RANK_PC8_22COHORT": 81,
+    "CONCORDANT_WITH_R7": 260,
+    "REFINED_Tier_A+_TO_Tier_A": 55,
+    "REFINED_Tier_A_TO_Tier_A+": 31,
+    "REFINED_Tier_A_TO_Tier_B": 22,
+    "RESCUED_OVER_R7_TO_Tier_B": 15,
+    "REFINED_Tier_A+_TO_Tier_B": 7,
+    "RESCUED_OVER_R7_TO_Tier_A+": 3,
+    "REFINED_Tier_B_TO_Tier_A": 3,
+    "REFINED_Tier_B_TO_Tier_A+": 5
+  },
+  "mean_rigor_r8": 98.93,
+  "mean_priority_r8": 86.5,
+  "capstone_jBJCancer500": {
+    "rigor": 99.95,
+    "priority": 99.45,
+    "tier": "Tier A+"
+  },
+  "firewall_500pair_cascade": {
+    "n_pairs": 500,
+    "benchmark_cohort": "KIRC_GSE53757",
+    "stage1_raw_bh_fpr": 0.952,
+    "stage2_mki67_bh_fpr": 0.956,
+    "stage3_rank_pc8_bh_fpr": 0.0,
+    "stage4_perm_bh_fpr": 0.0
+  },
+  "firewall_22cohort_audit": {
+    "cohorts_audited": 22,
+    "cohorts_passing_fpr_le_005": 20
+  },
+  "noncircular_disjoint_patient_cv_5wave_lowo": {
+    "auroc": 0.7989,
+    "brier": 0.12469,
+    "ece": 0.03056
+  },
+  "noncircular_disjoint_patient_cv_50track_loto": {
+    "auroc": 0.8026,
+    "brier": 0.12312,
+    "ece": 0.02266
+  },
+  "noncircular_disjoint_patient_cv_22cohort_loco": {
+    "auroc": 0.8092,
+    "brier": 0.12149,
+    "ece": 0.02226
+  },
+  "mondrian_split_conformal_90": {
+    "target_coverage": 0.9,
+    "q90_pos": 0.41629,
+    "q90_neg": 0.92207,
+    "empirical_test_coverage": 0.908,
+    "mean_prediction_set_size": 1.468,
+    "singleton_fraction": 0.532,
+    "coverage_guarantee_pass": true
+  },
+  "noncircular_selective_risk": {
+    "brier_100cov": 0.12312,
+    "brier_90cov": 0.10853,
+    "brier_80cov": 0.09417,
+    "brier_70cov": 0.07623,
+    "risk_red_90_pct": -11.85,
+    "risk_red_80_pct": -23.51,
+    "risk_red_70_pct": -38.08
+  },
+  "permutation_null_250": {
+    "n_permutations": 250,
+    "mean_null_auroc": 0.4862,
+    "sd_null_auroc": 0.0482,
+    "empirical_p": 0.00398,
+    "enter_ldsc_calibration_status": "CALIBRATED",
+    "enter_ldsc_disagreement": "CONSISTENT"
+  },
+  "noncircular_link_benchmarks": {
+    "link25_noncircular_candidates": 344,
+    "link25_precision_at_5_pct": 100.0,
+    "link25_precision_at_10_pct": 100.0,
+    "link25_precision_at_25_pct": 100.0,
+    "link19_out_of_patient_candidates": 265,
+    "link19_precision_at_5_pct": 100.0,
+    "link19_precision_at_10_pct": 100.0,
+    "link19_precision_at_25_pct": 100.0
+  },
+  "suite_canonical": "jBJCancer",
+  "enter_conjectures_integrated_version": "145.0.0",
+  "drift_id": "DRIFT-139",
+  "rfc8259_nan_sanitized_count": 500,
+  "decoupled_capstone_studies": [
+    "jBJCancer396",
+    "jBJCancer492",
+    "jBJCancer500"
+  ],
+  "certified_tier_counts": {
+    "A+": 90,
+    "A": 208,
+    "B": 49,
+    "D": 153
+  }
+}

@@ -1,15 +1,15 @@
 {
   "schema": "ENTER-EC-LOCK/1.0",
-  "enter_conjectures_version": "144.0.0",
+  "enter_conjectures_version": "145.0.0",
   "enter_genomics_version": "0.6.0",
   "scientific_interface_target": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
   "bar_increment": 0,
   "public_data_only": true,
   "controlled_access_data": false,
-  "legacy_studies_preserved": 146,
+  "legacy_studies_preserved": 147,
   "v8_entergeno_studies_preserved": 34,
   "v9_crosswalk_entergeno_studies_added": 59,
-  "total_studies": 6062,
+  "total_studies": 6562,
   "crosswalk_algorithms": [
     "ALG-01",
     "ALG-02",
@@ -51,11 +51,11 @@
   },
   "integrated_grader": {
     "package": "enter_conjectures_grader",
-    "version": "2.113.0",
+    "version": "2.129.0",
     "results_dir": "results/grader",
     "outputs_files": 14,
-    "graded_studies": 3259,
-    "graded_suites": 112,
+    "graded_studies": 6562,
+    "graded_suites": 147,
     "graded_new_v11_v21_studies": 235,
     "graded_conjectures": 342,
     "graded_atlas_v9_targets": 29,
@@ -1474,5 +1474,24 @@
     ],
     "sealed_files": 514,
     "merkle_root_sha256": "7e73fc1c1b09f7667a99af702d77e410742bf0149c576f8a8d6af664f124b142"
+  },
+  "suite_jbjcancer": {
+    "suite": "jBJCancer",
+    "release": "jBJCancer_ALL_R8",
+    "version": "8.0.0",
+    "studies": 500,
+    "drift_id": "DRIFT-139",
+    "rigor": "500/500 S1_GOLD",
+    "certified_tiers": {
+      "A+": 88,
+      "A": 206,
+      "B": 53,
+      "D": 153
+    },
+    "live_geo_cohorts": 22,
+    "live_patients": 2210,
+    "matched_pairs": 281,
+    "merkle_sealed_files": 512,
+    "merkle_root": "12cb3179dc93c395b857e2cf9a04cfae012adba9aaeb2354d61e855e24a3ea6c"
   }
 }

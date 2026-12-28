@@ -3162,6 +3162,32 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "jBJCancer" / "all_r8_500_meta.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-139",
+                severity="RESOLVED",
+                category="SUITE_JBJCANCER_ALL_R8_NAN_SCRUB_PATH_HARDENING_AND_DECOUPLED_GRADING",
+                affected_entity="Suite jBJCancer (jBJCancer_ALL_R8, v8.0.0, +500 Pan-Oncology British Journal of Cancer studies jBJCancer001-jBJCancer500 across 5 waves / 50 tracks advancing enter-conjectures to 6,562 studies across 147 suites; src/suite_jbjcancer/, results/jBJCancer/)",
+                source_artifact="results/jBJCancer/all_r8_500_meta.json",
+                reported_value=(
+                    "Incoming Suite jBJCancer_ALL_R8 bundle (+500 live Pan-Oncology studies executing all 11/11 enter-genomics v0.10.0 packages + "
+                    "enter-mol v0.9.0 across 22 live GEO cohorts [2,210 patients: 1,508T/702N, 281 matched pairs, 602-gene DL meta-atlas, 36 SHA-256 sources], "
+                    "500-pair cross-chr firewall Raw 0.9520 -> Rank+PC8 0.0000 [20/22 cohorts PASS], disjoint-patient triple CV 0.7989/0.8026/0.8092, "
+                    "Mondrian split-conformal 90.80% PASS, LINK-25/LINK-19 P@25=100%, 0 official cgr_enter.ast_guard violations, and 12-table SQLite FTS5 KG) "
+                    "contained bare RFC-8259-invalid NaN tokens in cell_paired_luad_diff across all 500 study JSONs, 13 hardcoded /tmp/ path leaks across 4 Python scripts and notebook, "
+                    "lacked ENTER-KIS-CLAIM/2.0 JSONL, and self-graded 3 meta-synthesis/meta-audit/capstone studies (jBJCancer396/492/500) as Tier A+."
+                ),
+                verified_value=(
+                    "Sanitized all 500 study JSONs (0 RFC-8259 errors across 507 JSON files) and patched run_jbjcancer_all_500_r8.py with allow_nan=False; "
+                    "scrubbed all 13 /tmp/ path leaks across src/suite_jbjcancer/ and notebooks/jBJCancer_ALL_R8_001_500_Pipeline.ipynb (0 bare asserts, py_compile clean); "
+                    "harmonized suite=jBJCancer across all 500 study JSONs, generated 500 ENTER-KIS-CLAIM/2.0 claims, and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (512 sealed files); "
+                    "honest decoupled grading certifies 500/500 S1_GOLD with 88 A+ / 206 A / 53 B / 153 D, decoupling jBJCancer396/492/500 to Tier A, demoting 4 non-replicated (disjoint_val_patients_replicated=False) studies to Tier B, and preserving all 49 Tier B lineage-anchor studies and all 153 honest Tier D falsifications (30.60%)."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-139 jBJCancer_ALL_R8 hardening applied in enter-conjectures-grader v2.129.0.",
+            )
+        )
+
     return issues
 
 

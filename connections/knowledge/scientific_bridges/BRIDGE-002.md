@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L2_OBSERVATIONAL_ASSOCIATION`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 573 across 97 suites (011C, 011D, 011E, 082A, 083D, 083F, 083G, 083H, 084C, 084D, 084E, 087G)
+- **Matched Live Studies:** 592 across 98 suites (011C, 011D, 011E, 082A, 083D, 083F, 083G, 083H, 084C, 084D, 084E, 087G)
 
 ## Summary
 Synthesizes mitochondrial translation, OXPHOS reserve, and bioenergetic resilience findings spanning neuropsychiatric, cardiac, and longevity suites.
@@ -27,13 +27,13 @@ Synthesizes mitochondrial translation, OXPHOS reserve, and bioenergetic resilien
 - `TENS-0005`
 - `TENS-0006`
 - `TENS-0007`
-- `TENS-0066`
-- `TENS-0070`
-- `TENS-0085`
-- `TENS-0086`
-- `TENS-0090`
-- `TENS-0093`
-- `TENS-0106`
+- `TENS-0068`
+- `TENS-0072`
+- `TENS-0087`
+- `TENS-0088`
+- `TENS-0092`
+- `TENS-0095`
+- `TENS-0108`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

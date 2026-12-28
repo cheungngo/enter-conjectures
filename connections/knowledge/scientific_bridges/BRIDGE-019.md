@@ -1,25 +1,25 @@
-# BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target LMNB1 (tier UNKNOWN) triangulated across 13 studies
+# BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 8 suites (13 studies)
 
-- **Source Connection:** `CONN-00670` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.38` | **Priority Score:** `79.55`
+- **Source Connection:** `CONN-00004` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.38` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:LMNB1 across 7 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ATP5F1A across 8 suites.
 
 ## Supporting Studies
-- `ASD054` (ASD)
 - `ATLAS_V9` (UNKNOWN)
-- `jMolPSY081` (jMolPSY)
-- `jTranslPSY051` (jTranslPSY)
-- `jTranslPSY454` (jTranslPSY)
-- `jnpjPONCO129` (jnpjPONCO)
-- `jnpjSCHZ048` (jnpjSCHZ)
-- `jnpjSCHZ156` (jnpjSCHZ)
-- `jnpjSCHZ167` (jnpjSCHZ)
-- `jnpjSCHZ248` (jnpjSCHZ)
-- `jnpjSCHZ282` (jnpjSCHZ)
-- `jnpjSCHZ287` (jnpjSCHZ)
+- `CONN02Cv0` (CONN02C)
+- `CONN04Cv0` (CONN04C)
+- `EMOL09vL` (EMOL09)
+- `jMolPSY016` (jMolPSY)
+- `jTranslPSY012` (jTranslPSY)
+- `jnpjPONCO008` (jnpjPONCO)
+- `jnpjPONCO076` (jnpjPONCO)
+- `jnpjSCHZ032` (jnpjSCHZ)
+- `jnpjSCHZ266` (jnpjSCHZ)
+- `jnpjSCHZ316` (jnpjSCHZ)
+- `jnpjSCHZ346` (jnpjSCHZ)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

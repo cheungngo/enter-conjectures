@@ -1,18 +1,23 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 4 suites (5 studies)
+# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 5 suites (10 studies)
 
-- **Source Connection:** `CONN-00059` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `75.25`
+- **Source Connection:** `CONN-00039` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `73.75`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SYN1 across 4 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:MAPK3 across 5 suites.
 
 ## Supporting Studies
-- `104AvA` (104A)
-- `ASD439` (ASD)
-- `jMolPSY036` (jMolPSY)
-- `jMolPSY307` (jMolPSY)
-- `jTranslPSY160` (jTranslPSY)
+- `011EvBC` (011E)
+- `086SvC` (086S)
+- `ASD008` (ASD)
+- `ASD244` (ASD)
+- `ASD294` (ASD)
+- `ASD400` (ASD)
+- `ASD437` (ASD)
+- `ASD485` (ASD)
+- `CONN07AvP` (CONN07A)
+- `jMolPSY065` (jMolPSY)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

@@ -1,25 +1,25 @@
-# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene VHL converges across 13 suites (22 studies)
+# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene B2M converges across 8 suites (22 studies)
 
-- **Source Connection:** `CONN-00067` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.51` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00006` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.55` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:VHL across 13 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:B2M across 8 suites.
 
 ## Supporting Studies
-- `109DvC` (109D)
-- `ASD059` (ASD)
-- `ASD295` (ASD)
-- `ASD399` (ASD)
-- `CONN12vD` (CONN12)
-- `CONN17vE` (CONN17)
-- `EMOL03vK` (EMOL03)
-- `EMOL07vR` (EMOL07)
-- `EMOL08vS` (EMOL08)
-- `EMOL10vE` (EMOL10)
-- `jMolPSY291` (jMolPSY)
-- `jTranslPSY174` (jTranslPSY)
+- `109AvN` (109A)
+- `109BvF` (109B)
+- `ASD064` (ASD)
+- `jBJCancer021` (jBJCancer)
+- `jBJCancer068` (jBJCancer)
+- `jBJCancer103` (jBJCancer)
+- `jBJCancer390` (jBJCancer)
+- `jMolPSY487` (jMolPSY)
+- `jnpjPONCO012` (jnpjPONCO)
+- `jnpjPONCO035` (jnpjPONCO)
+- `jnpjPONCO036` (jnpjPONCO)
+- `jnpjPONCO060` (jnpjPONCO)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)
