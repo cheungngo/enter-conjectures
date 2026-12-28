@@ -1,4 +1,4 @@
-"""End-to-end -O-safe verification suite for Suite jMolPSY (W1 + W3-W5, v139.0.0, DRIFT-133)."""
+"""End-to-end -O-safe verification suite for Suite jMolPSY (Complete W1-W5 500 studies, v140.0.0, DRIFT-134)."""
 from __future__ import annotations
 
 import ast
@@ -22,16 +22,16 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_jmolpsy_repo_and_grader_versions() -> None:
-    _check(enter_conjectures.__version__ == "139.0.0", f"Expected 139.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.123.0", f"Expected 2.123.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.123.0", f"Expected grader 2.123.0, got {enter_conjectures_grader.__version__}")
+    _check(enter_conjectures.__version__ == "140.0.0", f"Expected 140.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.124.0", f"Expected 2.124.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.124.0", f"Expected grader 2.124.0, got {enter_conjectures_grader.__version__}")
     _check(len(enter_conjectures.__suites__) == 142, f"Expected 142 suites, got {len(enter_conjectures.__suites__)}")
     _check("jMolPSY" in enter_conjectures.__suites__, "jMolPSY missing from __suites__")
 
 
 def test_jmolpsy_zero_path_leaks_and_zero_bare_asserts() -> None:
     py_files = sorted(SRC_DIR.glob("*.py"))
-    _check(len(py_files) >= 9, f"Expected >= 9 python modules in {SRC_DIR}, got {len(py_files)}")
+    _check(len(py_files) >= 11, f"Expected >= 11 python modules in {SRC_DIR}, got {len(py_files)}")
     for pyf in [*py_files, Path(__file__)]:
         txt = pyf.read_text(encoding="utf-8")
         if pyf != Path(__file__):
@@ -42,6 +42,7 @@ def test_jmolpsy_zero_path_leaks_and_zero_bare_asserts() -> None:
 
     nbs = [
         NB_DIR / "jMolPSY_001_100_Complete_Pipeline.ipynb",
+        NB_DIR / "jMolPSY_101_200_Complete_Pipeline.ipynb",
         NB_DIR / "jMolPSY_201_300_Complete_Pipeline.ipynb",
         NB_DIR / "jMolPSY_301_400_Complete_Pipeline.ipynb",
         NB_DIR / "jMolPSY_401_500_Complete_Pipeline.ipynb",
@@ -56,7 +57,7 @@ def test_jmolpsy_zero_path_leaks_and_zero_bare_asserts() -> None:
                     _check(bad not in code, f"Path leak {bad} in {nbp.name} cell {ci}")
 
 
-def test_jmolpsy_merkle_manifest_and_400_studies() -> None:
+def test_jmolpsy_merkle_manifest_and_500_studies() -> None:
     manifest_names = [
         "ENTER_SHA256_MANIFEST.json",
         "SHA256_MANIFEST.json",
@@ -67,7 +68,7 @@ def test_jmolpsy_merkle_manifest_and_400_studies() -> None:
     for mn in manifest_names:
         m = json.loads((RES_DIR / mn).read_text(encoding="utf-8"))
         _check(m["schema"] == "ENTER-SHA256-MANIFEST/2.0", f"Bad manifest schema in {mn}")
-        _check(m["file_count"] == len(m["files"]) and m["file_count"] >= 425, f"Unexpected file_count in {mn}: {m['file_count']}")
+        _check(m["file_count"] == len(m["files"]) and m["file_count"] >= 532, f"Unexpected file_count in {mn}: {m['file_count']}")
         roots.add(m["merkle_root_sha256"])
         for entry in m["files"]:
             fp = RES_DIR / entry["path"]
@@ -75,37 +76,39 @@ def test_jmolpsy_merkle_manifest_and_400_studies() -> None:
             _check(hashlib.sha256(fp.read_bytes()).hexdigest() == entry["sha256"], f"SHA256 mismatch on {entry['path']}")
     _check(len(roots) == 1, f"Quad-aliased manifest roots diverged: {roots}")
 
-    ledger = json.loads((RES_DIR / "jMolPSY_400_unified_ledger.json").read_text(encoding="utf-8"))
-    _check(len(ledger["studies"]) == 400, f"Expected 400 unified studies, got {len(ledger['studies'])}")
+    ledger = json.loads((RES_DIR / "jMolPSY_500_unified_ledger.json").read_text(encoding="utf-8"))
+    _check(len(ledger["studies"]) == 500, f"Expected 500 unified studies, got {len(ledger['studies'])}")
+    _check(ledger["waves_integrated"] == ["W1", "W2", "W3", "W4", "W5"], f"Unexpected waves_integrated: {ledger['waves_integrated']}")
+    _check(ledger["waves_pending"] == [], f"Expected zero pending waves, got {ledger['waves_pending']}")
     for st in ledger["studies"]:
         sp = RES_DIR / "studies" / f"{st['study_id']}.json"
         _check(sp.is_file(), f"Missing study file {st['study_id']}")
 
 
-def test_jmolpsy_grader_and_drift133_decoupled_tiers() -> None:
-    sg = json.loads((REPO / "results" / "grader" / "study_grades_3962.json").read_text(encoding="utf-8"))["studies"]
-    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_3962_studies.json").read_text(encoding="utf-8"))["findings"]
+def test_jmolpsy_grader_and_drift134_decoupled_tiers() -> None:
+    sg = json.loads((REPO / "results" / "grader" / "study_grades_4062.json").read_text(encoding="utf-8"))["studies"]
+    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_4062_studies.json").read_text(encoding="utf-8"))["findings"]
     dr = json.loads((REPO / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))["issues"]
 
-    _check(len(sg) == 3962, f"Expected 3962 graded studies, got {len(sg)}")
-    _check(len(fg) == 3962, f"Expected 3962 graded findings, got {len(fg)}")
-    _check(len(dr) == 133, f"Expected 133 drift issues, got {len(dr)}")
-    _check(any(x["issue_id"] == "DRIFT-132" for x in dr), "DRIFT-132 missing from legacy_drift_audit.json")
-    _check(any(x["issue_id"] == "DRIFT-133" for x in dr), "DRIFT-133 missing from legacy_drift_audit.json")
+    _check(len(sg) == 4062, f"Expected 4062 graded studies, got {len(sg)}")
+    _check(len(fg) == 4062, f"Expected 4062 graded findings, got {len(fg)}")
+    _check(len(dr) == 134, f"Expected 134 drift issues, got {len(dr)}")
+    for did in ("DRIFT-132", "DRIFT-133", "DRIFT-134"):
+        _check(any(x["issue_id"] == did for x in dr), f"{did} missing from legacy_drift_audit.json")
 
     sj = [r for r in sg if r["suite"] == "jMolPSY"]
     fj = [r for r in fg if r["suite"] == "jMolPSY"]
-    _check(len(sj) == 400, f"Expected 400 jMolPSY graded studies, got {len(sj)}")
-    _check(dict(Counter(r["rigor_tier"] for r in sj)) == {"S1_GOLD": 400}, "Unexpected jMolPSY rigor split")
+    _check(len(sj) == 500, f"Expected 500 jMolPSY graded studies, got {len(sj)}")
+    _check(dict(Counter(r["rigor_tier"] for r in sj)) == {"S1_GOLD": 500}, "Unexpected jMolPSY rigor split")
     _check(
-        dict(Counter(r["finding_tier"] for r in fj)) == {"A+": 304, "A": 49, "B": 5, "D": 42},
+        dict(Counter(r["finding_tier"] for r in fj)) == {"A+": 377, "A": 63, "B": 6, "D": 54},
         f"Unexpected jMolPSY finding tier split: {Counter(r['finding_tier'] for r in fj)}",
     )
 
 
 def test_jmolpsy_readme_and_connections_anchors() -> None:
     readme = (REPO / "README.md").read_text(encoding="utf-8")
-    for anchor in ["version: 139.0.0", "total_studies: 3962", "total_suites: 142", "## Suite `jMolPSY`"]:
+    for anchor in ["version: 140.0.0", "total_studies: 4062", "total_suites: 142", "## Suite `jMolPSY`"]:
         _check(anchor in readme, f"README missing anchor: {anchor}")
     kis = json.loads((REPO / "connections" / "knowledge" / "kis_validation_report.json").read_text(encoding="utf-8"))
     _check(kis.get("passed_rules") == 30 and kis.get("total_rules") == 30, f"KIS validation not 30/30: {kis}")

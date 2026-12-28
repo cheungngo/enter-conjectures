@@ -1,7 +1,7 @@
-# BRIDGE-016: Data-Driven Bridge (LINK-20): Atlas v9 target NUP153 (tier UNKNOWN) triangulated across 14 studies
+# BRIDGE-016: Data-Driven Bridge (LINK-20): Atlas v9 target NUP153 (tier UNKNOWN) triangulated across 16 studies
 
-- **Source Connection:** `CONN-00556` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.27` | **Priority Score:** `79.55`
+- **Source Connection:** `CONN-00564` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.33` | **Priority Score:** `79.55`
 - **Flags:** `NONE`
 
 ## Summary
@@ -17,9 +17,9 @@ Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GEN
 - `CONN24vB` (CONN24)
 - `CONN24vF` (CONN24)
 - `jMolPSY082` (jMolPSY)
+- `jMolPSY121` (jMolPSY)
+- `jMolPSY178` (jMolPSY)
 - `jMolPSY225` (jMolPSY)
-- `rBH058` (rBH)
-- `rDrugN049` (rDrugN)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

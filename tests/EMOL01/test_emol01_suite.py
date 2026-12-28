@@ -73,8 +73,8 @@ def test_05_figures_tables_and_databases_present() -> None:
 
 
 def test_06_grader_decoupled_calibration_emol01() -> None:
-    sg = json.loads((REPO_ROOT / "results" / "grader" / "study_grades_3962.json").read_text(encoding="utf-8"))["studies"]
-    fg = json.loads((REPO_ROOT / "results" / "grader" / "finding_grades_all_3962_studies.json").read_text(encoding="utf-8"))["findings"]
+    sg = json.loads((REPO_ROOT / "results" / "grader" / "study_grades_4062.json").read_text(encoding="utf-8"))["studies"]
+    fg = json.loads((REPO_ROOT / "results" / "grader" / "finding_grades_all_4062_studies.json").read_text(encoding="utf-8"))["findings"]
     f_by = {f["study_id"]: f for f in fg}
     emol_s = [s for s in sg if s["suite"] == "EMOL01"]
     _req(len(emol_s) == 25, f"Expected 25 EMOL01 graded studies, got {len(emol_s)}")

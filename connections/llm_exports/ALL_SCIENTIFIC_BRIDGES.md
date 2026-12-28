@@ -66,10 +66,10 @@
 - Studies (7): EMOL11vB, jMolPSY343, jMolPSY451, rHMed230, rOnc012, rOnc028, rOnc071
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene FAAH converges across 5 suites (6 studies)
+## BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene LIMD1 converges across 8 suites (14 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:FAAH across 5 suites.
-- Studies (6): 104AvA, jMolPSY402, jMolPSY419, rBH020, rDrugN027, rNutr159
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:LIMD1 across 8 suites.
+- Studies (14): 082AvB, CONN14vB, CONN14vC, CONN14vF, CONN14vG, CONN17vD, CONN20vC, REV002CvJ, jMolPSY071, jMolPSY172
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
 ## BRIDGE-013: Data-Driven Bridge (LINK-01): Shared gene VHL converges across 10 suites (11 studies)
@@ -78,44 +78,44 @@
 - Studies (11): 109DvC, CONN12vD, CONN17vE, EMOL03vK, EMOL07vR, EMOL08vS, EMOL10vE, jMolPSY291, rBH037, rOnc063
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene LIMD1 converges across 8 suites (12 studies)
+## BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene FAAH converges across 5 suites (7 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:LIMD1 across 8 suites.
-- Studies (12): 082AvB, CONN14vB, CONN14vC, CONN14vF, CONN14vG, CONN17vD, CONN20vC, REV002CvJ, jMolPSY071, jMolPSY210
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:FAAH across 5 suites.
+- Studies (7): 104AvA, jMolPSY198, jMolPSY402, jMolPSY419, rBH020, rDrugN027, rNutr159
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene NUP153 converges across 11 suites (14 studies)
+## BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene NUP153 converges across 11 suites (16 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
 - Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:NUP153 across 11 suites.
-- Studies (14): ATLAS_V9, CONN05vD, CONN09vC, CONN09vE, CONN16vB, CONN17vD, CONN24vB, CONN24vF, jMolPSY082, jMolPSY225
+- Studies (16): ATLAS_V9, CONN05vD, CONN09vC, CONN09vE, CONN16vB, CONN17vD, CONN24vB, CONN24vF, jMolPSY082, jMolPSY121
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-016: Data-Driven Bridge (LINK-20): Atlas v9 target NUP153 (tier UNKNOWN) triangulated across 14 studies
+## BRIDGE-016: Data-Driven Bridge (LINK-20): Atlas v9 target NUP153 (tier UNKNOWN) triangulated across 16 studies
 - Tier: `K1_ESTABLISHED` | Priority: `79.55` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
 - Summary: Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:NUP153 across 11 suites.
-- Studies (14): ATLAS_V9, CONN05vD, CONN09vC, CONN09vE, CONN16vB, CONN17vD, CONN24vB, CONN24vF, jMolPSY082, jMolPSY225
+- Studies (16): ATLAS_V9, CONN05vD, CONN09vC, CONN09vE, CONN16vB, CONN17vD, CONN24vB, CONN24vF, jMolPSY082, jMolPSY121
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
 ## BRIDGE-017: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for NUP153
 - Tier: `K1_ESTABLISHED` | Priority: `78.95` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
 - Summary: Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:NUP153 across 11 suites.
-- Studies (14): ATLAS_V9, CONN05vD, CONN09vC, CONN09vE, CONN16vB, CONN17vD, CONN24vB, CONN24vF, jMolPSY082, jMolPSY225
+- Studies (16): ATLAS_V9, CONN05vD, CONN09vC, CONN09vE, CONN16vB, CONN17vD, CONN24vB, CONN24vF, jMolPSY082, jMolPSY121
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 5 suites (5 studies)
+## BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene ESR2 converges across 12 suites (29 studies)
+- Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ESR2 across 12 suites.
+- Studies (20): 111CvD, CONN14vA, CONN14vC, CONN14vD, CONN14vF, CONN14vG, CONN17vA, CONN17vC, CONN17vD, CONN17vE
+- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
+
+## BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 5 suites (5 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
 - Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ATP5F1A across 5 suites.
 - Studies (5): ATLAS_V9, CONN02Cv0, CONN04Cv0, EMOL09vL, jMolPSY016
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 5 studies
+## BRIDGE-020: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 5 studies
 - Tier: `K1_ESTABLISHED` | Priority: `79.55` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
 - Summary: Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ATP5F1A across 5 suites.
-- Studies (5): ATLAS_V9, CONN02Cv0, CONN04Cv0, EMOL09vL, jMolPSY016
-- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
-
-## BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP5F1A
-- Tier: `K1_ESTABLISHED` | Priority: `78.95` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ATP5F1A across 5 suites.
 - Studies (5): ATLAS_V9, CONN02Cv0, CONN04Cv0, EMOL09vL, jMolPSY016
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant

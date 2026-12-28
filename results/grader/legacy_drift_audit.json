@@ -1,5 +1,5 @@
 {
-  "grader_version": "2.123.0",
+  "grader_version": "2.124.0",
   "governance": {
     "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": true,
@@ -11,13 +11,13 @@
     "TWO_AXIS_DECOUPLING": true,
     "TARGET_EC2026_RELEASE": "v19.0.0"
   },
-  "generated_utc": "2026-12-28T14:54:32Z",
-  "n_studies": 3962,
+  "generated_utc": "2026-12-28T15:07:42Z",
+  "n_studies": 4062,
   "n_new_v11_v16_studies": 1482,
-  "n_findings": 3962,
+  "n_findings": 4062,
   "n_conjecture_hypotheses": 342,
   "n_atlas_targets": 29,
-  "n_legacy_drift_issues": 133,
+  "n_legacy_drift_issues": 134,
   "issues": [
     {
       "issue_id": "DRIFT-01",
@@ -1348,6 +1348,16 @@
       "verified_value": "Scrubbed all 31 path leaks and replaced all 3 production bare asserts with RuntimeError guards across src/suite_jmolpsy/ and notebooks (0 bare asserts, 0 RFC-8259 errors across 309 JSONs); harmonized Wave 4/5 schema to canonical rigor_tier=S1_GOLD; normalized 300 study JSONs, 400 unified ENTER-KIS-CLAIM/2.0 claims, and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (425 sealed files); explicitly tracked Wave 2 (jMolPSY101-200) as pending without fabrication; honest decoupled grading certifies +300 studies 300/300 S1_GOLD (234 A+ / 35 A / 31 D, decoupling jMolPSY299/300/399/400/499/500 to Tier A), bringing unified jMolPSY to 400/400 S1_GOLD (306 A+ / 49 A / 3 B / 42 D).",
       "severity": "RESOLVED",
       "resolution_in_grader": "ENTER-SIS 4.4 decoupled grading & DRIFT-133 Waves 3-5 hardening applied in enter-conjectures-grader v2.123.0."
+    },
+    {
+      "issue_id": "DRIFT-134",
+      "category": "SUITE_JMOLPSY_W2_COMPLETION_PATH_ASSERT_HARDENING_AND_500_STUDY_UNIFICATION",
+      "affected_entity": "Suite jMolPSY Wave 2 (jMolPSY_R2, +100 studies jMolPSY101-jMolPSY200 completing the 500-study Grand Unified jMolPSY Meta-Atlas jMolPSY001-jMolPSY500 and advancing enter-conjectures to 4,062 studies across 142 suites; src/suite_jmolpsy/, results/jMolPSY/)",
+      "source_artifact": "results/jMolPSY/jMolPSY_500_unified_ledger.json",
+      "reported_value": "Incoming Wave 2 jMolPSY_R2 bundle (+100 studies ECNEXT001-ECNEXT100 / jMolPSY101-jMolPSY200 across Ensembl, Open Targets, STRING v12.5, GPCRdb 349 structures, ChEMBL v34/v35, AlphaFold DB v4, ClinicalTrials.gov v2, live GEO matrices GSE122063/GSE98793/GSE53987/GSE43292, and OpenFDA FAERS True-PS; 12 honest Tier D falsifications) contained 12 hardcoded /tmp/ path leaks across scripts and notebook, 1 production bare assert in stage2_run_all_100_wave2_studies.py (+17 bare asserts in test script), and 2 CV/capstone studies (jMolPSY190/200) self-graded A+.",
+      "verified_value": "Scrubbed all 12 path leaks and replaced all production/template bare asserts with explicit RuntimeError/AssertionError guards (0 bare asserts, 0 RFC-8259 errors across 103 JSONs); normalized 100 Wave-2 study JSONs, unified all 500 studies (Waves 1-5 complete, 0 pending), 500 ENTER-KIS-CLAIM/2.0 claims, and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (532 sealed files); honest decoupled grading certifies Wave 2 100/100 S1_GOLD (decoupling jMolPSY190/200 to Tier A and preserving all 12 Tier D falsifications), completing the 500/500 S1_GOLD unified jMolPSY Meta-Atlas.",
+      "severity": "RESOLVED",
+      "resolution_in_grader": "ENTER-SIS 4.4 decoupled grading & DRIFT-134 Wave-2 completion applied in enter-conjectures-grader v2.124.0."
     }
   ]
 }

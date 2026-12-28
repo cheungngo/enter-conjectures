@@ -8804,7 +8804,9 @@ def _extract_conn24_conn31(repo: Path) -> List[StudyEvidenceInput]:
 
 def _extract_jmolpsy(repo: Path) -> List[StudyEvidenceInput]:
     """Extract all 400 integrated Suite jMolPSY studies (W1 001-100 + W3-W5 201-500, DRIFT-132/133: 306 A+ / 49 A / 3 B / 42 D, 400/400 S1_GOLD)."""
-    unified_path = repo / "results" / "jMolPSY" / "jMolPSY_400_unified_ledger.json"
+    unified_path = repo / "results" / "jMolPSY" / "jMolPSY_500_unified_ledger.json"
+    if not unified_path.is_file():
+        unified_path = repo / "results" / "jMolPSY" / "jMolPSY_400_unified_ledger.json"
     if not unified_path.is_file():
         unified_path = repo / "results" / "jMolPSY" / "jMolPSY_100_master_ledger.json"
     if not unified_path.is_file():
@@ -8817,7 +8819,7 @@ def _extract_jmolpsy(repo: Path) -> List[StudyEvidenceInput]:
     }
     atlas_sids = {
         "jMolPSY010", "jMolPSY059", "jMolPSY061", "jMolPSY069", "jMolPSY070", "jMolPSY100",
-        "jMolPSY299", "jMolPSY300", "jMolPSY399", "jMolPSY400", "jMolPSY499", "jMolPSY500",
+        "jMolPSY190", "jMolPSY200", "jMolPSY299", "jMolPSY300", "jMolPSY399", "jMolPSY400", "jMolPSY499", "jMolPSY500",
     }
     cross_sids = {
         "jMolPSY019", "jMolPSY042", "jMolPSY071", "jMolPSY072", "jMolPSY080",

@@ -1,7 +1,7 @@
 # BRIDGE-017: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for NUP153
 
-- **Source Connection:** `CONN-00609` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.27` | **Priority Score:** `78.95`
+- **Source Connection:** `CONN-00617` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.33` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 
 ## Summary
@@ -17,9 +17,9 @@ Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connec
 - `CONN24vB` (CONN24)
 - `CONN24vF` (CONN24)
 - `jMolPSY082` (jMolPSY)
+- `jMolPSY121` (jMolPSY)
+- `jMolPSY178` (jMolPSY)
 - `jMolPSY225` (jMolPSY)
-- `rBH058` (rBH)
-- `rDrugN049` (rDrugN)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

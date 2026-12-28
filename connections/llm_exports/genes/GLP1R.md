@@ -1,5 +1,5 @@
 # Gene Context Pack: GLP1R (`GENE:GLP1R`)
-- Studies: 43 | Suites: 17
+- Studies: 45 | Suites: 17
 
 ## Claims
 - `CLM-CONN02BvD-000` (CONN02BvD/CONN02B): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN02B (CONN02BvD, ATP2A2-LMNA-SRL Cardiac Super-Cluster & Nuclear Envelope): SUPPORTED (bot_MISS=0)', 'title': 'Adjudicating TENS-0013 (GLP1R DIRECT_CONTRADICTION) in Chronic Human Pancreatic Islets (GSE164416) vs Acute MPS'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
@@ -26,4 +26,4 @@
 - `CLM-jMolPSY049-001` (jMolPSY049/jMolPSY): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jMolPSY049', 'summary': 'SUPPORTED_MULTIOMIC_CONVERGENCE: Endocrine-Metabolic-Psychiatric Genetic Triangulation (ESR1/ESR2/GLP1R Across Mood & AN) (BRIDGE-005)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
 - `CLM-jMolPSY091-000` (jMolPSY091/jMolPSY): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_GLP1R_TRIANGULATION: GLP1R / GIPR Psychiatric, SUD & Suicidality Triangulation (FAERS True-PS + GPCRdb + CT.gov) (BRIDGE-010)', 'title': 'GLP1R / GIPR Psychiatric, SUD & Suicidality Triangulation (FAERS True-PS + GPCRdb + CT.gov)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
 - `CLM-jMolPSY091-001` (jMolPSY091/jMolPSY): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jMolPSY091', 'summary': 'SUPPORTED_GLP1R_TRIANGULATION: GLP1R / GIPR Psychiatric, SUD & Suicidality Triangulation (FAERS True-PS + GPCRdb + CT.gov) (BRIDGE-010)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
-- `CLM-jMolPSY257-000` (jMolPSY257/jMolPSY): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_MULTI_EVIDENCE_CONVERGENT: `SGLT2` (`SLC5A2`) & `GIPR` Genetic-Proxy MR on Dementia, Depression & Cardiovascular Protection (`BRIDGE-010`, `083D`, `TENS-0014` (`GLP1R`).)', 'title': '`SGLT2` (`SLC5A2`) & `GIPR` Genetic-Proxy MR on Dementia, Depression & Cardiovascular Protection'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]
+- `CLM-jMolPSY117-000` (jMolPSY117/jMolPSY): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_MULTI_EVIDENCE_CONVERGENT: `TENS-0014` (`GLP1R`) & `TENS-0016` (`HDAC1`) Tissue-Specific Epigenetic & Incretin Boundaries (`TENS-0014` (`GLP1R`), `TENS-0016` (`HDAC1` orthogonal axis in `107BvV`).)', 'title': '`TENS-0014` (`GLP1R`) & `TENS-0016` (`HDAC1`) Tissue-Specific Epigenetic & Incretin Boundaries'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

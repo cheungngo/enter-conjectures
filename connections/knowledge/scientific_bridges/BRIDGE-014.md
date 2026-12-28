@@ -1,25 +1,20 @@
-# BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene LIMD1 converges across 8 suites (12 studies)
+# BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene FAAH converges across 5 suites (7 studies)
 
-- **Source Connection:** `CONN-00033` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.38` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00021` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.36` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:LIMD1 across 8 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:FAAH across 5 suites.
 
 ## Supporting Studies
-- `082AvB` (082A)
-- `CONN14vB` (CONN14)
-- `CONN14vC` (CONN14)
-- `CONN14vF` (CONN14)
-- `CONN14vG` (CONN14)
-- `CONN17vD` (CONN17)
-- `CONN20vC` (CONN20)
-- `REV002CvJ` (REV002C)
-- `jMolPSY071` (jMolPSY)
-- `jMolPSY210` (jMolPSY)
-- `rBH037` (rBH)
-- `rHMed224` (rHMed)
+- `104AvA` (104A)
+- `jMolPSY198` (jMolPSY)
+- `jMolPSY402` (jMolPSY)
+- `jMolPSY419` (jMolPSY)
+- `rBH020` (rBH)
+- `rDrugN027` (rDrugN)
+- `rNutr159` (rNutr)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

@@ -1,5 +1,5 @@
 # Pathway Context Pack: GLUTAMATE_CYCLE (`PATHWAY:GLUTAMATE_CYCLE`)
-- Studies: 4 | Suites: 4
+- Studies: 5 | Suites: 5
 
 ## Claims
 - `CLM-102EvA-000` (102EvA/102E): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (102E vNext, ENTER-SIS 4.4, tier=H1_ASSOCIATION, outcome=REPLICATED_MULTI_OMIC, bot_MISS=1)', 'title': 'Multi-Region SEA-AD 4-Region Re-Audit (411 pairs; Astro_Glutamate_Cycle Tier-2 Stouffer CAMERA p=3.04e-5, 100% 4/4 sign consistency) + Live 6-Region Psychiatric Replication (SCZ 05_Vesicles g=-0.853 q=0.00204, NAC_Redox_Core g=-0.687 q=0.0205, I2=0%)'}`
@@ -8,5 +8,7 @@
 - `CLM-105BvC-001` (105BvC/105B): IMPLICATED_IN_STUDY_FINDING `{'study_id': '105BvC', 'summary': 'SEX_INTERACTION_UNCERTAIN (105B-R2 v2.0.0, internal_grade=D, bot_MISS=1)'}`
 - `CLM-CONN04BvB-000` (CONN04BvB/CONN04B): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN04B (CONN04BvB, Splicing, Ferroptosis & CGR01 NMDA/AMPA Integration): SUPPORTED (bot_MISS=0)', 'title': 'Testing HYP-EC-0004 & TENS-0029 (GLUTAMATE_CYCLE / CGR01_NMDA_AMPA vs ER Ca2+) Across 4 Brain Cohorts'}`
 - `CLM-CONN04BvB-001` (CONN04BvB/CONN04B): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN04BvB', 'summary': 'Suite CONN04B (CONN04BvB, Splicing, Ferroptosis & CGR01 NMDA/AMPA Integration): SUPPORTED (bot_MISS=0)'}`
+- `CLM-jMolPSY163-000` (jMolPSY163/jMolPSY): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_MULTI_EVIDENCE_CONVERGENT: `TENS-0036` Astrocytic Glutamate-Glutamine Cycle (`SLC1A2`/`SLC1A3`/`GLUL`/`GLS`) Multi-Cohort Resilience Audit (`TENS-0036` (`GLUTAMATE_CYCLE` `102EvA` vs. refuted), `BRIDGE-004`.)', 'title': '`TENS-0036` Astrocytic Glutamate-Glutamine Cycle (`SLC1A2`/`SLC1A3`/`GLUL`/`GLS`) Multi-Cohort Resilience Audit'}`
+- `CLM-jMolPSY163-001` (jMolPSY163/jMolPSY): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jMolPSY163', 'summary': 'SUPPORTED_MULTI_EVIDENCE_CONVERGENT: `TENS-0036` Astrocytic Glutamate-Glutamine Cycle (`SLC1A2`/`SLC1A3`/`GLUL`/`GLS`) Multi-Cohort Resilience Audit (`TENS-0036` (`GLUTAMATE_CYCLE` `102EvA` vs. refuted), `BRIDGE-004`.)'}`
 - `CLM-rNutr082-000` (rNutr082/rNutr): REPORTS_PRIMARY_FINDING `{'summary': 'Live R2 execution on GSE68719 (N=73) + GSE53987 (N=205) x Tabix QTD000176xG6_ALZHEIMER (PTK2B, 1672 cis-SNPs): CR2 sub-module beta=-0.1996 (p=1.23e-01), ACAT p=6.47e-08, PP.H4=0.0347 (tier=H1_ASSOCIATION), IVW beta=+0.0120 (p=7.45e-01), FAERS Caffeine True-PS=', 'title': 'Laminar Spatial Mapping (`Visium`, `GSE307403`, 48,551 Spots) of Nutrient-Sensing, `GLUTAMATE_CYCLE` & ER Ca2+ (`ATP2A2`/`ORAI1`) Modules in'}`
 - `CLM-rNutr082-001` (rNutr082/rNutr): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rNutr082', 'summary': 'Live R2 execution on GSE68719 (N=73) + GSE53987 (N=205) x Tabix QTD000176xG6_ALZHEIMER (PTK2B, 1672 cis-SNPs): CR2 sub-module beta=-0.1996 (p=1.23e-01), ACAT p=6.47e-08, PP.H4=0.0347 (tier=H1_ASSOCIATION), IVW beta=+0.01'}`

@@ -1,0 +1,1026 @@
+{
+  "schema": "ENTER-DELTA-MANIFEST/2.0",
+  "repository": "cheungngo/enter-conjectures",
+  "base_version": "139.0.0",
+  "target_version": "140.0.0",
+  "atlas_edition": "Molecular Resilience Atlas 82.0",
+  "grader_version": "2.124.0",
+  "drift_id": "DRIFT-134",
+  "suite_delta": "Suite jMolPSY Wave 2 completion (jMolPSY_R2, +100 studies jMolPSY101-jMolPSY200 completing the 500/500 Grand Unified jMolPSY Meta-Atlas W1-W5 with zero pending waves)",
+  "generated_utc": "2026-12-28T15:11:44Z",
+  "counts": {
+    "added": 117,
+    "modified": 134,
+    "deleted": 0,
+    "total_delta_files": 251
+  },
+  "added_files": [
+    {
+      "path": "docs/AUDIT_jMolPSY_W2_v140.md",
+      "sha256": "20aae0ca7af515ef4fe15f492c88e8b6d79f52ad1113d9f70c5834799e5116cf"
+    },
+    {
+      "path": "docs/Enter_Conjectures_Wave2_100_Bioinformatics_Genomics_Study_Plans.md",
+      "sha256": "038e5b228cc0e7ef14029fef3cdef078cd8ad5e92cc417cde5f586ae5bf358e7"
+    },
+    {
+      "path": "docs/jmolpsy_101_200_detailed_results_summary.md",
+      "sha256": "9765e9bb742472c8f0a6e36a241c7bd1ef9fe09a2367ae48dca3924b212e6b62"
+    },
+    {
+      "path": "notebooks/jMolPSY_101_200_Complete_Pipeline.ipynb",
+      "sha256": "dfc9c3528cc91c86ff98e7ae709ae423017c901ab73e6851e1610bebf6020dc3"
+    },
+    {
+      "path": "results/grader/finding_grades_all_4062_studies.csv",
+      "sha256": "b8e83faade0c20237af7c9356f99491ab33d561a41dc57bb0b8a29b77f9d5782"
+    },
+    {
+      "path": "results/grader/finding_grades_all_4062_studies.json",
+      "sha256": "d2b478a4326b18f260901b91aacfdb206ee7d0eb3505f1aa204e401e3854604f"
+    },
+    {
+      "path": "results/grader/study_grades_4062.csv",
+      "sha256": "5c1cdc714c5bc79f69707396404ee809f4dd0c53d026435d557de48c875eed77"
+    },
+    {
+      "path": "results/grader/study_grades_4062.json",
+      "sha256": "53b93965a0b51b1c611a61693c08eb936085d166664f685bf8891d7302a4f6c4"
+    },
+    {
+      "path": "results/jMolPSY/figures/fig1_w2_tiers_by_track.png",
+      "sha256": "2d1cb239824193fcae9d57ca332ce43b404c8a281269f3b307ca260fe6a86a48"
+    },
+    {
+      "path": "results/jMolPSY/figures/fig2_w2_gpcrdb_states.png",
+      "sha256": "2644726041b9d56a025028d17ea9b0a7f502e961cab7844c6ba084857cfd23f1"
+    },
+    {
+      "path": "results/jMolPSY/figures/fig3_w2_faers_true_ps.png",
+      "sha256": "dac7ee7cbe5bef7c2370adcc83e3b50fc633f444d53c23be66bf3f86e76230c0"
+    },
+    {
+      "path": "results/jMolPSY/jMolPSY_101_200_master_ledger.csv",
+      "sha256": "3873ad745234781686b187d6b49a2b14efcec8d8e17295928f6a4e99705854fd"
+    },
+    {
+      "path": "results/jMolPSY/jMolPSY_101_200_master_ledger.json",
+      "sha256": "f34a6766370e676be14bf413d49c8871ffae42fd2e05e6a5a42fa9128d7afb22"
+    },
+    {
+      "path": "results/jMolPSY/jMolPSY_500_unified_ledger.json",
+      "sha256": "1b65bc319a872dab8c5380fa79b95a33717b08e32846628f99e8aff894601a2c"
+    },
+    {
+      "path": "results/jMolPSY/live_data_w2_manifest.json",
+      "sha256": "b18fc172e9ce334cb393e7d2acebbcc7a95b57e90f8ecb12e2994fc5ae2a1b24"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY101.json",
+      "sha256": "ea3fde48d4e032b586b2a5e5f289cd1c9b2d84c533f8cd13aad3c0e5a06733f7"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY102.json",
+      "sha256": "a8ea0e9790e77b5def0d0f140737e5fde3f555b06cd96cc23754fba89192fd60"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY103.json",
+      "sha256": "4b90476374b0bd2d2eeb6f263beb09019cc21fa4ca260c753b3d4f1489ef49a4"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY104.json",
+      "sha256": "099a8ea5705f9956981d6114a9e2017d70506cafd1bcdad269884dbcfaee429b"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY105.json",
+      "sha256": "89d61c49593abed0778476f30e032f19022e626be7f6131f0b82321be205e1dc"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY106.json",
+      "sha256": "c80969beb08c7a2f144be3cfe1d5e5b79d13dfdb20c8ff889a254987129d203c"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY107.json",
+      "sha256": "76d1361ea35eae1c5cae13af9d1a9319ced56a9e1624c1b41b62b1580fb27426"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY108.json",
+      "sha256": "d7222590f6f5ae796dac11b84e10cdd353e305c576dc663bf3584cc9c8c342e9"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY109.json",
+      "sha256": "924147319bdb8b977028ab67803f607c60065d94327c1bbe190d616b6d31ee9a"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY110.json",
+      "sha256": "2fd679f5193b627f8287d4a6085b0deb49d3e0b06a6811938e04aa1d89b76663"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY111.json",
+      "sha256": "23c42a3420980ebbc3ee1213bab98566c251c5eb758a9701a36ddd27645172b4"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY112.json",
+      "sha256": "eb0002bbb17eb15f154da35fb3a0d189a588ce14bf08f0081031c14d8038a453"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY113.json",
+      "sha256": "0846a1a6ebef1f5dc28edbce058c602c7a956b2fab7b5bb1128afc047602dce9"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY114.json",
+      "sha256": "d4f153ca23d905159ac6126bd056207b7804e410eec923ccf7ffba8861bbd54c"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY115.json",
+      "sha256": "10e79382e5f14e821f8b181c68c9513ed1c149b1d2f0e771821128b7d445bca3"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY116.json",
+      "sha256": "942264b91bf511d8cc57cc25c1d8a7c05850a0b9233aafe7e08b4bb81aa2d860"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY117.json",
+      "sha256": "49842643c036d362fe1d53c43843167e6db19098e45fd977d6e97db78292cf2d"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY118.json",
+      "sha256": "dd9cdaf5db0e526eb9af40a8918b9524971c2268da8a3cd534e933072592992b"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY119.json",
+      "sha256": "18f4d6a55f3cba78dc1879094566a14bd5abfa77cfe61a88f52b797ac11bf260"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY120.json",
+      "sha256": "479c7ce698be517ef1bd8f3f66c67b7f17a1deefd6625a4efee8c90bff58d3c1"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY121.json",
+      "sha256": "e592c0e758252760cdb744a12f6e33847930d0a9f6194aaabc28bea573a90b80"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY122.json",
+      "sha256": "3531fbce19e7000e207ebf21716b1cb5fcd68c7b86eced868bfecb2ac0810c92"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY123.json",
+      "sha256": "c80b62551ede0c73265bcea364978df50fab05fe70421b9be4e189295d7450d2"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY124.json",
+      "sha256": "7094d67bd1e43c44bdcc008e74a59cf77e749617e3e41fa60e60718d9d5b57fb"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY125.json",
+      "sha256": "8480d5c40c514ecb662e0f1d52040a88fe30a12374e85cfbdf6d464a4ac60c7f"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY126.json",
+      "sha256": "68de61cccc0d32fb2c19247f07cfa645b1786464c212ad35c8b09406cbfb1e2f"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY127.json",
+      "sha256": "034fe0b14b0a0acd2f7d5c6232d370fa09eb55aa98c0970c0e1b077e6c052e22"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY128.json",
+      "sha256": "60e3f613ec06df7bb435c5c39e0834e35868afc532b2b4e5fbe908a7ee09e7a6"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY129.json",
+      "sha256": "6b2617089e8d952a06465016445dec44309a411582503d834b2d2f552399e161"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY130.json",
+      "sha256": "1700fb5b7e5e2f0c43c24ceebba5b9829f10df68a7b050b2643933fe7646a8a6"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY131.json",
+      "sha256": "d438ab17b88ad5d2a60bf7efde6d4d3c21391835579d0f107789da2ddf078fcb"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY132.json",
+      "sha256": "3143a428468f1b9035bf718b9298e67023106dab4ef4ffd79db44bb2a8e76e0d"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY133.json",
+      "sha256": "290ff223fc686c61e2d6016dfca0c14edbbde144daa4ec06be55d8dbb4687d9c"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY134.json",
+      "sha256": "ce34768ce49a9b9f84787a24e30d3c572ed5c93dc02ae35dd27a407da6f62705"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY135.json",
+      "sha256": "dfca0626e6ec2e255e748ad13c259b5fe2ff5892fc883ab1eb2b381dbec4709b"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY136.json",
+      "sha256": "6e578868749c5fd28ad2f88815f9d1020b110e954af9fb6eba36668edcdf13c3"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY137.json",
+      "sha256": "f9d578b93b6edfdc84407e35e602cc7ce53c5ca481254fc34f064acfbd377f8b"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY138.json",
+      "sha256": "3773845e7a2265e74f07e96e8af82043d3cd8a6dd1da15ca54432479862a3c1e"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY139.json",
+      "sha256": "6d3cbcee5a8bff919d7de7d87e1a2654295c2102311441718e4d0929ff81b767"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY140.json",
+      "sha256": "f62fff609132975d8c5cd29d356de282f64523d49339a3edd1c19fb59986eaa6"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY141.json",
+      "sha256": "acb6b22dacb75398b9cb4d8f49988080e91c4098ffe464862687b136c69afaca"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY142.json",
+      "sha256": "921d04798a2e9dea2e3dddb33e2b8433ce9d4d4a415912b907c2c96866eb52ea"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY143.json",
+      "sha256": "8246dc79f524a0d1af094371caecd99b7a7e7fc67a92a2f042dedd4291c5f8a3"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY144.json",
+      "sha256": "1667267e685d5417cf4bfa812aadf470f2f2d83d664ffb2bdec3c8e7317ec740"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY145.json",
+      "sha256": "8447894f1dc0750c53701535f276ec76a83f193424ce808588bdf40976490353"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY146.json",
+      "sha256": "506984bb503d5337b8193b91bdab79c7ac87e1334b648ce0a23d15d6c158807c"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY147.json",
+      "sha256": "d0df66a1ea41b59ec092c90f92042d92168724f631c50c0296106126958ea439"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY148.json",
+      "sha256": "dfa49e91a65407176430238c8fc860e09415284c56c6b2724078621784e5366d"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY149.json",
+      "sha256": "3299335f3ef8c1cb0717fa56ebc9ed6729476474f93db8ad610bfe0731383a83"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY150.json",
+      "sha256": "74b83f49b398fd20f9278d6597248d2a832bf96b32322ddf4d3ee557cb4c1c58"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY151.json",
+      "sha256": "4c5be68434045d3c7bc71548a5a1e94d5c86faa2aab7f03395a82092dbe2ac58"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY152.json",
+      "sha256": "61c3af2b710916557182a77678ba261eb96ec506ca2af832642bd714e37921bc"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY153.json",
+      "sha256": "dbc4ce76d922fea65c83ab67732ec29ac8875e136a37b2cae6c68976a8d48390"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY154.json",
+      "sha256": "0cb2e390207f987ab236a443909fcefc6e0057e6e145c36b1cc21dccc2a944ba"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY155.json",
+      "sha256": "f1154ae37ccc935a97352c48619f545538757a051adb7032acfbab66967d71fb"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY156.json",
+      "sha256": "676e1acdf968a4c08aa7f62b52f4078058a1901419033b657aaada59c2514a8c"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY157.json",
+      "sha256": "5138b88b39469c4880b87d73699aa868fbd34a6f8cb1eaf543630ca426443399"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY158.json",
+      "sha256": "54b5babfdeebdf0536bd1f81bff28cd8318b5b8927873db4de3d21c5c86182a5"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY159.json",
+      "sha256": "f610ab2a6f75ecb984dee60d68d0bd47bb739eff4e29aff8964d6147b78112e1"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY160.json",
+      "sha256": "c355975c09062bf5e1f8bef87cec7186e923614cb0f3d18630b0b45b25e61b57"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY161.json",
+      "sha256": "f591f248a4819d4bee5e071d783ecf147ed351d56c956bc85affc1981d392da2"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY162.json",
+      "sha256": "411bd507332b8dd10e3885103dc6d1e070a2b25580c65a52bb3aa6d4b49c0494"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY163.json",
+      "sha256": "9367b122f6fb51a768288c615d19c5e7980548bef84521d3b8e2046a531d6eaf"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY164.json",
+      "sha256": "bcdec40feef0cc07dd9d8987cf2f828d565b8573701ca44b0fa1c73d50a90d36"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY165.json",
+      "sha256": "430c0b85e69f1c28c64cb8b67946b06e29ad038b6c237b2c9d7f4b94a2a28b2e"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY166.json",
+      "sha256": "a4704246b3a42570850fdb6372549ce071e823bf1ec9dbac3c2097a4c50d26a6"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY167.json",
+      "sha256": "7c5518582bb45973e3738d27139b318aabbdc7d9c804f137c68e0b7e3e11296f"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY168.json",
+      "sha256": "cafd1feb20f8a18b11177765696e1f532d7ad9a7e85baca81236b4ba0fe299b3"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY169.json",
+      "sha256": "06301fc7d12f8523f46430158a527b3c94a65da0ca62d2b8f2c02d511aae1544"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY170.json",
+      "sha256": "c32e465ab74732962425d16fb05960f18fed5a7a4af441568b15cdf03e3de181"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY171.json",
+      "sha256": "63eed750c57c1bd1575982a0aa2f5f25a343453be1bc1610d8a96cebfe5a1be7"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY172.json",
+      "sha256": "18a93b58311d71d44510f5adf77459e08548cc6a460274b1ef77186f6f6e0d0f"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY173.json",
+      "sha256": "054b2c53026b8c93d397969e6b65eeae692c3f5f3f03206f2540ff6693bd669f"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY174.json",
+      "sha256": "6a05ebd1d08452c1d4118306175369302a826653ceb06c2f92d7fc1e6ac2350c"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY175.json",
+      "sha256": "e59bf2e0af6257b5e39b8c81a1b3f37361e55708b39b8faa6a1f287e89fef0b6"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY176.json",
+      "sha256": "15e20ca871c08dfa4ca09e22736158975cb7f7c8d9a7d4db7cc8f5ee3499342a"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY177.json",
+      "sha256": "659d590a01f5264082a37de2cc7ed4b79cfd5a06c9a73c8ba785c637c1e43b07"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY178.json",
+      "sha256": "b01c38b6951f703d57a1a3f56db20dbb520248baefdf24595e54940cdb795eeb"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY179.json",
+      "sha256": "7b3fdc0a85779e673f427d5f358d73f822fe1c51b583b8fbcdefa6b461445ca1"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY180.json",
+      "sha256": "1208a4620c939025c595a993179f605af349a9cc2222ba4ca0b234f33beccfa2"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY181.json",
+      "sha256": "8aaac1397347441129729ecd9979c14f2e2385b9bd79da61ed73d6abf07ef9dc"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY182.json",
+      "sha256": "0be1e15512ccd0de451165d205af468ae7b23912c5f3d5be6d3614ecc7778243"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY183.json",
+      "sha256": "f1267d98ee97e46775d7f7b55260baf11377223aa19836d63a09227d06a01110"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY184.json",
+      "sha256": "835db1da6fa915a3076e237c5e930a435ceb7402cffac26472644a0a4c4c7398"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY185.json",
+      "sha256": "dacd6737ca841cd0b006c2306bee8e6d5703adfd2cf8b4bdf0b3ed57e8f9a534"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY186.json",
+      "sha256": "26036f35686824b5b9be8b8a25130f73353ada48ca19edd55370c980320a9d8a"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY187.json",
+      "sha256": "2cd889f4c6f7fed91033ee8c20929baeda0a7551e02e5a1b533aadfaf7312bd9"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY188.json",
+      "sha256": "da795e65fb2604fa01873054755fe49d9e65394d997c54a0d7b516a4af067006"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY189.json",
+      "sha256": "e06972a960f2a0221692362475d555c0c2ab5ccab1784cd90d61d5d0261b04ce"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY190.json",
+      "sha256": "68681de1c3b890e61a8401cdc7c93d1415969d7789cd7f5ce3159d5d937a8503"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY191.json",
+      "sha256": "1fb0864d7813b3f284d2e8341803f711faa2523d688ff7c52ba3e33a9bb0c949"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY192.json",
+      "sha256": "ca8f8c619954361852108f59fefaba6cb612019797f8da3551c02836414bf4c7"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY193.json",
+      "sha256": "1bc122480d2279045c6057458ef0c665fee2710dfaedee39f6f9fe03a7c41695"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY194.json",
+      "sha256": "c534121f75758f469cfa458b4176f3e2357e280d1cdf947cb85516db3664335b"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY195.json",
+      "sha256": "9ec6908158f13ef6160d7885c12415832192fc02d1b99b68516da7a25cbc5fcb"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY196.json",
+      "sha256": "a8b3131a88f0c60e84d21bca80a8a77332b57cb846153dfd164afbd6734d49d4"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY197.json",
+      "sha256": "f18aa6c199270edc3d87f13368964d9310f4df3263d6b57e64ed4fc3a6609c14"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY198.json",
+      "sha256": "222a8653f58966332a0f8241268ae8a4139713668e69b3841f8c737a1ea08237"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY199.json",
+      "sha256": "e07b5ec32a92dfa5dc73586f01a80fc33f07b19e11342d4cc4d6cb6ee60581d8"
+    },
+    {
+      "path": "results/jMolPSY/studies/jMolPSY200.json",
+      "sha256": "71cbbaac8a867d8bf11acb2ee91dd479b54f83ce3b324462dc791125767cef86"
+    },
+    {
+      "path": "src/suite_jmolpsy/stage1_wave2_fetch_live_data.py",
+      "sha256": "d6effd16b3ccf655a8dc5b0dab914acb4e2fd8a8891d88ed3eb05d6d3854eeb2"
+    },
+    {
+      "path": "src/suite_jmolpsy/stage2_run_all_100_wave2_studies.py",
+      "sha256": "1620e119199d1cd05e282f0db5032e0881980012d05ff80cb70db85d6cc4e11c"
+    }
+  ],
+  "modified_files": [
+    {
+      "path": "README.md",
+      "sha256": "78338991d95b49fb21960550272b17613e930ae83dc8df702bd062a223bba21d"
+    },
+    {
+      "path": "connections/dashboard/index.html",
+      "sha256": "026377b67989b72eb01ed56262d4c1965e9b8b4f44515ca0315b48329cf7c1a6"
+    },
+    {
+      "path": "connections/databases/build/enter_kg.graphml",
+      "sha256": "fd132fdf80c141181ddcfe0b5cc879062fb179bc49c9f08571ae1e3069da055d"
+    },
+    {
+      "path": "connections/databases/build/enter_kg.sqlite",
+      "sha256": "e36de28ff4768cdfc66312f415b9606c0b3ca021650b5a283ffcfba9e98cad35"
+    },
+    {
+      "path": "connections/knowledge/claims.jsonl",
+      "sha256": "965fe3012d01497de59682230b600c14303b19ff3caed8d93203c0e90d1dbcbb"
+    },
+    {
+      "path": "connections/knowledge/connections.jsonl",
+      "sha256": "b2418a878f1b60502318a3d1ec65f0b96bd0fc8d6b94ff3ebd893d538d0ea52b"
+    },
+    {
+      "path": "connections/knowledge/connections_summary.json",
+      "sha256": "0e60fde3c9479b8722925d2407e007de1581db34d7372974bdfc0ab0b33c2fe7"
+    },
+    {
+      "path": "connections/knowledge/entities.jsonl",
+      "sha256": "daeb7ac2ac98a74f9da384b458036df4fd0d036aea7d4c0568c787acede32bac"
+    },
+    {
+      "path": "connections/knowledge/evidence.jsonl",
+      "sha256": "ab071ca167c390f1295371af805452fbd87766ed591725fefcd610d585fb4f28"
+    },
+    {
+      "path": "connections/knowledge/graph_summary.json",
+      "sha256": "fefca3fb8cf6b66fbed0f0f1c0df16b2c4b101d0e814833abf986e8e7e8cb6b5"
+    },
+    {
+      "path": "connections/knowledge/hypotheses.jsonl",
+      "sha256": "2d6aaf0e112f8b441e3170226eb8f6ab7ed3b4a13e443c7a79c1b4557c93132e"
+    },
+    {
+      "path": "connections/knowledge/insights.jsonl",
+      "sha256": "c61bf5de63500b8ac60f08c60c5579dc639cdf8e1a4d47bf328b2077c6ea4c97"
+    },
+    {
+      "path": "connections/knowledge/kis_validation_report.json",
+      "sha256": "bc042073e6e296dd26b208bced76f7155c238c7a92ca24bdb64276c3abf4f52a"
+    },
+    {
+      "path": "connections/knowledge/memory_ledger.json",
+      "sha256": "e6c73e46d58b6c4bcdf936fc169474d1cf661874852691ace1fe97f53fd79464"
+    },
+    {
+      "path": "connections/knowledge/provenance.json",
+      "sha256": "1696b9fc8cac7df3fc89bbbd4d36799b4e12db2d3671fd5a47f7bc47bd93dd35"
+    },
+    {
+      "path": "connections/knowledge/provenance.jsonl",
+      "sha256": "8fac16b57baae4201c1aa1622d612c5edb5e889cec9715ba754f00cdfd278d85"
+    },
+    {
+      "path": "connections/knowledge/provenance/source_manifest.json",
+      "sha256": "1696b9fc8cac7df3fc89bbbd4d36799b4e12db2d3671fd5a47f7bc47bd93dd35"
+    },
+    {
+      "path": "connections/knowledge/registries/drift_audits.jsonl",
+      "sha256": "a4427605b077b4587a6cd47e8af45205fab36097b8159eb3e28a5f5b4a6c3929"
+    },
+    {
+      "path": "connections/knowledge/relationships.jsonl",
+      "sha256": "fddc49f0e6bcf8dc28bdf15fa19255882f3c16643924a4ff07d60048fd69a067"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-001.md",
+      "sha256": "12f0b5711ae7850ff8b61cc285f186b03d9f3d9c35a70718598475a38a11a5ae"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-002.md",
+      "sha256": "700f69bccf918d883cfb5de471ad5d5024e948e3ae814544a4c0721bbc18109f"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-003.md",
+      "sha256": "6d5737dc2bab142a20ff593d81efaf6f78bb899a044d1f8f327bc7836ab46c93"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-004.md",
+      "sha256": "5b21e492467e58cd02790ba7b5e03951a3d55dfa9de64e03229c6e153b95aa77"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-005.md",
+      "sha256": "fb396755bb827222588b437437d503b278035b89ddb9d24d38b798c66559a384"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-006.md",
+      "sha256": "9e63181018b0ee8fe668f876d1371aa0ec7b325df17da749ffb50bdf8a12744a"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-007.md",
+      "sha256": "4fb60581af06b5b8de29f34b54f128e543b454ce22d8315f6f19419882ac2cf6"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-008.md",
+      "sha256": "d91a760e2ae2a3562e2d795c76dea3b7bc9110cb6d269e0d08d394d714f75fb9"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-009.md",
+      "sha256": "3a1effc6ee09e99dbf1d3f5ddd9b54d25624cd5d6407ba953b66b2a248e573d4"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-010.md",
+      "sha256": "304e9efcec0aa7578539c608033e73f5fd04788cc9980755ddd54a6ccd19d4b2"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-012.md",
+      "sha256": "c0224c9ec6ccccf6b8f794508031cf625c4aa0015cba23373f69a9ae476046a5"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-014.md",
+      "sha256": "5863c2cde82564a7c6d8268bd30ac088f8d30200f87ea2066287f970bdae0fea"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-015.md",
+      "sha256": "e9a159eb52dda1ef94de94350c7d58feb22353c4907cc1e95fa814bb227e9748"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-016.md",
+      "sha256": "6eb0fb269ac9ef131082d1085ec23eb49ac075878092937d113e6eb655a344d0"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-017.md",
+      "sha256": "c29ba2afbc8ef3c82ceda3b81d33103921f0216d13282f533dd1c3f16b9121f6"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-018.md",
+      "sha256": "63c238f8b1e2a17bf19b631debec424d67145771d5878ae47b7da40d7a89a805"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-019.md",
+      "sha256": "77f9e659328e1f7b2f9d098549545b2215080d7442fe0528f4fed81544da6088"
+    },
+    {
+      "path": "connections/knowledge/scientific_bridges/BRIDGE-020.md",
+      "sha256": "af8e1be9b7d61a6e4b3f28361aa20fd65ddf041cf3607cfdb2734e3717427d3d"
+    },
+    {
+      "path": "connections/knowledge/studies.jsonl",
+      "sha256": "48d3c57e8d0eabd06c38e2ca277669a1e3aeb345aae3d24072dc1a47de7cae5f"
+    },
+    {
+      "path": "connections/llm_exports/ALL_HIGH_PRIORITY_HYPOTHESES.md",
+      "sha256": "f9c42f3e9f32f872cfd5f0c7b9e2457e9e34ce869a7e20bfa00b76d367bced9e"
+    },
+    {
+      "path": "connections/llm_exports/ALL_NEGATIVE_FINDINGS.md",
+      "sha256": "010b5c406c28360b31c9a0b3bfbfad6f1548b73d8df146a8e93918c79c0fdc6f"
+    },
+    {
+      "path": "connections/llm_exports/ALL_SCIENTIFIC_BRIDGES.md",
+      "sha256": "beea25248ce94572d0ea3e5626e96eeb0951ffb69433dc2bac7c0f5197eded3d"
+    },
+    {
+      "path": "connections/llm_exports/FULL_PROGRAMME_OVERVIEW.md",
+      "sha256": "a24643396fcd761865fee1066ec1b24ce261cec2c241dfc09dcf8c108cf25c24"
+    },
+    {
+      "path": "connections/llm_exports/genes/ABAT.md",
+      "sha256": "f26e700f5ee93062c7afbee2a611e010b47806dd3f845cb0058722e784a3a835"
+    },
+    {
+      "path": "connections/llm_exports/genes/ATP2A2.md",
+      "sha256": "0cca447827173ffd5e8338b50c8fc904427065ae4b840cfe049efc26c04f21d5"
+    },
+    {
+      "path": "connections/llm_exports/genes/BARD1.md",
+      "sha256": "0f926d4d507677852f3cb3d90982f4c26e9191364c243e83bf7252529a67191d"
+    },
+    {
+      "path": "connections/llm_exports/genes/BRCA1.md",
+      "sha256": "db9398d2650aa9c1d1b9e0d21c900cca16bdfa113160b14efeba729bacd6aa7d"
+    },
+    {
+      "path": "connections/llm_exports/genes/CCDC71L.md",
+      "sha256": "4bde43e12e5db455b708004a7c7f3dfa1710e83fdf3021947b8b5f9bf09ac24b"
+    },
+    {
+      "path": "connections/llm_exports/genes/CD40.md",
+      "sha256": "dfc541c4c9682841e23451e374a1e6138c74cbbb146181c349c708b9f36f0f19"
+    },
+    {
+      "path": "connections/llm_exports/genes/EIF5A.md",
+      "sha256": "875600bd8ca2011b13071bda6262e8b2709deb795011e726ed933e087e9c46ff"
+    },
+    {
+      "path": "connections/llm_exports/genes/FOXRED2.md",
+      "sha256": "5092689d9e5997f57bd64578dfb5f0501061f3f9b302a8e8555851ec95b93885"
+    },
+    {
+      "path": "connections/llm_exports/genes/GLP1R.md",
+      "sha256": "c140a3c613d02787464a3d22a926f5ff55303fd0b43b71aa8b735d74e2a3e079"
+    },
+    {
+      "path": "connections/llm_exports/genes/HDAC1.md",
+      "sha256": "d632d00f1b3d7348816007a2ec7d65c49052e6c373f0820e96f4f5d141497439"
+    },
+    {
+      "path": "connections/llm_exports/genes/LMNA.md",
+      "sha256": "5a7aeab2741b1c5bcdc3943770ffcac5f7a97a427e5ecc3b86fc698a440e4e8b"
+    },
+    {
+      "path": "connections/llm_exports/genes/NAMPT.md",
+      "sha256": "7a9ee1e47dbdc509f77503d3dad2a313ae344c9503a23773cc8653b9289b84ec"
+    },
+    {
+      "path": "connections/llm_exports/genes/NFKB1.md",
+      "sha256": "bb71bdbbc3074a6f32448aab932478c3e3b56ff7fc0f6d45f42614662323de35"
+    },
+    {
+      "path": "connections/llm_exports/genes/ODC1.md",
+      "sha256": "a4cb5d84870103955b0a3bd2647a0e9db66ab6bf16bd0d1e69d8f2efc09b3e0a"
+    },
+    {
+      "path": "connections/llm_exports/genes/ORAI1.md",
+      "sha256": "b888025345ce9e219fdcd00303e05dcf229f7ee56d855c692e9eb3354a73810f"
+    },
+    {
+      "path": "connections/llm_exports/genes/PDCD1.md",
+      "sha256": "1e828c12ef7a0b0bc980a81be77a9ccdc24891e16da75f332e8417b7b19b4883"
+    },
+    {
+      "path": "connections/llm_exports/genes/SARM1.md",
+      "sha256": "7c50317824b38a72de86d08a8b3e7be2891153b2f4786b8798fdad04025b2914"
+    },
+    {
+      "path": "connections/llm_exports/genes/SIRT5.md",
+      "sha256": "0c73944f602b4144977fcde63a21d7514a77948bf0a845568d0e266d1f128ab4"
+    },
+    {
+      "path": "connections/llm_exports/genes/SLC7A11.md",
+      "sha256": "f5b9f0d02438263f03ac55a3a4487b73b6d2423be7a5719cbc223e6579f01961"
+    },
+    {
+      "path": "connections/llm_exports/genes/SRL.md",
+      "sha256": "c0d11cb83c712f0df1a2d41543ea0efb64b94284a45c4a453d98f4266bbad0bd"
+    },
+    {
+      "path": "connections/llm_exports/json/programme_context_bundle.json",
+      "sha256": "1df4f37df6ac070cc9a39f5a64cc59061edf76952cec981325b9ac76023934b2"
+    },
+    {
+      "path": "connections/llm_exports/pathways/CALCIUM_HANDLING.md",
+      "sha256": "5e46ea2b60763da10af8f3f1466b7c289d33864aeedd1703e3086d2c062672ea"
+    },
+    {
+      "path": "connections/llm_exports/pathways/CCT_TRIC.md",
+      "sha256": "247140efdad098e57fa9aa0abc64fbeea59a10226b95506571cb7a9bb9f3e477"
+    },
+    {
+      "path": "connections/llm_exports/pathways/DNA_REPAIR.md",
+      "sha256": "99a873274e6cddffaac06f4591ff27f563ceb5bc5246b68e0ba3f6e0ab052bec"
+    },
+    {
+      "path": "connections/llm_exports/pathways/GLUTAMATE_CYCLE.md",
+      "sha256": "b8e5998ff31effa29171355908b11f71696f1b2f78b71c9545fd6ace715b7a7f"
+    },
+    {
+      "path": "connections/llm_exports/pathways/NEUROSTEROID_WITHDRAWAL.md",
+      "sha256": "d6a46c97c3b19841fb87ebd5acde94a6ff133acb7fe0ccc27864ad37409ced01"
+    },
+    {
+      "path": "connections/llm_exports/pathways/NUCLEAR_PORE.md",
+      "sha256": "718503afb5ab9b1e90b52a78d4281c4eed1d6af6aa71e4f884e6e6e76456501c"
+    },
+    {
+      "path": "connections/llm_exports/pathways/SENESCENCE.md",
+      "sha256": "4a9ce58cb60c48c8b443b3ac7aa937ada51263adbdb98783f8acaa61eaff0156"
+    },
+    {
+      "path": "connections/llm_exports/pathways/TPE_OLD.md",
+      "sha256": "a433159ed746a4cbf8e60c39cfc1d518dd7fd507726c5aa49b93d968eedb1348"
+    },
+    {
+      "path": "connections/manifests/SHA256_MANIFEST.json",
+      "sha256": "252d672497480417cbfbaa83eb5cb25395b43cfb5ef72a0e8fe26ef39dac2731"
+    },
+    {
+      "path": "connections/reports/CONNECTIONS_INDEX.md",
+      "sha256": "34da183d56140580bebbe74bdea5502c53919d7ce0fbecad3b9bcb0b8bb82635"
+    },
+    {
+      "path": "connections/reports/KNOWLEDGE_GRAPH_SUMMARY.md",
+      "sha256": "55604c3e97601db3312c868183dd2873da3773ce303cd18c76f18975b9a7d60e"
+    },
+    {
+      "path": "connections/reports/MASTER_SYNTHESIS.md",
+      "sha256": "ed5d1d3c0980545587a089577470a1de1060b3e0fcf41f78d4380061ee746d8f"
+    },
+    {
+      "path": "connections/reports/NOVEL_INSIGHTS.md",
+      "sha256": "4491972db81e61085936b9bc9e8cf568c55a4f22efcc4914c1214dc7cb3df8d6"
+    },
+    {
+      "path": "connections/reports/RESEARCH_PRIORITIES.md",
+      "sha256": "90e1820ac75f2e6f55e9979386528ca71a97ae7950ca9c87dfd26cdb578de985"
+    },
+    {
+      "path": "connections/reports/genes/ATP2A2.md",
+      "sha256": "eb0bd2988329fcba7cfcb57955ee2ffb4c1be131d1a8c1d1d3e3aca7104c514d"
+    },
+    {
+      "path": "connections/reports/genes/BARD1.md",
+      "sha256": "4c2110a2a0815a34500d16c3faeee4e1b45d5a9f12f3e7ca3ea60ec3d844c5d0"
+    },
+    {
+      "path": "connections/reports/genes/BRCA1.md",
+      "sha256": "e3b012457762ac098b81b619af4dbc04772922410166c95f53e283df510b7f37"
+    },
+    {
+      "path": "connections/reports/genes/CD40.md",
+      "sha256": "2be5032e6fcfecdc9462e7c896de21de613edd1e78f69455041ca0df5f7fc679"
+    },
+    {
+      "path": "connections/reports/genes/EIF5A.md",
+      "sha256": "c2a47dff386b17492c982e95892ee2eb63013eba35e51ac9a33fcafe9e0908ec"
+    },
+    {
+      "path": "connections/reports/genes/GLP1R.md",
+      "sha256": "3c758572eec6148bb411a7e1403172985d8b8bff404964654fda055c29374412"
+    },
+    {
+      "path": "connections/reports/genes/HDAC1.md",
+      "sha256": "4f1cc5823abbedea1e901dbfc58aba31996256ded2210383fb4b831d03dfaa02"
+    },
+    {
+      "path": "connections/reports/genes/LMNA.md",
+      "sha256": "d3697236cb8de9bd4751d27467df94a43c4737bc6a5cb39c94650502829b588f"
+    },
+    {
+      "path": "connections/reports/genes/NAMPT.md",
+      "sha256": "b9325d42f76c606458b05cd2abfa9eff33c8d09ef955e1b9eaf95e3ca0854396"
+    },
+    {
+      "path": "connections/reports/genes/ODC1.md",
+      "sha256": "2e32a246750c1adee487a2eea0c67b41f89921523a3d513afcd295d47078e51e"
+    },
+    {
+      "path": "connections/reports/genes/ORAI1.md",
+      "sha256": "1550926b1fc8185034a88aef6a275a0439e03e8003137c5894d469f73c9d9d82"
+    },
+    {
+      "path": "connections/reports/genes/SARM1.md",
+      "sha256": "09171ec4aa21e78d01acec088bd8d25b17c837b2d6e98e9f218c719f1b24718b"
+    },
+    {
+      "path": "connections/reports/genes/SIRT5.md",
+      "sha256": "0a177da628ed131e1e3392c1eb4d7deb3db7512af453d57d8e9a7c8193042b11"
+    },
+    {
+      "path": "connections/reports/genes/SLC7A11.md",
+      "sha256": "c95fb73cb0942b55cae9eb0c4842cdc8de78f18a6f3d852fefe6b4907765a74c"
+    },
+    {
+      "path": "connections/reports/genes/SRL.md",
+      "sha256": "429da5fa389135d72befb1506def6256b8563a529c87fb9970ea9156fd40b269"
+    },
+    {
+      "path": "connections/reports/pathways/CALCIUM_HANDLING.md",
+      "sha256": "dfacb24498db3a0eb71e303149bdebb3bff010e1234639dd63a7eb4aa5ca2d06"
+    },
+    {
+      "path": "connections/reports/pathways/CCT_TRIC.md",
+      "sha256": "3b2655cc7fcb598dd925eff98070c1e1bdd8a058345f3925ce388301863f26ef"
+    },
+    {
+      "path": "connections/reports/pathways/DNA_REPAIR.md",
+      "sha256": "1b9c2a9bf91d1014a9a772f584b13d171d45359c173ef804eae432a4c064454f"
+    },
+    {
+      "path": "connections/reports/pathways/SENESCENCE.md",
+      "sha256": "4a6215477401a0ba6b6ebf7b06dcd8ba7e1a65788349336d95a89e5494d62bf3"
+    },
+    {
+      "path": "connections/reports/pathways/TPE_OLD.md",
+      "sha256": "e759dc38f107e2c90d993ba83c53e00cd04e0b45b1ccc34ddee01a7380d5c253"
+    },
+    {
+      "path": "connections/research/EXECUTIVE_RESEARCH_AGENDA.md",
+      "sha256": "f2e2bd845ba11f824ce292f881d63b0821d296c1cf80b509b186c63085a9d5c7"
+    },
+    {
+      "path": "integration/enter_ec.lock.json",
+      "sha256": "4823bc71bf661076b1cff3dc96b27c97f8864520de1fa363fe79edbf0a37ae23"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "1f731681ec6df672d6a3ab595b8d22fe587798e114f525da5d0f177c4bacc576"
+    },
+    {
+      "path": "results/grader/GRADING_MASTER_REPORT.md",
+      "sha256": "baef387c18eca9b4d232097aaa130aa6b735c5c840f4832b0f5844e33ae22193"
+    },
+    {
+      "path": "results/grader/SHA256_MANIFEST.json",
+      "sha256": "0f436971d110c56aa3149aebf88b6ef0951c307d49f9dacc2a653b8ede5e4876"
+    },
+    {
+      "path": "results/grader/atlas_v9_target_grades_29.json",
+      "sha256": "8dd9d59e36592967e85c46668ebf2a5905c07a8d439525e56a061fbd8968e506"
+    },
+    {
+      "path": "results/grader/conjecture_hypothesis_grades_342.json",
+      "sha256": "dc8bb917a77ae5dcadd461ff689a5f1c86459eae5549b794663f4ea54712d693"
+    },
+    {
+      "path": "results/grader/legacy_drift_audit.csv",
+      "sha256": "be05102882ba9b567d6f7a0672ebf5594e2021ed6610d19b46b6ffa5c3e89d33"
+    },
+    {
+      "path": "results/grader/legacy_drift_audit.json",
+      "sha256": "e7a774b7933f4c5b9a0380ad12db19742877c528efb8f1bfd7e1ba377846e965"
+    },
+    {
+      "path": "results/grader/new_suites_1482_findings.json",
+      "sha256": "d74fcdac45245979294fd5cd29bbd1566e2f68fbfda202e8af44dcc73d89b0f6"
+    },
+    {
+      "path": "results/jMolPSY/ENTER_SHA256_MANIFEST.json",
+      "sha256": "7cb43a2793e8da67a19b5ebb79fefe6f0126fa287770f1d8ec4e4c0eb301f218"
+    },
+    {
+      "path": "results/jMolPSY/MANIFEST_SHA256.json",
+      "sha256": "7cb43a2793e8da67a19b5ebb79fefe6f0126fa287770f1d8ec4e4c0eb301f218"
+    },
+    {
+      "path": "results/jMolPSY/SHA256_MANIFEST.json",
+      "sha256": "7cb43a2793e8da67a19b5ebb79fefe6f0126fa287770f1d8ec4e4c0eb301f218"
+    },
+    {
+      "path": "results/jMolPSY/jMolPSY_SHA256_MANIFEST.json",
+      "sha256": "7cb43a2793e8da67a19b5ebb79fefe6f0126fa287770f1d8ec4e4c0eb301f218"
+    },
+    {
+      "path": "results/jMolPSY/jMolPSY_enter_connections_claims.jsonl",
+      "sha256": "0867a23cbca5034b699c4473f6066b1eee97ee6ea0a2284c366ef52e06312a95"
+    },
+    {
+      "path": "src/enter_conjectures/__init__.py",
+      "sha256": "1f5bcf307ea6ade013db6fe252bad2c89a3ec4b6158a8d214fd6607471fa9d69"
+    },
+    {
+      "path": "src/enter_conjectures_grader/__init__.py",
+      "sha256": "842cef065fd3f83f2440aa67932a777a136e641df6c15e5fefef59e042b314ac"
+    },
+    {
+      "path": "src/enter_conjectures_grader/atlas_adjudicator.py",
+      "sha256": "0686ecb520af19b38fb5ca7fdb843e53b3e718a0ff279140ed1ded55e127f9a9"
+    },
+    {
+      "path": "src/enter_conjectures_grader/extractors.py",
+      "sha256": "7914e4576d2cd1851624610786bb8f48ae2bd9f51d483118d1f588d4d8326f7e"
+    },
+    {
+      "path": "tests/CONN08_CONN15/test_conn08_conn15_suites.py",
+      "sha256": "6a698821b025de36ae70c4d67c2c49934811c252f1bccdb1acbe8ab1c47ecb9a"
+    },
+    {
+      "path": "tests/CONN16_CONN23/test_conn16_conn23_suites.py",
+      "sha256": "f81159226461553d2bd5b6eb78df52213a0871a8722c0732ba0e45e2c5d79a72"
+    },
+    {
+      "path": "tests/CONN24_CONN31/test_conn24_conn31_suites.py",
+      "sha256": "0919930c7821b8380f5d41313e6a871aa973d2a57e7ab5a892060b62ff6fc1ec"
+    },
+    {
+      "path": "tests/EMOL01/test_emol01_suite.py",
+      "sha256": "14a4c3e5f6dd1490d36896f9de052c1e2d5991b6dd014cbe6dd6994d664aa1d0"
+    },
+    {
+      "path": "tests/EMOL02/test_emol02_suite.py",
+      "sha256": "3b82006c1cc26e983e9904ea27df8be488db7b4e3403e03b6619c1d9a63a3c8d"
+    },
+    {
+      "path": "tests/EMOL03/test_emol03_suite.py",
+      "sha256": "e53535cb77843a5af9e1c993ecf0e6974c720ddf330b22cd779a4fd0348838b8"
+    },
+    {
+      "path": "tests/EMOL04/test_emol04_suite.py",
+      "sha256": "e036eeb206b32fcd1f106a60248bb6bd0632227a16a58e1caf7aac734c7374b1"
+    },
+    {
+      "path": "tests/EMOL05/test_emol05_suite.py",
+      "sha256": "2bc0b008beca66803c76d35c8d210863a99b7475b5bded85d8506b46042ca812"
+    },
+    {
+      "path": "tests/EMOL06/test_emol06_suite.py",
+      "sha256": "cd7686aa2d39056c64f7301e645a56e5250d0583063919acd4eff1300cbf9378"
+    },
+    {
+      "path": "tests/EMOL07/test_emol07_suite.py",
+      "sha256": "69dda1db1bbba1563175908c0e2e6229f6335e8bc027a39a0ecf5ca678bf1ea3"
+    },
+    {
+      "path": "tests/EMOL08/test_emol08_suite.py",
+      "sha256": "7fd20dba952b39c6b5d4ed6e33df5450adb94321bc1779d63dc98018bfd98ab8"
+    },
+    {
+      "path": "tests/EMOL09/test_emol09_suite.py",
+      "sha256": "c8acafa8e9071cd2ace7c3aedee7f21bed42aef78525a3e134fc79c02a40eec9"
+    },
+    {
+      "path": "tests/EMOL10/test_emol10_suite.py",
+      "sha256": "2ace8cfe053cb44014cb1d577539f8efddb058d5ad799391cb44af8c270b01d0"
+    },
+    {
+      "path": "tests/EMOL11/test_emol11_suite.py",
+      "sha256": "50540567d9edbb19adf4be7bc2c38584f413f1c9b1f71cf971a2dbda9ac90ea3"
+    },
+    {
+      "path": "tests/jMolPSY/test_jmolpsy_suite.py",
+      "sha256": "69aeefae5144d5bdb86b94af13bec0336662a43c6afcd0802c37535956c31817"
+    },
+    {
+      "path": "tests/rDrugN/test_rdrugn_w4_suite.py",
+      "sha256": "0755a9420e34a91fc96e3011f3a586daaf5cdb4e514a7c740e7c7e0ba7465466"
+    },
+    {
+      "path": "tests/rNutr/test_rnutr_w2_w3_w4_unified_401_suite.py",
+      "sha256": "09341e56843daa88b698bc176e0f2d5ebf63559f3fb4967ef79208bfc1d4e997"
+    },
+    {
+      "path": "tests/rOnc/test_ronc_w3_w4_w5_unified_101_suite.py",
+      "sha256": "ee0edc58ffa644e741e7c0f0ff53adecc8af62f803110cf639390b5c34cd8551"
+    }
+  ],
+  "deleted_files": []
+}

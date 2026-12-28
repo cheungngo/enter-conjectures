@@ -1,7 +1,7 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene NUP153 converges across 11 suites (14 studies)
+# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene NUP153 converges across 11 suites (16 studies)
 
 - **Source Connection:** `CONN-00042` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.27` | **Priority Score:** `78.25`
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.33` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
@@ -17,9 +17,9 @@ Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE
 - `CONN24vB` (CONN24)
 - `CONN24vF` (CONN24)
 - `jMolPSY082` (jMolPSY)
+- `jMolPSY121` (jMolPSY)
+- `jMolPSY178` (jMolPSY)
 - `jMolPSY225` (jMolPSY)
-- `rBH058` (rBH)
-- `rDrugN049` (rDrugN)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)
