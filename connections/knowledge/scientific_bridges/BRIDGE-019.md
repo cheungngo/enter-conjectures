@@ -1,24 +1,25 @@
-# BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target LAG3 (tier UNKNOWN) triangulated across 11 studies
+# BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target LMNB1 (tier UNKNOWN) triangulated across 13 studies
 
-- **Source Connection:** `CONN-00651` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.58` | **Priority Score:** `79.55`
+- **Source Connection:** `CONN-00670` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.38` | **Priority Score:** `79.55`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:LAG3 across 5 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:LMNB1 across 7 suites.
 
 ## Supporting Studies
-- `108IvN` (108I)
+- `ASD054` (ASD)
 - `ATLAS_V9` (UNKNOWN)
-- `jnpjPONCO037` (jnpjPONCO)
-- `jnpjPONCO113` (jnpjPONCO)
-- `jnpjPONCO216` (jnpjPONCO)
-- `jnpjPONCO245` (jnpjPONCO)
-- `jnpjPONCO247` (jnpjPONCO)
-- `jnpjPONCO249` (jnpjPONCO)
-- `jnpjPONCO402` (jnpjPONCO)
-- `jnpjSCHZ047` (jnpjSCHZ)
-- `rOnc085` (rOnc)
+- `jMolPSY081` (jMolPSY)
+- `jTranslPSY051` (jTranslPSY)
+- `jTranslPSY454` (jTranslPSY)
+- `jnpjPONCO129` (jnpjPONCO)
+- `jnpjSCHZ048` (jnpjSCHZ)
+- `jnpjSCHZ156` (jnpjSCHZ)
+- `jnpjSCHZ167` (jnpjSCHZ)
+- `jnpjSCHZ248` (jnpjSCHZ)
+- `jnpjSCHZ282` (jnpjSCHZ)
+- `jnpjSCHZ287` (jnpjSCHZ)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

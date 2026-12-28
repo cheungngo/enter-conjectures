@@ -1,24 +1,25 @@
-# BRIDGE-013: Data-Driven Bridge (LINK-01): Shared gene LMNB1 converges across 6 suites (11 studies)
+# BRIDGE-013: Data-Driven Bridge (LINK-01): Shared gene B2M converges across 7 suites (18 studies)
 
-- **Source Connection:** `CONN-00038` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.65` | **Priority Score:** `73.75`
+- **Source Connection:** `CONN-00006` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.5` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:LMNB1 across 6 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:B2M across 7 suites.
 
 ## Supporting Studies
-- `ASD054` (ASD)
-- `ATLAS_V9` (UNKNOWN)
-- `jMolPSY081` (jMolPSY)
-- `jnpjPONCO129` (jnpjPONCO)
-- `jnpjSCHZ048` (jnpjSCHZ)
-- `jnpjSCHZ156` (jnpjSCHZ)
-- `jnpjSCHZ167` (jnpjSCHZ)
-- `jnpjSCHZ248` (jnpjSCHZ)
-- `jnpjSCHZ282` (jnpjSCHZ)
-- `jnpjSCHZ287` (jnpjSCHZ)
-- `rSup013` (rSup)
+- `109AvN` (109A)
+- `109BvF` (109B)
+- `ASD064` (ASD)
+- `jMolPSY487` (jMolPSY)
+- `jnpjPONCO012` (jnpjPONCO)
+- `jnpjPONCO035` (jnpjPONCO)
+- `jnpjPONCO036` (jnpjPONCO)
+- `jnpjPONCO060` (jnpjPONCO)
+- `jnpjPONCO104` (jnpjPONCO)
+- `jnpjPONCO173` (jnpjPONCO)
+- `jnpjPONCO213` (jnpjPONCO)
+- `jnpjPONCO218` (jnpjPONCO)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

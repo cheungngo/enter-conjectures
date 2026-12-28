@@ -1,7 +1,7 @@
 # GENE Dossier: LMNA
 
 - **Canonical ID:** `GENE:LMNA`
-- **Studies:** 55 | **Suites:** 23
+- **Studies:** 62 | **Suites:** 24
 
 ## Linked Atomic Claims
 - `CLM-108IvC-000` (`108IvC` / `108I`): REPORTS_PRIMARY_FINDING `{'summary': 'LMNA/NUP/SRL Isoform Splicing & GTEx v8 Leafcutter sQTL Colocalization Registry — SRL_ISOFORM_TOST_EQUIVALENT_NULL_SQTL_URLS_VERIFIED', 'title': 'LMNA/NUP/SRL Isoform Splicing & GTEx v8 Leafcutter sQTL Colocalization Registry'}`

@@ -1,5 +1,5 @@
 # Pathway Context Pack: NEUROSTEROID_WITHDRAWAL (`PATHWAY:NEUROSTEROID_WITHDRAWAL`)
-- Studies: 7 | Suites: 5
+- Studies: 8 | Suites: 6
 
 ## Claims
 - `CLM-107BvM-000` (107BvM/107B): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (107B-R2, ENTER-SIS 4.4, exec=A+, finding_grade=B, outcome=PARTIALLY_SUPPORTED)', 'title': 'Cross-Species Neurosteroid Withdrawal Model Transcriptomics'}`
@@ -10,6 +10,8 @@
 - `CLM-jMolPSY045-001` (jMolPSY045/jMolPSY): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jMolPSY045', 'summary': 'SUPPORTED_PHARMACOLOGICAL_TRANSLATION: Neurosteroid Withdrawal (GABRD/SRD5A1) & Brexanolone/Zuranolone Pharmacology & FAERS (BRIDGE-005)'}`
 - `CLM-jMolPSY154-000` (jMolPSY154/jMolPSY): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_MULTI_EVIDENCE_CONVERGENT: `TENS-0037` Neurosteroid Biosynthesis & `GABRA4`/`GABRD` Extrasynaptic Withdrawal Axis (`TENS-0037` (`NEUROSTEROID_WITHDRAWAL` `107BvM` vs. refuted), `jMolPSY041`–`050`.)', 'title': '`TENS-0037` Neurosteroid Biosynthesis & `GABRA4`/`GABRD` Extrasynaptic Withdrawal Axis'}`
 - `CLM-jMolPSY154-001` (jMolPSY154/jMolPSY): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jMolPSY154', 'summary': 'SUPPORTED_MULTI_EVIDENCE_CONVERGENT: `TENS-0037` Neurosteroid Biosynthesis & `GABRA4`/`GABRD` Extrasynaptic Withdrawal Axis (`TENS-0037` (`NEUROSTEROID_WITHDRAWAL` `107BvM` vs. refuted), `jMolPSY041`–`050`.)'}`
+- `CLM-jTranslPSY045-000` (jTranslPSY045/jTranslPSY): REPORTS_PRIMARY_FINDING `{'summary': 'Neurosteroid Withdrawal (`ALLOPREGNANOLONE` / `GABRD` / `SRD5A1`) & Circadian-Postpartum Vulnerability (W1; CONVERGENT_MULTI_OMIC_BRAIN_SUPPORT; 11/11 enter-genomics R3)', 'title': 'Neurosteroid Withdrawal (`ALLOPREGNANOLONE` / `GABRD` / `SRD5A1`) & Circadian-Postpartum Vulnerability'}`
+- `CLM-jTranslPSY045-001` (jTranslPSY045/jTranslPSY): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jTranslPSY045', 'summary': 'Neurosteroid Withdrawal (`ALLOPREGNANOLONE` / `GABRD` / `SRD5A1`) & Circadian-Postpartum Vulnerability (W1; CONVERGENT_MULTI_OMIC_BRAIN_SUPPORT; 11/11 enter-genomics R3)'}`
 - `CLM-rBH038-000` (rBH038/rBH): REPORTS_PRIMARY_FINDING `{'summary': 'UPGRADED W3-R2: Across 2,500 paged FAERS reports (500/drug), Finasteride True-PS neuropsychiatric ROR vs Tamsulosin reaches 16.04x (39.0% vs 3.1%, Fisher p=1e-08) and sexual ROR=20.223x (vs Dutasteride 0.72% neuropsych!) [R3 Upgrade: MAGE 26-pop transport r=No', 'title': 'Post-Finasteride Syndrome (PFS), PSSD & PATHWAY:NEUROSTEROID_WITHDRAWAL (SRD5A1/2/3-ABAT-HDAC1 Epigenetic Persistence)'}`
 - `CLM-rBH038-001` (rBH038/rBH): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rBH038', 'summary': 'UPGRADED W3-R2: Across 2,500 paged FAERS reports (500/drug), Finasteride True-PS neuropsychiatric ROR vs Tamsulosin reaches 16.04x (39.0% vs 3.1%, Fisher p=1e-08) and sexual ROR=20.223x (vs Dutasteride 0.72% neuropsych!)'}`
 - `CLM-rHerbs053-000` (rHerbs053/rHerbs): REPORTS_PRIMARY_FINDING `{'summary': 'Lavender & Vitex in PMDD: Pituitary DRD2/Prolactin x Neurosteroid Withdrawal Axis — p=0.952, BH q=1.0, bot_MISS=0', 'title': 'Lavender & Vitex in PMDD: Pituitary DRD2/Prolactin x Neurosteroid Withdrawal Axis'}`

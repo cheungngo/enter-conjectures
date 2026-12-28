@@ -1,24 +1,18 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for LMNB1
+# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 4 suites (5 studies)
 
-- **Source Connection:** `CONN-00683` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.65` | **Priority Score:** `74.45`
+- **Source Connection:** `CONN-00059` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `75.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:LMNB1 across 6 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SYN1 across 4 suites.
 
 ## Supporting Studies
-- `ASD054` (ASD)
-- `ATLAS_V9` (UNKNOWN)
-- `jMolPSY081` (jMolPSY)
-- `jnpjPONCO129` (jnpjPONCO)
-- `jnpjSCHZ048` (jnpjSCHZ)
-- `jnpjSCHZ156` (jnpjSCHZ)
-- `jnpjSCHZ167` (jnpjSCHZ)
-- `jnpjSCHZ248` (jnpjSCHZ)
-- `jnpjSCHZ282` (jnpjSCHZ)
-- `jnpjSCHZ287` (jnpjSCHZ)
-- `rSup013` (rSup)
+- `104AvA` (104A)
+- `ASD439` (ASD)
+- `jMolPSY036` (jMolPSY)
+- `jMolPSY307` (jMolPSY)
+- `jTranslPSY160` (jTranslPSY)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

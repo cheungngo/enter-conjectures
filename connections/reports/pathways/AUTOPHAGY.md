@@ -1,7 +1,7 @@
 # PATHWAY Dossier: AUTOPHAGY
 
 - **Canonical ID:** `PATHWAY:AUTOPHAGY`
-- **Studies:** 22 | **Suites:** 13
+- **Studies:** 28 | **Suites:** 14
 
 ## Linked Atomic Claims
 - `CLM-084CvN-000` (`084CvN` / `084C`): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)', 'title': 'Polyamine/Hypusination (M13), Autophagy (M14) & Senescence vs Quiescence'}`
@@ -22,5 +22,5 @@
 - `CLM-jMolPSY057-001` (`jMolPSY057` / `jMolPSY`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jMolPSY057', 'summary': 'SUPPORTED_MULTIOMIC_CONVERGENCE: BECN1 Autophagy & Postsynaptic Proteostasis Across ASD, Fragile X & SCZ (BRIDGE-006)'}`
 - `CLM-jMolPSY245-000` (`jMolPSY245` / `jMolPSY`): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_MULTI_EVIDENCE_CONVERGENT: Ubiquitin–Proteasome System (`PSMB5`/`UCHL1`/`STUB1`/`BAG3`/`VCP`) vs. Autophagy Partitioning in Brain Ageing (`BRIDGE-006`, `TENS-0034` (`CCT_TRIC`), `086`.)', 'title': 'Ubiquitin–Proteasome System (`PSMB5`/`UCHL1`/`STUB1`/`BAG3`/`VCP`) vs. Autophagy Partitioning in Brain Ageing'}`
 - `CLM-jMolPSY245-001` (`jMolPSY245` / `jMolPSY`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jMolPSY245', 'summary': 'SUPPORTED_MULTI_EVIDENCE_CONVERGENT: Ubiquitin–Proteasome System (`PSMB5`/`UCHL1`/`STUB1`/`BAG3`/`VCP`) vs. Autophagy Partitioning in Brain Ageing (`BRIDGE-006`, `TENS-0034` (`CCT_TRIC`), `086`.)'}`
-- `CLM-jnpjPONCO072-000` (`jnpjPONCO072` / `jnpjPONCO`): REPORTS_PRIMARY_FINDING `{'summary': 'C9orf72-NBR1 Autophagy-Lysosomal Myeloid Axis (BRIDGE-019, TENS-0009) in PDAC/LUAD/SKCM — C9orf72-NBR1 (n=1130): r_raw=0.04 -> r_part=0.0661 (p=2.63e-02, atten=-0.6527).', 'title': 'C9orf72-NBR1 Autophagy-Lysosomal Myeloid Axis (BRIDGE-019, TENS-0009) in PDAC/LUAD/SKCM'}`
-- `CLM-jnpjPONCO072-001` (`jnpjPONCO072` / `jnpjPONCO`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jnpjPONCO072', 'summary': 'C9orf72-NBR1 Autophagy-Lysosomal Myeloid Axis (BRIDGE-019, TENS-0009) in PDAC/LUAD/SKCM — C9orf72-NBR1 (n=1130): r_raw=0.04 -> r_part=0.0661 (p=2.63e-02, atten=-0.6527).'}`
+- `CLM-jTranslPSY098-000` (`jTranslPSY098` / `jTranslPSY`): REPORTS_PRIMARY_FINDING `{'summary': 'Autophagy & Lysosomal Flux (`NBR1`, `MAP1LC3B`, `BECN1`, `TFEB`, `CTSD`) Across Mood Disorders, Psychosis, and Neurodegeneration (W1; SUPPORTED_MULTI_EVIDENCE; 11/11 enter-genomics R3)', 'title': 'Autophagy & Lysosomal Flux (`NBR1`, `MAP1LC3B`, `BECN1`, `TFEB`, `CTSD`) Across Mood Disorders, Psychosis, and Neurodegeneration'}`
+- `CLM-jTranslPSY098-001` (`jTranslPSY098` / `jTranslPSY`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jTranslPSY098', 'summary': 'Autophagy & Lysosomal Flux (`NBR1`, `MAP1LC3B`, `BECN1`, `TFEB`, `CTSD`) Across Mood Disorders, Psychosis, and Neurodegeneration (W1; SUPPORTED_MULTI_EVIDENCE; 11/11 enter-genomics R3)'}`

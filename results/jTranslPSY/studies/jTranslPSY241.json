@@ -1,0 +1,126 @@
+{
+  "study_id": "jTranslPSY241",
+  "plan_id": "EC-W3-041",
+  "wave": "W3",
+  "track_id": "T25",
+  "suite": "jTranslPSY",
+  "version": "5.3.0",
+  "title": "mRNA-to-Protein Discordance Audit (`GTEx` RNA vs. `Human Protein Atlas` & `PRIDE` Brain Proteomes) Across `29` Atlas v9 Targets",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.7,
+  "finding_tier": "A+",
+  "prior_r2_tier": "A",
+  "outcome_label": "CONVERGENT_MULTI_OMIC_BRAIN_SUPPORT",
+  "priority_score": 93.25,
+  "genes_evaluated": [
+    "LMNA",
+    "MBP",
+    "NDUFS1",
+    "PLP1"
+  ],
+  "drugs_evaluated": [],
+  "enter_conjectures_v139_alignment": {
+    "atlas_version": "139.0.0 (Molecular Resilience Atlas 81.0)",
+    "matched_bridges": [],
+    "matched_hypotheses": [
+      "HYP-EC-0041",
+      "HYP-EC-0043",
+      "HYP-EC-0047",
+      "HYP-EC-0052"
+    ],
+    "preserved_kis20_contradictions": [
+      {
+        "gene": "LMNA",
+        "tension_id": "TENS-0023",
+        "kis20_epistemic_axis": "CONFOUNDER_OR_COMPARTMENT_ATTENUATION",
+        "classification": "CONTEXT_DEPENDENCE"
+      },
+      {
+        "gene": "NDUFS1",
+        "tension_id": "TENS-0026",
+        "kis20_epistemic_axis": "CONFOUNDER_OR_COMPARTMENT_ATTENUATION",
+        "classification": "CONTEXT_DEPENDENCE"
+      }
+    ],
+    "automatic_contradiction_resolution": false
+  },
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "enter_mol_v090_methods": [
+    "hedges_g_independent",
+    "cliffs_delta",
+    "tost_paired_equivalence",
+    "benjamini_hochberg_fdr",
+    "wilson_proportion_interval",
+    "finite_sample_conformal_quantile"
+  ],
+  "metrics": {
+    "mean_opentargets_top_score": 0.7289,
+    "mean_gtex_tau_specificity": 0.4804,
+    "mean_ba9_cortex_abs_z": 1.1685,
+    "mean_brain10_meta_mag_z": 2.6368,
+    "brain_vs_blood_tost_equivalent": false,
+    "is_explicit_firewall_design": false,
+    "bot_miss_count": 0,
+    "bot_miss_tokens": []
+  },
+  "enter_genomics_all500_r3_audits": {
+    "enter_cell_gene_universe_coverage": 1.0,
+    "enter_cell_paired_cns_vs_periph_diff": "bot_MISS[PDC_NA]",
+    "enter_cell_paired_cns_vs_periph_p": 0.384773,
+    "enter_cell_ba9_rnaseq_mean_abs_z": 1.1685,
+    "enter_cell_brain10_meta_mean_mag_z": 2.6368,
+    "enter_cell_brain10_meta_acat_p": 0.003844,
+    "enter_cell_ferroptosis_mean_lfc": -0.0234,
+    "enter_coloc_wakefield_pph4": 0.997579,
+    "enter_coloc_wakefield_pph3": 0.000228,
+    "enter_coloc_verdict": "COLOC_H4_STRONG",
+    "enter_mr_anderson_rubin_p": 0.0,
+    "enter_mr_cochran_q": 43.496004,
+    "enter_spatial_layer_perm_p": 1.0,
+    "enter_spatial_obs_stat": -0.75751,
+    "enter_prs_stacking_cond_num": 31.25808,
+    "enter_prs_tv_bound": 0.5196,
+    "enter_twas_effective_rank": 2.132339,
+    "enter_twas_correlated_stouffer_z": "bot_MISS[TWAS_Z_NA]",
+    "enter_ldsc_chr_domain": "CHR_X_INCLUDED",
+    "enter_ldsc_mean_cns_ld_score": 1.09588,
+    "enter_ldsc_null_disagreement_class": "CONSISTENT",
+    "enter_ldsc_evidence_ceiling_imposed": false,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_min_eigenvalue": 0.080702,
+    "enter_fmap_independent_source_count": 6,
+    "cgr_enter_expression_floor_pass": true,
+    "enter_magma_acat_p": 0.0,
+    "enter_magma_witness_state": "EXECUTED",
+    "enter_core_acat_p": 0.0,
+    "enter_fmap_sha256_cert": "7e70756f735e373b3dacbd82e87fe6839ad6010442ca16eb93dbf832d789f2a1",
+    "enter_magma_programme_bh_q": 0.0
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "BAR_INCREMENT": 0,
+    "ENTER_SIS": "4.4",
+    "ENTER_KIS": "2.0",
+    "ALL_11_ENTER_GENOMICS_ACTIVE": true
+  },
+  "suite_version": "ALL_500_R3",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-138"
+}

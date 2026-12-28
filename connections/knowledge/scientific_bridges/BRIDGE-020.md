@@ -1,24 +1,25 @@
-# BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for LAG3
+# BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP5F1A
 
-- **Source Connection:** `CONN-00681` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.58` | **Priority Score:** `78.95`
+- **Source Connection:** `CONN-00704` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.38` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:LAG3 across 5 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ATP5F1A across 8 suites.
 
 ## Supporting Studies
-- `108IvN` (108I)
 - `ATLAS_V9` (UNKNOWN)
-- `jnpjPONCO037` (jnpjPONCO)
-- `jnpjPONCO113` (jnpjPONCO)
-- `jnpjPONCO216` (jnpjPONCO)
-- `jnpjPONCO245` (jnpjPONCO)
-- `jnpjPONCO247` (jnpjPONCO)
-- `jnpjPONCO249` (jnpjPONCO)
-- `jnpjPONCO402` (jnpjPONCO)
-- `jnpjSCHZ047` (jnpjSCHZ)
-- `rOnc085` (rOnc)
+- `CONN02Cv0` (CONN02C)
+- `CONN04Cv0` (CONN04C)
+- `EMOL09vL` (EMOL09)
+- `jMolPSY016` (jMolPSY)
+- `jTranslPSY012` (jTranslPSY)
+- `jnpjPONCO008` (jnpjPONCO)
+- `jnpjPONCO076` (jnpjPONCO)
+- `jnpjSCHZ032` (jnpjSCHZ)
+- `jnpjSCHZ266` (jnpjSCHZ)
+- `jnpjSCHZ316` (jnpjSCHZ)
+- `jnpjSCHZ346` (jnpjSCHZ)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

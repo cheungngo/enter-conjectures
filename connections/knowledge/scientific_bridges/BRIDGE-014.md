@@ -1,24 +1,23 @@
-# BRIDGE-014: Data-Driven Bridge (LINK-20): Atlas v9 target LMNB1 (tier UNKNOWN) triangulated across 11 studies
+# BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 5 suites (10 studies)
 
-- **Source Connection:** `CONN-00638` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.65` | **Priority Score:** `75.05`
+- **Source Connection:** `CONN-00039` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `73.75`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:LMNB1 across 6 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:MAPK3 across 5 suites.
 
 ## Supporting Studies
-- `ASD054` (ASD)
-- `ATLAS_V9` (UNKNOWN)
-- `jMolPSY081` (jMolPSY)
-- `jnpjPONCO129` (jnpjPONCO)
-- `jnpjSCHZ048` (jnpjSCHZ)
-- `jnpjSCHZ156` (jnpjSCHZ)
-- `jnpjSCHZ167` (jnpjSCHZ)
-- `jnpjSCHZ248` (jnpjSCHZ)
-- `jnpjSCHZ282` (jnpjSCHZ)
-- `jnpjSCHZ287` (jnpjSCHZ)
-- `rSup013` (rSup)
+- `011EvBC` (011E)
+- `086SvC` (086S)
+- `ASD008` (ASD)
+- `ASD244` (ASD)
+- `ASD294` (ASD)
+- `ASD400` (ASD)
+- `ASD437` (ASD)
+- `ASD485` (ASD)
+- `CONN07AvP` (CONN07A)
+- `jMolPSY065` (jMolPSY)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

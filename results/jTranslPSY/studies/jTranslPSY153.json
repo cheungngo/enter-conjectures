@@ -1,0 +1,120 @@
+{
+  "study_id": "jTranslPSY153",
+  "plan_id": "EC-NEXT-053",
+  "wave": "W2",
+  "track_id": "T16",
+  "suite": "jTranslPSY",
+  "version": "5.3.0",
+  "title": "`BRIDGE-006` (`FOXRED2`/`TXNDC16` & 6-BrTrp ER Protein Quality Control) Evolutionary Conservation & ERAD Network Audit",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.3,
+  "finding_tier": "D",
+  "prior_r2_tier": "D",
+  "outcome_label": "FALSIFIED_OR_EPISTEMIC_FIREWALL",
+  "priority_score": 85.0,
+  "genes_evaluated": [
+    "FOXRED2",
+    "TXNDC16"
+  ],
+  "drugs_evaluated": [],
+  "enter_conjectures_v139_alignment": {
+    "atlas_version": "139.0.0 (Molecular Resilience Atlas 81.0)",
+    "matched_bridges": [
+      "BRIDGE-006"
+    ],
+    "matched_hypotheses": [
+      "HYP-EC-0006",
+      "HYP-EC-0034",
+      "HYP-EC-0039",
+      "HYP-EC-0044"
+    ],
+    "preserved_kis20_contradictions": [
+      {
+        "gene": "FOXRED2",
+        "tension_id": "TENS-0016",
+        "kis20_epistemic_axis": "CONFOUNDER_OR_COMPARTMENT_ATTENUATION",
+        "classification": "CONTEXT_DEPENDENCE"
+      }
+    ],
+    "automatic_contradiction_resolution": false
+  },
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "enter_mol_v090_methods": [
+    "hedges_g_independent",
+    "cliffs_delta",
+    "tost_paired_equivalence",
+    "benjamini_hochberg_fdr",
+    "wilson_proportion_interval",
+    "finite_sample_conformal_quantile"
+  ],
+  "metrics": {
+    "mean_opentargets_top_score": 0.1587,
+    "mean_gtex_tau_specificity": 0.3402,
+    "mean_ba9_cortex_abs_z": 1.1788,
+    "mean_brain10_meta_mag_z": 2.7037,
+    "brain_vs_blood_tost_equivalent": false,
+    "is_explicit_firewall_design": false,
+    "bot_miss_count": 0,
+    "bot_miss_tokens": []
+  },
+  "enter_genomics_all500_r3_audits": {
+    "enter_cell_gene_universe_coverage": 1.0,
+    "enter_cell_paired_cns_vs_periph_diff": "bot_MISS[PDC_NA]",
+    "enter_cell_paired_cns_vs_periph_p": 0.447185,
+    "enter_cell_ba9_rnaseq_mean_abs_z": 1.1788,
+    "enter_cell_brain10_meta_mean_mag_z": 2.7037,
+    "enter_cell_brain10_meta_acat_p": 0.002276,
+    "enter_cell_ferroptosis_mean_lfc": 0.2185,
+    "enter_coloc_wakefield_pph4": 0.998576,
+    "enter_coloc_wakefield_pph3": 3e-06,
+    "enter_coloc_verdict": "COLOC_H4_STRONG",
+    "enter_mr_anderson_rubin_p": "bot_MISS[MR_LT3]",
+    "enter_mr_cochran_q": "bot_MISS[MR_LT3]",
+    "enter_spatial_layer_perm_p": 1.0,
+    "enter_spatial_obs_stat": -0.616933,
+    "enter_prs_stacking_cond_num": "bot_MISS[MAT_LT3]",
+    "enter_prs_tv_bound": 0.6598,
+    "enter_twas_effective_rank": "bot_MISS[MAT_LT3]",
+    "enter_twas_correlated_stouffer_z": "bot_MISS[MAT_LT3]",
+    "enter_ldsc_chr_domain": "AUTOSOMAL_ONLY",
+    "enter_ldsc_mean_cns_ld_score": "bot_MISS[MAT_LT3]",
+    "enter_ldsc_null_disagreement_class": "CONSISTENT",
+    "enter_ldsc_evidence_ceiling_imposed": false,
+    "enter_fmap_matrix_status": "bot_MISS[MAT_LT3]",
+    "enter_fmap_min_eigenvalue": "bot_MISS[MAT_LT3]",
+    "enter_fmap_independent_source_count": 6,
+    "cgr_enter_expression_floor_pass": true,
+    "enter_magma_acat_p": 0.004546,
+    "enter_magma_witness_state": "EXECUTED",
+    "enter_core_acat_p": 0.004546,
+    "enter_fmap_sha256_cert": "266bfd3597bf1a9dd987399c7349b3b424e1f765e7988eb8dd370255b58416c9",
+    "enter_magma_programme_bh_q": 0.004878
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "BAR_INCREMENT": 0,
+    "ENTER_SIS": "4.4",
+    "ENTER_KIS": "2.0",
+    "ALL_11_ENTER_GENOMICS_ACTIVE": true
+  },
+  "suite_version": "ALL_500_R3",
+  "source_finding_tier": "D",
+  "certified_finding_tier": "D",
+  "drift_audit_id": "DRIFT-138"
+}

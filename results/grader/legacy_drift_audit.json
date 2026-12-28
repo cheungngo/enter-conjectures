@@ -1,5 +1,5 @@
 {
-  "grader_version": "2.127.0",
+  "grader_version": "2.128.0",
   "governance": {
     "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": true,
@@ -11,13 +11,13 @@
     "TWO_AXIS_DECOUPLING": true,
     "TARGET_EC2026_RELEASE": "v19.0.0"
   },
-  "generated_utc": "2026-12-28T16:02:06Z",
-  "n_studies": 5562,
+  "generated_utc": "2026-12-28T16:08:29Z",
+  "n_studies": 6062,
   "n_new_v11_v16_studies": 1482,
-  "n_findings": 5562,
+  "n_findings": 6062,
   "n_conjecture_hypotheses": 342,
   "n_atlas_targets": 29,
-  "n_legacy_drift_issues": 137,
+  "n_legacy_drift_issues": 138,
   "issues": [
     {
       "issue_id": "DRIFT-01",
@@ -1388,6 +1388,16 @@
       "verified_value": "Scrubbed all path leaks across src/suite_jnpjschz/ and notebooks/jnpjSCHZ001_500_Unified_R3_Programme_EC2026.ipynb (0 bare asserts, 0 RFC-8259 errors, cgr_enter.ast_guard clean); materialized 500 individual study JSONs, 500 ENTER-KIS-CLAIM/2.0 claims, and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (517 sealed files); honest decoupled grading certifies 500/500 S1_GOLD with 462 A+ / 16 A / 22 D, decoupling 16 CV-calibration/pytest/grand-synthesis capstones (jnpjSCHZ098-100/198-200/299-300/399-400/492-493/495-496/499-500) to Tier A while preserving all 22 honest structural-firewall Tier D falsifications (4.40%).",
       "severity": "RESOLVED",
       "resolution_in_grader": "ENTER-SIS 4.4 decoupled grading & DRIFT-137 jnpjSCHZ_ALL_R3 hardening applied in enter-conjectures-grader v2.127.0."
+    },
+    {
+      "issue_id": "DRIFT-138",
+      "category": "SUITE_JTRANSLPSY_ALL_500_R3_PATH_SCRUB_AND_DECOUPLED_GRADING",
+      "affected_entity": "Suite jTranslPSY (jTranslPSY_ALL_500_R3, v5.3.0, +500 Translational Psychiatry studies jTranslPSY001-jTranslPSY500 across 5 waves / 50 tracks advancing enter-conjectures to 6,062 studies across 146 suites; src/suite_jtranslpsy/, results/jTranslPSY/)",
+      "source_artifact": "results/jTranslPSY/master_001_500_r3_summary.json",
+      "reported_value": "Incoming Suite jTranslPSY_ALL_500_R3 bundle (+500 live Translational Psychiatry studies executing all 11/11 enter-genomics packages + enter-mol v0.9.0 across 28 live human GEO contrasts [0 stubs remaining; GSE68719 & GSE104462 rescued; 903/916 genes in 10-contrast brain meta N=278], 500-pair cross-chr firewall Raw 0.5320 -> Rank+PC6 0.0180 -> Spatial 0.0000, strictly zero-leakage 9-raw-feature LOWO-CV AUROC 0.9042 / LOTO-CV AUROC 0.9053, 210 preserved typed bot_MISS tokens, and 10-table SQLite FTS5 KG) contained 11 hardcoded /tmp/ path leaks across 2 Python scripts and 3 notebook cells, lacked ENTER-KIS-CLAIM/2.0 JSONL, and self-graded 18 CV-calibration/pytest/KG-capstone studies as Tier A+.",
+      "verified_value": "Scrubbed all path leaks across src/suite_jtranslpsy/ and notebooks/jTranslPSY_001_500_Master_Pipeline_R3.ipynb (0 bare asserts, 0 RFC-8259 errors, cgr_enter.ast_guard clean); harmonized suite=jTranslPSY across all 500 study JSONs, generated 500 ENTER-KIS-CLAIM/2.0 claims, and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (510 sealed files); honest decoupled grading certifies 500/500 S1_GOLD with 245 A+ / 110 A / 71 B / 74 D, decoupling 18 CV/pytest/KG/capstone studies (jTranslPSY100/200/292/297-298/300/391-393/398-400/491-493/498-500) to Tier A while preserving all 71 Tier B context-dependent studies and all 74 Tier D falsifications (14.8%).",
+      "severity": "RESOLVED",
+      "resolution_in_grader": "ENTER-SIS 4.4 decoupled grading & DRIFT-138 jTranslPSY_ALL_500_R3 hardening applied in enter-conjectures-grader v2.128.0."
     }
   ]
 }

@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 371 across 103 suites (011C, 011D, 011E, 074D, 082A, 083D, 083E, 084C, 084D, 084E, 086S, 087G)
+- **Matched Live Studies:** 420 across 104 suites (011C, 011D, 011E, 074D, 082A, 083D, 083E, 084C, 084D, 084E, 086S, 087G)
 
 ## Summary
 Synthesizes cases where MR significance diverges from colocalization (PP.H3 vs PP.H4), establishing strict triangulation guardrails against LD-driven false causal claims.
@@ -24,16 +24,16 @@ Synthesizes cases where MR significance diverges from colocalization (PP.H3 vs P
 - `091JvJ` (091J, rigor=S1_GOLD/100.0, finding=A+): Experimental Receptor Structure & Pharmacological Evidence (RCSB PDB Live Audit: 6WGT=7LD LSD; 5 Structures Verified)
 
 ## Contradictory / Opposing Evidence
-- `TENS-0068`
-- `TENS-0070`
-- `TENS-0077`
-- `TENS-0085`
-- `TENS-0088`
-- `TENS-0092`
-- `TENS-0096`
-- `TENS-0097`
-- `TENS-0101`
+- `TENS-0074`
+- `TENS-0076`
+- `TENS-0083`
+- `TENS-0091`
+- `TENS-0094`
+- `TENS-0098`
+- `TENS-0102`
 - `TENS-0103`
+- `TENS-0107`
+- `TENS-0109`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

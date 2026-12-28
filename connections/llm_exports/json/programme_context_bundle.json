@@ -1,74 +1,74 @@
 {
   "provenance": {
     "source_repository": "cheungngo/enter-conjectures",
-    "source_release": "v143.0.0",
+    "source_release": "v144.0.0",
     "source_commit": "2335aff066bd680611dbd6d2483b5f2d009164aa",
-    "grader_version": "v2.127.0",
-    "generated_utc": "2026-12-28T16:03:22Z",
+    "grader_version": "v2.128.0",
+    "generated_utc": "2026-12-28T16:11:42Z",
     "ingestion_mode": "full",
     "verification_status": "VERIFIED",
     "counts": {
-      "studies": 5562,
-      "suites": 145,
-      "drift_issues": 137
+      "studies": 6062,
+      "suites": 146,
+      "drift_issues": 138
     },
     "artifacts": [
       {
         "role": "readme",
         "path": "README.md",
-        "sha256": "8fb2ae3d8d0b2d59f0f8470d49278b60de38ee5361fb4278cd2126dd69f02945",
-        "bytes": 77529
+        "sha256": "eb09fa2d64e11d05946517f75eed26e76b45d26693fc2ce367b757d9240479a9",
+        "bytes": 80982
       },
       {
         "role": "pyproject",
         "path": "pyproject.toml",
-        "sha256": "246df0a1a2d037882e6eb0c49b063baf537f9cb1e5be0a33e0bfc73727e7bfe4",
+        "sha256": "dac92572a7f24e081720f122e446b954a86b1108171d07569388579929f247e2",
         "bytes": 1073
       },
       {
         "role": "study_grades",
-        "path": "results/grader/study_grades_5562.json",
-        "sha256": "0791bf17baffb1f16a5250ce550809c37e35f61b9eb0f064625c38ee90705ee8",
-        "bytes": 5078431
+        "path": "results/grader/study_grades_6062.json",
+        "sha256": "c616c064e717fdc0a5842fd786e6d950fde18b015176496cf76e975dd35944e2",
+        "bytes": 5542947
       },
       {
         "role": "finding_grades",
-        "path": "results/grader/finding_grades_all_5562_studies.json",
-        "sha256": "9609a0cad5909c4d74057dc8ce7f0adc731b36bfcb09f5000608775ff9a40ace",
-        "bytes": 5856129
+        "path": "results/grader/finding_grades_all_6062_studies.json",
+        "sha256": "07d8d20b7c491f87a45c5acbd1b7e68ed09d0b0bc8a8b4d3032f0eacea71e9ce",
+        "bytes": 6396105
       },
       {
         "role": "conjectures",
         "path": "results/grader/conjecture_hypothesis_grades_342.json",
-        "sha256": "c0f94bf6d9fe8d5a8a9cb2bd33679d56f533cfde0d37d67497e7ec8fc965fc2e",
+        "sha256": "256bcd94444d4760887232263ce9598274b47913b71459bdf85c9bc8596f6676",
         "bytes": 274779
       },
       {
         "role": "atlas_targets",
         "path": "results/grader/atlas_v9_target_grades_29.json",
-        "sha256": "2da2067d4ae65e273650f4a840c1f44099fa43808f999bb6425fc95577d20f41",
+        "sha256": "ab1ce0fdca00856b174258f72cf3675d0d71b32b9cb5db94fdfcfce249839588",
         "bytes": 30089
       },
       {
         "role": "drift_audit",
         "path": "results/grader/legacy_drift_audit.json",
-        "sha256": "7e3609b6926171ad3c98e9610161b1540ce320273796b54647221639c574a106",
-        "bytes": 210417
+        "sha256": "7fd292c71fd83e443ac0d2ffde728b28867389bcf72c6966c23abc28c7da77b9",
+        "bytes": 212488
       },
       {
         "role": "grading_report",
         "path": "results/grader/GRADING_MASTER_REPORT.md",
-        "sha256": "3f0705cd3bd6ca2b4f2d7b88057568431af02a4f0cee53c1ef5df5a6ca9faa7c",
-        "bytes": 135232
+        "sha256": "daa21a036c636da543b26e9205c4e02ada119d98b0c78891d1c7e0103bb08872",
+        "bytes": 136815
       }
     ],
     "discrepancies": [
       {
         "discrepancy_id": "SRC-DISC-002",
         "classification": "METADATA_CONFLICT",
-        "artifact": "study_grades_5562.json",
+        "artifact": "study_grades_6062.json",
         "reported": "TARGET_EC2026_RELEASE=v19.0.0",
-        "verified": "source_release=v143.0.0",
+        "verified": "source_release=v144.0.0",
         "severity": "LOW"
       },
       {
@@ -90,10 +90,10 @@
     ]
   },
   "counts": {
-    "studies": 5562,
-    "claims": 9066,
-    "entities": 857,
-    "connections": 688,
+    "studies": 6062,
+    "claims": 9795,
+    "entities": 871,
+    "connections": 721,
     "contradictions": 160,
     "insights": 20,
     "hypotheses": 53
@@ -169,9 +169,9 @@
         "ASD388"
       ],
       "contradictory_findings": [
-        "TENS-0043",
-        "TENS-0126",
-        "TENS-0127"
+        "TENS-0047",
+        "TENS-0132",
+        "TENS-0133"
       ],
       "alternative_explanations": [
         "Tissue-specific LD proxies mimicking shared splicing QTLs",
@@ -187,8 +187,8 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-28T16:03:32Z",
-          "note": "Grounded against 275 live studies across 72 suites"
+          "timestamp_utc": "2026-12-28T16:11:54Z",
+          "note": "Grounded against 298 live studies across 73 suites"
         }
       ]
     },
@@ -263,15 +263,15 @@
       ],
       "contradictory_findings": [
         "TENS-0005",
-        "TENS-0060",
-        "TENS-0064",
-        "TENS-0079",
-        "TENS-0080",
-        "TENS-0084",
-        "TENS-0087",
-        "TENS-0100",
-        "TENS-0107",
-        "TENS-0154"
+        "TENS-0006",
+        "TENS-0007",
+        "TENS-0066",
+        "TENS-0070",
+        "TENS-0085",
+        "TENS-0086",
+        "TENS-0090",
+        "TENS-0093",
+        "TENS-0106"
       ],
       "alternative_explanations": [
         "Shared cell-type proportion shifts (neuronal vs glial ratio) in bulk brain transcriptomics",
@@ -287,8 +287,8 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-28T16:03:32Z",
-          "note": "Grounded against 508 live studies across 96 suites"
+          "timestamp_utc": "2026-12-28T16:11:54Z",
+          "note": "Grounded against 573 live studies across 97 suites"
         }
       ]
     },
@@ -362,9 +362,9 @@
         "CONN12vF"
       ],
       "contradictory_findings": [
-        "TENS-0083",
-        "TENS-0123",
-        "TENS-0130"
+        "TENS-0089",
+        "TENS-0129",
+        "TENS-0136"
       ],
       "alternative_explanations": [
         "MHC/HLA locus LD complexity confounding nearby immune gene signals",
@@ -380,8 +380,8 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-28T16:03:32Z",
-          "note": "Grounded against 197 live studies across 39 suites"
+          "timestamp_utc": "2026-12-28T16:11:54Z",
+          "note": "Grounded against 235 live studies across 40 suites"
         }
       ]
     },
@@ -455,16 +455,16 @@
         "102CvG"
       ],
       "contradictory_findings": [
-        "TENS-0054",
-        "TENS-0058",
-        "TENS-0078",
-        "TENS-0090",
+        "TENS-0060",
+        "TENS-0064",
+        "TENS-0084",
         "TENS-0096",
-        "TENS-0105",
-        "TENS-0119",
-        "TENS-0123",
-        "TENS-0142",
-        "TENS-0148"
+        "TENS-0102",
+        "TENS-0111",
+        "TENS-0125",
+        "TENS-0129",
+        "TENS-0148",
+        "TENS-0154"
       ],
       "alternative_explanations": [
         "Antipsychotic or neuroactive medication effects on synaptic gene expression",
@@ -480,8 +480,8 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-28T16:03:32Z",
-          "note": "Grounded against 1119 live studies across 121 suites"
+          "timestamp_utc": "2026-12-28T16:11:54Z",
+          "note": "Grounded against 1237 live studies across 122 suites"
         }
       ]
     },
@@ -555,12 +555,12 @@
         "ASD331"
       ],
       "contradictory_findings": [
-        "TENS-0014",
-        "TENS-0015",
-        "TENS-0069",
-        "TENS-0089",
-        "TENS-0114",
-        "TENS-0115"
+        "TENS-0016",
+        "TENS-0017",
+        "TENS-0075",
+        "TENS-0095",
+        "TENS-0120",
+        "TENS-0121"
       ],
       "alternative_explanations": [
         "Unequal male/female case-control ratios across public GEO and PGC3 cohorts",
@@ -576,8 +576,8 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-28T16:03:32Z",
-          "note": "Grounded against 194 live studies across 57 suites"
+          "timestamp_utc": "2026-12-28T16:11:54Z",
+          "note": "Grounded against 216 live studies across 58 suites"
         }
       ]
     },
@@ -651,8 +651,8 @@
         "jnpjPONCO109"
       ],
       "contradictory_findings": [
-        "TENS-0018",
-        "TENS-0051"
+        "TENS-0020",
+        "TENS-0056"
       ],
       "alternative_explanations": [
         "Pleiotropic metabolite QTLs driven by dietary or microbiome variation",
@@ -668,8 +668,8 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-28T16:03:32Z",
-          "note": "Grounded against 82 live studies across 23 suites"
+          "timestamp_utc": "2026-12-28T16:11:54Z",
+          "note": "Grounded against 89 live studies across 24 suites"
         }
       ]
     },
@@ -743,9 +743,9 @@
         "ASD319"
       ],
       "contradictory_findings": [
-        "TENS-0084",
-        "TENS-0102",
-        "TENS-0129"
+        "TENS-0090",
+        "TENS-0108",
+        "TENS-0135"
       ],
       "alternative_explanations": [
         "Tumor purity and immune-infiltrate fraction confounding TCGA bulk profiles",
@@ -761,8 +761,8 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-28T16:03:32Z",
-          "note": "Grounded against 314 live studies across 40 suites"
+          "timestamp_utc": "2026-12-28T16:11:54Z",
+          "note": "Grounded against 333 live studies across 41 suites"
         }
       ]
     },
@@ -836,16 +836,16 @@
         "113AvAL"
       ],
       "contradictory_findings": [
-        "TENS-0071",
-        "TENS-0072",
-        "TENS-0073",
-        "TENS-0074",
-        "TENS-0075",
+        "TENS-0077",
+        "TENS-0078",
         "TENS-0079",
         "TENS-0080",
         "TENS-0081",
-        "TENS-0082",
-        "TENS-0083"
+        "TENS-0085",
+        "TENS-0086",
+        "TENS-0087",
+        "TENS-0088",
+        "TENS-0089"
       ],
       "alternative_explanations": [
         "Reference-panel mismatch between single-nucleus and bulk RNA-seq platforms",
@@ -861,8 +861,8 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-28T16:03:32Z",
-          "note": "Grounded against 283 live studies across 83 suites"
+          "timestamp_utc": "2026-12-28T16:11:54Z",
+          "note": "Grounded against 311 live studies across 84 suites"
         }
       ]
     },
@@ -936,16 +936,16 @@
         "112DvW"
       ],
       "contradictory_findings": [
-        "TENS-0068",
-        "TENS-0070",
-        "TENS-0077",
-        "TENS-0085",
-        "TENS-0088",
-        "TENS-0092",
-        "TENS-0096",
-        "TENS-0097",
-        "TENS-0101",
-        "TENS-0103"
+        "TENS-0074",
+        "TENS-0076",
+        "TENS-0083",
+        "TENS-0091",
+        "TENS-0094",
+        "TENS-0098",
+        "TENS-0102",
+        "TENS-0103",
+        "TENS-0107",
+        "TENS-0109"
       ],
       "alternative_explanations": [
         "Multiple independent causal variants in a locus violating single-causal-variant coloc assumptions",
@@ -961,8 +961,8 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-28T16:03:32Z",
-          "note": "Grounded against 371 live studies across 103 suites"
+          "timestamp_utc": "2026-12-28T16:11:54Z",
+          "note": "Grounded against 420 live studies across 104 suites"
         }
       ]
     },
@@ -1036,16 +1036,16 @@
         "086SvD"
       ],
       "contradictory_findings": [
-        "TENS-0076",
-        "TENS-0083",
-        "TENS-0088",
+        "TENS-0082",
         "TENS-0089",
-        "TENS-0092",
-        "TENS-0107",
-        "TENS-0125",
+        "TENS-0094",
+        "TENS-0095",
+        "TENS-0098",
+        "TENS-0113",
         "TENS-0131",
-        "TENS-0132",
-        "TENS-0137"
+        "TENS-0137",
+        "TENS-0138",
+        "TENS-0143"
       ],
       "alternative_explanations": [
         "FAERS reporting bias, stimulated reporting, and indication confounding",
@@ -1061,16 +1061,16 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-28T16:03:32Z",
-          "note": "Grounded against 969 live studies across 126 suites"
+          "timestamp_utc": "2026-12-28T16:11:54Z",
+          "note": "Grounded against 1054 live studies across 127 suites"
         }
       ]
     },
     {
       "insight_id": "BRIDGE-011",
-      "title": "Data-Driven Bridge (LINK-01): Shared gene KCNH2 converges across 4 suites (14 studies)",
+      "title": "Data-Driven Bridge (LINK-01): Shared gene KCNH2 converges across 5 suites (16 studies)",
       "category": "NOVEL_DISCOVERED_BRIDGE",
-      "summary": "Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:KCNH2 across 4 suites.",
+      "summary": "Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:KCNH2 across 5 suites.",
       "supporting_claims": [
         "CLM-ASD149-000",
         "CLM-ASD149-001",
@@ -1078,6 +1078,8 @@
         "CLM-jMolPSY296-001",
         "CLM-jMolPSY319-000",
         "CLM-jMolPSY319-001",
+        "CLM-jTranslPSY086-001",
+        "CLM-jTranslPSY377-001",
         "CLM-jnpjSCHZ057-000",
         "CLM-jnpjSCHZ057-001",
         "CLM-jnpjSCHZ057-002",
@@ -1089,14 +1091,14 @@
         "CLM-jnpjSCHZ204-000",
         "CLM-jnpjSCHZ204-001",
         "CLM-jnpjSCHZ204-002",
-        "CLM-jnpjSCHZ204-003",
-        "CLM-jnpjSCHZ204-004",
-        "CLM-jnpjSCHZ210-000"
+        "CLM-jnpjSCHZ204-003"
       ],
       "supporting_studies": [
         "ASD149",
         "jMolPSY296",
         "jMolPSY319",
+        "jTranslPSY086",
+        "jTranslPSY377",
         "jnpjSCHZ057",
         "jnpjSCHZ087",
         "jnpjSCHZ183",
@@ -1118,55 +1120,65 @@
         "Flags requiring verification: None flagged; confirm raw cohort independence"
       ],
       "evidence_tier": "K1_ESTABLISHED",
-      "priority_score": 70.75,
+      "priority_score": 78.25,
       "causal_ceiling": "L2_OBSERVATIONAL_ASSOCIATION",
       "review_status": "AUTO_DISCOVERED_UNREVIEWED",
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-28T16:03:32Z",
+          "timestamp_utc": "2026-12-28T16:11:54Z",
           "note": "Promoted from CONN-00033 (LINK-01)"
         }
       ]
     },
     {
       "insight_id": "BRIDGE-012",
-      "title": "Data-Driven Bridge (LINK-01): Shared gene TARDBP converges across 5 suites (10 studies)",
+      "title": "Data-Driven Bridge (LINK-01): Shared gene VHL converges across 13 suites (22 studies)",
       "category": "NOVEL_DISCOVERED_BRIDGE",
-      "summary": "Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:TARDBP across 5 suites.",
+      "summary": "Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:VHL across 13 suites.",
       "supporting_claims": [
-        "CLM-ASD197-000",
-        "CLM-ASD197-001",
-        "CLM-ASD197-002",
-        "CLM-ASD197-003",
-        "CLM-jMolPSY235-000",
-        "CLM-jMolPSY235-001",
-        "CLM-jMolPSY250-000",
-        "CLM-jMolPSY250-001",
-        "CLM-jMolPSY307-000",
-        "CLM-jMolPSY307-001",
-        "CLM-jMolPSY307-002",
-        "CLM-jMolPSY334-000",
-        "CLM-jMolPSY334-001",
-        "CLM-jnpjPONCO017-000",
-        "CLM-jnpjPONCO017-001",
-        "CLM-jnpjPONCO017-002",
-        "CLM-jnpjPONCO017-003",
-        "CLM-jnpjPONCO108-000",
-        "CLM-jnpjPONCO108-001",
-        "CLM-jnpjPONCO108-002"
+        "CLM-109DvC-000",
+        "CLM-109DvC-001",
+        "CLM-ASD059-001",
+        "CLM-ASD295-001",
+        "CLM-ASD399-001",
+        "CLM-CONN12vD-000",
+        "CLM-CONN12vD-001",
+        "CLM-CONN12vD-002",
+        "CLM-CONN12vD-003",
+        "CLM-CONN17vE-000",
+        "CLM-CONN17vE-001",
+        "CLM-CONN17vE-002",
+        "CLM-CONN17vE-003",
+        "CLM-EMOL03vK-000",
+        "CLM-EMOL03vK-001",
+        "CLM-EMOL07vR-000",
+        "CLM-EMOL07vR-001",
+        "CLM-EMOL08vS-000",
+        "CLM-EMOL08vS-001",
+        "CLM-EMOL10vE-000"
       ],
       "supporting_studies": [
-        "ASD197",
-        "jMolPSY235",
-        "jMolPSY250",
-        "jMolPSY307",
-        "jMolPSY334",
-        "jnpjPONCO017",
-        "jnpjPONCO108",
-        "jnpjPONCO159",
-        "jnpjSCHZ080",
-        "rHMed149"
+        "109DvC",
+        "ASD059",
+        "ASD295",
+        "ASD399",
+        "CONN12vD",
+        "CONN17vE",
+        "EMOL03vK",
+        "EMOL07vR",
+        "EMOL08vS",
+        "EMOL10vE",
+        "jMolPSY291",
+        "jTranslPSY174",
+        "jnpjPONCO073",
+        "jnpjPONCO118",
+        "jnpjPONCO170",
+        "jnpjPONCO210",
+        "jnpjPONCO257",
+        "jnpjPONCO357",
+        "jnpjPONCO378",
+        "rBH037"
       ],
       "contradictory_findings": [],
       "alternative_explanations": [
@@ -1177,56 +1189,122 @@
         "Flags requiring verification: None flagged; confirm raw cohort independence"
       ],
       "evidence_tier": "K1_ESTABLISHED",
-      "priority_score": 73.75,
+      "priority_score": 78.25,
       "causal_ceiling": "L2_OBSERVATIONAL_ASSOCIATION",
       "review_status": "AUTO_DISCOVERED_UNREVIEWED",
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-28T16:03:32Z",
-          "note": "Promoted from CONN-00060 (LINK-01)"
+          "timestamp_utc": "2026-12-28T16:11:54Z",
+          "note": "Promoted from CONN-00067 (LINK-01)"
         }
       ]
     },
     {
       "insight_id": "BRIDGE-013",
-      "title": "Data-Driven Bridge (LINK-01): Shared gene LMNB1 converges across 6 suites (11 studies)",
+      "title": "Data-Driven Bridge (LINK-01): Shared gene B2M converges across 7 suites (18 studies)",
       "category": "NOVEL_DISCOVERED_BRIDGE",
-      "summary": "Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:LMNB1 across 6 suites.",
+      "summary": "Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:B2M across 7 suites.",
       "supporting_claims": [
-        "CLM-ASD054-000",
-        "CLM-ASD054-001",
-        "CLM-ASD054-002",
-        "CLM-ASD054-003",
-        "CLM-ASD054-004",
-        "CLM-ASD054-005",
-        "CLM-ASD054-006",
-        "CLM-ASD054-007",
-        "CLM-ASD054-008",
-        "CLM-ATLAS-LMNB1",
-        "CLM-jMolPSY081-000",
-        "CLM-jMolPSY081-001",
-        "CLM-jMolPSY081-002",
-        "CLM-jMolPSY081-003",
-        "CLM-jMolPSY081-004",
-        "CLM-jnpjPONCO129-000",
-        "CLM-jnpjPONCO129-001",
-        "CLM-jnpjPONCO129-002",
-        "CLM-jnpjPONCO129-003",
-        "CLM-jnpjPONCO129-004"
+        "CLM-109AvN-000",
+        "CLM-109AvN-001",
+        "CLM-109BvF-000",
+        "CLM-109BvF-001",
+        "CLM-ASD064-001",
+        "CLM-jMolPSY487-000",
+        "CLM-jMolPSY487-001",
+        "CLM-jnpjPONCO012-000",
+        "CLM-jnpjPONCO012-001",
+        "CLM-jnpjPONCO035-000",
+        "CLM-jnpjPONCO035-001",
+        "CLM-jnpjPONCO035-002",
+        "CLM-jnpjPONCO036-000",
+        "CLM-jnpjPONCO036-001",
+        "CLM-jnpjPONCO036-002",
+        "CLM-jnpjPONCO036-003",
+        "CLM-jnpjPONCO060-000",
+        "CLM-jnpjPONCO060-001",
+        "CLM-jnpjPONCO060-002",
+        "CLM-jnpjPONCO104-000"
       ],
       "supporting_studies": [
-        "ASD054",
-        "ATLAS_V9",
-        "jMolPSY081",
-        "jnpjPONCO129",
-        "jnpjSCHZ048",
-        "jnpjSCHZ156",
-        "jnpjSCHZ167",
-        "jnpjSCHZ248",
-        "jnpjSCHZ282",
-        "jnpjSCHZ287",
-        "rSup013"
+        "109AvN",
+        "109BvF",
+        "ASD064",
+        "jMolPSY487",
+        "jnpjPONCO012",
+        "jnpjPONCO035",
+        "jnpjPONCO036",
+        "jnpjPONCO060",
+        "jnpjPONCO104",
+        "jnpjPONCO173",
+        "jnpjPONCO213",
+        "jnpjPONCO218",
+        "jnpjPONCO452",
+        "jnpjPONCO457",
+        "jnpjPONCO459",
+        "jnpjSCHZ050",
+        "rOnc003",
+        "rOnc087"
+      ],
+      "contradictory_findings": [],
+      "alternative_explanations": [
+        "Shared public cohort or reference panel reuse (check flags)",
+        "Entity-level co-occurrence without verified shared causal variant"
+      ],
+      "missing_evidence": [
+        "Flags requiring verification: None flagged; confirm raw cohort independence"
+      ],
+      "evidence_tier": "K1_ESTABLISHED",
+      "priority_score": 78.25,
+      "causal_ceiling": "L2_OBSERVATIONAL_ASSOCIATION",
+      "review_status": "AUTO_DISCOVERED_UNREVIEWED",
+      "revisions": [
+        {
+          "version": "1.0.0",
+          "timestamp_utc": "2026-12-28T16:11:54Z",
+          "note": "Promoted from CONN-00006 (LINK-01)"
+        }
+      ]
+    },
+    {
+      "insight_id": "BRIDGE-014",
+      "title": "Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 5 suites (10 studies)",
+      "category": "NOVEL_DISCOVERED_BRIDGE",
+      "summary": "Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:MAPK3 across 5 suites.",
+      "supporting_claims": [
+        "CLM-011EvBC-000",
+        "CLM-011EvBC-001",
+        "CLM-086SvC-000",
+        "CLM-086SvC-001",
+        "CLM-ASD008-000",
+        "CLM-ASD008-001",
+        "CLM-ASD008-002",
+        "CLM-ASD008-003",
+        "CLM-ASD244-000",
+        "CLM-ASD244-001",
+        "CLM-ASD294-000",
+        "CLM-ASD294-001",
+        "CLM-ASD400-000",
+        "CLM-ASD400-001",
+        "CLM-ASD437-000",
+        "CLM-ASD437-001",
+        "CLM-ASD485-000",
+        "CLM-ASD485-001",
+        "CLM-CONN07AvP-000",
+        "CLM-CONN07AvP-001"
+      ],
+      "supporting_studies": [
+        "011EvBC",
+        "086SvC",
+        "ASD008",
+        "ASD244",
+        "ASD294",
+        "ASD400",
+        "ASD437",
+        "ASD485",
+        "CONN07AvP",
+        "jMolPSY065"
       ],
       "contradictory_findings": [],
       "alternative_explanations": [
@@ -1243,110 +1321,39 @@
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-28T16:03:32Z",
-          "note": "Promoted from CONN-00038 (LINK-01)"
-        }
-      ]
-    },
-    {
-      "insight_id": "BRIDGE-014",
-      "title": "Data-Driven Bridge (LINK-20): Atlas v9 target LMNB1 (tier UNKNOWN) triangulated across 11 studies",
-      "category": "NOVEL_DISCOVERED_BRIDGE",
-      "summary": "Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:LMNB1 across 6 suites.",
-      "supporting_claims": [
-        "CLM-ASD054-000",
-        "CLM-ASD054-001",
-        "CLM-ASD054-002",
-        "CLM-ASD054-003",
-        "CLM-ASD054-004",
-        "CLM-ASD054-005",
-        "CLM-ASD054-006",
-        "CLM-ASD054-007",
-        "CLM-ASD054-008",
-        "CLM-ATLAS-LMNB1",
-        "CLM-jMolPSY081-000",
-        "CLM-jMolPSY081-001",
-        "CLM-jMolPSY081-002",
-        "CLM-jMolPSY081-003",
-        "CLM-jMolPSY081-004",
-        "CLM-jnpjPONCO129-000",
-        "CLM-jnpjPONCO129-001",
-        "CLM-jnpjPONCO129-002",
-        "CLM-jnpjPONCO129-003",
-        "CLM-jnpjPONCO129-004"
-      ],
-      "supporting_studies": [
-        "ASD054",
-        "ATLAS_V9",
-        "jMolPSY081",
-        "jnpjPONCO129",
-        "jnpjSCHZ048",
-        "jnpjSCHZ156",
-        "jnpjSCHZ167",
-        "jnpjSCHZ248",
-        "jnpjSCHZ282",
-        "jnpjSCHZ287",
-        "rSup013"
-      ],
-      "contradictory_findings": [],
-      "alternative_explanations": [
-        "Shared public cohort or reference panel reuse (check flags)",
-        "Entity-level co-occurrence without verified shared causal variant"
-      ],
-      "missing_evidence": [
-        "Flags requiring verification: None flagged; confirm raw cohort independence"
-      ],
-      "evidence_tier": "K1_ESTABLISHED",
-      "priority_score": 75.05,
-      "causal_ceiling": "L2_OBSERVATIONAL_ASSOCIATION",
-      "review_status": "AUTO_DISCOVERED_UNREVIEWED",
-      "revisions": [
-        {
-          "version": "1.0.0",
-          "timestamp_utc": "2026-12-28T16:03:32Z",
-          "note": "Promoted from CONN-00638 (LINK-20)"
+          "timestamp_utc": "2026-12-28T16:11:54Z",
+          "note": "Promoted from CONN-00039 (LINK-01)"
         }
       ]
     },
     {
       "insight_id": "BRIDGE-015",
-      "title": "Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for LMNB1",
+      "title": "Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 4 suites (5 studies)",
       "category": "NOVEL_DISCOVERED_BRIDGE",
-      "summary": "Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:LMNB1 across 6 suites.",
+      "summary": "Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SYN1 across 4 suites.",
       "supporting_claims": [
-        "CLM-ASD054-000",
-        "CLM-ASD054-001",
-        "CLM-ASD054-002",
-        "CLM-ASD054-003",
-        "CLM-ASD054-004",
-        "CLM-ASD054-005",
-        "CLM-ASD054-006",
-        "CLM-ASD054-007",
-        "CLM-ASD054-008",
-        "CLM-ATLAS-LMNB1",
-        "CLM-jMolPSY081-000",
-        "CLM-jMolPSY081-001",
-        "CLM-jMolPSY081-002",
-        "CLM-jMolPSY081-003",
-        "CLM-jMolPSY081-004",
-        "CLM-jnpjPONCO129-000",
-        "CLM-jnpjPONCO129-001",
-        "CLM-jnpjPONCO129-002",
-        "CLM-jnpjPONCO129-003",
-        "CLM-jnpjPONCO129-004"
+        "CLM-104AvA-000",
+        "CLM-104AvA-001",
+        "CLM-104AvA-002",
+        "CLM-104AvA-003",
+        "CLM-ASD439-000",
+        "CLM-ASD439-001",
+        "CLM-jMolPSY036-000",
+        "CLM-jMolPSY036-001",
+        "CLM-jMolPSY036-002",
+        "CLM-jMolPSY307-000",
+        "CLM-jMolPSY307-001",
+        "CLM-jMolPSY307-002",
+        "CLM-jTranslPSY160-000",
+        "CLM-jTranslPSY160-001",
+        "CLM-jTranslPSY160-002"
       ],
       "supporting_studies": [
-        "ASD054",
-        "ATLAS_V9",
-        "jMolPSY081",
-        "jnpjPONCO129",
-        "jnpjSCHZ048",
-        "jnpjSCHZ156",
-        "jnpjSCHZ167",
-        "jnpjSCHZ248",
-        "jnpjSCHZ282",
-        "jnpjSCHZ287",
-        "rSup013"
+        "104AvA",
+        "ASD439",
+        "jMolPSY036",
+        "jMolPSY307",
+        "jTranslPSY160"
       ],
       "contradictory_findings": [],
       "alternative_explanations": [
@@ -1357,14 +1364,14 @@
         "Flags requiring verification: None flagged; confirm raw cohort independence"
       ],
       "evidence_tier": "K1_ESTABLISHED",
-      "priority_score": 74.45,
+      "priority_score": 75.25,
       "causal_ceiling": "L2_OBSERVATIONAL_ASSOCIATION",
       "review_status": "AUTO_DISCOVERED_UNREVIEWED",
       "revisions": [
         {
           "version": "1.0.0",
-          "timestamp_utc": "2026-12-28T16:03:32Z",
-          "note": "Promoted from CONN-00683 (LINK-25)"
+          "timestamp_utc": "2026-12-28T16:11:54Z",
+          "note": "Promoted from CONN-00059 (LINK-01)"
         }
       ]
     }
@@ -1449,6 +1456,38 @@
     },
     {
       "tension_id": "TENS-0006",
+      "entity": "GENE:ATP5F1A",
+      "claim_a": "CLM-CONN02Cv0-000",
+      "claim_b": "CLM-jTranslPSY012-000",
+      "classification": "CONTEXT_DEPENDENCE",
+      "kis20_epistemic_axis": "CONFOUNDER_OR_COMPARTMENT_ATTENUATION",
+      "description": "ATP5F1A shows positive support in CONN02Cv0 (CONN02C, grade A+) but refuted/negative outcome in jTranslPSY012 (jTranslPSY, grade D).",
+      "resolution_status": "UNRESOLVED",
+      "possible_explanations": [
+        "Tissue, isoform, or ancestry context-dependence across suites",
+        "LD confounding or cell-type composition attenuation in one cohort",
+        "Differences in study rigor or statistical power"
+      ],
+      "automatic_resolution": false
+    },
+    {
+      "tension_id": "TENS-0007",
+      "entity": "GENE:ATP5F1B",
+      "claim_a": "CLM-CONN15vA-000",
+      "claim_b": "CLM-jTranslPSY012-000",
+      "classification": "CONTEXT_DEPENDENCE",
+      "kis20_epistemic_axis": "CONFOUNDER_OR_COMPARTMENT_ATTENUATION",
+      "description": "ATP5F1B shows positive support in CONN15vA (CONN15, grade A+) but refuted/negative outcome in jTranslPSY012 (jTranslPSY, grade D).",
+      "resolution_status": "UNRESOLVED",
+      "possible_explanations": [
+        "Tissue, isoform, or ancestry context-dependence across suites",
+        "LD confounding or cell-type composition attenuation in one cohort",
+        "Differences in study rigor or statistical power"
+      ],
+      "automatic_resolution": false
+    },
+    {
+      "tension_id": "TENS-0008",
       "entity": "GENE:B2M",
       "claim_a": "CLM-109AvN-000",
       "claim_b": "CLM-jnpjPONCO012-000",
@@ -1464,7 +1503,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0007",
+      "tension_id": "TENS-0009",
       "entity": "GENE:BARD1",
       "claim_a": "CLM-084CvK-000",
       "claim_b": "CLM-rNutr386-000",
@@ -1480,7 +1519,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0008",
+      "tension_id": "TENS-0010",
       "entity": "GENE:BRCA1",
       "claim_a": "CLM-084CvK-000",
       "claim_b": "CLM-jnpjPONCO080-000",
@@ -1496,7 +1535,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0009",
+      "tension_id": "TENS-0011",
       "entity": "GENE:C4A",
       "claim_a": "CLM-074DvE-000",
       "claim_b": "CLM-110EvS-000",
@@ -1512,7 +1551,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0010",
+      "tension_id": "TENS-0012",
       "entity": "GENE:C9orf72",
       "claim_a": "CLM-110EvAA-000",
       "claim_b": "CLM-110EvG-000",
@@ -1528,7 +1567,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0011",
+      "tension_id": "TENS-0013",
       "entity": "GENE:CCDC71L",
       "claim_a": "CLM-083EvA-000",
       "claim_b": "CLM-083DvA-000",
@@ -1543,7 +1582,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0012",
+      "tension_id": "TENS-0014",
       "entity": "GENE:CD40",
       "claim_a": "CLM-084EvAE-000",
       "claim_b": "CLM-ASD004-000",
@@ -1559,7 +1598,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0013",
+      "tension_id": "TENS-0015",
       "entity": "GENE:EIF5A",
       "claim_a": "CLM-083FvD-000",
       "claim_b": "CLM-CONN02vF-000",
@@ -1575,7 +1614,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0014",
+      "tension_id": "TENS-0016",
       "entity": "GENE:ESR1",
       "claim_a": "CLM-111CvD-000",
       "claim_b": "CLM-jnpjPONCO056-000",
@@ -1591,7 +1630,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0015",
+      "tension_id": "TENS-0017",
       "entity": "GENE:ESR2",
       "claim_a": "CLM-111CvD-000",
       "claim_b": "CLM-CONN18vF-000",
@@ -1606,7 +1645,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0016",
+      "tension_id": "TENS-0018",
       "entity": "GENE:FAAH",
       "claim_a": "CLM-104AvA-000",
       "claim_b": "CLM-jMolPSY419-000",
@@ -1622,7 +1661,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0017",
+      "tension_id": "TENS-0019",
       "entity": "GENE:FLG",
       "claim_a": "CLM-ASD177-000",
       "claim_b": "CLM-jnpjPONCO049-000",
@@ -1638,7 +1677,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0018",
+      "tension_id": "TENS-0020",
       "entity": "GENE:FOXRED2",
       "claim_a": "CLM-108JvK-000",
       "claim_b": "CLM-jMolPSY052-000",
@@ -1654,7 +1693,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0019",
+      "tension_id": "TENS-0021",
       "entity": "GENE:GLP1R",
       "claim_a": "CLM-ASD187-000",
       "claim_b": "CLM-CONN02vD-000",
@@ -1670,7 +1709,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0020",
+      "tension_id": "TENS-0022",
       "entity": "GENE:GPER1",
       "claim_a": "CLM-111CvD-000",
       "claim_b": "CLM-jnpjPONCO184-000",
@@ -1686,7 +1725,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0021",
+      "tension_id": "TENS-0023",
       "entity": "GENE:GPR139",
       "claim_a": "CLM-110AvH-000",
       "claim_b": "CLM-CONN15vC-000",
@@ -1702,7 +1741,7 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0022",
+      "tension_id": "TENS-0024",
       "entity": "GENE:GRIA3",
       "claim_a": "CLM-102BvBp2-000",
       "claim_b": "CLM-jnpjPONCO069-000",
@@ -1718,45 +1757,13 @@
       "automatic_resolution": false
     },
     {
-      "tension_id": "TENS-0023",
+      "tension_id": "TENS-0025",
       "entity": "GENE:HDAC1",
       "claim_a": "CLM-107BvV-000",
       "claim_b": "CLM-107BvX-000",
       "classification": "ORTHOGONAL_AXIS_TENSION",
       "kis20_epistemic_axis": "CONFOUNDER_OR_COMPARTMENT_ATTENUATION",
       "description": "HDAC1 shows positive support in 107BvV (107B, grade A+) but refuted/negative outcome in 107BvX (107B, grade D).",
-      "resolution_status": "UNRESOLVED",
-      "possible_explanations": [
-        "Tissue, isoform, or ancestry context-dependence across suites",
-        "LD confounding or cell-type composition attenuation in one cohort",
-        "Differences in study rigor or statistical power"
-      ],
-      "automatic_resolution": false
-    },
-    {
-      "tension_id": "TENS-0024",
-      "entity": "GENE:HOMER1",
-      "claim_a": "CLM-105AvC-000",
-      "claim_b": "CLM-jnpjPONCO069-000",
-      "classification": "CONTEXT_DEPENDENCE",
-      "kis20_epistemic_axis": "CONFOUNDER_OR_COMPARTMENT_ATTENUATION",
-      "description": "HOMER1 shows positive support in 105AvC (105A, grade A+) but refuted/negative outcome in jnpjPONCO069 (jnpjPONCO, grade D).",
-      "resolution_status": "UNRESOLVED",
-      "possible_explanations": [
-        "Tissue, isoform, or ancestry context-dependence across suites",
-        "LD confounding or cell-type composition attenuation in one cohort",
-        "Differences in study rigor or statistical power"
-      ],
-      "automatic_resolution": false
-    },
-    {
-      "tension_id": "TENS-0025",
-      "entity": "GENE:IL7R",
-      "claim_a": "CLM-109FvE-000",
-      "claim_b": "CLM-jnpjPONCO037-000",
-      "classification": "CONTEXT_DEPENDENCE",
-      "kis20_epistemic_axis": "CONFOUNDER_OR_COMPARTMENT_ATTENUATION",
-      "description": "IL7R shows positive support in 109FvE (109F, grade A+) but refuted/negative outcome in jnpjPONCO037 (jnpjPONCO, grade D).",
       "resolution_status": "UNRESOLVED",
       "possible_explanations": [
         "Tissue, isoform, or ancestry context-dependence across suites",
@@ -2099,43 +2106,10 @@
     },
     {
       "hypothesis_id": "HYP-EC-0039",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: DNA_REPAIR <-> STIM1 (Adamic-Adar=5.65)",
-      "status": "PROPOSED",
-      "origin": {
-        "source_id": "CONN-00619",
-        "source_type": "CONN"
-      },
-      "supporting_evidence": [
-        "083FvB",
-        "084CvK",
-        "084DvAC",
-        "091LvR",
-        "104CvV",
-        "104DvV",
-        "108EvI",
-        "108EvQ",
-        "108HvL",
-        "108IvM"
-      ],
-      "alternative_explanations": [
-        "Graph topology artifact driven by high-degree study hubs",
-        "Entities co-occur via shared disease umbrella without direct molecular interaction"
-      ],
-      "falsification_criteria": [
-        "Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20)",
-        "Negative-control permutation shows link score within null expectation"
-      ],
-      "causal_status": "L0_HYPOTHESIS_ONLY",
-      "evidence_tier": "K4_SPECULATIVE_EXPLORATORY",
-      "priority_score": 82.3,
-      "review_status": "UNREVIEWED_AUTO_GENERATED"
-    },
-    {
-      "hypothesis_id": "HYP-EC-0040",
       "title": "Investigate predicted unexplored link: Predicted unexplored bridge: ORAI1 <-> BRCA1 (Adamic-Adar=5.55)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00620",
+        "source_id": "CONN-00652",
         "source_type": "CONN"
       },
       "supporting_evidence": [
@@ -2164,24 +2138,57 @@
       "review_status": "UNREVIEWED_AUTO_GENERATED"
     },
     {
-      "hypothesis_id": "HYP-EC-0041",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: FOXRED2 <-> GLP1R (Adamic-Adar=5.70)",
+      "hypothesis_id": "HYP-EC-0040",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: IL7R <-> STIM1 (Adamic-Adar=5.27)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00618",
+        "source_id": "CONN-00655",
         "source_type": "CONN"
       },
       "supporting_evidence": [
-        "108JvK",
-        "108JvM",
-        "108JvN",
-        "ASD045",
-        "ASD187",
+        "108EvI",
+        "108IvM",
+        "109FvE",
+        "109FvF",
+        "ASD008",
+        "ASD043",
+        "ASD064",
         "ATLAS_V9",
-        "CONN02BvD",
-        "CONN02v0",
-        "CONN02vD",
-        "CONN03CvA"
+        "CONN01vA",
+        "CONN02CvA"
+      ],
+      "alternative_explanations": [
+        "Graph topology artifact driven by high-degree study hubs",
+        "Entities co-occur via shared disease umbrella without direct molecular interaction"
+      ],
+      "falsification_criteria": [
+        "Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20)",
+        "Negative-control permutation shows link score within null expectation"
+      ],
+      "causal_status": "L0_HYPOTHESIS_ONLY",
+      "evidence_tier": "K4_SPECULATIVE_EXPLORATORY",
+      "priority_score": 82.3,
+      "review_status": "UNREVIEWED_AUTO_GENERATED"
+    },
+    {
+      "hypothesis_id": "HYP-EC-0041",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: ORAI1 <-> C4A (Adamic-Adar=5.23)",
+      "status": "PROPOSED",
+      "origin": {
+        "source_id": "CONN-00656",
+        "source_type": "CONN"
+      },
+      "supporting_evidence": [
+        "074DvE",
+        "110EvS",
+        "111CvH",
+        "111DvL",
+        "ASD010",
+        "ASD043",
+        "ASD067",
+        "ASD068",
+        "ASD079",
+        "ASD177"
       ],
       "alternative_explanations": [
         "Graph topology artifact driven by high-degree study hubs",
@@ -2198,10 +2205,10 @@
     },
     {
       "hypothesis_id": "HYP-EC-0042",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: NFKB1 <-> QUIESCENCE (Adamic-Adar=5.03)",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: NFKB1 <-> QUIESCENCE (Adamic-Adar=5.02)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00628",
+        "source_id": "CONN-00659",
         "source_type": "CONN"
       },
       "supporting_evidence": [
@@ -2231,23 +2238,23 @@
     },
     {
       "hypothesis_id": "HYP-EC-0043",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: NFKB1 <-> ESR2 (Adamic-Adar=4.99)",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: TPE_OLD <-> EIF5A (Adamic-Adar=4.95)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00629",
+        "source_id": "CONN-00662",
         "source_type": "CONN"
       },
       "supporting_evidence": [
-        "108DvQ",
-        "109FvJ",
-        "111CvD",
-        "ASD073",
-        "ASD074",
-        "ASD075",
-        "ASD076",
-        "ASD077",
-        "ASD078",
-        "ASD079"
+        "083FvD",
+        "084CvR",
+        "108DvN",
+        "108EvM",
+        "108HvN",
+        "109FvD",
+        "109FvO",
+        "111CvG",
+        "ASD034",
+        "ASD053"
       ],
       "alternative_explanations": [
         "Graph topology artifact driven by high-degree study hubs",
@@ -2264,23 +2271,23 @@
     },
     {
       "hypothesis_id": "HYP-EC-0044",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: IL7R <-> STIM1 (Adamic-Adar=5.29)",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: FOXRED2 <-> GLP1R (Adamic-Adar=5.69)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00624",
+        "source_id": "CONN-00651",
         "source_type": "CONN"
       },
       "supporting_evidence": [
-        "108EvI",
-        "108IvM",
-        "109FvE",
-        "109FvF",
-        "ASD008",
-        "ASD043",
-        "ASD064",
+        "108JvK",
+        "108JvM",
+        "108JvN",
+        "ASD045",
+        "ASD187",
         "ATLAS_V9",
-        "CONN01vA",
-        "CONN02CvA"
+        "CONN02BvD",
+        "CONN02v0",
+        "CONN02vD",
+        "CONN03CvA"
       ],
       "alternative_explanations": [
         "Graph topology artifact driven by high-degree study hubs",
@@ -2300,7 +2307,7 @@
       "title": "Investigate predicted unexplored link: Predicted unexplored bridge: NDUFS1 <-> TPE_OLD (Adamic-Adar=5.18)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00626",
+        "source_id": "CONN-00657",
         "source_type": "CONN"
       },
       "supporting_evidence": [
@@ -2330,23 +2337,23 @@
     },
     {
       "hypothesis_id": "HYP-EC-0046",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: ORAI1 <-> C4A (Adamic-Adar=5.26)",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: NFKB1 <-> DNA_REPAIR (Adamic-Adar=4.97)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00625",
+        "source_id": "CONN-00660",
         "source_type": "CONN"
       },
       "supporting_evidence": [
-        "074DvE",
-        "110EvS",
-        "111CvH",
-        "111DvL",
-        "ASD010",
-        "ASD043",
-        "ASD067",
-        "ASD068",
-        "ASD079",
-        "ASD177"
+        "083FvB",
+        "084CvK",
+        "084DvAC",
+        "091LvR",
+        "104CvV",
+        "104DvV",
+        "108DvQ",
+        "108EvQ",
+        "108HvL",
+        "108IvQ"
       ],
       "alternative_explanations": [
         "Graph topology artifact driven by high-degree study hubs",
@@ -2363,43 +2370,10 @@
     },
     {
       "hypothesis_id": "HYP-EC-0047",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: NDUFS1 <-> QUIESCENCE (Adamic-Adar=5.77)",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: SIRT5 <-> DNA_REPAIR (Adamic-Adar=6.46)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00617",
-        "source_type": "CONN"
-      },
-      "supporting_evidence": [
-        "083FvB",
-        "084CvN",
-        "108BvE-entergeno",
-        "108EvK",
-        "108HvK",
-        "109DvH",
-        "ASD004",
-        "ASD053",
-        "ASD054",
-        "ASD055"
-      ],
-      "alternative_explanations": [
-        "Graph topology artifact driven by high-degree study hubs",
-        "Entities co-occur via shared disease umbrella without direct molecular interaction"
-      ],
-      "falsification_criteria": [
-        "Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20)",
-        "Negative-control permutation shows link score within null expectation"
-      ],
-      "causal_status": "L0_HYPOTHESIS_ONLY",
-      "evidence_tier": "K4_SPECULATIVE_EXPLORATORY",
-      "priority_score": 82.3,
-      "review_status": "UNREVIEWED_AUTO_GENERATED"
-    },
-    {
-      "hypothesis_id": "HYP-EC-0048",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: SIRT5 <-> DNA_REPAIR (Adamic-Adar=6.25)",
-      "status": "PROPOSED",
-      "origin": {
-        "source_id": "CONN-00616",
+        "source_id": "CONN-00648",
         "source_type": "CONN"
       },
       "supporting_evidence": [
@@ -2428,24 +2402,24 @@
       "review_status": "UNREVIEWED_AUTO_GENERATED"
     },
     {
-      "hypothesis_id": "HYP-EC-0049",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: FOXRED2 <-> DNA_REPAIR (Adamic-Adar=5.31)",
+      "hypothesis_id": "HYP-EC-0048",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: NDUFS1 <-> QUIESCENCE (Adamic-Adar=5.75)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00623",
+        "source_id": "CONN-00650",
         "source_type": "CONN"
       },
       "supporting_evidence": [
         "083FvB",
-        "084CvK",
-        "084DvAC",
-        "091LvR",
-        "104CvV",
-        "104DvV",
-        "108EvQ",
-        "108HvL",
-        "108IvQ",
-        "108JvK"
+        "084CvN",
+        "108BvE-entergeno",
+        "108EvK",
+        "108HvK",
+        "109DvH",
+        "ASD004",
+        "ASD053",
+        "ASD054",
+        "ASD055"
       ],
       "alternative_explanations": [
         "Graph topology artifact driven by high-degree study hubs",
@@ -2461,11 +2435,11 @@
       "review_status": "UNREVIEWED_AUTO_GENERATED"
     },
     {
-      "hypothesis_id": "HYP-EC-0050",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: SIRT5 <-> BRCA1 (Adamic-Adar=5.13)",
+      "hypothesis_id": "HYP-EC-0049",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: SIRT5 <-> BRCA1 (Adamic-Adar=5.12)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00627",
+        "source_id": "CONN-00658",
         "source_type": "CONN"
       },
       "supporting_evidence": [
@@ -2494,11 +2468,44 @@
       "review_status": "UNREVIEWED_AUTO_GENERATED"
     },
     {
-      "hypothesis_id": "HYP-EC-0051",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: PDCD1 <-> DNA_REPAIR (Adamic-Adar=5.41)",
+      "hypothesis_id": "HYP-EC-0050",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: FOXRED2 <-> DNA_REPAIR (Adamic-Adar=5.51)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00621",
+        "source_id": "CONN-00653",
+        "source_type": "CONN"
+      },
+      "supporting_evidence": [
+        "083FvB",
+        "084CvK",
+        "084DvAC",
+        "091LvR",
+        "104CvV",
+        "104DvV",
+        "108EvQ",
+        "108HvL",
+        "108IvQ",
+        "108JvK"
+      ],
+      "alternative_explanations": [
+        "Graph topology artifact driven by high-degree study hubs",
+        "Entities co-occur via shared disease umbrella without direct molecular interaction"
+      ],
+      "falsification_criteria": [
+        "Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20)",
+        "Negative-control permutation shows link score within null expectation"
+      ],
+      "causal_status": "L0_HYPOTHESIS_ONLY",
+      "evidence_tier": "K4_SPECULATIVE_EXPLORATORY",
+      "priority_score": 82.3,
+      "review_status": "UNREVIEWED_AUTO_GENERATED"
+    },
+    {
+      "hypothesis_id": "HYP-EC-0051",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: PDCD1 <-> DNA_REPAIR (Adamic-Adar=5.89)",
+      "status": "PROPOSED",
+      "origin": {
+        "source_id": "CONN-00649",
         "source_type": "CONN"
       },
       "supporting_evidence": [
@@ -2531,7 +2538,7 @@
       "title": "Investigate predicted unexplored link: Predicted unexplored bridge: SRL <-> QUIESCENCE (Adamic-Adar=5.34)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00622",
+        "source_id": "CONN-00654",
         "source_type": "CONN"
       },
       "supporting_evidence": [
@@ -2561,10 +2568,10 @@
     },
     {
       "hypothesis_id": "HYP-EC-0053",
-      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: SRL <-> SARM1 (Adamic-Adar=4.99)",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: SRL <-> SARM1 (Adamic-Adar=4.96)",
       "status": "PROPOSED",
       "origin": {
-        "source_id": "CONN-00630",
+        "source_id": "CONN-00661",
         "source_type": "CONN"
       },
       "supporting_evidence": [

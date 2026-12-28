@@ -1,5 +1,5 @@
 # Pathway Context Pack: EPIGENETIC_AGEING (`PATHWAY:EPIGENETIC_AGEING`)
-- Studies: 17 | Suites: 7
+- Studies: 18 | Suites: 8
 
 ## Claims
 - `CLM-084EvG-000` (084EvG/084E): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (084E v1.0.0, ENTER-SIS 4.4, Exec=A+, Bio=A, buckets=SUPPORTED)', 'title': 'Breast Epigenetic Ageing and Cellular Maintenance Methylome (450K Outside TCGA)'}`

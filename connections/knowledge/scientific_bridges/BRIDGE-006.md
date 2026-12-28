@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 82 across 23 suites (082A, 108J, 112A, 112D, ASD, CONN03C, CONN07A, CONN08, CONN10, CONN25, EMOL02, EMOL03)
+- **Matched Live Studies:** 89 across 24 suites (082A, 108J, 112A, 112D, ASD, CONN03C, CONN07A, CONN08, CONN10, CONN25, EMOL02, EMOL03)
 
 ## Summary
 Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp metabolomics with proteostasis stress across neurodegenerative and metabolic studies.
@@ -24,8 +24,8 @@ Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp meta
 - `CONN03CvD` (CONN03C, rigor=S1_GOLD/100.0, finding=A+): GTEx v8 Wakefield ABF Colocalization & HYP-EC-0009 Firewall for FOXRED2, TXNDC16, KMO & IDO1
 
 ## Contradictory / Opposing Evidence
-- `TENS-0018`
-- `TENS-0051`
+- `TENS-0020`
+- `TENS-0056`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 197 across 39 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 109F, 110A, 110B)
+- **Matched Live Studies:** 235 across 40 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 109F, 110A, 110B)
 
 ## Summary
 Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic autoimmunity with microglial activation and neuroinflammatory cascades in neurodegenerative suites.
@@ -24,9 +24,9 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `ASD114` (ASD, rigor=S1_GOLD/100.0, finding=A+): Alu-Element dsRNA Editing vs. `MDA5` (`IFIH1`)–`OAS1`–`RNASEL` Innate Sensing in ASD Cortex
 
 ## Contradictory / Opposing Evidence
-- `TENS-0083`
-- `TENS-0123`
-- `TENS-0130`
+- `TENS-0089`
+- `TENS-0129`
+- `TENS-0136`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

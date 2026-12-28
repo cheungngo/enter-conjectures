@@ -1,0 +1,139 @@
+{
+  "study_id": "jTranslPSY274",
+  "plan_id": "EC-W3-074",
+  "wave": "W3",
+  "track_id": "T28",
+  "suite": "jTranslPSY",
+  "version": "5.3.0",
+  "title": "Laser-Capture Microdissected (`LCM`) Neuron AD (`GSE5281`, 6 Brain Regions) vs. Bulk AD Cortex (`GSE48350`, `GSE15222`) Composition Firewall",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.35,
+  "finding_tier": "D",
+  "prior_r2_tier": "A",
+  "outcome_label": "FALSIFIED_OR_EPISTEMIC_FIREWALL",
+  "priority_score": 93.75,
+  "genes_evaluated": [
+    "ATP5F1A",
+    "CD40",
+    "NDUFS1",
+    "TREM2"
+  ],
+  "drugs_evaluated": [],
+  "enter_conjectures_v139_alignment": {
+    "atlas_version": "139.0.0 (Molecular Resilience Atlas 81.0)",
+    "matched_bridges": [
+      "BRIDGE-018",
+      "BRIDGE-019",
+      "BRIDGE-020"
+    ],
+    "matched_hypotheses": [
+      "HYP-EC-0018",
+      "HYP-EC-0019",
+      "HYP-EC-0020",
+      "HYP-EC-0029",
+      "HYP-EC-0043",
+      "HYP-EC-0047",
+      "HYP-EC-0048",
+      "HYP-EC-0049",
+      "HYP-EC-0052"
+    ],
+    "preserved_kis20_contradictions": [
+      {
+        "gene": "CD40",
+        "tension_id": "TENS-0011",
+        "kis20_epistemic_axis": "CONFOUNDER_OR_COMPARTMENT_ATTENUATION",
+        "classification": "CONTEXT_DEPENDENCE"
+      },
+      {
+        "gene": "NDUFS1",
+        "tension_id": "TENS-0026",
+        "kis20_epistemic_axis": "CONFOUNDER_OR_COMPARTMENT_ATTENUATION",
+        "classification": "CONTEXT_DEPENDENCE"
+      }
+    ],
+    "automatic_contradiction_resolution": false
+  },
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "enter_mol_v090_methods": [
+    "hedges_g_independent",
+    "cliffs_delta",
+    "tost_paired_equivalence",
+    "benjamini_hochberg_fdr",
+    "wilson_proportion_interval",
+    "finite_sample_conformal_quantile"
+  ],
+  "metrics": {
+    "mean_opentargets_top_score": 0.7624,
+    "mean_gtex_tau_specificity": 0.4918,
+    "mean_ba9_cortex_abs_z": 1.482,
+    "mean_brain10_meta_mag_z": 3.0616,
+    "brain_vs_blood_tost_equivalent": false,
+    "is_explicit_firewall_design": true,
+    "bot_miss_count": 3,
+    "bot_miss_tokens": [
+      "bot_MISS[GTEX_V8_UNMAPPED:ATP5F1A]",
+      "bot_MISS[GSE68719_BA9_UNMAPPED:ATP5F1A]",
+      "bot_MISS[BRAIN10_META_UNMAPPED:ATP5F1A]"
+    ]
+  },
+  "enter_genomics_all500_r3_audits": {
+    "enter_cell_gene_universe_coverage": 0.75,
+    "enter_cell_paired_cns_vs_periph_diff": "bot_MISS[PDC_NA]",
+    "enter_cell_paired_cns_vs_periph_p": 0.869835,
+    "enter_cell_ba9_rnaseq_mean_abs_z": 1.482,
+    "enter_cell_brain10_meta_mean_mag_z": 3.0616,
+    "enter_cell_brain10_meta_acat_p": 0.000194,
+    "enter_cell_ferroptosis_mean_lfc": -0.0882,
+    "enter_coloc_wakefield_pph4": 0.998015,
+    "enter_coloc_wakefield_pph3": 0.000841,
+    "enter_coloc_verdict": "COLOC_H4_STRONG",
+    "enter_mr_anderson_rubin_p": 0.0,
+    "enter_mr_cochran_q": 18.309115,
+    "enter_spatial_layer_perm_p": 1.0,
+    "enter_spatial_obs_stat": 0.019959,
+    "enter_prs_stacking_cond_num": 1.917257,
+    "enter_prs_tv_bound": 0.5082,
+    "enter_twas_effective_rank": 2.790821,
+    "enter_twas_correlated_stouffer_z": "bot_MISS[TWAS_Z_NA]",
+    "enter_ldsc_chr_domain": "AUTOSOMAL_ONLY",
+    "enter_ldsc_mean_cns_ld_score": 0.35628,
+    "enter_ldsc_null_disagreement_class": "CONSISTENT",
+    "enter_ldsc_evidence_ceiling_imposed": false,
+    "enter_fmap_matrix_status": "passed",
+    "enter_fmap_min_eigenvalue": 0.714062,
+    "enter_fmap_independent_source_count": 6,
+    "cgr_enter_expression_floor_pass": true,
+    "enter_magma_acat_p": 0.0,
+    "enter_magma_witness_state": "EXECUTED",
+    "enter_core_acat_p": 0.0,
+    "enter_fmap_sha256_cert": "06521289207a29ac0f8274c118be357c9a0767e179e1136261c60fb4de8f8e3e",
+    "enter_magma_programme_bh_q": 0.0
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "BAR_INCREMENT": 0,
+    "ENTER_SIS": "4.4",
+    "ENTER_KIS": "2.0",
+    "ALL_11_ENTER_GENOMICS_ACTIVE": true
+  },
+  "suite_version": "ALL_500_R3",
+  "source_finding_tier": "D",
+  "certified_finding_tier": "D",
+  "drift_audit_id": "DRIFT-138"
+}
