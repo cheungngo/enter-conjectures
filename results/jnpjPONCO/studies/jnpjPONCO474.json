@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO474",
+  "wave": "Wave_5",
+  "track_id": "Track W5-8",
+  "track_name": "Oncology Drug Supply-Chain Resilience, Withdrawals & Post-Marketing Safety (`ChEMBL Drug Warnings` \u00d7 `OpenFDA Drug Shortages` \u00d7 `OpenFDA Recalls/Enforcement`)",
+  "title": "OpenFDA FAERS Polypharmacy & Serious-Outcome Rate Across 12 Targeted & Immunotherapy Agents",
+  "enter_conjectures_anchor": "Wave-4 jnpjPONCO348/367 (FAERS W4), rDrugN_W4",
+  "packages_used": [
+    "enter_core",
+    "enter_prs",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "OpenFDA_FAERS_Oncology_API",
+    "ChEMBL_Drug_Warnings_API",
+    "CPIC_GeneDrug_Pairs"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 100868,
+  "primary_metric": 0.491298,
+  "primary_p": 0.0,
+  "key_finding": "FAERS Serious-Event OR (ICIs vs EGFR TKIs) = 0.491 (ICI 96.0% vs EGFR 98.0%, p=1.52e-62).",
+  "metrics": {
+    "or_serious": 0.491298,
+    "ici_rate": 0.959727,
+    "egfr_rate": 0.9798
+  },
+  "wave_idx": 5,
+  "study_num": 474,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.98031,
+  "oof_prob_lowo5": 0.97916,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

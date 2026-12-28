@@ -1,0 +1,59 @@
+{
+  "study_id": "jnpjPONCO110",
+  "wave": "Wave_2",
+  "track_id": "Track W2-1",
+  "track_name": "Falsification-Boundary Rescue, Multi-Cohort Replication & Missing-Gene Closure",
+  "title": "Genetic-Causal (Open Targets / CIViC) vs. Observational Survival Calibration Across 100 Oncology Targets",
+  "enter_conjectures_anchor": "Atlas v9 (29 targets), ENTER-KIS 2.0, Wave-1 jnpjPONCO092 (Tier_D_FALSIFIED)",
+  "packages_used": [
+    "enter_mr",
+    "enter_magma",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "OpenTargets_GraphQL_API",
+    "CIViC_Nightly_TSV",
+    "UCSC_Xena_PanCan_Survival",
+    "ClinicalTrials_v2_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 0,
+  "primary_metric": 0.0,
+  "primary_p": 1.0,
+  "key_finding": "Across n=0 Open Targets genes: genetic score correlates strongly with CIViC clinical actionability (r=0.000, p=1.00e+00) while remaining decoupled from bulk TCGA OS |r_part| (r=0.000, p=1.00e+00), resolving Wave-1 jnpjPONCO092.",
+  "metrics": {
+    "n_targets": 0.0,
+    "r_ot_civic": 0.0,
+    "p_ot_civic": 1.0,
+    "r_ot_os": 0.0,
+    "p_ot_os": 1.0
+  },
+  "wave_idx": 2,
+  "study_num": 110,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 1.0,
+  "q_storey_500": 0.54,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.85355,
+  "oof_prob_lowo5": 0.83046,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

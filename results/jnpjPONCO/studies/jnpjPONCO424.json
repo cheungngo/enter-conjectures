@@ -1,0 +1,78 @@
+{
+  "study_id": "jnpjPONCO424",
+  "wave": "Wave_5",
+  "track_id": "Track W5-3",
+  "track_name": "Next-Generation Oncology Modalities: ADC Payloads (MMAE, Exatecan/DXd), Menin (`Revumenib`), PROTACs & Medicinal Chemistry (`PubChem` \u00d7 `ChEMBL` \u00d7 `enter-mol` v0.9.0)",
+  "title": "ChEMBL Drug Warnings (`drug_warning`) Black-Box & Withdrawal Toxicity Taxonomy Across Drug Classes",
+  "enter_conjectures_anchor": "Wave-4 jnpjPONCO367 (FAERS cardiac), Wave-3 jnpjPONCO261 (SPL boxed)",
+  "packages_used": [
+    "enter_core",
+    "cgr_enter",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "ChEMBL_Drug_Warnings_API",
+    "OpenFDA_FAERS_Oncology_API",
+    "ChEMBL_Drug_Indications_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 200,
+  "primary_metric": 60.1,
+  "primary_p": 1e-06,
+  "key_finding": "ChEMBL drug_warnings (n=200): non-uniform organ toxicity (chi2=60.1, p=5.03e-07); top=[('Unclassified', 23), ('cardiotoxicity', 22), ('teratogenicity', 17)].",
+  "metrics": {
+    "warning_types": {
+      "Black Box Warning": 200
+    },
+    "top5_classes": [
+      [
+        "Unclassified",
+        23
+      ],
+      [
+        "cardiotoxicity",
+        22
+      ],
+      [
+        "teratogenicity",
+        17
+      ],
+      [
+        "hematological toxicity",
+        17
+      ],
+      [
+        "psychiatric toxicity",
+        16
+      ]
+    ]
+  },
+  "wave_idx": 5,
+  "study_num": 424,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 4e-06,
+  "q_storey_500": 2e-06,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.94035,
+  "oof_prob_lowo5": 0.94834,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

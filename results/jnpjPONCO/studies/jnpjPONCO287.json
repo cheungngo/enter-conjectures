@@ -1,0 +1,60 @@
+{
+  "study_id": "jnpjPONCO287",
+  "wave": "Wave_3",
+  "track_id": "Track W3-9",
+  "track_name": "Cross-Organ Neuro-Immuno-Metabolic & Viral-Restriction Transfer (`CONN01C`/`CONN02C`/`CONN04C` \u00d7 Precision Oncology)",
+  "title": "SVHT (Singular-Value Hard-Thresholding) Orthogonal Decomposition of 54 GTEx Tissues \u00d7 109 Frozen Genes (`CONN01C`)",
+  "enter_conjectures_anchor": "CONN01C (54-tissue SVHT), GTEx v8",
+  "packages_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "GTEx_v8_Median_TPM_GCT",
+    "UCSC_Xena_TOIL_RSEM_TPM",
+    "UCSC_Xena_PanCan_Survival",
+    "UCSC_Xena_PanCan_ImmuneSubtypes"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 5670,
+  "primary_metric": 0.939286,
+  "primary_p": 0.0,
+  "key_finding": "CONN01C Gavish-Donoho SVHT decomposition of GTEx v8 (105 frozen genes \u00d7 54 tissues): optimal rank k*=15 explains 93.9% of normal human physiological variance.",
+  "metrics": {
+    "svht_rank_k": 15.0,
+    "var_explained": 0.939286,
+    "matrix_shape": [
+      105,
+      54
+    ]
+  },
+  "wave_idx": 3,
+  "study_num": 287,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.78348,
+  "oof_prob_lowo5": 0.76391,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

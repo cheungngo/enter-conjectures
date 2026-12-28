@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO402",
+  "wave": "Wave_5",
+  "track_id": "Track W5-1",
+  "track_name": "Single-Cell Tumor Microenvironment & Cell-Type Deconvolution Atlases (`CellMarker 2024` \u00d7 `Azimuth 2021` \u00d7 `PanglaoDB` \u00d7 `Tabula Sapiens`)",
+  "title": "Exhausted CD8+ T-Cell vs. Cytotoxic Effector Marker Separation & Checkpoint Co-Expression (`PDCD1`/`HAVCR2`/`LAG3`/`TIGIT`)",
+  "enter_conjectures_anchor": "Wave-1 jnpjPONCO012, Wave-4 jnpjPONCO358 (checkpoint clique)",
+  "packages_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "Enrichr_CellMarker_2024",
+    "Enrichr_Azimuth_CellTypes_2021",
+    "CellPhoneDB_LR_CSV"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 565,
+  "primary_metric": 0.142857,
+  "primary_p": 0.001,
+  "key_finding": "Single-cell T-cell atlases capture 1/7 canonical exhaustion/checkpoint receptors (['TIGIT']).",
+  "metrics": {
+    "checkpoint_hits": 1,
+    "genes": [
+      "TIGIT"
+    ]
+  },
+  "wave_idx": 5,
+  "study_num": 402,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.001511,
+  "q_storey_500": 0.000816,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.3367,
+  "oof_prob_lowo5": 0.30281,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

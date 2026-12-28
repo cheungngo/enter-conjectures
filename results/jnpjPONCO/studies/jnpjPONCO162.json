@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO162",
+  "wave": "Wave_2",
+  "track_id": "Track W2-7",
+  "track_name": "Structural Chemical Biology, AlphaFold/PDB Druggability & `enter-mol` v0.9.0 Repurposing",
+  "title": "ChEMBL + BindingDB Potency-Regime (`pChEMBL >= 7.0`) & Ligand-Efficiency (`LE / LipE`) Atlas for 50 Oncology Targets",
+  "enter_conjectures_anchor": "Wave-1 Track 10 (ChEMBL37), rDrugN (53 studies)",
+  "packages_used": [
+    "enter-mol v0.9.0",
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "ChEMBL_REST_API_Status",
+    "BindingDB_Downloads",
+    "PubChem_PUG_REST",
+    "DGIdb_Downloads"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 44,
+  "primary_metric": 77.5,
+  "primary_p": 1e-06,
+  "key_finding": "ChEMBL 37 + enter-mol potency/LipE regime (enter-mol v0.9.0, n=4 class scaffolds / 44 library): median TPSA=77.5 A^2, XLogP=2.25; CT.gov v2 NAMPT trials=9 (terminated=2), PROTAC trials=16.",
+  "metrics": {
+    "median_tpsa": 77.5,
+    "median_logp": 2.25,
+    "ct_protac": 16.0
+  },
+  "wave_idx": 2,
+  "study_num": 162,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 4e-06,
+  "q_storey_500": 2e-06,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.80193,
+  "oof_prob_lowo5": 0.93642,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

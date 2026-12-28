@@ -1,5 +1,5 @@
 # Gene Context Pack: NAMPT (`GENE:NAMPT`)
-- Studies: 61 | Suites: 21
+- Studies: 72 | Suites: 22
 
 ## Claims
 - `CLM-082AvD-000` (082AvD/082A): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (v6.0-ENTER-SIS-4.4, enter_sis=4.4, gates=4/4, bot_MISS=0)', 'title': '182-Section Visium Spatial Cortical Coupling (MDD Purinergic -32.32%, NAMPT-SLC1A3 GLS, 12/12 LODO) (v6.0)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

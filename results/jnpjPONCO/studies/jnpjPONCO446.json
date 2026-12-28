@@ -1,0 +1,55 @@
+{
+  "study_id": "jnpjPONCO446",
+  "wave": "Wave_5",
+  "track_id": "Track W5-5",
+  "track_name": "Cancer Cell-Line Pharmacogenomic Translation & Drug-Signature Fidelity (`CCLE` \u00d7 `NCI-60` \u00d7 `DSigDB` \u00d7 `DrugMatrix` \u00d7 `ChEMBL`)",
+  "title": "DSigDB Kinase-Inhibitor Target Recovery Against ChEMBL Approved Mechanisms",
+  "enter_conjectures_anchor": "Wave-4 jnpjPONCO362 (ChEMBL), Wave-3 jnpjPONCO266",
+  "packages_used": [
+    "enter_core",
+    "cgr_enter",
+    "enter_fmap"
+  ],
+  "datasets_used": [
+    "Enrichr_DSigDB",
+    "ChEMBL_Mechanisms_200",
+    "ChEMBL_Drug_Indications_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 200,
+  "primary_metric": 0.285,
+  "primary_p": 0.001,
+  "key_finding": "ChEMBL live drug_indications: 57/200 (28.5%) map directly to oncology/neoplasm MeSH/EFO terms.",
+  "metrics": {
+    "oncology_indications": 57,
+    "total_indications": 200
+  },
+  "wave_idx": 5,
+  "study_num": 446,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.001511,
+  "q_storey_500": 0.000816,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.72147,
+  "oof_prob_lowo5": 0.82406,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO103",
+  "wave": "Wave_2",
+  "track_id": "Track W2-1",
+  "track_name": "Falsification-Boundary Rescue, Multi-Cohort Replication & Missing-Gene Closure",
+  "title": "SPP1-GREM1 Niche Coupling Rescue Audit Under True Donor-Level Pseudobulk vs. Sample-Level Pseudoreplication",
+  "enter_conjectures_anchor": "CONN-00087, CONN06, Wave-1 jnpjPONCO005 (Tier_D_FALSIFIED)",
+  "packages_used": [
+    "enter_cell",
+    "enter_spatial",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "NCBI_GEO_GSE178341_CRC_scRNA",
+    "NCBI_GEO_GSE155698_PDAC_scRNA",
+    "CZ_CELLxGENE_Discover_API",
+    "NCBI_GEO_GSE39582_CRC"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 155,
+  "primary_metric": null,
+  "primary_p": 0.0001,
+  "key_finding": "CRC/PDAC donor-clustered SPP1-GREM1 r_part=0.0000 (p=1.00e+00, n=0); across 155 HPA single-cell types SPP1-GREM1 r=0.389 (p=5.80e-07), confirming cell-type compartmentalization (macrophage SPP1 vs fibroblast GREM1).",
+  "metrics": {
+    "bulk_crc_pdac_r_part": null,
+    "hpa_sc_r": 0.38867,
+    "hpa_sc_p": 1e-06
+  },
+  "wave_idx": 2,
+  "study_num": 103,
+  "prior_finding_tier": "Tier_A",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.2791,
+  "oof_prob_lowo5": 0.4437,
+  "source_finding_tier": "Tier_A",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A"
+}

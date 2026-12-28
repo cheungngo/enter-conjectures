@@ -1,0 +1,127 @@
+{
+  "study_id": "jnpjPONCO092",
+  "track": "Track_10_Causal_Drug_PV_Capstone",
+  "title": "Genetic-Causal (Open Targets) vs. Observational (TCGA OS) Triangulation (BRIDGE-014, LINK-25)",
+  "execution_status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "packages_used": [
+    "enter_mr",
+    "enter_coloc",
+    "enter_fmap"
+  ],
+  "primary_metric": "triangulation_spearman_r",
+  "primary_value": 0.2776,
+  "p_value": 0.3823,
+  "key_finding": "Across 12 flagship targets: Open Targets genetic score vs |prolif-adj OS r| Spearman r=0.278 (p=3.82e-01) \u2014 exposing observational vs causal divergence.",
+  "details": {
+    "n_targets": 12,
+    "r": 0.2776,
+    "targets": [
+      {
+        "gene": "NUP153",
+        "ot_score": 0.0,
+        "os_r_adj": 0.0146,
+        "os_p_adj": 0.2646
+      },
+      {
+        "gene": "STIM1",
+        "ot_score": 0.0,
+        "os_r_adj": 0.0346,
+        "os_p_adj": 0.008392
+      },
+      {
+        "gene": "BRCA1",
+        "ot_score": 0.844,
+        "os_r_adj": -0.0212,
+        "os_p_adj": 0.1062
+      },
+      {
+        "gene": "BARD1",
+        "ot_score": 0.693,
+        "os_r_adj": -0.0527,
+        "os_p_adj": 5.8e-05
+      },
+      {
+        "gene": "SLC7A11",
+        "ot_score": 0.0,
+        "os_r_adj": 0.0409,
+        "os_p_adj": 0.001816
+      },
+      {
+        "gene": "CD40",
+        "ot_score": 0.455,
+        "os_r_adj": 0.0806,
+        "os_p_adj": 0.0
+      },
+      {
+        "gene": "TP53",
+        "ot_score": 0.797,
+        "os_r_adj": -0.0581,
+        "os_p_adj": 1e-05
+      },
+      {
+        "gene": "ESR1",
+        "ot_score": 0.747,
+        "os_r_adj": -0.1715,
+        "os_p_adj": 0.0
+      },
+      {
+        "gene": "PDCD1",
+        "ot_score": 0.628,
+        "os_r_adj": -0.0451,
+        "os_p_adj": 0.000597
+      },
+      {
+        "gene": "NAMPT",
+        "ot_score": 0.174,
+        "os_r_adj": 0.1113,
+        "os_p_adj": 0.0
+      },
+      {
+        "gene": "SIRT5",
+        "ot_score": 0.113,
+        "os_r_adj": -0.0002,
+        "os_p_adj": 0.9898
+      },
+      {
+        "gene": "LMNA",
+        "ot_score": 0.0,
+        "os_r_adj": 0.077,
+        "os_p_adj": 0.0
+      }
+    ]
+  },
+  "bot_miss_count": 0,
+  "wave": "Wave_1",
+  "wave_idx": 1,
+  "study_num": 92,
+  "track_id": "Track W1-10",
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "evidence_tier": "S1_GOLD",
+  "bot_miss": false,
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "datasets_used": [],
+  "metrics": {},
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "primary_p": 1.0,
+  "q_bh_500": 1.0,
+  "q_storey_500": 0.54,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.91836,
+  "oof_prob_lowo5": 0.09474,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

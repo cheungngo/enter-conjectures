@@ -1,0 +1,54 @@
+{
+  "study_id": "jnpjPONCO464",
+  "wave": "Wave_5",
+  "track_id": "Track W5-7",
+  "track_name": "Disease-Ontology Pleiotropy, Germline-Somatic Overlap & Clinical NGS Panel Coverage (`DisGeNET` \u00d7 `OMIM` \u00d7 `cBioPortal Gene Panels` \u00d7 `GDC Cases`)",
+  "title": "Non-Oncologic Pleiotropy Firewall: `DisGeNET` Overlap Between Cancer Drivers and Neuropsychiatric/Metabolic Diseases",
+  "enter_conjectures_anchor": "jMolPSY_R5 (500-study psychiatry), rNutr_W4 (401-study nutrition)",
+  "packages_used": [
+    "enter_core",
+    "enter_mr",
+    "enter_ldsc"
+  ],
+  "datasets_used": [
+    "Enrichr_DisGeNET",
+    "Enrichr_OMIM_Disease",
+    "Enrichr_MSigDB_Hallmark"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 491,
+  "primary_metric": 3,
+  "primary_p": 0.588706,
+  "key_finding": "OMIM cancer vs neuro/metabolic Mendelian pleiotropy: 3 shared genes (hypergeom p=0.5887).",
+  "metrics": {
+    "cancer_neuro_overlap": 3
+  },
+  "wave_idx": 5,
+  "study_num": 464,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.802052,
+  "q_storey_500": 0.433108,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.58392,
+  "oof_prob_lowo5": 0.52957,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

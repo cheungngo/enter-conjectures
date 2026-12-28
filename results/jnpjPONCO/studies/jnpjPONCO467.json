@@ -1,0 +1,54 @@
+{
+  "study_id": "jnpjPONCO467",
+  "wave": "Wave_5",
+  "track_id": "Track W5-7",
+  "track_name": "Disease-Ontology Pleiotropy, Germline-Somatic Overlap & Clinical NGS Panel Coverage (`DisGeNET` \u00d7 `OMIM` \u00d7 `cBioPortal Gene Panels` \u00d7 `GDC Cases`)",
+  "title": "DisGeNET \u00d7 CPIC Pharmacogene Overlap: Genetic Disease Liability vs. Drug-Metabolism Polymorphism Orthogonality",
+  "enter_conjectures_anchor": "Wave-4 jnpjPONCO319 (CPIC-Atlas orthogonality), ENTER-KIS 2.0",
+  "packages_used": [
+    "enter_core",
+    "enter_coloc",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "Enrichr_DisGeNET",
+    "CPIC_GeneDrug_Pairs",
+    "Enrichr_OMIM_Disease"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 132,
+  "primary_metric": 4,
+  "primary_p": 0.001,
+  "key_finding": "CPIC pharmacogenes (132 genes) show near-zero overlap (4) with OMIM cancer syndromes, confirming ADME-vs-oncogenesis orthogonality.",
+  "metrics": {
+    "cpic_omim_cancer_overlap": 4
+  },
+  "wave_idx": 5,
+  "study_num": 467,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.001511,
+  "q_storey_500": 0.000816,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.34679,
+  "oof_prob_lowo5": 0.20677,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

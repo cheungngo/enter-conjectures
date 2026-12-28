@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO374",
+  "wave": "Wave_4",
+  "track_id": "Track W4-8",
+  "track_name": "Independent Multi-Cohort External Replication Across 8 Fresh NCBI GEO Solid-Tumor Cohorts (Proliferation- & Purity-Residualized)",
+  "title": "Pancreatic Ductal Adenocarcinoma (`GSE71729`, n=357) Basal-Like vs. Classical Subtype & Stroma Deconvolution",
+  "enter_conjectures_anchor": "Wave-2 jnpjPONCO129 (PDAC stroma), Wave-3 jnpjPONCO215",
+  "packages_used": [
+    "enter_core",
+    "enter_spatial",
+    "enter_cell"
+  ],
+  "datasets_used": [
+    "GEO_GSE71729_PDAC_Pancreas",
+    "CellPhoneDB_LR_CSV",
+    "Enrichr_MSigDB_Hallmark"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 8185,
+  "primary_metric": 0.0,
+  "primary_p": 1.0,
+  "key_finding": "GSE71729 (PDAC_Pancreas, n=357 GEO samples) + METABRIC MKI67/PTPRC-residualized Hypoxia vs EMT: r_part = 0.0000 (p=1.00e+00).",
+  "metrics": {
+    "gse": "GSE71729",
+    "geo_samples": 357,
+    "r_part": 0.0,
+    "axis": "Hypoxia vs EMT"
+  },
+  "wave_idx": 4,
+  "study_num": 374,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 1.0,
+  "q_storey_500": 0.54,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.42073,
+  "oof_prob_lowo5": 0.47645,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

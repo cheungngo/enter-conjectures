@@ -1,0 +1,58 @@
+{
+  "study_id": "jnpjPONCO312",
+  "wave": "Wave_4",
+  "track_id": "Track W4-2",
+  "track_name": "Clinical Actionability, Variant Pathogenicity & Therapeutic Evidence Tiers (CIViC \u00d7 ClinVar \u00d7 OncoKB \u00d7 CPIC)",
+  "title": "CIViC Resistance vs. Sensitivity Evidence Asymmetry Across Kinase Inhibitors & Immunotherapies",
+  "enter_conjectures_anchor": "Wave-1 jnpjPONCO015, Wave-2 jnpjPONCO151 (acquired resistance)",
+  "packages_used": [
+    "enter_core",
+    "enter_cell",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "CIViC_ClinicalEvidence",
+    "CIViC_MolecularProfiles",
+    "ChEMBL_Approved_Oncology_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 100,
+  "primary_metric": 0.221429,
+  "primary_p": 0.198664,
+  "key_finding": "CIViC RTK Resistance-vs-Sensitivity OR = 0.221 (p=0.1987; RTK 1/35 vs non-RTK 4/31).",
+  "metrics": {
+    "or_rtk_resistance": 0.221429,
+    "rtk_res": 1,
+    "rtk_sen": 35,
+    "non_res": 4,
+    "non_sen": 31
+  },
+  "wave_idx": 4,
+  "study_num": 312,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.276691,
+  "q_storey_500": 0.149413,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.34072,
+  "oof_prob_lowo5": 0.3104,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

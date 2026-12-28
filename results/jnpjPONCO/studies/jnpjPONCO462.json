@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO462",
+  "wave": "Wave_5",
+  "track_id": "Track W5-7",
+  "track_name": "Disease-Ontology Pleiotropy, Germline-Somatic Overlap & Clinical NGS Panel Coverage (`DisGeNET` \u00d7 `OMIM` \u00d7 `cBioPortal Gene Panels` \u00d7 `GDC Cases`)",
+  "title": "`DisGeNET` Multi-Disease Pleiotropy of Core Oncology Drivers (`TP53`, `EGFR`, `BRCA1`, `KRAS`, `PIK3CA`, `PTEN`)",
+  "enter_conjectures_anchor": "Wave-4 jnpjPONCO386 (inverse comorbidity), jMolPSY_R5",
+  "packages_used": [
+    "enter_core",
+    "enter_coloc",
+    "enter_ldsc"
+  ],
+  "datasets_used": [
+    "Enrichr_DisGeNET",
+    "Enrichr_OMIM_Disease",
+    "GDC_API_Genes_Top"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 1759,
+  "primary_metric": 1.25,
+  "primary_p": 0.429467,
+  "key_finding": "OMIM Disease pleiotropy (n=90 terms): GDC drivers mean 1.25 diseases vs background 1.28 (MWU p=0.4295).",
+  "metrics": {
+    "n_omim_terms": 90,
+    "driver_mean": 1.25,
+    "bg_mean": 1.282621
+  },
+  "wave_idx": 5,
+  "study_num": 462,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.593186,
+  "q_storey_500": 0.320321,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.76662,
+  "oof_prob_lowo5": 0.65629,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

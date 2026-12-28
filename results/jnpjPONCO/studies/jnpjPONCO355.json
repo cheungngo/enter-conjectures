@@ -1,0 +1,54 @@
+{
+  "study_id": "jnpjPONCO355",
+  "wave": "Wave_4",
+  "track_id": "Track W4-6",
+  "track_name": "Functional Protein-Interaction Modules, Synthetic Lethality & Open Targets Genetic-Tractability Scoring (STRING v12 \u00d7 Open Targets \u00d7 GDC)",
+  "title": "SWI/SNF Chromatin-Remodeling Complex (`ARID1A`, `SMARCA4`, `PBRM1`) Co-Vulnerability Network",
+  "enter_conjectures_anchor": "Wave-2 jnpjPONCO135 (epigenetic synthetic lethality)",
+  "packages_used": [
+    "enter_core",
+    "enter_fmap",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "STRING_v12_Network_API",
+    "HGNC_Complete_Set_TSV",
+    "OpenTargets_GraphQL_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 4,
+  "primary_metric": 0.75,
+  "primary_p": 0.005,
+  "key_finding": "SWI/SNF\u2013PRC2 epigenetic antagonism module shows 3/4 high-confidence STRING v12 edges.",
+  "metrics": {
+    "swi_prc2_edges": 3
+  },
+  "wave_idx": 4,
+  "study_num": 355,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.007375,
+  "q_storey_500": 0.003982,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.95251,
+  "oof_prob_lowo5": 0.98723,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

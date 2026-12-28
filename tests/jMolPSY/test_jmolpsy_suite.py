@@ -1,4 +1,4 @@
-"""End-to-end -O-safe verification suite for Suite jMolPSY (Complete W1-W5 500 studies, v140.0.0, DRIFT-134)."""
+"""End-to-end -O-safe verification suite for Suite jMolPSY (Complete W1-W5 500 studies, v141.0.0, DRIFT-134)."""
 from __future__ import annotations
 
 import ast
@@ -22,10 +22,10 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_jmolpsy_repo_and_grader_versions() -> None:
-    _check(enter_conjectures.__version__ == "140.0.0", f"Expected 140.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.124.0", f"Expected 2.124.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.124.0", f"Expected grader 2.124.0, got {enter_conjectures_grader.__version__}")
-    _check(len(enter_conjectures.__suites__) == 142, f"Expected 142 suites, got {len(enter_conjectures.__suites__)}")
+    _check(enter_conjectures.__version__ == "141.0.0", f"Expected 141.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.125.0", f"Expected 2.125.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.125.0", f"Expected grader 2.125.0, got {enter_conjectures_grader.__version__}")
+    _check(len(enter_conjectures.__suites__) == 143, f"Expected 143 suites, got {len(enter_conjectures.__suites__)}")
     _check("jMolPSY" in enter_conjectures.__suites__, "jMolPSY missing from __suites__")
 
 
@@ -86,13 +86,13 @@ def test_jmolpsy_merkle_manifest_and_500_studies() -> None:
 
 
 def test_jmolpsy_grader_and_drift134_decoupled_tiers() -> None:
-    sg = json.loads((REPO / "results" / "grader" / "study_grades_4062.json").read_text(encoding="utf-8"))["studies"]
-    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_4062_studies.json").read_text(encoding="utf-8"))["findings"]
+    sg = json.loads((REPO / "results" / "grader" / "study_grades_4562.json").read_text(encoding="utf-8"))["studies"]
+    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_4562_studies.json").read_text(encoding="utf-8"))["findings"]
     dr = json.loads((REPO / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))["issues"]
 
-    _check(len(sg) == 4062, f"Expected 4062 graded studies, got {len(sg)}")
-    _check(len(fg) == 4062, f"Expected 4062 graded findings, got {len(fg)}")
-    _check(len(dr) == 134, f"Expected 134 drift issues, got {len(dr)}")
+    _check(len(sg) == 4562, f"Expected 4562 graded studies, got {len(sg)}")
+    _check(len(fg) == 4562, f"Expected 4562 graded findings, got {len(fg)}")
+    _check(len(dr) == 135, f"Expected 135 drift issues, got {len(dr)}")
     for did in ("DRIFT-132", "DRIFT-133", "DRIFT-134"):
         _check(any(x["issue_id"] == did for x in dr), f"{did} missing from legacy_drift_audit.json")
 
@@ -108,7 +108,7 @@ def test_jmolpsy_grader_and_drift134_decoupled_tiers() -> None:
 
 def test_jmolpsy_readme_and_connections_anchors() -> None:
     readme = (REPO / "README.md").read_text(encoding="utf-8")
-    for anchor in ["version: 140.0.0", "total_studies: 4062", "total_suites: 142", "## Suite `jMolPSY`"]:
+    for anchor in ["version: 141.0.0", "total_studies: 4562", "total_suites: 143", "## Suite `jMolPSY`"]:
         _check(anchor in readme, f"README missing anchor: {anchor}")
     kis = json.loads((REPO / "connections" / "knowledge" / "kis_validation_report.json").read_text(encoding="utf-8"))
     _check(kis.get("passed_rules") == 30 and kis.get("total_rules") == 30, f"KIS validation not 30/30: {kis}")

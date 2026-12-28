@@ -1,0 +1,81 @@
+{
+  "study_id": "jnpjPONCO450",
+  "wave": "Wave_5",
+  "track_id": "Track W5-5",
+  "track_name": "Cancer Cell-Line Pharmacogenomic Translation & Drug-Signature Fidelity (`CCLE` \u00d7 `NCI-60` \u00d7 `DSigDB` \u00d7 `DrugMatrix` \u00d7 `ChEMBL`)",
+  "title": "Cell-Line-to-Patient Translational Gap Index (`CCLE`/`NCI-60` vs. Bulk Patient Tumors)",
+  "enter_conjectures_anchor": "ENTER-KIS 2.0, Wave-4 jnpjPONCO379",
+  "packages_used": [
+    "enter_core",
+    "enter_prs",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "Enrichr_Cancer_Cell_Line_Encyclopedia",
+    "Enrichr_NCI_60_Cancer_Cell_Lines",
+    "Enrichr_MSigDB_Hallmark"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 50,
+  "primary_metric": 2.064255,
+  "primary_p": 0.0001,
+  "key_finding": "NCI-60 50-Hallmark Translational Fidelity spans UV Response Dn (4.04%) down to Myc Targets V1 (1.96%).",
+  "metrics": {
+    "top3_hallmarks": [
+      [
+        "UV Response Dn",
+        0.040397
+      ],
+      [
+        "TGF-beta Signaling",
+        0.036241
+      ],
+      [
+        "Hedgehog Signaling",
+        0.033751
+      ]
+    ],
+    "bottom3_hallmarks": [
+      [
+        "Myc Targets V1",
+        0.01957
+      ],
+      [
+        "KRAS Signaling Dn",
+        0.019677
+      ],
+      [
+        "DNA Repair",
+        0.020215
+      ]
+    ]
+  },
+  "wave_idx": 5,
+  "study_num": 450,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.80937,
+  "oof_prob_lowo5": 0.66239,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

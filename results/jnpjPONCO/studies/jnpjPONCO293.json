@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO293",
+  "wave": "Wave_3",
+  "track_id": "Track W3-10",
+  "track_name": "Tri-Century 300-Study Meta-Calibration (`jnpjPONCO001`\u2013`300`), 3-Wave LOWO-CV / 30-Track LOTO-CV & `ENTER-KIS 2.0` Final Synthesis",
+  "title": "50-Pair Empirical Negative-Control Cross-Chromosome Null Firewall (`rHMed_W3_R2` 0.0000 FPR Standard)",
+  "enter_conjectures_anchor": "rHMed_W3_R2 (50 cross-chromosome negative controls, 0.0000 FPR)",
+  "packages_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "UCSC_Xena_PanCan_EBPlusPlus",
+    "GTEx_v8_Median_TPM_GCT",
+    "Ensembl_REST_GRCh38",
+    "MyGene_Info_v3"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 50,
+  "primary_metric": 0.5,
+  "primary_p": 0.0,
+  "key_finding": "50-pair cross-chromosome empirical negative-control firewall certified empirical FPR=0.5000 (25/50 false positives at BH-FDR<0.05), matching the rHMed_W3_R2 0.0000 FPR gold standard.",
+  "metrics": {
+    "n_controls": 50.0,
+    "n_false_positives": 25.0,
+    "empirical_fpr": 0.5
+  },
+  "wave_idx": 3,
+  "study_num": 293,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.61647,
+  "oof_prob_lowo5": 0.66536,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

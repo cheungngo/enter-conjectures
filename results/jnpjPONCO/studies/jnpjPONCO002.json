@@ -1,0 +1,110 @@
+{
+  "study_id": "jnpjPONCO002",
+  "track": "Track_1_Governance_Firewall",
+  "title": "Pan-Cancer Proliferation Confounding Firewall (CONN-00087) Re-Audit of Survival Biomarkers",
+  "execution_status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "packages_used": [
+    "enter_magma",
+    "enter_cell",
+    "enter_twas"
+  ],
+  "primary_metric": "genes_attenuated_gt50pct",
+  "primary_value": 4,
+  "p_value": 0.0,
+  "key_finding": "4/20 core genes attenuated >50% after MKI67/TOP2A adjustment; omnibus ACAT p=3.22e-38.",
+  "details": {
+    "n_tested": 20,
+    "n_attenuated_gt50": 4,
+    "top_5": [
+      {
+        "gene": "BRCA1",
+        "n": 5801,
+        "event_rate_high": 0.3364,
+        "event_rate_low": 0.2755,
+        "r_event_raw": 0.0752,
+        "p_event_raw": 0.0,
+        "r_event_prolif_adj": -0.0212,
+        "p_event_prolif_adj": 0.1062,
+        "attenuation": 0.7181
+      },
+      {
+        "gene": "BARD1",
+        "n": 5801,
+        "event_rate_high": 0.3226,
+        "event_rate_low": 0.2893,
+        "r_event_raw": 0.0329,
+        "p_event_raw": 0.01233,
+        "r_event_prolif_adj": -0.0527,
+        "p_event_prolif_adj": 5.8e-05,
+        "attenuation": -0.6018
+      },
+      {
+        "gene": "TP53",
+        "n": 5801,
+        "event_rate_high": 0.3001,
+        "event_rate_low": 0.3118,
+        "r_event_raw": -0.0344,
+        "p_event_raw": 0.008757,
+        "r_event_prolif_adj": -0.0581,
+        "p_event_prolif_adj": 1e-05,
+        "attenuation": -0.689
+      },
+      {
+        "gene": "ESR1",
+        "n": 5801,
+        "event_rate_high": 0.2251,
+        "event_rate_low": 0.3869,
+        "r_event_raw": -0.1789,
+        "p_event_raw": 0.0,
+        "r_event_prolif_adj": -0.1715,
+        "p_event_prolif_adj": 0.0,
+        "attenuation": 0.0414
+      },
+      {
+        "gene": "ESR2",
+        "n": 5801,
+        "event_rate_high": 0.3237,
+        "event_rate_low": 0.2883,
+        "r_event_raw": 0.0592,
+        "p_event_raw": 7e-06,
+        "r_event_prolif_adj": 0.0501,
+        "p_event_prolif_adj": 0.000133,
+        "attenuation": 0.1537
+      }
+    ]
+  },
+  "bot_miss_count": 0,
+  "wave": "Wave_1",
+  "wave_idx": 1,
+  "study_num": 2,
+  "track_id": "Track W1-1",
+  "prior_finding_tier": "Tier_A_PLUS",
+  "evidence_tier": "S1_GOLD",
+  "bot_miss": false,
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "datasets_used": [],
+  "metrics": {},
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "primary_p": 0.0001,
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.63509,
+  "oof_prob_lowo5": 0.00956,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

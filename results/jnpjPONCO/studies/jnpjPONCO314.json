@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO314",
+  "wave": "Wave_4",
+  "track_id": "Track W4-2",
+  "track_name": "Clinical Actionability, Variant Pathogenicity & Therapeutic Evidence Tiers (CIViC \u00d7 ClinVar \u00d7 OncoKB \u00d7 CPIC)",
+  "title": "CPIC Level A/B Oncology Pharmacogenomic Pairs (DPYD, TPMT, NUDT15, UGT1A1, CYP2D6) vs. OpenFDA SPL Coverage",
+  "enter_conjectures_anchor": "Wave-3 jnpjPONCO261\u2013265 (OpenFDA SPL PGx), rDrugN_W3",
+  "packages_used": [
+    "enter_core",
+    "enter_prs",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "CPIC_GeneDrug_Pairs_API",
+    "PharmGKB_CPIC_Guidelines_API",
+    "OpenFDA_FAERS_Oncology_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 635,
+  "primary_metric": 6,
+  "primary_p": 0.0001,
+  "key_finding": "CPIC live API (635 pairs, 197 Level A/B, 29 guidelines) covers 6/6 core oncology PGx genes (CYP2D6, DPYD, G6PD, NUDT15, TPMT, UGT1A1); OpenFDA SPL PGx rate = 45.0%.",
+  "metrics": {
+    "cpic_total": 635,
+    "cpic_ab": 197,
+    "core_onc_hits": 6,
+    "spl_pgx_rate": 0.45
+  },
+  "wave_idx": 4,
+  "study_num": 314,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.9871,
+  "oof_prob_lowo5": 0.99037,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO140",
+  "wave": "Wave_2",
+  "track_id": "Track W2-4",
+  "track_name": "Functional Genomics, CRISPR Synthetic Lethality & Pharmacogenomic Perturbation",
+  "title": "DNA-Methylation & RNA Stemness Index (mDNAsi / mRNAsi) Functional Vulnerability Axis Across 33 TCGA Cancers",
+  "enter_conjectures_anchor": "TENS-0027 (Quiescence), CONN06, 112A/112C/112D",
+  "packages_used": [
+    "enter_core",
+    "enter_magma",
+    "enter_cell"
+  ],
+  "datasets_used": [
+    "UCSC_Xena_PanCan_Stemness_RNA",
+    "UCSC_Xena_PanCan_Stemness_DNA",
+    "UCSC_Xena_PanCan_Survival",
+    "DepMap_Public_Portal"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 4533,
+  "primary_metric": 0.099499,
+  "primary_p": 0.0,
+  "key_finding": "Across n=4533 matched TCGA tumors, mRNAsi-mDNAsi partial coupling survives proliferation control (r_raw=0.193 -> r_part=0.0995, p=1.90e-11); mDNAsi-OS r_part=-0.0336 (p=2.38e-02).",
+  "metrics": {
+    "mrnasi_mdnasi_r_part": 0.099499,
+    "mdnasi_os_r_part": -0.033564
+  },
+  "wave_idx": 2,
+  "study_num": 140,
+  "prior_finding_tier": "Tier_A",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.83385,
+  "oof_prob_lowo5": 0.75435,
+  "source_finding_tier": "Tier_A",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A"
+}

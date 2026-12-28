@@ -1,5 +1,5 @@
 # Gene Context Pack: PDCD1 (`GENE:PDCD1`)
-- Studies: 42 | Suites: 16
+- Studies: 66 | Suites: 17
 
 ## Claims
 - `CLM-108IvN-000` (108IvN/108I): REPORTS_PRIMARY_FINDING `{'summary': 'Lifespan & Centenarian Immune-Checkpoint DNAm Meta-Analysis (LAG3/PDCD1 ACAT + EpiDISH Staging) — LAG3_AND_PDCD1_CROSS_COHORT_HYPOMETHYLATION_CONFIRMED_EPIDISH_STAGED', 'title': 'Lifespan & Centenarian Immune-Checkpoint DNAm Meta-Analysis (LAG3/PDCD1 ACAT + EpiDISH Staging)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

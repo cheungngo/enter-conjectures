@@ -1,0 +1,58 @@
+{
+  "study_id": "jnpjPONCO102",
+  "wave": "Wave_2",
+  "track_id": "Track W2-1",
+  "track_name": "Falsification-Boundary Rescue, Multi-Cohort Replication & Missing-Gene Closure",
+  "title": "GTEx v8 Direct Bulk GCT + eQTL Catalogue R8 Normal-Tissue Field-Effect Calibration Firewall",
+  "enter_conjectures_anchor": "CONN-00087, CONN05B (PRKAR2B arterial split), Wave-1 jnpjPONCO004 (Tier_A)",
+  "packages_used": [
+    "enter_core",
+    "enter_twas",
+    "enter_coloc"
+  ],
+  "datasets_used": [
+    "GTEx_v8_Median_TPM_GCT",
+    "GTEx_v10_Portal_Downloads",
+    "eQTL_Catalogue_Tabix_FTP",
+    "HPA_Tissue_Consensus_RNA_TSV"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 5670,
+  "primary_metric": 0.835125,
+  "primary_p": 0.0,
+  "key_finding": "GTEx v8 bulk GCT mapped 105/108 frozen genes across 54 normal tissues (median Yanai tau=0.835); 59/105 (56.2%) are tissue-restricted (tau>=0.80) and flagged for tumor-normal field-effect firewall.",
+  "metrics": {
+    "genes_mapped": 105.0,
+    "tissues": 54.0,
+    "n_tissue_restricted_tau80": 59.0,
+    "median_tau": 0.835125
+  },
+  "wave_idx": 2,
+  "study_num": 102,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.91345,
+  "oof_prob_lowo5": 0.85282,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

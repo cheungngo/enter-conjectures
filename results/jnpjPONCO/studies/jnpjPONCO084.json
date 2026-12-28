@@ -1,0 +1,67 @@
+{
+  "study_id": "jnpjPONCO084",
+  "track": "Track_9_Liquid_Proteomics_AI",
+  "title": "Pan-Cancer RPPA Proteomics vs. mRNA Concordance Audit (CONN29) Across 7 Flagship Targets",
+  "execution_status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "packages_used": [
+    "enter_twas",
+    "enter_magma"
+  ],
+  "primary_metric": "median_rppa_mrna_r",
+  "primary_value": 0.4352,
+  "p_value": 0.0,
+  "key_finding": "Matched n=4060 TCGA tumors: median RPPA-to-mRNA Spearman r=0.4352 (highest ERBB2/ESR1, lowest phospho-NFKB1/STAT3).",
+  "details": {
+    "n_matched_tumors": 4060,
+    "pairs": [
+      {
+        "protein": "HER2",
+        "gene": "ERBB2",
+        "n": 4060,
+        "r": 0.5721,
+        "p": 0.0
+      },
+      {
+        "protein": "STAT3_pY705",
+        "gene": "STAT3",
+        "n": 4060,
+        "r": 0.2982,
+        "p": 0.0
+      }
+    ]
+  },
+  "bot_miss_count": 0,
+  "wave": "Wave_1",
+  "wave_idx": 1,
+  "study_num": 84,
+  "track_id": "Track W1-9",
+  "prior_finding_tier": "Tier_A_PLUS",
+  "evidence_tier": "S1_GOLD",
+  "bot_miss": false,
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "datasets_used": [],
+  "metrics": {},
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "primary_p": 0.0001,
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.86189,
+  "oof_prob_lowo5": 0.05062,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

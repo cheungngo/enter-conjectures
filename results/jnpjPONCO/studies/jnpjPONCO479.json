@@ -1,0 +1,54 @@
+{
+  "study_id": "jnpjPONCO479",
+  "wave": "Wave_5",
+  "track_id": "Track W5-8",
+  "track_name": "Oncology Drug Supply-Chain Resilience, Withdrawals & Post-Marketing Safety (`ChEMBL Drug Warnings` \u00d7 `OpenFDA Drug Shortages` \u00d7 `OpenFDA Recalls/Enforcement`)",
+  "title": "Pharmacogenomic Actionability (`CPIC Level A`) \u00d7 `ChEMBL Drug Warnings` Safety-Interception Potential",
+  "enter_conjectures_anchor": "Wave-4 jnpjPONCO314 (CPIC), Track W5-8",
+  "packages_used": [
+    "enter_core",
+    "cgr_enter",
+    "enter_coloc"
+  ],
+  "datasets_used": [
+    "CPIC_GeneDrug_Pairs",
+    "ChEMBL_Drug_Warnings_API",
+    "OpenFDA_FAERS_Oncology_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 635,
+  "primary_metric": 6,
+  "primary_p": 0.0001,
+  "key_finding": "6/6 core oncology pharmacogenes hold CPIC Level A/B pre-emptive toxicity-interception guidelines.",
+  "metrics": {
+    "cpic_onc_ab_genes": 6
+  },
+  "wave_idx": 5,
+  "study_num": 479,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.77279,
+  "oof_prob_lowo5": 0.78362,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

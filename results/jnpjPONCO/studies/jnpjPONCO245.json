@@ -1,0 +1,55 @@
+{
+  "study_id": "jnpjPONCO245",
+  "wave": "Wave_3",
+  "track_id": "Track W3-5",
+  "track_name": "Protein Domains (InterPro), UniProtKB PTMs, Curated Physical Interactomes (IntAct/BioGRID) & GO Ontology",
+  "title": "UniProtKB Poly-Proline & Low-Complexity Repeat Hierarchy Across Cancer Drivers & `rHMed` Resilience Targets",
+  "enter_conjectures_anchor": "rHMed_W3_R2 (40-protein poly-proline FASTA), BRIDGE-001",
+  "packages_used": [
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "UniProtKB_REST_API",
+    "AlphaFold_DB_API",
+    "InterPro_EBI_REST_API",
+    "HPA_Subcellular_Location_TSV"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 33,
+  "primary_metric": 0.057042,
+  "primary_p": 1e-06,
+  "key_finding": "UniProtKB poly-proline/IDR hierarchy (33 Atlas targets): mean proline fraction=5.70%; 4 proline-rich (>=8%) targets (ORAI1, PDCD1, LAG3, TCF7).",
+  "metrics": {
+    "mean_proline_frac": 0.057042,
+    "n_proline_rich": 4.0
+  },
+  "wave_idx": 3,
+  "study_num": 245,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 4e-06,
+  "q_storey_500": 2e-06,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.64984,
+  "oof_prob_lowo5": 0.57691,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

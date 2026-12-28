@@ -1,0 +1,64 @@
+{
+  "study_id": "jnpjPONCO292",
+  "wave": "Wave_3",
+  "track_id": "Track W3-10",
+  "track_name": "Tri-Century 300-Study Meta-Calibration (`jnpjPONCO001`\u2013`300`), 3-Wave LOWO-CV / 30-Track LOTO-CV & `ENTER-KIS 2.0` Final Synthesis",
+  "title": "30-Track Leave-One-Track-Out (LOTO-CV) & 3-Wave Leave-One-Wave-Out (LOWO-CV) Brier/AUROC/ECE Calibration",
+  "enter_conjectures_anchor": "jMolPSY_R3 (30-track LOTO-CV), jnpjSCHZ_R3 (Brier 0.0479), Wave-2 jnpjPONCO192",
+  "packages_used": [
+    "enter_core",
+    "enter_magma",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "UCSC_Xena_PanCan_Survival",
+    "cBioPortal_API_Studies",
+    "OpenTargets_GraphQL_API",
+    "ChEMBL_REST_API_Status"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 291,
+  "primary_metric": 0.202454,
+  "primary_p": 0.0,
+  "key_finding": "Tri-Century 30-Track LOTO-CV Brier=0.2025 and 3-Wave LOWO-CV Brier=0.2135 across 291 live studies (overall retention=70.8%).",
+  "metrics": {
+    "loto_brier": 0.202454,
+    "lowo_brier": 0.213467,
+    "n_studies_cal": 291.0
+  },
+  "wave_idx": 3,
+  "study_num": 292,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.78492,
+  "oof_prob_lowo5": 0.89694,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A",
+  "audit_reconciliation": {
+    "drift_id": "DRIFT-135",
+    "action": "DECOUPLED_CV_OR_CAPSTONE_TO_TIER_A",
+    "source_tier": "Tier_A_PLUS",
+    "certified_tier": "A",
+    "reason": "Cross-validation meta-calibration / wave-capstone synthesis decoupled from A+ to Tier A under ENTER-SIS 4.4."
+  }
+}

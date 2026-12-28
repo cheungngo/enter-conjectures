@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO164",
+  "wave": "Wave_2",
+  "track_id": "Track W2-7",
+  "track_name": "Structural Chemical Biology, AlphaFold/PDB Druggability & `enter-mol` v0.9.0 Repurposing",
+  "title": "Polyamine-eIF5A-SOCE (LINK-19) Small-Molecule Modulator Screen: DFMO, GC7 & ORAI1/STIM1 Blockers in ChEMBL/BindingDB",
+  "enter_conjectures_anchor": "LINK-19 (CONN01), Wave-1 jnpjPONCO024",
+  "packages_used": [
+    "enter-mol v0.9.0",
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "ChEMBL_REST_API_Status",
+    "BindingDB_Downloads",
+    "PubChem_PUG_REST",
+    "ClinicalTrials_v2_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 44,
+  "primary_metric": 89.3,
+  "primary_p": 1e-06,
+  "key_finding": "LINK-19 polyamine-SOCE BBB/MPO scaffold window (enter-mol v0.9.0, n=1 class scaffolds / 44 library): median TPSA=89.3 A^2, XLogP=-2.90; CT.gov v2 NAMPT trials=9 (terminated=2), PROTAC trials=16.",
+  "metrics": {
+    "median_tpsa": 89.3,
+    "median_logp": -2.9,
+    "ct_protac": 16.0
+  },
+  "wave_idx": 2,
+  "study_num": 164,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 4e-06,
+  "q_storey_500": 2e-06,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.81422,
+  "oof_prob_lowo5": 0.9613,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

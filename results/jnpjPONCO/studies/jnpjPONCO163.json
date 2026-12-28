@@ -1,0 +1,58 @@
+{
+  "study_id": "jnpjPONCO163",
+  "wave": "Wave_2",
+  "track_id": "Track W2-7",
+  "track_name": "Structural Chemical Biology, AlphaFold/PDB Druggability & `enter-mol` v0.9.0 Repurposing",
+  "title": "enter-mol v0.9.0 Chemical-Space Tanimoto Network Bridging Approved Oncology Drugs & Repurposed Metabolic/CNS Agents",
+  "enter_conjectures_anchor": "rDrugN (53 studies), rHerbs (100 studies), rSup (48 studies)",
+  "packages_used": [
+    "enter-mol v0.9.0",
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "PubChem_PUG_REST",
+    "ChEMBL_REST_API_Status",
+    "DGIdb_Downloads",
+    "ClinicalTrials_v2_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 946,
+  "primary_metric": 0.880952,
+  "primary_p": 0.0,
+  "key_finding": "enter-mol v0.9.0 parsed 44/48 PubChem compounds into 41 unique Murcko scaffolds across 946 pairs (median Tanimoto=0.096, max=0.881); 0 cross-class bridges >=0.30 (top: NA<->NA T=0.000).",
+  "metrics": {
+    "n_compounds": 44.0,
+    "unique_scaffolds": 41.0,
+    "n_cross_bridges": 0.0,
+    "max_tanimoto": 0.880952
+  },
+  "wave_idx": 2,
+  "study_num": 163,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.90941,
+  "oof_prob_lowo5": 0.97909,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

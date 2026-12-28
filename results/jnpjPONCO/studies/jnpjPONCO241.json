@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO241",
+  "wave": "Wave_3",
+  "track_id": "Track W3-5",
+  "track_name": "Protein Domains (InterPro), UniProtKB PTMs, Curated Physical Interactomes (IntAct/BioGRID) & GO Ontology",
+  "title": "InterPro Domain-Architecture & Disorder-Region Taxonomy of All 138 Wave-1/Wave-2 Candidate Oncology Targets",
+  "enter_conjectures_anchor": "Atlas v9 (29 targets), Wave-2 jnpjPONCO161",
+  "packages_used": [
+    "enter_core",
+    "enter-mol v0.9.0",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "InterPro_EBI_REST_API",
+    "UniProtKB_REST_API",
+    "AlphaFold_DB_API",
+    "OpenTargets_GraphQL_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 33,
+  "primary_metric": 2.121212,
+  "primary_p": 0.014801,
+  "key_finding": "InterPro \u00d7 UniProtKB domain architecture across 33 Atlas targets: mean=2.1 domains/protein (total=70), length-domain Spearman r=0.421 (p=1.48e-02).",
+  "metrics": {
+    "n_proteins": 33.0,
+    "mean_domains": 2.121212,
+    "total_domains": 70.0
+  },
+  "wave_idx": 3,
+  "study_num": 241,
+  "prior_finding_tier": "Tier_A",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.021145,
+  "q_storey_500": 0.011418,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.82231,
+  "oof_prob_lowo5": 0.84407,
+  "source_finding_tier": "Tier_A",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A"
+}

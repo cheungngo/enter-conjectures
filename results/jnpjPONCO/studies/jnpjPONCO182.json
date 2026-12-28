@@ -1,0 +1,58 @@
+{
+  "study_id": "jnpjPONCO182",
+  "wave": "Wave_2",
+  "track_id": "Track W2-9",
+  "track_name": "Sex-Dimorphic Oncology, XCI Escapees, Endocrine-Metabolic Axes & Real-World Pharmacovigilance",
+  "title": "Sex-Stratified OpenFDA FAERS True-PS Pharmacovigilance Atlas Across 35 Targeted, ICI & ADC Oncology Therapies",
+  "enter_conjectures_anchor": "BRIDGE-010, CONN05B (FAERS True-PS), Wave-1 jnpjPONCO055 (Tier_D_FALSIFIED)",
+  "packages_used": [
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "OpenFDA_FAERS_API",
+    "ClinicalTrials_v2_API",
+    "ChEMBL_REST_API_Status",
+    "DGIdb_Downloads"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 26,
+  "primary_metric": 0.423077,
+  "primary_p": 0.0,
+  "key_finding": "Sex-stratified OpenFDA FAERS True-PS across 26 drug-AE pairs (15 drugs \u00d7 6 sentinel toxicities): 11/26 show significant M-vs-F disproportionality (p<0.001 & |log ROR|>=0.26; peak: PEMBROLIZUMAB INTERSTITIAL LUNG DISEASE F/M ROR=0.44, p=3.55e-15).",
+  "metrics": {
+    "total_pairs": 26.0,
+    "sig_sex_pairs": 11.0,
+    "top_drug": "PEMBROLIZUMAB",
+    "top_ae": "INTERSTITIAL LUNG DISEASE",
+    "top_ror": 0.435151
+  },
+  "wave_idx": 2,
+  "study_num": 182,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.95344,
+  "oof_prob_lowo5": 0.94666,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

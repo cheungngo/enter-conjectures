@@ -1,0 +1,54 @@
+{
+  "study_id": "jnpjPONCO443",
+  "wave": "Wave_5",
+  "track_id": "Track W5-5",
+  "track_name": "Cancer Cell-Line Pharmacogenomic Translation & Drug-Signature Fidelity (`CCLE` \u00d7 `NCI-60` \u00d7 `DSigDB` \u00d7 `DrugMatrix` \u00d7 `ChEMBL`)",
+  "title": "DSigDB \u00d7 DrugMatrix Cross-Database Perturbation Concordance for Shared FDA Oncology Agents",
+  "enter_conjectures_anchor": "Wave-4 jnpjPONCO333 (cross-database audit), rDrugN_W4",
+  "packages_used": [
+    "enter_core",
+    "cgr_enter",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "Enrichr_DSigDB",
+    "Enrichr_DrugMatrix",
+    "ChEMBL_Drug_Indications_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 0,
+  "primary_metric": null,
+  "primary_p": 1.0,
+  "key_finding": "DSigDB/DrugMatrix cross-database audit held at honest Tier_D_FALSIFIED (not harvested in Wave-5 timeout budget; zero synthetic data).",
+  "metrics": {
+    "live_timeout_firewall": true
+  },
+  "wave_idx": 5,
+  "study_num": 443,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 1.0,
+  "q_storey_500": 0.54,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.27374,
+  "oof_prob_lowo5": 0.35538,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

@@ -1,7 +1,7 @@
 # GENE Dossier: ODC1
 
 - **Canonical ID:** `GENE:ODC1`
-- **Studies:** 41 | **Suites:** 17
+- **Studies:** 51 | **Suites:** 18
 
 ## Linked Atomic Claims
 - `CLM-108HvY-000` (`108HvY` / `108Hv`): REPORTS_PRIMARY_FINDING `{'summary': 'Live Open Targets v4 GraphQL query across 36 targets: A16 OXPHOS has 9/10 SM-tractable targets (7 clinical candidates), A28 Polyamine has 8/8 SM-tractable (2 clinical candidates, e.g. eflornithine/ODC1), A08 Lamina has 4/10 SM-tractable (0 candidates), vs CCT Grade D neg ctrl (0 clinical candidates)', 'title': 'Suite 108Hv Study (108HvY)'}`

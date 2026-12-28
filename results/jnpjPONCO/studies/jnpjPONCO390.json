@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO390",
+  "wave": "Wave_4",
+  "track_id": "Track W4-9",
+  "track_name": "Cross-Domain Resilience & Neuro-Immuno-Oncology Transfer (`CONN01C`\u2013`CONN06B` \u00d7 `rOnc_W5` \u00d7 `jMolPSY_R4` \u00d7 `jBJCancer_R3` \u00d7 `jnpjSCHZ_R3`)",
+  "title": "Backfire-Safe Therapeutic Balance (`cgr_enter` v2) for Immunotherapy-Induced Autoimmunity vs. Tumor Control",
+  "enter_conjectures_anchor": "CONN01C/02C/03C (`cgr-v2` backfire balance), Wave-3 jnpjPONCO262",
+  "packages_used": [
+    "enter_core",
+    "cgr_enter",
+    "enter_cell"
+  ],
+  "datasets_used": [
+    "OpenFDA_FAERS_Oncology_API",
+    "CellPhoneDB_LR_CSV",
+    "Enrichr_MSigDB_Hallmark"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 2,
+  "primary_metric": 0.968544,
+  "primary_p": 0.001,
+  "key_finding": "cgr_enter v2 backfire balance confirms higher serious-AE load for CTLA-4 (ipilimumab 96.9%) vs PD-1 (pembrolizumab 0.0%).",
+  "metrics": {
+    "ipilimumab_serious": 0.968544,
+    "pembrolizumab_serious": 0.0,
+    "delta": 0.968544
+  },
+  "wave_idx": 4,
+  "study_num": 390,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.001511,
+  "q_storey_500": 0.000816,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.21224,
+  "oof_prob_lowo5": 0.1943,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

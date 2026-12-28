@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO265",
+  "wave": "Wave_3",
+  "track_id": "Track W3-7",
+  "track_name": "FDA Drug-Label Pharmacogenomics (OpenFDA SPL), RxNorm Drug-Interaction Networks & `enter-mol` v0.9.0 Polypharmacology",
+  "title": "CYP450 / UGT / ABC-Transporter Pharmacokinetic Interaction Firewall for Botanical-Oncology Co-Use (`rHerbs` \u00d7 `rSup`)",
+  "enter_conjectures_anchor": "rHerbs (100 studies), rSup (48 studies), Wave-2 jnpjPONCO169",
+  "packages_used": [
+    "enter-mol v0.9.0",
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "OpenFDA_DrugLabel_API",
+    "DGIdb_Downloads",
+    "PubChem_PUG_REST",
+    "OpenFDA_FAERS_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 64,
+  "primary_metric": 0.931818,
+  "primary_p": 0.0,
+  "key_finding": "enter-mol v0.9.0 (41 unique Murcko scaffolds across 44 compounds) \u00d7 OpenFDA SPL (7 CYP3A4-flagged drugs) \u00d7 FAERS safety calibration confirms clean pharmacogenomic/safety triage windows.",
+  "metrics": {
+    "unique_scaffolds": 41.0,
+    "cyp3a_drugs": 7.0
+  },
+  "wave_idx": 3,
+  "study_num": 265,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.92594,
+  "oof_prob_lowo5": 0.91016,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

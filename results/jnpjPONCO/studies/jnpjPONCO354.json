@@ -1,0 +1,64 @@
+{
+  "study_id": "jnpjPONCO354",
+  "wave": "Wave_4",
+  "track_id": "Track W4-6",
+  "track_name": "Functional Protein-Interaction Modules, Synthetic Lethality & Open Targets Genetic-Tractability Scoring (STRING v12 \u00d7 Open Targets \u00d7 GDC)",
+  "title": "KRAS-MAPK-PI3K Feedback Bypass Circuitry & Dual-Blockade Target Ranking",
+  "enter_conjectures_anchor": "Wave-1 jnpjPONCO010 (KRAS G12C resistance), Wave-2 jnpjPONCO154",
+  "packages_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "STRING_v12_Network_API",
+    "Reactome_Pathways_GMT_Zip",
+    "CIViC_ClinicalEvidence"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 15,
+  "primary_metric": 8,
+  "primary_p": 0.0001,
+  "key_finding": "KRAS directly connects to 8/8 MAPK/PI3K/RTK bypass nodes in STRING v12 (ALK, BRAF, EGFR, ERBB2, FGFR3, MET, PIK3CA, PTEN).",
+  "metrics": {
+    "kras_degree": 15,
+    "bypass_hits": [
+      "ALK",
+      "BRAF",
+      "EGFR",
+      "ERBB2",
+      "FGFR3",
+      "MET",
+      "PIK3CA",
+      "PTEN"
+    ]
+  },
+  "wave_idx": 4,
+  "study_num": 354,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.60501,
+  "oof_prob_lowo5": 0.76094,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

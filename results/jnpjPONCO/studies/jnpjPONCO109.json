@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO109",
+  "wave": "Wave_2",
+  "track_id": "Track W2-1",
+  "track_name": "Falsification-Boundary Rescue, Multi-Cohort Replication & Missing-Gene Closure",
+  "title": "NFKB1-FOXRED2-NDUFS1 ERAD-Mitochondrial Axis Under Proteomic vs. Transcriptomic Regimes (HYP-EC-0039/0043)",
+  "enter_conjectures_anchor": "HYP-EC-0039, HYP-EC-0043, BRIDGE-006, TENS-0017, Wave-1 jnpjPONCO065 (Tier_D_FALSIFIED)",
+  "packages_used": [
+    "enter_core",
+    "enter_magma",
+    "enter_cell"
+  ],
+  "datasets_used": [
+    "NCI_PDC_Portal",
+    "PRIDE_ProteomeXchange_API",
+    "HPA_Subcellular_Location_TSV",
+    "Broad_MitoCarta_3.0"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 7828,
+  "primary_metric": 0.485592,
+  "primary_p": 0.0,
+  "key_finding": "HPA subcellular atlas places FOXRED2 (Unknown), NDUFS1 (Mitochondria), and NFKB1 (Nucleoplasm) in distinct organelle compartments; pan-cancer FOXRED2-NDUFS1 r_part=0.4856 (p=0.00e+00, n=7828), separating ER-mito coupling from bulk NFKB1 confounding.",
+  "metrics": {
+    "foxred2_ndufs1_r_part": 0.485592,
+    "foxred2_loc": "Unknown",
+    "ndufs1_loc": "Mitochondria"
+  },
+  "wave_idx": 2,
+  "study_num": 109,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.76124,
+  "oof_prob_lowo5": 0.73932,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

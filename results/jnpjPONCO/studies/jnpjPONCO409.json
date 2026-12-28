@@ -1,0 +1,54 @@
+{
+  "study_id": "jnpjPONCO409",
+  "wave": "Wave_5",
+  "track_id": "Track W5-1",
+  "track_name": "Single-Cell Tumor Microenvironment & Cell-Type Deconvolution Atlases (`CellMarker 2024` \u00d7 `Azimuth 2021` \u00d7 `PanglaoDB` \u00d7 `Tabula Sapiens`)",
+  "title": "Cancer Stem Cell (CSC) Marker Ambiguity Audit (`CD44`/`PROM1`/`ALDH1A1`/`SOX2`) vs. Normal Adult Stem Cells",
+  "enter_conjectures_anchor": "ENTER-KIS 2.0 (specificity firewall), Wave-3 jnpjPONCO241",
+  "packages_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "Enrichr_CellMarker_2024",
+    "Enrichr_Tabula_Sapiens",
+    "Enrichr_PanglaoDB_Augmented_2021"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 945,
+  "primary_metric": 0.9,
+  "primary_p": 0.001,
+  "key_finding": "On-target/off-tumor CSC firewall: 9/10 canonical CSC markers overlap normal adult Tabula Sapiens/PanglaoDB stem sets.",
+  "metrics": {
+    "csc_overlap_normal_stem": 9
+  },
+  "wave_idx": 5,
+  "study_num": 409,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.001511,
+  "q_storey_500": 0.000816,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.51997,
+  "oof_prob_lowo5": 0.45665,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

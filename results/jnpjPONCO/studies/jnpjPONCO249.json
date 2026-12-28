@@ -1,0 +1,54 @@
+{
+  "study_id": "jnpjPONCO249",
+  "wave": "Wave_3",
+  "track_id": "Track W3-5",
+  "track_name": "Protein Domains (InterPro), UniProtKB PTMs, Curated Physical Interactomes (IntAct/BioGRID) & GO Ontology",
+  "title": "Secreted & Extracellular-Matrix Protein Interactome (`SPP1`, `GREM1`, `POSTN`, `C4A`, `IL6`) via UniProtKB Signal Peptides",
+  "enter_conjectures_anchor": "Wave-2 jnpjPONCO103/128/130, TENS-0008 (C4A)",
+  "packages_used": [
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "UniProtKB_REST_API",
+    "IntAct_EBI_PPI_API",
+    "HPA_Subcellular_Location_TSV",
+    "PRIDE_ProteomeXchange_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 35,
+  "primary_metric": 9.0,
+  "primary_p": 0.0,
+  "key_finding": "UniProtKB signal-peptide filter identifies 9/35 secreted/surface Atlas proteins (STIM1, FOXRED2, TXNDC16, PDCD1, LAG3, TREM2, SPP1, GLP1R) for liquid-biopsy & ADC targeting.",
+  "metrics": {
+    "n_signal_peptide": 9.0
+  },
+  "wave_idx": 3,
+  "study_num": 249,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.65277,
+  "oof_prob_lowo5": 0.57857,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

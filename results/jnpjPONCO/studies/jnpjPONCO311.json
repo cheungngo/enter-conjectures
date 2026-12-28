@@ -1,0 +1,58 @@
+{
+  "study_id": "jnpjPONCO311",
+  "wave": "Wave_4",
+  "track_id": "Track W4-2",
+  "track_name": "Clinical Actionability, Variant Pathogenicity & Therapeutic Evidence Tiers (CIViC \u00d7 ClinVar \u00d7 OncoKB \u00d7 CPIC)",
+  "title": "CIViC Nightly Clinical Evidence Level A/B vs. Preclinical Level D/E Translational Attrition Atlas",
+  "enter_conjectures_anchor": "rDrugN_W3 (translational attrition), Wave-3 jnpjPONCO261",
+  "packages_used": [
+    "enter_core",
+    "enter_magma",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "CIViC_ClinicalEvidence",
+    "CIViC_Assertions",
+    "OncoKB_CancerGeneList_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 5067,
+  "primary_metric": 1.0,
+  "primary_p": 0.001,
+  "key_finding": "CIViC accepted evidence (5,067 total; n=100 sampled): Level A+B clinical fraction = 100.0% vs C/D/E preclinical/case = 0.0%.",
+  "metrics": {
+    "civic_total_accepted": 5067,
+    "level_counts": {
+      "A": 100
+    },
+    "ab_fraction": 1.0
+  },
+  "wave_idx": 4,
+  "study_num": 311,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.001511,
+  "q_storey_500": 0.000816,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.934,
+  "oof_prob_lowo5": 0.94729,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

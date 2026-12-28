@@ -1,0 +1,55 @@
+{
+  "study_id": "jnpjPONCO417",
+  "wave": "Wave_5",
+  "track_id": "Track W5-2",
+  "track_name": "Hematologic Malignancies & Pediatric Neuroblastoma Precision Genomics (`GSE10846` DLBCL \u00d7 `GSE12417` AML \u00d7 `GSE24080` Myeloma \u00d7 `GSE49710` Neuroblastoma)",
+  "title": "CAR-T & Bispecific Surface-Antigen Specificity (`CD19`, `MS4A1`/CD20, `TNFRSF17`/BCMA, `CD38`, `CD33`, `CD123`) Across Tabula Sapiens",
+  "enter_conjectures_anchor": "Wave-4 jnpjPONCO324 (surfaceome), Track W5-1 (Tabula Sapiens)",
+  "packages_used": [
+    "enter_core",
+    "enter_spatial",
+    "enter_cell"
+  ],
+  "datasets_used": [
+    "Enrichr_Tabula_Sapiens",
+    "Enrichr_CellMarker_2024",
+    "ChEMBL_Drug_Indications_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 469,
+  "primary_metric": -0.666667,
+  "primary_p": 0.5,
+  "key_finding": "Tabula Sapiens off-tumor CAR-T breadth: B-cell targets (CD19/CD20/BCMA mean 0.7 cell sets) vs Myeloid (CD33/CD38/CD123 mean 0.0 cell sets).",
+  "metrics": {
+    "b_cell_breadth": 0.666667,
+    "myeloid_breadth": 0.0
+  },
+  "wave_idx": 5,
+  "study_num": 417,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.684932,
+  "q_storey_500": 0.369863,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.47635,
+  "oof_prob_lowo5": 0.48419,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

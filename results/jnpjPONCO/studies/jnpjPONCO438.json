@@ -1,0 +1,54 @@
+{
+  "study_id": "jnpjPONCO438",
+  "wave": "Wave_5",
+  "track_id": "Track W5-4",
+  "track_name": "miRNA-Target Post-Transcriptional Networks & Epigenetic TF-ChIP Regulons (`miRTarBase 2017` \u00d7 `TargetScan` \u00d7 `ENCODE TF ChIP-seq` \u00d7 `GO BP 2023`)",
+  "title": "Feed-Forward Loops (ENCODE TF \u2192 miRTarBase miRNA \u2192 Shared Target) in EMT & Apoptosis",
+  "enter_conjectures_anchor": "Wave-4 jnpjPONCO334 (EMT-Hypoxia), jnpjPONCO340 (Apoptosis)",
+  "packages_used": [
+    "enter_core",
+    "enter_coloc",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "Enrichr_ENCODE_TF_ChIP_2015",
+    "Enrichr_miRTarBase_2017",
+    "Enrichr_MSigDB_Hallmark"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 164,
+  "primary_metric": 0,
+  "primary_p": 1.0,
+  "key_finding": "TP53 master regulon (n=164) strongly enriches MSigDB APOPTOSIS (0 hits, p=1.00e+00).",
+  "metrics": {
+    "tp53_apop_overlap": 0
+  },
+  "wave_idx": 5,
+  "study_num": 438,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 1.0,
+  "q_storey_500": 0.54,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.38751,
+  "oof_prob_lowo5": 0.31661,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

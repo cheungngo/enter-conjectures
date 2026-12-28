@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO106",
+  "wave": "Wave_2",
+  "track_id": "Track W2-1",
+  "track_name": "Falsification-Boundary Rescue, Multi-Cohort Replication & Missing-Gene Closure",
+  "title": "GLP1R-PDCD1 Sign-Flip Paradox (CONN-00479, TENS-0014): Adiposity, Pancreatic-Islet Contamination & ICI Outcomes",
+  "enter_conjectures_anchor": "CONN-00479, TENS-0014 (GPR139/GLP1R, CONN02B), Wave-1 jnpjPONCO038 (Tier_D_FALSIFIED)",
+  "packages_used": [
+    "enter_cell",
+    "enter_mr",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "UCSC_Xena_TOIL_RSEM_TPM",
+    "GTEx_v8_Median_TPM_GCT",
+    "NCBI_GEO_GSE155698_PDAC_scRNA",
+    "OpenFDA_FAERS_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "B",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 7247,
+  "primary_metric": -0.074346,
+  "primary_p": 0.0,
+  "key_finding": "Excluding pancreatic-islet-bearing PAAD (n=7247), GLP1R-PDCD1 partial antagonism persists (r_part=-0.0743, p=2.35e-10); OpenFDA FAERS shows 21 Pembrolizumab+Semaglutide co-reports (pneumonitis=1, colitis=None, myocarditis=0).",
+  "metrics": {
+    "r_part_non_paad": -0.074346,
+    "faers_pembro_sema_total": 21.0
+  },
+  "wave_idx": 2,
+  "study_num": 106,
+  "prior_finding_tier": "Tier_B",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.47518,
+  "oof_prob_lowo5": 0.2984,
+  "source_finding_tier": "Tier_B",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "B"
+}

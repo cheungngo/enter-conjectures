@@ -1,0 +1,58 @@
+{
+  "study_id": "jnpjPONCO361",
+  "wave": "Wave_4",
+  "track_id": "Track W4-7",
+  "track_name": "Clinical Trial Landscape, Phase-II\u2192III Attrition & Real-World Pharmacovigilance (ClinicalTrials.gov v2 \u00d7 ChEMBL \u00d7 OpenFDA FAERS \u00d7 `enter-mol` v0.9.0)",
+  "title": "ClinicalTrials.gov v2 Oncology Biomarker-Selected vs. All-Comer Phase-II/III Completion Audit",
+  "enter_conjectures_anchor": "rDrugN_W3, npj Precision Oncology (2025-2026 umbrella/basket trials)",
+  "packages_used": [
+    "enter_core",
+    "enter_prs",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "ClinicalTrials_v2_Oncology",
+    "CIViC_ClinicalEvidence",
+    "ChEMBL_Approved_Oncology_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 65669,
+  "primary_metric": 0.775713,
+  "primary_p": 0.0,
+  "key_finding": "ClinicalTrials.gov v2 oncology audit: biomarker-selected completion-vs-termination OR = 0.776 (biomarker 8,301/2,150 vs all-comer 54,281/11,388, p=1.00e-20).",
+  "metrics": {
+    "biomarker_completed": 8301,
+    "biomarker_terminated": 2150,
+    "allcomer_completed": 54281,
+    "allcomer_terminated": 11388,
+    "or": 0.775713
+  },
+  "wave_idx": 4,
+  "study_num": 361,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.98303,
+  "oof_prob_lowo5": 0.98929,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

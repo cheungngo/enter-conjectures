@@ -1,0 +1,54 @@
+{
+  "study_id": "jnpjPONCO308",
+  "wave": "Wave_4",
+  "track_id": "Track W4-1",
+  "track_name": "Doublet-Base (DBS), Small-Indel (ID) & Copy-Number (CN) Mutational Signatures (COSMIC v3.4) Beyond SBS",
+  "title": "APOBEC-Driven Kataegis & Indel Co-Signature Audit (SBS2/13 vs. ID1\u2013ID23 & DBS11)",
+  "enter_conjectures_anchor": "CONN04C (APOBEC3 antiviral restriction), Wave-3 jnpjPONCO201",
+  "packages_used": [
+    "enter_core",
+    "enter_coloc",
+    "enter_cell"
+  ],
+  "datasets_used": [
+    "COSMIC_v34_SBS_GRCh38",
+    "COSMIC_v34_DBS_GRCh38",
+    "COSMIC_v34_ID_GRCh37"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 78,
+  "primary_metric": 0.902305,
+  "primary_p": 0.001,
+  "key_finding": "APOBEC DBS11 vs UV DBS1 cosine = 0.9023 (confounded >= 0.70).",
+  "metrics": {
+    "cos_dbs11_dbs1": 0.902305
+  },
+  "wave_idx": 4,
+  "study_num": 308,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.001511,
+  "q_storey_500": 0.000816,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.81779,
+  "oof_prob_lowo5": 0.88837,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

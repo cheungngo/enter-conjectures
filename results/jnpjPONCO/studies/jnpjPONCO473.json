@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO473",
+  "wave": "Wave_5",
+  "track_id": "Track W5-8",
+  "track_name": "Oncology Drug Supply-Chain Resilience, Withdrawals & Post-Marketing Safety (`ChEMBL Drug Warnings` \u00d7 `OpenFDA Drug Shortages` \u00d7 `OpenFDA Recalls/Enforcement`)",
+  "title": "ChEMBL Withdrawn vs. Black-Box-Warning Oncology Drugs: Organ-Toxicity Profile (`Cardio` vs. `Hepato` vs. `Heme`)",
+  "enter_conjectures_anchor": "Wave-4 jnpjPONCO367 (FAERS cardiac), Track W5-3",
+  "packages_used": [
+    "enter_core",
+    "cgr_enter",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "ChEMBL_Drug_Warnings_API",
+    "OpenFDA_FAERS_Oncology_API",
+    "ChEMBL_Drug_Indications_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 200,
+  "primary_metric": null,
+  "primary_p": 1.0,
+  "key_finding": "ChEMBL Black-Box vs Withdrawn Cardio/Hepato OR = nan (Fisher p=1.0000).",
+  "metrics": {
+    "or": null,
+    "bb_card_hep": 0,
+    "wd_card_hep": 0
+  },
+  "wave_idx": 5,
+  "study_num": 473,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 1.0,
+  "q_storey_500": 0.54,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.87633,
+  "oof_prob_lowo5": 0.90032,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

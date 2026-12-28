@@ -1,25 +1,25 @@
-# BRIDGE-016: Data-Driven Bridge (LINK-20): Atlas v9 target NUP153 (tier UNKNOWN) triangulated across 16 studies
+# BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene LIMD1 converges across 9 suites (15 studies)
 
-- **Source Connection:** `CONN-00564` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.33` | **Priority Score:** `79.55`
+- **Source Connection:** `CONN-00035` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.45` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:NUP153 across 11 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:LIMD1 across 9 suites.
 
 ## Supporting Studies
-- `ATLAS_V9` (UNKNOWN)
-- `CONN05vD` (CONN05)
-- `CONN09vC` (CONN09)
-- `CONN09vE` (CONN09)
-- `CONN16vB` (CONN16)
+- `082AvB` (082A)
+- `CONN14vB` (CONN14)
+- `CONN14vC` (CONN14)
+- `CONN14vF` (CONN14)
+- `CONN14vG` (CONN14)
 - `CONN17vD` (CONN17)
-- `CONN24vB` (CONN24)
-- `CONN24vF` (CONN24)
-- `jMolPSY082` (jMolPSY)
-- `jMolPSY121` (jMolPSY)
+- `CONN20vC` (CONN20)
+- `REV002CvJ` (REV002C)
+- `jMolPSY071` (jMolPSY)
+- `jMolPSY172` (jMolPSY)
 - `jMolPSY178` (jMolPSY)
-- `jMolPSY225` (jMolPSY)
+- `jMolPSY210` (jMolPSY)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

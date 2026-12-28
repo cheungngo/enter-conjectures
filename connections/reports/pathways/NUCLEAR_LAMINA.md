@@ -1,7 +1,7 @@
 # PATHWAY Dossier: NUCLEAR_LAMINA
 
 - **Canonical ID:** `PATHWAY:NUCLEAR_LAMINA`
-- **Studies:** 14 | **Suites:** 11
+- **Studies:** 17 | **Suites:** 12
 
 ## Linked Atomic Claims
 - `CLM-083HvI-000` (`083HvI` / `083H`): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability — COMPLETED_EMPIRICAL', 'title': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability'}`
@@ -22,5 +22,5 @@
 - `CLM-EGC-sci-v17X-03-entergeno-001` (`EGC-sci-v17X-03-entergeno` / `ENTERGENO3`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'EGC-sci-v17X-03-entergeno', 'summary': 'Nuclear Lamina Cohort-Deletion Stability Audit [EMPIRICAL_DEPOSITED_REPLAY, R6]'}`
 - `CLM-jMolPSY081-000` (`jMolPSY081` / `jMolPSY`): REPORTS_PRIMARY_FINDING `{'summary': 'FALSIFIED_WEAK_GENETIC_SUPPORT: LMNA / LMNB1 Nuclear Lamina & HYP-EC-0047 (LMNA-Quiescence) Audit in Brain Ageing (HYP-EC-0047)', 'title': 'LMNA / LMNB1 Nuclear Lamina & HYP-EC-0047 (LMNA-Quiescence) Audit in Brain Ageing'}`
 - `CLM-jMolPSY081-001` (`jMolPSY081` / `jMolPSY`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jMolPSY081', 'summary': 'FALSIFIED_WEAK_GENETIC_SUPPORT: LMNA / LMNB1 Nuclear Lamina & HYP-EC-0047 (LMNA-Quiescence) Audit in Brain Ageing (HYP-EC-0047)'}`
-- `CLM-rBH058-000` (`rBH058` / `rBH`): REPORTS_PRIMARY_FINDING `{'summary': 'Across N=143 human dermal fibroblasts spanning ages 1-94 yr + HGPS progeria (GSE113957), dual OXPHOS+proliferation QR firewall tests 4 LINK-19 bridges (ATP2A2<->NUP93 firewall r=+0.157, ATP2A2<->ODC1 r=-0.088, SENESCENCE<->LMNA r=+0.310); micro-dissected pure ', 'title': 'Nuclear Lamina Progerin (LMNA/NUP93/NUP153) x ATP2A2 Splicing & Lifelong Masters Athlete Single-Fiber (MHC I/IIa) Resilience'}`
-- `CLM-rBH058-001` (`rBH058` / `rBH`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rBH058', 'summary': 'Across N=143 human dermal fibroblasts spanning ages 1-94 yr + HGPS progeria (GSE113957), dual OXPHOS+proliferation QR firewall tests 4 LINK-19 bridges (ATP2A2<->NUP93 firewall r=+0.157, ATP2A2<->ODC1 r=-0.088, SENESCENCE'}`
+- `CLM-jnpjPONCO062-000` (`jnpjPONCO062` / `jnpjPONCO`): REPORTS_PRIMARY_FINDING `{'summary': 'HYP-EC-0047 (LMNA <-> QUIESCENCE): Nuclear Lamina vs. Proliferation Firewall (CONN11) — LMNA-PROLIF_SCORE (n=7828): r_raw=0.5144 -> r_part=0.5427 (p=0.00e+00, atten=-0.0551).', 'title': 'HYP-EC-0047 (LMNA <-> QUIESCENCE): Nuclear Lamina vs. Proliferation Firewall (CONN11)'}`
+- `CLM-jnpjPONCO062-001` (`jnpjPONCO062` / `jnpjPONCO`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jnpjPONCO062', 'summary': 'HYP-EC-0047 (LMNA <-> QUIESCENCE): Nuclear Lamina vs. Proliferation Firewall (CONN11) — LMNA-PROLIF_SCORE (n=7828): r_raw=0.5144 -> r_part=0.5427 (p=0.00e+00, atten=-0.0551).'}`

@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO211",
+  "wave": "Wave_3",
+  "track_id": "Track W3-2",
+  "track_name": "Ligand-Receptor Cell-Cell Communication (CellPhoneDB) & TCR/Neoantigen Immunogenomics (VDJdb/IEDB)",
+  "title": "CellPhoneDB Complete Pan-Cancer Ligand-Receptor Proliferation-Firewall Atlas",
+  "enter_conjectures_anchor": "CONN-00087, Wave-1 jnpjPONCO005/071, Wave-2 jnpjPONCO103/112",
+  "packages_used": [
+    "enter_cell",
+    "enter_spatial",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "CellPhoneDB_LR_GitHub",
+    "HPA_SingleCell_RNA_TSV",
+    "UCSC_Xena_PanCan_EBPlusPlus",
+    "UCSC_Xena_PanCan_ImmuneSubtypes"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 2911,
+  "primary_metric": 1.0,
+  "primary_p": 0.0,
+  "key_finding": "CellPhoneDB curated atlas (2,911 L-R interactions): 3/3 (100.0%) expressed TCGA ligand-receptor pairs survive proliferation/purity firewall + CR2.",
+  "metrics": {
+    "cpdb_total_interactions": 2911.0,
+    "tested_pairs": 3.0,
+    "n_pass": 3.0
+  },
+  "wave_idx": 3,
+  "study_num": 211,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.45378,
+  "oof_prob_lowo5": 0.45412,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

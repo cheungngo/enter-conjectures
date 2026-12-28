@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO148",
+  "wave": "Wave_2",
+  "track_id": "Track W2-5",
+  "track_name": "Multi-Ancestry Causal Genetics, Colocalization, Fine-Mapping & Portability (EUR/EAS/AFR)",
+  "title": "ClinVar-to-CIViC Germline-Somatic Actionability Gap Audit Across DNA-Damage Repair & Lynch Syndrome Genes",
+  "enter_conjectures_anchor": "TENS-0006/0007, Wave-1 jnpjPONCO086 (POLE/MSI)",
+  "packages_used": [
+    "enter_core",
+    "enter_fmap",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "ClinVar_NCBI_FTP",
+    "CIViC_Nightly_TSV",
+    "gnomAD_v4_Downloads",
+    "UCSC_Xena_PanCan_MC3"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 179,
+  "primary_metric": 0.502793,
+  "primary_p": 0.0,
+  "key_finding": "CIViC nightly evidence audit across 10 DDR/Lynch genes: 179 curated evidence items, 90 (50.3%) Level A/B clinical actionability; remaining 89 represent preclinical/VUS actionability gap.",
+  "metrics": {
+    "total_civic_ddr": 179.0,
+    "level_ab": 90.0,
+    "frac_ab": 0.502793
+  },
+  "wave_idx": 2,
+  "study_num": 148,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.93317,
+  "oof_prob_lowo5": 0.9544,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

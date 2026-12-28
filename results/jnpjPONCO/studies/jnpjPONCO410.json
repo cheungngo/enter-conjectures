@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO410",
+  "wave": "Wave_5",
+  "track_id": "Track W5-1",
+  "track_name": "Single-Cell Tumor Microenvironment & Cell-Type Deconvolution Atlases (`CellMarker 2024` \u00d7 `Azimuth 2021` \u00d7 `PanglaoDB` \u00d7 `Tabula Sapiens`)",
+  "title": "Single-Cell Marker Matrix Effective Rank (Gavish-Donoho SVHT) & Minimum Deconvolution Basis Size",
+  "enter_conjectures_anchor": "CONN01C (54-tissue SVHT), Wave-3 jnpjPONCO287",
+  "packages_used": [
+    "enter_core",
+    "enter_spatial",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "Enrichr_Azimuth_CellTypes_2021",
+    "Enrichr_PanglaoDB_Augmented_2021",
+    "Enrichr_Tabula_Sapiens"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 573903,
+  "primary_metric": 19,
+  "primary_p": 0.0001,
+  "key_finding": "Azimuth 2021 (1,683 genes \u00d7 341 cell types) SVHT optimal deconvolution rank k = 19 (20.3% variance).",
+  "metrics": {
+    "svht_rank_k": 19,
+    "var_explained": 0.203275,
+    "n_cell_types": 341
+  },
+  "wave_idx": 5,
+  "study_num": 410,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.9709,
+  "oof_prob_lowo5": 0.95824,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

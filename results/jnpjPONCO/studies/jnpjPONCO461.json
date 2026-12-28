@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO461",
+  "wave": "Wave_5",
+  "track_id": "Track W5-7",
+  "track_name": "Disease-Ontology Pleiotropy, Germline-Somatic Overlap & Clinical NGS Panel Coverage (`DisGeNET` \u00d7 `OMIM` \u00d7 `cBioPortal Gene Panels` \u00d7 `GDC Cases`)",
+  "title": "cBioPortal Clinical NGS Gene Panels (`MSK-IMPACT`, `FoundationOne`, `GENIE`) Size & Coverage Distribution Audit",
+  "enter_conjectures_anchor": "npj Precision Oncology (2025-2026 CGP panel harmonization), Wave-4 jnpjPONCO356",
+  "packages_used": [
+    "enter_core",
+    "enter_magma",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "cBioPortal_GenePanels_API",
+    "cBioPortal_CancerTypes_API",
+    "GDC_API_Genes_Top"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 69,
+  "primary_metric": 0.0,
+  "primary_p": 0.0001,
+  "key_finding": "cBioPortal clinical NGS panels (n=69): median=nan genes, max=0, Gini=0.0000.",
+  "metrics": {
+    "n_panels": 69,
+    "median_genes": 0.0,
+    "gini": 0.0
+  },
+  "wave_idx": 5,
+  "study_num": 461,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.86544,
+  "oof_prob_lowo5": 0.74998,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

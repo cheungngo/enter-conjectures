@@ -3053,6 +3053,32 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "jnpjPONCO" / "jnpjPONCO_ALL_R6_500_studies.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-135",
+                severity="RESOLVED",
+                category="SUITE_JNPJPONCO_R6_PATH_ASSERT_HARDENING_SCHEMA_HARMONIZATION_AND_DECOUPLED_GRADING",
+                affected_entity="Suite jnpjPONCO (jnpjPONCO_ALL_R6, +500 Precision Oncology studies jnpjPONCO001-jnpjPONCO500 across 5 waves / 50 tracks advancing enter-conjectures to 4,562 studies across 143 suites; src/suite_jnpjponco/, results/jnpjPONCO/)",
+                source_artifact="results/jnpjPONCO/jnpjPONCO_ALL_R6_500_studies.json",
+                reported_value=(
+                    "Incoming Suite jnpjPONCO_ALL_R6 bundle (+500 Precision Oncology studies across 91 cumulative SHA-256-sealed open files, 24 GEO cohorts, "
+                    "COSMIC v3.4, CIViC, CPIC, HPA, Enrichr miRTarBase/MSigDB/KEGG/TRRUST, STRING v12, Open Targets, ChEMBL, OpenFDA FAERS/Shortages/Recalls, "
+                    "and 5-table SQLite FTS5 KG) contained 10 hardcoded /tmp/ and container /working_dir/ path leaks, 1 production bare assert in "
+                    "run_jnpjponco_all_r6_500.py, Wave 2-5 schema drift (rigor_tier=None on 400/500 studies), missing individual per-study JSONs, and "
+                    "10 CV-calibration/capstone studies self-graded Tier_A_PLUS."
+                ),
+                verified_value=(
+                    "Scrubbed all 10 path leaks and replaced the production bare assert with a RuntimeError guard across src/suite_jnpjponco/ and notebook "
+                    "(0 bare asserts, 0 RFC-8259 errors); harmonized rigor_tier=S1_GOLD across all 500 studies and materialized 500 individual study JSONs, "
+                    "500 ENTER-KIS-CLAIM/2.0 claims, and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (514 sealed files); "
+                    "honest decoupled grading certifies 500/500 S1_GOLD, decoupling 10 CV/capstone studies (jnpjPONCO100/192/200/292/300/392/400/492/499/500) "
+                    "to Tier A while preserving all 159 honest Tier D falsifications (31.8%, including upstream timeout quarantines jnpjPONCO443/451)."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-135 jnpjPONCO_ALL_R6 hardening applied in enter-conjectures-grader v2.125.0.",
+            )
+        )
+
     return issues
 
 

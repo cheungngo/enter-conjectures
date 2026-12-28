@@ -1,7 +1,7 @@
 # GENE Dossier: SARM1
 
 - **Canonical ID:** `GENE:SARM1`
-- **Studies:** 28 | **Suites:** 18
+- **Studies:** 30 | **Suites:** 19
 
 ## Linked Atomic Claims
 - `CLM-110AvJ-000` (`110AvJ` / `110A`): REPORTS_PRIMARY_FINDING `{'summary': 'Indirect transcriptional support; shared cohorts with 110AvI; no NAD+/Ca2+ flux', 'title': 'Orai Ca2+ Entry & NAD+-Cleaving TIR/SARM1 Transcriptional Axis in Microglia & Nerve'}`

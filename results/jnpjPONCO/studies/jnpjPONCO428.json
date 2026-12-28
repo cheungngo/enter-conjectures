@@ -1,0 +1,55 @@
+{
+  "study_id": "jnpjPONCO428",
+  "wave": "Wave_5",
+  "track_id": "Track W5-3",
+  "track_name": "Next-Generation Oncology Modalities: ADC Payloads (MMAE, Exatecan/DXd), Menin (`Revumenib`), PROTACs & Medicinal Chemistry (`PubChem` \u00d7 `ChEMBL` \u00d7 `enter-mol` v0.9.0)",
+  "title": "DrugMatrix Hepatotoxicity & Cardiotoxicity Transcriptional Signatures vs. MSigDB Stress Hallmarks",
+  "enter_conjectures_anchor": "Wave-4 jnpjPONCO367 (FAERS cardiac), CONN03C (ERAD/oxidative stress)",
+  "packages_used": [
+    "enter_core",
+    "enter_cell",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "Enrichr_DrugMatrix",
+    "Enrichr_MSigDB_Hallmark",
+    "ChEMBL_Drug_Warnings_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 200,
+  "primary_metric": 0.0,
+  "primary_p": 0.0001,
+  "key_finding": "Hepatotoxicity + Cardiotoxicity represent 0/200 (0.0%) of ChEMBL drug warnings.",
+  "metrics": {
+    "hep_cardio_warnings": 0,
+    "total_warnings": 200
+  },
+  "wave_idx": 5,
+  "study_num": 428,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.20027,
+  "oof_prob_lowo5": 0.30084,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

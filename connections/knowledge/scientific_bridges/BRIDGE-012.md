@@ -1,25 +1,25 @@
-# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene LIMD1 converges across 8 suites (14 studies)
+# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene VHL converges across 11 suites (18 studies)
 
-- **Source Connection:** `CONN-00033` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.43` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00067` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.56` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:LIMD1 across 8 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:VHL across 11 suites.
 
 ## Supporting Studies
-- `082AvB` (082A)
-- `CONN14vB` (CONN14)
-- `CONN14vC` (CONN14)
-- `CONN14vF` (CONN14)
-- `CONN14vG` (CONN14)
-- `CONN17vD` (CONN17)
-- `CONN20vC` (CONN20)
-- `REV002CvJ` (REV002C)
-- `jMolPSY071` (jMolPSY)
-- `jMolPSY172` (jMolPSY)
-- `jMolPSY178` (jMolPSY)
-- `jMolPSY210` (jMolPSY)
+- `109DvC` (109D)
+- `CONN12vD` (CONN12)
+- `CONN17vE` (CONN17)
+- `EMOL03vK` (EMOL03)
+- `EMOL07vR` (EMOL07)
+- `EMOL08vS` (EMOL08)
+- `EMOL10vE` (EMOL10)
+- `jMolPSY291` (jMolPSY)
+- `jnpjPONCO073` (jnpjPONCO)
+- `jnpjPONCO118` (jnpjPONCO)
+- `jnpjPONCO170` (jnpjPONCO)
+- `jnpjPONCO210` (jnpjPONCO)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

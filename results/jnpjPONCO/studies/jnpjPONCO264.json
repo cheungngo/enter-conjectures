@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO264",
+  "wave": "Wave_3",
+  "track_id": "Track W3-7",
+  "track_name": "FDA Drug-Label Pharmacogenomics (OpenFDA SPL), RxNorm Drug-Interaction Networks & `enter-mol` v0.9.0 Polypharmacology",
+  "title": "Blood-Brain-Barrier (CNS MPO) Chemical-Space Audit for Glioma & Brain-Metastasis Targeted Therapies",
+  "enter_conjectures_anchor": "BRIDGE-004, Wave-2 jnpjPONCO164, EMOL11",
+  "packages_used": [
+    "enter-mol v0.9.0",
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "PubChem_PUG_REST",
+    "ChEMBL_REST_API_Status",
+    "ClinicalTrials_v2_API",
+    "OpenFDA_DrugLabel_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 44,
+  "primary_metric": 0.181818,
+  "primary_p": 0.0,
+  "key_finding": "enter-mol v0.9.0 CNS BBB MPO audit across 44 compounds: 8/44 (18.2%) satisfy MW<=450, TPSA<=90, HBD<=2 CNS-penetration criteria for glioma/brain-metastasis repurposing.",
+  "metrics": {
+    "cns_penetrant": 8.0,
+    "total_compounds": 44.0
+  },
+  "wave_idx": 3,
+  "study_num": 264,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.92367,
+  "oof_prob_lowo5": 0.88447,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

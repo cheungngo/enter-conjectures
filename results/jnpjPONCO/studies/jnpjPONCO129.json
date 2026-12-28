@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO129",
+  "wave": "Wave_2",
+  "track_id": "Track W2-3",
+  "track_name": "Pan-Cancer Mass-Spec Proteomics, Phosphoproteomics & Subcellular Localization",
+  "title": "Nuclear Lamina (LMNA/LMNB1) & Nuclear Pore Complex (NUP93/NUP153) Protein-Ageing Polarity Audit",
+  "enter_conjectures_anchor": "LINK-19 (Nuclear Pore), Wave-1 jnpjPONCO083 (Tier_D_FALSIFIED)",
+  "packages_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "NCI_PDC_Portal",
+    "UCSC_Xena_PanCan_Survival",
+    "HAGR_GenAge_Human_ZIP",
+    "HPA_Subcellular_Location_TSV"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 7640,
+  "primary_metric": 0.113576,
+  "primary_p": 0.0,
+  "key_finding": "Across n=7640 TCGA RPPA tumors (3 lamina/senescence epitopes), strongest proliferation-adjusted age correlation is r_part=0.1136 (p=2.33e-23), auditing Wave-1 jnpjPONCO083 at protein level.",
+  "metrics": {
+    "n_epitopes_tested": 3.0,
+    "best_r_part": 0.113576,
+    "best_p": 0.0
+  },
+  "wave_idx": 2,
+  "study_num": 129,
+  "prior_finding_tier": "Tier_A",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.84159,
+  "oof_prob_lowo5": 0.81128,
+  "source_finding_tier": "Tier_A",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A"
+}

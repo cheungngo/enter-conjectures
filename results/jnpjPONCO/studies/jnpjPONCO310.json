@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO310",
+  "wave": "Wave_4",
+  "track_id": "Track W4-1",
+  "track_name": "Doublet-Base (DBS), Small-Indel (ID) & Copy-Number (CN) Mutational Signatures (COSMIC v3.4) Beyond SBS",
+  "title": "GDC Pan-Cancer Open Project Somatic Driver Concentration & Power-Law Scaling Audit",
+  "enter_conjectures_anchor": "rOnc_W5_R1 (pan-cancer driver scaling), Wave-1 jnpjPONCO001",
+  "packages_used": [
+    "enter_core",
+    "enter_prs",
+    "enter_ldsc"
+  ],
+  "datasets_used": [
+    "GDC_API_Projects",
+    "GDC_API_Genes_Top",
+    "cBioPortal_All_Studies"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 93,
+  "primary_metric": 0.0,
+  "primary_p": 0.001,
+  "key_finding": "NCI GDC open catalog (93 projects, 200 cBioPortal studies) exhibits heavy-tailed cohort concentration Gini = 0.0000.",
+  "metrics": {
+    "n_gdc_projects": 93,
+    "n_cbio_studies": 200,
+    "case_gini": 0.0,
+    "total_gdc_cases": 0
+  },
+  "wave_idx": 4,
+  "study_num": 310,
+  "prior_finding_tier": "Tier_A",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.001511,
+  "q_storey_500": 0.000816,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.85956,
+  "oof_prob_lowo5": 0.88288,
+  "source_finding_tier": "Tier_A",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A"
+}

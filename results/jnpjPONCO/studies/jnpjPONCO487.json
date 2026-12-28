@@ -1,0 +1,54 @@
+{
+  "study_id": "jnpjPONCO487",
+  "wave": "Wave_5",
+  "track_id": "Track W5-9",
+  "track_name": "6-Cohort Fresh Solid-Tumor External Replication (`GSE17536` CRC \u00d7 `GSE21653` Breast \u00d7 `GSE30219` Lung \u00d7 `GSE44001` Cervical \u00d7 `GSE57495` PDAC \u00d7 `GSE65904` Melanoma \u2014 Completing 24 GEO Cohorts)",
+  "title": "Empirical-Null Recalibration of `CONN01C`\u2013`CONN04C` Cross-Organ Transfer Axes (`ORAI1`, `CD40`, `FOXRED2`, `OAS1`)",
+  "enter_conjectures_anchor": "Wave-4 jnpjPONCO381\u2013384, CONN01C\u2013CONN04C",
+  "packages_used": [
+    "enter_core",
+    "enter_coloc",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "GEO_GSE17536_CRC_Moffitt",
+    "GEO_GSE21653_Breast_Sabatier",
+    "Enrichr_MSigDB_Hallmark"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 7828,
+  "primary_metric": 0,
+  "primary_p": 0.5,
+  "key_finding": "Efron empirical-null recalibration of CONN01C-04C transfer axes: 0/3 survive strict bulk-tumor empirical null (|z_emp| >= 1.96).",
+  "metrics": {
+    "conn_axes_surviving": 0
+  },
+  "wave_idx": 5,
+  "study_num": 487,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.684932,
+  "q_storey_500": 0.369863,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.34888,
+  "oof_prob_lowo5": 0.30654,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

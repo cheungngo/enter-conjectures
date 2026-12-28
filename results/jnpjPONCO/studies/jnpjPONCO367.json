@@ -1,0 +1,58 @@
+{
+  "study_id": "jnpjPONCO367",
+  "wave": "Wave_4",
+  "track_id": "Track W4-7",
+  "track_name": "Clinical Trial Landscape, Phase-II\u2192III Attrition & Real-World Pharmacovigilance (ClinicalTrials.gov v2 \u00d7 ChEMBL \u00d7 OpenFDA FAERS \u00d7 `enter-mol` v0.9.0)",
+  "title": "OpenFDA FAERS QT-Prolongation & Cardiotoxicity Signal Stratification Across Multi-Kinase Inhibitors",
+  "enter_conjectures_anchor": "Wave-3 jnpjPONCO261 (OpenFDA SPL cardiotoxicity), rDrugN_W3",
+  "packages_used": [
+    "enter_core",
+    "enter_prs",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "OpenFDA_FAERS_Oncology_API",
+    "ChEMBL_Approved_Oncology_API",
+    "CPIC_GeneDrug_Pairs_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 105315,
+  "primary_metric": 1.843466,
+  "primary_p": 0.0,
+  "key_finding": "FAERS Cardiac Failure ROR (VEGFR/HER2/CDK4/6 vs EGFR TKIs) = 1.843 (1,565/75,909 vs 332/29,406, Fisher p=1.37e-26).",
+  "metrics": {
+    "ror_cardiac": 1.843466,
+    "vh_cardiac": 1565,
+    "vh_total": 75909,
+    "egfr_cardiac": 332,
+    "egfr_total": 29406
+  },
+  "wave_idx": 4,
+  "study_num": 367,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.99201,
+  "oof_prob_lowo5": 0.99819,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

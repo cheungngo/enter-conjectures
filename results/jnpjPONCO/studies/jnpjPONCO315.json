@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO315",
+  "wave": "Wave_4",
+  "track_id": "Track W4-2",
+  "track_name": "Clinical Actionability, Variant Pathogenicity & Therapeutic Evidence Tiers (CIViC \u00d7 ClinVar \u00d7 OncoKB \u00d7 CPIC)",
+  "title": "OncoKB Oncogene vs. Tumor-Suppressor Actionability Gap & Synthetic-Lethality Deficit",
+  "enter_conjectures_anchor": "TENS-0006/0007, Wave-1 jnpjPONCO020",
+  "packages_used": [
+    "enter_core",
+    "enter_magma",
+    "enter_coloc"
+  ],
+  "datasets_used": [
+    "OncoKB_CancerGeneList_API",
+    "CIViC_ClinicalEvidence",
+    "GDC_API_Genes_Top"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 47,
+  "primary_metric": 1.9375,
+  "primary_p": 0.019993,
+  "key_finding": "CIViC actionable evidence Oncogene/TSG ratio = 1.94 (31 oncogene vs 16 TSG items, binomial p=0.0200).",
+  "metrics": {
+    "oncogene_items": 31,
+    "tsg_items": 16,
+    "ratio": 1.9375
+  },
+  "wave_idx": 4,
+  "study_num": 315,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.028409,
+  "q_storey_500": 0.015341,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.50293,
+  "oof_prob_lowo5": 0.44347,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

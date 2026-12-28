@@ -1,0 +1,58 @@
+{
+  "study_id": "jnpjPONCO161",
+  "wave": "Wave_2",
+  "track_id": "Track W2-7",
+  "track_name": "Structural Chemical Biology, AlphaFold/PDB Druggability & `enter-mol` v0.9.0 Repurposing",
+  "title": "AlphaFold DB v4 & RCSB PDB Pocket-Confidence (pLDDT) Druggability Audit of All 29 Atlas v9 Targets",
+  "enter_conjectures_anchor": "Atlas v9 (29 targets), 110C (PDB 9M42)",
+  "packages_used": [
+    "enter-mol v0.9.0",
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "AlphaFold_DB_API",
+    "RCSB_PDB_REST_API",
+    "OpenTargets_GraphQL_API",
+    "MyGene_Info_v3"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 34,
+  "primary_metric": 77.995294,
+  "primary_p": 0.835277,
+  "key_finding": "AlphaFold DB v4 \u00d7 RCSB PDB audit (34/35 Atlas targets, 1404 total experimental PDB entries): mean pLDDT=78.0 (23/34 >=75.0 high-confidence folded); pLDDT vs PDB-count r=-0.037 (p=8.35e-01).",
+  "metrics": {
+    "n_af_v4": 34.0,
+    "mean_plddt": 77.995294,
+    "total_pdb": 1404.0,
+    "n_high_conf": 23.0
+  },
+  "wave_idx": 2,
+  "study_num": 161,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 1.0,
+  "q_storey_500": 0.54,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.87623,
+  "oof_prob_lowo5": 0.91496,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

@@ -1,0 +1,55 @@
+{
+  "study_id": "jnpjPONCO350",
+  "wave": "Wave_4",
+  "track_id": "Track W4-5",
+  "track_name": "Sex-Dimorphic & Chromosome-Y Precision Oncology (`LINC03112`/`ENSG00000292360` \u00d7 LOY \u00d7 X-Escape Tumor Suppressors)",
+  "title": "Sex-Chromosome Inclusion Firewall: Auditing Missing chrX/chrY Coverage Across Public GWAS & Expression Pipelines",
+  "enter_conjectures_anchor": "ENTER-SIS 4.4 (`missing_as_zero=False`), Wave-3 jnpjPONCO231",
+  "packages_used": [
+    "enter_core",
+    "enter_ldsc",
+    "enter_fmap"
+  ],
+  "datasets_used": [
+    "HGNC_Complete_Set_TSV",
+    "ClinVar_GeneSpecific_Summary",
+    "OncoKB_CancerGeneList_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 19262,
+  "primary_metric": 0.168339,
+  "primary_p": 0.023854,
+  "key_finding": "Sex-chromosome firewall: chrY HPA subcellular annotation (51.1%) severely lags autosomes (67.9%, Fisher p=2.39e-02).",
+  "metrics": {
+    "chry_rate": 0.511111,
+    "autosomal_rate": 0.67945
+  },
+  "wave_idx": 4,
+  "study_num": 350,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.033788,
+  "q_storey_500": 0.018245,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.98831,
+  "oof_prob_lowo5": 0.99121,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO167",
+  "wave": "Wave_2",
+  "track_id": "Track W2-7",
+  "track_name": "Structural Chemical Biology, AlphaFold/PDB Druggability & `enter-mol` v0.9.0 Repurposing",
+  "title": "Antibody-Drug Conjugate (ADC) Payload-Linker & Surface-Antigen Expression-Specificity Firewall",
+  "enter_conjectures_anchor": "Wave-1 jnpjPONCO004 (Normal-tissue firewall), rOnc (101 studies)",
+  "packages_used": [
+    "enter-mol v0.9.0",
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "GTEx_v8_Median_TPM_GCT",
+    "HPA_Subcellular_Location_TSV",
+    "UCSC_Xena_TOIL_RSEM_TPM",
+    "ClinicalTrials_v2_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 60,
+  "primary_metric": 0.6,
+  "primary_p": 1e-06,
+  "key_finding": "GTEx v8 vital-organ ADC firewall (10 clinical ADC antigens \u00d7 6 vital tissues): 6/10 exceed 20 TPM in >=1 vital organ; OpenFDA FAERS T-DXd ILD reports M=19, F=132.",
+  "metrics": {
+    "n_adc_antigens": 10.0,
+    "n_vital_gt20tpm": 6.0,
+    "tdxd_ild_f": 132.0
+  },
+  "wave_idx": 2,
+  "study_num": 167,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 4e-06,
+  "q_storey_500": 2e-06,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.83608,
+  "oof_prob_lowo5": 0.94934,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

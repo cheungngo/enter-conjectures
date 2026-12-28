@@ -1,5 +1,5 @@
 # Pathway Context Pack: EPIGENETIC_AGEING (`PATHWAY:EPIGENETIC_AGEING`)
-- Studies: 6 | Suites: 5
+- Studies: 7 | Suites: 6
 
 ## Claims
 - `CLM-084EvG-000` (084EvG/084E): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (084E v1.0.0, ENTER-SIS 4.4, Exec=A+, Bio=A, buckets=SUPPORTED)', 'title': 'Breast Epigenetic Ageing and Cellular Maintenance Methylome (450K Outside TCGA)'}`
@@ -10,6 +10,8 @@
 - `CLM-109FvB-001` (109FvB/109F): IMPLICATED_IN_STUDY_FINDING `{'study_id': '109FvB', 'summary': 'REPLICATED_DIRECTIONAL_ASSOCIATION: Sex-Stratified Epigenetic Ageing & XCI Escapee Buffering in Older PLWH (GSE283506)'}`
 - `CLM-jMolPSY084-000` (jMolPSY084/jMolPSY): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_TPE_OLD_SUBTELOMERIC: TPE_OLD (ISG15) Subtelomeric Telomere-Position-Effect Audit in Depression & Epigenetic Ageing (BRIDGE-007)', 'title': 'TPE_OLD (ISG15) Subtelomeric Telomere-Position-Effect Audit in Depression & Epigenetic Ageing'}`
 - `CLM-jMolPSY084-001` (jMolPSY084/jMolPSY): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jMolPSY084', 'summary': 'SUPPORTED_TPE_OLD_SUBTELOMERIC: TPE_OLD (ISG15) Subtelomeric Telomere-Position-Effect Audit in Depression & Epigenetic Ageing (BRIDGE-007)'}`
+- `CLM-jnpjPONCO083-000` (jnpjPONCO083/jnpjPONCO): REPORTS_PRIMARY_FINDING `{'summary': 'Age-Stratified Nuclear Lamina (LMNA) & Epigenetic Ageing Polarity Audit Across TCGA — Across n=5810 TCGA tumors: Patient age vs LMNA Spearman r=0.0128 (p=3.30e-01).', 'title': 'Age-Stratified Nuclear Lamina (LMNA) & Epigenetic Ageing Polarity Audit Across TCGA'}`
+- `CLM-jnpjPONCO083-001` (jnpjPONCO083/jnpjPONCO): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jnpjPONCO083', 'summary': 'Age-Stratified Nuclear Lamina (LMNA) & Epigenetic Ageing Polarity Audit Across TCGA — Across n=5810 TCGA tumors: Patient age vs LMNA Spearman r=0.0128 (p=3.30e-01).'}`
 - `CLM-rOnc014-000` (rOnc014/rOnc): REPORTS_PRIMARY_FINDING `{'summary': 'EOCRC TUMOR-INTRINSIC TPE-OLD DEREPRESSION CONFIRMED VS AGE-STRATIFIED MSI/SIDEDNESS ATTENUATION: In 22 paired EOCRC tumor-vs-adjacent-normal donors (GSE251845, n=44), 1p36.33 subtelomeric TPE-OLD (ISG15/AGRN/MIB2) and 5-FU/POLE DNA-repair strongly activate in', 'title': 'Early-Onset vs Late-Onset Colon Cancer (Oh et al. 2026): Cell-Composition-Independent Epigenetic Ageing & TPE-OLD (ISG15)'}`
 - `CLM-rOnc014-001` (rOnc014/rOnc): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rOnc014', 'summary': 'EOCRC TUMOR-INTRINSIC TPE-OLD DEREPRESSION CONFIRMED VS AGE-STRATIFIED MSI/SIDEDNESS ATTENUATION: In 22 paired EOCRC tumor-vs-adjacent-normal donors (GSE251845, n=44), 1p36.33 subtelomeric TPE-OLD (ISG15/AGRN/MIB2) and 5'}`
 - `CLM-rOnc056-000` (rOnc056/rOnc): REPORTS_PRIMARY_FINDING `{'summary': '10-YEAR POST-BREAST-CANCER MUSCLE METHYLOME EXERCISE REJUVENATION & 106A/106B CHEMO-BLOOD FIREWALL ESTABLISHED: In Vastus Lateralis skeletal muscle biopsies 10 years after breast cancer treatment (GSE213029 n=32 biopsies, 5 paired Pre/Post Cancer-Trained survi', 'title': 'Chemotherapy-Induced Epigenetic Ageing vs Decade-Scale Aerobic Exercise Muscle Methylome Rejuvenation (106A/106B & 083G)'}`

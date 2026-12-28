@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO240",
+  "wave": "Wave_3",
+  "track_id": "Track W3-4",
+  "track_name": "Non-Coding RNA Architecture (GENCODE v46 lncRNA, RNAcentral, miRBase) & `LINC03112` Definitive Closure",
+  "title": "Europe PMC 10-Year Oncology ncRNA Citation-Bias vs. Open-Access Replication Audit",
+  "enter_conjectures_anchor": "ENTER-KIS 2.0, Wave-1/Wave-2 Literature Audit",
+  "packages_used": [
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "EuropePMC_REST_API",
+    "UCSC_Xena_PanCan_miRNA",
+    "UCSC_Xena_PanCan_Survival",
+    "RNAcentral_REST_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 14,
+  "primary_metric": 0.635165,
+  "primary_p": 0.014658,
+  "key_finding": "Europe PMC oncology citation-bias audit (n=14 matched ncRNA/Atlas genes): log10(papers) vs proliferation-adjusted OS |r_part| Spearman r=0.635 (p=1.47e-02), showing publication volume decouples from independent prognostic effect size.",
+  "metrics": {
+    "n_genes": 14.0,
+    "r_citation_os": 0.635165,
+    "p": 0.014658
+  },
+  "wave_idx": 3,
+  "study_num": 240,
+  "prior_finding_tier": "Tier_A",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.021,
+  "q_storey_500": 0.01134,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.78669,
+  "oof_prob_lowo5": 0.76347,
+  "source_finding_tier": "Tier_A",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A"
+}

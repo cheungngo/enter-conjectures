@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO190",
+  "wave": "Wave_2",
+  "track_id": "Track W2-9",
+  "track_name": "Sex-Dimorphic Oncology, XCI Escapees, Endocrine-Metabolic Axes & Real-World Pharmacovigilance",
+  "title": "Cardio-Oncology Real-World Pharmacovigilance & Cardiac-Expression Firewall for Kinase Inhibitors, ICIs & ADCs",
+  "enter_conjectures_anchor": "BRIDGE-010, CONN05B (arterial/cardiac split), rOnc",
+  "packages_used": [
+    "enter-mol v0.9.0",
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "GTEx_v8_Median_TPM_GCT",
+    "OpenFDA_FAERS_API",
+    "ChEMBL_REST_API_Status",
+    "OpenTargets_GraphQL_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 1973,
+  "primary_metric": 0.841865,
+  "primary_p": 0.0,
+  "key_finding": "Cardio-oncology GTEx v8 Left-Ventricle (54592 genes) \u00d7 FAERS myocarditis audit (n=1,973 events): ICIs account for 84.2% (1,661/1,973) of myocarditis reports across the 15-drug panel.",
+  "metrics": {
+    "total_myocarditis": 1973.0,
+    "ici_myocarditis": 1661.0,
+    "ici_share": 0.841865
+  },
+  "wave_idx": 2,
+  "study_num": 190,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.96463,
+  "oof_prob_lowo5": 0.90322,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

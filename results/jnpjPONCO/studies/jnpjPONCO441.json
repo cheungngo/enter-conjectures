@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO441",
+  "wave": "Wave_5",
+  "track_id": "Track W5-5",
+  "track_name": "Cancer Cell-Line Pharmacogenomic Translation & Drug-Signature Fidelity (`CCLE` \u00d7 `NCI-60` \u00d7 `DSigDB` \u00d7 `DrugMatrix` \u00d7 `ChEMBL`)",
+  "title": "CCLE vs. NCI-60 Tissue-Lineage Expression Fidelity Across 12 Major Tumor Lineages",
+  "enter_conjectures_anchor": "Wave-1 jnpjPONCO025 (cell-line fidelity), rDrugN_W3",
+  "packages_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "Enrichr_Cancer_Cell_Line_Encyclopedia",
+    "Enrichr_NCI_60_Cancer_Cell_Lines",
+    "Enrichr_MSigDB_Hallmark"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 93,
+  "primary_metric": 0.060289,
+  "primary_p": 0.001,
+  "key_finding": "NCI-60 cell-line lineage fidelity (n=93 lines): intra-melanoma Jaccard=0.0603 vs melanoma-vs-leukemia=0.0046.",
+  "metrics": {
+    "n_nci60_lines": 93,
+    "j_intra": 0.060289,
+    "j_cross": 0.004555
+  },
+  "wave_idx": 5,
+  "study_num": 441,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.001511,
+  "q_storey_500": 0.000816,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.53228,
+  "oof_prob_lowo5": 0.35487,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

@@ -1,0 +1,55 @@
+{
+  "study_id": "jnpjPONCO247",
+  "wave": "Wave_3",
+  "track_id": "Track W3-5",
+  "track_name": "Protein Domains (InterPro), UniProtKB PTMs, Curated Physical Interactomes (IntAct/BioGRID) & GO Ontology",
+  "title": "Ion-Channel & Transporter Topology (`ORAI1`, `STIM1`, `SLC7A11`, `ATP2A2`, `SLC1A3`) via UniProtKB/InterPro",
+  "enter_conjectures_anchor": "LINK-19 (ORAI1/STIM1), TENS-0005 (ATP2A2), HYP-EC-0051 (SLC7A11)",
+  "packages_used": [
+    "enter-mol v0.9.0",
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "UniProtKB_REST_API",
+    "InterPro_EBI_REST_API",
+    "AlphaFold_DB_API",
+    "RCSB_PDB_REST_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 35,
+  "primary_metric": 10.0,
+  "primary_p": 0.0,
+  "key_finding": "UniProtKB transmembrane topology maps 10/35 integral membrane/channel Atlas targets (SLC7A11, STIM1, ORAI1, PDCD1, LAG3, TREM2, GPER1, GLP1R) for antibody vs. small-molecule triage.",
+  "metrics": {
+    "n_transmembrane": 10.0
+  },
+  "wave_idx": 3,
+  "study_num": 247,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.80226,
+  "oof_prob_lowo5": 0.82854,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

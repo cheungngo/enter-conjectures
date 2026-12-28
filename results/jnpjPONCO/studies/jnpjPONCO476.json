@@ -1,0 +1,55 @@
+{
+  "study_id": "jnpjPONCO476",
+  "wave": "Wave_5",
+  "track_id": "Track W5-8",
+  "track_name": "Oncology Drug Supply-Chain Resilience, Withdrawals & Post-Marketing Safety (`ChEMBL Drug Warnings` \u00d7 `OpenFDA Drug Shortages` \u00d7 `OpenFDA Recalls/Enforcement`)",
+  "title": "Sterile Injectable Supply-Chain Bottleneck \u00d7 Essential Cytotoxic Backbone Overlap (`Cisplatin`/`Carboplatin`/`5-FU`/`Paclitaxel`)",
+  "enter_conjectures_anchor": "Track W5-8 (`jnpjPONCO471`), Wave-4 jnpjPONCO307 (platinum)",
+  "packages_used": [
+    "enter_core",
+    "cgr_enter",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "OpenFDA_Drug_Shortages_API",
+    "OpenFDA_Drug_Enforcement_API",
+    "ChEMBL_Drug_Indications_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 100,
+  "primary_metric": 0.34,
+  "primary_p": 0.001,
+  "key_finding": "OpenFDA recalls: 34/100 (34.0%) involve sterile injectable/solution formulations.",
+  "metrics": {
+    "injectable_recalls": 34,
+    "total_recalls": 100
+  },
+  "wave_idx": 5,
+  "study_num": 476,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.001511,
+  "q_storey_500": 0.000816,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.95421,
+  "oof_prob_lowo5": 0.9387,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

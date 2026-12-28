@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO301",
+  "wave": "Wave_4",
+  "track_id": "Track W4-1",
+  "track_name": "Doublet-Base (DBS), Small-Indel (ID) & Copy-Number (CN) Mutational Signatures (COSMIC v3.4) Beyond SBS",
+  "title": "COSMIC v3.4 DBS1 (UV) vs. DBS2 (Tobacco) vs. DBS5 (Platinum) 78-Channel Orthogonal Spectral Atlas",
+  "enter_conjectures_anchor": "CONN04C (DNA-damage memory), Wave-3 jnpjPONCO201 (SBS orthogonality)",
+  "packages_used": [
+    "enter_core",
+    "enter_magma",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "COSMIC_v34_DBS_GRCh38",
+    "GDC_API_Projects",
+    "cBioPortal_All_Studies"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 78,
+  "primary_metric": 0.011426,
+  "primary_p": 0.0001,
+  "key_finding": "DBS1/DBS2/DBS5 max pairwise cosine = 0.0114 (< 0.15 orthogonal across 78 channels).",
+  "metrics": {
+    "cos_dbs1_dbs2": 0.003556,
+    "cos_dbs1_dbs5": 0.001563,
+    "cos_dbs2_dbs5": 0.011426,
+    "n_channels": 78
+  },
+  "wave_idx": 4,
+  "study_num": 301,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.84488,
+  "oof_prob_lowo5": 0.90051,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

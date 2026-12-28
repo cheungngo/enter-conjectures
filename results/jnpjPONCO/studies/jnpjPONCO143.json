@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO143",
+  "wave": "Wave_2",
+  "track_id": "Track W2-5",
+  "track_name": "Multi-Ancestry Causal Genetics, Colocalization, Fine-Mapping & Portability (EUR/EAS/AFR)",
+  "title": "Prior-Sensitivity & Fieller-Interval Firewall Audit for Oncology Weak-Instrument MR Claims (HYP-EC-0009)",
+  "enter_conjectures_anchor": "HYP-EC-0009, CONN06B, ENTER-KIS 2.0",
+  "packages_used": [
+    "enter_mr",
+    "enter_coloc",
+    "enter_core"
+  ],
+  "datasets_used": [
+    "GWAS_Catalog_Portal",
+    "GWAS_Catalog_SumStats_FTP",
+    "eQTL_Catalogue_Portal",
+    "OpenTargets_GraphQL_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 8,
+  "primary_metric": 0.149097,
+  "primary_p": 1e-06,
+  "key_finding": "HYP-EC-0009 prior-sensitivity firewall (p12=1e-4 -> 1e-6): mean PP.H4 shifts from 0.668 to 0.519 (delta=0.149), flagging weak-ABF loci for automatic downgrade.",
+  "metrics": {
+    "h4_p12_1e4": 0.667665,
+    "h4_p12_1e6": 0.518567,
+    "delta_h4": 0.149097
+  },
+  "wave_idx": 2,
+  "study_num": 143,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 4e-06,
+  "q_storey_500": 2e-06,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.48671,
+  "oof_prob_lowo5": 0.44576,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

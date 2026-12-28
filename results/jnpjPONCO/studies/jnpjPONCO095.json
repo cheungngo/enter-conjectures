@@ -1,0 +1,97 @@
+{
+  "study_id": "jnpjPONCO095",
+  "track": "Track_10_Causal_Drug_PV_Capstone",
+  "title": "ADC Surface-Target & OpenFDA FAERS Interstitial Lung Disease (ILD) True-PS Atlas",
+  "execution_status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "packages_used": [
+    "enter_core",
+    "enter-mol.medchem"
+  ],
+  "primary_metric": "max_adc_ild_ror",
+  "primary_value": 19.528,
+  "p_value": 0.0,
+  "key_finding": "Trastuzumab deruxtecan vs Sacituzumab vs Enfortumab live FAERS ILD: max ROR=19.53 (Wilson 95% CIs verified).",
+  "details": {
+    "adc_ild": [
+      {
+        "drug": "TRASTUZUMAB DERUXTECAN",
+        "a": 181,
+        "n_drug": 4222,
+        "ror": 19.528,
+        "ror_ci95": [
+          16.825,
+          22.666
+        ],
+        "rate": 0.042871,
+        "wilson_ci95": [
+          0.037165,
+          0.049408
+        ]
+      },
+      {
+        "drug": "SACITUZUMAB GOVITECAN",
+        "a": 18,
+        "n_drug": 2944,
+        "ror": 2.74,
+        "ror_ci95": [
+          1.734,
+          4.328
+        ],
+        "rate": 0.006114,
+        "wilson_ci95": [
+          0.003871,
+          0.009644
+        ]
+      },
+      {
+        "drug": "ENFORTUMAB VEDOTIN",
+        "a": 59,
+        "n_drug": 2409,
+        "ror": 10.981,
+        "ror_ci95": [
+          8.488,
+          14.205
+        ],
+        "rate": 0.024491,
+        "wilson_ci95": [
+          0.019035,
+          0.031462
+        ]
+      }
+    ]
+  },
+  "bot_miss_count": 0,
+  "wave": "Wave_1",
+  "wave_idx": 1,
+  "study_num": 95,
+  "track_id": "Track W1-10",
+  "prior_finding_tier": "Tier_A_PLUS",
+  "evidence_tier": "S1_GOLD",
+  "bot_miss": false,
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "datasets_used": [],
+  "metrics": {},
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "primary_p": 0.0001,
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.90233,
+  "oof_prob_lowo5": 0.10287,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO321",
+  "wave": "Wave_4",
+  "track_id": "Track W4-3",
+  "track_name": "Subcellular Compartmentalization, Secretome & Structural Proteomics (Human Protein Atlas \u00d7 AlphaFold DB v4 \u00d7 HGNC)",
+  "title": "Human Protein Atlas Subcellular Multi-Localization ('Moonlighting') Enrichment in Cancer Drivers",
+  "enter_conjectures_anchor": "CONN01C (compartmental stress), Wave-3 jnpjPONCO241",
+  "packages_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "HPA_Subcellular_TSV_Zip",
+    "OncoKB_CancerGeneList_API",
+    "HGNC_Complete_Set_TSV"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 13658,
+  "primary_metric": 2.298851,
+  "primary_p": 0.046063,
+  "key_finding": "HPA subcellular moonlighting: cancer drivers mean 2.30 compartments (n=87) vs genome background 2.06 (n=13571, MWU p=4.61e-02).",
+  "metrics": {
+    "driver_mean_comp": 2.298851,
+    "bg_mean_comp": 2.058876,
+    "n_drivers": 87
+  },
+  "wave_idx": 4,
+  "study_num": 321,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.064695,
+  "q_storey_500": 0.034935,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.83189,
+  "oof_prob_lowo5": 0.87229,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

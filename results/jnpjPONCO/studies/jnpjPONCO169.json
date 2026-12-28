@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO169",
+  "wave": "Wave_2",
+  "track_id": "Track W2-7",
+  "track_name": "Structural Chemical Biology, AlphaFold/PDB Druggability & `enter-mol` v0.9.0 Repurposing",
+  "title": "Natural-Product & Botanical Oncology Adjuvant Audit (`rHerbs` \u00d7 `rNutr` \u00d7 `rSup`) via `enter-mol` v0.9.0 & DGIdb",
+  "enter_conjectures_anchor": "rHerbs (100 studies), rNutr (401 studies), rSup (48 studies)",
+  "packages_used": [
+    "enter-mol v0.9.0",
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "PubChem_PUG_REST",
+    "ChEMBL_REST_API_Status",
+    "DGIdb_Downloads",
+    "OpenFDA_FAERS_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 44,
+  "primary_metric": 302.23,
+  "primary_p": 0.002072,
+  "key_finding": "enter-mol v0.9.0 audit of 5 botanical/repurposed vs 39 FDA oncology scaffolds: median MW 302.2 vs 450.3 Da (p=2.07e-03); polyphenol scaffolds flagged for lipophilic/PAINS selectivity risk.",
+  "metrics": {
+    "n_botanical_repurposed": 5.0,
+    "median_mw_bot": 302.23,
+    "median_mw_onco": 450.3
+  },
+  "wave_idx": 2,
+  "study_num": 169,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.003111,
+  "q_storey_500": 0.00168,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.92162,
+  "oof_prob_lowo5": 0.97817,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

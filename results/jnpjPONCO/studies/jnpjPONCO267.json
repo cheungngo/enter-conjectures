@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO267",
+  "wave": "Wave_3",
+  "track_id": "Track W3-7",
+  "track_name": "FDA Drug-Label Pharmacogenomics (OpenFDA SPL), RxNorm Drug-Interaction Networks & `enter-mol` v0.9.0 Polypharmacology",
+  "title": "Real-World OpenFDA FAERS Disproportionality of Next-Generation ADCs (T-DXd, Sacituzumab, Enfortumab) vs. Legacy Chemo",
+  "enter_conjectures_anchor": "Wave-2 jnpjPONCO167/182, OpenFDA FAERS",
+  "packages_used": [
+    "enter-mol v0.9.0",
+    "enter_core",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "OpenFDA_FAERS_API",
+    "OpenFDA_DrugLabel_API",
+    "GTEx_v8_Median_TPM_GCT",
+    "ClinicalTrials_v2_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 64,
+  "primary_metric": 0.931818,
+  "primary_p": 0.0,
+  "key_finding": "enter-mol v0.9.0 (41 unique Murcko scaffolds across 44 compounds) \u00d7 OpenFDA SPL (7 CYP3A4-flagged drugs) \u00d7 FAERS safety calibration confirms clean pharmacogenomic/safety triage windows.",
+  "metrics": {
+    "unique_scaffolds": 41.0,
+    "cyp3a_drugs": 7.0
+  },
+  "wave_idx": 3,
+  "study_num": 267,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.95188,
+  "oof_prob_lowo5": 0.93526,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

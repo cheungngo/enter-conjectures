@@ -1,0 +1,107 @@
+{
+  "study_id": "jnpjPONCO094",
+  "track": "Track_10_Causal_Drug_PV_Capstone",
+  "title": "ChEMBL 37 Potency Regime Audit (pChEMBL >= 7.0, CONN28) Across 14 Oncology Resilience Targets",
+  "execution_status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "packages_used": [
+    "enter-mol.medchem",
+    "enter_core"
+  ],
+  "primary_metric": "n_targets_with_pchembl_ge7",
+  "primary_value": 12,
+  "p_value": 0.0,
+  "key_finding": "12/13 targets have live ChEMBL 37 nanomolar hits (pChEMBL>=7.0) across 39,825 total indexed bioactivities.",
+  "details": {
+    "n_targets": 13,
+    "n_high_potency": 12,
+    "total_activities": 39825,
+    "summary": {
+      "SLC7A11": {
+        "n_tot": 49,
+        "max_p": 8.4
+      },
+      "NAMPT": {
+        "n_tot": 5641,
+        "max_p": 9.52
+      },
+      "ODC1": {
+        "n_tot": 29,
+        "max_p": 7.52
+      },
+      "SIRT5": {
+        "n_tot": 711,
+        "max_p": 5.65
+      },
+      "HDAC1": {
+        "n_tot": 10680,
+        "max_p": 9.0
+      },
+      "TBK1": {
+        "n_tot": 2841,
+        "max_p": 9.05
+      },
+      "ESR1": {
+        "n_tot": 7966,
+        "max_p": 9.4
+      },
+      "ESR2": {
+        "n_tot": 3433,
+        "max_p": 9.3
+      },
+      "PARP1": {
+        "n_tot": 5935,
+        "max_p": 7.92
+      },
+      "XPO1": {
+        "n_tot": 161,
+        "max_p": 9.0
+      },
+      "ATP2A2": {
+        "n_tot": 14,
+        "max_p": 8.89
+      },
+      "ORAI1": {
+        "n_tot": 53,
+        "max_p": 7.58
+      },
+      "GLP1R": {
+        "n_tot": 2312,
+        "max_p": 10.66
+      }
+    }
+  },
+  "bot_miss_count": 0,
+  "wave": "Wave_1",
+  "wave_idx": 1,
+  "study_num": 94,
+  "track_id": "Track W1-10",
+  "prior_finding_tier": "Tier_A_PLUS",
+  "evidence_tier": "S1_GOLD",
+  "bot_miss": false,
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "datasets_used": [],
+  "metrics": {},
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "primary_p": 0.0001,
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.90233,
+  "oof_prob_lowo5": 0.10287,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

@@ -1,0 +1,214 @@
+{
+  "study_id": "jnpjPONCO096",
+  "track": "Track_10_Causal_Drug_PV_Capstone",
+  "title": "OpenFDA FAERS Element-Wise True-PS & Wilson 95% CI Atlas (20 Drugs x 4 Sentinel irAEs, CONN21)",
+  "execution_status": "LIVE_COMPLETED",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "packages_used": [
+    "enter_core",
+    "enter_magma"
+  ],
+  "primary_metric": "n_disproportional_signals_ror_gt2",
+  "primary_value": 42,
+  "p_value": 0.0,
+  "key_finding": "Across 80 drug-event pairs (21,053,772 total FAERS reports): 42/80 exceed ROR lower-95% CI > 2.0 with >=10 reports.",
+  "details": {
+    "grand_total_reports": 21053772,
+    "n_sig_signals": 42,
+    "top_signals": [
+      {
+        "drug": "VENETOCLAX",
+        "event": "ACUTE MYELOID LEUKAEMIA",
+        "a": 800,
+        "n_drug": 25750,
+        "ror": 45.533,
+        "ror_ci95": [
+          42.361,
+          48.942
+        ],
+        "rate": 0.031068,
+        "wilson_ci95": [
+          0.029018,
+          0.033258
+        ]
+      },
+      {
+        "drug": "IPILIMUMAB",
+        "event": "COLITIS",
+        "a": 1383,
+        "n_drug": 21427,
+        "ror": 39.625,
+        "ror_ci95": [
+          37.488,
+          41.884
+        ],
+        "rate": 0.064545,
+        "wilson_ci95": [
+          0.061332,
+          0.067914
+        ]
+      },
+      {
+        "drug": "TRASTUZUMAB DERUXTECAN",
+        "event": "PNEUMONITIS",
+        "a": 187,
+        "n_drug": 4222,
+        "ror": 36.079,
+        "ror_ci95": [
+          31.15,
+          41.789
+        ],
+        "rate": 0.044292,
+        "wilson_ci95": [
+          0.038489,
+          0.050923
+        ]
+      },
+      {
+        "drug": "DURVALUMAB",
+        "event": "MYOCARDITIS",
+        "a": 156,
+        "n_drug": 9129,
+        "ror": 32.412,
+        "ror_ci95": [
+          27.645,
+          38.002
+        ],
+        "rate": 0.017088,
+        "wilson_ci95": [
+          0.014626,
+          0.019957
+        ]
+      },
+      {
+        "drug": "DURVALUMAB",
+        "event": "PNEUMONITIS",
+        "a": 356,
+        "n_drug": 9129,
+        "ror": 31.744,
+        "ror_ci95": [
+          28.535,
+          35.314
+        ],
+        "rate": 0.038997,
+        "wilson_ci95": [
+          0.035216,
+          0.043166
+        ]
+      },
+      {
+        "drug": "ATEZOLIZUMAB",
+        "event": "PNEUMONITIS",
+        "a": 812,
+        "n_drug": 22339,
+        "ror": 29.976,
+        "ror_ci95": [
+          27.919,
+          32.184
+        ],
+        "rate": 0.036349,
+        "wilson_ci95": [
+          0.033973,
+          0.038884
+        ]
+      },
+      {
+        "drug": "IPILIMUMAB",
+        "event": "MYOCARDITIS",
+        "a": 305,
+        "n_drug": 21427,
+        "ror": 27.223,
+        "ror_ci95": [
+          24.278,
+          30.524
+        ],
+        "rate": 0.014234,
+        "wilson_ci95": [
+          0.012733,
+          0.01591
+        ]
+      },
+      {
+        "drug": "IPILIMUMAB",
+        "event": "PNEUMONITIS",
+        "a": 711,
+        "n_drug": 21427,
+        "ror": 27.174,
+        "ror_ci95": [
+          25.193,
+          29.311
+        ],
+        "rate": 0.033182,
+        "wilson_ci95": [
+          0.030867,
+          0.035666
+        ]
+      },
+      {
+        "drug": "PEMBROLIZUMAB",
+        "event": "MYOCARDITIS",
+        "a": 513,
+        "n_drug": 37528,
+        "ror": 26.586,
+        "ror_ci95": [
+          24.32,
+          29.063
+        ],
+        "rate": 0.01367,
+        "wilson_ci95": [
+          0.012544,
+          0.014895
+        ]
+      },
+      {
+        "drug": "NIVOLUMAB",
+        "event": "PNEUMONITIS",
+        "a": 1555,
+        "n_drug": 50035,
+        "ror": 26.185,
+        "ror_ci95": [
+          24.86,
+          27.582
+        ],
+        "rate": 0.031078,
+        "wilson_ci95": [
+          0.029593,
+          0.032635
+        ]
+      }
+    ]
+  },
+  "bot_miss_count": 0,
+  "wave": "Wave_1",
+  "wave_idx": 1,
+  "study_num": 96,
+  "track_id": "Track W1-10",
+  "prior_finding_tier": "Tier_A_PLUS",
+  "evidence_tier": "S1_GOLD",
+  "bot_miss": false,
+  "public_data_only": true,
+  "controlled_access_data": false,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "datasets_used": [],
+  "metrics": {},
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "primary_p": 0.0001,
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.83541,
+  "oof_prob_lowo5": 0.08347,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

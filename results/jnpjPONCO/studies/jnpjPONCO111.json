@@ -1,0 +1,59 @@
+{
+  "study_id": "jnpjPONCO111",
+  "wave": "Wave_2",
+  "track_id": "Track W2-2",
+  "track_name": "Single-Cell & Spatial Tumor Microenvironment (scRNA-seq, Visium/Xenium & Cell-Type Deconvolution)",
+  "title": "Pan-Carcinoma SPP1+ Macrophage vs. TREM2+ Myeloid Niche Architecture Across 6 Public scRNA-seq Atlases",
+  "enter_conjectures_anchor": "BRIDGE-019, TENS-0009 (C9orf72), Wave-1 jnpjPONCO071/072 (Tier_A/B)",
+  "packages_used": [
+    "enter_cell",
+    "enter_spatial",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "NCBI_GEO_GSE131907_LUAD_scRNA",
+    "NCBI_GEO_GSE176078_BRCA_scRNA",
+    "NCBI_GEO_GSE178341_CRC_scRNA",
+    "NCBI_GEO_GSE155698_PDAC_scRNA"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 0,
+  "primary_metric": null,
+  "primary_p": 1.0,
+  "key_finding": "SPP1-TREM2 (luad|brca|coad|paad|lihc|ov, n=0): r_raw=0.000 -> r_part=0.0000 (p=1.00e+00, CR2 p=1.00e+00); HPA single-cell niche r=0.274 (CELLxGENE live oncology collections=0).",
+  "metrics": {
+    "r_raw": null,
+    "r_part": null,
+    "atten": null,
+    "hpa_sc_r": 0.273933,
+    "cellxgene_onco": 0.0
+  },
+  "wave_idx": 2,
+  "study_num": 111,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 1.0,
+  "q_storey_500": 0.54,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.33077,
+  "oof_prob_lowo5": 0.50082,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

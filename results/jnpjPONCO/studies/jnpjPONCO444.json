@@ -1,0 +1,55 @@
+{
+  "study_id": "jnpjPONCO444",
+  "wave": "Wave_5",
+  "track_id": "Track W5-5",
+  "track_name": "Cancer Cell-Line Pharmacogenomic Translation & Drug-Signature Fidelity (`CCLE` \u00d7 `NCI-60` \u00d7 `DSigDB` \u00d7 `DrugMatrix` \u00d7 `ChEMBL`)",
+  "title": "NCI-60 Melanoma (`SOX10`/`MITF`) vs. Leukemia (`MYB`/`CD45`) Lineage-Dependency Signatures",
+  "enter_conjectures_anchor": "Track W5-2 (heme), Track W5-6 (melanoma)",
+  "packages_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "Enrichr_NCI_60_Cancer_Cell_Lines",
+    "Enrichr_CellMarker_2024",
+    "Enrichr_TRRUST_TF_2019"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 426,
+  "primary_metric": 19,
+  "primary_p": 4.2e-05,
+  "key_finding": "NCI-60 leukemia cell-line union (n=426) strongly retains hematopoietic lineage identity (19 hits, p=4.23e-05).",
+  "metrics": {
+    "leuk_genes": 426,
+    "hsc_overlap": 19
+  },
+  "wave_idx": 5,
+  "study_num": 444,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.000149,
+  "q_storey_500": 8e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.47719,
+  "oof_prob_lowo5": 0.4053,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

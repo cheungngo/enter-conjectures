@@ -1,0 +1,55 @@
+{
+  "study_id": "jnpjPONCO434",
+  "wave": "Wave_5",
+  "track_id": "Track W5-4",
+  "track_name": "miRNA-Target Post-Transcriptional Networks & Epigenetic TF-ChIP Regulons (`miRTarBase 2017` \u00d7 `TargetScan` \u00d7 `ENCODE TF ChIP-seq` \u00d7 `GO BP 2023`)",
+  "title": "ENCODE TF ChIP-Seq (`ENCODE_TF_ChIP-seq_2015`) Chromatin-Binding Overlap with TRRUST Curated Regulons",
+  "enter_conjectures_anchor": "Wave-4 jnpjPONCO332/333 (TRRUST TFs), Wave-3 jnpjPONCO251",
+  "packages_used": [
+    "enter_core",
+    "enter_fmap",
+    "enter_coloc"
+  ],
+  "datasets_used": [
+    "Enrichr_ENCODE_TF_ChIP_2015",
+    "Enrichr_TRRUST_TF_2019",
+    "Enrichr_MSigDB_Hallmark"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 285,
+  "primary_metric": 182,
+  "primary_p": 0.0001,
+  "key_finding": "182/285 human TRRUST TFs map >= 10 targets directly into WikiPathways 2023 (801 pathways).",
+  "metrics": {
+    "trrust_tfs_in_wp": 182,
+    "total_trrust_tfs": 285
+  },
+  "wave_idx": 5,
+  "study_num": 434,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.70635,
+  "oof_prob_lowo5": 0.67908,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

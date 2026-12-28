@@ -1,24 +1,23 @@
-# BRIDGE-013: Data-Driven Bridge (LINK-01): Shared gene VHL converges across 10 suites (11 studies)
+# BRIDGE-013: Data-Driven Bridge (LINK-20): Atlas v9 target LAG3 (tier UNKNOWN) triangulated across 10 studies
 
-- **Source Connection:** `CONN-00064` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.43` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00622` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.56` | **Priority Score:** `76.55`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:VHL across 10 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:LAG3 across 4 suites.
 
 ## Supporting Studies
-- `109DvC` (109D)
-- `CONN12vD` (CONN12)
-- `CONN17vE` (CONN17)
-- `EMOL03vK` (EMOL03)
-- `EMOL07vR` (EMOL07)
-- `EMOL08vS` (EMOL08)
-- `EMOL10vE` (EMOL10)
-- `jMolPSY291` (jMolPSY)
-- `rBH037` (rBH)
-- `rOnc063` (rOnc)
-- `rOnc093` (rOnc)
+- `108IvN` (108I)
+- `ATLAS_V9` (UNKNOWN)
+- `jnpjPONCO037` (jnpjPONCO)
+- `jnpjPONCO113` (jnpjPONCO)
+- `jnpjPONCO216` (jnpjPONCO)
+- `jnpjPONCO245` (jnpjPONCO)
+- `jnpjPONCO247` (jnpjPONCO)
+- `jnpjPONCO249` (jnpjPONCO)
+- `jnpjPONCO402` (jnpjPONCO)
+- `rOnc085` (rOnc)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

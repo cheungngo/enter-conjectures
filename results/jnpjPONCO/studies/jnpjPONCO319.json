@@ -1,0 +1,60 @@
+{
+  "study_id": "jnpjPONCO319",
+  "wave": "Wave_4",
+  "track_id": "Track W4-2",
+  "track_name": "Clinical Actionability, Variant Pathogenicity & Therapeutic Evidence Tiers (CIViC \u00d7 ClinVar \u00d7 OncoKB \u00d7 CPIC)",
+  "title": "CPIC Pharmacogene Allele Actionability \u00d7 Enter-Conjectures Atlas-35 Overlap Audit",
+  "enter_conjectures_anchor": "CONN01C\u2013CONN06B (Atlas-35), Wave-3 jnpjPONCO266",
+  "packages_used": [
+    "enter_core",
+    "enter_coloc",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "CPIC_GeneDrug_Pairs_API",
+    "HGNC_Complete_Set_TSV",
+    "KEGG_Drugs_List"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 132,
+  "primary_metric": 2,
+  "primary_p": 0.04,
+  "key_finding": "Direct overlap between frozen Enter-Conjectures Atlas (109 genes) and CPIC pharmacogenes (132 genes) = 2 (CACNA1S, TP53).",
+  "metrics": {
+    "atlas_n": 109,
+    "cpic_genes_n": 132,
+    "overlap_count": 2,
+    "overlap_genes": [
+      "CACNA1S",
+      "TP53"
+    ]
+  },
+  "wave_idx": 4,
+  "study_num": 319,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.056338,
+  "q_storey_500": 0.030423,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.67708,
+  "oof_prob_lowo5": 0.82738,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

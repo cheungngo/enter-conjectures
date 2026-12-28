@@ -1,0 +1,59 @@
+{
+  "study_id": "jnpjPONCO119",
+  "wave": "Wave_2",
+  "track_id": "Track W2-2",
+  "track_name": "Single-Cell & Spatial Tumor Microenvironment (scRNA-seq, Visium/Xenium & Cell-Type Deconvolution)",
+  "title": "Pan-Cancer Bulk-to-Single-Cell Deconvolution Calibration Benchmark Across 26 Niche Proxies",
+  "enter_conjectures_anchor": "CONN-00087, CONN06, Wave-1 jnpjPONCO075 (Tier_B)",
+  "packages_used": [
+    "enter_cell",
+    "enter_spatial",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "CZ_CELLxGENE_Discover_API",
+    "HPA_SingleCell_RNA_TSV",
+    "HPA_ImmuneCell_RNA_TSV",
+    "UCSC_Xena_PanCan_EBPlusPlus"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 7828,
+  "primary_metric": 0.212104,
+  "primary_p": 0.0,
+  "key_finding": "SPP1-CD8A (Pan-Cancer, n=7828): r_raw=0.595 -> r_part=0.2121 (p=2.52e-80, CR2 p=2.49e-05); HPA single-cell niche r=0.143 (CELLxGENE live oncology collections=0).",
+  "metrics": {
+    "r_raw": 0.595153,
+    "r_part": 0.212104,
+    "atten": 0.643614,
+    "hpa_sc_r": 0.142897,
+    "cellxgene_onco": 0.0
+  },
+  "wave_idx": 2,
+  "study_num": 119,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.77856,
+  "oof_prob_lowo5": 0.79032,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

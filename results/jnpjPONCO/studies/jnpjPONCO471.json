@@ -1,0 +1,63 @@
+{
+  "study_id": "jnpjPONCO471",
+  "wave": "Wave_5",
+  "track_id": "Track W5-8",
+  "track_name": "Oncology Drug Supply-Chain Resilience, Withdrawals & Post-Marketing Safety (`ChEMBL Drug Warnings` \u00d7 `OpenFDA Drug Shortages` \u00d7 `OpenFDA Recalls/Enforcement`)",
+  "title": "OpenFDA Live Drug Shortages (`drug/shortages`) Oncology Generic Injectables Vulnerability Audit",
+  "enter_conjectures_anchor": "npj Precision Oncology (2025-2026 cisplatin/carboplatin/methotrexate shortages)",
+  "packages_used": [
+    "enter_core",
+    "enter_prs",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "OpenFDA_Drug_Shortages_API",
+    "ChEMBL_Drug_Indications_API",
+    "OpenFDA_Drug_Enforcement_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 100,
+  "primary_metric": 52.22,
+  "primary_p": 0.0,
+  "key_finding": "[R6 LIVE RECOVERED] OpenFDA live Drug Shortages (n=100): status distribution {'Current': 63, 'To Be Discontinued': 33, 'Resolved': 4} (chi2=52.22, p=4.58e-12); oncology/antineoplastic records=8.",
+  "metrics": {
+    "live_timeout_firewall": false,
+    "r6_recovered": true,
+    "status_counts": {
+      "Current": 63,
+      "To Be Discontinued": 33,
+      "Resolved": 4
+    },
+    "oncology_shortage_records": 8,
+    "chi2": 52.22,
+    "p": 0.0
+  },
+  "wave_idx": 5,
+  "study_num": 471,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "RECOVERED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.95421,
+  "oof_prob_lowo5": 0.9387,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

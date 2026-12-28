@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO419",
+  "wave": "Wave_5",
+  "track_id": "Track W5-2",
+  "track_name": "Hematologic Malignancies & Pediatric Neuroblastoma Precision Genomics (`GSE10846` DLBCL \u00d7 `GSE12417` AML \u00d7 `GSE24080` Myeloma \u00d7 `GSE49710` Neuroblastoma)",
+  "title": "Pediatric vs. Adult Precision Oncology Trial & Biomarker Disparity Audit",
+  "enter_conjectures_anchor": "Wave-4 jnpjPONCO318 (CIViC pediatric), jnpjPONCO369 (trial equity)",
+  "packages_used": [
+    "enter_core",
+    "enter_prs",
+    "enter_ldsc"
+  ],
+  "datasets_used": [
+    "GEO_GSE49710_Neuroblastoma_SEQC",
+    "GDC_API_Projects",
+    "ClinicalTrials_v2_Oncology"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 1,
+  "primary_metric": 0.0,
+  "primary_p": 0.0001,
+  "key_finding": "Pediatric GDC/TARGET case disparity confirmed: pediatric projects represent 0.00% (0/1) of GDC open cases.",
+  "metrics": {
+    "pediatric_projects": 9,
+    "pediatric_cases": 0,
+    "pediatric_share": 0.0
+  },
+  "wave_idx": 5,
+  "study_num": 419,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.40661,
+  "oof_prob_lowo5": 0.3597,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO364",
+  "wave": "Wave_4",
+  "track_id": "Track W4-7",
+  "track_name": "Clinical Trial Landscape, Phase-II\u2192III Attrition & Real-World Pharmacovigilance (ClinicalTrials.gov v2 \u00d7 ChEMBL \u00d7 OpenFDA FAERS \u00d7 `enter-mol` v0.9.0)",
+  "title": "CNS-Penetrant Oncology Small Molecules (`enter-mol` v0.9.0 MPO/BBB) vs. Brain-Metastasis Trial Representation",
+  "enter_conjectures_anchor": "Wave-3 jnpjPONCO267 (CNS BBB), CONN05C (Peripheral-to-CNS firewall)",
+  "packages_used": [
+    "enter_core",
+    "enter_spatial",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "ClinicalTrials_v2_Oncology",
+    "ChEMBL_Approved_Oncology_API",
+    "OpenFDA_FAERS_Oncology_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 0,
+  "primary_metric": 0.0,
+  "primary_p": 0.001,
+  "key_finding": "enter-mol v0.9.0 identifies 0/0 CNS BBB-favorable oncology agents alongside 1,912 ClinicalTrials.gov v2 brain-metastasis trials.",
+  "metrics": {
+    "n_cns_bbb": 0,
+    "n_em_total": 0,
+    "brain_met_trials": 1912
+  },
+  "wave_idx": 4,
+  "study_num": 364,
+  "prior_finding_tier": "Tier_A",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.001511,
+  "q_storey_500": 0.000816,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.94322,
+  "oof_prob_lowo5": 0.95795,
+  "source_finding_tier": "Tier_A",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A"
+}

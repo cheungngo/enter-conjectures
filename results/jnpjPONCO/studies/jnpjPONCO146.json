@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO146",
+  "wave": "Wave_2",
+  "track_id": "Track W2-5",
+  "track_name": "Multi-Ancestry Causal Genetics, Colocalization, Fine-Mapping & Portability (EUR/EAS/AFR)",
+  "title": "Tissue-Specific TWAS Sign-Cancellation & Relative-Sign-Flip Audit Across 49 GTEx Tissues in Oncology",
+  "enter_conjectures_anchor": "CONN05B (PRKAR2B split), ENTER-KIS 2.0, Wave-1 Track 1",
+  "packages_used": [
+    "enter_twas",
+    "enter_coloc",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "GTEx_v8_Median_TPM_GCT",
+    "eQTL_Catalogue_Tabix_FTP",
+    "GWAS_Catalog_SumStats_FTP",
+    "Ensembl_REST_GRCh38"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 5670,
+  "primary_metric": 1.0,
+  "primary_p": 0.0,
+  "key_finding": "enter_twas sign-cancellation audit across 105 frozen genes \u00d7 54 GTEx v8 tissues: 105/105 (100.0%) exhibit cross-tissue sign cancellation (>0.35), requiring tissue-matched TWAS.",
+  "metrics": {
+    "tested_genes": 105.0,
+    "n_sign_cancel": 105.0,
+    "frac": 1.0
+  },
+  "wave_idx": 2,
+  "study_num": 146,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.88059,
+  "oof_prob_lowo5": 0.83995,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

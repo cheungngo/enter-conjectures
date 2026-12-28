@@ -1,0 +1,58 @@
+{
+  "study_id": "jnpjPONCO127",
+  "wave": "Wave_2",
+  "track_id": "Track W2-3",
+  "track_name": "Pan-Cancer Mass-Spec Proteomics, Phosphoproteomics & Subcellular Localization",
+  "title": "Subcellular Translocation & Dual-Localization Vulnerability Map of DNA-Repair & Immune Proteins",
+  "enter_conjectures_anchor": "BRIDGE-002, BRIDGE-006, 113A/113C",
+  "packages_used": [
+    "enter_core",
+    "enter_magma",
+    "enter_twas"
+  ],
+  "datasets_used": [
+    "HPA_Subcellular_Location_TSV",
+    "HPA_Download_Portal",
+    "UCSC_Xena_PanCan_MC3",
+    "OpenTargets_GraphQL_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 13651,
+  "primary_metric": 2.855953,
+  "primary_p": 0.599807,
+  "key_finding": "HPA subcellular localization audit (3540 dual-localized vs 10111 single-organelle genes): enter-conjectures tension enrichment OR=2.86 (95% CI 0.06-143.97, p=6.00e-01; 0 dual vs 0 single).",
+  "metrics": {
+    "dual_in_tensions": 0.0,
+    "single_in_tensions": 0.0,
+    "or": 2.855953,
+    "p": 0.599807
+  },
+  "wave_idx": 2,
+  "study_num": 127,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.814956,
+  "q_storey_500": 0.440076,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.96915,
+  "oof_prob_lowo5": 0.9509,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

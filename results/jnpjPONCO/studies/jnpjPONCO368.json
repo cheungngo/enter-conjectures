@@ -1,0 +1,55 @@
+{
+  "study_id": "jnpjPONCO368",
+  "wave": "Wave_4",
+  "track_id": "Track W4-7",
+  "track_name": "Clinical Trial Landscape, Phase-II\u2192III Attrition & Real-World Pharmacovigilance (ClinicalTrials.gov v2 \u00d7 ChEMBL \u00d7 OpenFDA FAERS \u00d7 `enter-mol` v0.9.0)",
+  "title": "CYP3A4 / P-gp Drug-Drug Interaction (DDI) Structural Predictors via `enter-mol` v0.9.0 Fingerprints",
+  "enter_conjectures_anchor": "Wave-3 jnpjPONCO261 (OpenFDA SPL CYP3A4), CPIC",
+  "packages_used": [
+    "enter_core",
+    "cgr_enter",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "ChEMBL_Approved_Oncology_API",
+    "CPIC_GeneDrug_Pairs_API",
+    "KEGG_Drugs_List"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "D",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 0,
+  "primary_metric": 0.0,
+  "primary_p": 1.0,
+  "key_finding": "enter-mol MW vs OpenFDA SPL CYP3A4 DDI (n=0 vs 0): MWU p=1.0000.",
+  "metrics": {
+    "n_cyp3a": 0,
+    "n_nocyp3a": 0
+  },
+  "wave_idx": 4,
+  "study_num": 368,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 1.0,
+  "q_storey_500": 0.54,
+  "fdr_05_pass": false,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.50965,
+  "oof_prob_lowo5": 0.56424,
+  "source_finding_tier": "Tier_D_FALSIFIED",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "D"
+}

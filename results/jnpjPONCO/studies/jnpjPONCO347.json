@@ -1,0 +1,56 @@
+{
+  "study_id": "jnpjPONCO347",
+  "wave": "Wave_4",
+  "track_id": "Track W4-5",
+  "track_name": "Sex-Dimorphic & Chromosome-Y Precision Oncology (`LINC03112`/`ENSG00000292360` \u00d7 LOY \u00d7 X-Escape Tumor Suppressors)",
+  "title": "Y-Chromosome Ampliconic vs. X-Degenerate Gene Expression Stability in Normal vs. Tumor Tissues",
+  "enter_conjectures_anchor": "Wave-3 jnpjPONCO231 (`LINC03112` chrY), CONN01C (GTEx 54-tissue)",
+  "packages_used": [
+    "enter_core",
+    "enter_spatial",
+    "enter_cell"
+  ],
+  "datasets_used": [
+    "HGNC_Complete_Set_TSV",
+    "HPA_Subcellular_TSV_Zip",
+    "GEO_GSE53757_ccRCC_Kidney"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 45,
+  "primary_metric": 0.511111,
+  "primary_p": 0.0001,
+  "key_finding": "HPA annotates 45 chrY proteins, of which only 23 (51.1%) have subcellular localization (quantifying chrY proteomics gap).",
+  "metrics": {
+    "chry_hpa_total": 45,
+    "chry_with_subcell": 23,
+    "subcell_rate": 0.511111
+  },
+  "wave_idx": 4,
+  "study_num": 347,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.10309,
+  "oof_prob_lowo5": 0.36743,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

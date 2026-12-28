@@ -1,0 +1,57 @@
+{
+  "study_id": "jnpjPONCO121",
+  "wave": "Wave_2",
+  "track_id": "Track W2-3",
+  "track_name": "Pan-Cancer Mass-Spec Proteomics, Phosphoproteomics & Subcellular Localization",
+  "title": "Pan-Cancer mRNA-Protein Discordance Atlas for All 29 Enter-Conjectures Atlas v9 Targets",
+  "enter_conjectures_anchor": "Atlas v9 (29 targets), ENTER-KIS 2.0",
+  "packages_used": [
+    "enter_core",
+    "enter_magma",
+    "enter_cell"
+  ],
+  "datasets_used": [
+    "NCI_PDC_Portal",
+    "UCSC_Xena_PanCan_RPPA",
+    "UCSC_Xena_PanCan_EBPlusPlus",
+    "UCSC_Xena_PanCan_Survival"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 4061,
+  "primary_metric": 0.130631,
+  "primary_p": 0.0,
+  "key_finding": "Across n=4061 matched TCGA tumors (2 mRNA-RPPA pairs), median mRNA-protein Spearman r=0.131 (ACAT p=6.55e-84); 2/2 show post-transcriptional discordance (r<0.30).",
+  "metrics": {
+    "matched_tumors": 4061.0,
+    "n_pairs": 2.0,
+    "median_r": 0.130631
+  },
+  "wave_idx": 2,
+  "study_num": 121,
+  "prior_finding_tier": "Tier_A",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.0,
+  "q_storey_500": 0.0,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.86188,
+  "oof_prob_lowo5": 0.82227,
+  "source_finding_tier": "Tier_A",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A"
+}

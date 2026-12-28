@@ -1,0 +1,55 @@
+{
+  "study_id": "jnpjPONCO359",
+  "wave": "Wave_4",
+  "track_id": "Track W4-6",
+  "track_name": "Functional Protein-Interaction Modules, Synthetic Lethality & Open Targets Genetic-Tractability Scoring (STRING v12 \u00d7 Open Targets \u00d7 GDC)",
+  "title": "Open Targets Genetic-Evidence-Supported vs. Non-Genetic Oncology Targets Clinical Success Ratio",
+  "enter_conjectures_anchor": "rDrugN_W3 (Nelson/Minikel genetic-support rule)",
+  "packages_used": [
+    "enter_core",
+    "enter_mr",
+    "enter_prs"
+  ],
+  "datasets_used": [
+    "OpenTargets_GraphQL_API",
+    "ClinicalTrials_v2_Oncology",
+    "ChEMBL_Approved_Oncology_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 20,
+  "primary_metric": 0.6,
+  "primary_p": 0.001,
+  "key_finding": "12/20 Open Targets core genes carry Approved Drug clinical tractability (35 unique ChEMBL target IDs sampled).",
+  "metrics": {
+    "ot_approved_drug_targets": 12,
+    "chembl_unique_targets": 35
+  },
+  "wave_idx": 4,
+  "study_num": 359,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.001511,
+  "q_storey_500": 0.000816,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.8283,
+  "oof_prob_lowo5": 0.94153,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

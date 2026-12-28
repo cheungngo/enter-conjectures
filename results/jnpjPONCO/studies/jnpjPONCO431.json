@@ -1,0 +1,59 @@
+{
+  "study_id": "jnpjPONCO431",
+  "wave": "Wave_5",
+  "track_id": "Track W5-4",
+  "track_name": "miRNA-Target Post-Transcriptional Networks & Epigenetic TF-ChIP Regulons (`miRTarBase 2017` \u00d7 `TargetScan` \u00d7 `ENCODE TF ChIP-seq` \u00d7 `GO BP 2023`)",
+  "title": "Experimentally Validated (`miRTarBase 2017`) vs. Sequence-Predicted (`TargetScan 2017`) Oncology miRNA Hub Concordance",
+  "enter_conjectures_anchor": "ENTER-KIS 2.0 (cross-source discrepancy), Wave-3 jnpjPONCO235 (miRNA)",
+  "packages_used": [
+    "enter_core",
+    "enter_twas",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "Enrichr_miRTarBase_2017",
+    "Enrichr_TargetScan_miRNA_2017",
+    "Enrichr_MSigDB_Hallmark"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 3240,
+  "primary_metric": 4.3438,
+  "primary_p": 4e-06,
+  "key_finding": "[R6 LIVE RECOVERED] Enrichr miRTarBase_2017 (3,240 miRNA sets, 14,893 target genes): oncology drivers show 69.5 vs 16.0 median miRNA regulators (4.34x, Mann-Whitney p=4.23e-06).",
+  "metrics": {
+    "live_timeout_firewall": false,
+    "r6_recovered": true,
+    "n_mirna_sets": 3240,
+    "median_onc_indeg": 69.5,
+    "median_bg_indeg": 16.0,
+    "mwu_p": 4e-06
+  },
+  "wave_idx": 5,
+  "study_num": 431,
+  "prior_finding_tier": "Tier_D_FALSIFIED",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "RECOVERED_LIVE_R6",
+  "q_bh_500": 1.6e-05,
+  "q_storey_500": 8e-06,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.75447,
+  "oof_prob_lowo5": 0.74243,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

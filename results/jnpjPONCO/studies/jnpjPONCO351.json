@@ -1,0 +1,64 @@
+{
+  "study_id": "jnpjPONCO351",
+  "wave": "Wave_4",
+  "track_id": "Track W4-6",
+  "track_name": "Functional Protein-Interaction Modules, Synthetic Lethality & Open Targets Genetic-Tractability Scoring (STRING v12 \u00d7 Open Targets \u00d7 GDC)",
+  "title": "STRING v12 High-Confidence (>0.7) Cancer-Driver Interactome Topology & Rich-Club Coefficient",
+  "enter_conjectures_anchor": "Wave-3 jnpjPONCO245 (IntAct Atlas-20), CONN02C",
+  "packages_used": [
+    "enter_core",
+    "enter_magma",
+    "enter_spatial"
+  ],
+  "datasets_used": [
+    "STRING_v12_Network_API",
+    "OncoKB_CancerGeneList_API",
+    "GDC_API_Genes_Top"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 47,
+  "primary_metric": 4.151989,
+  "primary_p": 0.0001,
+  "key_finding": "STRING v12 Oncology-50 (>0.7): top-10 hub rich-club density = 0.933 vs overall 0.225 (ratio = 4.15x).",
+  "metrics": {
+    "n_nodes": 47,
+    "n_edges_700": 243,
+    "hub_density": 0.933333,
+    "rich_club_ratio": 4.151989,
+    "top5_hubs": [
+      "TP53",
+      "PIK3CA",
+      "BRCA1",
+      "PTEN",
+      "MYC"
+    ]
+  },
+  "wave_idx": 4,
+  "study_num": 351,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.95575,
+  "oof_prob_lowo5": 0.99089,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

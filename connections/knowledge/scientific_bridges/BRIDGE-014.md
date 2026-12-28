@@ -1,20 +1,23 @@
-# BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene FAAH converges across 5 suites (7 studies)
+# BRIDGE-014: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for LAG3
 
-- **Source Connection:** `CONN-00021` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.36` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00652` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.56` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:FAAH across 5 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:LAG3 across 4 suites.
 
 ## Supporting Studies
-- `104AvA` (104A)
-- `jMolPSY198` (jMolPSY)
-- `jMolPSY402` (jMolPSY)
-- `jMolPSY419` (jMolPSY)
-- `rBH020` (rBH)
-- `rDrugN027` (rDrugN)
-- `rNutr159` (rNutr)
+- `108IvN` (108I)
+- `ATLAS_V9` (UNKNOWN)
+- `jnpjPONCO037` (jnpjPONCO)
+- `jnpjPONCO113` (jnpjPONCO)
+- `jnpjPONCO216` (jnpjPONCO)
+- `jnpjPONCO245` (jnpjPONCO)
+- `jnpjPONCO247` (jnpjPONCO)
+- `jnpjPONCO249` (jnpjPONCO)
+- `jnpjPONCO402` (jnpjPONCO)
+- `rOnc085` (rOnc)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

@@ -1,0 +1,68 @@
+{
+  "study_id": "jnpjPONCO348",
+  "wave": "Wave_4",
+  "track_id": "Track W4-5",
+  "track_name": "Sex-Dimorphic & Chromosome-Y Precision Oncology (`LINC03112`/`ENSG00000292360` \u00d7 LOY \u00d7 X-Escape Tumor Suppressors)",
+  "title": "Sex-Biased Pharmacovigilance Signals in OpenFDA FAERS Across Targeted Oncology Agents",
+  "enter_conjectures_anchor": "Wave-2 jnpjPONCO141\u2013150, Wave-3 jnpjPONCO261\u2013265",
+  "packages_used": [
+    "enter_core",
+    "enter_prs",
+    "cgr_enter"
+  ],
+  "datasets_used": [
+    "OpenFDA_FAERS_Oncology_API",
+    "CPIC_GeneDrug_Pairs_API",
+    "ChEMBL_Approved_Oncology_API"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 12,
+  "primary_metric": 10,
+  "primary_p": 0.0001,
+  "key_finding": "OpenFDA FAERS sex stratification across 12 oncology agents: 10/12 exhibit strong (>12% skew) sex-disproportionate AE reporting.",
+  "metrics": {
+    "n_skewed_drugs": 10,
+    "drug_female_shares": {
+      "osimertinib": 0.651,
+      "erlotinib": 0.487,
+      "gefitinib": 0.614,
+      "sunitinib": 0.374,
+      "sorafenib": 0.339,
+      "cabozantinib": 0.299,
+      "trastuzumab": 0.91,
+      "palbociclib": 0.955,
+      "ribociclib": 0.98,
+      "pembrolizumab": 1.0,
+      "nivolumab": 0.35,
+      "ipilimumab": 0.366
+    }
+  },
+  "wave_idx": 4,
+  "study_num": 348,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 0.000171,
+  "q_storey_500": 9.2e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.87751,
+  "oof_prob_lowo5": 0.95307,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}

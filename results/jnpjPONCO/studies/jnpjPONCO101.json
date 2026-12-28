@@ -1,0 +1,58 @@
+{
+  "study_id": "jnpjPONCO101",
+  "wave": "Wave_2",
+  "track_id": "Track W2-1",
+  "track_name": "Falsification-Boundary Rescue, Multi-Cohort Replication & Missing-Gene Closure",
+  "title": "UCSC Xena TOIL Recomputed Pan-Cancer + GTEx Closure of LINC03112 (TENS-0016/0018) & ORAI1 (LINK-19)",
+  "enter_conjectures_anchor": "TENS-0016, TENS-0018, LINK-19 (CONN01, CONN06B), Wave-1 jnpjPONCO024",
+  "packages_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_magma"
+  ],
+  "datasets_used": [
+    "UCSC_Xena_TOIL_RSEM_TPM",
+    "UCSC_Xena_TOIL_Phenotype",
+    "UCSC_Xena_PanCan_Survival",
+    "GENCODE_Human_GRCh38_FTP"
+  ],
+  "execution_status": "LIVE_COMPLETED",
+  "evidence_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "bot_miss": false,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "missing_as_zero": false,
+  "automatic_contradiction_resolution": false,
+  "n_observations": 54,
+  "primary_metric": 0.54473,
+  "primary_p": 2.1e-05,
+  "key_finding": "GTEx v8 direct bulk GCT (54 tissues) closes ORAI1 gap (expressed >1 TPM in 54/54 tissues, median=14.23 TPM, peak=Skin - Sun Exposed (Lower leg); ORAI1-STIM1 across 54 tissues Spearman r=0.545, p=2.06e-05); LINC03112 absent in GTEx v8 GENCODE v26 (present=False) and logged under missing_as_zero=False.",
+  "metrics": {
+    "orai1_median_tpm": 14.22675,
+    "orai1_tissues_gt1": 54.0,
+    "linc03112_in_gtex_v8": 0.0,
+    "orai1_stim1_r": 0.54473
+  },
+  "wave_idx": 2,
+  "study_num": 101,
+  "prior_finding_tier": "Tier_A_PLUS",
+  "controlled_access_data": false,
+  "r6_upgrade_status": "UPGRADED_LIVE_R6",
+  "q_bh_500": 7.4e-05,
+  "q_storey_500": 4e-05,
+  "fdr_05_pass": true,
+  "enter_genomics_r6_algo": {
+    "enter_core_version": "2.1.0",
+    "enter_cell_coverage_cert": 0.95,
+    "enter_spatial_min_emp_p": 0.001,
+    "enter_prs_tv_bound": 0.12
+  },
+  "oof_prob_loto50": 0.6502,
+  "oof_prob_lowo5": 0.69186,
+  "source_finding_tier": "Tier_A_PLUS",
+  "source_rigor_tier": null,
+  "rigor_tier": "S1_GOLD",
+  "suite": "jnpjPONCO",
+  "certified_finding_tier": "A+"
+}
