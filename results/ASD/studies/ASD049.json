@@ -1,0 +1,118 @@
+{
+  "study_id": "ASD049",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 2",
+  "track_id": "Track IV",
+  "track_name": "Excitotoxicity, ER\u2013$\\text{Ca}^{2+}$, ERAD & Synaptic Proteostasis",
+  "title": "Astrocytic `SLC1A3` (GLAST/EAAT1) vs. `SLC1A2` (GLT-1/EAAT2) Developmental Handover in ASD",
+  "panel_genes": [
+    "SHANK3",
+    "SHANK2",
+    "DLG4",
+    "HOMER1",
+    "NRXN1",
+    "NLGN3",
+    "SYNGAP1",
+    "GRIN2B"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 1.3506914869276953e-06,
+  "native_magma_acat_p": 1.6803144488903567e-24,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 4,
+    "concordance_ratio": 0.8,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 8,
+      "n_donors": 42,
+      "cr2_age_beta": 0.03369565458382398,
+      "cr2_age_p": 0.12000617547677726,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.309149316660145,
+      "cr2_cortex_p": 1.5163026762854753e-06,
+      "paired_donor_ctx_delta": 0.2929765609284665,
+      "paired_donor_ctx_p": 1.3506914869276953e-06
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 7,
+      "median_loeuf": 0.185,
+      "huber_irls_ld_enrichment_ratio": 8.266544595829851,
+      "huber_irls_ld_z": 2.342960412974482,
+      "huber_irls_ld_p": 0.06613380152216648,
+      "raw_loeuf_mw_p": 1.676052257843796e-05
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 3.105126210369376,
+      "p_meta_stouffer": 0.0019019784851528906,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.03821038584362578,
+      "pp_h3_p12_1e5": 0.00019832697284663097,
+      "hyp_ec_0009_pp_h4_range": [
+        0.004,
+        0.2843
+      ],
+      "anderson_rubin_p": 3.3606288977807136e-25,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Intellectual_disability",
+      "overlap_n": 6,
+      "odds_ratio": 24.365994236311238,
+      "fisher_p": 4.023786135184694e-05
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 25,
+      "string_v12_ppi_degree_sum": 133,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 3,
+      "clingen_hi3_hits": 6,
+      "rcsb_pdb_structures": 66,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 1.8553454490765047e-06,
+  "enter_fmap_sha256": "c1cd842648aadcdffba5750f8ecb76791b0a53b68911287822dd637ae8088ece",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

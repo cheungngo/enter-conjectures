@@ -1,0 +1,114 @@
+{
+  "study_id": "ASD442",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 6",
+  "track_id": "Track XLIII",
+  "track_name": "Synaptic Proteomics (`SynGO 1.2`), Phosphoproteomics & UniProt PTM Networks",
+  "title": "Glycosylation & Cell-Adhesion Synaptic Organizers (`NRXN1\u20133`, `NLGN1\u20134X`, `CNTNAP2`, `CNTN4`, `CDH8`, `CDH10`, `PCDH10`, `KIRREL3`)",
+  "panel_genes": [
+    "NRXN1",
+    "NLGN1",
+    "CNTNAP2",
+    "CNTN4",
+    "CDH8",
+    "CDH10",
+    "PCDH10",
+    "KIRREL3"
+  ],
+  "r1_status": "PARTIAL_SUPPORT",
+  "r2_status": "PARTIAL_SUPPORT",
+  "status": "PARTIAL_SUPPORT",
+  "primary_p": 0.018832014343971068,
+  "native_magma_acat_p": 1.3259374970209237e-07,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.5,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 8,
+      "n_donors": 42,
+      "cr2_age_beta": 0.013348746182139349,
+      "cr2_age_p": 0.49850414686188194,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.08831735568723885,
+      "cr2_cortex_p": 0.28657693453946226,
+      "paired_donor_ctx_delta": 0.12889571298368202,
+      "paired_donor_ctx_p": 0.12602205770885597
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 8,
+      "median_loeuf": 0.512,
+      "huber_irls_ld_enrichment_ratio": 1.6296424220195782,
+      "huber_irls_ld_z": 1.4842934313560607,
+      "huber_irls_ld_p": 0.1881457754137105,
+      "raw_loeuf_mw_p": 0.000646421402266352
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 7.819117552530276e-05,
+      "pp_h3_p12_1e5": 4.953078424019737e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0008
+      ],
+      "anderson_rubin_p": 3.314850912704161e-08,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Constipation",
+      "overlap_n": 2,
+      "odds_ratio": 11.864482980089916,
+      "fisher_p": 0.018832014343971068
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 14,
+      "string_v12_ppi_degree_sum": 43,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 1,
+      "clingen_hi3_hits": 1,
+      "rcsb_pdb_structures": 3,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.019295096663904783,
+  "enter_fmap_sha256": "d9d2a4f4d6937ac6579bd9bec855e8e57f7d46fb00fd5ca79206f30ae4f4daf5",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "B",
+  "drift_audit_id": "DRIFT-136"
+}

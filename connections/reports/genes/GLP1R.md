@@ -1,9 +1,11 @@
 # GENE Dossier: GLP1R
 
 - **Canonical ID:** `GENE:GLP1R`
-- **Studies:** 49 | **Suites:** 18
+- **Studies:** 50 | **Suites:** 19
 
 ## Linked Atomic Claims
+- `CLM-ASD187-000` (`ASD187` / `ASD`): REPORTS_PRIMARY_FINDING `{'summary': 'Sweet/Bitter Taste & Non-Nutritive Sweetener (`TAS1R2/3`, `TAS2R`, `GLP1R`, `GIP`, `FFAR1`) Gut–Brain Neuroendocrine Axis (Wave 3, Autonomic/Vagal Interoception, HPA/Endocrine-NNS Stress Axis & Sensory Processing; p=1.29e-02, q_BH500=1.33e-02; native enter-gen', 'title': 'Sweet/Bitter Taste & Non-Nutritive Sweetener (`TAS1R2/3`, `TAS2R`, `GLP1R`, `GIP`, `FFAR1`) Gut–Brain Neuroendocrine Axis'}`
+- `CLM-ASD187-001` (`ASD187` / `ASD`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'ASD187', 'summary': 'Sweet/Bitter Taste & Non-Nutritive Sweetener (`TAS1R2/3`, `TAS2R`, `GLP1R`, `GIP`, `FFAR1`) Gut–Brain Neuroendocrine Axis (Wave 3, Autonomic/Vagal Interoception, HPA/Endocrine-NNS Stress Axis & Sensory Processing; p=1.29'}`
 - `CLM-CONN02BvD-000` (`CONN02BvD` / `CONN02B`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN02B (CONN02BvD, ATP2A2-LMNA-SRL Cardiac Super-Cluster & Nuclear Envelope): SUPPORTED (bot_MISS=0)', 'title': 'Adjudicating TENS-0013 (GLP1R DIRECT_CONTRADICTION) in Chronic Human Pancreatic Islets (GSE164416) vs Acute MPS'}`
 - `CLM-CONN02BvD-001` (`CONN02BvD` / `CONN02B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN02BvD', 'summary': 'Suite CONN02B (CONN02BvD, ATP2A2-LMNA-SRL Cardiac Super-Cluster & Nuclear Envelope): SUPPORTED (bot_MISS=0)'}`
 - `CLM-CONN02v0-000` (`CONN02v0` / `CONN02`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN02 (CONN02v0, SRL/ATP2A2 Dyad): SUPPORTED (bot_MISS=0)', 'title': 'Frozen CONN02-DYAD24 Registry, SRL/JPH2/ATP2A2/GLP1R Isoform Map & GRCh38 Manifest Lock'}`
@@ -22,5 +24,3 @@
 - `CLM-CONN31vB-001` (`CONN31vB` / `CONN31`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN31vB', 'summary': 'LITERATURE_CONTRADICTIONS_TRIAGED: Cross-checks 78 GLP1R-Parkinson papers against our CONN15vB GTEx zero-TPM nigral falsification (peripheral/microglial indirect mechanism).'}`
 - `CLM-EMOL01vN-000` (`EMOL01vN` / `EMOL01`): REPORTS_PRIMARY_FINDING `{'summary': 'SUPPORTED_BIOACTIVE_CONFORMER_REORGANIZATION_QUANTIFIED: Quantify bioactive radius-of-gyration / span reorganization and Boltzmann conformer penalty (EQ-0003) between free solution and pocket-bound states', 'title': 'Bioactive Experimental PDB Pose vs Solution 3D Conformer Compaction & Boltzmann Strain Across GLP1R Non-Peptide Agonists, rOnc009 KRAS G12C '}`
 - `CLM-EMOL01vN-001` (`EMOL01vN` / `EMOL01`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'EMOL01vN', 'summary': 'SUPPORTED_BIOACTIVE_CONFORMER_REORGANIZATION_QUANTIFIED: Quantify bioactive radius-of-gyration / span reorganization and Boltzmann conformer penalty (EQ-0003) between free solution and pocket-bound states'}`
-- `CLM-EMOL08vE-000` (`EMOL08vE` / `EMOL08`): REPORTS_PRIMARY_FINDING `{'summary': 'GPCRdb Active/Inactive State & Cryo-EM vs X-Ray Structural Bias Audit for GLP1R, DRD2 & ADRB2 — GPCRdb Active/Inactive State & Cryo-EM vs X-Ray Structural Bias Audit for GLP1R, DRD2 & ADRB2', 'title': 'GPCRdb Active/Inactive State & Cryo-EM vs X-Ray Structural Bias Audit for GLP1R, DRD2 & ADRB2'}`
-- `CLM-EMOL08vE-001` (`EMOL08vE` / `EMOL08`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'EMOL08vE', 'summary': 'GPCRdb Active/Inactive State & Cryo-EM vs X-Ray Structural Bias Audit for GLP1R, DRD2 & ADRB2 — GPCRdb Active/Inactive State & Cryo-EM vs X-Ray Structural Bias Audit for GLP1R, DRD2 & ADRB2'}`

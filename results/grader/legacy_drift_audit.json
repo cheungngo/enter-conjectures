@@ -1,5 +1,5 @@
 {
-  "grader_version": "2.125.0",
+  "grader_version": "2.126.0",
   "governance": {
     "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": true,
@@ -11,13 +11,13 @@
     "TWO_AXIS_DECOUPLING": true,
     "TARGET_EC2026_RELEASE": "v19.0.0"
   },
-  "generated_utc": "2026-12-28T15:14:58Z",
-  "n_studies": 4562,
+  "generated_utc": "2026-12-28T15:53:51Z",
+  "n_studies": 5062,
   "n_new_v11_v16_studies": 1482,
-  "n_findings": 4562,
+  "n_findings": 5062,
   "n_conjecture_hypotheses": 342,
   "n_atlas_targets": 29,
-  "n_legacy_drift_issues": 135,
+  "n_legacy_drift_issues": 136,
   "issues": [
     {
       "issue_id": "DRIFT-01",
@@ -1368,6 +1368,16 @@
       "verified_value": "Scrubbed all 10 path leaks and replaced the production bare assert with a RuntimeError guard across src/suite_jnpjponco/ and notebook (0 bare asserts, 0 RFC-8259 errors); harmonized rigor_tier=S1_GOLD across all 500 studies and materialized 500 individual study JSONs, 500 ENTER-KIS-CLAIM/2.0 claims, and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (514 sealed files); honest decoupled grading certifies 500/500 S1_GOLD, decoupling 10 CV/capstone studies (jnpjPONCO100/192/200/292/300/392/400/492/499/500) to Tier A while preserving all 159 honest Tier D falsifications (31.8%, including upstream timeout quarantines jnpjPONCO443/451).",
       "severity": "RESOLVED",
       "resolution_in_grader": "ENTER-SIS 4.4 decoupled grading & DRIFT-135 jnpjPONCO_ALL_R6 hardening applied in enter-conjectures-grader v2.125.0."
+    },
+    {
+      "issue_id": "DRIFT-136",
+      "category": "SUITE_ASD_ALL_500_R3_PATH_SCRUB_SCHEMA_HARMONIZATION_AND_DECOUPLED_GRADING",
+      "affected_entity": "Suite ASD (ASD_Suite_2026_ALL_500_R3, +500 Autism Spectrum Disorder genomics studies ASD001-ASD500 across 6 waves / 49 tracks advancing enter-conjectures to 5,062 studies across 144 suites; src/suite_asd/, results/ASD/)",
+      "source_artifact": "results/ASD/asd_suite_all500_r3_master_summary.json",
+      "reported_value": "Incoming Suite ASD_Suite_2026_ALL_500_R3 bundle (+500 native 11-package enter-genomics + enter-mol v0.9.0 studies, 28/29 [96.6%] live open-access bot_MISS healed across CTD/SynGO/MaveDB/Ensembl GRCh38/EBI GWAS v2/OpenFDA FAERS/STRING v12, 500-panel empirical null FPR=0.0000, VPVNP-Bridge-0 PP.H4=0.0428, and SQLite ENTER-KIS 2.0 500-KG) contained 14 hardcoded /tmp/ and container /working_dir/ path leaks across 4 scripts and 3 notebook cells, missing rigor_tier/suite metadata fields on 500 study JSONs, and 15 meta-closure/calibration/firewall capstone studies unseparated from primary discovery tiers.",
+      "verified_value": "Scrubbed all 14 path leaks across src/suite_asd/ and notebooks/ASD_Suite_2026_ALL_500_R3_Unified_Pipeline.ipynb (0 bare asserts, 0 RFC-8259 errors, cgr_enter.ast_guard clean); harmonized suite=ASD and rigor_tier=S1_GOLD across all 500 study JSONs, generated 500 ENTER-KIS-CLAIM/2.0 claims, and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (516 sealed files); honest decoupled grading certifies 500/500 S1_GOLD with 459 A+ / 15 A / 18 B / 8 D, decoupling 15 meta/calibration/firewall capstones (ASD112/212/304/308/309/312/412/490/492/493/494/496/497/498/500) to Tier A, preserving 17 PARTIAL_SUPPORT + 1 honest typed bot_MISS (ASD089) in Tier B, and preserving all 8 honest empirical falsifications (ASD004/010/026/035/085/230/428/476) in Tier D.",
+      "severity": "RESOLVED",
+      "resolution_in_grader": "ENTER-SIS 4.4 decoupled grading & DRIFT-136 ASD_ALL_500_R3 hardening applied in enter-conjectures-grader v2.126.0."
     }
   ]
 }

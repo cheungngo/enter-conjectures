@@ -1,0 +1,115 @@
+{
+  "study_id": "ASD213",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 4",
+  "track_id": "Track XXI",
+  "track_name": "`AlphaMissense`, 3D Structural Proteomics, IDRs & Missense GoF vs. LoF",
+  "title": "`AlphaMissense` 3D Hotspot Clustering in ASD Chromatin Remodelers vs. Synaptic Scaffolds",
+  "panel_genes": [
+    "CHD8",
+    "KMT2A",
+    "ARID1B",
+    "SHANK3",
+    "DLG4"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 1.2399022783976704e-07,
+  "native_magma_acat_p": 3.3791622136107443e-18,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.6,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 4,
+      "n_donors": 42,
+      "cr2_age_beta": 0.02635753178072359,
+      "cr2_age_p": 0.08443995953286082,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.030767937558804293,
+      "cr2_cortex_p": 0.43921734032909876,
+      "paired_donor_ctx_delta": -0.032146430817951585,
+      "paired_donor_ctx_p": 0.47430747228755343
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 0.8,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 5,
+      "median_loeuf": 0.154,
+      "huber_irls_ld_enrichment_ratio": 10.353665453417888,
+      "huber_irls_ld_z": 2.0929825710299963,
+      "huber_irls_ld_p": 0.10447656746603205,
+      "raw_loeuf_mw_p": 0.00014765604709658284
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 5.287513478308636,
+      "p_meta_stouffer": 1.2399022783976704e-07,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.03805512189759729,
+      "pp_h3_p12_1e5": 6.595767580301735e-05,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0039,
+        0.2835
+      ],
+      "anderson_rubin_p": 6.758324427258612e-19,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Intellectual_disability",
+      "overlap_n": 5,
+      "odds_ratio": null,
+      "fisher_p": 1.5959953098287824e-05
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 2,
+      "string_v12_ppi_degree_sum": 100,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 5,
+      "clingen_hi3_hits": 5,
+      "rcsb_pdb_structures": 91,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 1.9428632760024258e-07,
+  "enter_fmap_sha256": "b3b63dd7419a56b4907757f785a2f62d849b206688288936a9ba52606e70fe08",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

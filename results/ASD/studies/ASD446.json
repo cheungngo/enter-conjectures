@@ -1,0 +1,119 @@
+{
+  "study_id": "ASD446",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 6",
+  "track_id": "Track XLIV",
+  "track_name": "Long-Read Isoform Transcriptomics (`GTEx v9`), `VastDB` Microexons & 3'-UTR APA",
+  "title": "`GTEx v9` Long-Read Isoform Diversity (`GENCODE` Transcript Count) of Monogenic ASD vs. Non-ASD Brain Genes",
+  "panel_genes": [
+    "NRXN1",
+    "RBFOX1",
+    "SHANK3",
+    "ANK2",
+    "ANK3",
+    "SYNGAP1",
+    "CACNA1C",
+    "SCN2A",
+    "SRL"
+  ],
+  "r1_status": "PARTIAL_SUPPORT",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 5.070531400838503e-06,
+  "native_magma_acat_p": 7.655207669414506e-28,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 4,
+    "concordance_ratio": 0.8,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 9,
+      "n_donors": 42,
+      "cr2_age_beta": 0.06595758395297567,
+      "cr2_age_p": 0.004670599279768492,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.23747967995155794,
+      "cr2_cortex_p": 0.00046321989038082735,
+      "paired_donor_ctx_delta": 0.21010858808614102,
+      "paired_donor_ctx_p": 0.00042918209251624083
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 9,
+      "median_loeuf": 0.271,
+      "huber_irls_ld_enrichment_ratio": 7.625428077326489,
+      "huber_irls_ld_z": 2.163735902906769,
+      "huber_irls_ld_p": 0.07369393413938738,
+      "raw_loeuf_mw_p": 6.305682181166959e-06
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 3.4076272475697844,
+      "p_meta_stouffer": 0.0006553034619385219,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.0006561026173635257,
+      "pp_h3_p12_1e5": 7.382759722179675e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0001,
+        0.0065
+      ],
+      "anderson_rubin_p": 1.5310415338829008e-28,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": 0.01,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Sleep_abnormality",
+      "overlap_n": 5,
+      "odds_ratio": 35.726246105919,
+      "fisher_p": 5.070531400838503e-06
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 35,
+      "string_v12_ppi_degree_sum": 112,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 3,
+      "clingen_hi3_hits": 5,
+      "rcsb_pdb_structures": 58,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 6.5173925460649136e-06,
+  "enter_fmap_sha256": "5afb9e51ef91c302cb7ac3c9ff5fcc98cafdb44e6f582747db36533a3fd02b3b",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

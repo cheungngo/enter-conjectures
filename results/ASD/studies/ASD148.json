@@ -1,0 +1,112 @@
+{
+  "study_id": "ASD148",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 3",
+  "track_id": "Track XIV",
+  "track_name": "Ion Channelopathies, BICCN Patch-Seq Electrophysiology & E/I Homeostasis",
+  "title": "Acid-Sensing (`ASIC1\u20134`) & Mechanosensitive (`PIEZO1/2`, `TRPV1\u20134`, `TRPM7`) Channels in Cortical & Sensory Neurons",
+  "panel_genes": [
+    "ASIC1",
+    "ASIC2",
+    "PIEZO1",
+    "PIEZO2",
+    "TRPV1",
+    "TRPM7"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "NULL_OR_FALSIFIED",
+  "status": "SUPPORTED",
+  "primary_p": 0.0030786037020601206,
+  "native_magma_acat_p": 2.8335478963192884e-09,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.5,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 4,
+      "n_donors": 42,
+      "cr2_age_beta": 0.0372680754067826,
+      "cr2_age_p": 0.014173021380193626,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.09107675169008586,
+      "cr2_cortex_p": 0.010356162657545324,
+      "paired_donor_ctx_delta": -0.10133910332873723,
+      "paired_donor_ctx_p": 0.0030786037020601206
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 0.6666666666666666,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 6,
+      "median_loeuf": 0.636,
+      "huber_irls_ld_enrichment_ratio": 1.538983589367849,
+      "huber_irls_ld_z": 0.8408328580143051,
+      "huber_irls_ld_p": 0.4477202547662747,
+      "raw_loeuf_mw_p": 0.1342120412953282
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 3.7819669882273436e-05,
+      "pp_h3_p12_1e5": 1.0745416029800967e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0004
+      ],
+      "anderson_rubin_p": 7.083871213502648e-10,
+      "identification_strength": "bounded_under_valid_iv"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Abnormal_heart_morphology",
+      "overlap_n": 2,
+      "odds_ratio": 5.146254458977408,
+      "fisher_p": 0.09260454354841316
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.0032751103213405535,
+  "enter_fmap_sha256": "3204ac64820c9e513fad9b26eaff3dc6477288ada352f666a3c2159352721436",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

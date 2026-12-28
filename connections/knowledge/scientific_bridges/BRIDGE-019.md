@@ -1,25 +1,18 @@
-# BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target NUP153 (tier UNKNOWN) triangulated across 19 studies
+# BRIDGE-019: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for LMNB1
 
-- **Source Connection:** `CONN-00605` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.35` | **Priority Score:** `79.55`
+- **Source Connection:** `CONN-00653` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.5` | **Priority Score:** `74.45`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:NUP153 across 12 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:LMNB1 across 5 suites.
 
 ## Supporting Studies
+- `ASD054` (ASD)
 - `ATLAS_V9` (UNKNOWN)
-- `CONN05vD` (CONN05)
-- `CONN09vC` (CONN09)
-- `CONN09vE` (CONN09)
-- `CONN16vB` (CONN16)
-- `CONN17vD` (CONN17)
-- `CONN24vB` (CONN24)
-- `CONN24vF` (CONN24)
-- `jMolPSY082` (jMolPSY)
-- `jMolPSY121` (jMolPSY)
-- `jMolPSY178` (jMolPSY)
-- `jMolPSY225` (jMolPSY)
+- `jMolPSY081` (jMolPSY)
+- `jnpjPONCO129` (jnpjPONCO)
+- `rSup013` (rSup)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

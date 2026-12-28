@@ -1,0 +1,116 @@
+{
+  "study_id": "ASD147",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 3",
+  "track_id": "Track XIV",
+  "track_name": "Ion Channelopathies, BICCN Patch-Seq Electrophysiology & E/I Homeostasis",
+  "title": "Hyperpolarization-Activated Cyclic Nucleotide-Gated (`HCN1\u20134`) Channels & Dendritic Integration in `L5` Neurons",
+  "panel_genes": [
+    "HCN1",
+    "SHANK3",
+    "FEZF2",
+    "BCL11B",
+    "CACNA1C",
+    "KCNQ2"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 8.04112189864465e-07,
+  "native_magma_acat_p": 9.586977323117196e-10,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.6,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 6,
+      "n_donors": 42,
+      "cr2_age_beta": -0.05739015267461024,
+      "cr2_age_p": 0.00784986366073596,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.47641490233025136,
+      "cr2_cortex_p": 1.5348625662826235e-09,
+      "paired_donor_ctx_delta": 0.4910576180784689,
+      "paired_donor_ctx_p": 1.9178582218163162e-10
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 6,
+      "median_loeuf": 0.312,
+      "huber_irls_ld_enrichment_ratio": 4.668215733742185,
+      "huber_irls_ld_z": 1.598012909298955,
+      "huber_irls_ld_p": 0.17092751072291265,
+      "raw_loeuf_mw_p": 0.00013703496242577538
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 1.2688020513652085,
+      "p_meta_stouffer": 0.2045116733175227,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 8.327092562453646e-05,
+      "pp_h3_p12_1e5": 4.1119184061989367e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0008
+      ],
+      "anderson_rubin_p": 8.04112189864465e-07,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Hypotonia",
+      "overlap_n": 5,
+      "odds_ratio": 43.35539714867617,
+      "fisher_p": 6.523817510173755e-05
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 2,
+      "string_v12_ppi_degree_sum": 40,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 2,
+      "clingen_hi3_hits": 2,
+      "rcsb_pdb_structures": 42,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 1.1357516805995268e-06,
+  "enter_fmap_sha256": "69b92a0b155eae825fdc55ddccdf696d8ab34dcaf9d29bb85e146dfb47ddfa12",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

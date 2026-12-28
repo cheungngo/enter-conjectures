@@ -1,0 +1,112 @@
+{
+  "study_id": "ASD046",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 2",
+  "track_id": "Track IV",
+  "track_name": "Excitotoxicity, ER\u2013$\\text{Ca}^{2+}$, ERAD & Synaptic Proteostasis",
+  "title": "TDP-43 Cryptic-Exon Targets (`STMN2`, `UNC13A`) & Synaptic Vesicle Priming in Neurodevelopment",
+  "panel_genes": [
+    "HSPA5",
+    "DDIT3",
+    "XBP1",
+    "ATF4",
+    "ERN1",
+    "EIF2AK3"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "NULL_OR_FALSIFIED",
+  "status": "SUPPORTED",
+  "primary_p": 6.420301236502622e-10,
+  "native_magma_acat_p": 1.6959650972370287e-31,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.5,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 6,
+      "n_donors": 42,
+      "cr2_age_beta": 0.02374407782345208,
+      "cr2_age_p": 0.0018409925225119253,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.1552188742691647,
+      "cr2_cortex_p": 1.2472619109352378e-09,
+      "paired_donor_ctx_delta": -0.13243825186361338,
+      "paired_donor_ctx_p": 6.420301236502622e-10
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 6,
+      "median_loeuf": 0.6619999999999999,
+      "huber_irls_ld_enrichment_ratio": 1.6861542618984913,
+      "huber_irls_ld_z": 0.8210724240936613,
+      "huber_irls_ld_p": 0.4576935966662648,
+      "raw_loeuf_mw_p": 0.06519828477486433
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.0033167190274855135,
+      "pp_h3_p12_1e5": 1.726750201875273e-05,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0003,
+        0.0322
+      ],
+      "anderson_rubin_p": 4.2399127430925723e-32,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": 0.01,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Microcephaly",
+      "overlap_n": 1,
+      "odds_ratio": 2.4072752230610845,
+      "fisher_p": 0.3806665574748194
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 1.4930933108145633e-09,
+  "enter_fmap_sha256": "331abc9a098cdb48f87274c23e45df90e58262d7cfd611940ea5ce0dbca1d56c",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

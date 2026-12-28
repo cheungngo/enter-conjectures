@@ -1,0 +1,118 @@
+{
+  "study_id": "ASD304",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 4",
+  "track_id": "Track XXX",
+  "track_name": "Causal Firewalls, Full FAERS Rescue, `ENTER-KIS 2.0` 312-Study KG & Grand Closure",
+  "title": "Empirical Negative-Control Firewall: 50 Cross-Chromosome Null Gene Panels & Permuted GWAS Calibration",
+  "panel_genes": [
+    "SHANK3",
+    "CHD8",
+    "SCN2A",
+    "SYNGAP1",
+    "NRXN1",
+    "MTOR",
+    "GABRA5",
+    "OXTR"
+  ],
+  "r1_status": "PARTIAL_SUPPORT",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 4.6229395725813526e-08,
+  "native_magma_acat_p": 4.964455017229383e-17,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 5,
+    "concordance_ratio": 1.0,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 8,
+      "n_donors": 42,
+      "cr2_age_beta": 0.0583469977403192,
+      "cr2_age_p": 0.0022030750360013444,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.18024615073628877,
+      "cr2_cortex_p": 0.001034918453254721,
+      "paired_donor_ctx_delta": 0.1910416357637394,
+      "paired_donor_ctx_p": 0.0012590909958415896
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 8,
+      "median_loeuf": 0.2925,
+      "huber_irls_ld_enrichment_ratio": 10.67010192040328,
+      "huber_irls_ld_z": 2.6481310525092465,
+      "huber_irls_ld_p": 0.03303028591301488,
+      "raw_loeuf_mw_p": 0.00028998491184014416
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 3.967394648624482,
+      "p_meta_stouffer": 7.266261502380359e-05,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.0003513746023627178,
+      "pp_h3_p12_1e5": 2.3112626377641873e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0035
+      ],
+      "anderson_rubin_p": 9.928910036592687e-18,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Autism",
+      "overlap_n": 5,
+      "odds_ratio": 107.86043829296425,
+      "fisher_p": 4.6229395725813526e-08
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 20,
+      "string_v12_ppi_degree_sum": 147,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 4,
+      "clingen_hi3_hits": 5,
+      "rcsb_pdb_structures": 108,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 7.782726553167261e-08,
+  "enter_fmap_sha256": "4d39377c7a996e88c88e9d4b688716c41fe83e362ecb09161859f73d142f2933",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A",
+  "drift_audit_id": "DRIFT-136"
+}

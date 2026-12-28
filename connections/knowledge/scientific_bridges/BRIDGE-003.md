@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 158 across 37 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 109F, 110A, 110B)
+- **Matched Live Studies:** 179 across 38 suites (011D, 011E, 083H, 104B, 104D, 105B, 109A, 109D, 109E, 109F, 110A, 110B)
 
 ## Summary
 Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic autoimmunity with microglial activation and neuroinflammatory cascades in neurodegenerative suites.
@@ -15,18 +15,18 @@ Bridges the OAS-RNase L-RTCB antiviral RNA-cleavage/ligation axis in systemic au
 - `105BvK` (105B, rigor=S1_GOLD/100.0, finding=A+): Microglial Mediation of Cortical Vulnerability (GSE314526 prop_mediated=0.1477)
 - `109FvH` (109F, rigor=S1_GOLD/100.0, finding=A+): NK-Cell Dysregulation & OAS1-RNase L-RTCB Antiviral Axis Audit (GSE332837 + Cross-Cohort)
 - `113CvAE` (113C, rigor=S1_GOLD/100.0, finding=A+): Independent 3-Cohort Microglial GPNMB-GBA1 Replication Across 147,953 Midbrain Nuclei / 60 Donors
-- `CONN03BvC` (CONN03B, rigor=S1_GOLD/100.0, finding=A+): Testing HYP-EC-0003 (OAS1-OAS3 / RNASEL / RTCB RNA-Repair Axis) Across Viral Stress & Neurodegeneration
-- `CONN04CvA` (CONN04C, rigor=S1_GOLD/100.0, finding=A+): HIV Host Restriction & OAS-RNASEL-RTCB Coupling in South African/Malawi Whole Blood (GSE37250, N=537)
-- `CONN05CvA` (CONN05C, rigor=S1_GOLD/100.0, finding=A+): 5-Ancestry (EUR/EAS/AFR/AMR/SAS) LD Fine-Mapping Rescue of OAS1 (rs10774671) & SRL (rs6500589)
-- `CONN05vC` (CONN05, rigor=S1_GOLD/100.0, finding=A+): Testing LINK-19 NFKB1 <-> CCDC71L (AA=3.55): Arterial Inflammation vs VSMC Remodeling
-- `CONN07AvI` (CONN07A, rigor=S1_GOLD/100.0, finding=A+): CD40-OXPHOS Transcriptional Coupling Across Human Cerebral Endothelial Cells, Pericytes, Microvessels and Microglia
-- `CONN12vF` (CONN12, rigor=S1_GOLD/100.0, finding=A+): OAS-RNase L-RTCB (BRIDGE-003) Neuro-Systemic Bridge Under ISG15 Interferon Control
-- `CONN13vE` (CONN13, rigor=S1_GOLD/100.0, finding=A+): Bystander-Stripped Vascular Botanical & Anti-Inflammatory FAERS True-PS Audit
+- `ASD026` (ASD, rigor=S1_GOLD/100.0, finding=D): Spatial Microglia–Synapse Proximity & Phagocytic State in Human Cortex
+- `ASD050` (ASD, rigor=S1_GOLD/100.0, finding=A+): `C9orf72`–`SMCR8`–`WDR41` Autophagy–Lysosome Complex in Synaptic Pruning & ASD Microglia
+- `ASD063` (ASD, rigor=S1_GOLD/100.0, finding=A+): `OAS1/2/3`–`RNASEL`–`RTCB` Innate RNA-Repair Axis in ASD Microglia & Neuroinflammation
+- `ASD068` (ASD, rigor=S1_GOLD/100.0, finding=A+): HLA / MHC Region (`6p21.3`) Non-`C4A` Regulatory Pleiotropy in ASD vs. Autoimmune Disorders
+- `ASD070` (ASD, rigor=S1_GOLD/100.0, finding=A+): Microglial Homeostatic (`P2RY12`/`TMEM119`) vs. DAM (`SPP1`/`GPNMB`/`TREM2`) Trajectory in ASD
+- `ASD079` (ASD, rigor=S1_GOLD/100.0, finding=A+): Sex-Differential Microglial Maturation & Complement (`C4A`/`C1Q`) Pruning Trajectories
+- `ASD114` (ASD, rigor=S1_GOLD/100.0, finding=A+): Alu-Element dsRNA Editing vs. `MDA5` (`IFIH1`)–`OAS1`–`RNASEL` Innate Sensing in ASD Cortex
 
 ## Contradictory / Opposing Evidence
-- `TENS-0082`
-- `TENS-0122`
-- `TENS-0129`
+- `TENS-0083`
+- `TENS-0123`
+- `TENS-0130`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

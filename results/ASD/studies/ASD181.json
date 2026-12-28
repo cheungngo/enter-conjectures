@@ -1,0 +1,118 @@
+{
+  "study_id": "ASD181",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 3",
+  "track_id": "Track XVII",
+  "track_name": "Pan-Ancestry Multi-Trait Comorbidity & `eQTLGen` Blood-to-Brain Quarantine",
+  "title": "ASD\u2013Cardiometabolic & Mitochondrial-Disease Pleiotropy (`T2D`, `Lipids`, `BMI`, `OXPHOS`) in `Pan-UKBB` & `FinnGen`",
+  "panel_genes": [
+    "NDUFS1",
+    "SDHA",
+    "UQCRC2",
+    "COX4I1",
+    "INSR",
+    "IGF1R",
+    "MTOR",
+    "PTEN"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "PARTIAL_SUPPORT",
+  "status": "SUPPORTED",
+  "primary_p": 3.15003566018616e-26,
+  "native_magma_acat_p": 3.368452542342605e-70,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.6,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 8,
+      "n_donors": 42,
+      "cr2_age_beta": -0.009745656597722061,
+      "cr2_age_p": 0.3140955071891996,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.020835874090350405,
+      "cr2_cortex_p": 0.3921112205181774,
+      "paired_donor_ctx_delta": 0.032039940055122874,
+      "paired_donor_ctx_p": 0.10860619017965363
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 8,
+      "median_loeuf": 0.7355,
+      "huber_irls_ld_enrichment_ratio": 4.1255804609288145,
+      "huber_irls_ld_z": 1.4132688093758299,
+      "huber_irls_ld_p": 0.2072917316123936,
+      "raw_loeuf_mw_p": 0.04656338307132546
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 10.594802990449514,
+      "p_meta_stouffer": 3.15003566018616e-26,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.04564014841842961,
+      "pp_h3_p12_1e5": 0.00045980104054226244,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0048,
+        0.3235
+      ],
+      "anderson_rubin_p": 6.73690508468521e-71,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": 0.06,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Hypotonia",
+      "overlap_n": 7,
+      "odds_ratio": 60.759429153924565,
+      "fisher_p": 9.251960669783131e-07
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 47,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 1,
+      "clingen_hi3_hits": 2,
+      "rcsb_pdb_structures": 85,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 1.57501783009308e-23,
+  "enter_fmap_sha256": "e50732bf8f4668a69d29cda68ff41cc1ed3bcfd95e2c89e38912a36d92598582",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

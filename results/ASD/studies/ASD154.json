@@ -1,0 +1,112 @@
+{
+  "study_id": "ASD154",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 3",
+  "track_id": "Track XV",
+  "track_name": "Glycobiology, Heparan/Chondroitin Sulfate Proteoglycans, Sialylation & Cortical ECM",
+  "title": "Chondroitin Sulfate Proteoglycans (`NCAN`, `BCAN`, `ACAN`, `VCAN`, `PTPRZ1`) & Sulfotransferases (`CHST11\u201315`) in PNNs",
+  "panel_genes": [
+    "NCAN",
+    "BCAN",
+    "ACAN",
+    "VCAN",
+    "PTPRZ1",
+    "CHST11"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 3.930511733594663e-09,
+  "native_magma_acat_p": 1.260084770153705e-36,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.5,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 6,
+      "n_donors": 42,
+      "cr2_age_beta": -0.17529990909020687,
+      "cr2_age_p": 3.930511733594663e-09,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.13177927725299354,
+      "cr2_cortex_p": 0.03631421341657449,
+      "paired_donor_ctx_delta": -0.15721694967464642,
+      "paired_donor_ctx_p": 0.016479448365885045
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 6,
+      "median_loeuf": 0.504,
+      "huber_irls_ld_enrichment_ratio": 1.5370475671204322,
+      "huber_irls_ld_z": 1.1667757792132942,
+      "huber_irls_ld_p": 0.29581349045794714,
+      "raw_loeuf_mw_p": 0.0014302560860555106
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.002888904326392482,
+      "pp_h3_p12_1e5": 2.0759065285785545e-05,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0003,
+        0.0282
+      ],
+      "anderson_rubin_p": 3.150211925384262e-37,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Macrocephaly",
+      "overlap_n": 1,
+      "odds_ratio": 7.632577319587629,
+      "fisher_p": 0.14400555058124
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 8.222827894549503e-09,
+  "enter_fmap_sha256": "e199314309b5068ae48e1ec6fc5a591d702bd8c4699213df455cfd4538136528",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

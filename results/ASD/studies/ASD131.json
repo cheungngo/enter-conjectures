@@ -1,0 +1,113 @@
+{
+  "study_id": "ASD131",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 3",
+  "track_id": "Track XII",
+  "track_name": "`SynGO v1.3` Ultra-Resolution Synaptic Sub-Compartment & Nanocolumn Genomics",
+  "title": "Axon Initial Segment (`ANK3`, `SPTBN4`, `NFASC`, `SCN2A`, `SCN8A`, `KCNQ2/3`) Structural Integrity in ASD",
+  "panel_genes": [
+    "ANK3",
+    "SPTBN4",
+    "NFASC",
+    "SCN2A",
+    "SCN8A",
+    "KCNQ2",
+    "KCNQ3"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 3.5730964633623994e-05,
+  "native_magma_acat_p": 5.067528933144771e-07,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.75,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 7,
+      "n_donors": 42,
+      "cr2_age_beta": 0.07625149212445417,
+      "cr2_age_p": 0.0067019651268773565,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.17484818905572375,
+      "cr2_cortex_p": 0.011291065761861145,
+      "paired_donor_ctx_delta": 0.14208186056103383,
+      "paired_donor_ctx_p": 0.011286980484275295
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 7,
+      "median_loeuf": 0.295,
+      "huber_irls_ld_enrichment_ratio": 10.477554124400363,
+      "huber_irls_ld_z": 2.2390106182815654,
+      "huber_irls_ld_p": 0.06643644200723253,
+      "raw_loeuf_mw_p": 3.988094407036427e-05
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.00011191985036568375,
+      "pp_h3_p12_1e5": 6.655790065610273e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0011
+      ],
+      "anderson_rubin_p": 3.5730964633623994e-05,
+      "identification_strength": "bounded_under_valid_iv"
+    },
+    "enter_spatial_layer_perm_p": 0.01,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Hypotonia",
+      "overlap_n": 7,
+      "odds_ratio": null,
+      "fisher_p": 1.271416605174669e-07
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 4,
+      "string_v12_ppi_degree_sum": 23,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 3,
+      "rcsb_pdb_structures": 5,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 4.2945870953874996e-05,
+  "enter_fmap_sha256": "020448ac5052a5264248c73e537adfa9a0fb672fc7143d465b1a349a47da5a22",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

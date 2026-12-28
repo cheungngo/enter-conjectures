@@ -1,0 +1,95 @@
+{
+  "study_id": "ASD009",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 1",
+  "track_id": "Track 0 (Wave 1)",
+  "track_name": "Wave 1",
+  "title": "XCI Escape (XIST, MECP2, KDM6A, DDX3X, TLR7) & Sex-Differential Cortical Bioenergetics (TENS-0044)",
+  "panel_genes": [
+    "XIST",
+    "MECP2",
+    "KDM6A",
+    "DDX3X",
+    "TLR7"
+  ],
+  "r1_status": "PARTIAL_LIVE_WITH_TYPED_BOT_MISS",
+  "r2_status": "NULL_OR_FALSIFIED",
+  "status": "SUPPORTED",
+  "primary_p": 0.0012220037202986505,
+  "native_magma_acat_p": 0.0008955588482234544,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 2,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 1.0,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 5,
+      "n_donors": 42,
+      "cr2_age_beta": -0.043605799431892564,
+      "cr2_age_p": 0.11853526252780432,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.08500018650189865,
+      "cr2_cortex_p": 0.05271284317498216,
+      "paired_donor_ctx_delta": -0.09576669307006161,
+      "paired_donor_ctx_p": 0.0012220037202986505
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": null,
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": null,
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Seizure",
+      "overlap_n": 4,
+      "odds_ratio": 31.87346553352219,
+      "fisher_p": 0.0007067563620923525
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 3,
+      "string_v12_ppi_degree_sum": 44,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 4,
+      "rcsb_pdb_structures": 11,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.0013196584452469227,
+  "enter_fmap_sha256": "b81a0955a753e2a5fc8dc8619aed2d0691574ccf8ac0c6a106d538548e614393",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

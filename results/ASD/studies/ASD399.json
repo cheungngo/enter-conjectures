@@ -1,0 +1,120 @@
+{
+  "study_id": "ASD399",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 5",
+  "track_id": "Track XXXIX",
+  "track_name": "Organoid/iPSC Benchmarks, `CORUM`/`SIDER` Off-Target & `enter-mol` CNS Drugs",
+  "title": "`CRBN` / `VHL` Molecular-Glue & Degrader CNS-Safety Window (`ChEMBL` + `GTEx` 10-Organ + `IMPC`)",
+  "panel_genes": [
+    "CRBN",
+    "VHL",
+    "MTOR",
+    "PTEN",
+    "GRIN2B",
+    "GABRA5",
+    "GABRB3",
+    "SCN2A",
+    "KCNQ2",
+    "DYRK1A"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 2.075249937377696e-08,
+  "native_magma_acat_p": 3.773814594154601e-12,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 6,
+    "modalities_sig_p05": 6,
+    "concordance_ratio": 1.0,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 10,
+      "n_donors": 42,
+      "cr2_age_beta": -0.01609884456970684,
+      "cr2_age_p": 0.40269995410257375,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.20657306105370163,
+      "cr2_cortex_p": 5.9354238748211015e-05,
+      "paired_donor_ctx_delta": 0.2134770394009285,
+      "paired_donor_ctx_p": 8.849929275562699e-06
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 10,
+      "median_loeuf": 0.367,
+      "huber_irls_ld_enrichment_ratio": 9.617030994351513,
+      "huber_irls_ld_z": 2.825131741236355,
+      "huber_irls_ld_p": 0.022315915579377177,
+      "raw_loeuf_mw_p": 0.0003286864866434934
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 3.5289908237768737,
+      "p_meta_stouffer": 0.0004171475947022472,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.00020079188037002858,
+      "pp_h3_p12_1e5": 2.1245162375904367e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.002
+      ],
+      "anderson_rubin_p": 6.290142352170725e-13,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Intellectual_disability",
+      "overlap_n": 9,
+      "odds_ratio": 73.20779220779221,
+      "fisher_p": 2.075249937377696e-08
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 2,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 144,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 2,
+      "clingen_hi3_hits": 6,
+      "rcsb_pdb_structures": 338,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 3.674754729247197e-08,
+  "enter_fmap_sha256": "3f529b139ea932c258c98f0dee9678aacffd35c1c0d16652a218bef599f10f10",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

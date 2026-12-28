@@ -1,0 +1,113 @@
+{
+  "study_id": "ASD106",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 2",
+  "track_id": "Track X",
+  "track_name": "Gut\u2013Brain Microbiome, Metabolomics, Nutritional/Herbal Omics & Meta-Closure",
+  "title": "Sulforaphane & NRF2\u2013KEAP1 Transcriptomic Rescue Projection (`GSE241672`) onto ASD Cortical `BERM-R`",
+  "panel_genes": [
+    "NFE2L2",
+    "HMOX1",
+    "NQO1",
+    "GPX4",
+    "SLC7A11",
+    "GCH1",
+    "SOD1"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "PARTIAL_SUPPORT",
+  "status": "SUPPORTED",
+  "primary_p": 2.0033044011971887e-08,
+  "native_magma_acat_p": 1.1530482440412394e-59,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.75,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 7,
+      "n_donors": 42,
+      "cr2_age_beta": 0.13966939550152938,
+      "cr2_age_p": 2.0033044011971887e-08,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.2632815682906214,
+      "cr2_cortex_p": 1.259770921063503e-05,
+      "paired_donor_ctx_delta": -0.22276847918480164,
+      "paired_donor_ctx_p": 0.00017105887860568178
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 7,
+      "median_loeuf": 1.204,
+      "huber_irls_ld_enrichment_ratio": 0.4240275705760431,
+      "huber_irls_ld_z": -2.3206216371327786,
+      "huber_irls_ld_p": 0.06762943551365828,
+      "raw_loeuf_mw_p": 0.7799534601053483
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.0555406031013161,
+      "pp_h3_p12_1e5": 0.00030068699248686216,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0058,
+        0.3703
+      ],
+      "anderson_rubin_p": 2.882620610103099e-60,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": 0.01,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Sleep_abnormality",
+      "overlap_n": 2,
+      "odds_ratio": 11.37860465116279,
+      "fisher_p": 0.021699339495580713
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 1,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 3.6556649656883e-08,
+  "enter_fmap_sha256": "20e3a080ebff9fc516e5356e5dcd2e50c4978b974188743897ecb72eccc8c33f",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

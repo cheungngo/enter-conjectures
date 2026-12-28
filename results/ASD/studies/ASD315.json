@@ -1,0 +1,120 @@
+{
+  "study_id": "ASD315",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 5",
+  "track_id": "Track XXXI",
+  "track_name": "`spatialLIBD` / `spatialDLPFC` Laminar Spatial Transcriptomics (L1\u2013L6 & WM)",
+  "title": "Layer 1 Cajal-Retzius / Reelin (`RELN`, `DAB1`, `NDNF`) & Subplate Remnant Spatial Vulnerability in DLPFC",
+  "panel_genes": [
+    "RELN",
+    "DAB1",
+    "NDNF",
+    "SHANK3",
+    "SYNGAP1",
+    "SCN2A",
+    "TBR1",
+    "BCL11B",
+    "SATB2",
+    "CUX2"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 4.3188046818188393e-10,
+  "native_magma_acat_p": 4.286182520019111e-12,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.6,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 10,
+      "n_donors": 42,
+      "cr2_age_beta": -0.13522739753803195,
+      "cr2_age_p": 9.372762144062359e-07,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.7497378683312214,
+      "cr2_cortex_p": 1.5943284197060098e-11,
+      "paired_donor_ctx_delta": 0.716020390710655,
+      "paired_donor_ctx_p": 8.590026326728705e-13
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 10,
+      "median_loeuf": 0.3295,
+      "huber_irls_ld_enrichment_ratio": 6.107102855593398,
+      "huber_irls_ld_z": 2.2678655973676576,
+      "huber_irls_ld_p": 0.05765543558775365,
+      "raw_loeuf_mw_p": 1.6081059924846594e-06
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 1.8029358823812298,
+      "p_meta_stouffer": 0.07139828488296503,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.0004262073945324076,
+      "pp_h3_p12_1e5": 3.881970595340053e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0042
+      ],
+      "anderson_rubin_p": 4.3188046818188393e-10,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Seizure",
+      "overlap_n": 9,
+      "odds_ratio": 71.88499763369617,
+      "fisher_p": 2.3963360735854837e-08
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 6,
+      "string_v12_ppi_degree_sum": 96,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 2,
+      "clingen_hi3_hits": 5,
+      "rcsb_pdb_structures": 17,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 1.0138039159199153e-09,
+  "enter_fmap_sha256": "a579b727887f1f4ca892b6788f4b16f37d7ac090c39f3d77254c3992a128da2a",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

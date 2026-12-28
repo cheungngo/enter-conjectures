@@ -1,0 +1,112 @@
+{
+  "study_id": "ASD138",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 3",
+  "track_id": "Track XIII",
+  "track_name": "Circadian Clocks, Sleep Architecture, Glymphatic `AQP4` & Melatonin/Orexin Axes",
+  "title": "Circadian Control of $\\text{NAD}^+$ Salvage (`NAMPT`\u2013`SIRT1`\u2013`CLOCK` Loop) Across the Age-18 Cortical Boundary",
+  "panel_genes": [
+    "NAMPT",
+    "SIRT1",
+    "CLOCK",
+    "ARNTL",
+    "PER2",
+    "CD38"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "PARTIAL_SUPPORT",
+  "status": "SUPPORTED",
+  "primary_p": 0.0026671498268410303,
+  "native_magma_acat_p": 1.9687821183667076e-05,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.5,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 6,
+      "n_donors": 42,
+      "cr2_age_beta": 0.039352647535077,
+      "cr2_age_p": 0.0026671498268410303,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.015322718413899483,
+      "cr2_cortex_p": 0.5241100991332766,
+      "paired_donor_ctx_delta": 0.007429281485956629,
+      "paired_donor_ctx_p": 0.7565722274589155
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 6,
+      "median_loeuf": 0.5115000000000001,
+      "huber_irls_ld_enrichment_ratio": 1.2862469628159112,
+      "huber_irls_ld_z": 0.38360959322635063,
+      "huber_irls_ld_p": 0.7381813662636463,
+      "raw_loeuf_mw_p": 0.014106338236329449
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 5.3039281324621515e-05,
+      "pp_h3_p12_1e5": 3.557147834859001e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0005
+      ],
+      "anderson_rubin_p": 4.9310980926659995e-06,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Sleep_abnormality",
+      "overlap_n": 1,
+      "odds_ratio": 5.680495356037151,
+      "fisher_p": 0.18771451540387563
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.002849519045770331,
+  "enter_fmap_sha256": "d0c9757fadc84f634e43a50c0e19982b4809c17b4db887c75ce2c213695e8ed1",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

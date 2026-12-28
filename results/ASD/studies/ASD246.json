@@ -1,0 +1,114 @@
+{
+  "study_id": "ASD246",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 4",
+  "track_id": "Track XXIV",
+  "track_name": "`ClinGen` HI/TS Mirror Syndromes & Dosage-Sensitive Epistasis",
+  "title": "15q11\u2013q13 Maternal Duplication (`UBE3A`, `GABRB3`, `GABRA5`, `GABRG3`) Imprinting & GABAergic Dosage Axis",
+  "panel_genes": [
+    "UBE3A",
+    "GABRB3",
+    "GABRA5",
+    "GABRG3"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 3.1591669965024814e-06,
+  "native_magma_acat_p": 3.389377667417648e-11,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.6,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 4,
+      "n_donors": 42,
+      "cr2_age_beta": -0.015579198330055713,
+      "cr2_age_p": 0.5003030696792341,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.36393185612175366,
+      "cr2_cortex_p": 9.540591828590042e-06,
+      "paired_donor_ctx_delta": 0.42185211794696026,
+      "paired_donor_ctx_p": 3.1591669965024814e-06
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 4,
+      "median_loeuf": 0.49950000000000006,
+      "huber_irls_ld_enrichment_ratio": 6.546839172786279,
+      "huber_irls_ld_z": 1.8569113605755843,
+      "huber_irls_ld_p": 0.1603159716300522,
+      "raw_loeuf_mw_p": 0.005698965215203916
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 1.6693409727256083,
+      "p_meta_stouffer": 0.09504982454103725,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.00017166196194223074,
+      "pp_h3_p12_1e5": 3.5438735454300357e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0017
+      ],
+      "anderson_rubin_p": 6.778745857708507e-12,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": 0.35,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Autism",
+      "overlap_n": 2,
+      "odds_ratio": 64.05479452054794,
+      "fisher_p": 0.0014026245066382558
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 48,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 1,
+      "clingen_hi3_hits": 1,
+      "rcsb_pdb_structures": 145,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 4.17879232341598e-06,
+  "enter_fmap_sha256": "128d61c478e4520aa4b3ae70c7cf5df2c21cf2e0337f1081bf97a1fd9814e528",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

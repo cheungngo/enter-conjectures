@@ -1,11 +1,13 @@
 # GENE Dossier: LMNA
 
 - **Canonical ID:** `GENE:LMNA`
-- **Studies:** 51 | **Suites:** 21
+- **Studies:** 52 | **Suites:** 22
 
 ## Linked Atomic Claims
 - `CLM-108IvC-000` (`108IvC` / `108I`): REPORTS_PRIMARY_FINDING `{'summary': 'LMNA/NUP/SRL Isoform Splicing & GTEx v8 Leafcutter sQTL Colocalization Registry — SRL_ISOFORM_TOST_EQUIVALENT_NULL_SQTL_URLS_VERIFIED', 'title': 'LMNA/NUP/SRL Isoform Splicing & GTEx v8 Leafcutter sQTL Colocalization Registry'}`
 - `CLM-108IvC-001` (`108IvC` / `108I`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '108IvC', 'summary': 'LMNA/NUP/SRL Isoform Splicing & GTEx v8 Leafcutter sQTL Colocalization Registry — SRL_ISOFORM_TOST_EQUIVALENT_NULL_SQTL_URLS_VERIFIED'}`
+- `CLM-ASD054-000` (`ASD054` / `ASD`): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear Lamina (`LMNA`/`LMNB1`/`LMNB2`/`EMD`) & Lamina-Associated Domains (LADs) in ASD (Wave 2, Nuclear Pore/Lamina, `TPE_OLD`, DNA Repair & Senescence/Quiescence; p=4.30e-04, q_BH500=4.75e-04; native enter-genomics R3)', 'title': 'Nuclear Lamina (`LMNA`/`LMNB1`/`LMNB2`/`EMD`) & Lamina-Associated Domains (LADs) in ASD'}`
+- `CLM-ASD054-001` (`ASD054` / `ASD`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'ASD054', 'summary': 'Nuclear Lamina (`LMNA`/`LMNB1`/`LMNB2`/`EMD`) & Lamina-Associated Domains (LADs) in ASD (Wave 2, Nuclear Pore/Lamina, `TPE_OLD`, DNA Repair & Senescence/Quiescence; p=4.30e-04, q_BH500=4.75e-04; native enter-genomics R3)'}`
 - `CLM-CONN02Bv0-000` (`CONN02Bv0` / `CONN02B`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN02B (CONN02Bv0, ATP2A2-LMNA-SRL Cardiac Super-Cluster & Nuclear Envelope): SUPPORTED (bot_MISS=0)', 'title': 'Frozen ATP2A2 Super-Cluster & Nuclear-Envelope Registry (CONN02B-LAM32) + GTEx v8 54-Tissue Lock'}`
 - `CLM-CONN02Bv0-001` (`CONN02Bv0` / `CONN02B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN02Bv0', 'summary': 'Suite CONN02B (CONN02Bv0, ATP2A2-LMNA-SRL Cardiac Super-Cluster & Nuclear Envelope): SUPPORTED (bot_MISS=0)'}`
 - `CLM-CONN02BvA-000` (`CONN02BvA` / `CONN02B`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN02B (CONN02BvA, ATP2A2-LMNA-SRL Cardiac Super-Cluster & Nuclear Envelope): SUPPORTED (bot_MISS=0)', 'title': 'Testing the 7-Edge ATP2A2 Super-Cluster in Human LMNA/DCM (GSE120836) & Aging/Progeria Fibroblasts (GSE113957)'}`
@@ -22,5 +24,3 @@
 - `CLM-CONN02BvF-001` (`CONN02BvF` / `CONN02B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN02BvF', 'summary': 'Suite CONN02B (CONN02BvF, ATP2A2-LMNA-SRL Cardiac Super-Cluster & Nuclear Envelope): SUPPORTED (bot_MISS=0)'}`
 - `CLM-CONN02BvG-000` (`CONN02BvG` / `CONN02B`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN02B (CONN02BvG, ATP2A2-LMNA-SRL Cardiac Super-Cluster & Nuclear Envelope): SUPPORTED (bot_MISS=3)', 'title': 'Translational & Pharmacovigilance Audit: SERCA2 Activator (Istaroxime), GLP-1RAs & NAMPT Modulators'}`
 - `CLM-CONN02BvG-001` (`CONN02BvG` / `CONN02B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN02BvG', 'summary': 'Suite CONN02B (CONN02BvG, ATP2A2-LMNA-SRL Cardiac Super-Cluster & Nuclear Envelope): SUPPORTED (bot_MISS=3)'}`
-- `CLM-CONN02BvH-000` (`CONN02BvH` / `CONN02B`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN02B (CONN02BvH, ATP2A2-LMNA-SRL Cardiac Super-Cluster & Nuclear Envelope): SUPPORTED (bot_MISS=0)', 'title': 'CONN02B Super-Cluster Ledger, TENS-0013/TENS-0030 Closure, GraphML KG & Dual-Schema Manifest'}`
-- `CLM-CONN02BvH-001` (`CONN02BvH` / `CONN02B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN02BvH', 'summary': 'Suite CONN02B (CONN02BvH, ATP2A2-LMNA-SRL Cardiac Super-Cluster & Nuclear Envelope): SUPPORTED (bot_MISS=0)'}`

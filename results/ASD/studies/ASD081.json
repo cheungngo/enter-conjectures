@@ -1,0 +1,104 @@
+{
+  "study_id": "ASD081",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 2",
+  "track_id": "Track VII",
+  "track_name": "Sex-Differential Bioenergetics, XCI Escape, `ESR2` & Neurosteroids",
+  "title": "Y-Chromosome Male-Specific Genes (`UTY`, `DDX3Y`, `NLGN4Y`, `KDM5D`) vs. X-Homolog Compensation",
+  "panel_genes": [
+    "XIST",
+    "KDM6A",
+    "KDM5C",
+    "DDX3X",
+    "AIF1",
+    "GFAP",
+    "CD40"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 0.0031098975268426666,
+  "native_magma_acat_p": 8.195766287855122e-11,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 3,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.667,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 7,
+      "n_donors": 42,
+      "cr2_age_beta": 0.10279951244112558,
+      "cr2_age_p": 1.1747310811858398e-06,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.24155101091375955,
+      "cr2_cortex_p": 1.8679611200469283e-05,
+      "paired_donor_ctx_delta": -0.2655282382295779,
+      "paired_donor_ctx_p": 2.7319181407834837e-11
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 3,
+      "median_loeuf": 0.991,
+      "huber_irls_ld_enrichment_ratio": 0.7416128861655226,
+      "huber_irls_ld_z": -0.7406361578546495,
+      "huber_irls_ld_p": 0.5358197451763872,
+      "raw_loeuf_mw_p": 0.5733682265776155
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": null,
+    "enter_spatial_layer_perm_p": 0.01,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Hypotonia",
+      "overlap_n": 4,
+      "odds_ratio": 11.554198473282442,
+      "fisher_p": 0.0031098975268426666
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 23,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 4,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.0033013774170304318,
+  "enter_fmap_sha256": "0ee8e669e6c380f40d68ba71068afcf0aba11317ec71147f2d13aecd304d6409",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

@@ -1,25 +1,19 @@
-# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene VHL converges across 11 suites (18 studies)
+# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene GPER1 converges across 4 suites (6 studies)
 
-- **Source Connection:** `CONN-00067` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.56` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00025` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.58` | **Priority Score:** `70.75`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:VHL across 11 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:GPER1 across 4 suites.
 
 ## Supporting Studies
-- `109DvC` (109D)
-- `CONN12vD` (CONN12)
-- `CONN17vE` (CONN17)
-- `EMOL03vK` (EMOL03)
-- `EMOL07vR` (EMOL07)
-- `EMOL08vS` (EMOL08)
-- `EMOL10vE` (EMOL10)
-- `jMolPSY291` (jMolPSY)
-- `jnpjPONCO073` (jnpjPONCO)
-- `jnpjPONCO118` (jnpjPONCO)
-- `jnpjPONCO170` (jnpjPONCO)
-- `jnpjPONCO210` (jnpjPONCO)
+- `111CvD` (111C)
+- `ASD074` (ASD)
+- `jnpjPONCO054` (jnpjPONCO)
+- `jnpjPONCO184` (jnpjPONCO)
+- `jnpjPONCO247` (jnpjPONCO)
+- `rSup044` (rSup)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

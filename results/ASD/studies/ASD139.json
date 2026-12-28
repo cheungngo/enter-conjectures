@@ -1,0 +1,112 @@
+{
+  "study_id": "ASD139",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 3",
+  "track_id": "Track XIII",
+  "track_name": "Circadian Clocks, Sleep Architecture, Glymphatic `AQP4` & Melatonin/Orexin Axes",
+  "title": "Sleep-Spindle Thalamocortical Oscillators (`CACNA1I`, `CACNA1G`, `KCND2`, `HCN1\u20134`) in Developing Human Brain",
+  "panel_genes": [
+    "CACNA1I",
+    "CACNA1G",
+    "KCND2",
+    "HCN1",
+    "SCN2A",
+    "KCNQ2"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 5.599687238152313e-05,
+  "native_magma_acat_p": 5.049608642926362e-05,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.75,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 6,
+      "n_donors": 42,
+      "cr2_age_beta": 0.11989984591189715,
+      "cr2_age_p": 5.599687238152313e-05,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.028441477184717262,
+      "cr2_cortex_p": 0.7504325851568623,
+      "paired_donor_ctx_delta": 0.014932716613427705,
+      "paired_donor_ctx_p": 0.8265910862919731
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 6,
+      "median_loeuf": 0.36750000000000005,
+      "huber_irls_ld_enrichment_ratio": 7.866193841242218,
+      "huber_irls_ld_z": 2.3911441341884525,
+      "huber_irls_ld_p": 0.06229684757940527,
+      "raw_loeuf_mw_p": 0.00024003672857501114
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 8.569872027995144e-05,
+      "pp_h3_p12_1e5": 3.5468860268706984e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0009
+      ],
+      "anderson_rubin_p": 2.1733638403547627e-05,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Hypotonia",
+      "overlap_n": 5,
+      "odds_ratio": 43.35539714867617,
+      "fisher_p": 6.523817510173755e-05
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 23,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 2,
+      "rcsb_pdb_structures": 5,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 6.650459902793721e-05,
+  "enter_fmap_sha256": "164417638e9270eec9339a4d5f0421d98e570e5f4f0343ba59c4dea368dc3ba4",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

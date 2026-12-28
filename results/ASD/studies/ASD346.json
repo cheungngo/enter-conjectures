@@ -1,0 +1,120 @@
+{
+  "study_id": "ASD346",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 5",
+  "track_id": "Track XXXIV",
+  "track_name": "`Zoonomia` 241-Mammal `phyloP`, Human-Accelerated Regions (HARs) & Evolution",
+  "title": "Mammalian Brain-Size & Encephalization-Associated `Zoonomia` Conserved Elements Converging on ASD Macrocephaly Genes",
+  "panel_genes": [
+    "PTEN",
+    "CHD8",
+    "WDFY3",
+    "AUTS2",
+    "FOXP2",
+    "CNTNAP2",
+    "SRGAP2",
+    "NOTCH2NL",
+    "ARID1B",
+    "TBR1"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 2.3801990710566103e-08,
+  "native_magma_acat_p": 1.0005884509833862e-08,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 4,
+    "concordance_ratio": 0.8,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 10,
+      "n_donors": 42,
+      "cr2_age_beta": -0.1421315481993339,
+      "cr2_age_p": 2.3801990710566103e-08,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.11206559564394407,
+      "cr2_cortex_p": 0.02298275845974285,
+      "paired_donor_ctx_delta": 0.12349096814011493,
+      "paired_donor_ctx_p": 0.0001701356569804994
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 9,
+      "median_loeuf": 0.232,
+      "huber_irls_ld_enrichment_ratio": 6.115075395241328,
+      "huber_irls_ld_z": 2.2528856516434446,
+      "huber_irls_ld_p": 0.05894348465101086,
+      "raw_loeuf_mw_p": 1.5658650079821234e-05
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 2.8127740648361503,
+      "p_meta_stouffer": 0.00491161482551767,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.00014241777676815527,
+      "pp_h3_p12_1e5": 1.2796352645005774e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0014
+      ],
+      "anderson_rubin_p": 2.194359742022643e-09,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": 0.01,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Delayed_speech",
+      "overlap_n": 7,
+      "odds_ratio": 33.54520917678813,
+      "fisher_p": 5.05396210888136e-07
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 99,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 3,
+      "clingen_hi3_hits": 7,
+      "rcsb_pdb_structures": 17,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 4.103791501821742e-08,
+  "enter_fmap_sha256": "657f3ebd02af2971f7c79295f9d05e19ee8450bacdb753fa59ae89d64b3672bc",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

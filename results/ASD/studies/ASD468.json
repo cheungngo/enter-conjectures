@@ -1,0 +1,119 @@
+{
+  "study_id": "ASD468",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 6",
+  "track_id": "Track XLVI",
+  "track_name": "Brain Metabolomics (`KEGG`), Neurotransmitter Biosynthesis & Gut\u2013Brain Axes",
+  "title": "Glutamate\u2013GABA\u2013Glutamine Cycle (`GLS`, `GLUL`, `GAD1`, `GAD2`, `ABAT`, `SLC1A2`, `SLC1A3`, `SLC17A7`, `SLC32A1`) Transcriptomic & Constraint Profiling",
+  "panel_genes": [
+    "GLS",
+    "GLUL",
+    "GAD1",
+    "GAD2",
+    "ABAT",
+    "SLC1A2",
+    "SLC1A3",
+    "SLC17A7",
+    "SLC32A1"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 8.323916403999071e-14,
+  "native_magma_acat_p": 6.321166768584139e-69,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 4,
+    "concordance_ratio": 0.8,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 9,
+      "n_donors": 42,
+      "cr2_age_beta": 0.2988545685236009,
+      "cr2_age_p": 8.323916403999071e-14,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.003120498553592675,
+      "cr2_cortex_p": 0.976644769292377,
+      "paired_donor_ctx_delta": 0.045550726927445905,
+      "paired_donor_ctx_p": 0.663700620358203
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 9,
+      "median_loeuf": 0.569,
+      "huber_irls_ld_enrichment_ratio": 2.6391719894758294,
+      "huber_irls_ld_z": 2.620330519617087,
+      "huber_irls_ld_p": 0.03952639046906678,
+      "raw_loeuf_mw_p": 0.003068571314723062
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": -1.2222279578841864,
+      "p_meta_stouffer": 0.2216214340481985,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.018994372801272474,
+      "pp_h3_p12_1e5": 0.0001317598183207414,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0019,
+        0.1622
+      ],
+      "anderson_rubin_p": 1.2642333537168277e-69,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Hypotonia",
+      "overlap_n": 7,
+      "odds_ratio": 30.377930682976555,
+      "fisher_p": 3.7876363664787794e-06
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 1,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 35,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 7.653810549426421e-13,
+  "enter_fmap_sha256": "48f1a28de8914e709b42986308f4de3d2553312956c3e090e57bc308c31140d9",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

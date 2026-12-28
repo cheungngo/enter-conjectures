@@ -1,4 +1,4 @@
-"""Dual-mode (-O safe) verification tests for Programme EC-2026 Suite EMOL04 (EMOL04_R1, v141.0.0, DRIFT-121)."""
+"""Dual-mode (-O safe) verification tests for Programme EC-2026 Suite EMOL04 (EMOL04_R1, v142.0.0, DRIFT-121)."""
 
 from __future__ import annotations
 
@@ -34,10 +34,10 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_emol04_metadata_and_manifest_verification():
-    _check(enter_conjectures.__version__ == "141.0.0", f"Expected 141.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.125.0", f"Expected 2.125.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures.__version__ == "142.0.0", f"Expected 142.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.126.0", f"Expected 2.126.0, got {enter_conjectures.__grader_version__}")
     _check("EMOL04" in enter_conjectures.__suites__, "EMOL04 missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 143, f"Expected 132 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 144, f"Expected 132 suites, got {len(enter_conjectures.__suites__)}")
     _check(len(EXPECTED_STUDIES) == 27, f"Expected 27 EMOL04 studies, got {len(EXPECTED_STUDIES)}")
 
     res = verify_artifacts(REPO_ROOT)
@@ -58,8 +58,8 @@ def test_emol04_kg_claims_and_decoupled_grading():
     _check({c["source_study"] for c in claims} == set(EXPECTED_STUDIES), "Claim study coverage mismatch")
 
     g_dir = REPO_ROOT / "results" / "grader"
-    s_raw = json.loads((g_dir / "study_grades_4562.json").read_text(encoding="utf-8"))
-    f_raw = json.loads((g_dir / "finding_grades_all_4562_studies.json").read_text(encoding="utf-8"))
+    s_raw = json.loads((g_dir / "study_grades_5062.json").read_text(encoding="utf-8"))
+    f_raw = json.loads((g_dir / "finding_grades_all_5062_studies.json").read_text(encoding="utf-8"))
     d_raw = json.loads((g_dir / "legacy_drift_audit.json").read_text(encoding="utf-8"))
     studies = s_raw["studies"] if isinstance(s_raw, dict) else s_raw
     findings = f_raw["findings"] if isinstance(f_raw, dict) else f_raw

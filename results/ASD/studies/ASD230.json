@@ -1,0 +1,94 @@
+{
+  "study_id": "ASD230",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 4",
+  "track_id": "Track XXII",
+  "track_name": "`Braun 2023` Fetal vs. `Siletti 2023` Adult (3.3M Nuclei) Lineage Continuity",
+  "title": "Sex-Biased X-Chromosome & Y-Paralog (`NLGN4X`/`Y`, `PCDH11X`/`Y`, `KDM6A`/`UTY`) Expression Across `Braun` & `Siletti`",
+  "panel_genes": [
+    "NLGN4X",
+    "PCDH11X",
+    "KDM6A",
+    "UTY"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "NULL_OR_FALSIFIED",
+  "status": "NULL_OR_FALSIFIED",
+  "primary_p": 0.06226277539986728,
+  "native_magma_acat_p": 6.293859881834063e-05,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 2,
+    "modalities_sig_p05": 1,
+    "concordance_ratio": 0.5,
+    "prior_sensitivity_pass": false
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 4,
+      "n_donors": 42,
+      "cr2_age_beta": -0.0711050666934121,
+      "cr2_age_p": 3.14850096229528e-05,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.04057514773183794,
+      "cr2_cortex_p": 0.3568997932376372,
+      "paired_donor_ctx_delta": -0.00778129126795839,
+      "paired_donor_ctx_p": 0.7876664137439005
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": null,
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": null,
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Intellectual_disability",
+      "overlap_n": 2,
+      "odds_ratio": 8.106423777564718,
+      "fisher_p": 0.06226277539986728
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 1,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 1,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.06301900344116121,
+  "enter_fmap_sha256": "4fab65d4c5c2e1a9e859ff5ec1cd2734b932f5832b8c5648f7162de1eb6ec408",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "D",
+  "drift_audit_id": "DRIFT-136"
+}

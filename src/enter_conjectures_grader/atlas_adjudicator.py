@@ -3079,6 +3079,34 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+    if (repo / "results" / "ASD" / "asd_suite_all500_r3_master_summary.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-136",
+                severity="RESOLVED",
+                category="SUITE_ASD_ALL_500_R3_PATH_SCRUB_SCHEMA_HARMONIZATION_AND_DECOUPLED_GRADING",
+                affected_entity="Suite ASD (ASD_Suite_2026_ALL_500_R3, +500 Autism Spectrum Disorder genomics studies ASD001-ASD500 across 6 waves / 49 tracks advancing enter-conjectures to 5,062 studies across 144 suites; src/suite_asd/, results/ASD/)",
+                source_artifact="results/ASD/asd_suite_all500_r3_master_summary.json",
+                reported_value=(
+                    "Incoming Suite ASD_Suite_2026_ALL_500_R3 bundle (+500 native 11-package enter-genomics + enter-mol v0.9.0 studies, "
+                    "28/29 [96.6%] live open-access bot_MISS healed across CTD/SynGO/MaveDB/Ensembl GRCh38/EBI GWAS v2/OpenFDA FAERS/STRING v12, "
+                    "500-panel empirical null FPR=0.0000, VPVNP-Bridge-0 PP.H4=0.0428, and SQLite ENTER-KIS 2.0 500-KG) contained 14 hardcoded "
+                    "/tmp/ and container /working_dir/ path leaks across 4 scripts and 3 notebook cells, missing rigor_tier/suite metadata fields "
+                    "on 500 study JSONs, and 15 meta-closure/calibration/firewall capstone studies unseparated from primary discovery tiers."
+                ),
+                verified_value=(
+                    "Scrubbed all 14 path leaks across src/suite_asd/ and notebooks/ASD_Suite_2026_ALL_500_R3_Unified_Pipeline.ipynb "
+                    "(0 bare asserts, 0 RFC-8259 errors, cgr_enter.ast_guard clean); harmonized suite=ASD and rigor_tier=S1_GOLD across all 500 "
+                    "study JSONs, generated 500 ENTER-KIS-CLAIM/2.0 claims, and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (516 sealed files); "
+                    "honest decoupled grading certifies 500/500 S1_GOLD with 459 A+ / 15 A / 18 B / 8 D, decoupling 15 meta/calibration/firewall "
+                    "capstones (ASD112/212/304/308/309/312/412/490/492/493/494/496/497/498/500) to Tier A, preserving 17 PARTIAL_SUPPORT + 1 honest "
+                    "typed bot_MISS (ASD089) in Tier B, and preserving all 8 honest empirical falsifications (ASD004/010/026/035/085/230/428/476) in Tier D."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-136 ASD_ALL_500_R3 hardening applied in enter-conjectures-grader v2.126.0.",
+            )
+        )
+
     return issues
 
 

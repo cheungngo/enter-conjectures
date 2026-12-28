@@ -1,0 +1,118 @@
+{
+  "study_id": "ASD174",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 3",
+  "track_id": "Track XVII",
+  "track_name": "Pan-Ancestry Multi-Trait Comorbidity & `eQTLGen` Blood-to-Brain Quarantine",
+  "title": "ASD\u2013Epilepsy Shared Genetic Architecture (`SCN2A`, `SYNGAP1`, `STXBP1`, `KCNQ2`, `GRIN2A/B`) Across `Pan-UKBB` & `G2P`",
+  "panel_genes": [
+    "SCN1A",
+    "SCN2A",
+    "SYNGAP1",
+    "STXBP1",
+    "KCNQ2",
+    "GRIN2A",
+    "GRIN2B",
+    "CACNA1A"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 1.1811818995283067e-09,
+  "native_magma_acat_p": 4.254852319487325e-31,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 6,
+    "modalities_sig_p05": 5,
+    "concordance_ratio": 0.833,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 8,
+      "n_donors": 42,
+      "cr2_age_beta": 0.1373429187472619,
+      "cr2_age_p": 1.5344282343117998e-06,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.34036402941528837,
+      "cr2_cortex_p": 1.5129325171037868e-05,
+      "paired_donor_ctx_delta": 0.311821802241692,
+      "paired_donor_ctx_p": 3.609167594336328e-06
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 8,
+      "median_loeuf": 0.14400000000000002,
+      "huber_irls_ld_enrichment_ratio": 13.911117601400175,
+      "huber_irls_ld_z": 4.914254416320806,
+      "huber_irls_ld_p": 0.004418647545275732,
+      "raw_loeuf_mw_p": 1.5887240181345645e-06
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 1.4472373394325422,
+      "p_meta_stouffer": 0.1478304620082216,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.43585888327479677,
+      "pp_h3_p12_1e5": 0.0014008264490919633,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0717,
+        0.8854
+      ],
+      "anderson_rubin_p": 7.091420532478875e-32,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Microcephaly",
+      "overlap_n": 8,
+      "odds_ratio": null,
+      "fisher_p": 1.1811818995283067e-09
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 2,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 4,
+      "string_v12_ppi_degree_sum": 102,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 8,
+      "rcsb_pdb_structures": 43,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 2.6603195935322223e-09,
+  "enter_fmap_sha256": "5882cd41f690246972b67700d07683895ec416e327565d96bacce9828d1f2430",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

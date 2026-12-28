@@ -1,0 +1,121 @@
+{
+  "study_id": "ASD378",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 5",
+  "track_id": "Track XXXVII",
+  "track_name": "`CTD` Prenatal Exposome & Gene\u2013Environment (`G\u00d7E`) Toxicogenomics",
+  "title": "Maternal Antidepressant (`SSRI`: Fluoxetine/Sertraline) & Acetaminophen `CTD` Confounding-by-Indication Genetic Firewall",
+  "panel_genes": [
+    "PGC",
+    "HDAC2",
+    "HDAC4",
+    "CHD8",
+    "KMT2A",
+    "MTOR",
+    "PTEN",
+    "CYP1A1",
+    "GRIN2B"
+  ],
+  "r1_status": "PARTIAL_LIVE_WITH_TYPED_BOT_MISS",
+  "r2_status": "PARTIAL_LIVE_WITH_TYPED_BOT_MISS",
+  "status": "SUPPORTED",
+  "primary_p": 4.5513814689132756e-07,
+  "native_magma_acat_p": 7.355227538141662e-14,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [
+    "bot_MISS[CTD_BATCH_API_HTML]"
+  ],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 5,
+    "concordance_ratio": 1.0,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 8,
+      "n_donors": 42,
+      "cr2_age_beta": -0.08109523780612046,
+      "cr2_age_p": 4.5513814689132756e-07,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.10637298875589418,
+      "cr2_cortex_p": 0.00045704539870637027,
+      "paired_donor_ctx_delta": 0.09366000848176075,
+      "paired_donor_ctx_p": 0.00032878703334913013
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 0.8888888888888888,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 9,
+      "median_loeuf": 0.268,
+      "huber_irls_ld_enrichment_ratio": 10.743938896198731,
+      "huber_irls_ld_z": 2.6939072798366044,
+      "huber_irls_ld_p": 0.030909551696697152,
+      "raw_loeuf_mw_p": 0.0008745267424409473
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 4.503935776479434,
+      "p_meta_stouffer": 6.6706373276026696e-06,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.00023415097041045018,
+      "pp_h3_p12_1e5": 5.4192072836339576e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0023
+      ],
+      "anderson_rubin_p": 1.469108305930668e-14,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Autism",
+      "overlap_n": 4,
+      "odds_ratio": 51.58896551724138,
+      "fisher_p": 6.657724145133618e-06
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 128,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 3,
+      "clingen_hi3_hits": 4,
+      "rcsb_pdb_structures": 231,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 6.71295201904613e-07,
+  "enter_fmap_sha256": "3bab30ce84f34ba8d221e985b2f05956a6e15cceb18c4da56dce63ba93b6d1bc",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

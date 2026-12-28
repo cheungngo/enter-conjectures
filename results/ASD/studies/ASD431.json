@@ -1,0 +1,113 @@
+{
+  "study_id": "ASD431",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 6",
+  "track_id": "Track XLII",
+  "track_name": "Brain DNA Methylation (`WGBS` / `mCH`), Epigenetic Clocks & Genomic Imprinting",
+  "title": "Folate / One-Carbon Methyl-Donor Pathway (`MTHFR`, `MTR`, `MTRR`, `FOLR1`, `SLC19A1`, `MAT1A`, `AHCY`) Brain Expression & ASD Genetic Burden",
+  "panel_genes": [
+    "MTHFR",
+    "MTR",
+    "MTRR",
+    "FOLR1",
+    "SLC19A1",
+    "MAT1A",
+    "AHCY"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "NULL_OR_FALSIFIED",
+  "status": "SUPPORTED",
+  "primary_p": 1.0112801789212884e-08,
+  "native_magma_acat_p": 7.082697456625964e-19,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.75,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 7,
+      "n_donors": 42,
+      "cr2_age_beta": -0.001676907920529296,
+      "cr2_age_p": 0.8263281552752859,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.1863129069971263,
+      "cr2_cortex_p": 2.5498607916617997e-11,
+      "paired_donor_ctx_delta": -0.172209692778096,
+      "paired_donor_ctx_p": 1.0112801789212884e-08
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 7,
+      "median_loeuf": 0.735,
+      "huber_irls_ld_enrichment_ratio": 0.9475326957658147,
+      "huber_irls_ld_z": -0.13359553283016823,
+      "huber_irls_ld_p": 0.898918512862813,
+      "raw_loeuf_mw_p": 0.19038975443426437
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.0001858172739310929,
+      "pp_h3_p12_1e5": 1.1410535013773476e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0019
+      ],
+      "anderson_rubin_p": 1.7706743641875222e-19,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": 0.35,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Intellectual_disability",
+      "overlap_n": 6,
+      "odds_ratio": 48.73487031700288,
+      "fisher_p": 1.1100170233726613e-05
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 1,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 1.9907090136245835e-08,
+  "enter_fmap_sha256": "3268ab4a8c0240fe1c4a2a67be0cc93c96ab8aaada594fb5da82b36295787cdf",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

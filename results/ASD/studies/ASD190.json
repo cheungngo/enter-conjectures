@@ -1,0 +1,112 @@
+{
+  "study_id": "ASD190",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 3",
+  "track_id": "Track XVIII",
+  "track_name": "Autonomic/Vagal Interoception, HPA/Endocrine-NNS Stress Axis & Sensory Processing",
+  "title": "Insular Interoception & Salience Network (`VEN` von Economo Neuron Markers `GABRQ`, `ADRA1A`, `FEZF2`, `VAT1L`) in ASD",
+  "panel_genes": [
+    "GABRQ",
+    "ADRA1A",
+    "FEZF2",
+    "VAT1L",
+    "BCL11B",
+    "SHANK3"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "NULL_OR_FALSIFIED",
+  "status": "SUPPORTED",
+  "primary_p": 0.004611147299284607,
+  "native_magma_acat_p": 2.954902988960839e-10,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.5,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 6,
+      "n_donors": 42,
+      "cr2_age_beta": -0.03869015210200965,
+      "cr2_age_p": 0.004611147299284607,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.017415879004824025,
+      "cr2_cortex_p": 0.7672115298941228,
+      "paired_donor_ctx_delta": 0.056893262108541676,
+      "paired_donor_ctx_p": 0.3841182466906965
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 5,
+      "median_loeuf": 0.462,
+      "huber_irls_ld_enrichment_ratio": 0.7515411437350703,
+      "huber_irls_ld_z": -0.6719498324108131,
+      "huber_irls_ld_p": 0.5383192259368585,
+      "raw_loeuf_mw_p": 0.09359970489036001
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 7.088203308188112e-05,
+      "pp_h3_p12_1e5": 3.69124315851337e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0007
+      ],
+      "anderson_rubin_p": 7.38725431978624e-11,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Delayed_speech",
+      "overlap_n": 2,
+      "odds_ratio": 7.158870967741936,
+      "fisher_p": 0.05368948004163988
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 2,
+      "string_v12_ppi_degree_sum": 33,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 1,
+      "clingen_hi3_hits": 1,
+      "rcsb_pdb_structures": 9,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.004853839262404849,
+  "enter_fmap_sha256": "be6096ecca1c4ee66bed59b1465e469dea120b8b9f2c35c9e9d4bc314fe8a9eb",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

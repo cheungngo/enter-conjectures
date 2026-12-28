@@ -1,0 +1,103 @@
+{
+  "study_id": "ASD157",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 3",
+  "track_id": "Track XV",
+  "track_name": "Glycobiology, Heparan/Chondroitin Sulfate Proteoglycans, Sialylation & Cortical ECM",
+  "title": "O-GlcNAcylation (`OGT`, `OGA`/`MGEA5`, `GFPT1/2` Hexosamine Pathway) Bioenergetic\u2013Synaptic Sensor in ASD",
+  "panel_genes": [
+    "OGT",
+    "OGA",
+    "GFPT1",
+    "KDM6A",
+    "DDX3X",
+    "MECP2"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 0.0004567157320697984,
+  "native_magma_acat_p": 2.524548546462002e-05,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 3,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.667,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 5,
+      "n_donors": 42,
+      "cr2_age_beta": -0.10998700473274979,
+      "cr2_age_p": 8.574579421771059e-06,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.043353555945155504,
+      "cr2_cortex_p": 0.3071647565232442,
+      "paired_donor_ctx_delta": -0.038765215153907726,
+      "paired_donor_ctx_p": 0.16961315609861097
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 0.8333333333333334,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 2,
+      "median_loeuf": 0.518,
+      "huber_irls_ld_enrichment_ratio": 4.662093624898072,
+      "huber_irls_ld_z": 12.52182334339345,
+      "huber_irls_ld_p": 0.05011879928693398,
+      "raw_loeuf_mw_p": 0.0576688568935456
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": null,
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Microcephaly",
+      "overlap_n": 4,
+      "odds_ratio": 24.126547455295736,
+      "fisher_p": 0.0004567157320697984
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 3,
+      "string_v12_ppi_degree_sum": 44,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 3,
+      "rcsb_pdb_structures": 11,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.0005029908943499982,
+  "enter_fmap_sha256": "8e12aabf7413b6f03f987384538e30f58f759f6ba484a0db157769e9deddec2a",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

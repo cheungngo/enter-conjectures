@@ -1,0 +1,117 @@
+{
+  "study_id": "ASD274",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 4",
+  "track_id": "Track XXVII",
+  "track_name": "Senescence, DNA Repair, `TPE-OLD`, Polyamines/NAD+ & Adult ASD Aging",
+  "title": "Double-Strand DNA Break Repair (`BRCA1`/`ATM`/`ATR`/`NHEJ`) & Somatic-Mutation Vulnerability in Long ASD Genes",
+  "panel_genes": [
+    "BRCA1",
+    "ATM",
+    "ATR",
+    "CNTNAP2",
+    "NRXN1",
+    "RBFOX1",
+    "DMD"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "PARTIAL_SUPPORT",
+  "status": "SUPPORTED",
+  "primary_p": 1.8317811350792186e-05,
+  "native_magma_acat_p": 8.081909153140242e-17,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.4,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 7,
+      "n_donors": 42,
+      "cr2_age_beta": -0.018356423438386723,
+      "cr2_age_p": 0.3173415841029051,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.025589505950812035,
+      "cr2_cortex_p": 0.6135663003149177,
+      "paired_donor_ctx_delta": 0.061031033203994736,
+      "paired_donor_ctx_p": 0.14822627055445317
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 6,
+      "median_loeuf": 0.6194999999999999,
+      "huber_irls_ld_enrichment_ratio": 3.2441453694121027,
+      "huber_irls_ld_z": 1.097154548140339,
+      "huber_irls_ld_p": 0.32257508765266624,
+      "raw_loeuf_mw_p": 0.01226883351763595
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": -0.8734388084276415,
+      "p_meta_stouffer": 0.3824239457645003,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.00011141397969443561,
+      "pp_h3_p12_1e5": 4.99021735563833e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0011
+      ],
+      "anderson_rubin_p": 1.6163818306294753e-17,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Constipation",
+      "overlap_n": 4,
+      "odds_ratio": 47.649258542875565,
+      "fisher_p": 1.8317811350792186e-05
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 16,
+      "string_v12_ppi_degree_sum": 50,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 1,
+      "clingen_hi3_hits": 4,
+      "rcsb_pdb_structures": 7,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 2.2614581914558255e-05,
+  "enter_fmap_sha256": "349485de9d107db340a2811ae4a7a582380144ecd06cdc6550a34d199490abd2",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

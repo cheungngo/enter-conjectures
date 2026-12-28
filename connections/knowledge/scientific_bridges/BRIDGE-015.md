@@ -1,25 +1,23 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene B2M converges across 5 suites (16 studies)
+# BRIDGE-015: Data-Driven Bridge (LINK-20): Atlas v9 target LAG3 (tier UNKNOWN) triangulated across 10 studies
 
-- **Source Connection:** `CONN-00006` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.47` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00621` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.56` | **Priority Score:** `76.55`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:B2M across 5 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:LAG3 across 4 suites.
 
 ## Supporting Studies
-- `109AvN` (109A)
-- `109BvF` (109B)
-- `jMolPSY487` (jMolPSY)
-- `jnpjPONCO012` (jnpjPONCO)
-- `jnpjPONCO035` (jnpjPONCO)
-- `jnpjPONCO036` (jnpjPONCO)
-- `jnpjPONCO060` (jnpjPONCO)
-- `jnpjPONCO104` (jnpjPONCO)
-- `jnpjPONCO173` (jnpjPONCO)
-- `jnpjPONCO213` (jnpjPONCO)
-- `jnpjPONCO218` (jnpjPONCO)
-- `jnpjPONCO452` (jnpjPONCO)
+- `108IvN` (108I)
+- `ATLAS_V9` (UNKNOWN)
+- `jnpjPONCO037` (jnpjPONCO)
+- `jnpjPONCO113` (jnpjPONCO)
+- `jnpjPONCO216` (jnpjPONCO)
+- `jnpjPONCO245` (jnpjPONCO)
+- `jnpjPONCO247` (jnpjPONCO)
+- `jnpjPONCO249` (jnpjPONCO)
+- `jnpjPONCO402` (jnpjPONCO)
+- `rOnc085` (rOnc)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

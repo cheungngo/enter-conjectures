@@ -1,0 +1,120 @@
+{
+  "study_id": "ASD354",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 5",
+  "track_id": "Track XXXV",
+  "track_name": "`IMPC Release 25` (9,802 KO Mice) Cross-Species Phenomics & Lethality",
+  "title": "Acoustic Startle, Prepulse Inhibition (PPI) & Open-Field Anxiety (`IMPC R25`) Convergence with Human Sensory/Motor ASD Genes",
+  "panel_genes": [
+    "SHANK3",
+    "NRXN1",
+    "SCN2A",
+    "GRIN2A",
+    "CHD8",
+    "SYNGAP1",
+    "ARID1B",
+    "DYRK1A",
+    "PTEN",
+    "ADNP"
+  ],
+  "r1_status": "PARTIAL_SUPPORT",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 2.2815318206107834e-11,
+  "native_magma_acat_p": 2.982976881540409e-16,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 5,
+    "concordance_ratio": 1.0,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 10,
+      "n_donors": 42,
+      "cr2_age_beta": 0.01575843257829208,
+      "cr2_age_p": 0.3658462285267069,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.1441596510529549,
+      "cr2_cortex_p": 0.004336989214739357,
+      "paired_donor_ctx_delta": 0.13027488511542154,
+      "paired_donor_ctx_p": 0.003634895395025321
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 10,
+      "median_loeuf": 0.1885,
+      "huber_irls_ld_enrichment_ratio": 8.160951225476934,
+      "huber_irls_ld_z": 3.0737051145014527,
+      "huber_irls_ld_p": 0.017971899354826622,
+      "raw_loeuf_mw_p": 6.092603708758003e-07
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 5.993172077102501,
+      "p_meta_stouffer": 2.0578689584929257e-09,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.0006301241379707608,
+      "pp_h3_p12_1e5": 4.038369809742244e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0001,
+        0.0063
+      ],
+      "anderson_rubin_p": 5.96596953637673e-17,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Autism",
+      "overlap_n": 7,
+      "odds_ratio": 152.0569105691057,
+      "fisher_p": 2.2815318206107834e-11
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 1,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 20,
+      "string_v12_ppi_degree_sum": 183,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 4,
+      "clingen_hi3_hits": 10,
+      "rcsb_pdb_structures": 118,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 7.174628366700576e-11,
+  "enter_fmap_sha256": "948398616e72ee749e28ea279273fdedaa89f395a08cb804d04b15318b155668",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

@@ -1,0 +1,105 @@
+{
+  "study_id": "ASD467",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 6",
+  "track_id": "Track XLV",
+  "track_name": "Neuro-Immune Microglial States (`GSE135437`), Cytokine Axes & Autoimmune Pleiotropy",
+  "title": "Track XLV Synthesis: Causal vs. Reactive Neuro-Immune Stratification Firewall (`enter-genomics` Multi-Modal Audit)",
+  "panel_genes": [
+    "C4A",
+    "CD47",
+    "IL1RAPL1",
+    "PTEN"
+  ],
+  "r1_status": "PARTIAL_SUPPORT",
+  "r2_status": "PARTIAL_SUPPORT",
+  "status": "SUPPORTED",
+  "primary_p": 0.0031774908178254274,
+  "native_magma_acat_p": 0.0035457038820729814,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.75,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 4,
+      "n_donors": 42,
+      "cr2_age_beta": 0.03481183547766029,
+      "cr2_age_p": 0.010220632396451783,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.015417914505100896,
+      "cr2_cortex_p": 0.6202838771252994,
+      "paired_donor_ctx_delta": -0.014519749655737319,
+      "paired_donor_ctx_p": 0.6062360320839091
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 3,
+      "median_loeuf": 0.725,
+      "huber_irls_ld_enrichment_ratio": 2.869361313873403,
+      "huber_irls_ld_z": 1.4733845969562442,
+      "huber_irls_ld_p": 0.2785228166926006,
+      "raw_loeuf_mw_p": 0.11137490868054184
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 2.950024159353399,
+      "p_meta_stouffer": 0.0031774908178254274,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": null,
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Autism",
+      "overlap_n": 2,
+      "odds_ratio": 64.05479452054794,
+      "fisher_p": 0.0014026245066382558
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 25,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 2,
+      "rcsb_pdb_structures": 12,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.0033659860358320206,
+  "enter_fmap_sha256": "77d0314a7e81d3ebb78b665abcb51075dc690f63cc07715f2a7998f9a2b26687",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

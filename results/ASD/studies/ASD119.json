@@ -1,0 +1,117 @@
+{
+  "study_id": "ASD119",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 3",
+  "track_id": "Track XI",
+  "track_name": "A-to-I RNA Editing (`ADAR1`/`2`), `circRNA`, `lncRNA` & `miRNA` Networks",
+  "title": "`FMRP` (`FMR1`) vs. `RBFOX1` vs. `CELF4` RNA-Binding Protein (RBP) Competitive Binding on Long Synaptic Genes",
+  "panel_genes": [
+    "FMR1",
+    "RBFOX1",
+    "CELF4",
+    "NOVA1",
+    "SRRM4",
+    "SHANK3",
+    "NRXN1"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 2.779972614049784e-05,
+  "native_magma_acat_p": 7.827072323607354e-15,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 4,
+    "concordance_ratio": 0.8,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 7,
+      "n_donors": 42,
+      "cr2_age_beta": 0.046185226506503044,
+      "cr2_age_p": 0.0028577658397685936,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.16331500121750683,
+      "cr2_cortex_p": 0.002621503656218504,
+      "paired_donor_ctx_delta": 0.153915374556965,
+      "paired_donor_ctx_p": 0.0037453186256505926
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 6,
+      "median_loeuf": 0.403,
+      "huber_irls_ld_enrichment_ratio": 1.4518218432712173,
+      "huber_irls_ld_z": 1.2003357257108318,
+      "huber_irls_ld_p": 0.2836143447715838,
+      "raw_loeuf_mw_p": 0.0008038336650239392
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 4.190779879691866,
+      "p_meta_stouffer": 2.779972614049784e-05,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.00012690374776426803,
+      "pp_h3_p12_1e5": 6.135059535274165e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0013
+      ],
+      "anderson_rubin_p": 1.5787880009702963e-15,
+      "identification_strength": "bounded_under_valid_iv"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Autism",
+      "overlap_n": 2,
+      "odds_ratio": 25.617808219178084,
+      "fisher_p": 0.0047603760036916505
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 21,
+      "string_v12_ppi_degree_sum": 79,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 2,
+      "clingen_hi3_hits": 3,
+      "rcsb_pdb_structures": 21,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 3.3737531723905146e-05,
+  "enter_fmap_sha256": "51a9380651b708dc19b56b4e1b44adcb6d7f9f235ff6fc6365a004cf8a729ca1",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

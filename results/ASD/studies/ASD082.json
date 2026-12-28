@@ -1,0 +1,111 @@
+{
+  "study_id": "ASD082",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 2",
+  "track_id": "Track VII",
+  "track_name": "Sex-Differential Bioenergetics, XCI Escape, `ESR2` & Neurosteroids",
+  "title": "Sex-Differential 450K DNA Methylation at Autosomal Bioenergetic & XCI Loci (`GSE53162`/`53924`/`38608`)",
+  "panel_genes": [
+    "ESR2",
+    "ESR1",
+    "AR",
+    "CYP19A1",
+    "TSPO"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "NULL_OR_FALSIFIED",
+  "status": "SUPPORTED",
+  "primary_p": 6.819734888873217e-06,
+  "native_magma_acat_p": 4.291138034570648e-23,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.5,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 5,
+      "n_donors": 42,
+      "cr2_age_beta": -0.02862036521088121,
+      "cr2_age_p": 6.819734888873217e-06,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.018039409067290516,
+      "cr2_cortex_p": 0.5022603941210506,
+      "paired_donor_ctx_delta": -0.012966615226426953,
+      "paired_donor_ctx_p": 0.6417572889293817
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 4,
+      "median_loeuf": 0.8975,
+      "huber_irls_ld_enrichment_ratio": 0.6504537302688859,
+      "huber_irls_ld_z": -0.6809584553011928,
+      "huber_irls_ld_p": 0.5446736832239949,
+      "raw_loeuf_mw_p": 0.4767804696753794
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.0002957998666271494,
+      "pp_h3_p12_1e5": 1.2864138648695013e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.003
+      ],
+      "anderson_rubin_p": 1.072784508642662e-23,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Hypotonia",
+      "overlap_n": 1,
+      "odds_ratio": 2.162982723577236,
+      "fisher_p": 0.4213628550405212
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 1,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 8.654485899585301e-06,
+  "enter_fmap_sha256": "da58571b11164895b9a5892b7dc167ab193d6cb136abbd307ca1dd7447b85737",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

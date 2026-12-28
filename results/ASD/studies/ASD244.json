@@ -1,0 +1,106 @@
+{
+  "study_id": "ASD244",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 4",
+  "track_id": "Track XXIV",
+  "track_name": "`ClinGen` HI/TS Mirror Syndromes & Dosage-Sensitive Epistasis",
+  "title": "16p11.2 Mirror CNV (`MAPK3`, `KCTD13`, `TAOK2`, `SEZ6L2`) Multi-Organ & Single-Cell Driver Deconvolution",
+  "panel_genes": [
+    "MAPK3",
+    "KCTD13",
+    "TAOK2",
+    "SEZ6L2",
+    "DOC2A"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "PARTIAL_SUPPORT",
+  "status": "SUPPORTED",
+  "primary_p": 0.00038716374141170123,
+  "native_magma_acat_p": 1.6974849377565642e-32,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 3,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.667,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 5,
+      "n_donors": 42,
+      "cr2_age_beta": 0.08559536614248053,
+      "cr2_age_p": 0.00038716374141170123,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.18558460918395017,
+      "cr2_cortex_p": 0.005589327865286586,
+      "paired_donor_ctx_delta": 0.20369762916167508,
+      "paired_donor_ctx_p": 0.0016180056494960312
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 5,
+      "median_loeuf": 0.713,
+      "huber_irls_ld_enrichment_ratio": 1.4797293169952834,
+      "huber_irls_ld_z": 0.906449992465527,
+      "huber_irls_ld_p": 0.41588903214664824,
+      "raw_loeuf_mw_p": 0.08419624538666692
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.001020495418688035,
+      "pp_h3_p12_1e5": 3.8836928910099945e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0001,
+        0.0101
+      ],
+      "anderson_rubin_p": 5.6582831258552135e-33,
+      "identification_strength": "bounded_under_valid_iv"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": null,
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 12,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 1,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 8,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.00042922809469146477,
+  "enter_fmap_sha256": "9f6ee898d46c6072c6f9d49d51fb393be5ddf4fe0d55b050543c490e8eaaf8bf",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

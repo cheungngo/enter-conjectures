@@ -1,0 +1,116 @@
+{
+  "study_id": "ASD389",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 5",
+  "track_id": "Track XXXVIII",
+  "track_name": "Tandem Repeats (`STR`/`VNTR`), Transposable Elements (`HERV`/`LINE-1`) & Mosaicism",
+  "title": "Imprinted-Gene Clusters (`15q11-q13`, `11p15.5`, `7q32`, `20q13`) & Parent-of-Origin Epigenetic Architecture in ASD",
+  "panel_genes": [
+    "UBE3A",
+    "MAGEL2",
+    "SNRPN",
+    "PEG3",
+    "GRB10",
+    "MEG3",
+    "FMR1",
+    "DMPK",
+    "HTT",
+    "FXN"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 7.342114664158134e-11,
+  "native_magma_acat_p": 3.2244913210291827e-29,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.75,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 9,
+      "n_donors": 42,
+      "cr2_age_beta": 0.06180986569840282,
+      "cr2_age_p": 2.576335352676507e-07,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.18839749130932648,
+      "cr2_cortex_p": 1.6445147901274233e-07,
+      "paired_donor_ctx_delta": -0.1429654191058957,
+      "paired_donor_ctx_p": 0.0001020487381653925
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 0.9,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 7,
+      "median_loeuf": 0.503,
+      "huber_irls_ld_enrichment_ratio": 3.6256253595820294,
+      "huber_irls_ld_z": 1.2936205664961773,
+      "huber_irls_ld_p": 0.24335678073053182,
+      "raw_loeuf_mw_p": 0.0026222229167012895
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.050509319605604674,
+      "pp_h3_p12_1e5": 0.0005726839215320787,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0053,
+        0.3472
+      ],
+      "anderson_rubin_p": 8.061228302572958e-30,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Sleep_abnormality",
+      "overlap_n": 8,
+      "odds_ratio": 114.87323943661971,
+      "fisher_p": 7.342114664158134e-11
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 43,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 1,
+      "clingen_hi3_hits": 2,
+      "rcsb_pdb_structures": 37,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 2.0394762955994818e-10,
+  "enter_fmap_sha256": "1ade440a0024ea237ff0f50c6b753ff5c741b3de555d1ce0457a1f7093a29118",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

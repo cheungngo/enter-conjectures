@@ -1,0 +1,122 @@
+{
+  "study_id": "ASD087",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 2",
+  "track_id": "Track VIII",
+  "track_name": "Cross-Ancestry GWAS, Fine-Mapping, TWAS/Coloc/MR & Lifespan Genetics",
+  "title": "ASD \u00d7 Symptom-Level Depression (`MDD1`\u2013`MDD9`), Early- vs. Late-Onset MDD & Anxiety Genetic Decomposition",
+  "panel_genes": [
+    "MAPK3",
+    "C4A",
+    "CD40",
+    "SLC7A11",
+    "ODC1",
+    "NAMPT",
+    "OAS1",
+    "RTCB",
+    "CLDN5",
+    "VCP",
+    "ATP2A2",
+    "GABRA5"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 0.0004963361665026732,
+  "native_magma_acat_p": 2.0214290887969555e-54,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.6,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 11,
+      "n_donors": 42,
+      "cr2_age_beta": 0.03496501520214981,
+      "cr2_age_p": 0.0004963361665026732,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.0018690686396546498,
+      "cr2_cortex_p": 0.9477550855028638,
+      "paired_donor_ctx_delta": 0.03548450039991989,
+      "paired_donor_ctx_p": 0.3477922836231404
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 0.9166666666666666,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 12,
+      "median_loeuf": 0.6495,
+      "huber_irls_ld_enrichment_ratio": 4.127082471815089,
+      "huber_irls_ld_z": 1.4881084241974436,
+      "huber_irls_ld_p": 0.17503817679308353,
+      "raw_loeuf_mw_p": 0.0074898666540287595
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 0.6375609481723818,
+      "p_meta_stouffer": 0.5237595234981288,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.005556930969483873,
+      "pp_h3_p12_1e5": 3.7638093160571266e-05,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0006,
+        0.0529
+      ],
+      "anderson_rubin_p": 4.0428581775939115e-55,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Seizure",
+      "overlap_n": 5,
+      "odds_ratio": 5.692354409879209,
+      "fisher_p": 0.0069713174679781435
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 22,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 1,
+      "rcsb_pdb_structures": 31,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.0005454243587941464,
+  "enter_fmap_sha256": "b87c78d1555c54b7c15efae9b0857af6b97e6e22c222d09953848e684afaacbd",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

@@ -1,0 +1,113 @@
+{
+  "study_id": "ASD108",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 2",
+  "track_id": "Track X",
+  "track_name": "Gut\u2013Brain Microbiome, Metabolomics, Nutritional/Herbal Omics & Meta-Closure",
+  "title": "Human Cortical & Synaptic Proteomics (`PRIDE PXD048017` & Fetal/iPSC Synapse Proteome) vs. RNA Stoichiometry",
+  "panel_genes": [
+    "CYP2D6",
+    "CYP2C19",
+    "CYP1A2",
+    "CYP3A4",
+    "UGT1A1",
+    "COMT",
+    "SLC6A4"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "NULL_OR_FALSIFIED",
+  "status": "SUPPORTED",
+  "primary_p": 2.468381224759013e-07,
+  "native_magma_acat_p": 4.2212366922862706e-44,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.5,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 7,
+      "n_donors": 42,
+      "cr2_age_beta": 0.006930531929076155,
+      "cr2_age_p": 0.16003766668907818,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.0663017942624091,
+      "cr2_cortex_p": 7.861537292308714e-06,
+      "paired_donor_ctx_delta": -0.06921961198327892,
+      "paired_donor_ctx_p": 2.468381224759013e-07
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 7,
+      "median_loeuf": 1.128,
+      "huber_irls_ld_enrichment_ratio": 0.5888098511456625,
+      "huber_irls_ld_z": -0.9492549468564041,
+      "huber_irls_ld_p": 0.37905924864942014,
+      "raw_loeuf_mw_p": 0.8419032889376526
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.0006573879876044695,
+      "pp_h3_p12_1e5": 4.0148710247680296e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0001,
+        0.0065
+      ],
+      "anderson_rubin_p": 1.0553091730715678e-44,
+      "identification_strength": "bounded_under_valid_iv"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Autism",
+      "overlap_n": 1,
+      "odds_ratio": 10.637087599544937,
+      "fisher_p": 0.10343091970657259
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 3.7399715526651716e-07,
+  "enter_fmap_sha256": "5ade9ff57630e30810ff793af515d0431c146722311d5e29bb6575d4abc7cf30",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

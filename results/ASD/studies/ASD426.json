@@ -1,0 +1,118 @@
+{
+  "study_id": "ASD426",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 6",
+  "track_id": "Track XLII",
+  "track_name": "Brain DNA Methylation (`WGBS` / `mCH`), Epigenetic Clocks & Genomic Imprinting",
+  "title": "`MECP2` / `MBD5` / `DNMT3A` / `TET1\u20133` Methylation-Reader & Eraser Network Convergence in ASD",
+  "panel_genes": [
+    "MECP2",
+    "MBD5",
+    "DNMT3A",
+    "TET1",
+    "DNMT3B",
+    "MBD2",
+    "TET2",
+    "TET3"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 2.378364351343572e-08,
+  "native_magma_acat_p": 4.049574564568559e-10,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.6,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 8,
+      "n_donors": 42,
+      "cr2_age_beta": -0.13977476963265414,
+      "cr2_age_p": 8.12685021634853e-11,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.11675844429473164,
+      "cr2_cortex_p": 0.013565443823525557,
+      "paired_donor_ctx_delta": -0.0917506097484008,
+      "paired_donor_ctx_p": 0.0008419873825683736
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 7,
+      "median_loeuf": 0.396,
+      "huber_irls_ld_enrichment_ratio": 3.2072249756718536,
+      "huber_irls_ld_z": 2.323026162906964,
+      "huber_irls_ld_p": 0.06777193816239456,
+      "raw_loeuf_mw_p": 0.06235357650820142
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 1.78519391793308,
+      "p_meta_stouffer": 0.07422986816647316,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.0018421103903591416,
+      "pp_h3_p12_1e5": 1.8247855736902993e-05,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0002,
+        0.0181
+      ],
+      "anderson_rubin_p": 2.378364351343572e-08,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": 0.01,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Macrocephaly",
+      "overlap_n": 4,
+      "odds_ratio": 38.40248962655602,
+      "fisher_p": 2.7277833556979446e-05
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 3,
+      "string_v12_ppi_degree_sum": 63,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 3,
+      "rcsb_pdb_structures": 11,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 4.103791501821742e-08,
+  "enter_fmap_sha256": "05471f27c124a1cf372ae96e892e6360f040d8a52550b385f4d531b48846c39e",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

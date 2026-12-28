@@ -1,0 +1,114 @@
+{
+  "study_id": "ASD204",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 3",
+  "track_id": "Track XX",
+  "track_name": "Perturbation Benchmarks, `enter-mol` Polypharmacology, `bot_MISS` Rescues & 212-Study Meta-Closure",
+  "title": "Small-Molecule Transcriptomic Signature Reversal (`SigCom LINCS`) Firewall Against Proliferation & Cytotoxicity Artifacts",
+  "panel_genes": [
+    "MTOR",
+    "GSK3B",
+    "HDAC2",
+    "HDAC6",
+    "ESR2",
+    "NAMPT",
+    "CD38",
+    "NFE2L2"
+  ],
+  "r1_status": "PARTIAL_SUPPORT",
+  "r2_status": "PARTIAL_SUPPORT",
+  "status": "SUPPORTED",
+  "primary_p": 1.9328848755340057e-05,
+  "native_magma_acat_p": 1.3933298959045715e-14,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.75,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 8,
+      "n_donors": 42,
+      "cr2_age_beta": -0.04359639727011796,
+      "cr2_age_p": 1.9328848755340057e-05,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.08819980772016232,
+      "cr2_cortex_p": 0.0001589440344812703,
+      "paired_donor_ctx_delta": -0.07145863756592008,
+      "paired_donor_ctx_p": 0.0008835883676809998
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 7,
+      "median_loeuf": 0.512,
+      "huber_irls_ld_enrichment_ratio": 5.440274708987843,
+      "huber_irls_ld_z": 1.157731453944686,
+      "huber_irls_ld_p": 0.2992665403323837,
+      "raw_loeuf_mw_p": 0.015167290391112583
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.00013975227316779967,
+      "pp_h3_p12_1e5": 1.3585280189588635e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0014
+      ],
+      "anderson_rubin_p": 3.4527627462919925e-15,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Macrocephaly",
+      "overlap_n": 2,
+      "odds_ratio": 12.746556473829202,
+      "fisher_p": 0.016506476699035745
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 52,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 1,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 244,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 2.3745514441449703e-05,
+  "enter_fmap_sha256": "86353d6f851e742287c8210a7e777cebbb28d6cd24bee3bddd00fea9997805eb",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

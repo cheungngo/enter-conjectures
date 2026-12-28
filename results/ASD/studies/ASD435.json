@@ -1,0 +1,122 @@
+{
+  "study_id": "ASD435",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 6",
+  "track_id": "Track XLIII",
+  "track_name": "Synaptic Proteomics (`SynGO 1.2`), Phosphoproteomics & UniProt PTM Networks",
+  "title": "`SynGO 1.2` Presynaptic vs. Postsynaptic Density (`PSD`) Compartment Enrichment of Monogenic ASD Genes",
+  "panel_genes": [
+    "SHANK3",
+    "SYNGAP1",
+    "DLG4",
+    "GRIN2B",
+    "SHANK2",
+    "HOMER1",
+    "NRXN1",
+    "STXBP1",
+    "SYN1",
+    "RIMS1"
+  ],
+  "r1_status": "PARTIAL_LIVE_WITH_TYPED_BOT_MISS",
+  "r2_status": "PARTIAL_LIVE_WITH_TYPED_BOT_MISS",
+  "status": "SUPPORTED",
+  "primary_p": 1.1928543508219108e-05,
+  "native_magma_acat_p": 9.763815004688834e-47,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [
+    "bot_MISS[SYNGO_BULK_PORTAL_JS_DOWNLOAD]"
+  ],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 5,
+    "concordance_ratio": 1.0,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 10,
+      "n_donors": 42,
+      "cr2_age_beta": 0.11066540342759497,
+      "cr2_age_p": 2.389241227197547e-05,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.3154395761151483,
+      "cr2_cortex_p": 6.235940221397043e-05,
+      "paired_donor_ctx_delta": 0.2968450825719308,
+      "paired_donor_ctx_p": 1.1928543508219108e-05
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 9,
+      "median_loeuf": 0.185,
+      "huber_irls_ld_enrichment_ratio": 7.8511019900902355,
+      "huber_irls_ld_z": 2.677535970242153,
+      "huber_irls_ld_p": 0.031649960065787554,
+      "raw_loeuf_mw_p": 1.8104646931710782e-06
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 3.0399209621939334,
+      "p_meta_stouffer": 0.0023664024112456223,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.43277419418571716,
+      "pp_h3_p12_1e5": 0.0010791003668744275,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0709,
+        0.8841
+      ],
+      "anderson_rubin_p": 1.9527630009377672e-47,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Intellectual_disability",
+      "overlap_n": 7,
+      "odds_ratio": 18.959314432164025,
+      "fisher_p": 1.7023390772245843e-05
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 25,
+      "string_v12_ppi_degree_sum": 129,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 3,
+      "clingen_hi3_hits": 8,
+      "rcsb_pdb_structures": 66,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 1.4836496900770034e-05,
+  "enter_fmap_sha256": "fd9fc353b5a6806d058fdc258bbdc2cc044ba0578e9d43cb238ea5d2bff8bb4a",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

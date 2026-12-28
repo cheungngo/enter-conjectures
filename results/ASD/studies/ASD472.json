@@ -1,0 +1,114 @@
+{
+  "study_id": "ASD472",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 6",
+  "track_id": "Track XLVI",
+  "track_name": "Brain Metabolomics (`KEGG`), Neurotransmitter Biosynthesis & Gut\u2013Brain Axes",
+  "title": "Purine / Adenosine Signaling (`ADA`, `ADK`, `NT5E`, `ADORA1`, `ADORA2A`, `HPRT1`, `ADSL`, `P2RX7`) & Cell-Danger Response Audit",
+  "panel_genes": [
+    "ADA",
+    "ADK",
+    "NT5E",
+    "ADORA1",
+    "ADORA2A",
+    "HPRT1",
+    "ADSL",
+    "P2RX7"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "PARTIAL_SUPPORT",
+  "status": "SUPPORTED",
+  "primary_p": 5.8309674417486345e-06,
+  "native_magma_acat_p": 5.2806647943270946e-12,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.75,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 8,
+      "n_donors": 42,
+      "cr2_age_beta": 0.12691682653803163,
+      "cr2_age_p": 1.3201655091544517e-12,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.10648608809047862,
+      "cr2_cortex_p": 0.024586089446331314,
+      "paired_donor_ctx_delta": -0.069866754012426,
+      "paired_donor_ctx_p": 0.1500846618430459
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 7,
+      "median_loeuf": 0.915,
+      "huber_irls_ld_enrichment_ratio": 0.8024525958542389,
+      "huber_irls_ld_z": -0.6152996503110186,
+      "huber_irls_ld_p": 0.5715049428527661,
+      "raw_loeuf_mw_p": 0.45014201296602135
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 2.8503214613994627e-05,
+      "pp_h3_p12_1e5": 1.6731394982574723e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0003
+      ],
+      "anderson_rubin_p": 5.8309674417486345e-06,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Seizure",
+      "overlap_n": 4,
+      "odds_ratio": 7.966949952785646,
+      "fisher_p": 0.007494008762158685
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 5,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 1,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 7.437458471618156e-06,
+  "enter_fmap_sha256": "869208aed8931937d6daf35c8f0ffd2808ec77fc17c40ae582aa736d08646e7a",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

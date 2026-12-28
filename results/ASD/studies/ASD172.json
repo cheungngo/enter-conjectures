@@ -1,0 +1,115 @@
+{
+  "study_id": "ASD172",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 3",
+  "track_id": "Track XVI",
+  "track_name": "4D Nucleome Fetal Cortical HiChIP, WGBS, Enhancer Loops & Structural Variants",
+  "title": "PsychENCODE Open Integrative Enhancer\u2013Gene Link & eQTL/isoQTL Atlas Cross-Validation for ASD",
+  "panel_genes": [
+    "MAPK3",
+    "C4A",
+    "CD40",
+    "SLC7A11",
+    "ODC1",
+    "NAMPT",
+    "OAS1",
+    "RTCB",
+    "VCP"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "PARTIAL_SUPPORT",
+  "status": "PARTIAL_SUPPORT",
+  "primary_p": 0.01749797931019922,
+  "native_magma_acat_p": 3.62420709045391e-42,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.5,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 8,
+      "n_donors": 42,
+      "cr2_age_beta": 0.009889414071289834,
+      "cr2_age_p": 0.17214169294511342,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.08855967440781158,
+      "cr2_cortex_p": 5.742373279820787e-05,
+      "paired_donor_ctx_delta": -0.06455550372971616,
+      "paired_donor_ctx_p": 0.01749797931019922
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 0.8888888888888888,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 9,
+      "median_loeuf": 0.677,
+      "huber_irls_ld_enrichment_ratio": 3.818574406869887,
+      "huber_irls_ld_z": 1.2011968693732864,
+      "huber_irls_ld_p": 0.26873310708538145,
+      "raw_loeuf_mw_p": 0.006630515266553524
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.004680306445689312,
+      "pp_h3_p12_1e5": 9.661940708212712e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0005,
+        0.0449
+      ],
+      "anderson_rubin_p": 9.060517726134775e-43,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Seizure",
+      "overlap_n": 3,
+      "odds_ratio": 3.9811231713072206,
+      "fisher_p": 0.06978140225562596
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 12,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 8,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.017965071160368808,
+  "enter_fmap_sha256": "ee748bd458f7825460ee5668a48173d1568ac7691acec0e6099ee53396b8de49",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "B",
+  "drift_audit_id": "DRIFT-136"
+}

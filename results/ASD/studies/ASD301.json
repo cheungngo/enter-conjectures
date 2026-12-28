@@ -1,0 +1,100 @@
+{
+  "study_id": "ASD301",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 4",
+  "track_id": "Track XXIX",
+  "track_name": "`ChEMBL 37` + `BindingDB 2026` Allosteric, Covalent & PROTAC `enter-mol` CNS Discovery",
+  "title": "Polypharmacology Network-Synergy vs. Off-Target Backfire (`cgr_enter`) for Dual-Target ASD Combinations",
+  "panel_genes": [
+    "HDAC2",
+    "CHRNA7",
+    "OXTR"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "PARTIAL_SUPPORT",
+  "status": "PARTIAL_SUPPORT",
+  "primary_p": 0.04570882125623054,
+  "native_magma_acat_p": 3.0808688933348094e-14,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 3,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.667,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 3,
+      "n_donors": 42,
+      "cr2_age_beta": -0.1284298528958065,
+      "cr2_age_p": 1.0251372559784375e-14,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.07043715330248301,
+      "cr2_cortex_p": 0.00029562360619918103,
+      "paired_donor_ctx_delta": -0.048184642121971724,
+      "paired_donor_ctx_p": 0.015673963360573757
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 3,
+      "median_loeuf": 1.064,
+      "huber_irls_ld_enrichment_ratio": 1.2172180307312939,
+      "huber_irls_ld_z": 0.3669208241357191,
+      "huber_irls_ld_p": 0.7488237749700746,
+      "raw_loeuf_mw_p": 0.4344963315440173
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": null,
+    "enter_spatial_layer_perm_p": 0.01,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Autism",
+      "overlap_n": 1,
+      "odds_ratio": 31.918088737201366,
+      "fisher_p": 0.04570882125623054
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 15,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 48,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.04645205412218551,
+  "enter_fmap_sha256": "06e3028fd4354720a54e25a1ac788e0e9a161c594533becbedb1383e833f708b",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "B",
+  "drift_audit_id": "DRIFT-136"
+}

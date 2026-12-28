@@ -1,0 +1,113 @@
+{
+  "study_id": "ASD078",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 2",
+  "track_id": "Track VII",
+  "track_name": "Sex-Differential Bioenergetics, XCI Escape, `ESR2` & Neurosteroids",
+  "title": "X-Linked Synaptic & Chromatin Genes (`NLGN3`, `NLGN4X`, `MECP2`, `DDX3X`, `KDM6A`, `FMR1`) Dosage Sensitivity",
+  "panel_genes": [
+    "AR",
+    "CYP19A1",
+    "ESR1",
+    "ESR2",
+    "SRD5A1",
+    "MAOA",
+    "MAOB"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "NULL_OR_FALSIFIED",
+  "status": "SUPPORTED",
+  "primary_p": 3.0130389049294805e-09,
+  "native_magma_acat_p": 1.8404094801720652e-23,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.5,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 7,
+      "n_donors": 42,
+      "cr2_age_beta": 0.07334505216796161,
+      "cr2_age_p": 3.0130389049294805e-09,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.12359628392746629,
+      "cr2_cortex_p": 0.0010881680298882787,
+      "paired_donor_ctx_delta": -0.11478931243202502,
+      "paired_donor_ctx_p": 0.0021197563986210563
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 4,
+      "median_loeuf": 0.8975,
+      "huber_irls_ld_enrichment_ratio": 0.6529410799585206,
+      "huber_irls_ld_z": -0.6774931602832558,
+      "huber_irls_ld_p": 0.5465873334110577,
+      "raw_loeuf_mw_p": 0.33655102991458086
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.00029111138870381635,
+      "pp_h3_p12_1e5": 8.643763932569067e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0029
+      ],
+      "anderson_rubin_p": 4.6010237004301695e-24,
+      "identification_strength": "bounded_under_valid_iv"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Autism",
+      "overlap_n": 1,
+      "odds_ratio": 10.637087599544937,
+      "fisher_p": 0.10343091970657259
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 2,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 6.383557001969238e-09,
+  "enter_fmap_sha256": "b101f33fe57dd8724c6a4fb22e3dd2ebabac1e468bd9ecb5d19ea755aa7b4c2e",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

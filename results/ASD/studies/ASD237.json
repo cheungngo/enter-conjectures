@@ -1,0 +1,118 @@
+{
+  "study_id": "ASD237",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 4",
+  "track_id": "Track XXIII",
+  "track_name": "`ENCODE` cCREs V3, `ENCORE` RBP eCLIP & `JASPAR 2024` Regulatory Grammar",
+  "title": "`ENCORE` Nonsense-Mediated Decay (`UPF1`/`SMG6`) & Premature Termination Codon Escape in ASD LoF Genes",
+  "panel_genes": [
+    "UPF1",
+    "SMG6",
+    "RBFOX1",
+    "RBFOX2",
+    "FMR1",
+    "SRRM4",
+    "MEF2C",
+    "TBR1"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 1.3224804239835861e-15,
+  "native_magma_acat_p": 9.16923627311898e-25,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 4,
+    "concordance_ratio": 0.8,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 8,
+      "n_donors": 42,
+      "cr2_age_beta": -0.11524839215258431,
+      "cr2_age_p": 2.939570328905914e-05,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.7440539652727214,
+      "cr2_cortex_p": 2.2935392995097886e-13,
+      "paired_donor_ctx_delta": 0.7546174905162395,
+      "paired_donor_ctx_p": 1.3224804239835861e-15
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 7,
+      "median_loeuf": 0.311,
+      "huber_irls_ld_enrichment_ratio": 4.650138662374235,
+      "huber_irls_ld_z": 1.5418494979885686,
+      "huber_irls_ld_p": 0.18374407202889018,
+      "raw_loeuf_mw_p": 0.00012887552664329148
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 2.9900107568950864,
+      "p_meta_stouffer": 0.0027896762279063245,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.0012931476396090163,
+      "pp_h3_p12_1e5": 8.70588383838795e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0001,
+        0.0128
+      ],
+      "anderson_rubin_p": 1.8338472548706414e-25,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Stereotypy",
+      "overlap_n": 3,
+      "odds_ratio": 35.92307692307692,
+      "fisher_p": 0.00023763451061585382
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 5,
+      "string_v12_ppi_degree_sum": 44,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 1,
+      "clingen_hi3_hits": 3,
+      "rcsb_pdb_structures": 16,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 2.3615721856849752e-14,
+  "enter_fmap_sha256": "6a93f42346667db27535a38c9d52b3b2f24c1bc7285ad63ae94a8c3ffdc31d3c",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

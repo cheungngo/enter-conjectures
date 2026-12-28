@@ -1,0 +1,122 @@
+{
+  "study_id": "ASD333",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 5",
+  "track_id": "Track XXXIII",
+  "track_name": "`MaveDB` DMS/MPRA Experimental Variant Maps vs. `AlphaMissense`",
+  "title": "`MaveDB` Deep Mutational Scanning (DMS) Empirical Calibration of `AlphaMissense` Across Neurodevelopmental & Signaling Proteins (`PTEN`, `CALM1`, `MAPK1`, `TP53`)",
+  "panel_genes": [
+    "PTEN",
+    "CALM1",
+    "MAPK1",
+    "TP53",
+    "SCN2A",
+    "SYNGAP1",
+    "MECP2",
+    "STXBP1",
+    "GRIN2B",
+    "SHANK3"
+  ],
+  "r1_status": "PARTIAL_LIVE_WITH_TYPED_BOT_MISS",
+  "r2_status": "PARTIAL_LIVE_WITH_TYPED_BOT_MISS",
+  "status": "SUPPORTED",
+  "primary_p": 1.3041648297584868e-08,
+  "native_magma_acat_p": 2.9133385005998243e-77,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [
+    "bot_MISS[MAVEDB_API_HTTPError]"
+  ],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 5,
+    "concordance_ratio": 1.0,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 10,
+      "n_donors": 42,
+      "cr2_age_beta": 0.049450446879031607,
+      "cr2_age_p": 0.004595126622735108,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.1472784782379722,
+      "cr2_cortex_p": 0.0029825574016314545,
+      "paired_donor_ctx_delta": 0.14175670510985036,
+      "paired_donor_ctx_p": 0.0008643252285499558
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 9,
+      "median_loeuf": 0.276,
+      "huber_irls_ld_enrichment_ratio": 10.361680934199056,
+      "huber_irls_ld_z": 3.229614252839336,
+      "huber_irls_ld_p": 0.014458412915304196,
+      "raw_loeuf_mw_p": 5.273976160700201e-06
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 3.789794626909282,
+      "p_meta_stouffer": 0.0001507718875982732,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.1196398971541465,
+      "pp_h3_p12_1e5": 0.0027421422389049817,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0134,
+        0.5761
+      ],
+      "anderson_rubin_p": 5.82667700119965e-78,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Delayed_speech",
+      "overlap_n": 8,
+      "odds_ratio": 57.55591572123177,
+      "fisher_p": 1.3041648297584868e-08
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 9,
+      "string_v12_ppi_degree_sum": 169,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 1,
+      "clingen_hi3_hits": 8,
+      "rcsb_pdb_structures": 68,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 2.4595296190856645e-08,
+  "enter_fmap_sha256": "2068d9f3c40ea03c66ae397dd365f4e0bfb4312d946916abe939b001064aca5c",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

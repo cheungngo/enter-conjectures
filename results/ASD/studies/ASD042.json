@@ -1,0 +1,114 @@
+{
+  "study_id": "ASD042",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 2",
+  "track_id": "Track III",
+  "track_name": "Bioenergetics, Mito-Translation, OXPHOS & Polyamine\u2013Hypusination",
+  "title": "Ferroptosis Defense (`GPX4`\u2013`SLC7A11`\u2013`FSP1/AIFM2`\u2013`GCH1`) vs. Iron Homeostasis (`FTH1`/`TFRC`) in ASD",
+  "panel_genes": [
+    "GPX4",
+    "SLC7A11",
+    "AIFM2",
+    "GCH1",
+    "FTH1",
+    "TFRC",
+    "NFE2L2",
+    "HMOX1"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "PARTIAL_SUPPORT",
+  "status": "SUPPORTED",
+  "primary_p": 3.095407311326169e-05,
+  "native_magma_acat_p": 9.217052246325059e-85,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.75,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 8,
+      "n_donors": 42,
+      "cr2_age_beta": 0.08835792562589573,
+      "cr2_age_p": 3.095407311326169e-05,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.1483920703707096,
+      "cr2_cortex_p": 0.002845335924275622,
+      "paired_donor_ctx_delta": -0.11839633996503436,
+      "paired_donor_ctx_p": 0.01411528625455059
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 8,
+      "median_loeuf": 0.871,
+      "huber_irls_ld_enrichment_ratio": 0.5885694437688067,
+      "huber_irls_ld_z": -1.6782495920058875,
+      "huber_irls_ld_p": 0.14394295096785334,
+      "raw_loeuf_mw_p": 0.3042606184491542
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.07875690575506035,
+      "pp_h3_p12_1e5": 0.00035776932839030656,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0085,
+        0.4609
+      ],
+      "anderson_rubin_p": 2.3042630615812646e-85,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Hypotonia",
+      "overlap_n": 3,
+      "odds_ratio": 5.196134282807732,
+      "fisher_p": 0.04175386877643578
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 1,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 1,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 3.74746647860311e-05,
+  "enter_fmap_sha256": "541431539b0ac39d20bdaf51731fb64450674b4161c5ca96099e54be19121d17",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

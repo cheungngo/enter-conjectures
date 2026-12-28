@@ -1,0 +1,115 @@
+{
+  "study_id": "ASD281",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 4",
+  "track_id": "Track XXVII",
+  "track_name": "Senescence, DNA Repair, `TPE-OLD`, Polyamines/NAD+ & Adult ASD Aging",
+  "title": "Cancer-ASD Dual-Risk Tumor Suppressor (`PTEN`, `TSC1`/`2`, `NF1`, `CHD8`, `ARID1B`) Pathway Divergence (`rOnc` Crossover)",
+  "panel_genes": [
+    "PTEN",
+    "TSC1",
+    "NF1",
+    "CHD8",
+    "ARID1B"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 1.5959953098287824e-05,
+  "native_magma_acat_p": 3.4110658192476606e-07,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 4,
+    "concordance_ratio": 0.8,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 5,
+      "n_donors": 42,
+      "cr2_age_beta": -0.06634497378378977,
+      "cr2_age_p": 0.0010283444530053215,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.04160485010545455,
+      "cr2_cortex_p": 0.29347157825709436,
+      "paired_donor_ctx_delta": -0.0761647380191014,
+      "paired_donor_ctx_p": 0.03159054174503511
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 5,
+      "median_loeuf": 0.227,
+      "huber_irls_ld_enrichment_ratio": 9.167596473734628,
+      "huber_irls_ld_z": 2.501608728235184,
+      "huber_irls_ld_p": 0.0666492864168615,
+      "raw_loeuf_mw_p": 0.0008197419139219711
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 5.395012102827261,
+      "p_meta_stouffer": 6.851893380455321e-08,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 5.261484035731131e-05,
+      "pp_h3_p12_1e5": 2.088594330719281e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0005
+      ],
+      "anderson_rubin_p": 0.03995650521179136,
+      "identification_strength": "bounded_under_valid_iv"
+    },
+    "enter_spatial_layer_perm_p": 0.01,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Intellectual_disability",
+      "overlap_n": 5,
+      "odds_ratio": null,
+      "fisher_p": 1.5959953098287824e-05
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 75,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 2,
+      "clingen_hi3_hits": 5,
+      "rcsb_pdb_structures": 21,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 1.975241720085127e-05,
+  "enter_fmap_sha256": "9902cd2339108cda32f9f8ae9f5ba5e97304f71ddeed45d0d17f3ba2aa24eee3",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

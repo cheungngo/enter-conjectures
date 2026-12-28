@@ -1,0 +1,120 @@
+{
+  "study_id": "ASD318",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 5",
+  "track_id": "Track XXXI",
+  "track_name": "`spatialLIBD` / `spatialDLPFC` Laminar Spatial Transcriptomics (L1\u2013L6 & WM)",
+  "title": "Spatially Variable Genes (SVGs) in Human DLPFC vs. `ClinGen` HI=3 / `EBI G2P` Neurodevelopmental Constraint",
+  "panel_genes": [
+    "SHANK3",
+    "SYNGAP1",
+    "SCN2A",
+    "TBR1",
+    "BCL11B",
+    "SATB2",
+    "CUX2",
+    "RORB",
+    "FEZF2",
+    "MBP"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 5.066323825168897e-18,
+  "native_magma_acat_p": 1.0490847425381894e-17,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.6,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 10,
+      "n_donors": 42,
+      "cr2_age_beta": 0.01567239766669362,
+      "cr2_age_p": 0.38212368022050036,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 1.0254594507915544,
+      "cr2_cortex_p": 5.730731191521997e-19,
+      "paired_donor_ctx_delta": 1.0129913049212376,
+      "paired_donor_ctx_p": 3.5813521918611545e-18
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 10,
+      "median_loeuf": 0.2515,
+      "huber_irls_ld_enrichment_ratio": 6.6168169275042334,
+      "huber_irls_ld_z": 2.0846300973497662,
+      "huber_irls_ld_p": 0.07060300675769389,
+      "raw_loeuf_mw_p": 1.5662045619974913e-06
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 1.8029358823812298,
+      "p_meta_stouffer": 0.07139828488296503,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.0007626700068690409,
+      "pp_h3_p12_1e5": 2.8893156043647014e-05,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0001,
+        0.0076
+      ],
+      "anderson_rubin_p": 5.066323825168897e-18,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Autism",
+      "overlap_n": 5,
+      "odds_ratio": 64.70934256055364,
+      "fisher_p": 2.0279642503997897e-07
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 6,
+      "string_v12_ppi_degree_sum": 96,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 2,
+      "clingen_hi3_hits": 6,
+      "rcsb_pdb_structures": 17,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 2.1109682604870407e-16,
+  "enter_fmap_sha256": "2fc891a7f96393ef79ee1aa742380b3edbb47dfcdef8d012ad26a288363302f8",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

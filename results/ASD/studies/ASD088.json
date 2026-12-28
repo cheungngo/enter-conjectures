@@ -1,0 +1,118 @@
+{
+  "study_id": "ASD088",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 2",
+  "track_id": "Track VIII",
+  "track_name": "Cross-Ancestry GWAS, Fine-Mapping, TWAS/Coloc/MR & Lifespan Genetics",
+  "title": "Splicing-TWAS (sTWAS) of ASD Using `GTEx v8 BA9 LeafCutter` (`QTD000180`) vs. Total-Expression TWAS",
+  "panel_genes": [
+    "C4A",
+    "CD40",
+    "MAPK3",
+    "SLC7A11",
+    "ODC1",
+    "NAMPT",
+    "CD38",
+    "ESR2",
+    "OAS1",
+    "CLDN5"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "PARTIAL_LIVE_WITH_TYPED_BOT_MISS",
+  "status": "PARTIAL_SUPPORT",
+  "primary_p": 0.011641829609662629,
+  "native_magma_acat_p": 2.4830497866622845e-45,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [
+    "bot_MISS[EBI_GWAS_V2_EMPTY_EFO_0003756_OUTCOME_BETA]"
+  ],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.5,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 10,
+      "n_donors": 42,
+      "cr2_age_beta": 0.022622637903600612,
+      "cr2_age_p": 0.06075860506285947,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.09879976691398067,
+      "cr2_cortex_p": 0.0010918625928254193,
+      "paired_donor_ctx_delta": -0.08204401523657354,
+      "paired_donor_ctx_p": 0.011641829609662629
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 10,
+      "median_loeuf": 0.83,
+      "huber_irls_ld_enrichment_ratio": 1.074595903359319,
+      "huber_irls_ld_z": 0.16884344970646392,
+      "huber_irls_ld_p": 0.8701014578618234,
+      "raw_loeuf_mw_p": 0.25445543437612866
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.000663747175583658,
+      "pp_h3_p12_1e5": 1.434229694360767e-05,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0001,
+        0.0066
+      ],
+      "anderson_rubin_p": 6.207624466655711e-46,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Macrocephaly",
+      "overlap_n": 1,
+      "odds_ratio": 4.239404352806415,
+      "fisher_p": 0.22831586036461243
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 12,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 8,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.012076586732015176,
+  "enter_fmap_sha256": "3ac258dc555f5fbe2ac6ef7cac9a4d814ad58437553ae7646aef913b1ea200dd",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "B",
+  "drift_audit_id": "DRIFT-136"
+}

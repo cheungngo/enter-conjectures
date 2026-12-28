@@ -1,0 +1,116 @@
+{
+  "study_id": "ASD026",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 2",
+  "track_id": "Track II",
+  "track_name": "Single-Cell, Spatial Cortex & Laminar Circuit Genomics",
+  "title": "Spatial Microglia\u2013Synapse Proximity & Phagocytic State in Human Cortex",
+  "panel_genes": [
+    "AIF1",
+    "TREM2",
+    "C1QA",
+    "C1QB",
+    "C1QC",
+    "CX3CR1"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "NULL_OR_FALSIFIED",
+  "status": "NULL_OR_FALSIFIED",
+  "primary_p": 0.051835137173938776,
+  "native_magma_acat_p": 0.0024006353940325686,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 1,
+    "concordance_ratio": 0.2,
+    "prior_sensitivity_pass": false
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 6,
+      "n_donors": 42,
+      "cr2_age_beta": 0.07436309080927275,
+      "cr2_age_p": 0.051835137173938776,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.04251509895581397,
+      "cr2_cortex_p": 0.6632687378969772,
+      "paired_donor_ctx_delta": -0.03078066151271669,
+      "paired_donor_ctx_p": 0.7296549973473607
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 6,
+      "median_loeuf": 1.296,
+      "huber_irls_ld_enrichment_ratio": 0.26744107616283824,
+      "huber_irls_ld_z": -7.645498238340787,
+      "huber_irls_ld_p": 0.0004897828867546198,
+      "raw_loeuf_mw_p": 0.9603605390518427
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 1.4857155756291447,
+      "p_meta_stouffer": 0.13735436900073764,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 1.7658249111843776e-05,
+      "pp_h3_p12_1e5": 8.831716266088618e-08,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0002
+      ],
+      "anderson_rubin_p": 0.18092659292104235,
+      "identification_strength": "bounded_under_valid_iv"
+    },
+    "enter_spatial_layer_perm_p": 0.01,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Stereotypy",
+      "overlap_n": 1,
+      "odds_ratio": 11.898089171974522,
+      "fisher_p": 0.09545281563051526
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.052571133036449065,
+  "enter_fmap_sha256": "207f0d6ca22db26bf36b96e629648519eae5491a5f18c18caa3e66c1322e999a",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "D",
+  "drift_audit_id": "DRIFT-136"
+}

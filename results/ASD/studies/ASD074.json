@@ -1,0 +1,107 @@
+{
+  "study_id": "ASD074",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 2",
+  "track_id": "Track VII",
+  "track_name": "Sex-Differential Bioenergetics, XCI Escape, `ESR2` & Neurosteroids",
+  "title": "Estrogen Receptor $\\beta$ (`ESR2`) vs. $\\alpha$ (`ESR1`) & `GPER1` Bioenergetic Regulation in Developing Cortex",
+  "panel_genes": [
+    "KDM6A",
+    "KDM5C",
+    "DDX3X",
+    "EIF1AX",
+    "ZFX",
+    "XIST",
+    "USP9X",
+    "SMC1A",
+    "RPS4X",
+    "FMR1",
+    "MECP2",
+    "NLGN3",
+    "NLGN4X"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 2.0435410370785697e-08,
+  "native_magma_acat_p": 5.121330523727685e-21,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 3,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 1.0,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 13,
+      "n_donors": 42,
+      "cr2_age_beta": -0.0735334206295175,
+      "cr2_age_p": 6.274159297756343e-05,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.09430105126806326,
+      "cr2_cortex_p": 0.0007671245161310946,
+      "paired_donor_ctx_delta": -0.08946325201103508,
+      "paired_donor_ctx_p": 4.615691883787522e-06
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": null,
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 9.5214915370039,
+      "p_meta_stouffer": 1.707110174576038e-21,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": null,
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Autism",
+      "overlap_n": 6,
+      "odds_ratio": 55.651785714285715,
+      "fisher_p": 2.0435410370785697e-08
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 3,
+      "string_v12_ppi_degree_sum": 99,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 8,
+      "rcsb_pdb_structures": 24,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 3.674754729247197e-08,
+  "enter_fmap_sha256": "a8b2293eef2943749a46422f0f629eeb99e9645040c41b1fd44a909aec260430",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

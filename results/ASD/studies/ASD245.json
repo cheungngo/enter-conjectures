@@ -1,0 +1,113 @@
+{
+  "study_id": "ASD245",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 4",
+  "track_id": "Track XXIV",
+  "track_name": "`ClinGen` HI/TS Mirror Syndromes & Dosage-Sensitive Epistasis",
+  "title": "22q11.2 Deletion/Duplication (`TBX1`, `DGCR8`, `COMT`, `SEPTIN5`) Mitochondrial & miRNA-Biogenesis Convergence",
+  "panel_genes": [
+    "TBX1",
+    "DGCR8",
+    "COMT",
+    "SEPTIN5",
+    "MRPL40",
+    "SLC25A1",
+    "TXNRD2"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 0.0006607897557043919,
+  "native_magma_acat_p": 1.832922702504902e-12,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.75,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 6,
+      "n_donors": 42,
+      "cr2_age_beta": -0.03708507700768136,
+      "cr2_age_p": 0.0007628409186378895,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.11466525397477381,
+      "cr2_cortex_p": 0.0010575924495970974,
+      "paired_donor_ctx_delta": -0.1039254422093518,
+      "paired_donor_ctx_p": 0.005075309592774124
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 0.8571428571428571,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 7,
+      "median_loeuf": 1.034,
+      "huber_irls_ld_enrichment_ratio": 1.0961000725857282,
+      "huber_irls_ld_z": 0.12429452185072451,
+      "huber_irls_ld_p": 0.9051387655650068,
+      "raw_loeuf_mw_p": 0.26363783049240336
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.00010360993248833468,
+      "pp_h3_p12_1e5": 6.561647857616454e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.001
+      ],
+      "anderson_rubin_p": 4.582702434968837e-13,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Constipation",
+      "overlap_n": 3,
+      "odds_ratio": 26.749517374517374,
+      "fisher_p": 0.0006607897557043919
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.0007198145486975947,
+  "enter_fmap_sha256": "79d8db0e018a3f0ccbace8517dca6a7f2429159fff7441573ca0570d6ecd3a18",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

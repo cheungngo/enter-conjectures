@@ -1,7 +1,7 @@
 # GENE Dossier: EIF5A
 
 - **Canonical ID:** `GENE:EIF5A`
-- **Studies:** 40 | **Suites:** 21
+- **Studies:** 41 | **Suites:** 22
 
 ## Linked Atomic Claims
 - `CLM-083FvD-000` (`083FvD` / `083F`): REPORTS_PRIMARY_FINDING `{'summary': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq) — Live 083F v2.0 empirical execution (4 datasets, 1 bot_MISS witnesses)', 'title': 'Polyamine Metabolism, Hypusination (DHPS/DOHH/EIF5A) & Senescence Translational Dysregulation (GSE227766 RNA/Ribo-seq)'}`
@@ -12,6 +12,8 @@
 - `CLM-109FvO-001` (`109FvO` / `109F`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '109FvO', 'summary': 'REPLICATED_DIRECTIONAL_ASSOCIATION: EIF5A/DOHH Hypusination-PDCD1 Coupling & CGR-v2 MITOCARTA_OXPHOS Backfire Screen'}`
 - `CLM-111CvG-000` (`111CvG` / `111C`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite 111C-R2 (111CvG, 11/11 enter-genomics): SUPPORTED_REPLICATED [upgrades=0]', 'title': 'Polyamine–eIF5A Hypusination (DHPS/EIF5A) & Synaptic Translation Coupling'}`
 - `CLM-111CvG-001` (`111CvG` / `111C`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '111CvG', 'summary': 'Suite 111C-R2 (111CvG, 11/11 enter-genomics): SUPPORTED_REPLICATED [upgrades=0]'}`
+- `CLM-ASD034-000` (`ASD034` / `ASD`): REPORTS_PRIMARY_FINDING `{'summary': 'Polyamine–Hypusination Axis (`ODC1`–`SRM`–`SMS`–`DHPS`–`DOHH`–`EIF5A`) in Developing Cortex (Wave 2, Bioenergetics, Mito-Translation, OXPHOS & Polyamine–Hypusination; p=1.19e-10, q_BH500=3.28e-10; native enter-genomics R3)', 'title': 'Polyamine–Hypusination Axis (`ODC1`–`SRM`–`SMS`–`DHPS`–`DOHH`–`EIF5A`) in Developing Cortex'}`
+- `CLM-ASD034-001` (`ASD034` / `ASD`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'ASD034', 'summary': 'Polyamine–Hypusination Axis (`ODC1`–`SRM`–`SMS`–`DHPS`–`DOHH`–`EIF5A`) in Developing Cortex (Wave 2, Bioenergetics, Mito-Translation, OXPHOS & Polyamine–Hypusination; p=1.19e-10, q_BH500=3.28e-10; native enter-genomics R'}`
 - `CLM-CONN01BvC-000` (`CONN01BvC` / `CONN01B`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN01B (CONN01BvC, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=0)', 'title': 'Dissecting the MITOCARTA_OXPHOS Translational Backfire Threshold (EIF5A vs DOHH KO Sub-Complexes)'}`
 - `CLM-CONN01BvC-001` (`CONN01BvC` / `CONN01B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01BvC', 'summary': 'Suite CONN01B (CONN01BvC, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=0)'}`
 - `CLM-CONN01BvJ-000` (`CONN01BvJ` / `CONN01B`): REPORTS_PRIMARY_FINDING `{'summary': 'Live GSE155468 human aorta scRNA-seq (48,128 QC cells, 11 donors) closes bot_MISS[ORAI1_NOT_IN_AORTA_CACHE] (CCDC71L-ORAI1 cell-type-adj rho=+0.329, macrophage rho=+0.682) + 10,000-perm GSE132007/GSE132008 OXPHOS collapse (p=2.14e-19, DOHH>EIF5A, TCA_Cycle up)', 'title': 'Live Human Aorta scRNA-seq Closure (GSE155468, 11 Donors) of bot_MISS[ORAI1_NOT_IN_AORTA_CACHE] & 10,000-Permutation OXPHOS Robustness Upgra'}`
@@ -22,5 +24,3 @@
 - `CLM-CONN02vF-001` (`CONN02vF` / `CONN02`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN02vF', 'summary': 'Suite CONN02 (CONN02vF, SRL/ATP2A2 Dyad): REFUTED (bot_MISS=8)'}`
 - `CLM-CONN10vA-000` (`CONN10vA` / `CONN10`): REPORTS_PRIMARY_FINDING `{'summary': 'REPLICATED_MITOTIC_CONTROLLED: 54-tissue GTEx regression with MKI67+TOP2A mitotic firewall separates intrinsic SIRT5-EIF5A coupling from proliferative PDCD1 confounding.', 'title': 'SIRT5-EIF5A-PDCD1-FOXRED2 Cross-Tissue Coupling Under CONN-00087 Mitotic Control'}`
 - `CLM-CONN10vA-001` (`CONN10vA` / `CONN10`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN10vA', 'summary': 'REPLICATED_MITOTIC_CONTROLLED: 54-tissue GTEx regression with MKI67+TOP2A mitotic firewall separates intrinsic SIRT5-EIF5A coupling from proliferative PDCD1 confounding.'}`
-- `CLM-CONN10vG-000` (`CONN10vG` / `CONN10`): REPORTS_PRIMARY_FINDING `{'summary': 'SERIES_COMPLETE: CONN10 resolves TENS-0012/0024/0028 and delivers True-PS FAERS + 1000G LD + mitotic-controlled adjudication of the SIRT5-EIF5A-PDCD1 axis.', 'title': 'CONN10 Integrated Polyamine-SIRT5-ICI Ledger & TENS-0012/0024/0028 Resolution'}`
-- `CLM-CONN10vG-001` (`CONN10vG` / `CONN10`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN10vG', 'summary': 'SERIES_COMPLETE: CONN10 resolves TENS-0012/0024/0028 and delivers True-PS FAERS + 1000G LD + mitotic-controlled adjudication of the SIRT5-EIF5A-PDCD1 axis.'}`

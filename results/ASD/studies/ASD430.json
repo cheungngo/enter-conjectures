@@ -1,0 +1,101 @@
+{
+  "study_id": "ASD430",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 6",
+  "track_id": "Track XLII",
+  "track_name": "Brain DNA Methylation (`WGBS` / `mCH`), Epigenetic Clocks & Genomic Imprinting",
+  "title": "X-Chromosome Inactivation (`XCI` Escapees vs. Subject Genes: `DDX3X`, `KDM5C`, `KDM6A`, `MECP2`, `NLGN4X`, `FMR1`) & ASD Sex Ratio",
+  "panel_genes": [
+    "DDX3X",
+    "KDM5C",
+    "KDM6A",
+    "MECP2",
+    "NLGN4X",
+    "FMR1",
+    "USP9X"
+  ],
+  "r1_status": "PARTIAL_SUPPORT",
+  "r2_status": "PARTIAL_SUPPORT",
+  "status": "SUPPORTED",
+  "primary_p": 1.9184296338069497e-07,
+  "native_magma_acat_p": 5.765919377072553e-21,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 3,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 1.0,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 7,
+      "n_donors": 42,
+      "cr2_age_beta": -0.05816222774796989,
+      "cr2_age_p": 0.0012089270178386412,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.07877715763683905,
+      "cr2_cortex_p": 0.04012198316672564,
+      "paired_donor_ctx_delta": -0.06740066868258297,
+      "paired_donor_ctx_p": 0.014125544351877675
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": null,
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 9.509165935331959,
+      "p_meta_stouffer": 1.92197312569087e-21,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": null,
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Intellectual_disability",
+      "overlap_n": 7,
+      "odds_ratio": null,
+      "fisher_p": 1.9184296338069497e-07
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 3,
+      "string_v12_ppi_degree_sum": 82,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 6,
+      "rcsb_pdb_structures": 23,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 2.942376738967714e-07,
+  "enter_fmap_sha256": "7e1f986eeec1cf8bc692632dbfef58a6d0c011c8138071f849e50df8a59d8f58",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

@@ -1,0 +1,113 @@
+{
+  "study_id": "ASD132",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 3",
+  "track_id": "Track XII",
+  "track_name": "`SynGO v1.3` Ultra-Resolution Synaptic Sub-Compartment & Nanocolumn Genomics",
+  "title": "Synaptic Mitochondria (`MIRO1`/`RHOT1`, `TRAK1/2`, `SNPH` Syntaphilin) Anchoring vs. Bioenergetic Demand",
+  "panel_genes": [
+    "RHOT1",
+    "TRAK1",
+    "SNPH",
+    "NDUFS1",
+    "COX4I1",
+    "ATP5F1A",
+    "STXBP1"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 2.0368808832559698e-13,
+  "native_magma_acat_p": 1.0821481415587887e-80,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.75,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 6,
+      "n_donors": 42,
+      "cr2_age_beta": 0.11164956321393779,
+      "cr2_age_p": 2.0368808832559698e-13,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.08251146955705328,
+      "cr2_cortex_p": 0.04036795638884982,
+      "paired_donor_ctx_delta": 0.10942501249464127,
+      "paired_donor_ctx_p": 0.001700019317097145
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 0.8571428571428571,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 7,
+      "median_loeuf": 0.576,
+      "huber_irls_ld_enrichment_ratio": 3.0267632464159564,
+      "huber_irls_ld_z": 1.0313853314252268,
+      "huber_irls_ld_p": 0.34963841747967195,
+      "raw_loeuf_mw_p": 0.011120839038700758
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.045612822775952966,
+      "pp_h3_p12_1e5": 0.0012030773121826167,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0048,
+        0.3234
+      ],
+      "anderson_rubin_p": 2.7053703538969716e-81,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Hypotonia",
+      "overlap_n": 5,
+      "odds_ratio": 21.67642566191446,
+      "fisher_p": 0.0002087118267869186
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 13,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 1,
+      "rcsb_pdb_structures": 1,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 1.119165320470313e-12,
+  "enter_fmap_sha256": "7a8d1cfa8f0c740d1887cfa5f5587a94cac38d82a9f42d039e86d72ba0ad082a",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

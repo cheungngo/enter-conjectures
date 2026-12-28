@@ -1,11 +1,11 @@
-# BRIDGE-014: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for LAG3
+# BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene LAG3 converges across 4 suites (10 studies)
 
-- **Source Connection:** `CONN-00652` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.56` | **Priority Score:** `78.95`
+- **Source Connection:** `CONN-00034` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.56` | **Priority Score:** `75.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:LAG3 across 4 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:LAG3 across 4 suites.
 
 ## Supporting Studies
 - `108IvN` (108I)

@@ -1,0 +1,121 @@
+{
+  "study_id": "ASD376",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 5",
+  "track_id": "Track XXXVII",
+  "track_name": "`CTD` Prenatal Exposome & Gene\u2013Environment (`G\u00d7E`) Toxicogenomics",
+  "title": "Organophosphate Pesticides (`Chlorpyrifos`) & Cholinergic (`ACHE`/`CHRNA7`) Developmental Toxicity (`CTD` \u00d7 `BrainSpan`)",
+  "panel_genes": [
+    "ACHE",
+    "CHRNA7",
+    "HDAC2",
+    "HDAC4",
+    "CHD8",
+    "KMT2A",
+    "MTOR",
+    "PTEN",
+    "CYP1A1"
+  ],
+  "r1_status": "PARTIAL_LIVE_WITH_TYPED_BOT_MISS",
+  "r2_status": "PARTIAL_LIVE_WITH_TYPED_BOT_MISS",
+  "status": "SUPPORTED",
+  "primary_p": 1.1760264933283513e-12,
+  "native_magma_acat_p": 1.8603608378440827e-32,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [
+    "bot_MISS[CTD_BATCH_API_HTML]"
+  ],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 4,
+    "concordance_ratio": 0.8,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 8,
+      "n_donors": 42,
+      "cr2_age_beta": -0.05368730806246508,
+      "cr2_age_p": 1.4771058694869734e-05,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.06608847727762285,
+      "cr2_cortex_p": 0.018680957000504123,
+      "paired_donor_ctx_delta": -0.07484975748374208,
+      "paired_donor_ctx_p": 0.0018519654876578812
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 0.8888888888888888,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 9,
+      "median_loeuf": 0.367,
+      "huber_irls_ld_enrichment_ratio": 10.177574047249932,
+      "huber_irls_ld_z": 2.3771931462767415,
+      "huber_irls_ld_p": 0.05497722562473932,
+      "raw_loeuf_mw_p": 0.002229754826172598
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 11.996180944669442,
+      "p_meta_stouffer": 3.720721675688166e-33,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.00013986498536168625,
+      "pp_h3_p12_1e5": 1.91232841870438e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0014
+      ],
+      "anderson_rubin_p": 1.1760264933283513e-12,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": 0.01,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Autism",
+      "overlap_n": 5,
+      "odds_ratio": 80.89100346020761,
+      "fisher_p": 1.026986207072077e-07
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 1,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 100,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 3,
+      "clingen_hi3_hits": 3,
+      "rcsb_pdb_structures": 195,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 5.444567098742367e-12,
+  "enter_fmap_sha256": "6d5e27800a946a411601ddf016778ef20f3b35d37005e4fcbf1a0fcb33443f2d",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

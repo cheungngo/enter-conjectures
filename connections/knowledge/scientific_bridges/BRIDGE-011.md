@@ -1,23 +1,22 @@
-# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene LAG3 converges across 4 suites (10 studies)
+# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene TARDBP converges across 4 suites (9 studies)
 
-- **Source Connection:** `CONN-00034` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.56` | **Priority Score:** `75.25`
+- **Source Connection:** `CONN-00060` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.75` | **Priority Score:** `70.75`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:LAG3 across 4 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:TARDBP across 4 suites.
 
 ## Supporting Studies
-- `108IvN` (108I)
-- `ATLAS_V9` (UNKNOWN)
-- `jnpjPONCO037` (jnpjPONCO)
-- `jnpjPONCO113` (jnpjPONCO)
-- `jnpjPONCO216` (jnpjPONCO)
-- `jnpjPONCO245` (jnpjPONCO)
-- `jnpjPONCO247` (jnpjPONCO)
-- `jnpjPONCO249` (jnpjPONCO)
-- `jnpjPONCO402` (jnpjPONCO)
-- `rOnc085` (rOnc)
+- `ASD197` (ASD)
+- `jMolPSY235` (jMolPSY)
+- `jMolPSY250` (jMolPSY)
+- `jMolPSY307` (jMolPSY)
+- `jMolPSY334` (jMolPSY)
+- `jnpjPONCO017` (jnpjPONCO)
+- `jnpjPONCO108` (jnpjPONCO)
+- `jnpjPONCO159` (jnpjPONCO)
+- `rHMed149` (rHMed)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

@@ -1,0 +1,115 @@
+{
+  "study_id": "ASD064",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 2",
+  "track_id": "Track VI",
+  "track_name": "Neuroimmune, Complement, `OAS\u2013RNase L\u2013RTCB`, Checkpoints & NVU Barrier",
+  "title": "Immune Checkpoints (`PDCD1`/`CD274`/`CTLA4`/`IL7R`/`B2M`) in ASD CNS vs. Peripheral Blood Firewall",
+  "panel_genes": [
+    "OAS1",
+    "OAS2",
+    "OAS3",
+    "RNASEL",
+    "RTCB",
+    "IFNAR1",
+    "STAT1",
+    "ISG20",
+    "MX1"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "NULL_OR_FALSIFIED",
+  "status": "SUPPORTED",
+  "primary_p": 4.087311293773161e-11,
+  "native_magma_acat_p": 8.086898510371615e-20,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.5,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 8,
+      "n_donors": 42,
+      "cr2_age_beta": 0.1268831933358887,
+      "cr2_age_p": 4.087311293773161e-11,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.11046501269684321,
+      "cr2_cortex_p": 0.00024356678758839128,
+      "paired_donor_ctx_delta": -0.11093825051261075,
+      "paired_donor_ctx_p": 0.0003013453688200358
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 0.8888888888888888,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 9,
+      "median_loeuf": 1.08,
+      "huber_irls_ld_enrichment_ratio": 1.871032082192471,
+      "huber_irls_ld_z": 0.5746885370838277,
+      "huber_irls_ld_p": 0.5812955404574995,
+      "raw_loeuf_mw_p": 0.5132623372657042
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.00011536830219174271,
+      "pp_h3_p12_1e5": 9.995466212530627e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0012
+      ],
+      "anderson_rubin_p": 2.0217246285929163e-20,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Abnormal_heart_morphology",
+      "overlap_n": 1,
+      "odds_ratio": 1.2855020796197267,
+      "fisher_p": 0.5663236537975916
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 1.1951202613371817e-10,
+  "enter_fmap_sha256": "ba5275a6eb08e5ff6c9349a9dc799176f03b02c22a453efb3d88003b49126280",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

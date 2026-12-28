@@ -1,0 +1,120 @@
+{
+  "study_id": "ASD367",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 5",
+  "track_id": "Track XXXVI",
+  "track_name": "`HPO` Deep-Phenotype Comorbidity Graphs & Sub-Phenotype Deconvolution",
+  "title": "Sleep Disturbance (`HP:0002360`) & Circadian Comorbidity Sub-Network in `HPO` ASD Genes",
+  "panel_genes": [
+    "MTNR1A",
+    "CLOCK",
+    "SCN2A",
+    "STXBP1",
+    "CHD8",
+    "PTEN",
+    "SYNGAP1",
+    "SHANK3",
+    "FOXP1",
+    "DYRK1A"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 2.6008163744363606e-09,
+  "native_magma_acat_p": 2.7286194038143066e-39,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 5,
+    "concordance_ratio": 1.0,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 10,
+      "n_donors": 42,
+      "cr2_age_beta": 0.03165903447376071,
+      "cr2_age_p": 0.044013242888067086,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.0909490756084248,
+      "cr2_cortex_p": 0.05973582550021593,
+      "paired_donor_ctx_delta": 0.08866721630273831,
+      "paired_donor_ctx_p": 0.042269565999171775
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 10,
+      "median_loeuf": 0.2255,
+      "huber_irls_ld_enrichment_ratio": 9.105343804672962,
+      "huber_irls_ld_z": 2.999119735056987,
+      "huber_irls_ld_p": 0.01709343413308496,
+      "raw_loeuf_mw_p": 0.00010018076398036158
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 5.2043391139215744,
+      "p_meta_stouffer": 1.9468820681270046e-07,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.4360767252103263,
+      "pp_h3_p12_1e5": 0.0008906555276962017,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0718,
+        0.8855
+      ],
+      "anderson_rubin_p": 5.457238807628613e-40,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Autism",
+      "overlap_n": 6,
+      "odds_ratio": 97.40625,
+      "fisher_p": 2.6008163744363606e-09
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 6,
+      "string_v12_ppi_degree_sum": 157,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 3,
+      "clingen_hi3_hits": 8,
+      "rcsb_pdb_structures": 116,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 5.557299945376839e-09,
+  "enter_fmap_sha256": "e2cd4d715a75277a1f5d886dbc8833a9f94e53b27e08e5b204d7c553ce8b678f",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

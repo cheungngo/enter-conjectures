@@ -1,0 +1,111 @@
+{
+  "study_id": "ASD059",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 2",
+  "track_id": "Track V",
+  "track_name": "Nuclear Pore/Lamina, `TPE_OLD`, DNA Repair & Senescence/Quiescence",
+  "title": "Hypoxia-Sensing `VHL`\u2013`LIMD1`\u2013`HIF1A` Axis in Developing Cortical Vasculature & ASD",
+  "panel_genes": [
+    "NUP93",
+    "NUP153",
+    "NUP205",
+    "LMNB1",
+    "LMNA"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 0.0027156813830743493,
+  "native_magma_acat_p": 1.4210854715202004e-14,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.5,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 5,
+      "n_donors": 42,
+      "cr2_age_beta": -0.24819287042714483,
+      "cr2_age_p": 3.57544198387215e-15,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.2977913029446051,
+      "cr2_cortex_p": 5.011430756957306e-08,
+      "paired_donor_ctx_delta": -0.2427174599568608,
+      "paired_donor_ctx_p": 2.4034321568845324e-10
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 5,
+      "median_loeuf": 0.412,
+      "huber_irls_ld_enrichment_ratio": 1.8605861121778784,
+      "huber_irls_ld_z": 1.652803189654587,
+      "huber_irls_ld_p": 0.17359887693604834,
+      "raw_loeuf_mw_p": 0.002152898013543745
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 3.899794125787585e-05,
+      "pp_h3_p12_1e5": 1.990894909077653e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0004
+      ],
+      "anderson_rubin_p": 0.0027156813830743493,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Abnormal_heart_morphology",
+      "overlap_n": 2,
+      "odds_ratio": 6.862068965517241,
+      "fisher_p": 0.06551153000172825
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 1,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.0028951827111666833,
+  "enter_fmap_sha256": "56a6f38758c6ece1e36e4b8ae1e0b61eb12ad74fc9365edd559cb150c239215b",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

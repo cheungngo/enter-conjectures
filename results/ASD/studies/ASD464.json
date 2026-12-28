@@ -1,0 +1,114 @@
+{
+  "study_id": "ASD464",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 6",
+  "track_id": "Track XLV",
+  "track_name": "Neuro-Immune Microglial States (`GSE135437`), Cytokine Axes & Autoimmune Pleiotropy",
+  "title": "T-Cell / Meningeal Lymphatic Cytokine-Modulation Genes (`IFNG`, `IL4`, `IL10`, `TGFB1`, `FOXP3`, `CCR7`, `VEGFC`, `LYVE1`) & Social-Behavior Orthologs (`IMPC R25`)",
+  "panel_genes": [
+    "IFNG",
+    "IL4",
+    "IL10",
+    "TGFB1",
+    "FOXP3",
+    "CCR7",
+    "VEGFC",
+    "LYVE1"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "NULL_OR_FALSIFIED",
+  "status": "PARTIAL_SUPPORT",
+  "primary_p": 0.007494008762158685,
+  "native_magma_acat_p": 4.125737005444539e-34,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.5,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 8,
+      "n_donors": 42,
+      "cr2_age_beta": 0.0006906688260627637,
+      "cr2_age_p": 0.9456893125211467,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.028903701659140642,
+      "cr2_cortex_p": 0.1919909495597367,
+      "paired_donor_ctx_delta": -0.025375761488233655,
+      "paired_donor_ctx_p": 0.18845552576640007
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 7,
+      "median_loeuf": 0.711,
+      "huber_irls_ld_enrichment_ratio": 0.8813738521924102,
+      "huber_irls_ld_z": -0.37077830490353925,
+      "huber_irls_ld_p": 0.729526372210721,
+      "raw_loeuf_mw_p": 0.11788795055840451
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.0004143507357192813,
+      "pp_h3_p12_1e5": 2.806637466202637e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0041
+      ],
+      "anderson_rubin_p": 1.0314342513611347e-34,
+      "identification_strength": "bounded_under_valid_iv"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Seizure",
+      "overlap_n": 4,
+      "odds_ratio": 7.966949952785646,
+      "fisher_p": 0.007494008762158685
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.007838921299329168,
+  "enter_fmap_sha256": "fe34c72d967b38d5701099e6db009fd3e01a700980a505f934ba1e36c5372f40",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "B",
+  "drift_audit_id": "DRIFT-136"
+}

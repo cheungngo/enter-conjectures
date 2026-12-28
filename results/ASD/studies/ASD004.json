@@ -1,0 +1,100 @@
+{
+  "study_id": "ASD004",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 1",
+  "track_id": "Track 0 (Wave 1)",
+  "track_name": "Wave 1",
+  "title": "Unexplored LINK-19 Triad Audit (HYP-EC-0046/0041/0048): SLC7A11 x CD40 x NDUFS1",
+  "panel_genes": [
+    "SLC7A11",
+    "CD40",
+    "NDUFS1"
+  ],
+  "r1_status": "LIVE_COMPLETED",
+  "r2_status": "NULL_OR_FALSIFIED",
+  "status": "NULL_OR_FALSIFIED",
+  "primary_p": 0.21300709472362095,
+  "native_magma_acat_p": 1.518571722258777e-07,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 3,
+    "modalities_sig_p05": 1,
+    "concordance_ratio": 0.333,
+    "prior_sensitivity_pass": false
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 3,
+      "n_donors": 42,
+      "cr2_age_beta": 0.10869848133845372,
+      "cr2_age_p": 5.061907209559092e-08,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.11903338773705248,
+      "cr2_cortex_p": 0.008652761197869948,
+      "paired_donor_ctx_delta": -0.11710000855490961,
+      "paired_donor_ctx_p": 0.006347951375024436
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 3,
+      "median_loeuf": 0.836,
+      "huber_irls_ld_enrichment_ratio": 0.5727760664602675,
+      "huber_irls_ld_z": -1.2555721661980583,
+      "huber_irls_ld_p": 0.3356711992475294,
+      "raw_loeuf_mw_p": 0.18091082943729392
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": null,
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Microcephaly",
+      "overlap_n": 1,
+      "odds_ratio": 6.019217570350034,
+      "fisher_p": 0.21300709472362095
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.2138625449032339,
+  "enter_fmap_sha256": "4ce02cb3c3bc04b103d7bcd3f732fe6b7332e03628ac5b1ff5266052dc953a47",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "D",
+  "drift_audit_id": "DRIFT-136"
+}

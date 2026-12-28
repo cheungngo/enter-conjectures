@@ -1,0 +1,118 @@
+{
+  "study_id": "ASD293",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 4",
+  "track_id": "Track XXIX",
+  "track_name": "`ChEMBL 37` + `BindingDB 2026` Allosteric, Covalent & PROTAC `enter-mol` CNS Discovery",
+  "title": "`ChEMBL 37` + `BindingDB 2026` Positive Allosteric Modulator (PAM) Atlas for `GABRA5`, `GABRA2/3`, `CHRNA7` & `GRIN2A`",
+  "panel_genes": [
+    "GABRA5",
+    "CHRNA7",
+    "GRIN2A",
+    "GABRA2",
+    "DYRK1A",
+    "GSK3B",
+    "MTOR",
+    "HDAC2"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 1.1691037834742864e-06,
+  "native_magma_acat_p": 2.6420532428517163e-12,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 6,
+    "modalities_sig_p05": 5,
+    "concordance_ratio": 0.833,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 8,
+      "n_donors": 42,
+      "cr2_age_beta": 0.016623233885007666,
+      "cr2_age_p": 0.2828533089974413,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.22987215908090763,
+      "cr2_cortex_p": 1.2131398327974532e-05,
+      "paired_donor_ctx_delta": 0.2628275092901127,
+      "paired_donor_ctx_p": 1.1691037834742864e-06
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 8,
+      "median_loeuf": 0.4285,
+      "huber_irls_ld_enrichment_ratio": 5.902289077777656,
+      "huber_irls_ld_z": 1.800759929946164,
+      "huber_irls_ld_p": 0.11475443346192667,
+      "raw_loeuf_mw_p": 0.0004357912881434744
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 3.0988868441236446,
+      "p_meta_stouffer": 0.0019424919457364668,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.00013344713995861485,
+      "pp_h3_p12_1e5": 1.4547371224707263e-06,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0013
+      ],
+      "anderson_rubin_p": 4.403200299533572e-13,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Autism",
+      "overlap_n": 4,
+      "odds_ratio": 64.48965517241379,
+      "fisher_p": 3.74437946761077e-06
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 3,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 80,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 1,
+      "clingen_hi3_hits": 2,
+      "rcsb_pdb_structures": 359,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 1.6147842313180751e-06,
+  "enter_fmap_sha256": "f1a77bee52ebcfb8369b2babe502a8634755edbd34d33a9dd032801d0e700d5f",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

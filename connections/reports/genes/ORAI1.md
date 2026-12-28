@@ -1,9 +1,13 @@
 # GENE Dossier: ORAI1
 
 - **Canonical ID:** `GENE:ORAI1`
-- **Studies:** 68 | **Suites:** 22
+- **Studies:** 70 | **Suites:** 23
 
 ## Linked Atomic Claims
+- `CLM-ASD043-000` (`ASD043` / `ASD`): REPORTS_PRIMARY_FINDING `{'summary': 'Store-Operated Calcium Entry (`STIM1`/`STIM2`/`ORAI1`/`2`/`3`) Developmental Stoichiometry (Wave 2, Excitotoxicity, ER–$\\text{Ca}^{2+}$, ERAD & Synaptic Proteostasis; p=7.29e-12, q_BH500=2.70e-11; native enter-genomics R3)', 'title': 'Store-Operated Calcium Entry (`STIM1`/`STIM2`/`ORAI1`/`2`/`3`) Developmental Stoichiometry'}`
+- `CLM-ASD043-001` (`ASD043` / `ASD`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'ASD043', 'summary': 'Store-Operated Calcium Entry (`STIM1`/`STIM2`/`ORAI1`/`2`/`3`) Developmental Stoichiometry (Wave 2, Excitotoxicity, ER–$\\text{Ca}^{2+}$, ERAD & Synaptic Proteostasis; p=7.29e-12, q_BH500=2.70e-11; native enter-genomics R'}`
+- `CLM-ASD279-000` (`ASD279` / `ASD`): REPORTS_PRIMARY_FINDING `{'summary': '`SRL` / Sarcoplasmic-Endoplasmic Reticulum `Ca2+` (`ATP2A2`/`RYR2`/`ORAI1`) Homeostasis Across Brain vs. Muscle (Wave 4, Senescence, DNA Repair, `TPE-OLD`, Polyamines/NAD+ & Adult ASD Aging; p=4.74e-11, q_BH500=1.35e-10; native enter-genomics R3)', 'title': '`SRL` / Sarcoplasmic-Endoplasmic Reticulum `Ca2+` (`ATP2A2`/`RYR2`/`ORAI1`) Homeostasis Across Brain vs. Muscle'}`
+- `CLM-ASD279-001` (`ASD279` / `ASD`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'ASD279', 'summary': '`SRL` / Sarcoplasmic-Endoplasmic Reticulum `Ca2+` (`ATP2A2`/`RYR2`/`ORAI1`) Homeostasis Across Brain vs. Muscle (Wave 4, Senescence, DNA Repair, `TPE-OLD`, Polyamines/NAD+ & Adult ASD Aging; p=4.74e-11, q_BH500=1.35e-10;'}`
 - `CLM-CONN01Bv0-000` (`CONN01Bv0` / `CONN01B`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN01B (CONN01Bv0, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=0)', 'title': 'Frozen Tri-Axis Registry (CONN01B-TRI30) & MitoCarta 3.0 Sub-Complex Lock'}`
 - `CLM-CONN01Bv0-001` (`CONN01Bv0` / `CONN01B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01Bv0', 'summary': 'Suite CONN01B (CONN01Bv0, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=0)'}`
 - `CLM-CONN01BvA-000` (`CONN01BvA` / `CONN01B`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN01B (CONN01BvA, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=1)', 'title': 'Testing CONN-00328 (CCDC71L <-> ORAI1, AA=4.60) in Carotid Atherosclerosis & Human Aorta'}`
@@ -20,7 +24,3 @@
 - `CLM-CONN01BvF-001` (`CONN01BvF` / `CONN01B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01BvF', 'summary': 'Suite CONN01B (CONN01BvF, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=1)'}`
 - `CLM-CONN01BvG-000` (`CONN01BvG` / `CONN01B`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN01B (CONN01BvG, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=2)', 'title': 'ChEMBL v34 Potency, ClinicalTrials.gov v2 & Element-Wise OpenFDA FAERS True-PS Cardiac/Mitochondrial Safety Audit'}`
 - `CLM-CONN01BvG-001` (`CONN01BvG` / `CONN01B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01BvG', 'summary': 'Suite CONN01B (CONN01BvG, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=2)'}`
-- `CLM-CONN01BvH-000` (`CONN01BvH` / `CONN01B`): REPORTS_PRIMARY_FINDING `{'summary': 'Suite CONN01B (CONN01BvH, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=0)', 'title': 'Integrated Tri-Axis Synthesis Ledger, Knowledge Graph, Figures & Cryptographic Manifest'}`
-- `CLM-CONN01BvH-001` (`CONN01BvH` / `CONN01B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01BvH', 'summary': 'Suite CONN01B (CONN01BvH, Tri-Axis Polyamine-OXPHOS-ORAI1): SUPPORTED (bot_MISS=0)'}`
-- `CLM-CONN01BvH_R2-000` (`CONN01BvH_R2` / `CONN01B`): REPORTS_PRIMARY_FINDING `{'summary': 'CONN01B-R2 v2.0.0 12-study Tri-Axis Polyamine-OXPHOS-ORAI1 synthesis ledger, 22-node/13-edge GraphML KG, 6 ENTER-KIS 1.1 claims & 74-file dual-schema SHA-256 manifest', 'title': 'Upgraded 12-Study Tri-Axis Polyamine-OXPHOS-ORAI1 Synthesis Ledger (CONN01B-R2)'}`
-- `CLM-CONN01BvH_R2-001` (`CONN01BvH_R2` / `CONN01B`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN01BvH_R2', 'summary': 'CONN01B-R2 v2.0.0 12-study Tri-Axis Polyamine-OXPHOS-ORAI1 synthesis ledger, 22-node/13-edge GraphML KG, 6 ENTER-KIS 1.1 claims & 74-file dual-schema SHA-256 manifest'}`

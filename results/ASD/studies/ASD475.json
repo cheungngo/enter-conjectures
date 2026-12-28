@@ -1,0 +1,114 @@
+{
+  "study_id": "ASD475",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 6",
+  "track_id": "Track XLVI",
+  "track_name": "Brain Metabolomics (`KEGG`), Neurotransmitter Biosynthesis & Gut\u2013Brain Axes",
+  "title": "Mitochondrial OXPHOS Complexes I\u2013V (`MitoCarta 3.0`) & Bioenergetic Vulnerability Across Cortical Cell Types",
+  "panel_genes": [
+    "NDUFS1",
+    "NDUFV1",
+    "SDHA",
+    "UQCRC1",
+    "COX4I1",
+    "ATP5F1A",
+    "POLG",
+    "OPA1"
+  ],
+  "r1_status": "SUPPORTED",
+  "r2_status": "SUPPORTED",
+  "status": "SUPPORTED",
+  "primary_p": 1.4247001467092567e-07,
+  "native_magma_acat_p": 5.966025760509897e-74,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 3,
+    "concordance_ratio": 0.75,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 7,
+      "n_donors": 42,
+      "cr2_age_beta": 0.061026513347061606,
+      "cr2_age_p": 1.4247001467092567e-07,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": -0.019036878735247065,
+      "cr2_cortex_p": 0.5338373844634277,
+      "paired_donor_ctx_delta": 0.018068173608173744,
+      "paired_donor_ctx_p": 0.502898622806746
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 0.875,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 8,
+      "median_loeuf": 0.8109999999999999,
+      "huber_irls_ld_enrichment_ratio": 0.9302042259358108,
+      "huber_irls_ld_z": -0.1721829437851327,
+      "huber_irls_ld_p": 0.868153310689208,
+      "raw_loeuf_mw_p": 0.13018925792415692
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.04564802849357383,
+      "pp_h3_p12_1e5": 0.00028723833472638636,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0048,
+        0.3236
+      ],
+      "anderson_rubin_p": 1.4915064401274744e-74,
+      "identification_strength": "bounded_under_valid_iv"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Hypotonia",
+      "overlap_n": 7,
+      "odds_ratio": 60.759429153924565,
+      "fisher_p": 9.251960669783131e-07
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 0,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 0,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 0,
+      "clingen_hi3_hits": 0,
+      "rcsb_pdb_structures": 0,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 2.1986113375142852e-07,
+  "enter_fmap_sha256": "f3ae008d396fe9cd3b1f3f1d4bb23ea981194f73e0467f2bc9c126723e477ada",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

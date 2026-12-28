@@ -1,0 +1,122 @@
+{
+  "study_id": "ASD334",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 5",
+  "track_id": "Track XXXIII",
+  "track_name": "`MaveDB` DMS/MPRA Experimental Variant Maps vs. `AlphaMissense`",
+  "title": "`PTEN` Dual-Assay DMS (`MaveDB` Lipid-Phosphatase Activity vs. VAMP-Seq Protein Abundance) Dissecting ASD Macrocephaly vs. Cancer",
+  "panel_genes": [
+    "PTEN",
+    "SCN2A",
+    "SYNGAP1",
+    "MECP2",
+    "STXBP1",
+    "GRIN2B",
+    "SHANK3",
+    "DYRK1A",
+    "CHD8",
+    "KMT2A"
+  ],
+  "r1_status": "PARTIAL_LIVE_WITH_TYPED_BOT_MISS",
+  "r2_status": "PARTIAL_LIVE_WITH_TYPED_BOT_MISS",
+  "status": "SUPPORTED",
+  "primary_p": 1.3097255661501388e-13,
+  "native_magma_acat_p": 4.89920744427566e-33,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [
+    "bot_MISS[MAVEDB_API_HTTPError]"
+  ],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 5,
+    "modalities_sig_p05": 5,
+    "concordance_ratio": 1.0,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 9,
+      "n_donors": 42,
+      "cr2_age_beta": 0.021109044412886486,
+      "cr2_age_p": 0.2947655822033616,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.16554174044415257,
+      "cr2_cortex_p": 0.002359814722133631,
+      "paired_donor_ctx_delta": 0.1400573862929833,
+      "paired_donor_ctx_p": 0.002696706715611377
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 0.9,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 9,
+      "median_loeuf": 0.154,
+      "huber_irls_ld_enrichment_ratio": 13.820706514430846,
+      "huber_irls_ld_z": 4.745079407434019,
+      "huber_irls_ld_p": 0.003174283174740519,
+      "raw_loeuf_mw_p": 1.3861321197853627e-06
+    },
+    "enter_twas_gtex_stouffer": {
+      "z_meta_stouffer": 4.915745063677139,
+      "p_meta_stouffer": 8.844543331129781e-07,
+      "effective_n_tissues": 2.1801137355546074
+    },
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.43601619412392517,
+      "pp_h3_p12_1e5": 0.0011230016580980576,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0718,
+        0.8855
+      ],
+      "anderson_rubin_p": 9.798414888551321e-34,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Autism",
+      "overlap_n": 8,
+      "odds_ratio": 261.5944055944056,
+      "fisher_p": 1.3097255661501388e-13
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 9,
+      "string_v12_ppi_degree_sum": 225,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 3,
+      "clingen_hi3_hits": 10,
+      "rcsb_pdb_structures": 222,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 7.653810549426421e-13,
+  "enter_fmap_sha256": "dd41d31d5092f01afe13d2803f3789d459c04fd47b1535caeeb3fde9d917a8e1",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-136"
+}

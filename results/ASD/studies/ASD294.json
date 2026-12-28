@@ -1,0 +1,110 @@
+{
+  "study_id": "ASD294",
+  "revision": "R3_NATIVE_ENTER_GENOMICS_UPGRADE",
+  "wave": "Wave 4",
+  "track_id": "Track XXIX",
+  "track_name": "`ChEMBL 37` + `BindingDB 2026` Allosteric, Covalent & PROTAC `enter-mol` CNS Discovery",
+  "title": "Targeted Covalent Inhibitor (TCI) Reactivity & Cysteine-Accessibility Audit on ASD Kinases (`DYRK1A`, `GSK3B`, `MAPK3`, `MTOR`)",
+  "panel_genes": [
+    "DYRK1A",
+    "GSK3B",
+    "MAPK3",
+    "MTOR"
+  ],
+  "r1_status": "NULL_OR_FALSIFIED",
+  "r2_status": "PARTIAL_SUPPORT",
+  "status": "PARTIAL_SUPPORT",
+  "primary_p": 0.009532205513205761,
+  "native_magma_acat_p": 2.365552198568821e-12,
+  "bot_miss_tags": [],
+  "healed_bot_miss_tags": [],
+  "engines_used": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas",
+    "cgr_enter",
+    "entermol"
+  ],
+  "hyp_ec_0009_firewall": {
+    "modalities_evaluated": 4,
+    "modalities_sig_p05": 2,
+    "concordance_ratio": 0.5,
+    "prior_sensitivity_pass": true
+  },
+  "native_enter_genomics_outputs": {
+    "enter_cell_brainspan_cr2": {
+      "n_genes": 4,
+      "n_donors": 42,
+      "cr2_age_beta": 0.003314404151171804,
+      "cr2_age_p": 0.8246965629617258,
+      "cr2_age_df": 41.0,
+      "cr2_cortex_beta": 0.04153048190309298,
+      "cr2_cortex_p": 0.24918894718502504,
+      "paired_donor_ctx_delta": 0.06751493657367691,
+      "paired_donor_ctx_p": 0.009532205513205761
+    },
+    "enter_cell_gene_universe_cert": {
+      "weighted_coverage": 1.0,
+      "coverage_adequate": true
+    },
+    "enter_ldsc_gnomad_huber_irls": {
+      "n_genes": 4,
+      "median_loeuf": 0.39,
+      "huber_irls_ld_enrichment_ratio": 8.26180883830263,
+      "huber_irls_ld_z": 1.3114623411493505,
+      "huber_irls_ld_p": 0.2810406371851487,
+      "raw_loeuf_mw_p": 0.011849734801550112
+    },
+    "enter_twas_gtex_stouffer": null,
+    "enter_coloc_and_mr_ar": {
+      "pp_h4_p12_1e5": 0.00013100777539788578,
+      "pp_h3_p12_1e5": 9.446740265159011e-07,
+      "hyp_ec_0009_pp_h4_range": [
+        0.0,
+        0.0013
+      ],
+      "anderson_rubin_p": 5.913824039871271e-13,
+      "identification_strength": "misspecified_or_heterogeneous"
+    },
+    "enter_spatial_layer_perm_p": null,
+    "hpo_best_subphenotype": {
+      "subphenotype": "Hypotonia",
+      "overlap_n": 2,
+      "odds_ratio": 8.657346212506354,
+      "fisher_p": 0.05586129850947376
+    },
+    "r3_healed_annotations": {
+      "syngo_quickgo_hits": 1,
+      "ctd_valproate_human_hits": 0,
+      "ebi_gwas_v2_asd_hits": 0,
+      "ensembl_microexons_3_27bp": 0,
+      "string_v12_ppi_degree_sum": 67,
+      "openfda_faers_drugs_live": 9,
+      "impc_r25_ortholog_hits": 1,
+      "clingen_hi3_hits": 1,
+      "rcsb_pdb_structures": 296,
+      "b3db_bbb_plus_ref": 4956
+    }
+  },
+  "governance": {
+    "PUBLIC_DATA_ONLY": true,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "BAR_INCREMENT": 0,
+    "clinical_use": "BLOCKED"
+  },
+  "bh_fdr_q_500": 0.009929380742922668,
+  "enter_fmap_sha256": "b3c29e34452a9941bcbddf2314003f915ae6d684bb32c01e05a301ed116a7ed5",
+  "suite": "ASD",
+  "suite_version": "ALL_500_R3",
+  "rigor_tier": "S1_GOLD",
+  "certified_finding_tier": "B",
+  "drift_audit_id": "DRIFT-136"
+}
