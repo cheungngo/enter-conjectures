@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 54 across 20 suites (082A, 108J, 112A, 112D, CONN03C, CONN07A, CONN08, CONN10, CONN25, EMOL02, EMOL03, EMOL04)
+- **Matched Live Studies:** 56 across 20 suites (082A, 108J, 112A, 112D, CONN03C, CONN07A, CONN08, CONN10, CONN25, EMOL02, EMOL03, EMOL04)
 
 ## Summary
 Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp metabolomics with proteostasis stress across neurodegenerative and metabolic studies.
@@ -24,7 +24,7 @@ Connects ER-associated degradation (FOXRED2/TXNDC16) and tryptophan/6-BrTrp meta
 - `EMOL04vJ` (EMOL04, rigor=S1_GOLD/100.0, finding=A+): Tsuboyama Mega-Scale Folding Stability & Double-Mutant Epistasis (Zenodo 7992926)
 
 ## Contradictory / Opposing Evidence
-- `TENS-0015`
+- `TENS-0016`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

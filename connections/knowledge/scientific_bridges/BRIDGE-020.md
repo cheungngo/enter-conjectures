@@ -1,25 +1,18 @@
-# BRIDGE-020: Data-Driven Bridge (LINK-01): Shared gene BARD1 converges across 17 suites (23 studies)
+# BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP5F1A
 
-- **Source Connection:** `CONN-00007` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `96.95` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00593` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.06` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:BARD1 across 17 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ATP5F1A across 5 suites.
 
 ## Supporting Studies
-- `083FvM` (083F)
-- `084CvK` (084C)
-- `108HvP` (108Hv)
-- `108IvP` (108I)
-- `109AvE` (109A)
-- `109BvB` (109B)
-- `109BvB-ortholog-entergeno` (ENTERGENO3)
-- `CONN04CvF` (CONN04C)
-- `CONN06vD` (CONN06)
-- `CONN07AvS` (CONN07A)
-- `CONN11vC` (CONN11)
-- `CONN19vE` (CONN19)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN02Cv0` (CONN02C)
+- `CONN04Cv0` (CONN04C)
+- `EMOL09vL` (EMOL09)
+- `jMolPSY016` (jMolPSY)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

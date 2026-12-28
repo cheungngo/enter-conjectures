@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L1_EXPLORATORY`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 208 across 80 suites (011C, 011D, 011E, 074D, 082A, 083D, 083G, 084C, 084D, 084E, 087G, 091J)
+- **Matched Live Studies:** 214 across 80 suites (011C, 011D, 011E, 074D, 082A, 083D, 083G, 084C, 084D, 084E, 087G, 091J)
 
 ## Summary
 Documents recurring bulk-tissue differential-expression signals that attenuate or invert upon single-nucleus deconvolution across neurodegenerative and psychiatric suites.
@@ -24,16 +24,16 @@ Documents recurring bulk-tissue differential-expression signals that attenuate o
 - `087GvC` (087G, rigor=S1_GOLD/100.0, finding=A+): FTD-MDD Architecture, LTP Triad Decomposition (GSE13162) & Seven-Trait GenomicSEM Precision Gate
 
 ## Contradictory / Opposing Evidence
-- `TENS-0049`
-- `TENS-0050`
 - `TENS-0051`
 - `TENS-0052`
 - `TENS-0053`
-- `TENS-0057`
-- `TENS-0058`
+- `TENS-0054`
+- `TENS-0055`
 - `TENS-0059`
 - `TENS-0060`
 - `TENS-0061`
+- `TENS-0062`
+- `TENS-0063`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

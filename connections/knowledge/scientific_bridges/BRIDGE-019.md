@@ -1,25 +1,18 @@
-# BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene ESR2 converges across 12 suites (26 studies)
+# BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 5 studies
 
-- **Source Connection:** `CONN-00020` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.02` | **Priority Score:** `78.25`
-- **Flags:** `HUB_PENALIZED`
+- **Source Connection:** `CONN-00558` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.06` | **Priority Score:** `79.55`
+- **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ESR2 across 12 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ATP5F1A across 5 suites.
 
 ## Supporting Studies
-- `111CvD` (111C)
-- `CONN14vA` (CONN14)
-- `CONN14vC` (CONN14)
-- `CONN14vD` (CONN14)
-- `CONN14vF` (CONN14)
-- `CONN14vG` (CONN14)
-- `CONN17vA` (CONN17)
-- `CONN17vC` (CONN17)
-- `CONN17vD` (CONN17)
-- `CONN17vE` (CONN17)
-- `CONN18vF` (CONN18)
-- `CONN20vC` (CONN20)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN02Cv0` (CONN02C)
+- `CONN04Cv0` (CONN04C)
+- `EMOL09vL` (EMOL09)
+- `jMolPSY016` (jMolPSY)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

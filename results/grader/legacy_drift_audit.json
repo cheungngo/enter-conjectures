@@ -1,5 +1,5 @@
 {
-  "grader_version": "2.122.0",
+  "grader_version": "2.123.0",
   "governance": {
     "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": true,
@@ -11,13 +11,13 @@
     "TWO_AXIS_DECOUPLING": true,
     "TARGET_EC2026_RELEASE": "v19.0.0"
   },
-  "generated_utc": "2026-12-28T06:31:16Z",
-  "n_studies": 3662,
+  "generated_utc": "2026-12-28T14:54:32Z",
+  "n_studies": 3962,
   "n_new_v11_v16_studies": 1482,
-  "n_findings": 3662,
+  "n_findings": 3962,
   "n_conjecture_hypotheses": 342,
   "n_atlas_targets": 29,
-  "n_legacy_drift_issues": 132,
+  "n_legacy_drift_issues": 133,
   "issues": [
     {
       "issue_id": "DRIFT-01",
@@ -1338,6 +1338,16 @@
       "verified_value": "Scrubbed all 17 path leaks across src/suite_jmolpsy/ and notebook (0 bare asserts, 0 RFC-8259 errors); stripped __pycache__ binaries; replaced incoming test script with -O-safe tests/jMolPSY/test_jmolpsy_suite.py; normalized 100 study JSONs, 100 ENTER-KIS-CLAIM/2.0 claims, and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (106 sealed files); honest decoupled grading certifies 100/100 S1_GOLD (72 A+ / 14 A / 3 B / 11 D), decoupling jMolPSY010/059/100 to Tier A while preserving all 11 Tier D empirical falsifications and blood-compartment firewalls.",
       "severity": "RESOLVED",
       "resolution_in_grader": "ENTER-SIS 4.4 decoupled grading & DRIFT-132 path hardening applied in enter-conjectures-grader v2.122.0."
+    },
+    {
+      "issue_id": "DRIFT-133",
+      "category": "SUITE_JMOLPSY_W3_W5_PATH_ASSERT_HARDENING_SCHEMA_HARMONIZATION_AND_DECOUPLED_GRADING",
+      "affected_entity": "Suite jMolPSY Waves 3-5 (jMolPSY_R3/R4/R5, +300 studies jMolPSY201-jMolPSY500 extending unified jMolPSY to 400 integrated studies and enter-conjectures to 3,962 studies across 142 suites; Wave 2 jMolPSY101-200 pending; src/suite_jmolpsy/, results/jMolPSY/)",
+      "source_artifact": "results/jMolPSY/jMolPSY_400_unified_ledger.json",
+      "reported_value": "Incoming Wave 3-5 jMolPSY bundles (+300 studies across Ensembl, Open Targets, STRING v12.5, ChEMBL v35, GPCRdb, AlphaFold DB v4, RCSB PDB, ClinicalTrials.gov v2, CPIC, PGS Catalog, OpenFDA FAERS; 31 honest Tier D falsifications) contained 31 hardcoded /tmp/, /content/, and container /working_dir/ path leaks, 19 bare assert statements (3 in production Stage 2 scripts + 16 in Wave-3 tests), Wave 4/5 schema drift (missing rigor_tier, using evidence_tier/genes_audited/n_genes_bot_miss), 6 CV/capstone studies self-graded A+, and referenced Wave 2 (jMolPSY101-200) which was not attached.",
+      "verified_value": "Scrubbed all 31 path leaks and replaced all 3 production bare asserts with RuntimeError guards across src/suite_jmolpsy/ and notebooks (0 bare asserts, 0 RFC-8259 errors across 309 JSONs); harmonized Wave 4/5 schema to canonical rigor_tier=S1_GOLD; normalized 300 study JSONs, 400 unified ENTER-KIS-CLAIM/2.0 claims, and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (425 sealed files); explicitly tracked Wave 2 (jMolPSY101-200) as pending without fabrication; honest decoupled grading certifies +300 studies 300/300 S1_GOLD (234 A+ / 35 A / 31 D, decoupling jMolPSY299/300/399/400/499/500 to Tier A), bringing unified jMolPSY to 400/400 S1_GOLD (306 A+ / 49 A / 3 B / 42 D).",
+      "severity": "RESOLVED",
+      "resolution_in_grader": "ENTER-SIS 4.4 decoupled grading & DRIFT-133 Waves 3-5 hardening applied in enter-conjectures-grader v2.123.0."
     }
   ]
 }

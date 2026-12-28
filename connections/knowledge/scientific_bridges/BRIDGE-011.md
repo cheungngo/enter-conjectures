@@ -1,23 +1,20 @@
-# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene VHL converges across 9 suites (10 studies)
+# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene TP53 converges across 4 suites (7 studies)
 
 - **Source Connection:** `CONN-00061` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `78.25`
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.5` | **Priority Score:** `75.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:VHL across 9 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:TP53 across 4 suites.
 
 ## Supporting Studies
-- `109DvC` (109D)
-- `CONN12vD` (CONN12)
-- `CONN17vE` (CONN17)
-- `EMOL03vK` (EMOL03)
-- `EMOL07vR` (EMOL07)
-- `EMOL08vS` (EMOL08)
-- `EMOL10vE` (EMOL10)
-- `rBH037` (rBH)
-- `rOnc063` (rOnc)
-- `rOnc093` (rOnc)
+- `EMOL11vB` (EMOL11)
+- `jMolPSY343` (jMolPSY)
+- `jMolPSY451` (jMolPSY)
+- `rHMed230` (rHMed)
+- `rOnc012` (rOnc)
+- `rOnc028` (rOnc)
+- `rOnc071` (rOnc)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

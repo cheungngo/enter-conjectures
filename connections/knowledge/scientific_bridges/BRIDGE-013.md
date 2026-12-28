@@ -1,25 +1,24 @@
-# BRIDGE-013: Data-Driven Bridge (LINK-01): Shared gene NUP153 converges across 11 suites (13 studies)
+# BRIDGE-013: Data-Driven Bridge (LINK-01): Shared gene VHL converges across 10 suites (11 studies)
 
-- **Source Connection:** `CONN-00040` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.23` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00064` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.43` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:NUP153 across 11 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:VHL across 10 suites.
 
 ## Supporting Studies
-- `ATLAS_V9` (UNKNOWN)
-- `CONN05vD` (CONN05)
-- `CONN09vC` (CONN09)
-- `CONN09vE` (CONN09)
-- `CONN16vB` (CONN16)
-- `CONN17vD` (CONN17)
-- `CONN24vB` (CONN24)
-- `CONN24vF` (CONN24)
-- `jMolPSY082` (jMolPSY)
-- `rBH058` (rBH)
-- `rDrugN049` (rDrugN)
-- `rNutr149` (rNutr)
+- `109DvC` (109D)
+- `CONN12vD` (CONN12)
+- `CONN17vE` (CONN17)
+- `EMOL03vK` (EMOL03)
+- `EMOL07vR` (EMOL07)
+- `EMOL08vS` (EMOL08)
+- `EMOL10vE` (EMOL10)
+- `jMolPSY291` (jMolPSY)
+- `rBH037` (rBH)
+- `rOnc063` (rOnc)
+- `rOnc093` (rOnc)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

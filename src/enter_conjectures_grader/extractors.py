@@ -8803,32 +8803,46 @@ def _extract_conn24_conn31(repo: Path) -> List[StudyEvidenceInput]:
 
 
 def _extract_jmolpsy(repo: Path) -> List[StudyEvidenceInput]:
-    """Extract all 100 Suite jMolPSY (jMolPSY_R1, v1.0.0) studies (jMolPSY001-jMolPSY100, DRIFT-132 decoupled grading: 72 A+ / 14 A / 3 B / 11 D, 100/100 S1_GOLD)."""
-    ledger_path = repo / "results" / "jMolPSY" / "jMolPSY_100_master_ledger.json"
-    if not ledger_path.is_file():
+    """Extract all 400 integrated Suite jMolPSY studies (W1 001-100 + W3-W5 201-500, DRIFT-132/133: 306 A+ / 49 A / 3 B / 42 D, 400/400 S1_GOLD)."""
+    unified_path = repo / "results" / "jMolPSY" / "jMolPSY_400_unified_ledger.json"
+    if not unified_path.is_file():
+        unified_path = repo / "results" / "jMolPSY" / "jMolPSY_100_master_ledger.json"
+    if not unified_path.is_file():
         return []
-    ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
-    causal_tracks = {"Track 1: Splicing & Isoforms", "Track 4: Glutamate & Synaptic Resilience", "Track 5: Sex, XCI & Neurosteroids", "Track 8: Fine-Mapping & Imaging Genetics"}
-    atlas_sids = {"jMolPSY010", "jMolPSY059", "jMolPSY061", "jMolPSY069", "jMolPSY070", "jMolPSY100"}
-    cross_sids = {"jMolPSY019", "jMolPSY042", "jMolPSY071", "jMolPSY072", "jMolPSY080"}
+    ledger = json.loads(unified_path.read_text(encoding="utf-8"))
+    causal_tracks = {
+        "Track 1: Splicing & Isoforms", "Track 4: Glutamate & Synaptic Resilience",
+        "Track 5: Sex, XCI & Neurosteroids", "Track 8: Fine-Mapping & Imaging Genetics",
+        "Track 3", "Track 4", "Track 5", "Track 8",
+    }
+    atlas_sids = {
+        "jMolPSY010", "jMolPSY059", "jMolPSY061", "jMolPSY069", "jMolPSY070", "jMolPSY100",
+        "jMolPSY299", "jMolPSY300", "jMolPSY399", "jMolPSY400", "jMolPSY499", "jMolPSY500",
+    }
+    cross_sids = {
+        "jMolPSY019", "jMolPSY042", "jMolPSY071", "jMolPSY072", "jMolPSY080",
+        "jMolPSY258", "jMolPSY296", "jMolPSY346", "jMolPSY381", "jMolPSY453", "jMolPSY483",
+    }
     out: List[StudyEvidenceInput] = []
     for st in ledger.get("studies", []):
         sid = st["study_id"]
         title = str(st.get("title") or sid)[:140]
         cert_tier = str(st.get("certified_finding_tier") or st.get("finding_tier") or "A+")
         verdict = str(st.get("verdict") or "SUPPORTED")
-        track = str(st.get("track") or "")
-        anchor = str(st.get("ec_anchor") or "")
-        bm_cnt = int(st.get("bot_miss_count") or 0)
-        finding = f"{verdict}: {title} (anchor={anchor})"[:260]
-        acat_eq = st.get("acat_brain_eqtl_p")
-        min_fdr = float(acat_eq) if isinstance(acat_eq, (int, float)) else None
+        track = str(st.get("track") or st.get("track_name") or "")
+        anchor = str(st.get("ec_anchor") or st.get("global_track_id") or "")
+        bm_cnt = int(st.get("bot_miss_count") or st.get("n_genes_bot_miss") or 0)
+        finding = f"{verdict}: {title}" + (f" ({anchor})" if anchor else "")
+        finding = finding[:260]
+        acat_p = st.get("acat_brain_eqtl_p") or st.get("acat_genetic_p") or st.get("acat_omnibus_p")
+        min_fdr = float(acat_p) if isinstance(acat_p, (int, float)) else None
+        max_ot = float(st.get("max_ot_psych_genetic") or st.get("max_ot_score") or st.get("max_open_targets_score") or 0.0)
 
         if cert_tier == "D":
             outcome_class = "REFUTED"
             is_multi = True
             explicit_refuted = True
-            raw_verdict = f"FALSIFIED_OR_QUARANTINED (jMolPSY DRIFT-132 empirical falsification/blood-compartment firewall, Tier D, {verdict})"
+            raw_verdict = f"FALSIFIED_OR_QUARANTINED (jMolPSY DRIFT-132/133 empirical falsification/firewall, Tier D, {verdict})"
         elif cert_tier == "B":
             outcome_class = "CONTEXT_DEPENDENT"
             is_multi = True
@@ -8838,12 +8852,12 @@ def _extract_jmolpsy(repo: Path) -> List[StudyEvidenceInput]:
             outcome_class = "REPLICATED"
             is_multi = False
             explicit_refuted = False
-            raw_verdict = f"REPLICATED_SUPPORT (jMolPSY validated/calibration/capstone decoupled to Tier A, {verdict})"
+            raw_verdict = f"REPLICATED_SUPPORT (jMolPSY validated/CV-calibration/capstone decoupled to Tier A, {verdict})"
         else:
             outcome_class = "POSITIVE"
             is_multi = True
             explicit_refuted = False
-            raw_verdict = f"PASS (jMolPSY live 16-stream GTEx/OT/ChEMBL/FAERS/CT.gov/STRING/GPCRdb/AlphaFold/GEO empirical gate passed, Tier A+, {verdict})"
+            raw_verdict = f"PASS (jMolPSY live multi-stream GTEx/OT/STRING/ChEMBL/FAERS/CT.gov/GPCRdb/AlphaFold/CPIC/PGS empirical gate passed, Tier A+, {verdict})"
 
         out.append(
             StudyEvidenceInput(
@@ -8866,7 +8880,7 @@ def _extract_jmolpsy(repo: Path) -> List[StudyEvidenceInput]:
                 n_cohorts_or_datasets=6,
                 min_fdr=min_fdr,
                 replicated_independently=True,
-                is_causal_genetics=(track in causal_tracks) or (st.get("max_ot_psych_genetic") or 0) >= 0.5,
+                is_causal_genetics=(track in causal_tracks) or (max_ot >= 0.5),
                 is_multi_omic=is_multi,
                 is_synthesis_or_atlas=sid in atlas_sids,
                 is_cross_species_or_ancestry=sid in cross_sids,

@@ -1,18 +1,25 @@
-# BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 5 suites (5 studies)
+# BRIDGE-016: Data-Driven Bridge (LINK-20): Atlas v9 target NUP153 (tier UNKNOWN) triangulated across 14 studies
 
-- **Source Connection:** `CONN-00004` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.06` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00556` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.27` | **Priority Score:** `79.55`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ATP5F1A across 5 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:NUP153 across 11 suites.
 
 ## Supporting Studies
 - `ATLAS_V9` (UNKNOWN)
-- `CONN02Cv0` (CONN02C)
-- `CONN04Cv0` (CONN04C)
-- `EMOL09vL` (EMOL09)
-- `jMolPSY016` (jMolPSY)
+- `CONN05vD` (CONN05)
+- `CONN09vC` (CONN09)
+- `CONN09vE` (CONN09)
+- `CONN16vB` (CONN16)
+- `CONN17vD` (CONN17)
+- `CONN24vB` (CONN24)
+- `CONN24vF` (CONN24)
+- `jMolPSY082` (jMolPSY)
+- `jMolPSY225` (jMolPSY)
+- `rBH058` (rBH)
+- `rDrugN049` (rDrugN)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

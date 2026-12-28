@@ -1,4 +1,5 @@
-"""Suite jMolPSY (jMolPSY_R1, v1.0.0) — 100-Study Molecular Psychiatry (2025-2026) Multi-Omic, Splicing, Bioenergetics, Neuro-Immune, Synaptic, ChrX, ERAD, Spatial, Ageing & Pharmacovigilance Atlas."""
-__version__ = "1.0.0"
+"""Suite jMolPSY (jMolPSY_R1 + R3-R5, v5.0.0) — 400 Integrated Molecular Psychiatry & Cross-Domain Neurogenomics Studies (jMolPSY001-100, jMolPSY201-500; Wave 2 pending)."""
+__version__ = "5.0.0"
 SUITE = "jMolPSY"
-STUDIES_COUNT = 100
+WAVES_INTEGRATED = (1, 3, 4, 5)
+STUDIES_COUNT = 400

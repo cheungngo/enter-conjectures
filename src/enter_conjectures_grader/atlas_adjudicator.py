@@ -3002,6 +3002,32 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "jMolPSY" / "jMolPSY_400_unified_ledger.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-133",
+                severity="RESOLVED",
+                category="SUITE_JMOLPSY_W3_W5_PATH_ASSERT_HARDENING_SCHEMA_HARMONIZATION_AND_DECOUPLED_GRADING",
+                affected_entity="Suite jMolPSY Waves 3-5 (jMolPSY_R3/R4/R5, +300 studies jMolPSY201-jMolPSY500 extending unified jMolPSY to 400 integrated studies and enter-conjectures to 3,962 studies across 142 suites; Wave 2 jMolPSY101-200 pending; src/suite_jmolpsy/, results/jMolPSY/)",
+                source_artifact="results/jMolPSY/jMolPSY_400_unified_ledger.json",
+                reported_value=(
+                    "Incoming Wave 3-5 jMolPSY bundles (+300 studies across Ensembl, Open Targets, STRING v12.5, ChEMBL v35, GPCRdb, AlphaFold DB v4, "
+                    "RCSB PDB, ClinicalTrials.gov v2, CPIC, PGS Catalog, OpenFDA FAERS; 31 honest Tier D falsifications) contained 31 hardcoded /tmp/, /content/, "
+                    "and container /working_dir/ path leaks, 19 bare assert statements (3 in production Stage 2 scripts + 16 in Wave-3 tests), "
+                    "Wave 4/5 schema drift (missing rigor_tier, using evidence_tier/genes_audited/n_genes_bot_miss), 6 CV/capstone studies self-graded A+, "
+                    "and referenced Wave 2 (jMolPSY101-200) which was not attached."
+                ),
+                verified_value=(
+                    "Scrubbed all 31 path leaks and replaced all 3 production bare asserts with RuntimeError guards across src/suite_jmolpsy/ and notebooks "
+                    "(0 bare asserts, 0 RFC-8259 errors across 309 JSONs); harmonized Wave 4/5 schema to canonical rigor_tier=S1_GOLD; normalized 300 study JSONs, "
+                    "400 unified ENTER-KIS-CLAIM/2.0 claims, and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (425 sealed files); explicitly tracked "
+                    "Wave 2 (jMolPSY101-200) as pending without fabrication; honest decoupled grading certifies +300 studies 300/300 S1_GOLD (234 A+ / 35 A / 31 D, "
+                    "decoupling jMolPSY299/300/399/400/499/500 to Tier A), bringing unified jMolPSY to 400/400 S1_GOLD (306 A+ / 49 A / 3 B / 42 D)."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-133 Waves 3-5 hardening applied in enter-conjectures-grader v2.123.0.",
+            )
+        )
+
     return issues
 
 
