@@ -1,4 +1,4 @@
-"""End-to-end -O-safe verification suite for Suite ASD (ASD_Suite_2026_ALL_500_R3, 500 studies, v142.0.0, DRIFT-136)."""
+"""End-to-end -O-safe verification suite for Suite ASD (ASD_Suite_2026_ALL_500_R3, 500 studies, v143.0.0, DRIFT-136)."""
 from __future__ import annotations
 
 import ast
@@ -23,10 +23,10 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_asd_repo_and_grader_versions() -> None:
-    _check(enter_conjectures.__version__ == "142.0.0", f"Expected 142.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.126.0", f"Expected 2.126.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.126.0", f"Expected grader 2.126.0, got {enter_conjectures_grader.__version__}")
-    _check(len(enter_conjectures.__suites__) == 144, f"Expected 144 suites, got {len(enter_conjectures.__suites__)}")
+    _check(enter_conjectures.__version__ == "143.0.0", f"Expected 143.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.127.0", f"Expected 2.127.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.127.0", f"Expected grader 2.127.0, got {enter_conjectures_grader.__version__}")
+    _check(len(enter_conjectures.__suites__) == 145, f"Expected 145 suites, got {len(enter_conjectures.__suites__)}")
     _check("ASD" in enter_conjectures.__suites__, "ASD missing from __suites__")
 
 
@@ -94,13 +94,13 @@ def test_asd_merkle_manifest_500_studies_and_kg() -> None:
 
 
 def test_asd_grader_and_drift136_decoupled_tiers() -> None:
-    sg = json.loads((REPO / "results" / "grader" / "study_grades_5062.json").read_text(encoding="utf-8"))["studies"]
-    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_5062_studies.json").read_text(encoding="utf-8"))["findings"]
+    sg = json.loads((REPO / "results" / "grader" / "study_grades_5562.json").read_text(encoding="utf-8"))["studies"]
+    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_5562_studies.json").read_text(encoding="utf-8"))["findings"]
     dr = json.loads((REPO / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))["issues"]
 
-    _check(len(sg) == 5062, f"Expected 5062 graded studies, got {len(sg)}")
-    _check(len(fg) == 5062, f"Expected 5062 graded findings, got {len(fg)}")
-    _check(len(dr) == 136, f"Expected 136 drift issues, got {len(dr)}")
+    _check(len(sg) == 5562, f"Expected 5562 graded studies, got {len(sg)}")
+    _check(len(fg) == 5562, f"Expected 5562 graded findings, got {len(fg)}")
+    _check(len(dr) == 137, f"Expected 137 drift issues, got {len(dr)}")
     _check(any(x["issue_id"] == "DRIFT-136" for x in dr), "DRIFT-136 missing from legacy_drift_audit.json")
 
     sa = [r for r in sg if r["suite"] == "ASD"]
@@ -128,12 +128,12 @@ def test_asd_grader_and_drift136_decoupled_tiers() -> None:
 def test_asd_readme_and_connections_converged() -> None:
     readme = (REPO / "README.md").read_text(encoding="utf-8")
     for anchor in (
-        "version: 142.0.0",
-        "2.126.0",
-        "total_studies: 5062",
-        "total_suites: 144",
-        "s1_gold_studies: 4888",
-        "tier_a_plus_findings: 3374",
+        "version: 143.0.0",
+        "2.127.0",
+        "total_studies: 5562",
+        "total_suites: 145",
+        "s1_gold_studies: 5388",
+        "tier_a_plus_findings: 3836",
         "## Suite `ASD`",
         "DRIFT-136",
     ):

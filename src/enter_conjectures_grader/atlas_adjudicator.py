@@ -3107,6 +3107,34 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+
+    if (repo / "results" / "jnpjSCHZ" / "jnpjSCHZ_ALL_R3_master_summary.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-137",
+                severity="RESOLVED",
+                category="SUITE_JNPJSCHZ_ALL_R3_PATH_SCRUB_ARTIFACT_MATERIALIZATION_AND_DECOUPLED_GRADING",
+                affected_entity="Suite jnpjSCHZ (jnpjSCHZ_ALL_R3_001_500, +500 Schizophrenia genomics studies jnpjSCHZ001-jnpjSCHZ500 across 5 waves / 50 tracks advancing enter-conjectures to 5,562 studies across 145 suites; src/suite_jnpjschz/, results/jnpjSCHZ/)",
+                source_artifact="results/jnpjSCHZ/jnpjSCHZ_ALL_R3_master_summary.json",
+                reported_value=(
+                    "Incoming Suite jnpjSCHZ_ALL_R3_001_500 bundle (+500 live 18-cohort HTTP 200 GEO studies executing all 11/11 enter-genomics packages + "
+                    "enter-mol v0.9.0, 10-cohort SCZ brain meta-analysis n=881 [16 BH-FDR < 0.05 genes led by GPX4/PVALB/MRPL40/SLC1A3/STMN2], "
+                    "36-pair GSE93577 PV interneuron paired contrast [SV2A/PVALB/DRD3/ATP2A2], 8-cohort multi-compartment coloc/MR firewalls, "
+                    "0/50 correlated-Stouffer neg-control FDR, 500-pair perm FPR=0.0580, and 13-table SQLite FTS5 KG) contained 10 hardcoded /tmp/ path leaks "
+                    "across 3 Python scripts and 1 notebook cell, lacked individual per-study JSONs and ENTER-KIS-CLAIM/2.0 JSONL, and self-graded 16 "
+                    "meta-closure/CV-calibration/pytest capstone studies as Tier A+."
+                ),
+                verified_value=(
+                    "Scrubbed all path leaks across src/suite_jnpjschz/ and notebooks/jnpjSCHZ001_500_Unified_R3_Programme_EC2026.ipynb "
+                    "(0 bare asserts, 0 RFC-8259 errors, cgr_enter.ast_guard clean); materialized 500 individual study JSONs, 500 ENTER-KIS-CLAIM/2.0 "
+                    "claims, and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (517 sealed files); honest decoupled grading certifies 500/500 S1_GOLD "
+                    "with 462 A+ / 16 A / 22 D, decoupling 16 CV-calibration/pytest/grand-synthesis capstones (jnpjSCHZ098-100/198-200/299-300/399-400/"
+                    "492-493/495-496/499-500) to Tier A while preserving all 22 honest structural-firewall Tier D falsifications (4.40%)."
+                ),
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-137 jnpjSCHZ_ALL_R3 hardening applied in enter-conjectures-grader v2.127.0.",
+            )
+        )
+
     return issues
 
 

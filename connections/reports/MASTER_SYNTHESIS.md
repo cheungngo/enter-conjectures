@@ -1,15 +1,15 @@
 # ENTER-CONNECTIONS Master Synthesis Report
 
-- **Upstream Source:** `cheungngo/enter-conjectures` (`v142.0.0`, commit `2335aff066bd`)
-- **Grader Version:** `v2.126.0`
-- **Live Corpus:** 5062 studies across 144 suites | 8185 atomic claims | 804 entities
-- **Knowledge Graph:** 6010 nodes, 25032 edges
-- **Discovered Connections:** 658 | **Contradictions/Tensions:** 160 | **Hypotheses:** 53
+- **Upstream Source:** `cheungngo/enter-conjectures` (`v143.0.0`, commit `2335aff066bd`)
+- **Grader Version:** `v2.127.0`
+- **Live Corpus:** 5562 studies across 145 suites | 9066 atomic claims | 857 entities
+- **Knowledge Graph:** 6564 nodes, 28907 edges
+- **Discovered Connections:** 688 | **Contradictions/Tensions:** 160 | **Hypotheses:** 53
 
 ## Connection Tier Distribution
-- `K1_ESTABLISHED`: 102
-- `K2_REPLICATED`: 460
-- `K3_CONVERGENT`: 70
+- `K1_ESTABLISHED`: 104
+- `K2_REPLICATED`: 481
+- `K3_CONVERGENT`: 77
 - `KD_REFUTED`: 10
 - `KM_MISSING`: 12
 - `KX_CONFOUNDED`: 4
@@ -27,13 +27,13 @@
 | `BRIDGE-008` | Cell-Type Composition Confounding as a Programme-Wide Epistemic Trap | `K1_CANONICAL_CONVERGENT` | `98.0` | 30 |
 | `BRIDGE-009` | LD Proxy & Horizontal Pleiotropy Boundaries in MR/Colocalization Triangulation | `K1_CANONICAL_CONVERGENT` | `98.0` | 30 |
 | `BRIDGE-010` | Pharmacovigilance (FAERS) & ClinicalTrials.gov Translational Triangulation | `K1_CANONICAL_CONVERGENT` | `98.0` | 30 |
-| `BRIDGE-011` | Data-Driven Bridge (LINK-01): Shared gene TARDBP converges across 4 suites (9 studies) | `K1_ESTABLISHED` | `70.75` | 9 |
-| `BRIDGE-012` | Data-Driven Bridge (LINK-01): Shared gene GPER1 converges across 4 suites (6 studies) | `K1_ESTABLISHED` | `70.75` | 6 |
-| `BRIDGE-013` | Data-Driven Bridge (LINK-01): Shared gene VHL converges across 12 suites (21 studies) | `K1_ESTABLISHED` | `78.25` | 20 |
-| `BRIDGE-014` | Data-Driven Bridge (LINK-01): Shared gene LAG3 converges across 4 suites (10 studies) | `K1_ESTABLISHED` | `75.25` | 10 |
-| `BRIDGE-015` | Data-Driven Bridge (LINK-20): Atlas v9 target LAG3 (tier UNKNOWN) triangulated across 10 studies | `K1_ESTABLISHED` | `76.55` | 10 |
-| `BRIDGE-016` | Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for LAG3 | `K1_ESTABLISHED` | `78.95` | 10 |
-| `BRIDGE-017` | Data-Driven Bridge (LINK-01): Shared gene LMNB1 converges across 5 suites (5 studies) | `K1_ESTABLISHED` | `73.75` | 5 |
-| `BRIDGE-018` | Data-Driven Bridge (LINK-20): Atlas v9 target LMNB1 (tier UNKNOWN) triangulated across 5 studies | `K1_ESTABLISHED` | `75.05` | 5 |
-| `BRIDGE-019` | Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for LMNB1 | `K1_ESTABLISHED` | `74.45` | 5 |
-| `BRIDGE-020` | Data-Driven Bridge (LINK-01): Shared gene B2M converges across 6 suites (17 studies) | `K1_ESTABLISHED` | `78.25` | 17 |
+| `BRIDGE-011` | Data-Driven Bridge (LINK-01): Shared gene KCNH2 converges across 4 suites (14 studies) | `K1_ESTABLISHED` | `70.75` | 14 |
+| `BRIDGE-012` | Data-Driven Bridge (LINK-01): Shared gene TARDBP converges across 5 suites (10 studies) | `K1_ESTABLISHED` | `73.75` | 10 |
+| `BRIDGE-013` | Data-Driven Bridge (LINK-01): Shared gene LMNB1 converges across 6 suites (11 studies) | `K1_ESTABLISHED` | `73.75` | 11 |
+| `BRIDGE-014` | Data-Driven Bridge (LINK-20): Atlas v9 target LMNB1 (tier UNKNOWN) triangulated across 11 studies | `K1_ESTABLISHED` | `75.05` | 11 |
+| `BRIDGE-015` | Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for LMNB1 | `K1_ESTABLISHED` | `74.45` | 11 |
+| `BRIDGE-016` | Data-Driven Bridge (LINK-01): Shared gene HOMER1 converges across 4 suites (11 studies) | `K1_ESTABLISHED` | `75.25` | 11 |
+| `BRIDGE-017` | Data-Driven Bridge (LINK-01): Shared gene LAG3 converges across 5 suites (11 studies) | `K1_ESTABLISHED` | `78.25` | 11 |
+| `BRIDGE-018` | Data-Driven Bridge (LINK-01): Shared gene VHL converges across 12 suites (21 studies) | `K1_ESTABLISHED` | `78.25` | 20 |
+| `BRIDGE-019` | Data-Driven Bridge (LINK-20): Atlas v9 target LAG3 (tier UNKNOWN) triangulated across 11 studies | `K1_ESTABLISHED` | `79.55` | 11 |
+| `BRIDGE-020` | Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for LAG3 | `K1_ESTABLISHED` | `78.95` | 11 |

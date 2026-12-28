@@ -1,7 +1,7 @@
 # PATHWAY Dossier: TPE_OLD
 
 - **Canonical ID:** `PATHWAY:TPE_OLD`
-- **Studies:** 59 | **Suites:** 15
+- **Studies:** 60 | **Suites:** 16
 
 ## Linked Atomic Claims
 - `CLM-084CvR-000` (`084CvR` / `084C`): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=A-, bot_MISS=0)', 'title': 'Subtelomeric Dysregulation, TPE-OLD & Chromosome-End Maintenance (M19)'}`

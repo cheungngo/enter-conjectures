@@ -1,25 +1,24 @@
-# BRIDGE-020: Data-Driven Bridge (LINK-01): Shared gene B2M converges across 6 suites (17 studies)
+# BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for LAG3
 
-- **Source Connection:** `CONN-00006` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.49` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00681` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.58` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:B2M across 6 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:LAG3 across 5 suites.
 
 ## Supporting Studies
-- `109AvN` (109A)
-- `109BvF` (109B)
-- `ASD064` (ASD)
-- `jMolPSY487` (jMolPSY)
-- `jnpjPONCO012` (jnpjPONCO)
-- `jnpjPONCO035` (jnpjPONCO)
-- `jnpjPONCO036` (jnpjPONCO)
-- `jnpjPONCO060` (jnpjPONCO)
-- `jnpjPONCO104` (jnpjPONCO)
-- `jnpjPONCO173` (jnpjPONCO)
-- `jnpjPONCO213` (jnpjPONCO)
-- `jnpjPONCO218` (jnpjPONCO)
+- `108IvN` (108I)
+- `ATLAS_V9` (UNKNOWN)
+- `jnpjPONCO037` (jnpjPONCO)
+- `jnpjPONCO113` (jnpjPONCO)
+- `jnpjPONCO216` (jnpjPONCO)
+- `jnpjPONCO245` (jnpjPONCO)
+- `jnpjPONCO247` (jnpjPONCO)
+- `jnpjPONCO249` (jnpjPONCO)
+- `jnpjPONCO402` (jnpjPONCO)
+- `jnpjSCHZ047` (jnpjSCHZ)
+- `rOnc085` (rOnc)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

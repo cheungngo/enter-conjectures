@@ -1,5 +1,5 @@
 # Gene Context Pack: NFKB1 (`GENE:NFKB1`)
-- Studies: 55 | Suites: 16
+- Studies: 76 | Suites: 17
 
 ## Claims
 - `CLM-108DvQ-000` (108DvQ/108Dv): REPORTS_PRIMARY_FINDING `{'summary': 'GSE276957 REMEDIATED (fixed 9 misclassified 108CvO labels -> 16 Centenarians >=100y vs 9 <100y): 5/290 CpGs FDR<0.05 by group, 5/290 by continuous age; historical NFKB1 min q=0.0119.', 'title': 'GSE276957 EPICv2 (16 verified Centenarians >=100y vs 9 Offspring/Younger <100y; 290 target CpGs)'}` [dir=DIRECTION_UNSPECIFIED, grade=C, ceiling=Observational public-cohort inference]

@@ -1,7 +1,7 @@
 # GENE Dossier: HDAC1
 
 - **Canonical ID:** `GENE:HDAC1`
-- **Studies:** 44 | **Suites:** 20
+- **Studies:** 49 | **Suites:** 21
 
 ## Linked Atomic Claims
 - `CLM-107BvV-000` (`107BvV` / `107B`): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (107B-R2, ENTER-SIS 4.4, exec=A+, finding_grade=A, outcome=REPLICATED_MULTI_OMIC)', 'title': 'Live ChEMBL Multi-Compound Target Potency & HDAC1/ABAT Binding Audit'}`

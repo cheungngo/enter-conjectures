@@ -1,5 +1,5 @@
 # Gene Context Pack: HDAC1 (`GENE:HDAC1`)
-- Studies: 44 | Suites: 20
+- Studies: 49 | Suites: 21
 
 ## Claims
 - `CLM-107BvV-000` (107BvV/107B): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (107B-R2, ENTER-SIS 4.4, exec=A+, finding_grade=A, outcome=REPLICATED_MULTI_OMIC)', 'title': 'Live ChEMBL Multi-Compound Target Potency & HDAC1/ABAT Binding Audit'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

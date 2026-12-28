@@ -1,23 +1,24 @@
-# BRIDGE-016: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for LAG3
+# BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene HOMER1 converges across 4 suites (11 studies)
 
-- **Source Connection:** `CONN-00651` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.56` | **Priority Score:** `78.95`
+- **Source Connection:** `CONN-00030` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.59` | **Priority Score:** `75.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:LAG3 across 4 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:HOMER1 across 4 suites.
 
 ## Supporting Studies
-- `108IvN` (108I)
-- `ATLAS_V9` (UNKNOWN)
-- `jnpjPONCO037` (jnpjPONCO)
-- `jnpjPONCO113` (jnpjPONCO)
-- `jnpjPONCO216` (jnpjPONCO)
-- `jnpjPONCO245` (jnpjPONCO)
-- `jnpjPONCO247` (jnpjPONCO)
-- `jnpjPONCO249` (jnpjPONCO)
-- `jnpjPONCO402` (jnpjPONCO)
-- `rOnc085` (rOnc)
+- `105AvC` (105A)
+- `ASD052` (ASD)
+- `ASD452` (ASD)
+- `jnpjPONCO069` (jnpjPONCO)
+- `jnpjPONCO174` (jnpjPONCO)
+- `jnpjPONCO273` (jnpjPONCO)
+- `jnpjSCHZ059` (jnpjSCHZ)
+- `jnpjSCHZ076` (jnpjSCHZ)
+- `jnpjSCHZ093` (jnpjSCHZ)
+- `jnpjSCHZ132` (jnpjSCHZ)
+- `jnpjSCHZ239` (jnpjSCHZ)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

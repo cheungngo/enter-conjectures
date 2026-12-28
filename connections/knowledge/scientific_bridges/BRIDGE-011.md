@@ -1,22 +1,25 @@
-# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene TARDBP converges across 4 suites (9 studies)
+# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene KCNH2 converges across 4 suites (14 studies)
 
-- **Source Connection:** `CONN-00060` (`LINK-01`)
+- **Source Connection:** `CONN-00033` (`LINK-01`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.75` | **Priority Score:** `70.75`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:TARDBP across 4 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:KCNH2 across 4 suites.
 
 ## Supporting Studies
-- `ASD197` (ASD)
-- `jMolPSY235` (jMolPSY)
-- `jMolPSY250` (jMolPSY)
-- `jMolPSY307` (jMolPSY)
-- `jMolPSY334` (jMolPSY)
-- `jnpjPONCO017` (jnpjPONCO)
-- `jnpjPONCO108` (jnpjPONCO)
-- `jnpjPONCO159` (jnpjPONCO)
-- `rHMed149` (rHMed)
+- `ASD149` (ASD)
+- `jMolPSY296` (jMolPSY)
+- `jMolPSY319` (jMolPSY)
+- `jnpjSCHZ057` (jnpjSCHZ)
+- `jnpjSCHZ087` (jnpjSCHZ)
+- `jnpjSCHZ183` (jnpjSCHZ)
+- `jnpjSCHZ204` (jnpjSCHZ)
+- `jnpjSCHZ210` (jnpjSCHZ)
+- `jnpjSCHZ212` (jnpjSCHZ)
+- `jnpjSCHZ216` (jnpjSCHZ)
+- `jnpjSCHZ278` (jnpjSCHZ)
+- `rHMed092` (rHMed)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)
