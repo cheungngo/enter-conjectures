@@ -1,0 +1,67 @@
+{
+  "study_id": "EMOL12vY",
+  "suite": "EMOL12",
+  "track": "Track G",
+  "title": "Full-Suite EMCD Premise-Closure, EMCE 1-Minimal Counterexample Reduction & SIE 2.1 Streaming vs Exact-Median Drift Verification",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.4,
+  "finding_tier": "Tier A+",
+  "composite_priority_score": 91.9,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "EMOL11vY continuation",
+    "EMC06-A/B"
+  ],
+  "enter_mol_v090_contracts": [
+    "SIE-STREAMING",
+    "SIE-EXACT-MEDIAN",
+    "EMCE",
+    "EMCD",
+    "SEP-088",
+    "SEP-098"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_ldsc",
+    "enter_magma",
+    "cgr_enter"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vY",
+    "required_premises": 2,
+    "verified": 2,
+    "missing": 0,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 1.0,
+    "weighted_closure_deficit": 0,
+    "normalized_closure_deficit": 0.0,
+    "closed": true,
+    "applicable_rules": [],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "exact_pAct_corpus_n": 1817,
+    "streaming_mean_pAct": 6.6504,
+    "exact_median_pAct": 6.3468,
+    "mean_minus_median_skew": 0.3036,
+    "sd_pAct": 1.6121,
+    "mad_pAct": 1.1102,
+    "emce_1minimal_witness": [
+      "censoring_pooled"
+    ]
+  },
+  "open_obstructions": [],
+  "claim_summary": "Verified SIE 2.1 streaming mean (6.650) vs exact median (6.347) across 1817 exact ChEMBL pAct records (skew=+0.304) and confirmed EMCE 1-minimal counterexample reduction (SEP-098).",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A",
+  "decoupled_capstone": true,
+  "drift_id": "DRIFT-148"
+}

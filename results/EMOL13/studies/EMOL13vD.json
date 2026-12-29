@@ -1,0 +1,46 @@
+{
+  "study_id": "EMOL13vD",
+  "track": "Track A",
+  "title": "Tier D Firewall: Non-Physical Free-Energy & Censored-Assay Perturbation Leakage",
+  "enter_conjectures_anchor": "BRIDGE-001 / BRIDGE-004 / RULE-SEP-084",
+  "datasets": [
+    "DS-01",
+    "DS-12 (6 ChEMBL target panels, n=1200)"
+  ],
+  "enter_mol_contracts": [
+    "EMCE",
+    "EMCD"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "scientific_status": "CONTRADICTED",
+  "tier": "Tier D",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 99.0,
+  "firewall_triggered": true,
+  "metrics": {
+    "total_chembl_records": 1113,
+    "overall_censored_pct": 13.84,
+    "censored_pct_by_target": {
+      "ATP2A1": 25.0,
+      "BCL2": 14.0,
+      "ESR2": 6.5,
+      "MGMT": 9.5,
+      "NAMPT": 14.0,
+      "ODC1": 14.16
+    },
+    "naive_vs_exact_median_drift_pct": 3.9,
+    "sep084_firewall_enforced": true,
+    "sep099_boolean_closure_blocked": true
+  },
+  "key_finding": "TIER D FIREWALL TRIGGERED: 13.8% of live ChEMBL bioactivities across 6 EC-2026 targets are censored (< or >); naive inclusion shifts median potency by 3.9%, proving SEP-084 exclusion and blocking strict EMCD closure (SEP-099).",
+  "suite": "EMOL13",
+  "release": "EMOL13_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "D",
+  "certified_finding_tier": "D",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-149"
+}

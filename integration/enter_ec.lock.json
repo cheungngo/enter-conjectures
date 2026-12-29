@@ -9,7 +9,7 @@
   "legacy_studies_preserved": 147,
   "v8_entergeno_studies_preserved": 34,
   "v9_crosswalk_entergeno_studies_added": 59,
-  "total_studies": 10062,
+  "total_studies": 10143,
   "crosswalk_algorithms": [
     "ALG-01",
     "ALG-02",
@@ -137,8 +137,8 @@
       "C6"
     ]
   },
-  "version": "153.0.0",
-  "total_suites": 154,
+  "version": "154.0.0",
+  "total_suites": 157,
   "suite_entergeno3": {
     "series": "ENTERGENO-3",
     "enter_genomics_version": "0.9.0",
@@ -721,7 +721,7 @@
     "bridge006_firewall_split": "8/8 ERAD CNS-balanced vs 8/8 KYN peripheral-bias",
     "ursodiol_bystander_inflation": 50.284
   },
-  "grader_version": "2.137.0",
+  "grader_version": "2.138.0",
   "drift_issues": 130,
   "latest_suite": "EMOL11 (Phase III Second Suite, 27 studies)",
   "suite_conn04c_r1": {
@@ -1690,5 +1690,63 @@
     ],
     "pent_firewall_combined_fpr": 0.0453,
     "mondrian_conformal_cov": 0.748
+  },
+  "suites_emol12_emol14_r1": {
+    "suites": [
+      "EMOL12",
+      "EMOL13",
+      "EMOL14"
+    ],
+    "studies_added": 81,
+    "cumulative_emol_studies": 376,
+    "drift_ids": [
+      "DRIFT-148",
+      "DRIFT-149",
+      "DRIFT-150"
+    ],
+    "bare_asserts_eliminated": 41,
+    "path_leaks_scrubbed": 49,
+    "decoupled_governance_studies": 12,
+    "EMOL12": {
+      "src": {
+        "A+": 21,
+        "D": 4,
+        "A": 2
+      },
+      "cert": {
+        "A": 6,
+        "A+": 17,
+        "D": 4
+      },
+      "sealed": 35,
+      "root": "e69746b5f11d708a341dd7523bcaef8bd77248c3ff6420b27cd7c866c095a2be"
+    },
+    "EMOL13": {
+      "src": {
+        "A+": 22,
+        "A": 1,
+        "D": 4
+      },
+      "cert": {
+        "A": 5,
+        "A+": 18,
+        "D": 4
+      },
+      "sealed": 30,
+      "root": "07b276019d51e8f1d408f073e5df84d41bdb81a62dd8b29ad21cbd8ea6dec8c7"
+    },
+    "EMOL14": {
+      "src": {
+        "A+": 23,
+        "D": 4
+      },
+      "cert": {
+        "A": 4,
+        "A+": 19,
+        "D": 4
+      },
+      "sealed": 30,
+      "root": "195401cce7948d79e3eec6ebcb4c35235f82addb2668fd7cbf1656483e0c6464"
+    }
   }
 }

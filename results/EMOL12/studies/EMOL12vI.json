@@ -1,0 +1,231 @@
+{
+  "study_id": "EMOL12vI",
+  "suite": "EMOL12",
+  "track": "Track C",
+  "title": "ChEMBL & BindingDB Censored-Qualifier Separation Audit (RULE-SEP-084): Exact Point-Valued Fibres vs Censored Pooling Drift",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.4,
+  "finding_tier": "Tier A+",
+  "composite_priority_score": 92.3,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "EMOL06-EMOL11 bioassay integrity",
+    "EMC02-A/B"
+  ],
+  "enter_mol_v090_contracts": [
+    "TRACE",
+    "SIE-EXACT-MEDIAN",
+    "SIE-STREAMING",
+    "SEP-084",
+    "SEP-085"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_mr",
+    "cgr_enter"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vI",
+    "required_premises": 2,
+    "verified": 2,
+    "missing": 0,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 1.0,
+    "weighted_closure_deficit": 0,
+    "normalized_closure_deficit": 0.0,
+    "closed": true,
+    "applicable_rules": [],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "targets_audited": 12,
+    "total_bioactivities": 3000,
+    "exact_relation_n": 2347,
+    "censored_relation_n": 397,
+    "overall_censored_fraction": 0.1447,
+    "max_median_drift_gene": "HCRTR1",
+    "max_median_drift_pct": 3541.03,
+    "per_target_summary": {
+      "KCNH2": {
+        "total_fetched": 250,
+        "exact_n": 233,
+        "censored_n": 17,
+        "censored_frac": 0.068,
+        "median_exact_nM": 1500.0,
+        "median_pooled_nM": 1900.0,
+        "censoring_median_drift_pct": 26.67,
+        "assay_types": {
+          "B": 190,
+          "F": 59,
+          "T": 1
+        },
+        "top_std_type": "Ki"
+      },
+      "VHL": {
+        "total_fetched": 250,
+        "exact_n": 221,
+        "censored_n": 16,
+        "censored_frac": 0.0675,
+        "median_exact_nM": 1200.0,
+        "median_pooled_nM": 1399.59,
+        "censoring_median_drift_pct": 16.63,
+        "assay_types": {
+          "B": 250
+        },
+        "top_std_type": "IC50"
+      },
+      "MAPK3": {
+        "total_fetched": 250,
+        "exact_n": 126,
+        "censored_n": 84,
+        "censored_frac": 0.4,
+        "median_exact_nM": 30.3,
+        "median_pooled_nM": 100.5,
+        "censoring_median_drift_pct": 231.68,
+        "assay_types": {
+          "B": 249,
+          "F": 1
+        },
+        "top_std_type": "Inhibition"
+      },
+      "ABAT": {
+        "total_fetched": 250,
+        "exact_n": 125,
+        "censored_n": 13,
+        "censored_frac": 0.0942,
+        "median_exact_nM": 3.14,
+        "median_pooled_nM": 3.98,
+        "censoring_median_drift_pct": 26.75,
+        "assay_types": {
+          "B": 249,
+          "F": 1
+        },
+        "top_std_type": "Inhibition"
+      },
+      "ATP2A2": {
+        "total_fetched": 250,
+        "exact_n": 196,
+        "censored_n": 48,
+        "censored_frac": 0.1967,
+        "median_exact_nM": 1400.0,
+        "median_pooled_nM": 1586.5,
+        "censoring_median_drift_pct": 13.32,
+        "assay_types": {
+          "B": 250
+        },
+        "top_std_type": "IC50"
+      },
+      "ESR1": {
+        "total_fetched": 250,
+        "exact_n": 215,
+        "censored_n": 13,
+        "censored_frac": 0.057,
+        "median_exact_nM": 14.8,
+        "median_pooled_nM": 22.0,
+        "censoring_median_drift_pct": 48.65,
+        "assay_types": {
+          "B": 214,
+          "F": 36
+        },
+        "top_std_type": "IC50"
+      },
+      "FAAH": {
+        "total_fetched": 250,
+        "exact_n": 228,
+        "censored_n": 15,
+        "censored_frac": 0.0617,
+        "median_exact_nM": 50.0,
+        "median_pooled_nM": 65.0,
+        "censoring_median_drift_pct": 30.0,
+        "assay_types": {
+          "B": 250
+        },
+        "top_std_type": "Ki"
+      },
+      "GLP1R": {
+        "total_fetched": 250,
+        "exact_n": 220,
+        "censored_n": 19,
+        "censored_frac": 0.0795,
+        "median_exact_nM": 37.5,
+        "median_pooled_nM": 35.0,
+        "censoring_median_drift_pct": 6.67,
+        "assay_types": {
+          "B": 136,
+          "F": 114
+        },
+        "top_std_type": "EC50"
+      },
+      "SIRT5": {
+        "total_fetched": 250,
+        "exact_n": 182,
+        "censored_n": 37,
+        "censored_frac": 0.1689,
+        "median_exact_nM": 3300.0,
+        "median_pooled_nM": 5500.0,
+        "censoring_median_drift_pct": 66.67,
+        "assay_types": {
+          "B": 249,
+          "F": 1
+        },
+        "top_std_type": "IC50"
+      },
+      "OPRM1": {
+        "total_fetched": 250,
+        "exact_n": 228,
+        "censored_n": 9,
+        "censored_frac": 0.038,
+        "median_exact_nM": 48.5,
+        "median_pooled_nM": 55.0,
+        "censoring_median_drift_pct": 13.4,
+        "assay_types": {
+          "B": 204,
+          "F": 46
+        },
+        "top_std_type": "Ki"
+      },
+      "HCRTR1": {
+        "total_fetched": 250,
+        "exact_n": 159,
+        "censored_n": 90,
+        "censored_frac": 0.3614,
+        "median_exact_nM": 39.0,
+        "median_pooled_nM": 1420.0,
+        "censoring_median_drift_pct": 3541.03,
+        "assay_types": {
+          "B": 103,
+          "F": 147
+        },
+        "top_std_type": "EC50"
+      },
+      "HCRTR2": {
+        "total_fetched": 250,
+        "exact_n": 214,
+        "censored_n": 36,
+        "censored_frac": 0.144,
+        "median_exact_nM": 53.06,
+        "median_pooled_nM": 127.945,
+        "censoring_median_drift_pct": 141.13,
+        "assay_types": {
+          "B": 80,
+          "F": 170
+        },
+        "top_std_type": "EC50"
+      }
+    }
+  },
+  "open_obstructions": [],
+  "claim_summary": "Audited 3000 live ChEMBL bioactivities across 12 EMOL12 hubs: 397 (14.5%) are censored (>/<); pooling shifted HCRTR1 median IC50 by 3541.0% (SEP-084).",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-148"
+}

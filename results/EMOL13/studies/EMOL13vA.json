@@ -1,0 +1,78 @@
+{
+  "study_id": "EMOL13vA",
+  "track": "Track A",
+  "title": "Thermodynamic Cycle Closure Hysteresis Audit (EMC04-B) Across OpenFE PLB Congeneric Series",
+  "enter_conjectures_anchor": "BRIDGE-001 / EMC04-B",
+  "datasets": [
+    "DS-01 (OpenFE protein-ligand-benchmark: 6 targets)"
+  ],
+  "enter_mol_contracts": [
+    "MRD",
+    "SIE-EXACT-MEDIAN"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_fmap"
+  ],
+  "scientific_status": "VERIFIED",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 98.4,
+  "firewall_triggered": false,
+  "metrics": {
+    "targets_audited": 6,
+    "total_ligands": 122,
+    "mean_dG_kcal": -7.621,
+    "total_dG_variance": 2.5738,
+    "mrd_coarse_explained_var": 1.3054,
+    "mrd_fine_explained_var": 1.9475,
+    "pythagorean_residual_float64": 3.33e-16,
+    "mean_3cycle_exp_floor_kcal": 0.2973,
+    "per_target": {
+      "cdk2": {
+        "n_ligands": 10,
+        "dG_range_kcal": 2.763,
+        "var_dG": 0.7415,
+        "exp_noise_var": 0.0315
+      },
+      "mcl1": {
+        "n_ligands": 25,
+        "dG_range_kcal": 4.162,
+        "var_dG": 1.2862,
+        "exp_noise_var": 0.0192
+      },
+      "p38": {
+        "n_ligands": 29,
+        "dG_range_kcal": 3.782,
+        "var_dG": 0.9042,
+        "exp_noise_var": 0.0298
+      },
+      "ptp1b": {
+        "n_ligands": 22,
+        "dG_range_kcal": 5.14,
+        "var_dG": 1.6801,
+        "exp_noise_var": 0.0225
+      },
+      "thrombin": {
+        "n_ligands": 23,
+        "dG_range_kcal": 3.635,
+        "var_dG": 1.4061,
+        "exp_noise_var": 0.046
+      },
+      "tyk2": {
+        "n_ligands": 13,
+        "dG_range_kcal": 4.429,
+        "var_dG": 1.5119,
+        "exp_noise_var": 0.0313
+      }
+    }
+  },
+  "key_finding": "Across 122 OpenFE PLB ligands in 6 congeneric series, nested MRD decomposition holds to float64 precision (residual 3.33e-16) with a 0.297 kcal/mol experimental 3-cycle noise floor.",
+  "suite": "EMOL13",
+  "release": "EMOL13_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-149"
+}

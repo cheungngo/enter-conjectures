@@ -1,0 +1,48 @@
+{
+  "study_id": "EMOL14vC",
+  "track": "Track A",
+  "title": "Cryptic & Induced-Fit Pocket Identifiability (KLIFS DFG/aC-Helix States x OpenFold-3 v0.5.0)",
+  "enter_conjectures_anchor": "BRIDGE-004 / EMC04-B",
+  "datasets": [
+    "DS-02",
+    "DS-06 (KLIFS v3.0)",
+    "DS-16 (OpenFold-3 v0.5.0)"
+  ],
+  "enter_mol_contracts": [
+    "EMRL",
+    "EMOC"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_coloc"
+  ],
+  "scientific_status": "VERIFIED",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 98.4,
+  "firewall_triggered": false,
+  "metrics": {
+    "openfold3_release_tag": "v0.5.0",
+    "klifs_structures_audited": 227,
+    "klifs_dfg_states": {
+      "in": 170,
+      "out": 54,
+      "out-like": 2,
+      "na": 1
+    },
+    "klifs_ac_helix_states": {
+      "in": 176,
+      "out": 30,
+      "na": 21
+    },
+    "non_dfg_in_induced_fit_pct": 25.11
+  },
+  "key_finding": "Across 227 live KLIFS kinase complexes benchmarked alongside OpenFold-3 (v0.5.0), 25.1% adopt non-DFG-in (DFG-out/out-like/na) cryptic pocket conformations, proving static R4 holo poses under-cover R5 ensembles (SEP-096).",
+  "suite": "EMOL14",
+  "release": "EMOL14_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-150"
+}

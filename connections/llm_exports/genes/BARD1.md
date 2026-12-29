@@ -1,5 +1,5 @@
 # Gene Context Pack: BARD1 (`GENE:BARD1`)
-- Studies: 45 | Suites: 28
+- Studies: 46 | Suites: 29
 
 ## Claims
 - `CLM-083FvM-000` (083FvM/083F): REPORTS_PRIMARY_FINDING `{'summary': 'Amphibian BRCA1-BARD1 Comparative Genomic & Annotation Completeness Audit (Explicit Evidence Categories) — Live 083F v2.0 empirical execution (2 datasets, 1 bot_MISS witnesses)', 'title': 'Amphibian BRCA1-BARD1 Comparative Genomic & Annotation Completeness Audit (Explicit Evidence Categories)'}` [dir=DIRECTION_UNSPECIFIED, grade=U, ceiling=Observational public-cohort inference]

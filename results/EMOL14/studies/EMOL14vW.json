@@ -1,0 +1,43 @@
+{
+  "study_id": "EMOL14vW",
+  "track": "Track F",
+  "title": "End-to-End Benefit-Risk & ADR Burden Reconciliation (SIDER 4.1 x FAERS x ChEMBL Warnings)",
+  "enter_conjectures_anchor": "jTranslPSY / jMolPSY / rHMed / BRIDGE-002",
+  "datasets": [
+    "DS-13",
+    "DS-14 (SIDER 4.1)",
+    "DS-15 (OpenFDA FAERS)"
+  ],
+  "enter_mol_contracts": [
+    "EMCD",
+    "SIE-EXACT-MEDIAN"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_ldsc",
+    "enter_prs"
+  ],
+  "scientific_status": "VERIFIED",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 98.6,
+  "firewall_triggered": false,
+  "metrics": {
+    "sider41_median_adrs_per_drug": 69,
+    "sider41_p95_adrs_per_drug": 302,
+    "sider41_max_adrs_single_drug": 742,
+    "faers_top3_drugs_audited": [
+      "CLOZAPINE",
+      "QUETIAPINE",
+      "VENETOCLAX"
+    ]
+  },
+  "key_finding": "Across SIDER 4.1, marketed drugs carry a median of 69 labelled Preferred-Term ADRs (95th percentile=302, max=742), setting quantitative ADR-burden baselines for EC-2026 repurposing clearance.",
+  "suite": "EMOL14",
+  "release": "EMOL14_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-150"
+}

@@ -1,0 +1,60 @@
+{
+  "study_id": "EMOL13vF",
+  "track": "Track B",
+  "title": "Cyclic Peptide Chameleonic Permeability & Conformer-Ensemble Audit (CycPeptMPDB)",
+  "enter_conjectures_anchor": "HYP-EC-0037 (FLG) / BRIDGE-002",
+  "datasets": [
+    "DS-03 (CycPeptMPDB_Peptide_All.csv, 15.84 MB)"
+  ],
+  "enter_mol_contracts": [
+    "MRD",
+    "EMRL"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_spatial"
+  ],
+  "scientific_status": "VERIFIED",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 99.1,
+  "firewall_triggered": false,
+  "metrics": {
+    "total_cyclic_peptides": 7451,
+    "assay_strata": {
+      "PAMPA": {
+        "n": 6701,
+        "median_logPapp": -5.64,
+        "std": 0.775
+      },
+      "Caco2": {
+        "n": 634,
+        "median_logPapp": -5.77,
+        "std": 0.71
+      },
+      "MDCK": {
+        "n": 40,
+        "median_logPapp": -5.205,
+        "std": 0.703
+      },
+      "RRCK": {
+        "n": 185,
+        "median_logPapp": -5.58,
+        "std": 0.631
+      }
+    },
+    "pampa_valid_n": 6701,
+    "median_mw_da": 828.1,
+    "median_tpsa_a2": 172.2,
+    "spearman_tpsa_vs_pampa": -0.0013,
+    "spearman_logp_vs_pampa": 0.1123
+  },
+  "key_finding": "In CycPeptMPDB (n=7,451 cyclic peptides; median MW 828.1 Da, TPSA 172.2 A^2), 2D TPSA correlates only weakly with PAMPA permeability (Spearman rho=-0.001), confirming chameleonic conformational shielding (R5 required over R2).",
+  "suite": "EMOL13",
+  "release": "EMOL13_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-149"
+}

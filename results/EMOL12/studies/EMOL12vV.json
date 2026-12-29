@@ -1,0 +1,66 @@
+{
+  "study_id": "EMOL12vV",
+  "suite": "EMOL12",
+  "track": "Track F",
+  "title": "Shared Training-Corpus & Dataset-Lineage Effective Sample Size (N_eff) Compression Audit Across Molecular Benchmarks",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.0,
+  "finding_tier": "Tier A+",
+  "composite_priority_score": 91.1,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "enter-connections 12824 overlap pairs",
+    "PROBLEM-014",
+    "HYP-0007"
+  ],
+  "enter_mol_v090_contracts": [
+    "EMC05-B",
+    "EMAB",
+    "SEP-088"
+  ],
+  "enter_genomics_packages": [
+    "enter_ldsc",
+    "enter_coloc",
+    "enter_core"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vV",
+    "required_premises": 2,
+    "verified": 2,
+    "missing": 0,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 1.0,
+    "weighted_closure_deficit": 0,
+    "normalized_closure_deficit": 0.0,
+    "closed": true,
+    "applicable_rules": [],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "nominal_benchmark_sources_M": 5,
+    "galwey_n_eff": 2.54,
+    "compression_ratio_galwey": 0.508,
+    "meff_sqrt_eig": 4.048,
+    "eigenvalues": [
+      0.2721,
+      0.3368,
+      0.4539,
+      1.047,
+      2.8903
+    ]
+  },
+  "open_obstructions": [],
+  "claim_summary": "Demonstrated lineage-induced effective sample size compression across 5 public molecular corpora (N_eff = 2.54 vs nominal M = 5; 49.2% redundancy), grounding HYP-0007 & PROBLEM-014.",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-148"
+}

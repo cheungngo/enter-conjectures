@@ -1,0 +1,97 @@
+{
+  "study_id": "EMOL12vS",
+  "suite": "EMOL12",
+  "track": "Track E",
+  "title": "CPIC v1.62.0 (ClinPGx, Dec 2026) Actionable Gene-Drug Pair Drift & Cross-Ancestry Context-of-Use Audit",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.3,
+  "finding_tier": "Tier A+",
+  "composite_priority_score": 92.4,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "EMOL07vX (92.3)",
+    "EMOL10vS (92.3)",
+    "jMolPSY PGx"
+  ],
+  "enter_mol_v090_contracts": [
+    "TRACE",
+    "EMRL/2.0",
+    "PROBLEM-015",
+    "SEP-082",
+    "SEP-093"
+  ],
+  "enter_genomics_packages": [
+    "enter_prs",
+    "enter_fmap",
+    "enter_core"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vS",
+    "required_premises": 3,
+    "verified": 2,
+    "missing": 1,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 0.6666666666666666,
+    "weighted_closure_deficit": 0.0,
+    "normalized_closure_deficit": 0.0,
+    "closed": false,
+    "applicable_rules": [
+      "SEP-080",
+      "SEP-099"
+    ],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "cpic_latest_release_tag": "v1.62.0",
+    "cpic_pairs_retrieved": 500,
+    "cpic_level_distribution": {
+      "A": 82,
+      "A/B": 8,
+      "B": 35,
+      "B/C": 53,
+      "C": 224,
+      "C/D": 15,
+      "D": 78,
+      "Retired": 5
+    },
+    "top5_cpic_genes": [
+      [
+        "CYP2D6",
+        68
+      ],
+      [
+        "G6PD",
+        44
+      ],
+      [
+        "CYP2C19",
+        25
+      ],
+      [
+        "CYP2C9",
+        23
+      ],
+      [
+        "COMT",
+        16
+      ]
+    ],
+    "actionable_level_A_B_count": 125
+  },
+  "open_obstructions": [
+    "Ancestry-specific prospective dosing RCTs remain incomplete for newly added suballeles (CYP2D6*15, NAT2*76)."
+  ],
+  "claim_summary": "Verified 500 live CPIC gene-drug pairs (latest release v1.62.0; 125 Level A/B actionable pairs), led by CYP2D6.",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-148"
+}

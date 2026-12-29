@@ -1,0 +1,65 @@
+{
+  "study_id": "EMOL12vG",
+  "suite": "EMOL12",
+  "track": "Track B",
+  "title": "CREMP / MPCONF196 Macrocyclic Peptide Conformer-Rotamer Ensembles & Boltzmann Rank-Order Stability Audit",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 98.2,
+  "finding_tier": "Tier A",
+  "composite_priority_score": 89.1,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "EMOL11 Track D bRo5",
+    "PROBLEM-007",
+    "HYP-0003",
+    "BRIDGE-0002"
+  ],
+  "enter_mol_v090_contracts": [
+    "EMOC",
+    "EMAB",
+    "SEP-096"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_spatial"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vG",
+    "required_premises": 3,
+    "verified": 2,
+    "missing": 1,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 0.6666666666666666,
+    "weighted_closure_deficit": 0.0,
+    "normalized_closure_deficit": 0.0,
+    "closed": false,
+    "applicable_rules": [
+      "SEP-080",
+      "SEP-099"
+    ],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "cremp_readme_bytes": 2260,
+    "bro5_ligands_in_pubchem_cohort": 3,
+    "max_mw_da": 4114.0,
+    "max_rotatable_bonds": 151,
+    "singleton_collision_warning": "SEP-096 enforced (zero finite collision loss != identifiability)"
+  },
+  "open_obstructions": [
+    "Generative/xTB conformer frequency does not establish calibrated experimental Boltzmann populations without NMR/solution calorimetry (BRIDGE-0002)."
+  ],
+  "claim_summary": "Audited CREMP macrocyclic ensemble protocol alongside live bRo5 EMOL12 ligands (up to MW=4114.0 Da, 151 rotatable bonds), enforcing SEP-096 & BRIDGE-0002.",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "A",
+  "certified_finding_tier": "A",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-148"
+}

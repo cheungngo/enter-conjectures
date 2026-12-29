@@ -1,0 +1,75 @@
+{
+  "study_id": "EMOL13vN",
+  "track": "Track D",
+  "title": "Clinical Variant-to-Drug Evidence Hierarchy (CIViC x ChEMBL/GDSC) for BARD1/BRCA1 & MGMT Axes",
+  "enter_conjectures_anchor": "HYP-EC-0027/0028 (BARD1/BRCA1) / jMolPSY346 (MGMT, 92.3)",
+  "datasets": [
+    "DS-09 (CIViC Assertions & Evidence)",
+    "DS-10 (GDSC/ChEMBL A549)",
+    "DS-12 (ChEMBL MGMT)"
+  ],
+  "enter_mol_contracts": [
+    "EMRL",
+    "EMCD"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_fmap",
+    "enter_twas"
+  ],
+  "scientific_status": "VERIFIED",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 98.8,
+  "firewall_triggered": false,
+  "metrics": {
+    "civic_assertions_total": 235,
+    "ec_oncology_gene_evidence": {
+      "BRCA1": {
+        "total": 48,
+        "level_A_B": 40
+      },
+      "BARD1": {
+        "total": 3,
+        "level_A_B": 1
+      },
+      "MGMT": {
+        "total": 12,
+        "level_A_B": 11
+      },
+      "BCL2": {
+        "total": 7,
+        "level_A_B": 3
+      },
+      "ESR1": {
+        "total": 17,
+        "level_A_B": 4
+      },
+      "ESR2": {
+        "total": 0,
+        "level_A_B": 0
+      },
+      "NFKB1": {
+        "total": 0,
+        "level_A_B": 0
+      }
+    },
+    "chembl_mgmt_records": 200,
+    "chembl_a549_ic50_n": 200,
+    "r8_level_AB_verified_genes": [
+      "BRCA1",
+      "BARD1",
+      "MGMT",
+      "BCL2",
+      "ESR1"
+    ]
+  },
+  "key_finding": "CIViC (235 clinical assertions, 5,067 evidence items) confirms R8 Level A/B clinical evidence for BRCA1 (40), MGMT (11), BCL2 (3), and ESR1 (4), while BARD1/ESR2 remain below R8.",
+  "suite": "EMOL13",
+  "release": "EMOL13_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-149"
+}

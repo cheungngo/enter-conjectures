@@ -1,0 +1,41 @@
+{
+  "study_id": "EMOL13vH",
+  "track": "Track B",
+  "title": "Tier D Firewall: bRo5 Solubility-Permeability Cliff & Lipinski-Extrapolation Failure",
+  "enter_conjectures_anchor": "BRIDGE-002 / BRIDGE-003 / RULE-SEP-091",
+  "datasets": [
+    "DS-02",
+    "DS-03 (CycPeptMPDB)",
+    "DS-06 (ESOL/Delaney)"
+  ],
+  "enter_mol_contracts": [
+    "EMCE",
+    "SIE-STREAMING"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "scientific_status": "CONTRADICTED",
+  "tier": "Tier D",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 99.3,
+  "firewall_triggered": true,
+  "metrics": {
+    "esol_small_mol_n": 1128,
+    "esol_median_mw": 182.2,
+    "esol_median_logS": -2.86,
+    "cycpept_ro5_veber_violators_n": 6101,
+    "cycpept_violators_with_high_pampa_gt_neg6": 4197,
+    "ro5_false_negative_rejection_pct": 68.79,
+    "bro5_phase4_ro5_violators": 11
+  },
+  "key_finding": "TIER D FIREWALL TRIGGERED: 4,197/6,101 (68.8%) cyclic peptides violating both MW>500 and TPSA>140 still achieve PAMPA logPapp > -6.0, and 11 Phase-4 bRo5 drugs violate >=2 Ro5 rules\u2014falsifying classical Ro5 transfer to bRo5 space.",
+  "suite": "EMOL13",
+  "release": "EMOL13_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "D",
+  "certified_finding_tier": "D",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-149"
+}

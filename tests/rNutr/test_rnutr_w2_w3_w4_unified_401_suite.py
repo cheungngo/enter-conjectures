@@ -125,7 +125,7 @@ def test_06_zero_tmp_path_leaks_and_zero_bare_asserts():
 
 
 def test_07_decoupled_grader_calibration_401_studies():
-    fg_path = REPO_ROOT / "results" / "grader" / "finding_grades_all_10062_studies.json"
+    fg_path = REPO_ROOT / "results" / "grader" / "finding_grades_all_10143_studies.json"
     _check(fg_path.is_file(), f"Missing 4062 finding grades: {fg_path}")
     fg = json.loads(fg_path.read_text(encoding="utf-8"))
     findings = fg["findings"] if isinstance(fg, dict) and "findings" in fg else fg

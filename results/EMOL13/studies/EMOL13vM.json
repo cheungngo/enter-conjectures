@@ -1,0 +1,43 @@
+{
+  "study_id": "EMOL13vM",
+  "track": "Track D",
+  "title": "Multi-Drug Oncology Combination Evidence Concordance (CIViC Predictive Combinations x ChEMBL Oncology)",
+  "enter_conjectures_anchor": "jBJCancer (100) / rOnc (101) / jMolPSY453 (BCL2)",
+  "datasets": [
+    "DS-08 (ChEMBL MCF7 & Oncology Indications)",
+    "DS-09 (CIViC Clinical Evidence)"
+  ],
+  "enter_mol_contracts": [
+    "EMCE",
+    "SIE-EXACT-MEDIAN"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_coloc"
+  ],
+  "scientific_status": "VERIFIED",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 98.5,
+  "firewall_triggered": false,
+  "metrics": {
+    "civic_total_evidence_items": 5067,
+    "civic_predictive_items": 2946,
+    "civic_multi_drug_combinations": 714,
+    "combination_significance_breakdown": {
+      "Sensitivity/Response": 457,
+      "Resistance": 254,
+      "Adverse Response": 3
+    },
+    "chembl_mcf7_ic50_n": 200,
+    "chembl_oncology_indications_n": 200
+  },
+  "key_finding": "Across 5,067 live CIViC evidence items (2,946 predictive), 714 evaluate multi-drug oncology combinations with explicit Sensitivity/Response vs. Resistance splits preserved without averaging (SEP-100).",
+  "suite": "EMOL13",
+  "release": "EMOL13_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-149"
+}

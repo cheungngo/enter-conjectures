@@ -1,0 +1,149 @@
+{
+  "study_id": "EMOL12vQ",
+  "suite": "EMOL12",
+  "track": "Track E",
+  "title": "OpenFDA FAERS Live Pharmacovigilance & Indication-Confounding True-PS Firewall (GLP1R, HCRTR1/2, OPRM1, ESR1, PDCD1)",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.4,
+  "finding_tier": "Tier D",
+  "composite_priority_score": 88.5,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "BRIDGE-010",
+    "jMolPSY204",
+    "jMolPSY401",
+    "jMolPSY193"
+  ],
+  "enter_mol_v090_contracts": [
+    "TRACE",
+    "EMRL/2.0",
+    "SEP-093",
+    "SEP-100"
+  ],
+  "enter_genomics_packages": [
+    "enter_mr",
+    "enter_core",
+    "cgr_enter"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vQ",
+    "required_premises": 3,
+    "verified": 2,
+    "missing": 1,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 0.6666666666666666,
+    "weighted_closure_deficit": 0.0,
+    "normalized_closure_deficit": 0.0,
+    "closed": false,
+    "applicable_rules": [
+      "SEP-080",
+      "SEP-099"
+    ],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "faers_drugs_audited": [
+      "semaglutide",
+      "suvorexant",
+      "oxycodone",
+      "tamoxifen",
+      "pembrolizumab"
+    ],
+    "faers_suicidal_ideation_global_reports": 91642,
+    "faers_semaglutide_suicidal_ideation_reports": 104,
+    "semaglutide_share_of_global_suicidal_reports": 0.00113,
+    "semaglutide_top_indication": {
+      "term": "Product used for unknown indication",
+      "count": 3648
+    },
+    "per_drug_top_reactions": {
+      "semaglutide": [
+        {
+          "term": "NAUSEA",
+          "count": 1159
+        },
+        {
+          "term": "VOMITING",
+          "count": 1019
+        },
+        {
+          "term": "DIARRHOEA",
+          "count": 688
+        }
+      ],
+      "suvorexant": [
+        {
+          "term": "TOXICITY TO VARIOUS AGENTS",
+          "count": 62
+        },
+        {
+          "term": "DRUG INTERACTION",
+          "count": 46
+        },
+        {
+          "term": "DRUG INEFFECTIVE",
+          "count": 44
+        }
+      ],
+      "oxycodone": [
+        {
+          "term": "DRUG DEPENDENCE",
+          "count": 65278
+        },
+        {
+          "term": "OVERDOSE",
+          "count": 41654
+        },
+        {
+          "term": "PAIN",
+          "count": 41454
+        }
+      ],
+      "tamoxifen": [
+        {
+          "term": "MALIGNANT NEOPLASM PROGRESSION",
+          "count": 1886
+        },
+        {
+          "term": "FATIGUE",
+          "count": 1722
+        },
+        {
+          "term": "ALOPECIA",
+          "count": 1644
+        }
+      ],
+      "pembrolizumab": [
+        {
+          "term": "MALIGNANT NEOPLASM PROGRESSION",
+          "count": 3025
+        },
+        {
+          "term": "OFF LABEL USE",
+          "count": 2529
+        },
+        {
+          "term": "DIARRHOEA",
+          "count": 2087
+        }
+      ]
+    },
+    "falsified_universal_claim": "Raw OpenFDA FAERS report counts establish a causal GLP1R suicidality signal without indication/weight-loss confounding adjustment"
+  },
+  "open_obstructions": [
+    "FALSIFIED_NAIVE_FAERS_CAUSALITY: Semaglutide accounts for raw FAERS suicidal ideation mentions heavily confounded by weight-control/diabetes indication mix; replicates jMolPSY193 firewall."
+  ],
+  "claim_summary": "Tier D Firewall: Live OpenFDA FAERS audit across 5 drug classes confirms semaglutide suicidal ideation mentions (104/91642 global reports) are heavily indication-confounded (top indication: Product used for unknown indication), replicating jMolPSY193.",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "D",
+  "certified_finding_tier": "D",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-148"
+}

@@ -23,7 +23,7 @@ All contradictions are preserved without automatic resolution (`ENTER-KIS 1.0` `
 | `TENS-0017` | `CONTEXT_DEPENDENCE` | `GENE:DOHH` | DOHH shows positive support in 083FvD (083F, grade A+) but refuted/negative outcome in symmap040 (SymMap, grade D). |
 | `TENS-0018` | `CONTEXT_DEPENDENCE` | `GENE:EIF5A` | EIF5A shows positive support in 083FvD (083F, grade A+) but refuted/negative outcome in CONN02vF (CONN02, grade D). |
 | `TENS-0019` | `CONTEXT_DEPENDENCE` | `GENE:EPHX2` | EPHX2 shows positive support in 104DvP (104D, grade A+) but refuted/negative outcome in rTCM361 (rTCM, grade D). |
-| `TENS-0020` | `CONTEXT_DEPENDENCE` | `GENE:ESR1` | ESR1 shows positive support in 111CvD (111C, grade A+) but refuted/negative outcome in jBJCancer374 (jBJCancer, grade D) |
+| `TENS-0020` | `CONTEXT_DEPENDENCE` | `GENE:ESR1` | ESR1 shows positive support in 111CvD (111C, grade A+) but refuted/negative outcome in EMOL12vQ (EMOL12, grade D). |
 | `TENS-0021` | `CONTEXT_DEPENDENCE` | `GENE:ESR2` | ESR2 shows positive support in 111CvD (111C, grade A+) but refuted/negative outcome in pttChiMed343 (pttChiMed, grade D) |
 | `TENS-0022` | `CONTEXT_DEPENDENCE` | `GENE:FAAH` | FAAH shows positive support in 104AvA (104A, grade A+) but refuted/negative outcome in jMolPSY419 (jMolPSY, grade D). |
 | `TENS-0023` | `CONTEXT_DEPENDENCE` | `GENE:FLG` | FLG shows positive support in ASD177 (ASD, grade A+) but refuted/negative outcome in jGeroSci094 (jGeroSci, grade D). |
@@ -50,7 +50,7 @@ All contradictions are preserved without automatic resolution (`ENTER-KIS 1.0` `
 | `TENS-0044` | `CONTEXT_DEPENDENCE` | `GENE:NUP93` | NUP93 shows positive support in CONN01vA (CONN01, grade A+) but refuted/negative outcome in jTranslPSY121 (jTranslPSY, g |
 | `TENS-0045` | `CONTEXT_DEPENDENCE` | `GENE:ODC1` | ODC1 shows positive support in ASD034 (ASD, grade A+) but refuted/negative outcome in CONN01BvD (CONN01B, grade D). |
 | `TENS-0046` | `CONTEXT_DEPENDENCE` | `GENE:ORAI1` | ORAI1 shows positive support in ASD043 (ASD, grade A+) but refuted/negative outcome in CONN01BvD (CONN01B, grade D). |
-| `TENS-0047` | `CONTEXT_DEPENDENCE` | `GENE:PDCD1` | PDCD1 shows positive support in 108IvN (108I, grade A+) but refuted/negative outcome in jGeroSci043 (jGeroSci, grade D). |
+| `TENS-0047` | `CONTEXT_DEPENDENCE` | `GENE:PDCD1` | PDCD1 shows positive support in 108IvN (108I, grade A+) but refuted/negative outcome in EMOL12vQ (EMOL12, grade D). |
 | `TENS-0048` | `CONTEXT_DEPENDENCE` | `GENE:PDE4C` | PDE4C shows positive support in 103EvB (103E, grade A+) but refuted/negative outcome in pttChiMed018 (pttChiMed, grade D |
 | `TENS-0049` | `CONTEXT_DEPENDENCE` | `GENE:POLE` | POLE shows positive support in 109AvH (109A, grade A) but refuted/negative outcome in jBJCancer045 (jBJCancer, grade D). |
 | `TENS-0050` | `CONTEXT_DEPENDENCE` | `GENE:SARM1` | SARM1 shows positive support in 110AvJ (110A, grade A+) but refuted/negative outcome in CONN04vA (CONN04, grade D). |

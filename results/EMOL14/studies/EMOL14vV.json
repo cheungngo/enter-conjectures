@@ -1,0 +1,50 @@
+{
+  "study_id": "EMOL14vV",
+  "track": "Track F",
+  "title": "Labelled vs. Post-Market Adverse-Event Divergence (Official SIDER 4.1 x OpenFDA FAERS)",
+  "enter_conjectures_anchor": "jTranslPSY / rDrugN / rHMed",
+  "datasets": [
+    "DS-14 (Official SIDER 4.1: 2.76 MB)",
+    "DS-15 (OpenFDA FAERS Clozapine/Quetiapine/Venetoclax)"
+  ],
+  "enter_mol_contracts": [
+    "SIE-STREAMING",
+    "EMCE"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_mr"
+  ],
+  "scientific_status": "VERIFIED",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 99.2,
+  "firewall_triggered": false,
+  "metrics": {
+    "sider41_drugs": 1430,
+    "sider41_total_se_rows": 309849,
+    "sider41_preferred_term_pairs": 163206,
+    "sider41_unique_adrs": 4251,
+    "sider41_indication_rows": 30835,
+    "faers_clozapine_top_adr": {
+      "term": "NEUTROPENIA",
+      "count": 17432
+    },
+    "faers_quetiapine_top_adr": {
+      "term": "TOXICITY TO VARIOUS AGENTS",
+      "count": 10203
+    },
+    "faers_venetoclax_top_adr": {
+      "term": "OFF LABEL USE",
+      "count": 2843
+    }
+  },
+  "key_finding": "Official SIDER 4.1 encompasses 1,430 marketed drugs, 163,206 Preferred-Term drug-ADR pairs (4,251 unique ADRs), and 30,835 indications; cross-checking live FAERS highlights high-volume post-market signals for clozapine, quetiapine, and venetoclax.",
+  "suite": "EMOL14",
+  "release": "EMOL14_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-150"
+}

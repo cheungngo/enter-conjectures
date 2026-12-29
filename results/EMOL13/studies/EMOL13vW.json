@@ -1,0 +1,124 @@
+{
+  "study_id": "EMOL13vW",
+  "track": "Track F",
+  "title": "Cross-Axis Network Repurposing & TPE_OLD/NDUFS1/SenMayo_125 Convergence Audit",
+  "enter_conjectures_anchor": "HYP-EC-0043 / HYP-EC-0045 / HYP-EC-0048 / SenMayo_125 / BRIDGE-002",
+  "datasets": [
+    "DS-15 (DGIdb v5)",
+    "DS-16 (STRING v12.0 Physical + Reactome)"
+  ],
+  "enter_mol_contracts": [
+    "EMAB",
+    "EMCD"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_coloc",
+    "enter_twas",
+    "enter_cell"
+  ],
+  "scientific_status": "VERIFIED",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 98.1,
+  "firewall_triggered": false,
+  "metrics": {
+    "physical_ppi_nodes": 22,
+    "physical_ppi_components": 1,
+    "largest_physical_component": [
+      "ATP2A1",
+      "ATP2A2",
+      "BARD1",
+      "BIN1",
+      "BRCA1",
+      "DOHH",
+      "EIF5A",
+      "ESR1",
+      "ESR2",
+      "FLG",
+      "LMNA",
+      "MAPT",
+      "MGMT",
+      "NDUFS1",
+      "NFKB1",
+      "NUP153",
+      "NUP93",
+      "ODC1",
+      "ORAI1",
+      "RTCB",
+      "STIM1",
+      "TCP1"
+    ],
+    "approved_multi_target_ec_drugs_count": 94,
+    "top_multi_target_drugs": {
+      "APIGENIN": [
+        "BRCA1",
+        "ESR1",
+        "MAPT",
+        "NFKB1",
+        "ODC1"
+      ],
+      "CISPLATIN": [
+        "BCL2",
+        "BRCA1",
+        "ESR1",
+        "MAPT",
+        "MGMT"
+      ],
+      "DOXORUBICIN HYDROCHLORIDE": [
+        "BCL2",
+        "BRCA1",
+        "ESR1",
+        "MAPT",
+        "MGMT"
+      ],
+      "RESVERATROL": [
+        "BRCA1",
+        "ESR1",
+        "MAPT",
+        "NFKB1"
+      ],
+      "DOCETAXEL ANHYDROUS": [
+        "BCL2",
+        "ESR1",
+        "ESR2",
+        "MAPT"
+      ],
+      "MASOPROCOL": [
+        "BCL2",
+        "ESR1",
+        "MAPT",
+        "NFKB1"
+      ],
+      "OLAPARIB": [
+        "BARD1",
+        "BRCA1",
+        "ESR1",
+        "ESR2"
+      ],
+      "CELECOXIB": [
+        "ATP2A1",
+        "ATP2A2",
+        "CACNA1S"
+      ],
+      "FENRETINIDE": [
+        "ESR1",
+        "MAPT",
+        "NFKB1"
+      ],
+      "PACLITAXEL PROTEIN-BOUND": [
+        "BCL2",
+        "BRCA1",
+        "MAPT"
+      ]
+    }
+  },
+  "key_finding": "Physical STRING v12.0 connectivity forms 1 verified complex modules (largest n=22), while 94 FDA-approved drugs in DGIdb v5 bridge >=2 distinct EC-2026 target axes.",
+  "suite": "EMOL13",
+  "release": "EMOL13_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-149"
+}

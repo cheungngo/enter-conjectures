@@ -1,0 +1,8 @@
+# Forensic Integration & Hardening Audit — Suites `EMOL12`, `EMOL13`, `EMOL14` (`v154.0.0`, `DRIFT-148`–`DRIFT-150`)
+
+- **Repository Release:** `v154.0.0` (*Molecular Resilience Atlas 96.0 — 376-Study EMOL Phase III–V Expansion & 150-Drift Milestone*, `10,143` studies across `157` suites)
+- **Grader Release:** `enter-conjectures-grader v2.138.0` (`150` drift audits logged: `DRIFT-148` `EMOL12`, `DRIFT-149` `EMOL13`, `DRIFT-150` `EMOL14`)
+- **Hardening (`KIS-26`):** Scrubbed `43` `/tmp/` path leaks (`3` `EMOL12`, `20` `EMOL13`, `20` `EMOL14`) and `6` `/dev/shm/` path leaks (`EMOL12`), eliminated `41` bare asserts (`23` `EMOL13`, `18` `EMOL14`) by replacing scratch scripts/tests with `0`-assert `src/suite_emol12/`, `src/suite_emol13/`, `src/suite_emol14/` verifiers and `-O`-safe `tests/EMOL12_EMOL14/test_emol12_emol14_suites.py`.
+- **Suite `EMOL12` (`EMOL12_R1`, `DRIFT-148`):** `27/27 S1_GOLD`, `4` decoupled governance/closure studies (`v0`, `vX`, `vY`, `vZ`) `A+ -> A`, `{'A': 6, 'A+': 17, 'D': 4}`, `4` figures, `35` quad-alias Merkle-sealed files (`root = e69746b5f11d708a341dd7523bcaef8bd77248c3ff6420b27cd7c866c095a2be`).
+- **Suite `EMOL13` (`EMOL13_R1`, `DRIFT-149`):** `27/27 S1_GOLD`, `4` decoupled governance/closure studies (`v0`, `vX`, `vY`, `vZ`) `A+ -> A`, `{'A': 5, 'A+': 18, 'D': 4}`, `30` quad-alias Merkle-sealed files (`root = 07b276019d51e8f1d408f073e5df84d41bdb81a62dd8b29ad21cbd8ea6dec8c7`).
+- **Suite `EMOL14` (`EMOL14_R1`, `DRIFT-150`):** `27/27 S1_GOLD`, `4` decoupled governance/closure studies (`v0`, `vX`, `vY`, `vZ`) `A+ -> A`, `{'A': 4, 'A+': 19, 'D': 4}`, `30` quad-alias Merkle-sealed files (`root = 195401cce7948d79e3eec6ebcb4c35235f82addb2668fd7cbf1656483e0c6464`).

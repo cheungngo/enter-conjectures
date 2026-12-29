@@ -1,0 +1,37 @@
+{
+  "study_id": "EMOL14vR",
+  "track": "Track E",
+  "title": "Antimicrobial Peptide Potency (MIC) vs. Hemolytic Cytotoxicity (HC50) Trade-Off Audit",
+  "enter_conjectures_anchor": "rHMed / BRIDGE-003",
+  "datasets": [
+    "DS-11 (ChEMBL MIC, HC50 & Clinical Peptides)"
+  ],
+  "enter_mol_contracts": [
+    "MRD",
+    "SIE-EXACT-MEDIAN"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_magma"
+  ],
+  "scientific_status": "CONDITIONAL",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 97.7,
+  "firewall_triggered": false,
+  "metrics": {
+    "clinical_protein_peptides_sampled": 150,
+    "mic_records": 200,
+    "mic_censored_pct": 12.5,
+    "hc50_records": 200,
+    "hc50_censored_pct": 50.5
+  },
+  "key_finding": "Antimicrobial MIC (n=200, 12.5% censored) and hemolytic HC50 (n=200, 50.5% censored) panels demonstrate heavy right-censoring in hemolysis assays, enforcing SEP-084 exclusion from point HC50/MIC therapeutic indices.",
+  "suite": "EMOL14",
+  "release": "EMOL14_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-150"
+}

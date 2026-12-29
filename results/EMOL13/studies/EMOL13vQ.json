@@ -1,0 +1,41 @@
+{
+  "study_id": "EMOL13vQ",
+  "track": "Track E",
+  "title": "Multi-Step Retrosynthesis Complexity & Approved-Drug Structural Tractability (PaRoutes x ChEMBL Phase-4)",
+  "enter_conjectures_anchor": "EMC06-A / rDrugN (53)",
+  "datasets": [
+    "DS-11 (PaRoutes)",
+    "DS-12 (ChEMBL Phase-4 Approved Drugs)"
+  ],
+  "enter_mol_contracts": [
+    "MRD",
+    "SIE-STREAMING"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_ldsc"
+  ],
+  "scientific_status": "VERIFIED",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 96.9,
+  "firewall_triggered": false,
+  "metrics": {
+    "paroutes_benchmark_sets": [
+      "n1 (10,000 routes)",
+      "n5 (10,000 routes)"
+    ],
+    "chembl_phase4_sampled": 199,
+    "phase4_median_heavy_atoms": 20.0,
+    "phase4_median_rotatable_bonds": 4.0,
+    "phase4_chiral_fraction_pct": 74.87
+  },
+  "key_finding": "PaRoutes n1/n5 multi-step benchmarks paired with 199 ChEMBL Phase-4 drugs (median 20 heavy atoms, 4 rotatable bonds, 74.9% stereochemical) establish concrete synthetic-complexity baselines.",
+  "suite": "EMOL13",
+  "release": "EMOL13_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-149"
+}

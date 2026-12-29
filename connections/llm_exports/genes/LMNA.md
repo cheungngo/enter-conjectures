@@ -1,5 +1,5 @@
 # Gene Context Pack: LMNA (`GENE:LMNA`)
-- Studies: 80 | Suites: 31
+- Studies: 81 | Suites: 32
 
 ## Claims
 - `CLM-108IvC-000` (108IvC/108I): REPORTS_PRIMARY_FINDING `{'summary': 'LMNA/NUP/SRL Isoform Splicing & GTEx v8 Leafcutter sQTL Colocalization Registry — SRL_ISOFORM_TOST_EQUIVALENT_NULL_SQTL_URLS_VERIFIED', 'title': 'LMNA/NUP/SRL Isoform Splicing & GTEx v8 Leafcutter sQTL Colocalization Registry'}` [dir=NULL_OR_REFUTED, grade=D, ceiling=Observational public-cohort inference]

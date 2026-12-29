@@ -1,6 +1,6 @@
 # ENTER-CONNECTIONS Executive Research Agenda
 
-Generated dynamically from `cheungngo/enter-conjectures` `v153.0.0` (10062 studies, 154 suites).
+Generated dynamically from `cheungngo/enter-conjectures` `v154.0.0` (10143 studies, 157 suites).
 
 ## Top 10 Prioritized Hypotheses
 1. **HYP-EC-0001** (P=98.0, K1_CANONICAL_CONVERGENT): Test cross-suite mechanistic bridge: Splicing & Isoform Architecture as a Cross-Organ Genetic Mechanism (SRL, MAPT, BIN1, OAS1)

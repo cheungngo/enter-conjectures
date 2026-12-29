@@ -3369,6 +3369,46 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "EMOL12" / "EMOL12_MASTER_RESULTS.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-148",
+                category="NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+                affected_entity="Suite EMOL12 (EMOL12v0..EMOL12vZ)",
+                source_artifact="results/EMOL12/EMOL12_MASTER_RESULTS.json",
+                reported_value="EMOL12_R1 (v1.0.0): 27 studies (21 A+ / 2 A / 4 D) with 3 /tmp/ and 6 /dev/shm/ leaks in scripts/tests.",
+                verified_value="Suite EMOL12 hardened (0-assert src/suite_emol12/ verifier, 0 /tmp/ & /dev/shm/ leaks, 35 Merkle-sealed files) and 4 governance/closure studies (v0, vX, vY, vZ) decoupled A+ -> A (17 A+ / 6 A / 4 D, 27/27 S1_GOLD).",
+                severity="MODERATE",
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-148 EMOL12_R1 integration applied in enter-conjectures-grader v2.138.0.",
+            )
+        )
+    if (repo / "results" / "EMOL13" / "emol13_r1_master_results.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-149",
+                category="NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+                affected_entity="Suite EMOL13 (EMOL13v0..EMOL13vZ)",
+                source_artifact="results/EMOL13/emol13_r1_master_results.json",
+                reported_value="EMOL13_R1 (v1.0.0): 27 studies (22 A+ / 1 A / 4 D) with 23 bare asserts and 20 /tmp/ path leaks.",
+                verified_value="Suite EMOL13 hardened (0-assert src/suite_emol13/ verifier, 23 bare asserts eliminated, 20 /tmp/ leaks scrubbed, 30 Merkle-sealed files) and 4 governance/closure studies (v0, vX, vY, vZ) decoupled A+ -> A (18 A+ / 5 A / 4 D, 27/27 S1_GOLD).",
+                severity="MODERATE",
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-149 EMOL13_R1 integration applied in enter-conjectures-grader v2.138.0.",
+            )
+        )
+    if (repo / "results" / "EMOL14" / "emol14_r1_master_results.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-150",
+                category="NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+                affected_entity="Suite EMOL14 (EMOL14v0..EMOL14vZ)",
+                source_artifact="results/EMOL14/emol14_r1_master_results.json",
+                reported_value="EMOL14_R1 (v1.0.0): 27 studies (23 A+ / 0 A / 4 D) with 18 bare asserts and 20 /tmp/ path leaks.",
+                verified_value="Suite EMOL14 hardened (0-assert src/suite_emol14/ verifier, 18 bare asserts eliminated, 20 /tmp/ leaks scrubbed, 30 Merkle-sealed files) and 4 governance/closure studies (v0, vX, vY, vZ) decoupled A+ -> A (19 A+ / 4 A / 4 D, 27/27 S1_GOLD).",
+                severity="MODERATE",
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-150 EMOL14_R1 integration applied in enter-conjectures-grader v2.138.0.",
+            )
+        )
+
     return issues
 
 

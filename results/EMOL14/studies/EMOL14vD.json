@@ -1,0 +1,39 @@
+{
+  "study_id": "EMOL14vD",
+  "track": "Track A",
+  "title": "Tier D Firewall: Covalent Electrophile Time-Unanchored IC50 & Censoring Leakage",
+  "enter_conjectures_anchor": "RULE-SEP-091 / EMC02-B",
+  "datasets": [
+    "DS-01 (EGFR/BTK/KRAS)",
+    "DS-02"
+  ],
+  "enter_mol_contracts": [
+    "EMCE",
+    "EMCD"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "scientific_status": "CONTRADICTED",
+  "tier": "Tier D",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 99.1,
+  "firewall_triggered": true,
+  "metrics": {
+    "covalent_panel_total": 600,
+    "warhead_records": 177,
+    "warhead_censored_pct": 8.47,
+    "overall_censored_pct": 14.17,
+    "egfr_btk_cross_reactive_mols": 0,
+    "time_unanchored_ic50_fraction_pct": 43.17
+  },
+  "key_finding": "TIER D FIREWALL TRIGGERED: 43.2% of covalent-target records report time-unanchored IC50 (14.2% censored) rather than kinact/KI, falsifying equilibrium affinity comparisons across covalent electrophiles (SEP-084/SEP-091).",
+  "suite": "EMOL14",
+  "release": "EMOL14_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "D",
+  "certified_finding_tier": "D",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-150"
+}

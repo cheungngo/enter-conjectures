@@ -1,0 +1,73 @@
+{
+  "study_id": "EMOL12vX",
+  "suite": "EMOL12",
+  "track": "Track G",
+  "title": "Cross-Track EMRL/2.0 (EMRL2-R0..R8) Resolution-Ladder Invariance & Modality-Conditioned Partial-Order Audit",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.2,
+  "finding_tier": "Tier A+",
+  "composite_priority_score": 91.7,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "EMOL11vX continuation",
+    "PROBLEM-016",
+    "EMC01-C",
+    "EMC05-C"
+  ],
+  "enter_mol_v090_contracts": [
+    "EMRL",
+    "MRD",
+    "SEP-086",
+    "SEP-087",
+    "SEP-097"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_fmap",
+    "enter_spatial",
+    "enter_prs"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vX",
+    "required_premises": 2,
+    "verified": 2,
+    "missing": 0,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 1.0,
+    "weighted_closure_deficit": 0,
+    "normalized_closure_deficit": 0.0,
+    "closed": true,
+    "applicable_rules": [],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "emrl2_rungs_covered": [
+      "EMRL2-R0",
+      "EMRL2-R1",
+      "EMRL2-R2",
+      "EMRL2-R3",
+      "EMRL2-R4",
+      "EMRL2-R5",
+      "EMRL2-R6",
+      "EMRL2-R7",
+      "EMRL2-R8"
+    ],
+    "rungs_count": 9,
+    "studies_mapped_vA_vW": 23,
+    "schema_version_locked": "EMRL/2.0 (R1=Connectivity, distinct from EMRL/1.0 R1=Physchem per SEP-097)"
+  },
+  "open_obstructions": [],
+  "claim_summary": "Mapped all 23 empirical EMOL12 studies across all 9 EMRL/2.0 rungs (R0-R8), enforcing SEP-086 nested-only MRD and SEP-097 schema version separation.",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A",
+  "decoupled_capstone": true,
+  "drift_id": "DRIFT-148"
+}

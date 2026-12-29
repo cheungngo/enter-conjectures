@@ -1,0 +1,39 @@
+{
+  "study_id": "EMOL14vK",
+  "track": "Track C",
+  "title": "Cardiac Ion-Channel Liability Margin Audit (hERG KCNH2 & Nav1.5 SCN5A)",
+  "enter_conjectures_anchor": "BRIDGE-004 / jTranslPSY / rHMed",
+  "datasets": [
+    "DS-16 (ChEMBL hERG KCNH2 & Nav1.5 SCN5A, n=500)"
+  ],
+  "enter_mol_contracts": [
+    "EMAB",
+    "SIE-EXACT-MEDIAN"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_mr"
+  ],
+  "scientific_status": "VERIFIED",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 98.5,
+  "firewall_triggered": false,
+  "metrics": {
+    "herg_records": 250,
+    "herg_censored_pct": 6.4,
+    "herg_exact_pchembl_n": 170,
+    "herg_median_pchembl": 5.775,
+    "herg_sub_1uM_liability_pct": 41.18,
+    "scn5a_records": 250,
+    "scn5a_censored_pct": 12.8
+  },
+  "key_finding": "In live ChEMBL cardiac safety panels (hERG n=250, Nav1.5 n=250), 6.4% of hERG assays are censored (excluded under SEP-084), while 41.2% of exact hERG blockers show sub-micromolar liability (pChEMBL>=6.0).",
+  "suite": "EMOL14",
+  "release": "EMOL14_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-150"
+}

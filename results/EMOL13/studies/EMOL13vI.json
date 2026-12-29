@@ -1,0 +1,47 @@
+{
+  "study_id": "EMOL13vI",
+  "track": "Track C",
+  "title": "FDA DILIrank 2.0 Hepatotoxicity Boundary & Mitochondrial Bioenergetics Audit",
+  "enter_conjectures_anchor": "HYP-EC-0002 / BRIDGE-002 / HYP-EC-0045 (NDUFS1)",
+  "datasets": [
+    "DS-04 (FDA DILIrank 2.0 XLSX)",
+    "DS-15 (DGIdb v5)"
+  ],
+  "enter_mol_contracts": [
+    "EMAB",
+    "EMRL"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_ldsc"
+  ],
+  "scientific_status": "VERIFIED",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 98.9,
+  "firewall_triggered": false,
+  "metrics": {
+    "dilirank2_total_drugs": 1336,
+    "vMost_DILI": 217,
+    "vLess_DILI": 351,
+    "vNo_DILI": 414,
+    "Ambiguous_DILI": 354,
+    "ambiguous_fraction_pct": 26.5,
+    "raw_concern_counts": {
+      "vNo-DILI-concern": 413,
+      "Ambiguous-DILI-concern": 354,
+      "vLess-DILI-concern": 351,
+      "vMost-DILI-concern": 215,
+      "vMOST-DILI-concern": 2,
+      "vNo-DILI-Concern": 1
+    }
+  },
+  "key_finding": "Official FDA DILIrank 2.0 contains 1,336 drugs (217 vMost, 351 vLess, 414 vNo, 354 Ambiguous [26.5%]); isolating the Ambiguous stratum under SEP-094 prevents downward toxicity bias.",
+  "suite": "EMOL13",
+  "release": "EMOL13_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-149"
+}

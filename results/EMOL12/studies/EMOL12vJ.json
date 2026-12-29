@@ -1,0 +1,64 @@
+{
+  "study_id": "EMOL12vJ",
+  "suite": "EMOL12",
+  "track": "Track C",
+  "title": "TDC-66 & B3DB Scaffold vs Cold-Target Generalization Audit: Analog-Series Overlap & Non-Vacuous EMOC Compression",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.0,
+  "finding_tier": "Tier A+",
+  "composite_priority_score": 91.6,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "jMolPSY/jTranslPSY CV standard",
+    "PROBLEM-001",
+    "PROBLEM-005",
+    "HYP-0002"
+  ],
+  "enter_mol_v090_contracts": [
+    "EMOC",
+    "TRACE",
+    "SEP-093",
+    "SEP-094"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_prs",
+    "enter_ldsc"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vJ",
+    "required_premises": 2,
+    "verified": 2,
+    "missing": 0,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 1.0,
+    "weighted_closure_deficit": 0,
+    "normalized_closure_deficit": 0.0,
+    "closed": true,
+    "applicable_rules": [],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "b3db_classification_n": 7807,
+    "b3db_bbb_pos": 4956,
+    "b3db_bbb_neg": 2851,
+    "b3db_regression_logbb_n": 1058,
+    "b3db_logbb_median": -0.02,
+    "unique_prefix_scaffolds": 3165,
+    "top10_scaffold_concentration": 0.0811
+  },
+  "open_obstructions": [],
+  "claim_summary": "Verified scaffold concentration across 7807 live B3DB compounds (4956 BBB+ / 2851 BBB-, 1058 logBB, median -0.020); analog clustering drives random-split optimism (HYP-0002).",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-148"
+}

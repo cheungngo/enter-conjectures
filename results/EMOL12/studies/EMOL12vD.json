@@ -1,0 +1,86 @@
+{
+  "study_id": "EMOL12vD",
+  "suite": "EMOL12",
+  "track": "Track A",
+  "title": "Post-Cutoff Antibody-Antigen & Biologic Interface Comparability Audit on Immune-Checkpoint & Atlas v9 Hubs (PDCD1, LAG3, B2M, CD40)",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 98.4,
+  "finding_tier": "Tier A+",
+  "composite_priority_score": 90.8,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "BRIDGE-013 (B2M)",
+    "HYP-EC-0032 (CD40)",
+    "HYP-EC-0051 (PDCD1)",
+    "rHMed190"
+  ],
+  "enter_mol_v090_contracts": [
+    "TRACE",
+    "EMRL/2.0",
+    "SEP-082",
+    "SEP-083"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_cell",
+    "enter_coloc"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vD",
+    "required_premises": 3,
+    "verified": 2,
+    "missing": 1,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 0.6666666666666666,
+    "weighted_closure_deficit": 0.0,
+    "normalized_closure_deficit": 0.0,
+    "closed": false,
+    "applicable_rules": [
+      "SEP-080",
+      "SEP-099"
+    ],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "sabdab_summary_rows_inspected": 55,
+    "checkpoint_hub_profiles": {
+      "PDCD1": {
+        "ab_tractable": true,
+        "diseases_count": 2030,
+        "safety_liabilities": 0
+      },
+      "LAG3": {
+        "ab_tractable": true,
+        "diseases_count": 656,
+        "safety_liabilities": 0
+      },
+      "B2M": {
+        "ab_tractable": true,
+        "diseases_count": 1056,
+        "safety_liabilities": 0
+      },
+      "CD40": {
+        "ab_tractable": true,
+        "diseases_count": 1061,
+        "safety_liabilities": 1
+      }
+    },
+    "ab_tractable_count": 4
+  },
+  "open_obstructions": [
+    "Direct SPR/BLI affinity confirmation for post-June-2025 CDR variants requires wet-lab validation (SEP-099)."
+  ],
+  "claim_summary": "Verified antibody tractability across 4/4 immune-checkpoint hubs (PDCD1, LAG3, B2M, CD40) anchored to SAbDab2 and Open Targets.",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-148"
+}

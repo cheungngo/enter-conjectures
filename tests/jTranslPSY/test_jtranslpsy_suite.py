@@ -23,10 +23,10 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_jtranslpsy_repo_and_grader_versions() -> None:
-    _check(enter_conjectures.__version__ == "153.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.137.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.137.0", f"Expected grader 2.130.0, got {enter_conjectures_grader.__version__}")
-    _check(len(enter_conjectures.__suites__) == 154, f"Expected 154 suites, got {len(enter_conjectures.__suites__)}")
+    _check(enter_conjectures.__version__ == "154.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.138.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.138.0", f"Expected grader 2.130.0, got {enter_conjectures_grader.__version__}")
+    _check(len(enter_conjectures.__suites__) == 157, f"Expected 157 suites, got {len(enter_conjectures.__suites__)}")
     _check("jTranslPSY" in enter_conjectures.__suites__, "jTranslPSY missing from __suites__")
 
 
@@ -91,13 +91,13 @@ def test_jtranslpsy_merkle_manifest_500_studies_and_kg() -> None:
 
 
 def test_jtranslpsy_grader_and_drift138_decoupled_tiers() -> None:
-    sg = json.loads((REPO / "results" / "grader" / "study_grades_10062.json").read_text(encoding="utf-8"))["studies"]
-    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_10062_studies.json").read_text(encoding="utf-8"))["findings"]
+    sg = json.loads((REPO / "results" / "grader" / "study_grades_10143.json").read_text(encoding="utf-8"))["studies"]
+    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_10143_studies.json").read_text(encoding="utf-8"))["findings"]
     dr = json.loads((REPO / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))["issues"]
 
-    _check(len(sg) == 10062, f"Expected 10062 graded studies, got {len(sg)}")
-    _check(len(fg) == 10062, f"Expected 10062 graded findings, got {len(fg)}")
-    _check(len(dr) == 147, f"Expected 147 drift issues, got {len(dr)}")
+    _check(len(sg) == 10143, f"Expected 10143 graded studies, got {len(sg)}")
+    _check(len(fg) == 10143, f"Expected 10143 graded findings, got {len(fg)}")
+    _check(len(dr) == 150, f"Expected 150 drift issues, got {len(dr)}")
     _check(any(x["issue_id"] == "DRIFT-138" for x in dr), "DRIFT-138 missing from legacy_drift_audit.json")
 
     ss = [r for r in sg if r["suite"] == "jTranslPSY"]
@@ -128,12 +128,12 @@ def test_jtranslpsy_grader_and_drift138_decoupled_tiers() -> None:
 def test_jtranslpsy_readme_and_connections_converged() -> None:
     readme = (REPO / "README.md").read_text(encoding="utf-8")
     for anchor in (
-        "version: 153.0.0",
-        "2.137.0",
-        "total_studies: 10062",
-        "total_suites: 154",
-        "s1_gold_studies: 9888",
-        "tier_a_plus_findings: 6073",
+        "version: 154.0.0",
+        "2.138.0",
+        "total_studies: 10143",
+        "total_suites: 157",
+        "s1_gold_studies: 9969",
+        "tier_a_plus_findings: 6127",
         "## Suite `jTranslPSY`",
         "DRIFT-138",
     ):

@@ -1,0 +1,41 @@
+{
+  "study_id": "EMOL13vK",
+  "track": "Track C",
+  "title": "Polypharmacy Drug-Drug Interaction Graph & CYP3A4/CYP2D6/P-gp Transporter Bottlenecks",
+  "enter_conjectures_anchor": "HYP-EC-0042/0046 (NFKB1) / jMolPSY346 / jMolPSY453 / rDrugN",
+  "datasets": [
+    "DS-07 (ChEMBL CYP3A4, CYP2D6, ABCB1/P-gp)",
+    "DS-15 (DGIdb v5)"
+  ],
+  "enter_mol_contracts": [
+    "EMOC",
+    "EMRL"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_magma"
+  ],
+  "scientific_status": "VERIFIED",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 97.9,
+  "firewall_triggered": false,
+  "metrics": {
+    "cyp3a4_records": 200,
+    "cyp3a4_unique_mols": 155,
+    "cyp2d6_records": 200,
+    "cyp2d6_unique_mols": 129,
+    "pgp_records": 200,
+    "pgp_unique_mols": 123,
+    "dual_cyp3a4_cyp2d6_overlap": 68,
+    "triple_ddi_hub_overlap": 0
+  },
+  "key_finding": "Auditing 600 live CYP3A4/CYP2D6/P-gp interaction records identifies 68 dual CYP3A4/2D6 modulators and 0 triple-bottleneck DDI liabilities.",
+  "suite": "EMOL13",
+  "release": "EMOL13_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-149"
+}

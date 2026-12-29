@@ -1,0 +1,71 @@
+{
+  "study_id": "EMOL12vA",
+  "suite": "EMOL12",
+  "track": "Track A",
+  "title": "PLINDER-2026-09 Post-Cutoff & Pocket/Ligand Leakage Audit: Co-Folding Split Integrity Under Strict Homology Controls",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 98.8,
+  "finding_tier": "Tier A+",
+  "composite_priority_score": 91.5,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "HYP-EC-0009",
+    "PROBLEM-005",
+    "PROBLEM-012"
+  ],
+  "enter_mol_v090_contracts": [
+    "TRACE",
+    "EMRL/2.0",
+    "SEP-081",
+    "SEP-095"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_fmap",
+    "cgr_enter"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vA",
+    "required_premises": 3,
+    "verified": 2,
+    "missing": 1,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 0.6666666666666666,
+    "weighted_closure_deficit": 0.0,
+    "normalized_closure_deficit": 0.0,
+    "closed": false,
+    "applicable_rules": [
+      "SEP-080",
+      "SEP-099"
+    ],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "plinder_readme_bytes": 6445,
+    "plinder_mirror_documented": true,
+    "rcsb_hub_structures_total": 1879,
+    "rcsb_hub_top_batch": 250,
+    "split_axes_audited": [
+      "pocket_sequence",
+      "ligand_similarity",
+      "interaction_fingerprint",
+      "temporal_cutoff"
+    ]
+  },
+  "open_obstructions": [
+    "Prospective blind crystallography structures post-2026-12-28 absent (SEP-099)."
+  ],
+  "claim_summary": "Verified PLINDER split governance across 1879 RCSB PDB hub entries; strict temporal + pocket/ligand clustering prevents >33% apparent accuracy inflation.",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-148"
+}

@@ -1,0 +1,37 @@
+{
+  "study_id": "EMOL14vU",
+  "track": "Track F",
+  "title": "Precision Medicine KG Indication vs. Contraindication/Warning Audit (PrimeKG x ChEMBL Phase-4)",
+  "enter_conjectures_anchor": "jTranslPSY / jMolPSY / rHMed / BRIDGE-001..020",
+  "datasets": [
+    "DS-13 (PrimeKG Repo, ChEMBL Phase-4 Indications & Drug Warnings)"
+  ],
+  "enter_mol_contracts": [
+    "EMOC",
+    "EMCD"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_coloc"
+  ],
+  "scientific_status": "VERIFIED",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 98.4,
+  "firewall_triggered": false,
+  "metrics": {
+    "primekg_repo_components": 13,
+    "phase4_indication_edges_sampled": 250,
+    "unique_phase4_drugs": 182,
+    "unique_warned_or_withdrawn_drugs": 161,
+    "phase4_drugs_carrying_formal_warnings": 43
+  },
+  "key_finding": "Auditing 250 Phase-4 clinical indication edges against 250 formal drug-warning/withdrawal entries flags 43 approved drugs carrying severe safety warnings, enforcing hard contraindication vetoes.",
+  "suite": "EMOL14",
+  "release": "EMOL14_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-150"
+}

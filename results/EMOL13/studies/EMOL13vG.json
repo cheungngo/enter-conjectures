@@ -1,0 +1,68 @@
+{
+  "study_id": "EMOL13vG",
+  "track": "Track B",
+  "title": "RNA-Repair & Antisense Oligonucleotide (ASO) Modality Bridge (OAS-RNase L-RTCB & jMolPSY483)",
+  "enter_conjectures_anchor": "HYP-EC-0003 / BRIDGE-003 / jMolPSY483 (rigor 92.3)",
+  "datasets": [
+    "DS-02",
+    "DS-15 (DGIdb v5)",
+    "DS-16 (STRING/Reactome)"
+  ],
+  "enter_mol_contracts": [
+    "EMCD",
+    "EMRL"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_twas",
+    "enter_cell"
+  ],
+  "scientific_status": "PARTIAL",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 96.4,
+  "firewall_triggered": false,
+  "metrics": {
+    "rna_polyamine_dgidb_counts": {
+      "SRL": 0,
+      "OAS1": 3,
+      "RTCB": 1,
+      "EIF5A": 7,
+      "DOHH": 0,
+      "ODC1": 9,
+      "NAMPT": 11,
+      "TCP1": 2
+    },
+    "approved_small_molecule_counts": {
+      "SRL": 0,
+      "OAS1": 3,
+      "RTCB": 1,
+      "EIF5A": 2,
+      "DOHH": 0,
+      "ODC1": 5,
+      "NAMPT": 1,
+      "TCP1": 1
+    },
+    "aso_or_degrader_routed_targets": [
+      "SRL",
+      "DOHH"
+    ],
+    "small_molecule_tractable_targets": [
+      "OAS1",
+      "RTCB",
+      "EIF5A",
+      "ODC1",
+      "NAMPT",
+      "TCP1"
+    ],
+    "sep099_tissue_delivery_premise_missing": true
+  },
+  "key_finding": "Of 8 RNA-repair/polyamine targets, 2 (SRL, DOHH) have zero FDA-approved small-molecule modulators in DGIdb v5, routing them to ASO/degrader modalities while enforcing SEP-099 for missing CNS tissue-delivery premises.",
+  "suite": "EMOL13",
+  "release": "EMOL13_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-149"
+}

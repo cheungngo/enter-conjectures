@@ -1,0 +1,152 @@
+{
+  "study_id": "EMOL12vR",
+  "suite": "EMOL12",
+  "track": "Track E",
+  "title": "ClinicalTrials.gov API v2 Phase-Attrition & Repurposing Survival Audit Across GLP1R, Orexin, VHL/PROTAC & Checkpoint Cohorts",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.1,
+  "finding_tier": "Tier A+",
+  "composite_priority_score": 92.0,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "HYP-EC-0010",
+    "BRIDGE-010",
+    "rDrugN"
+  ],
+  "enter_mol_v090_contracts": [
+    "TRACE",
+    "EMCD",
+    "SEP-084",
+    "PROBLEM-015"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_mr",
+    "enter_prs"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vR",
+    "required_premises": 2,
+    "verified": 2,
+    "missing": 0,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 1.0,
+    "weighted_closure_deficit": 0,
+    "normalized_closure_deficit": 0.0,
+    "closed": true,
+    "applicable_rules": [],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "ctgov_api_version": "2.0.5",
+    "ctgov_data_timestamp": "2026-12-28T10:00:05",
+    "total_trials_audited": 324,
+    "glp1r_semaglutide": {
+      "n_studies": 100,
+      "completed": 38,
+      "terminated_or_withdrawn": 3,
+      "attrition_rate": 0.0732,
+      "phases": {
+        "PHASE4": 13,
+        "PHASE2": 18,
+        "NA": 33,
+        "PHASE3": 21,
+        "PHASE1": 16,
+        "EARLY_PHASE1": 1
+      },
+      "statuses": {
+        "COMPLETED": 38,
+        "RECRUITING": 30,
+        "TERMINATED": 2,
+        "NOT_YET_RECRUITING": 14,
+        "ACTIVE_NOT_RECRUITING": 8,
+        "UNKNOWN": 4,
+        "ENROLLING_BY_INVITATION": 2,
+        "SUSPENDED": 1,
+        "WITHDRAWN": 1
+      }
+    },
+    "orexin_antagonists": {
+      "n_studies": 100,
+      "completed": 60,
+      "terminated_or_withdrawn": 10,
+      "attrition_rate": 0.1429,
+      "phases": {
+        "PHASE4": 25,
+        "PHASE1": 29,
+        "NA": 8,
+        "PHASE2": 27,
+        "PHASE3": 11,
+        "EARLY_PHASE1": 3
+      },
+      "statuses": {
+        "RECRUITING": 15,
+        "COMPLETED": 60,
+        "NOT_YET_RECRUITING": 13,
+        "WITHDRAWN": 3,
+        "TERMINATED": 7,
+        "UNKNOWN": 1,
+        "ACTIVE_NOT_RECRUITING": 1
+      }
+    },
+    "vhl_protac_degraders": {
+      "n_studies": 24,
+      "completed": 3,
+      "terminated_or_withdrawn": 2,
+      "attrition_rate": 0.4,
+      "phases": {
+        "PHASE3": 2,
+        "PHASE1": 16,
+        "PHASE2": 13,
+        "NA": 3
+      },
+      "statuses": {
+        "ACTIVE_NOT_RECRUITING": 4,
+        "RECRUITING": 9,
+        "UNKNOWN": 2,
+        "COMPLETED": 3,
+        "TERMINATED": 2,
+        "NOT_YET_RECRUITING": 4
+      }
+    },
+    "checkpoint_botanical_combo": {
+      "n_studies": 100,
+      "completed": 61,
+      "terminated_or_withdrawn": 4,
+      "attrition_rate": 0.0615,
+      "phases": {
+        "NA": 77,
+        "PHASE2": 7,
+        "PHASE3": 10,
+        "EARLY_PHASE1": 1,
+        "PHASE1": 4,
+        "PHASE4": 4
+      },
+      "statuses": {
+        "COMPLETED": 61,
+        "RECRUITING": 9,
+        "UNKNOWN": 16,
+        "TERMINATED": 4,
+        "NOT_YET_RECRUITING": 5,
+        "ACTIVE_NOT_RECRUITING": 4,
+        "NO_LONGER_AVAILABLE": 1
+      }
+    }
+  },
+  "open_obstructions": [
+    "Ongoing/recruiting trials are right-censored under SEP-084 and excluded from point attrition denominators."
+  ],
+  "claim_summary": "Audited 324 live ClinicalTrials.gov v2 studies (as of 2026-12-28T10:00:05): GLP1R attrition=7.3%, Orexin=14.3%, VHL/PROTAC=40.0%.",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-148"
+}

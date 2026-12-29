@@ -1,0 +1,41 @@
+{
+  "study_id": "EMOL13vL",
+  "track": "Track C",
+  "title": "Tier D Firewall: Hepatotoxicity & Polypharmacy Confounding Across EC-2026 Repurposing Drugs",
+  "enter_conjectures_anchor": "rHerbs / rNutr / rSup / BRIDGE-002 / BRIDGE-005",
+  "datasets": [
+    "DS-04 (DILIrank 2.0)",
+    "DS-05 (Human PK)",
+    "DS-07 (CYP/P-gp)",
+    "DS-15 (DGIdb v5)"
+  ],
+  "enter_mol_contracts": [
+    "EMCE",
+    "EMCD"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_mr",
+    "cgr_enter"
+  ],
+  "scientific_status": "NOT_IDENTIFIABLE",
+  "tier": "Tier D",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 98.7,
+  "firewall_triggered": true,
+  "metrics": {
+    "ec2026_dgidb_unique_drugs": 1091,
+    "ec2026_drugs_in_dilirank2": 130,
+    "ec2026_drugs_in_dili_ambiguous": 24,
+    "human_pk_censored_pct": 14.33,
+    "sep099_monotherapy_pk_gap": true
+  },
+  "key_finding": "TIER D FIREWALL TRIGGERED: 130 EC-2026 candidate drugs appear in FDA DILIrank 2.0 (24 in the Ambiguous stratum) alongside 14.3% censored human PK records\u2014blocking causal hepatotoxicity attribution without monotherapy exposure curves.",
+  "suite": "EMOL13",
+  "release": "EMOL13_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "D",
+  "certified_finding_tier": "D",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-149"
+}

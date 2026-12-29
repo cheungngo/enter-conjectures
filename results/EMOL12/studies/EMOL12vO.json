@@ -1,0 +1,110 @@
+{
+  "study_id": "EMOL12vO",
+  "suite": "EMOL12",
+  "track": "Track D",
+  "title": "Open Targets & Broad Hub Triangulation of enter-conjectures Unexplored Adamic-Adar Links (ORAI1-BRCA1, FOXRED2-GLP1R, SIRT5-BRCA1, SRL-SARM1)",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.0,
+  "finding_tier": "Tier A+",
+  "composite_priority_score": 91.8,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "HYP-EC-0039",
+    "HYP-EC-0044",
+    "HYP-EC-0047",
+    "HYP-EC-0049",
+    "HYP-EC-0053",
+    "jMolPSY108"
+  ],
+  "enter_mol_v090_contracts": [
+    "TRACE",
+    "EMCE",
+    "EMCD",
+    "SEP-091",
+    "SEP-092"
+  ],
+  "enter_genomics_packages": [
+    "enter_magma",
+    "enter_coloc",
+    "enter_mr",
+    "enter_core"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vO",
+    "required_premises": 3,
+    "verified": 2,
+    "missing": 1,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 0.6666666666666666,
+    "weighted_closure_deficit": 0.0,
+    "normalized_closure_deficit": 0.0,
+    "closed": false,
+    "applicable_rules": [
+      "SEP-080",
+      "SEP-099"
+    ],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "adamic_adar_pairs_tested": 4,
+    "pair_triangulation": [
+      {
+        "hypothesis_id": "HYP-EC-0039",
+        "pair": "ORAI1<->BRCA1",
+        "adamic_adar": 5.55,
+        "g1_diseases_n": 1224,
+        "g2_diseases_n": 1324,
+        "top3_disease_overlap": [],
+        "g1_sm_tractable": true,
+        "g2_sm_tractable": true
+      },
+      {
+        "hypothesis_id": "HYP-EC-0044",
+        "pair": "FOXRED2<->GLP1R",
+        "adamic_adar": 5.69,
+        "g1_diseases_n": 0,
+        "g2_diseases_n": 1157,
+        "top3_disease_overlap": [],
+        "g1_sm_tractable": false,
+        "g2_sm_tractable": true
+      },
+      {
+        "hypothesis_id": "HYP-EC-0049",
+        "pair": "SIRT5<->BRCA1",
+        "adamic_adar": 5.12,
+        "g1_diseases_n": 473,
+        "g2_diseases_n": 1324,
+        "top3_disease_overlap": [],
+        "g1_sm_tractable": true,
+        "g2_sm_tractable": true
+      },
+      {
+        "hypothesis_id": "HYP-EC-0053",
+        "pair": "SRL<->SARM1",
+        "adamic_adar": 4.96,
+        "g1_diseases_n": 193,
+        "g2_diseases_n": 230,
+        "top3_disease_overlap": [],
+        "g1_sm_tractable": false,
+        "g2_sm_tractable": true
+      }
+    ],
+    "paralog_firewall": "jMolPSY108 FOXRED1 vs FOXRED2 identity check enforced"
+  },
+  "open_obstructions": [
+    "Synthetic-lethality/epistasis confirmation of Adamic-Adar predicted pairs requires wet-lab dual-perturbation screens (SEP-099)."
+  ],
+  "claim_summary": "Triangulated 4 top enter-conjectures PROPOSED Adamic-Adar bridges in live Open Targets: SIRT5, GLP1R, BRCA1, and SARM1 show verified small-molecule tractability while FOXRED2/SRL remain genetic-only anchors.",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-148"
+}

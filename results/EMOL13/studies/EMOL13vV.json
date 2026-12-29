@@ -1,0 +1,46 @@
+{
+  "study_id": "EMOL13vV",
+  "track": "Track F",
+  "title": "Multi-Omic Physical vs. Functional PPI Bridge (STRING v12.0 x Reactome) for C9orf72, CCDC71L & T-Cell Quiescence",
+  "enter_conjectures_anchor": "HYP-EC-0030 (C9orf72) / HYP-EC-0031 (CCDC71L) / HYP-EC-0040 (IL7R<->STIM1) / CD28 / TCF7",
+  "datasets": [
+    "DS-16 (STRING v12.0 Physical & Functional + Reactome Projection)"
+  ],
+  "enter_mol_contracts": [
+    "EMOC",
+    "EMCE"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_spatial",
+    "enter_magma"
+  ],
+  "scientific_status": "VERIFIED",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 98.8,
+  "firewall_triggered": false,
+  "metrics": {
+    "string_physical_edges_ge400": 27,
+    "string_functional_edges_ge400": 67,
+    "functional_only_nonphysical_edges": 40,
+    "functional_over_physical_inflation_ratio": 2.481,
+    "reactome_pathways_mapped": 100,
+    "reactome_fdr_lt_0_05": 100,
+    "top_reactome_pathways": [
+      "Constitutive Signaling by Aberrant PI3K in Cancer",
+      "PI3K/AKT Signaling in Cancer",
+      "PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling",
+      "Negative regulation of the PI3K/AKT network",
+      "Extra-nuclear estrogen signaling"
+    ]
+  },
+  "key_finding": "STRING v12.0 functional PPIs (67 edges) inflate connectivity 2.48x over physical complexes (27 edges, 40 non-physical links); Reactome projection maps 100 pathways (100 at FDR<0.05).",
+  "suite": "EMOL13",
+  "release": "EMOL13_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-149"
+}

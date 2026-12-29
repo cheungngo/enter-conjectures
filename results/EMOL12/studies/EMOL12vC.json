@@ -1,0 +1,94 @@
+{
+  "study_id": "EMOL12vC",
+  "suite": "EMOL12",
+  "track": "Track A",
+  "title": "Structural Pocket & Degrader/Allosteric Co-Complex Audit of enter-conjectures Hub Targets (VHL, KCNH2, ATP5F1A, MAPK3)",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.1,
+  "finding_tier": "Tier A+",
+  "composite_priority_score": 92.1,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "BRIDGE-011 (KCNH2)",
+    "BRIDGE-012 (VHL)",
+    "BRIDGE-014 (MAPK3)",
+    "BRIDGE-016/018 (ATP5F1A)"
+  ],
+  "enter_mol_v090_contracts": [
+    "TRACE",
+    "MRD",
+    "EMRL/2.0",
+    "SEP-086"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_magma"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vC",
+    "required_premises": 3,
+    "verified": 2,
+    "missing": 1,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 0.6666666666666666,
+    "weighted_closure_deficit": 0.0,
+    "normalized_closure_deficit": 0.0,
+    "closed": false,
+    "applicable_rules": [
+      "SEP-080",
+      "SEP-099"
+    ],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "rcsb_total_hub_entries": 1879,
+    "hub_profiles": {
+      "VHL": {
+        "chembl_records": 250,
+        "chembl_exact_median_nM": 1200.0,
+        "opentargets_tractability_flags": 8,
+        "safety_liabilities_n": 1,
+        "associated_diseases_n": 970
+      },
+      "KCNH2": {
+        "chembl_records": 250,
+        "chembl_exact_median_nM": 1500.0,
+        "opentargets_tractability_flags": 10,
+        "safety_liabilities_n": 5,
+        "associated_diseases_n": 686
+      },
+      "ATP5F1A": {
+        "chembl_records": 0,
+        "chembl_exact_median_nM": null,
+        "opentargets_tractability_flags": 5,
+        "safety_liabilities_n": 0,
+        "associated_diseases_n": 240
+      },
+      "MAPK3": {
+        "chembl_records": 250,
+        "chembl_exact_median_nM": 30.3,
+        "opentargets_tractability_flags": 10,
+        "safety_liabilities_n": 2,
+        "associated_diseases_n": 1436
+      }
+    }
+  },
+  "open_obstructions": [
+    "ATP5F1A lacks dedicated selective small-molecule ChEMBL clinical inhibitor series; remains structural/genetic hub."
+  ],
+  "claim_summary": "Triangulated VHL, KCNH2, ATP5F1A, and MAPK3 across 1879 PDB entries, Open Targets tractability, and ChEMBL exact affinities; VHL & MAPK3 show high small-molecule tractability while KCNH2 carries acute cardiac safety liabilities.",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-148"
+}

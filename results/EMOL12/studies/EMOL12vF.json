@@ -1,0 +1,63 @@
+{
+  "study_id": "EMOL12vF",
+  "suite": "EMOL12",
+  "track": "Track B",
+  "title": "TorsionNet-500 & PubChem Ligand Dihedral/Complexity Nested EMRL/2.0 (R1->R3->R4) Pythagorean MRD Precision Audit",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.2,
+  "finding_tier": "Tier A+",
+  "composite_priority_score": 91.0,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "EMOL08",
+    "PROBLEM-013",
+    "PROBLEM-016"
+  ],
+  "enter_mol_v090_contracts": [
+    "MRD",
+    "EMRL",
+    "SEP-086",
+    "SEP-087",
+    "SEP-088",
+    "SEP-097"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_ldsc"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vF",
+    "required_premises": 2,
+    "verified": 2,
+    "missing": 0,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 1.0,
+    "weighted_closure_deficit": 0,
+    "normalized_closure_deficit": 0.0,
+    "closed": true,
+    "applicable_rules": [],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "pubchem_ligands_n": 14,
+    "mse_r1_mw_only": 17113.1097,
+    "mse_r2_nested_tpsa_rot": 7236.9069,
+    "empirical_recoverability_deficit_mrd": 9876.2028,
+    "pythagorean_identity_residual_float64": 2.546585164964199e-11,
+    "machine_precision_verified": true
+  },
+  "open_obstructions": [],
+  "claim_summary": "Verified exact IEEE-754 Pythagorean MRD on 14 live PubChem EMOL12 ligands (residual=2.55e-11, SEP-088) across nested EMRL/2.0 representations.",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-148"
+}

@@ -1,0 +1,57 @@
+{
+  "study_id": "EMOL13vC",
+  "track": "Track A",
+  "title": "ER Ca2+ Triad Conformational Ensemble & Allosteric Druggability (ATP2A1/ATP2A2/CACNA1S/JPH2/STIM1/ORAI1)",
+  "enter_conjectures_anchor": "HYP-EC-0004 / BRIDGE-004 / HYP-EC-0040 / HYP-EC-0041",
+  "datasets": [
+    "DS-12 (ChEMBL ATP2A1)",
+    "DS-15 (DGIdb v5)",
+    "DS-16 (STRING/Reactome)"
+  ],
+  "enter_mol_contracts": [
+    "EMRL",
+    "EMCD"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_coloc",
+    "enter_magma"
+  ],
+  "scientific_status": "PARTIAL",
+  "tier": "Tier A",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 95.5,
+  "firewall_triggered": false,
+  "metrics": {
+    "erca_dgidb_total_interactions": {
+      "ATP2A1": 12,
+      "ATP2A2": 6,
+      "CACNA1S": 62,
+      "JPH2": 0,
+      "STIM1": 4,
+      "ORAI1": 9
+    },
+    "erca_fda_approved_drugs": {
+      "ATP2A1": 4,
+      "ATP2A2": 3,
+      "CACNA1S": 49,
+      "JPH2": 0,
+      "STIM1": 2,
+      "ORAI1": 1
+    },
+    "chembl_atp2a1_records": 200,
+    "chembl_atp2a1_censored_pct": 25.0,
+    "chembl_atp2a1_median_pchembl": 6.29,
+    "unliganded_triad_members": [
+      "JPH2"
+    ]
+  },
+  "key_finding": "ER Ca2+ druggability is sharply polarized: CACNA1S (62 interactions, 49 approved) and ATP2A1/ATP2A2 (12/6) contrast with sparse/unliganded structural partners (JPH2=0, STIM1=4, ORAI1=9); ChEMBL ATP2A1 shows 25.0% censored assays.",
+  "suite": "EMOL13",
+  "release": "EMOL13_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A",
+  "certified_finding_tier": "A",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-149"
+}

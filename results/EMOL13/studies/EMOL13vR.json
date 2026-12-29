@@ -1,0 +1,65 @@
+{
+  "study_id": "EMOL13vR",
+  "track": "Track E",
+  "title": "Open Pharmacological Core-Series Crowding & Patent White-Space Audit (SureChEMBL/ChEMBL)",
+  "enter_conjectures_anchor": "HYP-EC-0004 / NAMPT / ODC1 / jMolPSY453",
+  "datasets": [
+    "DS-12 (ChEMBL 6-Target Series + Phase-4)"
+  ],
+  "enter_mol_contracts": [
+    "EMOC",
+    "EMRL"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_prs"
+  ],
+  "scientific_status": "CONDITIONAL",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 96.5,
+  "firewall_triggered": false,
+  "metrics": {
+    "target_series_density": {
+      "BCL2": {
+        "records": 200,
+        "unique_molecules": 146,
+        "unique_assays": 22
+      },
+      "NAMPT": {
+        "records": 200,
+        "unique_molecules": 117,
+        "unique_assays": 16
+      },
+      "ODC1": {
+        "records": 113,
+        "unique_molecules": 71,
+        "unique_assays": 21
+      },
+      "ESR2": {
+        "records": 200,
+        "unique_molecules": 151,
+        "unique_assays": 30
+      },
+      "ATP2A1": {
+        "records": 200,
+        "unique_molecules": 171,
+        "unique_assays": 48
+      },
+      "MGMT": {
+        "records": 200,
+        "unique_molecules": 161,
+        "unique_assays": 29
+      }
+    },
+    "sep096_markush_fto_caveat": "2D_SCAFFOLD_NOVELTY_NOT_SUFFICIENT_FOR_MARKUSH_FTO"
+  },
+  "key_finding": "Pharmacological series density spans 71\u2013171 unique molecules per 200-record ChEMBL window across 6 EC-2026 targets; SEP-096 flags 2D scaffold novelty as insufficient for Markush freedom-to-operate.",
+  "suite": "EMOL13",
+  "release": "EMOL13_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-149"
+}

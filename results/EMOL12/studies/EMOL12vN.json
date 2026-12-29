@@ -1,0 +1,63 @@
+{
+  "study_id": "EMOL12vN",
+  "suite": "EMOL12",
+  "track": "Track D",
+  "title": "Arc Virtual Cell Challenge 2025 (PIE_arc_vcc_25) & 2026 Unseen-Context CRISPRi vs Small-Molecule Transportability Firewall",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 98.7,
+  "finding_tier": "Tier D",
+  "composite_priority_score": 86.0,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "BRIDGE-001..007",
+    "PROBLEM-011",
+    "BRIDGE-0003"
+  ],
+  "enter_mol_v090_contracts": [
+    "EMCD",
+    "SEP-031",
+    "SEP-083",
+    "SEP-099"
+  ],
+  "enter_genomics_packages": [
+    "enter_cell",
+    "enter_twas",
+    "enter_prs",
+    "enter_core"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vN",
+    "required_premises": 2,
+    "verified": 2,
+    "missing": 0,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 1.0,
+    "weighted_closure_deficit": 0,
+    "normalized_closure_deficit": 0.0,
+    "closed": true,
+    "applicable_rules": [],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "arc_vcc_hf_id": "arcinstitute/PIE_arc_vcc_25",
+    "arc_vcc_siblings_count": 14,
+    "arc_vcc_downloads": 1098,
+    "falsified_universal_claim": "CRISPRi genetic perturbation scores directly transport to small-molecule drug response without a verified mechanistic bridge"
+  },
+  "open_obstructions": [
+    "FALSIFIED_ZERO_SHOT_CRISPRI_TO_DRUG_TRANSPORT: Genetic knockdown (CRISPRi) removes protein scaffolding whereas small-molecule ligands modulate enzymatic/allosteric pockets; SEP-031 blocks direct equivalence."
+  ],
+  "claim_summary": "Tier D Firewall: Verified Arc VCC 2025 (14 HF assets) under SEP-031 & BRIDGE-0003, blocking direct CRISPRi-to-small-molecule transport without pocket/dose bridge.",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "D",
+  "certified_finding_tier": "D",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-148"
+}

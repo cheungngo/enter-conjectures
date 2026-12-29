@@ -1,0 +1,41 @@
+{
+  "study_id": "EMOL14vL",
+  "track": "Track C",
+  "title": "Tier D Firewall: Polypharmacology Off-Target Illusion & Single-Target Attribution Failure",
+  "enter_conjectures_anchor": "jTranslPSY / jMolPSY / rDrugN / RULE-SEP-099",
+  "datasets": [
+    "DS-05 (GPCRdb)",
+    "DS-06 (KLIFS)",
+    "DS-07 (DRD2/HTR2A)",
+    "DS-16 (hERG/SCN5A)"
+  ],
+  "enter_mol_contracts": [
+    "EMCE",
+    "EMCD"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter",
+    "enter_mr"
+  ],
+  "scientific_status": "NOT_IDENTIFIABLE",
+  "tier": "Tier D",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 98.9,
+  "firewall_triggered": true,
+  "metrics": {
+    "multi_target_ligands_ge2_panels": 9,
+    "drd2_htr2a_dual_count": 6,
+    "psychiatric_cardiac_channel_overlap": 2,
+    "herg_censored_pct": 6.4,
+    "sep099_single_target_claim_blocked": true
+  },
+  "key_finding": "TIER D FIREWALL TRIGGERED: 9 ligands cross-bind >=2 receptor/channel panels (6 DRD2/HTR2A dual binders, 2 psychiatric-cardiac overlaps) with 6.4% hERG censoring\u2014refuting single-receptor causal attribution.",
+  "suite": "EMOL14",
+  "release": "EMOL14_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "D",
+  "certified_finding_tier": "D",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-150"
+}

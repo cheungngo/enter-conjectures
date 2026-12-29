@@ -1,0 +1,64 @@
+{
+  "study_id": "EMOL12vL",
+  "suite": "EMOL12",
+  "track": "Track C",
+  "title": "Exact-SMILES Replicate Fibre Spread, Activity Cliffs & Noncommuting Pipeline Transformation Order Audit",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.3,
+  "finding_tier": "Tier D",
+  "composite_priority_score": 87.2,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "EMC02-C",
+    "EMC03-A/B/C",
+    "PROBLEM-013",
+    "HYP-0005"
+  ],
+  "enter_mol_v090_contracts": [
+    "EMCE",
+    "SIE-EXACT-MEDIAN",
+    "SEP-088",
+    "SEP-098"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vL",
+    "required_premises": 2,
+    "verified": 2,
+    "missing": 0,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 1.0,
+    "weighted_closure_deficit": 0,
+    "normalized_closure_deficit": 0.0,
+    "closed": true,
+    "applicable_rules": [],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "identical_smiles_replicated_fibres": 196,
+    "fibres_with_ge_1log_spread": 67,
+    "discordance_rate_ge_10x": 0.3418,
+    "median_within_smiles_spread_log": 0.6049,
+    "max_within_smiles_spread_log": 3.9165,
+    "falsified_universal_claim": "Canonical SMILES uniquely determines a single-valued bioactivity target without irreducible fibre error"
+  },
+  "open_obstructions": [
+    "FALSIFIED_SINGLE_VALUED_SMILES_ACTIVITY: 67/196 (34.2%) identical (target, SMILES) fibres span >=1.0 log10 unit (10x IC50), proving an irreducible minimax floor (HYP-0005)."
+  ],
+  "claim_summary": "Tier D Firewall: Found 67/196 identical (gene, SMILES) ChEMBL fibres spanning >=10-fold potency (max spread 3.92 log units), directly proving HYP-0005 observational collision floor.",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "D",
+  "certified_finding_tier": "D",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-148"
+}

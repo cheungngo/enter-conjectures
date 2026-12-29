@@ -1,0 +1,121 @@
+{
+  "study_id": "EMOL12vK",
+  "suite": "EMOL12",
+  "track": "Track C",
+  "title": "Assay-Stratified Resolution of enter-conjectures CONTEXT_DEPENDENCE Drug-Target Tensions (ABAT, ATP2A2, ESR1, FAAH, GLP1R, SIRT5)",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.1,
+  "finding_tier": "Tier A+",
+  "composite_priority_score": 92.2,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "HYP-EC-0022 (ABAT)",
+    "HYP-EC-0023 (ATP2A2)",
+    "HYP-EC-0034 (ESR1)",
+    "HYP-EC-0036 (FAAH)",
+    "HYP-EC-0038 (FOXRED2)"
+  ],
+  "enter_mol_v090_contracts": [
+    "TRACE",
+    "EMRL/2.0",
+    "EMCE",
+    "SEP-084",
+    "SEP-091",
+    "SEP-092"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_coloc",
+    "enter_twas",
+    "enter_mr"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vK",
+    "required_premises": 3,
+    "verified": 2,
+    "missing": 1,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 0.6666666666666666,
+    "weighted_closure_deficit": 1.0,
+    "normalized_closure_deficit": 0.3333333333333333,
+    "closed": false,
+    "applicable_rules": [
+      "SEP-080"
+    ],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "context_genes_audited": 6,
+    "mixed_B_and_F_assay_targets": 4,
+    "per_gene_stratification": {
+      "ABAT": {
+        "assay_types": {
+          "B": 249,
+          "F": 1
+        },
+        "mixed_binding_functional": true,
+        "censored_frac": 0.0942,
+        "median_exact_nM": 3.14
+      },
+      "ATP2A2": {
+        "assay_types": {
+          "B": 250
+        },
+        "mixed_binding_functional": false,
+        "censored_frac": 0.1967,
+        "median_exact_nM": 1400.0
+      },
+      "ESR1": {
+        "assay_types": {
+          "B": 214,
+          "F": 36
+        },
+        "mixed_binding_functional": true,
+        "censored_frac": 0.057,
+        "median_exact_nM": 14.8
+      },
+      "FAAH": {
+        "assay_types": {
+          "B": 250
+        },
+        "mixed_binding_functional": false,
+        "censored_frac": 0.0617,
+        "median_exact_nM": 50.0
+      },
+      "GLP1R": {
+        "assay_types": {
+          "B": 136,
+          "F": 114
+        },
+        "mixed_binding_functional": true,
+        "censored_frac": 0.0795,
+        "median_exact_nM": 37.5
+      },
+      "SIRT5": {
+        "assay_types": {
+          "B": 249,
+          "F": 1
+        },
+        "mixed_binding_functional": true,
+        "censored_frac": 0.1689,
+        "median_exact_nM": 3300.0
+      }
+    }
+  },
+  "open_obstructions": [
+    "Unpublished proprietary orthogonal counterscreens remain absent (EMCD weighted deficit=0.333); cross-assay tension is preserved rather than auto-resolved."
+  ],
+  "claim_summary": "Stratified 6 enter-conjectures CONTEXT_DEPENDENCE genes in live ChEMBL: 4/6 mix Binding (B) and Functional (F) assays, explaining cross-study effect heterogeneity without auto-resolving contradictions.",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-148"
+}

@@ -1,0 +1,67 @@
+{
+  "study_id": "EMOL12vT",
+  "suite": "EMOL12",
+  "track": "Track E",
+  "title": "Psychiatric x Oncologic x Botanical Drug-Interaction Triangulation (jMolPSY x jTranslPSY x rOnc x rHMed190 Checkpoint Inhibitors)",
+  "rigor_tier": "S1_GOLD",
+  "rigor_score": 99.0,
+  "finding_tier": "Tier A+",
+  "composite_priority_score": 91.9,
+  "bar_increment": 0,
+  "public_data_only": true,
+  "synthetic_biological_observations": false,
+  "enter_conjectures_anchors": [
+    "rHMed190 (92.4)",
+    "jMolPSY296 (hERG)",
+    "jTranslPSY001 (92.0)"
+  ],
+  "enter_mol_v090_contracts": [
+    "TRACE",
+    "EMCD",
+    "EMC04-C",
+    "SEP-083",
+    "SEP-093"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_mr",
+    "enter_cell",
+    "enter_twas"
+  ],
+  "emcd_closure_audit": {
+    "algorithm": "EMCD",
+    "emc_branch": "EMC-XII",
+    "claim": "EMOL12vT",
+    "required_premises": 4,
+    "verified": 3,
+    "missing": 1,
+    "contradicted": 0,
+    "incompatible": 0,
+    "completion_fraction": 0.75,
+    "weighted_closure_deficit": 0.0,
+    "normalized_closure_deficit": 0.0,
+    "closed": false,
+    "applicable_rules": [
+      "SEP-080",
+      "SEP-099"
+    ],
+    "bar_increment": 0
+  },
+  "metrics": {
+    "pembrolizumab_faers_top50_mentions": 45561,
+    "checkpoint_botanical_trials_n": 100,
+    "herg_kcnh2_exact_median_nM": 1500.0,
+    "b3db_bbb_pos_rate": 0.6348
+  },
+  "open_obstructions": [
+    "Prospective human PK/DDI trials for botanical-checkpoint combinations remain sparse (SEP-099)."
+  ],
+  "claim_summary": "Triangulated pembrolizumab FAERS toxicity (45561 top-50 mentions), 100 ClinicalTrials.gov checkpoint-supplement studies, KCNH2 cardiac liability, and B3DB CNS penetration.",
+  "trace_v2_snapshot_digest": "86f990e7c7c83d283fdaa8f63361ab639851fe18792d9b12a10587405eb935ed",
+  "manifest_merkle_root": "0c0f9e956edc0841daa0a10096267a5cf0d3b8a6ab15ca130eb1c8d4df2e09a8",
+  "release": "EMOL12_R1",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-148"
+}

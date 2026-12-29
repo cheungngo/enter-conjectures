@@ -1,0 +1,45 @@
+{
+  "study_id": "EMOL14vA",
+  "track": "Track A",
+  "title": "Covalent Warhead Reactivity & Residue-Selectivity Audit (EGFR/BTK/KRAS Covalent Panels)",
+  "enter_conjectures_anchor": "EMC02-B / rOnc / jBJCancer",
+  "datasets": [
+    "DS-01 (ChEMBL EGFR, BTK, KRAS panels, n=600)"
+  ],
+  "enter_mol_contracts": [
+    "EMRL",
+    "EMOC"
+  ],
+  "enter_genomics_packages": [
+    "enter_core",
+    "enter_fmap"
+  ],
+  "scientific_status": "CONDITIONAL",
+  "tier": "Tier A+",
+  "evidence_class": "S1_GOLD",
+  "rigor_score": 97.8,
+  "firewall_triggered": false,
+  "metrics": {
+    "total_records": 600,
+    "warhead_motif_count": 177,
+    "warhead_motif_pct": 29.5,
+    "kinact_or_ki_records": 94,
+    "assay_type_breakdown": {
+      "IC50": 259,
+      "Activity": 83,
+      "Ki": 78,
+      "Kd": 68,
+      "Inhibition": 49,
+      "T1/2": 19
+    },
+    "censored_pct": 14.17
+  },
+  "key_finding": "Across 600 EGFR/BTK/KRAS records, 29.5% carry electrophilic warhead motifs, yet only 94 report Ki/kinact kinetics (majority are time-dependent IC50), enforcing SEP-088 stratification.",
+  "suite": "EMOL14",
+  "release": "EMOL14_R1",
+  "rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "drift_id": "DRIFT-150"
+}
