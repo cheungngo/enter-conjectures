@@ -1,6 +1,6 @@
 {
   "schema": "ENTER-EC-LOCK/1.0",
-  "enter_conjectures_version": "147.0.0",
+  "enter_conjectures_version": "148.0.0",
   "enter_genomics_version": "0.6.0",
   "scientific_interface_target": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
   "bar_increment": 0,
@@ -9,7 +9,7 @@
   "legacy_studies_preserved": 147,
   "v8_entergeno_studies_preserved": 34,
   "v9_crosswalk_entergeno_studies_added": 59,
-  "total_studies": 7062,
+  "total_studies": 7562,
   "crosswalk_algorithms": [
     "ALG-01",
     "ALG-02",
@@ -51,11 +51,11 @@
   },
   "integrated_grader": {
     "package": "enter_conjectures_grader",
-    "version": "2.131.0",
+    "version": "2.132.0",
     "results_dir": "results/grader",
     "outputs_files": 14,
-    "graded_studies": 7062,
-    "graded_suites": 148,
+    "graded_studies": 7562,
+    "graded_suites": 149,
     "graded_new_v11_v21_studies": 235,
     "graded_conjectures": 342,
     "graded_atlas_v9_targets": 29,
@@ -1532,5 +1532,28 @@
     "longevity_loci": 30,
     "entertwas_genes": 353,
     "quad_firewall_3500_fpr": 0.0489
+  },
+  "suite_rchimed_all_500_r2": {
+    "suite": "rChiMed",
+    "release": "rChiMed_ALL_500_R2",
+    "version": "2.0.0",
+    "studies": 500,
+    "s1_gold": 500,
+    "drift_id": "DRIFT-142",
+    "bare_asserts_hardened": 2,
+    "tmp_leaks_scrubbed": 49,
+    "decoupled_capstones": 17,
+    "certified_tiers": {
+      "A+": 404,
+      "A": 42,
+      "D": 54
+    },
+    "geo_cohorts": 7,
+    "gtex_genes": 102,
+    "coloc_loci": 9,
+    "b3db_compounds": 7807,
+    "lowo_auroc": 0.9878,
+    "loto_auroc": 0.991,
+    "lodo_auroc": 0.9785
   }
 }

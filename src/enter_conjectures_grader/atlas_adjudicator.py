@@ -3237,6 +3237,29 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
                 resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-141 jnpjAging_ALL_R3_001_500 integration applied in enter-conjectures-grader v2.131.0.",
             )
         )
+    if (repo / "results" / "rChiMed" / "rChiMed_ALL_500_R2_suite_summary.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-142",
+                category="NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+                affected_entity="Suite rChiMed (rChiMed001..rChiMed500)",
+                source_artifact="results/rChiMed/rChiMed_ALL_500_R2_suite_summary.json",
+                reported_value="rChiMed_ALL_500_R2 (v2.0.0): 500 TCM/ethnopharmacology & molecular resilience studies (421 A+ / 25 A / 54 D) with 2 bare asserts in src/ and 49 /tmp/ path leaks.",
+                verified_value=(
+                    "Suite rChiMed (rChiMed001..rChiMed500, +500 studies, 7,562-study 149-suite 7,500+ Study Milestone) "
+                    "hardened and integrated: 2 production bare asserts converted to explicit RuntimeError guards (KIS-26), "
+                    "49 /tmp/ path leaks scrubbed across scripts/notebook/tests, 500 strict RFC-8259 per-study JSONs harmonized "
+                    "and quad-alias Merkle-sealed (555 files), 500 ENTER-KIS-CLAIM/2.0 claims generated, and 17 CV-calibration/"
+                    "pytest/AST-guard/KG/Merkle/SEP-ledger/capstone studies (rChiMed099, rChiMed100, rChiMed149, rChiMed199, "
+                    "rChiMed249, rChiMed298, rChiMed299, rChiMed349, rChiMed398, rChiMed399, rChiMed491, rChiMed492, "
+                    "rChiMed495, rChiMed496, rChiMed497, rChiMed498, rChiMed499) decoupled from Tier A+ to Tier A "
+                    "(404 A+ / 42 A / 54 D) while preserving all 54 honest Tier D falsifications (10.8%) and 500/500 S1_GOLD rigor."
+                ),
+                severity="MODERATE",
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-142 rChiMed_ALL_500_R2 integration applied in enter-conjectures-grader v2.132.0.",
+            )
+        )
+
     return issues
 
 

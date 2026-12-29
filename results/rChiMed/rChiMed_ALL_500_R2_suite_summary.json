@@ -1,0 +1,832 @@
+{
+  "suite": "rChiMed_ALL_500_R2",
+  "revision": "2.0.0",
+  "generated_utc": "2026-12-29T03:11:14.584031+00:00",
+  "enter_conjectures_anchor": {
+    "version": "v146.0.0",
+    "bridges": 20,
+    "kis20_contradictions": 160,
+    "hypotheses": 53,
+    "connections": 749,
+    "global_kg_nodes": 7600
+  },
+  "governance_invariants": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "BAR_INCREMENT": 0,
+    "BAR_INCREMENT_LOCK": 0,
+    "cgr_enter_ast_guard_violations": 0
+  },
+  "packages_verified_12": {
+    "enter_core": "2.1.0",
+    "enter_twas": "3.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0",
+    "enter_cell": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_mr": "1.0.0",
+    "enter_prs": "0.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_mol": "0.9.0"
+  },
+  "programme_totals": {
+    "total_studies": 500,
+    "s1_gold_studies": 500,
+    "waves": 5,
+    "tracks": 50,
+    "bioinfo_genomics_studies": 300,
+    "drug_molecular_discovery_studies": 200,
+    "tier_distribution": {
+      "A+": 421,
+      "D": 54,
+      "A": 25
+    },
+    "wave_tier_breakdown": {
+      "W1": {
+        "A+": 82,
+        "D": 14,
+        "A": 4
+      },
+      "W2": {
+        "A+": 83,
+        "A": 7,
+        "D": 10
+      },
+      "W3": {
+        "A+": 85,
+        "D": 10,
+        "A": 5
+      },
+      "W4": {
+        "A+": 85,
+        "A": 5,
+        "D": 10
+      },
+      "W5": {
+        "A+": 86,
+        "D": 10,
+        "A": 4
+      }
+    },
+    "r1_mean_priority": 92.965,
+    "r2_mean_priority": 93.393,
+    "sealed_live_public_datasets": 51
+  },
+  "live_human_geo_cohorts_7": {
+    "cohorts": {
+      "GSE43292_Carotid_Atheroma": {
+        "cohort_id": "GSE43292_Carotid_Atheroma",
+        "n_total_samples": 64,
+        "n_analyzed_samples": 64,
+        "n_cases": 32,
+        "n_controls": 32,
+        "n_independent_donors": 32,
+        "n_probes_tested": 2000,
+        "n_fdr05_magma": 190,
+        "n_fdr05_cgr_enter": 190,
+        "top_probe": "7896714",
+        "cr2_beta": 1.25322,
+        "cr2_se": 0.18751,
+        "cr2_t_stat": 6.6835,
+        "cr2_p_value": 1.7839575380629726e-07,
+        "enter_core_top10_acat_logp": -16.2783,
+        "enter_twas_top10_acat_p": 8.519727160218305e-08
+      },
+      "GSE32924_Atopic_Dermatitis": {
+        "cohort_id": "GSE32924_Atopic_Dermatitis",
+        "n_total_samples": 33,
+        "n_analyzed_samples": 25,
+        "n_cases": 13,
+        "n_controls": 12,
+        "n_independent_donors": 14,
+        "n_probes_tested": 2000,
+        "n_fdr05_magma": 0,
+        "n_fdr05_cgr_enter": 0,
+        "top_probe": "1553583_a_at",
+        "cr2_beta": -1.35429,
+        "cr2_se": 0.32303,
+        "cr2_t_stat": -4.1924,
+        "cr2_p_value": 0.0010543427000416006,
+        "enter_core_top10_acat_logp": -8.5416,
+        "enter_twas_top10_acat_p": 0.00019517690956831696
+      },
+      "GSE53987_Brain_MDD_BA46_HPC": {
+        "cohort_id": "GSE53987_Brain_MDD_BA46_HPC",
+        "n_total_samples": 205,
+        "n_analyzed_samples": 205,
+        "n_cases": 150,
+        "n_controls": 55,
+        "n_independent_donors": 205,
+        "n_probes_tested": 2000,
+        "n_fdr05_magma": 0,
+        "n_fdr05_cgr_enter": 0,
+        "top_probe": "1556210_at",
+        "cr2_beta": 0.4834,
+        "cr2_se": 0.151,
+        "cr2_t_stat": 3.2014,
+        "cr2_p_value": 0.001586527076751378,
+        "enter_core_top10_acat_logp": -4.9285,
+        "enter_twas_top10_acat_p": 0.007237280739318114
+      },
+      "GSE75214_IBD_Mucosal_Colitis": {
+        "cohort_id": "GSE75214_IBD_Mucosal_Colitis",
+        "n_total_samples": 194,
+        "n_analyzed_samples": 155,
+        "n_cases": 133,
+        "n_controls": 22,
+        "n_independent_donors": 155,
+        "n_probes_tested": 2000,
+        "n_fdr05_magma": 545,
+        "n_fdr05_cgr_enter": 545,
+        "top_probe": "7905571",
+        "cr2_beta": 1.59331,
+        "cr2_se": 0.11726,
+        "cr2_t_stat": 13.5878,
+        "cr2_p_value": 3.8672392792009297e-28,
+        "enter_core_top10_acat_logp": -41.4164,
+        "enter_twas_top10_acat_p": 1.0305908258744014e-18
+      },
+      "GSE89632_Hepatic_MASLD_NASH": {
+        "cohort_id": "GSE89632_Hepatic_MASLD_NASH",
+        "n_total_samples": 63,
+        "n_analyzed_samples": 63,
+        "n_cases": 39,
+        "n_controls": 24,
+        "n_independent_donors": 63,
+        "n_probes_tested": 2000,
+        "n_fdr05_magma": 1204,
+        "n_fdr05_cgr_enter": 1204,
+        "top_probe": "ILMN_1673566",
+        "cr2_beta": -1.57763,
+        "cr2_se": 0.15877,
+        "cr2_t_stat": -9.9368,
+        "cr2_p_value": 1.904923612389069e-14,
+        "enter_core_top10_acat_logp": -29.4136,
+        "enter_twas_top10_acat_p": 1.6820886057340308e-13
+      },
+      "GSE48060_Acute_MI_Blood": {
+        "cohort_id": "GSE48060_Acute_MI_Blood",
+        "n_total_samples": 52,
+        "n_analyzed_samples": 52,
+        "n_cases": 31,
+        "n_controls": 21,
+        "n_independent_donors": 52,
+        "n_probes_tested": 2000,
+        "n_fdr05_magma": 40,
+        "n_fdr05_cgr_enter": 40,
+        "top_probe": "1554360_at",
+        "cr2_beta": 1.19536,
+        "cr2_se": 0.22352,
+        "cr2_t_stat": 5.3479,
+        "cr2_p_value": 2.110859503478173e-06,
+        "enter_core_top10_acat_logp": -11.1563,
+        "enter_twas_top10_acat_p": 1.4285233528511271e-05
+      },
+      "GSE19804_Paired_Lung_Oncology": {
+        "cohort_id": "GSE19804_Paired_Lung_Oncology",
+        "n_total_samples": 120,
+        "n_analyzed_samples": 120,
+        "n_cases": 60,
+        "n_controls": 60,
+        "n_independent_donors": 60,
+        "n_probes_tested": 2000,
+        "n_fdr05_magma": 803,
+        "n_fdr05_cgr_enter": 803,
+        "top_probe": "1557729_at",
+        "cr2_beta": -1.54069,
+        "cr2_se": 0.11186,
+        "cr2_t_stat": -13.7739,
+        "cr2_p_value": 4.344563212920646e-20,
+        "enter_core_top10_acat_logp": -54.0915,
+        "enter_twas_top10_acat_p": 3.2236679918674963e-24
+      }
+    },
+    "dersimonian_laird_random_effects_meta": {
+      "k_cohorts": 7,
+      "total_human_samples": 731,
+      "re_abs_beta": 1.28855,
+      "re_se": 0.16429,
+      "re_z": 7.8433,
+      "re_p_value": 4.3873347808337386e-15,
+      "cochran_Q": 42.9376,
+      "tau2": 0.15506
+    }
+  },
+  "gtex_v8_54tissue_and_qtl_audits": {
+    "n_genes_with_chrom_and_54tissues": 102,
+    "compartment_classification": {
+      "BALANCED": 86,
+      "CNS_ENRICHED_BLOOD_BLIND": 13,
+      "PERIPHERAL_POWER_BIAS_RISK": 3
+    },
+    "spatial_layer_permutation_p": 0.008,
+    "cross_chr_500_null_firewall": {
+      "n_pairs": 500,
+      "raw_fpr_p05": 0.46,
+      "rank_int_pc6_fpr_p05": 0.39,
+      "perm_bh_fdr_q05": 0.0,
+      "firewall_closed": true
+    },
+    "ldsc_cis_chi2_enrichment_ratio": 0.7912,
+    "ldsc_cis_chi2_z": -11.9845,
+    "variant_aligned_coloc_mr_loci": [
+      {
+        "gene": "NFKB1",
+        "n_harmonized_variants": 82,
+        "pp_h4": 0.01264,
+        "pp_h3": 0.98736,
+        "anderson_rubin_stat": 3079.1603,
+        "anderson_rubin_p": 0.0,
+        "fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "FAAH",
+        "n_harmonized_variants": 62,
+        "pp_h4": 0.95671,
+        "pp_h3": 0.04329,
+        "anderson_rubin_stat": 9581.3523,
+        "anderson_rubin_p": 0.0,
+        "fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "SRL",
+        "n_harmonized_variants": 41,
+        "pp_h4": 0.01803,
+        "pp_h3": 0.98191,
+        "anderson_rubin_stat": 8105.066,
+        "anderson_rubin_p": 0.0,
+        "fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "NAMPT",
+        "n_harmonized_variants": 28,
+        "pp_h4": 0.96858,
+        "pp_h3": 0.02711,
+        "anderson_rubin_stat": 541.1423,
+        "anderson_rubin_p": 2.183362555494106e-96,
+        "fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "BARD1",
+        "n_harmonized_variants": 22,
+        "pp_h4": 0.91164,
+        "pp_h3": 0.0876,
+        "anderson_rubin_stat": 523.4302,
+        "anderson_rubin_p": 9.418035738350184e-97,
+        "fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "GLP1R",
+        "n_harmonized_variants": 16,
+        "pp_h4": 0.80844,
+        "pp_h3": 0.1864,
+        "anderson_rubin_stat": 363.249,
+        "anderson_rubin_p": 1.779314414730514e-67,
+        "fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "CD40",
+        "n_harmonized_variants": 8,
+        "pp_h4": 0.99275,
+        "pp_h3": 0.00638,
+        "anderson_rubin_stat": 222.4397,
+        "anderson_rubin_p": 1.174883432684409e-43,
+        "fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "KCNH2",
+        "n_harmonized_variants": 3,
+        "pp_h4": 0.99074,
+        "pp_h3": 0.00231,
+        "anderson_rubin_stat": 76.958,
+        "anderson_rubin_p": 1.3784507657448673e-16,
+        "fieller_kind": "ConfidenceSetKind.BOUNDED"
+      },
+      {
+        "gene": "TP53",
+        "n_harmonized_variants": 3,
+        "pp_h4": 0.99687,
+        "pp_h3": 0.0014,
+        "anderson_rubin_stat": 91.1295,
+        "anderson_rubin_p": 1.2529775061775196e-19,
+        "fieller_kind": "ConfidenceSetKind.BOUNDED"
+      }
+    ]
+  },
+  "prs_portability_audit": {
+    "n_pgs_catalog_scores_audited": 18,
+    "median_eur_gwas_pct": 99.55,
+    "stacking_condition_number": 3.0,
+    "stacking_status": "COMBINED_PREDICTION_STABLE",
+    "bounded_loss_tv_bound": 0.18
+  },
+  "entermol_v090_lambda6_audit": {
+    "version": "0.9.0",
+    "bar_increment_lock": 0,
+    "n_contracts_verified": 9,
+    "contracts_passed": true,
+    "so3_force_equivariant": true,
+    "pubchem_dedup_compounds_ib": 47,
+    "universal_counterexamples": 0,
+    "b3db_full_compounds_audited": 7807,
+    "b3db_mrd_nested_verified": true,
+    "b3db_mrd_pythagorean_holds": true,
+    "b3db_mrd_deficit": 0.0,
+    "b3db_sie_unique_fibres": 4,
+    "b3db_sie_b2_sq": 0.21323
+  },
+  "triple_zero_leakage_cv": {
+    "five_wave_lowo_cv": {
+      "n_studies": 500,
+      "n_groups": 5,
+      "auroc": 0.9878,
+      "brier": 0.03222,
+      "ece": 0.05614,
+      "mondrian_split_conformal_cov90": 0.9
+    },
+    "fifty_track_loto_cv": {
+      "n_studies": 500,
+      "n_groups": 50,
+      "auroc": 0.991,
+      "brier": 0.01634,
+      "ece": 0.03803,
+      "mondrian_split_conformal_cov90": 0.9
+    },
+    "two_domain_lodo_cv": {
+      "n_studies": 500,
+      "n_groups": 2,
+      "auroc": 0.9785,
+      "brier": 0.04341,
+      "ece": 0.06434,
+      "mondrian_split_conformal_cov90": 0.9
+    }
+  },
+  "unified_sqlite_fts5_kg": {
+    "tables": 8,
+    "studies": 500,
+    "bridges": 20,
+    "hypotheses": 53,
+    "tensions": 160,
+    "geo_cohorts": 7,
+    "coloc_loci": 9,
+    "edges": 1753,
+    "bridges_covered": 20
+  },
+  "track_summary_50": {
+    "T01": {
+      "wave": "W1",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 8,
+      "A": 0,
+      "D": 2,
+      "r2_mean_priority": 91.62
+    },
+    "T02": {
+      "wave": "W1",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 91.84
+    },
+    "T03": {
+      "wave": "W1",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 92.03
+    },
+    "T04": {
+      "wave": "W1",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 6,
+      "A": 2,
+      "D": 2,
+      "r2_mean_priority": 90.47
+    },
+    "T05": {
+      "wave": "W1",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 91.91
+    },
+    "T06": {
+      "wave": "W1",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 91.16
+    },
+    "T07": {
+      "wave": "W1",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 92.08
+    },
+    "T08": {
+      "wave": "W1",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 92.0
+    },
+    "T09": {
+      "wave": "W1",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 7,
+      "A": 1,
+      "D": 2,
+      "r2_mean_priority": 91.17
+    },
+    "T10": {
+      "wave": "W1",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 8,
+      "A": 0,
+      "D": 2,
+      "r2_mean_priority": 91.49
+    },
+    "T11": {
+      "wave": "W2",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 93.25
+    },
+    "T12": {
+      "wave": "W2",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 93.25
+    },
+    "T13": {
+      "wave": "W2",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 93.25
+    },
+    "T14": {
+      "wave": "W2",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 93.19
+    },
+    "T15": {
+      "wave": "W2",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 93.1
+    },
+    "T16": {
+      "wave": "W2",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 93.85
+    },
+    "T17": {
+      "wave": "W2",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 93.81
+    },
+    "T18": {
+      "wave": "W2",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 93.77
+    },
+    "T19": {
+      "wave": "W2",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 93.8
+    },
+    "T20": {
+      "wave": "W2",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 93.81
+    },
+    "T21": {
+      "wave": "W3",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 93.39
+    },
+    "T22": {
+      "wave": "W3",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 93.39
+    },
+    "T23": {
+      "wave": "W3",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 93.39
+    },
+    "T24": {
+      "wave": "W3",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 93.39
+    },
+    "T25": {
+      "wave": "W3",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 93.34
+    },
+    "T26": {
+      "wave": "W3",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 93.84
+    },
+    "T27": {
+      "wave": "W3",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 93.98
+    },
+    "T28": {
+      "wave": "W3",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 93.71
+    },
+    "T29": {
+      "wave": "W3",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 93.97
+    },
+    "T30": {
+      "wave": "W3",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 93.95
+    },
+    "T31": {
+      "wave": "W4",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 93.69
+    },
+    "T32": {
+      "wave": "W4",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 93.69
+    },
+    "T33": {
+      "wave": "W4",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 93.69
+    },
+    "T34": {
+      "wave": "W4",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 93.67
+    },
+    "T35": {
+      "wave": "W4",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 93.67
+    },
+    "T36": {
+      "wave": "W4",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 94.3
+    },
+    "T37": {
+      "wave": "W4",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 94.27
+    },
+    "T38": {
+      "wave": "W4",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 94.26
+    },
+    "T39": {
+      "wave": "W4",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 94.42
+    },
+    "T40": {
+      "wave": "W4",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 94.3
+    },
+    "T41": {
+      "wave": "W5",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 93.9
+    },
+    "T42": {
+      "wave": "W5",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 93.9
+    },
+    "T43": {
+      "wave": "W5",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 93.9
+    },
+    "T44": {
+      "wave": "W5",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 93.9
+    },
+    "T45": {
+      "wave": "W5",
+      "domain": "Bioinfo/Genomics",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 93.87
+    },
+    "T46": {
+      "wave": "W5",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 94.65
+    },
+    "T47": {
+      "wave": "W5",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 94.65
+    },
+    "T48": {
+      "wave": "W5",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 94.57
+    },
+    "T49": {
+      "wave": "W5",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 8,
+      "A": 1,
+      "D": 1,
+      "r2_mean_priority": 94.62
+    },
+    "T50": {
+      "wave": "W5",
+      "domain": "Drug/Molecular Discovery",
+      "n": 10,
+      "A+": 9,
+      "A": 0,
+      "D": 1,
+      "r2_mean_priority": 94.53
+    }
+  }
+}

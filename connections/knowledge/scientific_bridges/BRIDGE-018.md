@@ -1,11 +1,11 @@
-# BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene LMNB1 converges across 9 suites (18 studies)
+# BRIDGE-018: Data-Driven Bridge (LINK-20): Atlas v9 target LMNB1 (tier UNKNOWN) triangulated across 28 studies
 
-- **Source Connection:** `CONN-00038` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.43` | **Priority Score:** `78.25`
-- **Flags:** `NONE`
+- **Source Connection:** `CONN-00706` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.55` | **Priority Score:** `79.55`
+- **Flags:** `HUB_PENALIZED`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:LMNB1 across 9 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:LMNB1 across 10 suites.
 
 ## Supporting Studies
 - `ASD054` (ASD)

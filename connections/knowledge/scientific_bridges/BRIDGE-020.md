@@ -1,25 +1,25 @@
-# BRIDGE-020: Data-Driven Bridge (LINK-20): Atlas v9 target LMNB1 (tier UNKNOWN) triangulated across 18 studies
+# BRIDGE-020: Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 6 suites (13 studies)
 
-- **Source Connection:** `CONN-00705` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.43` | **Priority Score:** `79.55`
+- **Source Connection:** `CONN-00059` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.54` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:LMNB1 across 9 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SYN1 across 6 suites.
 
 ## Supporting Studies
-- `ASD054` (ASD)
-- `ATLAS_V9` (UNKNOWN)
-- `jBJCancer043` (jBJCancer)
-- `jMolPSY081` (jMolPSY)
-- `jTranslPSY051` (jTranslPSY)
-- `jTranslPSY454` (jTranslPSY)
-- `jnpjAging012` (jnpjAging)
-- `jnpjAging017` (jnpjAging)
-- `jnpjAging301` (jnpjAging)
-- `jnpjAging406` (jnpjAging)
-- `jnpjPONCO129` (jnpjPONCO)
-- `jnpjSCHZ048` (jnpjSCHZ)
+- `104AvA` (104A)
+- `ASD439` (ASD)
+- `jMolPSY036` (jMolPSY)
+- `jMolPSY307` (jMolPSY)
+- `jTranslPSY160` (jTranslPSY)
+- `jnpjAging032` (jnpjAging)
+- `rChiMed013` (rChiMed)
+- `rChiMed016` (rChiMed)
+- `rChiMed030` (rChiMed)
+- `rChiMed049` (rChiMed)
+- `rChiMed115` (rChiMed)
+- `rChiMed315` (rChiMed)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)
