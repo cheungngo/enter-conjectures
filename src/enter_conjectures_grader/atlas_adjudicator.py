@@ -3215,6 +3215,28 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "jnpjAging" / "jnpjAging_ALL_R3_500_master_results.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-141",
+                category="NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+                affected_entity="Suite jnpjAging (jnpjAging001..jnpjAging500)",
+                source_artifact="results/jnpjAging/jnpjAging_ALL_R3_500_master_results.json",
+                reported_value="jnpjAging_ALL_R3_001_500 (v3.0.0): 500 npj Aging studies (1,500 sub-claims, 319 A+ / 91 A / 17 B / 73 D) with 4 bare asserts in src/ and 74 /tmp/ path leaks.",
+                verified_value=(
+                    "Suite jnpjAging (jnpjAging001..jnpjAging500, +500 studies, 7,062-study 148-suite 7,000+ Study Milestone) "
+                    "hardened and integrated: 4 production bare asserts converted to explicit RuntimeError guards (KIS-26), "
+                    "74 /tmp/ path leaks scrubbed across scripts/notebook/docs, 500 per-study JSONs materialized with strict "
+                    "RFC-8259 allow_nan=False and quad-alias Merkle-sealed (512 files), 500 ENTER-KIS-CLAIM/2.0 claims generated, "
+                    "and 14 CV-calibration/pytest/KG/capstone studies (jnpjAging100, jnpjAging150, jnpjAging250, jnpjAging299, "
+                    "jnpjAging300, jnpjAging350, jnpjAging396, jnpjAging399, jnpjAging400, jnpjAging450, jnpjAging488, "
+                    "jnpjAging495, jnpjAging497, jnpjAging500) decoupled from Tier A+ to Tier A (305 A+ / 105 A / 17 B / 73 D) "
+                    "while preserving all 73 honest Tier D falsifications (14.6%) and 500/500 S1_GOLD rigor."
+                ),
+                severity="MODERATE",
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-141 jnpjAging_ALL_R3_001_500 integration applied in enter-conjectures-grader v2.131.0.",
+            )
+        )
     return issues
 
 

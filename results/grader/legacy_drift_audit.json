@@ -1,5 +1,5 @@
 {
-  "grader_version": "2.130.0",
+  "grader_version": "2.131.0",
   "governance": {
     "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": true,
@@ -11,13 +11,13 @@
     "TWO_AXIS_DECOUPLING": true,
     "TARGET_EC2026_RELEASE": "v19.0.0"
   },
-  "generated_utc": "2026-12-28T16:51:58Z",
-  "n_studies": 6562,
+  "generated_utc": "2026-12-29T09:27:30Z",
+  "n_studies": 7062,
   "n_new_v11_v16_studies": 1482,
-  "n_findings": 6562,
+  "n_findings": 7062,
   "n_conjecture_hypotheses": 342,
   "n_atlas_targets": 29,
-  "n_legacy_drift_issues": 140,
+  "n_legacy_drift_issues": 141,
   "issues": [
     {
       "issue_id": "DRIFT-01",
@@ -1418,6 +1418,16 @@
       "verified_value": "Scrubbed all 16 /tmp/ path leaks across src/suite_jmolpsy/stage*_r2*.py and notebooks/jMolPSY_001_500_R2_Complete_Pipeline.ipynb (0 bare asserts, 0 RFC-8259 JSON errors across 517 JSONs, py_compile clean); upgraded all 500 study JSONs, jMolPSY_500_unified_ledger.json, 500 ENTER-KIS-CLAIM/2.0 claims, and quad-aliased Merkle ENTER-SHA256-MANIFEST/2.0 (543 sealed files); honest decoupled grading certifies 500/500 S1_GOLD with 430 A+ / 14 A / 2 B / 54 D, decoupling 10 CV/KG/capstone studies (jMolPSY100/190/200/299/300/399/400/498/499/500) to Tier A while preserving all 54 honest Tier D firewall falsifications (10.8%).",
       "severity": "RESOLVED",
       "resolution_in_grader": "ENTER-SIS 4.4 decoupled grading & DRIFT-140 jMolPSY_ALL_500_R2 in-place upgrade applied in enter-conjectures-grader v2.130.0."
+    },
+    {
+      "issue_id": "DRIFT-141",
+      "category": "NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+      "affected_entity": "Suite jnpjAging (jnpjAging001..jnpjAging500)",
+      "source_artifact": "results/jnpjAging/jnpjAging_ALL_R3_500_master_results.json",
+      "reported_value": "jnpjAging_ALL_R3_001_500 (v3.0.0): 500 npj Aging studies (1,500 sub-claims, 319 A+ / 91 A / 17 B / 73 D) with 4 bare asserts in src/ and 74 /tmp/ path leaks.",
+      "verified_value": "Suite jnpjAging (jnpjAging001..jnpjAging500, +500 studies, 7,062-study 148-suite 7,000+ Study Milestone) hardened and integrated: 4 production bare asserts converted to explicit RuntimeError guards (KIS-26), 74 /tmp/ path leaks scrubbed across scripts/notebook/docs, 500 per-study JSONs materialized with strict RFC-8259 allow_nan=False and quad-alias Merkle-sealed (512 files), 500 ENTER-KIS-CLAIM/2.0 claims generated, and 14 CV-calibration/pytest/KG/capstone studies (jnpjAging100, jnpjAging150, jnpjAging250, jnpjAging299, jnpjAging300, jnpjAging350, jnpjAging396, jnpjAging399, jnpjAging400, jnpjAging450, jnpjAging488, jnpjAging495, jnpjAging497, jnpjAging500) decoupled from Tier A+ to Tier A (305 A+ / 105 A / 17 B / 73 D) while preserving all 73 honest Tier D falsifications (14.6%) and 500/500 S1_GOLD rigor.",
+      "severity": "MODERATE",
+      "resolution_in_grader": "ENTER-SIS 4.4 decoupled grading & DRIFT-141 jnpjAging_ALL_R3_001_500 integration applied in enter-conjectures-grader v2.131.0."
     }
   ]
 }

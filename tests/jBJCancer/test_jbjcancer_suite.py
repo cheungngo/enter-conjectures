@@ -1,4 +1,4 @@
-"""Regression & forensic integrity tests for Suite jBJCancer (jBJCancer_ALL_R8, v146.0.0, DRIFT-139)."""
+"""Regression & forensic integrity tests for Suite jBJCancer (jBJCancer_ALL_R8, v147.0.0, DRIFT-139)."""
 
 import hashlib
 import json
@@ -19,25 +19,25 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_v145_package_and_grader_counts() -> None:
-    _check(enter_conjectures.__version__ == "146.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.130.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.130.0", f"Expected grader 2.130.0, got {enter_conjectures_grader.__version__}")
-    _check(len(enter_conjectures.__suites__) == 147, f"Expected 147 suites, got {len(enter_conjectures.__suites__)}")
+    _check(enter_conjectures.__version__ == "147.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.131.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.131.0", f"Expected grader 2.130.0, got {enter_conjectures_grader.__version__}")
+    _check(len(enter_conjectures.__suites__) == 148, f"Expected 148 suites, got {len(enter_conjectures.__suites__)}")
     _check("jBJCancer" in enter_conjectures.__suites__, "jBJCancer missing from __suites__")
 
-    sg = json.loads((REPO / "results/grader/study_grades_6562.json").read_text(encoding="utf-8"))
-    fg = json.loads((REPO / "results/grader/finding_grades_all_6562_studies.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO / "results/grader/study_grades_7062.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO / "results/grader/finding_grades_all_7062_studies.json").read_text(encoding="utf-8"))
     dr = json.loads((REPO / "results/grader/legacy_drift_audit.json").read_text(encoding="utf-8"))
-    _check(len(sg["studies"]) == 6562, f"Expected 6562 graded studies, got {len(sg['studies'])}")
-    _check(len(fg["findings"]) == 6562, f"Expected 6562 graded findings, got {len(fg['findings'])}")
+    _check(len(sg["studies"]) == 7062, f"Expected 7062 graded studies, got {len(sg['studies'])}")
+    _check(len(fg["findings"]) == 7062, f"Expected 7062 graded findings, got {len(fg['findings'])}")
     dr_list = dr["issues"] if isinstance(dr, dict) else dr
-    _check(len(dr_list) == 140, f"Expected 140 drift issues, got {len(dr_list)}")
+    _check(len(dr_list) == 141, f"Expected 141 drift issues, got {len(dr_list)}")
     _check(any(d.get("issue_id") == "DRIFT-139" for d in dr_list), "DRIFT-139 missing from drift audit")
 
 
 def test_jbjcancer_decoupled_grading_and_tiers() -> None:
-    fg = json.loads((REPO / "results/grader/finding_grades_all_6562_studies.json").read_text(encoding="utf-8"))
-    sg = json.loads((REPO / "results/grader/study_grades_6562.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO / "results/grader/finding_grades_all_7062_studies.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO / "results/grader/study_grades_7062.json").read_text(encoding="utf-8"))
     bj_s = [s for s in sg["studies"] if s["suite"] == "jBJCancer"]
     bj_f = [f for f in fg["findings"] if f["suite"] == "jBJCancer"]
     _check(len(bj_s) == 500 and len(bj_f) == 500, f"Expected 500 jBJCancer studies/findings, got {len(bj_s)}/{len(bj_f)}")
@@ -84,9 +84,9 @@ def test_jbjcancer_sqlite_kg_and_no_tmp_leaks() -> None:
 
 def test_v145_readme_and_connections_convergence() -> None:
     readme = (REPO / "README.md").read_text(encoding="utf-8")
-    _check("version: 146.0.0" in readme, "README missing version: 146.0.0")
-    _check("total_studies: 6562" in readme, "README missing total_studies: 6562")
-    _check("total_suites: 147" in readme, "README missing total_suites: 147")
-    _check("s1_gold_studies: 6388" in readme, "README missing s1_gold_studies: 6388")
-    _check("tier_a_plus_findings: 4222" in readme, "README missing tier_a_plus_findings: 4222")
+    _check("version: 147.0.0" in readme, "README missing version: 147.0.0")
+    _check("total_studies: 7062" in readme, "README missing total_studies: 7062")
+    _check("total_suites: 148" in readme, "README missing total_suites: 148")
+    _check("s1_gold_studies: 6888" in readme, "README missing s1_gold_studies: 6888")
+    _check("tier_a_plus_findings: 4527" in readme, "README missing tier_a_plus_findings: 4527")
     _check("jBJCancer_ALL_R8" in readme, "README missing jBJCancer_ALL_R8")

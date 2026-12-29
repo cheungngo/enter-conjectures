@@ -49,7 +49,7 @@ All contradictions are preserved without automatic resolution (`ENTER-KIS 1.0` `
 | `TENS-0043` | `CONTEXT_DEPENDENCE` | `GENE:POLE` | POLE shows positive support in 109AvH (109A, grade A) but refuted/negative outcome in jBJCancer045 (jBJCancer, grade D). |
 | `TENS-0044` | `CONTEXT_DEPENDENCE` | `GENE:SARM1` | SARM1 shows positive support in 110AvJ (110A, grade A+) but refuted/negative outcome in CONN04vA (CONN04, grade D). |
 | `TENS-0045` | `CONTEXT_DEPENDENCE` | `GENE:SIRT5` | SIRT5 shows positive support in 084DvA (084D, grade A+) but refuted/negative outcome in 084CvA (084C, grade D). |
-| `TENS-0046` | `CONTEXT_DEPENDENCE` | `GENE:SLC1A3` | SLC1A3 shows positive support in 082AvD (082A, grade A+) but refuted/negative outcome in jnpjPONCO069 (jnpjPONCO, grade  |
+| `TENS-0046` | `CONTEXT_DEPENDENCE` | `GENE:SLC1A3` | SLC1A3 shows positive support in 082AvD (082A, grade A+) but refuted/negative outcome in jnpjAging115 (jnpjAging, grade  |
 | `TENS-0047` | `CONTEXT_DEPENDENCE` | `GENE:SLC7A11` | SLC7A11 shows positive support in 074DvD (074D, grade A+) but refuted/negative outcome in 105BvC (105B, grade D). |
 | `TENS-0048` | `CONTEXT_DEPENDENCE` | `GENE:SRL` | SRL shows positive support in 083FvA (083F, grade A+) but refuted/negative outcome in 104DvU (104D, grade D). |
 | `TENS-0049` | `CONTEXT_DEPENDENCE` | `GENE:STIM1` | STIM1 shows positive support in 108IvM (108I, grade A+) but refuted/negative outcome in jBJCancer108 (jBJCancer, grade D |

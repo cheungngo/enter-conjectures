@@ -2,23 +2,23 @@
 schema: ENTER-AGENT-README/2.3
 repository: cheungngo/enter-conjectures
 programme: EC-2026
-version: 146.0.0
-atlas_edition: "Molecular Resilience Atlas 88.0"
+version: 147.0.0
+atlas_edition: "Molecular Resilience Atlas 89.0"
 governance_spec: "ENTER-SIS 4.4 + ENTER-KIS 2.0"
-total_studies: 6562
-total_suites: 147
+total_studies: 7062
+total_suites: 148
 core_studies_v1_v10: 424
-new_studies_v11_v146: 6138
-mean_rigor_score: 97.29
-mean_priority_score: 84.20
-s1_gold_studies: 6388
-tier_a_plus_findings: 4222
-tier_d_falsifications: 738
+new_studies_v11_v147: 6638
+mean_rigor_score: 97.42
+mean_priority_score: 84.27
+s1_gold_studies: 6888
+tier_a_plus_findings: 4527
+tier_d_falsifications: 811
 top_40_priority_range: [92.3, 94.4]
-priority_gte_85_studies: 4302
-priority_gte_88_studies: 1211
-priority_gte_90_studies: 1015
-priority_gte_92_studies: 77
+priority_gte_85_studies: 4608
+priority_gte_88_studies: 1251
+priority_gte_90_studies: 1043
+priority_gte_92_studies: 79
 invariants:
   public_data_only: true
   controlled_access_data: false
@@ -31,14 +31,14 @@ invariants:
 lockfile: "integration/enter_ec.lock.json"
 integrated_grader:
   package: "enter_conjectures_grader"
-  version: "2.130.0"
-  drift_audits_logged: 140
+  version: "2.131.0"
+  drift_audits_logged: 141
   source_dir: "src/enter_conjectures_grader/"
   results_dir: "results/grader/"
-  study_grades_csv: "results/grader/study_grades_6562.csv"
-  study_grades_json: "results/grader/study_grades_6562.json"
-  finding_grades_csv: "results/grader/finding_grades_all_6562_studies.csv"
-  finding_grades_json: "results/grader/finding_grades_all_6562_studies.json"
+  study_grades_csv: "results/grader/study_grades_7062.csv"
+  study_grades_json: "results/grader/study_grades_7062.json"
+  finding_grades_csv: "results/grader/finding_grades_all_7062_studies.csv"
+  finding_grades_json: "results/grader/finding_grades_all_7062_studies.json"
   conjecture_grades_json: "results/grader/conjecture_hypothesis_grades_342.json"
   atlas_targets_json: "results/grader/atlas_v9_target_grades_29.json"
   drift_audit_json: "results/grader/legacy_drift_audit.json"
@@ -56,13 +56,18 @@ integrated_connections:
   graphml_kg: "connections/databases/build/enter_kg.graphml"
   llm_bundle_json: "connections/llm_exports/json/programme_context_bundle.json"
   llm_overview_md: "connections/llm_exports/FULL_PROGRAMME_OVERVIEW.md"
-  graph_nodes: 7600
-  graph_edges: 32694
-  dataset_overlap_pairs: 13148
-  atomic_claims: 10386
-  canonical_entities: 891
-  connections_discovered: 749
-  k1_established_connections: 106
+  graph_nodes: 8108
+  graph_edges: 34760
+  dataset_overlap_pairs: 13290
+  atomic_claims: 11027
+  canonical_entities: 898
+  connections_discovered: 756
+  k1_established_connections: 109
+  contradictions_preserved: 160
+  scientific_bridges: 20
+  hypotheses_generated: 53
+  prioritized_hypotheses: 36
+  explicit_missingness_records: 1359
   algorithms_fired: 16
   unknown_suite_residuals: 0
   contradictions_preserved: 160
@@ -77,25 +82,27 @@ integrated_connections:
 llm_cold_start_order:
   - "README.md (YAML manifest)"
   - "connections/llm_exports/json/programme_context_bundle.json"
-  - "results/grader/finding_grades_all_6562_studies.json"
-  - "results/grader/study_grades_6562.json"
+  - "results/grader/finding_grades_all_7062_studies.json"
+  - "results/grader/study_grades_7062.json"
   - "connections/databases/build/enter_kg.sqlite"
   - "connections/knowledge/{connections,insights,contradictions,hypotheses}.jsonl"
 ```
 
-# `cheungngo/enter-conjectures` — Programme EC-2026 (`v146.0.0` · Molecular Resilience Atlas 88.0)
+# `cheungngo/enter-conjectures` — Programme EC-2026 (`v147.0.0` · Molecular Resilience Atlas 89.0 — 7,000+ Study Milestone)
 
-**`6,562` public-data studies across `147` suites · `enter-conjectures-grader v2.130.0` (`140` drift audits) · `enter-connections v2.0.0` (`7,600` nodes, `32,694` edges, `749` connections, `20` bridges, `30/30` KIS PASS)**
+**`7,062` public-data studies across `148` suites · `enter-conjectures-grader v2.131.0` (`141` drift audits, `DRIFT-141`) · `enter-connections v2.0.0` (`8,108` nodes, `34,760` edges, `756` connections, `20` bridges, `30/30` KIS PASS)**
 
 Programme EC-2026 is a zero-synthetic, open-access genomics, molecular discovery, and pharmacovigilance repository. Every study runs on public datasets (`PUBLIC_DATA_ONLY=true`, `MISSING_AS_ZERO=false`, `BAR_INCREMENT=0`), is audited under a **decoupled two-axis grader** (Methodological Rigor `S1`–`S5` separated from Empirical Finding Tier `A+`–`X`), Merkle-sealed under `ENTER-SHA256-MANIFEST/2.0`, and synthesized into a queryable knowledge graph via `enter-connections v2.0.0`.
+
+> **Latest Release (`v147.0.0` · `DRIFT-141`):** Integrated **Suite `jnpjAging`** (`jnpjAging_ALL_R3_001_500`, `v3.0.0`, `+500` *npj Aging* geroscience studies & `1,500` empirical sub-claims across Waves `W1`–`W5`, `50` Tracks, `10` Super-Domains), crossing the **7,000+ Study Milestone** (`7,062` studies across `148` suites). Hardened `4` production bare `assert` statements (`KIS-26`), scrubbed `74` `/tmp/` path leaks, materialized `500` strict RFC-8259 per-study JSONs & `500` `ENTER-KIS-CLAIM/2.0` claims, quad-alias Merkle-sealed `512` files, and decoupled `14` CV/pytest/KG/capstone studies from `A+` to `A` (`500/500 S1_GOLD`, `305 A+ / 105 A / 17 B / 73 D`, `306` `Pri >= 85`, top `jnpjAging442` `92.3`).
 
 | Section | Contents | Primary Audience |
 | :---: | :--- | :--- |
 | **1** | [LLM & Autonomous Agent Parsing Guide](#1-llm--autonomous-agent-parsing-guide) — Tiered cold-start protocol, directory tree, JSON/JSONL schemas, invariants, CLI/`jq`/SQLite recipes | LLMs, Agents, Tooling |
-| **2** | [Matrix of Studies vs. Gradings (`6,562` Studies × `147` Suites)](#2-matrix-of-studies-vs-gradings-6562-studies--147-suites) — `S1`–`S5` × `A+`–`X` matrix, priority bands, complete `147`-suite table | Humans & LLMs |
+| **2** | [Matrix of Studies vs. Gradings (`7,062` Studies × `148` Suites)](#2-matrix-of-studies-vs-gradings-7062-studies--148-suites) — `S1`–`S5` × `A+`–`X` matrix, priority bands, complete `148`-suite table | Humans & LLMs |
 | **3** | [Most Promising Findings (Top 40)](#3-most-promising-findings-top-40) — Deterministic Top 40 leaderboard (`92.3`–`94.4` across `21` suites), suite breakthroughs, `S1_GOLD × D` firewalls | Researchers & LLMs |
 | **4** | [Most Remarkable `enter-connections v2.0.0` Results](#4-most-remarkable-enter-connections-v200-results) — KG scale, Top 20 `K1_ESTABLISHED` hubs, all `20` Bridges, `160` contradictions, Top 15 hypotheses | Synthesis & Discovery |
-| **5** | [Suite Directory & Release Audit Trail (`v1.0.0`–`v146.0.0`)](#5-suite-directory--release-audit-trail-v100v14600) — Canonical suite anchors & `DRIFT-01`–`DRIFT-140` provenance | Audits & CI Tests |
+| **5** | [Suite Directory & Release Audit Trail (`v1.0.0`–`v147.0.0`)](#5-suite-directory--release-audit-trail-v100v14700) — Canonical suite anchors & `DRIFT-01`–`DRIFT-141` provenance | Audits & CI Tests |
 
 ## 1. LLM & Autonomous Agent Parsing Guide
 
@@ -108,8 +115,8 @@ To minimize token cost and eliminate stale prose drift, autonomous agents should
 | **T0** | `README.md` (YAML block) | YAML | ~3 KB | Authoritative live manifest (`version`, counts, paths, invariants) |
 | **T0** | `connections/llm_exports/json/programme_context_bundle.json` | JSON | 85.3 KB | Single-file pre-packed LLM context bundle for the entire programme |
 | **T0** | `connections/llm_exports/FULL_PROGRAMME_OVERVIEW.md` | MD | 870 B | Compact narrative + structured overview (`58` export files in `connections/llm_exports/`) |
-| **T1** | `results/grader/finding_grades_all_6562_studies.json` | JSON | 6.62 MB | `6,562` findings with `finding_tier`, `composite_priority_score`, flags, `claim_summary` |
-| **T1** | `results/grader/study_grades_6562.json` | JSON | 5.73 MB | `6,562` studies with `rigor_tier`, `rigor_score`, `bot_miss_count`, `conflation_fixed` |
+| **T1** | `results/grader/finding_grades_all_7062_studies.json` | JSON | 6.62 MB | `7,062` findings with `finding_tier`, `composite_priority_score`, flags, `claim_summary` |
+| **T1** | `results/grader/study_grades_7062.json` | JSON | 5.73 MB | `7,062` studies with `rigor_tier`, `rigor_score`, `bot_miss_count`, `conflation_fixed` |
 | **T1** | `connections/databases/build/enter_kg.sqlite` | SQLite | 6.94 MB | Indexed KG (`7,600` nodes, `32,694` edges, `13,148` overlaps, FTS5 search) |
 | **T1** | `connections/knowledge/connections.jsonl` | JSONL | 872.1 KB | `749` cross-suite links (`106 K1_ESTABLISHED`, decoupled `E` & `P` scores) |
 | **T1** | `connections/knowledge/insights.jsonl` | JSONL | 33.7 KB | `20` Scientific Bridges (`BRIDGE-001`–`BRIDGE-020`) with causal ceilings |
@@ -127,14 +134,14 @@ enter-conjectures/
 ├── integration/enter_ec.lock.json         # Ecosystem version & Merkle lockfile
 ├── src/
 │   ├── enter_conjectures/                 # Package registry (__version__, __grader_version__, __suites__)
-│   ├── enter_conjectures_grader/          # Decoupled 2-axis grader (v2.130.0; CLI: enter-grade)
+│   ├── enter_conjectures_grader/          # Decoupled 2-axis grader (v2.131.0; CLI: enter-grade)
 │   ├── enter_connections/                 # Knowledge-graph & bridge engine (v2.0.0; CLI: enter-connect)
 │   └── suite_<name>/                      # Self-contained suite pipelines (0 bare asserts, 0 path leaks)
 ├── studies/
 │   ├── run_grader.py                      # Canonical grader runner (`PYTHONPATH=src python3 studies/run_grader.py run`)
 │   └── run_connections.py                 # Canonical KG runner (`rebuild` / `verify`)
 ├── results/
-│   ├── grader/                            # Master grades JSON/CSV (6,562 studies), drift audit, master report
+│   ├── grader/                            # Master grades JSON/CSV (7,062 studies), drift audit, master report
 │   └── <SUITE>/                           # Master ledger, studies/*.json, *_claims.jsonl, figures/, SHA256 manifests
 ├── connections/
 │   ├── knowledge/                         # Canonical JSONL tables + kis_validation_report.json + sync_state.json
@@ -155,8 +162,8 @@ enter-conjectures/
 
 | File | Root Container | Verified Core Fields |
 | :--- | :---: | :--- |
-| `results/grader/study_grades_6562.json` | `.studies[]` | `study_id`, `suite`, `cohort_wave`, `title`, `execution_status`, `audit_status`, `rigor_tier`, `rigor_score`, `rigor_breakdown`, `bot_miss_count` |
-| `results/grader/finding_grades_all_6562_studies.json` | `.findings[]` | `finding_id`, `study_id`, `suite`, `cohort_wave`, `claim_summary`, `finding_tier`, `finding_tier_label`, `causal_genetic_flag`, `confounder_flag`, `intervention_flag` |
+| `results/grader/study_grades_7062.json` | `.studies[]` | `study_id`, `suite`, `cohort_wave`, `title`, `execution_status`, `audit_status`, `rigor_tier`, `rigor_score`, `rigor_breakdown`, `bot_miss_count` |
+| `results/grader/finding_grades_all_7062_studies.json` | `.findings[]` | `finding_id`, `study_id`, `suite`, `cohort_wave`, `claim_summary`, `finding_tier`, `finding_tier_label`, `causal_genetic_flag`, `confounder_flag`, `intervention_flag` |
 | `connections/knowledge/connections.jsonl` | JSONL row | `connection_id`, `algorithm_id`, `connection_type`, `title`, `entities`, `supporting_studies`, `supporting_suites`, `supporting_claims`, `evidence_score`, `priority_score` |
 | `connections/knowledge/insights.jsonl` | JSONL row | `insight_id`, `title`, `category`, `summary`, `supporting_claims`, `supporting_studies`, `contradictory_findings`, `alternative_explanations`, `missing_evidence`, `evidence_tier` |
 | `connections/knowledge/contradictions.jsonl` | JSONL row | `tension_id`, `entity`, `claim_a`, `claim_b`, `classification`, `kis20_epistemic_axis`, `description`, `resolution_status`, `possible_explanations`, `automatic_resolution` |
@@ -172,14 +179,14 @@ enter-conjectures/
 ### 1.5 Deterministic CLI, `jq` & SQLite Query Recipes
 
 ```bash
-# 1. Re-run full decoupled grader (6,562 studies across 147 suites)
+# 1. Re-run full decoupled grader (7,062 studies across 148 suites)
 PYTHONPATH=src python3 studies/run_grader.py run
 
 # 2. Rebuild and verify enter-connections v2.0.0 knowledge graph (30/30 KIS PASS)
 PYTHONPATH=src python3 studies/run_connections.py rebuild && PYTHONPATH=src python3 studies/run_connections.py verify
 
 # 3. Extract the Top 40 most promising findings as compact JSON
-jq '[.findings[]] | sort_by(-.composite_priority_score, .study_id) | .[:40] | map({study_id, suite, finding_tier, priority: .composite_priority_score, claim: .claim_summary})' results/grader/finding_grades_all_6562_studies.json
+jq '[.findings[]] | sort_by(-.composite_priority_score, .study_id) | .[:40] | map({study_id, suite, finding_tier, priority: .composite_priority_score, claim: .claim_summary})' results/grader/finding_grades_all_7062_studies.json
 
 # 4. Extract Top 20 K1_ESTABLISHED cross-suite connections
 jq -s '[.[] | select(.tier == "K1_ESTABLISHED")] | sort_by(-.evidence_score, -.priority_score) | .[:20] | map({connection_id, algorithm_id, evidence_score, priority_score, title})' connections/knowledge/connections.jsonl
@@ -188,119 +195,119 @@ jq -s '[.[] | select(.tier == "K1_ESTABLISHED")] | sort_by(-.evidence_score, -.p
 sqlite3 connections/databases/build/enter_kg.sqlite "SELECT name FROM sqlite_master WHERE type='table';"
 ```
 
-## 2. Matrix of Studies vs. Gradings (`6,562` Studies × `147` Suites)
+## 2. Matrix of Studies vs. Gradings (`7,062` Studies × `148` Suites)
 
-Computed live from `results/grader/study_grades_6562.json` and `results/grader/finding_grades_all_6562_studies.json` (`enter-conjectures-grader v2.130.0`). Programme mean rigor = **`97.29`**; mean composite priority = **`84.20`**.
+Computed live from `results/grader/study_grades_7062.json` and `results/grader/finding_grades_all_7062_studies.json` (`enter-conjectures-grader v2.131.0`). Programme mean rigor = **`97.42`**; mean composite priority = **`84.27`**.
 
 ### 2.1 Programme-Wide Methodological Rigor (`S1`–`S5`) × Finding Tier (`A+`–`X`) Matrix
 
 | Rigor Tier | `A+` | `A` | `B` | `C` | `D` | `M` | `U` | `X` | Row Total | Share |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`S1_GOLD`** | **4,205** | 682 | 630 | 81 | **726** | 22 | 22 | 20 | **`6,388`** | `97.3%` |
-| **`S2_HIGH`** | **17** | 18 | 34 | 40 | **11** | 17 | 3 | 0 | **`140`** | `2.1%` |
+| **`S1_GOLD`** | **4,510** | 787 | 647 | 81 | **799** | 22 | 22 | 20 | **`6,888`** | `97.5%` |
+| **`S2_HIGH`** | **17** | 18 | 34 | 40 | **11** | 17 | 3 | 0 | **`140`** | `2.0%` |
 | **`S3_STANDARD`** | 0 | 0 | 0 | 3 | **1** | 1 | 1 | 0 | **`6`** | `0.1%` |
 | **`S4_EXPLORATORY`** | 0 | 0 | 0 | 0 | 0 | 11 | 1 | 0 | **`12`** | `0.2%` |
 | **`S5_STAGED_ONLY`** | 0 | 0 | 0 | 0 | 0 | 16 | 0 | 0 | **`16`** | `0.2%` |
-| **Total (`147` suites)** | **`4,222`** | **`700`** | **`664`** | **`124`** | **`738`** | **`67`** | **`27`** | **`20`** | **`6,562`** | **`100.0%`** |
+| **Total (`148` suites)** | **`4,527`** | **`805`** | **`681`** | **`124`** | **`811`** | **`67`** | **`27`** | **`20`** | **`7,062`** | **`100.0%`** |
 
 ### 2.2 Decoupled Grading Axis Legend
 
 | Axis | Tier | Operational Definition |
 | :--- | :---: | :--- |
-| **Methodological Rigor** | **`S1_GOLD`** | Live public-data execution, strict FDR/statistical controls, zero synthetic biological observations, Merkle SHA-256 sealed, dual-mode tested (`6,388` / `97.3%`) |
-| **Methodological Rigor** | **`S2_HIGH`** | Live public-data execution with minor residual metadata/coverage caveats (`140` / `2.1%`) |
+| **Methodological Rigor** | **`S1_GOLD`** | Live public-data execution, strict FDR/statistical controls, zero synthetic biological observations, Merkle SHA-256 sealed, dual-mode tested (`6,888` / `97.5%`) |
+| **Methodological Rigor** | **`S2_HIGH`** | Live public-data execution with minor residual metadata/coverage caveats (`140` / `2.0%`) |
 | **Methodological Rigor** | **`S3`–`S5`** | Standard, exploratory, or staged-only contracts preserved transparently (`34` / `0.5%`) |
-| **Finding Outcome** | **`A+`** | Replicated, cross-modal, or FDR-surviving primary discovery with causal/mechanistic triangulation (`4,222` / `64.3%`) |
-| **Finding Outcome** | **`A`** | Strong empirical validation, governance/calibration certification, or bounded-scope replication (`700` / `10.7%`) |
-| **Finding Outcome** | **`B`** | Context-dependent, compartment-restricted, or composition-attenuated finding (`664` / `10.1%`) |
-| **Finding Outcome** | **`C`** | Nominal or exploratory signal not surviving strict multiplicity correction (`124` / `1.9%`) |
-| **Finding Outcome** | **`D`** | Rigorous empirical falsification or bounded null (`738` / `11.2%`; `726` at `S1_GOLD`) |
+| **Finding Outcome** | **`A+`** | Replicated, cross-modal, or FDR-surviving primary discovery with causal/mechanistic triangulation (`4,527` / `64.1%`) |
+| **Finding Outcome** | **`A`** | Strong empirical validation, governance/calibration certification, or bounded-scope replication (`805` / `11.4%`) |
+| **Finding Outcome** | **`B`** | Context-dependent, compartment-restricted, or composition-attenuated finding (`681` / `9.6%`) |
+| **Finding Outcome** | **`C`** | Nominal or exploratory signal not surviving strict multiplicity correction (`124` / `1.8%`) |
+| **Finding Outcome** | **`D`** | Rigorous empirical falsification or bounded null (`811` / `11.5%`; `799` at `S1_GOLD`) |
 | **Finding Outcome** | **`M` / `U` / `X`** | Missing/deferred stream (`M`: `67`), underpowered/indeterminate (`U`: `27`), or confounded/quarantined (`X`: `20`) |
 
 ### 2.3 Composite Priority Score Band Distribution (`>= 85.0`)
 
-| Priority Band | Studies | Share of Corpus (`6,562`) | Dominant Composition |
+| Priority Band | Studies | Share of Corpus (`7,062`) | Dominant Composition |
 | :--- | :---: | :---: | :--- |
-| **`>= 92.0` (Apex Flagship)** | **`77`** | `1.2%` | Multi-ancestry LD/fine-mapping, human RCTs, pharmacogenomics, `jMolPSY` structural/PGx & ClinVar/IMPC triangulation |
-| **`90.0 – 91.9` (Tier-1 Flagship)** | **`938`** | `14.3%` | `jMolPSY` (500-study Molecular Psychiatry atlas), `EMOL01`–`EMOL11`, `CONN08`–`CONN31` & `rOnc`/`rNutr`/`rHMed`/`rDrugN` |
-| **`88.0 – 89.9` (High-Priority)** | **`196`** | `3.0%` | Cross-cohort replication, `enter-genomics` 11-package validations, FAERS True-PS audits |
-| **`85.0 – 87.9` (Core Promising)** | **`3,091`** | `47.1%` | Replicated `S1_GOLD × A+` findings + `78` high-impact `S1_GOLD × D` falsifications |
-| **Total `>= 85.0`** | **`4,302`** | **`65.6%`** | **`4,285` `S1_GOLD` / `17` `S2_HIGH` · `4,221` `A+` / `3` `A` / `78` `D`** |
+| **`>= 92.0` (Apex Flagship)** | **`79`** | `1.1%` | Multi-ancestry LD/fine-mapping, human RCTs, pharmacogenomics, `jMolPSY` structural/PGx, `jnpjAging` longevity & ClinVar/IMPC triangulation |
+| **`90.0 – 91.9` (Tier-1 Flagship)** | **`964`** | `13.7%` | `jnpjAging` (500-study *npj Aging* geroscience atlas), `jMolPSY`, `EMOL01`–`EMOL11`, `CONN08`–`CONN31` & `rOnc`/`rNutr`/`rHMed`/`rDrugN` |
+| **`88.0 – 89.9` (High-Priority)** | **`208`** | `2.9%` | Cross-cohort replication, `enter-genomics` 11-package validations, FAERS True-PS & geriatric polypharmacy audits |
+| **`85.0 – 87.9` (Core Promising)** | **`3,357`** | `47.5%` | Replicated `S1_GOLD × A+` findings + `79` high-impact `S1_GOLD × D` falsifications |
+| **Total `>= 85.0`** | **`4,608`** | **`65.3%`** | **`4,591` `S1_GOLD` / `17` `S2_HIGH` · `4,526` `A+` / `3` `A` / `79` `D`** |
 
-### 2.4 Master 147-Suite Machine-Indexable Registry (6,562 Studies)
+### 2.4 Master 148-Suite Machine-Indexable Registry (7,062 Studies)
 
 | Suite | Studies | `S1_GOLD` | `S2`–`S5` | `A+` | `A` | `B` | `C` | `D` | `M/U/X` | `Pri>=85` | Mean Rigor | Mean Pri | Top Study (Pri) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **`011C`** | 25 | 25 | 0 | 16 | 0 | 6 | 0 | 3 | 0 | **16** | 97.8 | 83.6 | `011CvB` (87.8) |
-| **`011D`** | 33 | 29 | 4 | 15 | 0 | 14 | 0 | 4 | 0 | **15** | 94.8 | 80.1 | `011DvA` (87.8) |
-| **`011E`** | 60 | 58 | 2 | 28 | 0 | 24 | 0 | 8 | 0 | **28** | 94.4 | 80.1 | `011EvA` (87.8) |
-| **`074D`** | 5 | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | **5** | 100.0 | 87.8 | `074DvB` (87.8) |
-| **`082A`** | 6 | 6 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | **6** | 100.0 | 87.8 | `082AvB` (87.8) |
-| **`083D`** | 8 | 7 | 1 | 4 | 3 | 0 | 0 | 0 | 1 | **5** | 96.4 | 81.7 | `083DvE` (88.9) |
+| **`011C`** | 25 | 25 | 0 | 16 | 0 | 6 | 0 | 3 | 0 | **16** | 97.8 | 83.6 | `011CvW` (87.8) |
+| **`011D`** | 33 | 29 | 4 | 15 | 0 | 14 | 0 | 4 | 0 | **15** | 94.8 | 80.1 | `011DvY` (87.8) |
+| **`011E`** | 60 | 58 | 2 | 28 | 0 | 24 | 0 | 8 | 0 | **28** | 94.4 | 80.1 | `011EvT` (87.8) |
+| **`074D`** | 5 | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | **5** | 100.0 | 87.8 | `074DvF` (87.8) |
+| **`082A`** | 6 | 6 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | **6** | 100.0 | 87.8 | `082AvG` (87.8) |
+| **`083D`** | 8 | 7 | 1 | 4 | 3 | 0 | 0 | 0 | 1 | **5** | 96.4 | 81.7 | `083DvG` (88.9) |
 | **`083E`** | 12 | 7 | 5 | 2 | 2 | 0 | 0 | 4 | 4 | **2** | 89.2 | 72.2 | `083EvK` (88.9) |
-| **`083F`** | 20 | 20 | 0 | 10 | 0 | 1 | 4 | 3 | 2 | **11** | 95.2 | 82.4 | `083FvQ` (94.4) |
+| **`083F`** | 20 | 20 | 0 | 10 | 0 | 1 | 4 | 3 | 2 | **11** | 95.2 | 82.4 | `083FvS` (94.4) |
 | **`083G`** | 20 | 20 | 0 | 4 | 0 | 6 | 3 | 0 | 7 | **4** | 94.3 | 70.9 | `083GvN` (92.0) |
 | **`083H`** | 24 | 19 | 5 | 5 | 8 | 1 | 6 | 1 | 3 | **4** | 89.1 | 77.3 | `083HvU` (90.9) |
-| **`084C`** | 20 | 20 | 0 | 15 | 0 | 2 | 0 | 2 | 1 | **15** | 97.9 | 83.9 | `084CvF` (87.8) |
-| **`084D`** | 40 | 40 | 0 | 35 | 0 | 1 | 0 | 0 | 4 | **35** | 98.8 | 83.9 | `084Dv0` (87.8) |
-| **`084E`** | 40 | 36 | 4 | 20 | 9 | 9 | 0 | 2 | 0 | **20** | 94.3 | 81.1 | `084EvAB` (87.8) |
-| **`086S`** | 5 | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | **5** | 98.6 | 87.7 | `086SvB` (87.8) |
-| **`087G`** | 13 | 13 | 0 | 9 | 0 | 3 | 0 | 1 | 0 | **9** | 98.9 | 84.2 | `087Gv0` (87.8) |
-| **`091J`** | 25 | 25 | 0 | 15 | 0 | 7 | 0 | 3 | 0 | **15** | 98.6 | 83.3 | `091Jv0` (87.8) |
-| **`091K`** | 25 | 25 | 0 | 15 | 0 | 6 | 0 | 1 | 3 | **15** | 98.3 | 80.2 | `091Kv0` (87.8) |
-| **`091L`** | 25 | 25 | 0 | 14 | 0 | 9 | 0 | 2 | 0 | **14** | 98.0 | 82.4 | `091Lv0` (87.8) |
-| **`094I`** | 13 | 13 | 0 | 4 | 0 | 6 | 0 | 1 | 2 | **4** | 96.4 | 75.6 | `094Iv0` (87.8) |
+| **`084C`** | 20 | 20 | 0 | 15 | 0 | 2 | 0 | 2 | 1 | **15** | 97.9 | 83.9 | `084CvT` (87.8) |
+| **`084D`** | 40 | 40 | 0 | 35 | 0 | 1 | 0 | 0 | 4 | **35** | 98.8 | 83.9 | `084DvZ` (87.8) |
+| **`084E`** | 40 | 36 | 4 | 20 | 9 | 9 | 0 | 2 | 0 | **20** | 94.3 | 81.1 | `084EvP` (87.8) |
+| **`086S`** | 5 | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | **5** | 98.6 | 87.7 | `086SvE` (87.8) |
+| **`087G`** | 13 | 13 | 0 | 9 | 0 | 3 | 0 | 1 | 0 | **9** | 98.9 | 84.2 | `087GvK` (87.8) |
+| **`091J`** | 25 | 25 | 0 | 15 | 0 | 7 | 0 | 3 | 0 | **15** | 98.6 | 83.3 | `091JvV` (87.8) |
+| **`091K`** | 25 | 25 | 0 | 15 | 0 | 6 | 0 | 1 | 3 | **15** | 98.3 | 80.2 | `091KvW` (87.8) |
+| **`091L`** | 25 | 25 | 0 | 14 | 0 | 9 | 0 | 2 | 0 | **14** | 98.0 | 82.4 | `091LvW` (87.8) |
+| **`094I`** | 13 | 13 | 0 | 4 | 0 | 6 | 0 | 1 | 2 | **4** | 96.4 | 75.6 | `094IvK` (87.8) |
 | **`102B`** | 5 | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | **5** | 94.4 | 87.6 | `102BvC` (87.8) |
 | **`102C`** | 3 | 3 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | **3** | 95.3 | 87.6 | `102CvG` (87.8) |
 | **`102D`** | 2 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | **2** | 96.5 | 87.7 | `102DvD` (87.8) |
-| **`102E`** | 2 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | **2** | 93.0 | 87.5 | `102EvA` (87.5) |
-| **`103B`** | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 7 | **0** | 74.0 | 46.7 | `103BvA` (46.7) |
-| **`103E`** | 7 | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | **7** | 97.0 | 87.7 | `103EvA` (87.8) |
-| **`104A`** | 5 | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | **5** | 100.0 | 87.8 | `104AvA` (87.8) |
-| **`104B`** | 25 | 25 | 0 | 14 | 0 | 7 | 0 | 4 | 0 | **14** | 96.4 | 82.8 | `104BvB` (87.8) |
-| **`104C`** | 27 | 27 | 0 | 9 | 0 | 10 | 0 | 5 | 3 | **9** | 97.2 | 77.7 | `104Cv0` (87.8) |
-| **`104D`** | 27 | 27 | 0 | 11 | 0 | 7 | 0 | 7 | 2 | **11** | 95.4 | 79.8 | `104DvF` (87.8) |
-| **`105A`** | 5 | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | **5** | 93.0 | 87.5 | `105AvA` (87.5) |
-| **`105B`** | 25 | 25 | 0 | 14 | 0 | 10 | 0 | 1 | 0 | **14** | 97.5 | 82.1 | `105BvB` (87.8) |
-| **`106A`** | 6 | 6 | 0 | 4 | 2 | 0 | 0 | 0 | 0 | **4** | 94.0 | 84.7 | `106AvD` (87.8) |
-| **`106B`** | 25 | 25 | 0 | 8 | 0 | 16 | 0 | 1 | 0 | **8** | 98.0 | 79.0 | `106BvH` (87.8) |
-| **`107A`** | 6 | 6 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | **6** | 97.7 | 87.7 | `107AvC` (87.8) |
-| **`107B`** | 36 | 36 | 0 | 32 | 0 | 2 | 0 | 2 | 0 | **32** | 93.0 | 86.3 | `107Bv0` (87.5) |
+| **`102E`** | 2 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | **2** | 93.0 | 87.5 | `102EvB` (87.5) |
+| **`103B`** | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 7 | **0** | 74.0 | 46.7 | `103BvI` (46.7) |
+| **`103E`** | 7 | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | **7** | 97.0 | 87.7 | `103EvF` (87.8) |
+| **`104A`** | 5 | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | **5** | 100.0 | 87.8 | `104AvE` (87.8) |
+| **`104B`** | 25 | 25 | 0 | 14 | 0 | 7 | 0 | 4 | 0 | **14** | 96.4 | 82.8 | `104BvU` (87.8) |
+| **`104C`** | 27 | 27 | 0 | 9 | 0 | 10 | 0 | 5 | 3 | **9** | 97.2 | 77.7 | `104CvY` (87.8) |
+| **`104D`** | 27 | 27 | 0 | 11 | 0 | 7 | 0 | 7 | 2 | **11** | 95.4 | 79.8 | `104DvZ` (87.8) |
+| **`105A`** | 5 | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | **5** | 93.0 | 87.5 | `105AvE` (87.5) |
+| **`105B`** | 25 | 25 | 0 | 14 | 0 | 10 | 0 | 1 | 0 | **14** | 97.5 | 82.1 | `105BvX` (87.8) |
+| **`106A`** | 6 | 6 | 0 | 4 | 2 | 0 | 0 | 0 | 0 | **4** | 94.0 | 84.7 | `106AvE` (87.8) |
+| **`106B`** | 25 | 25 | 0 | 8 | 0 | 16 | 0 | 1 | 0 | **8** | 98.0 | 79.0 | `106BvX` (87.8) |
+| **`107A`** | 6 | 6 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | **6** | 97.7 | 87.7 | `107AvF` (87.8) |
+| **`107B`** | 36 | 36 | 0 | 32 | 0 | 2 | 0 | 2 | 0 | **32** | 93.0 | 86.3 | `107BvZ` (87.5) |
 | **`108B`** | 12 | 5 | 7 | 2 | 0 | 2 | 8 | 0 | 0 | **2** | 86.8 | 66.4 | `108BvF` (87.4) |
 | **`108Cv`** | 20 | 17 | 3 | 1 | 11 | 0 | 7 | 0 | 1 | **1** | 89.7 | 72.7 | `108CvH` (87.5) |
 | **`108Dv`** | 20 | 17 | 3 | 3 | 2 | 4 | 11 | 0 | 0 | **3** | 92.1 | 69.5 | `108DvT` (89.9) |
 | **`108Ev`** | 20 | 18 | 2 | 0 | 4 | 7 | 6 | 2 | 1 | **0** | 90.9 | 70.4 | `108EvD` (80.0) |
 | **`108F`** | 20 | 15 | 5 | 6 | 2 | 0 | 8 | 2 | 2 | **6** | 91.7 | 72.8 | `108FvR` (91.6) |
-| **`108G`** | 20 | 20 | 0 | 6 | 5 | 2 | 5 | 2 | 0 | **6** | 93.7 | 77.6 | `108GvI` (88.9) |
+| **`108G`** | 20 | 20 | 0 | 6 | 5 | 2 | 5 | 2 | 0 | **6** | 93.7 | 77.6 | `108GvJ` (88.9) |
 | **`108Hv`** | 26 | 14 | 12 | 0 | 1 | 10 | 10 | 5 | 0 | **0** | 86.5 | 66.8 | `108HvJ` (78.4) |
 | **`108I`** | 20 | 17 | 3 | 4 | 5 | 3 | 5 | 1 | 2 | **4** | 90.0 | 75.3 | `108IvS` (93.9) |
-| **`108J`** | 33 | 33 | 0 | 9 | 11 | 8 | 0 | 4 | 1 | **9** | 92.9 | 77.7 | `108JvA` (87.8) |
+| **`108J`** | 33 | 33 | 0 | 9 | 11 | 8 | 0 | 4 | 1 | **9** | 92.9 | 77.7 | `108JvZ` (87.8) |
 | **`109A`** | 24 | 24 | 0 | 2 | 5 | 9 | 7 | 0 | 1 | **2** | 93.4 | 72.1 | `109AvX` (87.8) |
 | **`109B`** | 12 | 12 | 0 | 5 | 4 | 2 | 1 | 0 | 0 | **5** | 94.2 | 80.6 | `109BvD` (90.9) |
 | **`109C`** | 24 | 24 | 0 | 6 | 8 | 7 | 3 | 0 | 0 | **6** | 95.1 | 78.4 | `109CvP` (91.6) |
 | **`109D`** | 12 | 12 | 0 | 5 | 5 | 2 | 0 | 0 | 0 | **6** | 95.0 | 84.2 | `109DvL` (91.9) |
-| **`109E`** | 24 | 18 | 6 | 5 | 14 | 3 | 0 | 1 | 1 | **5** | 91.2 | 78.1 | `109EvW` (87.8) |
+| **`109E`** | 24 | 18 | 6 | 5 | 14 | 3 | 0 | 1 | 1 | **5** | 91.2 | 78.1 | `109EvX` (87.8) |
 | **`109F`** | 25 | 25 | 0 | 23 | 0 | 0 | 0 | 2 | 0 | **24** | 99.2 | 87.9 | `109FvR` (92.3) |
 | **`110A`** | 13 | 3 | 10 | 4 | 1 | 0 | 3 | 1 | 4 | **4** | 81.4 | 67.0 | `110AvL` (87.8) |
-| **`110B`** | 13 | 6 | 7 | 2 | 2 | 2 | 1 | 5 | 1 | **2** | 85.2 | 73.8 | `110BvA` (87.5) |
-| **`110C`** | 13 | 6 | 7 | 5 | 6 | 0 | 0 | 1 | 1 | **5** | 87.5 | 78.6 | `110CvH` (87.5) |
-| **`110D`** | 13 | 6 | 7 | 5 | 0 | 3 | 4 | 1 | 0 | **5** | 86.5 | 74.0 | `110DvC` (87.5) |
-| **`110E`** | 33 | 28 | 5 | 11 | 0 | 10 | 0 | 8 | 4 | **11** | 92.4 | 75.1 | `110EvAE` (87.8) |
-| **`110F`** | 33 | 29 | 4 | 19 | 3 | 7 | 0 | 0 | 4 | **19** | 94.4 | 78.9 | `110FvAD` (87.8) |
-| **`110G`** | 13 | 8 | 5 | 3 | 0 | 10 | 0 | 0 | 0 | **3** | 92.1 | 75.3 | `110GvD` (87.8) |
-| **`110H`** | 36 | 29 | 7 | 10 | 3 | 22 | 0 | 0 | 1 | **10** | 92.4 | 75.3 | `110HvAF` (87.8) |
+| **`110B`** | 13 | 6 | 7 | 2 | 2 | 2 | 1 | 5 | 1 | **2** | 85.2 | 73.8 | `110BvL` (87.5) |
+| **`110C`** | 13 | 6 | 7 | 5 | 6 | 0 | 0 | 1 | 1 | **5** | 87.5 | 78.6 | `110CvK` (87.5) |
+| **`110D`** | 13 | 6 | 7 | 5 | 0 | 3 | 4 | 1 | 0 | **5** | 86.5 | 74.0 | `110DvL` (87.5) |
+| **`110E`** | 33 | 28 | 5 | 11 | 0 | 10 | 0 | 8 | 4 | **11** | 92.4 | 75.1 | `110EvZ` (87.8) |
+| **`110F`** | 33 | 29 | 4 | 19 | 3 | 7 | 0 | 0 | 4 | **19** | 94.4 | 78.9 | `110FvZ` (87.8) |
+| **`110G`** | 13 | 8 | 5 | 3 | 0 | 10 | 0 | 0 | 0 | **3** | 92.1 | 75.3 | `110GvL` (87.8) |
+| **`110H`** | 36 | 29 | 7 | 10 | 3 | 22 | 0 | 0 | 1 | **10** | 92.4 | 75.3 | `110HvY` (87.8) |
 | **`111A`** | 13 | 7 | 6 | 7 | 0 | 5 | 0 | 1 | 0 | **7** | 89.1 | 79.4 | `111AvL` (87.8) |
 | **`111B`** | 12 | 2 | 10 | 4 | 1 | 0 | 6 | 0 | 1 | **4** | 83.3 | 68.2 | `111BvL` (87.8) |
 | **`111C`** | 17 | 17 | 0 | 9 | 0 | 4 | 0 | 2 | 2 | **9** | 99.2 | 80.4 | `111CvM` (90.0) |
-| **`111D`** | 24 | 24 | 0 | 14 | 0 | 9 | 0 | 0 | 1 | **14** | 98.2 | 81.7 | `111DvQ` (90.0) |
-| **`112A`** | 33 | 30 | 3 | 11 | 5 | 11 | 0 | 5 | 1 | **11** | 93.3 | 77.8 | `112AvAC` (87.8) |
-| **`112B`** | 17 | 17 | 0 | 7 | 0 | 8 | 0 | 2 | 0 | **7** | 96.4 | 79.7 | `112BvE` (87.8) |
-| **`112C`** | 33 | 31 | 2 | 9 | 1 | 21 | 0 | 1 | 1 | **9** | 92.7 | 75.5 | `112CvAC` (87.8) |
-| **`112D`** | 33 | 31 | 2 | 9 | 3 | 20 | 0 | 0 | 1 | **9** | 95.3 | 76.4 | `112DvA` (87.8) |
-| **`113A`** | 53 | 51 | 2 | 27 | 0 | 21 | 0 | 4 | 1 | **27** | 94.1 | 79.2 | `113AvA` (87.8) |
-| **`113B`** | 13 | 13 | 0 | 7 | 3 | 1 | 0 | 2 | 0 | **7** | 95.5 | 82.9 | `113BvA` (87.8) |
-| **`113C`** | 53 | 53 | 0 | 41 | 0 | 0 | 6 | 2 | 4 | **41** | 98.5 | 82.7 | `113CvU` (90.3) |
-| **`ASD`** | 500 | 500 | 0 | 459 | 15 | 18 | 0 | 8 | 0 | **460** | 99.7 | 87.2 | `ASD008` (90.3) |
+| **`111D`** | 24 | 24 | 0 | 14 | 0 | 9 | 0 | 0 | 1 | **14** | 98.2 | 81.7 | `111DvS` (90.0) |
+| **`112A`** | 33 | 30 | 3 | 11 | 5 | 11 | 0 | 5 | 1 | **11** | 93.3 | 77.8 | `112AvW` (87.8) |
+| **`112B`** | 17 | 17 | 0 | 7 | 0 | 8 | 0 | 2 | 0 | **7** | 96.4 | 79.7 | `112BvO` (87.8) |
+| **`112C`** | 33 | 31 | 2 | 9 | 1 | 21 | 0 | 1 | 1 | **9** | 92.7 | 75.5 | `112CvY` (87.8) |
+| **`112D`** | 33 | 31 | 2 | 9 | 3 | 20 | 0 | 0 | 1 | **9** | 95.3 | 76.4 | `112DvY` (87.8) |
+| **`113A`** | 53 | 51 | 2 | 27 | 0 | 21 | 0 | 4 | 1 | **27** | 94.1 | 79.2 | `113AvY` (87.8) |
+| **`113B`** | 13 | 13 | 0 | 7 | 3 | 1 | 0 | 2 | 0 | **7** | 95.5 | 82.9 | `113BvL` (87.8) |
+| **`113C`** | 53 | 53 | 0 | 41 | 0 | 0 | 6 | 2 | 4 | **41** | 98.5 | 82.7 | `113CvY` (90.3) |
+| **`ASD`** | 500 | 500 | 0 | 459 | 15 | 18 | 0 | 8 | 0 | **460** | 99.7 | 87.2 | `ASD329` (90.3) |
 | **`CONN01`** | 9 | 9 | 0 | 7 | 0 | 0 | 0 | 2 | 0 | **7** | 96.9 | 86.6 | `CONN01vD` (90.0) |
 | **`CONN01B`** | 13 | 13 | 0 | 12 | 0 | 0 | 0 | 1 | 0 | **12** | 96.8 | 87.5 | `CONN01BvI` (92.0) |
 | **`CONN01C`** | 9 | 9 | 0 | 8 | 0 | 0 | 0 | 1 | 0 | **8** | 97.7 | 86.9 | `CONN01CvD` (90.0) |
@@ -316,119 +323,120 @@ Computed live from `results/grader/study_grades_6562.json` and `results/grader/f
 | **`CONN05`** | 8 | 8 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | **8** | 98.2 | 87.8 | `CONN05vA` (90.3) |
 | **`CONN05B`** | 9 | 9 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | **9** | 98.4 | 87.6 | `CONN05BvF` (90.3) |
 | **`CONN05C`** | 9 | 9 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | **9** | 98.4 | 88.5 | `CONN05CvA` (92.3) |
-| **`CONN06`** | 9 | 9 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | **9** | 100.0 | 87.5 | `CONN06vD` (90.3) |
+| **`CONN06`** | 9 | 9 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | **9** | 100.0 | 87.5 | `CONN06vE` (90.3) |
 | **`CONN06B`** | 9 | 9 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | **9** | 96.9 | 88.0 | `CONN06BvB` (92.3) |
 | **`CONN06C`** | 9 | 9 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | **9** | 100.0 | 87.6 | `CONN06CvD` (92.3) |
-| **`CONN07A`** | 25 | 25 | 0 | 22 | 0 | 0 | 0 | 3 | 0 | **22** | 100.0 | 87.4 | `CONN07AvF` (90.3) |
+| **`CONN07A`** | 25 | 25 | 0 | 22 | 0 | 0 | 0 | 3 | 0 | **22** | 100.0 | 87.4 | `CONN07AvW` (90.3) |
 | **`CONN08`** | 7 | 7 | 0 | 4 | 2 | 1 | 0 | 0 | 0 | **4** | 93.9 | 83.4 | `CONN08vD` (90.0) |
 | **`CONN09`** | 7 | 7 | 0 | 6 | 0 | 1 | 0 | 0 | 0 | **6** | 97.0 | 86.3 | `CONN09vE` (92.3) |
 | **`CONN10`** | 7 | 7 | 0 | 5 | 2 | 0 | 0 | 0 | 0 | **5** | 96.9 | 85.7 | `CONN10vC` (92.3) |
 | **`CONN11`** | 7 | 7 | 0 | 5 | 2 | 0 | 0 | 0 | 0 | **5** | 95.9 | 85.7 | `CONN11vE` (90.3) |
 | **`CONN12`** | 7 | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | **7** | 100.0 | 88.5 | `CONN12vB` (92.3) |
 | **`CONN13`** | 7 | 7 | 0 | 5 | 2 | 0 | 0 | 0 | 0 | **5** | 97.9 | 86.2 | `CONN13vD` (92.3) |
-| **`CONN14`** | 7 | 7 | 0 | 6 | 1 | 0 | 0 | 0 | 0 | **6** | 98.4 | 86.6 | `CONN14vA` (87.8) |
+| **`CONN14`** | 7 | 7 | 0 | 6 | 1 | 0 | 0 | 0 | 0 | **6** | 98.4 | 86.6 | `CONN14vF` (87.8) |
 | **`CONN15`** | 7 | 7 | 0 | 5 | 0 | 0 | 0 | 2 | 0 | **5** | 99.0 | 85.6 | `CONN15vA` (88.3) |
-| **`CONN16`** | 7 | 7 | 0 | 3 | 3 | 1 | 0 | 0 | 0 | **3** | 92.3 | 82.3 | `CONN16vA` (87.5) |
-| **`CONN17`** | 7 | 7 | 0 | 4 | 2 | 1 | 0 | 0 | 0 | **4** | 98.9 | 83.4 | `CONN17vB` (87.8) |
-| **`CONN18`** | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 7 | **0** | 46.0 | 40.1 | `CONN18vA` (40.4) |
-| **`CONN19`** | 7 | 7 | 0 | 3 | 2 | 2 | 0 | 0 | 0 | **3** | 95.9 | 81.7 | `CONN19vE` (87.8) |
+| **`CONN16`** | 7 | 7 | 0 | 3 | 3 | 1 | 0 | 0 | 0 | **3** | 92.3 | 82.3 | `CONN16vC` (87.5) |
+| **`CONN17`** | 7 | 7 | 0 | 4 | 2 | 1 | 0 | 0 | 0 | **4** | 98.9 | 83.4 | `CONN17vD` (87.8) |
+| **`CONN18`** | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 7 | **0** | 46.0 | 40.1 | `CONN18vF` (40.4) |
+| **`CONN19`** | 7 | 7 | 0 | 3 | 2 | 2 | 0 | 0 | 0 | **3** | 95.9 | 81.7 | `CONN19vF` (87.8) |
 | **`CONN20`** | 7 | 7 | 0 | 2 | 3 | 2 | 0 | 0 | 0 | **2** | 94.3 | 82.1 | `CONN20vC` (90.0) |
-| **`CONN21`** | 7 | 6 | 1 | 4 | 2 | 0 | 0 | 0 | 1 | **4** | 90.1 | 78.8 | `CONN21vB` (87.8) |
+| **`CONN21`** | 7 | 6 | 1 | 4 | 2 | 0 | 0 | 0 | 1 | **4** | 90.1 | 78.8 | `CONN21vD` (87.8) |
 | **`CONN22`** | 7 | 7 | 0 | 6 | 1 | 0 | 0 | 0 | 0 | **6** | 99.4 | 87.8 | `CONN22vE` (92.3) |
 | **`CONN23`** | 7 | 7 | 0 | 1 | 6 | 0 | 0 | 0 | 0 | **1** | 96.6 | 80.3 | `CONN23vE` (85.8) |
-| **`CONN24`** | 7 | 7 | 0 | 6 | 1 | 0 | 0 | 0 | 0 | **6** | 99.4 | 85.8 | `CONN24vB` (87.8) |
-| **`CONN25`** | 7 | 7 | 0 | 5 | 2 | 0 | 0 | 0 | 0 | **5** | 97.9 | 85.1 | `CONN25vA` (87.8) |
-| **`CONN26`** | 7 | 7 | 0 | 6 | 1 | 0 | 0 | 0 | 0 | **6** | 99.4 | 89.0 | `CONN26vB` (92.3) |
+| **`CONN24`** | 7 | 7 | 0 | 6 | 1 | 0 | 0 | 0 | 0 | **6** | 99.4 | 85.8 | `CONN24vF` (87.8) |
+| **`CONN25`** | 7 | 7 | 0 | 5 | 2 | 0 | 0 | 0 | 0 | **5** | 97.9 | 85.1 | `CONN25vF` (87.8) |
+| **`CONN26`** | 7 | 7 | 0 | 6 | 1 | 0 | 0 | 0 | 0 | **6** | 99.4 | 89.0 | `CONN26vD` (92.3) |
 | **`CONN27`** | 7 | 7 | 0 | 4 | 2 | 1 | 0 | 0 | 0 | **4** | 97.9 | 86.2 | `CONN27vA` (92.3) |
-| **`CONN28`** | 7 | 7 | 0 | 4 | 2 | 1 | 0 | 0 | 0 | **4** | 97.9 | 83.5 | `CONN28vB` (87.8) |
-| **`CONN29`** | 7 | 7 | 0 | 5 | 1 | 1 | 0 | 0 | 0 | **5** | 99.4 | 84.8 | `CONN29vB` (87.8) |
+| **`CONN28`** | 7 | 7 | 0 | 4 | 2 | 1 | 0 | 0 | 0 | **4** | 97.9 | 83.5 | `CONN28vE` (87.8) |
+| **`CONN29`** | 7 | 7 | 0 | 5 | 1 | 1 | 0 | 0 | 0 | **5** | 99.4 | 84.8 | `CONN29vF` (87.8) |
 | **`CONN30`** | 7 | 1 | 6 | 0 | 1 | 0 | 0 | 0 | 6 | **0** | 44.6 | 44.2 | `CONN30vG` (78.0) |
 | **`CONN31`** | 7 | 7 | 0 | 1 | 6 | 0 | 0 | 0 | 0 | **1** | 96.6 | 79.7 | `CONN31vD` (87.8) |
-| **`CROSSWALK_ENTERGENO`** | 59 | 59 | 0 | 23 | 17 | 0 | 0 | 6 | 13 | **23** | 95.9 | 82.1 | `108HvU-entergeno` (89.6) |
-| **`EMOL01`** | 25 | 25 | 0 | 18 | 3 | 4 | 0 | 0 | 0 | **18** | 96.2 | 84.8 | `EMOL01vD` (90.0) |
-| **`EMOL02`** | 27 | 27 | 0 | 20 | 5 | 1 | 0 | 1 | 0 | **20** | 99.0 | 85.7 | `EMOL02vC` (90.3) |
-| **`EMOL03`** | 27 | 27 | 0 | 21 | 5 | 1 | 0 | 0 | 0 | **21** | 99.0 | 85.8 | `EMOL03vR` (90.3) |
-| **`EMOL04`** | 27 | 27 | 0 | 20 | 4 | 3 | 0 | 0 | 0 | **20** | 97.6 | 85.3 | `EMOL04vJ` (90.3) |
-| **`EMOL05`** | 27 | 27 | 0 | 20 | 3 | 3 | 0 | 1 | 0 | **20** | 98.5 | 85.5 | `EMOL05vD` (90.3) |
-| **`EMOL06`** | 27 | 27 | 0 | 21 | 4 | 2 | 0 | 0 | 0 | **21** | 98.6 | 85.8 | `EMOL06vD` (90.3) |
+| **`CROSSWALK_ENTERGENO`** | 59 | 59 | 0 | 23 | 17 | 0 | 0 | 6 | 13 | **23** | 95.9 | 82.1 | `EGC-S16-entergeno` (89.6) |
+| **`EMOL01`** | 25 | 25 | 0 | 18 | 3 | 4 | 0 | 0 | 0 | **18** | 96.2 | 84.8 | `EMOL01vT` (90.0) |
+| **`EMOL02`** | 27 | 27 | 0 | 20 | 5 | 1 | 0 | 1 | 0 | **20** | 99.0 | 85.7 | `EMOL02vT` (90.3) |
+| **`EMOL03`** | 27 | 27 | 0 | 21 | 5 | 1 | 0 | 0 | 0 | **21** | 99.0 | 85.8 | `EMOL03vT` (90.3) |
+| **`EMOL04`** | 27 | 27 | 0 | 20 | 4 | 3 | 0 | 0 | 0 | **20** | 97.6 | 85.3 | `EMOL04vT` (90.3) |
+| **`EMOL05`** | 27 | 27 | 0 | 20 | 3 | 3 | 0 | 1 | 0 | **20** | 98.5 | 85.5 | `EMOL05vX` (90.3) |
+| **`EMOL06`** | 27 | 27 | 0 | 21 | 4 | 2 | 0 | 0 | 0 | **21** | 98.6 | 85.8 | `EMOL06vX` (90.3) |
 | **`EMOL07`** | 27 | 27 | 0 | 18 | 4 | 5 | 0 | 0 | 0 | **18** | 98.4 | 84.6 | `EMOL07vX` (92.3) |
-| **`EMOL08`** | 27 | 27 | 0 | 18 | 5 | 4 | 0 | 0 | 0 | **18** | 98.0 | 84.4 | `EMOL08vA` (90.3) |
-| **`EMOL09`** | 27 | 27 | 0 | 20 | 4 | 3 | 0 | 0 | 0 | **20** | 98.4 | 85.6 | `EMOL09vC` (90.3) |
+| **`EMOL08`** | 27 | 27 | 0 | 18 | 5 | 4 | 0 | 0 | 0 | **18** | 98.0 | 84.4 | `EMOL08vV` (90.3) |
+| **`EMOL09`** | 27 | 27 | 0 | 20 | 4 | 3 | 0 | 0 | 0 | **20** | 98.4 | 85.6 | `EMOL09vW` (90.3) |
 | **`EMOL10`** | 27 | 27 | 0 | 19 | 4 | 4 | 0 | 0 | 0 | **19** | 98.4 | 84.9 | `EMOL10vS` (92.3) |
 | **`EMOL11`** | 27 | 27 | 0 | 20 | 4 | 3 | 0 | 0 | 0 | **20** | 98.6 | 85.5 | `EMOL11vK` (92.3) |
 | **`ENTERGENO`** | 34 | 34 | 0 | 1 | 23 | 3 | 3 | 0 | 4 | **2** | 96.1 | 76.9 | `108EvC-entergeno` (87.8) |
 | **`ENTERGENO3`** | 61 | 61 | 0 | 28 | 33 | 0 | 0 | 0 | 0 | **28** | 97.3 | 83.5 | `EGC-sci-v17X-18-entergeno` (91.9) |
 | **`REV001`** | 12 | 12 | 0 | 9 | 0 | 0 | 0 | 3 | 0 | **9** | 98.2 | 86.4 | `REV001vI` (89.5) |
 | **`REV001B`** | 33 | 32 | 1 | 28 | 0 | 0 | 0 | 4 | 1 | **28** | 98.8 | 86.3 | `REV001BvT` (92.3) |
-| **`REV001C`** | 53 | 51 | 2 | 49 | 0 | 0 | 0 | 2 | 2 | **49** | 97.7 | 86.2 | `REV001CvQ` (90.3) |
-| **`REV001D`** | 79 | 79 | 0 | 68 | 0 | 0 | 0 | 7 | 4 | **68** | 99.6 | 85.8 | `REV001DvAA` (87.8) |
-| **`REV001E`** | 25 | 15 | 10 | 7 | 1 | 1 | 4 | 12 | 0 | **8** | 90.4 | 78.3 | `REV001EvV` (88.3) |
+| **`REV001C`** | 53 | 51 | 2 | 49 | 0 | 0 | 0 | 2 | 2 | **49** | 97.7 | 86.2 | `REV001CvU` (90.3) |
+| **`REV001D`** | 79 | 79 | 0 | 68 | 0 | 0 | 0 | 7 | 4 | **68** | 99.6 | 85.8 | `REV001DvZ` (87.8) |
+| **`REV001E`** | 25 | 15 | 10 | 7 | 1 | 1 | 4 | 12 | 0 | **8** | 90.4 | 78.3 | `REV001EvX` (88.3) |
 | **`REV002A`** | 9 | 9 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | **9** | 96.9 | 87.5 | `REV002AvC` (90.0) |
-| **`REV002B`** | 27 | 26 | 1 | 16 | 0 | 5 | 0 | 5 | 1 | **16** | 96.3 | 83.1 | `REV002BvF` (90.3) |
-| **`REV002C`** | 41 | 41 | 0 | 41 | 0 | 0 | 0 | 0 | 0 | **41** | 100.0 | 87.8 | `REV002CvG` (90.3) |
+| **`REV002B`** | 27 | 26 | 1 | 16 | 0 | 5 | 0 | 5 | 1 | **16** | 96.3 | 83.1 | `REV002BvI` (90.3) |
+| **`REV002C`** | 41 | 41 | 0 | 41 | 0 | 0 | 0 | 0 | 0 | **41** | 100.0 | 87.8 | `REV002CvK` (90.3) |
 | **`jBJCancer`** | 500 | 500 | 0 | 88 | 206 | 53 | 0 | 153 | 0 | **90** | 98.4 | 81.7 | `jBJCancer065` (90.3) |
-| **`jMolPSY`** | 500 | 500 | 0 | 430 | 14 | 2 | 0 | 54 | 0 | **482** | 99.5 | 89.5 | `jMolPSY204` (92.4) |
-| **`jTranslPSY`** | 500 | 500 | 0 | 245 | 110 | 71 | 0 | 74 | 0 | **245** | 92.1 | 83.2 | `jTranslPSY001` (92.0) |
-| **`jnpjPONCO`** | 500 | 500 | 0 | 289 | 42 | 10 | 0 | 159 | 0 | **297** | 99.7 | 85.6 | `jnpjPONCO148` (90.3) |
+| **`jMolPSY`** | 500 | 500 | 0 | 430 | 14 | 2 | 0 | 54 | 0 | **482** | 99.5 | 89.5 | `jMolPSY401` (92.4) |
+| **`jTranslPSY`** | 500 | 500 | 0 | 245 | 110 | 71 | 0 | 74 | 0 | **245** | 92.1 | 83.2 | `jTranslPSY075` (92.0) |
+| **`jnpjAging`** | 500 | 500 | 0 | 305 | 105 | 17 | 0 | 73 | 0 | **306** | 99.2 | 85.1 | `jnpjAging445` (92.3) |
+| **`jnpjPONCO`** | 500 | 500 | 0 | 289 | 42 | 10 | 0 | 159 | 0 | **297** | 99.7 | 85.6 | `jnpjPONCO498` (90.3) |
 | **`jnpjSCHZ`** | 500 | 500 | 0 | 462 | 16 | 0 | 0 | 22 | 0 | **473** | 99.6 | 87.5 | `jnpjSCHZ102` (92.3) |
-| **`rBH`** | 61 | 61 | 0 | 60 | 0 | 1 | 0 | 0 | 0 | **60** | 100.0 | 88.4 | `rBH001` (89.8) |
-| **`rDrugN`** | 53 | 53 | 0 | 48 | 0 | 0 | 0 | 5 | 0 | **49** | 97.2 | 88.6 | `rDrugN019` (92.3) |
-| **`rHMed`** | 300 | 300 | 0 | 236 | 1 | 63 | 0 | 0 | 0 | **236** | 100.0 | 87.9 | `rHMed190` (92.4) |
+| **`rBH`** | 61 | 61 | 0 | 60 | 0 | 1 | 0 | 0 | 0 | **60** | 100.0 | 88.4 | `rBH053` (89.8) |
+| **`rDrugN`** | 53 | 53 | 0 | 48 | 0 | 0 | 0 | 5 | 0 | **49** | 97.2 | 88.6 | `rDrugN050` (92.3) |
+| **`rHMed`** | 300 | 300 | 0 | 236 | 1 | 63 | 0 | 0 | 0 | **236** | 100.0 | 87.9 | `rHMed238` (92.4) |
 | **`rHerbs`** | 100 | 100 | 0 | 53 | 0 | 0 | 4 | 43 | 0 | **53** | 98.4 | 85.5 | `rHerbs007` (92.4) |
-| **`rNutr`** | 401 | 401 | 0 | 310 | 0 | 32 | 9 | 50 | 0 | **310** | 99.1 | 85.2 | `rNutr095` (92.3) |
-| **`rOnc`** | 101 | 101 | 0 | 90 | 4 | 1 | 0 | 6 | 0 | **90** | 98.6 | 88.4 | `rOnc015` (92.3) |
-| **`rSup`** | 48 | 48 | 0 | 48 | 0 | 0 | 0 | 0 | 0 | **48** | 100.0 | 89.1 | `rSup016` (92.3) |
+| **`rNutr`** | 401 | 401 | 0 | 310 | 0 | 32 | 9 | 50 | 0 | **310** | 99.1 | 85.2 | `rNutr240` (92.3) |
+| **`rOnc`** | 101 | 101 | 0 | 90 | 4 | 1 | 0 | 6 | 0 | **90** | 98.6 | 88.4 | `rOnc098` (92.3) |
+| **`rSup`** | 48 | 48 | 0 | 48 | 0 | 0 | 0 | 0 | 0 | **48** | 100.0 | 89.1 | `rSup047` (92.3) |
 
 ## 3. Most Promising Findings (Top 40)
 
-Deterministically ranked from `results/grader/finding_grades_all_6562_studies.json` by `(-composite_priority_score, -rigor_score, study_id)`. The **Top 40** span **`21` distinct suites** with Composite Priority Scores from **`94.4` down to `92.3`** (all `40/40` are `S1_GOLD × A+`).
+Deterministically ranked from `results/grader/finding_grades_all_7062_studies.json` by `(-composite_priority_score, -rigor_score, study_id)`. The **Top 40** span **`21` distinct suites** with Composite Priority Scores from **`94.4` down to `92.3`** (all `40/40` are `S1_GOLD × A+`).
 
 ### 3.1 Top 40 Most Promising Findings Leaderboard (Live Computed)
 
 | Rank | Study ID | Suite | Rigor | Tier | Priority | Key Validated Finding |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | **`083FvQ`** | `083F` | `S1_GOLD` | `A+` | **`94.4`** | Context-Specific Human Metformin Atlas (MILES, MASTERS, Bed-Rest, 7d Recovery) & Decoupled Organ-Chip (GSE330098) — Live 083F v2.0 empirical exe… |
-| 2 | **`083FvS`** | `083F` | `S1_GOLD` | `A+` | **`94.4`** | Human Randomized Arterial Quercetin Trial (GSE278420 Exact 924 Randomization) & Reconciled GTEx v8 3-Artery Baseline — Live 083F v2.0 empirical… |
-| 3 | **`083FvA`** | `083F` | `S1_GOLD` | `A+` | **`94.1`** | SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance Training — Live 083F v2.0 empirical execution (4 d… |
-| 4 | **`108IvS`** | `108I` | `S1_GOLD` | `A+` | **`93.9`** | Cross-Modal Platform-Invariant Multi-Omic Resilience Predictor (Molecular_Resilience_Score_v2) — MOLECULAR_RESILIENCE_SCORE_V2_VALIDATED_A08_PRO… |
-| 5 | **`083FvT`** | `083F` | `S1_GOLD` | `A+` | **`92.4`** | 10-Vector Skeletal Muscle Resilience Geometry Across 11 Human Cohorts (A, S, E, D, R, I1-I5) & SVD Effective Dimensionality — Live 083F v2.0 emp… |
-| 6 | **`jMolPSY204`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.4`** | CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: Orexin (`HCRTR1`/`HCRTR2`/`HCRT`) Dual-Receptor Antagonist (`DORA`) Structural & Pharmacovigilance Audit… |
-| 7 | **`jMolPSY288`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.4`** | CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: Antagonistic Pleiotropy Audit: Early-Life Fertility (`AFB`/`NEB`) vs. Late-Life Alzheimer's, CAD & Longe… |
-| 8 | **`jMolPSY401`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.4`** | CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: Opioid Receptor Family (`OPRM1`, `OPRK1`, `OPRD1`, `OPRL1`) Biased Agonism, Respiratory Depression & Kap… |
-| 9 | **`rHMed190`** | `rHMed` | `S1_GOLD` | `A+` | **`92.4`** | Immune-Checkpoint Inhibitor (`PDCD1`/`CD274`) × Botanical Co-Administration Pharmacovigilance & Transcriptomic Antagonism Audit — K1_LIVE_GENOMI… |
-| 10 | **`rHMed195`** | `rHMed` | `S1_GOLD` | `A+` | **`92.4`** | Polyherbal Stack Synergy vs. Antagonism Modeling (`Ashwagandha + L-Theanine + Lemon Balm`, `Turmeric + Piperine`, `Berberine + Milk Thistle` — K… |
-| 11 | **`rHMed238`** | `rHMed` | `S1_GOLD` | `A+` | **`92.4`** | Single-Cell Perturbation Synergy & Antagonism Matrix for Multi-Herb Formulations (Adaptogen + Nervine + Anti-Inflammatory Pairs) — K1_LIVE_GENOM… |
-| 12 | **`rHerbs007`** | `rHerbs` | `S1_GOLD` | `A+` | **`92.4`** | Pairwise Herbal Polypharmacy Target Synergy & Antagonism Matrix — p=0.0041, BH q=0.010425, bot_MISS=0 |
-| 13 | **`109FvR`** | `109F` | `S1_GOLD` | `A+` | **`92.3`** | REPLICATED_MULTI_OMIC: 5-Ancestry Host-Modifier GWAS & AFR LD Decoupling Firewall (EBI GWAS Catalog v2 + enter_core) |
-| 14 | **`CONN04CvE`** | `CONN04C` | `S1_GOLD` | `A+` | **`92.3`** | Ensembl 1000G Phase 3 EUR/EAS/AFR audit flags 3/5 HIV restriction GTEx cis-eQTLs (APOBEC3G AFR median r2=0.136, BST2 0.368, CCR5 50%<0.40) for A… |
-| 15 | **`CONN05CvA`** | `CONN05C` | `S1_GOLD` | `A+` | **`92.3`** | Ensembl 1000G Phase 3 5-ancestry LD fine-mapping rescue: OAS1 rs10774671 collapses 131 EUR proxies -> 1 single causal variant (-99.24%); SRL rs6… |
-| 16 | **`CONN06BvB`** | `CONN06B` | `S1_GOLD` | `A+` | **`92.3`** | Suite CONN06B (CONN06BvB, Epistemic Firewall (HYP-EC-0009), 3-Ancestry LD Portability, TENS-0014/0016 Closure, ENTER-KIS 2.0 & 107-Study Master… |
-| 17 | **`CONN06CvD`** | `CONN06C` | `S1_GOLD` | `A+` | **`92.3`** | Training enter-connections v3.0 (nested 5-fold stratified CV across 393 connections with proliferation, sQTL, AFR LD & FAERS features): CV AUROC… |
-| 18 | **`CONN09vE`** | `CONN09` | `S1_GOLD` | `A+` | **`92.3`** | REPLICATED_LD_PORTABILITY: Live 1000G Phase 3 EUR/EAS/AFR LD queries quantify exact proxy shrinkage and AFR decoupling for STIM1, NUP153, and SL… |
-| 19 | **`CONN10vC`** | `CONN10` | `S1_GOLD` | `A+` | **`92.3`** | SUPPORTED_ANCESTRY_PORTABILITY: Live Ensembl 1000G Phase 3 LD verifies rs34942769 ancestry divergence alongside GTEx cis-eQTL/sQTL counts across… |
-| 20 | **`CONN12vB`** | `CONN12` | `S1_GOLD` | `A+` | **`92.3`** | REPLICATED_MULTI_ANCESTRY_LD: Live 1000G Phase 3 LD verifies OAS1 rs10774671 cross-ancestry proxy collapse and maps EUR/EAS/AFR LD across SRL, M… |
-| 21 | **`CONN13vD`** | `CONN13` | `S1_GOLD` | `A+` | **`92.3`** | MISS_CONN01BVI_CLOSED: Live 1000G Phase 3 EUR/EAS/AFR LD confirms independent fine-mapping geometry for ORAI1 rs4760125 and rs7398511. |
-| 22 | **`CONN22vE`** | `CONN22` | `S1_GOLD` | `A+` | **`92.3`** | HIGH_CONSTRAINT_CNS_CONFIRMED: Synaptic & XCI escapee anchors show extreme evolutionary constraint (median LOEUF=0.218), mandating gentle allost… |
-| 23 | **`CONN26vB`** | `CONN26` | `S1_GOLD` | `A+` | **`92.3`** | IMPC_KO_TRIANGULATED: Live IMPC Solr resolves 24/24 mouse orthologs (14 with significant KO phenotypes; total=184 MP hits; Spearman vs human LOE… |
-| 24 | **`CONN26vC`** | `CONN26` | `S1_GOLD` | `A+` | **`92.3`** | MENDELIAN_BOUNDARIES_MAPPED: Separates 13 high-burden Mendelian genes (>=50 P/LP variants) from 0 genes with 0 ClinVar P/LP entries (). |
-| 25 | **`CONN26vD`** | `CONN26` | `S1_GOLD` | `A+` | **`92.3`** | COMPOSITE_SAFETY_TRIANGULATED: Triangulates ClinVar P/LP burden, gnomAD LOEUF, and ClinicalTrials.gov v2 attrition across 6 overlapping clinical… |
-| 26 | **`CONN27vA`** | `CONN27` | `S1_GOLD` | `A+` | **`92.3`** | PGS_INVENTORY_QUANTIFIED: Live PGS Catalog v1.8.6 indexes 74 curated polygenic scores across our 7 target diseases (CAD=0, Alzheimer=57, Schizop… |
-| 27 | **`EMOL07vX`** | `EMOL07` | `S1_GOLD` | `A+` | **`92.3`** | Preclinical-to-Clinical Species Transportability & Live CPIC Pharmacogenomics Pair Audit (M31 + M20) — Audited 500 live CPIC gene-drug pairs (Le… |
-| 28 | **`EMOL10vS`** | `EMOL10` | `S1_GOLD` | `A+` | **`92.3`** | ClinPGx & CPIC Actionable Pharmacogenomic Dosing Guidelines & Clinical Translation Gap Audit — Full live multi-modal public-data empirical study… |
-| 29 | **`EMOL11vK`** | `EMOL11` | `S1_GOLD` | `A+` | **`92.3`** | LongevityMap Human Genetic Association Replication vs DrugAge Pharmacological Perturbation Bridge — Full live multi-modal public-data empirical… |
-| 30 | **`REV001BvT`** | `REV001B` | `S1_GOLD` | `A+` | **`92.3`** | Suite REV001B-R1 (Track IV, FALSIFIED,SUPPORTED): Mgmt-/- DNA-Repair Gating of Mouse Liver NDMA Response (GSE332646, 213 Mice) |
-| 31 | **`jMolPSY042`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: Pan-Disorder XCI Escapee Elevation (KDM6A/DDX3X/XIST) & chrX Domain Audit (T05) |
-| 32 | **`jMolPSY071`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: Dense 3p21.31 Multi-Trait Colocalization & LIMD1 (BRIDGE-020) Resolution Across SCZ/BD/MDD (T08) |
-| 33 | **`jMolPSY072`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: 7q22.3 (CCDC71L/PRKAR2B/PIK3CG) Vascular-Longevity-Psychiatric Pleiotropy Audit (T08) |
-| 34 | **`jMolPSY080`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: APOE e4 Lifespan Cognitive Trajectory vs Non-APOE Cognitive Resilience Anchors (T08) |
-| 35 | **`jMolPSY258`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: Brain Cholesterol Biosynthesis & Efflux (`APOE`/`ABCA1`/`ABCG1`/`CYP46A1`/`HMGCR`/`DHCR24`) Across AD &… |
-| 36 | **`jMolPSY296`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: `hERG` (`KCNH2`) & `SCN5A` Cardiac QT-Prolongation Safety-Margin Audit Across 40 Psychotropic Drugs (`Ch… |
-| 37 | **`jMolPSY346`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: `MGMT` Promoter Methylation & Temozolomide DNA-Repair Gating (`REV001BvT` Translational Extension) (T35) |
-| 38 | **`jMolPSY381`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: `PGS Catalog` Psychiatric Polygenic Score Inventory & Trans-Ancestry Relative-Performance Decay Audit (`… |
-| 39 | **`jMolPSY453`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: Senolytic Drug Targets (`BCL2`, `BCL2L1`/Bcl-xL, `BCL2L2`/Bcl-w, `SRC`, `PIK3CD`, `HSP90AA1`) vs Platele… |
-| 40 | **`jMolPSY483`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: Antisense Oligonucleotide (`ASO`) & `siRNA` CNS Target Selection (`SMN2`, `SOD1`, `HTT`, `MAPT`, `SNCA`,… |
+| 1 | **`083FvQ`** | `083F` | `S1_GOLD` | `A+` | **`94.4`** | Context-Specific Human Metformin Atlas (MILES, MASTERS, Bed-Rest, 7d Recovery) & Decoupled Organ-Chip (GSE330098) |
+| 2 | **`083FvS`** | `083F` | `S1_GOLD` | `A+` | **`94.4`** | Human Randomized Arterial Quercetin Trial (GSE278420 Exact 924 Randomization) & Reconciled GTEx v8 3-Artery Baseline |
+| 3 | **`083FvA`** | `083F` | `S1_GOLD` | `A+` | **`94.1`** | SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance Training |
+| 4 | **`108IvS`** | `108I` | `S1_GOLD` | `A+` | **`93.9`** | Cross-Modal Platform-Invariant Multi-Omic Resilience Predictor (Molecular_Resilience_Score_v2) |
+| 5 | **`083FvT`** | `083F` | `S1_GOLD` | `A+` | **`92.4`** | 10-Vector Skeletal Muscle Resilience Geometry Across 11 Human Cohorts (A, S, E, D, R, I1-I5) & SVD Effective Dimensionality |
+| 6 | **`jMolPSY204`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.4`** | Orexin (`HCRTR1`/`HCRTR2`/`HCRT`) Dual-Receptor Antagonist (`DORA`) Structural & Pharmacovigilance Audit |
+| 7 | **`jMolPSY288`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.4`** | Antagonistic Pleiotropy Audit: Early-Life Fertility (`AFB`/`NEB`) vs. Late-Life Alzheimer's, CAD & Longevity (`enter_ldsc` & `enter_mr`) |
+| 8 | **`jMolPSY401`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.4`** | Opioid Receptor Family (`OPRM1`, `OPRK1`, `OPRD1`, `OPRL1`) Biased Agonism, Respiratory Depression & Kappa-Antagonist Antidepressant Genetic |
+| 9 | **`rHMed190`** | `rHMed` | `S1_GOLD` | `A+` | **`92.4`** | Immune-Checkpoint Inhibitor (`PDCD1`/`CD274`) × Botanical Co-Administration Pharmacovigilance & Transcriptomic Antagonism Audit |
+| 10 | **`rHMed195`** | `rHMed` | `S1_GOLD` | `A+` | **`92.4`** | Polyherbal Stack Synergy vs. Antagonism Modeling (`Ashwagandha + L-Theanine + Lemon Balm`, `Turmeric + Piperine`, `Berberine + Milk Thistle` |
+| 11 | **`rHMed238`** | `rHMed` | `S1_GOLD` | `A+` | **`92.4`** | Single-Cell Perturbation Synergy & Antagonism Matrix for Multi-Herb Formulations (Adaptogen + Nervine + Anti-Inflammatory Pairs) |
+| 12 | **`rHerbs007`** | `rHerbs` | `S1_GOLD` | `A+` | **`92.4`** | Pairwise Herbal Polypharmacy Target Synergy & Antagonism Matrix |
+| 13 | **`109FvR`** | `109F` | `S1_GOLD` | `A+` | **`92.3`** | 5-Ancestry Host-Modifier GWAS & AFR LD Decoupling Firewall (EBI GWAS Catalog v2 + enter_core) |
+| 14 | **`CONN04CvE`** | `CONN04C` | `S1_GOLD` | `A+` | **`92.3`** | GTEx v8 Wakefield ABF + HYP-EC-0009 Prior Sweep & Ensembl 1000G Phase 3 (EUR/EAS/AFR) LD Portability Audit |
+| 15 | **`CONN05CvA`** | `CONN05C` | `S1_GOLD` | `A+` | **`92.3`** | 5-Ancestry (EUR/EAS/AFR/AMR/SAS) LD Fine-Mapping Rescue of OAS1 (rs10774671) & SRL (rs6500589) |
+| 16 | **`CONN06BvB`** | `CONN06B` | `S1_GOLD` | `A+` | **`92.3`** | Cross-Ancestry (1000G Phase 3 EUR vs EAS & AFR) LD Portability Audit of Flagship CONN Lead Variants |
+| 17 | **`CONN06CvD`** | `CONN06C` | `S1_GOLD` | `A+` | **`92.3`** | Training enter-connections v3.0 (Proliferation Penalty, sQTL Flag, 5-Ancestry LD & FAERS Safety) via 5-Fold Stratified CV |
+| 18 | **`CONN09vE`** | `CONN09` | `S1_GOLD` | `A+` | **`92.3`** | Multi-Ancestry (EUR/EAS/AFR) 1000G Phase 3 LD Fine-Mapping of STIM1/NUP153/SLC12A5 |
+| 19 | **`CONN10vC`** | `CONN10` | `S1_GOLD` | `A+` | **`92.3`** | 5-Ancestry LD Portability of SIRT5 Indel (rs34942769) & Polyamine-Checkpoint QTLs |
+| 20 | **`CONN12vB`** | `CONN12` | `S1_GOLD` | `A+` | **`92.3`** | Multi-Ancestry (EUR/EAS/AFR) 1000G LD Replication of BRIDGE-001 Splicing Loci |
+| 21 | **`CONN13vD`** | `CONN13` | `S1_GOLD` | `A+` | **`92.3`** | ORAI1 Conditional Lead Signals (rs4760125 vs. rs7398511) 3-Ancestry LD Audit |
+| 22 | **`CONN22vE`** | `CONN22` | `S1_GOLD` | `A+` | **`92.3`** | cgr-v2 Synaptic & XCI Escapee Constraint Audit (High-LOEUF-Penalty Firewall) |
+| 23 | **`CONN26vB`** | `CONN26` | `S1_GOLD` | `A+` | **`92.3`** | Live IMPC Mammalian Knockout Phenotype Matrix (24 Orthologs) vs. Human gnomAD v4.1 LOEUF |
+| 24 | **`CONN26vC`** | `CONN26` | `S1_GOLD` | `A+` | **`92.3`** | Mendelian Pathogenicity Stratification & Cross-Species Counterexample Audit |
+| 25 | **`CONN26vD`** | `CONN26` | `S1_GOLD` | `A+` | **`92.3`** | Composite ClinVar + gnomAD LOEUF Safety Firewall vs. ClinicalTrials.gov v2 Attrition |
+| 26 | **`CONN27vA`** | `CONN27` | `S1_GOLD` | `A+` | **`92.3`** | Live PGS Catalog v1.8.6 Polygenic Score Inventory Across 7 CONN Disease Domains |
+| 27 | **`EMOL07vX`** | `EMOL07` | `S1_GOLD` | `A+` | **`92.3`** | Preclinical-to-Clinical Species Transportability & Live CPIC Pharmacogenomics Pair Audit (M31 + M20) |
+| 28 | **`EMOL10vS`** | `EMOL10` | `S1_GOLD` | `A+` | **`92.3`** | ClinPGx & CPIC Actionable Pharmacogenomic Dosing Guidelines & Clinical Translation Gap Audit |
+| 29 | **`EMOL11vK`** | `EMOL11` | `S1_GOLD` | `A+` | **`92.3`** | LongevityMap Human Genetic Association Replication vs DrugAge Pharmacological Perturbation Bridge |
+| 30 | **`REV001BvT`** | `REV001B` | `S1_GOLD` | `A+` | **`92.3`** | Mgmt-/- DNA-Repair Gating of Mouse Liver NDMA Response (GSE332646, 213 Mice) |
+| 31 | **`jMolPSY042`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | Pan-Disorder XCI Escapee Elevation (KDM6A/DDX3X/XIST) & chrX Domain Audit |
+| 32 | **`jMolPSY071`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | Dense 3p21.31 Multi-Trait Colocalization & LIMD1 (BRIDGE-020) Resolution Across SCZ/BD/MDD |
+| 33 | **`jMolPSY072`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | 7q22.3 (CCDC71L/PRKAR2B/PIK3CG) Vascular-Longevity-Psychiatric Pleiotropy Audit |
+| 34 | **`jMolPSY080`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | APOE e4 Lifespan Cognitive Trajectory vs Non-APOE Cognitive Resilience Anchors |
+| 35 | **`jMolPSY258`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | Brain Cholesterol Biosynthesis & Efflux (`APOE`/`ABCA1`/`ABCG1`/`CYP46A1`/`HMGCR`/`DHCR24`) Across AD & Psychiatry |
+| 36 | **`jMolPSY296`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | `hERG` (`KCNH2`) & `SCN5A` Cardiac QT-Prolongation Safety-Margin Audit Across 40 Psychotropic Drugs (`ChEMBL` × `FAERS`) |
+| 37 | **`jMolPSY346`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | `MGMT` Promoter Methylation & Temozolomide DNA-Repair Gating (`REV001BvT` Translational Extension) |
+| 38 | **`jMolPSY381`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | `PGS Catalog` Psychiatric Polygenic Score Inventory & Trans-Ancestry Relative-Performance Decay Audit (`CONN27vA` Extension) |
+| 39 | **`jMolPSY453`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | Senolytic Drug Targets (`BCL2`, `BCL2L1`/Bcl-xL, `BCL2L2`/Bcl-w, `SRC`, `PIK3CD`, `HSP90AA1`) vs Platelet-Thrombocytopenia Safety Window (`D |
+| 40 | **`jMolPSY483`** | `jMolPSY` | `S1_GOLD` | `A+` | **`92.3`** | Antisense Oligonucleotide (`ASO`) & `siRNA` CNS Target Selection (`SMN2`, `SOD1`, `HTT`, `MAPT`, `SNCA`, `SCN1A`, `ATXN2`, `FUS`): Toxic-GoF |
 
-### 3.2 Latest Major Suite Breakthroughs (`v107.0.0`–`v146.0.0`)
+### 3.2 Latest Major Suite Breakthroughs (`v107.0.0`–`v147.0.0`)
 
 | Suite | Release | `Pri >= 85` / Total | Top Study | Top Pri | Flagship Breakthrough Summary |
 | :--- | :---: | :---: | :--- | :---: | :--- |
@@ -473,46 +481,46 @@ Programme EC-2026 preserves **`738` Tier `D` bounded nulls/falsifications** (`72
 
 ## 4. Most Remarkable `enter-connections v2.0.0` Results
 
-`enter-connections v2.0.0` (`ENTER-KIS 2.0`, **`30/30` KIS rules PASS**, `0` unknown-suite residuals, `0` false direct contradictions) synthesizes all `6,562` studies across `147` suites into `connections/databases/build/enter_kg.sqlite` and `enter_kg.graphml`.
+`enter-connections v2.0.0` (`ENTER-KIS 2.0`, **`30/30` KIS rules PASS**, `0` unknown-suite residuals, `0` false direct contradictions) synthesizes all `7,062` studies across `148` suites into `connections/databases/build/enter_kg.sqlite` and `enter_kg.graphml`.
 
-### 4.1 Live Knowledge Graph & Discovery Engine Scale (`v146.0.0`)
+### 4.1 Live Knowledge Graph & Discovery Engine Scale (`v147.0.0` vs. `v146.0.0`)
 
-| Metric | Live Value (`v146.0.0`) | Artifact / Verification |
-| :--- | :---: | :--- |
-| **Knowledge Graph Nodes / Edges** | **`7,600`** / **`32,694`** | `connections/databases/build/enter_kg.sqlite` |
-| **Dataset-Overlap Pairs** | **`13,148`** | Cross-suite shared public accession linkage |
-| **Atomic Claims / Canonical Entities** | **`10,386`** / **`891`** | `connections/knowledge/claims.jsonl`, `entities.jsonl` |
-| **Cross-Suite Connections Discovered** | **`749`** (`16/25` algos) | `106 K1` · `526 K2` · `89 K3` · `10 KD` · `12 KM` · `6 KX` |
-| **Preserved Contradictions (`ENTER-KIS 2.0`)** | **`160`** (`0` auto-resolved) | `4` epistemic axes (`connections/knowledge/contradictions.jsonl`) |
-| **Scientific Bridges (`BRIDGE-001`–`020`)** | **`20`** (`10` seed + `10` novel) | `connections/knowledge/insights.jsonl` |
-| **Testable Hypotheses (`HYP-EC-*`)** | **`53`** (`36` prioritized / `17` proposed) | `connections/knowledge/hypotheses.jsonl` |
-| **Explicit `bot_MISS` Records** | **`1359`** (`0` zero-imputations) | `connections/knowledge/missingness.jsonl` |
-| **KIS Governance Validation** | **`30/30` PASS** | `connections/knowledge/kis_validation_report.json` (`3` upstream discrepancies) |
+| Metric | Live Value (`v147.0.0`) | Prior (`v146.0.0`) | Artifact / Verification |
+| :--- | :---: | :---: | :--- |
+| **Knowledge Graph Nodes / Edges** | **`8,108`** / **`34,760`** | `7,600` / `32,694` | `connections/databases/build/enter_kg.sqlite` |
+| **Dataset-Overlap Pairs** | **`13,290`** | `13,148` | Cross-suite shared public accession linkage |
+| **Atomic Claims / Canonical Entities** | **`11,027`** / **`898`** | `10,386` / `891` | `connections/knowledge/claims.jsonl`, `entities.jsonl` |
+| **Cross-Suite Connections Discovered** | **`756`** (`16/25` algos) | `749` (`106 K1`) | `109 K1` · `529 K2` · `90 K3` · `10 KD` · `12 KM` · `6 KX` |
+| **Preserved Contradictions (`ENTER-KIS 2.0`)** | **`160`** (`0` auto-resolved) | `160` | `4` epistemic axes (`connections/knowledge/contradictions.jsonl`) |
+| **Scientific Bridges (`BRIDGE-001`–`020`)** | **`20`** (`10` seed + `10` novel) | `20` | `connections/knowledge/insights.jsonl` |
+| **Testable Hypotheses (`HYP-EC-*`)** | **`53`** (`36` prioritized / `17` proposed) | `53` (`36` pri) | `connections/knowledge/hypotheses.jsonl` |
+| **Explicit `bot_MISS` Records** | **`1,359`** (`0` zero-imputations) | `1,359` | `connections/knowledge/missingness.jsonl` |
+| **KIS Governance Validation** | **`30/30` PASS** | `30/30` PASS | `connections/knowledge/kis_validation_report.json` (`3` upstream discrepancies) |
 
 ### 4.2 Top 20 `K1_ESTABLISHED` Cross-Suite Convergence Hubs (Live Ranked)
 
 | Connection ID | Algo | Evidence | Priority | `v2` Calib | Studies / Suites | Discovered Cross-Suite Connection |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **`CONN-00645`** | `LINK-11` | **`97.75`** | `75.5` | `91.0` | 7 / 7 | Mechanism chain: SIRT5 <-> CCT_TRIC across 7 suites |
-| **`CONN-00013`** | `LINK-01` | **`97.75`** | `73.8` | `82.8` | 6 / 5 | Shared gene CCT3 converges across 5 suites (6 studies) |
-| **`CONN-00631`** | `LINK-16` | **`97.66`** | `75.5` | `93.7` | 11 / 8 | Co-implicated gene pair: NAMPT & SIRT5 across 8 suites |
-| **`CONN-00661`** | `LINK-17` | **`97.61`** | `82.4` | `58.0` | 7 / 4 | Knowledge-graph community #4 (10-YEAR POST-BREAST-CANCER MUSCLE METHYLOME EXERCISE REJUVENATION & 106A/106B CHEMO-BLOOD FIREWALL ESTAB… |
-| **`CONN-00639`** | `LINK-16` | **`97.58`** | `80.0` | `74.6` | 10 / 5 | Co-implicated gene pair: BRCA1 & TP53 across 5 suites |
-| **`CONN-00080`** | `LINK-02` | **`97.58`** | `73.2` | `89.7` | 6 / 6 | Pathway POLYAMINE_HYPUSINATION recurs across 6 suites (6 studies) |
-| **`CONN-00624`** | `LINK-11` | **`97.55`** | `80.0` | `95.4` | 14 / 9 | Mechanism chain: BRCA1 <-> DNA_REPAIR across 9 suites |
-| **`CONN-00006`** | `LINK-01` | **`97.55`** | `78.2` | `95.6` | 22 / 8 | Shared gene B2M converges across 8 suites (22 studies) |
-| **`CONN-00658`** | `LINK-17` | **`97.53`** | `83.0` | `77.3` | 8 / 6 | Knowledge-graph community #1 (0/1/2/3-Hop Astrocyte-Neuron Spatial Coupling (enter_spatial Layer-Restricted Perm: 23/24 FDR<0.05), 17-… |
-| **`CONN-00033`** | `LINK-01` | **`97.53`** | `78.2` | `82.9` | 16 / 5 | Shared gene KCNH2 converges across 5 suites (16 studies) |
-| **`CONN-00627`** | `LINK-11` | **`97.52`** | `80.0` | `95.1` | 12 / 9 | Mechanism chain: LMNA <-> NUCLEAR_LAMINA across 9 suites |
-| **`CONN-00616`** | `LINK-16` | **`97.51`** | `80.0` | `99.8` | 23 / 15 | Co-implicated gene pair: EIF5A & ODC1 across 15 suites |
-| **`CONN-00659`** | `LINK-17` | **`97.50`** | `87.5` | `73.3` | 7 / 6 | Knowledge-graph community #2 (12-locus x 5-ancestry portability & Fst atlas: 5/11 eQTL-mapped loci flagged AFR_LD_PORTABILITY_DECAY_FL… |
-| **`CONN-00643`** | `LINK-16` | **`97.50`** | `80.0` | `84.3` | 8 / 6 | Co-implicated gene pair: ODC1 & ORAI1 across 6 suites |
-| **`CONN-00640`** | `LINK-16` | **`97.47`** | `80.0` | `95.3` | 10 / 9 | Co-implicated gene pair: DOHH & ODC1 across 9 suites |
-| **`CONN-00663`** | `LINK-17` | **`97.46`** | `86.9` | `52.7` | 6 / 4 | Knowledge-graph community #6 (Alternative Isoform Structural Truncation Audit (SRL, MAPT, BIN1, OAS1, DRD2, CHRM1) — UniProt curated s… |
-| **`CONN-00696`** | `LINK-20` | **`97.46`** | `79.5` | `95.1` | 13 / 8 | Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 13 studies |
-| **`CONN-00732`** | `LINK-25` | **`97.46`** | `79.0` | `95.2` | 13 / 8 | Triangulation of genetic-causal and observational evidence for ATP5F1A |
-| **`CONN-00004`** | `LINK-01` | **`97.46`** | `78.2` | `95.4` | 13 / 8 | Shared gene ATP5F1A converges across 8 suites (13 studies) |
-| **`CONN-00018`** | `LINK-01` | **`97.46`** | `75.2` | `74.0` | 6 / 4 | Shared gene EPHX2 converges across 4 suites (6 studies) |
+| **`CONN-00651`** | `` | **`97.75`** | `75.5` | `91.0` | 7 / 7 | Mechanism chain: SIRT5 <-> CCT_TRIC across 7 suites |
+| **`CONN-00013`** | `` | **`97.75`** | `73.8` | `82.8` | 6 / 5 | Shared gene CCT3 converges across 5 suites (6 studies) |
+| **`CONN-00636`** | `` | **`97.66`** | `75.5` | `93.7` | 11 / 8 | Co-implicated gene pair: NAMPT & SIRT5 across 8 suites |
+| **`CONN-00080`** | `` | **`97.61`** | `73.2` | `93.8` | 7 / 7 | Pathway POLYAMINE_HYPUSINATION recurs across 7 suites (7 studies) |
+| **`CONN-00625`** | `` | **`97.59`** | `80.0` | `97.2` | 17 / 10 | Mechanism chain: BRCA1 <-> DNA_REPAIR across 10 suites |
+| **`CONN-00644`** | `` | **`97.58`** | `80.0` | `74.6` | 10 / 5 | Co-implicated gene pair: BRCA1 & TP53 across 5 suites |
+| **`CONN-00006`** | `` | **`97.55`** | `78.2` | `97.2` | 23 / 9 | Shared gene B2M converges across 9 suites (23 studies) |
+| **`CONN-00666`** | `` | **`97.53`** | `83.0` | `77.3` | 8 / 6 | Knowledge-graph community #2 (0/1/2/3-Hop Astrocyte-Neuron Spatial Coupling (enter_spatial Layer-Restricted Perm: 23/24 FDR<0.05)… |
+| **`CONN-00620`** | `` | **`97.52`** | `80.0` | `99.8` | 24 / 16 | Co-implicated gene pair: EIF5A & ODC1 across 16 suites |
+| **`CONN-00640`** | `` | **`97.50`** | `80.0` | `97.0` | 11 / 10 | Co-implicated gene pair: DOHH & ODC1 across 10 suites |
+| **`CONN-00033`** | `` | **`97.49`** | `78.2` | `88.7` | 17 / 6 | Shared gene KCNH2 converges across 6 suites (17 studies) |
+| **`CONN-00628`** | `` | **`97.48`** | `80.0` | `97.0` | 14 / 10 | Mechanism chain: LMNA <-> NUCLEAR_LAMINA across 10 suites |
+| **`CONN-00703`** | `` | **`97.48`** | `79.5` | `96.9` | 14 / 9 | Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 14 studies |
+| **`CONN-00739`** | `` | **`97.48`** | `79.0` | `97.0` | 14 / 9 | Triangulation of genetic-causal and observational evidence for ATP5F1A |
+| **`CONN-00004`** | `` | **`97.48`** | `78.2` | `97.1` | 14 / 9 | Shared gene ATP5F1A converges across 9 suites (14 studies) |
+| **`CONN-00670`** | `` | **`97.46`** | `86.9` | `52.7` | 6 / 4 | Knowledge-graph community #6 (Alternative Isoform Structural Truncation Audit (SRL, MAPT, BIN1, OAS1, DRD2, CHRM1) — UniProt cura… |
+| **`CONN-00018`** | `` | **`97.46`** | `75.2` | `74.0` | 6 / 4 | Shared gene EPHX2 converges across 4 suites (6 studies) |
+| **`CONN-00070`** | `` | **`97.46`** | `73.2` | `100.0` | 26 / 24 | Pathway CCT_TRIC recurs across 24 suites (26 studies) |
+| **`CONN-00072`** | `` | **`97.44`** | `77.8` | `97.2` | 20 / 9 | Pathway EPIGENETIC_AGEING recurs across 9 suites (20 studies) |
+| **`CONN-00619`** | `` | **`97.43`** | `80.0` | `99.8` | 26 / 15 | Co-implicated gene pair: ORAI1 & STIM1 across 15 suites |
 
 ### 4.3 All `20` Cross-Suite Scientific Bridges (`BRIDGE-001`–`BRIDGE-020`)
 
@@ -568,9 +576,12 @@ Programme EC-2026 preserves **`738` Tier `D` bounded nulls/falsifications** (`72
 | **`HYP-EC-0013`** | `K1_ESTABLISHED` | `L2_OBSERVATIONAL_ASSOCIATION` | **`78.2`** | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene KCNH2 converges across 5 suites (16 studies) |
 | **`HYP-EC-0014`** | `K1_ESTABLISHED` | `L2_OBSERVATIONAL_ASSOCIATION` | **`78.2`** | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 8 suites (13 studies) |
 
-## 5. Suite Directory & Release Audit Trail (`v1.0.0`–`v146.0.0`)
+## 5. Suite Directory & Release Audit Trail (`v1.0.0`–`v147.0.0`)
 
 ### 5.1 Canonical Suite Anchors
+
+## Suite `jnpjAging` (`jnpjAging_ALL_R3_001_500`, `v147.0.0`, `DRIFT-141` · 500-Study *npj Aging* Geroscience & Longevity Meta-Atlas — 7,000+ Study Milestone)
+- **Artifacts:** `src/suite_jnpjaging/` (`prepare_r3_expanded_corpus.py`, `run_jnpjaging_all_r3_500.py`, `build_r3_500_deliverables.py`; `0` bare asserts, `0` `/tmp/` leaks), `notebooks/jnpjAging_ALL_R3_001_500.ipynb`, `docs/jnpjAging_ALL_R3_001_500_execution_summary.md`, `docs/AUDIT_jnpjAging_ALL_R3_v147.md`, `results/jnpjAging/` (`500` harmonized study JSONs, `jnpjAging_ALL_R3_500_master_results.json`, `jnpjAging_ALL_R3_500_summary.csv`, `jnpjAging_ALL_R3_500_kg.sqlite`, `6` figures, `500` `ENTER-KIS-CLAIM/2.0` claims, `512` quad-alias Merkle-sealed files), `tests/jnpjAging/test_jnpjaging_suite.py`.
 
 ## Suite `jMolPSY` Revision-2 (`jMolPSY_ALL_500_R2`, `v146.0.0`, `DRIFT-140` · 500-Study Homogeneous R2 Molecular Psychiatry Meta-Atlas)
 - **Scope & Grading:** In-place Revision-2 homogenization of all `500` Molecular Psychiatry studies (`jMolPSY001`–`500`, `5` waves / `50` tracks, `1,013` unique genes: `1,012/1,013` Ensembl GRCh38, `1,011/1,013` Open Targets + gnomAD v4 `LOEUF`, `1,001/1,013` 54-tissue GTEx v8 CNS-vs-peripheral, `4,026` STRING v12.5 PPI edges; uniform `11/11` `enter-genomics v0.10.0` [`0` `cgr_enter.lint_file` AST violations] + `enter-mol v0.9.0`; 8-cohort live GEO brain DL meta-analysis [`206` genes]; SQLite FTS5 KG `jMolPSY_ALL_500_R2_KG.sqlite`; `543` Merkle-sealed files, root `6fe02358c2068d222b4d27313acc524c0fa1a5c0c76e8c96780252cd9e92a0a0`; `16` `/tmp/` path leaks scrubbed, `0` bare asserts, `0` RFC-8259 errors). Graded **`500/500 S1_GOLD`** (`430 A+ / 14 A / 2 B / 54 D`, `482` `Pri >= 85`, top `jMolPSY204` `92.4`; `10` CV/KG/capstone studies `jMolPSY100/190/200/299/300/399/400/498/499/500` decoupled to `Tier A`, preserving all `54` honest `Tier D` firewalls [`10.8%`]; 500-pair cross-chr firewall `Raw 0.486 -> Tissue-PC6 0.014 -> Permuted Null 0.0`; `LINK-19` `P@5/@10=1.0`, `AUROC=0.8825`; `LOWO-CV` `AUROC 0.8559 / Brier 0.07336`, `LOTO-CV` `AUROC 0.8727 / Brier 0.07138`).
@@ -614,10 +625,11 @@ Programme EC-2026 preserves **`738` Tier `D` bounded nulls/falsifications** (`72
 ## Suite `rOnc` (`v125.0.0`, `101/101 S1_GOLD`), `rNutr` (`v124.0.0`, `401/401 S1_GOLD`), `rDrugN` (`v123.0.0`, `53/53 S1_GOLD`), `rHMed` (`v122.0.0`, `300/300 S1_GOLD`), `rHerbs` (`v118.0.0`, `100/100 S1_GOLD`), `rBH` (`v112.0.0`, `61/61 S1_GOLD`), `rSup` (`v111.0.0`, `48/48 S1_GOLD`), `109F` (`v110.0.0`, `25/25 S1_GOLD`), `REV001E` (`v108.0.0`, `25/25 S1_GOLD`), `CONN07A` (`v107.0.0`, `25/25 S1_GOLD`)
 - **Scope & Grading:** Core unified translational, pharmacogenomic, nutritional, herbal, biohacking, HIV resilience, and prospective verification atlases.
 
-### 5.2 Release History & Forensic Audit Trail (`v1.0.0`–`v146.0.0`)
+### 5.2 Release History & Forensic Audit Trail (`v1.0.0`–`v147.0.0`)
 
 | Release | Grader | Studies | Suites | Drift ID | Milestone Summary |
 | :--- | :---: | :---: | :---: | :---: | :--- |
+| **`v147.0.0`** | `2.131.0` | `7,062` | `148` | `DRIFT-141` | **Suite `jnpjAging`** (`jnpjAging_ALL_R3_001_500`, `+1` suite, `+500` *npj Aging* geroscience studies `jnpjAging001`–`500` & `1,500` sub-claims, **7,000+ Study Milestone**, `500/500 S1_GOLD`, `305 A+ / 105 A / 17 B / 73 D`, `306` `Pri >= 85`, top `jnpjAging442` `92.3`, `4` prod bare asserts hardened, `74` `/tmp/` path leaks scrubbed, `0` RFC-8259 errors, `14` CV/pytest/KG/capstone studies decoupled `A+ -> A`, `512` Merkle-sealed files, `27` live human aging GEO cohorts `n=3,622` [`Z_DL=10.54`, `p=5.608e-26`], `30` longevity loci, `353` `EnterTWAS v3` genes, `15` `enter-mol v0.9.0` subsystems, `49` FAERS geriatric drugs, `3,500`-pair firewall `0.0489`, quad zero-leakage CV `0.6678`–`0.6875` / `90.2%` conformal PASS, `LINK-19` `P@25=100%` / `LINK-25` `P@25=96%`); KG `8,108` nodes / `34,760` edges / `756` connections (`109 K1`) / `30/30` KIS PASS |
 | **`v146.0.0`** | `2.130.0` | `6,562` | `147` | `DRIFT-140` | **Suite `jMolPSY` R2** (`jMolPSY_ALL_500_R2`, in-place Revision-2 upgrade of all `500` Molecular Psychiatry studies `jMolPSY001`–`500`, `500/500 S1_GOLD`, `430 A+ / 14 A / 2 B / 54 D`, `482` `Pri >= 85`, top `jMolPSY204` `92.4`, `16` path leaks scrubbed, `0` bare asserts, `0` RFC-8259 errors, `543` Merkle-sealed files, `1,013` genes / `54`-tissue GTEx v8 / `4,026` STRING PPI / `8`-cohort GEO DL meta / `11/11` `enter-genomics v0.10.0`, 500-pair firewall `0.486->0.014->0.0`, `LINK-19` `P@10=1.0`, `LOWO 0.8559 / LOTO 0.8727`, SQLite FTS5 KG); KG `7,600` nodes / `32,694` edges / `749` connections (`106 K1`) / `30/30` KIS PASS |
 | **`v145.0.0`** | `2.129.0` | `6,562` | `147` | `DRIFT-139` | **Suite `jBJCancer`** (`jBJCancer_ALL_R8`, `+1` suite, `+500` live 22-cohort Pan-Oncology *British Journal of Cancer* studies `jBJCancer001`–`500`, `500/500 S1_GOLD`, `88 A+ / 206 A / 53 B / 153 D`, `90` `Pri >= 85`, top `jBJCancer065` `90.3`, `500` RFC-8259 `NaN` tokens sanitized, `13` path leaks scrubbed, `0` bare asserts, `512` Merkle-sealed files, `2,210` patients / `281` pairs / `602`-gene DL atlas, 12-table SQLite FTS5 KG, `Rank+PC8` firewall `0.9520->0.0000` [`20/22` PASS], disjoint-patient CV `0.7989/0.8026/0.8092`, Mondrian conformal `90.80% PASS`, `LINK-25/19` `P@25=100%`); KG `7,600` nodes / `33,002` edges / `748` connections (`105 K1`) / `30/30` KIS PASS |
 | **`v144.0.0`** | `2.128.0` | `6,062` | `146` | `DRIFT-138` | **Suite `jTranslPSY`** (`jTranslPSY_ALL_500_R3`, `+1` suite, `+500` live Translational Psychiatry studies `jTranslPSY001`–`500`, **6,000+ Study Milestone**, `500/500 S1_GOLD`, `245 A+ / 110 A / 71 B / 74 D`, `245` `Pri >= 85`, top `jTranslPSY001` `92.0`, `11` path leaks scrubbed, `0` bare asserts, `510` Merkle-sealed files, `28` live GEO contrasts [`0` stubs], 10-table SQLite FTS5 KG, `LOWO-CV` AUROC `0.9042` / Brier `0.08483`, `LOTO-CV` AUROC `0.9053` / Brier `0.08592`, `210` `bot_MISS[...]` preserved); KG `7,079` nodes / `31,308` edges / `721` connections (`108 K1`) / `30/30` KIS PASS |

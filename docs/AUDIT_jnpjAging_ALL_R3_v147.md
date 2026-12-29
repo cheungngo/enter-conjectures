@@ -1,0 +1,18 @@
+# Forensic Audit — Suite jnpjAging (`jnpjAging_ALL_R3_001_500`, v3.0.0 -> `enter-conjectures v147.0.0`, `DRIFT-141`)
+
+## Scope & Milestone
+- **Suite:** `jnpjAging` (`jnpjAging001`–`jnpjAging500`, `+500` *npj Aging* geroscience studies & `1,500` orthogonal sub-claims across Waves `W1`–`W5`, 50 Tracks `T01`–`T50`, 10 Super-Domains `SD01`–`SD10`).
+- **Repository Milestone:** Advances `cheungngo/enter-conjectures` from `v146.0.0` (`6,562` studies / `147` suites) to **`v147.0.0` (`7,062` studies / `148` suites — 7,000+ Study Milestone)**, *Molecular Resilience Atlas 89.0*, `enter-conjectures-grader v2.131.0`.
+
+## Forensic Defects Identified & Remediated (`DRIFT-141`)
+1. **Production Bare `assert` Statements Hardened (`KIS-26`):** Replaced `4` bare `assert` statements in `src/suite_jnpjaging/` (`1` in `prepare_r3_expanded_corpus.py`, `3` in `run_jnpjaging_all_r3_500.py`) with explicit `if not ...: raise RuntimeError(...)` guards so `-O` optimization cannot strip invariants.
+2. **Hardcoded `/tmp/` Path Leaks Scrubbed:** Scrubbed all `74` `/tmp/` path leaks across the `3` production pipeline scripts (`src/suite_jnpjaging/`), execution notebook (`notebooks/jnpjAging_ALL_R3_001_500.ipynb`), and documentation (`docs/jnpjAging_ALL_R3_001_500_execution_summary.md`), replacing them with repo-relative / environment-overridable paths.
+3. **Per-Study JSON Materialization & RFC-8259 Verification:** Materialized `500` individual per-study JSON records (`results/jnpjAging/studies/jnpjAging001.json`–`jnpjAging500.json`) from `jnpjAging_ALL_R3_500_master_results.json` with strict `allow_nan=False` (`0` RFC-8259 violations across all suite JSON files).
+4. **ENTER-SIS 4.4 Capstone / Calibration Decoupling (`DRIFT-141`):** Decoupled `14` CV-calibration / pytest / KG / capstone studies from self-graded `Tier A+` to `Tier A` (`jnpjAging100, jnpjAging150, jnpjAging250, jnpjAging299, jnpjAging300, jnpjAging350, jnpjAging396, jnpjAging399, jnpjAging400, jnpjAging450, jnpjAging488, jnpjAging495, jnpjAging497, jnpjAging500`), shifting raw tiers (`{'A': 91, 'A+': 319, 'B': 17, 'D': 73}`) to certified tiers (`{'A': 105, 'A+': 305, 'B': 17, 'D': 73}`) while preserving all `73` honest `Tier D` falsifications (`14.6%`) and `500/500 S1_GOLD` rigor.
+5. **ENTER-KIS-CLAIM/2.0 & Quad-Alias Merkle Seal:** Generated `500` `ENTER-KIS-CLAIM/2.0` claims (`results/jnpjAging/jnpjAging_enter_connections_claims.jsonl`) and quad-alias SHA-256 Merkle manifests (`512` sealed files, Merkle root `04c2d03ccdbf55749f391ff0599a74d86dd17964bb55da2d7b0618794611a3d1`).
+
+## Key Scientific Verification Highlights
+- **27 Live Human Aging GEO Cohorts (`n = 3,622`):** `12` Brain/Retina cohorts (`n = 2,188`, `Z_DL = 7.26`, `p = 3.977e-13`) + `15` Peripheral Organ cohorts (`n = 1,434`, `Z_DL = 6.07`, `p = 1.311e-09`); combined pan-human DerSimonian-Laird `Z_DL = 10.54` (`p = 5.608e-26`).
+- **30 Human Longevity Loci & 353 `EnterTWAS v3` Genes:** `20` Deelen 2019 (`1,164,085` SNPs) + `10` HAGR LongevityMap (`550` variants incl. `APOE`, `FOXO3`, `TERT`, `SIRT6`); `292` Ensembl, `309` Open Targets, `1,396` STRING v12 PPI edges (`98.0%` coverage).
+- **`enter-mol v0.9.0` 15-Subsystem Audit & Clinical/FAERS Layer:** `37` ChEMBL targets, `1,965` ligands, `8` crystal PDBs (`32,645` atoms), `49` FAERS geriatric drugs + `12` polypharmacy pairs + `82` PubChem + `47` CT.gov axes (`73,450` trials).
+- **Quad-Domain Firewall & Quadruple Zero-Leakage CV:** `3,500`-pair firewall FPR `0.0489` (`<= 0.050` PASS); `LOTO` AUROC `0.6875`, `LOWO` `0.6678`, `LODO` `0.6833`, `10-Fold` `0.6687` (all `90.2%` conformal coverage PASS); `LINK-19` `P@5/@10/@25 = 100%` (`319` multi-organ pairs) & `LINK-25` `P@5=80% / P@10=90% / P@25=96%` (`924` cross-wave pairs).

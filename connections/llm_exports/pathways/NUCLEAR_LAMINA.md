@@ -1,5 +1,5 @@
 # Pathway Context Pack: NUCLEAR_LAMINA (`PATHWAY:NUCLEAR_LAMINA`)
-- Studies: 20 | Suites: 15
+- Studies: 23 | Suites: 16
 
 ## Claims
 - `CLM-083HvI-000` (083HvI/083H): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability — COMPLETED_EMPIRICAL', 'title': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability'}`
@@ -26,4 +26,4 @@
 - `CLM-jMolPSY081-001` (jMolPSY081/jMolPSY): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jMolPSY081', 'summary': 'FALSIFIED_WEAK_GENETIC_SUPPORT: LMNA / LMNB1 Nuclear Lamina & HYP-EC-0047 (LMNA-Quiescence) Audit in Brain Ageing (T09)'}`
 - `CLM-jTranslPSY051-000` (jTranslPSY051/jTranslPSY): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear Pore (`NUP153`, `NUP93`) & Nuclear Lamina (`LMNA`, `LMNB1`) Resilience Across Psychiatric Brain Ageing (W1; CONVERGENT_MULTI_OMIC_BRAIN_SUPPORT; 11/11 enter-genomics R3)', 'title': 'Nuclear Pore (`NUP153`, `NUP93`) & Nuclear Lamina (`LMNA`, `LMNB1`) Resilience Across Psychiatric Brain Ageing'}`
 - `CLM-jTranslPSY051-001` (jTranslPSY051/jTranslPSY): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jTranslPSY051', 'summary': 'Nuclear Pore (`NUP153`, `NUP93`) & Nuclear Lamina (`LMNA`, `LMNB1`) Resilience Across Psychiatric Brain Ageing (W1; CONVERGENT_MULTI_OMIC_BRAIN_SUPPORT; 11/11 enter-genomics R3)'}`
-- `CLM-jnpjPONCO062-000` (jnpjPONCO062/jnpjPONCO): REPORTS_PRIMARY_FINDING `{'summary': 'HYP-EC-0047 (LMNA <-> QUIESCENCE): Nuclear Lamina vs. Proliferation Firewall (CONN11) — LMNA-PROLIF_SCORE (n=7828): r_raw=0.5144 -> r_part=0.5427 (p=0.00e+00, atten=-0.0551).', 'title': 'HYP-EC-0047 (LMNA <-> QUIESCENCE): Nuclear Lamina vs. Proliferation Firewall (CONN11)'}`
+- `CLM-jnpjAging012-000` (jnpjAging012/jnpjAging): REPORTS_PRIMARY_FINDING `{'summary': 'LMNB1 Loss & Nuclear Lamina Reorganization Across Senescent Fibroblasts, HGPS, and Aged Human Tissues (W1/T02; 27-cohort live human aging GEO N=3,622 + 30 longevity loci + 353 EnterTWAS v3 + enter-mol v0.9.0 R3)', 'title': 'LMNB1 Loss & Nuclear Lamina Reorganization Across Senescent Fibroblasts, HGPS, and Aged Human Tissues'}`

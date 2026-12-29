@@ -1,7 +1,7 @@
 # PATHWAY Dossier: AUTOPHAGY
 
 - **Canonical ID:** `PATHWAY:AUTOPHAGY`
-- **Studies:** 31 | **Suites:** 15
+- **Studies:** 36 | **Suites:** 16
 
 ## Linked Atomic Claims
 - `CLM-084CvN-000` (`084CvN` / `084C`): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)', 'title': 'Polyamine/Hypusination (M13), Autophagy (M14) & Senescence vs Quiescence'}`

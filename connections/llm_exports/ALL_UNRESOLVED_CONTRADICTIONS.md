@@ -45,7 +45,7 @@
 - **TENS-0043** [`CONTEXT_DEPENDENCE`] (GENE:POLE): POLE shows positive support in 109AvH (109A, grade A) but refuted/negative outcome in jBJCancer045 (jBJCancer, grade D). (Claims: `CLM-109AvH-000` vs `CLM-jBJCancer045-000`)
 - **TENS-0044** [`CONTEXT_DEPENDENCE`] (GENE:SARM1): SARM1 shows positive support in 110AvJ (110A, grade A+) but refuted/negative outcome in CONN04vA (CONN04, grade D). (Claims: `CLM-110AvJ-000` vs `CLM-CONN04vA-000`)
 - **TENS-0045** [`CONTEXT_DEPENDENCE`] (GENE:SIRT5): SIRT5 shows positive support in 084DvA (084D, grade A+) but refuted/negative outcome in 084CvA (084C, grade D). (Claims: `CLM-084DvA-000` vs `CLM-084CvA-000`)
-- **TENS-0046** [`CONTEXT_DEPENDENCE`] (GENE:SLC1A3): SLC1A3 shows positive support in 082AvD (082A, grade A+) but refuted/negative outcome in jnpjPONCO069 (jnpjPONCO, grade D). (Claims: `CLM-082AvD-000` vs `CLM-jnpjPONCO069-000`)
+- **TENS-0046** [`CONTEXT_DEPENDENCE`] (GENE:SLC1A3): SLC1A3 shows positive support in 082AvD (082A, grade A+) but refuted/negative outcome in jnpjAging115 (jnpjAging, grade D). (Claims: `CLM-082AvD-000` vs `CLM-jnpjAging115-000`)
 - **TENS-0047** [`CONTEXT_DEPENDENCE`] (GENE:SLC7A11): SLC7A11 shows positive support in 074DvD (074D, grade A+) but refuted/negative outcome in 105BvC (105B, grade D). (Claims: `CLM-074DvD-000` vs `CLM-105BvC-000`)
 - **TENS-0048** [`CONTEXT_DEPENDENCE`] (GENE:SRL): SRL shows positive support in 083FvA (083F, grade A+) but refuted/negative outcome in 104DvU (104D, grade D). (Claims: `CLM-083FvA-000` vs `CLM-104DvU-000`)
 - **TENS-0049** [`CONTEXT_DEPENDENCE`] (GENE:STIM1): STIM1 shows positive support in 108IvM (108I, grade A+) but refuted/negative outcome in jBJCancer108 (jBJCancer, grade D). (Claims: `CLM-108IvM-000` vs `CLM-jBJCancer108-000`)

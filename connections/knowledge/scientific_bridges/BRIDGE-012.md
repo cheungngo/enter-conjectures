@@ -1,11 +1,11 @@
-# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene B2M converges across 8 suites (22 studies)
+# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene B2M converges across 9 suites (23 studies)
 
 - **Source Connection:** `CONN-00006` (`LINK-01`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.55` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:B2M across 8 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:B2M across 9 suites.
 
 ## Supporting Studies
 - `109AvN` (109A)
@@ -16,10 +16,10 @@ Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE
 - `jBJCancer103` (jBJCancer)
 - `jBJCancer390` (jBJCancer)
 - `jMolPSY487` (jMolPSY)
+- `jnpjAging041` (jnpjAging)
 - `jnpjPONCO012` (jnpjPONCO)
 - `jnpjPONCO035` (jnpjPONCO)
 - `jnpjPONCO036` (jnpjPONCO)
-- `jnpjPONCO060` (jnpjPONCO)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

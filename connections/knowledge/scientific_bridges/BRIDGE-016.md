@@ -1,11 +1,11 @@
-# BRIDGE-016: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 13 studies
+# BRIDGE-016: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP5F1A
 
-- **Source Connection:** `CONN-00696` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.46` | **Priority Score:** `79.55`
+- **Source Connection:** `CONN-00739` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.48` | **Priority Score:** `78.95`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ATP5F1A across 8 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ATP5F1A across 9 suites.
 
 ## Supporting Studies
 - `ATLAS_V9` (UNKNOWN)
@@ -14,12 +14,12 @@ Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GEN
 - `EMOL09vL` (EMOL09)
 - `jMolPSY016` (jMolPSY)
 - `jTranslPSY012` (jTranslPSY)
+- `jnpjAging022` (jnpjAging)
 - `jnpjPONCO008` (jnpjPONCO)
 - `jnpjPONCO076` (jnpjPONCO)
 - `jnpjSCHZ032` (jnpjSCHZ)
 - `jnpjSCHZ266` (jnpjSCHZ)
 - `jnpjSCHZ316` (jnpjSCHZ)
-- `jnpjSCHZ346` (jnpjSCHZ)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

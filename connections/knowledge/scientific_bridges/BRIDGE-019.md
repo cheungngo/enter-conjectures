@@ -1,11 +1,11 @@
-# BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 5 suites (10 studies)
+# BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 6 suites (11 studies)
 
 - **Source Connection:** `CONN-00039` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.4` | **Priority Score:** `73.75`
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.43` | **Priority Score:** `73.75`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:MAPK3 across 5 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:MAPK3 across 6 suites.
 
 ## Supporting Studies
 - `011EvBC` (011E)
@@ -18,6 +18,7 @@ Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE
 - `ASD485` (ASD)
 - `CONN07AvP` (CONN07A)
 - `jMolPSY065` (jMolPSY)
+- `jnpjAging067` (jnpjAging)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

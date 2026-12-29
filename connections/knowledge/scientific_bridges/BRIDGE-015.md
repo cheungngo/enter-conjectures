@@ -1,19 +1,25 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 4 suites (6 studies)
+# BRIDGE-015: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 14 studies
 
-- **Source Connection:** `CONN-00018` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.46` | **Priority Score:** `75.25`
+- **Source Connection:** `CONN-00703` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.48` | **Priority Score:** `79.55`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:EPHX2 across 4 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ATP5F1A across 9 suites.
 
 ## Supporting Studies
-- `104DvP` (104D)
-- `jMolPSY097` (jMolPSY)
-- `jMolPSY198` (jMolPSY)
-- `jnpjSCHZ096` (jnpjSCHZ)
-- `jnpjSCHZ179` (jnpjSCHZ)
-- `rBH042` (rBH)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN02Cv0` (CONN02C)
+- `CONN04Cv0` (CONN04C)
+- `EMOL09vL` (EMOL09)
+- `jMolPSY016` (jMolPSY)
+- `jTranslPSY012` (jTranslPSY)
+- `jnpjAging022` (jnpjAging)
+- `jnpjPONCO008` (jnpjPONCO)
+- `jnpjPONCO076` (jnpjPONCO)
+- `jnpjSCHZ032` (jnpjSCHZ)
+- `jnpjSCHZ266` (jnpjSCHZ)
+- `jnpjSCHZ316` (jnpjSCHZ)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

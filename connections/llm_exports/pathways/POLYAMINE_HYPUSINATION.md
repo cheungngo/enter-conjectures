@@ -1,5 +1,5 @@
 # Pathway Context Pack: POLYAMINE_HYPUSINATION (`PATHWAY:POLYAMINE_HYPUSINATION`)
-- Studies: 6 | Suites: 6
+- Studies: 7 | Suites: 7
 
 ## Claims
 - `CLM-084CvN-000` (084CvN/084C): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)', 'title': 'Polyamine/Hypusination (M13), Autophagy (M14) & Senescence vs Quiescence'}`
@@ -12,5 +12,7 @@
 - `CLM-jBJCancer016-001` (jBJCancer016/jBJCancer): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jBJCancer016', 'summary': 'Polyamine-Hypusination (`ODC1`/`DHPS`/`DOHH`/`EIF5A`) & `SIRT5` Coupling in MYC-Driven Cancers (W1; LINEAGE_ANCHOR_REPLICATED; 22-cohort live GEO N=2,210 + 11/11 enter-genomics R8)'}`
 - `CLM-jMolPSY060-000` (jMolPSY060/jMolPSY): REPORTS_PRIMARY_FINDING `{'summary': 'CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: Polyamine-Hypusination (ODC1/EIF5A/DOHH/SAT1) Pan-Psychiatric & Suicide Screen (T06)', 'title': 'Polyamine-Hypusination (ODC1/EIF5A/DOHH/SAT1) Pan-Psychiatric & Suicide Screen'}`
 - `CLM-jMolPSY060-001` (jMolPSY060/jMolPSY): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jMolPSY060', 'summary': 'CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: Polyamine-Hypusination (ODC1/EIF5A/DOHH/SAT1) Pan-Psychiatric & Suicide Screen (T06)'}`
+- `CLM-jnpjAging051-000` (jnpjAging051/jnpjAging): REPORTS_PRIMARY_FINDING `{'summary': 'Spermidine & Polyamine Hypusination (`ODC1`/`EIF5A`/`DOHH`): Resolving `TENS-0015` & `HYP-EC-0043` (W1/T06; 27-cohort live human aging GEO N=3,622 + 30 longevity loci + 353 EnterTWAS v3 + enter-mol v0.9.0 R3)', 'title': 'Spermidine & Polyamine Hypusination (`ODC1`/`EIF5A`/`DOHH`): Resolving `TENS-0015` & `HYP-EC-0043`'}`
+- `CLM-jnpjAging051-001` (jnpjAging051/jnpjAging): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jnpjAging051', 'summary': 'Spermidine & Polyamine Hypusination (`ODC1`/`EIF5A`/`DOHH`): Resolving `TENS-0015` & `HYP-EC-0043` (W1/T06; 27-cohort live human aging GEO N=3,622 + 30 longevity loci + 353 EnterTWAS v3 + enter-mol v0.9.0 R3)'}`
 - `CLM-rOnc009-000` (rOnc009/rOnc): REPORTS_PRIMARY_FINDING `{'summary': 'PROLIFERATION FIREWALL SEPARATES LINEAGE-SELECTIVE KRAS FROM PAN-ESSENTIAL HYPUSINATION/CCT: Across 227 PDAC/Lung/CRC DepMap 24Q4 lines (113 KRAS-hotspot-mutant), KRAS itself shows massive proliferation-independent mutant selectivity (d_adj=-2.21), whereas EIF', 'title': 'Pan-RAS / KRAS Adaptive Resistance (Daraxonrasib Era): EMT, VEGF-A, CCT/TRiC (TENS-0029) & Polyamine-Hypusination (ODC1/EIF5A/DOHH)'}`
 - `CLM-rOnc009-001` (rOnc009/rOnc): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rOnc009', 'summary': 'PROLIFERATION FIREWALL SEPARATES LINEAGE-SELECTIVE KRAS FROM PAN-ESSENTIAL HYPUSINATION/CCT: Across 227 PDAC/Lung/CRC DepMap 24Q4 lines (113 KRAS-hotspot-mutant), KRAS itself shows massive proliferation-independent mutan'}`
