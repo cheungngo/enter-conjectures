@@ -1,4 +1,4 @@
-"""Dual-mode (-O safe) verification tests for Programme EC-2026 Suites CONN08-CONN15 (56 studies, v148.0.0, DRIFT-127)."""
+"""Dual-mode (-O safe) verification tests for Programme EC-2026 Suites CONN08-CONN15 (56 studies, v149.0.0, DRIFT-127)."""
 
 from __future__ import annotations
 
@@ -33,11 +33,11 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_conn08_conn15_metadata_and_manifest_verification():
-    _check(enter_conjectures.__version__ == "148.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.132.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures.__version__ == "149.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.133.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
     for s in SUITES:
         _check(s in enter_conjectures.__suites__, f"{s} missing from __suites__")
-    _check(len(enter_conjectures.__suites__) == 149, f"Expected 132 suites, got {len(enter_conjectures.__suites__)}")
+    _check(len(enter_conjectures.__suites__) == 150, f"Expected 132 suites, got {len(enter_conjectures.__suites__)}")
     _check(len(EXPECTED_STUDIES) == 56, f"Expected 56 CONN08-CONN15 studies, got {len(EXPECTED_STUDIES)}")
     res = verify_artifacts(REPO_ROOT)
     _check(res["n_studies"] == 56, f"Expected 56 studies, got {res['n_studies']}")
@@ -62,9 +62,9 @@ def test_conn08_conn15_zero_bare_asserts_and_zero_path_leaks():
 
 
 def test_conn08_conn15_decoupled_grading_and_drift_127():
-    sg = json.loads((REPO_ROOT / "results/grader/study_grades_7562.json").read_text(encoding="utf-8"))
-    fg = json.loads((REPO_ROOT / "results/grader/finding_grades_all_7562_studies.json").read_text(encoding="utf-8"))
-    _check(sg["n_studies"] == 7562, f"Expected 7562 studies, got {sg['n_studies']}")
+    sg = json.loads((REPO_ROOT / "results/grader/study_grades_8062.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO_ROOT / "results/grader/finding_grades_all_8062_studies.json").read_text(encoding="utf-8"))
+    _check(sg["n_studies"] == 8062, f"Expected 8062 studies, got {sg['n_studies']}")
     cs = [s for s in sg["studies"] if s["suite"] in SUITES]
     cf = [f for f in fg["findings"] if f["suite"] in SUITES]
     _check(len(cs) == 56 and len(cf) == 56, f"Expected 56 CONN08-CONN15 entries, got {len(cs)}/{len(cf)}")

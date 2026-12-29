@@ -3260,6 +3260,29 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "rTCM" / "rTCM_ALL_500_R2_master_results.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-143",
+                category="NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+                affected_entity="Suite rTCM (rTCM001..rTCM500)",
+                source_artifact="results/rTCM/rTCM_ALL_500_R2_master_results.json",
+                reported_value="rTCM_ALL_500_R2 (v2.0.0): 500 TCM multi-omics & enter-mol v0.9.0 studies (225 A+ / 133 A / 33 B / 109 D) with 48 bare asserts in incoming tests and 4 /tmp/ path leaks.",
+                verified_value=(
+                    "Suite rTCM (rTCM001..rTCM500, +500 studies, 8,062-study 150-suite 8,000+ Study & 150-Suite Milestone) "
+                    "hardened and integrated: added 0-assert src/suite_rtcm/ verifier & -O-safe test suite (KIS-26), "
+                    "scrubbed 4 /tmp/ path leaks across notebook/tests, harmonized 500 strict RFC-8259 per-study JSONs "
+                    "and quad-alias Merkle-sealed 509 files, generated 500 ENTER-KIS-CLAIM/2.0 claims, and decoupled 23 "
+                    "CV-calibration/pytest/AST-guard/KG/Merkle/conformal/capstone studies (rTCM099, rTCM100, rTCM199, rTCM200, "
+                    "rTCM250, rTCM297..300, rTCM350, rTCM397..400, rTCM491..495, rTCM497..500) from Tier A+ to Tier A "
+                    "(202 A+ / 155 A / 34 B / 109 D; 1 A->B rubric adjustment) while preserving all 109 honest Tier D falsifications (21.8%), "
+                    "honest 0.844 conformal coverage fail, 13 vetoed compounds, and 500/500 S1_GOLD rigor."
+                ),
+                severity="MODERATE",
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-143 rTCM_ALL_500_R2 integration applied in enter-conjectures-grader v2.133.0.",
+            )
+        )
+
     return issues
 
 

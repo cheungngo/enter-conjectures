@@ -1,16 +1,17 @@
 # ENTER-CONNECTIONS Master Synthesis Report
 
-- **Upstream Source:** `cheungngo/enter-conjectures` (`v148.0.0`, commit `2335aff066bd`)
-- **Grader Version:** `v2.132.0`
-- **Live Corpus:** 7562 studies across 149 suites | 11790 atomic claims | 900 entities
-- **Knowledge Graph:** 8611 nodes, 36516 edges
-- **Discovered Connections:** 757 | **Contradictions/Tensions:** 160 | **Hypotheses:** 53
+- **Upstream Source:** `cheungngo/enter-conjectures` (`v149.0.0`, commit `2335aff066bd`)
+- **Grader Version:** `v2.133.0`
+- **Live Corpus:** 8062 studies across 150 suites | 12541 atomic claims | 905 entities
+- **Knowledge Graph:** 9117 nodes, 38220 edges
+- **Discovered Connections:** 768 | **Contradictions/Tensions:** 160 | **Hypotheses:** 53
 
 ## Connection Tier Distribution
-- `K1_ESTABLISHED`: 105
-- `K2_REPLICATED`: 534
-- `K3_CONVERGENT`: 88
+- `K1_ESTABLISHED`: 110
+- `K2_REPLICATED`: 540
+- `K3_CONVERGENT`: 87
 - `K4_SUGGESTIVE`: 2
+- `K5_HYPOTHETICAL`: 1
 - `KD_REFUTED`: 10
 - `KM_MISSING`: 12
 - `KX_CONFOUNDED`: 6
@@ -28,13 +29,13 @@
 | `BRIDGE-008` | Cell-Type Composition Confounding as a Programme-Wide Epistemic Trap | `K1_CANONICAL_CONVERGENT` | `98.0` | 30 |
 | `BRIDGE-009` | LD Proxy & Horizontal Pleiotropy Boundaries in MR/Colocalization Triangulation | `K1_CANONICAL_CONVERGENT` | `98.0` | 30 |
 | `BRIDGE-010` | Pharmacovigilance (FAERS) & ClinicalTrials.gov Translational Triangulation | `K1_CANONICAL_CONVERGENT` | `98.0` | 30 |
-| `BRIDGE-011` | Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 5 suites (6 studies) | `K1_ESTABLISHED` | `73.75` | 6 |
-| `BRIDGE-012` | Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 10 suites (30 studies) | `K1_ESTABLISHED` | `78.25` | 20 |
-| `BRIDGE-013` | Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 30 studies | `K1_ESTABLISHED` | `79.55` | 20 |
-| `BRIDGE-014` | Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP5F1A | `K1_ESTABLISHED` | `78.95` | 20 |
-| `BRIDGE-015` | Data-Driven Bridge (LINK-01): Shared gene B2M converges across 10 suites (27 studies) | `K1_ESTABLISHED` | `78.25` | 20 |
-| `BRIDGE-016` | Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 7 suites (19 studies) | `K1_ESTABLISHED` | `73.75` | 19 |
-| `BRIDGE-017` | Data-Driven Bridge (LINK-01): Shared gene LMNB1 converges across 10 suites (28 studies) | `K1_ESTABLISHED` | `78.25` | 20 |
-| `BRIDGE-018` | Data-Driven Bridge (LINK-20): Atlas v9 target LMNB1 (tier UNKNOWN) triangulated across 28 studies | `K1_ESTABLISHED` | `79.55` | 20 |
+| `BRIDGE-011` | Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 6 suites (12 studies) | `K1_ESTABLISHED` | `73.75` | 12 |
+| `BRIDGE-012` | Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 11 suites (36 studies) | `K1_ESTABLISHED` | `78.25` | 20 |
+| `BRIDGE-013` | Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 8 suites (28 studies) | `K1_ESTABLISHED` | `73.75` | 20 |
+| `BRIDGE-014` | Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 36 studies | `K1_ESTABLISHED` | `79.55` | 20 |
+| `BRIDGE-015` | Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP5F1A | `K1_ESTABLISHED` | `78.95` | 20 |
+| `BRIDGE-016` | Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 7 suites (21 studies) | `K1_ESTABLISHED` | `78.25` | 20 |
+| `BRIDGE-017` | Data-Driven Bridge (LINK-01): Shared gene LMNB1 converges across 11 suites (39 studies) | `K1_ESTABLISHED` | `78.25` | 20 |
+| `BRIDGE-018` | Data-Driven Bridge (LINK-20): Atlas v9 target LMNB1 (tier UNKNOWN) triangulated across 39 studies | `K1_ESTABLISHED` | `79.55` | 20 |
 | `BRIDGE-019` | Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for LMNB1 | `K1_ESTABLISHED` | `78.95` | 20 |
-| `BRIDGE-020` | Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 6 suites (13 studies) | `K1_ESTABLISHED` | `78.25` | 13 |
+| `BRIDGE-020` | Data-Driven Bridge (LINK-01): Shared gene B2M converges across 11 suites (36 studies) | `K1_ESTABLISHED` | `78.25` | 20 |

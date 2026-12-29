@@ -1,5 +1,5 @@
 # Pathway Context Pack: IMMUNE_CHECKPOINTS (`PATHWAY:IMMUNE_CHECKPOINTS`)
-- Studies: 7 | Suites: 6
+- Studies: 8 | Suites: 7
 
 ## Claims
 - `CLM-108HvH-000` (108HvH/108Hv): REPORTS_PRIMARY_FINDING `{'summary': 'Across 22,058 cells from 10 human muscle donors (GSE143704), M02 myofibrillar & A16 OXPHOS localize strongly to Myogenic_Myofiber while M03 fibrosis localizes to FAP_Fibroblast and Immune_Checkpoints to Immune_Infiltrate; paired with GSE167186 (70,394 nuclei) proving cell-intrinsic ageing within com', 'title': 'Suite 108Hv Study (108HvH)'}`
@@ -16,3 +16,5 @@
 - `CLM-rBH056-001` (rBH056/rBH): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rBH056', 'summary': 'Prospectively validates #1 LINK-19 predicted bridge HYP-EC-0014 (IL7R <-> PDCD1, Adamic-Adar=4.63) and HYP-EC-0043/0044 (EIF5A/DOHH <-> PDCD1) across 12,052 human single-cell T-cells (48 biopsies, GSE120575) under patien'}`
 - `CLM-rHMed073-000` (rHMed073/rHMed): REPORTS_PRIMARY_FINDING `{'summary': 'Turkey Tail (*Trametes versicolor* PSK/PSP) & Ivan Chai (*Chamaenerion*) on `SENESCENCE <-> IL7R` / `PDCD1` Immune Checkpoints — K1_LIVE_GENOMIC_SUPPORT [W1_R3] (p=4.059031809280689e-05, unified BH q=4.287709657690869e-05, coloc PP.H4=0.9756, GTEx eQTL=1550, s', 'title': 'Turkey Tail (*Trametes versicolor* PSK/PSP) & Ivan Chai (*Chamaenerion*) on `SENESCENCE <-> IL7R` / `PDCD1` Immune Checkpoints'}`
 - `CLM-rHMed073-001` (rHMed073/rHMed): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rHMed073', 'summary': 'Turkey Tail (*Trametes versicolor* PSK/PSP) & Ivan Chai (*Chamaenerion*) on `SENESCENCE <-> IL7R` / `PDCD1` Immune Checkpoints — K1_LIVE_GENOMIC_SUPPORT [W1_R3] (p=4.059031809280689e-05, unified BH q=4.287709657690869e-0'}`
+- `CLM-rTCM089-000` (rTCM089/rTCM): REPORTS_PRIMARY_FINDING `{'summary': 'Immune Checkpoints (`PDCD1`, `LAG3`, `B2M`, `CD40`) in Centenarians & TCM *Fu Zheng* (Supporting Righteous Qi) Immunomodulation (W1/T09; 138 Ensembl/OT genes + 23,052 GTEx eQTLs + 10,969 sQTLs + 52-compound enter-mol v0.9.0 + 2,000-pair dual firewall R2)', 'title': 'Immune Checkpoints (`PDCD1`, `LAG3`, `B2M`, `CD40`) in Centenarians & TCM *Fu Zheng* (Supporting Righteous Qi) Immunomodulation'}`
+- `CLM-rTCM089-001` (rTCM089/rTCM): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rTCM089', 'summary': 'Immune Checkpoints (`PDCD1`, `LAG3`, `B2M`, `CD40`) in Centenarians & TCM *Fu Zheng* (Supporting Righteous Qi) Immunomodulation (W1/T09; 138 Ensembl/OT genes + 23,052 GTEx eQTLs + 10,969 sQTLs + 52-compound enter-mol v0.'}`

@@ -1,11 +1,11 @@
-# BRIDGE-014: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP5F1A
+# BRIDGE-014: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 36 studies
 
-- **Source Connection:** `CONN-00740` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.59` | **Priority Score:** `78.95`
+- **Source Connection:** `CONN-00715` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.62` | **Priority Score:** `79.55`
 - **Flags:** `HUB_PENALIZED`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ATP5F1A across 10 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ATP5F1A across 11 suites.
 
 ## Supporting Studies
 - `ATLAS_V9` (UNKNOWN)

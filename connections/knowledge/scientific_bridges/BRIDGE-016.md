@@ -1,25 +1,25 @@
-# BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 7 suites (19 studies)
+# BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 7 suites (21 studies)
 
-- **Source Connection:** `CONN-00039` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.57` | **Priority Score:** `73.75`
+- **Source Connection:** `CONN-00059` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.57` | **Priority Score:** `78.25`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:MAPK3 across 7 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SYN1 across 7 suites.
 
 ## Supporting Studies
-- `011EvBC` (011E)
-- `086SvC` (086S)
-- `ASD008` (ASD)
-- `ASD244` (ASD)
-- `ASD294` (ASD)
-- `ASD400` (ASD)
-- `ASD437` (ASD)
-- `ASD485` (ASD)
-- `CONN07AvP` (CONN07A)
-- `jMolPSY065` (jMolPSY)
-- `jnpjAging067` (jnpjAging)
-- `rChiMed022` (rChiMed)
+- `104AvA` (104A)
+- `ASD439` (ASD)
+- `jMolPSY036` (jMolPSY)
+- `jMolPSY307` (jMolPSY)
+- `jTranslPSY160` (jTranslPSY)
+- `jnpjAging032` (jnpjAging)
+- `rChiMed013` (rChiMed)
+- `rChiMed016` (rChiMed)
+- `rChiMed030` (rChiMed)
+- `rChiMed049` (rChiMed)
+- `rChiMed115` (rChiMed)
+- `rChiMed315` (rChiMed)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

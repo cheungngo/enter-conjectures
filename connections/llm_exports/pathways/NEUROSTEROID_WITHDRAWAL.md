@@ -1,5 +1,5 @@
 # Pathway Context Pack: NEUROSTEROID_WITHDRAWAL (`PATHWAY:NEUROSTEROID_WITHDRAWAL`)
-- Studies: 7 | Suites: 6
+- Studies: 8 | Suites: 7
 
 ## Claims
 - `CLM-107BvM-000` (107BvM/107B): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (107B-R2, ENTER-SIS 4.4, exec=A+, finding_grade=B, outcome=PARTIALLY_SUPPORTED)', 'title': 'Cross-Species Neurosteroid Withdrawal Model Transcriptomics'}`
@@ -16,3 +16,5 @@
 - `CLM-rHerbs053-001` (rHerbs053/rHerbs): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rHerbs053', 'summary': 'Lavender & Vitex in PMDD: Pituitary DRD2/Prolactin x Neurosteroid Withdrawal Axis — p=0.952, BH q=1.0, bot_MISS=0'}`
 - `CLM-rNutr174-000` (rNutr174/rNutr): REPORTS_PRIMARY_FINDING `{'summary': 'Wave-2 live execution on GSE80655 (Human_Brain_Sex_XCI_N281, N=281) + GSE152026 (N=934) x GTEx_Blood_ge (QTD000356) x FinnGen R12 F5_INSOMNIA (ADORA2A, 1035 cis-SNPs): CR2 beta=-0.1673 (p=1.12e-01), ACAT p=2.01e-03, PP.H4=0.0073 (PP.H3=0.0189, tier=H0_NULL_OR_', 'title': 'Luteal-Phase Neurosteroid Withdrawal, Magnesium/Vitamin B6 (PDXK)/Calcium Cofactors & SCN8A/SLC12A5/GABRA4 Excitability (107A/107B Nutrition'}`
 - `CLM-rNutr174-001` (rNutr174/rNutr): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rNutr174', 'summary': 'Wave-2 live execution on GSE80655 (Human_Brain_Sex_XCI_N281, N=281) + GSE152026 (N=934) x GTEx_Blood_ge (QTD000356) x FinnGen R12 F5_INSOMNIA (ADORA2A, 1035 cis-SNPs): CR2 beta=-0.1673 (p=1.12e-01), ACAT p=2.01e-03, PP.H'}`
+- `CLM-rTCM043-000` (rTCM043/rTCM): REPORTS_PRIMARY_FINDING `{'summary': 'PMDD & Luteal-Phase Mood/Self-Trust Instability: Neurosteroid Withdrawal (`GABRA4`/`GABRD`) × `ESR1` Genomics (W1/T05; 138 Ensembl/OT genes + 23,052 GTEx eQTLs + 10,969 sQTLs + 52-compound enter-mol v0.9.0 + 2,000-pair dual firewall R2)', 'title': 'PMDD & Luteal-Phase Mood/Self-Trust Instability: Neurosteroid Withdrawal (`GABRA4`/`GABRD`) × `ESR1` Genomics'}`
+- `CLM-rTCM043-001` (rTCM043/rTCM): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rTCM043', 'summary': 'PMDD & Luteal-Phase Mood/Self-Trust Instability: Neurosteroid Withdrawal (`GABRA4`/`GABRD`) × `ESR1` Genomics (W1/T05; 138 Ensembl/OT genes + 23,052 GTEx eQTLs + 10,969 sQTLs + 52-compound enter-mol v0.9.0 + 2,000-pair d'}`

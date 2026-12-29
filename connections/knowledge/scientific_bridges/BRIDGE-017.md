@@ -1,11 +1,11 @@
-# BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene LMNB1 converges across 10 suites (28 studies)
+# BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene LMNB1 converges across 11 suites (39 studies)
 
 - **Source Connection:** `CONN-00038` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.55` | **Priority Score:** `78.25`
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.53` | **Priority Score:** `78.25`
 - **Flags:** `HUB_PENALIZED`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:LMNB1 across 10 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:LMNB1 across 11 suites.
 
 ## Supporting Studies
 - `ASD054` (ASD)
