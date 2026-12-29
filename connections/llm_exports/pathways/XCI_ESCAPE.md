@@ -1,5 +1,5 @@
 # Pathway Context Pack: XCI_ESCAPE (`PATHWAY:XCI_ESCAPE`)
-- Studies: 16 | Suites: 5
+- Studies: 19 | Suites: 7
 
 ## Claims
 - `CLM-011CvM-000` (011CvM/011C): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (011C v2.0.0, ENTER-SIS 4.4, outcome=REFUTED_OR_NULL, bot_MISS=0)', 'title': 'Sex and Chromosome X Developmental Architecture (Expression Sex Differences != XCI Escape)'}`

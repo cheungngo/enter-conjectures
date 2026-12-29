@@ -1,25 +1,18 @@
-# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 7 suites (13 studies)
+# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene ATP2A1 converges across 5 suites (5 studies)
 
-- **Source Connection:** `CONN-00013` (`LINK-01`)
+- **Source Connection:** `CONN-00002` (`LINK-01`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.75` | **Priority Score:** `73.75`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:CCT3 across 7 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ATP2A1 across 5 suites.
 
 ## Supporting Studies
-- `084DvS` (084D)
-- `084EvP` (084E)
-- `jBJCancer077` (jBJCancer)
-- `jBJCancer106` (jBJCancer)
-- `jGeroSci060` (jGeroSci)
-- `jnpjPONCO067` (jnpjPONCO)
-- `rNutr277` (rNutr)
-- `rTCM090` (rTCM)
-- `rTCM201` (rTCM)
-- `rTCM226` (rTCM)
-- `rTCM308` (rTCM)
-- `rTCM332` (rTCM)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN15vA` (CONN15)
+- `jGeroSci032` (jGeroSci)
+- `jnpjPONCO008` (jnpjPONCO)
+- `rAging055` (rAging)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

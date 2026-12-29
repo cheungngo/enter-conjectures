@@ -3305,6 +3305,28 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "rAging" / "rAging_ALL_R4_001_500_Master_Summary.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-145",
+                category="NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+                affected_entity="Suite rAging (rAging001..rAging500)",
+                source_artifact="results/rAging/rAging_ALL_R4_001_500_Master_Summary.json",
+                reported_value="rAging_ALL_R4_001_500 (v4.0.0): 500 Human Multi-Organ Aging & enter-mol v0.9.0 studies (2,000 sub-claims, 154 A+ / 160 A / 139 B / 47 D) with 27 /tmp/ path leaks across notebook and scratch scripts.",
+                verified_value=(
+                    "Suite rAging (rAging001..rAging500, +500 studies, 9,062-study 152-suite 9,000+ Study Milestone) "
+                    "hardened and integrated: added 0-assert src/suite_raging/ verifier & -O-safe test suite (KIS-26), "
+                    "scrubbed 27 /tmp/ path leaks, harmonized 500 strict RFC-8259 per-study JSONs and quad-alias Merkle-sealed "
+                    "505 files, generated 500 ENTER-KIS-CLAIM/2.0 claims, and decoupled 14 CV/SEP-100/AST-guard/KG/Merkle/"
+                    "capstone studies (rAging099, rAging100, rAging150, rAging195, rAging197, rAging250, rAging295, rAging296, "
+                    "rAging300, rAging396, rAging495, rAging496, rAging499, rAging500) from Tier A+ to Tier A "
+                    "(140 A+ / 174 A / 139 B / 47 D) while preserving all 47 honest Tier D falsifications (9.4%) and 500/500 S1_GOLD rigor."
+                ),
+                severity="MODERATE",
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-145 rAging_ALL_R4 integration applied in enter-conjectures-grader v2.135.0.",
+            )
+        )
+
     return issues
 
 

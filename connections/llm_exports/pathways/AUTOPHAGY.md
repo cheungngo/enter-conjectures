@@ -1,5 +1,5 @@
 # Pathway Context Pack: AUTOPHAGY (`PATHWAY:AUTOPHAGY`)
-- Studies: 46 | Suites: 19
+- Studies: 52 | Suites: 20
 
 ## Claims
 - `CLM-084CvN-000` (084CvN/084C): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)', 'title': 'Polyamine/Hypusination (M13), Autophagy (M14) & Senescence vs Quiescence'}`

@@ -1,25 +1,18 @@
-# BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 8 suites (22 studies)
+# BRIDGE-016: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP2A1
 
-- **Source Connection:** `CONN-00060` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.58` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00764` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.75` | **Priority Score:** `74.45`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SYN1 across 8 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ATP2A1 across 5 suites.
 
 ## Supporting Studies
-- `104AvA` (104A)
-- `ASD439` (ASD)
-- `jGeroSci005` (jGeroSci)
-- `jMolPSY036` (jMolPSY)
-- `jMolPSY307` (jMolPSY)
-- `jTranslPSY160` (jTranslPSY)
-- `jnpjAging032` (jnpjAging)
-- `rChiMed013` (rChiMed)
-- `rChiMed016` (rChiMed)
-- `rChiMed030` (rChiMed)
-- `rChiMed049` (rChiMed)
-- `rChiMed115` (rChiMed)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN15vA` (CONN15)
+- `jGeroSci032` (jGeroSci)
+- `jnpjPONCO008` (jnpjPONCO)
+- `rAging055` (rAging)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

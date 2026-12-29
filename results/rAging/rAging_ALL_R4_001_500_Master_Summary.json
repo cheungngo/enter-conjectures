@@ -1,0 +1,819 @@
+{
+  "suite": "rAging_ALL_R4_001_500",
+  "version": "4.0.0",
+  "range": "rAging001-rAging500",
+  "generated_utc": "2026-12-29T07:15:21.822807+00:00",
+  "elapsed_sec": 158.61,
+  "n_studies": 500,
+  "n_subclaims_expanded": 2000,
+  "n_master_columns": 83,
+  "n_s1_gold": 500,
+  "n_generic_placeholder_titles": 0,
+  "quadruple_ast_linter_audit": {
+    "cgr_enter_ast_guard": 0,
+    "enter_twas_ast_guard": 0,
+    "enter_mr_ast_linter": 0,
+    "enter_ldsc_ast_guard": 0,
+    "total_violations": 0
+  },
+  "bar_increment": 0,
+  "tier_counts_500_studies": {
+    "A+": 154,
+    "A": 160,
+    "B": 139,
+    "D": 47
+  },
+  "tier_counts_2000_subclaims": {
+    "A+": 443,
+    "A": 864,
+    "B": 408,
+    "D": 285
+  },
+  "wave_tier_breakdown": {
+    "W1": {
+      "A+": 23,
+      "A": 37,
+      "B": 33,
+      "D": 7
+    },
+    "W2": {
+      "A+": 35,
+      "A": 26,
+      "B": 28,
+      "D": 11
+    },
+    "W3": {
+      "A+": 38,
+      "A": 36,
+      "B": 18,
+      "D": 8
+    },
+    "W4": {
+      "A+": 30,
+      "A": 32,
+      "B": 29,
+      "D": 9
+    },
+    "W5": {
+      "A+": 28,
+      "A": 29,
+      "B": 31,
+      "D": 12
+    }
+  },
+  "super_domain_12_breakdown": {
+    "SD01_Brain_Cortex_NeuroAging": {
+      "A+": 18,
+      "A": 27,
+      "B": 16,
+      "D": 4
+    },
+    "SD02_Retina_NeuroSensory_Glymphatic": {
+      "A+": 4,
+      "A": 5,
+      "B": 0,
+      "D": 0
+    },
+    "SD03_Muscle_Sarcopenia_Exercise": {
+      "A+": 4,
+      "A": 8,
+      "B": 3,
+      "D": 1
+    },
+    "SD04_CardioVascular_Athero_Myocardium": {
+      "A+": 1,
+      "A": 10,
+      "B": 6,
+      "D": 0
+    },
+    "SD05_HepatoRenal_Adipose_Pulmonary_Dermal": {
+      "A+": 4,
+      "A": 9,
+      "B": 9,
+      "D": 0
+    },
+    "SD06_Mito_Bioenergetics_Redox": {
+      "A+": 3,
+      "A": 10,
+      "B": 8,
+      "D": 0
+    },
+    "SD07_Epigenetics_Chromatin_DNA_Repair": {
+      "A+": 6,
+      "A": 14,
+      "B": 5,
+      "D": 1
+    },
+    "SD08_Immune_Hematopoietic_Inflammaging": {
+      "A+": 10,
+      "A": 13,
+      "B": 8,
+      "D": 0
+    },
+    "SD09_Longevity_GWAS_MultiAncestry_MR": {
+      "A+": 23,
+      "A": 31,
+      "B": 17,
+      "D": 2
+    },
+    "SD10_EnterMol_QSAR_Conformal_Cliffs": {
+      "A+": 43,
+      "A": 21,
+      "B": 42,
+      "D": 26
+    },
+    "SD11_EnterMol_25PDB_Crystal_Thermodynamics": {
+      "A+": 12,
+      "A": 3,
+      "B": 9,
+      "D": 5
+    },
+    "SD12_EnterMol_Geriatric_FAERS_IntervalPareto": {
+      "A+": 26,
+      "A": 9,
+      "B": 16,
+      "D": 8
+    }
+  },
+  "geo_25cohort_12organ_human_super_atlas": {
+    "n_cohorts": 25,
+    "n_organ_systems": 12,
+    "n_total_human_samples": 2594,
+    "n_cns_retina_samples_8cohorts": 1136,
+    "n_peripheral_samples_17cohorts": 1458,
+    "n_total_paired_human_biopsies": 114,
+    "n_paired_carotid_gse43292": 32,
+    "n_paired_muscle_gse117525": 72,
+    "n_paired_muscle_gse28422_rep": 0,
+    "n_paired_adipose_gse20950": 10,
+    "n_meta_analyzed_genes": 1172,
+    "n_acat_fdr_lt_005": 1148,
+    "split_atlas_discovery13_vs_replication12": {
+      "rbo_top100": 0.0212,
+      "observed_z_corr": 0.5642,
+      "deattenuated_r": 0.7143,
+      "tost_equivalent": true,
+      "tost_p": 0.0
+    },
+    "prs_25cohort_stacking_geometry_and_clock_transport": {
+      "condition_number": 50.1188,
+      "status": "COMBINED_PREDICTION_STABLE",
+      "entropy_effective_rank": 11.8231,
+      "empirical_geometry_effective_rank": 11.8035,
+      "empirical_geometry_stable_rank": 4.2105,
+      "empirical_parallel_analysis_rank": 5,
+      "empirical_rank_verdict": "MULTIPLE_AXES_SUPPORTED",
+      "cns_vs_periph_huber_r2": 0.0533,
+      "cns_vs_periph_overlap_state": "LOW_LINEAR_OVERLAP",
+      "fmap_matrix_status": "passed",
+      "clock_transport_status": "TRANSPORT_AUDITED",
+      "clock_transport_pooled_slope": 0.9705,
+      "simpsons_paradox_detected": false,
+      "tv_bound_eas": 0.145,
+      "tv_bound_afr": 0.285,
+      "afr_ld_decoupling_idx": 0.6463
+    },
+    "mitocarta3_universe_certificate": {
+      "weighted_coverage": 0.3517,
+      "n_matched_genes": 364,
+      "coverage_adequate": false
+    },
+    "cohorts": [
+      {
+        "gse": "GSE11882",
+        "organ_group": "CNS_Retina",
+        "organ_system": "Brain_4Region",
+        "split_atlas": "Discovery",
+        "platform": "GPL570",
+        "n_samples": 173,
+        "n_clusters": 56,
+        "n_genes_evaluated": 1172
+      },
+      {
+        "gse": "GSE53890",
+        "organ_group": "CNS_Retina",
+        "organ_system": "Brain_BA10",
+        "split_atlas": "Replication",
+        "platform": "GPL570",
+        "n_samples": 41,
+        "n_clusters": 41,
+        "n_genes_evaluated": 1172
+      },
+      {
+        "gse": "GSE20295",
+        "organ_group": "CNS_Retina",
+        "organ_system": "Brain_SN_PFC",
+        "split_atlas": "Discovery",
+        "platform": "GPL570",
+        "n_samples": 93,
+        "n_clusters": 36,
+        "n_genes_evaluated": 946
+      },
+      {
+        "gse": "GSE21935",
+        "organ_group": "CNS_Retina",
+        "organ_system": "Brain_BA22",
+        "split_atlas": "Replication",
+        "platform": "GPL570",
+        "n_samples": 42,
+        "n_clusters": 42,
+        "n_genes_evaluated": 1172
+      },
+      {
+        "gse": "GSE48350",
+        "organ_group": "CNS_Retina",
+        "organ_system": "Brain_AD_Aging",
+        "split_atlas": "Discovery",
+        "platform": "GPL570",
+        "n_samples": 253,
+        "n_clusters": 136,
+        "n_genes_evaluated": 1172
+      },
+      {
+        "gse": "GSE5281",
+        "organ_group": "CNS_Retina",
+        "organ_system": "Brain_6Region_AD",
+        "split_atlas": "Replication",
+        "platform": "GPL570",
+        "n_samples": 161,
+        "n_clusters": 161,
+        "n_genes_evaluated": 1172
+      },
+      {
+        "gse": "GSE36980",
+        "organ_group": "CNS_Retina",
+        "organ_system": "Brain_FC_TC_HPC",
+        "split_atlas": "Discovery",
+        "platform": "GPL6244",
+        "n_samples": 80,
+        "n_clusters": 80,
+        "n_genes_evaluated": 1146
+      },
+      {
+        "gse": "GSE29801",
+        "organ_group": "CNS_Retina",
+        "organ_system": "Retina_RPE_Choroid",
+        "split_atlas": "Replication",
+        "platform": "GPL4133",
+        "n_samples": 293,
+        "n_clusters": 293,
+        "n_genes_evaluated": 1143
+      },
+      {
+        "gse": "GSE117525",
+        "organ_group": "Peripheral",
+        "organ_system": "Skeletal_Muscle",
+        "split_atlas": "Discovery",
+        "platform": "ENTREZ_AT",
+        "n_samples": 259,
+        "n_clusters": 166,
+        "n_genes_evaluated": 1194
+      },
+      {
+        "gse": "GSE28422",
+        "organ_group": "Peripheral",
+        "organ_system": "Skeletal_Muscle",
+        "split_atlas": "Replication",
+        "platform": "GPL570",
+        "n_samples": 110,
+        "n_clusters": 110,
+        "n_genes_evaluated": 1172
+      },
+      {
+        "gse": "GSE25941",
+        "organ_group": "Peripheral",
+        "organ_system": "Skeletal_Muscle",
+        "split_atlas": "Discovery",
+        "platform": "GPL570",
+        "n_samples": 36,
+        "n_clusters": 36,
+        "n_genes_evaluated": 1172
+      },
+      {
+        "gse": "GSE38718",
+        "organ_group": "Peripheral",
+        "organ_system": "Skeletal_Muscle",
+        "split_atlas": "Replication",
+        "platform": "GPL570",
+        "n_samples": 22,
+        "n_clusters": 22,
+        "n_genes_evaluated": 1172
+      },
+      {
+        "gse": "GSE9103",
+        "organ_group": "Peripheral",
+        "organ_system": "Skeletal_Muscle",
+        "split_atlas": "Discovery",
+        "platform": "GPL570",
+        "n_samples": 40,
+        "n_clusters": 40,
+        "n_genes_evaluated": 1172
+      },
+      {
+        "gse": "GSE18876",
+        "organ_group": "Peripheral",
+        "organ_system": "Skin_Dermis",
+        "split_atlas": "Discovery",
+        "platform": "GPL5175",
+        "n_samples": 98,
+        "n_clusters": 98,
+        "n_genes_evaluated": 342
+      },
+      {
+        "gse": "GSE43292",
+        "organ_group": "Peripheral",
+        "organ_system": "Vascular_Carotid",
+        "split_atlas": "Discovery",
+        "platform": "GPL6244",
+        "n_samples": 64,
+        "n_clusters": 32,
+        "n_genes_evaluated": 1146
+      },
+      {
+        "gse": "GSE100927",
+        "organ_group": "Peripheral",
+        "organ_system": "Vascular_Artery",
+        "split_atlas": "Replication",
+        "platform": "GPL17077",
+        "n_samples": 104,
+        "n_clusters": 104,
+        "n_genes_evaluated": 1092
+      },
+      {
+        "gse": "GSE5406",
+        "organ_group": "Peripheral",
+        "organ_system": "Heart_Myocardium",
+        "split_atlas": "Discovery",
+        "platform": "GPL96_U133A",
+        "n_samples": 210,
+        "n_clusters": 210,
+        "n_genes_evaluated": 946
+      },
+      {
+        "gse": "GSE32591",
+        "organ_group": "Peripheral",
+        "organ_system": "Kidney_GlomTub",
+        "split_atlas": "Replication",
+        "platform": "ENTREZ_AT",
+        "n_samples": 93,
+        "n_clusters": 32,
+        "n_genes_evaluated": 952
+      },
+      {
+        "gse": "GSE6613",
+        "organ_group": "Peripheral",
+        "organ_system": "Whole_Blood",
+        "split_atlas": "Discovery",
+        "platform": "GPL570",
+        "n_samples": 105,
+        "n_clusters": 105,
+        "n_genes_evaluated": 946
+      },
+      {
+        "gse": "GSE61635",
+        "organ_group": "Peripheral",
+        "organ_system": "Whole_Blood",
+        "split_atlas": "Replication",
+        "platform": "GPL570",
+        "n_samples": 129,
+        "n_clusters": 110,
+        "n_genes_evaluated": 1172
+      },
+      {
+        "gse": "GSE9476",
+        "organ_group": "Peripheral",
+        "organ_system": "BoneMarrow_CD34",
+        "split_atlas": "Replication",
+        "platform": "GPL570",
+        "n_samples": 64,
+        "n_clusters": 64,
+        "n_genes_evaluated": 946
+      },
+      {
+        "gse": "GSE55235",
+        "organ_group": "Peripheral",
+        "organ_system": "Synovium_Joint",
+        "split_atlas": "Discovery",
+        "platform": "GPL570",
+        "n_samples": 30,
+        "n_clusters": 30,
+        "n_genes_evaluated": 946
+      },
+      {
+        "gse": "GSE20950",
+        "organ_group": "Peripheral",
+        "organ_system": "Adipose_Paired",
+        "split_atlas": "Replication",
+        "platform": "GPL570",
+        "n_samples": 39,
+        "n_clusters": 10,
+        "n_genes_evaluated": 1172
+      },
+      {
+        "gse": "GSE23343",
+        "organ_group": "Peripheral",
+        "organ_system": "Liver_Biopsy",
+        "split_atlas": "Discovery",
+        "platform": "GPL570",
+        "n_samples": 17,
+        "n_clusters": 17,
+        "n_genes_evaluated": 1172
+      },
+      {
+        "gse": "GSE37768",
+        "organ_group": "Peripheral",
+        "organ_system": "Lung_Peripheral",
+        "split_atlas": "Replication",
+        "platform": "GPL570",
+        "n_samples": 38,
+        "n_clusters": 38,
+        "n_genes_evaluated": 1172
+      }
+    ]
+  },
+  "deelen2019_longevity_gwas_scan": {
+    "n_gwas_snps_scanned": 1233554,
+    "n_cis_target_snps": 71410,
+    "enrichment_ratio": 1.0623,
+    "z_score": 8.8579,
+    "parametric_p": 8.246866046495765e-19,
+    "jackknife_40block_mean_chi2": 1.05867,
+    "fisher_clock_drift_ratio": 57563.4013,
+    "fisher_clock_roughness": 0.64388,
+    "fisher_clock_drift_detected": true,
+    "bar_increment": 0
+  },
+  "gtex54_liji_effective_tissues": 13.0,
+  "top_15_mitocarta3_and_reactome_pathways_gls": [
+    {
+      "pathway": "MitoCarta3:Fe-S-containing_proteins",
+      "n_genes": 17,
+      "beta": 1.192,
+      "p_value": 5.040555474467165e-07,
+      "q_value": 4.536499927020448e-05
+    },
+    {
+      "pathway": "MitoCarta3:Metals_and_cofactors",
+      "n_genes": 47,
+      "beta": 0.6615,
+      "p_value": 4.3086065997502565e-06,
+      "q_value": 0.00019303905796255622
+    },
+    {
+      "pathway": "MitoCarta3:CII_subunits",
+      "n_genes": 3,
+      "beta": 2.5187,
+      "p_value": 6.434635265418541e-06,
+      "q_value": 0.00019303905796255622
+    },
+    {
+      "pathway": "MitoCarta3:OXPHOS_subunits",
+      "n_genes": 27,
+      "beta": 0.7481,
+      "p_value": 6.065091458169071e-05,
+      "q_value": 0.0011891453814351046
+    },
+    {
+      "pathway": "MitoCarta3:Protein_import_and_sorting",
+      "n_genes": 21,
+      "beta": 0.8412,
+      "p_value": 6.640422272118588e-05,
+      "q_value": 0.0011891453814351046
+    },
+    {
+      "pathway": "MitoCarta3:Protein_import_sorting_and_homeostasis",
+      "n_genes": 37,
+      "beta": 0.6309,
+      "p_value": 7.92763587623403e-05,
+      "q_value": 0.0011891453814351046
+    },
+    {
+      "pathway": "MitoCarta3:OXPHOS",
+      "n_genes": 42,
+      "beta": 0.5547,
+      "p_value": 0.00020802215813488952,
+      "q_value": 0.0026745706045914366
+    },
+    {
+      "pathway": "MitoCarta3:Complex_II",
+      "n_genes": 4,
+      "beta": 1.6276,
+      "p_value": 0.0005814989485707314,
+      "q_value": 0.006156196693893118
+    },
+    {
+      "pathway": "MitoCarta3:Translation",
+      "n_genes": 47,
+      "beta": 0.4814,
+      "p_value": 0.0006156196693893119,
+      "q_value": 0.006156196693893118
+    },
+    {
+      "pathway": "MitoCarta3:Mitochondrial_ribosome",
+      "n_genes": 26,
+      "beta": 0.6115,
+      "p_value": 0.0010317685491198036,
+      "q_value": 0.009285916942078233
+    },
+    {
+      "pathway": "MitoCarta3:TCA_cycle",
+      "n_genes": 10,
+      "beta": 0.9562,
+      "p_value": 0.0013138215585464434,
+      "q_value": 0.010749449115379991
+    },
+    {
+      "pathway": "MitoCarta3:Complex_III",
+      "n_genes": 6,
+      "beta": 1.1193,
+      "p_value": 0.0031538696240912176,
+      "q_value": 0.02365402218068413
+    },
+    {
+      "pathway": "MitoCarta3:Mitochondrial_ribosome_assembly",
+      "n_genes": 9,
+      "beta": 0.868,
+      "p_value": 0.004795498892876455,
+      "q_value": 0.03319960771991392
+    },
+    {
+      "pathway": "MitoCarta3:mtRNA_granules",
+      "n_genes": 7,
+      "beta": 0.9602,
+      "p_value": 0.005718276183941889,
+      "q_value": 0.03676034689676928
+    },
+    {
+      "pathway": "MitoCarta3:Fe-S_cluster_biosynthesis",
+      "n_genes": 12,
+      "beta": 0.7192,
+      "p_value": 0.006664855835250051,
+      "q_value": 0.0399891350115003
+    }
+  ],
+  "enter_mol_v090_expanded_corpus": {
+    "n_chembl_targets": 47,
+    "n_measured_human_ligands": 2572,
+    "n_chembl_drug_warnings": 150,
+    "n_crystal_pdb_structures": 25,
+    "total_crystal_pdb_atoms": 154056,
+    "n_uniprot_reviewed_proteins": 356,
+    "n_reactome_aging_pathways": 25,
+    "n_openfda_geriatric_drugs": 48,
+    "n_pubchem_pareto3_compounds": 36,
+    "interval_pareto3_certainly_nondominated": [
+      "metformin",
+      "nicotinamide",
+      "resveratrol",
+      "spermidine"
+    ],
+    "interval_pareto3_potentially_nondominated": [
+      "acetylcysteine",
+      "allopurinol",
+      "aspirin",
+      "curcumin",
+      "losartan",
+      "melatonin",
+      "quercetin",
+      "tadalafil"
+    ],
+    "interval_pareto3_certainly_dominated_count": 19,
+    "n_opentargets_genes": 152,
+    "n_string_v12_ppi_edges": 830,
+    "besag_clifford_rewiring_acceptance": 0.6552,
+    "n_drugage_records": 3423,
+    "n_anage_species": 4646,
+    "n_hpa_consensus_genes": 20151
+  },
+  "enter_conjectures_v146_integration": {
+    "atlas_edition": "Molecular Resilience Atlas 88.0 (v146.0.0 Full Graph)",
+    "n_bridges_integrated": 20,
+    "n_hypotheses_integrated": 53,
+    "n_insights_integrated": 20,
+    "n_connections_749_integrated": 749,
+    "n_entities_891_integrated": 891,
+    "n_kis20_contradictions_preserved": 160,
+    "kis_governance_rules_passed": "30/30",
+    "global_kg_nodes": 7600,
+    "global_kg_edges": 32694,
+    "n_fmap_equivalence_classes": 218,
+    "link_discovery_audits": {
+      "link25_genetic_chem_to_25geo": {
+        "n_evaluated": 170,
+        "precision_at_5": 1.0,
+        "precision_at_10": 1.0,
+        "precision_at_25": 1.0,
+        "precision_at_50": 1.0,
+        "top_5_targets": [
+          "ATM",
+          "EZH2",
+          "DNMT1",
+          "GLP1R",
+          "AKT1"
+        ]
+      },
+      "link19_adamic_adar_expanded_ppi": {
+        "n_candidate_pairs": 1506,
+        "precision_at_5": 1.0,
+        "precision_at_10": 1.0,
+        "precision_at_25": 1.0,
+        "top_5_pairs": [
+          "IL1B<->IL6",
+          "AKT1<->EP300",
+          "AKT1<->BCL2",
+          "AKT1<->MAPK3",
+          "HSP90AA1<->HSPA5"
+        ]
+      },
+      "link_cross_organ_periph17_to_cns8": {
+        "n_evaluated": 297,
+        "precision_at_5": 0.4,
+        "precision_at_10": 0.4,
+        "precision_at_25": 0.48,
+        "top_5_cross_organ_genes": [
+          "SLC25A46",
+          "SPIRE1",
+          "DICER1",
+          "BAD",
+          "PDHA1"
+        ]
+      }
+    }
+  },
+  "pent_firewall_5000pairs": [
+    {
+      "layer": "CNS_Brain_1000Pair_CrossChr",
+      "n_pairs": 1000,
+      "n_independent_donors": 56,
+      "stage0_raw_fpr": 0.582,
+      "stage1_pc6_fpr": 0.141,
+      "stage2_pc14_fpr": 0.074,
+      "stage3_perm_null_fpr": 0.039,
+      "firewall_pass": true
+    },
+    {
+      "layer": "Peripheral_Muscle_1000Pair_CrossChr",
+      "n_pairs": 1000,
+      "n_independent_donors": 166,
+      "stage0_raw_fpr": 0.321,
+      "stage1_pc6_fpr": 0.136,
+      "stage2_pc14_fpr": 0.095,
+      "stage3_perm_null_fpr": 0.049,
+      "firewall_pass": true
+    },
+    {
+      "layer": "Cardiac_Myocardium_1000Pair_CrossChr",
+      "n_pairs": 1000,
+      "n_independent_donors": 210,
+      "stage0_raw_fpr": 0.54,
+      "stage1_pc6_fpr": 0.213,
+      "stage2_pc14_fpr": 0.155,
+      "stage3_perm_null_fpr": 0.051,
+      "firewall_pass": true
+    },
+    {
+      "layer": "Genetics_1000Pair_TransChr_Coloc_Null",
+      "n_pairs": 1000,
+      "pp_h4_ge_050_fpr": 0.0,
+      "vpvnp_bridge0_zero_fp_upper95": 0.00299,
+      "firewall_pass": true
+    },
+    {
+      "layer": "Molecular_1000Pair_ChEMBL_Decoy",
+      "n_pairs": 1000,
+      "n_unique_bioactivities_pool": 2572,
+      "decoy_null_fpr": 0.049,
+      "firewall_pass": true
+    }
+  ],
+  "quintuple_out_of_fold_cv": {
+    "loto_50track_cv": {
+      "scheme": "50_Track_LOTO_CV",
+      "n_studies": 500,
+      "n_folds": 50,
+      "auroc": 0.9256,
+      "brier": 0.10748
+    },
+    "lowo_5wave_cv": {
+      "scheme": "5_Wave_LOWO_CV",
+      "n_studies": 500,
+      "n_folds": 5,
+      "auroc": 0.9224,
+      "brier": 0.11021
+    },
+    "losdo_12superdomain_cv": {
+      "scheme": "12_SuperDomain_LOSDO_CV",
+      "n_studies": 500,
+      "n_folds": 12,
+      "auroc": 0.9223,
+      "brier": 0.11069
+    },
+    "disjoint_cohort_13vs12_split_atlas_cv": {
+      "scheme": "Disjoint_Cohort_13vs12_SplitAtlas_CV",
+      "n_studies": 500,
+      "n_folds": 2,
+      "auroc": 0.6943,
+      "brier": 0.20919
+    },
+    "cross_modality_generalization_cv": {
+      "scheme": "Cross_Modality_Assay_to_ProteoformSafety_CV",
+      "n_studies": 500,
+      "n_folds": 5,
+      "auroc": 0.9312,
+      "brier": 0.10934
+    },
+    "mondrian_conformal_alpha010": {
+      "observed_coverage": 0.91,
+      "singleton_rate": 0.83,
+      "target_coverage": 0.9,
+      "pass": true
+    },
+    "selective_risk_curve": {
+      "full_error_rate": 0.154,
+      "aurc": 0.04247,
+      "aurc_gain_over_random": 0.11152,
+      "beats_random_rejection": true,
+      "cov_90pct_rel_risk_change": -23.52,
+      "cov_80pct_rel_risk_change": -44.81,
+      "cov_70pct_rel_risk_change": -57.33
+    },
+    "top12_chembl_cutoff_certificate": {
+      "top_12_targets": [
+        "GLP1R",
+        "HMGCR",
+        "AGTR1",
+        "FNTA",
+        "NAMPT",
+        "PPARG",
+        "ROCK1",
+        "MTOR",
+        "HDAC1",
+        "GSK3B",
+        "ESRRA",
+        "JAK2"
+      ],
+      "boundary_gap": 0.058,
+      "certified_stable": false
+    }
+  },
+  "knowledge_graph_19table": {
+    "sqlite_file": "rAging_ALL_R4_001_500_KnowledgeGraph.sqlite",
+    "n_core_tables": 19,
+    "tables": [
+      "chembl_expanded_targets",
+      "enter_bridges_20",
+      "enter_connections_749",
+      "enter_entities_891",
+      "enter_hypotheses_53",
+      "enter_insights_20",
+      "faers_geriatric_48drugs",
+      "geo_cohorts_25",
+      "geo_gene_meta_atlas",
+      "kis20_contradictions_160",
+      "pathway_gls_enrichment",
+      "pdb_25_crystal_structures",
+      "pent_firewall_5000pairs",
+      "pubchem_interval_pareto3",
+      "studies",
+      "studies_fts",
+      "subclaims_2000",
+      "subclaims_fts",
+      "uniprot_proteoform_atlas"
+    ],
+    "n_studies_indexed": 500,
+    "n_subclaims_indexed": 2000,
+    "studies_fts_hits": 156,
+    "subclaims_fts_hits": 1500
+  },
+  "live_public_datasets_sealed": 75,
+  "enter_genomics_packages_11_of_11": [
+    "cgr_enter",
+    "enter_core",
+    "enter_mr",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_twas",
+    "enter_prs",
+    "enter_cell",
+    "enter_spatial"
+  ],
+  "enter_mol_v0_9_0_subsystems_15_of_15": [
+    "chemistry",
+    "structure",
+    "physics",
+    "atomistic",
+    "therapeutics",
+    "calibration",
+    "benchmarks",
+    "identifiability",
+    "perturbation",
+    "transport",
+    "credibility",
+    "evidence",
+    "calculus",
+    "statistics",
+    "core"
+  ]
+}
