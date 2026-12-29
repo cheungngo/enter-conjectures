@@ -1,19 +1,25 @@
-# BRIDGE-017: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for JPH2
+# BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 9 suites (18 studies)
 
-- **Source Connection:** `CONN-00775` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.75` | **Priority Score:** `74.45`
+- **Source Connection:** `CONN-00013` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.64` | **Priority Score:** `73.75`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:JPH2 across 6 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:CCT3 across 9 suites.
 
 ## Supporting Studies
-- `ATLAS_V9` (UNKNOWN)
-- `CONN02v0` (CONN02)
-- `jGeroSci032` (jGeroSci)
-- `jnpjPONCO020` (jnpjPONCO)
-- `rAging055` (rAging)
-- `rBH036` (rBH)
+- `084DvS` (084D)
+- `084EvP` (084E)
+- `jBJCancer077` (jBJCancer)
+- `jBJCancer106` (jBJCancer)
+- `jGeroSci060` (jGeroSci)
+- `jnpjPONCO067` (jnpjPONCO)
+- `pttChiMed099` (pttChiMed)
+- `pttChiMed114` (pttChiMed)
+- `rAging107` (rAging)
+- `rAging212` (rAging)
+- `rAging239` (rAging)
+- `rNutr277` (rNutr)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

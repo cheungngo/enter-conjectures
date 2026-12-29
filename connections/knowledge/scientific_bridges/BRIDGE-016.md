@@ -1,18 +1,19 @@
-# BRIDGE-016: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP2A1
+# BRIDGE-016: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for JPH2
 
-- **Source Connection:** `CONN-00764` (`LINK-25`)
+- **Source Connection:** `CONN-00802` (`LINK-25`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.75` | **Priority Score:** `74.45`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ATP2A1 across 5 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:JPH2 across 6 suites.
 
 ## Supporting Studies
 - `ATLAS_V9` (UNKNOWN)
-- `CONN15vA` (CONN15)
+- `CONN02v0` (CONN02)
 - `jGeroSci032` (jGeroSci)
-- `jnpjPONCO008` (jnpjPONCO)
+- `jnpjPONCO020` (jnpjPONCO)
 - `rAging055` (rAging)
+- `rBH036` (rBH)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

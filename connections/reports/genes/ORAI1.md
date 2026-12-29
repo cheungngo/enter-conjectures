@@ -1,7 +1,7 @@
 # GENE Dossier: ORAI1
 
 - **Canonical ID:** `GENE:ORAI1`
-- **Studies:** 102 | **Suites:** 31
+- **Studies:** 113 | **Suites:** 32
 
 ## Linked Atomic Claims
 - `CLM-ASD043-000` (`ASD043` / `ASD`): REPORTS_PRIMARY_FINDING `{'summary': 'Store-Operated Calcium Entry (`STIM1`/`STIM2`/`ORAI1`/`2`/`3`) Developmental Stoichiometry (Wave 2, Excitotoxicity, ER–$\\text{Ca}^{2+}$, ERAD & Synaptic Proteostasis; p=7.29e-12, q_BH500=2.70e-11; native enter-genomics R3)', 'title': 'Store-Operated Calcium Entry (`STIM1`/`STIM2`/`ORAI1`/`2`/`3`) Developmental Stoichiometry'}`

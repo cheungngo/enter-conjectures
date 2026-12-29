@@ -1,11 +1,11 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-20): Atlas v9 target ATP2A1 (tier UNKNOWN) triangulated across 5 studies
+# BRIDGE-015: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP2A1
 
-- **Source Connection:** `CONN-00740` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.75` | **Priority Score:** `75.05`
+- **Source Connection:** `CONN-00791` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.75` | **Priority Score:** `74.45`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ATP2A1 across 5 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ATP2A1 across 5 suites.
 
 ## Supporting Studies
 - `ATLAS_V9` (UNKNOWN)

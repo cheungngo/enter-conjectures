@@ -1,5 +1,5 @@
 # Pathway Context Pack: CALCIUM_HANDLING (`PATHWAY:CALCIUM_HANDLING`)
-- Studies: 13 | Suites: 11
+- Studies: 14 | Suites: 12
 
 ## Claims
 - `CLM-083FvA-000` (083FvA/083F): REPORTS_PRIMARY_FINDING `{'summary': 'SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance Training — Live 083F v2.0 empirical execution (4 datasets, 1 bot_MISS witnesses)', 'title': 'SRL Isoform Usage (ENST00000399609/537996/572111), Calcium Handling (M11), Aging & Resistance Training'}`
@@ -26,4 +26,4 @@
 - `CLM-CONN07AvD-001` (CONN07AvD/CONN07A): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN07AvD', 'summary': 'Controlling for mitotic proliferation attenuates ORAI1-ODC1 in VSMCs from r=0.237 to r_adj=-0.049 (p=0.852); only 1 calcium-polyamine pair survives within-lineage mitotic control.'}`
 - `CLM-jnpjPONCO020-000` (jnpjPONCO020/jnpjPONCO): REPORTS_PRIMARY_FINDING `{'summary': 'SRL (Sarcalumenin) Calcium-Handling Coupling (SRL-ATP2A2-JPH2) Across Pan-Cancer — SRL-ATP2A2 (n=7828): r_raw=-0.4172 -> r_part=-0.215 (p=1.49e-82, CR2 beta=-0.0909, atten=0.4846).', 'title': 'SRL (Sarcalumenin) Calcium-Handling Coupling (SRL-ATP2A2-JPH2) Across Pan-Cancer'}`
 - `CLM-jnpjPONCO020-001` (jnpjPONCO020/jnpjPONCO): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jnpjPONCO020', 'summary': 'SRL (Sarcalumenin) Calcium-Handling Coupling (SRL-ATP2A2-JPH2) Across Pan-Cancer — SRL-ATP2A2 (n=7828): r_raw=-0.4172 -> r_part=-0.215 (p=1.49e-82, CR2 beta=-0.0909, atten=0.4846).'}`
-- `CLM-rHerbs015-000` (rHerbs015/rHerbs): REPORTS_PRIMARY_FINDING `{'summary': 'Lavender (Linalool) GRIN2B/CACNA1C Calcium-Handling & Anxiety Genetic Triangulation — p=0.003, BH q=0.009091, bot_MISS=0', 'title': 'Lavender (Linalool) GRIN2B/CACNA1C Calcium-Handling & Anxiety Genetic Triangulation'}`
+- `CLM-pttChiMed118-000` (pttChiMed118/pttChiMed): REPORTS_PRIMARY_FINDING `{'summary': 'ATP2A2 (SERCA2) Myocardial Calcium Handling in Failing Ventricle (GSE1145) (W2/T12; 48 active GEO cohorts n=5,213 + 90-compound enter-mol v0.9.0 + 45 structures + 26 FAERS comparators R2)', 'title': 'ATP2A2 (SERCA2) Myocardial Calcium Handling in Failing Ventricle (GSE1145)'}`

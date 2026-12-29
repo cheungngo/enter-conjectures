@@ -20,25 +20,25 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_v151_package_and_grader_counts() -> None:
-    _check(enter_conjectures.__version__ == "151.0.0", f"Expected 151.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.135.0", f"Expected 2.135.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.135.0", f"Expected grader 2.135.0, got {enter_conjectures_grader.__version__}")
-    _check(len(enter_conjectures.__suites__) == 152, f"Expected 152 suites, got {len(enter_conjectures.__suites__)}")
+    _check(enter_conjectures.__version__ == "152.0.0", f"Expected 151.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.136.0", f"Expected 2.135.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.136.0", f"Expected grader 2.135.0, got {enter_conjectures_grader.__version__}")
+    _check(len(enter_conjectures.__suites__) == 153, f"Expected 153 suites, got {len(enter_conjectures.__suites__)}")
     _check("rAging" in enter_conjectures.__suites__, "rAging missing from __suites__")
 
-    sg = json.loads((REPO / "results/grader/study_grades_9062.json").read_text(encoding="utf-8"))
-    fg = json.loads((REPO / "results/grader/finding_grades_all_9062_studies.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO / "results/grader/study_grades_9562.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO / "results/grader/finding_grades_all_9562_studies.json").read_text(encoding="utf-8"))
     dr = json.loads((REPO / "results/grader/legacy_drift_audit.json").read_text(encoding="utf-8"))
-    _check(len(sg["studies"]) == 9062, f"Expected 9062 graded studies, got {len(sg['studies'])}")
-    _check(len(fg["findings"]) == 9062, f"Expected 9062 graded findings, got {len(fg['findings'])}")
+    _check(len(sg["studies"]) == 9562, f"Expected 9562 graded studies, got {len(sg['studies'])}")
+    _check(len(fg["findings"]) == 9562, f"Expected 9562 graded findings, got {len(fg['findings'])}")
     dr_list = dr["issues"] if isinstance(dr, dict) else dr
-    _check(len(dr_list) == 145, f"Expected 145 drift issues, got {len(dr_list)}")
+    _check(len(dr_list) == 146, f"Expected 146 drift issues, got {len(dr_list)}")
     _check(any(d.get("issue_id") == "DRIFT-145" for d in dr_list), "DRIFT-145 missing from drift audit")
 
 
 def test_raging_decoupled_grading_and_tiers() -> None:
-    fg = json.loads((REPO / "results/grader/finding_grades_all_9062_studies.json").read_text(encoding="utf-8"))
-    sg = json.loads((REPO / "results/grader/study_grades_9062.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO / "results/grader/finding_grades_all_9562_studies.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO / "results/grader/study_grades_9562.json").read_text(encoding="utf-8"))
     ra_s = [s for s in sg["studies"] if s["suite"] == "rAging"]
     ra_f = [f for f in fg["findings"] if f["suite"] == "rAging"]
 
@@ -117,15 +117,15 @@ def test_v151_enter_connections_and_readme_convergence() -> None:
     kis = json.loads((REPO / "connections/knowledge/kis_validation_report.json").read_text(encoding="utf-8"))
     _check(kis.get("passed_rules") == 30 and kis.get("all_passed") is True, f"KIS validation failed: {kis}")
     prov = json.loads((REPO / "connections/knowledge/provenance/source_manifest.json").read_text(encoding="utf-8"))
-    _check(prov.get("source_release") == "v151.0.0", f"Expected v151.0.0, got {prov.get('source_release')}")
+    _check(prov.get("source_release") == "v152.0.0", f"Expected v151.0.0, got {prov.get('source_release')}")
     _check(len(prov.get("discrepancies", [])) == 3, f"Expected 3 upstream discrepancies, got {len(prov.get('discrepancies', []))}")
     readme = (REPO / "README.md").read_text(encoding="utf-8")
     for anchor in (
-        "version: 151.0.0",
-        "total_studies: 9062",
-        "total_suites: 152",
-        "s1_gold_studies: 8888",
-        "tier_a_plus_findings: 5472",
+        "version: 152.0.0",
+        "total_studies: 9562",
+        "total_suites: 153",
+        "s1_gold_studies: 9388",
+        "tier_a_plus_findings: 5670",
         "## Suite `rAging`",
         "DRIFT-145",
     ):

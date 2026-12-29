@@ -23,10 +23,10 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_jnpjponco_repo_and_grader_versions() -> None:
-    _check(enter_conjectures.__version__ == "151.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.135.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.135.0", f"Expected grader 2.130.0, got {enter_conjectures_grader.__version__}")
-    _check(len(enter_conjectures.__suites__) == 152, f"Expected 152 suites, got {len(enter_conjectures.__suites__)}")
+    _check(enter_conjectures.__version__ == "152.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.136.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.136.0", f"Expected grader 2.130.0, got {enter_conjectures_grader.__version__}")
+    _check(len(enter_conjectures.__suites__) == 153, f"Expected 153 suites, got {len(enter_conjectures.__suites__)}")
     _check("jnpjPONCO" in enter_conjectures.__suites__, "jnpjPONCO missing from __suites__")
 
 
@@ -94,13 +94,13 @@ def test_jnpjponco_merkle_manifest_500_studies_and_kg() -> None:
 
 
 def test_jnpjponco_grader_and_drift135_decoupled_tiers() -> None:
-    sg = json.loads((REPO / "results" / "grader" / "study_grades_9062.json").read_text(encoding="utf-8"))["studies"]
-    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_9062_studies.json").read_text(encoding="utf-8"))["findings"]
+    sg = json.loads((REPO / "results" / "grader" / "study_grades_9562.json").read_text(encoding="utf-8"))["studies"]
+    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_9562_studies.json").read_text(encoding="utf-8"))["findings"]
     dr = json.loads((REPO / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))["issues"]
 
-    _check(len(sg) == 9062, f"Expected 9062 graded studies, got {len(sg)}")
-    _check(len(fg) == 9062, f"Expected 9062 graded findings, got {len(fg)}")
-    _check(len(dr) == 145, f"Expected 145 drift issues, got {len(dr)}")
+    _check(len(sg) == 9562, f"Expected 9562 graded studies, got {len(sg)}")
+    _check(len(fg) == 9562, f"Expected 9562 graded findings, got {len(fg)}")
+    _check(len(dr) == 146, f"Expected 146 drift issues, got {len(dr)}")
     _check(any(x["issue_id"] == "DRIFT-135" for x in dr), "DRIFT-135 missing from legacy_drift_audit.json")
 
     sp = [r for r in sg if r["suite"] == "jnpjPONCO"]
@@ -127,12 +127,12 @@ def test_jnpjponco_grader_and_drift135_decoupled_tiers() -> None:
 def test_jnpjponco_readme_and_connections_converged() -> None:
     readme = (REPO / "README.md").read_text(encoding="utf-8")
     for anchor in (
-        "version: 151.0.0",
-        "2.135.0",
-        "s1_gold_studies: 8888",
-        "total_studies: 9062",
-        "total_suites: 152",
-        "tier_a_plus_findings: 5472",
+        "version: 152.0.0",
+        "2.136.0",
+        "s1_gold_studies: 9388",
+        "total_studies: 9562",
+        "total_suites: 153",
+        "tier_a_plus_findings: 5670",
         "jnpjPONCO",
         "DRIFT-135",
     ):

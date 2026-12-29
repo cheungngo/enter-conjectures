@@ -9778,6 +9778,95 @@ def _extract_raging(repo: Path) -> List[StudyEvidenceInput]:
     return out
 
 
+def _extract_pttchimed(repo: Path) -> List[StudyEvidenceInput]:
+    """Extract all 500 Suite pttChiMed (pttChiMed_ALL_500_R2) Chinese Medicine Multi-Organ & enter-mol v0.9.0 studies (DRIFT-146, 500/500 S1_GOLD)."""
+    studies_dir = repo / "results" / "pttChiMed" / "studies"
+    if not studies_dir.is_dir():
+        return []
+    atlas_sids = {
+        "pttChiMed095", "pttChiMed096", "pttChiMed097", "pttChiMed099", "pttChiMed100",
+        "pttChiMed149", "pttChiMed150", "pttChiMed192", "pttChiMed199", "pttChiMed200",
+        "pttChiMed349", "pttChiMed350", "pttChiMed399", "pttChiMed400", "pttChiMed449",
+        "pttChiMed450", "pttChiMed500",
+    }
+    out: List[StudyEvidenceInput] = []
+    for idx in range(1, 501):
+        sid = f"pttChiMed{idx:03d}"
+        sf = studies_dir / f"{sid}.json"
+        if not sf.is_file():
+            continue
+        d = json.loads(sf.read_text(encoding="utf-8"))
+        title = str(d.get("title") or sid)[:140]
+        cert_tier = str(d.get("certified_finding_tier") or "A")
+        src_tier = str(d.get("source_finding_tier") or cert_tier)
+        wave = str(d.get("macro_wave") or "W1")
+        track = str(d.get("track") or "T01")
+        finding = (
+            f"{title} ({wave}/{track}; 48 active GEO cohorts n=5,213 + 90-compound enter-mol v0.9.0 + "
+            f"45 structures + 26 FAERS comparators R2)"
+        )[:260]
+        p_val = d.get("geo_cr2_p")
+        min_fdr = float(p_val) if isinstance(p_val, (int, float)) else None
+
+        if cert_tier == "D":
+            outcome_class = "REFUTED"
+            is_multi = True
+            explicit_refuted = True
+            raw_verdict = f"FALSIFIED_OR_QUARANTINED (pttChiMed_ALL_500_R2 DRIFT-146 firewall/quarantine empirical falsification, Tier D, {wave})"
+        elif cert_tier == "B":
+            outcome_class = "CONTEXT_DEPENDENT"
+            is_multi = True
+            explicit_refuted = False
+            raw_verdict = f"CONTEXT_DEPENDENT (pttChiMed_ALL_500_R2 organ/cohort context-dependent finding, Tier B, {wave})"
+        elif cert_tier == "A":
+            outcome_class = "REPLICATED"
+            is_multi = False
+            explicit_refuted = False
+            raw_verdict = f"REPLICATED_SUPPORT (pttChiMed_ALL_500_R2 validated or CV/conformal/AST-guard/KG/capstone study decoupled to Tier A, {wave})"
+        else:
+            outcome_class = "POSITIVE"
+            is_multi = True
+            explicit_refuted = False
+            raw_verdict = f"PASS (pttChiMed_ALL_500_R2 48-cohort live GEO + 90-compound enter-mol v0.9.0 + 11/11 enter-genomics gate passed, Tier A+, {wave})"
+
+        tl = title.lower()
+        out.append(
+            StudyEvidenceInput(
+                study_id=sid,
+                suite="pttChiMed",
+                title=title,
+                source_file=f"results/pttChiMed/studies/{sid}.json",
+                raw_status="LIVE_COMPLETED",
+                outcome_class=outcome_class,
+                raw_verdict=raw_verdict,
+                legacy_study_grade=src_tier,
+                has_live_data=True,
+                has_bot_miss=False,
+                bot_miss_count=0,
+                donor_level_inference=True,
+                confounder_controlled=True,
+                has_negative_control_or_tost=True,
+                has_multiple_testing_control=True,
+                has_sha256_manifest=True,
+                n_cohorts_or_datasets=48,
+                min_fdr=min_fdr,
+                replicated_independently=True,
+                is_causal_genetics=(
+                    "gwas" in tl or "eqtl" in tl or "sqtl" in tl or "pqtl" in tl
+                    or "coloc" in tl or "twas" in tl or "qtl" in tl or "mr" in tl.split()
+                ),
+                is_multi_omic=is_multi,
+                is_synthesis_or_atlas=(sid in atlas_sids),
+                is_cross_species_or_ancestry=("ancestry" in tl or "cross-species" in tl or "cross-organ" in tl or "multi-organ" in tl or "eas" in tl.split()),
+                explicit_missing_modality_only=False,
+                explicit_refuted_or_null=explicit_refuted,
+                explicit_underpowered_or_unresolved=False,
+                finding_headline=finding,
+            )
+        )
+    return out
+
+
 def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     """Extract normalized StudyEvidenceInput records for all 371 studies across 17 suites."""
     repo = Path(repo_path)
@@ -9974,6 +10063,7 @@ def extract_all_studies(repo_path: Path) -> List[StudyEvidenceInput]:
     records.extend(_extract_rtcm(repo))
     records.extend(_extract_jgerosci(repo))
     records.extend(_extract_raging(repo))
+    records.extend(_extract_pttchimed(repo))
     return records
 
 

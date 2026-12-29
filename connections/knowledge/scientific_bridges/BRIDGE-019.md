@@ -1,11 +1,11 @@
-# BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 13 suites (43 studies)
+# BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 14 suites (50 studies)
 
 - **Source Connection:** `CONN-00004` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.6` | **Priority Score:** `78.25`
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.54` | **Priority Score:** `78.25`
 - **Flags:** `HUB_PENALIZED`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ATP5F1A across 13 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ATP5F1A across 14 suites.
 
 ## Supporting Studies
 - `ATLAS_V9` (UNKNOWN)

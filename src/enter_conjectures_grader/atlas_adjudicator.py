@@ -3327,6 +3327,27 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "pttChiMed" / "pttChiMed_ALL_500_R2_master_summary.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-146",
+                category="NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+                affected_entity="Suite pttChiMed (pttChiMed001..pttChiMed500)",
+                source_artifact="results/pttChiMed/pttChiMed_ALL_500_R2_master_summary.json",
+                reported_value="pttChiMed_ALL_500_R2 (v2.0.0): 500 Chinese Medicine Multi-Organ & enter-mol v0.9.0 studies (2,000 sub-claims, 215 A+ / 175 A / 26 B / 84 D, 0 bare asserts, 0 /tmp/ leaks).",
+                verified_value=(
+                    "Suite pttChiMed (pttChiMed001..pttChiMed500, +500 studies, 9,562-study 153-suite 9,500+ Study Milestone) "
+                    "hardened and integrated: added 0-assert src/suite_pttchimed/ verifier & -O-safe test suite (KIS-26), "
+                    "harmonized 500 strict RFC-8259 per-study JSONs and quad-alias Merkle-sealed 515 files, generated 500 "
+                    "ENTER-KIS-CLAIM/2.0 claims, and decoupled 17 CV/conformal/AST-guard/dual-mode/KG/Merkle/capstone studies "
+                    "(pttChiMed095, 096, 097, 099, 100, 149, 150, 192, 199, 200, 349, 350, 399, 400, 449, 450, 500) from Tier A+ "
+                    "to Tier A (plus 1 COMPOSITION_CONFOUNDED rubric adjustment on pttChiMed408 A -> B, live certified 198 A+ / 191 A / 27 B / 84 D) while preserving all 84 honest Tier D falsifications (16.8%) and 500/500 S1_GOLD rigor."
+                ),
+                severity="MODERATE",
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-146 pttChiMed_ALL_500_R2 integration applied in enter-conjectures-grader v2.136.0.",
+            )
+        )
+
     return issues
 
 

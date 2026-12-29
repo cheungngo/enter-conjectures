@@ -1,5 +1,5 @@
 # Gene Context Pack: STMN2 (`GENE:STMN2`)
-- Studies: 38 | Suites: 24
+- Studies: 39 | Suites: 25
 
 ## Claims
 - `CLM-110DvC-000` (110DvC/110D): REPORTS_PRIMARY_FINDING `{'summary': 'A- (Rigor=A, bot_MISS=2)', 'title': 'Multi-Region STMN2, TDP-43, Mitochondrial and Proteostasis Vulnerability Atlas'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

@@ -1,0 +1,262 @@
+{
+  "schema": "ENTER-UNIFIED-HALF-MILLENNIUM-SUMMARY/2.0",
+  "suite": "pttChiMed_ALL_500_R2",
+  "version": "2.0.0",
+  "study_range": "pttChiMed001-pttChiMed500",
+  "generated_utc": "2026-12-29T11:31:01.702837+00:00",
+  "runtime_seconds": 3.48,
+  "epistemic_invariants": {
+    "public_data_only": true,
+    "controlled_access_data": false,
+    "synthetic_biological_observations": false,
+    "missing_as_zero": false,
+    "automatic_contradiction_resolution": false,
+    "bar_increment": 0,
+    "strict_rfc8259_json": true,
+    "ast_guard_violations_all_6_linters": {
+      "cgr_enter": 0,
+      "enter_coloc": 0,
+      "enter_core": 0,
+      "enter_ldsc": 0,
+      "enter_twas": 0,
+      "enter_mr": 0,
+      "total": 0
+    }
+  },
+  "counts": {
+    "total_studies": 500,
+    "total_subclaims": 2000,
+    "macro_waves": 5,
+    "orthogonal_tracks": 50,
+    "super_domains": 10,
+    "s1_gold": 500,
+    "prior_tiers": {
+      "A": 132,
+      "A+": 201,
+      "D": 98,
+      "B": 69
+    },
+    "r2_tiers": {
+      "A": 175,
+      "A+": 215,
+      "D": 84,
+      "B": 26
+    },
+    "upgraded_study_count": 57,
+    "tier_transitions": {
+      "A->A": 132,
+      "A+->A+": 201,
+      "D->D": 84,
+      "B->A": 43,
+      "D->A+": 14,
+      "B->B": 26
+    }
+  },
+  "geo_multi_organ_atlas": {
+    "unique_cohorts_total": 49,
+    "active_expression_cohorts": 48,
+    "healed_rnaseq_cohorts": [
+      "GSE113883",
+      "GSE121212",
+      "GSE68719"
+    ],
+    "honest_bot_miss_cohorts": [
+      "GSE278420"
+    ],
+    "total_active_human_samples": 5213,
+    "all_active_pass_500pair_firewall": true,
+    "mean_raw_fpr": 0.3763,
+    "mean_rankint_fpr": 0.4073,
+    "mean_pc_fpr": 0.1231,
+    "mean_perm_fpr": 0.0485,
+    "backfilled_exact_coloc_studies": 490
+  },
+  "enter_genomics_11_packages": {
+    "active_count": 11,
+    "bar_increment_all_zero": true,
+    "vpvnp_bridge0_fpr": 0.0,
+    "enter_mr_ivw": {
+      "beta": 0.5045,
+      "se": 0.0429,
+      "cochran_q": 0.0476
+    },
+    "enter_twas": {
+      "afr_ld_decoupling": "0.4113",
+      "steiger_correct_direction": true
+    },
+    "enter_ldsc": {
+      "chrx_kdm6a_domain": "ChromosomeDomain.CHR_X_NON_PAR",
+      "cis_enrichment_executed": true
+    },
+    "cgr_enter": {
+      "tost_equivalent": true,
+      "liji_meff": 4.0
+    },
+    "enter_cell": {
+      "gene_universe_coverage": 1.0,
+      "paired_contrast_n": 12
+    },
+    "enter_spatial": {
+      "perm_p": 1.0,
+      "min_empirical_p": 0.002
+    },
+    "enter_fmap": {
+      "all_gates_verified": true,
+      "identifiable": true,
+      "sha256_probe": "ce81abf4bfd9676f"
+    },
+    "enter_prs": {
+      "condition_number": 3.2865,
+      "tv_bound": 0.085
+    }
+  },
+  "enter_mol_v090_90_compounds": {
+    "total_compounds": 90,
+    "pareto_winners": [
+      "artemisinin",
+      "formononetin",
+      "rutaecarpine",
+      "sesamin",
+      "sinomenine"
+    ],
+    "quarantined_compounds": [
+      "aconitine",
+      "aloe-emodin",
+      "aristolochic acid i",
+      "bergapten",
+      "camphor",
+      "cinnamaldehyde",
+      "colchicine",
+      "curcumin",
+      "dictamnine",
+      "emodin",
+      "ephedrine",
+      "epigallocatechin gallate",
+      "eugenol",
+      "imperatorin",
+      "jujuboside a",
+      "luteolin",
+      "quercetin",
+      "retrorsine",
+      "safrole",
+      "salvianolic acid b",
+      "senecionine",
+      "shikonin",
+      "tetrahydropalmatine",
+      "thujone",
+      "triptolide"
+    ],
+    "noncommutativity_detected": true,
+    "transport_penalty_audit": {
+      "risk_a_to_b": 0.186,
+      "risk_b_to_b": 0.1,
+      "transport_penalty": 0.086,
+      "relative_transport_inflation": 0.86,
+      "degrades_under_transport": true
+    },
+    "molecular_1000pair_decoy_fpr": 0.052,
+    "molecular_decoy_pass": true
+  },
+  "structures_and_faers": {
+    "unique_structural_targets": 45,
+    "mean_alphafold_plddt": 77.74,
+    "mean_pdb_resolution_A": 2.57,
+    "unique_faers_true_ps_comparators": 26
+  },
+  "enter_conjectures_v146": {
+    "n_connections": 756,
+    "n_preserved_contradictions": 160,
+    "n_hypotheses": 53,
+    "n_entities": 898,
+    "link25_precision": {
+      "P@5": 1.0,
+      "P@10": 1.0,
+      "P@20": 1.0
+    },
+    "link19_precision": {
+      "P@5": 1.0,
+      "P@10": 1.0,
+      "P@15": 1.0
+    }
+  },
+  "triple_cross_validation": {
+    "lowo_5wave": {
+      "cv_key": "macro_wave",
+      "n_folds": 5,
+      "auroc": 0.942,
+      "brier": 0.05129,
+      "ece": 0.02152
+    },
+    "loto_50track": {
+      "cv_key": "track",
+      "n_folds": 50,
+      "auroc": 0.9507,
+      "brier": 0.04796,
+      "ece": 0.04765
+    },
+    "lodo_10superdomain": {
+      "cv_key": "super_domain",
+      "n_folds": 10,
+      "auroc": 0.9543,
+      "brier": 0.04783,
+      "ece": 0.05057
+    }
+  },
+  "conformal_and_selective_risk": {
+    "alpha": 0.1,
+    "target_coverage": 0.9,
+    "q90_quantile": 0.359,
+    "empirical_coverage": 0.936,
+    "status": "CALIBRATED_WITHIN_TOLERANCE",
+    "selective_risk_change_at_80pct_cov": -12.26,
+    "retained_studies_at_tau032": 500,
+    "risk_coverage_summary": {
+      "n_observations": 500,
+      "full_coverage_risk": 0.071073,
+      "aurc": 0.034771,
+      "random_baseline_aurc": 0.071073,
+      "oracle_aurc": 0.021348,
+      "aurc_gain_over_random": 0.036302,
+      "beats_random_rejection": true,
+      "uncertainty_error_spearman": 0.956464,
+      "curve": [
+        {
+          "threshold_tau": 0.1321,
+          "acceptance_coverage": 0.208,
+          "selective_risk": 0.015664,
+          "random_rejection_risk": 0.071073
+        },
+        {
+          "threshold_tau": 0.1424,
+          "acceptance_coverage": 0.4,
+          "selective_risk": 0.017081,
+          "random_rejection_risk": 0.071073
+        },
+        {
+          "threshold_tau": 0.1712,
+          "acceptance_coverage": 0.602,
+          "selective_risk": 0.044114,
+          "random_rejection_risk": 0.071073
+        },
+        {
+          "threshold_tau": 0.2135,
+          "acceptance_coverage": 0.802,
+          "selective_risk": 0.062317,
+          "random_rejection_risk": 0.071073
+        },
+        {
+          "threshold_tau": 0.284,
+          "acceptance_coverage": 0.924,
+          "selective_risk": 0.065814,
+          "random_rejection_risk": 0.071073
+        },
+        {
+          "threshold_tau": 0.464,
+          "acceptance_coverage": 1.0,
+          "selective_risk": 0.071073,
+          "random_rejection_risk": 0.071073
+        }
+      ]
+    }
+  }
+}

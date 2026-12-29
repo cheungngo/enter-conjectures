@@ -1,11 +1,11 @@
-# BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 10 suites (33 studies)
+# BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 11 suites (42 studies)
 
 - **Source Connection:** `CONN-00039` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.64` | **Priority Score:** `73.75`
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.57` | **Priority Score:** `73.75`
 - **Flags:** `HUB_PENALIZED`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:MAPK3 across 10 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:MAPK3 across 11 suites.
 
 ## Supporting Studies
 - `011EvBC` (011E)
