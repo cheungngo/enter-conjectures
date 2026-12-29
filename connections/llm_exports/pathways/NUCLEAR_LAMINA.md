@@ -1,5 +1,5 @@
 # Pathway Context Pack: NUCLEAR_LAMINA (`PATHWAY:NUCLEAR_LAMINA`)
-- Studies: 37 | Suites: 21
+- Studies: 47 | Suites: 22
 
 ## Claims
 - `CLM-083HvI-000` (083HvI/083H): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability — COMPLETED_EMPIRICAL', 'title': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability'}`

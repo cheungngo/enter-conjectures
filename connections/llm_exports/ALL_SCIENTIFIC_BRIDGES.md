@@ -96,26 +96,26 @@
 - Studies (6): ATLAS_V9, CONN02v0, jGeroSci032, jnpjPONCO020, rAging055, rBH036
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 9 suites (18 studies)
+## BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 10 suites (24 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `73.75` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:CCT3 across 9 suites.
-- Studies (18): 084DvS, 084EvP, jBJCancer077, jBJCancer106, jGeroSci060, jnpjPONCO067, pttChiMed099, pttChiMed114, rAging107, rAging212
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:CCT3 across 10 suites.
+- Studies (20): 084DvS, 084EvP, jBJCancer077, jBJCancer106, jGeroSci060, jnpjPONCO067, pttChiMed099, pttChiMed114, rAging107, rAging212
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 11 suites (42 studies)
+## BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 12 suites (61 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `73.75` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:MAPK3 across 11 suites.
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:MAPK3 across 12 suites.
 - Studies (20): 011EvBC, 086SvC, ASD008, ASD244, ASD294, ASD400, ASD437, ASD485, CONN07AvP, jGeroSci091
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 14 suites (50 studies)
+## BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 7 suites (32 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ATP5F1A across 14 suites.
-- Studies (20): ATLAS_V9, CONN02Cv0, CONN04Cv0, EMOL09vL, jGeroSci051, jMolPSY016, jTranslPSY012, jnpjAging022, jnpjPONCO008, jnpjPONCO076
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:EPHX2 across 7 suites.
+- Studies (20): 104DvP, jGeroSci003, jGeroSci154, jMolPSY097, jMolPSY198, jnpjSCHZ096, jnpjSCHZ179, rBH042, rTCM221, rTCM265
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-020: Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 10 suites (27 studies)
+## BRIDGE-020: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 15 suites (65 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SYN1 across 10 suites.
-- Studies (20): 104AvA, ASD439, jGeroSci005, jMolPSY036, jMolPSY307, jTranslPSY160, jnpjAging032, pttChiMed006, pttChiMed105, pttChiMed125
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ATP5F1A across 15 suites.
+- Studies (20): ATLAS_V9, CONN02Cv0, CONN04Cv0, EMOL09vL, jGeroSci051, jMolPSY016, jTranslPSY012, jnpjAging022, jnpjPONCO008, jnpjPONCO076
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant

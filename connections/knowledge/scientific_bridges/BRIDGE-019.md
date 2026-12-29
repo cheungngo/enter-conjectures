@@ -1,25 +1,25 @@
-# BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 14 suites (50 studies)
+# BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 7 suites (32 studies)
 
-- **Source Connection:** `CONN-00004` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.54` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00018` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.6` | **Priority Score:** `78.25`
 - **Flags:** `HUB_PENALIZED`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ATP5F1A across 14 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:EPHX2 across 7 suites.
 
 ## Supporting Studies
-- `ATLAS_V9` (UNKNOWN)
-- `CONN02Cv0` (CONN02C)
-- `CONN04Cv0` (CONN04C)
-- `EMOL09vL` (EMOL09)
-- `jGeroSci051` (jGeroSci)
-- `jMolPSY016` (jMolPSY)
-- `jTranslPSY012` (jTranslPSY)
-- `jnpjAging022` (jnpjAging)
-- `jnpjPONCO008` (jnpjPONCO)
-- `jnpjPONCO076` (jnpjPONCO)
-- `jnpjSCHZ032` (jnpjSCHZ)
-- `jnpjSCHZ266` (jnpjSCHZ)
+- `104DvP` (104D)
+- `jGeroSci003` (jGeroSci)
+- `jGeroSci154` (jGeroSci)
+- `jMolPSY097` (jMolPSY)
+- `jMolPSY198` (jMolPSY)
+- `jnpjSCHZ096` (jnpjSCHZ)
+- `jnpjSCHZ179` (jnpjSCHZ)
+- `rBH042` (rBH)
+- `rTCM221` (rTCM)
+- `rTCM265` (rTCM)
+- `rTCM329` (rTCM)
+- `rTCM344` (rTCM)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

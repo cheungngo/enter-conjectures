@@ -1,6 +1,6 @@
 # BRIDGE-016: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for JPH2
 
-- **Source Connection:** `CONN-00802` (`LINK-25`)
+- **Source Connection:** `CONN-00805` (`LINK-25`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.75` | **Priority Score:** `74.45`
 - **Flags:** `NONE`
 

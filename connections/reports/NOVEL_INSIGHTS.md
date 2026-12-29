@@ -24,18 +24,18 @@
 - Tier: `K1_ESTABLISHED` | Priority: `74.45`
 - Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:JPH2 across 6 suites.
 
-## BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 9 suites (18 studies)
+## BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 10 suites (24 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `73.75`
-- Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:CCT3 across 9 suites.
+- Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:CCT3 across 10 suites.
 
-## BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 11 suites (42 studies)
+## BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 12 suites (61 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `73.75`
-- Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:MAPK3 across 11 suites.
+- Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:MAPK3 across 12 suites.
 
-## BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 14 suites (50 studies)
+## BRIDGE-019: Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 7 suites (32 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `78.25`
-- Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ATP5F1A across 14 suites.
+- Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:EPHX2 across 7 suites.
 
-## BRIDGE-020: Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 10 suites (27 studies)
+## BRIDGE-020: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 15 suites (65 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `78.25`
-- Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SYN1 across 10 suites.
+- Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ATP5F1A across 15 suites.

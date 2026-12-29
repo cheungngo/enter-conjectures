@@ -22,10 +22,10 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_emol10_repo_and_grader_versions() -> None:
-    _check(enter_conjectures.__version__ == "152.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.136.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.136.0", f"Expected grader 2.130.0, got {enter_conjectures_grader.__version__}")
-    _check(len(enter_conjectures.__suites__) == 153, f"Expected 132 suites, got {len(enter_conjectures.__suites__)}")
+    _check(enter_conjectures.__version__ == "153.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.137.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.137.0", f"Expected grader 2.130.0, got {enter_conjectures_grader.__version__}")
+    _check(len(enter_conjectures.__suites__) == 154, f"Expected 132 suites, got {len(enter_conjectures.__suites__)}")
     _check("EMOL10" in enter_conjectures.__suites__, "EMOL10 missing from __suites__")
 
 
@@ -79,17 +79,17 @@ def test_emol10_merkle_manifest_and_27_studies() -> None:
 
 
 def test_emol10_grader_and_drift128_decoupled_tiers() -> None:
-    sg_raw = json.loads((REPO / "results" / "grader" / "study_grades_9562.json").read_text(encoding="utf-8"))
-    fg_raw = json.loads((REPO / "results" / "grader" / "finding_grades_all_9562_studies.json").read_text(encoding="utf-8"))
+    sg_raw = json.loads((REPO / "results" / "grader" / "study_grades_10062.json").read_text(encoding="utf-8"))
+    fg_raw = json.loads((REPO / "results" / "grader" / "finding_grades_all_10062_studies.json").read_text(encoding="utf-8"))
     dr_raw = json.loads((REPO / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))
 
     sg = sg_raw["studies"] if isinstance(sg_raw, dict) and "studies" in sg_raw else sg_raw
     fg = fg_raw["findings"] if isinstance(fg_raw, dict) and "findings" in fg_raw else fg_raw
     dr = dr_raw["issues"] if isinstance(dr_raw, dict) and "issues" in dr_raw else dr_raw
 
-    _check(len(sg) == 9562, f"Expected 9562 graded studies, got {len(sg)}")
-    _check(len(fg) == 9562, f"Expected 9562 graded findings, got {len(fg)}")
-    _check(len(dr) == 146, f"Expected 128 drift issues, got {len(dr)}")
+    _check(len(sg) == 10062, f"Expected 10062 graded studies, got {len(sg)}")
+    _check(len(fg) == 10062, f"Expected 10062 graded findings, got {len(fg)}")
+    _check(len(dr) == 147, f"Expected 128 drift issues, got {len(dr)}")
     _check(any(x["issue_id"] == "DRIFT-128" for x in dr), "DRIFT-128 missing from legacy_drift_audit.json")
 
     e10_s = [r for r in sg if r["suite"] == "EMOL10"]
@@ -101,5 +101,5 @@ def test_emol10_grader_and_drift128_decoupled_tiers() -> None:
 
 def test_emol10_readme_anchors() -> None:
     readme = (REPO / "README.md").read_text(encoding="utf-8")
-    for anchor in ["version: 152.0.0", "total_studies: 9562", "total_suites: 153", "## Suite `EMOL10`"]:
+    for anchor in ["version: 153.0.0", "total_studies: 10062", "total_suites: 154", "## Suite `EMOL10`"]:
         _check(anchor in readme, f"README missing anchor: {anchor}")

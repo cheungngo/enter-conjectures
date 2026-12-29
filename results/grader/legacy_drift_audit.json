@@ -1,5 +1,5 @@
 {
-  "grader_version": "2.136.0",
+  "grader_version": "2.137.0",
   "governance": {
     "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": true,
@@ -11,13 +11,13 @@
     "TWO_AXIS_DECOUPLING": true,
     "TARGET_EC2026_RELEASE": "v19.0.0"
   },
-  "generated_utc": "2026-12-29T13:18:48Z",
-  "n_studies": 9562,
+  "generated_utc": "2026-12-29T13:46:52Z",
+  "n_studies": 10062,
   "n_new_v11_v16_studies": 1482,
-  "n_findings": 9562,
+  "n_findings": 10062,
   "n_conjecture_hypotheses": 342,
   "n_atlas_targets": 29,
-  "n_legacy_drift_issues": 146,
+  "n_legacy_drift_issues": 147,
   "issues": [
     {
       "issue_id": "DRIFT-01",
@@ -1478,6 +1478,16 @@
       "verified_value": "Suite pttChiMed (pttChiMed001..pttChiMed500, +500 studies, 9,562-study 153-suite 9,500+ Study Milestone) hardened and integrated: added 0-assert src/suite_pttchimed/ verifier & -O-safe test suite (KIS-26), harmonized 500 strict RFC-8259 per-study JSONs and quad-alias Merkle-sealed 515 files, generated 500 ENTER-KIS-CLAIM/2.0 claims, and decoupled 17 CV/conformal/AST-guard/dual-mode/KG/Merkle/capstone studies (pttChiMed095, 096, 097, 099, 100, 149, 150, 192, 199, 200, 349, 350, 399, 400, 449, 450, 500) from Tier A+ to Tier A (plus 1 COMPOSITION_CONFOUNDED rubric adjustment on pttChiMed408 A -> B, live certified 198 A+ / 191 A / 27 B / 84 D) while preserving all 84 honest Tier D falsifications (16.8%) and 500/500 S1_GOLD rigor.",
       "severity": "MODERATE",
       "resolution_in_grader": "ENTER-SIS 4.4 decoupled grading & DRIFT-146 pttChiMed_ALL_500_R2 integration applied in enter-conjectures-grader v2.136.0."
+    },
+    {
+      "issue_id": "DRIFT-147",
+      "category": "NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+      "affected_entity": "Suite SymMap (symmap001..symmap500)",
+      "source_artifact": "results/SymMap/symmap_all500_r2_summary.json",
+      "reported_value": "SymMap_ALL_500_R2 (v2.0.0): 500 Symptom-Herb-Gene Multi-Omic & 10-Gate enter-mol v0.9.0 studies (1,500 sub-claims, 414 A+ / 24 A / 62 D, 0 bare asserts, 0 /tmp/ leaks) with 10 /dev/shm/ path leaks.",
+      "verified_value": "Suite SymMap (symmap001..symmap500, +500 studies, 10,062-study 154-suite 10,000+ Study Decamillennium Milestone) hardened and integrated: scrubbed 10 /dev/shm/ path leaks, added 0-assert src/suite_symmap/ verifier & -O-safe test suite (KIS-26), split & harmonized 500 strict RFC-8259 per-study JSONs and quad-alias Merkle-sealed 512 files, generated 500 ENTER-KIS-CLAIM/2.0 claims, and decoupled 11 CV/BB2014/firewall/TRACE-2.0/SQLite-KG/Merkle/capstone studies (symmap100, 200, 300, 400, 491, 492, 493, 494, 496, 497, 500) from Tier A+ to Tier A (403 A+ / 35 A / 62 D) while preserving all 62 honest Tier D falsifications (12.4%) and 500/500 S1_GOLD rigor.",
+      "severity": "MODERATE",
+      "resolution_in_grader": "ENTER-SIS 4.4 decoupled grading & DRIFT-147 SymMap_ALL_500_R2 integration applied in enter-conjectures-grader v2.137.0."
     }
   ]
 }

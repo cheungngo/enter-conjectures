@@ -1,6 +1,6 @@
 # BRIDGE-015: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP2A1
 
-- **Source Connection:** `CONN-00791` (`LINK-25`)
+- **Source Connection:** `CONN-00794` (`LINK-25`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.75` | **Priority Score:** `74.45`
 - **Flags:** `NONE`
 

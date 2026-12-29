@@ -3348,6 +3348,27 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "SymMap" / "symmap_all500_r2_summary.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-147",
+                category="NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+                affected_entity="Suite SymMap (symmap001..symmap500)",
+                source_artifact="results/SymMap/symmap_all500_r2_summary.json",
+                reported_value="SymMap_ALL_500_R2 (v2.0.0): 500 Symptom-Herb-Gene Multi-Omic & 10-Gate enter-mol v0.9.0 studies (1,500 sub-claims, 414 A+ / 24 A / 62 D, 0 bare asserts, 0 /tmp/ leaks) with 10 /dev/shm/ path leaks.",
+                verified_value=(
+                    "Suite SymMap (symmap001..symmap500, +500 studies, 10,062-study 154-suite 10,000+ Study Decamillennium Milestone) "
+                    "hardened and integrated: scrubbed 10 /dev/shm/ path leaks, added 0-assert src/suite_symmap/ verifier & "
+                    "-O-safe test suite (KIS-26), split & harmonized 500 strict RFC-8259 per-study JSONs and quad-alias Merkle-sealed "
+                    "512 files, generated 500 ENTER-KIS-CLAIM/2.0 claims, and decoupled 11 CV/BB2014/firewall/TRACE-2.0/"
+                    "SQLite-KG/Merkle/capstone studies (symmap100, 200, 300, 400, 491, 492, 493, 494, 496, 497, 500) from Tier A+ "
+                    "to Tier A (403 A+ / 35 A / 62 D) while preserving all 62 honest Tier D falsifications (12.4%) and 500/500 S1_GOLD rigor."
+                ),
+                severity="MODERATE",
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-147 SymMap_ALL_500_R2 integration applied in enter-conjectures-grader v2.137.0.",
+            )
+        )
+
     return issues
 
 

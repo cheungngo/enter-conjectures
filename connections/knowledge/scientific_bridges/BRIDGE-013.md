@@ -1,6 +1,6 @@
 # BRIDGE-013: Data-Driven Bridge (LINK-20): Atlas v9 target JPH2 (tier UNKNOWN) triangulated across 6 studies
 
-- **Source Connection:** `CONN-00765` (`LINK-20`)
+- **Source Connection:** `CONN-00768` (`LINK-20`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.75` | **Priority Score:** `75.05`
 - **Flags:** `NONE`
 

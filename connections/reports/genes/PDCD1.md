@@ -1,7 +1,7 @@
 # GENE Dossier: PDCD1
 
 - **Canonical ID:** `GENE:PDCD1`
-- **Studies:** 97 | **Suites:** 27
+- **Studies:** 99 | **Suites:** 28
 
 ## Linked Atomic Claims
 - `CLM-108IvN-000` (`108IvN` / `108I`): REPORTS_PRIMARY_FINDING `{'summary': 'Lifespan & Centenarian Immune-Checkpoint DNAm Meta-Analysis (LAG3/PDCD1 ACAT + EpiDISH Staging) — LAG3_AND_PDCD1_CROSS_COHORT_HYPOMETHYLATION_CONFIRMED_EPIDISH_STAGED', 'title': 'Lifespan & Centenarian Immune-Checkpoint DNAm Meta-Analysis (LAG3/PDCD1 ACAT + EpiDISH Staging)'}`
