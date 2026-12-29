@@ -1,5 +1,5 @@
 # Gene Context Pack: ORAI1 (`GENE:ORAI1`)
-- Studies: 90 | Suites: 29
+- Studies: 95 | Suites: 30
 
 ## Claims
 - `CLM-ASD043-000` (ASD043/ASD): REPORTS_PRIMARY_FINDING `{'summary': 'Store-Operated Calcium Entry (`STIM1`/`STIM2`/`ORAI1`/`2`/`3`) Developmental Stoichiometry (Wave 2, Excitotoxicity, ER–$\\text{Ca}^{2+}$, ERAD & Synaptic Proteostasis; p=7.29e-12, q_BH500=2.70e-11; native enter-genomics R3)', 'title': 'Store-Operated Calcium Entry (`STIM1`/`STIM2`/`ORAI1`/`2`/`3`) Developmental Stoichiometry'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

@@ -1,11 +1,13 @@
 # Pathway Context Pack: NEUROSTEROID_WITHDRAWAL (`PATHWAY:NEUROSTEROID_WITHDRAWAL`)
-- Studies: 8 | Suites: 7
+- Studies: 9 | Suites: 8
 
 ## Claims
 - `CLM-107BvM-000` (107BvM/107B): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (107B-R2, ENTER-SIS 4.4, exec=A+, finding_grade=B, outcome=PARTIALLY_SUPPORTED)', 'title': 'Cross-Species Neurosteroid Withdrawal Model Transcriptomics'}`
 - `CLM-107BvM-001` (107BvM/107B): IMPLICATED_IN_STUDY_FINDING `{'study_id': '107BvM', 'summary': 'PASS (107B-R2, ENTER-SIS 4.4, exec=A+, finding_grade=B, outcome=PARTIALLY_SUPPORTED)'}`
 - `CLM-107BvN-000` (107BvN/107B): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (107B-R2, ENTER-SIS 4.4, exec=A+, finding_grade=C, outcome=PARTIALLY_SUPPORTED)', 'title': 'Secondary Neurosteroid Withdrawal Animal Dataset Audit (Sparse Coverage)'}`
 - `CLM-107BvN-001` (107BvN/107B): IMPLICATED_IN_STUDY_FINDING `{'study_id': '107BvN', 'summary': 'PASS (107B-R2, ENTER-SIS 4.4, exec=A+, finding_grade=C, outcome=PARTIALLY_SUPPORTED)'}`
+- `CLM-jGeroSci076-000` (jGeroSci076/jGeroSci): REPORTS_PRIMARY_FINDING `{'summary': 'Neurosteroid Withdrawal & GH/IGF-1/Cortisol Aging Axis (W1/T08; 30 live GEO cohorts n=3,556 + 42 enter-genomics primitives + 44/44 enter-mol v0.9.0 + 5,000-pair firewall R4)', 'title': 'Neurosteroid Withdrawal & GH/IGF-1/Cortisol Aging Axis'}`
+- `CLM-jGeroSci076-001` (jGeroSci076/jGeroSci): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jGeroSci076', 'summary': 'Neurosteroid Withdrawal & GH/IGF-1/Cortisol Aging Axis (W1/T08; 30 live GEO cohorts n=3,556 + 42 enter-genomics primitives + 44/44 enter-mol v0.9.0 + 5,000-pair firewall R4)'}`
 - `CLM-jMolPSY045-000` (jMolPSY045/jMolPSY): REPORTS_PRIMARY_FINDING `{'summary': 'CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: Neurosteroid Withdrawal (GABRD/SRD5A1) & Brexanolone/Zuranolone Pharmacology & FAERS (T05)', 'title': 'Neurosteroid Withdrawal (GABRD/SRD5A1) & Brexanolone/Zuranolone Pharmacology & FAERS'}`
 - `CLM-jMolPSY045-001` (jMolPSY045/jMolPSY): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jMolPSY045', 'summary': 'CONVERGENT_R2_11PKG_MULTI_OMIC_SUPPORT: Neurosteroid Withdrawal (GABRD/SRD5A1) & Brexanolone/Zuranolone Pharmacology & FAERS (T05)'}`
 - `CLM-jTranslPSY045-000` (jTranslPSY045/jTranslPSY): REPORTS_PRIMARY_FINDING `{'summary': 'Neurosteroid Withdrawal (`ALLOPREGNANOLONE` / `GABRD` / `SRD5A1`) & Circadian-Postpartum Vulnerability (W1; CONVERGENT_MULTI_OMIC_BRAIN_SUPPORT; 11/11 enter-genomics R3)', 'title': 'Neurosteroid Withdrawal (`ALLOPREGNANOLONE` / `GABRD` / `SRD5A1`) & Circadian-Postpartum Vulnerability'}`

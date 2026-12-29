@@ -19,25 +19,25 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_v148_package_and_grader_counts() -> None:
-    _check(enter_conjectures.__version__ == "149.0.0", f"Expected 148.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.133.0", f"Expected 2.132.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.133.0", f"Expected grader 2.132.0, got {enter_conjectures_grader.__version__}")
-    _check(len(enter_conjectures.__suites__) == 150, f"Expected 150 suites, got {len(enter_conjectures.__suites__)}")
+    _check(enter_conjectures.__version__ == "150.0.0", f"Expected 148.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.134.0", f"Expected 2.132.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.134.0", f"Expected grader 2.132.0, got {enter_conjectures_grader.__version__}")
+    _check(len(enter_conjectures.__suites__) == 151, f"Expected 151 suites, got {len(enter_conjectures.__suites__)}")
     _check("rChiMed" in enter_conjectures.__suites__, "rChiMed missing from __suites__")
 
-    sg = json.loads((REPO / "results/grader/study_grades_8062.json").read_text(encoding="utf-8"))
-    fg = json.loads((REPO / "results/grader/finding_grades_all_8062_studies.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO / "results/grader/study_grades_8562.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO / "results/grader/finding_grades_all_8562_studies.json").read_text(encoding="utf-8"))
     dr = json.loads((REPO / "results/grader/legacy_drift_audit.json").read_text(encoding="utf-8"))
-    _check(len(sg["studies"]) == 8062, f"Expected 8062 graded studies, got {len(sg['studies'])}")
-    _check(len(fg["findings"]) == 8062, f"Expected 8062 graded findings, got {len(fg['findings'])}")
+    _check(len(sg["studies"]) == 8562, f"Expected 8562 graded studies, got {len(sg['studies'])}")
+    _check(len(fg["findings"]) == 8562, f"Expected 8562 graded findings, got {len(fg['findings'])}")
     dr_list = dr["issues"] if isinstance(dr, dict) else dr
-    _check(len(dr_list) == 143, f"Expected 143 drift issues, got {len(dr_list)}")
+    _check(len(dr_list) == 144, f"Expected 144 drift issues, got {len(dr_list)}")
     _check(any(d.get("issue_id") == "DRIFT-142" for d in dr_list), "DRIFT-142 missing from drift audit")
 
 
 def test_rchimed_decoupled_grading_and_tiers() -> None:
-    fg = json.loads((REPO / "results/grader/finding_grades_all_8062_studies.json").read_text(encoding="utf-8"))
-    sg = json.loads((REPO / "results/grader/study_grades_8062.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO / "results/grader/finding_grades_all_8562_studies.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO / "results/grader/study_grades_8562.json").read_text(encoding="utf-8"))
     rc_s = [s for s in sg["studies"] if s["suite"] == "rChiMed"]
     rc_f = [f for f in fg["findings"] if f["suite"] == "rChiMed"]
 
@@ -119,15 +119,15 @@ def test_v148_enter_connections_and_readme_convergence() -> None:
     kis = json.loads((REPO / "connections/knowledge/kis_validation_report.json").read_text(encoding="utf-8"))
     _check(kis.get("passed_rules") == 30 and kis.get("all_passed") is True, f"KIS validation failed: {kis}")
     prov = json.loads((REPO / "connections/knowledge/provenance/source_manifest.json").read_text(encoding="utf-8"))
-    _check(prov.get("source_release") == "v149.0.0", f"Expected v149.0.0, got {prov.get('source_release')}")
+    _check(prov.get("source_release") == "v150.0.0", f"Expected v149.0.0, got {prov.get('source_release')}")
     _check(len(prov.get("discrepancies", [])) == 3, f"Expected 3 upstream discrepancies, got {len(prov.get('discrepancies', []))}")
     readme = (REPO / "README.md").read_text(encoding="utf-8")
     for anchor in (
-        "version: 149.0.0",
-        "total_studies: 8062",
-        "total_suites: 150",
-        "s1_gold_studies: 7888",
-        "tier_a_plus_findings: 5133",
+        "version: 150.0.0",
+        "total_studies: 8562",
+        "total_suites: 151",
+        "s1_gold_studies: 8388",
+        "tier_a_plus_findings: 5332",
         "## Suite `rChiMed`",
         "DRIFT-142",
     ):

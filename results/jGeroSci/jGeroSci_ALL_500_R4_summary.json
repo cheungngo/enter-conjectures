@@ -1,0 +1,109 @@
+{
+  "suite": "jGeroSci_ALL_500_R4",
+  "version": "4.0.0",
+  "scope": "jGeroSci001-jGeroSci500 (Unified Revision-4 Forensic True-Probe GPL & 42-Primitive Multi-Omic Expansion)",
+  "total_studies": 500,
+  "s1_gold_count": 500,
+  "n_empirical_subclaims": 2000,
+  "n_sqlite_kg_tables": 18,
+  "n_columns_master_csv": 92,
+  "n_executed_enter_genomics_primitives": 42,
+  "enter_genomics_packages": 11,
+  "enter_mol_v090_packages": 44,
+  "enter_conjectures_version": "146.0.0 (Molecular Resilience Atlas 88.0)",
+  "tiers_500": {
+    "A": 189,
+    "A+": 210,
+    "D": 101
+  },
+  "wave_tier_breakdown": {
+    "W1": {
+      "A": 44,
+      "A+": 50,
+      "D": 6
+    },
+    "W2": {
+      "A+": 47,
+      "A": 31,
+      "D": 22
+    },
+    "W3": {
+      "A": 42,
+      "A+": 31,
+      "D": 27
+    },
+    "W4": {
+      "A+": 44,
+      "A": 34,
+      "D": 22
+    },
+    "W5": {
+      "A": 38,
+      "A+": 38,
+      "D": 24
+    }
+  },
+  "mean_rigor_score": 99.551,
+  "mean_priority_score": 93.788,
+  "n_live_geo_cohorts": 30,
+  "n_true_gpl_mapped_cohorts": 25,
+  "n_clinical_parsed_cohorts": 17,
+  "n_live_geo_samples": 3556,
+  "n_ensembl_mygene_genes": 245,
+  "n_opentargets_genetic_assoc_genes": 217,
+  "n_hagr_genage_human_genes": 307,
+  "n_hagr_drugage_records": 3423,
+  "n_pubchem_bioassay_rows": 78032,
+  "n_rcsb_crystal_targets": 40,
+  "n_rcsb_deposited_atoms": 325265,
+  "n_reactome_enriched_pathways": 120,
+  "n_ebi_gwas_v2_studies": 889,
+  "n_fail_closed_pareto_compounds": 1,
+  "bb2014_selected_tracks": 49,
+  "bb2014_total_rejections": 261,
+  "n_live_sealed_files": 81,
+  "ast_guard_violations_3linters": {
+    "run_jgerosci_all500_r4_forensic.py": 0,
+    "test_jgerosci_all500_r4.py": 0,
+    "jGeroSci_ALL_500_R4_001_500.ipynb": 0
+  },
+  "firewall_5000pair": {
+    "pure_null_coloc_passed": true,
+    "pure_null_coloc_fpr": 0.0,
+    "n_total_pairs": 5000,
+    "genomics_3000_raw_fpr": 0.36,
+    "genomics_3000_pc6_fpr": 0.1443,
+    "genomics_3000_perm_fpr": 0.047,
+    "mol_1500_raw_fpr": 0.154,
+    "mol_1500_scaf_fpr": 0.058,
+    "mol_1500_perm_fpr": 0.0407,
+    "tost_500_equivalence_rate": 1.0,
+    "combined_5000_fpr": 0.0404,
+    "firewall_pass": true
+  },
+  "quintuple_cv_500": {
+    "lowo_5wave_auroc": 0.8884,
+    "lowo_5wave_brier": 0.09693,
+    "loto_50track_auroc": 0.8977,
+    "loto_50track_brier": 0.09412,
+    "lodo_10organ_auroc": 0.8957,
+    "lodo_10organ_brier": 0.0948,
+    "disjoint_cohort_auroc": 0.8917,
+    "disjoint_cohort_brier": 0.0954,
+    "cross_part_modality_auroc": 0.8941,
+    "cross_part_modality_brier": 0.09578,
+    "mondrian_conformal_cov90": 0.944,
+    "selective_risk_reduction_80cov_pct": -39.52
+  },
+  "link25_out_of_wave": {
+    "p_at_5": 1.0,
+    "p_at_10": 1.0,
+    "p_at_25": 1.0,
+    "p_at_50": 1.0
+  },
+  "link19_out_of_cohort": {
+    "p_at_5": 1.0,
+    "p_at_10": 1.0,
+    "p_at_25": 1.0
+  }
+}

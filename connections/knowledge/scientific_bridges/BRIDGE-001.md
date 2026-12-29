@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L3_GENETIC_CAUSAL`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 382 across 77 suites (011C, 011D, 011E, 083F, 083H, 084D, 086S, 087G, 091J, 091K, 091L, 104C)
+- **Matched Live Studies:** 391 across 78 suites (011C, 011D, 011E, 083F, 083H, 084D, 086S, 087G, 091J, 091K, 091L, 104C)
 
 ## Summary
 Connects cardiac sarcalumenin (SRL) isoform switching with neurodegenerative (MAPT/BIN1) and innate-immune (OAS1) splicing mechanisms, establishing RNA splicing as a cross-organ causal axis.
@@ -24,9 +24,9 @@ Connects cardiac sarcalumenin (SRL) isoform switching with neurodegenerative (MA
 - `110GvD` (110G, rigor=S1_GOLD/100.0, finding=A+): TDP-43 Cryptic Splicing, Full-Length Isoforms and Selective Motor-Neuron Vulnerability
 
 ## Contradictory / Opposing Evidence
-- `TENS-0051`
-- `TENS-0137`
+- `TENS-0052`
 - `TENS-0138`
+- `TENS-0139`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

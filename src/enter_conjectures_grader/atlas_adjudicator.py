@@ -3283,6 +3283,28 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "jGeroSci" / "jGeroSci_ALL_500_R4_summary.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-144",
+                category="NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+                affected_entity="Suite jGeroSci (jGeroSci001..jGeroSci500)",
+                source_artifact="results/jGeroSci/jGeroSci_ALL_500_R4_summary.json",
+                reported_value="jGeroSci_ALL_500_R4 (v4.0.0): 500 GeroScience Forensic True-Probe GPL & 42-Primitive studies (2,000 sub-claims, 210 A+ / 189 A / 101 D) with 3 /tmp/ path leaks in incoming tests.",
+                verified_value=(
+                    "Suite jGeroSci (jGeroSci001..jGeroSci500, +500 studies, 8,562-study 151-suite v150.0.0 & 8,500+ Study Milestone) "
+                    "hardened and integrated: added 0-assert src/suite_jgerosci/ verifier & -O-safe test suite (KIS-26), "
+                    "scrubbed 3 /tmp/ path leaks, harmonized 500 strict RFC-8259 per-study JSONs and quad-alias Merkle-sealed "
+                    "510 files, generated 500 ENTER-KIS-CLAIM/2.0 claims, and decoupled 11 CV-calibration/pytest/AST-guard/KG/"
+                    "capstone studies (jGeroSci099, jGeroSci199, jGeroSci250, jGeroSci300, jGeroSci350, jGeroSci396, jGeroSci398, "
+                    "jGeroSci399, jGeroSci491, jGeroSci495, jGeroSci498) from Tier A+ to Tier A (plus 1 DTHHRDY_ATTENUATED rubric adjustment on jGeroSci023 A -> B, live certified 199 A+ / 199 A / 1 B / 101 D) "
+                    "while preserving all 101 honest Tier D falsifications (20.2%) and 500/500 S1_GOLD rigor."
+                ),
+                severity="MODERATE",
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-144 jGeroSci_ALL_500_R4 integration applied in enter-conjectures-grader v2.134.0.",
+            )
+        )
+
     return issues
 
 

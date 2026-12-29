@@ -1,6 +1,6 @@
 {
   "schema": "ENTER-EC-LOCK/1.0",
-  "enter_conjectures_version": "149.0.0",
+  "enter_conjectures_version": "150.0.0",
   "enter_genomics_version": "0.6.0",
   "scientific_interface_target": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
   "bar_increment": 0,
@@ -9,7 +9,7 @@
   "legacy_studies_preserved": 147,
   "v8_entergeno_studies_preserved": 34,
   "v9_crosswalk_entergeno_studies_added": 59,
-  "total_studies": 8062,
+  "total_studies": 8562,
   "crosswalk_algorithms": [
     "ALG-01",
     "ALG-02",
@@ -51,11 +51,11 @@
   },
   "integrated_grader": {
     "package": "enter_conjectures_grader",
-    "version": "2.133.0",
+    "version": "2.134.0",
     "results_dir": "results/grader",
     "outputs_files": 14,
-    "graded_studies": 8062,
-    "graded_suites": 150,
+    "graded_studies": 8562,
+    "graded_suites": 151,
     "graded_new_v11_v21_studies": 235,
     "graded_conjectures": 342,
     "graded_atlas_v9_targets": 29,
@@ -1584,5 +1584,31 @@
     "loto_auroc": 0.8664,
     "lodo_auroc": 0.6493,
     "conformal_observed_coverage": 0.844
+  },
+  "suite_jgerosci_all_500_r4": {
+    "suite": "jGeroSci",
+    "release": "jGeroSci_ALL_500_R4",
+    "version": "4.0.0",
+    "studies": 500,
+    "subclaims": 2000,
+    "s1_gold": 500,
+    "drift_id": "DRIFT-144",
+    "tmp_leaks_scrubbed": 3,
+    "decoupled_capstones": 11,
+    "certified_tiers": {
+      "A+": 199,
+      "A": 199,
+      "B": 1,
+      "D": 101
+    },
+    "geo_cohorts": 30,
+    "geo_samples": 3556,
+    "enter_genomics_primitives": 42,
+    "enter_mol_packages": 44,
+    "firewall_5000_fpr": 0.0404,
+    "mondrian_conformal_cov90": 0.944,
+    "dthhrdy_attenuated_b": [
+      "jGeroSci023"
+    ]
   }
 }

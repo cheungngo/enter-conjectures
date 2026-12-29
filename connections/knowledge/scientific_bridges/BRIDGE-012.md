@@ -1,25 +1,25 @@
-# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 11 suites (36 studies)
+# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 9 suites (29 studies)
 
-- **Source Connection:** `CONN-00004` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.62` | **Priority Score:** `78.25`
+- **Source Connection:** `CONN-00039` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.63` | **Priority Score:** `73.75`
 - **Flags:** `HUB_PENALIZED`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ATP5F1A across 11 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:MAPK3 across 9 suites.
 
 ## Supporting Studies
-- `ATLAS_V9` (UNKNOWN)
-- `CONN02Cv0` (CONN02C)
-- `CONN04Cv0` (CONN04C)
-- `EMOL09vL` (EMOL09)
-- `jMolPSY016` (jMolPSY)
-- `jTranslPSY012` (jTranslPSY)
-- `jnpjAging022` (jnpjAging)
-- `jnpjPONCO008` (jnpjPONCO)
-- `jnpjPONCO076` (jnpjPONCO)
-- `jnpjSCHZ032` (jnpjSCHZ)
-- `jnpjSCHZ266` (jnpjSCHZ)
-- `jnpjSCHZ316` (jnpjSCHZ)
+- `011EvBC` (011E)
+- `086SvC` (086S)
+- `ASD008` (ASD)
+- `ASD244` (ASD)
+- `ASD294` (ASD)
+- `ASD400` (ASD)
+- `ASD437` (ASD)
+- `ASD485` (ASD)
+- `CONN07AvP` (CONN07A)
+- `jGeroSci091` (jGeroSci)
+- `jMolPSY065` (jMolPSY)
+- `jnpjAging067` (jnpjAging)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

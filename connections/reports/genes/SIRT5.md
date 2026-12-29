@@ -1,7 +1,7 @@
 # GENE Dossier: SIRT5
 
 - **Canonical ID:** `GENE:SIRT5`
-- **Studies:** 102 | **Suites:** 32
+- **Studies:** 104 | **Suites:** 33
 
 ## Linked Atomic Claims
 - `CLM-084CvA-000` (`084CvA` / `084C`): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=B+, bot_MISS=2)', 'title': 'Covariance-Corrected Subtype TWAS, LOO-SIRT5 Ablation & Ancestry Audit'}`

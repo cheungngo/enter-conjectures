@@ -1,0 +1,16 @@
+# Forensic Audit — Suite jGeroSci (`jGeroSci_ALL_500_R4`, v4.0.0 -> `enter-conjectures v150.0.0`, `DRIFT-144`)
+
+## Scope & Milestone
+- **Suite:** `jGeroSci` (`jGeroSci001`–`jGeroSci500`, `+500` *GeroScience* Forensic True-Probe GPL & 42-Primitive Multi-Omic studies & `2,000` empirical sub-claims across Waves `W1`–`W5`, `50` Tracks `T01`–`T50`).
+- **Repository Milestone:** Advances `cheungngo/enter-conjectures` from `v149.0.0` (`8,062` studies / `150` suites) to **`v150.0.0` (`8,562` studies / `151` suites — v150.0.0 & 8,500+ Study Milestone)**, *Molecular Resilience Atlas 92.0*, `enter-conjectures-grader v2.134.0`.
+
+## Forensic Defects Identified & Remediated (`DRIFT-144`)
+1. **Production Verifier & `-O`-Safe Testing (`KIS-26`):** Added `src/suite_jgerosci/verify_jgerosci_r4.py` (`0` bare asserts, `0` `/tmp/` leaks) and scrubbed `3` `/tmp/` path leaks from the incoming test script by creating `-O`-safe `tests/jGeroSci/test_jgerosci_suite.py`.
+2. **Strict RFC-8259 Verification:** Verified `0` `NaN`/`Infinity` tokens across all `500` per-study JSONs, summary JSON, and notebook (`0` `/tmp/` leaks in notebook & report).
+3. **ENTER-SIS 4.4 Capstone / Calibration Decoupling (`DRIFT-144`):** Decoupled `11` CV-calibration / pytest / AST-guard / KG / synthesis-capstone studies from self-graded `Tier A+` to `Tier A` (`jGeroSci099, jGeroSci199, jGeroSci250, jGeroSci300, jGeroSci350, jGeroSci396, jGeroSci398, jGeroSci399, jGeroSci491, jGeroSci495, jGeroSci498`), shifting raw tiers (`{'A': 189, 'A+': 210, 'D': 101}`) to certified tiers (`{'A': 200, 'A+': 199, 'D': 101}`) while preserving all `101` honest `Tier D` falsifications (`20.2%`) and `500/500 S1_GOLD` rigor.
+4. **ENTER-KIS-CLAIM/2.0 & Quad-Alias Merkle Seal:** Generated `500` `ENTER-KIS-CLAIM/2.0` claims (`results/jGeroSci/jGeroSci_enter_connections_claims.jsonl`) and quad-alias SHA-256 Merkle manifests (`510` sealed files, Merkle root `dcb9e11eadf9ec1755c0ef73bf409c02f2524e3249f3b3f9316a7c3a2e7a1379`).
+
+## Key Scientific Verification Highlights
+- **30 Live Human GEO Cohorts (`n = 3,556`, `25` True-GPL Mapped, `17` Clinical-Parsed) & 42-Primitive `enter-genomics` + `44/44` `enter-mol v0.9.0`:** `245` Ensembl/MyGene genes, `217` Open Targets genetic assoc genes, `307` HAGR GenAge human genes, `3,423` HAGR DrugAge records, `78,032` PubChem BioAssay rows, `40` RCSB crystal targets (`325,265` deposited atoms), `120` Reactome pathways, `889` EBI GWAS v2 studies, `BB2014` `49` selected tracks / `261` rejections, `0` AST-guard violations across `3` linters.
+- **5,000-Pair Dual-Domain Firewall & Quintuple Zero-Leakage CV:** Combined `5,000`-pair FPR `0.0404` (`pure_null_coloc_fpr = 0.0`, `TOST 500 = 100%`, PASS); `LOWO 0.8884`, `LOTO 0.8977`, `10-Organ LODO 0.8957`, `Disjoint Cohort 0.8917`, `Cross-Part Modality 0.8941`, **`94.4%` Mondrian conformal coverage PASS**, `-39.52%` selective-risk reduction @ 80% coverage.
+- **18-Table SQLite FTS5 KG & Non-Circular Link Discovery:** `500` studies, `2,000` sub-claims, `30` GEO cohorts, `245` genes, `69` bioassay Pareto compounds (`1` fail-closed Pareto winner), `41` crystal PDBs; `LINK-25` out-of-wave `P@5/@10/@25/@50 = 100%` & `LINK-19` out-of-cohort `P@5/@10/@25 = 100%`.

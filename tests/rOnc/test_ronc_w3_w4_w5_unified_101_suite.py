@@ -111,8 +111,8 @@ def test_ronc_claims_and_decoupled_grader_calibration():
     _check({c["source_study"] for c in claims} == set(EXPECTED_STUDIES), "Claim study_id coverage mismatch")
 
     g_dir = REPO_ROOT / "results" / "grader"
-    s_raw = json.loads((g_dir / "study_grades_8062.json").read_text(encoding="utf-8"))
-    f_raw = json.loads((g_dir / "finding_grades_all_8062_studies.json").read_text(encoding="utf-8"))
+    s_raw = json.loads((g_dir / "study_grades_8562.json").read_text(encoding="utf-8"))
+    f_raw = json.loads((g_dir / "finding_grades_all_8562_studies.json").read_text(encoding="utf-8"))
     d_raw = json.loads((g_dir / "legacy_drift_audit.json").read_text(encoding="utf-8"))
 
     studies = s_raw["studies"] if isinstance(s_raw, dict) else s_raw
