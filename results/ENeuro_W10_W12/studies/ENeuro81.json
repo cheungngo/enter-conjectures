@@ -1,0 +1,121 @@
+{
+  "study_id": "ENeuro81",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "7T 250-um COSMOS QSM/R2* Iron Susceptibility, Lifespan Locus Coeruleus Neuromelanin & Crystal GPX4 Ferroptosis",
+  "domain_id": "ND07",
+  "wave": "W11",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "qsm_chimap_vs_r2star_250um_spearman_rho",
+  "primary_metric_value": -0.10517523634439133,
+  "primary_p_value": 2.167952775992225e-98,
+  "focal_genes": [
+    "GPX4",
+    "SLC7A11",
+    "ACSL4",
+    "FTH1",
+    "FTL",
+    "NCOA4",
+    "TFRC"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro81",
+    "study_num": 81,
+    "wave": "W11",
+    "domain_id": "ND07",
+    "title": "7T 250-um COSMOS QSM/R2* Iron Susceptibility, Lifespan Locus Coeruleus Neuromelanin & Crystal GPX4 Ferroptosis",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-002",
+      "BRIDGE-006"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0002",
+      "HYP-EC-0006"
+    ],
+    "focal_genes": [
+      "GPX4",
+      "SLC7A11",
+      "ACSL4",
+      "FTH1",
+      "FTL",
+      "NCOA4",
+      "TFRC"
+    ],
+    "datasets_used": [
+      "OpenNeuro:ds007958_7T_250um_QSM",
+      "OpenNeuro:ds003642_7T_CEREBRUM",
+      "OpenNeuro:ds001242_LC_Neuromelanin",
+      "PDB:6HN3_7U4N_GPX4",
+      "GTEx_v8:Brain13"
+    ],
+    "n_streams": 5,
+    "algorithms_invoked": [
+      "entermol.calculus.noncommutativity.audit_censor_clamp_vs_log_transform_noncommutativity",
+      "enter_neuro.thermal_energy_reset_recovery_frontier",
+      "entermol.structure.alignment.kabsch.kabsch_rmsd"
+    ],
+    "primary_metric_name": "qsm_chimap_vs_r2star_250um_spearman_rho",
+    "primary_metric_value": -0.10517523634439133,
+    "primary_p_value": 2.167952775992225e-98,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro81_SC1",
+        "axis": "ds007958_7t_250um_qsm_r2star_coupling",
+        "stat_value": -0.10517523634439133,
+        "p_value": 2.167952775992225e-98,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro81_SC2",
+        "axis": "ds001242_lc_neuromelanin_hyperintensity_ratio",
+        "stat_value": 6.318169181365961,
+        "p_value": 3.099250850149771e-05,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro81_SC3",
+        "axis": "gtex_brain13_fth1_gpx4_ferroptosis_shield",
+        "stat_value": 0.14285714285714285,
+        "p_value": 0.6415164215860882,
+        "supported": false
+      }
+    ],
+    "details": {
+      "n_7t_250um_masked_voxels": 39847,
+      "n_7t_250um_full_brain_mask_voxels": 3387102,
+      "n_ds003642_7t_masks": 8,
+      "n_ds001242_lc_subjects_scanned": 12,
+      "mean_lc_p995_to_median_ratio": 6.318169181365961,
+      "gpx4_6hn3_vs_7u4n_rmsd_A": 1.1575200655874016,
+      "gpx4_6hn3_resolution_A": 1.01,
+      "clamp_vs_log_noncommutativity_gap": 0.13488658397669262,
+      "thermal_recovery_fidelity": 0.45499999999999996
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

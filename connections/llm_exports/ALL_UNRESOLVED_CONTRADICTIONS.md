@@ -5,7 +5,7 @@
 - **TENS-0003** [`METADATA_CONFLICT`] (SRC-DISC): Upstream source discrepancy detected. (Claims: `upstream_metadata` vs `grader_json`)
 - **TENS-0004** [`CONTEXT_DEPENDENCE`] (GENE:ABAT): ABAT shows positive support in 107AvA (107A, grade A+) but refuted/negative outcome in 107BvX (107B, grade D). (Claims: `CLM-107AvA-000` vs `CLM-107BvX-000`)
 - **TENS-0005** [`CONTEXT_DEPENDENCE`] (GENE:ATP2A2): ATP2A2 shows positive support in 084DvT (084D, grade A+) but refuted/negative outcome in CONN02vD (CONN02, grade D). (Claims: `CLM-084DvT-000` vs `CLM-CONN02vD-000`)
-- **TENS-0006** [`CONTEXT_DEPENDENCE`] (GENE:ATP5F1A): ATP5F1A shows positive support in CONN02Cv0 (CONN02C, grade A+) but refuted/negative outcome in jTranslPSY012 (jTranslPSY, grade D). (Claims: `CLM-CONN02Cv0-000` vs `CLM-jTranslPSY012-000`)
+- **TENS-0006** [`CONTEXT_DEPENDENCE`] (GENE:ATP5F1A): ATP5F1A shows positive support in CONN02Cv0 (CONN02C, grade A+) but refuted/negative outcome in ENeuro94 (ENeuro, grade D). (Claims: `CLM-CONN02Cv0-000` vs `CLM-ENeuro94-000`)
 - **TENS-0007** [`CONTEXT_DEPENDENCE`] (GENE:ATP5F1B): ATP5F1B shows positive support in CONN15vA (CONN15, grade A+) but refuted/negative outcome in jTranslPSY012 (jTranslPSY, grade D). (Claims: `CLM-CONN15vA-000` vs `CLM-jTranslPSY012-000`)
 - **TENS-0008** [`CONTEXT_DEPENDENCE`] (GENE:B2M): B2M shows positive support in 109AvN (109A, grade A) but refuted/negative outcome in jBJCancer021 (jBJCancer, grade D). (Claims: `CLM-109AvN-000` vs `CLM-jBJCancer021-000`)
 - **TENS-0009** [`CONTEXT_DEPENDENCE`] (GENE:BARD1): BARD1 shows positive support in 084CvK (084C, grade A+) but refuted/negative outcome in rNutr386 (rNutr, grade D). (Claims: `CLM-084CvK-000` vs `CLM-rNutr386-000`)

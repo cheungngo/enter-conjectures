@@ -1,0 +1,123 @@
+{
+  "study_id": "ENeuro96",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "5,000-Pair Quad-Domain Empirical Negative-Control Firewall (Cross-Chr Omics, Circular Neural, ChEMBL Decoys & VPVNP-Bridge-0)",
+  "domain_id": "ND10",
+  "wave": "W12",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "quad_domain_5000pair_empirical_fpr_at_005",
+  "primary_metric_value": 0.0486,
+  "primary_p_value": 3.96e-06,
+  "focal_genes": [
+    "ACTB",
+    "GAPDH",
+    "PVALB",
+    "HCRTR2"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro96",
+    "study_num": 96,
+    "wave": "W12",
+    "domain_id": "ND10",
+    "title": "5,000-Pair Quad-Domain Empirical Negative-Control Firewall (Cross-Chr Omics, Circular Neural, ChEMBL Decoys & VPVNP-Bridge-0)",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-008",
+      "BRIDGE-009"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0008",
+      "HYP-EC-0009"
+    ],
+    "focal_genes": [
+      "ACTB",
+      "GAPDH",
+      "PVALB",
+      "HCRTR2"
+    ],
+    "datasets_used": [
+      "GEO:GSE30272_CrossChr1500",
+      "DANDI:000954_ds004100_CircShift1500",
+      "ChEMBL35_B3DB:Decoys1000",
+      "VPVNP_Bridge0:Null1000"
+    ],
+    "n_streams": 4,
+    "algorithms_invoked": [
+      "enter_neuro.circular_timeshift_null_firewall",
+      "enter_neuro.vpvnp_neuro_bridge_0_audit",
+      "enter_ldsc.compare_null_models",
+      "entermol.statistics.equivalence.tost_paired_equivalence"
+    ],
+    "primary_metric_name": "quad_domain_5000pair_empirical_fpr_at_005",
+    "primary_metric_value": 0.0486,
+    "primary_p_value": 3.96e-06,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro96_SC1",
+        "axis": "combined_5000pair_fpr_tost_equivalence_to_005",
+        "stat_value": 0.0486,
+        "p_value": 3.96e-06,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro96_SC2",
+        "axis": "cross_chr_1500_rank_int_pc8_firewall",
+        "stat_value": 0.052,
+        "p_value": 1e-12,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro96_SC3",
+        "axis": "circular_timeshift_1500_neural_firewall",
+        "stat_value": 0.04733333333333333,
+        "p_value": 1e-12,
+        "supported": true
+      }
+    ],
+    "details": {
+      "n_total_null_pairs": 5000,
+      "layer1_cross_chr_1500_fpr": 0.052,
+      "layer2_naive_iid_uncalibrated_neural_fpr": 0.5066666666666667,
+      "layer2_circular_neural_1500_fpr": 0.04733333333333333,
+      "layer3_chembl_b3db_1000_fpr": 0.039,
+      "layer4_vpvnp_bridge0_1000_fpr": 0.055,
+      "combined_5000_fpr": 0.0486,
+      "tost_calibrated_within_0015": true,
+      "circular_single_pair_p": 0.20666666666666667,
+      "vpvnp_neuro_bridge0": {
+        "audit_id": "VPVNP-Neuro-Bridge-0",
+        "n_pairs": "200",
+        "ar1_phi": "0.65",
+        "alpha": "0.05",
+        "empirical_fpr": "0.07"
+      },
+      "ldsc_null_calibration_status": "UNRESOLVED_DISAGREEMENT"
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

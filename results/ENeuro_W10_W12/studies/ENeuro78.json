@@ -1,0 +1,126 @@
+{
+  "study_id": "ENeuro78",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Transcranial Focused Ultrasound (tFUS) Neuromodulation, Paired FUS-BBB Visium & PIEZO1/2 Mechanosensitive Holonomy",
+  "domain_id": "ND02",
+  "wave": "W10",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "fus_sonicated_vs_nonsonicated_glial_visium_u",
+  "primary_metric_value": 3372445.5,
+  "primary_p_value": 1.975388347201949e-123,
+  "focal_genes": [
+    "PIEZO1",
+    "PIEZO2",
+    "CLDN5",
+    "AQP4",
+    "GFAP",
+    "C3",
+    "C1QA"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro78",
+    "study_num": 78,
+    "wave": "W10",
+    "domain_id": "ND02",
+    "title": "Transcranial Focused Ultrasound (tFUS) Neuromodulation, Paired FUS-BBB Visium & PIEZO1/2 Mechanosensitive Holonomy",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-003",
+      "BRIDGE-006"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0003",
+      "HYP-EC-0029"
+    ],
+    "focal_genes": [
+      "PIEZO1",
+      "PIEZO2",
+      "CLDN5",
+      "AQP4",
+      "GFAP",
+      "C3",
+      "C1QA"
+    ],
+    "datasets_used": [
+      "GEO:GSE338999_FUS_Visium",
+      "DANDI:000173_tFUS_S1",
+      "OpenNeuro:ds008610_VPL_FUS",
+      "PDB:7WLU_6KG7",
+      "ClinicalTrials.gov:tfus_bbb"
+    ],
+    "n_streams": 5,
+    "algorithms_invoked": [
+      "enter_neuro.matched_intervention_contrast",
+      "entermol.structure.procrustes_holonomy.audit_closed_loop_procrustes_holonomy",
+      "enter_neuro.conical_collar_holonomy_audit",
+      "enter_genomics.identification.audit_nonlinear_identifiability"
+    ],
+    "primary_metric_name": "fus_sonicated_vs_nonsonicated_glial_visium_u",
+    "primary_metric_value": 3372445.5,
+    "primary_p_value": 1.975388347201949e-123,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro78_SC1",
+        "axis": "gse338999_fus_bbb_visium_neurovascular_shift",
+        "stat_value": 2.0661166151140318,
+        "p_value": 1.975388347201949e-123,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro78_SC2",
+        "axis": "matched_intervention_permutation_contrast",
+        "stat_value": 1.7734535706043784,
+        "p_value": 0.002,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro78_SC3",
+        "axis": "piezo1_piezo2_mechanosensitive_blade_displacement",
+        "stat_value": 226.32002285287857,
+        "p_value": 1e-12,
+        "supported": true
+      }
+    ],
+    "details": {
+      "gse338999_nonson_spots": 2318,
+      "gse338999_son_spots": 2185,
+      "rat_000173_sessions": 8,
+      "rat_000173_mean_spike_count_per_bin": 0.039802474297039515,
+      "macaque_ds008610_vpl_channels": 32,
+      "macaque_ds008610_event_files": 46,
+      "piezo1_7wlu_ca_n": 1498,
+      "piezo2_6kg7_ca_n": 1817,
+      "procrustes_holonomy_defect": 2.516343829895746,
+      "collar_holonomy_flat": false,
+      "nonlinear_id_status": "REGULAR_LOCALLY_IDENTIFIED",
+      "ctgov_tfus_trials": 50,
+      "ctgov_bbb_trials": 50
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

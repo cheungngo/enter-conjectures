@@ -1,0 +1,131 @@
+{
+  "study_id": "ENeuro93",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Polyamine-Hypusination-OXPHOS-Lamina Multi-Cohort Meta-Analysis Testing HYP-EC-0044 (ODC1-ATP5F1A), HYP-EC-0053 & HYP-EC-0049",
+  "domain_id": "ND02",
+  "wave": "W12",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "hyp_ec_0053_eif5a_lmnb1_pfc_spearman_rho",
+  "primary_metric_value": -0.14003156460571983,
+  "primary_p_value": 7.723817545102207e-06,
+  "focal_genes": [
+    "ODC1",
+    "EIF5A",
+    "DHPS",
+    "DOHH",
+    "ATP5F1A",
+    "LMNB1",
+    "LMNA",
+    "C4A"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro93",
+    "study_num": 93,
+    "wave": "W12",
+    "domain_id": "ND02",
+    "title": "Polyamine-Hypusination-OXPHOS-Lamina Multi-Cohort Meta-Analysis Testing HYP-EC-0044 (ODC1-ATP5F1A), HYP-EC-0053 & HYP-EC-0049",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-002",
+      "BRIDGE-019"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0044",
+      "HYP-EC-0053",
+      "HYP-EC-0049",
+      "HYP-EC-0030"
+    ],
+    "focal_genes": [
+      "ODC1",
+      "EIF5A",
+      "DHPS",
+      "DOHH",
+      "ATP5F1A",
+      "LMNB1",
+      "LMNA",
+      "C4A"
+    ],
+    "datasets_used": [
+      "GEO:GSE30272_PFC_N269",
+      "GTEx_v8:54Tissues",
+      "spatialLIBD:151673_Visium",
+      "GEO:GSE184942_CA1",
+      "Broad:MitoCarta3.0"
+    ],
+    "n_streams": 5,
+    "algorithms_invoked": [
+      "enter_core.pool_effects",
+      "enter_magma.acat_array",
+      "enter_magma.bh_fdr_array",
+      "entermol.identifiability.bias_noise_frontier.compute_linear_bias_noise_frontier"
+    ],
+    "primary_metric_name": "hyp_ec_0053_eif5a_lmnb1_pfc_spearman_rho",
+    "primary_metric_value": -0.14003156460571983,
+    "primary_p_value": 7.723817545102207e-06,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro93_SC1",
+        "axis": "hyp_ec_0053_eif5a_nuclear_lamina_pfc_gtex",
+        "stat_value": -0.14003156460571983,
+        "p_value": 0.021600306435901176,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro93_SC2",
+        "axis": "hyp_ec_0044_odc1_atp5f1a_multicohort_coupling",
+        "stat_value": 0.2878121193560972,
+        "p_value": 3.0611350889318036e-06,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro93_SC3",
+        "axis": "hyp_ec_0049_odc1_c4a_cross_tissue_coupling",
+        "stat_value": 0.38677339432056407,
+        "p_value": 0.003864101812778052,
+        "supported": true
+      }
+    ],
+    "details": {
+      "mitocarta3_pathways_parsed": 149,
+      "pool_h44_is_ok": true,
+      "hyp_ec_0053_gtex_rho": 0.5503716409376785,
+      "hyp_ec_0053_pfc_rho": -0.14003156460571983,
+      "hyp_ec_0049_gtex_rho": 0.38677339432056407,
+      "acat_omnibus_p": 7.723817545102207e-06,
+      "bh_fdr_q_values": [
+        1.2244540355727214e-05,
+        3.242198579073454e-05,
+        0.021600306435901176,
+        0.0051521357503707356
+      ],
+      "gse184942_ca1_genes_loaded": 10,
+      "bias_noise_frontier_points": 15
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

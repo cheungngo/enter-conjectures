@@ -1,0 +1,128 @@
+{
+  "study_id": "ENeuro74",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Cryo-EM BBB Efflux Gatekeepers (ABCB1/ABCG2), Censored Potency MLE, B3DB logBB & 7T Ketamine/Propofol",
+  "domain_id": "ND03",
+  "wave": "W10",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "cns_vs_bbb_efflux_pchembl_delta",
+  "primary_metric_value": 1.0069636141096145,
+  "primary_p_value": 1.2713535539204657e-22,
+  "focal_genes": [
+    "ABCB1",
+    "ABCG2",
+    "GRIN2B",
+    "GABBR1",
+    "GABRA1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro74",
+    "study_num": 74,
+    "wave": "W10",
+    "domain_id": "ND03",
+    "title": "Cryo-EM BBB Efflux Gatekeepers (ABCB1/ABCG2), Censored Potency MLE, B3DB logBB & 7T Ketamine/Propofol",
+    "rescues_prior_study": "ENeuro67",
+    "bridge_ids": [
+      "BRIDGE-004",
+      "BRIDGE-010"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0004",
+      "HYP-EC-0010"
+    ],
+    "focal_genes": [
+      "ABCB1",
+      "ABCG2",
+      "GRIN2B",
+      "GABBR1",
+      "GABRA1"
+    ],
+    "datasets_used": [
+      "PDB:6C0V_6QEE_6VXI_6ETI",
+      "ChEMBL35:ABCB1_ABCG2_GRIN2B_GABBR1",
+      "B3DB:logBB_1058",
+      "OpenNeuro:ds005917",
+      "OpenNeuro:ds005620"
+    ],
+    "n_streams": 5,
+    "algorithms_invoked": [
+      "entermol.statistics.censored.fit_censored_gaussian_mle",
+      "entermol.statistics.censored.fit_turnbull_interval_npmle",
+      "entermol.credibility.robust_pareto.evaluate_interval_pareto_frontier",
+      "entermol.calculus.quotient_lattice.build_molecular_quotient_lattice",
+      "enter_genomics.optimization_audits.robust_partial_identification_interval"
+    ],
+    "primary_metric_name": "cns_vs_bbb_efflux_pchembl_delta",
+    "primary_metric_value": 1.0069636141096145,
+    "primary_p_value": 1.2713535539204657e-22,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro74_SC1",
+        "axis": "cns_receptor_vs_abcb1_abcg2_selectivity",
+        "stat_value": 1.0069636141096145,
+        "p_value": 1.2713535539204657e-22,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro74_SC2",
+        "axis": "b3db_experimental_logbb_partition",
+        "stat_value": 1.0,
+        "p_value": 1e-300,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro74_SC3",
+        "axis": "abcb1_atp_conformational_kabsch_rmsd",
+        "stat_value": 7.804683850098431,
+        "p_value": 1e-16,
+        "supported": true
+      }
+    ],
+    "details": {
+      "rescued_prior_eneuro67_p": 0.2952,
+      "abcb1_6c0v_6qee_rmsd_A": 7.804683850098431,
+      "abcg2_6vxi_6eti_rmsd_A": 0.97176702355814,
+      "abcb1_censored_mle_mu": "bot_MISS",
+      "abcb1_n_exact": 156,
+      "abcb1_n_censored_routed": 43,
+      "turnbull_support_intervals": 0,
+      "grin2b_censored_mle_mu": "bot_MISS",
+      "b3db_n_regression": 1058,
+      "b3db_n_classification": 7807,
+      "mql_policies_audited": 0,
+      "pareto_certainly_nondominated_n": 1,
+      "ds005917_ketamine_voxels": 2751139,
+      "ds005620_propofol_mean_rms_uV": 16108.44145073861,
+      "partial_id_interval": [
+        -1.7836363238840915,
+        -1.423081196334807
+      ]
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

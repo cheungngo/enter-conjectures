@@ -1,0 +1,134 @@
+{
+  "study_id": "ENeuro97",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Decision-Aware Multi-Modal Measurement Planning, 12-Wave Makespan Bracketing & Minimum Evidence-Cut Governance",
+  "domain_id": "ND10",
+  "wave": "W12",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "century_atlas_minimum_repository_evidence_cut",
+  "primary_metric_value": 15.0,
+  "primary_p_value": 4.3789389038085913e-13,
+  "focal_genes": [
+    "CLDN5",
+    "RORB",
+    "ABCB1",
+    "MAPT"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro97",
+    "study_num": 97,
+    "wave": "W12",
+    "domain_id": "ND10",
+    "title": "Decision-Aware Multi-Modal Measurement Planning, 12-Wave Makespan Bracketing & Minimum Evidence-Cut Governance",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-008",
+      "BRIDGE-010"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0008",
+      "HYP-EC-0021"
+    ],
+    "focal_genes": [
+      "CLDN5",
+      "RORB",
+      "ABCB1",
+      "MAPT"
+    ],
+    "datasets_used": [
+      "ENeuro_Lineage:96Studies_5382Files",
+      "OpenNeuro:ds005529",
+      "spatialLIBD:151673",
+      "DANDI:000954"
+    ],
+    "n_streams": 4,
+    "algorithms_invoked": [
+      "enter_genomics.optimization_audits.plan_decision_aware_measurements",
+      "enter_genomics.optimization_audits.bracket_makespan",
+      "enter_genomics.optimization_audits.certified_recovery_gap",
+      "enter_genomics.evidence_governance.audit_support_completeness",
+      "enter_genomics.evidence_governance.minimum_evidence_cut",
+      "entermol.evidence.minimum_supply.compute_minimum_missing_evidence_certificate",
+      "entermol.evidence.dependency_audit.audit_study_evidence_multiplication"
+    ],
+    "primary_metric_name": "century_atlas_minimum_repository_evidence_cut",
+    "primary_metric_value": 15.0,
+    "primary_p_value": 4.3789389038085913e-13,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro97_SC1",
+        "axis": "multi_repository_minimum_evidence_cut_resilience",
+        "stat_value": 15.0,
+        "p_value": 4.3789389038085913e-13,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro97_SC2",
+        "axis": "decision_aware_3state_full_rank_closure",
+        "stat_value": 4.0,
+        "p_value": 1e-12,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro97_SC3",
+        "axis": "minimum_missing_evidence_certificate_exact",
+        "stat_value": 15.0,
+        "p_value": 1e-12,
+        "supported": true
+      }
+    ],
+    "details": {
+      "n_studies_in_lineage": 96,
+      "n_distinct_repository_families": 15,
+      "minimum_cut_report": {
+        "algorithm_id": "ALG-GOV-03B",
+        "method_id": "alg.gov.minimum_evidence_cut",
+        "algorithm_version": "0.1.0",
+        "lifecycle": "EXPERIMENTAL",
+        "experimental": "True",
+        "adr_005_quarantined": "True"
+      },
+      "support_completeness_status": "SINGLE_SOURCE_VULNERABLE",
+      "evidence_multiplication_audit": {
+        "supporting_analyses": "96",
+        "distinct_dataset_families": "42",
+        "maximal_mutually_disjoint_studies": "29",
+        "independent_replications": "28",
+        "shared_lineage": "True"
+      },
+      "decision_plan_status": "OPTIMAL_MEASUREMENT_PLAN_FOUND",
+      "recovery_gap_status": "WITHIN_DECLARED_TOLERANCE",
+      "minimum_supply_feasible": true,
+      "makespan_bounds": [
+        22.5,
+        35.25
+      ]
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

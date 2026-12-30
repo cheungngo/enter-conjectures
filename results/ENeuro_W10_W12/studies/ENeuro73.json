@@ -1,0 +1,129 @@
+{
+  "study_id": "ENeuro73",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "In Vivo Lifespan DP-pCASL BBB Water-Exchange kw, Brain Vasculature scRNA-seq & MFSD2A Cryo-EM Gating",
+  "domain_id": "ND03",
+  "wave": "W10",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "dp_pcasl_45donor_cbf_att_spearman_rho",
+  "primary_metric_value": -0.7005270092226613,
+  "primary_p_value": 8.452297403384612e-08,
+  "focal_genes": [
+    "MFSD2A",
+    "SLC7A5",
+    "SLC2A1",
+    "CLDN5",
+    "ABCB1",
+    "FFAR3"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro73",
+    "study_num": 73,
+    "wave": "W10",
+    "domain_id": "ND03",
+    "title": "In Vivo Lifespan DP-pCASL BBB Water-Exchange kw, Brain Vasculature scRNA-seq & MFSD2A Cryo-EM Gating",
+    "rescues_prior_study": "ENeuro66",
+    "bridge_ids": [
+      "BRIDGE-006",
+      "BRIDGE-013"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0006",
+      "HYP-EC-0048"
+    ],
+    "focal_genes": [
+      "MFSD2A",
+      "SLC7A5",
+      "SLC2A1",
+      "CLDN5",
+      "ABCB1",
+      "FFAR3"
+    ],
+    "datasets_used": [
+      "OpenNeuro:ds005529",
+      "GEO:GSE163577",
+      "PDB:7MJS_7N98_6IRT_8J20_8F76",
+      "OpenNeuro:ds005403",
+      "OpenNeuro:ds004327"
+    ],
+    "n_streams": 5,
+    "algorithms_invoked": [
+      "entermol.transport.transport_penalty.compute_transport_penalty",
+      "entermol.transport.transport_penalty.audit_disformal_host_transfer",
+      "enter_genomics.identification.nuisance_persistence",
+      "entermol.structure.alignment.kabsch.kabsch_rmsd"
+    ],
+    "primary_metric_name": "dp_pcasl_45donor_cbf_att_spearman_rho",
+    "primary_metric_value": -0.7005270092226613,
+    "primary_p_value": 8.452297403384612e-08,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro73_SC1",
+        "axis": "dp_pcasl_donor_level_cbf_att_coupling_45subj",
+        "stat_value": -0.7005270092226613,
+        "p_value": 8.452297403384612e-08,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro73_SC2",
+        "axis": "lifespan_age_vs_cbf_decline",
+        "stat_value": -0.3766818240298703,
+        "p_value": 0.010757991815327012,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro73_SC3",
+        "axis": "gse163577_bbb_transporter_control_vs_ad",
+        "stat_value": 1997204.0,
+        "p_value": 0.00012868689638020344,
+        "supported": true
+      }
+    ],
+    "details": {
+      "rescued_prior_eneuro66_p": 0.4634,
+      "n_ds005529_subjects": 45,
+      "mean_kw_min_inv": 121.58340722304303,
+      "mean_Within_subject_att_cbf_rho": -0.012892005951697729,
+      "between_subject_att_cbf_rho": -0.7005270092226613,
+      "between_subject_att_cbf_p": 8.452297403384612e-08,
+      "age_vs_att_rho": 0.3612505308185626,
+      "age_vs_att_p": 0.014764193500181185,
+      "mfsd2a_7mjs_vs_7n98_rmsd_A": 10.237599756494898,
+      "ffar3_8j20_vs_or51e2_8f76_rmsd_A": 17.744720428752238,
+      "slc7a5_6irt_ca_residues": 469,
+      "gse163577_endothelial_cells_ctrl": 2375,
+      "gse163577_endothelial_cells_ad": 1569,
+      "ds005403_trf_files_parsed": 12,
+      "ds004327_odor_event_runs": 20,
+      "transport_penalty_excess": 0.8403146831266499,
+      "disformal_cone_status": "AUDITED",
+      "nuisance_persistence_fraction": "bot_MISS"
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

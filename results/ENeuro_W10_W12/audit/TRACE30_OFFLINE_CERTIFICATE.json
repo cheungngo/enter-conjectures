@@ -1,0 +1,230 @@
+{
+  "suite_id": "ENeuro_W10_W12_71_100_R1",
+  "replay_summary": {
+    "algorithm_id": "ALG-TRACE-SYNTH-1",
+    "replay_passed": true,
+    "passed_check_count": 8,
+    "total_checks": 8,
+    "checks": {
+      "C1_snapshot_digest_integrity": true,
+      "C2_schema_and_status_enum": true,
+      "C3_strict_boolean_premise_closure": true,
+      "C4_float64_identifiability_bounds": true,
+      "C5_host_registration_and_conditions": true,
+      "C6_censored_exclusion_and_zero_imputation_guard": true,
+      "C7_statement_fidelity_and_clinical_block": true,
+      "C8_standing_bar_increment_zero_lock": true
+    },
+    "certificate_sha256": "dbf69cf5d31f3a7e172aa12aac7ea9db02d8b5d2e847ae64b19c1ac46c42675a",
+    "formal_lean_kernel_compiled": false,
+    "verification_scope": "OFFLINE_PYTHON_CERTIFICATE_REPLAY_ONLY",
+    "source_sheets": [
+      "Enter-Lean-Export-Verifier-0",
+      "Lean-Export-Comparator-Protocol-A",
+      "Oai386-Sha-Tate-Audit-A"
+    ],
+    "transfer_status": "ANALOGY_DECLARED",
+    "applicable_rules": [
+      "SEP-100",
+      "SEP-120",
+      "SEP-136"
+    ],
+    "bar_increment": 0
+  },
+  "certificate": {
+    "schema": "enter-mol-trace/1.0",
+    "contract_version": "enter-mol-trace/3.0-lambda7",
+    "contract_id": "TRACE",
+    "input_snapshot_digest": "0d35be08566237c77ea1665f2f00c09ecac6e9327fcbb93660efb2915e51f383",
+    "data_origin": "USER_SUPPLIED",
+    "scientific_status": "INCOMPATIBLE",
+    "claim_id": "CLAIM-ENEURO100-CENTURY-ATLAS",
+    "endpoint": "ENeuro_Century_Log10Evidence_71_99",
+    "representation": "REP-R2",
+    "loss": "squared_error",
+    "target_estimate_summary": {
+      "sample_mean": 86.26808459059383,
+      "n_observed": 29,
+      "n_excluded_censored": 0,
+      "n_excluded_missing": 0,
+      "manski_mean_lower_bound": 86.26808459059383,
+      "manski_mean_upper_bound": 86.26808459059383
+    },
+    "measurement": {
+      "endpoint": "ENeuro_Century_Log10Evidence_71_99",
+      "total_records": 29,
+      "eligible_exact_records": 29,
+      "excluded_censored_records": 0,
+      "excluded_missing_records": 0,
+      "incompatible_records": 0,
+      "unresolved_censored_direction_records": 0,
+      "eligible_interval_records": 29,
+      "complete_dataset_exact": true,
+      "censored_pooled_as_exact": false,
+      "zero_imputation_performed": false,
+      "measurement_ledgers": {
+        "exact": {
+          "eligible_records": 29,
+          "sample_bound": 1838.7871201311048
+        },
+        "interval": {
+          "eligible_records": 29,
+          "sample_bound": 1838.7871201311048,
+          "manski_mean_lower_bound": 86.26808459059383,
+          "manski_mean_upper_bound": 86.26808459059383
+        },
+        "missing": {
+          "records": 0
+        },
+        "incompatible": {
+          "records": 0
+        },
+        "unresolved": {
+          "records": 0
+        }
+      },
+      "input_snapshot_digest": "0d35be08566237c77ea1665f2f00c09ecac6e9327fcbb93660efb2915e51f383"
+    },
+    "measurement_ledgers": {
+      "exact": {
+        "eligible_records": 29,
+        "sample_bound": 1838.7871201311048
+      },
+      "interval": {
+        "eligible_records": 29,
+        "sample_bound": 1838.7871201311048,
+        "manski_mean_lower_bound": 86.26808459059383,
+        "manski_mean_upper_bound": 86.26808459059383
+      },
+      "missing": {
+        "records": 0
+      },
+      "incompatible": {
+        "records": 0
+      },
+      "unresolved": {
+        "records": 0
+      }
+    },
+    "host": {
+      "host_id": "HUMAN_MULTIMODAL_CNS_OPEN_ACCESS",
+      "registered": true,
+      "compatibility": "COMPATIBLE",
+      "conditions_verified": true
+    },
+    "identity": {
+      "policy": "UNPERFORMED",
+      "status": "UNEVALUATED"
+    },
+    "identifiability": {
+      "selected_loss": "squared_error",
+      "exact_bound": 1838.7871201311048,
+      "interval_ledger_bound": 1838.7871201311048,
+      "minimax_bound": 143.83350695170415,
+      "recoverability_deficit": null,
+      "join_lattice_decomposition": null,
+      "empirical_risk_contrast": null,
+      "singleton_fraction": 0.5,
+      "population_guarantee": false,
+      "status": "PARTIAL"
+    },
+    "generalization": {
+      "random_split": "REPORTED_AVAILABLE",
+      "scaffold_split": "REPORTED_AVAILABLE",
+      "temporal_split": "REPORTED_AVAILABLE"
+    },
+    "calibration": {
+      "nominal": 0.9,
+      "observed": null,
+      "provenance": "UNEVALUATED",
+      "coverage_deficit": null,
+      "status": "UNEVALUATED"
+    },
+    "counterexamples_surfaced": 0,
+    "candidate_counterexamples": [],
+    "evidence": {
+      "independent_replication": true,
+      "independent_replication_status": "REPORTED_AVAILABLE",
+      "unresolved_premises": 3,
+      "closure": {
+        "algorithm": "EMCD",
+        "emc_branch": "EMC-XII",
+        "claim": "CLAIM-ENEURO100-CENTURY-ATLAS",
+        "required_premises": 5,
+        "verified": 2,
+        "missing": 2,
+        "contradicted": 0,
+        "incompatible": 1,
+        "completion_fraction": 0.4,
+        "weighted_closure_deficit": 3.0,
+        "normalized_closure_deficit": 0.6,
+        "closed": false,
+        "applicable_rules": [
+          "SEP-080"
+        ],
+        "bar_increment": 0,
+        "premise_states": {
+          "PREM-HOST": "incompatible",
+          "PREM-IDENTITY": "missing",
+          "PREM-TEMPORAL-SPLIT": "verified",
+          "PREM-SHIFT-CALIBRATION": "missing",
+          "PREM-INDEPENDENT-REPLICATION": "verified"
+        },
+        "input_snapshot_digest": "0d35be08566237c77ea1665f2f00c09ecac6e9327fcbb93660efb2915e51f383"
+      }
+    },
+    "claim_verdicts": {
+      "observed_sample_bound": {
+        "status": "VERIFIED"
+      },
+      "interval_censored_bound": {
+        "status": "VERIFIED"
+      },
+      "population_generalization": {
+        "status": "UNEVALUATED"
+      },
+      "structural_identifiability": {
+        "status": "PARTIAL"
+      },
+      "numerical_stability": {
+        "status": "UNEVALUATED"
+      },
+      "cross_host_transport": {
+        "status": "INCOMPATIBLE"
+      },
+      "formal_proof": {
+        "status": "UNEVALUATED"
+      }
+    },
+    "established_results": [
+      "Observed-sample squared_error fibre lower bound computed over 29 exact observations."
+    ],
+    "open_obstructions": [
+      {
+        "code": "IDENTITY_UNEVALUATED",
+        "rule": "SEP-094",
+        "detail": "Identity audit status is 'UNEVALUATED'."
+      },
+      {
+        "code": "CALIBRATION_UNEVALUATED",
+        "rule": "SEP-093",
+        "detail": "Calibration status is 'UNEVALUATED' (provenance: UNEVALUATED)."
+      }
+    ],
+    "governance": {
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "bar_increment": 0,
+      "formal_lean_kernel_compiled": false,
+      "host_c_created": false
+    },
+    "verdict": {
+      "data_origin": "USER_SUPPLIED",
+      "research_use": "BLOCKED_INCOMPATIBLE_HOST",
+      "clinical_use": "BLOCKED",
+      "external_validation": true,
+      "automatic_resolution": false,
+      "bar_increment": 0
+    }
+  }
+}

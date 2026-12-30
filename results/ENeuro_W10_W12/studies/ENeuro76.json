@@ -1,0 +1,130 @@
+{
+  "study_id": "ENeuro76",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Streamed 49,152-Probe GPL4611 Resolution of the Lifespan Human PFC SLC12A5/SLC12A2 Chloride Switch",
+  "domain_id": "ND05",
+  "wave": "W10",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "lifespan_pfc_kcc2_minus_nkcc1_age_rho",
+  "primary_metric_value": 0.422301471018896,
+  "primary_p_value": 4.64530146350939e-13,
+  "focal_genes": [
+    "SLC12A5",
+    "SLC12A2",
+    "GAD1",
+    "GAD2",
+    "WNK1",
+    "STK39"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro76",
+    "study_num": 76,
+    "wave": "W10",
+    "domain_id": "ND05",
+    "title": "Streamed 49,152-Probe GPL4611 Resolution of the Lifespan Human PFC SLC12A5/SLC12A2 Chloride Switch",
+    "rescues_prior_study": "ENeuro48_GPL4611",
+    "bridge_ids": [
+      "BRIDGE-001",
+      "BRIDGE-004"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0001",
+      "HYP-EC-0022"
+    ],
+    "focal_genes": [
+      "SLC12A5",
+      "SLC12A2",
+      "GAD1",
+      "GAD2",
+      "WNK1",
+      "STK39"
+    ],
+    "datasets_used": [
+      "GEO:GPL4611_Streamed49152",
+      "GEO:GSE30272_N269",
+      "GEO:GSE168408_GA22",
+      "GTEx_v8:Brain13"
+    ],
+    "n_streams": 4,
+    "algorithms_invoked": [
+      "enter_genomics.v17_guards.resolve_annotation_aware_orthologs",
+      "enter_genomics.v17_guards.check_design_identifiability",
+      "enter_neuro.logarithmic_aging_drift_regime_classifier",
+      "enter_cell.compute_gene_universe_certificate"
+    ],
+    "primary_metric_name": "lifespan_pfc_kcc2_minus_nkcc1_age_rho",
+    "primary_metric_value": 0.422301471018896,
+    "primary_p_value": 4.64530146350939e-13,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro76_SC1",
+        "axis": "gse30272_lifespan_kcc2_nkcc1_switch_rho",
+        "stat_value": 0.422301471018896,
+        "p_value": 4.64530146350939e-13,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro76_SC2",
+        "axis": "postnatal_vs_fetal_pfc_kcc2_switch",
+        "stat_value": 8774.0,
+        "p_value": 2.929134067586977e-23,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro76_SC3",
+        "axis": "slc12a5_gad1_inhibitory_maturation_coupling",
+        "stat_value": 0.1868211606157564,
+        "p_value": 0.0020912259678969227,
+        "supported": true
+      }
+    ],
+    "details": {
+      "gpl4611_total_probes_streamed": 49152,
+      "n_gse30272_pfc_donors": 269,
+      "probe_counts_resolved": {
+        "PVALB": 2,
+        "WNK1": 2,
+        "GAD1": 12,
+        "SLC12A5": 1,
+        "STK39": 1,
+        "SLC12A2": 1,
+        "GAD2": 1
+      },
+      "ortholog_kcc2_resolved": true,
+      "ortholog_nkcc1_resolved": true,
+      "design_identifiable": true,
+      "design_condition_number": 128.827599,
+      "log_drift_regime": "QUARANTINED_DOMAIN",
+      "gse168408_ga22_snrna_cells": 11660,
+      "gse168408_ga22_genes": 32738,
+      "gene_universe_weighted_coverage": 1.0,
+      "gtex_brain13_kcc2_to_nkcc1_ratio": 4.505979724634621
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

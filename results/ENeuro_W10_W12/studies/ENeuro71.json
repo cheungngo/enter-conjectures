@@ -1,0 +1,122 @@
+{
+  "study_id": "ENeuro71",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Awake Cross-Species Visual-Semantic Trajectory Homology & Schoenberg Euclidean Embeddability",
+  "domain_id": "ND01",
+  "wave": "W10",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "things_meg_awake_trajectory_spearman_rho",
+  "primary_metric_value": 0.9816558318640546,
+  "primary_p_value": 7.588281501753735e-203,
+  "focal_genes": [
+    "PVALB",
+    "RORB",
+    "CUX2",
+    "SYN1",
+    "GRIN2A"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro71",
+    "study_num": 71,
+    "wave": "W10",
+    "domain_id": "ND01",
+    "title": "Awake Cross-Species Visual-Semantic Trajectory Homology & Schoenberg Euclidean Embeddability",
+    "rescues_prior_study": "ENeuro09",
+    "bridge_ids": [
+      "BRIDGE-004",
+      "BRIDGE-008"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0004",
+      "HYP-EC-0020"
+    ],
+    "focal_genes": [
+      "PVALB",
+      "RORB",
+      "CUX2",
+      "SYN1",
+      "GRIN2A"
+    ],
+    "datasets_used": [
+      "OpenNeuro:ds004212",
+      "OpenNeuro:ds004192",
+      "OpenNeuro:ds003989",
+      "DANDI:000363",
+      "GEO:GSE207334"
+    ],
+    "n_streams": 5,
+    "algorithms_invoked": [
+      "enter_neuro.cross_species_cka_rsa_audit",
+      "enter_neuro.schoenberg_euclidean_gram_embeddability",
+      "entermol.chemspace.embeddability.audit_schoenberg_euclidean_embeddability",
+      "enter_genomics.acquisition.audit_distance_realizability",
+      "enter_genomics.identification.audit_projected_identifiability"
+    ],
+    "primary_metric_name": "things_meg_awake_trajectory_spearman_rho",
+    "primary_metric_value": 0.9816558318640546,
+    "primary_p_value": 7.588281501753735e-203,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro71_SC1",
+        "axis": "awake_meg_trajectory_homology",
+        "stat_value": 0.9816558318640546,
+        "p_value": 7.588281501753735e-203,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro71_SC2",
+        "axis": "human_macaque_cka_second_order",
+        "stat_value": 0.22545157816712283,
+        "p_value": 0.016,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro71_SC3",
+        "axis": "human_macaque_epi_quantile_alignment",
+        "stat_value": 0.9986948004009163,
+        "p_value": 6.411692759496902e-30,
+        "supported": true
+      }
+    ],
+    "details": {
+      "rescued_prior_eneuro09_p": 0.704,
+      "n_meg_timepoints": 281,
+      "n_semantic_dims": 66,
+      "n_things_fmri_trials": 29520,
+      "n_mouse_000363_units": 1667,
+      "n_gse207334_multiome_cells": 56938,
+      "n_gse207334_pvalb_cells": 2611,
+      "human_macaque_linear_cka": 0.22545157816712283,
+      "human_mouse_linear_cka": 0.04917601417754906,
+      "schoenberg_embeddable_entermol": false,
+      "distance_realizable_eg_acq": "EUCLIDEAN_REALIZABLE",
+      "projected_identifiability_status": "STRUCTURALLY_IDENTIFIED"
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

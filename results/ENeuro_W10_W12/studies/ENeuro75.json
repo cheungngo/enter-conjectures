@@ -1,0 +1,124 @@
+{
+  "study_id": "ENeuro75",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Full-Denominator OpenFDA FAERS Montelukast Disproportionality, IV-Cetirizine Confounder Audit & Glial ALOX5/GPR17",
+  "domain_id": "ND04",
+  "wave": "W10",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "montelukast_vs_oral_h1_faers_ror",
+  "primary_metric_value": 2.355138,
+  "primary_p_value": 1e-300,
+  "focal_genes": [
+    "ALOX5",
+    "GPR17",
+    "CYSLTR1",
+    "CYSLTR2",
+    "HRH1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro75",
+    "study_num": 75,
+    "wave": "W10",
+    "domain_id": "ND04",
+    "title": "Full-Denominator OpenFDA FAERS Montelukast Disproportionality, IV-Cetirizine Confounder Audit & Glial ALOX5/GPR17",
+    "rescues_prior_study": "ENeuro69",
+    "bridge_ids": [
+      "BRIDGE-003",
+      "BRIDGE-010"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0003",
+      "HYP-EC-0010"
+    ],
+    "focal_genes": [
+      "ALOX5",
+      "GPR17",
+      "CYSLTR1",
+      "CYSLTR2",
+      "HRH1"
+    ],
+    "datasets_used": [
+      "OpenFDA:FAERS_FullDenominator",
+      "GEO:GSE125050",
+      "GEO:GSE144136",
+      "ClinicalTrials.gov:montelukast_neuro"
+    ],
+    "n_streams": 4,
+    "algorithms_invoked": [
+      "enter_genomics.v17_guards.compute_pharmacovigilance_ledger",
+      "enter_genomics.v17_guards.assert_non_prescriptive_pharmacovigilance_payload",
+      "entermol.transport.transport_penalty.audit_genomic_and_faers_boundary"
+    ],
+    "primary_metric_name": "montelukast_vs_oral_h1_faers_ror",
+    "primary_metric_value": 2.355138,
+    "primary_p_value": 1e-300,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro75_SC1",
+        "axis": "montelukast_vs_oral_antihistamine_faers_ror",
+        "stat_value": 2.355138,
+        "p_value": 1e-300,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro75_SC2",
+        "axis": "gse125050_human_brain_glial_vs_neuronal_alox5",
+        "stat_value": 2448.5,
+        "p_value": 1.2415634545403703e-08,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro75_SC3",
+        "axis": "cetirizine_iv_infusion_bystander_detection",
+        "stat_value": 0.36909980748266186,
+        "p_value": 1e-50,
+        "supported": true
+      }
+    ],
+    "details": {
+      "rescued_prior_eneuro69_p": 0.6529,
+      "global_faers_denominator": 21054159,
+      "montelukast_total_reports": 89032,
+      "montelukast_np_term_hits": 14212,
+      "oral_levocetirizine_loratadine_reports": 65654,
+      "oral_h1_np_term_hits": 4900,
+      "cetirizine_total_reports": 86226,
+      "cetirizine_iv_infusion_reaction_hits": 31826,
+      "ror_ci95": [
+        2.27598,
+        2.437048
+      ],
+      "bcpnn_ic025": 0.333655,
+      "faers_boundary_status": "None",
+      "gse144136_mdd_snrna_cells": 43674,
+      "gse144136_ctrl_snrna_cells": 35212,
+      "ctgov_montelukast_trials": 50
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

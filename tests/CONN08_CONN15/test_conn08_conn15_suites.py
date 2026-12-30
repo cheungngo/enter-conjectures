@@ -33,8 +33,8 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_conn08_conn15_metadata_and_manifest_verification():
-    _check(enter_conjectures.__version__ == "155.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.139.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures.__version__ == "156.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.140.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
     for s in SUITES:
         _check(s in enter_conjectures.__suites__, f"{s} missing from __suites__")
     _check(len(enter_conjectures.__suites__) == 158, f"Expected 132 suites, got {len(enter_conjectures.__suites__)}")
@@ -62,9 +62,9 @@ def test_conn08_conn15_zero_bare_asserts_and_zero_path_leaks():
 
 
 def test_conn08_conn15_decoupled_grading_and_drift_127():
-    sg = json.loads((REPO_ROOT / "results/grader/study_grades_10213.json").read_text(encoding="utf-8"))
-    fg = json.loads((REPO_ROOT / "results/grader/finding_grades_all_10213_studies.json").read_text(encoding="utf-8"))
-    _check(sg["n_studies"] == 10213, f"Expected 10213 studies, got {sg['n_studies']}")
+    sg = json.loads((REPO_ROOT / "results/grader/study_grades_10243.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO_ROOT / "results/grader/finding_grades_all_10243_studies.json").read_text(encoding="utf-8"))
+    _check(sg["n_studies"] == 10243, f"Expected 10243 studies, got {sg['n_studies']}")
     cs = [s for s in sg["studies"] if s["suite"] in SUITES]
     cf = [f for f in fg["findings"] if f["suite"] in SUITES]
     _check(len(cs) == 56 and len(cf) == 56, f"Expected 56 CONN08-CONN15 entries, got {len(cs)}/{len(cf)}")

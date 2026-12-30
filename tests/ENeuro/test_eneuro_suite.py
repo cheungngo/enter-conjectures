@@ -1,4 +1,4 @@
-"""Regression & forensic integrity tests for Suite ENeuro (ENeuro_ALL_01_70_R2, v155.0.0, DRIFT-151)."""
+"""Regression & forensic integrity tests for Suite ENeuro (ENeuro_ALL_01_70_R2, v156.0.0, DRIFT-151)."""
 
 import ast
 import json
@@ -18,33 +18,33 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_v155_package_and_grader_counts() -> None:
-    _check(enter_conjectures.__version__ == "155.0.0", f"Expected 155.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.139.0", f"Expected 2.139.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.139.0", f"Expected grader 2.139.0, got {enter_conjectures_grader.__version__}")
+    _check(enter_conjectures.__version__ == "156.0.0", f"Expected 156.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.140.0", f"Expected 2.140.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.140.0", f"Expected grader 2.140.0, got {enter_conjectures_grader.__version__}")
     _check(len(enter_conjectures.__suites__) == 158, f"Expected 158 suites, got {len(enter_conjectures.__suites__)}")
     _check("ENeuro" in enter_conjectures.__suites__, "ENeuro missing from __suites__")
 
-    sg = json.loads((REPO / "results/grader/study_grades_10213.json").read_text(encoding="utf-8"))
-    fg = json.loads((REPO / "results/grader/finding_grades_all_10213_studies.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO / "results/grader/study_grades_10243.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO / "results/grader/finding_grades_all_10243_studies.json").read_text(encoding="utf-8"))
     dr = json.loads((REPO / "results/grader/legacy_drift_audit.json").read_text(encoding="utf-8"))
-    _check(len(sg["studies"]) == 10213, f"Expected 10213 graded studies, got {len(sg['studies'])}")
-    _check(len(fg["findings"]) == 10213, f"Expected 10213 graded findings, got {len(fg['findings'])}")
+    _check(len(sg["studies"]) == 10243, f"Expected 10243 graded studies, got {len(sg['studies'])}")
+    _check(len(fg["findings"]) == 10243, f"Expected 10243 graded findings, got {len(fg['findings'])}")
     dr_list = dr["issues"] if isinstance(dr, dict) else dr
-    _check(len(dr_list) == 151, f"Expected 151 drift issues, got {len(dr_list)}")
+    _check(len(dr_list) == 152, f"Expected 152 drift issues, got {len(dr_list)}")
     _check(any(d.get("issue_id") == "DRIFT-151" for d in dr_list), "DRIFT-151 missing from drift audit")
 
 
 def test_eneuro_decoupled_grading_and_tiers() -> None:
-    fg = json.loads((REPO / "results/grader/finding_grades_all_10213_studies.json").read_text(encoding="utf-8"))
-    sg = json.loads((REPO / "results/grader/study_grades_10213.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO / "results/grader/finding_grades_all_10243_studies.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO / "results/grader/study_grades_10243.json").read_text(encoding="utf-8"))
 
     en_s = [s for s in sg["studies"] if s["suite"] == "ENeuro"]
     en_f = [f for f in fg["findings"] if f["suite"] == "ENeuro"]
-    _check(len(en_s) == 70, f"Expected 70 ENeuro studies, got {len(en_s)}")
-    _check(len(en_f) == 70, f"Expected 70 ENeuro findings, got {len(en_f)}")
+    _check(len(en_s) == 100, f"Expected 70 ENeuro studies, got {len(en_s)}")
+    _check(len(en_f) == 100, f"Expected 70 ENeuro findings, got {len(en_f)}")
     _check(all(s["rigor_tier"] == "S1_GOLD" for s in en_s), "Non-S1_GOLD rigor tier in ENeuro")
     tiers = Counter(f["finding_tier"] for f in en_f)
-    exp = {"A+": 49, "A": 11, "B": 5, "D": 5}
+    exp = {"A+": 71, "A": 13, "B": 9, "D": 7}
     _check(dict(tiers) == exp, f"Unexpected ENeuro tiers: {dict(tiers)} != {exp}")
 
     by_id = {f["study_id"]: f["finding_tier"] for f in en_f}
@@ -99,16 +99,16 @@ def test_eneuro_kg_kis_and_readme_convergence() -> None:
     _check(kis.get("all_passed") is True and kis.get("passed_rules") == 30, f"KIS validation failed: {kis}")
 
     prov = json.loads((REPO / "connections/knowledge/provenance/source_manifest.json").read_text(encoding="utf-8"))
-    _check(prov.get("source_release") == "v155.0.0", f"Expected v155.0.0, got {prov.get('source_release')}")
+    _check(prov.get("source_release") == "v156.0.0", f"Expected v156.0.0, got {prov.get('source_release')}")
     _check(len(prov.get("discrepancies", [])) == 3, f"Expected 3 upstream discrepancies, got {len(prov.get('discrepancies', []))}")
 
     readme = (REPO / "README.md").read_text(encoding="utf-8")
     for anchor in (
-        "version: 155.0.0",
-        "total_studies: 10213",
+        "version: 156.0.0",
+        "total_studies: 10243",
         "total_suites: 158",
-        "s1_gold_studies: 10039",
-        "tier_a_plus_findings: 6176",
+        "s1_gold_studies: 10069",
+        "tier_a_plus_findings: 6198",
         "## Suite `ENeuro`",
         "DRIFT-151",
         "30/30",

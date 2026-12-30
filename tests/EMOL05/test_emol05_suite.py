@@ -34,8 +34,8 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_emol05_metadata_and_manifest_verification():
-    _check(enter_conjectures.__version__ == "155.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.139.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures.__version__ == "156.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.140.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
     _check("EMOL05" in enter_conjectures.__suites__, "EMOL05 missing from __suites__")
     _check(len(enter_conjectures.__suites__) == 158, f"Expected 132 suites, got {len(enter_conjectures.__suites__)}")
     _check(len(EXPECTED_STUDIES) == 27, f"Expected 27 EMOL05 studies, got {len(EXPECTED_STUDIES)}")
@@ -62,9 +62,9 @@ def test_emol05_zero_bare_asserts_and_zero_path_leaks():
 
 
 def test_emol05_decoupled_grading_and_drift_122():
-    sg = json.loads((REPO_ROOT / "results/grader/study_grades_10213.json").read_text(encoding="utf-8"))
-    fg = json.loads((REPO_ROOT / "results/grader/finding_grades_all_10213_studies.json").read_text(encoding="utf-8"))
-    _check(sg["n_studies"] == 10213, f"Expected 10213 studies, got {sg['n_studies']}")
+    sg = json.loads((REPO_ROOT / "results/grader/study_grades_10243.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO_ROOT / "results/grader/finding_grades_all_10243_studies.json").read_text(encoding="utf-8"))
+    _check(sg["n_studies"] == 10243, f"Expected 10243 studies, got {sg['n_studies']}")
     em5_s = [s for s in sg["studies"] if s["suite"] == "EMOL05"]
     em5_f = [f for f in fg["findings"] if f["suite"] == "EMOL05"]
     _check(len(em5_s) == 27 and len(em5_f) == 27, "EMOL05 count != 27 in grader output")

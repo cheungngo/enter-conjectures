@@ -40,67 +40,67 @@
 - Status: `PRIORITIZED` | Tier: `K1_CANONICAL_CONVERGENT` | Priority: `98.0` | Causal Status: `L2_OBSERVATIONAL_ASSOCIATION`
 - Falsification Criteria: Independent multi-ancestry replication shows null effect (95% CI spans null) after cell-type deconvolution; Colocalization PP.H3 >= 0.80 with PP.H4 < 0.20 rules out shared causal variant
 
-### HYP-EC-0039: Investigate predicted unexplored link: Predicted unexplored bridge: STIM1 <-> ATP5F1A (Adamic-Adar=3.88)
+### HYP-EC-0039: Investigate predicted unexplored link: Predicted unexplored bridge: STIM1 <-> C9orf72 (Adamic-Adar=2.86)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0040: Investigate predicted unexplored link: Predicted unexplored bridge: STIM1 <-> C9orf72 (Adamic-Adar=2.86)
+### HYP-EC-0040: Investigate predicted unexplored link: Predicted unexplored bridge: STIM1 <-> VHL (Adamic-Adar=2.75)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0041: Investigate predicted unexplored link: Predicted unexplored bridge: ATP5F1A <-> NUP153 (Adamic-Adar=3.55)
+### HYP-EC-0041: Investigate predicted unexplored link: Predicted unexplored bridge: LMNB1 <-> VHL (Adamic-Adar=3.00)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0042: Investigate predicted unexplored link: Predicted unexplored bridge: LMNB1 <-> VHL (Adamic-Adar=2.80)
+### HYP-EC-0042: Investigate predicted unexplored link: Predicted unexplored bridge: STIM1 <-> NUCLEAR_LAMINA (Adamic-Adar=3.97)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0043: Investigate predicted unexplored link: Predicted unexplored bridge: STIM1 <-> NUCLEAR_LAMINA (Adamic-Adar=3.54)
+### HYP-EC-0043: Investigate predicted unexplored link: Predicted unexplored bridge: TPE_OLD <-> ATP5F1A (Adamic-Adar=2.84)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0044: Investigate predicted unexplored link: Predicted unexplored bridge: C4A <-> LMNB1 (Adamic-Adar=3.03)
+### HYP-EC-0044: Investigate predicted unexplored link: Predicted unexplored bridge: C4A <-> TPE_OLD (Adamic-Adar=3.14)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0045: Investigate predicted unexplored link: Predicted unexplored bridge: ODC1 <-> ATP5F1A (Adamic-Adar=3.41)
+### HYP-EC-0045: Investigate predicted unexplored link: Predicted unexplored bridge: QUIESCENCE <-> ATP5F1A (Adamic-Adar=3.07)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0046: Investigate predicted unexplored link: Predicted unexplored bridge: LMNA <-> C4A (Adamic-Adar=4.48)
+### HYP-EC-0046: Investigate predicted unexplored link: Predicted unexplored bridge: C4A <-> QUIESCENCE (Adamic-Adar=3.66)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0047: Investigate predicted unexplored link: Predicted unexplored bridge: ODC1 <-> C4A (Adamic-Adar=3.03)
+### HYP-EC-0047: Investigate predicted unexplored link: Predicted unexplored bridge: ODC1 <-> C4A (Adamic-Adar=3.71)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0048: Investigate predicted unexplored link: Predicted unexplored bridge: C4A <-> QUIESCENCE (Adamic-Adar=2.98)
+### HYP-EC-0048: Investigate predicted unexplored link: Predicted unexplored bridge: LMNB1 <-> TXNDC16 (Adamic-Adar=3.03)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0049: Investigate predicted unexplored link: Predicted unexplored bridge: LMNB1 <-> TXNDC16 (Adamic-Adar=2.83)
+### HYP-EC-0049: Investigate predicted unexplored link: Predicted unexplored bridge: C4A <-> SARM1 (Adamic-Adar=2.88)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0050: Investigate predicted unexplored link: Predicted unexplored bridge: C4A <-> SARM1 (Adamic-Adar=2.68)
+### HYP-EC-0050: Investigate predicted unexplored link: Predicted unexplored bridge: C4A <-> CCDC71L (Adamic-Adar=3.08)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0051: Investigate predicted unexplored link: Predicted unexplored bridge: LMNA <-> SARM1 (Adamic-Adar=3.72)
+### HYP-EC-0051: Investigate predicted unexplored link: Predicted unexplored bridge: IL7R <-> NUCLEAR_LAMINA (Adamic-Adar=2.85)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0052: Investigate predicted unexplored link: Predicted unexplored bridge: EIF5A <-> NUCLEAR_LAMINA (Adamic-Adar=3.56)
+### HYP-EC-0052: Investigate predicted unexplored link: Predicted unexplored bridge: EIF5A <-> NUCLEAR_LAMINA (Adamic-Adar=3.55)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0053: Investigate predicted unexplored link: Predicted unexplored bridge: NUCLEAR_LAMINA <-> DOHH (Adamic-Adar=2.65)
+### HYP-EC-0053: Investigate predicted unexplored link: Predicted unexplored bridge: LMNA <-> C9orf72 (Adamic-Adar=2.85)
 - Status: `PROPOSED` | Tier: `K4_SPECULATIVE_EXPLORATORY` | Priority: `82.3` | Causal Status: `L0_HYPOTHESIS_ONLY`
 - Falsification Criteria: Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20); Negative-control permutation shows link score within null expectation
 
-### HYP-EC-0018: Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 66 studies
+### HYP-EC-0018: Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 69 studies
 - Status: `PRIORITIZED` | Tier: `K1_ESTABLISHED` | Priority: `79.55` | Causal Status: `L2_OBSERVATIONAL_ASSOCIATION`
 - Falsification Criteria: Independent multi-ancestry replication shows null effect (95% CI spans null) after cell-type deconvolution; Colocalization PP.H3 >= 0.80 with PP.H4 < 0.20 rules out shared causal variant
 
@@ -108,11 +108,11 @@
 - Status: `PRIORITIZED` | Tier: `K1_ESTABLISHED` | Priority: `78.95` | Causal Status: `L2_OBSERVATIONAL_ASSOCIATION`
 - Falsification Criteria: Independent multi-ancestry replication shows null effect (95% CI spans null) after cell-type deconvolution; Colocalization PP.H3 >= 0.80 with PP.H4 < 0.20 rules out shared causal variant
 
-### HYP-EC-0012: Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 8 suites (33 studies)
+### HYP-EC-0012: Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 8 suites (34 studies)
 - Status: `PRIORITIZED` | Tier: `K1_ESTABLISHED` | Priority: `78.25` | Causal Status: `L2_OBSERVATIONAL_ASSOCIATION`
 - Falsification Criteria: Independent multi-ancestry replication shows null effect (95% CI spans null) after cell-type deconvolution; Colocalization PP.H3 >= 0.80 with PP.H4 < 0.20 rules out shared causal variant
 
-### HYP-EC-0017: Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 16 suites (66 studies)
+### HYP-EC-0017: Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 17 suites (69 studies)
 - Status: `PRIORITIZED` | Tier: `K1_ESTABLISHED` | Priority: `78.25` | Causal Status: `L2_OBSERVATIONAL_ASSOCIATION`
 - Falsification Criteria: Independent multi-ancestry replication shows null effect (95% CI spans null) after cell-type deconvolution; Colocalization PP.H3 >= 0.80 with PP.H4 < 0.20 rules out shared causal variant
 
@@ -152,7 +152,7 @@
 - Status: `PRIORITIZED` | Tier: `KX_CONFLICTING` | Priority: `72.0` | Causal Status: `L1_EXPLORATORY`
 - Falsification Criteria: Harmonized re-analysis under identical covariates/deconvolution eliminates effect divergence; Primary artifact audit confirms metadata drift rather than biological contradiction
 
-### HYP-EC-0024: Resolve CONTEXT_DEPENDENCE on GENE:ATP5F1A: CLM-CONN02Cv0-000 vs CLM-jTranslPSY012-000
+### HYP-EC-0024: Resolve CONTEXT_DEPENDENCE on GENE:ATP5F1A: CLM-CONN02Cv0-000 vs CLM-ENeuro94-000
 - Status: `PRIORITIZED` | Tier: `KX_CONFLICTING` | Priority: `72.0` | Causal Status: `L1_EXPLORATORY`
 - Falsification Criteria: Harmonized re-analysis under identical covariates/deconvolution eliminates effect divergence; Primary artifact audit confirms metadata drift rather than biological contradiction
 

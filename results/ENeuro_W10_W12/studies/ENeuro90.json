@@ -1,0 +1,126 @@
+{
+  "study_id": "ENeuro90",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "ALS Precision ASO Pharmacovigilance (Tofersen vs Riluzole/Edaravone), HYP-EC-0052 (LMNA-SARM1) & Knockdown Fragility",
+  "domain_id": "ND08",
+  "wave": "W11",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "tofersen_it_pleocytosis_vs_oral_als_ror",
+  "primary_metric_value": 6.769024,
+  "primary_p_value": 5.726999427534844e-10,
+  "focal_genes": [
+    "SOD1",
+    "SARM1",
+    "LMNA",
+    "NMNAT2",
+    "STMN2",
+    "UNC13A",
+    "TARDBP",
+    "NEFL"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro90",
+    "study_num": 90,
+    "wave": "W11",
+    "domain_id": "ND08",
+    "title": "ALS Precision ASO Pharmacovigilance (Tofersen vs Riluzole/Edaravone), HYP-EC-0052 (LMNA-SARM1) & Knockdown Fragility",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-010",
+      "BRIDGE-016"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0052",
+      "HYP-EC-0038",
+      "HYP-EC-0010"
+    ],
+    "focal_genes": [
+      "SOD1",
+      "SARM1",
+      "LMNA",
+      "NMNAT2",
+      "STMN2",
+      "UNC13A",
+      "TARDBP",
+      "NEFL"
+    ],
+    "datasets_used": [
+      "OpenFDA:TOFERSEN_RILUZOLE_EDARAVONE",
+      "ClinicalTrials.gov:als_precision",
+      "GTEx_v8:54Tissues_Brain13",
+      "spatialLIBD:151673_Visium"
+    ],
+    "n_streams": 4,
+    "algorithms_invoked": [
+      "entermol.network.pruning_fragility.audit_pathway_knockdown_fragility_and_repair",
+      "enter_neuro.pruned_subnetwork_cue_fragility_audit",
+      "enter_mr.classical.anderson_rubin_test",
+      "enter_genomics.v17_guards.compute_pharmacovigilance_ledger"
+    ],
+    "primary_metric_name": "tofersen_it_pleocytosis_vs_oral_als_ror",
+    "primary_metric_value": 6.769024,
+    "primary_p_value": 5.726999427534844e-10,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro90_SC1",
+        "axis": "tofersen_intrathecal_pleocytosis_radiculitis_faers_ror",
+        "stat_value": 6.769024,
+        "p_value": 5.726999427534844e-10,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro90_SC2",
+        "axis": "hyp_ec_0052_lmna_sarm1_gtex54_divergence",
+        "stat_value": 0.307871164474938,
+        "p_value": 0.02352726130140429,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro90_SC3",
+        "axis": "anderson_rubin_brain13_lmna_sarm1_test",
+        "stat_value": 165.81632653061223,
+        "p_value": 1.3059618810416382e-28,
+        "supported": true
+      }
+    ],
+    "details": {
+      "tofersen_reports": 131,
+      "tofersen_it_neuro_hits": 21,
+      "riluzole_edaravone_reports": 2953,
+      "riluzole_hepatotoxicity_hits": 40,
+      "hyp_ec_0052_gtex54_rho": 0.307871164474938,
+      "hyp_ec_0052_visium_3639_rho": 0.03501376646000078,
+      "hyp_ec_0052_visium_p": 0.034678152191254266,
+      "knockdown_fragility_regime": "STABLE_SELECTIVE_SUBNETWORK",
+      "entermol_knockdown_selectivity": "bot_MISS",
+      "anderson_rubin_strength": "misspecified_or_heterogeneous",
+      "ctgov_als_trials": 50
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

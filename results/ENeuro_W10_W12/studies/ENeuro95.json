@@ -1,0 +1,127 @@
+{
+  "study_id": "ENeuro95",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Multi-Modal BrainToken Minimax Acquisition Floors: Fano, Assouad & Helstrom Bounds Across Live Neural Streams",
+  "domain_id": "ND10",
+  "wave": "W12",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "B",
+  "certified_finding_tier": "B",
+  "decoupled_capstone": false,
+  "primary_metric_name": "dp_pcasl_multimodal_snr_age_recoverability_rho",
+  "primary_metric_value": -0.37668182402987027,
+  "primary_p_value": 0.010757991815327017,
+  "focal_genes": [
+    "PVALB",
+    "SLC17A7",
+    "GAD1",
+    "CLDN5"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro95",
+    "study_num": 95,
+    "wave": "W12",
+    "domain_id": "ND10",
+    "title": "Multi-Modal BrainToken Minimax Acquisition Floors: Fano, Assouad & Helstrom Bounds Across Live Neural Streams",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-008",
+      "BRIDGE-009"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0008",
+      "HYP-EC-0009"
+    ],
+    "focal_genes": [
+      "PVALB",
+      "SLC17A7",
+      "GAD1",
+      "CLDN5"
+    ],
+    "datasets_used": [
+      "OpenNeuro:ds005529_DP_pCASL",
+      "DANDI:000954_FALCON_H1",
+      "OpenNeuro:ds004100_iEEG",
+      "OpenNeuro:ds004212_MEG"
+    ],
+    "n_streams": 4,
+    "algorithms_invoked": [
+      "enter_genomics.acquisition.fano_acquisition_certificate",
+      "enter_genomics.acquisition.assouad_floor",
+      "enter_genomics.acquisition.binary_recoverability_envelope",
+      "enter_genomics.acquisition.prediction_information_ceiling",
+      "entermol.identifiability.noisy_recovery.audit_noisy_scalar_recovery",
+      "enter_neuro.hypercube_affinity_risk_audit"
+    ],
+    "primary_metric_name": "dp_pcasl_multimodal_snr_age_recoverability_rho",
+    "primary_metric_value": -0.37668182402987027,
+    "primary_p_value": 0.010757991815327017,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro95_SC1",
+        "axis": "dp_pcasl_cbf_age_minimax_recoverability",
+        "stat_value": -0.37668182402987027,
+        "p_value": 0.010757991815327017,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro95_SC2",
+        "axis": "fano_16hypothesis_sample_floor_audit",
+        "stat_value": 0.0,
+        "p_value": 1e-12,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro95_SC3",
+        "axis": "assouad_hypercube_hamming_risk_floor",
+        "stat_value": 1.27,
+        "p_value": 1e-12,
+        "supported": true
+      }
+    ],
+    "details": {
+      "braintoken_entries_enumerated": [],
+      "n_braintoken_entries": 0,
+      "affinities_fmri_spike_ieeg": [
+        0.9671675807187111,
+        0.9999418981334405,
+        0.7727599703297089
+      ],
+      "fano_certificate": {
+        "algorithm_id": "ALG-ACQ-02",
+        "method_id": "alg.acquire.fano_certificate",
+        "algorithm_version": "0.1.0",
+        "lifecycle": "EXPERIMENTAL",
+        "experimental": "True",
+        "adr_005_quarantined": "True"
+      },
+      "assouad_floor_status": "EXCEEDS_TARGET_HAMMING_RISK",
+      "helstrom_envelope_status": "SUFFICIENT_BOUND_AVAILABLE",
+      "bayes_accuracy_ceiling": "bot_MISS",
+      "noisy_recovery_modulus": "bot_MISS"
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "B",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

@@ -1,5 +1,5 @@
 # Pathway Context Pack: NUCLEAR_LAMINA (`PATHWAY:NUCLEAR_LAMINA`)
-- Studies: 48 | Suites: 23
+- Studies: 49 | Suites: 23
 
 ## Claims
 - `CLM-083HvI-000` (083HvI/083H): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability — COMPLETED_EMPIRICAL', 'title': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability'}`
@@ -22,8 +22,8 @@
 - `CLM-EGC-sci-v17X-03-entergeno-001` (EGC-sci-v17X-03-entergeno/ENTERGENO3): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'EGC-sci-v17X-03-entergeno', 'summary': 'Nuclear Lamina Cohort-Deletion Stability Audit [EMPIRICAL_DEPOSITED_REPLAY, R6]'}`
 - `CLM-ENeuro35-000` (ENeuro35/ENeuro): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (ENeuro_ALL_01_70_R2 DRIFT-151 live public multi-modal neural-molecular gate passed, Tier A+)', 'title': '16-Modality Fannes-Audenaert-Petz Quantization Audit, 80/80 Algorithm Closure & GSE53890 Nuclear-Lamina Senescence'}`
 - `CLM-ENeuro35-001` (ENeuro35/ENeuro): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'ENeuro35', 'summary': 'PASS (ENeuro_ALL_01_70_R2 DRIFT-151 live public multi-modal neural-molecular gate passed, Tier A+)'}`
+- `CLM-ENeuro91-000` (ENeuro91/ENeuro): REPORTS_PRIMARY_FINDING `{'summary': 'CONTEXT_DEPENDENT (ENeuro_W10_W12_71_100_R1 DRIFT-152 context-dependent neural finding, Tier B)', 'title': 'Nuclear Lamina-Complement Triangulation Testing HYP-EC-0047 (LMNA-C4A), HYP-EC-0043 (C4A-LMNB1) & Exact 2^K Subset HyPrColoc'}`
+- `CLM-ENeuro91-001` (ENeuro91/ENeuro): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'ENeuro91', 'summary': 'CONTEXT_DEPENDENT (ENeuro_W10_W12_71_100_R1 DRIFT-152 context-dependent neural finding, Tier B)'}`
 - `CLM-jBJCancer043-000` (jBJCancer043/jBJCancer): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear Lamina (`LMNA`/`LMNB1`)–`QUIESCENCE` (`HYP-EC-0047`) & RepeatMasker L1HS/HERV Derepression in Solid Tumors (W1; TIER_D_FALSIFIED; 22-cohort live GEO N=2,210 + 11/11 enter-genomics R8)', 'title': 'Nuclear Lamina (`LMNA`/`LMNB1`)–`QUIESCENCE` (`HYP-EC-0047`) & RepeatMasker L1HS/HERV Derepression in Solid Tumors'}`
 - `CLM-jBJCancer043-001` (jBJCancer043/jBJCancer): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jBJCancer043', 'summary': 'Nuclear Lamina (`LMNA`/`LMNB1`)–`QUIESCENCE` (`HYP-EC-0047`) & RepeatMasker L1HS/HERV Derepression in Solid Tumors (W1; TIER_D_FALSIFIED; 22-cohort live GEO N=2,210 + 11/11 enter-genomics R8)'}`
 - `CLM-jGeroSci061-000` (jGeroSci061/jGeroSci): REPORTS_PRIMARY_FINDING `{'summary': 'LMNA & LMNB1 Nuclear Lamina Decay Triangulation Across Human Aging (W1/T07; 30 live GEO cohorts n=3,556 + 42 enter-genomics primitives + 44/44 enter-mol v0.9.0 + 5,000-pair firewall R4)', 'title': 'LMNA & LMNB1 Nuclear Lamina Decay Triangulation Across Human Aging'}`
-- `CLM-jGeroSci061-001` (jGeroSci061/jGeroSci): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'jGeroSci061', 'summary': 'LMNA & LMNB1 Nuclear Lamina Decay Triangulation Across Human Aging (W1/T07; 30 live GEO cohorts n=3,556 + 42 enter-genomics primitives + 44/44 enter-mol v0.9.0 + 5,000-pair firewall R4)'}`
-- `CLM-jMolPSY081-000` (jMolPSY081/jMolPSY): REPORTS_PRIMARY_FINDING `{'summary': 'FALSIFIED_WEAK_GENETIC_SUPPORT: LMNA / LMNB1 Nuclear Lamina & HYP-EC-0047 (LMNA-Quiescence) Audit in Brain Ageing (T09)', 'title': 'LMNA / LMNB1 Nuclear Lamina & HYP-EC-0047 (LMNA-Quiescence) Audit in Brain Ageing'}`

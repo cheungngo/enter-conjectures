@@ -1,7 +1,7 @@
 # PATHWAY Dossier: NUCLEAR_LAMINA
 
 - **Canonical ID:** `PATHWAY:NUCLEAR_LAMINA`
-- **Studies:** 48 | **Suites:** 23
+- **Studies:** 49 | **Suites:** 23
 
 ## Linked Atomic Claims
 - `CLM-083HvI-000` (`083HvI` / `083H`): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability — COMPLETED_EMPIRICAL', 'title': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability'}`

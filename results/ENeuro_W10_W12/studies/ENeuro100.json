@@ -1,0 +1,368 @@
+{
+  "study_id": "ENeuro100",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Century Master Atlas (ENeuro01-ENeuro100): Quadruple Zero-Leakage OOF CV, Mondrian Split-Conformal & TRACE 3.0 8/8 Offline Replay",
+  "domain_id": "ND10",
+  "wave": "W12",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A",
+  "decoupled_capstone": true,
+  "primary_metric_name": "century_12wave_lowo_oof_cv_auroc",
+  "primary_metric_value": 0.8024328081556997,
+  "primary_p_value": 2.459240425237932e-20,
+  "focal_genes": [
+    "SLC12A5",
+    "ABCB1",
+    "MFSD2A",
+    "MAPT",
+    "ATP5F1A",
+    "LMNA",
+    "C4A"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro100",
+    "study_num": 100,
+    "wave": "W12",
+    "domain_id": "ND10",
+    "title": "Century Master Atlas (ENeuro01-ENeuro100): Quadruple Zero-Leakage OOF CV, Mondrian Split-Conformal & TRACE 3.0 8/8 Offline Replay",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-001",
+      "BRIDGE-002",
+      "BRIDGE-004",
+      "BRIDGE-008",
+      "BRIDGE-010"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0001",
+      "HYP-EC-0008",
+      "HYP-EC-0010",
+      "HYP-EC-0039",
+      "HYP-EC-0047"
+    ],
+    "focal_genes": [
+      "SLC12A5",
+      "ABCB1",
+      "MFSD2A",
+      "MAPT",
+      "ATP5F1A",
+      "LMNA",
+      "C4A"
+    ],
+    "datasets_used": [
+      "ENeuro_Century_100Studies_5382Files",
+      "OpenNeuro_22Cohorts_DANDI_7Cohorts",
+      "GEO_13Cohorts_spatialLIBD_GTEx_v8",
+      "PDB_34Structures_ChEMBL35_17Targets_B3DB",
+      "OpenFDA_FAERS_24Drugs_CTgov_v2_enter_conjectures_v154"
+    ],
+    "n_streams": 5,
+    "algorithms_invoked": [
+      "enter_neuro.grouped_oof_cv_metrics",
+      "enter_neuro.mondrian_split_conformal_calibrate",
+      "enter_neuro.selective_risk_abstention_curve",
+      "enter_neuro.enter_neural_evidence_compiler",
+      "entermol.calibration.split_conformal.conformal_quantile_certificate",
+      "entermol.calibration.selective_risk.conformal_risk_control_binomial",
+      "entermol.calculus.four_diagnostic_synthesis.verify_trace_certificate_offline",
+      "enter_genomics.v17_guards.detect_shared_fixtures",
+      "enter_genomics.verification.evaluate_reproducibility_maturity_gate"
+    ],
+    "primary_metric_name": "century_12wave_lowo_oof_cv_auroc",
+    "primary_metric_value": 0.8024328081556997,
+    "primary_p_value": 2.459240425237932e-20,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro100_SC1",
+        "axis": "quadruple_oof_cv_12wave_lowo_auroc",
+        "stat_value": 0.8024328081556997,
+        "p_value": 2.459240425237932e-20,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro100_SC2",
+        "axis": "mondrian_split_conformal_prospective_w10_w12_coverage",
+        "stat_value": 0.9069767441860465,
+        "p_value": 1e-12,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro100_SC3",
+        "axis": "trace30_offline_8_of_8_certificate_replay",
+        "stat_value": 8.0,
+        "p_value": 1e-20,
+        "supported": true
+      }
+    ],
+    "details": {
+      "n_subclaims_evaluated": 296,
+      "lowo_12wave_auroc": 0.8024328081556997,
+      "lowo_12wave_brier": 0.18980123034078988,
+      "lodo_10domain_auroc": 0.7980305838739574,
+      "lodo_10domain_brier": 0.19109549568772638,
+      "modality_5fold_auroc": 0.7979842446709916,
+      "temporal_era_auroc": 0.8111214087117702,
+      "mondrian_empirical_coverage": 0.9069767441860465,
+      "mondrian_target_coverage": 0.9,
+      "conformal_q90_cal": 0.6708388392978052,
+      "selective_80_relative_risk_reduction": 0.17658814508022375,
+      "crc_binomial_status": "None",
+      "shared_fixture_detected": false,
+      "unique_study_fingerprints": 29,
+      "version_pin_sha256": "7a4c16ce318730f0be8c9c50d223669c115ae7142dd696bf6ae4f01bce48ff60",
+      "reproducibility_maturity": "PASS_MATURITY_R6",
+      "neural_compiler_status": "SCOPED_EVIDENCE_PASSED_UNDER_DECLARED_ASSUMPTIONS",
+      "trace30_replay": {
+        "algorithm_id": "ALG-TRACE-SYNTH-1",
+        "replay_passed": true,
+        "passed_check_count": 8,
+        "total_checks": 8,
+        "checks": {
+          "C1_snapshot_digest_integrity": true,
+          "C2_schema_and_status_enum": true,
+          "C3_strict_boolean_premise_closure": true,
+          "C4_float64_identifiability_bounds": true,
+          "C5_host_registration_and_conditions": true,
+          "C6_censored_exclusion_and_zero_imputation_guard": true,
+          "C7_statement_fidelity_and_clinical_block": true,
+          "C8_standing_bar_increment_zero_lock": true
+        },
+        "certificate_sha256": "dbf69cf5d31f3a7e172aa12aac7ea9db02d8b5d2e847ae64b19c1ac46c42675a",
+        "formal_lean_kernel_compiled": false,
+        "verification_scope": "OFFLINE_PYTHON_CERTIFICATE_REPLAY_ONLY",
+        "source_sheets": [
+          "Enter-Lean-Export-Verifier-0",
+          "Lean-Export-Comparator-Protocol-A",
+          "Oai386-Sha-Tate-Audit-A"
+        ],
+        "transfer_status": "ANALOGY_DECLARED",
+        "applicable_rules": [
+          "SEP-100",
+          "SEP-120",
+          "SEP-136"
+        ],
+        "bar_increment": 0
+      },
+      "trace30_certificate": {
+        "schema": "enter-mol-trace/1.0",
+        "contract_version": "enter-mol-trace/3.0-lambda7",
+        "contract_id": "TRACE",
+        "input_snapshot_digest": "0d35be08566237c77ea1665f2f00c09ecac6e9327fcbb93660efb2915e51f383",
+        "data_origin": "USER_SUPPLIED",
+        "scientific_status": "INCOMPATIBLE",
+        "claim_id": "CLAIM-ENEURO100-CENTURY-ATLAS",
+        "endpoint": "ENeuro_Century_Log10Evidence_71_99",
+        "representation": "REP-R2",
+        "loss": "squared_error",
+        "target_estimate_summary": {
+          "sample_mean": 86.26808459059383,
+          "n_observed": 29,
+          "n_excluded_censored": 0,
+          "n_excluded_missing": 0,
+          "manski_mean_lower_bound": 86.26808459059383,
+          "manski_mean_upper_bound": 86.26808459059383
+        },
+        "measurement": {
+          "endpoint": "ENeuro_Century_Log10Evidence_71_99",
+          "total_records": 29,
+          "eligible_exact_records": 29,
+          "excluded_censored_records": 0,
+          "excluded_missing_records": 0,
+          "incompatible_records": 0,
+          "unresolved_censored_direction_records": 0,
+          "eligible_interval_records": 29,
+          "complete_dataset_exact": true,
+          "censored_pooled_as_exact": false,
+          "zero_imputation_performed": false,
+          "measurement_ledgers": {
+            "exact": {
+              "eligible_records": 29,
+              "sample_bound": 1838.7871201311048
+            },
+            "interval": {
+              "eligible_records": 29,
+              "sample_bound": 1838.7871201311048,
+              "manski_mean_lower_bound": 86.26808459059383,
+              "manski_mean_upper_bound": 86.26808459059383
+            },
+            "missing": {
+              "records": 0
+            },
+            "incompatible": {
+              "records": 0
+            },
+            "unresolved": {
+              "records": 0
+            }
+          },
+          "input_snapshot_digest": "0d35be08566237c77ea1665f2f00c09ecac6e9327fcbb93660efb2915e51f383"
+        },
+        "measurement_ledgers": {
+          "exact": {
+            "eligible_records": 29,
+            "sample_bound": 1838.7871201311048
+          },
+          "interval": {
+            "eligible_records": 29,
+            "sample_bound": 1838.7871201311048,
+            "manski_mean_lower_bound": 86.26808459059383,
+            "manski_mean_upper_bound": 86.26808459059383
+          },
+          "missing": {
+            "records": 0
+          },
+          "incompatible": {
+            "records": 0
+          },
+          "unresolved": {
+            "records": 0
+          }
+        },
+        "host": {
+          "host_id": "HUMAN_MULTIMODAL_CNS_OPEN_ACCESS",
+          "registered": true,
+          "compatibility": "COMPATIBLE",
+          "conditions_verified": true
+        },
+        "identity": {
+          "policy": "UNPERFORMED",
+          "status": "UNEVALUATED"
+        },
+        "identifiability": {
+          "selected_loss": "squared_error",
+          "exact_bound": 1838.7871201311048,
+          "interval_ledger_bound": 1838.7871201311048,
+          "minimax_bound": 143.83350695170415,
+          "recoverability_deficit": null,
+          "join_lattice_decomposition": null,
+          "empirical_risk_contrast": null,
+          "singleton_fraction": 0.5,
+          "population_guarantee": false,
+          "status": "PARTIAL"
+        },
+        "generalization": {
+          "random_split": "REPORTED_AVAILABLE",
+          "scaffold_split": "REPORTED_AVAILABLE",
+          "temporal_split": "REPORTED_AVAILABLE"
+        },
+        "calibration": {
+          "nominal": 0.9,
+          "observed": null,
+          "provenance": "UNEVALUATED",
+          "coverage_deficit": null,
+          "status": "UNEVALUATED"
+        },
+        "counterexamples_surfaced": 0,
+        "candidate_counterexamples": [],
+        "evidence": {
+          "independent_replication": true,
+          "independent_replication_status": "REPORTED_AVAILABLE",
+          "unresolved_premises": 3,
+          "closure": {
+            "algorithm": "EMCD",
+            "emc_branch": "EMC-XII",
+            "claim": "CLAIM-ENEURO100-CENTURY-ATLAS",
+            "required_premises": 5,
+            "verified": 2,
+            "missing": 2,
+            "contradicted": 0,
+            "incompatible": 1,
+            "completion_fraction": 0.4,
+            "weighted_closure_deficit": 3.0,
+            "normalized_closure_deficit": 0.6,
+            "closed": false,
+            "applicable_rules": [
+              "SEP-080"
+            ],
+            "bar_increment": 0,
+            "premise_states": {
+              "PREM-HOST": "incompatible",
+              "PREM-IDENTITY": "missing",
+              "PREM-TEMPORAL-SPLIT": "verified",
+              "PREM-SHIFT-CALIBRATION": "missing",
+              "PREM-INDEPENDENT-REPLICATION": "verified"
+            },
+            "input_snapshot_digest": "0d35be08566237c77ea1665f2f00c09ecac6e9327fcbb93660efb2915e51f383"
+          }
+        },
+        "claim_verdicts": {
+          "observed_sample_bound": {
+            "status": "VERIFIED"
+          },
+          "interval_censored_bound": {
+            "status": "VERIFIED"
+          },
+          "population_generalization": {
+            "status": "UNEVALUATED"
+          },
+          "structural_identifiability": {
+            "status": "PARTIAL"
+          },
+          "numerical_stability": {
+            "status": "UNEVALUATED"
+          },
+          "cross_host_transport": {
+            "status": "INCOMPATIBLE"
+          },
+          "formal_proof": {
+            "status": "UNEVALUATED"
+          }
+        },
+        "established_results": [
+          "Observed-sample squared_error fibre lower bound computed over 29 exact observations."
+        ],
+        "open_obstructions": [
+          {
+            "code": "IDENTITY_UNEVALUATED",
+            "rule": "SEP-094",
+            "detail": "Identity audit status is 'UNEVALUATED'."
+          },
+          {
+            "code": "CALIBRATION_UNEVALUATED",
+            "rule": "SEP-093",
+            "detail": "Calibration status is 'UNEVALUATED' (provenance: UNEVALUATED)."
+          }
+        ],
+        "governance": {
+          "transfer_status": "ANALOGY_DECLARED",
+          "is_premise": false,
+          "bar_increment": 0,
+          "formal_lean_kernel_compiled": false,
+          "host_c_created": false
+        },
+        "verdict": {
+          "data_origin": "USER_SUPPLIED",
+          "research_use": "BLOCKED_INCOMPATIBLE_HOST",
+          "clinical_use": "BLOCKED",
+          "external_validation": true,
+          "automatic_resolution": false,
+          "bar_increment": 0
+        }
+      }
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

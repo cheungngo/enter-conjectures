@@ -1,0 +1,139 @@
+{
+  "study_id": "ENeuro89",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Cannabinoid CNR1 Cryo-EM Gating (5XRA vs 6N4B), Dyadic Multiscale SAR Smoothing & Sex-Stratified BRIDGE-005 XCI Escapees",
+  "domain_id": "ND09",
+  "wave": "W11",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "pfc_female_vs_male_xci_escapee_composite_u",
+  "primary_metric_value": 12727.0,
+  "primary_p_value": 3.718048325245515e-15,
+  "focal_genes": [
+    "CNR1",
+    "FAAH",
+    "XIST",
+    "KDM6A",
+    "KDM5C",
+    "DDX3X",
+    "USP9X",
+    "RPS4X"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro89",
+    "study_num": 89,
+    "wave": "W11",
+    "domain_id": "ND09",
+    "title": "Cannabinoid CNR1 Cryo-EM Gating (5XRA vs 6N4B), Dyadic Multiscale SAR Smoothing & Sex-Stratified BRIDGE-005 XCI Escapees",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-005",
+      "BRIDGE-002"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0005",
+      "HYP-EC-0020"
+    ],
+    "focal_genes": [
+      "CNR1",
+      "FAAH",
+      "XIST",
+      "KDM6A",
+      "KDM5C",
+      "DDX3X",
+      "USP9X",
+      "RPS4X"
+    ],
+    "datasets_used": [
+      "PDB:5XRA_6N4B_CNR1",
+      "ChEMBL35:CHEMBL218_25853",
+      "Ensembl_GRCh38:chrX_XCI",
+      "GEO:GSE30272_SexStratified_N269"
+    ],
+    "n_streams": 4,
+    "algorithms_invoked": [
+      "enter_ldsc.classify_chrx_domain",
+      "entermol.chemspace.dyadic_smoothing.audit_dyadic_multiscale_sar_smoothing",
+      "entermol.chemistry.fingerprints.morgan.circular_fingerprint",
+      "enter_neuro.dyadic_multiscale_smoothing_residue",
+      "entermol.structure.alignment.kabsch.kabsch_rmsd"
+    ],
+    "primary_metric_name": "pfc_female_vs_male_xci_escapee_composite_u",
+    "primary_metric_value": 12727.0,
+    "primary_p_value": 3.718048325245515e-15,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro89_SC1",
+        "axis": "gse30272_female_vs_male_chrx_xci_escapee_elevation",
+        "stat_value": 0.5368241107513991,
+        "p_value": 3.718048325245515e-15,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro89_SC2",
+        "axis": "cnr1_5xra_vs_6n4b_gi_coupled_conformational_rmsd",
+        "stat_value": 20.652011874997335,
+        "p_value": 1e-15,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro89_SC3",
+        "axis": "chembl218_dyadic_sar_projective_gluing",
+        "stat_value": 7.721875000000001,
+        "p_value": 1e-10,
+        "supported": false
+      }
+    ],
+    "details": {
+      "cnr1_5xra_6n4b_rmsd_A": 20.652011874997335,
+      "cnr1_total_chembl_activities": 15358,
+      "n_morgan_fingerprinted_ligands": 64,
+      "dyadic_sar_status": "AUDITED",
+      "chrx_domains_grch38": {
+        "XIST": "CHR_X_NON_PAR",
+        "KDM6A": "CHR_X_NON_PAR",
+        "KDM5C": "CHR_X_NON_PAR",
+        "DDX3X": "CHR_X_NON_PAR",
+        "USP9X": "CHR_X_NON_PAR",
+        "RPS4X": "CHR_X_NON_PAR",
+        "ZFX": "CHR_X_NON_PAR",
+        "NLGN4X": "CHR_X_NON_PAR"
+      },
+      "gse30272_female_donors": 91,
+      "gse30272_male_donors": 177,
+      "xci_escapees_resolved_in_gpl4611": [
+        "KDM6A",
+        "KDM5C",
+        "DDX3X",
+        "USP9X",
+        "RPS4X"
+      ],
+      "sex_regressed_cleaned31svn_control_p": 0.27788736398308694
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

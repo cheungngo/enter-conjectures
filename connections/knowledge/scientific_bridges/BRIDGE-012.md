@@ -1,4 +1,4 @@
-# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 8 suites (33 studies)
+# BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 8 suites (34 studies)
 
 - **Source Connection:** `CONN-00018` (`LINK-01`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.61` | **Priority Score:** `78.25`
@@ -10,6 +10,7 @@ Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE
 ## Supporting Studies
 - `104DvP` (104D)
 - `ENeuro30` (ENeuro)
+- `ENeuro82` (ENeuro)
 - `jGeroSci003` (jGeroSci)
 - `jGeroSci154` (jGeroSci)
 - `jMolPSY097` (jMolPSY)
@@ -19,7 +20,6 @@ Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE
 - `rBH042` (rBH)
 - `rTCM221` (rTCM)
 - `rTCM265` (rTCM)
-- `rTCM329` (rTCM)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

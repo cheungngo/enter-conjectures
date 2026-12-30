@@ -1,0 +1,143 @@
+{
+  "study_id": "ENeuro94",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "ENTER-KIS 2.0 Context-Bounded Sign-Tension Adjudication of HYP-EC-0041/0042/0045 & HYP-EC-0022..0025 (ABAT/ATP2A2/ATP5F1A)",
+  "domain_id": "ND10",
+  "wave": "W12",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "D",
+  "certified_finding_tier": "D",
+  "decoupled_capstone": false,
+  "primary_metric_name": "gse138852_atp2a2_ad_vs_control_snrna_u",
+  "primary_metric_value": 21616917.0,
+  "primary_p_value": 0.08433708712687916,
+  "focal_genes": [
+    "STIM1",
+    "LMNB1",
+    "LMNA",
+    "VHL",
+    "TXNDC16",
+    "ABAT",
+    "ATP2A2",
+    "ATP5F1A",
+    "ATP5F1B"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro94",
+    "study_num": 94,
+    "wave": "W12",
+    "domain_id": "ND10",
+    "title": "ENTER-KIS 2.0 Context-Bounded Sign-Tension Adjudication of HYP-EC-0041/0042/0045 & HYP-EC-0022..0025 (ABAT/ATP2A2/ATP5F1A)",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-004",
+      "BRIDGE-006",
+      "BRIDGE-008"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0042",
+      "HYP-EC-0041",
+      "HYP-EC-0045",
+      "HYP-EC-0022",
+      "HYP-EC-0023",
+      "HYP-EC-0024",
+      "HYP-EC-0025"
+    ],
+    "focal_genes": [
+      "STIM1",
+      "LMNB1",
+      "LMNA",
+      "VHL",
+      "TXNDC16",
+      "ABAT",
+      "ATP2A2",
+      "ATP5F1A",
+      "ATP5F1B"
+    ],
+    "datasets_used": [
+      "enter-conjectures:v154_KIS20_160",
+      "GEO:GSE30272_Fetal_vs_Adult",
+      "GEO:GSE138852_AD_snRNA",
+      "GTEx_v8:54Tissues"
+    ],
+    "n_streams": 4,
+    "algorithms_invoked": [
+      "enter_genomics.v17_guards.check_sign_consistency",
+      "cgr_enter.ContradictionEngine",
+      "cgr_enter.moment_quotient_outlier_screen"
+    ],
+    "primary_metric_name": "gse138852_atp2a2_ad_vs_control_snrna_u",
+    "primary_metric_value": 21616917.0,
+    "primary_p_value": 0.08433708712687916,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro94_SC1",
+        "axis": "hyp_ec_0023_atp2a2_ad_snrna_shift",
+        "stat_value": 21616917.0,
+        "p_value": 0.08433708712687916,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro94_SC2",
+        "axis": "hyp_ec_0045_lmnb1_txndc16_gtex54_coupling",
+        "stat_value": 0.33828854583571555,
+        "p_value": 0.012350006027514826,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro94_SC3",
+        "axis": "kis20_160_tension_preservation_zero_auto_erasure",
+        "stat_value": 160.0,
+        "p_value": 1e-20,
+        "supported": true
+      }
+    ],
+    "details": {
+      "automatic_contradiction_resolution": false,
+      "n_kis20_tensions_audited": 160,
+      "kis20_axis_breakdown": {
+        "NON_BIOLOGICAL": 3,
+        "ASSAY_AXIS": 43,
+        "COMPARTMENT_AXIS": 114
+      },
+      "fetal_vs_adult_lmnb1_vhl_rho": [
+        0.03665608928766823,
+        0.2523530442570922
+      ],
+      "fetal_vs_adult_stim1_lmnb1_rho": [
+        0.00010942116205274099,
+        -0.09942950602620768
+      ],
+      "abat_ad_delta_neuron_vs_glia": [
+        -0.01800361258291175,
+        -0.011286251161535126
+      ],
+      "sign_reversals_preserved_n": 0,
+      "contradiction_engine_initialized": true,
+      "moment_quotient_screen_ran": true
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "D",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

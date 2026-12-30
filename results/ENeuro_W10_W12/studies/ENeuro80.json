@@ -1,0 +1,122 @@
+{
+  "study_id": "ENeuro80",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Olfactory Groove Meningioma Post-Surgical Cognitive Recovery, Brain Metastasis Microenvironment & TRPM8 Repair",
+  "domain_id": "ND06",
+  "wave": "W10",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "B",
+  "certified_finding_tier": "B",
+  "decoupled_capstone": false,
+  "primary_metric_name": "meningioma_postsurgery_moca_gain_mean",
+  "primary_metric_value": 3.5,
+  "primary_p_value": 0.015009785012094051,
+  "focal_genes": [
+    "TRPM8",
+    "C1QA",
+    "C3",
+    "GFAP",
+    "AQP4",
+    "VHL"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro80",
+    "study_num": 80,
+    "wave": "W10",
+    "domain_id": "ND06",
+    "title": "Olfactory Groove Meningioma Post-Surgical Cognitive Recovery, Brain Metastasis Microenvironment & TRPM8 Repair",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-007",
+      "BRIDGE-014"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0007",
+      "HYP-EC-0029"
+    ],
+    "focal_genes": [
+      "TRPM8",
+      "C1QA",
+      "C3",
+      "GFAP",
+      "AQP4",
+      "VHL"
+    ],
+    "datasets_used": [
+      "OpenNeuro:ds007345_Meningioma",
+      "GEO:GSE325196_BrainMet",
+      "PDB:6O6A_8E4L",
+      "ChEMBL35:TRPM8"
+    ],
+    "n_streams": 4,
+    "algorithms_invoked": [
+      "entermol.calculus.observation_preserving_repair.compute_observation_preserving_repair",
+      "enter_neuro.repair_budget_optimizer",
+      "enter_fmap.verify_claim_certificate",
+      "entermol.structure.alignment.kabsch.kabsch_rmsd"
+    ],
+    "primary_metric_name": "meningioma_postsurgery_moca_gain_mean",
+    "primary_metric_value": 3.5,
+    "primary_p_value": 0.015009785012094051,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro80_SC1",
+        "axis": "ds007345_postsurgical_moca_recovery",
+        "stat_value": 3.5,
+        "p_value": 0.015009785012094051,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro80_SC2",
+        "axis": "gse325196_brain_metastasis_c1qa_c3_complement",
+        "stat_value": -0.02361517710762109,
+        "p_value": 0.32851828821445883,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro80_SC3",
+        "axis": "tumor_volume_vs_preop_moca_burden",
+        "stat_value": -0.20246231992889688,
+        "p_value": 0.48758278366270613,
+        "supported": false
+      }
+    ],
+    "details": {
+      "n_ds007345_surgical_patients": 14,
+      "mean_moca_pre": 14.857142857142858,
+      "mean_moca_followup": 18.357142857142858,
+      "wilcoxon_w": 66.5,
+      "mean_bold_tsnr": 39.419023872399265,
+      "gse325196_cells_s13": 1714,
+      "gse325196_cells_s14": 463,
+      "trpm8_6o6a_8e4l_rmsd_A": 14.890059242899602,
+      "trpm8_chembl_exact_ligands": 190,
+      "repair_best_policy": "gradient_ranked",
+      "obs_preserving_repair_feasible": true,
+      "fmap_certificate_valid": true
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "B",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

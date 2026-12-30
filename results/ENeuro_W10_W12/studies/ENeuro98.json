@@ -1,0 +1,116 @@
+{
+  "study_id": "ENeuro98",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "12-Wave Sequential Anytime-Valid Ville-Freedman E-Process & Multiplicity Family Integrity Across ENeuro01-ENeuro97",
+  "domain_id": "ND10",
+  "wave": "W12",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "ville_97step_log10_running_max_e_value",
+  "primary_metric_value": 11.181455439776112,
+  "primary_p_value": 6.584829892732731e-12,
+  "focal_genes": [
+    "MAPT",
+    "APOE",
+    "SLC12A5",
+    "ABCB1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro98",
+    "study_num": 98,
+    "wave": "W12",
+    "domain_id": "ND10",
+    "title": "12-Wave Sequential Anytime-Valid Ville-Freedman E-Process & Multiplicity Family Integrity Across ENeuro01-ENeuro97",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-008",
+      "BRIDGE-009"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0008",
+      "HYP-EC-0021"
+    ],
+    "focal_genes": [
+      "MAPT",
+      "APOE",
+      "SLC12A5",
+      "ABCB1"
+    ],
+    "datasets_used": [
+      "ENeuro_Sequential_Stream:W1_to_W12_97Studies",
+      "ENeuro_R2_Subclaims:210",
+      "ENeuro_W10_W12_Subclaims:81"
+    ],
+    "n_streams": 3,
+    "algorithms_invoked": [
+      "enter_neuro.ville_anytime_valid_eprocess",
+      "enter_neuro.sequential_evidence_portfolio",
+      "entermol.statistics.eprocess.evaluate_sequential_eprocess",
+      "enter_genomics.sequential_audits.audit_anytime_evidence",
+      "enter_genomics.sequential_audits.audit_multiplicity_family_integrity",
+      "enter_genomics.sequential_audits.audit_complete_record"
+    ],
+    "primary_metric_name": "ville_97step_log10_running_max_e_value",
+    "primary_metric_value": 11.181455439776112,
+    "primary_p_value": 6.584829892732731e-12,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro98_SC1",
+        "axis": "ville_97step_anytime_valid_null_rejection",
+        "stat_value": 151864211572.6692,
+        "p_value": 6.584829892732731e-12,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro98_SC2",
+        "axis": "three_domain_sequential_portfolio_rejection",
+        "stat_value": 0.003411456770590243,
+        "p_value": 0.003411456770590243,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro98_SC3",
+        "axis": "complete_97study_registered_multiplicity_integrity",
+        "stat_value": 97.0,
+        "p_value": 1e-20,
+        "supported": true
+      }
+    ],
+    "details": {
+      "n_sequential_steps": 97,
+      "terminal_e_value": 151864211572.6692,
+      "running_max_e_value": 151864211572.6692,
+      "anytime_valid_p_bound": 6.584829892732731e-12,
+      "freedman_tail_probability": 3.684331853601504e-29,
+      "entermol_eprocess_rejected": false,
+      "anytime_audit_status": "CONDITIONAL_VALIDITY_UNESTABLISHED",
+      "multiplicity_audit_status": "COMPLETE_FAMILY_EVALUATED",
+      "complete_record_status": "COMPLETE_RECORD_VERIFIED"
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

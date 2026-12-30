@@ -1,0 +1,128 @@
+{
+  "study_id": "ENeuro77",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Cortical 10x Visium Laminar Hex-Graph Spatial Transcriptomics Under Layer-Restricted Permutation Nulls",
+  "domain_id": "ND01",
+  "wave": "W10",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "visium_151673_bivariate_morans_i_mbp_plp1",
+  "primary_metric_value": 0.7417421261147028,
+  "primary_p_value": 1e-300,
+  "focal_genes": [
+    "CUX2",
+    "RORB",
+    "PCP4",
+    "FEZF2",
+    "MBP",
+    "PLP1",
+    "PVALB"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro77",
+    "study_num": 77,
+    "wave": "W10",
+    "domain_id": "ND01",
+    "title": "Cortical 10x Visium Laminar Hex-Graph Spatial Transcriptomics Under Layer-Restricted Permutation Nulls",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-008",
+      "BRIDGE-001"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0008",
+      "HYP-EC-0026"
+    ],
+    "focal_genes": [
+      "CUX2",
+      "RORB",
+      "PCP4",
+      "FEZF2",
+      "MBP",
+      "PLP1",
+      "PVALB"
+    ],
+    "datasets_used": [
+      "spatialLIBD:151673_Visium",
+      "GEO:GSE333974_MoodVisium_N119",
+      "GEO:GSE144136"
+    ],
+    "n_streams": 3,
+    "algorithms_invoked": [
+      "cgr_enter.build_visium_hex_graph",
+      "cgr_enter.sparse_bivariate_morans_i",
+      "cgr_enter.run_spatial_null_test",
+      "enter_spatial.layer_restricted_permutation_test",
+      "cgr_enter.assess_spatial_claims",
+      "enter_genomics.identification.audit_operator_uncertainty"
+    ],
+    "primary_metric_name": "visium_151673_bivariate_morans_i_mbp_plp1",
+    "primary_metric_value": 0.7417421261147028,
+    "primary_p_value": 1e-300,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro77_SC1",
+        "axis": "visium_hex_bivariate_morans_i_myelin",
+        "stat_value": 0.7417421261147028,
+        "p_value": 1e-300,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro77_SC2",
+        "axis": "layer_restricted_permutation_rorb_pcp4",
+        "stat_value": 0.1235352730003078,
+        "p_value": 0.002,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro77_SC3",
+        "axis": "gse333974_cortical_svg_mood_replication",
+        "stat_value": 1663.0,
+        "p_value": 1.1553558075187595e-266,
+        "supported": true
+      }
+    ],
+    "details": {
+      "n_visium_151673_spots": 3639,
+      "hex_graph_edges_nnz": 21820,
+      "hex_graph_components": 3,
+      "morans_i_z_score": 50.1355982352714,
+      "empirical_perm_p": 0.002,
+      "layer_restricted_perm_p": 0.002,
+      "gse333974_donors_sampled": 13,
+      "gse333974_dx_spot_counts": {
+        "NTC": 29194,
+        "MDD": 18096,
+        "BD": 4702
+      },
+      "gse333974_spatially_variable_genes": 1663,
+      "spatial_claim_within_support": "SUPPORTED",
+      "operator_uncertainty_status": "FULL_RANK_ROBUST"
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

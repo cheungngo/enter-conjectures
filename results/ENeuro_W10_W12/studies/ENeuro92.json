@@ -1,0 +1,124 @@
+{
+  "study_id": "ENeuro92",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Incretin Neurovascular-Quiescence-Lamina Triangulation of HYP-EC-0050 (GLP1R-QUIESCENCE), HYP-EC-0048 & HYP-EC-0051",
+  "domain_id": "ND09",
+  "wave": "W12",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "D",
+  "certified_finding_tier": "D",
+  "decoupled_capstone": false,
+  "primary_metric_name": "hyp_ec_0051_glp1r_nuclear_lamina_gtex54_rho",
+  "primary_metric_value": -0.17600810329417416,
+  "primary_p_value": 0.2029854249393507,
+  "focal_genes": [
+    "GLP1R",
+    "GIPR",
+    "FOXO3",
+    "CDKN1B",
+    "CDKN1A",
+    "ISG15",
+    "LMNA",
+    "LMNB1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro92",
+    "study_num": 92,
+    "wave": "W12",
+    "domain_id": "ND09",
+    "title": "Incretin Neurovascular-Quiescence-Lamina Triangulation of HYP-EC-0050 (GLP1R-QUIESCENCE), HYP-EC-0048 & HYP-EC-0051",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-006",
+      "BRIDGE-013"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0050",
+      "HYP-EC-0048",
+      "HYP-EC-0051"
+    ],
+    "focal_genes": [
+      "GLP1R",
+      "GIPR",
+      "FOXO3",
+      "CDKN1B",
+      "CDKN1A",
+      "ISG15",
+      "LMNA",
+      "LMNB1"
+    ],
+    "datasets_used": [
+      "GEO:GSE30272_PFC_N269",
+      "GTEx_v8:54Tissues_Brain13",
+      "GEO:GSE163577_BrainVasculature",
+      "OpenNeuro:ds005529_BBB_45",
+      "OpenNeuro:ds004327_OdorAdiposity"
+    ],
+    "n_streams": 5,
+    "algorithms_invoked": [
+      "enter_genomics.identification.audit_contrast_survival",
+      "enter_neuro.huber_confounder_residualize",
+      "entermol.transport.matched_cohorts.audit_matched_cohort_transfer"
+    ],
+    "primary_metric_name": "hyp_ec_0051_glp1r_nuclear_lamina_gtex54_rho",
+    "primary_metric_value": -0.17600810329417416,
+    "primary_p_value": 0.2029854249393507,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro92_SC1",
+        "axis": "hyp_ec_0051_glp1r_nuclear_lamina_divergence",
+        "stat_value": -0.17600810329417416,
+        "p_value": 0.2029854249393507,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro92_SC2",
+        "axis": "hyp_ec_0048_glp1r_tpe_old_isg15_divergence",
+        "stat_value": -0.2524935000371602,
+        "p_value": 0.06547569831977126,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro92_SC3",
+        "axis": "ds005529_bbb_arterial_transit_aging_coupling",
+        "stat_value": 0.3612505308185626,
+        "p_value": 0.014764193500181185,
+        "supported": true
+      }
+    ],
+    "details": {
+      "hyp_ec_0050_glp1r_quiescence_gtex_rho": -0.16340373457588603,
+      "hyp_ec_0050_gtex_p": 0.23775131524329615,
+      "hyp_ec_0050_pfc_age_residualized_rho": 0.03467852805365983,
+      "hyp_ec_0050_pfc_age_residualized_p": 0.5711953910598353,
+      "hyp_ec_0048_glp1r_isg15_rho": -0.2524935000371602,
+      "contrast_survival_status": "NUISANCE_REMAINS",
+      "matched_cohort_jaccard": "bot_MISS",
+      "gse163577_vasculature_cells": 11048,
+      "ds004327_odor_runs": 20
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "D",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

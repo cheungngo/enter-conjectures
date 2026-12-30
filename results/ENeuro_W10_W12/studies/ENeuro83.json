@@ -1,0 +1,127 @@
+{
+  "study_id": "ENeuro83",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "AD vs PART Tau PHF Cryo-EM Fold Identity (5O3L vs 7NRQ), Four-Cohort AD Brain Deconvolution & Anti-Amyloid ARIA FAERS",
+  "domain_id": "ND08",
+  "wave": "W11",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "anti_amyloid_aria_faers_bcpnn_ic025",
+  "primary_metric_value": 5.106809,
+  "primary_p_value": 1e-300,
+  "focal_genes": [
+    "MAPT",
+    "APOE",
+    "APP",
+    "BIN1",
+    "TREM2",
+    "CLU"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro83",
+    "study_num": 83,
+    "wave": "W11",
+    "domain_id": "ND08",
+    "title": "AD vs PART Tau PHF Cryo-EM Fold Identity (5O3L vs 7NRQ), Four-Cohort AD Brain Deconvolution & Anti-Amyloid ARIA FAERS",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-001",
+      "BRIDGE-008",
+      "BRIDGE-010"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0001",
+      "HYP-EC-0008",
+      "HYP-EC-0010"
+    ],
+    "focal_genes": [
+      "MAPT",
+      "APOE",
+      "APP",
+      "BIN1",
+      "TREM2",
+      "CLU"
+    ],
+    "datasets_used": [
+      "PDB:5O3L_7NRQ_TauPHF",
+      "GEO:GSE138852_AD_snRNA",
+      "GEO:GSE125050_GSE184942_GSE157827",
+      "OpenFDA:LECANEMAB_ADUCANUMAB",
+      "ClinicalTrials.gov:anti_amyloid_aria"
+    ],
+    "n_streams": 5,
+    "algorithms_invoked": [
+      "enter_cell.donor_clustered_ols",
+      "enter_genomics.v17_guards.compute_pharmacovigilance_ledger",
+      "enter_neuro.replication_consistency_audit",
+      "entermol.structure.alignment.kabsch.kabsch_rmsd"
+    ],
+    "primary_metric_name": "anti_amyloid_aria_faers_bcpnn_ic025",
+    "primary_metric_value": 5.106809,
+    "primary_p_value": 1e-300,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro83_SC1",
+        "axis": "lecanemab_aducanumab_aria_faers_disproportionality",
+        "stat_value": 2108.37205,
+        "p_value": 1e-300,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro83_SC2",
+        "axis": "ad_5o3l_vs_part_7nrq_tau_phf_fold_identity_tm",
+        "stat_value": 0.950123885357794,
+        "p_value": 1e-18,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro83_SC3",
+        "axis": "gse138852_entorhinal_snrna_apoe_cr2_ols",
+        "stat_value": -12.024030328520029,
+        "p_value": 7.020950439343693e-05,
+        "supported": true
+      }
+    ],
+    "details": {
+      "tau_5o3l_vs_7nrq_rmsd_A": 0.7007987084109065,
+      "tau_5o3l_vs_7nrq_tm_score": 0.950123885357794,
+      "tau_5o3l_vs_7nrq_lddt": 0.9074585635359116,
+      "gse138852_n_cells": 13214,
+      "gse138852_independent_donors": 6,
+      "gse184942_ca1_samples": 10,
+      "gse157827_snrna_samples": 21,
+      "lecanemab_total_reports": 342,
+      "lecanemab_aria_hits": 155,
+      "aducanumab_total_reports": 104,
+      "aducanumab_aria_hits": 93,
+      "aria_ror": 2108.37205,
+      "replication_i2_pct": 96.03316570087807,
+      "ctgov_anti_amyloid_trials": 50
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

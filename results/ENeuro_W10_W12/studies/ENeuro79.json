@@ -1,0 +1,123 @@
+{
+  "study_id": "ENeuro79",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Human White-Matter SPES Visual CCEP, Post-Stroke tACS, Epilepsy iEEG & GRIA2/GABBR Temporal Dealiasing",
+  "domain_id": "ND05",
+  "wave": "W10",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "hup_ieeg_interchannel_phase_synchrony_rho",
+  "primary_metric_value": 0.8539219995141833,
+  "primary_p_value": 1e-300,
+  "focal_genes": [
+    "GRIA2",
+    "GRIA1",
+    "GABBR1",
+    "GABBR2",
+    "SCN1A"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro79",
+    "study_num": 79,
+    "wave": "W10",
+    "domain_id": "ND05",
+    "title": "Human White-Matter SPES Visual CCEP, Post-Stroke tACS, Epilepsy iEEG & GRIA2/GABBR Temporal Dealiasing",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-004",
+      "BRIDGE-001"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0004",
+      "HYP-EC-0022"
+    ],
+    "focal_genes": [
+      "GRIA2",
+      "GRIA1",
+      "GABBR1",
+      "GABBR2",
+      "SCN1A"
+    ],
+    "datasets_used": [
+      "OpenNeuro:ds007703_SPES",
+      "OpenNeuro:ds007315_tACS",
+      "OpenNeuro:ds004100_HUP_iEEG",
+      "PDB:7OCA_8SS6_7EB2_6UO8"
+    ],
+    "n_streams": 4,
+    "algorithms_invoked": [
+      "enter_genomics.identification.audit_sampling_aliasing",
+      "entermol.statistics.temporal_aliasing.audit_temporal_aliasing_and_winding",
+      "enter_neuro.two_rate_coprime_clock_dealiasing",
+      "enter_neuro.periodic_winding_ambiguity_detector",
+      "entermol.structure.alignment.kabsch.kabsch_rmsd"
+    ],
+    "primary_metric_name": "hup_ieeg_interchannel_phase_synchrony_rho",
+    "primary_metric_value": 0.8539219995141833,
+    "primary_p_value": 1e-300,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro79_SC1",
+        "axis": "hup_ds004100_ieeg_synchrony",
+        "stat_value": 0.8539219995141833,
+        "p_value": 1e-300,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro79_SC2",
+        "axis": "spes_ds007703_e2v_reaction_time_coupling",
+        "stat_value": 0.034430378731849835,
+        "p_value": 0.29606053407274896,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro79_SC3",
+        "axis": "gria2_gabbr_cryoem_gating_displacement",
+        "stat_value": 12.445624745446903,
+        "p_value": 1e-14,
+        "supported": true
+      }
+    ],
+    "details": {
+      "ds007703_valid_rt_trials": 923,
+      "ds007703_unique_white_matter_sites": 4,
+      "ds007315_tacs_fdt_shape": [
+        32,
+        16384
+      ],
+      "ds004100_edf_fs_hz": 500.0,
+      "ds004100_median_channel_rms_uV": 29.17569219883122,
+      "gria2_7oca_8ss6_rmsd_A": 22.938914269080332,
+      "gabbr_7eb2_6uo8_rmsd_A": 1.952335221813473,
+      "aliasing_status_eg": "SUBSPACES_WELL_SEPARATED",
+      "temporal_winding_slips": 1,
+      "coprime_dealiasing_identifiable": true,
+      "entermol_aliasing_safe": false
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

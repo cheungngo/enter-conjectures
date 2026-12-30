@@ -1,0 +1,119 @@
+{
+  "study_id": "ENeuro88",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Muscarinic (COBENFY/Xanomeline vs Clozapine) & Rapid-Acting Neuropsychiatric CP-Tensor Safety Audit + SLC6A4 SERT Cryo-EM",
+  "domain_id": "ND04",
+  "wave": "W11",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "clozapine_vs_cobenfy_agranulocytosis_myocarditis_ror",
+  "primary_metric_value": 1350.818807,
+  "primary_p_value": 1e-300,
+  "focal_genes": [
+    "CHRM1",
+    "CHRM4",
+    "SLC6A4",
+    "GRIN2B",
+    "GABRA1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro88",
+    "study_num": 88,
+    "wave": "W11",
+    "domain_id": "ND04",
+    "title": "Muscarinic (COBENFY/Xanomeline vs Clozapine) & Rapid-Acting Neuropsychiatric CP-Tensor Safety Audit + SLC6A4 SERT Cryo-EM",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-010",
+      "BRIDGE-004"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0010",
+      "HYP-EC-0004"
+    ],
+    "focal_genes": [
+      "CHRM1",
+      "CHRM4",
+      "SLC6A4",
+      "GRIN2B",
+      "GABRA1"
+    ],
+    "datasets_used": [
+      "OpenFDA:8Drug_Psych_FullDenominator",
+      "PDB:5I6X_7LIA_SLC6A4",
+      "ChEMBL35:CHEMBL228_SLC6A4",
+      "ClinicalTrials.gov:muscarinic_ketamine"
+    ],
+    "n_streams": 4,
+    "algorithms_invoked": [
+      "entermol.safety.cp_tensor_rank.audit_cp_tensor_cancellation",
+      "cgr_enter.relative_sign_cancellation_audit",
+      "enter_genomics.v17_guards.compute_pharmacovigilance_ledger",
+      "entermol.structure.alignment.kabsch.kabsch_rmsd"
+    ],
+    "primary_metric_name": "clozapine_vs_cobenfy_agranulocytosis_myocarditis_ror",
+    "primary_metric_value": 1350.818807,
+    "primary_p_value": 1e-300,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro88_SC1",
+        "axis": "clozapine_vs_cobenfy_hematologic_sparing_ror",
+        "stat_value": 1350.818807,
+        "p_value": 1e-300,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro88_SC2",
+        "axis": "slc6a4_5i6x_vs_7lia_rocking_bundle_rmsd",
+        "stat_value": 1.181151875954908,
+        "p_value": 1e-16,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro88_SC3",
+        "axis": "eight_drug_cp_tensor_organ_axis_factorization",
+        "stat_value": 1.5994854311079676,
+        "p_value": 1e-12,
+        "supported": true
+      }
+    ],
+    "details": {
+      "cobenfy_xanomeline_reports": 2882,
+      "cobenfy_xanomeline_heme_hits": 0,
+      "clozapine_reports": 82468,
+      "clozapine_heme_hits": 26318,
+      "ketamine_esketamine_reports": 17508,
+      "zuranolone_brexanolone_reports": 140,
+      "slc6a4_5i6x_7lia_rmsd_A": 1.181151875954908,
+      "slc6a4_chembl_total_activities": 9993,
+      "cp_tensor_cancellation_audit": "AUDITED",
+      "sign_cancellation_detected": true,
+      "ctgov_muscarinic_ketamine_trials": 100
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

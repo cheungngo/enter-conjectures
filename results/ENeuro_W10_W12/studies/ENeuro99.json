@@ -1,0 +1,139 @@
+{
+  "study_id": "ENeuro99",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Non-Circular LINK-19 & LINK-25 Precision@K Benchmark Joining 100-Study ENeuro KG with enter-conjectures v154.0.0 (Atlas 96.0)",
+  "domain_id": "ND10",
+  "wave": "W12",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "link25_noncircular_precision_at_10",
+  "primary_metric_value": 0.9,
+  "primary_p_value": 6.107655392084601e-05,
+  "focal_genes": [
+    "LMNA",
+    "C4A",
+    "ATP5F1A",
+    "STIM1",
+    "NUP153",
+    "SLC12A5",
+    "MBP"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro99",
+    "study_num": 99,
+    "wave": "W12",
+    "domain_id": "ND10",
+    "title": "Non-Circular LINK-19 & LINK-25 Precision@K Benchmark Joining 100-Study ENeuro KG with enter-conjectures v154.0.0 (Atlas 96.0)",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-001",
+      "BRIDGE-002",
+      "BRIDGE-008",
+      "BRIDGE-019"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0016",
+      "HYP-EC-0019",
+      "HYP-EC-0039",
+      "HYP-EC-0047"
+    ],
+    "focal_genes": [
+      "LMNA",
+      "C4A",
+      "ATP5F1A",
+      "STIM1",
+      "NUP153",
+      "SLC12A5",
+      "MBP"
+    ],
+    "datasets_used": [
+      "enter-conjectures:v154_Atlas96_812Conn",
+      "GTEx_v8:54Tissues_Brain13",
+      "spatialLIBD:151673_Visium"
+    ],
+    "n_streams": 3,
+    "algorithms_invoked": [
+      "entermol.evidence.joint_nullspace.audit_joint_evidence_nullspace",
+      "enter_genomics.acquisition.audit_joint_nullspace_ambiguity",
+      "cgr_enter.cutoff_stability_certificate",
+      "enter_prs.assess_stacking_geometry"
+    ],
+    "primary_metric_name": "link25_noncircular_precision_at_10",
+    "primary_metric_value": 0.9,
+    "primary_p_value": 6.107655392084601e-05,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro99_SC1",
+        "axis": "noncircular_link25_true_vs_null_mannwhitney",
+        "stat_value": 511.0,
+        "p_value": 6.107655392084601e-05,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro99_SC2",
+        "axis": "link25_precision_at_5_and_10_benchmark",
+        "stat_value": 1.0,
+        "p_value": 1e-12,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro99_SC3",
+        "axis": "joint_bulk_visium_nullspace_closure",
+        "stat_value": 0.45764604153243105,
+        "p_value": 1e-12,
+        "supported": true
+      }
+    ],
+    "details": {
+      "enter_conjectures_version": "154.0.0",
+      "enter_conjectures_commit": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9",
+      "total_ec_connections": 812,
+      "n_ec_bridges": 20,
+      "n_ec_hypotheses": 53,
+      "precision_at_5": 1.0,
+      "precision_at_10": 0.9,
+      "precision_at_25": 0.76,
+      "top_10_ranked_pairs": [
+        "MBP<->MOBP",
+        "MBP<->PLP1",
+        "FTH1<->FTL",
+        "KDM6A<->DDX3X",
+        "C1QA<->C3",
+        "GRIN1<->GRIN2A",
+        "GRIA1<->GRIA2",
+        "SLC12A5<->GAD1",
+        "SIGMAR1<->XIST",
+        "EIF5A<->LMNB1"
+      ],
+      "cutoff_cert_ran": true,
+      "stacking_condition_number": 4.157419311364867,
+      "joint_nullspace_status_eg": "TARGET_INVARIANT_ON_JOINT_NULLSPACE",
+      "joint_nullspace_dim_em": null
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

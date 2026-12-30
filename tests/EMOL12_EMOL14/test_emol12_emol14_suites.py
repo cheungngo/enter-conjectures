@@ -1,4 +1,4 @@
-"""Regression & forensic integrity tests for Suites EMOL12, EMOL13, EMOL14 (v155.0.0, DRIFT-148..150)."""
+"""Regression & forensic integrity tests for Suites EMOL12, EMOL13, EMOL14 (v156.0.0, DRIFT-148..150)."""
 
 import ast
 import json
@@ -20,27 +20,27 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_v154_package_and_grader_counts() -> None:
-    _check(enter_conjectures.__version__ == "155.0.0", f"Expected 155.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.139.0", f"Expected 2.139.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.139.0", f"Expected grader 2.139.0, got {enter_conjectures_grader.__version__}")
+    _check(enter_conjectures.__version__ == "156.0.0", f"Expected 156.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.140.0", f"Expected 2.140.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.140.0", f"Expected grader 2.140.0, got {enter_conjectures_grader.__version__}")
     _check(len(enter_conjectures.__suites__) == 158, f"Expected 158 suites, got {len(enter_conjectures.__suites__)}")
     for suite in ("EMOL12", "EMOL13", "EMOL14"):
         _check(suite in enter_conjectures.__suites__, f"{suite} missing from __suites__")
 
-    sg = json.loads((REPO / "results/grader/study_grades_10213.json").read_text(encoding="utf-8"))
-    fg = json.loads((REPO / "results/grader/finding_grades_all_10213_studies.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO / "results/grader/study_grades_10243.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO / "results/grader/finding_grades_all_10243_studies.json").read_text(encoding="utf-8"))
     dr = json.loads((REPO / "results/grader/legacy_drift_audit.json").read_text(encoding="utf-8"))
-    _check(len(sg["studies"]) == 10213, f"Expected 10213 graded studies, got {len(sg['studies'])}")
-    _check(len(fg["findings"]) == 10213, f"Expected 10213 graded findings, got {len(fg['findings'])}")
+    _check(len(sg["studies"]) == 10243, f"Expected 10243 graded studies, got {len(sg['studies'])}")
+    _check(len(fg["findings"]) == 10243, f"Expected 10243 graded findings, got {len(fg['findings'])}")
     dr_list = dr["issues"] if isinstance(dr, dict) else dr
-    _check(len(dr_list) == 151, f"Expected 151 drift issues, got {len(dr_list)}")
+    _check(len(dr_list) == 152, f"Expected 152 drift issues, got {len(dr_list)}")
     for did in ("DRIFT-148", "DRIFT-149", "DRIFT-150"):
         _check(any(d.get("issue_id") == did for d in dr_list), f"{did} missing from drift audit")
 
 
 def test_emol12_emol14_decoupled_grading_and_tiers() -> None:
-    fg = json.loads((REPO / "results/grader/finding_grades_all_10213_studies.json").read_text(encoding="utf-8"))
-    sg = json.loads((REPO / "results/grader/study_grades_10213.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO / "results/grader/finding_grades_all_10243_studies.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO / "results/grader/study_grades_10243.json").read_text(encoding="utf-8"))
 
     expected = {
         "EMOL12": {"A+": 17, "A": 6, "D": 4},
@@ -116,16 +116,16 @@ def test_emol12_emol14_kg_kis_and_readme_convergence() -> None:
     _check(kis.get("all_passed") is True and kis.get("passed_rules") == 30, f"KIS validation failed: {kis}")
 
     prov = json.loads((REPO / "connections/knowledge/provenance/source_manifest.json").read_text(encoding="utf-8"))
-    _check(prov.get("source_release") == "v155.0.0", f"Expected v155.0.0, got {prov.get('source_release')}")
+    _check(prov.get("source_release") == "v156.0.0", f"Expected v156.0.0, got {prov.get('source_release')}")
     _check(len(prov.get("discrepancies", [])) == 3, f"Expected 3 upstream discrepancies, got {len(prov.get('discrepancies', []))}")
 
     readme = (REPO / "README.md").read_text(encoding="utf-8")
     for anchor in (
-        "version: 155.0.0",
-        "total_studies: 10213",
+        "version: 156.0.0",
+        "total_studies: 10243",
         "total_suites: 158",
-        "s1_gold_studies: 10039",
-        "tier_a_plus_findings: 6176",
+        "s1_gold_studies: 10069",
+        "tier_a_plus_findings: 6198",
         "DRIFT-148",
         "DRIFT-150",
         "EMOL12",

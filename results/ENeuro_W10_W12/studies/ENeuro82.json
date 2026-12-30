@@ -1,0 +1,117 @@
+{
+  "study_id": "ENeuro82",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "MNI152 CO2 Cerebrovascular Delay Topology, Aging Breath-Modulation CVR, CAD Cohort & Brain-Artery BRIDGE-013 NOS3/EPHX2",
+  "domain_id": "ND03",
+  "wave": "W11",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "mni152_co2_vascular_delay_splithalf_rho",
+  "primary_metric_value": 0.6146383380586203,
+  "primary_p_value": 1e-300,
+  "focal_genes": [
+    "NOS3",
+    "EPHX2",
+    "CCDC71L",
+    "PRKAR2B",
+    "PIK3CG"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro82",
+    "study_num": 82,
+    "wave": "W11",
+    "domain_id": "ND03",
+    "title": "MNI152 CO2 Cerebrovascular Delay Topology, Aging Breath-Modulation CVR, CAD Cohort & Brain-Artery BRIDGE-013 NOS3/EPHX2",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-013",
+      "BRIDGE-006"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0013",
+      "HYP-EC-0028"
+    ],
+    "focal_genes": [
+      "NOS3",
+      "EPHX2",
+      "CCDC71L",
+      "PRKAR2B",
+      "PIK3CG"
+    ],
+    "datasets_used": [
+      "OpenNeuro:ds005418_CO2_CVR_MNI",
+      "OpenNeuro:ds008719_CAD_N84",
+      "OpenNeuro:ds007588_Aging_CVR",
+      "GTEx_v8:Brain13_vs_Artery3"
+    ],
+    "n_streams": 4,
+    "algorithms_invoked": [
+      "enter_genomics.identification.audit_multiscale_deconvolution",
+      "enter_neuro.projected_fisher_schur_uniqueness",
+      "entermol.evidence.information_value.projected_schur_fisher_matrix"
+    ],
+    "primary_metric_name": "mni152_co2_vascular_delay_splithalf_rho",
+    "primary_metric_value": 0.6146383380586203,
+    "primary_p_value": 1e-300,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro82_SC1",
+        "axis": "ds005418_mni152_vascular_delay_splithalf_homology",
+        "stat_value": 0.6146383380586203,
+        "p_value": 1e-300,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro82_SC2",
+        "axis": "ds005418_leave_one_subject_out_delay_template_t",
+        "stat_value": 0.46346325090655904,
+        "p_value": 2.006719521659592e-11,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro82_SC3",
+        "axis": "gtex_artery3_vs_brain13_nos3_enrichment",
+        "stat_value": 3.255808258902045,
+        "p_value": 0.0017857142857142857,
+        "supported": true
+      }
+    ],
+    "details": {
+      "n_ds005418_mni_delay_subjects": 20,
+      "mean_loo_vascular_delay_rho": 0.46346325090655904,
+      "cvr_1sample_t": 13.930605914628943,
+      "ds008719_cad_patients": 46,
+      "ds008719_control_participants": 38,
+      "ds007588_foreground_voxels": 2517680,
+      "nos3_artery_to_brain_tpm_ratio": 3.255808258902045,
+      "deconvolution_status": "FULL_COLUMN_RANK",
+      "projected_schur_trace": 4.264909756947895,
+      "fisher_blind_to_target": false
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

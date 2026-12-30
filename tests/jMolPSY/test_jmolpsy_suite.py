@@ -22,9 +22,9 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_jmolpsy_repo_and_grader_versions() -> None:
-    _check(enter_conjectures.__version__ == "155.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.139.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.139.0", f"Expected grader 2.130.0, got {enter_conjectures_grader.__version__}")
+    _check(enter_conjectures.__version__ == "156.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.140.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.140.0", f"Expected grader 2.130.0, got {enter_conjectures_grader.__version__}")
     _check(len(enter_conjectures.__suites__) == 158, f"Expected 158 suites, got {len(enter_conjectures.__suites__)}")
     _check("jMolPSY" in enter_conjectures.__suites__, "jMolPSY missing from __suites__")
 
@@ -87,13 +87,13 @@ def test_jmolpsy_merkle_manifest_and_500_studies() -> None:
 
 
 def test_jmolpsy_grader_and_drift134_decoupled_tiers() -> None:
-    sg = json.loads((REPO / "results" / "grader" / "study_grades_10213.json").read_text(encoding="utf-8"))["studies"]
-    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_10213_studies.json").read_text(encoding="utf-8"))["findings"]
+    sg = json.loads((REPO / "results" / "grader" / "study_grades_10243.json").read_text(encoding="utf-8"))["studies"]
+    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_10243_studies.json").read_text(encoding="utf-8"))["findings"]
     dr = json.loads((REPO / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))["issues"]
 
-    _check(len(sg) == 10213, f"Expected 10213 graded studies, got {len(sg)}")
-    _check(len(fg) == 10213, f"Expected 10213 graded findings, got {len(fg)}")
-    _check(len(dr) == 151, f"Expected 151 drift issues, got {len(dr)}")
+    _check(len(sg) == 10243, f"Expected 10243 graded studies, got {len(sg)}")
+    _check(len(fg) == 10243, f"Expected 10243 graded findings, got {len(fg)}")
+    _check(len(dr) == 152, f"Expected 152 drift issues, got {len(dr)}")
     for did in ("DRIFT-132", "DRIFT-133", "DRIFT-134", "DRIFT-140"):
         _check(any(x["issue_id"] == did for x in dr), f"{did} missing from legacy_drift_audit.json")
 
@@ -109,7 +109,7 @@ def test_jmolpsy_grader_and_drift134_decoupled_tiers() -> None:
 
 def test_jmolpsy_readme_and_connections_anchors() -> None:
     readme = (REPO / "README.md").read_text(encoding="utf-8")
-    for anchor in ["version: 155.0.0", "total_studies: 10213", "total_suites: 158", "## Suite `jMolPSY`"]:
+    for anchor in ["version: 156.0.0", "total_studies: 10243", "total_suites: 158", "## Suite `jMolPSY`"]:
         _check(anchor in readme, f"README missing anchor: {anchor}")
     kis = json.loads((REPO / "connections" / "knowledge" / "kis_validation_report.json").read_text(encoding="utf-8"))
     _check(kis.get("passed_rules") == 30 and kis.get("total_rules") == 30, f"KIS validation not 30/30: {kis}")

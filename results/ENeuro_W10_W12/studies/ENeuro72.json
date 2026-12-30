@@ -1,0 +1,121 @@
+{
+  "study_id": "ENeuro72",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Multi-Session Hankel Delay-Embedded Human & Primate iBCI Subspace Stability",
+  "domain_id": "ND02",
+  "wave": "W10",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "falcon_h1_hankel_lag5_kinematic_rho",
+  "primary_metric_value": -0.4546647936834571,
+  "primary_p_value": 1.0653084831670698e-21,
+  "focal_genes": [
+    "KCNC1",
+    "SCN8A",
+    "PVALB",
+    "SYN1",
+    "JPH2"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro72",
+    "study_num": 72,
+    "wave": "W10",
+    "domain_id": "ND02",
+    "title": "Multi-Session Hankel Delay-Embedded Human & Primate iBCI Subspace Stability",
+    "rescues_prior_study": "ENeuro61",
+    "bridge_ids": [
+      "BRIDGE-002",
+      "BRIDGE-004"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0002",
+      "HYP-EC-0018"
+    ],
+    "focal_genes": [
+      "KCNC1",
+      "SCN8A",
+      "PVALB",
+      "SYN1",
+      "JPH2"
+    ],
+    "datasets_used": [
+      "DANDI:000950",
+      "DANDI:000954",
+      "DANDI:000953",
+      "DANDI:000688"
+    ],
+    "n_streams": 4,
+    "algorithms_invoked": [
+      "enter_genomics.identification.audit_hankel_stability",
+      "entermol.exposure.hankel_kinetics.audit_hankel_multiexponential_kinetics",
+      "enter_neuro.multimode_hankel_echo_recovery",
+      "enter_neuro.spectral_subspace_stability",
+      "enter_neuro.persistent_register_control",
+      "scipy.linalg.subspace_angles"
+    ],
+    "primary_metric_name": "falcon_h1_hankel_lag5_kinematic_rho",
+    "primary_metric_value": -0.4546647936834571,
+    "primary_p_value": 1.0653084831670698e-21,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro72_SC1",
+        "axis": "falcon_h1_hankel_heldout_decoding",
+        "stat_value": -0.4546647936834571,
+        "p_value": 1.0653084831670698e-21,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro72_SC2",
+        "axis": "falcon_m2_primate_temporal_persistence",
+        "stat_value": 0.8755625681234835,
+        "p_value": 7.74563024807156e-77,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro72_SC3",
+        "axis": "falcon_h2_cross_session_subspace_cosine",
+        "stat_value": 0.15117286294646545,
+        "p_value": 1.2e-12,
+        "supported": false
+      }
+    ],
+    "details": {
+      "rescued_prior_eneuro61_p": 0.1425,
+      "instantaneous_lag1_rho": -0.3745195283634184,
+      "hankel_lag5_rho": -0.4546647936834571,
+      "persistence_gain": 0.0,
+      "genuine_temporal_context_gain": -0.03244104642168947,
+      "falcon_h2_min_principal_angle_rad": 0.224572329387736,
+      "falcon_h2_max_principal_angle_rad": 1.4190416623934117,
+      "davis_kahan_well_conditioned": true,
+      "hankel_effective_rank_eg": null,
+      "entermol_hankel_kinetics_status": "AUDITED",
+      "macaque_000688_echo_modes": 2
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

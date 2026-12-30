@@ -1,0 +1,125 @@
+{
+  "study_id": "ENeuro91",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Nuclear Lamina-Complement Triangulation Testing HYP-EC-0047 (LMNA-C4A), HYP-EC-0043 (C4A-LMNB1) & Exact 2^K Subset HyPrColoc",
+  "domain_id": "ND08",
+  "wave": "W12",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "B",
+  "certified_finding_tier": "B",
+  "decoupled_capstone": false,
+  "primary_metric_name": "hyp_ec_0047_lmna_c4a_gtex54_spearman_rho",
+  "primary_metric_value": 0.27364208118925093,
+  "primary_p_value": 0.04526391120936529,
+  "focal_genes": [
+    "LMNA",
+    "LMNB1",
+    "C4A",
+    "C4B",
+    "C3",
+    "CDKN1A",
+    "CDKN1B"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro91",
+    "study_num": 91,
+    "wave": "W12",
+    "domain_id": "ND08",
+    "title": "Nuclear Lamina-Complement Triangulation Testing HYP-EC-0047 (LMNA-C4A), HYP-EC-0043 (C4A-LMNB1) & Exact 2^K Subset HyPrColoc",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-003",
+      "BRIDGE-008"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0047",
+      "HYP-EC-0043",
+      "HYP-EC-0046",
+      "HYP-EC-0026"
+    ],
+    "focal_genes": [
+      "LMNA",
+      "LMNB1",
+      "C4A",
+      "C4B",
+      "C3",
+      "CDKN1A",
+      "CDKN1B"
+    ],
+    "datasets_used": [
+      "spatialLIBD:151673_Visium",
+      "GTEx_v8:54Tissues_Brain13",
+      "GEO:GSE125050_SFG_N113",
+      "GEO:GSE30272_PFC_N269"
+    ],
+    "n_streams": 4,
+    "algorithms_invoked": [
+      "enter_core.compute_hyprcoloc",
+      "enter_spatial.layer_restricted_permutation_test",
+      "entermol.statistics.equivalence.tost_paired_equivalence",
+      "enter_neuro.token_washout_tost"
+    ],
+    "primary_metric_name": "hyp_ec_0047_lmna_c4a_gtex54_spearman_rho",
+    "primary_metric_value": 0.27364208118925093,
+    "primary_p_value": 0.04526391120936529,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro91_SC1",
+        "axis": "hyp_ec_0047_lmna_c4a_cross_tissue_coupling",
+        "stat_value": 0.27364208118925093,
+        "p_value": 0.04526391120936529,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro91_SC2",
+        "axis": "hyp_ec_0046_c4a_quiescence_cdkn1a_b_coupling",
+        "stat_value": 0.24963311674281694,
+        "p_value": 0.0686923617931206,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro91_SC3",
+        "axis": "visium_151673_layer_restricted_lmna_c4a",
+        "stat_value": -0.008949365123356503,
+        "p_value": 0.984,
+        "supported": false
+      }
+    ],
+    "details": {
+      "hyp_ec_0047_rho": 0.27364208118925093,
+      "hyp_ec_0043_c4a_lmnb1_rho": -0.07375643224699827,
+      "hyp_ec_0043_p": 0.5960858521337276,
+      "hyprcoloc_pp_coloc": 0.23117246509457612,
+      "hyprcoloc_possible_subsets_2k": 14,
+      "hyprcoloc_evaluated_subsets_2k": 14,
+      "hyprcoloc_approximation_used": false,
+      "c4a_c4b_tost_equivalent": true,
+      "c4a_c4b_tost_p": 0.019900344993735792,
+      "gse125050_samples_verified": 113,
+      "gse30272_donors_verified": 269
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "B",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

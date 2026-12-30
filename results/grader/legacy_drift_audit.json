@@ -1,5 +1,5 @@
 {
-  "grader_version": "2.139.0",
+  "grader_version": "2.140.0",
   "governance": {
     "standard": "ENTER-SIS 4.4",
     "PUBLIC_DATA_ONLY": true,
@@ -11,13 +11,13 @@
     "TWO_AXIS_DECOUPLING": true,
     "TARGET_EC2026_RELEASE": "v19.0.0"
   },
-  "generated_utc": "2026-12-30T14:16:10Z",
-  "n_studies": 10213,
+  "generated_utc": "2026-12-30T14:28:27Z",
+  "n_studies": 10243,
   "n_new_v11_v16_studies": 1482,
-  "n_findings": 10213,
+  "n_findings": 10243,
   "n_conjecture_hypotheses": 342,
   "n_atlas_targets": 29,
-  "n_legacy_drift_issues": 151,
+  "n_legacy_drift_issues": 152,
   "issues": [
     {
       "issue_id": "DRIFT-01",
@@ -1528,6 +1528,16 @@
       "verified_value": "Suite ENeuro hardened (0-assert src/suite_eneuro/ + verify_eneuro_r2.py, 7 /tmp/ leaks eliminated via ENEURO_WORK_ROOT/repo-relative paths, 91 Merkle-sealed files) and 3 unified master-atlas/certification capstones (ENeuro36, ENeuro52, ENeuro70) decoupled A+ -> A (49 A+ / 11 A / 5 B / 5 D, 70/70 S1_GOLD).",
       "severity": "MODERATE",
       "resolution_in_grader": "ENTER-SIS 4.4 decoupled grading & DRIFT-151 ENeuro_ALL_01_70_R2 integration applied in enter-conjectures-grader v2.139.0."
+    },
+    {
+      "issue_id": "DRIFT-152",
+      "category": "NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+      "affected_entity": "Suite ENeuro W10-W12 (ENeuro71..ENeuro100)",
+      "source_artifact": "results/ENeuro_W10_W12/ENeuro_W10_W12_MASTER_SUMMARY.json",
+      "reported_value": "ENeuro_W10_W12_71_100_R1 (v1.0.0): 30 studies (23 A+ / 1 A / 4 B / 2 D, 30/30 S1_GOLD) with 14 hardcoded /tmp/ path leaks across pipeline, notebook, and test harness.",
+      "verified_value": "ENeuro W10-W12 hardened (0-assert src/suite_eneuro_w10_w12/ + verify_eneuro_w10_w12_r1.py, 14 /tmp/ leaks scrubbed via ENEURO_W10_WORK_ROOT/repo-relative paths, 55 Merkle-sealed files) and century master-atlas capstone ENeuro100 decoupled A+ -> A (22 A+ / 2 A / 4 B / 2 D, 30/30 S1_GOLD; cumulative ENeuro01-ENeuro100: 100/100 S1_GOLD, 71 A+ / 13 A / 9 B / 7 D).",
+      "severity": "MODERATE",
+      "resolution_in_grader": "ENTER-SIS 4.4 decoupled grading & DRIFT-152 ENeuro_W10_W12_71_100_R1 integration applied in enter-conjectures-grader v2.140.0."
     }
   ]
 }

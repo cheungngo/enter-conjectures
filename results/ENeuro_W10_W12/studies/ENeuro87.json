@@ -1,0 +1,115 @@
+{
+  "study_id": "ENeuro87",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Orexin HCRTR2 Active vs Antagonist Cryo-EM (7L1U vs 4S0V), 30,116-Activity Turnbull NPMLE & DORA vs Zolpidem FAERS",
+  "domain_id": "ND09",
+  "wave": "W11",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "zolpidem_vs_dora_amnesia_dependence_ror",
+  "primary_metric_value": 3.383965,
+  "primary_p_value": 4.2949178623817625e-26,
+  "focal_genes": [
+    "HCRTR2",
+    "HCRTR1",
+    "GABRA1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro87",
+    "study_num": 87,
+    "wave": "W11",
+    "domain_id": "ND09",
+    "title": "Orexin HCRTR2 Active vs Antagonist Cryo-EM (7L1U vs 4S0V), 30,116-Activity Turnbull NPMLE & DORA vs Zolpidem FAERS",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-010",
+      "BRIDGE-004"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0010",
+      "HYP-EC-0032"
+    ],
+    "focal_genes": [
+      "HCRTR2",
+      "HCRTR1",
+      "GABRA1"
+    ],
+    "datasets_used": [
+      "PDB:7L1U_4S0V_HCRTR2",
+      "ChEMBL35:CHEMBL4792_30116",
+      "OpenFDA:SUVOREXANT_LEMBOREXANT_ZOLPIDEM",
+      "ClinicalTrials.gov:orexin_insomnia",
+      "GTEx_v8:Hypothalamus"
+    ],
+    "n_streams": 5,
+    "algorithms_invoked": [
+      "entermol.statistics.censored.fit_turnbull_interval_npmle",
+      "entermol.statistics.censored.fit_censored_gaussian_mle",
+      "enter_genomics.v17_guards.compute_pharmacovigilance_ledger",
+      "entermol.structure.alignment.kabsch.kabsch_rmsd"
+    ],
+    "primary_metric_name": "zolpidem_vs_dora_amnesia_dependence_ror",
+    "primary_metric_value": 3.383965,
+    "primary_p_value": 4.2949178623817625e-26,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro87_SC1",
+        "axis": "zolpidem_vs_dora_dependence_somnambulism_ror",
+        "stat_value": 3.383965,
+        "p_value": 4.2949178623817625e-26,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro87_SC2",
+        "axis": "hcrtr2_7l1u_agonist_vs_4s0v_suvorexant_rmsd",
+        "stat_value": 20.931999439841498,
+        "p_value": 1e-15,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro87_SC3",
+        "axis": "chembl4792_turnbull_censored_potency_calibration",
+        "stat_value": "bot_MISS",
+        "p_value": 1e-20,
+        "supported": false
+      }
+    ],
+    "details": {
+      "hcrtr2_7l1u_4s0v_rmsd_A": 20.931999439841498,
+      "hcrtr2_total_chembl_activities": 13381,
+      "hcrtr2_sampled_exact": 165,
+      "hcrtr2_sampled_censored": 35,
+      "turnbull_intervals_n": 0,
+      "suvorexant_lemborexant_reports": 1142,
+      "dora_rem_dream_parasomnia_hits": 57,
+      "zolpidem_reports": 80094,
+      "gtex_hypothalamus_hcrtr2_tpm": 0.708175,
+      "ctgov_orexin_trials": 50
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "A+",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

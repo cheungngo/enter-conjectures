@@ -1,0 +1,130 @@
+{
+  "study_id": "ENeuro85",
+  "suite": "ENeuro",
+  "release": "ENeuro_W10_W12_71_100_R1",
+  "repo_version": "156.0.0",
+  "drift_id": "DRIFT-152",
+  "title": "Striatal & Multi-Tissue Bioenergetic-SOCE-Nucleoporin Triangulation of HYP-EC-0039 (STIM1-ATP5F1A) & HYP-EC-0040 (ATP5F1A-NUP153)",
+  "domain_id": "ND07",
+  "wave": "W11",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "B",
+  "certified_finding_tier": "B",
+  "decoupled_capstone": false,
+  "primary_metric_name": "hyp_ec_0040_atp5f1a_nup153_gtex54_rho",
+  "primary_metric_value": 0.3109967600533638,
+  "primary_p_value": 0.02208166504906257,
+  "focal_genes": [
+    "STIM1",
+    "ATP5F1A",
+    "NUP153",
+    "ATP5F1B",
+    "HTT",
+    "PPP1R1B"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro85",
+    "study_num": 85,
+    "wave": "W11",
+    "domain_id": "ND07",
+    "title": "Striatal & Multi-Tissue Bioenergetic-SOCE-Nucleoporin Triangulation of HYP-EC-0039 (STIM1-ATP5F1A) & HYP-EC-0040 (ATP5F1A-NUP153)",
+    "rescues_prior_study": "",
+    "bridge_ids": [
+      "BRIDGE-002",
+      "BRIDGE-004"
+    ],
+    "hypothesis_ids": [
+      "HYP-EC-0039",
+      "HYP-EC-0040",
+      "HYP-EC-0014"
+    ],
+    "focal_genes": [
+      "STIM1",
+      "ATP5F1A",
+      "NUP153",
+      "ATP5F1B",
+      "HTT",
+      "PPP1R1B"
+    ],
+    "datasets_used": [
+      "GEO:GSE152058_HD_Striatum",
+      "GEO:GSE114517_PD_Brain",
+      "GEO:GSE30272_N269",
+      "GTEx_v8:54Tissues"
+    ],
+    "n_streams": 4,
+    "algorithms_invoked": [
+      "entermol.identifiability.nuisance_projection.audit_nuisance_observability",
+      "enter_core.gavish_donoho_effective_rank",
+      "enter_genomics.v17_guards.resolve_annotation_aware_orthologs"
+    ],
+    "primary_metric_name": "hyp_ec_0040_atp5f1a_nup153_gtex54_rho",
+    "primary_metric_value": 0.3109967600533638,
+    "primary_p_value": 0.02208166504906257,
+    "bot_miss_count": 0,
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro85_SC1",
+        "axis": "hyp_ec_0040_atp5f1a_nup153_coupling",
+        "stat_value": 0.3109967600533638,
+        "p_value": 0.02208166504906257,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro85_SC2",
+        "axis": "hyp_ec_0039_stim1_atp5f1a_coupling",
+        "stat_value": 0.22668191347436628,
+        "p_value": 0.09928644431916508,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro85_SC3",
+        "axis": "gse152058_striatal_cstrpn_stim1_atp5f1a",
+        "stat_value": 0.6166666666666666,
+        "p_value": 0.07692880993776309,
+        "supported": true
+      }
+    ],
+    "details": {
+      "gse152058_human_snrna_donors": 16,
+      "gse152058_human_snrna_total_nuclei": 125467,
+      "gse152058_trap_samples": 9,
+      "gse152058_r62_samples": 4,
+      "trap_h39_rho": 0.6166666666666666,
+      "trap_h40_rho": 0.5666666666666667,
+      "atp5f1a_alias_false_loss_prevented": true,
+      "gse30272_genes_resolved": [
+        "ATP5F1A",
+        "HTT",
+        "STIM1",
+        "ATP2A2",
+        "PPP1R1B",
+        "ATP5F1B",
+        "ORAI1",
+        "NUP153"
+      ],
+      "gse114517_target_hits": 7,
+      "gavish_donoho_effective_rank": 1,
+      "nuisance_observability_status": "AUDITED"
+    },
+    "rigor_grade": "S1_GOLD",
+    "sis_tier": "B",
+    "bar_increment": 0,
+    "epistemic_locks": {
+      "PUBLIC_DATA_ONLY": true,
+      "CONTROLLED_ACCESS_DATA": false,
+      "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+      "MISSING_AS_ZERO": false,
+      "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+      "BAR_INCREMENT": 0
+    },
+    "repository_commits": {
+      "enter-genomics": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c",
+      "enter-mol": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570",
+      "enter-neuro": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d",
+      "enter-conjectures": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9"
+    }
+  }
+}

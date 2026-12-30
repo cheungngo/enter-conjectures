@@ -66,10 +66,10 @@
 - Studies (20): 084DvS, 084EvP, jBJCancer077, jBJCancer106, jGeroSci060, jnpjPONCO067, pttChiMed099, pttChiMed114, rAging107, rAging212
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 8 suites (33 studies)
+## BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 8 suites (34 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
 - Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:EPHX2 across 8 suites.
-- Studies (20): 104DvP, ENeuro30, jGeroSci003, jGeroSci154, jMolPSY097, jMolPSY198, jnpjSCHZ096, jnpjSCHZ179, rBH042, rTCM221
+- Studies (20): 104DvP, ENeuro30, ENeuro82, jGeroSci003, jGeroSci154, jMolPSY097, jMolPSY198, jnpjSCHZ096, jnpjSCHZ179, rBH042
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
 ## BRIDGE-013: Data-Driven Bridge (LINK-01): Shared gene JPH2 converges across 8 suites (8 studies)
@@ -96,22 +96,22 @@
 - Studies (8): ATLAS_V9, CONN02v0, EMOL13vC, ENeuro32, jGeroSci032, jnpjPONCO020, rAging055, rBH036
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 16 suites (66 studies)
+## BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 17 suites (69 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ATP5F1A across 16 suites.
-- Studies (20): ATLAS_V9, CONN02Cv0, CONN04Cv0, EMOL09vL, EMOL12vC, jGeroSci051, jMolPSY016, jTranslPSY012, jnpjAging022, jnpjPONCO008
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ATP5F1A across 17 suites.
+- Studies (20): ATLAS_V9, CONN02Cv0, CONN04Cv0, EMOL09vL, EMOL12vC, ENeuro85, ENeuro93, ENeuro94, jGeroSci051, jMolPSY016
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-018: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 66 studies
+## BRIDGE-018: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 69 studies
 - Tier: `K1_ESTABLISHED` | Priority: `79.55` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ATP5F1A across 16 suites.
-- Studies (20): ATLAS_V9, CONN02Cv0, CONN04Cv0, EMOL09vL, EMOL12vC, jGeroSci051, jMolPSY016, jTranslPSY012, jnpjAging022, jnpjPONCO008
+- Summary: Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ATP5F1A across 17 suites.
+- Studies (20): ATLAS_V9, CONN02Cv0, CONN04Cv0, EMOL09vL, EMOL12vC, ENeuro85, ENeuro93, ENeuro94, jGeroSci051, jMolPSY016
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
 ## BRIDGE-019: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP5F1A
 - Tier: `K1_ESTABLISHED` | Priority: `78.95` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ATP5F1A across 16 suites.
-- Studies (20): ATLAS_V9, CONN02Cv0, CONN04Cv0, EMOL09vL, EMOL12vC, jGeroSci051, jMolPSY016, jTranslPSY012, jnpjAging022, jnpjPONCO008
+- Summary: Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ATP5F1A across 17 suites.
+- Studies (20): ATLAS_V9, CONN02Cv0, CONN04Cv0, EMOL09vL, EMOL12vC, ENeuro85, ENeuro93, ENeuro94, jGeroSci051, jMolPSY016
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
 ## BRIDGE-020: Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 11 suites (32 studies)
